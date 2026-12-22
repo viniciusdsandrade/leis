@@ -23,15 +23,15 @@ Dispõe sobre vencimento de categorias funcionais que especifica, e dá outras p
 
 O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 19** - Os valores do vencimento e da representação dos Auditores do Tribunal de Contas passam a ser os constantes do Anexo I.
+**Art. 1º** - Os valores do vencimento e da representação dos Auditores do Tribunal de Contas passam a ser os constantes do Anexo I.
 
-**Art. 29** - São fixados na forma do Anexo II, os valo - res dos níveis iniciais de vencimento dos ocupantes dos cargos de Ana lista e Analista Auxiliar de Controle Interno.
+**Art. 2º** - São fixados na forma do Anexo II, os valo - res dos níveis iniciais de vencimento dos ocupantes dos cargos de Ana lista e Analista Auxiliar de Controle Interno.
 
 **Parágrafo único** - Estende-se aos ocu?antes dos cargos de Analista de Controle Externo e de Inspetor de Engenharia, do Tribu - nal de Contas, o disposto neste artigo.
 
-**Art. 39** - Revogam-se as disposições em contrário.
+**Art. 3º** - Revogam-se as disposições em contrário.
 
-**Art. 49** - Esta Lei entra em vigor na data de sua pu - blicação, retroagindo seus efeitos ao dia 19 de março de 1989.
+**Art. 4º** - Esta Lei entra em vigor na data de sua pu - blicação, retroagindo seus efeitos ao dia 19 de março de 1989.
 
 PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 30 de junho de 1989; 1019 da Proclamação da República.
 

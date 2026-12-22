@@ -21,9 +21,9 @@ LEI N$ 1,796, DE 26 DE DEZEMBRO de 1957. Reestrutura o Quadro do Pessoal đo dos
 
 O Presidente da Assembléia faz saber que o Poder Legislativo do Estado decreta e promulga a seguinte Leis
 
-**Art. 10** - O Quadro do Pessoal dos Gabinetes Civil • M111- tar do Governador passa a constituir o Quadro do Pessoal da Secreta- •ig ria do Govêrno, com os seguintes cargos isolados, de provimento tivo e respectivos padrões de vencimentos: Padrão zo 1 Diretor da Secretaria, 1 Chefe de Cerimonial, 1 Assistente Administrativo, 1 Assistente Administrativo, • pr 1 Assistente Administrativo, 1 Mordomo, ồạL\* 3 Datilografos, •K™ 1 Ajudante de Mordomo, 1 Motorista, 1 B1bliotecário, ẠỊẠT 1 Arquivista, nja 1 Fotógrafo, nju 1 Motorista, 2 Porteiros, 5 Contínuos, 1 Jardineiro, 3 Zeladores,
+**Art. 1º** - O Quadro do Pessoal dos Gabinetes Civil • M111- tar do Governador passa a constituir o Quadro do Pessoal da Secreta- •ig ria do Govêrno, com os seguintes cargos isolados, de provimento tivo e respectivos padrões de vencimentos: Padrão zo 1 Diretor da Secretaria, 1 Chefe de Cerimonial, 1 Assistente Administrativo, 1 Assistente Administrativo, • pr 1 Assistente Administrativo, 1 Mordomo, ồạL\* 3 Datilografos, •K™ 1 Ajudante de Mordomo, 1 Motorista, 1 B1bliotecário, ẠỊẠT 1 Arquivista, nja 1 Fotógrafo, nju 1 Motorista, 2 Porteiros, 5 Contínuos, 1 Jardineiro, 3 Zeladores,
 
-**Art. 28** - Os serviços da Chefia do Poder Executivo, 1me- diatamente subordinados à scoretaria do Govêrno, passam a ter a al guinte organização: PUBLICADA NO DIÁRIO DA ASSEMBLÉIA LEGISLATIVA DE 4-1-1958.
+**Art. 2º** - Os serviços da Chefia do Poder Executivo, 1me- diatamente subordinados à scoretaria do Govêrno, passam a ter a al guinte organização: PUBLICADA NO DIÁRIO DA ASSEMBLÉIA LEGISLATIVA DE 4-1-1958.
 
 - 2 -
 
@@ -33,17 +33,17 @@ b) Gabinete lilitar do Governador (GM)
 
 c) Diretoria da Secretaria.
 
-**Art. 30** - O Gabinete Civil seré composto do Secretário do Govêrno, como Chefe, e do Secretário Particular do Governador, êste último, cargo do Padrão iạ¿ e de provimento em comissão.
+**Art. 3º** - O Gabinete Civil seré composto do Secretário do Govêrno, como Chefe, e do Secretário Particular do Governador, êste último, cargo do Padrão iạ¿ e de provimento em comissão.
 
-**Art. 48** - O Gabinote Militar sera constituido de dola (2) of1c1a1s superiores da Polícia M1l1tar do Estado, um, como Chefe, e o outro, como Ajudante de Ordens do Governador.
+**Art. 4º** - O Gabinote Militar sera constituido de dola (2) of1c1a1s superiores da Polícia M1l1tar do Estado, um, como Chefe, e o outro, como Ajudante de Ordens do Governador.
 
-**Art. 50** - O Gabinete i1l1tar se compõe das Secções de Segurança e de Radiotelegrafia.
+**Art. 5º** - O Gabinete i1l1tar se compõe das Secções de Segurança e de Radiotelegrafia.
 
-**Art. 68** - A Diretoria da Secretaria é constituída la Secções de Orçamento e Despesa; de Publicidade e Correspondên cia; de Transporte, e pela Portaria.
+**Art. 6º** - A Diretoria da Secretaria é constituída la Secções de Orçamento e Despesa; de Publicidade e Correspondên cia; de Transporte, e pela Portaria.
 
-**Art. 70** - Fican criadas as funções gratificadas (F0-5) de Chefe das Secções de Sagurança; de Transporte; de Radiotele- erafia, e da Portaria.
+**Art. 7º** - Fican criadas as funções gratificadas (F0-5) de Chefe das Secções de Sagurança; de Transporte; de Radiotele- erafia, e da Portaria.
 
-**Art. 88** - Ficam criadas as funções gratificadas (FG-7) de Chefe das Secções de Orçamento e Despesa, e de Publicidade • Correspondência.
+**Art. 8º** - Ficam criadas as funções gratificadas (FG-7) de Chefe das Secções de Orçamento e Despesa, e de Publicidade • Correspondência.
 
 **Art. 98** - Ficam elevadas aos simbolos FQ-10 e F0-15,eg ta última com remumeração correspondente a l) 1.500,00 (hum n11 • quinhentos cruzeiros), as atuais funções gratificadas de Ajudante de Ordens e de Chefe do Gabinete Militar do Govornador, respectivamente.
 

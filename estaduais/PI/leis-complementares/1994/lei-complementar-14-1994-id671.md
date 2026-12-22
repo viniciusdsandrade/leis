@@ -39,7 +39,7 @@ PSB. CADO
 
 persano ...•.
 
-**Art. 19** - Acrescente-se ao art. 16 da Lei Complementar n° 06, de 19 de outubro de 1991, o seguinte inciso.
+**Art. 1º** - Acrescente-se ao art. 16 da Lei Complementar n° 06, de 19 de outubro de 1991, o seguinte inciso.
 
 IV
 
@@ -75,7 +75,7 @@ PSB. CADO
 
 persano ...•.
 
-**Art. 19** - Acrescente-se ao art. 16 da Lei Complementar n° 06, de 19 de outubro de 1991, o seguinte inciso.
+**Art. 1º** - Acrescente-se ao art. 16 da Lei Complementar n° 06, de 19 de outubro de 1991, o seguinte inciso.
 
 IV
 
@@ -83,7 +83,7 @@ requisitos do inciso II, art. 2º desta
 
 penel:
 
-**Art. 29** - Revogadas as disposições em contrário, esta Lei entrará em vigor na data de sua publicação. PALÁCIO PIRAJA, em Teresina (PI),/2 de maio de 1994. Passion DO ESTADO para de de galo SECRETÁRIA DE GOVERNO
+**Art. 2º** - Revogadas as disposições em contrário, esta Lei entrará em vigor na data de sua publicação. PALÁCIO PIRAJA, em Teresina (PI),/2 de maio de 1994. Passion DO ESTADO para de de galo SECRETÁRIA DE GOVERNO
 
 LEI COMPLEMENTAR N° 4 DE 1.2 DE 19 94 DEmaio
 

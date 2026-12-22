@@ -21,7 +21,7 @@ LEI N.° 2.791 , de 8 de de 19 62 fevereiro Concede auxílio à Pa róquia de No
 
 O GOVERNADOR DO ESTADO DA PARAIBA I Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 18** - Fica o Govêrno do Estado autorizado a conceder um auxílio da importância de G$ 50.000,00 (oinquen $ a mil cruzeiros) à Paróquia de Nossa Senhora da Conceição, de Alagoinha, neste Estado, como ajuda às suas festas jubilares.
+**Art. 1º** - Fica o Govêrno do Estado autorizado a conceder um auxílio da importância de G$ 50.000,00 (oinquen $ a mil cruzeiros) à Paróquia de Nossa Senhora da Conceição, de Alagoinha, neste Estado, como ajuda às suas festas jubilares.
 
 Art. 2ª - Fica, igualmente, autorizado o Chefe do Executivo a abrir o crédito especial necessário para fazer face è execução da presente Lei.
 

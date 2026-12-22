@@ -21,11 +21,11 @@ O Governador do Estado do Piauí FAÇO saber que o Poder Legislalivo decreta c e
 
 ### TÍTULO I DAS DISPOSIÇÕES GERAIS
 
-**Art. 19** - A Defensoria Pública é instituição permanente, essencial à função jurisdicional do Estado, incumbindo-lhe, com fundamento na dignidade da pessoa humana, prestar integral e gra tuita assistencia juridica judicial e extrajudicial, em todas as esferas administrativas e instâncias judiciais, àqueles que, na forma da lei, sejam considerados necessitados. Parágrafo Unico - A Defensoria Pública tem poderes para representar a parte em sede administrativa e judicial, cumprindo do aos seus órgãos praticar todos os atos do procedimento ou processo, inclusive os recursos, ressalvados apenas os casos para os quais a lei exige poderes especiais.
+**Art. 1º** - A Defensoria Pública é instituição permanente, essencial à função jurisdicional do Estado, incumbindo-lhe, com fundamento na dignidade da pessoa humana, prestar integral e gra tuita assistencia juridica judicial e extrajudicial, em todas as esferas administrativas e instâncias judiciais, àqueles que, na forma da lei, sejam considerados necessitados. Parágrafo Unico - A Defensoria Pública tem poderes para representar a parte em sede administrativa e judicial, cumprindo do aos seus órgãos praticar todos os atos do procedimento ou processo, inclusive os recursos, ressalvados apenas os casos para os quais a lei exige poderes especiais.
 
-**Art. 29** - São princípios institucionais da Defensoria Pú blica a unidade, a indivisibilidade, a impessoalidade e a autono mia funcional.
+**Art. 2º** - São princípios institucionais da Defensoria Pú blica a unidade, a indivisibilidade, a impessoalidade e a autono mia funcional.
 
-**Art. 39** - São funções institucionais da Defensoria Públi ca:
+**Art. 3º** - São funções institucionais da Defensoria Públi ca:
 
 I - promover, extrajudicialmente, a conciliação entre as partes, em conflito de interesse;
 
@@ -41,13 +41,13 @@ O Governador do Estado do Piauí FAÇO saber que o Poder Legislativo decreta e e
 
 ### TÍTULO I DAS DISPOSIÇÕES GERAIS
 
-**Art. 19** - A Defensoria Pública é instituição permanente, essencial à função jurisdicional do Estado, incumbindo-lhe, com fundamento na dignidade da pessoa humana, prestar integral e gra tuíta assistência jurídica judicial e extrajudicial, em todas as esferas administrativas e instâncias judiciais, àqueles que, na forma da lei, sejam considerados necessitados.
+**Art. 1º** - A Defensoria Pública é instituição permanente, essencial à função jurisdicional do Estado, incumbindo-lhe, com fundamento na dignidade da pessoa humana, prestar integral e gra tuíta assistência jurídica judicial e extrajudicial, em todas as esferas administrativas e instâncias judiciais, àqueles que, na forma da lei, sejam considerados necessitados.
 
 Parágrafo Único - A Defensoria Pública tem poderes para representar a parte em sede administrativa e judicial, cumprindo aos seus órgãos praticar todos os atos do procedimento ou do processo, inclusive os recursos, ressalvados apenas os casos para os quais a lei exige poderes especiais.
 
-**Art. 29** - São princípios institucionais da Defensoria Pú blica a unidade, a indivisibilidade, a impessoalidade e a autono mia funcional.
+**Art. 2º** - São princípios institucionais da Defensoria Pú blica a unidade, a indivisibilidade, a impessoalidade e a autono mia funcional.
 
-**Art. 39** - São funções institucionais da Defensoria Publi ca:
+**Art. 3º** - São funções institucionais da Defensoria Publi ca:
 
 I - promover, extrajudicialmente, a conciliação entre as partes, em conflito de interesse;
 
@@ -63,13 +63,13 @@ VI - atuar junto aos estabelecimentos policiais e penitenciários, visando asseg
 
 VII - assegurar aos seus assistidos, em processo judi - cial ou administrativo, e aos acusados em geral, o contraditório e ampla defesa, com os recursos e meios a ele inerentes.
 
-**Art. 49** - A Defensoria Pública tem por chefe o Procura - dor Geral da Defensoria Pública, indicado em lista tríplice apro vada por maioria simples de votos dos membros do Conselho Superior, dentre os integrantes da carreira, com no mínimo, 05 (cinco) anos de exercício no cargo, nomeado pelo Chefe do Poder Executivo, para mandato de dois (2) anos, vedada a recondução:
+**Art. 4º** - A Defensoria Pública tem por chefe o Procura - dor Geral da Defensoria Pública, indicado em lista tríplice apro vada por maioria simples de votos dos membros do Conselho Superior, dentre os integrantes da carreira, com no mínimo, 05 (cinco) anos de exercício no cargo, nomeado pelo Chefe do Poder Executivo, para mandato de dois (2) anos, vedada a recondução:
 
 **§ 19** - O Chefe do Poder Executivo, nos quinze (15) dias subsequentes ao recebimento da lista tríplice nomeará um dos indicados e lhe dará posse.
 
 **§ 29** - 0 Procurador Geral da Defensoria Pública terá prer rogativas e remuneração de Secretário de Estado, e será substituído, nos seus afastamentos e impedimentos, pelo Subprocurador' Geral, escolhido e nomeado na forma estabelecida nesta artigo.
 
-**Art. 59** - A Defensoria Pública elaborará sua proposta or çamentaria, dentro dos limites estabelecidos na respectiva lei de diretrizes orçamentárias.
+**Art. 5º** - A Defensoria Pública elaborará sua proposta or çamentaria, dentro dos limites estabelecidos na respectiva lei de diretrizes orçamentárias.
 
 ### TÍTULO II DA ORGANIZAÇÃO DA DEFENSORIA PÚBLICA
 

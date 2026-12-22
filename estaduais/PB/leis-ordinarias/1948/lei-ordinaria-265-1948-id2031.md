@@ -21,9 +21,9 @@ LEI N. 265 de 14 de DEZEMBRO de 194 8 Autoriza o Govêrno a cele brar contrato c
 
 O Governador do Estado da Paralba; Faço saber que o Poder Legislativo decreta • eu sanciono a seguinte Lei :
 
-**Art. 19** - Fica o Govêrno do Estado autorizado a celebrar contrato com a Prefeitura Municipal de Princesa Isabel, para a construçãoe instalação de dez (10) prédios escolares.
+**Art. 1º** - Fica o Govêrno do Estado autorizado a celebrar contrato com a Prefeitura Municipal de Princesa Isabel, para a construçãoe instalação de dez (10) prédios escolares.
 
-**Art. 22** - O contrato obedecerá às seguintes cláusulas :
+**Art. 2º** - O contrato obedecerá às seguintes cláusulas :
 
 I - Os prédios escolares deverão:
 
@@ -43,6 +43,6 @@ IV - O Estado entregará ao Município, logo após a assinatura do contrato, a v
 
 V - Na hipótese de não cumprir o Município de Princesa Isabel as cláusulas contratuais, no todo ou em parte, será rescindido o contrato, integral ou parcialmen - te, indenizando-se o Estado com suficientes descontos nas quotas por ele devidas ao Município referido.
 
-**Art. 39** - Fica o Govêrno do Estado autoriza do a abrir o crédito especial de cem mil cruzeiros C...... 100.000,00), no corrente exercício, ou no exercício de 1949, desde que não seja incluida no respectivo Orçamento, a ne - cessária dotação.
+**Art. 3º** - Fica o Govêrno do Estado autoriza do a abrir o crédito especial de cem mil cruzeiros C...... 100.000,00), no corrente exercício, ou no exercício de 1949, desde que não seja incluida no respectivo Orçamento, a ne - cessária dotação.
 
-**Art. 48** - Esta le1 entrará em vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraiba, em João Pessoa, 14 de dezembro de 1948; 60° da Proclamação da República. LPT/
+**Art. 4º** - Esta le1 entrará em vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraiba, em João Pessoa, 14 de dezembro de 1948; 60° da Proclamação da República. LPT/

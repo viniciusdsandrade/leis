@@ -25,9 +25,9 @@ O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e
 
 **Art. 2º** - Respeitados os critérios de identidade de categoria e/ou a equivalência de funções estabelecidos no parágrafo primeiro do artigo 73, da Constituição do Estado, os proventos dos inativos da Secreta ria do Tribunal de Justiça do Estado são reajustados nos mesmos percentuai aplicados aos funcionarios em atividades.
 
-**Art. 30** - Fica transformado em Procurador Juridico, Código TJ-PJ-500, o cargo isolado de provimento efetivo de Assessor de Câmara, integrante do Quadro Suplementar da Secretaria do Tribunal de Justiça do Estado, com a remuneração constante do Anexo XI, a esta Lei.
+**Art. 3º** - Fica transformado em Procurador Juridico, Código TJ-PJ-500, o cargo isolado de provimento efetivo de Assessor de Câmara, integrante do Quadro Suplementar da Secretaria do Tribunal de Justiça do Estado, com a remuneração constante do Anexo XI, a esta Lei.
 
-**Art. 40** - É reajustado em 100% (cem por cento) o valor de cada cota do Auxílio-Família. <
+**Art. 4º** - É reajustado em 100% (cem por cento) o valor de cada cota do Auxílio-Família. <
 
 TOUCADO NO D. OFICIAL ‡DIA DATA 10 25: 08 / 1988 GABINETE IV.L DO GOVERNADOR
 

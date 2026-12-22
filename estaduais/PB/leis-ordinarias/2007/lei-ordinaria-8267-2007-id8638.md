@@ -27,7 +27,7 @@ Fica instituído, no Estado da Paraíba, o ano de 2008 como o Ano Estadual da Me
 
 o GOVERNADOR DO ESTADO DA PARAíBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 10** Fica instituído, no Estado da ParaJba, o ano de 2008 como o Ano Estadual da Metrologia.
+**Art. 1º** Fica instituído, no Estado da ParaJba, o ano de 2008 como o Ano Estadual da Metrologia.
 
 **Art. 2°** Para fins de padronização, a administração pública, sempre que possível e de fo rma a não onerar o erário, deve citar, em suas correspondências e demais documentos, a frase: "2008 - Ano Estadual da Metrologia na Paraíba".
 

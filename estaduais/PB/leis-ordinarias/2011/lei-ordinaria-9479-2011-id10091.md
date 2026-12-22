@@ -27,7 +27,7 @@ o GOVERNADOR DO ESTADO DA PARAÍBA:
 
 Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 10** Ficam os supermercados, hipermercados lojas de departamentos e magazines, bem como, os situados no anterior de Shopping Centers, obrigados a disponibilizar aos consumidores em todas' as seções e setores, terminais de consulta de preços.
+**Art. 1º** Ficam os supermercados, hipermercados lojas de departamentos e magazines, bem como, os situados no anterior de Shopping Centers, obrigados a disponibilizar aos consumidores em todas' as seções e setores, terminais de consulta de preços.
 
 **Parágrafo único.** Os terminais deverão ser instalados em locais visíveis e de fácil de acesso.
 

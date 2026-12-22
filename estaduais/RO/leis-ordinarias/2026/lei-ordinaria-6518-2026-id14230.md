@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 6.518, de 31 de agosto de 2026
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 ; :Lea-ceo NA DiTEL. ;2,11 O t. 1 09 /n2o2C : ;::dts : 40 -•: Ja.,...0,02232020,9
 
 DO ESTADO DE RONDÓNIA A amiga do rondomense
@@ -83,11 +85,11 @@ ASSEMBLEIA LEGLSLATP/A DO ESTADO DE RONDÔNIA A amiga ao roncianionse
 
 **Art. 2°** Fica mantida a vigência da Lei n° 289, de 1990, e renovada a declaração da Astir como entidade de utilidade pública, de caráter assistencial, sem fins lucrativos, prestadora de serviço público complementar ao estado de Rondônia e ficam declarados como serviço público essencial os prestados pela Astir.
 
-**Art. 32** A eficácia da presente Lei fica condicionada à ratificação em assembleia extraordinária específica para tratar do tema.
+**Art. 3º** A eficácia da presente Lei fica condicionada à ratificação em assembleia extraordinária específica para tratar do tema.
 
-**Art. 49** A presente Lei somente produzirá os seus efeitos jurídicos e legais após a celebração do Termo de Parceria.
+**Art. 4º** A presente Lei somente produzirá os seus efeitos jurídicos e legais após a celebração do Termo de Parceria.
 
-**Art. 52** Esta Lei entra em vigor na data da sua publicação.
+**Art. 5º** Esta Lei entra em vigor na data da sua publicação.
 
 ASSEMBLEIA LEGISLATIVA, 31 de agosto de 2026.
 

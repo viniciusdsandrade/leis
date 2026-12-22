@@ -21,7 +21,7 @@ LEI N.° 4.126 Cria a Escola Estadual Agro técnica de Catolé do Rocha e outras
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art.18** - Fica criada a Escola Estadual Agro-técnica de Catolé do Rocha, destinada à formaçao integral do adolescente a nível de 2ª Grau, do setor primário con habili dade de Técnico em Agropecuária, objetivendo:
+**Art.1º** - Fica criada a Escola Estadual Agro-técnica de Catolé do Rocha, destinada à formaçao integral do adolescente a nível de 2ª Grau, do setor primário con habili dade de Técnico em Agropecuária, objetivendo:
 
 a) - proporcionar formação profissional através da vivência dos problemas resis de Agropecuária;
 
@@ -33,7 +33,7 @@ d) - desenvolver o espirito de colaboração e auxílio mutuos;
 
 e) - integrar o técnico no processo de desenvolvimento da região, levando-o a perceber a importância do seu trabalho.
 
-**Art.20** - Alén do curso regular, a Escola Esta dual Agrotécnica de Catolé do Rocha poderá desenvolver pro gramas de Educação Agrícola, que atendam às necessidades da região, podendo, inclusive, fazer funcionar o ensino de 1ª Grau, mediante aprovação do Conselho Estadual de Educação.
+**Art.2º** - Alén do curso regular, a Escola Esta dual Agrotécnica de Catolé do Rocha poderá desenvolver pro gramas de Educação Agrícola, que atendam às necessidades da região, podendo, inclusive, fazer funcionar o ensino de 1ª Grau, mediante aprovação do Conselho Estadual de Educação.
 
 **Art.3°** - A Escola Estadual Agrotécnica de Catolé do Rocha fica subordinada à Diretoria Adjunta de 29 Grau, e poderá ter sutonomia administrativa e financeira quando dispuser de - recursos para sua manutenção e regime jurídico definido em lei.
 

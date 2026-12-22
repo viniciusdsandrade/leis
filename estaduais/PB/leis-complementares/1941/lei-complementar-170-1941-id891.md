@@ -17,7 +17,7 @@ baixado_em: 2026-10-13
 
 ESTADO DA PARAÍBA Dores/70 de 25 de Junto de 1s4'1 204 e 214, § 12, do nº39, de 10 de Abril de 1940, que dispõe sc bre a Organização Judiciária e dá ou- O Interventor Federal: NO ESTADO DA PARAIBA, no uso das atribuições que lhe confere o art.6, nº IV, do Decreto-Lei n° 1.202, de 8 de Abril de 1939, e com aprovação do Presidente da República, INTERVENTORIA CEDERAL DECRETA:
 
-**Art. 19** - As promoções de juizes se farão, metade por mereci mento e metade por antiguidade, em cada série de quatro vagas que ocorrerem na entrância imediata.
+**Art. 1º** - As promoções de juizes se farão, metade por mereci mento e metade por antiguidade, em cada série de quatro vagas que ocorrerem na entrância imediata.
 
 **Parágrafo único** - Dentro de cada série de vagas o Tribunal de Apelação não está adstrito ao critério de indicações sucessivamente alternadas, contanto que o total dos preenchimentos em cada série obedeça à proporção de metade por merecimento e metade por antiguidade, conforme o disposto nêste artigo.
 
@@ -51,11 +51,11 @@ VIII - O tempo de serviço prestado à Justiça Eleitoral , desde que não conco
 
 **Art. 7º** - Aplica-se ao Procurador Geral do Estado o disposto no art. 21 do Código de Processo Civil.
 
-**Art. 89** - Quando houver acúmulo de serviço, poderá o Procu rador Geral convocar um dos Promotores da Capital, para auxilia-
+**Art. 8º** - Quando houver acúmulo de serviço, poderá o Procu rador Geral convocar um dos Promotores da Capital, para auxilia-
 
 lo no exercício das suas atribuições, em matéria criminal e durante o tempo estritamente necessário.
 
-**Art. 99** - Os promotores serão substituidos pelos adjuntos e éstes por promotor ad hoc nomeado pelo juiz; no afastamento do adjunto por mais de 15 dias, o juiz nomeará promotor substituto.
+**Art. 9º** - Os promotores serão substituidos pelos adjuntos e éstes por promotor ad hoc nomeado pelo juiz; no afastamento do adjunto por mais de 15 dias, o juiz nomeará promotor substituto.
 
 **§ 1º** - Nas comarcas de 3á entrância, os promotores serão substituidos pela ordem numérica, sendo que o último será substituido pelo primeiro; e estando todos impossibilitados de oficiar no caso, o juiz nomeará promotor ad hoc.
 

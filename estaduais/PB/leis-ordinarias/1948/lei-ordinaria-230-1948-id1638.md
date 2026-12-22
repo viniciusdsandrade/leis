@@ -21,7 +21,7 @@ LEI N. 230 de 29 de de 1948 NOVEMBRO Dispõe sobre o pessoal extranumerario.
 
 O Governador do Estado da Paraíba; Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei : CAPINNULO I Disposições Preliminares
 
-**Art. 18** - Além de funcionários, poderá haver, no serviço público estadual, pessoal extranumerário.
+**Art. 1º** - Além de funcionários, poderá haver, no serviço público estadual, pessoal extranumerário.
 
 **Art. 2º** - 0 pessoal extranumerário será sem - pre admitido a título precário para função determinada e salário fixo, respeitado o limite do crédito próprio.
 
@@ -41,15 +41,15 @@ Publicado no dia 1° de dezembro dorrente no DIÁRIO OFICIAL- Secretaria do Gove
 
 - 2 -
 
-**Art. 59** - qualquer ato, inclusivo o de dispensa relativo a pessoal extranumerário, só terá validade depois de publicado no órgão oficial.
+**Art. 5º** - qualquer ato, inclusivo o de dispensa relativo a pessoal extranumerário, só terá validade depois de publicado no órgão oficial.
 
-**Art. 68** - Aplicam-se ao extranumerário as dis - posições do Estatuto dos Funcionários Públicos Civis do Esta do, referentes aos deveres e ação disciplinar, independendo, potém, a dispensa, de inquérito administrativo.
+**Art. 6º** - Aplicam-se ao extranumerário as dis - posições do Estatuto dos Funcionários Públicos Civis do Esta do, referentes aos deveres e ação disciplinar, independendo, potém, a dispensa, de inquérito administrativo.
 
 **Art. 7º** - Nenhum extranumerário será admitido - sem prévia autorização do Governador do Estado em processo le gular encaminhado pelo Departamento do Serviço Público. CAPITULO II Contratado DO
 
-**Art. 88** - Contratado é o admitido, mediante con trato bilateral, para o desempenho de função reconhecidamente especializada e para a qual não haja servidor devidamente habilitado e disponível.
+**Art. 8º** - Contratado é o admitido, mediante con trato bilateral, para o desempenho de função reconhecidamente especializada e para a qual não haja servidor devidamente habilitado e disponível.
 
-**Art. 99** - Para a admissão do contratado o chefe de serviço que dispuser de crédito fará proposta, amplamente justificada, ao Secretário de Estado respectivo, o qual a en caminhará ao Departamento do Serviço Público, instruindo - a com os seguintes documentos exigidos do candidato :
+**Art. 9º** - Para a admissão do contratado o chefe de serviço que dispuser de crédito fará proposta, amplamente justificada, ao Secretário de Estado respectivo, o qual a en caminhará ao Departamento do Serviço Público, instruindo - a com os seguintes documentos exigidos do candidato :
 
 a) prova de capacidade técnica para a função ;
 

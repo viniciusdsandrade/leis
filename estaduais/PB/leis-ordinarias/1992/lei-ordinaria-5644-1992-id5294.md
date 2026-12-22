@@ -25,7 +25,7 @@ O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta 
 
 ~ o Poder Executivo autorizado a
 
-**Art. 10** - abrir crédito especial, no orçamento da Secretaria das Finanças, no valor de Cr$ 5.000.000.000,00 (cinco bilhões de cruzeiros), destinado a executar programas e projetos com vistas a reabertura do PARAIBAN - Banco do Estado da Paraíba S.A., mediante a adoção dos seguintes e principais procedimentos:
+**Art. 1º** - abrir crédito especial, no orçamento da Secretaria das Finanças, no valor de Cr$ 5.000.000.000,00 (cinco bilhões de cruzeiros), destinado a executar programas e projetos com vistas a reabertura do PARAIBAN - Banco do Estado da Paraíba S.A., mediante a adoção dos seguintes e principais procedimentos:
 
 I - Informatização do PARAIBANi
 
@@ -37,7 +37,7 @@ IV - Implementação de medidas conducentes à adoção de modelos bancários mo
 
 Parágrafo Onico - Os recursos a que se refere a pr~ sente Lei serão repassados ao Banco do Estado da Paraíba, como adiantamento, para efeito de subscrição de ações, em favor do acio nista Estado da Paraíba, nos futuros aumentos de capital, ou ainda, para compensação de seus débitos junto à referida instituição financeira.
 
-**Art. 29** - O Chefe do Poder Executivo, no prazo de 30 (trinta) dias, baixará os atos necessários à regulamentaçã desta Lei.
+**Art. 2º** - O Chefe do Poder Executivo, no prazo de 30 (trinta) dias, baixará os atos necessários à regulamentaçã desta Lei.
 
 CAE/nvs
 
@@ -45,6 +45,6 @@ CAE/nvs
 
 -2-
 
-Art. 3Q - Esta Lei entra em vigor na data de sua publicaçã o, revogadas as disposiçõ es em contrário .
+Art. 3º - Esta Lei entra em vigor na data de sua publicaçã o, revogadas as disposiçõ es em contrário .
 
 PALÃCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 28 de agosto de 1992; 104Q da Proclamaç ão da República.

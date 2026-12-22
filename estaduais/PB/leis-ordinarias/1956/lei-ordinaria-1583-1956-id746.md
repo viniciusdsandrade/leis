@@ -19,6 +19,6 @@ ESTADO DA PARAIBA ASSEMBLÉIA LEGISLATIVA João Pessoa, Pb. ISI N° 1.583, DE 7 
 
 O Presidente da Assembléia faz saber que o Poder Ia gislativo do Estado decreta e promulga a seguinte Leis
 
-**Art. 18** - Fica o Govêrno do Estado autorizado a abrir, pela Secretaria de Saúde e Assistência Social, o crédito especialde e 200.000,00 (duzentos mil cruzeiros), para custear as despesas com a instalação do Posto de Saude de Solanea, deste Estado.
+**Art. 1º** - Fica o Govêrno do Estado autorizado a abrir, pela Secretaria de Saúde e Assistência Social, o crédito especialde e 200.000,00 (duzentos mil cruzeiros), para custear as despesas com a instalação do Posto de Saude de Solanea, deste Estado.
 
-**Art. 28** - Esta Lei entrará en vigor na data de sua publicação, revogadas as disposições em contrario. 7 de liovembro de lo da Assebléia Legislativa do Estado da Parafa, Rome taman de Cap PRESIDENTE Celigenalssados 18 SECRETÁRIO 28 SECRETÁRIO
+**Art. 2º** - Esta Lei entrará en vigor na data de sua publicação, revogadas as disposições em contrario. 7 de liovembro de lo da Assebléia Legislativa do Estado da Parafa, Rome taman de Cap PRESIDENTE Celigenalssados 18 SECRETÁRIO 28 SECRETÁRIO

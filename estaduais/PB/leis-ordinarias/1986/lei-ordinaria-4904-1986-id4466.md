@@ -35,6 +35,6 @@ ESTADO DA PARAÍBA
 
 CASA DE EPITACIO PESSOA
 
-**Art. 49** - Esta Lei entrará em vigor na data
+**Art. 4º** - Esta Lei entrará em vigor na data
 
 sua publicação, revogadas as disposições em contrário. Paço da Assembleia Legislativa do Estado da Paraíba, em João Pessoa, 19 de dezembro de 1986. GONÇALVES SEVALDO DE QUEIROZ) PRESIZENTE (SEVERINO RAMALHO LEITE) 19 SECRETÁRIO (EFRAIM DE ARAUJO MORAIS) 29 SECRETÁRIO

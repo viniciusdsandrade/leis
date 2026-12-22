@@ -21,9 +21,9 @@ LEI N. 1.946, de 13 de Janeiro Reconhece de utilidade publica a Associaçao dos 
 
 O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta e eu sancio no a seguinte Lei:
 
-**Art. 12** - Fica reconhecida de utilidade pública a As - sociação dos Cronistas Esportivos da Paraíba, com séde provisória no prédio da Associação Paraibana de Imprensa, à Avenida Visconde de Pelotas, nº 149, nesta cidade.
+**Art. 1º** - Fica reconhecida de utilidade pública a As - sociação dos Cronistas Esportivos da Paraíba, com séde provisória no prédio da Associação Paraibana de Imprensa, à Avenida Visconde de Pelotas, nº 149, nesta cidade.
 
-**Art. 22** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pes - soa, 13 de Janeiro de 1959; 712 da Proclamação da Republica?
+**Art. 2º** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pes - soa, 13 de Janeiro de 1959; 712 da Proclamação da Republica?
 
 PUBLICADO NO I TESTA LA ' ef
 

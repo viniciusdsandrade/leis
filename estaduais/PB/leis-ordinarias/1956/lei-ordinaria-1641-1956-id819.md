@@ -23,10 +23,10 @@ O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta 
 
 Art. 1ª - Fica o Estado da Paralba, por inter médio do seu Govérno, autorizado a garantir o empréstimo de 0 .. 3.500.000,00 (três milhões e quinhentos mil cruzeiros) que a Pre feitura Municipal de Pianco pretende contrair com a Caixa Econô- mioa Federal dêste Estado, ou outro estabelecimente de crédito.
 
-**Art. 20** - O empréstimo se destina, exclusivamente, à instalação de energia e fôrça elétricas na cidade de P1 ancó, cuuforme estudos procedidos pela A.E.G., Companhia Sul-Ame ricana de Eletricidade.
+**Art. 2º** - O empréstimo se destina, exclusivamente, à instalação de energia e fôrça elétricas na cidade de P1 ancó, cuuforme estudos procedidos pela A.E.G., Companhia Sul-Ame ricana de Eletricidade.
 
 Art. 3e - Caso venha o Estado, como fiador, a pagar alguma das prestações, fioará sub-rogado no recebimento da metade das quotas do Imposto de Rendas que por lei foram atribui das à Prefeitura, até completo ressarcimento da quantia dispendi da -
 
-**Art. 48** - Revogam-se as disposições em contrario. Palácio do Govêrno do Estado da Paraiba, em João Pessoa, 21 de dezembro de 1956, 68º da Proclamação da República, Hario Aikii
+**Art. 4º** - Revogam-se as disposições em contrario. Palácio do Govêrno do Estado da Paraiba, em João Pessoa, 21 de dezembro de 1956, 68º da Proclamação da República, Hario Aikii
 
 PUBLICADA NO DIARIO OFICIAL DE 27-DEZEMBRO-1956. GABINETE CIVIL, 27-DEZEMBRO-1956.

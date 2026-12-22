@@ -23,19 +23,19 @@ Concede abono provisório aos servido res civis e militares, ativos e inativos d
 
 O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanc10no a seguinte Lei:
 
-**Art. 19** - t concedido, em caráter especial, aos servid~ res públicos - civis e militares, ativos e inativos - da Administração Direta do Poder Executivo, um abono no valor de CR$ 18.200,00 (dezoito mil e duzentos cruzeiros) •
+**Art. 1º** - t concedido, em caráter especial, aos servid~ res públicos - civis e militares, ativos e inativos - da Administração Direta do Poder Executivo, um abono no valor de CR$ 18.200,00 (dezoito mil e duzentos cruzeiros) •
 
-**Art. 29** - O benefício do artigo anterior é extensivo aos servidores das autarquias, dos órgãos de regime especial e das fundações instituídas ou mantidas pelo Estado.
+**Art. 2º** - O benefício do artigo anterior é extensivo aos servidores das autarquias, dos órgãos de regime especial e das fundações instituídas ou mantidas pelo Estado.
 
-**Art. 39** - Fica o Poder Executivo autorizado a estender o benefício de que trata o artigo 19 desta Lei àqueles que estiverem sub metidos ao regime de trabalho "pro-tempere", aos emergenciados e aos pe~
+**Art. 3º** - Fica o Poder Executivo autorizado a estender o benefício de que trata o artigo 19 desta Lei àqueles que estiverem sub metidos ao regime de trabalho "pro-tempere", aos emergenciados e aos pe~
 
 sionistas.
 
-**Art. 49** - O abono previsto nesta Lei não servirá de base-de-cálculo para a concessão de qualquer vantagem.
+**Art. 4º** - O abono previsto nesta Lei não servirá de base-de-cálculo para a concessão de qualquer vantagem.
 
-**Art. 59** - Esta Lei entra em vigor na data de sua publicação, retroagindo seus efeitos financeiros ao dia 19 de outubro de 1991.
+**Art. 5º** - Esta Lei entra em vigor na data de sua publicação, retroagindo seus efeitos financeiros ao dia 19 de outubro de 1991.
 
-**Art. 69** - Revogam-se as disposições em contrário.
+**Art. 6º** - Revogam-se as disposições em contrário.
 
 ~
 

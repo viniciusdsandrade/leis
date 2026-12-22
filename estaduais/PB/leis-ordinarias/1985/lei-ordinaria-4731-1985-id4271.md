@@ -21,11 +21,11 @@ LEI N.° 4.731 , de 17 de de 1985 setembro Altera o Parágrafo 29 do Art. 19 das
 
 O GOVERNADOR DO ESTADO DA PARAIBA I Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 18** - O parágrafo 29 do artigo 19 das Leis n° 4.623, de 31.08.84 e n° 4.686, de 14.02.85, passa a ter a seguin te redação: "§ 29 - o Órgão contratante fica autorizado a re nunciar à imunidade ao imposto de renda incidente sobre os juros e comissões decorrentes de empréstimo a realizar-se mediante as disposições da Resolução n° 63/67 do Banco Central e da Lei Fede ral n° 4.131/62ồại.
+**Art. 1º** - O parágrafo 29 do artigo 19 das Leis n° 4.623, de 31.08.84 e n° 4.686, de 14.02.85, passa a ter a seguin te redação: "§ 29 - o Órgão contratante fica autorizado a re nunciar à imunidade ao imposto de renda incidente sobre os juros e comissões decorrentes de empréstimo a realizar-se mediante as disposições da Resolução n° 63/67 do Banco Central e da Lei Fede ral n° 4.131/62ồại.
 
-**Art. 29** - Fica mantida a redação dos demais arti gos das Leis 4.623 e 4.686.
+**Art. 2º** - Fica mantida a redação dos demais arti gos das Leis 4.623 e 4.686.
 
-**Art. 39** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João de setembro de 1985; 979 da Proclamação da Repúbli Pessoa, 17 ca. mile Governador
+**Art. 3º** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João de setembro de 1985; 979 da Proclamação da Repúbli Pessoa, 17 ca. mile Governador
 
 PUBLICADO NO D. OFICIAL DITA DATA 09/1985 SECRETARIA DO GOVERNO
 

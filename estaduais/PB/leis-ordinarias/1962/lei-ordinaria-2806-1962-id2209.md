@@ -21,7 +21,7 @@ LEI N.° 2,806 Govêrno do Estado a Autoriza o elevar a subvenção da Escola No
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei :
 
-**Art. 12** - Fica o Govêrno do Estado autorizado a elevar para 0$60.000,00 (sesenta mil cruzeiros), a subvençao da Escola Normal "Padre Rolin", da cidade de Cajazeiras, concedida por lei anterior.
+**Art. 1º** - Fica o Govêrno do Estado autorizado a elevar para 0$60.000,00 (sesenta mil cruzeiros), a subvençao da Escola Normal "Padre Rolin", da cidade de Cajazeiras, concedida por lei anterior.
 
 **Art. 2°** - As despesas decorrentes da presente Lei, constará do Orçamento do Estado, para o exercício de 1962.
 

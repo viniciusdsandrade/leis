@@ -31,7 +31,7 @@ O GOVERNADOR DO ESTADO DA PARAÍBA:
 
 Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei :
 
-**Art. 10** Fica o Poder Executivo autorizado a doar à Prefeitura Municipal de Santa Luzia o imóvel situado na Praça Severino Cabral, nO 92, no Município de Santa Luzia, neste Estado, com 450,00 m 2 de área construída sobre terreno com 619,10 m2 de dimensão, o qual se limite, ao norte, com imóvel sem número; ao sul, com o imóvel de nO 106; a leste, com imóveis de terceiros c, a oeste, com a Praça Severino Cabral.
+**Art. 1º** Fica o Poder Executivo autorizado a doar à Prefeitura Municipal de Santa Luzia o imóvel situado na Praça Severino Cabral, nO 92, no Município de Santa Luzia, neste Estado, com 450,00 m 2 de área construída sobre terreno com 619,10 m2 de dimensão, o qual se limite, ao norte, com imóvel sem número; ao sul, com o imóvel de nO 106; a leste, com imóveis de terceiros c, a oeste, com a Praça Severino Cabral.
 
 Art. 2" O imóvel de que trata o aItigo anterior destina-se à instalação de Órgão Público Municipal.
 

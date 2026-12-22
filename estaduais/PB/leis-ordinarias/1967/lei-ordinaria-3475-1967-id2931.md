@@ -21,8 +21,8 @@ LEI N.° 3.475 , de 6 de de 19 67 julho Reconhece de utilidade pública a Socied
 
 O GOVERNADOR DO ESTADO DA PARAIBA I Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 18** - Fica reconhecida de utilidade pública a Sociedade de Froteção e Assistência à Matemidade e à Infância de Jacaraú, fundada em 26 de janeiro de 1966.
+**Art. 1º** - Fica reconhecida de utilidade pública a Sociedade de Froteção e Assistência à Matemidade e à Infância de Jacaraú, fundada em 26 de janeiro de 1966.
 
-**Art. 20** - Esta lei entrara em vigor na data de sua pu blicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pes - soa, 6 de julho de 1967; ano 790 da Proclamação da República.
+**Art. 2º** - Esta lei entrara em vigor na data de sua pu blicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pes - soa, 6 de julho de 1967; ano 790 da Proclamação da República.
 
 PUBLICAI DES / 726 +

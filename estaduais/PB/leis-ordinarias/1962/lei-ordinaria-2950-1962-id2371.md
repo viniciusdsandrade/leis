@@ -21,8 +21,8 @@ LEI N. °2,950, DE 4 DE DEZEMBRO DE 19 62% Autoriza concessao de pensao a D• M
 
 O Presidente da Assembléia faz saber que o Poder Legislativo do Estado decreta e promulga a seguinte Lei:
 
-**Art. 18** - Fios o Chefe do Executivo autorizado a conceder uma pensão neneal de 0$ 6.000,00 (sele mil eru - so1ron) & D. Maria En(lia Becorra Covalcanti, viúva do ex-cor vidor públieo, Lindolte Pererre Cavalcanti.
+**Art. 1º** - Fios o Chefe do Executivo autorizado a conceder uma pensão neneal de 0$ 6.000,00 (sele mil eru - so1ron) & D. Maria En(lia Becorra Covalcanti, viúva do ex-cor vidor públieo, Lindolte Pererre Cavalcanti.
 
-**Art. 28** - É aberto no presento exerefeio o crédito especial até a quantia de 0$ 24.000,00 (vinte • quatro mil ceuzeiros), destinado a ocorrer às despesas decorrentes da presente lei.
+**Art. 2º** - É aberto no presento exerefeio o crédito especial até a quantia de 0$ 24.000,00 (vinte • quatro mil ceuzeiros), destinado a ocorrer às despesas decorrentes da presente lei.
 
-**Art. 38** - A presente lai entrará em vigor n a deta de sua publicação, revogadas as disposições em contrário. Pago de Assembléia legialativa do Entado de Paraíba, en João Pessoa, 4 de desembro de 1962. PYBEIDENTE Inos: 2\* SECRETÁRIO
+**Art. 3º** - A presente lai entrará em vigor n a deta de sua publicação, revogadas as disposições em contrário. Pago de Assembléia legialativa do Entado de Paraíba, en João Pessoa, 4 de desembro de 1962. PYBEIDENTE Inos: 2\* SECRETÁRIO

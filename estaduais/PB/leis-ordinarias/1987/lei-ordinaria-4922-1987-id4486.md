@@ -21,8 +21,8 @@ LEI N.° 4.922 , de 16 de junho de 1987 Reconhece de utilidade pública a Associ
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 18** - Fica reconhecida de utilidade pública, a Associação dos Moradores do Distrito de Barra do Camaratuba, Munici pio de Mataraca, foro da Comarca de Mamanguape, conforme Estatuto publicado no Diário Oficial do dia 03 de dezembro de 1986.
+**Art. 1º** - Fica reconhecida de utilidade pública, a Associação dos Moradores do Distrito de Barra do Camaratuba, Munici pio de Mataraca, foro da Comarca de Mamanguape, conforme Estatuto publicado no Diário Oficial do dia 03 de dezembro de 1986.
 
-**Art. 29** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. PALACIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pes soa, 16 de junho de 1987; 999 da Proclamação da República. Sain Penit TARCISIO DE MIRANDA BURITY GOVERNADOR
+**Art. 2º** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. PALACIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pes soa, 16 de junho de 1987; 999 da Proclamação da República. Sain Penit TARCISIO DE MIRANDA BURITY GOVERNADOR
 
 PUBLICADO NO D. OFICIAL PATA 06/ 1^ 87 O GUARNE

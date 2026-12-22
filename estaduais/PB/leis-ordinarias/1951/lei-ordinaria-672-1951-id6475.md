@@ -19,10 +19,10 @@ GOVÊRNO DA PARAÍBA
 
 LEI N. 672, de 19 de dezembro de 19 51. Concede subvenção à "Associ- açao\_dos ex-Combatentes do Brasil", Secçao da Paraiba. o VICO Governador do Estado da Paraíba, Faço saber que o Pader Legislativo decreta e eu sanciono a seguinte Lei :
 
-**Art. 10** - É concedida à "Associação dos ex-Comba tentes do Brasil", Secção da Paraíba, a subvenção anual de ... $ 6.000,00 (seis mil cruzeiros), que será paga em prestações mensais de @ 500,00 (quinhentos cruzeiros).
+**Art. 1º** - É concedida à "Associação dos ex-Comba tentes do Brasil", Secção da Paraíba, a subvenção anual de ... $ 6.000,00 (seis mil cruzeiros), que será paga em prestações mensais de @ 500,00 (quinhentos cruzeiros).
 
-**Art. 22** - Fica o Poder Executivo autorizado a g brir o crédito especial de igual valor, para atendimento da des pesa no proximo exercício.
+**Art. 2º** - Fica o Poder Executivo autorizado a g brir o crédito especial de igual valor, para atendimento da des pesa no proximo exercício.
 
-**Art. 39** - A subvenção de que trata esta Lei f1- gurará nos futuros orçamentos, revogadas as disposições em con trário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 19 de dezembro de 1 951; 630 da Proclamação da Repúbl1 ca - João tenena se tima Dia Mapa
+**Art. 3º** - A subvenção de que trata esta Lei f1- gurará nos futuros orçamentos, revogadas as disposições em con trário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 19 de dezembro de 1 951; 630 da Proclamação da Repúbl1 ca - João tenena se tima Dia Mapa
 
 Publioada no DIARIO OFICIAL desta data. SECRETAHIA DO GOVERNO, 80-Dezembro-1951

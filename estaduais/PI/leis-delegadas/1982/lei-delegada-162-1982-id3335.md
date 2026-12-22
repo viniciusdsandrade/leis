@@ -19,9 +19,9 @@ LEI-DETECADA / 62 DE 28 DE fillo DE 1982 LEX N.° Reestrutura a Empresa de Turis
 
 O Governador do Estado do Piauí БA@OXXbик хх xx ×Rudex xkepixaxive×«вонк хаХЕи хакіокихохх хох no uso de suas atribuições legais, com fundamento no disposto no caput do art. 21 da Constituição Estadual e na Resolução n° 143, de 22.01.82, da Assembléia Legislativa do Estado, faz promulgar a seguinte Lei-Dele gada: CAPITULO I DA FINALIDADE E ATRIBUIÇÕES
 
-**Art. 19** - A Empresa de Turismo do Piauí - PIEMTUR, instituí da nos termos da Lei nº 3.077, de 28.06.71 e transformada em empresa pública, na forma da Lei n° 3.782, de 03 de dezembro de 1980, vinculada à Secretaria de Indústria e Comércio do Estado do Piauí, tem por ob jetivo a execução da Política Estadual de Turismo.
+**Art. 1º** - A Empresa de Turismo do Piauí - PIEMTUR, instituí da nos termos da Lei nº 3.077, de 28.06.71 e transformada em empresa pública, na forma da Lei n° 3.782, de 03 de dezembro de 1980, vinculada à Secretaria de Indústria e Comércio do Estado do Piauí, tem por ob jetivo a execução da Política Estadual de Turismo.
 
-**Art. 29** - São atribuições da EMPRESA DE TURISMO DO PIAUI - PIEMTUR: - executar a política Estadual de Turismo;
+**Art. 2º** - São atribuições da EMPRESA DE TURISMO DO PIAUI - PIEMTUR: - executar a política Estadual de Turismo;
 
 II - realizar a promoção e a divulgação turística do Estado do Piauí;
 
@@ -33,7 +33,7 @@ LEI-DETECADA / 62 DE 28 DE fillo DE 1982 LEX N.° Reestrutura a Empresa de Turis
 
 O Governador do Estado do Piauí БA@OXXbик хх xx ×Rudex xkepixaxive×«вонк хаХЕи хакіокихохх хох no uso de suas atribuições legais, com fundamento no disposto no caput do art. 21 da Constituição Estadual e na Resolução n° 143, de 22.01.82, da Assembléia Legislativa do Estado, faz promulgar a seguinte Lei-Dele gada: CAPITULO I DA FINALIDADE E ATRIBUIÇÕES
 
-**Art. 19** - A Empresa de Turismo do Piauí - PIEMTUR, instituí da nos termos da Lei nº 3.077, de 28.06.71 e transformada em empresa pública, na forma da Lei n° 3.782, de 03 de dezembro de 1980, vinculada à Secretaria de Indústria e Comércio do Estado do Piauí, tem por ob jetivo a execução da Política Estadual de Turismo.
+**Art. 1º** - A Empresa de Turismo do Piauí - PIEMTUR, instituí da nos termos da Lei nº 3.077, de 28.06.71 e transformada em empresa pública, na forma da Lei n° 3.782, de 03 de dezembro de 1980, vinculada à Secretaria de Indústria e Comércio do Estado do Piauí, tem por ob jetivo a execução da Política Estadual de Turismo.
 
 **Art. 29** - São atribuições da EMPRESA DE TURISMO DO PIAUI - PIEMTUR: - executar a política Estadual de Turismo;
 

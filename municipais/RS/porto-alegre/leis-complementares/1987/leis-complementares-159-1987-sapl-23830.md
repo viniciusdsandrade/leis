@@ -12,7 +12,7 @@ versao_texto: "texto integral anexado no SAPL municipal; Processo 5380853808/198
 fonte: "https://legislacao.portoalegre.rs.gov.br/norma/23830"
 fonte_texto: "https://legislacao.portoalegre.rs.gov.br/media/sapl/public/normajuridica/sirel/LC%20159.pdf"
 sha256_fonte: "50e5f3ab9ec7035efbbc47c66eef5844fd981ce660476be21e03f49147e2f958"
-sha256_texto: "6a74ffe09e9b6ae6403017004bbe5e252616ab0fe8def7e8b29c966ae3fd5dff"
+sha256_texto: "9ee055a1cd51875adfb853e3a00075ef1def6a674ff76274fae6562fe9357efa"
 baixado_em: "2026-12-22"
 ---
 
@@ -58,21 +58,21 @@ V - de resultados operacionais proprios.
 
 **Parágrafo único** - Integram a reserva de índice construtivo, a que se refere o artigo 170 da Lei Complementar nQ 43,de 21 de julho de 1979, alienável na forma desta Lei, as áreas vinculadas aos recuos viários, às vias constantes do esquema viário es tabelecido pelo traçado do Plano Diretor de Desenvolvimento Urbano e aos equipamentos urbanos referidos no parágrafo único, inciso 11, do artigo 139, daquela Lei, adquiridas pelo Município, a partir de 30 de dezembro de 1959, com recursos que não sejam provenientes da alienação da faculdade-de construir a elas relativa, excetuadas as áreas públicas geradas em processos de parcelamento do solo.
 
-Art. 4Q - A aplicação da reserva de índice construti vo adquirida do Município, nas hipóteses previstas no art. 3Q, in ciso 11, letra "c", e seu parágrafo único, far-se-á na forma do Pl;: no de Distribuição aprovado pela Câmara Municipal.
+Art. 4º - A aplicação da reserva de índice construti vo adquirida do Município, nas hipóteses previstas no art. 3Q, in ciso 11, letra "c", e seu parágrafo único, far-se-á na forma do Pl;: no de Distribuição aprovado pela Câmara Municipal.
 
-Art. 5Q - Da aplicação da reserva de índice construtivo adquirida do Município não poderá resultar, para qualquer im~ vel, aproveitamento superior ao dobro daquele vigorante na respectiva Unidade Territorial de Planejamento, observado, em qualquer hipótese, um índice máximo igual a 3 (três), garantido até este li mite o disposto no p~rágrafo único do art. 171 da Lei Complementa; nQ 43, de 21 de julho de 1979.
+Art. 5º - Da aplicação da reserva de índice construtivo adquirida do Município não poderá resultar, para qualquer im~ vel, aproveitamento superior ao dobro daquele vigorante na respectiva Unidade Territorial de Planejamento, observado, em qualquer hipótese, um índice máximo igual a 3 (três), garantido até este li mite o disposto no p~rágrafo único do art. 171 da Lei Complementa; nQ 43, de 21 de julho de 1979.
 
 **Parágrafo único** - Aplicam-se às edificações referi Q das neste artigo as disposições da Lei Complementar n 43, de 21 de julho de 1979, relativas ao aumento da taxa de ocupação e da áltura, por decorrência da aplicação da reserva de índice constru- ~ivo. I
 
-**Art. 62** - Dos recursos provenientes da alienação da reserva de indice construtivo, observado o disposto no arte 170, inciso 11, da Lei Complementar n2 43, de 21 de julho de 1979, fic~ rá obrigatoriamente, vinculado um percentual de cinqüenta por cento (50%) à aquisição de áreas, destinando-se o restante ao atendimento dos objetivos postos no arte 22 desta Lei Complementar.
+**Art. 6º** - Dos recursos provenientes da alienação da reserva de indice construtivo, observado o disposto no arte 170, inciso 11, da Lei Complementar n2 43, de 21 de julho de 1979, fic~ rá obrigatoriamente, vinculado um percentual de cinqüenta por cento (50%) à aquisição de áreas, destinando-se o restante ao atendimento dos objetivos postos no arte 22 desta Lei Complementar.
 
-**Art. 72** - A aprovação de estudo de viabilidade destinado à aplicação do potencial construtivo adquirido do Município, na forma desta Lei Complementar, deverá ser requerida no prazo de doze (12) meses a partir do registro da transação no órgão competente, e as respectivas edificações deverão estar concluídas no prazo de cinco (5) anos, contados da mesma data.
+**Art. 7º** - A aprovação de estudo de viabilidade destinado à aplicação do potencial construtivo adquirido do Município, na forma desta Lei Complementar, deverá ser requerida no prazo de doze (12) meses a partir do registro da transação no órgão competente, e as respectivas edificações deverão estar concluídas no prazo de cinco (5) anos, contados da mesma data.
 
 **Parágrafo único** - A inobservância dos prazos a que se refere este artigo importará:
 
 I - quanto ao requerimento de aprovação do estudo de viabilidade, a reversão ao patrimônio municipal do potencial construtivo alienado, mediante devolução de cinqüenta por cento (50%) do preço pago, corrigido na forma da lei; 11 - quanto à conclusão das edificações, a aplicação de uma multa mensal de 'até cem (100) Unidades de Referência Padrão (URPs) do Município, ou, à escolha deste, ouvido previamente o Conselho Municipal do Plano Diretor de Desenvolvimento Urbano, a reversão da respectiva reserva de indice ao patrimônio munici- ~~ paI, mediante devolução do preço pago, corrigido na forma da lei.
 
-**Art. 82** - O procedimento para alienação da reserva de lndice construtivo, nas hipóteses previstas na presente Lei Com plementar, observará as seguintes normas gerais:
+**Art. 8º** - O procedimento para alienação da reserva de lndice construtivo, nas hipóteses previstas na presente Lei Com plementar, observará as seguintes normas gerais:
 
 I - determinação, através de Lei anual, do montante da reserva de índices a ser alienado, com aprovação do respectivo Plano de Distribuição e do Plano de Aplicação dos correspondentes recursos, observado o disposto no artigo 62; 11 - instituição do processo licitatório para a alienação da quantidade nunca inferiGr a cinqüenta por cento (50%) do montante da reserva, com avaliação prévia para efeito da fixação do preço base da licitação; . , r
 

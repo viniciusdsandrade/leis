@@ -33,7 +33,7 @@ III - aperfeiçoamento do seu quadro de pessoal;
 
 IV - implantação de rotinas e modelos bancários modernos e racionalizados.
 
-Art. 2Q - Compete à Secretaria das Finanças as aquisições de bens e contratação de serviços necessários ao atendimento dos itens mencionados no artigo anterior.
+Art. 2º - Compete à Secretaria das Finanças as aquisições de bens e contratação de serviços necessários ao atendimento dos itens mencionados no artigo anterior.
 
 Art. JQ - Os equipamentos adquiridos através dos recursos do crédito especial de que trata esta Lei serão cedidos em regime de comodato ao PARAIBAN, enquanto perdurar o atual processo de liquidação extra-judicial, incorporando-se definitivamen te ao patrimônio do Banco, após a sua reabertura definitiva.
 
@@ -43,9 +43,9 @@ CAE/nvs ftnL'ICADO NO D. OFICIAL T'"j'l';\ D"\TA
 
 -2-
 
-**Art. 40** - Esta Lei entra em vigor na data de sua publicação.
+**Art. 4º** - Esta Lei entra em vigor na data de sua publicação.
 
-**Art. 50** - Revogam-se as disposições em con trário, especialmente a Lei no 5.644, de 28.08.1992.
+**Art. 5º** - Revogam-se as disposições em con trário, especialmente a Lei no 5.644, de 28.08.1992.
 
 PALÃCIO DO GOVERNO DO ESTADO DA PARA!BA,em João Pessoa, 16 de novembro de 1992; 1040 da Proclamação da República.
 

@@ -23,9 +23,9 @@ Reconhece de Utilidade Pública a Associação de Desenvolv imento Comunitário 
 
 O GOVERNA DOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanc10no a seguinte Lei:
 
-**Art. 19** - Fica reconhecid a de Utilidade Pública a Associação de Desenvolv imento Comunitár io de Pernambuqu inho-ASDE SCOPE, com sede e foro no Município de Itabaiana- Pb.
+**Art. 1º** - Fica reconhecid a de Utilidade Pública a Associação de Desenvolv imento Comunitár io de Pernambuqu inho-ASDE SCOPE, com sede e foro no Município de Itabaiana- Pb.
 
-**Art. 29** - Esta Lei entrará em vigor na data de sua publicaçã o, revogadas as disposiçõ es em contrário .
+**Art. 2º** - Esta Lei entrará em vigor na data de sua publicaçã o, revogadas as disposiçõ es em contrário .
 
 PALÃCIO DO GOVERNO DO ESTADO DA PARAfBA, em João Pessoa, 07 de outubro de 1991; 1039 da Proclamaç ão da República .
 

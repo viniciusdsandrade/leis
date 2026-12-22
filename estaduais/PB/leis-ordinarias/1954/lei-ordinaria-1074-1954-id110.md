@@ -21,8 +21,8 @@ LEI N. 1.074, de 12 de novembro de 1954 Inclui dispositivo na Lei nº 952, de 5 
 
 O Governador do Estado da Paraíba; Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 18** - Fica o artigo 203, da le1 n° 952, de 5 de novembro de 1953, acrescido do seguinte parágrafo: "O funcionario que permanecer na atividade, a- pos atingir o limite legal da aposentadoria facultati tiva, perceberá um adicional de 20% (vinte por cento) sôbre os seus vencimentos, perdendo, entretanto, ao a posentar-se, o direito à vantagem concedida pelo ítem II, do art. 210, da referida LelẠạồạ
+**Art. 1º** - Fica o artigo 203, da le1 n° 952, de 5 de novembro de 1953, acrescido do seguinte parágrafo: "O funcionario que permanecer na atividade, a- pos atingir o limite legal da aposentadoria facultati tiva, perceberá um adicional de 20% (vinte por cento) sôbre os seus vencimentos, perdendo, entretanto, ao a posentar-se, o direito à vantagem concedida pelo ítem II, do art. 210, da referida LelẠạồạ
 
-**Art. 20** - Esta Lei entrara em vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em Jo ao Pessoa, 12 de novembro de 1954; 660 da Proclamação da Repúbl1- ca• - Dinilacafe раній апр aunatio ()
+**Art. 2º** - Esta Lei entrara em vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em Jo ao Pessoa, 12 de novembro de 1954; 660 da Proclamação da Repúbl1- ca• - Dinilacafe раній апр aunatio ()
 
 Publicado no DIÁRIO OFICIAL desta data. GABINETE CIVIL DO GOVERNADOR, 18.11.1954 SECRETÁRIO DO GOVÊRNO

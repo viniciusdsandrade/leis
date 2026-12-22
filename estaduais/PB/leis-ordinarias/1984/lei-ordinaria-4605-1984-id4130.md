@@ -21,8 +21,8 @@ LEI N.° 4.605 de 1984 junho Reconhece de Utilidade Pública a SOCIEDADE DE HEMO
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 10** - Fica reconhecida de Utilidade Pública a So ciedade dos Hemofílicos de Estado da Paraíba, localizada nesta Capital.
+**Art. 1º** - Fica reconhecida de Utilidade Pública a So ciedade dos Hemofílicos de Estado da Paraíba, localizada nesta Capital.
 
-**Art. 20** - Esta Lei entrarã em vigor na data de sua pu blicação, revogadas as disposições em contrário. PALACIO DO GOVERNO DO ESTADO DA PARAIBA, em João Pes. soa, 27 de junho de 1984: 960 da Proclamação da República. DA SILVA JONIOR DOSE CARLOS GOVERNADOR EM EXERCICIO Luiz Silvio Ramalho Secretario do Interior e Justiça
+**Art. 2º** - Esta Lei entrarã em vigor na data de sua pu blicação, revogadas as disposições em contrário. PALACIO DO GOVERNO DO ESTADO DA PARAIBA, em João Pes. soa, 27 de junho de 1984: 960 da Proclamação da República. DA SILVA JONIOR DOSE CARLOS GOVERNADOR EM EXERCICIO Luiz Silvio Ramalho Secretario do Interior e Justiça
 
 PUBLICADO NO D. OFICIAL DESTA DATA Em 28... \_/ 19\_84

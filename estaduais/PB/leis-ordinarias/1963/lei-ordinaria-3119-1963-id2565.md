@@ -21,9 +21,9 @@ LEI N. 3.119 , de 12 de de 19 63 dezembro Autoriza o Govêrno do Eg tado a const
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 10** - Fica o Poder Executivo autorizado a cons truir campo de pouso na cidade de Itaporanga,
+**Art. 1º** - Fica o Poder Executivo autorizado a cons truir campo de pouso na cidade de Itaporanga,
 
-**Art. 29** - 0 Govêrno do Estado está autorizado a abrir um crédito especial até à importância de ($ 3.000.000,00 (... três milhões de cruzeiros), através da Secretaria da Viação e 0 - bras Públicas, para fazer face às despesas da referida obra.
+**Art. 2º** - 0 Govêrno do Estado está autorizado a abrir um crédito especial até à importância de ($ 3.000.000,00 (... três milhões de cruzeiros), através da Secretaria da Viação e 0 - bras Públicas, para fazer face às despesas da referida obra.
 
 **Art. 3º** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, en João Pessoa, 12 de dezembro de 1963; 75ª da/Proclamação da Repúbl1ca..
 

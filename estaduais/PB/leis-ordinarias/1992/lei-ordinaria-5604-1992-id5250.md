@@ -23,11 +23,11 @@ Autoriza o Poder Executivo a conceder PENSÃO ESPECIAL, e dá outras providênci
 
 O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 12** - Fica o Poder Executivo autorizado a conceder PENSÃO ESPECIAL, de Cr$ 1.300.000,00 (hum milhão e trezentos mil cruzeiros) mensais ao Dr. SABINIANO MAIA, servidor aposentado do Departamento de Estradas de Rodagem do Estado da Paraíba.
+**Art. 1º** - Fica o Poder Executivo autorizado a conceder PENSÃO ESPECIAL, de Cr$ 1.300.000,00 (hum milhão e trezentos mil cruzeiros) mensais ao Dr. SABINIANO MAIA, servidor aposentado do Departamento de Estradas de Rodagem do Estado da Paraíba.
 
-**Art. 22** - O benefício ora instituído será reajustado por ocasião da revisão geral dos vencimentos dos servidores estaduais.
+**Art. 2º** - O benefício ora instituído será reajustado por ocasião da revisão geral dos vencimentos dos servidores estaduais.
 
-**Art. 32** - Esta Lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
+**Art. 3º** - Esta Lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
 
 PALÃCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 11 de junho de 1992; 1042 da Proclamação da República.
 

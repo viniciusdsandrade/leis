@@ -21,10 +21,10 @@ LEI N° 196, DE 9 DE NOVEMBRO DE 1948 Autoriza o Poder Executivo a mandar constr
 
 O Presidente da Assembléia faz saber que o Poder Legislativo do Estado decreta e promulga a seguinte Lei;
 
-**Art. 18** - Fica o Poder Executivo autorizado a mandar construir dois grupos escolares, um na vila de Nhandú, município de Pombal e outro no povoado de Riacho de Cavalos, município de Catolé do Rocha.
+**Art. 1º** - Fica o Poder Executivo autorizado a mandar construir dois grupos escolares, um na vila de Nhandú, município de Pombal e outro no povoado de Riacho de Cavalos, município de Catolé do Rocha.
 
-**Art. 28** - Para atender às despesas de que trata a presente Lei, fica o Governador do Estado autorizado a abrir o crédito especial de trezentos mil cruzeiros ........ (฿$ 300.000,00).
+**Art. 2º** - Para atender às despesas de que trata a presente Lei, fica o Governador do Estado autorizado a abrir o crédito especial de trezentos mil cruzeiros ........ (฿$ 300.000,00).
 
-**Art. 30** - Revogam-se as disposições em contrário. Paço da Assembléia Legislativa do Estado da Pa raíba, em 9 de Novembro de 1948. Най Аванивал PRESIDENTE / 10 SECRETARI сонна ласатя 20 SECRETARIO
+**Art. 3º** - Revogam-se as disposições em contrário. Paço da Assembléia Legislativa do Estado da Pa raíba, em 9 de Novembro de 1948. Най Аванивал PRESIDENTE / 10 SECRETARI сонна ласатя 20 SECRETARIO
 
 PUBLICADA Do Diário OPLalal do dia de novembro corrente- SSCRETARIA DA ASSENILELA LEOISLATIYAZ de povoatero de 1948. 1° sacrotarioś

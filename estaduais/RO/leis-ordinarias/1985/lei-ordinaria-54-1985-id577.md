@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 54, de 24 de setembro de 1985
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 GOVERNO DO ESTADO DE RONDÔNIA r' GOVERNADORIA
 
 LEI N? 54 f DE 24 DE SETEMBRO DE 1985.
@@ -21,11 +23,11 @@ Declara de utilidade pú blica a Associação dos Servi dores Públicos do Estad
 
 i '&??•' 0 GOVERNADOR DO ESTADO DE RONDÔNIA, faço saber que a Assembléia Legislativa decreta e eu sanciono a se guinte Lei:
 
-**Art. 19** - Fica declarada de utili^ dade pública, a Associação dos Servidores Públicos do Estado de Ron dônia - ASPRON, com sede em Porto Velho.
+**Art. 1º** - Fica declarada de utili^ dade pública, a Associação dos Servidores Públicos do Estado de Ron dônia - ASPRON, com sede em Porto Velho.
 
-**Art. 29** - Esta Lei entra em vigor na data de sua publicação
+**Art. 2º** - Esta Lei entra em vigor na data de sua publicação
 
-**Art. 39** - Revogam-se as disposi - ções em contrario
+**Art. 3º** - Revogam-se as disposi - ções em contrario
 
 • Porto Velho, 24 de setembro de 1985,
 

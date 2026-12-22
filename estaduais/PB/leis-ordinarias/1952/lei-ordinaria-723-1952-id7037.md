@@ -21,7 +21,7 @@ Art. 2ª - O superintendente do Ensino Normal tem por atribuições a fiscaliza�
 
 **Art. 3º** - O Superintendente do Ensino Normal terá direito, quardo em viagem ro desempenho das suas atribuições , a diária de C$ 50,00 (cinquenta cruzeiros).
 
-**Art. 48** - É o Govêrro do Estado autorizado a abrir o crédito que se fizer necessário à execução da presente lei.
+**Art. 4º** - É o Govêrro do Estado autorizado a abrir o crédito que se fizer necessário à execução da presente lei.
 
 **Art. 5º** - Revogam-se as disposições em contrá rio. Palácio do Governo do Estado da Paraíba, em João Pessoa, 4 de janeiro de 1952; 64º da Proclamação da República.
 

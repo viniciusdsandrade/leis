@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 237, de 14 de agosto de 1989
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
 
 LEI N2 237 , DE 14 DE AGOSTO DE 1989.
@@ -35,11 +37,11 @@ servidores de Poder Judiciário de Estado de Rondônia, um reajuste sa larial de
 
 outro também, de 10% (dez por cento), a partir de l2 de junho de 1989".
 
-**Art. 22** - Esta Lei entra em: vigor na data
+**Art. 2º** - Esta Lei entra em: vigor na data
 
 de sua publicação.
 
-**Art. 32** - Revogam-se as disposições em cen
+**Art. 3º** - Revogam-se as disposições em cen
 
 trário.
 

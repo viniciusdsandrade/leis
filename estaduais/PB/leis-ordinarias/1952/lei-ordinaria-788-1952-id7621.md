@@ -21,6 +21,6 @@ LEI Nº 788 de 2 de outubro de 1952 Abre à Secretaria de Educação e Saúde o 
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 12** - É aberto à Secretaria de Educação e Saúde, o crédito especial de G$ 916.786,40 (novecentos e dezesseis mil, setecentos e oitenta e seis cruzeiros e quarenta centavos), destinado à liquidaçao do débito contraído pelo Estado com Phillips do Brasil $/A, decorrente da reinstalaçao da Rádio Tabajara da Paraíba, P.A.I.-4.
+**Art. 1º** - É aberto à Secretaria de Educação e Saúde, o crédito especial de G$ 916.786,40 (novecentos e dezesseis mil, setecentos e oitenta e seis cruzeiros e quarenta centavos), destinado à liquidaçao do débito contraído pelo Estado com Phillips do Brasil $/A, decorrente da reinstalaçao da Rádio Tabajara da Paraíba, P.A.I.-4.
 
-**Art. 28** - O crédito ora aberto terá a vigencia de do is exercícios, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pes soa, 2 de outubro de 1952; 64º da Proclamação da República. JOSÉ AMÉRICO José ledeiros ñoss Jurous (Publicada no "Diário Oficial" de 4.10.52). """."......
+**Art. 2º** - O crédito ora aberto terá a vigencia de do is exercícios, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pes soa, 2 de outubro de 1952; 64º da Proclamação da República. JOSÉ AMÉRICO José ledeiros ñoss Jurous (Publicada no "Diário Oficial" de 4.10.52). """."......

@@ -21,7 +21,7 @@ Lei n. 94 Reorganiza o Grupo Ocupacional Fisco- Tributação-Arrecadação, da S
 
 O GOVERNADOR DO ESTADO DO PIAUÍ No uso de suas atribuições legais e com fundamento no Ato Institucional n° 8, de 02 de abril de 1969 e Resolução nº 118, de 21 de março de 1973, da Assem bléia Legislativa do Estado, faz promulgar a seguinte Lei Delegada:
 
-**Art. 19** - O Grupo Ocupacional Fisco/Tributação/Arrecadação, da Se - cretaria da Fazenda, passa a ser composto das seguintes Séries de Classes:
+**Art. 1º** - O Grupo Ocupacional Fisco/Tributação/Arrecadação, da Se - cretaria da Fazenda, passa a ser composto das seguintes Séries de Classes:
 
 a) Agente Fiscal dos Tributos Estaduais
 
@@ -35,7 +35,7 @@ e) Vigilante da Fazenda
 
 f) Auxiliar de Serviços da Fazenda
 
-**Art. 29** - Os ocupantes das Série de Classes constantes do art. 19 terão remuneração definida no Anexo I, parte integrante desta lei, com exece- ção da Série de Classes Agente Fiscal dos Tributos Estaduais, criada pela Lei n° 3.123/71.
+**Art. 2º** - Os ocupantes das Série de Classes constantes do art. 19 terão remuneração definida no Anexo I, parte integrante desta lei, com exece- ção da Série de Classes Agente Fiscal dos Tributos Estaduais, criada pela Lei n° 3.123/71.
 
 Delegach
 
@@ -43,7 +43,7 @@ Lei n. 94 de 20 de pulo de 1973 Reorganiza o Grupo Ocupacional Fisco- Tributaç�
 
 O GOVERNADOR DO ESTADO DO PIAUÍ No uso de suas atribuições legais e com fundamento no Ato Institucional n° 8, de 02 de abril de 1969 e Resolução n° 118, de 21 de março de 1973, da Assem bléia Legislativa do Estado, faz promulgar a seguinte Lei Delegada:
 
-**Art. 19** - O Grupo Ocupacional Fisco/Tributação/Arrecadação, da Se - cretaria da Fazenda, passa a ser composto das seguintes Séries de Classes:
+**Art. 1º** - O Grupo Ocupacional Fisco/Tributação/Arrecadação, da Se - cretaria da Fazenda, passa a ser composto das seguintes Séries de Classes:
 
 a) Agente Fiscal dos Tributos Estaduais
 
@@ -57,7 +57,7 @@ e) Vigilante da Fazenda
 
 f) Auxiliar de Serviços da Fazenda
 
-**Art. 29** - Os ocupantes das Série de Classes constantes do art.
+**Art. 2º** - Os ocupantes das Série de Classes constantes do art.
 
 terão remuneração definida no Anexo I, parte integrante desta lei, com execer ção da Série de Classes Agente Fiscal dos Tributos Estaduais, criada pela Lei n° 3.123/71.
 
@@ -79,7 +79,7 @@ terão remuneração definida no Anexo I, parte integrante desta lei, com execer
 
 te artigo.
 
-**Art. 49** - O concurso é obrigatório para os funcionários não es táveis, facultando-se para os estáveis e efetivos.
+**Art. 4º** - O concurso é obrigatório para os funcionários não es táveis, facultando-se para os estáveis e efetivos.
 
 **§ 19** - Os funcionários estáveis que não se submeterem ao \_con curso ou não lograrem aprovação, serão transpostos para a Classe D da sé rie de classes imediatamente inferior à de sua clientela obrigatória, sen do cliente obrigatórios da última Série de Classes, serão transpostos pa ra a Classe D, da mesma Série.
 

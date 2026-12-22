@@ -23,19 +23,19 @@ Reajusta vencimentos, salários e gratificações dos servidores das Fundações
 
 O GOVERNADOR DO ESTADO DA PARAÍBA: Fa~·o saber que o Poder Legislativo decreta e cu ~anc1ono a seguinte Lei:
 
-**Art. 19** - Os valores dos vencimentos, salários e gr~ tificações dos servidores da Fundação Casa do Estudante da Paraíba- FUNECAP e da Fundação de Colonização e Desenvolvimento Agrário - FUNDAP, sao reajustados em:
+**Art. 1º** - Os valores dos vencimentos, salários e gr~ tificações dos servidores da Fundação Casa do Estudante da Paraíba- FUNECAP e da Fundação de Colonização e Desenvolvimento Agrário - FUNDAP, sao reajustados em:
 
 I - 316% (trezentos e dezesseis por cento), para os cargos de nível superior; e
 
 II - 347% (trezentos e quarenta e sete por cento) ,para os cargos de nível médio.
 
-**Art. 29** - Os valores de retribuição dos cargos em comissão dos orgaos mencionados no artigo precedente sao reajust~
+**Art. 2º** - Os valores de retribuição dos cargos em comissão dos orgaos mencionados no artigo precedente sao reajust~
 
 dos na forma dos anexos I e II, a esta Lei.
 
-**Art. 39** - Esta Lei entra em vigor na data de sua publicação, retroagindo seus efeitos ao dia 19 de outubro de 1989.
+**Art. 3º** - Esta Lei entra em vigor na data de sua publicação, retroagindo seus efeitos ao dia 19 de outubro de 1989.
 
-**Art. 49** - Revogam-se as disposições em contrário.
+**Art. 4º** - Revogam-se as disposições em contrário.
 
 PALÃCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pes soa, 29 de dezembro de 1989; 1019 da Proclamação da República.
 

@@ -25,7 +25,7 @@ Ficam obrigadas as operadoras de crédito e débito, caso o cartão tenha sido r
 
 o PRESIDENTE DA ASSEMBLÉIA LEGISLATIVA DO ESTADO DA PARA IDA Faz saber que a Assembléia Legislativa decreta, e eu, em razão da sanção tácita, nos tcrmos do § 3° c/c o § 7° do art. 65, da Constituição Estadual, Promulgo a seguinte Lei:
 
-**Art. 10** Ficam as operadoras de cartão de créd ito e débito, obrigadas a emitir um relatório no ato da tentativa dc compra, caso o cartão tcnha sido recusado, informando o motivo pelo qual ocorrcu a negativa de sua aprovação.
+**Art. 1º** Ficam as operadoras de cartão de créd ito e débito, obrigadas a emitir um relatório no ato da tentativa dc compra, caso o cartão tcnha sido recusado, informando o motivo pelo qual ocorrcu a negativa de sua aprovação.
 
 **Art. 2°** O Programa Estadual de Orientação e Defesa do Consumidor - PROCON deverá fiscalizar a referida Lei e as multas aplicadas pelo não cumprimento da mesma, deverão ser as preceituadas na
 

@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.tresranchos.go.leg.br/norma/2"
 fonte_texto: "https://sapl.tresranchos.go.leg.br/media/sapl/public/normajuridica/1990/2/lei_organica.pdf"
 sha256_fonte: "f6e20e828e4af3b0d07dd8ec45f05d4ed62c11dd0dbd9152166153bbb6411e38"
-sha256_texto: "050e0fc1965c376243a6e2fd10bcc9eeae9e726b1c6f24e3fd2bfe0745d0610a"
+sha256_texto: "b70a8b6c940d10956b8e0648eb4ab3c3dd80a18b97731816b9edef6faf328e09"
 baixado_em: "2026-10-15"
 ---
 
@@ -117,7 +117,7 @@ TITULO I DA ORGANIZAÇÃO GERAL DO MUNICIPIO CAPITULO I
 
 ##### SEÇÃO II Da Divisão Administrativa do Município
 
-**Art. 60** - Lei Municipal disporá sobre a criação, organização, supressão e fusão de Distritos com finalidade administrativa,' atendidos os seguintes requisitos:
+**Art. 6º** - Lei Municipal disporá sobre a criação, organização, supressão e fusão de Distritos com finalidade administrativa,' atendidos os seguintes requisitos:
 
 I - consulta prévia, mediante plebiscito, às populações di retamente interessadas;
 

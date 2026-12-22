@@ -21,8 +21,8 @@ LEI N° 281, DE 20 DE DEZEMBRO DE 1948 Modifica o decreto-lei nº 931, de 2 de J
 
 O Presidente da Assembléia faz saber que o Poder Legislativo do Estado decreta e promulga a seguinte Lei:
 
-**Art. 18** - A importância atribuida aos ocupan - tes dos cargos de Coletor Estadual, como diferença de vencimentos, criada pelo parágrafo único do decreto-le1 ne 931, de 2 de Janeiro de 1947, fica reajustada e extensiva a todos os atuais ocupantes dêsses cargos, na razão de ($ 500,00 para o padrão "H" e E 430,00 para o padrão "G", mensalmente. Paragrafo Único - A gratificação de que trata êste artigo fica incorporada à remuneração dos aludidos funcionarios.
+**Art. 1º** - A importância atribuida aos ocupan - tes dos cargos de Coletor Estadual, como diferença de vencimentos, criada pelo parágrafo único do decreto-le1 ne 931, de 2 de Janeiro de 1947, fica reajustada e extensiva a todos os atuais ocupantes dêsses cargos, na razão de ($ 500,00 para o padrão "H" e E 430,00 para o padrão "G", mensalmente. Paragrafo Único - A gratificação de que trata êste artigo fica incorporada à remuneração dos aludidos funcionarios.
 
-**Art. 28** - Esta Lei entrara em vigor na data de sua promulgação, revogadas as disposições em contrário. Paço da Assembléia Legislativa do Estado da Pa raíba, em 20 de Dezembro de 1948. ванівзитвам YEPM/
+**Art. 2º** - Esta Lei entrara em vigor na data de sua promulgação, revogadas as disposições em contrário. Paço da Assembléia Legislativa do Estado da Pa raíba, em 20 de Dezembro de 1948. ванівзитвам YEPM/
 
 PUBLICADA no Beoreter, diro, publionda no DIÁRIO OFICIAL do dia 2l de dezembro de 1940. TO SECATIO

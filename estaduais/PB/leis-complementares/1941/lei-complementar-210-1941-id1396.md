@@ -25,7 +25,7 @@ art. 6º, item IV, do decreto-lei n° 1.202, de 8 de abril de .. 1939, e com apr
 
 TÍTULO 6 - ENCARGOS DIVERSOS - do Decreto-lei n° 132.
 
-**Art. 29** - Abre a diversos Departamentos do Estado crédito suplementar no total de 254:000$000, assim distribuido: 3 - SECRETARIA DO INTERIOR E SEGURANÇA PÚBLICA
+**Art. 2º** - Abre a diversos Departamentos do Estado crédito suplementar no total de 254:000$000, assim distribuido: 3 - SECRETARIA DO INTERIOR E SEGURANÇA PÚBLICA
 
 I - Gabinete do Secretário 8044 - Despesas Diversas - Reparos, limpesa e con servação de prédios .. 60:000$000
 

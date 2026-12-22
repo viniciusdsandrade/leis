@@ -21,7 +21,7 @@ LEI N.° 4.483 de 19 83 julho Dá denominação a Escola Formal Estadual da Cida
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 19** - Fica denominada de Dom Expedito Iduardo de Oliveira, a Escola Normal Istadual da Cidade de Patos, no Estado da Paraíba.
+**Art. 1º** - Fica denominada de Dom Expedito Iduardo de Oliveira, a Escola Normal Istadual da Cidade de Patos, no Estado da Paraíba.
 
 **Art. 2º** - Esta Lei entrará en vigor na data de sua pu blicação, revogadas as disposições em contrário. PALACIO DO GOVERNO DO ESTADO DA PARAÍBA, en João PeS soa, 20 de Julho de 1933; 95º da Proclamação da República. JOSE JACKSON CARNMIRO DE CARVALHO SECRETARIO DA EDUCAÇÃO E CULTURA
 

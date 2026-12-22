@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 340, de 27 de novembro de 1991
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 GOVERNADORIA
 
 LEI NQ 340 DE 27 DE NOVEMBRO DE 1991.
@@ -39,9 +41,9 @@ a) cento e nove (109) cargos de Promo tor de Justiça, sendo quarenta e sete (47
 
 b) dez (10) cargos de Promotor de Jus tiça Substituto".
 
-Art. 2Q - ofc\ocupantes do cargo de Promotor de Justiça Substituto de segunda ,e terceira entrâncias passam, a partir da vigência da presente, Eflçi, a ser Promotores de Justiça da respectiva entrãncia.
+Art. 2º - ofc\ocupantes do cargo de Promotor de Justiça Substituto de segunda ,e terceira entrâncias passam, a partir da vigência da presente, Eflçi, a ser Promotores de Justiça da respectiva entrãncia.
 
-**Art. 30** - As despesas decorrentes da aplicação desta Lei correrão ã conta de dotações orçamentárias próprias, consignadas no orçamento-programa, suplementadas, se necessário, nos termos da legislação em vigor.
+**Art. 3º** - As despesas decorrentes da aplicação desta Lei correrão ã conta de dotações orçamentárias próprias, consignadas no orçamento-programa, suplementadas, se necessário, nos termos da legislação em vigor.
 
 ' u
 
@@ -55,7 +57,7 @@ GOVERNADORIA 02,
 
 **Art. 4°** - Esta Lei entra em vigor na data de sua publicação,
 
-Art. 5Q - Revogam-se as disposições em contrario
+Art. 5º - Revogam-se as disposições em contrario
 
 Palácio do Go\ srno do Estado de Rondo
 

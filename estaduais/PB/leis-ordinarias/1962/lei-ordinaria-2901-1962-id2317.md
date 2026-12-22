@@ -21,7 +21,7 @@ LEI N. 2.901 , de 9 de de 19 62 agosto Autoriza a constru ção de Escola Rural.
 
 O GOVERNADOR DO ESTADO DA PARAIBA! Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 18** - Fica o Govêrno do Estado autorizado a construir, no sítio "Santa Umbelina", no município de Uiraúna , una Escola Rural.
+**Art. 1º** - Fica o Govêrno do Estado autorizado a construir, no sítio "Santa Umbelina", no município de Uiraúna , una Escola Rural.
 
 **Art. 2º** - O terreno para a construção a que s e refere o artigo anterior será doado pela Prefeitura ou por parti culares, devendo ter área nunca inferior a vinte e cinco braças quadradas.
 

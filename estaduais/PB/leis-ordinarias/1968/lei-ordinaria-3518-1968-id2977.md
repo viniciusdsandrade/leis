@@ -21,7 +21,7 @@ LEI NO 3.518 DE 2 DE FEVEREIRO DE 1968. Reorganiza a Secretaria das Finan - ças
 
 O Governador do Estado da Paraíba, Faço saber que, nos têrmos do art. 54, inciso II, combinado com o art. 27, $ 19, da Constituição do Estado, sanciono e promulgo a seguinte Iei :
 
-**Art. 19** - A Secretaria das Finanças passa a ter a se - guinte estrutura administrativa:
+**Art. 1º** - A Secretaria das Finanças passa a ter a se - guinte estrutura administrativa:
 
 I - Gabinete do Secretário;
 
@@ -37,9 +37,9 @@ VI - Contadoria Geral do Estado;
 
 VII - Conselho de Contribuintes.
 
-**Art. 29** - O Regimento Intemo da Secretaria estabelece rã a estruturação dos órgãos referidos no artigo anterior em divisões, serviços e secções, fixando-lhes a composição e competência.
+**Art. 2º** - O Regimento Intemo da Secretaria estabelece rã a estruturação dos órgãos referidos no artigo anterior em divisões, serviços e secções, fixando-lhes a composição e competência.
 
-**Art. 39** - O Conselho de Contribuintes funcionara como última instância administrativa em questões fiscais ressalvado o disposto no parágrafo 20 e compor-se-á de dois representantes da Fazenda e dois dos contribuintes, cujo processo de escolha e designação e prazo de mandato serão estabelecidos no Regimento In-
+**Art. 3º** - O Conselho de Contribuintes funcionara como última instância administrativa em questões fiscais ressalvado o disposto no parágrafo 20 e compor-se-á de dois representantes da Fazenda e dois dos contribuintes, cujo processo de escolha e designação e prazo de mandato serão estabelecidos no Regimento In-
 
 UBLICADONO D. OFICIAL DESTA DATA Em Y\_/ / 1268Ř Дер. 10. 2.09
 

@@ -21,9 +21,9 @@ Lei n° 266, de 02 de abril de 1990. Cria a Fundação Cultural do Estado de Ron
 
 O PRESIDENTE DA ASSEMBLÉIA LEGISLATIVA DO ESTA DO DE RONDONIA: Faço saber que a Assembléia Legislativa do ES e tado de Pondônia decretou, o Governador do Estado sancionou, eu, Oswaldo Piana, Presidente da Assembléia, nos termos do $ do Art. 42 da Constituição Estadual, promulgo a seguinte Lei:
 
-**Art. 10** - Fica criada a Fundação Cultural do ES tado de Rondônia.
+**Art. 1º** - Fica criada a Fundação Cultural do ES tado de Rondônia.
 
-**Art. 20** - A Fundação tem sede e foro na cidade de Porto Velho, podendo, em consequencia do seu interesse sociocultural, criar Delegacias, Escritorios de Representação ou Pos tos em quaisquer cidades do Estado.
+**Art. 2º** - A Fundação tem sede e foro na cidade de Porto Velho, podendo, em consequencia do seu interesse sociocultural, criar Delegacias, Escritorios de Representação ou Pos tos em quaisquer cidades do Estado.
 
 **Art. 39** - Compete ao Poder Executivo tomar as providências indispensáveis à execução da Presente Lei, adotan do as medidas necessárias à implantação definitiva da Fundação. de
 

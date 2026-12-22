@@ -21,15 +21,15 @@ LEI N. 943, de 26 de de 19 53 outubro Cria cargos provisórios na classe inicial
 
 O Governador do Estado da Paralba; Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 18** - Ficam criados, na classe C, inicial da carreira de Estatístico-Auxiliar, ampliada pela Ie1 n° 556,de 21 de setembro de 1951, além dos permanentes, nove (9) cargos pro visórios.
+**Art. 1º** - Ficam criados, na classe C, inicial da carreira de Estatístico-Auxiliar, ampliada pela Ie1 n° 556,de 21 de setembro de 1951, além dos permanentes, nove (9) cargos pro visórios.
 
 **Parágrafo único** - Os cargos provisórios serão extintos à medida que se verificarem promoção da classe inicial para a imediata.
 
-**Art. 20** - Consideram-se dotados os cargos pro visórios criados por esta Lei com a dotação dos cargos sem ocu - pante que integram as classes superiores da carreira de Estatístico-Auxiliar.
+**Art. 2º** - Consideram-se dotados os cargos pro visórios criados por esta Lei com a dotação dos cargos sem ocu - pante que integram as classes superiores da carreira de Estatístico-Auxiliar.
 
 **Art. 3º** - Com o preenchimento dos cargos provisórios da classe C, na forma do previsto no art1go 78 da Lein° 556, ficam extintas as correspondentes funções de extranumerários lotados no Departamento Estadual de Estatística.
 
-**Art. 40** - Revogam-se as disposições em contrá rio. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 26 de outubro de 1953; 659 da Proclamação da Repú-
+**Art. 4º** - Revogam-se as disposições em contrá rio. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 26 de outubro de 1953; 659 da Proclamação da Repú-
 
 - 2 - República. João Emento de liano Osim herepar
 

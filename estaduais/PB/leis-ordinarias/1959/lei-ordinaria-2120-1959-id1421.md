@@ -25,8 +25,8 @@ O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta 
 
 Art. 2ª - E, igualmente, o Govêrno do Estado autorizad o a abrir o crédito especial necessário até a importância de treze mil • quinhentos cruzeiros (0$ 13.500,00) para ocorrer às despesas decorrentes desta lei.
 
-**Art. 32** - A despesa criada nesta lei constará do Orçamen to do Estado, para o exercício financeiro de 1960.
+**Art. 3º** - A despesa criada nesta lei constará do Orçamen to do Estado, para o exercício financeiro de 1960.
 
-**Art. 42** - Esta lei entrará em vigor no dia 18 de abril do corrente ano. Palácio do Govêrno do Estado da Paraíba, em João Pessoa , 11 de Maio de 1959, 718 da Proclamação da Repúbltos, Sede ale інгриа
+**Art. 4º** - Esta lei entrará em vigor no dia 18 de abril do corrente ano. Palácio do Govêrno do Estado da Paraíba, em João Pessoa , 11 de Maio de 1959, 718 da Proclamação da Repúbltos, Sede ale інгриа
 
 PUBLICADO NO D.O. ZIAA S Іæ/З/ →59

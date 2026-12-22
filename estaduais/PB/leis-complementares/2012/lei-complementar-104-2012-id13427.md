@@ -27,7 +27,7 @@ Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
 TITULO I Disposições Preliminares
 
-**Art. 10** A organização e a estrutura orgânica da Defensoria Pública do Estado, nos termos dos Arts. 1°, 3° e 5°, incisO" LXXIV, e 134 da Constituição da República e Art. 145 da Constituição do Estado da Paraiba, suas atribuições e o regime juridico dos integrantes da carreira de Defensor Público do Estado são definidos nesta Lei Complementar.
+**Art. 1º** A organização e a estrutura orgânica da Defensoria Pública do Estado, nos termos dos Arts. 1°, 3° e 5°, incisO" LXXIV, e 134 da Constituição da República e Art. 145 da Constituição do Estado da Paraiba, suas atribuições e o regime juridico dos integrantes da carreira de Defensor Público do Estado são definidos nesta Lei Complementar.
 
 Art. 2" A Defensoria Pública do Estado é instituição permanente, essencial à função jurisdicional, e tem por finalidade a tutela juridica integral e gratuita, individual e coletiva, judicial e extrajudicial, dos necessitados, assim considerados na forma do inciso LXXIV do arf gO 5° da Constituição Federal. !
 

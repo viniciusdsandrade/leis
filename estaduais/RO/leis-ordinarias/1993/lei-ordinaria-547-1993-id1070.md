@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 547, de 30 de dezembro de 1993
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 -- GOVERNO DO ESTADO DE RONDÔNIA
 
 LEI NQ 547 , DE 30 DE DEZEMBRO DE 1993.
@@ -27,7 +29,7 @@ DAS DISPOSIÇOES GERAIS
 
 Art. lQ - O Sistema Estadual de Desenvolvi mento Ambiental de Rondônia-SEDAR, estabelece e rege medidas de proteção, recuperação, controle, fiscalização e melhor ia da quali dade do Meio Ambiente no Estado de Rondônia, define a política Estadual de Desenvolvimento Ambiental, cria o Fundo Especial de Desenvolvimento Ambiental-FEDARO e o Fundo Especial de Reposição FJ.orestal-FEREF.
 
-Art. 2Q - A política Estadual do Meio Ambi ente, para a consecução dos seus objetivos, tem os seguintesprin clpios:
+Art. 2º - A política Estadual do Meio Ambi ente, para a consecução dos seus objetivos, tem os seguintesprin clpios:
 
 I - organização e utilização racional do - solo, subsolo, da água e do ar, com vistas a compatibilizar esta utilização com as condições exigidas para a conservação e melho ria da qualidade ambiental; 11 - planejamento e fiscalização do manejo dos recursos naturais; .\ ~' 111 - proteção dos ecos sistemas, com a preseE. '-\Y vação de áreas representativas para a qualidade do meio ambiente, \" \ '\ incluindo tegidoSi a conservação de espaços terr i tor iais especialmente pro -
 
@@ -53,7 +55,7 @@ XI - orientação do desenvolvimento tecnoló gico adequado as características 
 
 XII - coordenação de atividades da admi ní.s t ra ção pública relacionada com o meio ambiente, a qual deve ser conside rada em todos os níveis de decisão.
 
-Art. 3Q-- Para os fins previstos nesta Lei entende-se corno:
+Art. 3º-- Para os fins previstos nesta Lei entende-se corno:
 
 I - Meio Ambiente - o conjunto de condi çoes, influências e integrações de ordem física, química e biológi ca que permite, abriga e rege a v ida em todas as aua s formas; 11 - Degradação Ambiental - alteração adver sa de características do meio ambiente; 111 - Poluição - degradação da qualidade am biental resultante das atividades que direta ou indiretamente:
 
@@ -85,9 +87,9 @@ DO SISTEMA ESTADUAL DE DESENVOLVIMENTO AMBIENTAL
 
 DA ORGANIZAÇÃO DO SISTEMA
 
-Art. 4Q - Fica instituído o Sistema Esta dual de De s errvo Lv.i.rnen t.oAmbiental-SEDAR, com finalidade de orqanLz a çao, coordenação e integração às ações da administração pública dª=. reta, autárquica e fundacional, estadual e municipal, observados os princípios e normas gerais desta Lei e da legislação federal vi gente.
+Art. 4º - Fica instituído o Sistema Esta dual de De s errvo Lv.i.rnen t.oAmbiental-SEDAR, com finalidade de orqanLz a çao, coordenação e integração às ações da administração pública dª=. reta, autárquica e fundacional, estadual e municipal, observados os princípios e normas gerais desta Lei e da legislação federal vi gente.
 
-Art. 5Q - Integram o Sistema Estadual de Desenvolvimento Ambiental-SEDAR:
+Art. 5º - Integram o Sistema Estadual de Desenvolvimento Ambiental-SEDAR:
 
 I - o Conselho Estadual de Política Ambi ental-CONSEPA; 11 - o Fundo Especial de Proteção Ambien tal-FEPRAM; 111 - o Fundo Especial de Reposição Flores tal-FEREF-;
 
@@ -97,7 +99,7 @@ SEÇÃO 11
 
 DO CONSELHO ESTADUAL DE POLíTICA AMBIENTAL
 
-Art. 6Q - Integram o Conselho Estadual de \ política Ambiental - CONSEPA, 01 (um) representante dos seguintes orgaos:
+Art. 6º - Integram o Conselho Estadual de \ política Ambiental - CONSEPA, 01 (um) representante dos seguintes orgaos:
 
 I - Secretaria de Estado do Desenvolvimen to Ambiental-SEDAM;
 

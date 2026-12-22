@@ -23,7 +23,7 @@ O GOVERNADOR DO ESTADO DA PARAIBA I Faço saber que o Poder Legislativo decreta 
 
 ### TÍTULO I Da Organização CAPITULO I Da Definição e Composição
 
-**Art. 19** - O Tribunal de Contas do Estado é o órgão au xiliar da Assembléia Legislativa no contrôle externo da adninistra ção financeira e orçamentária estadual. Parágrafo Unico - O Tribunal tem jurisdição em todo o território do Estado e sede na Capital.
+**Art. 1º** - O Tribunal de Contas do Estado é o órgão au xiliar da Assembléia Legislativa no contrôle externo da adninistra ção financeira e orçamentária estadual. Parágrafo Unico - O Tribunal tem jurisdição em todo o território do Estado e sede na Capital.
 
 **Art. 2º** - O Tribunal compõe-se de sete Consclheiros e seus serviços têm a seguinte organização:
 
@@ -49,7 +49,7 @@ II - Depois da posse, contra aquêle que lhe deu causa;
 
 III - Se imputável a mais de un, contra quem tiver menos tempo de exercício, ou a fa vor do mais idoso, se tiverem a mesma ' antiguidade.
 
-**Art. 62** - Depois de empossado, o Conselheiro sômente ' perderá o cargo en virtude de sentença judicial ou incompatibilidade, nos têrmos do artigo enterior.
+**Art. 6º** - Depois de empossado, o Conselheiro sômente ' perderá o cargo en virtude de sentença judicial ou incompatibilidade, nos têrmos do artigo enterior.
 
 **Art. 7º** - 0 Presidente e o Vice-Presidente do Tribunal' serão eleitos por seus pares, para um periodo de dois anos, devendo o término dos mendatos coincidir com o do crercício financeiro, po - dendo ser reeleitos por nais um biênio. § lº - As eleições realizar-se-ão em escrutínio secreto na última sessão ordinária do mês de dezembro ou, no caso de vaga eventual, na primeira sessão ordinária após a ocorrência, exigida a presença de, pelo menos, cinco Conselheiros efetivos, inclusive
 
@@ -385,7 +385,7 @@ LEI N.° 3.628 , de 09 de de 1970 setembro Reconhece de utilidade publica a As s
 
 O GOVERNADOR DO ESTADO DA PARAIBAI Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 19** - Fica reconhecida de utilidade pública a Associação A cadêmica de Direito, fundada no dia 12 de novembro de 1969, com sede e o fôro na cidade de João Pessoa, Capital do Listado da Paraíba.
+**Art. 1º** - Fica reconhecida de utilidade pública a Associação A cadêmica de Direito, fundada no dia 12 de novembro de 1969, com sede e o fôro na cidade de João Pessoa, Capital do Listado da Paraíba.
 
 **Art. 28** - ista Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 09 de Setembro de 1970; 829 da Proclamação da República,
 

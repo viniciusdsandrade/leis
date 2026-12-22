@@ -21,13 +21,13 @@ LEI N. 1.327, de 14 de agonto Intorisa o Intodo da Pa rafbe e serantir emprestip
 
 O Governador do Estado da Paralba: Paço saber que o Poter Legiolativo decreta e eu san ciono a epsuinte Iei:
 
-**Art. 18** - Pico o Botado de Parcíba, por interuédio de seu Govêrno, autorizado e curantir un empréstino, até a importância de O 10.000.000,00 (des milhões de cruzeiros), a por contraido pola Profei- Pra Hunicipal de Campina Grande na Caixa Jeonômica Pederal ou en outro estabelecimento de credito.
+**Art. 1º** - Pico o Botado de Parcíba, por interuédio de seu Govêrno, autorizado e curantir un empréstino, até a importância de O 10.000.000,00 (des milhões de cruzeiros), a por contraido pola Profei- Pra Hunicipal de Campina Grande na Caixa Jeonômica Pederal ou en outro estabelecimento de credito.
 
-**Art. 28** - 0 empréstivo destinar-se-á, expressoente, a construção de mercados públicos, equipaneito da Dirotoria do Vinção e Óbras Publicas do tunicípio e extencão de energia elótrica da CHESP os Distritos Rurais de queimades e Legoa Sêca.
+**Art. 2º** - 0 empréstivo destinar-se-á, expressoente, a construção de mercados públicos, equipaneito da Dirotoria do Vinção e Óbras Publicas do tunicípio e extencão de energia elótrica da CHESP os Distritos Rurais de queimades e Legoa Sêca.
 
 Art. 3e - Caso venhã o detado, cono fiedor, a pagor alcurso dos prestações do empréntino, ficará sub-rogado no recobimento da notade dos quotas do Imposto de Rondas que por lei fores atribuidas Profelturo, até o completo ressarcimo to de quantia dispendida.
 
-**Art. 49** - Revogadas no disposições en contrário, estu lei entrará en vigor na data de sua publicação. Palácio de Govêrno do Estado da Paraíba, em João Peg soa, 14 de agosto de 1958,70% da Přoclamação da República. цани
+**Art. 4º** - Revogadas no disposições en contrário, estu lei entrará en vigor na data de sua publicação. Palácio de Govêrno do Estado da Paraíba, em João Peg soa, 14 de agosto de 1958,70% da Přoclamação da República. цани
 
 LU • сф
 

@@ -49,12 +49,12 @@ II - Quando se comprovar fraude ou má fé na habilitação ao benefício desta 
 
 **Art. 7º** - 0 salário - família será concedid o mediante habilitação do interessado, encaminhada pelo Secre tário das Finanças para despacho do Governador do Estado.
 
-**Art. 82** - A Secretaria das Finanças examinará e processará as declarações prestadas pelo interessado e fiscalizará a concessão do salário - família.
+**Art. 8º** - A Secretaria das Finanças examinará e processará as declarações prestadas pelo interessado e fiscalizará a concessão do salário - família.
 
 **Parágrafo único** - No caso de se constatar pre juízo para os cofres públicos, pelo recebimento indevido do salário - familia, será a respectiva importância descontada,
 
 K - 3 - em parcelas mensais de ate 20, no vencimento, remuneração , salário ou provento daquele que ocasionar o prejuizo.
 
-**Art. 92** - Esta lei será regulamentada por de - croto e entrara em vigor a 1º de janeiro de 1949.
+**Art. 9º** - Esta lei será regulamentada por de - croto e entrara em vigor a 1º de janeiro de 1949.
 
 **Art. 10** - Revogam-se as disposições em contrario. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 23 de novembro de 1948; 608 da Proclamaçã o da República. Ander liguei ditibagua thelle araras Josef Pacatio Inimanais mit CCT

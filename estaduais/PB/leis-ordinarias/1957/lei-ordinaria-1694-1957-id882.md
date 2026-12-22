@@ -21,10 +21,10 @@ LEI N. 1.694, de 3 de 1957 de abril Eleva subvenções.
 
 O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta • eu sanciono e soguinte Loi:
 
-**Art. 10** - Fica elevada para û$ 30.000,00(trinta nil cruzeiros) mensais, a subvenção concedida ao Asilo do Bor Pastor, sediado nesta Capital.
+**Art. 1º** - Fica elevada para û$ 30.000,00(trinta nil cruzeiros) mensais, a subvenção concedida ao Asilo do Bor Pastor, sediado nesta Capital.
 
-**Art. 28** - Fica elevado para 0$ 20.000,00 (vinte ril cruzeiros) mensais, a subvenção concedida ao Instituto de Proteção e Assistência à Infância da Paraíba.
+**Art. 2º** - Fica elevado para 0$ 20.000,00 (vinte ril cruzeiros) mensais, a subvenção concedida ao Instituto de Proteção e Assistência à Infância da Paraíba.
 
-**Art. 38** - Para ocorrer às despesas decorrentes da prosento Io1, no corrente exercício, fica aberto à Secretaria des Finanças, na rubrico - Subvenções - o crédito espe cial de l) 200.000,00 (duzentos m11 cruzeivos).
+**Art. 3º** - Para ocorrer às despesas decorrentes da prosento Io1, no corrente exercício, fica aberto à Secretaria des Finanças, na rubrico - Subvenções - o crédito espe cial de l) 200.000,00 (duzentos m11 cruzeivos).
 
-**Art. 40** - A presente Lei entrara en vigor após sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, en João Pessoa, 3 de abr11 de 1957, 690 da Proclamação da Repú - blica. lana
+**Art. 4º** - A presente Lei entrara en vigor após sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, en João Pessoa, 3 de abr11 de 1957, 690 da Proclamação da Repú - blica. lana

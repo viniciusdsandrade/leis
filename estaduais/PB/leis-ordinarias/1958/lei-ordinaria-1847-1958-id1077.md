@@ -21,8 +21,8 @@ LEI N. 1.047 de 29 de agôsto de 19 53 Autoriza a abury ze de crédito pspecial 
 
 O Governador do Estado da Paraíba: Faço sabor que o Poder hogiolativo decreta e eu sa ciono А поділо Dei:
 
-**Art. 18** - Fica o Poder Execetivo autoriundo a abrir o cre alto espocial de 300.000,00 (oitocentos mil emmeiros), destinado à evicição e indi ingão de dois dotores-bombas elétricos e demais ac- cessórios, secessérios i olutrifio ção da intação de Recalque do Ser vico de bastoci onto d'Ara de cicato de Lano cupe.
+**Art. 1º** - Fica o Poder Execetivo autoriundo a abrir o cre alto espocial de 300.000,00 (oitocentos mil emmeiros), destinado à evicição e indi ingão de dois dotores-bombas elétricos e demais ac- cessórios, secessérios i olutrifio ção da intação de Recalque do Ser vico de bastoci onto d'Ara de cicato de Lano cupe.
 
-**Art. 20** - ista oi terá a vigência de dois (2) exercíci- oo, run um de dimposições e contrário. Palácio do Govêro do dotado da Pardia, e João Possoa, 29 de agosto de 1958, 70º de Pr lie€
+**Art. 2º** - ista oi terá a vigência de dois (2) exercíci- oo, run um de dimposições e contrário. Palácio do Govêro do dotado da Pardia, e João Possoa, 29 de agosto de 1958, 70º de Pr lie€
 
 PC vitr

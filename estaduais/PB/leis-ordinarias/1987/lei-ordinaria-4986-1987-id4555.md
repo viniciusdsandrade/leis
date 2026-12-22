@@ -25,7 +25,7 @@ O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e
 
 **Art. 2º** - Respeitados os critérios de identidade de ca tegorias e/ou equivalência de funções estabelecidas no prágrafo primei ro do art. 73, da Constituição do Estado, os proventos dos inativos da Secretaria do Tribunal de Justiça são reajustados nos mesmos percen tuais aplicados aos funcionários em atividade.
 
-**Art. 30** - É fixado em Cx$ 52,00 (cinquenta e dois cruza dos) o valor de cada cota do Auxílio-Família.
+**Art. 3º** - É fixado em Cx$ 52,00 (cinquenta e dois cruza dos) o valor de cada cota do Auxílio-Família.
 
 **Art. 49** - Os efeitos financeiros desta Lei são devidos a partir do dia 10 de janeiro de 1988.
 

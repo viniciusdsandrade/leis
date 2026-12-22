@@ -21,10 +21,10 @@ O Governador do Estado da Paraíba, Faço saber que o Poder Legislativo decreta 
 
 **Art. 1º** - Fica criada a Coletoria Estadual de Bonito de Santa Fé, cuja jurisdição abrangerá a cir - cunscrição do mesmo município.
 
-**Art. 22** - São criadas as funções gratificadas de Coletor e Escrivão da Coletoria Estadual de Bonito de Santa Fé, correspondente à respectiva classeficação.
+**Art. 2º** - São criadas as funções gratificadas de Coletor e Escrivão da Coletoria Estadual de Bonito de Santa Fé, correspondente à respectiva classeficação.
 
-**Art. 38** - Esta Lei entrará em vigor a par tir de 10 de Janeiro de 1951.
+**Art. 3º** - Esta Lei entrará em vigor a par tir de 10 de Janeiro de 1951.
 
-**Art. 42** - Revogam-se as disposições em con trario. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 10 de novembro de 1950; 622 da Proclamação da Republica. Yos Targin
+**Art. 4º** - Revogam-se as disposições em con trario. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 10 de novembro de 1950; 622 da Proclamação da Republica. Yos Targin
 
 Publicado no DIRIO OFICIaL de 12 do corrente. JECRETARIA DO GOVERNO, 13-Hovenbro-1950 Challam SECRETRI

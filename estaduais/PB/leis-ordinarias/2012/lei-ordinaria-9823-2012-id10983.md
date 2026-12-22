@@ -27,7 +27,7 @@ O GOVERNADOR DO ESTADO DA PARAÍBA:
 
 Faço saber que o ])oder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 10** Os entes do Poder Executivo do Estado da Paraíba deverão publicar todos os anos. até o dia 3 I de março, um Balanço Social , referente ao ano anterior, que contemple o registro quantitativo e qualitativo de todas as iniciativas e ações desenvolvidas no combate à fome, pela promoção da cidadania e pela valorização da vida e da dignidade da pessoa humana, conforme os objetivos fundamentais da República Federativa do Brasil estatuídos no art. 30 e nos termos do inciso X do art. 23 da Constituição Federal.
+**Art. 1º** Os entes do Poder Executivo do Estado da Paraíba deverão publicar todos os anos. até o dia 3 I de março, um Balanço Social , referente ao ano anterior, que contemple o registro quantitativo e qualitativo de todas as iniciativas e ações desenvolvidas no combate à fome, pela promoção da cidadania e pela valorização da vida e da dignidade da pessoa humana, conforme os objetivos fundamentais da República Federativa do Brasil estatuídos no art. 30 e nos termos do inciso X do art. 23 da Constituição Federal.
 
 **§ 1°** O Balanço Social de que trata este artigo deverá incluir, no mínimo, informações relativas a recursos desembolsados e resultados referentes às iniciativas voltadas para a população de baixa renda no atendimento aos direitos sociais instituídos no art. 60 da Constituição, a saber:
 

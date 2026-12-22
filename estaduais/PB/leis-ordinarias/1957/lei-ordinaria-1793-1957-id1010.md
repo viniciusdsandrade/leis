@@ -21,6 +21,6 @@ ESTADO DA PARAÍBA ASSEMBLÉIA LEGISLATIVA João Pessoa, Ph IEI N$ 1.793, DE 23 
 
 O Presidente da Assembléia faz saber que o Poder Legislativo do Estado decreta e promulga a seguinte Leis
 
-**Art. 18** - Fica elevado para o Padrão nO o cargo 1solado • de provimento efetivo, de Diretor da Divisão do Ensiro Rural, Profie- sional e Supletivo, e enquadrados no simbolo FG-10 as funções de Che- le de Serviço do Ensino Rural, Chefe do Serviço do Ensino Profiasio - nal e Chefe do Serviço Social Escolar.
+**Art. 1º** - Fica elevado para o Padrão nO o cargo 1solado • de provimento efetivo, de Diretor da Divisão do Ensiro Rural, Profie- sional e Supletivo, e enquadrados no simbolo FG-10 as funções de Che- le de Serviço do Ensino Rural, Chefe do Serviço do Ensino Profiasio - nal e Chefe do Serviço Social Escolar.
 
-**Art. 28** - Revogam-se as disposições en contrario. Paço da Assembléia Legislativa do Estado da Paraíba, 23 de Dezembro de 1957• PRESIDENTE enalat leluis 18 SECRETÁRIO Eduarten 28 SECRETÁRIO
+**Art. 2º** - Revogam-se as disposições en contrario. Paço da Assembléia Legislativa do Estado da Paraíba, 23 de Dezembro de 1957• PRESIDENTE enalat leluis 18 SECRETÁRIO Eduarten 28 SECRETÁRIO

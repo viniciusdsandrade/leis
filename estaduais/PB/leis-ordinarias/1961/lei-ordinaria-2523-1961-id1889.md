@@ -23,7 +23,7 @@ O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta 
 
 **Art. 1º** - Fica o Chefe do Poder Executivo autorizado a elevar para Cr$ 4.000,00 (quatro mil cruzeiros) mensais a pensão concedida a D. Maria Florentina Gomes, viúva do ex-Oficial da Po- 1ícia MIlitar do Estado, Napoleão Gomes, falecido em acidente , quando e pleno exercício da função.
 
-**Art. 28** - ... (VETADO).
+**Art. 2º** - ... (VETADO).
 
 **Art. 3º** - Esta Lei entrará em vigor na data da sua pu - blicação, revogadas as disposições em contrário. Palácio do Govêrno do Estade da Paraíba, em João Pes - de 1961; 728 da Prosiamação da República. soa, 25 de dutubro
 

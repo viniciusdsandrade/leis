@@ -25,9 +25,9 @@ O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta 
 
 Art. lQ - As remunerações dos cargos de provimento em comissão do Quadro de Servidores Auxiliares do Ministério PÚ- blico ficam reajustadas em 41,18 (quarenta e um vírgula dezoito por cento).
 
-Art. 2Q - Esta Lei entra em vigor na data de sua publicação, produzindo seus efeitos financeiros a partir de lQ de novembro do corrente ano.
+Art. 2º - Esta Lei entra em vigor na data de sua publicação, produzindo seus efeitos financeiros a partir de lQ de novembro do corrente ano.
 
-Art. 3Q - Revogam-se as disposições em contrário.
+Art. 3º - Revogam-se as disposições em contrário.
 
 PALÃCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 05 de janeiro de 1994; 106Q da Proclamação da República.
 

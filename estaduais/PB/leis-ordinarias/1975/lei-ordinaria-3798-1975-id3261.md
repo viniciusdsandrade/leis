@@ -23,4 +23,4 @@ O GOVERNADOR DO ESTADO DA PARAIBA I Faço saber que o Poder Legislativo decreta 
 
 **Art. 1º** - Fica reconhecida de utilidade públi ca a Casa de Saúde e Maternidade São Francisco de Assis, da Cidade de Esperança.
 
-**Art. 22** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. PALÁCIO DO GOVERNO DO ESTADO DA PARAIBA, em de 1975; 87º da Proclamação da Hepú - João Pessoa, 21 de agosto blica. Blan feęŚ
+**Art. 2º** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. PALÁCIO DO GOVERNO DO ESTADO DA PARAIBA, em de 1975; 87º da Proclamação da Hepú - João Pessoa, 21 de agosto blica. Blan feęŚ

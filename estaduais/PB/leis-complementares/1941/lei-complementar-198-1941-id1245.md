@@ -21,7 +21,7 @@ Decreto•Lei n. 198 de 3 de de 19 41. outubro Altera o 14t. de'8 de fevérei IV
 
 decreto-lei n' 148, de ro de 1941. O Interventor Federal: NO до ані 40 195, в со бу отаро до орачано ман літі о do Estado, DECRETA:
 
-**Art. 18** - O art. 17, do capitulo IV, do decreto-le1 nº 148, de 8 de fevereiro de 1941, passa a vigorar com o parágrafo ú nico seguinte: "Parágrafo único - Será dispensavel a publicação integral dos contratos bilaterais, bastando uma nota da qual constem o nome do admitido, função, salário e prazoạ
+**Art. 1º** - O art. 17, do capitulo IV, do decreto-le1 nº 148, de 8 de fevereiro de 1941, passa a vigorar com o parágrafo ú nico seguinte: "Parágrafo único - Será dispensavel a publicação integral dos contratos bilaterais, bastando uma nota da qual constem o nome do admitido, função, salário e prazoạ
 
 Art. 2e - Revogam-se as disposições em contrário. JOÃO PESSOA, 3 de outubro de 1941, 53ª da Proclamação da República. Manny buarte Laundinadose 1ł
 

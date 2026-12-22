@@ -23,7 +23,7 @@ LEI NO 4 125 DE 26 DE MARÇO DE 1980, E REVO GA DISPOSIÇÕES EM CONTRÁRIO.
 
 O GOVERNADOR DO ESTADO DE ALAGOAS Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei
 
-**Art. 19** - O artigo 19 da Lei n° 4 125, de 26 de março de 1 980, passa a viger com a seguinte redação: "Art. 19 - Os atuais vencimentos, salários, proventos e gratificações de funções do pessoal civil do Poder Executivo, dos membros da Magistratura, bem assim os a - tuais valores dos soldos dos postos e graduações da Polí cia Militar serão reajustados em 68, 75% (sessenta e oito inteiros e setenta e cinco centêsimos por cento), sendo:
+**Art. 1º** - O artigo 19 da Lei n° 4 125, de 26 de março de 1 980, passa a viger com a seguinte redação: "Art. 19 - Os atuais vencimentos, salários, proventos e gratificações de funções do pessoal civil do Poder Executivo, dos membros da Magistratura, bem assim os a - tuais valores dos soldos dos postos e graduações da Polí cia Militar serão reajustados em 68, 75% (sessenta e oito inteiros e setenta e cinco centêsimos por cento), sendo:
 
 I - 25% (vinte e cinco por cento) a partir de 19 de
 
@@ -31,7 +31,7 @@ II - 35% (trinta e cinco por cento) a partir de 19 de outubro de 1980.
 
 Parágrafo Único - O percentual fixado no inciso II incidirã sobre os valores vigentes no mês de setembro do corrente ano.
 
-**Art. 29** - A revisão dos proventos de aposentadoria' do pessoal civil e do pessoal da Polícia Militar, quer se refira a reserva remunerada ou reforma, far-se-á:
+**Art. 2º** - A revisão dos proventos de aposentadoria' do pessoal civil e do pessoal da Polícia Militar, quer se refira a reserva remunerada ou reforma, far-se-á:
 
 I - com base no disposto pelos incisos I e II do
 

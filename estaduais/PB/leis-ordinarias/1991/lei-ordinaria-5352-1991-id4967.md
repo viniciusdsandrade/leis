@@ -25,23 +25,23 @@ O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta 
 
 sanciono a seguinte Lei:
 
-**Art. 12** - Fica criado na estrutura da Administração Direta do Poder Executivo, o Gabinete Civil do Vice-Governador do
+**Art. 1º** - Fica criado na estrutura da Administração Direta do Poder Executivo, o Gabinete Civil do Vice-Governador do
 
 Estado.
 
-**Art. 22** - t criado no Quadro Permanente do Serviço Civil da Administração Direta do Poder Executivo, o cargo de Chefe de Gabinete do Vice-Governador, de provimento em Comissão, Símbolo SE-2.
+**Art. 2º** - t criado no Quadro Permanente do Serviço Civil da Administração Direta do Poder Executivo, o cargo de Chefe de Gabinete do Vice-Governador, de provimento em Comissão, Símbolo SE-2.
 
-**Art. 32** - A competência e atribuições do Gabinete Civil do Vice-Governador do Estado, serão definidas em Decreto do
+**Art. 3º** - A competência e atribuições do Gabinete Civil do Vice-Governador do Estado, serão definidas em Decreto do
 
 Poder Executivo.
 
-**Art. 42** - Para atender às despesas decorrentes da
+**Art. 4º** - Para atender às despesas decorrentes da
 
 aplicação desta Lei, fica o Poder Executivo autorizado a abrir, no corren te exercí cio, crédito especi al até a import ância de Cr$
 
 15.000.000,00 (quinze milhões de cruzeiros).
 
-**Art. 52** - Revogadas às disposições em contrário, es ta Lei entra em vigor na data de sua publicação.
+**Art. 5º** - Revogadas às disposições em contrário, es ta Lei entra em vigor na data de sua publicação.
 
 /nvs r•JILICAOO NO D. OFICIAL DL,"l . f', " ra\_}\_f\_/ ti/
 

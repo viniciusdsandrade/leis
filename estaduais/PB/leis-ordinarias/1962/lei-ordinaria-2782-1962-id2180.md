@@ -27,7 +27,7 @@ Art. 1e - Fica o Poder Executivo autorizado a trang ferir, total ou parcialmente
 
 **Art. 2º** - O imóvel de que trata o artigo precedente já declarado de utilidade pública, para efeito de desapropria - ção, em virtude do Decreto n° 1.657, de 18 de agosto de 1959, está assim definido: terreno quadrangular, medindo vinte e sete metros (27m), de frente para a rua Tenente Retumba; quarenta metros (40m) nos limites com o imóvel nº 43, ainda na rua Tenente Retumba; e de zoito metros e quarenta centímetros (18,40) nos limites terrenos da mesma quadra.
 
-**Art. 38** - A doação prevista na presente Lei, tor - nar-se-á insubsistente se o donatário não construir o respectivo e difício-séde, no terreno doado, dentro do prazo de dois anos (2a), a partir da assinatura da competente escritura.
+**Art. 3º** - A doação prevista na presente Lei, tor - nar-se-á insubsistente se o donatário não construir o respectivo e difício-séde, no terreno doado, dentro do prazo de dois anos (2a), a partir da assinatura da competente escritura.
 
 PUBLADO NO D.O. А ІЛА Im 6/ 2 1962 REle em 9-2-62 es
 

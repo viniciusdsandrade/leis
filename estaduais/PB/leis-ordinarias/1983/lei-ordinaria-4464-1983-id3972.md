@@ -21,7 +21,7 @@ LEI N.° 4.464 , de 20 de junho AUTORIZA O FODER EXE CUTIVO A CONTRATAR EMPRÊS-
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 19** - Fica o Poder Executivo autorizado a con tratar financiamento com a Caixa Econômica Federal, no montante de 310.000 ORIN'S (trezentos e dez mil Obrigações Reajustaveis do Tesou ro Nacional), destinado à implantação do Quartel do Comando Geral da Folícia do Estado da Paraíba, e à aquisição de equipamentos para reforço das disponibilidades do setor policial - militar do Estado, va lor ajustável ao cruzeiro, na data da assinatura do contrato.
+**Art. 1º** - Fica o Poder Executivo autorizado a con tratar financiamento com a Caixa Econômica Federal, no montante de 310.000 ORIN'S (trezentos e dez mil Obrigações Reajustaveis do Tesou ro Nacional), destinado à implantação do Quartel do Comando Geral da Folícia do Estado da Paraíba, e à aquisição de equipamentos para reforço das disponibilidades do setor policial - militar do Estado, va lor ajustável ao cruzeiro, na data da assinatura do contrato.
 
 **Art. 2º** - As condições de financiamento, no que concerne ao desembolso, prazo do contrato de financiameto, prazo de carência, amortização, taxa de juros e forma de pagamento, serão negociadas entre o Governo do Estado e a Caixa Econômica Federal, aten dido o disposto na legislação que rege a matéria.
 

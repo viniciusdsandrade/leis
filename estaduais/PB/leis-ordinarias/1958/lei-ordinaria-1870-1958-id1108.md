@@ -21,8 +21,8 @@ LEI N. 1.870de 14 de Novembro de 19 58 Concede isençao de imposto ao Banco do N
 
 O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 18** - Fica concedida ao Banco do Nordeste do Brasil8. A., sociedade de economia mista, com séde na cidade de Fortaleza , isenção de pagamento do Imposto de Transmissão de Propriedade incidente sobre aquisição de imóveis que fizer, por ato oneroso ou a titulo gratuito, para a instalação de seus serviços.
+**Art. 1º** - Fica concedida ao Banco do Nordeste do Brasil8. A., sociedade de economia mista, com séde na cidade de Fortaleza , isenção de pagamento do Imposto de Transmissão de Propriedade incidente sobre aquisição de imóveis que fizer, por ato oneroso ou a titulo gratuito, para a instalação de seus serviços.
 
-**Art. 22** - A presente Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrario. Palácio do Govêrno do Estado da Paraíba, em João Peseos, 14 de novembro de 1958, 70º da Proclamação da República. sedio for
+**Art. 2º** - A presente Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrario. Palácio do Govêrno do Estado da Paraíba, em João Peseos, 14 de novembro de 1958, 70º da Proclamação da República. sedio for
 
 PUBLI ADO NO D.O. Im 151 11/1958

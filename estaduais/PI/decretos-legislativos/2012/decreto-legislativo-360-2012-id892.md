@@ -13,6 +13,8 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 360, de 04 de dezembro de 2012
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 BSJ'ADO.DO MAW ASSDIIII.EIA LEG/SLAT/VA
 
 Dispoe sobre a atribuiciio de Titulo de Cidadanio Piauiense ao enhor Eduardo llenrique Accioly Campos e del (Jutras providencias.
@@ -21,11 +23,11 @@ o PRE IDENTE DA ASSEMBLEIA LEGISLATIVA DO E T ADO DO PIA i Faco saber que 0 Pode
 
 DECRETO LEGISLATIVO
 
-**Art. 10** Fica arribuido 0 Titulo de Cidadao Piauiense ao enhor Eduardo Henriquc Accioly Campos.
+**Art. 1º** Fica arribuido 0 Titulo de Cidadao Piauiense ao enhor Eduardo Henriquc Accioly Campos.
 
-**Art. 20** A entrega da honraria sera fcita em e 30 olene da Assembleia Legislativa.
+**Art. 2º** A entrega da honraria sera fcita em e 30 olene da Assembleia Legislativa.
 
-**Art. 30** E te Decreto Legislativo entra ern igor na data de sua publicacao.
+**Art. 3º** E te Decreto Legislativo entra ern igor na data de sua publicacao.
 
 PALACIO PETRONIO PORTELA, em Teresina (Pf). 04 de dezembro de 2012.
 

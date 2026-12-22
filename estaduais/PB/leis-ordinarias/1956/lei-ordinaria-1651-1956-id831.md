@@ -19,8 +19,8 @@ ESTADO DA PARAIBA ASSEMBLEIA LEGISLATIVA João Pessoa, Pb. IEI N° 1.652, DE 27 
 
 O Presidente da Assembléia faz saber que o Poder Legis lativo do Estado decreta e promulga a seguinte Lei:
 
-**Art. 18** - Fica o Govêrno do Estado autorizado a conceder uma pensão mensal de (: 800,00 (oitocentos cruzeiros), a d. Joana Soares Polary, viúva de Antônio Polary, ex-servidor público estadual.
+**Art. 1º** - Fica o Govêrno do Estado autorizado a conceder uma pensão mensal de (: 800,00 (oitocentos cruzeiros), a d. Joana Soares Polary, viúva de Antônio Polary, ex-servidor público estadual.
 
-**Art. 28** - Fica, 1gualmente, autorizado o Govêrno do Eg tado a abrir, no corrente exercício, o crédito especial de fi •...... 1.600,00 (mil e seiscentos cruzeiros) para fazer face à despesa ora criada.
+**Art. 2º** - Fica, 1gualmente, autorizado o Govêrno do Eg tado a abrir, no corrente exercício, o crédito especial de fi •...... 1.600,00 (mil e seiscentos cruzeiros) para fazer face à despesa ora criada.
 
-**Art. 38** - Esta Lei entrará em vigor na data da sua pu blicação, revogadas as disposições em contrario. Paço da Assembléia Legislativa do Estado da Paraíba, 27 de 27 de Dezembro de 1956. PRESIDENTE Clusszenalal 10 SECRETÁRIO 20 SECRETÁRIO PUBLICADA NO DIARIO DO\_PODER LEGISLATIVO DE 1-JANEIRO-1957.
+**Art. 3º** - Esta Lei entrará em vigor na data da sua pu blicação, revogadas as disposições em contrario. Paço da Assembléia Legislativa do Estado da Paraíba, 27 de 27 de Dezembro de 1956. PRESIDENTE Clusszenalal 10 SECRETÁRIO 20 SECRETÁRIO PUBLICADA NO DIARIO DO\_PODER LEGISLATIVO DE 1-JANEIRO-1957.

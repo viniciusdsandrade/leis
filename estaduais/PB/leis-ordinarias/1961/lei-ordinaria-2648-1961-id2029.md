@@ -23,7 +23,7 @@ O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta 
 
 **Art. 1º** - Fica autorizado o Poder Executivo Estadual a conceder à Prefeitura Municipal de Monteiro um auxílio de .. Cr$200.000,00(duzentos mil cruzeiros) para ajudar nas despesas de instalaçao de um Telefone Público entre a cidade de Monteiro e a séde do distrito de Camalaú.
 
-**Art. 28** - Para ocorrer às despesas do artigo anterior fica o Poder Execulivo Estadual autorizado a abrir pela Secreta ria de Viação e Obras Públicas o crédito necessário.
+**Art. 2º** - Para ocorrer às despesas do artigo anterior fica o Poder Execulivo Estadual autorizado a abrir pela Secreta ria de Viação e Obras Públicas o crédito necessário.
 
 **Art. 3º** - Revogam-se as disposiçoes em contrário. Palácio do Govêrno do Estado da Faraíba, em Joao Pessoa 20 de dezembro de 1961; 72º da Proclamação da República.
 

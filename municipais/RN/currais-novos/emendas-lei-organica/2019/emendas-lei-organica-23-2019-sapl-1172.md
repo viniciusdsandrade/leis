@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.curraisnovos.rn.leg.br/norma/1172"
 fonte_texto: "https://sapl.curraisnovos.rn.leg.br/media/sapl/public/normajuridica/2019/1172/emenda_a_lom_-_2019.pdf"
 sha256_fonte: "f10049d0057e9ce397b316eafbb99dded7f12bb6f371f95866ba9fbc38a4c22e"
-sha256_texto: "1bc0b05cfc9197cb89b45c3db771b3c1974a984cd1f941803007e23a8f36c776"
+sha256_texto: "e6790257fe37949e03328dd4d896bf96699d6897c47044641b88a4b1d3d37e82"
 baixado_em: "2026-10-15"
 ---
 
@@ -23,7 +23,7 @@ EMENDA À LEI ORGÂNICA Nº 001/2019 Altera normas relativas ao Poder Legislativ
 
 A Mesa Diretora da Câmara Municipal de Currais Novos, Estado do Rio Grande do Norte, faz saber que a Câmara Municipal aprovou e a Mesa da Câmara promulgou a seguinte emenda à Lei Orgânica:
 
-**Art. 19.** O Art. 40 passa a ter a seguinte redação: "Art. 40 - O Vereador somente poderá licenciar-se: 1 - para tratamento de saúde, devidamente comprovado;
+**Art. 1º.** O Art. 40 passa a ter a seguinte redação: "Art. 40 - O Vereador somente poderá licenciar-se: 1 - para tratamento de saúde, devidamente comprovado;
 
 II - para desempenhar cargo de ministro de estado, secretário de estado ou secretário municipal;
 
@@ -59,7 +59,7 @@ II - da diplomação, se eleito Vereador durante a legislatura;
 
 III - da ocorrência de fato que a ensejar, por provação do Presidente."
 
-**Art. 49.** O Art. 45 passa a vigorar com a seguinte redação: "Art. 45 - Imediatamente após a posse, realizar-se-á a eleição da Mesa Diretora, para mandato de 02 (dois) anos, vedada a recondução para o mesmo cargo na eleição imediatamente subsequente.
+**Art. 4º.** O Art. 45 passa a vigorar com a seguinte redação: "Art. 45 - Imediatamente após a posse, realizar-se-á a eleição da Mesa Diretora, para mandato de 02 (dois) anos, vedada a recondução para o mesmo cargo na eleição imediatamente subsequente.
 
 **§ 1º** Na primeira quinzena do mês de dezembro do segundo ano legislatura far-se-á a eleição da Mesa Diretora para o segundo biênio, através de votação nominal aberta.
 

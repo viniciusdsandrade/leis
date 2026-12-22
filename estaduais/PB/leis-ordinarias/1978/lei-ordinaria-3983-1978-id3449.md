@@ -25,9 +25,9 @@ Altera o valor dos proventos dos Serventuários da Justiça e da outras providê
 
 O Governador do Estado da Paraíba, Faço saber que, de acordo com o art. 31, § 39 da Cons tituição do Estado, sanciono e promulgo a seguinte Lei:
 
-**Art. 10** - Os proventos dos Serventuarios da Justiça que se encontram na inatividade e dos que para ela forem transferidos, passam a obedecer aos valores constantes do Anexo a esta Lei, observadas as nor mas gerais sobre aposentadoria, contidas no Estatuto dos Funcionários Públicos Civis do Estado (Lei Complementar nº 8, de 29 de julho de 1976).
+**Art. 1º** - Os proventos dos Serventuarios da Justiça que se encontram na inatividade e dos que para ela forem transferidos, passam a obedecer aos valores constantes do Anexo a esta Lei, observadas as nor mas gerais sobre aposentadoria, contidas no Estatuto dos Funcionários Públicos Civis do Estado (Lei Complementar nº 8, de 29 de julho de 1976).
 
-**Art. 20** - Os Serventuários terão seus proventos reajustados sempre que houver aumento geral do funcionalismo, e nos mesmos percentuais atribuídos aos servidores inativos.
+**Art. 2º** - Os Serventuários terão seus proventos reajustados sempre que houver aumento geral do funcionalismo, e nos mesmos percentuais atribuídos aos servidores inativos.
 
 **Art. 39** - Esta Lei entra em vigor na data de sua pu-
 

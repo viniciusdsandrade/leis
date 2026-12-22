@@ -21,8 +21,8 @@ LEI N° 1.531, DE 12 DE SETEMBRO DE 1956 Autoriza o Governo do Estado a conceder
 
 O Presidente da Assembléia faz saber que o Poder legia- lativo do Istado decreta e pronulga a seguinte Leis
 
-**Art. 18** - Fica o Govêrno do Estado autorizado a cones - der a D. Aluísia Belmont Carneiro, viúva do ex-servidor público An tônio Carneiro, a pensão nensal de (° 2.000,00 (dois n11 cruzeiros).
+**Art. 1º** - Fica o Govêrno do Estado autorizado a cones - der a D. Aluísia Belmont Carneiro, viúva do ex-servidor público An tônio Carneiro, a pensão nensal de (° 2.000,00 (dois n11 cruzeiros).
 
-**Art. 28** - Para cumprimento da presente Lei, no corrente exercicio, fica o Governo do Estado autorizado a abrir um crédito eg pecial até G 18.000,00 (dezoito n1l cruzelros).
+**Art. 2º** - Para cumprimento da presente Lei, no corrente exercicio, fica o Governo do Estado autorizado a abrir um crédito eg pecial até G 18.000,00 (dezoito n1l cruzelros).
 
-**Art. 30** - Esta lei entrará em vigor na data de sua publicação, revogadas as disposições en contrário. Paço da Assembléia Legislativa do Estado da Paraíba, 12 setembro de 1956. hamin time i Perte PRESIDENTE usa Casca heli 2us3. 18 SECRETÁRIO миси 22 SECRETÁRIO PUBLICADA ND DIARIO DO PODER IEGISIATIVO de 14-setembro-1956.
+**Art. 3º** - Esta lei entrará em vigor na data de sua publicação, revogadas as disposições en contrário. Paço da Assembléia Legislativa do Estado da Paraíba, 12 setembro de 1956. hamin time i Perte PRESIDENTE usa Casca heli 2us3. 18 SECRETÁRIO миси 22 SECRETÁRIO PUBLICADA ND DIARIO DO PODER IEGISIATIVO de 14-setembro-1956.

@@ -23,4 +23,4 @@ O Presidente da ASSEMBLÉIA LEGISLATIVA faz saber que o Poder Legislativo decret
 
 **Art. 1º** - Fica concedida a Medalha de Mérito Tavares Bastos, ao industrial e economista JOSE RIBEIRO TOLEDO FILHO, alagoano desta Capital, Maceió, cujo trabalho tem contribuído, de forma decisiva,ao desenvolvimento do Estado de Alagoas.
 
-**Art. 29** - Esta Resolução entrará em vigor na data de sua publicação, revogadas as disposições em contrário. SALA DAS SESSÕES DA ASSEMBLEIA LEGISLATIVA DO ESTADO DE ALAGOAS, em Maceió, 08 de abril de 1997. JOÃO' NETO Presidente PUBLICADO NA SECRETARIA DA ASSEMBLEIA LEGISLATIVA DO ESTADO DE ALAGOAS, em Maceió, 08 de abril de 1997. JOSTRLENE SOARES PEREIRA Diretora-Geral
+**Art. 2º** - Esta Resolução entrará em vigor na data de sua publicação, revogadas as disposições em contrário. SALA DAS SESSÕES DA ASSEMBLEIA LEGISLATIVA DO ESTADO DE ALAGOAS, em Maceió, 08 de abril de 1997. JOÃO' NETO Presidente PUBLICADO NA SECRETARIA DA ASSEMBLEIA LEGISLATIVA DO ESTADO DE ALAGOAS, em Maceió, 08 de abril de 1997. JOSTRLENE SOARES PEREIRA Diretora-Geral

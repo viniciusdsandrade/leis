@@ -21,7 +21,7 @@ LEI N.° 4.685 , de 13 de de 19 85 fevereiro Dispõe sobre a criação de Varas,
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 19** - Ficam criadas as seguintes Varas, Ofícios e Cargos:
+**Art. 1º** - Ficam criadas as seguintes Varas, Ofícios e Cargos:
 
 I - NA COMARCA DA CAPITAL:
 
@@ -147,11 +147,11 @@ e) um (01) cargo de Escrivão Substituto do 39 Ofício de 2ª entrância;
 
 f) dois (02) cargos de Oficial de Justiça de Comarca de 2ª entrância, Código PCJ- 615, do Grupo Polícia e Justiça, do Ser viço Civil da Administração Direta do Poder Executivo.
 
-**Art. 29** - Fica criada a Comarca de Alhandra, de 1ª entrância, com jurisdição sobre os municípios de Alhandra, Conde, Pitimbu e Caapora.
+**Art. 2º** - Fica criada a Comarca de Alhandra, de 1ª entrância, com jurisdição sobre os municípios de Alhandra, Conde, Pitimbu e Caapora.
 
-**Art. 39** - Fica criada a Comarca de Gurinhém, de la entrância, com jurisdição sobre os municípios de Gurinhém e Cal - das Brandão.
+**Art. 3º** - Fica criada a Comarca de Gurinhém, de la entrância, com jurisdição sobre os municípios de Gurinhém e Cal - das Brandão.
 
-**Art. 49** - Ficam criadas na Comarca de João Pes soa duas (02) Varas Distritais, denominadas 1ª e 2ª Varas, situadas, respectivamente, no Conjunto Ernesto Geisel e Conjunto Mangabeira, com competência para julgar e processar feitos cíveis e criminais, sal vO :
+**Art. 4º** - Ficam criadas na Comarca de João Pes soa duas (02) Varas Distritais, denominadas 1ª e 2ª Varas, situadas, respectivamente, no Conjunto Ernesto Geisel e Conjunto Mangabeira, com competência para julgar e processar feitos cíveis e criminais, sal vO :
 
 I - as competências definidas no artigo 67 do
 
@@ -167,19 +167,19 @@ IV - Juri e Execuções Criminais.
 
 **§ 29** - Entre as Varas Distritais confinantes a competência será firmada por prevenção.
 
-**Art. 59** - Compete, ainda, aos Juízes de Direito das Varas Distritais:
+**Art. 5º** - Compete, ainda, aos Juízes de Direito das Varas Distritais:
 
 I - Como Juiz de Família, exercer as atribui - ções do artigo 68, do Código de Organização Judiciária;
 
 II - Como Juiz de Casamento, exercer as atribui ções do artigo 70, inciso III, do Código de Organização Judiciária.
 
-**Art. 69** - Nos processos de competência do Tribunal do Júri, os Juízes das Varas Distritais procederão à instrução processual, e, após a pronúncia, com trânsito em julgado, remeterão os autos do Tribunal do Júri, para os devidos fins.
+**Art. 6º** - Nos processos de competência do Tribunal do Júri, os Juízes das Varas Distritais procederão à instrução processual, e, após a pronúncia, com trânsito em julgado, remeterão os autos do Tribunal do Júri, para os devidos fins.
 
-**Art. 78** - Compete, também, aos Juízes de Direito das Varas Distritais, processar e julgar HABEAS CORPUS dentro sua área de jurisdição, salvo se o paciente for indiciado em inquerito distribuido a outra Vara, competindo ao respectivo Juiz de Direito processar e julgar o pedido.
+**Art. 7º** - Compete, também, aos Juízes de Direito das Varas Distritais, processar e julgar HABEAS CORPUS dentro sua área de jurisdição, salvo se o paciente for indiciado em inquerito distribuido a outra Vara, competindo ao respectivo Juiz de Direito processar e julgar o pedido.
 
-**Art. 89** - Ficam criados dois (02) Cartórios do Cível e do Crime, no Conjunto Habitacional Ernesto Geisel e Conjunto Habitacional Mangabeira, nesta Capital, com as atribuições de Tabelio nato, e dois (02) de Casamento, Nascimento e Óbito, nos mesmos Conjun tos Habitacionais.
+**Art. 8º** - Ficam criados dois (02) Cartórios do Cível e do Crime, no Conjunto Habitacional Ernesto Geisel e Conjunto Habitacional Mangabeira, nesta Capital, com as atribuições de Tabelio nato, e dois (02) de Casamento, Nascimento e Óbito, nos mesmos Conjun tos Habitacionais.
 
-**Art. 99** - Ficam criados seis (06) Cartórios do Registro Civil, com atribuições de nascimento e óbito, localizados nos Conjuntos Valentina Figueiredo, Beira Rio, Saturnino de Brito, Bairro das Indústrias, Cristo Redentor e Cidade Padre Zé.
+**Art. 9º** - Ficam criados seis (06) Cartórios do Registro Civil, com atribuições de nascimento e óbito, localizados nos Conjuntos Valentina Figueiredo, Beira Rio, Saturnino de Brito, Bairro das Indústrias, Cristo Redentor e Cidade Padre Zé.
 
 Parágrafo Único - As circunscrições dos Cartó - rios de que trata este artigo serão delimitadas através de Resolução
 

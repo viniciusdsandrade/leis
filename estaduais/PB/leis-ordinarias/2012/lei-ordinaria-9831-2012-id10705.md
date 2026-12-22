@@ -29,7 +29,7 @@ O GOVERNADOR DO ESTADO DA PARAÍBA:
 
 Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 10** Fica estadualizada a estrada que liga a cidade de Pocinhos a BR-230, passando pela Fazenda Palmares, neste Estado.
+**Art. 1º** Fica estadualizada a estrada que liga a cidade de Pocinhos a BR-230, passando pela Fazenda Palmares, neste Estado.
 
 **Art. 2°** Esta Lei entra em vigor na data de su.a publicação.
 

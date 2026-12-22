@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 510, de 27 de setembro de 1993
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 \*\* ^
 
 GOVERNO DO ESTADO DE RONDÔNIA
@@ -25,7 +27,7 @@ adquirir o imóvel que mencio na, e dá outras providên cias.
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA, fa ço saber que a Assembléia Legislativa decreta e eu sanciono a se guinte Lei:
 
-Art. 1Q - Fica o Poder Executivo auto
+Art. 1º - Fica o Poder Executivo auto
 
 rizado a adquirir diretamente, o imóvel urbano localizado à Av. Ma noel Laurentino de Souza, nQ 1350, Lote 0134, Quadra 049, Setor 006, em Porto Velho, com Inscrição Cadastral nQ 006 049 0134, com área to tal de 1.560,00m2 (um mil quinhentos e sessenta metros quadrados), e com os seguintes limites e confrontações:
 
@@ -49,13 +51,13 @@ GOVERNO DO ESTADO DE RONDÔNIA 02
 
 § 2Q - A aquisição de que trata o "caput" deste artigo refere-se exclusivamente o direito de posse, o prédio de alvenaria, estruturado em concreto armado, com 02 pavimen tos e área construída de 852,8m2, contendo 10 salas de aula, demais dependências escolares e seus acessórios.
 
-Art. 2Q - Para a consecução do objeto da presente Lei, o Poder Executivo suplementará a favor da Secreta ria de Estado da Educação, no Projeto Atividade 1005 - Construção e Equipamento de Unidades Escolares para o Ensino Fundamental, sob o Elemento de Despesa 46.90.61.00 - Aquisição de Imóveis - Fonte de w Recursos 00, o valor em cruzeiros reais, correspondente a 519.410,37, UFIR's.
+Art. 2º - Para a consecução do objeto da presente Lei, o Poder Executivo suplementará a favor da Secreta ria de Estado da Educação, no Projeto Atividade 1005 - Construção e Equipamento de Unidades Escolares para o Ensino Fundamental, sob o Elemento de Despesa 46.90.61.00 - Aquisição de Imóveis - Fonte de w Recursos 00, o valor em cruzeiros reais, correspondente a 519.410,37, UFIR's.
 
-Art. 3Q - Esta Lei entra em vigor na
+Art. 3º - Esta Lei entra em vigor na
 
 data de sua publicação.
 
-Art. 4Q - Revogam-se as disposições em contrário.
+Art. 4º - Revogam-se as disposições em contrário.
 
 Palácio do Governo do Estado de Rondo nia, em 27 de setembro de 199J3, 105Q da República.
 

@@ -23,11 +23,11 @@ Reconhece de Utilidade Pública o Centro Comunitário de Curral de Cima e dá ou
 
 O GOVERNADOR DO ESTADO DA PARAÍBA: Paço saber que o Poder Legislativo decreta e eu s:mc1ono a seguinte 1 ei:
 
-**Art. 19** - Fica reconhecida de Utilidade Pública o Centro Comunitário de Curral de Cima, instalada na Vila de igual nome do Municipio de Mamanguape.
+**Art. 1º** - Fica reconhecida de Utilidade Pública o Centro Comunitário de Curral de Cima, instalada na Vila de igual nome do Municipio de Mamanguape.
 
-**Art. 29** - O Centro Comunitário de Curral de Cima situado na Vila de igual nome tem os seus estatutos devidamente registrados no Cartório de Registro Civil de pessoas juridicas na forma da Lei.
+**Art. 2º** - O Centro Comunitário de Curral de Cima situado na Vila de igual nome tem os seus estatutos devidamente registrados no Cartório de Registro Civil de pessoas juridicas na forma da Lei.
 
-**Art. 39** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário.
+**Art. 3º** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário.
 
 PALÃCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 17 de janeiro de 1990; 1029 da Proclamação da República.
 

@@ -23,8 +23,8 @@ O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta 
 
 **Art. 1º** - Fica o Govêrno do Estado autorizado a ele - var para 0$ 2.000,00 (dois mil cruzeiros) mensais, a pensão de Osmar Arroxelas Galvão, filha de Ana América de Arroxelas Galvão, concedida pela Lei n° 149, de 19 de outubro de 1948.
 
-**Art. 22** - Fica o Govêrno do Estado autorizado a a - brir, pela Secretaria das Finanças o crédito especial até ($..... 3.000,00 (três mil cruzeiros), para pagamento da presente lei, no corrente exercício.
+**Art. 2º** - Fica o Govêrno do Estado autorizado a a - brir, pela Secretaria das Finanças o crédito especial até ($..... 3.000,00 (três mil cruzeiros), para pagamento da presente lei, no corrente exercício.
 
-**Art. 39** - Esta Lei entrará em vigor na data de sua pu blicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pea- soa, em 23 de Setembro de 1961; 722 da Proclamação da Republica ção• MLL/.
+**Art. 3º** - Esta Lei entrará em vigor na data de sua pu blicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pea- soa, em 23 de Setembro de 1961; 722 da Proclamação da Republica ção• MLL/.
 
 LUBLADO NO D.O. PATA 29: 9/19:01

@@ -29,4 +29,4 @@ DO NO D. OFICIAL LESTA DATA 12 / 1977 En 16;
 
 -2-
 
-**Art. 38** - Esta Lei entra em vigor na data de sua publicação, revogadas as disposições em contrário. PALÁCIO DO GOVERNO DO ESTADO DA PARAIBA, em João Pessoa, 13 de dezembro de 1977; 899 da Proclamação da República • 93h 51 \*Enfinho
+**Art. 3º** - Esta Lei entra em vigor na data de sua publicação, revogadas as disposições em contrário. PALÁCIO DO GOVERNO DO ESTADO DA PARAIBA, em João Pessoa, 13 de dezembro de 1977; 899 da Proclamação da República • 93h 51 \*Enfinho

@@ -21,12 +21,12 @@ LEI Nº 694, de 24 de dezembro de 1951. Abre o crédito especial de 2o 000,00 em
 
 O Governador do Estado da Paralba, Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 12** - Fica aberto o credito especial de œ$ 10 000,00 (dez mil cruzeiros), em favor da Delegação que 1rá representar a Paraíba no Congresso Extraordinário da Cam panha Nacional de Educandários Gratuitos, a realizar-se na cidade de Vitória, canital do Estado do Espirito Santo.
+**Art. 1º** - Fica aberto o credito especial de œ$ 10 000,00 (dez mil cruzeiros), em favor da Delegação que 1rá representar a Paraíba no Congresso Extraordinário da Cam panha Nacional de Educandários Gratuitos, a realizar-se na cidade de Vitória, canital do Estado do Espirito Santo.
 
-**Art. 22** - A despesa de que trata a presente
+**Art. 2º** - A despesa de que trata a presente
 
 Lei correrá por conta do saldo orçamentário que se vem verificando néste exercício.
 
-**Art. 32** - Revogam-se as disposições em contrario. Paláciodo Govêrno do Estado da Paraíba, em João Pessoa, 24 de dezembro de 1951; 63º da Proclamação da República.
+**Art. 3º** - Revogam-se as disposições em contrario. Paláciodo Govêrno do Estado da Paraíba, em João Pessoa, 24 de dezembro de 1951; 63º da Proclamação da República.
 
 Publicada no DIÁRIO OFICIAL desta data. SECRETARIA DO GOVERNO SECRETARIO

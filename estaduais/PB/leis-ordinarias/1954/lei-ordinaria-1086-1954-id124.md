@@ -25,7 +25,7 @@ O Governador do Estado da Paraíba; Faço saber que o Poder Legislativo decreta 
 
 **Parágrafo único** - O efetivo da Companhia de Bombeiros será de 5 oficiais e 11? praças, de conformidade com o quadro ne 6.
 
-**Art. 20** - Fica mantido o valor das retribui - ções militares infra discriminadas:
+**Art. 2º** - Fica mantido o valor das retribui - ções militares infra discriminadas:
 
 a) - de 1) 2,00 por quilônetro, nos casos previstos pelo Decreto-lei nº 1128, de 4 de junho de 1943, tanto para os oficiais como para as praças. b - de " 300,00 as renresentações dos comandan tes do II Datalhao e da Corpanhia de Bombeiros desta Capital e da Secção de Bombeirosde Campina Grande.
 

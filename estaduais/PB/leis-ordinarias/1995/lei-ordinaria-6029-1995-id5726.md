@@ -27,11 +27,11 @@ Art. lo - Os vencimentos dos cargos efetivos e comissionados, bem como as gratif
 
 lQ - A diferença referente ao reajuste do § mês de janeiro de 1995 será paga em duas parcelas iguais, nos meses de fevereiro e março do corrente. 20 - Fica excluído dos contracheques dos servi- § dores a que se refere esta Lei o valor referente ao item "parcela a compensar".
 
-Art. 2Q - O disposto nesta Lei aplica-se aos proventos e pensões
+Art. 2º - O disposto nesta Lei aplica-se aos proventos e pensões
 
-Art. 3Q - Esta Lei entra em vigor na data de sua publicação, retroagindo seus efeitos ao dia lQ de janeiro de 1995.
+Art. 3º - Esta Lei entra em vigor na data de sua publicação, retroagindo seus efeitos ao dia lQ de janeiro de 1995.
 
-Art. 4Q - Revogam-se as disposições em contrário.
+Art. 4º - Revogam-se as disposições em contrário.
 
 PALÃCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa,23 de marco de 1995; 107Q da Proclamação da República.
 

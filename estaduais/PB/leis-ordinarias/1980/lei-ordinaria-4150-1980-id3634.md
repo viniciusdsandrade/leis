@@ -23,7 +23,7 @@ O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e
 
 **Art. 1°** - Fica o Poder Executivo autorizado a abrir Crédito Especial, no valor de Cr$ 80.000.000,00 (oitenta milhões de cruzeiros), ao orçamento da Secretaria da Agricultura e Abastecimento, destinado a reforçar a dotação a seguir discriminada: 2000 - SECRETARIA DA AGRICULTURA E ABASTECIMENTO 2001 - Gabinete do Secretário 04814571.402 - Assistência à população atingida pela seca 313200 - 00 - Outros Serviços e Encargos.
 
-**Art. 28** - Os recursos necessários à cobertura do cré dito de que trata o artigo anterior, serão indicados no respectivo Decreto de Abertura.
+**Art. 2º** - Os recursos necessários à cobertura do cré dito de que trata o artigo anterior, serão indicados no respectivo Decreto de Abertura.
 
 **Art. 3°** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Governo do Estado da Paraíba, em João Pessoa, 20 de junho de 1980; 92° da Proclpmação da República. Jan
 

@@ -25,16 +25,16 @@ O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e
 
 **Art. 2º** - Os recursos do empréstimo mencionado no arti go anterior, destinar-se-ão a investimentos em obras de abastecimento de água e de esgoto sanitário em municípios do Estado, conforme progra mação estabelecida para o período 1987/1990.
 
-**Art. 38** - As condições de empréstimo no que diz respei to ao desembolso, prazos, amortização e forma de pagamento, serão nego ciados entre o Governo do Estado e o Banco do Estado da Paraíba S/A , de acordo com as normas estabelecidas pela Caixa Econômica Federal-CEF.
+**Art. 3º** - As condições de empréstimo no que diz respei to ao desembolso, prazos, amortização e forma de pagamento, serão nego ciados entre o Governo do Estado e o Banco do Estado da Paraíba S/A , de acordo com as normas estabelecidas pela Caixa Econômica Federal-CEF.
 
 Parágrafo Único - Outras condições drão estabelecidas de conformidade com as disposições legais em vigor do Banco Central do Brasil.
 
-**Art. 49** - Para utilização dos recursos de que trata es ta Lei, o Poder Executivo abrirá créditos adicionais para acorrer as
+**Art. 4º** - Para utilização dos recursos de que trata es ta Lei, o Poder Executivo abrirá créditos adicionais para acorrer as
 
 PUBLICADO NO D. OFICIAL DESTA DATA Em 02/C 7/ 1987 SECRETARIA DO GOVERNO
 
 Fls. 02 despesas previstas no seu art. 29.
 
-**Art. 59** - Para garantia do empréstimo, objeto da do presente Lei, fica autorizado o Poder Executivo a vincular cotas Imposto sobre Circulação de Mercadorias - ICM, obrigando-se, ainda, a consignar anualmente em seu orçamento, a partir de 1988, recursos su ficientes à amortização do principal e encargos decorrentes do empres timo contraído.
+**Art. 5º** - Para garantia do empréstimo, objeto da do presente Lei, fica autorizado o Poder Executivo a vincular cotas Imposto sobre Circulação de Mercadorias - ICM, obrigando-se, ainda, a consignar anualmente em seu orçamento, a partir de 1988, recursos su ficientes à amortização do principal e encargos decorrentes do empres timo contraído.
 
-**Art. 69** - Revogadas as disposições em contrário, esta Lei entrará em vigor na data de sua publicação. PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 01 de julho de 1987; 999 da Proclamação da República. Jan ir TARCÍSIO DE MIRANDA BURITY GOVERNADOR Geraldo Medeiros Secretário das Finanças Orlando secretário da Saneamento e Habitação Quciandhanthan Luciano Mariz Maia Secretário do Governo
+**Art. 6º** - Revogadas as disposições em contrário, esta Lei entrará em vigor na data de sua publicação. PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 01 de julho de 1987; 999 da Proclamação da República. Jan ir TARCÍSIO DE MIRANDA BURITY GOVERNADOR Geraldo Medeiros Secretário das Finanças Orlando secretário da Saneamento e Habitação Quciandhanthan Luciano Mariz Maia Secretário do Governo

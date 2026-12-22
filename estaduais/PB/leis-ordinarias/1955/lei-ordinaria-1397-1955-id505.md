@@ -21,7 +21,7 @@ LEI N. 1.397, de 23 de dezembro de 19 55 Autoriza a abertura do crédi- aquisiç
 
 O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 12** - Fica o Poder Executivo autorizado a abrir, com vigência para dois (2) exercícios, o crédito espe - cial de @$ 550.000,00 (quinhentos e cinquenta mil cruzeiros des tinado à aquisição de um transmissor de ondas intermediárias pa ra a Radio Tabajara e a ocorrer com as despêsas de transporte e instalação.
+**Art. 1º** - Fica o Poder Executivo autorizado a abrir, com vigência para dois (2) exercícios, o crédito espe - cial de @$ 550.000,00 (quinhentos e cinquenta mil cruzeiros des tinado à aquisição de um transmissor de ondas intermediárias pa ra a Radio Tabajara e a ocorrer com as despêsas de transporte e instalação.
 
 **Art. 2°** - Revogam-se as disposições em contra rio. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 23 de dezembro de 1955, 678 da Proclamação da República.
 

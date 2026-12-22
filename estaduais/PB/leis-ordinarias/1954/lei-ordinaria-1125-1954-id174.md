@@ -21,9 +21,9 @@ LEI N. 1.125, de 28 de Cria padrões de vencimentos, fixa os vencimentos da Magi
 
 O Governador do Estado da Paraíba,: Faço saber que o Poder Legislativo decreta e em sanciono a seguinte Lei:
 
-**Art. 10** - A escala de padrões alfabéticos dos cargos públicos civis do Estado, reestruturada pela Lei nº 568, de 8 de outubro de 1951, é acrescida dos padrõos X e Z com os venci - mentos, respectivamente, de @ 10.000,00 e @ 11.000,00.
+**Art. 1º** - A escala de padrões alfabéticos dos cargos públicos civis do Estado, reestruturada pela Lei nº 568, de 8 de outubro de 1951, é acrescida dos padrõos X e Z com os venci - mentos, respectivamente, de @ 10.000,00 e @ 11.000,00.
 
-**Art. 20** - São classificados:
+**Art. 2º** - São classificados:
 
 I - No padrão Z, os cargos de Desembargador do Tribunal de Justiça e Procurador Geral do Estado;
 
@@ -39,13 +39,13 @@ Publicado no DIÁRIO OFICIAL desta data GABINETE CIVIL DO GOVERNADOR, 31.12.195L
 
 - 2 -
 
-**Art. 38** - Os proventos dos inativos terão os seguintes acréscimos: Desembergador, @ 1.400,00; Juiz de D1- reito de 38 entrância, (3 2.000,00; Juiz de Direito de 2ª en - trância, E 21000,00; Juiz de Direito de 1ª entrância, 0$ ..... 1.700,00; Juiz Municipal, O 1.000,00; Promotor de 3ª entrância G$ 2.000,00; Promotor de 23 entrância, @$ 1.700,00.
+**Art. 3º** - Os proventos dos inativos terão os seguintes acréscimos: Desembergador, @ 1.400,00; Juiz de D1- reito de 38 entrância, (3 2.000,00; Juiz de Direito de 2ª en - trância, E 21000,00; Juiz de Direito de 1ª entrância, 0$ ..... 1.700,00; Juiz Municipal, O 1.000,00; Promotor de 3ª entrância G$ 2.000,00; Promotor de 23 entrância, @$ 1.700,00.
 
 **Art. 4º** - Os vencimentos estabelecidos nesta
 
 Lei serão paços a partir de 12 de Janeiro de 1955•
 
-**Art. 59** - No prazo de trinta (30) dias da pu blicação desta Lei, deverão ser apostilados, na Secreteria do Interior e Segurança Pública, os títulos dos ocupantes dos car gos referidos no artigo anterior.
+**Art. 5º** - No prazo de trinta (30) dias da pu blicação desta Lei, deverão ser apostilados, na Secreteria do Interior e Segurança Pública, os títulos dos ocupantes dos car gos referidos no artigo anterior.
 
 Art. 6e - Fica o Poder Executivo autorizado, para atender às despesas decorrentes da execução da presente Lei, a abrir os créditos que se fizerem necessários, até o 11- mito de 0) 3.788.000,00 (três milhões, setecentos e oitenta oito mil cruzeiros).
 

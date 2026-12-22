@@ -21,7 +21,7 @@ LEI N. 1.623 de 6 de dezembro de 19 56 Eleva, padrão de cargo público e da out
 
 O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 18** - Ficam classificados no Padrão "S", os Cargos de Diretores das Recebedorias de Rendas de João Pessoa e Campina Grande e do Teatro Santa Rosa.
+**Art. 1º** - Ficam classificados no Padrão "S", os Cargos de Diretores das Recebedorias de Rendas de João Pessoa e Campina Grande e do Teatro Santa Rosa.
 
 **Art. 2°** - Os titulares a que se refere o arti go anterior, deverão apostilar seus títulos no Departamento do Serviço Público no prazo de trinta (30) dias.
 

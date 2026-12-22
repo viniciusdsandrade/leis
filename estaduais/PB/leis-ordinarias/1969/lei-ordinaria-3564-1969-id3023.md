@@ -21,8 +21,8 @@ LEI N.° 3.564 , de 29 de de 19 69 janeiro Reconhece de utilidade pública a Soc
 
 O GOVERNADOR DO ESTADO DA PARAIBA I Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 10** - Fica reconhecida de utilidade pública, a Socie dade Homens de Boa Vontade "Mantenedora do Hospital Infantil Dr. João Soares".
+**Art. 1º** - Fica reconhecida de utilidade pública, a Socie dade Homens de Boa Vontade "Mantenedora do Hospital Infantil Dr. João Soares".
 
-**Art. 29** - Esta Lei entrará em vigor na data de sua publi cação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa,
+**Art. 2º** - Esta Lei entrará em vigor na data de sua publi cação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa,
 
 de janeiro de 1969; 819 da Proclamação da República.

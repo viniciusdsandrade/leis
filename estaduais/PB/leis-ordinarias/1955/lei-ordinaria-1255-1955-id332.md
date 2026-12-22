@@ -21,6 +21,6 @@ LEI NO 1.255, DE 29 DE AGOSTO DE 1955. Bleva pensão.
 
 O Presidente da Assembléia fas saber que o Poder da gislativo de Estado decreta • promulga a seguinte lei:
 
-**Art. 10** - Pies elevada para Ol 1,000,00 (n1] cruse1- ros) mensaie a atual pensão concedida a da Maria Amélia Pereira Car lho, viúva do ex-funcionário pablico dr. Leonel da Costa Coêlho.
+**Art. 1º** - Pies elevada para Ol 1,000,00 (n1] cruse1- ros) mensaie a atual pensão concedida a da Maria Amélia Pereira Car lho, viúva do ex-funcionário pablico dr. Leonel da Costa Coêlho.
 
-**Art. 28** - Beta Lai entrará en vigor e partir da sua publicação, aberto o crédito necessário ao seu cumprimente e reve- gadas as disposições en contrário. Paço da Assembléia Legialativa do Batado de Paraiba, 29 de Agosto de 1955. Dirin Bre de ch PRESIDEAIA Cebi SECRETÁRIO 29 RECHERÂNIO (Publicada no DIÁRIO DA ASSE BLÉIA de 10-9-1955)
+**Art. 2º** - Beta Lai entrará en vigor e partir da sua publicação, aberto o crédito necessário ao seu cumprimente e reve- gadas as disposições en contrário. Paço da Assembléia Legialativa do Batado de Paraiba, 29 de Agosto de 1955. Dirin Bre de ch PRESIDEAIA Cebi SECRETÁRIO 29 RECHERÂNIO (Publicada no DIÁRIO DA ASSE BLÉIA de 10-9-1955)

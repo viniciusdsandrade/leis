@@ -21,12 +21,12 @@ LEI Nº 299 DE 27 DE DEZEMBRO DE 1948 Autoriza o Poder Executivo a rografico do 
 
 O Presidente da Assembleia faz saber que o Poder Legislativo do Estado decreta e promulga a seguinte Lei:
 
-**Art. 10** - Fica o Poder Executivo autorizado a adquirir os direitos autorais do livro intitulado Dicionário Corográfico do Estado da Paraiba, do prof.João Rodri gues Coriolano de Medeiros, com os acrescimos e
+**Art. 1º** - Fica o Poder Executivo autorizado a adquirir os direitos autorais do livro intitulado Dicionário Corográfico do Estado da Paraiba, do prof.João Rodri gues Coriolano de Medeiros, com os acrescimos e
 
 emendas que lhe fizer o Autor.
 
-**Art. 20** - Para os fins previstos no art. 18 da presente Lei, fica o Govêrno do Estado autorizado a a brir o crédito especial até $20.000,00 (vinte m11 cruzeiros) com vigência prorrogada ao próximo exercicio.
+**Art. 2º** - Para os fins previstos no art. 18 da presente Lei, fica o Govêrno do Estado autorizado a a brir o crédito especial até $20.000,00 (vinte m11 cruzeiros) com vigência prorrogada ao próximo exercicio.
 
-**Art. 30** - REvogam-se as disposições em con - trario. Paço da Assembleia Legislativo do Estado da Paraiba, em 27 de Dezembro de 1948. arte Grilherme Fantz blovis Bezerra bavalcanti MLL.
+**Art. 3º** - REvogam-se as disposições em con - trario. Paço da Assembleia Legislativo do Estado da Paraiba, em 27 de Dezembro de 1948. arte Grilherme Fantz blovis Bezerra bavalcanti MLL.
 
 Pablicada no DIÁRIO OPICIAL do die 29 de dezembro corrente. SECRETARIA DA ASSEMBLÉIA LEGISLATIVA, 29-DOZON bro-1948. - 10 Secrotarlo

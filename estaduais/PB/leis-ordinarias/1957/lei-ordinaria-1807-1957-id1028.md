@@ -21,8 +21,8 @@ desta Capital, Bairro do Varjao e da outras providências.
 
 O Presidente da Assembléia faz saber que o Poder legisla tivo do Istado decreta e promulga a seguinte Leis
 
-**Art. 19** - Fica o Govêrno do Estado autorizado a faser • eletrificação do bairro do Varjão, desta Capital.
+**Art. 1º** - Fica o Govêrno do Estado autorizado a faser • eletrificação do bairro do Varjão, desta Capital.
 
-**Art. 28** - Para a execução da obra a que se refere o arti go anterior, é o Govêrno do Estado igualmente autorizado a abrir, con vigência en dois (2) exercicios, o orédito especial até a ia portância de (} 300.000,00 (trezentos nil cruseiros), pela Secreta - ría de Viação e Obras Públicas.
+**Art. 2º** - Para a execução da obra a que se refere o arti go anterior, é o Govêrno do Estado igualmente autorizado a abrir, con vigência en dois (2) exercicios, o orédito especial até a ia portância de (} 300.000,00 (trezentos nil cruseiros), pela Secreta - ría de Viação e Obras Públicas.
 
-**Art. 30** - A presente Lei entrará em vigor na data de sua publicação, revogadas as disposições en contrário. Paço da Assembléia Legislativa do Batado da Paraíba, 30 de Dezembro de 1957• PRESIDENTE belizenalh 18 SECRETÁRIO 28 SECRETARIO
+**Art. 3º** - A presente Lei entrará em vigor na data de sua publicação, revogadas as disposições en contrário. Paço da Assembléia Legislativa do Batado da Paraíba, 30 de Dezembro de 1957• PRESIDENTE belizenalh 18 SECRETÁRIO 28 SECRETARIO

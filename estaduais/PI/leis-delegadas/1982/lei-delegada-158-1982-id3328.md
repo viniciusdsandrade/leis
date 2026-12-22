@@ -23,25 +23,25 @@ O Governador do Estado do Piauí КАКхк хрих ха хРонк«×kegix xi
 
 ### TÍTULO I DA ASSISTÊNCIA JUDICIÁRIA
 
-**Art. 19** - Esta Lei regula a organização da Assistência Judiciária do Estado, as atribuições e o funcionamento de seus órgãos e dispõe sobre o regime jurídico de seus membros.
+**Art. 1º** - Esta Lei regula a organização da Assistência Judiciária do Estado, as atribuições e o funcionamento de seus órgãos e dispõe sobre o regime jurídico de seus membros.
 
-**Art. 29** - A Assistência Judiciária, como instituição, incumbe a postulação e a defesa, em todas as instâncias, dos direitos dos juridicamente necessitados.
+**Art. 2º** - A Assistência Judiciária, como instituição, incumbe a postulação e a defesa, em todas as instâncias, dos direitos dos juridicamente necessitados.
 
-**Art. 39** - Os órgãos da Assistência Judiciária atual, ju dicialmente, perante o Poder Judiciário, e extrajudicialmente, nos limites de suas atribuições legais.
+**Art. 3º** - Os órgãos da Assistência Judiciária atual, ju dicialmente, perante o Poder Judiciário, e extrajudicialmente, nos limites de suas atribuições legais.
 
-**Art. 49** - A Procuradoria Geral da Justiça é o organismo administrativo da Assistência Judiciária. TITULO II DA ORGANIZAÇÃO DA ASSISTÊNCIA JUDICIÁRIA
+**Art. 4º** - A Procuradoria Geral da Justiça é o organismo administrativo da Assistência Judiciária. TITULO II DA ORGANIZAÇÃO DA ASSISTÊNCIA JUDICIÁRIA
 
 #### Capítulo I Dos Órgãos da Assistência Judiciária
 
-**Art. 59** - A Procuradoria Geral da Justiça é o órgão da administração superior da Assistência Judiciária.
+**Art. 5º** - A Procuradoria Geral da Justiça é o órgão da administração superior da Assistência Judiciária.
 
-**Art. 69** - As Defensorias Públicas são os órgãos de atuação da Assistência Judiciária.
+**Art. 6º** - As Defensorias Públicas são os órgãos de atuação da Assistência Judiciária.
 
 #### Capítulo II Da Caracterização e das Atribuições dos Orgãos da Assistência Judiciária
 
 ##### Seção I Da Chefia da Assistência Judiciária
 
-**Art. 79** - A Chefia da Assistência Judiciária é exercida pelo Procurador Geral da Justiça.
+**Art. 7º** - A Chefia da Assistência Judiciária é exercida pelo Procurador Geral da Justiça.
 
 **Art. 89** - Compete ao Procurador Geral de Justiça, especialmente, além de outras atribuições que lhe sejam conferidas por lei, ou que forem inerentes a seu cargo: - chefiar a Assistência Judiciária;
 

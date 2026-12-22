@@ -21,10 +21,10 @@ LEI N.° 4.769 , de 03 de de 19 85 dezembro Reconhece de Utilidade Pública a SO
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 19** - Fica reconhecida de utilidade pública a SO- CIEDADE DE PROTEÇÃO À SAÚDE E A EDUCAÇÃO, com sede na cidade de Jericó, deste Estado.
+**Art. 1º** - Fica reconhecida de utilidade pública a SO- CIEDADE DE PROTEÇÃO À SAÚDE E A EDUCAÇÃO, com sede na cidade de Jericó, deste Estado.
 
-**Art. 28** - Esta Lei entrara em vigor na data de sua pu blicação.
+**Art. 2º** - Esta Lei entrara em vigor na data de sua pu blicação.
 
-**Art. 39** - Revogam-se as disposições em contrário. PALÁCIO DO GOVERNO DO ESTADO DA PARAIBA, em João Pessoa, 03 de dezembro de 1985; 979 da Proclamação da República. JOSE CARLOS DA SILVA JÚNIOR GOVERNADOR EM EXERCÍCIO Severino Judivan Cabral de Souza Secretário do Interior e Justiça
+**Art. 3º** - Revogam-se as disposições em contrário. PALÁCIO DO GOVERNO DO ESTADO DA PARAIBA, em João Pessoa, 03 de dezembro de 1985; 979 da Proclamação da República. JOSE CARLOS DA SILVA JÚNIOR GOVERNADOR EM EXERCÍCIO Severino Judivan Cabral de Souza Secretário do Interior e Justiça
 
 PUBLICADO NO D. OFICIAL ErSIA DATA In 051 12 / 1985 SECRETARIA DO CO

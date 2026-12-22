@@ -27,13 +27,13 @@ Art. lQ - O Art. 10, da Lei nQ 5.201, de 24 de novembro de 1989, que define as S
 
 "Art. 10 - Os Oficiais de Justiça e os Escrivães, que prestam serviços junto as Varas Criminais, Família, Juizado de Menores, Fazenda Pública, Registro Público e Comarcas de la e 2a Entrãn- cias, perceberão a gratificação a que se refere o artigo 3Q, inciso I e I I I da Lei nQ 5.072, de 23.08.88 acrescida de 1/3 (um terço), a título de compensação."
 
-Art. 2Q - As despesas necessárias ao cumprimento desta
+Art. 2º - As despesas necessárias ao cumprimento desta
 
 Lei correrão por conta dos recursos orçamentários próprios do Poder Judiciário do Estado.
 
-Art. 3Q - Esta Lei entrará em vigor na data de sua publicação.
+Art. 3º - Esta Lei entrará em vigor na data de sua publicação.
 
-Art. 4Q - Revogam-se as disposições em contrário.
+Art. 4º - Revogam-se as disposições em contrário.
 
 ~·
 

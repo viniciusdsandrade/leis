@@ -43,7 +43,7 @@ b) - nas escolas normais oficiais, ou particulares, destinadas a dar o curso de 
 
 c) - nos cursos normais regionais, oficiais, ou par ticulares, destinados a manter o curso de regentes de ensino primário, (primeiro cíclo do ensino rormal). CAPITULO IV Do Instituto de Educaçao
 
-**Art. 49** - O Instituto de Educação, que funciona sob o regime de externato, limitado ao sexo feminino, manterá:
+**Art. 4º** - O Instituto de Educação, que funciona sob o regime de externato, limitado ao sexo feminino, manterá:
 
 a) - curso secundário, compreendendo os dois cíclos, ginasial e colegial;
 

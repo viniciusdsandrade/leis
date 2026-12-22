@@ -27,4 +27,4 @@ O GOVERNADOR DO ESTADO DA PARAIBA I Faço saber que o Poder Legislativo decreta 
 
 **Art. 3º** - Para ocorrer às despesas decorrentes da presente Lei, fica igualmente o Govêrno do Estado autorizado a abrir o crédito especial ne cessário.
 
-**Art. 49** - Esta Lei entrará em vigor na data de sua publica - ção, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 4 de junho de 1965; ano 779 da Proclamação da Republica.
+**Art. 4º** - Esta Lei entrará em vigor na data de sua publica - ção, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 4 de junho de 1965; ano 779 da Proclamação da Republica.

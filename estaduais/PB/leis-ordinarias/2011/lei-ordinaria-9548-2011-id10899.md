@@ -35,7 +35,7 @@ IV - orfanatos onde exista fabricação de brinquedos de madeira.
 
 Art. 2" A distribuição da madeira será de conformidade com o tamanho da demanda a ser atendida, tendo como prioridade aquelas que apresentem visíveis necessidades econômicas.
 
-**Art. 30** O Poder Executivo regulamentará a presente Lei.
+**Art. 3º** O Poder Executivo regulamentará a presente Lei.
 
 **Art. 4** 0 Esta Lei entra em vigor na data de sua publicação
 

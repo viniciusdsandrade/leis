@@ -25,11 +25,11 @@ O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta 
 
 Art. lQ - Fica o Poder Executivo autorizado a rea lizar, no exercício de 1995, o giro das Letras Financeiras do Te souro do Estado da Paraíba - LETPB, vencíveis no segundo semestre do corrente ano, observada a legislação federal que rege a matéria.
 
-Art. 2Q - O Poder Executivo fará consignar nos orçamentos anuais do Estado, durante o período de vigência da operação autorizada por esta Lei, as dotações necessárias e sufici entes para pagamento dos regates dos títulos e dos encargos decorrentes.
+Art. 2º - O Poder Executivo fará consignar nos orçamentos anuais do Estado, durante o período de vigência da operação autorizada por esta Lei, as dotações necessárias e sufici entes para pagamento dos regates dos títulos e dos encargos decorrentes.
 
-Art. 3Q - Esta Lei entra em vigor na data de sua publicação.
+Art. 3º - Esta Lei entra em vigor na data de sua publicação.
 
-Art. 4Q - Revogam-se as disposições em contrário.
+Art. 4º - Revogam-se as disposições em contrário.
 
 PALÃCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 23 de março de 1995; 107Q da Proclamação da República.
 

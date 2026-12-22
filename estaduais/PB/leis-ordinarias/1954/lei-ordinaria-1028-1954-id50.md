@@ -19,8 +19,8 @@ baixado_em: 2026-10-13
 
 LEI NO 1.028, DE 20 DE JABIRO DE 1954. concade репко. O Presidento de hesembléia Sas saber quo o Poder Logieletivo de Butado decreta o promalga a rogainto bai:
 
-**Art. 18** - Fica comedida a Hosana Cordeiro de Aran Jo, viâva do servidor falecido Olímpio Cordeiro de Ganha, una por - são nansal de @$ 500,00 (quinhentos cruzeiros).
+**Art. 1º** - Fica comedida a Hosana Cordeiro de Aran Jo, viâva do servidor falecido Olímpio Cordeiro de Ganha, una por - são nansal de @$ 500,00 (quinhentos cruzeiros).
 
-**Art. 28** - Para ocorrer às despesas coM e axamg io da presente Lei, no exercício do ano de 1954, fica aberto ao Govór- no do Estado o orédito espoaial na importândia de i) 6.000,00 (seis mil cruzeiros).
+**Art. 2º** - Para ocorrer às despesas coM e axamg io da presente Lei, no exercício do ano de 1954, fica aberto ao Govór- no do Estado o orédito espoaial na importândia de i) 6.000,00 (seis mil cruzeiros).
 
-**Art. 30** - A presento sai entrará en virar a par - tir de sua publicação, revogadas au disponiçõas de entrário. Paço da Assembléla Logialativa do Batado da Paraí ba, 20 de Janeiro de 1954. PRESIDENTE Capcio late e tele g 18 ESCRETÁRIO Saunatas 28 SECRETÁRIO (Pnhlicada no DIÁRIO DA ASSEMBLEIA LFGISLATIVA do dia 25/2/1954).
+**Art. 3º** - A presento sai entrará en virar a par - tir de sua publicação, revogadas au disponiçõas de entrário. Paço da Assembléla Logialativa do Batado da Paraí ba, 20 de Janeiro de 1954. PRESIDENTE Capcio late e tele g 18 ESCRETÁRIO Saunatas 28 SECRETÁRIO (Pnhlicada no DIÁRIO DA ASSEMBLEIA LFGISLATIVA do dia 25/2/1954).

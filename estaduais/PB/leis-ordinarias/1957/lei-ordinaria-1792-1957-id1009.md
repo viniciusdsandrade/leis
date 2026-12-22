@@ -21,8 +21,8 @@ ESTADO DA PARAIBA ASSEMBLEIA LEGISLATIVA João Pessoa, PI› IBI N$ 1.792, DE 23
 
 o Presidente da Assembléia faz saber que o Poder Legislativo do Estado decreta e promulga a seguinte lei;
 
-**Art. 18** - Fica o Poder Executivo autorizado a conceder um auxilio de (" 30.000,00 (trinta mil cruzeiros) à "União Estadual dos Estudantes da Paraiba" (UEEP), destinado ao pagamento dos aluguela & trazados, da séde da referida entidade.
+**Art. 1º** - Fica o Poder Executivo autorizado a conceder um auxilio de (" 30.000,00 (trinta mil cruzeiros) à "União Estadual dos Estudantes da Paraiba" (UEEP), destinado ao pagamento dos aluguela & trazados, da séde da referida entidade.
 
-**Art. 22** - Fica o Govêrno do Estado autorizado, 1gualmente, a abrir o necessário crédito especial para cumprimento da presente-- I01.
+**Art. 2º** - Fica o Govêrno do Estado autorizado, 1gualmente, a abrir o necessário crédito especial para cumprimento da presente-- I01.
 
-**Art. 38** - Esta lei entrará eu vigor na data de sua publ1- cação, revogadas as disposições en contrário. Paço da Asserbléia Legislativa do Estado da Paraíba, de Dezembro de 1957. Sem framan e ing PRESIDENTE 18 SECESTÁRIO Eduay euni 21 SECHETARIO
+**Art. 3º** - Esta lei entrará eu vigor na data de sua publ1- cação, revogadas as disposições en contrário. Paço da Asserbléia Legislativa do Estado da Paraíba, de Dezembro de 1957. Sem framan e ing PRESIDENTE 18 SECESTÁRIO Eduay euni 21 SECHETARIO

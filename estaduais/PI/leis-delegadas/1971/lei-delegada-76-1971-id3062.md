@@ -19,7 +19,7 @@ delgada
 
 Lei n. 76 de 28 de dezentade 1971 ESTADO DO PLALY Dispõe sôbre o Quadro de Pessoal da Secretaria de Obras Públicas. GOVERNADOR DO ESTADO DO PIAUI No uso de suas atribuições e com fundamento no Ato Institucional nº 8, de 02 de abril de 1969, Lei nº 2990, de 5 de novembro de novembro de 1969 e Reso lução nº 108, de 22 de junho de 1971, da Assembléia Legislativa do Estado, faz promulgar a seguinte Lei-Delegada:
 
-**Art. 12** - Fica reorganizado o Quadro de Pessoal da Secretaria de Obras Pú blicas, nos têrmos do Anexo a esta Lei.
+**Art. 1º** - Fica reorganizado o Quadro de Pessoal da Secretaria de Obras Pú blicas, nos têrmos do Anexo a esta Lei.
 
 **Art. 2º** - Revogadas as disposições em contrário, a presente Lei-Delegada Capito 20 29572 entrará em vigor na data de sua publicação. PALACIO DO GOVERNO DO ESTADO DO PIAUÍ, em Teresina, 18
 
@@ -27,7 +27,7 @@ delgada
 
 Lei n. 76 de 28 de dezentade 1971 ESTADO DO PLALY Dispõe sôbre o Quadro de Pessoal da Secretaria de Obras Públicas. GOVERNADOR DO ESTADO DO PIAUI No uso de suas atribuições e com fundamento no Ato Institucional nº 8, de 02 de abril de 1969, Lei nº 2990, de 5 de novembro de novembro de 1969 e Reso lução nº 108, de 22 de junho de 1971, da Assembléia Legislativa do Estado, faz promulgar a seguinte Lei-Delegada:
 
-**Art. 12** - Fica reorganizado o Quadro de Pessoal da Secretaria de Obras Pú blicas, nos têrmos do Anexo a esta Lei.
+**Art. 1º** - Fica reorganizado o Quadro de Pessoal da Secretaria de Obras Pú blicas, nos têrmos do Anexo a esta Lei.
 
 **Art. 2º** - Revogadas as disposições em contrário, a presente Lei-Delegada Capito 20 29572 entrará em vigor na data de sua publicação. PALACIO DO GOVERNO DO ESTADO DO PIAUÍ, em Teresina, 18
 
@@ -35,7 +35,7 @@ delgada
 
 Lei n. 76 de 28 de dezentade 1971 ESTADO DO PLALY Dispõe sôbre o Quadro de Pessoal da Secretaria de Obras Públicas. GOVERNADOR DO ESTADO DO PIAUI No uso de suas atribuições e com fundamento no Ato Institucional nº 8, de 02 de abril de 1969, Lei nº 2990, de 5 de novembro de novembro de 1969 e Reso lução nº 108, de 22 de junho de 1971, da Assembléia Legislativa do Estado, faz promulgar a seguinte Lei-Delegada:
 
-**Art. 12** - Fica reorganizado o Quadro de Pessoal da Secretaria de Obras Pú blicas, nos têrmos do Anexo a esta Lei.
+**Art. 1º** - Fica reorganizado o Quadro de Pessoal da Secretaria de Obras Pú blicas, nos têrmos do Anexo a esta Lei.
 
 **Art. 2º** - Revogadas as disposições em contrário, a presente Lei-Delegada Capito 20 29572 entrará em vigor na data de sua publicação. PALACIO DO GOVERNO DO ESTADO DO PIAUÍ, em Teresina, 18
 

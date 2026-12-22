@@ -41,7 +41,7 @@ Superintendência de Obras do Plano de Desenvolvimento do Estado, em havendo dif
 
 **Parágrafo único.** Os bens, obras, serviços ou valor pecuniário a que se refere o caput deste artigo deverão ser revertidos para ações de segurança pública e defesa social da Paraíba.
 
-**Art. 30** Esta Lei entra em vigor na data da sua publicação.
+**Art. 3º** Esta Lei entra em vigor na data da sua publicação.
 
 PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 06 de setembro de 2011; 1230 da
 

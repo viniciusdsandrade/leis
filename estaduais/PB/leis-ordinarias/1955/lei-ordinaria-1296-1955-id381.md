@@ -19,9 +19,9 @@ GOVERNO DA PARAÍBA -El N.1.296, de 26 de de 19 55 outubro Concede autílio para
 
 O Governador do Estado da Paraíba,: Faço saber que o Foder Legislativo decreta e eu sanciono seguinte Lei:
 
-**Art. 18** - Fica concedido um auxilio de conmil cruzeiros ( 100.000,00), destinado a auriliar a construção e ing talação do Ginásio Santa Maria Nadalena, da cidade de Teixeira.
+**Art. 1º** - Fica concedido um auxilio de conmil cruzeiros ( 100.000,00), destinado a auriliar a construção e ing talação do Ginásio Santa Maria Nadalena, da cidade de Teixeira.
 
-**Art. 20** - Para ocorrer às despesas decorren - tos da presente Lei, fica o Govêrno do Estado autorizado a abrir pela Secretaria de Educação e Saúde o necessário crédito.
+**Art. 2º** - Para ocorrer às despesas decorren - tos da presente Lei, fica o Govêrno do Estado autorizado a abrir pela Secretaria de Educação e Saúde o necessário crédito.
 
 **Art. 3º** - Esta Lei entrará em vigôr na data de sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíha, em Joño Fossos, 26 de outubro de 1955, 678 da Proclamação da Repú - plice•
 

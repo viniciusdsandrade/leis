@@ -23,11 +23,11 @@ Autoriza o Poder Executivo subsidiar passagens de categoria funcional que especi
 
 O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanciono a segtiintc l.ei:
 
-**Art. 10** - Fica o Poder Executivo autorizado a subsidiar, em até 100% (cem por cento), o valor das passagens dos Agentes de Segurança Penitenciári a no Serviço Estadual de Transportes Urbanos S.A. - SETUSA.
+**Art. 1º** - Fica o Poder Executivo autorizado a subsidiar, em até 100% (cem por cento), o valor das passagens dos Agentes de Segurança Penitenciári a no Serviço Estadual de Transportes Urbanos S.A. - SETUSA.
 
-**Art. 20** - Revogam-se as disposições em contrário.
+**Art. 2º** - Revogam-se as disposições em contrário.
 
-Art. 3Q - Esta Lei entra em vigor na data de sua publicação.
+Art. 3º - Esta Lei entra em vigor na data de sua publicação.
 
 PALÃCIO DO GOVERNO DO ESTADO DA PARA!BA, em João Pessoa, 19 de março de 1990; 1020 da Proclamação da República.
 

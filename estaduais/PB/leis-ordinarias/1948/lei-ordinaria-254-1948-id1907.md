@@ -21,8 +21,8 @@ LEI N° 254, DE 10 DE DEZEMBRO DE 1948 Abre crédito para ampliação do Grupo E
 
 O Presidente da Assembléia faz saber que o Poder Legislativo do Estado decreta e promulga a seguinte Lei:
 
-**Art. 18** - Fica o Govêrno do Estado autorizado a abrir o crédito de @ 100.000,00 ( Cem m11 cruzeiros ) para as necessárias ampliações do Grupo Escolar "Coêlho Lisboa" , situado na cidade de Santa Luzia.
+**Art. 1º** - Fica o Govêrno do Estado autorizado a abrir o crédito de @ 100.000,00 ( Cem m11 cruzeiros ) para as necessárias ampliações do Grupo Escolar "Coêlho Lisboa" , situado na cidade de Santa Luzia.
 
-**Art. 28** - O credito referido no art. 18 tera sua vigência prorrogada até o exercíeio de 1949, revogadas as disposições em contrário. Paço da Assembléia Legislativa do Estado da Paraíba, em 10 de Dezembro de 1948. винітна валя YEPM/
+**Art. 2º** - O credito referido no art. 18 tera sua vigência prorrogada até o exercíeio de 1949, revogadas as disposições em contrário. Paço da Assembléia Legislativa do Estado da Paraíba, em 10 de Dezembro de 1948. винітна валя YEPM/
 
 Pablioada no DIÁRIO OFICIAL de 15 de desembro corrente. SICRETARIA DA ASSEMBLÉIA, 25-DEIOMDRO-1948.

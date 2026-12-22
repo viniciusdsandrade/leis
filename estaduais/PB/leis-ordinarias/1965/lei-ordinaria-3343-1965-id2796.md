@@ -23,7 +23,7 @@ O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e
 
 ### TÍTULO I DA ESTRUYURA CAPITULO I DOS ÓRGÃOS
 
-**Art. 18** - 1 Secretaria de Educação e Cultur, sob o responsabilidade do Secretário de Educação e Cultura, compreende os seguintes órgãos: A - ÓRGÃOS DE ASSISSORAMENTO DIRETO DO SECRETÁRIO:
+**Art. 1º** - 1 Secretaria de Educação e Cultur, sob o responsabilidade do Secretário de Educação e Cultura, compreende os seguintes órgãos: A - ÓRGÃOS DE ASSISSORAMENTO DIRETO DO SECRETÁRIO:
 
 I - Gabinete do Secretario
 
@@ -67,7 +67,7 @@ V - Setor Especial de Convenios
 
 #### CAPÍTULO II DOS ÓRGÃOS DE ASSESSORANENTO DIRETO DO GABINTE
 
-**Art. 28** - O Gabinete do Secretário, que será dirigido por um Chefe de Gabinete, ajudado por adjunto e dois (?) Oficiais de Gabinete , teré a seguinte estrutura:
+**Art. 2º** - O Gabinete do Secretário, que será dirigido por um Chefe de Gabinete, ajudado por adjunto e dois (?) Oficiais de Gabinete , teré a seguinte estrutura:
 
 - 3 -
 
@@ -81,9 +81,9 @@ IV - Serviço de Relações Públicas
 
 V - Portaria DA ROCURADORIA JURÍDICA
 
-**Art. 38** - A Procuradoria Jurídica é o orgão encarregado do assessoramento jurídico de Secretaria de Educação e Cultura, ben como do desempenho de tôdas as funções que lhe sejan pertinentes.
+**Art. 3º** - A Procuradoria Jurídica é o orgão encarregado do assessoramento jurídico de Secretaria de Educação e Cultura, ben como do desempenho de tôdas as funções que lhe sejan pertinentes.
 
-**Art. 48** - A Procuradoria Jurídica, no desempenho de suas funções e para assegurar uniformidade de pensamento e ação jurídica no Estado, manterá os necessários contatos com a Procuradoria Geral do Estado.
+**Art. 4º** - A Procuradoria Jurídica, no desempenho de suas funções e para assegurar uniformidade de pensamento e ação jurídica no Estado, manterá os necessários contatos com a Procuradoria Geral do Estado.
 
 **Art. 58** - A Procuradoria Jurídica será integrade de: 1 - Procurador Jurídico de Assuntos da Administração Geral da Secretaria; 1 - Procurador Jurídico dos Conselhos Consultivos da Secretaria de Educação e Cultura (Conselho Estady al de Educação; Conselho Estadual de Cultura; Con selho Regional de Desportos) e do Setor de Convénios de âmbito nacional:
 

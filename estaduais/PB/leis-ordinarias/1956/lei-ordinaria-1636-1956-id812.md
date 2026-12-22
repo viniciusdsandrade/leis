@@ -27,4 +27,4 @@ PUBLICADA NO DIARIO OFICIAL DE 21-DEZEMBRO-1956. GABINETE CIVIL, 21-DEZEMBRO-195
 
 — 2 - ros). NOTA - Nenhuma comissão podera exceder de 0$ 100,00 (cem cruzeiros)."
 
-**Art. 28** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. Palacio do Govêrno do Estado da Paraiba, em João Fessoa, 15 de dezembro de 1956, 688 da Proclamação da República. Kariaditesan
+**Art. 2º** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. Palacio do Govêrno do Estado da Paraiba, em João Fessoa, 15 de dezembro de 1956, 688 da Proclamação da República. Kariaditesan

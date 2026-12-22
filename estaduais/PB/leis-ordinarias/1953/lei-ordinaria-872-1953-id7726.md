@@ -19,8 +19,8 @@ ESTADO DA PARAIBA ASSEMBLÉIA LEGISLATIVA JOÃO PESSOA, P.B. LAX R° 272, DE 15 
 
 O Presidente da Assembléia faz saber que o Po - der Legialativo do Estado decreta e promilga a seguinte Lei;
 
-**Art. 10** - Fica o Govêrno do Estado autorizado a conceder a D. luzia Dentas da 51lva, viúva do ex-sargento de Força Policial do Estado, Pedro Ezequiel da Silva, a pensão neg sal de (7 250,00 (duzentos e ciriquenta cruzeiros).
+**Art. 1º** - Fica o Govêrno do Estado autorizado a conceder a D. luzia Dentas da 51lva, viúva do ex-sargento de Força Policial do Estado, Pedro Ezequiel da Silva, a pensão neg sal de (7 250,00 (duzentos e ciriquenta cruzeiros).
 
-**Art. 20** - É o Poder Executivo autorizado a a- bir o crédito necessário para ocorrer às despesas decorrentes da presente Lei.
+**Art. 2º** - É o Poder Executivo autorizado a a- bir o crédito necessário para ocorrer às despesas decorrentes da presente Lei.
 
-**Art. 38** - Revogan-se as disposições em contrá ri0. Paço da Assembléia Legialativa do Estado da PA raíba, on 15 de janeiro de 1953. Den Bila Sah PRESIDENIO Seituliou Con: Da Fortastiti da SECRETÁRIO bastangey 20 SECRETÁRIO Publicada no DIÁRIO DO PODER LEGISIATIVO de 3 de fevere de 1953
+**Art. 3º** - Revogan-se as disposições em contrá ri0. Paço da Assembléia Legialativa do Estado da PA raíba, on 15 de janeiro de 1953. Den Bila Sah PRESIDENIO Seituliou Con: Da Fortastiti da SECRETÁRIO bastangey 20 SECRETÁRIO Publicada no DIÁRIO DO PODER LEGISIATIVO de 3 de fevere de 1953

@@ -21,7 +21,7 @@ LEI N.2.443 de 12 de Outubro de 1961 Autoriza o Govêrno do Esta do a construir 
 
 O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 19** - Fica o Govêrno do Estado autorizado a construir, na cidade de Caatingueira, um prédio destinado à Delegacia e Cadeia Pública.
+**Art. 1º** - Fica o Govêrno do Estado autorizado a construir, na cidade de Caatingueira, um prédio destinado à Delegacia e Cadeia Pública.
 
 **Art. 2º** - Para fazer face ao cumprimento da presente Lei, fica o Chefe do Executivo Estadual autorizado a abrir, pela Secretaria de Viação e Obras Públicas, o crédito especial de $ 200.000,00 (duzentos mil cruzeiros), con vigência em 2 (dois) exercícios.
 

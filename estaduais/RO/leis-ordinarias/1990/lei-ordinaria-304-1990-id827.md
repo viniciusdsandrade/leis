@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 304, de 28 de dezembro de 1990
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 GOVERNO DO ESTADO DE RONDÔNIA
 
 GOVERNADORIA
@@ -23,7 +25,7 @@ Dispõe sobre o Plano Plurianual do Estado de Rondônia para o período de 1991 
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA, faço saber que a Assembléia Legislativa decreta e eu sanciono a seguin n i i te Lei:
 
-Art. 1Q - O Plano Plurianual do Estado de Ron
+Art. 1º - O Plano Plurianual do Estado de Ron
 
 dônia para o período de 1991 a 1993, constituído pelos ane xos constantes desta Lei, será executado nos termos da Lei de Diretrizes Orçamentárias de cada exercício e do Orçamen to Anual.
 
@@ -31,7 +33,7 @@ dônia para o período de 1991 a 1993, constituído pelos ane xos constantes des
 
 Art. 3s - Esta Lei entrará em vigor a partir de lê de janeiro de 1991.
 
-Art. 4Q - Revogam-se as disposições em contrário. Palácio do Governo do Estado de Rondônia, em 28 de dezembro de 1990, 103° da República.
+Art. 4º - Revogam-se as disposições em contrário. Palácio do Governo do Estado de Rondônia, em 28 de dezembro de 1990, 103° da República.
 
 JERONIMO GARCIA DE SANTA(NA
 

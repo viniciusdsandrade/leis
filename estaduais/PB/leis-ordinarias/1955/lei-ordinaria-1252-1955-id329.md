@@ -21,7 +21,7 @@ LEI N. 1.252, de 29 de Concede auxílio ao "Pronto Socor de Campina Grande. ro�
 
 O Governador do Estado da Paralba, Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei :
 
-**Art. 10** - Fica concedido um auxílio de ... 0$ 600.000,00 (seiscentos mil cruzeiros) ao "Pronto Socorro" da c1- dade de Campina Grande, para aquisição de dois carros "Ambulân - cia" para socorros de urgencia.
+**Art. 1º** - Fica concedido um auxílio de ... 0$ 600.000,00 (seiscentos mil cruzeiros) ao "Pronto Socorro" da c1- dade de Campina Grande, para aquisição de dois carros "Ambulân - cia" para socorros de urgencia.
 
 **Art. 2°** - O auxílio de que trata esta Lei deverá ser entregue à Prefeitura Municipal de Campina Grande, para o fim especificado.
 

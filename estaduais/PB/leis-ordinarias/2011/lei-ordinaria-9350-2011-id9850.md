@@ -29,7 +29,7 @@ O GOVERNADOR DO ESTADO DA PARAÍBA:
 
 Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 10** Fica transformada a atual Secretaria Especial de Estado da Representação Institucional - SERl na Secretaria de Estado do Desenvolvimento e da Articulação Municipal- SEDAM,
+**Art. 1º** Fica transformada a atual Secretaria Especial de Estado da Representação Institucional - SERl na Secretaria de Estado do Desenvolvimento e da Articulação Municipal- SEDAM,
 
 **§ 10** A Secretaria de Estado do Desenvolvimento e da Articulação Municipal tem sede e foro na Capital do Estado da Paraíba,
 

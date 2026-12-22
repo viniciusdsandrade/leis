@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 96, de 08 de dezembro de 1993
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 ->»
 
 Gabinete do Governador
@@ -25,7 +27,7 @@ e Lei Complementar nQ 58, de 07 de julho de 1992.
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA, fa ço saber que a Assembléia Legislativa decreta e eu sanciono a se guinte Lei Complementar:
 
-**Art. 19** - As Tabelas Salariais constan
+**Art. 1º** - As Tabelas Salariais constan
 
 tes do Anexo IV â Lei Complementar nQ 67, de 09 de dezembro de 199 2, alterada pela Lei Complementar nQ 91, de 03 de novembro de 1993, que contém os vencimentos básicos, gratificações de repre sentação e funções gratificadas dos servidores públicos estaduais, civis e militares da Administração Direta do Poder Executivo, Au tarquias e Fundações, ficam reajustadas no percentual de 25% (vin te e cinco por cento), a partir de 1Q de novembro do corrente ano.
 
@@ -49,21 +51,21 @@ I : i <\*• • %; j\*M»1 OjJ|fQ QU 0f[<9J^4 «
 
 Gabinete do Governador
 
-Art. 2Q - O reajuste de 25% (vinte e cinco por cento) de que trata o artigo anterior, é extensivo aos servidores públicos civis ativos, inativos e pensionistas do Poder Legislativo, do Poder Judiciário, do Ministério Público e do Tri\_ bunal de Contas.
+Art. 2º - O reajuste de 25% (vinte e cinco por cento) de que trata o artigo anterior, é extensivo aos servidores públicos civis ativos, inativos e pensionistas do Poder Legislativo, do Poder Judiciário, do Ministério Público e do Tri\_ bunal de Contas.
 
 **Parágrafo único** - Aplica-se, no que couber, o reajuste desta Lei Complementar, aos servidores do Ins tituto de Previdência dos Servidores Públicos do Estado de Rondo nia-IPERON e Departamento Estadual de Trânsito-DETRAN/RO, regula dos pelas Leis Complementares nQs 86, de 02 de agosto de 1993 e 88, de 26 de agosto de 1993, respectivamente.
 
-Art. 3Q - Fica o Poder Executivo auto
+Art. 3º - Fica o Poder Executivo auto
 
 rizado a conceder reajustes salariais aos servidores estaduais no período de recesso Legislativo.
 
-Art. 4Q - O § 3Q do art. 36, da Lei Com plementar nQ 67, de 09 de dezembro de 1992, passa a vigorar com nova redação:
+Art. 4º - O § 3Q do art. 36, da Lei Com plementar nQ 67, de 09 de dezembro de 1992, passa a vigorar com nova redação:
 
 "Art. 36 -
 
 § 3Q - A gratificação instituída no "caput" deste artigo é extensiva ao ocupante do cargo de Médico, lotado no Instituto de Previdência dos Servidores Públicos do Es\_ tado de Rondônia-IPERON, bem como aos servidores lotados no Depar tamento de Informações e Estatística de Saúde/SESAU, responsáveis em fiscalizar os quantitativos cobrados nos processos de despesas médico-hospitalares, odontologicas e laboratoriais e inspecionar a qualidade dos serviços prestados pelas entidades conveniadas com o IPERON e SUS, e aos ocupantes de cargo de Assistente Jurídi co, lotados e em efetivo exercício, na Divisão de Legislação de Pessoal-DLP, Comissão Permanente de Processo Administrativo Dis cipliria^-CPPAD e Fundação de Assistência Judiciária de Rondônia- í^JNAJUR, nas demais autarquias e Fundações".
 
-Art. 5Q - A Subseção I, da Seção IV, ítulo II, Título III, da Lei Complementar nQ 68, de 09 de de zembro de 1992, passa a vigorar com a seguinte redação:
+Art. 5º - A Subseção I, da Seção IV, ítulo II, Título III, da Lei Complementar nQ 68, de 09 de de zembro de 1992, passa a vigorar com a seguinte redação:
 
 Gabinete do Governador Q3
 
@@ -89,13 +91,13 @@ X #-.
 
 GOVERNO DO ESTADO DE RONDÔNIA 04 Gabinete do Governador
 
-Art. 6Q - O art. 75, da Lei Complemen tar nQ 58, de 07 de julho de 1992, passa a vigorar com a seguinte redação:
+Art. 6º - O art. 75, da Lei Complemen tar nQ 58, de 07 de julho de 1992, passa a vigorar com a seguinte redação:
 
 "Art. 75 - Ao policial civil ou mili^ tar, nomeado para o exercício de cargo de provimento em comissão é facultado optar pelo vencimento e demais vantagens de seu cargo efetivo, acrescido da gratificação de representação do cargo em comissão".
 
-Art. 7Q - Esta Lei Complementar entra em vigor na data de sua publicação, produzindo seus efeitos finan ceiros a partir de 1Q de novembro de 1993.
+Art. 7º - Esta Lei Complementar entra em vigor na data de sua publicação, produzindo seus efeitos finan ceiros a partir de 1Q de novembro de 1993.
 
-Art. 8Q - Revogam-se as disposições em contrário.
+Art. 8º - Revogam-se as disposições em contrário.
 
 Palácio do Governo do Estado de Rondo nia, em 08 de dezembro de 1993, 105Q da República.
 

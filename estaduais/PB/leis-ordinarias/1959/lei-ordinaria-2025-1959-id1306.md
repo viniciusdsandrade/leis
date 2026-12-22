@@ -21,7 +21,7 @@ LEI N° 2.025 de 3 de Abr11 de 19 59 Autoriza a abertura do crédito de Cr$ 17.2
 
 O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 12** - Fica o Poder Executivo autorizado a abrir o crédito especial de 0$ 17.200.000,00 (dezessete milhões e duzentos mil cruzeiros) destinado à execução de obras públicas a seguir especifica das:
+**Art. 1º** - Fica o Poder Executivo autorizado a abrir o crédito especial de 0$ 17.200.000,00 (dezessete milhões e duzentos mil cruzeiros) destinado à execução de obras públicas a seguir especifica das:
 
 a) construção do reservatório de água no cruzamento das Avenidas Princesa Isabel e D. Pe - dro I ...................... Cc$ 12.000.000,00
 
@@ -37,4 +37,4 @@ PUBLICADO NO D.O. TETA LATA Fm 5/ 4 / 1959
 
 **Art. 3º** - O crédito de que trata a presente Lei terá a vigência de dois (2) exercícios, podendo ser prorroga do por igual período.
 
-**Art. 48** - Revogam-se as disposições em contrá - rio. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 3 de abril de 1959; 712 da Proclamação da República. eaı
+**Art. 4º** - Revogam-se as disposições em contrá - rio. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 3 de abril de 1959; 712 da Proclamação da República. eaı

@@ -31,11 +31,11 @@ II - 1% (um por cento), ao dia do valor do imposto pelo nao recolhimento do déb
 
 Parágrafo Único - Após 30 (trinta) dias, contados do término do prazo previsto para o recolhimento tempestivo, além das penalidades previstas nos incisos I e II, deste artigo, o débito será acrescido dos juros de mora de 1% (um por cento) ao mes.
 
-Art. 2Q - Ficam revogados os incisos III e IV do art. 48, da Lei nQ 4.125, de 27 de dezembro de 1979, alterados pelo art. lQ, da Lei nQ 4.475, de 28 de junho de 1983.
+Art. 2º - Ficam revogados os incisos III e IV do art. 48, da Lei nQ 4.125, de 27 de dezembro de 1979, alterados pelo art. lQ, da Lei nQ 4.475, de 28 de junho de 1983.
 
-Art. 3Q - Revogam-se as disposições em contrário.
+Art. 3º - Revogam-se as disposições em contrário.
 
-Art. 4Q - Esta Lei entra em vigor na data de sua publicação.
+Art. 4º - Esta Lei entra em vigor na data de sua publicação.
 
 PALÁCIO DO GOVERNO DO ESTADO DA PARA!BA, em João Pessoa, 08 de setembro de 1988, lOOQ da Proclamação da República.
 

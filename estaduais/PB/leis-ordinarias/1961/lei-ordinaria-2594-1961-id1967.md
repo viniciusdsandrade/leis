@@ -21,8 +21,8 @@ LEI N. 2.594 de 8 de Novembro de 1961 Autoriza o Govêrno do Esta do a construir
 
 O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 12** - Fica o Govêrno do Estado autorizado a abri r pela Secretaria de Saúde e Assistência Social, o crédito de (r$ ... 300.000,00 (trezentos mil cruzeiros) para a construção de um prédio para o Pôsto de Saúde de Tacima.
+**Art. 1º** - Fica o Govêrno do Estado autorizado a abri r pela Secretaria de Saúde e Assistência Social, o crédito de (r$ ... 300.000,00 (trezentos mil cruzeiros) para a construção de um prédio para o Pôsto de Saúde de Tacima.
 
-**Art. 22** - Esta Lei entrará em vigor na data de sua pu - blicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 8 de novembro de 1961; 721 da Proclamação da República. Jea
+**Art. 2º** - Esta Lei entrará em vigor na data de sua pu - blicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 8 de novembro de 1961; 721 da Proclamação da República. Jea
 
 15 11

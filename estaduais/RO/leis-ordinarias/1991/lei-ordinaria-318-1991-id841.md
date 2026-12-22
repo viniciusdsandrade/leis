@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 318, de 03 de julho de 1991
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
 
 LEI NQ 318 DE 03 DE JULHO DE 1991
@@ -21,9 +23,9 @@ Revoga as Leis n°s 67, de 14 de novembro de 1985 e 155, de 03 de junho de 1987.
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA, faço saber que a Assembléia Legislativa decreta e eu sanciono a seguinte Lei: T
 
-Art. 1Q - Ficam revogadas as Leis n°s 67, de 14 de novembro de 1985 e 155, de 03 de junho de 1987.
+Art. 1º - Ficam revogadas as Leis n°s 67, de 14 de novembro de 1985 e 155, de 03 de junho de 1987.
 
-Art. 2Q - Esta Lei entra em vigor na data de sua publicação.
+Art. 2º - Esta Lei entra em vigor na data de sua publicação.
 
 Palácio do Governo do Estado de Ron dônia, em 03 de julho de 1991, 103Q da República.
 

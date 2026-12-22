@@ -31,7 +31,7 @@ Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei;
 
 #### CAPíTULO I DA REGIÃO METROPOLITANA DE JOÃO PESSOA
 
-**Art. 10** - Fica criada a Região Metropolitana de João Pessoa, integrada pelos Municípios de Bayeux, Cabedelo, Conde, Cruz do Espírito Santo, João Pessoa, Lucena, Mamanguape, Rio Tinto e Santa Rita, na forma prevista no art. 24 da Constitu ição do Estado da Paraiba.
+**Art. 1º** - Fica criada a Região Metropolitana de João Pessoa, integrada pelos Municípios de Bayeux, Cabedelo, Conde, Cruz do Espírito Santo, João Pessoa, Lucena, Mamanguape, Rio Tinto e Santa Rita, na forma prevista no art. 24 da Constitu ição do Estado da Paraiba.
 
 **§ 10** - Em até trin ta dias após a publicação desta Lei , os Mun icipios listados no caput deste art igo deverão, por seus Prefeitos, comunicar a conco rd ância em participar da Região Metropolitana ora criada , sob pena de exclusão .
 

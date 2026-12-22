@@ -21,7 +21,7 @@ LEI N° 3,772 , de 18 de de 1974 dezembro Concede Título de Cidadão Paraibano 
 
 O GOVERNADOR DO ESTADO DA PARAIBA I Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 12** - Fica concedido o Título de Cidadão Paraibano a LEOPOLDO RODRIGUES PINHEIRO, nascido no municipio de Solonópole, no Estado do Ceará, em 20 de julho de 1912.
+**Art. 1º** - Fica concedido o Título de Cidadão Paraibano a LEOPOLDO RODRIGUES PINHEIRO, nascido no municipio de Solonópole, no Estado do Ceará, em 20 de julho de 1912.
 
 **Art. 2°** - Revogam-se as disposições em con - trário. Palácio do Governo do Estado da Paraíba, em João Pessoa, 18 de dezembro de 1974; 86e da Proclamação da Repú - blica.
 

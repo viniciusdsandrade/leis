@@ -13,6 +13,8 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 130, de 12 de junho de 1996
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 ESTADO DE RONDONIA
 
 ASSEMBLÉIA LEGISLATIVA x
@@ -23,9 +25,9 @@ Aprova o nome do Senhor Izael Torres para o cargo de Administrador do Município
 
 A ASSEMBLÉIA LEGISLATIVA DO ESTADO DE RONDÔNIA, decreta:
 
-**Art. 10** - Fica aprovado o nome do Senhor Izael Torres para o cargo de Administrador do Município de Buritis.
+**Art. 1º** - Fica aprovado o nome do Senhor Izael Torres para o cargo de Administrador do Município de Buritis.
 
-**Art. 20** - Este D reto egislativo entra em vigor na data de sua publicação.
+**Art. 2º** - Este D reto egislativo entra em vigor na data de sua publicação.
 
 ~~~~\*WWol.contrário.
 

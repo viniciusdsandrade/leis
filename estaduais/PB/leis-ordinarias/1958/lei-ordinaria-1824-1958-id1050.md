@@ -19,7 +19,7 @@ GOVERNO DA PARAIBA LEl N. 1.824 de 11 de agosto de 19 58 Leva para 3,7% à impos
 
 O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 19** - Fica elevado para 3,7% (três e sete décimos por cento) o imposto sôbre vendas e consignações.
+**Art. 1º** - Fica elevado para 3,7% (três e sete décimos por cento) o imposto sôbre vendas e consignações.
 
 **Art. 2º** - A presente Lei entrará em vigor na data de a sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa 11 de agosto de 1958, 70% da Proclamação da Republica. сми
 

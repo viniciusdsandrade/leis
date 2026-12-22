@@ -23,6 +23,6 @@ O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e
 
 Art. 1e - Fica reconhecida de utilidade publica a ASSOCIAÇÃO CULTURAL DOS ARTESÃOS DE LAGOA SECA.
 
-**Art. 22** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. PALACIO DO GOVERNO DO ESTADO DA PARAIBA, em João Pes soa, 18 de dezembro de 1981; 939 da Proclamação da República. (Tarcísio de Miranda Burity) GOVERNADOR (Ananias Pordeus Gadelha) SECRETARIO DO INTERIOR E JUSTIÇA
+**Art. 2º** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. PALACIO DO GOVERNO DO ESTADO DA PARAIBA, em João Pes soa, 18 de dezembro de 1981; 939 da Proclamação da República. (Tarcísio de Miranda Burity) GOVERNADOR (Ananias Pordeus Gadelha) SECRETARIO DO INTERIOR E JUSTIÇA
 
 PUBLICADO NO D. OFICIAL DESTA DATA Tra l3/02/ 1982 Tpudes

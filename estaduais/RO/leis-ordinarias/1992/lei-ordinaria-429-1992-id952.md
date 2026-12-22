@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 429, de 21 de julho de 1992
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 •\*Y
 
 GOVERNADORIA
@@ -25,7 +27,7 @@ O GOVERNADOR DO ESTADO DE RONDÔNIA, faço sa
 
 '. ber que a Assembléia Legislativa decreta e eu sanciono a seguin te Lei:
 
-Art. 1Q - A normatização, a fiscalização, a padronização e a classificação de produtos de origem vegetal, seus subprodutos e resíduos de valor econômico, serão regidas pe Ia presente Lei.
+Art. 1º - A normatização, a fiscalização, a padronização e a classificação de produtos de origem vegetal, seus subprodutos e resíduos de valor econômico, serão regidas pe Ia presente Lei.
 
 **Parágrafo único** - A fiscalização será exer cida com base nas normas e padrões de classificação, exigida a garantia de qualidade do produto, quando comercializado ou expôs to â venda. â
 
@@ -51,9 +53,9 @@ for disposto em regulamento e norma de seu padrão.
 
 **Art. 4°** - Os serviços de classificação pode rão ser prestados por pessoas físicas ou jurídicas de direito privado, ficando sujeitas à fiscalização, conforme esta Lei e respectiva regulamentação.
 
-Art. 5Q - O fornecimento de normas epadrões físicos dos produtos regionais e outras prestações de serviços, serão pagos mediante taxa com valores fixados pelo setor compe tente da Secretaria de Estado da Agricultura, Indústria e Comer cio.
+Art. 5º - O fornecimento de normas epadrões físicos dos produtos regionais e outras prestações de serviços, serão pagos mediante taxa com valores fixados pelo setor compe tente da Secretaria de Estado da Agricultura, Indústria e Comer cio.
 
-Art. 6Q - A infringência aos dispositivos desta Lei e a sua regulamentação, isolada e cumulativamente,sem prejuízo das responsabilidades civil e penal, acarretará as se guintes sanções administrativas:
+Art. 6º - A infringência aos dispositivos desta Lei e a sua regulamentação, isolada e cumulativamente,sem prejuízo das responsabilidades civil e penal, acarretará as se guintes sanções administrativas:
 
 I - advertência;
 
@@ -85,9 +87,9 @@ bilidade e ãs custas do infrator, sem direito ã indenização.
 
 Art. 7e - o Poder Executivo regulamentará esta Lei no prazo de 60 (sessenta) dias.
 
-Art. 8Q - Esta Lei entra em vigor na data de sua publicação,
+Art. 8º - Esta Lei entra em vigor na data de sua publicação,
 
-Art. 9Q - Revogam-se as disposições em con trario,
+Art. 9º - Revogam-se as disposições em con trario,
 
 Palácio de overno do Estado de Rondônia, em 21 de julho de 1992, 104Q dá República.
 

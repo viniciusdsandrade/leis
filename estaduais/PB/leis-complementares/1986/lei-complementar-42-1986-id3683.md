@@ -23,9 +23,9 @@ O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e
 
 ### TÍTULO I DISPOSIÇÕES PRELIMINARES
 
-**Art. 19** - Esta Lei regula os Serviços Jurídicos da Pro curadoria Geral do Estado - PGE, define sua competência e a dos ór gãos que compõem sua estrutura básica.
+**Art. 1º** - Esta Lei regula os Serviços Jurídicos da Pro curadoria Geral do Estado - PGE, define sua competência e a dos ór gãos que compõem sua estrutura básica.
 
-**Art. 29** - Para os efeitos desta Lei, os Serviços Jurí dicos compreendem o conjunto de atividades de natureza jurídica, con tenciosa, exercidas no interesse e na defesa do Estado por seus Procu radores.
+**Art. 2º** - Para os efeitos desta Lei, os Serviços Jurí dicos compreendem o conjunto de atividades de natureza jurídica, con tenciosa, exercidas no interesse e na defesa do Estado por seus Procu radores.
 
 ### TÍTULO II DA PROCURADORIA GERAL DO ESTADO
 
@@ -35,9 +35,9 @@ P. Otan 12 /486 - 25. edua Rip. 2"1 :"
 
 Fls. 02
 
-**Art. 39** - A Procuradoria Geral do Estado é o órgão de representação global do Estado em juizo, de assessoramen to direto do Governador, de consultoria superior do Poder Executi vo e de controle jurídico-administrativo dos órgãos e entidades da administração estadual.
+**Art. 3º** - A Procuradoria Geral do Estado é o órgão de representação global do Estado em juizo, de assessoramen to direto do Governador, de consultoria superior do Poder Executi vo e de controle jurídico-administrativo dos órgãos e entidades da administração estadual.
 
-**Art. 49** - Compete à Procuradoria Geral do Es tado:
+**Art. 4º** - Compete à Procuradoria Geral do Es tado:
 
 I - representar o Estado da Paraíba judicial e extrajudicialmente;
 
@@ -69,7 +69,7 @@ Parágrafo Único - Os pronunciamentos da Procu doria Geral do Estado, nos proce
 
 ##### SEÇÃO I DA ESTRUTURA
 
-**Art. 59** - A Procuradoria Geral do Estado, tem
+**Art. 5º** - A Procuradoria Geral do Estado, tem
 
 F1s. 04 a seguinte estrutura organizacional básica: 1 - NÍVEL DE DIREÇÃO SUPERIOR E ESPECIAL: - Procuradoria Geral do Estado - Conselho de Procuradores do Estado 2 - NÍVEL DE GERÊNCIA: - Procurador Geral Adjunto 3 - NÍVEL DE ATUAÇÃO INSTRUMENTAL: - Unidade Setorial de Administração - Unidade Setorial de Finanças 4 - NÍVEL DE EXECUÇÃO PROGRAMÁTICA: - Procuradorias Especializadas
 
@@ -83,15 +83,15 @@ IV - Trabalhista
 
 V - Tribunal de Contas 5 - NÍVEL DE ATUAÇÃO REGIONAL: - Núcleos Regionais.
 
-**Art. 69** - O detalhamento organizacional a ni vel divisional e inferior sera estabelecido em regulamento a ser aprovado por Decreto do Poder Executivo.
+**Art. 6º** - O detalhamento organizacional a ni vel divisional e inferior sera estabelecido em regulamento a ser aprovado por Decreto do Poder Executivo.
 
 ##### SEÇÃO II DOS ÓRGÃOS DE DIREÇÃO SUPERIOR SUB-SEÇÃO I DO PROCURADOR GERAL DO ESTADO
 
-**Art. 79** - A Procuradoria Geral do Estado se ra dirigida por um Procurador Geral, nomeado em Comissão pelo Go vernador, dentre bachareis em Direito de notório saber jurídico , preferencialmente pertencente ao quadro da carreira de Procurador do Estado.
+**Art. 7º** - A Procuradoria Geral do Estado se ra dirigida por um Procurador Geral, nomeado em Comissão pelo Go vernador, dentre bachareis em Direito de notório saber jurídico , preferencialmente pertencente ao quadro da carreira de Procurador do Estado.
 
 Fls. 05 tem
 
-**Art. 89** - O Procurador Geral do Estado, as seguintes atribuições:
+**Art. 8º** - O Procurador Geral do Estado, as seguintes atribuições:
 
 I - receber citações iniciais e notificações propostas contra o Estado ou de seu inte resse;
 
@@ -121,7 +121,7 @@ XII - determinar a correição de natureza técnica nos órgãos de apoio juríd
 
 XIII - encaminhar ao Governador proposta do Conse lho de Procuradores relativa às promoções dos integrantes da série de classe dos Pro curadores. SUB-SEÇÃO II DO CONSELHO DE PROCURADORES
 
-**Art. 98** - O Conselho de Procuradores compõe-se de:
+**Art. 9º** - O Conselho de Procuradores compõe-se de:
 
 I - Membros natos: a - O Procurador Geral do Estado b - O Procurador Geral Adjunto
 

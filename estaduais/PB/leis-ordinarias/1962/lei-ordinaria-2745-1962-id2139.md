@@ -25,12 +25,12 @@ O GOVERNADOR DO ESTADO DA PARAIBA I Faço saber que o Poder Legislativo, decreta
 
 **Art. 2º** - O Govêrno do Estado promoverá convê - nios com as Prefeituras Municipais, que se obrigarão a doar uma área encravada no perímetro urbano, nunca inferior a vin te metros de frente por quarenta de fundos, nas respectivas sédes de Comarcas.
 
-**Art. 39** - Os Juízes residentes se obrigarao a pagar a importância de três mil cruzeiros mensais ao Estado, a título de aluguel, descontados em folhas de pagamento, res ponsabilizando-se, ainda pela conservação do imóvel.
+**Art. 3º** - Os Juízes residentes se obrigarao a pagar a importância de três mil cruzeiros mensais ao Estado, a título de aluguel, descontados em folhas de pagamento, res ponsabilizando-se, ainda pela conservação do imóvel.
 
 **Parágrafo único** - As casas residenciais dos ma gistrados terão modélo uniforme e nao poderão ser ocupadas,
 
 GOVÊRNO DA PARAÍBA - 2 - sob qualquer hipótese ou pretexto, por terceiros ou particulares, mesmo no periodo de recesso forense.
 
-**Art. 42** - Os benefícios constantes da presente Led serão deferidos, exclusivamente, por intermédio do Montepio do Estado, obedecida a legislação que rege esta instituição.
+**Art. 4º** - Os benefícios constantes da presente Led serão deferidos, exclusivamente, por intermédio do Montepio do Estado, obedecida a legislação que rege esta instituição.
 
-**Art. 52** - Revogadas as disposições em contrário , esta Lei entrará em vigor na data de sua publicação. Palácio do Govêrno do Estado da Paraíba, em Joao Pessoa, 2 de Janeiro de 1962; 732 da Proclamação da Repúbli ca.
+**Art. 5º** - Revogadas as disposições em contrário , esta Lei entrará em vigor na data de sua publicação. Palácio do Govêrno do Estado da Paraíba, em Joao Pessoa, 2 de Janeiro de 1962; 732 da Proclamação da Repúbli ca.

@@ -23,7 +23,7 @@ O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa de
 
 **§ 2º.** Cada Coordenadoria Regional de Educação - CRE designará 1 (um) responsável pelo Programa Escola do Novo Tempo, sendo 1 (um) profissional do magistério, o qual acompanhará o desenvolvimento do Programa dentro das CREs, fazendo jus ao recebimento de gratificação no valor mensal de R$ 900,00 (novecentos reais) a ser paga com recursos oriundos do Governo Federal.
 
-Art. 19.
+Art. 1º.
 
 I -
 

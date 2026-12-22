@@ -19,6 +19,6 @@ ESTADO DA PARAÍBA 27 12 ASSEMBLEIA LEGISLATIVA João Pessoa, Ph IEI N° 1.786, 
 
 O Presidente da Assembleia faz saber que o Poder Legislativo do Estado decreta e promulga a seguinte Lei:
 
-**Art. 10** - Ficam criados, no Quadro Permanente do Estado , o cargo de Auxiliar Técnico, Padrão "I", isolado, de provimento efetivo e, na Tebela Numérica de Mensalista, a função de Assistente Tég nico, referência X, com lotação Pixada na Secretaria de Educação Cuatura.
+**Art. 1º** - Ficam criados, no Quadro Permanente do Estado , o cargo de Auxiliar Técnico, Padrão "I", isolado, de provimento efetivo e, na Tebela Numérica de Mensalista, a função de Assistente Tég nico, referência X, com lotação Pixada na Secretaria de Educação Cuatura.
 
-**Art. 28** - Abre-se o crédito especial de l, 35.400,00 (trin ta e cinco mil e quatrocentos cruzeiros), destinado a ocorrer às des posas decorrentes da presente lei, Paço da Assembléia Legislativa do Estado da Paralva, 23 de Dezembro de 1957. PRESIDENTE 18 SECRETÁRIO cuu 20 SECRETÁRIO
+**Art. 2º** - Abre-se o crédito especial de l, 35.400,00 (trin ta e cinco mil e quatrocentos cruzeiros), destinado a ocorrer às des posas decorrentes da presente lei, Paço da Assembléia Legislativa do Estado da Paralva, 23 de Dezembro de 1957. PRESIDENTE 18 SECRETÁRIO cuu 20 SECRETÁRIO

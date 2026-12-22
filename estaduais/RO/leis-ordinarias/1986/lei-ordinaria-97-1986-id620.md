@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 97, de 11 de abril de 1986
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 ¥
 
 T
@@ -25,9 +27,9 @@ Autoriza o Poder Executivo a criar a Fundação Universidade Estadual Rural de R
 
 Faço saber que a Assembléia Legislativa do Estado de creta e eu promulgo, nos termos do § 42 do Artigo 48, da Constituição Es^ tadual, a seguinte Lei:
 
-**Art. 12** - Fica o Poder Executivo autorizado a criar a Fundação Universidade Estadual Rural de Rondônia, com sede em Caçoai, no Estado.
+**Art. 1º** - Fica o Poder Executivo autorizado a criar a Fundação Universidade Estadual Rural de Rondônia, com sede em Caçoai, no Estado.
 
-**Art. 22** - A Fundação, conforme seu estatuto, ministra rá cursos de ensino superior, sendo, inicialmente, implantados os abaixo relacionados e atividades outras que constituirão as finalidades básicas da Fundação;
+**Art. 2º** - A Fundação, conforme seu estatuto, ministra rá cursos de ensino superior, sendo, inicialmente, implantados os abaixo relacionados e atividades outras que constituirão as finalidades básicas da Fundação;
 
 a) área de Educação -licenciaturas curtas e plenas em Letras, Geografia, História, Ciências Físicas e Biológicas, Educação Físi^ ca e Pedagogia;
 
@@ -41,7 +43,7 @@ e) elaboração de planos de formação, aperfeiçoamento e pesquisas;
 
 f) serão promovidas outras finalidades de caráter cul tural estabelecidas em seu estatuto.
 
-**Art. 32** - Os cursos de que trata a alínea "b" do Art. 22 somente entrarão em funcionamento quando a demanda aos mesmos se cons tituir em fato necessário ã expansão da Fundação.
+**Art. 3º** - Os cursos de que trata a alínea "b" do Art. 22 somente entrarão em funcionamento quando a demanda aos mesmos se cons tituir em fato necessário ã expansão da Fundação.
 
 **Art. 42** - A administração superior da Fundação será exercida pelo Presidente do Conselho Diretor, nomeado por ato do Governa dor do Estado, dentre pessoas de ilibada reputação e notórios conhecimen tos educacionais, com mandato de 4 (quatro) anos, permitida a recondução e, contará com um Vice-Presidente de igual nomeação.
 

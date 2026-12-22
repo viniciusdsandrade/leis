@@ -31,15 +31,15 @@ Art. 3: - Incorpora-se a Etapa de Alimentação aos proven - tos da praça que s
 
 **Parágrafo único** - No caso dêste artigo, o valor da etapa se- ré o vigente no ato da reforma.
 
-**Art. 49** - O dispôsto no art. 1? e seu parágrafo único aplica -se ao militar reformado, não podendo os seus proventos exceder o valor dos vencimentos correspondentes ao mesmo pôsto ou graduação da ativa, não se
+**Art. 4º** - O dispôsto no art. 1? e seu parágrafo único aplica -se ao militar reformado, não podendo os seus proventos exceder o valor dos vencimentos correspondentes ao mesmo pôsto ou graduação da ativa, não se
 
 NO D. OFICIAL PUBLICAD PATA DERi 1 1967 Em 15.
 
 - 2 - computando para ésse efeito, exclusivamente, adicionais por tempo de serviço e salário família.
 
-**Art. 59** - E o Poder Executivo autorizado a abrir na Secretaria das Finanças, o crédito especial de NCr$ 300. 000, 00 (trezentos mil cruzei ros novos) para atender, no exercício de 1967, às despesas resultantes d a execução desta Lei.
+**Art. 5º** - E o Poder Executivo autorizado a abrir na Secretaria das Finanças, o crédito especial de NCr$ 300. 000, 00 (trezentos mil cruzei ros novos) para atender, no exercício de 1967, às despesas resultantes d a execução desta Lei.
 
-**Art. 69** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 11 de julho de 1967; ano 79° da Proclamação da República.
+**Art. 6º** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 11 de julho de 1967; ano 79° da Proclamação da República.
 
 101,47 114, 70ł 107,80 160, 12 150, 35 170, 00
 

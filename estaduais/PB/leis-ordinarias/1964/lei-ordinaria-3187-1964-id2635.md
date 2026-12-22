@@ -23,10 +23,10 @@ Lei n° 3. 086, de 12 de outubro de 1963.
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 19** - O artigo 19, da Lei n° 3.086, de 12 de outubro de corrente ano, passa a ter a seguinte redação. "Art. 19 - Ficam criados, no Quadro Permanente do Estado, incluidos entre os isolados de provimento efetivo, dois (2) cargos de Procurador Jurídico, símbolo PJ-5, dos quais um lota do na Secretaria de Esado dos Negócios da Administração e o outro, na Secretaria de Estado do Interior e Justiça.
+**Art. 1º** - O artigo 19, da Lei n° 3.086, de 12 de outubro de corrente ano, passa a ter a seguinte redação. "Art. 19 - Ficam criados, no Quadro Permanente do Estado, incluidos entre os isolados de provimento efetivo, dois (2) cargos de Procurador Jurídico, símbolo PJ-5, dos quais um lota do na Secretaria de Esado dos Negócios da Administração e o outro, na Secretaria de Estado do Interior e Justiça.
 
 **Parágrafo único** - As atríbuições dos cargos ora cria - dos serão definidas em Decreto a ser baixado pelo Chefe do Po - der Executivo."
 
-**Art. 29** - Os efeitos desta Lei serão devidos a partir da vigência da Lei n° 3.086, de 12 de outubro de 1963, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa , 20 de Agôsto de 1964; ano 76? da Proclamação da República огання
+**Art. 2º** - Os efeitos desta Lei serão devidos a partir da vigência da Lei n° 3.086, de 12 de outubro de 1963, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa , 20 de Agôsto de 1964; ano 76? da Proclamação da República огання
 
 22 - 867

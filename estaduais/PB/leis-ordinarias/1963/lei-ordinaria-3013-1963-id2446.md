@@ -21,7 +21,7 @@ LEI N.° 3.013 , de 17 de Abril de 19 63 Modifica a redaçao do art. 7 e seus it
 
 O GOVERNADOR DO ESTADO DA PARAIBA I Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 12** - 0 art. 78 e seus itens, da be1 n° 367, de 17 de outubro de 1949, passará a ter a seguinte redação: É a seguinte a tabela de subvenções concedidas a estabelecimento de ensino primário particular:
+**Art. 1º** - 0 art. 78 e seus itens, da be1 n° 367, de 17 de outubro de 1949, passará a ter a seguinte redação: É a seguinte a tabela de subvenções concedidas a estabelecimento de ensino primário particular:
 
 I - @ 300,00 (trezentos cruzeiros) mensais pa - ra o que tiver trinta (30) alunos de matrícula e a frequência mé dia de vinte (20) alunos;
 
@@ -29,7 +29,7 @@ II - ($ 400,00 (quatrocentos cruzeiros) para que tiver cinquenta (50) alunos de 
 
 **Art. 2º** - O Orçamento do Estado discriminará detalhadamente as Escolas que estiverem em gôzo da subvenção pre - vista na presente Lei.
 
-**Art. 30** - (... VETADO), revogadas as disposições
+**Art. 3º** - (... VETADO), revogadas as disposições
 
 PUBLICADO NO D. OFICIAL DATA 1 163
 

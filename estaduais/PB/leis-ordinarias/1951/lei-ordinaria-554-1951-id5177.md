@@ -21,9 +21,9 @@ LEI N. 554 de 21 de setembro de 1951. bre o credito especial de. 200.000,00 para
 
 O Governador do Estado da Paralba, Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 12** - Fica aberto, pela Secretaria de Educação e Saúde, o crédito especial de ($ 200.000,00 (duzen tos mil cruzeiros) destinado à concessão de auxílios para excursões estudantís de intercâmbio cultural.
+**Art. 1º** - Fica aberto, pela Secretaria de Educação e Saúde, o crédito especial de ($ 200.000,00 (duzen tos mil cruzeiros) destinado à concessão de auxílios para excursões estudantís de intercâmbio cultural.
 
-**Art. 20** - O crédito aberto pela presente
+**Art. 2º** - O crédito aberto pela presente
 
 Lei terá vigência em dois exercícios, revogadas as disposições em contrario. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 21 de setembro de 1951; 63º da Proclamação da República.
 

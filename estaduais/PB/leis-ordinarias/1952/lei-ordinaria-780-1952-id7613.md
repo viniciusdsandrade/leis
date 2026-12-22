@@ -17,7 +17,7 @@ baixado_em: 2026-10-13
 
 - 98 -
 
-**Art. 18** - Fica o Poder Executivo autorizado a con ceder à representação paraibana aos II Jogos Universitários Brasileiros, a realizarem-se na cidade de Belo Horizonte, no período de 30 de agôsto a 7 de Setembro do corrente ano, um auxílio até 0$ 50.000,00 (cinquenta mil cruzeiros).
+**Art. 1º** - Fica o Poder Executivo autorizado a con ceder à representação paraibana aos II Jogos Universitários Brasileiros, a realizarem-se na cidade de Belo Horizonte, no período de 30 de agôsto a 7 de Setembro do corrente ano, um auxílio até 0$ 50.000,00 (cinquenta mil cruzeiros).
 
 **Art. 28** - Para atender ao pagamento do auxilio de que trata o artigo anterior, o Poder Brecutivo poderá abrir um crédito especial até aquela importância.
 
@@ -27,7 +27,7 @@ LEI N° 780, de 5 de setembro de 1952 Cria Caixa de Crédito Mobiliário da Para
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 18** - Fica criada, anexa ao Departamento de Assistência ao Cooperativismo, a Caixa de Crédito Mobiliário da Pa-
+**Art. 1º** - Fica criada, anexa ao Departamento de Assistência ao Cooperativismo, a Caixa de Crédito Mobiliário da Pa-
 
 - 2 - - 99 - raiba, destinada a operar com agricultores, criadores e demais pro - dutores do Estado, por intermédio das cooperativas registradas e sob • fiscalização do mesmo Departamento.
 

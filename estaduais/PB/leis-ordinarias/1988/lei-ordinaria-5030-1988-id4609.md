@@ -21,10 +21,10 @@ LEI N.° 5.030 , de 23 de 19 88 maio de Dá denominação a açude público do M
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 10** - Fica denominado de "Deputado Tertuliano Brito", o açude público do município de Gurjão, deste Estado.
+**Art. 1º** - Fica denominado de "Deputado Tertuliano Brito", o açude público do município de Gurjão, deste Estado.
 
-**Art. 20** - Esta Lei entra em vigor na data de sua publica ção.
+**Art. 2º** - Esta Lei entra em vigor na data de sua publica ção.
 
-**Art. 30** - Revogam-se as disposições em contrário. PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 23 de maio de 1988; 1000 da Proclamação da República. TARCISIO DE MIRANDA BURITY GOVERNADOR
+**Art. 3º** - Revogam-se as disposições em contrário. PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 23 de maio de 1988; 1000 da Proclamação da República. TARCISIO DE MIRANDA BURITY GOVERNADOR
 
 PUBLICADO NO D. OFICIAL DESTA DATA 24| 05 / 1988 BAMNETE CIVIL DO GOVERNADOR

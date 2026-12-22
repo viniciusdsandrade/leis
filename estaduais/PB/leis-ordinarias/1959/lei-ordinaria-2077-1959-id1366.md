@@ -45,7 +45,7 @@ PI 'li : i '\!iO NU II.U. . . .... " '1 - . .~ I "." ,> i .:.: .1 (/\
 
 tro Civil das Pessoas Naturais do extinto distrito de Nova Floresta, res pe~tQdoe 08 direitos do atuol serventuário.
 
-Art. 8Q \_ Pica criodo um Comissariado de Policia com os respectivos suplentes, ou fornm da lei em visor.
+Art. 8º \_ Pica criodo um Comissariado de Policia com os respectivos suplentes, ou fornm da lei em visor.
 
 Art. 9~ - Para ocorrer às despesas com 8 execuçao da presente Lei fica o Poder Executivo autorizado u abrir um crédi to eepec,! aI de QSl50.000,OO (cento e cinquenta mil cruzeiros).
 

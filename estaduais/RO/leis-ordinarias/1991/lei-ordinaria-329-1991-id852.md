@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 329, de 03 de outubro de 1991
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 GOVERNADORIA
 
 LEI NQ 329 DE 03 DE OUTUBRO DE 1991.
@@ -61,9 +63,9 @@ GOVERNADORIA 02.
 
 TOTAL 172.394.658,37
 
-Art. 3Q - Esta Lei entra em vigor na data de sua publicação.
+Art. 3º - Esta Lei entra em vigor na data de sua publicação.
 
-Art. 4Q - Revogam-se as disposições em contrario,
+Art. 4º - Revogam-se as disposições em contrario,
 
 Palácio do Governo do Estado de Ron
 

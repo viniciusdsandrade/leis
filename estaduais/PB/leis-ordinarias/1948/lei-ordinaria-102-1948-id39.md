@@ -21,7 +21,7 @@ LEI N. 102 de 25 de AGOSTO de 1948 abre crédito para cong trução de um prédi
 
 O Governador do Estado da Paraíba; Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 19** - Fica o Governo do Estado autorizado a abrir o crédito especial, na importância de tresentos mil cruzeiros (0$ 300.000,00), para construção de um prédio deg tinado à Cadeia Pública, na cidade de Souza.
+**Art. 1º** - Fica o Governo do Estado autorizado a abrir o crédito especial, na importância de tresentos mil cruzeiros (0$ 300.000,00), para construção de um prédio deg tinado à Cadeia Pública, na cidade de Souza.
 
 **Art. 2°** - Revogam-se as disposições em con - tràrio. Palacio do Governo do Estado da Paraiba em João Pessoa, 25 de Agôsto de 1948; 60° da Proclamação da Republica. Sintatina ap -CCI-
 

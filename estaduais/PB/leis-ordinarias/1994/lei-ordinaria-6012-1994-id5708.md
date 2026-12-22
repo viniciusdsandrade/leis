@@ -27,9 +27,9 @@ Art. lQ - t concedida a pensão especial, à conta do tesouro, ao Sr. JOS! CAVAL
 
 Parágrafo Onico - A pensão corresponderá à remuneração atribuída ao cargo de Símbolo SE-4.
 
-Art. 2Q - Esta Lei entra em vigor na data de sua públicação.
+Art. 2º - Esta Lei entra em vigor na data de sua públicação.
 
-Art. 3Q - Revogam-se as disposições em contrário.
+Art. 3º - Revogam-se as disposições em contrário.
 
 PALÃCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa,29 de dezembro de 1994; 106Q da Proclamação da República.
 

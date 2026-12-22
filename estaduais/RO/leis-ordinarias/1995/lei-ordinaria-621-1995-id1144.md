@@ -21,10 +21,10 @@ O GOVERNADOR DO ESTADO DE RONDÔNIA, faço saber que a Assembléia Legislativa d
 
 **Art. 1º** - Fica estabelecido o dia 31 de ou tubro como o Dia Estadual da Consciência Evangélica.
 
-**Art. 20** - A Assembléia Legislativa realiza rá sessão especial neste dia para homenagear as Igrejas Evangé licas com representação no Estado.
+**Art. 2º** - A Assembléia Legislativa realiza rá sessão especial neste dia para homenagear as Igrejas Evangé licas com representação no Estado.
 
 **Art. 3º** - Esta Lei entra em vigor na data de sua publicação.
 
-**Art. 40** - Revogam-se as disposições em con trário. Palácio do Governo do Estado de Rondônia, em 10 de outubro de 1995, 107º República, VALDIR RAUPP PA MATOS Governador
+**Art. 4º** - Revogam-se as disposições em con trário. Palácio do Governo do Estado de Rondônia, em 10 de outubro de 1995, 107º República, VALDIR RAUPP PA MATOS Governador
 
 Diário Oftata: #° 3368 do dia 131.10 1,95 Pubicado no CORERMO DO ERIVDO D 20001288R165

@@ -12,7 +12,7 @@ versao_texto: "texto integral anexado no SAPL municipal; Processo 4635246352/199
 fonte: "https://legislacao.portoalegre.rs.gov.br/norma/27973"
 fonte_texto: "https://legislacao.portoalegre.rs.gov.br/media/sapl/public/normajuridica/sirel/LC%20340.pdf"
 sha256_fonte: "8dcc00db90d99ae6223ed3a34eb07e94fe4062513f1f37e581deeb7dcd1031b4"
-sha256_texto: "d89507c8a5cf2273c68555c3d4b30e4fad35858021e602acf032b31552e6b093"
+sha256_texto: "7e01995293e3099b0625692fa8d904b4b136d700da49e5afbdfff6fdd060e00d"
 baixado_em: "2026-12-22"
 ---
 
@@ -104,7 +104,7 @@ XV - exercer as atribuições que lhe forem delega-
 
 XVII - exercer outras atribuições constantes da legislação desportiva.
 
-**Art. 92** - O Conselho Municipal do Desporto será composto po~ 15 (quinze) membros nomeados pelo Prefeito Municipal, discriminadamente:
+**Art. 9º** - O Conselho Municipal do Desporto será composto po~ 15 (quinze) membros nomeados pelo Prefeito Municipal, discriminadamente:
 
 I - 1 (um) escolhido pelo Prefeito Municipal; 11 - 1 (um) escolhido pelo Secretário Municipal de Esportes, Recreação e Lazer; 111 1 (um) escolhido pelo Conselho Regional
 

@@ -25,7 +25,7 @@ O GOVERNADO R DO ESTADO DA PARAÍBA: Faço saber que o Poder L e g is 1ativo dec
 
 Art. lQ - Fica reconhecida de Utilidade Pública a Associação de Assistência aos Fissurados da Paraíba - AFIF -, com se de e foro na cidade de João Pessoa-Pb.
 
-Art. 2Q - Revogam-se as disposições em contrário.
+Art. 2º - Revogam-se as disposições em contrário.
 
 Art. JQ - Esta Lei entra em vigor na data de sua publicação.
 

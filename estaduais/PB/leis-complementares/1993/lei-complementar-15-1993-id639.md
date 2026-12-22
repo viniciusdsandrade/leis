@@ -43,9 +43,9 @@ tivo, e do Poder Judiciário, que devem guardar isonomia entre si, não poderão
 
 § 4Q - O disposto neste artigo aplica-se ao pessoal civil e militar, de qualquer categoria, da administração pública direta, autárquica e fundacional, dos Poderes do Estado.
 
-Art. 3Q - O valor do maior vencimento básico de qualquer dos Poderes, ou soldo, não poderá ser superior a sete vezes o valor do menor vencimento compreendido na forma do § 2Q do art. 39 c/c o inciso IV do art. 7Q da Constituição Federal.
+Art. 3º - O valor do maior vencimento básico de qualquer dos Poderes, ou soldo, não poderá ser superior a sete vezes o valor do menor vencimento compreendido na forma do § 2Q do art. 39 c/c o inciso IV do art. 7Q da Constituição Federal.
 
-Art. 4Q - A soma das vantagens percebidas, a qualquer título, por servidor, não poderá exceder a duas e meia vezes o valor do maior vencimento básico permitido como teto, previsto no art. 3Q desta lei, excluídos apenas:
+Art. 4º - A soma das vantagens percebidas, a qualquer título, por servidor, não poderá exceder a duas e meia vezes o valor do maior vencimento básico permitido como teto, previsto no art. 3Q desta lei, excluídos apenas:
 
 I - salário família7
 
@@ -81,17 +81,17 @@ e aos proventos de aposentadoria.
 
 C A P 1 T U L O II Dos Limites Máximos
 
-**Art. 50** - As remunerações de Deputado Estadual, e os vencimentos de Desembargador, Conselheiro do Tribunal de Co~ tas e Procurador de Justiça, guardarão identidade de valores, não podendo ser inferiores entre si, para o fim de assegurar o disposto no inciso XV, do art. 30, e Parágrafo único, do art. 32, da Constituição do Estado.
+**Art. 5º** - As remunerações de Deputado Estadual, e os vencimentos de Desembargador, Conselheiro do Tribunal de Co~ tas e Procurador de Justiça, guardarão identidade de valores, não podendo ser inferiores entre si, para o fim de assegurar o disposto no inciso XV, do art. 30, e Parágrafo único, do art. 32, da Constituição do Estado.
 
 **§ 10** - Excluem-se dos vencimentos de Magistrados, membros do Ministério Público e Conselheiros do Tribunal de Con tas, para os fins de que trata este artigo, apenas as parcelas referentes aos incisos I, II, III, IV, V, VI, VII, VIII e XII do artigo anterior
 
 **§ 20** - Quando os vencimentos de Desembargador, Co~ selheiro do Tribunal de Contas ou Procurador de Justiça, apurados na forma do Parágrafo anterior, forem superiores a remuneração do Deputado Estadual, serão reduzidos ao limite desta, ou serão complementados, na forma de adicional de isonomia, quando a ela inferiores.
 
-**Art. 60** - A remuneração do Deputado Estadual será fixada pela Assembléia Legislativa, de uma legislatura para outra, atendido o disposto na Emenda Constitucional no 01/92, sen do atualizada, por Resolução, nas mesmas condições e datas em que ocorrerem reajustes para os Deputados Federais.
+**Art. 6º** - A remuneração do Deputado Estadual será fixada pela Assembléia Legislativa, de uma legislatura para outra, atendido o disposto na Emenda Constitucional no 01/92, sen do atualizada, por Resolução, nas mesmas condições e datas em que ocorrerem reajustes para os Deputados Federais.
 
-**Art. 70** - As remunerações do Governador, do Vice- Governador e do Secretário de Estado serão fixadas pela Assembléia Legislativa de um exercício financeiro para o subsequente, e reajustadas nas mesmas condições e datas em que ocorrerem reajustes na remuneração do Deputado Estadual.
+**Art. 7º** - As remunerações do Governador, do Vice- Governador e do Secretário de Estado serão fixadas pela Assembléia Legislativa de um exercício financeiro para o subsequente, e reajustadas nas mesmas condições e datas em que ocorrerem reajustes na remuneração do Deputado Estadual.
 
-**Art. 80** - Os vencimentos básicos de Desembargador, serão fixados por Lei de iniciativa do Tribunal de Justiça, de um exercício financeiro para o subsequente, sendo atualizados, por Resolução do Tribunal Pleno, nas mesmas condições e datas em que ocorrerem reajustes para os Deputados Estaduais.
+**Art. 8º** - Os vencimentos básicos de Desembargador, serão fixados por Lei de iniciativa do Tribunal de Justiça, de um exercício financeiro para o subsequente, sendo atualizados, por Resolução do Tribunal Pleno, nas mesmas condições e datas em que ocorrerem reajustes para os Deputados Estaduais.
 
 -4-
 
@@ -103,7 +103,7 @@ ral.
 
 2Q - A remuneração, a qualquer título, da Magis- § tratura de 1ª instância aplica-se o disposto no § 2Q do art. 5Q, quanto a redução.
 
-Art. 9Q - Os vencimentos básicos dos membros do
+Art. 9º - Os vencimentos básicos dos membros do
 
 Ministério Público serão fixados por Lei de iniciativa do Procurador Geral de Justiça, de um exercício financeiro para o sub sequente, sendo atualizados, por Resolução do Conselho Superior do Ministério Público, nas mesmas condições e datas em que ocor rerem reajustes para os Deputados Estaduais.
 

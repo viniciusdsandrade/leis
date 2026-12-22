@@ -29,6 +29,6 @@ e) Ao Oeste, pala Muniadase de trajo dos Santos.
 
 **Art. 2°** -Pio0 e Pactar Exaurivo autorizado e orino una sut-Delagoalo de Pollola, cao de respectivas suplentos, na Parso de Lol.
 
-**Art. 39** - Esta Los entrará em Vagar, no dato de eua pu- bloação, revezades de disposipões en contrário. Pago de Assembléia Legialetiva de Estado de Pareibo,
+**Art. 3º** - Esta Los entrará em Vagar, no dato de eua pu- bloação, revezades de disposipões en contrário. Pago de Assembléia Legialetiva de Estado de Pareibo,
 
 em João Posedo, 13 de Mapeço de 1878. EUS TAV secretáriośŚś до : LAÉRCIO PERES DE SOUZA secretario

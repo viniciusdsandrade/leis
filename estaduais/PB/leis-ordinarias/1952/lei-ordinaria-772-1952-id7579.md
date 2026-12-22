@@ -31,7 +31,7 @@ Art. 1i - Fica e Govêrno do Estado autorizado a abrir o crédito especial no va
 
 - 73 -
 
-**Art. 22** - A presente Lei entrará em vigor a partir da sua publicaçao, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 22 de agôsto de 1952; 642 da Proclamação da República.
+**Art. 2º** - A presente Lei entrará em vigor a partir da sua publicaçao, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 22 de agôsto de 1952; 642 da Proclamação da República.
 
 João Jurema
 

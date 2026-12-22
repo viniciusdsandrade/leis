@@ -41,9 +41,9 @@ I - PROGRAMAÇÃO A CONTA DE RECURSOS DO TESOUPO SEGUNDO AS FUNÇÕES: Cz$ 1,00 
 
 Parágrafo Único - Durante a execução orçamentária, • Poder Executivo é autorizado a realizar operações de crédito por antecipação da Receita, até o limite de 25% (vinte e cinco por financei cento) da Receita do Tesouro, estimada para o exercício ro, de acordo com o Artigo 46 da Constituição Estadual.
 
-**Art. 58** - O Poder Executivo, no interesse da Admi nistração, poderá designar órgãos centrais para movimentar dota ções atribuídas as Unidades Orçamentárias, nos termos do Artigo 74, da Lei Estadual n° 3.654, de 10 de fevereiro de 1971.
+**Art. 5º** - O Poder Executivo, no interesse da Admi nistração, poderá designar órgãos centrais para movimentar dota ções atribuídas as Unidades Orçamentárias, nos termos do Artigo 74, da Lei Estadual n° 3.654, de 10 de fevereiro de 1971.
 
-**Art. 69** - O Poder Executivo é autorizado a abrir créditos suplementares até o limite de 40% (quarenta por cento) do total da despesa fixada nesta Lei, utilizando como recursos os de finidos nos Artigos 43, da Lei Federal n° 4.320, de 17 de março de 1964, e 108, da Lei Estadual n° 3.654, de 10 de fevereiro de 1971.
+**Art. 6º** - O Poder Executivo é autorizado a abrir créditos suplementares até o limite de 40% (quarenta por cento) do total da despesa fixada nesta Lei, utilizando como recursos os de finidos nos Artigos 43, da Lei Federal n° 4.320, de 17 de março de 1964, e 108, da Lei Estadual n° 3.654, de 10 de fevereiro de 1971.
 
 **§ 19** - Não se incluem nos limites deste Artigo créditos abertos com recursos colocados à disposição do Estado pe la União ou outras Entidades, Nacionais ou Estrangeiras, com desti nação específica e que não tenham sido previstos no Orçamento, in
 
@@ -53,9 +53,9 @@ Parágrafo Único - Durante a execução orçamentária, • Poder Executivo é 
 
 **§ 30** - Ficam dispensados os Decretos de Aber tura de Créditos nos casos em que a Lei determina a entrega, em forma automática, dos produtos dessas Receitas aos Órgãos, Entida des ou Fundos a que estiverem vinculados, observados os limites da efetiva arrecadação de caixa no exercício.
 
-**Art. 79** - As Despesas à conta de recursos de Outras Fontes, dos Órgãos da Administração Direta Descentralizada, e de Fundações instituídas pelo Poder Público, serão discriminadas em seus Orçamentos próprios, aprovados em conformidades com a Le gislação vigente, os quais deverão apresentar a mesma forma do Or çamento Geral do Estado.
+**Art. 7º** - As Despesas à conta de recursos de Outras Fontes, dos Órgãos da Administração Direta Descentralizada, e de Fundações instituídas pelo Poder Público, serão discriminadas em seus Orçamentos próprios, aprovados em conformidades com a Le gislação vigente, os quais deverão apresentar a mesma forma do Or çamento Geral do Estado.
 
-**Art. 89** - Revogam-se as disposições em con trario. PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 10 de dezembro de 1986; 989 da Proclamação da Repú blica. MILTON BEZERRA CABRAL GOVERNADOR Sindulfo Guedes Santiago Secretário do Interior e Justiça Zélice Pereira de Morais Secretário das Finanças Pedro Belmont Filho Secretário da Segurança Pública
+**Art. 8º** - Revogam-se as disposições em con trario. PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 10 de dezembro de 1986; 989 da Proclamação da Repú blica. MILTON BEZERRA CABRAL GOVERNADOR Sindulfo Guedes Santiago Secretário do Interior e Justiça Zélice Pereira de Morais Secretário das Finanças Pedro Belmont Filho Secretário da Segurança Pública
 
 - 6 - José Loureiro Lopes Secretário da Educação Inácio Bento de Morais Secretário dos Transportes e Obras José Tota Soares de Figueiredo Secretário da Saúde Carlos Alberto Pinto Mangueira Secretário da Administração Marcelo de Figueiredo Lopes Secretário do Planejamento e Coord. Geral Maria Ildenize Palitot Gomes Lacerda Secretário de Serviços Sociais Álvaro Gaudêncio Neto Secretário da Indústria e do Comércio Ednaldo Tavares de Albuquerque Secretário das Minas, Energia e Meio Ambiente João Ribeiro Secretário de Saneamento e Habitação José Silvino Sobrinho Secretário de Recursos Hídricos Damásio Barbosa da Franca Secretário Chefe da Casa Civil Benedito de Lima Junior Secretário Chefe da Casa Militar Luiz Sílvio Ramalho Secretário do Governo
 

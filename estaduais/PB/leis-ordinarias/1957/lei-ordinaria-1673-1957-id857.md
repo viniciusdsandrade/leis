@@ -27,6 +27,6 @@ O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta 
 
 **Art. 3º** - O Govêrno do Estado fiscalizara a anlicação da importância do crédito supra, por intermédio da Secretaria da Viação e Obras Públicas.
 
-**Art. 40** - Esta Lei entrará em vigor na data de sua publicação, ficando revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 20 de março de 1957, 699 da Proclam Колів / 1 пор 21 са
+**Art. 4º** - Esta Lei entrará em vigor na data de sua publicação, ficando revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 20 de março de 1957, 699 da Proclam Колів / 1 пор 21 са
 
 PURITCADA HO DIÁRIO OFICIAL DESTA DATA. GARITE CIVIL, 27-marçO-1957 - SECRETÁRIO DO GOVERNO

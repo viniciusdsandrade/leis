@@ -25,11 +25,11 @@ O PRESIDENTE DA ASSEMBLÉIA LEGISLATIVA DO ESTADO DA PARAÍBA Faço saber que As
 
 **§ 7°** c/c o § 3°, do art. 65, da Constituição Estadual, PROMULGO a seguinte Lei, resultante da sanção tácita e, em razão da intempestividade do VETO TOTAL do Governador do Estado, publicado no Diário Oficial do Estado do dia \3 de julho do corrente ano.
 
-**Art. 10** Fica a Agência Executiva de Gestão das Águas do Estado da Paraíba, obrigada a realizar Campanha de Esclarecimentos sobre a Qualidade da Água dos municípios paraibanos.
+**Art. 1º** Fica a Agência Executiva de Gestão das Águas do Estado da Paraíba, obrigada a realizar Campanha de Esclarecimentos sobre a Qualidade da Água dos municípios paraibanos.
 
 **Parágrafo único** - Programas radiofônicos, carros de som, distribuição de panfletos, dentre outros instrumentos de divulgação de informações devem ser utilizados, para apresentação dos esclarecimentos devidos sobre a qualidade da água.
 
-**Art. 20** Nas comunidades onde forem constatados poços, cacimbas, cisternas e/ou açudes contaminados, a Agência Executiva de Gestão das Águas do Estado Paraíba deverá desenvolver campanha ostensiva de alerta à população.
+**Art. 2º** Nas comunidades onde forem constatados poços, cacimbas, cisternas e/ou açudes contaminados, a Agência Executiva de Gestão das Águas do Estado Paraíba deverá desenvolver campanha ostensiva de alerta à população.
 
 **Art. 3°** Esta Lei entra em vigor na data de sua publicação.
 

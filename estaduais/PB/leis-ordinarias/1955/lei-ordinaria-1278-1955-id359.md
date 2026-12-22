@@ -21,8 +21,8 @@ LEI N.1.278, de 15 de setembro de 19 55 , Altera a organização do Conselho Rod
 
 O Governador do Estado da Paraíba, Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 18** - O Conselho Rodoviário, órgão delibera tivo do Departamento de Estradas de Rodagem, instituído na forma do disposto no Decreto-Lei n° 832, de 26 de Junho de 1946, será 1nte - grado por um (1) representante do Clube de Engenharia da Paraíba e pelo Chefe do 130 Distrito Rodóviário Nacional, com séde neste Esta do.
+**Art. 1º** - O Conselho Rodoviário, órgão delibera tivo do Departamento de Estradas de Rodagem, instituído na forma do disposto no Decreto-Lei n° 832, de 26 de Junho de 1946, será 1nte - grado por um (1) representante do Clube de Engenharia da Paraíba e pelo Chefe do 130 Distrito Rodóviário Nacional, com séde neste Esta do.
 
-**Art. 20** - Revogam-se as disposições em contrá - ri0. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 15 de setembro de 1955; 67ª da Proclamação da República. Suandas
+**Art. 2º** - Revogam-se as disposições em contrá - ri0. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 15 de setembro de 1955; 67ª da Proclamação da República. Suandas
 
 Publicado no DIÁRIO OFICIAL de 18 do corrente. CAIRES CIVIL DO COrADos, 39-00 -3955

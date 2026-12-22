@@ -21,23 +21,23 @@ LEI N.° 3.556 , de 10 de de 1968 dezembro Modifica parcialmente a lei n° 3.322
 
 O GOVERNADOR DO ESTADO DA PARAIBA I Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 18** - Ficam incorporados ao texto da lei n° 3.322, de 04 de junho de 1965 as alterações constantes da presente Lei.
+**Art. 1º** - Ficam incorporados ao texto da lei n° 3.322, de 04 de junho de 1965 as alterações constantes da presente Lei.
 
-**Art. 20** - O art. 14 ficará assim redigido: o Tribunal de Justiça, com séde na Capital do Estado, constitui do na forma da legislação em vigor, compõe-se de treze (13) juizes denominados Desembargadores, e exercerá a sua jurisdição em todo o Estado por meio do seu Tribunal Pleno do Consêlho Superior de Justiça e de Câmaras Isoladas, duas (2) Cíveis e uma (1) Criminal.
+**Art. 2º** - O art. 14 ficará assim redigido: o Tribunal de Justiça, com séde na Capital do Estado, constitui do na forma da legislação em vigor, compõe-se de treze (13) juizes denominados Desembargadores, e exercerá a sua jurisdição em todo o Estado por meio do seu Tribunal Pleno do Consêlho Superior de Justiça e de Câmaras Isoladas, duas (2) Cíveis e uma (1) Criminal.
 
-**Art. 39** - O art, 20 ficará sssim redigido: Cada Câmara compõe-se de quatro (4) Desembargadores e poderá funcionar eventualmente com três (3) dentre êles. As Câmaras Isoladas funcionarão sob a Presidência do Desembarga M dor pais antigo, duas (2) vêzes por semana, ordinariamente, ou em sessão extraordinariamente quando houver necessidade.
+**Art. 3º** - O art, 20 ficará sssim redigido: Cada Câmara compõe-se de quatro (4) Desembargadores e poderá funcionar eventualmente com três (3) dentre êles. As Câmaras Isoladas funcionarão sob a Presidência do Desembarga M dor pais antigo, duas (2) vêzes por semana, ordinariamente, ou em sessão extraordinariamente quando houver necessidade.
 
-**Art. 48** - O art. 71 ficará assim redigido: Compete ao Juiz de Direito da la. Vara da Comarca da Capital processar e julgar:
+**Art. 4º** - O art. 71 ficará assim redigido: Compete ao Juiz de Direito da la. Vara da Comarca da Capital processar e julgar:
 
 PAPLICADO NO D. OFICIAL DESTA DATA Em 151 12 / 1868 Rep: 31. 12.68
 
 I - Na Comarca, as ações de acidentes de trabalho, exceto aque las em que o Estado, os municípios da comarca da Capital, e respectivas autarquias, figurem como empregadores ou asseguradores.
 
-**Art. 59** - O art. 73 ficara assim redigido: Compete aos Juizes de Direito da Primeira, Terceira, Quarta e Quinta Varas da Comarca da Capital processar e julgar, por distribuição, todos os feitos cíveis e administrativos não compreendidos na competência privativa das outras varas.
+**Art. 5º** - O art. 73 ficara assim redigido: Compete aos Juizes de Direito da Primeira, Terceira, Quarta e Quinta Varas da Comarca da Capital processar e julgar, por distribuição, todos os feitos cíveis e administrativos não compreendidos na competência privativa das outras varas.
 
-**Art. 69** - O art. 82 passará a ter a seguinte redação: A Diretoria do Forum da Capital e de Campina Grande será exercida por um dos Juizes das respectivas Comarcas, designado pelo Presidente do Tribunal de Justiça, os quais ficam isentos de convocação para substituir membros do Tribunal de Justiça.
+**Art. 6º** - O art. 82 passará a ter a seguinte redação: A Diretoria do Forum da Capital e de Campina Grande será exercida por um dos Juizes das respectivas Comarcas, designado pelo Presidente do Tribunal de Justiça, os quais ficam isentos de convocação para substituir membros do Tribunal de Justiça.
 
-**Art. 79** - Os incisos I, II, III e IV do art. 152 ... VETADO passam a ter a sequinte redação:
+**Art. 7º** - Os incisos I, II, III e IV do art. 152 ... VETADO passam a ter a sequinte redação:
 
 I - Cartório do 19 Ofício, cujo titular será o 19 Tabelião, oficial do Registro de Imóveis da la. Zona (Zona Sul) e Escrivão do 19 Ofício Cível, funcionando nos feitos distribuidos o Juizo da la. Vara, exclusivamente.
 
@@ -53,8 +53,8 @@ b) - ...VETADO
 
 C) - ...VETADO $ 29 - ... VETADO
 
-**Art. 89** - Para os efeitos desta lei ficam criados dois cargos de Desembargador, Padrão PJ-8.
+**Art. 8º** - Para os efeitos desta lei ficam criados dois cargos de Desembargador, Padrão PJ-8.
 
-**Art. 99** - Para atender às despesas decorrentes da execução d a presente lei, fica o Poder Executivo autorizado a abrir o crédito adicional d e até NCr$ 6.000,00 (seis mil cruzeiros novos) para o corrente exercício.
+**Art. 9º** - Para atender às despesas decorrentes da execução d a presente lei, fica o Poder Executivo autorizado a abrir o crédito adicional d e até NCr$ 6.000,00 (seis mil cruzeiros novos) para o corrente exercício.
 
 **Art. 10** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 10 de dezembro de 1968; 809 da Proclamação da República.

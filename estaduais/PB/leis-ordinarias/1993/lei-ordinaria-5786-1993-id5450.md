@@ -25,9 +25,9 @@ O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta 
 
 Art. lQ - Fica o Poder Executivo autorizado a abrir Crédito Especial para dotação do Orçamento do Escritório de Representação do Estado em Campina Grande, destinado a custear Despesas Correntes e Despesas de Capital, no valor de CR$ ••••••••••• 3.220.000,00 (três milhões, duzentos e vinte mil cruzeiros reais).
 
-Art. 2Q - O Crédito de que trata o artigo anterior será corrigido nos termos da redação final do art. 9Q, da Lei nQ 5.699, de 29 de dezembro de 1993.
+Art. 2º - O Crédito de que trata o artigo anterior será corrigido nos termos da redação final do art. 9Q, da Lei nQ 5.699, de 29 de dezembro de 1993.
 
-Art. 3Q - Esta Lei entra em vigor na data de sua publicação, revogadas as disposições em cnntrário.
+Art. 3º - Esta Lei entra em vigor na data de sua publicação, revogadas as disposições em cnntrário.
 
 PALÃCIO DO GOVERNO DO ESTADO DA PARA!BA, em João Pessoa, 03 de setembro de 1993; 105Q da Proclamação da República.
 

@@ -25,7 +25,7 @@ O PRESIDENTE DA ASSEMBLÉIA LEGISLATIVA DA PARAÍBA:
 
 Faço saber que o Poder Legislativo aprovou, e eu, nos termos do art. 66, §§ 32 e 72, da Constituição Federal e art. 65, § 72 da Constituição Estadual, PROMULGO a seguinte:
 
-Art 12 - O Poder PÚblico Estadual, no âmbito de suas atribuições, penalizará os estabelecimentos comerciais, industriais e empresas em geral que não observarem ou restringirem os direitos da mulher.
+Art 1º - O Poder PÚblico Estadual, no âmbito de suas atribuições, penalizará os estabelecimentos comerciais, industriais e empresas em geral que não observarem ou restringirem os direitos da mulher.
 
 Parágrafo Único - Consi.deram-se como práticas restritivas' aos direitos da mulher, entre outras, a adoção de medidas não previstas na legislação pertinente e, especialmente:
 
@@ -47,7 +47,7 @@ Parágrafo Único - Consi.deram-se como práticas restritivas' aos direitos da m
 
 ESTADQ DA PARAISA ASSEí\/lBLEIA LEGISLATIVA CASA DE EPITÁC!O PESSOA
 
-**Art. 29** - Aos infratores desta Lei serao aplicadas, cumula ' tivamente ou não, as seguintes penalidades:
+**Art. 2º** - Aos infratores desta Lei serao aplicadas, cumula ' tivamente ou não, as seguintes penalidades:
 
 I - advertência; II multa; mento; III suspensao temporária de autorização de funciona IV cassação de autorização de funcionamento; permissão ou
 
@@ -67,12 +67,12 @@ das progressivamente.
 
 Lei será feita
 
-**Art. 32** - A apuraçao das infrações a esta o competente, assegur~ em procedimento próprio, instaurada pelo Órgã do ao acusado amplo direito de defesa. - Qualquer cidadão poderá comunicar ao Órgã o comp~
+**Art. 3º** - A apuraçao das infrações a esta o competente, assegur~ em procedimento próprio, instaurada pelo Órgã do ao acusado amplo direito de defesa. - Qualquer cidadão poderá comunicar ao Órgã o comp~
 
-**Art. 42** tente as infrações à presente Lei. de sua publica-
+**Art. 4º** tente as infrações à presente Lei. de sua publica-
 
-**Art. 52** - Esta Lei entr·a em vigor na data - çao.
+**Art. 5º** - Esta Lei entr·a em vigor na data - çao.
 
-**Art. 62** - Revogam-se as disposições em con trário.
+**Art. 6º** - Revogam-se as disposições em con trário.
 
 em João• ASSEMBLÉIA LEGISLATIVA DO ESTADO DA PARAÍBA, Pessoa,17 de junho de 1992; 12ª Legislaturf

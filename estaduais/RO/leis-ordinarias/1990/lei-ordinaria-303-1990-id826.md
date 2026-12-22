@@ -49,13 +49,13 @@ OUTRAS RECEITAS DE CAPITAL 1.2. RECEITA DIRETAMENTE ARRECADADA PELAS AUTARQUIAS,
 
 2.2.3 PODER EXECUTIVO GOVERNADORIA - UNIDADES DIRETAMENTE 1.567.992 SUBORDINADAS 193.100 PROCURADORIA GERAL DO ESTADO SECRETARIA DE ESTADO DO PLANEJAMENTO 2.527.000 E COORDENAÇÃO GERAL 1.264.000 SECRETARIA DE ESTADO DA FAZENDA 3.205.000 SECRETARIA DE ESTADO DA ADMINISTRAÇÃO SECRETARIA DE ESTADO DA EDUCAÇÃO 15.506.630 5.551.64îź SECRETARIA DE ESTADO DA SAUDE SECRETARIA DE ESTADO DA AGRICULTURA 2.785.145 E ABASTECIMENTO SECRETARIA DE ESTADO DE OBRAS E 19.331.783 SERVIÇOS PÚBLICOS POLÍCIA CIVIL DE RONDÔNIA 4.076.000 SECRETARIA DE ESTADO DO INTERIOR 1.229.80z E JUSTIÇA 1.329.01ęł MINISTÉRIO PÚBLICO DO ESTADO 566.556 SECRETARIA DE ESTADO DO MEIO AMBIENTE 13.395.975 ENCARGOS GERAIS DO ESTADO SECRETARIA DE ESTADO EXTRAORDINÁRIA 1.183.592 PARA ASSUNTOS MUNICIPAIS POLÍCIA MILITAR DE RONDÔNIA 4.624.536 8.874.943 RESERVA DE CONTINGÊNCIA 2.2.4 TOTAL DA DESPESA COM RECURSOS 96.181.009 DO TESOURO DO ESTADO 2.2.5 TOTAL DA DESPESA COM RECURSOS PRÓPRIOS DAS AUTARQUIAS, FUNDAÇÕES E FUNDOS INSTITUÍDOS PE LO PODER PÚBLICO 3.010.58ł 99.191.59€ł TOTAL GERAL DA DESPESA
 
-**Art. 40** - Ficam aprovados os orçamentos das en tidades autárquicas, fundacionais e fundos instituídos pelo Poder Público, em importâncias iguais para a Receita previs ta e a Despesa fixada, e nos valores constantes do Quadro de
+**Art. 4º** - Ficam aprovados os orçamentos das en tidades autárquicas, fundacionais e fundos instituídos pelo Poder Público, em importâncias iguais para a Receita previs ta e a Despesa fixada, e nos valores constantes do Quadro de
 
 Anexo Detalhamento de Despesas de cada uma delas, contorme à presente Lei.
 
 **Parágrafo único** - Aplicam-se à Receita e à Despesa das entidades autárquicas, fundacionais e fundos instituídos pelo Poder Público as mesmas regras autorizações aplicáveis à administração direta por força desta Lei.
 
-**Art. 59** - Fica o Poder Executivo autorizado:
+**Art. 5º** - Fica o Poder Executivo autorizado:
 
 I - proceder a centralização, parcial ou total, da seguinte dotação da Administração Direta;
 
@@ -69,12 +69,12 @@ IV - abrir Créditos Suplementares, mediante a utilização dos recursos previst
 
 V - contrair operações de Créditos e promover sua correspondente abertura de crédito até o limite do montante das despesas de capital.
 
-**Art. 69** - Fica o Poder Executivo autorizado a Abrir Créditos Suplementares, no decorrer do Exercício de 1991, até o limite correspondente a 50% (cinquenta por total da despesa fixada nesta Lei. cento) do
+**Art. 6º** - Fica o Poder Executivo autorizado a Abrir Créditos Suplementares, no decorrer do Exercício de 1991, até o limite correspondente a 50% (cinquenta por total da despesa fixada nesta Lei. cento) do
 
 **Art. 7º** - VETADO.
 
 **Parágrafo único** - VETADO.
 
-**Art. 89** - Esta Lei entra em vigor em 19 de janeiro de 1991.
+**Art. 8º** - Esta Lei entra em vigor em 19 de janeiro de 1991.
 
-**Art. 99** - Revogam-se as disposições em contrário. Palácio do Governo do Estado de Rondônia, em de 1990, 103º da República. 28 de dezembro JERÔNIMO GARCIA DE SANTANA Governador
+**Art. 9º** - Revogam-se as disposições em contrário. Palácio do Governo do Estado de Rondônia, em de 1990, 103º da República. 28 de dezembro JERÔNIMO GARCIA DE SANTANA Governador

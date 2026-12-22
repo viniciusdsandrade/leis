@@ -63,7 +63,7 @@ II - apresentação de comprovante de matrícula do ano em curso, juntamente com
 
 III - apresentação de Carteira de Estudante válida no Estado da Paraiba ou Carteira de Estudante com Certificação Digital, conforme modelo único estadualmente padronizado, nos termos do ICP - Brasil (Infrn,,'ruturn do Chov" Públi,,,, B"',ilOirnl \ \
 
-**Art. 80** O art. 7° da Lei nO 9.669/2012 passa a ter a seguinte redação:
+**Art. 8º** O art. 7° da Lei nO 9.669/2012 passa a ter a seguinte redação:
 
 "Art. 7° O PROCON Estadual e Municipal será o responsável pela fiscalização do cumprimento desta Lei e pela aplicação das penalidades dispostas no artigo anterior.
 

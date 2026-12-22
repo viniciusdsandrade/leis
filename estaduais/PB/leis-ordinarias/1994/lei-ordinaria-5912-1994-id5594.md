@@ -25,7 +25,7 @@ O GOVEIWADOR DO ESTADO DA PARA1BA: Fa<,:o saber que o Poder Legislativo decreta 
 
 , -,
 
-**Art. 12** - Fica criado o Municipio de S~o Jose
+**Art. 1º** - Fica criado o Municipio de S~o Jose
 
 do Brejo do Cruz, desmembrado do Municipio de Brejo do Cruz"tendo
 
@@ -49,11 +49,11 @@ Esperança; dai segue por esta rodovia ate seu cruzamento com o Riacho Tapera.
 
 05 o 5 , , ' 9~ .. . •. • -
 
-**Art. 22** - O Municipio de S~o José do Brejo do
+**Art. 2º** - O Municipio de S~o José do Brejo do
 
 Cruz fica integrado a Comarca de Brejo do Cruz.
 
-**Art. 32** - A instalaç~o - do Municipio dar-se-a
+**Art. 3º** - A instalaç~o - do Municipio dar-se-a
 
 em 1º de Janeiro, com a posse do Prefeito,Vice-Prefeito e Verea-
 
@@ -63,7 +63,7 @@ municipios do Pais.
 
 **Art. 4** 2 - Esta Lei entra em vigor na data de sua publicaç~o.
 
-**Art. 52** Revogam-se as Disposiçges - em contra-
+**Art. 5º** Revogam-se as Disposiçges - em contra-
 
 rio.
 

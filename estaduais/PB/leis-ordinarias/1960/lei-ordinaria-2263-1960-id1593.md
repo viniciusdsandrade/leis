@@ -21,9 +21,9 @@ LEI N. 2.263 de 21 de JUNHO Autoriza o Poder E xecutivo a elevar a subvenção d
 
 O Governador do Estado da Paralba: Faço saber que o Poder Legislativo decreta e eu sancio no a seguinte Lei:
 
-**Art. 12** - Fica o Poder Executivo autorizado a elevar, para C$ 200.000,00 (duzentos mi1 cruzeiros), a subvenção anual do Asilo "Deus e Caridade", de Campina Grande.
+**Art. 1º** - Fica o Poder Executivo autorizado a elevar, para C$ 200.000,00 (duzentos mi1 cruzeiros), a subvenção anual do Asilo "Deus e Caridade", de Campina Grande.
 
-**Art. 29** - É o Poder Executivo igualmente autorizado a abrir o crédito especial necessário ao cumprimento da presente Lei, até a importância de (r$ 100.000,00 (cem mil cruzeiros)
+**Art. 2º** - É o Poder Executivo igualmente autorizado a abrir o crédito especial necessário ao cumprimento da presente Lei, até a importância de (r$ 100.000,00 (cem mil cruzeiros)
 
 **Art. 3º** - Esta Lei terá vigência a partir da data d a sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 21 de Junho de 1960, 72º da Proclamação da República. Foi tema perfura
 

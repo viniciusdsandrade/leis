@@ -21,8 +21,8 @@ LEI N. 2.533 de 8 de Novembro de 19 61 Considera de utilidade públi ca e autori
 
 O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 12** - Fica considerada de utilidade pública a Associa ção Técnica Beneficente de Bayeux.
+**Art. 1º** - Fica considerada de utilidade pública a Associa ção Técnica Beneficente de Bayeux.
 
-**Art. 28** - Fica o Poder Executivo autorizado a conceder uma subvenção mensal de ( 4.000,00 (quatro mil cruzeiros) à Associação referida no artigo anterior, bem assim a abrir o necessário crédito, que correrá por conta da receita ordinária do Estado.
+**Art. 2º** - Fica o Poder Executivo autorizado a conceder uma subvenção mensal de ( 4.000,00 (quatro mil cruzeiros) à Associação referida no artigo anterior, bem assim a abrir o necessário crédito, que correrá por conta da receita ordinária do Estado.
 
-**Art. 38** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Govêro do Estado da Paraiba, em João Pessoa , 8 de novembro de 1961; 728 da Proclamação da República.
+**Art. 3º** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Govêro do Estado da Paraiba, em João Pessoa , 8 de novembro de 1961; 728 da Proclamação da República.

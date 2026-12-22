@@ -21,11 +21,11 @@ LEI N° 702, de 28 de dezembro de 1951. Amplia as atribuiçoes da Delegacia de O
 
 O Governador do Estado da Paraíba, Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte lei:
 
-**Art. 12** - A Delegacia de Ordem Política e Social, integrante do Departamento da Polícia Civil, criado pelo
+**Art. 1º** - A Delegacia de Ordem Política e Social, integrante do Departamento da Polícia Civil, criado pelo
 
 Decreto-lei n° 478, de 12 de outubro de 1943, passa a denominar - se Delegacia de Ordem Política, Social e Econômica.
 
-**Art. 28** - Além das atribuições que lhe com etem, vigentes em todo o Estado e definidas nos decretos ns.420, de 31 de janeiro de 1944, e 689, de 23 de junho de 1945, exercera a Delegacia mencionada no artigo 10, a repressão aos abusos da es peculação mercantil, podendo adotar medidas preventivas ou repres sivas contra a ganancia dos intermédiários, monopólios e oculta - ção de mercadorias, greves ou lock outs prejudiciais ao abastecimento de gêneros alimentícios.
+**Art. 2º** - Além das atribuições que lhe com etem, vigentes em todo o Estado e definidas nos decretos ns.420, de 31 de janeiro de 1944, e 689, de 23 de junho de 1945, exercera a Delegacia mencionada no artigo 10, a repressão aos abusos da es peculação mercantil, podendo adotar medidas preventivas ou repres sivas contra a ganancia dos intermédiários, monopólios e oculta - ção de mercadorias, greves ou lock outs prejudiciais ao abastecimento de gêneros alimentícios.
 
 **Art. 3º** - Fica autorizado o Governador do Estado a regulamentar por decreto executivo as novas atribuições conferidas à Delegacia de Ordem Política, Social e Econômica.
 

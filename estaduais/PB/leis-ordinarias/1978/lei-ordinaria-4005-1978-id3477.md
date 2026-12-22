@@ -35,8 +35,8 @@ LEI N.° 4.006 , de 20 de Reconhece de Utilidade Pú blica o PX CLUBE DE JOÃO P
 
 Faço saber que o Poder Legielativo decreta e eu
 
-**Art. 19** - Fica reconhecido de Utilidade Publica o PX CLUBE DE JOÃO PESSOA, com sede na cidade de João Pessoa, Capital da Paraiba.
+**Art. 1º** - Fica reconhecido de Utilidade Publica o PX CLUBE DE JOÃO PESSOA, com sede na cidade de João Pessoa, Capital da Paraiba.
 
-**Art. 29** - Esta Lei entrara em vigor na data de sua
+**Art. 2º** - Esta Lei entrara em vigor na data de sua
 
 PALACIO DO GOVERNO DO ESTADO DA PARAÍBA, em João de julho de 1978; 909 da Proclamação da República. Pessoa, 20 \*VAN PECHARA SOBREIRA Adaildon Coelho Costa

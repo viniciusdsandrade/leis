@@ -15,10 +15,10 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-**Art. 18** - É fixado en cinco (5) o núnero de Técnicos Auxiliares, do Quadro
+**Art. 1º** - É fixado en cinco (5) o núnero de Técnicos Auxiliares, do Quadro
 
-**Art. 20** - Revogadas as disposições em contrário, a presente Lei-Delegada
+**Art. 2º** - Revogadas as disposições em contrário, a presente Lei-Delegada
 
-**Art. 18** - É fixado en cinco (5) o núnero de Técnicos Auxiliares, do Quadro
+**Art. 1º** - É fixado en cinco (5) o núnero de Técnicos Auxiliares, do Quadro
 
-**Art. 20** - Revogadas as disposições em contrário, a presente Lei-Delegada
+**Art. 2º** - Revogadas as disposições em contrário, a presente Lei-Delegada

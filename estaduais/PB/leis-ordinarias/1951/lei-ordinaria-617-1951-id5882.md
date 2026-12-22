@@ -21,7 +21,7 @@ LEI N. 617 de 21 de novembro Autoriza o Istado, a assumir 9 responsabililade sol
 
 O Governador do Estado da Paralba, Faço saber que o poder logistativo decreta e ou sanciono a serminte Lei:
 
-**Art. 10** - Pica o Betado autorizado a assu- nir a pose noducade salideria de un suprestino de ... 1 200 000,00 (un nilhão e duzentos mil cruzetros) a ser con traido plo municínio da Patos, con a Caixa Econômica Pedo- ral da Paraiba, vencendo juros de 10, resgatável no prazo de seis (6) anos, a partir da cole ração do contrato, mediante mostações serestrais de " 130 000,00 (cento e trinta mil cruzeiros)cada uma acrescida dos juros correspondontes.
+**Art. 1º** - Pica o Betado autorizado a assu- nir a pose noducade salideria de un suprestino de ... 1 200 000,00 (un nilhão e duzentos mil cruzetros) a ser con traido plo municínio da Patos, con a Caixa Econômica Pedo- ral da Paraiba, vencendo juros de 10, resgatável no prazo de seis (6) anos, a partir da cole ração do contrato, mediante mostações serestrais de " 130 000,00 (cento e trinta mil cruzeiros)cada uma acrescida dos juros correspondontes.
 
 Art. 2e - alón da responsabilidado solidaria do istado, a operação de que trata esta hei terá a ra- rantia real de 2 l00 (duas mil e quatrocentas) apólicas da dívida murica do ruicipio de Patos, no valor nominal de 1 000,00 (mil cruzeiros) cada uma, juros de 10% ao ano, que serão emitidas polo municipio e dadas en caução à Caíza Icon' tica.
 

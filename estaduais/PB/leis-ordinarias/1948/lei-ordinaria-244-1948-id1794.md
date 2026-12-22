@@ -21,10 +21,10 @@ LEI N° 244, DE 3 DE DEZEMBRO DE 1948 a Posite Forne polo Botal,
 
 O Presidente da Assembléia faz saber que o Poder Legislativo do Estado decreta e promulga a seguinte Lei:
 
-**Art. 18** Fica o Govêrno do Estado autorizado a fazer contrato com a "Revista Forense", S/A. do Rio de Janei ro, para assinaturas anuais da "Revista Forense", afim de ser a mesma distribuida gratuitamente aos membros do Tribunal de Justiça, Juizes de Direito e Promotores Públicos do Estado.
+**Art. 1º** Fica o Govêrno do Estado autorizado a fazer contrato com a "Revista Forense", S/A. do Rio de Janei ro, para assinaturas anuais da "Revista Forense", afim de ser a mesma distribuida gratuitamente aos membros do Tribunal de Justiça, Juizes de Direito e Promotores Públicos do Estado.
 
-**Art. 28** - Para ocorrer, noatual exercício, à despesa constante da presente Lei, o Govêrno do Estado abri- ra o crédito necessário.
+**Art. 2º** - Para ocorrer, noatual exercício, à despesa constante da presente Lei, o Govêrno do Estado abri- ra o crédito necessário.
 
-**Art. 38** - Revogan-se as disposições em contrá rio• Paço da Assembleia Legislativa do Estado da Pa raíba, em 3 de Dezembro de 1948. Farsh bailherme pert
+**Art. 3º** - Revogan-se as disposições em contrá rio• Paço da Assembleia Legislativa do Estado da Pa raíba, em 3 de Dezembro de 1948. Farsh bailherme pert
 
 PUBLICADA no DIário Oficial do dia 7 de dezembro corrente. I° Secretário

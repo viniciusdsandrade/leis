@@ -21,8 +21,8 @@ LEI N.° 4.760 , de 29 de de 1985 novembro Reconhece de Utilidade Pública e dá
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 18** - Fica reconhecida de Utilidade Pública a Associação de Desenvolvimento Comunitário de Aguiar-Pb, entidade civil, sem finalidade lucrativa, com sede e foro na cidade de Aguiar, neste Estado.
+**Art. 1º** - Fica reconhecida de Utilidade Pública a Associação de Desenvolvimento Comunitário de Aguiar-Pb, entidade civil, sem finalidade lucrativa, com sede e foro na cidade de Aguiar, neste Estado.
 
-**Art. 28** - Esta Lei entrará em vigor na data de sua pu blicação, revogando-se as disposições em contrário. PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 29 de novembro de 1985; 979 da Proclamação da República. JOSE CARLOS DA SILVA JUNIOR GOVERNADOR EM EXERCÍCIO Severino Judivan Cabral de Souza Secretario do Interior e Justiça
+**Art. 2º** - Esta Lei entrará em vigor na data de sua pu blicação, revogando-se as disposições em contrário. PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 29 de novembro de 1985; 979 da Proclamação da República. JOSE CARLOS DA SILVA JUNIOR GOVERNADOR EM EXERCÍCIO Severino Judivan Cabral de Souza Secretario do Interior e Justiça
 
 O NO D. OFICIAL FOLK TA DATA 10031/2 / 1985 LOEIRA CO GOVIRNO

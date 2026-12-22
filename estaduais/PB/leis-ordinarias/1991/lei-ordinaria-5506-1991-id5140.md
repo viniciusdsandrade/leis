@@ -23,11 +23,11 @@ Reconhece de utilidade pública o INSTITUTO "OTÃVIO OUTRA" DE ASSIST:ll:NCIA, P
 
 O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanc10no a seguinte Lei:
 
-**Art. 10** - "Fica reconhecida de utilidade pública o INSTITUTO "OTÃVIO OUTRA" DE ASSIST:ll:NCIA, PROTEÇÃO E EDUCAÇÃO, com se de e foro no município de MALTA, neste Estado".
+**Art. 1º** - "Fica reconhecida de utilidade pública o INSTITUTO "OTÃVIO OUTRA" DE ASSIST:ll:NCIA, PROTEÇÃO E EDUCAÇÃO, com se de e foro no município de MALTA, neste Estado".
 
-**Art. 20** - Esta Lei entra em vigor na data de sua publicação.
+**Art. 2º** - Esta Lei entra em vigor na data de sua publicação.
 
-**Art. 30** - Revoga-se as disposições em contrário.
+**Art. 3º** - Revoga-se as disposições em contrário.
 
 PALÃCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 18 de novembro de 1991; 1030 da Proclamação da República •
 

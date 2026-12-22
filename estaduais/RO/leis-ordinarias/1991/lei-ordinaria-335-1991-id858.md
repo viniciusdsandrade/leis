@@ -21,13 +21,13 @@ LEI N° 335 Institui a Gratificação de Frente de Serviço, no âmbito do Depar
 
 O GOVERNADOR DO ESTADO DE RONDONIA, faço saber que a Assembleia Legislativa decreta e eu sanciono a seguinte Lei:
 
-**Art. 19** - Fica instituída a Gratificação de Frente de Serviço, no âmbito do Departamento de Estradas suas fun de Rodagem-DER/RO, para os servidores que desempenham ções na área operacional e de apoio em frente de serviço. $ 19 - O valor da gratificação men cionada no "caput" deste artigo é de 90% (noventa por cento) so bre o vencimento básico do servidor. $ 29 - O servidor que deixar de exer cer suas funções em frente de serviço, deixará de perceber, auto maticamente, a gratificação de que trata este artigo.
+**Art. 1º** - Fica instituída a Gratificação de Frente de Serviço, no âmbito do Departamento de Estradas suas fun de Rodagem-DER/RO, para os servidores que desempenham ções na área operacional e de apoio em frente de serviço. $ 19 - O valor da gratificação men cionada no "caput" deste artigo é de 90% (noventa por cento) so bre o vencimento básico do servidor. $ 29 - O servidor que deixar de exer cer suas funções em frente de serviço, deixará de perceber, auto maticamente, a gratificação de que trata este artigo.
 
 **Art. 2º** - A gratificação mencionada no artigo anterior é extensiva aos servidores federais e esta duais, colocados à disposição do Departamento de Estradas de Ro dagem-DER/RO.
 
-**Art. 39** - As despesas decorrentes da aplicação desta Lei, correrão por conta do orçamento vigente do Departamento de Estradas de Rodagem-DER/RO.
+**Art. 3º** - As despesas decorrentes da aplicação desta Lei, correrão por conta do orçamento vigente do Departamento de Estradas de Rodagem-DER/RO.
 
-**Art. 49** - Esta Lei entra em vigor na data de sua publicação, retroagindo seus efeitos a partir de 0l de setembro de 1991.
+**Art. 4º** - Esta Lei entra em vigor na data de sua publicação, retroagindo seus efeitos a partir de 0l de setembro de 1991.
 
 **Art. 5º** - Revogam-se as disposições em contrário. Palácio do Governo do Estado de Ron 1030 da República dônia, em 19 de novembro de 1991, OSWALDO PIANA FILHO Governador
 

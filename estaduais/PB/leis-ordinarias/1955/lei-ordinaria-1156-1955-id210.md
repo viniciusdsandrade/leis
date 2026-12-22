@@ -21,10 +21,10 @@ LEI N. 1.156, de 15 de março de 19 55 Autoriza o Govêrno do Es tado a concorre
 
 O Governador do Estado da Paraíba; Faço saber que o Poder Legislativo decreta • eu sanciono a seguinte Lei:
 
-**Art. 18** - Fica o Governo do Estado autorizado a abrir o crédito de 0$ 30.000,00 (trinta mil cruzeiros) para auxílio ès despesas com o 19 Congresso Estadual dos Agavicultores, realizado em janeiro do corrente ano, na cidade de Teixeira.
+**Art. 1º** - Fica o Governo do Estado autorizado a abrir o crédito de 0$ 30.000,00 (trinta mil cruzeiros) para auxílio ès despesas com o 19 Congresso Estadual dos Agavicultores, realizado em janeiro do corrente ano, na cidade de Teixeira.
 
 **Art. 2°** - O auxílio será pago ao Tesoureiro da Comissão Promotora do referido Congresso.
 
-**Art. 30** - Revogam-se as disposições em contrá rio. Palácio do Govêrno do Estado da Paraíba, en João Pessoa, 15 de março de 1955, 679 da Proclamação da República. mitre Fundo Cha Вивомат н
+**Art. 3º** - Revogam-se as disposições em contrá rio. Palácio do Govêrno do Estado da Paraíba, en João Pessoa, 15 de março de 1955, 679 da Proclamação da República. mitre Fundo Cha Вивомат н
 
 Publicado no DIÁRIO OFICIAL desta data. GABINETE CIVIL DO GOVERNADOR, 18-margo-1955

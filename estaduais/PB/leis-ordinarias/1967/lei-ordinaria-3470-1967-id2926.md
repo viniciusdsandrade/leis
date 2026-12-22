@@ -21,8 +21,8 @@ LEI N° 3.470, , de 9 de de 19 67 maio Reconhece de utilidade públi ca o Hospit
 
 O GOVERNADOR DO ESTADO DA PARAIBA I Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 10** - Fica reconhecido de utilidade pública o nospi tal Infantil "Lodriques Aquiar", desta Capital.
+**Art. 1º** - Fica reconhecido de utilidade pública o nospi tal Infantil "Lodriques Aquiar", desta Capital.
 
-**Art. 29** - Esta lei entrará em vigor na data de sua pu - blicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Parañoa, em João Pessoa, 9 de maio, de 1967; 790 da Proclamação da República.
+**Art. 2º** - Esta lei entrará em vigor na data de sua pu - blicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Parañoa, em João Pessoa, 9 de maio, de 1967; 790 da Proclamação da República.
 
 DATA

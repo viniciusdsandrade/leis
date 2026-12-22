@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 347, de 12 de dezembro de 1991
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
 
 LEI NQ 347 DE 12 DE DEZEMBRO DE 1991.
@@ -25,11 +27,11 @@ Art. 10-0 atendimento ã população nas Repartições Públicas Estaduais, dar�
 
 **Parágrafo único** - As repartições esta duais de que trata a presente Lei, compreendem todos os Õrgãos da Administração Direta, Indireta, Empresas Públicas e Autar quias do Estado.
 
-Art. 2Q - A falta de cumprimento ao dis posto nesta Lei, incidirá em infração administrativa, sujei\_ tando o funcionário pela infração ã penalidade administrativa regulamentar.
+Art. 2º - A falta de cumprimento ao dis posto nesta Lei, incidirá em infração administrativa, sujei\_ tando o funcionário pela infração ã penalidade administrativa regulamentar.
 
-Art. 3Q - Esta Lei entra em vigor na da ta de sua publicação.
+Art. 3º - Esta Lei entra em vigor na da ta de sua publicação.
 
-Art. 4Q - Revogam-se as disposições em contrário.
+Art. 4º - Revogam-se as disposições em contrário.
 
 Palãclp do Governo do Ej do de Rondônia, em 12 de dezembro de 1991, U03Q Üa j-'-. n.••,•>
 

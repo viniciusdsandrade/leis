@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 448, de 23 de dezembro de 1992
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
 
 LEI NQ 448 , DE 23 DE DEZEMBRO DE 1992
@@ -21,21 +23,21 @@ Dispõe sobre criação e alteração de Sub-Programas no Plano Pluria nual de I
 
 0 GOVERNADOR DO ESTADO DE RONDÔNIA , faço saber que a Assembléia Legislativa decreta e eu sanciono a se guinte Lei:
 
-**Art. 19** - Fica o Poder Executivo au
+**Art. 1º** - Fica o Poder Executivo au
 
 torizado a criar e a alterar os Sub-Programas do Plano Plurianual de Investimentos, do Departamento de Estradas de Rodagem para 1992/1995.
 
-Art. 2Q - A criação ea alteração dos Sub-Programas obedecerão a ordem classificatória estabelecida no
+Art. 2º - A criação ea alteração dos Sub-Programas obedecerão a ordem classificatória estabelecida no
 
 Anexo I desta Lei.
 
-**Art. 39** - Para cumprimento de que trata o artigo anterior, o Poder Executivo remanejará a seguinte pro gramação:
+**Art. 3º** - Para cumprimento de que trata o artigo anterior, o Poder Executivo remanejará a seguinte pro gramação:
 
 13.12.16.88.531.1.610 - Ampliação da Malha Viária 45.90.52 - Obras e Instalações - Cr$ 100.000.000,00
 
-Art. 4Q - Esta Lei entra em vigor na data de sua publicação.
+Art. 4º - Esta Lei entra em vigor na data de sua publicação.
 
-**Art. 59** - Revogam-se as disposições em contrário.
+**Art. 5º** - Revogam-se as disposições em contrário.
 
 Palácio do Governo do Estado de Ron dônia, em 23 de dezembro de HÍ992, 1049 da República.
 

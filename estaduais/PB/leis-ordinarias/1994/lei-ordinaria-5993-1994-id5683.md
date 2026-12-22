@@ -23,10 +23,10 @@ Denomina de VOVOZÂO, o Ginásio Poliesportivo, localizado no município de Espe
 
 O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanc10no a seguinte Lei:
 
-**Art. 19** - Fica denominado de "VOVOZÂO", o Ginásio Poliesportivo, localizado no município de Esperança-Pb , e dá outras providências.
+**Art. 1º** - Fica denominado de "VOVOZÂO", o Ginásio Poliesportivo, localizado no município de Esperança-Pb , e dá outras providências.
 
-**Art. 29** - Esta Lei entra em vigor na data de sua publicação.
+**Art. 2º** - Esta Lei entra em vigor na data de sua publicação.
 
-**Art. 39** - Revogam-se todas as disposições em contrário.
+**Art. 3º** - Revogam-se todas as disposições em contrário.
 
 PALÃCIO DO GOVERNO DO ESTADO DA PARAfBA, em João Pessoa, 06 de dezembro de 1994; 106~ da Proclamação da República.

@@ -21,8 +21,8 @@ LEI N. 4.742 , de 10 de outubro de 19 85 Reconhece de Utilidade Pública e dá o
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 18** - Fica reconhecida de Utilidade Públi ca a ASSOCIAÇÃO COMUNITÁRIA JARDIM PLANALTO, com sede e foro na ci dade de João Pessoa, neste Estado.
+**Art. 1º** - Fica reconhecida de Utilidade Públi ca a ASSOCIAÇÃO COMUNITÁRIA JARDIM PLANALTO, com sede e foro na ci dade de João Pessoa, neste Estado.
 
-**Art. 29** - Esta Lei entrara em vigor na data de sua publicação, revogadas as disposições em contrário. PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 10 de setembro de 1985; 978 da Proclamação da Repúbli ca. WILSON LEITE BRA GOVERNADOR Severino Judivan Cabral de Souza Secretário do Interior e Justiça
+**Art. 2º** - Esta Lei entrara em vigor na data de sua publicação, revogadas as disposições em contrário. PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 10 de setembro de 1985; 978 da Proclamação da Repúbli ca. WILSON LEITE BRA GOVERNADOR Severino Judivan Cabral de Souza Secretário do Interior e Justiça
 
 ADO

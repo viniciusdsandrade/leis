@@ -21,13 +21,13 @@ de
 
 Dispõe sôbre fixação do quadro de
 
-**Art. 10** - É fixado em mais 4 (quatro) o número de cargos de Técnico em Edu
+**Art. 1º** - É fixado em mais 4 (quatro) o número de cargos de Técnico em Edu
 
-**Art. 20** - Revogadas as disposições em contrário, a presente Lei-Delegada ' PALACIO DO GOVÊRNO DO ESTADO DO PIAUI, en Feresina, A de MALCO
+**Art. 2º** - Revogadas as disposições em contrário, a presente Lei-Delegada ' PALACIO DO GOVÊRNO DO ESTADO DO PIAUI, en Feresina, A de MALCO
 
 de z Dispõe sobre fixação do quadro de
 
-**Art. 10** - É fixado em mais 4 (quatro) o número de cargos de Técnico em Edu
+**Art. 1º** - É fixado em mais 4 (quatro) o número de cargos de Técnico em Edu
 
 **Art. 28** - Revogadas as disposições em contrário, a presente Lei-Delegada ' entrará en vigor na data de sua publicação PALACIO DO GOVÊRNO DO ESTADO DO PIAUI, en Teresina, of de MALCO de 1971 bar O Lame
 

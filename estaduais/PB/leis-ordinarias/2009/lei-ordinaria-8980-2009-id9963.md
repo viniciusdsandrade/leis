@@ -29,7 +29,7 @@ Art. r o imóvel de que trata o artigo anterior destina-se exclusivamente à ins
 
 **Art. 3** 0 O imóvel objeto desta Lei, retornará ao acervo do Estado da Paraíba, independentemente de notificação judicial, caso a entidade donatária, no prazo de 12 (doze) meses, a contar da promulgação desta, deixe de iniciar a reforma e efetiva implantação do seu parque fabril no imóvel.
 
-**Art. 40** Esta Lei entra em vigor na data de sua publicação, revogadas as disposições em contrário
+**Art. 4º** Esta Lei entra em vigor na data de sua publicação, revogadas as disposições em contrário
 
 PALÁCIO DO GOVERNO DO ESTADO D RAÍBA, em João Pessoa. 03 de dezembro de 2009,
 

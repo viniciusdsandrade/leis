@@ -23,4 +23,4 @@ O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA DO ESTADO DE RONDÔNIA, nos termos do inc
 
 **Art. 1°.** Fica concedido o Título Honorífico de Cidadão do Estado de Rondônia ao ex-soldado da borracha o Senhor ANTÔNIO BARBOSA DA SILVA, em reconhecimento aos relevantes serviços prestados ao Estado de Rondônia
 
-**Art. 29.** Este Decreto Legislativo entra em vigor na data de sua publicação. ASSEMBLEIA LEGIS ATIVA, 5 de junho de 2011ra VOCÊ Deputado HERMINIO COELHO Presidente - ALL/RO Rua Major Amarantes, 390 - Arigolândia - Porto Velho - RO CEP: 76.801-911/ Fone: 69 3216- 2800/ 3216 - 2824 | Site: www.ale.ro.gov.br
+**Art. 2º.** Este Decreto Legislativo entra em vigor na data de sua publicação. ASSEMBLEIA LEGIS ATIVA, 5 de junho de 2011ra VOCÊ Deputado HERMINIO COELHO Presidente - ALL/RO Rua Major Amarantes, 390 - Arigolândia - Porto Velho - RO CEP: 76.801-911/ Fone: 69 3216- 2800/ 3216 - 2824 | Site: www.ale.ro.gov.br

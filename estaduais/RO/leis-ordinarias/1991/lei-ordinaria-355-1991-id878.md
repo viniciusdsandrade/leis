@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 355, de 27 de dezembro de 1991
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 t-T •
 
 GOVERNADORIA
@@ -25,7 +27,7 @@ reitos da Criança e do Adolescen te - CONEDCA, e dá outras provi dências.
 
 0 GOVERNADOR DO ESTADO DE RONDÔNIA,fa ço saber que a Assembléia Legislativa decreta e eu sanciono a seguinte Lei:
 
-Art. 1Q - Fica criado o Conselho Esta
+Art. 1º - Fica criado o Conselho Esta
 
 dual dos Direitos da Criança e do Adolescente - CONEDCA, ór gão deliberativo normatizador e controlador da política de atendimento, proteção e defesa dos direitos da criança e do adolescente, vinculado ao Gabinete do Governador, observada a composição paritária de seus membros, nos termos do Art. 88, inciso II, da Lei Federal n° 8.069, de 13 de julho de 1990.
 
@@ -61,7 +63,7 @@ teção e atendimento dos direitos da criança e do adolescente, no Estado.
 
 **Parágrafo único** - Os Conselheiros se rão nomeados pelo Governador no prazo de 30 (trinta) dias,con tados da publicação da Lei.
 
-**Art. 32** - As organizações da socieda de civil interessadas em participar do Conselho se habilita rão perante o Ministério Público comprovando documentalmente suas atividades bem como indicando seu representante e respec tivo suplente.
+**Art. 3º** - As organizações da socieda de civil interessadas em participar do Conselho se habilita rão perante o Ministério Público comprovando documentalmente suas atividades bem como indicando seu representante e respec tivo suplente.
 
 § 1Q - A relação das organizações re presentativas da sociedade civil interessadas em integrar o Conselho, far-se-á mediante escolha realizada entre as pró prias entidades habilitadas, que encaminharão as indicações ao Ministério Público..
 
@@ -71,7 +73,7 @@ teção e atendimento dos direitos da criança e do adolescente, no Estado.
 
 **Art. 4°** - A função de membro do Conse lho é considerada de interesse público relevante e não será remunerada.
 
-Art. 5Q - A posse dos Conselheiros dar-se-á peJo Governador do Estado, respeitando-se a indica ção dos representantes da sociedade civil.
+Art. 5º - A posse dos Conselheiros dar-se-á peJo Governador do Estado, respeitando-se a indica ção dos representantes da sociedade civil.
 
 **Art. 6°** - Compete ao Conselho Estadual dos Direitos da Criança e do Adolescente:
 
@@ -123,9 +125,9 @@ ao acolhimento, sob a forma de guarda, de criança ou adolescen te órfão ou ab
 
 **Art. 7°** - A instalação do CONEDCA dar- -se-á no prazo de 45 (quarenta e cinco) dias a contar da publi\_ cação da Lei.
 
-**Art. 89** - O CONEDCA elaborará seu Regi mento Interno no prazo de 30 dias a contar da sua instalação, ocasião em que elegerá sua primeira diretoria.
+**Art. 8º** - O CONEDCA elaborará seu Regi mento Interno no prazo de 30 dias a contar da sua instalação, ocasião em que elegerá sua primeira diretoria.
 
-Art. 9Q - Fica o Poder Executivo auto
+Art. 9º - Fica o Poder Executivo auto
 
 rizado a abrir crédito suplementar para cobrir as despesas de correntes do cumprimento desta Lei.
 

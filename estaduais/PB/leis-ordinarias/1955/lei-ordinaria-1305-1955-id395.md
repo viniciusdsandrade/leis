@@ -19,8 +19,8 @@ GOVÊRNO DA PARAIBA LE N1.705, de 4 de novenbro de 1955 Abre nola Secretaria de 
 
 O Governador do Estado da Paraíba,: Faço saber que o Poder Lecislativo decreta e er se ciono a seminte Lei:
 
-**Art. 12** - Fica aberto nela Secretaria de Edu coção e Saúdo, con virência de dois percícios, o crédito especi n1 de " 60.000,00 (sessenta 111 cruzeiros), destinado e atendor dernesse com e publicação da biografia de D. Adauto Aurélio de Viranda Henriques, escrita pelo Cônero Francisco Lima.
+**Art. 1º** - Fica aberto nela Secretaria de Edu coção e Saúdo, con virência de dois percícios, o crédito especi n1 de " 60.000,00 (sessenta 111 cruzeiros), destinado e atendor dernesse com e publicação da biografia de D. Adauto Aurélio de Viranda Henriques, escrita pelo Cônero Francisco Lima.
 
-**Art. 28** - Revogam-se as d'enosiçõos em con - trério. Palácio do Govêrno do Estado da Paraíba, em João Pessos, 4 de novembro de 1955, 678 da Proclamação da Repú- plica.
+**Art. 2º** - Revogam-se as d'enosiçõos em con - trério. Palácio do Govêrno do Estado da Paraíba, em João Pessos, 4 de novembro de 1955, 678 da Proclamação da Repú- plica.
 
 Tom a

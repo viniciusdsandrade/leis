@@ -23,11 +23,11 @@ Reconhece de Utilidade Pública a Associação Comunitária dos Moradores do Jar
 
 O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte lei:
 
-**Art. 10** - Fica reconhecida de Utilidade Pública a Associação Comunitária dos Moradores do Jardim Coqueiral, com sede e foro na cidade de João Pessoa, neste Estado.
+**Art. 1º** - Fica reconhecida de Utilidade Pública a Associação Comunitária dos Moradores do Jardim Coqueiral, com sede e foro na cidade de João Pessoa, neste Estado.
 
-**Art. 20** - Esta Lei entra em vigor na data de sua publicação.
+**Art. 2º** - Esta Lei entra em vigor na data de sua publicação.
 
-**Art. 30** - Revogam-se as disposições em contrário.
+**Art. 3º** - Revogam-se as disposições em contrário.
 
 PALÃCIO DO GOVERNO DO ESTADO DA PARA!BA, em João Pessoa, 06 de julho de 1992; 1040 da Proclamação da República.
 

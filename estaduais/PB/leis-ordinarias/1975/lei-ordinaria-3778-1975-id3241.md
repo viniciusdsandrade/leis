@@ -23,4 +23,4 @@ O GOVERNADOR DO ESTADO DA PARAIBAI Faço saber que o Poder Legislativo decreta e
 
 Art. 1e - Fica concedido o título de "Cidadão Parai bano" ao Professor Raymundo Moniz de Aragão.
 
-**Art. 22** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Governo do Estado da Paraíba, em João Pessoa, 2l de maio de 1975; 872 da Proclamação da República. Dos Blar de 7
+**Art. 2º** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Governo do Estado da Paraíba, em João Pessoa, 2l de maio de 1975; 872 da Proclamação da República. Dos Blar de 7

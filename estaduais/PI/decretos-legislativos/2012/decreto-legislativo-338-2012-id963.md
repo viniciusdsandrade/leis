@@ -13,6 +13,8 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 338, de 03 de julho de 2012
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 BiSTADODONAUJ ASmMBtElA UGlSUTWA
 
 DECRETO LEGISLATIVO N° 338 DE 3 DE JULHO DE 2012
@@ -23,9 +25,9 @@ o PRESIDENTE DA A EMBLEIA LEGISLA TtV A DO E TADO DO PIA j Faco saber que 0 Pode
 
 DECRETO LEGI LATlVO
 
-**Art. 10** Fica aprovada a indicacao do nome de Francisco Edvan da ilva para compor 0 Colendo Conselho Estadual de Educacao. na qualidade de Titular.
+**Art. 1º** Fica aprovada a indicacao do nome de Francisco Edvan da ilva para compor 0 Colendo Conselho Estadual de Educacao. na qualidade de Titular.
 
-**Art. 20** Este Decreto Legislative entra em vigor na data de sua publicacao.
+**Art. 2º** Este Decreto Legislative entra em vigor na data de sua publicacao.
 
 PALACIO PETRO 10 PORTELA, ern Teresina (PI). 3 dejulho de 2012.
 

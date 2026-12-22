@@ -19,7 +19,7 @@ lega de 01 de porembrode 1974 STADODO PLALY
 
 Lei n. J47 Dispõe sobre os cargos de técni cos em educação, e dá outras providências. GOVERNADOR DO ESTADO DO PIAUI No uso de suas atribuições legais e com fundamento no Ato Institucional n° 8, de 02.04.69, e Resolução n° 122, de 22.03.74, da Assembléia Legislativa do Estado, faz promulgar a seguinte Lei-Delegada:
 
-**Art. 19** - São excluidos e extintos, pela presente Lei- Delegada, do Quadro Suplementar constante da Lei nº3.278, de 10 de junho de 1974, os cargos de técnico em educação.
+**Art. 1º** - São excluidos e extintos, pela presente Lei- Delegada, do Quadro Suplementar constante da Lei nº3.278, de 10 de junho de 1974, os cargos de técnico em educação.
 
 **Art. 2º** - Os atuais ocupantes dos cargos extintos pela presente Lei-Delegada serão enquadrados nas carreiras de Programador e Técnico ' Auxiliar, respectivamente, os que sejam portadores de diplomas de nível' superior e de nível médio.
 

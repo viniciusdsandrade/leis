@@ -19,6 +19,6 @@ GOVÊRNO DA PARAIBA de 19 61 LIl N. 2.595 dz 8 de Novembro Abre crédito especia
 
 O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 18** - Fica autorizado o Govêrno do Estado a abrir o crédito especial, no presente exercício, de Cr$ 500.000,00 (quinhen tos mil cruzeiros) para ampliação e conserto da Cadeia Pública de Santa Rita, pela Secretaria de Viação e Obras Públicas.
+**Art. 1º** - Fica autorizado o Govêrno do Estado a abrir o crédito especial, no presente exercício, de Cr$ 500.000,00 (quinhen tos mil cruzeiros) para ampliação e conserto da Cadeia Pública de Santa Rita, pela Secretaria de Viação e Obras Públicas.
 
-**Art. 22** - Revogam-se as disposições em contrário. em João Pessoa, do Estado da Paraíba, Palácio do Govêro 8 de novembro de 1961; 72P da Proclamação da República. ma
+**Art. 2º** - Revogam-se as disposições em contrário. em João Pessoa, do Estado da Paraíba, Palácio do Govêro 8 de novembro de 1961; 72P da Proclamação da República. ma

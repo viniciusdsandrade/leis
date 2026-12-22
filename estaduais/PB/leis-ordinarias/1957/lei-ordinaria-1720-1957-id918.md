@@ -19,8 +19,8 @@ PUDIAGO NO I A 124 103 ESTADO DA PARAIBA j 113. ASSEMBLEIA LEGISLATIVA João Pes
 
 O Presidente da Assembléia fas saber que o Poder Legia lativo do Estado decreta e promulga a seguinte Leis
 
-**Art. 18** - Fica reconhecido de ut1lidade pública o Jar din da Infência Nossa Senhora Stella Maris, situado nesta CaRl tal, à Avenida Maximiano Figueirêdo, no 189.
+**Art. 1º** - Fica reconhecido de ut1lidade pública o Jar din da Infência Nossa Senhora Stella Maris, situado nesta CaRl tal, à Avenida Maximiano Figueirêdo, no 189.
 
-**Art. 28** - Fica concedida, ao mesmo estabelecimento de ensino, uma subvenção anual de l$ 24.000,00 (vinte e quatro cruzeiros), pagável mensalmente na base de (} 2.000,00 (dois m1l cruzeiros).
+**Art. 2º** - Fica concedida, ao mesmo estabelecimento de ensino, uma subvenção anual de l$ 24.000,00 (vinte e quatro cruzeiros), pagável mensalmente na base de (} 2.000,00 (dois m1l cruzeiros).
 
-**Art. 38** - Esta Le1 entrará en vigor na data de sua P blicação, revogadas as disposições em contrário. Paço da Assembléia Legislativa do Estado da Paraíba, 10 de Maio de 1957• Asia demano de Parol PRESIDENTE 18 SECRETÁRIO пелю 9e Штифа 2ª SECRETÁRIO
+**Art. 3º** - Esta Le1 entrará en vigor na data de sua P blicação, revogadas as disposições em contrário. Paço da Assembléia Legislativa do Estado da Paraíba, 10 de Maio de 1957• Asia demano de Parol PRESIDENTE 18 SECRETÁRIO пелю 9e Штифа 2ª SECRETÁRIO

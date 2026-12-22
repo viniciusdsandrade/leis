@@ -21,8 +21,8 @@ DECRETO LEGISLATIVO N: 380 dezembro INDICA LISTA TRÍPLICE PARA O CARGO DE ADMIN
 
 O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA FAZ SABER QUE O PODER LEGISLATIVO decreta e promulga o seguinte Decreto Legislativo:
 
-**Art. 10** - Fica aprovada a indicação dos Senhores José Bertoldo So brinho, José Arnaldo de Araújo Pacheco e Miguel Soares Palmeira, a fim de comporem a lista tríplice, para escolha do Administrador do Municí pio de Jequiá da Praia, de acordo com o disposto no artigo 50 da Lei Complementar n° 01 de 27 de março de 1990, com as modificações introduzidas pelas Leis Complementares N°s 06 e 10, respectivamente de 18 de julho de 1991 e 19 de dezembro de 1991.
+**Art. 1º** - Fica aprovada a indicação dos Senhores José Bertoldo So brinho, José Arnaldo de Araújo Pacheco e Miguel Soares Palmeira, a fim de comporem a lista tríplice, para escolha do Administrador do Municí pio de Jequiá da Praia, de acordo com o disposto no artigo 50 da Lei Complementar n° 01 de 27 de março de 1990, com as modificações introduzidas pelas Leis Complementares N°s 06 e 10, respectivamente de 18 de julho de 1991 e 19 de dezembro de 1991.
 
-**Art. 29** - Este Decreto Legislativo entrará em vigor na data de sua publicação, revogadas as disposições em contrário. SALA DAS SESSÕES DA ASSEMBLÉIA LEGISLATIVA DO ESTADO DE ALAGOAS, em Maceió, 03 de dezembro de 1998. O NETO Presidente PUBLICADO NA SECRETARIA DA ASSEMBLEIA LEGISLATIVA DO ESTADO DE ALAGOAS, em Maceió, 03 de dezembro de 1998.
+**Art. 2º** - Este Decreto Legislativo entrará em vigor na data de sua publicação, revogadas as disposições em contrário. SALA DAS SESSÕES DA ASSEMBLÉIA LEGISLATIVA DO ESTADO DE ALAGOAS, em Maceió, 03 de dezembro de 1998. O NETO Presidente PUBLICADO NA SECRETARIA DA ASSEMBLEIA LEGISLATIVA DO ESTADO DE ALAGOAS, em Maceió, 03 de dezembro de 1998.
 
 ENIO BARBOSA LIMA -Geral Diretor

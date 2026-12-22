@@ -29,4 +29,4 @@ Lei abrangerá os territórios dos Municípios de Campestre, Jacuípe e Jundiá,
 
 **Art. 3º** - A instalação da Comarca ora criada proceder-se-á observada a disciplina dos arts. 102 e 103 da lei nº 6.020, de 02 de junho de 1998.
 
-**Art. 40** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. SALA DAS SESSÕES DA ASSEMBLEIA LEGISLATIVA DO ESTADO DE ALAGOAS, em Maceió, 22 de junho de 1999. Dep.ZIANE COSTA Presidente PUBLICADO NA SECRETARIA DA ASSEMBLÉIA LEGISLATIVA DO ESTADO DE ATAGOAS, em Maceió, 22 de jupho de 1999. JOTA DUARTE Diretor Geral
+**Art. 4º** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. SALA DAS SESSÕES DA ASSEMBLEIA LEGISLATIVA DO ESTADO DE ALAGOAS, em Maceió, 22 de junho de 1999. Dep.ZIANE COSTA Presidente PUBLICADO NA SECRETARIA DA ASSEMBLÉIA LEGISLATIVA DO ESTADO DE ATAGOAS, em Maceió, 22 de jupho de 1999. JOTA DUARTE Diretor Geral

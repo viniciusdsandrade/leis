@@ -21,8 +21,8 @@ LEI N° 1.505, DE L DE AGOSTO DE 1956. al de o Hospita] Regional de Guarabira e 
 
 O Presidente da Assembléia faz saber que a Poder Legislativo do Estado decreta e promulga a seguinte Lei:
 
-**Art. 18** - Fica subvencionado com E 360.000,00 (tre zentes e sessenta mil cruzeiros) anuais, o Hospital Regional de Guarabira.
+**Art. 1º** - Fica subvencionado com E 360.000,00 (tre zentes e sessenta mil cruzeiros) anuais, o Hospital Regional de Guarabira.
 
-**Art. 20** - Para o cumprimento da presente Lei, corrente exerefcio, fica aberto o crédito especial de M 270.00000 (duzentos e setenta mil cruzeiros).
+**Art. 2º** - Para o cumprimento da presente Lei, corrente exerefcio, fica aberto o crédito especial de M 270.00000 (duzentos e setenta mil cruzeiros).
 
-**Art. 38** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. Paço da Assembléia Legislativa do Estado da Paraíba, 14 de Agosto de 1956. PRESIDENTE 18 SBCRETÁRIO L GISEY BUCRETAITO PUBLICADA NO DIÁRIO DA ASSEMBLEIA IFGISIATIVA de 17-AGOSTO-1956
+**Art. 3º** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. Paço da Assembléia Legislativa do Estado da Paraíba, 14 de Agosto de 1956. PRESIDENTE 18 SBCRETÁRIO L GISEY BUCRETAITO PUBLICADA NO DIÁRIO DA ASSEMBLEIA IFGISIATIVA de 17-AGOSTO-1956

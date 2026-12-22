@@ -19,6 +19,6 @@ ESTADO DE ALAGOAS ASSEMBLÉIA LEGISLATIVA ESTADUAL RESOLUÇÃO 1239 de 196 de ag
 
 O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA FAZ SABER QUE O PODER LEGISLATIVO decreta e promulga a seguinte resolução:
 
-**Art. 19** - Ficam concedidos trinta (30) dias de licença para tratamento de saúde ao Deputado José Lúcio.
+**Art. 1º** - Ficam concedidos trinta (30) dias de licença para tratamento de saúde ao Deputado José Lúcio.
 
-**Art. 29** - Esta Resolução entrará em vigor na da ta de sua publicação, revogadas as disposições em contrário. SALA DAS SESSÕES DA ASSEMBLÉIA LEGISIATIVA ESTA DUAL, em Maceió, 25 de agosto de 1 972. NASOBATI Presidente Publicada na Secretaria da Assembléia Legislativa Estadual, em Maceió, 25 de agosto de 1 972. Касуга uhenos JACYRA PINHEIRO Diretor eu exerofcio "CAJAY
+**Art. 2º** - Esta Resolução entrará em vigor na da ta de sua publicação, revogadas as disposições em contrário. SALA DAS SESSÕES DA ASSEMBLÉIA LEGISIATIVA ESTA DUAL, em Maceió, 25 de agosto de 1 972. NASOBATI Presidente Publicada na Secretaria da Assembléia Legislativa Estadual, em Maceió, 25 de agosto de 1 972. Касуга uhenos JACYRA PINHEIRO Diretor eu exerofcio "CAJAY

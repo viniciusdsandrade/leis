@@ -23,6 +23,6 @@ O Governador do Estado da Paralba, Pa to sabor me o Poder Legirlativo decreta e 
 
 Art. 1e-Tica o Poder Mecutivo autorimoro a abrir o crédito especin! dei 00.000, 20 (oitenta mil cruzeiros), destina- lo da fostivivaler cone prativar do 1e centenário da cidade de la - nanruane, que pcomerá a 25 de Ontubro do ano em curso.
 
-**Art. 20** - Esta Lei entrará em vicôr na data de rua mullicação, ficando povoradas as disposições em contrário. Palácio do Govêrno do Estado da Protha, en João Prena, 3 de Novembro de 1051; 578 de Proclanação la Reníhidina.
+**Art. 2º** - Esta Lei entrará em vicôr na data de rua mullicação, ficando povoradas as disposições em contrário. Palácio do Govêrno do Estado da Protha, en João Prena, 3 de Novembro de 1051; 578 de Proclanação la Reníhidina.
 
 1 / 0 0214

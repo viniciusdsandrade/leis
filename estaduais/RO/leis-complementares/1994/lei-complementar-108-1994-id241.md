@@ -21,13 +21,13 @@ LEI COMPLEMENTAR N° 108, DE 30 DE MARÇO DE 1994. Dispõe sobre alterações do
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA, faço saber que a Assembléia Legislativa decreta e eu sanciono a se guinte Lei Complementar:
 
-**Art. 10** - Os atuais ocupantes dos cargos de Auxiliar Administrativo, pertencente ao Grupo Ocupacional Administrativo, Codigo TC/60A-400, passarão a integrar os car gos de Auxiliar de Controle Externo, pertencentes ao Grupo Ocu pacional Atividades de Auditoria, Inspeção e Controle, • Código TC/AIC-300.
+**Art. 1º** - Os atuais ocupantes dos cargos de Auxiliar Administrativo, pertencente ao Grupo Ocupacional Administrativo, Codigo TC/60A-400, passarão a integrar os car gos de Auxiliar de Controle Externo, pertencentes ao Grupo Ocu pacional Atividades de Auditoria, Inspeção e Controle, • Código TC/AIC-300.
 
 **Parágrafo único** - O disposto neste arti go se aplica exclusivamente aos servidores concursados, nomea dos e empossados no cargo de Auxiliar de Controle Externo nos termos do Decreto-Lei n° 061, de 28 de junho de 1983, passando a integrar o quadro em extinção, na forma do anexo único desta
 
 Lei Complementar. da
 
-**Art. 22** - O anexo IIIB, do art. 62
+**Art. 2º** - O anexo IIIB, do art. 62
 
 Lei Complementar nº 66, de 07 de dezembro de 1992, passa a vi gorar com as especificações constantes do anexo único, que faz parte desta Lei Complementar.
 
@@ -37,7 +37,7 @@ Lestelatires
 
 02.
 
-**Art. 40** - Revogam-se as disposições em contrario. Palácio do Governo do Estado de Rondônia, em 30 de março de 1994, 1060 da República. OSWALDO PIANA FILHO Governador
+**Art. 4º** - Revogam-se as disposições em contrario. Palácio do Governo do Estado de Rondônia, em 30 de março de 1994, 1060 da República. OSWALDO PIANA FILHO Governador
 
 Lagelativa сади de
 

@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 46, de 12 de julho de 1991
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 fe- \*•
 
 GOVERNADORIA
@@ -41,7 +43,7 @@ i #. >
 
 DA FINALIDADE E COMPETÊNCIA
 
-Art. 2Q - Sem prejuízo das prerrogati [as do Poder Legislativo, a Superintendência de Desenvolvimento Regional - SUDERON tem por finalidade a assistência técnica aos
+Art. 2º - Sem prejuízo das prerrogati [as do Poder Legislativo, a Superintendência de Desenvolvimento Regional - SUDERON tem por finalidade a assistência técnica aos
 
 % I
 
@@ -119,13 +121,13 @@ a) Escritórios Regionais.
 
 **Parágrafo único** - O detalhamento da es trutura, composição e competência dos órgãos da Superintendência de Desenvolvimento Regional-SUDERON, será estabelecido através do Regulamento aprovado pelo Chefe do Poder Executivo.
 
-**Art. 49** - Os cargos de Superintendente e Diretores serão nomeados pelo Governador do Estado dentre as pessoas de reconhecida capacidade técnica e administrativa e :ão ilibada.
+**Art. 4º** - Os cargos de Superintendente e Diretores serão nomeados pelo Governador do Estado dentre as pessoas de reconhecida capacidade técnica e administrativa e :ão ilibada.
 
 #### CAPÍTULO III
 
 DO PATRIMÔNIO E DA RECEITA
 
-Art. 5Q - Passam a integrar o patrimô Superintendência do Desenvolvimento Regional-SUDERON os móveis, imóveis e documentos da extinta Secretaria de Esta do Extraordinária para Assuntos Municipais-SEAM e da Comissão Executiva dos vales dos rios Mamoré, Guaporé eMadeira - CEMAGUAM, atualmente utilizados pela Superintendência de Desenvolvimento
+Art. 5º - Passam a integrar o patrimô Superintendência do Desenvolvimento Regional-SUDERON os móveis, imóveis e documentos da extinta Secretaria de Esta do Extraordinária para Assuntos Municipais-SEAM e da Comissão Executiva dos vales dos rios Mamoré, Guaporé eMadeira - CEMAGUAM, atualmente utilizados pela Superintendência de Desenvolvimento
 
 •:/
 
@@ -153,11 +155,11 @@ V - as doações e contribuições de pes^ soas jurídicas de direito público e
 
 DAS DISPOSIÇÕES FINAIS E TRANSITÓRIAS
 
-**Art. 79** - A Superintendência de Desen volvimento Regional-SUDERON, terá seu Quadro de Pessoal próprio e o regime jurídico, ressalvados os cargos em comissão, será estatutário, e as normas de gestão de recursos humanos as adota das pelo Poder Executivo.
+**Art. 7º** - A Superintendência de Desen volvimento Regional-SUDERON, terá seu Quadro de Pessoal próprio e o regime jurídico, ressalvados os cargos em comissão, será estatutário, e as normas de gestão de recursos humanos as adota das pelo Poder Executivo.
 
 **Parágrafo único** - O preenchimento do Quadro de Pessoal que trata o presente artigo, levará em conta, antes de contratações, a possibilidade da cessão com transferên cia, dos funcionários públicos dos diversos Poderes do Estado , levando-se em conta critérios de qualidade e necessidade, e res peitando-se os direitos individuais de livre opção aos mesmos.
 
-Art. 8Q - O atual cargo de Superinten dente da Superintendência de Desenvolvimento Regional - SUDERON fica mantido com a mesma denominação, com o mesmo nívelepadrão de vencimentos de que trata a Lei Complementar nQ 42, de 19 de março de 1991.
+Art. 8º - O atual cargo de Superinten dente da Superintendência de Desenvolvimento Regional - SUDERON fica mantido com a mesma denominação, com o mesmo nívelepadrão de vencimentos de que trata a Lei Complementar nQ 42, de 19 de março de 1991.
 
 **Art. 9°** - Ficam criados os cargos de
 

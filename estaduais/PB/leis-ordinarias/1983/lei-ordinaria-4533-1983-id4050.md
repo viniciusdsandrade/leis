@@ -21,8 +21,8 @@ LEI N.° 4.533 novembro Que denomina de Barragem En genheiro Nabor Wanderley, a 
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legisiativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 10** - Fica denominada de Barragem Engenheiro Nabor Wanderley, a barragem conhecida por "Capoeira", localizada no municipio de Santa Teresinha, em nosso Estado;
+**Art. 1º** - Fica denominada de Barragem Engenheiro Nabor Wanderley, a barragem conhecida por "Capoeira", localizada no municipio de Santa Teresinha, em nosso Estado;
 
-**Art. 20** - Esta Lei entrará em vigor na data de sua pu blicação, revogadas as disposições em contrário. PALACIO DO GOVERNO DO ESTADO DA PARAIBA, em João Pessoa, 18 de novembro de 1983; 95 o da Proclamaçõa da Republica. Luiz Silvio Ramalho Secretario do Interior e Justiça
+**Art. 2º** - Esta Lei entrará em vigor na data de sua pu blicação, revogadas as disposições em contrário. PALACIO DO GOVERNO DO ESTADO DA PARAIBA, em João Pessoa, 18 de novembro de 1983; 95 o da Proclamaçõa da Republica. Luiz Silvio Ramalho Secretario do Interior e Justiça
 
 PUBLICADO NO D. OFICIAL DESTA DATA Em 22//1 / 1983 Zuleide

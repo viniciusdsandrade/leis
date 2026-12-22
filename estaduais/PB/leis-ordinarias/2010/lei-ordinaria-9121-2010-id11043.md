@@ -25,7 +25,7 @@ O GOVERNADOR DO ESTADO DA PARAÍBA:
 
 Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 10** Fica o Poder Executivo autorizado a contratar e garantir tmanciamento com a Caixa Econômica Federal até o valor de R$ 52.563,942,19 (cinqüenta e dois milhões, quinhentos e sessenta e três mil, novecentos e quarenta e dois reais e dezenove centavos), observadas as disposições legais em vigor para a contratação de operações de crédito, as normas da Caixa Econômica Federal e as condições específicas,
+**Art. 1º** Fica o Poder Executivo autorizado a contratar e garantir tmanciamento com a Caixa Econômica Federal até o valor de R$ 52.563,942,19 (cinqüenta e dois milhões, quinhentos e sessenta e três mil, novecentos e quarenta e dois reais e dezenove centavos), observadas as disposições legais em vigor para a contratação de operações de crédito, as normas da Caixa Econômica Federal e as condições específicas,
 
 Parágrafo Único - Os recursos resultantes do financiamento autorizado neste artigo serão obrigatoriamente aplicados na execução de empreendimentos integrantes do Programa de Saneamento para Todos - Abastecimento de Água e Esgotamento Sanitário do Programa de Aceleração do Crescimento (PAC) e a 2' Etapa da Translitorãnea (sistema'adutor destinado ao abastecimento humano da grande João Pessoa) e parcela do Esgotamento Sanitário do bairro do Altiplano, na Capital do Estado,
 

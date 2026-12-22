@@ -27,7 +27,7 @@ O GOVERNADOR DO ESTADO DE RONDÔNIA, faço saber que a Assembleia Legislativa de
 
 **Art. 3º** - Fica incorporado ao vencimento, o abono salarial concedido pela Lei nº 346, de 12 de dezembro de 1991, no valor de Cr$ 50.000,00 (cinquenta mil cruzeiros). salários
 
-**Art. 49** - As gratificações e os mencionados no art. 19, serão reajustados no mesmo período e índi ces da Administração Direta do Estado.
+**Art. 4º** - As gratificações e os mencionados no art. 19, serão reajustados no mesmo período e índi ces da Administração Direta do Estado.
 
 **Art. 59** - As despesas decorrentes da apli cação desta Lei, correrão à conta da dotação orçamentária própria, suplementada, se necessário.
 

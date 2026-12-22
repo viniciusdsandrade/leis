@@ -25,11 +25,11 @@ LEI Complementar:
 
 CAPÍTULO ONICO Das Disposições Preliminares
 
-**Art. 19** - Esta Lei Complementar institui o regime juríd co dos Servidores Públicos Civís do Estado do Piauí, das autarquias da fundações públicas estaduais, abrangendo os Poderes Legislativo. Executivo e Judiciário.
+**Art. 1º** - Esta Lei Complementar institui o regime juríd co dos Servidores Públicos Civís do Estado do Piauí, das autarquias da fundações públicas estaduais, abrangendo os Poderes Legislativo. Executivo e Judiciário.
 
-**Art. 29** - Para os efeitos desta Lei Complementar, serv: dor é a pessoa legalmente investida em cargo público.
+**Art. 2º** - Para os efeitos desta Lei Complementar, serv: dor é a pessoa legalmente investida em cargo público.
 
-**Art. 39** - Cargo público é o conjunto de atribuições responsabilidades cometidas a um servidor, dentro da estrutura organi zacional da Administração Direta, das autarquias e das fundações blicas estaduais.
+**Art. 3º** - Cargo público é o conjunto de atribuições responsabilidades cometidas a um servidor, dentro da estrutura organi zacional da Administração Direta, das autarquias e das fundações blicas estaduais.
 
 LEI COMPLEMENTAR N° 43 DE.. \_DE 19 14 hANO Dispõe sobre o Estatuto dos Servid‹ res Públicos Civis do Estado Piauf, das autarquias e das Fund ções públicas estaduais e dá outras providências. PUBLICADO Dario Oficial n° 12 | Data 18 / 01 / 94 sussane Inalura
 
@@ -41,11 +41,11 @@ LEI Complementar:
 
 CAPÍTULO ONICO Das Disposições Preliminares
 
-**Art. 19** - Esta Lei Complementar institui o regime juríd co dos Servidores Públicos Civís do Estado do Piauí, das autarquias da fundações públicas estaduais, abrangendo os Poderes Legislativo. Executivo e Judiciário.
+**Art. 1º** - Esta Lei Complementar institui o regime juríd co dos Servidores Públicos Civís do Estado do Piauí, das autarquias da fundações públicas estaduais, abrangendo os Poderes Legislativo. Executivo e Judiciário.
 
-**Art. 29** - Para os efeitos desta Lei Complementar, serv: dor é a pessoa legalmente investida em cargo público.
+**Art. 2º** - Para os efeitos desta Lei Complementar, serv: dor é a pessoa legalmente investida em cargo público.
 
-**Art. 39** - Cargo público é o conjunto de atribuições responsabilidades cometidas a um servidor, dentro da estrutura organi zacional da Administração Direta, das autarquias e das fundações blicas estaduais.
+**Art. 3º** - Cargo público é o conjunto de atribuições responsabilidades cometidas a um servidor, dentro da estrutura organi zacional da Administração Direta, das autarquias e das fundações blicas estaduais.
 
 **Parágrafo único** - Os cargos públicos, acessíveis a todos os brasileiros, são criados por lei, com denominação própria, número certo e vencimentos pagos pelos cofres públicos, para provimento em caráter efetivo ou em comissão.
 

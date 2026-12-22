@@ -21,10 +21,10 @@ LEI N. 2.887 , de 2 de agosto de 19 62 Eleva subvenção do Ins tituto de Prote�
 
 O GOVERNADOR DO ESTADO DA PARAIBA I Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 12** - Ficam elevadas de C$ 18.000,00 e ($... 24.000,00, para C$ 60.000,00 e 0$ 80.000,00, respectivamente, as atuais subvenções concedidas ao Instituto de Proteção e As sistência nos Lázaros de João Pessoa e Preventório "Eunice Weaver".
+**Art. 1º** - Ficam elevadas de C$ 18.000,00 e ($... 24.000,00, para C$ 60.000,00 e 0$ 80.000,00, respectivamente, as atuais subvenções concedidas ao Instituto de Proteção e As sistência nos Lázaros de João Pessoa e Preventório "Eunice Weaver".
 
 **Art. 2º** - Constarao do exercício financeiro do próximo ano as dotações constantes do artigo anterior, ficando o Govêrno do Estado, inclusive, autorizado a abrir crédito es pecial.
 
-**Art. 38** - Revogadas as disposições em contrário, esta lei entrará em vigor na data de sua publicação. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 2 de agosto de 1962; 742 da Proclamação da República.
+**Art. 3º** - Revogadas as disposições em contrário, esta lei entrará em vigor na data de sua publicação. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 2 de agosto de 1962; 742 da Proclamação da República.
 
 PUBLICADO NO D. OFICIAL DESTA DATA 811262

@@ -21,9 +21,9 @@ LEI N.° 4.673 de 1985 janeiro Reestrutura os Quadros de Pessoal das Secretarias
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 19** - Os Quadros de Pessoal das Secretarias do Tri bunal de Justiça do Estado e da Corregedoria Geral da Justiça têm sua es - trutura estabelecida de acordo com esta Lei.
+**Art. 1º** - Os Quadros de Pessoal das Secretarias do Tri bunal de Justiça do Estado e da Corregedoria Geral da Justiça têm sua es - trutura estabelecida de acordo com esta Lei.
 
-**Art. 29** - Classificam-se os cargos e funções da Secretaria do Tribunal de Justica em:
+**Art. 2º** - Classificam-se os cargos e funções da Secretaria do Tribunal de Justica em:
 
 I - De provimento em comissão - compreendendo os Gru - pos:
 
@@ -43,7 +43,7 @@ III - Fungões Gratificadas - com denominações e valores estabelecidos conform
 
 | PUBLICADO NO D. OFICIAL DESTA DATA Em 1//// 198'5
 
-**Art. 38** - Classificam-se os cargos e funções da Secretaria da Corregedoria Geral da Justiça em:
+**Art. 3º** - Classificam-se os cargos e funções da Secretaria da Corregedoria Geral da Justiça em:
 
 I - De provimento em comissão - compreendendo o Grupo: Direção e Assessoramento Superiores, Código: CJ-DAS-100, com cargos, niveis e vencimentos definidos conforme Anexo VII.
 
@@ -51,9 +51,9 @@ II - De provimento efetivo - compreendendo o Gru po: Outras Atividades Auxiliare
 
 III - Funções Gratificadas, com denominações e va lores estabelecidos conforme anexo IX.
 
-**Art. 49** - Os cargos dos Grupos Atividades de Ní vel Superior, Código: TJ-ANS-300, Atividades de Nível Médio, Código TJ-ANM-400 e Serviços Auxiliares, Código: TJ-GSA-200, a que se refe re a Lei n° 3.860, de 15 de outubro de 1976, e os cargos do Grupo Serviços Auxiliares, Código: CJ-GSA-300, a que se refere a Lei n° 4.735, de 30 de abril de 1982, distribuir-se-ão, respectivamente de acordo com os níveis, código e vencimentos constantes dos Anexos III, IV. V e VIII.
+**Art. 4º** - Os cargos dos Grupos Atividades de Ní vel Superior, Código: TJ-ANS-300, Atividades de Nível Médio, Código TJ-ANM-400 e Serviços Auxiliares, Código: TJ-GSA-200, a que se refe re a Lei n° 3.860, de 15 de outubro de 1976, e os cargos do Grupo Serviços Auxiliares, Código: CJ-GSA-300, a que se refere a Lei n° 4.735, de 30 de abril de 1982, distribuir-se-ão, respectivamente de acordo com os níveis, código e vencimentos constantes dos Anexos III, IV. V e VIII.
 
-**Art. 59** - A Progressão Funcional dos ocupantes dos cargos de provimento efetivo, dar-se-á para o nível imediatamen te superior ao ocupado pelo funcionário, à medida em que este for completado, respectivamente, 7; 14; 21 e 28 anos de serviço públi - cO .
+**Art. 5º** - A Progressão Funcional dos ocupantes dos cargos de provimento efetivo, dar-se-á para o nível imediatamen te superior ao ocupado pelo funcionário, à medida em que este for completado, respectivamente, 7; 14; 21 e 28 anos de serviço públi - cO .
 
 **Art. 69** - Poderão integrar os cargos de provi - mento efetivo constantes dos Anexos III, IV, V e VIII, os servido - res que prestam serviço nas Secretarias do Tribunal de Justiça e Corregedoria Geral da Justiça, através de enquadramento, desde que comprovem o exercício nos cargos pretendidos e preencham as exigências a serem estipuladas por Resolução do Tribunal de Justiça.
 

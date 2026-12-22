@@ -23,11 +23,11 @@ Dispõe sobre a aposentadoria dos Procuradores do Estado, nos termos dos AE tigo
 
 O Governador do Estado da Paraíba, Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 10** - Os Procuradores do Estado serão aposentados voluntariamente com proventos integrais, após trinta (30) anos de serviço.
+**Art. 1º** - Os Procuradores do Estado serão aposentados voluntariamente com proventos integrais, após trinta (30) anos de serviço.
 
-**Art. 20** - Esta Lei Complementar entra em vigor na data de sua publicação.
+**Art. 2º** - Esta Lei Complementar entra em vigor na data de sua publicação.
 
-**Art. 30** - Revogam-se as disposições em contrário.
+**Art. 3º** - Revogam-se as disposições em contrário.
 
 PALÃCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 09 de janeiro de 1991; 1030 da Proclamação da República.
 

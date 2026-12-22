@@ -27,9 +27,9 @@ Denomina de Dr. HUMBERTO NÓBREGA o atual Centro de Saúde de Cruz das Armas, e 
 
 O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 19** - Fica denominado de "Dr. HUMBERTO NÓBREGA" o atual Centro de Saúde de Cruz das Armas, nesta Capital.
+**Art. 1º** - Fica denominado de "Dr. HUMBERTO NÓBREGA" o atual Centro de Saúde de Cruz das Armas, nesta Capital.
 
-**Art. 29** - Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
+**Art. 2º** - Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
 
 PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 16 de abril de 1990; 1029 da Proclamação da República.
 

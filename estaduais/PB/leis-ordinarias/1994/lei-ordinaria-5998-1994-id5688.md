@@ -23,11 +23,11 @@ Dispõe sobre a denominação de logrado~ ros, obras, serviços e monumentos pub
 
 O GOVERNADO R DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanc10no a seguinte Lei:
 
-**Art. 10** - Fica proibido atribuir nome de pessoa vi va a bem público, de qualquer natureza, pertencente ao Estado da Paraíba ou às pessoas jurídicas da Administraçã o Indireta.
+**Art. 1º** - Fica proibido atribuir nome de pessoa vi va a bem público, de qualquer natureza, pertencente ao Estado da Paraíba ou às pessoas jurídicas da Administraçã o Indireta.
 
-**Art. 20** - t igualmente vedada a inscrição dos nomes de autoridades ou administrado res em placas indicadoras de obras ou em veículo de propriedade ou a serviço da Administraçã o Pública Direta ou Indireta do Estado da Paraíba.
+**Art. 2º** - t igualmente vedada a inscrição dos nomes de autoridades ou administrado res em placas indicadoras de obras ou em veículo de propriedade ou a serviço da Administraçã o Pública Direta ou Indireta do Estado da Paraíba.
 
-**Art. 30** - As proibições constantes desta Lei são aplicáveis às entidades que, a qualquer título, recebam subvenção ou auxílio dos cofres públicos estaduais.
+**Art. 3º** - As proibições constantes desta Lei são aplicáveis às entidades que, a qualquer título, recebam subvenção ou auxílio dos cofres públicos estaduais.
 
 **Art. 4o** - A infração ao disposto nesta Lei acarretará aos responsáveis a perda do cargo ou função pública que exercerem, e, no caso do artigo 30, a suspensão da subvenção ou auxílio.
 
@@ -47,7 +47,7 @@ NO D. OFICIAL
 
 -2-
 
-Art. 6Q - Revogam-se as disposições em contrário.
+Art. 6º - Revogam-se as disposições em contrário.
 
 PALÃCIO DO GOVERNO DO ESTADO DA PARA!BA, em João Pessoa, 07 de dezembro de 1994; 106Q da Proclamação da República.
 

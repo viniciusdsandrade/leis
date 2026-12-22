@@ -19,10 +19,10 @@ GOVERNO DA PARAIBA LEl N. 1.203, de 4 de abril de 1955 \_ Cria Serviço, na Secr
 
 O Governador do Estado da Paraíba; Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 10** - Fica criado o Serviço Social Escolar, diretamente subordinado à Secretaria de Educação e Saúde, que tem por finalidade a solução dos problemas de órdem social no cam po do ensino primario.
+**Art. 1º** - Fica criado o Serviço Social Escolar, diretamente subordinado à Secretaria de Educação e Saúde, que tem por finalidade a solução dos problemas de órdem social no cam po do ensino primario.
 
 **Parágrafo único** - O regulamento do Serviço 9 ra criado, que será elaborado pelo órgão competente da Secretaria de Bducação e Saúde, terá sua adoção decretada pelo Chefe do Po - der Executivo.
 
-**Art. 20** - Fica aberto o crédito especial de @ 45.000,00 (quarenta e cinco m11 cruzeiros) destinado à execução da presente Lei. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 6 de abril de 1955, 67º da Proclamação da República. 1261 Durmeral Trigueiro hends
+**Art. 2º** - Fica aberto o crédito especial de @ 45.000,00 (quarenta e cinco m11 cruzeiros) destinado à execução da presente Lei. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 6 de abril de 1955, 67º da Proclamação da República. 1261 Durmeral Trigueiro hends
 
 Publicado no DIÁRIO OFICIAL de 10 do corrento. GABINETE CIVIL DO GOVERNADOR, 22-Abr11-1955 SECRETÁRIO DO GOVÊRNO

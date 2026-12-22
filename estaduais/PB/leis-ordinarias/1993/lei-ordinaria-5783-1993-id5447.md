@@ -33,7 +33,7 @@ I - 01 (um) cargo de Secretário Chefe do Escritó- ' rio de Representaçã o do
 
 II - 01 (um) cargo de Secretário Adjunto do Escritório de Representaçã o do Governo, Simbolo SE-2".
 
-Art. 2Q - Esta Lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
+Art. 2º - Esta Lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
 
 PALÃCIO DO GOVERNO DO ESTADO DA PARA!BA, em João Pessoa, lQ de setembro de 1993; 105Q da Proclamação da República.
 

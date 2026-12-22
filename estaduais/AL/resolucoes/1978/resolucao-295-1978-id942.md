@@ -21,7 +21,7 @@ O Presidente da ASSEMBLEIA LEGISLATIVA faz saber que o Doder Legislativo decreta
 
 **Art. 1º** - Entende-se e considera-se também, como missão autorizada de que trata o art. 21, inciso III, da Constituição Esta dual, a participação dos Deputados na campanha eleitoral do ano em curso.
 
-**Art. 28** - As Lideranças ficam incumbidas de comunicar à Mesa Diretora, para efeito do artigo anterior, os dias da semana ' compreendidos no período de 25 de setembro a 20 de novembro, do cor rente ano, em que não haverá reunião.
+**Art. 2º** - As Lideranças ficam incumbidas de comunicar à Mesa Diretora, para efeito do artigo anterior, os dias da semana ' compreendidos no período de 25 de setembro a 20 de novembro, do cor rente ano, em que não haverá reunião.
 
 Parágrafo Único - Exceto a semana que preceder a elei - ção, haverá pelo menos duas (2) reuniões plenárias por semana.
 

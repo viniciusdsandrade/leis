@@ -29,15 +29,15 @@ LEI Nº 776, de 1 de setembro de 1952
 
 Faço saber que o Poder Legislativo decreta • su sanciono a presente Lei:
 
-**Art. 18** - Fica o Poder Executivo autorizado • abrir à Secretaria das Finanças, com vigência en três (3) exeroioi- os e destinado a resgate de dívidas reconhecidas pelo Govêrno do Es tado, o crédito especial de G$ 8.500.000,00 (oito milhões e quinhen tos mil cruzeiros) assim classificado: 6 - SECRETARIA DAS FINANÇAS 61 - Serviço de Adainistração Verba 6 - Encargos da Dívida Pública 63 - 8764- Amortização e resgate da Dívida Flutuante: Dividas reconhecidas pelo Poder Executivo.. ..... 0$ 8.500.000,00
+**Art. 1º** - Fica o Poder Executivo autorizado • abrir à Secretaria das Finanças, com vigência en três (3) exeroioi- os e destinado a resgate de dívidas reconhecidas pelo Govêrno do Es tado, o crédito especial de G$ 8.500.000,00 (oito milhões e quinhen tos mil cruzeiros) assim classificado: 6 - SECRETARIA DAS FINANÇAS 61 - Serviço de Adainistração Verba 6 - Encargos da Dívida Pública 63 - 8764- Amortização e resgate da Dívida Flutuante: Dividas reconhecidas pelo Poder Executivo.. ..... 0$ 8.500.000,00
 
-**Art. 28** - Constitue disponibilidade financeira para a execução da presente Lei a receita de 0$ 2.434.934,00 (dois milhões, quatrocentos e trinta e quatro mil, e novecentos e trinta e quatro cruzeiros) a realizar-se com o pagamento das dívidas em favor das repartiçoes industriais do Bstado, e, no tocante à diferença, parte do superavit financeiro verificado na execução orça - mentária de 1951.
+**Art. 2º** - Constitue disponibilidade financeira para a execução da presente Lei a receita de 0$ 2.434.934,00 (dois milhões, quatrocentos e trinta e quatro mil, e novecentos e trinta e quatro cruzeiros) a realizar-se com o pagamento das dívidas em favor das repartiçoes industriais do Bstado, e, no tocante à diferença, parte do superavit financeiro verificado na execução orça - mentária de 1951.
 
-**Art. 32** - Exoluídas as contas das repartições industriais, oujo pagamento deverá ocorrer no corrente exercício, •m jôgo de contas financeiras, depois do seu regular processamen - to, as demais deverão ser pagas, tendo-se em consideração a sua an tiguidade, natureza, procedência, e, sobretudo, a situação econômi ca-financeira dos respectivos credores.
+**Art. 3º** - Exoluídas as contas das repartições industriais, oujo pagamento deverá ocorrer no corrente exercício, •m jôgo de contas financeiras, depois do seu regular processamen - to, as demais deverão ser pagas, tendo-se em consideração a sua an tiguidade, natureza, procedência, e, sobretudo, a situação econômi ca-financeira dos respectivos credores.
 
 - 77 -
 
-**Art. 48** - Revogan-se as disposições em contrá - rio. Palácio do Govêrno, en João Pessoa, Bstado da Paraíba, em 1 de setembro de 1952; 649 da Proclanação da República. JOSE AMÉRICO
+**Art. 4º** - Revogan-se as disposições em contrá - rio. Palácio do Govêrno, en João Pessoa, Bstado da Paraíba, em 1 de setembro de 1952; 649 da Proclanação da República. JOSE AMÉRICO
 
 (Publicada no "Diário Oficial" de 3.9.52). ----"
 
@@ -45,6 +45,6 @@ LEI Nº 777, de 1 de setembro de 1952. Concede pensao.
 
 O Presidente da Assembléia faz saber que o Poder Legislativo do Estado decreta e promulga a seguinte Lei:
 
-**Art. 18** - Fica concedida a Exequiel Lopes Machado, uma pensao mensal de 0$ 400,00 (quatrocentos cruzeiros).
+**Art. 1º** - Fica concedida a Exequiel Lopes Machado, uma pensao mensal de 0$ 400,00 (quatrocentos cruzeiros).
 
-**Art. 28** - A preseute Lei entrará em vigor na data de sua publicação, abrindo-se para isto o crédito necessário, revogadas as disposições em contrário. Paço da Assembléia Legislativa do Estado da Para iba, 1 de setembro de 1952. Ivan Bichara Sobreira PRESIDENTE Tortuliano Oorréa da Costa Brito 1° SECRETARIO Fernando Paulo Carrilho Milanez 2° SEORETARIO
+**Art. 2º** - A preseute Lei entrará em vigor na data de sua publicação, abrindo-se para isto o crédito necessário, revogadas as disposições em contrário. Paço da Assembléia Legislativa do Estado da Para iba, 1 de setembro de 1952. Ivan Bichara Sobreira PRESIDENTE Tortuliano Oorréa da Costa Brito 1° SECRETARIO Fernando Paulo Carrilho Milanez 2° SEORETARIO

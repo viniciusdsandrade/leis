@@ -23,7 +23,7 @@ LEI COMPLEMENIAR N° 18, DE 19 DE DEZEMBRO DE 1979. "Altera a Lei Complementar n
 
 O Presidente da Assembléia Legislativa faz saber que o Poder Legisla tivo do Estado decreta e promulga a seguinte lei Complementar:
 
-**Art. 18** - Ao art. 26 da lei condementar n° 2, de 17 de fevereiro de 1971, acrescente-se o inciso:
+**Art. 1º** - Ao art. 26 da lei condementar n° 2, de 17 de fevereiro de 1971, acrescente-se o inciso:
 
 X - Fornecer certidões que lhe forem solicitadas, no prazo máximo de 30 (trinta) dias, e atender as requisições judiciais na forma da lei.
 

@@ -23,9 +23,9 @@ O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e
 
 **Art. 1º** - E concedida uma pensão mensal de Q$ 3,000,00 (três mil cruzeiros) a Dona Laura de Souza Mangueira, viuva do ex- Major da Polícia Militar do Estado, Francisco de Sousa Mangueira,
 
-**Art. 22** - Fica aberto o crédito especial de (r$ 6,000,00 (seis mil cruzeiros), no corrente ano, para ocorrer com as despe - sas da presente Lei.
+**Art. 2º** - Fica aberto o crédito especial de (r$ 6,000,00 (seis mil cruzeiros), no corrente ano, para ocorrer com as despe - sas da presente Lei.
 
-**Art. 32** - Nos próximos exercícios a pensão referida cons tará da proposta orçamentária.
+**Art. 3º** - Nos próximos exercícios a pensão referida cons tará da proposta orçamentária.
 
 **Art. 4º** - Revogadas as disposições em contrário, a pre - sente Lei entrará em vigor na data de sua publicação, Palácio Do Govêrno do Estado da Paraíba, em João Pes - soa, 27 de Abril de 1962; 74º da Proclamação da República. edi мие
 

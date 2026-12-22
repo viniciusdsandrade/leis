@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 6.395, de 04 de maio de 2026
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 ;CCE:2,1E3D r3;TEL Frn
 
 i-43ras 2 :
@@ -41,7 +43,7 @@ O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA DO ESTADO DE RONDÔNIA:
 
 Faço saber que a Assembleia Legislativa do Estado de Rondônia decretou, e eu, nos termos do § 72 do artigo 42 da Constituição Estadual, promulgo a seguinte Lei:
 
-**Art. 19** Fica instituído o Programa Estadual de Estímulo ao Empreendedorismo de Mães Atípicas, visando promover a inclusão social, a autonomia econômica e o apoio às mães de crianças e adolescentes com deficiência, transtornos do neurodesenvolvimento ou doenças crônicas.
+**Art. 1º** Fica instituído o Programa Estadual de Estímulo ao Empreendedorismo de Mães Atípicas, visando promover a inclusão social, a autonomia econômica e o apoio às mães de crianças e adolescentes com deficiência, transtornos do neurodesenvolvimento ou doenças crônicas.
 
 **Art. 2°** O Programa será regido pelas seguintes diretrizes:
 
@@ -51,7 +53,7 @@ II - promoção da dignidade humana e do bem-estar social; e
 
 III - apoio à inclusão e ao desenvolvimento integral de suas famílias.
 
-**Art. 32** São objetivos do Programa Estadual de Estímulo ao Empreendedorismo de Mães Atípicas:
+**Art. 3º** São objetivos do Programa Estadual de Estímulo ao Empreendedorismo de Mães Atípicas:
 
 I - oferecer capacitação gratuita em empreendedorismo, gestão e finanças para mães atípicas;
 
@@ -63,19 +65,19 @@ IV - facilitar o acesso a benefícios fiscais e a isenções tributárias para n
 
 V - estabelecer parcerias com entidades privadas, organizações não governamentais e instituições de ensino para ampliar as oportunidades de capacitação e networking.
 
-**Art. 49** O Poder Executivo será responsável pela implementação e coordenação do programa, podendo celebrar convênios com outras entidades públicas e privadas para a execução das ações previstas nesta Lei.
+**Art. 4º** O Poder Executivo será responsável pela implementação e coordenação do programa, podendo celebrar convênios com outras entidades públicas e privadas para a execução das ações previstas nesta Lei.
 
 PALÁCIO MARECHAL RONDON Av. rarcii,a,. 2e;s2 01.-ia - Porto no RO C:EPt 7(3801-189 A71 NIJIMI NI • 0, (f.:9) 32:8-1400 CNO-1 04.704.6131/0001-68
 
 AASPRIFR ALA LEGISLATIVA
 
-**Art. 52** Para acessar os benefícios previstos nesta Lei, as mães atípicas deverão comprovar:
+**Art. 5º** Para acessar os benefícios previstos nesta Lei, as mães atípicas deverão comprovar:
 
 I - a condição de cuidadoras primárias de crianças ou de adolescentes com deficiência, transtornos do neurodesenvolvimento ou doenças crônicas; e
 
 II - a formalização de seus negócios, por meio de cadastro como Microempreendedor Individual - MEI, microempresa ou empresa de pequeno porte.
 
-**Art. 69** Esta Lei entra em vigor no prazo de 45 (quarenta e cinco) dias, a partir da data de sua publicação.
+**Art. 6º** Esta Lei entra em vigor no prazo de 45 (quarenta e cinco) dias, a partir da data de sua publicação.
 
 ASSEMBLEIA LEGISLATIVA, 4 de maio de 2026.
 

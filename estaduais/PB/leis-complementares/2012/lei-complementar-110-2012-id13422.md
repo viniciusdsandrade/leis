@@ -23,11 +23,11 @@ Institui a Região Metropolitana de Barra de Santa Rosa e dá outras providênci
 
 o PRESIDENTE DA ASSEMBLÉIA LEGISLATIVA DO ESTADO DA PARAÍBA Faz saber que a Assembléia Legislativa decreta, e eu, em razão da sanção tácita, nos termos do § 3° ele o § 7° do art. 65, da Constituição Estadual, Promulgo a seguinte Lei:
 
-**Art. 10** Fica ú1Stituída a Região Metropolitana de Barra de Santa Rosa, integrada pelos Municípios de Frei Martinho, Nova Palmeira, Baraúna, Barra de Santa Rosa, Cuité, Nova Floresta, Picuí e Sossêgo.
+**Art. 1º** Fica ú1Stituída a Região Metropolitana de Barra de Santa Rosa, integrada pelos Municípios de Frei Martinho, Nova Palmeira, Baraúna, Barra de Santa Rosa, Cuité, Nova Floresta, Picuí e Sossêgo.
 
 **Parágrafo único.** Os municípios de que trata o caput deste artigo, através de seus dirigentes deverão no prazo máximo de 90 (noventa) dias, comunicar ao Poder Executivo Estadual a sua concordância em participar da Região Metropolitana, sob pena de exclusão.
 
-**Art. 20** A Região Metropolitana de Barra de Santa Rosa, criada na forma do art. 10 desta Lei, será administrada por um Conselbo Administrativo, composto pelo Governador do Estado, que o presidirá, pelo Prefeito de cada Município e, um membro de reconhecida capacidade técnica e administrativa, designado pelo Governador do Estado, e pertencente ao quadro dos servidores efetivos do Estado.
+**Art. 2º** A Região Metropolitana de Barra de Santa Rosa, criada na forma do art. 10 desta Lei, será administrada por um Conselbo Administrativo, composto pelo Governador do Estado, que o presidirá, pelo Prefeito de cada Município e, um membro de reconhecida capacidade técnica e administrativa, designado pelo Governador do Estado, e pertencente ao quadro dos servidores efetivos do Estado.
 
 **§ 10** As despesas com a manutenção do Conselbo Administrativo, deverão constar em dotações própri no orçamento de cada município participante da região metropolitana.
 

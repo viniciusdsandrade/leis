@@ -25,9 +25,9 @@ O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta 
 
 Art. lQ - Fica reconhecida de utlidade pública, o Centro Assistencial e Comunitário do Bento e Relva da cidade de Boqueirão-Pb.
 
-Art. 2Q - Esta Lei entra em vigor na data de sua publicação.
+Art. 2º - Esta Lei entra em vigor na data de sua publicação.
 
-Art. 3Q - Revogam-se as disposições em contrário.
+Art. 3º - Revogam-se as disposições em contrário.
 
 PALÃCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa 10 de maio de 1995; 107Q da Proclamação da República.
 

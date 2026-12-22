@@ -21,13 +21,13 @@ LEI N.° 4.996 , de 23 de de 1987 dezembro Dispõe sobre o imposto sobre a pro p
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 18** - O Imposto sobre a propriedade de Veículos Automotores (IPVA) tem como fato gerador a propriedade de veículos automotores, registrados ou licenciados neste Estado.
+**Art. 1º** - O Imposto sobre a propriedade de Veículos Automotores (IPVA) tem como fato gerador a propriedade de veículos automotores, registrados ou licenciados neste Estado.
 
 **Parágrafo único** - O imposto de que trata este artigo tem incidência anual e será lançado de acordo com o ano-calendário expedido pe la Secretaria das Finanças.
 
-**Art. 29** - O pagamento do imposto pode ser efetuado em a té 03 (três) parcelas mensais.
+**Art. 2º** - O pagamento do imposto pode ser efetuado em a té 03 (três) parcelas mensais.
 
-**Art. 39** - É imune ao imposto a propriedade de veículos automotores que integram o patrimônio:
+**Art. 3º** - É imune ao imposto a propriedade de veículos automotores que integram o patrimônio:
 
 I - da União, dos Estados, do Distrito Federal, dos Municipios e das respectivas autarquias;
 
@@ -49,9 +49,9 @@ c) manterem escrituração de suas receitas e despesas em livros revestidos de f
 
 **§ 29** - 0 disposto neste artigo não exclui a atribuição da qualidade de responsável, nem dispensa da prática de atos que assegurem o cumprimento de obrigações tributárias por par te de terceiros.
 
-**Art. 49** - O imposto não incide nas hipóteses em que o proprietário, residente no exterior, cujo veículo não seja re gistrado ou licenciado no País, obtiver licença, em caráter temporário, para trafegar no território nacional, de acordo com a legis lação pertinente.
+**Art. 4º** - O imposto não incide nas hipóteses em que o proprietário, residente no exterior, cujo veículo não seja re gistrado ou licenciado no País, obtiver licença, em caráter temporário, para trafegar no território nacional, de acordo com a legis lação pertinente.
 
-**Art. 59** - São isentos do imposto:
+**Art. 5º** - São isentos do imposto:
 
 I - O Corpo Diplomático acreditado junto ao Go verno Brasileiro;
 
@@ -59,19 +59,19 @@ II - os proprietários de veículos automotores, em relação a máquinas agríc
 
 **Parágrafo único** - O Poder Executivo fica auto rizado a conceder, por decreto, isenção do imposto, aos proprietá rios de veículos automotores empregados no transporte coletivo de pessoas, em linhas urbanas, suburbanas, intermunicipais ou inte - restaduais.
 
-**Art. 69** - Contribuintes do imposto são as pes soas físicas ou jurídicas, residentes ou domiciliados no Estado, proprietários de veículos automotores sujeitos a registro ou li - cenciamento em órgão federal ou estadual.
+**Art. 6º** - Contribuintes do imposto são as pes soas físicas ou jurídicas, residentes ou domiciliados no Estado, proprietários de veículos automotores sujeitos a registro ou li - cenciamento em órgão federal ou estadual.
 
-**Art. 79** - São solidariamente responsáveis pelo pagamento do imposto e acréscimos devidos, as pessoas que tenham interesse comum na situação que constitua o fato gerador da obrigação principal.
+**Art. 7º** - São solidariamente responsáveis pelo pagamento do imposto e acréscimos devidos, as pessoas que tenham interesse comum na situação que constitua o fato gerador da obrigação principal.
 
 . 3
 
-**Art. 89** - São responsáveis pelo pagamento do im posto e acréscimos devidos:
+**Art. 8º** - São responsáveis pelo pagamento do im posto e acréscimos devidos:
 
 I - o adquirente ou remitente de veículo automo tor, em relação aos tributos devidos pelo anterior ou anteriores pro prietários concernentes à propriedade do veículo automotor adquirido ou remido;
 
 II - o fiduciante ou possuidor direto, em rela - ção ao imposto referente à propriedade do veículo automotor objeto de alienação fiduciária em garantia. Parágrafo Unico - A responsabilidade referida neste artigo exclui a do sucedido ou do substituído, exceto quanto a hipótese do item II, em que o fiduciário ou possuidor indireto res ponde subsidiariamente pelo crédito tributário.
 
-**Art. 99** - A base de cálculo do imposto é o va - lor venal do veículo automotor.
+**Art. 9º** - A base de cálculo do imposto é o va - lor venal do veículo automotor.
 
 **§ 19** - Na fixação do valor venal serão considerados os seguintes elementos referentes ao veículo automotor: o preço usualmente praticado no mercado a) do Estado; os preços médios aferidos por publica - b) ções especializadas;
 

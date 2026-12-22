@@ -12,7 +12,7 @@ versao_texto: "texto integral anexado no SAPL municipal; Processo 30167/1994 Nor
 fonte: "https://legislacao.portoalegre.rs.gov.br/norma/27796"
 fonte_texto: "https://legislacao.portoalegre.rs.gov.br/media/sapl/public/normajuridica/sirel/Lei%207504.pdf"
 sha256_fonte: "07df9f1252fb70cb9192d80ac369fcb638c1786c164a5b1f9c4d10c5cc989599"
-sha256_texto: "329b89687fb28c14daf74478d3c9c32fd2ef05cd94b2c11a4331237b38a7de1a"
+sha256_texto: "48510ab7d4ba0c4871d5c8d9cb7b9a54f501a3f930279717433f062e951f64c1"
 baixado_em: "2026-12-22"
 ---
 
@@ -34,7 +34,7 @@ Faço saber que a Câmara Municipal aprovou e eu sanc iono a seguinte Le i: \
 
 - Parágrafo único - As placas rao, abaixo do nome, os seguintes dizeres: denominativas conte- "Cidade japonesa ligada ao desenvolvimento do bairro".
 
-**Art. 22** - Esta Lei entra em vigor na data de sua
+**Art. 2º** - Esta Lei entra em vigor na data de sua
 
 Ta"rso G nro, Prefeito.
 

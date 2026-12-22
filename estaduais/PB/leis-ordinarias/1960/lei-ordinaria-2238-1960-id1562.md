@@ -21,7 +21,7 @@ LEI N. 2.238 de 11 de Abril de 19 60 Autoriza a abertura do cré dito adicional 
 
 O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta e eu sancio no a seguinte Lei:
 
-**Art. 18** - Fica o Poder Executivo autorizado a abrir o crédito adicional da quantia de 0A) 600.000,00 (seiscentos mil cruzeiros), para pagamento, no corrente exercício, da subvenção ao Hos pital de Pronto Socorro, da Capital, concedida pela Lei nº 2.142, de 25 de Junho de 1959.
+**Art. 1º** - Fica o Poder Executivo autorizado a abrir o crédito adicional da quantia de 0A) 600.000,00 (seiscentos mil cruzeiros), para pagamento, no corrente exercício, da subvenção ao Hos pital de Pronto Socorro, da Capital, concedida pela Lei nº 2.142, de 25 de Junho de 1959.
 
 **Art. 2º** - Revogam-se as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, en João Pes - soa, 11 de Abril de 1960; 72º da Proclamação da República. pre temana e lin Piter yo-a
 

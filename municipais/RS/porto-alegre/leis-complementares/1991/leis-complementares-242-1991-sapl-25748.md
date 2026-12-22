@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; Processo 3284932849/199
 fonte: "https://legislacao.portoalegre.rs.gov.br/norma/25748"
 fonte_texto: "https://legislacao.portoalegre.rs.gov.br/media/sapl/public/normajuridica/sirel/LC%20242.pdf"
 sha256_fonte: "0c78bb34074740c3f28fc88b9839cf0b98df4a843aea942d36a7a85f95e18726"
-sha256_texto: "3e8e7eb0f1c5bc13b125e2b60a7f958caaa61ee8430e927a036452b9b430f645"
+sha256_texto: "924f046853f3db8ab67b491a77be27a3d45629371d95457ac00b61f128fb2d89"
 baixado_em: "2026-12-07"
 ---
 
@@ -99,7 +99,7 @@ L
 
 **§ 22** - Nos casos de permuta prevista nos incisos ~~s te artigo, a metragem de cada lote a ser objeto de concessÃo ~0 Direito Real de Uso, nas nrpaR arlquirirl:'ls 1'010 r"IJni0íl'i0, r]r:'/r:r8 ser fixada até o limite de 250m2 (duzentos e cinqUent:8 m0t:r'r)Srtll'::: drados) •
 
-**Art. 52** - O Direito Real rle (Iso spr:-linrlivirllJ:J]i7.8- do, preservando formas coletivas de titulaç~o e org8njzaç~0 rio ~s paço territorial, e concedido pelo prazo de trinta anos, prorrog~ do sempre que necessário.
+**Art. 5º** - O Direito Real rle (Iso spr:-linrlivirllJ:J]i7.8- do, preservando formas coletivas de titulaç~o e org8njzaç~0 rio ~s paço territorial, e concedido pelo prazo de trinta anos, prorrog~ do sempre que necessário.
 
 **§ 12** - Poderá ser concedi do o Di rei t:on"'~a]rJr~ Ihr) ~m em forma de fração ideal de terreno compreendida como a d ivi S.90d0 espaço entre os moradores.
 

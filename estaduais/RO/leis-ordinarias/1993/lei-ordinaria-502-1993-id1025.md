@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 502, de 20 de julho de 1993
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 fe» GOVERNO DO ESTADO DE RONDÔNIA •a '% GOVERNADORIA - CASA CIVIL
 
 LEI NQ 502 , DE 20 DE JULHO DE 1993
@@ -21,15 +23,15 @@ Dá nova redação ao art. 19 da Lei nQ 28/84, alterada pela Lei nQ 107/86.
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA, faço sa ber que a Assembléia Legislativa decreta e eu sanciono a seguinte Lei,
 
-Art. 1Q - O art. 1° da Lei nQ 28, de 22 de junho de 1984, alterada pela Lei nQ 107, de 30 de maio de 1986 , passa a ter a seguinte redação.
+Art. 1º - O art. 1° da Lei nQ 28, de 22 de junho de 1984, alterada pela Lei nQ 107, de 30 de maio de 1986 , passa a ter a seguinte redação.
 
 "Art. 1Q - Fica o Poder Executivo autoriza
 
 do a conceder pensão especial, no valor de 05 (cinco) salários-mi\_ nímos, aos ex-combatentes residentes no Estado ã data anterior a 22 de junho de 1983".
 
-Art. 2Q - Esta Lei entra em vigor na data de sua publicação
+Art. 2º - Esta Lei entra em vigor na data de sua publicação
 
-Art. 3Q - Revogam-se as disposições em con trario.
+Art. 3º - Revogam-se as disposições em con trario.
 
 Palácio ao Governo do Estado de Rondônia, em 20 de julho de 1993, 105Q da\\República.
 

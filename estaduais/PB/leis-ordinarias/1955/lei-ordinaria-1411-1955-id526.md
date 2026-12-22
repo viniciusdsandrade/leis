@@ -21,16 +21,16 @@ LEI N.1.411, de 26 de dezembro de 19 55 Dispõe sôbre a Divisão de Edu cação
 
 O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte lei:
 
-**Art. 10** - A Divisão de Educação Artística, or ganizada pela Lei nº 838, de 28 de novembro de 1952, passa a ser subordinada, diretamente, à Secretaria de Educação e Saúde, f1 - cando os professores de Canto Orfeônico, com exercícios nos Gru pos Escolares e Escolas Primárias, sob a imediata dependência do Departamento de Educação.
+**Art. 1º** - A Divisão de Educação Artística, or ganizada pela Lei nº 838, de 28 de novembro de 1952, passa a ser subordinada, diretamente, à Secretaria de Educação e Saúde, f1 - cando os professores de Canto Orfeônico, com exercícios nos Gru pos Escolares e Escolas Primárias, sob a imediata dependência do Departamento de Educação.
 
 **Art. 2º** - Fica elevado para "p" o atual padrão do cargo de Diretor da Divisão de Bducação Artística, que passa a figurar no Quadro Permanente do Estado, entre os isola - dos de provimento em comissão.
 
-**Art. 38** - O professor que, não pertencendo ao Quadro da referida Divisão, fôr designado para reger qualquer ca deira, no Conservatório de Canto Orfeônico, perceberá um salário aula à base de $ 50,00 (cinquenta cruzeiros).
+**Art. 3º** - O professor que, não pertencendo ao Quadro da referida Divisão, fôr designado para reger qualquer ca deira, no Conservatório de Canto Orfeônico, perceberá um salário aula à base de $ 50,00 (cinquenta cruzeiros).
 
-**Art. 42** - Fica o Chefe do Poder Executivo autorizado a abrir o crédito especial necessário à execução da pre sente lei.
+**Art. 4º** - Fica o Chefe do Poder Executivo autorizado a abrir o crédito especial necessário à execução da pre sente lei.
 
 Publicado no DIARIO OFICIAL desta data. GABITTIE CIVILDO COVERANOS, 29-deZeMbÉO-1955 SECRETARIO DO COVEA
 
 - 2 -
 
-**Art. 50** - Revogam-se as disposições em contra rio. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 26 de dezembro de 1955, 678 da Proclamação da República.
+**Art. 5º** - Revogam-se as disposições em contra rio. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 26 de dezembro de 1955, 678 da Proclamação da República.

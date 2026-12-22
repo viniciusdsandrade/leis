@@ -25,7 +25,7 @@ O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e
 
 **Art. 3º** - Os recursos necessários à execução desta lei, decorrerão da anulação parcial de dotação consignada no vi - gente Orçamento Administrativo dos Orgãos da Administração Direta do Poder Executivo (anexo VIII), a saber: 4.6 - Secretaria da Educação e Cultura 3.0.00 - Despesas Correntes 3.1.4.0 - Encargos Diversos 08 - Outros encargos diversos Cr$ 50.000,00
 
-**Art. 42** - Esta lei entrará em vigor na data de sua
+**Art. 4º** - Esta lei entrará em vigor na data de sua
 
 oS
 

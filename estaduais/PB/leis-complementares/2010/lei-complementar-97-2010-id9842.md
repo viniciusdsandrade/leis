@@ -141,7 +141,7 @@ CAPÍTULO 11 DOS ÓRGÃOS DA ADMINISTRAÇÃO SUPERIOR
 
 ##### Seção I Da Procuradoria-Geral de Justiça
 
-**Art. 60** A Procuradoria-Geral de Justiça, órgão executivo de Administração Superior do Ministério Público, é dirigida pelo Procurador- Geral de Justiça, nomeado pelo Governador do Estado, dentre membros do Ministério Público em exercício há, pelo menos, cinco anos, maiores de trinta anos de idade e constantes de lista tríplice, escolhida pelos integrantes da carreira, para um mandato de dois anos, permitida uma recondução pelo mesmo processo.
+**Art. 6º** A Procuradoria-Geral de Justiça, órgão executivo de Administração Superior do Ministério Público, é dirigida pelo Procurador- Geral de Justiça, nomeado pelo Governador do Estado, dentre membros do Ministério Público em exercício há, pelo menos, cinco anos, maiores de trinta anos de idade e constantes de lista tríplice, escolhida pelos integrantes da carreira, para um mandato de dois anos, permitida uma recondução pelo mesmo processo.
 
 **§ 10** \_Os dois anos de mandato contam-se a partir da posse.
 

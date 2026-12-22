@@ -21,8 +21,8 @@ LEI N° 1.071, DE 11 DE OUTUBRO DE 1954. Concede pensão.
 
 O Presidente da Assembléia faz saber que o Poder Legislativo do Estado decreta e promulga a seguinte Lei:
 
-**Art. 18** - Fica instituida a pensão mensal de € 800,00 (oitocentos cruzeiros), em favor de d. Joana Gomes do Nascimento, mãe do ex-servidor público Severino Gomes do Nascimento, fa lecido a 7-1-1952.
+**Art. 1º** - Fica instituida a pensão mensal de € 800,00 (oitocentos cruzeiros), em favor de d. Joana Gomes do Nascimento, mãe do ex-servidor público Severino Gomes do Nascimento, fa lecido a 7-1-1952.
 
-**Art. 28** - Fica o Governador do Estado autorizado a a brir, no corrente exercício, o crédito necessário ao cumprimento desta Lei, até a importância de û) 5.600,00 (cinco mil e seis centos cruzeiros).
+**Art. 2º** - Fica o Governador do Estado autorizado a a brir, no corrente exercício, o crédito necessário ao cumprimento desta Lei, até a importância de û) 5.600,00 (cinco mil e seis centos cruzeiros).
 
-**Art. 30** - Esta Lei entrara em vigor na data de sua pu blicação. Paço da Assembléia Legislativa de Estado da Paraíba, 11 de Outubro de 1954% PRESIDENTE 28 SECRETÁRIO (Publicada no DIÁRIO DO PODER LEGISLATIVO de 15-outubro 1954).
+**Art. 3º** - Esta Lei entrara em vigor na data de sua pu blicação. Paço da Assembléia Legislativa de Estado da Paraíba, 11 de Outubro de 1954% PRESIDENTE 28 SECRETÁRIO (Publicada no DIÁRIO DO PODER LEGISLATIVO de 15-outubro 1954).

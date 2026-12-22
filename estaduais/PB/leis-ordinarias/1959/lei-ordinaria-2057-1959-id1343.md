@@ -19,9 +19,9 @@ GOVERNO DA PARAIBA LE N. 2,057 de 23 de Abri1 de 1959 Autoriza o Govêrno do Est
 
 O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 12** - Fica o Govêrno do Estado autorizado a conceder um auxílio até ($ 400.000,00 (quatrocentos mil cruzeiros) destina d o a auxiliar a instalação da Diocese de Patos.
+**Art. 1º** - Fica o Govêrno do Estado autorizado a conceder um auxílio até ($ 400.000,00 (quatrocentos mil cruzeiros) destina d o a auxiliar a instalação da Diocese de Patos.
 
-**Art. 29** - E o Govêrno do Estado autorizado a abrir crédi to especial para ocorrer às despesas do artigo anterior.
+**Art. 2º** - E o Govêrno do Estado autorizado a abrir crédi to especial para ocorrer às despesas do artigo anterior.
 
 **Art. 3º** - Esta Lei entrará em vigor na data de sua publi cação, revogadas as disposições em contrário Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 23 de Abril de 1959, 712 da Proclamação da República.
 

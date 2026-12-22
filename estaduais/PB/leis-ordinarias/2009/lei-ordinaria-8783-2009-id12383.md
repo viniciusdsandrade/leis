@@ -21,7 +21,7 @@ Concede Título de Cidadão Paraibano ao Prefeito Herbert Hofauer, da cidade de 
 
 o GOVERNADOR DO ESTADO DA PARAÍBA : Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 10** Fica concedido o Titulo de Cidadão Paraibano ao Prefeito Herbert Hofauer, da cidade de Altotting, Estado da Baviera, Alemanha do Sul.
+**Art. 1º** Fica concedido o Titulo de Cidadão Paraibano ao Prefeito Herbert Hofauer, da cidade de Altotting, Estado da Baviera, Alemanha do Sul.
 
 Art. 2" Esta Lei entra em vigor na data de sua publicação,
 

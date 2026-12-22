@@ -31,6 +31,6 @@ mitas do Dietrito Timbó en linho reta até atingir a Igraja de Macêdo, del pro
 
 **Art. 3°** - O atual Diatrito Polioial de Retiro passará e ter • os novos limites estabelacidos nesta Lei.
 
-**Art. 49** - A instalação do Distrito ora criado, de Para em sua sede perante o Juíz de Direito da Comaros a que pertencer, trinta (90) dias após a sua oriação.
+**Art. 4º** - A instalação do Distrito ora criado, de Para em sua sede perante o Juíz de Direito da Comaros a que pertencer, trinta (90) dias após a sua oriação.
 
 **Art. 5°** - Esta Lei entraré em vigor na data de sua publicação, ro vogadas as disposições em contrário. Paço da Assembléia Legialativa do Estado da Paraíba, em João Pes som, 08 de agôsto de 1978. Antonis ANTONIO NOMINANDO DIMIZ / tgel EDE TAVARES DE ALOUQUEROUE 1° secretário LAÉRCIO PIRES DE SOUZA Secretário

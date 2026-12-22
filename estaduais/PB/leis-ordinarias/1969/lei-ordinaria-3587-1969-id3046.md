@@ -27,7 +27,7 @@ O GOVERNADOR DO ESTADO DA PARAIBA I Faço saber que o Poder Legislativo decreta 
 
 **Art. 3º** - O Poder Executivo regulamentará esta Lei no prazo de noventa dias.
 
-**Art. 40** - Esta lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do covêro do Estado da Paraíba, em João pessoa,
+**Art. 4º** - Esta lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do covêro do Estado da Paraíba, em João pessoa,
 
 de maio de 1969; 819 da Proclamação da República. praulas
 

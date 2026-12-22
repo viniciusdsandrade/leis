@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 565, de 20 de junho de 1994
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 GOVERNO DO ESTADO DE RONDÔNIA Casa Civil
 
 LEI NQ 565 , DE 20 DE JUNHO DE 1994
@@ -23,7 +25,7 @@ N
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA, fa ço saber que a Assembléia Legislativa decreta e eu sanciono a se guinte Lei:
 
-Art. 1Q - o art. 1Q da Lei nQ 349, de 18 de dezembro de 19 91, passa a vigorar com a seguinte redação: "Art. 1Q - Fica criada a Fundação Cul tural do Estado de Rondônia-FUNCER, entidade de direito público , com autonomia técnica, administrativa e financeira, vinculada à Secretaria de Estado da Educação-SEDUC, de fins não lucrativos, re gida por esta Lei e pela legislação relativa â Fundações, no que lhe for aplicável, com a finalidade de formular e desenvolver a po lítica cultural do Estado".
+Art. 1º - o art. 1Q da Lei nQ 349, de 18 de dezembro de 19 91, passa a vigorar com a seguinte redação: "Art. 1Q - Fica criada a Fundação Cul tural do Estado de Rondônia-FUNCER, entidade de direito público , com autonomia técnica, administrativa e financeira, vinculada à Secretaria de Estado da Educação-SEDUC, de fins não lucrativos, re gida por esta Lei e pela legislação relativa â Fundações, no que lhe for aplicável, com a finalidade de formular e desenvolver a po lítica cultural do Estado".
 
 **Art. 2°** - Ao art. 6° da Lei n° 349, de 18 de dezembro de 1991, fica acrescido do inciso V:
 
@@ -31,9 +33,9 @@ Art. 1Q - o art. 1Q da Lei nQ 349, de 18 de dezembro de 19 91, passa a vigorar c
 
 V - Secretário Executivo".
 
-Art. 3Q - Esta Lei entra em vigor na data de sua publicação.
+Art. 3º - Esta Lei entra em vigor na data de sua publicação.
 
-Art. 4Q - Revogam-se as disposições em contrário.
+Art. 4º - Revogam-se as disposições em contrário.
 
 Palácio do Governo do Estado de Rondo nia, em 20 de junho de 1994, 106Q; da República.
 

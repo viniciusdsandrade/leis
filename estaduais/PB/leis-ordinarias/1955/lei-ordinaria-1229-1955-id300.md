@@ -35,7 +35,7 @@ IV - área para campos de saltos de altura, dis tância, lançamento de disco, p
 
 V - Piscina.
 
-**Art. 30** - Será constituida, pelo Govêrno do Es
+**Art. 3º** - Será constituida, pelo Govêrno do Es
 
 Publicado no DIÁRIO OFICIAL desta data. GABINETE CIVIL DO GOTERNADOR, 22-Jygho-1955 SECRETARIO DO GOVERNO
 
@@ -43,4 +43,4 @@ Estado, uma comissão de pessoas idôneas, da qual fará parte um enge nheiro do
 
 **Art. 4°** - Uma vez aberto o crédito de que trata o artigo 19, será a importância respectiva depositada, em conta especial, no Banco do Estado da Paraíba à disposição do Presidente da Comissão, devendo ser movimentada por êste ou pelo membro que o subs tituir, com o visto do Secretário das Finanças do Estado.
 
-**Art. 50** - A presente Lei entrara em vigor na data de sua publicação, revogadas as disposições em contrário. sendo Ca -
+**Art. 5º** - A presente Lei entrara em vigor na data de sua publicação, revogadas as disposições em contrário. sendo Ca -

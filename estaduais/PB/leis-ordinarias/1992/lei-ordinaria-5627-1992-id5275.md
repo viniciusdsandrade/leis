@@ -23,11 +23,11 @@ Dispõe sobre a abertura de Crédito Especial com vista à Reabertura do PARAI B
 
 O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 10** - Fica o Poder Executivo autorizado a abrir crédito especial no valor de Cr$ 5.000.000.000,00 (cinco bilhões de cruzeiros), no orçamento da Secretaria das Finanças, destinados ao custeio dos funcionários do PARAIBAN - Banco do Estado da Paraíba S/A e PARAIBAN - Crédito Imobiliário S/A, considerados excedentes em seus quadros de pessoal e que vierem a ser cedidos ao Governo do Estado, para exercerem, temporariamente, funções de natureza técnico-administrativa em órgãos da administração pública estadual, nos termos da Lei no 5.532, de 29/12/91.
+**Art. 1º** - Fica o Poder Executivo autorizado a abrir crédito especial no valor de Cr$ 5.000.000.000,00 (cinco bilhões de cruzeiros), no orçamento da Secretaria das Finanças, destinados ao custeio dos funcionários do PARAIBAN - Banco do Estado da Paraíba S/A e PARAIBAN - Crédito Imobiliário S/A, considerados excedentes em seus quadros de pessoal e que vierem a ser cedidos ao Governo do Estado, para exercerem, temporariamente, funções de natureza técnico-administrativa em órgãos da administração pública estadual, nos termos da Lei no 5.532, de 29/12/91.
 
 **Parágrafo único** - As despesas correspondentes à remu- neraçao e demais vantagens trabalhistas, previdenciárias e regulamentares do pessoal de que trata este artigo, bem como as contribuições patronais, serão devidas às entidades cedentes, independentemente da formalização da cessão e lotação do funcionário cedido.
 
-**Art. 20** - O Chefe do Poder Executivo, no prazo de 30 (trinta) dias, baixará os atos necessários à regulamentação desta Lei.
+**Art. 2º** - O Chefe do Poder Executivo, no prazo de 30 (trinta) dias, baixará os atos necessários à regulamentação desta Lei.
 
 CAE/nvs
 
@@ -35,9 +35,9 @@ CAE/nvs
 
 -2-
 
-Art. 3Q - Esta Lei entra em vigor na data de sua publicaçã o.
+Art. 3º - Esta Lei entra em vigor na data de sua publicaçã o.
 
-Art. 4Q - Ficam revogadas as disposiçõ es em contrário.
+Art. 4º - Ficam revogadas as disposiçõ es em contrário.
 
 PALÃCIO DO GOVERNO DO ESTADO DA PARA!BA, em João Pessoa, 06 de julho de 1992; 104Q da Proclamaç ão da República.
 

@@ -21,7 +21,7 @@ LEI N. 2.482 de 23 de Autoriza a abertura de cre dito especial destinado a aquis
 
 O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta e eu san - ciono a seguinte Lei:
 
-**Art. 12** - Fica o Govêrno do Estado autorizado a abrir pela Secretaria do Interior e Segurança Pública, o crédito espe cial de û$ 600.000,00 (seiscentos mil cruzeiros), destinado à a quisiçao de 18 (dezoito) sinais luminosos pela Delegacia de Trán sito do Estado, por concorrência pública.
+**Art. 1º** - Fica o Govêrno do Estado autorizado a abrir pela Secretaria do Interior e Segurança Pública, o crédito espe cial de û$ 600.000,00 (seiscentos mil cruzeiros), destinado à a quisiçao de 18 (dezoito) sinais luminosos pela Delegacia de Trán sito do Estado, por concorrência pública.
 
 **Parágrafo único** - A distribuição dos 18 (dezoito) sinais luminosos, obedecerão o seguinte critério: 3 (três) para a cidade de João Pesgoa - 2 (dois) para Campina Grande - 2 (dois ) para Patos - 2 (dois) para Cajazeiras - 2 (dois) para Sousa - 2 (dois) para Fiancó - 2 (dois) para Itabaiana - 2 (dois) para Gua rabira - 1 (um) para Esperança.
 

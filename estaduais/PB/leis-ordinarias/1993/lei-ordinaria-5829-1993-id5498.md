@@ -23,9 +23,9 @@ Reconhece de Utilidade Pública a Ass~ ciação Menores com Cristo de Guarabira 
 
 O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 12** - Fica reconhecida de utilidade pública a Associação Menores com Cristo do município de Guarabira, Estado da Paraíba.
+**Art. 1º** - Fica reconhecida de utilidade pública a Associação Menores com Cristo do município de Guarabira, Estado da Paraíba.
 
-**Art. 22** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições.
+**Art. 2º** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições.
 
 PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 26 de novembro de 1993; 1052 da Proclamação da RepÚblica.
 

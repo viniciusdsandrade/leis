@@ -21,6 +21,6 @@ LEI N.° 1.998, DE 24 DE PLYBREIRO DE 1959• concede pensão mensal à vii la d
 
 O Presidente da Assembléia faz saber que o Poder Legislativo do Estado decreta e promulga a seguinte Lei:
 
-**Art. 18** - Fica concedida a Dona Joana Alves de Man donça, viúva de Francisco Ferreira de Mendonça, ex-sargento da - Polfcia M111tar do Estado, uma pensão mensal de ($ 1:200,00 ( tam mil e duzentos cruzeiros), para a sua manutenção e dos seus fi - lhos menores Maria de Fátima, Maria Marta, Maria Incia, Maria de Jesus e João Batista:
+**Art. 1º** - Fica concedida a Dona Joana Alves de Man donça, viúva de Francisco Ferreira de Mendonça, ex-sargento da - Polfcia M111tar do Estado, uma pensão mensal de ($ 1:200,00 ( tam mil e duzentos cruzeiros), para a sua manutenção e dos seus fi - lhos menores Maria de Fátima, Maria Marta, Maria Incia, Maria de Jesus e João Batista:
 
-**Art. 20** - É aberto, no corrente exeroleio financei ro, o crédito especial de () 2,400,00 ( dois a1] e quatrocentos - cruzeiros ), para ocorrer à despesa ora criada. Asto 39 - Ista lai entrará eu viços, na date de da publicação, revogadas as disposições en contrário. Paço da Assonhlóia Sagialative do Estado da Parado ba, 24 de Fevereiro de 1959. Autis d' Anali PIREIDENTE EM EXERCÍCIO foi pagine l fantas 1ª SEÇHETARIO 20 SECRETÁRIO
+**Art. 2º** - É aberto, no corrente exeroleio financei ro, o crédito especial de () 2,400,00 ( dois a1] e quatrocentos - cruzeiros ), para ocorrer à despesa ora criada. Asto 39 - Ista lai entrará eu viços, na date de da publicação, revogadas as disposições en contrário. Paço da Assonhlóia Sagialative do Estado da Parado ba, 24 de Fevereiro de 1959. Autis d' Anali PIREIDENTE EM EXERCÍCIO foi pagine l fantas 1ª SEÇHETARIO 20 SECRETÁRIO

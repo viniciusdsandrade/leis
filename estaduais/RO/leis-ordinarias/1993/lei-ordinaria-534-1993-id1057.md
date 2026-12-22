@@ -27,7 +27,7 @@ O GOVERNADOR DO ESTADO DE RONDÔNIA, faço saber que a Assembléia Legislativa d
 
 **Art. 2º** - Para a garantia do principal e acessórios, fica o Poder Executivo autorizado a repassar para os Poderes Judiciário e Legislativo, parcelas do Fundo de Partici pação dos Estado-FPE, durante o prazo de vigência do parcelamen to expresso nesta Lei, para saldar o débito com a Caixa Econômi ca Federal-CEF.
 
-**Art. 30** - Os Poderes Judiciário e Legisla tivo consignarão nos seus Orçamentos Anual e Plurianual, durante o prazo a que vier a ser estabelecido para o parcelamento, dota ções suficientes à amortização do principal e acespórios, resul tantes do cumprimento desta Lei.
+**Art. 3º** - Os Poderes Judiciário e Legisla tivo consignarão nos seus Orçamentos Anual e Plurianual, durante o prazo a que vier a ser estabelecido para o parcelamento, dota ções suficientes à amortização do principal e acespórios, resul tantes do cumprimento desta Lei.
 
 1°292910 dia 281/21 93 Oficial Diário no Pub/Icado DOATE O0 OUSIVOS 50 ob steridoe
 

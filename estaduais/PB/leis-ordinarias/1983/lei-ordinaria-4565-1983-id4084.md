@@ -21,8 +21,8 @@ LEI N.° 4.565 de 19 83 dezembro Autoriza o funcionamento do Curso Pedagógico n
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 10** - Fica o Governo do Estado autorizado a fa - zer funcionar o Curso Pedagógico, para formação de professores, na Esco la Estadual de 10 e 20 graus Alfredo Pessoa de Lima, em Solanea.
+**Art. 1º** - Fica o Governo do Estado autorizado a fa - zer funcionar o Curso Pedagógico, para formação de professores, na Esco la Estadual de 10 e 20 graus Alfredo Pessoa de Lima, em Solanea.
 
-**Art. 29** - Esta Lei entrarã em vigor na data de sua publicação, revogadas as disposições em contrário. PALACIO DO GOVERNO DO ESTADO DA PARAIBA, João em Pessoa, 06 de dezembro de 1983; 950 da ProclAmação da Republica. José Jackson Carneiro de Carvalho Secretário da Educação e Cultura
+**Art. 2º** - Esta Lei entrarã em vigor na data de sua publicação, revogadas as disposições em contrário. PALACIO DO GOVERNO DO ESTADO DA PARAIBA, João em Pessoa, 06 de dezembro de 1983; 950 da ProclAmação da Republica. José Jackson Carneiro de Carvalho Secretário da Educação e Cultura
 
 PUBLICADO NO D. OFICIAL DESTA DATA Em /0/12/1083 Luana

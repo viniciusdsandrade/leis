@@ -23,11 +23,11 @@ O GOVERNADOR DO ESTADO DA PARAÍBA:
 
 Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 10** O art. 10, da Lei Complementar n.o 92, de 11 de dezembro de 2009, passa a vigorar com a seguinte redação:
+**Art. 1º** O art. 10, da Lei Complementar n.o 92, de 11 de dezembro de 2009, passa a vigorar com a seguinte redação:
 
 "Ar!. 10 Fica institnída a Região Metropolitana de Campina Grande, integrada pelos municípios de Lagoa Seca, Massaranduba, Alagoa Nova, Boqueirão, Queimadas, Esperança, Barra de Santana, Caturité, Boa Vista, Areial, Montadas, Puxinanã, São Sebastião da Lagoa de Roça, Fagundes, Gado Bravo, Aroeiras, Itatnba, rngá, Riachão do Bacamarte, Serra Redonda, Matinhas, Pocinhos, Remígio, Natnba, Umbuzeiro, Santa Cecília e Alcantil."
 
-**Art. 20** Esta Lei Complementar entra em vigor na data de sua publicação.
+**Art. 2º** Esta Lei Complementar entra em vigor na data de sua publicação.
 
 Ar!. 30 Revogam-se as disposições em contrário.
 

@@ -19,9 +19,9 @@ Deleguida 63 de 30 de agoro de 1971
 
 Lei n.. Reorganiza a Secretaria de Finanças denominando-a Secretaria da Fazenda e dá ou tras providências. GOVERNADOR DO ESTADO DO PIAUI No uso de suas atribuições legais, com fundamento no Ato Institucional nº 8, de 02 de abril de 1969, artigo 21 da Constituição do Estado, Lei nº 2888, de 22 de julho de 1968 e Resolução nº 90, de 02 de setembro de 1968, prorrogado, na sua vigência, pela resolução nº 108, de 22 de junho de 1971, da Assembléia Legislativa do Estado, faz promulgar a seguinte - Lei-Delegada: TITULO I DAS FINALIDADES E COMPETÊNCIAS
 
-**Art. 19** - A Secretaria da Fazenda é órgão da Administração Estadual Direta, que tem a seu cargo a gestão da política financeira, creditícia, patrimonial e contábil do Estado.
+**Art. 1º** - A Secretaria da Fazenda é órgão da Administração Estadual Direta, que tem a seu cargo a gestão da política financeira, creditícia, patrimonial e contábil do Estado.
 
-**Art. 29** - Incumbe à Secretaria da Fazenda a sistematização, coor denação, execução, avaliação e contrôle das atividades relacionadas seguintes áreas:
+**Art. 2º** - Incumbe à Secretaria da Fazenda a sistematização, coor denação, execução, avaliação e contrôle das atividades relacionadas seguintes áreas:
 
 I - Política Financeira;
 
@@ -39,9 +39,9 @@ Deleguida 63 de 30 de agoro de 1971
 
 Lei n.. Reorganiza a Secretaria de Finanças denominando-a Secretaria da Fazenda e dá ou tras providências. GOVERNADOR DO ESTADO DO PIAUI No uso de suas atribuições legais, com fundamento no Ato Institucional nº 8, de 02 de abril de 1969, artigo 21 da Constituição do Estado, Lei nº 2888, de 22 de julho de 1968 e Resolução nº 90, de 02 de setembro de 1968, prorrogado, na sua vigência, pela resolução nº 108, de 22 de junho de 1971, da Assembléia Legislativa do Estado, faz promulgar a seguinte - Lei-Delegada: TITULO I DAS FINALIDADES E COMPETÊNCIAS
 
-**Art. 19** - A Secretaria da Fazenda é órgão da Administração Estadual Direta, que tem a seu cargo a gestão da política financeira, creditícia, patrimonial e contábil do Estado.
+**Art. 1º** - A Secretaria da Fazenda é órgão da Administração Estadual Direta, que tem a seu cargo a gestão da política financeira, creditícia, patrimonial e contábil do Estado.
 
-**Art. 29** - Incumbe à Secretaria da Fazenda a sistematização, coor denação, execução, avaliação e contrôle das atividades relacionadas seguintes áreas:
+**Art. 2º** - Incumbe à Secretaria da Fazenda a sistematização, coor denação, execução, avaliação e contrôle das atividades relacionadas seguintes áreas:
 
 I - Política Financeira;
 
@@ -59,9 +59,9 @@ Deleguita 63 de 30 de agoro de 1971
 
 Lei n.. Reorganiza a Secretaria de Finanças denominando-a Secretaria da Fazenda e dá ou tras providências. GOVERNADOR DO ESTADO DO PIAUI No uso de suas atribuições legais, com fundamento no Ato Institucional nº 8, de 02 de abril de 1969, artigo 21 da Constituição do Estado, Lei nº 2888, de 22 de julho de 1968 e Resolução nº 90, de 02 de setembro de 1968, prorrogado, na sua vigência, pela resolução nº 108, de 22 de junho de 1971, da Assembléia Legislativa do Estado, faz promulgar a seguinte - Lei-Delegada: TITULO I DAS FINALIDADES E COMPETÊNCIAS
 
-**Art. 19** - A Secretaria da Fazenda é órgão da Administração Estadual Direta, que tem a seu cargo a gestão da política financeira, creditícia, patrimonial e contábil do Estado.
+**Art. 1º** - A Secretaria da Fazenda é órgão da Administração Estadual Direta, que tem a seu cargo a gestão da política financeira, creditícia, patrimonial e contábil do Estado.
 
-**Art. 29** - Incumbe à Secretaria da Fazenda a sistematização, coor denação, execução, avaliação e contrôle das atividades relacionadas seguintes áreas:
+**Art. 2º** - Incumbe à Secretaria da Fazenda a sistematização, coor denação, execução, avaliação e contrôle das atividades relacionadas seguintes áreas:
 
 I - Política Financeira;
 
@@ -111,7 +111,7 @@ Art. 4e - À chefia do Gabinete do Secretário, compete: 1. Prestar assistência
 
 ##### SEÇÃO II DA ASSESSORIA TÉCNICA
 
-**Art. 50** - À Assessoria Técnica compete a execução de tarefas relativas a: 1. Relações Públicas; 2. Planejamento, avaliação e contrôle dos sistemas da Secretaria; 3. Programação Orçamentária.
+**Art. 5º** - À Assessoria Técnica compete a execução de tarefas relativas a: 1. Relações Públicas; 2. Planejamento, avaliação e contrôle dos sistemas da Secretaria; 3. Programação Orçamentária.
 
 ##### SEÇÃO III DO SERVIÇO DE ADMINISTRAÇÃO GERAL
 
@@ -129,7 +129,7 @@ Art. 4e - À chefia do Gabinete do Secretário, compete: 1. Prestar assistência
 
 ##### SEÇÃO II DA ASSESSORIA TÉCNICA
 
-**Art. 50** - À Assessoria Técnica compete a execução de tarefas relativas a: 1. Relações Públicas; 2. Planejamento, avaliação e contrôle dos sistemas da Secretaria; 3. Programação Orçamentária.
+**Art. 5º** - À Assessoria Técnica compete a execução de tarefas relativas a: 1. Relações Públicas; 2. Planejamento, avaliação e contrôle dos sistemas da Secretaria; 3. Programação Orçamentária.
 
 ##### SEÇÃO III DO SERVIÇO DE ADMINISTRAÇÃO GERAL
 

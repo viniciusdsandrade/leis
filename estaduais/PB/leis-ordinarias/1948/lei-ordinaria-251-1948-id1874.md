@@ -21,8 +21,8 @@ LEI N° 251, DE 10 DE DEZEMBRO DE 1948 Abre crédito para construção do Posto 
 
 O Presidente da Assembléia faz saber que o Poder Legislativo do Estado decreta e promulga a seguinte Lei:
 
-**Art. 18** - Fica o Governo do Estado autorizado a abrir o crédito especial de @$ 200.000,00 ( Duzentos m11 cruzeiros ) para a construção do prédio destinado ao Posto de H1 giene da cidade de Guarabira, o qual terá uma secção anexa de Puericultura.
+**Art. 1º** - Fica o Governo do Estado autorizado a abrir o crédito especial de @$ 200.000,00 ( Duzentos m11 cruzeiros ) para a construção do prédio destinado ao Posto de H1 giene da cidade de Guarabira, o qual terá uma secção anexa de Puericultura.
 
-**Art. 28** - O crédito referido no artigo 18 tera sua vigência prorrogada até o exercício de 1949, revogadas as disposições em contrario. Paço da Assembléla Legislativa do Estado da Pa raíba, em 10 de Dezembro de 1948. Josh Guilhem partz YEPM/
+**Art. 2º** - O crédito referido no artigo 18 tera sua vigência prorrogada até o exercício de 1949, revogadas as disposições em contrario. Paço da Assembléla Legislativa do Estado da Pa raíba, em 10 de Dezembro de 1948. Josh Guilhem partz YEPM/
 
 Publicada no DIÁRIO OFICIAL de 11 de dezembro SRCRSPARIA DA ABSTUBLÉIA LEGISLATIVA, 11 de dezembro de 19!8. ẠỊ1° SRCRETARIO

@@ -23,10 +23,10 @@ O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta 
 
 **Art. 1º** - Fica o Poder Executivo autorizado a elevar para 0$ .... 60.000,00 (sessenta mil cruzeiros) a subvenção concedida, pela Lei n° 1.419, de 27 de dezembro de 1955, à Associação de Proteção e Assistência à Maternidade e à Infância de Picui, bem como autorizado a elevar para a$ 36.000,00 a subvenção do Centro Artístico Beneficente, de Areia.
 
-**Art. 29** - Fica o Govêrno do Estado autorizado a abrir o crédito especial necessário ao cumprimento desta Lei, no presente exercício.
+**Art. 2º** - Fica o Govêrno do Estado autorizado a abrir o crédito especial necessário ao cumprimento desta Lei, no presente exercício.
 
 **Art. 3º** - Constará dos futuros Orçamentos do Estado o crédi t o constante da presente Lei.
 
-**Art. 49** - Eata Lei entrará em vigor na data de qua publicação, re togadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pesepa, de notabboo de 1961, 728 da Proclamação da República.
+**Art. 4º** - Eata Lei entrará em vigor na data de qua publicação, re togadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pesepa, de notabboo de 1961, 728 da Proclamação da República.
 
 12 1^

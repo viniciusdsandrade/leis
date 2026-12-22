@@ -29,13 +29,13 @@ O GOVERNADOR DO ESTADO DA PARAIBA:
 
 Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 10.** Ficam transferidas para a Superintendência de Obras do Plano de Desenvolvimento do Estado - SUPLAN as categorias constantes no Anexo 1 desta Lei, as qua is integravam a estrutura organizacional do instituto de Assistência à Saúde do Servidor do Estado da Paraíba - IPEP.
+**Art. 1º.** Ficam transferidas para a Superintendência de Obras do Plano de Desenvolvimento do Estado - SUPLAN as categorias constantes no Anexo 1 desta Lei, as qua is integravam a estrutura organizacional do instituto de Assistência à Saúde do Servidor do Estado da Paraíba - IPEP.
 
 **Parágrafo único.** As categorias a que se refere o caput deste artigo devem ser absorvidas na estrutu ra organizacional da Superintendência de Obras do Plano de Desenvolvimento do Estado - SUPLAN .
 
 Art. 2". Os servidores ocupantes dos cargos a que se refere o Anexo 1 desta Lei devem ser remunerados de acordo com o disposto nos Anexos IT e JIl e enquadrados nas classes e estágios originários.
 
-**Art. 30** Esta Lei entra em vigor na data de sua publicação.
+**Art. 3º** Esta Lei entra em vigor na data de sua publicação.
 
 PALÁCIO 00 GOVERNO 00 ESTADO DA PARAíBA, em João Pessoa, 01 de abril , de 2009; 1200 da Proclamação da República .
 

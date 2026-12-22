@@ -21,8 +21,8 @@ LEI N° 1.257, DE 6 DE SETEMBRO DE 1955. pital pedro ton, dubampin do vie
 
 O Presidente da Assembléia faz saber que o Poder Legia lativo do Estado decreta e promulga a seguinte lei;
 
-**Art. 18** - Fica elevada de @$ 6.000,00 (seis m11 eruse1- ros), para l: 12.000,00 (doze mil cruzeiros), a subvenção mensal concedi da pela Lei n8 295, de 27/12/48, ao "Hospital Pedro Il", de Campina Gran de .
+**Art. 1º** - Fica elevada de @$ 6.000,00 (seis m11 eruse1- ros), para l: 12.000,00 (doze mil cruzeiros), a subvenção mensal concedi da pela Lei n8 295, de 27/12/48, ao "Hospital Pedro Il", de Campina Gran de .
 
-**Art. 28** - É aberto o crédito especial de @$ 36.000,00 ( trinta e seis mil cruzeiros) para ocorrer à despesa desta lei, no cor - rente exercicio.
+**Art. 2º** - É aberto o crédito especial de @$ 36.000,00 ( trinta e seis mil cruzeiros) para ocorrer à despesa desta lei, no cor - rente exercicio.
 
-**Art. 38** - A presente Lei entrara em vigor no dia 18 de Julho do ano corrente, revogadas as disposições em contrário. Paço da Assembléia Legislativa do Estado da Paraíba, 6 de Setembro de 1955. → a Carrafa Mamin Fes PRESIDENTE acalanta stană cominando ana 20 SECRETÁRIO ( Publicada no DIÁtIO DA ASSEMBLÉIA de 9 de setembro de 1955)
+**Art. 3º** - A presente Lei entrara em vigor no dia 18 de Julho do ano corrente, revogadas as disposições em contrário. Paço da Assembléia Legislativa do Estado da Paraíba, 6 de Setembro de 1955. → a Carrafa Mamin Fes PRESIDENTE acalanta stană cominando ana 20 SECRETÁRIO ( Publicada no DIÁtIO DA ASSEMBLÉIA de 9 de setembro de 1955)

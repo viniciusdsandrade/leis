@@ -25,9 +25,9 @@ O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta 
 
 Art. lQ - Fica reconhecido de Utilidade Pública a Associação de Proteção à Maternidade e a Infância de São José do Sabo- gi, neste Estado.
 
-Art. 2Q - Esta Lei entra em vigor na data de sua publicação.
+Art. 2º - Esta Lei entra em vigor na data de sua publicação.
 
-Art. 3Q - Revogadas as disposições em contrário.
+Art. 3º - Revogadas as disposições em contrário.
 
 PALÃCIO DO GOVERNO DO ESTADO DA PARA!BA, em João Pessoa 10 de maio de 1995; 107Q da
 

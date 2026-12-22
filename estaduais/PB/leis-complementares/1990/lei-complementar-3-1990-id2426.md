@@ -21,7 +21,7 @@ LEI COMPLEMENTAR N° 03/90 07 de maio de 1990 Modifica, suprime e acrescenta dis
 
 O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 18** - Os dispositivos da Lei Complementar n° 28, de 06.07.82 (Lei Orgânica do Ministério Público), com as modificações decorrentes das Leis n° 34/85, de 08.02.85; 38/85, de 10.12.85; 43/86, de 22.12.86, e Lei n° 44/87, de 10.12.87, indicados neste atigo, passam a vigorar com a seguinte redação: "Art. 69 - A Procuradoria Geral de Justiça, órgão executivo de administração superior do Ministério Público é dirigida pelo Procurador Geral de Justiça, nomeado pelo Governador do Estado, para mandato de 02 (dois) anos, permitida uma recondução, dentre Procuradores de Justiça, em exercício, integrante de lista tríplice escolhida pelo Colégio de Procuradores de Justiça.
+**Art. 1º** - Os dispositivos da Lei Complementar n° 28, de 06.07.82 (Lei Orgânica do Ministério Público), com as modificações decorrentes das Leis n° 34/85, de 08.02.85; 38/85, de 10.12.85; 43/86, de 22.12.86, e Lei n° 44/87, de 10.12.87, indicados neste atigo, passam a vigorar com a seguinte redação: "Art. 69 - A Procuradoria Geral de Justiça, órgão executivo de administração superior do Ministério Público é dirigida pelo Procurador Geral de Justiça, nomeado pelo Governador do Estado, para mandato de 02 (dois) anos, permitida uma recondução, dentre Procuradores de Justiça, em exercício, integrante de lista tríplice escolhida pelo Colégio de Procuradores de Justiça.
 
 **Art. 26** -
 

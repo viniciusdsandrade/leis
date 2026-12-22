@@ -21,8 +21,8 @@ LEI N.° 3.720 , de 26 de Concede título de Cidadão Paraíbano a Don ixpedito 
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 12** - Fica concedido o título de Cidadão Farai- bano ao Reverendíssimo Bispo Diocesano de Patos - DOM EXPEDITO ED NARDO DE OLIVEIRA.
+**Art. 1º** - Fica concedido o título de Cidadão Farai- bano ao Reverendíssimo Bispo Diocesano de Patos - DOM EXPEDITO ED NARDO DE OLIVEIRA.
 
-**Art. 22** - Esta lei entrará en vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Governo do Estado da Paraíba, em João ressoa, 26 de setembro de 1973; 852 da Proclanação da República.
+**Art. 2º** - Esta lei entrará en vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Governo do Estado da Paraíba, em João ressoa, 26 de setembro de 1973; 852 da Proclanação da República.
 
 . 7.3 3: /C. Alencha .

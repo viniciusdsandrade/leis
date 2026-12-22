@@ -21,7 +21,7 @@ LEI N. 918, de 20 de agosto de 19 53. Concede pensão.
 
 O Governador do Estado da Paralba; Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 12** - Fica concedida a Cristina Azevedo Pe reira de Mélo, viúva de Nabuco Percira de Vélo, e aos filhos menores, Newton, Diana e Ângela Pereira de Mélo, una pensão no valor de $ 2.000,00 (dois mil cruzeiros) mensais.
+**Art. 1º** - Fica concedida a Cristina Azevedo Pe reira de Mélo, viúva de Nabuco Percira de Vélo, e aos filhos menores, Newton, Diana e Ângela Pereira de Mélo, una pensão no valor de $ 2.000,00 (dois mil cruzeiros) mensais.
 
 **Art. 29** - A pensão concedida será partilhada entre a viúva e filhos, una metade cabendo aquela e a outra a estes, enquanto subsistir sua menoridade.
 

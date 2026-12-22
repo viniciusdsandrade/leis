@@ -21,8 +21,8 @@ LEI N. 1.115, de 27 de dezembro Autoriza a abertura de um crédito especial. de 
 
 O Governador do Estado da Paraíba,: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 12** - Fica o Executivo do Estado autori zado a abrir o crédito especial de 0$ 200.000,00 (duzentos m11 cruzciros), destinado a atender despesas de conserto e conserva ção de grupos escolares e escolas situadas no interior do Estado •
+**Art. 1º** - Fica o Executivo do Estado autori zado a abrir o crédito especial de 0$ 200.000,00 (duzentos m11 cruzciros), destinado a atender despesas de conserto e conserva ção de grupos escolares e escolas situadas no interior do Estado •
 
-**Art. 20** - 0 crédito a ser aberto em decor - rência da presente Lei terá a vigência de dois (2) exercícios , revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 27 de dezembro de 1954, 660 da Proclamação da Repú blica.
+**Art. 2º** - 0 crédito a ser aberto em decor - rência da presente Lei terá a vigência de dois (2) exercícios , revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 27 de dezembro de 1954, 660 da Proclamação da Repú blica.
 
 Publicado no DIÁRIO OFICIAL desta data. GABINETE CIVIL DO GOVERADOR, 29-12-1951. lint e SECRETÁRIO DO GOVERNO

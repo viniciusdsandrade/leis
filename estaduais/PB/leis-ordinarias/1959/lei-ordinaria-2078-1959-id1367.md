@@ -21,7 +21,7 @@ LEI N. 2.078 de 30 de Abri1 de 1959 Cria o município de Car noió e dá outras 
 
 O Governador do Estado de Paraíba: Pago saber que o Poder Decislativo decreta e eu sanci ono a segointe Lei:
 
-**Art. 19** - Fica criado o município de Carnoió, tendo - por sede a atual vila de Carnoió, que fica clovada à categoria de ci dale.
+**Art. 1º** - Fica criado o município de Carnoió, tendo - por sede a atual vila de Carnoió, que fica clovada à categoria de ci dale.
 
 **Art. 2º** - O município de Carnoió fica constituido do distrito do mesmo nome e dos distritos de Caturité, Cococonsó, alcan 111 o Macho de Santo Antonio, e terá os seguintes limites: con o ru nicípio de Campina Grande - Conega na fazenda denominada "Pocinhos " (ficando esta para Cabucciras); segue no direção sul nté o sítio "Pe cra Branca"; e dêste em linha reta à nargen esquerda do açude "Bogei Tão"; daí à fazenda denominada "Tatú"; e prossegue por uma estrada - carroçavel até a fazenda "Canudosi; daí por uma estrada de pedestres até o sítio Rincho do Meio (João Emiliano) ficando êste para Cabecei ras; segue pela estrada carroçável até atirgir a Bacia Hidráulica do futuro açude Riacho de Santo Antonio e, finalmente, pela estrada carro gável que vai até o sítio Maranhão no limite com o Estado de Pernambuco •
 
@@ -29,15 +29,15 @@ O Governador do Estado de Paraíba: Pago saber que o Poder Decislativo decreta e
 
 - 2 -
 
-**Art. 49** - As eleições para Prefeito, Vice-Frefeito- e Vereadores, realizar-se-ao em data designada pelo Tribunal Recio nal [leitoral, de acôrdo com a legislação em vigor.
+**Art. 4º** - As eleições para Prefeito, Vice-Frefeito- e Vereadores, realizar-se-ao em data designada pelo Tribunal Recio nal [leitoral, de acôrdo com a legislação em vigor.
 
 **Parágrafo único** - Será de sete (7) o número de Vere adores do município.
 
-**Art. 58** - O município de Carnoió continuará sob a jarisdição da comarca de Cabaceiras enquanto não fôr criada a co - marca de Carnoió.
+**Art. 5º** - O município de Carnoió continuará sob a jarisdição da comarca de Cabaceiras enquanto não fôr criada a co - marca de Carnoió.
 
 **Art. 6º** - Fica criada uma Coletoria de 4ª Classe no Município de Carnoió e criados também os cargos de Coletor, Tesoureiro e Iscrivão da mesma Coletoria com a remuneração prevista em Lei, autorizando o Chefe do Govêrno a abrir o crédito até Co...... 50.000,00 (cinquenta mil cruzeiros), paru o ragamento dos vencimen tos correspondentes aos ditos cargos, no corrente exercício.
 
-**Art. 78** - Fica pertencendo ao município, o Cartório do Recistro Civil das Pessoas Naturais do extinto distrito de Car- noió, respeitados os direitos do atual serventuário.
+**Art. 7º** - Fica pertencendo ao município, o Cartório do Recistro Civil das Pessoas Naturais do extinto distrito de Car- noió, respeitados os direitos do atual serventuário.
 
 **Art. 8º** - Fica criado um Comissariado de Polícia - com os respectivos suplentes, na fora da Lei em vigor.
 

@@ -23,11 +23,11 @@ O GOVERNADOR DO ESTADO DE RONDÔNIA, fa ço saber que a Assembléia Legislativa 
 
 ### TÍTULO I DAS DISPOSIÇÕES PRELIMINARES
 
-**Art. 19** - O Ministério Público é insti in tuição permanente, essencial à função jurisdicional do Estado, cumbindo-lhe a defesa da ordem juridica, do regime democrático e dos interesses sociais e individuais indisponíveis.
+**Art. 1º** - O Ministério Público é insti in tuição permanente, essencial à função jurisdicional do Estado, cumbindo-lhe a defesa da ordem juridica, do regime democrático e dos interesses sociais e individuais indisponíveis.
 
 **Parágrafo único** - São princípios insti tucionais do Ministério Público a unidade, a indivisibilidade e a independência funcional.
 
-**Art. 29** - O Ministério Público tem por chefe o Procurador-Geral de Justiça e é composto de Procuradores de Justiça, Promotores de Justiça e Promotores de Justiça Substitutos.
+**Art. 2º** - O Ministério Público tem por chefe o Procurador-Geral de Justiça e é composto de Procuradores de Justiça, Promotores de Justiça e Promotores de Justiça Substitutos.
 
 **Art. 3º** - São funções institucionais e indelegáveis do Ministério Público:
 

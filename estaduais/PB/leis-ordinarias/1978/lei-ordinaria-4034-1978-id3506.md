@@ -21,9 +21,9 @@ LEI N.° 4.034 de 20 de de 19 78 dezembro Autoriza a Institui ção de Empresa P
 
 O GOVERNADOR DO ESTADO DA PARAIBA I Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei :
 
-**Art. 19** - Fica o Poder Executivo autorizado a insti tuir, vinculada à Secretaria da Agricultura e Abastecimento, uma Empresa Pública, sob a denominação de EMPRESA ESTADUAL DE PESQUISA AGRO PECUÁRIA DA PARAÍBA-EMEPA/PB, com personalidade juridica de direito privado, patrimônio Próprio, autonomia administrativa e financeira.
+**Art. 1º** - Fica o Poder Executivo autorizado a insti tuir, vinculada à Secretaria da Agricultura e Abastecimento, uma Empresa Pública, sob a denominação de EMPRESA ESTADUAL DE PESQUISA AGRO PECUÁRIA DA PARAÍBA-EMEPA/PB, com personalidade juridica de direito privado, patrimônio Próprio, autonomia administrativa e financeira.
 
-**Art. 29** - A Empresa Estadual de Pesquisa Agropecuaria da Paraíba - EMEPA/PB, terá Sede e Foro na Capital do Estado, podendo manter unidades técnicas e administrativas em qualquer ponto do Território Estadual.
+**Art. 2º** - A Empresa Estadual de Pesquisa Agropecuaria da Paraíba - EMEPA/PB, terá Sede e Foro na Capital do Estado, podendo manter unidades técnicas e administrativas em qualquer ponto do Território Estadual.
 
 **Art. 39** - A EMPRESA terá por finalidade básica a pes quisa técnico-científica, a formação e treinamento do pessoal especia lizado para o desenvolvimento do setor agropecuãrio, competindo-lhe especialmente:
 

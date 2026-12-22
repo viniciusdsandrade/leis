@@ -23,7 +23,7 @@ O GOVERNADOR DO ESTADO DA PARAÍBA:
 
 Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 10** Os limites do Município de Parari passam a ser os seguintes:
+**Art. 1º** Os limites do Município de Parari passam a ser os seguintes:
 
 I - Ao Norte, limita-se com os Municípios de Taperoá e Santo André:
 

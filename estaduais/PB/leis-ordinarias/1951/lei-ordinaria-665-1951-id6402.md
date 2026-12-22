@@ -21,8 +21,8 @@ LEI Nº 665, de 12 de dezembro de 1951. Considera de utilidade públ1- ca a "Ass
 
 O Governador do Estado da Paraíba, Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 19** - Fica considerada de ut1l1dade pú blica a "Assistência Social dos Trabalhadores Sindicalizados" , da Paraíba.
+**Art. 1º** - Fica considerada de ut1l1dade pú blica a "Assistência Social dos Trabalhadores Sindicalizados" , da Paraíba.
 
-**Art. 22** - A presente Lei entrará em vigôr na data de sua publicação, revogadas as disposições em contrardo. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 12 de dezembro de 1951; 638 da Proclamação da Repú blica. as Fan e de lima
+**Art. 2º** - A presente Lei entrará em vigôr na data de sua publicação, revogadas as disposições em contrardo. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 12 de dezembro de 1951; 638 da Proclamação da Repú blica. as Fan e de lima
 
 Publicada no DIÁRIO OFICIAL desta data. SECRETARIA DO GOVERNO, 14-Dezembro-1951

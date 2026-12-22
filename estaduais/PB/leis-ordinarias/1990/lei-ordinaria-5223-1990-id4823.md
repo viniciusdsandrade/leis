@@ -23,11 +23,11 @@ Reconhece de Utilidade Pública a Associação de Surdos da Paraíba e dá outra
 
 O GOVERNADOR DO ESTADO DA PARAÍBA: faço saber que o Poder Legislativo decreta e eu sanciono a seguinte J\_ei:
 
-**Art. 19** - Fica reconhecida de Utilidade Pública a Associação de Surdos da Paraíba, estabelecida nesta Capital.
+**Art. 1º** - Fica reconhecida de Utilidade Pública a Associação de Surdos da Paraíba, estabelecida nesta Capital.
 
-**Art. 29** - A Associação de Surdos da Paraíba tem os seus estatutos devidamente registrados no Cartório de Registro Civil de pessoas jurídicas na forma da Lei.
+**Art. 2º** - A Associação de Surdos da Paraíba tem os seus estatutos devidamente registrados no Cartório de Registro Civil de pessoas jurídicas na forma da Lei.
 
-**Art. 39** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário.
+**Art. 3º** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário.
 
 PALACIO DO GOVERNO DO ESTADO DA PAHAÍBA, em João Pessoa, 17 de janeiro de 1990; 1029 da Proclamação da República.
 

@@ -23,9 +23,9 @@ Reconhece de Utilidade Pública a "Loja Simbólica Aroldo Cruz", e dá outras pr
 
 O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Po d er Le gis1a ti v o decreta e eu sanc10no a seguinte Lei :
 
-**Art. 10** - Fica reconhecida de Utilidade Pública a "Loja Simbólica Aroldo Cruz", com sede e fôro na cidade de Campina Grande, neste Estado.
+**Art. 1º** - Fica reconhecida de Utilidade Pública a "Loja Simbólica Aroldo Cruz", com sede e fôro na cidade de Campina Grande, neste Estado.
 
-**Art. 20** - Esta Lei entrará em vigor na data de sua publicação.
+**Art. 2º** - Esta Lei entrará em vigor na data de sua publicação.
 
 **Art. 3o** - Revogam-se as disposições em contrário.
 

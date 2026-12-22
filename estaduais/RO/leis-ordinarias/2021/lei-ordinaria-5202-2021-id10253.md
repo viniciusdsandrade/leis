@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 5.202, de 20 de dezembro de 2021
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 MENSAGEM N 9 544/2021-ALE
 
 RECEBIDO , / L2.22.L, : oo Hora:
@@ -45,9 +47,9 @@ I — notificação para a regularização no prazo de 30 (trinta) dias; e
 
 II — aplicação de multa no valor de 30 (trinta) Unidades Padrão Fiscal de Rondônia- UPF/RO, decorrido o prazo de 30 (trinta) dias do recebimento da notificação para a regularização.
 
-**Art. 32** O Poder Executivo regulamentará a presente Lei.
+**Art. 3º** O Poder Executivo regulamentará a presente Lei.
 
-**Art. 49** Esta Lei entra em vigor na data de sua publicação.
+**Art. 4º** Esta Lei entra em vigor na data de sua publicação.
 
 ASSEMBLEIA LEGISLATIVA, 20 de dezembro de 2021.
 

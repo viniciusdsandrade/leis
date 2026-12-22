@@ -23,7 +23,7 @@ O GOVERNADOR DO ESTADO DA PARAÍBA:
 
 Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 10** Fica instituído o Serviço Voluntário Ambiental do Estado da Paraíba.
+**Art. 1º** Fica instituído o Serviço Voluntário Ambiental do Estado da Paraíba.
 
 **Parágrafo único.** Considera-se o Serviço Voluntário Am biental, no âmbito do Estado, para fUlS desta Lei, a atividade não rem unerada prestada por pessoa física nas Unidades de Conservação Am biental.
 

@@ -21,8 +21,8 @@ LEI N. 1.269, de 15 de de 19 55• setembro Abre, ‚pela Secretaria de Educaç�
 
 O Governador do Estado da Paraíba, Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 10** - Fica o Poder Executivo autorizado a abrir, pela Secretaria de Educação e Saúde, o crédito especial de ..... $ 100.000,00 (cem mil cruzeiros), destinado à realização do "programa de Merenda Escolarại no Estado, em colaboração com o Ministério da Educação e Cultura.
+**Art. 1º** - Fica o Poder Executivo autorizado a abrir, pela Secretaria de Educação e Saúde, o crédito especial de ..... $ 100.000,00 (cem mil cruzeiros), destinado à realização do "programa de Merenda Escolarại no Estado, em colaboração com o Ministério da Educação e Cultura.
 
-**Art. 20** - Revogam-se as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pes soa, 15 de setembro de 1955; 67º da Proclamaçao da Republica. pretens Duneralirigrio handez
+**Art. 2º** - Revogam-se as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pes soa, 15 de setembro de 1955; 67º da Proclamaçao da Republica. pretens Duneralirigrio handez
 
 Publicado no DIÁRIO OFICIAL de 18 do correste. CARINATE CIVIL DO GOrADOR, AO-Sepombo‚1955

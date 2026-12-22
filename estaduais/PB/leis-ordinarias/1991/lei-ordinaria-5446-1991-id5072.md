@@ -29,11 +29,11 @@ Art. lQ - O art. 24 do Código de Organização Judiciária do Estado da Paraíb
 
 "Art. 24 - A Corregedoria de Justiça, órgão de fiscalização, disciplina e orientação administrativa, com jurisdição em todo Estado e sede na Capital, será exercida por um Desembargador, com título de Corregedor, auxiliado por quatro Juizes Corregedores de 3<1 entrância, respeitadas as situações existentes".
 
-Art. 2Q - São criadas dois cargos de Juiz Substitutos da 3<1 entrância, símbolo PJ-2.
+Art. 2º - São criadas dois cargos de Juiz Substitutos da 3<1 entrância, símbolo PJ-2.
 
-Art. 3Q - Ficam transformados os cargos de Juizes Substitutos das Comarcas de João Pessoa e Campina Grande, em Juizes Substitutos da 3<1 entrância, símbolo PJ-2, respeitados os direitos dos seus atuais ocupantes.
+Art. 3º - Ficam transformados os cargos de Juizes Substitutos das Comarcas de João Pessoa e Campina Grande, em Juizes Substitutos da 3<1 entrância, símbolo PJ-2, respeitados os direitos dos seus atuais ocupantes.
 
-Art. 4Q - Esta Lei entra em vigor na data de sua pu blicação.
+Art. 4º - Esta Lei entra em vigor na data de sua pu blicação.
 
 T:'' '( 1 '
 

@@ -21,8 +21,8 @@ LEI Nº 301 DE 27 DE DEZEMBRO DE 1948 Concede 1senção de impostos à firma Dix
 
 O Presidente da Assembléia faz saber que o Poder Legislativo do Estado decreta e promulga a seguinte Lei:
 
-**Art. 10** - Fica concedida à firma Dix-Neuf & Cia., de Catolé do Rocha, isenção de impostos estaduais, ex clusive o de exportação, pelo prazo de (5) anos, a contar de 10 de Janeiro de 1949, para os produtos e sub-produtos de sua fabrica de oleos vegetais.
+**Art. 1º** - Fica concedida à firma Dix-Neuf & Cia., de Catolé do Rocha, isenção de impostos estaduais, ex clusive o de exportação, pelo prazo de (5) anos, a contar de 10 de Janeiro de 1949, para os produtos e sub-produtos de sua fabrica de oleos vegetais.
 
-**Art. 20** - A presente lei entrará em vigôr na data de sua publicação, revogadas as d1sposições em contrá rio. Paço da Assembléia Legislativa do Estado da Paraiba, em 27 de Dezembro de 1948. lelois Bezerra Deval canti MIL.
+**Art. 2º** - A presente lei entrará em vigôr na data de sua publicação, revogadas as d1sposições em contrá rio. Paço da Assembléia Legislativa do Estado da Paraiba, em 27 de Dezembro de 1948. lelois Bezerra Deval canti MIL.
 
 Pabliando no DIÊRIO OFICIAL do dia 29 de desembro EL:CRETARIA DA ASCENBLÉTA LEGISLATIVA, 29-DOZON brO-1948. 1° Secretario

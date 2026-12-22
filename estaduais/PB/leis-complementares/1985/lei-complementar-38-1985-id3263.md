@@ -21,13 +21,13 @@ LEI COMPLEMENTAR N° 38 de 10 de dezembro de 1985 Dispõe sobre o Adicional por 
 
 O Governador do Estado da Paraíba Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 18** - O Adicional por Tempo de Serviço devi do aos membros do Ministério Público, Procuradores do Estado e Advogados de Ofício será pago automaticamente, pelos sete (7) quinquênios em que se desdobra, à razão de 5% (cinco por cento) pelo primeiro; 10% (dez por cen to) pelo segundo; 15% (quinze por cento) pelo terceiro; 20% (vinte por cen to) pelo quarto; 25% (vinte e cinco por cento) pelo quinto; 30% (trinta por cento) pelo sexto; e 35% (trinta e cinco por cento) pelo sétimo, inci dentes sobre o vencimento mais o adicional de representação não se admitin do a computação de qualquer deles na base-de-cálculo dos subsequentes.
+**Art. 1º** - O Adicional por Tempo de Serviço devi do aos membros do Ministério Público, Procuradores do Estado e Advogados de Ofício será pago automaticamente, pelos sete (7) quinquênios em que se desdobra, à razão de 5% (cinco por cento) pelo primeiro; 10% (dez por cen to) pelo segundo; 15% (quinze por cento) pelo terceiro; 20% (vinte por cen to) pelo quarto; 25% (vinte e cinco por cento) pelo quinto; 30% (trinta por cento) pelo sexto; e 35% (trinta e cinco por cento) pelo sétimo, inci dentes sobre o vencimento mais o adicional de representação não se admitin do a computação de qualquer deles na base-de-cálculo dos subsequentes.
 
 Parágrafo Único - As categorias de funcionários de que trata o "caput" deste artigo não se aplicam as disposições do "caput" do artigo 161, do Estatuto dos Funcionários Públicos Civis do Esta do da Paraíba. artigo
 
-**Art. 29** - Fica revogado o inciso VI do 105 da Lei Complementar n° 28, de 06 de julho de 1982, e demais disposi ções em contrário.
+**Art. 2º** - Fica revogado o inciso VI do 105 da Lei Complementar n° 28, de 06 de julho de 1982, e demais disposi ções em contrário.
 
-**Art. 39** - Esta Lei entra em vigor no dia 18 de janeiro de 1986. PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 10 de dezembro de 1985; 979 da proclamação da/ República. JOSÉ CARLOS DA SILVA JÚNIOR GOVERNADOR EM EXERCÍCIO Severino Judivan Cabral de Souza Secretário do Interior e Justiça
+**Art. 3º** - Esta Lei entra em vigor no dia 18 de janeiro de 1986. PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 10 de dezembro de 1985; 979 da proclamação da/ República. JOSÉ CARLOS DA SILVA JÚNIOR GOVERNADOR EM EXERCÍCIO Severino Judivan Cabral de Souza Secretário do Interior e Justiça
 
 bOTA DATA Im 1/ 12/ 1985 SE ERARA DO GOVERNO Rep: 12/12/85
 

@@ -23,6 +23,6 @@ O Governador do Estado da Paraíbai Faço saber que o Poder Legislativo decreta 
 
 **Art.1º** - Fica o Govêrno do Estado autorizado a abrir pela Secretaria de Educação e Saúde, o crédito especial de @$ 40.000,00 (quarenta mil cruzeiros) para ocorrer às despesas com a representação da Paraíba, no XVIII Congresso Nacional dos Estudantes a se realizar na cidade de Belém.
 
-**Art. 29** - Esta Lei entrará em vigor na datade sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 21 de Julho de 1955, 670 da Proclamação da Repúbl1- ca• Fore Ara
+**Art. 2º** - Esta Lei entrará em vigor na datade sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 21 de Julho de 1955, 670 da Proclamação da Repúbl1- ca• Fore Ara
 
 Publicado no DIÁRIO OFICIAL desta data. GABINBIE CIVÍL DO GOVERNADOR, 23-JUlp0-1955 SECRETARIO DE COVERN

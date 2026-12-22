@@ -19,6 +19,6 @@ ESTADO DA PARAÍBA ASS EMBLEIA LEGISLATIVA João Pessoa, P. B. IEI NO 1.254, DE 
 
 O Presidente de Assembléle fas saber que o Poder a gislativo do Estado decreta • promulga a seguinte Leis
 
-**Art. 18** - $ concedida una subrenção de l$ 12.000,00 ( dore mil cruzeiros) anuala, ao Circulo Operário Católico de Sousa.
+**Art. 1º** - $ concedida una subrenção de l$ 12.000,00 ( dore mil cruzeiros) anuala, ao Circulo Operário Católico de Sousa.
 
-**Art. 28** - Revogan-se as disposições en contrário. Paço da Assembléia Logielativa do Batado da Paraiba, 29 de Agosto de 1955. Asmi tamante de ans/ h. PRESIDENT 18 SECRETÁRIO 28 ENCHARÁXIO (Publicada no DIÁRIO DA ASSEMBLÉIA de 1º-9-1955)
+**Art. 2º** - Revogan-se as disposições en contrário. Paço da Assembléia Logielativa do Batado da Paraiba, 29 de Agosto de 1955. Asmi tamante de ans/ h. PRESIDENT 18 SECRETÁRIO 28 ENCHARÁXIO (Publicada no DIÁRIO DA ASSEMBLÉIA de 1º-9-1955)

@@ -29,7 +29,7 @@ Lei n. 100 de 03 de fullo de 1973 ESTADODO DIALO Reorganiza a estrutura administ
 
 ##### Seção I Da Finalidade e Competência
 
-**Art. 19** - A Secretaria da Justiça e Segurança Pública é o ór gão da administração do Estado do Piauí que tem por finalidade a prestação' dos serviços de polícia em geral, a preservação da ordem, a segurança pú blica e a proteção à vida e à propriedade, com jurisdição em todo o territó rio do Estado.
+**Art. 1º** - A Secretaria da Justiça e Segurança Pública é o ór gão da administração do Estado do Piauí que tem por finalidade a prestação' dos serviços de polícia em geral, a preservação da ordem, a segurança pú blica e a proteção à vida e à propriedade, com jurisdição em todo o territó rio do Estado.
 
 **Art. 29** - Compete à Secretaria da Justiça e Segurança Pública, no âmbito de sua jurisdição e respeitadas as competências atribuidas por -
 

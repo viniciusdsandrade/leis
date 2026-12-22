@@ -21,10 +21,10 @@ LEI N. 2.105 de 8 de Maio de 1959 Autoriza o novero do Dotado a cmceder penero.
 
 O Governador do Estado da Paraíba: Paço saber que o Poder Legi lativo decreta e eu sanciono a socirte Dei:
 
-**Art. 19** - Pic: o Govêrno do Tetudo autorizado a conceder a De Gaverina de Alcântara Bandeira, vidra do es-Zubelião Publico, José Bandeira de Albaquerque, uns penato mensal de ... 04 1.500,0C (hum mil e quinhentos cruzeiros).
+**Art. 1º** - Pic: o Govêrno do Tetudo autorizado a conceder a De Gaverina de Alcântara Bandeira, vidra do es-Zubelião Publico, José Bandeira de Albaquerque, uns penato mensal de ... 04 1.500,0C (hum mil e quinhentos cruzeiros).
 
-**Art. 28** - Pica, iguulmente, o Poder Ixecativo, autori redo a abrir o crédito especial necesadrio anatendirento da - presente Vei, ro corrente exercício, constando dos organentos - futuros, a verba correspondente.
+**Art. 2º** - Pica, iguulmente, o Poder Ixecativo, autori redo a abrir o crédito especial necesadrio anatendirento da - presente Vei, ro corrente exercício, constando dos organentos - futuros, a verba correspondente.
 
-**Art. 39** - 4 presente dei entrará eu vigor na data de ela publicação, povocadas as disposições em contrírio. Forfeio do Covêrno do Estedo de Paraíba, soa, 8 de Maio de 1959; 71º da Proclanaçao da teo+ оли
+**Art. 3º** - 4 presente dei entrará eu vigor na data de ela publicação, povocadas as disposições em contrírio. Forfeio do Covêrno do Estedo de Paraíba, soa, 8 de Maio de 1959; 71º da Proclanaçao da teo+ оли
 
 PUBICADO NO D.O. TA TATA 19 21

@@ -25,13 +25,13 @@ O GOVERNADOR DO ESTADO DE RONDÔNIA, fa ço saber que a Assembléia Legislativa 
 
 Lei Complementar: DAS DISPOSIÇÕES PRELIMINARES
 
-**Art. 10** - Fica instituido o Plano de Remuneração dos Funcionários Públicos Civis do Estado de Rondônia.
+**Art. 1º** - Fica instituido o Plano de Remuneração dos Funcionários Públicos Civis do Estado de Rondônia.
 
 **Parágrafo único** - As tabelas de venci mentos dos funcionários da administração direta, das autarquias e das fundações públicas, bem como assim dos cargos em comissão e das fun ções de confiança do Poder Executivo serão organizados conforme os
 
 anexos I,II, III e IV, segundo os critérios estabelecidos por esta Lei Complementar.
 
-**Art. 20** - Para efeitos desta Lei Com plementar considera-se remuneração o vencimento do cargo efetivo, acrescido das vantagens pecuniarias - permanentes ou temporárias, de terminadas em lei.
+**Art. 2º** - Para efeitos desta Lei Com plementar considera-se remuneração o vencimento do cargo efetivo, acrescido das vantagens pecuniarias - permanentes ou temporárias, de terminadas em lei.
 
 **§ 10** - A remuneração do funcionário in vestido em cargo em comissão ou função de confiança será a constitui da das Tabelas a que se refere o art. 12 desta Lei Complementar. $ 20 - O funcionário investido em car
 
@@ -41,13 +41,13 @@ GOVERNO DO ESTADO DE RONDÕNIA
 
 título, no âmbito do Poder ¡ Executivo, pelos Secretários de Estado. DO VENCIMENTO BÁSICO
 
-**Art. 30** - O vencimento básico dos fun cionários de que trata o art. 19, será fixado com fundamento na ava liação do cargo de acordo com critérios fixados, entre os quais, o da escolaridade e da qualificação profissional, exigíveis para ingresso na carreira.
+**Art. 3º** - O vencimento básico dos fun cionários de que trata o art. 19, será fixado com fundamento na ava liação do cargo de acordo com critérios fixados, entre os quais, o da escolaridade e da qualificação profissional, exigíveis para ingresso na carreira.
 
 **Parágrafo único** - Lei especifica esta belecerá os critérios de incorporação aos vencimentos dos cargos em comissão, quando exercidos por funcionário, e de gratificação quando percebidos por mais de dois anos ininterruptos.
 
-**Art. 40** - A remuneração, incorpora-se o adicional por tempo de serviço, à razão de 18 (um por cento) por ano de serviço público estefetivo etivo, incidente sobre o vencimento de que trata o artigo anterior, até o limite de 35% (trinta e cinco por cento). DOS GRUPOS DE VENCIMENTOS
+**Art. 4º** - A remuneração, incorpora-se o adicional por tempo de serviço, à razão de 18 (um por cento) por ano de serviço público estefetivo etivo, incidente sobre o vencimento de que trata o artigo anterior, até o limite de 35% (trinta e cinco por cento). DOS GRUPOS DE VENCIMENTOS
 
-**Art. 50** - Para efeitos de organização das Tabelas de Vencimentos, serão considerados os seguintes grupos:
+**Art. 5º** - Para efeitos de organização das Tabelas de Vencimentos, serão considerados os seguintes grupos:
 
 I - Grupo de Vencimentos A, que com preende os subgrupos Al, A2 e A3, correspondendo, aos cargos das car reiras ou atividades típicas e exclusivas do Estado nos termos da
 
@@ -61,7 +61,7 @@ GOVERNO DO ESTADO DE RONDÕNIA 03.
 
 IV - Grupo de Vencimentos D, que com preende os subgrupos de 1 a 4, correspondendo, respectivamente, aos cargos em comissão ou às funções de direção, chefia, assessoramento e assistência. DAS TABELAS DE VENCIMENTOS
 
-**Art. 60** - O Poder Executivo organizará as Tabelas de Vencimentos observados os seguintes critérios: os sub grupos Al a A3 e Bl a B3, terão 30 referências ou padrões de vencimen tos à razão de 48 (quatro por cento) entre cada uma das referências ou padrões na mesma classe e de 12% (doze por cento) entre uma e ou tra classe do mesmo segmento da carreira ou de um segmento para o ime diatamente superior, podendo haver até 05 (cinco! classes por segmen to de carreira, conforme disposto na lei complementar de diretrizes sobre a organização dos Planos de Carreira:
+**Art. 6º** - O Poder Executivo organizará as Tabelas de Vencimentos observados os seguintes critérios: os sub grupos Al a A3 e Bl a B3, terão 30 referências ou padrões de vencimen tos à razão de 48 (quatro por cento) entre cada uma das referências ou padrões na mesma classe e de 12% (doze por cento) entre uma e ou tra classe do mesmo segmento da carreira ou de um segmento para o ime diatamente superior, podendo haver até 05 (cinco! classes por segmen to de carreira, conforme disposto na lei complementar de diretrizes sobre a organização dos Planos de Carreira:
 
 **Parágrafo único** - Na aplicação das Ta belas de Vencimentos de que trata esta lei, o funcionário que for lo calizado em referência, cujo valor percebido seja superior ao fixado, terá este, nominalmente, identificado como vantagem pessoal, reajustá vel, sempre que houver majoração de caráter geral para o funcionalis mo estadual. DAS DISPOSIÇÕES GERAIS E TRANSITÓRIAS
 

@@ -23,9 +23,9 @@ Dispõe sobre o serviço de guarda de veículos por estabelecimentos comerCIaiS 
 
 O PRESIDENTE DA ASSEMBLÉIA LEGISLATIVA DO ESTADO DA PARAÍBA Faz saber que a Assembléia Legislativa decreta, e eu, em razão da sanção tácita, nos termos do § 30 c/c o § 7° do art. 65, da Constituição Estadual, Promulgo a seguinte Lei:
 
-**Art. 10** Fica regulado no Estado da Paraíba o serviço de guarda de veículos de clientes oferecido por estabelecimentos comerciais, quando efetuada através de serviço de manobrista, gratuitamente ou não.
+**Art. 1º** Fica regulado no Estado da Paraíba o serviço de guarda de veículos de clientes oferecido por estabelecimentos comerciais, quando efetuada através de serviço de manobrista, gratuitamente ou não.
 
-**Art. 20** Os estabelecimentos dispostos no art. 10 são obrigados a entregar aos motoristas dos veículos cuja guarda assumam, recibo onde conste as seguintes informações:
+**Art. 2º** Os estabelecimentos dispostos no art. 10 são obrigados a entregar aos motoristas dos veículos cuja guarda assumam, recibo onde conste as seguintes informações:
 
 I - placa, cor, fabricante e modelo do veículo;
 

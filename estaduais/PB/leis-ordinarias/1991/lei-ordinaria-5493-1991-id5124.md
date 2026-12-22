@@ -23,15 +23,15 @@ Estend e benef ícios das Leis nos. 5.445 / 91 e 5.458 /91,ao s servid ores dos 
 
 O GOVE RNAD OR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanc10no a seguinte Lei:
 
-**Art. 10** - Aos servid ores ativos e inativ os das autar - quias , órgãos de regime espec ial e fundaç ões estadu ais são estend idos os benef ícios da Lei no 5.445 , de 28 de agosto de 1991, nos índice s e condiç ões estabe lecido s nos Anexo s I a XII, a esta Lei.
+**Art. 1º** - Aos servid ores ativos e inativ os das autar - quias , órgãos de regime espec ial e fundaç ões estadu ais são estend idos os benef ícios da Lei no 5.445 , de 28 de agosto de 1991, nos índice s e condiç ões estabe lecido s nos Anexo s I a XII, a esta Lei.
 
-**Art. 20** - Os valore s do vencim ento e da gratif icaçã o de exerc ício dos cargos de provim ento em comis são da Funda ção Centro de Tecno logia Indus trial da Paraíb a, são os consta ntes do Anexo XIII, a esta Lei.
+**Art. 2º** - Os valore s do vencim ento e da gratif icaçã o de exerc ício dos cargos de provim ento em comis são da Funda ção Centro de Tecno logia Indus trial da Paraíb a, são os consta ntes do Anexo XIII, a esta Lei.
 
-**Art. 30** - Aos Anali stas de Contr ole Intern o são esten - didos os benef ícios da Lei no 5.458 , de 10 de setem bro de 1991.
+**Art. 3º** - Aos Anali stas de Contr ole Intern o são esten - didos os benef ícios da Lei no 5.458 , de 10 de setem bro de 1991.
 
-**Art. 40** - Esta Lei entra em vigor na data de sua publi - caçao , retroa gindo seus efeito s financ eiros ao dia lo de setemb ro de 1991 ~·
+**Art. 4º** - Esta Lei entra em vigor na data de sua publi - caçao , retroa gindo seus efeito s financ eiros ao dia lo de setemb ro de 1991 ~·
 
-**Art. 50** - Revog am-se as dispo sições em contr ário.
+**Art. 5º** - Revog am-se as dispo sições em contr ário.
 
 CAE/n vs
 

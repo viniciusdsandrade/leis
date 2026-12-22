@@ -25,7 +25,7 @@ O GOVERNADOR DO ESTADO DA PARAÍBA:
 
 Faço saber que o I'oder Legislativo decreta c cu sa nciono a seguinte Lei:
 
-**Art. 10** Fica concedido o Título de Cidadão Paraibano ao Dr. Sérgio Luiz Flach, cm reconheciment o aos rele vantes serviços prestados au Estado da Paraíba.
+**Art. 1º** Fica concedido o Título de Cidadão Paraibano ao Dr. Sérgio Luiz Flach, cm reconheciment o aos rele vantes serviços prestados au Estado da Paraíba.
 
 **Art. 2°** Esta Lei entra em vigor /la data de sua publicação.
 

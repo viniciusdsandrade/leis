@@ -19,7 +19,7 @@ GOVÊRNO DA PARAÍBA LE N. 977, de 2 de dezembro de 1953. Concede 1senção de 1
 
 O Governador do Estado da Paraíba, Faço saber que o Poder Legislativo decreta e eu sanciono a se - guinte Lei:
 
-**Art. 10** - Fica concedida à Fiação Brasileira de Sisal Itda., pelo prazo de dez (10) anos, a isenção de todos os impostos estaduais para os produtos de sua fabricação.
+**Art. 1º** - Fica concedida à Fiação Brasileira de Sisal Itda., pelo prazo de dez (10) anos, a isenção de todos os impostos estaduais para os produtos de sua fabricação.
 
 **Art. 2°** - Esta Lei entrará en vigor a partir da sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em J2 ão Pessoa, 2 de dezembro de 1953; 65º da Proclamação da Repúbl1 ca. o Fernale de timo
 

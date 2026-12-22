@@ -79,7 +79,7 @@ Art . 2 Q - Sn'1l'anto :1no so vr rificarem as eleiçees
 
 , zCC1.1tivo !;or" c··c1'c1'.:0 por P:rcfcito '1011e ~ cl. o pelo Gov8rnador doE.§. t ê'.do , o r~p o. l, 1 ,en c.1~ 3 n t" l' 1." 'L-.JtLi.' Ç -O C !'1 [I.• ' . a s d o ca r r.; c.. , podepropr:L r es i'o.r .:"l cl~1.~:o1".:lr o CrqC1J' c~1to do r-run{cil'i o e para exr;edir decre - t os-le i s t'nd- ref erendlJJn" ela f ut uré! Câm2.r<. Hunicipal.
 
-Art. 3Q - As el eir5c s, pnr a constituiçio dos Boderes :~::ecntlvo e rJer:i~.;lt,tivo u.o r:unic{!)io ora criado, serão r!;!. é\liZGd" s Cl'l daté!. f'l::ada p810 ,!:'ril'Ulli'.l ncr::j.onal Eleitor<?l, sendo
+Art. 3º - As el eir5c s, pnr a constituiçio dos Boderes :~::ecntlvo e rJer:i~.;lt,tivo u.o r:unic{!)io ora criado, serão r!;!. é\liZGd" s Cl'l daté!. f'l::ada p810 ,!:'ril'Ulli'.l ncr::j.onal Eleitor<?l, sendo
 
 de sete (7) o nÚJ1CrO do" lIeus vercador8G , na :forma da ler;islaçKo en vi Gor. Art . LIQ - Fica taI:lb6m criada a Comarca de Alar;o- A • , inha , de la entr ancl.a, com t odos os cnr ecs nece ssarios ao funcio-
 
@@ -87,7 +87,7 @@ nume nt o dn Justiça , na co~forr ldade dn LeGislação Esta~ual vigent e , e C
 
 na séde dêst e a sua s~de.
 
-Art. 5Q - Os i.' o tt o ~ PC:1CC n.t C!J , s ejo.!:.l de na tl~r0 Z 8. c1
+Art. 5º - Os i.' o tt o ~ PC:1CC n.t C!J , s ejo.!:.l de na tl~r0 Z 8. c1
 
 - scr[to rcr'ct :i. tlo ~: n , ~o:·- arcD. de Al.:l ~oinhn , onc.:.(· scr~o "~l~ocess~,dos c jul-
 

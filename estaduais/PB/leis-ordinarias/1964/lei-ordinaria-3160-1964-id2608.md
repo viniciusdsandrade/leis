@@ -25,6 +25,6 @@ O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e
 
 **Art. 2º** - Fica igualmente autorizado o Poder Executivo a abrir, no corrente exercício, o crédito especial necessário, para atender à s despesas decorrentes do artigo anterior.
 
-**Art. 30** - Esta Lei entrará em vigor na data de sua publi - cação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, de 1864; 769 da Prochamação da República 6 de abril
+**Art. 3º** - Esta Lei entrará em vigor na data de sua publi - cação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, de 1864; 769 da Prochamação da República 6 de abril
 
 : NO D. OFICIAL IRL'C•S DESTA DATA

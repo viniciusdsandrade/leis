@@ -21,7 +21,7 @@ LEI N.° julho 5.051 Cria o Distrito de Marinho, no Municipio de Boqueirão e to
 
 O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 10** - Fica criado o Distrito Administrativo e Judiciário de Marinho, com sede no povoado do mesmo nome, elevado à categoria de Vila, no município de Boqueirão, Estado da Paraíba.
+**Art. 1º** - Fica criado o Distrito Administrativo e Judiciário de Marinho, com sede no povoado do mesmo nome, elevado à categoria de Vila, no município de Boqueirão, Estado da Paraíba.
 
 **Art. 20** - O Distrito de Marinho terá os seguintes limites: AO NORTE: Trijunção Intermunicipal Boqueirão/ Barra de São Miguel/ Cabaceiras, na Bacia do Açude Boqueirão pelos limites interdistritais Riacho de Santo Antônio/Boqueirão até encontrar a Estrada Antiga, localidade Lages (inclusive), seguindo pela estra da antiga até a trijunção interdistrital Riacho de Santo Antônio/Boqueirão/Bodocongó; AO LESTE: Da trijunção interdistrital Riacho de Santo Antônio/Boqueirão/Bodocongó, seguindo os limites interdistritais Riacho de Santo Antônio/Bodocongó até a localidade Tanques, seguido até o cruzamento dos limites interdistritais Riacho de Santo Antônio/Bodocongó com o Riacho Canudos;
 

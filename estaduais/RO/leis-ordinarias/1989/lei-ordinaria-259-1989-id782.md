@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 259, de 28 de dezembro de 1989
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 GOVERNO DO ESTADO DE RONDÔNIA r GOVERNADORIA
 
 LEI N3 259 , DE 28 DE DEZEMBRO DE 1989.
@@ -33,7 +35,7 @@ de Rondônia para o Exercicio Financeiro de 1990, estima a Receita
 
 em N0z$ 1.954.000.000,00 (hum bilhão, novecentos e cinqüenta e qua tro milhões de cruzados novos), e fixa a Despesa em igual impor tância.
 
-Art. 2Q - A receita será arrecadada em confor
+Art. 2º - A receita será arrecadada em confor
 
 midade com a legislação em vigor e com as especificações dos qua I dros integrantes desta Lei, observando a seguinte classificação:
 
@@ -45,7 +47,7 @@ midade com a legislação em vigor e com as especificações dos qua I dros inte
 
 OPERAÇÕES DE CRÉDITO 42.000 000,00 ALIENAÇÃO DE BENS 300,00 TRANSFERÊNCIAS DE CAPITAL 157.602 700,00 OUTRAS RECEITAI DE CAPITAL 100 000,00
 
-**Art. 39** - A Despesa será realizada segundo a
+**Art. 3º** - A Despesa será realizada segundo a
 
 discriminaçac dds aihexos, conforme o seguinte desdobramento por
 
@@ -73,21 +75,21 @@ GOVERNO DO ESTADO DE RONDÔNIA r "^ GOVERNADORIA
 
 Art. 4^ - Durante a execução orçamenta - ria, fica o Poder Executivo autorizado a abrir Créditos Suplementa res ate o limite de 50% (cinqüenta por cento) da despesa fixada nes ta Lei, para reforçar dotações que se tornarem insuficientes.
 
-**Art. 52** - Os recursos para efeito de
+**Art. 5º** - Os recursos para efeito de
 
 créditos suplementares à Reserva de Contingência definidos no Deere to-Lei n^ 1763, de 16 de janeiro de 1980 não se incluem no limite do artigo 42 dada sua obrigatoriedade.
 
-**Art. 62** - Durante o Exercício Financeiro de 1990 o Poder Executivo poderá abrir Créditos Suplementares para cobrir despesas com Pessoal e Encargos sempre que os Créditos con signados sejam insuficientes ou se faça necessário para cumprir obrigações legais ou constitucionais.
+**Art. 6º** - Durante o Exercício Financeiro de 1990 o Poder Executivo poderá abrir Créditos Suplementares para cobrir despesas com Pessoal e Encargos sempre que os Créditos con signados sejam insuficientes ou se faça necessário para cumprir obrigações legais ou constitucionais.
 
-**Art. 75** - Os créditos relativos às trans ferencias dos Municípios previstos no artigo 158 da Constituição Fe deral deverão ser suplementados pelo Poder Executivo visando manter seus repasses dentro dos prazos legais e não se vincularão a nenhu ma das limitações orçamentarias por se constituírem recursos vincu
+**Art. 7º** - Os créditos relativos às trans ferencias dos Municípios previstos no artigo 158 da Constituição Fe deral deverão ser suplementados pelo Poder Executivo visando manter seus repasses dentro dos prazos legais e não se vincularão a nenhu ma das limitações orçamentarias por se constituírem recursos vincu
 
 lados.
 
-**Art. 82** - No interesse público, sempre que necessário, o Poder Executivo devera criar Projetos e/ou Ativi dades e Elementos de Despesas, observadas as disposições do artigo 43 da Lei ne 4320,de 17 de março de 1964, para resguardar o cumprimen
+**Art. 8º** - No interesse público, sempre que necessário, o Poder Executivo devera criar Projetos e/ou Ativi dades e Elementos de Despesas, observadas as disposições do artigo 43 da Lei ne 4320,de 17 de março de 1964, para resguardar o cumprimen
 
 to do Orçamento-Programa.
 
-**Art. 99** - Visando ajustar sua programa
+**Art. 9º** - Visando ajustar sua programa
 
 çao durante o Exercicio de 1990, o Poder Executivo poderá reprogra mar os créditos, dentro do teto estabelecido pela Lei Orçamentária, sem a limitação c^fiuntía do artigo 45 desta Lei.
 

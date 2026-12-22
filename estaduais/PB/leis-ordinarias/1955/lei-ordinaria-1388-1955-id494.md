@@ -21,8 +21,8 @@ LEI N. 1.388, de 19 de dezembro de 1955 Reconhece de utilidade publica o "Gremio
 
 O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 18** - Fica reconhecido de ut1lidade pú - blica o "Grêmio Literário Machado de Assia", de Campina Grande.
+**Art. 1º** - Fica reconhecido de ut1lidade pú - blica o "Grêmio Literário Machado de Assia", de Campina Grande.
 
-**Art. 28** - Bsta Le1 entrará em vigor na data de sua publicação, revogadas as disposições em contrário. . Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 19 de dezembro de 1955, 678 da Provlamação da Repú blica.
+**Art. 2º** - Bsta Le1 entrará em vigor na data de sua publicação, revogadas as disposições em contrário. . Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 19 de dezembro de 1955, 678 da Provlamação da Repú blica.
 
 Publicado no DIÁRIO OFICIAL desta data. GABINETE CIVIL/DO GOVERNADOR, 22-dezembro-1955 SECRETÁRIO DO GOVÊRNO

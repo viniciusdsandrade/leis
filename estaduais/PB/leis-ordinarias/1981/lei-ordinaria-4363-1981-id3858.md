@@ -21,8 +21,8 @@ LEI N.° 4.363 de 1981 Reconhece de Utilidade Publica a ASSOCIAÇÃO DOS SERVIDO
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 18** - Fica reconhecida de Utilidade Pública a AS. SOCIAÇÃO DOS SERVIDORES DA ASSEMBLEIA LEGISLATIVA DO ESTADO DA PARAÍ- BA - ASSAI-Pb, com sede e foro na cidade de João Pessoa.
+**Art. 1º** - Fica reconhecida de Utilidade Pública a AS. SOCIAÇÃO DOS SERVIDORES DA ASSEMBLEIA LEGISLATIVA DO ESTADO DA PARAÍ- BA - ASSAI-Pb, com sede e foro na cidade de João Pessoa.
 
-**Art. 22** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João PeS de 1981; 93º da Proclamação da República. soa, 18 de dezembro (Tarcísio de Miranda Burity) GOVERNADOR (Ananias Pordeus Gadelha) SECRETÁRIO DO INTERIOR E JUSTIÇA
+**Art. 2º** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João PeS de 1981; 93º da Proclamação da República. soa, 18 de dezembro (Tarcísio de Miranda Burity) GOVERNADOR (Ananias Pordeus Gadelha) SECRETÁRIO DO INTERIOR E JUSTIÇA
 
 PUBLICADO NO D. OFICIAL DESTA DATA Tra 03 / 01/ 1982 quedes

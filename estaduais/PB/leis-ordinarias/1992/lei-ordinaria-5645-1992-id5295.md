@@ -27,11 +27,11 @@ Art. lQ - Fica o Poder Executivo autorizado a contratar com o Banco do Brasil S.
 
 **Parágrafo único** - As condições para a contratação do empréstimo e para o reescalonamento de que trata este artigo obedecem às diretrizes da Lei Federal nQ 8.388/91.
 
-Art. 2Q - A operação de que trata esta Lei será ga rantida por quotas do FPE - Fundo de Participação dos Estados e/ou ICMS - Imposto Sobre Circulação de Mercadorias e Serviços, no montante necessário à cobertura do principal e encargos, durante o prazo do reescalonamento.
+Art. 2º - A operação de que trata esta Lei será ga rantida por quotas do FPE - Fundo de Participação dos Estados e/ou ICMS - Imposto Sobre Circulação de Mercadorias e Serviços, no montante necessário à cobertura do principal e encargos, durante o prazo do reescalonamento.
 
 Art. JQ - Fica o Poder Executivo autorizado a abrir créditos suplementares destinados a atender a despesas decorrentes do reescalonamento dos débitos mencionados nesta Lei.
 
-Art. 4Q - Os orçamentos anuais do Estado consignarão as dotações necessárias ao atendimento dos encargos tes da presente Lei.
+Art. 4º - Os orçamentos anuais do Estado consignarão as dotações necessárias ao atendimento dos encargos tes da presente Lei.
 
 CAE/nvs
 

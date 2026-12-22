@@ -23,4 +23,4 @@ O Presidente da ASSEMBLEiA LEGISLATIVA faz saber que o Dode Legislativo decreta 
 
 Art. 2ª - Não haverá ônus para o Poder Legislativo de Alagoas.
 
-**Art. 39** - Esta Resolução entrará em vigor na data de sua publicação. SALA DAS SESSÕES DA ASSEMBLEIA LEGISLATIVA ESTADUAL, em Maceió, 20 de abril de 1990. DINEY TORRES Presidente em Exercício Publicado na Secretaria da Assembléia Legislativa Estadual, em Ma- ' ceió, 20 de abril de 1990. JOSE Diretor pral
+**Art. 3º** - Esta Resolução entrará em vigor na data de sua publicação. SALA DAS SESSÕES DA ASSEMBLEIA LEGISLATIVA ESTADUAL, em Maceió, 20 de abril de 1990. DINEY TORRES Presidente em Exercício Publicado na Secretaria da Assembléia Legislativa Estadual, em Ma- ' ceió, 20 de abril de 1990. JOSE Diretor pral

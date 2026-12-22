@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 123, de 13 de dezembro de 1994
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 LEI COMPLEMENTAR NQ 123 , DE 13 DE DEZEMBRO DE 1994.
 
 Dá nova redação e insere para grafo a dispositivos do Deere to-Lei n° 09-A, de 09 de mar ço de 1982.
@@ -39,9 +41,9 @@ J Art. 125 -
 
 V - tempo de serviço na iniciativa pri\_ vada, desde que certificado pela previdência social ou compro vada judicialmente, neste caso baseado em início de prova mate rial, prestado pelo policial militar anteriormente à sua inclu são, matrícula, nomeação ou reinclusão na Polícia Militar."
 
-Art. 2Q - Esta Lei Complementar entra em vigor na data de sua publicação.
+Art. 2º - Esta Lei Complementar entra em vigor na data de sua publicação.
 
-Art. 3Q - Revogam-se as disposições em contrário.
+Art. 3º - Revogam-se as disposições em contrário.
 
 Palácio dd Governo do Estado de Rondo nia, em 13 de dezembro de 1994,l\l06° da República.
 

@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 487, de 02 de julho de 1993
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 r \*«M&a
 
 LEI NQ 487 , DE 02 DE JULHO DE 1993
@@ -23,7 +25,7 @@ Altera dispositivos da Lei nQ 223, de 27 de janeiro de 1989, modificada pela Lei
 
 0 GOVERNADOR DO ESTADO DE RONDÔNIA, fa ço saber que a Assembléia Legislativa decreta e eu sanciono a se\_ guinte Lei:
 
-Art. 1Q - Os dispositivos da Lei nQ 223, de 27 de janeiro de 1989, modificada pela Lei nQ 305, de 08 de abril de 1991, que institui o Imposto sobre Operações Relativas ã Circulação de Mercadorias e sobre a Prestação de Serviços de Trans porte Interestadual e Intermunicipal e de Comunicação, abaixo enu merados, passam a vigorar com a seguinte redação:
+Art. 1º - Os dispositivos da Lei nQ 223, de 27 de janeiro de 1989, modificada pela Lei nQ 305, de 08 de abril de 1991, que institui o Imposto sobre Operações Relativas ã Circulação de Mercadorias e sobre a Prestação de Serviços de Trans porte Interestadual e Intermunicipal e de Comunicação, abaixo enu merados, passam a vigorar com a seguinte redação:
 
 IV "Art. 3Q -
 
@@ -61,9 +63,9 @@ II - utilizado como crédito na apuração do imposto em conta gráfica, relativ
 
 Art. 47-0 imposto será pago na forma e nos prazos estabelecidos em decreto do Poder Executivo".
 
-Art. 2Q - Esta Lei entra em vigor na data de sua publicação
+Art. 2º - Esta Lei entra em vigor na data de sua publicação
 
-Art. 3Q - Revogam-se as disposições em contrário.
+Art. 3º - Revogam-se as disposições em contrário.
 
 Palácio do GoVerno do Estado de Rondo nia, em 02 de julho de 1993, 105Q d
 

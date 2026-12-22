@@ -27,7 +27,7 @@ Concede remissllo dos créditos tributários relacionados a Imposto e Taxas Esta
 
 O PRESIDENTE DA ASSEMBLÉIA LEGISLATIVA DO ESTADO DA PARAÍBA; Faço saber que o Governador do Estado da Paraíba adotou a Medida Provisória n° 173, de 07 de maio de 2011; que a Assembléia Legislativa aprovou, e eu, Ricardo Marcelo, Presidente da Mesa da Assembléia Legislativa, para os efeitos do disposto na Emenda Constitucional nO 32 de 2001 da Constituição Federal e do Art. 63, § 3° da Constituição do Estado da Paraíba c/c a Resolução n° 982/2005 da Assembléia Legislativa, PROMULGO, a seguinte Lei:
 
-**Art. 10** Ficam remetidos os débitos decorrentes de créditos tributários, vencidos até 31 de dezembro de 2010, dos proprietários de motocicletas e de motonetas nacionais, com até 150 (cento e cinquenta) cilindradas, cadastrados no Registro Nacional de Veiculos Automotores - Paraíba, relacionados:
+**Art. 1º** Ficam remetidos os débitos decorrentes de créditos tributários, vencidos até 31 de dezembro de 2010, dos proprietários de motocicletas e de motonetas nacionais, com até 150 (cento e cinquenta) cilindradas, cadastrados no Registro Nacional de Veiculos Automotores - Paraíba, relacionados:
 
 I - ao Imposto sobre a Propriedade de Veiculos Automotores - IPVA, constituídos ou não, inscritos ou não em divida ativa, inclusive ajuizados;
 

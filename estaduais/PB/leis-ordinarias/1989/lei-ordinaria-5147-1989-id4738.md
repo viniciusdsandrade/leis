@@ -31,11 +31,11 @@ Art. lQ - O valor dos vencimentos dos membros do Ministério Público passa a se
 
 **Parágrafo único** - A representação mensal a que fazem jus os membros do Ministério Público equivalerá a 2,0 (dois inteiros) do valor do respectivo vencimento.
 
-Art. 2Q - As vantagens a que se refere esta Lei são extensivas aos inativos e pensionistas da carreira.
+Art. 2º - As vantagens a que se refere esta Lei são extensivas aos inativos e pensionistas da carreira.
 
-Art. 3Q - Os vencimentos dos membros do Ministério PÚblico serão automaticame nte reajustados, na mesma data adotada para os servidores Públicos do Estado, mediante a aplicação de !ndice único para todas as categorias da carreira, observado o limite previsto no Art. 93, V, da Constituição da República.
+Art. 3º - Os vencimentos dos membros do Ministério PÚblico serão automaticame nte reajustados, na mesma data adotada para os servidores Públicos do Estado, mediante a aplicação de !ndice único para todas as categorias da carreira, observado o limite previsto no Art. 93, V, da Constituição da República.
 
-Art. 4Q - As despesas decorrentes da aplicação desta
+Art. 4º - As despesas decorrentes da aplicação desta
 
 Lei correrão a conta das dotações orçamentárias próprias consignadas no Orçamento do Estado ao Ministério Público, suplementadas, se necessário, nos termos da Legislação em vigor.
 
@@ -47,7 +47,7 @@ fDl'JCJI ,....'°).• " ~ 1l!I. OllllJJll. . D\Tll 1~m Od' O~ / 'l.t'dL . CA31N
 
 Art. SQ - Esta Lei entra em vigor na data de sua publicação, produzindo seus efeitos financeiros a partir do dia lQ de março de 1989.
 
-Art. 6Q - Revogam-se as disposições em centrário.
+Art. 6º - Revogam-se as disposições em centrário.
 
 PALÃCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 01 de junlio de 1989; lOlQ da Proclamação da República.
 

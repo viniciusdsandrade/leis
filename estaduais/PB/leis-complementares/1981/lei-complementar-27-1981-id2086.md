@@ -21,7 +21,7 @@ Altera dispositivos da Lei Complementar n° 01, de 17 de fevereiro de 1971 (Lei 
 
 O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 19** - Os artigos 3º e seus parágrafos, 93, 94 e 95, da Lei Complementar n° 01, de 17 de fevereiro de 1971 (Lei Orgânica do Ministério Público), passam a vigorar com a seguinte redação: "Art. 3° - O Ministério Público é organizado em carreira, constituida, na primeira Instância, pelos Promotores de Justa- ça e, na segunda, pelos Procuradores de Justiça.
+**Art. 1º** - Os artigos 3º e seus parágrafos, 93, 94 e 95, da Lei Complementar n° 01, de 17 de fevereiro de 1971 (Lei Orgânica do Ministério Público), passam a vigorar com a seguinte redação: "Art. 3° - O Ministério Público é organizado em carreira, constituida, na primeira Instância, pelos Promotores de Justa- ça e, na segunda, pelos Procuradores de Justiça.
 
 **§ 1°** - Integram a carreira do Ministério Público na primeira Instância, os Promotores de la., 2a., e 3a. entrância e, na segunda, os Procuradores de Justiça.
 

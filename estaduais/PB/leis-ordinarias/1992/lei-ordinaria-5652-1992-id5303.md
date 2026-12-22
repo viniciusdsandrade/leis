@@ -23,11 +23,11 @@ Reconhece de Utilidade Pública a Associação Cinológica do Estado da Paraíba
 
 O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e cu sanciono a seguinte Lei:
 
-**Art. 10** - Fica reconhecida de utilidade pública a Associação Cinológica do Estado da Paraíba, - ACPB e dá outras providências.
+**Art. 1º** - Fica reconhecida de utilidade pública a Associação Cinológica do Estado da Paraíba, - ACPB e dá outras providências.
 
-**Art. 20** - Esta Lei entra em vigor na data de sua publicação.
+**Art. 2º** - Esta Lei entra em vigor na data de sua publicação.
 
-Art. 3Q - Revogam-se as disposições em contrário.
+Art. 3º - Revogam-se as disposições em contrário.
 
 PALÃCIO DO GOVERNO DO ESTADO DA PARAfBA, em João Pessoa, 25 de setembro de 1992; 1040 da Proclamação da República.
 

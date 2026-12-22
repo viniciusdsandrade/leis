@@ -83,7 +83,7 @@ III - Faculdade de Ciências Econômicas da Paraíba( reconhecida pelo Decreto F
 
 IV - Escola de Engenharia da Paraíba. T - Escola de Serviço Social.
 
-**Art. 80** - Mediante prévia aprovação do Conselho Universitário, observado o que dispõe a respeito a legislação federal, outras instituições poderão ser incorporadas ou agregadas Universidade, desde que:
+**Art. 8º** - Mediante prévia aprovação do Conselho Universitário, observado o que dispõe a respeito a legislação federal, outras instituições poderão ser incorporadas ou agregadas Universidade, desde que:
 
 a) - tenham por fim ministrar ensino que se en - quadre nos objetivos da Universidade;
 

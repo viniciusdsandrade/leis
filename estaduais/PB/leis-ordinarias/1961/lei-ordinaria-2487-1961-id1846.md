@@ -21,7 +21,7 @@ LEI N. 2.487 de 23 de outubro de 19 61 Autoriza o Govêrno do Estado a abrir cr�
 
 O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Iei:
 
-**Art. 19** - Fica autorizado o Govêrno do Estado abrir, no corrente exercício, prorrogável para o exercício vin douro, o crédito especial até a importancia de C$1.000.000,00( hum milhão de cruzeiros), para estudo, planejamento e construção, na cidade de Picuí, de um edificio destinado ao Porum, Car tórios e Comissariados de Polícia.
+**Art. 1º** - Fica autorizado o Govêrno do Estado abrir, no corrente exercício, prorrogável para o exercício vin douro, o crédito especial até a importancia de C$1.000.000,00( hum milhão de cruzeiros), para estudo, planejamento e construção, na cidade de Picuí, de um edificio destinado ao Porum, Car tórios e Comissariados de Polícia.
 
 Art. 2ª - A presente Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estudo da Paraíba, em João Pessoa, 23 de outubro de 1961; 72º da Proclamação da República.
 

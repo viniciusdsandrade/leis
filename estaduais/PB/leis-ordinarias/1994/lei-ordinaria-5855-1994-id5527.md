@@ -23,11 +23,11 @@ Reconhece de Utilidade Pública a Associação Comunitária do Mutirão Maravalh
 
 O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o P o d e r Le gi s1a ti v o decreta e eu sanc10no a seguinte Lei:
 
-**Art. 10** - Fica reconhecida de utilidade pública a Associação Comunitária do Mutirão Maravalha - ACOMUMAR, com sede e foro na cidade de são Miguel de Taipú-PB.
+**Art. 1º** - Fica reconhecida de utilidade pública a Associação Comunitária do Mutirão Maravalha - ACOMUMAR, com sede e foro na cidade de são Miguel de Taipú-PB.
 
-**Art. 20** - Esta Lei entrará em vigor na data de sua publicação.
+**Art. 2º** - Esta Lei entrará em vigor na data de sua publicação.
 
-Art. 3Q - Revogam-se as disposições em contrário.
+Art. 3º - Revogam-se as disposições em contrário.
 
 PALÃCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 07 de janeiro de 1994; 106Q da Procla mação da Repúb lica.
 

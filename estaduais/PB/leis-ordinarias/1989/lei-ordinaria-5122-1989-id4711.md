@@ -23,11 +23,11 @@ Institui o Imposto sobre Operações Relativas à Circulação de Mercadorias e 
 
 O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei;
 
-**Art. 19** - Fica instituído o Imposto sobre Operações Relativas a Circulação de Mercadorias e sobre Prestações de Serviços de Trans - porte Interestadua l e Intermunicip al e de Comunicação - ICMS, com base no
+**Art. 1º** - Fica instituído o Imposto sobre Operações Relativas a Circulação de Mercadorias e sobre Prestações de Serviços de Trans - porte Interestadua l e Intermunicip al e de Comunicação - ICMS, com base no
 
 art. 155, I, b, da Constituição da República Federativa do Brasil, de 05 de outubro de 1988.
 
-**Art. 29** - O imposto sobre Operações Relativas à Circula - ção de Mercadorias e sobre Prestações de Serviços de Transporte Interestadu al e Intermunicip al e de Comunicação - ICMS, tem como fato gerador as operações relativas à circulação de mercadorias e as prestações de serviços de transporte interestadua l e intermunicip al e de comunicação, ainda que as operaçoes e as prestações se iniciem no exterior.
+**Art. 2º** - O imposto sobre Operações Relativas à Circula - ção de Mercadorias e sobre Prestações de Serviços de Transporte Interestadu al e Intermunicip al e de Comunicação - ICMS, tem como fato gerador as operações relativas à circulação de mercadorias e as prestações de serviços de transporte interestadua l e intermunicip al e de comunicação, ainda que as operaçoes e as prestações se iniciem no exterior.
 
 **Parágrafo único** ·- O imposto incide também sobre a entrada de mercadoria importada do exterior, ainda que se trate de bem destinado a consumo ou ativo fixo do estabelecime nto, assim como sobre o serviço prest~ do no exterior.
 
@@ -43,7 +43,7 @@ CAPITULO I DO IMPOSTO
 
 ##### Seção I DA INCID!l:NCIA
 
-Art. 3Q - O imposto incide sobre:
+Art. 3º - O imposto incide sobre:
 
 I - a entrada no estabelec imento destinatá rio ou o recebimen to, pelo importado r, de mercadori a ou bem importado s do exterior;
 
@@ -129,7 +129,7 @@ VII - serviço de comunicação, a geração ou emissão, transmissão, retransm
 
 **§ 59** - Compreende-se no conceito de mercadoria a energia elétrica, os combustíveis líquidos e gasosos, os lubrifican tes e minerais do Pais.
 
-**Art. 49** - ~ irrelevante, para a caracterização da incidência:
+**Art. 4º** - ~ irrelevante, para a caracterização da incidência:
 
 I - a natureza jurídica da operaçao relativa à circulação da mercadoria e prestação relativa ao serviço de transporte interestadual ou intermunicipal e de comunicação;
 
@@ -149,7 +149,7 @@ Ili . \* GOVERNO 00 ESTACO OA PARAISA
 
 DA NÃO-INCID~NCIA
 
-**Art. 59** - O imposto nao incide sobre operaçao:
+**Art. 5º** - O imposto nao incide sobre operaçao:
 
 I - que destine ao exterior produtos industrializados, excluidos os semi-elaborados, assim considerados nos termos do § 29;
 
@@ -219,7 +219,7 @@ III - catálogos, listas e outros impressos que contenham propaganda comercial.
 
 ##### Seção III DAS ISENÇÕES, INCENTIVOS E BENEFÍCIOS FISCAIS
 
-**Art. 69** - As isenções, incentivos e benefícios fiscais do imposto serao concedidos ou revogados, mediante convênio celebrado nos termos de lei complementar .
+**Art. 6º** - As isenções, incentivos e benefícios fiscais do imposto serao concedidos ou revogados, mediante convênio celebrado nos termos de lei complementar .
 
 **§ 19** - O regulamento indicará os benef icios vi gentes, fazendo referência ao convênio que os instituiu.
 
@@ -227,7 +227,7 @@ III - catálogos, listas e outros impressos que contenham propaganda comercial.
 
 **§ 39** - (VETADO) .
 
-**Art. 79** - A concessão de qualquer beneficio nao dispensa o contribuinte do cumprimento de obrigações acessó rias.
+**Art. 7º** - A concessão de qualquer beneficio nao dispensa o contribuinte do cumprimento de obrigações acessó rias.
 
 ##### Seção IV
 
@@ -235,13 +235,13 @@ DA SUSPENSÃO
 
 li GOVERNO DO ESTACO DA PARAIBA
 
-**Art. 89** - Ocorrerá a suspensao quando a incidên eia do imposto ficar condicion ada a evento futuro.
+**Art. 8º** - Ocorrerá a suspensao quando a incidên eia do imposto ficar condicion ada a evento futuro.
 
 Parágrafo unico - O regulamen to indicará esses eventos, fazendo referência ao convênio que instituiu ou autorizou a hipótese de suspensão , se for o caso.
 
 ##### Seção V DO DIFERIMENTO
 
-**Art. 99** - Dar-se-á o diferimen to, quando o lançamento e pagamento do imposto incidente sobre determina da opera ção ou prestação forem adiados para uma etapa posterior atribuin do-se a responsab ilidade pelo pagamento do imposto diferido ao adquirente ou destinatá rio da mercadori a, ou usuário do serviço, na qualidade de contribui nte substituto , vinculado à etapa posterior .
+**Art. 9º** - Dar-se-á o diferimen to, quando o lançamento e pagamento do imposto incidente sobre determina da opera ção ou prestação forem adiados para uma etapa posterior atribuin do-se a responsab ilidade pelo pagamento do imposto diferido ao adquirente ou destinatá rio da mercadori a, ou usuário do serviço, na qualidade de contribui nte substituto , vinculado à etapa posterior .
 
 **§ 19** - O regulamen to poderá submeter ao regime de diferimen to, operações ou prestaçõe s, estabelece ndo o momento em que devam ocorrer o lançament o e pagamento do imposto e atribuindo a responsab ilidade, por substituiç ão, a qualquer contribui nte vinculado ao momento final do diferimen to.
 

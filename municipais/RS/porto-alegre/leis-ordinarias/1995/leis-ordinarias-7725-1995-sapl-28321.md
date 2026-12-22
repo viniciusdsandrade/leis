@@ -12,7 +12,7 @@ versao_texto: "texto integral anexado no SAPL municipal; Processo 24414/1995 Nor
 fonte: "https://legislacao.portoalegre.rs.gov.br/norma/28321"
 fonte_texto: "https://legislacao.portoalegre.rs.gov.br/media/sapl/public/normajuridica/sirel/lei%207725.pdf"
 sha256_fonte: "778e9a39ee6fa3343a1f66582215e44de30695be5a1c3386bc7705d4671d2580"
-sha256_texto: "bd74436119db04c0d808a4fe929b26aa759956e1ad65d931a89f72c556a0630d"
+sha256_texto: "84acc5c89da3bbf4af530bc839a6f04331755e82f0110e9ed8d76438bf5bbbf1"
 baixado_em: "2026-12-22"
 ---
 
@@ -52,7 +52,7 @@ d) prazo de amortização: 12 (doze) anos a contar do término do prazo de carê
 
 Г.....
 
-**Art. 79** - Dos orçamentos subseqüentes constarão as dotações orçamentárias necessárias dos encargos ao suporte decorrentes da operação de crédito, ora contratada, inclusive os da contrapartida do Município de Porto Alegre.
+**Art. 7º** - Dos orçamentos subseqüentes constarão as dotações orçamentárias necessárias dos encargos ao suporte decorrentes da operação de crédito, ora contratada, inclusive os da contrapartida do Município de Porto Alegre.
 
 **Art. 8º** - Esta Lei entra em vigor na data de sua publicação.
 

@@ -21,6 +21,6 @@ LEI N. 1.301, de 3 de Novembro de 19 55 Abre o crédito esnecial de () .... 1.06
 
 O Governador do Estado da Paraíba, Paço sabor que o Poder Lerislativo decreta e eu ran ciono a corninte Tei:
 
-**Art. 18** - Fica aberto à Secretaria de Fucáção e Saude, o crédito essecial del 1.060.010,00 (hum milhão e sessenta mil cruzeiros), destinado à aquisição de robiliário escolar.
+**Art. 1º** - Fica aberto à Secretaria de Fucáção e Saude, o crédito essecial del 1.060.010,00 (hum milhão e sessenta mil cruzeiros), destinado à aquisição de robiliário escolar.
 
-**Art. 28** - O crédito a que se refere o artigo anteri or, terá a vivência de dois anos. Palácio do Govêrno do Estado da Paraíha, em João Pessoa, 3 de Novembro de 1955; 678 da Proclamação da Republico. Erice.
+**Art. 2º** - O crédito a que se refere o artigo anteri or, terá a vivência de dois anos. Palácio do Govêrno do Estado da Paraíha, em João Pessoa, 3 de Novembro de 1955; 678 da Proclamação da Republico. Erice.

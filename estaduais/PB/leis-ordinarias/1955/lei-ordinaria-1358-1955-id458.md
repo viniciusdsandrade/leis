@@ -21,8 +21,8 @@ LEI N. 1.358, de 29 de novembro de 19 55 ra a Autoriução do são da in terreno
 
 O Governador do Estado da Paralba: Faço saber que o Poder Legislativo decreta • eu sanciono a seguinte Lei:
 
-**Art. 10** - Fica o Poder Executivo autorizado a fazer doação, à arquidiocese da Paraíba para a construção do Se minário, de um terreno con 6 hectares na Fazenda "São Rafael", de propriedade do Bstado.
+**Art. 1º** - Fica o Poder Executivo autorizado a fazer doação, à arquidiocese da Paraíba para a construção do Se minário, de um terreno con 6 hectares na Fazenda "São Rafael", de propriedade do Bstado.
 
-**Art. 20** - Revogan-se as disposições em contrá rio. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 29 de novembro de 1955, 678 da Proclamação da Repú blica• Forea
+**Art. 2º** - Revogan-se as disposições em contrá rio. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 29 de novembro de 1955, 678 da Proclamação da Repú blica• Forea
 
 Publicado no DIÁRIO OFIDIAL desta data. GABINETE CIVIL, DO GOVERNADOR, 10-dezembro-1955 — SECRETARIO DO GOVERNO

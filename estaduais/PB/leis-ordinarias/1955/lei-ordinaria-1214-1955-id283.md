@@ -21,8 +21,8 @@ LEI N. 1.21/1, de 27 de junho Cria para o Estado a obrigação de parar ao Monte
 
 O Governador do Estado da Paraíba,: Paço saber que o Poder Legisletivo decreta e eu sanciono e seguinte Lei:
 
-**Art. 18** - 0 Estede assuniré : responsabilide- de do pagomento ao lontenio de Estado de Parofia, de caso construi da por essa Instituição, no sistema de con'ribuição rensal, quen- do o servidor público falecer antes de decorrido o período de co- rância estobelecido atualmente.
+**Art. 1º** - 0 Estede assuniré : responsabilide- de do pagomento ao lontenio de Estado de Parofia, de caso construi da por essa Instituição, no sistema de con'ribuição rensal, quen- do o servidor público falecer antes de decorrido o período de co- rância estobelecido atualmente.
 
-**Art. 20** - Revogam-se as disposições em contrá rio. Palácio de Govêrno do Estado da Paraíba, em João Possoa, 27 de junho de 1955, 678 da Proclamação da República. - t
+**Art. 2º** - Revogam-se as disposições em contrá rio. Palácio de Govêrno do Estado da Paraíba, em João Possoa, 27 de junho de 1955, 678 da Proclamação da República. - t
 
 Pa?licado no DIARTO OFICILL de 2n de lunhan. finio.

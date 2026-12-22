@@ -21,8 +21,8 @@ LEI N.° 4.476 junho Dá denominação a Grupo Escolar no Município de Nova Pal
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 18** - Fica denominado de GRUPO ESCOLAR JO SE JOAQUIM DE BARROS, o prédio construído pelo Estado no Tamanduá, em Nova Palmeira.
+**Art. 1º** - Fica denominado de GRUPO ESCOLAR JO SE JOAQUIM DE BARROS, o prédio construído pelo Estado no Tamanduá, em Nova Palmeira.
 
-**Art. 29** - Revogadas as disposições, esta Lei entrará em vigor na data de sua publicação. PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 28 de junho de 1983; 959 da Proclama - ção da República. LEITE BRAGA WILSON Governados JOSE JACKSON CARNEIRO DE CARVALHO Secretário da Educação e Cultura
+**Art. 2º** - Revogadas as disposições, esta Lei entrará em vigor na data de sua publicação. PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 28 de junho de 1983; 959 da Proclama - ção da República. LEITE BRAGA WILSON Governados JOSE JACKSON CARNEIRO DE CARVALHO Secretário da Educação e Cultura
 
 PUBLICADO NO D. OFICIAL . DESTA DATA Em \_ / 19

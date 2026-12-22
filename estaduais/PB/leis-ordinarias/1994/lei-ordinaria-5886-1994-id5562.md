@@ -23,7 +23,7 @@ CRIA o MUNICIpIO DE RETIRO E DETERMINA OUTRAS PROVIDgNCIAS.
 
 O GOVEHNADOR DO ESTADO DA PARAíBA: Faço sa ber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 10** - Fica criado o Município de Retiro, desmem brado do Município de Jacaraú, tendo por sede o povoado de igual nome, elevado à categoria de cidade.
+**Art. 1º** - Fica criado o Município de Retiro, desmem brado do Município de Jacaraú, tendo por sede o povoado de igual nome, elevado à categoria de cidade.
 
 **Parágrafo único** - O Município de Retiro tem os seguintes limites:
 
@@ -39,13 +39,13 @@ Engenho Sapucaia,
 
 IV - A Oeste, começando no marco nO 10, em Taumatá, já referido, prossegue pelos limites naturais, com o Município de Lagoa de Dentro até alcançar o Rio Pitomba, no ponto de partida.
 
-**Art. 20** - O Município de Retiro fica integrado a Comarca de Jacaraú.
+**Art. 2º** - O Município de Retiro fica integrado a Comarca de Jacaraú.
 
-**Art. 30** - A instalação do Município dar-se-á em 10 de janeiro, com a posse do Prefeito, Vice-Prefeito e Vereadores, eleitos em pleito direto e simultãneo com os demais municípios do País.
+**Art. 3º** - A instalação do Município dar-se-á em 10 de janeiro, com a posse do Prefeito, Vice-Prefeito e Vereadores, eleitos em pleito direto e simultãneo com os demais municípios do País.
 
-**Art. 40** - Esta Lei entra em vigor na data de sua publicação.
+**Art. 4º** - Esta Lei entra em vigor na data de sua publicação.
 
-**Art. 50** - Revogam-se as disposições em contrário.
+**Art. 5º** - Revogam-se as disposições em contrário.
 
 PALAcIO DO GOVERNO DO ESTADO DA PARAIBA, em João Pessoa, 29 de abril de 1994,1060 da Proclamação da República.
 

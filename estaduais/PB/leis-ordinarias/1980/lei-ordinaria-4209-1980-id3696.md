@@ -21,6 +21,6 @@ LEI N.° 4.209 , de 15 de de 19 80 dezembro Denomina rodovia estadual e dá outr
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 18** - Fica denominada de Rodovia "Presidente Epi tácio Pessoai, a estrada estadual PB-102, que liga o Municipio de Queimadas ao de Umbuzeiro.
+**Art. 1º** - Fica denominada de Rodovia "Presidente Epi tácio Pessoai, a estrada estadual PB-102, que liga o Municipio de Queimadas ao de Umbuzeiro.
 
 **Art. 2°** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pes soa, 15 de dezembro de 1980; 92° da Proclamação da República. leemisgen alas (Clóvis Bezerra Cavalcanti) GOVERNADOR EM EXERCICIO (José Silvino Sobrinho) SECRETÁRIO DOS TRANSPORTES E OBRAS

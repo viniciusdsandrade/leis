@@ -41,10 +41,10 @@ c) os Professores e Auxiliares de Ensino no desempen ho de atividades extracurri
 
 d) os Professôres e Auxiliares de Ensino portadores de Curso de Especialização, quando exercerem atividades correspondentes a essa especialização técnica.
 
-**Art. 59** - Dentro de vinte (20) dias, serão expedidas, a través de Decreto do Poder Executivo, as normas disciplinadoras e inter - pretativas, na prática, que forem julgadas necessárias pela Administraç a o para a completa execução desta Lei.
+**Art. 5º** - Dentro de vinte (20) dias, serão expedidas, a través de Decreto do Poder Executivo, as normas disciplinadoras e inter - pretativas, na prática, que forem julgadas necessárias pela Administraç a o para a completa execução desta Lei.
 
-**Art. 69** - A despesa decorrente desta Lei será coberta por dotações orçamentárias próprias, pelos recursos financeiros provenientes do Plano Nacional de Educação e Salário Educação, e, ainda por disponi bilidades outras à conta de créditos especiais ou extraordinários.
+**Art. 6º** - A despesa decorrente desta Lei será coberta por dotações orçamentárias próprias, pelos recursos financeiros provenientes do Plano Nacional de Educação e Salário Educação, e, ainda por disponi bilidades outras à conta de créditos especiais ou extraordinários.
 
-**Art. 79** - Revogadas as disposiços em contrário, a pre - sente Lei entrará em vigor a partir de 1º de janeiro de 1966.
+**Art. 7º** - Revogadas as disposiços em contrário, a pre - sente Lei entrará em vigor a partir de 1º de janeiro de 1966.
 
 GOVERNO DA PARAIBA Palácio do Governo do Estado da Paraíba, em Joção Peg soa, 18 de Janeiro de 1966; ano 78 da Proclamação da República.

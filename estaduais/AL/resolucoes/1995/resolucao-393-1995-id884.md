@@ -35,7 +35,7 @@ d) Elaborar o Relatória Anual da Coordenadoria.
 
 e) Organizar, controlar e manter um cadastro do pessoal que serve ao órgão, anotando as alterações e movimentações ocorri das •
 
-**Art. 52** - As despesas decorrentes da execução desta Resolução, correrão a conta de dotação própria do Orçamento Estadual.
+**Art. 5º** - As despesas decorrentes da execução desta Resolução, correrão a conta de dotação própria do Orçamento Estadual.
 
 **Art. 6º** - Esta Resolução entrará em vigor na data de sua publicação, revogadas as disposições em contrário. SALA DAS SESSÕES DA ASSEMBLEIA LEGISLATIVA DO ESTADO DE ALAGOAS, em Maceió, 30 de junho de 1995. ANTONIO ALBUQUEQUE
 

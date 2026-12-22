@@ -39,7 +39,7 @@ to b!!
 
 f1. 2. E.P. GABINETE CIVIL DO GOVERNADOR
 
-**Art. 40** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, João Pessoa, 17 de julho de 1980; 929 da Proclamação da República. janeirisM ( Tarcísio de Miranda Burity ) GOVERNADOR ( Ananias Pordeus Gadelha )
+**Art. 4º** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, João Pessoa, 17 de julho de 1980; 929 da Proclamação da República. janeirisM ( Tarcísio de Miranda Burity ) GOVERNADOR ( Ananias Pordeus Gadelha )
 
 VETO PARCIAL Volendo-ne do faculdade que me é outorgado pelo
 

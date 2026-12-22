@@ -21,7 +21,7 @@ LEI N° 3.429 de 19 de agosto de 1966 Abre crédito especial pa - ra fim que esp
 
 O GOVERNADOR DO ESTADO DA PARAÍBA, usando das a - tribuições que lhe confere o art. 33, da Constituição do Estado, combinado com o art. 5º, do Ato Institucional n° 2, de 27 de outubro de 1865 e com o art. 32, § 39 da Emenda Constitucional n° 1, de 22 de dezembro de 1965, sanciona e promulga a seguinte Lei:
 
-**Art. 19** - Fica o Poder Executivo Estadual autorizado a a - brir, à Secretaria das Finanças, o crédito especial de Cr$ 200.422.992 (duze tos milhões, quatrocentos e vinte e dois mil, novecentos e noventa e dois cruzeiros) destinado ao pagamento, no corrente exercício, de débitos do De - partamento dos Serviços Elétricos da Capital (DSEC) com a Companhia Hidro- -Elétrica do São Francisco (CHESF).
+**Art. 1º** - Fica o Poder Executivo Estadual autorizado a a - brir, à Secretaria das Finanças, o crédito especial de Cr$ 200.422.992 (duze tos milhões, quatrocentos e vinte e dois mil, novecentos e noventa e dois cruzeiros) destinado ao pagamento, no corrente exercício, de débitos do De - partamento dos Serviços Elétricos da Capital (DSEC) com a Companhia Hidro- -Elétrica do São Francisco (CHESF).
 
 **Art. 2º** - Esta lei entrará em vigor na data de sua publica - ção, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 19 de agosto de 1966; ano 789 da Proclamação da República.
 

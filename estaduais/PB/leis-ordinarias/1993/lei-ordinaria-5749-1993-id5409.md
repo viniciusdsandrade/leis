@@ -25,7 +25,7 @@ O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta 
 
 Art. lQ - Fica criada a Prefeitura do Centro Administrativo, integrante da estrutura organizacional básica da Secre taria da Administração.
 
-Art. 2Q - A Prefeitura do Centro Administrativo tem a seguinte estrutura organizacional básica:
+Art. 2º - A Prefeitura do Centro Administrativo tem a seguinte estrutura organizacional básica:
 
 I - Gabinete do Prefeito do Centro Administrativo;
 
@@ -35,9 +35,9 @@ III - Departamento Administrativo e Financeiro;
 
 IV - Departamento de Manutenção.
 
-Art. 3Q - Para os efeitos desta Lei, ficam criados no Serviço Civil da Administração Direta do Poder Executivo os car gos comissionados constantes do Anexo Onico a esta Lei.
+Art. 3º - Para os efeitos desta Lei, ficam criados no Serviço Civil da Administração Direta do Poder Executivo os car gos comissionados constantes do Anexo Onico a esta Lei.
 
-Art. 4Q - A Prefeitura do Centro Administrativo terá sua estrutura, competência dos órgãos e as atr" uições dos respectivos dirigentes definidas em Decreto.
+Art. 4º - A Prefeitura do Centro Administrativo terá sua estrutura, competência dos órgãos e as atr" uições dos respectivos dirigentes definidas em Decreto.
 
 CAE/nvs
 
@@ -49,9 +49,9 @@ t'c-;.\_j{) I 0.ii\_\_J i-,1'3 & D O GOVERNADO &\a!NET:C: cI vi L
 
 Art. SQ - Para ocorrer com as despesas oriundas desta Lei, fica o Chefe do Poder Executivo autorizado a abrir, no corrente exercício, crédito especial de até Cr$ 3.000.000.000,00 (três bilhões de cruzeiros).
 
-Art. 6Q - Esta Lei entra em vigor na data de sua publicação.
+Art. 6º - Esta Lei entra em vigor na data de sua publicação.
 
-Art. 7Q - Revogam-se as disposições em contrário.
+Art. 7º - Revogam-se as disposições em contrário.
 
 PALÃCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 09 de junho de 1993; lOSQ da Proclamação da República.
 

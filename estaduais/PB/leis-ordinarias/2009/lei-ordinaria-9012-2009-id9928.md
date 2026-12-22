@@ -29,7 +29,7 @@ O GOVERNADOR DO ESTADO DA PARAíBA:
 
 Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte lei:
 
-**Art. 10** Ficam, as Escolas da Rede Pública Estadual übrI9,]d,-1~ d comunicar, por escrito, em caráter preventivo, aos Juizados de Infância e ..;uventUd,:; Conselhos Tutelares e aos Pais, a ocorrência do excesso de faltas dos alunos regularmente dos matriculados nas Escolas do Ensino Fundamental e EnSino Moc1>l: antes que ultrapassem o limite permitido de vinte e cinco por cento de ausênCias
+**Art. 1º** Ficam, as Escolas da Rede Pública Estadual übrI9,]d,-1~ d comunicar, por escrito, em caráter preventivo, aos Juizados de Infância e ..;uventUd,:; Conselhos Tutelares e aos Pais, a ocorrência do excesso de faltas dos alunos regularmente dos matriculados nas Escolas do Ensino Fundamental e EnSino Moc1>l: antes que ultrapassem o limite permitido de vinte e cinco por cento de ausênCias
 
 **Parágrafo único** ~ A comunicação deverá ser feita quando for atingido o limite de vinte por cento de faltas.
 

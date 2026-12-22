@@ -29,7 +29,7 @@ Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei;
 
 **Art. 2º** - Entende-se por Sistema Unificado de Defesa Agropecuária o conjunto integrado de atividades técnico-administrativas e normativas de iniciativa do Poder Público Estadual que tem por finalidade a execução de tarefas de defesa animal e vegetal, a inspeção de produtos e derivados de origem animal e vegetal, a fiscalização de insumos agropecuários e a classificação dos produtos e derivados de origem animal e vegetal.
 
-**Art. 30** - São da competência do Estado da Paraíba, nos limites de sua área geográfica, .tessalvado os casos de competência Federal, dar cumprimento, através da Secretaria da Agricultura, Irrigação e Abastecimento, aos objetivos do Sistema Unifi~ de Dl!:fasa Agropecuária.
+**Art. 3º** - São da competência do Estado da Paraíba, nos limites de sua área geográfica, .tessalvado os casos de competência Federal, dar cumprimento, através da Secretaria da Agricultura, Irrigação e Abastecimento, aos objetivos do Sistema Unifi~ de Dl!:fasa Agropecuária.
 
 **§ 1°** - São c.Msiderados objetivos do Sistema Unificado de Defesa Agropecuária asssqprar:
 

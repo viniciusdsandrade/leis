@@ -25,7 +25,7 @@ Uispõe sobre a relocação de pessoas moradoras em áreas de risco no Estado da
 
 o PRESIDENTE DA ASSEMBLÉIA LEGISLATIVA DO ESTADO DA PARAÍBA Faz saber que a Assembléia Legislativa decreta, e eu, em razão da sanção tácita, nos termos do § 3° c/c o § 7° do art. 65, da Constituição Estadual, Promulgo a seguinte Lei:
 
-**Art. 10** Os projetos habitacionais construídos direta e indiretamente pelo Poder Executivo Estadual deverão reservar 10% (dez por cento) das suas unidades para ocupação de famílias oriw1das de áreas IDcali:r.adas nas beiras de rios, lagos, lagoas, em terrenos de baixa resistência à compressão, ou de encostas. quando consideradas em áreas de risco supervisionadas por órgão competente.
+**Art. 1º** Os projetos habitacionais construídos direta e indiretamente pelo Poder Executivo Estadual deverão reservar 10% (dez por cento) das suas unidades para ocupação de famílias oriw1das de áreas IDcali:r.adas nas beiras de rios, lagos, lagoas, em terrenos de baixa resistência à compressão, ou de encostas. quando consideradas em áreas de risco supervisionadas por órgão competente.
 
 **Parágrafo único.** O Poder Executivo deverá recuperar ambientalmente as áreas de risco desocupadas, com espécies nativas dos ecoss istemas locais.
 

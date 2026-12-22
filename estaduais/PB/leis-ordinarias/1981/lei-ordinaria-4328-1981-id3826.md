@@ -21,8 +21,8 @@ LEI N.° 4.328 dezembro Reconhece de Utilidade Pública a SOCIEDADE BENEFICENTE 
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 10** - Fica reconhecida de Ùtilidade Pública a SO CIEDADE BENEFICENTE BETEL, com sede e foro de Campina Grande/Paraíba, à rua Nereu Ramos nº 470.
+**Art. 1º** - Fica reconhecida de Ùtilidade Pública a SO CIEDADE BENEFICENTE BETEL, com sede e foro de Campina Grande/Paraíba, à rua Nereu Ramos nº 470.
 
-**Art. 29** - Esta Lei entrará em vigor na data de sua pu licação, revogadas as disposições em contrário. FALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pes- de 1981; 93º da Proclamação da Republica. soa, 14 de dezembro (Tarcisio de Miranda Burity) GOVERNADOR (Ananias Pordeus Gadelha) SECRETARIO DO INTERIOR E JUSTIÇA
+**Art. 2º** - Esta Lei entrará em vigor na data de sua pu licação, revogadas as disposições em contrário. FALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pes- de 1981; 93º da Proclamação da Republica. soa, 14 de dezembro (Tarcisio de Miranda Burity) GOVERNADOR (Ananias Pordeus Gadelha) SECRETARIO DO INTERIOR E JUSTIÇA
 
 PUBLICADO NO D. OFICIAL DESTA DATA Em / 8112 / 19.82 imedia

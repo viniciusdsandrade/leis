@@ -25,7 +25,7 @@ O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e
 
 **Art. 3º** - Estende-se aos servidores inativos de igual categoria os benefícios previstos na presente Lei.
 
-**Art. 49** - Esta Lei entrara em vigor a partir de 12 de fevereiro de 1983, revogadas as disposições em contrário. PALÁCIO DO GOVERNO DO ESTADO DA PARAIBA, João em Pessoa, 05 de novembro de 1982; 94º da Proclamação da Republica. CLÓVIS BEZERRA CAVALCANTI GOVERNADOR GIZELDA NAVARRO DUTRA Secretária da Educação e Cultura OSWALDO TRIGUEIRO DO VALLE Secretário da Administração MILTON DE SOUSA VENÂNCIO Secretário das Finanças
+**Art. 4º** - Esta Lei entrara em vigor a partir de 12 de fevereiro de 1983, revogadas as disposições em contrário. PALÁCIO DO GOVERNO DO ESTADO DA PARAIBA, João em Pessoa, 05 de novembro de 1982; 94º da Proclamação da Republica. CLÓVIS BEZERRA CAVALCANTI GOVERNADOR GIZELDA NAVARRO DUTRA Secretária da Educação e Cultura OSWALDO TRIGUEIRO DO VALLE Secretário da Administração MILTON DE SOUSA VENÂNCIO Secretário das Finanças
 
 PUBLICADO NO D. OFICIA! DESTA DATA Em 011L
 

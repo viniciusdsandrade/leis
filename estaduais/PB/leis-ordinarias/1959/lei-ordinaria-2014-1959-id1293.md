@@ -21,9 +21,9 @@ LEI N. 2.014 de 2 de Abril Autoriza o Poder Execu tivo a construir uma Cadeia P�
 
 O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta e eu sanci ono a seguinte Lei:
 
-**Art. 12** - Fica o Poder Executivo autorizado a constru ir na cidade de Pocinhos um prédio destinado à instalação da Cadia Pública.
+**Art. 1º** - Fica o Poder Executivo autorizado a constru ir na cidade de Pocinhos um prédio destinado à instalação da Cadia Pública.
 
-**Art. 28** - Para cumprimento do que dispõe o art. 12 - fica o Govêrno do Estado autorizado a abrir um crédito especial de Cr$ 300.000,00 (trezentos mil cruzeiros).
+**Art. 2º** - Para cumprimento do que dispõe o art. 12 - fica o Govêrno do Estado autorizado a abrir um crédito especial de Cr$ 300.000,00 (trezentos mil cruzeiros).
 
 Art. 3ª - A presente Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em JoaoPessoa 2 de Abril de 1959; 71ª da Proclamação da República. S20L
 

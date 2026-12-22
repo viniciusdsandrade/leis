@@ -21,7 +21,7 @@ LEI N. 2.333 de 14 de Agôsto Abre à Secretaria do Interi or e Segurança Públ
 
 O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta e cu sanciono a seguinte Lei:
 
-**Art. 19** - Fica aberto à Sccretaria do Interior e Segurança Publica, o crédito especial de (a) 230.000,00 (duzentos e oitenta mil cru zeiros) destinado a ocorrer a encargos de "Substituições", no vigente exercício.
+**Art. 1º** - Fica aberto à Sccretaria do Interior e Segurança Publica, o crédito especial de (a) 230.000,00 (duzentos e oitenta mil cru zeiros) destinado a ocorrer a encargos de "Substituições", no vigente exercício.
 
 Art. 2e - Esta lei entrará em vigor na data da sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, en João Pessoa, 14 de Agôsto de 1961, 72º da Proclanação da República.
 

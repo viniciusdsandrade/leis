@@ -21,7 +21,7 @@ LEI N. 1.190, de 2 de Abre, pela Secretaria das Fi- o credito especial de G nan�
 
 O Governador do Estado da Paraíba, Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 19** - Fica aberto, pela Secretaria das F1 nanças, o crédito especial de @ 300.000,00 (trezentos mil cruzei ros), destinado as despesas complementares das instalações do Aero Clube da Paraíba no seu novo campo localizado na praia do Bessa•
+**Art. 1º** - Fica aberto, pela Secretaria das F1 nanças, o crédito especial de @ 300.000,00 (trezentos mil cruzei ros), destinado as despesas complementares das instalações do Aero Clube da Paraíba no seu novo campo localizado na praia do Bessa•
 
 Art. 2g - Revogam-se as disposições em contrá r10. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 2 de abril de 1955, 670 da Proclamação da República. rit
 

@@ -21,7 +21,7 @@ Autoriza o Poder Executivo a contratar operação de crédito junto ao Banco Nac
 
 o GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta c cu sanciono a seguinte Lei:
 
-**Art. 10** Fica o Poder Executivo autorizado a contratar operação de crédito, mediante prestação de ga.rantia pela União, até o limite de R$ 287.334.000,00 (duzentos e oitenta e sete milhões e trezentos e trinta e quatro mil reais ), junto ao Banco Nacional de Desenvolvimento Econômico e Social- BNDES nos tennos da Lei Complementar 101, de 04 de maio de 2000; da Resolução do Conselho Monetário Nacional nO 3.794, de 06 de outubro de 2009 e das normas e condições fixadas pelo BNDES.
+**Art. 1º** Fica o Poder Executivo autorizado a contratar operação de crédito, mediante prestação de ga.rantia pela União, até o limite de R$ 287.334.000,00 (duzentos e oitenta e sete milhões e trezentos e trinta e quatro mil reais ), junto ao Banco Nacional de Desenvolvimento Econômico e Social- BNDES nos tennos da Lei Complementar 101, de 04 de maio de 2000; da Resolução do Conselho Monetário Nacional nO 3.794, de 06 de outubro de 2009 e das normas e condições fixadas pelo BNDES.
 
 Parágrafo Único - Os recursos decOlrentes da operação serão aplicados nas despesas de capital constantes do plano plurianual e dos orçamentos anuais do Estado.
 
@@ -33,7 +33,7 @@ Parágrafo Único - Os recursos decOlrentes da operação serão aplicados nas d
 
 do principal, juros e demais encargos decorrentes da operação de crédito autorizada por esta Lei.
 
-**Art. 50** Esta Lei entra em vigor na data de sua publicação.
+**Art. 5º** Esta Lei entra em vigor na data de sua publicação.
 
 **Art. 6°** Revogam-se as disposições em contrário.
 

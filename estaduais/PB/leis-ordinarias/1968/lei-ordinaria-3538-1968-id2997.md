@@ -21,8 +21,8 @@ LEI N.º 3.538, , de 20 de junho de 19 68 Da denominação a Grupo Escolar do ba
 
 O GOVERNADOR DO ESTADO DA PARAIBA I Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 10** - Fica denominado Crupo Escolar Cel. José Avelino d e Queiroga o estabelecimento de ensino primfrio recentenente inaugurado e localizado no Bairro dos "pereiros", da cidade de Pombal.
+**Art. 1º** - Fica denominado Crupo Escolar Cel. José Avelino d e Queiroga o estabelecimento de ensino primfrio recentenente inaugurado e localizado no Bairro dos "pereiros", da cidade de Pombal.
 
-**Art. 20** - Revogadas as disposições em contrário, esta lei en - trará en vigor na data de sua publicação. palácio do Govêro do Estado da Parafa, em João pessoa, 20 de junho de 1968; 800 da Proclanação da República.
+**Art. 2º** - Revogadas as disposições em contrário, esta lei en - trará en vigor na data de sua publicação. palácio do Govêro do Estado da Parafa, em João pessoa, 20 de junho de 1968; 800 da Proclanação da República.
 
 PUBLI DES - 68 Emale/ <8

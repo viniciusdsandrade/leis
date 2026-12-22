@@ -21,9 +21,9 @@ LEI N.° 2.773 , de 18 Janeiro Cria, no município de Antenor Navarro, o Distrit
 
 O GOVERNADOR DO ESTADO DA PARAIBA I Faço saber que o Poder Legislativo, decreta e eu sanciono a seguinte Lei:
 
-**Art. 18** - Fica criado, no município de Ante nor Navarro, o Distrito Judiciário de Pôço, com séde no povoado de igual nome, que é elevado à categoria de distrito.
+**Art. 1º** - Fica criado, no município de Ante nor Navarro, o Distrito Judiciário de Pôço, com séde no povoado de igual nome, que é elevado à categoria de distrito.
 
-**Art. 22** - O distrito de Pôço terá os seguin tes limites: Ao Sul, com o distrito de Antenor Navarro , servindo de limite a estrada carroçável que segue o Hotel " Brejo das Freiras", ao sítio "Cabaços"; Ao Leste, partindo do sítio "Cabaços" até o sítio "Fazenda Nova", respeitando-se a confrontação do Município de Viraúna; Ao Norte, dos limites do município de Uiraúna (Fazenda Nova) até o sítio "Cafundó"; Ao Oeste, com o distrito de Triunfo.
+**Art. 2º** - O distrito de Pôço terá os seguin tes limites: Ao Sul, com o distrito de Antenor Navarro , servindo de limite a estrada carroçável que segue o Hotel " Brejo das Freiras", ao sítio "Cabaços"; Ao Leste, partindo do sítio "Cabaços" até o sítio "Fazenda Nova", respeitando-se a confrontação do Município de Viraúna; Ao Norte, dos limites do município de Uiraúna (Fazenda Nova) até o sítio "Cafundó"; Ao Oeste, com o distrito de Triunfo.
 
 **Art. 3º** - Fica criado igualmente o Cartório do Registro Civil das Pessoas Naturais a instalar-se na séde do
 

@@ -29,9 +29,9 @@ O GOVERNADOR DO ESTADO DA PARAÍBA:
 
 Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 10** Fica reconhecida de Utilidade Pública a Associação dos Moradores do Conjunto Cidade Verde, localizada no Município de João Pessoa, neste Estado,
+**Art. 1º** Fica reconhecida de Utilidade Pública a Associação dos Moradores do Conjunto Cidade Verde, localizada no Município de João Pessoa, neste Estado,
 
-**Art. 20** Esta Lei entra em vIgor na data de SUa publicação,
+**Art. 2º** Esta Lei entra em vIgor na data de SUa publicação,
 
 PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 07 de abril , de 2011; 123" da Proclamação da República.
 

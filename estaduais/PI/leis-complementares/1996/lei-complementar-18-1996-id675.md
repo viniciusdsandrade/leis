@@ -19,9 +19,9 @@ LEI COMPLEMENTAR N°18 DE 21 DE JUNHO DE 199€ Dispõe sobre a criação de car
 
 O Governador do Estado do Piaui, FAÇO saber que a Assembléia Legislativa do Estado do Piauí estatui e eu sanciono a seguinte Lei:
 
-**Art. 19** - Ficam criados no Ministério Público do Estajo, no segundo grau de jurisdição, cinco (05) cargos de Procurador de Justiça.
+**Art. 1º** - Ficam criados no Ministério Público do Estajo, no segundo grau de jurisdição, cinco (05) cargos de Procurador de Justiça.
 
-**Art. 29** - As despesas decorrentes desta Lei correrão por conta das dotações orçamentárias do Ministério Público do Estado.
+**Art. 2º** - As despesas decorrentes desta Lei correrão por conta das dotações orçamentárias do Ministério Público do Estado.
 
 **Art. 3º** - Esta Lei entrará em vigor na data de sua publicação, revogando-se as disposições em contrário. PALACIO DE KARNAK, em Teresina (PI), 2l de JuulLO de 1996. Foram GOVERNADOR DO ESTADO
 
@@ -29,9 +29,9 @@ LE COMPLEMENTAR N°1B DE 21 DE JUNHO DE 199€ Dispõe sobre a criação de carg
 
 O Governador do Estado do Piaui, FAÇO saber que a Assembléia Legislativa do Estado do Piauí estatui e eu sanciono a seguinte Lei:
 
-**Art. 19** - Ficam criados no Ministério Público do Estajo, no segundo grau de jurisdição, cinco (05) cargos de Procurador de Justiça.
+**Art. 1º** - Ficam criados no Ministério Público do Estajo, no segundo grau de jurisdição, cinco (05) cargos de Procurador de Justiça.
 
-**Art. 29** - As despesas decorrentes desta Lei correrão por conta das dotações orçamentárias do Ministério Público do Estado.
+**Art. 2º** - As despesas decorrentes desta Lei correrão por conta das dotações orçamentárias do Ministério Público do Estado.
 
 **Art. 39** - Esta Lei entrará em vigor na data de sua publicação, revogando-se as disposições em contrário. PALÁCIO DE KARNAR, em Teresina (PI), 21 de Juulo de 1996. GOVERNADOR DO ESTADO
 

@@ -23,7 +23,7 @@ Altera o art. 58 da Lei nº 3.013, de 11.12.1969šŘŚę
 
 a seguinte Leix ¿promulge
 
-**Art. 19** - Fica alterado o art. 5º da Lei n° 3.013, de 11 de dezembro de
+**Art. 1º** - Fica alterado o art. 5º da Lei n° 3.013, de 11 de dezembro de
 
 No Padrão V - Servente "J' e Serviçal XI.
 
@@ -31,7 +31,7 @@ vo de O a 4.
 
 No Padrão IX - Tesoureiro, Conferente Auxiliar XXIV, Escreven
 
-**Art. 29** - Revogadas as disposições em contrário, a presente Lei-Delegada entrará em vigor na data de sua publicação. Teresina, 9 de Malço PALÁCIO DO GOVERNO DO ESTADO DO PIAUÍ,
+**Art. 2º** - Revogadas as disposições em contrário, a presente Lei-Delegada entrará em vigor na data de sua publicação. Teresina, 9 de Malço PALÁCIO DO GOVERNO DO ESTADO DO PIAUÍ,
 
 Paus pelin
 
@@ -51,10 +51,10 @@ ESTADO PLALY 55 de 09 de puano de 1971
 
 Altera o art. 5º da Lei nº 3.013, de
 
-**Art. 19** - Fica alterado o art. 52 da Lei nº 3.013, de 11 de dezembro de
+**Art. 1º** - Fica alterado o art. 52 da Lei nº 3.013, de 11 de dezembro de
 
 Oficial Adninistrativo de R a I, Subconferente,
 
-**Art. 29** - Revogadas as disposições em contrário, a presente Lei-Delegada
+**Art. 2º** - Revogadas as disposições em contrário, a presente Lei-Delegada
 
 2 рана audades

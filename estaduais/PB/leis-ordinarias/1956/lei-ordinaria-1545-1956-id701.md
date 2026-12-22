@@ -19,6 +19,6 @@ ESTADO DA PARAIBA ASSEMBLEIA LEGISLATIVA João Pessoa, Pb. LI NA 1,545, DE 12 DE
 
 O Presidente da Assembléia fas saber que o Poder La- ¿lalativo do Satado decreta e promulga a seguinte leis
 
-**Art. 18** - Pica o Govêrno do Estado autorizado a briz, pela Secretaria de Plação e Obras Públicas, o orédito esp clal de @ 200.000,00 (dusentos nil cruselros), destinado a custa- ar os serviços com a amplieção do tanque que serre de reservató rio dágua da cidade de Calçara.
+**Art. 1º** - Pica o Govêrno do Estado autorizado a briz, pela Secretaria de Plação e Obras Públicas, o orédito esp clal de @ 200.000,00 (dusentos nil cruselros), destinado a custa- ar os serviços com a amplieção do tanque que serre de reservató rio dágua da cidade de Calçara.
 
-**Art. 20** - Esta lo1 entrará en vigor, sa data de sua | blleação, rerogadas as disposições em contrário. Paço da Assembleia Legialativa do Satado da Paraí - ba, em 12 de outubro de 1956. Amin permanis de Lante PAESIDERTS 1ª SECRETÁRIO Estuma zunin 2ª SECRETÅRIO MAT• PUBLICADA NO DIARIO DA ASSEIBLEIA BEGISIATIVA DE 14-10-1956.
+**Art. 2º** - Esta lo1 entrará en vigor, sa data de sua | blleação, rerogadas as disposições em contrário. Paço da Assembleia Legialativa do Satado da Paraí - ba, em 12 de outubro de 1956. Amin permanis de Lante PAESIDERTS 1ª SECRETÁRIO Estuma zunin 2ª SECRETÅRIO MAT• PUBLICADA NO DIARIO DA ASSEIBLEIA BEGISIATIVA DE 14-10-1956.

@@ -21,9 +21,9 @@ LEI N° 153 DE 12 DE marcO DE 1982 Reorganiza a Secretaria de Saúde e dã outra
 
 O Governador do Estado do Piauí, no uso de suas atribuições legais, com fundamento no disposto no caput do Art. 21 da Constituição Estadual e na Resolução n° 143, de 22.01.82, da Assembléia Legislativa do Estado, faz promulgar a seguinte Lei-Delegada:
 
-**Art. 19** - A Secretaria de Saúde do Estado do Piauí - SESAPI, órgão da administração direta, tem por finalidade promover, proteger e recuperar a saúde da comunidade.
+**Art. 1º** - A Secretaria de Saúde do Estado do Piauí - SESAPI, órgão da administração direta, tem por finalidade promover, proteger e recuperar a saúde da comunidade.
 
-**Art. 29** - Compete à Secretaria de Saúde:
+**Art. 2º** - Compete à Secretaria de Saúde:
 
 I) formular a política do setor saúde do Estado, a ser apreciada pelo Conselho de Desenvolvimento Social; II) instituir, em caráter permanente, o planejamento integrado de saúde do Estado, articulando-o com plano federal de promoção, proteção e recuperação da saúde para a Região; organizar, implementar, executar, dirigir, III) programar, controlar, supervisionar e avaliar açoes destinadas a promoção, proteção e recuperação saúde; IV) integrar suas atividades no Sistema Nacional de Saúde e coordenar, mediante açoes intersetoriais e interinstitucionais, o Sistema Estadual de Saúde;
 
@@ -35,9 +35,9 @@ LEI N... Reorganiza a Secretaria de Saúde e dã outras providências. PUBLICADO
 
 O Governador do Estado do Piauí, no uso de suas atribuições legais, com fundamento no disposto no caput do Art. 21 da Constituição Estadual e na Resolução n° 143, de 22.01.82, da Assembléia Legislativa do Estado, faz promulgar a seguinte Lei-Delegada:
 
-**Art. 19** - A Secretaria de Saúde do Estado do Piauí - SESAPI, órgão da administração direta, tem por finalidade promover, proteger e recuperar a saúde da comunidade.
+**Art. 1º** - A Secretaria de Saúde do Estado do Piauí - SESAPI, órgão da administração direta, tem por finalidade promover, proteger e recuperar a saúde da comunidade.
 
-**Art. 29** - Compete à Secretaria de Saúde:
+**Art. 2º** - Compete à Secretaria de Saúde:
 
 I) formular a política do setor saúde do Estado, a ser apreciada pelo Conselho de Desenvolvimento Social; II) instituir, em caráter permanente, o planejamento integrado de Saúde do Estado, articulando-o com plano federal de promoção, proteção e recuperação da saúde para a Região; supervisionar e avaliar saude ; IV) integrar suas atividades no Sistema Nacional de Saúde e coordenar, mediante ações intersetoriais e interinstitucionais, o Sistema Estadual de Saúde;
 
@@ -45,9 +45,9 @@ V) criar e operar, com a colaboração dos órgãos federais, os serviços bási
 
 LEI N° 153 DE 12 DE marçO DE 1982 Reorganiza a Secretaria de Saúde e dã outras providências. PUBLICADO Diário Oficial n.° 4 f Data: 12,03182 аной Ass. do resperavai Piaui, Governador do Estado do no uso de suas atribuições legais, com fundamento no disposto no caput do Art. 21 da Constituição Estadual e na Resolução n° 143, de 22.01.82, da Assembléia legislativa do Estado, faz promulgar a seguinte Lei-Delegada:
 
-**Art. 19** - A Secretaria de Saúde do Estado do Piauí - SESAPI, órgão da administração direta, tem por finalidade promover, proteger e recuperar a da comunidade.
+**Art. 1º** - A Secretaria de Saúde do Estado do Piauí - SESAPI, órgão da administração direta, tem por finalidade promover, proteger e recuperar a da comunidade.
 
-**Art. 29** - Compete à Secretaria de Saúde:
+**Art. 2º** - Compete à Secretaria de Saúde:
 
 I) formular a política do setor saúde do Estado, a ser apreciada pelo Conselho de Desenvolvimento Social; II) instituir, em caráter permanente, o planejamento integrado de saúde do Estado, articulando-o com plano federal de promoção, proteção e recuperação da saúde para a Região; III) programa' ações destinadas à promoção, proteção e recuperação organizar, implementar, executar, dirigir, controlar, supervisionar e avaliar IV) integrar suas atividades no Sistema Nacional de Saude e coordenar nediante açoes intersetoriais e interinstitucionais, o Sistema Estadual de Saude
 
@@ -59,9 +59,9 @@ LEI N° 153 DE 12 DE marcO DE 1982 Reorganiza a Secretaria de Saúde e dã outra
 
 O Governador do Estado do Piauí, no uso de suas atribuições legais, com fundamento no disposto no caput do Art. 21 da Constituição Estadual e na Resolução n° 143, de 22.01.82, da Assembléia Legislativa do Estado, faz promulgar a seguinte Lei-Delegada:
 
-**Art. 19** - A Secretaria de Saúde do Estado do Piauí - SESAPI, órgão da administração direta, tem por finalidade promover, proteger e recuperar a saúde da comunidade.
+**Art. 1º** - A Secretaria de Saúde do Estado do Piauí - SESAPI, órgão da administração direta, tem por finalidade promover, proteger e recuperar a saúde da comunidade.
 
-**Art. 29** - Compete à Secretaria de Saúde:
+**Art. 2º** - Compete à Secretaria de Saúde:
 
 I) formular a política do setor saúde do Estado, a ser apreciada pelo Conselho de Desenvolvimento Social; II) instituir, em caráter permanente, o planejamento integrado de saúde do Estado, articulando-o com plano federal de promoção, proteção e recuperação da saúde para a Região; organizar, implementar, executar, dirigir, III) programar, controlar, supervisionar e avaliar açoes destinadas a promoção, proteção e recuperação saúde; IV) integrar suas atividades no Sistema Nacional de Saúde e coordenar, mediante açoes intersetoriais e interinstitucionais, o Sistema Estadual de Saúde;
 

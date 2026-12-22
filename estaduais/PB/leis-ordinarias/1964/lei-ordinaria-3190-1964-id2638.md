@@ -21,19 +21,19 @@ LEI N.° 3.190 , de 25 de AgÔsto de 196!! Reestrutura, na Polícia M1 tras prov
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 19** - O Quadro Auxiliar de Oficiais (Q.A.O.), cri ado pelo Decreto nº 1.147, de 18 de março de 1957, é constituído de Oficiais e Subalternos dos Corpos e Serviços da Polícia Militar com o efetivo de: 2 (dois) Capitães 5 (cinco) 19s Tenentes 15 (quinze) 20s Tenentes
+**Art. 1º** - O Quadro Auxiliar de Oficiais (Q.A.O.), cri ado pelo Decreto nº 1.147, de 18 de março de 1957, é constituído de Oficiais e Subalternos dos Corpos e Serviços da Polícia Militar com o efetivo de: 2 (dois) Capitães 5 (cinco) 19s Tenentes 15 (quinze) 20s Tenentes
 
 **Art. 2º** - Aos integrantes do Q.A.O. compete, em tempo de paz, o exercício das funções de Comissário de Polícia, dada a necessidade de ser confiada a Oficiais a direção do policiamento e manutenção da ordem, nas sedes dos municípios.
 
-**Art. 38** - Fica instituído, na Polícia M1l1tar do Estado, o Quadro de Oficiais Especialistas (Q.0.E.), com o seguinte efetivo: 3 (tres) Capitães 5 (cinco) 19s Tenentes 6 (seis) 2°s Tenentes
+**Art. 3º** - Fica instituído, na Polícia M1l1tar do Estado, o Quadro de Oficiais Especialistas (Q.0.E.), com o seguinte efetivo: 3 (tres) Capitães 5 (cinco) 19s Tenentes 6 (seis) 2°s Tenentes
 
-**Art. 40** - Serão classificados no Q.0.E. os Oficiais
+**Art. 4º** - Serão classificados no Q.0.E. os Oficiais
 
 - 2 - Especialistas, tais como Oficiais de Comunicações, Maestro de Música, Identificador, Chefe de Oficinas da Polícia Militar e outras es pecialidades previstas em Lei.
 
-**Art. 52** - O Q.A.O. é constituído, exclusivamente, d e 2ºs Tenentes, 1ls Tenentes e Capitães, cujo efetivo será composto dos antigos oficiais dessa categoria e dos demais oficiais promovidos sem curso de formação de Oficiais, oriundos de praças a contar da data da vigência desta Lei, devendo as vagas previstas ou resul- tantesdas promoções no Quadro, serem preenchidas com promoção d e Subtenentes e les Sargentos que satisfaçam às condições previstas neste regulamento.
+**Art. 5º** - O Q.A.O. é constituído, exclusivamente, d e 2ºs Tenentes, 1ls Tenentes e Capitães, cujo efetivo será composto dos antigos oficiais dessa categoria e dos demais oficiais promovidos sem curso de formação de Oficiais, oriundos de praças a contar da data da vigência desta Lei, devendo as vagas previstas ou resul- tantesdas promoções no Quadro, serem preenchidas com promoção d e Subtenentes e les Sargentos que satisfaçam às condições previstas neste regulamento.
 
-**Art. 62** - Os Oficiais do Q.A.O. e Q.0.E. são automati camente excluídos dos quadros da Arma ou do Serviço a que pertenciam, no momento da inclusão.
+**Art. 6º** - Os Oficiais do Q.A.O. e Q.0.E. são automati camente excluídos dos quadros da Arma ou do Serviço a que pertenciam, no momento da inclusão.
 
 **Art. 7º** - São condições para o ingresso:
 
@@ -63,9 +63,9 @@ b) ter conceito favorável emitido pelo Comando Ge - ral e ser indicado pela Com
 
 c) o interstício poderá ser reduzido, na falta absoluta de candidatos que o possuam, até o mínimo de um (1) ano.
 
-**Art. 80** - As promoções aos postos de 10 Tenente e de Capitão de Q.A.O. e do Q.0.E. serão feitas metade por merecimento e metade por antiguidade, por ato do Governador do Estado, mediante proposta do Comando Geral, de acôrdo com as respectivas indicações da Comissão de Promoções de Oficiais.
+**Art. 8º** - As promoções aos postos de 10 Tenente e de Capitão de Q.A.O. e do Q.0.E. serão feitas metade por merecimento e metade por antiguidade, por ato do Governador do Estado, mediante proposta do Comando Geral, de acôrdo com as respectivas indicações da Comissão de Promoções de Oficiais.
 
-**Art. 92** - Importam em alta recomendação à promoção, independente das exigências dêste regulamento, os atos de bravura.
+**Art. 9º** - Importam em alta recomendação à promoção, independente das exigências dêste regulamento, os atos de bravura.
 
 **Parágrafo único** - A bravura, quando em ato de serviço, determina a promoção ainda que o ato praticado tenha resultad o morte ou invalidez do militar.
 

@@ -21,8 +21,8 @@ LEI N1.099, de 29 de novembro de 1954 Autoriza abertura de credi to especial.
 
 O Governador do Estado da Paraíba, Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 12** - Fica o Chefe do Executivo Estadual autorizado a abrir o crédito especial, na importância de cento e vinte e nove mil, seiscentos e sessenta cruzeiros (€) 129.660,00), para o fim de promover a desapropriação dos terrenos loteados sob nes 9, 10 e 11 à Avenida Epitácio Pessoa, nesta Capital, de pro - priedade do Dr. Alberto San Juan.
+**Art. 1º** - Fica o Chefe do Executivo Estadual autorizado a abrir o crédito especial, na importância de cento e vinte e nove mil, seiscentos e sessenta cruzeiros (€) 129.660,00), para o fim de promover a desapropriação dos terrenos loteados sob nes 9, 10 e 11 à Avenida Epitácio Pessoa, nesta Capital, de pro - priedade do Dr. Alberto San Juan.
 
-**Art. 28** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, ?9 de novembro de 195½, 660 da Proclamação da Repú - blica• tomia De parare
+**Art. 2º** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, ?9 de novembro de 195½, 660 da Proclamação da Repú - blica• tomia De parare
 
 Publicado no DIÁRIO OFICIAL desta data. GABINETE CIVIL DO GOVERNADOR, 3.13.1954 blus SECRETÁRIO DO GOVÊRNO

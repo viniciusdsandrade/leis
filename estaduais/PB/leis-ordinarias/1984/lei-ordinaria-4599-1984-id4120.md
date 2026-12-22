@@ -21,10 +21,10 @@ LEI N.° 4.599 de 19 84 junho Reconhece de utilidade pú blica a Federação Par
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 18** -Fica reconhecida de utilidade pública, a FEDERAÇÃO PARAIBANA DE VOLEYBOLL, sociedade civil com sede e foro na Ci dade de João Pessoa deste Estado.
+**Art. 1º** -Fica reconhecida de utilidade pública, a FEDERAÇÃO PARAIBANA DE VOLEYBOLL, sociedade civil com sede e foro na Ci dade de João Pessoa deste Estado.
 
-**Art. 29** - Esta Lei entrara em vigor na data de sua publicação.
+**Art. 2º** - Esta Lei entrara em vigor na data de sua publicação.
 
-**Art. 38** - Revogam-se as disposições em contrário. PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 27 de junho de 1984; 969 da Proclamação da República. JOSE CARLOS DA SILVA JUNIOR GOVERMADOR EM EXERCICIO Iniz Silvio Ramalho Secretário do Interior e Justiça
+**Art. 3º** - Revogam-se as disposições em contrário. PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 27 de junho de 1984; 969 da Proclamação da República. JOSE CARLOS DA SILVA JUNIOR GOVERMADOR EM EXERCICIO Iniz Silvio Ramalho Secretário do Interior e Justiça
 
 PUBLICADO NO D. OFICIAL DESȚA DATA

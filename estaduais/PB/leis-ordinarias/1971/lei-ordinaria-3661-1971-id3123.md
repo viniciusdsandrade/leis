@@ -21,17 +21,17 @@ LEI N° 3.061 , de g de de 19 71 Eleva os vencimen tos dos Magistrados, dos mem 
 
 O GOVERNADOR DO ESTADO DA PARAIBA I Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 18** - Ficam elevados em 50% (cinquenta por cento) os atuais vencimentos dos Magistrados, dos membros do Ministério Público, dos Conselheiros, Procuradores e Auditores do Tribunal de Contas e dos membros da Procuradoria Geral do Estado, ativos e inativos, a partir de 18 de julho do corrente exercício.
+**Art. 1º** - Ficam elevados em 50% (cinquenta por cento) os atuais vencimentos dos Magistrados, dos membros do Ministério Público, dos Conselheiros, Procuradores e Auditores do Tribunal de Contas e dos membros da Procuradoria Geral do Estado, ativos e inativos, a partir de 18 de julho do corrente exercício.
 
-**Art. 22** - Os vencimentos referidos no artigo an terior serão majorados em 1ª de janeiro de 1972, à base de 25 (vin te e cinco por cento), calculada a majoração sôbre os valores vigen tes em 30 de junho de 1971, na forma estabelecida nos anexos I e II desta lei.
+**Art. 2º** - Os vencimentos referidos no artigo an terior serão majorados em 1ª de janeiro de 1972, à base de 25 (vin te e cinco por cento), calculada a majoração sôbre os valores vigen tes em 30 de junho de 1971, na forma estabelecida nos anexos I e II desta lei.
 
-**Art. 38** - Estendem-se aos Procuradores Autárqui cos, subordinados ao regime do Estatuto dos Funcionários Civís d o Estado, os benefícios de que tratam os artigos anteriores.
+**Art. 3º** - Estendem-se aos Procuradores Autárqui cos, subordinados ao regime do Estatuto dos Funcionários Civís d o Estado, os benefícios de que tratam os artigos anteriores.
 
-**Art. 42** - Fica o Poder Executivo autorizado a abrir crédito suplementar até a importância de Cr$ 1.700.000,00 ' (hum milhão, setecentos mil cruzeiros), para ocorrer às despêsas re sultantes desta Lei, no presente exercício.
+**Art. 4º** - Fica o Poder Executivo autorizado a abrir crédito suplementar até a importância de Cr$ 1.700.000,00 ' (hum milhão, setecentos mil cruzeiros), para ocorrer às despêsas re sultantes desta Lei, no presente exercício.
 
 .. 11 2 8 .......
 
-**Art. 52** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pos de 1971; 832 da Proclamação da Repúbli- ecônto 9 de soa, ca• Canaus
+**Art. 5º** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pos de 1971; 832 da Proclamação da Repúbli- ecônto 9 de soa, ca• Canaus
 
 partir de 01/01/72 2.800,00 2.450,00 1.750,00 2.100,00 VAIORES
 

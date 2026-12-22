@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 599, de 19 de dezembro de 1994
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 GOVERNO DO ESTADO DE RONDÔNIA
 
 LEI NQ 599 , DE 19 DE DEZEMBRO DE 1994.
@@ -21,9 +23,9 @@ Modifica e acrescenta disposi tivos à Lei nQ 473, de 12 de a b r i l de 1993.
 
 0 GOVERNADOR DO ESTADO DE RONDÔNIA, fa ço saber que a Assembléia Legislativa decreta e eu sanciono a seguinte Lei:
 
-Art. 1Q - 0 artigo 6° da Lei nQ 473, de 12 de abril de 1993, passa a vigorar com a seguinte redação: "Art. 69 - As atribuições e o funciona mento dos órgãos, referidos nos estatutos da Fundação, os quais serão aprovados por decreto do Governador do Estado."
+Art. 1º - 0 artigo 6° da Lei nQ 473, de 12 de abril de 1993, passa a vigorar com a seguinte redação: "Art. 69 - As atribuições e o funciona mento dos órgãos, referidos nos estatutos da Fundação, os quais serão aprovados por decreto do Governador do Estado."
 
-**Art. 29** - Fica acrescido após o ar ti tigo 89, da Lei n9 473, o seguinte artigo: "Art. 99-o patrimônio da Fundação He meron será constituído:
+**Art. 2º** - Fica acrescido após o ar ti tigo 89, da Lei n9 473, o seguinte artigo: "Art. 99-o patrimônio da Fundação He meron será constituído:
 
 1 - por todos os bens móveis que se en contram localizados no HEMERON, incluído os pertences e acer vos;
 
@@ -41,13 +43,13 @@ v,-
 
 GOVERNO DO ESTADO DÉ RONDÔNIA
 
-**Art. 39** - Os artigos 99, 10 e 11, da
+**Art. 3º** - Os artigos 99, 10 e 11, da
 
 Lei n9 473, de 12 de abril de 1993, passam a ser artigos 10, 11 e 12.
 
-**Art. 49** - Esta Lei entra em vigor na data de sua publicação.
+**Art. 4º** - Esta Lei entra em vigor na data de sua publicação.
 
-**Art. 59** - Revogam-se as disposições em contrário.
+**Art. 5º** - Revogam-se as disposições em contrário.
 
 Palácio do Governo do Estado de Rondo nia, em 19 de dezembro de 1994L 1069 da República.
 

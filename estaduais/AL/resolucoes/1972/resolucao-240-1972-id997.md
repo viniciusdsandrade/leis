@@ -19,6 +19,6 @@ ESTADO DE ALAGOAS ASSEMBLÉIA LEGISLATIVA ESTADUAL RESOLUÇÃO n240 de setembro 
 
 O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA FAZ SABER QUE O PODER LEGISLATIVO decreta e promulga a seguinte resolução:
 
-**Art. 19** - Ficam concedidos trinta (30) dias de licença para tratamento de saúdo ao Deputado José Lúcio.
+**Art. 1º** - Ficam concedidos trinta (30) dias de licença para tratamento de saúdo ao Deputado José Lúcio.
 
-**Art. 28** • Esta Resolução entrará em vigor na data de sua publicação, revogadas as disposições em contrá - rio. SALA DA SESSÕES DA ASSEMBLÉIA LEGISLATIVA ESTA DUAL, em Maceió, 22 de setembro de 1972. Presidente Publicada na Secretaria da Assembléia Legislativa Estadual, em Naceió, 22 de setembro de 1972. Сосно півнію Diretor en exercfcio MC .
+**Art. 2º** • Esta Resolução entrará em vigor na data de sua publicação, revogadas as disposições em contrá - rio. SALA DA SESSÕES DA ASSEMBLÉIA LEGISLATIVA ESTA DUAL, em Maceió, 22 de setembro de 1972. Presidente Publicada na Secretaria da Assembléia Legislativa Estadual, em Naceió, 22 de setembro de 1972. Сосно півнію Diretor en exercfcio MC .

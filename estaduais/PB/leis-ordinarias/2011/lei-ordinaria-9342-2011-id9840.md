@@ -25,9 +25,9 @@ O GOVERNADOR DO ESTADO DA PARAÍBA:
 
 Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 10** Fica o Governador do Estado autorizado a efetivar remanejamento de dotações orçamentárias até o valor de R$ 9.783.400,00 (nove milhões setecentos e oitenta e três mil e quatrocentos reais), para suplementar as dotações consignadas no Anexo I desta Lei, procedendo-se ao remanejamento, por anulação, dentro do mesmo Órgão, no valor e rubrica indicados no Anexo rI desta Lei.
+**Art. 1º** Fica o Governador do Estado autorizado a efetivar remanejamento de dotações orçamentárias até o valor de R$ 9.783.400,00 (nove milhões setecentos e oitenta e três mil e quatrocentos reais), para suplementar as dotações consignadas no Anexo I desta Lei, procedendo-se ao remanejamento, por anulação, dentro do mesmo Órgão, no valor e rubrica indicados no Anexo rI desta Lei.
 
-**Art. 20** Esta Lei entra em vigor na data de sua publicação.
+**Art. 2º** Esta Lei entra em vigor na data de sua publicação.
 
 PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 30 de março , de 2011; 1230 da Proclamação da República.
 

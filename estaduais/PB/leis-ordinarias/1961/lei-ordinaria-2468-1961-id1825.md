@@ -21,8 +21,8 @@ LEI N. 2.468 de 12 de Vutubro de 19 61 Autoriza o Governo do Esta do a elevar a 
 
 O Governador do Estado da Paralba: Faço saber que o Poder Legislativo decreta e eu san ciono a seguinte Lei:
 
-**Art. 12** - Fica o Govêrno do Estado autorizado a ele var para ($ 150.000,00 (cento e cinquenta mil cruzeiros) anuais, a subvenção concedida pela Lei n° 1.209, de 13 de abril de 1955, à Sociedade de Medicina e Cirurgia da Paraíba.
+**Art. 1º** - Fica o Govêrno do Estado autorizado a ele var para ($ 150.000,00 (cento e cinquenta mil cruzeiros) anuais, a subvenção concedida pela Lei n° 1.209, de 13 de abril de 1955, à Sociedade de Medicina e Cirurgia da Paraíba.
 
-**Art. 28** - É o Govêrno do Estado autorizado a abrir no corrente exercício, crédito especial necessário ao cumpri - mento desta lei, que vigorará a partir da data de sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 12de outubro de 1961; 72º da Proclamação de República. prol
+**Art. 2º** - É o Govêrno do Estado autorizado a abrir no corrente exercício, crédito especial necessário ao cumpri - mento desta lei, que vigorará a partir da data de sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 12de outubro de 1961; 72º da Proclamação de República. prol
 
 1.0 ! Im 17 10/ 6șŚ Repe Em :

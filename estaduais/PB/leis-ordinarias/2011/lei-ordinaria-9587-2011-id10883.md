@@ -27,7 +27,7 @@ O GOVERNADOR DO ESTADO DA PARAÍBA:
 
 Faço saber que o Poder Legislativo decreta e eu sal1dono a seguinte Lei:
 
-**Art. 10** O vencimento do cargo de Assessor de Juízo do Primeiro Grau, símbolo PJ·SFJ·300, é o fixado no anexo único desta LeJ
+**Art. 1º** O vencimento do cargo de Assessor de Juízo do Primeiro Grau, símbolo PJ·SFJ·300, é o fixado no anexo único desta LeJ
 
 **Art. 2** ° As despesas decorrentes da implementação desta Lei correrão à conta de recursos orçamentários próprios do Poder JudJciário.
 

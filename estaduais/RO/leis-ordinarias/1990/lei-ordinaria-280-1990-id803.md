@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 280, de 30 de abril de 1990
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 S ' GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
 
 LEI NQ 280 de 30 de abril de 1.990
@@ -31,7 +33,7 @@ O GOVERNADOR DO ESTADO DE RONDÔNIA, faço saber que
 
 a Assembléia Legislativa decreta e eu sanciono a seguinte Lei:
 
-Art. 1Q - Os Grupos Ocupacionais de Nível Superior,
+Art. 1º - Os Grupos Ocupacionais de Nível Superior,
 
 Nível Intermediário e de Nível Auxiliar, dispostos, respectivamen
 
@@ -41,7 +43,7 @@ te, nos Anexos II ,111 e IV, da Lei n° 76, de 3 de dezembro de
 
 Lei.
 
-**Art. 29** - VETADO.
+**Art. 2º** - VETADO.
 
 **Parágrafo único** - VETADO .
 
@@ -97,15 +99,15 @@ nas diversas categorias funcionais far-se-á na forma do Anexo
 
 VI, desta Lei.
 
-Art. 7Q - VETADO .
+Art. 7º - VETADO .
 
 § 1Q - VETADO .
 
 **§ 29** - VETADO .
 
-**Art. 89** - VETADO .
+**Art. 8º** - VETADO .
 
-**Art. 99** - Esta Lei entra em vigor na data de
+**Art. 9º** - Esta Lei entra em vigor na data de
 
 sua publicação, retroagindo seus efeitos financeiros a partir
 

@@ -21,11 +21,11 @@ LEI N.° 3.692 , de 10 de de 19 72 julho Autoriza o Poder Executivo a contrair e
 
 O GOVERNADOR DO ESTADO DA PARAIBA I Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 12** - Fica o Poder Executivo autorizado a contra ir empréstimo até o valor de Cr$ 701.290,00 (setecentos e hum mil, duzentos e noventa cruzeiros), dentro do esquema operacional de aplicação dos recursos do programa de Formação do Patrimônio do Servidor Publico (PASEP), instituido pela Lei Complementar n° 8, d e 03.12.1970, regulamentada pela Resolução n° 183, de 27.04.1971, do Conselho Monetário Nacional, e de que é administrador o Banco d o Brasil S/A.
+**Art. 1º** - Fica o Poder Executivo autorizado a contra ir empréstimo até o valor de Cr$ 701.290,00 (setecentos e hum mil, duzentos e noventa cruzeiros), dentro do esquema operacional de aplicação dos recursos do programa de Formação do Patrimônio do Servidor Publico (PASEP), instituido pela Lei Complementar n° 8, d e 03.12.1970, regulamentada pela Resolução n° 183, de 27.04.1971, do Conselho Monetário Nacional, e de que é administrador o Banco d o Brasil S/A.
 
-**Art. 22** - O empréstimo se destinará à aquisição d e tratores e equipamentos agrícolas para a Secretaria da Agricultura, Indústria e Comércio e o Governador do Estado poderá assinar com o Banco do Brasil S/A o contrato que for necessário à obtenção do empréstimo, com as cláusulas adotadas por aquele estabelecimento bancário, e mais as que forem permitidas ou exigidas pelo Conselho Mo netário Nacional, para as operações de que se trata, inolusive correção monetária e juros.
+**Art. 2º** - O empréstimo se destinará à aquisição d e tratores e equipamentos agrícolas para a Secretaria da Agricultura, Indústria e Comércio e o Governador do Estado poderá assinar com o Banco do Brasil S/A o contrato que for necessário à obtenção do empréstimo, com as cláusulas adotadas por aquele estabelecimento bancário, e mais as que forem permitidas ou exigidas pelo Conselho Mo netário Nacional, para as operações de que se trata, inolusive correção monetária e juros.
 
-**Art. 38** - Fica o Poder Executivo autorizado, também, a dar as seguintes garantias, para cobertura do empréstimo:
+**Art. 3º** - Fica o Poder Executivo autorizado, também, a dar as seguintes garantias, para cobertura do empréstimo:
 
 a) alienação fiduciária em rarantia dos bens finan -
 

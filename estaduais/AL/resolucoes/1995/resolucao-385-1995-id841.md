@@ -19,13 +19,13 @@ N.O. ESTADO DE ALAGOAS ASSEMBLEIA LEGISLATIVA ESTADUAL de 19 95: de 16 de janeir
 
 O Presidente da ASSEMBLEIA LEGISLATIVA faz saber que o Poder Legislativo decreta e promulga a seguinte resolução:
 
-**Art. 12** - A introdução no Orçamento do Estado de emendas de subvenções às entidades consideradas de utilidade pública, de acordo com a Lei Nº 5.355 de 23 de junho de 1992, só serão aceitas para aquelas entidades que forem APROVADAS pelo e INCLUIDAS no RECADASTRAMENTO ANUAL a ser realizado pela 8ª COMISSÃO DE FIS CALIZAÇÃO E CONTROLE DA ASSEMBLEIA LEGISLATIVA.
+**Art. 1º** - A introdução no Orçamento do Estado de emendas de subvenções às entidades consideradas de utilidade pública, de acordo com a Lei Nº 5.355 de 23 de junho de 1992, só serão aceitas para aquelas entidades que forem APROVADAS pelo e INCLUIDAS no RECADASTRAMENTO ANUAL a ser realizado pela 8ª COMISSÃO DE FIS CALIZAÇÃO E CONTROLE DA ASSEMBLEIA LEGISLATIVA.
 
 **Art. 2º** - O Recadastramento mencionado no artigo 1º desta Resolução deverá se realizar de lº de julho a 30 de setembro de cada ano, observando-se normas e procedimentos que serão adotadas pela referida COMISSÃO através de questionários e outros documentos contábeis e comprovantes das atividades desenvolvidas.
 
 **Art. 3º** - As entidades de utilidade pública que venham a ser beneficiadas de subvenções oriundas de emendas do Poder Legislativo ao Orçamento do Estado ficam obrigadas a enviar a Assembléia Legislativa até o dia 30 de junho de cada ano, o balanço financeiro e uma específica prestação de contas das referidas subvenções recebidas no ano precedente.
 
-**Art. 49** - O não cumprimento do que estabelece o ARTIGO 3º desta Resolução descredencia a entidade de utilidade pública a receber qualquer subvenção através de Emenda do Poder Legislativo ao Orçamento do Estado até que seja cumprido o que determina o referido ARTIGO 3º.
+**Art. 4º** - O não cumprimento do que estabelece o ARTIGO 3º desta Resolução descredencia a entidade de utilidade pública a receber qualquer subvenção através de Emenda do Poder Legislativo ao Orçamento do Estado até que seja cumprido o que determina o referido ARTIGO 3º.
 
 **Art. 5º** - As entidades devidamente registradas no primei ro Recadastramento a ser realizado de 1º de julho a 30 de setembro de 1994 terão seus registros válidos por um período de três
 

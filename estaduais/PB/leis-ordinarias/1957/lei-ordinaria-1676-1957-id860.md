@@ -23,7 +23,7 @@ O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta 
 
 **Art. 1º** - Fica o Poder Executivo autorizado a construir um prédio, na vila do Prata, do município de Monteiro, destinado a um pôsto de Saude.
 
-**Art. 29** - Para atender às despesas da presente Lei, fica o Govêrno do Estado autorizado a abrir o crédito de @ 100.000,00 (cem mi]. cruzeiros).
+**Art. 2º** - Para atender às despesas da presente Lei, fica o Govêrno do Estado autorizado a abrir o crédito de @ 100.000,00 (cem mi]. cruzeiros).
 
 **Art. 3º** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 20 de março de 1957, 690 da Proclamação da Repúbl1 ca• Kario Aitrina
 

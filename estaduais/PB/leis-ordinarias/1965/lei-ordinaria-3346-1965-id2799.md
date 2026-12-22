@@ -23,7 +23,7 @@ O GOVERNADOR DO ESTADO DA PARAIBA I Faço saber que o Poder Legislativo decreta 
 
 Art. 1e - Fica criado o quadro Especial da Rádio Ta bajara, R.T.P. constituido dos cargos isolados, de provimento efetivo, classificados na forma do Anexo II, observada quanto ao nível de retribuição respectivo, a escala especial de símbolos e va lores mensais, constantes do Anexo I. Parárrafo único - Os Anexos I e II, a que alude éste artigo, ficam fazendo parte integrante da presente Lei.
 
-**Art. 20** - O atual cargo de direção intermediária,iso lado, de provimento em comissão de Diretor da Radio Tabajara, tam bém incluido no quadro Especial ora criado, passa a ser classifica do no símbolo CD-3.
+**Art. 2º** - O atual cargo de direção intermediária,iso lado, de provimento em comissão de Diretor da Radio Tabajara, tam bém incluido no quadro Especial ora criado, passa a ser classifica do no símbolo CD-3.
 
 **Art. 30** - A Rádio Tabajara da Paraíba, incluida na categoria de órgão departamental, passa a ter subordinação adminis trativa geral, diretamente, à Chefia do Poder Executivo, embora con tinui, tècnicamente, vinculada à Secretaria de Educação e Cultura. Paragrafo único - E assegurada, na execução dêste ar tigo, a indispensável delimitarão de autoridade e definição de ob
 
@@ -43,15 +43,15 @@ Art. 5e - Para efeito de revisão de proventos, assegu rada em virtude da Lei no
 
 **Parágrafo único** - quando o cargo ou função em que foi o servidor aposentado, não tiver correspondência exata na classificação ora estabelecida (Anexo II), a apostila será feita mediante certidão fornecida pela Direção da Rádio Tabajara, de que constem, especìficamente, as atribuições do servidor ao tempo da aposentadoria, para efeito de verificação da equivalência do cargo ou função, levando-se aí, em linha de conta a similaridade ou a conexidade de tais atribuições.
 
-**Art. 60** - O Diretor da RTP poderá propor a admissão sob regime de contrato, de servidores para o desempenho de funções relacionadas com o setor artistico, tais como: Regente,Sub- regente, Músico, Cantor, Locutor, Técnico e outras assemelhadas.
+**Art. 6º** - O Diretor da RTP poderá propor a admissão sob regime de contrato, de servidores para o desempenho de funções relacionadas com o setor artistico, tais como: Regente,Sub- regente, Músico, Cantor, Locutor, Técnico e outras assemelhadas.
 
-**Art. 70** - Para atender a encargos de chefia auxiliar, e outros de natureza burocrática, artística e cultural, decorrentes das exigências e peculiaridades do serviço, não previstos, explicitamente, na presente Lei, a Diretão da R.I.P. poderá conceder à conta dos recursos próprios da emissora, gratificarão especial ao servidor designado para o respectivo desempenho.
+**Art. 7º** - Para atender a encargos de chefia auxiliar, e outros de natureza burocrática, artística e cultural, decorrentes das exigências e peculiaridades do serviço, não previstos, explicitamente, na presente Lei, a Diretão da R.I.P. poderá conceder à conta dos recursos próprios da emissora, gratificarão especial ao servidor designado para o respectivo desempenho.
 
 **Parágrafo único** - A gratificação a que se refere ês te artigo, não ultrapassará, em qualquer hipótese, os valores men sais dos símbolos instituidos (Anexo I), conforme cada caso con - creto•
 
-**Art. 82** - Fica autorizado o Chefe do Poder Executivo a abrir crédito especial até à quantia de f) 89.000.000 (oitenta e nove milhões de cruzeiros)•
+**Art. 8º** - Fica autorizado o Chefe do Poder Executivo a abrir crédito especial até à quantia de f) 89.000.000 (oitenta e nove milhões de cruzeiros)•
 
-**Art. 99** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário.
+**Art. 9º** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário.
 
 - 4 Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 21 de Junho de 1965; ano 770 da Proclamação da República. Sadis prane \_H L
 

@@ -23,7 +23,7 @@ O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta 
 
 **Art. 1º** - Fica o Poder Executivo autorizado a elevar para (. 8.000,00 (oito mil cruzeiros) mensais, a pensão concedida pela Lei nº 2.204, de 26 de Novembro de 1959, aos filhos menores do ex-deputado Fran - cisco Barreto Sobrinho.
 
-**Art. 29** - Pora ocorrer as despesas com a execução da presente Lei, fica igualmente o Chefe do Poder Executivo autorizado a abrir o crédi to especial necessário.
+**Art. 2º** - Pora ocorrer as despesas com a execução da presente Lei, fica igualmente o Chefe do Poder Executivo autorizado a abrir o crédi to especial necessário.
 
 **Art. 3º** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Jessoa, 12 de Cutubro de 1961; 72º da Proclamação de República.. ......
 

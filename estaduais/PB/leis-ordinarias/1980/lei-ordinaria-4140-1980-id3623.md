@@ -25,10 +25,10 @@ O Governador do Estado da Paraíba : Faço saber que nos têrmos do art. 60, inc
 
 **Art. 2º** - O preço da transferência do imóvel para a PB-TUR e de Cr$ 45.000,00 (quarenta e cinco mil cruzeiros) e serã pago em ações de emissão da empresa adquirente, que passarão a integrar o patrimônio do Estado. do Patrimônio e
 
-**Art. 30** - A Diretoria Adjunta Material e à Procuradoria do Domínio do Estado, órgãos da Secretaria de Administração, compete a elaboração dos atos necessários à efetivação da transação de que trata esta Lei.
+**Art. 3º** - A Diretoria Adjunta Material e à Procuradoria do Domínio do Estado, órgãos da Secretaria de Administração, compete a elaboração dos atos necessários à efetivação da transação de que trata esta Lei.
 
 28.€ ESTA DATA 241 04 1050 Sudo - 260
 
 2 .
 
-**Art. 49** - Revogadas as disposições em contrá rio, esta Lei entrara em vigor na data de sua publicação. PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 22 de abril de 1980; 929 da Proclamação da República. TARCTIO DE ATANDA BURITY Marcos Ubfratan Guedes Pergira Ananias Pordeus Gadelhe
+**Art. 4º** - Revogadas as disposições em contrá rio, esta Lei entrara em vigor na data de sua publicação. PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 22 de abril de 1980; 929 da Proclamação da República. TARCTIO DE ATANDA BURITY Marcos Ubfratan Guedes Pergira Ananias Pordeus Gadelhe

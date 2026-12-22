@@ -27,9 +27,9 @@ Reconhece de Utilidade Pública a Cruza- da Comunitária do Conjunto Castelo Bra
 
 O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 10** - Fica reconhecida de Utilidade Pública a Cruza- da Comunitária do Conjunto Castelo Branco III e dá outras providências .
+**Art. 1º** - Fica reconhecida de Utilidade Pública a Cruza- da Comunitária do Conjunto Castelo Branco III e dá outras providências .
 
-**Art. 20** - Esta lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário.
+**Art. 2º** - Esta lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário.
 
 PALÃCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 17 de julho de 1990; 1020 da Proclamação da República.
 

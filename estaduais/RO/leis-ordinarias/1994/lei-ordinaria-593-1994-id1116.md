@@ -23,7 +23,7 @@ Autoriza o Poder Executivo a conceder direito real de uso, e dá outras providê
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA, faço saber que a Assembléia Legislativa decreta e eu sanciono a seguinte Lei:
 
-**Art. 10** - Fica o Poder Executivo auto rizado a conceder direito real de uso à Prefeitura Municipal de Ji-Paraná, da benfeitoria do próprio, localizada no setor 06,73 (J.P. 01), lote 03, quadra 1013-A Rua José Paranaguá, cuja fina lidade é a instalação da Associação de Pais e Amigos dos Excepcio nais-APAE, de Ji-Paraná. userá
+**Art. 1º** - Fica o Poder Executivo auto rizado a conceder direito real de uso à Prefeitura Municipal de Ji-Paraná, da benfeitoria do próprio, localizada no setor 06,73 (J.P. 01), lote 03, quadra 1013-A Rua José Paranaguá, cuja fina lidade é a instalação da Associação de Pais e Amigos dos Excepcio nais-APAE, de Ji-Paraná. userá
 
 **Parágrafo único** - A concessão efetuada sob condição de ser a referida benfeitoria, utilizada exclusivamente ao que propõe o Executivo Estadual.
 

@@ -25,7 +25,7 @@ O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta 
 
 Art. lQ - Os cargos efetivos do quadro de Servidores Auxiliares do Ministério Público passam a ser os constantes dos anexos I, II e III e respectivas tabelas da presente Lei.
 
-Art. 2Q - Incumb e aos titulares dos cargos referidos no anexo I:
+Art. 2º - Incumb e aos titulares dos cargos referidos no anexo I:
 
 a) genericamente: manter relativa interação de sua área específica com os objetivos da Instituição Ministerial;
 
@@ -67,7 +67,7 @@ a) genericamente: manter-se em sintonia com o tipo de serviço inerente a Instit
 
 b) especificamente: atender ao serviço de apoio ele mentar com vista à perfeita atuação dos Órgãos da Instituição Ministerial.
 
-**Art. 30** - Ficam extin tos do quad ro de Serv idore s Au xiliares do Ministério Público os cargos de prov imento efetivo a que alude o anexo II da Lei no 5.240, de 24.01.90 , e os dos anex os IV e V, da Lei no 5.366, de 21.01.91.
+**Art. 3º** - Ficam extin tos do quad ro de Serv idore s Au xiliares do Ministério Público os cargos de prov imento efetivo a que alude o anexo II da Lei no 5.240, de 24.01.90 , e os dos anex os IV e V, da Lei no 5.366, de 21.01.91.
 
 § lo - Os titulares dos cargos efetivos ora extin - tos passarão a ocupar os cargos efetivos criados por esta Lei, na seguinte correspondência de Códigos e quantitat ivos : Carg os Exti ntos (NO) Carg os Criad os (No) 1. STC- 301 a STC- 312=6 0 (sess enta) 1. SATI -301= 60 (sess enta) 2. STAE -401 e STAE -402= 05 (cinc o) 2. SAAE -401= 05 (cinc o) 3. SEA- 501 e SAS- 600=4 5 (qua renta e 3. SAA I-501 /II=4 5 (quar en cinco ) ta e cinco ) 4. SEA- 502=1 5 (quin ze) 4. SAA I-501 /I=lS (quin ze) 5. SEA- 503=0 4 (qua tro) s. SAA I-502 /II=0 4 (quatro) 6. SEA- 504=0 9 (nove ) 6. SAA I-502 /I=09 (nove ) 7. SEA- 505=3 1 (trin ta e um) 7. SAAI-503•~t<into e um)
 
@@ -77,7 +77,7 @@ b) especificamente: atender ao serviço de apoio ele mentar com vista à perfeit
 
 40 - A mudança do servidor para os novos § cargo s não implica em mudança da classe em a qual atualmente se encon tra.
 
-**Art. 40** - Fica mantid o o dispo sto no art. 30, da Lei no 5.240 , de 24.01 .90, substi tuindo -se os grupos ocupa cionai s ali constantes pelos grupos ocupacionais referidos nos anexos I, II e III desta Lei.
+**Art. 4º** - Fica mantid o o dispo sto no art. 30, da Lei no 5.240 , de 24.01 .90, substi tuindo -se os grupos ocupa cionai s ali constantes pelos grupos ocupacionais referidos nos anexos I, II e III desta Lei.
 
 **Art. 50** - O art. 20 da Lei no 5.241 , de 24 de janeiro de 1990 passa a vigor ar com as seguin tes altera ções:
 
@@ -105,15 +105,15 @@ c) . . . . . . .. . .. . 1. .. ... . .. 1.1 . . .. 1.1.1 . . . . . . . . . . . .
 
 -4- 1.3 - Coordenadori a de Material e Patrimônio; 1.4 - Coordenadori a de Serviços Gerais; 1.4.1 - Divisão de Transportes e Veículos; 1.4.2 - Divisão de Vigilância e Serviços; 1.5 - ........................................ ..............................................
 
-Art. 6Q - Ficam criados, no quadro de Servidores Auxiliares do Ministério Público, os cargos de provimento em Comissão a que se reporta o anexo IV e respectiva tabela, desta Lei.
+Art. 6º - Ficam criados, no quadro de Servidores Auxiliares do Ministério Público, os cargos de provimento em Comissão a que se reporta o anexo IV e respectiva tabela, desta Lei.
 
-Art. 7Q - Ficam extintos do quadro de Servidores Au xiliares do Ministério Público os seguintes cargos em Comissão:
+Art. 7º - Ficam extintos do quadro de Servidores Au xiliares do Ministério Público os seguintes cargos em Comissão:
 
 1. 01 (um) cargo de Coordenador de Comunicação e In formação, Código PGJ-DSAE-1; 2. 01 (um) cargo de Coordenador de Expediente e Comunicação, Código PGJ-DSAE-1; 3. 01 (um) cargo de Chefe de Divisão de Pagamento de Pessoal, Código PGJ-DSAE-2.
 
-Art. 8Q - Os cargos de provimento efetivo do quadro de servidores auxiliares do Ministério Público ficam acrescidos no quantitativo constante dos Anexos V e VI desta Lei.
+Art. 8º - Os cargos de provimento efetivo do quadro de servidores auxiliares do Ministério Público ficam acrescidos no quantitativo constante dos Anexos V e VI desta Lei.
 
-Art. 9Q - As despesas decorrentes da aplicação desta Lei correrão à conta das dotações orçamentâria s próprias, consignadas no orçamento do Estado ao Minsitério Público.
+Art. 9º - As despesas decorrentes da aplicação desta Lei correrão à conta das dotações orçamentâria s próprias, consignadas no orçamento do Estado ao Minsitério Público.
 
 **Art. 10** - Revogadas as disposições legais em contrârio, esta Lei entrará em vigor na data de sua publicação.
 

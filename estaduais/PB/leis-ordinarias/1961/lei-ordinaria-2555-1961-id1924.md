@@ -21,8 +21,8 @@ LEI N. 2.555 da 8 de Novembro de 19 61 Autoriza o Govêro do Estado a elevar sub
 
 O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo do Estado decreta e eu sanciono a seguinte Lei:
 
-**Art. 12** - Fica autorizado o Govêmo do Estado a elevar pa ra C$ 1.200.000,00 (hum milhão e duzentos mil cruzeiros), a atual sub venção concedida à Casa do Estudante da Paraíba, constante da Lei de Meios estadual.
+**Art. 1º** - Fica autorizado o Govêmo do Estado a elevar pa ra C$ 1.200.000,00 (hum milhão e duzentos mil cruzeiros), a atual sub venção concedida à Casa do Estudante da Paraíba, constante da Lei de Meios estadual.
 
-**Art. 28** - A importância a que se refere o artigo anterior será paga em prestações trimestrais e será incluida, pelo servigo central de orçamento nas propostas dos futuros exercícios financeiros.
+**Art. 2º** - A importância a que se refere o artigo anterior será paga em prestações trimestrais e será incluida, pelo servigo central de orçamento nas propostas dos futuros exercícios financeiros.
 
-**Art. 32** - Revogadas as disposições em contrário, esta Lei entrará em vigor na data de sua publicação. Palácio do Govêrno do Estado da Paraíba, em João Pessoa , 8 de novembro de 1961; 12ª da Proglamação da República. органе
+**Art. 3º** - Revogadas as disposições em contrário, esta Lei entrará em vigor na data de sua publicação. Palácio do Govêrno do Estado da Paraíba, em João Pessoa , 8 de novembro de 1961; 12ª da Proglamação da República. органе

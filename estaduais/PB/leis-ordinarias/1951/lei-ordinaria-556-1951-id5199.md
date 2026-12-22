@@ -25,7 +25,7 @@ O Governador do Estado da Paraíba, Faço saber que o Poder Legislativo decreta 
 
 Art. 2e - É extinto o cargo de provimento efetivo de Diretor do Departamento Estadual de Estatística.
 
-**Art. 30** - Fica criado no Quadro Único do Estado o cargo de Diretor em comissão do Departamento Estadual de Estatística, com o mesmo padrão de vencimentos cargo extinto pelo artigo anterior.
+**Art. 3º** - Fica criado no Quadro Único do Estado o cargo de Diretor em comissão do Departamento Estadual de Estatística, com o mesmo padrão de vencimentos cargo extinto pelo artigo anterior.
 
 **Parágrafo único** - O provimento do cargo o- ra criado será feito por funcionário da carreira de Estatís tico ou por um técnico do I.B.G.E., a Juizo do Governador do Estado.
 
@@ -39,17 +39,17 @@ Estatístico-Auxiliar 2 cargos da classe G cargos da classe F cargos da classe E
 
 **Parágrafo único** - Serão transferidos, ex-officio, para outras carreiras e séries funcionais os atu - ais estatísticos e estatísticos-auxiliares que estejam lota dos ou prestando serviços em outros órgãos da administração estadual em funções alheias ao mistér, de caráter puramente burocrático.
 
-**Art. 62** - O ingresso em carreiras de estatístico será sempre na classe inicial da de Estatístico-Au- xiliar, sòmente sendo permitido o acesso à carreira de Esta tístico aquele que houver percorrido todas as classes da de Estatí$tico-Aux1liar.
+**Art. 6º** - O ingresso em carreiras de estatístico será sempre na classe inicial da de Estatístico-Au- xiliar, sòmente sendo permitido o acesso à carreira de Esta tístico aquele que houver percorrido todas as classes da de Estatí$tico-Aux1liar.
 
 **Art. 7º** - Para provimento nas diversas clas ses da carreira de Estatístico-Auxiliar ora reestruturada, poderão ser aproveitados, de acôrdo com o critério que fôr estabelecido pelo Departamento do Serviço Público, os extra numerários atualmente lotados no Departamento Estadual de Estatística, desde que comprovem a sua habilitação em provas realizadas pelo D.S.P.
 
 **Parágrafo único** - Os servidores inabilita- dos nas provas, bem como os que sejam reconhecidamente ina- daptáveis a profissão, serão dispensados da função, ou trans feridos para outros serviços se houverem conquistado estabi lidade por fôrça de quaisquer dispositivos legais.
 
-**Art. 82** - Ficam dotados 1 cargo da classe H da carreira de Oficial Administrativo, lotado no D.S.P.; 1 cargo da classe E da carreira de Escriturário, lotado na Secretaria do Interior e Segurança Pública e 2 cargos da
+**Art. 8º** - Ficam dotados 1 cargo da classe H da carreira de Oficial Administrativo, lotado no D.S.P.; 1 cargo da classe E da carreira de Escriturário, lotado na Secretaria do Interior e Segurança Pública e 2 cargos da
 
 da classe D da carreira de Auxiliar de Escritório, lotados no Departamento de Educação, para o que é o Governador do Estado autorizado a abrir o respectivo crédito.
 
-**Art. 99** - Esta Lei entrará em vigôr na da ta de sua publicação, revogadas as disposições em contrá - rio. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 21 de setembro de 1951; 630 da Proclamação da República. oi A
+**Art. 9º** - Esta Lei entrará em vigôr na da ta de sua publicação, revogadas as disposições em contrá - rio. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 21 de setembro de 1951; 630 da Proclamação da República. oi A
 
 ESTADO DA PARAIBA ASSEMBLÉIA LEGISLATIVA JOÃO PESSOA, P. B SITUAÇÃO DAS CARREIRAS DE ESTATÍSTICO E ESTATÍSTICO-AUXILIAR ESTATÍSTICO SITUAÇÃO PROPOSTA CLASSES Nº DE Nº DE OBSERVAÇÕES OBSERVAÇÕES CARGOS CARGOS 2 vagos
 

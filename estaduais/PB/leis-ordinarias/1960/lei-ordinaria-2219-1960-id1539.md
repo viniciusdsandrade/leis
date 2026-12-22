@@ -49,7 +49,7 @@ Cr$ 4 000,00
 
 16 000,00
 
-**Art. 28** - Ficam classificados:
+**Art. 2º** - Ficam classificados:
 
 a) No Nível 17 o cargo de Sub-Secretário;
 
@@ -77,7 +77,7 @@ e) No Nível 1l os tituleres do Nível 10
 
 **§ 2º** - As vaga que ocorrerem ra inicial da car - reira em decorrência do acesso que se verificar aos dois cargos de Nível 16, serão preenchidas por concurso público, organizado pelo Tribunal de Justiça.
 
-**Art. 49** - A carreira de Auxiliar Judiciário conti nua a ter a seguinte constituição: 1 cargo de Nível 9 1 c rgo de Nível 8 7 cargos de Nível 7
+**Art. 4º** - A carreira de Auxiliar Judiciário conti nua a ter a seguinte constituição: 1 cargo de Nível 9 1 c rgo de Nível 8 7 cargos de Nível 7
 
 **Art. 5º** - O cargo de Servente, em número de 4, será de Nível 3; o cargo de Contínuo, em número de 4, será de Nível 5; o curgo de Oficial de Justiça, em número de 4, será de Nível 3; o cargo de Motorista, em número de 1, será de Nível 8; o cer go de Porteiro, em número de 1, será de Nível 8; o cargo de Zela dor, em número de 1, será de Nível 8.
 

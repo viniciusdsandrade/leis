@@ -23,7 +23,7 @@ de 1992.
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA , faço saber que a Assembléia Legislativa decreta e eu sanciono a se guinte Lei:
 
-**Art. 10** - O inciso I e os parágrafos 1° e 3º do art. 8º da Lei n° 445, de 23 de dezembro de 1992, passam a vigorar com a seguinte redação: "Art. 8° -
+**Art. 1º** - O inciso I e os parágrafos 1° e 3º do art. 8º da Lei n° 445, de 23 de dezembro de 1992, passam a vigorar com a seguinte redação: "Art. 8° -
 
 I - abrir durante o exercício de 1993, créditos suplementares até o limite de 60% (sessenta por cento) do total da despesa fixada no artigo 2º da Lei nº 445, de 23 de dezem bro de 1992, observando o disposto no artigo 43, $ lº e incisos da
 
@@ -33,6 +33,6 @@ opera BOÑE ИО DO ENYDO DE ВОИРОЙ CORO CIA! O COAEBAYDOE DO BERNDO DE BO
 
 02.
 
-**Art. 29** - Esta Lei entra em vigor na data de sua publicação, retroagindo seus efeitos a lº de janeiro de 1993.
+**Art. 2º** - Esta Lei entra em vigor na data de sua publicação, retroagindo seus efeitos a lº de janeiro de 1993.
 
-**Art. 39** - Revogam-se as disposições em contrário. Palácio do Governo do Estado de Rondô nia, em julho 02 de de 1993, 1059 da República. OSWALDO PIANA FILHO Governador
+**Art. 3º** - Revogam-se as disposições em contrário. Palácio do Governo do Estado de Rondô nia, em julho 02 de de 1993, 1059 da República. OSWALDO PIANA FILHO Governador

@@ -47,7 +47,7 @@ jeto de Lei nº 291/59, que cria o município de Santana dos Garrotes e dá outr
 
 Deixo, por isso, de sancionar o mencionado art. 62 e determino que se restitua ao tivo em exame, acompanhado das r azõe dêste VETO.
 
-Art. 5Q - As eleições para Prefeito, Vice-Prefeito e Vereadores do novo municipio realizar-se-ão em data fixada pelo Tribunal Regional Eleitoral, de acôrdo com o art. 17, da Lei Estadual na 321, de 8 de janeiro de 1949. ... (VETAlXl )
+Art. 5º - As eleições para Prefeito, Vice-Prefeito e Vereadores do novo municipio realizar-se-ão em data fixada pelo Tribunal Regional Eleitoral, de acôrdo com o art. 17, da Lei Estadual na 321, de 8 de janeiro de 1949. ... (VETAlXl )
 
 Art. 7a - A instalação do novo municipio tsrá lu - gar quando se verificar a posse dos eleitos, Prefeito, Vioe-Pre- feito e Vereadores, de acôrdo com o art. 18 da Lei nQ 321, de 8 ds janeiro de 1949, revogadas as disposições em contrário.
 

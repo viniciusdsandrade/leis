@@ -13,21 +13,23 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 496, de 09 de julho de 1993
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 LEI NQ 496 , DE 09 DE JULHO DE 1993.
 
 Altera os Anexos IV e V da Lei nQ 76, de 03 de dezembro de 1985, modificada pelas Leis nQs 280, de 30 de abril de 1990 e 331, de 05 de outubro de 1991 e cria cargos do Quadro Administrativo do Ministério Público do Estado.
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA, faço sa ber que a Assembléia Legislativa decreta e eu sanciono a seguin te Lei,
 
-Art. 1Q - Os vencimentos dos Cargos de Dire ção e Assessoramento Superiores e os de Assistência Intermedia ria previstos no Anexo V - Tabela de Remuneração,Parte I e Par —
+Art. 1º - Os vencimentos dos Cargos de Dire ção e Assessoramento Superiores e os de Assistência Intermedia ria previstos no Anexo V - Tabela de Remuneração,Parte I e Par —
 
 te II, da Lei nQ 76, de 03 de dezembro de 1985, modificada pelas Leis nQs 280, de 30 de abril de 1990 e 331, de 03 de outubro de \*
 
 1991, são os constantes das Tabelas de Remuneração anexas a e£ ta Lei.
 
-Art. 2Q - Ficam criados e incorporados ao Ane xo IV - Grupo Ocupacional de Nível Auxiliar - Código MP-NA-500, da Lei nQ 76, de 03 de dezembro de 1985, alterada pelas Leis nQs 280, de 30 de abril de 1990 e 331, de 03 de outubro de 1991, 10 (dez) cargos de Vigilante, Classe A, de provimento efetivo.
+Art. 2º - Ficam criados e incorporados ao Ane xo IV - Grupo Ocupacional de Nível Auxiliar - Código MP-NA-500, da Lei nQ 76, de 03 de dezembro de 1985, alterada pelas Leis nQs 280, de 30 de abril de 1990 e 331, de 03 de outubro de 1991, 10 (dez) cargos de Vigilante, Classe A, de provimento efetivo.
 
-Art. 3Q - Esta Lei entra em vigor na data de sua publicação, produzindo seus efeitos financeiros a partir de 1Q de junho de 19 93.
+Art. 3º - Esta Lei entra em vigor na data de sua publicação, produzindo seus efeitos financeiros a partir de 1Q de junho de 19 93.
 
 **Art. 4°** - Revogam-se as disposições em con trário.
 

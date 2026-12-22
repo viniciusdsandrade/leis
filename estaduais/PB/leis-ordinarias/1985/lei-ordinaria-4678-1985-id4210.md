@@ -21,8 +21,8 @@ LEI N.º 4.678 , de 08 de de 1985 fevereiro Concede pensão à viúva do ex-ca b
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 18** - Fica o Chefe do Poder Executivo autorizado a conceder a Dona TEREZINHA QUERUBINO DA SILVA, uma pensão mensal correspondente a um (01) salário mínimo.
+**Art. 1º** - Fica o Chefe do Poder Executivo autorizado a conceder a Dona TEREZINHA QUERUBINO DA SILVA, uma pensão mensal correspondente a um (01) salário mínimo.
 
-**Art. 29** - Esta Lei entra em vigor a partir de 19 de janeiro de 1985, revogadas as dosposicões em contrário. PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 08 de fevereiro de 1985; 979 da Proclamação da República. WILSON LEITE BRAGA GOVERNADOR Severino Judivan Cabral de Souza SECRETÁRIO DO INTERIOR E JUSTIÇA
+**Art. 2º** - Esta Lei entra em vigor a partir de 19 de janeiro de 1985, revogadas as dosposicões em contrário. PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 08 de fevereiro de 1985; 979 da Proclamação da República. WILSON LEITE BRAGA GOVERNADOR Severino Judivan Cabral de Souza SECRETÁRIO DO INTERIOR E JUSTIÇA
 
 PUBLICADO NO D. OFICIAL DESTA DATA

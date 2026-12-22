@@ -25,11 +25,11 @@ O GOVERNADOR DO ESTADO DA PARAÍBA: Paço saber que o Poder Legislativo decreta 
 
 Art. lQ - Fica o Poder Executivo autorizado a firmar acordo de parcelamento de dívida dos Õrgãos da Administração Direta e Indi reta do Gove rno do Esta do, para com o Inst ituto Nacional do Segu ro Soci al - INSS , na forma do art. 58, da Lei Federal nQ 8.212, de 24 de julho de 1991.
 
-Art. 2Q - Para pagamento de prestação do principa l e de seus acessórios, e de contribuições normais de que trata o artigo anterior, fica o Chefe do Poder Executivo autorizad o a utilizar, vin cular e permitir a retenção de parcelas do Fund o de Participação dos Estados - FPE.
+Art. 2º - Para pagamento de prestação do principa l e de seus acessórios, e de contribuições normais de que trata o artigo anterior, fica o Chefe do Poder Executivo autorizad o a utilizar, vin cular e permitir a retenção de parcelas do Fund o de Participação dos Estados - FPE.
 
 Art. JQ - O Poder Executivo consignará nos orçam entos anual e plurianual dos õrgãos beneficiados com o parcelamento,de que trata o artigo lQ, dotações específicas para o pagamento de contribuições normais e para a amortização do principa l e acessórios resultantes do cumprimento desta Lei.
 
-Art. 4Q - Esta Lei entrará em vigor na data de s blicação, revogadas as disposições em contrário .
+Art. 4º - Esta Lei entrará em vigor na data de s blicação, revogadas as disposições em contrário .
 
 CAE/nvs
 

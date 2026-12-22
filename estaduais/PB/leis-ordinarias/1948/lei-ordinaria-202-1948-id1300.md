@@ -21,8 +21,8 @@ LEI N° 202, DE 9 DE NOVEMBRO DE 1948 Altera o art. 18 do Decreto-lei n° 551, d
 
 O Presidente da Assembléia faz saber que o Poder Legislativo do Estado decreta e promulga a seguinte Lei:
 
-**Art. 18** - O art. 18 do Decreto-lei n° 551, de 21 de Março de 1944 terá a seguinte redação: Fica concedida a D. Maria Tereza da S1lva Monteiro, viúva de Inácio Evaristo Monteiro, ex-tabelião público da comarca desta Capital, a pensão mensal de @$ 500,00 ( Quinhentos cruzeiros ).
+**Art. 1º** - O art. 18 do Decreto-lei n° 551, de 21 de Março de 1944 terá a seguinte redação: Fica concedida a D. Maria Tereza da S1lva Monteiro, viúva de Inácio Evaristo Monteiro, ex-tabelião público da comarca desta Capital, a pensão mensal de @$ 500,00 ( Quinhentos cruzeiros ).
 
-**Art. 28** - Esta Lei entrara em vigor a partir de 18 de Janeiro de 1949, revogadas as disposições em contrario. Paço da Assembléia Legislativa do Estado da Pa raíba, em 9 de Novembro de 1948. PRESIDENTE parol grilema Farty Clarenata 28 SECRETARIO.
+**Art. 2º** - Esta Lei entrara em vigor a partir de 18 de Janeiro de 1949, revogadas as disposições em contrario. Paço da Assembléia Legislativa do Estado da Pa raíba, em 9 de Novembro de 1948. PRESIDENTE parol grilema Farty Clarenata 28 SECRETARIO.
 
 Publicada no DIARIO OFICIAL de de novembro Corrente. SUCRETARIA DA ASSAEBLETA LEGISLATIVA, de novembro de 1948. 1) Secretario

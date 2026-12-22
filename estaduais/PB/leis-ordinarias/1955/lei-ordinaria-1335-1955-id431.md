@@ -19,8 +19,8 @@ ESTADO DA PARAÍSA ASSEMBLEIA LEGISLATIVA João Pessoa. P. B. IBI NO 1.535, DE 1
 
 O Presidente da Assembléia faz saber que o Poder Legislativo do Estado decreta e promulga a seguinte Leis
 
-**Art. 18** - Fica concedida a d, Josefa Corrêia Mendonça, viúva do ex-cabo refornado João Plorentino de Mendonça, uma pensão mensal de €° 500,00 (quinhentos cruzeiros).
+**Art. 1º** - Fica concedida a d, Josefa Corrêia Mendonça, viúva do ex-cabo refornado João Plorentino de Mendonça, uma pensão mensal de €° 500,00 (quinhentos cruzeiros).
 
-**Art. 28** - É o Govêrno do Estado autorizado • . brir, no corrente exercício, o crédito especial necessário
+**Art. 2º** - É o Govêrno do Estado autorizado • . brir, no corrente exercício, o crédito especial necessário
 
 cumprimento da presente lei, que entrará en vigor na data de mas publicação, revogadas as disposições em contrário. rafba, 28 de n Vego da de 195261a Iogialativa do Betado de Pa - PRESIDENTE eluizgura avalanh. 10 SECRETARIO 28 SECRETARIO (Publicado no DIÁRIO DO PODER LEGISLATIVO de 22-novembro¿1955)

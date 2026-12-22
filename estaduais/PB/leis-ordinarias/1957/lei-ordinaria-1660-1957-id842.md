@@ -33,8 +33,8 @@ GOVÊRNO DA PARAÍBA milhões de cruzeiros), destinado à integralização do ca
 
 Art. 4e - As ações subscritas pelo Govêrno do Es tado não poderão ser vendidas, ou transferidas, sem expressa auto rização do Poder Legislativo.
 
-**Art. 50** - Fica o Governo do Estado autorizado a contrair empréstimos para satisfazer as obrigações decorrentes da presente Lei, bem assim a dar garantias até o valor do capital su bscrito a qualquer empréstimo a ser contraído pela Companhia em organização.
+**Art. 5º** - Fica o Governo do Estado autorizado a contrair empréstimos para satisfazer as obrigações decorrentes da presente Lei, bem assim a dar garantias até o valor do capital su bscrito a qualquer empréstimo a ser contraído pela Companhia em organização.
 
 Art. 6e - É, ainda, autorizado o Governo do Esta do a designar uma comissão incorporadora, para constituição da Sg ciedade, a qual poderá requisitar pessoal necessário ao desempe - nho de suas atribuições e solicitar informações aos diversos ór - gaos da administração.
 
-**Art. 70** - 4 autorização para abertura de crédito especial a que se refere o art. 3) da presente Lei, terá a vigência de dois (2) exercícios, ficando revogadas as disposições contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 1l de março de 1957, 690 da Proclamação da República. Karia Aitin
+**Art. 7º** - 4 autorização para abertura de crédito especial a que se refere o art. 3) da presente Lei, terá a vigência de dois (2) exercícios, ficando revogadas as disposições contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 1l de março de 1957, 690 da Proclamação da República. Karia Aitin

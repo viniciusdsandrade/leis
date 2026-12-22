@@ -19,10 +19,10 @@ GOVÊRNO DA PARAIBA de 19 60 LEl N.2.243, de 28 de Abri1 Antorizo o Govêrno do 
 
 O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 19** - Fica o Governo do Estado autorizado a elevar para r02.200,00(dois mil e duzentos cruzciros), a pensão mensal de flvi ra Fermenics falcão, viúvo do De. Américo Palcão.
+**Art. 1º** - Fica o Governo do Estado autorizado a elevar para r02.200,00(dois mil e duzentos cruzciros), a pensão mensal de flvi ra Fermenics falcão, viúvo do De. Américo Palcão.
 
 **Art. 2º** - Paro cumprinento do que dispõe o artigo ente - rior, fica o Chefe do secutivo nutorizado a abrir pela Secretaria das Pinanças o crédito especial de 1$8.400,00(oito nil e quatrocentos cru - zeiros).
 
-**Art. 39** - Esta Lei é conniderado en vigor a artir de 19 de jueiro de 1559, revegadas as disposições en contrario. Palácio do Govêrno do Estado da paraíba, en João Pessoa, de Abril de 1960; 729 da Proclamação da República.
+**Art. 3º** - Esta Lei é conniderado en vigor a artir de 19 de jueiro de 1559, revegadas as disposições en contrario. Palácio do Govêrno do Estado da paraíba, en João Pessoa, de Abril de 1960; 729 da Proclamação da República.
 
 30. 18 60

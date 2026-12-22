@@ -21,7 +21,7 @@ LEI N @ 3.442 Cria o Fundo Especial de Pro visão Administrativa.
 
 O GOVERNADOR DO ESTADO DA PARAÍBA, usando das atribuições que lhe confere o art. 33, da Constituição do Estado, com - binado com o art. 59, do Ato Institucional n° 2, de 27 de outubro de 1965 e com o art. 32, $ 3°, da Emenda Constitucional n° 1, de 22 de dezembro de 1965, sanciona e promulga a seguinte Lei:
 
-**Art. 19** - Os recursos financeiros dos órgãos e enti - dades da administração direta, autárquica e sociedades de economia mista em que o Estado detenha o contrôle acionário, depositados no Banco do Es - tado da Paraíba S/A, constituirão o Fundo Especial de Provisão Administra - tiva - FEPA.
+**Art. 1º** - Os recursos financeiros dos órgãos e enti - dades da administração direta, autárquica e sociedades de economia mista em que o Estado detenha o contrôle acionário, depositados no Banco do Es - tado da Paraíba S/A, constituirão o Fundo Especial de Provisão Administra - tiva - FEPA.
 
 **Art. 2°** - O FEPA será movimentado segundo nor - mas, cronograma de desembolso e programação de caixa elaborados, em con junto, pelos órgãos e entidades a que se refere o artigo anterior e o Banco do Estado da Paraíba S/A.
 
@@ -31,6 +31,6 @@ DESTA : A in 301 10 , 66
 
 - 2 - mente, pela Secretaria das Finanças e o Banco do Estado da Paraíba, res peitados os limites dos recursos provenientes, em cada caso, de fontes ex ternas, nacionais ou estrangeiras, e será executado depois de discutido e aprovado pelo Conselho do Secretariado.
 
-**Art. 39** - Nas operações à vista, observadas as nor mas bancárias em vigor, os órgãos e entidades de que trata a presente lei poderão emitir ordens de pagamento, respeitadas as disponibilidades de saque constantes do cronograma de desembolso estabelecido, por antecipação do processo de empenho.
+**Art. 3º** - Nas operações à vista, observadas as nor mas bancárias em vigor, os órgãos e entidades de que trata a presente lei poderão emitir ordens de pagamento, respeitadas as disponibilidades de saque constantes do cronograma de desembolso estabelecido, por antecipação do processo de empenho.
 
-**Art. 49** - O Poder Executivo, no prazo de 60 (sessenta) dias, regulamentará a presente lei, que entrará em vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Governo do Esado da Paraíba, em João de 1965; 788 da Proclamação da Repúbli Pessoa, 25 de outubro ca.
+**Art. 4º** - O Poder Executivo, no prazo de 60 (sessenta) dias, regulamentará a presente lei, que entrará em vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Governo do Esado da Paraíba, em João de 1965; 788 da Proclamação da Repúbli Pessoa, 25 de outubro ca.

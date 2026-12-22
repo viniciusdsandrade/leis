@@ -21,7 +21,7 @@ LEI NO 1,425, DE 10 DE JANEIRO DE 1956 Autorizę concessão de pensão a d. Mari
 
 O Presidente da Assembléia fas saber que o Poder Ia- gislativo do stado decreta • promulga a seguinte Leis
 
-**Art. 10** - Fica o Governo do Estado autorizado a conceder a d. Maria Eucênta de Sá'e Denevides, filha do ex-professor / dr. Joaquim Correia de Sá e Benevides, una pensão mensal de Ge..... 1.000,00 (hum mil cruzeiros).
+**Art. 1º** - Fica o Governo do Estado autorizado a conceder a d. Maria Eucênta de Sá'e Denevides, filha do ex-professor / dr. Joaquim Correia de Sá e Benevides, una pensão mensal de Ge..... 1.000,00 (hum mil cruzeiros).
 
 **Art. 29** - Para ocorrer à despêsa con a execução da / presente 1e1, fica aberto o crédito especial de li 3.000,00 ( três mil cruzeiros).
 

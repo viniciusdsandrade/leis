@@ -25,9 +25,9 @@ O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o P o d e r L e g i s l a ti
 
 Art. lQ - Fica reconhecida de utilidade pública a Central de Serviço de Alcoolicos Anônimos, com sede a cidade de João Pessoa, neste Estado.
 
-Art. 2Q - Esta Lei entra em vigor na data de sua publicação.
+Art. 2º - Esta Lei entra em vigor na data de sua publicação.
 
-Art. 3Q - Revogam-se as disposições em contrário.
+Art. 3º - Revogam-se as disposições em contrário.
 
 PALÃCIO DO GOVERNO DO ESTADO DA PARA!BA, em João Pessoa, 30 de janeiro de 1991; 103Q da Proclamação da República.
 

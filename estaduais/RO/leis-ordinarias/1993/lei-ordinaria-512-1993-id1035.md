@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 512, de 04 de outubro de 1993
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 ESTADO DE RONDÔNIA ASSEMBLÉIA LEGISLATIVA
 
 LEI NQ 512, DE 0 4 DE OUTUBRO DE 1993.
@@ -21,15 +23,15 @@ Matéria^vetada pelo Governador do Estado e mantida pela Assembléia Legislativa
 
 A Assembléia Legislativa do Estado de Rondônia manteve, e eu, Silvernani Santos, Presidente da Assembléia Legislativa, nos termos do § 7° do Art. 42 da Constituição Estadual, promulgo a seguinte Lei:
 
-Art. 1Q - Fica criado o Fundo Especial de Re serva destinado ao pagamento do 13o (décimo terceiro) salá rio aos servidores públicos do Estado.
+Art. 1º - Fica criado o Fundo Especial de Re serva destinado ao pagamento do 13o (décimo terceiro) salá rio aos servidores públicos do Estado.
 
 **Art. 2°** - 0 Fundo de que trata o artigo ante rior será composto de um percentual de 8% (oito por cento) calculado sobre o total da folha de pagamento do Estado, creditado mensalmente por ocasião da realização do seu paga mento.
 
-Art. 3Q - 0 Fundo Especial de Reserva acumu lado mensalmente, terá complementação na hipótese de insuficiência para o suporte da folha do 13Q (décimo terceiro) sa lário.
+Art. 3º - 0 Fundo Especial de Reserva acumu lado mensalmente, terá complementação na hipótese de insuficiência para o suporte da folha do 13Q (décimo terceiro) sa lário.
 
 **Art. 4°** - Esta Lei entra em vigor na data de sua publicação.
 
-Art. 5Q - Revogam-se as disposições em con trário.
+Art. 5º - Revogam-se as disposições em con trário.
 
 ASSEMBLÉIA LEGISLAT^W// 09 de outubro de 1993.
 

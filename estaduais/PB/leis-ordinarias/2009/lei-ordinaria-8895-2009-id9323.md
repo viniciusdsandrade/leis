@@ -27,7 +27,7 @@ Concede o Titulo de Cidadão Paraibano ao Senhor Juvenal da Roz.
 
 O PRESIDENTE DA ASSEMBLÉIA LEGISLATIVA DO ESTADO DA PARAÍBA Faz saber que a Assembléia Legislativa decreta, e eu, em razão da sanção tácita, nos termos do § 3° c/c o § 7° do art. 65, da Constituição Estadual, Promulgo a seguinte Lei:
 
-**Art. 10** Fica concedido o Título de Cidadão Paraibano ao Senhor Juvenal da Roz, pelos relevantes serviços prestados ao povo paraibano.
+**Art. 1º** Fica concedido o Título de Cidadão Paraibano ao Senhor Juvenal da Roz, pelos relevantes serviços prestados ao povo paraibano.
 
 **Art. 2°** Esta Lei entra em vigor na data de sua publicação.
 

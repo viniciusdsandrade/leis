@@ -19,7 +19,7 @@ GOVÊRNO DA PARAIBA LEl N. 2.296 de 30 de Janeiro de 19 61 Equipara vencimentos 
 
 O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta e eu san ciono a seguinte Lei:
 
-**Art. 19** - Os Procuradores do Quadro Dfetivo do Esta do e des Autarquias Estatuais ficam equiparados, para efeitode percepção de voncimentos e vantagens, so Procurador do Domínio do Estado.
+**Art. 1º** - Os Procuradores do Quadro Dfetivo do Esta do e des Autarquias Estatuais ficam equiparados, para efeitode percepção de voncimentos e vantagens, so Procurador do Domínio do Estado.
 
 **Parágrafo único** - Ficam excluídos de presente equi paração o Procurador Coral do Istado, o Sub-Procurador Geral do Estado, o Procurador Fiscal do istado e o Sub- Procurador Fis cal do Ustado.
 

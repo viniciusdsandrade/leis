@@ -27,7 +27,7 @@ O GOVERNADOR DO ESTADO DA PARAÍBA:
 
 Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 10** Ficam as empresas prestadoras de serviço de assistência médico-hospitalar (planos Saúde), que prestem serviço no Estado da Paraíba, obrigadas a infonnar, no verso da fatura mensal de cobrança pelos serviços contratados ou em documento apartado, enviado juntamente com a fatura, as seguintes infonnações aos consumidores aderentes aos seus planos:
+**Art. 1º** Ficam as empresas prestadoras de serviço de assistência médico-hospitalar (planos Saúde), que prestem serviço no Estado da Paraíba, obrigadas a infonnar, no verso da fatura mensal de cobrança pelos serviços contratados ou em documento apartado, enviado juntamente com a fatura, as seguintes infonnações aos consumidores aderentes aos seus planos:
 
 a) período de vigência do plano contratado;
 

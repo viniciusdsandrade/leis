@@ -21,7 +21,7 @@ LEI N. 1.004, de 28 de dezembro de 19 53 Reconhece de utilidade pública e subve
 
 O Governador do Estado da Paralba; Faço saber que o Poder Legislativo decreta e eu sanciono a presente Lei:
 
-**Art. 19** - Fica reconhecido como de utilidad e pública o Abrigo Dom Bôsco, da cidade de Cajazeiras, dêste Estado.
+**Art. 1º** - Fica reconhecido como de utilidad e pública o Abrigo Dom Bôsco, da cidade de Cajazeiras, dêste Estado.
 
 **Art. 2°** - VETADO.
 

@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 417, de 30 de junho de 1992
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 v^\*
 
 r
@@ -23,7 +25,7 @@ Dispõe sobre reajuste de vencimentos, cargos em comissão, funções de confi a
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA, fa ço saber que a Assembléia Legislativa decreta e eu sanciono a seguinte Lei:
 
-**Art. 19** - Os valores dos vencimentos,car gos em comissão, funções de confiança, funções gratificadas, soldos e pensões dos servidores civis e militares da Administra ção Direta, Autarquias e Fundações do Poder Executivo, do Po der Judiciário, do Poder Legislativo, Ministério Público e Tri bunal de Contas, ficam reajustados em 42% (quarenta e dois por
+**Art. 1º** - Os valores dos vencimentos,car gos em comissão, funções de confiança, funções gratificadas, soldos e pensões dos servidores civis e militares da Administra ção Direta, Autarquias e Fundações do Poder Executivo, do Po der Judiciário, do Poder Legislativo, Ministério Público e Tri bunal de Contas, ficam reajustados em 42% (quarenta e dois por
 
 4 cento), assim discriminados:
 
@@ -31,13 +33,13 @@ I - 21% (vinte e um por cento) a partir de 19 de julho de 1992, incidentes sobre
 
 II - 21% (vinte e um por cento) a partir de 19 de agosto de 1992, incidentes sobre as Tabelas do mês de julho.
 
-**Art. 29** - As despesas decorrentes da a plicação desta Lei, correrão por conta do orçamento vigente.
+**Art. 2º** - As despesas decorrentes da a plicação desta Lei, correrão por conta do orçamento vigente.
 
-**Art. 39** - Esta Lei entra em vigor na da ta de sua publicauã
+**Art. 3º** - Esta Lei entra em vigor na da ta de sua publicauã
 
 & <rf& \* ^ ^v 1b V\*
 
-**Art. 49** - Revogam-se as disposiíçoes em contrário.
+**Art. 4º** - Revogam-se as disposiíçoes em contrário.
 
 Palácio do Governo do Estado de Rondo nia, em 30 de junho de 1992, 1049 da República.
 

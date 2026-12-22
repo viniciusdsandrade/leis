@@ -21,7 +21,7 @@ LEI N. 2.338 Isenta do impôsto de verdas e consignações de venda relativas à
 
 O GOVERNADOR DO ESTADO DA PARAIBA I Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei :
 
-**Art. 19** - As operações de venda relativas à produçao e ao comércio de livros de caráter cul'ural, técnico-cientítico, didático, artístico ou literário ficam isentas do impôsto sobre vendas e consignações.
+**Art. 1º** - As operações de venda relativas à produçao e ao comércio de livros de caráter cul'ural, técnico-cientítico, didático, artístico ou literário ficam isentas do impôsto sobre vendas e consignações.
 
 **Parágrafo único** - Nao se incluem no dispostivo dêste artigo os livros em branco, ou simplesmente pautados, para es - crituração de qualquer natureza, mesmo que se destinem a fins didáticos.
 

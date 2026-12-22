@@ -25,13 +25,13 @@ O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta 
 
 Art. lQ - As escolas de lQ e 2Q Graus, públicas e privadas, em atividade no Estado da Paraíba, deverão incluir nos curriculos, a partir da 3ª série do lQ Grau, a disciplina Desenvolvimento Regional.
 
-Art. 2Q - A disciplina encarregar-se-á do estudo dos elementos históricos e geográficos locais e micro-regionais, com ênfase para as potencialidades de cada localidade, e à proteção do meio ambiente.
+Art. 2º - A disciplina encarregar-se-á do estudo dos elementos históricos e geográficos locais e micro-regionais, com ênfase para as potencialidades de cada localidade, e à proteção do meio ambiente.
 
 Parágrafo Onico - A disciplina será ministrada com conteúdos teórico e prático, objetivando o conhecimento dos recursos naturais e humanos que cada localidade coloca à disposição dos cidadãos.
 
-Art. 3Q - o Conselho Estadual de Educação fixará procedimentos à execução desta Lei, de forma a garantir plena eficácia a partir do primeiro ano letivo subsequente a sua publicação.
+Art. 3º - o Conselho Estadual de Educação fixará procedimentos à execução desta Lei, de forma a garantir plena eficácia a partir do primeiro ano letivo subsequente a sua publicação.
 
-Art. 4Q - Esta Lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
+Art. 4º - Esta Lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
 
 CAE/nvs
 

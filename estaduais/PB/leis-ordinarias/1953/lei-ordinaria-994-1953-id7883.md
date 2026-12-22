@@ -21,8 +21,8 @@ LEI N. 994, de 17 de de 1953 dezembro . Reconheco de utilidade pu hlica o "Coleg
 
 O Governador do Estado da Paraíba,: Faço saber que o Poder Legislativo decreta e eu sanciono a presente Lei:
 
-**Art. 19** - Fica reconhecida de utilidade publi ca o "Colégio Pio X", de João Pessoa.
+**Art. 1º** - Fica reconhecida de utilidade publi ca o "Colégio Pio X", de João Pessoa.
 
-**Art. 22** - A presente Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíha, em João Pescoa, 17 de dezembro de 1953; 650 da Proclamação da República• Ja Frente de ines
+**Art. 2º** - A presente Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíha, em João Pescoa, 17 de dezembro de 1953; 650 da Proclamação da República• Ja Frente de ines
 
 Publicado no DIA'IO OFICIAL de 20 Ao corrente PECAA DO COVO, 2 Dezembro 1953. Г GOVERNO

@@ -33,9 +33,9 @@ LEI Nº 761, de 16 de agosto de 1952. Cria o Serviço Médico no Departamento de
 
 Art. 2ª - O Serviço Médico terá um chefe ocupan te de cargo de carreira de Médico, do Quadro Permanente do Estado , designado para o respectiva função gratificada, e uma Secção de En - fermagem, constituida de seis erfermeiras lotadas no D.S.S., uma das quais designada para a função de Chefe do Secção.
 
-**Art. 39** - Picom criadas as funções gratificadas de Chefe do Serviço Médico e Chefe da Secção de Enfermagem do Departamento de Serviço Social, com a gratificação mensal de G$ 600,00 ( seiscentos cruzeiros) e ($ 100,00 (cem cruzeiros), respectivamente.
+**Art. 3º** - Picom criadas as funções gratificadas de Chefe do Serviço Médico e Chefe da Secção de Enfermagem do Departamento de Serviço Social, com a gratificação mensal de G$ 600,00 ( seiscentos cruzeiros) e ($ 100,00 (cem cruzeiros), respectivamente.
 
-**Art. 49** - Para atender à despesa decorrente da execução desta Lei, é o Governedor do Estado autorizado e abrir, no corrente ano, o crédito recessário, até a importârcia de ..... ..... C$ 5.000,00 (cinco mil cruzeiros).
+**Art. 4º** - Para atender à despesa decorrente da execução desta Lei, é o Governedor do Estado autorizado e abrir, no corrente ano, o crédito recessário, até a importârcia de ..... ..... C$ 5.000,00 (cinco mil cruzeiros).
 
 **Art. 5º** - Esta Lei entrará em vigor na data de sus publicação, revogadas as disposições em contrário.
 

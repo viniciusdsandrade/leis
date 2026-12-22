@@ -21,8 +21,8 @@ LEI N° 684, de 22 de dezembro de 1951. Autoriza a abertura do credito especial 
 
 O Governador do Estado da Paraíba, Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Iei:
 
-**Art. 12** - Fica o Govêrno do Estado autorizado a abrir o crédito especial de duzentos e cinquenta mil cru zeiros ( ($ 250 000,00 ), para a compra de terreno, nesta Cap1 - tal, necessário à localização de vinte e cinco (25) casas residenciais a serem construidas pelo Instituto de Aposentadoria e Pensões dos Empregados em Transportes e Cargas (IAPETC) e desti nados aos associados do Sindicato dos Condutores de Veículos Ro doviários de João Pessoa.
+**Art. 1º** - Fica o Govêrno do Estado autorizado a abrir o crédito especial de duzentos e cinquenta mil cru zeiros ( ($ 250 000,00 ), para a compra de terreno, nesta Cap1 - tal, necessário à localização de vinte e cinco (25) casas residenciais a serem construidas pelo Instituto de Aposentadoria e Pensões dos Empregados em Transportes e Cargas (IAPETC) e desti nados aos associados do Sindicato dos Condutores de Veículos Ro doviários de João Pessoa.
 
-**Art. 22** - O crédito autorizado pela presen te Lei terá a vigência de dois exercícios, revogadas as dispos1 ções em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 22 de dezembro de 1951; 632 da Proclamação da República. văs Armande sedima
+**Art. 2º** - O crédito autorizado pela presen te Lei terá a vigência de dois exercícios, revogadas as dispos1 ções em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 22 de dezembro de 1951; 632 da Proclamação da República. văs Armande sedima
 
 Publicada no DIÁRIO OFICIAL de 25 do corrente.

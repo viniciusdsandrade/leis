@@ -21,6 +21,6 @@ DECRETO LEGISLATIVO N: 396 SUSTA A EXECUÇÃO DO ART. 15 DO DECRETO N° 38.453 O
 
 O PRESIDENTE DA ASSEMBLÉIA LEGISLATIVA FAZ SABER QUE O PODER LEGISLATIVO decreta e promulga o seguinte Decreto Legislativo:
 
-**Art. 10** - Com fundamento no art. 79, inciso XV, da Constituição Estadual, de 05.10.1989, bem com no art. 49, inciso V, da Constitui ção Federal, de 1988, e na Lei Complementar Federal n° 95/98, é sus tada a execução do art. 15 do Decreto nº 38.453/2000, publicado no que Diário Oficial do Estado, no dia 04 de julho do corrente ano, objetiva a definição da numeração sequencial das leis complementa - res, das leis ordinárias e das leis delegadas, por contrariar os di tames do art. 2º, $ 20, inciso II, da Lei Complementar Federal nº 95, de 1998.
+**Art. 1º** - Com fundamento no art. 79, inciso XV, da Constituição Estadual, de 05.10.1989, bem com no art. 49, inciso V, da Constitui ção Federal, de 1988, e na Lei Complementar Federal n° 95/98, é sus tada a execução do art. 15 do Decreto nº 38.453/2000, publicado no que Diário Oficial do Estado, no dia 04 de julho do corrente ano, objetiva a definição da numeração sequencial das leis complementa - res, das leis ordinárias e das leis delegadas, por contrariar os di tames do art. 2º, $ 20, inciso II, da Lei Complementar Federal nº 95, de 1998.
 
 **Art. 2°** - Este Decreto Legislativo entra em vigor na data de sua publicação. SALA DAS SESSÕES DA ASSEMBLÉIA LEGISLATIVA ESTADUAL, em Maceió, 19 de dezembro de 2000. ZIANE COSTA Presidente D lh LUIZ HENRIQUE AMORIM ROCHA Diretor Geral

@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; Processo 201093201093/1
 fonte: "https://legislacao.portoalegre.rs.gov.br/norma/21280"
 fonte_texto: "https://legislacao.portoalegre.rs.gov.br/media/sapl/public/normajuridica/sirel/LC%2049.pdf"
 sha256_fonte: "b5bf401f0fcf9f89b07f462fb22a2c59c42bbc3030ca817758962b84e5e280c2"
-sha256_texto: "284fb79e6498ad50caf4b93da1385a94a4cc6e1835e6e5937b684b4d0e4d69a7"
+sha256_texto: "9aef61760d9f30e5d66156a35afedc2176cc31a37f890dfcf4440aec967871db"
 baixado_em: "2026-12-07"
 ---
 
@@ -37,15 +37,15 @@ pela inclusao no Anexo 8/2, indices cumulativos, entre c) os códigos 78 e 80, d
 
 UTCS ICS = 0,5
 
-**Art. 49** - Fica extinta a Unidade Territorial Funcional 35, da Unidade Territorial Seccional Intensiva 15.
+**Art. 4º** - Fica extinta a Unidade Territorial Funcional 35, da Unidade Territorial Seccional Intensiva 15.
 
-**Art. 59** - A Unidade Territorial Residencial 09, da Unida Seccional Intensiva 17, e a Unidade TerritoriaI de Territorial Comercial e de Serviços 35, da Unidade Territorial Seccional Intensiva 15, tem os limites, traçado e convençoes constantes que acompanham esta Lei sob a forma de Anexo 1 e das plantas
+**Art. 5º** - A Unidade Territorial Residencial 09, da Unida Seccional Intensiva 17, e a Unidade TerritoriaI de Territorial Comercial e de Serviços 35, da Unidade Territorial Seccional Intensiva 15, tem os limites, traçado e convençoes constantes que acompanham esta Lei sob a forma de Anexo 1 e das plantas
 
 Anexo 2.
 
-**Art. 69** - Observando o disposto no artigo n° 26 da Lei Complementar no 43; de 21 de julho de 1979, esta Lei Complementar entra em vigor na data de sua publicaçao.
+**Art. 6º** - Observando o disposto no artigo n° 26 da Lei Complementar no 43; de 21 de julho de 1979, esta Lei Complementar entra em vigor na data de sua publicaçao.
 
-**Art. 79** - Revogam-se as disposições em contrário. PREFEITURA MUNICIPAL DE PORTO ALEGRE, O2 de dezembro de 1980. vinhattona Mia Guilherme Socias Villela, Prefeito. Lotário Lourenço Skolaude, Secretário do Planejamento Municipal. e publique-se Registre-se em tam se oao Antônio Dib Secretário do Governo Municipal. Processo Interno SPM S/n° nº 201093/79 Processo /cs
+**Art. 7º** - Revogam-se as disposições em contrário. PREFEITURA MUNICIPAL DE PORTO ALEGRE, O2 de dezembro de 1980. vinhattona Mia Guilherme Socias Villela, Prefeito. Lotário Lourenço Skolaude, Secretário do Planejamento Municipal. e publique-se Registre-se em tam se oao Antônio Dib Secretário do Governo Municipal. Processo Interno SPM S/n° nº 201093/79 Processo /cs
 
 30 : 39 : LUTt n1 L dn 0 LON 81 eY|1 TIn Bi kO sag G2 CO N S'an Aman min eu cinmirt
 

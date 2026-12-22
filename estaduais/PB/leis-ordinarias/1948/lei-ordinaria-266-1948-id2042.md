@@ -21,7 +21,7 @@ LEI N. 266 de 14 de DEZEMBRO de 1948 Cria o Departamento de Saneamento do Estado
 
 O Governador do Estado da Paraíba; Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei :
 
-**Art. 12** - Fica criado o Departamento de Sanea mento do Estado (D.S.E.), órgão integrante da Secretariada Agricultura, Viação e Obras Públicas, ao qual compete :
+**Art. 1º** - Fica criado o Departamento de Sanea mento do Estado (D.S.E.), órgão integrante da Secretariada Agricultura, Viação e Obras Públicas, ao qual compete :
 
 a) superintender, técnica e administrativamen te, os serviços de saneamento, compreendendo abastecimento de agua potável, e esgôtos sanitários e pluviais, em todo o Estado;
 
@@ -31,13 +31,13 @@ c) cooperar com as administrações municipais no estudo e execução de serviç
 
 d) realizar estudos e obras especiais que forem ordenadas pelo Governo.
 
-**Art. 20** - O D.S.E. tem a seguinte organização:
+**Art. 2º** - O D.S.E. tem a seguinte organização:
 
 Publicado no dia 16 de dezempro currentE, tu ++- ÁRIO OFICIAL. Secretaria do Govêrno, 0 de dezemero de 1940
 
 - 2 - Diretoria Secção de Organização e Controle Saneamento de João Pessoa Saneamento de Campina Grande Serviços de Abastecimento de agua do interior do Estado.
 
-**Art. 38** - A' Secção de Organização e C o n trole (S.0.C.) compete :
+**Art. 3º** - A' Secção de Organização e C o n trole (S.0.C.) compete :
 
 a) estudar, projetar, executar e fiscalizar as obras afetas ao D.S.E.;
 
@@ -45,7 +45,7 @@ b) projetar as obras necessárias ao aperfeiçoamento, extensão ou ampliação 
 
 c) fiscalizar os serviços de saneamento e de abastecimento de agua, subordinados ao D.S.E.
 
-**Art. 42** - Ao Saneamento de João Pessoa (S.J.P.) • ao Saneamento de Campina Grande (S.C.G.) compete :
+**Art. 4º** - Ao Saneamento de João Pessoa (S.J.P.) • ao Saneamento de Campina Grande (S.C.G.) compete :
 
 a) manter os serviços de abastecimento de agua e os de esgôtos sanitários da Capital e de Campina Grande;
 
@@ -53,7 +53,7 @@ b) conservar as obras essenciais ou a elas anexa das e os bens patrimoniais a se
 
 c) estudar o seu funcionamento e prover as suas necessidades.
 
-**Art. 58** - O S.J.P. e S.C.G. são constituidos, ca da um, de : Divisão Técnica Divisão Administrativa
+**Art. 5º** - O S.J.P. e S.C.G. são constituidos, ca da um, de : Divisão Técnica Divisão Administrativa
 
 **§ 12** - A' Divisão Técnica (D.T.) compete manter, conservar, estudar, projetar, executar e fiscalizar os serviços a cargo do respectivo Saneamento, e compreende : Secção de Agua
 
@@ -61,13 +61,13 @@ c) estudar o seu funcionamento e prover as suas necessidades.
 
 **§ 20** - A' Divisão Administrativa (D.A.) compe te executar os serviços de expediente, controle do pessoal.e do material, recebimento de taxas e contabilidade do Sanea - mento, e compreende : Secção de Expediente e Pessoal Secção de Material Secção de Recebimento Secção de Contabilidade
 
-**Art. 68** - Os Serviços de Abastecimento de A- gua, no interior, serão organizados à medida que forem sendo concluidas as respectivas instalações.
+**Art. 6º** - Os Serviços de Abastecimento de A- gua, no interior, serão organizados à medida que forem sendo concluidas as respectivas instalações.
 
-**Art. 72** - O DeS.E., o S.J.P. e o S.C.G. serão dirigidos por engenheiros civis, de preferência especializados em obras de saneamento.
+**Art. 7º** - O DeS.E., o S.J.P. e o S.C.G. serão dirigidos por engenheiros civis, de preferência especializados em obras de saneamento.
 
-**Art. 80** - São criados os seguintes cargos em comissão: um Diretor, padrão 1, do D.S.E. e dois de Adminig trador, padrão I, respectivamente, do S.J.P. e do S.C.G.
+**Art. 8º** - São criados os seguintes cargos em comissão: um Diretor, padrão 1, do D.S.E. e dois de Adminig trador, padrão I, respectivamente, do S.J.P. e do S.C.G.
 
-**Art. 90** - Ficam extintos dois cargos de Dirg tor, padrão 1, lotados no Saneamento de João Pessoa e Saneamento de Campina Grande.
+**Art. 9º** - Ficam extintos dois cargos de Dirg tor, padrão 1, lotados no Saneamento de João Pessoa e Saneamento de Campina Grande.
 
 **Art. 10** - Os projetos de saneamento (agua e esgôto) nas cidades ou lugares outros do Estado, quando de 1 niciativa local, deverão ser préviamente submetidos ao Gover no do Estado, que os fará examinar pelo D.S.E., e não serão postos en execução antes de aprovados pelo Govêrno.
 

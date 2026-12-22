@@ -21,9 +21,9 @@ LEI N.° 4.588 de 19 84 junho Institui a semestralidade pa ra a concessão de re
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 19** - Os valores dos padrões, referências, símbolos de vencimento, gratificações, soldos, salários, proventos, pensões especiais, salário-família, bem como os encargos de gabinete e de assessoria especial, dos servidores civis e militares do Estado, serão reajustados semestralmente, nos meses de janeiro e julho, de cada ano.
+**Art. 1º** - Os valores dos padrões, referências, símbolos de vencimento, gratificações, soldos, salários, proventos, pensões especiais, salário-família, bem como os encargos de gabinete e de assessoria especial, dos servidores civis e militares do Estado, serão reajustados semestralmente, nos meses de janeiro e julho, de cada ano.
 
-**Art. 29** - São reajustados os níveis de reatribuição dos servidores civis do Estado - ativos e inativos - de conformidade com os critérios desta lei e valores mensais fixados em seus Anexos, de acordo com o seguinte detalhamento:
+**Art. 2º** - São reajustados os níveis de reatribuição dos servidores civis do Estado - ativos e inativos - de conformidade com os critérios desta lei e valores mensais fixados em seus Anexos, de acordo com o seguinte detalhamento:
 
 I - o vencimento dos cargos de provimento efetivo inte grantes dos Quadros Permanentes do Serviço Civil da Administração Direta do Poder Executivo, da Secretaria do Tribunal de Justiça e da Secreta ria do Tribunal de Contas (Anexo I - Tabelas 1, 2, 3, 4 e 5);
 
@@ -71,7 +71,7 @@ XIII - os salários dos servidores da Administração Direta do Poder Executivo,
 
 **§ 39** - Os funcionários dos Grupos Ocupacionais CIPES-1100; ATC-1200 e ATI- 1300 que foram aproveitados em cargos de nível de vencimento inferior ao salário-padrão percebido nos órgãos de origem, e beneficiados pelas disposições do § 28, do Decreto n° 10.190, de 28 de março de 1984, terão reajustamento no mesmo índice deferido aos Grupos Ocupacionais a que perten çam, incidente sobre o valor do vencimento da Cláusula 4ª do Ter mo de Opção a que se refere o artigo 48 da Lei n° 4.585/84.
 
-**Art. 39** - O soldo dos Policiais-Militares - ati vos e inativos - fica reajustado na forma do Anexo XX - Tabela Ú nica, de acordo com os indices de Escalonamento Vertical fixado no artigo 112, da lei n° 4.410, de 12 de agosto de 1982.
+**Art. 3º** - O soldo dos Policiais-Militares - ati vos e inativos - fica reajustado na forma do Anexo XX - Tabela Ú nica, de acordo com os indices de Escalonamento Vertical fixado no artigo 112, da lei n° 4.410, de 12 de agosto de 1982.
 
 E.P. GABINETE DO GOVERNADOR 4 .
 
@@ -79,17 +79,17 @@ LEI N° 4.588 DE 19 DE JUNHO DE 1984
 
 Parágrafo Único - Fica concedida aos inativos da Polícia Militar - a título especial, e sujeito a incorporação futura, o valor de uma Etapa de Alimentação, correspondente ao soldo do PM-1.
 
-**Art. 48** - Os proventos dos funcionários civis i nativos são reajustados em obediência aos critérios estabeleci - dos no Anexo XXI - Tabela Única.
+**Art. 4º** - Os proventos dos funcionários civis i nativos são reajustados em obediência aos critérios estabeleci - dos no Anexo XXI - Tabela Única.
 
-**Art. 59** - As pensões pagas à conta do Estado são reajustadas para os valores constantes do Anexo XXII, Tabela Uni ca.
+**Art. 5º** - As pensões pagas à conta do Estado são reajustadas para os valores constantes do Anexo XXII, Tabela Uni ca.
 
-**Art. 69** - As gratificações de funções de assessoria especial e de gabinete são reajustadas em 50% (cinquenta por cento).
+**Art. 6º** - As gratificações de funções de assessoria especial e de gabinete são reajustadas em 50% (cinquenta por cento).
 
-**Art. 78** - É fixada em Cr$ 2.000,00 ( dois mil cruzeiros) por dependente, o valor do Salário-Família.
+**Art. 7º** - É fixada em Cr$ 2.000,00 ( dois mil cruzeiros) por dependente, o valor do Salário-Família.
 
-**Art. 89** - Fica majorado em 50% ( cinquenta por cento ) o valor de cada uma das quotas percebidas pelos funcioná rios ativos da Secretaria das Finanças, de que tratam os artigos 18, 20 e 30 da lei n° 3.364, de 29 de novembro de 1965.
+**Art. 8º** - Fica majorado em 50% ( cinquenta por cento ) o valor de cada uma das quotas percebidas pelos funcioná rios ativos da Secretaria das Finanças, de que tratam os artigos 18, 20 e 30 da lei n° 3.364, de 29 de novembro de 1965.
 
-**Art. 99** - Fica acrescentado ao artigo 88, da lei número 4.273, de 21 de agosto de 1981, um parágrafo único, com a seguinte redação: "São incorporáveis aos proventos de aposentadoria as gratificações de que trata este artigo".
+**Art. 9º** - Fica acrescentado ao artigo 88, da lei número 4.273, de 21 de agosto de 1981, um parágrafo único, com a seguinte redação: "São incorporáveis aos proventos de aposentadoria as gratificações de que trata este artigo".
 
 **Art. 10** - A parcela paga aos servidores que optarem pelo regime estatutário a que se refere a lei n° 4.585, de 14 de março de 1984, caracterizada como "Vantagem Irreajustável e Pessoal" no artigo 58, parágrafo único dessa lei, será incorpo rada ao vencimento de cada funcionário em duas parcelas iguais, uma em janeiro de 1985 e a outra, em janeiro de 1986. Art. ll - Os servidores das entidades referidas no artigo 18, da lei n° 4.585/84, que não tiverem seus salários reajustados a partir de janeiro de 1984, terão um reajuste nas mesmas bases do concedido nesta lei aos servidores do Estado, e farão jus, futuramente, e em obediência ao ciclo semestral, a re ajustamentos em indices idênticos aos deferidos aos servidores da Administração Direta do Poder Executivo.
 

@@ -29,7 +29,7 @@ O GOVERNADOR DO ESTADO DA PARAÍBA:
 
 Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 10** Fica institui do, no âmbito do Estado da Paralba, o Dia do Trabalhador em Condomlnio, a ser comemorado anualmente no dia 24 de março, com o objetivo de homenageá-lo e reconhecê-lo como um importante segmento sociaL
+**Art. 1º** Fica institui do, no âmbito do Estado da Paralba, o Dia do Trabalhador em Condomlnio, a ser comemorado anualmente no dia 24 de março, com o objetivo de homenageá-lo e reconhecê-lo como um importante segmento sociaL
 
 **§ 10** Para fins desta Lei, define-se Trabalhador em Condomlnio a pessoa que exerce diversos afazeres, seja na limpeza, segurança, manutenção ou em outras tantas atividades desenvolvidas no interior do condomlnio.
 

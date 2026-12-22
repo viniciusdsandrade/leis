@@ -25,7 +25,7 @@ Lei no 5.831/93.
 
 O GOVERNADO R DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanc10no a seguinte Lri:
 
-**Art. 10** - O Inciso IV, do parágrafo ao, do art. 20, da Lei no 5.573, de 29 de abril de 1992, com a redação dada pelo art. 3o, da Lei no 5.831, de 20 de novembro de 1993, passa a vigorar com a seguinte redação:
+**Art. 1º** - O Inciso IV, do parágrafo ao, do art. 20, da Lei no 5.573, de 29 de abril de 1992, com a redação dada pelo art. 3o, da Lei no 5.831, de 20 de novembro de 1993, passa a vigorar com a seguinte redação:
 
 **Art. 2** Q - ••••••••••••••••••••••••••••••••••••••••
 
@@ -47,7 +47,7 @@ aA L tllrlll.Y'.ADó NO D. O Pl Qf'>TA DATA . .\_Q~, . l~ J ltNAIX1)f.~. . ·. .
 
 \* GOVERNO DO ESTADO DA PARAIBA \_2 \_
 
-Art. 3Q - Revogam-se as disposições em contrário.
+Art. 3º - Revogam-se as disposições em contrário.
 
 PALÃCIO DO GOVERNO DO ESTADO DA PARA!BA, em João Pessoa, 06 de dezembro de 1994; 106Q da Proclamação da República.
 

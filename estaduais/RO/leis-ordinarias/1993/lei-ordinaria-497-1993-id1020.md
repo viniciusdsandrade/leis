@@ -13,19 +13,21 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 497, de 09 de julho de 1993
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 LEI NQ 497 , DE 09 DE JULHO DE 1993.
 
 Concede reajuste de vencimentos, aos servidores do Poder Judicia rio.
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA, faço saber que a Assembléia Legislativa decreta e eu sanciono a se guinte Lei,
 
-Art. 1Q - Os vencimentos dos servidores do '•.. \*' Poder Judiciário, sao os constantes das tabelas anexas a esta '\ Lei. Art. 2Q - Fica criada e incorporada ao Ane xo III, a gratificação de representação de 222% (duzentos e vin \* te e dois por cento) sobre o vencimento básico, aos ocupantes de cargo de Direção e Assessoramento Superiores-DAS deste Poder Ju diciário.
+Art. 1º - Os vencimentos dos servidores do '•.. \*' Poder Judiciário, sao os constantes das tabelas anexas a esta '\ Lei. Art. 2Q - Fica criada e incorporada ao Ane xo III, a gratificação de representação de 222% (duzentos e vin \* te e dois por cento) sobre o vencimento básico, aos ocupantes de cargo de Direção e Assessoramento Superiores-DAS deste Poder Ju diciário.
 
 **Art. 39** - As despesas decorrentes da apli cação da presente Lei correrão ã conta da dotação orçamentária própria consignada no Orçamento-Programa, suplementadas, se ne
 
 i cessário, nos termos da legislação vigente. à i Art. 4° - Esta Lei entra em vigor na data de sua publicação, produzindo seus efeitos financeiros a partir 5L de ie de junho de 1993.
 
-Art. 5Q - Revogam-se as disposições em con trário.
+Art. 5º - Revogam-se as disposições em con trário.
 
 Palácio do Governo do Estado de Rondônia, em 09 de julho de 1993, 105° da Repúblic;
 

@@ -23,7 +23,7 @@ CRIA O MUNIC!PIO DE MARIZOPOLIS E DETERMINA OUTRAS PROVID~NCIAS
 
 O GOVERNADOR DO ESTADO DA PARA1BA: Faço saber que o Poder Legislativo decreta c eu sanciono a seguinte Lei:
 
-Art. 1Q - Fica criado o Município de Marizópolis, des membrado do Município de Sousa, tendo por sede o povoado de igual nome ele vado à categoria de cidade.
+Art. 1º - Fica criado o Município de Marizópolis, des membrado do Município de Sousa, tendo por sede o povoado de igual nome ele vado à categoria de cidade.
 
 **Parágrafo único** - Os limites do Município de Marizó- polis são os seguintes:
 
@@ -35,7 +35,7 @@ I - Ao Norte, partindo do ponto em que a estrada de ferro RV-C cruza a linha div
 
 IV - A Oeste, limita-se com o Município de são João do Rio do Peixe até a ferrovia RV-C, ponto de partida.
 
-Art. 2Q - O Município de Marizópolis fica tegrado
+Art. 2º - O Município de Marizópolis fica tegrado
 
 CAE/vls
 
@@ -47,11 +47,11 @@ Fl.02
 
 à Comarca de Sousa.
 
-**Art. 39** - A instalação do Município dar-se-á em 19 de janeiro, com a posse do Prefeito, Vice-Prefeito e Vereadores, eleitos em pleito direto e simultâneo com os demais municí pios do País.
+**Art. 3º** - A instalação do Município dar-se-á em 19 de janeiro, com a posse do Prefeito, Vice-Prefeito e Vereadores, eleitos em pleito direto e simultâneo com os demais municí pios do País.
 
-**Art. 49** - Esta Lei entra em vigor na data de sua publicação.
+**Art. 4º** - Esta Lei entra em vigor na data de sua publicação.
 
-**Art. 59** - Revogam-se as disposições em contrário.
+**Art. 5º** - Revogam-se as disposições em contrário.
 
 PALÂCIO DO GOVERNO DO ESTADO DA PARAíBA, em João Pessoa, 04 de abril de 1994;1069 da Proclamação da República.
 

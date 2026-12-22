@@ -23,13 +23,13 @@ O Governador do Estado da Paraíba Faço saber que, de acordo com o art. 31, § 
 
 #### CAPÍTULO I
 
-**Art. 10** - O Quadro de Oficiais de Administração(Q0A) e o Quadro de Oficiais Especialistas (QE), reestruturados pela presente Lei, serão constituídos de 29s Tenentes PM; 19s Tenentes PM e Capitães PM.
+**Art. 1º** - O Quadro de Oficiais de Administração(Q0A) e o Quadro de Oficiais Especialistas (QE), reestruturados pela presente Lei, serão constituídos de 29s Tenentes PM; 19s Tenentes PM e Capitães PM.
 
 **§ 10** - O acesso ao primeiro posto far-se- entre os SubTenentes PM (BM) e 19s Sargentos PM (BM) (Combatentes) para o QOA e entre os SubTenentes PM (BM) e 19s Sargentos Especialistas PM (BM) para o QOE, de conformidade com as normas estabelecidas na presente Lei.
 
 **§ 29** - As praças pertencentes às Qualificações Poli ciais-Militares Particulares que não possuam especialidades correlatas que as habilitem ao Q0E, concorrerão ao ingresso no QOA em condições de igualdade com os Combatentes.
 
-**Art. 20** - Os integrantes dos QOA e Q0E destinam-se, respectivamente, ao exercício de funções de caráter burocrático e especializado em todos os Órgãos da Corporação que, por sua natureza, não sejam privativas de outros Quadros, e que não possam ou não devam ser exercidas por civis habilitados.
+**Art. 2º** - Os integrantes dos QOA e Q0E destinam-se, respectivamente, ao exercício de funções de caráter burocrático e especializado em todos os Órgãos da Corporação que, por sua natureza, não sejam privativas de outros Quadros, e que não possam ou não devam ser exercidas por civis habilitados.
 
 **Art. 39** - Os Oficiais do QOA e do Q0E só poderão exercer as funçoes especificas dos seus respectivos Quadros e constantes belo Comandante • dos Quadros de Organizaçao da Polícia Militar, elaborado,
 

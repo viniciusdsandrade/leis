@@ -19,6 +19,6 @@ ESTADO DE ALAGOAS ASSEMBLÉIA LEGISLATIVA ESTADUAL RESOLUÇÃO n. 271 de 14 de m
 
 O PRESIDENTE DA ASSEMBLÉIA LEGISLATIVA FAZ SABER QUE O PODER LEGISLATIVO decreta e promulga a seguinte resolução:
 
-**Art. 19** - Fica o Deputado Nelson Costa autorizado à ausen- car-se do Território Nacional, compondo a comitiva do Senhor Governa dor do Estado, que irá participar do XIII Congresso Panamericano de Marketing, na cidade do Mexico.
+**Art. 1º** - Fica o Deputado Nelson Costa autorizado à ausen- car-se do Território Nacional, compondo a comitiva do Senhor Governa dor do Estado, que irá participar do XIII Congresso Panamericano de Marketing, na cidade do Mexico.
 
 **Art. 2º** - Esta Resolução entrará em vigor na data de sua publicação, revogadas as disposições em contrário. SALA DAS SESSÕES DA ASSEMBLÉTA LEGISLATIVA ESTADUAL, em Ma ceió, 14 de maio de 1 975. EDSON LINS Presidente em exercício. Publicada na Secretaria da Assembléia Legislativa Estadual, em Maceió, 14 de manto de 1 975. EDWALDO DE MEIRA BARBOSA Diretor Geral P'OAJAi

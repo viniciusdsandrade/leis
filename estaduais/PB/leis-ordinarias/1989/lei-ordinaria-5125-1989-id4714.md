@@ -23,13 +23,13 @@ Dispõe sobre o Imposto sobre a Bro- pr iedade de Veículos Automotores (IPVA) e
 
 O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei;
 
-**Art. 19** - o Imposto sobre a Propriedade de Veículos Automo tores (IPVA) tem como fato gerador a propriedade de veículos automotores, registrados ou licenciados neste Estado.
+**Art. 1º** - o Imposto sobre a Propriedade de Veículos Automo tores (IPVA) tem como fato gerador a propriedade de veículos automotores, registrados ou licenciados neste Estado.
 
 **Parágrafo único** - O imposto de que trata este artigo tem incidência anual e será lançado de acordo com o ano-calendário expedido pela Secretaria das Finanças.
 
-**Art. 29** - O imposto nao incide nas hipóteses em que o proprietário, residente no exterior, cujo veículo não seja registrado ou licenciado no País, obtiver licença, em caráter temporário, para trafegar no território nacional, de acordo com a legislação pertinente.
+**Art. 2º** - O imposto nao incide nas hipóteses em que o proprietário, residente no exterior, cujo veículo não seja registrado ou licenciado no País, obtiver licença, em caráter temporário, para trafegar no território nacional, de acordo com a legislação pertinente.
 
-**Art. 39** - ~ imune ao imposto a propriedade de veículos automotores que integrem o patrimônio:
+**Art. 3º** - ~ imune ao imposto a propriedade de veículos automotores que integrem o patrimônio:
 
 I- da União, dos Estados, do Distrito Federal, dos Municípios, das respectivas autarquias e fundações;
 
@@ -55,13 +55,13 @@ c) manterem escrituraç ão de suas receitas e despesas em livros revestido s de
 
 **§ 29** - O disposto neste artigo não exclui a atribuição da qualidade de responsáv el, nem dispensa da prática de atos que assegurem o cumprimen to de obrigaçõe s tributária s por parte de terceiros .
 
-**Art. 49** - São isentos do imposto:
+**Art. 4º** - São isentos do imposto:
 
 I - õ Corpo Diplomáti co acreditad o junto ao Go verno Brasileir o;
 
 II - os proprietá rios de ve-iculos automotor es, em relação a tratores e máquinas agrícolas de uso exclusivo em ati vidades rurais, de barcos de pesca artesanal ; III os veículos pertencen tes aos deficient es físicos VETADO.
 
-**Art. 59** - A Base de cálculo do imposto e o va lor venal do veículo automotor . Na fixação do valor venal serao consi-
+**Art. 5º** - A Base de cálculo do imposto e o va lor venal do veículo automotor . Na fixação do valor venal serao consi-
 
 **§ 19** - derados os seguintes elementos referente s ao veículo automotor :
 
@@ -85,9 +85,9 @@ li GOVERNO 00 'STAOO OA PARAIBA J
 
 **§ 39** - O valor venal do veículo automotor de origem estrangeira e o fixado pela autoridade federal competente, por ocasião do desembaraço aduaneiro:
 
-**Art. 69** - O valor do imposto constará de tabela anualmente expedida pelo Secretario das Finanças.
+**Art. 6º** - O valor do imposto constará de tabela anualmente expedida pelo Secretario das Finanças.
 
-**Art. 79** As alíquotas do imposto sao:
+**Art. 7º** As alíquotas do imposto sao:
 
 I 1% ( um por cento) para ônibus, micro-ônibus, caminhões, motos e similares (até 350cc) de procedência nacional, embarcações de casco de fibra e aeronaves, bem como para veiculos automotores que:
 
@@ -101,9 +101,9 @@ II - 2% (dois por cento) para automóveis, camionetas, utilitários nacionais, m
 
 III - 4% (quatro por cento) para automóveis, camionetas e utilitários estrangeiros.
 
-**Art. 89** - No caso de veículo automotor novo, o imposto calculado será reduzido proporcionalmente ao numero de meses decorridos no ano-calendário, anterior à data da aquisição.
+**Art. 8º** - No caso de veículo automotor novo, o imposto calculado será reduzido proporcionalmente ao numero de meses decorridos no ano-calendário, anterior à data da aquisição.
 
-**Art. 99** - Contribuintes do imposto sao as pessoas fisicas ou juridicas, residentes ou domiciliadas no Estado, proprietárias de veículos automotores sujeitos a registro ou licen ciamento em órgão federal ou estadual.
+**Art. 9º** - Contribuintes do imposto sao as pessoas fisicas ou juridicas, residentes ou domiciliadas no Estado, proprietárias de veículos automotores sujeitos a registro ou licen ciamento em órgão federal ou estadual.
 
 **Art. 10** - São solidariamente responsáveis p~
 

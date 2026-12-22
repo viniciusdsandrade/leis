@@ -21,25 +21,25 @@ LEI N.° 4.100 de Reajusta os valores dos níveis de vencimentos e salários dos
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 19** - Os valores dos níveis de vencimentos, os simbolos e as denominaçoes dos cargos do Quadro de Pessoal da Secretaria do Poder Legislativo passam a vigorar de acordo com os ANEXOS I,II,III, IV,V,VIII e IX. desta Je:.
+**Art. 1º** - Os valores dos níveis de vencimentos, os simbolos e as denominaçoes dos cargos do Quadro de Pessoal da Secretaria do Poder Legislativo passam a vigorar de acordo com os ANEXOS I,II,III, IV,V,VIII e IX. desta Je:.
 
-**Art. 29** - As Funções Gratificadas, designadas pelos símbolos FG-1, FG-2 e FG-2, ficam reajustadas de acordo com o Anexo VIII.
+**Art. 2º** - As Funções Gratificadas, designadas pelos símbolos FG-1, FG-2 e FG-2, ficam reajustadas de acordo com o Anexo VIII.
 
-**Art. 39** - Os níveis de vencimentos dos cargos declarados "ex - tintos quando vagar" (Lei 3.802/75, Art. 17, letra 'B"', n° 5, 6, 9 e 10) do Quadro Suplementar, são os fixados no ANEXO VII.
+**Art. 3º** - Os níveis de vencimentos dos cargos declarados "ex - tintos quando vagar" (Lei 3.802/75, Art. 17, letra 'B"', n° 5, 6, 9 e 10) do Quadro Suplementar, são os fixados no ANEXO VII.
 
-**Art. 49** - Os proventos do pessoal inativo da Secretaria do Poder Legislativo, excetuados os especificados no Artigo 39, da Lei n° 3.935/77, ficam reajustados em 40% (quarenta por cento).
+**Art. 4º** - Os proventos do pessoal inativo da Secretaria do Poder Legislativo, excetuados os especificados no Artigo 39, da Lei n° 3.935/77, ficam reajustados em 40% (quarenta por cento).
 
-**Art. 59** - Ficam reajustados para CR$ 2,600,00 (dois mil e seis centos cruzeiros), os Salários dos Servidores da Secretaria do Poder Legislativo, regidos pela Consolidação das Leis do Trabalho que percebam até CR$ 1.645,00 (Hum mil seiscentos e quarenta e cinco cruzeiros), atribuindo-se aos que aufiram acima deste valor um reajuste de 40% (quarenta por cento).
+**Art. 5º** - Ficam reajustados para CR$ 2,600,00 (dois mil e seis centos cruzeiros), os Salários dos Servidores da Secretaria do Poder Legislativo, regidos pela Consolidação das Leis do Trabalho que percebam até CR$ 1.645,00 (Hum mil seiscentos e quarenta e cinco cruzeiros), atribuindo-se aos que aufiram acima deste valor um reajuste de 40% (quarenta por cento).
 
-**Art. 69** - Os vencimentos dos cargos do Grupo Atividades de Nível Superior, Codigo PL-ANS-100, ficam reajustados de acordo com o ANEXO II.
+**Art. 6º** - Os vencimentos dos cargos do Grupo Atividades de Nível Superior, Codigo PL-ANS-100, ficam reajustados de acordo com o ANEXO II.
 
 2. ESTADO DA PARAIBA
 
-**Art. 79** - Os valores dos vencimentos dos cargos do Grupo Ser viços Técnicos Legislativos e do Grupo Serviços Jurídicos ficam reajustados em 40%, de acordo com os Anexos IV e V.
+**Art. 7º** - Os valores dos vencimentos dos cargos do Grupo Ser viços Técnicos Legislativos e do Grupo Serviços Jurídicos ficam reajustados em 40%, de acordo com os Anexos IV e V.
 
-**Art. 89** - Os Valores dos Vencimentos dos cargos integrantes do Grupo Serviços Auxiliares ficam reajustados nos termos do Anexo VI,desta Lei.
+**Art. 8º** - Os Valores dos Vencimentos dos cargos integrantes do Grupo Serviços Auxiliares ficam reajustados nos termos do Anexo VI,desta Lei.
 
-**Art. 99** - Os Vencimentos dos Cargos integrantes do GrupoồiSer viços Técnicos Auxiliares", são fixados de acordo com os valores constantes do
+**Art. 9º** - Os Vencimentos dos Cargos integrantes do GrupoồiSer viços Técnicos Auxiliares", são fixados de acordo com os valores constantes do
 
 ANEXO IX.
 

@@ -19,13 +19,13 @@ LEI COMPLEMENTAR Nº 142, DE 22 DE NOVEMBRO DE 1995. Institui o Piso Salarial pa
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA, fa ço saber que a Assembléia Legislativa decreta e eu sanciono se guinte Lei Complementar:
 
-**Art. 19** - Fica instituído o Piso Sala rial para os ocupantes do Grupo Ocupacional Magistério em início de carreira que exerçam as atividades de regência de Sala de Aula, con forme Anexo Único, desta Lei Complementar.
+**Art. 1º** - Fica instituído o Piso Sala rial para os ocupantes do Grupo Ocupacional Magistério em início de carreira que exerçam as atividades de regência de Sala de Aula, con forme Anexo Único, desta Lei Complementar.
 
-**Art. 29** - O Piso Salarial de que trata o Art. 19 será devido aos ocupantes de cargo de Especialista em: Ad ministração Escolar, Orientação Escolar, Supervisão Escolar, Inspe ção Escolar, Planejamento Escolar e, também, aos ocupantes de cargos de Técnicos em Assuntos Educacionais, Psicólogos e Técnicos em As suntos Culturais com formação em magistério e Bibliotecário (Nível Superior), que pertençam exclusivamente aos quadros da Secretaria de Estado da Educação e nesta exerçam suas atividades.
+**Art. 2º** - O Piso Salarial de que trata o Art. 19 será devido aos ocupantes de cargo de Especialista em: Ad ministração Escolar, Orientação Escolar, Supervisão Escolar, Inspe ção Escolar, Planejamento Escolar e, também, aos ocupantes de cargos de Técnicos em Assuntos Educacionais, Psicólogos e Técnicos em As suntos Culturais com formação em magistério e Bibliotecário (Nível Superior), que pertençam exclusivamente aos quadros da Secretaria de Estado da Educação e nesta exerçam suas atividades.
 
 **Parágrafo único** - Excluem-se da Comple mentação do Piso Salarial, constante do Anexo Único desta Lei Com plementar, os servidores do Grupo Ocupacional Magistério, que não estejam no exercício de funções docentes ou técnicas.
 
-**Art. 39** - O Piso Salarial de que trata a presente Lei Complementar remunera jornada de trabalho relativa a 40 (quarenta) horas semanais, resguardando proporcionalidade aos con tratos com carga horária diversa.
+**Art. 3º** - O Piso Salarial de que trata a presente Lei Complementar remunera jornada de trabalho relativa a 40 (quarenta) horas semanais, resguardando proporcionalidade aos con tratos com carga horária diversa.
 
 Oficial 1º3394 do dia 23/11/95 Blário Pub'icado no e 9010o7 e 000o1001es 1aran010400s2 000 150138002 polares Cometendo Corte e? 000 05 78100183 0029 0 0 01 2917 PEDRO TIOS
 
@@ -33,13 +33,13 @@ Oficial 1º3394 do dia 23/11/95 Blário Pub'icado no e 9010o7 e 000o1001es 1aran
 
 **Parágrafo único** - V E T A D O .
 
-**Art. 49** - A instituição do Piso Sala rial de que trata esta Lei Complementar, implica na extinção total da gratificação de produtividade prevista na Lei Complementar nº 130, de 19 de junho de 1995 e na Lei Complementar n° 139, de 15 de setembro de 1995.
+**Art. 4º** - A instituição do Piso Sala rial de que trata esta Lei Complementar, implica na extinção total da gratificação de produtividade prevista na Lei Complementar nº 130, de 19 de junho de 1995 e na Lei Complementar n° 139, de 15 de setembro de 1995.
 
 **Parágrafo único** - A Gratificação Técni ca de que trata o artigo 43, da Lei Complementar nº 67, de 09 de de zembro de 1992, somente será aplicável para a Complementação do Pi so Salarial, instituído nos termos do Art. 19 desta Lei Complemen tar.
 
-**Art. 59** - As despesas decorrentes de exe cução da presente Lei Complementar correrão por conta das dotações orçamentárias próprias do Estado.
+**Art. 5º** - As despesas decorrentes de exe cução da presente Lei Complementar correrão por conta das dotações orçamentárias próprias do Estado.
 
-**Art. 69** - Esta Lei Complementar entra em vigor na data de sua publicação, com efeitos financeiros a partir de 19 de novembro de 1995.
+**Art. 6º** - Esta Lei Complementar entra em vigor na data de sua publicação, com efeitos financeiros a partir de 19 de novembro de 1995.
 
 **Art. 7º** - Revogam-se as disposições em contrário e, em especial as Leis Complementares nºs 130, de 19 de junho de 1995 e 139, de 15 de setembro de 1995. Palácio do Governo do Estado de Rondô nia, em 22 de novembro de 1995, 1079 da República. VALDAR PATE DE MATOS Goverhador
 

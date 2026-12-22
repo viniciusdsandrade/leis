@@ -59,7 +59,7 @@ VI - Outros recursos a ele destinados. Parágrafo Unico - Dos recursos correspon
 
 **Art. 3°** - O montante dos recursos a que se refere o inciso V, do artigo 2º desta Lei, será aplicado, preferencialmente, nos setores de transportes, cnergia elétrica e recursos minerais,de acordo com legislação específica.
 
-**Art. 49** - Os recursos do FDE serão aplicados em pro gramas e projetos considerados prioritários ao desenvolvimento eco- nônico e social do Estado, de acordo com os critérios a serem baixa dos pelo Chefe do Poder Executivo, por proposta do Conselho de Desenvolvimento Estadual.
+**Art. 4º** - Os recursos do FDE serão aplicados em pro gramas e projetos considerados prioritários ao desenvolvimento eco- nônico e social do Estado, de acordo com os critérios a serem baixa dos pelo Chefe do Poder Executivo, por proposta do Conselho de Desenvolvimento Estadual.
 
 **Art. 5º** - O montante dos recursos previstos no arti go 2º, serão depositados no Banco do Estado da Paraíba S.A., consti \*• tuindo-se em conta gráfica da Conta Corrente de que trata o parágra
 

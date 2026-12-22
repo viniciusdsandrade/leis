@@ -19,6 +19,6 @@ ESTADO DA PARAÍBA • SS EMBLEIA LEGISLATIVA João Pessoa, P. B. IEI N$ 1.287, 
 
 O Presidente da Assembléia faz saber que o Poder Legia lativo de Estado decreta e promulga a seguinte Lei:
 
-**Art. 18** - Fica elevada para & 600,00 (seiscentos cru #•imos) mensais a pensão concedida a d. Herenite Lourenço de Albu- quemque e seus filhos menores - Inácio Sebastião de Albuquerque e Gengi Hebastião de Albuquerque.
+**Art. 1º** - Fica elevada para & 600,00 (seiscentos cru #•imos) mensais a pensão concedida a d. Herenite Lourenço de Albu- quemque e seus filhos menores - Inácio Sebastião de Albuquerque e Gengi Hebastião de Albuquerque.
 
-**Art. 28** - Fica aberto, no exercício de 1955, o crédito de 7.200,00 (sete mi1 e duzentos cruzeiros) para atender às despe •a Decorrentes desta Le!. Paço da Assembléia Legislativa do Estado da Parafba, 26 é Setembro de 1955. Kswin tran PRESIDENTE лавинавай Almira I' SECRETÁRIO Antonio Daneio de Dimeito 20 SECRETÁRIO ( Publicada no DIÁRIO DA ASSEMBLEIA de 29-Setembro-1955)
+**Art. 2º** - Fica aberto, no exercício de 1955, o crédito de 7.200,00 (sete mi1 e duzentos cruzeiros) para atender às despe •a Decorrentes desta Le!. Paço da Assembléia Legislativa do Estado da Parafba, 26 é Setembro de 1955. Kswin tran PRESIDENTE лавинавай Almira I' SECRETÁRIO Antonio Daneio de Dimeito 20 SECRETÁRIO ( Publicada no DIÁRIO DA ASSEMBLEIA de 29-Setembro-1955)

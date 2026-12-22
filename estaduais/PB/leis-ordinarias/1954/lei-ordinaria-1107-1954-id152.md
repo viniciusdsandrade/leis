@@ -19,12 +19,12 @@ ESTADO DA PARAÍBA ASS EMBLEIA LEGISLATIVA João Pessoa, P. B. IEI NO 1.207, DE 
 
 O Presidente da Assembléia fas saber que o Poder Legia lativo do Estado decreta e promulga a seguinte Leis
 
-**Art. 18** - Fica instituida, en favor dos menores Jais Gonzaga de Oliveira, João Braz de Oliveira e Maria Amanda de Olivei ra, filhos do ex-servidor do Batado, Júlio Braz de Oliveira, a peg são mensal de (} 500,00 (quinhentos cruzeiros).
+**Art. 1º** - Fica instituida, en favor dos menores Jais Gonzaga de Oliveira, João Braz de Oliveira e Maria Amanda de Olivei ra, filhos do ex-servidor do Batado, Júlio Braz de Oliveira, a peg são mensal de (} 500,00 (quinhentos cruzeiros).
 
-**Art. 29** - A pensão de que tratado artigo anterior, 49 rá dividida em partes iguais entre os beneficiários e paga à sua ta nitora, sra. Enedina Maria da Conceição.
+**Art. 2º** - A pensão de que tratado artigo anterior, 49 rá dividida em partes iguais entre os beneficiários e paga à sua ta nitora, sra. Enedina Maria da Conceição.
 
 **Parágrafo único** - Os beneficiários perderão o direito aos favores desta Lei ao atingirem a maioridade.
 
-**Art. 38** - Fica o Governador do Estado autorizado a A brir o crédito necessário ao cumprimento da presente lei, que entre rá en vigor na data de sua publicação.
+**Art. 3º** - Fica o Governador do Estado autorizado a A brir o crédito necessário ao cumprimento da presente lei, que entre rá en vigor na data de sua publicação.
 
-**Art. 48** - Revogan-se as disposições em contrário. 25 de Desembro De l da Assembléia Legielativa do Bstado de Paraíba, 18 SECRETÁRIO Dal alos se asa 28 SECRETARIO (Publicada no DIÁRIO DA ASSEMBLÉIA de 21-dezembro-1954).
+**Art. 4º** - Revogan-se as disposições em contrário. 25 de Desembro De l da Assembléia Legielativa do Bstado de Paraíba, 18 SECRETÁRIO Dal alos se asa 28 SECRETARIO (Publicada no DIÁRIO DA ASSEMBLÉIA de 21-dezembro-1954).

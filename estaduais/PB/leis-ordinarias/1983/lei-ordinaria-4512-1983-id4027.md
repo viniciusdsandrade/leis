@@ -21,8 +21,8 @@ LEI N.° 4.512 outubro Reconhece de Utilidade Pu blica a ASSOCIAÇÃO UNIÃO DA 
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 10** - Fica reconhecida de Utilidade Publica a ASSOCIAÇÃO UNIÃO DA BEIRA RIO, entidade beneficente e recreativa sem fins lucrativos.
+**Art. 1º** - Fica reconhecida de Utilidade Publica a ASSOCIAÇÃO UNIÃO DA BEIRA RIO, entidade beneficente e recreativa sem fins lucrativos.
 
-**Art. 20** - Revogadas as disposições em contrário: esta Lei entrara em vigor na data de sua publicação. PALACIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 03 de outubro de 1983; 950 da Proclamação da Republica. Luis Silvio Ramalho Secretario do Interior e Justiça
+**Art. 2º** - Revogadas as disposições em contrário: esta Lei entrara em vigor na data de sua publicação. PALACIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 03 de outubro de 1983; 950 da Proclamação da Republica. Luis Silvio Ramalho Secretario do Interior e Justiça
 
 PUBLICADO NO D. OFICIAL DESTA DATA Em 05/ 10 / 1983 Suleide

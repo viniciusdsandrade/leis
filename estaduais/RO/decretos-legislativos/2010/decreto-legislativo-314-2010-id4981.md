@@ -13,6 +13,8 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 314, de 17 de março de 2010
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 QJt;; 'I ESTADO DE RONDÓNIA oz=O:~..!§..J~ Autor :i?..il.f?. ~J.o I D. d.1í" ASSEMBLÉIA LEGISLATIVA '
 
 DECRETO LEGISLATIVO N° 314, DE 17 DE MARÇO DE 2010.
@@ -23,9 +25,9 @@ O PRESIDENTE DA ASSEMBLÉIA LEGISLATIVA DO ESTADO DE RONDÔNIA decreta:
 
 Faço saber que a Assembléia Legislativa decretou, nos termos dos artigos 166 e do artigo 167 do Regimento Interno, e eu, Neodi Carlos Francisco de Oliveira, Presidente, promulgo o seguinte Decreto Legislativo:
 
-Art. 10• Fica concedido Título Honorífico de Honra ao Mérito ao Senhor HENRY ANTONY RODRIGUES, em reconhecimento aos relevantes serviços prestados ao Estado.
+Art. 1º• Fica concedido Título Honorífico de Honra ao Mérito ao Senhor HENRY ANTONY RODRIGUES, em reconhecimento aos relevantes serviços prestados ao Estado.
 
-Art. 20• Este Decreto Legislativo entra em vigor na data de sua publicação.
+Art. 2º• Este Decreto Legislativo entra em vigor na data de sua publicação.
 
 ASSEMBLÉIA LEGISLAT A, 17 de março de 2010.
 

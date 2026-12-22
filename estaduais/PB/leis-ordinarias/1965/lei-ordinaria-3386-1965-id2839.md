@@ -31,6 +31,6 @@ PUBLICADO NO D. OFCIAL DESTA DATA Em 28/ 12 / 1965
 
 **Art. 3º** - Ficam vinculados ao nível F-22, quatorze (14) cargos de Professor, isolados, de provimento efetivo, lotados na Escola Modêlo do Estado.
 
-**Art. 49** - É o Poder Executivo autorizado a abrir, pe la Secretaria de Educação e Cultura, créditos especiais até às importâncias de Cr$ 2.400.000 (dois milhões e quatrocentos mil cruzeiros) e Cr$ 6.900.000 (seis milhoes e novecentos mil cruzeiros), para fazer face às despesas com a execu - ção desta Lei, respectivamente, neste e no próximo exercício de 1966.
+**Art. 4º** - É o Poder Executivo autorizado a abrir, pe la Secretaria de Educação e Cultura, créditos especiais até às importâncias de Cr$ 2.400.000 (dois milhões e quatrocentos mil cruzeiros) e Cr$ 6.900.000 (seis milhoes e novecentos mil cruzeiros), para fazer face às despesas com a execu - ção desta Lei, respectivamente, neste e no próximo exercício de 1966.
 
-**Art. 59** - Revogadas as disposições em contrário, en trará a presente Lei em vigor no dia primeiro do mês imediato ao da sua publiạẠạỊ cação. Palácio do Govêrno do Estado da Paraíba, em João Pes soa, 22 de dezembro de 1965; ano 77º da Proclamação da República.
+**Art. 5º** - Revogadas as disposições em contrário, en trará a presente Lei em vigor no dia primeiro do mês imediato ao da sua publiạẠạỊ cação. Palácio do Govêrno do Estado da Paraíba, em João Pes soa, 22 de dezembro de 1965; ano 77º da Proclamação da República.

@@ -19,10 +19,10 @@ GOVERNO DA PARAIBA LEl N. 2.173 de 14 de Outubro de 19 59 Eleva subvenção.
 
 O Governador do Estado da Paralba : Faço saber que o Poder Legislativo decreta e eu sanci ono a seguinte Lei:
 
-**Art. 18** - Fica elevada para C$ 30.000,00 (trinta mil cruzeiros) mensais, a subvenção concedida ao Instituto de Proteção e Assistência à Infância da Paraíba.
+**Art. 1º** - Fica elevada para C$ 30.000,00 (trinta mil cruzeiros) mensais, a subvenção concedida ao Instituto de Proteção e Assistência à Infância da Paraíba.
 
-**Art. 22** - Para ocorrer às despesas decorrentes da pre sente lei, no corrente exercício, fica aberto à Secretaria das Fi - nanças na rubrica - SUBVENÇÕES - o crédito especial de Cr 60.000,00 (sessenta mil cruzeiros).
+**Art. 2º** - Para ocorrer às despesas decorrentes da pre sente lei, no corrente exercício, fica aberto à Secretaria das Fi - nanças na rubrica - SUBVENÇÕES - o crédito especial de Cr 60.000,00 (sessenta mil cruzeiros).
 
-**Art. 32** - A presente Lei entrará em vigor após sua pu blicação, revogadas as disposições em contrário. em João Pes- Palácio do Govêro do Estado da Paraíba, soa, 14 de outubro de 1959; 71ª da Proclamação da Repúbl ea edia тани
+**Art. 3º** - A presente Lei entrará em vigor após sua pu blicação, revogadas as disposições em contrário. em João Pes- Palácio do Govêro do Estado da Paraíba, soa, 14 de outubro de 1959; 71ª da Proclamação da Repúbl ea edia тани
 
 PUBLEADO NO D.O. 1 тль : 10 1959

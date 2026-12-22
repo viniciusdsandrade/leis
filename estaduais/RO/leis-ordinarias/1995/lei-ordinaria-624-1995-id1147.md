@@ -21,7 +21,7 @@ LEI N° 624, DE 19 DE OUTUBRO DE 1995. Institui o Programa Adote uma Escola no �
 
 O GOVERNADOR DO ESTADO DE RONDONIA, faço sa ber que a Assembléia Legislativa decreta e eu sanciono a seguin te Lei:
 
-**Art. 10** - Fica instituído, no âmbito da Re de Oficial de Ensino do Estado, o Programa Adote uma Escola.
+**Art. 1º** - Fica instituído, no âmbito da Re de Oficial de Ensino do Estado, o Programa Adote uma Escola.
 
 **Art. 2º** - O Programa Adote uma Escola é di rigido a empresas que desejam utilizar o espaço físico da rede estadual de ensino para veicularem suas propagandas, tendo como finalidade auxiliar a manutenção e melhoria de um estabelecimen to de ensino.
 
@@ -33,6 +33,6 @@ SEY OTIG reIp OreLESM OLL SORESHO DO ELIVI gaorer 0 30e 99 0001 Se Docer do ettr
 
 02.
 
-**Art. 49** - Esta Lei entra em vigor na data de sua publicação.
+**Art. 4º** - Esta Lei entra em vigor na data de sua publicação.
 
-**Art. 59** - Revogam-se as disposições em con trário. Palácio do Governo do Estado de Rondônia, em 19 de outubro de 1995, 107º da República. MaMassaras VALDIR RAUPP DE MATOS /Governador
+**Art. 5º** - Revogam-se as disposições em con trário. Palácio do Governo do Estado de Rondônia, em 19 de outubro de 1995, 107º da República. MaMassaras VALDIR RAUPP DE MATOS /Governador

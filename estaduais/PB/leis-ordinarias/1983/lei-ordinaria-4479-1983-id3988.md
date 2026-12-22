@@ -23,6 +23,6 @@ O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e
 
 **Art. 1º** - A atual Escola Estadual de 1º Frau de Jaguaribe, passa a ser denominada de Escola de l2 grau Professora Tércia Bonavides.
 
-**Art. 22** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. PALACIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 28 de junho de 1983; 959 da Proclamação da República. AĞA WILSON LEITE Governador JOSÉ JACKSON CARNEIRO DE CARVALHO Secretário da Educação e Cultura
+**Art. 2º** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. PALACIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 28 de junho de 1983; 959 da Proclamação da República. AĞA WILSON LEITE Governador JOSÉ JACKSON CARNEIRO DE CARVALHO Secretário da Educação e Cultura
 
 PUBLICADO NO D. OFICIAL DESTA DATA Em ///11 / 19-

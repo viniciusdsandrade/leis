@@ -23,9 +23,9 @@ O GOVERNADOR DO ESTADO DA PARAÍBA:
 
 Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 10** Fica denominada de Dejanira Amélia da Silva a Creche situada na Comunidade Chã do Marinho, localizada no Município de Lagoa Seca, neste Estado.
+**Art. 1º** Fica denominada de Dejanira Amélia da Silva a Creche situada na Comunidade Chã do Marinho, localizada no Município de Lagoa Seca, neste Estado.
 
-**Art. 20** Esta Lei entra em vIgor na data de sua publicação.
+**Art. 2º** Esta Lei entra em vIgor na data de sua publicação.
 
 PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 07 de abril , de 2011; 123" da Proclamação da República.
 

@@ -27,6 +27,6 @@ O GOVERNADOR DO ESTADO DA PARAÍBA:
 
 Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 10** Fica reconhecido de Utilidade Pública o Grupo Flor Mulher, localizado no Municfpio de Santa Rita, neste Estado.
+**Art. 1º** Fica reconhecido de Utilidade Pública o Grupo Flor Mulher, localizado no Municfpio de Santa Rita, neste Estado.
 
 **Art. 2** 0 Esta Lei entra em vigor na data de sua publicação. • • PALACIO DO GOVERNO DO ESTADO DA PARAIBA. em João Pessoa, 27 de mai o ,de 2010; 1220 da Proclamação da República .

@@ -19,10 +19,10 @@ GOVERNO DA PARAÍBA LEIN. 906, de 3 de de 19 53. agosto Autoriza o Poder Executi
 
 O Governador do Estado da Paralba; Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 10** - Fica o Governador autorizado a conceder, pelo prazo de dez (10) anos, à firma Teonas & Cia. Itda., isenção de todos os impostos estaduais relacionados com instala ção, funcionamento e atividade mercantis, neste Estado, de uma fábrica de tubos de aço galvanizados, arames para pregos, embalagem e farpados e parafusos em geral.
+**Art. 1º** - Fica o Governador autorizado a conceder, pelo prazo de dez (10) anos, à firma Teonas & Cia. Itda., isenção de todos os impostos estaduais relacionados com instala ção, funcionamento e atividade mercantis, neste Estado, de uma fábrica de tubos de aço galvanizados, arames para pregos, embalagem e farpados e parafusos em geral.
 
 **Parágrafo único** - 0 prazo de 1senção, refer1- do neste artigo, contar-se-a a partir do início dos serviços de instalação da industria.
 
-**Art. 22** - Esta lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 3 de agosto de 1953; 650 da Proclamação da Repú - blica. toas Demandę de hina
+**Art. 2º** - Esta lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 3 de agosto de 1953; 650 da Proclamação da Repú - blica. toas Demandę de hina
 
 Publicada no DIÁRIO OFICIAL desta data. SECRETARIA DO GOVERNO, 8-AgOsto-1953

@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 145, de 27 de dezembro de 1995
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 GOVERNO DO ESTADO DE RONDÔNIA
 
 LEI COMPLEMENTAR N° 145 , DE 27 DE DEZEMBRO DE 1995.
@@ -25,7 +27,7 @@ Cria o Conselho Estadual de Assistência Social, o Fundo Estadual de Assistênci
 
 DA NATUREZA E FINALIDADE
 
-Art. 1Q - Fica criado o Conselho Estadual
+Art. 1º - Fica criado o Conselho Estadual
 
 de Assistênica Social - CEAS, órgão superior de deliberação co legiada, articulador das demais políticas públicas que desen volvem ações de assistência social, observado o disposto no ar tigo 16, inciso IV da Lei Federal n° 8.742, de 07 de dezembro de 1993.
 
@@ -33,7 +35,7 @@ de Assistênica Social - CEAS, órgão superior de deliberação co legiada, art
 
 DAS DIRETRIZES E OBJETIVOS
 
-Art. 2Q - A organização da Assistência So ciai tem como base as seguintes diretrizes:
+Art. 2º - A organização da Assistência So ciai tem como base as seguintes diretrizes:
 
 1 - descentralização político-administrati va para os municípios e comando único das ações em cada esfera do governo;
 

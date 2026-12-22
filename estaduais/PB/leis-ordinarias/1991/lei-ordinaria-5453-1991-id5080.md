@@ -23,11 +23,11 @@ Reconhece de Utilidade Pública a Associação de Desenvolvimento Comunitário s
 
 O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanc10no a seguinte lei:
 
-**Art. 10** - Fica reconhecida de Utilidade Pública a Associação de Desenvolvimento Comunitário São Sebastião, com sede no Mu nicípio de Riacho dos Cavalos, Comarca de Catolé do Rocha, neste Esta do.
+**Art. 1º** - Fica reconhecida de Utilidade Pública a Associação de Desenvolvimento Comunitário São Sebastião, com sede no Mu nicípio de Riacho dos Cavalos, Comarca de Catolé do Rocha, neste Esta do.
 
-**Art. 20** - Esta Lei entra em vigor na data de sua publi cação.
+**Art. 2º** - Esta Lei entra em vigor na data de sua publi cação.
 
-**Art. 30** - Revogam-se as disposições em contrário.
+**Art. 3º** - Revogam-se as disposições em contrário.
 
 PALÃCIO DO GOVERNO DO ESTADO DA PARA!BA, em João Pessoa, 06 de setembro de 1991; 1030 da Proclamação da República •
 

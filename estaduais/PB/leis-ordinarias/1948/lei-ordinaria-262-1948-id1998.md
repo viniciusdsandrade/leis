@@ -21,8 +21,8 @@ LEI N° 262, DE 10 DE DEZEMBRO DE 1948 Concede pensão a D. Maria Nunes da Silva
 
 O Presidente da Assembléia faz saber que o Poder Legislativo do Estado decreta e promulga a seguinte Lei:
 
-**Art. 18** - Fica concedida a D. Maria Nunesda Silva, viúva de José Faustino da S1lva, ex-oficial da Fôr ça Policial do Estado, uma pensão mensal de @$ 400,00 (qua trocentos cruzeiros), a vigorar de 18 de Janeiro de 1949.
+**Art. 1º** - Fica concedida a D. Maria Nunesda Silva, viúva de José Faustino da S1lva, ex-oficial da Fôr ça Policial do Estado, uma pensão mensal de @$ 400,00 (qua trocentos cruzeiros), a vigorar de 18 de Janeiro de 1949.
 
-**Art. 28** - Revogam-se as disposições em contrario. Paço da Assembléia Legislativa do Estado da Paraíba, em 10 de Dezembro de 1948. Janel Guilherme Epity вави ванві УЕРМ/
+**Art. 2º** - Revogam-se as disposições em contrario. Paço da Assembléia Legislativa do Estado da Paraíba, em 10 de Dezembro de 1948. Janel Guilherme Epity вави ванві УЕРМ/
 
 Pablloado no DIÁRIO OPICIAL do dia 15 de do- sombro corranto. SECRHTANIA DA ASELMELÉIA LEOLILATIVA, 15-DO- santro-1940.

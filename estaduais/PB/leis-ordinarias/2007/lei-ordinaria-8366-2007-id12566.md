@@ -29,7 +29,7 @@ O GOVERNADOR DO ESTADO DA PARAÍBA:
 
 Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 10** Fica concedida a Comenda de Incentivo à Educação Darcy Ribeiro ao Ministro da Educação Fernando Haddad.
+**Art. 1º** Fica concedida a Comenda de Incentivo à Educação Darcy Ribeiro ao Ministro da Educação Fernando Haddad.
 
 **Art. 2°** Esta Lei entra em vigor, na data de sua publicação.
 

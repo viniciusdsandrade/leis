@@ -41,7 +41,7 @@ III - Aos indivíduos, em particular, cooperar com os órgãos e entidades compe
 
 ### TÍTULO II DO SISTEMA ESTADUAL DE SAUDE
 
-**Art. 39** - O complexo de serviços, do setor públi co e do setor privado, voltados para ações de interesse da saúde, constitui o SISTEMA DE SAUDE DO ESTADO DA PARAÍBA, organizado e disciplinado na forma desta Lei, abrangendo as atividades que visem a promoção, proteção e recuperação da saúde, integrados so Sis tema Nacional de Saúde, instituído pela Lei Federal n° 6.229, de 17 de julho de 1975.
+**Art. 3º** - O complexo de serviços, do setor públi co e do setor privado, voltados para ações de interesse da saúde, constitui o SISTEMA DE SAUDE DO ESTADO DA PARAÍBA, organizado e disciplinado na forma desta Lei, abrangendo as atividades que visem a promoção, proteção e recuperação da saúde, integrados so Sis tema Nacional de Saúde, instituído pela Lei Federal n° 6.229, de 17 de julho de 1975.
 
 **Art. 4°** - No planejamento e organização dos serviços de que trata o artigo anterior, o Estado observará as diretrizes da Política Nacional de Saúde.
 
@@ -109,7 +109,7 @@ XVIII - Executar outras medidas consideradas essen ciais à conquista e manuten�
 
 #### CAPÍTULO I DOS SERVIÇOS BÁSICOS DE SAUDE
 
-**Art. 99** - As atividades de saúde serão estrutu radas em ordem de complexidade crescente, a partir das mais simples, periféricas, e executadas pelos Serviços de Saúde, até as mais complexas, a cargo dos Serviços Especializados de Saúde. Parágrafo Unico - A fim de assegurar à população amplo acesso aos Serviços Básicos de Saúde, a instalação dos mesmos terá precedência sobre quaisquer outros de maior complexida de .
+**Art. 9º** - As atividades de saúde serão estrutu radas em ordem de complexidade crescente, a partir das mais simples, periféricas, e executadas pelos Serviços de Saúde, até as mais complexas, a cargo dos Serviços Especializados de Saúde. Parágrafo Unico - A fim de assegurar à população amplo acesso aos Serviços Básicos de Saúde, a instalação dos mesmos terá precedência sobre quaisquer outros de maior complexida de .
 
 **Art. 10** - Os Serviços Básicos de Saúde manterão entrosamento permanente com as unidades de maior complexidade, mais próximas, às quais, sempre que necessário, será encaminhada, sob garantia de atendimento, a clientela que exigir cuidados especi alizados.
 

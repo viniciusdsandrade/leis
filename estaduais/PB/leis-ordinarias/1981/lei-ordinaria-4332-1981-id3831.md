@@ -21,7 +21,7 @@ LEI N.° 4.332 dezembro "Cria o Distrito de AREIAS, no Município de Viraúna, e
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 19** - Fica criado o Distrito Administrativo e Judi ciário de AREIAS, com sede no povoado de igual nome, que é elevado à categoria de Vila, no Municipio de Virauna.
+**Art. 1º** - Fica criado o Distrito Administrativo e Judi ciário de AREIAS, com sede no povoado de igual nome, que é elevado à categoria de Vila, no Municipio de Virauna.
 
 **Art. 2º** - O Distrito ora criado terá os seguintes limi tes: Ao Nascente - Limita-se con o Sítio Cafundó, e Monte a) Video a margem esquerda da estrada que liga Viraúna a Luiz Gomes do vizinho Estado do Rio Grande do Norte, numa distância de 03 (três ) quilômetros.
 
@@ -31,10 +31,10 @@ c) Ao Norte - Limita-se com os sitios Saco dos Laurindos e o Serrote do Monte Vi
 
 d) Ao Sul aguas, a 02 (dois) quilômentros de distância,
 
-**Art. 39** - Fica o Poder Ixecutivo autorizado a criar , um Cartório de Pessoas Naturais e de Registro de Nascimento e Óbito, ben assim uma Sub-Delegacia de Polícia, com Jurisdição no Distrito ora instituido, na forma da Lei.
+**Art. 3º** - Fica o Poder Ixecutivo autorizado a criar , um Cartório de Pessoas Naturais e de Registro de Nascimento e Óbito, ben assim uma Sub-Delegacia de Polícia, com Jurisdição no Distrito ora instituido, na forma da Lei.
 
 PUBLICADO NO D. OFICIAL DESTA DATA em 18112 / 1981 Apudes Ref. 07.0p￾32
 
 E:P. GABINETE CIVIL DO GOVERNADOR LEI Nº 4.332ł DE 14 de dezembro DE 1981
 
-**Art. 42** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrario. PALACIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 14 de dezembro de 1981; 93º da Proclamação da Republica. (Tarcísio de Miranda Burity) GOVERNADOR (Ananias Pordeus Gadelha) SECRETÁRIO DO INTERIOR E JUSTIÇA
+**Art. 4º** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrario. PALACIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 14 de dezembro de 1981; 93º da Proclamação da Republica. (Tarcísio de Miranda Burity) GOVERNADOR (Ananias Pordeus Gadelha) SECRETÁRIO DO INTERIOR E JUSTIÇA

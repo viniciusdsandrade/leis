@@ -29,7 +29,7 @@ O GOVERNADOR DO ESTADO DA PARAÍBA:
 
 Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 10** Fica instituída a Semana Estadual de Educação Constitucional nas escolas públicas da rede estadual de ensino, com o objetivo de conscientizar os estudantes sobre a importãncia de estudar a CONSTITUIÇÃO FEDERAL e a CONSTITUIÇÃO ESTADUAL.
+**Art. 1º** Fica instituída a Semana Estadual de Educação Constitucional nas escolas públicas da rede estadual de ensino, com o objetivo de conscientizar os estudantes sobre a importãncia de estudar a CONSTITUIÇÃO FEDERAL e a CONSTITUIÇÃO ESTADUAL.
 
 **Parágrafo único** A semana instituída pela presente Lei tem como objetivo a ampla difusão da Educação Constitucjonal como preparo para o exercício da cidadania, situando-a no paradigma do Estado Democrático de Direito.
 

@@ -29,14 +29,14 @@ A ASSEMBLÉIA LEGISLATIVA DECRETA
 
 Paragrafo unico — A comenda instituida neste artigo so po» dera ser conferida ate, no máximo, duas vezes, em cada ano, através de Projetos de Decreto Legislativo subscrito, no minimo por um terço e aprovado, pela maioria absoluta, dos membros da Assembléia Legislativa.
 
-**Art. 29** -A Comenda Verde sera cunhada em prata e ouro e tra ✓
+**Art. 2º** -A Comenda Verde sera cunhada em prata e ouro e tra ✓
 
 ra em um dos seus versos o desenho em alto relevo de um Pau Brasil, es maltado em verde folha e no outro e nome do agraciado, a data do recebimento, o numero do Decreto Legislativo, o nome do seu autor, e sera entregue em Sessão Solene acompanhado do seu respectivo Diploma.
 
-**Art. 39** - A Comenda de que se refere este Decreto Legislativo, por ocasiao do seu lançamento, poderá ser concedida ate 13 (tre ze) homenageados.
+**Art. 3º** - A Comenda de que se refere este Decreto Legislativo, por ocasiao do seu lançamento, poderá ser concedida ate 13 (tre ze) homenageados.
 
-**Art. 49** — Este Decreto entra em vigor na data de sua publicação \*
+**Art. 4º** — Este Decreto entra em vigor na data de sua publicação \*
 
-**Art. 59** — Revogam—se as disposições em contrario
+**Art. 5º** — Revogam—se as disposições em contrario
 
 Paço da Assembléia Legislativa do Estado da Paraiba, em Joao Pessoa 20 de junho de 1995

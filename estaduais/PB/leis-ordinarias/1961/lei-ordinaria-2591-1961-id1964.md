@@ -21,9 +21,9 @@ LEI N. 2.591 dz 8 de de 19 61 Novembro Autoriza o Poder Ixecuti vo a construir u
 
 O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 12** - Fica o Poder Executivo autorizado a construir um prédio destinado à instalação do Pôsto de Higiene da cidade de São José da Iagoa Tapada.
+**Art. 1º** - Fica o Poder Executivo autorizado a construir um prédio destinado à instalação do Pôsto de Higiene da cidade de São José da Iagoa Tapada.
 
-**Art. 22** - Para ocorrer às despesas decorrentes desta Lei, fica o Govêro do Estado autorizado a abrir o crédito espe cial até a importância de Cr$ 600.000,00 (seiscentos mil cruzeiros) o qual terá vigência em três (3) exercícios.
+**Art. 2º** - Para ocorrer às despesas decorrentes desta Lei, fica o Govêro do Estado autorizado a abrir o crédito espe cial até a importância de Cr$ 600.000,00 (seiscentos mil cruzeiros) o qual terá vigência em três (3) exercícios.
 
 Art. 3ª - Revogadas as disposições em contrário, esta
 

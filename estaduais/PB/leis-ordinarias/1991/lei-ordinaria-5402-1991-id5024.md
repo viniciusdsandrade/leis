@@ -25,9 +25,9 @@ O GOVER NADOR DO ESTADO DA PARAÍB A: Faço saber que o Poder Legislativo decret
 
 Art. lQ - Fica reconh ecido de Utilida de Públic a o Clube de Mães Virgem dos Pobres de Lagoa Seca, com sede e foro na Cidade de Lagoa Seca-P b.
 
-Art. 2Q - Esta Lei entrar á em vigor na data de sua publica ção.
+Art. 2º - Esta Lei entrar á em vigor na data de sua publica ção.
 
-Art. 3Q - Revoga m-se as dispos ições em contrá rio.
+Art. 3º - Revoga m-se as dispos ições em contrá rio.
 
 PALÃCIO DO GOVERNO DO ESTADO DA PARA!BA, em João Pes soa, 26 de abril de 1991; 103Q da Proclam ação da Repúbl ica.
 

@@ -13,6 +13,8 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 334, de 21 de maio de 2012
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 &STc4DOBONAlIl ASSDeLEIA LEG/SLAT/VA
 
 Dispiie sobre a atribuicdo de Titulo de Cidadiia Piauiense ao Medico Fernando Co/ail Maluf.
@@ -21,11 +23,11 @@ o PRESlDENTE OA A SEMBLEIA LEGISLATIVA 00 ESTAOO DO PlAID Face saber que 0 Poder
 
 DECRETO LEGI LATrVO
 
-**Art. 10** Fica atribuido 0 Titulo de Cidadao Piauiense ao Medico Fernando Cotait Maluf pelos relevante services prestados a comunidade piauiense.
+**Art. 1º** Fica atribuido 0 Titulo de Cidadao Piauiense ao Medico Fernando Cotait Maluf pelos relevante services prestados a comunidade piauiense.
 
-**Art. 20** A entrega da honraria era feita em essao Solene da Assembleia Legislati a.
+**Art. 2º** A entrega da honraria era feita em essao Solene da Assembleia Legislati a.
 
-**Art. 30** Este Decreto Legislative entra em vigor na data de sua publicacao.
+**Art. 3º** Este Decreto Legislative entra em vigor na data de sua publicacao.
 
 PALACIO PETRONIO PORTELA, em Teresina (PI), 21 de maio de 2012.
 

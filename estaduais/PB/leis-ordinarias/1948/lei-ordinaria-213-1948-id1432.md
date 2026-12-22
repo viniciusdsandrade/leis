@@ -21,7 +21,7 @@ LEI N$ 213, DE 10 DE NOVEMORO DE 1948 Restaura denominaçao do município e cida
 
 O Presidente da Assembléta faz saber que o Io- des Legislativo do Estado decreta e promulga a seguinte Lei:
 
-**Art. 18** - A partir de 12 de janeiro de 1949, o município e cidade de Batalhão e o distrito e vila de Sarapó, deciolo mintolplo, voltarão às antigas denontrações de Tape- roé e Livramento, respectivamente.
+**Art. 1º** - A partir de 12 de janeiro de 1949, o município e cidade de Batalhão e o distrito e vila de Sarapó, deciolo mintolplo, voltarão às antigas denontrações de Tape- roé e Livramento, respectivamente.
 
 Art. 2$ - Revogam-se as disposições em contra- r100 Faço da Assembleia Legielativa do Estado da Fa- ralba, em 19 de Novembro de 1948. FRESIDENTE parte friteme Fratiz 10 SECRETARTO 2$ SECRETÁRIO
 

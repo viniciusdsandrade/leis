@@ -21,7 +21,7 @@ LEI COMPLEMENTAR 48 Modifica a Lei Complementar de nº 26, de 04 de dezembro de 
 
 O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 10** - O artigo 28, da Lei Complementar n° 26, de 04 de dezembro de 1981, passa a ter a seguinte redação: Artigo 28 - A Câmara Municipal é constituída de vereado res em número fixado nas seguintes proporções:
+**Art. 1º** - O artigo 28, da Lei Complementar n° 26, de 04 de dezembro de 1981, passa a ter a seguinte redação: Artigo 28 - A Câmara Municipal é constituída de vereado res em número fixado nas seguintes proporções:
 
 I - nos municípios de até mil habitantes ,nove vereadores;
 
@@ -41,9 +41,9 @@ PUBLICADO NO D. OFICIAL DEZA PATA Em 03! 12 / 1088 CABINETE TELLO GOVERNADOR REP
 
 GOVERNO DO ESTADO DA PARAÍBA
 
-**Art. 20** - O Tribunal Regional Eleitoral, na fixação do número de vagas às Câmaras Municipais, tomará como base de cálculo a população estimada pelo IBGE e redifinirá o número de vereadores sempre que houver alteração da legislação pertinente.
+**Art. 2º** - O Tribunal Regional Eleitoral, na fixação do número de vagas às Câmaras Municipais, tomará como base de cálculo a população estimada pelo IBGE e redifinirá o número de vereadores sempre que houver alteração da legislação pertinente.
 
-**Art. 30** - Esta Lei entra em vigor na data de sua publicação.
+**Art. 3º** - Esta Lei entra em vigor na data de sua publicação.
 
 **Art. 40** - Revogam-se as disposição em contrário. PALACIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 02 de dezembro de 1988; 1000 da Proclamação da República. Tamar diz TARCÍSIO DE MIRANDA BURITY GOVERNADOR
 

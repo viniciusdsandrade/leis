@@ -25,11 +25,11 @@ O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta 
 
 Art. lQ - Ficam estendidos aos servidores do Poder Judiciário os efeitos da Lei nQ 5.970, de 25 de novembro de 1994, e do Decreto 17.086, de 28 de novembro de 1994.
 
-Art. 2Q - As despesas decorrentes desta Lei correrao a conta de Recursos Orçamentários consignados em favor do Poder Judiciário.
+Art. 2º - As despesas decorrentes desta Lei correrao a conta de Recursos Orçamentários consignados em favor do Poder Judiciário.
 
-Art. 3Q - Esta Lei entra em vigor na data de sua publicação.
+Art. 3º - Esta Lei entra em vigor na data de sua publicação.
 
-Art. 4Q - Revogam-se as disposições em contrário.
+Art. 4º - Revogam-se as disposições em contrário.
 
 PALÃCIO DO GOVERNO DO ESTADO DA PARA!BA, em João Pessoa, 29 de dezembro de 1994; 106Q da Proclamação da República.
 

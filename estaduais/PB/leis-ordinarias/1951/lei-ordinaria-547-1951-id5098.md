@@ -21,7 +21,7 @@ LEI N. 547 de 14 de de 19 51. getembro Abre, pela Secretaria das F1- nanças, o 
 
 O Governador do Estado da Paraíba, Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 10** - Fica aberto, pela Secretaria das Finanças, o credito especial de M$ 1.500.000,00 (um milhão • quinhentos mil cruzeiros) destinado a aquisição de caminhões, jeeps, camionetes, automóveis e outros veículos a motor, pa ra uso do Estado.
+**Art. 1º** - Fica aberto, pela Secretaria das Finanças, o credito especial de M$ 1.500.000,00 (um milhão • quinhentos mil cruzeiros) destinado a aquisição de caminhões, jeeps, camionetes, automóveis e outros veículos a motor, pa ra uso do Estado.
 
 **Art. 2°** - Revogam-se as disposições em contrario. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 14 de setembro de 1 951; 63ª da Proclamação da Republica.
 

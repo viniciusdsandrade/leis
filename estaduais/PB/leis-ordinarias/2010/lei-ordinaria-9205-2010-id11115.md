@@ -23,7 +23,7 @@ O GOVERNADOR DO ESTADO DA PARAÍBA:
 
 Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 10** Fica incluída no Calendário de Eventos do Estado da Paraíba. a Festa da Padroeira de Nossa Senhora da Conceição do Muni cípio de Serra Branca, realizada anualmente no mês de dezembro.
+**Art. 1º** Fica incluída no Calendário de Eventos do Estado da Paraíba. a Festa da Padroeira de Nossa Senhora da Conceição do Muni cípio de Serra Branca, realizada anualmente no mês de dezembro.
 
 **Art. 2** 0 Esta Lei entra em vigor na data de sua publicação.
 

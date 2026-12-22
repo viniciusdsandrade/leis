@@ -23,11 +23,11 @@ Reconhece de Utilidade Pública a Associação dos Amigos e Moradores do Bairro 
 
 O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanc10no a seguinte Lei:
 
-**Art. 19** - Fica reconhecida de Utilidade Pública a As sociação dos Amigos e Moradores do Bairro Popular, com sede e foro na comarca de Santa Rita, neste Estado.
+**Art. 1º** - Fica reconhecida de Utilidade Pública a As sociação dos Amigos e Moradores do Bairro Popular, com sede e foro na comarca de Santa Rita, neste Estado.
 
-**Art. 29** - Esta Lei entra em vigor na data de sua publicação.
+**Art. 2º** - Esta Lei entra em vigor na data de sua publicação.
 
-**Art. 39** - Revogam-se as disposições em contrário.
+**Art. 3º** - Revogam-se as disposições em contrário.
 
 PALÃCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pes soa, 15 de outubro de 1991; 1039 da Proc amação da República.
 

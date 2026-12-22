@@ -19,6 +19,6 @@ ESTADO DA PARAÍBA ASSEMBLEIA LEGISLATIVA João Pessoa, P. B. LI NO 1.036, DE 18
 
 O Presidente da Assembléia faz saber que o Poder Legislativo do Estado decreta e promulga a seguinte Lei:
 
-**Art. 18** - Fica o Governador do Batado autorizado a doar à Prefoitura Municipal de Pombal, o edificio onde funcionou o Grapo Escolar \*João da Meta".
+**Art. 1º** - Fica o Governador do Batado autorizado a doar à Prefoitura Municipal de Pombal, o edificio onde funcionou o Grapo Escolar \*João da Meta".
 
-**Art. 28** - Revogan-se as disposições en contrário. Paço da Assemblóia Logialatira do Estado de Paraíba, 19 de Abr11 de 1954. šutions Ceni se Cora Ariti PRESIDENTE 10 SECRETÁRIO Lamei fe Lacete Juni ECHETARI (Publicada no DIÁRIO DO PODER LFGISLATIVO de 3 - 4 - 1954).
+**Art. 2º** - Revogan-se as disposições en contrário. Paço da Assemblóia Logialatira do Estado de Paraíba, 19 de Abr11 de 1954. šutions Ceni se Cora Ariti PRESIDENTE 10 SECRETÁRIO Lamei fe Lacete Juni ECHETARI (Publicada no DIÁRIO DO PODER LFGISLATIVO de 3 - 4 - 1954).

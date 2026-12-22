@@ -27,8 +27,8 @@ O GOVERNADOR DO ESTADO DA PARAÍBA:
 
 Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 10** Fica instituído o Registro do Fonó como Pau'imônio Imaterial do Estado da Paraíba.
+**Art. 1º** Fica instituído o Registro do Fonó como Pau'imônio Imaterial do Estado da Paraíba.
 
-**Art. 20** Esta Lei entra em vigor na data de sua publicação\_
+**Art. 2º** Esta Lei entra em vigor na data de sua publicação\_
 
 PALÁCIO DO GOVERl'lO DO ESTADO DA PARAÍBA, em João Pessoa, 10 de junho , de 2010; 1220 da Proclamação da República.

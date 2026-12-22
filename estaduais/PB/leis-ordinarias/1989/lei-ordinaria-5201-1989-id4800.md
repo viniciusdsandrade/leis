@@ -27,11 +27,11 @@ O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta 
 
 Da Serventia do Foro Judicial
 
-**Art. 19** - As Serventias do Foro Judicial, estatizadas pelo art. 280 das Disposições Constitucionais Gerais da Constituição Estad~ al, compreendem as que foram oficializadas pela EC n9 07, de 13.04.1977,re~ peitados os direitos adquiridos dos seus atuais ocupantes, no que se refere à titulação do cargo, bem ainda as que vagaram ou vierem a vagar a partir de 05 de outubro de 1988.
+**Art. 1º** - As Serventias do Foro Judicial, estatizadas pelo art. 280 das Disposições Constitucionais Gerais da Constituição Estad~ al, compreendem as que foram oficializadas pela EC n9 07, de 13.04.1977,re~ peitados os direitos adquiridos dos seus atuais ocupantes, no que se refere à titulação do cargo, bem ainda as que vagaram ou vierem a vagar a partir de 05 de outubro de 1988.
 
 **Parágrafo único** - As serventias judiciais estatizadas integram, também, as que foram providas na forma do art. 208 da Constituição Federal de 1967, com a modificação introduzida pela Ex: n9 22, de 29.06.1982.
 
-**Art. 29** - são efeitos imediatos da estatização:
+**Art. 2º** - são efeitos imediatos da estatização:
 
 r - Transformar o pessoal lotado nas serventias, serventuários ou titulares, em funcionários públicos estaduais, com cargo, denominação, atribuições e responsabilidade, número certo e pagamento pelos cofres estaduais;
 
@@ -49,11 +49,11 @@ IV - Instituir planos de carreira e ingresso no Quadro Permanente de Pessoal atr
 
 Do Quadro Permanente de Pessoal
 
-**Art. 39** - A partir da vigência desta Lei o ser viço das serventias do foro judicial no Estado da Paraíba compreende um Quadro Permanente de Pessoal, aqui instituído, desdobrado em Grupos Ocupacionais , Categorias Funcionais, cargos e funções aqui criados, especificado s e regidos.
+**Art. 3º** - A partir da vigência desta Lei o ser viço das serventias do foro judicial no Estado da Paraíba compreende um Quadro Permanente de Pessoal, aqui instituído, desdobrado em Grupos Ocupacionais , Categorias Funcionais, cargos e funções aqui criados, especificado s e regidos.
 
-**Art. 49** - A classificação dos cargos e funções do Quadro Permanente terá sua estrutura organizacion al básica estabelecida pelos ANEXOS I e II desta Lei, integrada pelos cargos, fun ções, símbolos e valores ali constantes.
+**Art. 4º** - A classificação dos cargos e funções do Quadro Permanente terá sua estrutura organizacion al básica estabelecida pelos ANEXOS I e II desta Lei, integrada pelos cargos, fun ções, símbolos e valores ali constantes.
 
-**Art. 59** - Todos os cargos sao de provimento efetivo, enquadrando-se nos seguintes Grupos Ocupacionais .
+**Art. 5º** - Todos os cargos sao de provimento efetivo, enquadrando-se nos seguintes Grupos Ocupacionais .
 
 De provimento Efetivo
 
@@ -61,7 +61,7 @@ I - Serviços Técnicos Judiciários - STJ
 
 II - Serviços Técnicos Auxiliares Especializados - STAE.
 
-**Art. 69** - Os Grupos Ocupacionais a que se refere o artigo anterior, abrangendo cada um atividades diversifica- das de natureza judiciária, definem-se como:
+**Art. 6º** - Os Grupos Ocupacionais a que se refere o artigo anterior, abrangendo cada um atividades diversifica- das de natureza judiciária, definem-se como:
 
 I serviços Técnicos Judiciários - STJ cons- - tituídos de cargos de Direção e desempenho superior, a nível de Administraçã o do Poder Judiciário, para cujo provimento será exigido diploma de bacharel em Direito, devidamente registrado, experiência comprovada na administraçã o pública e conduta ilibada;
 
@@ -71,13 +71,13 @@ lm GOVERNO DO ESTADO DA PARAISA -3-
 
 **Parágrafo único** Não concorrendo a inscrição do concurso Bacharel de Direito, serao admitidos candidatos sem a escolaridade superior, desde que tenham curso médio completo e experiência comprovada no serviço público.
 
-**Art. 79** - As categorias funcionais de provime~ to efetivo, mencionadas nos itens I e II do artigo anterior, serão distribuídas numa gradação vertical, nas classes "a", "b" e "c" ,coE respondentes, respectivamente, às Comarcas de primeira, segunda e terceira entrâncias.
+**Art. 7º** - As categorias funcionais de provime~ to efetivo, mencionadas nos itens I e II do artigo anterior, serão distribuídas numa gradação vertical, nas classes "a", "b" e "c" ,coE respondentes, respectivamente, às Comarcas de primeira, segunda e terceira entrâncias.
 
 **Parágrafo único** - Será de dez (10) pontos percentuais o acréscimo de vencimento entre uma categoria e a imediatamente anterior.
 
-**Art. 89** - Aos Escrivães pertencentes ao Grupo ocupacional a que refere o inciso I, do Art. 69, desta Lei, bem ainda aos Escrivães Substitutos, Escreventes, Avaliador, Depositários Públicos, Contadores, Partidores, Distribuidores, pertencentes ao Grupo Ocupacional referido no inciso II, do mesmo artigo, f~ cam atribuídas as gratificações especiais de 150% para todas as entrâncias, com base no que dispõe o art. 197, XV, da Lei Complementar n9 39, de 26.12.85.
+**Art. 8º** - Aos Escrivães pertencentes ao Grupo ocupacional a que refere o inciso I, do Art. 69, desta Lei, bem ainda aos Escrivães Substitutos, Escreventes, Avaliador, Depositários Públicos, Contadores, Partidores, Distribuidores, pertencentes ao Grupo Ocupacional referido no inciso II, do mesmo artigo, f~ cam atribuídas as gratificações especiais de 150% para todas as entrâncias, com base no que dispõe o art. 197, XV, da Lei Complementar n9 39, de 26.12.85.
 
-**Art. 99** - Os Oficiais de Justiça de 19, 29 e 39 entrâncias, e os Porteiros de Auditórios de 39 entrância, perceberão vencimentos iniciais de conformidade com o Anexo II, desta Lei, e as gratificações previstas nos incisos I e III, da Lei n9 5.072, de 23.08.88, assegurado o direito de permanência aos atuais ocupantes do Cargo, nomeados ou designados para o exercício das fun ç\_ões, em da ta anterior à promulgação da Constituição Federal.
+**Art. 9º** - Os Oficiais de Justiça de 19, 29 e 39 entrâncias, e os Porteiros de Auditórios de 39 entrância, perceberão vencimentos iniciais de conformidade com o Anexo II, desta Lei, e as gratificações previstas nos incisos I e III, da Lei n9 5.072, de 23.08.88, assegurado o direito de permanência aos atuais ocupantes do Cargo, nomeados ou designados para o exercício das fun ç\_ões, em da ta anterior à promulgação da Constituição Federal.
 
 **Art. 10** - Os Oficiais de Justiça e os Escri- vaes que prestam serviço junto as Varas Criminais, de Família e Jui zado de Menores, perceberão a gratificação a que se refere o art. 39, inciso I, da Lei n9 5.072, de 23.08.88, acrescida de um terço (1/3), a titulo de compensação.
 

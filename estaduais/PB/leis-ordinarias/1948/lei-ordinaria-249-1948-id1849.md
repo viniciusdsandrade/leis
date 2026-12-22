@@ -21,12 +21,12 @@ LEI N. 249 de 9 de DEZEMBRO de 194 8 Concede subvenção à Casa do Estudante da
 
 O Governador do Estado da Paraíba; Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei :
 
-**Art. 19** - Fica concedida à Casa do Estudan te da Paraíba, com sede nesta capital, a subvenção anual de trinta e seis mil cruzeiros (@$ 36.000,00), a ser paga em parcelas mensais de três mil cruzeiros ($ 3.000,00).
+**Art. 1º** - Fica concedida à Casa do Estudan te da Paraíba, com sede nesta capital, a subvenção anual de trinta e seis mil cruzeiros (@$ 36.000,00), a ser paga em parcelas mensais de três mil cruzeiros ($ 3.000,00).
 
 **Art. 2°** - A subvenção de que trata a presente
 
 lei entrará em vigor a partir de 10 de janeiro de 1949, de vendo ser consignada no orçamento para o mesmo ano, sen do o pagamento efetuado à direção responsavel pela administra ção daquela entidade.
 
-**Art. 30** - Revogam-se as disposições em contrá rio. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 9 de dezembro de 1948; 602 da proclamação- da República. Comed Eiguei artebraga Sueco
+**Art. 3º** - Revogam-se as disposições em contrá rio. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 9 de dezembro de 1948; 602 da proclamação- da República. Comed Eiguei artebraga Sueco
 
 Publicado no dia 12 de dezembro corrente no DI- ÁRIO OFICIAL. Secretaria do Governo 13 de dezembro de 1948.

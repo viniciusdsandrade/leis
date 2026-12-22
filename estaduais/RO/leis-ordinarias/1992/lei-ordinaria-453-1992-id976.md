@@ -13,17 +13,19 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 453, de 23 de dezembro de 1992
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 LEI NQ 453 , DE 23 DE DEZEMBRO DE 1992
 
 Altera, revigora e revoga dispositi vos da Lei nQ 223, de 27 de janeiro de 1989, modificada pelas Leis nQs 232, de 29 de junho de 1989, 306 , de 08 de abril de 1991 e 353, de 27 de dezembro de 1991.
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA, faço sa ber que a Assembléia Legislativa decreta e eu sanciono a seguinte Lei:
 
-Art. 1Q - Os dispositivos da Lei nQ 223, de 27 de janeiro de 1989, que instituiu o Imposto sobre Operações re lativas â Circulação de Mercadorias e sobre a Prestação de Servi ços de Transporte Interestadual e Intermunicipal e de Comunicação, abaixo enumerados, passam a vigorar com as seguintes alterações:
+Art. 1º - Os dispositivos da Lei nQ 223, de 27 de janeiro de 1989, que instituiu o Imposto sobre Operações re lativas â Circulação de Mercadorias e sobre a Prestação de Servi ços de Transporte Interestadual e Intermunicipal e de Comunicação, abaixo enumerados, passam a vigorar com as seguintes alterações:
 
 "Art. 2Q - O Imposto sobre Operações relati. vas à Circulação de Mercadorias e sobre Prestação de Serviços de Transporte Interestadual e Intermunicipal e de Comunicação- ICMS, de competência dos Estados, tem como fato gerador as prestações de serviços de transporte interestadual e intermunicipal e de co municação, ainda que as operações e as prestações se iniciem no exterior.
 
-Art. 3Q -
+Art. 3º -
 
 **§ 1°** - ..
 
@@ -39,7 +41,7 @@ dor fiduciante em favor do credor fiduciário; b)
 
 c) transmissão de domínio do credor em vir tude da extinção, pelo pagamento da garantia;
 
-Art. 6Q -
+Art. 6º -
 
 § 3Q - O crédito do imposto, relativo ã en trada de mercadoria cuja saída esteja alcançada por diferimento , será transferido ao responsável pelo recolhimento do imposto dife rido, através da mesma nota fiscal que acobertar a saída da merca doria.
 

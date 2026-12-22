@@ -13,6 +13,8 @@ baixado_em: 2026-10-15
 ---
 # Resolução nº 49, de 23 de setembro de 1992
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 RESOLUÇÃO NQ 049
 
 Altera, suprime e acrescenta dispositivos ao Regimento Interno.
@@ -25,9 +27,9 @@ Art. lQ - Os dispositivos do Regimento Interno a seguir, passam a vigorar com a 
 
 § 2Q - passa a ser o Parágrafo único.
 
-Art. 6Q - Para a terceira sessão legislativa de cada legislatura, a eleição da Mesa Diretora far-se-á no primeiro dia do mês de outubro da sessão legislativa anterior e sua posse dar-se-á ao primeiro dia do mês de fevereiro, subseqüente, em sessão especialmente convocada, observado o disposto neste Capítulo.
+Art. 6º - Para a terceira sessão legislativa de cada legislatura, a eleição da Mesa Diretora far-se-á no primeiro dia do mês de outubro da sessão legislativa anterior e sua posse dar-se-á ao primeiro dia do mês de fevereiro, subseqüente, em sessão especialmente convocada, observado o disposto neste Capítulo.
 
-Art. 9Q -
+Art. 9º -
 
 § lQ- ....•.•..........•......•......•...•...
 
@@ -101,6 +103,6 @@ Art. 6O - •••••••••••••••••••••••�
 
 **Art. 230** - Só caberão emendas à redação final, para evitar incorreção de linguagem, incoerência notória, contradição evidente ou absurdo manifesto."
 
-Art. 2Q - Esta Resolução entra em vigor na data de sua aprovaçao.
+Art. 2º - Esta Resolução entra em vigor na data de sua aprovaçao.
 
 Plenirio das Delibera~;es, e .setembro de 1.992.

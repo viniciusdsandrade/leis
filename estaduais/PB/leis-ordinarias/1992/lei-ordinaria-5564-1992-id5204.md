@@ -85,9 +85,9 @@ Lei .
 
 2Q - Fica o Poder Executiv o obrigado a manter atua § lizado e disponív el um cadastro dos códigos de pagamen tos de cada categor ia estabele cidos no Anexo I desta Lei, contendo a base legal e os procedim entos de cálculo específicos.
 
-Art. 6Q - Os contra-c heques dos servido res inativos deverão apresen tar a discrimi nação do valor global dos provento s corno se ativos fossem.
+Art. 6º - Os contra-c heques dos servido res inativos deverão apresen tar a discrimi nação do valor global dos provento s corno se ativos fossem.
 
-Art. 7Q - Ficam extintos e eliminad os do Sistema de Pagamen to de Pessoal os códigos constan tes do Anexo II, desta Lei.
+Art. 7º - Ficam extintos e eliminad os do Sistema de Pagamen to de Pessoal os códigos constan tes do Anexo II, desta Lei.
 
 Art. SQ - Serão codifica das como Outros Acréscim os Pecuniá rios, sem incorpo rar a respecti va remuner ação, as gratificações indicada s a seguir para os grupos ocupaci onais abaixo especificado s:
 
@@ -105,7 +105,7 @@ IV - A Gratific ação de Atividad es Especia is CIPES Lei nQ 4.995/87 , para os
 
 2Q - A Gratificação prevista no art. 197, § inciso XV, da Lei Complementar 39/85, fica com o seu valor pecuniário i- nalterado até a reavaliação de sua concessão, a partir da vigência desta Lei, em procedimento idêntico ao previsto no Parágrafo anterior.
 
-Art. 9Q - O reajuste relativo às parcelas integrantes da categoria Outros Acréscimos Pecuniários ocorrerá quando e na mesma proporção do reajuste do vencimento do cargo e nível em que o acréscimo foi concedido.
+Art. 9º - O reajuste relativo às parcelas integrantes da categoria Outros Acréscimos Pecuniários ocorrerá quando e na mesma proporção do reajuste do vencimento do cargo e nível em que o acréscimo foi concedido.
 
 **Art. 10** - Esta Lei entrará em vigor na data de sua publicação.
 

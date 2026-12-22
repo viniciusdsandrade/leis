@@ -21,8 +21,8 @@ LEI N. 1.661, de 11 de de 19 57 março Altera dispositivo da Lei nº 53, de 3 de
 
 O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta • eu sanciono a seguinte Lei:
 
-**Art. 10** - A alínea d, do art. 20, da Lei n° 53, de 3 de dezembro de 1947, passa a ter a seguinte redaçãos
+**Art. 1º** - A alínea d, do art. 20, da Lei n° 53, de 3 de dezembro de 1947, passa a ter a seguinte redaçãos
 
-**Art. 20** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da: Paraíba, em João Pessoa, 11 de março de 1957, 690 da Proclamação da República. Havia dibrir
+**Art. 2º** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da: Paraíba, em João Pessoa, 11 de março de 1957, 690 da Proclamação da República. Havia dibrir
 
 PUBLICADA NO DIÁRIO OFICIAL DESTA DATA. GABINETE CIVIL, 14-março-1957 SECRETÁRIO DO GOVERNO

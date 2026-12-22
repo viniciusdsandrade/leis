@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 476, de 26 de abril de 1993
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 •- s.-«r-i V
 
 WMOU| "
@@ -25,7 +27,7 @@ Altera o Orçamento Geral do Estado, cria Unidades Orçamentárias, Proje tos e 
 
 0 GOVERNADOR DO ESTADO DE RONDÔNIA, faço saber que a Assembléia Legislativa decreta e eu sanciono a se guinte Lei:
 
-Art. 1Q - 0 Orçamento Geral do Estado , aprovado através da Lei nQ 445, de 23 de dezembro de 1992, pas\_ sa a vigorar com as seguintes alterações:
+Art. 1º - 0 Orçamento Geral do Estado , aprovado através da Lei nQ 445, de 23 de dezembro de 1992, pas\_ sa a vigorar com as seguintes alterações:
 
 1 - Secretaria de Estado da Agricultura, Abastecimento e Reforma Agrária - Unidades Orçamentárias 27.01; 27.10; 27.11; 27.12; 27.13 e 27.14, conforme as seguintes pro gramações:
 
@@ -187,7 +189,7 @@ Referente Fundo de Planejamento e Desenvolvimento Industrial do Estado de Rondô
 
 2813.11623461.650 - Desenvolvimento do Fundo de Planejamento Industrial do Estado de Rondônia-FIDER.
 
-Art. 2Q - Os recursos necessários para atender as programações abaixo discriminadas, serão provenien tes de saldo de dotação da atividade: 2602.07400201.239 - Pro grama de Ações de Desenvolvimento Regional, cujo elemento de despesa - 4540.41, fonte de recurso 00.
+Art. 2º - Os recursos necessários para atender as programações abaixo discriminadas, serão provenien tes de saldo de dotação da atividade: 2602.07400201.239 - Pro grama de Ações de Desenvolvimento Regional, cujo elemento de despesa - 4540.41, fonte de recurso 00.
 
 Programações\_ \_Elejrento \_pespes\_a\_ «JÜPilí^ \_Y^i2£\_
 
@@ -211,13 +213,13 @@ Pagamento de Pessoal e Encargos Sociais
 
 Total 2.490.000.000,00
 
-Art. 3Q - Para as demais programações cons tantes dos incisos I e II desta Lei, os recursos serão oriun dos de saldos das dotações orçamentárias da unidade orçamenta ria 19.01 - Secretaria de Estado da Agricultura,IndústriaeCo mércio e suas respectivas entidades supervisionadas e fundos com respectivos elementos de despesas e fontes de recursos.
+Art. 3º - Para as demais programações cons tantes dos incisos I e II desta Lei, os recursos serão oriun dos de saldos das dotações orçamentárias da unidade orçamenta ria 19.01 - Secretaria de Estado da Agricultura,IndústriaeCo mércio e suas respectivas entidades supervisionadas e fundos com respectivos elementos de despesas e fontes de recursos.
 
 **Art. 4°** - Para a programação referente ao Fundo de Planejamento e Desenvolvimento Industrial do Estado de Rondônia - FIDER, que consta no inciso II do artigo ls des\_ ta Lei, serão incorporados os recursos orçamentários e finan ceiros originados do Fundo de Desenvolvimento Econômico e So ciai do Estado de Rondônia - FUNDES, revogado por força da
 
 Lei Complementar n° 061, de 21 de julho de 1992.
 
-Art. 5Q - Esta Lei entra em vigor na data de sua publicação,
+Art. 5º - Esta Lei entra em vigor na data de sua publicação,
 
 **Art. 6°** - Revogam-se as disposições em con trãrio.
 

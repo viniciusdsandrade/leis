@@ -23,7 +23,7 @@ LEI N° ABRIL
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA faço saber que a Assembléia Legislativa decreta e eu sanciono a se guinte Lei:
 
-**Art. 19** - Fica o Poder Executivo auto rizado a prorrogar, por mais 0l (um) ano, contratos de trabalho de docentes de que tratam as Leis nos 312, de 20 de maio de 1991 e 313, de 25 de junho de 1991, nos quantitativos estritamente necessários às salas de aula da rede de ensino.
+**Art. 1º** - Fica o Poder Executivo auto rizado a prorrogar, por mais 0l (um) ano, contratos de trabalho de docentes de que tratam as Leis nos 312, de 20 de maio de 1991 e 313, de 25 de junho de 1991, nos quantitativos estritamente necessários às salas de aula da rede de ensino.
 
 **Art. 2º** - Esta Lei entra em vigor na data de sua publicação.
 

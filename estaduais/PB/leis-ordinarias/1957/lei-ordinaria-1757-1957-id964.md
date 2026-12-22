@@ -21,7 +21,7 @@ LEI N. 1.757, de 21 de outubro de 19 57 Autoriza a concessão de auxi- 110.
 
 O Governador do Estado da Paraíba: Faço saber que • Poder Legislative decreta e eu sanciono • seguinte Lei:
 
-**Art. 19** - Fica • Govérno do Estado autorizado a conceder • auxil1e de @$ 60.000,00 (sessenta m11 cruzeiros) a D. Marina Eduardo Pereira, para fazer um curso de cântico no Conservatório Nacional de Música, no Rio de Janeiro.
+**Art. 1º** - Fica • Govérno do Estado autorizado a conceder • auxil1e de @$ 60.000,00 (sessenta m11 cruzeiros) a D. Marina Eduardo Pereira, para fazer um curso de cântico no Conservatório Nacional de Música, no Rio de Janeiro.
 
 **Art. 2°** - O crédito para execução da presente le1, será aberto pela Secretaria de Educação e Cultura e terá a vigência em 2 (dois) exercícios.
 

@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 638, de 15 de dezembro de 1995
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 GOVERNO DO ESTADO DE RONDÔNIA
 
 LEI NQ 638 , DE 15 DE DEZEMBRO DE 1995.
@@ -21,15 +23,15 @@ Altera o inciso V, do art. 2°, da Lei nQ 355, de 27 de dezem bro de 1991, alter
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA, fa ço saber que a Assembléia Legislativa decreta e eu sanciono a se guinte Lei:
 
-Art. 1Q - O inciso V, do art. 2Q,da Lei nQ 355, de 27 de dezembro de 1991, alterada pela Lei nQ 490, de 02 de julho de 1993, passa a vigorar com a seguinte redação:
+Art. 1º - O inciso V, do art. 2Q,da Lei nQ 355, de 27 de dezembro de 1991, alterada pela Lei nQ 490, de 02 de julho de 1993, passa a vigorar com a seguinte redação:
 
 "Art. 2Q -
 
 V - Secretário de Estado do Trabalho e Ação Social; '•
 
-Art. 2Q - Esta Lei entra em vigor na da ta de sua publicação.
+Art. 2º - Esta Lei entra em vigor na da ta de sua publicação.
 
-Art. 3Q - Revogam-se as disposições em contrário.
+Art. 3º - Revogam-se as disposições em contrário.
 
 Palácio do Governo do Estado de Rondo nia, em 15 de dezembro de 1995, 107Q da República.
 

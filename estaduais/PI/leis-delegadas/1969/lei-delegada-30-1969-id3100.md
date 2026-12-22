@@ -19,13 +19,13 @@ ESTADON PLALY
 
 Lei n. 30 de 12 de agôsto de 19 69 Altera a redação do art. 22 da Lei Delegada nº 09, de 06 de fevereiro de 1969, e dá outras providências. GOVERNADOR DO ESTADO DO PIAUI No uso das atribuições que lhe são conferidas pelo Ato Institucional ' nº 8, de 02 de abril de 1969, Lei nº 2888, de 22 de julho de 1968 e Resolu - ção nº 90, de 02 de setembro de 1968, da Assembléia Legislativa do Estado, faz promulgar a seguinte Lei Delegada:
 
-**Art. 12** - O art. 22 da Lei Delegada n° 09, de 06.02.69, passa a ter a seguinte redação: "Art. 22 - Fica vinculado è Coordenação do Desenvolvimento do Es tado, o Fomento Industrial do Piauí (FOMINPI)".
+**Art. 1º** - O art. 22 da Lei Delegada n° 09, de 06.02.69, passa a ter a seguinte redação: "Art. 22 - Fica vinculado è Coordenação do Desenvolvimento do Es tado, o Fomento Industrial do Piauí (FOMINPI)".
 
-**Art. 20** - Ficam extintos os cargos em Comissão e as funções gratificadas criados em Leis e Decretos anteriores na Coordenação do Desenvolvimento do Estado.
+**Art. 2º** - Ficam extintos os cargos em Comissão e as funções gratificadas criados em Leis e Decretos anteriores na Coordenação do Desenvolvimento do Estado.
 
-**Art. 30** - Ficam criados os cargos em Comissão da Coordenação do Desenvolvimento do Estado, constantes do Anexo é presente Lei, com os valôres símbolos nele especificados.
+**Art. 3º** - Ficam criados os cargos em Comissão da Coordenação do Desenvolvimento do Estado, constantes do Anexo é presente Lei, com os valôres símbolos nele especificados.
 
-**Art. 40** - Revogadas as disposições em contrário, a presente Lei-Delega da entrará em vigor na data de sua publicação. PALÁCIO DO GOVÊRNO DO ESTADO DO PIAUÍ, em Teresina, 12 de agôsto de 1969. THEA Alindo da Cora fura alice digne pela truce cretaria da covara a, sacionada e pode da pronte de De podano se e sessenta e nove. AURINO NUNES FILHQ Secretário de Governo Estado sei
+**Art. 4º** - Revogadas as disposições em contrário, a presente Lei-Delega da entrará em vigor na data de sua publicação. PALÁCIO DO GOVÊRNO DO ESTADO DO PIAUÍ, em Teresina, 12 de agôsto de 1969. THEA Alindo da Cora fura alice digne pela truce cretaria da covara a, sacionada e pode da pronte de De podano se e sessenta e nove. AURINO NUNES FILHQ Secretário de Governo Estado sei
 
 ANEXO ESTADO DO PIAUÍ COORDENAÇÃO DO DESENVOLVIMENTO DO ESTADO QUADRO DE CARGOS EM COMISSÃO SÍMBOLO CARGOS QUANTIDADE VALOR (NCR$) Chefe de Gabinete 500,00
 

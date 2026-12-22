@@ -21,7 +21,7 @@ LEI N. 2.357 de 23 Autoriza o Govêrno do a conceder pensao. Estado
 
 O Governador do Estado da Paralba: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 12** - Fica o Govêrno do Estado autorizado a con ceder pensão mensal de Cr$ 2.000,00 (dois mil cruzeiros) a Dª Edira Serrano Ferreira, viúva do funcionário estadual JuvenalJo sé Ferreira.
+**Art. 1º** - Fica o Govêrno do Estado autorizado a con ceder pensão mensal de Cr$ 2.000,00 (dois mil cruzeiros) a Dª Edira Serrano Ferreira, viúva do funcionário estadual JuvenalJo sé Ferreira.
 
 **Art. 2º** - lara fazer face às despesas do artigo anterior fica ainda o Govêrno do Estado autorizado a abrir crédito •
 

@@ -23,11 +23,11 @@ AUTORIZA A ABERTURA DE CR~DITO ESPECIAL DESTINADO À SATISFAÇÃO DO PASSIVO TRA
 
 O GOVEI~NADOR DO ESTADO DA PARA1BA: Faço saber que o Poder Legislativo decreta e cu sanc10no í1 seguinte Lei:
 
-**Art. 12** - ~ o Poder Executivo autorizado a abrir crédito especial ao Orçamento da Secretaria das Finanças, no valor de Cr$ 4.100.000.000,00 (quatro bilhões e cem milhões de cruzeiros reais), destinado à cobertura das despesas previstas no art. 12, inciso I e II, da Lei n2 5.836 de 28 de dezembro de 1993.
+**Art. 1º** - ~ o Poder Executivo autorizado a abrir crédito especial ao Orçamento da Secretaria das Finanças, no valor de Cr$ 4.100.000.000,00 (quatro bilhões e cem milhões de cruzeiros reais), destinado à cobertura das despesas previstas no art. 12, inciso I e II, da Lei n2 5.836 de 28 de dezembro de 1993.
 
-**Art. 22** - Esta Lei entra em vigor na data de sua publicação.
+**Art. 2º** - Esta Lei entra em vigor na data de sua publicação.
 
-**Art. 32** - Revogam-se as disposições em contrário.
+**Art. 3º** - Revogam-se as disposições em contrário.
 
 PALÃCIO DO GOVERNO DO ESTADO DA PARAtBA, em João Pessoa, 15 de junho de 1994; 1062 da Proclamação da República.
 

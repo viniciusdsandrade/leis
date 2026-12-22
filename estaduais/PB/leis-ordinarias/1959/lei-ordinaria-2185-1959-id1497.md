@@ -47,4 +47,4 @@ Manutenção... Escola Técnica de Comércio "Car los Dias Fernandes", de Mamang
 
 Instalação... Manutenção... 36.000,00
 
-**Art. 32** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. JOS0 Palácio do Govêrno do Estado da Paraíba, em de novembro de 1959; 71º da Proclamação da República. Pessoa, 3 teau sdme
+**Art. 3º** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. JOS0 Palácio do Govêrno do Estado da Paraíba, em de novembro de 1959; 71º da Proclamação da República. Pessoa, 3 teau sdme

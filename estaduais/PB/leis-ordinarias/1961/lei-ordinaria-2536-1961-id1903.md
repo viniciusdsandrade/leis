@@ -21,7 +21,7 @@ LEI N. 2,536 dz 8 de Novembro de 19 61 Autoriza e Poder Executivo a abrir • cr
 
 O Governador do Estado da Paraíba: Faço saber que e Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 19** - Fica • Chefe de Executivo autorizado, ne corrente exercício, prorrogável para o seguinte, a abrir crédito eg pecial até a importância de Cr$ 1.000.000,00 (hum milhão de cru - zeires), destinado a ocerrer às despesas de planejamente e cons - trução de um prédio para a Cadeia Pública da cidade de Cabedêl• e un outro destinado ao Forum da mesma cidade.
+**Art. 1º** - Fica • Chefe de Executivo autorizado, ne corrente exercício, prorrogável para o seguinte, a abrir crédito eg pecial até a importância de Cr$ 1.000.000,00 (hum milhão de cru - zeires), destinado a ocerrer às despesas de planejamente e cons - trução de um prédio para a Cadeia Pública da cidade de Cabedêl• e un outro destinado ao Forum da mesma cidade.
 
 **Art. 2º** - Esta Lei entrará em vigor na data de sua pu - blicação, revogadas as disposições em contrário. Palácio de Governo do Estado da Paraíba, em Joao Pessoa, de 1961; 72ª da Proclamação da Repúbli- 8 de Novembro ca •
 

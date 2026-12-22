@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 430, de 21 de julho de 1992
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 ..-«^.I
 
 GOVERNADORIA
@@ -23,7 +25,7 @@ Dispõe sobre a criação ,a organiza ção e as atribuições do Conselho Estad
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA , faço saber que a Assembléia Legislativa decreta e eu sanciono a se guinte Lei:
 
-Art. 1Q - Fica criado o Conselho Es\_ tadual de Saúde-CES, integrante da estrutura básica da Secretaria de Estado da Saúde.
+Art. 1º - Fica criado o Conselho Es\_ tadual de Saúde-CES, integrante da estrutura básica da Secretaria de Estado da Saúde.
 
 **Art. 2°** - O Conselho Estadual de Saú de terá as seguintes atribuições:
 
@@ -59,7 +61,7 @@ X - articular-se com a Secretaria de
 
 Estado da Educação, quanto â criação de novos cursos de Ensino na área de saúde, no que concerne ã caracterização das necessidades sociais.
 
-Art. 3Q - O Conselho Estadual de Saú de-CES, presidido pelo Secretário de Estado da Saúde, tem a seguin te composição:
+Art. 3º - O Conselho Estadual de Saú de-CES, presidido pelo Secretário de Estado da Saúde, tem a seguin te composição:
 
 I - um representante da Secretaria de Estado da Saúde-SESAU;
 

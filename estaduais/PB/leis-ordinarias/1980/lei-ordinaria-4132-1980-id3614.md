@@ -21,7 +21,7 @@ LEI N.° 4.132 Reconhece de utilidade pública a BENEAM - Sociedade Civil Bem Es
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art.19** - Fica reconhecida de utilidade públ1 ca, a BENFAM - Sociedade Civil Bem Estar Familiar do Brasil, desta Cidade, com sede na cidade de Rio de Janeiro.
+**Art.1º** - Fica reconhecida de utilidade públ1 ca, a BENFAM - Sociedade Civil Bem Estar Familiar do Brasil, desta Cidade, com sede na cidade de Rio de Janeiro.
 
 Art.2ª - Esta Lei entra em vigor na data de sua publicação, revogadas as disposições em contrario. Palacio do Governo do Estado da Paraíba, em J. Fessoa, em 10 de janeiro de 1979,920 da Procka- mação da República TARCISIO DE MIRANDA BURITY Ananias
 

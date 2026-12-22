@@ -23,9 +23,9 @@ O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta 
 
 **Art. 1º** - Fica o Govêrno do Estado autorizado a doar uma Ambulância ao Hoppital e Maternidade Sinhá Careiro, do município de Santa Luzia, dêste Estado.
 
-**Art. 22** - Fica autorizado o Govêrno do Estado a abrir un crédito especial de Cr 1.000.000,00 (hum milhão de cruzeiros), pa ra fazer face às despesas constantes da presente Lei.
+**Art. 2º** - Fica autorizado o Govêrno do Estado a abrir un crédito especial de Cr 1.000.000,00 (hum milhão de cruzeiros), pa ra fazer face às despesas constantes da presente Lei.
 
-**Art. 32** - Revogadas as disposições em contrário. esta
+**Art. 3º** - Revogadas as disposições em contrário. esta
 
 Lei entrará en vigor na data de sua publicação. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 8 de novembro de 1961; 729 da Proclamação da República.
 

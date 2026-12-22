@@ -21,7 +21,7 @@ LEI N. 1.957, da 20 de Janeiro de 19 59 Autoriza a abertura do crédito de 0$57.
 
 O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta e eu sanciono a seguin te Lei:
 
-**Art. 19** - Fica o Governador do Estado autorizado a abrir o crédito es ccial da quantia de Q$57.400,00 (cinquenta e sete mil e quatrocentos cruzeiros), para pagamento a Gustavo Fernandes de Lima, da indenização correspondente a un terreno medindo 8,20 m. de frente por 30,80 m. de fundo , sito à Praça Gener: 1 João Neiva, nesta cidade, onde se acha localizado Posto de Pesca, construido pelo Estado.
+**Art. 1º** - Fica o Governador do Estado autorizado a abrir o crédito es ccial da quantia de Q$57.400,00 (cinquenta e sete mil e quatrocentos cruzeiros), para pagamento a Gustavo Fernandes de Lima, da indenização correspondente a un terreno medindo 8,20 m. de frente por 30,80 m. de fundo , sito à Praça Gener: 1 João Neiva, nesta cidade, onde se acha localizado Posto de Pesca, construido pelo Estado.
 
 **Art. 2º** - Esta Lei entrará em vigor no data de sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 20 de Janciro de 1959, 71º da Proclamação da República. pir dul cano
 

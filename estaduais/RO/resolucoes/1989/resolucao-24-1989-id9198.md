@@ -17,6 +17,6 @@ baixado_em: 2026-10-15
 
 ESTADO DE RONDÔNIA Assembléia Legislativa RESOLUÇÃO N° 24 Aprova o relatório da CPI, que apurou fatos delituosos ocorridos na CAERD. A Assembléia Legíslativa do Estado de Rondônia, aprovou eu promulgo a seguinte Resolução:
 
-**Art. 19** - Fica aprovado o relatório da Comissão Parlamen tar de Inquérito que apurou fatos delituosos na CAERD, criada pelo Ato nº ... P/816/88.
+**Art. 1º** - Fica aprovado o relatório da Comissão Parlamen tar de Inquérito que apurou fatos delituosos na CAERD, criada pelo Ato nº ... P/816/88.
 
-**Art. 29** Esta Resolução entra em vigor na data de sua publi cação. ASSEMBLEIA LEGISLATIVA, 03 de janeiro de 1989. Deputada PRESIDENTE
+**Art. 2º** Esta Resolução entra em vigor na data de sua publi cação. ASSEMBLEIA LEGISLATIVA, 03 de janeiro de 1989. Deputada PRESIDENTE

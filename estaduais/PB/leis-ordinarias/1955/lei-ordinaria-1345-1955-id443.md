@@ -21,7 +21,7 @@ LEI N. 1.345, de 19 de novembro de 19 55 Fixa o efetivo da Polícia Militar do E
 
 O Governador do Estado da Paralba: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 10** - A Polícia M1litar do Estado terá pa ra o exercício de 1956 o efetivo de 61 oficiais e 1.513 praças , distribuídas de acôrdo com o quadro anexo.
+**Art. 1º** - A Polícia M1litar do Estado terá pa ra o exercício de 1956 o efetivo de 61 oficiais e 1.513 praças , distribuídas de acôrdo com o quadro anexo.
 
 **Parágrafo único** - O efetivo da Companhia de Bom beiros será de 5 oficiais e 112 praças, de conformidade com o qua dro nº 6.
 
@@ -45,17 +45,17 @@ Publicado no DIARIO OFICIAL desta data. GABINETE CIVIL DO GOVERNABOR, 23-novembr
 
 Art. 4e - Ao oficial de dia à Polícia M1l1tar sg rá abonada a etapa de @$ 20,00, bem como duas à razão de ($ 18,00 ca da uma aos sargentos de serviço no quartel, por conta da sub-consia não "gtapa para alimentação" do orçamento vigente.
 
-**Art. 50** - São fixados em $ 2.500,00 os funerais de oficial; em @ 2.000,00 os funerais de sub-tenente e sargentos; e em @$ 1.000,00 os funerais de praças.
+**Art. 5º** - São fixados em $ 2.500,00 os funerais de oficial; em @ 2.000,00 os funerais de sub-tenente e sargentos; e em @$ 1.000,00 os funerais de praças.
 
-**Art. 62** - Fica estabelecida a etapa de ($ 18,00 P$ ra as praças, que somente por lei poderá ser alterada no correr do exercicio.
+**Art. 6º** - Fica estabelecida a etapa de ($ 18,00 P$ ra as praças, que somente por lei poderá ser alterada no correr do exercicio.
 
-**Art. 79** - As diárias a que se refere o art. 30 da Lel n° 289, de 23 de dezembro de 1948, passarão a ter os seguintes valores: R$ 80,00 Oficial Superior Capitão .. 70,00 Oficial Subalterno nanere... 60,00 50,00 Sub-tenente 40,00 Sargento .. ... 30,00 Cabos e soldados ...
+**Art. 7º** - As diárias a que se refere o art. 30 da Lel n° 289, de 23 de dezembro de 1948, passarão a ter os seguintes valores: R$ 80,00 Oficial Superior Capitão .. 70,00 Oficial Subalterno nanere... 60,00 50,00 Sub-tenente 40,00 Sargento .. ... 30,00 Cabos e soldados ...
 
 - 3 -
 
-**Art. 82** - Somente se permitem descontos nos venc1 mentos dos oficiais e praças que tenham sido previstos em Lei, ou pelos mesmos expressamente autorizados.
+**Art. 8º** - Somente se permitem descontos nos venc1 mentos dos oficiais e praças que tenham sido previstos em Lei, ou pelos mesmos expressamente autorizados.
 
-**Art. 99** - Revogam-se as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 19 de novembro de 1955, 67º da Proclamação da República. pernase
+**Art. 9º** - Revogam-se as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 19 de novembro de 1955, 67º da Proclamação da República. pernase
 
 Pisaram DISCRIMINAÇÃO QUANTIDA ESTADO MAIOR POLÍCIA MILITAR DA PARAÍBA - MAPA N° 1 Coronel, Comandante Geral - Quadro efetivo para n ano de 1956. Tenente-coronel, Sub-comandante Tenente-coronel, Assistente Militar Major, Secretario Geral Capitão, Diretor da Instrução Capitão Capelão 18 Tenente das Transmissões 28 Tenente, Mestre de Música 28 Tenente, Chefe do G.I. S O M A
 

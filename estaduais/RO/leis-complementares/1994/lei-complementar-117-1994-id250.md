@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 117, de 04 de novembro de 1994
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 LEI COMPLEMENTAR NQ 117 , DE 04 DE NOVEMBRO DE 1994.
 
 Cria a Defensoria Pública do Estado
@@ -29,13 +31,13 @@ CAPÍTULO ÚNICO
 
 DAS DISPOSIÇÕES PRELIMINARES
 
-Art. 1Q - A Defensoria Pública é instai tuição essencial ã função jurisdicional do Estado, incumbindo- -lhe a orientação e a promoção da defesa judicial em todos os graus de jurisdição e a extrajudicial, integral e gratuita,aos necessitados, assim considerados na forma da lei.
+Art. 1º - A Defensoria Pública é instai tuição essencial ã função jurisdicional do Estado, incumbindo- -lhe a orientação e a promoção da defesa judicial em todos os graus de jurisdição e a extrajudicial, integral e gratuita,aos necessitados, assim considerados na forma da lei.
 
-**Art. 29** - A Defensoria Pública do Esta do vincula-se direta e exclusivamente ao Governador do Estado
+**Art. 2º** - A Defensoria Pública do Esta do vincula-se direta e exclusivamente ao Governador do Estado
 
 e tem por princípios institucionais a unidade, a indivisibili\_ dade e independência funcional.
 
-**Art. 39** - São funções institucionais da Defensoria Pública, dentre outras:
+**Art. 3º** - São funções institucionais da Defensoria Pública, dentre outras:
 
 1 - promover, extrajudicialmente, acon ciliação entre as partes em conflito de interesses;
 
@@ -91,9 +93,9 @@ VIII - Conselho Estadual de Defesa do Con
 
 sumidor.
 
-Art. 4Q - A Defensoria Pública elabora rá sua proposta orçamentária dentro dos limites estabelecidos na respectiva lei de diretrizes orçamentárias.
+Art. 4º - A Defensoria Pública elabora rá sua proposta orçamentária dentro dos limites estabelecidos na respectiva lei de diretrizes orçamentárias.
 
-**Art. 59** - Fica criado o Fundo Especial da Defensoria Pública (FUNDEP), com a finalidade de suprir às necessidades de serviço e patrocinar o desenvolvimento cultu ral dos membros da instituição.
+**Art. 5º** - Fica criado o Fundo Especial da Defensoria Pública (FUNDEP), com a finalidade de suprir às necessidades de serviço e patrocinar o desenvolvimento cultu ral dos membros da instituição.
 
 **§ 19** - Constituirão receita do Fundo Especial os recursos próprios da Defensoria Pública não vincu lados ao orçamento anual e as verbas de sucumbência de ações em que a Defensoria Pública tenha funcionado.
 
@@ -111,7 +113,7 @@ DA ORGANIZAÇÃO
 
 DA ESTRUTURA
 
-**Art. 69** - A Defensoria Pública compre ende:
+**Art. 6º** - A Defensoria Pública compre ende:
 
 I - órgãos de administração superior:
 
@@ -143,7 +145,7 @@ DO DEFENSOR PÚBLICO GERAL E DO SUBDEFENSOR
 
 PÜBLICO-GERAL DO ESTADO
 
-**Art. 79** - A Defensoria Pública-Geral
+**Art. 7º** - A Defensoria Pública-Geral
 
 do Estado terá por Chefe o Defensor Público-Geral, nomeado pe\_ Io Governador do Estado, escolhido dentre os integrantes da car reira, indicado mediante lista tríplice por seus pares em es crutínio secreto, maior de 35 anos, e após aprovação de seu nome
 
@@ -153,7 +155,7 @@ pela maioria absoluta da Assembléia Legislativa do Estado,para um mandato de do
 
 **§ 29** - o Defensor Público-Geral será substituído nas suas faltas, licenças, férias e impedimentos, pelo Subdefendor Público-Geral, nomeado pelo Governador do Es^ tado, dentre os integrantes da carreira, escolhido pelo Conse lho Superior na forma do "caput" deste artigo, para mandato de 02 (dois) anos.
 
-**Art. 89** - Compete ao Defensor Público- -Geral:
+**Art. 8º** - Compete ao Defensor Público- -Geral:
 
 I - dirigir a Defensoria Pública do E£ tado, superintender e coordenar suas atividades e orientar sua atuação;
 
@@ -231,7 +233,7 @@ quer autoridade pública e de seus agentes, ou de entidade par ticular, certidõ
 
 DA SUBDEFENSORIA PÚBLICA-GERAL DO ESTADO
 
-**Art. 99** - Ao Subdefensor Público-Geral
+**Art. 9º** - Ao Subdefensor Público-Geral
 
 compete:
 

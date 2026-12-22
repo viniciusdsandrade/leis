@@ -21,12 +21,12 @@ LEI N.° 40747 , de 11 de novembro de 19 85 Cria cargos de Procurador de Justiç
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 19** - Ficam criados na parte permanente do qua dro do Ministrário Público, em harmonia com o disposto no Art. 212 da Lei Complementar n° 28, de 06 de julho de 1982 (Lei Orgânica do Ministério Público), 03 (três) cargos de Procurador de Justiça, Sim bolo MP-4.
+**Art. 1º** - Ficam criados na parte permanente do qua dro do Ministrário Público, em harmonia com o disposto no Art. 212 da Lei Complementar n° 28, de 06 de julho de 1982 (Lei Orgânica do Ministério Público), 03 (três) cargos de Procurador de Justiça, Sim bolo MP-4.
 
-**Art. 28** - A despesa decorrente da execução desta
+**Art. 2º** - A despesa decorrente da execução desta
 
 Lei correrá por conta da dotação orçamentária própria da Procurado ria Geral de Justiça.
 
-**Art. 39** - A presente Lei entrará em vigor após a sua publicação, revogadas as disposições em contrário. PALACIO DO GOVERNO DO ESTADO DA PARAIBA, em • João Pessoa, 1l de novembro de 1985 970 da Proclamação da República. WILSON LEITE BRAGA GOVERNADO! Severino Judivan Cabral de Souza Secretario do Interior e Justiça
+**Art. 3º** - A presente Lei entrará em vigor após a sua publicação, revogadas as disposições em contrário. PALACIO DO GOVERNO DO ESTADO DA PARAIBA, em • João Pessoa, 1l de novembro de 1985 970 da Proclamação da República. WILSON LEITE BRAGA GOVERNADO! Severino Judivan Cabral de Souza Secretario do Interior e Justiça
 
 PUBLICADO NO D. OFICIAL DESTA DATA tm/21 11 / 1985- RA DO GOVERNO SUE

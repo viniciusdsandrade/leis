@@ -73,7 +73,7 @@ V - estabelecer condições para a legitimação da posse e de preferência à a
 
 VI - a observância dos princípios ou disposições gerais contidas na Lei n° 4.504, de 30 de novembro de 1964, bem assim em normas e legislação paralelas, especificamente as que se referem à Lei n° 4.947, de 6 de abril de 1966, Decreto Fe deral n° 59.428, de 27 de outubro de 1966 e Decreto Federal n° 59.566, de 14 de novembro de 1966.
 
-**Art. 99** - Fica a entidade, cuja criação é autorizada na presente lei, investida do poder de representação do Governo do Estado, para as medidas que se fizerem necessárias à consecução dos seus objetivos específicos, respeitadas as atribuições legais deferidas à Procuradoria do Estado.
+**Art. 9º** - Fica a entidade, cuja criação é autorizada na presente lei, investida do poder de representação do Governo do Estado, para as medidas que se fizerem necessárias à consecução dos seus objetivos específicos, respeitadas as atribuições legais deferidas à Procuradoria do Estado.
 
 **Art. 10** - A FUNDAP é, também, órgão de consul ta nos assuntos de sua competência, junto ao Governador do Esta do, sem prejuízo das atribuições cabíveis ao Procurador Geral do Estado.
 

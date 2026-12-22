@@ -23,13 +23,13 @@ Dá nova redação ao § 19, do Art. 10, da Lei n9 4.043, de 12 de janeiro de 19
 
 O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo d,ecreta e eu Sí\nciono a seg\linte Lei;
 
-**Art. 19** - O § 19, do art. 10, da Lei n9 4.043, de 12 de j~ neiro de 1979, passa a vigorar com a seguinte redação:
+**Art. 1º** - O § 19, do art. 10, da Lei n9 4.043, de 12 de j~ neiro de 1979, passa a vigorar com a seguinte redação:
 
 "Art . 1 O - ••••••••• ••••••••• ••••••••• ••••••••• ••••••••• •• ...........................................................................
 
 **§ 19** - Para inscrever -se em concurso público para o Grupo de que trata esta Lei, o candidato deverá possuir curso superior em Adminis tração, Contabilidade, Direito, Economia ou Computação".
 
-**Art. 29** - Esta Lei entra em vigor da data de sua publica - çao.
+**Art. 2º** - Esta Lei entra em vigor da data de sua publica - çao.
 
 **Art. 39** - Revogam-se as disposições em contrário.
 

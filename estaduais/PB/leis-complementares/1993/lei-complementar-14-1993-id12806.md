@@ -95,11 +95,11 @@ S 20 - Somente poderá participar da prova oral o cand idato que obtiver aprova�
 
 S 3Q - Considerar-se-á aprovado o candidato que obt i ver em cada prova e na média global notas não inferiores a cinco (05), não sendo e liminatória a prova de título.
 
-Art. 2Q - Revogam-s e as
+Art. 2º - Revogam-s e as
 
 -4-
 
-Art. 3Q - Esta Lei entra em vigor na data de sua publicação.
+Art. 3º - Esta Lei entra em vigor na data de sua publicação.
 
 PALAcIO DO GOVERNO DO ESTADO DA PARA1BA, em João Pessoa, 08 de de 1993; 105Q da Proclamacão da República .
 

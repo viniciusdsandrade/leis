@@ -21,8 +21,8 @@ LEI Nº 294 DE 27 DE DEZEMBRO DE 1948 Abre o crédito de $200.000, (duzentos mil
 
 O Presidente da Assembléia faz saber que Poder Legislativo decreta e promulga a seguinte Lei :
 
-**Art. 10** - Fica o Poder Executivo autorizado a abrir o crédito de 7200.000,00 (duzentos m11 cruzeiros) pa ra a construção de dois Grupos Escolares nas sédes dos Distritos de Mucunã (São José) e Cacimba de Areia, respec tivamente, do municipio de Patos.
+**Art. 1º** - Fica o Poder Executivo autorizado a abrir o crédito de 7200.000,00 (duzentos m11 cruzeiros) pa ra a construção de dois Grupos Escolares nas sédes dos Distritos de Mucunã (São José) e Cacimba de Areia, respec tivamente, do municipio de Patos.
 
-**Art. 20** - O crédito referido no art. 10 terá sua vigência prorrogada até o exercício de 1949, revoga - das as disposições em contrário. Paço da Assembléia Legislativa do Estado da Paraiba, em 27 de Dezembro de 1948. blovis Bezerra Cavalarti MIL.
+**Art. 2º** - O crédito referido no art. 10 terá sua vigência prorrogada até o exercício de 1949, revoga - das as disposições em contrário. Paço da Assembléia Legislativa do Estado da Paraiba, em 27 de Dezembro de 1948. blovis Bezerra Cavalarti MIL.
 
 PobIloada no DIÁRIO OFIGIAL do dia 29 de de- sombro corTento. JFCUNTARIA DE ASCEMBLEIA IPOISEAPIVA, 29-DE- sombro-19/18łął Io SoerotaFiO

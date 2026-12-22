@@ -21,8 +21,8 @@ LEI NO 1.547, DE 12 DE OUTUBRO DE 1956. usorisa o voverno de san o a concedor pe
 
 O Presidente da Assembléla las saber que o Poder Los gislativo do Estado decreta e promilga a seguinte Leis
 
-**Art. 18** - Fica o Governo do Estado autorizado e con- sedos a Maria 1lres de Assis, viúva do exaroldado artlfico de 3e classe, Pranciaco Alves Bvangoliota, da Polleia Militar do Bata - do, uma pensão mensal de 5 1,000,00 (bum ail cruzeiros).
+**Art. 1º** - Fica o Governo do Estado autorizado e con- sedos a Maria 1lres de Assis, viúva do exaroldado artlfico de 3e classe, Pranciaco Alves Bvangoliota, da Polleia Militar do Bata - do, uma pensão mensal de 5 1,000,00 (bum ail cruzeiros).
 
-**Art. 20** - Para ocorrer às despêsas con a execuÇão desta lei, no corrente exercicio, fica o Poder Executivo autoria do a abrir o correspondente crédito especial, até a importanela / de E 9.000,00 (novo m11 aruselros).
+**Art. 2º** - Para ocorrer às despêsas con a execuÇão desta lei, no corrente exercicio, fica o Poder Executivo autoria do a abrir o correspondente crédito especial, até a importanela / de E 9.000,00 (novo m11 aruselros).
 
-**Art. 38** - Esta lei entraré en vigor na data de sua ig blicação, revogadas as disposições en contrário. Paço de Assembléia Legislativa do Estado da Paraíba. em 12 de outubro de 1956. nanis frente de PRESIDENTE saberalaul leluiss 1ª EBCRETÁRIO Eduno cuai 28 SECRETÁRIO PUBLICADA NO DIARIO DA ASSEMBLEIA LEGISLATIVA DE 14-10-1956.
+**Art. 3º** - Esta lei entraré en vigor na data de sua ig blicação, revogadas as disposições en contrário. Paço de Assembléia Legislativa do Estado da Paraíba. em 12 de outubro de 1956. nanis frente de PRESIDENTE saberalaul leluiss 1ª EBCRETÁRIO Eduno cuai 28 SECRETÁRIO PUBLICADA NO DIARIO DA ASSEMBLEIA LEGISLATIVA DE 14-10-1956.

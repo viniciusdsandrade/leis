@@ -21,10 +21,10 @@ LEI Nº 660, de 5 de dezembro de 1951. Concede auxílio e subvenção à Ca sa M
 
 O Governador do Estado da Paralba, Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 18** - Fica o Governo do Estado autori zado a abrir o credito de ($ 100 000,00 (cem mil cruzeiros) para término da construção da "Casa Maternal Dr. João Moura", com sede na cidade de Campina Grande.
+**Art. 1º** - Fica o Governo do Estado autori zado a abrir o credito de ($ 100 000,00 (cem mil cruzeiros) para término da construção da "Casa Maternal Dr. João Moura", com sede na cidade de Campina Grande.
 
-**Art. 20** - Fica o Poder Executivo igualmen te autorizado a abrir o crédito necessario a uma subvenção men sal de ($ 10 000,00 (dez mil cruzeiros) à "Casa Maternal Dr. Jg ão Moura", desde que mantenha abrigo para menores e uma creche com a capacidade inieial de cinquenta (50) berços.
+**Art. 2º** - Fica o Poder Executivo igualmen te autorizado a abrir o crédito necessario a uma subvenção men sal de ($ 10 000,00 (dez mil cruzeiros) à "Casa Maternal Dr. Jg ão Moura", desde que mantenha abrigo para menores e uma creche com a capacidade inieial de cinquenta (50) berços.
 
-**Art. 32** - Revogam-se as disposições em contrario. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 5 de dezembro de 1951; 63º da Proclamação da República. João třirmands de kin
+**Art. 3º** - Revogam-se as disposições em contrario. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 5 de dezembro de 1951; 63º da Proclamação da República. João třirmands de kin
 
 Publicada no DIARIO OFICIAL desta data.

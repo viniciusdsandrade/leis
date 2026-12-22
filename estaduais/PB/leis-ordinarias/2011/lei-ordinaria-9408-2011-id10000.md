@@ -23,7 +23,7 @@ Institui o Programa Abrace uma Escola, no Estado da Paraíba.
 
 o GOVERNADOR DO ESTADO DA PARAíBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 10** Fica instituido o Programa "Abrace uma Escola" no Estado da Paraíba, com o objetivo de incentivar pessoas jurídicas a contribuírem para a melhoria da qualidade do ensino na rede pública estadual.
+**Art. 1º** Fica instituido o Programa "Abrace uma Escola" no Estado da Paraíba, com o objetivo de incentivar pessoas jurídicas a contribuírem para a melhoria da qualidade do ensino na rede pública estadual.
 
 **Parágrafo único.** A participação das pessoas jurídicas no Programa dar-se-á sob a forma de doações de recursos materiais, de realização de obras de manutenção, conservação, reforma e ampliação dos prédios escolares ou de outras ações que visem a beneficiar o ensino nas escolas estaduais.
 

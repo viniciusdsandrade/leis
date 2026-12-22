@@ -21,7 +21,7 @@ LEI N.° 3.405, , de 20 de janei ro Estende aos servidores in tegrantes do Quadr
 
 O GOVERNADOR DO ESTADO DA PARAIBA! Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 19** - Fica estendida aos servidores da Secretaria d Tribunal de Justiça, a gratificação da representação já concedida ao pessoal do Quadro Especial da Casa Civil do Governador, a que alude o art. 59, da Lei n° 3.244, de 23 de dezembro de 1964, observadas, quanto possível, a natureza dos cargos, a correspondência de nomenclatura, a analogia das funções desempenha das e as características do grupo ocupacional a que se filiam.
+**Art. 1º** - Fica estendida aos servidores da Secretaria d Tribunal de Justiça, a gratificação da representação já concedida ao pessoal do Quadro Especial da Casa Civil do Governador, a que alude o art. 59, da Lei n° 3.244, de 23 de dezembro de 1964, observadas, quanto possível, a natureza dos cargos, a correspondência de nomenclatura, a analogia das funções desempenha das e as características do grupo ocupacional a que se filiam.
 
 **Art. 29** - Em decorrência do artigo anterior, ficam clas sificados:
 

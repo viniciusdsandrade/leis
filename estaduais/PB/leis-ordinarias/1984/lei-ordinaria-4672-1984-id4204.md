@@ -21,16 +21,16 @@ LEI N.° 4.672 Autoriza a Renegociação de divida junto ao Banco do Estado da P
 
 O GOVERNADOR DO ESTADO DA PARAIBAI Faço saber que o Poder Legisiativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 19** - Fica o Chefe do Poder Executivo autorizado a assinar, junto ao Banco do Estado da Paraíba S/A, Aditivo Contratual modificando as condições do empréstimo contraido pela Prefeitura Municipal de João Pessoa, a que se refe re a Lei Municipal n° 3.062, de 07.10.1980.
+**Art. 1º** - Fica o Chefe do Poder Executivo autorizado a assinar, junto ao Banco do Estado da Paraíba S/A, Aditivo Contratual modificando as condições do empréstimo contraido pela Prefeitura Municipal de João Pessoa, a que se refe re a Lei Municipal n° 3.062, de 07.10.1980.
 
-**Art. 28** - Em cumprimento ao disposto no artigo anterior, o Estado da Paraíba, na qualidade de devedor solidário, participará da operação até o limite de 320.000 (tre zentos e vinte mil) ORINs.
+**Art. 2º** - Em cumprimento ao disposto no artigo anterior, o Estado da Paraíba, na qualidade de devedor solidário, participará da operação até o limite de 320.000 (tre zentos e vinte mil) ORINs.
 
-**Art. 39** -As condições da operação, no que diz respeito a juros, desembolso, prazos de carência e de amor tização e forma de pagamento, serão negociadas entre o Governo do Estado e o Banco do Estado da Paraíba S/A.
+**Art. 3º** -As condições da operação, no que diz respeito a juros, desembolso, prazos de carência e de amor tização e forma de pagamento, serão negociadas entre o Governo do Estado e o Banco do Estado da Paraíba S/A.
 
-**Art. 49** - Para garantia da operação de que trata a presente Lei, fica o Poder Executivo autorizado a vincular Cotas do Imposto Sobre Circulação de Mercadorias e a consignar, anualmente, no orçamento, durante o prazo de vigên cia do contrato, recursos necessários à amortização do principal, juros e correção monetária.
+**Art. 4º** - Para garantia da operação de que trata a presente Lei, fica o Poder Executivo autorizado a vincular Cotas do Imposto Sobre Circulação de Mercadorias e a consignar, anualmente, no orçamento, durante o prazo de vigên cia do contrato, recursos necessários à amortização do principal, juros e correção monetária.
 
 AND D. OFICIAL PUPLIC.Y BETA DATA Em 281 12 / 184 Almerde
 
 LEI N° 4.672, DE DE dezembro DE 1984
 
-**Art. 59** - Esta Lei entra em vigor na data de sua publicação revogadas as disposições em contrário. PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 27 de dezembro de 1984; 969 da Proclamação da Repú blica. WILSON LESTE BRAGA Governador Pedro Adelson Guedes dos Santos Secretario das Finanças Marcelo de Figueiredo Lopes Secretario do Planejamento e Coordenação Geral
+**Art. 5º** - Esta Lei entra em vigor na data de sua publicação revogadas as disposições em contrário. PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 27 de dezembro de 1984; 969 da Proclamação da Repú blica. WILSON LESTE BRAGA Governador Pedro Adelson Guedes dos Santos Secretario das Finanças Marcelo de Figueiredo Lopes Secretario do Planejamento e Coordenação Geral

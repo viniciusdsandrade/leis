@@ -25,9 +25,9 @@ O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta 
 
 Art. lQ - Fica denominado de José Noujaim Habib o Contorno Rodoviário de Campina Grande, neste Estado.
 
-Art. 2Q - Esta Lei entrará em vigor na data de sua publicacão.
+Art. 2º - Esta Lei entrará em vigor na data de sua publicacão.
 
-Art. 3Q - Revogam-se as disposições em contrário.
+Art. 3º - Revogam-se as disposições em contrário.
 
 PALÃCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 06 de setembro de 1991; 103Q da Proclamação da República.
 

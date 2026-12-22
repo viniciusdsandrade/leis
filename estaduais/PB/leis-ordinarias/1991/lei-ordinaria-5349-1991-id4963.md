@@ -23,7 +23,7 @@ Modif ica dispo sitivo s da Lei no 4.273, de 21 de agosto de 1981, e dá outras 
 
 O GOVE RNAD OR DO ESTAD O DA PARAÍBA: Faço saber que o Poder Legislativo decreta e cu sanc10no a seguinte Lei:
 
-**Art. 10** - O § 20, do art. lo, da Lei no 4.273, de
+**Art. 1º** - O § 20, do art. lo, da Lei no 4.273, de
 
 21 de agosto de 1981, passa a vigor ar com a seguin te redaçã o:
 
@@ -77,7 +77,7 @@ GPC-6 12 Moto rista Polic ial A 300 B 150 c 80 Espe cial 20
 
 Agen te de Carce ragem A 200 GPC-6 17 B 60 c 40 Espe cial 10
 
-**Art. 20** - Ao artig o lo, da Lei no 4.273 , de pará- 21 de agost o de 1981, ficam acres centa dos os segui ntes grafo s:
+**Art. 2º** - Ao artig o lo, da Lei no 4.273 , de pará- 21 de agost o de 1981, ficam acres centa dos os segui ntes grafo s:
 
 "§ 30 - As categ orias funci onais do Grupo Po- co de pro- lícia Civil serão provi das media nte concu rso públi as categ o- vas ou de prova s e tí tulos , sendo exigi dos, para requ isito s rias funci onais de nível supe rior, os segui ntes de escol arida de:
 
@@ -103,9 +103,9 @@ Médio será exigido certific ado de conclusã o de curso de 2Q grau de ensino o
 
 a Nível de Apoio será exigido certific ado de conclusã o de curso de lQ grau de ensino" .
 
-**Art. 32** - Esta Lei entra em vigor na data de sua publicaç ão.
+**Art. 3º** - Esta Lei entra em vigor na data de sua publicaç ão.
 
-Art. 4Q - Revogam -se as disposiç ões em contrário.
+Art. 4º - Revogam -se as disposiç ões em contrário.
 
 PALÃCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 09 de janeiro de 1991; 1032 da Proclam ação da Repúbli ca.
 

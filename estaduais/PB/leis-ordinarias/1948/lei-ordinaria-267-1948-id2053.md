@@ -21,10 +21,10 @@ LEI N° 267, DE 15 DE DEZEMBRO DE 1948 Restaura denominação.
 
 O Presidente da Assembléia faz saber que o Poder Legislativo do Estado decreta e promulga a seguinte Lei:
 
-**Art. 18** - A atual vila de Piranha, do munici - pio de Pombal, voltará à sua antiga denominação de Paulista.
+**Art. 1º** - A atual vila de Piranha, do munici - pio de Pombal, voltará à sua antiga denominação de Paulista.
 
-**Art. 28** - A presente Lei entrará em vigor a par tir de 18 de Janeiro de 1949.
+**Art. 2º** - A presente Lei entrará em vigor a par tir de 18 de Janeiro de 1949.
 
-**Art. 38** - Revogam-se as disposições em contrário• Paço da Assembléia Legislativa do Estado da Pg raiba, em 15 de Dezembro de 1948. parch Grithee Erat blenisesesabanti УЕРМ/
+**Art. 3º** - Revogam-se as disposições em contrário• Paço da Assembléia Legislativa do Estado da Pg raiba, em 15 de Dezembro de 1948. parch Grithee Erat blenisesesabanti УЕРМ/
 
 • 54247 .........

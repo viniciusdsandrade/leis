@@ -23,8 +23,8 @@ O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta 
 
 **Art. 1º** - Fica o Govêrno do Estado autorizado a elevar para 0$ 5.000,00 (cinco mil cruzeiros) mensais, a gratificação con cedida aos médicos componentes das Juntas Médicas Permanentes da Capital, Campina Grande e Patos.
 
-**Art. 22** - Para ocorrer às despesas decorrentes da execuçao da presente Lei, fica o Chefe do Executivo autorizado a abrir, no presente exercício, o crédito especial até d$ ........ 300.000,00 (trezentos mil cruzeiros).
+**Art. 2º** - Para ocorrer às despesas decorrentes da execuçao da presente Lei, fica o Chefe do Executivo autorizado a abrir, no presente exercício, o crédito especial até d$ ........ 300.000,00 (trezentos mil cruzeiros).
 
-**Art. 38** - A presente Lei entrará em vigor a partir de 18 de Agosto do corrente ano, revogadas as disposições em contrá rio. Palácio do Govêrno do Estado da Paraíba, em João Pes - soa, 24 de outubro de 1961; 12º da Proclamação da República.
+**Art. 3º** - A presente Lei entrará em vigor a partir de 18 de Agosto do corrente ano, revogadas as disposições em contrá rio. Palácio do Govêrno do Estado da Paraíba, em João Pes - soa, 24 de outubro de 1961; 12º da Proclamação da República.
 
 O DO Em 28:

@@ -13,6 +13,8 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 377, de 01 de outubro de 2013
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 ESTIfDODOPU fJ1 ASSEMBLFlA LEGISLATIVA
 
 DECRETO LEGISLATIVO 0377 DE 01 DE OUTUBRO DE 2013
@@ -23,9 +25,9 @@ o PRESIDE TE OA ASSEMBLEIA LEGISLATIVA DO ESTADO 00 PIA j Faco saber que 0 Poder
 
 DECRETO LEGISLA TIVO
 
-**Art. 10** Fica atribuido 0 Titulo de Cidadao Piauiense ao Sr. Jose azareno CardeaJ Fonteles (Deputado azareno Fonteles).
+**Art. 1º** Fica atribuido 0 Titulo de Cidadao Piauiense ao Sr. Jose azareno CardeaJ Fonteles (Deputado azareno Fonteles).
 
-**Art. 20** A entrega da honraria sera feita em Sessao olene da AssembJeia Legislativa do Estado do Piaui.
+**Art. 2º** A entrega da honraria sera feita em Sessao olene da AssembJeia Legislativa do Estado do Piaui.
 
 **Art. 3°** Este Decreto Legislative entra em vigor na data de ua publicacao.
 

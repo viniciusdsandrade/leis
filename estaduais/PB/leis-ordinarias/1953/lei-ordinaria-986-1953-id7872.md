@@ -21,27 +21,27 @@ LEI N. 986, de 10 de dezembro Cria o Município e a Comarca de Pocinhos e da out
 
 O Governador do Estado da Paralba; Faço saber que o Poder Legislativo decreta e eu sanciono a presente Lei:
 
-**Art. 12** - Fica criado o Município de Pocinhos, com séde na atual Vila de Joffily e esta, com o nome de Pocinhos, elevada à categoria de cidade.
+**Art. 1º** - Fica criado o Município de Pocinhos, com séde na atual Vila de Joffily e esta, com o nome de Pocinhos, elevada à categoria de cidade.
 
-**Art. 22** - O Município de Pocinhos, constituido pelo território do atual Distrito de Jóffily e pelos disr1, tos de Puxinanã... (VETADO), terá os seguintes limites: Ao norte, com os Municípios de Cuité, Areia e Esperança, pelos limites inter-municipais em vigor; ao Leste, pelos limites de Puxinanã com Lagoa Sêca, até encontrar os 11 mites da séde, donde continua pelos 11mites do atual Distrito de Puxinanã com os 11gites do Distrito-Sóde de Campina Grande, até alcançar os limtes do Distrito de São José da Mata} ao Sul, com o município de Campina Grande, pelos limites do seu Distrito-Séde con os limites do distrito de São José da Mata, até a l1nha d1visória de Boa Vista, no Município de Cabacei - ras e, dai, em linha reta aos marcos da Mônica e Malhadinha ; ao Oeste, a partir do marco de Malhadinha, pelos atuais limites do Município de Soledade, Cuité e Areia.
+**Art. 2º** - O Município de Pocinhos, constituido pelo território do atual Distrito de Jóffily e pelos disr1, tos de Puxinanã... (VETADO), terá os seguintes limites: Ao norte, com os Municípios de Cuité, Areia e Esperança, pelos limites inter-municipais em vigor; ao Leste, pelos limites de Puxinanã com Lagoa Sêca, até encontrar os 11 mites da séde, donde continua pelos 11mites do atual Distrito de Puxinanã com os 11gites do Distrito-Sóde de Campina Grande, até alcançar os limtes do Distrito de São José da Mata} ao Sul, com o município de Campina Grande, pelos limites do seu Distrito-Séde con os limites do distrito de São José da Mata, até a l1nha d1visória de Boa Vista, no Município de Cabacei - ras e, dai, em linha reta aos marcos da Mônica e Malhadinha ; ao Oeste, a partir do marco de Malhadinha, pelos atuais limites do Município de Soledade, Cuité e Areia.
 
 Publicada no DIÁRIO (FICIAL desta data. SECRETARIA DO GOVÊRNO, 12-Dezembro-1953 [ 2,₺ ~ L SECRETAR TO
 
 - 2 -
 
-**Art. 30** - Os limites inter-municipais serão g portunamente fixados em Lei.
+**Art. 3º** - Os limites inter-municipais serão g portunamente fixados em Lei.
 
-**Art. 42** - Enquanto não verificadas as eleições para Prefeito, Vice-Prefeito e Vereadores do Município ora ari ado, o Poder Executivo dêste será exercido por um Prefeito no meado pelo Governador do Estado, o qual,. além das atribuições Inerentes ao cargo, poderá elaborar o Orçamento e expedir De cretos-Lei "ad-referendum" da Câmara Municipal.
+**Art. 4º** - Enquanto não verificadas as eleições para Prefeito, Vice-Prefeito e Vereadores do Município ora ari ado, o Poder Executivo dêste será exercido por um Prefeito no meado pelo Governador do Estado, o qual,. além das atribuições Inerentes ao cargo, poderá elaborar o Orçamento e expedir De cretos-Lei "ad-referendum" da Câmara Municipal.
 
-**Art. 50** - As eleições para constituição dos Po deres integrantes do novo Município realizar-se-ão em data prèviamente designada pelo Tribunal Regional Eleitoral.
+**Art. 5º** - As eleições para constituição dos Po deres integrantes do novo Município realizar-se-ão em data prèviamente designada pelo Tribunal Regional Eleitoral.
 
-**Art. 62** - A Câmara Municipal de Pocinhos terá sete (7) Vereadores, na forma da Le1.
+**Art. 6º** - A Câmara Municipal de Pocinhos terá sete (7) Vereadores, na forma da Le1.
 
-**Art. 72** - O Município de Pocinhos constituirá também Comarca de 1ª Entrância, com todos os cargos indispen~ sáveis ao funcionamento da Justiça, previstos na legislaçãoes tadual, cuja Jurisdição, respeitará os mesmos limites do Muni cípio.
+**Art. 7º** - O Município de Pocinhos constituirá também Comarca de 1ª Entrância, com todos os cargos indispen~ sáveis ao funcionamento da Justiça, previstos na legislaçãoes tadual, cuja Jurisdição, respeitará os mesmos limites do Muni cípio.
 
 Art. 8e - Fica criado na Comarca de Pocinhos, um Cartório do Público e Notas, Oficial do Registro de Imó - veis, Registro Facultativo de Títulos e Documentos, de Protes tos de Letras e Escrivão do Cível, Órfãos e seus anexos, do Crime e Execuções Criminais.
 
-**Art. 92** - Pertencera à nova Comarca o Cartóri o do Registro Civil das Pessoas Naturais do extinto Distrito de Pocinhos, respeitados os direitos dos atuais serventuarios.
+**Art. 9º** - Pertencera à nova Comarca o Cartóri o do Registro Civil das Pessoas Naturais do extinto Distrito de Pocinhos, respeitados os direitos dos atuais serventuarios.
 
 **Art. 10** - Fica extinto o Sub-Comissariado de Polícia do Distrito do Joffily e criado o Comíssariado de po 1ícia do Município de Pocinhos, com os respectivos suplentes.
 

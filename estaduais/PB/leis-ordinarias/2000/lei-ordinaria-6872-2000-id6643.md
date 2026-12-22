@@ -61,7 +61,7 @@ Publicado Oióri'J Olieiol DESTA DATA Em, 0\_3 !. 05 ;&!\_gQ\_\_\_ GABINETE CIVI
 
 •- ESTADO DA. PA.RA.iBA.
 
-**Art. 30** - V E T A D O
+**Art. 3º** - V E T A D O
 
 **Art. 4°** - O Poder Executivo terá o prazo de 180 (cento e oitenta) dias, contados da data da publicação da presente Lei, para implantar o cadastro Estadual de Informações Sobre Exploração Sexual e Violência Cometidas Contra Crianças e Adolescentes.
 

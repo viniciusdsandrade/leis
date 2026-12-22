@@ -67,7 +67,7 @@ II - Categoria Funcional Auxiliar de Fiscalização de Mercadorias em Trânsito 
 
 -
 
-Art. 2Q - O numero de cargos da classe TAF-501.1, previsto no Anexo I, da Lei nQ 5.360, de 17 de janeiro de passa a ser de 400 cargos.
+Art. 2º - O numero de cargos da classe TAF-501.1, previsto no Anexo I, da Lei nQ 5.360, de 17 de janeiro de passa a ser de 400 cargos.
 
 CAE/nvs
 
@@ -75,7 +75,7 @@ REPiJLJL ,\ ;•) . ) f) . 01•·i.:.,;.1L DLê, i'.-\ UATA Em\_}\_fJ 0 ( ! 1~\
 
 \* GOVERNO DO ESTADO DA PARAIBA -2-
 
-**Art. 30** - Esta Lei entra em vigor na data de sua publicação.
+**Art. 3º** - Esta Lei entra em vigor na data de sua publicação.
 
 **Art. 40** - Revogam-se as disposições em contrário.
 

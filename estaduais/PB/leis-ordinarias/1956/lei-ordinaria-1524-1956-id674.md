@@ -19,8 +19,8 @@ ESTADO DA PARAIBA ASSEMBLÉIA LEGISLATIVA João Pessoa, Pb.
 
 LEI N° 1.524, DE 5 DE SETEMBRO DE 1956. Concede pensão. O Prealdente da Assembléla faz saber que o Poder Ja gislativo do Estado decreta e promulga a seguinte Leis
 
-**Art. 18** - Fica o Chefe do Executivo autorizado • conceder a Rosa Pereira de Areújo, viúva do ex-sargento da Polí cia M1litar do Estado, João Pereira de Arsújo, una pensão mon sal de (a 800,00 (oitocentos cruzeiros).
+**Art. 1º** - Fica o Chefe do Executivo autorizado • conceder a Rosa Pereira de Areújo, viúva do ex-sargento da Polí cia M1litar do Estado, João Pereira de Arsújo, una pensão mon sal de (a 800,00 (oitocentos cruzeiros).
 
-**Art. 28** - A prescute Le1 entrará en vigor em 18 de Julho do corrente ano, ficando o Govêrno autorizado a abrir • crédito especial de l$ 5.600,00 (cinco n1l e seiscentos cruzal - ros) para atender às despesas decorrentes da mesma.
+**Art. 2º** - A prescute Le1 entrará en vigor em 18 de Julho do corrente ano, ficando o Govêrno autorizado a abrir • crédito especial de l$ 5.600,00 (cinco n1l e seiscentos cruzal - ros) para atender às despesas decorrentes da mesma.
 
-**Art. 38** - Levogan-se as disposições em contrário. Paço da Assembléia Legislative do Estado da Paraíba 5 de Setembro de 1956. Renan e de Por the PRESIDENTE внівавах ка P SECRETARI 20 SECIETÁRIO
+**Art. 3º** - Levogan-se as disposições em contrário. Paço da Assembléia Legislative do Estado da Paraíba 5 de Setembro de 1956. Renan e de Por the PRESIDENTE внівавах ка P SECRETARI 20 SECIETÁRIO

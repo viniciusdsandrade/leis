@@ -25,7 +25,7 @@ Lei n° 309, de 22/04/1991.
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA , faço saber que a Assembléia Legislativa decreta e eu sanciono a seguinte Lei:
 
-**Art. 19** - Os artigos 19 e 29 da Lei nº 309, de 22 de abril de 1991, passam a vigorar com a seguinte re dação: "Art. 19 - Fica o Poder Executivo au torizado a contrair empréstimos junto à União Federal, pelo prazo de 20 (vinte) anos, destinado ao refinanciamento das dívidas con traídas pela Companhia de Águas e Esgotos de Rondônia S/A CAERD, de rivados de empréstimos concedidos pela União, com a finalidade de honrar compromissos financeiros decorrentes de operações de crédi to externo, garantidas pelo Tesouro Nacional, limitado ao valor do saldo da divida existente em 19 de janeiro de 1990.
+**Art. 1º** - Os artigos 19 e 29 da Lei nº 309, de 22 de abril de 1991, passam a vigorar com a seguinte re dação: "Art. 19 - Fica o Poder Executivo au torizado a contrair empréstimos junto à União Federal, pelo prazo de 20 (vinte) anos, destinado ao refinanciamento das dívidas con traídas pela Companhia de Águas e Esgotos de Rondônia S/A CAERD, de rivados de empréstimos concedidos pela União, com a finalidade de honrar compromissos financeiros decorrentes de operações de crédi to externo, garantidas pelo Tesouro Nacional, limitado ao valor do saldo da divida existente em 19 de janeiro de 1990.
 
 **Art. 29** - Poderão ainda ser objeto de contratação, junto à União Federal, empréstimos destinados ao financiamento, a partir de 1990, do montante da dívida externa, vencí vel em cada exercicio civil, da entidade referida no artigo ante rior, contratada até 31 de dezembro de 1988, com garantia do Tesou
 

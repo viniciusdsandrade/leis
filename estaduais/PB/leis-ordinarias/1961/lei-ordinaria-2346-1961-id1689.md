@@ -23,7 +23,7 @@ O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decrota 
 
 **Art. 1º** - Fica reconhecida de utilidade pública a AS SOCIAÇÃO "AIB RGUE PARA FOBRES DEGVUIDOS DE JOÃO PESSOA", com séde à rua Indio Piragibe, 182, nesta Capital.
 
-**Art. 29** - Fica iquelmente o Poder Executivo autoriza zado a concoder un auxilio até a importância de Cr 100.000,00 (com mil cruzeiros), pagéval percel demente.
+**Art. 2º** - Fica iquelmente o Poder Executivo autoriza zado a concoder un auxilio até a importância de Cr 100.000,00 (com mil cruzeiros), pagéval percel demente.
 
 **Art. 3º** - O Chefo do Govorno fica autorizado a abrir um crédito especinl até a quantia de cem mil cruzciros, para fazer face ao paganento do auxílio de que trata o artigo anterior.
 

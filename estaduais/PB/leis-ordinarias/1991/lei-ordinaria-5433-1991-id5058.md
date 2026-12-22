@@ -23,11 +23,11 @@ Reconhece de utilidade pública a Associação Comunitária "Antõnia Lopes Vent
 
 O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanc10110 a seguinte Lei:
 
-**Art. 10** - Reconhece de utilidade pública a Associação Comunitária "Antônia Lopes Ventura", com sede e foro na cidade de São Sebastião de Umbuzeiro, neste Estado.
+**Art. 1º** - Reconhece de utilidade pública a Associação Comunitária "Antônia Lopes Ventura", com sede e foro na cidade de São Sebastião de Umbuzeiro, neste Estado.
 
-**Art. 20** - Esta Lei entrará em vigor na data de sua publicação.
+**Art. 2º** - Esta Lei entrará em vigor na data de sua publicação.
 
-**Art. 30** - Revogam-se as disposições em contrário.
+**Art. 3º** - Revogam-se as disposições em contrário.
 
 PALÃCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 19 de agosto de 1991; 1030 da Proclamação da República.
 

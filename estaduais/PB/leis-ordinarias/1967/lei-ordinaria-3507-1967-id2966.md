@@ -21,8 +21,8 @@ LEI N.º 3.507, de 11 de dezembro de 19 67 Confere cidadania paraibana ao MARECH
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 10** - Fica conferido ao MARECHAL ARTHUR DA COSTA e SILVA, Presidente da República, o Título de CIDADÃO PARAI- BANO, que lhe será entregue en sessão solene.
+**Art. 1º** - Fica conferido ao MARECHAL ARTHUR DA COSTA e SILVA, Presidente da República, o Título de CIDADÃO PARAI- BANO, que lhe será entregue en sessão solene.
 
-**Art. 20** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições en contrário. Palício do Govêrno do Estado da Paraína, em de 1967; ano 790 da Proclamação da João Pessoa, 11 de Jozoiro República.
+**Art. 2º** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições en contrário. Palício do Govêrno do Estado da Paraína, em de 1967; ano 790 da Proclamação da João Pessoa, 11 de Jozoiro República.
 
 PUBLICAD NOD. OFICIAL DESTA DATA Em 12 1 12 / 1067

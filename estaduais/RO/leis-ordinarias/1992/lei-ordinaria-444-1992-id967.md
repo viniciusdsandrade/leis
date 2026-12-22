@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 444, de 17 de dezembro de 1992
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 >»
 
 GOVERNADORIA - CASA CIVIL
@@ -25,9 +27,9 @@ O GOVERNADOR DO ESTADO DE RONDÔNIA, fa ço saber que a Assembléia Legislativa 
 
 **Art. 1°** - Fica o Poder Executivo autori\_ zado a abrir no Orçamento Geral do Estado, no corrente Exercício F\_i nanceiro, Crédito Suplementar no valor de Cr$ 90.438.129.243,50 ( No venta bilhões, quatrocentos e trinta e oito milhões, cento e vinte e nove mil, duzentos e quarenta e três cruzeiros e cinqüenta centavos) para atender despesas com Pessoal e Encargos Sociais conforme Anexo I desta Lei.
 
-Art. 2Q - Para cumprimento do que trata no artigo anterior serão utilizados recursos provenientes de Anulação Parcial de Dotações Orçamentárias conforme Anexo II desta Lei.
+Art. 2º - Para cumprimento do que trata no artigo anterior serão utilizados recursos provenientes de Anulação Parcial de Dotações Orçamentárias conforme Anexo II desta Lei.
 
-**Art. 39** - Esta Lei entra em vigor na da ta de sua publicação
+**Art. 3º** - Esta Lei entra em vigor na da ta de sua publicação
 
 **Art. 4°** - Revogam-se as disposições em contrário.
 

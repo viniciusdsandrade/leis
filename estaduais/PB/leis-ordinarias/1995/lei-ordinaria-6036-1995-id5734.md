@@ -25,9 +25,9 @@ O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta 
 
 Art. lQ - Fica denominada de VIA EXPRESSA ULYSSES GUIMA RÃES, a Rodovia Estadual que liga o Terminal Rodoviário de João Pessoa à BR-230.
 
-Art. 2Q - Esta Lei entra em vigor na data de sua publicação.
+Art. 2º - Esta Lei entra em vigor na data de sua publicação.
 
-Art. 3Q - Revogam-se as disposições em contrário.
+Art. 3º - Revogam-se as disposições em contrário.
 
 PALÂCIO DO GOVERNO DO ESTADO DA PARAIBA, em João Pessoa 08 de maio de 1995;
 
@@ -45,9 +45,9 @@ O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e
 
 Art. lQ - Fica denominada de VIA EXPRESSA ULYSSES GUIMA RÃES, a Rodovia Estadual que liga o Terminal Rodoviário de João Pessoa à BR-230.
 
-Art. 2Q - Esta Lei entra em vigor na data de sua publicação.
+Art. 2º - Esta Lei entra em vigor na data de sua publicação.
 
-Art. 3Q - Revogam-se as disposições em contrário.
+Art. 3º - Revogam-se as disposições em contrário.
 
 PALÃCIO DO GOVERNO DO ESTADO DA PARAIBA, em João Pessoa 08 de maio de 1995;
 

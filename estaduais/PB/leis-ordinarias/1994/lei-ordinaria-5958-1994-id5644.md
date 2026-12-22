@@ -21,11 +21,11 @@ LEI N.º 5.958 , de 12 de julho de 1994 Reconhece de utilidade PÚblica a Associ
 
 O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 19** - Fica reconhecida de utilidade PÚblica a Associação de Assistência Social Betel-Brasileiro - A/.\SBB - o::m sede e foro nesta capital a Ria Reverendo Raul de Souza Costa, 790, Alto do Mateus.
+**Art. 1º** - Fica reconhecida de utilidade PÚblica a Associação de Assistência Social Betel-Brasileiro - A/.\SBB - o::m sede e foro nesta capital a Ria Reverendo Raul de Souza Costa, 790, Alto do Mateus.
 
-**Art. 29** - Esta lei entra em vigor na data de sua publicação.
+**Art. 2º** - Esta lei entra em vigor na data de sua publicação.
 
-**Art. 39** - Revogam-se as disposiçÕes em contrário.
+**Art. 3º** - Revogam-se as disposiçÕes em contrário.
 
 PAI.llcIO 00 GJVERNO 00 ESTAOO DA PARA!BA., em João Pessoa, 12 de julho de 1994; 1069 da Proclanação da República.
 

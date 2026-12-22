@@ -21,9 +21,9 @@ LEI N. 2.409, de 12 de Outubro de 1961 Autoriza o Govêrne do Estado a conceder 
 
 O Governador do Estado da Paraíba: Faço saber que o Poder Legislativa deoreta e eu sanciono a seguinte Lei:
 
-**Art. 12** - Fica o Govêrno do Estado autorizado a conce der uma pensão mensal de 0$ 2.000,00 (dois nil cruzeiros), a D$ Amélia de Sousa Silva, viúva do ex-soldado corneteiro da Políeia Militar do Estado, José Alegandre da Silva e a sua filha nenor Ma ria Creusa.
+**Art. 1º** - Fica o Govêrno do Estado autorizado a conce der uma pensão mensal de 0$ 2.000,00 (dois nil cruzeiros), a D$ Amélia de Sousa Silva, viúva do ex-soldado corneteiro da Políeia Militar do Estado, José Alegandre da Silva e a sua filha nenor Ma ria Creusa.
 
-**Art. 22** - Para ocorrer às despesas provenientes & o cumprimento da presente lei, no corrente exercício, fica, igual - mente, o Govêrno do Estado autorizado a abrir o necessário crédito.
+**Art. 2º** - Para ocorrer às despesas provenientes & o cumprimento da presente lei, no corrente exercício, fica, igual - mente, o Govêrno do Estado autorizado a abrir o necessário crédito.
 
 Art. 3ª - Esta Lei entrará em vigor na data de sua pu blioação, revogadas as disposições en contrério. Palácio do Govêrno do Estado de Pareiza, en João Por soa, 12 de outubro de 1961; 728 da Proclamaçaó da República.
 

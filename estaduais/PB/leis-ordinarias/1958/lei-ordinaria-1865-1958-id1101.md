@@ -21,13 +21,13 @@ LEI N. 1.865, de 29 de Setembro de 19 58 Considera de utilidade pública e conce
 
 O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 12** - É considerada de utilidade publica a Associa - ção de Plantadores de Cana da Paraíba, fundada em 27/5/57.
+**Art. 1º** - É considerada de utilidade publica a Associa - ção de Plantadores de Cana da Paraíba, fundada em 27/5/57.
 
 **Art. 2°** - VETADO.
 
-**Art. 38** - VETADO.
+**Art. 3º** - VETADO.
 
-**Art. 42** - Revogam-se as disposições em contrario. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 29 de setembro de 1958, 70º da Proclamação da República.
+**Art. 4º** - Revogam-se as disposições em contrario. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 29 de setembro de 1958, 70º da Proclamação da República.
 
 PUBLIADO LO DO. Em 11/ 10 1955
 

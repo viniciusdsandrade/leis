@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.curraisnovos.rn.leg.br/norma/1979"
 fonte_texto: "https://sapl.curraisnovos.rn.leg.br/media/sapl/public/normajuridica/2002/1979/elo_011.2002.pdf"
 sha256_fonte: "ba280cf3bcdd3b14ba6ec1ae4c546a66e43a1b43b8ef0dd1353be97253b5d3f0"
-sha256_texto: "08d2ad9d35f6c34a50cf0e996e02c7ddcd89314efff6244e53ef1383e9c2ab74"
+sha256_texto: "397ee9244c8ac299f888a27a0ef611b9806b138272ead7bb7cca1ccd8be674bc"
 baixado_em: "2026-10-15"
 ---
 
@@ -27,7 +27,7 @@ A Mesa Diretora da Câmara Municipal de Currais Novos, nos termos do Artigo 29 d
 
 **Art. 1°** - A Lei Orgânica Municipal de Currais Novos passa a vigorar com as seguintes alterações:
 
-**Art. 36** - Fixar os subsídios dos Vereadores de uma legislatura para a subseqüente, inclusive reajustar anualmente, observado os dispostos nos artigos 29, Inciso VI e 29-A e seus Incisos e parágrafos, ambos da Constituição Federal.
+**Art. 3º** - Fixar os subsídios dos Vereadores de uma legislatura para a subseqüente, inclusive reajustar anualmente, observado os dispostos nos artigos 29, Inciso VI e 29-A e seus Incisos e parágrafos, ambos da Constituição Federal.
 
 **Art. 45** ..... Parágrafo 1° - O mandato da Mesa será de 2 (dois) anos, com eleição para o segundo biênio dos membros da Mesa Diretora realizada até o dia 15 de dezembro do segundo ano de cada legislatura., empossando-se os eleitos no dia 1° de janeiro seguinte. Parágrafo 2° - Nenhum Vereador poderá subscrever mais de uma chapa concorrente aos cargos da Mesa Diretora, seja como candidato ou como de apoiamento ou voto, considerando-se válida, apenas, a assinatura contida na chapa que primeiro for registrada na Secretaria da Câmara.
 

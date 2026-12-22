@@ -27,6 +27,6 @@ O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Podar Legislativo decreta e
 
 **Art. 3º** - Para ocorrer às despesas decorrentes da pre - sente Lei, fica o Govêrno do Estado autorizado a abrir o crédito especial neces sario.
 
-**Art. 49** - Esta Lei entrará em vigor na data de sua publica ção, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa,18 de junho de 1965; ano 779 da Proclmação da República. editame
+**Art. 4º** - Esta Lei entrará em vigor na data de sua publica ção, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa,18 de junho de 1965; ano 779 da Proclmação da República. editame
 
 S CECIAL COSTA DATA Em 12/ 6 / 1365 Kapd em: 82-8-65

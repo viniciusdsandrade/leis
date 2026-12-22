@@ -13,21 +13,23 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 529, de 13 de dezembro de 1993
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 LEI NQ 529 , DE 13 DE DEZEMBRO DE 1993
 
 Altera redação da Lei nQ 437, de 07 de outubro de 1992.
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA, fa ço saber que a Assembléia Legislativa decreta e eu sanciono a se guinte Lei:
 
-**Art. 19** - O regime de matrícula com de pendência, no Sistema Oficial de Ensino Público do Estado, insti tuído pela Lei nQ 437, de 07 de outubro de 1992, passa a vigorar com a seguinte redação:
+**Art. 1º** - O regime de matrícula com de pendência, no Sistema Oficial de Ensino Público do Estado, insti tuído pela Lei nQ 437, de 07 de outubro de 1992, passa a vigorar com a seguinte redação:
 
-**Art. 29** - O regime de matrícula com de pendência, destinar-se-á aos alunos da 7â série do ensino fundamen tal e da lâ e 2â séries do ensino médio, regularmente matricula dos no Sistema Oficial de Ensino, que ao término do ano letivo , ficarem retidos em uma ou duas disciplinas, áreas de estudo ou a tividades.
+**Art. 2º** - O regime de matrícula com de pendência, destinar-se-á aos alunos da 7â série do ensino fundamen tal e da lâ e 2â séries do ensino médio, regularmente matricula dos no Sistema Oficial de Ensino, que ao término do ano letivo , ficarem retidos em uma ou duas disciplinas, áreas de estudo ou a tividades.
 
-**Art. 39** - Fica assegurado o disposto no art. 29 aos alunos da 8ã série do ensino fundamental e aos alu nos da 3ã série do ensino médio, regularmente matriculados no Sis tema Oficial de Ensino.
+**Art. 3º** - Fica assegurado o disposto no art. 29 aos alunos da 8ã série do ensino fundamental e aos alu nos da 3ã série do ensino médio, regularmente matriculados no Sis tema Oficial de Ensino.
 
 **Parágrafo único** - Os alunos contempla dos por este artigo cumprirão apenas as disciplinas em que fica rem retidos, observando o limite de 02 (duas) disciplinas, áreas de estudo ou atividades, ficando impedidos de matricularem-se na sérieVmediatamente posterior.
 
-Art. 4Q - O aluno retido em ate duas
+Art. 4º - O aluno retido em ate duas
 
 disciplinVsV\*»ãreas de estudo ou atividades da 6? série do ensino fundamentais, poderá ser matriculado, com dependência, na 7§ série
 
@@ -41,7 +43,7 @@ f l
 
 do ensino fundamental.
 
-Art. 5Q - V E T A D O .
+Art. 5º - V E T A D O .
 
 **Art. 6°** - O regime de matrícula com de pendência assegura ao aluno, matricular-se com dependência no ano letivo seguinte, somente na disciplina na qual se encontra reti do.
 

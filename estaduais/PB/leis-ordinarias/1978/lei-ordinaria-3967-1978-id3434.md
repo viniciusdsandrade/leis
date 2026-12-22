@@ -23,6 +23,6 @@ O Presidente da Assembléia faz saber que o Poder Legislativo do Estado decreta 
 
 **Art. 1°** - Fica o Poder Executivo autorizado a criar e instalar uma ESCOLA DE 1° GRAU, na cidade de Borborema.
 
-**Art. 28** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. Paço da Assembleia Legislativa do Estado da Paraíba, em João Pessoa, 16 de janeiro de 1978. Antivo no ando s NOMINANDO DINIZ Presidente 1° Secretario LAERCIO PIRES DE SOUZA 2° Secretario
+**Art. 2º** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. Paço da Assembleia Legislativa do Estado da Paraíba, em João Pessoa, 16 de janeiro de 1978. Antivo no ando s NOMINANDO DINIZ Presidente 1° Secretario LAERCIO PIRES DE SOUZA 2° Secretario
 
 DO NO D. OFICIAL DESTA DATA 1 19

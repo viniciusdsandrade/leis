@@ -21,8 +21,8 @@ LEI N.° 4.663 , de 18 de dezembro de 1984 Reconhece de utilidade pública à Fu
 
 O GOVERNADOR DO ESTADO DA PARAIBA! Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 19** - Fica reconhecida de utilidade públ1 ca com fôro na cidade de Umbuzeiro, a Fundação Médico Assistencial dos Beneficiários da Previdência Social Rural de Umbuzeiro.
+**Art. 1º** - Fica reconhecida de utilidade públ1 ca com fôro na cidade de Umbuzeiro, a Fundação Médico Assistencial dos Beneficiários da Previdência Social Rural de Umbuzeiro.
 
-**Art. 28** - Esta Lei entrará em vigor a partir da data de sua publicação, revogadas as disposições em contrário. PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 18 de dezembro de 1984; 969 da Proclamação da Repú blica. WILSON LEIFE BRAGA COVERNADOR Severino Judivan Cabral de Souza Secretário do Interior e Justiça
+**Art. 2º** - Esta Lei entrará em vigor a partir da data de sua publicação, revogadas as disposições em contrário. PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 18 de dezembro de 1984; 969 da Proclamação da Repú blica. WILSON LEIFE BRAGA COVERNADOR Severino Judivan Cabral de Souza Secretário do Interior e Justiça
 
 PUBLICADO NO D. OFICIAL DESTA DATA im 19 | 12 | 1984 Fluends

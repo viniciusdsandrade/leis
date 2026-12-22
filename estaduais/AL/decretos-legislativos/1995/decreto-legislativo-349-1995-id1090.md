@@ -31,7 +31,7 @@ II - representação: será obtida usando-se o multiplicador 15,19085 (quinze v�
 
 Decreto Legislativo.
 
-**Art. 30** - Os valores decorrentes do disposto neste Decreto Legis lativo serão reajustados a partir de 12 de fevereiro de 1995, na for ma do disposto no art. 287, da Constituição Estadual.
+**Art. 3º** - Os valores decorrentes do disposto neste Decreto Legis lativo serão reajustados a partir de 12 de fevereiro de 1995, na for ma do disposto no art. 287, da Constituição Estadual.
 
 **Art. 4º** - Este Decreto Legislativo entrará em vigor na data de sua publicação, com efeitos financeiros a pártir de lº de fevereiro de 1995. SALA DAS SESSÕES DA ASSEMBLEIA LEGISLATIVA DO ESTADO DE ALAGOAS,
 

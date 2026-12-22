@@ -21,8 +21,8 @@ LEI N.° 4.723 de 19 85 julho Reconhece de utilidade pública a Associação dos
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 19** - Fica reconhecida de Utilidade Pública a Associação dos Amigos e Moradores do Expedicionário - AME, com sede nesta Capital.
+**Art. 1º** - Fica reconhecida de Utilidade Pública a Associação dos Amigos e Moradores do Expedicionário - AME, com sede nesta Capital.
 
-**Art. 28** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pes soa, 23 de julho de 1985; 979 da Proclamação da República. /DA SILVA JUNIOR GOVERNADOR EM EXERCICIO Severino Judivan Cabral de Souza Secretário do Interior e Justiça
+**Art. 2º** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pes soa, 23 de julho de 1985; 979 da Proclamação da República. /DA SILVA JUNIOR GOVERNADOR EM EXERCICIO Severino Judivan Cabral de Souza Secretário do Interior e Justiça
 
 PUBLICACO PI D. OFICIAL Dt :TA DIA Em 241. 07 | 985 SECRETARIA LU GAVIRNO

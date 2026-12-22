@@ -21,7 +21,7 @@ LEI NO 4.439 DE 24 DE NOVEMERO DE 1982 Reconhece como utilidade pública a Socie
 
 O Presidente da Assembléia Legislativa faz saber que Poder Legislativo do Estado decreta e promulga a seguinte Lei:
 
-**Art. 19** - Fica reconhecida de utilidade publica a SOCIEDADE EDUCACIONAL E DE ASSISTÊNCIA SOCIAL "SÃO JOSE", com sede na cidade de Lagoa, deste Estado.
+**Art. 1º** - Fica reconhecida de utilidade publica a SOCIEDADE EDUCACIONAL E DE ASSISTÊNCIA SOCIAL "SÃO JOSE", com sede na cidade de Lagoa, deste Estado.
 
 **Art. 28** - Esta Lei entrara em vigor na data de sua publi cação, revogando-se as disposições em contrário. Paço da Assembléia Legislativa do Estado da Paraíba, em João Pessoa, 24 de novembro de 1982..
 

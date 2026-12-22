@@ -21,6 +21,6 @@ LEI NO 1.655, DE 15 DE JANEIRO DE 1957. Eleva a subvençao do Hospital e Materid
 
 O Presidente da Assembléla fas saber que o Poder Legislativo do Estado decreta e promulga a seguinte Lei:
 
-**Art. 18** - Fica elevada para 0) 300.000,00 (trezentos m11 cruzeiros) anuais, a subvenção do Hospital e Maternidade S. Vicente de Paulo, de Itabaiana.
+**Art. 1º** - Fica elevada para 0) 300.000,00 (trezentos m11 cruzeiros) anuais, a subvenção do Hospital e Maternidade S. Vicente de Paulo, de Itabaiana.
 
-**Art. 28** - Esta Lei entrará em vigor a partir de 10 de Janeiro de 1957, revogadas as disposições em contrário. Paço da Assembléia Legislativa do Estado da Paraibe, 15 de Janeiro de 1957. PRESIDENTE partice ominando sol 10 SECRETARIO Salunos enei 28 SECRETÁRIO
+**Art. 2º** - Esta Lei entrará em vigor a partir de 10 de Janeiro de 1957, revogadas as disposições em contrário. Paço da Assembléia Legislativa do Estado da Paraibe, 15 de Janeiro de 1957. PRESIDENTE partice ominando sol 10 SECRETARIO Salunos enei 28 SECRETÁRIO

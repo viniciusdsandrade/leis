@@ -39,12 +39,12 @@ III. estipular formas de pagamento e prestar garantias, inclusive vinculação d
 
 IV. abrir crédito especial, no orçamento da Secreta ria das Finanças, no montante necessário à execução da presente Lei.
 
-Art. 2Q - Contratada as operações de crédito, autorizadas por esta Lei, o Estado da Paraíba se sub-rogará nos direitos creditórios decorrentes da assunção, convertendo-os em aumento de capital, compensando-os com débitos de sua responsabilidade existentes na referida instituição financeira e/ou renunciando-os no todo ou em parte.
+Art. 2º - Contratada as operações de crédito, autorizadas por esta Lei, o Estado da Paraíba se sub-rogará nos direitos creditórios decorrentes da assunção, convertendo-os em aumento de capital, compensando-os com débitos de sua responsabilidade existentes na referida instituição financeira e/ou renunciando-os no todo ou em parte.
 
-Art. 3Q - Os orçamentos anuais da Secretaria das Finanças consignarão as dotações necessárias ao atendimento dos encargos decorrentes desta Lei.
+Art. 3º - Os orçamentos anuais da Secretaria das Finanças consignarão as dotações necessárias ao atendimento dos encargos decorrentes desta Lei.
 
-Art. 4Q - Esta Lei entra em vigor na data de sua publicação.
+Art. 4º - Esta Lei entra em vigor na data de sua publicação.
 
-Art. 5Q - Revogam-se as disposições em contrário.
+Art. 5º - Revogam-se as disposições em contrário.
 
 PALÃCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 28 de dezembro de 1993; 105 Q da Proclamação da República.

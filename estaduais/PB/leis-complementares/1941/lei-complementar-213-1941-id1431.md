@@ -21,8 +21,8 @@ Decreto-Lei n. 213 de 11 de DEZEMBRO de 19 41. Cria a função gratificada de Se
 
 **Art. 1°** - Fica criada a função gratificada de Secretário do Departamento Administrativo, com a gratificação anual de ... 2:400$000.
 
-**Art. 20** - Este decreto entrará em vigor a partir de 1° de Janeiro de 1942.
+**Art. 2º** - Este decreto entrará em vigor a partir de 1° de Janeiro de 1942.
 
-**Art. 32** - Revogam-se as disposições em contrário. JOÃO PESSOA, 11 de dezembro de 1941, 530 da Proclamação da República. Any Bonnin PUBLI-
+**Art. 3º** - Revogam-se as disposições em contrário. JOÃO PESSOA, 11 de dezembro de 1941, 530 da Proclamação da República. Any Bonnin PUBLI-
 
 Lico Micial administrativo classe #1

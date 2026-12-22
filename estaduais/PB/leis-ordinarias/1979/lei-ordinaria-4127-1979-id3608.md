@@ -23,6 +23,6 @@ O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e
 
 **Art.1º** - Fica o Poder Executivo autoriza do a doar à Associação Paraibana de Imprensa um terreno medindo dois (2) hectares, situado nas proximidades da Es cola de Serviço Público do Estado da Paraíba - ESPEP, a ser desmembrado da propriedade Mangabeira". O terreno doado destinar-se- a
 
-**Art. 22** - à construção da nova sede da Associação referida no artigo 1º desta Lei. O imóvel de que trata esta Lei
+**Art. 2º** - à construção da nova sede da Associação referida no artigo 1º desta Lei. O imóvel de que trata esta Lei
 
 **Art. 3°** - reverterá automaticamente ao patrimônio do Estado se, no prazo de dois (2) anos, não for iniciada a sua construçao. Art•4e - Esta Lei entra em vigor na dg ta de sua publicação, revogadas as disposições em contrario. Palácio do Governo do Estado da Paraíba, em J. Pessoa, em 27 de dezembro de 1979,918 da Proclamação - da República. Sominant

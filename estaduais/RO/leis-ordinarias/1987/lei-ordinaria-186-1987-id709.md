@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 186, de 22 de dezembro de 1987
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 GOVERNO DO ESTADO DE RONDÔNIA r "^ GOVERNADORIA
 
 LEI N^ 186 DE 22 DE DEZEMBRO DE 1987.
@@ -29,11 +31,11 @@ Art. 2^ - a transformação do balneário do Rio Preto em "área de turismo" oco
 
 Art. 3- - Competirá à Secretaria de Esta do do Meio Ambiente instruir os processos relativos à preservação e cológica da "área de turismo" do balneário do Rio Preto.
 
-**Art. 42** - Ao Poder Executivo compete regu lamentar esta Lei no prazo de 120 (cento e vinte ) dias após a sua publicação.
+**Art. 4º** - Ao Poder Executivo compete regu lamentar esta Lei no prazo de 120 (cento e vinte ) dias após a sua publicação.
 
-**Art. 52** - Esta Lei entra em vigor na data de sua publicação.
+**Art. 5º** - Esta Lei entra em vigor na data de sua publicação.
 
-**Art. 62** - Revogam-se as disposições em contrário. Palácio do Governo do Estado de Rondônia, em 22 de dezembro de 1987, 99- da República.
+**Art. 6º** - Revogam-se as disposições em contrário. Palácio do Governo do Estado de Rondônia, em 22 de dezembro de 1987, 99- da República.
 
 ^.
 

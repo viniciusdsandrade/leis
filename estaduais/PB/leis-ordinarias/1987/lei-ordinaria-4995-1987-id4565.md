@@ -21,11 +21,11 @@ LEI N.° 4.995 de 19 87 dezembro de Reajusta vencimentos, salários, gratificaç
 
 O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 10** - Os níveis de vencimentos, referências e gra valores tificações dos servidores estaduais são reajustados para os mensais constantes dos ANEXOS I a XXII, a esta Lei.
+**Art. 1º** - Os níveis de vencimentos, referências e gra valores tificações dos servidores estaduais são reajustados para os mensais constantes dos ANEXOS I a XXII, a esta Lei.
 
-**Art. 20** - É fixado em CZ$ 3.284,00 (três mil, duzentos e oitenta e quatro cruzados) o piso salarial mínimo dos servidores es taduais.
+**Art. 2º** - É fixado em CZ$ 3.284,00 (três mil, duzentos e oitenta e quatro cruzados) o piso salarial mínimo dos servidores es taduais.
 
-**Art. 30** - Respeitado o piso salarial de que trata o ar tigo anterior, os valores dos salários dos servidores estaduais vincu lados à Lei Complementar nº 25/81 e os regidos pela Consolidação das Leis do Trabalho (CLT), serão calculados de acordo com os seguintes critérios:
+**Art. 3º** - Respeitado o piso salarial de que trata o ar tigo anterior, os valores dos salários dos servidores estaduais vincu lados à Lei Complementar nº 25/81 e os regidos pela Consolidação das Leis do Trabalho (CLT), serão calculados de acordo com os seguintes critérios:
 
 I - para quem percebe até CR$ 2.000,00 (dois mil cruza dos), com acréscimo de 100% (cem por cento);
 
@@ -49,7 +49,7 @@ VIII - para quem percebe de CZ4 8.301,00 CZ$ mil trezentos e um cruzados) a 17.0
 
 **Parágrafo único** - os acréscimos de que tratam os incisos de I a VIII desta artigo não se aplicam aos detentores de funcio funções equivalentes aos cargos que integram as categorias nais dos Grupos GPC-600, ANS-900, DPS-1600, GAJ-1700 e STC-1900.
 
-**Art. 40** - As pensões pagas à conta do Tesouro do Estado são reajustadas de acordo com os seguintes critérios:
+**Art. 4º** - As pensões pagas à conta do Tesouro do Estado são reajustadas de acordo com os seguintes critérios:
 
 Fls. 03 (dois
 
@@ -69,19 +69,19 @@ VII - para quem percebe de CZ$ 7.501,00 (sete mil quinhentos e um cruzados) a CZ
 
 VIII - para quem percebe acima de CZ$ 8.300,00 (oi acréscimo to mil e trezentos cruzados), com de 50% (cinquenta por cento).
 
-**Art. 50** - São reajustados em 25% (vinte e cinco por cento) os valores das gratificações de gabinete e de cada cota percebida pelos funcionários ativos da Secretaria das Finanças, re ferenciados nos artigos 19, 22 e 30 da Lei n° 3.364/65.
+**Art. 5º** - São reajustados em 25% (vinte e cinco por cento) os valores das gratificações de gabinete e de cada cota percebida pelos funcionários ativos da Secretaria das Finanças, re ferenciados nos artigos 19, 22 e 30 da Lei n° 3.364/65.
 
-**Art. 60** - Os níveis iniciais de vencimento das
+**Art. 6º** - Os níveis iniciais de vencimento das
 
 Fls. 04 classes que integram as Categorias Funcionais do Quadro de Pessoal dos Órgãos de Regime Especial instituídos em razão da Lei nº 4.585 , de 14 de março de 1984, são reajustados nos termos dos incisos I VIII do art. 39.
 
-**Art. 79** - Respeitados os critérios de identidade de categorias e/ou a equivalência de funções estabelecidas no pará grafo primeiro, do artigo 73, da Constituição do Estado, os proven tos da inatividade dos servidores civis serão reajustados nos mesmos percentuais aplicados aos servidores em atividade.
+**Art. 7º** - Respeitados os critérios de identidade de categorias e/ou a equivalência de funções estabelecidas no pará grafo primeiro, do artigo 73, da Constituição do Estado, os proven tos da inatividade dos servidores civis serão reajustados nos mesmos percentuais aplicados aos servidores em atividade.
 
 **Parágrafo único** - Os valores dos proventos dos serventuários da justiça são os constantes do ANEXO XX, a esta Lei.
 
-**Art. 89** - Decreto do Chefe do Poder Executivo de finirá os critérios enformadores do reajuste salarial a ser concedi do aos servidores das autarquias estaduais.
+**Art. 8º** - Decreto do Chefe do Poder Executivo de finirá os critérios enformadores do reajuste salarial a ser concedi do aos servidores das autarquias estaduais.
 
-**Art. 99** - É fixado em CZ$ 52,00 (cinquenta e dois cruzados) o valor de cada cota do Auxílio-Família.
+**Art. 9º** - É fixado em CZ$ 52,00 (cinquenta e dois cruzados) o valor de cada cota do Auxílio-Família.
 
 **Art. 10** - Procedida a atualização determinado pe lo art. 19 (ANEXO X, TABELA 1), fica incorporada a cada nível ini cial de vencimento do Grupo Ocupacional Tributação, Arrecadação e Fiscalização, Código TAF-500, uma parcela correspondente a 50 (cin quenta) pontos de produtividade, sacados do teto máximo da gratifica ção estabelecida pelo art. 19, da Lei nº 4.887, de 11 de novembro de 1986źŘŚŘ
 

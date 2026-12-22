@@ -21,7 +21,7 @@ março MODIFICA O ART. 87 E SEU PARÁGRAFO 1° DA RESOLUÇÃO N° 369 DE 11 DE J
 
 O Presidente da ASSEMBLEIA LEGISLATIVA faz saber que o Poder Legislativo decreta e promulga a seguinte resolução:
 
-**Art. 19** - O Art. 87 da resolução nº 369 de 11 de janeiro de de 1993 passa a vigorar com a seguinte redação: "Art. 87 - As sessões ordinárias, extraordinárias, solènes ou especiais da Assembléia Legislativa terão a duração de três horas, com início às quinze horas de segundas-feiras às quintas-feiras às nove horas as sextas-feiras.
+**Art. 1º** - O Art. 87 da resolução nº 369 de 11 de janeiro de de 1993 passa a vigorar com a seguinte redação: "Art. 87 - As sessões ordinárias, extraordinárias, solènes ou especiais da Assembléia Legislativa terão a duração de três horas, com início às quinze horas de segundas-feiras às quintas-feiras às nove horas as sextas-feiras.
 
 **Art. 29** - O parágrafo 19 do Art. 87 da resolução 369 de 11 de janeiro de 1993 passa a vigorar com a seguinte redação: "O Art. 87 $ 19- As sextas-feiras a sessão terá início às nove horas, com a mesma duração de três horas."
 

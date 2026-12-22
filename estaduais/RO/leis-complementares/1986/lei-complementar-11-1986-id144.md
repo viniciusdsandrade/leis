@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 11, de 07 de janeiro de 1986
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 LEI COMPLEMENTAR N9 11 DE 07 DE JANEIRO DE 1986
 
 Dispõe sobre a criação da Gratificação por dedica ção exclusiva ao Grupo Ocupa cional Magistério, código: M-700 e da outras providên cias .
@@ -21,11 +23,11 @@ Dispõe sobre a criação da Gratificação por dedica ção exclusiva ao Grupo 
 
 Art. 1? - Fica criada a Gratificação por dedicação exclusiva, no valor de 30% (trinta por cento) do ven cimento básico, devida aos ocupantes de cargos de Professor de En sino de 1? Grau, código: M-701 e Professor de Ensino de 1? e 29 Graus, código: M-702, do Grupo Ocupacional Magistério, código, M-700J visando a compensação pelas atividades extra-classe e dedicação ex clusiva ao Magistério.
 
-**Art. 29** - Fica incluída a Gratificação ora criado no Anexo VIII da Lei Complementar n9 2, de 24 de dezem bro de 1984.
+**Art. 2º** - Fica incluída a Gratificação ora criado no Anexo VIII da Lei Complementar n9 2, de 24 de dezem bro de 1984.
 
-**Art. 39** - A Gratificação por Atividade de Nível Superior prevista no Anexo VIII da Lei Complementar n9 2, de 24 de dezembro de 1984, fica estendida aos integrantes de cargos do Quadro Suplementar do Magistério.
+**Art. 3º** - A Gratificação por Atividade de Nível Superior prevista no Anexo VIII da Lei Complementar n9 2, de 24 de dezembro de 1984, fica estendida aos integrantes de cargos do Quadro Suplementar do Magistério.
 
-**Art. 49** - As despesas decorrentes da aplicação do disposto nesta Lei Complementar correrão a conta do orçamento Geral do Estado.
+**Art. 4º** - As despesas decorrentes da aplicação do disposto nesta Lei Complementar correrão a conta do orçamento Geral do Estado.
 
 e
 
@@ -35,9 +37,9 @@ r
 
 .2
 
-**Art. 59** - Esta Lei Complementar entra em vigor na data de sua publicação.
+**Art. 5º** - Esta Lei Complementar entra em vigor na data de sua publicação.
 
-**Art. 69** - Revogam-se as disposições em contrario.
+**Art. 6º** - Revogam-se as disposições em contrario.
 
 Porto Velho, 07 de janeiro de 1986.
 

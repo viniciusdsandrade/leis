@@ -47,7 +47,7 @@ f1.2.
 
 **Art. 8°** - É vedada a admissão para funções pre vistas nesta lei, quando houver cargo vago correspondente à função e candidatos aprovados em concurso com prazo de validade não extinto.
 
-**Art. 98** - Para a admissão, que só poderá Ser feita com a existência de recursos orçamentários próprios, serão exigidos os seguintes documentos:
+**Art. 9º** - Para a admissão, que só poderá Ser feita com a existência de recursos orçamentários próprios, serão exigidos os seguintes documentos:
 
 I - prova de nacionalidade brasileira;
 

@@ -39,6 +39,6 @@ b) - abrir, até o linite de Cr$ 65.000.000,00 (sessenta e cinco milhoes de cruz
 
 **Art. 4º** - O cumprimento do disposto na presen te Iei fica condicionado à autorização do Senado Pederal para o en dividamento nela previsto e à aprovação financeira dos órgãos técnicos competentes do Governo Federal.
 
-**Art. 52** - O Chefe do Poder Executivo podera designar representante para assinatura do contrato de que trata a presente Lei.
+**Art. 5º** - O Chefe do Poder Executivo podera designar representante para assinatura do contrato de que trata a presente Lei.
 
-**Art. 62** - Revogadas as disposições em contrário, esta Lei entrará en vigor na data de sua publicação. Palácio do Governo do istado da Paraíba, en João Pessoa, 14 de setembro de 1972; 848 da Proclanação da Berú - blica. emana are
+**Art. 6º** - Revogadas as disposições em contrário, esta Lei entrará en vigor na data de sua publicação. Palácio do Governo do istado da Paraíba, en João Pessoa, 14 de setembro de 1972; 848 da Proclanação da Berú - blica. emana are

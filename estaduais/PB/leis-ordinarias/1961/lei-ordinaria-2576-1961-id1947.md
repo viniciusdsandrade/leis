@@ -19,9 +19,9 @@ GOVÊRNO DA PARAIBA MEEI N. 2.576 de 8 de Autoriza o Govêrno do Estado abrir o 
 
 O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta e eu sanciono •guinte Lei:
 
-**Art. 12** - Fiça o Govêrno do Estado autorizado a abrir 'rédito especial de ($ 500.000,00 (quinhentos mil cruzeiros), , a construção do prédio do Grupo Escolar da Povoação de Bar EMo Juá, no município de Antenor Navarro.
+**Art. 1º** - Fiça o Govêrno do Estado autorizado a abrir 'rédito especial de ($ 500.000,00 (quinhentos mil cruzeiros), , a construção do prédio do Grupo Escolar da Povoação de Bar EMo Juá, no município de Antenor Navarro.
 
-**Art. 29** - O presente crédito terá vigência em dois exer cícios financeiros.
+**Art. 2º** - O presente crédito terá vigência em dois exer cícios financeiros.
 
 **Art. 3º** - Esta Lei entrará em vigor na data de sua publi no, revogadas as disposições em contrário. em João Pessoa, Palácio do Govêrno do Estado da Paraíba, • de novembro de 1961; 724 da Proclamação de República.
 

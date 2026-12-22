@@ -23,6 +23,6 @@ O Governador do Estado da Paraíba; Faço saber que o Poder Legislativo decreta 
 
 Art. 1ª - Ficam reconhecidas de ut111dade pública a "União Paraibana dos Estudantes Secundários" e a "Uniã o Estadual dos Estudantes da Paraíba", ambas sediadas nesta Capi - tal.
 
-**Art. 22** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 12 de Julho de 1955, 678 da Proclamação da Repúbl1- ca • JoriA
+**Art. 2º** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 12 de Julho de 1955, 678 da Proclamação da Repúbl1- ca • JoriA
 
 Publicado no DIÁRIO OFICIAL desta data. CABINETE CIVIL DO COVERVADOR, 15-J020-1955 SECHETARIO DO GOVERNO

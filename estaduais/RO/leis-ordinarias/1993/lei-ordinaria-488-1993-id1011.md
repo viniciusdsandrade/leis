@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 488, de 02 de julho de 1993
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 LEI N° 488 . DE 02 DE JULHO DE 1993
 
 Dispõe sobre gratificação aos membros do Conselho de Recur
@@ -23,7 +25,7 @@ t - O GOVERNADOR DO ESTADO DE RONDÔNIA, fa ço saber que a Assembléia Legislat
 
 \*- í
 
-**Art. 19** - Fica o Poder Executivo auto
+**Art. 1º** - Fica o Poder Executivo auto
 
 rizado a conceder a partir de 01 de junho de 1993, gratificação aos V membros do Conselho de Recursos Fiscais-CRF, da seguinte forma:
 
@@ -35,7 +37,7 @@ II - os representantes fiscais farão jus a 20% (vinte por cento) da gratificaç
 
 III - às atividades do Secretário, nas sessões que funcionar, quando não correspondentes a cargo de Dire ção e Assessoramento Superiores-CDS ou função gratificada-FG, serão retribuídas mediante gratificação, equivalente a 20% (vinte por cen to) da importância a que fizerem—jus os conselheiros.
 
-Art. 2Q - Esta Lei entra em vigor na
+Art. 2º - Esta Lei entra em vigor na
 
 m --«
 
@@ -45,7 +47,7 @@ m --«
 
 data de sua publicação
 
-**Art. 39** - Revogam-se as disposições em contrário.
+**Art. 3º** - Revogam-se as disposições em contrário.
 
 Palácio do Governo do Estado de Rondo nia, em 02 de julho de 1993, 1059 da República.
 

@@ -23,7 +23,7 @@ O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e
 
 **Art. 1º** - Fica autorizado o Poder Executivo a doar à LABRE ("Liga de Amadores Brasileiros de Radicemissão"), Diretoria Seccional, nesta Capital, para o fim exclusivo de construção da sede própria da entidade, uma área de quatro mil e oitocentos metros (4.800 mº), sendo sessenta (60) metros de largura por oitenta (80) metros de comprimento, com a frente (poente) para a rua Engenhei r o Leonardo Arcoverde, limitando-se, ainda, ao sul, com o terreno Já doado pelo Estado à "Associação dos Subtenentes e Sargentos da Guar nição de João Pessoa", em virtude da Lei nº 2.835, de 25 de abril de 1962, e ao nascente e norte com os terrenos pertencentes ao Pa - trimônio do Estado, onde se acha localizado o Hospital-Colônia "Ju liano Moreira".
 
-**Art. 22** - A área a que alude o artigo anterior rever terá, automaticamente, oa Patrimônio do Estado se, no prazo de três (3) anos, não for iniciada a construção acima referida, não cabendo
+**Art. 2º** - A área a que alude o artigo anterior rever terá, automaticamente, oa Patrimônio do Estado se, no prazo de três (3) anos, não for iniciada a construção acima referida, não cabendo
 
 Rep eras: 30/7/65
 

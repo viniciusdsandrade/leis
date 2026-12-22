@@ -19,10 +19,10 @@ PUDLICADO NO D.A. TESTA TAIA ESTADO DA PARAIBA / 19 - 1. ASSEMBLÉIA LEGISLATIVA
 
 O Presidente da Assembléia faz saber que o Poder legiala tivo do Estado decreta e promulga a seguinte Leis
 
-**Art. 18** - § reconhecido de ut1l1dade publica o ẠGinásio VirginiaạẠạ da cidade de Santa Rita.
+**Art. 1º** - § reconhecido de ut1l1dade publica o ẠGinásio VirginiaạẠạ da cidade de Santa Rita.
 
-**Art. 28** - Fica autorizado o Poder Executivo a conceder - -lhe uma subvenção anual de ( 36.000,00 (trinta e seis mil cruseiros), pagável em parcelas de @$ 3.000,00 (três nil cruzeiros).
+**Art. 2º** - Fica autorizado o Poder Executivo a conceder - -lhe uma subvenção anual de ( 36.000,00 (trinta e seis mil cruseiros), pagável em parcelas de @$ 3.000,00 (três nil cruzeiros).
 
-**Art. 38** - Fica, igualmente, autorizado o Poder Executivo, a abrir o crédito especial de 0$ 36.000,00 (trinta e seis mil cruzei - ros), para ocorrer às despesas da presente lei, no corrente exercfeio, devendo constar dos próximos orçamentos a verba necessária à sua execução.
+**Art. 3º** - Fica, igualmente, autorizado o Poder Executivo, a abrir o crédito especial de 0$ 36.000,00 (trinta e seis mil cruzei - ros), para ocorrer às despesas da presente lei, no corrente exercfeio, devendo constar dos próximos orçamentos a verba necessária à sua execução.
 
-**Art. 48** - A presente Lei entrará em vigor na data de sua publicação, revogadas as diaposições em contrário. Paço da Assembléia Legislativa do Estado da Paraíba, 23 de Abril de 1957• Patin firmand de Panet PRESIDENTE Perigenatali 18 SECRETÁRIO dura ener 28 SECRETÁRIO
+**Art. 4º** - A presente Lei entrará em vigor na data de sua publicação, revogadas as diaposições em contrário. Paço da Assembléia Legislativa do Estado da Paraíba, 23 de Abril de 1957• Patin firmand de Panet PRESIDENTE Perigenatali 18 SECRETÁRIO dura ener 28 SECRETÁRIO

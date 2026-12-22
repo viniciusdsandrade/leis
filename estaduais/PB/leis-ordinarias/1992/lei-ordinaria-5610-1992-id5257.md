@@ -25,9 +25,9 @@ O GOVERNA DOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta
 
 Art. lQ - Fica reconhecid a de Utilidade Pública a FUN DAÇÃO DE SAÚDE E AÇÃO SOCIAL "IN!l:Z REM!GIO" - FIR, com sede e foro na cidade de Piancó, neste Estado.
 
-Art. 2Q - Esta Lei entra em vigor na data de sua publicação.
+Art. 2º - Esta Lei entra em vigor na data de sua publicação.
 
-Art. 3Q - Revogam-s e as disposiçõ es em contrário .
+Art. 3º - Revogam-s e as disposiçõ es em contrário .
 
 PALÃCIO DO GOVERNO DO ESTADO DA PARA!BA, em João Pessoa, 30 de junho de 1992; 104Q da P~clamação da República .
 

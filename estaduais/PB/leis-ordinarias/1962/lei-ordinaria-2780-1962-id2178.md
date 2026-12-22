@@ -21,7 +21,7 @@ LEI N.° 2.780 , de 18 de de 19 62 janeiro Cria no Município de Conceiçao o di
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo, decreta e eu sanciono a seguinte Lei:
 
-**Art. 12** - Fica criado no município de Con ceição, o distrito judiciário e administrativo do Cardoso com séde no povoado de igual nome, o qual será elevado à catego - ria de vila.
+**Art. 1º** - Fica criado no município de Con ceição, o distrito judiciário e administrativo do Cardoso com séde no povoado de igual nome, o qual será elevado à catego - ria de vila.
 
 **Art. 2º** - Os limites da unidade judiciá - ria acima instituída passarao a ser da seguinte maneira: ao Sul partindo da propriedade da Lagoa de Pedra passando pela Estrada Velha que liga ao Estado do Ceará, seguindo pelos sítios Malhada de Cobra, Cassiano, Canoas e Campos Verdes. Ao Norte partindo da propriedade Lagoa de Pedra seguindo pela Ro dagem que liga ao Município de Bonito de Santa Fé. Ao Leste com o Município de Bonito. E ao Oeste ainda com o município de Maurití no Ceará.
 

@@ -21,10 +21,10 @@ LEI N. 2.580 dz 8 de Novembro de 19 61 Autoriza o Poder Executivo a conceder aux
 
 O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 12** - Fica o Poder Executivo autorizado a conceder o auxílio de c$ 1.000.000,00 (hum milhão de cruzeiros), para a cong do Seminário Diocesano de Patos. tr
+**Art. 1º** - Fica o Poder Executivo autorizado a conceder o auxílio de c$ 1.000.000,00 (hum milhão de cruzeiros), para a cong do Seminário Diocesano de Patos. tr
 
 Art. 2ª - O auxílio de que trata o artigo anterior será prestações de $ 500.000,00 (quinhentos mil cruzeiros) , pa exeroícios financeiros consecutivos. en
 
-**Art. 32** - Fica ainda o Poder Executivo autorizado a abrir Hito especial de ($ 500.000,00 (quinhentos mil cruzeiros), correr às despesas da primeira prestação no exercício do e ano, revogadas as disposições em contrário. Palácio do Govêro do Estado da Paraíba, em João Pessoa, Inovenbro de 1961; 726 da Proclamação de Réptolica. coedule
+**Art. 3º** - Fica ainda o Poder Executivo autorizado a abrir Hito especial de ($ 500.000,00 (quinhentos mil cruzeiros), correr às despesas da primeira prestação no exercício do e ano, revogadas as disposições em contrário. Palácio do Govêro do Estado da Paraíba, em João Pessoa, Inovenbro de 1961; 726 da Proclamação de Réptolica. coedule
 
 15 1^

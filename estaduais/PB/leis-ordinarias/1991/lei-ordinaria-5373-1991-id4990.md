@@ -23,9 +23,9 @@ Reconhece de Utilidade Pública a Associação de Pais e Amigos dos Excepcionais
 
 O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legis1ativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 10** - Fica reconhecida de Utilidade Pública a Associação de Pais e Amigos dos Excepcionais de Santa Rita -APAE- Santa Rita-Pb.
+**Art. 1º** - Fica reconhecida de Utilidade Pública a Associação de Pais e Amigos dos Excepcionais de Santa Rita -APAE- Santa Rita-Pb.
 
-**Art. 20** - A presente Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário.
+**Art. 2º** - A presente Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário.
 
 PALÃCIO DO GOVERNO DO ESTADO DA PARA!BA, em João Pes soa, 24 de janeiro de 1991; 1030 da Proclam ação da Repúbli ca.
 

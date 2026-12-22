@@ -27,9 +27,9 @@ O GOVERNADOR DO ESTADO DA PARAÍBA:
 
 Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 10** Fica instituído o Fundo de Apoio ao Esporte c Lazer do Estado da Paraíba, vinculado à Secretaria de Estado da Juventude, Esporte e Lazer, de natureza financeira, contábil e escrituraI.
+**Art. 1º** Fica instituído o Fundo de Apoio ao Esporte c Lazer do Estado da Paraíba, vinculado à Secretaria de Estado da Juventude, Esporte e Lazer, de natureza financeira, contábil e escrituraI.
 
-**Art. 20** O Fundo de Apoio ao Esporte e Lazer do Estado da Paraíba tem por objetivo complementar os recursos financeiros indispensáveis ao custeio e aos investimentos da Secretaria de Estado da Juventude, Esporte e Lazer voltados para a consecução de suas finalidades institucionais, podendo custear as despesas com:
+**Art. 2º** O Fundo de Apoio ao Esporte e Lazer do Estado da Paraíba tem por objetivo complementar os recursos financeiros indispensáveis ao custeio e aos investimentos da Secretaria de Estado da Juventude, Esporte e Lazer voltados para a consecução de suas finalidades institucionais, podendo custear as despesas com:
 
 I - adaptação, reforma, restauração e ampliação de ,uas instalações;
 

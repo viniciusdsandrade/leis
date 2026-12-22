@@ -19,8 +19,8 @@ LEI N° 1.014, DE 3 DE JANEIRO DE 1954. Concede pensão.
 
 O Presidente da Assembléia faz saber que o Poder Legia lativo do Estado decreta e promulga a seguinte Leis
 
-**Art. 18** - Fica concedida a d. Aquilina de Meneses Barbosa, viúva de Paulino Barbosa de Lina, serventuário falecido do Tribunal de Justiça do Estado, uma pensão mensal no valor de (l ... 200,00 (duzentos cruxeiros).
+**Art. 1º** - Fica concedida a d. Aquilina de Meneses Barbosa, viúva de Paulino Barbosa de Lina, serventuário falecido do Tribunal de Justiça do Estado, uma pensão mensal no valor de (l ... 200,00 (duzentos cruxeiros).
 
-**Art. 20** - Para ocorrer às despesas com a execução da presente Lei, fica o Chefe do Executivo Estadual autorizado a brir o crédito especial, até a importância de d 2400,00 (dole mil • quatrocentos cruseiros).
+**Art. 2º** - Para ocorrer às despesas com a execução da presente Lei, fica o Chefe do Executivo Estadual autorizado a brir o crédito especial, até a importância de d 2400,00 (dole mil • quatrocentos cruseiros).
 
-**Art. 38** - à presente hei entrará em vigor a partir de sua publicação, revogadas as disposições em contrário. Paço da desembléle Logialativa do Estado de Paraíba,:: de Janciro de 195h. PRESIDENTE 10 SECHETÁRIO in idades 301212 20 БЕСЕКТіНІО ( Publicado no DIÁRIO DA ASSEMBLÉIA LEGISLATIVA do dia 13 - 1- 1954)
+**Art. 3º** - à presente hei entrará em vigor a partir de sua publicação, revogadas as disposições em contrário. Paço da desembléle Logialativa do Estado de Paraíba,:: de Janciro de 195h. PRESIDENTE 10 SECHETÁRIO in idades 301212 20 БЕСЕКТіНІО ( Publicado no DIÁRIO DA ASSEMBLÉIA LEGISLATIVA do dia 13 - 1- 1954)

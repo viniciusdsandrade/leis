@@ -21,8 +21,8 @@ LEI N° 1,521, DE 5 DE SETEMBRO DE 1956. Abre crédito especial • dá outras p
 
 O Presidente da Assembléia faz saber que o Poder le - gislativo do Estado decreta e promulga a seguinte Lei:
 
-**Art. 19** - Fica aberto à Secrecaria das Finanças, o credito especial de (› 21.000,00 (vinte e uu mil cruzeiros), para cumprimento do que estabelece a Le1 Estadual n$ 1.579, de 16 de Dezembro de 1955.
+**Art. 1º** - Fica aberto à Secrecaria das Finanças, o credito especial de (› 21.000,00 (vinte e uu mil cruzeiros), para cumprimento do que estabelece a Le1 Estadual n$ 1.579, de 16 de Dezembro de 1955.
 
-**Art. 28** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. Paço da Assembléia Legislativa do Estado da Paraíba, 5 de Setembro de 1956. Ramin PRESIDENTE essa cavaloul.
+**Art. 2º** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. Paço da Assembléia Legislativa do Estado da Paraíba, 5 de Setembro de 1956. Ramin PRESIDENTE essa cavaloul.
 
 Blume emen 20 SECRETÁRIO

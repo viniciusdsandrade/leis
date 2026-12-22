@@ -27,7 +27,7 @@ O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e
 
 Parágrafo Único - Os cargos a que se refere este arti (o serão distribuídos da seguinte forma: 1) os de Atividade de Apoio Administrativo - de provimento em Comissão; a) os demais, isolados e de provimento efetivo.
 
-**Art. 32** - Ao Fresidente do Tribunal de Justiça compete a nomeação, exoneração e demissão dos funcionários da Secretaria da Corregedoria Geral da Justiça do Estado. Parágrafo Unico - O preenchimento do cargo em comissão de Diretor de Secretária deverá ser efetivado após ouvido o Corre gedor Geral da Justiça.
+**Art. 3º** - Ao Fresidente do Tribunal de Justiça compete a nomeação, exoneração e demissão dos funcionários da Secretaria da Corregedoria Geral da Justiça do Estado. Parágrafo Unico - O preenchimento do cargo em comissão de Diretor de Secretária deverá ser efetivado após ouvido o Corre gedor Geral da Justiça.
 
 **Art. 42** - As despesas decorrentes da aplicação desta
 

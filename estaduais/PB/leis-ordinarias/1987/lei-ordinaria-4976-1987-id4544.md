@@ -21,25 +21,25 @@ LEI N.° 4.976 de 19 87 outubro Altera a composição do Grupo Ocupacional Divul
 
 O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA DO ESTADO, no exercício do cargo de GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 10** - O Grupo Ocupacional Divulgação e Promoção, Códi go, DPS-1600, a que se refere a Lei n° 4.385, de 14 de maio de 1982, se rá composto das seguintes categorias funcionais: CÓDIGO CATEGORIAS FUNCIONAIS DPS-1601 Redator DPS-1602 Redator-Publicitário DPS-1603 Publicitário DPS-1604 Repórter DPS-1605 Repórter-Cinematográfico DPS-1606 Repórter-Fotográfico DPS-1607 Locutor-Entrevistador DPS-1608 Locutor-Apresentador DPS-1609 Diagramador DPS-1610 Operador de Audio DPS-1611 Laboratorista DPS-1612 Arquivista-Pesquisador DPS-1613 Ilustrador DPS-1614 Revisor
+**Art. 1º** - O Grupo Ocupacional Divulgação e Promoção, Códi go, DPS-1600, a que se refere a Lei n° 4.385, de 14 de maio de 1982, se rá composto das seguintes categorias funcionais: CÓDIGO CATEGORIAS FUNCIONAIS DPS-1601 Redator DPS-1602 Redator-Publicitário DPS-1603 Publicitário DPS-1604 Repórter DPS-1605 Repórter-Cinematográfico DPS-1606 Repórter-Fotográfico DPS-1607 Locutor-Entrevistador DPS-1608 Locutor-Apresentador DPS-1609 Diagramador DPS-1610 Operador de Audio DPS-1611 Laboratorista DPS-1612 Arquivista-Pesquisador DPS-1613 Ilustrador DPS-1614 Revisor
 
 PUBLICADO NO D. OFICIAL DESTA DATA im 16/10 / 1987 SECRETARIA DO GOVERNO
 
-**Art. 29** - As categorias funcionais do Grupo Di vulgação e Promoção serão desdobradas em 03 (três) classes, sendo os valores dos níveis iniciais de vencimento os constantes do Ane xo Tabela Única.
+**Art. 2º** - As categorias funcionais do Grupo Di vulgação e Promoção serão desdobradas em 03 (três) classes, sendo os valores dos níveis iniciais de vencimento os constantes do Ane xo Tabela Única.
 
-**Art. 38** - As especificações das categorias funcionais do Grupo Divulgação e Promoção, bem como os critérios para ingresso, enquadramento e ascensão funcional de seus integrantes se rão estabelecidos em Decreto do Poder Executivo.
+**Art. 3º** - As especificações das categorias funcionais do Grupo Divulgação e Promoção, bem como os critérios para ingresso, enquadramento e ascensão funcional de seus integrantes se rão estabelecidos em Decreto do Poder Executivo.
 
 Parágrafo Único - ... (VETADO).
 
-**Art. 49** - Ficam criados no Grupo Direção e As - sessoramento Superiores do Serviço Civil da Administração Direta do Poder Executivo, Código DAS-100, os cargos em comissão constantes do
+**Art. 4º** - Ficam criados no Grupo Direção e As - sessoramento Superiores do Serviço Civil da Administração Direta do Poder Executivo, Código DAS-100, os cargos em comissão constantes do
 
 Anexo II.
 
-**Art. 59** - Os efeitos financeiros desta Lei serão devidos a partir de 10 de setembro de 1987.
+**Art. 5º** - Os efeitos financeiros desta Lei serão devidos a partir de 10 de setembro de 1987.
 
-**Art. 69** - Revogam-se as disposições em contrá rio.
+**Art. 6º** - Revogam-se as disposições em contrá rio.
 
-**Art. 79** - Esta Lei entra em vigor na data de sua publicação. PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em de outubro de 1987; 999 da Proclamação da Repúbli João Pessoa,
+**Art. 7º** - Esta Lei entra em vigor na data de sua publicação. PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em de outubro de 1987; 999 da Proclamação da Repúbli João Pessoa,
 
 ca. no temad a мии DEP. JOSÉ FERNANDES DE LIMA PRESIDENTE DA ASSEMBLÉIA LEGISLATIVA, NO EXERCÍCIO DO CARGO DE GOVERNADOR DO ESTA DO DA PARAÍBA Luciano Mariz Maia SECRETÁRIO DO GOVERNO Manoel Sales Sobrinho SECRETÁRIO DA ADMINISTRAÇÃO Jose Murilo Bernardo SECRETÁRIO EXTRAORDINÁRIO P/ ASSUNTOS DE COMUNICAÇÃO
 

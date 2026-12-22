@@ -45,7 +45,7 @@ F1.04 10. Coordenadoria Técnica de Serviços de En genharia
 
 VI - Orgãos de Execução Regionalizada e Sub-Regi onalizada 11 - Centros Regionais de Educação e Cultura 11.1 - Unidades Escolares e Culturais da Rede
 
-**Art. 39** - Integram, ainda, a Estrutura da Secreta ria da Educação e Cultura, como entidades vinculadas ou Su perivisionadas :
+**Art. 3º** - Integram, ainda, a Estrutura da Secreta ria da Educação e Cultura, como entidades vinculadas ou Su perivisionadas :
 
 I - Órgão. de Execução Descentralizada; 12.- Fundação Casa de José Américo
 
@@ -53,11 +53,11 @@ II - Orgão de Execução Desconcentrada: 13 - Instituto do Patrimônio Histõri
 
 ### TÍTULO III FINALIDADE DOS ORGÃOS INTEGRANTES CONSELHO ESTADUAL DE EDUCAÇÃO
 
-**Art. 49** - O Conselho Estadual de Educação tem por finalidade zelar pelo cumprimento de leis e normas bre assuntos educacionais, exercer função normativa e con - sultiva e orientar a ação educativa em matêria doutrinária' e de planejamento.
+**Art. 4º** - O Conselho Estadual de Educação tem por finalidade zelar pelo cumprimento de leis e normas bre assuntos educacionais, exercer função normativa e con - sultiva e orientar a ação educativa em matêria doutrinária' e de planejamento.
 
 F1.05 CONSELHO ESTADUAL DE CULTURA
 
-**Art. 59** - O Conselho Estadual de Cultura tem por finalidade zelar pelo cumprimento de leis e normas sobre' assuntos culturais, exercer função normativa e consultiva e orientar a ação cultural em matéria doutrinâria e de pla nejamento. CONSELHO REGIONAL DE DESPORTOS
+**Art. 5º** - O Conselho Estadual de Cultura tem por finalidade zelar pelo cumprimento de leis e normas sobre' assuntos culturais, exercer função normativa e consultiva e orientar a ação cultural em matéria doutrinâria e de pla nejamento. CONSELHO REGIONAL DE DESPORTOS
 
 **Art. 69** - O Conselho Regional de Desportos tem por finalidade zelar pelo cumprimento de leis e normas sobre' assuntos desportivos, exercendo a sua autoridade como ôr - gão consultivo do Governo do Estado em tudo que disser res peito à proteção dada por este aos Desportos. GABINETE DO SECRETÁRIO
 

@@ -43,13 +43,13 @@ O· ~' E,9t i
 
 zamento da rodovia BR-230 com o Riacho Catolé, segue por este Riacho a montante até sua nascente, daí segue pela linha de cumeada da Serra da Carneira até o limite interestadual com o Estado do Rio Grande do Norte na nascente do Riacho Malhada Grande.
 
-Art. 2Q - O Município de Tenório fica integrado à Comarca de Juazeirinho.
+Art. 2º - O Município de Tenório fica integrado à Comarca de Juazeirinho.
 
-Art. 3Q - A instalação do Município dar-se~á em lQ de janeiro, com a posse do Prefeito, Vice-Prefeito e Vereadores, eleitos em pleito direto e simultâneo com os demais mu nicípios do País.
+Art. 3º - A instalação do Município dar-se~á em lQ de janeiro, com a posse do Prefeito, Vice-Prefeito e Vereadores, eleitos em pleito direto e simultâneo com os demais mu nicípios do País.
 
-Art. 4Q - Esta Lei entra em vigor na data de sua publicação.
+Art. 4º - Esta Lei entra em vigor na data de sua publicação.
 
-Art. 5Q - Revogam-se as disposições em -. contrarl.o.
+Art. 5º - Revogam-se as disposições em -. contrarl.o.
 
 PALACIO DO GOVERNO DO ESTADO DA PARAIBA, em João Pessoa,29 de abril de 1994; l06Q da Proclamação da República.
 

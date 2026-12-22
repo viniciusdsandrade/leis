@@ -21,8 +21,8 @@ LEI N.° 4.146 de 19 80 junho Denomina "HENRIQUE VIEIRA DE ALBU QUERQUE MELO" o 
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 18** - Fica denominado "HENRIQUE VIEIRA DE ALBUQUER QUE MELO", o Parque de Exposição de Animais do Estado, subordinado Secretaria da Agricultura e Abastecimento (SAA), ora em construção no contorno da BR-230, Cidade de João Pessoa,
+**Art. 1º** - Fica denominado "HENRIQUE VIEIRA DE ALBUQUER QUE MELO", o Parque de Exposição de Animais do Estado, subordinado Secretaria da Agricultura e Abastecimento (SAA), ora em construção no contorno da BR-230, Cidade de João Pessoa,
 
-**Art. 29** - Esta Lei entrara em vigor na data de sua pu blicação, revogadas as disposições em contrário. PALACIO DO GOVERNO DO ESTADO DA PARAIBA, em João Pes soa,16 de junho de 1980, 92º da Proclamação da República. far TARCISIO DE MIRANDA BURITY Luanar ordes fa dela Pordeu Gadelha Ananias José Oliveira Costa
+**Art. 2º** - Esta Lei entrara em vigor na data de sua pu blicação, revogadas as disposições em contrário. PALACIO DO GOVERNO DO ESTADO DA PARAIBA, em João Pes soa,16 de junho de 1980, 92º da Proclamação da República. far TARCISIO DE MIRANDA BURITY Luanar ordes fa dela Pordeu Gadelha Ananias José Oliveira Costa
 
 UCADO NO B. OFICIAL DESTA DATA \_/ 1380 : 191.06 Sillais

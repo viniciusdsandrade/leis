@@ -19,9 +19,9 @@ baixado_em: 2026-10-13
 
 #### CAPÍTULO I FINALIDADES E ATRIBUIÇÕES
 
-**Art. 19** - A Secretaria da Cultura tem por finalidades a formulação e a execução da política cultural do Governo.
+**Art. 1º** - A Secretaria da Cultura tem por finalidades a formulação e a execução da política cultural do Governo.
 
-**Art. 29** - São atribuições da Secretaria da Cultura:
+**Art. 2º** - São atribuições da Secretaria da Cultura:
 
 I - promover a difusão da cultura, inclusive através de estímulos à iniciativa privada;
 
@@ -31,7 +31,7 @@ III - proteger o patrimônio natural e cultural do Estado.
 
 CAPITULO II ESTRUTURA BÁSICA
 
-**Art. 39** - Integram a Secretaria da Cultura:
+**Art. 3º** - Integram a Secretaria da Cultura:
 
 a) Órgãos de administração direta:
 
@@ -61,7 +61,7 @@ CAPITULO III ESTRUTURA DOS ÓRGÃOS
 
 ##### Seção I DO GABINETE DO SECRETÁRIO
 
-**Art. 49** - Compete ao Babinete do Secretário, como órgão de assis tência ao titular da pasta:
+**Art. 4º** - Compete ao Babinete do Secretário, como órgão de assis tência ao titular da pasta:
 
 I - colaborar com o Secretário em suas atividades administrati - vas;
 
@@ -69,17 +69,17 @@ II - preparar e encaminhar o expediente do Secretário;
 
 III - coordenar as relações da Secretaria com poderes públicos.
 
-**Art. 59** - O Gabinete do Secretário, dirigido pelo Chefe de Gabinete, terá a estrutura que lhe der o regulamento da Secretaria.
+**Art. 5º** - O Gabinete do Secretário, dirigido pelo Chefe de Gabinete, terá a estrutura que lhe der o regulamento da Secretaria.
 
 ##### Seção II DO DEPARTAMENTO DE ADMINISTRAÇÃO GERAL
 
-**Art. 69** - Cabe ao Departamento de Administração Geral:
+**Art. 6º** - Cabe ao Departamento de Administração Geral:
 
 I - promover o bom andamento da administração da Secretaria;
 
 II - levar ao conhecimento do Gabinete do Secretario as provi - dências necessárias à conservação e utilização dos edíficios onde fun cionam os órgãos da Secretaria.
 
-**Art. 79** - O Departamento de Administração Geral compreende:
+**Art. 7º** - O Departamento de Administração Geral compreende:
 
 I - Seção de Expediente e Comunicação;
 
@@ -91,7 +91,7 @@ IV - Portaria.
 
 ##### Seção III DO DEPARTAMENTO DE DIFUSÃO DA CULTURA
 
-**Art. 88** - Incumbe ao Departamento de Difusão da Cultura:
+**Art. 8º** - Incumbe ao Departamento de Difusão da Cultura:
 
 I - executar os planos culturais da Secretaria;
 
@@ -105,7 +105,7 @@ V - fomentar o intercâmbio cultural entre o Piauí e os outros' Estados ;
 
 **Parágrafo único** - As atividades culturais do DEpartamento serão' previamente submetidas à aprovação do Conselho Estadual de Cultura.
 
-**Art. 99** - Integram o Departamento de Difusão da Cultura;
+**Art. 9º** - Integram o Departamento de Difusão da Cultura;
 
 I - Divisão de atividades literárias e cientifícas;
 

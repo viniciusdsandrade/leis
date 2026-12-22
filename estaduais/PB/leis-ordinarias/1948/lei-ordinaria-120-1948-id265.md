@@ -19,8 +19,8 @@ GOVERNO DA PARAIBA SECRETARIA DA ASSEMBLÉIA LEGISLATIVA JOÃO PESSOA, P.B. COPI
 
 LEI N° 120 Restaura denominação em distrito do Municipio de Bananeiras. "O Presidente da Assembléia faz saber que o Poder Legislativo do Estado decreta e promulga a seguinte lei:"
 
-**Art. 12** - O Distrito de Camuca, do Municipio de Ea naneiras, voltará à cua antiga denominação de Borburema.
+**Art. 1º** - O Distrito de Camuca, do Municipio de Ea naneiras, voltará à cua antiga denominação de Borburema.
 
-**Art. 20** - A presente lei entrará em vigor a part\* de 19 de Janeiro de 1949, revogadas as disposições em contrário. PAÇO DA ASSEMBLÉIA LEGISLATIVA DO ESTADO DA PARAL BA, EM 17 DE SETEMBRO DE 1948. Ass. Flávio Ribeiro - Presidente Clovis Bezerra Cavalcanti - Pêlo 12 Secretário. Antonio Santiago - Pêlo 2° Secretário. VISTO se panda raine o Aux. Escritório "Classe D" p. Exp. de ereta /
+**Art. 2º** - A presente lei entrará em vigor a part\* de 19 de Janeiro de 1949, revogadas as disposições em contrário. PAÇO DA ASSEMBLÉIA LEGISLATIVA DO ESTADO DA PARAL BA, EM 17 DE SETEMBRO DE 1948. Ass. Flávio Ribeiro - Presidente Clovis Bezerra Cavalcanti - Pêlo 12 Secretário. Antonio Santiago - Pêlo 2° Secretário. VISTO se panda raine o Aux. Escritório "Classe D" p. Exp. de ereta /
 
 PUBLICADA NO DIÁRIO OPIGIAL DE 18 DE BETERO DE 2948.

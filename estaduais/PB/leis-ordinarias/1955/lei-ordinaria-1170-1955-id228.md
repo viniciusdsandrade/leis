@@ -21,7 +21,7 @@ LEI N. 1.170, de 28 de de 1955 março Abre, pela Secretaria do Interior e Segura
 
 O Governador do Estado da Paraíbaj Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 19** - Fica aberto, pela Secretaria do Interior e Segurança Pública, o crédito especial de @$ 1.500.000,00 (hum milhão e quinhentos mil cruzeiros), destinado a completar os serviços de reequipamento e de recuperação do Departamento de Publicidade.
+**Art. 1º** - Fica aberto, pela Secretaria do Interior e Segurança Pública, o crédito especial de @$ 1.500.000,00 (hum milhão e quinhentos mil cruzeiros), destinado a completar os serviços de reequipamento e de recuperação do Departamento de Publicidade.
 
 **Art. 2°** - Revogam-se as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em Jo ao Pessoa, 28 de março de 1955, 67º da Proclamação da República. Osis Macon
 

@@ -23,11 +23,11 @@ Reajusta índices de gratificaç ões, e dá outras providênc ias.
 
 O GOVERNA DOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanciono a se~~uinte l\_ei:
 
-**Art. 19** - Os índices das gratificaç ões estabelec idas no Art. 51, incisos VIII e IX, da Lei n9 4.907, de 23 de dezembro de 1985, e no Art. 15 da Lei n9 4.995, de 23 de dezembro de 1987, ficam reajustado s em 150% (cento e cinquenta por cento).
+**Art. 1º** - Os índices das gratificaç ões estabelec idas no Art. 51, incisos VIII e IX, da Lei n9 4.907, de 23 de dezembro de 1985, e no Art. 15 da Lei n9 4.995, de 23 de dezembro de 1987, ficam reajustado s em 150% (cento e cinquenta por cento).
 
-**Art. 29** - Esta Lei entra em vigor na data de sua publicação, retroagind o seus efeitos pecuniári os ao dia 19 de janeiro de 1990.
+**Art. 2º** - Esta Lei entra em vigor na data de sua publicação, retroagind o seus efeitos pecuniári os ao dia 19 de janeiro de 1990.
 
-**Art. 39** - Revogam-s e as disposiçõ es em contrário .
+**Art. 3º** - Revogam-s e as disposiçõ es em contrário .
 
 PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 19 de março de 1990; 1029 da Proclamaç ão da República .
 

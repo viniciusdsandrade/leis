@@ -23,7 +23,7 @@ Dispõe sobre a inclusão da Cavalgada de Araçagi no Calendário de Eventos Tur
 
 o GOVERNADOR DO ESTADO DA PAiRAÍBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 10** Fica incluída, no Calendário de Eventos Turísticos do Estado da Paraíba, a Cavalgada de Araçagi, neste E~tado.
+**Art. 1º** Fica incluída, no Calendário de Eventos Turísticos do Estado da Paraíba, a Cavalgada de Araçagi, neste E~tado.
 
 Art. 2" O evento deverá ser realizado preferencialmente no mês de Julho.
 

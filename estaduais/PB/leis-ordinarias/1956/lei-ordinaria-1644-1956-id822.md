@@ -21,9 +21,9 @@ LEI N. 1.61, de 21 de dezembro de 19 56. Reconhece de utilidade pública a Socie
 
 O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 10** - É reconhecida de utilidade publica, PE ra os devidos fins legais, a Soceidade de Gastroenterologia e Nu trição da Paraíba, fundada a 24 de setembro de 1955, com sede e foro nesta Capital.
+**Art. 1º** - É reconhecida de utilidade publica, PE ra os devidos fins legais, a Soceidade de Gastroenterologia e Nu trição da Paraíba, fundada a 24 de setembro de 1955, com sede e foro nesta Capital.
 
-**Art. 20** VETADO
+**Art. 2º** VETADO
 
 art. 3 - Esta Lei entrará em vigor a partir da data de sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 21 de dezembro de 1956, 68º da Proclamação da República. VETO PARCIAL
 

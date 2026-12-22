@@ -21,9 +21,9 @@ LEI N.° 5.033 , de 23 de de 19 88 maio Autoriza doação do Mosteiro da Guia à
 
 O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 10** - Fica o Poder Executivo autorizado a doar à Mi tra Arquidiocesana da Paraíba o Mosteiro da Guia, e seu entorno, situa dos na propriedade "Nossa Senhora da Guia", no município de Lucena-PB , compreendendo area de cerca de 44.4000 (quarenta e quatro hectares e quatro mil centiares).
+**Art. 1º** - Fica o Poder Executivo autorizado a doar à Mi tra Arquidiocesana da Paraíba o Mosteiro da Guia, e seu entorno, situa dos na propriedade "Nossa Senhora da Guia", no município de Lucena-PB , compreendendo area de cerca de 44.4000 (quarenta e quatro hectares e quatro mil centiares).
 
-**Art. 20** - O imóvel a ser doado terá por destino instala ção e funcionamento de Convento de Frades Carmelitas.
+**Art. 2º** - O imóvel a ser doado terá por destino instala ção e funcionamento de Convento de Frades Carmelitas.
 
 **Art. 39** - Reverterá ao patrimônio do Estado da paraíba o imóvel se:
 

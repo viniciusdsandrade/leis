@@ -21,9 +21,9 @@ LEI N.° 2954 , de 12 de DEZEMBRO de 1962 Reorganiza o Departamen to de Estradas
 
 O GOVERNADOR DO ESTADO DA PARAIBA! Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei : CAPITULO I Dos Objetivos e da Competência
 
-**Art. 12** - O Departamento de Estradas de Rodagem do Estado da Paraíba (DER), com personalidade jurídica de direito público interno, autonomia administrativa e financeira, tutela- do pelo Secretário da Viação e Obras Públicas, reger-se-á pelas disposições da presente Lei.
+**Art. 1º** - O Departamento de Estradas de Rodagem do Estado da Paraíba (DER), com personalidade jurídica de direito público interno, autonomia administrativa e financeira, tutela- do pelo Secretário da Viação e Obras Públicas, reger-se-á pelas disposições da presente Lei.
 
-**Art. 22** - O DER tem por objetivo promover o estudo, o projeto, a construção, a conservação e o melhoramento das eg tradas integrantes do Plano Rodoviário do Estado, assessorar o Gg vêrno do Estado e prestar assistência técnica aos Municípios em questões rodoriárias.
+**Art. 2º** - O DER tem por objetivo promover o estudo, o projeto, a construção, a conservação e o melhoramento das eg tradas integrantes do Plano Rodoviário do Estado, assessorar o Gg vêrno do Estado e prestar assistência técnica aos Municípios em questões rodoriárias.
 
 **Parágrafo único** - O DER poderá executar, median † e delegação e convênio, quaisquer obras rodoviárias no território do Estado.
 
@@ -63,7 +63,7 @@ p) exercer outras atividades compatíveis com a s leis, que visem ao progresso d
 
 **Art. 4°** - Cabe, especialmente, ao DER, manter enten dimentos e colaborar com o Departamento Nacional de Estradas de Rodagem (DNER) e os Departamentos congêneres dos demais Estados para execução dos objetivos colimados, principalmente no que con cerne ao desenvolvimento e melhoria da rêde rodoviária nacional. CAPITULO II Da Organização Geral
 
-**Art. 58** - O DER tem a seguinte estrutura:
+**Art. 5º** - O DER tem a seguinte estrutura:
 
 I - Orgãos Deliberativos:
 
@@ -91,7 +91,7 @@ h) Laboratório de Ensaios e Pesquisas (LEP); CAPITULO III selho Rodoviário
 
 - 4 -
 
-**Art. 62** - O Conselho Rodoviário é constituido dos seguintes membros:
+**Art. 6º** - O Conselho Rodoviário é constituido dos seguintes membros:
 
 a) um Presidente;
 
@@ -155,11 +155,11 @@ o) a contratação de serviços nos casos especiais pre vistos nas normas para A
 
 - 6 - e imediatamente submetidas ao Secretário da Viação e Obras Pú blicas, para decisão final.
 
-**Art. 82** - As deliberações do Conselho Rodoviá rio serão tomadas por maioria de votos desde que estejam presentes, pelo menos, metade e mais um dos seus membros, cabendo ao Presidente, em caso de empate, além do voto comum, o de desempate.
+**Art. 8º** - As deliberações do Conselho Rodoviá rio serão tomadas por maioria de votos desde que estejam presentes, pelo menos, metade e mais um dos seus membros, cabendo ao Presidente, em caso de empate, além do voto comum, o de desempate.
 
 **Parágrafo único** - O Diretor Geral do DER não terá direito de voto nas deliberações pertinentes à aprecia - ção dos seus relatórios e prestações de contas, nem nas que envolverem providências sugeridas pelo Conselho de Administra ção ou pela Comissão de Contrôle de Contas sôbre atos conside rados irregulares, de sua responsabilidade.
 
-**Art. 92** - As deliberações do Conselho Rodoviá rio, tomadas ad referendum do Secretário da Viação e Obras Pú blicas, sóbre as matérias enumeradas no ítem II do art. 78,se rão consideradas aprovadas para todos os efeitos se aquela au toridade não as vetar nem alterar dentro do prazo de trinta (30) dias, a contar da data do respetivo encaminhamento.
+**Art. 9º** - As deliberações do Conselho Rodoviá rio, tomadas ad referendum do Secretário da Viação e Obras Pú blicas, sóbre as matérias enumeradas no ítem II do art. 78,se rão consideradas aprovadas para todos os efeitos se aquela au toridade não as vetar nem alterar dentro do prazo de trinta (30) dias, a contar da data do respetivo encaminhamento.
 
 **Art. 10** - O Conselho Rodoviário reunir-ge-á , ordinariamente, de conformidade com o que dispuzer o Regulamento e, extraordinariamente, quando convocado pelo seu Presi dente.
 

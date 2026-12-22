@@ -21,10 +21,10 @@ LEI N.°1,992, DE 17 DE FEVEREIRO DE 159 • Eleva pensão mensal.
 
 O Presidente da Assembléia faz saber que o Poder Legislativo do Estado decreta e promulga a seguinte Lei:
 
-**Art. 18** - Fica elevada para () 700,00 (setecen tos cruzeiros), a pensão mensal concedida a Adelaide Cavalcanti da Silva, viúva do 10 Sargento da Polfcia M1l1tar do Estado, Col so Angelo da Silva.
+**Art. 1º** - Fica elevada para () 700,00 (setecen tos cruzeiros), a pensão mensal concedida a Adelaide Cavalcanti da Silva, viúva do 10 Sargento da Polfcia M1l1tar do Estado, Col so Angelo da Silva.
 
-**Art. 28** - Para ocorrer às despesas decorren - tes da presente lei, fica o Govêrno do Estada autorizado abrir o crédito necessário, até a importância de () 2,000,00 ( dois mil cruzeiros.
+**Art. 2º** - Para ocorrer às despesas decorren - tes da presente lei, fica o Govêrno do Estada autorizado abrir o crédito necessário, até a importância de () 2,000,00 ( dois mil cruzeiros.
 
-**Art. 38** - A presente Lei entrara en vigor na data de sua publicação, revogadas as disposições em contrário. Paço da Assembléia Legislativa do Estado da Paraiba, 17 de Fevereiro de 1959% PRESIDENTE pai me perto Inácio beki ton 20 SECRETÁRIC
+**Art. 3º** - A presente Lei entrara en vigor na data de sua publicação, revogadas as disposições em contrário. Paço da Assembléia Legislativa do Estado da Paraiba, 17 de Fevereiro de 1959% PRESIDENTE pai me perto Inácio beki ton 20 SECRETÁRIC
 
 PABLICADO NO L Fm.

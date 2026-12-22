@@ -21,8 +21,8 @@ LEI N.° 4.563 , de 05 de Dezembro de 19 83 Reconhece de Utilidade Publica a Fun
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 10** - Fica reconhecida de utilidade pública a FUN DAÇÃO DE APOIO AO TRABALHO E BEM ESTAR SOCIAL (Fundate), da cidade de Cajazeiras - Pb.
+**Art. 1º** - Fica reconhecida de utilidade pública a FUN DAÇÃO DE APOIO AO TRABALHO E BEM ESTAR SOCIAL (Fundate), da cidade de Cajazeiras - Pb.
 
-**Art. 20** - Esta Lei entrarã em vigor na data de sua pu blicação, revogando-se as disposições em contrário. PALACIO DO GOVERNO DO ESTADO DA PARAIBA, João de 1983; 950 da Proclamação da República. Pessoa, 05 de dezembro Luiz Silvio Ramalho Secretario do Interior e Justiça
+**Art. 2º** - Esta Lei entrarã em vigor na data de sua pu blicação, revogando-se as disposições em contrário. PALACIO DO GOVERNO DO ESTADO DA PARAIBA, João de 1983; 950 da Proclamação da República. Pessoa, 05 de dezembro Luiz Silvio Ramalho Secretario do Interior e Justiça
 
 PUBLICADO N' D. OFICIAL DESTA DATA ECTI 12 190.83 itudes

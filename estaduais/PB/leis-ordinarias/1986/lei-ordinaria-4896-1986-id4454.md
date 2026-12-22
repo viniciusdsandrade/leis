@@ -21,10 +21,10 @@ LEI N.° 4.896 de 19 86 Reconhece de utilidade pública a Associação das Câma
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 19** - Fica reconhecida de utilidade pública a As ciação das Câmaras Municipais do Estado da Paraíba - A.C.M.E.PA, com sede e foro na cidade de João Pessoa, capital do Estado da Paraíba.
+**Art. 1º** - Fica reconhecida de utilidade pública a As ciação das Câmaras Municipais do Estado da Paraíba - A.C.M.E.PA, com sede e foro na cidade de João Pessoa, capital do Estado da Paraíba.
 
-**Art. 28** - Fundada em 10 de agosto de 1984, a A.C.M.E.PA rege-se pelo seu Estatuto, pelos regulamentos aprovados e, no que for apli cável, pelas leis do País.
+**Art. 2º** - Fundada em 10 de agosto de 1984, a A.C.M.E.PA rege-se pelo seu Estatuto, pelos regulamentos aprovados e, no que for apli cável, pelas leis do País.
 
-**Art. 39** - Esta Lei entra em vigor na data de sua pu blicação, revogadas as disposições em contrário. PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pes soa, 12 de dezembro de 1986; 989 da Proclamação da República. MILTON BEZERRA CABRAL GOVERNADOR Sindulfo Guedes Santiago Secretário do Interior e Justiça
+**Art. 3º** - Esta Lei entra em vigor na data de sua pu blicação, revogadas as disposições em contrário. PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pes soa, 12 de dezembro de 1986; 989 da Proclamação da República. MILTON BEZERRA CABRAL GOVERNADOR Sindulfo Guedes Santiago Secretário do Interior e Justiça
 
 D OFICIAL 00 : 05114/026

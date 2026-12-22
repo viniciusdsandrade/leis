@@ -21,27 +21,27 @@ LEI N.° 4.807 de 19 85 DEZEMBRO Altera o Código de Organização Judiciária d
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 19** - O artigo 69 terá a seguinte redação: "Art. 69 - As Comarcas são classificadas em três (3) entrâncias, de acordo com o movimento forense, densidade demográfica, receita tributária, meios de transporte, situação geográfica e outros fatores sócio econômicos de relevância."
+**Art. 1º** - O artigo 69 terá a seguinte redação: "Art. 69 - As Comarcas são classificadas em três (3) entrâncias, de acordo com o movimento forense, densidade demográfica, receita tributária, meios de transporte, situação geográfica e outros fatores sócio econômicos de relevância."
 
-**Art. 29** - Nova redação aos incisos I e IV do arti - до 99: "Art. 98 - .... • ••••"
+**Art. 2º** - Nova redação aos incisos I e IV do arti - до 99: "Art. 98 - .... • ••••"
 
 I - extensão territorial de, no mínimo, cem (100) km?;
 
 IV - receita tributária estadual igual à exigida para criação de município."
 
-**Art. 39** - Dá nova redação ao parágrafo único do arti go 11: "Art. 11 - ......:••'
+**Art. 3º** - Dá nova redação ao parágrafo único do arti go 11: "Art. 11 - ......:••'
 
 **Parágrafo único** - Do ato de instalação lavrar-se-á termo circunstanciado no livro de audiências do Juizo, fazendo-se comunicação às autoridades."
 
-**Art. 49** - É revogado o inciso III do artigo 12 e
+**Art. 4º** - É revogado o inciso III do artigo 12 e
 
 FUBLICADO NO D. OFICIAL DESTA DATA Em 271 /2 / 1985 SECRETARIA DO GOVERNO
 
 =02= renumerado o atual inciso IV.
 
-**Art. 59** - Dá nova redação ao Caput do art. 16: "Art. 16 - O Tribunal de Justiça é presidido por um dos seus membros. Dois outros, exercerão as fun - ções de Vice-Presidente e Corregedor da Justiça, respectiva mente."
+**Art. 5º** - Dá nova redação ao Caput do art. 16: "Art. 16 - O Tribunal de Justiça é presidido por um dos seus membros. Dois outros, exercerão as fun - ções de Vice-Presidente e Corregedor da Justiça, respectiva mente."
 
-**Art. 68** - Ao art. 20
+**Art. 6º** - Ao art. 20
 
 VIII - Acrescentar a letra
 
@@ -51,13 +51,13 @@ XV - Nova redação: "Determinar remoção ou disponibilidade de magistrado nos 
 
 XVI - Nova redação à letra: "b) - Lista tríplice para nomeação de Desembargador integrante do Quinto Constitucional."
 
-**Art. 78** - 0 art. 30 passará a vigorar com a seguinte redação: "Art. 30 - A Corregedoria da Justiça, órgão de fiscalização, disciplina e orientação administrativa, com jurisdição em todo o Estado e sede na Capital, será exercida por um Desembargador, com o título de Corregedor, auxi - liado por dois Juízes Corregedores de 3a. entrância, respei tadas as situações existentes.
+**Art. 7º** - 0 art. 30 passará a vigorar com a seguinte redação: "Art. 30 - A Corregedoria da Justiça, órgão de fiscalização, disciplina e orientação administrativa, com jurisdição em todo o Estado e sede na Capital, será exercida por um Desembargador, com o título de Corregedor, auxi - liado por dois Juízes Corregedores de 3a. entrância, respei tadas as situações existentes.
 
 **§ 19** - o Corregedor, que sera eleito jun tamente com o Presidente e o Vice-Presidente para igual período e empossado no mesmo ato, ficará afastado de suas fun ções ordinárias, salvo como vogal perante o Tribunal Pleno e o Conselho da Magistratura."
 
-**Art. 89** - E revogado o inciso II do art. 60.
+**Art. 8º** - E revogado o inciso II do art. 60.
 
-**Art. 98** - Nova redação ao inciso 1I do art. 61:
+**Art. 9º** - Nova redação ao inciso 1I do art. 61:
 
 =03= "II - Exercer as funções de Juiz de casamen to, registro público, do trabalho, da fazenda pública e de Juiz Eleitoral de acordo com a lei."
 

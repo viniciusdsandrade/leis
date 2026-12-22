@@ -21,8 +21,8 @@ LEI N.° 4.412 agosto , de 25 de de 19 82 Convalida Resolução do Poder Legisla
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 19** - Face às normas do Art. 24, Inciso III, da Constituição do Estado, fica convalidada, no que couber, a Resolução nº 390, de 17 de junho de 1982, da Assembléia Legislativa do Estado, publi cada no Diário do referido Poder do dia imediato.
+**Art. 1º** - Face às normas do Art. 24, Inciso III, da Constituição do Estado, fica convalidada, no que couber, a Resolução nº 390, de 17 de junho de 1982, da Assembléia Legislativa do Estado, publi cada no Diário do referido Poder do dia imediato.
 
-**Art. 22** - Revogadas as disposições em contrário, es ta Lei entrara en vigor na data da sua publicação. PALACIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 25 de agosto de 1982; 942 da Proclamação da República. Clóvis Bezerra Cavalcanti GOVERNADOR
+**Art. 2º** - Revogadas as disposições em contrário, es ta Lei entrara en vigor na data da sua publicação. PALACIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 25 de agosto de 1982; 942 da Proclamação da República. Clóvis Bezerra Cavalcanti GOVERNADOR
 
 PUBLICADO NO D. OFICIAL DESTA DATA \_/ 19 \_

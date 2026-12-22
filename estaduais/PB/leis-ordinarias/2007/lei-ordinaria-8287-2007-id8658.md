@@ -27,11 +27,11 @@ I nstitui o Dia do Motociclista no Estado da Paraíba.
 
 o GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 10** Fica instituído, no Calendário Oficial do Estado da Paraíba, o dia 27 de julho como o Dia do Motociclista.
+**Art. 1º** Fica instituído, no Calendário Oficial do Estado da Paraíba, o dia 27 de julho como o Dia do Motociclista.
 
-**Art. 20** Esta Lei entra em vigor na data de sua publicação.
+**Art. 2º** Esta Lei entra em vigor na data de sua publicação.
 
-**Art. 30** Revogam-se as disposições em contrário.
+**Art. 3º** Revogam-se as disposições em contrário.
 
 PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 06 de julho de 2007; 1190 da Proclamação da República.
 

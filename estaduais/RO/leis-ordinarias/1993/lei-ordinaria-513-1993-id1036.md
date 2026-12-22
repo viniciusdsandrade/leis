@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 513, de 04 de outubro de 1993
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 —-\
 
 LEI NQ 513, DE 04 DE OUTUBRO DE 199.
@@ -61,17 +63,17 @@ dois anos,\_ mediante estrita observância de critérios de ra cionalização es
 
 **Parágrafo único** - 0 reajuste do vencimento do servidor temporário, obedecerá aos mesmos índices e ocorrerá na mesma data do concedido aos funcionários do Quadro Perma nente do Pessoal Civil do Estado.
 
-**Art. 50** - Aos servidores temporários, aplicar-se-ao as normas concernentes aos deveres, proibições e re gime de responsabilidade, bem como as penalidades prescritas para o funcionário público civil do Estado.
+**Art. 5º** - Aos servidores temporários, aplicar-se-ao as normas concernentes aos deveres, proibições e re gime de responsabilidade, bem como as penalidades prescritas para o funcionário público civil do Estado.
 
 **Art. 6o** - É vedado o desvio de função do ser vidor contratado, inclusive a sua movimentação.
 
-**Art. 70** - o Poder Executivo abrirá concurso publico de provas ou de provas e títulos, para suprir vagas no sistema educacional do Estado.
+**Art. 7º** - o Poder Executivo abrirá concurso publico de provas ou de provas e títulos, para suprir vagas no sistema educacional do Estado.
 
 **Parágrafo único** - Os professores contratados em caráter excepcional, serão inscritos "ex-officio".
 
-**Art. 80** - As despesas com execução desta Lei, correrão à conta das dotações orçamentárias próprias.
+**Art. 8º** - As despesas com execução desta Lei, correrão à conta das dotações orçamentárias próprias.
 
-**Art. 90** - Esta Lei entra em vigor na data de sua publicação.
+**Art. 9º** - Esta Lei entra em vigor na data de sua publicação.
 
 **Art. 10** - Revogam-£te as disposições em contrário.
 

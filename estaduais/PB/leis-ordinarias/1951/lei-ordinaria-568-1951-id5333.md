@@ -23,13 +23,13 @@ O Governador do Estado da Paraíba, Faço saber que o Poder Legislativo decreta 
 
 **Art. 1º** - Os vencimentos do pessoal da Magistratura, inclusive dos Juizes que foram aposentados, no presente exercício, e do Ministério Público, assim como OS dos funcionários do Quadro Único do Estado e da Secretaria do Tribunal de Justiça, passam a ser os estabelecidos na pre sente Lei.
 
-**Art. 22** - Os padrões alfabéticos de vencimentos, acrescidos dos padrões I, U e V, passam a ter os seguintes valores mensais: 800,00 900,00 B 1 000,00 C 1 100,00 D E 1 300,00 F 1 500,00 1 700,00 G 1 900,00 H 2 100,00 I 2 300,00 J 2 500,00 K ₴ 700,00 3 000,00 M 3 500,00 N
+**Art. 2º** - Os padrões alfabéticos de vencimentos, acrescidos dos padrões I, U e V, passam a ter os seguintes valores mensais: 800,00 900,00 B 1 000,00 C 1 100,00 D E 1 300,00 F 1 500,00 1 700,00 G 1 900,00 H 2 100,00 I 2 300,00 J 2 500,00 K ₴ 700,00 3 000,00 M 3 500,00 N
 
 Publieado no DIÁRIO OFICIAL desta data. SECRMÁRIO
 
 2. 4 000,00 4 500,00 5 000,00 5 500,00 6 000,00 7 000,00 8 000,00 9 000,00
 
-**Art. 38** - São classificados:
+**Art. 3º** - São classificados:
 
 a) no padrão V, os cargos de Desembargador do Tribunal de Justiça e Procurador Geral do Istado;
 
@@ -51,17 +51,17 @@ j) no padrão I, os cargos de Tesoureiro da Recebedoria de João Pessoa, Tesoure
 
 k) no padrão K, o cargo de Secretario da Junta Comercial do Estado da Paraíba; 1) no padrão J, os cargos de Chefe da Secretaría da Ordem dos Advorados, Merceologista do Departamen to de Saude e Diretores de Divisão do Departamento de Educação.
 
-**Art. 42** - As carreiras de A rônomo e Médico ficam assim estruturadas: Agrônomo cargos da classe Q 4 cargos da classe P 3 carpos 5 cargos da classe 0 6 cargos da classe N 10 cargos da classe M
+**Art. 4º** - As carreiras de A rônomo e Médico ficam assim estruturadas: Agrônomo cargos da classe Q 4 cargos da classe P 3 carpos 5 cargos da classe 0 6 cargos da classe N 10 cargos da classe M
 
 Ц • Medico cargos da classe cargos da classe P 9 cargos da classe 0 cargos da classe N cargos da classe M
 
 **Parágrafo único** - Os atuais ocupantes das classes 0, N, M, I e K das carreiras de Agrônomo e Médico pas sam a ocupar automáticamente as classes ?, P, 0, N e M da no va estrutura, respectivamente.
 
-**Art. 59** - Fica reestruturada a carreira de Técnico de Laboratório, do modo seguinte: 3 cargos da classe I vagos 5 cargos da classe H 6 cargos da classe G
+**Art. 5º** - Fica reestruturada a carreira de Técnico de Laboratório, do modo seguinte: 3 cargos da classe I vagos 5 cargos da classe H 6 cargos da classe G
 
 **Parágrafo único** - Os ocupantes das classes inicial e imediatamente superior da atual estrutura passam a ocupar automàticamente as classes G e H da nova organização.
 
-**Art. 62** - Os proventos dos inativos são acrescidos da importância de ( 200,00 (duzentos cruzeiros )men sais.
+**Art. 6º** - Os proventos dos inativos são acrescidos da importância de ( 200,00 (duzentos cruzeiros )men sais.
 
 **Art. 72** - Os vencimentos dos oficiais e praças da Polícia Militar são class ificados nos seguintes valores mensais: 5 500,00 Coronel .. 4 800,00 Tenente-Coronel 4 200,00 Major ... 3 500,00 Capitão .. 2 650,00 . . . 1° Tenente = 250,00 2° Tenente 1 600,00 Aspirante ...... 1 500,00 Sub-Tenente 10 Sargento e Artifice de la classe. 1 270,00 20 Sargento e Artífice de 2ª classe . 1 070,00 970,00ł 3ª Sargento e Artífice de 3ª classe .
 

@@ -23,9 +23,9 @@ Abre crédito especial no orçamento da Secretaria da Indústria, Comércio, Tu 
 
 O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanc10no a seguinte Lei:
 
-**Art. 12** - Fica o Poder Executivo autorizado a abrir, no corrente exercício, crédito especial no orçamento da Secretaria da Indústria, Comércio, Turismo, Ciência e Tecnologia, até o limite de Cr$ 800.000.000,00 (oitocentos milhões de cruzeiros), para ocorrer às despesas de investimentos e custeio da Companhia de Investimentos e Incorporações da Paraíba - CINPAR.
+**Art. 1º** - Fica o Poder Executivo autorizado a abrir, no corrente exercício, crédito especial no orçamento da Secretaria da Indústria, Comércio, Turismo, Ciência e Tecnologia, até o limite de Cr$ 800.000.000,00 (oitocentos milhões de cruzeiros), para ocorrer às despesas de investimentos e custeio da Companhia de Investimentos e Incorporações da Paraíba - CINPAR.
 
-**Art. 22** - Esta Lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
+**Art. 2º** - Esta Lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
 
 PALÃCIO DO GOVERNO DO ESTADO DA PARA!BA, em João Pessoa, 03 de novembro de 1992; 1042 da Proclamação da República.
 

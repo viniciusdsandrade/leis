@@ -27,10 +27,10 @@ art. 42 79, do nos termos do S promulgo a seguinte Lei: - Os servidores público
 
 **Art. 2°** ocupantes dos cargos de carreira de nível elementar da Administração Pública Direta, Fundacional e Autárquica do Estado serão au- de Rondônia, ao concluírem cursos de segundo grau, nível médio no cargo do quadro de tomaticamente enquadrados no mesmo grupo funcional, após devida apresentação do Certificado ou Diploma. servidores públicos estáveis, - Os
 
-**Art. 39** cargos de carreira de nível elementar da Admi- ocupantes de nistração Pública Direta, Autárquica e Fundacional do Estado de Rondônia, ao concluírem curso de primeiro grau serão au- em nível imediatamente superior tomaticamente enquadrados grupo ocupacional. dentro do mesmo
+**Art. 3º** cargos de carreira de nível elementar da Admi- ocupantes de nistração Pública Direta, Autárquica e Fundacional do Estado de Rondônia, ao concluírem curso de primeiro grau serão au- em nível imediatamente superior tomaticamente enquadrados grupo ocupacional. dentro do mesmo
 
 **Art. 4º** - Esta Lei entra em vigor na data de sua publicação.
 
-**Art. 50** - Revogan-se as disposições em contrário. ASSEMELÉIA LEGISI IVA,06 de setembro de 1994
+**Art. 5º** - Revogan-se as disposições em contrário. ASSEMELÉIA LEGISI IVA,06 de setembro de 1994
 
 Diário Oficlal Pubicado no nº3107 to dia 20 1 0g 17ą

@@ -21,7 +21,7 @@ LEI N.° 2.867, , de 30 de de 19 62 Junho Reconhece de utili dade pública e con
 
 O GOVERNADOR DO ESTADO DA PARAIBA I Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 12** - Fica reconhecida de utilidade pública autorizado o Govêrno do Istado a conceder uma subvenção de C$... 120.000,00 (cento e vinte mil cruzeiros) anuais, à Juventude Tea tral de Cruz das Armas (JUTECA).
+**Art. 1º** - Fica reconhecida de utilidade pública autorizado o Govêrno do Istado a conceder uma subvenção de C$... 120.000,00 (cento e vinte mil cruzeiros) anuais, à Juventude Tea tral de Cruz das Armas (JUTECA).
 
 **Art. 2º** - E ainda, o Chefe do Poder Executivo auto rizado a abrir um crédito especial necessário ao cumprimento des ta Lei, que constará dos futuros orçamentos.
 

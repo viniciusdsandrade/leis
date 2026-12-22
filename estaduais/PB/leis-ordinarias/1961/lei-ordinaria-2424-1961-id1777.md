@@ -23,10 +23,10 @@ O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta 
 
 **Art. 1º** - Fica criado no Quadro Permanente do Estado e incluido entre os isolados de provimento efetivo, um cargo de Porteiro Geral, Padrão "I", da Secretaria das Finanças, lotadono Serviço Central de Administração.
 
-**Art. 22** - Fica extinta a função gratificada de Por - teiro, Símbolo FG-2, da mesma Secretaria.
+**Art. 2º** - Fica extinta a função gratificada de Por - teiro, Símbolo FG-2, da mesma Secretaria.
 
-**Art. 39** - Para correr, no atual exercício, à despesa decorrente desta Lei, fica o Poder Executivo autorizado a abrir o crédito adicional de C$ 37.200,00 (trinta e sete mil e duzen - tos cruzeiros).
+**Art. 3º** - Para correr, no atual exercício, à despesa decorrente desta Lei, fica o Poder Executivo autorizado a abrir o crédito adicional de C$ 37.200,00 (trinta e sete mil e duzen - tos cruzeiros).
 
-**Art. 49** - Revogam-se as disposições em contrário. Palácio do Governo do Estado da Paraíba, ) em Joao Pes da Proclamação da República. soa, 12 de outubro de 1961; 722
+**Art. 4º** - Revogam-se as disposições em contrário. Palácio do Governo do Estado da Paraíba, ) em Joao Pes da Proclamação da República. soa, 12 de outubro de 1961; 722
 
 PUBLICADO NO D.O. PEA LAN m15:10

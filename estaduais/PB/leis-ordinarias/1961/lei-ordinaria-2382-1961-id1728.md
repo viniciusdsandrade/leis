@@ -21,9 +21,9 @@ LEI N. 2.382 de 23 de Setembro de 19 61 Autoriza concessão de subvenção à Co
 
 O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 18** - Fica autorizado o Govêrno do Estado a con ceder subvenção anual de 0$ 12.000,00 (doze mil cruzeiros) à CONFERENCIA VICENTINA DE SANTA LUZIA, abrindo para êsse fim, no corrente exeroício financeiro, na Secretaria de Éducação e Cultura, crédito especial relativo àquela quantia.
+**Art. 1º** - Fica autorizado o Govêrno do Estado a con ceder subvenção anual de 0$ 12.000,00 (doze mil cruzeiros) à CONFERENCIA VICENTINA DE SANTA LUZIA, abrindo para êsse fim, no corrente exeroício financeiro, na Secretaria de Éducação e Cultura, crédito especial relativo àquela quantia.
 
-**Art. 22** - O pagamento da mencionada quantia, Iar-se- -¿ mediante prova do registro da pessoa juridica de direito privado beneficiada nesta Lei.
+**Art. 2º** - O pagamento da mencionada quantia, Iar-se- -¿ mediante prova do registro da pessoa juridica de direito privado beneficiada nesta Lei.
 
 Art. 3ª - Revogam-se as disposições em contrário. Palácio do Govêrno do Estado da Paralba, em • João Pessoa, 23 de Setembro de 1961¡ 72º da Proclamaçao da Repu - blica• MIL/.
 

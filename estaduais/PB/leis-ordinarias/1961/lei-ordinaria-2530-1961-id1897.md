@@ -23,11 +23,11 @@ O Governador do Estado da Paraíba:, Faço saber que o Poder Legislativo decreta
 
 Art. 1ª - Fica reconhecida de utilidade pública o "Instituto dos Cégos", com séde na cidade de Patos.
 
-**Art. 22** - Fica o Govêrno do Estado autorizado a conce - der à instituição de que trata o artigo anterior, uma subvenção anual de Cr$ 120.000,00 (cento e vinte mil cruzeiros).
+**Art. 2º** - Fica o Govêrno do Estado autorizado a conce - der à instituição de que trata o artigo anterior, uma subvenção anual de Cr$ 120.000,00 (cento e vinte mil cruzeiros).
 
-**Art. 38** - Fica ainda, o Chefe do Poder Executivo, autorizado a abrir o crédito especial de Cr$ 60.000,00 (sessenta mil cruzeiros) para o atendimento da subvenção prevista na presente Lei, no exercício financeiro corrente.
+**Art. 3º** - Fica ainda, o Chefe do Poder Executivo, autorizado a abrir o crédito especial de Cr$ 60.000,00 (sessenta mil cruzeiros) para o atendimento da subvenção prevista na presente Lei, no exercício financeiro corrente.
 
-**Art. 48** - ... (VETADO). Palácio do Govêrno do Estado da Paraíba, em João Pes - de 1961; 72ª da Proclamação da Republica • soa25 de Outubro казаня
+**Art. 4º** - ... (VETADO). Palácio do Govêrno do Estado da Paraíba, em João Pes - de 1961; 72ª da Proclamação da Republica • soa25 de Outubro казаня
 
 31: 10: 61 Rep. EM. 25.11-614
 

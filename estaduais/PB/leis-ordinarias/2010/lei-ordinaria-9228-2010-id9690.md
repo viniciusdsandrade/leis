@@ -21,7 +21,7 @@ O GOVERNADOR DO ESTADO DA PARAÍBA:
 
 Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 10** Fica instituído o Relatório Anual Socioeconômico da População Negra do Estado da Paraíba.
+**Art. 1º** Fica instituído o Relatório Anual Socioeconômico da População Negra do Estado da Paraíba.
 
 **Parágrafo único** É considerada população negra também os remanescentes de quilombo e as comunidades tradicionais da religião de matriz africana.
 

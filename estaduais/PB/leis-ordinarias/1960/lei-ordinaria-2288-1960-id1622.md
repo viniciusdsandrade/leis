@@ -21,11 +21,11 @@ LEI N. 2.288 de 14 de Dezembro de 19 60 Dispõe sôbre a construção da Cidade 
 
 O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta e eu san ciono a seguinte Lei:
 
-**Art. 19** - A Cidade Universitária será construída em perímetro urbano desta Capital com aproveitamento, tanto quanto possível, dos edifícios escolares já existentes.
+**Art. 1º** - A Cidade Universitária será construída em perímetro urbano desta Capital com aproveitamento, tanto quanto possível, dos edifícios escolares já existentes.
 
 **Parágrafo único** - A Reitoria será construída na par te central desta Capital.
 
-**Art. 22** - Serão construídas, cono unidedes integran tes da Universidade, uma Casa de Universitários para rapazes e uma para moças, com capacidade para nelas funcionar também o Res taurante Universitário.
+**Art. 2º** - Serão construídas, cono unidedes integran tes da Universidade, uma Casa de Universitários para rapazes e uma para moças, com capacidade para nelas funcionar também o Res taurante Universitário.
 
 **Parágrafo único** - A Reitoria baixará regulamentação a êste dispositivo, em Regimento Interno, devidamente aprovado pelo Conselho Universitário.
 

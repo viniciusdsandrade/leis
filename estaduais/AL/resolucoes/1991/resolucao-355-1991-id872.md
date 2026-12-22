@@ -23,7 +23,7 @@ O Presidente da ASSEMBLÉIA LEGISLATIVA fas saber que o Doder Legislativo decret
 
 **Art. 3º** - O valor do vencimento de que trata cartigo 1° desta Resolução será alterado à época e na mesma proporção dos aumentos ge rais atribuidos aos funcionários públicos doEstado de Alagoas.
 
-**Art. 49** - Os benefícios desta Resolução são extensivos aos inativos e pensionistas na forma das Constituições Federal e Estadual.
+**Art. 4º** - Os benefícios desta Resolução são extensivos aos inativos e pensionistas na forma das Constituições Federal e Estadual.
 
 **Art. 5º** - As despesas decorrentes desta Resolução correrão à conta de verba própria do orçamento vigente à época de sua execução.
 

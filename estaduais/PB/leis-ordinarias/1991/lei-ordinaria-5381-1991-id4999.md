@@ -25,9 +25,9 @@ O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o P o d e r L e g i s l a t 
 
 Art. lQ - Fica reconhecida de Utilidade Pública a Federa- çao das Associações Comerciais, Industriais e Agro-Pastoris do Estado da Paraíba- FACIAPEPb.
 
-Art. 2Q - Esta Lei entra em vigor na data de sua publicacão.
+Art. 2º - Esta Lei entra em vigor na data de sua publicacão.
 
-Art. 3Q - Revogam-se as disposições em contrário.
+Art. 3º - Revogam-se as disposições em contrário.
 
 PALÃCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa,30 de janeirode 1991; 103Q da Proclamação da República.
 

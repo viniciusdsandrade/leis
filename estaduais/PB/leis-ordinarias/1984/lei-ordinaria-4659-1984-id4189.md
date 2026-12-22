@@ -21,8 +21,8 @@ LEI N.° 4.659 , de 13 de dezembro de 1984 Revoga a Lei n° 4.400, de 02 de junh
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 18** - Fica revogada a Lei n° 4.400 de 02 de junho de 1982, que deu denominação ao Estádio de Futebol da cidade de Cajazeiras.
+**Art. 1º** - Fica revogada a Lei n° 4.400 de 02 de junho de 1982, que deu denominação ao Estádio de Futebol da cidade de Cajazeiras.
 
-**Art. 29** - Esta Lei entra em vigor na data de sua publicação, revogadas as disposições em contrário. PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 13 de dezembro de 1984;968 da Proclamação da República. JOSÉ CARLOS DA SIIVA JONIOR GOVÉRNADOR EM EXERCICIO JOSE LOUREIRO LOPES Secretário da Educação e Cultura
+**Art. 2º** - Esta Lei entra em vigor na data de sua publicação, revogadas as disposições em contrário. PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 13 de dezembro de 1984;968 da Proclamação da República. JOSÉ CARLOS DA SIIVA JONIOR GOVÉRNADOR EM EXERCICIO JOSE LOUREIRO LOPES Secretário da Educação e Cultura
 
 PUBLICADO NO D. OFICIAL DESTA DATA ≤ 19 : Em fil

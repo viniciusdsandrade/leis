@@ -23,7 +23,7 @@ O GOVERNADOR DO ESTADO DA PARAIBA! Faço saber que o Poder Legislativo decreta e
 
 **Art. 1º** - I o Chefe do Poder Executivo autorizado a subvencionar com dez mil cruzeiros (0$ 10.000,00) mensais a "Liga de Amadores Brasileiros de Rádio Emissão"(LABRE), Direto ria Seccional da Paraíba, sediada nesta Capital.
 
-**Art. 29** - Fica o Poder Executivo igualmente au torizado a abrir o crédito especial competente para atender execução desta Lei.
+**Art. 2º** - Fica o Poder Executivo igualmente au torizado a abrir o crédito especial competente para atender execução desta Lei.
 
 **Art. 3º** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, en João Pessoa, 21 de rezembro de 1962; 74º da Proclamação da República.
 

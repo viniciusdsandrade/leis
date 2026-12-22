@@ -21,10 +21,10 @@ LEI N° 1.339, DE 18 DE NOVEMBRO DE 1955. oncede subvenção a bae! la Normal Re
 
 O Presidente da Assembléia fas saber que o Poder Legislativo do Estado decreta e promulga a seguinte Lei:
 
-**Art. 12** - Fica coneedida à Escola Hormal Regio - nal " ARTODA CÂMARA", de Pombal, a subrenção anual de (l "........ Z4¿O00,00 (vinte e quatro ui1 cruseiros ).
+**Art. 1º** - Fica coneedida à Escola Hormal Regio - nal " ARTODA CÂMARA", de Pombal, a subrenção anual de (l "........ Z4¿O00,00 (vinte e quatro ui1 cruseiros ).
 
-**Art. 20** - A subvenção em aprego será paga en décimos e constará da lei Orçanentária, a partir de 1956.
+**Art. 2º** - A subvenção em aprego será paga en décimos e constará da lei Orçanentária, a partir de 1956.
 
-**Art. 30** - Para ocorrer às despesas con a execução desta lei, no corrente exercicio financeiro, fies aberto orédito especial de (} 10.000,00 ( des mil eruseiros ).
+**Art. 3º** - Para ocorrer às despesas con a execução desta lei, no corrente exercicio financeiro, fies aberto orédito especial de (} 10.000,00 ( des mil eruseiros ).
 
-**Art. 49** - A presente lei entraré en vigor a par tir de la de Agosto de 1955, revogadas as diaposigões em contrá- I10. Paço da Assembléia Legialativa do Estado da Pa raíba, 18 de Novembro de 1955. Assis desmando de Carvalhe PRESIDENTE 2ª SECRETÁRIO (Publicado no DIÁRIO DO PODER LEGISIATIVO de 22-novembro-1955)
+**Art. 4º** - A presente lei entraré en vigor a par tir de la de Agosto de 1955, revogadas as diaposigões em contrá- I10. Paço da Assembléia Legialativa do Estado da Pa raíba, 18 de Novembro de 1955. Assis desmando de Carvalhe PRESIDENTE 2ª SECRETÁRIO (Publicado no DIÁRIO DO PODER LEGISIATIVO de 22-novembro-1955)

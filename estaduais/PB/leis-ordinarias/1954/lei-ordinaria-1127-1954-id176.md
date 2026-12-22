@@ -21,7 +21,7 @@ LEI N. 1.127,de 30 de dezembro de 1954 pleva o nímoro de vorogdoros à Carora M
 
 O Governador do Estado da Paraíba; Feco saber que o Porer Legislativo decreta e eu sonciono a seruinte Lei:
 
-**Art. 10** - Fico elevado de seto (7) para nove (9), o número de Vercadores à Câmara Municipal de Sapé, neste Es tado.
+**Art. 1º** - Fico elevado de seto (7) para nove (9), o número de Vercadores à Câmara Municipal de Sapé, neste Es tado.
 
 **Art. 20** - Esta Lei entrará em vigor na data em que terminar o mandato legislativo da atual legislatura munici - pal de Câmaro de Sapé.
 

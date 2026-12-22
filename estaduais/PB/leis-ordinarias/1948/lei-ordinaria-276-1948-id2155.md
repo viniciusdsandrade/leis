@@ -21,9 +21,9 @@ LEI N. 276, de 15 de DEZEMBRO de 194 8 Eleva para @ 50.000,00 a subvenção anua
 
 O Governador do Estado da Paraíbar Faço saber que o Poder Legislativo decreta • eu sanciono a seguinte Lei :
 
-**Art. 10** - Fica elevada para cinquenta mil cri zeiros ($ 50.000,00), a subvenção anual concedida ao Asylo Deus e Caridade, de Campina Grande.
+**Art. 1º** - Fica elevada para cinquenta mil cri zeiros ($ 50.000,00), a subvenção anual concedida ao Asylo Deus e Caridade, de Campina Grande.
 
-**Art. 20** - A presente lei entrará em vigôr a partir de 18 de Janeiro de 1949, devendo constar do Orçamen to do ano próximo vindouro a verba referida no art. 19.
+**Art. 2º** - A presente lei entrará em vigôr a partir de 18 de Janeiro de 1949, devendo constar do Orçamen to do ano próximo vindouro a verba referida no art. 19.
 
 Art. 3ª - Revogam-se as disposições em contrá rio. Palácio do Govêrno do Estado da Paraiba, João Pessoa, 15 de dezembro de 1948; 608 da Proclamação da República. IPT/
 

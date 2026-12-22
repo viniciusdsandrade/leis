@@ -23,13 +23,13 @@ Dispõe sobre a remuneração do Grupo Ocup~ cional OUTROS SERVIÇOS T~CNICOS-CI
 
 O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 19** - O nível de vencimento das categorias funci~ nais do Grupo Ocupacional Outros Serviços Técnicos-Científicos STC- 1900-, do Plano de classificação de Cargos e Funções do Serviço Civil da Administração Direta do Poder Executivo, passa a ter, a partir de 19~de junho de 1990, os valores constantes dos anexos I e II, a esta lei.
+**Art. 1º** - O nível de vencimento das categorias funci~ nais do Grupo Ocupacional Outros Serviços Técnicos-Científicos STC- 1900-, do Plano de classificação de Cargos e Funções do Serviço Civil da Administração Direta do Poder Executivo, passa a ter, a partir de 19~de junho de 1990, os valores constantes dos anexos I e II, a esta lei.
 
-**Art. 29** - V E T A D O
+**Art. 2º** - V E T A D O
 
 Parágrafo Onico - V E T A D O
 
-**Art. 39** - V E T A D O
+**Art. 3º** - V E T A D O
 
 **Art. 49** - V E T A D O
 

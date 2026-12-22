@@ -25,9 +25,9 @@ O GOVEI~NADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta
 
 Art. lQ - Fica reconhecida de Utilidade Pública a AS SOCIAÇÃO BENEFICENTE MARIA ANA DE JESUS - ABEMAJ, com sede e foro na cidade de Santana dos Garrotes, Estado da Paraíba.
 
-Art. 2Q - Esta Lei entra em vigor na data da sua publicação.
+Art. 2º - Esta Lei entra em vigor na data da sua publicação.
 
-Art. 3Q - Revogam-se as disposições em contrário.
+Art. 3º - Revogam-se as disposições em contrário.
 
 PALÃCIO DO GOVERNO DO ESTADO DA PARA!BA, em João Pes soa, 21 de dezembro de 1992; 104Q da Proclamação da República.
 

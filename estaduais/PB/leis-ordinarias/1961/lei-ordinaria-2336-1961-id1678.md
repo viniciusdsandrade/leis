@@ -23,9 +23,9 @@ O Governador do Estado da Paraíba: Pago e ber ne o Poder Ie inlativo decreta o 
 
 Art. 1g - Fice o Jerôrno do astado anterizado e ecreeder à Loternidaño "Caçula Leite", en citate de Conceição, un uni- He A9 peteventos 1á1 cruzeiros (02400.000,00) de dinado à quisição de equipamentos necessários a sala olmacion.
 
-**Art. 28** - ... (V CADC).
+**Art. 2º** - ... (V CADC).
 
-**Art. 38** - Neta Lei entrerá en vicor na duta de sua publico Ão, rovocadas as disposições en contrário. Palácio do Govêrno do Estado, da Paraíba, em Jeão Pessoa, 23 de setmiro de 1061; 729 da Proalañação da República.
+**Art. 3º** - Neta Lei entrerá en vicor na duta de sua publico Ão, rovocadas as disposições en contrário. Palácio do Govêrno do Estado, da Paraíba, em Jeão Pessoa, 23 de setmiro de 1061; 729 da Proalañação da República.
 
 PUBLICADO NO I.! LESTA 1A A Em 21/9
 

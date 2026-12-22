@@ -27,7 +27,7 @@ Art. lQ - Fica reconhecida de utilidade pública o INSTITUTO AUREA CORREIA DE QU
 
 **Parágrafo único** - o Instituto de que trata o artigo anterior, desta Lei, foi considerado de Utilidade Pública Muni cipal, pela Lei nQ 84/91, de 30.12.1991.
 
-Art. 2Q - Esta Lei entrará em vigor na data de sua publicacão, revogadas as disposicões em contrário.
+Art. 2º - Esta Lei entrará em vigor na data de sua publicacão, revogadas as disposicões em contrário.
 
 PALÃCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 08 de janeiro de 19931 lOSQ da Proclamacão da República.
 

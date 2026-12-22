@@ -31,7 +31,7 @@ O GOVERNADOR DO ESTADO DA PARAÍBA:
 
 Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 10** Os artigos adiante relacionados da Lei Complementar nO 97, de 22 de dezembro de 2010, publicada no Diário Oficial do Estado, em edição suplementar nO 14.526, do dia 23 de dezembro de 2010, passam a vigorar com a seguinte redação:
+**Art. 1º** Os artigos adiante relacionados da Lei Complementar nO 97, de 22 de dezembro de 2010, publicada no Diário Oficial do Estado, em edição suplementar nO 14.526, do dia 23 de dezembro de 2010, passam a vigorar com a seguinte redação:
 
 "Art. 33 omissis.
 

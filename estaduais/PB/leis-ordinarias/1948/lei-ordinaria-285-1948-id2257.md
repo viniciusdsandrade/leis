@@ -21,10 +21,10 @@ LEI N° 285, DE 20 DE DEZEMBRO DE 1948 Concede o auxilio de @ 12.000,00 ao Club 
 
 O Presidente da Assembléia faz saber que o Poder Legislativo do Estado decreta e promulga a seguinte Lei:
 
-**Art. 18** - Fica concedido ao Club Nautico Sanha á, sediado nesta Capital, um auxílio de doze mil cruzeiros.. ( €$ 12.000,00 ).
+**Art. 1º** - Fica concedido ao Club Nautico Sanha á, sediado nesta Capital, um auxílio de doze mil cruzeiros.. ( €$ 12.000,00 ).
 
-**Art. 28** - Para atender à despesa prevista no ar t1go anterior, fica o Govêrno do Estado autorizado a abrir o respectivo crédito.
+**Art. 2º** - Para atender à despesa prevista no ar t1go anterior, fica o Govêrno do Estado autorizado a abrir o respectivo crédito.
 
-**Art. 30** - Revogam-se as disposições em contrario. Paço da Assembléia Legislativa do Estado da Paraíba, em 20 de Dezembro de 1948. Karie dissoleuts вваніацинавані YEPM/
+**Art. 3º** - Revogam-se as disposições em contrario. Paço da Assembléia Legislativa do Estado da Paraíba, em 20 de Dezembro de 1948. Karie dissoleuts вваніацинавані YEPM/
 
 MALICADA na decretas, digo, pablicada no DIÁRIO OFICIAL do dia 24 de dezembro de 1948. SECRUTARIA DA ABOMMELÉIA, IIDOMOMbTO-1948 - 15 SECAO

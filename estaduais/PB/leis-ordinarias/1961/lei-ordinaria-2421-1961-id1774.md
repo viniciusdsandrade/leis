@@ -21,9 +21,9 @@ LEI N. 2,421 de 12 de Outubro Autoriza o Govêrno do Esta do a conceder pensao a
 
 O Governador do Estado da Paralba: Faço saber que o Poder Legislativo decreta e eu san - ciono a seguinte Lei:
 
-**Art. 12** - Fica o Govêrno do Estado autorizado a conceder a Dª Maria da Glória Cantalice Moreira, viúva do ex-Agente Pia- cal aposentado, Antônio José Moreira, uma pensão mensal de c$ ..... 3.000,00 (três mil cruzeiros).
+**Art. 1º** - Fica o Govêrno do Estado autorizado a conceder a Dª Maria da Glória Cantalice Moreira, viúva do ex-Agente Pia- cal aposentado, Antônio José Moreira, uma pensão mensal de c$ ..... 3.000,00 (três mil cruzeiros).
 
-**Art. 22** - Para fazer face ao que dispõe o artigo ante rior, no presente exercício, fica o Chefe do Executivo Estadual au torizado a abrir o crédito especial de 0$ 15.000,00 (quinze m11 cru zeiros).
+**Art. 2º** - Para fazer face ao que dispõe o artigo ante rior, no presente exercício, fica o Chefe do Executivo Estadual au torizado a abrir o crédito especial de 0$ 15.000,00 (quinze m11 cru zeiros).
 
 **Art. 3º** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, en João Pes- da Proclamação da República. soa, 12 de outubro de 1961; 72% eo
 

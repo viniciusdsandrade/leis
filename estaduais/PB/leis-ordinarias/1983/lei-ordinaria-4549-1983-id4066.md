@@ -21,14 +21,14 @@ LEI N.° 4.549 Dá nova redação aos artigos 10 e 49 da Lei n° 4.433, de 05 de
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 19** - Os artigos 18 e 48 da Lei n° 4.433, de 05 de novembro de 198?, passam a ter a seguinte redação: "Art. 19 - Fica concedida aos ocupantes de cargos das classes de Grupo Magistério (MAG-400) para cujo in gresso se exija diploma de curso superior em Licen ciatura Plena, uma Gratificação de Nível Universitá rio, cujos critérios e valores mensais são os definidos na tabela da Lei n° 4.433, de 04 de novembro de 1982.i
+**Art. 1º** - Os artigos 18 e 48 da Lei n° 4.433, de 05 de novembro de 198?, passam a ter a seguinte redação: "Art. 19 - Fica concedida aos ocupantes de cargos das classes de Grupo Magistério (MAG-400) para cujo in gresso se exija diploma de curso superior em Licen ciatura Plena, uma Gratificação de Nível Universitá rio, cujos critérios e valores mensais são os definidos na tabela da Lei n° 4.433, de 04 de novembro de 1982.i
 
 Parágrafo Único - A Gratificação de que trata este artigo é concedida, exclusivamente, aos funcioná rios que estiverem em efetivo exercício de suas fun ções específicas, de docência e Técnico-Pedagógicas do Sistema Estadual de Educação. "Art. 49 - Esta Lei entra em vigor a partir de 18 de dezembro de 1983, revogadas às disposições em con trário."
 
-**Art. 29** - Fica o Chefe do Poder Executivo autoriza
+**Art. 2º** - Fica o Chefe do Poder Executivo autoriza
 
 PUBLICADO NO D. OFICIAL DESTA DATA E 07112 11083 juedes
 
 ESTADO DA PARAÍBA F1.2. do a regulamentar por decreto a presente Lei.
 
-**Art. 39** - Revogam-se as disposições em contra rio. PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 05 de dezembro de 1983; 950 da Proclamação da República. WILSON LEITE GOVERNADOR Pedro Adelson Guedes dos Santos Secretário das Finanças José Jackson Carneiro de Carvalho Secretário da Educação e Cultura
+**Art. 3º** - Revogam-se as disposições em contra rio. PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 05 de dezembro de 1983; 950 da Proclamação da República. WILSON LEITE GOVERNADOR Pedro Adelson Guedes dos Santos Secretário das Finanças José Jackson Carneiro de Carvalho Secretário da Educação e Cultura

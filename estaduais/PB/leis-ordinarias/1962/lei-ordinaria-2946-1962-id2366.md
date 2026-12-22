@@ -21,11 +21,11 @@ LEI N.° 2.946, de 30 de NOVEMBRO Cria o Ginásio Estadual de Bananeiras e dá o
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 12** - Fica criado, neste Estado, o Ginásio Es tadual de Bananeiras, situado na cidade do mesmo nome.
+**Art. 1º** - Fica criado, neste Estado, o Ginásio Es tadual de Bananeiras, situado na cidade do mesmo nome.
 
-**Art. 22** - O Govêrno do Estado, através da Secretaria da Educação e Cultura e de seus órgãos técnicos, providen ciará todos os meios necessários, perante a Diretoria do Engino Secundário, no sentido da autorização para o seu funcionament o e de sua instalação, para o próximo ano de 1963.
+**Art. 2º** - O Govêrno do Estado, através da Secretaria da Educação e Cultura e de seus órgãos técnicos, providen ciará todos os meios necessários, perante a Diretoria do Engino Secundário, no sentido da autorização para o seu funcionament o e de sua instalação, para o próximo ano de 1963.
 
-**Art. 32** - Ficam criados treze (13) cargos de Pro fessor Catedrático, de provimento efetivo, respectivos às cáte aras de que são fundadores, padrão "N", e correspondentes às ca deiras das diversas séries, devendo o Poder Público fazer as no meações à medida que funcionem as mesmas.
+**Art. 3º** - Ficam criados treze (13) cargos de Pro fessor Catedrático, de provimento efetivo, respectivos às cáte aras de que são fundadores, padrão "N", e correspondentes às ca deiras das diversas séries, devendo o Poder Público fazer as no meações à medida que funcionem as mesmas.
 
 **§ 1º** - Para o ato de nomeação, serão exigidos dos candidatos os requisitos previstos na Lei Orgânica do Ensino Se cundário.
 
@@ -35,13 +35,13 @@ PUBLIQUE-SE Em 8//2/1962
 
 - 2 - zão de Cr$ 60,00 (sessenta cruzeiros).
 
-**Art. 49** - O corpo administrativo compor-se-á de um Diretor, cargo em comissão, padrão "O", de um Secretário , cargo de provimento efetivo, padrao "I" e de um Bibliotecário- Arquivista e de um Tesoureiro, cargos de provimento em comis - são, padrão "K"; os demais funcionários serão aproveitados dos quadros do magistério primário e secundário oficial.
+**Art. 4º** - O corpo administrativo compor-se-á de um Diretor, cargo em comissão, padrão "O", de um Secretário , cargo de provimento efetivo, padrao "I" e de um Bibliotecário- Arquivista e de um Tesoureiro, cargos de provimento em comis - são, padrão "K"; os demais funcionários serão aproveitados dos quadros do magistério primário e secundário oficial.
 
 **Parágrafo único** - Os cargos de Secretário e Bi bliotecário-Arquivista serão preenchidos por funcionários que possuam certificado de cursos especializados.
 
 **Art. 5º** - ... VETADO
 
-**Art. 68** - Fica o Govêrno do Estado autorizado a abrir o crédito especial para cobertura das despesas previstas na presente lei.
+**Art. 6º** - Fica o Govêrno do Estado autorizado a abrir o crédito especial para cobertura das despesas previstas na presente lei.
 
 **Art. 7º** - Revogam-se as disposições em contrá - rio. Palácio do Govêrno do Estado da Paraíba, - em João Pessoa, 30 de Novembro de 1962; 74º da Prociamação da Re pública.
 

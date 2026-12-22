@@ -21,10 +21,10 @@ LEI N. 1.843, de 26 de de 19 58 agosto Autoriza a construçao de un prédio dest
 
 O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta e eu sanciono a soguinte Lei:
 
-**Art. 19** - Fica o Governo do Estado autorizado a construir um prédio dostinado à Cadeia Pública da cidade de Cabedelo.
+**Art. 1º** - Fica o Governo do Estado autorizado a construir um prédio dostinado à Cadeia Pública da cidade de Cabedelo.
 
 Art. 2e - Para o cu:primento das obrigações decorrentesdo artigo anterior, fica o Chefe do Executivo, igualmente autorizado a abrir um crédito especial até a importância de 0) 400.000,00 (quatrocentos mil cry zeiros), com vigência em dois (2) exercícios.
 
-**Art. 38** - Esta Lei entrará en vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 26 de agosto de 1958, 70% da Proclamação da República. Ince porc
+**Art. 3º** - Esta Lei entrará en vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 26 de agosto de 1958, 70% da Proclamação da República. Ince porc
 
 .......

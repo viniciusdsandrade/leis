@@ -21,10 +21,10 @@ LEI N. 1.905 da 16 de Dezembro de 19 58 Autoriza o Poder Exeçutivo a instalar u
 
 O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 12** - Fica o Poder Executivo autorizado a adquirir instalar, nesta Capital, uma Veina de tratamento para tranaformaça o dos residuais dos esgôtos em adubo orgânico.
+**Art. 1º** - Fica o Poder Executivo autorizado a adquirir instalar, nesta Capital, uma Veina de tratamento para tranaformaça o dos residuais dos esgôtos em adubo orgânico.
 
-**Art. 29** - Para o cumprimento desta 1e1, é o Govêrno do Esta do autorizado a abrir um credito especial até a importância de três milhões de cruzeiros (6 3.000.000,00), con vigência em três exercíci- 08 •
+**Art. 2º** - Para o cumprimento desta 1e1, é o Govêrno do Esta do autorizado a abrir um credito especial até a importância de três milhões de cruzeiros (6 3.000.000,00), con vigência em três exercíci- 08 •
 
-**Art. 32** - Esta lei entrará em vigor na data de sua publicação, revogadas as disposições em contrario. Palácio do Govêrno do Estado da Paraíba, em João Pes - soa, 16 de dezembro de 1958, 70º da Proclamação da Republica.
+**Art. 3º** - Esta lei entrará em vigor na data de sua publicação, revogadas as disposições em contrario. Palácio do Govêrno do Estado da Paraíba, em João Pes - soa, 16 de dezembro de 1958, 70º da Proclamação da Republica.
 
 PUBLICADO NO D.O. DESTA LATA e Em 19/ 12 / 1958

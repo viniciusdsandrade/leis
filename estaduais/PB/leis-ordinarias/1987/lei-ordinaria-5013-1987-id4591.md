@@ -21,9 +21,9 @@ LEI N.° 5.013 Reconhece de Utilidade Pública a Associação Comu nitária dos 
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 10** - Fica reconhecida de Utilidade Pública a Asso ciação Comunitária dos Moradores do Conjunto São Paulo, com sede provi sória à Travessa São Paulo nº 88, no município de Bayeux.
+**Art. 1º** - Fica reconhecida de Utilidade Pública a Asso ciação Comunitária dos Moradores do Conjunto São Paulo, com sede provi sória à Travessa São Paulo nº 88, no município de Bayeux.
 
-**Art. 20** - Esta Lei entrará em vigor na data de sua publi cação, revogadas as disposições em contrário. PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, de dezembro de 1987; 999 da Proclamação da República.
+**Art. 2º** - Esta Lei entrará em vigor na data de sua publi cação, revogadas as disposições em contrário. PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, de dezembro de 1987; 999 da Proclamação da República.
 
 TARCISIO DE MIRANDA BURITY GOVERNADOR Waldyr Lira dos Santos Lima Secretário do Interior e Justiça magdanttas Luciano Mariz Maia Secretário do Governo
 

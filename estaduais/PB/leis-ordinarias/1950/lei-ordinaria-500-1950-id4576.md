@@ -23,6 +23,6 @@ O Governador do Estado da Paraíba, Faço saber que o Poder Legislativo decreta 
 
 Art. 1e - Fica o Poder Executivo autoriza do a conceder uma pensão de $ 200,00 ( duzentos cruzeiros), mensais a D. Eliza Xavier de Oliveira, viuva do ex-soldado Severino Xavier de Lima e a seus filhos menores.
 
-**Art. 20** - Esta Lei entrará en vigor a par tir de sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 28 de novembro de 1950; 620 da Proclamação da República.
+**Art. 2º** - Esta Lei entrará en vigor a par tir de sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 28 de novembro de 1950; 620 da Proclamação da República.
 
 Publicado no DIÁRIO OFICIAL desta data. SECRETARIA DO GOVERNO, 28-Novembro-1950 Celso vis SECRETARIC

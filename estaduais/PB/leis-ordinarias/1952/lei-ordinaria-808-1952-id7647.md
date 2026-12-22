@@ -39,7 +39,7 @@ b) - Assistência técnico-científica: Instituto de Antropologia Criminal.
 
 **Art. 4º** - Para desenvolvimento dos serviços que lhe competem, contará o Departamento de Presídios com a cooperação e assessória do Conselho Diretor, do qual farao parte os diretores e administradores dos órgaos que o compoem e os médicos do Instituto de Antropologia Criminal, bem como o encarregado do Serviço de Assistência Jurídica.
 
-**Art. 52** - O Departamento de Presídios terá um Ser viço de Administração, compreendendo:
+**Art. 5º** - O Departamento de Presídios terá um Ser viço de Administração, compreendendo:
 
 a) - Secção Administrativa, encarregada do expe - diente, serviços do pessoal e contabilidade e carteira central de estatística e contrôle;
 
@@ -53,9 +53,9 @@ c) - Escolas para servidores e detentos.
 
 **Art. 7º** - Subordinado à Secretaria do Interior e Segurança Pública, o Departamento de Presídios continuará dirigido por titulado em ciências jurídicas e sociais, na categoria de Dire tor, padrão "Q", nomeado em comissao.
 
-**Art. 88** - Ficam criados dois (2) cargos de Diretor, padrao "p", devendo para éles ser nomeados de preferência ba- chareio em direito, os quais serão lotados no Instituto de Reeduca ção Industrial e na Colôria de Readaptação Agrícola de Mangabeira.
+**Art. 8º** - Ficam criados dois (2) cargos de Diretor, padrao "p", devendo para éles ser nomeados de preferência ba- chareio em direito, os quais serão lotados no Instituto de Reeduca ção Industrial e na Colôria de Readaptação Agrícola de Mangabeira.
 
-**Art. 99** - Para o Instituto de Antropologia Crimi nal serao designados, como Diretor e Assistente, médicos do Quadro Permanente do Estado.
+**Art. 9º** - Para o Instituto de Antropologia Crimi nal serao designados, como Diretor e Assistente, médicos do Quadro Permanente do Estado.
 
 **Art. 10º** - Os demais cargos de ratureza técni ca ou administrativa necessários aos serviços do Departamento serão preenchidos por funcionários ou extranumerários.
 

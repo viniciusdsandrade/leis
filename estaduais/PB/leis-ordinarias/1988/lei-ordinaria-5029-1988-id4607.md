@@ -23,11 +23,11 @@ de 19 88 maio de 5.029 Reconhece de utilidade pública o Núcleo de Bem Estar da
 
 O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 10** - Reconhece de utilidade pública o "NÚCLEO DE BEM ESTAR DAS MÃES DO CONJUNTO VALENTINA FIGUEREDO".
+**Art. 1º** - Reconhece de utilidade pública o "NÚCLEO DE BEM ESTAR DAS MÃES DO CONJUNTO VALENTINA FIGUEREDO".
 
-**Art. 20** - Esta Lei entra em vigor na data de sua publica ção.
+**Art. 2º** - Esta Lei entra em vigor na data de sua publica ção.
 
-**Art. 30** - Revogam-se as disposições em contrário. PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 02 de 1988; 1000 da Proclamação da República. de maio TARCÍSIO DE MIRANDA BURITY GOVERNADOR Santos Lima Waldyr Liră Secretári Justiça da Soton Henriques de Sá e Bemayides segretário chefe do abinete Civil do) Governador
+**Art. 3º** - Revogam-se as disposições em contrário. PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 02 de 1988; 1000 da Proclamação da República. de maio TARCÍSIO DE MIRANDA BURITY GOVERNADOR Santos Lima Waldyr Liră Secretári Justiça da Soton Henriques de Sá e Bemayides segretário chefe do abinete Civil do) Governador
 
 NO D. OFICIAL PUBLICADO : / 1988
 

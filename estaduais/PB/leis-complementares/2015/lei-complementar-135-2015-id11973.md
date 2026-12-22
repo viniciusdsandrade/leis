@@ -27,7 +27,7 @@ O GOVERNADOR DO ESTADO DA PARAÍBA:
 
 Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 10** A alínea "h" do inciso I do art. I 18 da Lei Complementar nO 96, dc 03 de dezembro de 2010, passa a vigorar com a seguinte redação:
+**Art. 1º** A alínea "h" do inciso I do art. I 18 da Lei Complementar nO 96, dc 03 de dezembro de 2010, passa a vigorar com a seguinte redação:
 
 "Art.118 ........................ .. ........... .. .............................. ..
 

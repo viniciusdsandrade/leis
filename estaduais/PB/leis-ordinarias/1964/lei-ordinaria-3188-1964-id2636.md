@@ -23,8 +23,8 @@ Lei n° 3.172/64, que fixou o efetivo da Polícia Militar do Estado, para o corr
 
 O GOVERNADOR DO ESTADO DA PARAIBA I Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 18** - A Lei nº 3.172, de 29 de maío de 1964, para to - dos os efeitos, inclusive direitos e vantagens de qualquer natureza nela estabele cidos, passa a vigorar a partir de 19 de abril do corrente ano.
+**Art. 1º** - A Lei nº 3.172, de 29 de maío de 1964, para to - dos os efeitos, inclusive direitos e vantagens de qualquer natureza nela estabele cidos, passa a vigorar a partir de 19 de abril do corrente ano.
 
 **Parágrafo único** - As importâncias que vierem a ser compu tadas, como atrasadas, até a data da publicação desta Lei, serão pagas em par. celas mensais e iguais, durante o corrente exercício.
 
-**Art. 29** - A presente Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 20 de Agôsto de 1964; ano 76º da Proclamação da República. cons
+**Art. 2º** - A presente Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 20 de Agôsto de 1964; ano 76º da Proclamação da República. cons

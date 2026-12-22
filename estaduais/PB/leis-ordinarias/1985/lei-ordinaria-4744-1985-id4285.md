@@ -21,8 +21,8 @@ LEI N.° 4.744 de 19 85 outubro Denomina de PROFESSOR JOAQUIM UMBELINO a Escola 
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 18** - Fica denominada de PROFESSOR JOAQUIM UMBE LINO a Escola Estadual de 18 Grau padrão A-2, da cidade de Bom Je sus .
+**Art. 1º** - Fica denominada de PROFESSOR JOAQUIM UMBE LINO a Escola Estadual de 18 Grau padrão A-2, da cidade de Bom Je sus .
 
-**Art. 29** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 10 de outubro de 1985; 979 da Proclamação da República. n GOVERNADOR José Loureiro Lopes Secretário da Educação
+**Art. 2º** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 10 de outubro de 1985; 979 da Proclamação da República. n GOVERNADOR José Loureiro Lopes Secretário da Educação
 
 10. / 1085- C VERNO

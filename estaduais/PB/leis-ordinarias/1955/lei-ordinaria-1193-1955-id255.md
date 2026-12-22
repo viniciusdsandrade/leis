@@ -21,7 +21,7 @@ LEI N. 1.193, de 2 de abr11 de 19 55 Extingue a Série Funcional de Enfermeiras 
 
 O Governador do Estado da Paraíba,: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 10** - Fica extinta a Serie Funcional de En fermeiras Obstétricas e criada a carreira de Atendentes Obstetri - cas, do Quadro Permanente do Estado, con a seguinte estrutura: 3 cargos da classe D 5 cargos da classe C 10 cargos da classe B 36 cargos da classe A
+**Art. 1º** - Fica extinta a Serie Funcional de En fermeiras Obstétricas e criada a carreira de Atendentes Obstetri - cas, do Quadro Permanente do Estado, con a seguinte estrutura: 3 cargos da classe D 5 cargos da classe C 10 cargos da classe B 36 cargos da classe A
 
 **Parágrafo único** - As Atendentes Obstétricas se rão lotadas, principalmente, no interior do Estado, à razão de uma, para cada município.
 

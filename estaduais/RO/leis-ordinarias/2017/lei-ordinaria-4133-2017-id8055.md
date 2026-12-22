@@ -14,6 +14,8 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 4.133, de 06 de setembro de 2017
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 Autor~~~~~~~1 D. O. nO .J~o2.J
 
 Assembleia Legislativa do Estado de Rondônia
@@ -24,9 +26,9 @@ Declara de utilidade pública a Associação Voluntário Animal, com sede no Mun
 
 O PRESIDENTE DA ASSEMBLEIA LEGISLATIV A DO ESTADO, \ Faço saber que a Assembleia Legislativa do Estado de Rondônia decretou, e eu, nos termos dos §§ 3° e 7° do artigo 42 da Constituição Estadual, promulgo a seguinte Lei:
 
-Art. 10• Fica declarada de utilidade pública a Associação Voluntário Animal, com sede no Município de Porto Velho.
+Art. 1º• Fica declarada de utilidade pública a Associação Voluntário Animal, com sede no Município de Porto Velho.
 
-Art. 20• Esta Lei entra em vigor na data de sua publicação.
+Art. 2º• Esta Lei entra em vigor na data de sua publicação.
 
 ASSEMBLEIA LEGISLATIV A, 6 de setembro de 2017.
 

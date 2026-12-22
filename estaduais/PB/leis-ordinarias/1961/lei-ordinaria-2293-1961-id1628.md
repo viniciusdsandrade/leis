@@ -19,13 +19,13 @@ GOVÊRNO DA PARAIBA LEl N. 2.293 da 27 de Janeiro de 19 61 Cria o Ginasio Estadu
 
 O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 12** - Fica criado, neste Estado, o Ginásio Estadual de Santa Rita, situado na cidade do mesmo nome.
+**Art. 1º** - Fica criado, neste Estado, o Ginásio Estadual de Santa Rita, situado na cidade do mesmo nome.
 
 Art. 2ª - Fica autorizado o Govêrno do Estado a construir o prédio para sua instalação.
 
 **Art. 3º** - O Govêrno do Estado, através da Secretaria de Educação e Cultura e dos seus órgãos técnicos • providenciará os meios necessários, ( VETADO )... para a sua instalação e funcionamento.
 
-**Art. 42** - Ficam criados treze (13) cargos de Professores Catedráticos, de provimento efetivo, respectivos às cátedras de que são fundadores, padrão "N", e correspon - dentes às cadeiras das diversas séries, devendo o Poder Público fazer as nomeações (VETADO) .
+**Art. 4º** - Ficam criados treze (13) cargos de Professores Catedráticos, de provimento efetivo, respectivos às cátedras de que são fundadores, padrão "N", e correspon - dentes às cadeiras das diversas séries, devendo o Poder Público fazer as nomeações (VETADO) .
 
 **§ 18** - Para o ato da nomeação serão exigidos dos candidatos os requisitos previstos na Lei Orgânica do En sino Secundário.
 
@@ -35,7 +35,7 @@ ILO NO D.O. .. id cy •^61 1m 28 / 1
 
 ao Pessoa e de Campina Grande.
 
-**Art. 58** - O corpo administrativo compor-se-á de um Diretor, cargo em comissão, padrão "O"; de um Secretário, padrão "I"; de um Bibliotecário-Arquivista, padrão "K"; cargos de provimento efetivo. Os demais funcionários, serão aproveitados dos quadros do funcionalismo publico es tadual.
+**Art. 5º** - O corpo administrativo compor-se-á de um Diretor, cargo em comissão, padrão "O"; de um Secretário, padrão "I"; de um Bibliotecário-Arquivista, padrão "K"; cargos de provimento efetivo. Os demais funcionários, serão aproveitados dos quadros do funcionalismo publico es tadual.
 
 **Parágrafo único** - (VETADO)
 
@@ -49,7 +49,7 @@ ao Pessoa e de Campina Grande.
 
 **Art. 7º** - Fica o Govêrno do Estado autorizado a abrir o crédito especial para ocorrer com as despesas decorrentes com a execução da presente Lei.
 
-**Art. 82** - Esta Lei entrará em vigor na data - de sua publicação, revogadas as disposições em contrário. Paláoio do Govêrno do Estado da Paraíba, em
+**Art. 8º** - Esta Lei entrará em vigor na data - de sua publicação, revogadas as disposições em contrário. Paláoio do Govêrno do Estado da Paraíba, em
 
 João Pessoa, 27 de Janeiro de 1961, 73º da Proclamação da Republica. ni temarch prin
 

@@ -23,9 +23,9 @@ Reconhece de Utilidade Pública a Associação de Pais e Amigos dos Excepcionais
 
 O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sancH>no a seguinte l\_ei:
 
-**Art. 19** - Fica reconhecida de Utilidade Pública, a As sociação de Pais e Amigos dos Excepcionais de Patos (APAE), com sede na Cidade de Patos-Pb.
+**Art. 1º** - Fica reconhecida de Utilidade Pública, a As sociação de Pais e Amigos dos Excepcionais de Patos (APAE), com sede na Cidade de Patos-Pb.
 
-**Art. 29** - Esta Lei entrarã em vigor na data de sua publicação, revogadas as disposições em contrário.
+**Art. 2º** - Esta Lei entrarã em vigor na data de sua publicação, revogadas as disposições em contrário.
 
 PALÃCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 17 de janeiro de 1990; 1029 da Proclamação da República.
 

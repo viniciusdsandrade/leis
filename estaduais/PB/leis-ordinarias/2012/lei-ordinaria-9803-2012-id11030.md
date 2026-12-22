@@ -37,7 +37,7 @@ o PRESIDENTE DA ASSEMBLÉIA LEGISLATIVA DO ESTADO DA PARAÍBA Faz saber que a As
 
 **§ 2°** São velculos concessionários de comunicação todos que operam sinais de televisão e de rádio difusão no Estado da Paraíba.
 
-**Art. 30** As Campanhas Permanentes de caráter repressivo de combate às drogas dar-se-ão por meio da Secretaria de Segurança Pública e Defesa Social e da Secretaria de Administração Penitenciária, no combate
+**Art. 3º** As Campanhas Permanentes de caráter repressivo de combate às drogas dar-se-ão por meio da Secretaria de Segurança Pública e Defesa Social e da Secretaria de Administração Penitenciária, no combate
 
 W permanente ao tráfico de entorpecentes, com acompanhamento dos Órgãos de Saúde e Assistência Social do Estado da Paraíba.
 

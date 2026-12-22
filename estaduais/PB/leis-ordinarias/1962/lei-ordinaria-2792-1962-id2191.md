@@ -21,7 +21,7 @@ LEI N.° 2.792 , de 8 de fevereiro de 19 62 Autoriza o Govêrno do Estado a conc
 
 O GOVERNADOR DO ESTADO DA PARAIBA I Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 18** - Fica o Poder Executivo autorizado a con ceder a Dª Alzira Santos de Melo, viúva do ex-sargento da Polí cla Militar do Estado, Manoel Pinto de Melo, uma pensão mensal de 0$ 2.000,00 (dois mil cruzeiros).
+**Art. 1º** - Fica o Poder Executivo autorizado a con ceder a Dª Alzira Santos de Melo, viúva do ex-sargento da Polí cla Militar do Estado, Manoel Pinto de Melo, uma pensão mensal de 0$ 2.000,00 (dois mil cruzeiros).
 
 **Parágrafo único** - O Decreto Executivo que instituir a pensão de que trata êste artigo, dividirá, a metade para a viúva e a outra, em partes iguais, entre os filhos menores, os quais perderão o direito ao benefício ao atingirem a maioridade.
 

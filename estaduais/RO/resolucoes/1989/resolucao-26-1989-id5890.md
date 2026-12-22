@@ -13,6 +13,8 @@ baixado_em: 2026-10-15
 ---
 # Resolução nº 26, de 30 de maio de 1989
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 ESTADO ili" DE ROND6NIA
 
 As s e m h l e i a Legislati\a
@@ -87,7 +89,7 @@ também, quando ne.cessário, ser utilizado o plenário, desde que autoriza
 
 do pelo Presidente, comunicado o Diretor Geral.
 
-Art. 5Q - A Assembléia Legislativa, dentro de suas
+Art. 5º - A Assembléia Legislativa, dentro de suas
 
 possibilidades financeiras, poderá promover a edição de livros cientifi
 
@@ -95,10 +97,10 @@ cos, tecnicos, didáticos e literários, ficando a seleção a critério do
 
 Grupo de Apoio Cultural.
 
-Art. 6Q - Esta Resolução entra em vigor na data de
+Art. 6º - Esta Resolução entra em vigor na data de
 
 sua publicação.
 
-Art. 7Q - Revogam-se as disposições em contrario.
+Art. 7º - Revogam-se as disposições em contrario.
 
 ASSEMBLÉIA (ATIVA, em fO de maio de 1989. I j /, ~\.À)J {1{) I t\.-~\_A.\_{,.\ I , \

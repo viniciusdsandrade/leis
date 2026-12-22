@@ -35,6 +35,6 @@ DO NO D. OFCIAI DE>A DATA En 051 05 / 170
 
 **Art. 2º** - Fica, ainda, o Poder Executivo autorizado a contra ir empréstimos visando a estimular a constituição do Fundo de Financiamento para Água e Esgôtos do Estado da Paraíba (FAE-Pb) bem como a garantí-los na forma estabelecida no art. 19 desta lei.
 
-**Art. 30** - Esta lei entrará em vigor na data de sua publica - ção, revogadas as disposições em contrário. Palácio do Govêro do Estado da paraíba, em João Pessoa, 04
+**Art. 3º** - Esta lei entrará em vigor na data de sua publica - ção, revogadas as disposições em contrário. Palácio do Govêro do Estado da paraíba, em João Pessoa, 04
 
 de 1970; 829 da Proclamação da República. de

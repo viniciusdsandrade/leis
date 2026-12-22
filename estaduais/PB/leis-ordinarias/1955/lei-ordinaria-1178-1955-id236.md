@@ -23,6 +23,6 @@ O Governador do Estado da Paraíba, : Faço saber que o Poder Legislativo decret
 
 **Art. 1°** - É aberto, pela Secretaria de Educa - ção e Saúde, o crédito especial de @ 200.000,00 (duzentos mil cru zeiros), destinado a auxiliar a Orquestra Sinfônica da Paraíba, na execução do programa artístico que delineou para o biênio 1955/56.
 
-**Art. 22** - Esta lei tera a vigência de dois e - xercícios, revogadas as disposições en contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 29 de março de 1955, 679 da Proclamação da República.
+**Art. 2º** - Esta lei tera a vigência de dois e - xercícios, revogadas as disposições en contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 29 de março de 1955, 679 da Proclamação da República.
 
 CASTIES CAL DO COUBADOR, 2-4211,790S

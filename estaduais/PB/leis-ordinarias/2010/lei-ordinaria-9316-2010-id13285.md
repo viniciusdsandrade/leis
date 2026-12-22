@@ -29,7 +29,7 @@ Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
 ### TÍTULO I DAS DISPOSIÇÕES PRELIMINARES
 
-**Art. 10** A Estrutura Organizacional Administrativa, as atribuições das suas unidades e o quadro de cargos de provimento em comissão do Tribunal de Justiça obedecerão ao disposto nesta Lei.
+**Art. 1º** A Estrutura Organizacional Administrativa, as atribuições das suas unidades e o quadro de cargos de provimento em comissão do Tribunal de Justiça obedecerão ao disposto nesta Lei.
 
 #### CAPÍTULO I DA ESTRUTURA ORGANIZACIONAL ADMINISTRATIVA DO TRIBUNAL DE JUSTIÇA
 

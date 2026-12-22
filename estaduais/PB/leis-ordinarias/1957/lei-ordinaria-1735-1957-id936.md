@@ -19,8 +19,8 @@ PEDILADO NO L.O. TESTA LATA :m 15/ 6 / 157 ESTADO DA PARAIBA ASSEMBLEIA LEGISLAT
 
 O Presidente da Assembléia faz saber que o Poder Legig lativo do Estado decreta e promulga a seguinte Leis
 
-**Art. 18** - Fica o Poder Executivo Estadual autorisado a mil conceder uma subvenção anual de € 24.000,00 (vinte e quatro cruzeiros), pagável em parcelas mensais de (i 2.000,00 (dois m11 cruzeiros), à União Beneficente Cultural e Recreativa "15 de Novem bro", desta Capital.
+**Art. 1º** - Fica o Poder Executivo Estadual autorisado a mil conceder uma subvenção anual de € 24.000,00 (vinte e quatro cruzeiros), pagável em parcelas mensais de (i 2.000,00 (dois m11 cruzeiros), à União Beneficente Cultural e Recreativa "15 de Novem bro", desta Capital.
 
-**Art. 28** - 0 Chefe do Poder Executivo Estadual fica igual mente autorizado a abrir o crédito especial, até a importância de € 6.000,00 (seis mil cruzeiros), para ocorrer à despesa desta Lei no vigente exercício, que constará dos futuros orçamentos do Estado, a partir do exercicio de 1957.
+**Art. 2º** - 0 Chefe do Poder Executivo Estadual fica igual mente autorizado a abrir o crédito especial, até a importância de € 6.000,00 (seis mil cruzeiros), para ocorrer à despesa desta Lei no vigente exercício, que constará dos futuros orçamentos do Estado, a partir do exercicio de 1957.
 
-**Art. 30** - A presente lei entrara em vigor na data de sua publicação, revogadas as disposições em contrário. Paço da Assembleia Legislativa do Estado da ParaibaJ2 de Junho de 1957• PRESIDENTE 10 SECRETÁRIO Comens De pris Confia 28 SECRETARIO
+**Art. 3º** - A presente lei entrara em vigor na data de sua publicação, revogadas as disposições em contrário. Paço da Assembleia Legislativa do Estado da ParaibaJ2 de Junho de 1957• PRESIDENTE 10 SECRETÁRIO Comens De pris Confia 28 SECRETARIO

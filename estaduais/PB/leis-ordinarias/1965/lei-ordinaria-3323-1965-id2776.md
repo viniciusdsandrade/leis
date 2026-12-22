@@ -27,14 +27,14 @@ O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e
 
 **Art. 3º** - A Divisão de Ensino Profissional e Economia Do méstica (DEPED) incumbe manter contato direto e permanente com as entidades de ensino profissional e de economia doméstica, estimulando a instalação de no vos cursos, de iniciativa privada, para o fortalecimento da vida familiar daque les elementos integrantes das classes de baixo nível de subsistência.
 
-**Art. 49** - As Divisões ora criadas terão a sua organização
+**Art. 4º** - As Divisões ora criadas terão a sua organização
 
 - 2 - por Secções e Serviços, fixada dentro do esquema estrutural do DSS, medi - ante Decreto do Poder Executivo.
 
-**Art. 59** - Em decorrência dos artigos precedentes, fi - cam criados, no Quadro Permanente do Estado, incluídos na tabela dos isola\_ dos, de provimento efetivo, os seguintes cargos todos lotados no Departamen to de Serviço Social: dois (2) de Diretor de Divisão, símbolo CD-1, dois (2) de Orientador Técnico, nível F-23, e um (1) de Assistente Administrativo, ní vel F-23.
+**Art. 5º** - Em decorrência dos artigos precedentes, fi - cam criados, no Quadro Permanente do Estado, incluídos na tabela dos isola\_ dos, de provimento efetivo, os seguintes cargos todos lotados no Departamen to de Serviço Social: dois (2) de Diretor de Divisão, símbolo CD-1, dois (2) de Orientador Técnico, nível F-23, e um (1) de Assistente Administrativo, ní vel F-23.
 
-**Art. 69** - Os Professores primários, isolados de provi - mento efetivo, da Escola de Pindobal passam a ser classificados no nível F-16.
+**Art. 6º** - Os Professores primários, isolados de provi - mento efetivo, da Escola de Pindobal passam a ser classificados no nível F-16.
 
-**Art. 79** - Para atender ao cumprimento do estabeleci d o nesta Lei, é autorizado o Chefe do Poder Executivo a abrir, pela Secretaria de Saúde e Assistência Social, crédito especial até à importância de ........ Cr$ 4.000. 000 (quatro milhões de cruzeiros).
+**Art. 7º** - Para atender ao cumprimento do estabeleci d o nesta Lei, é autorizado o Chefe do Poder Executivo a abrir, pela Secretaria de Saúde e Assistência Social, crédito especial até à importância de ........ Cr$ 4.000. 000 (quatro milhões de cruzeiros).
 
-**Art. 89** - A presente Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 4 de junho de 1965; ano 779 da Proclamação da República.
+**Art. 8º** - A presente Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 4 de junho de 1965; ano 779 da Proclamação da República.

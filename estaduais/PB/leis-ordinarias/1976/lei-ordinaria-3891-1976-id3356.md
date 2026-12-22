@@ -21,7 +21,7 @@ LEI N.º 3.891 , de 29 de dezembro Cria o Distrito de Con ceição de João Pere
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei :
 
-**Art. 10** - Fica criado o Distrito Administrativo e Ju diciário denominado "Conceição de João Pereira", no Município de Mamanguape com sede no povoado de igual nome, que é elevado à categoria de Vila, e cujos limites são os seguintes:
+**Art. 1º** - Fica criado o Distrito Administrativo e Ju diciário denominado "Conceição de João Pereira", no Município de Mamanguape com sede no povoado de igual nome, que é elevado à categoria de Vila, e cujos limites são os seguintes:
 
 I - Ao Norte, partindo da ponte sobre o rio Camaratu ba na Rodovia BR-101, segue o rio acima até os limites da propriedade Brejinho com a Fazenda Jardim;
 
@@ -31,8 +31,8 @@ III - A Oeste, a partir do marco na estrada Jacaraú propriedade Brejinho, segue
 
 IV - A Leste, partindo da confluência da estrada de Jacaraú com a BR-101, segue por esta Rodovia até alcançar a ponte de concreto armado que cruza o Rio Camaratuba, já referida.
 
-**Art. 29** - E o Poder Executivo autorizado a criar uma Sub-Delegacia de Polícia, com os respectivos suplentes na forma da Lei.
+**Art. 2º** - E o Poder Executivo autorizado a criar uma Sub-Delegacia de Polícia, com os respectivos suplentes na forma da Lei.
 
 - 2 -
 
-**Art. 39** - Esta Lei entrarã em vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Governo do Estado da Paraíba, em João Pessoa, 29 de dezembro de 1976; 889 da Proclamação da República. 2 Beee Set
+**Art. 3º** - Esta Lei entrarã em vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Governo do Estado da Paraíba, em João Pessoa, 29 de dezembro de 1976; 889 da Proclamação da República. 2 Beee Set

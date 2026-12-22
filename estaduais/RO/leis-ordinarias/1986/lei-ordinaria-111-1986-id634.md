@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 111, de 16 de junho de 1986
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 LEI N2 111 DE 16 DE JUNHO DE 1986
 
 Dispõe sobre a fiscalização, pe Ia Assembléia Legislativa, dos atos do Poder Executivo, inclusi ve os da Administração IndiretaT
@@ -21,9 +23,9 @@ Dispõe sobre a fiscalização, pe Ia Assembléia Legislativa, dos atos do Poder
 
 Faço saber que a Assembléia Legislativa decretou, o Go vernador do Estado sancionou e eu promulgo, nos termos do § 22, Artigo 487 da Constituição do Estado, a seguinte Lei:
 
-**Art. 12** - A Assembléia Legislativa do Estado fiscalizará os atos do Poder Executivo, inclusive os da Administração Indireta, obedeci do o processo estabelecido nesta Lei, sem prejuízo da fiscalização exercida com fundamento em outros dispositivos constitucionais.
+**Art. 1º** - A Assembléia Legislativa do Estado fiscalizará os atos do Poder Executivo, inclusive os da Administração Indireta, obedeci do o processo estabelecido nesta Lei, sem prejuízo da fiscalização exercida com fundamento em outros dispositivos constitucionais.
 
-**Art. 22** - A fiscalização será exercida:
+**Art. 2º** - A fiscalização será exercida:
 
 I - quando se tratar de Administração Centraliza da, os atos de gestão administrativa; ~"
 
@@ -31,7 +33,7 @@ II - quanto se tratar de Administração Indireta, que para os efeitos desta Lei
 
 **Parágrafo único** - A fiscalização de que trata esta Lei respeitara os princípios de independência e harmonia entre os Poderes do Estado, será exercida de modo geral e permanente, e poderá ser objeto de iniciativa de qualquer membro da Assembléia Legislativa.
 
-**Art. 32** - As empresas estatais ficam obrigadas a encami nhar a Comissão de Fiscalização e Controle até 30 (trinta) dias antes dã data marcada para a realização da assembléia geral ordinária, os documentos e informações relacionados a seguir: 1 - o relatório da administração sobre os negócios sociais e os principais fatos administrativos do exercício social findo;
+**Art. 3º** - As empresas estatais ficam obrigadas a encami nhar a Comissão de Fiscalização e Controle até 30 (trinta) dias antes dã data marcada para a realização da assembléia geral ordinária, os documentos e informações relacionados a seguir: 1 - o relatório da administração sobre os negócios sociais e os principais fatos administrativos do exercício social findo;
 
 II - copia das demonstrações financeiras acompanha das do respectivo parecer dos auditores independentes, se for o caso; • III - suas políticas e diretrizes, notadamente seus programas de investimento e a forma de captação de recursos para sua conse cuçao; seus projetos de expansão, de modernização e de diversificação, in clusive a criação de subsidiárias, informações sobre o grau de endividamen to da empresa e sobre sua estrutura patrimonial; informações sobre suas põ liticas de pessoal, salarial e de distribuição de resultados; suas politi casde preços e tarifas; suas políticas de importação e exportação; seul projetos de associação com outras empresas, nacionais e estrangeiras; in
 
@@ -47,13 +49,13 @@ VI - indicação das debentures de sua emissão, infor\_ mando suas principais c
 
 VII - indicação do nome dos administradores, suas funções, prazo de mandato, remuneração e participação nos lucros, se for o caso.
 
-**Art. 42** - A Comissão de Fiscalização e Controle emitirá parecer sobre o desempenho das empresas estatais dentro de 30 (trinta) dias a contar do recebimento dos documentos e informações aludidos no arti go 32.
+**Art. 4º** - A Comissão de Fiscalização e Controle emitirá parecer sobre o desempenho das empresas estatais dentro de 30 (trinta) dias a contar do recebimento dos documentos e informações aludidos no arti go 32.
 
-**Art. 52** - As empresas estatais encaminharão ã Comissão de Fiscalização e Controle, a proposta orçamentária anual, antes do início do exercício financeiro seguinte.
+**Art. 5º** - As empresas estatais encaminharão ã Comissão de Fiscalização e Controle, a proposta orçamentária anual, antes do início do exercício financeiro seguinte.
 
-**Art. 62** - A Assembléia Legislativa, por deliberação do Plenário e por iniciativa da Comissão de Fiscalização e Controle, quando julgar conveniente poderá determinar ao Tribunal de Contas que proceda uma auditoria especial em determinada empresa estatal que não apresente os da dos solicitados ou que não venha tendo desempenho considerado satisfató rio, de acordo com o parecer a que se refere o artigo 42 desta Lei.
+**Art. 6º** - A Assembléia Legislativa, por deliberação do Plenário e por iniciativa da Comissão de Fiscalização e Controle, quando julgar conveniente poderá determinar ao Tribunal de Contas que proceda uma auditoria especial em determinada empresa estatal que não apresente os da dos solicitados ou que não venha tendo desempenho considerado satisfató rio, de acordo com o parecer a que se refere o artigo 42 desta Lei.
 
-**Art. 72** - Os diretores das empresas estatais poderão ser convocados pela Assembléia Legislativa ou pela Comissão de Fiscalização e Controle, a fim de:
+**Art. 7º** - Os diretores das empresas estatais poderão ser convocados pela Assembléia Legislativa ou pela Comissão de Fiscalização e Controle, a fim de:
 
 I - prestar contas de sua administração;
 
@@ -69,7 +71,7 @@ VI - demonstrar que os objetivos estatutários estão sendo cumpridos.
 
 Do Órgão Incumbido da Fiscalização
 
-**Art. 82** - Fica instituída, como órgão incumbido de fisca lizaçao, 1 (uma) Comissão Permanente, na Assembléia Legislativa, denomina da Comissão de Fiscalização e Controle.
+**Art. 8º** - Fica instituída, como órgão incumbido de fisca lizaçao, 1 (uma) Comissão Permanente, na Assembléia Legislativa, denomina da Comissão de Fiscalização e Controle.
 
 **§ 12** - Compete a. Mesa da Assembléia Legislativa fixar o número de integrantes da Comissão de Fiscalização e Controle, obedecendo na sua composição, o critério da proporcionalidade partidária.
 
@@ -77,7 +79,7 @@ Do Órgão Incumbido da Fiscalização
 
 Das Atribuições do Órgão Fiscalização
 
-**Art. 92** - Para cumprimento de suas atribuições a Comis sao de Fiscalização e Controle, obedecidos os preceitos constitucionais e na forma regimental, poderá:
+**Art. 9º** - Para cumprimento de suas atribuições a Comis sao de Fiscalização e Controle, obedecidos os preceitos constitucionais e na forma regimental, poderá:
 
 I - solicitar a convocação de Secretários de Esta do a dirigentes de entidade da Administração Indireta;
 

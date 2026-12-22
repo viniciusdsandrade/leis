@@ -21,7 +21,7 @@ LEI N.° 2.772 , de 18 de de 1962 Janeiro Cria no Município de Ibiara, o Dis - 
 
 O GOVERNADOR DO ESTADO DA PARAIBA! Faço saber que o Poder Legislativo, decreta e eu sanciono a seguinte Lei:
 
-**Art. 18** - Fica criado no Município de Ibia- ra, o Distrito Judiciário e Administrativo de Santana de Mangueira, com séde no povoado de igual nome, o qual será elevado à categoria de vila.
+**Art. 1º** - Fica criado no Município de Ibia- ra, o Distrito Judiciário e Administrativo de Santana de Mangueira, com séde no povoado de igual nome, o qual será elevado à categoria de vila.
 
 **Art. 2º** - Os limites da unidade Judicia ria acima instituida serão os mesmos já especificados na lei que o con siderou Distrito Policial.
 

@@ -21,15 +21,15 @@ LEI COMPLEMENTAR N° 47, de 04 de outubro de 1988 Revoga e altera dispositivos d
 
 O Governador do Estado da Paraiba, Faço saber que o Poder Legislativo decreta e eu sancio no a seguinte Lei:
 
-**Art. 19** - Fica revogado o art. 83, da Lei Complementar nº 42, de 16 de dezembro de 1986.
+**Art. 1º** - Fica revogado o art. 83, da Lei Complementar nº 42, de 16 de dezembro de 1986.
 
-**Art. 29** - O art. 21, inciso III, passa a ter a seguinte redação: " Art. 21 - .....
+**Art. 2º** - O art. 21, inciso III, passa a ter a seguinte redação: " Art. 21 - .....
 
 III - 55 Procuradores de 2ª Classe - SEJ-303".
 
-**Art. 39** - Esta Lei entra em vigor na data de sua publi cação.
+**Art. 3º** - Esta Lei entra em vigor na data de sua publi cação.
 
-**Art. 49** - Revogam-se as disposições em contrario. PAIACIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 04 de outubro de 1988; 1008 da Proclamação da Repúblico Ya~ (13) TARCISIO DE MIRANDA BURITY GOVERNADOR Antonio Carlos Escorel de Almeida Secretário da Administração
+**Art. 4º** - Revogam-se as disposições em contrario. PAIACIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 04 de outubro de 1988; 1008 da Proclamação da Repúblico Ya~ (13) TARCISIO DE MIRANDA BURITY GOVERNADOR Antonio Carlos Escorel de Almeida Secretário da Administração
 
 PUBLICADO NO D. OFICIAL DATA -/ 198ąłć
 

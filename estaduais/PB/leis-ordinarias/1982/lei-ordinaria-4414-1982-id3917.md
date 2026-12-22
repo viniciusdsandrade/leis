@@ -19,7 +19,7 @@ GOVERNO DA PARAIBA de 19 82 LEIN.° 4e/14 , de 26 de agosto Concede o Título de
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 12** - Fica concedido o título de cidadão paraibano ao Jornalista Luiz Otávio Amorim Pereira de Civeira, pelos relevantes serviços prestados à comnidade através da comunicação e formação pela imprensa e progranas de radio difusão.
+**Art. 1º** - Fica concedido o título de cidadão paraibano ao Jornalista Luiz Otávio Amorim Pereira de Civeira, pelos relevantes serviços prestados à comnidade através da comunicação e formação pela imprensa e progranas de radio difusão.
 
 **Art. 2º** - Esta Lei entrará en vigor na data de sua publica - ção, revogadas as disposições em contrário PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 26 de agosto de 1982; 948 da Proclanação da República. elis eu a CLÓVIS BEZERRA CAVALCANTI GOVERNADOR OSWALDO TRIGUEIRO DO VALLE SECRETÁRIO DA ADMINISTRAÇÃO GISELDA NAVARRO DUTRA SECRETARIA DA EDUCAÇÃO E CULTURA
 

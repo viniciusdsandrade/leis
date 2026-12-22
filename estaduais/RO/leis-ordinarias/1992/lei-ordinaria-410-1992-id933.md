@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 410, de 16 de junho de 1992
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 G0VERNAD0RIA
 
 LEI N° 410 DE 16 DE JUNHO DE 1992.
@@ -23,7 +25,7 @@ respondentes do Departamento Es\_ tadual de Trânsito-DETRAN/RO, e dá outras pr
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA , faço saber que a Assembléia Legislativa decreta e eu sanciono a se guinte Lei:
 
-Art. 1Q - Fica criado o Quadro de Pessoal Permanente, com as tabelas de Cargos e Salários do Departa mento Estadual de Trânsito-DETRAN/RO constantes nos anexos II e V a esta Lei, cujo preenchimento deverá obedecer as seguintes cond^L ções:
+Art. 1º - Fica criado o Quadro de Pessoal Permanente, com as tabelas de Cargos e Salários do Departa mento Estadual de Trânsito-DETRAN/RO constantes nos anexos II e V a esta Lei, cujo preenchimento deverá obedecer as seguintes cond^L ções:
 
 I - por servidores públicos da Admi. nistração Direta e Indireta, concursados e estatutários já empoj= sados até 31 de dezembro de 1991 por opção; considerados os ocupan tes do Quadro Permanente do Departamento Estadual de Trânsito;
 
@@ -31,19 +33,19 @@ II - por concurso público, convocado com previi ;orização da Assembléia Legi
 
 **Parágrafo único** - Os cargos efetivos do Departamento Estadual de Trânsito-DETRAN/RO, só poderão ser preen chidos através de concurso público ou por opção de funcionário pú blico efetivado, através de concurso público.
 
-Art. 2Q - Ficam criados os cargos em comissão e funções gratificadas com os vencimentos em conformidade
+Art. 2º - Ficam criados os cargos em comissão e funções gratificadas com os vencimentos em conformidade
 
 GOVERNADORIA 02.
 
 com os anexos I, III e IV desta Lei.
 
-Art. 3Q - Fica incorporado ao venci mento, o abono salarial concedido pela Lei nQ 346, de 12 de dezem bro de 1991, no valor de Cr$ 50.000,00 (cinqüenta mil cruzeiros).
+Art. 3º - Fica incorporado ao venci mento, o abono salarial concedido pela Lei nQ 346, de 12 de dezem bro de 1991, no valor de Cr$ 50.000,00 (cinqüenta mil cruzeiros).
 
 **Art. 4°** - As gratificações e os sala rios mencionados nos arts. 1° e 2°, serão reajustados no mesmo pe ríodo e índices da Administração Direta do Estado.
 
-Art. 5Q - As despesas decorrentes da aplicação dessa Lei, correrão â conta da dotação orçamentária pró pria, suplementada, se necessário.
+Art. 5º - As despesas decorrentes da aplicação dessa Lei, correrão â conta da dotação orçamentária pró pria, suplementada, se necessário.
 
-Art. 6Q - Esta Lei entra em vigor na data de sua publicação, retroagindo seus efeitos a partir de IQ de fevereiro de 1992.
+Art. 6º - Esta Lei entra em vigor na data de sua publicação, retroagindo seus efeitos a partir de IQ de fevereiro de 1992.
 
 Art. IQ - Revogam-se as disposições em contrário
 

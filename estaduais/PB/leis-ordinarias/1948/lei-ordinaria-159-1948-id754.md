@@ -21,8 +21,8 @@ LEI N. 159, de 22 de OUTUBRO Abre o crédito especial de $ 6.000,00 para fins qu
 
 O Governador do Estado da Paralba,: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei :
 
-**Art. 18** - Fica aberto o crédito especial de seis m11 cruzeiros (@$ 6.000,00), para pagamento, no corren te exercício, de funções gratificadas do Departamento do Serviço Público, a saber : 2 - GOVERNO DO ESTADO 22 - Departamento do Serviço Público Verba 1 - Pessoal 8090 - Fixa 02 - Funções Gratificadas 3.600,00 1 - Secretário .. • CS 1 - Chefe do Serviço de 2.400,00 - C3 Comunicações as disposições em
+**Art. 1º** - Fica aberto o crédito especial de seis m11 cruzeiros (@$ 6.000,00), para pagamento, no corren te exercício, de funções gratificadas do Departamento do Serviço Público, a saber : 2 - GOVERNO DO ESTADO 22 - Departamento do Serviço Público Verba 1 - Pessoal 8090 - Fixa 02 - Funções Gratificadas 3.600,00 1 - Secretário .. • CS 1 - Chefe do Serviço de 2.400,00 - C3 Comunicações as disposições em
 
-**Art. 20** - Retoram-se ₽10: Prestado da ParaibE. Palacio do outubro de 1948; 600 da Proclamação da João Pessoa, 22 de República. Ores ligueio etna des
+**Art. 2º** - Retoram-se ₽10: Prestado da ParaibE. Palacio do outubro de 1948; 600 da Proclamação da João Pessoa, 22 de República. Ores ligueio etna des
 
 Publicado no diario oficial de 23 de outubro do corrente ano. secretaria do Govêrno, 23 de qutubro de 1948 SECRETÁRIO

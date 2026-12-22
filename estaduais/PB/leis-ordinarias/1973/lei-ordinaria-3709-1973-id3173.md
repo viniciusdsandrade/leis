@@ -21,8 +21,8 @@ LEI N.° 3.709 junho Concede título de cidadão paraiba no e de outras providê
 
 O GOVERNADOR DO ESTADO DA PARAIBAI Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 18** - Fica concedido o título de cidadão paraibano ao Sr. Tenente-Coronel OSANAN LIMA BARROS, Oficial do Exército Brasileiro.
+**Art. 1º** - Fica concedido o título de cidadão paraibano ao Sr. Tenente-Coronel OSANAN LIMA BARROS, Oficial do Exército Brasileiro.
 
-**Art. 22** - A presente Lei entrara em vigor na data de sua publicação, revogadas as disposições en contrário. Palácio do Governo do Estado da Paraíba, em João Pessoa, 13 de junho de 1973; 852 da Proclamação da Repúbli ca.
+**Art. 2º** - A presente Lei entrara em vigor na data de sua publicação, revogadas as disposições en contrário. Palácio do Governo do Estado da Paraíba, em João Pessoa, 13 de junho de 1973; 852 da Proclamação da Repúbli ca.
 
 NO D. ORCHA! LEGIA DATA 1 18 73 in 17,

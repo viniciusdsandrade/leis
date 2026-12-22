@@ -21,8 +21,8 @@ LEI N.° 4.571 de 19 83 dezembro Reconhecendo de Utilida de Pública a Fundaçã
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 10** - Fica reconhecida de utilidade publica a Fun dação Movimento para Vida, fundada em 07 de maio de 1983.
+**Art. 1º** - Fica reconhecida de utilidade publica a Fun dação Movimento para Vida, fundada em 07 de maio de 1983.
 
-**Art. 29** - Esta Lei entrara em vigor na data de sua pu blicação, revogadas as disposições em contrário. PALACIO DO GOVERNO DO ESTADO DA PARAIBA, em João Pessoa, 13 de dezembro de 1983; 950 da Proclamação da República. Marson ket sentin Governador Luiz Silvio Ramalho Secretário do Interior e Justiça
+**Art. 2º** - Esta Lei entrara em vigor na data de sua pu blicação, revogadas as disposições em contrário. PALACIO DO GOVERNO DO ESTADO DA PARAIBA, em João Pessoa, 13 de dezembro de 1983; 950 da Proclamação da República. Marson ket sentin Governador Luiz Silvio Ramalho Secretário do Interior e Justiça
 
 PUBLICADO NO D. OFICIAL DESTA DATA Em /$|/Ø/ 1983 azuleiste

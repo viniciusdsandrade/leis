@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 66, de 07 de dezembro de 1992
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 GOVERNO DO ESTADO DE RONDÔNIA
 
 LEI COMPLEMENTAR NQ 66 , DE 07 DE DEZEMBRO DE 1992
@@ -41,20 +43,20 @@ GOVERNO DO ESTADO DE RONDÔNIA 02
 
 vo, no qual será acrescentada a gratificação de representação do car go em comissão.
 
-Art. 2Q - O artigo 85 da Lei Comple mentar nQ 32, de 16 de janeiro de 1990, passa a vigorar com aseguin te redação, acrescido do parágrafo único:
+Art. 2º - O artigo 85 da Lei Comple mentar nQ 32, de 16 de janeiro de 1990, passa a vigorar com aseguin te redação, acrescido do parágrafo único:
 
 "Art. 85 - Fica instituído o Plano de Carreira para os ocupantes dos cargos que compõem o Grupo Ocupa cional Atividade de Auditoria, Inspeção e Controle e o Grupo Ocupa cional Administrativo, constantes nos anexos III -Be IV-B.
 
 **Parágrafo único** - Os critérios de pro gressão, promoção e ascenção dos servidores do Quadro Permanente de Pessoal serão regulamentados através de Portarias baixadas pelo Pre sidente do Tribunal de Contas, homologadas pelo Conselho Superior de Administração, respeitadas as exigências de escolaridade para cada cargo".
 
-Art. 3Q - Fica suprimida a gratifica ção de localidade devida aos ocupantes dos cargos do Grupo Ocupacio nal Direção e Assessoramento Superior - TC/CDS-100, previstano anexo X da Lei Complementar nQ 32, de 16 de janeiro de 1990.
+Art. 3º - Fica suprimida a gratifica ção de localidade devida aos ocupantes dos cargos do Grupo Ocupacio nal Direção e Assessoramento Superior - TC/CDS-100, previstano anexo X da Lei Complementar nQ 32, de 16 de janeiro de 1990.
 
-Art. 4Q - Fica unificado em 150%
+Art. 4º - Fica unificado em 150%
 
 (cento e cinqüenta por cento) do vencimento base a gratificação de representação devida aos ocupantes dos cargos do Grupo Ocupacional Direção e Assessoramento Superior - TC/CDS -100, prevista no anexo X da Lei Complementar nQ 32, de 16 de janeiro de 1990.
 
-Art. 5Q - Fica acrescida ao anexo X
+Art. 5º - Fica acrescida ao anexo X
 
 da Lei Complementar nQ 32, de 16 de janeiro de 1990, a Gratificação Especial, devida aos funcionários designados para comporem Comissão Permanente de Processo Disciplinar, Comissão Especial de Licitação e aos funcionários lotados na Seção de Compras e Licitação, calcula da no percentual de 50% (cinqüenta por cento) do vencimento base a qual não poderá ser paga cumulativamente pelo exercício de mais de uma função.
 
-Art. 6Q - Os anexos I, II, III, IV , V, VI, VII, VIII e IX da Lei Complementar nQ 32 passam a vigorar com
+Art. 6º - Os anexos I, II, III, IV , V, VI, VII, VIII e IX da Lei Complementar nQ 32 passam a vigorar com

@@ -21,9 +21,9 @@ LEI N. 2.469 de 12 de Outubro de 19 61 Autoriza concessão de subvenção anual 
 
 O Governador do Estado da Paralba: Faço saber que o Poder Legislativo decreta e eu sanci ono a seguinte Lei:
 
-**Art. 18** - E autorizado o Govêrno do Estado a conceder subvenção anual de C$ 12.000,00 (doze mil cruzeiros) ao Iaiú Clu be, de Santa luzia, abrindo para 1880, no corrente exercício, 11 - nanoeiro, na Secretaria de Educação e Cultura, orédito especial - relativo aquela quantia.
+**Art. 1º** - E autorizado o Govêrno do Estado a conceder subvenção anual de C$ 12.000,00 (doze mil cruzeiros) ao Iaiú Clu be, de Santa luzia, abrindo para 1880, no corrente exercício, 11 - nanoeiro, na Secretaria de Educação e Cultura, orédito especial - relativo aquela quantia.
 
-**Art. 28** - O pagamento da mencionada quantia 1á-se-á - mediante prova do registro da pessoa jurídica de direito privado, beneficiada nesta Lei.
+**Art. 2º** - O pagamento da mencionada quantia 1á-se-á - mediante prova do registro da pessoa jurídica de direito privado, beneficiada nesta Lei.
 
 **Art. 3º** - Revogam-se as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 12 de outubro de 1961; 720 da Proolamação da República.
 

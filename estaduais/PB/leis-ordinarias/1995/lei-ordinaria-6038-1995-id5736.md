@@ -27,11 +27,11 @@ Faz denominação de Ginásio de Esportes e dá outras providências.
 
 O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei;
 
-**Art. 10** - Fica denominado de PROFESSORA MARIA DAS DORES BARBOSA, o Ginásio de Esportes da Escola Estadual José Miguel Leão, no Distrito de São José da Mata, de Campina Grande.
+**Art. 1º** - Fica denominado de PROFESSORA MARIA DAS DORES BARBOSA, o Ginásio de Esportes da Escola Estadual José Miguel Leão, no Distrito de São José da Mata, de Campina Grande.
 
-**Art. 20** - Esta Lei entrará em vigor na data de sua publicação.
+**Art. 2º** - Esta Lei entrará em vigor na data de sua publicação.
 
-**Art. 30** - Revogam-se as disposições em contrário.
+**Art. 3º** - Revogam-se as disposições em contrário.
 
 PALÃCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa 08 de maio
 

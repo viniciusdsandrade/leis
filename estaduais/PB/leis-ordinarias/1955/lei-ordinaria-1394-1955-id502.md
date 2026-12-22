@@ -21,8 +21,8 @@ LEI N.1.394, de 23 de dezembro Autoriza a abertura do crédi to especial de @$ 2
 
 O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 12** - Fica o Poder Executivo autorizado a abrir, com vigência para dois exercícios, o crédito especial de duzentos mil cruzeiros (($ 200.000,00), destinado à execução de serviços complementares na Barragem de Marés.
+**Art. 1º** - Fica o Poder Executivo autorizado a abrir, com vigência para dois exercícios, o crédito especial de duzentos mil cruzeiros (($ 200.000,00), destinado à execução de serviços complementares na Barragem de Marés.
 
-**Art. 20** - Revogam-se as disposições em contré rio. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 23 de dezembro de 1955, 678 da Proclamação da Repú - blica• veto Повитоверія
+**Art. 2º** - Revogam-se as disposições em contré rio. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 23 de dezembro de 1955, 678 da Proclamação da Repú - blica• veto Повитоверія
 
 Publicado no DIÁ IO OFICIAL desta data.

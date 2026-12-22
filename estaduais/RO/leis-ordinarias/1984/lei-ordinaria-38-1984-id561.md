@@ -43,7 +43,7 @@ IV - a tomar as medidas necessárias pa ra ajustar o fluxo dos dispêndios ao do
 
 **Art. 5°** pesa - Q.D.D., dos órgãos da Administração Direta, serão publica dos, obrigatoriamente, no Diário Oficial do Estado, até 30 de de zembro de 1984, através de Portaria da Secretaria de Estado do Planejamento e Coordenação Geral. Esta Lei entra em vigor na data
 
-**Art. 69** de sua publicação e seus efeitos a partir de 10 de janeiro de 1985. Revogam-se as disposições em con-
+**Art. 6º** de sua publicação e seus efeitos a partir de 10 de janeiro de 1985. Revogam-se as disposições em con-
 
 **Art. 7°** trário. de dezembro de 1984. Á Porto Velho, JORGE TERRA DE UIVEIRA Governador JANILENE VASCONCELOS - DE MELO Secretária de Planejamento
 

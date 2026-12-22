@@ -21,11 +21,11 @@ LEI N. 161 de 25 de OUTUBRO de 1948 Autoriza a abertura do credtto de ($ 1.000.0
 
 O Governador do Estado da Paraíba; Faço saber que o Poder Legislativo decreta e' eu sanciono a seguinte Lei :
 
-**Art. 12** - Fica o Govêrno do Estado autorizado a abrir o crédito de um milhão de cruzeiros (@$ ........ 1.000.000,00) para aquisição de cultivadores destinados ao fomento da agricultura.
+**Art. 1º** - Fica o Govêrno do Estado autorizado a abrir o crédito de um milhão de cruzeiros (@$ ........ 1.000.000,00) para aquisição de cultivadores destinados ao fomento da agricultura.
 
 **Parágrafo único** - Os cultivadores serão em - prestados aos agricultures pobres, por intermédio dos Postos Agrícolas e outras Repartições competentes.
 
-**Art. 22** - A aquisição dos cultivadores de que trata o artigo 1l poderá ser feita em um ou dois orçamen - tos, a critério do Poder Executívo.
+**Art. 2º** - A aquisição dos cultivadores de que trata o artigo 1l poderá ser feita em um ou dois orçamen - tos, a critério do Poder Executívo.
 
 **Art. 3º** - Revogam-se as disposições em contrá rio. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 25 de outubro de 1948; 608 da Proclamação da República. mini a lui Ine Faustin O de CCT
 

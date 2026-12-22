@@ -21,11 +21,11 @@ LEI N. 2.392 de 11 de Autoriza o Govêrno do Estado a elevar para G$ 3.000,00 a 
 
 O Governador do Estado da Paralba: Faço saber que o Poder Legislativo deoreta e eu san - ciono a seguinte Lei:
 
-**Art. 12** - Fica o Govêrno do Estado autorizado a ele - var para a$ 3.000,00 (três mil cruzeiros) mensais, a pensão con- oedida a Dª Elvira de Araújo, viúva do ex-servidor do Estado, Se bastião de Araújo.
+**Art. 1º** - Fica o Govêrno do Estado autorizado a ele - var para a$ 3.000,00 (três mil cruzeiros) mensais, a pensão con- oedida a Dª Elvira de Araújo, viúva do ex-servidor do Estado, Se bastião de Araújo.
 
 Art. 2ª - Para o cumprimento da presente Lei no cor - rente exercício, fica, igualmente, o Govêrno do Estado autorizado a abrir o crédito especial necessário.
 
-**Art. 38** - .... (VETADO) Palácio do Govêrno do Estado da Paraíba, em João Pes- 728 da Proclamação da Republica. soa, 11 de outubro de 1961;
+**Art. 3º** - .... (VETADO) Palácio do Govêrno do Estado da Paraíba, em João Pes- 728 da Proclamação da Republica. soa, 11 de outubro de 1961;
 
 PUBLICADO NO D.O. LESTA DATA 1m / 3/ 10 / 1961
 

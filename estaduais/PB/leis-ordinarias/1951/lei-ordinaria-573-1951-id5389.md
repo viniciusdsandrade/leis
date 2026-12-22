@@ -21,9 +21,9 @@ LEI N. 573 de 11 de outubro de 19 51 Abre o crédito especial de .. ¡ 500 000,0
 
 O Governador do Estado da Paralba, Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 19** - Fica o Executivo autorizado a abrir o crédito especial de " 300 000,00 (trezentos mil cruzei ros) destinado ao pagamento de salários de técnicos contratados por exigência do planejamento administrativo previsto no art. Ill, da Constituição do Estado, e para a administração de serviços que exigem profissionais especializados.
+**Art. 1º** - Fica o Executivo autorizado a abrir o crédito especial de " 300 000,00 (trezentos mil cruzei ros) destinado ao pagamento de salários de técnicos contratados por exigência do planejamento administrativo previsto no art. Ill, da Constituição do Estado, e para a administração de serviços que exigem profissionais especializados.
 
-**Art. 22** - 0 crédito aberto pela presente
+**Art. 2º** - 0 crédito aberto pela presente
 
 Lei terá a vigência de três exercícios, revogadas as disposições em contrário. Palácio do Govêrno do Istado da Paraíba, em João Pessoa, 11 de outubro de 1951; 630 da Proclamação da Re pública.
 

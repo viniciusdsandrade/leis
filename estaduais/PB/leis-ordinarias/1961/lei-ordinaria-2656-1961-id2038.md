@@ -27,7 +27,7 @@ o Governador do Estado da Pararba: Faço saber que o Poder Legislativo decreta e
 
 tiva e Judiciária do Estsdo - fica elevado à categoria de município ( ••• VETADO) o atual distrito de Jurú, oom séde na vila de igual nome, erigida em cidade.
 
-Art. 2Q - Ficam criados:
+Art. 2º - Ficam criados:
 
 I - em o novo município:
 
@@ -41,7 +41,7 @@ II - ... (VETADO)
 
 Paragrafo únioo - ••• (VETADO)
 
-Art. 3Q - O Govêrno do Estado provir.enoiará a oons t ruçao, ou aqUiSição, por oompra, na sédo do ,IOVO munio!pio,de
+Art. 3º - O Govêrno do Estado provir.enoiará a oons t ruçao, ou aqUiSição, por oompra, na sédo do ,IOVO munio!pio,de
 
 edifíoios oondignos para instalação do Pôsto ~o Higiene, Comi~ sariado de Políoia, ( ••• VETADO), Cadeia pública, ( ••• VETADO)no
 

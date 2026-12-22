@@ -25,4 +25,4 @@ O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta 
 
 **Art. 2º** - Fica igualmente o Govêrno do Estado autorizado a abrir o credito especial de 0$ 21,000,00 (vinte e um mil cruzeiros) para pagamento da elevação concedida pa presente lei.
 
-**Art. 39** - Esta Lei entrará em vigor na data de sua publicação, revo gadas as disposições em contrario. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 8 de no- rembrode 19611 72º da Proclamação da República, e els.
+**Art. 3º** - Esta Lei entrará em vigor na data de sua publicação, revo gadas as disposições em contrario. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 8 de no- rembrode 19611 72º da Proclamação da República, e els.

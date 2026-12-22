@@ -29,7 +29,7 @@ O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta 
 
 Parágrafo Único - A denominação de que trata o Artigo anterior, dar-se-á em homenagem ao Frade Capuchinho que dedicou toda sua vida prestando relevantes serviços a causa religiosa.
 
-**Art. 20** - Esta Lei entra em vigor na data de sua publicação.
+**Art. 2º** - Esta Lei entra em vigor na data de sua publicação.
 
 Art. 3" - Revogam-se as disposições em contrário.
 

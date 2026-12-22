@@ -37,7 +37,7 @@ Art. 4, - Para chefia da Secção ora criada será designa do um funcionario int
 
 **Art. 5º** - Os serviços da Secção criada pelo presente de creto-lei, serão executados por funcionários do quadro Único do Estado, e por extranumerários-diaristas, admitidos para as funções de coletor de dados estatísticos.
 
-**Art. 60** - Para ocorrer às despesas com o presente decreto-lei, no corrente exercicio, fica aberto à secretaria do Inte Segurança Pública o crédito especial de 2:100$000 ( dois contos e cem mil réis ).
+**Art. 6º** - Para ocorrer às despesas com o presente decreto-lei, no corrente exercicio, fica aberto à secretaria do Inte Segurança Pública o crédito especial de 2:100$000 ( dois contos e cem mil réis ).
 
 **Art. 7º** - Este decreto-lei entrará em vigor em 1º de novembro dêste ano.
 

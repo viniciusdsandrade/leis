@@ -21,7 +21,7 @@ LEI N.° 3.002 , de 10 de de 1963 Abril Autoriza o Poder Execu tivo a abrir cré
 
 O GOVERNADOR DO ESTADO DA PARAIBAI Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei :
 
-**Art. 19** - Fica o Poder Executivo autorizado a abrir um crédi to especial de Cr$ 1.000.000, 00 (hum milhão de cruzeiros) através da Secreta - ria de Viação e Obras Públicas, para atender a reconstrução do Hotel de Estânci a Hidro-Mineral, Brejo das Freiras, situado no Município de Antenor Navarro , dêste Estado.
+**Art. 1º** - Fica o Poder Executivo autorizado a abrir um crédi to especial de Cr$ 1.000.000, 00 (hum milhão de cruzeiros) através da Secreta - ria de Viação e Obras Públicas, para atender a reconstrução do Hotel de Estânci a Hidro-Mineral, Brejo das Freiras, situado no Município de Antenor Navarro , dêste Estado.
 
 **Art. 2º** - Esta Lei entrará em vigor na data de sua publica - ção, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 10 de Abril de 1963; 75? da Proclamação da República edra номи
 

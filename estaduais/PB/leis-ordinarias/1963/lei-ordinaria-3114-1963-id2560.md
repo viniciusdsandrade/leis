@@ -21,10 +21,10 @@ LEI N.° 3.114 , de 27 de novembro de 19 63 Autoriza a criaçao da Coleto ria Es
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 19** - Fica o Poder Executivo autorizado a criar a Coletoria Estadual do hunicípio de Jacaraú, com séde na cidade de igual nome.
+**Art. 1º** - Fica o Poder Executivo autorizado a criar a Coletoria Estadual do hunicípio de Jacaraú, com séde na cidade de igual nome.
 
-**Art. 22** - É o Poder Executivo autorizado a abrir o Crédito Especial na quantia de 0) 1.000.000,00 (hum milhão de cru - zeiros), destinado à efetivação da nedida, contando para isso, os recursos obtidos com o excesso de arrecadação, que se vem verifi - cando anualmente.
+**Art. 2º** - É o Poder Executivo autorizado a abrir o Crédito Especial na quantia de 0) 1.000.000,00 (hum milhão de cru - zeiros), destinado à efetivação da nedida, contando para isso, os recursos obtidos com o excesso de arrecadação, que se vem verifi - cando anualmente.
 
-**Art. 38** - Ista Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pes soa, 27 de iovembro de 1963; 758/da Proclamação da República. cesar delle
+**Art. 3º** - Ista Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pes soa, 27 de iovembro de 1963; 758/da Proclamação da República. cesar delle
 
 PUBUCADO STA DEST = 63 28.11

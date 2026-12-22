@@ -37,7 +37,7 @@ Publicado Diàdo Oficial D~TA LJATA {!;0, f,'m ' .... -.......... O /~A -· ·--
 
 **Art. 4º** - Fica a COMPANHIA PARAIBANA DE GÁS - PB GÁS, autorizada a conceder o uso da área de terra ora concedida à Empresa empreendedora da UNIDADE TERMOELÉTRICA DA PARAÍBA - UTE/PB.
 
-**Art. 50** - Esta Lei entrará em vigor na data de sua publicação.
+**Art. 5º** - Esta Lei entrará em vigor na data de sua publicação.
 
 **Art. 6º** - Revogam-se as disposições em contrário.
 

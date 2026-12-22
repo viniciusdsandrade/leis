@@ -21,7 +21,7 @@ LEI N.º? 374, de 23 de Setembro de 1957. Aumenta subvenção e dá outras provi
 
 O Governador do Estado da Paralba: Fago saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 18** - Fica clevada para Ce) 36.000,20 (trinta e seis mil cruzeiros), a subvenção anual concedida à Sociedade de São Vicente de Paulo, de Guarabira, neste Estado.
+**Art. 1º** - Fica clevada para Ce) 36.000,20 (trinta e seis mil cruzeiros), a subvenção anual concedida à Sociedade de São Vicente de Paulo, de Guarabira, neste Estado.
 
 **Art. 2º** - Fica o Poder Executivo autorizado a abrir, no corrente exercício, o crédito necessário ao lagamento do encargo elevado no artigo anterior.
 

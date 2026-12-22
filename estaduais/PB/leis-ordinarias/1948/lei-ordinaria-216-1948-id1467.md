@@ -21,10 +21,10 @@ LEI N° 216, DE 19 DE NOVEMBRO DE 1948 Restaura denominação.
 
 O Presidente da Assembléia faz saber que o Poder Legislativo do Estado decreta e promulga a seguinte Lei:
 
-**Art. 18** - A atual vila de Itacambá, do município de Catolé do Rocha, voltará à sua antiza denominação de Jericó.
+**Art. 1º** - A atual vila de Itacambá, do município de Catolé do Rocha, voltará à sua antiza denominação de Jericó.
 
-**Art. 28** - A presente Lei entrará em vigor a par- t'r de 18 de Janeiro de 1949•
+**Art. 2º** - A presente Lei entrará em vigor a par- t'r de 18 de Janeiro de 1949•
 
-**Art. 38** - Revogam-se as disposições em contrário. Paço da Assembléia Legislativa do Estado da Pa - raiba, em 19 de Novembro de 1948. Hario didinolanty PRESIDENTE Jost Foreme Frentez 18 SECRETA R1 Clavinzusa buraleateti 20 SECRETÁRIO
+**Art. 3º** - Revogam-se as disposições em contrário. Paço da Assembléia Legislativa do Estado da Pa - raiba, em 19 de Novembro de 1948. Hario didinolanty PRESIDENTE Jost Foreme Frentez 18 SECRETA R1 Clavinzusa buraleateti 20 SECRETÁRIO
 
 Publieada no DIÁRIO OFICIAL de 23 de novembro corrente. 1948. - 1ª Secretário

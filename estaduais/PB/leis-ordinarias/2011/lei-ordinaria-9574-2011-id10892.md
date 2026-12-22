@@ -23,7 +23,7 @@ Obriga as empresas permissionárias e/ou concessionárias do transporte intermun
 
 O PRESIDENTE DA ASSEMBLÉIA LEGISLATIVA DO ESTADO DA PARAÍBA Faz saber que a Assembléia Legislativa decreta, e eu, em razão da sanção tácita, nos termos do § 3° c/c o § 7° do art. 65, da Constituição Estadual, Promulgo a seguinte Lei:
 
-**Art. 10** As empresas concessionárias do transporte coletivo por intennédio de ônibus municipal e intennunicipal, ficam obrigadas a instalar no minimo 3 (três) recipientes coletores de lixo no interior dos coletivos, acompanhadas de mensagens educativas com a conscientização do usuário sobre a preservação ambiental e acerca da infração de jogar lixo nas rodovias e estradas.
+**Art. 1º** As empresas concessionárias do transporte coletivo por intennédio de ônibus municipal e intennunicipal, ficam obrigadas a instalar no minimo 3 (três) recipientes coletores de lixo no interior dos coletivos, acompanhadas de mensagens educativas com a conscientização do usuário sobre a preservação ambiental e acerca da infração de jogar lixo nas rodovias e estradas.
 
 Art. 2" O descumprimento desta Lei acarretará em multa de R$ 100,00 (cem reais), por coletivo.
 

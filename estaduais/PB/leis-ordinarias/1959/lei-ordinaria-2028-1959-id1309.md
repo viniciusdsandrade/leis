@@ -25,7 +25,7 @@ O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta 
 
 **Art. 2º** - É concedida ao SAIMA uma subvenção anual de Cr$ 120.000,00 (cento e vinte mil cruzeiros), pagável em parcelas duodecimais, no fim de cada mês, por intermédio da Coletoria Estadual de Cajazeiras.
 
-**Art. 38** - O produto da presente subvenção não poderá ter outra aplicação senão a prevista nos Estatutos do SAIMA. A infração desta condição e a dissolução do SAIMA, seja qual fôr a cir cunstância em que ela se processar, implicarão, numa e outra, no cancelamento automático dos benefícios desta Lei.
+**Art. 3º** - O produto da presente subvenção não poderá ter outra aplicação senão a prevista nos Estatutos do SAIMA. A infração desta condição e a dissolução do SAIMA, seja qual fôr a cir cunstância em que ela se processar, implicarão, numa e outra, no cancelamento automático dos benefícios desta Lei.
 
 Art. 4ª - O Govêrno do Estado reserva-se o direito de fiscalizar a aplicação do produto desta subvenção, fiscalização es ta que será exercida pelo Coletor da Coletoria Estadual de Cajazei ras.
 

@@ -29,7 +29,7 @@ O GOVERNADOR DO ESTADO DA PARAÍBA:
 
 Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 10** Ficam os bancos e instituições financeiras congêneres instalados no Estado da Paraíba obrigados a instalarem e oferecerem banheiros sanitários para uso coletivo dos seus clientes em atendimento.
+**Art. 1º** Ficam os bancos e instituições financeiras congêneres instalados no Estado da Paraíba obrigados a instalarem e oferecerem banheiros sanitários para uso coletivo dos seus clientes em atendimento.
 
 **Parágrafo único.** Deverão ser disponibilizados banheiros sanitários distintos para homens e para mulheres, ambos devidamente adaptados para portadores de necessidades especiais.
 

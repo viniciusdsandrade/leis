@@ -23,9 +23,9 @@ Transforma órgão da Estrutura Organizacional Básica da Procuradoria Geral do 
 
 O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e cu sanc10no a seguinte Lei:
 
-**Art. 10** - Fica transformada em Procuradoria Especializada de Processos Judiciais, a Procuradoria Especializada junto ao Tribunal de Contas, prevista no art. so, item 4, da Lei Complementar no 42, de 16 de dezembro de 1986.
+**Art. 1º** - Fica transformada em Procuradoria Especializada de Processos Judiciais, a Procuradoria Especializada junto ao Tribunal de Contas, prevista no art. so, item 4, da Lei Complementar no 42, de 16 de dezembro de 1986.
 
-**Art. 20** - O Poder Executivo fará por Decreto a adequação necessária do Regulamento da Procuradoria Geral do Estado, ao disposto nesta Lei.
+**Art. 2º** - O Poder Executivo fará por Decreto a adequação necessária do Regulamento da Procuradoria Geral do Estado, ao disposto nesta Lei.
 
 Art. ·. 30 - Esta Lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
 

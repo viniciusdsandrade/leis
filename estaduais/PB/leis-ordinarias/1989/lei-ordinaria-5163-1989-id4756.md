@@ -27,7 +27,7 @@ Retifica limites no Distrito de são José de Pilar, e dá outras ' providência
 
 O Presidente da Assembléia Legislativa promulga, nos termos do Art. 66, § 3º, da Constituição Federal e 35, § 22 da Constituição Estadual, a Lei n2 5.163, de 09 de agosto de 1989.
 
-**Art. 12** - A Lei nº 4.939, de 14 de julho de 1987 , passa a ter a seguinte redação:
+**Art. 1º** - A Lei nº 4.939, de 14 de julho de 1987 , passa a ter a seguinte redação:
 
 - d/ a leste, começando no marco nR 06 de Itabaian a à ' margem sul da localidade denominada de Lagoa Dant as, na Fazenda são Sebastião, dai prossegue por um alinh amento reto até atingir o pico do Serrote Maracaipe, na Fazenda do mesmo nome; deste ponto segue até encontrar o Rio Paraíba; em todo esse percurso, limitando-se com o município de Itabaiana; ao encontrar o Rio Para íba segue pelo seu leito ate• em fren te a resid enciA a do Sr. Vald emar Mati as de Souz a na Faze nda Jaca ré; deste ponto segu e em um alinh amen to reto , inclu indo -se sua A resideneia para o Dist rito ora criad o dai pros segu e em outro alinhamento reto até o sítio Cipoal; deste pont o em outro alinhamento reto cruzando o Riacho Mogeiro proas~ gue ate• enco ntrar a arvo • • re conhecida por Jatoba onde forma-se a bifurcação que dá acesso ao Distrito de São • Jose de Pilar a cidade de Pilar e, ao povoado de Curima • dest e tau; pont o segu e pela estra da mun icipa l rumo ao povo ado Curi mata u• ate• enco ntrar um mata -bur ro, divisa
 

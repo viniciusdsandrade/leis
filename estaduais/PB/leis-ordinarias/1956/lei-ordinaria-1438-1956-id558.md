@@ -19,6 +19,6 @@ ESTADO DA PARAÍBA ASSEMBLEIA LEGISLATIVA João Pessoa, P. B. IRI N° 1.438, DE 
 
 O Presidente da Assembléla faz saber que o Poder Logia lativo do Estado decreta e promulga a seguinte Leis
 
-**Art. 18** - Fica o Govêrno do Estado autorizado a cones- der ao Ginásio Virgínia, da cidade de Santa fita, um auxilio na 1m- portância de @ 200.000,00 (duzentos m11 cruzeiros), destinado à cog trução e instalação désse estabelecinento de ensino médio.
+**Art. 1º** - Fica o Govêrno do Estado autorizado a cones- der ao Ginásio Virgínia, da cidade de Santa fita, um auxilio na 1m- portância de @ 200.000,00 (duzentos m11 cruzeiros), destinado à cog trução e instalação désse estabelecinento de ensino médio.
 
-**Art. 28** - Fica o Poder Executivo autorimado & abrir • necessário crédito, revogadas as disposições em contrário. Paço da Assembléia Legislativa do Estado da Paraíba 29 de Fevereiro de 1956. carin termanda da PRESIDENUS baro bast SECRETÁRIO • animando di 28 SECRETÁRIO TENTSIC DE 3-'APO 1956), (PETITCADA TO DIRA DE PORTO
+**Art. 2º** - Fica o Poder Executivo autorimado & abrir • necessário crédito, revogadas as disposições em contrário. Paço da Assembléia Legislativa do Estado da Paraíba 29 de Fevereiro de 1956. carin termanda da PRESIDENUS baro bast SECRETÁRIO • animando di 28 SECRETÁRIO TENTSIC DE 3-'APO 1956), (PETITCADA TO DIRA DE PORTO

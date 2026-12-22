@@ -23,7 +23,7 @@ O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e
 
 **Art. 1º** - O Orçamento Geral do Estado para o Exercício Financeiro de 1981, discriminado nos Anexos I, II e III, desta Lei, estima a Receita e Fixa a Despesa em CR$ 25.410.218,000 (vinte e cinco bi lhões, quatrocentos e dez milhões, duzentos e dezoito mil cruzeiros).
 
-**Art. 28** - A RECEITA discriminada no Anexo I será reali zada mediante a arrecadação dos tributos e outras receitas correntes e de capital, na forma da legislação em vigor, com o seguinte desdobramento: 1. RECEITAS DO TESOURO 14.959.229 1.1. - Receitas Correntes 13.034.589 1.1.1 - Receita Tributária 7.115.200 1.1.2 - Receita Patrimonial 4.200 1.1.3 - Receita Industrial
+**Art. 2º** - A RECEITA discriminada no Anexo I será reali zada mediante a arrecadação dos tributos e outras receitas correntes e de capital, na forma da legislação em vigor, com o seguinte desdobramento: 1. RECEITAS DO TESOURO 14.959.229 1.1. - Receitas Correntes 13.034.589 1.1.1 - Receita Tributária 7.115.200 1.1.2 - Receita Patrimonial 4.200 1.1.3 - Receita Industrial
 
 1.1.4 - Transferências Corren- 5.672.889 tes . 1.1.5 - Receitas Diversas 242.000 1.2 - Receitas de Capital 1.924.640 Vz
 

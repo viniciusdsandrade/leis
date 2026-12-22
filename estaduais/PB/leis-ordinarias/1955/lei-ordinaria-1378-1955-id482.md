@@ -21,7 +21,7 @@ LEI N. 1.378, de 15 de dezembro de 1955 Autoriza a abertura de cré dito para o 
 
 O Governador do Estado da Paralba: Faço saber que o Poder legislativo. decreta e eu sanciono a seguinte Lei:
 
-**Art. 12** - Fica o Poder Executivo autorizado a abrir o crédito especial de ($ 50.000,00 (cinquenta mil cruzeiros), destinado às despesas com a comemoração do Natal dos Pobres, no corrente ano.
+**Art. 1º** - Fica o Poder Executivo autorizado a abrir o crédito especial de ($ 50.000,00 (cinquenta mil cruzeiros), destinado às despesas com a comemoração do Natal dos Pobres, no corrente ano.
 
 **Art. 2°** - Regogam-se as disposições em contrá rio. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 15 de dezembro de 1955, 670 da Proclanação da República.
 

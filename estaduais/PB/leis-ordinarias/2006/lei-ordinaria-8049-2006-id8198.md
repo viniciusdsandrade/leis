@@ -23,7 +23,7 @@ Concede Título de Cidadão Paraibano ao Senhor Walter da Silva Filho e dá outr
 
 o GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 10** Fica concedido o Titulo de Cidadão Paraibano ao Senhor Walter da Silva Filho, pelos relevantes serviços prestados ao Estado.
+**Art. 1º** Fica concedido o Titulo de Cidadão Paraibano ao Senhor Walter da Silva Filho, pelos relevantes serviços prestados ao Estado.
 
 **Art. 2°** Esta Lei entra em vigor na data de sua publicação.
 

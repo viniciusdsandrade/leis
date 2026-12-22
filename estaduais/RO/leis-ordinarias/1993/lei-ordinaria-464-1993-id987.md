@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 464, de 22 de janeiro de 1993
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 V
 
 ESTADO DE RONDÔNIA ASSEMBLÉIA LEGISLATIVA
@@ -25,13 +27,13 @@ O PRESIDENTE DA ASSEMBLÉIA LEGISLATIVA DO ESTADO DE RONDÔNIA,
 
 Faço saber que a Assembléia Legislativa do Estado de Rondônia decretou, o Governador do Estado de Rondônia saneio nou, e eu, Silvernani Santos, Presidente da Assembléia, nos ter mos dos §§ 3° e 7° do Art. 42 da Constituição Estadual, promulgo a seguinte Lei:
 
-Art. 1Q - Fica o Poder Executivo autorizado a con ceder reajustes aos servidores da Administração Direta e Indire ta, Autarquias e Fundações, nos meses de janeiro e fevereiro de 1993, ã razão de 50% (cinqüenta por cento), do índice concedido sobre o salário mínimo.
+Art. 1º - Fica o Poder Executivo autorizado a con ceder reajustes aos servidores da Administração Direta e Indire ta, Autarquias e Fundações, nos meses de janeiro e fevereiro de 1993, ã razão de 50% (cinqüenta por cento), do índice concedido sobre o salário mínimo.
 
 §10-0 reajuste de que trata o "caput" deste ar tigo, será aplicado sobre as tabelas do Plano de Cargos e Sala. rios.
 
 § 2Q - 0 percentual de 50% (cinqüenta por cento), será dividido em duas parcelas, nos meses de janeiro e fevereiro de 1993, não cumulativas.
 
-Art. 3Q - Esta Lei entra em vigor na data de sua publicação.
+Art. 3º - Esta Lei entra em vigor na data de sua publicação.
 
 **Art. 4°** - Revogam-se as disposições em contrário.
 

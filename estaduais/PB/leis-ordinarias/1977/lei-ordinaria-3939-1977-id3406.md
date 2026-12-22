@@ -21,9 +21,9 @@ LEI N. 3.939 , de 24 de novembro de 19 77 Autoriza o Chefe do Executi vo a conce
 
 O GOVERNADOR DO ESTADO DA PARAIBA I Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 18** - Fica o Chefe do Executivo autorizado a\_ga - rantir, junto ao BANCO DO NORDESTE DO BRASIL S/A (BNB), operação de crédito até o montante de US$ 8.000.000,00 (oito milhões de dólares norte-americanos), por prazo não superior a 10 (dez) anos, juros não superiores a 12% (doze por cento) ao ano, e demais condições estabelecidas pelo BNB.
+**Art. 1º** - Fica o Chefe do Executivo autorizado a\_ga - rantir, junto ao BANCO DO NORDESTE DO BRASIL S/A (BNB), operação de crédito até o montante de US$ 8.000.000,00 (oito milhões de dólares norte-americanos), por prazo não superior a 10 (dez) anos, juros não superiores a 12% (doze por cento) ao ano, e demais condições estabelecidas pelo BNB.
 
-**Art. 28** - Os recursos oriundos da operação de crédito a que se refere o Artigo Primeiro serão aplicados na construção das rodovias PB-325: BR-230 (Pombal)-Jericó-Catolé do Rocha-Div/RN e PB- -400: Cajazeiras-Conceição.
+**Art. 2º** - Os recursos oriundos da operação de crédito a que se refere o Artigo Primeiro serão aplicados na construção das rodovias PB-325: BR-230 (Pombal)-Jericó-Catolé do Rocha-Div/RN e PB- -400: Cajazeiras-Conceição.
 
 **Art. 39** - Em garantia do financiamento, o Estado cede ra ao BANCO DO NORDESTE DO BRASIL S/A parcelas das quotas do Imposto sobre Circulação de Mercadorias (ICM), do Fundo Rodoviário Nacional (FRN), as quais ficarão vinculadas à operação de crédito em montan - tes anuais necessários para amortizar as prestações do principal e os acessórios da dívida, na forma da legislação em vigor.
 
@@ -59,7 +59,7 @@ Parágrafo Único - Excetuam-se das condições deste artigo os casos de retroat
 
 4.
 
-**Art. 78** - O direito ao soldo cessa na data em que o policial-militar for desligado da ativa da Polícia Militar, por: 1 - Licenciamento ou demissão 2 - Exclusão a bem da disciplina, expulsão, ou perda do posto ou graduação; 3 - Transferência para a reserva remunerada ou reforma; 4 - Falecimento.
+**Art. 7º** - O direito ao soldo cessa na data em que o policial-militar for desligado da ativa da Polícia Militar, por: 1 - Licenciamento ou demissão 2 - Exclusão a bem da disciplina, expulsão, ou perda do posto ou graduação; 3 - Transferência para a reserva remunerada ou reforma; 4 - Falecimento.
 
 **Art. 8°** - O policial-militar, considerado desaparecido ou extraviado em caso de calamidade pública, no desempenho de qualquer serviço ou operação policial-militar, terá o soldo pago aos que teriam direito à pensão respectiva.
 

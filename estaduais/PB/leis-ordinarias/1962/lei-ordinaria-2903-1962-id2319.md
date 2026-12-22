@@ -21,10 +21,10 @@ LEI N.° 2.903 , de 9 de Autoriza o Poder Execu tivo a construir um Pôsto de Hi
 
 O GOVERNADOR DO ESTADO DA PARAIBA I Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 12** - Fica o Poder Executivo autorizado a construir um prédio destinado à instalação do Pôsto de Higiene, na cidade de Santa Helena.
+**Art. 1º** - Fica o Poder Executivo autorizado a construir um prédio destinado à instalação do Pôsto de Higiene, na cidade de Santa Helena.
 
-**Art. 20** - Para ocorrer às despesas decorrente s desta Lei, fica o Govêro do Estado autorizado a abrir o crédi to especial, pela Secretaria da Viação e Obras Públicas, até a importância de ( 1.000.000,00 (hum milhão de cruzeiros), no corrente exercício.
+**Art. 2º** - Para ocorrer às despesas decorrente s desta Lei, fica o Govêro do Estado autorizado a abrir o crédi to especial, pela Secretaria da Viação e Obras Públicas, até a importância de ( 1.000.000,00 (hum milhão de cruzeiros), no corrente exercício.
 
-**Art. 30** - Revogadas as disposições em contrário, esta lei entrará em vigor na data de sua publicação. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 9 de Agôsto de 1962, 74º da Proclamação da República.
+**Art. 3º** - Revogadas as disposições em contrário, esta lei entrará em vigor na data de sua publicação. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 9 de Agôsto de 1962, 74º da Proclamação da República.
 
 PUBLICADO NO D. OFICIAL DESTA DATA 8 / 1>< 2

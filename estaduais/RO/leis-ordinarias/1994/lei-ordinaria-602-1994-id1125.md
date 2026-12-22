@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 602, de 29 de dezembro de 1994
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 LEI NQ 602 , DE 29 DE DEZEMBRO DE 1994
 
 Altera dispositivos da Lei nQ 550, de 13 de janeiro de 1994, que dis põe sobre o Plano Plurianual do Estado de Rondônia 1994/95, e dá outras providências.
@@ -33,15 +35,15 @@ a) - anexo I: órgãos executores e diretri\_ zes que disciplinam e orientam os 
 
 b) anexo II: principais objetivos específi. cos e metas que se pretende alcançar com a realização das ações governamentais. L
 
-**Art. 29** -f. Os calores orçamentários neces sários ao cumprimento do dispos^oriesta Lei serão discrimina dos no Orçamento-Programa do \Eestado para o exercício de 1995.
+**Art. 2º** -f. Os calores orçamentários neces sários ao cumprimento do dispos^oriesta Lei serão discrimina dos no Orçamento-Programa do \Eestado para o exercício de 1995.
 
 3ft\*
 
 V 7 7 710
 
-**Art. 39** - Esta Lei entra em vigor na data de sua publicação, com efeitos a contar de 19 de janeiro de 1995.
+**Art. 3º** - Esta Lei entra em vigor na data de sua publicação, com efeitos a contar de 19 de janeiro de 1995.
 
-**Art. 49** - Revogam-se as disposições em con trário.
+**Art. 4º** - Revogam-se as disposições em con trário.
 
 Palácio do Governo do Estado de Rondônia, em 29 de dezembro de 1994, 1069 da República.
 

@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 51, de 31 de julho de 1985
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 LEI N? 51 DE 31 DE JULHO DE 1985.
 
 Define a microempre sa para os efeitos da Lei Complementar Federal n? 48 , de 10 de dezembro de \
@@ -31,7 +33,7 @@ Art. 1? - Para efeito de usufruir tra tamento favorecido e diferenciado, nos ter
 
 le que deva servir de referência, conforme o caso, para efeito de enquadramento ou de permanência no regime de que trata esta Lei.
 
-**Art. 29** - Para enquadrar-se no regime de que trata esta Lei e usufruir dos benefícios nela previstos, a
+**Art. 2º** - Para enquadrar-se no regime de que trata esta Lei e usufruir dos benefícios nela previstos, a
 
 .J ^.
 
@@ -47,7 +49,7 @@ interessada deverá declarar, perante a repartição fiscal, da situa ção do s
 
 **§ 39** - Tratando-se de empresa em consti tuição, deverá o titular ou todos os sócios, conforme o caso, de clararem que o montante anual das operações a que se refere o art^L go anterior, não excederá o limite fixado, calculado nos termos do seu § 29.
 
-**Art. 39** -Não se inclui no regime desta
+**Art. 3º** -Não se inclui no regime desta
 
 Lei a empresa:
 
@@ -73,11 +75,11 @@ V - cujo titular ou sõcio participe, com mais de 5% (cinco por cento), do capit
 
 VI - que realize operações relativas a armazenamento e deposito de mercadorias de terceiros.
 
-**Art. 49** - Ãs microempresas definidas na forma do artigo 19 fica concedida isenção do ICM (Imposto de Circulação de Mercadorias) quanto às saídas de mercadorias e ao fornecimento de alimentação que realizarem.
+**Art. 4º** - Ãs microempresas definidas na forma do artigo 19 fica concedida isenção do ICM (Imposto de Circulação de Mercadorias) quanto às saídas de mercadorias e ao fornecimento de alimentação que realizarem.
 
 **Parágrafo único.** A isenção de que trata este artigo não se estende às saídas de mercadorias expres samente relacionadas em lei, que fiquem sujeitas a regime de substituição tributária já instituído ou que venha,efetivamente, a se instituir no prazo previsto no artigo 39, parágrafo único, da Lei Complementar Federal n9 48, de 10 de dezembro de 1984.
 
-**Art. 59** -As microempresas enquadra das no regime desta Lei, ficam, na forma e condições que forem estabelecidas em regulamento:
+**Art. 5º** -As microempresas enquadra das no regime desta Lei, ficam, na forma e condições que forem estabelecidas em regulamento:
 
 I - sujeitas:
 

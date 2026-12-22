@@ -23,13 +23,13 @@ Dispõe sobre a abertura de Crédito Especial.
 
 O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 19** - Fica o Poder Executivo autorizado a abrir Crédito Especial no valor de CZ$ 5.000.000.000,00 (cinco bilhõesde cruzados), p~ ra cobertura dos encargos autorizados pela Lei n9 5.097, de 24 de novembro de 1988.
+**Art. 1º** - Fica o Poder Executivo autorizado a abrir Crédito Especial no valor de CZ$ 5.000.000.000,00 (cinco bilhõesde cruzados), p~ ra cobertura dos encargos autorizados pela Lei n9 5.097, de 24 de novembro de 1988.
 
-**Art. 29** - Os recursos para cobertura do Crédito de que tr~ ta o artigo anterior são os previstos no Art. 43, da Lei Federal n9 4.320/ 64, combinado com o artigo 108, da Lei Estadual n9 3.654/71.
+**Art. 2º** - Os recursos para cobertura do Crédito de que tr~ ta o artigo anterior são os previstos no Art. 43, da Lei Federal n9 4.320/ 64, combinado com o artigo 108, da Lei Estadual n9 3.654/71.
 
-**Art. 39** - Esta Lei entra em vigor na data de sua publica - çao.
+**Art. 3º** - Esta Lei entra em vigor na data de sua publica - çao.
 
-**Art. 49** - Revogam-se as disposições em contrário .
+**Art. 4º** - Revogam-se as disposições em contrário .
 
 PALÃCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, o7 de dezembro de 1988; 1009 da Proclamação da Repú blica.
 

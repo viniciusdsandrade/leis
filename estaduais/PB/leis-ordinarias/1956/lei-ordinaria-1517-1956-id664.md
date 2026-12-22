@@ -23,13 +23,13 @@ O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta 
 
 ### TÍTULO I Dos Crimes e das Penas
 
-**Art. 10** - São crimes de responsabilidade os que vao definidos nesta lei.
+**Art. 1º** - São crimes de responsabilidade os que vao definidos nesta lei.
 
-**Art. 20** - As penas aplicaveis pela prática de crimes especificados nesta Lei são as de perda de cargo e de 1 nabilitação, até cinco (5) anos, para o exercício de qualquer função publica.
+**Art. 2º** - As penas aplicaveis pela prática de crimes especificados nesta Lei são as de perda de cargo e de 1 nabilitação, até cinco (5) anos, para o exercício de qualquer função publica.
 
 Parágrafo Único - A tentativa de qualquer crime é também passível de punição.
 
-**Art. 30** - A imposição da pena não exclui o processo e julgamento do acusado por crime comum, perante a justi ça ordinária, nos termos das leis do processo penal.
+**Art. 3º** - A imposição da pena não exclui o processo e julgamento do acusado por crime comum, perante a justi ça ordinária, nos termos das leis do processo penal.
 
 Art. 4e - São crimes de responsabilidade, os atos do Governador que atentarem contra:
 
@@ -53,7 +53,7 @@ VIII - A guarda e o legal emprêgo dos dinheiros pú blicos;
 
 IX - O cumprimento das decisões judiciárias.
 
-**Art. 50** - Os Secretario de Estado são responsaveis por todos os crimes definidos nesta Lei, desde que por eles praticados ou ordenados e mesmo quando assinarem quais - quer atos com o Governador do Estado ou por ordem dêste os pra ticar, e, especialmente:
+**Art. 5º** - Os Secretario de Estado são responsaveis por todos os crimes definidos nesta Lei, desde que por eles praticados ou ordenados e mesmo quando assinarem quais - quer atos com o Governador do Estado ou por ordem dêste os pra ticar, e, especialmente:
 
 a) - por falta de comparecimento sem justificação, perante a Assembléia Legislativa do Estado, ou qualquer das suas comissões, quando forem convocados para, pessoalmen - te, prestarem informações acêrca de assunto prèviamente determinado;
 
@@ -71,7 +71,7 @@ c) - a aplicação de rendas municipais em ativida des de política partidária.
 
 ### TÍTULO II Dos Crimes em Espécie CAFÍTULO I Dos Crimes contra a Existência da União
 
-**Art. 70** - São crimes de responsabilidade contra a existência política da União:
+**Art. 7º** - São crimes de responsabilidade contra a existência política da União:
 
 a) - provocar a hostilidade de qualquer nação estrangeira contra a República, ou proreter assistência a qualquer País que esteja en guerra ou preparativos de planos de guerra con tra o Brasil;
 
@@ -103,7 +103,7 @@ c) - celebrar acôrdos ou convênios com a União Fe deral sem submetê-los à a
 
 #### CAPÍTULO III Dos Crimes contra a Existência dos Municípios
 
-**Art. 90** - São crimes de responsabilidades contra a existencia política dos municípios:
+**Art. 9º** - São crimes de responsabilidades contra a existencia política dos municípios:
 
 a) - atentar contra a segurança interna do Municí pioj
 

@@ -25,9 +25,9 @@ O GOVERNADOR DO ESTA DO DA PARA ÍBA: Faço saber que o Poder Legislativo decret
 
 Art. lQ - Fica reconhecida de utilidade pública a Associação Comunitária de Amigos do Santos Dumont - ACASO , com se de no Município de São Mamede, neste Estado.
 
-Art. 2Q - Esta Lei entra em vigor na data de sua pu blica ção.
+Art. 2º - Esta Lei entra em vigor na data de sua pu blica ção.
 
-Art. 3Q - Revogam-se as disposições em contrário.
+Art. 3º - Revogam-se as disposições em contrário.
 
 PALÃCIO DO GOVERNO DO ESTADO DA PARA!BA, em João Pessoa, 22 de abril de 1993; lOSQ da Proclamação da Repú blica .
 

@@ -21,7 +21,7 @@ LEI N° 457 DE DEZEMBRO DE 1992. Dispõe sobre concessão de anistia de multas p
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA, fa go saber que a Assembléia Legislativa decreta e eu sanciono a seguinte Lei:
 
-**Art. 10** - Fica o Poder Executivo auto rizado a conceder anistia de até 50% (cinquenta por cento) so bre as multas por infrações de trânsito aplicadas pelo Departa mento Estadual de Trânsito - DETRAN, até o exercício de 1990.
+**Art. 1º** - Fica o Poder Executivo auto rizado a conceder anistia de até 50% (cinquenta por cento) so bre as multas por infrações de trânsito aplicadas pelo Departa mento Estadual de Trânsito - DETRAN, até o exercício de 1990.
 
 **§ 1°** - O montante proveniente da apli cação do percentual de que trata este artigo, poderá ser parce lado em até 3 (três) prestações.
 

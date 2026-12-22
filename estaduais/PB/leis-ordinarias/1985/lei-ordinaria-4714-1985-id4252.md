@@ -41,12 +41,12 @@ REFUBLICADO NO D. OFICIAL DESTA DATA OFCIAL PUBLICAD ENO PIA DO Y
 
 **Parágrafo único** - O ato normativo de insti tucionalização do órgão sucessor definirá a sua natureza, finalidade, estrutura, vinculação, competência ôrganica e funcional, regime disciplinar, bem como os critérios transformação, transposição, e aproveitamento dos empregados que irão integrar o seu Quadro de Pessoal, inclusive quantitativos, códigos, classes e níveis de vencimentos.
 
-**Art. 38** - Os atuais empregados de A UNIÃO - Companhia Editora serão integrados sob o regime estatutário, e estabilizados, se, no prazo de trinta (30) dias, contados da publicação do Decreto de institucionalização do órgão su cessor, manifestarem, expressamente, opção por esse regime de trabalho.
+**Art. 3º** - Os atuais empregados de A UNIÃO - Companhia Editora serão integrados sob o regime estatutário, e estabilizados, se, no prazo de trinta (30) dias, contados da publicação do Decreto de institucionalização do órgão su cessor, manifestarem, expressamente, opção por esse regime de trabalho.
 
 **§ 19** - Decorrido o prazo estipulado no"caput" deste artigo a falta de manifestação do servidor implicará aceitação tácita pela função ou emprego do regime anterior de trabalho.
 
-**Art. 49** - O Poder Executivo, através da Secre taria da Administração, promoverá o enquadramento dos servido res optantes pelo regime estatutário em cargos compatíveis com as funções ou empregos anteriormente exercidos.
+**Art. 4º** - O Poder Executivo, através da Secre taria da Administração, promoverá o enquadramento dos servido res optantes pelo regime estatutário em cargos compatíveis com as funções ou empregos anteriormente exercidos.
 
-**Art. 59** - O Poder Executivo expedirá os atos necessários à execução desta Lei, observadas, no que couber, as disposições de caráter permanente contidas na lei 3.585 , de 14 de março de 1984.
+**Art. 5º** - O Poder Executivo expedirá os atos necessários à execução desta Lei, observadas, no que couber, as disposições de caráter permanente contidas na lei 3.585 , de 14 de março de 1984.
 
-**Art. 69** - Esta Lei entra em vigor na data de sua publicação, e revoga as disposições em contrário. PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 20 de junho de 1985; 979 da Proclamação da Repú blica. WILSON LEITE BRAGA GOVERNADOR Carlos Alberto Pinto Mangueira Secretário da Administração
+**Art. 6º** - Esta Lei entra em vigor na data de sua publicação, e revoga as disposições em contrário. PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 20 de junho de 1985; 979 da Proclamação da Repú blica. WILSON LEITE BRAGA GOVERNADOR Carlos Alberto Pinto Mangueira Secretário da Administração

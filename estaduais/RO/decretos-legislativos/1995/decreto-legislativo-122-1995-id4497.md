@@ -13,6 +13,8 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 122, de 26 de maio de 1995
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 ~--l ·~'·I-:~\_·not""~..-.~-C)-6--,'·-:Õ--5~/1:-;:l9~ . ,,-- ....~ 1~mtj Cill~íiuiO fi 0.0~~ ••1.-.00 bJo\_~ \_\_ 00..ooo.oooooooooo,gogoo~-oo 1 L.O. t ~3:P0.0\_ ~~,.. ~ ..... I .0.6.-;.0 ......1 . ESTADO DE RONDONIA
 
 ASSEMBLÉIA LEGISLATIVA . :~:l-~~:e~~5-1 . -~
@@ -23,11 +25,11 @@ Aprova o nome do Senhor DIlIIiel Heringer para o cargo de Adminis1rador do Munic
 
 A ASSEMBLÉIA LEGISLATIVA DO ESTADO DE RONDÔNIA, decreta:
 
-**Art. 10** - Fica aprovado o nome do Senhor DIIIIkl Heringer para o cargo de Administrador do Município de Teíxeirópolis. /-
+**Art. 1º** - Fica aprovado o nome do Senhor DIIIIkl Heringer para o cargo de Administrador do Município de Teíxeirópolis. /-
 
-**Art. 20** - Este Decreto .I.l('v~.~tivo entra em vigor na data de sua publicação, /, \\ I ~ .
+**Art. 2º** - Este Decreto .I.l('v~.~tivo entra em vigor na data de sua publicação, /, \\ I ~ .
 
-**Art. 30** - Rev.-se. aj"~'1 ~O$t~~~
+**Art. 3º** - Rev.-se. aj"~'1 ~O$t~~~
 
 .~~À1'~~ '\ '0 de 1995.
 

@@ -21,6 +21,6 @@ LEI N.° 1.994, DE 17 DE PEVEREIRO DE 1959• Autoriza o Poder Executi dos Santo
 
 O Presidente da Assembléia faz saber que o Poder Legislativo do Estado decreta e promulga a seguinte Lei:
 
-**Art. 18** - Fica o Poder Executivo autorizado conceder una pensão mensal de (7 2.000,00 (dois mil crumeiros) a De Maria iranda dos Santos, viúva do ex-servidor Anélio Gonza- Ea dos santos.
+**Art. 1º** - Fica o Poder Executivo autorizado conceder una pensão mensal de (7 2.000,00 (dois mil crumeiros) a De Maria iranda dos Santos, viúva do ex-servidor Anélio Gonza- Ea dos santos.
 
-**Art. 28** - Para ocorer àe despesas do art. 18, fica autorizado o Covêro do Estado a abrir o crédito especial de (: 4.000,00 (quatro mil crusolros), pela Secretaria das Finan ças, no corrente exercício. Arto 30 - Este lai entreré es vigor na data de sua publicação, revogadas as disposições em contrário. reço da Assemblela Lagielativa do Estado de Pa ralba, 17 de Fevereiro de 19990 рі куперниї 2O SECIFTÁRIO
+**Art. 2º** - Para ocorer àe despesas do art. 18, fica autorizado o Covêro do Estado a abrir o crédito especial de (: 4.000,00 (quatro mil crusolros), pela Secretaria das Finan ças, no corrente exercício. Arto 30 - Este lai entreré es vigor na data de sua publicação, revogadas as disposições em contrário. reço da Assemblela Lagielativa do Estado de Pa ralba, 17 de Fevereiro de 19990 рі куперниї 2O SECIFTÁRIO

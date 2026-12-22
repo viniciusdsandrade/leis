@@ -21,10 +21,10 @@ LEI N. 948, de 31 de outubro de 1953 a elevar pensão Govêrno do Estado Autoriz
 
 O Governador do Estado da Paralba; Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 12** - Fica o Govêrno do Estado autorizado a elevar para $ 500,00 (quinhentos cruzeiros) a pensão concedida a Laura de Ol1veira Sampaio pela Lei n° 157, de 19 de outubro de 1948.
+**Art. 1º** - Fica o Govêrno do Estado autorizado a elevar para $ 500,00 (quinhentos cruzeiros) a pensão concedida a Laura de Ol1veira Sampaio pela Lei n° 157, de 19 de outubro de 1948.
 
-**Art. 20** - Para ocorrer às despesas com a execução da presente Le1, no exercício em curso, poderá o Po - der Executivo abrir um crédito especial, até a importância de ($ 1.500,00 (hum mil e quinhentos cruzeiros).
+**Art. 2º** - Para ocorrer às despesas com a execução da presente Le1, no exercício em curso, poderá o Po - der Executivo abrir um crédito especial, até a importância de ($ 1.500,00 (hum mil e quinhentos cruzeiros).
 
-**Art. 30** - Esta Lei entrará em vigor a partir de sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 31 de outubro de 1953; 65ª da Proclamação da Republica. Yoon temente do Ling
+**Art. 3º** - Esta Lei entrará em vigor a partir de sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 31 de outubro de 1953; 65ª da Proclamação da Republica. Yoon temente do Ling
 
 Publicada no DIÁRIO OFICIAL desta data. SECRTTARIA DO GOVERNO, 7-Novembro-1953 SECRETARIC

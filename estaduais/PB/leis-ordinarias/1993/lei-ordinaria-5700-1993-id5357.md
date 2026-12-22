@@ -33,7 +33,7 @@ ares Disposições Prelimin
 
 istério Quadro d~ Servidores Auxiliares do Min
 
-**Art. 10** - O sta Lei. ~\_do Estado da Pa raíba é o definido ne Públic
+**Art. 1º** - O sta Lei. ~\_do Estado da Pa raíba é o definido ne Públic
 
 C A P I T U L O II
 
@@ -51,7 +51,7 @@ Dos Cargos e Funções
 
 § 2Q - As diversas carreiras de cargos do mencionado Grupo Ocupacional compreendem 07 (sete) níveis verticais, em ordem cres cente de A a G, cujos valores terão uma dixerença de 5% (cinco por cento), a partir do cargo inicial sobre o vencimento do nível imedia tamente anterior.
 
-Art. 4Q - A partir da vigéncia desta Lei, com exceçao dos ocupantes dos cargos de livre provimento, os cargos de provimento em comissão serão privativos dos integrantes do Grupo Ocupacional, contendo, em cada grupo, atribuições que se prestam a desenvolver tarefas específicas de níveis gerencial, de execução e assessoramento.
+Art. 4º - A partir da vigéncia desta Lei, com exceçao dos ocupantes dos cargos de livre provimento, os cargos de provimento em comissão serão privativos dos integrantes do Grupo Ocupacional, contendo, em cada grupo, atribuições que se prestam a desenvolver tarefas específicas de níveis gerencial, de execução e assessoramento.
 
 § lQ - Os cargos de Chefe de Gabinete do Procurador Geral, Secretário do Procurador Geral, Secretário do Corregedor Geral, Assessor de Imprensa, Assessor de Gabinete de Procurador de Justiça e Assistente de Gabinete do Procurador geral de Justiça serão de livre provimento.
 

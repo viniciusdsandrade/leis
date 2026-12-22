@@ -14,6 +14,8 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 539, de 27 de dezembro de 1993
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 GOVERNO DO ESTADO DE RONDÔNIA Gabinete do Governador
 
 LEI NQ 539 , DE 27 DE DEZEMBRO DE 1993.
@@ -24,13 +26,13 @@ O GOVERNADOR DO ESTADO DE RONDÔNIA, faço saber que a Assembléia Legislativa d
 
 •w
 
-Art. 1Q - Fica prorrogado por mais 60 (ses senta) dias o prazo constante no artigo 29 da Lei nQ 518, de 13 de outubro de 1993.
+Art. 1º - Fica prorrogado por mais 60 (ses senta) dias o prazo constante no artigo 29 da Lei nQ 518, de 13 de outubro de 1993.
 
-Art. 2Q - Deverão ser observados por oca sião da concessão do beneficio de que trata a Lei supra, os dis positivos preceituados nos art. 170 da Lei Federal nQ 5.166/66 (Código Tributário Nacional) e art. 179 da Lei nQ 223/89.
+Art. 2º - Deverão ser observados por oca sião da concessão do beneficio de que trata a Lei supra, os dis positivos preceituados nos art. 170 da Lei Federal nQ 5.166/66 (Código Tributário Nacional) e art. 179 da Lei nQ 223/89.
 
-Art. 3Q - Esta Lei entra em vigor na data de sua publicação.
+Art. 3º - Esta Lei entra em vigor na data de sua publicação.
 
-Art. 4Q - Revogam-se as disposições em con trário.
+Art. 4º - Revogam-se as disposições em con trário.
 
 Palácio do Governo do Estado de Rondônia, em 27 de dezembro de 1993, 105Q kk República.
 

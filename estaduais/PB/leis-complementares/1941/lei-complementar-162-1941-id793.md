@@ -19,6 +19,6 @@ G. P. - DEPARTAMENTO DO SERVIÇO PÚRLICO
 
 Decreto-101 n.162 45 de Malo de 1912 Extingue os cargos de Diret padrão P da Sacola ProfissionalạẠỊPr sidente João Pessõaại e Instrutor de duoagão Física H1litar, pedrão C, d Quadro Unico do Batado. ESTADO DA PARAÍBA, usando das atribuições que lhe são conferida no inciso III do art. 68 do Decreto-lei 1.202 de 8 de abril de 1939, CONSIDERADO que o Govêrno do Retedo asainou um contrato com a Congregação do Sagrado Coragão de Jesua que modi ficou o regime de administragão da Escola Profisaional Preside te João PessóriẠỊạ
 
-**Art. 18** - Ficam extintos os oargos de Diretor, padrão P, da Bacola Profiasional "Presidente João Pessõa" • de Instrutor de Zducação Física #1l1tar, padrão 0, do quadro tinico do Estado.
+**Art. 1º** - Ficam extintos os oargos de Diretor, padrão P, da Bacola Profiasional "Presidente João Pessõa" • de Instrutor de Zducação Física #1l1tar, padrão 0, do quadro tinico do Estado.
 
-**Art. 20** - Revogam-se as disposigõga eu contrário. 1941, 53ª de Proolamação de Repúblion.
+**Art. 2º** - Revogam-se as disposigõga eu contrário. 1941, 53ª de Proolamação de Repúblion.

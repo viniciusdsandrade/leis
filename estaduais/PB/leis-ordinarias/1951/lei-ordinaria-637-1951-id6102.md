@@ -23,10 +23,10 @@ O Governador do Estado da Paralba, Faço saber que o Poder Legislativo decreta e
 
 **Art. 1º** - Fica concedida a subvenção anual de $ 60 000,00, pagável em parcelas duodecimais, à Escola Normal Regional Santo Antonio", com séde na cidade de Pian-
 
-**Art. 28** - Os pagamentos mensais serão fe1- tos à Madre Diretora do referido Educandário, por intermédio da Coletoria Estadual de Piancó.
+**Art. 2º** - Os pagamentos mensais serão fe1- tos à Madre Diretora do referido Educandário, por intermédio da Coletoria Estadual de Piancó.
 
-**Art. 32** - O Govêrno do Estado incluirá no orçamento para o exercício de 1952 a verba necessária ao cum primento desta Lei.
+**Art. 3º** - O Govêrno do Estado incluirá no orçamento para o exercício de 1952 a verba necessária ao cum primento desta Lei.
 
-**Art. 40** - Esta Le1 entrará en vigôr no dia 19 de Janeiro de 1952, revogadas as disposições em contrario. Palácio do Govêrno do Estado da Paraíba, em João essoa, 29 de novembro de 1951; 630 da Proclamação da Re pública. anne le 1 z
+**Art. 4º** - Esta Le1 entrará en vigôr no dia 19 de Janeiro de 1952, revogadas as disposições em contrario. Palácio do Govêrno do Estado da Paraíba, em João essoa, 29 de novembro de 1951; 630 da Proclamação da Re pública. anne le 1 z
 
 Publiesde no DIÁRIO OFICIAL desta data. SECRETARIA DO GOVERNO, 1°-Dezembro-1951

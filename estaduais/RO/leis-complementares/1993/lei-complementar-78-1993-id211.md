@@ -27,7 +27,7 @@ O GOVERNADOR DO ESTADO DE RONDONIA, faço saber que a Assembléia Legislativa de
 
 **Parágrafo único** - As Tabelas mencionadas no "caput" deste artigo ficam reajustadas no percentual de 30% (trinta por cento), a partir de l0 de maio do corrente ano.
 
-**Art. 29** - O reajuste de 30% (trinta por cento) de que trata o parágrafo único do artigo anterior é exten sivo aos servidores públicos civis ativos, inativos e pensionistas do Poder Legislativo, do Poder Judiciário, Ministério Público Tribunal de Contas.
+**Art. 2º** - O reajuste de 30% (trinta por cento) de que trata o parágrafo único do artigo anterior é exten sivo aos servidores públicos civis ativos, inativos e pensionistas do Poder Legislativo, do Poder Judiciário, Ministério Público Tribunal de Contas.
 
 **Art. 3º** - A Gratificação de Incentivo ao Magistério passa a denominar-se Gratificação por Atividades Téc nico-Pedagógicas, ficando alterado o inciso IV do Art. 34 da Lei Complementar n° 67, de 09 de dezembro de 1992, que passa a ter a seguinte redação: "Art. 34 -
 

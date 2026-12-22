@@ -19,6 +19,6 @@ PIBLICADO NO DIARIO DO PODER LEGISLATIVO DE O DE DE 1950. Tralia topogs. ESTADO 
 
 O Presidente da Assembléia faz saber que o Poder 12 gislativo do Estedo decreta • promilga a seguinte lei:
 
-**Art. 18** - Compreendem-se 1sentos de impostos • sa- xes estaduais, exceto do imposto sôbre exportação do algodão • m pluma, nos termos de lel n$ 1.251, de 30 de Agosto de 1955, •s produtos • sub-produtos da fábrica de óleos vegetais • descaroçe dores da firma "Paulo Ferreira Vieira", estabelecida em Pombal.
+**Art. 1º** - Compreendem-se 1sentos de impostos • sa- xes estaduais, exceto do imposto sôbre exportação do algodão • m pluma, nos termos de lel n$ 1.251, de 30 de Agosto de 1955, •s produtos • sub-produtos da fábrica de óleos vegetais • descaroçe dores da firma "Paulo Ferreira Vieira", estabelecida em Pombal.
 
-**Art. 28** - Revogan-se as disposições eu contrário. Paço da Assembléia Legislativa do Estado da Paraiba, 2 de Dezembro de 1958. и PRESIDENTE EM EXERCÍCIO Insent SECRETÅRIO 28 SECRETÁRIO
+**Art. 2º** - Revogan-se as disposições eu contrário. Paço da Assembléia Legislativa do Estado da Paraiba, 2 de Dezembro de 1958. и PRESIDENTE EM EXERCÍCIO Insent SECRETÅRIO 28 SECRETÁRIO

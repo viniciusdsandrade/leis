@@ -21,8 +21,8 @@ LEI N.° 3.705, , de 18 de dezembro Concede Título de Cidadao Pa raibano ao Ind
 
 O GOVERNADOR DO ESTADO DA PARAIBAI Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 12** - Fica concedido o Título de Cidadão Paraibano ao Industrial Eduardo André Matarazzo, Administrador Vice-Pre sidente Executivo de S.A. Indústrias Reunidas F. Matarazzo.
+**Art. 1º** - Fica concedido o Título de Cidadão Paraibano ao Industrial Eduardo André Matarazzo, Administrador Vice-Pre sidente Executivo de S.A. Indústrias Reunidas F. Matarazzo.
 
-**Art. 22** - A presente Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Governo do Estado da Paraíba, en João Pessoa, 19 de dezembro de 1972; 842 da Proclamação da República•
+**Art. 2º** - A presente Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Governo do Estado da Paraíba, en João Pessoa, 19 de dezembro de 1972; 842 da Proclamação da República•
 
 • O C A S DNAUO GÜY CR. I L PUB1! <9 / 1072ął Im 221

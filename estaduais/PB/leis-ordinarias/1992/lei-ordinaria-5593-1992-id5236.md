@@ -29,11 +29,11 @@ Reconhece de Utilidade Pública o Instituto Nicodemos Ferreira de Assistência, 
 
 O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanc10no a seguinte Lei:
 
-**Art. 19** - Fica reconhecida de utilidade Pública o Instituto Nicodemos Ferreira de Assistência, Proteção e Educação , com sede no município de Cacimba de Areia, no Estado da Paraíba.
+**Art. 1º** - Fica reconhecida de utilidade Pública o Instituto Nicodemos Ferreira de Assistência, Proteção e Educação , com sede no município de Cacimba de Areia, no Estado da Paraíba.
 
-**Art. 29** - Esta Lei entrará em vigor na data de sua publicação.
+**Art. 2º** - Esta Lei entrará em vigor na data de sua publicação.
 
-**Art. 39** - Revogam-se as disposições em contrário.
+**Art. 3º** - Revogam-se as disposições em contrário.
 
 PALÃCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 28 de maio de 1992;1049 da Proclamação da República.
 

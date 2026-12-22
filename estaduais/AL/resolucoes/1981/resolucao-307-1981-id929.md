@@ -21,4 +21,4 @@ O Presidente da ASSEMBLÉIA LEGISLATIVA faz saber que o Doder Legislativo decret
 
 Art. 1ª - Fica aprovada a prestação de Contas da Mesa Di retora da Assembléia Legislativa, referente ao Exercício Financeiro' de 1980.
 
-**Art. 29** - Esta Resolução entrará em vigor na data de sua promulgação, revogadas as disposições em contrário. SALA DAS SESSÕES DA ASSEMBLÉIA LEGISLATIVA ESTADUAL, em Maceió, 10 de abril de 1981. alevande veilet Fiche ALEXANDRE MILITO PRESIDENTE Publicado na Secretaria da Assembléia Legislativa Esta - dual, em Maceió, 10 de abril de 198}. Ento aluna Aunk e EDWALDO DE MEIRA BARBOSA Diretor Geral • mes\*
+**Art. 2º** - Esta Resolução entrará em vigor na data de sua promulgação, revogadas as disposições em contrário. SALA DAS SESSÕES DA ASSEMBLÉIA LEGISLATIVA ESTADUAL, em Maceió, 10 de abril de 1981. alevande veilet Fiche ALEXANDRE MILITO PRESIDENTE Publicado na Secretaria da Assembléia Legislativa Esta - dual, em Maceió, 10 de abril de 198}. Ento aluna Aunk e EDWALDO DE MEIRA BARBOSA Diretor Geral • mes\*

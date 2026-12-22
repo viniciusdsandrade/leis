@@ -29,7 +29,7 @@ Reconhece de Utilidade Pública a Associação de Desenvolvimento Comunitário d
 
 o GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 10** Fica reconhecida de Utilidade Pública Estadual a Associação de Desenvolvimento Comunitário de Baraúna - ADECOB, com sede nà cidade de Baraúna, neste Estado.
+**Art. 1º** Fica reconhecida de Utilidade Pública Estadual a Associação de Desenvolvimento Comunitário de Baraúna - ADECOB, com sede nà cidade de Baraúna, neste Estado.
 
 **Art. 2°** Esta Lei entra em vigor na data de sua publicação.
 

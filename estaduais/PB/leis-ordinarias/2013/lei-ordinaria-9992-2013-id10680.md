@@ -23,7 +23,7 @@ Altera a redação do Art. 1° e Parágrafo único da Lei nO 6.621/1998 que disp
 
 o PRESIDENTE DA ASSEMBLEIA LEGISLATIVA DO ESTADO DA PARAÍBA Faz saber que a Assembleia Legislativa decreta, e eu, em razão da sanção tácita, nos termos do § 1° do Art. 196 da Resolução n° 1.578/2012 (Regimento Interno) c/c o § 7° do art. 65, da Constituição Estadual, Promulgo a seguinte Lei:
 
-**Art. 10** O Art. 10 e Parágrafo único, da Lei Estadual nO 6.621 de 17 de junho de 1998, que dispõe sobre o plantio de árvores frutíferas nos logradouros públicos, passa a ter a seguinte redação:
+**Art. 1º** O Art. 10 e Parágrafo único, da Lei Estadual nO 6.621 de 17 de junho de 1998, que dispõe sobre o plantio de árvores frutíferas nos logradouros públicos, passa a ter a seguinte redação:
 
 "Art. 10 Fica obrigatório no Estado da Paraíba, o plantio de árvores frutíferas nas praças públicas, canteiros de ruas com mais de 2 m (dois metros) de largura, áreas de lazer, margens de avenidas e rodovias estaduais.
 

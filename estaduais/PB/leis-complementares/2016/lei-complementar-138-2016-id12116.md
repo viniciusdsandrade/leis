@@ -27,7 +27,7 @@ O GOVERNADOR DO ESTADO DA PARAÍBA:
 
 Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 10** O art. 10 da Lei Complementar n° 10 1/20 li passa a vigorar com a seguinte redação:
+**Art. 1º** O art. 10 da Lei Complementar n° 10 1/20 li passa a vigorar com a seguinte redação:
 
 "Art. 1° Fica instituída a Região Metropolitana de Guarabira, integrada pelos municípios de Alagoinha., Araçagi, Arara, Bananeiras, Belém, Borborema., Caiçara., Cuitegi, Dona Inês, Duas Estradas, Guarabira., Lagoa de Dentro, Logradouro, Mulungu, Pilões, Pilõezinhos, Pirpirituba, Serra da Raiz, Sertãozinho, Serraria e Solânea."
 

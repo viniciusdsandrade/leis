@@ -23,7 +23,7 @@ Autoriza a criação da Companhia de Investimentos e Incorporaçoes da Paraíba 
 
 O GOVERNADOR DO ESTADO DA PARAISA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Artigo 12** - Está o Poder Executivo autori zado a criar a Companhia de Investimento e Incorporações da Paraíba, sob a forma de sociedade de economia mista, regida pela Lei Federal nº 6.404, das Sociedades por AçÕe~ que usara a abreviatura CINPAR para sua razão social.
+**Artigo 1º** - Está o Poder Executivo autori zado a criar a Companhia de Investimento e Incorporações da Paraíba, sob a forma de sociedade de economia mista, regida pela Lei Federal nº 6.404, das Sociedades por AçÕe~ que usara a abreviatura CINPAR para sua razão social.
 
 **Artigo 2º** - A CINPAR terá sede e foro na cidade de João Pessoa, Capital do Estado da Paraíba, e ficará vinculada à Secretaria da Indústria, Comércio e Turis mo.
 

@@ -19,6 +19,6 @@ baixado_em: 2026-10-13
 
 O Presidente da Asseabléla fas saber que o Poder La- Elalativo do Estado decreta e promiza a seguinte Leis
 
-**Art. 10** - Fica aberto o crédito especial de @ ...... 9.000,00 (nove nil crazeiros) para e pagamento, no presente exerci elo, do aumento de subrenção amal concedido è Escola Formal sural, de Santa Luzia, em virtudo da Lo1 no 929, de 23 de Setembro de 1953.
+**Art. 1º** - Fica aberto o crédito especial de @ ...... 9.000,00 (nove nil crazeiros) para e pagamento, no presente exerci elo, do aumento de subrenção amal concedido è Escola Formal sural, de Santa Luzia, em virtudo da Lo1 no 929, de 23 de Setembro de 1953.
 
-**Art. 28** - Revogan-se as disposições en contrário. Paço de Assembléia legialativa do Botado da Parelha, 9 de Desembro de 1955. Lantins Cai de Cateraik PRESIDEI Napolina lene e Volays L2 ENCANTÁRIO (Publicada no DIÁRIO DA ASSEMBLÉIA LFGISLATIVA de 5-Janeiro-1954).
+**Art. 2º** - Revogan-se as disposições en contrário. Paço de Assembléia legialativa do Botado da Parelha, 9 de Desembro de 1955. Lantins Cai de Cateraik PRESIDEI Napolina lene e Volays L2 ENCANTÁRIO (Publicada no DIÁRIO DA ASSEMBLÉIA LFGISLATIVA de 5-Janeiro-1954).

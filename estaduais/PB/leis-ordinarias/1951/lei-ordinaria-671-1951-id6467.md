@@ -17,8 +17,8 @@ baixado_em: 2026-10-13
 
 GOVÊRNO DA PARAÍBA de 19 51. LEl N. 671 de 19 de dezembro Eleva o auxílio concedido "Associaçao Paraibana de Cirurgi - ões Dentistasiại e da nova \_localiza- çąo ao Serviço de Assistencia Dentaria Infantil gratuita. o VICO Governador do Estado da Paraíba, Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei :
 
-**Art. 12** - Fica elevado de ($ 15.000,00 ( quinze mi1 cruzeiros ). para ($ 20.000,00 ( vinte m11 cruzeiros ) o au- xíl1o concedido, pela Lei n° 455, de 8 de março de 1 950, "Associação Paraibana de Cirurgiões Dentistas" e destinado ao Serviço de Assistência Dentária Infant11 gratuita, a ser insta lado no bairro de Santa Júlia.
+**Art. 1º** - Fica elevado de ($ 15.000,00 ( quinze mi1 cruzeiros ). para ($ 20.000,00 ( vinte m11 cruzeiros ) o au- xíl1o concedido, pela Lei n° 455, de 8 de março de 1 950, "Associação Paraibana de Cirurgiões Dentistas" e destinado ao Serviço de Assistência Dentária Infant11 gratuita, a ser insta lado no bairro de Santa Júlia.
 
-**Art. 29** - Esta Lei entrará em vigôr na data de sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 19 de dezembro de 1 951; 63º da Proclamação da Repúbl1 ca. Jatemanes de huma Osias Maenepr
+**Art. 2º** - Esta Lei entrará em vigôr na data de sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 19 de dezembro de 1 951; 63º da Proclamação da Repúbl1 ca. Jatemanes de huma Osias Maenepr
 
 Publicada no DIARIO OFICIAL desta data. SECRETARIA DO GOVERNO, 20-DezembrO-1951

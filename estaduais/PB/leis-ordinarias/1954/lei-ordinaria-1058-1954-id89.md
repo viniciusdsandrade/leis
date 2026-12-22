@@ -21,9 +21,9 @@ LEI N. 1.058, de 15 de de 19 54 junho Dispõe sôbre as funções gra tificadas.
 
 O Governador do Estado da Paraíba; Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 10** - As funções gratificadas passarão a g bedecer aos seguintes simbolos e valores mensais: simbolo Valores mensais (C) FG - 1 100,00 FG - 2 200,00 FG - 3 300,00 FG - 4 400,00 FG - 5 500,00 FG - 6 600,00 FG - 7 700,00 FG - 8 800,00 FG - 9 900,00 FG -10 1.000,00
+**Art. 1º** - As funções gratificadas passarão a g bedecer aos seguintes simbolos e valores mensais: simbolo Valores mensais (C) FG - 1 100,00 FG - 2 200,00 FG - 3 300,00 FG - 4 400,00 FG - 5 500,00 FG - 6 600,00 FG - 7 700,00 FG - 8 800,00 FG - 9 900,00 FG -10 1.000,00
 
-**Art. 20** - Attabela das funções gratificadas obe decera ao seguinte escalonamento: FG - 10 Diretor de órgão técnico diretamente subordina do as Secretarias de Estado e privativo de títulado em curso universitário de nível superior.
+**Art. 2º** - Attabela das funções gratificadas obe decera ao seguinte escalonamento: FG - 10 Diretor de órgão técnico diretamente subordina do as Secretarias de Estado e privativo de títulado em curso universitário de nível superior.
 
 Publicado no DIÁRIO OFICIAL de 20 do corrente. GABINETE CIVIL, em 21 de junho de 1954
 
@@ -39,7 +39,7 @@ Publicado no DIÁRIO OFICIAL de 20 do corrente. GABINETE CIVIL, em 21 de junho d
 
 **Art. 4°** - VETADO.
 
-**Art. 50** - Revogam-se as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 15 de Junho de 1954; 660 da Proclamação da República. Voas temende de lime sig, Mace зе танімік Fase redeiros Vien IE I Q PARCIAI No que tange à extensão do benefício previsto no
+**Art. 5º** - Revogam-se as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 15 de Junho de 1954; 660 da Proclamação da República. Voas temende de lime sig, Mace зе танімік Fase redeiros Vien IE I Q PARCIAI No que tange à extensão do benefício previsto no
 
 parágrafo único do art. 2º, aos coletores efetivos, é manifesto que todo e qualquer funcionário efetivo, legalmente designado para oexeI cício de função de chefia, fará jus à gratificação respectiva, af1gy rando-se, por 1sso mesmo, redundante a inclusão da matéria, em dispo sitivo especial. Os serviços afetos ao Posto de Higiene não compor tam encargos de chefia, gratificada pela função correspondente. O mé dico, em tais condições, é admitido ou nomeado Já na qualidade de en carregado do Posto, entendendo-se, dessa forma, que as atividades de direção ou a maior soma de responsabilidades são decorrências ordiná rias da própria função. Por outro lado, a multiplicidade de tarefas dis - tribuidas, consequentemente, pelo maior número de servidores, o que, de resto, justificaria o desdobramento da função de chefia, não se observa no Posto de Higiene.
 

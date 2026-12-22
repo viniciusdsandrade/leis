@@ -43,6 +43,6 @@ data de sua publicação, com efeitos financeiros retroativos a
 
 de junho de 1995."
 
-**Art. 40** - Esta Lei Complementar entra em vigor na data de sua publicação, com efeitos retroativos a 22 de junho de 1995.
+**Art. 4º** - Esta Lei Complementar entra em vigor na data de sua publicação, com efeitos retroativos a 22 de junho de 1995.
 
-**Art. 50** - Revogam-se as disposições em contrário. Palacio do Governo do Estado de Rondô nia, em 28 de 1995, 107º da República. de setembro VALDIR RAUPP DE MATOS Governador
+**Art. 5º** - Revogam-se as disposições em contrário. Palacio do Governo do Estado de Rondô nia, em 28 de 1995, 107º da República. de setembro VALDIR RAUPP DE MATOS Governador

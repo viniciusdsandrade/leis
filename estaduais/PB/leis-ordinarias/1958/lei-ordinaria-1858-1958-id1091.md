@@ -21,7 +21,7 @@ LEI N. 1.858 de 17 de Setembro de 1958 Dá nova redação ao artigo 3º da Lei n
 
 O Governador do Estado da Paralba: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 19** - O artigo 3º da Lei nº 1.507, de 14 de Agosto de 1956, passa a ter a seguinte redação: "A receita a que se refere o artigo anterior se rá, mensalmente, depositada no Banco do Estado da Para íba S/A, à disposição do Conselho Estadual de Desenvol vimento, para aplicação pelo seu Secretário Geral mediante autorização prévia do Governador do Estado".
+**Art. 1º** - O artigo 3º da Lei nº 1.507, de 14 de Agosto de 1956, passa a ter a seguinte redação: "A receita a que se refere o artigo anterior se rá, mensalmente, depositada no Banco do Estado da Para íba S/A, à disposição do Conselho Estadual de Desenvol vimento, para aplicação pelo seu Secretário Geral mediante autorização prévia do Governador do Estado".
 
 **Art. 2º** - Revogam-se as disposições em contrário. Palício do Govêrno do Estado da Paraíba, em João Pesso a, 17 de setembro de 1958, 70º da Proclamação da República.
 

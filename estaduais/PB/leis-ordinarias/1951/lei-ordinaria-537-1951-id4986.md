@@ -21,8 +21,8 @@ LEI N. 537 de 5 de setembro de 19 51. Autoriza a abertura do crédito especial d
 
 O Governador do Estado da Paraíba, Baço saber que o Poder Legislativo decre ta • eu sanciono a seguinte Lei:
 
-**Art. 12** - É O Poder Executivo autorizado a abrir, pela Secretaria das Finanças, o crédito especial da importância de 0$ 2.804.689,10 (dois milhões, oitocentos • quatro mil, seiscentos e oitenta e nove cruzeiros • dez centavos) destinado a ocorrer ao pagamento das 3ª • 4ª preg tações do empréstimo tomado ao Banco do Brasil 8/A e das 1a a 3ª prestações do empréstimo tomado à Caixa Econômica Federal do Rio de Janeiro.
+**Art. 1º** - É O Poder Executivo autorizado a abrir, pela Secretaria das Finanças, o crédito especial da importância de 0$ 2.804.689,10 (dois milhões, oitocentos • quatro mil, seiscentos e oitenta e nove cruzeiros • dez centavos) destinado a ocorrer ao pagamento das 3ª • 4ª preg tações do empréstimo tomado ao Banco do Brasil 8/A e das 1a a 3ª prestações do empréstimo tomado à Caixa Econômica Federal do Rio de Janeiro.
 
-**Art. 22** - Revogam-se as disposições em contrario. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 5 de setembro de 1 951; 63% da Proclama - ção da Republica. 15 2
+**Art. 2º** - Revogam-se as disposições em contrario. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 5 de setembro de 1 951; 63% da Proclama - ção da Republica. 15 2
 
 Publicado no DiTo oPTCIAL do dia 7 do corrente.

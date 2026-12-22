@@ -29,7 +29,7 @@ a) - de f1 2,00 por quilômetro, nos casos pre vistor pelo Decreto-Lei nº 428, 
 
 b) - de fi 300,00 - representação aos conandan tes do II Batalhão, da Companhia de Bombeiros desta Capital da Secçao de Bombeiros de Campina Grande.
 
-**Art. 38** - A título de amortização do fardamen to recebido sera descontada dos vencinentos das praças, no primeiro ano de alistanento, a quantia mensal de l: 20,00 e recolhi da à Tesouraria Geral, onde se escriturará como depósito especi al.
+**Art. 3º** - A título de amortização do fardamen to recebido sera descontada dos vencinentos das praças, no primeiro ano de alistanento, a quantia mensal de l: 20,00 e recolhi da à Tesouraria Geral, onde se escriturará como depósito especi al.
 
 Publicada no DIÁRIO OFICIAL desta data. SECRETARIA DO GOVÊRNO, 29-Dezembro 1953 Claren SECRETÁRIO
 
@@ -39,17 +39,17 @@ Publicada no DIÁRIO OFICIAL desta data. SECRETARIA DO GOVÊRNO, 29-Dezembro 195
 
 **§ 30** - O saldo não reclamado no prazo de dois (2) anos será incorporado às reservas administrativas, após o adequado processo.
 
-**Art. 42** - Ao oficial de dia à Polícia Militar será abonada a etapa de () 18,00, ben como duas (2) à razão de cada uma, aos sargentos de cerviço no Quartel, por con- € 12,00 ta da sub-consignação - "Etapa para alinentação", do orçamento vigente.
+**Art. 4º** - Ao oficial de dia à Polícia Militar será abonada a etapa de () 18,00, ben como duas (2) à razão de cada uma, aos sargentos de cerviço no Quartel, por con- € 12,00 ta da sub-consignação - "Etapa para alinentação", do orçamento vigente.
 
-**Art. 59** - São fixadas: em " 2.500,00 os fune rais de oficial; em D 2.000,00, os funerais de sub-tenentes; em. $ 1.000,00, os funerais de praças e cabos da ativa.
+**Art. 5º** - São fixadas: em " 2.500,00 os fune rais de oficial; em D 2.000,00, os funerais de sub-tenentes; em. $ 1.000,00, os funerais de praças e cabos da ativa.
 
-**Art. 62** - Fica estabelecida a etapa de @ .... 12,00 para as praças, que somente por lei poderá ser alterada no correr do exercício.
+**Art. 6º** - Fica estabelecida a etapa de @ .... 12,00 para as praças, que somente por lei poderá ser alterada no correr do exercício.
 
-**Art. 79** - As diarias a que se refere o artigo 32, da Lei nº 289, de 23 de dezembro de 1948, passarão a ter os seguintes valores: 80,00 Oficial Superior. Capitão.. €$ 70,00 Oficial Subalterno. € 60,00 50,00 Sub-tenente. R 4:0,00 Sargento. € 32,00 Cabo e soldado..
+**Art. 7º** - As diarias a que se refere o artigo 32, da Lei nº 289, de 23 de dezembro de 1948, passarão a ter os seguintes valores: 80,00 Oficial Superior. Capitão.. €$ 70,00 Oficial Subalterno. € 60,00 50,00 Sub-tenente. R 4:0,00 Sargento. € 32,00 Cabo e soldado..
 
-**Art. 82** - VETADO.
+**Art. 8º** - VETADO.
 
-**Art. 98** - Só se permitem descontos nos vencimentos dos oficiais e praças que tenham sido previstos em lei ou pelos mesnos expressamente autorizados.
+**Art. 9º** - Só se permitem descontos nos vencimentos dos oficiais e praças que tenham sido previstos em lei ou pelos mesnos expressamente autorizados.
 
 **Art. 10** - Revogam-se as disposições en contrá rio• Palácio do Govêrno do Istado da Paraíba, em João Pessoa, 22 de dezembro de 1953; 658 da Proclamação da Repú blica• Jão Emanes de ling Onis Hase for
 

@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 527, de 08 de dezembro de 1993
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 GOVERNO DO ESTADO DE RONDÔNIA Gabinete do Governador
 
 LEI N° 527 , DE 08 DE DEZEMBRO DE 1993
@@ -29,9 +31,9 @@ Concede gratuidade aos maiores de 65 (sessenta e cinco) anos nos transportes flu
 
 Art. 3S - Os custos advindos da presen te Lei serão financiados com recursos do Tesouro Estadual.
 
-Art. 4Q - Esta Lei entra em vigor na data de sua publicação.
+Art. 4º - Esta Lei entra em vigor na data de sua publicação.
 
-Art. 5Q - Revogam-se as disposições em contrário.
+Art. 5º - Revogam-se as disposições em contrário.
 
 Palácilb do Governo do Estado de Rondo nia, em 0 8 de dezembro de 1993, 105Q da Republica.
 

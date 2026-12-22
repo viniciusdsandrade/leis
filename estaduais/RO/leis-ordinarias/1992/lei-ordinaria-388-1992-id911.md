@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 388, de 09 de abril de 1992
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 •Z-»
 
 LEI NQ 388 DE 09 DE ABRIL DE 1992.
@@ -27,9 +29,9 @@ Art. IQ - Fica criado o sistema de bolsas de es tudo destinado aos servidores p�
 
 **Art. 29** - Para efeito da concessão do benefí cio disposto no artigo anterior, o interessado deverá encami nhar requerimento ã Secretaria de Estado da Administração, acompanhado do comprovante de matrícula em instituição de ní vel superior.
 
-Art. 3Q - Não fará jus ao benefício previsto nesta Lei, o servidor que, no decorrer do curso, for conside rado inapto em qualquer período, devendo, para tanto, apresen tar documento comprobatório, semestral e anual de sua aprova ção à Secretaria de Estado da Administração.
+Art. 3º - Não fará jus ao benefício previsto nesta Lei, o servidor que, no decorrer do curso, for conside rado inapto em qualquer período, devendo, para tanto, apresen tar documento comprobatório, semestral e anual de sua aprova ção à Secretaria de Estado da Administração.
 
-Art. 4Q - o servidor beneficiado, após a con clusão do curso,apresentar-se-áã Secretaria de Estado da Admi nistraçao para contraprestação do benefício auferido, como
+Art. 4º - o servidor beneficiado, após a con clusão do curso,apresentar-se-áã Secretaria de Estado da Admi nistraçao para contraprestação do benefício auferido, como
 
 . -
 
@@ -39,8 +41,8 @@ forma de indenização aos cofres do Estad o
 
 Art. 59-0 Poder Executivo, no prazo de 60 dias, regulamentará a presente Lei.
 
-**Art. 69** - Esta Lei entra em vigor na data de sua publicação.
+**Art. 6º** - Esta Lei entra em vigor na data de sua publicação.
 
-**Art. 79** - Revogam-se as disposições em contra rio.
+**Art. 7º** - Revogam-se as disposições em contra rio.
 
 ASSEMBLÉIA LEGISLATIVA, 09 de abril de 1992.

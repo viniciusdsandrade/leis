@@ -21,8 +21,8 @@ LEI N. 1.020, de 8 de janeiro Reconhece de utilidade públi iso Contar Artístic
 
 O Governador do Estado da Paralba,: Faço saber que o Poder Legislativo decreta e eu sanciono a presente Lei:
 
-**Art. 10** - Fica considerado como de utilidade pú blica o "Centro Artístico Beneficente" de Misericórdia.
+**Art. 1º** - Fica considerado como de utilidade pú blica o "Centro Artístico Beneficente" de Misericórdia.
 
-**Art. 20** - A presente Lei entrara em vigor a partir de sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 8 de janeiro de 1954; 668 da Proclamação da Renú- blica. Fais temuls de limp
+**Art. 2º** - A presente Lei entrara em vigor a partir de sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 8 de janeiro de 1954; 668 da Proclamação da Renú- blica. Fais temuls de limp
 
 Publicado no DIÁRIO OFICIAL desta data SECREFARIA DO GOVERNO, 1I de janelro de 1954

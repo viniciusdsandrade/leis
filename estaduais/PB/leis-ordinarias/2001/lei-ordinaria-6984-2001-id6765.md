@@ -29,6 +29,6 @@ Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei;
 
 **Art. 2°** - A alteração orçamentária de que trata esta Lei decorre da transferência do PROCON, da Secretaria de Cidadania e Justiça, a que era vinculado para a Procuradoria Geral da Defensoria Pública, conforme estabelece o Dec. 21.733, de 25 de fevereiro de 2001.
 
-**Art. 30** - Esta Lei entra em vigor na data de sua publicação.
+**Art. 3º** - Esta Lei entra em vigor na data de sua publicação.
 
 PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 21 de junho de 2001; 111° da Proclamação da 'blica.

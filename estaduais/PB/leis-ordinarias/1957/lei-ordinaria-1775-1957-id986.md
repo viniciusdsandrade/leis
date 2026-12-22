@@ -21,6 +21,6 @@ LEI N. 1.775, de 26 de novembro L0 MO 1O. Cria cargos no quadro Permanente do Es
 
 O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 12** - Ficam criados, no Quadro Permanente do Estado, com a lotação de seus ocupantes fixada no Museu do Estado, os seguintes cargos isolados de provimento efeti VO% • 1 cargo de Classificador Padrão "K" 1 Cargo de Preparador Padrão "K"
+**Art. 1º** - Ficam criados, no Quadro Permanente do Estado, com a lotação de seus ocupantes fixada no Museu do Estado, os seguintes cargos isolados de provimento efeti VO% • 1 cargo de Classificador Padrão "K" 1 Cargo de Preparador Padrão "K"
 
-**Art. 22** - Os meios para dotação, no corrente exercício, dos cargos ora criados, são os constantes do OI çamento vigente, através da rubrica 05 - SECRETARIA DE EDU- CAÇÃO E CULTURA - 56.1 - Museu do Estado, Verba 1 - Pessoal, Consignação 8340, Sub-consignação 01 - Funcionários (Colecio nador e Preparador). Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 26 de novembro de 1957, 690 da Proclamação da Eris litera República.
+**Art. 2º** - Os meios para dotação, no corrente exercício, dos cargos ora criados, são os constantes do OI çamento vigente, através da rubrica 05 - SECRETARIA DE EDU- CAÇÃO E CULTURA - 56.1 - Museu do Estado, Verba 1 - Pessoal, Consignação 8340, Sub-consignação 01 - Funcionários (Colecio nador e Preparador). Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 26 de novembro de 1957, 690 da Proclamação da Eris litera República.

@@ -27,7 +27,7 @@ O GOVERNADOR DO ESTADO DE RONDÔNIA, fa ço saber que a Assembléia Legislativa 
 
 **Art. 1°** - Fica constituído o Conselho Estadual do Bem-Estar Social, de caráter deliberativo, com a fina lidade de assegurar a participação da comunidade na elaboração e implementação de programas da área social, tais como de habitação, de saneamento básico, de promoção humana e outros, além de gerir o Fundo Estadual do Bem-Estar Social, a que se refere o Art. 2° da presente Lei.
 
-**Art. 29** - Fica criado o Fundo Estadual do Bem-Estar Social destinado a propiciar apoio e suporte à imple mentação de programas da área social, tais como de habitação, de saneamento básico e de promoção humana voltados à população de bai xa renda.
+**Art. 2º** - Fica criado o Fundo Estadual do Bem-Estar Social destinado a propiciar apoio e suporte à imple mentação de programas da área social, tais como de habitação, de saneamento básico e de promoção humana voltados à população de bai xa renda.
 
 **Art. 3º** - Os recursos do Fundo, em con sonância com as diretrizes e normas do Conselho Estadual do Bem- -Estar Social, serão aplicados em:
 
@@ -57,7 +57,7 @@ X - projetos experimentais de aprimora mento de tecnologia na área habitacional
 
 XI - quaisquer outras ações de interes se social aprovadas pelo Conselho Estadual do Bem-Estar Social.
 
-**Art. 40** - Constituirão receitas do Fun do :
+**Art. 4º** - Constituirão receitas do Fun do :
 
 I - dotação orçamentária própria;
 
@@ -81,11 +81,11 @@ VIII - outras receitas de fontes aqui não explicitadas, a exceção de impostos
 
 **§ 3º** - Os recursos serão destinados com prioridade a projetos que tenham como proponentes organiza ções, associações de moradores e cooperativas habitacionais cadas tradas junto ao Conselho Estadual do Bem-Estar Social.
 
-**Art. 59** - O Fundo de que trata a pre sente Lei ficará vinculado diretamente à Companhia de Habitação Popular de Rondônia-COHAB/RO.
+**Art. 5º** - O Fundo de que trata a pre sente Lei ficará vinculado diretamente à Companhia de Habitação Popular de Rondônia-COHAB/RO.
 
 **Parágrafo único** - O órgão ao qual tá vinculado o Fundo fornecerá os recursos humanos e materiais ne cessários à consecução dos seus objetivos.
 
-**Art. 69** - São atribuições da Companhia de Habitação Popular de Rondônia-COHAB/RO.
+**Art. 6º** - São atribuições da Companhia de Habitação Popular de Rondônia-COHAB/RO.
 
 I - administrar o Fundo de que trata a e propor políticas de aplicação dos seus recursos ; presente Lei
 
@@ -103,7 +103,7 @@ V - ordenar empenhos e pagamentos das despesas do Fundo; in
 
 VI - firmar convênios e contratos, clusive de empréstimos, juntamente com o Governo do Estado ou Mu Fun nicípio, referentes a recursos que serão administrados pelo do .
 
-**Art. 79** - O Conselho Estadual do Bem- -Estar Social será constituído de 05 (cinco) membros, a saber:
+**Art. 7º** - O Conselho Estadual do Bem- -Estar Social será constituído de 05 (cinco) membros, a saber:
 
 I - um representante do Poder Executivo;
 
@@ -123,7 +123,7 @@ $ 29 - A presidência do Conselho Esta dual do Bem-Estar Social será exercida p
 
 **§ 5º** - O mandato dos membros do Conse lho Estadual do Bem-Estar Social será de 02 (dois) anos, permiti da a recondução. S 69 - O mandato dos membros do Conse lho será exercida gratuitamente, ficando expressamente vedada a concessão de qualquer tipo de remuneração, vantagem ou benefício de natureza pecuniária.
 
-**Art. 89** - O Conselho reunir-se-á, ordi nariamente, uma vez por mês e, extraordinariamente, na forma que dispuser o regimento interno.
+**Art. 8º** - O Conselho reunir-se-á, ordi nariamente, uma vez por mês e, extraordinariamente, na forma que dispuser o regimento interno.
 
 **§ 1º** - As decisões do Conselho serão tomadas com a presença de, no mínimo 03 (três) de seus membros , tendo o Presidente o voto de qualidade.
 
@@ -131,7 +131,7 @@ $ 29 - A presidência do Conselho Esta dual do Bem-Estar Social será exercida p
 
 **§ 3º** - Para o seu pleno funcionamento, o Conselho Estadual do Bem-Estar Social fica autorizado autilizar os serviços infra-estruturais das unídades administrativas do Po der Executivo.
 
-**Art. 99** - Compete ao Conselho Estadual do Bem-Estar Social:
+**Art. 9º** - Compete ao Conselho Estadual do Bem-Estar Social:
 
 I - aprovar as diretrizes e normas pa
 

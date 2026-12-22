@@ -27,7 +27,7 @@ Modifica dispositivos da Lei orgânica do Ministério Público e dá outras prov
 
 o Governador do Estado da Paraíba, Faço saber que o Poder Legislativo decreta e eu san- .tono a seguinte Lei:
 
-**Art. 19** - O art . 44 da Lei Complementar n9 28, de 06 ~ ulho de 1982 (LEI ORG~NICA DO MINIST~RIO POBLICO), com a nova redação da . . pela Lei Complementar n9 08, de 21 de janeiro de 1991, passa a vigorar as seguintes modificações:
+**Art. 1º** - O art . 44 da Lei Complementar n9 28, de 06 ~ ulho de 1982 (LEI ORG~NICA DO MINIST~RIO POBLICO), com a nova redação da . . pela Lei Complementar n9 08, de 21 de janeiro de 1991, passa a vigorar as seguintes modificações:
 
 "Art. 44 - ................. ... ................ ...................... ...... . ..... . I -
 

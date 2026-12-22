@@ -39,9 +39,9 @@ Offclat 1º3415 do dia 22/12/95 Diário Publicado no SUPLEMEHTO 80 0ETO 0 SS A0 
 
 tivos e metas a que se refere este artigo, estão especificados no bojo desta Lei, obedecendo a seguinte estruturação: - Apresentação - Introdução - Aspectos gerais da economia rondonien se - Diretrizes globais - Metas governamentais regionalizadas por município
 
-**Art. 20** - Os valores orçamentários neces sários à consecução das ações previstas neste Plano, deverão ser discriminados, nos orçamentos anuais do Estado, obedecendo sem pre a disponibilidade de recursos.
+**Art. 2º** - Os valores orçamentários neces sários à consecução das ações previstas neste Plano, deverão ser discriminados, nos orçamentos anuais do Estado, obedecendo sem pre a disponibilidade de recursos.
 
-**Art. 39** - O Plano Plurianual será ajusta do anualmente, conforme determina a Emenda Constitucional nº 01, de 24 de agosto de 1990, no que se refere especificamente ao QUA DRO II, no qual estão contidas as metas por município, visando adequá-lo às circunstâncias emergentes no contexto sócio-econômi co e financeiro.
+**Art. 3º** - O Plano Plurianual será ajusta do anualmente, conforme determina a Emenda Constitucional nº 01, de 24 de agosto de 1990, no que se refere especificamente ao QUA DRO II, no qual estão contidas as metas por município, visando adequá-lo às circunstâncias emergentes no contexto sócio-econômi co e financeiro.
 
 **Art. 49** - O Plano Plurianual é compatível com o Orçamento Geral do Estado - 1996, a nível de programas subprogramas, como também em fiel observância ao que preceitua a 1ª Aproximação do Zoneamento Sócio-Econômico-Ecológico de Rondô nia e com a Lei de Diretrizes Orçamentárias de cada exercício.
 

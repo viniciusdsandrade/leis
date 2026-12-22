@@ -21,10 +21,10 @@ LEI N. 186, de 8 de NOVEMBRO de 1948 Estabelece gratificações par ra os Membro
 
 O Governador do Estado da Paraíba, Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei :
 
-**Art. 19** - Ficam estabelecidas, para cada um dos membros efetivos do Tribunal da Fazenda, e seu respectivo Secretário, as gratificações de cem cruzeiros (....M 100,00) e oitenta cruzeiros ($ 80,00), respectivamente, por comparecimento às sessões, não podendo o pagamento exceder de 5 sessões por mês.
+**Art. 1º** - Ficam estabelecidas, para cada um dos membros efetivos do Tribunal da Fazenda, e seu respectivo Secretário, as gratificações de cem cruzeiros (....M 100,00) e oitenta cruzeiros ($ 80,00), respectivamente, por comparecimento às sessões, não podendo o pagamento exceder de 5 sessões por mês.
 
 **Art. 2º** - Para ocorrer à despesa resultante desta Lei, no corrente exercício, è aberto o crédito especial de onze mil e seiscentos cruzeiros (@$ 11.600,00).
 
-**Art. 38** - Revogam-se as disposições em contrá rio. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 8 de novembro de 1948; 60º da Proclamacau da República. Soned tigres
+**Art. 3º** - Revogam-se as disposições em contrá rio. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 8 de novembro de 1948; 60º da Proclamacau da República. Soned tigres
 
 Publicado no dia 10 de novembro corrente, no DIÁRIO OFICIAL. Secretaria do Govêrno, 19 de novembro. de 19.48. NTAT SECRÉTÁRIO

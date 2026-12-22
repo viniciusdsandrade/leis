@@ -21,12 +21,12 @@ LEI N° 188, DE 9 DE NOVEMBRO DE 1948 Cria um Posto de H1- giene na cidade de Se
 
 O Presidente da Assembléia faz saber que o Poder Legislativo do Estado decreta e promulga a seguinte Lei:
 
-**Art. 18** - Fica criado um Posto de Higiene na cidade de Serraria.
+**Art. 1º** - Fica criado um Posto de Higiene na cidade de Serraria.
 
-**Art. 28** - Para atender a esta Lei o Govêrno do Es tado, em colaboração com a Prefeitura de Serraria, ut1lizará o prédio por esta construído, com a mesma finalidade.
+**Art. 2º** - Para atender a esta Lei o Govêrno do Es tado, em colaboração com a Prefeitura de Serraria, ut1lizará o prédio por esta construído, com a mesma finalidade.
 
-**Art. 38** - O Govêrno do Estado fica autorizado a abrir, no presente exercício, o crédito de l$ 50.000,00 ( Cin - quenta mil cruzeiros ), para os serviços de conclusão do pré - dio e instalação do Posto mencionado.
+**Art. 3º** - O Govêrno do Estado fica autorizado a abrir, no presente exercício, o crédito de l$ 50.000,00 ( Cin - quenta mil cruzeiros ), para os serviços de conclusão do pré - dio e instalação do Posto mencionado.
 
-**Art. 40** - Revogam-se as disposições em contrário. Paço da Assembléia Legislativa do Estado da Paraí ba, em 9 de Novembro de 1948. e trentz prar terna
+**Art. 4º** - Revogam-se as disposições em contrário. Paço da Assembléia Legislativa do Estado da Paraí ba, em 9 de Novembro de 1948. e trentz prar terna
 
 Pabltenda ao DIÁRIO OFICIAL de de suvestre DECRETANTA DE MENORETA SEDITEISIVA, de novelaro de 2948. tentato

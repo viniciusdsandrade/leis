@@ -23,7 +23,7 @@ Reconhece de Utilidade Pública a União Brasileira de Escritores • Secção d
 
 o GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 10** Fica reconhecida de Utilidade Pública a União Brasileira de Escritores - Secção da Paraíba UBEIPB, localizada 110 Município de João Pessoa, nes te Estado.
+**Art. 1º** Fica reconhecida de Utilidade Pública a União Brasileira de Escritores - Secção da Paraíba UBEIPB, localizada 110 Município de João Pessoa, nes te Estado.
 
 **Art. 2** 0 Esta Lei entra em vigor na data de sua publicação .
 

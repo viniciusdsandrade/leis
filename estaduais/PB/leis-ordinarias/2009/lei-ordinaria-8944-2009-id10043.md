@@ -33,7 +33,7 @@ Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
 I - promover a doação segura de sangue; 11 - conscientizar a população paraibana sobre a importância do ato de doar sangue; lU - garantir o estoque de sangue dispOIúvel nos bancos de sangue.
 
-Art. 30.> Esta Lei entra em VIgor na data de sua publicação.
+Art. 3º.> Esta Lei entra em VIgor na data de sua publicação.
 
 **Art. 4°** Revogam.se as disposições em contrário
 

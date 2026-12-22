@@ -19,7 +19,7 @@ GOVERNO DA PARAIBA LEl N. 2.098 de 8 de Maio de 19 59 Reestrutura o Depertanen t
 
 O Governador do Estado da Paraíba: Faço saber que o Poder Legioletivo decreta e eu sanciono a seguinte Lei:
 
-**Art. 19** - O Depart mento Istadual de Istatística (D.C. E.), Órgão subordinado diretamente ao Chefe do Poder Executivo, tem por fin elaborar e divagar as estatísticas de âmbito estadual mais aquelas de interêsse da administração e do desenvolvimento de qualquer atividade regional.
+**Art. 1º** - O Depart mento Istadual de Istatística (D.C. E.), Órgão subordinado diretamente ao Chefe do Poder Executivo, tem por fin elaborar e divagar as estatísticas de âmbito estadual mais aquelas de interêsse da administração e do desenvolvimento de qualquer atividade regional.
 
 **Art. 2º** - O F.C.D. é filiado ao Instituto Brasileiro- de Geocrafia e rotatistica e subordinado, técnicamente, ao Conse - lho Nacional de Setatistica.
 
@@ -53,7 +53,7 @@ V - Secção de Estatística Militar;
 
 VI - Serviço de Administração. Paríerafo único - A competência dos órgãos que as estruturan o D.E.E. será definida no Regimento a ser aprovado- por decreto do Governador do Estado, dentro de trinta (30) dias de publicação desta Lei.
 
-**Art. 59** - Fica o atual cargo efetivo de Diretor , Padrão "", do D.D.D., traroformado no cargo de Diretor Geral, Padrão"ã-3", do D.E.E., de provimento en comissão.
+**Art. 5º** - Fica o atual cargo efetivo de Diretor , Padrão "", do D.D.D., traroformado no cargo de Diretor Geral, Padrão"ã-3", do D.E.E., de provimento en comissão.
 
 **Art. 6º** - Ton a instituição das novas funções, ora criadas, o quadro dos Pinções Gratificadas, na parte referente vigorar na forma seguinte: 1 Diretor da Divisão de Estatística Fisiográfico, Demogrífica e Iconômica, FG-5; 1 Diretor de Divisão de Estatística Social, Cultu ral; Administrutiva e Política, FG-5; I Assistente Técnico e de Publicidade, sí bolo PG- -5; Serviço de Administração, PO-1; 1 Chefe de 1 Chefe do Serviço de Cartocrafia, FG-3; 1 Chefe da Cocção de Totatística Militar, 70-3; 1 Chefe da Socção de Importação e Export são, PG- З; 1 Chefe de Scoção do Reciatro Industrial, P0-3; Secção de Ronnomia e Pinanges, PO-3; heção de Tetatíntica Social e Culturel, Chefe -3: Ai Secção de Istatística Admirietetiva- e Politica, 03-31 F1-31 77-2 miro de Intatfetico-Anxil137, do
 

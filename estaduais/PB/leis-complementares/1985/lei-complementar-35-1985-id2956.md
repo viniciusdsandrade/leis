@@ -23,7 +23,7 @@ bro de 1981.
 
 O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA FAZ SABER QUE O PO DER LEGISLATIVO DO ESTADO DECRETA E PROMULGA A SEGUINTE LEI COMPLEMENTAR:
 
-**Art. 19** - 0 Art. 10 Comple zembro de 1981 pm • a vigorar co sadação: seguinte "Art. 10 - A criação unicípio so poder o das eleições ano anterior nunicipal depende ra da lel tadual, procodida comprovaç requisitos abelecidos legislação fo nesta leiẠỊạ
+**Art. 1º** - 0 Art. 10 Comple zembro de 1981 pm • a vigorar co sadação: seguinte "Art. 10 - A criação unicípio so poder o das eleições ano anterior nunicipal depende ra da lel tadual, procodida comprovaç requisitos abelecidos legislação fo nesta leiẠỊạ
 
 **Art. 29** - Esta Lel vigor publica gati ção rerogadas as disposições em arlo. contr Paço da Assemblela Jo ão Pessoa, 06 de malo de 1985. ( Evaldo Go Queiroz ) Sever ino alho Leite ) SECRETARIO Araújo M ( Efrain reis ) SECRETARIO
 

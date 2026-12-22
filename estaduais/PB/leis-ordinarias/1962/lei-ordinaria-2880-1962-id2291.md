@@ -25,10 +25,10 @@ O GOVERNADOR DO ESTADO DA PARAIBA! Faço saber que o Poder Legislativo decreta e
 
 **Art. 1º** - Fica o Govêrno do Estado autorizado a elevar para Cr$ 1.500,00 (hum mil e quinhentos cruzeiros) men sais, a pensão concedida pela Lei nº 466, de 3 de Abril d e 1950, a Esmeralda Alves de Oliveira.
 
-**Art. 22** - Para o cumprimento desta Lei, no cor rente exercício, fica, igualmente o Chefe do Poder Executivo autorizado a abrir o crédito especial necessário.
+**Art. 2º** - Para o cumprimento desta Lei, no cor rente exercício, fica, igualmente o Chefe do Poder Executivo autorizado a abrir o crédito especial necessário.
 
 **Art. 3º** - Constará dos futuros orçamentos, dota ção própria para o atendimento da presente Lei.
 
-**Art. 49** - Revogadas as disposições em contrário, esta Lei entrará em vigor na data de sua publicação. Palácio do Govêro de Estado da Paraíba, em João Pessoa, 3 0 de Julho de 1962; 748 da Proctemação da República.
+**Art. 4º** - Revogadas as disposições em contrário, esta Lei entrará em vigor na data de sua publicação. Palácio do Govêro de Estado da Paraíba, em João Pessoa, 3 0 de Julho de 1962; 748 da Proctemação da República.
 
 PUBLICADO NO D. OFICIAL DESTA DATA Em 311\_7 1 17.62

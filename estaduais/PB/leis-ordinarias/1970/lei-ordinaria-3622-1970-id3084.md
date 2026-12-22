@@ -21,6 +21,6 @@ LEI N.° 3.622 , de 24 de agosto de 19 70 Reconhece de utilidade pública a Soci
 
 O GOVERNADOR DO ESTADO DA PARAIBA! Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 12** - Fica reconhecida de utilidade pública a Sociedade de Amigos do Bairro da Bela Vista, da cidade de Campina Gran de •
+**Art. 1º** - Fica reconhecida de utilidade pública a Sociedade de Amigos do Bairro da Bela Vista, da cidade de Campina Gran de •
 
-**Art. 20** - Revogadas as disposições em contrário, esta lei entrará em vigor na data de sua publicação. Falácio do Govêmo do Estado da Paraíba, em João Pessoa, 24 de agôsto de 1970; 82º da Proclamação da República.
+**Art. 2º** - Revogadas as disposições em contrário, esta lei entrará em vigor na data de sua publicação. Falácio do Govêmo do Estado da Paraíba, em João Pessoa, 24 de agôsto de 1970; 82º da Proclamação da República.

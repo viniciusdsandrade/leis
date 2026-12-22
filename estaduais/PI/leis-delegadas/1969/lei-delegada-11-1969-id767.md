@@ -23,9 +23,9 @@ Dispõe sôbre licitação para compras, obras, serviços, alienações e da out
 
 O GOVERNADOR DO ESTADO DO PIAUÍ: Usando das atribuiçoes que lhe sao conferidas pela Resoluçao nº 90, de 02 de setembro de 1968, da Assembléia Legislativa do Estado, faz promulgar a seguin te Lei-Delegada:
 
-**Art. 10** - As licitações para compras, obras, ‚serviços e alienações; passam a reger-se, na adninistração direta e indireta, pelas normas estabelecidas nesta lei•
+**Art. 1º** - As licitações para compras, obras, ‚serviços e alienações; passam a reger-se, na adninistração direta e indireta, pelas normas estabelecidas nesta lei•
 
-**Art. 20** - As compras, obras e serviços efetuar-se-ão com estrita observân- ia do princípio da licitação.
+**Art. 2º** - As compras, obras e serviços efetuar-se-ão com estrita observân- ia do princípio da licitação.
 
 **§ 10** - A licitação só será dispensada nos casos previstos nesta lei.
 
@@ -49,7 +49,7 @@ Lei sax ne .de março de 19.62 11 de Dispõe sôbre licitação para compras, ob
 
 O GOVERNADOR DO ESTADO DO PIAUÍ: Usando das atribuições que lhe são conferidas pela Resolúção ne 90, de 02 de setembro de 1968, da Assembléia Legislativa do Estado, faz promulgar a seguin te Lei-Delegada:
 
-**Art. 10** - As licitações para compras, obras,, serviços e alienações; passan a reger-se, na adninistração direta e indireta, pelas normas estabelecidas nesta lei.
+**Art. 1º** - As licitações para compras, obras,, serviços e alienações; passan a reger-se, na adninistração direta e indireta, pelas normas estabelecidas nesta lei.
 
 **Art. 22** - As compras, obras e serviços efetuar-se-ão com estrita observância do princípio da licitação.
 
@@ -203,11 +203,11 @@ Art. 4e - Para a realização de tomada de preços, as Unidades Administrativas 
 
 **§ 20** - As Unidades Administrativas que, incidentalmente, não disponham de registro cadastral próprio, poderão socorrer-se do de outra.
 
-**Art. 50** - A publicidade das licitações será assegurada: 1. No caso de concorrência mediante publicação, em órgão oficial,e na imprensa diária, com antecedência mínima de quinze dias corridos, de notí - cia resumida de sua abertura com indicação do local em que os interessados poderão obter o ‚edital e tôdas as informações necessárias; 2. no caso de tomada de preços, mediante afixação de édital, com - antecedência de 8 (oito) dias corridos, em local acessível aos interessados e comunicação ès entidades de classe que os representam.
+**Art. 5º** - A publicidade das licitações será assegurada: 1. No caso de concorrência mediante publicação, em órgão oficial,e na imprensa diária, com antecedência mínima de quinze dias corridos, de notí - cia resumida de sua abertura com indicação do local em que os interessados poderão obter o ‚edital e tôdas as informações necessárias; 2. no caso de tomada de preços, mediante afixação de édital, com - antecedência de 8 (oito) dias corridos, em local acessível aos interessados e comunicação ès entidades de classe que os representam.
 
 **Parágrafo único** - A administração poderá utilizar outros meios de informação ao seu alcance, para maior divulgação das licitações, com o objetivo de an pliar a área de competição.
 
-**Art. 68** - No edital indicar-se-á, com antecedência prevista, pelo menos:
+**Art. 6º** - No edital indicar-se-á, com antecedência prevista, pelo menos:
 
 I - dia, hora e local;
 
@@ -225,13 +225,13 @@ VII - prazo máximo para o cumprimento do objeto da licitação;
 
 VIII - natureza da garantia, quando exigida.
 
-**Art. 70** - Na habilitação às licitações exigir-se-á dos interessados, em clusivamente, documentação relativa:
+**Art. 7º** - Na habilitação às licitações exigir-se-á dos interessados, em clusivamente, documentação relativa:
 
 I - à personalidadę jurídicą; 11 - & capaciaade tecnica;
 
 ll - A idoneidade financeira.
 
-**Art. 82** - As licitações para obras ou serviços admitirão os seguintes ' tegimes de execução:
+**Art. 8º** - As licitações para obras ou serviços admitirão os seguintes ' tegimes de execução:
 
 I - empleitada por preço global;
 
@@ -239,7 +239,7 @@ II - empleitada por preço unitário;
 
 III - administração contratada.
 
-**Art. 90** - Na fixação de critérios para julgamento das licitações levar-se-ão em conta, no interêsse do serviço público, as condições de qualidade, ' rendimento, praços, condições de pagamento, prazos e outras pertinentes, esta belecidas no edital.
+**Art. 9º** - Na fixação de critérios para julgamento das licitações levar-se-ão em conta, no interêsse do serviço público, as condições de qualidade, ' rendimento, praços, condições de pagamento, prazos e outras pertinentes, esta belecidas no edital.
 
 **Parágrafo único** - Será obrigatória a justificação escrita da autoridade empetente, sempre que não fôr escolhida a proposta de menor preço.
 
@@ -385,9 +385,9 @@ Lei sax ne .de março de 19.62 11 de Dispõe sôbre licitação para compras, ob
 
 O GOVERNADOR DO ESTADO DO PIAUÍ: Usando das atribuições que lhe são conferidas pela Resolúção ne 90, de 02 de setembro de 1968, da Assembléia Legislativa do Estado, faz promulgar a seguin te Lei-Delegada:
 
-**Art. 10** - As licitações para compras, obras,, serviços e alienações; passan a reger-se, na adninistração direta e indireta, pelas normas estabelecidas nesta lei.
+**Art. 1º** - As licitações para compras, obras,, serviços e alienações; passan a reger-se, na adninistração direta e indireta, pelas normas estabelecidas nesta lei.
 
-**Art. 22** - As compras, obras e serviços efetuar-se-ão com estrita observância do princípio da licitação.
+**Art. 2º** - As compras, obras e serviços efetuar-se-ão com estrita observância do princípio da licitação.
 
 **§ 19** - A licitação só será dispensada nos casos previstos nesta lei.
 

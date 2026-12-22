@@ -23,7 +23,7 @@ O Governador do Estado da Paraíba: Faço saber que o Foder Iegislativo decreta 
 
 **Art. 2º** - A Federação Atlética Paraibana obriga-se a franquear o Ginásio para a realização de climpísdas colegiais e universitá rias.
 
-**Art. 32** - É o Poder Executivo autorizado a abrir o necessá rio crédito especial, com vigência em dois (2) exercícios consecutivos, para atender à despesa decorrente da execução desta Lei.
+**Art. 3º** - É o Poder Executivo autorizado a abrir o necessá rio crédito especial, com vigência em dois (2) exercícios consecutivos, para atender à despesa decorrente da execução desta Lei.
 
 **Art. 4º** - Revogam-se as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, en João Pessoa, 4 de Fevereiro de 1959, 719 da Froclamação da República.
 

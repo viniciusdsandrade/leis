@@ -51,4 +51,4 @@ XI - Estabelecer diretrizes e praticar quaisquer atos de interesse do Programa E
 
 **Art. 3º** - Fica criado, na estrutura da Secreta ria da Agricultura e Abastecimento o cargo de Coordenador Estadual de Irrigação e Recursos Hídricos, Código DAS 101.3.
 
-**Art. 42** - Esta Lei entra em vigor na data de sua publicação, revogadas as disposições em contrário. PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 05 de novembro de 1982; 942 da Proclamação da Repú blica, CLÓVIS BEZERRA CAVALCANTI GOVERNADOR MARCOS LEMOS BARACUHY Secretário da Agricultura Abastecimento OSWALDO TRIGUEIRO DO VALLE Secretário da Administração
+**Art. 4º** - Esta Lei entra em vigor na data de sua publicação, revogadas as disposições em contrário. PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 05 de novembro de 1982; 942 da Proclamação da Repú blica, CLÓVIS BEZERRA CAVALCANTI GOVERNADOR MARCOS LEMOS BARACUHY Secretário da Agricultura Abastecimento OSWALDO TRIGUEIRO DO VALLE Secretário da Administração

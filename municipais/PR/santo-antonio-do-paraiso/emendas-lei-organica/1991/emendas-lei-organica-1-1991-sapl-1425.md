@@ -10,7 +10,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.santoantoniodoparaiso.pr.leg.br/norma/1425"
 fonte_texto: "https://sapl.santoantoniodoparaiso.pr.leg.br/media/sapl/public/normajuridica/1991/1425/emenda_n._01_de_1991_1.pdf"
 sha256_fonte: "2c015a57ff46aa3b984bd6d0d5a59e3bca4f0c8a52a741e6e364f0bf99ab9657"
-sha256_texto: "8997a37b3154cfef69194b4225e0a65f34c2556eff39324c33c87e35c1186fcb"
+sha256_texto: "031469d3531b33926fef83ccce9b3ff73fe429e87e81ab31f01494db5971ef85"
 baixado_em: "2026-10-15"
 ---
 
@@ -24,7 +24,7 @@ EMENDA A LEI ORGANICA DO MUNICÍPIO DE STe ANTE DO PARAÍSO, ESTADO DO PARANA, N
 
 **Art. 1º** - Fica suprido o parágrafo segundo (§2°) do art. 31, da Lei Orgânica do Município de Santo Antonio do Paraíso, Estado' do Paraná, promulgada em 06/05/90.
 
-**Art. 29** - O artigo 33 da Lei Orgânica do Município de Santo Antonio' do Paraíso, promulgada em 06/05/90, passa a vigorar com seguinte redação: "Art. 33 - Na mesma legislatura, no início dos trabalhos ' de cada semestre, poderá ser alterado, também,' por Resolução aprovada por dois terço dos Mem-' bros da Câmara, o índice pre-fixado, relativo ' a remuneração mensal dos vereadores, observados os limites máximo de até 10% (dez por cento) da remuneração total paga mensalmente aos Deputa-' dos Estaduais do Estado do Paraná, e o limite ' estabelecido pelo art. 38 das disposições constitucionais Transitórias da Constituição Fede-' ral."
+**Art. 2º** - O artigo 33 da Lei Orgânica do Município de Santo Antonio' do Paraíso, promulgada em 06/05/90, passa a vigorar com seguinte redação: "Art. 33 - Na mesma legislatura, no início dos trabalhos ' de cada semestre, poderá ser alterado, também,' por Resolução aprovada por dois terço dos Mem-' bros da Câmara, o índice pre-fixado, relativo ' a remuneração mensal dos vereadores, observados os limites máximo de até 10% (dez por cento) da remuneração total paga mensalmente aos Deputa-' dos Estaduais do Estado do Paraná, e o limite ' estabelecido pelo art. 38 das disposições constitucionais Transitórias da Constituição Fede-' ral."
 
 **Art. 3º** - Esta Emenda entrará em vigor na data de sua publicação, re troagindo a data de 01/02/91, ficando revogadas as demais' disposições em contrário. CAMARA MUNICIPAL DE SANTO ANTONIO DO PARAISO, EM 04 DE ABRIL DE 1.991. Joé ancio de Carvalho Presidente
 

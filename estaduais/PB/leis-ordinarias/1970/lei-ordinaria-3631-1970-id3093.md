@@ -21,8 +21,8 @@ LEI N.º 3.631, , de 24 de setembro de 1970 Reconhece de utilidade publica o Ins
 
 O GOVERNADOR DO ESTADO DA PARAIBA I Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei :
 
-**Art. 18** - Fica reconhecido de utilidade pública, o Instituto Frei Alberto, da cidade de Campina Grande.
+**Art. 1º** - Fica reconhecido de utilidade pública, o Instituto Frei Alberto, da cidade de Campina Grande.
 
-**Art. 22** - Esta Lei entrará em vigor, na data de sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pes 300, 24 de setembro de 1970; 828 da FrocIanação da Hopúb109 A
+**Art. 2º** - Esta Lei entrará em vigor, na data de sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pes 300, 24 de setembro de 1970; 828 da FrocIanação da Hopúb109 A
 
 20 CN 121 DESTA DATA : 26/09

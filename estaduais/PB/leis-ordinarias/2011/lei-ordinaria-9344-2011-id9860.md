@@ -29,7 +29,7 @@ O GOVERNADOR DO ESTADO DA PARAlBA:
 
 Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 10** Fica instituido, no Calendário Oficial do Estado da Paraíba, o Dia Estadual da Rede Feminina de Combate ao Câncer, a ser comemorado, anualmente, no dia da sua fWldação, em 07 de abril.
+**Art. 1º** Fica instituido, no Calendário Oficial do Estado da Paraíba, o Dia Estadual da Rede Feminina de Combate ao Câncer, a ser comemorado, anualmente, no dia da sua fWldação, em 07 de abril.
 
 **Art. 2°** O Dia Estadual da Rede Feminina de Combate ao Câncer sem reali7.ado com destaque e amplamente divulgado, ficando autorizado o Poder Público Estadual, através da Secretaria de Estado da Saúde e da Secretaria de Estado da Mulher e da Diversidade Humana, a estabelecer e organizar comissão com vistas a realizar atividades a serem desenvolvidas em escolas e repartições públicas durante o Dia ora instituído.
 

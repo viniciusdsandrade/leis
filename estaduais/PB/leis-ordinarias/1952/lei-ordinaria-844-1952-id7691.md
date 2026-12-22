@@ -35,7 +35,7 @@ LEI Nº 844, de 29 de novembro de 1952.
 
 **Art. 2º** - Para atender às despesas com a execu - çao da presente Lei, no exercício em curso, é o Chefe do Executivo autorizado a abrir o crédito especial até a importância de ...... Cr$ 2.000,00 (dois mil cruzeiros).
 
-**Art. 39** - Esta Lei entrará em vigor a partir de sua publicação, revogadas as disposições em contrário.
+**Art. 3º** - Esta Lei entrará em vigor a partir de sua publicação, revogadas as disposições em contrário.
 
 1° SECRETARIO Fernardo Paulo Carrilho Milanês
 

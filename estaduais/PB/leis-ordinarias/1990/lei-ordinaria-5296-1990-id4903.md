@@ -25,7 +25,7 @@ O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta 
 
 Art. lQ - Reconhece de utilidade pública o Circulo dos Trabalhadore s Cristãos de Cajazeiras, com sede na cidade do mesmo nome.
 
-Art. 2Q - Esta Lei, entrará em vigor na data de sua publicação, revogadas as disposições em contrário.
+Art. 2º - Esta Lei, entrará em vigor na data de sua publicação, revogadas as disposições em contrário.
 
 PALÃCIO DO GOVERNO DO ESTADO DA PARA!BA, em João Pessoa, 17 de julho de 1990; 102Q da Proclamação da República.
 

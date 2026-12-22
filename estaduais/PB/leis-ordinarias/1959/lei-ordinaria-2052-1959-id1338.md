@@ -19,10 +19,10 @@ GOVÊRNO DA PARAÍBA de 1959 LEl N. 2052 de 20 de Abril Autoriza o Govêrno do E
 
 O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta e eu sanciono a reguinte lei:
 
-**Art. 19** - Fica o Govêrno do Istado autorizado a elevar a pensão mensal concedida a DE Cleonice Neves de Luce na de la 900,00 (novecentos cruzeiros) para 0€ 4.000,00 (qua - tro mil cruzeiros).
+**Art. 1º** - Fica o Govêrno do Istado autorizado a elevar a pensão mensal concedida a DE Cleonice Neves de Luce na de la 900,00 (novecentos cruzeiros) para 0€ 4.000,00 (qua - tro mil cruzeiros).
 
 **Art. 2º** - Fara ocorrer às despesas decorren - tes da presente lei, fica o Precutivo autorizado a abrir o cré dito especial de t 48.000,00 (quarenta e oito mil cruzeiros).
 
-**Art. 38** - Ista Lei entrará em vigor a partir de 19 de Janeiro de 1959, revogadas as disposições em contrá - rio. Palácio do Govêrno do Estado da Papeiba, em João ressoa, 20 de Abril de 1959; 719 da Proclamagão da Repúbli ca. Deai 10,00
+**Art. 3º** - Ista Lei entrará em vigor a partir de 19 de Janeiro de 1959, revogadas as disposições em contrá - rio. Palácio do Govêrno do Estado da Papeiba, em João ressoa, 20 de Abril de 1959; 719 da Proclamagão da Repúbli ca. Deai 10,00
 
 PUBITADO NO D.O. - A 111:24/9 //959

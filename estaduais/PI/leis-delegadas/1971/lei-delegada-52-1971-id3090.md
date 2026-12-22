@@ -17,7 +17,7 @@ baixado_em: 2026-10-13
 
 02 de atembro de 1968, revigorada pela de n° 245/70, da Assembléia Legisla-
 
-**Art. 12** - É fixado en mais 3 (três) o número de cargos de Estatístico, Grupo 1 - Nível 18, e en 1 (hum) o de Eletricista, Grupo 4 - Nível 6, do quadro de Pes-
+**Art. 1º** - É fixado en mais 3 (três) o número de cargos de Estatístico, Grupo 1 - Nível 18, e en 1 (hum) o de Eletricista, Grupo 4 - Nível 6, do quadro de Pes-
 
 **Art. 20** - Revogadas as disposições en contrário, a presente Lei-Delegada en.
 

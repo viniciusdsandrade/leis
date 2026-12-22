@@ -21,8 +21,8 @@ LEI N. 1.348, de 19 de novembro de 1955 Autoriza a concessão de auxi 11o à Fed
 
 O Governador do Estado da Paraíbạ: Faço saber que o Poder Legislativo decreta • eu sanciono a seguinte Lei:
 
-**Art. 12** - Fica o Govêrno do Estado autorizado a abrir um crédito especial de 0$ 29.730,00 (vinte e nove m1),32 tecentos e trinta cruzeiros), destinado a auxiliar a Federação Atlética Paraibana para que participe do Campeonato Brasileiro de Baskett-ball, a realizar-se em Recife.
+**Art. 1º** - Fica o Govêrno do Estado autorizado a abrir um crédito especial de 0$ 29.730,00 (vinte e nove m1),32 tecentos e trinta cruzeiros), destinado a auxiliar a Federação Atlética Paraibana para que participe do Campeonato Brasileiro de Baskett-ball, a realizar-se em Recife.
 
-**Art. 28** - Revogam-se as disposições em contra r10. Palácio do Govêrno do Estado da Paraíba, •n João Pessoa, 19 de novembro de 1955.
+**Art. 2º** - Revogam-se as disposições em contra r10. Palácio do Govêrno do Estado da Paraíba, •n João Pessoa, 19 de novembro de 1955.
 
 PaUl1eada nO DIÁRJO OFICIAL DESTA DATA} GABIN-CIV, HOWARMADOR, 28-NOTO NOT0-195SșŚ гони

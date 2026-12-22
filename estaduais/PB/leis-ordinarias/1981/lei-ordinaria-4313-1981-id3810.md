@@ -23,7 +23,7 @@ O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e
 
 **Art. 1°** - Fica o Chefe do Poder Executivo autorizado a conceder a Dona Severina da Costa Filgueiras - solteira perante a Lei, mas, casada religiosamente com o ex-Agente Fiscal Edgar Guedes de Sou za, falecido no pleno exercício de suas funções quando se encontrava de serviço no Posto Fiscal de Cruz das Armas, nesta Capital - uma pen são mensal no valor de Cr$ 39.728,00 (trinta e nove mil, setecentos e vinte e olto cruzeiros).
 
-**Art. 29** - Para fazer jus à vantagem autorizada por este diploma legal, a beneficiária renunciarã à pequena pensão que ora percebe pelos cofres do Instituto de Previdência do Estado da Paraiba - IPEP.
+**Art. 2º** - Para fazer jus à vantagem autorizada por este diploma legal, a beneficiária renunciarã à pequena pensão que ora percebe pelos cofres do Instituto de Previdência do Estado da Paraiba - IPEP.
 
 **Art. 3º** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, \* 04 de dezembro de 1981; 939 da Proclamação da República. < L ( Tarcisio de Miranda Burity ) GOVERNADOR ( Oswaldo Trigueiro do Valle ) SECRETARIO DA/ ADMINISTRAÇÃO ( Geraido Medeiros ) SECRETARIO DAS FINANÇAS
 

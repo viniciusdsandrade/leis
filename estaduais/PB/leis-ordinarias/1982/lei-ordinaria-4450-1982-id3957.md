@@ -21,7 +21,7 @@ LEI N.° 4.450 Reconhece de utilidade pública a Fundação Assistencial e Hospi
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 19** - Fica reconhecida de utilidade pública a Fun dação Assistencial e Hospitalar de Queimadas, denominada "ADILES ERNESTO DE MELO".
+**Art. 1º** - Fica reconhecida de utilidade pública a Fun dação Assistencial e Hospitalar de Queimadas, denominada "ADILES ERNESTO DE MELO".
 
 **Art. 2º** - Esta Lei entrará em vigor na data de sua pu blicação, revogadas as disposições em contrário. PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pes soa, 10 de Dezembro de 1982; 942 da Proclamação da República. lelu Sena CLÓVIS BEZERRA CAVAICANTI GOVERNADOR Bel. Ananias Pordeus Gadelha Secretário do Interior e Justiça
 

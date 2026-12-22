@@ -25,9 +25,9 @@ O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta 
 
 Art. lQ - Fica denominado de Antonio de Oliveira Moura, o Posto Fiscal do Estado, construído, recentemente, na localidade de ITAMATAY, limite de Guarabira e Pirpirituba.
 
-Art. 2Q - Esta lei entra em vigor na data de sua publicação.
+Art. 2º - Esta lei entra em vigor na data de sua publicação.
 
-Art. 3Q - Regavam-se as disposições em contrário.
+Art. 3º - Regavam-se as disposições em contrário.
 
 PALÃCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa 08 de maio de 1995; 107Q da Proclamação da República.
 

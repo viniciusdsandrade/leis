@@ -21,8 +21,8 @@ LEI N. 616 de ?1 de de 19 51 novembro especial de .. que espoeifica.
 
 O Governador do Estado da Paralba, Paço sabor, ¡n› o Poder Logiclativo decreta e cu sanciono a sofuinte Loi :
 
-**Art. 18** - É o Poder Ixecutivo autorizado a abrir o crádito spocial de li 70.000,00 (setenta nil cruzei - ros), destinado a ocorrer ao paramento da não de óbra do Pôsto de letôno de Italian, nêsto istelo, mo está sendo cons truido em cooperação com a Divisão de Organização Sanitária do Ministério da Glucação e Saído.
+**Art. 1º** - É o Poder Ixecutivo autorizado a abrir o crádito spocial de li 70.000,00 (setenta nil cruzei - ros), destinado a ocorrer ao paramento da não de óbra do Pôsto de letôno de Italian, nêsto istelo, mo está sendo cons truido em cooperação com a Divisão de Organização Sanitária do Ministério da Glucação e Saído.
 
-**Art. 28** - levoram o as disposições em con trário. Palácio do Govêrno do Isinho da Paraína , em João Presoa, 21 de novembro de 1 951; 632 da Proclamação da tepultica. ou têm cuds de Lin
+**Art. 2º** - levoram o as disposições em con trário. Palácio do Govêrno do Isinho da Paraína , em João Presoa, 21 de novembro de 1 951; 632 da Proclamação da tepultica. ou têm cuds de Lin
 
 Publicada no DIÁRIO OFICIAL desta data.

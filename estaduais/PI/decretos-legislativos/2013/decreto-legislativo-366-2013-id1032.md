@@ -13,6 +13,8 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 366, de 13 de maio de 2013
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 ESTtU)()D()PM If} ASSEMBLEIA. LEGISLA TIVA
 
 Dispoe sobre a atribuicao do titulo de cidadania piauiense ao Sr. Jose Arimateia Dan/as Lopes.
@@ -21,11 +23,11 @@ o PRE IDE TE DA A SEMBI.F:IA LEel ..LATIVA DO ESTADO DO PIA i Fa90 saber que 0 P
 
 DECRETO LEGlSLA TIVO
 
-**Art. 10** Fica atribuido 0 Titulo de Cidadao Piauicnse 30 Jose Arirnateia Dantas -- Lopes. f.
+**Art. 1º** Fica atribuido 0 Titulo de Cidadao Piauicnse 30 Jose Arirnateia Dantas -- Lopes. f.
 
-**Art. 20** A entrega da honraria sera feita em essao olene da Assembleia Lcgislativa do Piaui.
+**Art. 2º** A entrega da honraria sera feita em essao olene da Assembleia Lcgislativa do Piaui.
 
-**Art. 30** Este Decreto Legislative entra em vigor na data de sua publicacao.
+**Art. 3º** Este Decreto Legislative entra em vigor na data de sua publicacao.
 
 PALACIO PETRONIO PORTELA, em Teres ina (PI). 13 de maio de 2013.
 

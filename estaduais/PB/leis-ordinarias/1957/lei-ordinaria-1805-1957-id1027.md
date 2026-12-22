@@ -19,6 +19,6 @@ ESTADO DA PARAÍBA ASSEMBLÉIA LEGISLATIVA João Pessoa, PL. IEI N$ 1.805, DE 30
 
 O Presidente da Assembléia faz saber que o Poder Legisl tivo do Estado decreta e pronulga a seguinte Lei:
 
-**Art. 19** - Fica aborto um crédito especial na importância de (: 50.000,00 (cinquenta n11 cruzeiros), destinado a ajudar a cong trução da Casa dos Pilhos de Sentenciados, nesta Capital.
+**Art. 1º** - Fica aborto um crédito especial na importância de (: 50.000,00 (cinquenta n11 cruzeiros), destinado a ajudar a cong trução da Casa dos Pilhos de Sentenciados, nesta Capital.
 
-**Art. 28** - A presente lei entrara en vigor na data de sua publicação, revogadas as disposições em contrário. Paço da Assembléia Legislativa do Estado da Paraiba, 30 de Dezembro de 1957• Fernand &2a1 Dania. PRESIDENTE 18 SECRETÁRIO Eduarderan 20 SECRETÁRIO
+**Art. 2º** - A presente lei entrara en vigor na data de sua publicação, revogadas as disposições em contrário. Paço da Assembléia Legislativa do Estado da Paraiba, 30 de Dezembro de 1957• Fernand &2a1 Dania. PRESIDENTE 18 SECRETÁRIO Eduarderan 20 SECRETÁRIO

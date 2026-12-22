@@ -19,7 +19,7 @@ GOVERNO DA PARAIBA LEl N. 1.822 de 26 de Fevereiro de 19 58 Autoriza a abertura 
 
 O Governador do Estado de Paraíba: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 19** - Fica o Govêrno do Estado autorizado a abrir, pe la Secretaria das Finanças, o crédito especial da importância de qua tro milhões, seiscentos e trinta e oito mil e duzentos cruzeiros (Q 4.638.200,00), destinado a ocorrer às despesas com a amortização e pagamento de juros da divida fundada interna, na forma abaixo discri minada:
+**Art. 1º** - Fica o Govêrno do Estado autorizado a abrir, pe la Secretaria das Finanças, o crédito especial da importância de qua tro milhões, seiscentos e trinta e oito mil e duzentos cruzeiros (Q 4.638.200,00), destinado a ocorrer às despesas com a amortização e pagamento de juros da divida fundada interna, na forma abaixo discri minada:
 
 a) - resgate das apolices da Dívida Pública emitidas de acordo com o Decreto n° 22, de dezembro de 1947: 1) - a sortear 1.298.200,00 sorteadas e ainda não apresen 2) - tadas 32.000,00 Juros das apolices da Dívida
 

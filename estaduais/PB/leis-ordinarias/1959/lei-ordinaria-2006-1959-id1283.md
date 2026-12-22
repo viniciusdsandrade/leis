@@ -21,7 +21,7 @@ LEI N. 2.006 de 18 de Março de 1959 Autoriza a abertura do crédito especial de
 
 O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Leis
 
-**Art. 19** - Fica o Poder Executivo autorizado a abrir o crédi to especial da quantia de 0$600.000,00 (seiscentos mil cruzeiros), para atender, no exercicio de 1959, ao pagamento de substituições no Ministé rio Publico.
+**Art. 1º** - Fica o Poder Executivo autorizado a abrir o crédi to especial da quantia de 0$600.000,00 (seiscentos mil cruzeiros), para atender, no exercicio de 1959, ao pagamento de substituições no Ministé rio Publico.
 
 **Art. 2º** - Revogam-se as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 18 de Março de 1959, 71ª da Proclamação da República.
 

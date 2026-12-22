@@ -23,7 +23,7 @@ LEI Nº 767, de 21 de agosto de 1952 Concede pensão a Maria Barbosa Ca - valcan
 
 **Art. 1°** - Fica concedida a Maria Barbosa Caval - canti de Albuquerque, viúva do funcionário publico estadual, Bugênio Cavalcanti de Albuquerque, a pensão mensal de G$ 500,00 ( quinhentos cruzeiros), a partir de 18 de Janeiro de 1952.
 
-**Art. 28** - E o Govêrno do Estado autorizado a abrir o crédito especial de Q$ 6.000,00 (seis mil cruzeiros) para atender às despesas decorrentes desta Lei, no presente exercicio.
+**Art. 2º** - E o Govêrno do Estado autorizado a abrir o crédito especial de Q$ 6.000,00 (seis mil cruzeiros) para atender às despesas decorrentes desta Lei, no presente exercicio.
 
 **Art. 32** - Revogan-se as disposições en contrário. Paço da Assembleia Legislativa do Estado da Pa - raíba, 21 de agôsto de 1952.
 

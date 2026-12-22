@@ -29,7 +29,7 @@ Art. 3ª - A Comissão Julgadora será constituída de 7 (sete) membros escolhid
 
 **Art. 5º** - Os candidatos colocados em segundo e terceiro lugares receberão diploma outorgado pela Assembléia Legislativa Estadual e CR$ 500.000,00 (Quinhentos mil cruzeiros) e CR$ 300.000,00 (trezentos mil cruzeiros) respectivamente, reajustados anualmente com base no salá rio mínimo da região.
 
-**Art. 69** - Os trabalhos sarão de, no mínimo, vinte (20) lau- das datilografadas em espaço dois (2) com setenta e dois batimentos datilográficos por linha e deverão ser entregues até o dia 3I de dezembro de cada ano, sob protocolo, na Assembléia Legislativa Estadual.
+**Art. 6º** - Os trabalhos sarão de, no mínimo, vinte (20) lau- das datilografadas em espaço dois (2) com setenta e dois batimentos datilográficos por linha e deverão ser entregues até o dia 3I de dezembro de cada ano, sob protocolo, na Assembléia Legislativa Estadual.
 
 **Art. 7º** - A entrega dos prêmios dar-se-á em sessão solene durante o mês de março do ano seguinte.
 

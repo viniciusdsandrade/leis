@@ -39,10 +39,10 @@ gos, sem prejuízo de vencimentos e vantagens.
 
 **§2** ° - Quando não aproveitados, na forma do parágra fo anterior, os servidores atingidos por êste artigo, poderão ser postos em disponibilidade.
 
-**Art. 30** - Esta Lei será regulamentada no prazo
+**Art. 3º** - Esta Lei será regulamentada no prazo
 
 trinta (30) dias a contar de sua vigência, relacionados os cargos de direção intermediária e de chefia em cada Autarquia do Estado.
 
-**Art. 49** - Ficam revogados os artigos 69 e 23, da Lei nº 3. 203, de 22 de outubro de 1904.
+**Art. 4º** - Ficam revogados os artigos 69 e 23, da Lei nº 3. 203, de 22 de outubro de 1904.
 
-**Art. 59** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 25 de outubro de 1966; 789 da Proclamação da República.
+**Art. 5º** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 25 de outubro de 1966; 789 da Proclamação da República.

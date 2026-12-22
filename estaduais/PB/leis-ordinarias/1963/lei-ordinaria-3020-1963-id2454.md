@@ -21,7 +21,7 @@ LEI N.° 3.020 , de 23 de abril de 19 63 Autoriza o Governo do Estado a abrir cr
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 12** - Autoriza o Govêrno do Estado a abrir um crédito especial de @ 700.000,00 (setecentos mil cruzeiros), des tinado à construção de um prédio para a Coletoria Estadual de Belém.
+**Art. 1º** - Autoriza o Govêrno do Estado a abrir um crédito especial de @ 700.000,00 (setecentos mil cruzeiros), des tinado à construção de um prédio para a Coletoria Estadual de Belém.
 
 **Art. 2º** - A presente Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Governo do Estado da Paraíba, em Joao Pessoa, 23 de abril de 1963; 75º da Proclamação da Repú blica. tecidora
 

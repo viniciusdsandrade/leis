@@ -23,13 +23,13 @@ O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e
 
 ### TÍTULO I DA APLICAÇÃO DA LEI DE EXECUÇÃO
 
-**Art. 19** - A Execução Penal no Estado far-se-á na confor midade das leis federais pertinentes, desta Lei e seu Regulamento.
+**Art. 1º** - A Execução Penal no Estado far-se-á na confor midade das leis federais pertinentes, desta Lei e seu Regulamento.
 
-**Art. 29** - Esta Lei aplicar-se-á igualdade ao preso pro visório e ao condenado pela Justiça Eleitoral ou Militar, quando reco lhidos a estabelecimento sujeito à jurisdição ordinária.
+**Art. 2º** - Esta Lei aplicar-se-á igualdade ao preso pro visório e ao condenado pela Justiça Eleitoral ou Militar, quando reco lhidos a estabelecimento sujeito à jurisdição ordinária.
 
-**Art. 39** - O Estado recorrerá, sempre que necessário, à cooperação da comunidade nas atividades da execução da pena e da medi da de segurança.
+**Art. 3º** - O Estado recorrerá, sempre que necessário, à cooperação da comunidade nas atividades da execução da pena e da medi da de segurança.
 
-**Art. 49** - Para efeito desta Lei considera-se:
+**Art. 4º** - Para efeito desta Lei considera-se:
 
 I - Condenado, a pessoa a quem foi imposta pena em sen tença definitiva;
 
@@ -45,7 +45,7 @@ IV - Internado, a pessoa submetida à medida de segurança em casa de custódia 
 
 #### CAPÍTULO I DA CLASSIFICAÇÃO
 
-**Art. 59** - A classificação dos condenados e os submetidos a medida de segurança, para efeito de individualização da execução, serã feita por Comissão Técnica de Classificação , tendo em vista o boletim individual, do qual constará:
+**Art. 5º** - A classificação dos condenados e os submetidos a medida de segurança, para efeito de individualização da execução, serã feita por Comissão Técnica de Classificação , tendo em vista o boletim individual, do qual constará:
 
 I - 0 exame criminológico;
 
@@ -53,9 +53,9 @@ II - Os sucessivos exames gerais de personalida de e projetivos.
 
 #### CAPÍTULO II DO TRABALHO E DA ASSISTÊNCIA
 
-**Art. 69** - 0 Estado prestara ao preso, ao inter nado e ao egresso, assistência necessária para o retorno ao conví vio social, com amplitude e forma previstas na Lei Federal e no regulamento.
+**Art. 6º** - 0 Estado prestara ao preso, ao inter nado e ao egresso, assistência necessária para o retorno ao conví vio social, com amplitude e forma previstas na Lei Federal e no regulamento.
 
-**Art. 79** - As condições e execução do trabalho externo e interno são as previstas na Lei Federal e no Regulamen to da presente Lei.
+**Art. 7º** - As condições e execução do trabalho externo e interno são as previstas na Lei Federal e no Regulamen to da presente Lei.
 
 ### TÍTULO III DA DISCIPLINA, DAS FALTAS, DAS SANÇÕES E DAS RECOMPENSAS
 

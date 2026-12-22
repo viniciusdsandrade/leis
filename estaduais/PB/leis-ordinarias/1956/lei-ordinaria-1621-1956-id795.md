@@ -21,8 +21,8 @@ LEI N1621 de 3 de dezembro de 10 56. altera dispositivo da Lei nº 850, de 6 de 
 
 O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta e eu sanciono a seguihte Lei:
 
-**Art. 10** - O art. 83 da Lei n° 850, de 6 de dezem bro de 1952, passará a ter a seguinte redação: meira pores que os e delta. na pri- vinte e cinco por cento (25%) das aulas e exer- ou dos trabalhos complementares, quando de carater obrigatorio.'
+**Art. 1º** - O art. 83 da Lei n° 850, de 6 de dezem bro de 1952, passará a ter a seguinte redação: meira pores que os e delta. na pri- vinte e cinco por cento (25%) das aulas e exer- ou dos trabalhos complementares, quando de carater obrigatorio.'
 
-**Art. 20** - Esta Lei entrara em vigor ainda no ano letivo em curso, revogadas as disposições em contrário. Palácio do Govêrno no Estado da Paraíba, em João Pessoa, 3 de dezembro de 1956, 680 da Proclamação da República.
+**Art. 2º** - Esta Lei entrara em vigor ainda no ano letivo em curso, revogadas as disposições em contrário. Palácio do Govêrno no Estado da Paraíba, em João Pessoa, 3 de dezembro de 1956, 680 da Proclamação da República.
 
 PUBLICADA NO DIARIO OFICIAL DE 5-DEZEMBRO-1956. GABINETE CIVIL, 5-DEZEMBRO-1956. T SEORETARIO DO GOVERNO

@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.saolourencodooeste.sc.leg.br/norma/1216"
 fonte_texto: "https://sapl.saolourencodooeste.sc.leg.br/media/sapl/public/normajuridica/1995/1216/emenda_n._04-1995.pdf"
 sha256_fonte: "3f7a181278fe2d0845ad3d38d19723110e833301912e3b86d14108d1191bd1d6"
-sha256_texto: "34bc4e27ab7d167be835e18b9991017ae8ad21542e2405e4c6b4cf3b04a30a3f"
+sha256_texto: "ec23155272c29e28d6fd3ed6185fcb05f8bfdd0aa5499ef2a3e9f19f8a9fba37"
 baixado_em: "2026-10-15"
 ---
 
@@ -33,7 +33,7 @@ Lei Orgânica do Município, com a seguinte redação: "Art. 168. - Parágrafo U
 
 Emenda
 
-**Art. 20.** - Esta entra em vigor na data de sua publicação.
+**Art. 2º.** - Esta entra em vigor na data de sua publicação.
 
 **Art. 3o.** - Revogam-se as disposições em contrário. Câmara Municipal de Vereadores de São Lourenço d'Oeste-SC., em 20 de abril de 1995. JO2 ANTONIO GARCIAS Presidente da câmara ZANIR MOSCHEN NAI ANTONIO GARBIN 1. Secretário 2. Secretário
 

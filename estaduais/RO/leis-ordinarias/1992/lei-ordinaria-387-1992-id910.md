@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 387, de 09 de abril de 1992
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 LEI NQ 387 DE 09 DE ABRIL DE 1992.
 
 Matéria vetada pelo Governador do Estado e mantida pela Assembléia Legislativa, do Projeto de Lei que "Dispõe sobre a regulamentação das atividades dos despachan tes, no Estado de Rondônia, e dá outras providências".
@@ -23,7 +25,7 @@ A Assembléia Legislativa do Estado de Rondo nia manteve, e eu, Silvernani Santo
 
 **Parágrafo único** - As atividades de que trata o "caput" deste artigo, junto às empresas públicas, socieda de de economia mista e fundação, desenvolver-se-ão independen tes de procuração.
 
-Art. 2Q - Compete à Academia de Polícia Civil expedir o Título de Habilitação e à Diretoria Geral do Depar tamento Estadual de Trânsito - DETRAN a expedição da respecti va Carteira Funcional.
+Art. 2º - Compete à Academia de Polícia Civil expedir o Título de Habilitação e à Diretoria Geral do Depar tamento Estadual de Trânsito - DETRAN a expedição da respecti va Carteira Funcional.
 
 **Art. 3°** - O candidato à função de Despachante deverá
 
@@ -39,13 +41,13 @@ II - submeter-se ã prova de habilitação por con curso na Academia de Polícia
 
 denciados pelo Departamento Estadual de Trânsito - DETRAN, ficam isentos das exigências do item II.
 
-Art. 4Q - os candidatos habilitados em concur so público receberão uma autorização provisória, com validade pelo período de 02 (dois) anos, correspondente ao estágio pro batório, a ser supervisionado pelo setor competente do Departa mento Estadual de Trânsito - DETRAN.
+Art. 4º - os candidatos habilitados em concur so público receberão uma autorização provisória, com validade pelo período de 02 (dois) anos, correspondente ao estágio pro batório, a ser supervisionado pelo setor competente do Departa mento Estadual de Trânsito - DETRAN.
 
 § 1Q -Os atuais despachantes credenciados pe Io Departamento Estadual de Trânsito - DETRAN, ficam obriga dos a freqüentarem o Curso de Formação de Despachantes a ser realizado na Academia de Polícia Civil, devendo ser observado a freqüência mínima de 90% (noventa por cento) da carga hora ria de aulas a serem ministradas.
 
 § 2Q - Cumpridas as formalidades previstas no parágrafo anterior, os despachantes aptos receberão o Certificado de Habilitação expedido pela Academia de Polícia Civil, habilitando-o a receber a Carteira Funcional junto ao Departa mento Estadual de Trânsito - DETRAN.
 
-**Art. 59** - O regulamento, o recebimento de re querimento e demais formalidades por ocasião de Concurso Pú blico à Categoria de Despachante fica sob a responsabilidade do Departamento Estadual de Trânsito - DETRAN, enquanto que a elaboração, aplicação e correção dos testes, além da devida análise de títulos, ficam sob total responsabilidade da Aca demia de Polícia Civil.
+**Art. 5º** - O regulamento, o recebimento de re querimento e demais formalidades por ocasião de Concurso Pú blico à Categoria de Despachante fica sob a responsabilidade do Departamento Estadual de Trânsito - DETRAN, enquanto que a elaboração, aplicação e correção dos testes, além da devida análise de títulos, ficam sob total responsabilidade da Aca demia de Polícia Civil.
 
 § 1Q - A proclamação do resultado final do Con curso é de total responsabilidade de órgão responsável por sua aplicação.
 
@@ -53,11 +55,11 @@ Art. 4Q - os candidatos habilitados em concur so público receberão uma autoriz
 
 .
 
-**Art. 69** - O concurso público ã Categoria de Despachante será de títulos e provas versando sobre legisla ção específica, estudos regionais, Língua Portuguesa e ainda sobre noções elementares de perícia técnica.
+**Art. 6º** - O concurso público ã Categoria de Despachante será de títulos e provas versando sobre legisla ção específica, estudos regionais, Língua Portuguesa e ainda sobre noções elementares de perícia técnica.
 
-**Art. 79** - Fica garantido aos integrantes da Categoria de Despachantes a concessão de licenças de suas fun ções, pelo período máximo de 2 (dois) anos, prorrogáveis por mais um período consecutivamente, após a devida deliberação do Conselho Diretor do Departamento Estadual de Trânsito - DETRAN.
+**Art. 7º** - Fica garantido aos integrantes da Categoria de Despachantes a concessão de licenças de suas fun ções, pelo período máximo de 2 (dois) anos, prorrogáveis por mais um período consecutivamente, após a devida deliberação do Conselho Diretor do Departamento Estadual de Trânsito - DETRAN.
 
-**Art. 89** - são deveres do despachante:
+**Art. 8º** - são deveres do despachante:
 
 I - sujeitar-se ã fiscalização do Departamento Estadual de Trânsito - DETRAN;
 
@@ -75,7 +77,7 @@ b) - os negócios de que estiver encarregado, com as respectivas conclusões e c
 
 c) - ser rubricado e numerado pelo órgão de signado pelo Departamento Estadual de Trânsito - DETRAN.
 
-**Art. 99** - É vedado ao despachante atingido pe Ias disposições desta Lei:
+**Art. 9º** - É vedado ao despachante atingido pe Ias disposições desta Lei:
 
 I - desempenhar cargo ou função pública;
 

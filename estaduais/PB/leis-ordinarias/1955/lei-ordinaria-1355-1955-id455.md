@@ -23,7 +23,7 @@ O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta 
 
 **Parágrafo único** - Estas funções serão exercidas por professor de Colégio oficial do Estado, indicado pelo Diretor.
 
-**Art. 20** - As aulas de que trata o art. 98,549, da lei n° 864, de 30 de dezembro de 1952, passam a ser remunera das à razão de ($ 50,00 (cinquenta cruzeiros).
+**Art. 2º** - As aulas de que trata o art. 98,549, da lei n° 864, de 30 de dezembro de 1952, passam a ser remunera das à razão de ($ 50,00 (cinquenta cruzeiros).
 
 **Art. 3º** - Durante os periodos de férias escolares de janeiro-fevereiro e de julho, os professores dos Colé- glos Estaduais que ministrarem aulas excedentes, terão direito a importância correspondente à media da gratificação por aulas excedentes, calculada sôbre os últimos cinco (5) mêses do exercício anterior.
 

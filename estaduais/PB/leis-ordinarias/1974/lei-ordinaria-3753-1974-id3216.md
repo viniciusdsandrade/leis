@@ -21,7 +21,7 @@ LEI N.° 3.753 , de 25 de junho de 19 74 Dispõe sobre o reajustamento ex cepcio
 
 O GOVERNADOR DO ESTADO DA PARAIBA i Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei :
 
-**Art. 19** - Fica permitido, ca caráter excepcional, o reajustamento de preços dos contratos en vigor para execu - ção de obras, celebrados por órgão da Administração direta ou Autárquica, que não contenham cláusula de revisão de preços ou conte nham disposição impeditiva da mesma. Parágrafo Unico - O reajustamento não se aplica dos contratos firnados con prazo de execução da obra inferior a 6 (seis) meses.
+**Art. 1º** - Fica permitido, ca caráter excepcional, o reajustamento de preços dos contratos en vigor para execu - ção de obras, celebrados por órgão da Administração direta ou Autárquica, que não contenham cláusula de revisão de preços ou conte nham disposição impeditiva da mesma. Parágrafo Unico - O reajustamento não se aplica dos contratos firnados con prazo de execução da obra inferior a 6 (seis) meses.
 
 **Art. 2°** - O Poder Executivo fixará os crité - rios e índice de correção aplicáveis aos reajustanentos de luc tra ta esta Lei.
 

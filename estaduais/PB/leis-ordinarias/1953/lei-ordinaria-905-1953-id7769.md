@@ -21,13 +21,13 @@ LEI N. 905, de 3 de 1953 • de agosto Autoriza o Executivo a cooperar com a Pre
 
 O Governador do Estado da Paraíba; Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 19** - É o Executivo autorizado a cooperar com o Município de Monteiro para a conclusão das obras indispen saveis ao funcionamento do conjunto representado pelo hotel as fontes medicinais existentes na sede daquele município.
+**Art. 1º** - É o Executivo autorizado a cooperar com o Município de Monteiro para a conclusão das obras indispen saveis ao funcionamento do conjunto representado pelo hotel as fontes medicinais existentes na sede daquele município.
 
 **Art. 2°** - A cooperação dependerá da assinatu+ ra do contrato, acôrdo ou convênio, em que a Prefeitura de Monteiro, autorizada pela Lei Municipal n° 61, de 31 de dezembro de 1951, cederá ao Govêrno do Estado todos os direitos de exploração do hotel e das fontes próximas ao mesmo, inclusive para con cessão a terceiros.
 
-Art. 30º- O Govêrno do Estado concluirá o con junto destinado à exploração, conforme os projetos e plantas Já aprovados, iniciando administrativamente a exploração se assim entender, ou concedendo êsse direito a terceiros mediante con - corrência pública.
+Art. 3ºº- O Govêrno do Estado concluirá o con junto destinado à exploração, conforme os projetos e plantas Já aprovados, iniciando administrativamente a exploração se assim entender, ou concedendo êsse direito a terceiros mediante con - corrência pública.
 
-**Art. 40** - Fica o Executivo autorizado a contrair empréstimo e a abrir o crédito especial até a importância de quatrocentos mil cruzeiros ($ 400.000,00), com vigência em
+**Art. 4º** - Fica o Executivo autorizado a contrair empréstimo e a abrir o crédito especial até a importância de quatrocentos mil cruzeiros ($ 400.000,00), com vigência em
 
 Publicada no DIÁRIO OFICIAL desta data. SECRETARIA DO GOVERNO, 8-Agosto 1953. SECRETÁRIO
 

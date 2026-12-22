@@ -21,7 +21,7 @@ Lei n.
 
 Fixa o quadro de Pessoal do De partamento de Administração Geral - DAG - e dá otras providências. GOVERNADOR DO ESTADO DO PIAUI Хуфи ка олах Раеабоаесте 'е капсіло е ротико а лоие» мих No uso das suas atribuições legais, com fundamento no Ato Institucional nº 8, de 1969, e Resolução nº 90, de 02 de setembro de 1968, da Assembléia Legislativa do Estado, faz promulger a seguinte Lei-Delegada:
 
-**Art. 10** - Fica aprovado o Quadro de Pessoal do Departanento de Administração Geral - DAG -, nos têrmos do Anexo.
+**Art. 1º** - Fica aprovado o Quadro de Pessoal do Departanento de Administração Geral - DAG -, nos têrmos do Anexo.
 
 **Art. 20** - O Chefe do Executivo, através de Decreto promoverá o enquadra mento do pessoal em serviço naquela repartição.
 
@@ -37,9 +37,9 @@ Lei n.
 
 Fixa o quadro de Pessoal do De partamento de Administração Geral - DAG - e de otras providências. GOVERNADOR DO ESTADO DO PIAUI Aço ábar diax Pida Legalvo decreta e eu manciono e promulgo a seguinte Mx No uso das suas atribuições legais, con fundemento no Ato Institucional 'de 1969, e Resolução nº 90, de 02 de setembro de 1968, da Assembléia na 8, Legislativa do Estado, faz pronulger a seguinte Lei-Delegada:
 
-**Art. 10** - Fica aprovado o quadro de Pessoal do Departemento de Administração Geral - DAG -, nos termos do Anexo.
+**Art. 1º** - Fica aprovado o quadro de Pessoal do Departemento de Administração Geral - DAG -, nos termos do Anexo.
 
-**Art. 20** - O Chefe do Executivo, através de Decreto promoverá o enquadra mento do pessoal em serviço naquela repartição.
+**Art. 2º** - O Chefe do Executivo, através de Decreto promoverá o enquadra mento do pessoal em serviço naquela repartição.
 
 **Art. 3º** - O Departanento de Administração Geral - DAG - fara, dentro dos princípios de Reforma Administrativa do Estado, o Plano de Classificação dos Cargos, constantes do Anexo à presente lei, que será aprovado por Decreto do Poder Executivo. Art, 4e - Revogadas as disposições em contrário, a presente Lei-Delega- da entrará em vigor na data de sua publicação. PALÁCIO DO GOVÊRNO DO ESTADO DO PIAUI 02 de junho de 1969 m Tere: Ovalco cae бізоно vindo da 5000 Selada, numerada, sancionada e promulgada a presente Lei-Delegada na Secretaria do Govêrno, aos dois dias do més de junho do ano de mil novecentos e sessenta e nove. но AURINO NUNES FILHO SECRETARIO DE ESTADO DO GOVERNO
 

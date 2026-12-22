@@ -29,7 +29,7 @@ O GOVERNADOR DO ESTADO DA PARAÍBA:
 
 Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 10** Fica incluída no Calendário de Eventos Turísticos do Estado da Paraíba "O Auto do Natal Luz". realizado anualmente na última quinzena de dezembro pelo Colégio da Luz, em Guarabita, neste Estado.
+**Art. 1º** Fica incluída no Calendário de Eventos Turísticos do Estado da Paraíba "O Auto do Natal Luz". realizado anualmente na última quinzena de dezembro pelo Colégio da Luz, em Guarabita, neste Estado.
 
 Art. 2" Esta Lei entra em vigor na data de sua. publicação. , , PALACIO DO GOVERNO DO ESTADO DA PARAIBA, em João Pessoa, 07 de maio • de 2010; 1220 da Pro ão da República.
 

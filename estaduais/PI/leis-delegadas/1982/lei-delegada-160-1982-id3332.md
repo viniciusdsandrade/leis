@@ -51,7 +51,7 @@ LEI-DELEGADA BEI N° 160 DE 15 DE Julho DE 1982 Altera o art. 14, da Lei-Delegad
 
 O Governador do Estado do Piauí usando das atribuições que lhe confere a Resolução nº 143, da Assem bléia Legislativa do Estado, promulga a seguinte Lei-Delegada:
 
-**Art. 19** - O art. 14, da Lei-Delegada n° 115, de 02 de abril de 1974 passa a vigorar com a seguinte redação: "Art. 14 - O Conselho Estadual de Cultura terá a organização e as atribuições que lhe der o regulamento próprio, baixadope lo Secretário da Cultura, depois aprovado pelo Governador do Estado, e no qual sejam consignadas as regras seguintes:
+**Art. 1º** - O art. 14, da Lei-Delegada n° 115, de 02 de abril de 1974 passa a vigorar com a seguinte redação: "Art. 14 - O Conselho Estadual de Cultura terá a organização e as atribuições que lhe der o regulamento próprio, baixadope lo Secretário da Cultura, depois aprovado pelo Governador do Estado, e no qual sejam consignadas as regras seguintes:
 
 I - São, entre outras, atribuições do Conselho:
 

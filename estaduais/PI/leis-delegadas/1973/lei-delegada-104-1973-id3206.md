@@ -17,20 +17,20 @@ baixado_em: 2026-10-13
 
 ta no se 28 cobate 19zz
 
-**Art. 19** - Fica criado o cargo de Eletromecânico, nível 17, no Qua
+**Art. 1º** - Fica criado o cargo de Eletromecânico, nível 17, no Qua
 
-**Art. 29** - Revogadas as disposições em contrário, a presente Lei
+**Art. 2º** - Revogadas as disposições em contrário, a presente Lei
 
 se no de 28 dederado 1913. Dispõe sobre o Quadro de Pessoal do
 
 FXXXXXXxXX\*XXXX\*XXXXXXXX\*XXxXXXXXXX\*XXX\*xxXXXxXXXXXXXX\*XxXxXX\*: No uso de suas atribuições legais e com fundamento no Ato Institucional n° 8,
 
-**Art. 19** - Fica criado o cargo de Eletromecânico, nível 17, no Qua
+**Art. 1º** - Fica criado o cargo de Eletromecânico, nível 17, no Qua
 
-**Art. 29** - Revogadas as disposições em contrário, a presente Lei PALACIO DO GOVERNO DO ESTADO DO PIAUI, en Teresina, 28 de dezem.
+**Art. 2º** - Revogadas as disposições em contrário, a presente Lei PALACIO DO GOVERNO DO ESTADO DO PIAUI, en Teresina, 28 de dezem.
 
 лн patente
 
-**Art. 19** - Fica criado o cargo de Eletromecânico, nível 17, no Qua
+**Art. 1º** - Fica criado o cargo de Eletromecânico, nível 17, no Qua
 
-**Art. 29** - Revogadas as disposições em contrário, a presente Lei
+**Art. 2º** - Revogadas as disposições em contrário, a presente Lei

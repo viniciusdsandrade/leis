@@ -21,9 +21,9 @@ LEI N.° 4.991 dezembro 18 de Autoriza abertura de crédito suplementar ao vi ge
 
 O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 10** - Fica o Poder Executivo autorizado a abrir um crédito suplementar no Orçamento Vigente, no valor de CZ$ ............. 5.000.000.000,00 (cinco bilhões de cruzados), destinado ao custeio das despesas com Pessoal, ativo e inativo, e amortização de encargos da dí vida, no exercício de 1987.
+**Art. 1º** - Fica o Poder Executivo autorizado a abrir um crédito suplementar no Orçamento Vigente, no valor de CZ$ ............. 5.000.000.000,00 (cinco bilhões de cruzados), destinado ao custeio das despesas com Pessoal, ativo e inativo, e amortização de encargos da dí vida, no exercício de 1987.
 
-**Art. 29** - Os recursos para cobertura do crédito autoriza do no artigo anterior serão definidos nos respectivos Decretos de aber tura.
+**Art. 2º** - Os recursos para cobertura do crédito autoriza do no artigo anterior serão definidos nos respectivos Decretos de aber tura.
 
 **Art. 39** - Esta Lei entra em vigor na data de sua publica ção.
 

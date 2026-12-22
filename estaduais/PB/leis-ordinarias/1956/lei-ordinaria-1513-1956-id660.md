@@ -21,10 +21,10 @@ LEI N. 1.513, de 23 de de 19 56 agosto Concede auxfl1o à Associ no Estado da a 
 
 O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta • eu sanciono a seguinte Lei:
 
-**Art. 10** - Fica concedido à Associação dos SeI vidores Públicos no Estado da Paraíba (ASPEP) o auxí11o de vinte e cinco mil cruzeiros (a 25.000,00), destinado a ocorrer às despesas com a sua representação no Terceiro Congresso dos Bervidores Públicos, realizado na Capital do Estado da Bahia, no mês de julho dêste ano.
+**Art. 1º** - Fica concedido à Associação dos SeI vidores Públicos no Estado da Paraíba (ASPEP) o auxí11o de vinte e cinco mil cruzeiros (a 25.000,00), destinado a ocorrer às despesas com a sua representação no Terceiro Congresso dos Bervidores Públicos, realizado na Capital do Estado da Bahia, no mês de julho dêste ano.
 
-**Art. 28** - Fica o Chefe do Executivo Estadual autorizado a abrir o crédito especial necessário para a execy ção da presente Lei.
+**Art. 2º** - Fica o Chefe do Executivo Estadual autorizado a abrir o crédito especial necessário para a execy ção da presente Lei.
 
-**Art. 30** - Revogam-se as disposições em contrá I1O. Palácio do Govêrno do Estado da Paraíba, João Pessoa, 23 de agosto de 1956, 689 da Proclamação de Repi blica.
+**Art. 3º** - Revogam-se as disposições em contrá I1O. Palácio do Govêrno do Estado da Paraíba, João Pessoa, 23 de agosto de 1956, 689 da Proclamação de Repi blica.
 
 Publicada no DIÁRIO OFICIAL desta data. GABINETE CIVIL, 26-AGOSTO-1956. SECRETARIO DO GOVERTO

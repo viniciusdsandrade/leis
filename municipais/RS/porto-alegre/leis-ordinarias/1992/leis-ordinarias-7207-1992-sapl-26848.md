@@ -12,7 +12,7 @@ versao_texto: "texto integral anexado no SAPL municipal; Processo 2726527265/199
 fonte: "https://legislacao.portoalegre.rs.gov.br/norma/26848"
 fonte_texto: "https://legislacao.portoalegre.rs.gov.br/media/sapl/public/normajuridica/sirel/Lei%207207.pdf"
 sha256_fonte: "2adafab05c9ff2219b17f5e63e79b35faf82087bc7b36debad4d1eab124cd77a"
-sha256_texto: "d7209a08547734ecd686bbbc31681301f2c898101a252497d40df52b8580fdce"
+sha256_texto: "befbb8f2fff9dc358bc0022aeb800b874d0c170d23ffea9be418bffdb58910c4"
 baixado_em: "2026-12-22"
 ---
 
@@ -38,17 +38,17 @@ I I I
 
 "Art. 25 - O exercício do Cargo em Comissão de Conselheiro Tutelar deverá ser de ~edicação Exclusiva."
 
-**Art. 52** - Altere-se o arte 26 da Lei n2 6787/91, que passa a ter a seguinte redação: "Art. 26 - Na qualidade de membros eleitos por mandato, os Conselheiros Tutelares serão nomeados em Cargos em Comis sao, por ato do Prefeito, e exonerados ao seu término.
+**Art. 5º** - Altere-se o arte 26 da Lei n2 6787/91, que passa a ter a seguinte redação: "Art. 26 - Na qualidade de membros eleitos por mandato, os Conselheiros Tutelares serão nomeados em Cargos em Comis sao, por ato do Prefeito, e exonerados ao seu término.
 
 **Parágrafo único** - O vencimento básicQ do Conselheiro Tutelar corresponderá ao nivel Técnico-Cientifico."
 
-**Art. 62** - Revoga-se o arte 28 da Lei n2 6787/91.
+**Art. 6º** - Revoga-se o arte 28 da Lei n2 6787/91.
 
-**Art. 72** - As despesas decorrentes desta Lei correrão por conta das dotações orçamentárias da Secretaria do Governo Municipal. , ,.
+**Art. 7º** - As despesas decorrentes desta Lei correrão por conta das dotações orçamentárias da Secretaria do Governo Municipal. , ,.
 
-**Art. 82** - Esta Lei tera vigencia até o dia 31 de mar ço de 1993.
+**Art. 8º** - Esta Lei tera vigencia até o dia 31 de mar ço de 1993.
 
-**Art. 92** - Esta Lei entra em vigor na data de sua p~ blicação.
+**Art. 9º** - Esta Lei entra em vigor na data de sua p~ blicação.
 
 **Art. 10** - Revogam-se as disposições em contrário. PREFEITURA MUNICIPAL DE PORTO ALEGRE, 30 de dezem-
 

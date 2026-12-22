@@ -23,6 +23,6 @@ O Governador do Estado de Paraíba: Faço saber que o Poder Legislativo decreta 
 
 **Art. 1º** - Fica reconhecida de utilidade pública a " Associação de Proteção à Maternidade e à Infância", de São José de Piranhas, no municí - pio do mesmo nome.
 
-**Art. 29** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 29 de Dezembro de 1958, 70º da Proclamação da Republica. sedi LORI
+**Art. 2º** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 29 de Dezembro de 1958, 70º da Proclamação da Republica. sedi LORI
 
 PUBLICADO NO D.O. DESTA DATA Em 3 / 1 /1959 ef

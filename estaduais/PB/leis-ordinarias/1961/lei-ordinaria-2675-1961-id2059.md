@@ -21,7 +21,7 @@ LEI N.° 2.675 , de 22 de dezembro de 19 61 Cria o nunicipio de Ria cho dos Cava
 
 O GOVERNADOR DO ESTADO DA PARAIBA I Faço saber que o Poder Legislativo, decreta e eu sanciono a seguinte Lei:
 
-**Art. 19** - É criado o município de Riacho dos Cavalos, com séde no Distrito de igual nome, que fica clevado à categoria de Cidade.
+**Art. 1º** - É criado o município de Riacho dos Cavalos, com séde no Distrito de igual nome, que fica clevado à categoria de Cidade.
 
 **Art. 2º** - Os limites do municipio de Riacho dos Cavalos se rão os mesmos do atual Distrito, fixados na vigente Lei de Divisão Admi - nistrativa do Estado.
 

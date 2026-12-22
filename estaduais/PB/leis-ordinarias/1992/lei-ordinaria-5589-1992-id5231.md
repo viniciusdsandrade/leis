@@ -23,11 +23,11 @@ Denomina de FRANCISCO DEODATO DO NASCIMENTO o Grupo Escolar Estadual do distrito
 
 O GOVERNA DOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 19** - Fica denominad o FRANCISCO DEODATO DO NASCIMENTO o Grupo Escolar Estadual de são Domingos, no Município de Cabaceiras.
+**Art. 1º** - Fica denominad o FRANCISCO DEODATO DO NASCIMENTO o Grupo Escolar Estadual de são Domingos, no Município de Cabaceiras.
 
-**Art. 29** - Esta Lei entra em vigor na data de sua publ! cação.
+**Art. 2º** - Esta Lei entra em vigor na data de sua publ! cação.
 
-**Art. 39** - Revogam-s e as disposiçõ es em contrário .
+**Art. 3º** - Revogam-s e as disposiçõ es em contrário .
 
 PALÃCIO DO GOVERNO DO ESTADO DA PARAIBA, em João Pessoa, 28 de maio de 1992; 1049 da Proclamaç ão da República .
 

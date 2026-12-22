@@ -12,7 +12,7 @@ versao_texto: "texto integral anexado no SAPL municipal; Processo 1653916539/199
 fonte: "https://legislacao.portoalegre.rs.gov.br/norma/25468"
 fonte_texto: "https://legislacao.portoalegre.rs.gov.br/media/sapl/public/normajuridica/sirel/Lei%206665.pdf"
 sha256_fonte: "a171f6351e554a70a40e4c1706a1b44b12191a6ee95feddd7f5436704fec8fdf"
-sha256_texto: "637a56cd63247003d829f1e99655abd8ce4a0cb06b1138c95db0d062249d55b5"
+sha256_texto: "fbff81d0fa4232ee1e31dd173210dc0259d4011a86058ad221905e37167d9771"
 baixado_em: "2026-12-22"
 ---
 
@@ -52,7 +52,7 @@ c) indicação das dotações orçamentárias, por onde correrão as despesas e 
 
 d) o período para sua aplicação e despesa a que se destina o adiantamento, dentre das contidas no art. 1º.
 
-**Art. 32** - Para cada adiantamento serão extraídas tantas notas de empenho quantas forem as dotações orçamentárias das despesas constantes da requisição.
+**Art. 3º** - Para cada adiantamento serão extraídas tantas notas de empenho quantas forem as dotações orçamentárias das despesas constantes da requisição.
 
 **Art. 4º** - O adiantamento de numerário previsto nesta Lei só poderá ser feito para valores correspondentes até 300 (trezentas) vezes o valor do Bonus do Tesouro Nacional- BTNou índice que o substituir.
 

@@ -117,7 +117,7 @@ XII - Exercer outras competências necessárias ao cumprimento de suas finalidad
 
 ##### Seção I Do Gabinete do Secretario
 
-**Art. 39** - Ao Gabinete do Secretário compete:
+**Art. 3º** - Ao Gabinete do Secretário compete:
 
 I - prestar assistência ao titular da pasta em suas a tarefas administrativas.
 

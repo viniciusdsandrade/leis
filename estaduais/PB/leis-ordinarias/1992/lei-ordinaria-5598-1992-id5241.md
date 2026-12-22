@@ -25,7 +25,7 @@ O GOVERNA DOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta
 
 Art. lQ - Fica reconhecid a de Utilidade Pública a ASSOCIAÇÃO COMUNITÃRIA RURAL DE RUSSO VELHO, com sede e foro na cidade de Lastro, neste Estado.
 
-Art. 2Q - Esta Lei entra em vigor na data da sua publicação.
+Art. 2º - Esta Lei entra em vigor na data da sua publicação.
 
 PALÃCIO DO GOVERNO DO ESTADO DA PARA!BA, em João Pessoa, 28 de maio de 1992; 104Q da Proclamaç ão da República .
 

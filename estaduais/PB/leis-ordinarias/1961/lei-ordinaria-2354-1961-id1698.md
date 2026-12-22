@@ -23,6 +23,6 @@ O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decrete 
 
 **Art. 1º** - Pica o Chefe do Executivo autorizado a ele var de ià 3.000,00 (três mil cruzeiros) para (r 4.000,00 (quatro mil cruzeiros) a pensão nensal concedida a Fulina de Farias Ra mos, viúva do ex-servidor público do Estado, Heronides Ramos.
 
-**Art. 29** - Fica ainda o Chefe do Executivo autoriza do a abrir pela Secretaria competente o crédito correspondente à ele vação da referida pensão.
+**Art. 2º** - Fica ainda o Chefe do Executivo autoriza do a abrir pela Secretaria competente o crédito correspondente à ele vação da referida pensão.
 
 **Art. 3º** - A presente Lei entrará em vigor a partir de sua publicação, revocadas as disposiçõos em contrário. Palácio do Govêrno do Estado da Paraíba, em João reg soa, 23 de Setembro de 1961; /728 da Proclamação da Hepública. →еон 17 и

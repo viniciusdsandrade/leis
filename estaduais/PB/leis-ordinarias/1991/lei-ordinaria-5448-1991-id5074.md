@@ -43,13 +43,13 @@ v - apoiar realizações desenvolvida s por órgãos, governamenta is ou não, c
 
 VI - estimular a criação de Conselho Municipais da Defesa da Mulher em todas as cidades da Paraíba.
 
-Art. 2Q - O Conselho será vinculado ao Gabinete do Governador, com autonomia administrativ a e financeira.
+Art. 2º - O Conselho será vinculado ao Gabinete do Governador, com autonomia administrativ a e financeira.
 
 § lQ - A estrutura, atribuições e funcionamento do CEDM serão disciplinada s pelo Estatuto, o qual deverá ser aprovado pelo Poder Legislativo e sancionado pelo Chefe do Executivo.
 
 § 2Q - As dotações destinadas ao Conselho serão incluídas no Orçamento do Estado, anualmente.
 
-Art. 3Q - O Conselho Estadual dos Direitos da Mulher - CEDM, será composto de 16 (dezesseis) membros, designados pelo Governador do Estado, assim indicados:
+Art. 3º - O Conselho Estadual dos Direitos da Mulher - CEDM, será composto de 16 (dezesseis) membros, designados pelo Governador do Estado, assim indicados:
 
 I - 1/4 (um quarto) por representant es do Poder Executivo;
 
@@ -61,13 +61,13 @@ III - 2/4 (dois quartos) por representant es da Sociedade civil reconhecidas por
 
 § 2Q - O mandato dos membros do Conselho será de 02 (dois) anos, permitida a recondução.
 
-Art. 4Q - O Conselho elegerá uma Comissão Executiva, composta de cinco membros, para organizar suas atividades.
+Art. 4º - O Conselho elegerá uma Comissão Executiva, composta de cinco membros, para organizar suas atividades.
 
 -3- Parágrafo Onico - A Presidente do CEDM sera eleita pelos membros do Conselho e designada pelo Governador.
 
 Art. SQ - Para instalações do Conselho, o Gabinete do Governador prestará ao mesmo o necessário suporte técnico-administrativo, bem como financeiro, sem prejuízo da colaboração dos demais Órgãos nele representados.
 
-Art. 6Q - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário.
+Art. 6º - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário.
 
 PALÃCIO DO GOVERNO DO ESTADO DA PARAIBA, em João Pessoa, 06 de setembro de 1991; l03Q da Proclamação da RepÚblica.
 

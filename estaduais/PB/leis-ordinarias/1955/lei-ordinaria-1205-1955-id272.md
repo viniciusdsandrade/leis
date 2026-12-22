@@ -21,7 +21,7 @@ LEI N.1.205, de 6 de abril de 1955 Divide o Estado em três re gioes, cria Deleg
 
 O Governador do Estado da Paraíba,: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 10** - Para melhor eficiência do ensino da inspeção escolar será, por Decreto do Govêrno, dividido o território do Estado em três regiões, compreendendo cada uma, cinco das Zonas de Inspeção a que se refere o Decreto n° 415, de 19 de fevereiro de 1952.
+**Art. 1º** - Para melhor eficiência do ensino da inspeção escolar será, por Decreto do Govêrno, dividido o território do Estado em três regiões, compreendendo cada uma, cinco das Zonas de Inspeção a que se refere o Decreto n° 415, de 19 de fevereiro de 1952.
 
 **Art. 29** - Cada Região constituira uma Delega - cia Regional do Ensino, que será provida por um Delegado, com rg sidência na respectiva sede e escolhido dentre Inspetores Técni - cos, Diretores de Grupo Escolar, ou pessoas de comprovado saber e 1doneidade reconhecida.
 
@@ -37,4 +37,4 @@ Publicado no DIÁRIO OFICIAL desta data. GABINETE CIVIL DO GOVEINADOR, 12-Abr11-
 
 Art. 6e - É aberto, pela Secretaria de Educação e Saúde, o crédito especial de $ 126,000,00 (cento e vinte • seis mil cruzeiros), para ocorrer com as despesas decorrentes da execução desta Lei, no exercício ora em curso.
 
-**Art. 72** - A presente Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 6 de abril de 1955, 670 da Proclamação da República. 152E
+**Art. 7º** - A presente Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 6 de abril de 1955, 670 da Proclamação da República. 152E

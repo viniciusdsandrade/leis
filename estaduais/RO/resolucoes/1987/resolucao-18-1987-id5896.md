@@ -13,6 +13,8 @@ baixado_em: 2026-10-15
 ---
 # Resolução nº 18, de 15 de outubro de 1987
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 ESTADO DE RONDONIA
 
 Assembléia Legislativa ~(.\ ,..........·1\~········· (~
@@ -25,16 +27,16 @@ Cria Comissão Interpartidária Pró-Constituinte e dá outras pr~ vidências.
 
 A ASSEMBLÉIA LEGISLATIVA DO ESTADO aprovou e eu promulgo a seguinte Resolução:
 
-**Art. 12** - Fica criada, na Assembléia Legislativa, a Comis são Interpartidária Pró-Constituinte, composta de nove (9) membros.
+**Art. 1º** - Fica criada, na Assembléia Legislativa, a Comis são Interpartidária Pró-Constituinte, composta de nove (9) membros.
 
-**Art. 22** - A Comissão terá um Presidente, um Vice-Presiden te e um Relator.
+**Art. 2º** - A Comissão terá um Presidente, um Vice-Presiden te e um Relator.
 
 **Parágrafo único** - Os integrantes da Comissão serão design~ dos pelo Presidente da Assembléia, preferentemente as lideranças partidárias ou deputados por eles indicados.
 
-**Art. 32** - Para atingir os seus objetivos, a Comissão elabo rara a metodologia que entender mais conveniente e a executará até a promu! gação da Constituição Federal, quando se extinguirá.
+**Art. 3º** - Para atingir os seus objetivos, a Comissão elabo rara a metodologia que entender mais conveniente e a executará até a promu! gação da Constituição Federal, quando se extinguirá.
 
-**Art. 42** - O Presidente da Assembléia Legislativa resolverá as questoes imprevistas resultantes da execução desta Resolução.
+**Art. 4º** - O Presidente da Assembléia Legislativa resolverá as questoes imprevistas resultantes da execução desta Resolução.
 
-**Art. 52** - Esta Resolução entra em vigor na data de sua publicação.
+**Art. 5º** - Esta Resolução entra em vigor na data de sua publicação.
 
 ASSEMBLÉIA LEGISLATIVA, I5 de o

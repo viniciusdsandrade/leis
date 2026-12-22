@@ -25,13 +25,13 @@ mento Agrícola do Estado da Paraíba - IN - TERPA/PB, e dá outras providência
 
 O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanc10no a seguinte Lei:
 
-**Art. 19** - Fica criado o Instituto de Terras e Planejamento Agrícola do Estado da Paraíba - INTERPA/PB, autarquia estadual, vinculada à Secretaria da Agricultura, Irrigação e Abastecimento, que reger-se-á por esta Lei e pelo Regimento Interno a ser aprovado por Decreto do Chefe do Poder Executivo.
+**Art. 1º** - Fica criado o Instituto de Terras e Planejamento Agrícola do Estado da Paraíba - INTERPA/PB, autarquia estadual, vinculada à Secretaria da Agricultura, Irrigação e Abastecimento, que reger-se-á por esta Lei e pelo Regimento Interno a ser aprovado por Decreto do Chefe do Poder Executivo.
 
-**Art. 29** - O INTERPA/PB, tem sede e foro na cidade de Cabedelo, neste Estado, possui patrimônio prôprio e é dotado de autonomia administrativa e financeira.
+**Art. 2º** - O INTERPA/PB, tem sede e foro na cidade de Cabedelo, neste Estado, possui patrimônio prôprio e é dotado de autonomia administrativa e financeira.
 
-**Art. 39** - O INTERPA/PB tem por objetivo promover o desenvolvimento rural, a colonização e o planejamento agrícola e agrário, bem como a legalização das terras públicas para o assentamento de ruríco - las, observadas as disposições da legislação federal pertinente.
+**Art. 3º** - O INTERPA/PB tem por objetivo promover o desenvolvimento rural, a colonização e o planejamento agrícola e agrário, bem como a legalização das terras públicas para o assentamento de ruríco - las, observadas as disposições da legislação federal pertinente.
 
-**Art. 49** - Integram o patrimônio do INTERPA/PB:
+**Art. 4º** - Integram o patrimônio do INTERPA/PB:
 
 I - os bens e direitos transferidos da Fundação de Co lonização e Desenvolvimento Agrário do Estado da Paraíba - FUNDAP - e da Comissão Estadual de Planejamento Agrícola - CEPA, na forma da Lei n95.404, de 06 de maio de 1991;
 
@@ -43,7 +43,7 @@ RPA/ PB; der Exec utivo auto riza do a doá- las ao INTE
 
 III - os bens móv eis e imóv eis que lhes sejam ou de conv ênio s. doad os, ou adqu irido s com recu rsos próp rios
 
-**Art. 59** - Con stitu em rece itas do INTE RPA/ PB: do;
+**Art. 5º** - Con stitu em rece itas do INTE RPA/ PB: do;
 
 I - dota ções cons igna das no Orça ment o do Esta pres -
 
@@ -59,19 +59,19 @@ V - conv ênio s com Gov erno s, inst itui çõe s gove nam enta is e outr as en
 
 dir~
 
-**Art. 69** - o INTE RPA/ PB será diri gido por um tor Administrativo,nome~ tor Pres iden te, um Dire tor Técn ico e um Dire um Cons elho Deli bera tivo , dos pelo Gov erna dor do Esta do, bem como por s no seu Regi ment o Inte r- cuja comp osiçã o e com petê ncia serã o definida no.
+**Art. 6º** - o INTE RPA/ PB será diri gido por um tor Administrativo,nome~ tor Pres iden te, um Dire tor Técn ico e um Dire um Cons elho Deli bera tivo , dos pelo Gov erna dor do Esta do, bem como por s no seu Regi ment o Inte r- cuja comp osiçã o e com petê ncia serã o definida no.
 
-**Art. 79** - V E T A D O
+**Art. 7º** - V E T A D O
 
 Pará graf o únic o - V E T A D o
 
 a
 
-**Art. 89** - A estr utur a orga niza cion al bási ca, diri gen tes da auta rqui a com petê ncia dos órgã os e as atrib uiçõ es dos serã o definida s no Regi ment o Inte rno.
+**Art. 8º** - A estr utur a orga niza cion al bási ca, diri gen tes da auta rqui a com petê ncia dos órgã os e as atrib uiçõ es dos serã o definida s no Regi ment o Inte rno.
 
 dire itos
 
-**Art. 99** - O INTE RPA/ PB fica subr ogad o nos e os rela cion ados ao acer vo e obri gaçõ es dos órgã os exti ntos , incl usiv os. patr imo nial a part ir da exti nção dos mesm
+**Art. 9º** - O INTE RPA/ PB fica subr ogad o nos e os rela cion ados ao acer vo e obri gaçõ es dos órgã os exti ntos , incl usiv os. patr imo nial a part ir da exti nção dos mesm
 
 **Art. 10** - Por ato do Chef e do Pode r Exec utivo Regi ment o Inte rno e para sera o com post as com issõe s para elab orar o s dos órgã os exti ntos . proc eder o inve ntár io dos bens patr imo niai
 

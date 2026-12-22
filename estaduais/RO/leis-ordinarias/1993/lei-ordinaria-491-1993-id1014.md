@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 491, de 02 de julho de 1993
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 GOVERNO DO ESTADO DE RONDÔNIA Casa Civil
 
 LEI N9 491 , DE 02 DE JULHO DE 1993
@@ -27,11 +29,11 @@ O GOVERNADOR DO ESTADO DE RONDÔNIA , faço saber que a Assembléia Legislativa 
 
 i-r. guinte Lei: I
 
-**Art. 19** - Fica declarada de Utilidade I Pública a Associação dos Deficientes Físicos do município de Ji-Pa raná-ASDEFIJI, com sede na cidade de Ji-Paraná.
+**Art. 1º** - Fica declarada de Utilidade I Pública a Associação dos Deficientes Físicos do município de Ji-Pa raná-ASDEFIJI, com sede na cidade de Ji-Paraná.
 
-**Art. 29** - Esta Lei entra em vigor na data de sua publicação.
+**Art. 2º** - Esta Lei entra em vigor na data de sua publicação.
 
-**Art. 39** - Revogam-se as disposições em contrário.
+**Art. 3º** - Revogam-se as disposições em contrário.
 
 Paládio do Governo do Estado de Rondo
 

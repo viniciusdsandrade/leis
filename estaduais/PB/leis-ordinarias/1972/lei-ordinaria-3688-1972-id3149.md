@@ -21,8 +21,8 @@ LEI N.° 3.688 , de 27 de de 19 72 junho Reconhece de utilidade públioa os Inst
 
 O GOVERNADOR DO ESTADO DA PARAIBA I Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 18** - Fica reconhecido de utilidado pública os Institutos Paraibanos de Educação, desta Capital.
+**Art. 1º** - Fica reconhecido de utilidado pública os Institutos Paraibanos de Educação, desta Capital.
 
-**Art. 22** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 27 de junho de 1972; 849 da Proclamação da República.
+**Art. 2º** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 27 de junho de 1972; 849 da Proclamação da República.
 
 1 72 • 19! Silen

@@ -29,7 +29,7 @@ c) A LESTE com o Distrito séde, começam no rio Camaratuba, no lugar em que a p
 
 d) A OESTE com o Município de Caiçara, começando no ponto em que o rio Camaratuba penetra no Hunicípio de Mamanguape; daí, obedece os atuais limites Mamanguape-Caiçara, rumo sul, até o ponto em que rio Itapecerica, ou Ipióca, corta os limites com Caiçara.
 
-**Art. 29** - Fica criado, no Distrito ora instituido, um Cartório de Registro Civil de Pesso s Naturais, de acôrdo com a Lei.
+**Art. 2º** - Fica criado, no Distrito ora instituido, um Cartório de Registro Civil de Pesso s Naturais, de acôrdo com a Lei.
 
 PUBLICADO NO D.O. TESTA DATA & Em 14/ 1 / 19.59
 

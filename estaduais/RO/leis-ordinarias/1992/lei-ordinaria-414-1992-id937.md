@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 414, de 29 de junho de 1992
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 ESTADO DE RONDÔNIA
 
 ASSEMBLÉIA LEGISLATIVA
@@ -25,12 +27,12 @@ Institui o Dia Estadual do Apo sentado no Estado de Rondônia.
 
 Faço saber que a Assembléia Legislativa do Esta do de Rondônia, decretou, o Governador do Estado de Rondônia sancionou e eu, Silvernani Santos, Presidente da Assembléia, nos termos do § 7° do Art. 42 da Constituição Estadual, pro mulgo a seguinte Lei:
 
-Art. 1Q - Fica instituído o Dia Estadual do Apo sentado, a ser comemorado, anualmente, em todo o Estado, no dia 20 de janeiro.
+Art. 1º - Fica instituído o Dia Estadual do Apo sentado, a ser comemorado, anualmente, em todo o Estado, no dia 20 de janeiro.
 
-Art. 2Q - O Poder Executivo elaborará, anual mente um programa de homenagem aos Aposentados, em seu dia.
+Art. 2º - O Poder Executivo elaborará, anual mente um programa de homenagem aos Aposentados, em seu dia.
 
-Art. 3Q - Esta Lei entra em vigor na data de sua publicação.
+Art. 3º - Esta Lei entra em vigor na data de sua publicação.
 
-Art. 4Q - Revogam-se as disposições em contra rio.
+Art. 4º - Revogam-se as disposições em contra rio.
 
 ASSEMBLÉIA LEGISLATIVA, 29 de junho de 1992.

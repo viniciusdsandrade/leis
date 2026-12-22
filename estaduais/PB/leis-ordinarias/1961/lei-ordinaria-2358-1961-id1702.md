@@ -23,6 +23,6 @@ O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta 
 
 **Art. 3º** - Fica, igualmente, o Poder Ixecutivo autorizado a abrir o crédito especial necessário até () 27.000,00 (vin te e sete mil cruzeiros), no corrente exercício, para o cumprimento da presente Lei.
 
-**Art. 42** - Esta Lei entrará em vigor na data de su a publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em Voao Pes soa, 23 de Setembro de 1961; 72º da ProcLamação da Refública.
+**Art. 4º** - Esta Lei entrará em vigor na data de su a publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em Voao Pes soa, 23 de Setembro de 1961; 72º da ProcLamação da Refública.
 
 PEBLICADO NO D.O. LESTA CATA m 2919/1061

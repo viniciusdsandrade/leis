@@ -51,7 +51,7 @@ b) inativos e em efetivo exerclcio de cargo comissionado junto à Procuradoria G
 
 **§ 2°** A forma e os critérios de apuração e desembolso da parcela dos Honorários Advocaticios divididos entre os Procuradores, previsto no inciso Vil!, serão disciplínados em Resolução do Conselho Gestor a que se refere o artigo 4" dessa lei, levando em consideração a divisão igualitária entre os Procuradores da ativa e em efetivo exerci cio no cargo de Procurador de Estado.
 
-**Art. 30** Constituem fontes de receita do FUNPEPB:
+**Art. 3º** Constituem fontes de receita do FUNPEPB:
 
 I • recursos provenientes da transferência de outros fundos; 11 - as receitas das taxas de inscrição em seleções públicas para estagiários, quando não tenham sido negociadas para pagamento de entidade especializada contratada especificamente para sua realização: 111w as receitas de outros eventos e cursos promovidos pela Procuradoria Geral do Estado, por intermédio da Escola Superior da Procuradoria Geral do Estado:
 
@@ -65,7 +65,7 @@ VII - as receitas oriundas dos honorários advocatícios atribuídos, em qualque
 
 **Parágrafo único** - Os recursos oriundos deste fundo serão recolhidos diretamente na conta especifica da Procuradoria Geral do Estado, junto à instituiçào bancária que gerencie os recursos da conta única do Estado da Paraíba, nào se confundindo com esta e não podendo seus recursos financeiros serem utilizados, a qualquer titulo, por órgão estranho à. Procuradoria Geral.
 
-**Art. 40** Os recursos do FUNPEPB serão geridos por Conselho Gestor. conforme disposto em resolução deste conselho, composto por:
+**Art. 4º** Os recursos do FUNPEPB serão geridos por Conselho Gestor. conforme disposto em resolução deste conselho, composto por:
 
 I - Procurador Geral do Estado:
 

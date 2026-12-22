@@ -43,7 +43,7 @@ não se aplicam as disposições do artigo anterior.
 
 **§ 29** - O disposto no caput desse artigo tem efeito retroativo ao mês de junho.
 
-**Art. 40** - A instituição das faixas vencimentais pre vistas no artigo le destina-se exclusivamente para os efeitos desta Lei.
+**Art. 4º** - A instituição das faixas vencimentais pre vistas no artigo le destina-se exclusivamente para os efeitos desta Lei.
 
 **Art. 59** - As despesas decorrentes da execução desta Lei serão atendidas por dotações orçamentárias próprias, consig nadas no orçamento vigente.
 

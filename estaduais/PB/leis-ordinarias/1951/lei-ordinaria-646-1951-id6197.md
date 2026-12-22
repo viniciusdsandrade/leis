@@ -25,9 +25,9 @@ O Governador do Estado da Paraiba, Faço saber que o Poder Legislativo decreta e
 
 **Art. 2º** - O curso a ser ministrado pela Faculdade, assim como as disciplinas no mesmo lecionadas, serão estabelecidos em Regimento, após a sua aprovação pelo Mi - nistério da Educação e Saúde.
 
-**Art. 30** - Cada cadeira lecionada na Facul dade ficará a cargo de um professor catedrático que poderá dig pôr, conforme as necessidades do ensino, de um ou mais assis - tentes.
+**Art. 3º** - Cada cadeira lecionada na Facul dade ficará a cargo de um professor catedrático que poderá dig pôr, conforme as necessidades do ensino, de um ou mais assis - tentes.
 
-**Art. 40** - A administração da Faculdade se rá exercida pelo Diretor, pelo Conselho Técnico-Administrativo e pela Congregação.
+**Art. 4º** - A administração da Faculdade se rá exercida pelo Diretor, pelo Conselho Técnico-Administrativo e pela Congregação.
 
 **§ 18** - O Diretor, órgão executivo da dire ção técnica e administrativa da Faculdade, será designado pelo Governador do Estado, sendo a escolha feita em face da lista tríplice organizada pela Congregação, dentre professores catedráticos do estabelecimento.
 
@@ -47,9 +47,9 @@ Publicada no DIÁRIO OFICIAL de 8 do corrente. SECRITARTA DO GOVERNO, 10-Dezembr
 
 **Parágrafo único** - Enquanto não forem criados os cargos de que trata éste artigo, o ensino será ministrado por professores contratados ou designados pelo Governador do Estado•
 
-**Art. 80** - Os serviços administrativos da Faculdade ficarão a cargo da Secretaria, sob a orientação do Diretor.
+**Art. 8º** - Os serviços administrativos da Faculdade ficarão a cargo da Secretaria, sob a orientação do Diretor.
 
-**Art. 92** - Fica criada a função gratificada de Secretário da Faculdade de Odontologia da Paraíba, com a grati ficação mensal de ($ 600,00 (seiscentos cruzeiros).
+**Art. 9º** - Fica criada a função gratificada de Secretário da Faculdade de Odontologia da Paraíba, com a grati ficação mensal de ($ 600,00 (seiscentos cruzeiros).
 
 **Art. 10** - A lotação dos funcionários dos serviços administrativos da Faculdade, a ser fixada por decreto, se rá integrada por funcionários do Quadro Único do Estado e por extranumerários, aproveitados dos demais serviços estaduais ou admitidos na forma da legislação vigente.
 

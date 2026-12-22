@@ -12,7 +12,7 @@ versao_texto: "texto integral anexado no SAPL municipal; Processo 1212512125/199
 fonte: "https://legislacao.portoalegre.rs.gov.br/norma/25378"
 fonte_texto: "https://legislacao.portoalegre.rs.gov.br/media/sapl/public/normajuridica/sirel/LC%20227.pdf"
 sha256_fonte: "196932ea2f21c503f29f68c8054e86689cb5a38b7ef636063b718e6cb1f15f20"
-sha256_texto: "59e397c9381ce13e1ac71278704009fd2a64847bc622d3065ff22579e03ef277"
+sha256_texto: "6e350e41d62381b9bfd6422f69f359a45003037e360523bbe71259e428852869"
 baixado_em: "2026-12-22"
 ---
 
@@ -30,9 +30,9 @@ o PREFEITO MUNICIPAL DE PORTO ALEGRE. Faço saber que a Câmara Municipal aprovo
 
 **Art. 2º** - Os permissionários do transporte coleti vo por ;nibus em Porto Alegre disporão de cento e oitenta dias-;- a contar da ~ublicação da presente Lei Complementar, para adequar seus veiculos ao nela disposto.
 
-**Art. 32** - Esta Lei Complementar entra em na data de "sua publicação. .
+**Art. 3º** - Esta Lei Complementar entra em na data de "sua publicação. .
 
-**Art. 42** - Revogam-se as disposições em contrário.
+**Art. 4º** - Revogam-se as disposições em contrário.
 
 Diógenes liveira, Secretário Municipal dos Transportes.
 

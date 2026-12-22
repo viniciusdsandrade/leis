@@ -21,6 +21,6 @@ LEI N° 1.089, DE 29 DE NOVEMBRO DE 1954. Abre crédito especial para pagamento 
 
 O Presidente da Assembléia faz saber que o Poder Ig gislativo do Estado decreta e promulga a seguinte lei:
 
-**Art. 18** - Fica aberto o crédito especial de 3 ..... 9.000,00 (nove mil cruzeiros), destinado a atender ao pagamento do aumento da subvenção concedido à Escola Nornal Livre de Monteiro, RI la Le1 n° 929, de 23 de Setembro de 1953, referente ao passado exer cício•
+**Art. 1º** - Fica aberto o crédito especial de 3 ..... 9.000,00 (nove mil cruzeiros), destinado a atender ao pagamento do aumento da subvenção concedido à Escola Nornal Livre de Monteiro, RI la Le1 n° 929, de 23 de Setembro de 1953, referente ao passado exer cício•
 
-**Art. 28** - Esta Lei entrará en vigor na data de sua publicação, revogadas as disposições em contrário. Paço da Assembléia Legislativa do Estado da Paraiba, 29 de Novembro de 1954• Vertubiano Con da Certa brito PRESIDENTE 18 SECRETARIO (Publicado no DIÁRIO DO PODER LEGISIATIVO de 1.12.1954
+**Art. 2º** - Esta Lei entrará en vigor na data de sua publicação, revogadas as disposições em contrário. Paço da Assembléia Legislativa do Estado da Paraiba, 29 de Novembro de 1954• Vertubiano Con da Certa brito PRESIDENTE 18 SECRETARIO (Publicado no DIÁRIO DO PODER LEGISIATIVO de 1.12.1954

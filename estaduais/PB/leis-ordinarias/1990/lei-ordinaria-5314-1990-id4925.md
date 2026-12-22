@@ -31,9 +31,9 @@ ART. 20 - A área de terra que será doada à FAC, medindo 98,337 ha, possui os 
 
 , OFICIAL PUIUCAl.>O N O D DESTA DA'l'A la cJCJ / O 9 / 1t fo GOVlllNADCll. . .ill!iR!TE CIVll.. DO
 
-ART. 3Q - A área de terra que será doada à CEHAP, medindo 24, 963 ha, possui os seguinte s limites e confron tações: NORTE, numa linha quebrad a, formada por 2 (dois) segment os, medindo respecti vamente 232,00m e 262,00m , ambos limitand o-se com a faixa de domínio do DNER, na BR-230, sentido Sousa/C ajazeira s; ao SUl, num segment o,reto, medindo 288,20m , limitand o-se com terras do Domínio do Estado, ao LE~ TE, numa quebrad a, formada por S(cinco) segment os, medindo respectiv~ mente 359,90m , 125,00m , 210,00m , 75,00m e 85,00m, todos limitand o-se com o Conjunto Habitac ional construi do pela FAC: ao OESTE, num segmeg to reto, medindo 563,00m , limitand o-se com terras de propried ade de José Antõnio do Carmo e José Ferreira de Almeida .
+ART. 3º - A área de terra que será doada à CEHAP, medindo 24, 963 ha, possui os seguinte s limites e confron tações: NORTE, numa linha quebrad a, formada por 2 (dois) segment os, medindo respecti vamente 232,00m e 262,00m , ambos limitand o-se com a faixa de domínio do DNER, na BR-230, sentido Sousa/C ajazeira s; ao SUl, num segment o,reto, medindo 288,20m , limitand o-se com terras do Domínio do Estado, ao LE~ TE, numa quebrad a, formada por S(cinco) segment os, medindo respectiv~ mente 359,90m , 125,00m , 210,00m , 75,00m e 85,00m, todos limitand o-se com o Conjunto Habitac ional construi do pela FAC: ao OESTE, num segmeg to reto, medindo 563,00m , limitand o-se com terras de propried ade de José Antõnio do Carmo e José Ferreira de Almeida .
 
-ART. 4Q - A Procura doria Geral do Estado, através da Procura - doria do Domínio , promove rá a elaboraç ão dos atos necessá rios à efeti vação das doações autoriza das por esta Lei.
+ART. 4º - A Procura doria Geral do Estado, através da Procura - doria do Domínio , promove rá a elaboraç ão dos atos necessá rios à efeti vação das doações autoriza das por esta Lei.
 
 ART. SQ - Revogad as as disposiç ões em contrár io, esta Lei en tra em vigor na data de sua publicaç ão.
 

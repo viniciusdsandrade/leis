@@ -21,9 +21,9 @@ LEI N. 2.175 de 19 de Autoriza o Poder Executivo a elevar a subvenção do Giná
 
 O Governador do Estado da Paraíba: Faço saber que o Poder Executivo decrêta e eu sanciono a seguinte Lei:
 
-**Art. 12** - Fica o Poder Executivo autorizado elevar para Cr$ 120.000,00 (cento e vinte mil cruzeiros) anuais a subvenção do Ginásio "Coelho Lisboa", de Areia.
+**Art. 1º** - Fica o Poder Executivo autorizado elevar para Cr$ 120.000,00 (cento e vinte mil cruzeiros) anuais a subvenção do Ginásio "Coelho Lisboa", de Areia.
 
-**Art. 22** - É igualmente o Poder Executivo autori zado a abrir o crédito especial até a importância de Cr ....... 72.000,00 (setenta e dois mil cruzeiros) para atender, no pre - sente exercício, à despesa ora criada.
+**Art. 2º** - É igualmente o Poder Executivo autori zado a abrir o crédito especial até a importância de Cr ....... 72.000,00 (setenta e dois mil cruzeiros) para atender, no pre - sente exercício, à despesa ora criada.
 
 **Art. 3º** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disgosições em contrário. Paraíba, Palácio do Govêrno do Estado Froclamação da Repú- João Pessoa, 19 de outubro de 1959; 718 da blica. Baue
 

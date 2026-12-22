@@ -13,6 +13,8 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 318, de 13 de setembro de 2011
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 ESTADO /)() ItUvi ASSEMIUEIA LEG/SLAT/VA
 
 Dispoe sobre a atribuiciio de Titulo de Cidadania Piauiense £10 Dr. JOQO Mauricio Leitiio Adeodato.
@@ -23,11 +25,11 @@ o PRE IDE TE DA ASSEMBLEIA LEGI LATIV A DO EST ADO DO .,IAui Faco aber que 0 Pod
 
 DECRETO LEGl 'LATIVO
 
-**Art. 10** Fica atribuido 0 Titulo de Cidadao Piauiensc ao Dr. Joao lauricio T .eitao Adeodato.
+**Art. 1º** Fica atribuido 0 Titulo de Cidadao Piauiensc ao Dr. Joao lauricio T .eitao Adeodato.
 
 **Art. 2°** A entrcga da honraria era feira em 'cs ao olene da Assembleia Legisiativa.
 
-**Art. 30** Este Dccreto Legislati 0 entra em vigor na data de sua publicacao.
+**Art. 3º** Este Dccreto Legislati 0 entra em vigor na data de sua publicacao.
 
 PALACIO PETRONIO PORTELA, em Tcresina (PI). 13 de. eternbro de 20 I r.
 

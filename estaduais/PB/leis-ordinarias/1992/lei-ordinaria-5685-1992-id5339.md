@@ -23,9 +23,9 @@ Reconhece de Utilidade Pública o Lar dos Idosos Grupo Espírita Kardecista O Re
 
 O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanc10110 a seguinte Lei:
 
-**Art. 10** - Fica reconhecida de Utilidade Pública o LAR DOS IDOSOS GRUPO ESP!RITA KARDECISTA O REENCONTRO, com sede e foro na cidade de Cajazeiras-PB.
+**Art. 1º** - Fica reconhecida de Utilidade Pública o LAR DOS IDOSOS GRUPO ESP!RITA KARDECISTA O REENCONTRO, com sede e foro na cidade de Cajazeiras-PB.
 
-**Art. 20** - Esta Lei entra em vigor na data de sua publicação.
+**Art. 2º** - Esta Lei entra em vigor na data de sua publicação.
 
 Art. JQ - Revogam-se as disposições em contrário.
 

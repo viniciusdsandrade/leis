@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 577, de 06 de julho de 1994
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 GOVERNO DO ESTADO DE RONDÔNIA Gabinete do Governador
 
 LEI N° 577 , DE 06 DE JULHO DE 1994
@@ -21,7 +23,7 @@ Altera a redação do parágrafo único, do art. 16 da Lei nQ 135, de 2 3 de out
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA, fa ço saber que a Assembléia Legislativa decreta e eu sanciono a se guinte Lei:
 
-**Art. 19** - O parágrafo único do artigo 16, da Lei nQ 135, passa a ter a seguinte redação:
+**Art. 1º** - O parágrafo único do artigo 16, da Lei nQ 135, passa a ter a seguinte redação:
 
 "Art. 16 -
 
@@ -29,7 +31,7 @@ O GOVERNADOR DO ESTADO DE RONDÔNIA, fa ço saber que a Assembléia Legislativa 
 
 **Art. 2°** - Esta Lei entra em vigor na data de sua publicação.
 
-**Art. 39** - Revogam-se as disposições em contrário.
+**Art. 3º** - Revogam-se as disposições em contrário.
 
 Paláci do Governo do Estado de Rondo
 

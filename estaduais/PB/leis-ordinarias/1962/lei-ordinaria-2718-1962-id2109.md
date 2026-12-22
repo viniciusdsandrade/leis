@@ -21,6 +21,6 @@ O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta 
 
 **Art. 1º** - Fica o Govêrno do Estado autorizado a ele var para (r$240.000,00(duzentos e quarenta mil cruzeiros) a subvençao concedida anteriormente ao "PAVILHAO DE TUBERCULOSOS", ane xo ao Hospital Regional de Cajazeiras.
 
-**Art. 22** - As despesas decorrentes da presente Lei conatará do Orçamento do Estado para o exercício de 1962.
+**Art. 2º** - As despesas decorrentes da presente Lei conatará do Orçamento do Estado para o exercício de 1962.
 
-**Art. 32** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, en João Pessos, 2 de Janeiro de 1962; 73º da Proclamação da Repúbl1- ca.
+**Art. 3º** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, en João Pessos, 2 de Janeiro de 1962; 73º da Proclamação da Repúbl1- ca.

@@ -25,9 +25,9 @@ Dispõe sobre a revisão dos proventos dos servidores inativos e revisão do pis
 
 o PRESIDENTE EM EXERCÍCIO DA ASSEMBLÉIA LEGISLATIVA DO ESTADO DA PARAÍBA; Faço saber que o Governador do Estado da Paraíba adotou a Medida Provisória n' 141 de 22 de janeiro de 2010; que a Assembléia Legislativa aprovou, e eu, Ricardo Marcelo, Presidente em Exercício da Mesa da Assembléia Legislativa, para os efeitos do disposto na Emenda Constitucional nO 32 de 2001 da Constituição Federal e do Art. 63, § 3' da Constituição do Estado da Paraíba c/c a Resolução n° 982/2005 da Assembléia Legislativa, PROMULGO, a seguinte Lei:
 
-**Art. 10** Os proventos de aposentadorias e as pensões mantidas pela Paraíba Previdência serão reajustados, a partir de OI de janeiro de 2010, na mesma data e indice em que se der o reajuste dos beneficios do regime geral de previdência social, ressalvados os beneficios pela garantia de paridade de revisão de proventos de aposentadoria e pensões de acordo com a legislação vigente.
+**Art. 1º** Os proventos de aposentadorias e as pensões mantidas pela Paraíba Previdência serão reajustados, a partir de OI de janeiro de 2010, na mesma data e indice em que se der o reajuste dos beneficios do regime geral de previdência social, ressalvados os beneficios pela garantia de paridade de revisão de proventos de aposentadoria e pensões de acordo com a legislação vigente.
 
-**Art. 20** Fica fixado em R$ 510,00 (quinhentos e dez reais) o piso salarial no Estado da Paraíba, a partir de OI de janeiro de 2010.
+**Art. 2º** Fica fixado em R$ 510,00 (quinhentos e dez reais) o piso salarial no Estado da Paraíba, a partir de OI de janeiro de 2010.
 
 **Art. 3°** Esta Lei entra em vigor na data de sua publicação.
 

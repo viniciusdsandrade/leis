@@ -21,11 +21,11 @@ LEI N.° 2.785 de 1962 ‚de 7 de fevereiro Autoriza o Govérno do Estado a abri
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 18** - Fica o Govêrno do Estado autorizado a abrir o crédito especial de C$700.000,00 (setecentos mil cru - zeiros), para a construção do prédio destinado à Coletoria Estad al de Conceição.
+**Art. 1º** - Fica o Govêrno do Estado autorizado a abrir o crédito especial de C$700.000,00 (setecentos mil cru - zeiros), para a construção do prédio destinado à Coletoria Estad al de Conceição.
 
-**Art. 22** - 0 presente crédito terá vigência em dois exercicios financeiros.
+**Art. 2º** - 0 presente crédito terá vigência em dois exercicios financeiros.
 
-**Art. 38** - Revogam-se as disposições en contrário , esta Lei entrará em vigor na data de sua publicaçao. Palácio do Govêrno do Estado da Paraíba, en João de fevereiro de 1962; 73º da Proclamaçao da Repúbli- Pessoa, 7 ca. лене eo.
+**Art. 3º** - Revogam-se as disposições en contrário , esta Lei entrará em vigor na data de sua publicaçao. Palácio do Govêrno do Estado da Paraíba, en João de fevereiro de 1962; 73º da Proclamaçao da Repúbli- Pessoa, 7 ca. лене eo.
 
 FISS
 

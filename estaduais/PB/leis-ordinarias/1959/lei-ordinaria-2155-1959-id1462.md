@@ -21,7 +21,7 @@ LEI N.º2.155, de 12 de Setembro de 19 59 Altera dispositivos da Lei n° 250, de
 
 O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 18** - Os itens 2, h, g e d, do art. 10, da Lei n° 250, de 9 de Dezembro de 1948, modificada pela de n° 1.532, de 15 de Setem bro de 1956, passarão a ter a seguinte redação:
+**Art. 1º** - Os itens 2, h, g e d, do art. 10, da Lei n° 250, de 9 de Dezembro de 1948, modificada pela de n° 1.532, de 15 de Setem bro de 1956, passarão a ter a seguinte redação:
 
 a) 1ª Classe - Média da arrecadação efetuada nos dois últimos exercícios superior a C$ 8.000.000,00;
 

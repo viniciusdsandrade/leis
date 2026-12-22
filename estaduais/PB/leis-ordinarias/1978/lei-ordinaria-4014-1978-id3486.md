@@ -23,9 +23,9 @@ O Governador do Estado da Paraíba : Faço saber que nos têrmos do art. 60,inci
 
 #### CAPÍTULO I DO GRUPO MAGISTÉRIO
 
-**Art. 19** - O Grupo Ocupacional Magistério a que se refere o Art. 29, Inciso IV, da Lei n? 3.900/77, designado pelo Código MAG-400, compreende categorias funcionais constituidas de classes integradas de cargos inerentes às atividades de Magistério.
+**Art. 1º** - O Grupo Ocupacional Magistério a que se refere o Art. 29, Inciso IV, da Lei n? 3.900/77, designado pelo Código MAG-400, compreende categorias funcionais constituidas de classes integradas de cargos inerentes às atividades de Magistério.
 
-**Art. 29** - Para os efeitos do Art. 14 da Lei n° 3.900/7?, os cargos integrantes das classes que compõem as Categorias Funcionais do Grupo a que se refere esta Lei, distribuir-se-ão em cinco (05) níveis de vencimento.
+**Art. 2º** - Para os efeitos do Art. 14 da Lei n° 3.900/7?, os cargos integrantes das classes que compõem as Categorias Funcionais do Grupo a que se refere esta Lei, distribuir-se-ão em cinco (05) níveis de vencimento.
 
 **Art. 39** - O Grupo Ocupacional Magistério será constituído das seguintes Categorias Funcionais: Professor - Código MAG-401 Supervisor de Ensino - Código MAG-402 Inspetor Técnico de Ensino - Código MAG-403 Orientador Educacional - Código MAG-404 Técnico em Educação - Código MAG-405 Assistente Social Escolar - Código MAG-406 Psicólogo Educacional - Çódigo MAG-407 Planejador Educacional - Código MAG-408
 

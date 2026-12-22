@@ -21,7 +21,7 @@ LEI N.° 4.694 , de 24 de de 19 85 abril Cria o "Dia Estadual da Bíblia", e dá
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 18** - Fica criado o "Dia Estadual da Bíblia", a ser comemorado anualmente no segundo domingo do mês de dezembro.
+**Art. 1º** - Fica criado o "Dia Estadual da Bíblia", a ser comemorado anualmente no segundo domingo do mês de dezembro.
 
 **Art. 29** - Esta Lei entrará em vigor na data de sua publicação.
 

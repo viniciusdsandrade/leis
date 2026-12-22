@@ -21,8 +21,8 @@ LEI N.1.292, de 22 de outubro Abre crédito espocial pafa aquisição de RECAS p
 
 O Governador do Estado da Paraíba; Faço sabor que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 18** - Abre, pola Secretarie de Educação e Saíde, o crédito escociel de 7 35.000,00 (oitenta e cinco mi1 au zeiros) destinado a custcar despesas com aquisicão de PEÇAS para a formatura da princira turma de concluintes das Faculdades de Fi losofia e Odontologia da Paraíba.
+**Art. 1º** - Abre, pola Secretarie de Educação e Saíde, o crédito escociel de 7 35.000,00 (oitenta e cinco mi1 au zeiros) destinado a custcar despesas com aquisicão de PEÇAS para a formatura da princira turma de concluintes das Faculdades de Fi losofia e Odontologia da Paraíba.
 
-**Art. 22** - Revogam-se as disposições em contrá rio. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 22 de outubro de 1955, 678 da Proclamação da Repú - blica. aisteni
+**Art. 2º** - Revogam-se as disposições em contrá rio. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 22 de outubro de 1955, 678 da Proclamação da Repú - blica. aisteni
 
 Publicado no DIRETO CRIO! I de 2° do corrente. 17, 29-011200-10 D0 C0

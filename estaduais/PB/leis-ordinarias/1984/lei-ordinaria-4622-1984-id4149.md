@@ -25,12 +25,12 @@ O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e
 
 **Art. 2º** - Para viabilizar a celebração dos instrumen tos relativos às operações de crédito de que trata o Artigo 19, desta Lei, o Poder Executivo fica, ainda, autorizado, a promover a obtenção do aval do Tesouro Nacional e a oferecer, em garantia ou contra-garan - tia, até o limite dos compromissos a serem assumidos, cotas partes do Fun do de Participação dos Estados - FPE, do Imposto Sobre Circulação de Mercadorias - ICM, bem como de outras receitas e fiança ou aval do Banco do Estado da Paraíba S/A - PARAIBAN, obrigando-se, anualmente, a consignar em seu orçamento, durante a vigência dos contratos, os recursos necessários à amortização do principal e encargos.
 
-**Art. 38** - Os prazos e formas de amortização e de carência, taxas de juros, despesas de comissão e outros encargos relati - vos aos empréstimos previstos nesta Lei, deverão atender aos limites es tatuidos pelo Banco Central do Brasil.
+**Art. 3º** - Os prazos e formas de amortização e de carência, taxas de juros, despesas de comissão e outros encargos relati - vos aos empréstimos previstos nesta Lei, deverão atender aos limites es tatuidos pelo Banco Central do Brasil.
 
 PUBLICADO NO D. OFICIAL DESTA DATA Em 01/ 09 / 1984 Inteide
 
 E. P. - GABINETE DO GOVERNADOR
 
-**Art. 49** - No caso de empréstimo a realizar-se mediante as disposições da Resolução 63/67, o Governo do Estado da Paraíba renunciará à imunidade do Imposto de Renda, consoante normas especificas estabelecidas pelo Banco Central do Brasil.
+**Art. 4º** - No caso de empréstimo a realizar-se mediante as disposições da Resolução 63/67, o Governo do Estado da Paraíba renunciará à imunidade do Imposto de Renda, consoante normas especificas estabelecidas pelo Banco Central do Brasil.
 
-**Art. 59** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 31 de agosto de 1984; 969 da Proclamação da Repú blica. JOSE CARLOS DA SILVA JONIOR GOVERNADOR EM EXERCÍCIO Pedro Adelson Guedes dos Santos Secretário das Finanças Marcelo de Figueiredo Lopes Secretário do Planejamento e Coordenação Geral
+**Art. 5º** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 31 de agosto de 1984; 969 da Proclamação da Repú blica. JOSE CARLOS DA SILVA JONIOR GOVERNADOR EM EXERCÍCIO Pedro Adelson Guedes dos Santos Secretário das Finanças Marcelo de Figueiredo Lopes Secretário do Planejamento e Coordenação Geral

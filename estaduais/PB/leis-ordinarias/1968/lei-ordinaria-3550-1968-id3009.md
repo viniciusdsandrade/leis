@@ -29,8 +29,8 @@ PUBL'CADD NO D. DESTA DAT . 1968šŘ 91\_11 Em. Aimorela
 
 **§ 28** - O prazo de amortização da dívida, juros, comis sãos, serviços e demais encargos serão negociados polo SANECAP com o BNB.
 
-**Art. 28** - Durante a fase de desembolso da parte do empréstimo en moeda nacional e sempre que ocorrer elevação da taxa de câmbio do dólar norto-americano, o montante do crédito não desembolsado po derá sor reajustado de modo que, en sua exprossão em moeda nacional, soja mantida a equivaléncia do valor denominado en dólar, considerada a nova taxa estabelecida.
+**Art. 2º** - Durante a fase de desembolso da parte do empréstimo en moeda nacional e sempre que ocorrer elevação da taxa de câmbio do dólar norto-americano, o montante do crédito não desembolsado po derá sor reajustado de modo que, en sua exprossão em moeda nacional, soja mantida a equivaléncia do valor denominado en dólar, considerada a nova taxa estabelecida.
 
-**Art. 38** - A autorização para garantir solidariamen te as obrigações a serem assumidas polo SANECAP, dada ao Poder Executivo nos térmos do artigo lº da presente lei, estender-se-á às parcelas de reajustamento do crédito, decorrentes da disposição do artigo anterior.
+**Art. 3º** - A autorização para garantir solidariamen te as obrigações a serem assumidas polo SANECAP, dada ao Poder Executivo nos térmos do artigo lº da presente lei, estender-se-á às parcelas de reajustamento do crédito, decorrentes da disposição do artigo anterior.
 
 Art. 4e - Esta Lei entrará em vigor na data de sua publicação, revogados as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa 05 de novembro de 1968; 808 da Proclamação da Republica.

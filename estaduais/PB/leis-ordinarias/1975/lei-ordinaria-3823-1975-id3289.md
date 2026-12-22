@@ -23,8 +23,8 @@ O GOVERNADOR DO ESTADO DA PARAIBA I Faço saber que o Poder Legislativo decreta 
 
 **Art. 1º** - Para o fim de extinguir crédito tributário con a firma J.P.DANTAS & CIA., de Catolé do Rocha, fica a Secretaria das Finanças, na conformidade do disposto nos arts. 170 e 171 do Código Tributário Nacional, autorizada a compensar a dívi da fiscal apurada e em cobrança judicial, con o valor de cinco (5) inóveis oferecidos pela devedora e objeto da avaliação procedida na esfera administrativa no processo nº 12.910/75.
 
-**Art. 29** - Os órgãos competentes da Secretaria das Finanças promoverão medidas para a efetivação da operação auto rizada no artigo anterior, de modo que termine o litigio, com a consequente extinção do crédito tributário objeto da cobrança judi cial.
+**Art. 2º** - Os órgãos competentes da Secretaria das Finanças promoverão medidas para a efetivação da operação auto rizada no artigo anterior, de modo que termine o litigio, com a consequente extinção do crédito tributário objeto da cobrança judi cial.
 
 **Art. 3º** - A Secretaria das Finanças, para cumprimento do disposto na presente lei, é autorizada a tomar todas as providências cabíveis e necessárias à compensação do crédito da Fasenda Pública Estadual.
 
-**Art. 49** - Esta Lei entrará em vigor na data de sua publicação, rovogadas às disposições em contrário. Palácio do Governo do Estado da Paraíba, em João Pessoa, dy de derrabrede 1975; 87% da Proclamação da República. 3 1
+**Art. 4º** - Esta Lei entrará em vigor na data de sua publicação, rovogadas às disposições em contrário. Palácio do Governo do Estado da Paraíba, em João Pessoa, dy de derrabrede 1975; 87% da Proclamação da República. 3 1

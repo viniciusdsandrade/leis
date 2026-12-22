@@ -21,11 +21,11 @@ LEI Nº2.526, de 25 de Outubro de 19 61. Autoriza o Govêrno do Estado a conce d
 
 O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 12** - Fica o Govêrno do Estado autorizado a conce - der, ao município de Pombal, um auxílio da importância de Cr$ ... 200.000,00 (duzentos mil cruzeiros), a título de cooperação com • Poder Público Municipal e demais entidades de caráter público • privado, na realização dos festejos comemorativos do primeiro cen tenário de elevação à categoria de cidade.
+**Art. 1º** - Fica o Govêrno do Estado autorizado a conce - der, ao município de Pombal, um auxílio da importância de Cr$ ... 200.000,00 (duzentos mil cruzeiros), a título de cooperação com • Poder Público Municipal e demais entidades de caráter público • privado, na realização dos festejos comemorativos do primeiro cen tenário de elevação à categoria de cidade.
 
 **Art. 2°** - (VETADO).
 
-**Art. 38** - Fica o Govêrno do Estado autorizado, igualmente, a abrir o crédito necessário è execução da presente lei, que entrará em vigor na data de sua publicação, revogadas as disposiçoes em contrário. Palácio do Govêrno do Estado de Paraíba, em João Pessoa,
+**Art. 3º** - Fica o Govêrno do Estado autorizado, igualmente, a abrir o crédito necessário è execução da presente lei, que entrará em vigor na data de sua publicação, revogadas as disposiçoes em contrário. Palácio do Govêrno do Estado de Paraíba, em João Pessoa,
 
 de Outubro de 1961; 72° da Proclamação da República. Породи вор
 

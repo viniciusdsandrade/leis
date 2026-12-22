@@ -21,9 +21,9 @@ LEI N. 2.547 de 8 de Novembro de 19 61 Autoriza o Govêrno do Esta do a elevar p
 
 O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 12** - Fica o Govêrno do Estado autorizado a elevar pa ra 0$ 3.000,00 (três mil cruzeiros) mensais a pensão concedida pe la Lei nº 1.809, de 3 de janeiro de 1958, à viúva do ex-Capita o Joao Oliveira Sales, Sra. Joaquina Freire Sales.
+**Art. 1º** - Fica o Govêrno do Estado autorizado a elevar pa ra 0$ 3.000,00 (três mil cruzeiros) mensais a pensão concedida pe la Lei nº 1.809, de 3 de janeiro de 1958, à viúva do ex-Capita o Joao Oliveira Sales, Sra. Joaquina Freire Sales.
 
-**Art. 28** - O aumento das obrigações financeiras determinado pela presente Lei será levado a débito da verba própria no or gamento em vigor.
+**Art. 2º** - O aumento das obrigações financeiras determinado pela presente Lei será levado a débito da verba própria no or gamento em vigor.
 
 **Art. 3º** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em Joao Pessoa , 8 de Novembro de 1967ª 72° da Proclamaçao. da República.
 

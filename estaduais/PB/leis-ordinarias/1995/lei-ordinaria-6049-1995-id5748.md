@@ -23,11 +23,11 @@ Reconhece de Utilidade Pública o INSTITUTO TEREZINHA ALMEIDA, e dá outras prov
 
 O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 10** - Fica reconhecido de Utilidade Pública o INSTITUTO TEREZINHA ALMEIDA, com sede na cidade de Campina Grande, neste Estado.
+**Art. 1º** - Fica reconhecido de Utilidade Pública o INSTITUTO TEREZINHA ALMEIDA, com sede na cidade de Campina Grande, neste Estado.
 
-**Art. 20** - Esta Lei entra em vigor na data de sua publicação.
+**Art. 2º** - Esta Lei entra em vigor na data de sua publicação.
 
-**Art. 30** - Revogam-se as disposições em contrário.
+**Art. 3º** - Revogam-se as disposições em contrário.
 
 PALÃCIO DO GOVERNO DO ESTADO DA PARA!BA, em João Pessoa 10 de maio de 1995; 1070 da Proclamação da República.
 

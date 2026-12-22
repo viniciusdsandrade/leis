@@ -27,7 +27,7 @@ O GOVERNADOR DO ESTADO DA PARA1BA: Faço saber que o Poder Legislativo decreta e
 
 Art. lQ - Fica reconhecida de Utilidade Pública a Associação de Mães Risoleta Neves, com sede na cidade de João Pessoa-Pb.
 
-Art. 2Q - Esta Lei entrará em vigor a partir da data de sua publicação, revogando-se as disposições em contrário.
+Art. 2º - Esta Lei entrará em vigor a partir da data de sua publicação, revogando-se as disposições em contrário.
 
 PALÃCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 17 de janeiro de 19901 102Q da Proclamação da República.
 

@@ -29,4 +29,4 @@ Oftelal 1º 466 do die 7 1/2183 COMERNO DO FEI Diário Publicado no
 
 f1.2
 
-**Art. 30** Esta lei entrará em vigor na data de sua publicação. Palácio do Governo, de dezembro de 1983. JORGE DE OLIVEIRA TEIXEIRA Governador
+**Art. 3º** Esta lei entrará em vigor na data de sua publicação. Palácio do Governo, de dezembro de 1983. JORGE DE OLIVEIRA TEIXEIRA Governador

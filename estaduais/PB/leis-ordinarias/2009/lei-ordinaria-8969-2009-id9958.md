@@ -30,7 +30,7 @@ faço saber que o Poder Legislativo decreta e cu sanciono a seguinte Lei:
 
 Art. 1" Fica incluído no Calendário de Evt:nto:-. Turístico:-. do Estado, a Festa da Colheita, evento que ocon'c anualmente nos dia:-. 25. 26 c 27 dc setemhro do Município de Mogclro. neste Estado.
 
-**Art. 26** Esta Lei entra em vigor na data de sua puhlicação.
+**Art. 2º** Esta Lei entra em vigor na data de sua puhlicação.
 
 PALÁCIO DO GOVERNO 1>0 ESTA[)() nA PARAÍBA. em João Pessoa.30 de outubro 121 " da Proclamação da Repúblic~.
 

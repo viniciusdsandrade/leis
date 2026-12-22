@@ -19,8 +19,8 @@ GOVERNO DA PARAÍBA LE N.1.360, de 29 de novembro de 1955 pocial de 30.90, para 
 
 O Governador do Estado da Paralba: Faço saber que o Poder Legislativo decreta • eu sanciono a seguinte Lei:
 
-**Art. 10** - Fica o Poder Executivo autorizado a abrir crédito especial de @$ 30.000,00 (trinta m11 cruzeiros), deg tinado à restauração de pequenas casas nesta Capital, danifica- das durante o último inverno.
+**Art. 1º** - Fica o Poder Executivo autorizado a abrir crédito especial de @$ 30.000,00 (trinta m11 cruzeiros), deg tinado à restauração de pequenas casas nesta Capital, danifica- das durante o último inverno.
 
-**Art. 29** - Revogam-se as disposições em contré rio. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 29 de novembro de 1955, 679 da Proclamação da Repú blica. Areen.
+**Art. 2º** - Revogam-se as disposições em contré rio. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 29 de novembro de 1955, 679 da Proclamação da Repú blica. Areen.
 
 Publicado no DIÁRIO OFICIAL desta data. GABINETE CIVIL DO GOVERNADOR, 19-dezembro 1955

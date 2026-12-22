@@ -25,10 +25,10 @@ O Governador do Estado da Paraíba, Faço saber que o Poder Legislativo decreta 
 
 **Art. 2º** - A pensão ora concedida será extinta se a beneficiaria convolar novas núpcias ou passar a ter conduta desonesta.
 
-**Art. 30** - A pensão de que trata a presente
+**Art. 3º** - A pensão de que trata a presente
 
 Lei vigorará de 10 de maio do corrente ano, abrindo-se para o seu pagamento o crédito especial de 0$ 5 600,00 (cinco m1] e seiscentos cruzeiros).
 
-**Art. 40** - Revogam-se as disposições em con trário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 29 de setembro de 1951; 632 da Proclamação da República.
+**Art. 4º** - Revogam-se as disposições em con trário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 29 de setembro de 1951; 632 da Proclamação da República.
 
 Publicada no DIÁRIO OFICIAL desta data. SECRETARIA DO C/BANO, 2-OntUDTO-1951

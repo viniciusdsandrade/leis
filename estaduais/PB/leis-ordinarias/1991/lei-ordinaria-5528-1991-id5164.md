@@ -31,7 +31,7 @@ Art. lQ - Fica reconhecida de Utilidade Pública a sede e foro Sociedade Filaté
 
 Parágrafo Onico - A Sociedade de que trata o Artigo ca Municipal,p~ lQ desta Lei, foi considerada como de Utilidade Públi la Lei nQ 4057/82, de 27.12.82.
 
-Art. 2Q - Esta Lei entrará em vigor na data de sua
+Art. 2º - Esta Lei entrará em vigor na data de sua
 
 publicação, revogadas as disposições em contrário.
 

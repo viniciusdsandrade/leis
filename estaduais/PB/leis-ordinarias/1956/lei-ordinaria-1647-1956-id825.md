@@ -21,8 +21,8 @@ LEI HO 1.647, DE 27 DE DEZEMBRO DE 1956. concede subvençao a Sociedi le Artisti
 
 O Presidente da Assembléia faz saber que o Poder Legislativo do Estado decreta e promulga a seguinte Leis
 
-**Art. 18** - Fica concedida à Sociedade Artística Educadora de Conceição, una subvenção anual de 0) 24.000,00 (vinte e quatro mi), cruzeiros), pagável en prestações mensais.
+**Art. 1º** - Fica concedida à Sociedade Artística Educadora de Conceição, una subvenção anual de 0) 24.000,00 (vinte e quatro mi), cruzeiros), pagável en prestações mensais.
 
-**Art. 28** - A subvenção concedida no artigo anterior será consignada nos orçamentos do Estado, inclusive o orçamento para o exercício de 1957•
+**Art. 2º** - A subvenção concedida no artigo anterior será consignada nos orçamentos do Estado, inclusive o orçamento para o exercício de 1957•
 
-**Art. 30** - Esta Le1 entrará en vigor na data de sua publicação, revogadas as disposições em contrário. de Dezombro de 190 da Assemblóla Lagelatira de Botado da Paralba, 27 Rama tran ende Parat PRESIDENTE 18 SECRETÁRIO Edad nin 28 SECRETÁRIO PUBLICADA NO DIARIO DO PODER LEGISLATIVO DE 1-JANBIRO-1957.
+**Art. 3º** - Esta Le1 entrará en vigor na data de sua publicação, revogadas as disposições em contrário. de Dezombro de 190 da Assemblóla Lagelatira de Botado da Paralba, 27 Rama tran ende Parat PRESIDENTE 18 SECRETÁRIO Edad nin 28 SECRETÁRIO PUBLICADA NO DIARIO DO PODER LEGISLATIVO DE 1-JANBIRO-1957.

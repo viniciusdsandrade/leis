@@ -19,8 +19,8 @@ ADO NO DU 14/ 12 / 19.57 ESTADO DA PARAÍBA ASSEMBLÉIA LEGISLATIVA João Pessoa
 
 O Presidente da Assembléia faz saber que o Poder Legia lativo do Estado decreta e promulga a seguinte Leis
 
-**Art. 18** - Fica o Govêrno do Estado autorizado a conceder ao Aéro Clube de Campina Grande a subvenção anual de @ ••..... 120.000,00 (cento e vinte mil cruzeiros), destinada a melhoramen - tos nas suas instalações, pistas, e melhor manutenção do material de vôo.
+**Art. 1º** - Fica o Govêrno do Estado autorizado a conceder ao Aéro Clube de Campina Grande a subvenção anual de @ ••..... 120.000,00 (cento e vinte mil cruzeiros), destinada a melhoramen - tos nas suas instalações, pistas, e melhor manutenção do material de vôo.
 
-**Art. 28** - O pagamento da subvenção a que se refere artigo anterior será feito en prestações mensais de $ 10.000,00 ( des mil cruzeiros).
+**Art. 2º** - O pagamento da subvenção a que se refere artigo anterior será feito en prestações mensais de $ 10.000,00 ( des mil cruzeiros).
 
-**Art. 38** - Esta Lei entrará en vigor na data de sua Pu blicação, revogadas as disposições en contrário. Paço da Assembléia Legislativa do Estado da Paraíba 77 de Novembro de 1957• PRESIDENTS 18 SECRETÁRIO 28 SECRETÁRIO
+**Art. 3º** - Esta Lei entrará en vigor na data de sua Pu blicação, revogadas as disposições en contrário. Paço da Assembléia Legislativa do Estado da Paraíba 77 de Novembro de 1957• PRESIDENTS 18 SECRETÁRIO 28 SECRETÁRIO

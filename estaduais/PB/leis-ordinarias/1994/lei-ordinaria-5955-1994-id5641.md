@@ -47,7 +47,7 @@ Fl.02
 
 solicitar a instauração de processo disciplinar em virtude de irregularidades praticadas por serventuários da Justiça, nos limites de sua jurisdição.
 
-Art. 2Q - As alíneas d, h, e i, do art. 95, do Código de Organização Judiciária, passam a viger com a segui~ te redação:
+Art. 2º - As alíneas d, h, e i, do art. 95, do Código de Organização Judiciária, passam a viger com a segui~ te redação:
 
 **Art. 95** - Omissis.
 
@@ -325,7 +325,7 @@ Fl.11
 
 ou a instauração de processo disciplinar interrompe a pescrição até a decisão final proferida por autoridade competente. Parágrafo 4Q - Interrompido o curso da pescrição, o prazo começará a correr a partir do dia em que cessar a interrupção.
 
-Art. 6Q - Acrescenta-se ao Livro III do Código de Organização Judiciária o seguinte Título, remuneran do-se os demais artigos.
+Art. 6º - Acrescenta-se ao Livro III do Código de Organização Judiciária o seguinte Título, remuneran do-se os demais artigos.
 
 ### TÍTULO V DO PROCESSO ADMINISTRATIVO DISCIPLINAR
 

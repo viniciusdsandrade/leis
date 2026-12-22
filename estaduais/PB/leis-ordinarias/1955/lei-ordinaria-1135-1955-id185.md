@@ -21,10 +21,10 @@ LEI N. J..135, de 3 Autoriza e construção de um (ente Infantas ode na cidrão 
 
 O Governador do Estado da Paraíba,: Faço arbor que o Poder Inglelativo decreta eu sorofrno a seguinte Iei:
 
-**Art. 18** - Fica o Govêrno do Estodo autorizado a construir um Hospital Infantil, na cidade de Campins Grende.
+**Art. 1º** - Fica o Govêrno do Estodo autorizado a construir um Hospital Infantil, na cidade de Campins Grende.
 
 **Parágrafo único** - Poro a construção de refort- do Torrital, ' e Polos Erecutivo autorizado e celaber conven - cões e neôrdos con o Depart ventoỊiacional de Criança ou qual - quer outro Deportemento Federal o, ainda, com a Prefeituro Vuni cinal de Campine Grande.
 
-**Art. 28** - Foro e procução de precente Lei, po- e crédito cenocial de dois milhões de 2.000.000,00). 30 - Esta Lei torá a vigênete de três (3) Art as disposicões em contrário. ercicios, a do Govêrno en Estado da Paraíba, Palac em 1r0 de 1055, 670 do Proclamação da Renú Tono Fess02, de nunca 0 (
+**Art. 2º** - Foro e procução de precente Lei, po- e crédito cenocial de dois milhões de 2.000.000,00). 30 - Esta Lei torá a vigênete de três (3) Art as disposicões em contrário. ercicios, a do Govêrno en Estado da Paraíba, Palac em 1r0 de 1055, 670 do Proclamação da Renú Tono Fess02, de nunca 0 (
 
 Publicado no DIÁRIO OFICIAL desta data. ATe arT no guThann, em 9 de fevereing de 1955 \_.......

@@ -25,7 +25,7 @@ O GOVERNADOR DO ESTADO DA PARAÍBA:
 
 Faço saber que o Poder Legislativo decreta e cu sanciono a seguinte Lei:
 
-**Art. 10** Fi.ca denominada ele Rodovia Estad u ~lI Pecuarista Ourval da Costa Lira, a estrada PB·I 07. n() trecho que interliga os Municípios de Casscrengue à Solânea, neste Estado.
+**Art. 1º** Fi.ca denominada ele Rodovia Estad u ~lI Pecuarista Ourval da Costa Lira, a estrada PB·I 07. n() trecho que interliga os Municípios de Casscrengue à Solânea, neste Estado.
 
 **Art. 2°** Esta Le i entra em V1gor na data dc sua publicação.
 

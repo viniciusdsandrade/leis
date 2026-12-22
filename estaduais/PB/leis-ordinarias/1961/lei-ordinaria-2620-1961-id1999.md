@@ -23,7 +23,7 @@ O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta 
 
 **Art. 1º** - Fica o Poder Executivo autorizado a conceder um auxílio ao Hospital de Pronto Socorro de João Pessoa, até a im portância de Cr$ 500.000,00 (quinhentos mil cruzeiros), cujo paga mento poderá ser feito parceladamente.
 
-**Art. 22** - O Chefe do Govêrno fica autorizado a abrir o crédito especial, através da Secretaria da Saúde, da importância prevista no artigo anterior.
+**Art. 2º** - O Chefe do Govêrno fica autorizado a abrir o crédito especial, através da Secretaria da Saúde, da importância prevista no artigo anterior.
 
 **Art. 3º** - Esta lei entrará em vigor na data de sua pu - blicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Faraíba, em João Possos, 13 de dezembro de 1961; 128 da Proclamação da República.
 

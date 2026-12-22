@@ -21,7 +21,7 @@ O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta 
 
 Art. 1ª - Fica o Govêrno do Estado autorizado a conceder uma pensão mensal de ($5.000,00(cinco mil cruzeiros), a D. Ana Morara Soares, viúva do ex-servidor do Estado, Joao Moreira Sog res•
 
-**Art. 22** - É o Governador do Estado autorizado a abrir o crédito especial de (15.000,00(quinze mil cruzeiros), no corren te exercício, para atender às despesas desta lei.
+**Art. 2º** - É o Governador do Estado autorizado a abrir o crédito especial de (15.000,00(quinze mil cruzeiros), no corren te exercício, para atender às despesas desta lei.
 
 **Art. 3º** - Esta lei entrará em vigor na data de sua publi cação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em Joao Pessoa,24 de outubro de 1961; 72ª da Proclamação da República.
 

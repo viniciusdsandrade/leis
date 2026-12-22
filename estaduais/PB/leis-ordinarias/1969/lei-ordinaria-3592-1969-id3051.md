@@ -21,8 +21,8 @@ LEI N.º 3.592, , de 17 de junho de 19 69 Concede o título de cidadã paraibana
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 10** - Fica concedido o título de cidadã paraibana à Professora Madre Maria Franklin de Andrade.
+**Art. 1º** - Fica concedido o título de cidadã paraibana à Professora Madre Maria Franklin de Andrade.
 
-**Art. 20** - Esta Lei entrará em vigor na data de sua publi cação, revogadas as disposições em contrario. Palácio do Govêro do Estado da Paraíba, em João Pessoa, 17 de junho de 1969; 819 da Proclamação da República La
+**Art. 2º** - Esta Lei entrará em vigor na data de sua publi cação, revogadas as disposições em contrario. Palácio do Govêro do Estado da Paraíba, em João Pessoa, 17 de junho de 1969; 819 da Proclamação da República La
 
 PUBLICADO NO D. ORCIA DESTA DATA Em 18/ 06 / 1269 Teresa Almeida

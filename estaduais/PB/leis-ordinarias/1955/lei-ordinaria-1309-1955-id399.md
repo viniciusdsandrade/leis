@@ -21,8 +21,8 @@ LEI N. 1.300, de 5 de novembro de 1955 Concede subvenção à Caso de Pedro Amer
 
 O Governador do Estado da Paralba: Faço sabor quo o Poder Legislativo decreta e eu canciono e seruinte Lei:
 
-**Art. 16** - Fios concedida è "Casa de Pedro Amé rico", de Areia, une subvenção mensal de " 1.000,00 (mil cruzeiros).
+**Art. 1º** - Fios concedida è "Casa de Pedro Amé rico", de Areia, une subvenção mensal de " 1.000,00 (mil cruzeiros).
 
-**Art. 29** - Para ocorrer à desposa, no corrente exercício, fico o Poder Executivo autorizado a abrir o crédito es- peciol correspondente.
+**Art. 2º** - Para ocorrer à desposa, no corrente exercício, fico o Poder Executivo autorizado a abrir o crédito es- peciol correspondente.
 
-**Art. 38** - A presente Lei entrara en vigor na date de sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíbo, em Joño Pessoa, 5 de novembro de 1955, 678 da Proclemação da Repúb11- ca•
+**Art. 3º** - A presente Lei entrara en vigor na date de sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíbo, em Joño Pessoa, 5 de novembro de 1955, 678 da Proclemação da Repúb11- ca•

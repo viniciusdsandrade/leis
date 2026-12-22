@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 95, de 11 de abril de 1986
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 mm.
 
 ESTADO DE RONDÔNIA
@@ -27,13 +29,13 @@ Institui a obrigatoriedade da in clusao de representante dos traba lhadores nas 
 
 Faço saber que a Assembléia Legislativa do Estado de creta e eu promulgo, nos termos de § 42 do Artigo 48, da Constituição Estadual, a seguinte Lei:
 
-**Art. 12** - Fica instituído a obrigatoriedade da inclu são de pelo menos 1 (um) representante dos trabalhadores da Empresa, na di retoria das Sociedades de Economia Mista, devendo este representante ser eleito em pleito secreto e direto, pelos próprios trabalhadores da respecti va Empresa.
+**Art. 1º** - Fica instituído a obrigatoriedade da inclu são de pelo menos 1 (um) representante dos trabalhadores da Empresa, na di retoria das Sociedades de Economia Mista, devendo este representante ser eleito em pleito secreto e direto, pelos próprios trabalhadores da respecti va Empresa.
 
-**Art. 22** - No prazo de 60 (sessenta) dias, as Diretorias das Empresas de Economia Mista, ou quem seus estatutos designarem, deverão convocar uma Assembléia Geral Extraordinária, com o fim de adaptarem os seus Estatutos ao princípio estabelecido no artigo anterior.
+**Art. 2º** - No prazo de 60 (sessenta) dias, as Diretorias das Empresas de Economia Mista, ou quem seus estatutos designarem, deverão convocar uma Assembléia Geral Extraordinária, com o fim de adaptarem os seus Estatutos ao princípio estabelecido no artigo anterior.
 
-**Art. 32** - Esta Lei entra em vigor na data de sua pu blicação.
+**Art. 3º** - Esta Lei entra em vigor na data de sua pu blicação.
 
-**Art. 42** - Revogam-se as disposições em contrário.
+**Art. 4º** - Revogam-se as disposições em contrário.
 
 ASSEMBLÉIA LEGISLATIVA, 11 de abril de 1986.
 

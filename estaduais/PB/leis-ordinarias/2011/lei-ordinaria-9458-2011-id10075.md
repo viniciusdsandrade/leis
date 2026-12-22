@@ -29,7 +29,7 @@ O GOVERNADOR DO ESTADO DA PARAÍBA:
 
 Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 10** Fica reconhecida de Utilidade Pública a Associação Abrigo Amor de Mãe - AAAM, localizada no Município de L ucena, neste Estado,
+**Art. 1º** Fica reconhecida de Utilidade Pública a Associação Abrigo Amor de Mãe - AAAM, localizada no Município de L ucena, neste Estado,
 
 **Art. 2°** Esta Lei entra em vIgor na data de sua publicação,
 

@@ -21,8 +21,8 @@ LEI N. 1.466, de 11 de Abre crédito especial para transporte de presos.
 
 O Governador do Estado da Paralba: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei!
 
-**Art. 10** - Fica aberto o crédito especial de @$ 80.000,00 (oitenta mil cruzeiros), destinado a ocorrer às des pesas com o transporte de presos que se acham em outros Estados.
+**Art. 1º** - Fica aberto o crédito especial de @$ 80.000,00 (oitenta mil cruzeiros), destinado a ocorrer às des pesas com o transporte de presos que se acham em outros Estados.
 
-**Art. 29** - Esta Lei entrará em vigor na data de sua publicação. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 11 de abr11 de 1956, 680 da Proclamação da Repúbl1 ca • Flavia Mieira
+**Art. 2º** - Esta Lei entrará em vigor na data de sua publicação. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 11 de abr11 de 1956, 680 da Proclamação da Repúbl1 ca • Flavia Mieira
 
 PUBLICADA NO DIARIO OFICIAL DE ABRIL CORRENTE GABINETE CIVIL DO GOVERNADOR, 17-ABRIL-1956, SECRETARIO DO GOVERNO

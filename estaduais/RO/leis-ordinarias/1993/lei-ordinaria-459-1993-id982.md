@@ -21,7 +21,7 @@ LEI N° 459, DE 06 Matéria vetada pelo Governador do Estado e manti da pela Ass
 
 O Governador do Estado de Rondônia manteve e eu, Silvernani Santos, Presidente da Assembléia Legislativa, termos do $ 7º, do art. 42 da Constituição Estadual, promulgo a seguinte Lei:
 
-**Art. 10** - Fica instituida a obrigatoriedade registro em Carteira de Identidade o fato de ser o seu porta dor doador de órgãos, por ocasião de seu falecimento.
+**Art. 1º** - Fica instituida a obrigatoriedade registro em Carteira de Identidade o fato de ser o seu porta dor doador de órgãos, por ocasião de seu falecimento.
 
 **Art. 29** - O registro da opção do portador em ser ou não doador de órgãos, sera procedido por ocasião da expedi ção da Carteira de Identidade.
 

@@ -23,7 +23,7 @@ LEI N. 967, de 26 de novembro de 1953.
 
 o Governador do Estado da Paraíba, Faço saber que o Poder Legislativo decreta e eu sanciono a seguin te Lei: , A Art. lQ - Fica criado o municipio de Solanea , , , com sede na atual vila do mesmo nome, elevada a categoria de cidade. , .
 
-Art. 2Q - O municipio de 6018nea, constituido
+Art. 2º - O municipio de 6018nea, constituido
 
 pelo territorio do distrito de iglJal nome e de uma faixa do de
 
@@ -53,9 +53,9 @@ para Prefeito, Vice-Prefeito e Vereadores do municipio ora cria-
 
 do, o Poder Executivo sera exercido por um Prefeito nomeado pelo , -, Governador do Sstado, o qual, alem das atribuiçoes proprias do cargo, poder~ elaborar o Orçamento e exnedir decretos-leis "ad roê. h ferendum" da Camara Municipal.
 
-**Art. 42** - As eleições para a constituição dos , , Poderes inerentes ao novo municipio realizar-se-ao em data previ - a"lente designada pelo Tribunal Regional Eleitoral. h A '
+**Art. 4º** - As eleições para a constituição dos , , Poderes inerentes ao novo municipio realizar-se-ao em data previ - a"lente designada pelo Tribunal Regional Eleitoral. h A '
 
-**Art. 52** - A Camara Hunicipal de Solanea tera 7 (sete) vereadores, na forma da lei.
+**Art. 5º** - A Camara Hunicipal de Solanea tera 7 (sete) vereadores, na forma da lei.
 
 Art. 6a - O município de sOlânea constituir~ também uma comarca de la entrância, COr.1 todos os cargos indispe.n sáveis ao funcionamento da justiça, previstos na Legislação Esta - , dual, cuja jurisdiçao respeitara os mesmos limites do referido
 
@@ -63,7 +63,7 @@ A Art. 72 - Fica criado na Comarca de Solanea um , , , Cartorio do Publico e Not
 
 gistro Facultativo de Titulos e Documentos, de Protestos de La - - ~ , ~ tra s e 2scrivao do Ci vel, orfaos e seus anexos, d o Crime e Exeóu - çoes Criminais. , , ,
 
-**Art. 82** - Pertencera a nova Comarca o Cartorio do Registro Civil das Pessoas Naturais do extinto distrito de S2 A , lanea, respeitados os direitos do atual serventuario.
+**Art. 8º** - Pertencera a nova Comarca o Cartorio do Registro Civil das Pessoas Naturais do extinto distrito de S2 A , lanea, respeitados os direitos do atual serventuario.
 
 **Art. 9** 2 - Fica ext:tnto o Sub-Comissariado de POlícia do distrito de Solânea e criado o Comissariado de Polí cia do munic{pio da mesma denominação, com os respectivos suplen teso
 

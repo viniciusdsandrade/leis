@@ -23,15 +23,15 @@ Autoriza o Poder Executivo a instituir a Fundação Centro Integra~o de Apoio ao
 
 O GOVERNADOR DO ESTADO DA PARAÍBA: faço saber que o Poder Legislativo decreta e cu sanciono a seg1lintc 1 ei:
 
-**Art. 19** - Fica o Poder Executivo autorizado a instituir a Fundação Centro Integrado de Apoio ao Portador de Deficiência (FUYADJ.; , entidade com personalidade jurídica de direito privado, sem fins lucrativos.
+**Art. 1º** - Fica o Poder Executivo autorizado a instituir a Fundação Centro Integrado de Apoio ao Portador de Deficiência (FUYADJ.; , entidade com personalidade jurídica de direito privado, sem fins lucrativos.
 
 **Parágrafo único** - Para os efeitos do art. 63, da Lei n9 3.936, de 22 de novembro de 1977, a Fundação fica vinculada a Secretaria da Saúde.
 
-**Art. 29** - A estrutura, competência, atribuições dos dirigentes e normas gerais de funcionamento da Fundação serão estabelecidos por seu Estatuto, a ser aprovado por Lei.
+**Art. 2º** - A estrutura, competência, atribuições dos dirigentes e normas gerais de funcionamento da Fundação serão estabelecidos por seu Estatuto, a ser aprovado por Lei.
 
-**Art. 39** - A Fundação gozará de autonomia administrativa, patrimonial, financeira e técnica, além de imunidade, franquias, isen ções e privilégios da Fazenda Pública.
+**Art. 3º** - A Fundação gozará de autonomia administrativa, patrimonial, financeira e técnica, além de imunidade, franquias, isen ções e privilégios da Fazenda Pública.
 
-**Art. 49** - A Fundação tem prazo de duração indeterminado e adquirirá personalidade juridica com a inscrição de seu Estatuto no Registro das Pessoas Jurídicas.
+**Art. 4º** - A Fundação tem prazo de duração indeterminado e adquirirá personalidade juridica com a inscrição de seu Estatuto no Registro das Pessoas Jurídicas.
 
 /nvs
 
@@ -43,7 +43,7 @@ f-!J.3UC \ . 1 i) D. OFICIAL 1 Dtl.'T1\
 
 ~ Parágrafo único - Nos atos constitutivos da Fundação, o Estado da Paraíba será representado por autoridade especialmente designada pelo Governador.
 
-**Art. 59** - Constituem finalidade e objetivos bá sicos da Fundação:
+**Art. 5º** - Constituem finalidade e objetivos bá sicos da Fundação:
 
 Iplanejar e coordenar, a nível estadual, - a reabilitação dos portadores de deficiências;
 

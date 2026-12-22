@@ -19,7 +19,7 @@ LEI N: 152 DE jJ DE fevenio DE 19.82
 
 Diário Oficial a.° 29 Data: 1 102/82 нан Ass, do responsável
 
-**Art. 18** - O Art. 95 da Lei n° 3.320, de 04 de abril de 1975,
+**Art. 1º** - O Art. 95 da Lei n° 3.320, de 04 de abril de 1975,
 
 rá de livre nomeação do Governador do Estado".
 

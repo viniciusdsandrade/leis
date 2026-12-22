@@ -21,13 +21,13 @@ LEI N.° 2.915 , de 13 de a gosto Cria o Ginásio Estadual de Bgyeux, dispoe sob
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei :
 
-**Art. 19** - Fica criado neste Estado, o Ginásio Eg tadual de Bayeux, situado na cidade do mesmo nome.
+**Art. 1º** - Fica criado neste Estado, o Ginásio Eg tadual de Bayeux, situado na cidade do mesmo nome.
 
-**Art. 22** - Fica autorizado o Govêrno do Estado a construir o prédio para sua instalação.
+**Art. 2º** - Fica autorizado o Govêrno do Estado a construir o prédio para sua instalação.
 
 **Art. 3º** - O Govêrno do Estado, através da Secretaria de Educação e Cultura e dos seus órgãos técnicos, providenciará os meios necessários, perante a Diretoria do Ensino Secundário, no sentido da autorização para sua instalação e funcionamento.
 
-**Art. 42** - Ficam criados treze (13) cargos de Pro fessor Catedrático, ... (VETADO), Padrão "N", e correspondentes às cadeiras das diversas séries, devendo o Poder Público fazer as nomeações à medida que funcionem as mesmas.
+**Art. 4º** - Ficam criados treze (13) cargos de Pro fessor Catedrático, ... (VETADO), Padrão "N", e correspondentes às cadeiras das diversas séries, devendo o Poder Público fazer as nomeações à medida que funcionem as mesmas.
 
 **§ 18** - Para o ato de nomeação, serão exigidos dos candidatos os requisitos previstos na Lei Orgânica do Ensin o Secundário.
 
@@ -41,7 +41,7 @@ O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e
 
 **Parágrafo único** - O cargo de Bibliotecário-Arqui- vista, será preenchido por pessoa que possua certificado d e curso especializado.
 
-**Art. 68** - O Ginásio Estadual de Bayeux, instalar- -se-á no prédio a ser construido de conformidade com o que dis põe a presente Lei ou onde achar conveniente as autoridades com petentes no assunto.
+**Art. 6º** - O Ginásio Estadual de Bayeux, instalar- -se-á no prédio a ser construido de conformidade com o que dis põe a presente Lei ou onde achar conveniente as autoridades com petentes no assunto.
 
 **§ 12** - Poderá o Govêrno do Estado fazer acôrdo com o I.N.E.P., a Prefeitura Municipal de Bayeux, para em conjunto, manterem o Ginásio Estadual.
 
@@ -49,7 +49,7 @@ O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e
 
 **§ 3º** - Não será permitida a cobrança de taxas, se ja quaes forem a sua natureza.
 
-**Art. 72** - Fica o Govêrno do Estado autorizado abrir o crédito especial necessário para custear as despesas decorrentes com a execução da presente Lei.
+**Art. 7º** - Fica o Govêrno do Estado autorizado abrir o crédito especial necessário para custear as despesas decorrentes com a execução da presente Lei.
 
 **Art. 8º** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário.
 

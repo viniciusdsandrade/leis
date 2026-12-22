@@ -21,22 +21,22 @@ LEI N.° 2.666 , de 22 de 1961 de DEZEMBRO Cria o município de Paulista e dá o
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber qua o Poder Legislativo, decreta e eu sanciono a seguinte Lei:
 
-**Art. 12** - Fica criado o município de Paulista tendo por séde o povoado do mesmo nome que passará à categor 1a de cidade.
+**Art. 1º** - Fica criado o município de Paulista tendo por séde o povoado do mesmo nome que passará à categor 1a de cidade.
 
 **Parágrafo único** - O município de Paulista é constituido pelos territórios do distrito de igual denominação, com os mesmos limites que a éstes foram estabelecidos pela Lei nº.. 1.198, de 2 de abril de 1955, que "Fixa a Divisão Administrativa e Judiciária do Estado".
 
-**Art. 22** - As eleições para Prefeito, Vice-Prefei- to e Vereadores realizar-se-ão em data designada pelo tribu nal Regional Eleitoral, de acôrdo com a legislação em vigor.
+**Art. 2º** - As eleições para Prefeito, Vice-Prefei- to e Vereadores realizar-se-ão em data designada pelo tribu nal Regional Eleitoral, de acôrdo com a legislação em vigor.
 
 **§ 12** - Enquanto não se verificarem as eleições a que se refere êste artigo, o Governador do Estado nomeará um Pre Peito que exercerá o cargo em todas as atribuições legais que lhe são inerentes.
 
 **§ 29** - Será de sete (7) o número de Vereadores a Câmara Municipal do municipio criado.
 
-**Art. 38** - Fica extinto o Sub-Comissariado de Polí cia do antigo distrito de Paulista e criado em seu lugar o Co - missariado de Polícia de Paulista, ora criado, com os respectivos suplentes, na forma da lei vigente.
+**Art. 3º** - Fica extinto o Sub-Comissariado de Polí cia do antigo distrito de Paulista e criado em seu lugar o Co - missariado de Polícia de Paulista, ora criado, com os respectivos suplentes, na forma da lei vigente.
 
 n 23/ 12/106!
 
 - 2 -
 
-**Art. 42** - Para ocorrer às despesas com a execução da presente Lei, fica o Poder Executivo autorizado a abrir um crédito especial até a importância de 0$ 300.000,00 (trezentos- mil cruzeiros).
+**Art. 4º** - Para ocorrer às despesas com a execução da presente Lei, fica o Poder Executivo autorizado a abrir um crédito especial até a importância de 0$ 300.000,00 (trezentos- mil cruzeiros).
 
-**Art. 52** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João- Pessoa, 22 de Dezembro de 1961; 722 da Proclamação da República. e
+**Art. 5º** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João- Pessoa, 22 de Dezembro de 1961; 722 da Proclamação da República. e

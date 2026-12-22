@@ -23,7 +23,7 @@ O GOVERNADOR DO ESTADO DA PARAÍBA
 
 Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 10** Fica o Governador do Estado autorizado, em nome do Estado da Paraíba, a conceder garantias para contratação de Operação de Crédito com a Caixa Econômica Federal, destinadas à quitação de débitos bancários contraídos pela COMPANHIA DE ÁGUA E ESGOTOS DA PARAÍBA.
+**Art. 1º** Fica o Governador do Estado autorizado, em nome do Estado da Paraíba, a conceder garantias para contratação de Operação de Crédito com a Caixa Econômica Federal, destinadas à quitação de débitos bancários contraídos pela COMPANHIA DE ÁGUA E ESGOTOS DA PARAÍBA.
 
 **§ 10** A autorização de que trata esta Lei fica condicionada ao atendimento dos seguintes critérios:
 

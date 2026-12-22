@@ -21,8 +21,8 @@ LEI N. 1.116, de 27 de dezembro Reconhece de utilidade pública a Escola Profig 
 
 O Governador do Estado da Paraíba; Faço saber que o Poder Iogislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 10** - É reconhecida de utilidade pública a "Escola Profissional Padre José de Anchiêta" desta Capital.
+**Art. 1º** - É reconhecida de utilidade pública a "Escola Profissional Padre José de Anchiêta" desta Capital.
 
-**Art. 29** - A presente Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 27 de dezembro de 1954, 668 da Proclamação da Repú - blica.
+**Art. 2º** - A presente Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 27 de dezembro de 1954, 668 da Proclamação da Repú - blica.
 
 Publicado no DIÁTIO OFICIAL desta data. CABINETE CIVIL DO GOVERNADOR, 29-82-1954 TO DO GOVERNO DECRETA

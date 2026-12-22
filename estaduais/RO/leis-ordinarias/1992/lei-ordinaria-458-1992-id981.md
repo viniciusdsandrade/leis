@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 458, de 29 de dezembro de 1992
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 I
 
 GOVERNADORIA
@@ -27,15 +29,15 @@ CAPITULO I
 
 DA DEFINIÇÃO
 
-Art. 1Q - A Política Social do Idoso vi\_ sa assegurar os direitos sociais do idoso, criando condições para promover sua autonomia, integração e participação efetiva na sociedade.
+Art. 1º - A Política Social do Idoso vi\_ sa assegurar os direitos sociais do idoso, criando condições para promover sua autonomia, integração e participação efetiva na sociedade.
 
-Art. 2Q - Considera-se idoso para efei\_ to desta Lei, o homem maior de sessenta e cinco anos e, a mu lher maior de sessenta anos, na área urbana; o homem maior de sessenta anose, a mulher maior de cinqüenta e cinco anos, na área rural.
+Art. 2º - Considera-se idoso para efei\_ to desta Lei, o homem maior de sessenta e cinco anos e, a mu lher maior de sessenta anos, na área urbana; o homem maior de sessenta anose, a mulher maior de cinqüenta e cinco anos, na área rural.
 
 #### CAPÍTULO II
 
 DOS PRINCÍPIOS E DIRETRIZES
 
-Art. 3Q - A Política Social do Idoso re
+Art. 3º - A Política Social do Idoso re
 
 ger-se-á pelos seguintes princípios:
 
@@ -83,7 +85,7 @@ VII - implantação de sistemas de informa ções que permitam divulgar os direi
 
 DA GESTÃO
 
-Art. 5Q - Na implementação da Política Social do Idoso são competências dos poderes públicos:
+Art. 5º - Na implementação da Política Social do Idoso são competências dos poderes públicos:
 
 I-na área da Promoção e Assistência So ciai:
 
@@ -173,11 +175,11 @@ a) estimular a criação de programas de lazer, esporte e atividades físicas a 
 
 b) incentivar a participação nos progra mas de esporte e lazer da comunidade.
 
-**Art. 69** - Os recursos financeiros ne
+**Art. 6º** - Os recursos financeiros ne
 
 cessarios à implementação das ações afetas ã área de competen cia dos Governos Estadual e Municipal serão consignados em seus respectivos orçamentos.
 
-**Art. 79** - A Política Social do Idoso se rá gerida, a nível estadual pela Fundação de Amparo ao Menor Carente e Ação Social de Rondônia, e a nível municipal pelas Secretarias Municipais de Promoção Social ou órgão equivalente, com a participação dos seguintes Conselhos:
+**Art. 7º** - A Política Social do Idoso se rá gerida, a nível estadual pela Fundação de Amparo ao Menor Carente e Ação Social de Rondônia, e a nível municipal pelas Secretarias Municipais de Promoção Social ou órgão equivalente, com a participação dos seguintes Conselhos:
 
 I - Conselho Estadual do Idoso;
 
@@ -187,11 +189,11 @@ II - Conselhos Municipais do Idoso.
 
 DO CONSELHO ESTADUAL DO IDOSO
 
-**Art. 89** - Fica criado na estrutura da
+**Art. 8º** - Fica criado na estrutura da
 
 Fundação de Amparo ao Menor Carente e Ação Social de Rondônia, o Conselho Estadual do Idoso, órgão permanente com funções ar ticuladora, consultiva e deliberativa.
 
-Art. 9Q - Ao Conselho Estadual do Ido
+Art. 9º - Ao Conselho Estadual do Ido
 
 so compete:
 

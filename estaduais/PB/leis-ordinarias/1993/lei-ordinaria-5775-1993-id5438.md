@@ -25,13 +25,13 @@ O GOVERNADOR DO ESTADO DA PARAÍBA: Fài;-o saber que o Poder Legislativo decret
 
 Art. lQ - Esta Lei estabelece, no Estado da Paraíba, as obrigações com a limpeza, higienização e desinfecção dos reservatórios de água destinadas ao consumo humano com finalidade de manutenção dos padrões de Potabilidade estabelecidos na Portaria nQ 36 de janeiro de 1990 do Ministério da Saúde.
 
-Art. 2Q - Cabe a Secretaria da saúde do Estado, através de seu órgão de Vigilância Sanitária, fiscalizar o cumprimento desta Lei.
+Art. 2º - Cabe a Secretaria da saúde do Estado, através de seu órgão de Vigilância Sanitária, fiscalizar o cumprimento desta Lei.
 
 lQ - Fica assegurado o livre acesso dos fiscais § às dependências onde estiverem localizados os reservatórios prediais de água para o consumo humano.
 
 2Q - A inobservância, por ação ou omissão § ao disposto nesta Lei, será considerada infração punível de acordo com o disposto na Lei Estadual nQ 4.427/82.
 
-Art. 3Q - Incumbe ao órgão fiscalizador cadastrar, pessoas físicas e/ou jurídicas, comprovadamente capacitada, para proceder os serviços de limpeza, higienização, desinfecção e coleta de amostra dos reservatórios, mediante documento compr batório de capacidade técnica.
+Art. 3º - Incumbe ao órgão fiscalizador cadastrar, pessoas físicas e/ou jurídicas, comprovadamente capacitada, para proceder os serviços de limpeza, higienização, desinfecção e coleta de amostra dos reservatórios, mediante documento compr batório de capacidade técnica.
 
 CAE/nvs
 
@@ -41,19 +41,19 @@ CAE/nvs
 
 Pará grafo Onic o - O pres tado r do serv iço fica obrigado a fornecer o "Atestado de Saneamen to".
 
-Art. 4Q - Ficam obrigados os responsáveis pelos reservatórios prediais de água destinada ao consumo humano a providenciar a higienização e desinfecção dess es reservatórios, bem como a manter a sua boa conservação e a proc eder ao cont role sanitário da água neles contida conforme os padr ões de pota bilidade vige ntes.
+Art. 4º - Ficam obrigados os responsáveis pelos reservatórios prediais de água destinada ao consumo humano a providenciar a higienização e desinfecção dess es reservatórios, bem como a manter a sua boa conservação e a proc eder ao cont role sanitário da água neles contida conforme os padr ões de pota bilidade vige ntes.
 
 Art. SQ - A higienização e desinfecção dos reservatórios prediais de água deve ter caráter preventivo, sendo obrigatório a sua execução periódica de quatro em quatro meses, no máxim o.
 
-Art. 6Q - A boa conservação dos reservatórios prediais de água compreende a segurança físic a de estrutura; ausência de rachaduras, vazamentos ou infiltraç ões; a veda ção que impeça a penetração de insetos, animais e outro s agentes patogênicos; e, a segurança sanitária da água neles cont ida.
+Art. 6º - A boa conservação dos reservatórios prediais de água compreende a segurança físic a de estrutura; ausência de rachaduras, vazamentos ou infiltraç ões; a veda ção que impeça a penetração de insetos, animais e outro s agentes patogênicos; e, a segurança sanitária da água neles cont ida.
 
-Art. 7Q - O controle sanitário da água con tida nos reservatórios prediais será feito mens almente, devendo os seus responsáveis providenciar a execução da respectiva análi-se bacteriológica a cada 30 (trinta) dias.
+Art. 7º - O controle sanitário da água con tida nos reservatórios prediais será feito mens almente, devendo os seus responsáveis providenciar a execução da respectiva análi-se bacteriológica a cada 30 (trinta) dias.
 
 § lQ - O resultado dessas análises deverá ser remetido ao órgão fiscalizador competente e divu lgado aos usu ários do estabelecimento.
 
 Art. SQ - Os prestadores desses serviços ficarão impedidos do exercício de outras atividade s que, por envolver contatos com substãncias contaminadas ou poluentes, possam ser cons idera das inco mpat íveis com o sanea ment o de reservatórios de água desti nada ao consu mo huma no; salvo possa m comprovar, a critério da autoridade sanitária a absoluta segu rança oper acio - nal, obtendo licença especial.
 
-Art. 9Q - O órgão competente fica incumbido de criar e regulamentar um programa de controle dos reservatórios prediais de água destinada ao consumo huma no.
+Art. 9º - O órgão competente fica incumbido de criar e regulamentar um programa de controle dos reservatórios prediais de água destinada ao consumo huma no.
 
 -03-
 

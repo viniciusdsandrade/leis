@@ -23,7 +23,7 @@ O GOVERNADOR DO ESTADO DA PARAÍBA:
 
 Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 10** Fica instituído o "Dia Estadual de Orientação Farmacêutica", a ser realizado, anualmente, no dia 1i de novembro, nos estabelecimentos de ensino da rede pública da Paraíba.
+**Art. 1º** Fica instituído o "Dia Estadual de Orientação Farmacêutica", a ser realizado, anualmente, no dia 1i de novembro, nos estabelecimentos de ensino da rede pública da Paraíba.
 
 **Art. 2** 0 Deverão ser desenvolvidas ações educativas, palestras, debates e discussões de questões relacionadas à assistência farmacêutica, com o objetivo de proporcionar uma adequada informação aos estudantes e à comunidade escolar sobre os seguintes temas:
 

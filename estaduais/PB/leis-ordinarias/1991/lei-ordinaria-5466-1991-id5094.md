@@ -27,7 +27,7 @@ CAPITULO I
 
 DA ESTRUTURA
 
-**Art. 19** - Ficam criados no Estado da Paraíba, nos termos do art. 98, I, da Constituição Federal, os Juizados Especiais, que se compõem:
+**Art. 1º** - Ficam criados no Estado da Paraíba, nos termos do art. 98, I, da Constituição Federal, os Juizados Especiais, que se compõem:
 
 I - Juizados Especiais Civeis;
 
@@ -37,9 +37,9 @@ III - Turmas Recursais Civeis;
 
 IV - Turmas Recursais Criminais.
 
-**Art. 29** - Ao Conselho Superior da Magistratura compete planejar, supervisionar e orientar, no plano administrativo, o funcionamento e as diretrizes dos Juizados.
+**Art. 2º** - Ao Conselho Superior da Magistratura compete planejar, supervisionar e orientar, no plano administrativo, o funcionamento e as diretrizes dos Juizados.
 
-**Art. 39** - Os Juizados Especiais constituem-se em uni dades jurisdicionais, servidas por Secretarias Judiciais e servidores do Quadro Permanente de Pessoal dos serviços auxiliares da Justiça, de primeira instância.
+**Art. 3º** - Os Juizados Especiais constituem-se em uni dades jurisdicionais, servidas por Secretarias Judiciais e servidores do Quadro Permanente de Pessoal dos serviços auxiliares da Justiça, de primeira instância.
 
 CAE/nvs ro ···.·~· - ,.,,,; -·"-:. ,..."·N· ·~ : J ;.... ":).'~'', )/\. :· ,, •, .. . ' L. . ,. ' ' ~··,: .. - .,
 
@@ -51,7 +51,7 @@ f.E. oi -1. 0 '1 . .-' rttl
 
 DA COMPOSIÇÃO
 
-**Art. 49** - Cada unidade jurisdic ional dos Juizados Especia is Civeis será composta de:
+**Art. 4º** - Cada unidade jurisdic ional dos Juizados Especia is Civeis será composta de:
 
 I - um Juiz de Direito ;
 
@@ -61,7 +61,7 @@ III - concilia dores.
 
 Parágrafo Onico - O Conselho da Magistratura estabelecerá o número de concilia dores e de árbitros que atuarão nas unidades jurisdicionais, de acordo com a necessidade da comarca.
 
-**Art. 59** - Os Juizados Especiais serão presididos por Juízes de Direito de entrância equivalente à Comarca onde se localizam, sendo os cargos respectivos providos pelos critérios de remoção ou promoça o.
+**Art. 5º** - Os Juizados Especiais serão presididos por Juízes de Direito de entrância equivalente à Comarca onde se localizam, sendo os cargos respectivos providos pelos critérios de remoção ou promoça o.
 
 **Art. 69** - Os Conciliadores e Ãrbitros são auxiliares da Justiça para os fins dos arts. 23 e 26 desta Lei.
 

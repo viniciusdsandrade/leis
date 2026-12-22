@@ -25,7 +25,7 @@ O GOVERNADOR DO ESTADO DA PARAÍBA:
 
 Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 10** Fica reconhecida de Utilidade Pública Estadual a Colônia de Pescadores "Antônio Inácio de Lima", com sede no Município de Soledade, neste Estado.
+**Art. 1º** Fica reconhecida de Utilidade Pública Estadual a Colônia de Pescadores "Antônio Inácio de Lima", com sede no Município de Soledade, neste Estado.
 
 **Art. 2°** Esta Lei entra em vigor a partir da data de sua publicação.
 

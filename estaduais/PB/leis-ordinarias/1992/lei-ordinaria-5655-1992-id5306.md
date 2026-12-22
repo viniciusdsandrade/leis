@@ -23,11 +23,11 @@ Reconhece de Utilidade Pública a Associação Rural Comunitária de Itapecirica
 
 O GOVERNADO R DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanc10no a seguinte Lei:
 
-**Art. 10** - Fica reconhecida de Utilidade Pública a Associação Rural Comunitária de Itapecirica no município de Mamanguape - PB., com foro e sede na cidade do mesmo nome.
+**Art. 1º** - Fica reconhecida de Utilidade Pública a Associação Rural Comunitária de Itapecirica no município de Mamanguape - PB., com foro e sede na cidade do mesmo nome.
 
-**Art. 20** - Esta Lei entrará em vigor na data de sua publicação.
+**Art. 2º** - Esta Lei entrará em vigor na data de sua publicação.
 
-**Art. 30** - Revogadas as disposições em contrário.
+**Art. 3º** - Revogadas as disposições em contrário.
 
 PALÃCIO DO GOVERNO DO ESTADO DA PARA!BA, em João Pes soa, 25 de setembro de 1992; 1040 da Proclamação da República.
 

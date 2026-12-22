@@ -23,7 +23,7 @@ O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta 
 
 **Art. 1º** - Fica o Govêrno do Estado autorizado a instalar, com equipamento moderno e necessário, um serviço de Rádio Patrulha nas cidades de Campina Grande e Patos, neste Estado.
 
-**Art. 28** - ... (VETADO).
+**Art. 2º** - ... (VETADO).
 
 **Art. 3º** - Revogadas as disposições em contrário, a pre sente Lei entrará em vigor na data de sua publieação. Palácio do Govêrno do Estado da Paraíba, en João Pes -. soa? 5 de Outubro de 1961; 72ª da Proçlamação da República.
 

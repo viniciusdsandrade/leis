@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 290, de 16 de julho de 1990
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
 
 LEI NQ 290 DE 16 DE JULHO DE 1990.
@@ -23,11 +25,11 @@ O GOVERNADOR DO ESTADO DE RONDÔNIA, faço saber que a Assembléia Legislativa d
 
 Art. IQ - Fica convalidada a dação em pagamento dos imóveis situados nos lotes urbanos n°s 44, 58, 86, 454, 4^8, 482, 496 e 540, registrados sob a matrícula n° 16.947, junto ao C'artório do IQ Ofício do Registro de Imóveis da Comarca de Porto Ve lho, substitutiva da indenização em dinheiro, em razão da desapropria ção amigável da chamada " Vila Erse ", declarada de utilidade pública pelo Decreto nQ 2.571, de 14.01.85.
 
-Art. 2Q - O Poder Executivo Estadual fi cja encarregado de promover os registros imobiliários dos termos de acordos firmados, que encerram a desapropriação e a dação em pagamen to de que trata o artigo IQ.
+Art. 2º - O Poder Executivo Estadual fi cja encarregado de promover os registros imobiliários dos termos de acordos firmados, que encerram a desapropriação e a dação em pagamen to de que trata o artigo IQ.
 
-**Art. 39** - Esta Lei entra em vigor na da ta de sua publicação.
+**Art. 3º** - Esta Lei entra em vigor na da ta de sua publicação.
 
-Art. 4Q - Revogam-se as disposições em contrário.
+Art. 4º - Revogam-se as disposições em contrário.
 
 Palácio do Governo do Estado de Rondônia, em I/i de julho de 1990, 102Q da República.
 

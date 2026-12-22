@@ -45,9 +45,9 @@ PUBLICADO NO D.O. DESTA PATA Rep. Ет.
 
 **§ 22** - ••• (VETADO).
 
-**Art. 62** - Fica o Govêrno do Estado autorizado a abrir crédito especial paña cobertura das despesas previstas na pre - sente Lei.
+**Art. 6º** - Fica o Govêrno do Estado autorizado a abrir crédito especial paña cobertura das despesas previstas na pre - sente Lei.
 
-**Art. 72** - Revogam-se as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 16 de outubro de 1961; 72º da Proclamaçao da República.
+**Art. 7º** - Revogam-se as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 16 de outubro de 1961; 72º da Proclamaçao da República.
 
 VETO PARCIAL No uso das atribuições queme confere o art. 33, § 12, da Constituição do Estado, VETO PARCIALMENTE o Decreto Legislativo nº 195, de 29 de setembro p. passado, oriundo do Projeto d e
 

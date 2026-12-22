@@ -117,9 +117,9 @@ II - suspensão disciplinar, ainda que con vertida em multa;
 
 III - prisão.
 
-**Art. 89** - O quadro lotacional da Secre taria de Estado da Educação é o constante do Anexo IV desta Lei Complementar.
+**Art. 8º** - O quadro lotacional da Secre taria de Estado da Educação é o constante do Anexo IV desta Lei Complementar.
 
-**Art. 99** - O Chefe do Poder Executivo re gulamentará os critérios e procedimentos de avaliação do Grupo Ocupacional Magistério.
+**Art. 9º** - O Chefe do Poder Executivo re gulamentará os critérios e procedimentos de avaliação do Grupo Ocupacional Magistério.
 
 **Art. 10** - Esta Lei Complementar entra em vigor na data de sua publicação.
 

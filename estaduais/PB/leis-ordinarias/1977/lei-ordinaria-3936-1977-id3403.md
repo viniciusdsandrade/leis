@@ -23,11 +23,11 @@ O GOVERNADOR DO ESTADO DA PARAIBAI Faço saber que o Poder Legislativo decreta e
 
 ### TÍTULO I Disposições Preliminares
 
-**Art. 19** - A Administração pública estadual compreende uma nadi mensão jurídica expressa no relacionamento harmônico dos três Poderes e uma di mensão funcional, correspondente à necessária integração do Estado com o Governo Federal e os Municípios.
+**Art. 1º** - A Administração pública estadual compreende uma nadi mensão jurídica expressa no relacionamento harmônico dos três Poderes e uma di mensão funcional, correspondente à necessária integração do Estado com o Governo Federal e os Municípios.
 
-**Art. 29** - O Poder Executivo, como agente do sistema de adminis tração pública estadual, tem como objetivo fundamental elaborar, implantar e im plementar programas e projetos que representam os princípios emanados da Consti tuição, em estreita articulação com os demais Poderes e os outros níveis de Go verno, sendo responsável pela correta aplicação dos meios e recursos que mobili zar na sua ação executiva.
+**Art. 2º** - O Poder Executivo, como agente do sistema de adminis tração pública estadual, tem como objetivo fundamental elaborar, implantar e im plementar programas e projetos que representam os princípios emanados da Consti tuição, em estreita articulação com os demais Poderes e os outros níveis de Go verno, sendo responsável pela correta aplicação dos meios e recursos que mobili zar na sua ação executiva.
 
-**Art. 39** - O resultado das ações empreendidas pelo Poder Execu ivo deve propiciar o aprimoramento das condições de vida da população estadual o campo social, econômico e institucional e a perfeita integração do Estado ao esforço do desenvolvimento nacional. TITULO II Disposições Gerais
+**Art. 3º** - O resultado das ações empreendidas pelo Poder Execu ivo deve propiciar o aprimoramento das condições de vida da população estadual o campo social, econômico e institucional e a perfeita integração do Estado ao esforço do desenvolvimento nacional. TITULO II Disposições Gerais
 
 PUBLICADO NO D. OFICIAL DESTA DATA 11 / 19.77 Em 241\_. SECRETARIA DO GOVERNO
 

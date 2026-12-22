@@ -29,7 +29,7 @@ O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e
 
 **Art. 4º** - Fica a Procuradoria Geral do Estado, através da Unidade de Processo Patrimonial, autorizada a promover todos os atos necessários à efetivação da presente doação.
 
-**Art. 58** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário.
+**Art. 5º** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário.
 
 PUBLICAL ¡AL •DO NO D. OFICIAL PL DESTA DATA / 0 E: 26/ 06 / 1985 - O GUYARNO SECRETARIA DO GOVER
 

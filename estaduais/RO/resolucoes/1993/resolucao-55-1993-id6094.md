@@ -13,6 +13,8 @@ baixado_em: 2026-10-15
 ---
 # Resolução nº 55, de 28 de junho de 1993
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 ESTADO DE RONDONIA
 
 ASSEMBLÉIA LEGISLATIVA
@@ -23,14 +25,14 @@ Concede gratificação de Ris co de Vida.
 
 A ASSEMBLtIA LEGISLATIVA DO ESTADO DERONDONIA, aprovou e eu promulgo a seguinte Resolução:
 
-Art. 1Q - Fica concedida aos servidores em efe tivo exercício da função de Agente de Segurança e Vigia perten centesao Grupo Ocupacional Serviços de Segurança e Vigilãncia~ a gratificação de Risco de Vida.
+Art. 1º - Fica concedida aos servidores em efe tivo exercício da função de Agente de Segurança e Vigia perten centesao Grupo Ocupacional Serviços de Segurança e Vigilãncia~ a gratificação de Risco de Vida.
 
 **Parágrafo único** - A gratificação de que trata o "caput" deste artigo ~ a constante do Art. 42 da Lei Comp Le mentar nQ 67, de 09 de dezembro de 1992.
 
-Art. 2Q - A gratificação de Risco de Vida sera tamb~m devida aos funcionários pertencentes a outras catego rias funcionais, mas que estejam efetivamente exercendo as fun ções descritas no Art. 1Q desta Resolução.
+Art. 2º - A gratificação de Risco de Vida sera tamb~m devida aos funcionários pertencentes a outras catego rias funcionais, mas que estejam efetivamente exercendo as fun ções descritas no Art. 1Q desta Resolução.
 
-Art. 3Q - 0sefeitos financeiros"desta Resolu çao, retroagem a 1Q de junho de 1993.
+Art. 3º - 0sefeitos financeiros"desta Resolu çao, retroagem a 1Q de junho de 1993.
 
-Art. 4Q - Revogam-se as disposições em contrá rio.
+Art. 4º - Revogam-se as disposições em contrá rio.
 
 ASSEMBLÉIA , 28 de junho de 1993.

@@ -21,9 +21,9 @@ LEI N. 2.068 de 29 de Abri1 de 1959 Autoriza o Governo do Estado a abrir crédit
 
 O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 19** - Fica o Govêrno do Estado autorizado a abrir o crédito especial até a importância de G$ 12.000,00 (doze mil cruzeiros) para atender, no corrente exercício, ao pagamento da pen - são instituida pela lei n° 1.691, de 1º de Abril de 1957.
+**Art. 1º** - Fica o Govêrno do Estado autorizado a abrir o crédito especial até a importância de G$ 12.000,00 (doze mil cruzeiros) para atender, no corrente exercício, ao pagamento da pen - são instituida pela lei n° 1.691, de 1º de Abril de 1957.
 
-**Art. 22** - O crédito em apreço constará, anual - mente, da Lei Orçamentária, a partir de 1960.
+**Art. 2º** - O crédito em apreço constará, anual - mente, da Lei Orçamentária, a partir de 1960.
 
 **Art. 3º** - Revogam-se as disposições em contrá - rio. Palácio do Govêrmo do Istado da Paraíba, emJoão Pessoa, 29 de Abril de 1959; 712 da Proclamação da República.
 

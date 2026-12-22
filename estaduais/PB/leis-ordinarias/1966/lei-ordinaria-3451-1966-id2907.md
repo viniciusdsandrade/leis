@@ -21,13 +21,13 @@ LEI N.° 3.451, de 19 66 Dezembro Dispõe gôbre a subordinação da Polícia Mi
 
 O GOVERNADOR DO ESTADO DA PARAIBA I Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 18** - A Polícia Militar da Paraíba passa a ter subor dinação direta ao Governador do Istado, para todos os efeitos, inclusive quanto aos aspectos funcionais e administrativos.
+**Art. 1º** - A Polícia Militar da Paraíba passa a ter subor dinação direta ao Governador do Istado, para todos os efeitos, inclusive quanto aos aspectos funcionais e administrativos.
 
 **Art. 2°** - São assegurados ao Comandante Geral da Polícia Militar da Paraíba os mesmos direitos, garantias, vantagens e prerrogativas dos Secretarios de Estado, pelo que estará sujeito, igualmente, aos mesmos impedi - mentos e incompatibilidades.
 
-**Art. 30** - Observado o disposto no artigo 73 da Constitui ção do Estado, os oficiais e praças da Polícia Militar do Estado, quando no exercício de funções ou missões de natureza civil, inclusive de policiamento, em decorrência de ato do Chefe do Poder Executivo ou do Comando Geral da Corporação, conforme o caso, ficam administrativamente subordinados à autoridade em cuja área de competência passaram a servir e a quem cabe, en caráter exclusivo, propor os atos concernentes à respectiva movimentação.
+**Art. 3º** - Observado o disposto no artigo 73 da Constitui ção do Estado, os oficiais e praças da Polícia Militar do Estado, quando no exercício de funções ou missões de natureza civil, inclusive de policiamento, em decorrência de ato do Chefe do Poder Executivo ou do Comando Geral da Corporação, conforme o caso, ficam administrativamente subordinados à autoridade em cuja área de competência passaram a servir e a quem cabe, en caráter exclusivo, propor os atos concernentes à respectiva movimentação.
 
-**Art. 49** - Esta Lei entrará em vigor na data de sua pu -
+**Art. 4º** - Esta Lei entrará em vigor na data de sua pu -
 
 PUBLICADO NO D. OFICIAL DESTA DATA Em /61 12 / 1966 C. Repena 21•12:66
 

@@ -23,7 +23,7 @@ Cria o Sistema de Ensino da Polícia Militar do Estado da Paraíba, dá nova red
 
 O GOVERNADOR DO ESTADO DA PARAÍBA: !'aço saber que o Poder Legislativo decreta e eu sanctono a seguinte Lei:
 
-**Art. 19** - Fica criado, na Polícia Militar da Paraíba, o SISTEMA DE ENSINO, com competência de planejar e desenvolver toda a política técnico-pedagógica e administrativa do Ensino e da Instrução na Corporação.
+**Art. 1º** - Fica criado, na Polícia Militar da Paraíba, o SISTEMA DE ENSINO, com competência de planejar e desenvolver toda a política técnico-pedagógica e administrativa do Ensino e da Instrução na Corporação.
 
 **Parágrafo único** - Compõe o Sistema de Ensino:
 
@@ -39,7 +39,7 @@ e) Centro de Formação e Aperfeiçoamento de Praças
 
 f) Colégio da Polícia Militar
 
-**Art. 29** - O parágrafo único do art. 12, da Lei 3.907, de 14 de julho de 1977, passa a ter a seguinte redação:
+**Art. 2º** - O parágrafo único do art. 12, da Lei 3.907, de 14 de julho de 1977, passa a ter a seguinte redação:
 
 "Art. 12 - .................................... ........
 
@@ -59,7 +59,7 @@ c) de Apoio Logístico
 
 d) de Ensino"
 
-**Art. 39** - A Diretoria de Ensino é o órgão de Direção Setorial do Sistema de Ensino da Corporação e tem como finalidade o planejamento, a supervisão e a avaliação de todas as atividades relacionadas com a capacitação profissional de policiais-mili- tares e civis, de interesse da Corporação.
+**Art. 3º** - A Diretoria de Ensino é o órgão de Direção Setorial do Sistema de Ensino da Corporação e tem como finalidade o planejamento, a supervisão e a avaliação de todas as atividades relacionadas com a capacitação profissional de policiais-mili- tares e civis, de interesse da Corporação.
 
 **Parágrafo único** - Compõe a Diretoria de Ensino:
 

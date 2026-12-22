@@ -35,7 +35,7 @@ Onde se lê: LEI N° 4.167, de 1° de setembro de 1980 Leia-se: LEI N° 4.167, d
 
 2.
 
-**Art. 59** - São fixados, de acordo com as Tabelas 1, 2 e 3 do Anexo XI, os valores de retribuição do Grupo Tributação, Arrecadação e Fiscalização, os dos cargos de Técnico de Controle Externo e de Auxiliar de Controle Externo do Tribunal Contas do Estado, bem assim os de Técnico de Controle Interno Auxiliar de Controle Interno da Secretaria das Finanças.
+**Art. 5º** - São fixados, de acordo com as Tabelas 1, 2 e 3 do Anexo XI, os valores de retribuição do Grupo Tributação, Arrecadação e Fiscalização, os dos cargos de Técnico de Controle Externo e de Auxiliar de Controle Externo do Tribunal Contas do Estado, bem assim os de Técnico de Controle Interno Auxiliar de Controle Interno da Secretaria das Finanças.
 
 **Art. 69** - Os cargos integrantes dos Grupos Outras Atividades de Nível Superior (ANS) da Administração Direta do Poder Executivo, da Secretaria do Tribunal de Justiça e da Secretaria do Tribunal de Contas do Estado passam a ter os níveis de retribuição reajustados na forma das Tabelas 1, 2 e 3 do Anexo XII.
 

@@ -23,9 +23,9 @@ Reconhece de Utilidade Pública a Associação da União das Mulheres de Itaporo
 
 O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 19** - Fica reconhecida de utilidade pública a Associação da União das Mulheres de Itapororoca, neste Estado.
+**Art. 1º** - Fica reconhecida de utilidade pública a Associação da União das Mulheres de Itapororoca, neste Estado.
 
-**Art. 29** - Esta Lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
+**Art. 2º** - Esta Lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
 
 PALÃCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 11 de abril de 1990; 1029 da Proclamação da República.
 

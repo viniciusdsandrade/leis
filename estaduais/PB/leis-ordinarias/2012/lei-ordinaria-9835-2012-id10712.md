@@ -27,7 +27,7 @@ O GOVERNADOR DO ESTADO DA PARAÍBA:
 
 Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 10** Fica a Procuradoria Geral do Estado ou qualquer um dos órgãos no encargo da liberação de créditos de natureza alimentícia, devidos pela Fazenda Pública Estadual, obrigado a disponibilizar as informações oriundas de precatórios judiciais, na respectiva página eletrônica disponível na Internet.
+**Art. 1º** Fica a Procuradoria Geral do Estado ou qualquer um dos órgãos no encargo da liberação de créditos de natureza alimentícia, devidos pela Fazenda Pública Estadual, obrigado a disponibilizar as informações oriundas de precatórios judiciais, na respectiva página eletrônica disponível na Internet.
 
 Paloágrafo únicoo Deverão ser disponibilizadas as. seguintes informações para consulta:
 

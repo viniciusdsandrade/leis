@@ -19,9 +19,9 @@ GOVÊRNO DA PARAÍBA LEl N. 536 de 5 de setembro de 19 51 Autoriza a abertura do
 
 O Governador do Estado da Paraíba, Faço saber que o Poder Legislativo decre ta e eu sanciono a seguinte lei:
 
-**Art. 18** - Fica o Governo do Estado autorizado a abrir o crédito especial de R$ 9.130.000,00 ( nove milhões, cento e trinta mil cruzeiros ), pela Secretaria da Agricultura, Viação e Obras Públicas, para a execução das obras e serviços abaixo especificados: Reparos de 150 escolas primárias ... 525.000,00 Conclusao de Grupos Escolares iniciados pelo Departamento de Obras Publicas ......... 405.000,00 Idem, do Colégio Estadual de Campina Grande ......... 2.500.000,00 Conservação de Grupos Escolares 1.200.000,00 Aquisição de material didático 2.000.000,00 Móveis escolares 2.500.000,00 0$ 9.130-000,00
+**Art. 1º** - Fica o Governo do Estado autorizado a abrir o crédito especial de R$ 9.130.000,00 ( nove milhões, cento e trinta mil cruzeiros ), pela Secretaria da Agricultura, Viação e Obras Públicas, para a execução das obras e serviços abaixo especificados: Reparos de 150 escolas primárias ... 525.000,00 Conclusao de Grupos Escolares iniciados pelo Departamento de Obras Publicas ......... 405.000,00 Idem, do Colégio Estadual de Campina Grande ......... 2.500.000,00 Conservação de Grupos Escolares 1.200.000,00 Aquisição de material didático 2.000.000,00 Móveis escolares 2.500.000,00 0$ 9.130-000,00
 
-**Art. 20** - O erédito autorizado por esta
+**Art. 2º** - O erédito autorizado por esta
 
 Lei terá a vigência de três exercíeios.
 

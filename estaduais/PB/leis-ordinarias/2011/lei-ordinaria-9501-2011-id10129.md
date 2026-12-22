@@ -25,9 +25,9 @@ Dispõe sobre a abertura de Crédito Extraordinário no valor de R$ 5.000.000,00
 
 O PRESIDENTE DA ASSEMBLÉIA LEGISLATIVA DO EST AnO DA PARAÍBA; Faço saber que o Governador do Estado da Paraíba adotou a MedIda Provisória nO 182, de 12 de setembro de 2011; que a Assembléia Legnlativa aprovou, e eu, Ricardo Marcelo, Presidente da Mesa da AsslOmbléia Legislativa, para os efeitos do disposto na Emenda Constitucional n° 32 de 2001 da Constituição Federal e do Art. 63, § 3° da Constituição do Estado da ParlU'ba c/c a Resolução na 982/2005 da Assembléia Legislativa, PROMULGO, a seguinte Lei:
 
-**Art. 10** Fica o Poder Executivo autorizado a abrir, no Orçl1mento da Secretaria de Estado dos Recursos Hídricos, do Meio Ambiente e da Ciência e Tecnologia, o Crédito Extraordinário, no valor de R$ ~'.OOO.OOO,OO (cinco milhões de reais), para implementação de ações de socorro, assistência às vitimas e restabelecimento das áreas atingidas pelas fortes chuvas.
+**Art. 1º** Fica o Poder Executivo autorizado a abrir, no Orçl1mento da Secretaria de Estado dos Recursos Hídricos, do Meio Ambiente e da Ciência e Tecnologia, o Crédito Extraordinário, no valor de R$ ~'.OOO.OOO,OO (cinco milhões de reais), para implementação de ações de socorro, assistência às vitimas e restabelecimento das áreas atingidas pelas fortes chuvas.
 
-**Art. 20** Os recursos necessários à abertura do Crédito ExtraordináJ.io de que trata o Art. 1° são decorrentes de repasse do Ministério da Integração Nacional, conforme Portaria na 553, de 28 de juU10 de 2011.
+**Art. 2º** Os recursos necessários à abertura do Crédito ExtraordináJ.io de que trata o Art. 1° são decorrentes de repasse do Ministério da Integração Nacional, conforme Portaria na 553, de 28 de juU10 de 2011.
 
 **Art. 3°** Os recursos remanescentes do Programa Emergencial de Financiamento aos Estados e ao Distrito Federal - PEF, posição em \1.08.2011, serão aplicados na forma do Plano de Aplicação que constitui " Anexo Único desta Lei.
 

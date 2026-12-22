@@ -25,7 +25,7 @@ LEI COMPLEMENTAR N° 076 DE 27 DE ABRIL DE 1993. Matéria vetada pelo Governador
 
 #### CAPÍTULO I DAS DISPOSIÇÕES PRELIMINARES
 
-**Art. 19** - Esta Lei Complementar dispõe sobre jurídico do Servidor Policial as peculiaridades do regime Civil do Estado de Rondonia, pertencente ao Grupo Ocupacional Atividades de Polícia.
+**Art. 1º** - Esta Lei Complementar dispõe sobre jurídico do Servidor Policial as peculiaridades do regime Civil do Estado de Rondonia, pertencente ao Grupo Ocupacional Atividades de Polícia.
 
 **Art. 29** - Denomina-se Polícia Civil a instituição responsável pela repressão da criminalidade, da vio- pela preservação lência e dos direitos constitucionais do cidadão e da sociedade civil organizada. - A Polícia Civil é instituição per- Art.
 

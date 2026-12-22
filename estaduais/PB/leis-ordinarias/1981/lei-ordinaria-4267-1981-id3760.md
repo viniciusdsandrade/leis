@@ -21,7 +21,7 @@ LEI N.° 4.267 de 19 81 , de 21 de Julho Reconhece de utilidode Públi ca o Asso
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art.10** - Fica reconhecido de utilidade pública, a Associação dos Municípios de Região do Cariri Poreibano (AMCAP), com sede e foro no cidade de Serra Branca, neste Estado
+**Art.1º** - Fica reconhecido de utilidade pública, a Associação dos Municípios de Região do Cariri Poreibano (AMCAP), com sede e foro no cidade de Serra Branca, neste Estado
 
 **Art.2º** - Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário. Palócio do Governo do Estado do Paraíbo, em 21 de julho de 1981, 930 da Proclamação da República. TARCISIO DE MIRANDA BURITY GOVERNADOR ANANIAS PORDEUS GADELHA Secretário do Interior e Justiça
 

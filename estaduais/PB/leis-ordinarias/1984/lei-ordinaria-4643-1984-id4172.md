@@ -23,11 +23,11 @@ Autoriza o Poder Executivo a assumir o ônus das pres tações devidas por mutu�
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 18** - Fica o Poder Executivo autorizado a assumir o ônus da dívida dos mutuários dos Programas PROMORAR e JOÃO DE BARRO, perante o Sistema Financeiro da Habitação, no que tange a eventuais di ferenças entre o valor das prestações devidas e o do Benefício Fiscal instituido pelo Decreto-Lei n° 1.358, de 12 de novembro de 1974. Parágrafo Unico - Em caso de extinção do Benefício Fis cal, de que trata este artigo, a responsabilidade do Estado se aplica - rá à totalidade da divida.
+**Art. 1º** - Fica o Poder Executivo autorizado a assumir o ônus da dívida dos mutuários dos Programas PROMORAR e JOÃO DE BARRO, perante o Sistema Financeiro da Habitação, no que tange a eventuais di ferenças entre o valor das prestações devidas e o do Benefício Fiscal instituido pelo Decreto-Lei n° 1.358, de 12 de novembro de 1974. Parágrafo Unico - Em caso de extinção do Benefício Fis cal, de que trata este artigo, a responsabilidade do Estado se aplica - rá à totalidade da divida.
 
-**Art. 29** - Os valores dos créditos necessários à cober tura das despesas de que trata esta Lei serão inseridos nos respectivos orçamentos anuais, à vista dos expedientes que a Companhia Estadual de Habitação Popular - CEHAP dirigirá à Secretaria do Planejamento e Coordenação Geral, até o dia 30 de junho de cada ano, relativamente aos valores estimados para o exercício.
+**Art. 2º** - Os valores dos créditos necessários à cober tura das despesas de que trata esta Lei serão inseridos nos respectivos orçamentos anuais, à vista dos expedientes que a Companhia Estadual de Habitação Popular - CEHAP dirigirá à Secretaria do Planejamento e Coordenação Geral, até o dia 30 de junho de cada ano, relativamente aos valores estimados para o exercício.
 
-**Art. 39** - E o Poder Executivo autorizado a abrir crédito Especial de Cr$ 400.000,00 ( quatrocentos mil cruzeiros) para - fazer face às despesas com a execução desta Lei, no exercício de 1985.
+**Art. 3º** - E o Poder Executivo autorizado a abrir crédito Especial de Cr$ 400.000,00 ( quatrocentos mil cruzeiros) para - fazer face às despesas com a execução desta Lei, no exercício de 1985.
 
 PUBLICADO NO D. OFICIAL DESTA DATA Em 301 itulso 9929 Satriati
 
@@ -35,4 +35,4 @@ E.P. GABINETE DO GOVERNADOR
 
 LEI N° 4.643 DE 29 DE DE 1984
 
-**Art. 49** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. PALACIO DO GOVERNO DO ESTADO DA PARAIBA, em João Pessoa, 29 de outubro de 1984; 969 da Proclamação da República. WILSON LEITE BRA GOVERNADOR Pedro Adelson Guedes dos Santos Secretario das Finanças Marcelo de Figueiredo Lopes Secretário do Planejamento e Coordenação Geral
+**Art. 4º** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. PALACIO DO GOVERNO DO ESTADO DA PARAIBA, em João Pessoa, 29 de outubro de 1984; 969 da Proclamação da República. WILSON LEITE BRA GOVERNADOR Pedro Adelson Guedes dos Santos Secretario das Finanças Marcelo de Figueiredo Lopes Secretário do Planejamento e Coordenação Geral

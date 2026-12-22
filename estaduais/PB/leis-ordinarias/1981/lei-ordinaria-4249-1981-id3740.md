@@ -21,7 +21,7 @@ LEI N.° 4.249 de 19 81 junho Equipara níveis do cargo de Coordenador.
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 18** - O cargo em Comissão de Coordenador de Administra ção do Gabinete Militar do Governador, a que se referem as Leis n° 4.167 de 27 de agosto de 1980 e n° 4.232 de 18 de maio de 1981, atualmente classificado no nivel DAS-5, pas sa a ser fixado no nível DAS-3, da respectiva tabela.
+**Art. 1º** - O cargo em Comissão de Coordenador de Administra ção do Gabinete Militar do Governador, a que se referem as Leis n° 4.167 de 27 de agosto de 1980 e n° 4.232 de 18 de maio de 1981, atualmente classificado no nivel DAS-5, pas sa a ser fixado no nível DAS-3, da respectiva tabela.
 
 **Art. 2°** - A presente lei entrarã em vigor a partir da data da publicação, revogadas as disposições em contrário. PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 25 de ju \* nho de 1981; 93º da Proclamação da República. ( Tarcísio de Miranda Burity ) GOVERNADOR ( Oswaldo Trigueiro do Valle ) SECRETARIO DA ADMINISTRAÇÃO ( Marcos Ubiratan Guedes Pereira ) SECRETÁRIO DAS FINANÇAS
 

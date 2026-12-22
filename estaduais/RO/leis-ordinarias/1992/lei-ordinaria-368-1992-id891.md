@@ -29,6 +29,6 @@ im coxxe gaio P0x 17.00-72. Oficial 1º2473 do dia 14/ 02/92 Diário Pubilcado n
 
 02-
 
-**Art. 49** - Esta Lei entra em vigor na data de sua publicação.
+**Art. 4º** - Esta Lei entra em vigor na data de sua publicação.
 
 **Art. 5º** - Revogam-se as disposições em contrário. Palácio do Governo do Estado de Rondô nia, em 13 de fevereiro de 1992, 1040 da República. OSWALDO PIANA FILHO Governador

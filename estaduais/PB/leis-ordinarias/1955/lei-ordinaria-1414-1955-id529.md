@@ -21,9 +21,9 @@ LEI N. 1.4114, de 26 de de 19 55 dezembro Eleva o número de cargos da carreira 
 
 O Governador do Estado da Paralba: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 19** - Fica elevado o número de cargos da Carreira de Dentista, do Quadro Permanente do Estado, que passa- ra a ter a seguinte estrutura: 3 cargos da classe Q 6 " " " P 12 " " " 0 15 " " " " " M
+**Art. 1º** - Fica elevado o número de cargos da Carreira de Dentista, do Quadro Permanente do Estado, que passa- ra a ter a seguinte estrutura: 3 cargos da classe Q 6 " " " P 12 " " " 0 15 " " " " " M
 
-**Art. 22** - Fica o Govêrno do Estado autorizado a abrir crédito da quantia de @ 652.800,00 (seiscentos e cinquenta e dois mil e oitocentos cruzeiros), para a dotação de 17 car - gos da classe inicial.
+**Art. 2º** - Fica o Govêrno do Estado autorizado a abrir crédito da quantia de @ 652.800,00 (seiscentos e cinquenta e dois mil e oitocentos cruzeiros), para a dotação de 17 car - gos da classe inicial.
 
 **Parágrafo único** - O crédito a que se refere o artigo anterior, será aplicado no pagamento dos vencimentos relativos aos meses de janeiro a dezembro de 1956.
 

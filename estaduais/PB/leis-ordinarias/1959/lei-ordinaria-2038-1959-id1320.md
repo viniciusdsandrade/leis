@@ -21,9 +21,9 @@ LEI N. 2038 de 11 de Abril Autoriza a abertura \_de crédito especial para concl
 
 O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 18** - Fica autorizado o Chefe do Executivo a abrir o crédito especial de duzentos mil cruzeiros (C$ ...... 200.000,00), destinado à conclusão do Tosto Estadual de Saúde de Bonito de Santa Fé.
+**Art. 1º** - Fica autorizado o Chefe do Executivo a abrir o crédito especial de duzentos mil cruzeiros (C$ ...... 200.000,00), destinado à conclusão do Tosto Estadual de Saúde de Bonito de Santa Fé.
 
-**Art. 29** - O Govêrno do Estado, através da Secretaria de Saúde e Assistência Social, assinará convênio com a Prefeitura, no sentido da administração dos serviços do Posto e do aproveitamento de um médico, para o Município, mediante contrato.
+**Art. 2º** - O Govêrno do Estado, através da Secretaria de Saúde e Assistência Social, assinará convênio com a Prefeitura, no sentido da administração dos serviços do Posto e do aproveitamento de um médico, para o Município, mediante contrato.
 
 **Art. 3º** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 11 de Abril de 1959; 71º da Proclamação da República. sedi
 

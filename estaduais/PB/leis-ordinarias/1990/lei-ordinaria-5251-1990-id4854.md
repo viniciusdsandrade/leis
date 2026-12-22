@@ -25,9 +25,9 @@ O GOVERNADOR DO ESTADO DA PARAÍBA: Paço saber que o Poder Legislativo decreta 
 
 Art. lQ - Os níveis de vencimento das categorias Fug cionais do Grupo Serviços de Saúde e Assistência, código SSA-1000,do Institu to de Previd ência do Estado da Paraíba -IPEP, autarq uia vinculada à Secretaria da Administração, passam a ter, a partir de lQ de fevereiro de 1990, os valores constantes do Anexo Onico, Tabelas la 3, a esta lei.
 
-Art. 2Q - Esta lei entra em vigor na data de sua publicação.
+Art. 2º - Esta lei entra em vigor na data de sua publicação.
 
-Art. 3Q - Revogam-se as disposições em contrário.
+Art. 3º - Revogam-se as disposições em contrário.
 
 PALÃCIO DO GOVERNO DO ESTADO DA PARA!BA, em João Pessoa, 03 de abril de 1990; l02Q da Proclamação da República.
 

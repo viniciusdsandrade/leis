@@ -23,11 +23,11 @@ Confirma o incentivo concedido pela Lei no 4.856, de 29 de julho de 1986, e dá 
 
 O GOVERNADOR DO ESTADO DA PARAÍBA: Paço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 10** - Fica confirmado o incentivo concedido pela Lei no 4.856, de 29 de julho de 1986, alterada pela Lei no 5.019, de 07 de abril de 1988.
+**Art. 1º** - Fica confirmado o incentivo concedido pela Lei no 4.856, de 29 de julho de 1986, alterada pela Lei no 5.019, de 07 de abril de 1988.
 
-**Art. 20** - Esta lei entra em vigor na data de sua publicação, retroagindo seus efeitos a 04 de outubro de 1990.
+**Art. 2º** - Esta lei entra em vigor na data de sua publicação, retroagindo seus efeitos a 04 de outubro de 1990.
 
-**Art. 30** - Revogam-se as disposições em contrário.
+**Art. 3º** - Revogam-se as disposições em contrário.
 
 PALÃCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 29 de janeiro de 1991; 1030 de Proclamação da República.
 

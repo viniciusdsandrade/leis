@@ -25,12 +25,12 @@ O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e
 
 **Art. 2º** - Compete à Secretaria Extraordinária de Apoio Parlamentar o assessoramento ao Poder Executivo nas áreas técni co-parlamentar, e no relacionamento com os parlamentares das esferas Federal, Estadual e Municipal.
 
-**Art. 38** - Objetivando possibilitar o cumprimento dos artigos precedentes, fica transformado em Secretário Extraordinário de Apoio Parlamentar o cargo de Secretário Extraordinário para Coor denação dos Escritórios de Representação do Governo nos Estados, Sím bolo SE-1, e ficam criados os cargos de Diretor Geral, Símbolo DAS-1, e Coordenador da Assessoria Especial, Símbolo DAS-3.
+**Art. 3º** - Objetivando possibilitar o cumprimento dos artigos precedentes, fica transformado em Secretário Extraordinário de Apoio Parlamentar o cargo de Secretário Extraordinário para Coor denação dos Escritórios de Representação do Governo nos Estados, Sím bolo SE-1, e ficam criados os cargos de Diretor Geral, Símbolo DAS-1, e Coordenador da Assessoria Especial, Símbolo DAS-3.
 
 PUBLICADO NO D. OFICIAL DESTA DATA Em 02 / 07 / 1987 SECRETARIA DO GOVERNO
 
 Fls. 02
 
-**Art. 49** - O Poder Executivo regulamentará presente Lei, no prazo de 30 (trinta) dias.
+**Art. 4º** - O Poder Executivo regulamentará presente Lei, no prazo de 30 (trinta) dias.
 
-**Art. 59** - Esta Lei entra em vigor na data de sua publicação, revogadas as disposições em contrário. PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 30 de 1987; 999 da Proclamação da Repú de Junho blica. TARCÍSIO DE MIRANDA BURITY GOVERNADOR del Sales Sobrinho Manoel Secretário da Administração maiandhasth Luciano Mariz Maia Secretario do Governo
+**Art. 5º** - Esta Lei entra em vigor na data de sua publicação, revogadas as disposições em contrário. PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 30 de 1987; 999 da Proclamação da Repú de Junho blica. TARCÍSIO DE MIRANDA BURITY GOVERNADOR del Sales Sobrinho Manoel Secretário da Administração maiandhasth Luciano Mariz Maia Secretario do Governo

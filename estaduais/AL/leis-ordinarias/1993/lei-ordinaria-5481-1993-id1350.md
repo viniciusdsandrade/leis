@@ -19,6 +19,6 @@ ESTADO DE ALAGOAS LEIN.º 5481 DE 04 DE maio DE 19 93 ' CONSIDERA DE UTILIDADE P
 
 O GOVERNADOR DO ESTADO DE ALAGOAS Faço saber que o Poder Legislativo decreta e eu promulgo a seguinte Lei
 
-**Art.18** Fica considerada de Utilidade Pública a FEDERAÇÃO DOS APOSENTADOS E PENSIONISTAS IDOSOS DO ESTADO DE ALA GOAS (FEDASPOIDAL), Sociedade Civil, sem fins lucrativos, com finalidade de congregar, coordenar, assistir e representar as Entidades filiadas, com sede no Edifício do INAMPS, 14 andar, Praça Doutor Manoel Valente de Lima, s/n, antiga Praça dos Palmares, Maceió, Estado de Alagoas.
+**Art.1º** Fica considerada de Utilidade Pública a FEDERAÇÃO DOS APOSENTADOS E PENSIONISTAS IDOSOS DO ESTADO DE ALA GOAS (FEDASPOIDAL), Sociedade Civil, sem fins lucrativos, com finalidade de congregar, coordenar, assistir e representar as Entidades filiadas, com sede no Edifício do INAMPS, 14 andar, Praça Doutor Manoel Valente de Lima, s/n, antiga Praça dos Palmares, Maceió, Estado de Alagoas.
 
-**Art. 29** Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. PALACIO MARECHAL FLORIANO, em Maceió, O4 DE maio DE 1993, 1059 da República. sucila Regia Albuquerque Toledo
+**Art. 2º** Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. PALACIO MARECHAL FLORIANO, em Maceió, O4 DE maio DE 1993, 1059 da República. sucila Regia Albuquerque Toledo

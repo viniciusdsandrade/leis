@@ -25,6 +25,6 @@ Art. 2ª - Está o Chefe do Executivo autorizado a conceder un "¡a subvenção 
 
 Art. 3ª - Fica ainda o Governador do Estado autorizado a abrir o crédito especial no presente exercício, e relativo aos ¡uodécimos subsequentes à sanção desta lei.
 
-**Art. 42** - Esta lei entrará em vigor na data de sua publica c20, revogadas as disposições em contrário. Palácio do 'ovêrno do Estado da Paraíba, em Joao Pessoa?4 ¿e outubro de 1961; 72ª da Proclamação da República.
+**Art. 4º** - Esta lei entrará em vigor na data de sua publica c20, revogadas as disposições em contrário. Palácio do 'ovêrno do Estado da Paraíba, em Joao Pessoa?4 ¿e outubro de 1961; 72ª da Proclamação da República.
 
 MI ADO NO D.O. 28/ 10/1061

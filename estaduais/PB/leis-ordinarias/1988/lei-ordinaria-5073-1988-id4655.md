@@ -25,7 +25,7 @@ O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e
 
 ANEXOS enumerados de I a XI.
 
-**Art. 29** - O reajustamento sera feito sempre adotando-se como base de calculo os coeficientes fixados pelo Governo Estadual para o reajusto geral concedido ao pessoal da administração direta Poder Executivo com vigência a partir de 19 de agosto de 1988, inclusive quanto ao abono concedido.
+**Art. 2º** - O reajustamento sera feito sempre adotando-se como base de calculo os coeficientes fixados pelo Governo Estadual para o reajusto geral concedido ao pessoal da administração direta Poder Executivo com vigência a partir de 19 de agosto de 1988, inclusive quanto ao abono concedido.
 
 Parágrafo Único - Esses coeficientes serão aplicados, segundo as condições de igualdade ou assemelhação, aos valores atuais do Quadro Permanente da Secretaria desta Assembléia, estratificado nos seguintes Grupos Ocupacionais:
 

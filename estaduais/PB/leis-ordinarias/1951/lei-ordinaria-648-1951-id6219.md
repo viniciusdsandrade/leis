@@ -25,8 +25,8 @@ O Governador do Estado da Paraíba, Faço saber que o Poder Legislativo decreta 
 
 **Art. 2º** - O lugar denominado Café do Vento, ao longo da estrada de rodagem que l1ga João Pessoa a Campina Gran de, degerá constituir a séde de uma estação telefônica, com 1r radiação para as cidades circunvizinhas de Sapé, Guarabira, PI lar e Itabaiana.
 
-**Art. 30** - Para o cumprimento da presente Lei, se rá aberto o crédito especial de 0$ 3 000 000,00 (três milhões de cruzeiros), com a vigência de dois exercícios.
+**Art. 3º** - Para o cumprimento da presente Lei, se rá aberto o crédito especial de 0$ 3 000 000,00 (três milhões de cruzeiros), com a vigência de dois exercícios.
 
-**Art. 42** - Revogam-se as disposições em contrá rio. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 5 de dezembro de 1951; 632 da Proclamçaõ da Repúb11 - Joan temmende ca. ne temens de Lese
+**Art. 4º** - Revogam-se as disposições em contrá rio. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 5 de dezembro de 1951; 632 da Proclamçaõ da Repúb11 - Joan temmende ca. ne temens de Lese
 
 Publicada no DIÁRIO OFICIAL desta data.

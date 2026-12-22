@@ -21,7 +21,7 @@ LEI N. 2,342 de 23 de de 19 61 Setembro Abre à Secretaria das Finanças o créd
 
 O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta e eu sanciono a se guinte Lei:
 
-**Art. 19** - Fica aberto pela Secretaria das Finanças, o crédito especial de hum milhão cento e trinta e sete mil e duzentos cruzeiros (C).. 1.137.200,00), destinado a atender ao pagamento de encargos financeiros as- sunidos pela Fuculdade de Farmácia, da Universidade da Paraíba, no corrente exercício, assim discriminados:
+**Art. 1º** - Fica aberto pela Secretaria das Finanças, o crédito especial de hum milhão cento e trinta e sete mil e duzentos cruzeiros (C).. 1.137.200,00), destinado a atender ao pagamento de encargos financeiros as- sunidos pela Fuculdade de Farmácia, da Universidade da Paraíba, no corrente exercício, assim discriminados:
 
 a) - Vencimentos do Diretor, no período de 1º de janciro a 18 de maio d o corrente ano..................... 55.200,00Ś
 

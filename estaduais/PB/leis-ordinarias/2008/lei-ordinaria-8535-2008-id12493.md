@@ -25,7 +25,7 @@ Dispõe sobre a inclusão do Pombal Fest no Calendário Oficial de Eventos T ur�
 
 o GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 10** Fica incluída no Calendário Oficial de Eventos Estadual da Paraíba o Pombal Fest, em comemoração ao aniversário do município de Pombal.
+**Art. 1º** Fica incluída no Calendário Oficial de Eventos Estadual da Paraíba o Pombal Fest, em comemoração ao aniversário do município de Pombal.
 
 **Art. 2°** Esta Lei entra em vigor na data da sua publicação.
 

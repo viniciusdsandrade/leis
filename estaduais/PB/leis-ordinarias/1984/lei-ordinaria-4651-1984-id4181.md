@@ -21,7 +21,7 @@ LEI N.° 4.651 de 19 84 Cria cargos no Quadro de Pessoal da Secretaria do Tribun
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 19** - Ficam criados, no Grupo de Serviços Au xiliares - TJ-GSA - 300, do Quadro de Pessoal da Secretaria do Tribunal de Justiça do Estado, a que se refere o Anexo Ill, da
+**Art. 1º** - Ficam criados, no Grupo de Serviços Au xiliares - TJ-GSA - 300, do Quadro de Pessoal da Secretaria do Tribunal de Justiça do Estado, a que se refere o Anexo Ill, da
 
 Lei n° 3.860, de 15 de outubro de 1976, os seguintes cargos de provimento efetivo:
 
@@ -43,7 +43,7 @@ GSA-306.ĄęŚśŚ Motorista
 
 Paragrafo Unico - Os cargos ora criados somente ' serão providos mediante concurso público de provas e títulos, nos precisos termos do parágrafo 29 do Art. 108, da Constituição Fe deral.
 
-**Art. 29** - Ficam transferidos para a Justiça de la Instância os seguintes cargos de provimento efetivo, integran
+**Art. 2º** - Ficam transferidos para a Justiça de la Instância os seguintes cargos de provimento efetivo, integran
 
 PUBL / 17>
 
@@ -59,8 +59,8 @@ GSA-305.7ł Oficial de Justiça
 
 Parágrafo Único - A forma e condições para o aproveitamento dos funcionários referidos neste artigo bem como sua distribuição pelas entrâncias da Justiça Comum, se rão estabelecidas em Decreto do Chefe do Poder Executivo.
 
-**Art. 39** - A partir da vigência desta Lei, novas nomeações AD HOC de servidores da Justiça (artigo 60, inciso IV do Código de Organização Judiciária), não conferem direito a qualquer gratificação pelo trabalho prestado , exceto a percepção de custas.
+**Art. 3º** - A partir da vigência desta Lei, novas nomeações AD HOC de servidores da Justiça (artigo 60, inciso IV do Código de Organização Judiciária), não conferem direito a qualquer gratificação pelo trabalho prestado , exceto a percepção de custas.
 
-**Art. 49** - Fica o Poder Executivo autorizado a abrir, no corrente exercício financeiro, com vigência até o final do exercício 1985, Crédito Especial de até Cr$...... 86.000.000,00 (oitenta e seis milhões de cruzeiros), destinados a cobrir as despesas decorrentes da aplicação desta Lei.
+**Art. 4º** - Fica o Poder Executivo autorizado a abrir, no corrente exercício financeiro, com vigência até o final do exercício 1985, Crédito Especial de até Cr$...... 86.000.000,00 (oitenta e seis milhões de cruzeiros), destinados a cobrir as despesas decorrentes da aplicação desta Lei.
 
-**Art. 59** - Esta Lei entra em vigor na data de sua publicação, e revogadas as disposições em contrário. PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João pessoa, 29 de novembro de 1984;968 da prochamação da República. WILSON LEITE BRAGA GOVERNADOR Severino Judivan Cabral de Souza Secretário do Interior e Justiça
+**Art. 5º** - Esta Lei entra em vigor na data de sua publicação, e revogadas as disposições em contrário. PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João pessoa, 29 de novembro de 1984;968 da prochamação da República. WILSON LEITE BRAGA GOVERNADOR Severino Judivan Cabral de Souza Secretário do Interior e Justiça

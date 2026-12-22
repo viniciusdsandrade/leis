@@ -21,7 +21,7 @@ LEI N.1.097, de 29 de novembro de 19 54 suspende, pelo prazo de seis (6) meses, 
 
 O Governador do Estado da Paraíba; Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 12** - Fica suspensa pelo prazo de seis (6) meses, a contar de 21 de outubro do corrente ano, a cobrança dos impostos e taxas estaduais que incidem sôbre gado abatido, desde que sejam obedecidas as normas do tabelamento dos órgãos controla dores de préço.
+**Art. 1º** - Fica suspensa pelo prazo de seis (6) meses, a contar de 21 de outubro do corrente ano, a cobrança dos impostos e taxas estaduais que incidem sôbre gado abatido, desde que sejam obedecidas as normas do tabelamento dos órgãos controla dores de préço.
 
 **Art. 29** - O Governo do Estado fica autorizado a regulamentar a presente lei, tendo em vista a parte final do dis posto no artigo anterior.
 

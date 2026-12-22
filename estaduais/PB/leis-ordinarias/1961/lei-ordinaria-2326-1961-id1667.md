@@ -21,6 +21,6 @@ LEI Nº2.326, de 29 de Julho de 19 61 Autoriza a abertura do crédi to especial 
 
 O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta e eu san - ciono a seguinte Lei:
 
-**Art. 18** - Fica o Poder Executivo autorizado a abrir o crédito especial de (r$ 2.000.000,00 (dois milhões de cruzeiros) des tinado aos serviços de reparos no Abastecimento de Agua de Guara bira, podendo ter vigência em dois exercícios consecutivos.
+**Art. 1º** - Fica o Poder Executivo autorizado a abrir o crédito especial de (r$ 2.000.000,00 (dois milhões de cruzeiros) des tinado aos serviços de reparos no Abastecimento de Agua de Guara bira, podendo ter vigência em dois exercícios consecutivos.
 
-**Art. 22** - Revogam-se as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa 29 de Julho de 1961; 72ª da Proclamação da Repúbliça. абіри
+**Art. 2º** - Revogam-se as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa 29 de Julho de 1961; 72ª da Proclamação da Repúbliça. абіри

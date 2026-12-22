@@ -41,7 +41,7 @@ E P - GABINETE DO GOVERNADOR associado que contar com 96 (noventa e seis) contri
 
 E P - GABINEIE VU GUVEKINAUUR
 
-**Art. 99** - A renuncia de mandato implica na perda da condição de associado e, consequentemente, de todos os benefícios e vantagens decorrentes da contribuição para a CAPEP, sem direito qualquer restituição.
+**Art. 9º** - A renuncia de mandato implica na perda da condição de associado e, consequentemente, de todos os benefícios e vantagens decorrentes da contribuição para a CAPEP, sem direito qualquer restituição.
 
 **Art. 10** - Não se aplica a medida de que trata artigo anterior ao deputado que renuncias ao mandato como condição para exercer o cargo, emprego ou função municipal, estadual ou fede ral, tanto na administração direta como em órgão de Prefeitura Municipal. Parágrafo Unico - Ocorrendo a renúncia, para efeito das hipóteses deste artigo, o associado ficará responsavel pelo recolhimento, em dobro, das contribuições estabelecidas na letra "a"' do artigo 12, embora não tenha direito à aposentadoria enquanto se encontrar no exercício do cargo, emprego ou função. serã
 

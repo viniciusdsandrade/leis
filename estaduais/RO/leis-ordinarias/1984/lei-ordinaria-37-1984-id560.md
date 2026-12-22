@@ -21,15 +21,15 @@ LEI N° DE DE 1984. DE DEZEMBRO Estima o orçamento pluri anual de investimento 
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA Faço saber que a Assembléia Legislativa decreta e eu sanciono a se guinte Lei:
 
-**Art. 10** Os recursos do orçamento pluria nual de investimentos para o triênio 1985 a 1987 são estimados em Cr$-309.216.298.000,00 (trezentos e nove bilhões, duzentos e dezes seis milhões e duzentos e noventa e oito mil cruzeiros) e, em igual montante, no mesmo período, os dispêndios.
+**Art. 1º** Os recursos do orçamento pluria nual de investimentos para o triênio 1985 a 1987 são estimados em Cr$-309.216.298.000,00 (trezentos e nove bilhões, duzentos e dezes seis milhões e duzentos e noventa e oito mil cruzeiros) e, em igual montante, no mesmo período, os dispêndios.
 
-**Art. 20** Os recursos previstos para o fun cionamento do orçamento plurianual de investimentos, para o triê nio 1985 a 1987, estão distribuídos conforme o anexo I, que inte gra esta Lei.
+**Art. 2º** Os recursos previstos para o fun cionamento do orçamento plurianual de investimentos, para o triê nio 1985 a 1987, estão distribuídos conforme o anexo I, que inte gra esta Lei.
 
 **Art. 3º** A programação das despesas de ca pital, por órgãos e por funções, discrimina-se na forma dos anexos II e III, que integram esta Lei. n2
 
 GOVERNADORIA
 
-**Art. 40** A distribuição dos recursos e dispêndios, fixados nos Artigos 2º e 3º desta Lei, poderá ser re programada pelo executivo, mantendo-se inalterados os valores totais estabelecidos para cada exercício.
+**Art. 4º** A distribuição dos recursos e dispêndios, fixados nos Artigos 2º e 3º desta Lei, poderá ser re programada pelo executivo, mantendo-se inalterados os valores totais estabelecidos para cada exercício.
 
 **Art. 5º** Fica o Poder Executivo autoriza do a incluir no orçamento plurianual de investimentos para o triê nio 1985/87 os recursos provenientes de créditos adicionais que fo rem abertos nos termos dos Arts. 7º e 43 da Lei Federal nº 4.320 , de 17 de março de 1964.
 

@@ -51,7 +51,7 @@ II - aqueles arrecadados pelo Fundo de Combate e Erradicação da Pobreza no Est
 
 **Parágrafo único.** As fontes de recursos do Programa, observados os limites e condições da legislação de regência, podem ser utilizadas para abertura de créditos adicionais para o desenvolvimento das ações do Programa.
 
-**Art. 60** O Chefe do Poder Executivo, mediante
+**Art. 6º** O Chefe do Poder Executivo, mediante
 
 Decreto, regulamentará, no que couber, esta Lei.
 

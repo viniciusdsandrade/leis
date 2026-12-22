@@ -21,7 +21,7 @@ LEI N.° 2.892 , de 2 de de 1962 agosto Autoriza abertura de crédito para fim q
 
 O GOVERNADOR DO ESTADO DA PARAIBA! Faço saber que o Podar Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 12** - É o Govêrno do Estado autorizado a a brir, pela Secretaria da Viação e Obras Públicas, o crédito es pecial até C$ 1.500.000,00 (hum milhão e quinhentos mil cru - zeiros) para a construção e instalação de uma Cadeia Pública no município de Catolé do Rocha.
+**Art. 1º** - É o Govêrno do Estado autorizado a a brir, pela Secretaria da Viação e Obras Públicas, o crédito es pecial até C$ 1.500.000,00 (hum milhão e quinhentos mil cru - zeiros) para a construção e instalação de uma Cadeia Pública no município de Catolé do Rocha.
 
 **Art. 2º** - O crédito de que trata o artigo anterior terá vigência neste e no próximo exercício, revogadas as disposições em contrário.
 

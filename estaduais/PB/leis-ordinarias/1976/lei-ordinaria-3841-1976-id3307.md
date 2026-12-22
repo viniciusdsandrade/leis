@@ -21,8 +21,8 @@ LEI N. 3.841 , de 28 de de 19 76 maio Reconhece de utilidade públi ca a Associa
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 19** - Fica reconhecida de utilidade pública a Associação de Proteção à Maternidade e à Infância de São Mamede, man tenedora da Casa de Saúde e Maternidade Nossa Senhora da Conceição.
+**Art. 1º** - Fica reconhecida de utilidade pública a Associação de Proteção à Maternidade e à Infância de São Mamede, man tenedora da Casa de Saúde e Maternidade Nossa Senhora da Conceição.
 
-**Art. 28** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Governo do Estado da Paraíba, em João de 1976; 889 da Proclamação da Repúbli Pessoa, 28 de maio ca. \_ Zhan e Su
+**Art. 2º** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Governo do Estado da Paraíba, em João de 1976; 889 da Proclamação da Repúbli Pessoa, 28 de maio ca. \_ Zhan e Su
 
 -ADO NO D. OFCIAL PESTA DATA \_/ 19·6 091\_06 Zara

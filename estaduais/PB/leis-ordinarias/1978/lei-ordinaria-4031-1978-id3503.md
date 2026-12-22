@@ -25,12 +25,12 @@ O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e
 
 **Art. 2º** - Os recursos oriundos da operação de crédi to a que se refere o artigo primeiro desta Lei serão aplícados na construção de Hotéis nas cidades de Piancó, Itaporanga, Princesa I- sabel, Taperoá e complementação do de Catolé do Rocha.
 
-**Art. 30** - Em garantia do financiamento, o Estado ce derá ao Banco do Nordeste do Brasil S/A, parcelas das quotas do Imposto sobre Circulação de Mercadorias (ICM), as quais ficarao vinculadas à operação de crédito em montantes anuais necessários para amortizar as prestações do principal e os acessórios da dívida, na forma da legislação em vigor.
+**Art. 3º** - Em garantia do financiamento, o Estado ce derá ao Banco do Nordeste do Brasil S/A, parcelas das quotas do Imposto sobre Circulação de Mercadorias (ICM), as quais ficarao vinculadas à operação de crédito em montantes anuais necessários para amortizar as prestações do principal e os acessórios da dívida, na forma da legislação em vigor.
 
-**Art. 49** - A partir da proposta orçamentaria referen te ao exercício financeiro de 1979, o Orçamento anual consignara re cursos para a amortização das prestações do principal, acessórios cont
+**Art. 4º** - A partir da proposta orçamentaria referen te ao exercício financeiro de 1979, o Orçamento anual consignara re cursos para a amortização das prestações do principal, acessórios cont
 
 2 . da dívida, referentes ao empréstimo contraído.
 
-**Art. 59** - Fica o Banco do Nordeste do Brasil S/A, na condição de mandatário, autorizado a receber, nas fontes paga doras competentes, os recursos vinculados na forma do artigo ter ceiro desta Lei, podendo utilizar esses recursos no pagamento do que lhe for devido por força do contrato de empréstimo de que trata o artigo primeiro.
+**Art. 5º** - Fica o Banco do Nordeste do Brasil S/A, na condição de mandatário, autorizado a receber, nas fontes paga doras competentes, os recursos vinculados na forma do artigo ter ceiro desta Lei, podendo utilizar esses recursos no pagamento do que lhe for devido por força do contrato de empréstimo de que trata o artigo primeiro.
 
-**Art. 69** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João 1. Pessoa, 12 de dezembro de 1978; 909 da Proclamação da República. Dorsval Terceiro Noto ‹ Dorgival Terceiro Neto )' GOVERNADOR Punho 0.~ ( Luiz Alberto Moreira Coutinho )
+**Art. 6º** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João 1. Pessoa, 12 de dezembro de 1978; 909 da Proclamação da República. Dorsval Terceiro Noto ‹ Dorgival Terceiro Neto )' GOVERNADOR Punho 0.~ ( Luiz Alberto Moreira Coutinho )

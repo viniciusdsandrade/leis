@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 300, de 21 de dezembro de 1990
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 GOVERNADORIA
 
 LEI N9 300 DE 21 DE DEZEMBRO DE 1990.
@@ -25,7 +27,7 @@ O GOVERNADOR DO ESTADO DE RONDÔNIA, faço % saber que a Assembléia Legislativa
 
 #### CAPÍTULO I DAS DIRETRIZES GERAIS f i
 
-Art. 1Q - Ficam estabelecidas, nos ter i mos desta Lei, as diretrizes gerais para a elaboração dos orçamentos do Estado relativos ao exercício financeiro de 1991.
+Art. 1º - Ficam estabelecidas, nos ter i mos desta Lei, as diretrizes gerais para a elaboração dos orçamentos do Estado relativos ao exercício financeiro de 1991.
 
 **Art. 2°** - No projeto de lei orçamenta « ria, as receitas e as despesas serão orçadas segundo os preços, a mé i :i - ~ ''•çlia mensal da taxa de cambio e os índices relacionados com as varia
 
@@ -53,13 +55,13 @@ dades estabelecidas nos anexos desta Lei e expressamente especificadas na lei or
 
 **Art. 4°** - Não serão incluídas quaisquer dotações destinadas à aquisição de mobiliário e equipamento para uni. dades residenciais de representação funcional, ressalvadas as relati. vas ã reposição de bens sinistrados com perda total, as autorizadas nas leis que instituíram os fundos militares e as relacionadas com as prioridades estabelecidas nos anexos desta Lei e expressamente especi ficadas em lei orçamentária.
 
-**Art. 59** - São vedadas despesas com aqui sição e manutenção de veículos de representação, ressalvadas as refe rentes ao Governador do Estado, aos presidentes dos órgãos dos Pode res Legislativo e Judiciário e ao Procurador Geral da Justiça.
+**Art. 5º** - São vedadas despesas com aqui sição e manutenção de veículos de representação, ressalvadas as refe rentes ao Governador do Estado, aos presidentes dos órgãos dos Pode res Legislativo e Judiciário e ao Procurador Geral da Justiça.
 
-**Art. 69** - A lei orçamentária, bem como suas alterações, não destinará recursos para execução direta, pela ad ministração pública estadual, de projetos e atividades típicas da ad ministração municipal, especialmente os relativos aos artigos 122, 246, inciso I e 39 das Disposições Transitórias da Constituição do Ejb tado.
+**Art. 6º** - A lei orçamentária, bem como suas alterações, não destinará recursos para execução direta, pela ad ministração pública estadual, de projetos e atividades típicas da ad ministração municipal, especialmente os relativos aos artigos 122, 246, inciso I e 39 das Disposições Transitórias da Constituição do Ejb tado.
 
 **Parágrafo único** - As despesas com coope ração técnica e financeira do Estado com os municípios far-se-ão em categoria de programação específica, classificadas exclusivamente co mo transferências intergovernamentais.
 
-**Art. 79** - Não poderão ser fixadas despe sas sem que estejam definidas as fontes de recursos.
+**Art. 7º** - Não poderão ser fixadas despe sas sem que estejam definidas as fontes de recursos.
 
 **Art. 8°** - Os orçamentos fiscal e de in vestimentos das empresas públicas e sociedades de economia mista con troladas pelo Estado, de acordo com o disposto no Artigo 134, da Cons tituição Estadual, combinado com os artigos 165, § 7° e 35, § 1°, do Ato das Disposições ConstitucionarTsx Transitórias da Constituição Fede ral observarão, no seu conj^úrrbo, as \seguintes condições:
 
@@ -79,7 +81,7 @@ DAS DIRETRIZES DOS ORÇAMENTOS FISCAL E DA SEGURIDADE SOCIAL
 
 DAS DIRETRIZES COMUNS
 
-**Art. 99** - Os orçamentos fiscal e da segu ridade social, além dos Poderes, seus fundos, órgãos, autarquias, e as fundações instituídas e mantidas pelo Poder Público, compreenderão as empresas públicas e as sociedades de economia mista em que o Esta do direta ou indiretamente, detenha a maioria do capital social com direito a voto, e que recebam deste quaisquer recursos, que não sejam os provenientes de:
+**Art. 9º** - Os orçamentos fiscal e da segu ridade social, além dos Poderes, seus fundos, órgãos, autarquias, e as fundações instituídas e mantidas pelo Poder Público, compreenderão as empresas públicas e as sociedades de economia mista em que o Esta do direta ou indiretamente, detenha a maioria do capital social com direito a voto, e que recebam deste quaisquer recursos, que não sejam os provenientes de:
 
 I - participação acionária; e
 

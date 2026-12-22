@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 311, de 17 de maio de 1991
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 •SUjS
 
 GOVERNADORIA
@@ -23,11 +25,11 @@ Cria o Juizado Especial de Pequenas Causas nas Cornar cas que menciona, e dá ou
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA , faço saber que a Assembléia Legislativa decreta e eu sanciono a seguinte Lei:
 
-Art. 1Q - Fica criado o Juizado Espe ciai de Pequenas Causas nas Comarcas de Ji-Paranã, Guajará-Mi rim, Ariquemes, Vilhena e Caçoai, a ser exercido por Juiz de Direito Titular ou substituto, designado pelo Tribunal Pleno.
+Art. 1º - Fica criado o Juizado Espe ciai de Pequenas Causas nas Comarcas de Ji-Paranã, Guajará-Mi rim, Ariquemes, Vilhena e Caçoai, a ser exercido por Juiz de Direito Titular ou substituto, designado pelo Tribunal Pleno.
 
 **Parágrafo único** - A instalação e fun cionamento dependerão de atendimento ao estabelecido nos artigos 6° e 12 desta Lei, além das condições materiais e de cisão do Tribunal Pleno.
 
-Art. 2Q - Ao Juizado Especial de Pe quenas Causas compete processar e julgar, por opção do autor, as causas de reduzido valor econômico.
+Art. 2º - Ao Juizado Especial de Pe quenas Causas compete processar e julgar, por opção do autor, as causas de reduzido valor econômico.
 
 **Art. 3°** - Consideram-se causas de re duzido valor econômico as que versem sobre direitos patrimo niais e decorram de pedido que, à data do ajuizamento , não exceda a dez vezes do salário mínimo vigente no país e tenha por objeto:
 
@@ -59,9 +61,9 @@ Art. 49-0 Juizado será constituído por um Juiz Diretor e pelo Colégio Recursa
 
 § 2Q - 0 Juiz Diretor e Juiz Adjunto do Juizado Especial de Pequenas Causas serão designados pelo Tri\_ bunal Pleno.
 
-**Art. 59** - A escrivania do Juizado Especial de Pequenas Causas será exercida por um Diretor de Secretaria, Bacharel em Direito.
+**Art. 5º** - A escrivania do Juizado Especial de Pequenas Causas será exercida por um Diretor de Secretaria, Bacharel em Direito.
 
-**Art. 69** - Os conciliadores de que trata a
+**Art. 6º** - Os conciliadores de que trata a
 
 Lei Federal nQ 7.244, de 07 de novembro de 1984, serão designa dos pelo Presidente do Tribunal de Justiça, na forma do art. 11.
 
@@ -71,7 +73,7 @@ Lei Federal nQ 7.244, de 07 de novembro de 1984, serão designa dos pelo Preside
 
 **§ 3°** - O horário de funcionamento do Jui zado Especial de Pequenas Causas será fixado pelo Tribunal Pie no.
 
-**Art. 79** - Da sentença proferida pelo Ju^L zado Especial de Pequenas Causas caberá recurso para o Colégio Recursal, a ser composto por três juizes de Direito da Capital
+**Art. 7º** - Da sentença proferida pelo Ju^L zado Especial de Pequenas Causas caberá recurso para o Colégio Recursal, a ser composto por três juizes de Direito da Capital
 
 GOVERNADORIA Õ3A
 
@@ -79,9 +81,9 @@ escolhidos pelo Tribunal Pleno, por um período de 01 (um) ano sem prejuízo de 
 
 **Parágrafo único** - Os membros do Colégio Recursal farão jus a jeton, por sessão a que comparecerem, no máximo de 04 (quatro) salários mínimos.
 
-**Art. 89** - Aos árbitros e conciliadores do Juizado Especial de Pequenas Causas será atribuída gratifica ção pró-labore no valor de 04 (quatro) salários mínimos.
+**Art. 8º** - Aos árbitros e conciliadores do Juizado Especial de Pequenas Causas será atribuída gratifica ção pró-labore no valor de 04 (quatro) salários mínimos.
 
-**Art. 99** - Aplicam-se, subsidiariamente,no Juizado Especial de Pequenas Causas, os dispositivos constantes da Lei Federal nQ 7244, de 07 de novembro de 1984, no que cou ber.
+**Art. 9º** - Aplicam-se, subsidiariamente,no Juizado Especial de Pequenas Causas, os dispositivos constantes da Lei Federal nQ 7244, de 07 de novembro de 1984, no que cou ber.
 
 **Art. 10** - Decorridos 12 (doze) meses do funcionamento do Juizado Especial de Pequenas Causas, a compe tência a que se refere o art. 39 poderá ser ampliada, por Reso lução do Tribunal Pleno, até o limite estabelecido em Lei Fede ral.
 

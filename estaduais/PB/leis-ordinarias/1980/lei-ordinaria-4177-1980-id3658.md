@@ -21,9 +21,9 @@ LEI N.° 4.177 , de 17 de de 19 80 outubro Cria a Coordenação Técnica de Serv
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 10** - Fica criada, na estrutura da Secretaria da Educação e Cuttura, a Coordenação Técnica de Serviços de Engenharia - CO TESE, como órgão de execução programâtica e subordinação direta ao titular da Pasta.
+**Art. 1º** - Fica criada, na estrutura da Secretaria da Educação e Cuttura, a Coordenação Técnica de Serviços de Engenharia - CO TESE, como órgão de execução programâtica e subordinação direta ao titular da Pasta.
 
-**Art. 29** - A Coordenação Técnica de Serviços de Engenharia - COTESE, compete:
+**Art. 2º** - A Coordenação Técnica de Serviços de Engenharia - COTESE, compete:
 
 I - Coordenar todas as atividades necessárias à realização de obras e serviços públicos na área de atuação da secretaria, que forem delegadas à execução estadual, através da aplicação de quaisquer recursos oriundos de órgãos federais e entidades públicas e privadas, nacionais e estrangeiras;
 
@@ -39,6 +39,6 @@ IV - Propor a contratação de obras e serviços necessários à construção, c
 
 V - Fiscalizar o desenvolvimento das obras e dos serviços contratados.
 
-**Art.39** - Fica criado, na estrutura da Secretaria da Educação e Cultura, o cargo de Coordenador Técnico de Serviços de Engenharia, código DAS-3.
+**Art.3º** - Fica criado, na estrutura da Secretaria da Educação e Cultura, o cargo de Coordenador Técnico de Serviços de Engenharia, código DAS-3.
 
-**Art. 49** - Esta Lei entra em vigor na data de sua publicação, revogadas as disposições em contrário. PALACIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 17 de outubro de 1980; 929 da Proclamação da República. TARCISIO DE MIRANDA BURITY GOVERNADOR fiselda Navarrabutra GISELDA NAVARRO DUTRA Secretária da Educação e Cultura
+**Art. 4º** - Esta Lei entra em vigor na data de sua publicação, revogadas as disposições em contrário. PALACIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 17 de outubro de 1980; 929 da Proclamação da República. TARCISIO DE MIRANDA BURITY GOVERNADOR fiselda Navarrabutra GISELDA NAVARRO DUTRA Secretária da Educação e Cultura

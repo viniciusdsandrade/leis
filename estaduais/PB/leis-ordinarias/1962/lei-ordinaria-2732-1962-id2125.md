@@ -23,7 +23,7 @@ O GOVERNADOR DO ESTADO DA PARAIBA Faço saber que o Poder Legisiativo, decreta e
 
 **Art. 1°** - Fica o Govêrno do Estado autorizado a elevar para ($60.000,00(sessenta mil cruzeiros), a subven - ção concedida anteriormente à Escola Comércio "Adelino Pin- toại da cidade de Antenor Navarro.
 
-**Art. 28** - A importancia de que trata o artigo anterior constará do Orçamento do Estado, para o exercício de 1962.
+**Art. 2º** - A importancia de que trata o artigo anterior constará do Orçamento do Estado, para o exercício de 1962.
 
 **Art. 3º** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. Palacio do Govêrno do Estado da Paraiba, em João Pessoa, 2 de janeiro de 1962; 73ª da Proclamaçao da Repú blica. eais
 

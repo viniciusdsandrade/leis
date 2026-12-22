@@ -21,8 +21,8 @@ LEI N.° 4.539 de 19 83 novembro Reconhece de Utilidade Pública a Associação 
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 18** - Fica reconhecido de Utilidade Pública a As sociação do Ministério Público da Paraiba, com sede na Capital.
+**Art. 1º** - Fica reconhecido de Utilidade Pública a As sociação do Ministério Público da Paraiba, com sede na Capital.
 
-**Art. 29** - Esta Lei entrará em vigor na data de sua publicação. PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 18 de novembro de 1983; 959 da Proclamação da República. GOVERNADOR Luiz Silvio Ramalho Secretário do Interior e Justiça
+**Art. 2º** - Esta Lei entrará em vigor na data de sua publicação. PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 18 de novembro de 1983; 959 da Proclamação da República. GOVERNADOR Luiz Silvio Ramalho Secretário do Interior e Justiça
 
 PUBLICADO NO D. OFICIAL DESTA DATA Em 22111/ 1983 suleide

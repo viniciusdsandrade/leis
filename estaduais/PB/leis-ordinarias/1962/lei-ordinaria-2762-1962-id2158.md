@@ -31,7 +31,7 @@ c) AO NORTE: com os municípios de Piancó e Jatobá, pelos mesmo limites inter-
 
 d) Ao SUL: com os limites estabelecidos pelo dis trito de Diamante, e os limites entre Conceição e Itaporanga.
 
-**Art. 29** - Fica criado no distrito de S. José Cartório de Registro Civil de Pessoas Naturais, na forma da Lei.
+**Art. 2º** - Fica criado no distrito de S. José Cartório de Registro Civil de Pessoas Naturais, na forma da Lei.
 
 - 2 -
 

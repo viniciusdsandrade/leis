@@ -29,7 +29,7 @@ O GOVERNADOR DO ESTADO DA PARAÍBA:
 
 Faço saber que " Poder Legislativo decreta e eu sandono a seguinte Lei:
 
-**Art. 10** Fica denominada de Rodovia Prefeito "Salomão Gadelha", a estrada que liga os uúcleos habitacionais e São Gonçalo à cidade de Sousa, neste Estado, conhecida como estrada de produção.
+**Art. 1º** Fica denominada de Rodovia Prefeito "Salomão Gadelha", a estrada que liga os uúcleos habitacionais e São Gonçalo à cidade de Sousa, neste Estado, conhecida como estrada de produção.
 
 **Art. 2°** Esta Lei entra em vigor na data de sua publicação.
 

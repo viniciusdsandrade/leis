@@ -19,7 +19,7 @@ Lei n° 293 de 22 de outubro de 1990. Matéria vetada pelo Governador do Estado 
 
 O Presidente da Assembléia Legislativa do Estado de Rondônia manteve e eu, Oswaldo Piana, Presidente da Assem bléia, nos termos do $ 7º, do art. 42 da Constituição do Estado, promulgo a seguinte Lei:
 
-**Art. 19** - O Estado depositará, obrigatoriamente em conta de poupança no Banco do Estado de Rondônia-Beron, os va lores determinados pelos órgãos dos Poderes Judiciário Estadual ou Federal, em condenações judiciais nas quais for sucumbente, ou de pessoas de direito público ou privado, diretamente a ele gadas . estipu
+**Art. 1º** - O Estado depositará, obrigatoriamente em conta de poupança no Banco do Estado de Rondônia-Beron, os va lores determinados pelos órgãos dos Poderes Judiciário Estadual ou Federal, em condenações judiciais nas quais for sucumbente, ou de pessoas de direito público ou privado, diretamente a ele gadas . estipu
 
 **Parágrafo único** - Os depósitos dos valores lados nas condenações serão efetuados em conta vinculada à cau sa, mesmo que as sentenças continuem pendentes de recursos.
 
@@ -37,9 +37,9 @@ O Presidente da Assembléia Legislativa do Estado de Rondônia manteve e eu, Osw
 
 **Art. 7º** - Sendo o Estado o vencedor da causa, a im portância se reverterá ao mesmo como crédito suplementar.
 
-**Art. 80** - A qualquer tempo, durante o transcorrer do litígio, poderão as partes interessadas requerer extrato da conta junto ao Banco Oficial.
+**Art. 8º** - A qualquer tempo, durante o transcorrer do litígio, poderão as partes interessadas requerer extrato da conta junto ao Banco Oficial.
 
-**Art. 90** - Incidirá em responsabilização civil qual quer autoridade ou servidor que deixar de cumprir o disposto nes ta Lei, ou que provocar demora injustificada no cumprimento da mesma.
+**Art. 9º** - Incidirá em responsabilização civil qual quer autoridade ou servidor que deixar de cumprir o disposto nes ta Lei, ou que provocar demora injustificada no cumprimento da mesma.
 
 **Art. 10** - Esta Lei entra em vigor na data de sua publicação. outubro de 1990.
 

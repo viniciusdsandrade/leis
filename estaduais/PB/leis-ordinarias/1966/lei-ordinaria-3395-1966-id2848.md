@@ -23,8 +23,8 @@ O GOVERNADOR DO ESTADO DA PARAIBAI Faço saber que o Poder Legislativo decreta e
 
 **Art. 1º** - Fica o Govêrno do Estado autorizado a construir uma Cadeia Pública, com Delegacia, no município de Prata.
 
-**Art. 22** - Para fazer face às despesas decorrentes da presente Lei, fica ainda, o Poder Executivo autorizado a abrir pela Secretaria competente, o crédito especia). de ($ 2,000,000 (dois milhões de cruzeiros).
+**Art. 2º** - Para fazer face às despesas decorrentes da presente Lei, fica ainda, o Poder Executivo autorizado a abrir pela Secretaria competente, o crédito especia). de ($ 2,000,000 (dois milhões de cruzeiros).
 
-**Art. 38** - A presente Lei entrará em viror na data de sua publi cação, revogadas as disposições em contrário. PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 7 de Janeiro de 1966; 780 da Proclamação da República. adio parei
+**Art. 3º** - A presente Lei entrará em viror na data de sua publi cação, revogadas as disposições em contrário. PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 7 de Janeiro de 1966; 780 da Proclamação da República. adio parei
 
 ESTA DAIA / 166 E m

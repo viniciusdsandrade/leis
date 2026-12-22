@@ -21,8 +21,8 @@ LEI N.° de 1988 JUNHO 5.042 , de 21 de Reconhece de Utilidade Pública O CONSEL
 
 O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 10** - Fica reconhecida de Utilidade Pública o CON SELHO DE DESENVOLVIMENTO COMUNITÁRIO DE TAPEROA - CONDET.
+**Art. 1º** - Fica reconhecida de Utilidade Pública o CON SELHO DE DESENVOLVIMENTO COMUNITÁRIO DE TAPEROA - CONDET.
 
-**Art. 20** - Esta Lei entra em vigor na data de sua pu blicação, revogadas as disposições em contrário. PALACIO DO GOVERNO DO ESTADO DA PARAIBA, em João Pes soa, 21 de junho de 1988; 1000 da Proclamação da República. TARCÍSIO DE MIRANDA BURITY GOVERNADOR Waldyr Lira gos Santos Lima da Justiça Secretari Solon Henriques de ga e Benevides Secretário chefe do Gabinete Civ
+**Art. 2º** - Esta Lei entra em vigor na data de sua pu blicação, revogadas as disposições em contrário. PALACIO DO GOVERNO DO ESTADO DA PARAIBA, em João Pes soa, 21 de junho de 1988; 1000 da Proclamação da República. TARCÍSIO DE MIRANDA BURITY GOVERNADOR Waldyr Lira gos Santos Lima da Justiça Secretari Solon Henriques de ga e Benevides Secretário chefe do Gabinete Civ
 
 PUBLICADO NO D. OFICIAL DESTA DATA Em 22 / 06 / 1988 GABINETE LIVIL DO COYEANADOR

@@ -21,7 +21,7 @@ LEI N. 2.153 de 10 de Setembro de 1959 Autoriza o Executivo a conceder auxílio.
 
 O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta e eu sanciono a se guinte Lei:
 
-**Art. 19** - Fica o Poder Executivo autorizado a conceder um auxílio de até a importância de 0$ 500.000,00 (quinhentos mil cruzeiros) para construção do prédio destinado à séde do Centro Social de Cabedêlo.
+**Art. 1º** - Fica o Poder Executivo autorizado a conceder um auxílio de até a importância de 0$ 500.000,00 (quinhentos mil cruzeiros) para construção do prédio destinado à séde do Centro Social de Cabedêlo.
 
 **Art. 2º** - Para o cumprimento das finalidades da presente Lei, fica o Poder Executivo igualmente autorizado a abrir o crédito especial até a quantia estipulada no artigo anterior.
 

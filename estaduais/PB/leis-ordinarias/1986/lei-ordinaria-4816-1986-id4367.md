@@ -21,7 +21,7 @@ LEI N.° 4.816 , de 03 de de 19 86 junho Dispõe sobre condições especiais de 
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 19** - O policial-militar que conte mais de
+**Art. 1º** - O policial-militar que conte mais de
 
 (trinta) anos de serviço, exceto o que se encontre no último posto graduação do seu quadro, poderá ser promovido ao posto ou graduação superior, independentemente de vaga.
 

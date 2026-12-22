@@ -43,11 +43,11 @@ Altera o Código de Organiza ção Judiciária do Estado, cria Cargos e dá ou t
 
 O GOVERN ADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 12** - O Tribuna l do Juri da Comarca da Capital e o Tribuna l do Juri da Comarca de Campina Grande passam a se denominar 12 Tribuna l do Juri da Comarca da Capital e 12 Tribuna l do Juri da Comarca de Campina Grande, respecti vamente , sendo criado o 22 Tri bunal do Juri da Comarca de Campina Grande e os seus respecti vos Car tórios.
+**Art. 1º** - O Tribuna l do Juri da Comarca da Capital e o Tribuna l do Juri da Comarca de Campina Grande passam a se denominar 12 Tribuna l do Juri da Comarca da Capital e 12 Tribuna l do Juri da Comarca de Campina Grande, respecti vamente , sendo criado o 22 Tri bunal do Juri da Comarca de Campina Grande e os seus respecti vos Car tórios.
 
-**Art. 22** - A lª Vara Crimina l da Comarca da Capital passa a se denomin ar lª Vara do 12 Tribuna l do Juri da Comarca da Ca pital, e a lª Vara Crimina l da Comarca de Campina Grande passa a se denomin ar lª Vara do 12 Tribuna l do Juri da Comarca de Campina Grande.
+**Art. 2º** - A lª Vara Crimina l da Comarca da Capital passa a se denomin ar lª Vara do 12 Tribuna l do Juri da Comarca da Ca pital, e a lª Vara Crimina l da Comarca de Campina Grande passa a se denomin ar lª Vara do 12 Tribuna l do Juri da Comarca de Campina Grande.
 
-**Art. 32** - Ficam criados na Comarca da Capital os seguintes cargos:
+**Art. 3º** - Ficam criados na Comarca da Capital os seguintes cargos:
 
 1) Um cargo de Juiz de Direito - Símbolo PJ-3 2) Um cargo de Escrivão - Símbolo STJ-3-10 1 3) Quatro cargos de Escreve nte - símbolo STAE-3-202 4) Quatro cargos de Oficial de Justiça -
 
@@ -57,7 +57,7 @@ CAE/nvs
 
 -2-
 
-Art. 4Q - Ficam criados na Comarca de Campina Gran de os seguintes cargos:
+Art. 4º - Ficam criados na Comarca de Campina Gran de os seguintes cargos:
 
 1) Um cargo de Juiz de Direito - Símbolo PJ-3
 
@@ -75,15 +75,15 @@ Art. SQ - Compete aos Juízes de Direito dos lQ e 2Q Tribunais do Juri das Comar
 
 2) habeas-co rpus, salvo se o paciente for indicia- do em inquérito distribuíd o em outra Vara.
 
-Art. 6Q - A Vara Criminal do 2Q Tribunal do Juri da Comarca da Capital e a Vara Criminal do 2Q Tribunal do Juri da Comarca de Campina Grande, passam a se denominar , respectiv a- mente, 2a Vara Criminal do 2Q Tribunal do Juri da Comarca da Capi tal e 2a Vara Criminal do 2Q Tribunal do Juri da Comarca de Campi na Grande.
+Art. 6º - A Vara Criminal do 2Q Tribunal do Juri da Comarca da Capital e a Vara Criminal do 2Q Tribunal do Juri da Comarca de Campina Grande, passam a se denominar , respectiv a- mente, 2a Vara Criminal do 2Q Tribunal do Juri da Comarca da Capi tal e 2a Vara Criminal do 2Q Tribunal do Juri da Comarca de Campi na Grande.
 
-Art. 7Q - Os Serventuá rios da Justiça em exercício na la Vara Criminal da Comarca da Capital e na la Vara Criminal da Comarca de Campina Grande passam a exercer as suas funções na la Vara Criminal do lQ Tribunal do Juri da Comarca da Capital e na la Vara Criminal do lQ Tribunal do Juri da Comarca de Campina Grande, respectiva mente, apostilhan do os seus títulos no prazo de 30 dias, da publicaçã o desta Lei.
+Art. 7º - Os Serventuá rios da Justiça em exercício na la Vara Criminal da Comarca da Capital e na la Vara Criminal da Comarca de Campina Grande passam a exercer as suas funções na la Vara Criminal do lQ Tribunal do Juri da Comarca da Capital e na la Vara Criminal do lQ Tribunal do Juri da Comarca de Campina Grande, respectiva mente, apostilhan do os seus títulos no prazo de 30 dias, da publicaçã o desta Lei.
 
 Art. SQ - Ficam elevadas à 2a entrância às Comarcas de Santa Luzia, Esperança e Alhandra, atendido o disposto no
 
 art. 12, do Código de Organizaç ão Judiciári a do Estado.
 
-Art. 9Q - Ficam criados na Comarca de Santa Luzia os seguintes cargos:
+Art. 9º - Ficam criados na Comarca de Santa Luzia os seguintes cargos:
 
 1) Um cargo de Juiz de Direito - Símbolo PJ-2
 

@@ -25,6 +25,6 @@ Art. 1e - Fica concedida a subvenção anual de ($ 36.000,00 ( trinta e seis mil
 
 Parágrafo Único - A referida subvenção será paga ao Presidente da Sociedade, em parcelas duodecimais, ficando, para o presente exercício, aberto à Secretaría de Educação e Saúde o crédito de @$ 36.000,00 ( trinta e so18 mil cruzeiros ).
 
-**Art. 20** - Esta Lei entrara em vigor no dia 1l de Janeiro de 1950, revogadas as disposições em contrá - rio. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 23 de novembro de 1950; 620 da Proclamação da República. José Tas adivina Ches do Kevană
+**Art. 2º** - Esta Lei entrara em vigor no dia 1l de Janeiro de 1950, revogadas as disposições em contrá - rio. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 23 de novembro de 1950; 620 da Proclamação da República. José Tas adivina Ches do Kevană
 
 Publieada no DIÁRIO OFICIAL de 24 do corrente. SECRETARIA DO GOVERNO, 25-NOrembro-1950

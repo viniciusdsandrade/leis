@@ -21,10 +21,10 @@ LEI N. 2.568 dz 8 de Novembro de 19 61 Autoriza o Govêrno do Esta do a conceder
 
 O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta e eu sancio no a seguinte Lei:
 
-**Art. 12** - Fica o Govêrno do Estado autorizado a conceder um auxílio de 0$ 300.000,00 (trezentos mil cruzeiros), deg tinado à manutenção da Maternidade Nossa Senhora de Fátima, de Picuí.
+**Art. 1º** - Fica o Govêrno do Estado autorizado a conceder um auxílio de 0$ 300.000,00 (trezentos mil cruzeiros), deg tinado à manutenção da Maternidade Nossa Senhora de Fátima, de Picuí.
 
-**Art. 22** - Para fazer face às despesas da presente Lei, ficará o Chefe do Executivo autorizado a abrir o respectivo cré dito especial.
+**Art. 2º** - Para fazer face às despesas da presente Lei, ficará o Chefe do Executivo autorizado a abrir o respectivo cré dito especial.
 
-**Art. 32** - Esta Lei entrará em vigor na data de sua pu blicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 8 de novembro de 1961; 72º da Proclamação da República.
+**Art. 3º** - Esta Lei entrará em vigor na data de sua pu blicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 8 de novembro de 1961; 72º da Proclamação da República.
 
 1 5

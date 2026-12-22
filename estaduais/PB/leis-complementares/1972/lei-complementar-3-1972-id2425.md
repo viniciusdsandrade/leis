@@ -21,11 +21,11 @@ LEI COMPIEMENTAR N° 3, de 15 de julho de 1972 Aprova o Orçamento Plurianual de
 
 O GOVERNADOR DO ESTADO DA PARAIBAI Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 18** - O Orçamento Plurianual de Investimentos pa ra o triênio 1972 - 1973 - 1974, constituído pelos Anexos Integran tes desta lei, estima, para o período, Despesas de Capital no va - lor global de Cr$ 413.062.000,00 (quatrocentos e treze milhões e sessenta e dois mil cruzeiros) sendo Cr$ 336.681.000,00 (trezentos e trinta e seis milhões seiscentos e oitenta e um mil cruzeiros) pa ra a administração direta e Cr$ 76.381.000,00 (setenta e seis milhoes trezentos e oitenta e um mil cruzeiros) para a administração indireta.
+**Art. 1º** - O Orçamento Plurianual de Investimentos pa ra o triênio 1972 - 1973 - 1974, constituído pelos Anexos Integran tes desta lei, estima, para o período, Despesas de Capital no va - lor global de Cr$ 413.062.000,00 (quatrocentos e treze milhões e sessenta e dois mil cruzeiros) sendo Cr$ 336.681.000,00 (trezentos e trinta e seis milhões seiscentos e oitenta e um mil cruzeiros) pa ra a administração direta e Cr$ 76.381.000,00 (setenta e seis milhoes trezentos e oitenta e um mil cruzeiros) para a administração indireta.
 
-**Art. 28** - Os recursos destinados ao financiamento do Orçamento Plurianual de Investimentos para o triênio 1972 - 1973 - 1974 são estimados em Cr$ 413.062.000,00 (quatrocentos e treze mi- 1hões e sessenta e dois mil cruzeiros), sendo Cr$ 362.853.000,00 (trezentos e sessenta e dois milhões oitocentos e cincoenta e três mil cruzeiros) de recursos orçamentários e Cr$ 50.209.000,00 (cincoenta milhões duzentos e nove mil cruzeiros) de recursos extra or gamentários.
+**Art. 2º** - Os recursos destinados ao financiamento do Orçamento Plurianual de Investimentos para o triênio 1972 - 1973 - 1974 são estimados em Cr$ 413.062.000,00 (quatrocentos e treze mi- 1hões e sessenta e dois mil cruzeiros), sendo Cr$ 362.853.000,00 (trezentos e sessenta e dois milhões oitocentos e cincoenta e três mil cruzeiros) de recursos orçamentários e Cr$ 50.209.000,00 (cincoenta milhões duzentos e nove mil cruzeiros) de recursos extra or gamentários.
 
-**Art. 38** - A programação setorial das Despesas de Ca-
+**Art. 3º** - A programação setorial das Despesas de Ca-
 
 pital para o triênio 1972 - 1973 - 1974 desdobra-se da seguinte forma: Em milhares de cruzeiros PROGRAMAS 11973
 
@@ -41,13 +41,13 @@ Indústria e Comércio
 
 116.881 413.062
 
-**Art. 42** - Os valores referentes ao Exercício de 1972 correspondem aos constantes da Iei n° 3.674, de 14 de dezembro d e 1971, que estima a Receita e fixa a Despesa do Estado da Paraíba pa ra o exercicio financeiro.
+**Art. 4º** - Os valores referentes ao Exercício de 1972 correspondem aos constantes da Iei n° 3.674, de 14 de dezembro d e 1971, que estima a Receita e fixa a Despesa do Estado da Paraíba pa ra o exercicio financeiro.
 
-**Art. 52** - Os valores referentes aos Exercícios à e 1973 e 1974, estimados a preços de 1972, serão convenientemente ajustados por ocasião da elaboração das respectivas Propostas Orça - mentárias.
+**Art. 5º** - Os valores referentes aos Exercícios à e 1973 e 1974, estimados a preços de 1972, serão convenientemente ajustados por ocasião da elaboração das respectivas Propostas Orça - mentárias.
 
-**Art. 62** - No transcurso de cada exercício, as impor - tâncias consignadas aos projetos constantes dos Anexos, poderão ser alteradas em decorrência de créditos adicionais abertos em conformi dade com leis autorizativas.
+**Art. 6º** - No transcurso de cada exercício, as impor - tâncias consignadas aos projetos constantes dos Anexos, poderão ser alteradas em decorrência de créditos adicionais abertos em conformi dade com leis autorizativas.
 
-**Art. 72** - Revogadas as disposições em contrário, esta
+**Art. 7º** - Revogadas as disposições em contrário, esta
 
 Lei entrará em vigor na data de sua publicação. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 25 de julho de 1972; 842 da proclanação da República. =
 

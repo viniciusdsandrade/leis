@@ -21,6 +21,6 @@ LEI N. 1. 01, de 19 de novavbro corcicero de utilidade públi en a Seciedade Ben
 
 O Governador do Estado da Paraíba: Faço saber que o Poder Lerdelativo decreta e eu serciono e serinte lei:
 
-**Art. 18** - É consideroda de utilidado míblica o Secicand d fies te dra Paforetros de Forte, com sede neg ta Carital.
+**Art. 1º** - É consideroda de utilidado míblica o Secicand d fies te dra Paforetros de Forte, com sede neg ta Carital.
 
-**Art. 28** - O Chefo do Govêrro fies eutorizado a - 2.000,00 (dois conceder è mere Destedade, e subvento mores de i mil cruzeiros), e portir de dete de publicação de presente Lei. Art. Zg - Or recursos pers oterder ec paramen to de subvenção seira roferida, correrão por emate de receito or camo tária. Art. Le - Rovosom-se es dierosições em contrá rio. Palácio do Govêrro do Estado de Pareíba, em João Possoa, 19 de novembro de 1956, 688 da Proclamação de República.
+**Art. 2º** - O Chefo do Govêrro fies eutorizado a - 2.000,00 (dois conceder è mere Destedade, e subvento mores de i mil cruzeiros), e portir de dete de publicação de presente Lei. Art. Zg - Or recursos pers oterder ec paramen to de subvenção seira roferida, correrão por emate de receito or camo tária. Art. Le - Rovosom-se es dierosições em contrá rio. Palácio do Govêrro do Estado de Pareíba, em João Possoa, 19 de novembro de 1956, 688 da Proclamação de República.

@@ -25,13 +25,13 @@ o GOVlt.RNAOOR cO iEáTAOO CA f'oARAISAI
 
 Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 19** - Fica criado o município de Lagoa Sêca tendo por
+**Art. 1º** - Fica criado o município de Lagoa Sêca tendo por
 
 sede a Vila do mesmo nome, desmembrado do município de Campina Grande,qe
 
 é elevado à categoria de cidade.
 
-**Art. 29** - O município ora criado terá os segu1Jrtes limites:
+**Art. 2º** - O município ora criado terá os segu1Jrtes limites:
 
 Ao Norte com São Sebastião de Laroa de Roça, começando ao
 
@@ -97,7 +97,7 @@ várzea Alegre com a estrada carroçável dos Pereiros a FuI'llJlS, segue pelo c
 
 minho até alcançar o marco n9 4, situado na fazenda Cuité.
 
-**Art. 39** - Fica extinto o Sub-Comissariado de PolÍcia do an
+**Art. 3º** - Fica extinto o Sub-Comissariado de PolÍcia do an
 
 tigo distrito ele La. . S:tca. criado, em seu lugar, o Comissariado de PolÍcia
 
@@ -105,7 +105,7 @@ do município de igual dflJlominsção, com os seu. respectivos suplentes, na fo
 
 ma estabelecida pela Lei Estadual em vigor.
 
-**Art. 49** - Para fazer face às despesas decorrentes da pre -
+**Art. 4º** - Para fazer face às despesas decorrentes da pre -
 
 sente Lei, fica, desde logo, o Poder Executivo autorizado a abrir um crédito
 
@@ -113,9 +113,9 @@ sente Lei, fica, desde logo, o Poder Executivo autorizado a abrir um crédito
 
 especial até a importância de Cr$ 500.000,00 (quinhentos mil cruzeiros).
 
-**Art. 59** - (VETADO)
+**Art. 5º** - (VETADO)
 
-**Art. 69** - Esta Lei entrará em vigor an data de sua public~
+**Art. 6º** - Esta Lei entrará em vigor an data de sua public~
 
 çao, revogadas as disposições em contrário.
 

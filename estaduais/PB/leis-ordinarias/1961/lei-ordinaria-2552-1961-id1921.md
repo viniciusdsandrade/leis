@@ -21,9 +21,9 @@ LEI N. 2.552 da 8 de Novembro Autoriza o\_Poder Executivo a elevar subvençao.
 
 O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 12** - Fica o Poder Executivo autorizado a elevar de C$ 2.000,00 (dois mil cruzeiros) para C$ 5.000,00 (cinco mil cru zeiros) mensais a subvenção concedida à Escola Comercial "D. Bôs coẠỊi de Itabaiana.
+**Art. 1º** - Fica o Poder Executivo autorizado a elevar de C$ 2.000,00 (dois mil cruzeiros) para C$ 5.000,00 (cinco mil cru zeiros) mensais a subvenção concedida à Escola Comercial "D. Bôs coẠỊi de Itabaiana.
 
-**Art. 22** - Para ocorrer às despesas da presente Lei fica autorizado o Govêrno do Estado a abrir pela Secretaria de Educação e Cultura o crédito necessário.
+**Art. 2º** - Para ocorrer às despesas da presente Lei fica autorizado o Govêrno do Estado a abrir pela Secretaria de Educação e Cultura o crédito necessário.
 
 **Art. 3º** - Esta Lei entrará em vigor em 1º de janeiro de 1962, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em Joao Pessoa, 8 de Novembro de 1961; 72° da Proclamação da República.
 

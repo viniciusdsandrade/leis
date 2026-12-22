@@ -23,6 +23,6 @@ O Governador do Estado da Paraíba; Faço saber que o Poder Legislativo decreta 
 
 **Art. 1º** - Fica elevada para doze mil cruzei - ros (: 12.000,00) a atual subvenção conferida ao "Curso Nor mal ¡'. Senhora da Luz", da cidade de Guarabira.
 
-**Art. 20** - Esta Lei entrará em vígor a 10 de Janeiro de 1949, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 20 de novembro de 1948; 602 da Proclamação da República. Пасі10 міта орината COT
+**Art. 2º** - Esta Lei entrará em vígor a 10 de Janeiro de 1949, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 20 de novembro de 1948; 602 da Proclamação da República. Пасі10 міта орината COT
 
 Publicado no dia 2ll de novembro corrente no DIÁRIO OFICIAL do Estado. Secretaria de Governo, 24 de novembro de 1948. SECRETARIO

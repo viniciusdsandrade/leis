@@ -21,8 +21,8 @@ LEI N.° 3.572 , de 7 de de 19 69 fevereiro Confere cidadania paraibana ao PIQ F
 
 O GOVERNADOR DO ESTADO DA PARAIBA I Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 10** - Fica conferido ao PROFESSOR JORGE SAMPAIO DE HAR - SILAC LOTTA, Diretor do Instituto Hacional do Câncer e Diretor-Secretário da fundação Napoleão Laureano, o título de Cidadão Paraibano, que lhe será entre- que em sessão solene.
+**Art. 1º** - Fica conferido ao PROFESSOR JORGE SAMPAIO DE HAR - SILAC LOTTA, Diretor do Instituto Hacional do Câncer e Diretor-Secretário da fundação Napoleão Laureano, o título de Cidadão Paraibano, que lhe será entre- que em sessão solene.
 
-**Art. 29** - Esta lei entrará en vigor na data de sua pulicação, revogadas as disposições em contrário. Palácio do Govêro do Estado da Paraíba, em João Pessoa, 7 de fevereiro de 1969; 819 da Proclanação da República. TEAY презі Dredencio JMA: :06 ASO FEIA 200 /au
+**Art. 2º** - Esta lei entrará en vigor na data de sua pulicação, revogadas as disposições em contrário. Palácio do Govêro do Estado da Paraíba, em João Pessoa, 7 de fevereiro de 1969; 819 da Proclanação da República. TEAY презі Dredencio JMA: :06 ASO FEIA 200 /au
 
 BLICADO NO D. OFICIAL DESTA DATA Em 26/\_ 2/ 1969 A merda

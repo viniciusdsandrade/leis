@@ -21,9 +21,9 @@ LEI Nº 818, de 5 de novembro de 1952. Abre a Secretaria de Educaçao e Saú de.
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 12** - É aberto à Secretaria de Educação e Saúde, o crédito especial de 0$ 25.00,00 (vinte e circo mil cruzeiros), fim de fazer face às despesas com a aquisição de duzentas (200) ca - deiras destinadas a guarnecer os camarotes do Teatro Santa Rosa des ta Capital.
+**Art. 1º** - É aberto à Secretaria de Educação e Saúde, o crédito especial de 0$ 25.00,00 (vinte e circo mil cruzeiros), fim de fazer face às despesas com a aquisição de duzentas (200) ca - deiras destinadas a guarnecer os camarotes do Teatro Santa Rosa des ta Capital.
 
-**Art. 22** - Revogam-se as disposições em contrário. Palácio do Govêrno do Estado da Paraíbe, em João Pes soa, 5 de rovembro de 1952; 64º da Proclamação da República. JOSÉ AMÉRICO José Medeiros João Jurema (Publicada no "Diário Oficial" de 7.11.52).
+**Art. 2º** - Revogam-se as disposições em contrário. Palácio do Govêrno do Estado da Paraíbe, em João Pes soa, 5 de rovembro de 1952; 64º da Proclamação da República. JOSÉ AMÉRICO José Medeiros João Jurema (Publicada no "Diário Oficial" de 7.11.52).
 
 LEI Nº 819, de 6 de novembro de 1952. Suspende descontos do M.E.P. em folhas de vencimentos.
 

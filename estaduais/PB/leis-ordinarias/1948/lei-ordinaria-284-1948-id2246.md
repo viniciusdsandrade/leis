@@ -21,10 +21,10 @@ LEI N° 284, DE 20 DE DEZEMBRO DE 1948 Autoriza o Govêrno do Estado a abrir o n
 
 O Presidente da Assembléia faz saber que o Poder Legislativo do Estado decreta e promulga a seguinte Lei:
 
-**Art. 18** - Fica o Govêrno do Estado autorizado a construir prédios escolares nas sédes dos distritos de Várzea Comprida, Cajazeirinha, Salamandra do Desterro, São Bento e São Domingos, no município de Pombal, para neles funcionarem as es colas sediadas nas referidas localidades.
+**Art. 1º** - Fica o Govêrno do Estado autorizado a construir prédios escolares nas sédes dos distritos de Várzea Comprida, Cajazeirinha, Salamandra do Desterro, São Bento e São Domingos, no município de Pombal, para neles funcionarem as es colas sediadas nas referidas localidades.
 
-**Art. 28** - Para ocorrer às despesas previstas no artigo antecedente fica aberto o credito de quatrocentos mil cru zeiros ( ($ 400.000,00 ).
+**Art. 2º** - Para ocorrer às despesas previstas no artigo antecedente fica aberto o credito de quatrocentos mil cru zeiros ( ($ 400.000,00 ).
 
-**Art. 38** - Revogam-se as disposições em contrário.. Paço da Assembléia Legislativa do Estado da Paraí ba, em 20 de Dezembro de 1948. валізих вані УЕРМ/
+**Art. 3º** - Revogam-se as disposições em contrário.. Paço da Assembléia Legislativa do Estado da Paraí ba, em 20 de Dezembro de 1948. валізих вані УЕРМ/
 
 OFICIAL do dia 24 de deserte: o 190. SARI D 0SD, 2000740 1° CRET 370 :

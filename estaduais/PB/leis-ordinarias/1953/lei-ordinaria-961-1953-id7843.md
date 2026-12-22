@@ -19,6 +19,6 @@ ESTADO DA PARAIBA ASSEMBLEIA LEGISLATIVA JOÃO PESSOA, P.B. IEI N° 961, DE 16 D
 
 O Presidente da Assembléia fas saber que o Podes Legialati vo do Estado decreta e promulga a seguinte Leis
 
-**Art. 18** - Fica aberto o crédito de 0$ 300.000,00 (tresentos mil cruzeiros) pêla secretaria da Agriculture, para pagamento dos fan cionários benefiadados pela Lei n$ 473, de 2 de Maio de 1950, ouja quadro e relação noninal foram publicados en o "Diário Oficial", de 22 de Setembro de 1950, en obediência ao artigo 68, da aludida ai.
+**Art. 1º** - Fica aberto o crédito de 0$ 300.000,00 (tresentos mil cruzeiros) pêla secretaria da Agriculture, para pagamento dos fan cionários benefiadados pela Lei n$ 473, de 2 de Maio de 1950, ouja quadro e relação noninal foram publicados en o "Diário Oficial", de 22 de Setembro de 1950, en obediência ao artigo 68, da aludida ai.
 
-**Art. 28** - Bata Lei entraré en vigor na data de sua publiog ção, revogadas as disposições en contrário. Paço de Assembléia Logialativa do Batado de Paraíba, 26 de Novembro de 1953. atina e e Conta Brito PRESIDENTE Kode la Sabia Kepolião 18 SECFETÁRIO 28 SECRETÁRIO (Publicado no DIÁRIO DA ASEMBLÉIA de 25-novembro-1943)
+**Art. 2º** - Bata Lei entraré en vigor na data de sua publiog ção, revogadas as disposições en contrário. Paço de Assembléia Logialativa do Batado de Paraíba, 26 de Novembro de 1953. atina e e Conta Brito PRESIDENTE Kode la Sabia Kepolião 18 SECFETÁRIO 28 SECRETÁRIO (Publicado no DIÁRIO DA ASEMBLÉIA de 25-novembro-1943)

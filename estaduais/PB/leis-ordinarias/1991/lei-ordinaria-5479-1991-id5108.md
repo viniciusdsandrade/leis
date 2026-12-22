@@ -23,11 +23,11 @@ Reconhece de Utilidade Pública o Clube de Mães Margarida Maria Alves, e dá ou
 
 O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 19** - Fica reconhecida de Utilidade Pública o Clu be de Mães Margarida Maria Alves, com sede e foro na cidade de Alagoa Grande.
+**Art. 1º** - Fica reconhecida de Utilidade Pública o Clu be de Mães Margarida Maria Alves, com sede e foro na cidade de Alagoa Grande.
 
-**Art. 29** - Esta Lei entra em vigor na data de sua publicação.
+**Art. 2º** - Esta Lei entra em vigor na data de sua publicação.
 
-**Art. 39** - Revogam-se as disposições em contrário.
+**Art. 3º** - Revogam-se as disposições em contrário.
 
 PALÃCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 07 de outubro de 1991; 1039 da Proclamação da República.
 

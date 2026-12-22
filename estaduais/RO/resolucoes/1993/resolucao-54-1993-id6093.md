@@ -13,6 +13,8 @@ baixado_em: 2026-10-15
 ---
 # Resolução nº 54, de 24 de junho de 1993
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 j
 
 RESOLUçAo Nº 054/93
@@ -21,7 +23,7 @@ Institui a Medalha de Mérito Legislativo e dá outras pro vidências.
 
 A ASSEMBLtIA LEGISLATIVA DO ESTADO DE RONDONIA, aprovou e eu promulgo a seguinte Resolução:
 
-**Art. 19** - Fica instituída a Medalha de Mérito Le gislativo deste Estado a ser outorgada a pessoas de notório de sempenho junto a classe política ou que tenham efetivamente pres tado relevantes serviços a esta Assembléia.
+**Art. 1º** - Fica instituída a Medalha de Mérito Le gislativo deste Estado a ser outorgada a pessoas de notório de sempenho junto a classe política ou que tenham efetivamente pres tado relevantes serviços a esta Assembléia.
 
 **Parágrafo único** - A Medalha de Mérito Legislati vo sera cunhada em ouro, ouro e prata e prata, constando da mes ma o Brazão do Estado e no verso o nome do homenageado.
 
@@ -37,9 +39,9 @@ manterá Livro de Registro no qual serao inscritos po dem cronológica o nome de
 
 dos agraciados e respectiva categoria.
 
-Art. 4Q - As despesas resultantes da execuçao da presente Resolução, correrão à Conta da Economia Interna da Ca sa .•
+Art. 4º - As despesas resultantes da execuçao da presente Resolução, correrão à Conta da Economia Interna da Ca sa .•
 
-Art. 5Q - Esta Resolução entra em vigor na data de sua publicação.
+Art. 5º - Esta Resolução entra em vigor na data de sua publicação.
 
 ASSEMBLÉIA LEGISLATIVA, 24 de junho de 1993.
 

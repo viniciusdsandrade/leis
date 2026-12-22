@@ -27,13 +27,13 @@ Estabelece data-base para a revisão geral da remuneração dos servidores públ
 
 o GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 10** A remuneração dos servidores ativos do Poder Judiciário Estadual, bem como os proventos dos servidores inativos e as pensões por morte, terão revisão geral anual, mediante Lei de iniciativa do Tribunal de Justiça.
+**Art. 1º** A remuneração dos servidores ativos do Poder Judiciário Estadual, bem como os proventos dos servidores inativos e as pensões por morte, terão revisão geral anual, mediante Lei de iniciativa do Tribunal de Justiça.
 
 **§ 10** A revisão anual de que trata este artigo abrange os servidores ocupantes de cargos de provimento efetivo, os estáveis por força do disposto no art. 19, do Ato das Disposições Constitucionais Transitórias e os contratados na forma do art, 37, inciso IX. da Constituição Federal.
 
 **§ 2°** A data-base para a revisão, na fonua definida no caput deste artigo, será sempre o dia 10 de janeiro de cada ano.
 
-**Art. 20** Esta Lei entra em vigor na data de sua publicação.
+**Art. 2º** Esta Lei entra em vigor na data de sua publicação.
 
 PALÁCIO DO GOVERNO DO ESTADO DA
 

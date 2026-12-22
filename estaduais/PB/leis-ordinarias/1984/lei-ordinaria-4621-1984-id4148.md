@@ -21,8 +21,8 @@ LEI N.° 4.621 , de 02 de agosto Denomina de IV Centenario a ponte sobre o Rio S
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 18** - Fica denominado PONTE DO IV CENTENÁRIO a ponte sobre o Rio Sanhaua.
+**Art. 1º** - Fica denominado PONTE DO IV CENTENÁRIO a ponte sobre o Rio Sanhaua.
 
-**Art. 29** - Esta Lei entrara em vigor na data de sua publicação. PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 02 de agosto de 1984; 969 da Proclamação da República. WILSON LEITE BRAGA GOVERNADOR Luiz Silvio Ramalho Secretário do \Interior e Justiça
+**Art. 2º** - Esta Lei entrara em vigor na data de sua publicação. PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 02 de agosto de 1984; 969 da Proclamação da República. WILSON LEITE BRAGA GOVERNADOR Luiz Silvio Ramalho Secretário do \Interior e Justiça
 
 POBLICADO NO D. OFICIAL DESTA DATA Em 031 08 / 198F Lellaia

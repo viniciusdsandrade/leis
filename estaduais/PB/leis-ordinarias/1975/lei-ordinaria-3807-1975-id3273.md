@@ -21,6 +21,6 @@ LEI N.° 3.807 , de 13 de de 19 75 novembro Reconhece de Utilidade Pública a AS
 
 O GOVERNADOR DO ESTADO DA PARAIBA! Faço saber qua o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 12** - Fica reconhecida de utilidade públ1- ca, a Associação dos Procuradores e Assessores Jurídicos do Estado da Paraíba - (A S P A S).
+**Art. 1º** - Fica reconhecida de utilidade públ1- ca, a Associação dos Procuradores e Assessores Jurídicos do Estado da Paraíba - (A S P A S).
 
-**Art. 29** - Esta Lei entrará en vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Governo do Estado da Paraíba, em João Pessoa, 13 de novembro de 1975; 87º da Proclanação da Re pública.
+**Art. 2º** - Esta Lei entrará en vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Governo do Estado da Paraíba, em João Pessoa, 13 de novembro de 1975; 87º da Proclanação da Re pública.

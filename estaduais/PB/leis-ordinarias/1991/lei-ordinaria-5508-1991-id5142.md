@@ -27,7 +27,7 @@ Art. ~Q - Fica criado um Fundo de natureza contábil,de- norninado FUNDO ESPECIA
 
 Parágrafo Onico - Os administradores do Fundo não perceberão qualquer remuneração ou vantagens pelos trabalhos prestados.
 
-Art. 2Q - O Fundo é destinado a prover recursos para o atendimento de despesas eventuais e aparelhamento do Ministério Público, corno reforco das respectivas verbas.
+Art. 2º - O Fundo é destinado a prover recursos para o atendimento de despesas eventuais e aparelhamento do Ministério Público, corno reforco das respectivas verbas.
 
 Art. JQ - Constituem recursos para o Fundo:
 
@@ -41,13 +41,13 @@ r .... ..' ·--:\!. '
 
 -2-
 
-**Art. 40** - Os recursos do Fundo serão recolhidos em conta especial nas agências do Banco Oficial do Estado da Paraíba e, na falta, em qualquer Banco existente na Comarca em que deva ocorrer o recolhimento.
+**Art. 4º** - Os recursos do Fundo serão recolhidos em conta especial nas agências do Banco Oficial do Estado da Paraíba e, na falta, em qualquer Banco existente na Comarca em que deva ocorrer o recolhimento.
 
-**Art. 50** - A Procuradoria Geral de Justiça bai xará Resolução dispondo sobre a forma de movimentação dos recursos do Fundo pelo Colegiado, e sua aplicação.
+**Art. 5º** - A Procuradoria Geral de Justiça bai xará Resolução dispondo sobre a forma de movimentação dos recursos do Fundo pelo Colegiado, e sua aplicação.
 
-**Art. 60** - Anualmente, até 31 de março, o Colegiado apresentará ao Tribunal de Contas do Estado a prestação de Contas do exercício findo, observadas as normas reguladoras da matéria.
+**Art. 6º** - Anualmente, até 31 de março, o Colegiado apresentará ao Tribunal de Contas do Estado a prestação de Contas do exercício findo, observadas as normas reguladoras da matéria.
 
-**Art. 70** - o item III e alíneas, da Tabela B, aprovada pela Lei no 3.358 de 02.08.65, modificada pelas Leis nos 3.456, de 31.12.66, 4.060, de 17.04.79 e 5.362, de 18.01.91, passa a ter a seguinte redação:
+**Art. 7º** - o item III e alíneas, da Tabela B, aprovada pela Lei no 3.358 de 02.08.65, modificada pelas Leis nos 3.456, de 31.12.66, 4.060, de 17.04.79 e 5.362, de 18.01.91, passa a ter a seguinte redação:
 
 "III - As custas calculadas de acordo com os itens anteriores, I, e II, desta Tabela, serão atribuídas, na forma e proporções seguintes:
 
@@ -63,7 +63,7 @@ e) Associação do Ministério Público da Paraiba •••••••••�
 
 f) Ordem dos Advogados do Brasil, Seção da Paraiba . . . . . . . . . . 5%
 
-**Art. 80** - Esta Lei entrará em vigor na dat de sua publicação.
+**Art. 8º** - Esta Lei entrará em vigor na dat de sua publicação.
 
 -3-
 

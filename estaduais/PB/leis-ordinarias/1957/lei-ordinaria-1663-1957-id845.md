@@ -19,6 +19,6 @@ SL0 1J 1.0 .... m GOVÊRNO DA PARAÍBA LEl N. 1.663, de 11 de de 19 57 março Re
 
 O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 10** - Fica reconhecida de ut1l1dade públi ca o Ginásio "4 de Julho", da cidade de Araruna.
+**Art. 1º** - Fica reconhecida de ut1l1dade públi ca o Ginásio "4 de Julho", da cidade de Araruna.
 
-**Art. 20** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 11 de março de 1957, 690 da Proclamação da Repú blica. Faria Midins
+**Art. 2º** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 11 de março de 1957, 690 da Proclamação da Repú blica. Faria Midins

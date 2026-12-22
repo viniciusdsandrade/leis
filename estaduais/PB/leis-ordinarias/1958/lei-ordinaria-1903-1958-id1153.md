@@ -35,4 +35,4 @@ querida pelo interessado ao Secretário das Finanças, quando estiver a dívida 
 
 **Art. 8º** - A dispensa de multa ou notificação por autori dade administrativa não prejudicara, salvo disposição legal, o direito dos funcionarios autuantes ou notificantes às suas quotas-partes, que serão sem pre devidas pelo infrator beneficiado com a relevação. Não se compreende como relevação a decisão que for proferida, em qualquer instância, devidamente fundamentada e com apôio na Lei e no princípio de equidade.
 
-**Art. 99** - Esta Lei entrara em vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, en João Pessoa, 16 de Dezembro de 1958, 70º da Proclamação da República.
+**Art. 9º** - Esta Lei entrara em vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, en João Pessoa, 16 de Dezembro de 1958, 70º da Proclamação da República.

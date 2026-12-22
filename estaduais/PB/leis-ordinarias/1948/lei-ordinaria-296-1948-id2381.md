@@ -23,8 +23,8 @@ O Presidente da Assembléia Legislativa faz saber que o Poder Legislativo do Est
 
 Art. 1e - Fica concedida à Sociedade Beneficente S. Vicente de Paula, da cidade de Princeza Izabel, a partir de 10 de Janeiro de 1949, a subvenção anual de $6.000,00 (seis m11 cruzeiros).
 
-**Art. 20** - Para atender à despesa prevista na presente lei será consignada a respectiva dotação no Orçamento para 1949.
+**Art. 2º** - Para atender à despesa prevista na presente lei será consignada a respectiva dotação no Orçamento para 1949.
 
-**Art. 30** - Revogam-se as disposições em con trario. Paço da Assembléia Legislativa do Estado da Paraíba, em 27 de Dezembro de 1948. Jark Fisherme Fratz blovio Bezerra Cavalcanti MIL•
+**Art. 3º** - Revogam-se as disposições em con trario. Paço da Assembléia Legislativa do Estado da Paraíba, em 27 de Dezembro de 1948. Jark Fisherme Fratz blovio Bezerra Cavalcanti MIL•
 
 Poalhanda no DIÁRIO OFICIAL do dia 2g de de- JICRETARIA DA ASSEMBLAIA LEGIBLATIVA, 29-DE- mabro-1968.

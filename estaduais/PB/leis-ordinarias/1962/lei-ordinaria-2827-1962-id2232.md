@@ -21,11 +21,11 @@ LEI N.° 2.827 , de 17 de Concede auxílio à Escola Comercial de Pirpirituba.
 
 O GOVERNADOR DO ESTADO DA PARAIBA! Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 19** - Fica autorizado o Chefe do Executivo Es tadual a conceder a Escola Comercial de Pirpirituba o auxílio de ($200.000,00 (duzentos mil cruzeiros).
+**Art. 1º** - Fica autorizado o Chefe do Executivo Es tadual a conceder a Escola Comercial de Pirpirituba o auxílio de ($200.000,00 (duzentos mil cruzeiros).
 
-**Art. 28** - Fica, ainda, o Chefe do Govêrno autorizado a abrir o crédito especial de C$200.000,00(duzentos mil cruzeiros) para fazer face às despesas decorrentes da presente lei.
+**Art. 2º** - Fica, ainda, o Chefe do Govêrno autorizado a abrir o crédito especial de C$200.000,00(duzentos mil cruzeiros) para fazer face às despesas decorrentes da presente lei.
 
-**Art. 38** - O mencionado crédito deverá ser exclusi vamente aplicado na aquisição de equipamento escolar, ou na construção do edifício.
+**Art. 3º** - O mencionado crédito deverá ser exclusi vamente aplicado na aquisição de equipamento escolar, ou na construção do edifício.
 
 **Art. 4º** - Esta Lei entrará em vigor na data de publicação, revogadas as disposições en contrário. Palácio do Govêrno do Estado da Paraíbo, em João 148 da Proclamação da República. Pessoa, 17 de abril de 1962; redir due
 

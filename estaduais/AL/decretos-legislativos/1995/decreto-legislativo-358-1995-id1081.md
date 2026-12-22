@@ -21,6 +21,6 @@ DECRETO LEGISLATIVO N: 358 maio APROVA AS CONTAS DO TRIBUNAL DE CONTAS DO ESTADO
 
 O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA FAZ SABER QUE O PODER LEGISLATIVO decreta e promulga o seguinte Decreto Legislativo:
 
-**Art. 19** - Ficam aprovadas as Contas do Tribunal de Contas do Contas do Estado de Alagoas relativas ao Exercíco de 1993.
+**Art. 1º** - Ficam aprovadas as Contas do Tribunal de Contas do Contas do Estado de Alagoas relativas ao Exercíco de 1993.
 
 **Art. 2º** - Este Decreto Legislativo entrará em vigor na data de sua publicação, revoadas as disposições em contrário. SALA DAS SESSÕES DA ASSEMBLEIA LEGISLATIVA DO ESTAD DE ALA- GOAS, em Maceió, 12 de maio de 1995. CESAR MALTA Presidente em Exercício PUBLICADO NA SECRETARIA DA ASSEMBLEIA LEGISLATIVA DO ESTADO DE ALAGOAS, em Maceió, 12 de maio de 1995. GILBERTO GOMES DE BARROS Dr. Diretor-Geral

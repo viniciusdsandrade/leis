@@ -25,9 +25,9 @@ O PRESIDENTE DA ASSEMBLÉIA LEGISLATIVA DO ESTADO DA PARAÍBA Faço saber que As
 
 **§ 7°** c/c o § 3°, do art. 65, da Constituição Estadual, PROMULGO a seguinte Lei, resultante da sanção tácita e, em razão da intempestividade do VETO TOTAL do Governador do Estado, publicado no Diário Oficial do Estado do dia 13 de julho do corrente ano.
 
-**Art. 10** Fica o Governo do Estado da Paraíba autorizado a instituir o Programa de Fisioterapia para pacientes crônicos de hemodiálise, devendo firncionar nos Hospitais Públicos do Estado da I'?arru.ba.
+**Art. 1º** Fica o Governo do Estado da Paraíba autorizado a instituir o Programa de Fisioterapia para pacientes crônicos de hemodiálise, devendo firncionar nos Hospitais Públicos do Estado da I'?arru.ba.
 
-**Art. 20** O tratamento fisioterápico deverá ser realizado por profissional devidamente registrado no Conselho de Fisioterapia, com frequência de três vezes por semana, constituindo-se basicamente de cin"~ioterapia, massagem, crioterapia, compressão pneumática, exercícios respiratórios e fortalecimento muscular.
+**Art. 2º** O tratamento fisioterápico deverá ser realizado por profissional devidamente registrado no Conselho de Fisioterapia, com frequência de três vezes por semana, constituindo-se basicamente de cin"~ioterapia, massagem, crioterapia, compressão pneumática, exercícios respiratórios e fortalecimento muscular.
 
 **Art. 3°** Somente serão atendidas pelo Programa as pessoas que fore?I encaminhadas pelo médico responsável, devendó o (a) paciente ser avalIado (a) através da coleta da perimetria do membro afetado.
 

@@ -21,7 +21,7 @@ LEI NO 614 , DE 04 DE AGOSTO Dispõe sobre incentivos fiscais do Imposto sobre O
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA, faço saber que a Assembléia Legislativa decreta e eu sanciono a se guinte Lei:
 
-**Art. 10** - O Imposto sobre Operações Relati vas à Circulação de Mercadorias e sobre a Prestação de Serviços de Transporte Interestadual e Intermunicipal e de Comunicação - ICMS incidente sobre a entrada de mercadorias ou bens, importa dos por estabelecimentos situados na Area de Livre Comércio de Guajará-Mirim, fica diferido para a etapa seguinte da circula ção. § lº - Encerra-se o diferimento previsto neste artigo:
+**Art. 1º** - O Imposto sobre Operações Relati vas à Circulação de Mercadorias e sobre a Prestação de Serviços de Transporte Interestadual e Intermunicipal e de Comunicação - ICMS incidente sobre a entrada de mercadorias ou bens, importa dos por estabelecimentos situados na Area de Livre Comércio de Guajará-Mirim, fica diferido para a etapa seguinte da circula ção. § lº - Encerra-se o diferimento previsto neste artigo:
 
 I - na saída da mercadoria do estabeleci mento importador;
 
@@ -29,7 +29,7 @@ II - na utilização ou consumo da mercadoria no estabelecimento importador. im
 
 **§ 29** - Fica dispensado o pagamento do posto diferido, no caso de utilização de máquinas e equipamentos incorporados ao ativo fixo ou imobilizados do estabelecimento importador, desde que permaneçam nesta condição por prazo não inferior a 04 (quatro) anos.
 
-**Art. 20** - Na saída subsequente das mercado rias ou bens entrados nas condições do artigo anterior ou das que resultarem da sua industrialização, poderão ser concedidos
+**Art. 2º** - Na saída subsequente das mercado rias ou bens entrados nas condições do artigo anterior ou das que resultarem da sua industrialização, poderão ser concedidos
 
 Oficial 1º 3324 do da 09, 08195 Diário Publicado ATES O OREVOS 551 80 30 801 PROT 0650 BOCATES 000roer en 065 85871 De ner rested on cosano de perocorre armenioladales bono oriente do deso de nerirste de esaron a entenderen proselentederes Histon oitThnon Arean Argonand contrades bolita on ando inen es
 
@@ -47,6 +47,6 @@ II - até 7% (sete por cento), do valor da operação que decorrer a saida subse
 
 **Art. 4º** - Ficam excluídos dos benefícios desta Lei, os seguintes produtos: armas e munições, fumos e seus derivados, bebidas alcóolicas, cervejas, veículos automotores, exceto motocicletas de até 80 (oitenta) cilindradas, produtos de perfumarias e bens finais de informática.
 
-**Art. 50** - Esta Lei entra em vigor na data de sua publicação.
+**Art. 5º** - Esta Lei entra em vigor na data de sua publicação.
 
-**Art. 60** - Revogam-se as disposições em con trário e, especialmente a lei nº 579, de 06 de julho de 1994. Palácio do Governo do Estado de Rondônia, em 04 de agosto de 1995, 107º da República., VALDIR PANOP DE MATOS Governagor
+**Art. 6º** - Revogam-se as disposições em con trário e, especialmente a lei nº 579, de 06 de julho de 1994. Palácio do Governo do Estado de Rondônia, em 04 de agosto de 1995, 107º da República., VALDIR PANOP DE MATOS Governagor

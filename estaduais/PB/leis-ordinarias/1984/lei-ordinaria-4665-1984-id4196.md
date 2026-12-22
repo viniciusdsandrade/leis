@@ -21,8 +21,8 @@ LEI N.° 4.665 , de 18 de de 1984 dezembro Reconhece de Utilidade Pública e dá
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 19** - Fica reconhecida de Utilidade Pública Associação de Moradores do Distrito de São José da Mata, com sede na Vila do referido distrito, do municipio de Campina Grande.
+**Art. 1º** - Fica reconhecida de Utilidade Pública Associação de Moradores do Distrito de São José da Mata, com sede na Vila do referido distrito, do municipio de Campina Grande.
 
-**Art. 28** - A presente Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pegsoa, de 1984; 968 da Proclamação da República. 18 de dezembro WILSON LEITE BRAC Governador Severino Judivan Cabralde Souza Secretário do Interior e Justiça
+**Art. 2º** - A presente Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pegsoa, de 1984; 968 da Proclamação da República. 18 de dezembro WILSON LEITE BRAC Governador Severino Judivan Cabralde Souza Secretário do Interior e Justiça
 
 PUBLICADO NO D. OFICIAL DESTA DATA En 23! 12 1 1984 Amanda

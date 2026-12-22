@@ -21,7 +21,7 @@ LEI NO 4.585, de 14 1984 de março de Autoriza extinção de Entidades Públicas
 
 O Governador do Estado da Paraiba: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 19** - Fica autorizado o Governador a promover, no prazo de 180 dias, a reorganização administrativa do Estado, com a extinção, transformação, incorporação, fusão, cisão ou criação de órgãos da administração centralizada, ou entidades da Administração Direta Descentralizada, da Indireta, inclusive das fundações instituídas ou mantidas pelo Poder Publico Estadual, observadas as normas pertinentes da Legislação-Federal.
+**Art. 1º** - Fica autorizado o Governador a promover, no prazo de 180 dias, a reorganização administrativa do Estado, com a extinção, transformação, incorporação, fusão, cisão ou criação de órgãos da administração centralizada, ou entidades da Administração Direta Descentralizada, da Indireta, inclusive das fundações instituídas ou mantidas pelo Poder Publico Estadual, observadas as normas pertinentes da Legislação-Federal.
 
 **Art. 29** - O Poder Executivo podera alterar a natureza juridica das entidades mencionadas no artigo anterior, mediante adoção de forma autărqui ca ou de órgão de regime especial. Parágrafo Unico - As autarquias ou órgão de regime especial que porventura venham a suceder as empresas publicas, as sociedades de economia mista e as fundações, nos termos do disposto neste artigo, serão instituidas por decreto do Poder Executivo, desde que:
 
@@ -57,7 +57,7 @@ PUBLICADO NO D. OFICIAL DESTA DATA Em 121 maço / 1984
 
 **Art. 8°** - Será assegurado ao servidor optante pelo regime estatutário a contagem do tempo de serviço anteriormente prestado, para o gozo dos direitos constantes do Estatuto dos Funcioná rios Públicos Civís do Istado da Paraíba e da Legislação Previdenciária
 
-**Art. 98** - Os servidores que permanecerem sub metidos à legislação trabalhista serão agrupados em Quadro Especial, sen do, os empregos e funções respectivos automaticamente extintos quando vagarem.
+**Art. 9º** - Os servidores que permanecerem sub metidos à legislação trabalhista serão agrupados em Quadro Especial, sen do, os empregos e funções respectivos automaticamente extintos quando vagarem.
 
 **Art. 10** - Ressalvadas as hipóteses constitu cionalmente permitidas, os empregados das fundações criadas ou mantidas pelo Estado que forem transformadas, extintas ou fundidas, os que atual mente acumulem este emprego com cargo, empregos ou funções em entidades públicas, deverão optar por um dos vínculos de trabalho. Parágrafo Onico - A opção será exercida no prazo de 30 dias, contados a partir da data desta lei, valendo o silên cio do servidor como escolha do cargo, emprego ou função estranho à en tidade extinta ou transformada.
 

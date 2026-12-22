@@ -45,7 +45,7 @@ Lei n. 28 de 24 de julho de 1969 Reorganiza a Secretaria de Sau e dá outras pro
 
 #### CAPÍTULO I FINALIDADES E COMPETÊNCIAS
 
-**Art. 10** - A Secretaria de Saúde tem por finalidade participar da formulação e executar a política de saúde do govêrno, competindo-lhe:
+**Art. 1º** - A Secretaria de Saúde tem por finalidade participar da formulação e executar a política de saúde do govêrno, competindo-lhe:
 
 I - superintender, orientar, promover, regular e controlar as atividades destinadas à melhoria dos padrões de saúde da população;
 

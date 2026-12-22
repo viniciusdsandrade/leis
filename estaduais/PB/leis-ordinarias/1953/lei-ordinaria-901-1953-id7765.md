@@ -21,7 +21,7 @@ LEI N. Autoriza o Govêçno do Estado, a prestar flança a caixa de Credito Mobi
 
 O Governador do Estado da Paralba, Faço saber que o Poder legislativo decreta e eu sanciono a se - guinte lei:
 
-**Art. 18** - Fica o Poder Executivo autorizado a prestar fiança á Caixa de Crédito Mobiliário da Paraíba, er1- ada pela lei n° 780, de 5 de Setembro de 1952, em garantia de contrato de abertura de crédito a ser celebrado com o Banco do Brasil S/A, Carteira de Crédito Agrícula e Industrial, fazendo se expressa renúncia aos favores do art. 1.503, do Código Bras1 leiro.
+**Art. 1º** - Fica o Poder Executivo autorizado a prestar fiança á Caixa de Crédito Mobiliário da Paraíba, er1- ada pela lei n° 780, de 5 de Setembro de 1952, em garantia de contrato de abertura de crédito a ser celebrado com o Banco do Brasil S/A, Carteira de Crédito Agrícula e Industrial, fazendo se expressa renúncia aos favores do art. 1.503, do Código Bras1 leiro.
 
 Art. 2ª - Revogam-se as disposições em contrario. Palácio do Governo do Estado da Paraiba, em João Pessoa, 8 de Julho de 1953; 65ª da Proclamação da Republ1- ca. Yan tamands as ling
 

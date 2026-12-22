@@ -21,13 +21,13 @@ LEI N.° 45:00 , de 01 de de 1983. setembro Dispõe sobre terras públicas e par
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei: CAPITULO I DAS DISPOSIÇOES PRELIMINARES
 
-**Art. 10** - Esta Lei regula as terras públicas e parti culares, disciplina sua ocupação e dã outras providências.
+**Art. 1º** - Esta Lei regula as terras públicas e parti culares, disciplina sua ocupação e dã outras providências.
 
-**Art. 20** - A Fundação de Colonização e Desenvolvimento Agrario do Estado da Parałba - FUNDAP, órgão estadual criado pela
+**Art. 2º** - A Fundação de Colonização e Desenvolvimento Agrario do Estado da Parałba - FUNDAP, órgão estadual criado pela
 
 Lei no 4.311 de 30 de novembro de 1981, fica investida dos poderes ' de representação do Estado, para fins de execução da política agrã- ria. CAPITULO II DAS TERRAS POBLICAS E DAS RESERVADAS
 
-**Art. 30** - Integram o patrimônio do Estado da Paraíba as. terras:
+**Art. 3º** - Integram o patrimônio do Estado da Paraíba as. terras:
 
 PUBLICAD HO D. OFICIAL DESTA DATA Em 03/ 09 / 1983
 

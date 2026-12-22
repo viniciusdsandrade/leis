@@ -19,8 +19,8 @@ GOVERNO DA PARAÍBA de 1956 LEl N.1.501, de 18 de agosto Autoriza o Poder Execut
 
 O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 18** - E o Foder Executivo autorizado a subs crever o aunento de capital do Banto do Estado da Paraíba S/A,ra importância de @ 10.000.000,00 (dez nilhões de cruzeiros), abrin do, para isso, à Secretaria des Finanças, o crédito especial de i: ual importârcia, com a vigê cin de dois exercícios.
+**Art. 1º** - E o Foder Executivo autorizado a subs crever o aunento de capital do Banto do Estado da Paraíba S/A,ra importância de @ 10.000.000,00 (dez nilhões de cruzeiros), abrin do, para isso, à Secretaria des Finanças, o crédito especial de i: ual importârcia, com a vigê cin de dois exercícios.
 
-**Art. 20** - Revogam-se as disposições em contrá rio. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 18 de agosto de 1956, 630 da Proclamação da República. Farto Mus Suani naulta ludi
+**Art. 2º** - Revogam-se as disposições em contrá rio. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 18 de agosto de 1956, 630 da Proclamação da República. Farto Mus Suani naulta ludi
 
 PUBLICADA NO DIARIO OFICIAL DE 3-AGOSTO-1956. GABINETE CIVIL, 3-AGOSTO-1956. (SECRETARIO DO GOVERNOS)

@@ -21,8 +21,8 @@ LEI N. 1.609, de 20 de de 1956 novembro Reconhece de vtilidade pu bliga a Escola
 
 O Governador do Estado da Paraíba: Faço seber que o Poder Lorisletivo decreta e eu sarciono a seguinte Lei:
 
-**Art. 18** - Fica reconhecide de utilidade públi en a Escola de Comércio "Dr. Corálio Soaros", de cidado de Sané.
+**Art. 1º** - Fica reconhecide de utilidade públi en a Escola de Comércio "Dr. Corálio Soaros", de cidado de Sané.
 
-**Art. 28** - Este Lei entrará en viror no datode sua publicacão, revoradas as disposições em contrário. Palácio do Govêrno do Estrdo da Faraíba, em João Pesson, 20 de novembro de 1956, 688 de Froclamação da Renública. Daria titiro
+**Art. 2º** - Este Lei entrará en viror no datode sua publicacão, revoradas as disposições em contrário. Palácio do Govêrno do Estrdo da Faraíba, em João Pesson, 20 de novembro de 1956, 688 de Froclamação da Renública. Daria titiro
 
 PUBLICADA NO DIARIO OFICIAL DE 27-NOVEMBRO-1956. GABINETE CIVIL, 27-NUVELBRO-1956.

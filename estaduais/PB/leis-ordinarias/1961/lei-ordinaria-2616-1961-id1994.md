@@ -21,7 +21,7 @@ LEI N. 2.616 de 12 de Dezembro Cria o Menicípio de Santa Helena e dá outro pro
 
 O Governador do Estado da Paralba: Paço saber que o Poder Degislativo decreta e eu sanci ono a seguinte bei:
 
-**Art. 19** - É criado o município de Santa Helena, com séde na vila do mesmo nome, elevado à categoria de cidude.
+**Art. 1º** - É criado o município de Santa Helena, com séde na vila do mesmo nome, elevado à categoria de cidude.
 
 **Art. 2°** - Os limites do município ora criado serão os mesmos do atual distrito, constantes da atual lei que fixa a Divi são idministrativa do Estado. Art #3e - As eleições para Prefeito, Vice-Prefeito e tereadores realigame-ão em data designada pelo Tribunal Regional Feitoral, observado o disposto no art. 17, da Lei nº 321, de 8 de janeiro de 1949. irt. 4 - Fica extinto o Subcomissariado de Polic i a do entigo distrito de Santa Helena e criado, em seu lugar, o Co - missariado de Polícia do município de igual denominação, com os seus respectivos suplentes, nu forma estabelecida pela Tei estadu al em Vicos. Eta - ~ Para fazer face ds despesas decorrentes de execução da presente Lei, fica desde logo, o Podor Ixecutivo auto fizado - aber un crédito especial nté a importância de a ...... 150.0 0,00 (ockto e cinquenta mil cruzeiros).
 

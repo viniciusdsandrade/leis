@@ -21,8 +21,8 @@ LEI N° 3.714 , de 26 de de 19 73 junho Concede o título de cidadão benemérit
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 18** - Fica concedido o título de cidadão benemé rito ao Médico João Toscano Gonçalves de Medeiros.
+**Art. 1º** - Fica concedido o título de cidadão benemé rito ao Médico João Toscano Gonçalves de Medeiros.
 
-**Art. 22** - Esta Lei entrard em vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Governo do Estado da Paraíba, em João Pessoa, 26 de junho de 1973; 858 da Proclamação da República. вила
+**Art. 2º** - Esta Lei entrard em vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Governo do Estado da Paraíba, em João Pessoa, 26 de junho de 1973; 858 da Proclamação da República. вила
 
 PUBLICADO NO D. OFICIAL DESTA DATA Em 101\_ 07/1273 Almercia

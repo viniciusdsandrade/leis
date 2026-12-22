@@ -27,7 +27,7 @@ Lei n° 544, de 28 de dezem bro de 1993, que criou o Mu nicípio de Alto Paraís
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA, faço saber quea Assembléia Legislativa decreta e eu sanciono a seguinte Lei:
 
-**Art. 10** - O Art. 2º da Lei n° 375, de 13 de fevereiro de 1992, alterada pela Lei nº 544, de 28 de dezembro de 1993, passa a ter a seguinte redação: "Art. 29 - O Município de Alto Paraíso, tem seus limites assim definidos: partindo do cruzamento da BR-364 com a Linha C-77-A, segue pela Linha C-77-A, até o Rio Mas sangana; sobe o Rio Massangana até a Linha C-72-A, segue a Linha
+**Art. 1º** - O Art. 2º da Lei n° 375, de 13 de fevereiro de 1992, alterada pela Lei nº 544, de 28 de dezembro de 1993, passa a ter a seguinte redação: "Art. 29 - O Município de Alto Paraíso, tem seus limites assim definidos: partindo do cruzamento da BR-364 com a Linha C-77-A, segue pela Linha C-77-A, até o Rio Mas sangana; sobe o Rio Massangana até a Linha C-72-A, segue a Linha
 
 C-72-A, até o Travessão B-O; segue o Travessão B-O, até a Linha
 

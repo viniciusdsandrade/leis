@@ -19,6 +19,6 @@ ISTADO DA PARAIBA ASSEMBLEIA LEGISLATIVA João Pessoa, Po. IEI N$ 1.520, DE 5 DE
 
 O Presidente da Assembléia faz saber que o Poder Legis lativo do Estado decreta e promulga a seguinte Leis
 
-**Art. 18** - Fica o Chefe do Executivo autorizado a cones der uma pensão mensal de (] 600,00 (seiscentos cruzeiros) a Joaqui- na Maria da Conceição, viúva do ex-sargento da Polícia M1l1tar de Estado, Severino José Batista.
+**Art. 1º** - Fica o Chefe do Executivo autorizado a cones der uma pensão mensal de (] 600,00 (seiscentos cruzeiros) a Joaqui- na Maria da Conceição, viúva do ex-sargento da Polícia M1l1tar de Estado, Severino José Batista.
 
-**Art. 28** - Fica aberto o crédito especial de @ •....•• 3.000,00 (três mi1 cruzeiros) para ocorrer às despesas da presente Ie1, a qual entrará em vigor no dia 10 de Agosto do corrente ano, revogadas as disposições em contrário. Paço da Assembléia Legislativa do Estado da Paraíba, 5 de Setembro de 1956. Anana, e? PRESIDENTE semi Sua banant. 18 SECRETÁRIO duas kuen 2g SECRETÁRIO
+**Art. 2º** - Fica aberto o crédito especial de @ •....•• 3.000,00 (três mi1 cruzeiros) para ocorrer às despesas da presente Ie1, a qual entrará em vigor no dia 10 de Agosto do corrente ano, revogadas as disposições em contrário. Paço da Assembléia Legislativa do Estado da Paraíba, 5 de Setembro de 1956. Anana, e? PRESIDENTE semi Sua banant. 18 SECRETÁRIO duas kuen 2g SECRETÁRIO

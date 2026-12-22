@@ -21,7 +21,7 @@ LEI N. 3.118 Dezembro , de 10 de de 1963. Cria o distrito de Barra de Mamanguape
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei :
 
-**Art. 18** - É criado no município de Rio Tinto o dig trito denominado Barra de Mamanguape, com séde no povoado de 1. - gual nome, que fica elevado à categoria de vila, cujos limites são os seguintes:
+**Art. 1º** - É criado no município de Rio Tinto o dig trito denominado Barra de Mamanguape, com séde no povoado de 1. - gual nome, que fica elevado à categoria de vila, cujos limites são os seguintes:
 
 a) - A LESTE, a começar na foz do rio Mamanguape , segue rumo sul pelo Oceano Atlântico, até a foz do rio Miriri;
 
@@ -31,7 +31,7 @@ c) - A OESTE, partindo das nascentes do riacho Tatú-Peba, segue em linha reta a
 
 d) - A NORTE, a começar na foz do rio Mamanguape , (margem esquerda), segue rio acima até a foz do riacho Tavares, já referido.
 
-**Art. 20** - E criado um Cartório do Registro Civil de
+**Art. 2º** - E criado um Cartório do Registro Civil de
 
 OFICIAL PUBLIC 1068 Em : 12 REPem 19-12-63
 

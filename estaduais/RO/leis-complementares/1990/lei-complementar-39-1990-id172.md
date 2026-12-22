@@ -27,17 +27,17 @@ Lei Complementar, TITULO
 
 CAPÍTULO ÚNICO DAS DISPOSIÇOES PRELIMINARES
 
-**Art. 10** - Esta Lei Complementar institui o regime jurídico dos Funcionários Públicos Civis do Estado, das Au tarquias e Fundações Estaduais.
+**Art. 1º** - Esta Lei Complementar institui o regime jurídico dos Funcionários Públicos Civis do Estado, das Au tarquias e Fundações Estaduais.
 
 **Art. 2°** - As disposições desta Lei Comple mentar são aplicáveis, no que couber, aos funcionários da Assembléia Legislativa, do Tribunal de Justiça, do Tribunal de Contas e do Mi nistério Público do Estado de Rondônia.
 
-**Art. 30** - Funcionário Público, para os fins desta Lei Complementar, é a pessoa legalmente investida em cargo pú blico, de provimento efetivo ou em comissão. Párágrafo único - Os cargos públicos de pro vimento efetivo serão agrupados em quadros e sua criação obedecerá ao plano de carreira fundamentados nos princípios da qualificação profissional e desempenho conforme as diretrizes estabelecidas em
+**Art. 3º** - Funcionário Público, para os fins desta Lei Complementar, é a pessoa legalmente investida em cargo pú blico, de provimento efetivo ou em comissão. Párágrafo único - Os cargos públicos de pro vimento efetivo serão agrupados em quadros e sua criação obedecerá ao plano de carreira fundamentados nos princípios da qualificação profissional e desempenho conforme as diretrizes estabelecidas em
 
 Lei Complementar de modo a assegurar ao Funcionário Público o seu desenvolvimento profissional na carreira.
 
 02 .
 
-**Art. 40** - Os cargos públicos, criados por lei, terão denominação própria, número certo e serão pagos pelos co fres públicos para provimento em caráter efetivo ou em comissão.
+**Art. 4º** - Os cargos públicos, criados por lei, terão denominação própria, número certo e serão pagos pelos co fres públicos para provimento em caráter efetivo ou em comissão.
 
 **§ 10** - Cargo, como posto de trabalho, é conjunto de atribuições, deveres e responsabilidades, compatíveis com a estrutura organizacional, cometida a um funcionario.
 
@@ -45,7 +45,7 @@ Lei Complementar de modo a assegurar ao Funcionário Público o seu desenvolvime
 
 **Art. 5º** - Os cargos públicos são acessíveis aos brasileiros que preencham os requisitos estabelecidos em lei.
 
-**Art. 60** - É vedado ao funcionário atribui ções diferentes das do cargo de sua carreira, cargo em comissão ou função de diração, chefia, assessoramento ou assistência, bem como é proibida a prestação de serviços gratuitos.
+**Art. 6º** - É vedado ao funcionário atribui ções diferentes das do cargo de sua carreira, cargo em comissão ou função de diração, chefia, assessoramento ou assistência, bem como é proibida a prestação de serviços gratuitos.
 
 **Parágrafo único** - Não se incluem nas proibi ções a que se refere este artigo, o desempenho de funções transitó rias, o desempenho de função de dirigente sindical, de natureza es pecial de estudos ou projetos de interesse público.
 
@@ -57,7 +57,7 @@ RONDÔNIA GOVERNO DO ESTADO DE 03.
 
 Seção Das Disposições Preliminares estabelecidos
 
-**Art. 80** - São requisitos para ingresso no serviço público do Estado:
+**Art. 8º** - São requisitos para ingresso no serviço público do Estado:
 
 I - nacionalidade brasileira;
 
@@ -77,7 +77,7 @@ VIII - outros estabelecidos por lei.
 
 **Parágrafo único** - À pessoa deficiente é assegurado o direito de canditar-se ao ingresso no serviço público para o exercício de cargos cujas atribuições sejam compatíveis com a deficiência de que e portadora, para as quais serão reservadas até 20% (vinte por cento) das vagas oferecidas no concurso público.
 
-**Art. 99** - O provimento de cargos públi cos dar-se-á mediante ato dos respectivos responsáveis pelos Pode res do Estado, no que lhe competir.
+**Art. 9º** - O provimento de cargos públi cos dar-se-á mediante ato dos respectivos responsáveis pelos Pode res do Estado, no que lhe competir.
 
 **Art. 10** - Os cargos públicos serão provi dos por :
 

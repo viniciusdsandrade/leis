@@ -43,16 +43,16 @@ e) processar a prestação de contas dos interventores nos municípios, prevista
 
 f) promover, em colaboração com as autoridades estaduais e municipais, congressos destinados ao exame e discussão dos problemas gerais dos govêrnos dos municípios, assim como a reunião dos Prefeitos de regiões onde haja problemas administrativos de interêsse regional a resolver, exa minando-os em comum, para o encontro da solução técnica adequada.
 
-**Art. 32** - Fica criado no Quadro Único do Estado um cargo de Diretor do Serviço de Assistência aos Municípios, padrão N, de provimento em comissão.
+**Art. 3º** - Fica criado no Quadro Único do Estado um cargo de Diretor do Serviço de Assistência aos Municípios, padrão N, de provimento em comissão.
 
-**Art. 42** - A lotação do pessoal necessario à execução dos trabalhos afétos ao Serviço de Assistência aos Municípios será integrada por funcionários e extranumerários aproveitados das Secretarias e outros serviços estaduais.
+**Art. 4º** - A lotação do pessoal necessario à execução dos trabalhos afétos ao Serviço de Assistência aos Municípios será integrada por funcionários e extranumerários aproveitados das Secretarias e outros serviços estaduais.
 
-**Art. 50** - O Departamento de Obras Públicas, o Departamento do Serviço Público e a Contadoria Geral prestarão colaboração ao Serviço de Assistência aos Municipios, nos assuntos das suas especialidades.
+**Art. 5º** - O Departamento de Obras Públicas, o Departamento do Serviço Público e a Contadoria Geral prestarão colaboração ao Serviço de Assistência aos Municipios, nos assuntos das suas especialidades.
 
-**Art. 62** - Fica o Governador do Estado auto rizado a abrir o crédito necessário à instalação e funcionamento do Serviço de Assistência aos Municípios no corrente a no •
+**Art. 6º** - Fica o Governador do Estado auto rizado a abrir o crédito necessário à instalação e funcionamento do Serviço de Assistência aos Municípios no corrente a no •
 
 **Art. 7º** - O Poder Executivo organizara Regimento do Serviço de Assistência aos Municípios.
 
-**Art. 82** - Esta Lei entrara em vigôr na data de sua publicação.
+**Art. 8º** - Esta Lei entrara em vigôr na data de sua publicação.
 
-**Art. 99** - Revogam-se as disposições em con trário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 8 de fevereiro de 1951, 630 da Proclamação da Republica. Лог
+**Art. 9º** - Revogam-se as disposições em con trário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 8 de fevereiro de 1951, 630 da Proclamação da Republica. Лог

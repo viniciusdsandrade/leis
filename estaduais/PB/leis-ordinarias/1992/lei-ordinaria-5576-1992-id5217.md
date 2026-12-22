@@ -33,14 +33,14 @@ b) a implantação e administração do Polo Pesqueiro de Cabedelo;
 
 c) a atuação como instrumento de indução, apoio e prom oção de inve stim ento s no Esta do, medi ante a execução de atividades de incorporação, administração de bens, parti cipação societá ria em empresas, planejamento e implantação de projetos estruturadores e outras ações correlatas".
 
-Art. 2Q - Fica revogado o § 2Q, do art. 5Q da Lei acima referida, transformado em parágrafo único o seu § lQ.
+Art. 2º - Fica revogado o § 2Q, do art. 5Q da Lei acima referida, transformado em parágrafo único o seu § lQ.
 
 llm.ICADO NO D. OFICIAL DESTA DATA a.\_/f\_\_J. tJ~ TE CIvIL OOOOi7Utl)Mlll()
 
 -2-
 
-Art. 3Q - Fica o Poder Executivo autorizado a abrir, no corrente exercício, crédito especial no orçamento da Secretaria da Industria, Comércio, Turismo, Ciência e Tecnologia,atê o limite de Cr$ 100.000.000,00 (cem milhões de cruzeiros), para ocorrer as despesas iniciais de implantação e operacionalização da Companhia.
+Art. 3º - Fica o Poder Executivo autorizado a abrir, no corrente exercício, crédito especial no orçamento da Secretaria da Industria, Comércio, Turismo, Ciência e Tecnologia,atê o limite de Cr$ 100.000.000,00 (cem milhões de cruzeiros), para ocorrer as despesas iniciais de implantação e operacionalização da Companhia.
 
-Art. 4Q - Esta Lei entra em vigor na data de sua publicação, revogadas às disposições em contrário.
+Art. 4º - Esta Lei entra em vigor na data de sua publicação, revogadas às disposições em contrário.
 
 PALÃCIO DO GOVERNO DO ESTADO DA PARA!BA, em João Pessoa, 15 de maio de 19921 104Q da Proclamação da República.

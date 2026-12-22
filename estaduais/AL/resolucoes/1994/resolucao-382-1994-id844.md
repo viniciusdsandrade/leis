@@ -25,9 +25,9 @@ O Presidente da ASSEMBLÉIA LEGISLATIVA faz saber que o Poder Legislativo decret
 
 **Art. 1º** - A Secretaria da Assembléia Legislativa do Estado de Alagoas exercerá suas funções com pessoal integrante do Quadro Permanente e do Quadro Especial, com cargos de mesma nomenclatura e vencimentos iguais, e da Procuradoria Jurídica.
 
-**Art. 29** - O Quadro Permanente é composto de cargos isolados e de carreira, com nomenclatura e quantitativos do Anexo I esta Resolução que a integrará e será publicado com a relação nomi nal de seus ocupantes.
+**Art. 2º** - O Quadro Permanente é composto de cargos isolados e de carreira, com nomenclatura e quantitativos do Anexo I esta Resolução que a integrará e será publicado com a relação nomi nal de seus ocupantes.
 
-**Art. 32** - O Quadro Especial será integrado pelos atuais fun cionários não enquadrados no Quadro Permanente e seus cargos são extintos quando vagarem.
+**Art. 3º** - O Quadro Especial será integrado pelos atuais fun cionários não enquadrados no Quadro Permanente e seus cargos são extintos quando vagarem.
 
 **Art. 4º** - Os ocupantes dos Quadros Permanente e Especial gozarão de todos os direitos e garantias constitucionais e legais que são comuns aos integrantes de ambos os Quadros, em especial ven cimentos e vantagens.
 

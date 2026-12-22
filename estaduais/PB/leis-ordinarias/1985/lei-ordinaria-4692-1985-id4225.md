@@ -23,6 +23,6 @@ O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e
 
 **Art. 1º** - Fica reconhecida de Utilidade Pública sociedade, O CAPITULO JOÃO PESSOA DA ORDEM DeMOLAY, com foro e sede em João Pessoa - Paraíba.
 
-**Art. 29** - Esta Lei entrará em vigor na data de sua publicação revogando-se as disposições em contrário. PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em • João Pessoa, 24 de abrilde 1985; 97º da Proclamação da República. José Carlos da Silva Júnior GOVERNADOR EM EXERCICIO Severino Judivan Cabral de Souza Secretário do Interior e Justiça
+**Art. 2º** - Esta Lei entrará em vigor na data de sua publicação revogando-se as disposições em contrário. PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em • João Pessoa, 24 de abrilde 1985; 97º da Proclamação da República. José Carlos da Silva Júnior GOVERNADOR EM EXERCICIO Severino Judivan Cabral de Souza Secretário do Interior e Justiça
 
 PUBLICADO NO D. OFICIAL DESTA DATA Em 2//\_ 05 / 1985-

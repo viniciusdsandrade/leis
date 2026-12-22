@@ -21,7 +21,7 @@ LEI N. 90 de 25 de Concede, licença pre mio aos funcionarios publi cos civis e 
 
 O Governador do Estado da Paraíba; Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte lei:
 
-**Art. 18** - 40 funcionário público civil e mil1 tar, que durante o período de dez (10) anos consecutivos , não se afastar do exercício de suas funções, é assegura do o direito è licença especial de seis (6) meses, por decê - nio e com os vencimentos integrais.
+**Art. 1º** - 40 funcionário público civil e mil1 tar, que durante o período de dez (10) anos consecutivos , não se afastar do exercício de suas funções, é assegura do o direito è licença especial de seis (6) meses, por decê - nio e com os vencimentos integrais.
 
 **Parágrafo único** - Para os fins previstos nêste artigo, não se lhe deduzirá o afastamento do exercício das funções:
 
@@ -37,7 +37,7 @@ Publicado no dia 28 de agosto de 1948 no DIARIO OFICIAL do Estado. secretaria do
 
 - 2 - ra na contagem do tempo para efeito de promoção, aposenta doria, reforma ou gratificação adicional.
 
-**Art. 38** - O calculo do tempo de efetivo serviço que assegura o direito a licença especial será feito por um ou mais decênios completos; interrompe-se cada pe ríodo de dez (10) anos, sempre que se der o afastamento , salvo nos casos a que se refere o paragrafo unico.
+**Art. 3º** - O calculo do tempo de efetivo serviço que assegura o direito a licença especial será feito por um ou mais decênios completos; interrompe-se cada pe ríodo de dez (10) anos, sempre que se der o afastamento , salvo nos casos a que se refere o paragrafo unico.
 
 **Art. 4°** - As licenças especiais, poderão ser gozadas em parcelas de três (3) meses por ano civil, respectivamente.
 

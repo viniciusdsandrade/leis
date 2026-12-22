@@ -21,6 +21,6 @@ LEI N.° 3.811 , de 14 de de 19 75 novembro Reconhece de Utilidade Públi ca e d
 
 O GOVERNADOR DO ESTADO DA PARAIBA I Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 18** - Fica reconhecida de Utilidade Públi ca a "Associação dos Cronistas Esportivos da Paraíba-ACEP".
+**Art. 1º** - Fica reconhecida de Utilidade Públi ca a "Associação dos Cronistas Esportivos da Paraíba-ACEP".
 
-**Art. 29** - Esta Lei entrará em vigor na data da sua publicação, ficando revogadas as disposições em contrário. Palácio do Governo do Estado da Paraíba, em novembro de 1975; 87º da Proclamação da Re João Pessoa, 14 de pública. O Zelare d
+**Art. 2º** - Esta Lei entrará em vigor na data da sua publicação, ficando revogadas as disposições em contrário. Palácio do Governo do Estado da Paraíba, em novembro de 1975; 87º da Proclamação da Re João Pessoa, 14 de pública. O Zelare d

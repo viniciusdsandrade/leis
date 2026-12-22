@@ -13,13 +13,15 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 479, de 26 de maio de 1993
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 LEI NQ 479 , DE 26 DE MAIO DE 1993.
 
 Altera dispositivos da Lei nQ 427, de 21 de julho de 1992.
 
 0 GOVERNADOR DO ESTADO DE RONDÔNIA, faço saber que a Assembléia Legislativa decreta e eu sanciono a se guinte Lei:
 
-Art. 1Q - Os dispositivos da Lei nQ 427, de 21 de julho de 1992, que dispõe sobre o Regime Simplificado relativo ao Imposto sobre Circulação de Mercadorias e Serviços, aplicável ãs microempresas e às empresas de pequeno porte,abai\_ xo enumerados, passam a vigorar com as seguintes alterações:
+Art. 1º - Os dispositivos da Lei nQ 427, de 21 de julho de 1992, que dispõe sobre o Regime Simplificado relativo ao Imposto sobre Circulação de Mercadorias e Serviços, aplicável ãs microempresas e às empresas de pequeno porte,abai\_ xo enumerados, passam a vigorar com as seguintes alterações:
 
 "Art. 1Q - 0 contribuinte do Imposto so bre Circulação de Mercadorias e Serviços-ICMS, pessoa física ou jurídica, para os efeitos desta Lei, considera-se:
 
@@ -63,7 +65,7 @@ Pequeno Porte 5 acima de 4000 até 5000 35,0
 
 **Art. 2°** - Esta Lei entra em vigor na da ta de sua publicação.
 
-Art. 3Q -Revogam-se as disposições em contrário
+Art. 3º -Revogam-se as disposições em contrário
 
 Palácio do Governo do Estado de Rondo
 

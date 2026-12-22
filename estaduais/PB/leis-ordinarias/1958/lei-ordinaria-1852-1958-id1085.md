@@ -21,10 +21,10 @@ LEI N. 1.852, de 10 de Setembro de 19 1958 Autoriza o Governo do Esta do a conce
 
 O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta e eu sancio no a seguinte Lei:
 
-**Art. 12** - Fica o Govêrno do Estado autorizado a conceder a D. Maria Arantes de Freitas, viúva de Vicente Gones da Sil va, ex-cabo reformado da Polícia Militar do Estado, a pensão men sal de @ 700,00 (setecentos cruzeiros).
+**Art. 1º** - Fica o Govêrno do Estado autorizado a conceder a D. Maria Arantes de Freitas, viúva de Vicente Gones da Sil va, ex-cabo reformado da Polícia Militar do Estado, a pensão men sal de @ 700,00 (setecentos cruzeiros).
 
-**Art. 29** - A despesa decorrente da presente Lei correra por conta da dotação propria, consignada no Orçamento do Estado.
+**Art. 2º** - A despesa decorrente da presente Lei correra por conta da dotação propria, consignada no Orçamento do Estado.
 
-**Art. 32** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 10 de Setembro de 1958; 70º da Proclamação da República. Tecia aran
+**Art. 3º** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 10 de Setembro de 1958; 70º da Proclamação da República. Tecia aran
 
 300 mU 1:0

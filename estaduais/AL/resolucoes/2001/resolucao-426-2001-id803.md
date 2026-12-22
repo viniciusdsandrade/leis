@@ -21,8 +21,8 @@ DISPOE SOBRE A CASSAÇÃO DE MEDALHA DE MÉRITO " TAVARES BASTOS".
 
 O Presidente da ASSEMBLÉIA LEGISLATIVA faz saber que o Poder Legisla decreta e promulga a seguinte resolução:
 
-**Art. 19** - Fica cassada a Medalha de Mérito "Tavares Basto concedida ao Procurador de Justiça Sérgio Rocha Cavalcante Jucá por esta Assembléia Legislativa.
+**Art. 1º** - Fica cassada a Medalha de Mérito "Tavares Basto concedida ao Procurador de Justiça Sérgio Rocha Cavalcante Jucá por esta Assembléia Legislativa.
 
-**Art. 29** - E determinado a Direção Geral deste Poder , can lar o registro da mesma, informando ao ex-agraciado para que d não mais faça uso.
+**Art. 2º** - E determinado a Direção Geral deste Poder , can lar o registro da mesma, informando ao ex-agraciado para que d não mais faça uso.
 
-**Art. 39** - Esta Resolução entrará em vigor na data de sua blicação, ficando revogada a Resolução no 397 de 14 de novembro 1995. SALA DAS SESSOES DA ASSEMBLEIA LEGISLATIVA DO ESTADO DE A GOAS, em Maceió, 27 de junho de 2001. LESTOVERQUE ANTONIO PRÈSIDENTE PUBLICADO NA SECRETARIA DA ASSEMBLÉIA LEGISLATIVA DO EST DE ALAGOAS, em Maceió, 27 de junho de 2001. DUARTE DIRETOR GERAL
+**Art. 3º** - Esta Resolução entrará em vigor na data de sua blicação, ficando revogada a Resolução no 397 de 14 de novembro 1995. SALA DAS SESSOES DA ASSEMBLEIA LEGISLATIVA DO ESTADO DE A GOAS, em Maceió, 27 de junho de 2001. LESTOVERQUE ANTONIO PRÈSIDENTE PUBLICADO NA SECRETARIA DA ASSEMBLÉIA LEGISLATIVA DO EST DE ALAGOAS, em Maceió, 27 de junho de 2001. DUARTE DIRETOR GERAL

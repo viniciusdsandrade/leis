@@ -21,8 +21,8 @@ LEI N.° 4.559 de 19 83 Dezembro Reconhece de utilidade pu blica o Núcleo de In
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-Art. 1Q - Fica reconhecido de utilidade publica Núcleo de Integração Rural do Distrito de Várzea da Ema, do municipio de Santa Helena.
+Art. 1º - Fica reconhecido de utilidade publica Núcleo de Integração Rural do Distrito de Várzea da Ema, do municipio de Santa Helena.
 
-**Art. 20** - Esta Lei entrara em vigor na data de sua publicação, revogadas as disposições em contrário. PALACIO DO GOVERNO DO ESTADO DA PARAIBA, em João de 1983; 959 da Proclamação da República. Pessoa, 05 de Dezembro Luiz Silvio Ramalho Secretário do Interior e Justiça
+**Art. 2º** - Esta Lei entrara em vigor na data de sua publicação, revogadas as disposições em contrário. PALACIO DO GOVERNO DO ESTADO DA PARAIBA, em João de 1983; 959 da Proclamação da República. Pessoa, 05 de Dezembro Luiz Silvio Ramalho Secretário do Interior e Justiça
 
 PURLICADO NO D. OFICIAL DESTA DATA Era 07/ 12/ 79.23 Sturedes

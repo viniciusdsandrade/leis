@@ -23,7 +23,7 @@ O GOVERNADOR DO ESTADO DA PARAIBA! Faço saber que o Poder Legislativo decreta e
 
 #### CAPÍTULO I DAS GARANTIAS
 
-**Art. 19** - Os membros do Poder Judiciário, ressalvadas as restrições constitucionais, gozarão das garantias seguintes:
+**Art. 1º** - Os membros do Poder Judiciário, ressalvadas as restrições constitucionais, gozarão das garantias seguintes:
 
 I - Vitaliciedade;
 
@@ -43,7 +43,7 @@ Parágrafo Único - issas garantias, invioláveis por leis ordinárias, só pode
 
 2 - CAPITULO III DAS VANTAGENS
 
-**Art. 42** - Os desembargadores e juízes terão di reito a adicionais de 5% (cinco por cento) dos seus vencimen - tos básicos, por quinquênio de serviço público prestado, até o limite de 07 (sete) quinquênios.
+**Art. 4º** - Os desembargadores e juízes terão di reito a adicionais de 5% (cinco por cento) dos seus vencimen - tos básicos, por quinquênio de serviço público prestado, até o limite de 07 (sete) quinquênios.
 
 Parágrafo Único - O adicional de permanencia de que trata o art. 19, da lei n° 1.074, de 12 de novembro de 1954, modificado pela Lei nº 2.650, de 20 de novembro de 1961, somente será incorporado aos proventos se o magistrado permane cer em atividade durante 05 (cinco) anos, no mínimo, após atin gir o limite legal para a aposentadoria facultativa, ressalvado o direito adquirido.
 
@@ -71,9 +71,9 @@ Parágrafo Único - Os Juízes Corregedores, quando em viagem, receberão diári
 
 **§29** - Não poderá haver, em qualquer hipótese, a cumulação de representação.
 
-**Art. 82** - Os Juízes de inferior instância, quando convocados para o fribunal de Justiça, com jurisdição plena, por período igual ou superior a 30 (trinta) dias, perceberão a diferença entre os seus vencimentos e os de desembargador.
+**Art. 8º** - Os Juízes de inferior instância, quando convocados para o fribunal de Justiça, com jurisdição plena, por período igual ou superior a 30 (trinta) dias, perceberão a diferença entre os seus vencimentos e os de desembargador.
 
-**Art. 92** - Na primeira instância, quando chamado à substituição cumulativa, o Juiz perceberá uma gratificação por serviços extraordinários, correspondente à metade dos seus venci mentos básicos, desde que comprove o exercício, pelo menos por 30 (trinta) dias, na conformidade do disposto na Organização Judiciária do Estado.
+**Art. 9º** - Na primeira instância, quando chamado à substituição cumulativa, o Juiz perceberá uma gratificação por serviços extraordinários, correspondente à metade dos seus venci mentos básicos, desde que comprove o exercício, pelo menos por 30 (trinta) dias, na conformidade do disposto na Organização Judiciária do Estado.
 
 Parágrafo Único - Se a substituição for por prazo inferior ao estipulado neste artigo, o juíz substituto fará jus, apenas, a diárias, na base de 1/30' (um trinta avos) dos ven cimentos do substituído, quando tiver de transportar-se para outra comarca, mediante a comprovação exigida pela Organização Judiciária do Estado.
 

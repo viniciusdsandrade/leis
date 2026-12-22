@@ -19,7 +19,7 @@ GOVÊRNO DA PARAIBA de 1961 LEl N. 2.629 de 18 de dezembro Cria o Ginásio Estad
 
 O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 18** - Fica, neste Estado, criado o Ginásio Estadu al de Souza, situado na cidade do mesmo nome.
+**Art. 1º** - Fica, neste Estado, criado o Ginásio Estadu al de Souza, situado na cidade do mesmo nome.
 
 **Art. 2º** - Fica autorizado o Govêrno do Estado a construir o edifício para a sua instalação.
 
@@ -27,7 +27,7 @@ O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta 
 
 Art. 3e - O Govêrno do Estado providenciará os meios ne cessários a que o educandário entre em pleno funcionamento,... (VE TADO).
 
-**Art. 49** - Ficam criados vinte (20) cargos de Catedrático, Padrão "O", nomeados sob o regime da Lei nº 1.376, de 12 de dezembro de 1955, e correspondentes às diversas cadeiras, devendo tais- nomeações serem feitas à medida que as mesmas funcionem.
+**Art. 4º** - Ficam criados vinte (20) cargos de Catedrático, Padrão "O", nomeados sob o regime da Lei nº 1.376, de 12 de dezembro de 1955, e correspondentes às diversas cadeiras, devendo tais- nomeações serem feitas à medida que as mesmas funcionem.
 
 **§ 19** - Para o ato da nomeação, serão exigidos dos candidatos os requesitos da Lei orgânica do Ensino Secundário e legisla ção complementar.
 
@@ -39,17 +39,17 @@ PUBLICADO NO DO. in f71 2
 
 **§ 32** - Pode o Govêrno do Estado, tratando-se de turmas suplementares, contratar professores... (VETADO).
 
-**Art. 58** - O corpo administrativo compor-ge-á de um Diretor, cargo em comissão, Padrão "T", de um Secretário, Padrão "P" e de um Bibliotecário Arquivista, Padrão "M", cargos 1sola - dos de provimento efetivo.
+**Art. 5º** - O corpo administrativo compor-ge-á de um Diretor, cargo em comissão, Padrão "T", de um Secretário, Padrão "P" e de um Bibliotecário Arquivista, Padrão "M", cargos 1sola - dos de provimento efetivo.
 
 **§ 1º** - As nomeações em caráter interino dependerão das condições específicas dos candidatos.
 
 **§ 28** - Demais funcionários imprescindíveis, serão apro veitados dos Quadros do Funcionalismo Público Estadual.
 
-**Art. 68** - O Ginásio Estadual de Souza, será inteiramen te gratuito, não sendo permitida a cobrança de taxas.
+**Art. 6º** - O Ginásio Estadual de Souza, será inteiramen te gratuito, não sendo permitida a cobrança de taxas.
 
-**Art. 72** - Está o Govêrno do Estado autorizado a abrir- o crédito especial até a importância de Cr 30.000.000,00 (trinta. milhões de cruzeiros) necessários às despesas decorrentes da exe cução da presente Lei, e relativas à construção e manutenção.
+**Art. 7º** - Está o Govêrno do Estado autorizado a abrir- o crédito especial até a importância de Cr 30.000.000,00 (trinta. milhões de cruzeiros) necessários às despesas decorrentes da exe cução da presente Lei, e relativas à construção e manutenção.
 
-**Art. 82** - Para melhor alcançar o objetivo contido na presente Lei, o Govêrno do Estado poderá assinar acôrdos e convê nios com Repartições Públicas Federais e Municipais, com autar - quias, ou com entidades privadas, mas, principalmente, com a Diretoria do Ensino Secundário e com Instituto Nacional de Estudos Pedagógicos.
+**Art. 8º** - Para melhor alcançar o objetivo contido na presente Lei, o Govêrno do Estado poderá assinar acôrdos e convê nios com Repartições Públicas Federais e Municipais, com autar - quias, ou com entidades privadas, mas, principalmente, com a Diretoria do Ensino Secundário e com Instituto Nacional de Estudos Pedagógicos.
 
 **Art. 9º** - Funcionarão anexos ao Ginásio Estadual de Souza, cursos prinários e de admissão, permanentes, para os quais poderão ser aproveitados professôres diplomados ou docentes,.... (VETADO) •
 

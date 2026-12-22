@@ -21,7 +21,7 @@ LEI N. 1.980 de 31 de Juneiro de 1959 Altera a Lei nº 1.143, de 8 de Fevereiro 
 
 O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta e eu sanci ono a seguinte Lei:
 
-**Art. 19** - A Lei nº 1.143, de 8 de Fevereiro de 1955 , passa a ter a seguinte redação: "Art. 12 - A gratificação a que se refere
+**Art. 1º** - A Lei nº 1.143, de 8 de Fevereiro de 1955 , passa a ter a seguinte redação: "Art. 12 - A gratificação a que se refere
 
 art. 343, da Lei nº 991, de 14/12/53, é fixada nas seguintes bases:
 

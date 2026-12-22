@@ -21,8 +21,8 @@ LEI N. 1.600, de 19 de novembro de 19 56 Autoriza o Govêrno do Eg tado e sugpen
 
 O Governador do Estado da Paraíba: Faco sobar que o Podor Lorielativo decreta e ou sancione a sopuinte Lei:
 
-**Art. 18** - Fica o Govêrno de Estado autorizado a susponder, nos roses de noverbro e dez mbro de corrente e- x refeio, exceção de roletivo so prêmio de securo, os descontos em fôlhos de poca te de vereinertos dos sorvidores pú - blicos osteduris, destinados so Hontopio do Estado da Paraíba.
+**Art. 1º** - Fica o Govêrno de Estado autorizado a susponder, nos roses de noverbro e dez mbro de corrente e- x refeio, exceção de roletivo so prêmio de securo, os descontos em fôlhos de poca te de vereinertos dos sorvidores pú - blicos osteduris, destinados so Hontopio do Estado da Paraíba.
 
-**Art. 28** - lo mês de janciro de 1957, os referi dos descentos serão restabelecidos, não porendo o LEP cobrar sôbre os nestos nenhuma medoreção, Inclusivo proveniente de mora.
+**Art. 2º** - lo mês de janciro de 1957, os referi dos descentos serão restabelecidos, não porendo o LEP cobrar sôbre os nestos nenhuma medoreção, Inclusivo proveniente de mora.
 
-**Art. 38** - Peto Iei retrará em vigor na data de sus publicação, povoradas se disposições en contrário. Palácio do Govêrno do Estado de Poroíba, em João Pessoa, 19 de novembro de 1956, 689 de Proclamação de Re pública. кремитивоіно
+**Art. 3º** - Peto Iei retrará em vigor na data de sus publicação, povoradas se disposições en contrário. Palácio do Govêrno do Estado de Poroíba, em João Pessoa, 19 de novembro de 1956, 689 de Proclamação de Re pública. кремитивоіно

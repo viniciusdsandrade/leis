@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 486, de 02 de julho de 1993
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 —
 
 ' m. 1L-
@@ -25,7 +27,7 @@ O GOVERNADOR DO ESTADO DE RONDÔNIA, fa ço saber que a Assembléia Legislativa 
 
 9- Art. 1Q - Fica o Poder Executivo auto rizado a instituir e promover concurso de prêmios, com base em no tas e em outros documentos fiscais válidos para o consumidor, visan do ao aumento da arrecadação do Imposto sobre Operações Relativas â Circulação de Mercadorias e sobre Prestações de Serviços de Trans porte Interestadual e Intermunicipal e de Comunicação-ICMS.
 
-Art. 2Q - Para o custeio das despesas previstas no artigo anterior, fica o Poder Executivo autorizado a abrir no orçamento vigente um crédito adicional especial, no valor de Cr$ 40.000.000.000,00 (quarenta bilhões de cruzeiros) , assim cias sifiçados:
+Art. 2º - Para o custeio das despesas previstas no artigo anterior, fica o Poder Executivo autorizado a abrir no orçamento vigente um crédito adicional especial, no valor de Cr$ 40.000.000.000,00 (quarenta bilhões de cruzeiros) , assim cias sifiçados:
 
 I - Código Institucional: 11.01;
 
@@ -41,15 +43,15 @@ f /? O t« y« <f? 0 £Í V^ „\* ri t »\*>.
 
 III - Classificação das despesas quanto à natureza: 3.4.90.30; 3.4.90.32; 3.4.90.33; 3.4.90.34; 3.4.90.35; 3.4.90.36; 3.4.90.39; 4.5.90.52 e 4.5.90.61.
 
-**Art. 39** - Os recursos previstos nesta
+**Art. 3º** - Os recursos previstos nesta
 
 Lei serão provenientes de excesso de arrecadação do Tesouro Estadual, conforme dispõe o artigo 43, parágrafos 1°, inciso II, e 39 da Lei nQ 4.320, de 17 de março de 1964.
 
-**Art. 49** - O Poder Executivo regulamen tara a presente Lei no prazo de 60 (sessenta) dias.
+**Art. 4º** - O Poder Executivo regulamen tara a presente Lei no prazo de 60 (sessenta) dias.
 
-**Art. 59** - Esta Lei entra em vigor na data de sua publicação
+**Art. 5º** - Esta Lei entra em vigor na data de sua publicação
 
-**Art. 69** - Revogam-se as disposições em contrário.
+**Art. 6º** - Revogam-se as disposições em contrário.
 
 Palácio do Governo do Estado de Rondo nia, em 02 de julho de 1993, 1059 da República.
 

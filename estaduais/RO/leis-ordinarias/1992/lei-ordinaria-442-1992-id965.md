@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 442, de 16 de dezembro de 1992
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA - CASA CIVIL :•:.•
 
 LEI NQ 442 , DE 16 DE DEZEMBRO DE 1992.
@@ -27,9 +29,9 @@ O GOVERNADOR DO ESTADO DE RONDÔNIA, fa ço saber que a Assembléia Legislativa 
 
 tivo a transferir todo o acervo patrimonial da usina hidrelétrica Rio Vermelho, situada a 27 Km de Vilhena, na bacia do Rio Vermelho, com uma capacidade instalada de 2.600 Kw, para a Centrais Elétricas de Rondônia S/A - CERON.
 
-Art. 2Q - A Centrais Elétricas de Rondo nia S/A - CERON, procederá a emissão de ações nominativas em favor do Governo do Estado de Rondônia no montante do acervo patrimonial de vidamente valorizados.
+Art. 2º - A Centrais Elétricas de Rondo nia S/A - CERON, procederá a emissão de ações nominativas em favor do Governo do Estado de Rondônia no montante do acervo patrimonial de vidamente valorizados.
 
-Art. 3Q - Fica autorizado o Poder Execu
+Art. 3º - Fica autorizado o Poder Execu
 
 tivo e a Centrais Elétricas de Rondônia S/A - CERON no prazo de 30 dias após a publicação no Diário Oficial do Estado, com o apoio do De partamento Nacional de Águas e Energia Elétrica - DNAEE, a proceder todos os ajustes contábeis e financeiros do referido acervo.
 

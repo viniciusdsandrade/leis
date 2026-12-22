@@ -47,13 +47,13 @@ FI. 02
 
 estrada ferroviária até Canafistula, daí segue até a propriedade Boa Ventura, onde se limita com o Município de Belém.
 
-Art. 2Q - O Município de Sertãozinho fica integrado a Comarca de Caiçara.
+Art. 2º - O Município de Sertãozinho fica integrado a Comarca de Caiçara.
 
-Art. 3Q - A instalação do Município dar-se-á em lQ de janeiro, com a posse do Prefeito, Vice-Prefeito e Vereadores, eleitos em pleito direto e simultâneo com os demais municípios do País.
+Art. 3º - A instalação do Município dar-se-á em lQ de janeiro, com a posse do Prefeito, Vice-Prefeito e Vereadores, eleitos em pleito direto e simultâneo com os demais municípios do País.
 
-Art. 4Q - Esta Lei entra em vigor na data de sua publicação.
+Art. 4º - Esta Lei entra em vigor na data de sua publicação.
 
-Art. 5Q - Revogam-se as disposições em con trário.
+Art. 5º - Revogam-se as disposições em con trário.
 
 PALÂCIO DO GOVERNO DO ESTADO DA PARAíBA,em João Pessoa, 29 de abril de 1994;106Q da Proclamação da República.
 

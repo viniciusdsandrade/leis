@@ -21,8 +21,8 @@ LEI N.° 4.765 de 19 85 Reconhece de Utilidade Pública a FUNDAÇÃO MUSEU COMUN
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 18** - Fica reconhecida de Utilidade Pública a Fun dação Museu Comunitário de Santa Luzia, com sede e foro na cidade de Santa Luzia deste Estado.
+**Art. 1º** - Fica reconhecida de Utilidade Pública a Fun dação Museu Comunitário de Santa Luzia, com sede e foro na cidade de Santa Luzia deste Estado.
 
-**Art. 29** - Esta Lei entrará em vigor na data de sua publicação. PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pes soa, 02 de dezembro de 1985; 979 da Proclamação da República. JOSÉ CARLOS DA SILVA JUNIOR GOVERNADOR EM EXERCICIO Severino Judivan Cabral de Souza Secretário do Interior e Justiça
+**Art. 2º** - Esta Lei entrará em vigor na data de sua publicação. PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pes soa, 02 de dezembro de 1985; 979 da Proclamação da República. JOSÉ CARLOS DA SILVA JUNIOR GOVERNADOR EM EXERCICIO Severino Judivan Cabral de Souza Secretário do Interior e Justiça
 
 PUBLICADO NO D. OFICIAL DESTA DATA Im 031 12 / 1985 SECRETARIA TO G VINO

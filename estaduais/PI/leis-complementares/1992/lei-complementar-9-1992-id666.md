@@ -19,7 +19,7 @@ LE COMPLEMENTAR N° 09 DE 12 DE Março DE 1992 Dá nova redação a dispositi vo
 
 O Governador do Estado do Piaui, FAÇO saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei Complementar:
 
-**Art. 19** - Ficam revogados os seguintes dispositi vos da Lei Complementar Nº 01, de 26 de junho de 1990:
+**Art. 1º** - Ficam revogados os seguintes dispositi vos da Lei Complementar Nº 01, de 26 de junho de 1990:
 
 I - os incisos II e III, do Art. 80;
 
@@ -31,13 +31,13 @@ IV - o Art. 99;
 
 V - o inciso III, do Art. 148.
 
-**Art. 29** - Fica suprimida a expressão "financeira", do "caput" do Art. 29, da Lei Complementar Nº 02, de 20 de agosto de 1990.
+**Art. 2º** - Fica suprimida a expressão "financeira", do "caput" do Art. 29, da Lei Complementar Nº 02, de 20 de agosto de 1990.
 
 LEI COMPLEMENTAR N° 09 DE 12 DE Março DE 1992 Dá nova redação a dispositi vos das Leis Complementares que menciona, fixa o limite PUBLICADO máximo e a relação de valo (a D 49 . 03 92 res entre a maior e a menor prosara remuneração dos servidores públicos. PUBLICADO Diário Oficial 19 7/ 13/ 04 / 92 Data:\_\_ Ageinatura
 
 O Governador do Estado do Piaui, FAÇO saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei Complementar:
 
-**Art. 19** - Ficam revogados os seguintes dispositi vos da Lei Complementar N° 01, de 26 de junho de 1990:
+**Art. 1º** - Ficam revogados os seguintes dispositi vos da Lei Complementar N° 01, de 26 de junho de 1990:
 
 I - os incisos II e III, do Art. 80;
 
@@ -49,11 +49,11 @@ IV - o Art. 99;
 
 V - o inciso III, do Art. 148.
 
-**Art. 29** - Fica suprimida a expressão "financeira", do "caput" do Art. 29, da Lei Complementar Nº 02, de 20 de agosto de 1990.
+**Art. 2º** - Fica suprimida a expressão "financeira", do "caput" do Art. 29, da Lei Complementar Nº 02, de 20 de agosto de 1990.
 
-**Art. 39** - Os artigos 39 e 62, da Lei Complementar Nº 02, de 20 de agosto de 1990, passam a vigorar com a seguinte redação: "Art. 30 - As decisões do Ministério Pú blico, fundadas em sua autonomia administrativa e funcional, obedecidas as formalidades legais, têm eficácia plena e executoriedade imediata, ressalvada a competência constitucional do PO der Judiciário e do Tribunal de Contas do Estado do Piauí". "Art. 62 - Os vencimentos dos membros do Ministério Público serão fixados em valores, com diferença de dez por cen to de uma para outra entrância ou categoria de carreira".
+**Art. 3º** - Os artigos 39 e 62, da Lei Complementar Nº 02, de 20 de agosto de 1990, passam a vigorar com a seguinte redação: "Art. 30 - As decisões do Ministério Pú blico, fundadas em sua autonomia administrativa e funcional, obedecidas as formalidades legais, têm eficácia plena e executoriedade imediata, ressalvada a competência constitucional do PO der Judiciário e do Tribunal de Contas do Estado do Piauí". "Art. 62 - Os vencimentos dos membros do Ministério Público serão fixados em valores, com diferença de dez por cen to de uma para outra entrância ou categoria de carreira".
 
-**Art. 49** - O § 29, do Art. 49, e o Art. 58, da Lei Complementar Nº 03, de 13 de dezembro de 1990, passam a vigorar com a seguinte redação: "Art. 49 -
+**Art. 4º** - O § 29, do Art. 49, e o Art. 58, da Lei Complementar Nº 03, de 13 de dezembro de 1990, passam a vigorar com a seguinte redação: "Art. 49 -
 
 **§ 29** - A Defensoria Pública tem por che fe o Procurador Geral da Defensoria Publica, nomeado em comissão pelo Governa dor do Estado, dentre maiores de trinta anos, de notório saber jurídico e reputação ilibada". ............. membros "Art. 58 - Os vencimentos dos da Defensoria Pública são fixados em va lores, com diferença de dez por cento de uma para outra classe".
 

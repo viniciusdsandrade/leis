@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: VEREADOR PROFE
 fonte: "https://sapl.campinas.sp.leg.br/norma/36616"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2012/36616/36616_texto_integral.pdf"
 sha256_fonte: "39c24ee4cba5fd1ae4c0692508a385498cc9473f16175093bcc4c465a1853598"
-sha256_texto: "c1067a3347a995b6f1a4fe7257759fd1c39422e66fafafe242aac1930f73a56e"
+sha256_texto: "76eeb0778a520bd64675e754c20dbf794b471c8ad57d2b6b93beee539ce864b9"
 baixado_em: "2026-10-30"
 ---
 
@@ -27,5 +27,5 @@ DECRETO LEGISLATIVO N° 3484, DE 19 DE JUNHO DE 2012 CONCEDE DIPLOMA DE HONRA AO
 
 **Art. 3º** - As despesas decorrentes do cumprimento deste Decreto Legislativo correrão por conta de verbas próprias da Secretaria da Câmara Municipal, consignadas no orçamento, suplementadas, se necessário.
 
-**Art. 40** - Este Decreto Legislativo entra em vigor na data de sua publicação, revogadas as disposições em contrário. Campinas, 19 de junho de 2012 THIAGO FERRARI Presidente autoria: Vereador Professor Alberto PUBLICADO NA SECRETARIA DA CÂMARA MUNICIPAL DE CAMPINAS, AOS 19 DE JUNHO DE 2012. ISRAEL MAZZO Diretor Geral
+**Art. 4º** - Este Decreto Legislativo entra em vigor na data de sua publicação, revogadas as disposições em contrário. Campinas, 19 de junho de 2012 THIAGO FERRARI Presidente autoria: Vereador Professor Alberto PUBLICADO NA SECRETARIA DA CÂMARA MUNICIPAL DE CAMPINAS, AOS 19 DE JUNHO DE 2012. ISRAEL MAZZO Diretor Geral
 

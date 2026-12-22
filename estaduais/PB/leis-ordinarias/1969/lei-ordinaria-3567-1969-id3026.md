@@ -21,8 +21,8 @@ LEI N.° 3.567, , de 03 de fevereiro de 19 59 Reconhece de utilidade pública a 
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 19** - Fica reconhecida de utilidade pública a Sociedade de Amigos do Bairro de Jeremias, com séde na cidade de Campina Grande.
+**Art. 1º** - Fica reconhecida de utilidade pública a Sociedade de Amigos do Bairro de Jeremias, com séde na cidade de Campina Grande.
 
-**Art. 28** - A presente lei entrará em vigor na data de sua publi cação, revogaüas as disposições em contrário. Palácio do Govêmo do Estado da Paraíba, em João Pessoa, 03 de fevereiro de 1969; 8lo da Proclamação da República.
+**Art. 2º** - A presente lei entrará em vigor na data de sua publi cação, revogaüas as disposições em contrário. Palácio do Govêmo do Estado da Paraíba, em João Pessoa, 03 de fevereiro de 1969; 8lo da Proclamação da República.
 
 PUBLICADO NO D. OFICIAL ... 7 DESTA DATA Em 51\_ 2 / 1862 Repr

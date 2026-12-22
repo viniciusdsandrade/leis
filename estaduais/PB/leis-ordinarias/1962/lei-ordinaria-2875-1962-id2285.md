@@ -21,9 +21,9 @@ LEI N.° 2,875 Abre crédito especial para fins que especifica.
 
 O GOVERNADOR DO ESTADO DA PARAIBA I Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 12** - Fica o Govêrno do Estado autorizado a a brir pela Secretaria competente, o crédito especial de Cr$ ...... 400.000,00 (quatrocentos mil cruzeiros), para construção de um Grupo Escolar no Povoado de Pedra d'Água, no Município de Boquei rão.
+**Art. 1º** - Fica o Govêrno do Estado autorizado a a brir pela Secretaria competente, o crédito especial de Cr$ ...... 400.000,00 (quatrocentos mil cruzeiros), para construção de um Grupo Escolar no Povoado de Pedra d'Água, no Município de Boquei rão.
 
-**Art. 22** - A presente Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. João Palácio do Govêro do Estado da Paraíba, em de Repúbiroa. da Proclamação Pessoa, 24 de julho de 1962; 748 rom:
+**Art. 2º** - A presente Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. João Palácio do Govêro do Estado da Paraíba, em de Repúbiroa. da Proclamação Pessoa, 24 de julho de 1962; 748 rom:
 
 • NO D. OFICIAL PUBLICAD PA DATA / 196ș₴Ś
 

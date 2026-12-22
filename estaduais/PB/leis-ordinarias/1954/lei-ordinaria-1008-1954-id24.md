@@ -17,6 +17,6 @@ baixado_em: 2026-10-13
 
 INI 58 1.008, DE 8 DE JANEIRO DE 1954. abre crédito especial. O Presidento de desembléia las saber que o poder sagislativo do Botado decrata e promlra a sagainte lai:
 
-**Art. 18** - Fios aberto o crédito especial de $ .... 9.000,00 (nove mil eruneiros) para o pazamento, no presente exerci - alo, do aumento de sabrenção anual concedido à Escola Normal Livre de Vontadro, em vistudo da La1 no 929, de 25 de desentro de 1953.
+**Art. 1º** - Fios aberto o crédito especial de $ .... 9.000,00 (nove mil eruneiros) para o pazamento, no presente exerci - alo, do aumento de sabrenção anual concedido à Escola Normal Livre de Vontadro, em vistudo da La1 no 929, de 25 de desentro de 1953.
 
-**Art. 20** - Revogan-se as disposições em contrário. Pago de Assembléia Legislativa do Estado de Paral- bas 8 de Janeiro de 1954. PREEIDEXTE Venalido Alador de Alega 18 SECHATARIO Ким < 20 SECRETÁRIO o dia 10-1-1954) (Publicada no DIÁRIO DA ASSEMBLEIA LEGISLATIVA.
+**Art. 2º** - Revogan-se as disposições em contrário. Pago de Assembléia Legislativa do Estado de Paral- bas 8 de Janeiro de 1954. PREEIDEXTE Venalido Alador de Alega 18 SECHATARIO Ким < 20 SECRETÁRIO o dia 10-1-1954) (Publicada no DIÁRIO DA ASSEMBLEIA LEGISLATIVA.

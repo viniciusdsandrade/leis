@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 105, de 30 de dezembro de 1993
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 GOVERNO DO ESTADO DE RONDÔNIA Gabinete do Governador
 
 LEI COMPLEMENTAR NQ 10 5 DE 30 DE DEZEMBRO DE 1993.
@@ -21,13 +23,13 @@ Altera, acrescenta e revoga disposi tivos da Lei nQ 203, de 20 de junho de 1988.
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA, faço saber que a Assembléia Legislativa decreta e eu sanciono a seguin te Lei Complementar:
 
-Art. 1Q - Os dispositivos a seguir mencio nados, da Lei nQ 203, de 20 de junho de 1988, passam a vigorar com a seguinte redação:
+Art. 1º - Os dispositivos a seguir mencio nados, da Lei nQ 203, de 20 de junho de 1988, passam a vigorar com a seguinte redação:
 
 "Art. 1Q - É criado o Instituto de Terras
 
 e Colonização do Estado de Rondônia-ITERON, entidade autárquica, vinculada à Secretaria de Estado da Agricultura, Abastecimento e Reforma Agrária, dotado de personalidade jurídica e autonomia ad ministrativa e financeira, com sede e foro na Capital do Estadoe jurisdição em todo o seu território.
 
-Art. 4Q - A estrutura organizacional bási\_ ca do Instituto de Terras e Colonização do Estado de Rondônia ITERON, compreende:
+Art. 4º - A estrutura organizacional bási\_ ca do Instituto de Terras e Colonização do Estado de Rondônia ITERON, compreende:
 
 I - órgão de Deliberação Consultivo: 1. Conselho de Administração;
 

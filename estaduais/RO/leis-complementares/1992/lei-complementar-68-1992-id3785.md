@@ -25,7 +25,7 @@ O GOVERNADOR DO ESTADO DE RONDONIA , faço saber que a Assembléia Legislativa d
 
 **Art. 1°** - Esta Lei Complementar ins titui o Regime Jurídico dos Servidores Públicos Civis do Estado de Rondônia, das Autarquias e das Fundações Públicas Estaduais.
 
-**Art. 29** - As disposições desta Lei Complementar são aplicáveis, no que couber, aos servidores da Assem bleia Legislativa, do Tribunal de Justiça, do Tribunal de Contas e do Ministério Público do Estado de Rondônia.
+**Art. 2º** - As disposições desta Lei Complementar são aplicáveis, no que couber, aos servidores da Assem bleia Legislativa, do Tribunal de Justiça, do Tribunal de Contas e do Ministério Público do Estado de Rondônia.
 
 **Art. 3º** - Para os efeitos desta Lei Complementar, servidor público é a pessoa legalmente investida em cargo público.
 

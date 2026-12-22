@@ -21,10 +21,10 @@ LEI N° 270, DE 15 DE DEZEMBRO DE 1948 Concede subvenção anual.
 
 O Presidente da Assembléia faz saber que o Poder Legislativo do Estado decreta e promulga a seguinte Lei:
 
-**Art. 18** - Fica concedido a Sociedade São Vicen surrença te de Paula, de Ibiapinopolis, um auxilio de @$ 3.000,00.
+**Art. 1º** - Fica concedido a Sociedade São Vicen surrença te de Paula, de Ibiapinopolis, um auxilio de @$ 3.000,00.
 
-**Art. 28** - Fica o Govêrno autorizado a abrir o respectivo crédito, para atender à despesa prevista no art1- go anterior.
+**Art. 2º** - Fica o Govêrno autorizado a abrir o respectivo crédito, para atender à despesa prevista no art1- go anterior.
 
-**Art. 38** - Revogam-se as disposições em contrario• Paço da Assembleia Legislativa do Estado da Pa raíba, em 15 de Dezembro de 1948. Joark picheme party Colonibernelaus YEPM/
+**Art. 3º** - Revogam-se as disposições em contrario• Paço da Assembleia Legislativa do Estado da Pa raíba, em 15 de Dezembro de 1948. Joark picheme party Colonibernelaus YEPM/
 
 Pabllenda no DIÁRIO OFICIAL, de 17 de desembro corrente. SECRTTARIA DA ASSEMOLÉIA LENISLATIVA, 17-DEZOMOIO- 19h8. — 18 5⅗0N51·RIO

@@ -27,6 +27,6 @@ O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e
 
 **Art. 3º** - As doações obedecerão ao cadastro realizado pela FUNSAT.
 
-**Art. 48** - Esta Lei entrará em vigor na data de sua pu blicação, revogadas as disposições em contrário. PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 24 de setembro de 1985; 979 da Proçlamação da República WILSON LEITE BR IGA GOVERNADOR Severino Judivan Cabral de Souza Secretário do Interior e Justiça
+**Art. 4º** - Esta Lei entrará em vigor na data de sua pu blicação, revogadas as disposições em contrário. PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 24 de setembro de 1985; 979 da Proçlamação da República WILSON LEITE BR IGA GOVERNADOR Severino Judivan Cabral de Souza Secretário do Interior e Justiça
 
 PUBLICADO NO D. OFICIAL DESTA DATA Ema261 05 / 1985 SECRETARIA DO GOVERNO

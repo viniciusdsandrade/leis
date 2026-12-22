@@ -21,6 +21,6 @@ CONCEDE A MEDALHA DE MERITO "TAVARES BASTOS" AO DR. JARBAS ELIAS DA ROSA OITICIC
 
 O Presidente da ASSEMBLÉIA LEGISLATIVA faz saber que o Poder Legislativo decreta e promulga a seguinte resolução:
 
-**Art. 19** - Fica concedida a Medalha de Mérito "TAVARES BAS TOS" ao Dr. JARBAS ELIAS DA ROSA OITICICA, em reconhecimento aos seus anos de pesquisa, trabalho e colaboração para o desenvolvimen to e modernização da indústria sucro alcooleira no Brasil e suas atividades como sócio do Lions Clube Maceió-Centro e Diretor da As sociação Internacional de Lions Clubes, organização atuante em 181 países do mundo, com sede em Oak Brook, Illinois, USA.
+**Art. 1º** - Fica concedida a Medalha de Mérito "TAVARES BAS TOS" ao Dr. JARBAS ELIAS DA ROSA OITICICA, em reconhecimento aos seus anos de pesquisa, trabalho e colaboração para o desenvolvimen to e modernização da indústria sucro alcooleira no Brasil e suas atividades como sócio do Lions Clube Maceió-Centro e Diretor da As sociação Internacional de Lions Clubes, organização atuante em 181 países do mundo, com sede em Oak Brook, Illinois, USA.
 
 **Art. 2º** - Esta Resolução entrará em vigor na data de sua publicação, revogadas às disposições em contrário. SALA DAS SESSÕES DA ASSEMBLEIA LEGISLATIVA DO ESTADO DE ALAGOAS, em Maceió, 14 de dezembro de 1994. ели BENEDITO DE LIRA Presidente PUBLICADO NA SECÂETARIA DA ASSEMBLEIA LEGISLATIVA DO ESTA- DO DE ALAGOAS, em Maceió, 14 de dezembro de 1994. BARBOSA LIMA Dr. ENIO Diretor-Geral ,

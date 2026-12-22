@@ -23,8 +23,8 @@ O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta 
 
 Art. 1s - Ficam criados quinze (15) cargos na classe "E", da carreira de Agente Fiscal, do Quadro Permanente do Estado, com a lotação fixada no Tesouro do Estado.
 
-**Art. 28** - Para ocorrer à respectiva despesa , no corrente exercício, fica o Chefe do Executivo autorizado a A brir o crédito especial que se fizer necessário.
+**Art. 2º** - Para ocorrer à respectiva despesa , no corrente exercício, fica o Chefe do Executivo autorizado a A brir o crédito especial que se fizer necessário.
 
-**Art. 38** - Revogam-se as disposições em contrg rio. Palácio do Govêrno do Estado da Paraiba, João Pessoa, 10 de dezembro de 1956, 68ª da Proclamação da Repú blica.
+**Art. 3º** - Revogam-se as disposições em contrg rio. Palácio do Govêrno do Estado da Paraiba, João Pessoa, 10 de dezembro de 1956, 68ª da Proclamação da Repú blica.
 
 PUBLICADA NO DIARIO OFICIAL DE 12-BRZEMBRO-1956. GABINETE CIVIL, 12-DEZEMBRO-1956.

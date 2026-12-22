@@ -45,10 +45,10 @@ Art. 2g - As eleições para Prefeito, Vice-Prefeito e Vereadores realizar-se-ao
 
 **Art. 4** 2 - Para ocorrer as despesa s com a execuçao da presente Lei, fica o Poder Executivo autori 7.ado a abrir um crédito especial até a importânoia de C~300.000,00(trezentos mil cru - zeiros).
 
-**Art. 52** - Ests Lei entrará em vi g or na data de sua p~
+**Art. 5º** - Ests Lei entrará em vi g or na data de sua p~
 
 blicaçao, devendo a instalaçao do Município ocorrer com a posse , do Pref' eito nomeado p elo Senhor Governador do Estado, ate que se verifiquem as eleiçoes na forma do art. 22 desta Lei.
 
-**Art. 62** - R e vog~m-se ss disposições em c ontrario.
+**Art. 6º** - R e vog~m-se ss disposições em c ontrario.
 
 Palácio do Govêrno do Estado. da - l'llrã ~ Joao Pessoa, 20 de dezembro de 1961; 722 d ca.

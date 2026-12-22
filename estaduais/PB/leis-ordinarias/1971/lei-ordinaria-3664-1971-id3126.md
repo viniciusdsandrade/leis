@@ -65,13 +65,13 @@ c) - a abrir, neste e nos futuros exercícios,
 
 d) - a reogarnizar a Secretaria da Agricultura, In dústria e Comércio (SAIC), em função das modi ficações estruturais introduzidas por esta lei, mediante criação ou transformação de órgão e serviços, inclusive promovendo a extinção daqueles que desempenham atividades in - cluidas na competência da CIDAGRO.
 
-**Art. 69** - A Diretoria da CIDAGRO com atribuições fixadas nos respectivos estatutos, será constituida de três mem - bros, eleitos em Assembléia Geral, com mandato de três anos, permi tida a reeleição. Parágrafo Unico - Os membros da diretoria daCIAGO trabalharão em regime de tempo integral, ressalvado o exercício do Magistério.
+**Art. 6º** - A Diretoria da CIDAGRO com atribuições fixadas nos respectivos estatutos, será constituida de três mem - bros, eleitos em Assembléia Geral, com mandato de três anos, permi tida a reeleição. Parágrafo Unico - Os membros da diretoria daCIAGO trabalharão em regime de tempo integral, ressalvado o exercício do Magistério.
 
 **Art. 7º** - 0 sistema de remuneração dos empregados da sociedade, bem como os honorários da Diretoria serão propostos pelo representante do Estado, nas assembléias gerais da empresa, de pois de aprovados pelo Governador do Estado.
 
-**Art. 82** - Os servidores dos órgãos ou serviços extintos, nos termos do artigo 52, letra "¿", desta lei, poderão ser aproveitados nos quairos da sociedade, de acordo com a respectiva habilitação e se satisfizerem as condições estabelecidas para ad - missão do pessoal contratado sob o regime da CLT. Parágrafo Unico - Os servidores da SAIC, requisita dos nos têrmos dêste artigo, serão postos à disposição da sociedade por prazo certo, com ônus ou sem ônus para a administração cen- tralizaúa, a critério do Governador do Estado.
+**Art. 8º** - Os servidores dos órgãos ou serviços extintos, nos termos do artigo 52, letra "¿", desta lei, poderão ser aproveitados nos quairos da sociedade, de acordo com a respectiva habilitação e se satisfizerem as condições estabelecidas para ad - missão do pessoal contratado sob o regime da CLT. Parágrafo Unico - Os servidores da SAIC, requisita dos nos têrmos dêste artigo, serão postos à disposição da sociedade por prazo certo, com ônus ou sem ônus para a administração cen- tralizaúa, a critério do Governador do Estado.
 
-**Art. 99** - A assembléia geral da sociedade sòmente poderá atribuir gratificação a diretores e empregados, nos exercícios em que os lucros operacionais líquidos forem superiores a 10 (dez por cento) do capital social integralizado.
+**Art. 9º** - A assembléia geral da sociedade sòmente poderá atribuir gratificação a diretores e empregados, nos exercícios em que os lucros operacionais líquidos forem superiores a 10 (dez por cento) do capital social integralizado.
 
 **Art. 10** - A sociedade é declarada de utilidade pública e gozará dos favores de desapropriação por utilidade públi - ca, na forma da lei.
 

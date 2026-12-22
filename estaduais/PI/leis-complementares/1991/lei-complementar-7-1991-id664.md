@@ -25,7 +25,7 @@ LEI COMPLEMENTAR Nº07 DE 2) DE dezembro DE 1991 PUBL CADO I Diade Ottel d= 245 
 
 O Governador do Estado do Piaui FAÇO saber que o Poder Legislativo decreta e eu sanciono a seguin te Lei Complementar:
 
-**Art. 19** - O parágrafo único, do art. 49, e o art. 100, da Lei Complementar N° 01, de 26 de junho de 1990, passam a ter a seguinte redação: "Art. 49 - "Parágrafo Único - A Polícia Civil tem por Chefe o Delegado Geral, subordinado ao Secretário da Se gurança Pública, nomeado em Comissão, pelo Governador do Estado, dentre os integrantes da classe de Delegado de Polícia". "Art. 100 - O policial civil fará jus a uma Grati ficação por curso de formação, reciclagem, especialização e outros afins, desde que ministrados sete
+**Art. 1º** - O parágrafo único, do art. 49, e o art. 100, da Lei Complementar N° 01, de 26 de junho de 1990, passam a ter a seguinte redação: "Art. 49 - "Parágrafo Único - A Polícia Civil tem por Chefe o Delegado Geral, subordinado ao Secretário da Se gurança Pública, nomeado em Comissão, pelo Governador do Estado, dentre os integrantes da classe de Delegado de Polícia". "Art. 100 - O policial civil fará jus a uma Grati ficação por curso de formação, reciclagem, especialização e outros afins, desde que ministrados sete
 
 pela Academia de Polícia Civil do Estado do Piauí, ou em Academia de Polícia Nacional ou Estrangeira, com duração míni ma de 240 horas-aula".
 

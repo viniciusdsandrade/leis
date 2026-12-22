@@ -53,19 +53,19 @@ f) a instalação de válvulas de incên dio, de acordo com plano de cuja elabor
 
 **§ 1º** - Os encargos com a aquisição e a substituição dos equipamentos especializados, do material de con sumo durável, das viaturas e do material de comunicação serão atendidos, em cada caso, de acordo com o que for convencionado entre as partes no convênio que firmarem. $ 2º - A aquisição e a substituição a que se refere o parágrafo anterior obedecerão às especificações determinadas pelo órgão técnico do Corpo de Bombeiros da Polícia Militar.
 
-**Art. 30** - Os municípios se obrigarão a autorizar o órgão competente do Corpo de Bombeiros, da Polícia Militar, a pronunciar-se nos processos referentes à aprovação de projetos e à concessão de alvarás para construção, reforma ou conservação de imóveis, os quais, a exceção dos que se destina rem às residências unifamiliares, somente serão aprovados ou ex pedidos se verificada, pelo órgão, a fiel observância das normas técnicas de prevenção e segurança contra incêndios.
+**Art. 3º** - Os municípios se obrigarão a autorizar o órgão competente do Corpo de Bombeiros, da Polícia Militar, a pronunciar-se nos processos referentes à aprovação de projetos e à concessão de alvarás para construção, reforma ou conservação de imóveis, os quais, a exceção dos que se destina rem às residências unifamiliares, somente serão aprovados ou ex pedidos se verificada, pelo órgão, a fiel observância das normas técnicas de prevenção e segurança contra incêndios.
 
 03.
 
 **Parágrafo único** - A autorização de que trata este artigo é extensiva à vistoria para a concessão de al vara de "habite-se" e de funcionamento, bem assim à verificação da efetiva observância das normas técnicas.
 
-**Art. 49** - Os municípios estabelecerão, por atos próprios, de maneira uniforme, de acordo com o que for convencionado, o elenco das infrações puníveis e das sanções cor respondentes a que estarão sujeitos os infratores.
+**Art. 4º** - Os municípios estabelecerão, por atos próprios, de maneira uniforme, de acordo com o que for convencionado, o elenco das infrações puníveis e das sanções cor respondentes a que estarão sujeitos os infratores.
 
-**Art. 59** - Para execução dos convênios que firmarem, as partes convenentes se obrigarão a fazer consig nar, em seus orçamentos, as dotações que se tornarem necessárias.
+**Art. 5º** - Para execução dos convênios que firmarem, as partes convenentes se obrigarão a fazer consig nar, em seus orçamentos, as dotações que se tornarem necessárias.
 
-**Art. 69** - O prazo de vigência dos con vênios não será inferior a 10 (dez) nem superior a 30 (trinta) nos .
+**Art. 6º** - O prazo de vigência dos con vênios não será inferior a 10 (dez) nem superior a 30 (trinta) nos .
 
-**Art. 79** - Ficam mantidos os convênios, ora em vigor, firmados com fundamento em normas legais, facultan do-se, porém, aos municípios, seus signatários, renová-los, an tes do termo final dos prazos previstos, de acordo com o dispos to nesta Lei.
+**Art. 7º** - Ficam mantidos os convênios, ora em vigor, firmados com fundamento em normas legais, facultan do-se, porém, aos municípios, seus signatários, renová-los, an tes do termo final dos prazos previstos, de acordo com o dispos to nesta Lei.
 
 **Art. 89** - Esta Lei entra em vigor na data de sua publicação.
 

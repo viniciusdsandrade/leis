@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 384, de 09 de abril de 1992
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 -<-
 
 LEI NQ 384 DE 09 DE ABRIL DE 1992.
@@ -23,17 +25,17 @@ dores do Poder Judiciário.
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA, faço saber que a Assembléia Legislativa decreta e eu sanciono a seguin te Lei:
 
-Art. 1Q - Os vencimentos atribuídos aos ser
+Art. 1º - Os vencimentos atribuídos aos ser
 
 vidores do Poder Judiciário, são os constantes da tabela anexa a esta Lei, obedecidas as diretrizes estabelecidas na Lei n° 292/90.
 
-Art. 2Q - Fica incorporado ao vencimento o abono salarial, no valor de Cr$ 50.000,00 (cinqüenta mil cruzei ros) .
+Art. 2º - Fica incorporado ao vencimento o abono salarial, no valor de Cr$ 50.000,00 (cinqüenta mil cruzei ros) .
 
-Art. 3Q - À remuneração do Cargo de Direção e Assessoramento Superior - DAS, não se acumulam quaisquer outras vantagens do Cargo Efetivo ou não.
+Art. 3º - À remuneração do Cargo de Direção e Assessoramento Superior - DAS, não se acumulam quaisquer outras vantagens do Cargo Efetivo ou não.
 
 **Parágrafo único** - Quando o ocupante for ser vidor efetivo, será dado o direito de optar pela remuneração do Cargo Efetivo que será acrescida da parcela relativa a gratifica ção de representação do Cargo Comissionado.
 
-Art. 4Q - Fica estipulado em Cr$ 469,00 ( quatrocentos e sessenta e nove cruzeiros) o valor do salário fâ milia inerente ao funcionário estatutário.
+Art. 4º - Fica estipulado em Cr$ 469,00 ( quatrocentos e sessenta e nove cruzeiros) o valor do salário fâ milia inerente ao funcionário estatutário.
 
 **Art. 5°** - As despesas decorrentes da apli cação da presente Lei correrão à dbnta do orçamento do Poder Judi ciário, suplementado se necessário\\ quando da efetiva realização da receita.
 

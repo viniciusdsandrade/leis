@@ -13,6 +13,8 @@ baixado_em: 2026-10-15
 ---
 # Resolução nº 48, de 05 de agosto de 1992
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 ESTADO DE RONDÔNIA
 
 Resolução nQ 048-A
@@ -27,11 +29,11 @@ Art. lQ - Ajustar o vencimento básico dos funcionários pertencentes às Classe
 
 § 2Q - O vencimento básico da categoria de Procuradores e Consultores Técnicos Legislativo são os constantes do Anexo Único a esta Lei.
 
-Art. 2Q - Os vencimentos básicos do Procurador Ge ral, Sub-procurador Geral e Secretário Legislativo ficam equipara= dos aos vencimentos percebidos pelos cargos assemelhados do Poder Executivo.
+Art. 2º - Os vencimentos básicos do Procurador Ge ral, Sub-procurador Geral e Secretário Legislativo ficam equipara= dos aos vencimentos percebidos pelos cargos assemelhados do Poder Executivo.
 
-Art. 3Q - Esta Resolução entra em vigor a partir de sua aprovaçao com efeitos financeiros a partir de lQ de agosto de 1992.
+Art. 3º - Esta Resolução entra em vigor a partir de sua aprovaçao com efeitos financeiros a partir de lQ de agosto de 1992.
 
-Art. 4Q - Revogam-se as disposições em contrário.
+Art. 4º - Revogam-se as disposições em contrário.
 
 Assembléia 05 de agosto de 1992.
 

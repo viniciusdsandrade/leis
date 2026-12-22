@@ -19,9 +19,9 @@ LEI NO 369 DE 13 DE FEVEREIRO 1992. DE Cria o município de Mirante da Serra, de
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA, faço saber que a Assembléia Legislativa decreta e eu sanciono a seguin te Lei:
 
-**Art. 10** - Fica criado o município de Mi rante da Serra, com sede na cidade do mesmo nome, desmembrado da área territorial do município de Ouro Preto D'Oeste.
+**Art. 1º** - Fica criado o município de Mi rante da Serra, com sede na cidade do mesmo nome, desmembrado da área territorial do município de Ouro Preto D'Oeste.
 
-**Art. 29** - O município de Mirante da Serra, tem seus limites assim definidos: partindo do cruzamento da li nha 172 com o rio Urupá, sobe por este rio até suas nascentes na chapada da serra dos Pacaás-Novos, divisor de águas Guaporé / Ji- -Paraná ou Machado; prossegue pela chapada da serra dos Pacaás- -Novos até a cumeada da serra do Mirante; segue por esta cumea da no divisor de águas Jaru/Urupá até a cabeceira do Ribeirão Trincheiras; desce por este até encontrar o prolongamento da re ta que, partindo da cabeceira do igarapé Esmeril, atinge o igara pé Paraíso, no ponto de encontro com o paralelo 10021'16";daí pe la citada reta até encontrar o prolongamento da linha 50; segue a linha 50 até a linha 172; por esta linha até o rio Urupá, pon to de partida.
+**Art. 2º** - O município de Mirante da Serra, tem seus limites assim definidos: partindo do cruzamento da li nha 172 com o rio Urupá, sobe por este rio até suas nascentes na chapada da serra dos Pacaás-Novos, divisor de águas Guaporé / Ji- -Paraná ou Machado; prossegue pela chapada da serra dos Pacaás- -Novos até a cumeada da serra do Mirante; segue por esta cumea da no divisor de águas Jaru/Urupá até a cabeceira do Ribeirão Trincheiras; desce por este até encontrar o prolongamento da re ta que, partindo da cabeceira do igarapé Esmeril, atinge o igara pé Paraíso, no ponto de encontro com o paralelo 10021'16";daí pe la citada reta até encontrar o prolongamento da linha 50; segue a linha 50 até a linha 172; por esta linha até o rio Urupá, pon to de partida.
 
 **Art. 3º** - A instalação do município ora criado, dar-se-á com a posse do Prefeito, Vice-Prefeito e Verea dores eleitos na forma da Lei, nos termos do art. 108, da Consti tuição Estadual.
 

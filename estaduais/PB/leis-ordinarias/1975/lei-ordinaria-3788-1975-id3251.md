@@ -27,9 +27,9 @@ O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e
 
 **Art. 3°** - A estrutura, competência e atribuições da Prefeitura do Centro Administrativo do Istado serão definidas em Lecreto do Chefo do Poder Ixecutivo.
 
-**Art. 49** - Para o atendinento das despesas decorren tos da execução desta Lei, fica o Covernador do Estado autorizado a abrir, no corrente exercício, o crédito especial de até Crá .... 2.500.000,00 (dois milhões e quinhentos mil cruzeiros).
+**Art. 4º** - Para o atendinento das despesas decorren tos da execução desta Lei, fica o Covernador do Estado autorizado a abrir, no corrente exercício, o crédito especial de até Crá .... 2.500.000,00 (dois milhões e quinhentos mil cruzeiros).
 
-**Art. 59** - Revogadas as disposições em contrário,es ta Lei entra en vigor na data de sua publicação. Palácio de Governo do Estado da Paraíba, em • João Pessoa, 15 de Julho de 1075; 87° da Proclamação da República. Babara S
+**Art. 5º** - Revogadas as disposições em contrário,es ta Lei entra en vigor na data de sua publicação. Palácio de Governo do Estado da Paraíba, em • João Pessoa, 15 de Julho de 1075; 87° da Proclamação da República. Babara S
 
 OFCIA! 07/1225
 

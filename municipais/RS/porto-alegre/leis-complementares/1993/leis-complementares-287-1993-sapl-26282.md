@@ -12,7 +12,7 @@ versao_texto: "texto integral anexado no SAPL municipal; Processo 4252342523/199
 fonte: "https://legislacao.portoalegre.rs.gov.br/norma/26282"
 fonte_texto: "https://legislacao.portoalegre.rs.gov.br/media/sapl/public/normajuridica/sirel/LC%20287.pdf"
 sha256_fonte: "0672f75654bb44e52f9db7920ee8274bcf4d9d2ae5f0a1021768a3059392f46c"
-sha256_texto: "b44d811ffb1bb9dc03026faad15dbe66d76d2e1cfc2407765e90c0bdb78efa91"
+sha256_texto: "bec74d28f4ed617db73d95ecdf9bf1c8f3c31d65687073903342de068d506de2"
 baixado_em: "2026-12-22"
 ---
 
@@ -26,7 +26,7 @@ o PREFEITO MUNICIPAL DE PORTO ALEGRE. Faço saber que a Câmara Municipal aprovo
 
 **Art. 1º** - Fica incluído inciso XLIX no artigo 4º da Lei Complementar nº 277/92, com a seguinte redação: "Art. 4º -
 
-**Art. 22** - Esta Lei Complementar entra em vigor na data de sua publicaçio. Art. 3º - Revogam-se as disposições em contr:Írio.
+**Art. 2º** - Esta Lei Complementar entra em vigor na data de sua publicaçio. Art. 3º - Revogam-se as disposições em contr:Írio.
 
 ~~~rr Tarso ~, Prei'ei
 

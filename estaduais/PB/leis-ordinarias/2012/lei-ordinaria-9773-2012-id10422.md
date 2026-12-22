@@ -23,7 +23,7 @@ O GOVERNADOR DO ESTADO DA PARAÍBA:
 
 Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 10** Os estabelecimentos comerciais localizados no Estado da Paraíba, mercados, supermercados, padarias, farmácias, drogarias e similares, que deixarem expostos à venda aos consumidores· produtos ou medicamentos fora do prazo de validade, serão penalizados com a entrega imediata e gratuita de dois produtos da mesma espécie e qualidade aos clientes que tiverem verificado a falha.
+**Art. 1º** Os estabelecimentos comerciais localizados no Estado da Paraíba, mercados, supermercados, padarias, farmácias, drogarias e similares, que deixarem expostos à venda aos consumidores· produtos ou medicamentos fora do prazo de validade, serão penalizados com a entrega imediata e gratuita de dois produtos da mesma espécie e qualidade aos clientes que tiverem verificado a falha.
 
 **Art. 2°** Para fins desta Lei, os próprios consumidores serão considerados os fiscais.
 

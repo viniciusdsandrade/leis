@@ -21,7 +21,7 @@ JEi N: 4.015 2.-
 
 **Art. 8°** - Osvencimentosdos integrantes do Grupo Servi - ços Juridicos, criado pela Lei n° 3.900/77 - Código SJ-300, são fixados de acordo com o Anexo X, Tabela Única.
 
-**Art. 98** - São fixados na forma do Anexo XI, Tabela Única, osvencimentodos Juizes e dos Desembargadores, a que se refere o art. 3° da LEI N° 3.793, de 15 de agosto de 1975 (Código de Direitos e Vanta - gens da Magistratura do Estado da Paraíba).
+**Art. 9º** - São fixados na forma do Anexo XI, Tabela Única, osvencimentodos Juizes e dos Desembargadores, a que se refere o art. 3° da LEI N° 3.793, de 15 de agosto de 1975 (Código de Direitos e Vanta - gens da Magistratura do Estado da Paraíba).
 
 Art. 10.- Os padrões de vencimento dos Agentes Fiscais da Fazenda Estadual, dos Técnicos de Controle Interno, Auxiliar de Contro le Interno e dos Técnicos de Controle Externo e Auxiliar de Controle Exter no do Tribunal de Contas do Estado são os constantes do Anexo XII, Tabe - las 1, 2 e 3.
 

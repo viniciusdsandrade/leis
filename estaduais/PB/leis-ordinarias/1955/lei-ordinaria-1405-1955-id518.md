@@ -21,8 +21,8 @@ LEI N° 1.405, DE 26 DE DEZEMBRO DE 1955. Eleva subvenção.
 
 O Presidente da Assembléia fas saber que o Poder Legia lativo do Estado decreta e promulga a seguinte lais
 
-**Art. 18** - Pica elevado de 0$ 6.000,00 (8018 n11 arunes- ros) para (} 12.000,00 (dose m11 cruzeiros), a subvenção concedida pela Ie1 n8 89, de 7 de Agosto de 1948, à Assistência Social dos Trabalhadores sindicalizados da Paraíba.
+**Art. 1º** - Pica elevado de 0$ 6.000,00 (8018 n11 arunes- ros) para (} 12.000,00 (dose m11 cruzeiros), a subvenção concedida pela Ie1 n8 89, de 7 de Agosto de 1948, à Assistência Social dos Trabalhadores sindicalizados da Paraíba.
 
-**Art. 28** - Fica aberto o crédito especial de @ 3.000,00 (três nil cruzeiros), para ocorrer à despesa desta lei, no corzea- te exercicio.
+**Art. 2º** - Fica aberto o crédito especial de @ 3.000,00 (três nil cruzeiros), para ocorrer à despesa desta lei, no corzea- te exercicio.
 
-**Art. 38** - Revogan-se as disposições em contrário. Paço da Assembléia Logislativa do Batado da Paralba, 26 de Dezembro de 1955• Kamin tomann de Carath PRESIDENTE 18 RECHETÁRIO 28 SECRETARIO (Publicado no DIÁRIO DO PODER LEGISLATIVO de 30-dezenbro-1955)
+**Art. 3º** - Revogan-se as disposições em contrário. Paço da Assembléia Logislativa do Batado da Paralba, 26 de Dezembro de 1955• Kamin tomann de Carath PRESIDENTE 18 RECHETÁRIO 28 SECRETARIO (Publicado no DIÁRIO DO PODER LEGISLATIVO de 30-dezenbro-1955)

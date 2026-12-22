@@ -25,7 +25,7 @@ O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta 
 
 Art. lQ - Fica reconhecida de Utilidade Pública a ASSOCIAÇÃO ESPIRITA DE ASSISTJ;:NCIA A CRIANÇA CARENTE E DEFICIENTE "SÃO JORGE GUERREIRO", com sede e foro na cidade de Patos, neste Estado.
 
-Art. 2Q - Esta Lei entra em vigor na data de sua publicação.
+Art. 2º - Esta Lei entra em vigor na data de sua publicação.
 
 Art. JQ - Revogam-se as disposições em contrário.
 

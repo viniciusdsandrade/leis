@@ -645,7 +645,7 @@ e) Escrivão Judicial de 1ª Categoria, PJ-40, correspondente às Comarcas de a 
 
 **Art. 8º** - Aos Secretários Vice-Diretores e aos Subsecretários da Corregedo ia da Justiça e da Secretária do Tribunal de Justiça são atribuídas gratificações de represen ação inferiores em 30% (trinta por cento) à que for estabelecida para o Secretário Geral- Dire or, Anexo III.
 
-**Art. 99** - O Chefe do Poder Judiciário baixará os atos necessários para a exe ução desta Lei, observadas as Resoluções editadas pelo Plenário do Tribunal de Justiça.
+**Art. 9º** - O Chefe do Poder Judiciário baixará os atos necessários para a exe ução desta Lei, observadas as Resoluções editadas pelo Plenário do Tribunal de Justiça.
 
 **Art. 10** - Revogadas as disposições em contrário, a presente Lei entrará em igor a partir de 01 de setembro do corrente ano. PALACIO DO GOVERNO DO ESTADO DO PIAUI, em Teresina, OY de ADO Lo de 982. Bau latin Cela SECRETARTO DE ADMINISTRAÇÃO
 

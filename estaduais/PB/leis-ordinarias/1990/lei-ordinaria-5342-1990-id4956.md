@@ -25,7 +25,7 @@ O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta 
 
 Art. lQ - Os níveis iniciais de vencimento, quantitativo de cargos e classes das Categorias Funcionais do Grupo Outros Serviços Técnico-Científicos - STC-1900, do plano de Classificação de Cargos e funções do Serviço Civil da Administração Direta do Poder Executivo, passam a ter, a partir de lQ de julho; lQ de agosto e lQ de setembro de 1990, respectivamente, os valores constantes dos Anexos I, II e III, a esta Lei.
 
-Art. 2Q - Para efeito de aplicação imediata do disposto nesta lei os integrantes do Grupo Outros Serviços Técnico-Cientí- ficos - STC-1900 são classificados - automática e temporariamente, na classe "A" da respectiva categoria funcional.
+Art. 2º - Para efeito de aplicação imediata do disposto nesta lei os integrantes do Grupo Outros Serviços Técnico-Cientí- ficos - STC-1900 são classificados - automática e temporariamente, na classe "A" da respectiva categoria funcional.
 
 **Parágrafo único** - O excesso de servidores que se verificar, temporariamente, na classe "A", das Categorias Funcionais-STC- 1901 a STC-1907, em virtude da aplicação do disposto no 'caput' deste artigo e no quantitativo de cargos fixado no ANEXO III, será absorvi- do gradativamente à medida em que seus titulares forem obtendo, na forma desta Lei, Ascensão à Classe "B", da respectiva Categoria Funcional. ~·
 
@@ -35,17 +35,17 @@ Art. 2Q - Para efeito de aplicação imediata do disposto nesta lei os integrant
 
 -2-
 
-Art. 3Q - A Ascensio Funcional is Classes "B" e "C" das Categorias Funcionais do Grupo Outros Serviços Técnico-Científicos-STC-1900 obedecerá, além das normas gerais do Decreto nQ 12.672, de 23 de setembro de 1988, i re- gulamentaçio específica a ser expedida mediante Decreto do Chefe do Poder Executivo.
+Art. 3º - A Ascensio Funcional is Classes "B" e "C" das Categorias Funcionais do Grupo Outros Serviços Técnico-Científicos-STC-1900 obedecerá, além das normas gerais do Decreto nQ 12.672, de 23 de setembro de 1988, i re- gulamentaçio específica a ser expedida mediante Decreto do Chefe do Poder Executivo.
 
-Art. 4Q - Os ocupantes das Funções Permanentes de Engenheiro, Agrónomo, Arquiteto, Veterinário, Geólogo, Químico e Zootecnista, vinculados i Lei Complementar nQ 25/81, e os contratados pelo regime da Consolidaçio das Leis do Trabalho (CLT), faria jus i salário em valor correspondente aos fixados nos ANEXOS I, II e III, para o nível e classe iniciais da respectiva Categoria funcional.
+Art. 4º - Os ocupantes das Funções Permanentes de Engenheiro, Agrónomo, Arquiteto, Veterinário, Geólogo, Químico e Zootecnista, vinculados i Lei Complementar nQ 25/81, e os contratados pelo regime da Consolidaçio das Leis do Trabalho (CLT), faria jus i salário em valor correspondente aos fixados nos ANEXOS I, II e III, para o nível e classe iniciais da respectiva Categoria funcional.
 
-Art. 5Q - Os níveis de vencimento estabelecidos no Artigo lQ, desta Lei, serio corrigidos a partir de lQ de outubro de 1990 de acordo com os Artigos 43 a 45, do Ato das Disposições Constitucionais Transitórias da Constituiçio Estadual.
+Art. 5º - Os níveis de vencimento estabelecidos no Artigo lQ, desta Lei, serio corrigidos a partir de lQ de outubro de 1990 de acordo com os Artigos 43 a 45, do Ato das Disposições Constitucionais Transitórias da Constituiçio Estadual.
 
-Art. 6Q - Os critérios de reajustamento determinados pelo Artigo anterior vigoraria até o mês de abril de 1991, nio se aplicando, nesse interregno, aos integrantes do Grupo Ocupacional Outros Serviços Técnico-Científi- cos - STC - 1900 a sistemática de correçio salarial instituída pelos Artigos 9Q a 13 da Lei nQ 5.189, de 07 de novembro de 1989.
+Art. 6º - Os critérios de reajustamento determinados pelo Artigo anterior vigoraria até o mês de abril de 1991, nio se aplicando, nesse interregno, aos integrantes do Grupo Ocupacional Outros Serviços Técnico-Científi- cos - STC - 1900 a sistemática de correçio salarial instituída pelos Artigos 9Q a 13 da Lei nQ 5.189, de 07 de novembro de 1989.
 
-Art. 7Q - Esta Lei entra em vigor na data de sua publicaçio.
+Art. 7º - Esta Lei entra em vigor na data de sua publicaçio.
 
-Art. 8Q - Revogam-se as disposições em contrário.
+Art. 8º - Revogam-se as disposições em contrário.
 
 PALÃCIO DO GOVERNO DO ESTADO DA PARAÍBA, em Joio Pessoa, 03 de dezembro de 1990; 102Q da Proclamaçio da República. r-
 

@@ -25,7 +25,7 @@ O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta 
 
 Art. lQ - Fica denominado de SILVINO NÔBREGA DE AN- DRADE, o Posto Fiscal de Pernambuquinho, Unidade Arrecadadora da Secretaria das Finanças do Estado da Paraíba, vinculada à Coletoria Estadual de Monteiro-PB, situado no povoado de mesmo nome Município de Monteiro-PB.
 
-Art. 2Q - Esta Lei entrará em vigor na data de sua publicação.
+Art. 2º - Esta Lei entrará em vigor na data de sua publicação.
 
 Art. JQ - Revogam-se as disposições em contrário.
 

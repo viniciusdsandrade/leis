@@ -25,9 +25,9 @@ O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta 
 
 Art. lQ - Fica reconhecida de Utilidade Pública a Fundação de Assistência ao Trabalho e Bem Estar Social "Adauto E- lias Cavalcante"n a cidade de Itabaiana, neste Estado.
 
-Art. 2Q - Esta Lei entra em vigor na data de sua publicação.
+Art. 2º - Esta Lei entra em vigor na data de sua publicação.
 
-Art. 3Q - Regovam-se as disposições em contrário.
+Art. 3º - Regovam-se as disposições em contrário.
 
 PALÃCIO DO GOVERNO DO ESTADO DA PARAIBA, em João Pessoa 10 de maio de 1995; 107Q da Proclamação da República.
 

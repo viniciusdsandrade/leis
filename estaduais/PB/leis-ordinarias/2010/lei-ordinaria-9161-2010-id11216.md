@@ -25,7 +25,7 @@ O GOVERNADOR DO ESTADO DA PARAÍBA:
 
 Faço saber que o Poder Legislativo decl'cta c eu sanciono 11 sc~uil1tc Lei:
 
-**Art. 10** Fica incluído no Calendário de Eventos Turísticos do Estado da Paraíba, a Cavalgada da Integração, realizada no Município de Monteiro.
+**Art. 1º** Fica incluído no Calendário de Eventos Turísticos do Estado da Paraíba, a Cavalgada da Integração, realizada no Município de Monteiro.
 
 Art. 2" A Cavalgada da Integração no Município de Mon teiro é realizada anualmente no mês de abril, sob a coordenação da Associação cios Criadores de Cavalos de Passada do Cariri Ocidental.
 

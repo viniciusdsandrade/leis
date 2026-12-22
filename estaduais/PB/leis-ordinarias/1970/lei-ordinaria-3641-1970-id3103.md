@@ -21,10 +21,10 @@ LEI N.° 3.641 , de 17 de de 1970 dezembro Autoriza o Poder Executivo a doar ter
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 18** - E o Poder Executivo autorizado a doar, à Emprêsa Brasileira de Correios e Telégrafos, terreno com área não superior a 6.000 n', localizado em área periférica desta capital e destinado à construção de prédio para garagens e oficinas de manu - tenção de veículos daquela emprêsa pública do Govêrno da União.
+**Art. 1º** - E o Poder Executivo autorizado a doar, à Emprêsa Brasileira de Correios e Telégrafos, terreno com área não superior a 6.000 n', localizado em área periférica desta capital e destinado à construção de prédio para garagens e oficinas de manu - tenção de veículos daquela emprêsa pública do Govêrno da União.
 
-**Art. 22** - Para ocorrer às despesas resultantes da exe cução desta Lei, é o Poder Executivo autorizado a abrir, à Secretaria dos Transportes, Comunicações e Obras, crédito especial no va - lor de Cr$ 10.000,00 (dez mil cruzeiros).
+**Art. 2º** - Para ocorrer às despesas resultantes da exe cução desta Lei, é o Poder Executivo autorizado a abrir, à Secretaria dos Transportes, Comunicações e Obras, crédito especial no va - lor de Cr$ 10.000,00 (dez mil cruzeiros).
 
-**Art. 38** - Esta Lei entrará em vigor na data de sua pu blicação, revogadas as disposições em contrário. Palácio do Govêro do Estado da Paraíba, em João Pes- de dezembro de 1970; 822 da Propiamação da República. soa, 17 Braazlai
+**Art. 3º** - Esta Lei entrará em vigor na data de sua pu blicação, revogadas as disposições em contrário. Palácio do Govêro do Estado da Paraíba, em João Pes- de dezembro de 1970; 822 da Propiamação da República. soa, 17 Braazlai
 
 Em 13

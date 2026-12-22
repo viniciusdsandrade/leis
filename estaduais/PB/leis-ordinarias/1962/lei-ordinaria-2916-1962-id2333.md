@@ -21,11 +21,11 @@ LEI N.° 2.916 Reconhece de utilidade pública e concede subvenção ao Ginásio
 
 O GOVERNADOR DO ESTADO DA PARAIBA I Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 12** - Fica reconhecido de utilidade pública o Ginásio da Imaculada Conceição de Campina Grande.
+**Art. 1º** - Fica reconhecido de utilidade pública o Ginásio da Imaculada Conceição de Campina Grande.
 
-**Art. 22** - ... (VETADO).
+**Art. 2º** - ... (VETADO).
 
-**Art. 32** - Revogadas as disposições em contrário, eg ta Iei entrará em vigor na data de sua publicação. Palácio do Governo do Estado da Paraíba, em João Peg soa, 13 de Agôsto de 1962; 742 da Proclamação da República
+**Art. 3º** - Revogadas as disposições em contrário, eg ta Iei entrará em vigor na data de sua publicação. Palácio do Governo do Estado da Paraíba, em João Peg soa, 13 de Agôsto de 1962; 742 da Proclamação da República
 
 al
 

@@ -21,7 +21,7 @@ LEI N. 1.263, de 15 de setembro Autoriza a abertura do crédito es pecial de f 1
 
 O Governador do Estado da Paralba, Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 10** - Fica o Poder Executivo autorizado a abrir, pela Secretaria do Interior e Segurança Pública, o crédito es pecial de 0$ 1.037.141,00 (hum milhão, trinta e sete m11, cento e qua renta e um cruzeiros), destinado a ocorrer às despesas seguintes:
+**Art. 1º** - Fica o Poder Executivo autorizado a abrir, pela Secretaria do Interior e Segurança Pública, o crédito es pecial de 0$ 1.037.141,00 (hum milhão, trinta e sete m11, cento e qua renta e um cruzeiros), destinado a ocorrer às despesas seguintes:
 
 I - Diárias e ajuda de custo magistrados e membros do Mi 30.000,00 nisterio Publico .... ....
 
@@ -31,6 +31,6 @@ III - Vestuários, equipamentos calçados para os dois Bata- ihoes da Policia Mi
 
 IV - Locação de prédios para De- Legacias Espeçials, Comissa- riados de Policia e Sub- Co 56.040,00 missariados 0$ 1.037.141,00 TOTAL
 
-**Art. 22** - Revogam-se as disposições em contrario. Palácio do Governo do Estado da Paraiba, em João Pessoa, 15 de setembro de 1955; 670 da Proclamação da República. промтая
+**Art. 2º** - Revogam-se as disposições em contrario. Palácio do Governo do Estado da Paraiba, em João Pessoa, 15 de setembro de 1955; 670 da Proclamação da República. промтая
 
 Publicado no DIÁRIO OFICIAL de 18 do corroote. GARINATE CIVIL DO GOVERNADOR, 19-setembpo-1055

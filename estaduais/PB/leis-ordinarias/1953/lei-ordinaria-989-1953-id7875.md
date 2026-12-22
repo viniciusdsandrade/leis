@@ -21,8 +21,8 @@ LEI N. 989, de 11 de dezembro de 19 53 Reconhece de utilidade pú blica a Socied
 
 O Governador do Estado da Paralba; Faço saber que o Poder Legislativo decreta • eu sanciono a presente Lei:
 
-**Art. 19** - Fica reconhecida de utilidade públ1 ca a Sociedade Beneficente dos Jornaleiros da Paraíba, com séde nesta Capital.
+**Art. 1º** - Fica reconhecida de utilidade públ1 ca a Sociedade Beneficente dos Jornaleiros da Paraíba, com séde nesta Capital.
 
-**Art. 22** - A presente Lei entrara em vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 11 de dezembro de 1953; 650 da Proclamação da Repu blica. fras Gemente de ling Din pere fores
+**Art. 2º** - A presente Lei entrara em vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 11 de dezembro de 1953; 650 da Proclamação da Repu blica. fras Gemente de ling Din pere fores
 
 Publicada no DOÁRIO OFICIAL de 13 do corrente. SECRETARIA DO GOVÊRNO, 14-Dezembro-1953

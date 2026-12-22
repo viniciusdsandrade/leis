@@ -21,13 +21,13 @@ LEI N.° 5001 de dezembro de 1987 Autoriza o Governo do Estado a renego ciar dí
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei;
 
-**Art. 19** - Fica o Governo do Estado autorizado a renegociar as dividas junto a Banco do Brasil S/A, Banco do Nordeste doBrasil e Ban co Mercantil de Crédito S/A, cujos saldos vencidos e vincendos ate 31 de dezembro de 1987 importam em CZ$ 1.000.000.000,00 (hum bilhão de cruza - dos), CZ$ 3.500.000.000,00 (três bilhões e quinhentos milhões de cruza - dos) e CZ$ 350.000.000,00 (trezentos e cinquenta milhões de cruzados) res pectivamente.
+**Art. 1º** - Fica o Governo do Estado autorizado a renegociar as dividas junto a Banco do Brasil S/A, Banco do Nordeste doBrasil e Ban co Mercantil de Crédito S/A, cujos saldos vencidos e vincendos ate 31 de dezembro de 1987 importam em CZ$ 1.000.000.000,00 (hum bilhão de cruza - dos), CZ$ 3.500.000.000,00 (três bilhões e quinhentos milhões de cruza - dos) e CZ$ 350.000.000,00 (trezentos e cinquenta milhões de cruzados) res pectivamente.
 
 Parágrafo Único - A renegociação das dívidas será processa da mediante financiamento junto ao Banco do Brasil S/A, nos termos dalei Federal n° 7.614, de 14 de julho de 1987 e do Voto n° 340/87, do Conse - lho Monetário Nacional.
 
-**Art. 29** - Para renegociação das dívidas de que trata o artigo anterior, fica o Governo do Estado autorizado a oferecer como garan tia quotas do Fundo de Participação dos Estados - FPE e do Imposto sobre Circulação de Mercadorias - ICM.
+**Art. 2º** - Para renegociação das dívidas de que trata o artigo anterior, fica o Governo do Estado autorizado a oferecer como garan tia quotas do Fundo de Participação dos Estados - FPE e do Imposto sobre Circulação de Mercadorias - ICM.
 
-**Art. 39** - Esta Lei entra em vigor na data de sua publicação, revogadas as disposições em contrário. PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa,
+**Art. 3º** - Esta Lei entra em vigor na data de sua publicação, revogadas as disposições em contrário. PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa,
 
 PUBLICADO NO D. OFICIAL 1 10 88 EmC
 

@@ -21,7 +21,7 @@ LEI N.° 2,811 Autoriza o Governo do Estado a elevar a subvençao do Ginásio "P
 
 O GOVERNADOR DO ESTADO DA PARAIBA I Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 12** - Fica o Govêrno do Estado autorizado a e lever para Cr$ 60.000,00 (sessenta mil cruzeiros), a subvenção d Ginásio "Padre Rolim", da cidade Cajazeiras, concedida por Lei anterior.
+**Art. 1º** - Fica o Govêrno do Estado autorizado a e lever para Cr$ 60.000,00 (sessenta mil cruzeiros), a subvenção d Ginásio "Padre Rolim", da cidade Cajazeiras, concedida por Lei anterior.
 
 Art. 2ª - As despesas decorrentes da presente Lei, constarao do Orçamento do Estado para o exercício de 1962.
 

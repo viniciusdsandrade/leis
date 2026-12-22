@@ -25,9 +25,9 @@ O GOVERNADOR DO ESTADO DA PARAÍBA: faço saber que o Poder Legislativo decreta 
 
 Art. lQ - Fica reconhecida de Utilidade Pública a ASSOCIAÇÃO DOS MORADORES E PRODUTORES RURAIS DE ASSUNÇÃO-PS - AMPRA - no Município de Assunção neste Estado.
 
-Art. 2Q - Esta Lei entra em vigor na data de sua publicação.
+Art. 2º - Esta Lei entra em vigor na data de sua publicação.
 
-Art. 3Q - Revogam-se as disposições em '.contrário.
+Art. 3º - Revogam-se as disposições em '.contrário.
 
 PALÁCIO DO GOVERNO DO ESTADO DA PARAfBA, em João Pessoa, 29 de dezembro de 1994; 106Q da Proclamação da República.
 

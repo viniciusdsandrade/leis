@@ -21,7 +21,7 @@ LEI N.° 3.360 agôsto , de 2 de de 19 5 Concede aos Oficiais e Praças da ativa
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 19** - Fica o Govêrno do Estado autorizado a conceder integralmente, aos Oficiais e Praças da ativa ou reformados da Polícia Militar do Estado, que satisfaçam os requesitos exigidos, mediante requerimento devidamente instruído, todos os benefícios e vantagens de que trata as leis Federais, nês 288, de 8 de junho de 1948; 616, de 2 de fevereiro de 1949 e 1.156, de 12 de julho de 1950.
+**Art. 1º** - Fica o Govêrno do Estado autorizado a conceder integralmente, aos Oficiais e Praças da ativa ou reformados da Polícia Militar do Estado, que satisfaçam os requesitos exigidos, mediante requerimento devidamente instruído, todos os benefícios e vantagens de que trata as leis Federais, nês 288, de 8 de junho de 1948; 616, de 2 de fevereiro de 1949 e 1.156, de 12 de julho de 1950.
 
 **Parágrafo único** - Terão os mesmos direitos e vantagens desta lei, os Oficiais e Praças, reformados e da ativa que fizeram parte dos núcleos organizados pelo Comandante Geral da referida Corporação, e distribuidos por to do o Estado.
 

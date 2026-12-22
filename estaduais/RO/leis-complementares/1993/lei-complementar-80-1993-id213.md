@@ -25,10 +25,10 @@ do
 
 SS Art. Assembleia, nos termos dos Constituiçao Estadual, promulgo a seguinte Lei Complementar:
 
-**Art. 19** - O inciso I do artigo 29 da Lei Com- 31, de 10 de janeiro de 1990, passa a vigorar plementar no com a seguinte redação: "Art. 29. população não inferior a 2 (dois)
+**Art. 1º** - O inciso I do artigo 29 da Lei Com- 31, de 10 de janeiro de 1990, passa a vigorar plementar no com a seguinte redação: "Art. 29. população não inferior a 2 (dois)
 
 I - milésimos da existente no Estado." - Esta Lei Complementar entra em vi-
 
 **Art. 2°** gor na data de sua publicação.
 
-**Art. 39** - Revogam-se as disposições em contrário. ASSEMBLÉIA LEGISLATIVA, 30 de junho de 1993.
+**Art. 3º** - Revogam-se as disposições em contrário. ASSEMBLÉIA LEGISLATIVA, 30 de junho de 1993.

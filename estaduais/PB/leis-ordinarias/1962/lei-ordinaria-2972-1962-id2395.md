@@ -61,12 +61,12 @@ p) No nível S.I. 1 os titulares do cargo atual de Servente, nível S.I. 1.
 
 **Parágrafo único** - Fica criado por esta Lei um cargo de Bibliotecário-Auxiliar, nível S.I. 3, isolado, de provi - mento efetivo.
 
-**Art. 38** - Ficam mantidas as atuais funções gratificadas de: Chefe da Divisão Administrativa, FG-18; Chefe da Divisão Judiciária FG-18; Chefe da Secção de Orçamento e Conta bilidade, FG-15; Chefe da Secção de Pessoal, FG-15; Chefe da Secção de Biblioteca, Arquivo e Documentação, FG-15; Secretá - rio da Corregedoria Geral da Justiça, FG-15; Chefe do Serviço de Distribuição, FG-15; Chefe do Serviço de Estatística, FG-12; Chefe do Serviço de Publicidade e Expediente, FG-12; Chefe do Serviço de Material e Compras, FG-12; Chefe do Serviço de Protocolo, FG-12; Chefe do Serviço de Empenho e Prestação de Contas, FG-12; Escrevente do 1ª Expediente, FG-15; Escrevente do 28 Expediente, FG-15; Escrevente do 38 Expediente, PG-15; Secretário da Presidência do Tribunal, FG-18; Porteiro, FG-10 e Pagador, PG-15.
+**Art. 3º** - Ficam mantidas as atuais funções gratificadas de: Chefe da Divisão Administrativa, FG-18; Chefe da Divisão Judiciária FG-18; Chefe da Secção de Orçamento e Conta bilidade, FG-15; Chefe da Secção de Pessoal, FG-15; Chefe da Secção de Biblioteca, Arquivo e Documentação, FG-15; Secretá - rio da Corregedoria Geral da Justiça, FG-15; Chefe do Serviço de Distribuição, FG-15; Chefe do Serviço de Estatística, FG-12; Chefe do Serviço de Publicidade e Expediente, FG-12; Chefe do Serviço de Material e Compras, FG-12; Chefe do Serviço de Protocolo, FG-12; Chefe do Serviço de Empenho e Prestação de Contas, FG-12; Escrevente do 1ª Expediente, FG-15; Escrevente do 28 Expediente, FG-15; Escrevente do 38 Expediente, PG-15; Secretário da Presidência do Tribunal, FG-18; Porteiro, FG-10 e Pagador, PG-15.
 
 **Art. 4º** - Fica mantida a gratificação adicional por frios do Quadro de Pesso tempo de servigo como al da Secretaria do Tribunal, pelo art. 8º, da Lei nº 2.219, de 23 de Fevereiro de 1960.
 
-**Art. 50** - Para ocorrer às despesas decorrentes deg ta Lei, no exercício de 1963, fica o Chefe do Poder Executivo au
+**Art. 5º** - Para ocorrer às despesas decorrentes deg ta Lei, no exercício de 1963, fica o Chefe do Poder Executivo au
 
 - 4 - torizado a abrir o crédito suplementar de C$ 9.469.539,60 (nove milhões, quatrocentos e sessenta e nove mil, quinhentos e trinta e nove cruzeiros e sessenta centavos).
 
-**Art. 62** - A presente Lei entrará em vigor a partir de 18 de Janeiro de 1963, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João 748 da Proclanação da Rogública. Pessoa, 19 de Dezembro de 1962; edia allla
+**Art. 6º** - A presente Lei entrará em vigor a partir de 18 de Janeiro de 1963, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João 748 da Proclanação da Rogública. Pessoa, 19 de Dezembro de 1962; edia allla

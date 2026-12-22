@@ -21,7 +21,7 @@ O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta 
 
 **Art. 1º** - Fica o Govêrno do Estado autorizado a conceder uma pensão mensal de Cr$ 5.000,00 (cinco mil cruzeiros) em favor de D. Judith Leite Miranda, viúva do ex-promotor público, Dr. José de Miranda Henrique.
 
-**Art. 28** - É autorizado ainda o Govêrno do Estado a abrir pela Secretaria das Finanças, o crédito especial de Cr$ 25.000,00 (vinte e cinco mil cruzeiros) para fazer face à despesa com a exe cução da presente Lei, no corrente exercício.
+**Art. 2º** - É autorizado ainda o Govêrno do Estado a abrir pela Secretaria das Finanças, o crédito especial de Cr$ 25.000,00 (vinte e cinco mil cruzeiros) para fazer face à despesa com a exe cução da presente Lei, no corrente exercício.
 
 **Art. 3º** - A presente Lei vigorará a partir de 1º de ja - neiro dêste ano, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, en João Pessoa, 8 de de 1961; 72º da Proclamação da República. Novembro
 

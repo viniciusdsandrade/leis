@@ -23,7 +23,7 @@ O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta 
 
 **Art. 1º** - O Orçamento do Estado para o exercício financeiro de 1959 e o constante dos anexos nºs 1 e 2, integrantes desta Loira em que a Receita é estinada em A$ 707.329.600,00 (setecentos e sete $ lhoes, trezentos e vinte e nove mil e seiscentos cruzeiros) e a desas sa fixada em @ 803.639.822,00 (oitocentos e três milhões, seiscentos • trinta e nove mil e oitocentos e vinte e dois cruzeiros).
 
-**Art. 22** - A Receita sera realizada mediante a arrecadacão dos tributos e outras contribuições ordinárias e extraordinárias, nas forma da legislação em vigor e das especificações constantes do anexo a nº 1, sob os seguintes grupos: 1 - Receita Ordinaria
+**Art. 2º** - A Receita sera realizada mediante a arrecadacão dos tributos e outras contribuições ordinárias e extraordinárias, nas forma da legislação em vigor e das especificações constantes do anexo a nº 1, sob os seguintes grupos: 1 - Receita Ordinaria
 
 I - RECEITA TRIBUTÁRIA C$ 667.850.000€
 

@@ -21,8 +21,8 @@ LEI N.° 5.041 , de 21 de 1988 de JUNHO Reconhece de Utilidade Pública a Associ
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 10** - Fica reconhecida de Utilidade Pública a AS- SOCIAÇÃO DOS MORADORES DO DISTRITO DE MATA REDONDA, no Município de Alhandra-PB.
+**Art. 1º** - Fica reconhecida de Utilidade Pública a AS- SOCIAÇÃO DOS MORADORES DO DISTRITO DE MATA REDONDA, no Município de Alhandra-PB.
 
-**Art. 20** - A presente Lei entra em vigor na data de sua publicação, revogadas as disposições em contrário. PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pes soa, 21 de JUNHO de 1988; 1009 da Proclamação da República. TARCISIO DE MIRANDA BURITY GOVERNADOR /Santos Lima Waldyr Lira dos Secretário Justiça solon Henriques de da e Benevides Secretário Chefe do Gabinete Civil
+**Art. 2º** - A presente Lei entra em vigor na data de sua publicação, revogadas as disposições em contrário. PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pes soa, 21 de JUNHO de 1988; 1009 da Proclamação da República. TARCISIO DE MIRANDA BURITY GOVERNADOR /Santos Lima Waldyr Lira dos Secretário Justiça solon Henriques de da e Benevides Secretário Chefe do Gabinete Civil
 
 , PUBLICADO NO D. OFICIAL MIDTA CATA Em 22 | 06 / 1988 GABINETE IVIL DO COVERNADOR

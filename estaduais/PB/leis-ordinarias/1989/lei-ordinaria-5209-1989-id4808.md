@@ -23,11 +23,11 @@ Reconhece de Utilidade Pública a Sociedade Caririense para o Desenvolvimento da
 
 O GOVERNADOR DO ESTADO DA PARAÍBA: faço saber que o Poder Legislativo decreta e eu sanciono a segtnnte Lei:
 
-**Art. 19** - Fica reconhecida àe utilidade pública a Sociedade Caririense ?ara o Desenvolvimento da Educação e da Agropecuária - SOCADEAGRO, com sede no município de Camalaú, Estado da Paraíba.
+**Art. 1º** - Fica reconhecida àe utilidade pública a Sociedade Caririense ?ara o Desenvolvimento da Educação e da Agropecuária - SOCADEAGRO, com sede no município de Camalaú, Estado da Paraíba.
 
-**Art. 29** - Esta Lei entrará em vigor na data de sua publicação.
+**Art. 2º** - Esta Lei entrará em vigor na data de sua publicação.
 
-**Art. 39** - Ficam revogadas as disposições em contrário.
+**Art. 3º** - Ficam revogadas as disposições em contrário.
 
 PALÃCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 18 de dezembro de 1989; 1019 da Proclamação da República.
 

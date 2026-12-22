@@ -23,15 +23,15 @@ O GOVERNADOR DO ESTADO DE RONDÔNIA, faço saber que a Assembléia Legislativa d
 
 ### TÍTULO I DAS DISPOSIÇÕES PRELIMINARES
 
-**Art. 10** - Fica instituida, nos termos da presente Lei Complementar, a estrutura organizacional do Departa mento Estadual de Trânsito-DETRAN/RO e os seus cargos comissio nados destinados a assegurar a eficiência da ação administrati va e qualidade do serviço prestado pela Autarquia.
+**Art. 1º** - Fica instituida, nos termos da presente Lei Complementar, a estrutura organizacional do Departa mento Estadual de Trânsito-DETRAN/RO e os seus cargos comissio nados destinados a assegurar a eficiência da ação administrati va e qualidade do serviço prestado pela Autarquia.
 
 ### TÍTULO II DO DEPARTAMENTO ESTADUAL DE TRÂNSITO-DETRAN/RO CAPITULO I DA NATUREZA JURIDICA, FINALIDADE E COMPETÊNCIA
 
 **Art. 2º** - O Departamento Estadual de Tran sito-DETRAN/RO, nos termos da Lei n° 134, de 20 de outubro de 1986, caracteriza-se como entidade autárquica estadual com per sonalidade jurídica de direito público, autonomia administrati va, técnica e financeira, vinculada à Secretaria de Estado da Segurança Pública.
 
-**Art. 39** - O Departamento Estadual de Tran sito-DETRAN/RO tem sede e foro na Capital, jurisdição sobre to do o território do Estado de Rondônia e gozará de todas as prer rogativas legais asseguradas aos órgãos públicos.
+**Art. 3º** - O Departamento Estadual de Tran sito-DETRAN/RO tem sede e foro na Capital, jurisdição sobre to do o território do Estado de Rondônia e gozará de todas as prer rogativas legais asseguradas aos órgãos públicos.
 
-**Art. 49** - O Departamento Estadual de Trân sito-DETRAN/RO, tem por finalidade o planejamento, a coordenação
+**Art. 4º** - O Departamento Estadual de Trân sito-DETRAN/RO, tem por finalidade o planejamento, a coordenação
 
 06/ 2//60 010 01 t/62011 GOTEO DO ERIDO DE BODOVIV сарівезе до солен A DE 08 78897 DE ТЕТ СОНЬГАИРИДУВ ИО ЗА DE COPUTER CTOI prea O COAR ANDOR DO RETUDO T91 1900 ERECTODO E ELEITO T те Ввертитиунке ETOR PERTON SERRERO I DE ARREITO-DEIRARO ATRITIDYDE E CORBERENCTY Beber comento OFEITOSL 80120091 20rTe de Впра TGO?
 
@@ -167,7 +167,7 @@ V - órgãos executivos: 1 - Diretoria Administrativa e Finan ceira: 1.1 - Divis
 
 ##### SEÇÃO I DO ÓRGÃO DELIBERATIVO DO CONSELHO DIRETOR
 
-**Art. 99** - O Conselho Diretor é a reunião dos diretores do Departamento Estadual de Trânsito-DETRAN-RO sob a presidência do Diretor-Geral para a tomada de decisões refe rentes a assuntos de interesse geral e coordenação dos objeti
+**Art. 9º** - O Conselho Diretor é a reunião dos diretores do Departamento Estadual de Trânsito-DETRAN-RO sob a presidência do Diretor-Geral para a tomada de decisões refe rentes a assuntos de interesse geral e coordenação dos objeti
 
 08. Gobinete do Governador vos, diretrizes, orçamentos e procedimentos.
 

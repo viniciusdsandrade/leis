@@ -26,7 +26,7 @@ O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta 
 
 Art. lQ - Fica denominado de JOS~ MARIA DA SILVA, a ponte construída sobre o Sangradouro do Açude de Engenheiros Avidos.
 
-Art. 2Q - Esta Lei entrará em vigor na data de sua publicação, ficando revogadas as disposições em contrário.
+Art. 2º - Esta Lei entrará em vigor na data de sua publicação, ficando revogadas as disposições em contrário.
 
 PALACIO DO GOVERNO DO ESTADO DA PARA!BA, em João Pessoa, 11 de outubro de 1990; 102Q da Proclamação da República.
 

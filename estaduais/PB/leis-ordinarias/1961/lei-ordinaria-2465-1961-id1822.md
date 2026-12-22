@@ -21,9 +21,9 @@ LEI N.2"465 de 12 de Outubro de 19 61 Reconhece de utilidade pública e autoriza
 
 O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta e eu sancio no a seguinte Lei:
 
-**Art. 19** Fica reconhecida de utilidade pública e autori za o Govêrno do Estado a conceder uma subvenção de C$30.000, 00(trin ta mil cruzeiros) anuais, ao Centro Catequético, da Paróquia Piancó.
+**Art. 1º** Fica reconhecida de utilidade pública e autori za o Govêrno do Estado a conceder uma subvenção de C$30.000, 00(trin ta mil cruzeiros) anuais, ao Centro Catequético, da Paróquia Piancó.
 
-**Art. 28** - Fica, igualmente, o Poder Executivo autoriza do a abrir o crédito especial necessário, para o cumprimento desta Lei.
+**Art. 2º** - Fica, igualmente, o Poder Executivo autoriza do a abrir o crédito especial necessário, para o cumprimento desta Lei.
 
 **Art. 3º** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pes - soa, 12 de outubro de 1961; 722 da Proclamação da República. umbt
 

@@ -21,10 +21,10 @@ LEI N. 534, de 21 de fevereiro de 19 51. Considera de utilidade pública o Abrig
 
 O Governador do Estado da Paraíba, Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 12** - É considerado de utilidade públi ca o Abrigo "Melo Matos", da Capital do Estado.
+**Art. 1º** - É considerado de utilidade públi ca o Abrigo "Melo Matos", da Capital do Estado.
 
-**Art. 20** - Fica assegurada à mesma institui ção a subvenção mensal de três mil cruzeiros (C) 3.000,00 ).
+**Art. 2º** - Fica assegurada à mesma institui ção a subvenção mensal de três mil cruzeiros (C) 3.000,00 ).
 
-**Art. 32** - Esta lei vigorará a partir de 10 de janeiro dêste ano, ficando aberto o crédito de trinta seis mil cruzeiros (0 36.000,00 ), para atender, no corrente exercício, è despêsa dela decorrente. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 21 de fevereiro de 1951. Opias Macufor
+**Art. 3º** - Esta lei vigorará a partir de 10 de janeiro dêste ano, ficando aberto o crédito de trinta seis mil cruzeiros (0 36.000,00 ), para atender, no corrente exercício, è despêsa dela decorrente. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 21 de fevereiro de 1951. Opias Macufor
 
 Publicado no DIARIO OFICIAL de 25 do corrente. SECRETARIA DO GOVERNO, 26-Fevereiro-1951

@@ -19,8 +19,8 @@ ESTADO DA PARAÍBA ASSEMBLEIA LEGISLATIVA João Pessoa, P. B. IEI R° 1.048, DE 
 
 O Presidente da Assembléia faz saber que o Poder Ie- eislativo do Estaco decreta e promiga a seguinte Lei:
 
-**Art. 18** - Fica o Poder Exocutivo autorizado a conos- der a Mite Rodrigues Poreira, viúva de Prencisco Gomes Pereira, tol daio roformado da Polícia Militar do Estaco, uma pensão mensal de 1$ 4,00,00 (cuatrocentos cruzeiros).
+**Art. 1º** - Fica o Poder Exocutivo autorizado a conos- der a Mite Rodrigues Poreira, viúva de Prencisco Gomes Pereira, tol daio roformado da Polícia Militar do Estaco, uma pensão mensal de 1$ 4,00,00 (cuatrocentos cruzeiros).
 
-**Art. 28** - O Govêro do Estado está autorizado tambén a abrir o crédito necessário a execução de presente bel.
+**Art. 2º** - O Govêro do Estado está autorizado tambén a abrir o crédito necessário a execução de presente bel.
 
-**Art. 38** - Revogan-se as disposições en contrário. Paço da Assembléia Logislativa do Estado de Paraiba, 10 de Abril de 1524. PRESIDENTS налі/ове Піка. 2azL\* 18 SECITÁRTO (cit1 20 DECERTÁRIO Publicado no DIÁRIO DA ASSEMBLÉIA LEGISLATIVA de 13 - Abr11 - 1954
+**Art. 3º** - Revogan-se as disposições en contrário. Paço da Assembléia Logislativa do Estado de Paraiba, 10 de Abril de 1524. PRESIDENTS налі/ове Піка. 2azL\* 18 SECITÁRTO (cit1 20 DECERTÁRIO Publicado no DIÁRIO DA ASSEMBLÉIA LEGISLATIVA de 13 - Abr11 - 1954

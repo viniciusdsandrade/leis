@@ -21,7 +21,7 @@ LEI COMPLEMENTAR N° 12, de 21 de novembro de 1991 Modifica dispositivos da Lei 
 
 O Governador do Estado da Paraíba, Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 18** - O art. 44 da Lei Complementar n° 28, de
+**Art. 1º** - O art. 44 da Lei Complementar n° 28, de
 
 de julho de 1982 (LEI ORGÂNICA DO MINISTÉRIO PÚBLICO), com a nova redação da da pela Lei Complementar n° 08, de 21 de janeiro de 1991, passa a vigorar com as seguintes modificações: "Art. 44 -
 
@@ -43,7 +43,7 @@ II - • ....... 01) 02) 03) 04) 05) 06) 07) 08) aos 19 e 29 Promotores de Justi
 
 - 3 -
 
-**Art. 28** - O artigo 45 da Lei Complementar n° 28, de 06 de julho de 1982 (LEI ORGÂNICA DO MINISTERIO PÚBLICO), com a nova redação dada pela Lei Complementar n° 08, de 21 de janeiro de 1991, passa a vigorar com as seguintes modificações: "Art. 45 - Os Promotores de Justiça das Comarcas de Patos, Cajazeiras, Sousa, Piancó, Santa Rita, Guarabira, Bayeux, Pombal, Itaporanga e Esperança serão classificados em ordem numérica ascendente, exercendo as atribuições que lhes são pertinentes junto ao Juizo respectivo, incumbindo-lhes:
+**Art. 2º** - O artigo 45 da Lei Complementar n° 28, de 06 de julho de 1982 (LEI ORGÂNICA DO MINISTERIO PÚBLICO), com a nova redação dada pela Lei Complementar n° 08, de 21 de janeiro de 1991, passa a vigorar com as seguintes modificações: "Art. 45 - Os Promotores de Justiça das Comarcas de Patos, Cajazeiras, Sousa, Piancó, Santa Rita, Guarabira, Bayeux, Pombal, Itaporanga e Esperança serão classificados em ordem numérica ascendente, exercendo as atribuições que lhes são pertinentes junto ao Juizo respectivo, incumbindo-lhes:
 
 I -
 
@@ -73,8 +73,8 @@ X - aos 19 e 28 Promotores de Justiça da Comarca de Esperança, funcionar, no q
 
 **§ 40** - Relativamente às Curadorias com atribuições junto aos Juizados Especiais Cíveis, o Egrégio Colégio de Procuradores de Justiça deliberará, por resolução, acerca da necessidade, ou não, de sua instalação. $ 50 - A medida em que Varas forem sendo criadas ou desdobradas nestas Comarcas, operar-se- á, automaticamente, a criação ou desdobramento da Promotoria de Justiça correspondente, de forma a que haja, sempre, tantas Promotorias de Justiça quantas sejam Varas existentes".
 
-**Art. 30** - O Promotor de Justiça titular da atual Promotoria de Justiça única das Comarcas de Pombal e Itaporanga pO derá optar pela titularidade da 2ª Promotoria de Justiça ou pela Curadoria dos direitos difusos das referidas Comarcas.
+**Art. 3º** - O Promotor de Justiça titular da atual Promotoria de Justiça única das Comarcas de Pombal e Itaporanga pO derá optar pela titularidade da 2ª Promotoria de Justiça ou pela Curadoria dos direitos difusos das referidas Comarcas.
 
-**Art. 40** - As atribuições dos membros do Ministério Público referidos nesta Lei somente vigorarão a partir da instalação dos Tribunais do Júri e das Varas criadas pela Lei 5.434/91, mantidas as atribuições atuais.
+**Art. 4º** - As atribuições dos membros do Ministério Público referidos nesta Lei somente vigorarão a partir da instalação dos Tribunais do Júri e das Varas criadas pela Lei 5.434/91, mantidas as atribuições atuais.
 
-**Art. 50** - Respeitado o disposto no artigo anterior, esta Lei entrará em vigor na data de sua publicação, revogadas as disposições legais em contrário. PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 21 de novembro de 1991; 1030 da Proclamação da República. are CÍCERO DE LUCENA FILHO GOVERNADOR EM EXERCÍCIO
+**Art. 5º** - Respeitado o disposto no artigo anterior, esta Lei entrará em vigor na data de sua publicação, revogadas as disposições legais em contrário. PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 21 de novembro de 1991; 1030 da Proclamação da República. are CÍCERO DE LUCENA FILHO GOVERNADOR EM EXERCÍCIO

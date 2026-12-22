@@ -29,8 +29,8 @@ O GOVERNADOR DO ESTADO DE RONDÔNIA, fa ço saber que a Assembléia Legislativa 
 
 **Art. 3º** - Os custos deste abastecimento, serão debitados em conta mensal das entidades públicas abrangi das por esta Lei.
 
-**Art. 40** - Esta Lei entra em vigor na da ta de sua publicação.
+**Art. 4º** - Esta Lei entra em vigor na da ta de sua publicação.
 
-**Art. 59** - Revogam-se as disposições em contrário. Palácio do Governo do Estado de Rondô nia, em 19 de novembro de 1991, 1030 da República. OSWALDO PIANA FILHO Governador
+**Art. 5º** - Revogam-se as disposições em contrário. Palácio do Governo do Estado de Rondô nia, em 19 de novembro de 1991, 1030 da República. OSWALDO PIANA FILHO Governador
 
 Oficial ді Diário #° 2415 de dia 2/1 Pubicado

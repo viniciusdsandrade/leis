@@ -21,6 +21,6 @@ LEI N.° 4.076 de 19 79 , de 13 de julho Autoriza a criação de uma Escola de 1
 
 O GOVERNADOR DO ESTADO DA PARAIBAI Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 10** - Fica o Poder Executivo Estadual au torizado a criar uma Escola de lo Grau no povoado de São José de Pilar, município de Pilar, de primeira categoria.
+**Art. 1º** - Fica o Poder Executivo Estadual au torizado a criar uma Escola de lo Grau no povoado de São José de Pilar, município de Pilar, de primeira categoria.
 
-**Art. 29** - Esta Lei entrara em vigor na data de sua publicação, revogadas as disposições em contrario. PALACIO DO GOVERNO DO ESTADO DA PARAIBA, em João Pessoa, em 13 de julho de 1979; 910 da Proclamação da Republica. \_Fan TARCISIO DE MIRANDA BURITY
+**Art. 2º** - Esta Lei entrara em vigor na data de sua publicação, revogadas as disposições em contrario. PALACIO DO GOVERNO DO ESTADO DA PARAIBA, em João Pessoa, em 13 de julho de 1979; 910 da Proclamação da Republica. \_Fan TARCISIO DE MIRANDA BURITY

@@ -25,7 +25,7 @@ Define reajuste no subsídio dos Defensores Públicos do Estado da Paraíba e d�
 
 O PRESIDENTE DA ASSEMBLÉIA LEGISLATIVA DO ESTADO DA PARAÍBA; Faço saber que o Governador do Estado da Paraíba adotou a Medida Provisória nO 186, de 25 de janeiro de 2012; que a Assembléia Legislativa aprovou, e eu, Ricardo Marcelo, Presidente da Mesa da Assembléía Legislativa, para os efeitos do disposto na Emenda Constitucional nO 32 de 2001 da Constituição Federal e do Art. 63, § 3° da Constituição do Estado da Paraíba ele a Resolução nO 982/2005 da Assembléia Legislativa, PROMULGO, a seguinte Lei:
 
-**Art. 10** Fica reajustado o subsídio dos Defensores Públicos do Estado da Paraíba, disciplinado na Lei nO 8.680, de 04 de novembro de 2008, em 13% (treze por cento), sendo o reajuste inlplementado em duas parcelas iguais e não cumulativas de 6,5% (seis e meio por cento), sendo a primeira em 10 de janeiro de 2012, e a segunda em 10 de julho de 2012.
+**Art. 1º** Fica reajustado o subsídio dos Defensores Públicos do Estado da Paraíba, disciplinado na Lei nO 8.680, de 04 de novembro de 2008, em 13% (treze por cento), sendo o reajuste inlplementado em duas parcelas iguais e não cumulativas de 6,5% (seis e meio por cento), sendo a primeira em 10 de janeiro de 2012, e a segunda em 10 de julho de 2012.
 
 **Art. 2°** Esta Lei entra em vigor na data de sua publicação.
 

@@ -21,8 +21,8 @@ LEI N° 194, DE 9 DE NOVEMBRO DE 1948 Autoriza o Govêrno do Estado\_a abrir cre
 
 O Presidente da Assembléia faz saber que o Poder Legislativo do Estado decreta e promulga a seguinte Lei:
 
-**Art. 18** - Fica o Governador do Estado autoriza do a abrir o credito de @$ 150.000,00 ( Cento e cinquenta m11 cruzeiros ) para a construção de um prédio, destinado à Ca - deia Publica da cidade de Alagoa Grande.
+**Art. 1º** - Fica o Governador do Estado autoriza do a abrir o credito de @$ 150.000,00 ( Cento e cinquenta m11 cruzeiros ) para a construção de um prédio, destinado à Ca - deia Publica da cidade de Alagoa Grande.
 
-**Art. 28** - Revogam-se as disposições em contrário. Paço da Assembléia Legislativa do Estado da Pa raíba, em 9 de Novembro de 1948. PRESIDENTE park, pilhese Fronta 18 SECRETARIC 28 SECRETÁRIO
+**Art. 2º** - Revogam-se as disposições em contrário. Paço da Assembléia Legislativa do Estado da Pa raíba, em 9 de Novembro de 1948. PRESIDENTE park, pilhese Fronta 18 SECRETARIC 28 SECRETÁRIO
 
 PUBLICADA no Diário Oficial do dia de no- veabro corrente. JECRITARIA DA ASSEMOLÈLA LAGIOLATIVA? de novantaro de 1948.

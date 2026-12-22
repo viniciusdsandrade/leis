@@ -27,11 +27,11 @@ Institui o Dia Estadual do Ministro Evangélico.
 
 o GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 10** Fica instituído o Dia Estadual do Ministro Evangélico, a ser comemorado anualmente no 30 domingo de julho.
+**Art. 1º** Fica instituído o Dia Estadual do Ministro Evangélico, a ser comemorado anualmente no 30 domingo de julho.
 
 **Art. 2°** Esta Lei entra em vigor na data de sua publicação.
 
-**Art. 30** Revogam-se as disposições em contrário.
+**Art. 3º** Revogam-se as disposições em contrário.
 
 PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 27 de abr il de 2006; 1180 da Proclamação da República.
 

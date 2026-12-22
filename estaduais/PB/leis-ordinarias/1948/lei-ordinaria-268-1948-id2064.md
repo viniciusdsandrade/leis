@@ -21,10 +21,10 @@ LEI N° 268, DE 15 DE DEZEMBRO DE 1948 Restaura denominação de distrito e vila
 
 O Presidente da Assembléia faz saber que o Poder Legislativo do Estado decreta e promulga a seguinte Lei:
 
-**Art. 18** - o distrito e vila de Talassui, no mu nicípio de Brejo do Cruz, passará a ter a sua antiga denominação de Belém.
+**Art. 1º** - o distrito e vila de Talassui, no mu nicípio de Brejo do Cruz, passará a ter a sua antiga denominação de Belém.
 
-**Art. 28** - A presente Lei entrara em vigor a par tir de 18 de Janeiro de 1949.
+**Art. 2º** - A presente Lei entrara em vigor a par tir de 18 de Janeiro de 1949.
 
-**Art. 38** - Revogam-se as disposições em contrário. Paço da Assembléia Legislativa do Estado da Pa raíba, em 15 de Dezembro de 1948. Husio dedico bant, УЕРМ/
+**Art. 3º** - Revogam-se as disposições em contrário. Paço da Assembléia Legislativa do Estado da Pa raíba, em 15 de Dezembro de 1948. Husio dedico bant, УЕРМ/
 
 Publionda no DI(9TO MICTIL de 17 de dezembro e3r- rente. SAOPOSARIA DA ASSORIÉIA INTELATIVA, 17-DeZENbIO- 19/18.

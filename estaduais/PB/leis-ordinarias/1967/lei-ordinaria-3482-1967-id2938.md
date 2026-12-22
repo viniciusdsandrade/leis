@@ -21,8 +21,8 @@ LEI N.° 3.482 , de 21 de Agôsto de 19 67 Reconhece de utilidade pública o Clu
 
 O GOVERNADOR DO ESTADO DA PARAIBA I Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 18** - Fica reconhecido de utilidade pública, o Clube de Imprensa da Paraíba, fundado aos 5 de agôsto de 1966, e com séde provisória no Edifício "José leal", nesta cidade, à rua Visconde de Pelotas, n° 149.
+**Art. 1º** - Fica reconhecido de utilidade pública, o Clube de Imprensa da Paraíba, fundado aos 5 de agôsto de 1966, e com séde provisória no Edifício "José leal", nesta cidade, à rua Visconde de Pelotas, n° 149.
 
-**Art. 29** - Esta lei entrará em vigor na data de sua publi cação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 21 de agôsto de 1967; 799 da Proclamação da República.
+**Art. 2º** - Esta lei entrará em vigor na data de sua publi cação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 21 de agôsto de 1967; 799 da Proclamação da República.
 
 PUBL'CA: OFICIAL DEST 1 19 6 2

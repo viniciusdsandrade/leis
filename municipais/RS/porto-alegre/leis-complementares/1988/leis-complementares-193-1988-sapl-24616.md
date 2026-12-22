@@ -12,7 +12,7 @@ versao_texto: "texto integral anexado no SAPL municipal; Processo 7254872548/198
 fonte: "https://legislacao.portoalegre.rs.gov.br/norma/24616"
 fonte_texto: "https://legislacao.portoalegre.rs.gov.br/media/sapl/public/normajuridica/sirel/LC%20193.pdf"
 sha256_fonte: "f14d210c38a50d7442e60119cb564831cbad0135dbbc423f3defa34f1f847aa2"
-sha256_texto: "cb3a0d87fa72ed8934cdf58e23383fe7b9f360ffca72417dc6d8d06df0196ff3"
+sha256_texto: "43f4d124727c2b02a7025dc8aaf54409d96667f48016aeb43018b1f1b2ac7fbc"
 baixado_em: "2026-12-22"
 ---
 
@@ -30,7 +30,7 @@ LEI COMPLEMENTAR Nº 193 Institui Áreas Funcionais de Interesse Urbanistico e d
 
 **Art. 2º** - A recuperação e renovação urbanística, objetivada pela instituição das Áreas Funcionais de que trata o artigo 1º, deverá prever equipamentos urbanos e comunitário patíveis com as necessidades geradas pelos núcleos de subabitação implantados.
 
-**Art. 39** - Aplica-se às Áreas Funcionais de Recupe ração Urbana a que se refere o artigo 1° desta Lei, o regime urbanístico vigorante na respectiva Unidade Territorial de Planejamento, até a definição de regime próprio.
+**Art. 3º** - Aplica-se às Áreas Funcionais de Recupe ração Urbana a que se refere o artigo 1° desta Lei, o regime urbanístico vigorante na respectiva Unidade Territorial de Planejamento, até a definição de regime próprio.
 
 **Art. 4º** - Fica instituída como Área Funcional de Interesse Público, na Unidade Territorial Residencial 09 da Unidade Territorial Seccional Intensiva 43, a área onde se localizam as instalações e equipamentos da TV Pampa e da Faculdade Ritter dos Reis, conforme graficado na planta que acompanha esta Lei Complementar.
 
@@ -58,9 +58,9 @@ IV - recuo para ajardinamento: 4,00m (quatro metros).
 
 Lei aplicar-se-a o regime urbanistico da res tinto na forma desta pectiva Unidade Territorial de Planejamento.
 
-**Art. 78** - Os limites das Áreas Funcionais institui das por esta Lei, graficados na planta que a acompanha, poderão ser objeto de ajuste, com vistas à sua maior precisão, mediante detalhamento aprovado pelo Conselho Municipal do Plano Diretor de Desenvolvimento Urbano.
+**Art. 7º** - Os limites das Áreas Funcionais institui das por esta Lei, graficados na planta que a acompanha, poderão ser objeto de ajuste, com vistas à sua maior precisão, mediante detalhamento aprovado pelo Conselho Municipal do Plano Diretor de Desenvolvimento Urbano.
 
-**Art. 88** - Observado o disposto no artigo 26 da Lei Complementar n° 43, de 21 de julho de 1979, esta
+**Art. 8º** - Observado o disposto no artigo 26 da Lei Complementar n° 43, de 21 de julho de 1979, esta
 
 Lei Complementar •...
 
@@ -68,7 +68,7 @@ Lei Complementar •...
 
 entra em vigor na data de sua publicação.
 
-**Art. 98** - Revogam-se as disposições em contrário. PREFEITURA MUNICIPAL DE PORTO ALEGRE, 28 de dezembro de 1988. Newton Paulo Baggio, Secretário do Planejamento Municipal. Regis stre-se e pub lique-se. to the fra Geralldo, antama, secretário do Governo Municipal. L /NCR
+**Art. 9º** - Revogam-se as disposições em contrário. PREFEITURA MUNICIPAL DE PORTO ALEGRE, 28 de dezembro de 1988. Newton Paulo Baggio, Secretário do Planejamento Municipal. Regis stre-se e pub lique-se. to the fra Geralldo, antama, secretário do Governo Municipal. L /NCR
 
 Mapa 1 LC 193 Folha 1/16
 

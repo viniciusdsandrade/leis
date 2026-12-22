@@ -19,7 +19,7 @@ LEL N° 3.460 DE 11 DE JANA RO DE 1967 Autoriza a constituição da COMPANHIA PA
 
 O GOVERNADOR DO ESTADO DA PARAIBA, usando das atribuições que lhe confere o art. 52, inciso I, da Constituição do Es tado, combinado com o art. 59, do Ato Institucional n° 2, de 27 de outu - bro de 1965 e com o art. 32, § 39, da Em enda Constitucional nº 1, de 22 de dezembro de 1965, sanciona e promulga a seguinte lei:
 
-**Art. 19** - Fica o Poder Executivo autorizado a constituir, por escritura pública, na forma da lei, uma sociedade de economia mista, por ações, vinculada à Secretaria da Agricultura, Indústria e Comércio, denominada COMPANHIA PARAIBANA DE SERVIÇOS AGROPECUARIOS (COPASA) com sede e foro em João Pessoa e jurisdição em todo o Estado.
+**Art. 1º** - Fica o Poder Executivo autorizado a constituir, por escritura pública, na forma da lei, uma sociedade de economia mista, por ações, vinculada à Secretaria da Agricultura, Indústria e Comércio, denominada COMPANHIA PARAIBANA DE SERVIÇOS AGROPECUARIOS (COPASA) com sede e foro em João Pessoa e jurisdição em todo o Estado.
 
 **Art. 29** - A COPASA terá por objetivo promover o desenvolvimento da economia rural, através da execução de serviços de mecanização agrícola, conservação do solo, manutenção e compra e venda de máquinas e materiais agropecuários, no cumprimento de programa -icultura, Indústria e Comércio. de trabalho da Secretaria da Art., 39 - A COPASA terá o capital inicial de duzentos milhões de cruzeiros (Cr$200.000,000) dividido em cento e quarenta mil ações ordinárias e sessenta mil preferenciais, no valor de hum mil
 

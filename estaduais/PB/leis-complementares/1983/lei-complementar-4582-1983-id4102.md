@@ -21,17 +21,17 @@ LEI N.° 4.582 de 19 83 dezembro Reajusta vencimentos, sa lários, gratificaçõ
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 10** - São reajustados os níveis de retribuição dos servidores - ativos e inativos - do Quadro Permanente e Quadro Especial da Secretaria do Poder Legislativo, observados os critérios desta
+**Art. 1º** - São reajustados os níveis de retribuição dos servidores - ativos e inativos - do Quadro Permanente e Quadro Especial da Secretaria do Poder Legislativo, observados os critérios desta
 
 Lei e valores mensais estabelecidos nos Anexos I, II, III, IV, V, VI, VII, VIII e IX.
 
-**Art. 20** - Ficam transformados em FAG-1 os atuais sim bolos FAG-2 e FAG-3, enquanto os atuais FAG-4 ficam transformados em FAG-2 e são reajustados nos termos do anexo X. Parágrafo Onico - As Funções Gratificadas correspondentes aos símbolos FG-1 e FG-2 são reajustados de acordo com o anexo XI.
+**Art. 2º** - Ficam transformados em FAG-1 os atuais sim bolos FAG-2 e FAG-3, enquanto os atuais FAG-4 ficam transformados em FAG-2 e são reajustados nos termos do anexo X. Parágrafo Onico - As Funções Gratificadas correspondentes aos símbolos FG-1 e FG-2 são reajustados de acordo com o anexo XI.
 
-**Art. 30** - Os salários dos servidores regidos pelo Di reito do Trabalho ficam reajustados de conformidade com os critérios e valores mensais estabelecidos no Anexo XII.
+**Art. 3º** - Os salários dos servidores regidos pelo Di reito do Trabalho ficam reajustados de conformidade com os critérios e valores mensais estabelecidos no Anexo XII.
 
-**Art. 40** - Os proventos e vantagens dos servidores inativos são reajustados para os valores constantes do Anexo XIII.
+**Art. 4º** - Os proventos e vantagens dos servidores inativos são reajustados para os valores constantes do Anexo XIII.
 
-**Art. 50** - E fixado em CR$ 1.200,00 (hum mil e duzentos cruzeiros), por dependente, o valor do Salário-Familia.
+**Art. 5º** - E fixado em CR$ 1.200,00 (hum mil e duzentos cruzeiros), por dependente, o valor do Salário-Familia.
 
 PUBLICADO NO D. OFICIAL DESTA DATA En 231/2/1983 Suedes
 

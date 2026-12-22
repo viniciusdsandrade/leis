@@ -21,13 +21,13 @@ LEI N. 474 de 3 de maio de 19 50. Cria o Serviço de Educação Sanitária.
 
 O Governador do Estado da Paraíba, Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Iei:
 
-**Art. 18** - Fica criado, no Departamento de Saúde, o Serviço de Educação Sanitária.
+**Art. 1º** - Fica criado, no Departamento de Saúde, o Serviço de Educação Sanitária.
 
 Art. 2e - O S.E.S. é constituido ainda, de uma Secção de Biblioteca.
 
 Art. 3e - O Serviço ora criado sera inte - grado por funcionários já lotados no próprio Departamento de Saúde.
 
-**Art. 40** - Fica criada a função gratificada de Chefe do Serviço de Educação Sanitária, mediante a grat1 ficação mensal de $ 400,00 ( quatrocentos cruzeiros ).
+**Art. 4º** - Fica criada a função gratificada de Chefe do Serviço de Educação Sanitária, mediante a grat1 ficação mensal de $ 400,00 ( quatrocentos cruzeiros ).
 
 **§ 10** - Só poderá ser indicado para essa fun ção o funcionarios que tiver realizado curso especializado referente ao serviço de educação ou estatística sanitária.
 
@@ -37,8 +37,8 @@ Publicada no DIARIO OFICIAL desta data. SECRETARIA DO GOVERNO, 4 de malo de 1950
 
 atribuições, a de orientar e dirigir os trabalhos da Secção de Bibliotéca.
 
-**Art. 52** - Dentro de sessenta ( 60 ) dias, contados da publicação desta lei, será baixado o Regiment o do Serviço de Educação Sanitária do Departamento de Saúde, dispondo sôbre a sua organização e fixando as atribuições do pessoal respectivo.
+**Art. 5º** - Dentro de sessenta ( 60 ) dias, contados da publicação desta lei, será baixado o Regiment o do Serviço de Educação Sanitária do Departamento de Saúde, dispondo sôbre a sua organização e fixando as atribuições do pessoal respectivo.
 
 Art. 6e - Esta Lei entrará em vigor a partir de le de janeiro de 1950.
 
-**Art. 70** - Revogam-se as disposições em con trario. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 3 de maio de 1950; 620 da Proclamação da República. Case & Tiguistas Selle ¡ue tentes e de Ses
+**Art. 7º** - Revogam-se as disposições em con trario. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 3 de maio de 1950; 620 da Proclamação da República. Case & Tiguistas Selle ¡ue tentes e de Ses

@@ -21,7 +21,7 @@ LEI N. 2.165 de 8 de Outubro de 19 59 Concede auxílio à Maternidade e Posto de
 
 O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta e eu sanci ono a seguinte Lei:
 
-**Art. 12** - Fica o Govêrno do Estado autorizado a conce der o auxílio até Cr$ 300.000,00 (trezentos mil cruzeiros), destinado à instalação e manutenção da Materidade e Posto de Puericultura de Cuité.
+**Art. 1º** - Fica o Govêrno do Estado autorizado a conce der o auxílio até Cr$ 300.000,00 (trezentos mil cruzeiros), destinado à instalação e manutenção da Materidade e Posto de Puericultura de Cuité.
 
 **Art. 2º** - A importância de que trata o artigo anterior será paga em duas prestações de cr$ 150.000,00 (cento e cinquenta mil cruzeiros).
 

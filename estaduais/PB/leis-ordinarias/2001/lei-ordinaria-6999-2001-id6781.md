@@ -33,7 +33,7 @@ Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei;
 
 b - ainda ao Norte e a Leste com o Município do COnde: Começa no marco de divisa n.º 25-0032, situado na margem do Rio Gramame, por uma reta vai ao Marco de Divisa n. 0 25-0033, de coordenadas 9.198,554 KmN e 286,667, situado na margem da Rodovia BR 101, segue por esta Rodovia até o marco de divisa n. 0 25-0034, de Coordenadas 9.195,55 KmN e 286,05 KmE, situado na divisa da propriedade Nossa Senhora das Neves e a Indústria Le Chef, segue por esta divisa de propriedade até o Marco de divisa n. 0 25-0057 de coordenadas 9.195,71 KmN e 287,67 KmE, situado à margem do Rio Boa Água, sobe por este Rio até sua nascente, por uma reta vai à nascente do Rio Graú e desce por este último rio até a foz do Riacho Massapê.
 
-**Art. 30** - Esta Lei entrar~ em vigor na data de sua publicação.
+**Art. 3º** - Esta Lei entrar~ em vigor na data de sua publicação.
 
 **Art. 4º** - Revogam-se as disposições em contrário.
 

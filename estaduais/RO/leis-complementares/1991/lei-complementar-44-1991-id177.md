@@ -31,7 +31,7 @@ O GOVERNADOR DO ESTADO DE RONDÔNIA, faço saber que a Assembleia Legislativa de
 
 Lei Complementar n° 42, de 19 de março de 1991.
 
-**Art. 49** - Fica exluído do Anexo II da Lei Complementar nº 42, de 19 de março de 1991, da unidade integrada da Secretaria de Estado da Saúde, o Hospital de Base Dr. Ary Pinheiro e os cargos de Diretor Geral, Administrador Hos pitalar e Diretor de Divisão.
+**Art. 4º** - Fica exluído do Anexo II da Lei Complementar nº 42, de 19 de março de 1991, da unidade integrada da Secretaria de Estado da Saúde, o Hospital de Base Dr. Ary Pinheiro e os cargos de Diretor Geral, Administrador Hos pitalar e Diretor de Divisão.
 
 **Art. 5º** - Esta Lei Complementar en tra em vigor na data de sua publicação.
 

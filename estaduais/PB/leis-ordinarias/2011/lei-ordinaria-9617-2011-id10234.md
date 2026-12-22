@@ -29,7 +29,7 @@ O GOVERNADOR DO ESTADO DA PARAÍBA:
 
 Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 10** Fica instituído o Dia Estadual do Voluntariado, a ser comemorado, anualmente, no dia 08 de dezembro.
+**Art. 1º** Fica instituído o Dia Estadual do Voluntariado, a ser comemorado, anualmente, no dia 08 de dezembro.
 
 **Art. 2** 0 Esta Lei entra em vigor na data de sua puhl icação.
 

@@ -29,7 +29,7 @@ O Presidente da ASSEMBLÉIA LEGISLATIVA faz saber que o Poder Legislativo decret
 
 **Art. 5º** - As despesas decorrentes da execução desta Resolu ção correrão à conta de recursos próprios consignados na Lei Orçamentária.
 
-**Art. 62** - Esta Resolução entrará em vigor na data de sua publicação, revogadas às disposições em contrário. SALA DAS SESSÕES DA ASSEMBLEIA LEGISLATIVA DO ESTADO DE ALA-
+**Art. 6º** - Esta Resolução entrará em vigor na data de sua publicação, revogadas às disposições em contrário. SALA DAS SESSÕES DA ASSEMBLEIA LEGISLATIVA DO ESTADO DE ALA-
 
 GOAS, em Maceió, 24 de Janeiro de 1995. BENEDITO DE LIRA Presidente PUBLICADO NA SECRETARIA DA ASSEMBLEIA LEGISLATIVA DO ESTADO DE ALAGOAS, em Maceió, 24 de Janeiro de 1995. Dr. ENIO BARBOSA LIMA Diretor-Geral
 

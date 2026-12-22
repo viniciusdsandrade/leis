@@ -25,9 +25,9 @@ O GOVEI~NADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta
 
 Art. lQ - Fica reconhecida de Utilidade Pública a FUNDAÇÃO ESTADUAL TANCREDO NEVES, com sede e foro na cidade de João Pessoa, Estado da Paraíba.
 
-Art. 2Q - Esta Lei entra em vigor na data de sua publicação.
+Art. 2º - Esta Lei entra em vigor na data de sua publicação.
 
-Art. 3Q - Revogam-se as disposições em contrário.
+Art. 3º - Revogam-se as disposições em contrário.
 
 PALÃCIO DO GOVERNO DO ESTADO DA PARA!BA, em João Pessoa, 0.8 de janeiro de 1993; lOSQ da Proclamação da Repúbl,! ca.
 

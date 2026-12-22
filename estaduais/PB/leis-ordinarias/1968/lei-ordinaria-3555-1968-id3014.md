@@ -21,7 +21,7 @@ LEI N° 3.55šîŘ Concede abono aos servidores estadu ais e dã outras providê
 
 O Governador do Estado da Paraíba, Paço saber que, nos termos do art. 54, inciso II, combinado com o art. 27, 5 19, da Constituição do Estado, sanciono e promulgo a seguinte lei:
 
-**Art. 19** - Aos servidores civis dos Poderes Legislativo, Judiciário e Executivo, ativos ou inativos, não beneficiados pela lei n° 3.448, de 13 de dezembro de 1966, é concedido um abono proporcional ao atual nível de vencimen to ou salário, calculado de acordo com a tabela seguinte: Vencimento ou salário até .......... Ncr$ 50,00 50% Pelo que exceder de Nor$ 50,00 até Ncr$ 100,00 35% Pelo que exceder de Ncr$ 100,00 até Ner$ 200,00 25% Pelo que exceder de Ncr$ 200,00 ............. 15% ...
+**Art. 1º** - Aos servidores civis dos Poderes Legislativo, Judiciário e Executivo, ativos ou inativos, não beneficiados pela lei n° 3.448, de 13 de dezembro de 1966, é concedido um abono proporcional ao atual nível de vencimen to ou salário, calculado de acordo com a tabela seguinte: Vencimento ou salário até .......... Ncr$ 50,00 50% Pelo que exceder de Nor$ 50,00 até Ncr$ 100,00 35% Pelo que exceder de Ncr$ 100,00 até Ner$ 200,00 25% Pelo que exceder de Ncr$ 200,00 ............. 15% ...
 
 **§ 19** - O disposto neste artigo não se aplica aos servi dores:
 

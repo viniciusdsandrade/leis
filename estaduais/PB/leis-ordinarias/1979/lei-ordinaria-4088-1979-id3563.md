@@ -25,8 +25,8 @@ O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e
 
 **Art. 2º** - O crédito de que trata o artigo anterior se destinara à integralização do aumento de capital do Banco do Estado da Paraíba S/A - BEP - de valor equivalente ao da operação de crédito, na forma do que dispõe a Resolução n° 474, de 24 de abril de 1975, da Diretoria do Banco Nacional de Desenvolvimento Econô mico - BNDE.
 
-**Art. 30** - Em garantia da operação autorizada por esta Lei, fica igualmente autorizado o Chefe do Poder Executivo a vincular recursos provenientes do Fundo de Participação dos Estados - FPE, até o montante do principal e encargos da referida operação.
+**Art. 3º** - Em garantia da operação autorizada por esta Lei, fica igualmente autorizado o Chefe do Poder Executivo a vincular recursos provenientes do Fundo de Participação dos Estados - FPE, até o montante do principal e encargos da referida operação.
 
-**Art. 49** - A administração estadual consignará nos orçamentos dos exercícios subsequentes, a partir de 1980, dotações necessárias à cobertura das amor tizações das prestações do principal e encargos do financiamento.
+**Art. 4º** - A administração estadual consignará nos orçamentos dos exercícios subsequentes, a partir de 1980, dotações necessárias à cobertura das amor tizações das prestações do principal e encargos do financiamento.
 
-**Art. 59** - Revogadas as disposições em contrario, esta Lei entrarã em vigor na data de sua publicação. PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 06 de se tembro de 1979; 919 da Proclamação da República. Sanit
+**Art. 5º** - Revogadas as disposições em contrario, esta Lei entrarã em vigor na data de sua publicação. PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 06 de se tembro de 1979; 919 da Proclamação da República. Sanit

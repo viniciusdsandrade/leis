@@ -27,9 +27,9 @@ Art. lQ - Fica o Poder Executivo autorizado a abrir crédito especial, ao orçam
 
 Lei nQ 5.669, de 16 de novembro de 1992, e será aplicado na mesma forma disciplinada na referida Lei.
 
-Art. 2Q - Esta Lei entra em vigor na data de sua publicação.
+Art. 2º - Esta Lei entra em vigor na data de sua publicação.
 
-Art. 3Q - Revogam-se as disposições em contrário.
+Art. 3º - Revogam-se as disposições em contrário.
 
 PALÃCIO DO GOVERNO DO ESTADO DA PARA!BA, em João Pessoa, 28 de dezembro de 1993; 105Q da Proclamaçã
 

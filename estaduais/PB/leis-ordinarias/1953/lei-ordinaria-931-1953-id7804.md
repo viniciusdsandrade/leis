@@ -21,10 +21,10 @@ LEI N. 931, de 23 de seterbro de 1953 Retifica o art. 18 da Lei n° 83l!, de ?! 
 
 O Governador do Estado da Paralba, Faço sober que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 18** - 1o art. 12 de Loi ne 834, de 2l: de Povorro de 1952, dê-se a seruinte redação: "Fica o Govêrno do Estado autorizado a concedor à firra J.I. Pedrosa de cidado de Campina Crendo, isonção dos impostos esteduais, polo prazo de cinco (5) anos para os produtos e sub-produtos do uro fábrica de óleo de resme firmo, e se insta- lor er qualquer cidade do Estado".
+**Art. 1º** - 1o art. 12 de Loi ne 834, de 2l: de Povorro de 1952, dê-se a seruinte redação: "Fica o Govêrno do Estado autorizado a concedor à firra J.I. Pedrosa de cidado de Campina Crendo, isonção dos impostos esteduais, polo prazo de cinco (5) anos para os produtos e sub-produtos do uro fábrica de óleo de resme firmo, e se insta- lor er qualquer cidade do Estado".
 
 Art. 2ª - Revogan-se as disposições en contrá rio. Palácio do Govêrno do Estado de Paraíba, er João Pessoa, 25 do setembro de 1953; 658 de Proclamação de Ro- pública. Partiumnle de tin
 
 Publicada no DIÁRIO OFICIAL desta data. SECRETARIA DO GOVERNO, 25-Setembro-1953
 
-**Art. 30** - Revogam-se as disposições em contra r10. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 24 de setembro de 1953; 650 da Proclamação da Republica.
+**Art. 3º** - Revogam-se as disposições em contra r10. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 24 de setembro de 1953; 650 da Proclamação da Republica.

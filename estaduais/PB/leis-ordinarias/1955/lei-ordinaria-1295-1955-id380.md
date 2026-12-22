@@ -21,8 +21,8 @@ LEI N. 1.295, de 26 de Considera de ut 11.1dade públi ca a União Gráfica Bene
 
 O Governador do Estado da Paraíba, Faço saber que o Poder Lerislativo decreta e eu sanciono a sepuinte Lei:
 
-**Art. 18** - Fica recomecide de utilidade pibli ca a "UNTÃO GRÁFICA BEIDTION: PARAfRA", desta Capital.
+**Art. 1º** - Fica recomecide de utilidade pibli ca a "UNTÃO GRÁFICA BEIDTION: PARAfRA", desta Capital.
 
-**Art. 29** - Esta Lei entrará en vigôr na data de sua publicação. Prlício do Govêrno do Estado da Far: 1ba, em João Pessoa, 26 de outubro de 1955, 678 da Proclamação da Repúbli ca• Dias herfor
+**Art. 2º** - Esta Lei entrará en vigôr na data de sua publicação. Prlício do Govêrno do Estado da Far: 1ba, em João Pessoa, 26 de outubro de 1955, 678 da Proclamação da Repúbli ca• Dias herfor
 
 1040 2>16 0

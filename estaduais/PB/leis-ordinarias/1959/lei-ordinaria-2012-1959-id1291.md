@@ -25,8 +25,8 @@ O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta 
 
 **Parágrafo único** - O auxílio a que se refere êste artigo será pago em duas prestações anuais.
 
-**Art. 22** - Fica o Govêrno do Estado igualmente autoriza do a abrir o crédito especial necessário ao cumprimento da presente Lei.
+**Art. 2º** - Fica o Govêrno do Estado igualmente autoriza do a abrir o crédito especial necessário ao cumprimento da presente Lei.
 
-**Art. 32** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraiba, em JoãoPe: soa 2 de Abril de 1959; 71° da Proclamação da República.
+**Art. 3º** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraiba, em JoãoPe: soa 2 de Abril de 1959; 71° da Proclamação da República.
 
 PUBLICADO NO D.O. TESTA LATA im 3 / 4 / 1959

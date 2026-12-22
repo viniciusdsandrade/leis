@@ -45,11 +45,11 @@ Publicado no Diário Oficial 1º 3314 do dia 26/07 1.95 123 00 OU VOC MERO Tao5a
 
 #### CAPÍTULO II Das Diretrizes Gerais para o Orçamento do Estado e suas alterações
 
-**Art. 20** - A elaboração do orçamento do Estado de Rondônia para o exercício de 1996, fundamentar-se-á pelos princípios constitucionais, pelas normas complementares e pelas diretrizes fixadas nesta Lei.
+**Art. 2º** - A elaboração do orçamento do Estado de Rondônia para o exercício de 1996, fundamentar-se-á pelos princípios constitucionais, pelas normas complementares e pelas diretrizes fixadas nesta Lei.
 
 **Art. 3º** - A Lei Orçamentária para o exer cício de 1996, compreendendo o Orçamento Fiscal, o Orçamento de Seguridade Social e o Orçamento de Investimentos das empre sas controladas pelo Estado, será elaborada conforme as dire trizes gerais constantes do Plano Plurianual do Estado e enca minhada à Assembléia Legislativa, conforme dispositivo consti tucional.
 
-**Art. 40** - A proposta orçamentária do Es tado para o exercício de 1996, será integrada por todos os Or gãos dos Poderes Executivo, Legislativo e Judiciário, do Mi nistério Público e do Tribunal de Contas do Estado, que compo rão os orçamentos, nos termos do artigo 3º desta Lei.
+**Art. 4º** - A proposta orçamentária do Es tado para o exercício de 1996, será integrada por todos os Or gãos dos Poderes Executivo, Legislativo e Judiciário, do Mi nistério Público e do Tribunal de Contas do Estado, que compo rão os orçamentos, nos termos do artigo 3º desta Lei.
 
 **Art. 5º** - A proposta orçamentária do Es tado para o exercício de 1996, conterá:
 
@@ -59,7 +59,7 @@ II - os programas de duração continuada, inclusive de investimentos, voltados 
 
 III - as ações de manutenção dos Órgãos da administração pública estadual, resultante da análise do com portamento da execução orçamentária dos exercícios anteriores a sua formulação.
 
-**Art. 69** - As propostas orçamentárias pa ra o exercício de 1996, do Poder Legislativo, do Poder Judi ciário, do Ministério Público e do Tribunal de Contas do Esta do serão encaminhadas ao Poder Executivo, até 30 de junho de 1995, para em conjunto com as propostas setoriais dos demais
+**Art. 6º** - As propostas orçamentárias pa ra o exercício de 1996, do Poder Legislativo, do Poder Judi ciário, do Ministério Público e do Tribunal de Contas do Esta do serão encaminhadas ao Poder Executivo, até 30 de junho de 1995, para em conjunto com as propostas setoriais dos demais
 
 03.
 
@@ -71,7 +71,7 @@ III - as ações de manutenção dos Órgãos da administração pública estadu
 
 **Art. 8º** - A Lei Orçamentaria incluira na previsão da receita e sua aplicação, todos os recursos de transferências, inclusive os recursos oriundos de convênios.
 
-**Art. 90** - Os valores da proposta orça mentária deverão ser corrigidos pela inflação medida pelo ín dice Geral de Preços de Mercado - IGPM, verificado no período de julho a dezembro de 1995, após a sanção da Lei Orçamentá ria.
+**Art. 9º** - Os valores da proposta orça mentária deverão ser corrigidos pela inflação medida pelo ín dice Geral de Preços de Mercado - IGPM, verificado no período de julho a dezembro de 1995, após a sanção da Lei Orçamentá ria.
 
 **Parágrafo único** - Durante o exercício financeiro de 1996, o orçamento-programa anual será corrigido no início de cada trimestre pela expectativa da inflação medi da pelo Indice Geral de Preços de Mercado (IGPM) ou por outro que venha substituí-lo.
 

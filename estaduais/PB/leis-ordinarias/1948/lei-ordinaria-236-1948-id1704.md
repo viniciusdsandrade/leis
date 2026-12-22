@@ -21,8 +21,8 @@ LEI N° 236, DE 1 DE DEZEMBRO DE 1948. Altera denominaçoes de duas vilas no mun
 
 O Presidente da Assembléia faz saber que o Poder Legislativo do Estado decreta e promulga a seguinte Lei:
 
-**Art. 18** - Voltam a denominar-se Alagôa da Roça • Matinhas as atuais vilas de Aldeia Velha e Camerim, do muni cípio de Alagôa Nova.
+**Art. 1º** - Voltam a denominar-se Alagôa da Roça • Matinhas as atuais vilas de Aldeia Velha e Camerim, do muni cípio de Alagôa Nova.
 
-**Art. 28** - Esta Lei entrará em vigor a partir de 18 de Janeiro de 1949, revogadas as disposições em contrário. Paço da Assembléia Legislativa do Estado da Paraíba, em 1 de Dezembro de 1948. Joah Faritz
+**Art. 2º** - Esta Lei entrará em vigor a partir de 18 de Janeiro de 1949, revogadas as disposições em contrário. Paço da Assembléia Legislativa do Estado da Paraíba, em 1 de Dezembro de 1948. Joah Faritz
 
 PUBLICADA NO DIARIO OFICIAL DESTA DATA. SECRETARIA DA ASSEMBLEIALEGISLATIVA, 2 de dezembro de 1948. - Is secretario

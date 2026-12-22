@@ -21,7 +21,7 @@ LEI N. 2.186 de 6 de Novembro de 1959 Subordina o Departamento de Publicidade à
 
 O Governador do Estado da Paraíba: Paço saber que o Poder Legislativo decreta e eu sanciono a serinte Lei:
 
-**Art. 19** - Fica o Departamento de Publicidade, cora vincu lado à Secretaria do Interior e Segurança Pública, subordinado à Secreta ria do Govêrno.
+**Art. 1º** - Fica o Departamento de Publicidade, cora vincu lado à Secretaria do Interior e Segurança Pública, subordinado à Secreta ria do Govêrno.
 
 **Art. 2º** - devogan-se as disposições en contrário. Palácio do Governo do Astado da Paraíba, en João Pessoa, 6 de Jovembro de 19591 719 da Proclamação de República. celle sea+
 

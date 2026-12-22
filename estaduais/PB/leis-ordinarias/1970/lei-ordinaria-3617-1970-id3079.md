@@ -39,6 +39,6 @@ II - A partir de Julho de 1970: Simbolos Valores PJ-1 e MP-1 1.000,0ął PJ-2 e 
 
 **Art. 4º** - As despesas decorrentes desta Lei, correrão por conta das dotações orçamentárias próprías.
 
-**Art. 50** - Esta lei entrará em vigor na data de sua pu-
+**Art. 5º** - Esta lei entrará em vigor na data de sua pu-
 
 - 3 - blicação, revogadas as disposições em contrário. Palacio do Govêrno do Estado da Paraíba, en João Pes - soa, 29 de junho de 1970; 820 da Proclamação da República

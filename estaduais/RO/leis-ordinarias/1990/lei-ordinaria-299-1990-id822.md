@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 299, de 18 de dezembro de 1990
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
 
 LEI NQ 299 , DE 1 DE DEZEMBRO DE 1990.
@@ -27,9 +29,9 @@ O GOVERNADOR DO ESTADO DE RONDÔNIA, faço saber que a Assembléia Legislativa d
 
 **Parágrafo único** - A operação de crédito mencionada neste artigo será realizada pela Centrais Elétricas de Ron dônia S.A.-CERON.
 
-Art. 2Q - Em garantia do financiamento contraído para as finalidades indicadas no artigo anterior, o Estado vinculará ao Banco da Amazônia S.A.-BASA as cotas do Fundo de Partici pação dos Estados-FPE.
+Art. 2º - Em garantia do financiamento contraído para as finalidades indicadas no artigo anterior, o Estado vinculará ao Banco da Amazônia S.A.-BASA as cotas do Fundo de Partici pação dos Estados-FPE.
 
-Art. 3Q - Esta Lei entra em vigor na da ta de sua publicação.
+Art. 3º - Esta Lei entra em vigor na da ta de sua publicação.
 
 **Art. 4°** - Revogam-se as disposições em contrário.
 

@@ -25,10 +25,10 @@ O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta 
 
 **Parágrafo único** - As beneficiárias, de Miriam Campos e sua filha Maria, somente perderão o direito à pensão prevista neste artigo, se vierem a contrair núpcias.
 
-**Art. 29** - A pensão correspondente aos filhos, sera integral mente paga a de Miriam Campos Leal, à proporção que os mesmos percam o direito aos benefícios desta Lei.
+**Art. 2º** - A pensão correspondente aos filhos, sera integral mente paga a de Miriam Campos Leal, à proporção que os mesmos percam o direito aos benefícios desta Lei.
 
-**Art. 38** - A pensão percebida pela beneficiária de Miriam / Campos Leal, será, por seu falecimento ou casamento, totalmente paga è beneficiária Maria, enquanto solteira.
+**Art. 3º** - A pensão percebida pela beneficiária de Miriam / Campos Leal, será, por seu falecimento ou casamento, totalmente paga è beneficiária Maria, enquanto solteira.
 
-**Art. 42** - Fica o Govêrno do Estado autorizado a abrir crédito necessário ao pagamento das despesas decorrentes desta Lei qual entrará em vigor na data de sua publicação, revogadas as diaport- ções em contrario. Palacio do Governo do Estado da Paraiba, en João Porvos, po de Janeiro de 1959, 71º da Proclamação da República.
+**Art. 4º** - Fica o Govêrno do Estado autorizado a abrir crédito necessário ao pagamento das despesas decorrentes desta Lei qual entrará em vigor na data de sua publicação, revogadas as diaport- ções em contrario. Palacio do Governo do Estado da Paraiba, en João Porvos, po de Janeiro de 1959, 71º da Proclamação da República.
 
 PUBLICADO NO D. O. LESTA LATA q Em 4 / 2 / 1359

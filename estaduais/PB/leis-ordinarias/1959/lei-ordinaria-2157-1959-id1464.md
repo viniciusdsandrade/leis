@@ -29,7 +29,7 @@ O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta 
 
 **Art. 3º** - ... (VITADO).
 
-**Art. 49** - Para atender às despesas decorrentes da execução da presente Lei, fica o Poder Executivo autorizado a abrir un crédito espe cial até a importância de 0$ 150.000,00 (cento e cinquenta mil cruzeiros).
+**Art. 4º** - Para atender às despesas decorrentes da execução da presente Lei, fica o Poder Executivo autorizado a abrir un crédito espe cial até a importância de 0$ 150.000,00 (cento e cinquenta mil cruzeiros).
 
 **Art. 5º** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrario. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 12 de Setemiro de 1959, 112 da Proclamação da República. foi teman de Lisa
 

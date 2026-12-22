@@ -23,6 +23,6 @@ O Governador do Estado da Paraíba, Faço saber que o Poder Legislativo decreta 
 
 **Art. 1°** - Fica reconhecida como de utilidade publica a Escola Tecnica Profissional "Nazinha Galvão, desta Ca pital.
 
-**Art. 22** - Esta Lei entrara em vigor a partir de sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em Jo ao Pessoa, 20 de Julho de 1955, 678 da Proclamação da República.
+**Art. 2º** - Esta Lei entrara em vigor a partir de sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em Jo ao Pessoa, 20 de Julho de 1955, 678 da Proclamação da República.
 
 Publicado no DIÁRIO OFICIAL desta data. GABINETE CIVIE DO GOVERNADOS 22-Ju1h0-1955 SECRETARIO DO COVERNO

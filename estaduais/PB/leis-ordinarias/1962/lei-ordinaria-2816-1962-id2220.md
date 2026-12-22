@@ -23,7 +23,7 @@ O GOVERNADOR DO ESTADO DA PARAIBA I Faço saber que o Poder Legislativa decreta 
 
 Art. 1ª - Fica reconhecida de utilidade pública a União Brasileira de Escritores, Secção da Paraíba.
 
-**Art. 28** - ... (VETADO)
+**Art. 2º** - ... (VETADO)
 
 **Art. 3º** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João 742 da Proclamação da Repúbli Pessoa, 17 de fevereiro de 1962; ca.
 

@@ -77,7 +77,7 @@ Parágrafo 2Q - A resposta às consultas previstas no inciso IX, deste artigo te
 
 Parágrafo )Q - Será parte essencial das decisões do Tribunal ou de suas Câmaras o relatório do Conselheiro-Re !ator, de que constarão as conclusões da instrução, inclusive do Re latório de auditoria, da defesa do responsável, do parecer do Minis tério Público junto ao Tribunal, bem como a fundamentação doutrinária, jurisprudencial e legal do voto do Relator.
 
-Art. 2Q - Para o desempenho de sua competência o Tribunal receberá, em cada exercício, o rol de responsáveis e suas alterações, e outros documentos ou informações que considerar necessários, na forma estabelecida no Regimento Interno.
+Art. 2º - Para o desempenho de sua competência o Tribunal receberá, em cada exercício, o rol de responsáveis e suas alterações, e outros documentos ou informações que considerar necessários, na forma estabelecida no Regimento Interno.
 
 Parágrafo Onico - O Tribunal poderá solicitar ao Secretário de Estado ou de Município supervisor da área, a autoridade de nível hierárquico equivalente ou a Prefeito outros e- !ementes indispensáveis ao exercício de sua competência.
 
@@ -87,7 +87,7 @@ Art. JQ - Ao Tribunal de Contas do Estado,no âmbito de sua competência e juris
 
 #### Capítulo II Jurisdição
 
-Art. 4Q - O Tribunal de Contas do Estado tem jurisdição própria e privativa em todo o território estadual, sobre as pessoas e matérias sujeitas à sua competência.
+Art. 4º - O Tribunal de Contas do Estado tem jurisdição própria e privativa em todo o território estadual, sobre as pessoas e matérias sujeitas à sua competência.
 
 Art. SQ - A jurisdição do Tribunal abrange:
 
@@ -117,7 +117,7 @@ IX - as pessoas físicas e jurídicas comprovadamente coniventes com qualquer da
 
 ##### Seção I Tomada e Prestação de Contas
 
-**Art. 60** - Estão sujeitas à tomada de contas e, ressalvado o disposto no inciso XXXV do art. so, da Constituição Federal, só por decisão do Tribunal de Contas do Estado podem ser liberadas dessa responsabilidade as pessoas indicadas nos incisos I a VI do art. so, desta Lei.
+**Art. 6º** - Estão sujeitas à tomada de contas e, ressalvado o disposto no inciso XXXV do art. so, da Constituição Federal, só por decisão do Tribunal de Contas do Estado podem ser liberadas dessa responsabilidade as pessoas indicadas nos incisos I a VI do art. so, desta Lei.
 
 **Art. 70** - As contas a que se refere o artigo anterior serão anualmente submetidas a julgamento do Tribunal, sob a forma de tomada ou prestação de contas, em qualquer caso organiza das segundo instrução normativa específica e abrangendo todos os re cursos, orçamentários ou não, sob a responsabilidade da unidade ou entidade.
 
@@ -137,7 +137,7 @@ de logo, a julgamento pelo Tribunal de Contas do Estado, se o valor do dano caus
 
 Parágrafo 3Q - Se o dano for de valor inferior à quantia referida no parágrafo anterior, a tornada de contas especial será anexada ao processo da respectiva tornada ou prestação de contas anual do administrador ou ordenador de despesa, para julgamento em conjunto.
 
-Art. 9Q - Integrarão a tornada ou prestação de contas, inclusive a tornada de contas especial, dentre outros ele mentes estabelecidos no Regimento Interno, os seguintes:
+Art. 9º - Integrarão a tornada ou prestação de contas, inclusive a tornada de contas especial, dentre outros ele mentes estabelecidos no Regimento Interno, os seguintes:
 
 I - relatório de gestão;
 

@@ -23,7 +23,7 @@ Lei n° 8.427, de 10 de dezembro de 2007, e dá outras providências.
 
 o GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 10** Fica acrescido o parágrafo único ao artigo 24, c criados os artigos 38-A e 39-A, na Lei nO8.427, de 10 de dezembro de 2007, com o seguinte teor:
+**Art. 1º** Fica acrescido o parágrafo único ao artigo 24, c criados os artigos 38-A e 39-A, na Lei nO8.427, de 10 de dezembro de 2007, com o seguinte teor:
 
 "Art. 24 . .......... ..... ......... .... .
 

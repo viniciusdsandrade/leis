@@ -21,10 +21,10 @@ LEI N.° 4.963 Reconhece de utilidade pública a ASSOCIAÇÃO BRASILEIRA DE JORN
 
 O PRESIDENTE DA ASSEMBLÉIA LEGISLATIVA DO ESTADO, nO exeI cício do cargo de GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 19** - Fica reconhecida de Utilidade Pública a Associa ção Brasileira de Jornalistas e Escritores de Turismo-ABRAJET/PB com sede na Av. Getúlio Vargas, 301 - Centro- João Pessoa-PB.
+**Art. 1º** - Fica reconhecida de Utilidade Pública a Associa ção Brasileira de Jornalistas e Escritores de Turismo-ABRAJET/PB com sede na Av. Getúlio Vargas, 301 - Centro- João Pessoa-PB.
 
-**Art. 28** - Esta Lei entrará em vigor na data de sua publicação.
+**Art. 2º** - Esta Lei entrará em vigor na data de sua publicação.
 
-**Art. 39** - Revogam-se as disposições em contrário. Palácio do Governo do Estado da Paraíba, em João Pessoa , outubro de 1987; 999 da Proclamação da República. 01 de DẸP. JOSE FERNANDES DE LIMA PRESIDENTE DA ASSEMBLEIA LEGISLATIVA, NO EXERCÍCIO DO CARGO DE GOVERNADOR DO ESTADO DA PARAÍBA
+**Art. 3º** - Revogam-se as disposições em contrário. Palácio do Governo do Estado da Paraíba, em João Pessoa , outubro de 1987; 999 da Proclamação da República. 01 de DẸP. JOSE FERNANDES DE LIMA PRESIDENTE DA ASSEMBLEIA LEGISLATIVA, NO EXERCÍCIO DO CARGO DE GOVERNADOR DO ESTADO DA PARAÍBA
 
 PUBLICADO NO D. OFICIAL DESTA DATA Em O21 10 / 1987 SECRETARIA DO GOVERNO

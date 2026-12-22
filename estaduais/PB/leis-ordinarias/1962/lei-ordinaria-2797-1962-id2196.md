@@ -23,9 +23,9 @@ O GOVERNADOR DO ESTADO DA PARAIBA I Faço saber qua o Poder Legislativo decreta 
 
 **Art. 1º** - Fica o Poder Executivo autorizado a abrir o crédito especial de 0$200.000,00 (duzentos mil cruzeiros atra vés da Secretaria de Viação e Obras Públicas, para atender à reconstrução do Grupo Escolar, de Antenor Navarro.
 
-**Art. 29** - O crédito especial a que se refere a presente Lei, será diidido em 2 (dois) orçamentos e efetuando-se os pagamentos por semestre.
+**Art. 2º** - O crédito especial a que se refere a presente Lei, será diidido em 2 (dois) orçamentos e efetuando-se os pagamentos por semestre.
 
-**Art. 32** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Faraíba, en João Pessoa, 14 de fevereiro de 1962; 738 da Proclamação da Repúbli ca • ECLi
+**Art. 3º** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Faraíba, en João Pessoa, 14 de fevereiro de 1962; 738 da Proclamação da Repúbli ca • ECLi
 
 PUBLICADO NO HO
 

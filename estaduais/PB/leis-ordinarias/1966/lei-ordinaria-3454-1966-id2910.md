@@ -21,7 +21,7 @@ O GOVERNADOR DO ESTADO DA PARAÍBA, usando das atribuições que lhe confere o a
 
 #### CAPÍTULO I Da Incidência
 
-**Art. 19** - O impôsto sôbre circulação de mercadorias tem como fato gerador a saída destas de estabelecimento comercial, industrial ou produtor.
+**Art. 1º** - O impôsto sôbre circulação de mercadorias tem como fato gerador a saída destas de estabelecimento comercial, industrial ou produtor.
 
 **§ 19** - Equipara-se à saída:
 
@@ -39,7 +39,7 @@ PUBLICADO NO D. OFICIAL DESTA DATA Em 311\_ 12 1 1266 Rep. ens 1 1.67
 
 **§ 30** - Para efeito desta lei, considera-se mercadoria qualquer bém móvel corpóreo, novo ou usado, inclusive comoventes.
 
-**Art. 28** - Não constitui fato gerador a saída:
+**Art. 2º** - Não constitui fato gerador a saída:
 
 I - de mercadoria remetida a outro estabelecimento do mes mo contribuinte ou de terceiro, dentro do Estado, para fias de industrialização, desde que o produto final tenha de retomar ao estabelecimento de origem no prazo e na forma estabelcidos no regulamento;
 
@@ -53,7 +53,7 @@ a) remetido de um para outro estabelecimento produtor, do mesmo contribuinte ou 
 
 b) da devolução do produto de que trata a alínea anterior ao estabelecimento de origem.
 
-**Art. 30** - considera-se local da operação aquêle em que se encontrar a mercadoria no momento da ocorrência do fato gerador.
+**Art. 3º** - considera-se local da operação aquêle em que se encontrar a mercadoria no momento da ocorrência do fato gerador.
 
 **§ 19** - Nos casos de que trata o § 10 do art. 1°, considera-se local da operação e do estabelecimento alienante.
 
@@ -67,7 +67,7 @@ II - no momento da transmissão do título representativo da mercadoria.
 
 #### CAPÍTULO II Das Isenções
 
-**Art. 40** - São isentas do impôsto:
+**Art. 4º** - São isentas do impôsto:
 
 I - a saída de gêneros alimentícios de primeira necessidade constantes de lista aprovada pelo Poder Executivo, decorrente de venda a vare jo, diretamente a consumidor, desde que afetuada pelo próprio produtor;
 
@@ -85,7 +85,7 @@ VII - a saída de vasilhames vazios em devolução ao estabeleci mento de origem
 
 #### CAPÍTULO III Da Aliquota e Base de Cálculo
 
-**Art. 50** - A alíquota do impôsto será fixada em Decreto do Chefe doPoder Executivo ... (VETADO).
+**Art. 5º** - A alíquota do impôsto será fixada em Decreto do Chefe doPoder Executivo ... (VETADO).
 
 - 4 =
 

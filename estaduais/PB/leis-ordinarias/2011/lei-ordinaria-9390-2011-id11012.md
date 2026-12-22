@@ -29,9 +29,9 @@ O GOVERNADOR DO ESTADO DA PARAÍBA:
 
 Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 10** O São João de Campina Grande conhecido internacionalmente corno "O Maior São João do Mundo", passa a ser considerado Patrimônio Cultural e Imaterial do Estado da Paraíba, de acordo com o Art. 216 da Constituição Estadual.
+**Art. 1º** O São João de Campina Grande conhecido internacionalmente corno "O Maior São João do Mundo", passa a ser considerado Patrimônio Cultural e Imaterial do Estado da Paraíba, de acordo com o Art. 216 da Constituição Estadual.
 
-**Art. 20** Esta Lei entra em vigor na data de sua publicação.
+**Art. 2º** Esta Lei entra em vigor na data de sua publicação.
 
 PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 28 de junho , de 2011; 1230 da Proclamação da República.
 

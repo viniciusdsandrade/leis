@@ -27,6 +27,6 @@ O Governador do Estado da Paraíba: Faço saber que o Poder Legielativo decreta 
 
 **Art. 3º** - Constará dos futuros orçamentos a dotação correspondente à despesa da presente Lei.
 
-**Art. 42** - A presente Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pensoa, 11 de No - vembro de 19591 71º da Proclamação da República. sedu prá
+**Art. 4º** - A presente Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pensoa, 11 de No - vembro de 19591 71º da Proclamação da República. sedu prá
 
 PUBLICADO NO D.O. LESTA LATA Em /// 10

@@ -31,7 +31,7 @@ GOVERNADOR DO ESTADO DO PIAUI
 
 FAÇO saber que o Poder Legislativo decreta e eu sanciono e promulgo a seguinte Lei:
 
-**Art. 12** » Fica reconhecido de utilidade pública o CLUBE JUVENIL CPISTINCCAS TRENSB, de Cristino Castro - Pi.
+**Art. 1º** » Fica reconhecido de utilidade pública o CLUBE JUVENIL CPISTINCCAS TRENSB, de Cristino Castro - Pi.
 
 **Art. 2º** - Revogadas as disposições em contrário, à presente lei entrará em vigor na data de sua piblicação.
 

@@ -21,7 +21,7 @@ O Governador do Estado da Paraíba Faço saber que o Poder Legislativo decreta e
 
 #### CAPÍTULO I DISPOSIÇÕES PRELIMINARES
 
-**Art. 19** - O Estado da Paraíba é dividido em Municípios e estes, em Distritos.
+**Art. 1º** - O Estado da Paraíba é dividido em Municípios e estes, em Distritos.
 
 **Art. 29** - O Município é a unidade territorial do Estado, com autonomia política, administrativa e financeira, assegurada nos ter mos da Constituição da República, da Constituição do Estado e desta Lei.
 

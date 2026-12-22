@@ -19,7 +19,7 @@ ESTADO DE ALAGOAS GABINETE DO GOVERNADOR
 
 LEI N° 5998 DE 06 DE MARCO DE 1998 ALTERA A LEI 5.969, DE 01 DE DEZEMBRO DE 1997, QUE INSTITUIU O ADICIONAL AGROPECU ÁRIO- Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 19** - A Lei 5.969, de 01 de dezembro de 1997, que ins tituiu o Adicional Agropecuário, passa a viger com a seguinte redação: "Art. 10 - É instituído o Adicional Agropecuário, vantagem pecuniária de natureza modal, de percepção transitória, cuja con cessão observará os pressupostos e os critérios de cálculo definidos nesta lei.
+**Art. 1º** - A Lei 5.969, de 01 de dezembro de 1997, que ins tituiu o Adicional Agropecuário, passa a viger com a seguinte redação: "Art. 10 - É instituído o Adicional Agropecuário, vantagem pecuniária de natureza modal, de percepção transitória, cuja con cessão observará os pressupostos e os critérios de cálculo definidos nesta lei.
 
 **Art. 29** - O Adicional de que trata o artigo anterior'seda Agricultura e Irrigação- rá concedido, no âmbito da Secretaria - SEAGRI, mediante portaria de seu titular, observados o quantitativo de servidores por Subgrupo e Nível e o multiplicador definido no
 

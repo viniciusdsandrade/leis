@@ -21,13 +21,13 @@ LEI N. 0 5.881 , de 22 de abril de 19 94 CRIA CARTÓRIOS NOS DISTRITOS DE IM- PU
 
 O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanc10no a seguinte Lei :
 
-**Art. 19** - Ficam criados os Cartórios de Registro Civil de nascimento e óbitos nos'Distritos de Impueira, Município de Paulista, Várzea Nova, Município de Santa Rita, Mata Grande, Município de Conceição, Santa Maria Goretti, Município de Mãe DÁgua e Matu- réia, Município de Teixeira, neste Estado.
+**Art. 1º** - Ficam criados os Cartórios de Registro Civil de nascimento e óbitos nos'Distritos de Impueira, Município de Paulista, Várzea Nova, Município de Santa Rita, Mata Grande, Município de Conceição, Santa Maria Goretti, Município de Mãe DÁgua e Matu- réia, Município de Teixeira, neste Estado.
 
-**Art. 29** - são criados cinco Cargos de Oficial de Regi~ tro Civil de nascimento e óbitos das Pessoas Naturais, exercido em caráter privado e não remunerado pelos cofres públicos, a serem preenchidos na forma do art. 236, da Constituição Federal, e com atri buiçóes definidas no art. 188, do Código de Qrganização Judiciária, exceto as relativas ao tabelionato. Parágrafo 19 - Até que seja efetivado o concurso publico, o Presidente do Tribunal de Justiça designará, a título precário, os ocupantes dos cargos referidos no cáput. Parágrafo 29 - A designação de que trata o parágrafo anterior recairá, obrigatoriamente, em servidor das serventias do fo ro judicial da respectiva Comarca ou servidor público requisitado.
+**Art. 2º** - são criados cinco Cargos de Oficial de Regi~ tro Civil de nascimento e óbitos das Pessoas Naturais, exercido em caráter privado e não remunerado pelos cofres públicos, a serem preenchidos na forma do art. 236, da Constituição Federal, e com atri buiçóes definidas no art. 188, do Código de Qrganização Judiciária, exceto as relativas ao tabelionato. Parágrafo 19 - Até que seja efetivado o concurso publico, o Presidente do Tribunal de Justiça designará, a título precário, os ocupantes dos cargos referidos no cáput. Parágrafo 29 - A designação de que trata o parágrafo anterior recairá, obrigatoriamente, em servidor das serventias do fo ro judicial da respectiva Comarca ou servidor público requisitado.
 
 • ' J<J
 
-**Art. 39** - Esta Lei entra em vigor na data de sua publica ção.
+**Art. 3º** - Esta Lei entra em vigor na data de sua publica ção.
 
 Revoga m-se as dispos ições em contrá rio. PALÁCIO DO GOVERNO DO ESTADO DA PARAIBA, em João Pessoa , 22 de abril de 1994; 1069 da Proclam ação da Repúbl ica.
 

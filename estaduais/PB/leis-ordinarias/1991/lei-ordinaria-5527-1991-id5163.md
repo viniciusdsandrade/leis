@@ -27,7 +27,7 @@ O GOVERN ADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislat ivo decret
 
 Art. lQ - Fica reconhe cida de Utilidad e Pública o Grupo de Voluntá rias de Campina Grande, com sede e foro no municíp io homônim o.
 
-Art. 2Q - Esta Lei entrará em vigor na data de sua publicaç ão.
+Art. 2º - Esta Lei entrará em vigor na data de sua publicaç ão.
 
 Art. JQ - Revogam -se as disposiç ões em contrár io.
 

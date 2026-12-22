@@ -23,8 +23,8 @@ Altera dispositivo da Lei nº 1.484, de 07.12.56 (Código de Venci - mentos e Va
 
 O GOVERNADOR DO ESTADO DO PIAUÍ No uso de suas atribuições legais, com fundamento no Ato Institucional ne 8, de 2.4.69 e Resolução nº 90, de 2.9.68, da Assembléia Legislativa do Estado, faz pronulgar a seguinte Lei-Delegada:
 
-**Art. 10** - O artigo 73, da Lei nº 1.484, de 07.12.56 passa a vigorar con a seguinte redação:
+**Art. 1º** - O artigo 73, da Lei nº 1.484, de 07.12.56 passa a vigorar con a seguinte redação:
 
 "Art. 73 - O valor da diária de que trata éste capítulo será es tabelecido por decreto do Chefe do Poder Executivo".
 
-**Art. 20** - Revogadas as disposições em contrario, a presente Lei-Delegada entrará en vigor na data de sua publicação. PALÁCIO DO GOVERNO DO ESTADO DO PIAUÍ, em Teresina, 20 de naio de 1969. SULE 20- não dataria Selada, numerada, sancionada e pronulga a seguinte dei-Delegada, na Secretaria do Govêrno, aos vinte dias do nês de maio do mo de mil novecentos e sessenta e nove. Nuno AURINO NUNES FILHO SECRETARIO DE ESTADO ) GOVÊRNO
+**Art. 2º** - Revogadas as disposições em contrario, a presente Lei-Delegada entrará en vigor na data de sua publicação. PALÁCIO DO GOVERNO DO ESTADO DO PIAUÍ, em Teresina, 20 de naio de 1969. SULE 20- não dataria Selada, numerada, sancionada e pronulga a seguinte dei-Delegada, na Secretaria do Govêrno, aos vinte dias do nês de maio do mo de mil novecentos e sessenta e nove. Nuno AURINO NUNES FILHO SECRETARIO DE ESTADO ) GOVÊRNO

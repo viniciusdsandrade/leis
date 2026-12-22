@@ -43,11 +43,11 @@ III - lixo de banheiro e similares. lixo seco, - Considerar-se-á qualquer $ 19 
 
 **Art. 7°** - As escolas que infringirem esta Lei, será aplicada multa e/ou sanção a ser definida na regulamentação.
 
-**Art. 89** - Caberá à Secretaria de Estado de Educação em convênio com as Secretarias Municipais de Educação, em conjunto com os órgão ambientais, a realização de sentido da aplicação desta campanhas de esclarecimento no Lei.
+**Art. 8º** - Caberá à Secretaria de Estado de Educação em convênio com as Secretarias Municipais de Educação, em conjunto com os órgão ambientais, a realização de sentido da aplicação desta campanhas de esclarecimento no Lei.
 
 **Parágrafo único** - Para a realização das campanhas poderão firmados convênios com entidades priva- ser das •
 
-**Art. 99** - A Secretaria de Estado de Educação, tenho a destina sa situadas em todo o as escolas a visitar Estado, para os devidos esclarecimentos.
+**Art. 9º** - A Secretaria de Estado de Educação, tenho a destina sa situadas em todo o as escolas a visitar Estado, para os devidos esclarecimentos.
 
 **Parágrafo único** - A equipe técnica de que trata este artigo, comparecerá às escolas no prazo máximo de 90 (noventa) dias, contados da regulamentação desta Lei, com frequência mínima de uma vez por semestre. regulamentá
 

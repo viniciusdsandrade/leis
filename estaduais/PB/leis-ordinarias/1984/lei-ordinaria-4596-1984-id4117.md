@@ -21,8 +21,8 @@ LEI N.° 4.596 , de 27 de junho "Denomina de ANTONIO GENTIL AMO RIM, a Estação
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 19** - Fica denominada de "ANTONIO GENTIL AMORIM", a Estação Rodoviária da Cidade de Guarabira.
+**Art. 1º** - Fica denominada de "ANTONIO GENTIL AMORIM", a Estação Rodoviária da Cidade de Guarabira.
 
-**Art. 28** - Esta Lei entrará em vigor na data de sua pu blicação, revogadas as disposições em contrário. PALACIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 27 de junho de 1984; 969 da Proclamação da República. BLOS DA SILVA JUNIOR GOVERNADOR EM EXERCICIO Percuano Pususto de Oneido . Hermano Augusto de Almeida Secretário dos Transportes e Obras
+**Art. 2º** - Esta Lei entrará em vigor na data de sua pu blicação, revogadas as disposições em contrário. PALACIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 27 de junho de 1984; 969 da Proclamação da República. BLOS DA SILVA JUNIOR GOVERNADOR EM EXERCICIO Percuano Pususto de Oneido . Hermano Augusto de Almeida Secretário dos Transportes e Obras
 
 PUBLICADO NO D. OFICIAL DESTA DATA Em 501\_ 06 \_/ 7984 -24

@@ -21,7 +21,7 @@ LEI N. 882, de 13 de fevereiro de 19 53. Autoriza o Govêrno do Estado a vender 
 
 O Governador do Estado da Paralba, Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei :
 
-**Art. 18** - Fica o Governo do Estado autorizado a vender, mediante concorrência publica, uma casa de tijolo e taipa, situada na Avenida Eritácio Pessoa, na cidade de Piancó.
+**Art. 1º** - Fica o Governo do Estado autorizado a vender, mediante concorrência publica, uma casa de tijolo e taipa, situada na Avenida Eritácio Pessoa, na cidade de Piancó.
 
 **Art. 2º** - Revogam-se as disposições em contra rio. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 13 de fevereiro de 1953; 65º da Proclamação da República.
 

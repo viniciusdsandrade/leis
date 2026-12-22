@@ -23,6 +23,6 @@ O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e
 
 **Art. 1°** - Fica denominado "JOSÉ PORDEUS E SILVA'' o con junto residencial recém-construído pela Cehap na Cidade de Sousa.
 
-**Art. 29** - Esta Lei entrará em vigor na data de sua pu blicação, revogando-se as disposições em contrário. PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pes- de Maio de 1981; 93º da Proclamação da República. soa, 11 (Tarcísio de Miranda Burity) GOVERNADOR (Ananias Pordeus Gadelha) SECRETÁRIO DO INTERIOR E JUSTIÇA (Francisco Arnaud Diniz) SECRETÁRIO EXTRAORDINÁRIO PARA ASSUNTOS DE HABITAÇÃO E SANEAMENTO
+**Art. 2º** - Esta Lei entrará em vigor na data de sua pu blicação, revogando-se as disposições em contrário. PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pes- de Maio de 1981; 93º da Proclamação da República. soa, 11 (Tarcísio de Miranda Burity) GOVERNADOR (Ananias Pordeus Gadelha) SECRETÁRIO DO INTERIOR E JUSTIÇA (Francisco Arnaud Diniz) SECRETÁRIO EXTRAORDINÁRIO PARA ASSUNTOS DE HABITAÇÃO E SANEAMENTO
 
 PUBLICAD DE Em 12 / : 281

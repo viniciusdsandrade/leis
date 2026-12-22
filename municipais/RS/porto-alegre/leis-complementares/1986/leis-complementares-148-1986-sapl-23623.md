@@ -12,7 +12,7 @@ versao_texto: "texto integral anexado no SAPL municipal; Processo 5431054310/198
 fonte: "https://legislacao.portoalegre.rs.gov.br/norma/23623"
 fonte_texto: "https://legislacao.portoalegre.rs.gov.br/media/sapl/public/normajuridica/sirel/LC%20148.pdf"
 sha256_fonte: "af1244eafdb25c6c44fe848ca66348d45b1e4affd85e23406ac0d85a475f4a37"
-sha256_texto: "cc79090c280b3cc0b50c4926f80ffee1d13e722b81a3ca04aca9c2943856105e"
+sha256_texto: "d299e4ffd71de757432dd6a98972f9eb948556df2f75701302b1e1adf1b9efe7"
 baixado_em: "2026-12-22"
 ---
 
@@ -30,9 +30,9 @@ Faço saber que a câmara Municipal aprovou e eu sanciono a seguinte Lei Complem
 
 "Art. 9º - Precederá o ingresso no serviço público municipal, a inspeção de saúde, realizada por órgão competente do Munic1pio, à exceção dos cargos em comissão que terão trinta (30) dias para realizá-Ia."
 
-**Art. 22** - Ao art. 111,da Lei Complementar nº 133,de 31 de dezembro de 1985, acrescente-se o seguinte parágrafo único: "Parágrafo único - A gratificação por trabalho técnico especializado ou científico, de utilidade para a Administração e que não constitua atribuição de cargos provido ou de órgão municipal, terá sua remuneração arbi trada e paga mensalmente na mes ma forma do sistema."
+**Art. 2º** - Ao art. 111,da Lei Complementar nº 133,de 31 de dezembro de 1985, acrescente-se o seguinte parágrafo único: "Parágrafo único - A gratificação por trabalho técnico especializado ou científico, de utilidade para a Administração e que não constitua atribuição de cargos provido ou de órgão municipal, terá sua remuneração arbi trada e paga mensalmente na mes ma forma do sistema."
 
-**Art. 32** - Esta Lei Complementar entra em vigor data de sua publicação.
+**Art. 3º** - Esta Lei Complementar entra em vigor data de sua publicação.
 
 **Art. 4º** - Revogam-se s disposições em contrário.
 

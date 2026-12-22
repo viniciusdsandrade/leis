@@ -21,11 +21,11 @@ LEI N. 7.70 , de 18 de JUNHO de 19 65 Fixa o efetivo da Polícia Militar do Esta
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 10** - A Polícia Militar do Estado, inclusive Corpo de Bombeiros, terá, para o exercício de 1965, o efetivo de cento e cinquenta e sete (157) oficiais e três mil, trezentas e setenta e seis (3.376) praças, distribuidas de acôrdo com o Mapa ne 1, apenso.
+**Art. 1º** - A Polícia Militar do Estado, inclusive Corpo de Bombeiros, terá, para o exercício de 1965, o efetivo de cento e cinquenta e sete (157) oficiais e três mil, trezentas e setenta e seis (3.376) praças, distribuidas de acôrdo com o Mapa ne 1, apenso.
 
-**Art. 20** - Ficam criadas as Companhias de Guarda e de Policiamento Ostensivo com os efetivos previstos no Mapa nº 1 e sediada na Capital do Estado.
+**Art. 2º** - Ficam criadas as Companhias de Guarda e de Policiamento Ostensivo com os efetivos previstos no Mapa nº 1 e sediada na Capital do Estado.
 
-**Art. 30** - (VEPADO) ...
+**Art. 3º** - (VEPADO) ...
 
 Art. 4e - É fixado o valor das contribuições mili tares, nas seguintes bases:
 
@@ -43,9 +43,9 @@ IV - (VETADO) ...
 
 V - (VETADO) ...
 
-**Art. 50** - (VETADO) ...
+**Art. 5º** - (VETADO) ...
 
-**Art. 68** - (VETADO) ...
+**Art. 6º** - (VETADO) ...
 
 **Art. 79** - Será concedida a título de auxílio-fune ral, à família do oficial ou praga da Polícia Militar, que vier a falecer, a importância correspondente a um (1) mês de vencimen tos.
 

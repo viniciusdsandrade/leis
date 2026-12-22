@@ -21,7 +21,7 @@ LEI N.° 2.21, DE 11 DE JANEIRO DE 1960. picul, o distrito de mures Frei Marti
 
 O Presidente da Assembléia faz saber que o Poder Legis. lativo do Estado decreta e promulga a seguinte Lei:
 
-**Art. 19** - Fica criado no munieípio de Picuí, o distrito de Frei Martinho, con séde no povoado do mosno nome que é clevado à categ ria de vila e cujos limites são os seguin
+**Art. 1º** - Fica criado no munieípio de Picuí, o distrito de Frei Martinho, con séde no povoado do mosno nome que é clevado à categ ria de vila e cujos limites são os seguin
 
 a) A LESTE, con o municipio de Pioul, a cong çar por uma linha que parte da "Padra da Cigana" para os Serro- tes ou Cabegos da calçara do Campo, seguindo pela cundada dos referidos Cabeçua, até o Morro da "Cova do Manino", daí, conti nua sempre pelo divisor das águas de pequenas colinas até Cauassú de Gina (propriedade de Francisco Gomes); deste ponto segue una linho que corta o Riacho da Madeira, alcançando • el trada carroçável e por esta seguindo en ruso certo à Pedra da Torre, que separa as sonas do referido Riacho da Madeira • da propriedade "Divisão";
 
@@ -33,8 +33,8 @@ d) AO SUL, com o camiefpio de Picul, depoio da "Pedra da Cicana" numa linha para
 
 - 2 - prosseguindo pelos limites com o atual município de Caraúba, até a Serra do Forte, obedecendo os limites Já conhecidos con o referido Estado do Rio Grande do Norte.
 
-**Art. 28** - Fica criado no distrito de Frei MaT tinho, um Cartório do Registro Divil de Pessoas Naturais, na forma de Lei.
+**Art. 2º** - Fica criado no distrito de Frei MaT tinho, um Cartório do Registro Divil de Pessoas Naturais, na forma de Lei.
 
-**Art. 38** - É criado um Sub-Comissariado de PQ lícia, que terá a nesma Jurisdição do distrito instituido Da la presente lei, devendo ser provido das respectivas autorida des na forma prevista em lei.
+**Art. 3º** - É criado um Sub-Comissariado de PQ lícia, que terá a nesma Jurisdição do distrito instituido Da la presente lei, devendo ser provido das respectivas autorida des na forma prevista em lei.
 
 Art. 4e - Esta Lei entrará en vigor na data de sua publicação, revogadas as disposições em contrário. Pago da Asse: bléla Legislativa do Estado de Paralba, 1l de Janeiro de 1960. PRESIDENTE 10 SECRETÁRIO Lucio sistei 29/ SECRETÁRIO

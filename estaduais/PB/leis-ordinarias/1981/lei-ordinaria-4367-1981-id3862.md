@@ -43,6 +43,6 @@ E.P. GABINETE CIVIL DO GOVERNADOR
 
 LEI Nº 4.367 DE 18 dezembro DE 1981
 
-**Art. 49** - Esta Lei entrará en vigor na data de sua publicação, revogadas as disposições em contrário. PALÁCIO DO GOVERNO DO ESTADO DA PARAIBA, em João Pessoa, 18 de
+**Art. 4º** - Esta Lei entrará en vigor na data de sua publicação, revogadas as disposições em contrário. PALÁCIO DO GOVERNO DO ESTADO DA PARAIBA, em João Pessoa, 18 de
 
 de 1981; 938 da Proclama ção da República. (Tarcisio de Miranda Burity) GOVERNADOR (Ananias Pordeus Gadelha) SECRETÁRIO DO INTERIOR E JUSTIÇA

@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 285, de 30 de maio de 1990
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 ASSEMBLÉIA LEGISLATIVA
 
 Lei nQ 285 de 30 de maio de 1990.
@@ -31,9 +33,9 @@ I - atestado de bons antecedentes criminais, com validade não superior a um ano
 
 III - prova de habilidade técnica e didática for necida pelas federações esportivas competentes. i Art 2Q - A fiscalização das exigências, ora instituídas, será exercida pelo COnselho Regional de Desportos , através das federações esportivas a que estejam subordinadas as diferentes "Artes Marciais", com o apoio da^Secretaria de Esta do da Segurança, que interditara ou proibira a atividade dos fal tosos.
 
-Art 3Q-0 Poder Executivo regulamentará \_ a presente Lei dentro dê 90 (noventa) dias apÓsi a sua publicação.
+Art 3º-0 Poder Executivo regulamentará \_ a presente Lei dentro dê 90 (noventa) dias apÓsi a sua publicação.
 
-**Art. 40** - Esta Lei entra em vigor na data de
+**Art. 4º** - Esta Lei entra em vigor na data de
 
 sua publicação
 
@@ -45,7 +47,7 @@ sua publicação
 
 ASSEMBLÉIA, LEGISLATIVA
 
-**Art. 50** - Revogam-se as disposições em contra rio.
+**Art. 5º** - Revogam-se as disposições em contra rio.
 
 ASSEMBLÉIA LEGISLATIVA, /30lhe maio de 1990.
 

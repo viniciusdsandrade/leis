@@ -21,19 +21,19 @@ LEI N. 473, de 2 de de 1950 Dispõe sôbre funcionários interi- nos e extranume
 
 O Governador do Estado da Paralba, Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 10** - São considerados efetivos, a par te e 18 de sotombro de cupante in dengi de interinte efetivo, contavam, pelo menos, cinco (5) anos de exercício. Paragrafo unico - O dispôsto nêste artigo não se aplica:
+**Art. 1º** - São considerados efetivos, a par te e 18 de sotombro de cupante in dengi de interinte efetivo, contavam, pelo menos, cinco (5) anos de exercício. Paragrafo unico - O dispôsto nêste artigo não se aplica:
 
 I - Aos que exerciam interinamente, a 18 de setembro de 1946, cargos vitalícios, como tais considerados na Constituiçao Federal;
 
 II - Aos que exerciam cargos para cujo pro vimento tivessem sido abertos concursos com inscrições encerradas àquela data.
 
-**Art. 22** - São equiparados aos funcionários efetivos, para os efeitos de estabilidade, aposentadoria , licença, disponibilidade e férias, os extranumerários toda categoria e os que a êles são legalmente equiparados, qualquer que seja a forma da respectiva remuneração, desde que, a 18 de setembro de 1946, tivessem mais de cinco (5) anos de exercício em função de caráter permanente, constan te ou não do Quadro Único do Estado.
+**Art. 2º** - São equiparados aos funcionários efetivos, para os efeitos de estabilidade, aposentadoria , licença, disponibilidade e férias, os extranumerários toda categoria e os que a êles são legalmente equiparados, qualquer que seja a forma da respectiva remuneração, desde que, a 18 de setembro de 1946, tivessem mais de cinco (5) anos de exercício em função de caráter permanente, constan te ou não do Quadro Único do Estado.
 
 Publicada no DIáRIO OFICIAL desta data. SECRETÁRIO
 
 2.
 
-**Art. 30** - Para os efeitos desta Lei considera-se exercício:
+**Art. 3º** - Para os efeitos desta Lei considera-se exercício:
 
 I - O tempo de serviço, contínuo ou não prestado em um ou mais cargos ou funções públicas, fede - rais, estaduais ou municipais;
 
@@ -41,11 +41,11 @@ II - O tempo de serviço no cargo ou função, inclusive os períodos de afastam
 
 III - O tempo de serviço prestado às forças armadas, o qual, se em tempo de guerra, será contado em dôbro.
 
-**Art. 49** - Função permanente e a que, por sua natureza, atende a um serviço normal, indispensavel a Administração, ou que corresponda ou tenha correspondido , sob igual ou diferente denominação, a cargo efetivo criado em lei.
+**Art. 4º** - Função permanente e a que, por sua natureza, atende a um serviço normal, indispensavel a Administração, ou que corresponda ou tenha correspondido , sob igual ou diferente denominação, a cargo efetivo criado em lei.
 
-**Art. 58** - Ao servidor que, na data da promulgação do Ato das Disposições Constitucionais Transitó - rias, estivesse afastado legal ou temporariamente, no exer cício do cargo ou função permanente ou em qualquer época, para o exercício de mandato efetivo, ficam asseguradas, 1- gualmente, as garantias da presente lei.
+**Art. 5º** - Ao servidor que, na data da promulgação do Ato das Disposições Constitucionais Transitó - rias, estivesse afastado legal ou temporariamente, no exer cício do cargo ou função permanente ou em qualquer época, para o exercício de mandato efetivo, ficam asseguradas, 1- gualmente, as garantias da presente lei.
 
-**Art. 69** - Dentro de noventa (90) dias após a promulgação desta Lei, o Poder Executivo fará publicar os quadros a que ela se refere, bem como a relação dos servidores beneficiados, com as necessárias indicações.
+**Art. 6º** - Dentro de noventa (90) dias após a promulgação desta Lei, o Poder Executivo fará publicar os quadros a que ela se refere, bem como a relação dos servidores beneficiados, com as necessárias indicações.
 
 **Art. 7°** - Serão imediatamente apostilados os títulos de nomeação dos servidores públicos beneficiados por esta Lei e expedidos títules aos que não os possuirem.
 
@@ -53,6 +53,6 @@ III - O tempo de serviço prestado às forças armadas, o qual, se em tempo de g
 
 3•
 
-**Art. 80** - Os benefícios desta Lei estendem se aos servidores das autarquias do Estado.
+**Art. 8º** - Os benefícios desta Lei estendem se aos servidores das autarquias do Estado.
 
-**Art. 92** - Esta Lei entrará em vigor na data da sua publicação, revogadas as disposições em contrá - rio. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 2 de maio de 1950; 62ª da Proclamação República.
+**Art. 9º** - Esta Lei entrará em vigor na data da sua publicação, revogadas as disposições em contrá - rio. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 2 de maio de 1950; 62ª da Proclamação República.

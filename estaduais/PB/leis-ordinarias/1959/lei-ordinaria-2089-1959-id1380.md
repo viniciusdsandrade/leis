@@ -21,7 +21,7 @@ LEI N. 2.089 de 5 de Maio de 1959 Autoriza goncescão do au xílio à Federaçã
 
 O Governador do Estado da Paraíba: Pago saber que o Poder legislativo decreta e eu sanci ono a se uinte Lei:
 
-**Art. 19** - Fica o Poder Executivo autorizado a conce - der auxílio até a importância de 04 50.000,00 (cinquenta mil cru - zeiros), à Federação dos Servidores Públicos do Estado da Paraíba, destinado ao custeio de parte das despesas da delegação daquêle ór ção à reunião do Conselho de Representantes da Confederação dos - Servidores fublicos do Brasil, a realizar-se no Rio de Janciro, em Abril de 1959.
+**Art. 1º** - Fica o Poder Executivo autorizado a conce - der auxílio até a importância de 04 50.000,00 (cinquenta mil cru - zeiros), à Federação dos Servidores Públicos do Estado da Paraíba, destinado ao custeio de parte das despesas da delegação daquêle ór ção à reunião do Conselho de Representantes da Confederação dos - Servidores fublicos do Brasil, a realizar-se no Rio de Janciro, em Abril de 1959.
 
 **Art. 2º** - I autorizada a abertura do crédito especial correspondente.
 

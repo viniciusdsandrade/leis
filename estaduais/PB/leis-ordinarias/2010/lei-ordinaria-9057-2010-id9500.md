@@ -29,7 +29,7 @@ o GOVERNADOR DO ESTADO DA PARAÍBA:
 
 Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 10** Fica o Poder Executivo autorizado a exigir dos contribuintes do ICMS a aposição de selo fiscal em vasilhame que contenha água mineral natural ou água adicionada de sais em circulação neste Estado, ainda que proveniente de outra Unidade da Federação.
+**Art. 1º** Fica o Poder Executivo autorizado a exigir dos contribuintes do ICMS a aposição de selo fiscal em vasilhame que contenha água mineral natural ou água adicionada de sais em circulação neste Estado, ainda que proveniente de outra Unidade da Federação.
 
 **Parágrafo único.** Serão disciplinadas em decreto do Poder Executivo as características, as especificações técnicas, a forma de utilização e demais requisitos do selo fiscal referido neste artigo, bem como outras obrigações acessórias relacionadas com a sua exigência.
 

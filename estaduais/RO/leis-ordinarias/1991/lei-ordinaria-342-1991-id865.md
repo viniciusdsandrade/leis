@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 342, de 11 de dezembro de 1991
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 LEI NQ 342 DE 11 DE DEZEMBRO DE 1991.
 
 Autoriza o Poder Executivo a
@@ -23,9 +25,9 @@ convalidar os concursos pú blicos realizados em 1988 e
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA, fa ço saber que a Assembléia Legislativa decreta e eu sanciono a seguinte Lei:
 
-Art. 1Q - Fica autorizado o Poder Execu tivo a convalidar os concursos públicos realizados em 1988 e 1989, para provimento de cargos, no setor de educação, no que se refere ao pessoal das áreas administrativa e de apoio.
+Art. 1º - Fica autorizado o Poder Execu tivo a convalidar os concursos públicos realizados em 1988 e 1989, para provimento de cargos, no setor de educação, no que se refere ao pessoal das áreas administrativa e de apoio.
 
-**Art. 20** - A Secretaria de Estado da Edu
+**Art. 2º** - A Secretaria de Estado da Edu
 
 cação terá o prazo máximo de trinta (30) dias para determinar o quantitativo de pessoal necessário em cada função, setor e/ou escolas, específico e por município, dando-lhes ampla pu blicidade, através da Imprensa Oficial.
 
@@ -47,9 +49,9 @@ nas mesmas condições estabelecidas no artigo anterior.
 
 Art, 50 - As despesas decorrentes da execução da presente Lei, correrão por conta de verbas pró prias do orçamento.
 
-**Art. 60** - Esta Lei entra em vigor na da ta de sua publicação
+**Art. 6º** - Esta Lei entra em vigor na da ta de sua publicação
 
-**Art. 70** - Revogam-se as disposições em contrario.
+**Art. 7º** - Revogam-se as disposições em contrario.
 
 Palácio do Govárno do Estado de Rondo nia, em 11 de dezembro de 1991, 103Q\da República.
 

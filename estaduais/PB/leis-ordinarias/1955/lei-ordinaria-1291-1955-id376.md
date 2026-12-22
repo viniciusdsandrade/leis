@@ -21,7 +21,7 @@ LEI N.1.291, de 22 de outubro Dota cargos na carrei ra de Fiscal de Rendas.
 
 O Governador do Estado da Paraíba,: Faço saber que o Poder Legisla' ivo decreta e eu sanciono a sorrinte Lei:
 
-**Art. 18** - Ficam dotados sete (7) carros nadas se "p" e dois (?) na classe "H", da cor cira de Piscal de Rendas, de Madro Pormanente do Estado.
+**Art. 1º** - Ficam dotados sete (7) carros nadas se "p" e dois (?) na classe "H", da cor cira de Piscal de Rendas, de Madro Pormanente do Estado.
 
 **Art. 29** - É aberto pola Secretaria das Finan - ças, o crévito de 102.000,00 (cento e dois nil cruzeiros), para atender as despesas decorrentes desta Lei no presente exercício.
 

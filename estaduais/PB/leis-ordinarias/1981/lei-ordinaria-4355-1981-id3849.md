@@ -21,7 +21,7 @@ LEI N.° 4.355 , de 18 de de 19 81 Reconhece de Utilidade Pública o CENTRO ESP�
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 19** - Fica reconhecido de Utilidade Fública o Cen tro Espírita "O CONSOLADOR, com sede e foro nesta Capital à Rua Eduar do Costa, 107, Conjunto Residencial Ernesto Geisel.
+**Art. 1º** - Fica reconhecido de Utilidade Fública o Cen tro Espírita "O CONSOLADOR, com sede e foro nesta Capital à Rua Eduar do Costa, 107, Conjunto Residencial Ernesto Geisel.
 
 **Art. 2º** - Esta Lei entrará em vigor na data de sua pu blicação, revogadas as disposições em contrário. PALACIO DO GOVERNO DO ESTADO DA PARAIBA, em João Pes- de 1981; 93º da Proclamação da Republica. soa, 18 de dezembro (Tarcísio de Miranda Burity) GOVERNADOR (Ananias Pordeus Gadelha) SECRETARIO DO INTERIOR E JUSTIÇA
 

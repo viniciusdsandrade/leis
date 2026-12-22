@@ -31,9 +31,9 @@ O GOVERNADOR DO ESTADO DA PARAÍBA:
 
 Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 10** Fica reconhecido o Município de Campina (,rande como a Capital do Forró do Estado da Paraíba.
+**Art. 1º** Fica reconhecido o Município de Campina (,rande como a Capital do Forró do Estado da Paraíba.
 
-**Art. 20** Esta Lei entra em vigor na data de sua publicação.
+**Art. 2º** Esta Lei entra em vigor na data de sua publicação.
 
 PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 11 de outubro , de 2011; 123 -da
 

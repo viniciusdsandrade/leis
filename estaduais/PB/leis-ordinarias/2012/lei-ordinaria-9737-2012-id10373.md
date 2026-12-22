@@ -23,9 +23,9 @@ Dispõe sobre o controle de reprodução e regulamentação da eliminação da v
 
 O PRESIDENTE DA ASSEMBLÉIA LEGISLATIVA DO ESTADO DA PARAÍBA Faz saber que a Assembléia Legislativa decreta, e eu, em razão da sanção tácita, nos termos do § 3° c/c o § 7° do art. 65, da Constituição Estadual, Promulgo a seguinte Lei:
 
-**Art. 10** O Poder Executivo estadual incentivará a viabilização e o desenvolvimento de programas que visem ao controle reprodutivo de cães e de gatos e à promoção de medidas de proteção, por meio de identificação, registro, esterilização cirúrgica, adoção, e de campanhas educacionais para a conscientização pública da relevância de tais atividades, cujas regras básicas seguem descritas nesta Lei.
+**Art. 1º** O Poder Executivo estadual incentivará a viabilização e o desenvolvimento de programas que visem ao controle reprodutivo de cães e de gatos e à promoção de medidas de proteção, por meio de identificação, registro, esterilização cirúrgica, adoção, e de campanhas educacionais para a conscientização pública da relevância de tais atividades, cujas regras básicas seguem descritas nesta Lei.
 
-**Art. 20** Fica vedada a eliminação da vida de cães e de gatos pelos órgãos de controle de zoonoses, canis públicos e estabelecimentos oficiais congêneres, exceção feita à eutanásia, doenças graves ou enfermidades infecto-contagiosas incuráveis que coloquem em risco a saúde de pessoas ou de outros animais.
+**Art. 2º** Fica vedada a eliminação da vida de cães e de gatos pelos órgãos de controle de zoonoses, canis públicos e estabelecimentos oficiais congêneres, exceção feita à eutanásia, doenças graves ou enfermidades infecto-contagiosas incuráveis que coloquem em risco a saúde de pessoas ou de outros animais.
 
 **§ 10** A eutanásia será através de medicação injetável, e será justificada por laudo do responsável técnico pelos órgãos e estabelecimento referidos no caput deste artigo, precedido, quando for o caso, de exame laboratorial, facultado a acesso aos documentos por entidades de proteção dos animai~}
 

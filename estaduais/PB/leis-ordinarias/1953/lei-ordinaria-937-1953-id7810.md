@@ -21,6 +21,6 @@ LEI #° 937, DE 20 DE OUTUBRO DE 1953. Autorize aumento de pensão.
 
 O Presidente da Assembléia Legislativa fas saber que o Poder logialetivo do batado denrete e promigo a soratato tale
 
-**Art. 18** - Fica o Govêrno do Estado autorizado e conos dor un sumato de d$ 200,00 (disentos erusalros), à pensão sensal de d. diolina Deverra Cavalcanti, viúva do boonardo Deserra Cavaleanti, que péla Lei no 172, de 5 de Novembro de 2948, Já é beneficiária de es 300,00 (tresentos cruzeiros).
+**Art. 1º** - Fica o Govêrno do Estado autorizado e conos dor un sumato de d$ 200,00 (disentos erusalros), à pensão sensal de d. diolina Deverra Cavalcanti, viúva do boonardo Deserra Cavaleanti, que péla Lei no 172, de 5 de Novembro de 2948, Já é beneficiária de es 300,00 (tresentos cruzeiros).
 
-**Art. 28** - Fica, alada, o Govérno do Estado autorizad: a abrir o arédito necessário para correr às despesas de pressado La} a qual entraré en vigor e partir de mue publieação, revosadas as dis podições em contrário. Pago de Assembléla Lagiolativa do Betado da Paralba, 20 de outubro de 1953. PRESIDENTE 18 ESCHETÁRIO (Publicada no DIÁRIO DA ASSEMBIÉTA de 8 de novembro de 1953.)
+**Art. 2º** - Fica, alada, o Govérno do Estado autorizad: a abrir o arédito necessário para correr às despesas de pressado La} a qual entraré en vigor e partir de mue publieação, revosadas as dis podições em contrário. Pago de Assembléla Lagiolativa do Betado da Paralba, 20 de outubro de 1953. PRESIDENTE 18 ESCHETÁRIO (Publicada no DIÁRIO DA ASSEMBIÉTA de 8 de novembro de 1953.)

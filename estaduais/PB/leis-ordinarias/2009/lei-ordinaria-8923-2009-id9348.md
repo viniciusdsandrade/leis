@@ -39,7 +39,7 @@ Parágrafo Único. A GAJ, na forma definida neste artigo, será implantada autom
 
 **Art. 5°** Revogam-se as disposições em contrário.
 
-**Art. 60** Esta Lei entra em vigor na data da sua publicação
+**Art. 6º** Esta Lei entra em vigor na data da sua publicação
 
 PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA , em João Pessoa, 13 de outubro , de 2009; 121 0 da Pr ão da República.
 

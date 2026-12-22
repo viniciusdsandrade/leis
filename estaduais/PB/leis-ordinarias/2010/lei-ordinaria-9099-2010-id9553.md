@@ -23,7 +23,7 @@ Reconhece de Utilidade Pública a Igreja Evangélica Assembléia de Deus Minist�
 
 o GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 10** Fica reconhecida de Utilidade Pública a Igreja Evangélica Assembléia de Deus Ministério Estrela da Manhã, localizada na Cidade Verde, Mangabeira VIII, no Município de João Pessoa, neste Estado.
+**Art. 1º** Fica reconhecida de Utilidade Pública a Igreja Evangélica Assembléia de Deus Ministério Estrela da Manhã, localizada na Cidade Verde, Mangabeira VIII, no Município de João Pessoa, neste Estado.
 
 **Art. 2** Esta Lei entra em vigor na data de sua publicação.
 

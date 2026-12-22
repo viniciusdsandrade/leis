@@ -23,6 +23,6 @@ O Governador do Estado da Paraíba, Faço saber que o Poder Legislativo decreta 
 
 **Art. 1º** - Aos oficiais e praças da Polícia Militar do Estado que satisfaçam os requisitos exigidos, serão concedidos, integralmente, mediante requerimento devidamen te instruido, todos os benefícios e as vantagens de que trata a Lei Federal n° 1 267, de 9 de dezembro de 1950.
 
-**Art. 20** - Esta Lei entrará em vigôr na data de sua publicação, ficando revogadas as disposições em con trário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 10 de outubro de 1951; 638 da Proclamação da República. rias Mantr
+**Art. 2º** - Esta Lei entrará em vigôr na data de sua publicação, ficando revogadas as disposições em con trário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 10 de outubro de 1951; 638 da Proclamação da República. rias Mantr
 
 Publieada no DIÁRIO OFICIAL desta data. SECRETARIA DO GOVERNO, 11-Outubro-1951 Ting + 17 SECRETÁRIO)

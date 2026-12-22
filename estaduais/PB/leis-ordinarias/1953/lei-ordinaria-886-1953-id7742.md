@@ -19,8 +19,8 @@ GOVERNO DA PARAÍBA LEIN. 886, de 3 de de 1953. março Abre o crédito especial 
 
 O Governador do Estado da Paralba, Faço saber que à Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 12** - Fica o Poder Executivo autorizado a abrir o crédito especial de $ 60.000,00 (sessenta mil cruzeiros) , destinado a auxiliar a Prefeitura Municipal de Areia na construção de um Campo de Pouso para aviões, naquela cidade.
+**Art. 1º** - Fica o Poder Executivo autorizado a abrir o crédito especial de $ 60.000,00 (sessenta mil cruzeiros) , destinado a auxiliar a Prefeitura Municipal de Areia na construção de um Campo de Pouso para aviões, naquela cidade.
 
-**Art. 20** - Revogam-se as disposições em contrá- ri0. Palácio do Govêrno do Estado da Paraíba, em Jo ão Pessoa, 3 de março de 1953; 658 da Proclamação da República.
+**Art. 2º** - Revogam-se as disposições em contrá- ri0. Palácio do Govêrno do Estado da Paraíba, em Jo ão Pessoa, 3 de março de 1953; 658 da Proclamação da República.
 
 Publicada no DIARIO OFICIAL desta data, SECRETARIA DO GOVERNO, 6-MAIÇO-1905 SECHEATOR

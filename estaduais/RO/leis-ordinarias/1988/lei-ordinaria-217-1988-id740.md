@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 217, de 30 de dezembro de 1988
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 iz GOVERNO DO ESTADO DE RONDÔNIA "^ GOVERNA DO RI A
 
 LEI N2 217, DE 30 DE DEZEMBRO DE 1989
@@ -29,7 +31,7 @@ direitos.
 
 que a Assembléia Legislativa decreta e eu sanciono a seguinte Lei:
 
-Art. 1Q - Fica instituido o imposto sobre a
+Art. 1º - Fica instituido o imposto sobre a
 
 transmissão "causa mortis" e doação de quaisquer bens ou direitos.
 
@@ -69,7 +71,7 @@ GOVERNO DO ESTADO DE RONDÔNIA ^
 
 III - a transmissão originária do imóvel rural, com o objetivo de implantar o programa de reforma agrária ins tituído pelo governo.
 
-**Art. 59** - 0 contribuinte do imposto é:
+**Art. 5º** - 0 contribuinte do imposto é:
 
 I - o herdeiro ou legatário, no caso de transmissão "causa mortis";
 

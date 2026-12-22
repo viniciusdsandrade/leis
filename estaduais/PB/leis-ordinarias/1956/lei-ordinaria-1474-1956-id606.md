@@ -21,11 +21,11 @@ LEI N.1.474, de 11 de abri1 de 1956 Cria serviços de abastecimento tagua em cid
 
 O Governador do Estado da Paralba: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 19** - Ficam criados os abastecimentos dagua das cidades de Alagoa Grande, Guarabira, Catolé do Rocha, Mamanguape e Antenor Navarro, todos subordinados ao Departa - mento de Saneamento do Estado e com sedes, respectivamente, na quelas cidades.
+**Art. 1º** - Ficam criados os abastecimentos dagua das cidades de Alagoa Grande, Guarabira, Catolé do Rocha, Mamanguape e Antenor Navarro, todos subordinados ao Departa - mento de Saneamento do Estado e com sedes, respectivamente, na quelas cidades.
 
 Art. 2ª - Aos serviços ora criados compete o contrôle técnico e administrativo das instalações de abaste cimento dágua das respectivas cidades, garantindo a conservação dos mesmos e o seu funcionamento, de acôrdo com as reco - mendações tecnicas ditadas pelo Departamento de Saneamento do Estado•
 
-**Art. 30** - Ficam criadas as seguintes funções, nos referidos abastecimentos:
+**Art. 3º** - Ficam criadas as seguintes funções, nos referidos abastecimentos:
 
 a) - Em Alagoa Grande:
 

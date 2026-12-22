@@ -21,7 +21,7 @@ LEI N. 2.911 , de 9 de agosto de 19 62 Concede auxílio ao Gi násio Comercial C
 
 O GOVERNADOR DO ESTADO DA PARAIBA! Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 12** - Fica concedido, pelo Govêrno do ustado, um auxílio, até o montante de 0n) 1.500.000, O (hum milhão e quinhentos mil cruzeiros), ao Ginásio Comercial Cariris. de São João do Cariri, neste istado, abrindo-se, atraves da Secretaria da iducação e Cultura, o crédito especial indispensável para fazer face às despesas decorrentes desta Lei, com vigência en dois (2) exercícios.
+**Art. 1º** - Fica concedido, pelo Govêrno do ustado, um auxílio, até o montante de 0n) 1.500.000, O (hum milhão e quinhentos mil cruzeiros), ao Ginásio Comercial Cariris. de São João do Cariri, neste istado, abrindo-se, atraves da Secretaria da iducação e Cultura, o crédito especial indispensável para fazer face às despesas decorrentes desta Lei, com vigência en dois (2) exercícios.
 
 **Art. 2º** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Parafba, em João Pessoa, 9 de Agosto de 1962; 748 da Proclamação de República.
 

@@ -41,6 +41,6 @@ LEI N° 4.658, de 06 de dezembro de 1984
 
 **Art. 2º** - Os cargos de Chefe e Subchefe do Ser viço de Saúde da Polícia Militar, são atribuidos aos postos de Tenente-Coronel QOSPM e Major QOSPM, respectivamente, por escolha do Comandante da Polícia Militar.
 
-**Art. 38** - Os componentes do QOSPM concorrerão às promoções até ao último posto previsto no Quadro, obedecidos os critérios fixados na Lei de Promoções de Oficiais.
+**Art. 3º** - Os componentes do QOSPM concorrerão às promoções até ao último posto previsto no Quadro, obedecidos os critérios fixados na Lei de Promoções de Oficiais.
 
-**Art. 49** - Esta Lei entra em vigor na data de sua publicação, revogadas as disposições em contrário. PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 06 de dezembro de 1984; 969 da Proclamação da República. JOSE CARIOS DA SILVA JÚNIOR GOVERNADOR EM EXERCICIO Cel. PM Benedito Lima Júnior Comandante da Polícia Militar do Estado
+**Art. 4º** - Esta Lei entra em vigor na data de sua publicação, revogadas as disposições em contrário. PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 06 de dezembro de 1984; 969 da Proclamação da República. JOSE CARIOS DA SILVA JÚNIOR GOVERNADOR EM EXERCICIO Cel. PM Benedito Lima Júnior Comandante da Polícia Militar do Estado

@@ -21,8 +21,8 @@ LEI Nº 678, de 20 de dezembro de 1951. Considera de utilidade pública a "Socie
 
 O Governador do Estado da Paraíba, Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 18** - Fica considerada de utilidade Pu blica a "Sociedade Beneficente 19 de Abril" dos Porteiros, Con tínuos e Serventes, desta Capital.
+**Art. 1º** - Fica considerada de utilidade Pu blica a "Sociedade Beneficente 19 de Abril" dos Porteiros, Con tínuos e Serventes, desta Capital.
 
-**Art. 20** - Revogam-se as disposições em con trario. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 20 de dezembro de 1951; 630 da Proclamarão da Republica. Jan tem anes di lima Ori Man
+**Art. 2º** - Revogam-se as disposições em con trario. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 20 de dezembro de 1951; 630 da Proclamarão da Republica. Jan tem anes di lima Ori Man
 
 Publicada no DIARIO OFICIAL deste data. SECRETARIA DO GOVERNO, 28-Dezembro-1951

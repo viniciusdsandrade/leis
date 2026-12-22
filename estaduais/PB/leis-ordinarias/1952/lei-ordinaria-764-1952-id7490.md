@@ -19,6 +19,6 @@ baixado_em: 2026-10-13
 
 LEI N° 764 de 18 de agôsto de 1952 Autoriza o Govêrro do Estado a abrir o crédito especial de ......... Cr$ 277.400,Ou pare fins que especifice. O GOVERIADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu parciono a seguinte Lei:
 
-**Art. 19** - Fica o Govêrno do Estado autorizado a abrir, à Secretoria do Interior e Segurança Público, c crédito especial de O 277.400,00 (duzentos e setenta e sete mil e quatrocento • cruzeiros), destirado a atender à reforma da Colônia Penal de Nan - gabeira.
+**Art. 1º** - Fica o Govêrno do Estado autorizado a abrir, à Secretoria do Interior e Segurança Público, c crédito especial de O 277.400,00 (duzentos e setenta e sete mil e quatrocento • cruzeiros), destirado a atender à reforma da Colônia Penal de Nan - gabeira.
 
 **Art. 2º** - Esto Lei entrerá em vigor na data de sua publicação, revogadas as disposições em contrário. Palácio de Redenção, em Joño Pessos, 18 de a- rôsto de 1952; 64ª de Proclamação de República. JOSE AMERICO Osies Necre Gomes Joño Jurema (Publicado no "Diário Oficial" de 20.8.52). " " " " " " " "

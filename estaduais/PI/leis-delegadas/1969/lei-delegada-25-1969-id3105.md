@@ -21,10 +21,10 @@ Lei n.
 
 Fixa novos valores para compras, Obras e Serviços e dá outras providências GOVERNADOR DO ESTADO DO PIAUI No uso das suas atribuições legais, com fundamento no Ato Institucional nº 8, de 1969, e Resolução nº 90, de 02 de setembro de 1968, da Assembléia Legis lativa do Estado, faz promulgar a seguinte Lei-Delegada:
 
-**Art. 10** - Fica fazendo parte integrante da Lei Delegada n° 11, de 01.03.69 como Anexo - A 2, o Quadro anexo a esta Lei.
+**Art. 1º** - Fica fazendo parte integrante da Lei Delegada n° 11, de 01.03.69 como Anexo - A 2, o Quadro anexo a esta Lei.
 
-**Art. 20** - O Departamento de Administração Geral-DAG, encamirhará ao Chefe do Poder Executivo, expediente propondo a atualização dos novos valôres para compras, Obras e Serviços, na forma da Lei-Delegada nº 11, de 01.03.69.
+**Art. 2º** - O Departamento de Administração Geral-DAG, encamirhará ao Chefe do Poder Executivo, expediente propondo a atualização dos novos valôres para compras, Obras e Serviços, na forma da Lei-Delegada nº 11, de 01.03.69.
 
 Parágrafo Único - A atualização a que se refere êste Artigo, será aprova do por Decreto Executivo.
 
-**Art. 30** - Revogadas as disposições em contrário a presente Lei-Delegada entrará em vigor na data de sua publicação. PALÁCIO DO GOVÊRNO DO ESTADO DO PIAUÍ, em Teresina, 10 de junho de 1969. hindo da Casa fina Selada, numerada, sancionada e promulgada a presente Lei-Delegada na Se - cretaria de Estado do Governo, aos dez dias do mês de junho de ano de dil novecen tos e sessenta e nove. NUNES FILHO AURÍ GOVÊRNO SECRETÁRIO DE ESTADO DO
+**Art. 3º** - Revogadas as disposições em contrário a presente Lei-Delegada entrará em vigor na data de sua publicação. PALÁCIO DO GOVÊRNO DO ESTADO DO PIAUÍ, em Teresina, 10 de junho de 1969. hindo da Casa fina Selada, numerada, sancionada e promulgada a presente Lei-Delegada na Se - cretaria de Estado do Governo, aos dez dias do mês de junho de ano de dil novecen tos e sessenta e nove. NUNES FILHO AURÍ GOVÊRNO SECRETÁRIO DE ESTADO DO

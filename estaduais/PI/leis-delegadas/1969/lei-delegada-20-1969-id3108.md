@@ -2495,7 +2495,7 @@ VII - realizar correição dos serviços policiais.
 
 **Parágrafo único** - A Secretaria do Gabinete não terá estrutura, desempenhando suas atividades mediante distribuição de tarefas entre seus integrantes ou constituição de grupos de trabalho.
 
-**Art. 50** - Ao Serviço de Informações compete:
+**Art. 5º** - Ao Serviço de Informações compete:
 
 I - coletar, classificar, criptografar e arquivar as informações de interêsse da ordem política e social e da segurança pública;
 

@@ -21,7 +21,7 @@ LEI N. 2.492 de 23 de outubro de 19 61 Autoriza a abertura de crédito especial.
 
 O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta e ou mag ciono a seguinte Lei:
 
-**Art. 12** - Fica o Poder Executivo autorizado a abrir o crédito especial da quantia de 0r$ 180.000,00 (cento e 01- tenta mil cruzeiros), para pagamento da despesa com o aluguel do prédio em que se acha instalada a Delegacia Especial de Trânsito, nesta Capital.
+**Art. 1º** - Fica o Poder Executivo autorizado a abrir o crédito especial da quantia de 0r$ 180.000,00 (cento e 01- tenta mil cruzeiros), para pagamento da despesa com o aluguel do prédio em que se acha instalada a Delegacia Especial de Trânsito, nesta Capital.
 
 Art. 2l - Revogam-se as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em Jono Peg soa, 23 de outubro de 1961; 722 da Proclamação da Repúblios.
 

@@ -35,7 +35,7 @@ Art . 1 9 - Esta Lei estabelece os critérios e as condições que asseguram aos
 
 Art. 2'i' - A promoção é um ato administrativo e tem como finalidade básica o preenchimento seletivo das vagas pertinentes ao grau hierárquico superior, com base nos efetivos fixados em Lei para os diferentes quadros .
 
-**Art. 39** - A forma gradual e sucessiva resultará de um planej~ menta para a carreira dos oficiais PM, organizado na PolÍcia Militar do Estado ,
+**Art. 3º** - A forma gradual e sucessiva resultará de um planej~ menta para a carreira dos oficiais PM, organizado na PolÍcia Militar do Estado ,
 
 de acordo com a sua peculiaridade. Parágrafo Ünico - O planejamento assim realizado deverá asse-
 

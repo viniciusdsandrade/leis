@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 114, de 25 de junho de 1986
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 LEI N^ 114 DE 25 DE junho DE 1986.
 
 Autoriza o Poder Execu
@@ -31,11 +33,11 @@ Lei e se constituirá de prêmio em di.nheiro.
 
 Art. 3- - Os recursos destinados ao prê mio de incentivo à pesquisa constará, obrigatoriamente, do orça mento do Estado, no montante nunca inferior a Cz$ 10.000,00 (dez mil cruzados).
 
-**Art. 42** - Os prêmios serão distribuídos ao primeiro, segundo e terceiro lugares, sendo Cz$ 5.000,00 (cinco mil cruzados), Cz$ 3.000,00 (três mil cruzados) e Cz$ 2.000,00 (dois mil cruzados), respectivamente.
+**Art. 4º** - Os prêmios serão distribuídos ao primeiro, segundo e terceiro lugares, sendo Cz$ 5.000,00 (cinco mil cruzados), Cz$ 3.000,00 (três mil cruzados) e Cz$ 2.000,00 (dois mil cruzados), respectivamente.
 
 ,<& ^ A\*" ov
 
-**Art. 52** - A escolha dos melhores pesqui sadores será realizada por uma comissão de 7 (sete) pessoas, cons tituída de um médico, um engenheiro civil, um economista, um jor nalista, um advogado, um professor universitário e um engenheiro agrônomo.
+**Art. 5º** - A escolha dos melhores pesqui sadores será realizada por uma comissão de 7 (sete) pessoas, cons tituída de um médico, um engenheiro civil, um economista, um jor nalista, um advogado, um professor universitário e um engenheiro agrônomo.
 
 **Art. 62** - Os profissionais indicados no artigo anterior deverão ter reconhecido saber nas suas respectjl vas categorias profissionais.
 

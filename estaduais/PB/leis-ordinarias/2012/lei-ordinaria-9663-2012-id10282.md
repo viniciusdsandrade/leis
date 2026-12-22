@@ -23,7 +23,7 @@ Considera Patrimônio Cnltoral Imaterial do Estado da Paraíba a Festa da Luz, r
 
 o GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 10** Fica considerado Patrimônio Cultural Imaterial do Estado da Paraíba a Festa da Luz, constituída de apresentações artísticas e culturais, atividades religiosas, folclóricas e de talentos regionais, além de quermesses, feira de artesanato e a tradicional missa de Nossa Senhora da Luz.
+**Art. 1º** Fica considerado Patrimônio Cultural Imaterial do Estado da Paraíba a Festa da Luz, constituída de apresentações artísticas e culturais, atividades religiosas, folclóricas e de talentos regionais, além de quermesses, feira de artesanato e a tradicional missa de Nossa Senhora da Luz.
 
 Art. 2" Esta Lei entra em vigor na data de sua publicação.
 

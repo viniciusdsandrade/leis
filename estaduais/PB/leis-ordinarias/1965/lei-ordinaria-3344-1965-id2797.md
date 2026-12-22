@@ -21,11 +21,11 @@ LEI N.° 3.344 , de 18 de JUNHO de 19 65 Institui o Quadro Es pecial do Departam
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 19** - Fica criado o Quadro Especial do Departamento de Publicidade, subordinado, à Chefia do Poder Executivo e constituído dos cargos isolados de provimento efetivo, classifica dos no Anexo II, desta Lei, observada, quanto ao nível de retri - buição, a escala especial de símbolo e valores mensais constantes do Anexo I.
+**Art. 1º** - Fica criado o Quadro Especial do Departamento de Publicidade, subordinado, à Chefia do Poder Executivo e constituído dos cargos isolados de provimento efetivo, classifica dos no Anexo II, desta Lei, observada, quanto ao nível de retri - buição, a escala especial de símbolo e valores mensais constantes do Anexo I.
 
-**Art. 28** - Os cargos isolados, de direção intermediária, tembém integrantes do quadro Especial, ora criado, conser - vam a classificação estabelecida no art. 2º, da Lei nº 3.218, de 24 de novembro de 1964, e são os seguintes: 1 cargo de Diretor, símbolo CD-3 1 cargo de Gerente, símbolo CD-2
+**Art. 2º** - Os cargos isolados, de direção intermediária, tembém integrantes do quadro Especial, ora criado, conser - vam a classificação estabelecida no art. 2º, da Lei nº 3.218, de 24 de novembro de 1964, e são os seguintes: 1 cargo de Diretor, símbolo CD-3 1 cargo de Gerente, símbolo CD-2
 
-**Art. 38** - É mantida, quanto às funções gratificadas, a escala de símbolos e valores adotada pelo art. 10, da mencionada Lei n° 3.218, de 24 de novembro de 1964.
+**Art. 3º** - É mantida, quanto às funções gratificadas, a escala de símbolos e valores adotada pelo art. 10, da mencionada Lei n° 3.218, de 24 de novembro de 1964.
 
 • PUBLICADO NO D. OFICIA DESTA DATA : 65- Em 191\_ \_ 6 conf
 
@@ -43,17 +43,17 @@ O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e
 
 **§ 42** - Baixado o decreto de que trata o § 19, dêste artigo, o órgão competente da Secretaria de Estado da Administra ção Geral fará a apostila declaratória da classificação, nos títulos dos servidores nominalmente relacionados.
 
-**Art. 58** - Serão, também, apostilados os títulos dos servidores inativos, para efeito da revisão de proventos assegurada na Lei nº 1.851, de 10 de setembro de 1958. Paragrafo unico - Quando o cargo em que foi aposen tado o servidor não tiver correspondente na classificação estabe
+**Art. 5º** - Serão, também, apostilados os títulos dos servidores inativos, para efeito da revisão de proventos assegurada na Lei nº 1.851, de 10 de setembro de 1958. Paragrafo unico - Quando o cargo em que foi aposen tado o servidor não tiver correspondente na classificação estabe
 
 - 3 - lecida na presente Lei, a apostila sera feita com base em certi dão fornecida pelo Departamento de Publicidade, de que constem, especificamente, as atribuições do servidor ao tempo da aposentadoria, para efeito de verificação da equivalência do cargo ou função, tendo em Vista a similaridade e a analogia dos encargos desempenhados.
 
-**Art. 62** - Para atender a encargos de chefia, e outros, decorrentes das exigências e peculiaridades do serviço , não previstos explicitamente na presente Lei, a Direção do De - partamento de Publicidade poderá atribuir, mediante ato expresso, gratificação especial ao servidor designado para o respecti vo desempenho.
+**Art. 6º** - Para atender a encargos de chefia, e outros, decorrentes das exigências e peculiaridades do serviço , não previstos explicitamente na presente Lei, a Direção do De - partamento de Publicidade poderá atribuir, mediante ato expresso, gratificação especial ao servidor designado para o respecti vo desempenho.
 
 **Parágrafo único** - A gratificação a que se refe re êste artigo não ultrapassará, embualquer hipótese, os valor e s mensais dos símbolos referentes às funções gratificadas.
 
-**Art. 72** - Fica o Poder Executivo autorizado a abrir o crédito especial necessário para atender às despesas decorrentes da Execução da Presente Lei.
+**Art. 7º** - Fica o Poder Executivo autorizado a abrir o crédito especial necessário para atender às despesas decorrentes da Execução da Presente Lei.
 
-**Art. 82** - Esta Lei entra em vigor a partir de 12 de junho do corrente ano, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em Joã o Pessoa, 18 de junho de 1965; 77 da Proclamação da República.
+**Art. 8º** - Esta Lei entra em vigor a partir de 12 de junho do corrente ano, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em Joã o Pessoa, 18 de junho de 1965; 77 da Proclamação da República.
 
 ## ANEXO I
 

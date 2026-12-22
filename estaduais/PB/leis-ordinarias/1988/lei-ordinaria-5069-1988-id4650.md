@@ -51,11 +51,11 @@ ASSEMBLEIA LEGISLATIVA - 02 -
 
 **Art. 4º** - São criadas no Quadro de Pessoal da Secretaria do Tribunal de Justiça, as Funções Gratificadas, Simbo lo FAG, de Chefe do Serviço de Assistência Social, Chefe do Servi ço de Oficina de Veículos e Chefe do Serviço Telefônico.
 
-**Art. 50** - Ficam extintos oito (08) cargos de Taquigrafos, Código: TJ-ANM-402, pertencentes ao Grupo: Outras Ati vidádes de Hável Médio, Código: IJ-ANM-100, a que se refere o Ane xo IV, da Lei n° 4.933, de 19 de julho de 1987. aplica
+**Art. 5º** - Ficam extintos oito (08) cargos de Taquigrafos, Código: TJ-ANM-402, pertencentes ao Grupo: Outras Ati vidádes de Hável Médio, Código: IJ-ANM-100, a que se refere o Ane xo IV, da Lei n° 4.933, de 19 de julho de 1987. aplica
 
-**Art. 69** - As despesas decorrentes da ção desta Lai correrão por conta dos recuamos orçamentárias pró- priosade orçamento do Tribunal de Justiça.
+**Art. 6º** - As despesas decorrentes da ção desta Lai correrão por conta dos recuamos orçamentárias pró- priosade orçamento do Tribunal de Justiça.
 
-**Art. 79** - Esta Lei entrara em vigor na data
+**Art. 7º** - Esta Lei entrara em vigor na data
 
 ASSEMBLÉIA LEGISLATIVA - 03 - de sua publicação, revogadas as disposições em contrário. Paço da Assembléia Legislativa do Estado da Paraíba, em Jpão Pessoa, 02 de Agosto de 1988. JOSE FERNANDES DE LIMA PRESIDENTE SECRETÁRIO ANTONIO ROBERTO SOUSA PAULINO SECRETARIO
 

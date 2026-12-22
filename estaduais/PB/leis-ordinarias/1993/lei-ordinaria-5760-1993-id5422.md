@@ -27,7 +27,7 @@ O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta 
 
 Art. lQ - O Projeto Nordeste do Estado da Paraíba, com sigla PNE/PB, constitui-se numa entidade administrativa de na tureza autônoma e provisóri a, diretamen te vinculado ao Gabinete da Secretaria do Planejamento do Estado (SEPLAN).
 
-Art. 2Q - São seus objetivos:
+Art. 2º - São seus objetivos:
 
 I - Definir, formular e coordenar o planejamento das ações governamentais direcionadas aos programas de apoio às pequenas comunidades rurais com base em projetos comunitários de acordo com o Programa Reformulado de Apoio ao Pequeno Produtor Ru ral (PAPP), detalhado no Documento "Diretrizes e Critérios Básicos";
 
@@ -41,7 +41,7 @@ CAE/nvs
 
 #### CAPÍTULO II DOS RECURSOS
 
-**Art. 30** - são recursos do PNE/PB:
+**Art. 3º** - são recursos do PNE/PB:
 
 I - Valores alocados pelo Governo Federal em favor do Programa de Apoio ao Peq ueno Produtor Rural (PAPP);
 
@@ -129,7 +129,7 @@ atividades;
 
 II - Outras atuações afins.
 
-Art. 8Q - Compete a Assessoria Especial:
+Art. 8º - Compete a Assessoria Especial:
 
 I - Assessorar a Coordenação Geral em todas as áreas de atuaç ão do Proje to Nord este, propo ndo alter nativas té~ nicas capaz es de otimi zar a execu ção de seus plano s e atividades;
 
@@ -139,7 +139,7 @@ III - Organizar e promover a cobertura jornalística dos eventos e ações desen
 
 IV - Outras atuações afins.
 
-Art. 9Q - Compete ao Núcleo de Informática:
+Art. 9º - Compete ao Núcleo de Informática:
 
 I - Promover e administrar o planejamento e a execu ção das ativid ades de infor mátic a;
 

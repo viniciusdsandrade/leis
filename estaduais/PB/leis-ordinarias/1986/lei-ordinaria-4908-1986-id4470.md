@@ -21,19 +21,19 @@ LEI N.° 4.908 de 19 86 dezembro Cria, no Grupo Ocupacional Tributação, Arreca
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 19** - É criada, no Grupo Ocupacional Tributação , Arrecadação e Fiscalização - TAF-500, a Categoria Funcional Auxiliar de Fiscalização de Mercadorias em Trânsito denominada pelo código AFMT-502, com os quantitativos, classes e nível inicial de vencimento fixado no Anexo a esta Lei.
+**Art. 1º** - É criada, no Grupo Ocupacional Tributação , Arrecadação e Fiscalização - TAF-500, a Categoria Funcional Auxiliar de Fiscalização de Mercadorias em Trânsito denominada pelo código AFMT-502, com os quantitativos, classes e nível inicial de vencimento fixado no Anexo a esta Lei.
 
-**Art. 29** - A Categoria Funcional Auxiliar de Fiscaliza ção de Mercadorias em Trânsito - AFMT-502 destina-se a atender as ne cessidades de recursos humanos específicos para a área de fiscalização de mercadorias em trânsito, e, aos seus ocupantes, são atribuídas as atividades de arrecadação de tributos, em grau auxiliar, com lotação fixada na Secretaria das Finanças.
+**Art. 2º** - A Categoria Funcional Auxiliar de Fiscaliza ção de Mercadorias em Trânsito - AFMT-502 destina-se a atender as ne cessidades de recursos humanos específicos para a área de fiscalização de mercadorias em trânsito, e, aos seus ocupantes, são atribuídas as atividades de arrecadação de tributos, em grau auxiliar, com lotação fixada na Secretaria das Finanças.
 
-**Art. 39** - A primeira composição da categoria funcional ora criada dar-se-á pelo enquadramento automático dos servidores da Ad ministração Direta, Direta Descentralizada e Indireta, que à data da Publicação desta Lei estejam habilitados para exercerem a função de Au xiliar de Fiscalização de Mercadorias em Trânsito em virtude de creden ciamento autorizado pela Lei n° 4.591, de 20 de junho de 1984 e Decre to n° 10.368, de 06 de setembro de 1984, e que satisfaçam as exigên cias contidas no artigo 14, desta Lei. Parágrafo Primeiro - O enquadramento determinado no "caput" deste artigo efetivar-se-á na classe inicial da Categoria Fun
+**Art. 3º** - A primeira composição da categoria funcional ora criada dar-se-á pelo enquadramento automático dos servidores da Ad ministração Direta, Direta Descentralizada e Indireta, que à data da Publicação desta Lei estejam habilitados para exercerem a função de Au xiliar de Fiscalização de Mercadorias em Trânsito em virtude de creden ciamento autorizado pela Lei n° 4.591, de 20 de junho de 1984 e Decre to n° 10.368, de 06 de setembro de 1984, e que satisfaçam as exigên cias contidas no artigo 14, desta Lei. Parágrafo Primeiro - O enquadramento determinado no "caput" deste artigo efetivar-se-á na classe inicial da Categoria Fun
 
 Fls. 02 cional. Parágrafo Segundo - Concluido o enquadramento de servidor abrangido por este artigo, será considerado extinto cargo, emprego ou função permanente anteriormente por ele ocupado. Parágrafo Terceiro - O servidor, ao ser enqua drado na forma deste artigo, ficará posicionado, dentro da classe , no nível de vencimento correspondente ao seu tempo de serviço publi cO .
 
-**Art. 49** - Os servidores não estabilizados que forem enquadrados nos termos do artigo anterior, adquirem a estabi lidade após o transcurso do prazo estabelecido no artigo 71, Constituição do Estado.
+**Art. 4º** - Os servidores não estabilizados que forem enquadrados nos termos do artigo anterior, adquirem a estabi lidade após o transcurso do prazo estabelecido no artigo 71, Constituição do Estado.
 
-**Art. 59** - A Progressão Funcional dos ocupantes de cargos da Categoria Funcional criada por esta Lei far-se-á auto maticamente para o nível de vencimento imediatamente superior aque le a que pertença o funcionário, à medida em que for completando , respectivamente, 5, 10,, 15, 20, 25 e 30 anos de serviço público.
+**Art. 5º** - A Progressão Funcional dos ocupantes de cargos da Categoria Funcional criada por esta Lei far-se-á auto maticamente para o nível de vencimento imediatamente superior aque le a que pertença o funcionário, à medida em que for completando , respectivamente, 5, 10,, 15, 20, 25 e 30 anos de serviço público.
 
-**Art. 69** - A Ascensão Funcional dos ocupantes de cargos da Categoria Funcional Auxiliar de Fiscalização de Mercado rias em Trânsito - AFMT-502, dar-se-á a requerimento do funcioná rio, para a classe imediatamente superior a que pertença na respec tiva Categoria Funcional, obedecidos os seguintes critérios:
+**Art. 6º** - A Ascensão Funcional dos ocupantes de cargos da Categoria Funcional Auxiliar de Fiscalização de Mercado rias em Trânsito - AFMT-502, dar-se-á a requerimento do funcioná rio, para a classe imediatamente superior a que pertença na respec tiva Categoria Funcional, obedecidos os seguintes critérios:
 
 I - para a classe "B", os integrantes da Classe "A" que possuam certificado de conclusão de curso do Ciclo de 28 Grau, mais curso de treinamento específico de duração igual ou superior a 120 (cento e vinte) horas, decor rido o interstício de três (3) anos na Clas se "A";
 
@@ -41,13 +41,13 @@ II - para a Classe "C", os integrantes da Classe "B" que possuirem curso de aper
 
 Fls. 03 ja o posicionamento do funcionário no nível de vencimento que cor responda ao seu tempo de serviço público, dentro da nova Classe. Parágrafo Segundo - As vantagens financeiras decorrentes do deferimento de pedido específico, obedecem ao dis posto no Artigo 51, parágrafo primeiro, da Lei Complementar n° 39, de 26 de dezembro de 1985.
 
-**Art. 78** - Os funcionários que compõem a Catego ria Funcional Auxiliar de Fiscalização de Mercadorias em Trânsito- AFMT-502 são regidos exclusivamente pelo Estatuto dos Funcionários Públicos Civis do Estado da Paraíba e ficam sujeitos a jornada de trabalho estabelecida para o funcionamento de cada repartição.
+**Art. 7º** - Os funcionários que compõem a Catego ria Funcional Auxiliar de Fiscalização de Mercadorias em Trânsito- AFMT-502 são regidos exclusivamente pelo Estatuto dos Funcionários Públicos Civis do Estado da Paraíba e ficam sujeitos a jornada de trabalho estabelecida para o funcionamento de cada repartição.
 
-**Art. 89** - Os funcionários enquadrados, na for ma desta Lei, na Categoria Funcional Auxiliar de Fiscalização de Mercadorias em Trânsito - AFMT-502, e que façam jus às cotas da ng
+**Art. 8º** - Os funcionários enquadrados, na for ma desta Lei, na Categoria Funcional Auxiliar de Fiscalização de Mercadorias em Trânsito - AFMT-502, e que façam jus às cotas da ng
 
 Lei n° 3.364/65 ou Gratificação de Tempo Integral (Decreto Com 7.193/77), perceberão, doravante, essas parcelas a título de plementação Salarial, classificáveis como vantagem pessoal irrea justável, as quais não servirão de base-de-cálculo para a conces são de qualquer outra vantagem ou incentivo funcional.
 
-**Art. 99** - Ficam assegurados aos ocupantes de cargos da Categoria Funcional Auxiliar de Fiscalização de Mercado rias em Trânsito as gratificações, indenizações e vantagens deferi das à Categoria Funcional Agente Fiscal da Fazenda Estadual TAF-501, aplicando-se as mesmas bases-de cálculo e percentuais ou valores para o respectivo nível de vencimento da classe a que per tencer o funcionário, obedecida a legislação peculiar.
+**Art. 9º** - Ficam assegurados aos ocupantes de cargos da Categoria Funcional Auxiliar de Fiscalização de Mercado rias em Trânsito as gratificações, indenizações e vantagens deferi das à Categoria Funcional Agente Fiscal da Fazenda Estadual TAF-501, aplicando-se as mesmas bases-de cálculo e percentuais ou valores para o respectivo nível de vencimento da classe a que per tencer o funcionário, obedecida a legislação peculiar.
 
 **Art. 10** - Aos funcionários que integram a Cate goria Funcional Auxiliar de Fiscalização de Mercadorias em Trânsi to é vedado o desempenho de atribuições diferentes daquelas cons tantes das especificações de classe a que pertencerem.
 
@@ -89,6 +89,6 @@ LEI N° 6.909 , de 23 de JOÃO PALACIO DO OOVERNO DO ESTADO DA PARAÍBA Acresce 
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legialaltro decrela e au MILTON DESERRA CABRAL sanciono a seguinle Lei: GOVERMADO A
 
-**Art. 19** - Picam integrados ao Quadro Permanente da Pro curadoria de hesiatência Judiciária criada pela Lei no 1.683/85, on atuaia cargos de Advogado de Ofício /SAJ-1401.1) decorrentes da transforaação, por MARCELO DE FIGURIREDO LOPES transposição, de funções do Quadro Especial ou empregos regidos pela Conso secretário do Planejamento e Coordenação Caral 11dação das Leis Trabalhistas - CLT, com apo10 nas Lais n°s 1.900/77,4.676/ 85, 4.683/85 • 4.702/85ÍŘš
+**Art. 1º** - Picam integrados ao Quadro Permanente da Pro curadoria de hesiatência Judiciária criada pela Lei no 1.683/85, on atuaia cargos de Advogado de Ofício /SAJ-1401.1) decorrentes da transforaação, por MARCELO DE FIGURIREDO LOPES transposição, de funções do Quadro Especial ou empregos regidos pela Conso secretário do Planejamento e Coordenação Caral 11dação das Leis Trabalhistas - CLT, com apo10 nas Lais n°s 1.900/77,4.676/ 85, 4.683/85 • 4.702/85ÍŘš
 
-**Art. 29** REPUELICADO POR DE OURIÇO ¿ELICE PENKIRA DE HORAIS POLEADO X0 20 1$ 25.12.86 secretário das Finanças
+**Art. 2º** REPUELICADO POR DE OURIÇO ¿ELICE PENKIRA DE HORAIS POLEADO X0 20 1$ 25.12.86 secretário das Finanças

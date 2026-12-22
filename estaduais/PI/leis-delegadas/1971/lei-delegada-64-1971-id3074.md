@@ -19,15 +19,15 @@ baixado_em: 2026-10-13
 
 No uso de suas atribuições legais e com fundamento no Ato Institucional n° 8, de 02 de abril de 1969, Art. 21 da Constituição do Piauí e Resolução n° 108, de 22 de Junho de 1971, da Assembléia Legislativa do Esádo, faz promulgar a se-
 
-**Art. 19** - É fixado em 5 (cinco) o número de cargos de Fiscal de Previdência: grupo 1 - nível 21, e em 1 (un) o número de cargos de Técnico de Aduinistração, grupo 1 - nível 21, do Quadro de Pessoal do Instituto de Assistência e Previdên cia do Estado do Piauí - IAPEP.
+**Art. 1º** - É fixado em 5 (cinco) o número de cargos de Fiscal de Previdência: grupo 1 - nível 21, e em 1 (un) o número de cargos de Técnico de Aduinistração, grupo 1 - nível 21, do Quadro de Pessoal do Instituto de Assistência e Previdên cia do Estado do Piauí - IAPEP.
 
-**Art. 22** - Revogadas as disposições em contrário, a presente Lei-Delegada en trará em vigor na data de sua publicação. de 1971
+**Art. 2º** - Revogadas as disposições em contrário, a presente Lei-Delegada en trará em vigor na data de sua publicação. de 1971
 
 • Delegacea ESTADO∞PZAŁy 64 de 30 de agolo de 1971 Dispõe sôbre a fixação do quadro de pessoal do Instituto de Assistência Previdência do Estado do Piauí - IAPEP.
 
 No uso de suas atribuições legais e com fundamento no Ato Institucional n° 8, de 02 de abril de 1969, Art. 21 da Constituição do Piauí e Resolução n° 108, de 22 de Junho de 1971, da Assembléia Legislativa do Esádo, faz promulgar a se-
 
-**Art. 19** - É fixado em 5 (cinco) o número de cargos de Fiscal de Previdência: grupo 1 - nível 21, e em 1 (un) o número de cargos de Técnico de Aduinistração, grupo 1 - nível 21, do Quadro de Pessoal do Instituto de Assistência e Previdên cia do Estado do Piauí - IAPEP.
+**Art. 1º** - É fixado em 5 (cinco) o número de cargos de Fiscal de Previdência: grupo 1 - nível 21, e em 1 (un) o número de cargos de Técnico de Aduinistração, grupo 1 - nível 21, do Quadro de Pessoal do Instituto de Assistência e Previdên cia do Estado do Piauí - IAPEP.
 
 **Art. 22** - Revogadas as disposições em contrário, a presente Lei-Delegada en trará em vigor na data de sua publicação. de 1971
 

@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 65, de 30 de novembro de 1992
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 GOVERNADORIA
 
 LEI COMPLEMENTAR NQ 65 , DE 30 DE NOVEMBRO DE 1992.
@@ -25,11 +27,11 @@ O GOVERNADOR DO ESTADO DE RONDÔNIA, faço saber que a Assembléia Legislativa d
 
 **Art. 1°** - O Anexo II da Lei Complementar n° 42/91, passa a vigorar acrescido de mais 01 (um) cargo de Secre tário Executivo.
 
-Art. 2Q - O cargo ora criado destina-se a aten der necessidades do Hospital de Base Dr. Ary Pinheiro.
+Art. 2º - O cargo ora criado destina-se a aten der necessidades do Hospital de Base Dr. Ary Pinheiro.
 
 **Art. 3°** - Esta Lei Complementar entra em vigor na data de sua publicação.
 
-Art. 4Q - Revogam-se as disposições em contra rio.
+Art. 4º - Revogam-se as disposições em contra rio.
 
 Palácio do Qoyerno do Estado de Rondo] em
 
@@ -45,9 +47,9 @@ GOVERNADORIA 02
 
 aplicação desta Lei Complementar correrá à conta do orçamento geral do Estado.
 
-Art. 5Q - Esta Lei Complementar en tra em vigor na data de sua publicação.
+Art. 5º - Esta Lei Complementar en tra em vigor na data de sua publicação.
 
-Art. 6Q - Revogam-se as disposições em contrario.
+Art. 6º - Revogam-se as disposições em contrario.
 
 Palácio do Governo do Estado de Ron dônia, em 23 de dezembro de 1992, 104° da República.
 

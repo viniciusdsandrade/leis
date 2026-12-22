@@ -19,10 +19,10 @@ GOVÊRNO DA PARAÍBA dezembro de 19 54 LE N. 1.123, de 28 de Concede auxílio.
 
 O Governador do Estado da Paraíba,: Faço seber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 18** - Fica aberto o crédito especial de $ 300.000,00 (trezentos mil cruzeiros), destinado a auxiliar a cons trução do Hospital Central Maçônico, dest: Capital.
+**Art. 1º** - Fica aberto o crédito especial de $ 300.000,00 (trezentos mil cruzeiros), destinado a auxiliar a cons trução do Hospital Central Maçônico, dest: Capital.
 
-**Art. 28** - Esta Lei entrará er vigor na data de sua publicação e terá vigência neste e no próximo exercício.
+**Art. 2º** - Esta Lei entrará er vigor na data de sua publicação e terá vigência neste e no próximo exercício.
 
-**Art. 30** - Revogam-se as disposições em contra rio. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 28 de dezembro de 1954, 668 da Proclamação da Repúbli ca • IriAle
+**Art. 3º** - Revogam-se as disposições em contra rio. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 28 de dezembro de 1954, 668 da Proclamação da Repúbli ca • IriAle
 
 Publicado no DIÁTIO OFICIAL desta data. GABINETA CHEI DO GOVERNADOR, 3127 1951 lunt SECRETÁRIO DO GOVERNO

@@ -25,6 +25,6 @@ Art. 1ª - Fica concedida à Casa do Menino de Campina Grande um auxilio na impo
 
 Art. 2ª - Para ocorrer com as despesas decorrentes da presente Iei, fica o Chefe do Executivo autorizado a abrir o respectivo crédito especial.
 
-**Art. 32** - Esta Lei entrará em vigor na data de sua pu blicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 5 de Dezembro de 1960, 72ª da Proclamação da República. Pai remane fura
+**Art. 3º** - Esta Lei entrará em vigor na data de sua pu blicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 5 de Dezembro de 1960, 72ª da Proclamação da República. Pai remane fura
 
 RO P.O.

@@ -21,7 +21,7 @@ LEI N. 1.159, de 16 de de 19 55 março Abre o crédito especial de @ 4.000.000,0
 
 O Governador do Estado da Paraíba,: Faço saber que o Poder Legislativo decreta • eu sanciono a seguinte Lei:
 
-**Art. 10** - Fica aberto o crédito especial de (.. 4.000.000,00 (quatro milhões de cruzeiros), destinado à execução do Serviço Especial de Abastecimento, criado pela Le1 n° 559, de 29 de setembro de 1951.
+**Art. 1º** - Fica aberto o crédito especial de (.. 4.000.000,00 (quatro milhões de cruzeiros), destinado à execução do Serviço Especial de Abastecimento, criado pela Le1 n° 559, de 29 de setembro de 1951.
 
 **Art. 2°** - Revogam-se as disposições em contrá- I10. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 16 de março de 1955, 679 da Proclamação da República.
 

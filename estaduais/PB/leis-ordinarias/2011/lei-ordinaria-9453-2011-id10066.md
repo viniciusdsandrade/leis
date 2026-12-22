@@ -27,11 +27,11 @@ Determina que 10% (dez por cento) das vagas das empresas com fins lucrativos, be
 
 O 2° VICE-PRESIDENTE DA ASSEMBLÉIA LEGISLATIVA DO ESTADO DA PARAÍBA Faz saber que a Assembléia Legislativa decreta, e eu, em razão da sanção tácita, nos termos do § 3° c/c o § 7° do art. 65, da Constituição Estadual, Promulgo a seguinte Lei:
 
-**Art. 10** As empresas com mais de 100 (cem) funcionários que se instalarem no Estado da Paraíba, motivadas e atraídas por incentivos fiscais concedidos pelo Governo, ficam obrigadas a reservar 10% (dez por cento) de suas vagas para pessoas que buscam o primeiro emprego.
+**Art. 1º** As empresas com mais de 100 (cem) funcionários que se instalarem no Estado da Paraíba, motivadas e atraídas por incentivos fiscais concedidos pelo Governo, ficam obrigadas a reservar 10% (dez por cento) de suas vagas para pessoas que buscam o primeiro emprego.
 
 **Parágrafo único.** As empresas que se enquadrarem no "caput" deste artigo serão responsáveis pelo treinamento das pessoas que buscam o primeiro emprego para posterior contratação em seus quadros.
 
-**Art. 20** O Poder Executivo Estadual baixará Decreto regulamentando esta Lei e determinando prazos para que as empresas possam se adequar e fazer os investimentos necessários para o devido cumprimento da mesma.
+**Art. 2º** O Poder Executivo Estadual baixará Decreto regulamentando esta Lei e determinando prazos para que as empresas possam se adequar e fazer os investimentos necessários para o devido cumprimento da mesma.
 
 **Art. 3°** Esta Lei entra em vigor na data da sua publicação.
 

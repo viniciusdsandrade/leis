@@ -23,6 +23,6 @@ O Governador do Estado da Paraíba, FAÇO SABER QUE O PODER LEGISLATI VO DECRETA
 
 Art.1ª - Fica reconhecido de uti lidade pública o Instituto "Professor João Gonçalves de Medeiros", sociedade assistencial sem fins lucra - tivos, com sede e foro na cidade de João Pessoa, deste Estado.
 
-**Art.28** - Esta Lel entra em vigor na data de sua publicação, revogadas as disposições em contrário. Palacio do Governo do Estado da Paraíba, em J. Pessoa, 03 de dezembro de 1979,919 da Proma clamação da República. -CarinaL
+**Art.2º** - Esta Lel entra em vigor na data de sua publicação, revogadas as disposições em contrário. Palacio do Governo do Estado da Paraíba, em J. Pessoa, 03 de dezembro de 1979,919 da Proma clamação da República. -CarinaL
 
 12 79ł

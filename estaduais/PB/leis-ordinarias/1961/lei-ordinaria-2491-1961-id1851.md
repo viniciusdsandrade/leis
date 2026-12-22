@@ -23,7 +23,7 @@ O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta 
 
 **Art. 1º** - Fica o Poder Executivo autorizado a cona - truir um prédio na cidade de Serraria para funcionar uma Mater nidade.
 
-**Art. 22** - É igualmente o Poder Executivo autorizado a abrir um crédito especial até a importância de C$ 1.000.000,00 (hum milhão de cruzeiros), para atender às despesas da obra de que trata esta Lei.
+**Art. 2º** - É igualmente o Poder Executivo autorizado a abrir um crédito especial até a importância de C$ 1.000.000,00 (hum milhão de cruzeiros), para atender às despesas da obra de que trata esta Lei.
 
 **Art. 3º** - A presente Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraiba, em João Fin soa, 23 de outubro de 1961; 72° da Proclamaçao da Republions
 

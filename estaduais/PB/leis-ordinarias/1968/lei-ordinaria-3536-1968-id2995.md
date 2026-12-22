@@ -21,7 +21,7 @@ LEI N.° 3,536 , de 20 de de 19 68 junho Dá denominação a Grupo Esco lar loca
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 19** - Passa a chamar-se Grupo Escolar "Ave lino de Queiroga Cavalcante", o estabelecimento de ensino primário lo - calizado no Distrito de Várzea Comprida dos Leite, município de Pom - bal.
+**Art. 1º** - Passa a chamar-se Grupo Escolar "Ave lino de Queiroga Cavalcante", o estabelecimento de ensino primário lo - calizado no Distrito de Várzea Comprida dos Leite, município de Pom - bal.
 
 **Parágrafo único** - Fica a cargo da Secretaria de Educação e Cultura, as providências referentes a fixação do nome de que trata êste artigo no frontispício do referido Grupo.
 

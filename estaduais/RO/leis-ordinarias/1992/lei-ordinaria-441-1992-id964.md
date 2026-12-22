@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 441, de 30 de novembro de 1992
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
 
 LEI NQ 441 , DE 30 DE NOVEMBRO' DE 1992.
@@ -23,11 +25,11 @@ Lei nQ 292, de 20 de setembro de 1990.
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA,faço sa ber que a Assembléia Legislativa decreta e eu sanciono a seguin te Lei:
 
-Art. 1Q - Ficam revogados os artigos 2Q e 5° da Lei nQ 292, de 20 de setembro de 1990.
+Art. 1º - Ficam revogados os artigos 2Q e 5° da Lei nQ 292, de 20 de setembro de 1990.
 
-Art. 2Q - Esta Lei entra em vigor na data de sua publicação.
+Art. 2º - Esta Lei entra em vigor na data de sua publicação.
 
-Art. 3Q - Revogam-se as disposições em con trário.
+Art. 3º - Revogam-se as disposições em con trário.
 
 \* Palácio doy,Governo do Estado de Rondônia, em 30 de novembro de 1992, KMQ da República.
 

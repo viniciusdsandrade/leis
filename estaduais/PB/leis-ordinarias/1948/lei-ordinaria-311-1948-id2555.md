@@ -21,12 +21,12 @@ LEI N. 311, de 31 de DEZEMBRO de 194 8 Altera a Lei n° 129, de 23 de setembro d
 
 O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta • eu sanciono a seguinte Lei :
 
-**Art. 10** - Acrescente-se ao artigo 2° da L$1 nº 129, de 23, de Setembro de 1948, o seguinte número :
+**Art. 1º** - Acrescente-se ao artigo 2° da L$1 nº 129, de 23, de Setembro de 1948, o seguinte número :
 
 III - Em qualquer dos casos: prova de que o servidor ao falecer tinha, pelo menos, cinco anos de servi go público.
 
 **Parágrafo único** - A exigência de que trata o presente artigo aplica-se aos casos em que a proposição se ja encaminhada pelo Governador do Estado, ou de autoria de qualquer comissão ou deputado.
 
-**Art. 28** - Revogam-se as disposições em contrá PiO. Palácio do Govêrno do Estado da Paraíba. João Pessoa, de dezembro de 194181609 de Pro01 República.
+**Art. 2º** - Revogam-se as disposições em contrá PiO. Palácio do Govêrno do Estado da Paraíba. João Pessoa, de dezembro de 194181609 de Pro01 República.
 
 Publicado no dia 4 de Janeiro corrente, np DIm. ARIO OFICIAL Secretaria de Govêrno,....... de.....Janeiro..... de 19.48... УSPY SECRETARIO

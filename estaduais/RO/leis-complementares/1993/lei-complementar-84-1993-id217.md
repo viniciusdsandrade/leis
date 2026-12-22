@@ -23,7 +23,7 @@ O GOVERNADOR DO ESTADO DE RONDÔNIA, faço sa ber que a Assembléia Legislativa 
 
 Lei Complementar,
 
-**Art. 19** - Ficam criados no Anexo VIII - Jun ta Comercial do Estado de Rondônia, da Lei Complementar n° 67, de 09 de dezembro de 1992, os cargos de Direção e Assessoramento Su periores a seguir mencionados:
+**Art. 1º** - Ficam criados no Anexo VIII - Jun ta Comercial do Estado de Rondônia, da Lei Complementar n° 67, de 09 de dezembro de 1992, os cargos de Direção e Assessoramento Su periores a seguir mencionados:
 
 I - 03 (três) - Procurador - símbolo CDS-3;
 

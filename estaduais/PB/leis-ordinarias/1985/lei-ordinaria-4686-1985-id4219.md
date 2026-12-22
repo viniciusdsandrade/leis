@@ -29,12 +29,12 @@ O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e
 
 **Art. 2º** - Os prazos e formas de amortização e de carên cia, taxas de juros, despesas de comissão e outros encargos relativos aos empréstimos previstos no artigo primeiro desta Lei, deverão atender aos limites estatuídos pelo Banco Central do Brasil.
 
-**Art. 30** - Para viabilizar a celebração dos instrumen - tos relativos a operações de crédito de que trata esta Lei, o Poder Executi
+**Art. 3º** - Para viabilizar a celebração dos instrumen - tos relativos a operações de crédito de que trata esta Lei, o Poder Executi
 
 PUBLICADO NO D. CFCIAL DESTA DATA Em / 5/ 02 / 1985 Suleide \_
 
 vo Estadual fica autorizado a promover a obtenção do aval do Tesouro Nacional e a oferecer, em garantia ou contra-garantia, até o limite dos compromissos a serem assumidos, cotas partes do Fundo de Participação dos Estados - FPE, Imposto Sobre Circulação de Merca - dorias - ICM e de outras receitas, ou, ainda, fiança ou aval do Ban co do Estado da Paraíba S/A - PARAIBAN, obrigando-se todos os Órgãos, anualmente a consignar em seus orçamentos, durante a vigência dos contratos, os recursos necessários à amortização de principal e encargos.
 
-**Art. 49** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. PALÁCIO DO GOVERNO DO ESTADO DA PARAIBA, João Pessoa, 14 de fevereiro de 1985; 979 da Proclamação da Repú - blica. Ник (ским JOSE CARLOS DA SILVA JUNIOR GOVERNADOR EM EXERCICIO Pedro Adelson Guedes dos Santos SECRETÁRIO DAS FINANÇAS Marcelo de Figueiredo Lopes Secretário do Planejamento e Coordenação Geral
+**Art. 4º** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. PALÁCIO DO GOVERNO DO ESTADO DA PARAIBA, João Pessoa, 14 de fevereiro de 1985; 979 da Proclamação da Repú - blica. Ник (ским JOSE CARLOS DA SILVA JUNIOR GOVERNADOR EM EXERCICIO Pedro Adelson Guedes dos Santos SECRETÁRIO DAS FINANÇAS Marcelo de Figueiredo Lopes Secretário do Planejamento e Coordenação Geral
 
 PROGRAMAÇÃO DO USO DOS RECURSOS EXTERNOS US$ 130,000,000.00 - Construção de barragens e obras de irrigação... US$ 60,000,000.00 - Eletrificação rural ........ US$ 15,000,000.00 - Saneamento financeiro do PARAIBAN 15,000,000.00 - Banco do Estado da Paraíba US$ - Reescalonamento das dívidas do Governo do Estado junto ao Banco do Nordeste do Brasil e ao DESENBANCO US$ 40,000,000.00 TOTAL UD$ 130,000,000.00

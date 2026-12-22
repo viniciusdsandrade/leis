@@ -12,7 +12,7 @@ versao_texto: "texto integral anexado no SAPL municipal; Processo 3070330703/198
 fonte: "https://legislacao.portoalegre.rs.gov.br/norma/23646"
 fonte_texto: "https://legislacao.portoalegre.rs.gov.br/media/sapl/public/normajuridica/sirel/LC%20173.pdf"
 sha256_fonte: "c087b96742b5216747ff3dae3c6795797d3ea10db8bfeed01e1a2ac282889f0d"
-sha256_texto: "436103092944bf7a360dea0088df13273aea4d8d45be63cd4615f4af0d1c2f2f"
+sha256_texto: "e04ab7bdf9f44612d5c0dabdfb0d5e84b4961a82d6131db4b6f4a4b73678d98e"
 baixado_em: "2026-12-22"
 ---
 
@@ -70,11 +70,11 @@ b) nos casos do inciso 111, no dia imediato à última falta ou cumprimento de p
 
 "IV - ausências excessivas ao serviço, em núme ro superior a sessenta (60) dias úteis, interpoladas durante um (1) ano."
 
-**Art. 22** - As despesas decorrentes da aplicaçãode~ ta Lei Complementar correrão à conta das dotações orçamentárias próprias.
+**Art. 2º** - As despesas decorrentes da aplicaçãode~ ta Lei Complementar correrão à conta das dotações orçamentárias próprias.
 
-**Art. 32** - Esta Lei Complementar entrará em vigor na data de sua publicação, retroagindo seus efeitos a 09 de janeiro de 1986, data de inicio da vigência da Lei Complementar n2 133, de 31 de dezembro de 1985.
+**Art. 3º** - Esta Lei Complementar entrará em vigor na data de sua publicação, retroagindo seus efeitos a 09 de janeiro de 1986, data de inicio da vigência da Lei Complementar n2 133, de 31 de dezembro de 1985.
 
-**Art. 42** - Revogam-se isposições em contrário. PORTO ALEGRE, [)g de j ane i
+**Art. 4º** - Revogam-se isposições em contrário. PORTO ALEGRE, [)g de j ane i
 
 Gabriel Pauli FadeI, ~~ \_.. ~,. Secretário Municipal ,\_.tr-e~~que-se •
 

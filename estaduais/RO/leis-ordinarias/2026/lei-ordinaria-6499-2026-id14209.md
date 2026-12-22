@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 6.499, de 27 de julho de 2026
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 Rt:CEBIDO NA DITEI\_
 
 Em r,21- LOA.2 A amiga do rondomense Horas Por:
@@ -41,9 +43,9 @@ O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA DO ESTADO DE RONDÔNIA: Faço saber que a
 
 **Art. 2°** Fica reconhecida, no âmbito do Estado de Rondônia, a atividade de bronzeamento assistido como prestação de serviço passível de regulação pelo Poder Público, quando realizada de forma controlada e responsável.
 
-**Art. 39** A prestação de serviços de bronzeamento assistido com uso de equipamentos emissores de radiação ultravioleta (UV) poderá ser exercida por estabelecimentos devidamente cadastrados, observadas as condições estabelecidas nesta Lei e em sua regulamentação.
+**Art. 3º** A prestação de serviços de bronzeamento assistido com uso de equipamentos emissores de radiação ultravioleta (UV) poderá ser exercida por estabelecimentos devidamente cadastrados, observadas as condições estabelecidas nesta Lei e em sua regulamentação.
 
-**Art. 49** Os estabelecimentos deverão operar sob regime de controle, assegurando:
+**Art. 4º** Os estabelecimentos deverão operar sob regime de controle, assegurando:
 
 I - informação clara ao usuário sobre riscos e cuidados;
 
@@ -53,7 +55,7 @@ III - adoção de medidas de segurança adequadas; e
 
 IV - registro básico das atividades realizadas.
 
-**Art. 59** Compete ao Poder Executivo:
+**Art. 5º** Compete ao Poder Executivo:
 
 I - definir critérios para cadastro e funcionamento dos estabelecimentos;
 
@@ -63,13 +65,13 @@ III - regulamentar os limites e condições da prestação do serviço.
 
 **Art. 6°** O descumprimento das disposições desta Lei sujeitará os responsáveis às sanções administrativas previstas na regulamentação.
 
-**Art. 79** O Poder Executivo regulamentará esta Lei no prazo de 90 (noventa) dias.
+**Art. 7º** O Poder Executivo regulamentará esta Lei no prazo de 90 (noventa) dias.
 
 PALACIO MARECHAL RONDOU
 
 A
 
-**Art. 82** Esta Lei entra em vigor na data de sua publicação.
+**Art. 8º** Esta Lei entra em vigor na data de sua publicação.
 
 ASSEMBLEIA LEGISLATIVA, 27 de julho de 2026.
 

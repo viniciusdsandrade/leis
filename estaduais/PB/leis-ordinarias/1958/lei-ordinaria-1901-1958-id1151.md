@@ -21,7 +21,7 @@ LEI N. 1.901 de 9 de Dezembro de 19 58 Autoriza construçao de pre aio publico.
 
 O Governador do Estado da Paraíba: Faço saber que o Poder Legislalivo decreta e eu sanciono a seguinte Lei:
 
-**Art. 19** - Fica o Poder Executivo Estadual autorizado a cong truir um préûio que se destinará à Escola Rural da Fazenda "Santa Cata rina", do municipio de Montero.
+**Art. 1º** - Fica o Poder Executivo Estadual autorizado a cong truir um préûio que se destinará à Escola Rural da Fazenda "Santa Cata rina", do municipio de Montero.
 
 **Art. 2º** - Para atender às despesas decorrentes da presente Lei, fica, igualmente, o Poder baccutivo autorizado a abrir o crédito de C 60.000,00 (sessenta mil crozeiros), pela secretaria competente.
 

@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 575, de 06 de julho de 1994
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 f
 
 Gabinete do Governador
@@ -77,15 +79,15 @@ V - devolução de recursos de projetos não iniciados ou interrompidos, com ou 
 
 VI - percentual de receitas decorrentes de projetos finknceiros; e f ,. VII - recursos de outras fontes.
 
-Art. 4Q - No ato de recolhimento do Im posto sobre Operjaç\5es Relativas à Circulação de Mercadorias e so bre Prestações de sWviços de Transporte Interestadual e Intermuni
+Art. 4º - No ato de recolhimento do Im posto sobre Operjaç\5es Relativas à Circulação de Mercadorias e so bre Prestações de sWviços de Transporte Interestadual e Intermuni
 
 Gabinete do Governador cipal e de Comunicação-ICMS, deduzida a parcela referente aos muni cípios, o contribuinte, pessoa física ou jurídica, poderá obter, do órgão arrecadador, um Certificado Nominal de Incentivo Cultu ral-CNIC, a ser considerado na fixação da dotação orçamentária o Programa, na forma a ser estabelecida por decreto.
 
-**Art. 59** - Será instituído, na Secreta ria de Estado da Educação-SEDUC e Fundação Cultural, do Estado de rondônia-FUNCER, o Conselho de Desenvolvimento Cultural, presidido pela pessoa indicada por ambas as instituições e composto, parita riamente, por membros indicados pelas entidades representativas das áreas culturais e artísticas, com existência legal e por técni\_ cos designados pela Secretaria de Estado da Educação-SEDUC e Funda/ ção Cultural do Estado de Rondônia-FUNCER.
+**Art. 5º** - Será instituído, na Secreta ria de Estado da Educação-SEDUC e Fundação Cultural, do Estado de rondônia-FUNCER, o Conselho de Desenvolvimento Cultural, presidido pela pessoa indicada por ambas as instituições e composto, parita riamente, por membros indicados pelas entidades representativas das áreas culturais e artísticas, com existência legal e por técni\_ cos designados pela Secretaria de Estado da Educação-SEDUC e Funda/ ção Cultural do Estado de Rondônia-FUNCER.
 
 **Parágrafo único** - As funções dos mem bros do Conselho serão consideradas de relevante interesse público e não serão remuneradas.
 
-Art. 6Q - 0 Conselho de Desenvolvimen
+Art. 6º - 0 Conselho de Desenvolvimen
 
 to Cultural terá as seguintes atribuições:
 

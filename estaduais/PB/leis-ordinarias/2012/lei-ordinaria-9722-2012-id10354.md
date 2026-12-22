@@ -25,7 +25,7 @@ O GOVERNADOR DO ESTADO DA PARAÍBA:
 
 Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 10** Ficam as instituições bancárias estabelecidas no Estado da Paraíba obrigadas a instalar equipamentos de segurança, câmeras filmadoras e portas-giratórias com sensores reguláveis para detecção de metais no interior das agências.
+**Art. 1º** Ficam as instituições bancárias estabelecidas no Estado da Paraíba obrigadas a instalar equipamentos de segurança, câmeras filmadoras e portas-giratórias com sensores reguláveis para detecção de metais no interior das agências.
 
 Art. 2· O descumprimento no caput do art. 10 ensejará em pena de multa no valor de 5.000 (cinco mil) UFR-PB e no fechamento da agência bancária em situação de risco.
 

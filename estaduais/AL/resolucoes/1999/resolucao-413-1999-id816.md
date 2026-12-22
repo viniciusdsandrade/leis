@@ -21,4 +21,4 @@ O Presidente da ASSEMBLÉIA LEGISLATIVA faz saber que o Poder Legislativo decret
 
 **Art. 1º** - Fica concedida a Medalha de Mérito "TAVARES BASTOS" ao Excelentíssimo Senhor Ministro da Justiça e Senador da República RENAN CALHEIROS em reconhecimento aos seus anos de luta pelos princí pios democráticos e marcante presença na vida política de Alagoas e do Brasil através do brilhantismo, dedicação e eficiência com que de sempenhou diversos cargos públicos.
 
-**Art. 29** - Esta Resolução entrará em vigor na data de sua publicação, revogadas as disposições em contrário. SALA DAS SESSÕES DA ASSEMBLEIA LEGISLATIVA ESTADUAL, em Maceió, 02 de maio de 1999. YOSTA ZIANE Presidente PUBLICADO NA SECRETARIA DA ASSEMBLEIA LEGISLATIVA ESTADUAL, e Maceió, 02 de maio de 1999. tear JOTA DUARTE Direior-Geral
+**Art. 2º** - Esta Resolução entrará em vigor na data de sua publicação, revogadas as disposições em contrário. SALA DAS SESSÕES DA ASSEMBLEIA LEGISLATIVA ESTADUAL, em Maceió, 02 de maio de 1999. YOSTA ZIANE Presidente PUBLICADO NA SECRETARIA DA ASSEMBLEIA LEGISLATIVA ESTADUAL, e Maceió, 02 de maio de 1999. tear JOTA DUARTE Direior-Geral

@@ -21,7 +21,7 @@ LEI N.° 4.919 , de 30 de maio de 19 87 Dispõe sobre a restauração de poderes
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 19** - São revogadas as Leis n°s 4.877 e 4.878 , de 28 de outubro de 1986, que deram nova redação a artigos da Lei n° 3.654, de 20 de fevereiro de 1971 (que estabelece normas e prin cípios de administração financeira e dá outras providências), e da
+**Art. 1º** - São revogadas as Leis n°s 4.877 e 4.878 , de 28 de outubro de 1986, que deram nova redação a artigos da Lei n° 3.654, de 20 de fevereiro de 1971 (que estabelece normas e prin cípios de administração financeira e dá outras providências), e da
 
 Lei n° 3.627, de 31 de agosto de 1970 (que organiza o Tribunal de Contas do Estado da Paraíba e dá outras providências), respectiva mente.
 

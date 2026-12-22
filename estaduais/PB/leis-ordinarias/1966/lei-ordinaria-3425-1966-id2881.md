@@ -21,7 +21,7 @@ LEI N.° 3.425 , de 13 de maio de 19 66 Abre crédito especial para o fim que me
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Podar Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 19** - Fica o Poder Executivo autorizado a abrir, pela Secretaria das Finanças, o crédito especial de duzentos e quarenta mil cruzeiros (Cr$ 240.000), destinado a atender ao pagamento, neste exercício, de duas (2) funções gratificadas, símbolo FG-1, do Serviço Especial de Manutenção e Aquisição de Veículos do Estado (SEMAVE), criadas em virtude do art. 79, da
+**Art. 1º** - Fica o Poder Executivo autorizado a abrir, pela Secretaria das Finanças, o crédito especial de duzentos e quarenta mil cruzeiros (Cr$ 240.000), destinado a atender ao pagamento, neste exercício, de duas (2) funções gratificadas, símbolo FG-1, do Serviço Especial de Manutenção e Aquisição de Veículos do Estado (SEMAVE), criadas em virtude do art. 79, da
 
 Lei n° 3.315, de 21 de maio de 1965.
 

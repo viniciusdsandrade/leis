@@ -21,7 +21,7 @@ LEI N. 997, de 17 de dezembro de 1953 Parado da Eoo1a pois ada
 
 O Governador do Estado da Paraíba; Faço saber que o Poder Legislativo decreta e eu sanciono a presente Lei!
 
-**Art. 12** - Ficam criados no Quadro Permanente e incluidos na tabela de isolados de provimento efetivo, 28 (vinte e oito) cargos de Professor Catedrático, padrão "O", do corpo de cente da Escola Politécnica da Paraíba.
+**Art. 1º** - Ficam criados no Quadro Permanente e incluidos na tabela de isolados de provimento efetivo, 28 (vinte e oito) cargos de Professor Catedrático, padrão "O", do corpo de cente da Escola Politécnica da Paraíba.
 
 **Art. 2º** - Os cargos criados no artigo anterior, distribuidos por cadeiras, correspondentes ao curso inicialmente ministrado nas diversas séries, serão providos por concursos realizados em obediência aos programas vigentes e subordinados às normas fixadas pelo órgão competente do Ministério de Edu cação e Saúde.
 

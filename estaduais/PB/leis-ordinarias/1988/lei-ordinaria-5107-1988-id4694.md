@@ -25,9 +25,9 @@ O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta 
 
 Art. lQ - Fica reconhecida como entidade de Utilidade Pública a Equipe Pioneira de PX da Zona Sul de João Pessoa-Paraíba.
 
-Art. 2Q - A presente Lei entra em vigor na data de sua publicação.
+Art. 2º - A presente Lei entra em vigor na data de sua publicação.
 
-Art. 3Q - Revogam-se as disposições em contrário.
+Art. 3º - Revogam-se as disposições em contrário.
 
 PALÃCIO DO GOVERNO DO ESTADO DA PARAIBA, em João Pessoa, 02 de dezembro de 1988; lOOQ da Proclamação da República.
 

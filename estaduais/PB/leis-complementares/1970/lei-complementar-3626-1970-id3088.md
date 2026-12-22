@@ -25,7 +25,7 @@ O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e
 
 **Parágrafo único** - O abono provisório de que trata o art. 2º, da Lei n° 3.555, de 9 de dezembro de 1968, fica incorporado ao vencimento fixado nesta Lei e deixará de ser pago ao militar a partir da data da vigência desta Lei.
 
-**Art. 29** - A gratificação de aquartelamento devida ao Oficial da ativa passa a corresponder a 15% do valor atribuído ao respectivo nível de vencimento.
+**Art. 2º** - A gratificação de aquartelamento devida ao Oficial da ativa passa a corresponder a 15% do valor atribuído ao respectivo nível de vencimento.
 
 **Art. 3º** - A gratificação de fardamento devida ao Oficial e Praça da ativa é fixada em 10% do valor atribuído ao repectivo nível de vencimentoe a etapa de alimentação das Praças em
 

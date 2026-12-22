@@ -27,6 +27,6 @@ O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta 
 
 **Art. 3º** - Para ocorrer às despesas decorrentes da execução desta Lei, no presente exercício, fica o Poder Executivo auto rizado a abrir o crédito especial na importância de 0$ 3.700.000,00 (três milhões e setecentos mil cruzeiros).
 
-**Art. 42** - Esta Lei entrará em vigor no dia 18 de Setem bro do corrente ano, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pesso a, 10 de setembro de 1959; 71ª da Proclamação da República. Ini temais
+**Art. 4º** - Esta Lei entrará em vigor no dia 18 de Setem bro do corrente ano, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pesso a, 10 de setembro de 1959; 71ª da Proclamação da República. Ini temais
 
 PUBL ADO NO D.O. 1959

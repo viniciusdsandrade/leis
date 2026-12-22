@@ -21,13 +21,13 @@ LEI Nº 675, de 20 de dezembro de 1957. Cria a Taxa Rodoviária.
 
 O Governador do Estado da Paraíba, Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 10** - Fica instituida a "Taxa Rodoviaria" destinada a custear as despesas com a pavimentação de es tradas de rodagem.
+**Art. 1º** - Fica instituida a "Taxa Rodoviaria" destinada a custear as despesas com a pavimentação de es tradas de rodagem.
 
-**Art. 22** - A taxa sera cobrada anualmente e de uma só vez, por verba, no respectivo certificado de matrícula do veículo, destinando-se 10% da arrecadação a melhora - mentos fiscais e contáveis, independente da percentagem regulamentar que couber aos funcionários das Coletorias no interi or •
+**Art. 2º** - A taxa sera cobrada anualmente e de uma só vez, por verba, no respectivo certificado de matrícula do veículo, destinando-se 10% da arrecadação a melhora - mentos fiscais e contáveis, independente da percentagem regulamentar que couber aos funcionários das Coletorias no interi or •
 
-**Art. 39** - O produto líquido da arrecadação do tributo será recolhido, cada mês, em estabelecimento de crédito, à escolha do Govêrno, en conta especial, a credito do Fundo de Pavimentação de Estradas de Rodagem.
+**Art. 3º** - O produto líquido da arrecadação do tributo será recolhido, cada mês, em estabelecimento de crédito, à escolha do Govêrno, en conta especial, a credito do Fundo de Pavimentação de Estradas de Rodagem.
 
-**Art. 42** - A cobrança da taxa rodoviária se ra procedida na seguinte ordem: VEÍCULOS MOTORIZADOS De passageiros - com fôrça até 10 H.P. ... 20,00
+**Art. 4º** - A cobrança da taxa rodoviária se ra procedida na seguinte ordem: VEÍCULOS MOTORIZADOS De passageiros - com fôrça até 10 H.P. ... 20,00
 
 Publioada no DIÁRIO OFICIAL desta data. SECPETARIA DO COVERNO, RR-DeREmbrO-1951 fore
 
@@ -45,7 +45,7 @@ a 40о, ос 100 a 125 H.P. De 450,00 125 a 150 H.P. De 500,0ą De mais de 150 H
 
 Tratores para rebocar nas vias publicas 600,00 Reboques para automoveis ou caminhonetes. 100,00 Idem para caminhao, tratores ou "Tow-Truck" e semelhantes destinados a carga pesada ate 5 000 Kg .. 600,00ł Por tonelada excedente 150,00 PLACAS DE EXPERIÊNCIA Para caminhonetes, caminhoes, automoveis, de qualquer especie, e onibus .. 500,00
 
-**Art. 50** - São 1sentos:
+**Art. 5º** - São 1sentos:
 
 a) os veículos oficiais pertencentes e Uni ão, ao Estado e aos Municipios;
 
@@ -57,6 +57,6 @@ d) as bicicletas de qualquer tipo, as car-
 
 3• roças sem molas de capacidade até 500 kg e semelhantes.
 
-**Art. 68** - Fica o Secretário das Finanças autorizado a baixar as instruções que se fizerem necessarias à fiel execução da presente Lei, que entrará em vigor a partir de 1º de Janeiro de 1952, devendo as taxas ora criadas constar do respectivo orçamento.
+**Art. 6º** - Fica o Secretário das Finanças autorizado a baixar as instruções que se fizerem necessarias à fiel execução da presente Lei, que entrará em vigor a partir de 1º de Janeiro de 1952, devendo as taxas ora criadas constar do respectivo orçamento.
 
 **Art. 7º** - Revogam-se as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 20 de dezembro de 1951; 63º da Proclamação da República.

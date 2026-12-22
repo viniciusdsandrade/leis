@@ -27,7 +27,7 @@ Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
 **Art. 1°** Fica reconhecida de Utilidade Pública a Agência Regional de Apoio e valorização das Atividades Produtivas e Técnicas de Convivência com o Semi-Árido, também denominada de XIQUE-XIQUE, localizada no Município de Barra de Santa Rosa, neste Estado.
 
-**Art. 20** Esta L· el entra em vigor na data de sua publicação
+**Art. 2º** Esta L· el entra em vigor na data de sua publicação
 
 PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em JOã~SSOa, 08 de , de 2012; 1240 da Q;. , junho
 

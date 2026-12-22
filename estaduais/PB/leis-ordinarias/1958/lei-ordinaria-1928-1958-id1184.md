@@ -23,6 +23,6 @@ O Governador do Estado de Paraíba: Faço saber que o Poder Legislativo decreta 
 
 **Art. 2º** - O credito a que se refere o artigo 12, terá a duração de dois (2) exercícios.
 
-**Art. 39** - A presente Lei entrará em vigor após sua py blicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pes- de Dezembro de 1958, 702 da Proclamação da República. soa,29 CN RII
+**Art. 3º** - A presente Lei entrará em vigor após sua py blicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pes- de Dezembro de 1958, 702 da Proclamação da República. soa,29 CN RII
 
 PUBLICADO NO D.U. DESTA DATA Em 3 / 1 - / 1959 REPUBLICROO PORTUNCOS REÇÃO. EM | /1989

@@ -23,9 +23,9 @@ Concede o Título de Cidadão Paraibano ao Engenheiro Agrônomo José Inácio de
 
 o GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu ,anciono a seguinte Lei:
 
-**Art. 10** Fica concedido o Título de Cidadão Paraibano ao Engenheiro Agrônomo José Inácio de Morais Andrade.
+**Art. 1º** Fica concedido o Título de Cidadão Paraibano ao Engenheiro Agrônomo José Inácio de Morais Andrade.
 
-**Art. 20** Esta Lei entra em vigor na data de sua )ublicação.
+**Art. 2º** Esta Lei entra em vigor na data de sua )ublicação.
 
 **Art. 3°** Revogam-se as disposições em contrário.
 

@@ -27,7 +27,7 @@ O GOVERNADOR DO ESTADO DA PARAÍBA:
 
 Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 10** - Fica instituída a Semana Estadual da Adoção de Crianças e Adolescentes, a ser realizada, anualmente, na semana que antecede o dia 25 de maio .. Dia Nacional da Adoção.
+**Art. 1º** - Fica instituída a Semana Estadual da Adoção de Crianças e Adolescentes, a ser realizada, anualmente, na semana que antecede o dia 25 de maio .. Dia Nacional da Adoção.
 
 Parágrafo único: A Semana Estadual da Adoção de Crianças e Adolescentes deve terminar, anualmente, sempre no dia 25 de maio.
 

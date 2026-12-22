@@ -23,11 +23,11 @@ Autoriza o Governo do Estado a conceder pensão especial, e dá outras providên
 
 O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanc10no a seguinte Lei:
 
-**Art. 10** - Fica o Governo do Estado autorizado a conceder pensão especial, no valor de Cr$ 20.000,00 (vinte mil cruzeiros), a EUNICE DE MIRANDA, filha solteira do ex-suplente de Juiz de Direito da 1ª Vara da Comarca de João Pessoa, Dr. José de Miranda Henriques.
+**Art. 1º** - Fica o Governo do Estado autorizado a conceder pensão especial, no valor de Cr$ 20.000,00 (vinte mil cruzeiros), a EUNICE DE MIRANDA, filha solteira do ex-suplente de Juiz de Direito da 1ª Vara da Comarca de João Pessoa, Dr. José de Miranda Henriques.
 
-**Art. 20** - Esta Lei entra em vigor na data de sua publicação.
+**Art. 2º** - Esta Lei entra em vigor na data de sua publicação.
 
-**Art. 30** - Revogam-se as disposições em contrário.
+**Art. 3º** - Revogam-se as disposições em contrário.
 
 PALÃCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 29 de junho de 1990; 1020 da Proclamação da República.
 

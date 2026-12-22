@@ -73,7 +73,7 @@ VI - SERVIÇOS DE RELAÇÕES PÚBLICAS
 
 **Parágrafo único** - A Secretaria, Consultoria Juridica e Serviços de Relações Públicas, constituem órgão auxiliar da Diretoria Geral. • Art, 8° - As unidades administrativas referidas no artigo anter rior terão as subdivisões que forem julgadas convenientes para maior e ficiência técnica ou Administrativa do DETRAN, sendo criadas, transfor madas, fundidas e extintas conforme dispuser Decreto do Chefe do Poder Executivo.
 
-**Art. 99** - O Conselho de Coordenação Administrativa será o órgão de deliberação e de definição normativa, incumbido de orientação e sup pervisão técnica do DETRAN, constituído do Diretor Geral, Diretor Téc nico, Diretor Administrativo, Consultoria Jurídica e Chefe da Divisão ( de Contabilidade e Finanças.
+**Art. 9º** - O Conselho de Coordenação Administrativa será o órgão de deliberação e de definição normativa, incumbido de orientação e sup pervisão técnica do DETRAN, constituído do Diretor Geral, Diretor Téc nico, Diretor Administrativo, Consultoria Jurídica e Chefe da Divisão ( de Contabilidade e Finanças.
 
 **Art. 10** - 0 Conselho de Controle será o órgão através do qual o Governo fiscalizará o cumprimento do programa de ação e das finalidades
 

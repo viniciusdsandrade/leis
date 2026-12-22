@@ -21,6 +21,6 @@ LEI N° 1,527, DE 5 DE SETRARRO DE 1956 Autoriza a abertura do erédito especial
 
 O Presidente da Assembléia faz saber que o Poder La fislativo do Estado decreta e promulga a seguinte leis
 
-**Art. 18** - Fica o Poder Executivo autorizado a •- brir o crédito especial de () 50.000,00 (cinquenta m1l cruzelros), destinado a auxiliar às festividades comemorativas do transourso do centenário de oidede de Picil, a realizar-se no dia 15 de Outubro do corrente ano.
+**Art. 1º** - Fica o Poder Executivo autorizado a •- brir o crédito especial de () 50.000,00 (cinquenta m1l cruzelros), destinado a auxiliar às festividades comemorativas do transourso do centenário de oidede de Picil, a realizar-se no dia 15 de Outubro do corrente ano.
 
-**Art. 28** - lista Lei entrará em vigor na data de sua publicação, revogadas as disposições en contrário. Paço de Assembléia Legislativa do Estado da Paraíbe, 5 de sotembro de 1956. Gas cana i PRESIDENTE 18 SECRETÁRIO 28 SECRETÁRIO
+**Art. 2º** - lista Lei entrará em vigor na data de sua publicação, revogadas as disposições en contrário. Paço de Assembléia Legislativa do Estado da Paraíbe, 5 de sotembro de 1956. Gas cana i PRESIDENTE 18 SECRETÁRIO 28 SECRETÁRIO

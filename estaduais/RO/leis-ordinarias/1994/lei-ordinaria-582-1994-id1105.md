@@ -13,13 +13,15 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 582, de 06 de julho de 1994
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 LEI NQ 582 DE 06 DE JULHO DE 1994
 
 Dispõe sobre medidas higiênicas e de prevenção â Sindrome da Imunodeficiência Adquirida-AIDS no território estadual, e dá outras providências.
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA, fa ço saber que a Assembléia Legislativa decreta e eu sanciono a se guinte Lei:
 
-Art. 1Q - A Secretaria de Estado da Saú de excercera controle da atividade profissional de barbeiros, ca belereiros, manicures, calistas, acupunturistas, tatuadores e ou tros afins, na prevenção â Sindrome da Imunodeficiência Adquiri da-AIDS, fazendo cumprir medidas higiências determinadas pelas normas técnicas do Ministério da Saúde.
+Art. 1º - A Secretaria de Estado da Saú de excercera controle da atividade profissional de barbeiros, ca belereiros, manicures, calistas, acupunturistas, tatuadores e ou tros afins, na prevenção â Sindrome da Imunodeficiência Adquiri da-AIDS, fazendo cumprir medidas higiências determinadas pelas normas técnicas do Ministério da Saúde.
 
 **Art. 2°** - Os instrumentos perfuricor tantes usados por esses profissionais, em humanos, somente pode rão ser os descartáveis não-reutilizáveis ou os permanentes, quando deverão sofrer limpeza em água corrente com remoção de todos os resíduos e desinfecção ou esterilização, em cosonância .com as normas referidas no artigo anterior, tendo em vista o risco de contágio por sangue ou secreções de pessoas doentes ou portadoras do virus da Sindrome Imunodeficiência Adquirida-AIDS (virus HIV).
 
@@ -27,7 +29,7 @@ Art. 1Q - A Secretaria de Estado da Saú de excercera controle da atividade prof
 
 » \*, AO /lio l é\
 
-Art. 3Q - O Poder Executivo regulamen tara a presente Lei, no que couber, no prazo de 90 (noventa) dias preferencialmente estabelecendo e/ou instituindo:
+Art. 3º - O Poder Executivo regulamen tara a presente Lei, no que couber, no prazo de 90 (noventa) dias preferencialmente estabelecendo e/ou instituindo:
 
 I - campanhas educativas, com medidas de prevenção â doença, por todos os meios e modos, inclusive dis tribuição de cartazes e folhetos explicativos nas repartições públicas;
 
@@ -37,7 +39,7 @@ C Sistema Único de Saúde-SUS, a cargo do serviço especializado no atendimento
 
 **Art. 4°** - Esta Lei entra em vigor na data de sua publicação
 
-Art. 5Q - Revogam-se as disposições em contrário.
+Art. 5º - Revogam-se as disposições em contrário.
 
 Palácio do Governo do Estado de Rondo
 

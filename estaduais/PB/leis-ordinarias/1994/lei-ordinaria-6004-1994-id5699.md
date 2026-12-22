@@ -123,23 +123,23 @@ lQ - Haverá promoção entre cargos § da mesma classe, na forma estabelecida e
 
 § 2Q - Haverá diferença de 20% (vin te por cento) entre os cargos de uma cla sse .
 
-Art.3Q - Os servidores do STA-4000, subm etem-se as normas estabelecidas no Est atuto dos Servidores do Es tado da Paraíba, sem prejuizo das van tagens definidas em legislação própria.
+Art.3º - Os servidores do STA-4000, subm etem-se as normas estabelecidas no Est atuto dos Servidores do Es tado da Paraíba, sem prejuizo das van tagens definidas em legislação própria.
 
-Art.4Q - Os cargos iniciais de cada cla sse serão providos por concurso público na forma constitucional.
+Art.4º - Os cargos iniciais de cada cla sse serão providos por concurso público na forma constitucional.
 
 § lQ - Os atuais servidores em serviço de aeronave e de apoio ao transporte aéreo, alcançados pela Lei nQ 5.391, de 22 de fevereiro de 199 1, que tiverem seus empregos transformados em cargos, passam a inte grar o STA-4000.
 
 § 2Q - Os cargos originários da transformação dos empregos ex vi da lei 5.39 1, são considerados extintos.
 
-Art.5Q - Os vencimentos básicos das classes superior STA-4001, e técnico STA-400 2, são fixados em R$ 313,62 (trezentos e treze reais e sessenta e dois centavos) e R$ 180,00 (cento e oitenta reais), respectivam ente .
+Art.5º - Os vencimentos básicos das classes superior STA-4001, e técnico STA-400 2, são fixados em R$ 313,62 (trezentos e treze reais e sessenta e dois centavos) e R$ 180,00 (cento e oitenta reais), respectivam ente .
 
-Art. 6Q - ~ o Gov erna dor do Esta do aut orizado a regulamentar a presente lei para sua fiel execução.
+Art. 6º - ~ o Gov erna dor do Esta do aut orizado a regulamentar a presente lei para sua fiel execução.
 
 Fl.03
 
 • \* GOVERN O DO ESTADO DA PARAIBA
 
-Art. 7Q - Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
+Art. 7º - Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
 
 PALÃCIO DO GOVERNO DO ESTADO DA PARA1BA, em João Pessoa, 29de dezembro de 1994; 106Q da Proclam ação da Repúbli ca.
 

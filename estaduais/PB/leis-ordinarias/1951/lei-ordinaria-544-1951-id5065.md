@@ -21,8 +21,8 @@ LEI N. 544 de 14 de setembro de 1951. Eleva padrão de vencimentos.
 
 O Governador do Estado da Paraíba, Faço saber que o PoderLegislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 10** - Fica elevado para o Padrão J, o cargo isolado, de provimento efetivo, de Guarda-Chefe da Ca sa de Detenção, desta Capital.
+**Art. 1º** - Fica elevado para o Padrão J, o cargo isolado, de provimento efetivo, de Guarda-Chefe da Ca sa de Detenção, desta Capital.
 
-**Art. 28** - O Govêrno do Estado fica autorizado a abrir o crédito necessário para ocorrer a despêsa desta lei no corrente exercício, revogadas as disposições en contrário. Palácio do Govêrno, em João Pessoa, 14 de setembro de 1 951; 63º da Proclamação da Republica. Bias hepa
+**Art. 2º** - O Govêrno do Estado fica autorizado a abrir o crédito necessário para ocorrer a despêsa desta lei no corrente exercício, revogadas as disposições en contrário. Palácio do Govêrno, em João Pessoa, 14 de setembro de 1 951; 63º da Proclamação da Republica. Bias hepa
 
 Publicada no DIÁRIO OFICIAL desta data. SECRETARIA DO GOVERNO / 15-Setembro-1951

@@ -21,11 +21,11 @@ LEI N.° 3.086 , de 12 de outubro de 19 63 Cria cargos isolados no Quadro Per ma
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 18** - Ficam criados, no quadro Permanente do Eg tado, incluídos entre os isolados de provinento efetivo, dois (2) cargos de Procurador Jurídico, nível P-23, dos quais, um lotado na Secretaria de Istado dos Regócios da Administração e o outro na Secretaria de Istado do Interior e Justiço ••. (VETADO). Parágroro único - As atribuições dos cargos ora cri ados serão definidas en Decreto a ser baixado pelo Chefe do Poder Executivo.
+**Art. 1º** - Ficam criados, no quadro Permanente do Eg tado, incluídos entre os isolados de provinento efetivo, dois (2) cargos de Procurador Jurídico, nível P-23, dos quais, um lotado na Secretaria de Istado dos Regócios da Administração e o outro na Secretaria de Istado do Interior e Justiço ••. (VETADO). Parágroro único - As atribuições dos cargos ora cri ados serão definidas en Decreto a ser baixado pelo Chefe do Poder Executivo.
 
-**Art. 20** - Para atender ao cumprinento do disposto no artigo prececento, fica o Govêrno do istado autorizado a abrir crédito especial até a importância de ) 580.000,00 (quinhentos e oitenta mil cruzeiros).
+**Art. 2º** - Para atender ao cumprinento do disposto no artigo prececento, fica o Govêrno do istado autorizado a abrir crédito especial até a importância de ) 580.000,00 (quinhentos e oitenta mil cruzeiros).
 
-**Art. 38** - Esta Lei entrarú em vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Astado da Paraíba, en João
+**Art. 3º** - Esta Lei entrarú em vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Astado da Paraíba, en João
 
 Rep. 20.41:63
 

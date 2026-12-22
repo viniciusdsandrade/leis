@@ -21,8 +21,8 @@ LEI N. 3.853 , de 20 de de 19 76 julho Concede o Título de Cida dão Paraibano 
 
 O GOVERNADOR DO ESTADO DA PARAIBAI Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 18** - É concedido ao Sr. Angelo Calmon de Sã, o
+**Art. 1º** - É concedido ao Sr. Angelo Calmon de Sã, o
 
 Título de Cidadão Paraibano.
 
-**Art. 29** - Revogadas as disposições em contrário, es ta Lei entrarã em vigor na data de sua publicação. Palácio do Governo do Estado da Paraíba, em João de julho de 1976; 888 da Proclamação da Repúbli Pessoa, 20 ca. 2 31 Busity ленів ta - linete de Bettalia
+**Art. 2º** - Revogadas as disposições em contrário, es ta Lei entrarã em vigor na data de sua publicação. Palácio do Governo do Estado da Paraíba, em João de julho de 1976; 888 da Proclamação da Repúbli Pessoa, 20 ca. 2 31 Busity ленів ta - linete de Bettalia

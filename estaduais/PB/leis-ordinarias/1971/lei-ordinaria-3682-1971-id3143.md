@@ -21,8 +21,8 @@ LEI N.° 3.682 , de 20 de dezembro Reconhece de utilida de pública o Externato 
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 12** - É reconhecida de utilidade pública o Exter nato D. B8sco, da cidade de Mamanguape, fundado em 18 de março d e 1968, destinado a difundir o ensino primario e médio com seus estatutos devidamente registrados no Livro A, às fls. 09, de Pessoas Ju ridicas, feito em 24 de setembro de 1970, no Cartório do 12 Ofício.
+**Art. 1º** - É reconhecida de utilidade pública o Exter nato D. B8sco, da cidade de Mamanguape, fundado em 18 de março d e 1968, destinado a difundir o ensino primario e médio com seus estatutos devidamente registrados no Livro A, às fls. 09, de Pessoas Ju ridicas, feito em 24 de setembro de 1970, no Cartório do 12 Ofício.
 
-**Art. 28** - Esta Lei entrará em vigor na data de sua publicação, ficando revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Peg soa, 20 de dezembro de 1971; 832 da Proclamação da República.
+**Art. 2º** - Esta Lei entrará em vigor na data de sua publicação, ficando revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Peg soa, 20 de dezembro de 1971; 832 da Proclamação da República.
 
 Em K3

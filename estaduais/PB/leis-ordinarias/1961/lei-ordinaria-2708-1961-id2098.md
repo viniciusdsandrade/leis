@@ -23,15 +23,15 @@ O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e
 
 **Art. 1º** - Fica criado, neste Estado, o Ginásio Es tadual de Itaporanga, situado na cidade do mesmo nome.
 
-**Art. 22** - O Govêrno do Estado, através da Secreta rie de Educação e Cultura e de seus órgãos técnicos, providenci ará todos os meios necessários, perante a Diretoria do Ensino Seaundário, no sentido da autorização para o seu funcionamen to e de sua instalação, para o próximo ano de 1962.
+**Art. 2º** - O Govêrno do Estado, através da Secreta rie de Educação e Cultura e de seus órgãos técnicos, providenci ará todos os meios necessários, perante a Diretoria do Ensino Seaundário, no sentido da autorização para o seu funcionamen to e de sua instalação, para o próximo ano de 1962.
 
-**Art. 38** - (... VETADO).
+**Art. 3º** - (... VETADO).
 
 **§ 12** - Para o ato de nomeação, serão exigidos dos candidatos os requisitos previstos na Lei Orgânica do Ensino Se cundário.
 
 **§ 28** - Os catedráticos estão obrigados a minis - trar nove (9) aulas semanais, sendo paga a aula excedente à razão de Cr$ 60,00 (sessenta cruzeiros).
 
-**Art. 48** - O corpo administrativo compor-se-á de
+**Art. 4º** - O corpo administrativo compor-se-á de
 
 30 12 Beb. 17-1-62
 
@@ -45,7 +45,7 @@ un Diretor, cargo en comissão, padrão "O", de um Secretário, car go de provim
 
 **§ 2º** - A taxa a que se refere o parágrafo anterior será aplicada em favor do próprio educandário, por indicação de uma comissão composta do seu Diretor, de dois representantes, respectivamente, do corpo docente e do discente na forma estipulada pelo Regimento Interno do Ginásio.
 
-**Art. 62** - Fica o Govêrno do Estado autorizado a a brir crédito especial até Cr$ 100.000,00 para cobertura das despesas previstas na presente Lei.
+**Art. 6º** - Fica o Govêrno do Estado autorizado a a brir crédito especial até Cr$ 100.000,00 para cobertura das despesas previstas na presente Lei.
 
 **Art. 7º** - Revogam-se as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 29 de Dezembro de 1961; 72º da Proclamaçao da República. eai
 

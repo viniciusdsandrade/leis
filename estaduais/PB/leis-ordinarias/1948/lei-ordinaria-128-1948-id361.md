@@ -47,7 +47,7 @@ d) o reconhecimento oficial de sua utilidade publica;
 
 e) seu movimento educacional, hospitalar, be neficente, ou assistencial, de acôrdo com a natureza da instituição.
 
-**Art. 49** - E' lícito ao Estado fiscalizar emprego da subvenção, a qual será extinta sempre que se ve rifique :
+**Art. 4º** - E' lícito ao Estado fiscalizar emprego da subvenção, a qual será extinta sempre que se ve rifique :
 
 a) o desaparecimento da entidade subvenciona da;
 
@@ -55,4 +55,4 @@ b) o não preenchimento da finalidade social;
 
 c) o emprego da subvenção em fins diferentes daquele que lhe foi determinado.
 
-**Art. 59** - Esta lei entrara em vigor na data de sua publicação, revogadas as disposições em contrário. Pelácio do Govêrno do Estado da Paraíba, em João Pessoa, 20 de setembro de 1948; 602 da Proclamação da Republica. Палііа Guimaraes =CCT=
+**Art. 5º** - Esta lei entrara em vigor na data de sua publicação, revogadas as disposições em contrário. Pelácio do Govêrno do Estado da Paraíba, em João Pessoa, 20 de setembro de 1948; 602 da Proclamação da Republica. Палііа Guimaraes =CCT=

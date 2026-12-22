@@ -23,6 +23,6 @@ Lei o Hospital e Maternidade S1 nhé Carneiro na cidade de Pombal Pb.
 
 O Presidente da Assembléia faz saber que o Poder Legislativo do Estado decreta e promulga a seguinte Lei:
 
-**Art. 18** - É considerado como de utilidade pública Hospital e Maternidade Sinhá Carneiro sita a rua Monsenhor Valeriano, 96 ' na cidade de Pombal do Estado da Paraíba.
+**Art. 1º** - É considerado como de utilidade pública Hospital e Maternidade Sinhá Carneiro sita a rua Monsenhor Valeriano, 96 ' na cidade de Pombal do Estado da Paraíba.
 
 **Art. 2°** - Esta Lei entrará em vigor na data de sua pu blicação, revogando-se as disposições em contrário. Paço da Assembléia Legislativa do Estado da Paraíba , em João Pessoa,16: de janeiro de 1978. ANTONIO NOMINANDO DINIZ 1° Secretário LAÉRCIO PIRES DE SOUZA 2° Secretario

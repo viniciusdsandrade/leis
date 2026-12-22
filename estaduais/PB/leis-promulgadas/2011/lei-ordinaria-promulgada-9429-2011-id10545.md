@@ -23,9 +23,9 @@ Autoriza o Poder Executivo a abrir ao orçamento vigente Crédito especial no va
 
 O PRESIDENTE DA ASSEMBLÉIA LEGISLA TIVA DO ESTADO DA PARAÍBA Faço saber que Assembléia Legislativa decreta, e eu, nos termos do § 7° c/c o § 3°, do art. 65, da Constituição Estadual, PROMULGO a seguinte Lei, resultante da sanção tácita e, em razão da intempestividade da sanção da Lei n° 9.429, de 12 de julho de 2001 e do VETO PARCIAL do Governador do Estado, publicado no Diário Oficial do Estado do dia 13 de julho do corrente ano.
 
-**Art. 10** Fica o Poder Executivo autorizado a abrir ao Orçamento do Estado - Lei nO 9.331, de 12 de janeiro de 2011 -, Crédito Especial no valor de até R$ 5.000.000,00 (cinco milhões de reais), para atender à programação constante do Anexo Único desta Lei.
+**Art. 1º** Fica o Poder Executivo autorizado a abrir ao Orçamento do Estado - Lei nO 9.331, de 12 de janeiro de 2011 -, Crédito Especial no valor de até R$ 5.000.000,00 (cinco milhões de reais), para atender à programação constante do Anexo Único desta Lei.
 
-**Art. 20** O Crédito Especial ocorrerá por conta do Superávit Financeiro apurado no exercício anterior da aplicação da Lei n° 8.694, de 17 de novembro de 2008, de acordo com o Art. 43, § 1°, inciso I, da Lei "ederal nO 4.320, de 17 de março de 1964.
+**Art. 2º** O Crédito Especial ocorrerá por conta do Superávit Financeiro apurado no exercício anterior da aplicação da Lei n° 8.694, de 17 de novembro de 2008, de acordo com o Art. 43, § 1°, inciso I, da Lei "ederal nO 4.320, de 17 de março de 1964.
 
 **Art. 3°** Acrescenta-se § 3° ao Art. 2°, na Lei n° 9.335, de 25 de aneiro de 2011, com a seguinte redaçãow
 

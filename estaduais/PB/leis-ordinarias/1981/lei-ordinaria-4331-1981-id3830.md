@@ -21,7 +21,7 @@ LEI N.° 4.331 , de 14 de de 1981 dezembro Concede Título de Cidadão Paraibano
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 19** - Fica concedido o Título de Cidadão Paraiba no ao Jurista "DAIMO DE ABREU DALLARI".
+**Art. 1º** - Fica concedido o Título de Cidadão Paraiba no ao Jurista "DAIMO DE ABREU DALLARI".
 
 **Art. 2º** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. PALACIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pes soa, 14 de dezembro de 1981; 93º da Proclamação da Republica. (Tarcísio de Miranda Burity) GOVERNADOR (Ananias Pordeus Gadelha) SECRETÁRIO DO INTERIOR E JUSTIÇA
 

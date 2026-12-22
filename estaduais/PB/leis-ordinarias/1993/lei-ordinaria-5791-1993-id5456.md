@@ -25,7 +25,7 @@ O GOVERNADOR DO ESTADO DA PARAÍB A: Faço saber que o Poder Legislativo decreta
 
 Art. lQ - Fica reconhe cida de utilidad e pública a Escola Profissi onal Monte Carmelo , com sede e foro na cidade de Cajazei ras, neste Estado.
 
-Art. 2Q - Esta Lei entrará em vigor na data de sua publicaç ão.
+Art. 2º - Esta Lei entrará em vigor na data de sua publicaç ão.
 
 Art. JQ - Revogam -se as disposiç ões em contrár io.
 

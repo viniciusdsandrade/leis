@@ -57,7 +57,7 @@ Anexo Único desta Lei, quando o deslocamento exigir pernoite fora da sede de tr
 
 Anexo Único desta Lei, quando o deslocamento não exigir pernoite fora da sede de trabalho ou quando for fornecida, pelo Estado, a alimentação.
 
-**Art. 40** Sempre que o servidor, em viagem a serviço, representar, prestar assessoramento ou ajudância de ordem a autoridade hierarquicamente superior, fora do território estadual, fará jus à diária ce., atribuída à autoridade.
+**Art. 4º** Sempre que o servidor, em viagem a serviço, representar, prestar assessoramento ou ajudância de ordem a autoridade hierarquicamente superior, fora do território estadual, fará jus à diária ce., atribuída à autoridade.
 
 ., EstADO DA PARAÍBA
 
@@ -67,7 +67,7 @@ I - perceberá 30% (trinta por cento) da diária atribuída à autoridade, se o 
 
 II - perceberá 40% (quarenta por cento) da diária atribuída à autoridade, se o afastamento se der fom do território estadual.
 
-**Art. 50** As diárias serão pagas, antecipadamente, mediante concessão, de uma só vez, exceto nas seguintes situações:
+**Art. 5º** As diárias serão pagas, antecipadamente, mediante concessão, de uma só vez, exceto nas seguintes situações:
 
 I - em casos de emergência. em que podenro ser processadas no decorrer do afastamento, a critério da autoridade concedente;
 

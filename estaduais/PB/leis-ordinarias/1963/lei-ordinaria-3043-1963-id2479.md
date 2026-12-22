@@ -21,10 +21,10 @@ LEI N.° 3.043 , de 7 de de 19 63 junho Autoriza o Govêr no do Estado a elevar 
 
 O GOVERNADOR DO ESTADO DA PARAIBAI Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei :
 
-**Art. 19** - Fica o Chefe do Poder Executivo autorizado a ele var para Cr$ 720. 000, 00 (setecentos e vinte mil cruzeiros) anuais a atual sub - venção do Asilo de Mendicidade "Carneiro da Cunha", desta Capital.
+**Art. 1º** - Fica o Chefe do Poder Executivo autorizado a ele var para Cr$ 720. 000, 00 (setecentos e vinte mil cruzeiros) anuais a atual sub - venção do Asilo de Mendicidade "Carneiro da Cunha", desta Capital.
 
 **Art. 2º** - É, igualmente, o Govêrno do Estado autorizado a abrir crédito especial até a aludida importância, para atender à despesa de que trata o artigo precedente.
 
-**Art. 39** - Esta Lei entrará em vigor na data de sua publica ção, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa , 7 de junho de 1963; 75° da Proclamação da República
+**Art. 3º** - Esta Lei entrará em vigor na data de sua publica ção, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa , 7 de junho de 1963; 75° da Proclamação da República
 
 6 : 63;

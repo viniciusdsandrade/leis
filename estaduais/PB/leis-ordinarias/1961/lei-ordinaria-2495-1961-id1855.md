@@ -21,10 +21,10 @@ LEI N. 2.495 de 23 de outubro de 19 61 Autoriza a elevação de pensao.
 
 O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo derréta e eu sanciono a seguinte Lei:
 
-**Art. 12** - Fica o Govêrno do Estado autorizado a elevar de Cr$ 1.200,00 (hum mil e duzentos cruzeiros) para Cr$ 3.000,00 (três mil cruzeiros) a pensão mensal, concedida pela Lei nº.. 1.993, de 24 de fevereiro de 1959, à viúva do sargento da Polí cia Militar, Francisco Ferreira Mendonça, senhora Joana Alves de Mendonça, para sua manutenção e de seus filhos menores impú beres Maria de Fátima, Maria Marta, Maria Lúcia, Maria de Je sus e João Batista.
+**Art. 1º** - Fica o Govêrno do Estado autorizado a elevar de Cr$ 1.200,00 (hum mil e duzentos cruzeiros) para Cr$ 3.000,00 (três mil cruzeiros) a pensão mensal, concedida pela Lei nº.. 1.993, de 24 de fevereiro de 1959, à viúva do sargento da Polí cia Militar, Francisco Ferreira Mendonça, senhora Joana Alves de Mendonça, para sua manutenção e de seus filhos menores impú beres Maria de Fátima, Maria Marta, Maria Lúcia, Maria de Je sus e João Batista.
 
 **Art. 2º** - É ainda o Govêrno do Estado autorizado a a bir o crédito especial até a importância de G$ 10.000,00 (dez mil cruzeiros) para o cumprimento desta lei, no corrente exer cício.
 
-**Art. 32** - Revogan-se as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 23 de outubro de 1961; 722 de ProdÍanação da República.
+**Art. 3º** - Revogan-se as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 23 de outubro de 1961; 722 de ProdÍanação da República.
 
 190/01 1861

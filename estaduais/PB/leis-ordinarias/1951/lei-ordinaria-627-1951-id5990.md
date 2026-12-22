@@ -21,10 +21,10 @@ LEI N. 627 de 28 de novembro de 19 51. Eleva subvenções de instituições hosp
 
 O Governador do Estado da Paraíba, Faço saber que o Poder Legislati vo decreta e eu sanciono a seguinte Lei:
 
-**Art. 12** - Ficam elevadas para ($ 120 000,00 (cento e vinte mil cruzeiros), respectivamente, as subven - ções que, por lei, são concedidas anualmente ao Hospital • Maternidade "São Vicente de Paulo", de Itabaiana, Hospital Regional de Cajazeiras e Hospital Regional de Patos.
+**Art. 1º** - Ficam elevadas para ($ 120 000,00 (cento e vinte mil cruzeiros), respectivamente, as subven - ções que, por lei, são concedidas anualmente ao Hospital • Maternidade "São Vicente de Paulo", de Itabaiana, Hospital Regional de Cajazeiras e Hospital Regional de Patos.
 
-**Art. 22** - A presente Lei entrará em vigor a partir de Janeiro de 1952, fazendo-se constar do próximo orçamento a dotação necessária à sua execução.
+**Art. 2º** - A presente Lei entrará em vigor a partir de Janeiro de 1952, fazendo-se constar do próximo orçamento a dotação necessária à sua execução.
 
-**Art. 30** - Revogam-se as disposições em con trario. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 28 de novembro de 1951; 630 da Proclamação da Republica. João fernande delina
+**Art. 3º** - Revogam-se as disposições em con trario. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 28 de novembro de 1951; 630 da Proclamação da Republica. João fernande delina
 
 Publioada no DIARIO OFICIAL desta data. SEGRATARIA DO GOVERNO, 1°-Dezembro-1951 = pose

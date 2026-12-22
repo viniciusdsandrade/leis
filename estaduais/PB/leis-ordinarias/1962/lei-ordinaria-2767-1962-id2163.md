@@ -21,11 +21,11 @@ LEI N.° 2.767 de 19 62 Janeiro , de 15 de Cria no município de Catingueira o d
 
 O GOVERNADOR DO ESTADO DA PARAIBA! Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei :
 
-**Art. 12** - Fica criado no Nunicípio de Catinguei ra o distrito judiciário de \*mas, com séde no povoado de 1gu- al nome o qual será elevado à categoria de Vila.
+**Art. 1º** - Fica criado no Nunicípio de Catinguei ra o distrito judiciário de \*mas, com séde no povoado de 1gu- al nome o qual será elevado à categoria de Vila.
 
 **Art. 2°** - Os limites da unidade judiciária acima instituida serão os mesmos já especificados na lei que o considerou distrito policial.
 
-**Art. 38** - E criado no distrito judiciário de E- mas um Cartório de Registro Civil de Pessoas Naturais, o qual será regido pela Lei de Organização Judiciária e demais legis lações em vigor.
+**Art. 3º** - E criado no distrito judiciário de E- mas um Cartório de Registro Civil de Pessoas Naturais, o qual será regido pela Lei de Organização Judiciária e demais legis lações em vigor.
 
 Art. 4ª - Esta Lei entrara en vigor na data da sua publicação, revogadas as disposições em contrário. Palácio do Govêrno de Estado da Paraíba, em João Pessoa, E de Janeiro de 1962; 73ª da Proclanção da Repúbli - ca.
 

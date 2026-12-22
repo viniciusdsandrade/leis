@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 343, de 11 de dezembro de 1991
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 GOVERNO DO ESTADO DE RONDÔNIA
 
 GOVERNADORIA
@@ -27,11 +29,11 @@ Mirim de Caçoai, com sede na ei dade de Caçoai.
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA, faço saber que a Assembléia Legislativa decreta e eu sanciono a se guinte Lei:
 
-**Art. 19** - Fica declarada de utilidade pú blica o Instituto Educacional da Guarda Mirim de Caçoai, com sede na cidade de Caçoai.
+**Art. 1º** - Fica declarada de utilidade pú blica o Instituto Educacional da Guarda Mirim de Caçoai, com sede na cidade de Caçoai.
 
-**Art. 29** - Esta Lei entra em vigor na data de sua publicação
+**Art. 2º** - Esta Lei entra em vigor na data de sua publicação
 
-**Art. 39** - Revogam-se as disposições em contrário
+**Art. 3º** - Revogam-se as disposições em contrário
 
 Palácio do Governo do Estado de Rondônia, em 11 de dezembro de 1991, 1039 da República.
 

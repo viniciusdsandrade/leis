@@ -23,7 +23,7 @@ Reconhece de Utilidade Pública a Associação Evangélica de Assistência Socia
 
 o GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 10** Fica reconhecida de Utilidade Pública a Associação Evang~lica de Assistência Social - Muitas Moradas, no Município de Campina Grande, neste Estado.
+**Art. 1º** Fica reconhecida de Utilidade Pública a Associação Evang~lica de Assistência Social - Muitas Moradas, no Município de Campina Grande, neste Estado.
 
 **Art. 2°** Esta Lei entra em Vigor na data de sua publicação.
 

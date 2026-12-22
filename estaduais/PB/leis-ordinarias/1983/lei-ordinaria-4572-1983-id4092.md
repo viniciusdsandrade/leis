@@ -21,8 +21,8 @@ LEI N.° 4.572 dezembro de 1983 Reconhece de Utilidade Publica a Associação do
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 10** - Fica reconhecida de Utilidade Pública a AS SOCIAÇÃO DOS ATLETAS E EX-PROFISSIONAIS DA PARAIBA.
+**Art. 1º** - Fica reconhecida de Utilidade Pública a AS SOCIAÇÃO DOS ATLETAS E EX-PROFISSIONAIS DA PARAIBA.
 
-**Art. 29** - Esta Lei entrara em vigor na data de sua publicação revogadas as disposições em contrário. PALACIO DO GOVERNO DO ESTADO DA PARAIBA, jem João Pessoa, 13 de dezembro de 1983; 950 da Proclamação da República. ILSON LEITE BRAG Governador Luiz Silvio Ramalho Secretario do Interior e Justiça
+**Art. 2º** - Esta Lei entrara em vigor na data de sua publicação revogadas as disposições em contrário. PALACIO DO GOVERNO DO ESTADO DA PARAIBA, jem João Pessoa, 13 de dezembro de 1983; 950 da Proclamação da República. ILSON LEITE BRAG Governador Luiz Silvio Ramalho Secretario do Interior e Justiça
 
 PUBLICADO NO D. OFICIAL DESTA DATA Em /51/2/1083 Zuleide

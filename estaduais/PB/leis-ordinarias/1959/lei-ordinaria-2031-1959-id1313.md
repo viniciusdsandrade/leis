@@ -27,7 +27,7 @@ O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta 
 
 **Parágrafo único** - Poderá o FAGRIN tomar a ini ciativa da execução dos programas a que se refere éste artigo, desde que previsto no planejamento econômico do Estado.
 
-**Art. 39** - A colaboração prevista no art. 28, dar-se-á através de participação no capital, por meio de a - ções nominais, com direito a voto, assim como através da toma da de obrigações de emprêsas legítimamente organizadas, não importando, em qualquer hipótese, o controle do Estado sôbre a maioria do capital.
+**Art. 3º** - A colaboração prevista no art. 28, dar-se-á através de participação no capital, por meio de a - ções nominais, com direito a voto, assim como através da toma da de obrigações de emprêsas legítimamente organizadas, não importando, em qualquer hipótese, o controle do Estado sôbre a maioria do capital.
 
 PUBLICACO Im 12 / 1057
 
@@ -35,11 +35,11 @@ PUBLICACO Im 12 / 1057
 
 **Parágrafo único** - No caso de cooperativas, a colaboração poderá ser feita sob forma de financiamento.
 
-**Art. 42** - A colaboração financeira do FAGRIN dar - se-á no limite indispensável ao financiamento da emprêsa ou e - xecução do programa considerado de interêsse para a economia ge ral do Estado, de uma determinada zona ou região, e nao poderá ser superior a cinquenta por cento (50%) do capital social - - quando em ações, ou ao montante do capital — quando sob a forma de financiamento de outra natureza.
+**Art. 4º** - A colaboração financeira do FAGRIN dar - se-á no limite indispensável ao financiamento da emprêsa ou e - xecução do programa considerado de interêsse para a economia ge ral do Estado, de uma determinada zona ou região, e nao poderá ser superior a cinquenta por cento (50%) do capital social - - quando em ações, ou ao montante do capital — quando sob a forma de financiamento de outra natureza.
 
 **Parágrafo único** - A participação do FAGRIN nos pro gramas de armazenagem a frio, matadouros industriais, frigoríficos e entrepostos de leite poderá atingir setenta por cento (70%) do capital em ações.
 
-**Art. 58** - A participação do FAGRIN, na forma prevista no art. 49, em emprêsas pertencentes a pessoas jurídicas e físicas de direito privado, não excederá de vinte por cento (20%) do capital efetivamente realizado, salvo expressa autorização do Governador, em cada caso, mediante decreto executivo.
+**Art. 5º** - A participação do FAGRIN, na forma prevista no art. 49, em emprêsas pertencentes a pessoas jurídicas e físicas de direito privado, não excederá de vinte por cento (20%) do capital efetivamente realizado, salvo expressa autorização do Governador, em cada caso, mediante decreto executivo.
 
 **Art. 6º** - Poderá o FAGRIN renunciar à remuneração sôbre o capital investido em ações nas Sociedades de que participar, até que caiba ao restante do capital uma remuneração de dez por cento (10%) em média, no triênio, incluido o exercício encerrado, exceto se, à vista dos resultados de balanço, houver distribuição de gratificações aos Diretores ou Sócios, ou a for mação de provisões especiais, além das legais ou estatutárias.
 
@@ -49,7 +49,7 @@ PUBLICACO Im 12 / 1057
 
 - 3 - trimônio do FAGRIN outros bens do Estado, aplicados em empreendimentos semelhantes, por ato do Poder Executivo, mediante auto rização da Assembléia Legislativa.
 
-**Art. 82** - Serão destinados ao FAGRIN, a partir do exercício de 1959:
+**Art. 8º** - Serão destinados ao FAGRIN, a partir do exercício de 1959:
 
 a) o produto do imposto territorial que excederá a arrecadação verificada no exercício de 1958;
 

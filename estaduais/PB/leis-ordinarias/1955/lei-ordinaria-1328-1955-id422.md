@@ -21,10 +21,10 @@ LEI N. 1.728, de 12 de Novembro de 1955 Abre credito especial.
 
 O Governador do Estado da Paralba: Taço rabor que o Poder Legislativo decreta e eu sanciono a reruinte Jei:
 
-**Art. 12** - Fica aberto ao Serviço de Documentação o crédito especial de f) 60.000,00 (rescenta m11 cruzeiros), desti nado a ocorrer de despesar de pratificação aos membros da Comiesão incunhida da verificação, clareificação e revicão de documentos , ham arsim, aos denais servidores auxiliares da referida Comissão.
+**Art. 1º** - Fica aberto ao Serviço de Documentação o crédito especial de f) 60.000,00 (rescenta m11 cruzeiros), desti nado a ocorrer de despesar de pratificação aos membros da Comiesão incunhida da verificação, clareificação e revicão de documentos , ham arsim, aos denais servidores auxiliares da referida Comissão.
 
-**Art. 20** - A presente lei, que entrará em vigor na rata de sua publicação, terá vigência por dois exercícios.
+**Art. 2º** - A presente lei, que entrará em vigor na rata de sua publicação, terá vigência por dois exercícios.
 
-**Art. 38** - Revogam-se as disposições em contrárto. Palácio do Govêrno do Estado da Paraíba, em João Possoa, 12 de Novembro de 1955; 670 da Proclamação da República. ráte
+**Art. 3º** - Revogam-se as disposições em contrárto. Palácio do Govêrno do Estado da Paraíba, em João Possoa, 12 de Novembro de 1955; 670 da Proclamação da República. ráte
 
 Publicado no DIÁRIO OFICIAL desta data. GABINETE CIVIL DO GOVERNADOR, 18-novembro-1955

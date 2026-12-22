@@ -23,7 +23,7 @@ Concede abono provisório e determina outras providências.
 
 O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 19** - t concedido aos servidores estaduais, civis e militares, ativos e inativos da Administração Direta do Poder Executivo, do Poder Judiciário e do Tribunal de Contas, um abono provisório equivalente a 100%(cem por cento) ao respectivo vencimento, salário ou soldo, não podenno ser inferior a cz$ 15.552 (quinze mil, quinhentos e cinque nta e dois cruzados).
+**Art. 1º** - t concedido aos servidores estaduais, civis e militares, ativos e inativos da Administração Direta do Poder Executivo, do Poder Judiciário e do Tribunal de Contas, um abono provisório equivalente a 100%(cem por cento) ao respectivo vencimento, salário ou soldo, não podenno ser inferior a cz$ 15.552 (quinze mil, quinhentos e cinque nta e dois cruzados).
 
 **§ 19** - O disposto neste artigo nao prejudicará a percepção do abono concedido pelas Leis n9s. 5.072, 5.073 e 5.074, de 23.08.8 8, e 5.092, de 13.10.88.
 
@@ -35,17 +35,17 @@ b.~ ~~I -0;\Jí!A !DB&íJ:'!A bJt!.QJ;\_ // .11 ef~-- ,Jil$0'00vàNAlfQ!k OABINE
 
 • GOVERNO DO ESTADO DA PARA1BA
 
-**Art. 29** - Independentemente do que já lhes seja assegurado no art. 19 desta Lei, aos ocu pantes de cargos de provimento em comissão é concedido um abono de val or igual ao da gratificação do cargo em cujo exercicio se encontrem.
+**Art. 2º** - Independentemente do que já lhes seja assegurado no art. 19 desta Lei, aos ocu pantes de cargos de provimento em comissão é concedido um abono de val or igual ao da gratificação do cargo em cujo exercicio se encontrem.
 
-**Art. 39** - o beneficio constante do art. 19 nao se apl~ ca aos membros da Magistratura, do Ministério PÚbLiéo, da Procuradoria Ger al do Esta do, aos Adv ogad os de Oficio, aos Conselheiros, Auditores e Procuradores do Tribunal de Contas, Procuradores do Tribunal de Justiça , bem com o aos inte gra nte s dos Grupos Ocupacionais Outros Serviços Técnicos e Cientificas - STC-1900, Auditoria e Controle Interno ACI- 1800, Atividades de Controle Externo TC-ACE e Inspetoria de Engenharia TC-IE.
+**Art. 3º** - o beneficio constante do art. 19 nao se apl~ ca aos membros da Magistratura, do Ministério PÚbLiéo, da Procuradoria Ger al do Esta do, aos Adv ogad os de Oficio, aos Conselheiros, Auditores e Procuradores do Tribunal de Contas, Procuradores do Tribunal de Justiça , bem com o aos inte gra nte s dos Grupos Ocupacionais Outros Serviços Técnicos e Cientificas - STC-1900, Auditoria e Controle Interno ACI- 1800, Atividades de Controle Externo TC-ACE e Inspetoria de Engenharia TC-IE.
 
 **Parágrafo único** - O abono concedido na forma das Leis n9s. 5.072, 5.073 e 5.074, de 23.08.88 , e 5.092, de 03.10.88, às categorias funcionais mencionadas neste artigo, fica incorporado ao vencimento do cargo, não podendo exceder do valor atribuido ao nivel respectivo, desprezando-se a diferença, porventura ocorrida.
 
-**Art. 49** - O abono previsto nesta Lei não servirá de base-de-cálculo para a concessão de quaisquer vantagens.
+**Art. 4º** - O abono previsto nesta Lei não servirá de base-de-cálculo para a concessão de quaisquer vantagens.
 
-**Art. 59** - o beneficio desta Lei pod erá, mediante Decre to do Chefe do Poder Executivo, ser concedido aos servidores das autar guias, dos órgãos de regime especia l e fundações.
+**Art. 5º** - o beneficio desta Lei pod erá, mediante Decre to do Chefe do Poder Executivo, ser concedido aos servidores das autar guias, dos órgãos de regime especia l e fundações.
 
-**Art. 69** - O art. 89 da Lei n9 5.072, de 23 de agosto de 1988, passa a vigorar com a seguinte redação:
+**Art. 6º** - O art. 89 da Lei n9 5.072, de 23 de agosto de 1988, passa a vigorar com a seguinte redação:
 
 "Art. 89 - Aos Magistrados e Membros do Ministério Público que contarem tempo de serviço público inferior a 25 (vinte e cinco) anos, é assegur ada a percepção , em caráter excepcional, de adicional por tempo de ser viço em valor que corresponda ao que fazem jus os integrantes dessas carreiras, quando atingem, em obediência à legislação própria, o equival ente a 05(cinco) quinquenios".
 
@@ -53,9 +53,9 @@ b.~ ~~I -0;\Jí!A !DB&íJ:'!A bJt!.QJ;\_ // .11 ef~-- ,Jil$0'00vàNAlfQ!k OABINE
 
 • GOVERNO DO ESTADO DA PARA1BA
 
-**Art. 79** - Revogam-se as disposições em contrário.
+**Art. 7º** - Revogam-se as disposições em contrário.
 
-**Art. 89** - Esta Lei entra em vigor na data de sua publicação, retroagindo os seus efeitos a 19 de novembro de 1988.
+**Art. 8º** - Esta Lei entra em vigor na data de sua publicação, retroagindo os seus efeitos a 19 de novembro de 1988.
 
 PALÃCIO DO GOVERNO DO ESTADO DA PAR AÍBA, em João Pessoa, 24 de novembro de 1988; 1009 da Proclam ação da República.
 

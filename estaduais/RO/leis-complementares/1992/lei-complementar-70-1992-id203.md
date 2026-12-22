@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 70, de 23 de dezembro de 1992
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 •3>- -
 
 GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
@@ -25,17 +27,17 @@ missão da Polícia Militar, ao anexo II da Lei Comple mentar n° 42, de 19 de m
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA , faço saber que a Assembléia Legislativa decreta e eu sanciono a se guinte Lei Complementar:
 
-Art. 1Q - A Lei Complementar nQ 42 , de 19 de março de 1991, passa a vigorar com o Anexo II, acrescido dos cargos em comissão da Polícia Militar do Estado de Rondônia.
+Art. 1º - A Lei Complementar nQ 42 , de 19 de março de 1991, passa a vigorar com o Anexo II, acrescido dos cargos em comissão da Polícia Militar do Estado de Rondônia.
 
-Art. 2Q - Os cargos em comissão, ora criados, com as simbologias correspondentes, são os constantes do
+Art. 2º - Os cargos em comissão, ora criados, com as simbologias correspondentes, são os constantes do
 
 Anexo Único a esta Lei Complementar.
 
-Art. 3Q - A despesa decorrente da aplicação desta Lei Complementar correrá à conta do Orçamento Geral \* do Estado.
+Art. 3º - A despesa decorrente da aplicação desta Lei Complementar correrá à conta do Orçamento Geral \* do Estado.
 
-Art. 4Q - Esta Lei Complementar en tra em vigor na data de sua publicação.
+Art. 4º - Esta Lei Complementar en tra em vigor na data de sua publicação.
 
-Art. 5Q - Revogam-se as disposições em contrário.
+Art. 5º - Revogam-se as disposições em contrário.
 
 Palácio do Governo do Estado de Ron
 

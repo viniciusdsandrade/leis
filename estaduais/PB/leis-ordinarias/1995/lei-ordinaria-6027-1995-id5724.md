@@ -27,11 +27,11 @@ Art. lQ - Ficam reajustados em 11,87% (onz e inte iros e oitenta e sete centési
 
 lQ - A diferença havida no mês de julho, em § razã o da aplicação da Unidade Real de Valor (URV), a part ir do mês de agos to fica mantida nas remunerações como parcela a ser comp ensa da post erio rmente a critério do Governador do Estadq.
 
-Art. 2Q - Estendem-se os efeitos desta lei aos prov entos da aposentadoria e as pensões.
+Art. 2º - Estendem-se os efeitos desta lei aos prov entos da aposentadoria e as pensões.
 
 Art. JQ - As despesas decorrentes da aplicaçã o dest a lei correrão à conta das dotações próprias , consignadas no orçamento do Tribunal de Contas.
 
-Art. 4Q - Esta lei entra em vigor na data de sua pub licação, retroagindo seus efeitos na.forma do artig o lQ.
+Art. 4º - Esta lei entra em vigor na data de sua pub licação, retroagindo seus efeitos na.forma do artig o lQ.
 
 CAE /nvs
 

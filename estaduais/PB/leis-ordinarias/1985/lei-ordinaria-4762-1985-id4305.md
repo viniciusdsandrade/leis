@@ -21,8 +21,8 @@ LEI N.° 4.762 , de 29 de de 19 85 novembro "DENOMINA ESCOLA ESTADUAL DE 18 e 28
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 18** - Fica denominada de SEBASTIÃO GUEDES DA SILVA a ESCOLA ESTADUAL DE 18 e 20 GRAUS, da cidade de Teixeira.
+**Art. 1º** - Fica denominada de SEBASTIÃO GUEDES DA SILVA a ESCOLA ESTADUAL DE 18 e 20 GRAUS, da cidade de Teixeira.
 
-**Art. 28** - Esta Lei entra em vigor na data de sua publi cação, revogadas todas as disposições em contrário. PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 29 de novembro de 1985; 978 da Proclamação da República. JOSE CARLOS DA SILVA JUNIOR GOVERNADOR EM EXERCICIO J José Loureiro Lopes Secretário da Educação
+**Art. 2º** - Esta Lei entra em vigor na data de sua publi cação, revogadas todas as disposições em contrário. PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 29 de novembro de 1985; 978 da Proclamação da República. JOSE CARLOS DA SILVA JUNIOR GOVERNADOR EM EXERCICIO J José Loureiro Lopes Secretário da Educação
 
 FADO NO D. OFICIAL DESTA DATA im 03/ /2 / 1985 TRETARIA DO GOVERNO

@@ -23,6 +23,6 @@ O GOVERNADOR DO ESTADO DA PARAIBA I Faço saber que o Poder Legislativo decreta 
 
 Art. 1e - Fica concedido • Título de ẠCIDADÃO PARAI BANO" ao Professor Dr. Antônio Dias des Santes, atual Diretor da Faculdade de Medicina da Universidade Federal da Paraíba, pelos re levantes serviçes prestados ao Estade.
 
-**Art. 28** - Esta Lei entrara em vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Governo de Estado da Paraíba, em João Pes soa, 18 de dezembro de 1972; 840 da Proclamação da República.
+**Art. 2º** - Esta Lei entrara em vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Governo de Estado da Paraíba, em João Pes soa, 18 de dezembro de 1972; 840 da Proclamação da República.
 
 S DOR CH.I L FUR: 1 40 1973

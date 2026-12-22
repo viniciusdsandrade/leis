@@ -21,10 +21,10 @@ LEI N° 242, DE 3 DE DEZEMBRO DE 1948 Cria um Posto de Higiene na cidade dę Ing
 
 O Presidente da Assembleia faz saber que o Poder Legislativo do Estado decreta e promulga a seguinte Lei:
 
-**Art. 18** - Fica criado um Pôsto de Higiene na c1- dade de Inga, destinado a atender doentes que não disponham de recursos financeiros.
+**Art. 1º** - Fica criado um Pôsto de Higiene na c1- dade de Inga, destinado a atender doentes que não disponham de recursos financeiros.
 
-**Art. 28** - Fica o Govêrno do Estado autorizado a abrir o crédito especial de @$ 200.000,00 ( Duzentos mil cruzel ros ) para construção e instalação, em terreno doado pela Prefeitura do Município beneficiado, do prédio onde funcionará o referido Posto.
+**Art. 2º** - Fica o Govêrno do Estado autorizado a abrir o crédito especial de @$ 200.000,00 ( Duzentos mil cruzel ros ) para construção e instalação, em terreno doado pela Prefeitura do Município beneficiado, do prédio onde funcionará o referido Posto.
 
-**Art. 38** - Revogam-se as disposições em contrario. Paço da Assembléia Legislativa do Estado da Paraí ba, em 3 de Dezembro de 1948. Josh Grilhore Fantz
+**Art. 3º** - Revogam-se as disposições em contrario. Paço da Assembléia Legislativa do Estado da Paraí ba, em 3 de Dezembro de 1948. Josh Grilhore Fantz
 
 PUBLICADA no DIario Oficial do dia 7 de datesbro corrente. BRCRETARIL DA ASCELBINIA TOGICA- TIVA: 1 de dezembro de 1948. - I secretário

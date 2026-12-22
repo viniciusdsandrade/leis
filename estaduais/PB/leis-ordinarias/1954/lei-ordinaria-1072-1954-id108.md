@@ -21,6 +21,6 @@ LEI N° 1.072, DE 13 DE OUTUBRO DE 1954. Autoriza o Govârno do Estado a prorrog
 
 O Presidente da Assembléia faz saber que o Poder Legisla tivo do Estado decreta e promulga a seguinte Lei:
 
-**Art. 18** - Fica autorizado o Govêrno do Estado a prorro - Bar, por cinco (5) anos, a isenção tributária concedida à firma DII- NEUF & CIA., de Catolé do Rocha, com a Le1 n° 301, de 27 de dezembro de 1948.
+**Art. 1º** - Fica autorizado o Govêrno do Estado a prorro - Bar, por cinco (5) anos, a isenção tributária concedida à firma DII- NEUF & CIA., de Catolé do Rocha, com a Le1 n° 301, de 27 de dezembro de 1948.
 
-**Art. 28** - Esta Lei entrará en vigor na data de sua publi cação, revogadas as disposições em contrario. Paço da Assembléia Legislativa do Estado da Paraíba, 13 de Outubro de 1954. Dilamen PRESIDENTE • Kusti Vacant Selinso tarta 20 SECRETÁRIO (Publicada no Diário do Poder Legislativo do dia 14-10-1954) •
+**Art. 2º** - Esta Lei entrará en vigor na data de sua publi cação, revogadas as disposições em contrario. Paço da Assembléia Legislativa do Estado da Paraíba, 13 de Outubro de 1954. Dilamen PRESIDENTE • Kusti Vacant Selinso tarta 20 SECRETÁRIO (Publicada no Diário do Poder Legislativo do dia 14-10-1954) •

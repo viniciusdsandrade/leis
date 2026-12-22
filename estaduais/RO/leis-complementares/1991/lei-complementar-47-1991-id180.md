@@ -73,7 +73,7 @@ XIV - planejar, coordenar, implantar e executar planos, programas e projetos ine
 
 03-
 
-**Art. 39** - A estrutura organizacional básica da Superintendência de Desportos e Lazer-SUDER compreende:
+**Art. 3º** - A estrutura organizacional básica da Superintendência de Desportos e Lazer-SUDER compreende:
 
 I - Órgão de Deliberação Colegiada:
 
@@ -103,7 +103,7 @@ a) Escritório Regional.
 
 **Parágrafo único** - O detalhamento da estrutura, composição e competência dos órgãos da Superintendência de Des Regulamento portos e Lazer-SUDER será estabelecido através do aprovado mediante Decreto do Poder Executivo.
 
-**Art. 49** - Os cargos de Superintendente e dire tores, será nomeados pelo Governador do Estado, dentre as pes soas de reconhecida capacidade tecnica, administrativa e de re putação ilibada.
+**Art. 4º** - Os cargos de Superintendente e dire tores, será nomeados pelo Governador do Estado, dentre as pes soas de reconhecida capacidade tecnica, administrativa e de re putação ilibada.
 
 #### CAPÍTULO III DO PATRIMÔNIO E DA RECEITA
 
@@ -143,7 +143,7 @@ II - outros bens e direitos que lhe forem trans feridos ou que vierem a ser por 
 
 **Parágrafo único** - Os bens móveis serão transfe ridos mediante termo administrativo.
 
-**Art. 60** - Constituem receitas da Superintendên cia de Desportos e Lazer - SUDER:
+**Art. 6º** - Constituem receitas da Superintendên cia de Desportos e Lazer - SUDER:
 
 I - rendas resultantes de aplicações financei ras;
 
@@ -163,7 +163,7 @@ VII - as rendas provenientes de títulos ou ações de suas propriedades.
 
 #### CAPÍTULO IV DO ORÇAMENTO, FISCALIZAÇÃO FINANCEIRA E ORÇAMENTÁRIA
 
-**Art. 79** - O orçamento da Superintendência de Desportos e Lazer-SUDER será elaborado, atendendo o art. 135, 39 da Constituição Estadual e Leis ou De S$ 1° 2° e cretos Leis específicas.
+**Art. 7º** - O orçamento da Superintendência de Desportos e Lazer-SUDER será elaborado, atendendo o art. 135, 39 da Constituição Estadual e Leis ou De S$ 1° 2° e cretos Leis específicas.
 
 **Art. 89** - A Fiscalização Financeira e Orçamen tária atenderá as disposições estabelecidas no art. 46, parágra fo único da Constituição Estadual.
 

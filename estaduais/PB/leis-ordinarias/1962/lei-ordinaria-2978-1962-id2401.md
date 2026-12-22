@@ -23,9 +23,9 @@ Lei n° 2.855, de 25 de ju nho de 1962.
 
 O GOVERNADOR DO ESTADO DA PARAIBA I Faço saber qua o Poder Legislativa decreta e eu sanciono a seguinte Lei:
 
-**Art. 12** - Fica o Govêrno do Estado autorizado a elevar no seguintes subvenções, concedidas pela Lei n° 2.855, de 25 de junho de 1962: 1) Asilo Deus e Caridade, de Campina Grande, de C$ 800.000,00 para C$ 1.200.000,00 2) Créche Félix Araújo,de Campina Grande, de... " 250.000,00 360.000,00 3) Instituto Pax, de Campina Grande, de ..... " 150.000,00 360.000,00 4) Ginásio Alfredo Dantas " 50.000,00 de Campina Gronde, de 120.000,00 .... " 120.000,00 1. 1. 5) A.S.P.E.P. ... 240.000,00
+**Art. 1º** - Fica o Govêrno do Estado autorizado a elevar no seguintes subvenções, concedidas pela Lei n° 2.855, de 25 de junho de 1962: 1) Asilo Deus e Caridade, de Campina Grande, de C$ 800.000,00 para C$ 1.200.000,00 2) Créche Félix Araújo,de Campina Grande, de... " 250.000,00 360.000,00 3) Instituto Pax, de Campina Grande, de ..... " 150.000,00 360.000,00 4) Ginásio Alfredo Dantas " 50.000,00 de Campina Gronde, de 120.000,00 .... " 120.000,00 1. 1. 5) A.S.P.E.P. ... 240.000,00
 
-**Art. 22** - Para fazer face às despesas constantes da presente Lei, fica o Govêrno do Estado autorizado a abrir crédi to especial necessário, no exercício financeiro de 1963.
+**Art. 2º** - Para fazer face às despesas constantes da presente Lei, fica o Govêrno do Estado autorizado a abrir crédi to especial necessário, no exercício financeiro de 1963.
 
 **Art. 3º** - Esta Lei entrará em vigor a partir de 1º de janeiro de 1963, revogadas as disposições em contrá rio. Palácio do Govêrno do Estado da Paraíba, em Joño
 

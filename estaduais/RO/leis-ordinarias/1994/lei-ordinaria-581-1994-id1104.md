@@ -25,7 +25,7 @@ O GOVERNADOR DO ESTADO DE RONDÔNIA, fa ço saber que a Assembleia Legislativa d
 
 #### CAPÍTULO I Das Disposições Preliminares
 
-**Art. 19** - Em cumprimento ao disposto no Art. 134, da Constituição Estadual, esta Lei fixa as diretrizes orçamentárias do Estado para o exercício econômico-financeiro de 1995, compreendendo:
+**Art. 1º** - Em cumprimento ao disposto no Art. 134, da Constituição Estadual, esta Lei fixa as diretrizes orçamentárias do Estado para o exercício econômico-financeiro de 1995, compreendendo:
 
 I - as diretrizes gerais para o orça mento do Estado de Rondônia;
 
@@ -47,7 +47,7 @@ VII - as disposições finais.
 
 #### CAPÍTULO II Das Diretrizes Gerais para o Orçamento do Estado
 
-**Art. 29** - A elaboração do orçamento do Estado de Rondônia para o exercício de 1995 fundamentar-se-á pelos princípios constitucionais, pelas normas complementares e pelas di retrizes fixadas nesta Lei.
+**Art. 2º** - A elaboração do orçamento do Estado de Rondônia para o exercício de 1995 fundamentar-se-á pelos princípios constitucionais, pelas normas complementares e pelas di retrizes fixadas nesta Lei.
 
 **Art. 3°** - A Lei Orçamentária para exercício de 1995, compreendendo o Orçamento Fiscal, o Orçamento de Seguridade Social e o Orçamento de Investimentos das empresas controladas pelo Estado, será elaborada conforme as diretrizes ge rais constantes do Plano Plurianual do Estado.
 
@@ -73,7 +73,7 @@ III - as ações de manutenção dos órgãos da administração pública estadu
 
 **Parágrafo único** - A mensagem que enca minhar o Projeto de Lei Orçamentária explicitará os critérios uti lizados para estimativa das receitas do orçamento fiscal.
 
-**Art. 99** - A Lei Orçamentária incluirá na previsão da receita e sua aplicação, todos os recursos de trans ferência, inclusive os créditos oriundos de convênios.
+**Art. 9º** - A Lei Orçamentária incluirá na previsão da receita e sua aplicação, todos os recursos de trans ferência, inclusive os créditos oriundos de convênios.
 
 **Art. 10** - Os valores da proposta orça mentária deverão ser corrigidos pelo índice de inflação verificado no periodo de julho a dezembro de 1994, após a sanção da lei orça mentária.
 

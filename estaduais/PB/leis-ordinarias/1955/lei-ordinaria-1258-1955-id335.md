@@ -21,7 +21,7 @@ LEI N. 1.258 de 15 de setembro de 1955• Autoriza a abertura de credito para pa
 
 O Governador do Estado da Paraíba, Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 18** - Fica o Poder Executivo autorizado a abrir, pela Secretaria das Finanças, o crédito especial de .... @$ 570.000,00 (quinhentos e setenta mil cruzeiros), destinado ao pagamento de pensões concedidas até 1e de Janeiro do corrente a- no.
+**Art. 1º** - Fica o Poder Executivo autorizado a abrir, pela Secretaria das Finanças, o crédito especial de .... @$ 570.000,00 (quinhentos e setenta mil cruzeiros), destinado ao pagamento de pensões concedidas até 1e de Janeiro do corrente a- no.
 
 Art. 2ª - Revogam-se as disposições em contra - rio. Palácio do Govêrno do Estado da Paraíba, em Joao Pessoa, 15 de setembro de 1955; 67ª da Proclamação da Republica.
 

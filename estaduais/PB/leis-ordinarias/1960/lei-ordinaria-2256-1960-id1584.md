@@ -27,6 +27,6 @@ art. 19 - Pica reconhecida como de utilidade pública a Associaçao dos Sub-Tene
 
 **Art. 3º** - Fica, iMinente, o Governo do Batado aucori pato a abrir o crédito cspecial necessírio ao cumprimento desta Lei, no corrente escrcício, dev ndo constar dos futros orçamentos, a do tagão orcaventíria própria so atendimento da presente subvenção.
 
-**Art. 40** - Esta Dei entrará em vigor na data de sua ru- blicação, revo adus de disposi ões en contrário. Palácio do Governo do Estado da Paraíba, em João Pessoa de Maio de 1060; 728 da Prociaração dn Vapúbi102.
+**Art. 4º** - Esta Dei entrará em vigor na data de sua ru- blicação, revo adus de disposi ões en contrário. Palácio do Governo do Estado da Paraíba, em João Pessoa de Maio de 1060; 728 da Prociaração dn Vapúbi102.
 
 PUBLICADO NO PO LESTA PATA CA 11129:

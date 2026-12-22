@@ -21,7 +21,7 @@ LEI N. 2.160 de 17 de Setembro de 1959 de Educação estruturas Departamente,
 
 O Governador do Estado de Paraíba: Faço saber que o Poder Legislativo decreta e eu sancio- ono a seguinte Lei:
 
-**Art. 18** - Ficam reestruturados os órgãos administrati - vos da Diretoria do Departamento de Educação da forma seguinte: 1 - GABINETE DO DIRETOR 2 - DIVISÃO ADMINISTRATIVA
+**Art. 1º** - Ficam reestruturados os órgãos administrati - vos da Diretoria do Departamento de Educação da forma seguinte: 1 - GABINETE DO DIRETOR 2 - DIVISÃO ADMINISTRATIVA
 
 I - Serviço de Comunicações
 
@@ -89,6 +89,6 @@ g) de Distribuição de Merenda Escolar;
 
 h) de Estatística da Merenda Escolar, enqua drados no símbolo FG-3. 1 Chefe de Portaria, enquadrado no símbolo FG-2.
 
-**Art. 42** - As atribuições dos órgãos ora reestruturados se rão definidas em Decreto Executivo no prazo de trinta (30) dias a contar da publicação desta Lei.
+**Art. 4º** - As atribuições dos órgãos ora reestruturados se rão definidas em Decreto Executivo no prazo de trinta (30) dias a contar da publicação desta Lei.
 
 **Art. 5º** - Fica o Chefe do Poder Executivo autorizado a abrir, pela Secretaria de Educação e Cultura, o crédito especial de a$ 250.000,00 (duzentos e cinquenta mil cruzeiros), destinado a execução da presente Lei, no corrente exercício. Palácio do Govêrno do Estado da Paraíba, en João Pessoa, 17 de setembro de 1959; 712 da Proclamação da República.

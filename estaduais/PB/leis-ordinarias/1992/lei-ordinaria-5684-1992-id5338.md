@@ -23,11 +23,11 @@ Reconhece de Utilidade Pública a FUNDAÇÃO MtDICO-HOSPITALAR MARIA ALVES,em Br
 
 O GOVERNADO R DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanc10no a seguinte Lei:
 
-**Art. 10** - Fica reconhecida de Utilidade Pública a Fundação Médico-Hosp italar "MARIA ALVES", com sede e foro na cidade de Brejo dos Santos.
+**Art. 1º** - Fica reconhecida de Utilidade Pública a Fundação Médico-Hosp italar "MARIA ALVES", com sede e foro na cidade de Brejo dos Santos.
 
-**Art. 20** - Esta Lei entra em vigor na data de sua publicação.
+**Art. 2º** - Esta Lei entra em vigor na data de sua publicação.
 
-**Art. 30** - Revogam-se as disposições contrárias.
+**Art. 3º** - Revogam-se as disposições contrárias.
 
 PALÃCIO DO GOVERNO DO ESTADO DA PARA!BA, em João Pes soa, 18 de dezembro de 1992; 1040 da Proclamação da República •
 

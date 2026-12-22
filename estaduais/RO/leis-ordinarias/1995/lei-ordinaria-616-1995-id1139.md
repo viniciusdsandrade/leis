@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 616, de 04 de agosto de 1995
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 GOVERNO DO ESTADO DE RONDÔNIA
 
 LEI NQ 616 , DE 04 DE AGOSTO DE 1995.
@@ -21,7 +23,7 @@ Fixa os valores da remuneração dos cargos símbolos CGS-1 e CGS-2, da Ad minis
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA, fa ço saber que a Assembléia Legislativa decreta e eu sanciono a se guinte Lei:
 
-**Art. 10** - Ficam fixados, nos termos da
+**Art. 1º** - Ficam fixados, nos termos da
 
 Lei Complementar nQ 133, de 22 de junho de 1995, os valores da re muneração dos cargos símbolos CGS-1 e CGS-2, da Administração Dire ta do Poder Executivo.
 
@@ -29,9 +31,9 @@ SÍMBOLO SUBSÍDIO GRATIFICAÇÃO DE REPRESENTAÇÃO
 
 CGS-1 2.000,00 7.000,00 CGS-2 1.600,00 5.600,00
 
-Art. 2Q - Esta Lei entra em vigor na data de sua publicação,
+Art. 2º - Esta Lei entra em vigor na data de sua publicação,
 
-Art. 3Q - Revogam-se as disposições em contrário,
+Art. 3º - Revogam-se as disposições em contrário,
 
 Palácio do Governo do Estado de Rondo
 

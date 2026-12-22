@@ -25,7 +25,7 @@ O GOVER NADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta
 
 Art. lQ - Fica reconh ecido de Utilida de Públic a o Hos pital Infant il Dr. João Soares com sede e foro nesta Capita l.
 
-Art. 2Q - Esta Lei entra em vigor na data de sua publicaçã o.
+Art. 2º - Esta Lei entra em vigor na data de sua publicaçã o.
 
 Art. JQ - Revoga m-se as dispos ições em contrá rio.
 

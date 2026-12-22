@@ -12,7 +12,7 @@ versao_texto: "texto integral anexado no SAPL municipal; Processo 32799/1990 Nor
 fonte: "https://legislacao.portoalegre.rs.gov.br/norma/25699"
 fonte_texto: "https://legislacao.portoalegre.rs.gov.br/media/sapl/public/normajuridica/sirel/Lei%206760.pdf"
 sha256_fonte: "63c68ccc60dfe21897469d5a515da04b30e4c7461fdfa93e2845097ca0d7f955"
-sha256_texto: "4b0bcb17dedb3affdf5c00f5b2afbe9b2eb2d39f913be8ce86dfce481d67aa5f"
+sha256_texto: "46f7e307addbbc22c8edcec50771b4425414314f6c43554a27bbf1ef675f1294"
 baixado_em: "2026-12-22"
 ---
 
@@ -66,7 +66,7 @@ J
 
 **Art. 4º** - Fica alterada, na Secretaria Municipal da Cultura, a rubrica 3120.09, da atividade 10201 para a ativid~ de 10203, constante do artigo 1º, da Lei nº 6686, de 11 de outubro de 1990.
 
-Art. 5Q - Fica autorizado o DEMHAB a abrir créditos suplementares, no seu orçamento, à conta da suplementação de .. Cr$ 200.000.000,00, transferida da Administração Centralizada, pe 10 Decreto Municipal nº 9831, de 16 de outubro de 1990, nos termos do que dispõe a alínea "b" do inciso I do artigo 3º da Lei nQ 6503, de 07 de dezembro de 1989.
+Art. 5º - Fica autorizado o DEMHAB a abrir créditos suplementares, no seu orçamento, à conta da suplementação de .. Cr$ 200.000.000,00, transferida da Administração Centralizada, pe 10 Decreto Municipal nº 9831, de 16 de outubro de 1990, nos termos do que dispõe a alínea "b" do inciso I do artigo 3º da Lei nQ 6503, de 07 de dezembro de 1989.
 
 **Art. 6º** - Esta Lei entrará em vigor na data de su
 

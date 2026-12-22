@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 492, de 09 de julho de 1993
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 LEI NQ 492 DE 09 DE JULHO DE 1993
 
 Dispõe sobre as Diretrizes Orçamentárias para o ano de 1994, e dá outras pro vidências.
@@ -43,9 +45,9 @@ III - o orçamento da seguridade s<
 
 GOVERNO DO ESTADO DE RONDÔNIA 02
 
-Art. 3Q - A proposta orçamentária do Estado para o exercício de 1994, será integrada por todos os órgãos dos Poderes Legislativo, Executivo, Judiciário, do Ministério Públi co e do Tribunal de Contas, que comporão, nos termos do artigo 2Q desta Lei, o orçamento fiscal, o orçamento de investimentose o orça mento da seguridade social.
+Art. 3º - A proposta orçamentária do Estado para o exercício de 1994, será integrada por todos os órgãos dos Poderes Legislativo, Executivo, Judiciário, do Ministério Públi co e do Tribunal de Contas, que comporão, nos termos do artigo 2Q desta Lei, o orçamento fiscal, o orçamento de investimentose o orça mento da seguridade social.
 
-Art. 4Q - A proposta orçamentária do Estado para o exercício de 1994 conterá:
+Art. 4º - A proposta orçamentária do Estado para o exercício de 1994 conterá:
 
 I - as prioridades da administração pú blica estadual, na forma de projetos e atividades, constantes do
 
@@ -55,9 +57,9 @@ II - os programas de duração continuada, inclusive de investimentos, voltados 
 
 III - as ações de manutenção dos órgãos da administração pública estadual, resultante da análise do compor tamento da execução orçamentária dos exercícios anteriores â sua for mulação.
 
-Art. 5Q - As propostas orçamentárias para o exercício de 1994 do Poder Legislativo, do Poder Judiciário, do Ministério Público e do Tribunal de Contas serão encaminhadas ao Poder Executivo, até o final do mês de junho de 19 93, para, em con junto, com as propostas setoriais dos demais órgãos, entidades e ins tituições da Administração, comporem o programa de trabalho do Esta do que, devidamente compatibilizado com a receita orçada, subsidia rá a elaboração do projeto de lei orçamentária anual.
+Art. 5º - As propostas orçamentárias para o exercício de 1994 do Poder Legislativo, do Poder Judiciário, do Ministério Público e do Tribunal de Contas serão encaminhadas ao Poder Executivo, até o final do mês de junho de 19 93, para, em con junto, com as propostas setoriais dos demais órgãos, entidades e ins tituições da Administração, comporem o programa de trabalho do Esta do que, devidamente compatibilizado com a receita orçada, subsidia rá a elaboração do projeto de lei orçamentária anual.
 
-Art. 6Q -A base de cálculo para elabo ração dos orçamentos dos Poderes Legislativo e Judiciário e do Mi nistério Público e do Tribunal de Contas será a receita líquida do Tesouro e do Fundo de Participação dos Estados.
+Art. 6º -A base de cálculo para elabo ração dos orçamentos dos Poderes Legislativo e Judiciário e do Mi nistério Público e do Tribunal de Contas será a receita líquida do Tesouro e do Fundo de Participação dos Estados.
 
 § 1Q - A receita líquida compreende a Receita bruta diretamente arrecadada pelo Estado, deduzidas as trans ;ências constitucionais prescritas.
 
@@ -65,11 +67,11 @@ Art. 6Q -A base de cálculo para elabo ração dos orçamentos dos Poderes Legis
 
 futuros observarão aos incrementos experimentados e apurados pela receita, durante o exercício de 1994.
 
-Art. 7Q - Os valores da receita e da despesa contidos na Lei Orçamentária e seus anexos serão expressos apreço projetados para dezembro de 1993.
+Art. 7º - Os valores da receita e da despesa contidos na Lei Orçamentária e seus anexos serão expressos apreço projetados para dezembro de 1993.
 
-Art. 8Q - A Lei Orçamentária especif^L cará os procedimentos metodológicos que se praticarão, havendo cons tatação de ocorrência de defasagem entre a inflação considerada e a efetiva.
+Art. 8º - A Lei Orçamentária especif^L cará os procedimentos metodológicos que se praticarão, havendo cons tatação de ocorrência de defasagem entre a inflação considerada e a efetiva.
 
-Art. 9Q - A Lei Orçamentária incluirá, na previsão da receita e sua aplicação, todos os recursos de trans ferência, inclusive os créditos oriundos de convênios.
+Art. 9º - A Lei Orçamentária incluirá, na previsão da receita e sua aplicação, todos os recursos de trans ferência, inclusive os créditos oriundos de convênios.
 
 #### CAPÍTULO II
 

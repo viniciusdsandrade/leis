@@ -23,6 +23,6 @@ O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e
 
 **Art.1°** - Fica reconhecida de utilidade Pú blica a Sociedade Beneficente "João Tota",localizada no bairro de Mandacaru, nesta Capital.
 
-**Art.29** - Esta Lei entra em vigor na data de sua publicação, revogadas as dispsições em contrário. Governo do Estado da Parsiba, em João Pes - soa, em 03 de dezembro de 1979,91° da Proclamação da Re publica.
+**Art.2º** - Esta Lei entra em vigor na data de sua publicação, revogadas as dispsições em contrário. Governo do Estado da Parsiba, em João Pes - soa, em 03 de dezembro de 1979,91° da Proclamação da Re publica.
 
 : 79

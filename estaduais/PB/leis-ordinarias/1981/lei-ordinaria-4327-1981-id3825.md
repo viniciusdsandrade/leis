@@ -23,7 +23,7 @@ O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e
 
 Art. 1e - Fica criado o Distrito Administrativo e Ju diciário de QUIXABA, com sede no povoado de igual nome que é elevado à categoria de Vila, no Município de Viraúna.
 
-**Art. 22** - O Distrito ora criado terá os seguintes li mites: Ao Nascente - Limita-se com o Municipio de Vieiropo- a) les na distância de 05 (cinco) quilômetros, sendo incravados no Sítio Boa Nova, Sítio Moreira, Sítio Gadelha, Sítio Mato Grosso, Sitio João Ferreira e o Sítio Lages.
+**Art. 2º** - O Distrito ora criado terá os seguintes li mites: Ao Nascente - Limita-se com o Municipio de Vieiropo- a) les na distância de 05 (cinco) quilômetros, sendo incravados no Sítio Boa Nova, Sítio Moreira, Sítio Gadelha, Sítio Mato Grosso, Sitio João Ferreira e o Sítio Lages.
 
 b) Ao Poente - Limita-se com o Sitio Moça Branca na dis tância de 03 (três) quilômetros.
 
@@ -37,6 +37,6 @@ LEI N° 4.327 DE 14 DE dezembro DE 1981
 
 d) Ao Sul - Limita-se com os Sítios Pinhão do Mu nicípio de Sousa, Sítio Cachoeira do Município de Antenor Navarro, a margem esquerda da estrada de Rodagem Estadual que liga Ui raúna-Sousa, e ainda a Povoação de Bandarra com a distância de 04 (quatro) quilômetros.
 
-**Art. 32** - Fica o Foder Executivo autorizado a criar, um Cartório de Pessoas Naturais e de Registro de Nascimen to e Óbito, bem assim uma Sub-Delegacia de Polícia, com jurisdição no Distrito ora instituído, na forma da Lei.
+**Art. 3º** - Fica o Foder Executivo autorizado a criar, um Cartório de Pessoas Naturais e de Registro de Nascimen to e Óbito, bem assim uma Sub-Delegacia de Polícia, com jurisdição no Distrito ora instituído, na forma da Lei.
 
-**Art. 49** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, João Pessoa, 14 de dezembro de 1981; 93º da Proclamação da Republica. (Tarcício de Miranda Burity) GOVERNADOR (Ananias Pordeus Gadelha) SECRETARIO DO INTERIOR E JUSTIÇA
+**Art. 4º** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, João Pessoa, 14 de dezembro de 1981; 93º da Proclamação da Republica. (Tarcício de Miranda Burity) GOVERNADOR (Ananias Pordeus Gadelha) SECRETARIO DO INTERIOR E JUSTIÇA

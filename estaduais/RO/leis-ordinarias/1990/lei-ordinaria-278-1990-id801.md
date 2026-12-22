@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 278, de 27 de abril de 1990
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 . T
 
 Assembléia Legislativa
@@ -67,7 +69,7 @@ XIV - pesquisas em andamento e os resultados da quelas já concluídas;
 
 XV - dados sobre estudos e análises acerca do comportamento dos mercados: local, regional e nacional, dos produtos agrícolas e agroindustriais.
 
-Art. 2Q - 0 Banco de Dados Agrícolas, terá os seguintes objetivos:
+Art. 2º - 0 Banco de Dados Agrícolas, terá os seguintes objetivos:
 
 I - servir de instrumento subsidiário ao planeja\_ mento agrícola;
 
@@ -87,9 +89,9 @@ VII - oferecer condições ao pequeno produtor de, no processo de informação e
 
 Art. 35-0 Banco de Dados Agrícolas será administrado pela Secretaria de Estado da Agricultura - SEAGRI, bem como seus. custos operacionais serão incluídos no orçamento desta Secretaria, na forma da Lei.
 
-Art. 4Q - Esta Lei entra em vigor na data de sua publicação.
+Art. 4º - Esta Lei entra em vigor na data de sua publicação.
 
-Art. 5Q - Revogam-se as disposições em con trario.
+Art. 5º - Revogam-se as disposições em con trario.
 
 ASSEMBLÉIA EGISLAT|/VA,//2 7 de abril de 1990
 

@@ -21,17 +21,17 @@ LEI N. 1.073, de 12 de novembro de 1954 Transforma a Guarda Civil em Delegacia E
 
 O Governador do Estado da Paraíba; Paço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 18** - A Guarda Civil, órgão do Departamen to da Polícia Civil, fica transformada em Delegacia Especial de Vi gilancia Geral e Costumes ( D.E.V.G.C.).
+**Art. 1º** - A Guarda Civil, órgão do Departamen to da Polícia Civil, fica transformada em Delegacia Especial de Vi gilancia Geral e Costumes ( D.E.V.G.C.).
 
-**Art. 22** - Compete a D.E.V.G.C. a investigaçao dos crimes contra os costumes e o processamento das Contravenções Penais não atribuídas às Delegacias Especiais de Órdem Política Social e Econômica e de Trânsito.
+**Art. 2º** - Compete a D.E.V.G.C. a investigaçao dos crimes contra os costumes e o processamento das Contravenções Penais não atribuídas às Delegacias Especiais de Órdem Política Social e Econômica e de Trânsito.
 
-**Art. 30** - Fica criado, no Quadro Permanente do Estado, um cargo de Delegado Especial, de provimento em comissão, com os vencimentos do padrão "p", lotado na Delegacia Especial de Vigilância Geral e Costumes, e extinto o cargo de Diretor da Guar da Civil, padrão IMI.
+**Art. 3º** - Fica criado, no Quadro Permanente do Estado, um cargo de Delegado Especial, de provimento em comissão, com os vencimentos do padrão "p", lotado na Delegacia Especial de Vigilância Geral e Costumes, e extinto o cargo de Diretor da Guar da Civil, padrão IMI.
 
 **Art. 4º** - A Delegacia Especial de Investiga - ções e Costumes passa a denominar-se Delegacia Especial de Investigações e Capturas.
 
-**Art. 52** - Dentro de trinta (30) dias o Poder Executivo regulamentara a presente Lei.
+**Art. 5º** - Dentro de trinta (30) dias o Poder Executivo regulamentara a presente Lei.
 
-**Art. 60** - VETADO... revogam-se as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em Jo ão Pessoa, 12 de novembro de 1954; 662 da Proclamação da República • vá. Oria Hoer for
+**Art. 6º** - VETADO... revogam-se as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em Jo ão Pessoa, 12 de novembro de 1954; 662 da Proclamação da República • vá. Oria Hoer for
 
 Publicado no DIÁRIO OFICIAL desta data. GABINETE CIVIL DO GOVERNADOR, 18,11.1954 SECRETÁRIO DO GOVÊRNO
 

@@ -21,8 +21,8 @@ LEI N.° 3.826 , de 12 de de 1975 dezembro "Teconhece de utilidade pú- Diica a 
 
 O GOVERNADOR DO ESTADO DA PARAIBA I Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 18** - Fica reconhecida de utilidade pública a As sociação de Proteção à Maternidade e Assistência à Infância de Antenor Navarro.
+**Art. 1º** - Fica reconhecida de utilidade pública a As sociação de Proteção à Maternidade e Assistência à Infância de Antenor Navarro.
 
-**Art. 28** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Governo do Estado da Paraíba, em João Pessoa, 12 de dezembro de 1975; 878 da Proclanação da República. -3157
+**Art. 2º** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Governo do Estado da Paraíba, em João Pessoa, 12 de dezembro de 1975; 878 da Proclanação da República. -3157
 
 Sionie

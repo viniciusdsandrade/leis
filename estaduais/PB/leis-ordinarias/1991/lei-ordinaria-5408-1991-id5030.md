@@ -23,11 +23,11 @@ Reconhece de Utilidade Públi ca o Instituto Comunitário de Salg~ do de São F�
 
 O GOVERNADOR DO ESTADO DA PARAISA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 19** - Fica reconhecido de Utilidade Pública o Instituto Comunitário de Salgado de São Félix, neste Estado. •
+**Art. 1º** - Fica reconhecido de Utilidade Pública o Instituto Comunitário de Salgado de São Félix, neste Estado. •
 
-**Art. 29** - Esta Lei entra em vigor na data de sua publicação.
+**Art. 2º** - Esta Lei entra em vigor na data de sua publicação.
 
-**Art. 39** - Revogam-se as disposições em contrário.
+**Art. 3º** - Revogam-se as disposições em contrário.
 
 PALÃCIO DO GOVERNO DO ESTADO DA PARA!BA, em João Pessoa, 29 de maio de 1991; 1039 da Proclamação da República.
 

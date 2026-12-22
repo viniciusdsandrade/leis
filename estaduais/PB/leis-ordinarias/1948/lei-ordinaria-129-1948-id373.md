@@ -21,7 +21,7 @@ LEI N. 129 de 23 de Regula a concessão de pensões.
 
 O Governador do Estado da Paraíba; Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei :
 
-**Art. 10** - 0 Estado poderá, observadas as ex1- gências desta Lei, conceder pensão aos dependentes do servi dor público falecido quando em atividade ou no gôzo de aposentadoria.
+**Art. 1º** - 0 Estado poderá, observadas as ex1- gências desta Lei, conceder pensão aos dependentes do servi dor público falecido quando em atividade ou no gôzo de aposentadoria.
 
 **§ 10** - São considerados dependentes do servidor público, para os efeitos da presente Lel :
 
@@ -31,7 +31,7 @@ b) pai inválido ou mãe, na ausência dos primeiros.
 
 **§ 2º** - A existência de viuva e filhos, de qualquer condição, excluirá os beneficiários da alínea " bu do parágrafo anterior.
 
-**Art. 20** - Para terem direito à pensão, nos termos desta Lavarão os interessados fazer prova, medi ante documentos competentes :
+**Art. 2º** - Para terem direito à pensão, nos termos desta Lavarão os interessados fazer prova, medi ante documentos competentes :
 
 I - No caso de viuva e filhos :
 
@@ -57,7 +57,7 @@ a) - o preenchimento das condições estabele cidas nas alíneas h, 9, d e f do 
 
 b) - a prova da paternidade ou maternidade.
 
-**Art. 38** - A pensão, que não será transferível, extinguir-se-á :
+**Art. 3º** - A pensão, que não será transferível, extinguir-se-á :
 
 a) - por morte do beneficiário;
 
@@ -75,7 +75,7 @@ d) - pela nomeação para cargo ou função pública da União, do Estado, do Mu
 
 **Art. 4º** - O valor da pensão não poderá exceder de dois terços (2/3) dos vencimentos, salários ou proventos do servidor ou inativo.
 
-**Art. 58** - À viuva e filho de militar pereci- do em combate ou de funcionário da polícia civil ou mili - tar falecido em serviço de defesa da orden pública, é asse gurada, quando nos casos previstos nesta lei, a pensão equivalente ao vencimentos integral do servidor.
+**Art. 5º** - À viuva e filho de militar pereci- do em combate ou de funcionário da polícia civil ou mili - tar falecido em serviço de defesa da orden pública, é asse gurada, quando nos casos previstos nesta lei, a pensão equivalente ao vencimentos integral do servidor.
 
 **§ 1º** - Na inexistência de viuva e filho do servidor, terão direito à pensão integral o pai inválido ou a mãe, observadas as exigências da presente Lei.
 
@@ -85,8 +85,8 @@ d) - pela nomeação para cargo ou função pública da União, do Estado, do Mu
 
 - 4 -
 
-**Art. 69** - O requerimento de pensão, acompanhado dos documentos exigidos nesta Lei, poderá ser formu lado perante o Governador do Estado, que o enviará à As - sembléia, ou ser diretamente encaminhado à Assembléia , com toda a documentação necessária, sem o que não poderá ser objeto de deliberação da mesma.
+**Art. 6º** - O requerimento de pensão, acompanhado dos documentos exigidos nesta Lei, poderá ser formu lado perante o Governador do Estado, que o enviará à As - sembléia, ou ser diretamente encaminhado à Assembléia , com toda a documentação necessária, sem o que não poderá ser objeto de deliberação da mesma.
 
 **Art. 7º** Prescreve em cinco anos, a partirda data da morte do servidor ou inativo, o direito de requerer pensão por parte de seus beneficiários.
 
-**Art. 89** - Revogam-se as disposições em contrário. Palácio do Govêrno do Estado da Paraíba , em João Pessoa, 23 de setembro de 1948; 602 da Proclama - ção da República. Donald Ligueies detelens мений anatos 70% - Mactitia Guisaral posemeden =CCT =
+**Art. 8º** - Revogam-se as disposições em contrário. Palácio do Govêrno do Estado da Paraíba , em João Pessoa, 23 de setembro de 1948; 602 da Proclama - ção da República. Donald Ligueies detelens мений anatos 70% - Mactitia Guisaral posemeden =CCT =

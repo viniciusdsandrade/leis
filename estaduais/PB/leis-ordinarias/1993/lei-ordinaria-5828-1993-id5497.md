@@ -23,13 +23,13 @@ Reconhece de Utilidade Pública a Associação Nacional dos Funcionários da Pol
 
 O GOVERNADO R DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanc10no a seguinte Lei:
 
-**Art. 12** - Fica reconhecida de utilidade pública a Associação Nacional dos Funcionários da Polícia Federal - ANSEF, com sede e foro na cidade de Brasília, Distrito Federal.
+**Art. 1º** - Fica reconhecida de utilidade pública a Associação Nacional dos Funcionários da Polícia Federal - ANSEF, com sede e foro na cidade de Brasília, Distrito Federal.
 
 **Art. 2º** - Esta Lei entra em vigor na data de sua p~
 
 blicação.
 
-**Art. 32** - Revogam-se as disposições em contrário.
+**Art. 3º** - Revogam-se as disposições em contrário.
 
 PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 26 de novembro de 1993; 1052 da Proclamação da República.
 

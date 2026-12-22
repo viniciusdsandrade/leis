@@ -21,12 +21,12 @@ LEI N° 183, DE 6 DE NOVEMBRO DE 1948 Eleva a pensão concedida a D. Vicência d
 
 O Presidente da Assembléia faz saber que o Poder Legislativo do Estado decreta e promulga a seguinte Lei:
 
-**Art. 18** - Fica elevada para $ 400,00 ( Qua trocentos cruzeiros ) mensais a pensão a que se refere o
+**Art. 1º** - Fica elevada para $ 400,00 ( Qua trocentos cruzeiros ) mensais a pensão a que se refere o
 
 decreto n° 1.380, de 13 de Junho de 1925, concedida a D. Vicência de Oliveira Cesar, viúva do Tenente Francisco Al ves de Oliveira.
 
-**Art. 28** - O Poder Executivo abrirá, pela Secretaria competente, o crédito necessário.
+**Art. 2º** - O Poder Executivo abrirá, pela Secretaria competente, o crédito necessário.
 
-**Art. 38** - Esta Lei entrará en vigor a 18 de Janeiro de 1949, revogadas as disposições em contrário. Paço da Assembleia Legislativa do Estado da Paraiba, em 6 de Novembro de 1948. PRESIDENTE / 18 SECRETARI Nutai Retorno • 28 SECRETÁRIO
+**Art. 3º** - Esta Lei entrará en vigor a 18 de Janeiro de 1949, revogadas as disposições em contrário. Paço da Assembleia Legislativa do Estado da Paraiba, em 6 de Novembro de 1948. PRESIDENTE / 18 SECRETARI Nutai Retorno • 28 SECRETÁRIO
 
 PELICADA no Diário Offetal de de novembro de 2943.Řś SECRETANIA DA ASSEMBLÉIA, dE DONOS bro de 1968. -To Socrsterio

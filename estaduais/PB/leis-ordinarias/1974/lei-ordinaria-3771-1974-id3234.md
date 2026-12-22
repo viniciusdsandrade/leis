@@ -23,11 +23,11 @@ O GOVERNADOR DO ESTADO DA PARAIBAI Faço saber que o Poder Legisiativo decreta e
 
 Art. 1e - Serão enquadrados, por força da pre sente Lei, nos cargos das respectivas Procuradorias, os atuais Pro curadores de Autarquias Estaduais, regidos pelo Estatuto dos Funcionários Públicos Civis do Estado da Paraíba.
 
-**Art. 20** - Os critérios a serem adotados em re lação ao enquadramento de que trata o artigo anterior, bem como o prazo em que deverá ser processado, serão estabelecidos, oportuna mente, em Decreto do Chefe do Poder Executivo.
+**Art. 2º** - Os critérios a serem adotados em re lação ao enquadramento de que trata o artigo anterior, bem como o prazo em que deverá ser processado, serão estabelecidos, oportuna mente, em Decreto do Chefe do Poder Executivo.
 
 **Art. 3º** - ... VETADO
 
-**Art. 42** - Esta Lei entra em vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Governo do Estado da Paraíba, em João Pessoa, 12 de dezembro de 1974; 862 da Proclamação da Repúbli ca• венн 11K1
+**Art. 4º** - Esta Lei entra em vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Governo do Estado da Paraíba, em João Pessoa, 12 de dezembro de 1974; 862 da Proclamação da Repúbli ca• венн 11K1
 
 PUBLICADO NO D. OFICIAL DESTA DATA \_ 19.
 

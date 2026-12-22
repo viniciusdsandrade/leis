@@ -21,10 +21,10 @@ LEI N. 549 de 20 de Concede o auxfl1o de .... 25.000,00 a Conferencia Vicentina 
 
 O Governador do Estado da Paralba, Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 10** - Fica aberto o crédito de vinto : cinco m11 cruzeiros (($ 25.000,00 ) como auxí11o do Estado constrição da "Casa do Pobre" do Teixeira de iniciativa da Conferência Vicentina daquela Cidade.
+**Art. 1º** - Fica aberto o crédito de vinto : cinco m11 cruzeiros (($ 25.000,00 ) como auxí11o do Estado constrição da "Casa do Pobre" do Teixeira de iniciativa da Conferência Vicentina daquela Cidade.
 
 Art. 2e - Êste auxílio sera prestado parce ladamente, devendo figurar no orçamento dos próximos anos, caso não seja pago no corrente exercício.
 
-**Art. 39** - Revogam-se as disposições em con trário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 20 de setembro de 1951; 630 da Proclamação da República.
+**Art. 3º** - Revogam-se as disposições em con trário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 20 de setembro de 1951; 630 da Proclamação da República.
 
 Publicada no DIÁRIO JFICIAL de 23 do corrente.

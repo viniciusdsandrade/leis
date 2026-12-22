@@ -21,7 +21,7 @@ LEI N2.138, de 12 de Cutubro Cria um Serviço de Vacinação Anti-Rabica, na cid
 
 O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decrota e eu sanciono a se guinte Lei:
 
-**Art. 19** - Fica criado o Serviço de Vacinação Anti-Rábica, ang xo ao Centro de Saúde de Campina Grande, na cidade de Campina Grande.
+**Art. 1º** - Fica criado o Serviço de Vacinação Anti-Rábica, ang xo ao Centro de Saúde de Campina Grande, na cidade de Campina Grande.
 
 **Parágrafo único** - Para cumprimento do dispôsto neste artigo, fica o Chefe do Executivo autorizado a adotar, através da Secretaria d e Saúde, as necessárias providências, devendo, para tal fim, abrir crédito especial até a importância de quinhentos mil cruzciros (€$ 500.000,00).
 

@@ -57,7 +57,7 @@ Das Isenções
 
 ria:
 
-Art. 4Q - São isentos da Taxa Judiciá
+Art. 4º - São isentos da Taxa Judiciá
 
 I - as ações de alimento;
 
@@ -89,13 +89,13 @@ se o val or
 
 - GOVER NO 00 m AOO OA PARAIB A -3-
 
-Art. 6Q - Nos manda dos de segura nça e nos de iniuncão, o valor da Taxa Judiciária será recebido pelo órgão do a que se refere o art. RQ desta Lei, ficando à disposição ,Tuiz ou Relato r, somen te sendo conve rtida em renda ordin ária se o mandado for, a final, denegado.
+Art. 6º - Nos manda dos de segura nça e nos de iniuncão, o valor da Taxa Judiciária será recebido pelo órgão do a que se refere o art. RQ desta Lei, ficando à disposição ,Tuiz ou Relato r, somen te sendo conve rtida em renda ordin ária se o mandado for, a final, denegado.
 
 #### CAPÍTULO VI
 
 Dos Contribuintes
 
-Art. 7Q - Contribuinte da Taxa Judiciária é a ou pessoa física ou iurídica que propuser, em qualquer Juízo Tribunal, a acão ou processo judicial, contenci<:nio ou nao contencioso, ordinário, especial ou acessório.
+Art. 7º - Contribuinte da Taxa Judiciária é a ou pessoa física ou iurídica que propuser, em qualquer Juízo Tribunal, a acão ou processo judicial, contenci<:nio ou nao contencioso, ordinário, especial ou acessório.
 
 #### CAPÍTULO VII
 
@@ -107,7 +107,7 @@ Art. RQ - A Taxa Judiciária será recolhida atra em vés de documento próprio,
 
 Dos Prazos de Pagamento
 
-Art. 9Q - A Taxa Judiciária será recolhida:
+Art. 9º - A Taxa Judiciária será recolhida:
 
 I - de ordinário, antes da distribuição do
 

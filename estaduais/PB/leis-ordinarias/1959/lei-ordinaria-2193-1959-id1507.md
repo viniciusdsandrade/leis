@@ -21,12 +21,12 @@ LEI N. 2.193 de 9 de Novembro de 1959 Cria o Hospital Regional de Catolé do Roc
 
 O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Ieis
 
-**Art. 18** - Fica criado o Hospital Regional de Catolé do Rocha, a ser mantido por convênio entre o Govêrno do Estado e o Minis tério da Saúde.
+**Art. 1º** - Fica criado o Hospital Regional de Catolé do Rocha, a ser mantido por convênio entre o Govêrno do Estado e o Minis tério da Saúde.
 
-**Art. 28** - Para ocorrer às despesas com a doação de um terreno é o Govêrno do Estado autorizado a abrir o crédito especial de Cr$ 150.000,00 (cento e cinquenta mil cruzeiros) com vigência em dois exercícios.
+**Art. 2º** - Para ocorrer às despesas com a doação de um terreno é o Govêrno do Estado autorizado a abrir o crédito especial de Cr$ 150.000,00 (cento e cinquenta mil cruzeiros) com vigência em dois exercícios.
 
-**Art. 32** - Até a nomeação de seu corpo médico e de enfermei ras, bem como os demais funcionários indispensáveis, poderá o Govêr no do Estado contratar médicos e funcionários especializados, autorizado, paraisso, a abrir o crédito especial de c$ 200.000,00 (du - zentos mil cruzeiros), no corrente exercício.
+**Art. 3º** - Até a nomeação de seu corpo médico e de enfermei ras, bem como os demais funcionários indispensáveis, poderá o Govêr no do Estado contratar médicos e funcionários especializados, autorizado, paraisso, a abrir o crédito especial de c$ 200.000,00 (du - zentos mil cruzeiros), no corrente exercício.
 
-**Art. 48** - Revogam-se as disposições em contrário, entrando esta Lei em vigor na data de sua publicação. Palácio do Govêrno do Estado da Paraíba, em João Pessoa , 9 de novembro de 1959; 712 da Proclamação da República. оленя беан
+**Art. 4º** - Revogam-se as disposições em contrário, entrando esta Lei em vigor na data de sua publicação. Palácio do Govêrno do Estado da Paraíba, em João Pessoa , 9 de novembro de 1959; 712 da Proclamação da República. оленя беан
 
 PUBERADO NO DO. .... Fo 1d / 11 - 59

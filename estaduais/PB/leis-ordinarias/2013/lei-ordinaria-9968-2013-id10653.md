@@ -25,7 +25,7 @@ O GOVERNADOR DO ESTADO DA PARAÍBA:
 
 Faço saber que o Poder Legislativo decrcta e cu sanciono a seguinte Lei:
 
-**Art. 10** Os subsídios dos membros do Ministério Público do Estado da Paraíba ficam reajustados em:
+**Art. 1º** Os subsídios dos membros do Ministério Público do Estado da Paraíba ficam reajustados em:
 
 I - 5,00% (cinco por cento), a partir de 10 de janeiro de 2013; [] - 5,00% (cinco por cento), a partir de 10 de janeiro de 2014;
 

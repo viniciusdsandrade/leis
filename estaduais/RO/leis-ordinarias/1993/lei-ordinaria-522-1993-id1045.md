@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 522, de 22 de novembro de 1993
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 GOVERNO DO ESTADO DE RONDÔNIA Gabinete do Governador
 
 LEI N9 522 , DE 22 DE NOVEMBRO DE 1993.
@@ -21,7 +23,7 @@ Acrescenta alínea ao § 2Q do Art. 39 da Lei nQ 135, de 23 de outubro de 1986.
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA, faço saber que a Assembléia Legislativa decreta e eu sanciono a seguin te Lei:
 
-Art. 1Q - 0 § 29 do Art. 3Q da Lei nQ 135, de 23 de outubro de 1986, fica acrescido de alíneas "c", com a seguinte redação:
+Art. 1º - 0 § 29 do Art. 3Q da Lei nQ 135, de 23 de outubro de 1986, fica acrescido de alíneas "c", com a seguinte redação:
 
 "Art. 3° - § 29 -
 
@@ -29,9 +31,9 @@ a) b)
 
 c) os servidores públicos militares do Estado, ativos e inativos".
 
-**Art. 29** - Esta Lei entra em vigor na da ta de sua publicação.
+**Art. 2º** - Esta Lei entra em vigor na da ta de sua publicação.
 
-**Art. 39** - Revogam-se as disposições em contrário.
+**Art. 3º** - Revogam-se as disposições em contrário.
 
 Palácio do Cjbverno do Estado de Rondônia, em 22 de novembro de 1993, 105\Q da-, República.
 

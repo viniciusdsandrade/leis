@@ -21,7 +21,7 @@ LEI N. 229, de 29 de de 1948 Reestrutura a carreira dotorista, do quadro Unico d
 
 O Governador do Estado da Paralba; Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei :
 
-**Art. 19** - A carreira de Motorista, do Quadro Unico do Estado, passa a ter a seguinte estrutura : 3 cargos da classe G 4 cargos da classe F 6 cargos da classe E 7 cargos da classe D
+**Art. 1º** - A carreira de Motorista, do Quadro Unico do Estado, passa a ter a seguinte estrutura : 3 cargos da classe G 4 cargos da classe F 6 cargos da classe E 7 cargos da classe D
 
 **Art. 2º** - Esta lei entrará em vigor na data da sua publicação, revogadas as disposições em contrário. Palácio do Governo do Estado da Paraíba, em João Pessoa, 29 de Novembro de 19418; 602 da Proclamação da República. asf prestantes e Se COT
 

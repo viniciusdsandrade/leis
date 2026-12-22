@@ -21,10 +21,10 @@ LEI N. 1.420, de 26 de dezembro de 1955 Altera a Lei 1.110, de 15 de dezembro de
 
 O Governador do Estado da Paralba: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 12** - O artigo 38 da Lei n° 1.110, de 15 de dezembro de 195/, passará a ter a seguinte redação: "A pensão correspondente aos filhs, será in tegralmente paga a d. Maria de Lourdes Costa de Luna Freire, a proporção que os mesmos a- tingirem maioridade."
+**Art. 1º** - O artigo 38 da Lei n° 1.110, de 15 de dezembro de 195/, passará a ter a seguinte redação: "A pensão correspondente aos filhs, será in tegralmente paga a d. Maria de Lourdes Costa de Luna Freire, a proporção que os mesmos a- tingirem maioridade."
 
 **Parágrafo único** - A pensão percerida pela be neficiária d. Maria de Lourdes Costa de Luna Freire será, por seu falecimento, totalmente paga à beneficiária Fernanda, enquanto soltel ra.
 
-**Art. 28** - O artigo 38 tomará o n° 4, com a se guinte redação: "A presente Lei terá vigência concomitantemente com a Lei n° 1.110, de 15 de dezembro ₫e 195Ц.i Palácio do Govêrno do Estado da Paraíha, em João Pessoa, 26 de dezembro de 1955, 678 da Proclamação, da Repú - blica.
+**Art. 2º** - O artigo 38 tomará o n° 4, com a se guinte redação: "A presente Lei terá vigência concomitantemente com a Lei n° 1.110, de 15 de dezembro ₫e 195Ц.i Palácio do Govêrno do Estado da Paraíha, em João Pessoa, 26 de dezembro de 1955, 678 da Proclamação, da Repú - blica.
 
 Publicado no DIÁRIO OFICIAL desta data. GABINETE CIVIL DX GOVERNADOR, 29-dezembro-1955 SECRETÁRIO DO GOVÊRNO

@@ -19,7 +19,7 @@ GOVERNO DA PARAIBA de 1959 LE N. 2049 de 20 de Abril Autoriza o Govêrno do Esta
 
 O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte lei:
 
-**Art. 18** - Fica o Govêrno do Estado autorizado a doar o terreno do campo de pouso de Joazeirinho ao Govêrno da União.
+**Art. 1º** - Fica o Govêrno do Estado autorizado a doar o terreno do campo de pouso de Joazeirinho ao Govêrno da União.
 
 Art. 2ª - Revogam-se as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Possos, 20 de abril de 1959; 718 da Proclamação da República. Leai
 

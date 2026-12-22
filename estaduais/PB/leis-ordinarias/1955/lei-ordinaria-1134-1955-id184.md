@@ -21,8 +21,8 @@ LEI N. J..134, de 3 de Abre crédito esrecial para fins que perecifica.
 
 O Governador do Estado da Paralba; Fogo saber que o Poder Legislativo decreta e em sanciono a servinte Lei:
 
-**Art. 18** - A phorto, pole Sporoteria de Pluca- ção o Saído - Departarento de Saído, o crédito especial de du - mi1 o oitoco tor cruetros (9 209.000,00), dest1- zontos e oito sas, dimento o noríodo do três meses, de nado o ocorrer es resp alimentação e outros creercos com o servi- tronanonto, nousado, go volante de soude pi blica e ser openizado por aquele Departa ponto.
+**Art. 1º** - A phorto, pole Sporoteria de Pluca- ção o Saído - Departarento de Saído, o crédito especial de du - mi1 o oitoco tor cruetros (9 209.000,00), dest1- zontos e oito sas, dimento o noríodo do três meses, de nado o ocorrer es resp alimentação e outros creercos com o servi- tronanonto, nousado, go volante de soude pi blica e ser openizado por aquele Departa ponto.
 
-**Art. 28** - Revogam-se as disposiçõor em contrá ric. Palácio do Govêro do Estado de Parada, er FoFo Posena, 3 de fevereiro de 1955, 678 de Proclamação de Repú blico. eni DusmeralTrigue eu tensols Віваліби
+**Art. 2º** - Revogam-se as disposiçõor em contrá ric. Palácio do Govêro do Estado de Parada, er FoFo Posena, 3 de fevereiro de 1955, 678 de Proclamação de Repú blico. eni DusmeralTrigue eu tensols Віваліби
 
 Publicado no DIÁRIO OFICIAL desta data. MARISTE CITTI DO GOVERN, em 8 de fevereiro de 1055 и. SEPARÁRIO DO NO BRIO

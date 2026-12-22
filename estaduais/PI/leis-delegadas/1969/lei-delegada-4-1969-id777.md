@@ -75,7 +75,7 @@ O GOVERNADOR DO ESTADO DO PIAUÍ No uso de suas atribuições legais, com fundam
 
 #### CAPÍTULO I FINALIDADES E COMPETENCIAS
 
-**Art. 19** - A Secretaria de Obras Públicas tem por finalidade participar da formulação e executar a política de Obras do Govêrno, competindo-lhe:
+**Art. 1º** - A Secretaria de Obras Públicas tem por finalidade participar da formulação e executar a política de Obras do Govêrno, competindo-lhe:
 
 I - planejar, coordenar, executar, fiscalizar e controlar a execução dos programas relativos à função Obras Públicas no Estado;
 
@@ -159,7 +159,7 @@ V - coordenar as relações administrativas com os Podêres do Estado.
 
 **Art. 5º** - Ao Serviço de Administraçao Geral, compete exercer atividades de Administraçao Geral nas areas de Pessoal, Material, Patrimonio e Serviços Auxiliares na area da Secretaria, atendidas as disposições legais especificas. Do Departamento de Obras Publicas
 
-**Art. 62** - 0 Departamento de Obras Publicas tem por competência geral pro mover, orientar e supervisionar a execuçao de obras publicas do Estado bem co mo a sua conservaçao e manutençao, com a estrutura a seguir enumerada:
+**Art. 6º** - 0 Departamento de Obras Publicas tem por competência geral pro mover, orientar e supervisionar a execuçao de obras publicas do Estado bem co mo a sua conservaçao e manutençao, com a estrutura a seguir enumerada:
 
 I - Divisão de Estudos e Projetos;
 
@@ -167,7 +167,7 @@ Il - Divisao de Construçao e Fiscalizaçao;
 
 III - Divisão de Conservação e Manutençao.
 
-**Art. 72** - A Divisão de Estudos e Projetos, compete: - - estabelecer normas, padroes e especificações para construção, conservaçao, manutençao e melhoramentos das edificações públicas no Estado: II - controlar, orientar e fiscalizar a aplicaçao das normas, dos padrões e das especificações estabelecidas;
+**Art. 7º** - A Divisão de Estudos e Projetos, compete: - - estabelecer normas, padroes e especificações para construção, conservaçao, manutençao e melhoramentos das edificações públicas no Estado: II - controlar, orientar e fiscalizar a aplicaçao das normas, dos padrões e das especificações estabelecidas;
 
 III - efetuar estudos sobre custos e preços referentes a materiais, obras e serviços, e manter tabelas de preços atualizadas;
 
@@ -193,11 +193,11 @@ III - realizar vistorias nas edificações publicas Estaduais, quando nece sári
 
 **Art. 5º** - Ao Serviço de Administração Geral, compete exercer atividades Seçao IV Do Departamento de Obras Publicas
 
-**Art. 62** - O Departamento de Obras Públicas tem por competência geral pro mover, orientar e supervisionar a execução de obras públicas do Estado bem co mo a sua conservação e manutenção, com a estrutura a seguir enumerada: Estudos e Projetos; [I - Divisao de Construção e Fiscalizaçao;
+**Art. 6º** - O Departamento de Obras Públicas tem por competência geral pro mover, orientar e supervisionar a execução de obras públicas do Estado bem co mo a sua conservação e manutenção, com a estrutura a seguir enumerada: Estudos e Projetos; [I - Divisao de Construção e Fiscalizaçao;
 
 III - Divisão de Conservação e Manutençao.
 
-**Art. 72** - A Divisão de Estudos e Projetos, compete: 1 - estabelecer normas, padrões e especificações para construção, conservaçao, manutençao e melhoramentos das edificações publicas no Estado;
+**Art. 7º** - A Divisão de Estudos e Projetos, compete: 1 - estabelecer normas, padrões e especificações para construção, conservaçao, manutençao e melhoramentos das edificações publicas no Estado;
 
 Il - controlar, orientar e fiscalizar a aplicaçao das normas, dos padrões e das especificações estabelecidas;
 

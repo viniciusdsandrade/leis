@@ -25,6 +25,6 @@ O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e
 
 **Art. 2º** - Para ocorrer com a despesa decorrente da execução da presente Lei fica o Poder Ixecutivo autorizado a abrir o crédito especial na mesma importância pela Secretaria de Educação e Cultura.
 
-**Art. 30** - Esta lei entrará en vigor na úata de sua publicação, revogadas as disposições em contrário. Palácio do Govêmo do Estado da Paraíba, em João Pessoa, 8 de março de 1968; 800 da Proclamação da República.
+**Art. 3º** - Esta lei entrará en vigor na úata de sua publicação, revogadas as disposições em contrário. Palácio do Govêmo do Estado da Paraíba, em João Pessoa, 8 de março de 1968; 800 da Proclamação da República.
 
 PURLICADO NO D. OFICIAL DESTA DATA EM 131 3 1168 Otlmerda

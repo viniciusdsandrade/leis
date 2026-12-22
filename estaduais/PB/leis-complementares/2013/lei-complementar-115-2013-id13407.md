@@ -33,7 +33,7 @@ Institui ~ Região Geo-Administrativa de Solânea t:' dá outras providências.
 
 O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA DO FSTADO DA PARAÍBA Faz saber que a Assembleia Legislativa decreta, e eu, em razão da sanção tácita. nos termos do § 3° C'C o § 7° do art. 65, da Constituição .~ ,tadual, Promulgo a seguinte Lei Complementar:
 
-**Art. 10** Fica institoída a Região Geo-Administrativa de ~olânea, integrada pelos municípios dt' Solânea, Bananeiras, Casserengue, Cacimba de Dentro, Arara, Araruna, Damião, Serraria, Borborema, Pilões, nona Inês, Tacima, Belém, Caiçara e logradouro.
+**Art. 1º** Fica institoída a Região Geo-Administrativa de ~olânea, integrada pelos municípios dt' Solânea, Bananeiras, Casserengue, Cacimba de Dentro, Arara, Araruna, Damião, Serraria, Borborema, Pilões, nona Inês, Tacima, Belém, Caiçara e logradouro.
 
 **Parágrafo único.** Todos os gestores do Poder Executivo ~'tunicipal de cada cidade citada no (aput desta Lei, ficarão obrigados a. enviar um comunicado direcionado> ao Poder Executivo Estadual, . j'lformando da sua concordância em participar da Região Geo- Administrativa, sob pena de exclusão.
 

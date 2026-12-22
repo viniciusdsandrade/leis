@@ -27,7 +27,7 @@ Altera a Lei n° 6.000, de 23 de dezembro de 1994, que consolida as normas que d
 
 O PRESIDENTE DA ASSEMBLÉIA LEGISLATIVA DO ESTADO DA PARAÍBA; Faço saber que o Governador do Estado da Paraíba adotou a Medida Provisória nO 190, de 23 de fevereiro de 2012; que a Assembléia Legislativa aprovou, e eu, Ricardo Marcelo, Presidente da Mesa da Assembléia Legislativa, para os efeitos do disposto na Emenda Constitucional nO 32 de 2001 da Constituição Federal e do Art. 63, § 3° da Constituição do Estado da Paraíba c/c a Resolução nO 982/2005 da Assembléia Legislativa, PROMULGO, a seguinte Lei:
 
-**Art. 10** Fica renumerado o Parágrafo único do Art. 5° da Lei nO 6.000, de 23 de dezembro de 1994 para § 10, e acrescentando o § 2° ao mesmo artigo, com a seguinte redação:
+**Art. 1º** Fica renumerado o Parágrafo único do Art. 5° da Lei nO 6.000, de 23 de dezembro de 1994 para § 10, e acrescentando o § 2° ao mesmo artigo, com a seguinte redação:
 
 "Art. 5° ...................................................................................... .
 

@@ -13,17 +13,19 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 418, de 30 de junho de 1992
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 LEI NQ 41! 30 DE JUNHO DE 1992. 1 Cria cargos efetivos, cargos em comissão e funções gratificadas com os vencimentos mensais cor
 
 respondentes da Fundação de Am paro ao Menor Carente e Ação So ciai de Rondônia, e dá outras providências.
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA , faço saber que a Assembléia Legislativa decreta e eu sanciono a se guinte Lei:
 
-Art. 1Q - Ficam criados os cargos efetivos, cargos em comissão e funções gratificadas com os vencimen tos mensais correspondentes da Fundação de Amparo ao Menor Carente e Ação Social de Rondônia, de conformidade com os Anexos I, II e III a esta Lei.
+Art. 1º - Ficam criados os cargos efetivos, cargos em comissão e funções gratificadas com os vencimen tos mensais correspondentes da Fundação de Amparo ao Menor Carente e Ação Social de Rondônia, de conformidade com os Anexos I, II e III a esta Lei.
 
-Art. 2Q - As gratificações e os sala rios mencionados no art. 1°, serão reajustados no mesmo período e Índices da Administração Direta do Estado. Art. 3Q - As despesas decorrentes da aplicação desta Lei, correrão â conta da dotação orçamentária pró pria, suplementada, se necessário.
+Art. 2º - As gratificações e os sala rios mencionados no art. 1°, serão reajustados no mesmo período e Índices da Administração Direta do Estado. Art. 3Q - As despesas decorrentes da aplicação desta Lei, correrão â conta da dotação orçamentária pró pria, suplementada, se necessário.
 
-Art. 4Q - Esta Lei entra em vigor na data de sua publicação.
+Art. 4º - Esta Lei entra em vigor na data de sua publicação.
 
 Revogam-se as disposições em contrário.
 

@@ -51,9 +51,9 @@ Parágrafo Único - O regime de trabalho a ser obedecido pelos ocupantes dos car
 
 **Art. 4º** - As vantagens decorrentes da aplicação do art. 20 serão devidas a partir de 19 de setembro de 1979 e as do 3º a contar da publicação da Portaria de que trata o seu parágrafo unico.
 
-**Art. 50** - Fica o Poder Executivo autorizado a abrir, no corrente exercício financeiro, o crédito suplementar de Cr$ ..... 571.968,00 (quinhentos e setenta e um mil novecentos e sessenta e oi to cruzeiros) para fazer face às despesas decorrentes desta Lei.
+**Art. 5º** - Fica o Poder Executivo autorizado a abrir, no corrente exercício financeiro, o crédito suplementar de Cr$ ..... 571.968,00 (quinhentos e setenta e um mil novecentos e sessenta e oi to cruzeiros) para fazer face às despesas decorrentes desta Lei.
 
-**Art. 69** - Revogadas as disposições em contrário, a presente Lei entra em vigor na data de sua publicação. PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João de 1980; 92º da Proclamação da República. Pessoa, 22 de abril Jane TARCISIO DE MIRANDA BURITY in augdey Pereira Marcos Ubirata
+**Art. 6º** - Revogadas as disposições em contrário, a presente Lei entra em vigor na data de sua publicação. PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João de 1980; 92º da Proclamação da República. Pessoa, 22 de abril Jane TARCISIO DE MIRANDA BURITY in augdey Pereira Marcos Ubirata
 
 11.557,00 11.557,00Ś 11.557,00 11.557,00 11.557,00 11.557,00 11.007.00 11.007,00 11.007,00 11.007,00 11.007,00 11.007,00 10.536,00 10.536,00 10.536,00 10.536,00 10.536,00 10.536,00 TABELA A QUE SE REFERE O ART. 1° DA LEI N° 4.139/22/4/80 10.049,00 10.049,00 10.049,00 10.049,00 10.049,00 10.049,00 NIVEIS GRUPO: ATIVIDADES DE NÍVEL SUPERIOR SECRETARIA DO TRIBUNAL DE JUSTIÇA 9.576,00 9.576,00 9.576,00 9.576,00 CÓDIGO\_ TJ-ANS-400 9.576,00 9.576,00
 

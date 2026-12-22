@@ -27,7 +27,7 @@ O GOVERNADOR DO ESTADO DA PA.RAÍBA:
 
 Faço saber que o Podcr Legislativo decreta c cu sanciono a seguinte Lei:
 
-**Art. 10** O art. 6° da Lei nO 9.705 /2 012, passa a ter a seguinte redação:
+**Art. 1º** O art. 6° da Lei nO 9.705 /2 012, passa a ter a seguinte redação:
 
 "Art. 60 Aplica-se, no que couber, no âmbito do Tribunal de Contas do Estado, o disposto no art. 118, inciso 1, alíneas 'a' e 'h', da Lei Complementar na 96, de 03 de dezembro de 2010, do Tribunal de Justiça do Estado da Paraíba, estendendo-se seus efeitos aos ocupantes do cargo de Presidente de Câmara e Ouvidor, em consonância com o preceituado no art. 73, § 30 da Constituição Estadual e nos arts. 73 e 96, da Constituição Federal."
 

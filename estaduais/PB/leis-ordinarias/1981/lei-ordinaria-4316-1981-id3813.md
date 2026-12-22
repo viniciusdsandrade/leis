@@ -23,7 +23,7 @@ O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e
 
 **Art. 1º** - Fica criado, na Polícia Militar, o Quadro de Servidores Civis, de acordo com os cargos, níveis, quantitativos e dis tribuição, na forma do Anexo Unico desta Lei.
 
-**Art. 29** - Os cargos do Quadro de que trata o artigo an terior, são providos por elementos civis, contratados pelo regime CLI, por ato do Governador do Estado.
+**Art. 2º** - Os cargos do Quadro de que trata o artigo an terior, são providos por elementos civis, contratados pelo regime CLI, por ato do Governador do Estado.
 
 **Art. 3°** - As despesas decorrentes da presente Lei serão atendidas através de recursos orçamentários consignados para o presente exercício.
 

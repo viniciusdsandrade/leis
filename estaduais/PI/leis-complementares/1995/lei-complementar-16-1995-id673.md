@@ -25,13 +25,13 @@ Lei Complementar n° 06, de 12 de outu
 
 sanciono a seguinte Lei:
 
-**Art. 19** - O parágrafo primeiro do artigo 15
+**Art. 1º** - O parágrafo primeiro do artigo 15
 
 "Art. 15 - .....
 
 **§ 10** - A Mesa da Assembléia Legislati-
 
-**Art. 29** - Revogadas as disposições em contrário,
+**Art. 2º** - Revogadas as disposições em contrário,
 
 PALÁCIO PIRAJA, em Teresina (PI), ) 6 de JanUrO de
 

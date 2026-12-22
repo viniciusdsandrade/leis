@@ -19,9 +19,9 @@ GOVÊRNO DA PARAÍBA IEI Nº 703, de 28 de dezembro de 1951. Eleva o padrao de v
 
 O Governador do Estado da Paraiba Faço sabet que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 12** - Fica elevado para o padrão D, o vencimento dos cargos de Guarda Presídio, constantes da Tabela B, do Quadro Único do Estado.
+**Art. 1º** - Fica elevado para o padrão D, o vencimento dos cargos de Guarda Presídio, constantes da Tabela B, do Quadro Único do Estado.
 
-**Art. 22** - É O Governador do Estado autorizado a abrir o crédito que se fizer necessario a execução desta
+**Art. 2º** - É O Governador do Estado autorizado a abrir o crédito que se fizer necessario a execução desta
 
 Lei no corrente ano.
 

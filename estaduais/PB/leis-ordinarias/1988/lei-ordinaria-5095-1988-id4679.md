@@ -23,11 +23,11 @@ Proíbe a comercialização, no Territ~ rio Estadual, de sprays que contenham Cl
 
 O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 19** - Fica proibido, no território estadual, a comer cialização e utilização de sprays que contenhanclorofluorcarbono (CFC) a partir de 90 (noventa) dias a contar da publicação desta Lei.
+**Art. 1º** - Fica proibido, no território estadual, a comer cialização e utilização de sprays que contenhanclorofluorcarbono (CFC) a partir de 90 (noventa) dias a contar da publicação desta Lei.
 
-**Art. 29** - Revogam-se as disposições em contrário.
+**Art. 2º** - Revogam-se as disposições em contrário.
 
-**Art. 39** - Esta Lei entra em vigor a partir da data de sua publicação.
+**Art. 3º** - Esta Lei entra em vigor a partir da data de sua publicação.
 
 PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 16 de novarbro de 1988; 1009 da Proclamação da República.
 

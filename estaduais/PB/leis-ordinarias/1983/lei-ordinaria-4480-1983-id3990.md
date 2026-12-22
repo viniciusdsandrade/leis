@@ -31,7 +31,7 @@ PUBLICADO NO D. OFICIAL DESTA DATA 19\_83 Em02/07
 
 ESTADO DA PARAIBA GABINETE DO GOVERNADOR
 
-**Art. 30** - Para garantia do financiamento de que trata a presente lei, fica autorizado o Poder Executivo a vincular as cotas-partes ' do FFN-Fundo Rodoviário Nacional, e/ou ICM-Imposto Sobre Circulação de Mercadorias, FPE-Fundo de Participação do Estado, obrigando-se a consignar anualmente' em seu orçamento, durante a vigência do contrato, recursos necessários à amorti zação do principal e encargos.
+**Art. 3º** - Para garantia do financiamento de que trata a presente lei, fica autorizado o Poder Executivo a vincular as cotas-partes ' do FFN-Fundo Rodoviário Nacional, e/ou ICM-Imposto Sobre Circulação de Mercadorias, FPE-Fundo de Participação do Estado, obrigando-se a consignar anualmente' em seu orçamento, durante a vigência do contrato, recursos necessários à amorti zação do principal e encargos.
 
 **Art. 49** - Para utilização dos recursos nas finalida - des previstas por esta lei, o Poder Executivo fica autorizado a promover a aber tura dos créditos adicionais que se fizerem necessários.
 

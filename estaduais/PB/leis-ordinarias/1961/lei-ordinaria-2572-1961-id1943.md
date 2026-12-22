@@ -21,8 +21,8 @@ LEI N. 2.572 dz 8 de de 19 61 Novembro autoriza o Govero do Esta do a conceder p
 
 O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 12** - Fica autorizado o Govêrno do Estado a conce - der uma pensão mensal de ($ 2.000,00 (dois mil cruzeiros), à viú va do ex-servidor público Agripino Bento Rodrigues, DE Corina Coê lho Rodrigues.
+**Art. 1º** - Fica autorizado o Govêrno do Estado a conce - der uma pensão mensal de ($ 2.000,00 (dois mil cruzeiros), à viú va do ex-servidor público Agripino Bento Rodrigues, DE Corina Coê lho Rodrigues.
 
-**Art. 29** - Fica autorizado o Govêrno do Estado a abrir um crédito especial de C$ 10.000,00 (dez mil cruzeiros) para o corrente exercício.
+**Art. 2º** - Fica autorizado o Govêrno do Estado a abrir um crédito especial de C$ 10.000,00 (dez mil cruzeiros) para o corrente exercício.
 
-**Art. 32** - Esta Lei entrará em vigor na data de sua' publi cação, devendo constar dos próximos orçamentos a dotação necessá rla para cumprimento desta Lei, revogadas as disposições em con trário. do Estado da Paraíba, em João Pessoa, Palácio do Govêrno 8 de novembro de 1961; 72ª da Proclamação da República. leque R
+**Art. 3º** - Esta Lei entrará em vigor na data de sua' publi cação, devendo constar dos próximos orçamentos a dotação necessá rla para cumprimento desta Lei, revogadas as disposições em con trário. do Estado da Paraíba, em João Pessoa, Palácio do Govêrno 8 de novembro de 1961; 72ª da Proclamação da República. leque R

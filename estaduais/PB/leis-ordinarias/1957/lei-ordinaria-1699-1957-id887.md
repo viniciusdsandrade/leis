@@ -21,8 +21,8 @@ LEI N. 1.699 de 9 de de 19 57. abril Gutoriza o Poder Execytivo Estadual a faran
 
 O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta e eu lono a seguinte Lei:
 
-**Art. 18** - Fica o Poder Executivo Estadual autori zado a garantir o empréstimo de l) 7.000.000,00 (sete milhões de cruzeiros), que a Prefeitura Municipal de Guarabira pretende contrair junto à Caixa Econônica Pederal, Banco do Nordeste do Brasil S/A, banco Nacional de Desenvolvimento Econônico ou qualquer pu- tro estabelecirento de crédito.
+**Art. 1º** - Fica o Poder Executivo Estadual autori zado a garantir o empréstimo de l) 7.000.000,00 (sete milhões de cruzeiros), que a Prefeitura Municipal de Guarabira pretende contrair junto à Caixa Econônica Pederal, Banco do Nordeste do Brasil S/A, banco Nacional de Desenvolvimento Econônico ou qualquer pu- tro estabelecirento de crédito.
 
-**Art. 28** - O referido empréstimo se destina à ele trificação daquele Município con a energia da Companhia Hidro-blé trica do São Francisco.
+**Art. 2º** - O referido empréstimo se destina à ele trificação daquele Município con a energia da Companhia Hidro-blé trica do São Francisco.
 
 art. 38 - Caso venha o Estado, cono fiador, a pa gar algumas das prestações, ficará subrogado no recebimento da ne- tade das quotas do imposto de rendas, que por lei foram atribuídas à Frefeitura, até completo ressarcimento da quantia dispendida. art. Le - Revogan-ge as disposições em contrário. Palácio do Governo do Listado da Paraiva, em João Pessoa, 9 de abril de 1957, 69% da Proclamação da República. Haria kitiria

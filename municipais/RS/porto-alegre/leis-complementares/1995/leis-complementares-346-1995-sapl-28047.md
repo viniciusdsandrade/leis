@@ -12,7 +12,7 @@ versao_texto: "texto integral anexado no SAPL municipal; Processo 10860/1995 Nor
 fonte: "https://legislacao.portoalegre.rs.gov.br/norma/28047"
 fonte_texto: "https://legislacao.portoalegre.rs.gov.br/media/sapl/public/normajuridica/sirel/LC%20346.pdf"
 sha256_fonte: "0d84a101a5cdf83ffe2f9301082e6648ff5d4c27afb0140d625a85b484e66e50"
-sha256_texto: "a57afb596f31b0a923cbca0cbd06a92d02b1e26afb816bd50282c06cbbd2f912"
+sha256_texto: "7a0ad5ded228508f3b2a5683b757459656d93348b87ed1ca405db77bebec3ecc"
 baixado_em: "2026-12-22"
 ---
 
@@ -38,15 +38,15 @@ AV. LOUREIRO DA SILVA, 28& - FONE \*28-eOl5& RIO GRANDE DO SUL 037
 
 Parágrafo unico. No caso de preenchimento de vagas destinadas a deficientes mentais, realizar-se-ão provas específicas, cujos programas, formas de participação e avaliação deverão estar de acordo com a deficiência.
 
-Art. 42• Os deficientes mentais, bem como os demais portadores de deficiência, com comprovada dificuldade de aprendizagem nas atividades compatíveis com a deficiência, serão submetidos, obedecidos os parâmetros dos artigos 12, 22 e 32, a teste prático realizado no órgão em que irão desempenhar suas atividades.
+Art. 4º• Os deficientes mentais, bem como os demais portadores de deficiência, com comprovada dificuldade de aprendizagem nas atividades compatíveis com a deficiência, serão submetidos, obedecidos os parâmetros dos artigos 12, 22 e 32, a teste prático realizado no órgão em que irão desempenhar suas atividades.
 
 **Parágrafo único.** O teste prático será supervisionado pela Comissão de Seleção e Acompanhamento.
 
-**Art. 52.** Ressalvados os casos previstos na Legislação Federal, a pessoa portadora de deficiência poderá ser dispensada da apresentação de título de qualificação ou de formação, o qual poderá ser substituído por comprovante de habilitação de escola ou entidade devidamente credenciada e/ou carteira de trabalho assinada que comprove a experiência na função postulada, obedecidos os parâmetros dos artigos 12, 22e 32 desta Lei Complementar.
+**Art. 5º.** Ressalvados os casos previstos na Legislação Federal, a pessoa portadora de deficiência poderá ser dispensada da apresentação de título de qualificação ou de formação, o qual poderá ser substituído por comprovante de habilitação de escola ou entidade devidamente credenciada e/ou carteira de trabalho assinada que comprove a experiência na função postulada, obedecidos os parâmetros dos artigos 12, 22e 32 desta Lei Complementar.
 
-Art. 62• Será constituída uma Comissão Especial de Seleção e Acompanhamento que adotará as providências para assegurar aos portadores de deficiência os meios e os recursos adequados para a prestaçao das provas requeridas no concurso e para o exercício da função, de acordo com as peculiaridades de cada deficiência, atendendo aos objetivos estabelecidos nesta Lei.
+Art. 6º• Será constituída uma Comissão Especial de Seleção e Acompanhamento que adotará as providências para assegurar aos portadores de deficiência os meios e os recursos adequados para a prestaçao das provas requeridas no concurso e para o exercício da função, de acordo com as peculiaridades de cada deficiência, atendendo aos objetivos estabelecidos nesta Lei.
 
-Art. 72• A Comissão Especial de Seleção e Acompanhamento será constituída por sete membros designados para um período de 2 (dois) anos, admitida a recondução, com a seguinte composição:
+Art. 7º• A Comissão Especial de Seleção e Acompanhamento será constituída por sete membros designados para um período de 2 (dois) anos, admitida a recondução, com a seguinte composição:
 
 I - 03 (três) representantes indicados pelo Prefeito Municipal, sendo:
 
@@ -62,9 +62,9 @@ c) 01 (um) servidor especializado em educação especial, que exerça atividade 
 
 Parágrafo unico. Para os portadores de deficiência mental, a indicação poderá ser feita por órgão municipal ou entidade que desenvolva efetivo trabalho e apoio aos deficientes.
 
-Art. 82• No ato da inscriçao o candidato declarará sua condição de portador de deficiência.
+Art. 8º• No ato da inscriçao o candidato declarará sua condição de portador de deficiência.
 
-Art. 92• As vagas reservadas aos portadores de deficiênci a que não venham a ser preenchidas, passam automaticamente a ser ocupadas pelos demais candidatos aprovados, conforme a ordem de classificação.
+Art. 9º• As vagas reservadas aos portadores de deficiênci a que não venham a ser preenchidas, passam automaticamente a ser ocupadas pelos demais candidatos aprovados, conforme a ordem de classificação.
 
 **Art. 10.** A deficiência física, mental, auditiva ou visual de que era portador o candidato, ao ingressar no serviço público municipal, não poderá ser invocada como causa para fins de aposentadoria.
 

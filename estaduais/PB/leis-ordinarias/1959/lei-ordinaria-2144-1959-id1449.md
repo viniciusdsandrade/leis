@@ -53,7 +53,7 @@ F. .-Jl/~ . i ,....23..
 
 juri8diç~O da com~rca de ~ianc6 en~uanto - 0 8.0 f Ô'I" criada a COiTI:trc~
 
-Art. 6Q - Fica criada Um2. Col etoria elc 4íà cl?sse e
+Art. 6º - Fica criada Um2. Col etoria elc 4íà cl?sse e
 
 criado~J o:.;: c é~r Bo8 üe ColBtor , 1:,~Hour ciro G .~ :·; CI'i Vila da T.íesma Co
 

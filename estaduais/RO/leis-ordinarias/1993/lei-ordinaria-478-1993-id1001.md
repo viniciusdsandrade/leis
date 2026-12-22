@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 478, de 25 de maio de 1993
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 GOVERNADORIA
 
 LEI NQ 478 DE 25 DE MAIO DE 1993
@@ -23,7 +25,7 @@ acordo do parcelamento do débito dos ór gãos que menciona, para com o Institu
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA, fa ço saber que a Assembléia Legislativa decreta e eu sanciono a seguinte Lei:
 
-Art. 1Q - Fica o Chefe do Poder Execu
+Art. 1º - Fica o Chefe do Poder Execu
 
 tivo autorizado a assinar, como intervèniente, termo de parce lamento/reparcelamento de débitos para com o Instituto Nacio nal do Seguro Social-INSS, do Instituto de Previdência dos Ser vidores Públicos do Estado de Rondônia-IPERON, Departamento Es\_ tadual de Trãnsito-DETRAN/RO, Centrais Elétricas de Rondônia S/A-CERON, Companhia Estadual de Armazéns Gerais " de Rondo nia-CAGERO, Companhia de Águas e Esgotos de Rondônia S/A-CAERD, Instituto de Pesos e Medidas de Rondônia-IPEM/RO, Empresa de Navegação de Rondônia S/A-ENARO, Companhia de Mineração de Ron dônia-CMR, Departamento de Estradas de Rodagem de Rondônia- -DER/RO e Polícia Militar de Rondônia-PM/RO, na forma da Lei Federal nS 8.620, de 05 de janeiro de 1993, oferecendo como garantia o valor do Fundo de Participação até o limite do dé bito que por ventura não for liquidado na data aprazada.
 
@@ -39,7 +41,7 @@ ai\*' w .
 
 GOVERNADORIA 02.
 
-Art. 3Q - Esta Lei entra em vigor na da ta de sua publicação,
+Art. 3º - Esta Lei entra em vigor na da ta de sua publicação,
 
 **Art. 4°** - Revogam-se as disposições em contrario.
 

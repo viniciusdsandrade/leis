@@ -33,7 +33,7 @@ O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e
 
 **Art. 2º** - A presente Lei será regulamentada no prazo de 60 (sessenta) dias, cabendo ao Departamento de Estradas de Rodagens (DER- PB) a fixação das dimensões do aviso referido no artigo anterior.
 
-**Art. 30** - Esta Lei entra e vigor na data de sua publicação.
+**Art. 3º** - Esta Lei entra e vigor na data de sua publicação.
 
 **Art. 4º** - Revogam-se as disposições em contrário.
 

@@ -29,11 +29,11 @@ O GOVERNADOR DO ESTADO DA PARAÍBA:
 
 Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 10** Ficam obrigadas as agências bancárias privadas e públicas na realização de todas suas operações e serviços a disponibilizar assentos para seus usuários que aguardam atendimento.
+**Art. 1º** Ficam obrigadas as agências bancárias privadas e públicas na realização de todas suas operações e serviços a disponibilizar assentos para seus usuários que aguardam atendimento.
 
 **Parágrafo único.** O número de assentos será proporcional ao tamanbo da metragem da agência bancária. não podendo ser inferior a 15 poltronas. reservando assentos preferenciais para idosos" pensionistas. gestantes e deficientes físicos.
 
-**Art. 20** a inobservância do disposto nesta Lei sujeitará o infrator as seguintes penalidades:
+**Art. 2º** a inobservância do disposto nesta Lei sujeitará o infrator as seguintes penalidades:
 
 I - advertência; TI - multa de 1.000 a 10.000 (UFIR's), dobrada em caso de reincidência; In - suspensão temporária.
 

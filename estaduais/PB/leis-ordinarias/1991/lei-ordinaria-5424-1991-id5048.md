@@ -25,7 +25,7 @@ O GOVEilNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta
 
 Art. lQ - Fica reconhecida de Utilidade Pública o CENTRO DA MULHER 8 DE MARÇO, com sede na cidade de João Pessoa.
 
-Art. 2Q - Esta Lei entra em vigor na data de sua publicação.
+Art. 2º - Esta Lei entra em vigor na data de sua publicação.
 
 Art. JQ - Revogam-se as disposições em contrário.
 

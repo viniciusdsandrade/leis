@@ -21,13 +21,13 @@ LEI N.° 4.806 de 19 85 Institui o Imposto sobre a Propriedade de Veícu los Aut
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 19** - Fica instituído o Imposto sobre a Proprie dade de Veículos Automotores, que tem como fato gerador a propriedade, o domínio útil ou a posse de veículo automotor registrado e licenciado no Estado.
+**Art. 1º** - Fica instituído o Imposto sobre a Proprie dade de Veículos Automotores, que tem como fato gerador a propriedade, o domínio útil ou a posse de veículo automotor registrado e licenciado no Estado.
 
-**Art. 29** - Contribuinte do imposto é o proprietário do veículo, o titular do seu domínio útil, ou o seu possuidor a qualquer
+**Art. 2º** - Contribuinte do imposto é o proprietário do veículo, o titular do seu domínio útil, ou o seu possuidor a qualquer
 
 título.
 
-**Art. 39** - As alíquotas do imposto são:
+**Art. 3º** - As alíquotas do imposto são:
 
 I - 78 (sete por cento) para os carros de passeio , inclusive de esporte e de corrida, bem como camionetas de uso misto e veículos utilitários;
 
@@ -35,7 +35,7 @@ II - 3% (três por cento) para os veículos mencionados no item I, detentores de
 
 III - 28 (dois por cento) para os demais veículos, in clusive motocicletas e ciclomotores.
 
-**Art. 49** - A base de cálculo do imposto tem como limi te máximo o valor venal do veículo.
+**Art. 4º** - A base de cálculo do imposto tem como limi te máximo o valor venal do veículo.
 
 PUBLICADO NO D. OFICIAL DESTA DATA Em 241 12 / 19.85 SECRETARIA DO GOVERNO
 
@@ -43,11 +43,11 @@ Fls. 02
 
 Parágrafo Único - Respeitado o limite previs to neste artigo, o Poder Executivo poderá fixar em tabelas, perio dicamente baixadas, o valor do imposto e o da base de cálculo, na forma que dispuser o Regulamento.
 
-**Art. 59** - 0 Poder Executivo poderá alterar os percentuais das Alíquotas e/ou valor da base do cálculo, mediante
+**Art. 5º** - 0 Poder Executivo poderá alterar os percentuais das Alíquotas e/ou valor da base do cálculo, mediante
 
 Lei aprovada pela Assembléia, visando acompanhar o tratamento uni forme do imposto a nível nacional ou a nível da região geo-econômi ca do País, em função de norma federal ou convênio.
 
-**Art. 69** - O imposto será cobrado anualmente, vedada a incidência de qualquer outro tributo sobre a circulação de veículos.
+**Art. 6º** - O imposto será cobrado anualmente, vedada a incidência de qualquer outro tributo sobre a circulação de veículos.
 
 **§ 19** - Para efeito de recolhimento do impos to o Regulamento estabelecerá local, prazo e forma de pagamento , inclusive seu parcelamento em até cinco quotas mensais, iguais e sucessivas.
 
@@ -57,9 +57,9 @@ Lei aprovada pela Assembléia, visando acompanhar o tratamento uni forme do impo
 
 **§ 49** - 0 pagamento do imposto relativo aos veículos de procedência estrangeira far-se-á por ocasião do seu desembaraço aduaneiro.
 
-**Art. 79** - No exercicio de 1986, o imposto se rá cobrado com base na tabela única de valores constantes do anexo a esta Lei.
+**Art. 7º** - No exercicio de 1986, o imposto se rá cobrado com base na tabela única de valores constantes do anexo a esta Lei.
 
-**Art. 88** - São isentos do pagamento do impos to:
+**Art. 8º** - São isentos do pagamento do impos to:
 
 a) A União, os Estados, os Municipios e res pectivas Autarquias, bem como as sociedades de economia mista ou empresas estatais, apenas enquanto subvencionadas pela União, pelo Estado, e Municípios;
 
@@ -79,7 +79,7 @@ g) os proprietários de ônibus, exclusivamente empregados em linhas de transpor
 
 Parágrafo Único - O Poder Executivo poderá estabelecer outras hipóteses de isenções, considerado o relevante interesse social, ou em razão de critério de uniformização da isen ção a nível nacional, previsto em Convênio firmado com as Unidades Federativas.
 
-**Art. 99** - Os contribuintes que não efetuarem o recolhimento do imposto nos prazos regulamentares, ficarão sujei tos à multa de 20% (vinte por cento) calculada sobre o valor do im posto, corrigido monetariamente. Paragrafo Onico - O disposto neste artigo não se aplica às multas ou sanções previstas no Regulamento do Código Nacional de Trânsito.
+**Art. 9º** - Os contribuintes que não efetuarem o recolhimento do imposto nos prazos regulamentares, ficarão sujei tos à multa de 20% (vinte por cento) calculada sobre o valor do im posto, corrigido monetariamente. Paragrafo Onico - O disposto neste artigo não se aplica às multas ou sanções previstas no Regulamento do Código Nacional de Trânsito.
 
 Fls. 04
 

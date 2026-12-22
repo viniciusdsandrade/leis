@@ -47,11 +47,11 @@ LEI N.° 4.033 , de 20 de dezembro de 19 78 Dispõe sobre a criação da Superin
 
 O GOVERNADOR DO ESTADO DA PARAIBA I Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 19** - Fica criada, sob a forma de órgão de regime especial, subordinada à Secretaria dos Transportes e Obras, a Su perintendência de Administração do Meio-Ambiente e dos Recursos Hídricos da Paraiba-SUDEMA/PB.
+**Art. 1º** - Fica criada, sob a forma de órgão de regime especial, subordinada à Secretaria dos Transportes e Obras, a Su perintendência de Administração do Meio-Ambiente e dos Recursos Hídricos da Paraiba-SUDEMA/PB.
 
-**Art. 29** - A SUDEMA/PB terã duração indeterminada, sede e foro na cidade de João Pessoa, Capital do Estado da Paraíba.
+**Art. 2º** - A SUDEMA/PB terã duração indeterminada, sede e foro na cidade de João Pessoa, Capital do Estado da Paraíba.
 
-**Art. 39** - À SUDEMA/PB compete:
+**Art. 3º** - À SUDEMA/PB compete:
 
 I - Propor ao Conselho de Desenvolvimento Econômico a política estadual de proteção ao Meio-Ambiente e controle da Po luição, em todas as suas formas, executando-a nos termos de sua apro vação;
 
@@ -81,9 +81,9 @@ XII - Participar da análise e aprovação de planos di retores de desenvolvimen
 
 XIII - Executar outras atividades correlatas ou que lhe sejam cometidas por organismos estaduais e/ou federais.
 
-**Art. 49** - A SUDEMA/PB, na qualidade de órgão de re gime especial, desfrutará de autonomia administrativa e financeira, nos termos do disposto no art. 98, Inciso IV, da Lei n° 3.936, de 22 de novembro de 1977. Paragrafo Único - A autonomia administrativa e financeira, referida no "caput" deste artigo, expressa-se na faculdade de contratar pessoal técnico-administrativo, para atividades tem porárias ou não, bem como manter contabilidade própria e custear a execução de programas por meio de recursos diretamente adquiridos ou de dotações que lhe sejam consignadas no orçamento do Estado.
+**Art. 4º** - A SUDEMA/PB, na qualidade de órgão de re gime especial, desfrutará de autonomia administrativa e financeira, nos termos do disposto no art. 98, Inciso IV, da Lei n° 3.936, de 22 de novembro de 1977. Paragrafo Único - A autonomia administrativa e financeira, referida no "caput" deste artigo, expressa-se na faculdade de contratar pessoal técnico-administrativo, para atividades tem porárias ou não, bem como manter contabilidade própria e custear a execução de programas por meio de recursos diretamente adquiridos ou de dotações que lhe sejam consignadas no orçamento do Estado.
 
-**Art. 59** - Constituem recursos da SUDEMA/PB: meto
+**Art. 5º** - Constituem recursos da SUDEMA/PB: meto
 
 3 °
 
@@ -101,15 +101,15 @@ VI - Recursos decorrentes de operações de crédito;
 
 VII - Recursos provenientes de acordos, convênios, con tratos e ajustes celebrados com entidades públicas e privadas.
 
-**Art. 69** - O Secretário dos Transportes e Obras re - presentara o Governador do Estado na celebração dos instrumentos pre vistos no inciso VII, do artigo anterior, devendo os planos e progra mas anuais de trabalho serem previamente aprovados pelo Conselho de Desenvolvimento Econômico.
+**Art. 6º** - O Secretário dos Transportes e Obras re - presentara o Governador do Estado na celebração dos instrumentos pre vistos no inciso VII, do artigo anterior, devendo os planos e progra mas anuais de trabalho serem previamente aprovados pelo Conselho de Desenvolvimento Econômico.
 
-**Art. 79** - Ficam criados na Secretaria dos Transportes e Obras e distribuídos à SUDEMA/PB, um cargo de Diretor Superintendente e outro de Diretor Técnico, símbolo DAS- 2 e DAS-3, respectivamente.
+**Art. 7º** - Ficam criados na Secretaria dos Transportes e Obras e distribuídos à SUDEMA/PB, um cargo de Diretor Superintendente e outro de Diretor Técnico, símbolo DAS- 2 e DAS-3, respectivamente.
 
 Parágrafo Único - Os cargos referidos neste artigo serão exercidos, preferencialmente, por Engenheiros Sanitaristas, no meados pelo Governador do Estado, por indicação do Secretário dos Transportes e Obras.
 
-**Art. 89** - O Pessoal Técnico e Administrativo da SUDEMA/PB serã regido pela Consolidação das Leis do Trabalho.
+**Art. 8º** - O Pessoal Técnico e Administrativo da SUDEMA/PB serã regido pela Consolidação das Leis do Trabalho.
 
-**Art. 99** - O Regulamento e a Estrutura Organizacional Básica da SUDEMA/PB serao baixados por Decreto do Chefe do Poder Executivo.
+**Art. 9º** - O Regulamento e a Estrutura Organizacional Básica da SUDEMA/PB serao baixados por Decreto do Chefe do Poder Executivo.
 
 **Art. 10** - A SUDEMA/PB e declarada de utilidade publica, gozará dos favores da desapropriação por utilidade pública na forma da legislação vigente e seus atos constitutivos e modificações, assim como seus bens, receitas, serviços, direitos e operações, serã isentos de quaisquer tributos estaduais.
 

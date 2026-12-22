@@ -25,7 +25,7 @@ DE Altera os Anexos I, III, IV e V, da Lei nº 76, de 03 de dezembro de 1985, mo
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA, fa ço saber que a Assembléia Legislativa decreta e eu sanciono a seguinte Lei:
 
-**Art. 19** - As unidades executivas cons tantes do $ 3º do Art. 13 da Lei nº 76, de 03 de dezembro de 1985, nos seus incisos I, II, III, passam a ter a seguinte com posição:
+**Art. 1º** - As unidades executivas cons tantes do $ 3º do Art. 13 da Lei nº 76, de 03 de dezembro de 1985, nos seus incisos I, II, III, passam a ter a seguinte com posição:
 
 I - ficam excluídas do inciso I a Divi são e Seções nele contidas que passarão a constituir-se na letra "c" do inciso III;
 
@@ -35,7 +35,7 @@ III - as letras "b" e "c" do inciso III passam a ser as letras "a' e "b" do mesm
 
 IV - ficam integralmente mantidos os in cisos IV e V.
 
-**Art. 29** - O Anexo I, - Atividades de Direção e Assessoramento Superior - da Lei nº 76, de 03 de de zembro de 1985, passa a vigorar, a partir de 19 de agosto de 1991, com redação do anexo que integra esta Lei.
+**Art. 2º** - O Anexo I, - Atividades de Direção e Assessoramento Superior - da Lei nº 76, de 03 de de zembro de 1985, passa a vigorar, a partir de 19 de agosto de 1991, com redação do anexo que integra esta Lei.
 
 **Art. 3º** - O Anexo V, - Tabela de Remu neração - partes I, II, III, IV e V da Lei nº 76, de 03 de de zembro de 1985, com redação dada pela Lei nº 280, de 30 de abril de 1990, passa a vigorar, a partir de 1º de agosto de 1991, com os valores expressos no anexo que integra esta lei.
 
@@ -43,13 +43,13 @@ GOVERNO DO ESTADO DE RONDÔNIA
 
 02.
 
-**Art. 49** - O Art. 2º da Lei nº 280, de 30 de abril de 1990 passa a vigorar, a partir de 1º de agos to de 1991, com a seguinte redação: "Art. 29 - O valor da referência MP-DAS-1, fixado no Anexo V, parte I - Tabela de Remuneração - parte I, Direção e Assessoramento Superiores será utilizado como Valor de Refência (VR), para a fixação dos coeficientes de Escalo namento Vertical e das Tabelas de Remuneração do Quadro Admi nistrativo".
+**Art. 4º** - O Art. 2º da Lei nº 280, de 30 de abril de 1990 passa a vigorar, a partir de 1º de agos to de 1991, com a seguinte redação: "Art. 29 - O valor da referência MP-DAS-1, fixado no Anexo V, parte I - Tabela de Remuneração - parte I, Direção e Assessoramento Superiores será utilizado como Valor de Refência (VR), para a fixação dos coeficientes de Escalo namento Vertical e das Tabelas de Remuneração do Quadro Admi nistrativo".
 
-**Art. 59** - Ficam criados e incorporados ao Anexo III - Grupo Ocupacional de Nível Intermediário - Có digo MP-NI-400, da Lei nº 76, de 03 de dezembro de 1985, com a redação dada pela Lei nº 280, de 30 de abril de 1990, os car gos constantes do anexo III, desta Lei.
+**Art. 5º** - Ficam criados e incorporados ao Anexo III - Grupo Ocupacional de Nível Intermediário - Có digo MP-NI-400, da Lei nº 76, de 03 de dezembro de 1985, com a redação dada pela Lei nº 280, de 30 de abril de 1990, os car gos constantes do anexo III, desta Lei.
 
-**Art. 69** - Ficam criados e incorporados ao Anexo IV - Grupo Ocupacional de Nível Auxiliar - código MP-NA-500, da Lei nº 76, de 03 de dezembro de 1985, com a re dação dada pela Lei nº 280, de 30 de abril de 1990, os cargos constantes do anexo IV, desta Lei.
+**Art. 6º** - Ficam criados e incorporados ao Anexo IV - Grupo Ocupacional de Nível Auxiliar - código MP-NA-500, da Lei nº 76, de 03 de dezembro de 1985, com a re dação dada pela Lei nº 280, de 30 de abril de 1990, os cargos constantes do anexo IV, desta Lei.
 
-**Art. 79** - Ficam revogadas, a partir de 10 de agosto de 1991, as gratificações, previstas no Anexo V, parte VI, da Lei nº 76, de 03 de dezembro de 1985, com a reda ção dada pela Lei nº 280, de 30 de abril de 1990, a saber:
+**Art. 7º** - Ficam revogadas, a partir de 10 de agosto de 1991, as gratificações, previstas no Anexo V, parte VI, da Lei nº 76, de 03 de dezembro de 1985, com a reda ção dada pela Lei nº 280, de 30 de abril de 1990, a saber:
 
 a) Nível Superior, no valor de 20%;
 
@@ -57,9 +57,9 @@ b) Nível Médio, no valor de 30%;
 
 c) Compensatório, no valor de 40 a 80%.
 
-**Art. 89** - As despesas decorrentes da execução desta Lei, correrão à conta das dotações orçamentá rias próprias, suplementadas, se necessário.
+**Art. 8º** - As despesas decorrentes da execução desta Lei, correrão à conta das dotações orçamentá rias próprias, suplementadas, se necessário.
 
-**Art. 99** - Esta Lei entra em vigor na data de sua publicação, retroagindo seus efeitos financeiros a 1º de agosto de 1991.
+**Art. 9º** - Esta Lei entra em vigor na data de sua publicação, retroagindo seus efeitos financeiros a 1º de agosto de 1991.
 
 GOVERNO DO ESTADO DE RONDÔNIA
 

@@ -27,10 +27,10 @@ O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e
 
 PUBLICADO NO D. OFICIAL DESTA DATA EM 201 08/1987 SECRETARIA DO GOVERNO
 
-**Art. 38** - Os recursos para cobertura do Crédito Suplementar autorizado nesta Lei serão definidos nos respectivos
+**Art. 3º** - Os recursos para cobertura do Crédito Suplementar autorizado nesta Lei serão definidos nos respectivos
 
 decretos de abertura, de acordo com o art. 43, da Lei Federal n° 4.320, de 17 de março de 1964, e 108, da Lei Estadual n° 3.654, de 10 de fevereiro de 1971.
 
-**Art. 49** - Fica o Poder Executivo autorizado a efetuar o pagamento, com os recursos oriundos do Crédito Suplementar de que trata esta Lei, dos serviços prestados a partir de 19 de janeiro de 1987.
+**Art. 4º** - Fica o Poder Executivo autorizado a efetuar o pagamento, com os recursos oriundos do Crédito Suplementar de que trata esta Lei, dos serviços prestados a partir de 19 de janeiro de 1987.
 
-**Art. 59** - Esta Lei entra em vigor na data de sua publicação, revogadas as disposições em contrário. PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 19 de agosto de 1987; 999 da Proclamação da República. TARCISIO DE MIRANDA BURITY GOVERNADOR Geraldo Medeiros Secretário das Finanças Manoel Sales Sobrinho Secretário da Administração Francisco de Paula Barreto Filho Secretário do planejamento e Coord. Geral Luciano Mariz Maia Secretário do Governo
+**Art. 5º** - Esta Lei entra em vigor na data de sua publicação, revogadas as disposições em contrário. PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 19 de agosto de 1987; 999 da Proclamação da República. TARCISIO DE MIRANDA BURITY GOVERNADOR Geraldo Medeiros Secretário das Finanças Manoel Sales Sobrinho Secretário da Administração Francisco de Paula Barreto Filho Secretário do planejamento e Coord. Geral Luciano Mariz Maia Secretário do Governo

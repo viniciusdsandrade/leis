@@ -25,9 +25,9 @@ O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta 
 
 Art. lQ - Fica Reconhecido de Utilidade Pública o SINDI CATO DOS POLICIAIS CIVIS DO ESTADO DA PARAIBA-SINPCEP-PB, com sede na cidade de João Pessoa, Estado da Paraíba.
 
-Art. 2Q - Esta Lei entra em vigor na data de sua publicação.
+Art. 2º - Esta Lei entra em vigor na data de sua publicação.
 
-Art. 3Q - Revogam-se as disposições em contrário.
+Art. 3º - Revogam-se as disposições em contrário.
 
 PALÃCIO DO GOVERNO DO ESTADO DA PARAIBA, em João Pessoa, 29 de novembro de 1990; 102Q da Proclamação da República.
 

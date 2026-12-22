@@ -45,7 +45,7 @@ CAPÍTULO! DO PROVIMENTO
 
 ##### SEÇÃO I DISPOSIÇÕES GERAIS
 
-**Art. 50** - São requisitos básicos para investidura em cargo público:
+**Art. 5º** - São requisitos básicos para investidura em cargo público:
 
 I - a nacionalidade brasileira, salvo exceções previstas em lei;
 
@@ -83,7 +83,7 @@ VII - recondução.
 
 ##### SEÇÃO II DA NOMEAÇÃO
 
-**Art. 90** - A nomeação far-se-~: Q.
+**Art. 9º** - A nomeação far-se-~: Q.
 
 I - em caráter efetivo, quando se destinar ao provimento de cargos efetivos, isolados ou de carreira;
 

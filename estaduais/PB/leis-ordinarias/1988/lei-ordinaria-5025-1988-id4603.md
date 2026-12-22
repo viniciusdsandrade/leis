@@ -21,8 +21,8 @@ LEI N. 5.025 Reconhece de Utilidade Pública a Asso ciação Comunitária Nossa 
 
 O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei;
 
-**Art. 19** - Fica reconhecida de Utilidade Pública a Associa ção Comunitária Nossa Senhora do Perpétuo do Socorro, localizada na cida de de Uiraúna Estado da Paraiba.
+**Art. 1º** - Fica reconhecida de Utilidade Pública a Associa ção Comunitária Nossa Senhora do Perpétuo do Socorro, localizada na cida de de Uiraúna Estado da Paraiba.
 
-**Art. 28** - Esta Lei entra em vigor na data de sua publicação, revogada as disposições em contrario. PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 25 de abril de 1988; 1000 da Proclamação da República. TARCISIO DE MIRANDA BURITY GOVERNADOR Waldy na dos Santos Lima Secretário da Justiça
+**Art. 2º** - Esta Lei entra em vigor na data de sua publicação, revogada as disposições em contrario. PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 25 de abril de 1988; 1000 da Proclamação da República. TARCISIO DE MIRANDA BURITY GOVERNADOR Waldy na dos Santos Lima Secretário da Justiça
 
 PUBLICADO NO D. OFICIAL DESTA DATA Em 27/ 04 / 1988 GABIN. AL DO GOVERNADOR

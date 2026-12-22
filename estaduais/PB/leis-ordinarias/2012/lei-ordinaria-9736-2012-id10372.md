@@ -23,11 +23,11 @@ Determina que as Escolas Públicas, instalem carteiras escolares adaptadas para 
 
 O PRESIDENTE DA ASSEMBLÉIA LEGISLATIVA DO ESTADO DA PARAÍBA Faz saber que a Assembléia Legislativa decreta, e eu, em razão da sanção tácita, nos termos do § 3° c/c o § 7° do art. 65, da Constituição Estadual, Promulgo a seguinte Lei:
 
-**Art. 10** Fica determinado que as escolas públicas estaduais, no âmbito do Estado da Paraíba, deverão disponibilizar em suas dependências; carteiras escolares adaptadas para alunos portadores de necessidades especiais, que necessitem do equipamento adaptado para viabilizar as atividades escolares no âmbito escolar para melhor aprendizado.
+**Art. 1º** Fica determinado que as escolas públicas estaduais, no âmbito do Estado da Paraíba, deverão disponibilizar em suas dependências; carteiras escolares adaptadas para alunos portadores de necessidades especiais, que necessitem do equipamento adaptado para viabilizar as atividades escolares no âmbito escolar para melhor aprendizado.
 
 **Parágrafo único.** Este projeto objetiva atender os educandos portadores de necessidades especiais matriculados na rede pública estadual.
 
-**Art. 20** Os responsáveis terão o prazo de 180 (cento e oitenta) dias a partir da data de publicação para cumprirem o que determina o art. )0.
+**Art. 2º** Os responsáveis terão o prazo de 180 (cento e oitenta) dias a partir da data de publicação para cumprirem o que determina o art. )0.
 
 **Art. 3°** O Poder Executivo regulamentará a presente Lei, designando órgão responsável pela fiscalização e aplicação da penalidade caso ocorra o descumprimento dessa Lei~
 

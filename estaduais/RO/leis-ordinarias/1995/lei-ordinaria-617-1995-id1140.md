@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 617, de 08 de agosto de 1995
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 •-
 
 GOVERNO DO ESTADO DE RONDÔNIA
@@ -23,13 +25,13 @@ Autoriza a contratação emergen ciai de profissionais de níveis superior e mé
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA, faço saber que a Assembléia Legislativa decreta e eu sanciono a seguinte Lei:
 
-Art. 1Q - O Poder Executivo fica autori
+Art. 1º - O Poder Executivo fica autori
 
 zado a contratar, a partir de 1° de abril de 1995, através da Secretaria de Estado da Saúde, do Hospital e Pronto Socor ro João Paulo II, do Hospital de Base Dr. Ary Pinheiro e da Fundação de Hematologia e Hemoterapia de Rondônia - HEMERON, o relacionado ao anexo único desta Lei, num total de 644 (seiscentos e quarenta e quatro) profissionais de nível supe rior, para a área de saúde e 365 (trezentos e sessenta e cin co) profissionais de nível médio e auxiliares para a área de enfermagem.
 
 **Art. 2°** - Os contratos reger-se-ão pela Consolidação das Leis do Trabalho - CLT e serão firmados por prazo determinado, até 31 de dezembro de 1995, para atender a necessidade inadiável e temporária de excepcional interes^ se público.
 
-**Art. 38** - As contratações serão precedi, das de publicação, convocando os interessados para habilita ção, em conformidade com as qualificações necessárias para a ocupação de cada emprego, ã semelhança das qualificações im postas aos servidores públicos.
+**Art. 3º** - As contratações serão precedi, das de publicação, convocando os interessados para habilita ção, em conformidade com as qualificações necessárias para a ocupação de cada emprego, ã semelhança das qualificações im postas aos servidores públicos.
 
 **Art. 4°** - As contratações deverão ser pu blicadas, constando das mesmas, as condições, o local e o pe ríodo de exercício dos contratos, com referência a esta Lej^ f
 
@@ -39,21 +41,21 @@ zado a contratar, a partir de 1° de abril de 1995, através da Secretaria de Es
 
 GOVERNO DO ESTADO DE RONDÔNIA
 
-Art. 5Q - O vencimento será o mesmo fixa.
+Art. 5º - O vencimento será o mesmo fixa.
 
 do para os servidores estatutários, acrescidos das gratifica ções e adicionais da função, conferidos aos demais profissio nais médicos e proporcional a carga horária executada.
 
 **Parágrafo único** - O reajuste do vencimen to dos empregados temporários, obedecerá aos mesmos índicese ocorrerá na mesma data do concedido aos funcionários do Qua dro Permanente de Pessoal Civil do Estado.
 
-Art. 6Q - Os empregados temporários, por força do vínculo com a Administração Pública, estão sujeitos âs normas concernentes aos deveres, proibições e regime de responsabilidade, bem como âs penalidades prescritas para o Funcionário Público Civil do Estado.
+Art. 6º - Os empregados temporários, por força do vínculo com a Administração Pública, estão sujeitos âs normas concernentes aos deveres, proibições e regime de responsabilidade, bem como âs penalidades prescritas para o Funcionário Público Civil do Estado.
 
-**Art. 70** - É vedada a movimentação e o des\_ vio de função dos contratados.
+**Art. 7º** - É vedada a movimentação e o des\_ vio de função dos contratados.
 
-Art. 8Q - 0 Poder Executivo abrirá Con
+Art. 8º - 0 Poder Executivo abrirá Con
 
 curso Público de Provas, ou de Provas e Títulos, para suprir as vagas no Sistema Estadual de Saúde, no decorrer do ano de 1995.
 
-Art. 9Q - As despesas com execução desta Lei, correrão â conta das dotações orçamentárias próprias.
+Art. 9º - As despesas com execução desta Lei, correrão â conta das dotações orçamentárias próprias.
 
 **Art. 10** - Esta Lei entra em vigor na da ta de sua publicação.
 

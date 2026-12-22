@@ -21,6 +21,6 @@ LEI NA 1.528, DE 5 DE SETEMBRO DE 1956 Abre crédito especial para fins que espe
 
 O Presidente da Assembléia faz saber que o Poder la - gislativo do Estado decreta e promulga a seguinte Lei:
 
-**Art. 18** - Fica aberto o crédito especial de @ •\*•••• 6.000,00 (seis nil cruzeiros) para atender ao pagamento do aumento da subvenção concedido à Assistência Social dos Trabalhador es Sindicalizados da Paraíba, pela Le1 n° 1.405, de 26 de Derembrode 1955•
+**Art. 1º** - Fica aberto o crédito especial de @ •\*•••• 6.000,00 (seis nil cruzeiros) para atender ao pagamento do aumento da subvenção concedido à Assistência Social dos Trabalhador es Sindicalizados da Paraíba, pela Le1 n° 1.405, de 26 de Derembrode 1955•
 
-**Art. 28** - A presente Lei entrara em vigor a partirde sua publicação, revogadas as disposições en contrário. Paço da Assembléia Legislativa do Estado da Paraiba, 5 do setembro de 1956. pronto, le PRESIDENTE L\* SECRETÁRI 28 SECRETÁRIO
+**Art. 2º** - A presente Lei entrara em vigor a partirde sua publicação, revogadas as disposições en contrário. Paço da Assembléia Legislativa do Estado da Paraiba, 5 do setembro de 1956. pronto, le PRESIDENTE L\* SECRETÁRI 28 SECRETÁRIO

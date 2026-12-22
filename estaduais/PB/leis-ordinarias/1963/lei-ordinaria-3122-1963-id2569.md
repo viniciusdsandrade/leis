@@ -21,10 +21,10 @@ LEI N.° 3.122 , de 12 de dezembro de 19 63 Autoriza o Govêrno do Estado a doar
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei :
 
-**Art. 18** - Fica autorizado o Poder Executivo a doar ao "Ideal Clube, de Souza, destinada à construção de sua sede própria, uma área de 4.900mº (quatro mil e novecentos netros qua arados), com as dimensões de 70 x 70m, situada na avenida Fran - cisco Almeida de Figueiredo, naquela cidade.
+**Art. 1º** - Fica autorizado o Poder Executivo a doar ao "Ideal Clube, de Souza, destinada à construção de sua sede própria, uma área de 4.900mº (quatro mil e novecentos netros qua arados), com as dimensões de 70 x 70m, situada na avenida Fran - cisco Almeida de Figueiredo, naquela cidade.
 
-**Art. 29** - A área de que trata o artigo precedente reverterá, automaticamente, ao patrimônio do Estado, se, no prazo de dois (2) anos, não for iniciada, pela entidade beneficiada, a construção da mencionada sede.
+**Art. 2º** - A área de que trata o artigo precedente reverterá, automaticamente, ao patrimônio do Estado, se, no prazo de dois (2) anos, não for iniciada, pela entidade beneficiada, a construção da mencionada sede.
 
-**Art. 32** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 12 de dezembro de 1963; 750 da Proclamação de República.
+**Art. 3º** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 12 de dezembro de 1963; 750 da Proclamação de República.
 
 OFCIAL 11263.

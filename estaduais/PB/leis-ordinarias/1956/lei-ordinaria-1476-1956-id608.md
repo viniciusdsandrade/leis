@@ -21,13 +21,13 @@ LEI N. 1.476, de 13 de de 19 56 abril Reconhece de utilidade pública a Liga Par
 
 O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 19** - Fica reconhecida de ut1l1dade publ1 ca a Liga Paraibana Contra a Tuberculose.
+**Art. 1º** - Fica reconhecida de ut1l1dade publ1 ca a Liga Paraibana Contra a Tuberculose.
 
 **Art. 2°** - VETADO.
 
 **Art. 3°** - VETADO.
 
-**Art. 48** - Revogam-se as disposições em contrá rio. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 13 de abr11 de 1956, 682 da Proclamação da Repú - blica. Hario Midrica asi anata VETO PARCIAL A previsão orçamentária para o corrente exercício assinala un deficit previsto bastante elevado, circuns - tância que justifica a prudência nos gastos a fim de evitar malores sacrifícios para o Tesouro. O Govêrno vem empenhado ny ma política de absoluta compressão de despesas, tendo vetado pro
+**Art. 4º** - Revogam-se as disposições em contrá rio. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 13 de abr11 de 1956, 682 da Proclamação da Repú - blica. Hario Midrica asi anata VETO PARCIAL A previsão orçamentária para o corrente exercício assinala un deficit previsto bastante elevado, circuns - tância que justifica a prudência nos gastos a fim de evitar malores sacrifícios para o Tesouro. O Govêrno vem empenhado ny ma política de absoluta compressão de despesas, tendo vetado pro
 
 PUBLICADA NO DIARIO OFICIAL DE ABRIL CORRENTE GABINETE CIVIL DO BOVERNADOR, 17-ABRIL-1956 SECRETARIO DO GOVIRNO
 

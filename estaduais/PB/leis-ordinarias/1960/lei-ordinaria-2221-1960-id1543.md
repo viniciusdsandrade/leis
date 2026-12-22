@@ -21,7 +21,7 @@ LEI N.2.221 de 4 de Março de 19 60 Autorina o Poder pec ti vo a conceder auxíl
 
 O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta e eu sancio no a seguinte Hei:
 
-**Art. 19** - Fica o Poder Executivo autorizado a conceder um auxílio até a importância de C$ 100.000,00 (ccm mil cruzeiros) ao Extemato "pitáclo Pescoa", desta Capital, para ampliação das suas instalações.
+**Art. 1º** - Fica o Poder Executivo autorizado a conceder um auxílio até a importância de C$ 100.000,00 (ccm mil cruzeiros) ao Extemato "pitáclo Pescoa", desta Capital, para ampliação das suas instalações.
 
 **Art. 2º** - É o Chefe do Govêrno igualmente autorizado a abrir, com vigência en dois (2) exercícios, o crédito especial a té a quantia estipulada no artigo anterior, para atender à despe sa com a execução da presente Lei.
 

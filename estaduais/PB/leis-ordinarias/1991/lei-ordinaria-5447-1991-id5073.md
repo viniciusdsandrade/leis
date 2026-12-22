@@ -25,11 +25,11 @@ O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta 
 
 Art. lQ - Os artigos SQ, caput e inciso I, 9Q, caput, e 10, da Lei nQ 5.347, de 28 de dezembro de 1990, passam a ter a seguinte redação:
 
-Art. 5Q - Durante a execuçao orçamentária, fica o Poder Executivo autorizado a:
+Art. 5º - Durante a execuçao orçamentária, fica o Poder Executivo autorizado a:
 
 I - abrir créditos suplementares, com a finalidade de atender insuficiências nas dotações orçamentárias, até o limite de 20% (vinte por cento) do valor do Orçamento em Unidade de Referência Orçamentária-URO, mediante a utilização dos recursos indicados no Parágrafo lQ,do art. 43, da Lei Federal nQ 4.320/64, combinado com o Parágrafo lQ,do art. 107 e Parágrafo 2Q, do art. 108, da Lei Estadual nQ 3.654/71.
 
-Art. 9Q - Em cumprimento ao disposto no art. 3Q da
+Art. 9º - Em cumprimento ao disposto no art. 3Q da
 
 Lei nQ 5.313, de 17 de dezembro de 1990, o Orçamento será corrigido, mediante a aplicação da Unidade de Referência Orçamentária-URO.
 

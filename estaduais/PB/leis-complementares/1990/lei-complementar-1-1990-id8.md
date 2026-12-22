@@ -93,7 +93,7 @@ IV - a data de instalação.
 
 Art. ao - Na toponímia do Município é vedada a repetição de nomes já existentes no Pais, bem como, a de- siqnacão de datas, nomes de pessoas vivas e o emprego de denominacão com mais de três palavras, excluídas as partículas qramaticais, dando-se preferência, quando obedecidos estes requisitos, ao nome do povoado que lhe servirá de sede.
 
-Art. 9Q - O novo Município indenizará o ou os de oriqem da parte das dívidas vincendas após a sua instalação, contraídas para execução de obras e serviços que tenham beneficiado exclusivamente seu território.
+Art. 9º - O novo Município indenizará o ou os de oriqem da parte das dívidas vincendas após a sua instalação, contraídas para execução de obras e serviços que tenham beneficiado exclusivamente seu território.
 
 **Art. 10** - Os bens públicos municipais situados no território do novo Município farão parte de seu patrimônio, a partir da instalação.
 

@@ -21,9 +21,9 @@ LEI N.° 4.451 de 19 82 Cria a Semana de Proteção aos Animais.
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 19** - Fica criada a Semana de Proteção aos Ani mais a ser comemorada, todo ano, de 28 de setembro a 04 de outubro.
+**Art. 1º** - Fica criada a Semana de Proteção aos Ani mais a ser comemorada, todo ano, de 28 de setembro a 04 de outubro.
 
-**Art. 22** - Durante toda a Semana, nas Escolas Istadu ais, haverá comemorações alusivas ao fato e divulgação do Decreto Fede ral nº 24.645, de 10.08.1934 e da Lei Federal nº 5.197, de Proteção Fauna.
+**Art. 2º** - Durante toda a Semana, nas Escolas Istadu ais, haverá comemorações alusivas ao fato e divulgação do Decreto Fede ral nº 24.645, de 10.08.1934 e da Lei Federal nº 5.197, de Proteção Fauna.
 
 **Art. 3º** - Revogadas as disposições em contrário esta
 

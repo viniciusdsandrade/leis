@@ -21,7 +21,7 @@ LEI COMPLEMENTAR Nº 09 /91 DÁ NOVA REDAÇÃO AO ART. 89 DA LEI COM CLEMENTAR N
 
 O GOVERNADOR DO ESTADO DE ALAGOAS Faço saber que o Poder Legislativo decreta e eu promulgo a seguinte LEI COMPLEMENTAR:
 
-**Art. 18** O Art. 89 da Lei Complementar n° 01, de 27 de março de 1 990, passa a viger com a seguinte redação: "Art. 89 Vigorará no novo Município, até venera este a contar com legislação própria, aquelas imperante no Município de origem.
+**Art. 1º** O Art. 89 da Lei Complementar n° 01, de 27 de março de 1 990, passa a viger com a seguinte redação: "Art. 89 Vigorará no novo Município, até venera este a contar com legislação própria, aquelas imperante no Município de origem.
 
 **§ 19** Na hipótese de Administração Municipal ' provisória, na conformidade da regra do Art. 59, ob servar-se-ao, durante a sua permanência, as regrasi a saber:
 
@@ -43,4 +43,4 @@ qualtrata o Art. 93 da Constituição Esta
 
 **§ 29** O Administrador Municipal, até submeterá, (quinze) dias antes de cada trimestre, ao Governador do Estado, o Plano de Aplicação dos recursos financeiros arrecadados pelo Município' ou a ele creditados, a ser cumprido no período. 9 39 A prestaçao de contas relativa a cada rimestre sera apresentada ao Governador do Esta do, bem assim ao Tribunal de Contas do Estado de 30 (trinta) dias, con lagoas, dentro do prazo de tados do termo final do periodo correspondente"
 
-**Art. 29** Esta Lei Complementar entrará em vigor' na data de sua publicação, revogadas as disposições em contrá rio. PALÁCIO MARECHAL FLORIANO, em Maceió, 18 de DE - ZEMBRO de 1 991, 1039 da República. caldo pela GERALDO BULHOES 19.0. Carlos Barros Méro / Rca
+**Art. 2º** Esta Lei Complementar entrará em vigor' na data de sua publicação, revogadas as disposições em contrá rio. PALÁCIO MARECHAL FLORIANO, em Maceió, 18 de DE - ZEMBRO de 1 991, 1039 da República. caldo pela GERALDO BULHOES 19.0. Carlos Barros Méro / Rca

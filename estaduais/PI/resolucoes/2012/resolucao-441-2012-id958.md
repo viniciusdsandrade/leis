@@ -13,6 +13,8 @@ baixado_em: 2026-10-15
 ---
 # Resolução nº 441, de 09 de abril de 2012
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 ESTADO DO ruot ASSEMBLEJA LEGlSLAT1VA
 
 RESOLUf;AO N° 441, DE 9 DE ABRIL DE 2012
@@ -23,9 +25,9 @@ o PRE IDE TE DA A EMBLElA LEGI LATIVA DO ESTADO DO PIA I, Fa~o saber que a Assem
 
 RESOLU<;AO
 
-**Art. 10** Fica autorizado 0 Governador do Estado do Piaui, cidadao WIL 0 IE MARTI ..a se ausentar do Pais no periodo de 9 a 13 de abril de 2012, em viagcm oficial ao exterior. espeeificamente it cidade de Washington. nos Estados Unidos da America.
+**Art. 1º** Fica autorizado 0 Governador do Estado do Piaui, cidadao WIL 0 IE MARTI ..a se ausentar do Pais no periodo de 9 a 13 de abril de 2012, em viagcm oficial ao exterior. espeeificamente it cidade de Washington. nos Estados Unidos da America.
 
-**Art. 20** Esta Re olucao entra em vigor na data de sua publicacao.
+**Art. 2º** Esta Re olucao entra em vigor na data de sua publicacao.
 
 PALACIO PETRO 10 PORTELLA. em Teresina (Pl). 9 de abril de 2012.
 

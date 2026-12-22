@@ -25,7 +25,7 @@ O GOVERNADOR DO ESTADO DA PARA1BA: Faço saber que o Poder Legislativo decreta e
 
 Art. lQ - Fica reconhecida de Utilidade Pública a Sociedade Assistencial "Maria Eunice" - SOAME, com sede e foro na cidade de Dona Inês, Estado da Paraíba.
 
-Art. 2Q - Esta Lei entrará em vigor na data da sua publicação, revogadas as disposições em contrário.
+Art. 2º - Esta Lei entrará em vigor na data da sua publicação, revogadas as disposições em contrário.
 
 PALÃCIO DO GOVERNO DO ESTADO DA PARA!BA, em João Pes soa, 22 de dezembro de 1992; 104Q da Proclamação da República.
 

@@ -21,6 +21,6 @@ LEI N° 1.522, DE 5 DE SETEMBRO DE 1956.
 
 O Presidente da Asseubléia faz saber que o Poder Legia lativo do Estado decreta e promulga a seguinte Lei:
 
-**Art. 10** - Fica considerado como de serviço público prog tado ao Estado, o periodo compreendido entre 10 de Fevereiro 1938 a 30 de Novembro de 1942, em que Maria José de Azevêdo Ribeiro exerceu as funções de professora do Jardim da Infância, da Escola M Senhora de Lourdes, desta Capital, mantida pela referida paróquia e subvencionada pelo Estado.
+**Art. 1º** - Fica considerado como de serviço público prog tado ao Estado, o periodo compreendido entre 10 de Fevereiro 1938 a 30 de Novembro de 1942, em que Maria José de Azevêdo Ribeiro exerceu as funções de professora do Jardim da Infância, da Escola M Senhora de Lourdes, desta Capital, mantida pela referida paróquia e subvencionada pelo Estado.
 
-**Art. 28** - Esta Lei entrará en vigor na data de sua pu - blicação, revogadas as disposições em contrário. Paço da Assembléia Logislativa do Estado da Paraíba, 5 de Setembro de 1956. PRESIDENTE • SECRETARI durand tunis 20 SECRETÁRIO
+**Art. 2º** - Esta Lei entrará en vigor na data de sua pu - blicação, revogadas as disposições em contrário. Paço da Assembléia Logislativa do Estado da Paraíba, 5 de Setembro de 1956. PRESIDENTE • SECRETARI durand tunis 20 SECRETÁRIO

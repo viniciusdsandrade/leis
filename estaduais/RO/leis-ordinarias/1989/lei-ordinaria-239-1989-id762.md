@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 239, de 10 de outubro de 1989
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 WM— '- 3
 
 T
@@ -29,13 +31,13 @@ Faço saber que a Assembléia Legislativa do Estado de Rondônia manteve, e eu, 
 
 **Art. 1°** - Fica concedido ao Pessoal do Po der Judiciário do Estado de Rondônia um reajuste salarial de 50% (cinqüenta por cento), sobre o vencimento básico, a partir de 1Q de agosto de 1989, e outro, de 50% (cinqüenta por cento), a partir de 10 de outubro de 1989.
 
-**Art. 20** - Os vencimentos básicos dos Car gos em Comissão de Direção e Assessoramento Superior - DAS e a gratificação de Direção de Assistência Intermediária DAI, são os constantes do Anexo I.
+**Art. 2º** - Os vencimentos básicos dos Car gos em Comissão de Direção e Assessoramento Superior - DAS e a gratificação de Direção de Assistência Intermediária DAI, são os constantes do Anexo I.
 
-**Art. 30** - As despesas necessárias ao cura primento desta Lei correrão ã conta das dotações orçamenta rias consignadas em favor do Poder Judiciário do Estado, su plementadas, se necessário.
+**Art. 3º** - As despesas necessárias ao cura primento desta Lei correrão ã conta das dotações orçamenta rias consignadas em favor do Poder Judiciário do Estado, su plementadas, se necessário.
 
-**Art. 40** - Esta Lei entra em vigor na data de sua publicação,
+**Art. 4º** - Esta Lei entra em vigor na data de sua publicação,
 
-**Art. 50** - Revogam-se as disposições em con trãrio.
+**Art. 5º** - Revogam-se as disposições em con trãrio.
 
 ASSEMBLÉIA LEGISLATIVA, 10 de outubro 19 89 •\_ ••• .-
 

@@ -25,11 +25,11 @@ Reconhece de Utilidade Pública a Associação de Moradores e Trabalhadores de M
 
 O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legi s 1ativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 10** - Fica reconhecida de Utilidade Pública a Associação de Moradores e Trabalhadores de Massaranduba "Amélia Machado da Nóbrega", com sede e foro na cidade de Massaranduba.
+**Art. 1º** - Fica reconhecida de Utilidade Pública a Associação de Moradores e Trabalhadores de Massaranduba "Amélia Machado da Nóbrega", com sede e foro na cidade de Massaranduba.
 
-**Art. 20** - Revogam-se as disposições em contrário.
+**Art. 2º** - Revogam-se as disposições em contrário.
 
-**Art. 30** - Esta Lei entra em vigor na data de sua publicação.
+**Art. 3º** - Esta Lei entra em vigor na data de sua publicação.
 
 PALÃCIO DO GOVERNO DO ESTADO DA PARA!BA, em João Pes soa, 26 de dezembro de 19911 1030 da Proclamação da República.
 

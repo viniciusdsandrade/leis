@@ -23,6 +23,6 @@ O GOVERNADOR DO ESTADO DA PARAIBA! Faço saber qua o Poder Legislativo decreta e
 
 **Art. 1º** - Fica o Govêrno do Estado autorizado a abrir, no corrente exercício, um crédito especial até a importância de C 3.000.000,00 (três milhões de cruzeiros) para a construção dos prédios para a Cadeia Pública e a Coletoria Estadual do Município de Queimadas.
 
-**Art. 22** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João da República. Pessoa, 25 de junho de 1962; 748 da Proclamaçao cond FAR
+**Art. 2º** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João da República. Pessoa, 25 de junho de 1962; 748 da Proclamaçao cond FAR
 
 PUBLICADO NO D. CARIAL DESTA DATA Em 271\_ 6 / 1962

@@ -21,15 +21,15 @@ LEI N.° 4.808 , de 03 de de 1986 janeiro Dispõe sobre a integração do menor 
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 19** - A presente Lei tem por objetivo a inte gração do menor de 18 anos, carente e/ou abandonado no mercado de traba lho do Estado da Paraíba.
+**Art. 1º** - A presente Lei tem por objetivo a inte gração do menor de 18 anos, carente e/ou abandonado no mercado de traba lho do Estado da Paraíba.
 
-**Art. 29** - A contratação de locação de serviços de verá ser feita por órgão da administração indireta do Poder Executivo e por empresas privadas, instaladas ou que vierem a se instalar em Distri to Industrial do Estado da Paraíba, que recebam Incentivos Fiscais, con cedidos pelo Governo do Estado.
+**Art. 2º** - A contratação de locação de serviços de verá ser feita por órgão da administração indireta do Poder Executivo e por empresas privadas, instaladas ou que vierem a se instalar em Distri to Industrial do Estado da Paraíba, que recebam Incentivos Fiscais, con cedidos pelo Governo do Estado.
 
-**Art. 39** - A locação será feita com a Fundação Es tadual do Bem Estar do Menor "Alice de Almeida" - FEBEMAA, através de convênio, nos termos do Código de Menores e na forma prevista pela Con solidação das Leis do Trabalho - CLT.
+**Art. 3º** - A locação será feita com a Fundação Es tadual do Bem Estar do Menor "Alice de Almeida" - FEBEMAA, através de convênio, nos termos do Código de Menores e na forma prevista pela Con solidação das Leis do Trabalho - CLT.
 
 Parágrafo Único - Somente o menor carente e/ou abandonado, entre doze (12) e dezoito (18) anos, matriculado e que este ja frequetando escola da Rede Estadual Pública e Privada, e que seja as sistido pela Fundação Estadual do Bem Estar do Menor "Alice de Almeida" - FEBEMAA, poderá ser contratado para a locação de serviços.
 
-**Art. 49** - A Fundação Estadual do Bem Estar do Me nor "Alice de Almeida - FEBEMAA, figurará como interveniente nos contra tos de locação de serviços, cabendo-lhe ainda:
+**Art. 4º** - A Fundação Estadual do Bem Estar do Me nor "Alice de Almeida - FEBEMAA, figurará como interveniente nos contra tos de locação de serviços, cabendo-lhe ainda:
 
 PUBLICADO NO D. OFICIAL DESTA DATA im 04/ 01 / 1986 SECRETARIA DO GOVERNO
 
@@ -43,14 +43,14 @@ III - Fixar a jornada de trabalho, com obser vância da Consolidação das Leis 
 
 IV - Obedecer a critérios de recrutamento e seleção, tendo em vista a idade, compor tamento, capacidade e vocação do menor carente e/ou abandonado.
 
-**Art. 59** - Não é permitido, nos contratos de locação a que se refere esta Lei, Cláusulas que de qualquer forma vincule o menor a órgão da Administração Indireta do Estado ou empresa privada.
+**Art. 5º** - Não é permitido, nos contratos de locação a que se refere esta Lei, Cláusulas que de qualquer forma vincule o menor a órgão da Administração Indireta do Estado ou empresa privada.
 
-**Art. 69** - A empresa privada deverá admitir em seus quadros, pelo menos um (01) menor carente e/ou abandonado, para cada grupo de dez (10) empregados, bem assim reajustar os re cursos repassados sempre que houver alteração no valor do salário mínimo regional.
+**Art. 6º** - A empresa privada deverá admitir em seus quadros, pelo menos um (01) menor carente e/ou abandonado, para cada grupo de dez (10) empregados, bem assim reajustar os re cursos repassados sempre que houver alteração no valor do salário mínimo regional.
 
-**Art. 79** - Findo o contrato de locação de ser viços, o menor carente e/ou abandonado terá, em igualdade de condi ções, preferência entre os demais para a admissão pelas entidades mencionadas no Art. 28, desta Lei.
+**Art. 7º** - Findo o contrato de locação de ser viços, o menor carente e/ou abandonado terá, em igualdade de condi ções, preferência entre os demais para a admissão pelas entidades mencionadas no Art. 28, desta Lei.
 
-**Art. 89** - A Fundação Estadual do Bem Estar do Menor "Alice de Almeida" - FEBEMAA se encarregará, em cada ca so, da expedição do certificado de autorização liberatória, na for ma do disposto na legislação pertinente.
+**Art. 8º** - A Fundação Estadual do Bem Estar do Menor "Alice de Almeida" - FEBEMAA se encarregará, em cada ca so, da expedição do certificado de autorização liberatória, na for ma do disposto na legislação pertinente.
 
 3.
 
-**Art. 99** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 03 de janeiro. de 1986; 989 da Proclamação da Repú blica. WILSON LEITE BRAGA GOVERNADOR Severino Judivan Cabral de Souza Secretário do Interior e Justiça José Lacerda Neto Secretário de Serviços Sociais
+**Art. 9º** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 03 de janeiro. de 1986; 989 da Proclamação da Repú blica. WILSON LEITE BRAGA GOVERNADOR Severino Judivan Cabral de Souza Secretário do Interior e Justiça José Lacerda Neto Secretário de Serviços Sociais

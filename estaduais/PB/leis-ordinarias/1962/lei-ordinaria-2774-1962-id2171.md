@@ -21,9 +21,9 @@ LEI N. 2.774, , de 18 de de 19 62 Janeiro Cria, no município de Soledade, da di
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo, decreta e eu sanciono a seguinte Lei:
 
-**Art. 18** - Fica criado, no município de So ledade, o distrito judiciário de São Vicente, com séde no povoado de igual nome, que é elevado à categoria de distrito.
+**Art. 1º** - Fica criado, no município de So ledade, o distrito judiciário de São Vicente, com séde no povoado de igual nome, que é elevado à categoria de distrito.
 
-**Art. 28** - O distrito de São Vicente terá os seguintes limites: Ao Sul, pelo município de Juazeirinho; A Leste, pelo lugar denominado Cardeiro a té encontrar o município de Cubatí; A Oeste, pelo riacho das Cabras; Ao Norte, pelo município de Cubatí.
+**Art. 2º** - O distrito de São Vicente terá os seguintes limites: Ao Sul, pelo município de Juazeirinho; A Leste, pelo lugar denominado Cardeiro a té encontrar o município de Cubatí; A Oeste, pelo riacho das Cabras; Ao Norte, pelo município de Cubatí.
 
 **Art. 3º** - Fica criado igualmente o Cartório do Registro Civil das Pessoas Naturais a instalar-se na séde do distrito de Sao Vicente.
 

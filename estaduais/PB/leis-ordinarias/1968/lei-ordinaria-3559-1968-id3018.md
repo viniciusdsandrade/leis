@@ -21,7 +21,7 @@ LEI N.° 3.559 , de 18 de de 1968 dezembro Especifica terrenos a serem doados à
 
 O GOVERNADOR DO ESTADO DA PARAIBA I Faço saber que o Podar Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 19** - Os terrenos cuja doação à União Federal foi autorizada pela lei n° 3.513, de 28 de dezembro de 1967, são os especificados nos Decretos nos 4.394 e 4.395, de 6 de outubro de 1967, 4,473, de 15 de janeiro de 1968 e 4.481, de 15 de fevereiro de 1968.
+**Art. 1º** - Os terrenos cuja doação à União Federal foi autorizada pela lei n° 3.513, de 28 de dezembro de 1967, são os especificados nos Decretos nos 4.394 e 4.395, de 6 de outubro de 1967, 4,473, de 15 de janeiro de 1968 e 4.481, de 15 de fevereiro de 1968.
 
 **Art. 29** - A destinação prevista no parágrafo único do art. 19 da mencionada lei 3.513, compreende, ainda, a livre utilização dos terrenos pelo Ministério do Exército para:
 

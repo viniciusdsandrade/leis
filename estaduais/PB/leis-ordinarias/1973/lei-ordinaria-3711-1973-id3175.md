@@ -21,8 +21,8 @@ LEI N.º 3.711 , de 26 de Junho de 19 73 Concede o título de cidadão paraiba n
 
 O GOVERNADOR DO ESTADO DA PARAIBA, Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 12** - Fica concedido o título de "Cidadão Paraibano''ao General Délio Barbosa Leite.
+**Art. 1º** - Fica concedido o título de "Cidadão Paraibano''ao General Délio Barbosa Leite.
 
-**Art. 22** - Esta Lei entrara em vigor na data d e sua publicação, revogadas as disposições em contrário. Palácio do Governo do Estado da Paraíba, em João Pessoa, 26 de junho de 1973; 85% da Proclamação da República.
+**Art. 2º** - Esta Lei entrara em vigor na data d e sua publicação, revogadas as disposições em contrário. Palácio do Governo do Estado da Paraíba, em João Pessoa, 26 de junho de 1973; 85% da Proclamação da República.
 
 PUBLICADO NO D. OFICIAL DESTA DATA Em 101\_ 07 / 1873 Fluverda

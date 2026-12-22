@@ -23,9 +23,9 @@ O Governador do Estado de Paraíba: Faço saber que o Poder Legislativo decreta 
 
 **Art. 1º** - Fica reconhecida como de utilidade publica a Sociedade Paraibana de Educação, com sede nesta cidade e mantenedora do Instituto Montessori.
 
-**Art. 22** - Fica o Chefe do Poder Executivo autorizado a conceder à Sociedade Paraibana de Educação, uma subvenção anua 1 de $ 48.000,00 (quarenta e oito mi1 cruzeiros), que devera conetar dos futuros orçamentos.
+**Art. 2º** - Fica o Chefe do Poder Executivo autorizado a conceder à Sociedade Paraibana de Educação, uma subvenção anua 1 de $ 48.000,00 (quarenta e oito mi1 cruzeiros), que devera conetar dos futuros orçamentos.
 
-**Art. 32** - Para ocorrer à despesa decorrente desta Lei no corrente exercício, fica igualmente autorizado o Chefe do Poder Executivo a abrir crédito especial até a importância de $ 24.000,00 (vinte e quatro mil cruzeiros).
+**Art. 3º** - Para ocorrer à despesa decorrente desta Lei no corrente exercício, fica igualmente autorizado o Chefe do Poder Executivo a abrir crédito especial até a importância de $ 24.000,00 (vinte e quatro mil cruzeiros).
 
 **Art. 4º** - A presente Lei entrara em vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Govérno do Estado da Paraíba, em João Peg soa, 29 de Dezembro de 1958, 70º da Proclamação da República. tedio
 

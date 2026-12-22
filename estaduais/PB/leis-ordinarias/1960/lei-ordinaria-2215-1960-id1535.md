@@ -23,6 +23,6 @@ O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta 
 
 **Art. 1º** - Fica o Poder Executivo autorizado a abrir o crédito especial da quantia de cr$ 916.320,00 (novecentos e dezesseis mil, trezentos e vinte cruzeiros) para ocorrer à despesa com a desapropriação dos terrenos a que se refere o Decreto nº 1.374, de 30 de Setembro de 1958, para prosseguimento das obras de urbanização da práia de Tambaú, pertencentes ao domínio da União, numa extensão de 20.188 m2, dos quais 16.602 m2 são ocupados por Ronal do Franca de Araújo e 3.586 m? por Manuel Ribeiro de Morais.
 
-**Art. 22** - Esta Lei entrará en vigor na data de sua publicação, revogadas as disposições em cóntrário, Palácio do Govêrno do Estado da Paraíba, en João Pes - soa, 12 de Fevereiro de 1960; 72º da Proclamação da República. com o tua
+**Art. 2º** - Esta Lei entrará en vigor na data de sua publicação, revogadas as disposições em cóntrário, Palácio do Govêrno do Estado da Paraíba, en João Pes - soa, 12 de Fevereiro de 1960; 72º da Proclamação da República. com o tua
 
 PEDLEADO NO D.O. 1m 14 / 2 / 196:

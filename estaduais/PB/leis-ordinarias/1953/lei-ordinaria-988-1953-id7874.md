@@ -21,8 +21,8 @@ LEI N. 988, de 11 de dezembro de 19 53 Considera de utilidade publi ca o Clube d
 
 O Governador do Estado da Paraíba; Faço saber que o Poder Legislativo decreta e eu sanciono a presente Lei:
 
-**Art. 18** - Fica considerado de ut111dade públi ca o Clube dos Tenentes e Sargentos da Polícia Militar do Estado da Paraíba.
+**Art. 1º** - Fica considerado de ut111dade públi ca o Clube dos Tenentes e Sargentos da Polícia Militar do Estado da Paraíba.
 
-**Art. 29** - A presente lei entrará em vigor na data de sua publicação, revogadas as disposições en contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 11 de dezembro de 19531 650 da Proclamação da Repú foco Genes de Linez
+**Art. 2º** - A presente lei entrará em vigor na data de sua publicação, revogadas as disposições en contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 11 de dezembro de 19531 650 da Proclamação da Repú foco Genes de Linez
 
 Publicada no DIÁRIO OFICIAL de 13 do corrente. SECRETARIA DO GOVÊRNO, 14-Dezembro-1953

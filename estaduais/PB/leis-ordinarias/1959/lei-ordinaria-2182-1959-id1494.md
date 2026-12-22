@@ -21,9 +21,9 @@ LEI N. 2.182 de 24 de Outubro de 1959 Autoriza a abertura de cré dito suplement
 
 O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta e eu sancio no a seguinte Lei:
 
-**Art. 12** - Fica o Poder Executivo autorizado a abrir cré dito até a importância de C$ 30.000.000,00 (trinta milhões de cru - zeiros), suplementares às dotações constantes da Lei n° 1.876, de para 29 de Novembro de 1958, que orça a receita e fixa a despesa o exercício financeiro de 1959.
+**Art. 1º** - Fica o Poder Executivo autorizado a abrir cré dito até a importância de C$ 30.000.000,00 (trinta milhões de cru - zeiros), suplementares às dotações constantes da Lei n° 1.876, de para 29 de Novembro de 1958, que orça a receita e fixa a despesa o exercício financeiro de 1959.
 
-**Art. 28** - Revogan-se as disposiçoes em contrario. Palácio do Govêrno do Estado de Paraíba, em Joao Pessoa, de Outubro de 1959; 71º da Proclamação da República.
+**Art. 2º** - Revogan-se as disposiçoes em contrario. Palácio do Govêrno do Estado de Paraíba, em Joao Pessoa, de Outubro de 1959; 71º da Proclamação da República.
 
 RD!
 

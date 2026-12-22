@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 407, de 15 de junho de 1992
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 GOVERNADORIA
 
 LEI NQ 407 DE 15 DE JUNHO DE 1992.
@@ -23,7 +25,7 @@ respondentes da Junta Comercial do Estado de Rondônia - JUCER , e dá outras pr
 
 0 GOVERNADOR DO ESTADO DE RONDÔNIA,faço sa ber que a Assembléia Legislativa decreta e eu sanciono a seguinte Lei:
 
-Art. 1Q - Fica criado o Quadro Permanente
+Art. 1º - Fica criado o Quadro Permanente
 
 da Junta Comercial do Estado de Rondônia - JUCER, constante do ane xo III que faz parte integrante desta Lei.
 
@@ -109,7 +111,7 @@ mencionados nos arts. IQ e 29, serão reajustados no mesmo período e índi^ ces
 
 **Art. 7°** - Esta Lei entra em vigor na data de sua publicação, retroagindo seus efeitos a partir de IQ de feve reiro de 1992.
 
-Art. 8Q - Revogam-se as disposições em con trario,
+Art. 8º - Revogam-se as disposições em con trario,
 
 Palácio do Go\fterno do Estado de Rondônia, em 15 de junho de 1992, 104Q da Repúbmica.
 

@@ -21,8 +21,8 @@ LEI Nº 199, DE 9 DE NOVEMBRO DE 1948 Determina a inclusão no Plano Rodoviario 
 
 O Presidente da Assembléia faz saber que o Poder Legislativo do Estado decreta e promulga a seguinte Lei:
 
-**Art. 18** - Fica o Poder Executivo autorizado a mandar incluir no PLANO RODOVIÁRIO DO ESTADO a construção da rodovia Patos - Limite Rio Grande do Norte, passando pela séde do distrito de Mucuna, daquele município.
+**Art. 1º** - Fica o Poder Executivo autorizado a mandar incluir no PLANO RODOVIÁRIO DO ESTADO a construção da rodovia Patos - Limite Rio Grande do Norte, passando pela séde do distrito de Mucuna, daquele município.
 
-**Art. 28** - Revogam-se as disposições em contrario• Paço da Assembleia Legislativa do Estado da Paraíba, em 9 de Novembro de 1948. Dario Nihinalant, PRESIDENTE past Grillene Trata 18 SECRETÁRIO 20 SECRETÁRIO
+**Art. 2º** - Revogam-se as disposições em contrario• Paço da Assembleia Legislativa do Estado da Paraíba, em 9 de Novembro de 1948. Dario Nihinalant, PRESIDENTE past Grillene Trata 18 SECRETÁRIO 20 SECRETÁRIO
 
 PUBLICADA no Diario Oficial de de novembro tie 194b. MARETARIA DE ASSEABILIA, de NOVOR- bro de 1943. • Secretari

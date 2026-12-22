@@ -25,7 +25,7 @@ O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta 
 
 **Art. 1°** - O Art. 11, da Lei n° 2.219, de 23 de Feverei ro de 1960, que reestruturou o Quadro do Pessoal da Secretaria do Tribunal de Justiça do Estado passa a ter a seguinte redação: "Art. 11 - Para atender às despesas com o re ajustamento constante da reestruturação de que trata es ta Lei, referentes ao ano de 1959, fica o Govêrno do Estado autorizado a abrir o crédito especial de C ..• 674.312,00 (seiscentos e setenta e quatro mil trezen - tos e doze cruzeiros), assim discriminados: ($ ...... 554.952,00 (quinhentos e ci::quenta e quatro mil nove - centos e cinquenta e dois cruzeiros), para pagamento de diferença de vencimento; C$ 19.200,00 (dezenove mil e duzentos cruzeiros), para pagamento de adicionais por tempo de serviço; 0$ 40.960,00 (quarenta mil novecen - tos e sessenta cruzeiros), para pagamento de adicionais por quinquênios; e C$ 59.200,00 (cirquenta e nove mil e duzentos cruzeiros), para pagamento de funções grati ficadasồỊồ.
 
-**Art. 29** - Esta Lei entrará em vigor a contar da data de
+**Art. 2º** - Esta Lei entrará em vigor a contar da data de
 
 PISTI ADO NO B.O. • 19.60 m 16 / 7 .....
 

@@ -21,9 +21,9 @@ LEI N. 517 de 8 de fevereiro de 1951. Faz doação de um imóvel à Prefeitura M
 
 O Governador do Estado da Paralba, Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 12** - Fica doado, à Prefeitura Munie1- pal de Princeza Isabel, o imóvel, pertencente ao Estado Parafta, localizado no sítio "Cabeça do Porco", do referido município.
+**Art. 1º** - Fica doado, à Prefeitura Munie1- pal de Princeza Isabel, o imóvel, pertencente ao Estado Parafta, localizado no sítio "Cabeça do Porco", do referido município.
 
-**Art. 20** - Obriga-se o donatario a construir, no terreno doado, o açude público, estudado e planejado pelo Departamento Nacional de Obras contra as Secas, com a denomi nação de "Açude Cabeça do Pôrco".
+**Art. 2º** - Obriga-se o donatario a construir, no terreno doado, o açude público, estudado e planejado pelo Departamento Nacional de Obras contra as Secas, com a denomi nação de "Açude Cabeça do Pôrco".
 
 Parágrafo Único - O prazo para a construção a que se refere êste artigo é o que fôr estabelecido no convênio entre o D.N.O.C.S. e a Prefeitura de Princeza Isabel.
 

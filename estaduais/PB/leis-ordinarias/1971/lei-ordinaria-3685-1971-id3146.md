@@ -31,15 +31,15 @@ b) - O Tribunal de Justiça em segunda instância.
 
 **Art. 3º** - A Auditoria da Justiça Militar se compõe de Auditor, um Promotor, um Advogado de Ofício, um Escrivão, um Escrevente, um Oficial de Justiça e um Servente. .
 
-**Art. 49** - Os cargos de Auditor, Promotor e Advogado de Ofício, isolados de provimento efetivo e classificados na tercei ra entrância, serão preenchidos quando vagarem mediante concurso de
+**Art. 4º** - Os cargos de Auditor, Promotor e Advogado de Ofício, isolados de provimento efetivo e classificados na tercei ra entrância, serão preenchidos quando vagarem mediante concurso de
 
 - 2 - provas e títulos realizado pelo Tribunal de Justiça e Conselho Su perior do Ministério Público respectivamente, observados os dispo sitivos referentes aos concursos de Juízes e Promotores de Justiça.
 
-**Art. 59** - As funções de Escrivão, Escrevente e Of1 cial de Justiça, que servirá também de Porteiro dos Auditórios, se rão exercidas por nomeação do Auditor, as primeiras por Sargento e Sub-Tenente, e a últina por Cabo ou Sargento nomeados pelo Audi tor depois de requisitados ao Comando Geral da Polícia Militar; a de Servente, por praça ou Cabo, também nomeados pelo auditor após a necessária requisição.
+**Art. 5º** - As funções de Escrivão, Escrevente e Of1 cial de Justiça, que servirá também de Porteiro dos Auditórios, se rão exercidas por nomeação do Auditor, as primeiras por Sargento e Sub-Tenente, e a últina por Cabo ou Sargento nomeados pelo Audi tor depois de requisitados ao Comando Geral da Polícia Militar; a de Servente, por praça ou Cabo, também nomeados pelo auditor após a necessária requisição.
 
 Art. 6e - 0 Auditor poderá requisitar, de acôrdo com a necessidade do serviço, funcionários civís das repartições do Estaão por intermédio da Presidência do Tribunal de Justiça.
 
-**Art. 72** - Os componentes da Justiça Militar toma - rão posse e prestarão compromisso:
+**Art. 7º** - Os componentes da Justiça Militar toma - rão posse e prestarão compromisso:
 
 a) o Auditor perante o Presidente do Tribunal d e Justiça;
 
@@ -59,7 +59,7 @@ d) o Escrivão, o Escrevente e o Oficial de Justiça por militar de isual cradua
 
 - 3 - do ao Comando Geral da Polícia Hilitar.
 
-**Art. 92** - O julgamento dos Oficiais e o dos Sargen tos e praças e infratores civís a êles equiparados compete o primeiro ao Conselho Especial e o segundo ao Conselho Permanente, em ambos tomando parte o Auditor como relator dos feitos com direito a voto.
+**Art. 9º** - O julgamento dos Oficiais e o dos Sargen tos e praças e infratores civís a êles equiparados compete o primeiro ao Conselho Especial e o segundo ao Conselho Permanente, em ambos tomando parte o Auditor como relator dos feitos com direito a voto.
 
 **§ 1º** - O Conselho Especial se compõe de quatro Juí zes Militares de patente não inferior à do réu, cabendo-lhe a pre sidência ao oficial superior do posto mais elevado ou ao mais antigo no caso de igualdade de pôsto.
 

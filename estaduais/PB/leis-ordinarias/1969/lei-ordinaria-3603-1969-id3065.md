@@ -21,17 +21,17 @@ LEI N.° 3.603 , de 28 de novembro de 19 69 Aprova o ORÇAMENTO GERAL DO ESTADO,
 
 O GOVERNADOR DO ESTADO DA PARAIBAI Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 19** - O Orçamento Geral do Estado para o exercicio de 1970, discriminado nos Anexos I a VI desta Lei estima a RECEITA e fixa a DESPESA em NCr$ 155.000.000,00 (cento e cinquenta e cinco milhões de cruzeiros novos), ca da.
+**Art. 1º** - O Orçamento Geral do Estado para o exercicio de 1970, discriminado nos Anexos I a VI desta Lei estima a RECEITA e fixa a DESPESA em NCr$ 155.000.000,00 (cento e cinquenta e cinco milhões de cruzeiros novos), ca da.
 
-**Art. 29** - A ROCEITA, discriminada no Anexo I, será realizada mediante a arrecadação dos tributos e outras contribuições correntes e de capital, na forma da legislação em vigor e das espacificações constantes do referido Anexo, de acôrdo com o seguinte desdobramanto: NCT$ 1. - RECETTAS CORRENTES 85.185.000,00 1.1. - Receita Tributária 77.950.000,00 1.2. - Receita Patrimonial 1.030.000,00 1.3. - Receita Industrial .. 1.635.000,0o 1.4. - Transferências Correntes 100.000,00 1.5. - Receitas Diversas 4.470.000,0î 2. - RECEITAS DE CAPITAL 69.815.000,00 2.1. - Operações de crédito 40.000.000,00
+**Art. 2º** - A ROCEITA, discriminada no Anexo I, será realizada mediante a arrecadação dos tributos e outras contribuições correntes e de capital, na forma da legislação em vigor e das espacificações constantes do referido Anexo, de acôrdo com o seguinte desdobramanto: NCT$ 1. - RECETTAS CORRENTES 85.185.000,00 1.1. - Receita Tributária 77.950.000,00 1.2. - Receita Patrimonial 1.030.000,00 1.3. - Receita Industrial .. 1.635.000,0o 1.4. - Transferências Correntes 100.000,00 1.5. - Receitas Diversas 4.470.000,0î 2. - RECEITAS DE CAPITAL 69.815.000,00 2.1. - Operações de crédito 40.000.000,00
 
 SADO NO D. CF DESTA DATA 12 / 127: Serasa Alueido
 
 - 2 - 2.2. - Alienação de bens móveis e imo veis ........\*. 4.000,00 .. 2.3. - Transferências de Capital .... 29.811.000,00 TOTAL GERAL ...• 155.000.000,00 ....
 
-Art. 3Q - A DESPESA, discriminada nos Anexos II a VII, será realizada de modo a atender aos encargos do Estado com a manutenção dos servi ços públicos, transferências e despesas de capital, nos têrmos das especificações constantes daqueles Anexos, e de acôrdo com o seguinte desdobramento por funções: NCr$ 0 - Governo e Administração Geral 15.757.000,00 1 - Administração Financeira 27.536.000,00 2 - Defesa e Segurança • 8.673.000,00 3 - Recursos Naturais e Agropecuaria .... 3.592,000,00 4 - Viação, Transportes e Comunicações .. 40.483.000,00 5 - Indústria e Comércio 8.600.000,00 6 - Educação e Cultura 15.512.000,00 7 - Saúde ..•.•• 12.199.000,00 8 - Bem Estar Social 22.348.000,00 9 - Serviços Urbanos 300.000,00 TOTAL GERAL .... 155.000.000,00
+Art. 3º - A DESPESA, discriminada nos Anexos II a VII, será realizada de modo a atender aos encargos do Estado com a manutenção dos servi ços públicos, transferências e despesas de capital, nos têrmos das especificações constantes daqueles Anexos, e de acôrdo com o seguinte desdobramento por funções: NCr$ 0 - Governo e Administração Geral 15.757.000,00 1 - Administração Financeira 27.536.000,00 2 - Defesa e Segurança • 8.673.000,00 3 - Recursos Naturais e Agropecuaria .... 3.592,000,00 4 - Viação, Transportes e Comunicações .. 40.483.000,00 5 - Indústria e Comércio 8.600.000,00 6 - Educação e Cultura 15.512.000,00 7 - Saúde ..•.•• 12.199.000,00 8 - Bem Estar Social 22.348.000,00 9 - Serviços Urbanos 300.000,00 TOTAL GERAL .... 155.000.000,00
 
-**Art. 40** - A distribuição das dotações, segundo o objeto da despesa, constará de orçamentos analíticos aprovados pelos órgãos competentes dos Poderes Judiciário, legislativo e Executivo, no prazo de 30 (trinta) dias a contar da publicação desta lei.
+**Art. 4º** - A distribuição das dotações, segundo o objeto da despesa, constará de orçamentos analíticos aprovados pelos órgãos competentes dos Poderes Judiciário, legislativo e Executivo, no prazo de 30 (trinta) dias a contar da publicação desta lei.
 
 **§ 19** - A aprovação dos orçamentos analíticos de que se trata será feita, em relação ao Poder Executivo, pelos dirigentes das unidades orçamentárias indicadas no Anexo V, mediante portaria.
 
@@ -43,9 +43,9 @@ Art. 3Q - A DESPESA, discriminada nos Anexos II a VII, será realizada de modo a
 
 **§ 59** - Os balanços gerais do Estado, apresentarão as despesas orçamentárias na forma desta Lei, devendo, para tal fim, a Secretaria das Fi - nanças expedir as instruções que se fizerem necessárias.
 
-**Art. 59** - A execução da DESPESA será feita levando-se em conta a evolução da RECEITA e as exigências físicas dos serviços, programas, projetos e obras a cargo de cada unidade orçamentária. Paragrafo único - O Poder Executivo é autorizado a estabele - cer fundo de reserva de até 30% (trinta por cento) da RECEITA TRIBUTARIA pre - vista, cuja liberação somente se fará no segundo semestre.
+**Art. 5º** - A execução da DESPESA será feita levando-se em conta a evolução da RECEITA e as exigências físicas dos serviços, programas, projetos e obras a cargo de cada unidade orçamentária. Paragrafo único - O Poder Executivo é autorizado a estabele - cer fundo de reserva de até 30% (trinta por cento) da RECEITA TRIBUTARIA pre - vista, cuja liberação somente se fará no segundo semestre.
 
-**Art. 69** - A movimentação das dotações consignadas às unidades orçamentárias subordinadas ao Poder Executivo será disciplinada pelo Governa - dor do Estado, de modo a permitir melhor programação e maior eficiência d a s respectivas atividades, obedecidas, no que quber, as normas gerais estabeleci das nos parágrafos seguintes. 5 19 - As dotações destinadas à execução de obras públicas e a conservação e reparo de bens imóveis, consignadas nas rubricas orçamentárias próprias ou na rubrica "Serviços em Regime de Programação Especial", poderão ser, a critério do Chefe do Poder Executivo, creditadas diretamente ao FEOPE,
+**Art. 6º** - A movimentação das dotações consignadas às unidades orçamentárias subordinadas ao Poder Executivo será disciplinada pelo Governa - dor do Estado, de modo a permitir melhor programação e maior eficiência d a s respectivas atividades, obedecidas, no que quber, as normas gerais estabeleci das nos parágrafos seguintes. 5 19 - As dotações destinadas à execução de obras públicas e a conservação e reparo de bens imóveis, consignadas nas rubricas orçamentárias próprias ou na rubrica "Serviços em Regime de Programação Especial", poderão ser, a critério do Chefe do Poder Executivo, creditadas diretamente ao FEOPE,
 
 - 4 - para aplicação pela SUPLAN, nos têrmos da lei n° 3.457, de 31.12.1966.
 
@@ -57,9 +57,9 @@ Art. 3Q - A DESPESA, discriminada nos Anexos II a VII, será realizada de modo a
 
 Lei Federal n° 4.320, de 17 de março de 1964, bem como mandar empenhar globalmente, em favor das unidades orçamentarias subordinadas ao Poder Executivo, as cotas que estabelecer para o normal desenvolvimento dos trabalhos de cada unidade, respeitado o limite máximo das respectivas dotações orçamentárias.
 
-**Art. 79** - O excedente da RECEITA eventualmente verificado na execução do Orçamento aprovado pela presente lei constituira Fundo Especial destinado, prioritariamente, a atender aos encargos financeiros que se relacio nem com o desenvolvimento econômico e social do Estado, devendo a distribuição e a aplicação do mencionado FUNDO serem aprovadas pelo Chefe do Poder Executi- VO.
+**Art. 7º** - O excedente da RECEITA eventualmente verificado na execução do Orçamento aprovado pela presente lei constituira Fundo Especial destinado, prioritariamente, a atender aos encargos financeiros que se relacio nem com o desenvolvimento econômico e social do Estado, devendo a distribuição e a aplicação do mencionado FUNDO serem aprovadas pelo Chefe do Poder Executi- VO.
 
-**Art. 89** - Para a execução do Orçamento de que se trata, fica o Poder Executivo autorizado a:
+**Art. 8º** - Para a execução do Orçamento de que se trata, fica o Poder Executivo autorizado a:
 
 a) realizar, junto a entidades públicas e privadas, nacionais, estrangeiras e internacionais, mediante as garantias que ajustar, operações de
 
@@ -69,7 +69,7 @@ b) firmar convênios e contratos com entidades públicas e privadas, nacionais, 
 
 c) abrir créditos suplementares às dotações orçamentárias, a- té o máximo de 30% (trinta por cento) da RECEITA TRIBUTÁRIA prevista e anular as dotações necessárias à sua cobertura, nos têrmos dos artigos 79 e 43 da lei Federal n° 4.320, de 17 de março de 1964.
 
-**Art. 99** - Ficam aprovados, nos têrmos do artigo 37 da Constituição do Estado, os orçamentos globais das autarquias DEPARIAMENIO DE ESTRA - DAS DE RODAGEM (DER), MONTEPIO DO ESTADO DA PARAÍBA (MEP), SUPERINTENDÊNCIA DE OBRAS DO PLANO DE DESENVOLVIMENTO DO ESTADO (SUPLAN), ADMINISTRAÇÃO DO PORTO DE CABEDÊLO (APC) e JUNTA COMERCIAL DO ESTADO DA PARAÍBA (JCEP), constantes do
+**Art. 9º** - Ficam aprovados, nos têrmos do artigo 37 da Constituição do Estado, os orçamentos globais das autarquias DEPARIAMENIO DE ESTRA - DAS DE RODAGEM (DER), MONTEPIO DO ESTADO DA PARAÍBA (MEP), SUPERINTENDÊNCIA DE OBRAS DO PLANO DE DESENVOLVIMENTO DO ESTADO (SUPLAN), ADMINISTRAÇÃO DO PORTO DE CABEDÊLO (APC) e JUNTA COMERCIAL DO ESTADO DA PARAÍBA (JCEP), constantes do
 
 Anexo VII desta lei, devendo os orçamentos analíticos correspondentes serem aprovados por Decreto do Chefe do Poder Executivo, obedecidas as normas que fixar.
 

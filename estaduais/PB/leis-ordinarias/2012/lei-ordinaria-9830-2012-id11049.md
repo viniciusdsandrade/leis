@@ -29,7 +29,7 @@ Art. lU Fica estadualizada, em toda a sua extensão, à estrada que liga a PB-38
 
 **Art. 2°** A pavimentação, manutenção, conservação e segurança da rodovia ficarão a cargo do Departamento de Estradas de Rodagem do Estado da Paraíba - DERlPR
 
-**Art. 30** Esta Lei entra em vigor na data de sua publicação
+**Art. 3º** Esta Lei entra em vigor na data de sua publicação
 
 º /1 PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 06 de julho , de 20 J 2; 1240 da
 

@@ -24,7 +24,7 @@ Autoriza o Poder Executivo a proceder a fusão de empresas estatais e a institui
 
 O GOVE RNAD OR DO ESTA DO DA PARA ÍBA: Faço saber que o Poder Legislativo decreta e eu sanc10no a seguinte Lei:
 
-**Art. 10** - Fica o Poder Executivo autorizado a proceder a fusão das seguintes empresas estatais:
+**Art. 1º** - Fica o Poder Executivo autorizado a proceder a fusão das seguintes empresas estatais:
 
 I - CIDAGRO - Companhia Integrada de Desenvolvimento Agropecuário da Paraíba, autorizada pela Lei no 3.664, de 06 de setembro de 1971;
 
@@ -64,15 +64,15 @@ X - fabricar e comercializar raç se as sobras de sementes e grãos.
 
 Art. SQ - Para execução de suas finalidades, a empresa poderá celebrar convênios ou contratos com entidades públicas ou privadas, nacionais ou internacionais.
 
-Art. 6Q - A atuação de natureza técnica da empresa, abrangerá sempre uma política global de governo no setor de abastecimento e serviços agrícolas, concentrando a execução de qualquer projeto nesta área, mesmo que elaborado por outros órgãos e entidades da Administração Pública Estadual, com a indispensável aprovação prévia por parte da empresa.
+Art. 6º - A atuação de natureza técnica da empresa, abrangerá sempre uma política global de governo no setor de abastecimento e serviços agrícolas, concentrando a execução de qualquer projeto nesta área, mesmo que elaborado por outros órgãos e entidades da Administração Pública Estadual, com a indispensável aprovação prévia por parte da empresa.
 
-Art. 7Q - No Estatuto da Empresa constará, além das finalidades, o valor do capital inicial e a origem dos recursos destinados ao respectivo custeio, a composição da administração e do órgão de fiscalização e as competências de seus dirigentes.
+Art. 7º - No Estatuto da Empresa constará, além das finalidades, o valor do capital inicial e a origem dos recursos destinados ao respectivo custeio, a composição da administração e do órgão de fiscalização e as competências de seus dirigentes.
 
 Parágrafo Onico - Por ato do Chefe do Poder Executivo, será composta uma comissão para elaborar o Estatuto da EMPASA, assegurada a participação de um empregado de cada empresa extinta.
 
 Art. SQ - O Poder Executivo adotará providências para revisão de convênios firmados entre o Estado da Paraíba e outros órgãos e entidades, que tenham como objeto as finalidades da empre sa.
 
-Art. 9Q - O capital inicial da empresa será representado pela incorporação dos bens móveis e imóveis, bem como, dotações orçamentárias pertencentes à CIDAGRO, CEASA e CIDHORT.
+Art. 9º - O capital inicial da empresa será representado pela incorporação dos bens móveis e imóveis, bem como, dotações orçamentárias pertencentes à CIDAGRO, CEASA e CIDHORT.
 
 § lQ - Por ato do Chefe do Poder Executivo, será composta uma comissão para proceder o inventário e avaliação desses bens, para efetivar a incorporação ao capital da empresa.
 

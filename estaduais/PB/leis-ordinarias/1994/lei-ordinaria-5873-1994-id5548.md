@@ -29,7 +29,7 @@ Art. lQ - A Orquestra Sinfônica da Paraiba - OSPB, é um órgão vinculado dire
 
 § 2Q - Subordinada a OSPB, funcionará a Orquestra Sinfônica Jovem, composta de no máximo setenta (70) estudantes de música, contratados, na forma do art. 3Q, por dois anos , renovável por igual periodo, na condição de estagiários.
 
-Art. 2Q - Os servidores da OSPB pertencerão ao qu~ dro permanente do Estado, na forma do Plano de Cargos e Carreiras do Estado da Paraiba.
+Art. 2º - Os servidores da OSPB pertencerão ao qu~ dro permanente do Estado, na forma do Plano de Cargos e Carreiras do Estado da Paraiba.
 
 § lQ - São servidores efetivos da Orquestra Sin fônica da Paraiba os atuais ocupantes dos cargos referidos no
 
@@ -45,11 +45,11 @@ Fl.02
 
 § - Os cargo s efeti vos da ativi dade .ar- 4Q o instru men tísti ca, divid em-se em área de espec ializa ção segun do na ordem de to, e na forma do Anexo I, e terão uma repre senta ção um intei ro sobre o venci mento .
 
-Art. 3Q - Para fins do art. 37,IX da Cons titui o grupo ar- ção Fede ral, a contr ataçã o será perm itida apena s para de 1991. tístic o, e na forma da Lei nQ 5.391 , de 22 de fever eiro
+Art. 3º - Para fins do art. 37,IX da Cons titui o grupo ar- ção Fede ral, a contr ataçã o será perm itida apena s para de 1991. tístic o, e na forma da Lei nQ 5.391 , de 22 de fever eiro
 
 Parág rafo único - Os atos com funda mento neste ção. artig o serão de comp etênc ia do Secre tário da Admi nistra
 
-Art. 4Q - Os cargo s em comis são e as funçõ es de confiança são os const antes do Anexo II.
+Art. 4º - Os cargo s em comis são e as funçõ es de confiança são os const antes do Anexo II.
 
 § - A remun eraçã o do cargo comis siona do lQ repre senta - comp õe-se de venci mento , grati ficaç ão de exerc ício e ment e,do ção, estas nos valor es de um e dois intei ros, respe ctiva venci mento .
 
@@ -59,15 +59,15 @@ Art. 4Q - Os cargo s em comis são e as funçõ es de confiança são os const a
 
 Fl.03
 
-**Art. 50** - O regulamento da Orquestra Sinfônica da Paraíba, aprovado pelo Decreto no 10.213, de 10 de maio de 1984, será alterado na forma desta Lei, e submetido a aprovação do Governador do Estado.
+**Art. 5º** - O regulamento da Orquestra Sinfônica da Paraíba, aprovado pelo Decreto no 10.213, de 10 de maio de 1984, será alterado na forma desta Lei, e submetido a aprovação do Governador do Estado.
 
 **Parágrafo único** - O regulamento disporá também sobre a organização da Orquestra 'sinfônica Jovem.
 
-**Art. 60** - A OSPB receberá apoio material e de pessoal, da Fundação Espaço Cultural José Lins do Rêgo, bem como utilizará suas dependências.
+**Art. 6º** - A OSPB receberá apoio material e de pessoal, da Fundação Espaço Cultural José Lins do Rêgo, bem como utilizará suas dependências.
 
 **Parágrafo único** - Para os fins deste artigo, será celebrado convênio, entre as partes.
 
-**Art. 70** - Os servidores da Orquestra Sinfônica da Paraíba e da Orquestra Sinfônica Jovem, exonerados, a qualquer
+**Art. 7º** - Os servidores da Orquestra Sinfônica da Paraíba e da Orquestra Sinfônica Jovem, exonerados, a qualquer
 
 título, após a publicação da Lei no 5.391, de 22 de fevereiro de 1991, não comporão o quadro de servidores da orquestra.
 
@@ -77,13 +77,13 @@ título, após a publicação da Lei no 5.391, de 22 de fevereiro de 1991, não 
 
 **§ 20** Os servidores cuja situação não se acomode as disposições desta lei serão lotados na Secretaria da Administração.
 
-**Art. 80** - Os servidores da OSPB, ocupantes dos cargos referidos no Anexo I, que não estejam em efetivo exercício de seus cargos, deverão retornar às atividades no prazo de trinta (30) dias contados da publicação desta lei.
+**Art. 8º** - Os servidores da OSPB, ocupantes dos cargos referidos no Anexo I, que não estejam em efetivo exercício de seus cargos, deverão retornar às atividades no prazo de trinta (30) dias contados da publicação desta lei.
 
 **Parágrafo único** - Os servidores que não cumpri rem as determinações do caput deste artigo serão lotados na Secre taria da Administração, paza as f&CO!Ubhcias pertinentes previstas na Lei Complementar no 39, de 25 de dezembro de 1985.
 
 Fl.04
 
-Art. 9Q - Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
+Art. 9º - Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
 
 PALÃCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 18de abril de 1994; 106Q da Proclamação da Repúbl~ ca.
 

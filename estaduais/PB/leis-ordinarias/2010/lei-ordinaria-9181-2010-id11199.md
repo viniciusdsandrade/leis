@@ -27,7 +27,7 @@ o GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislutivo decreta 
 
 **Art. 1°** Fica reconhecida de Utilidade Pública a Associação Comunitária dos Amigos e Moradores dos Loteamentos cio Mário Andreazza - ACALMA, localizada no Município de Bayeux. neste Estado.
 
-**Art. 20** Esta Lei entra em vigor na data da sua publicação.
+**Art. 2º** Esta Lei entra em vigor na data da sua publicação.
 
 PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 09 de julho . de 2010; 1220 da Proclaruaçaél.....da República.
 

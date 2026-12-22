@@ -27,7 +27,7 @@ Dispõe sobre a redução de juros e multas de mora e sobre o parcelamento de d�
 
 O PRESIDENTE DA ASSEMBLÉIA LEGISLATIVA DO ESTADO DA PARAÍBA; Faço saber que D Governador do EstadD da Parruba adotou a Medida Provisória nO 191, de OI de março de 2012; que a Assembléia Legislativa aprovou, e eu, Ricardo Marcelo, Presidente da Mesa da Assembléia Legislativa, para os efeitos do disposto na Emenda ConstituciortaI n° 32 de 2001 da Constituição Federal e do Art. 63, § 3° da Constituição do Estado da Paraíba c/c a Resolução nO 982/2005 da Assembléia Legislativa, PROMULGO, a seguinte Lei:
 
-**Art. 10** Ficam reduzidos os juros e a multa de mora e concedido parcelamento de débitos tributários, e taxas do DETRAN-PB, constituídos ou não, ínscritos ou não em dívida ativa, inclusive ajuizados, vencidos até 31 de dezembro de 2011, dos proprietários de Veículos Automotores, relacionados:
+**Art. 1º** Ficam reduzidos os juros e a multa de mora e concedido parcelamento de débitos tributários, e taxas do DETRAN-PB, constituídos ou não, ínscritos ou não em dívida ativa, inclusive ajuizados, vencidos até 31 de dezembro de 2011, dos proprietários de Veículos Automotores, relacionados:
 
 I - ao Imposto sobre a Propriedade de Veículos Automotores - IPVA;
 
@@ -77,7 +77,7 @@ I - pela inobservância de quaisquer das exigências estabelecidas nesta Lei; I1
 
 **§ 2°** O previsto no § 10 produzirá seus efeitos depois de notificado o contribuinte.
 
-**Art. 50** A fruição dos beneficios de que trata esta Lei não confere direito à restituição ou à compensação de importâncias já recolhidas a qualquer título.
+**Art. 5º** A fruição dos beneficios de que trata esta Lei não confere direito à restituição ou à compensação de importâncias já recolhidas a qualquer título.
 
 **Art. 6°** O débito tributário parcelado mediante os beneficios constantes desta Lei não pode ser objeto de novo parcelamento.
 

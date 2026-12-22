@@ -21,8 +21,8 @@ LEI N° 184, DE 6 DE NOVEMBRO DE 1948 JOÃO PESSOA, P.B. Abre crédito para a co
 
 O Presidente da Assembléia faz saber que o Poder Legislativo do Estado decreta e promulga a seguinte Lei:
 
-**Art. 18** - Fica o Govêrno do Estado autorizado a abrir crédito até a importância de @$ 150.000,00 ( Cento e cinquenta mil cruzeiros ) para a construção de y ma Cadeia Publica na cidade de Santa Rita.
+**Art. 1º** - Fica o Govêrno do Estado autorizado a abrir crédito até a importância de @$ 150.000,00 ( Cento e cinquenta mil cruzeiros ) para a construção de y ma Cadeia Publica na cidade de Santa Rita.
 
-**Art. 28** - Revogam-se as disposições em con trario. Paço da Assembleia Legislativa do Estado da Paraíba, em 6 de Novembro de 1948. Haris thiestant PRESIDENTE Jack ilume Ente 10 SECRETÁRIO N28 SECRETÁRIO
+**Art. 2º** - Revogam-se as disposições em con trario. Paço da Assembleia Legislativa do Estado da Paraíba, em 6 de Novembro de 1948. Haris thiestant PRESIDENTE Jack ilume Ente 10 SECRETÁRIO N28 SECRETÁRIO
 
 PUBLICADA Ao Difeio Oftaial do de novembro corrente- ASCREPARIA DO ARMAMELBIA, de Novembro de 1948 js morteio

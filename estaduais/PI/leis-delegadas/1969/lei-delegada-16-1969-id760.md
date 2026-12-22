@@ -217,7 +217,7 @@ II - realizar estudos sôbre as repartições arrecadadoras e sô - bre fiscaliz
 
 ##### Seção III Do Serviço de Administração Geral
 
-**Art. 59** - Ao Serviço de Administragão Geral, compete exercer as atividades de Administração Geral, nas áreas de pessoal, material, patrimônio ' móvel e serviços auxiliares necessários aos trabalhos da secretaria, atendidas as disposições legais específicas.
+**Art. 5º** - Ao Serviço de Administragão Geral, compete exercer as atividades de Administração Geral, nas áreas de pessoal, material, patrimônio ' móvel e serviços auxiliares necessários aos trabalhos da secretaria, atendidas as disposições legais específicas.
 
 ##### Seção IV Do Departamento da Fazenda
 
@@ -327,7 +327,7 @@ III - controlar a inscrição e cobrança da Dívida Ativa;
 
 IV - controlar os suprimentos e as Ordens de Pagamento às Agências Arrecadadoras.
 
-**Art. 80** - Às Estações Arrecadadoras, compete:
+**Art. 8º** - Às Estações Arrecadadoras, compete:
 
 I - instruir preliminarmente os processos fiscais;
 

@@ -39,7 +39,7 @@ mediante manifestação expressa do contribuinte, através de requerimento dirig
 
 Decreto nO 18.930, de 19 de junho de 1997.
 
-**Art. 30** O incentivo previsto nesta Lei poderá, por meio de
+**Art. 3º** O incentivo previsto nesta Lei poderá, por meio de
 
 decreto do Poder Executivo, a qualquer tempo, ser reduzido, suspenso ou cancelado, não gerando, nesse caso, quaisquer direitos para os beneficiários.
 

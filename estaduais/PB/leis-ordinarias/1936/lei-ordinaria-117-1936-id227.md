@@ -17,6 +17,6 @@ baixado_em: 2026-10-13
 
 LEI MUIT Artorico o Poder Prentino e dispender a importatao de cinccenta contos de rei 650:0005om) para o proseguimento de: obre: do Hospital Regional de Cujzeiras. A Azembléa Iepisaties de Bapão decrea e eu caneciono a lei seguinte :
 
-**Art. 12** - Fica o. Peder Excentivo autoriado a dispender a importancia de cincoenta contos de réis 50:000jómo para o prosegimento das obras do Hospital Regional de Cajazciras.
+**Art. 1º** - Fica o. Peder Excentivo autoriado a dispender a importancia de cincoenta contos de réis 50:000jómo para o prosegimento das obras do Hospital Regional de Cajazciras.
 
 Art. 2" - Retogam-e as disposições em contrario PALACIO DA REDEMPÇÃO. em João Pesada. 28 de deambro de 1926. 189 da Proclanação da Republico. ARGEMIRO DE FIGUEIREDO Isidro Comes de 2álra

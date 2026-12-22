@@ -21,7 +21,7 @@ LEI N. 2.308 de 27 de Junho Autoriza a construção de Pôsto de Higiene.
 
 O Governador do Estado da Paraba: Faço saber que o Poder Legislativo decreta e eu san ciono a seguinte Lei:
 
-**Art. 18** - Fica o Govêrno do Estado autorizado a cons truir na cidade de Dª Inez um prédio destinado à instalação de um Posto de Higiene.
+**Art. 1º** - Fica o Govêrno do Estado autorizado a cons truir na cidade de Dª Inez um prédio destinado à instalação de um Posto de Higiene.
 
 **Art. 2º** - Para ocorrer as despesas decorrentes desta Lei, fica o Chefe do Executivo autorizado a abrir crédito até a importância de ($ 600.000,00 (seiscentos mil cruzeiros), o qual terá vigência por três (3) exercícios.
 

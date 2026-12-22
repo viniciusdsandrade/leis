@@ -25,6 +25,6 @@ O Governador do Estado da Paraíba: faço sabor que o Poder Legislativo decreta 
 
 **Art. 2º** - As despesas com o funcionamento do Lactario criado nu citada fei, constarão em inciso especial nos futuros Orçamentos
 
-**Art. 39** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 9 de dezembro de 1958, 70º da Proclamação da Republica. ali pere de ano.
+**Art. 3º** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 9 de dezembro de 1958, 70º da Proclamação da Republica. ali pere de ano.
 
 PUDE ALO NO LO. ... 19 1m/4/)2 / 1058

@@ -21,10 +21,10 @@ LEI N. 1.200, de 4 de abr11 de 1955 Autoriza abertura de cré dito.
 
 O Governador do Estado da Paraíba,: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 10** - Fica aberto, no corrente exercício, à Secretaria de Educação e Saúde, o crédito de 0$ 31.000,00 (trinta e um mil cruzeiros), afim de ocorrer às despesas com a execução da
+**Art. 1º** - Fica aberto, no corrente exercício, à Secretaria de Educação e Saúde, o crédito de 0$ 31.000,00 (trinta e um mil cruzeiros), afim de ocorrer às despesas com a execução da
 
 Lei n° 981, de 7 de dezembro de 1953.
 
-**Art. 20** - Revogam-se as disposições em contrá rio. Palácio do Govêrno do Estado da Paraíba, en João Pessoa, 4 de abril de 1955, 679 da Proclamação da República.
+**Art. 2º** - Revogam-se as disposições em contrá rio. Palácio do Govêrno do Estado da Paraíba, en João Pessoa, 4 de abril de 1955, 679 da Proclamação da República.
 
 Publicado no DIÁRIO OFICIAL de 10 do corrente. GABINETE CAVIL DO GOVERNADO?, 12-Abr11/1955 SO GOVERNO

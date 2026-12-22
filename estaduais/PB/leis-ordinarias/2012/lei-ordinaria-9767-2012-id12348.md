@@ -23,7 +23,7 @@ O GOVERNADOR DO ESTADO DA PARAÍBA:
 
 Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 10** Ficam as empresas prestadoras de serviço de telefonia móvel pós-paga, transmissão de dados, Internet móvel e fixa situadas no âmbito do Estado da Paraíba obrigadas a informar aos. consumidores o exato instante em que excederem o limite da franquia contratada.
+**Art. 1º** Ficam as empresas prestadoras de serviço de telefonia móvel pós-paga, transmissão de dados, Internet móvel e fixa situadas no âmbito do Estado da Paraíba obrigadas a informar aos. consumidores o exato instante em que excederem o limite da franquia contratada.
 
 **Parágrafo único.** O acesso às informações deverá ser disponibilizado mediante mensagem de texto, página da internet, e-mail e mensagem de voz.
 

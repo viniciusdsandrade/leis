@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 563, de 14 de junho de 1994
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 GOVERNO DO ESTADO DE RONDÔNIA Casa Civil
 
 LEI NQ 563 , DE 14 DE JUNHO DE 1994
@@ -23,13 +25,13 @@ Mães, Pais e Idosos do Bairro União da Vitória, com sede nes ta Capital.
 
 0 GOVERNADOR DO ESTADO DE RONDÔNIA, fa ço saber que a Assembléia Legislativa decreta e eu sanciono a se guinte Lei:
 
-Art. 1Q - Fica declarada de utilidade
+Art. 1º - Fica declarada de utilidade
 
 pública a entidade denominada Clube de Mães, Pais e Idosos do Bair ro União da Vitória, com sede nesta Capital.
 
-Art. 2Q - Esta Lei entra em vigor na data de sua publicação.
+Art. 2º - Esta Lei entra em vigor na data de sua publicação.
 
-Art. 3Q - Revogam-se as disposições em ^a^ contrário.
+Art. 3º - Revogam-se as disposições em ^a^ contrário.
 
 Palácio do Governo do Estado de Rondo nia, em 14 de junho de Í994, 106Q da República.
 

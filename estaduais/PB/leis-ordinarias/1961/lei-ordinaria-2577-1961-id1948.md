@@ -23,7 +23,7 @@ O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta 
 
 Art. 1ª - Fica o Poder Executivo autorizado a conceder Maria Laura Dias, viúva do soldado da Polícia Militar do Es- a Geraldo Joaquim de Santana, uma pensão mensal de Cr$ 2.500,00 tai mil e quinhentos cruzeiros).
 
-**Art. 22** - Fica o Poder Executivo igualmente autorizado a aliro crédito necessário ao cumprimento dos dispositivos da pre- ain e Lei.
+**Art. 2º** - Fica o Poder Executivo igualmente autorizado a aliro crédito necessário ao cumprimento dos dispositivos da pre- ain e Lei.
 
 Art. 3ª - Revogam-se as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, • novembro de 1961; 72º da Proclanação da Repúbliga.
 

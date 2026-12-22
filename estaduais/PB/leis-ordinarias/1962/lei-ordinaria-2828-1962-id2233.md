@@ -23,11 +23,11 @@ O GOVERNADOR DO ESTADO DA PARAIBA! Faço saber que o Podar Legislativo decreta e
 
 **Art. 1º** - Fica reconhecido de utilidade pública o Educandário Cristo Redentor sediado a Avenida Cruz das Armas desta Capital.
 
-**Art. 22** - Fica o Govêrno do Estado autorizado a conceder ao Educandário acima citado, uma subvenção de C$7.000,00 (sete mil cruzeiros) mensais.
+**Art. 2º** - Fica o Govêrno do Estado autorizado a conceder ao Educandário acima citado, uma subvenção de C$7.000,00 (sete mil cruzeiros) mensais.
 
-**Art. 38** - Para ocorrer às despesas decorrentes des ta Lei, no corrente exercício, fica o Govêrno do Estado autorizado a abrir, pela Secretaria de Educação e Cultura, o crédito especial de C$84.000,00(oitenta e quatro mil cruzeiros).
+**Art. 3º** - Para ocorrer às despesas decorrentes des ta Lei, no corrente exercício, fica o Govêrno do Estado autorizado a abrir, pela Secretaria de Educação e Cultura, o crédito especial de C$84.000,00(oitenta e quatro mil cruzeiros).
 
-**Art. 48** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em Joao Pessoa, 17 de abril de 1962; 74º da Proclamação da República.
+**Art. 4º** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em Joao Pessoa, 17 de abril de 1962; 74º da Proclamação da República.
 
 #\* 19
 

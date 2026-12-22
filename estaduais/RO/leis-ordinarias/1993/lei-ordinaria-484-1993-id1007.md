@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 484, de 02 de julho de 1993
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 GOVERNO DO ESTADO DE RONDÔNIA Casa Civil
 
 LEI NQ 484 , DE 02 DE JULHO DE 1993
@@ -23,15 +25,15 @@ O GOVERNADOR DO ESTADO DE RONDÔNIA, fa ço saber que a Assembléia Legislativa 
 
 í
 
-Art. 1Q - Fica o Poder Executivo auto \*: i rizado a realizar eventos, com a participação de servidores públi cos estaduais, que se destinem a incrementar a receita tributária própria
+Art. 1º - Fica o Poder Executivo auto \*: i rizado a realizar eventos, com a participação de servidores públi cos estaduais, que se destinem a incrementar a receita tributária própria
 
-Art. 2Q - Como forma de incetivo aos participantes, poderão ser distribuídos prêmios, inclusive em di nheiro, até o limite total mensal de 200 (duzentos) salários-mlni mos, àqueles que mais se destacarem.
+Art. 2º - Como forma de incetivo aos participantes, poderão ser distribuídos prêmios, inclusive em di nheiro, até o limite total mensal de 200 (duzentos) salários-mlni mos, àqueles que mais se destacarem.
 
 **Art. 3°** - O Poder Executivo regulamen tara esta Lei no prazo de 90 (noventa) dias.
 
-**Art. 49** - Esta Lei entra em vigor na data de sua publicação.
+**Art. 4º** - Esta Lei entra em vigor na data de sua publicação.
 
-Art. 5Q - Revogam-se as disposições em contrário.
+Art. 5º - Revogam-se as disposições em contrário.
 
 Palácio\ do Governo do Estado de Rondo nia, em 02 de julho de 1993,\105° da República.
 

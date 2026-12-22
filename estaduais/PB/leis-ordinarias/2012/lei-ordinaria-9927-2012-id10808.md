@@ -25,7 +25,7 @@ O GOVERNADOR DO ESTADO DA PARAÍBA:
 
 Faço saber que fi Poder Legislativo decreta e eu sanciono li seguinte Lei:
 
-**Art. 10** O caput do Art. 6° da Lei n° 9.658, de 06 de janeiro de 2012, passa a viger com a seguinte redação:
+**Art. 1º** O caput do Art. 6° da Lei n° 9.658, de 06 de janeiro de 2012, passa a viger com a seguinte redação:
 
 "Art. 60 Fica autorizada a abertura de créditos suplementares até o limite de 20% (vinte por cento) do tOlal da despesa fixada no AnA o desta Lei, mediante a utilização de recursos rrovenientes de:"
 

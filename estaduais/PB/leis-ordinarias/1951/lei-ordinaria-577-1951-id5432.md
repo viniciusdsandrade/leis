@@ -21,8 +21,8 @@ LEI N. 577 de 15 de outubro de 19 51. Concede aumento de subvenção.
 
 O Governador do Estado da Paraíba, Faço saber que o Poder legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 18** - Fica elevada de : 3 600,00 (três mil e seiscentos cruzeiros) para :: 6 000,00 (seis mil cruzei ros), a subvenção concedida à escola gratuita "São José", man tida pelo Ginásio Nossa Senhora de Lourdes, desta Capital, que deverá ser para à diretoria da maela escola.
+**Art. 1º** - Fica elevada de : 3 600,00 (três mil e seiscentos cruzeiros) para :: 6 000,00 (seis mil cruzei ros), a subvenção concedida à escola gratuita "São José", man tida pelo Ginásio Nossa Senhora de Lourdes, desta Capital, que deverá ser para à diretoria da maela escola.
 
-**Art. 29** - A presente Lei entrara em vigôr em Janciro de 195?, devendo constar do futuro orçamento dota ção necessária a êsse pagamento, revogadas as disposições em contrírio. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 15 de outubro de 1951; 630 da Proclamação da Republica.
+**Art. 2º** - A presente Lei entrara em vigôr em Janciro de 195?, devendo constar do futuro orçamento dota ção necessária a êsse pagamento, revogadas as disposições em contrírio. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 15 de outubro de 1951; 630 da Proclamação da Republica.
 
 Publicada no DIARGO OFICIAL desta data. SECRETARIA DO GOVERNO, 16-Outubro-1951

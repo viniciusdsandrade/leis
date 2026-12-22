@@ -21,8 +21,8 @@ LEI N° 433, DE 1 DE FEVEREIRO DE 1950 Autoriza o Govêrno do Estado a abrir o n
 
 O Presidente da Assembléia Legislativa faz sa ber que o Poder Legislativo do Estado decreta e promulg a a seguinte Lei:
 
-**Art. 12** - Fica o Poder Executivo Estadual, au torizado a abrir o crédito de quinhentos mil cruzeiros (C) 500.000,00), para aquisição de pulverizadores a serem ven didos aos agricultores do Estado, pelo prêgo do custo.
+**Art. 1º** - Fica o Poder Executivo Estadual, au torizado a abrir o crédito de quinhentos mil cruzeiros (C) 500.000,00), para aquisição de pulverizadores a serem ven didos aos agricultores do Estado, pelo prêgo do custo.
 
-**Art. 28** - O crédito de que trata o art. 18 po derá ser distribuido en un dos dois organentos, a crité - rio de Governador do Estado.
+**Art. 2º** - O crédito de que trata o art. 18 po derá ser distribuido en un dos dois organentos, a crité - rio de Governador do Estado.
 
-**Art. 30** - Revogan-se as disposições em contrario • Paço da Assembléia Legislativa do Estado da Pa rafta, en 14 de fevereiro de 1950. Jear tendo de hina Presidente re Secretário (Publacado no DIáRIO OFICIAL de 15 de fevereiro de 1950)
+**Art. 3º** - Revogan-se as disposições em contrario • Paço da Assembléia Legislativa do Estado da Pa rafta, en 14 de fevereiro de 1950. Jear tendo de hina Presidente re Secretário (Publacado no DIáRIO OFICIAL de 15 de fevereiro de 1950)

@@ -12,7 +12,7 @@ versao_texto: "texto integral anexado no SAPL municipal; Outros Órgãos 2765276
 fonte: "https://legislacao.portoalegre.rs.gov.br/norma/28205"
 fonte_texto: "https://legislacao.portoalegre.rs.gov.br/media/sapl/public/normajuridica/sirel/Lei%207668.pdf"
 sha256_fonte: "9da7501deaf63b5af7cb36e668fa093de3f7c9b4218fa59c006f03b64ac15fc7"
-sha256_texto: "fa682b0a4bb8a9c962f9923d5e82568c5d6aa5717b10813462418bdb5e68f761"
+sha256_texto: "8b0a387d7a86c32011e0d06f669f2082e8fd1f1f08f5e41fe39c35414ee06510"
 baixado_em: "2026-12-22"
 ---
 
@@ -36,11 +36,11 @@ o PREFEITOMUNICIPAL DE PORTO ALEGRE. Faço saber que a Câmara Municipal aprovou
 
 16~ I
 
-Art. 4Q - As despesas decorrentes da apl icação desta Lei correrão à conta das dotações orçamentárias próprias.
+Art. 4º - As despesas decorrentes da apl icação desta Lei correrão à conta das dotações orçamentárias próprias.
 
-Art. 5Q - Fica o Executivo Municipal autorizado a abrir crédi tos suplementares necessários para a cobertura das despesas decorrentes desta Lei.
+Art. 5º - Fica o Executivo Municipal autorizado a abrir crédi tos suplementares necessários para a cobertura das despesas decorrentes desta Lei.
 
-Art. 6Q - Esta Lei entra em vigor na data de sua publicação, retroagindo seus efeitos a 03 de outubro de 1979.
+Art. 6º - Esta Lei entra em vigor na data de sua publicação, retroagindo seus efeitos a 03 de outubro de 1979.
 
 Tarso Genro, Prefei to. I I Luiz A~berto Ro~rigues, Secretario Municipal de Administração. (
 

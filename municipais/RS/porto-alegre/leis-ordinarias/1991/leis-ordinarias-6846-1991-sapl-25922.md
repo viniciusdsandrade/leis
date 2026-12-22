@@ -12,7 +12,7 @@ versao_texto: "texto integral anexado no SAPL municipal; Processo 2561325613/199
 fonte: "https://legislacao.portoalegre.rs.gov.br/norma/25922"
 fonte_texto: "https://legislacao.portoalegre.rs.gov.br/media/sapl/public/normajuridica/sirel/Lei%206846.pdf"
 sha256_fonte: "0d7fbde987029fc460d2c5c2017db6de095e03aa4105c3bdfffbc116f199c755"
-sha256_texto: "ee1a333ff3f1fca594d7bad304f268f153c57aa563d15a1a6adcb04c11382933"
+sha256_texto: "d972b9c36c3304ea25466c02585ddec2b2770c31a3d45049cdd4b1f406e3f9c6"
 baixado_em: "2026-12-22"
 ---
 
@@ -28,7 +28,7 @@ Faço saber que a C~mara Municipal aprovou e eu san ciono a seguinte Lei:
 
 **Art. 1º** - O inciso X do artigo 3º da Lei nº 4629, de 23 de novembro de 1979, com a redaçio da Lei n2 6063, de 30 de dezembro de 1987, passa a ter o seguinte teor: "X - Salário do Motorista - Fica estabelecido, no horário normal, valor correspondente ao piso salarial do Motorista de Transporte Coletivo Urbano de Porto Alegre, mais encargos sociais."
 
-**Art. 22** - A forma de reajuste obedecerá ~ mesma ~- poca e valor dos reajustes concedidos aos motoristas profissionais do transporte coletivo de Porto Alegre.
+**Art. 2º** - A forma de reajuste obedecerá ~ mesma ~- poca e valor dos reajustes concedidos aos motoristas profissionais do transporte coletivo de Porto Alegre.
 
 **Art. 3º** - Esta Lei entra em vigor na data de sua
 

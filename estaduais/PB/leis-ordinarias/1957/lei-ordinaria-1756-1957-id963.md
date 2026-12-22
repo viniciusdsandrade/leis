@@ -25,8 +25,8 @@ vidor publico, Isidro Placido Ram
 
 O Presidente da Assembléia fas saber que o Poder Legisla tivo do Estado decreta e promulga a seguinte Lei:
 
-**Art. 18** - Fica concedida a pensão mensal de 0$ 850,00 (01 tocentos e cinquenta cruzeiros) a de Maria Virginia Ramalho, do ex-servidor do Estado Isidro Plácido Ramalho.
+**Art. 1º** - Fica concedida a pensão mensal de 0$ 850,00 (01 tocentos e cinquenta cruzeiros) a de Maria Virginia Ramalho, do ex-servidor do Estado Isidro Plácido Ramalho.
 
-**Art. 28** - As despesas decorrentes da presente lei, corre rão por conta da dotação 52, consignada no Capítulo 91, do Orçamento vigente.
+**Art. 2º** - As despesas decorrentes da presente lei, corre rão por conta da dotação 52, consignada no Capítulo 91, do Orçamento vigente.
 
-**Art. 38** - A presente lei entrara em vigor na data de sua publicação, revogadas as disposições em contrário. Paço da Assembléia Legislativa do Estado da Paraíba, 16 de Outubro de 1957. Lu tonio di tri PRESIDENTE — якмісі. 10 SECRETARIO Despio Americo de jucila. 20 SECRETÁRIO
+**Art. 3º** - A presente lei entrara em vigor na data de sua publicação, revogadas as disposições em contrário. Paço da Assembléia Legislativa do Estado da Paraíba, 16 de Outubro de 1957. Lu tonio di tri PRESIDENTE — якмісі. 10 SECRETARIO Despio Americo de jucila. 20 SECRETÁRIO

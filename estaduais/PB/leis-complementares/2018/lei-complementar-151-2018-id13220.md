@@ -29,7 +29,7 @@ O GOVERNADOR DO ESTADO DA PARAIBA:
 
 Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 10** A Lei Complementar Estadual nO 97/20 I O (Lei Orgânica do Ministério Público da Paraíba) passa a vigorar com as seguintes alterações:
+**Art. 1º** A Lei Complementar Estadual nO 97/20 I O (Lei Orgânica do Ministério Público da Paraíba) passa a vigorar com as seguintes alterações:
 
 "Art. 5° (omissis)
 

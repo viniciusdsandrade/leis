@@ -19,6 +19,6 @@ ESTADO DE ALAGOAS ASSEMBLEIA LEGISLATIVA ESTADUAL RESOLUÇÃO N.° 403 de 16 de 
 
 O Presidente da ASSEMBLEIA LEGISLATIVA faz saber que o Poder Legislativo decreta e promulga a seguinte resolução:
 
-**Art. 10** - Concede a Comenda TAVARES BASTOS; ao Insigne Pro fessor JOSÉ SILVIO BARRETO DE MACEDO, natural do município de Pene- do/AL., pelos relevantes serviços prestados a Cultura do Estado e Detentor de inúmeros Títulos acadêmicos, enobrecendo a Galeria dos tantos Alagoanos que dignificaram nossa terra.
+**Art. 1º** - Concede a Comenda TAVARES BASTOS; ao Insigne Pro fessor JOSÉ SILVIO BARRETO DE MACEDO, natural do município de Pene- do/AL., pelos relevantes serviços prestados a Cultura do Estado e Detentor de inúmeros Títulos acadêmicos, enobrecendo a Galeria dos tantos Alagoanos que dignificaram nossa terra.
 
-**Art. 20** - Esta Resolução entra em vigor na data de sua publicação, no Diário Oficial do Estado de Alagoas, revogadas as disposições em contrário. SALA DAS SESSÕES DA ASSEMBLEIA LEGISLATIVA DO ESTADO DE ALAGOAS, em Maceió, 16 de outubro de 1997. JOÃO NETO Presidente DO DE ALAGOAS, em Maceió, 16 de dutubro PUBLICADO NA SECRETARIA DA ASSEMBLEIA LEGISLATIVA DO ESTA de 1997. ENIO BARBOSA LIMA Diretor-Geral\
+**Art. 2º** - Esta Resolução entra em vigor na data de sua publicação, no Diário Oficial do Estado de Alagoas, revogadas as disposições em contrário. SALA DAS SESSÕES DA ASSEMBLEIA LEGISLATIVA DO ESTADO DE ALAGOAS, em Maceió, 16 de outubro de 1997. JOÃO NETO Presidente DO DE ALAGOAS, em Maceió, 16 de dutubro PUBLICADO NA SECRETARIA DA ASSEMBLEIA LEGISLATIVA DO ESTA de 1997. ENIO BARBOSA LIMA Diretor-Geral\

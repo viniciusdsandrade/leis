@@ -23,6 +23,6 @@ O Governador do Estado da Paraíba: Faço saber que o Poder Lorialetivo decreta 
 
 Art. 1f - Pican isentos do pagemento dos texes de consumo dárua o "Hospital Resionel" e o "Colégio Hossa Senhora de Juz", de Guarobira.
 
-**Art. 28** - Este Ini entrará em vicor a partir da sua publicação, revesados as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em hão Pessoa, 20 de novembro de 1956, 688 de Proclamação da Repúbl1- Hario Nidiro ca •
+**Art. 2º** - Este Ini entrará em vicor a partir da sua publicação, revesados as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em hão Pessoa, 20 de novembro de 1956, 688 de Proclamação da Repúbl1- Hario Nidiro ca •
 
 PUBLICADA NO DIARIO OFICIAL DE 27-NOVEMBRO-1956. GABINETE CIVIL, 27-NOVEMBRO-1956. TSSECRTARIO DO GOVERNO .......

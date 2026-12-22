@@ -14,6 +14,8 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 4.197, de 04 de dezembro de 2017
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 Autor~~~~~~~O{.,I D. O. nO
 
 LEI N° 4.197, DE 4 DE DEZEMBRO DE 2017.
@@ -38,13 +40,13 @@ Faço saber que a Assembleia Legislativa do Estado de Rondônia decretou, e eu, 
 
 Major Amarante 390 Arigolândia rto holRO. Cep.:76.801-911 693216.2816 ww . e.ro.gov.br DE FJlDOS ~5TIIDUJl'5 Unidos com o Povo Assemble;a Legíslatilla de Rondôn;a
 
-Art. 40• Quando houver falha na prestação dos serviços por parte das concessionárias, o consumidor para ter direito a desconto na fatura mensal, deverá comprovar comunicação formal com a empresa através do Serviço de Atendimento ao Cliente - SAC,
+Art. 4º• Quando houver falha na prestação dos serviços por parte das concessionárias, o consumidor para ter direito a desconto na fatura mensal, deverá comprovar comunicação formal com a empresa através do Serviço de Atendimento ao Cliente - SAC,
 
 informando a data e horário de início da interrupção, bem como o horário de restabelecimento, sendo que as mesmas deverão abrir protocolo de reclamação ao consumidor.
 
-**Art. 50.** O alcance desta Lei refere-se aos casos de interrupção de abastecimento d'água e fornecimento de energia elétrica superiores a 3 (três) horas ininterruptas, ou, cumulativamente, ocorridos no período de 30 (trinta) dias, base do faturamento da tarifa mensal.
+**Art. 5º.** O alcance desta Lei refere-se aos casos de interrupção de abastecimento d'água e fornecimento de energia elétrica superiores a 3 (três) horas ininterruptas, ou, cumulativamente, ocorridos no período de 30 (trinta) dias, base do faturamento da tarifa mensal.
 
-Art. 60• Esta Lei entra em vigor na data de sua publicação.
+Art. 6º• Esta Lei entra em vigor na data de sua publicação.
 
 ASSEMBLEIA LEGISLATIVA, 4 de dezembro de 2017.
 

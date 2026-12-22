@@ -19,8 +19,8 @@ ESTADO DA PARAIBA SECRETARIA DA ASSEMBLÉIA LEGISLATIVA JOÃO PESSOA, P.B.
 
 LEI N° 173, DE 5 DE NOVEMBRO DE 1948 Concede pensão a Amelia Rosa Cruz. "O Presidente da Assembléia faz saber que o Poder Legislativo do Estado decreta e promulga a seguinte Lei:"
 
-**Art. 18** - Fica concedida a Amelia Rosa Cruz, filha do ex-servidor público, Antonio Minervino da Cruz, y na pensão mensal de trezentos cruzeiros ( $ 300,00 ).
+**Art. 1º** - Fica concedida a Amelia Rosa Cruz, filha do ex-servidor público, Antonio Minervino da Cruz, y na pensão mensal de trezentos cruzeiros ( $ 300,00 ).
 
-**Art. 28** - Esta Lei entrara em vigor a partir de 18 de janeiro de 1949, devendo constar do orçamento a do tação necessária para essa finalidade, revogadas as disposições em contrário. Paço da Assembléia Legislativa do Estado da Paraíba, em 5 de Novembro de 1948. Harisditicabantes PRESIDENTE 18 SECRETARIO / teu zero bavalarel SECRETARI
+**Art. 2º** - Esta Lei entrara em vigor a partir de 18 de janeiro de 1949, devendo constar do orçamento a do tação necessária para essa finalidade, revogadas as disposições em contrário. Paço da Assembléia Legislativa do Estado da Paraíba, em 5 de Novembro de 1948. Harisditicabantes PRESIDENTE 18 SECRETARIO / teu zero bavalarel SECRETARI
 
 MALICADA do Diário OfLaLal de do Doronbro Io Duarterio

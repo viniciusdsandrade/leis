@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 67, de 09 de dezembro de 1992
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 Jk
 
 GOVERNO DO ESTADO DE RONDÔNIA -
@@ -37,7 +39,7 @@ DAS DISPOSIÇÕES PRELIMINARES
 
 DA TERMINOLOGIA
 
-Art. 2Q - Para efeito desta Lei Complementar considera-se:
+Art. 2º - Para efeito desta Lei Complementar considera-se:
 
 1 - PLANO DE CARREIRA, CARGOS E SALÁRIOS - Conjunto de normas e procedimentos que regulam a vida funcional do servidor;
 
@@ -73,4 +75,4 @@ XIII - ASCENÇÃO FUNCIONAL - É a passagem do servidor estável de uma para out
 
 DA ESTRUTURA
 
-Art. 3Q - 0 Plano de Carreira, CargcÀs e Sala
+Art. 3º - 0 Plano de Carreira, CargcÀs e Sala

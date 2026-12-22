@@ -19,10 +19,10 @@ baixado_em: 2026-10-15
 
 O Presidente da ASSEMBLEIA LEGISLATIVA faz saber que o Poder Legislativo decreta e promulga a seguinte resolução:
 
-**Art. 18** - Os titulares dos cargos de direção, efetivos ou comissionados, serão substituidos nas suas ausências, faltas ou impedimentos, por servidores designados por ato da Mesa Diretora.
+**Art. 1º** - Os titulares dos cargos de direção, efetivos ou comissionados, serão substituidos nas suas ausências, faltas ou impedimentos, por servidores designados por ato da Mesa Diretora.
 
-**Art. 29** - Fica revogada a Resolução nº 246, de 03 de no - vembro de 1972.
+**Art. 2º** - Fica revogada a Resolução nº 246, de 03 de no - vembro de 1972.
 
 **Art. 3º** - A critério da Mesa Diretora, poderá ser concedi do aos ocupantes de cargos comissionados e funções gratificadas, 1/3 (um terço) de seus vencimentos, a título de prorrogação de expedien - te, atendida a conveniência do serviço.
 
-**Art. 42** - Esta Resolução entrará em vigor a partir de 1ª de março de 1980, revogando-se as disposições em contrário. SALA DAS SESSÕES DA ASSEMBLÉIA LEGISLATIVA ESTADUAL, em ¡Maceió, 18 de dezembro de 1979. Ne Tavare JOSÉ TAVARES PRESIDENTE Publicado na Secretaria da Assembléia Legislativa Esta - dual, em Maceió, 18 de dezembro de 1979. EDWALDO DE MEIRA BARBOSA Diretor Geral
+**Art. 4º** - Esta Resolução entrará em vigor a partir de 1ª de março de 1980, revogando-se as disposições em contrário. SALA DAS SESSÕES DA ASSEMBLÉIA LEGISLATIVA ESTADUAL, em ¡Maceió, 18 de dezembro de 1979. Ne Tavare JOSÉ TAVARES PRESIDENTE Publicado na Secretaria da Assembléia Legislativa Esta - dual, em Maceió, 18 de dezembro de 1979. EDWALDO DE MEIRA BARBOSA Diretor Geral

@@ -25,7 +25,7 @@ Inclui no Calendário de Eventos Turísticos da Paraíba a Feira Literária de B
 
 o GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 10** Fica incluído no Calendário de Eventos Turísticos da Paraíba a Feira Literária de Boqueirão - FLIBO, realizada no Município de Boqueirão, neste Estado.
+**Art. 1º** Fica incluído no Calendário de Eventos Turísticos da Paraíba a Feira Literária de Boqueirão - FLIBO, realizada no Município de Boqueirão, neste Estado.
 
 **Art. 2** Esta Lei entra em vigor na data de sua publicação.
 

@@ -19,13 +19,13 @@ Dispõe sôbre a fixação de Quadro de Pessoa
 
 02 de setembro de 1968, revigorada pela de n° 245/70, da Assembléia Legislativa
 
-**Art. 12** - São fixados os seguintes cargos:
+**Art. 1º** - São fixados os seguintes cargos:
 
 a) 1 (um) Programador, nível di e 1 (um) Técnico Auxiliar, nível ' 1, no Quadro de Pessoal do Conselho de Contribuintes do Estado;
 
 b) I (M) Programadory, nível 21, no Quadro de Pessoal do Departamen
 
-**Art. 28** - Fica considerado nível 19, o cargo de Perito Criminal do Quadro '
+**Art. 2º** - Fica considerado nível 19, o cargo de Perito Criminal do Quadro '
 
 **Art. 30** - Revogadas as disposições em contrário, a presente Lei entrará em
 
@@ -55,13 +55,13 @@ Dispõe sôbre a fixação de Quadro de Pessoa
 
 02 de setembro de 1968, revigorada pela de n° 245/70, da Assembléia Legislativa
 
-**Art. 12** - São fixados os seguintes cargos:
+**Art. 1º** - São fixados os seguintes cargos:
 
 a) 1 (um) Programador, nível di e 1 (um) Técnico Auxiliar, nível ' 1, no Quadro de Pessoal do Conselho de Contribuintes do Estado;
 
 b) I (M) Programadory, nível 21, no Quadro de Pessoal do Departamen
 
-**Art. 28** - Fica considerado nível 19, o cargo de Perito Criminal do Quadro '
+**Art. 2º** - Fica considerado nível 19, o cargo de Perito Criminal do Quadro '
 
 **Art. 30** - Revogadas as disposições em contrário, a presente Lei entrará em
 

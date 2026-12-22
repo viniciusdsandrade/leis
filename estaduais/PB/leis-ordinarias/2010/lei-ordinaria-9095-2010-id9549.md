@@ -21,9 +21,9 @@ O GOVERNADOR DO ESTADO DA PARAÍBA:
 
 Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 10** As instituições bancárias existentes no Estado ficam obrigadas a instalarem em suas agências e postos de atendimento ao público, biombos ou estruturas similares, de forma a garantir a privacidade visual dos clientes que estão nos caixas de atendimento, isolando-os em relação a operacionalização dos serviços bancários realizados.
+**Art. 1º** As instituições bancárias existentes no Estado ficam obrigadas a instalarem em suas agências e postos de atendimento ao público, biombos ou estruturas similares, de forma a garantir a privacidade visual dos clientes que estão nos caixas de atendimento, isolando-os em relação a operacionalização dos serviços bancários realizados.
 
-**Art. 20** Para o cumprimento do dispositivo nesta Lei, a instalação dos biombos ou estruturas similares deverá ser efetivada no prazo máximo de 90 (noventa) dias da entrada em vigor desta Lei.
+**Art. 2º** Para o cumprimento do dispositivo nesta Lei, a instalação dos biombos ou estruturas similares deverá ser efetivada no prazo máximo de 90 (noventa) dias da entrada em vigor desta Lei.
 
 **Art. 3** 0 Esta Lei entra em vigor na data de sua publicação.
 

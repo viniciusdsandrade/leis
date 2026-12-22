@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 601, de 26 de dezembro de 1994
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 LEI N° 601 , DE 26 DE DEZEMBRO DE 1994.
 
 Autoriza o Poder Executivo a doar
@@ -25,11 +27,11 @@ O GOVERNADOR DO ESTADO DE RONDÔNIA, faço saber que a Assembléia Legislativa d
 
 do a doar bens para as Prefeituras Municipais do Estado e aos Órgãos elencados na relação anexa, que passa a integrar a pre sente Lei.
 
-Art. 2Q - Esta Lei entra em vigor na data de sua publicação. vs
+Art. 2º - Esta Lei entra em vigor na data de sua publicação. vs
 
 \*
 
-Art. 3Q - Revogam-se as disposições em con trário.
+Art. 3º - Revogam-se as disposições em con trário.
 
 Palácio do Governo do Estado de Rondônia, em 26 de dezembro de 1994, 106Q di República.
 

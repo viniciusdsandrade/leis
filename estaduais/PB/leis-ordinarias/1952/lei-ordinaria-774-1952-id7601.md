@@ -21,6 +21,6 @@ LEI Nº 774, de 26 de agôsto de 1952. Autoriza o Poder Executivo a a - brir o c
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 18** - Fica o Poder Executivo autorizado a a brir o crédito especial de G$ 2.880,00 (dois mil, oitocentos • 01 - tenta cruzeiros), destinado ao pagamento a D. Guajarina da Cunha Na roja, pelos serviços prestados ao Departamento de Cooperativiano , nas funçoes de Inspetor de Cooperativas Escobares, no período de 18 de Janeiro a 6 de Abril do corrente ano.
+**Art. 1º** - Fica o Poder Executivo autorizado a a brir o crédito especial de G$ 2.880,00 (dois mil, oitocentos • 01 - tenta cruzeiros), destinado ao pagamento a D. Guajarina da Cunha Na roja, pelos serviços prestados ao Departamento de Cooperativiano , nas funçoes de Inspetor de Cooperativas Escobares, no período de 18 de Janeiro a 6 de Abril do corrente ano.
 
-**Art. 22** - Bevogam-se as disposições em contrá - rio. Palácio do Govêrno do Batado da Paraíba, em Joao Pessoa, 26 de agôsto de 1952; 642 da Proclamação da República. JOSÉ AMÉRICO João Jurema (Publicada no "Diário Oficial" de 30.8.52).
+**Art. 2º** - Bevogam-se as disposições em contrá - rio. Palácio do Govêrno do Batado da Paraíba, em Joao Pessoa, 26 de agôsto de 1952; 642 da Proclamação da República. JOSÉ AMÉRICO João Jurema (Publicada no "Diário Oficial" de 30.8.52).

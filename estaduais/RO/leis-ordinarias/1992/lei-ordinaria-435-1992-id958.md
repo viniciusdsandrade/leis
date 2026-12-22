@@ -27,7 +27,7 @@ O GOVERNADOR DO ESTADO DE RONDÔNIA, faço saber que a Assembléia Legislativa d
 
 #### CAPÍTULO I Do Sistema Estadual de Prevenção, Fiscalização e Repressão de Entorpecentes
 
-**Art. 10** - O Sistema Estadual de Prevenção, Fiscalização e Repressão de Entorpecentes, criado pela Lei Esta dual nº 125, de 28 de julho de 1986, que passa reger-se pelos dispositivos desta Lei, compreende os seguintes órgãos:
+**Art. 1º** - O Sistema Estadual de Prevenção, Fiscalização e Repressão de Entorpecentes, criado pela Lei Esta dual nº 125, de 28 de julho de 1986, que passa reger-se pelos dispositivos desta Lei, compreende os seguintes órgãos:
 
 I - Conselho Estadual de Entorpecentes, co mo Órgão Central;
 
@@ -51,7 +51,7 @@ GOVERNO DO ESTADO DE RONDONIA
 
 02 - neste artigo, bem como exercer outras funções necessárias à con secução dos objetivos definidos no Art. 20. $ 29 - Os órgãos mencionados nos incisos II e seguintes ficam sujeitos à orientação normativa e à supervi são técnica do Conselho Estadual de Entorpecentes, no que tange às atividades inerentes ao Sistema, sem prejuízo da subordinação administrativa aos órgãos em cujas estruturas estiverem integra dos .
 
-**Art. 29** - São objetivos do Sistema Estadual de Prevenção, Fiscalização e Repressão de Entorpecentes:
+**Art. 2º** - São objetivos do Sistema Estadual de Prevenção, Fiscalização e Repressão de Entorpecentes:
 
 I - formular a política estadual de entor pecentes, em obediência às diretrizes do Conselho Federal de En torpecentes, compatibilizar planos estaduais com os planos nacio nais e municipais, bem como fiscalizar a respectiva execução;
 
@@ -73,7 +73,7 @@ GOVERNO DO ESTADO DE RONDÔNIA
 
 #### CAPÍTULO II Do Conselho Estadual de Entorpecentes
 
-**Art. 39** - O Conselho Estadual de Entorpecen tes é constituído pelos seguintes membros:
+**Art. 3º** - O Conselho Estadual de Entorpecen tes é constituído pelos seguintes membros:
 
 I - um representante da Secretaria de Esta do da Justiça e Defesa da Cidadania;
 

@@ -23,11 +23,11 @@ Autoriza o Poder Executivo conceder pen são especial a ADALGISA JACINTO DE OLIV
 
 O GOVERNADOR DO ESTADO DA PARAÍBA: Paço saber que o Poder Legislativo decreta e eu s:mc1ono a seguinte Lei:
 
-**Art. 10** - Fica o Poder Executivo autorizado a conceder, mediante decreto, pensão especial à conta dos recursos do Tesouro, a ADALGISA JACINTO DE OLIVEIRA em valor corresponden te a duas (02) vezes o vencimento do nível 01 do Quadro Permanente do Poder Executivo (Lei no 3.625/70).
+**Art. 1º** - Fica o Poder Executivo autorizado a conceder, mediante decreto, pensão especial à conta dos recursos do Tesouro, a ADALGISA JACINTO DE OLIVEIRA em valor corresponden te a duas (02) vezes o vencimento do nível 01 do Quadro Permanente do Poder Executivo (Lei no 3.625/70).
 
-**Art. 20** - Esta Lei entra em vigor na data de sua publicação.
+**Art. 2º** - Esta Lei entra em vigor na data de sua publicação.
 
-**Art. 30** - Revogam-se as disposições em contrário.
+**Art. 3º** - Revogam-se as disposições em contrário.
 
 PALÃCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 27 de , outu.J;>~o de 1993: 1050 da Proclamação da República.
 

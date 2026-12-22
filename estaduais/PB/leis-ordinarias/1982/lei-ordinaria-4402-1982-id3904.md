@@ -21,9 +21,9 @@ LEI N.º 4.402 junho de 19 82 Dispõe sobre a revisão dos proventos de Serventu
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 19** - Os proventos dos titulares de Cartório, seus Substitutos e Auxiliares da Justiça são revistos, na conformidade desta Lei.
+**Art. 1º** - Os proventos dos titulares de Cartório, seus Substitutos e Auxiliares da Justiça são revistos, na conformidade desta Lei.
 
-**Art. 22** - Os padrões de vencimentos, para efeito do cálculo dos proventos, serão os constantes das tabelas anexas.
+**Art. 2º** - Os padrões de vencimentos, para efeito do cálculo dos proventos, serão os constantes das tabelas anexas.
 
 **Art. 3º** - Além dos padrões estipulados nas Tabelas que se refere o Artigo ll desta lei, os Serventuários alí mencionados fa rão jús a uma Gratificação Judiciária de Inatividade, atribuída mediante sistema de pontos, até o limite de 50, correspondendo cada um a 1,5 (hum vírgula cinco) do valor atribuido à Classe 1, (um) da 3a. Entrância.
 
@@ -49,7 +49,7 @@ c) Para a Classe 3: - 20 pontos, aos Serventuários de 3a. Entrância; - 15 pont
 
 **Art. 5º** - Fica o Poder Executivo autorizado abrir, no corrente exercício, crédito suplementar até a importância de CR$ 20.000.000,00 (vinte milhões de cruzeiros), para fazer face às despesas com o cumprimento da presente Lei.
 
-**Art. 69** - Revogam-se as disposições em contrário. PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em JoãO Pessoa, 22 de junho de 1982; 942 da Proclamação da República. ( Clóvis Bezerra Cavalcanti ) GOVERNADOR Алань звень рем, SECRETÁRIO DO INTERIOR E JUSTIÇA ( Osvaldo Trigueiro do Vale ) SECRETARIO DA ADMINISTRAÇÃO
+**Art. 6º** - Revogam-se as disposições em contrário. PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em JoãO Pessoa, 22 de junho de 1982; 942 da Proclamação da República. ( Clóvis Bezerra Cavalcanti ) GOVERNADOR Алань звень рем, SECRETÁRIO DO INTERIOR E JUSTIÇA ( Osvaldo Trigueiro do Vale ) SECRETARIO DA ADMINISTRAÇÃO
 
 3. ESTADO DA PARAIBA TABELA I (Tabeliães, Escrivães, Oficiais de Registro e CLASSE 1 Protestos, Distribuidor, Contador e Partidor.) ... CR$ 100.800,00 3a. Entrância 2a. Entrância 88.200,00 ...... la. Entrância 75.600,00 ......
 

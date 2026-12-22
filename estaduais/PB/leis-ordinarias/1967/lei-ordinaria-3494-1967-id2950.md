@@ -21,7 +21,7 @@ LEI N° 3.494 , de 17 de Outubro de 1967. Reconhece de utilidade publi ca a Facu
 
 O GOVERNADOR DO ESTADO DA PARAIBAI Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 10** - Fica reconhecida de utilidade pública a Facul dade de Filosofia, de Quarabira neste Estado.
+**Art. 1º** - Fica reconhecida de utilidade pública a Facul dade de Filosofia, de Quarabira neste Estado.
 
 Art. 2? - Esta Lei entrara em vigor a partir da data de sua publicação, revogadas as disposições em contrário. Palácio do Covêrno do Estado da Paraíba, em João Pessoa,
 

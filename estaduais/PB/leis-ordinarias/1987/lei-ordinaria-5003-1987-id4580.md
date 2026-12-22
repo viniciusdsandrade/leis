@@ -25,6 +25,6 @@ O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta 
 
 **Art. 2º** - Fica o Poder Executivo autorizado a proceder regulamentação da presente Lei dentro do prazo de 120 (cento e vinte) dias após o advento da presente Lei.
 
-**Art. 30** - Esta presente Lei entra em vigor na data de sua publicação, revogadas as disposições em contrário. PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa , 29 de dezembro de 1987; 990 da Proclamação da República. TARCISIO DE MIRANDA BURITY GOVERNADOR Gilvan Amorim Navarro Secretário da Saúde Luciano Mariz Maia Secretário do Governo
+**Art. 3º** - Esta presente Lei entra em vigor na data de sua publicação, revogadas as disposições em contrário. PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa , 29 de dezembro de 1987; 990 da Proclamação da República. TARCISIO DE MIRANDA BURITY GOVERNADOR Gilvan Amorim Navarro Secretário da Saúde Luciano Mariz Maia Secretário do Governo
 
 PUB D. OFICIAL Em 0:0 ./ 19 C8 SECRE GOVERNO

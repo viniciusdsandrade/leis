@@ -33,7 +33,7 @@ Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei;
 
 **Art. 2º** - Os objetivos da Semana de Prevenção ao Aborto serão o de conscientizar a mulher paraibana das conseqüências física e psicológica do aborto e a necessidade de utilizar os métodos contraceptivos na relação sexual com seu companheiro.
 
-**Art. 30** - Durante a Semana de Prevenção ao Aborto, a Secretaria de Saúde poderá fazer campanha publicitária, visando mostrar através de divulgação, os mais variados métodos contraceptivos e o risco para vida da mulher, quando esta pratica a interrupção da gravidez.
+**Art. 3º** - Durante a Semana de Prevenção ao Aborto, a Secretaria de Saúde poderá fazer campanha publicitária, visando mostrar através de divulgação, os mais variados métodos contraceptivos e o risco para vida da mulher, quando esta pratica a interrupção da gravidez.
 
 **Art. 4º** - Esta Lei entra em vigor na data de sua publicação.
 

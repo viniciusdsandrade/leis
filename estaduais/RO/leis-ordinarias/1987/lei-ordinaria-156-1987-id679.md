@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 156, de 09 de julho de 1987
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 -
 
 LEI r 156 DE 09 DE JUNHO DE 1987,
@@ -33,13 +35,13 @@ Art. 2- - Os servidores necessários à implan tação e funcionamento das Secre
 
 Art. 3- - Ficam criados, no Anexo I, do Deere to-lei n^ 16, de 20-03-82, do Grupo de Direção e Assessoramento Su penores: 30 (trinta) DAS-1, 20 (vinte) Assessor I - DAS-1, 10 (dez) DAS-2 e 10 (dez) Assessor II - DAS-3.
 
-Art. 4Q - A competência e descrição dos órgãos previstos nesta Lei, bem como a estrutura complementar, serão fixa dos pelo Poder Executivo.
+Art. 4º - A competência e descrição dos órgãos previstos nesta Lei, bem como a estrutura complementar, serão fixa dos pelo Poder Executivo.
 
-**Art. 59** - As despesas decorrentes da execução da presente Lei \ci>l~\erão a conta das dotações orçamentárias, suple mentadas, se neceáááf^io, podendo, igualmente, o Poder Executivo abrir créditos especiai\s\J
+**Art. 5º** - As despesas decorrentes da execução da presente Lei \ci>l~\erão a conta das dotações orçamentárias, suple mentadas, se neceáááf^io, podendo, igualmente, o Poder Executivo abrir créditos especiai\s\J
 
 \* \*"V\*?V m
 
-**Art. 69** - Esta Lei entra em vigor na data de sua publicação,
+**Art. 6º** - Esta Lei entra em vigor na data de sua publicação,
 
 Art. 7- - Revogam-se as disposições em con trario
 

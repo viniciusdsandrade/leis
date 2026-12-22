@@ -21,9 +21,9 @@ LEI N. 2,423, de 12 de de 19 61 Outubro Isabel.
 
 O Governador do Estado da Paralba: Faço saber que o Poder Legislativo deoreta e eu san - ciono a seguinte Lei:
 
-**Art. 18** - Fica o Govêrno do Estado autorizado a conce der un auxilio de até 0$ 100.000,00 (cem m11 cruzeiros) à Escola Normal "Monte Carmelo", do município de Princesa Isabel.
+**Art. 1º** - Fica o Govêrno do Estado autorizado a conce der un auxilio de até 0$ 100.000,00 (cem m11 cruzeiros) à Escola Normal "Monte Carmelo", do município de Princesa Isabel.
 
-**Art. 22** - O orédito para fazer face à despesa criada no art. 18, será aberto através da Secretaria das Finanças.
+**Art. 2º** - O orédito para fazer face à despesa criada no art. 18, será aberto através da Secretaria das Finanças.
 
 Art. 3e - Esta Lei entrará en vigor na data de sua pu blicaçao, revogadas as disposiçoes em contrário. Palácio do Governo do Estado da Paraíba, en João Pes-
 

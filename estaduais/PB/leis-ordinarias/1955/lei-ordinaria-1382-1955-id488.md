@@ -21,7 +21,7 @@ livro rafbaiỊạ do Professor Jose Batista de Melo.
 
 O Governador do Estado da Paralba: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte lei:
 
-**Art. 19** - É aberto à Secretaria de Educação e Saúde, o crédito especial de $ 20.000,00 (vinte mil cruzeiros), destinado a nova edição do livre "Evolução do Ensino na Paraíba", do Professor José Batista de Mélo.
+**Art. 1º** - É aberto à Secretaria de Educação e Saúde, o crédito especial de $ 20.000,00 (vinte mil cruzeiros), destinado a nova edição do livre "Evolução do Ensino na Paraíba", do Professor José Batista de Mélo.
 
 **Art. 2°** - Revogam-se as disposições em contrá rio. Palácio do Govêrho do Estado da Paraíba, em João Pessoa, 16 de dezembro de 1955, 678 da Proclamação da República. peters Товарівима
 

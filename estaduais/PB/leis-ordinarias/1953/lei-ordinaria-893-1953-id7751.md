@@ -21,8 +21,8 @@ LEI N. 893, de 11. de 1953 • de março Autoriza o Govêrno do Esta do a doar, 
 
 O Governador do Estado da Paralba; Faço saber que o Poder Legislativo decreta e eu sanciono a presente Lei:
 
-**Art. 12** - Fica o Govêrno do Estado autorizado a doar, permutar ou vender ao "Sport Club Cabo Branco" um terreno de propriedade do Estado, mecindo uma ária de 4.153 metros qua drados, situado à Avenida Getúlio Vargas, nesta cidade.
+**Art. 1º** - Fica o Govêrno do Estado autorizado a doar, permutar ou vender ao "Sport Club Cabo Branco" um terreno de propriedade do Estado, mecindo uma ária de 4.153 metros qua drados, situado à Avenida Getúlio Vargas, nesta cidade.
 
-**Art. 28** - Esta Lei entrará em vigor na data da sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíha, em 11 de março de 1953; 652 da Proclamação da República.
+**Art. 2º** - Esta Lei entrará em vigor na data da sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíha, em 11 de março de 1953; 652 da Proclamação da República.
 
 Publicada no DIÁRIO OFICIAL desta data. SECFETARIA DO GOVERNO, -MAIÇO-1853 CHARIO

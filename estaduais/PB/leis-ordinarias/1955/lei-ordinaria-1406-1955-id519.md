@@ -21,8 +21,8 @@ LEI N° 1.406, DE 26 DE DEZEMBRO DE 1955. Eleva pensão.
 
 O Presidente da Assembléia fas saber que o Podos Legiada tivo do Estado decreta e promulga a seguinte Leis
 
-**Art. 18** - Fica autorizado o Governador do Estado a ele ¿ var para ($ 600,00 (seiacentos cruzeiros) mensaia a pensão atribuida a Francisca Maciel Loureiro - viuva de Francisco da S1lva Loureiro - • seus filhos.
+**Art. 1º** - Fica autorizado o Governador do Estado a ele ¿ var para ($ 600,00 (seiacentos cruzeiros) mensaia a pensão atribuida a Francisca Maciel Loureiro - viuva de Francisco da S1lva Loureiro - • seus filhos.
 
-**Art. 28** - Para a execução desta Lei o Chefe do Poder I eutivo poderá abrir, no corrente exerelcio, o rédito necesatriognt a importância de ($ 300,00 e até l 1.800,00 no exereleio de 1996.
+**Art. 2º** - Para a execução desta Lei o Chefe do Poder I eutivo poderá abrir, no corrente exerelcio, o rédito necesatriognt a importância de ($ 300,00 e até l 1.800,00 no exereleio de 1996.
 
-**Art. 38** - Revogan-se as disponições em contrário. de Dezambro de 995a Assembléia Logislativa do Batado da Paraíba, 26 PRESIDERTE 18 SECRETÁRIO Eduas Penetenen 28 SECRETÁRIO (Publicado no Dilato no pom I20zciiTivo, de 3a deseebro 1995)
+**Art. 3º** - Revogan-se as disponições em contrário. de Dezambro de 995a Assembléia Logislativa do Batado da Paraíba, 26 PRESIDERTE 18 SECRETÁRIO Eduas Penetenen 28 SECRETÁRIO (Publicado no Dilato no pom I20zciiTivo, de 3a deseebro 1995)

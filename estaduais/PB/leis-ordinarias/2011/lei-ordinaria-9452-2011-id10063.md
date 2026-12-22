@@ -23,13 +23,13 @@ Dispõe sobre a obrigação de discriminar todos os tributos incidentes nos prod
 
 O PRESIDENTE DA ASSEMBLÉIA LEGISLATIVA DO ESTADO DA PARAÍBA Faz saber que a Assembléia Legislativa decreta, e eu, em razão da sanção tácita, nos termos do § 3° c/c C! § 7" do art. 65, da Constituição Estadual, Promulgo a seguinte Lei:
 
-**Art. 10** Os produtos comercializados e os serviços prestados no Estado da Paraíba deverão conter no rótulo ou em qualquer tipo de propaganda todos os valores dos tributos incidentes, de forma visível e discriminada.
+**Art. 1º** Os produtos comercializados e os serviços prestados no Estado da Paraíba deverão conter no rótulo ou em qualquer tipo de propaganda todos os valores dos tributos incidentes, de forma visível e discriminada.
 
 **§ 10** Produto é qualquer bem, móvel ou imóvel, material ou imaterial.
 
 **§ 20** Serviço é qualquer atividade fornecida no mercado de consumo, mediante remuneração, inclusive as de natureza bancária, financeira, de crédito e securitária, salvo as decorrentes das relações de caráter trabalhista.
 
-**Art. 20** O descumprimento do previsto no caput do Art. l° ensejará na aplicação de multa a ser disciplinada em regulamentação, dobrada em caso de reincidência.
+**Art. 2º** O descumprimento do previsto no caput do Art. l° ensejará na aplicação de multa a ser disciplinada em regulamentação, dobrada em caso de reincidência.
 
 **Art. 3°** O fabricante, produtor, construtor, nacional ou estrangeiro, e o importador terão o prazo de 180 (cento e oitenta) dias, a contar da publicação desta Lei, para se adequar à exigência prevista no Art. 1°.
 

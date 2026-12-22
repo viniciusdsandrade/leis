@@ -25,7 +25,7 @@ O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta 
 
 **Art. 2º** - O Govêrno do Estado, através da Secretaria de Educação e Cultura e de seus órgaos técnicos providenciará todos os meios necessários perante a Diretoria do Ensino Secundário, no sentido da autorizaçao para o seu funcionamento e de sua instala çao para o próximo ano de 1962.
 
-**Art. 32** - Ficam criados treze (13) cargos de Professor Catedrático interinos, respectivos às cátedras de que são funda dores, padrao "N" e correspondentes às cadeiras das diversas sé ries, devendo o Poder Publico fazer as nomeaçoes à medida que funcionem as mesmas.
+**Art. 3º** - Ficam criados treze (13) cargos de Professor Catedrático interinos, respectivos às cátedras de que são funda dores, padrao "N" e correspondentes às cadeiras das diversas sé ries, devendo o Poder Publico fazer as nomeaçoes à medida que funcionem as mesmas.
 
 **§ 12** - Para o ato de nomeaçao serao exigidos dos candidatos os requesitos exigidos na Lei Orgânica do Ensino Secundário.
 
@@ -41,6 +41,6 @@ PUBLICADO NO D.O. DESTA CIT1 " 61 Fm22/ 12.
 
 **Art. 5º** - O Ginásio Estadual de Itabaiana instalar-ge-á no Grupo Escolar "Professor Maciel", de Itabaiana.
 
-**Art. 62** - Fica o Govêrno do Estado autorizado a abrir crédito especial necessário para cobertura das despesas previstas na presente lei.
+**Art. 6º** - Fica o Govêrno do Estado autorizado a abrir crédito especial necessário para cobertura das despesas previstas na presente lei.
 
 **Art. 7º** - Revogam-se as disposiçoes em contrário. Palácio do Govêrno do Estado da Paraíba, em Joao Pessoa, de dezembro de 1961; 72º da Proclamação da República.

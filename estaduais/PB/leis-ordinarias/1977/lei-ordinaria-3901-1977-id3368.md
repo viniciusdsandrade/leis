@@ -21,6 +21,6 @@ LEI N.° 3.901 de 19 77 julho Dá denominação ao Colégio Estadual de Pombal.
 
 O GOVERNADOR DO ESTADO DA PARAIBA! Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 18** - Fica denominado Colégio Estadual "Arruda Câmara" o atual Colégio Estadual de Pombal.
+**Art. 1º** - Fica denominado Colégio Estadual "Arruda Câmara" o atual Colégio Estadual de Pombal.
 
 **Art. 2°** - Esta Lei entrará em vigor na data de sua publica ção, revogadas as disposições em contrário. Palácio do Governo do Estado da Paraíba, em João Pessoa, 14 de Julho de 1977; 89° da Proclamação da República.

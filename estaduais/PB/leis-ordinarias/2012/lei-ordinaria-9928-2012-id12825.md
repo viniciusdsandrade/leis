@@ -161,7 +161,7 @@ acrescida de 1% (um por cento) relativamente ao mês em que estiver sendo efetua
 
 **Art. 4°** Fica revogado o § 8° do art. 8° da Lei n° 7.131 , de 05 de julho de 2002.
 
-**Art. 50** Esta Lei entra em vigor na data de sua publicação, produzindo efeitos a partir de 10 de janeiro de 2013.
+**Art. 5º** Esta Lei entra em vigor na data de sua publicação, produzindo efeitos a partir de 10 de janeiro de 2013.
 
 PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, (J7 de dezembro , de 2012; 1240 da Proc!amacão da Re " lica .
 

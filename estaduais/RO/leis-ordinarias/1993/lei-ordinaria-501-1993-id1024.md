@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 501, de 20 de julho de 1993
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 GOVERNADORIA - CASA CIVIL
 
 LEI NQ 501 DE 20 DE JULHO DE 1993.
@@ -23,11 +25,11 @@ O GOVERNADOR DO ESTADO DE RONDÔNIA, faço sa
 
 ber que a Assembléia Legislativa decreta e eu sanciono a seguinte Lei,
 
-**Art. 10** - Fica estabelecida, nos termos dos artigos 16 até 20 e 65, da Lei Complementar nõ 67, de 09 de dezem bro de 1992, a partir de 10 de abril de 1992, a lotação numérica, discriminada dos cargos da Secretaria de Estado da Segurança Pú blica, no Anexo Único a esta Lei.
+**Art. 1º** - Fica estabelecida, nos termos dos artigos 16 até 20 e 65, da Lei Complementar nõ 67, de 09 de dezem bro de 1992, a partir de 10 de abril de 1992, a lotação numérica, discriminada dos cargos da Secretaria de Estado da Segurança Pú blica, no Anexo Único a esta Lei.
 
 Art. 2õ - Esta Lei entra em vigor na data de sua publicação.
 
-**Art. 30** - Revogam-se as disposições em con
+**Art. 3º** - Revogam-se as disposições em con
 
 C trário.
 

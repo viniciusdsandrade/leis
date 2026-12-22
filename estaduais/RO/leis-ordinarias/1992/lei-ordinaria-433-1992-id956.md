@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 433, de 24 de julho de 1992
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 3Í 4«^-\*.,
 
 LEI NQ 43 3 24 DE JULHO DE 1992.
@@ -23,15 +25,15 @@ conceder gratificação de Ris\_ co de Vida que especifica , e dá outras provid
 
 0 GOVERNADOR DO ESTADO DE RONDÔNIA, faço saber que a Assembléia Legislativa decreta e eu sanciono a se guinte Lei:
 
-Art. 1Q - Fica o Poder Executivo au
+Art. 1º - Fica o Poder Executivo au
 
 torizado a conceder a gratificação de Risco de Vida aos ocupantes dos cargos de Motorista de Veículos Leves, Pesados e Operador de Má quinas.
 
-Art. 2Q - Os percentuais das Grati. ficações devidas aos ocupantes das categorias citadas no artigo an terior, são os constantes do Anexo I desta Lei.
+Art. 2º - Os percentuais das Grati. ficações devidas aos ocupantes das categorias citadas no artigo an terior, são os constantes do Anexo I desta Lei.
 
 **Art. 3°** - A Gratificação de que trata a presente Lei, sobre a qual incidirá a contribuição previ\_ denciãria não será considerada como base de cálculo de vantagem. Art. 49 - As despesas decorrentes da aplicação desta Lei, correrão por conta do orçamento vigente do Departamento de Estradas de Rodagem/DER-RO.
 
-Art. 5Q - Esta Lei entra em vigor na data de sua publicação, retroagindo seus efeitos a partir de 01 de abril de 1992.
+Art. 5º - Esta Lei entra em vigor na data de sua publicação, retroagindo seus efeitos a partir de 01 de abril de 1992.
 
 rt. 6Q - Revogam-se as disposições em contrário.
 

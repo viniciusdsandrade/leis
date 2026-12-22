@@ -21,7 +21,7 @@ LEI N. 231, de 29 de NO1903RO transforma funcoes em car. gos publicos e reesirut
 
 O Governador do Estado da Paraíba; Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei :
 
-**Art. 19** - Passam a denominar-se cargos públicos as funçõos que na administração estadual. vêm sendo pre enchidas pelo pessoal mensalista a que se referem os Decre tos-Lois nº 1/18, de 8 de fevereiro de 1948 e nº 365, de 30 de novembro de 1942. Parágrofo único - São considerados providos - nêsses carços os ocupantes das funções de mensalistas aludidas nêste artico, independente do qualquer outra exigência.
+**Art. 1º** - Passam a denominar-se cargos públicos as funçõos que na administração estadual. vêm sendo pre enchidas pelo pessoal mensalista a que se referem os Decre tos-Lois nº 1/18, de 8 de fevereiro de 1948 e nº 365, de 30 de novembro de 1942. Parágrofo único - São considerados providos - nêsses carços os ocupantes das funções de mensalistas aludidas nêste artico, independente do qualquer outra exigência.
 
 **Art. 2º** - Os vencimentos dos cargos ora criados corresponderão aos salários atualmente percebidos pe - los servidores beneficiados por esta lei, os quais serão enquadrados no padrão equivalente ou no imediatamente in - ferior, assegurando-se, nêste caso, o pagamento da diferen ça até a primeira promoção ou aumento que o servidor obtiver •
 
@@ -35,7 +35,7 @@ Publicado no dia 1ª de dezembro corrente no DIÁRIO OFICIAL Secretaria de Gové
 
 **Art. 5º** - Dentro de 30 dias após a publicação - desta lei, o Departamento do Serviço Público publicará a relação nominal dos servidores atingidos, com a nova e a anterior sitvação de cada un e providenciará a expedição ou apos tila, conforme o caso, dos respectivos títulos.
 
-**Art. 60** - 0 pagamento dos vencimentos dos car - nos criedos por esta lei, no corrente exercício, correrá à conta das detações vicentes, destinadas aos servidores efeti vados.
+**Art. 6º** - 0 pagamento dos vencimentos dos car - nos criedos por esta lei, no corrente exercício, correrá à conta das detações vicentes, destinadas aos servidores efeti vados.
 
 - 3-
 

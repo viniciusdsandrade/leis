@@ -21,7 +21,7 @@ O GOVERNADOR DO ESTADO DE RONDÔNIA, faço saber que a Assem bléia Legislativa 
 
 ### TÍTULO I DAS CONCEITUAÇÕES GERAIS
 
-**Art. 19** - Esta Lei regula a remuneração dos policiais-milita res da Polícia Militar do Estado de Rondônia, a qual compreende vencimentos ou proventos e indenizações, e dispõe sobre outros direitos.
+**Art. 1º** - Esta Lei regula a remuneração dos policiais-milita res da Polícia Militar do Estado de Rondônia, a qual compreende vencimentos ou proventos e indenizações, e dispõe sobre outros direitos.
 
 **Art. 29** - Para os efeitos desta Lei, adotam-se as seguintes conceituações :
 

@@ -25,14 +25,14 @@ O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e
 
 **Art. 2º** - As condições do financiamento, no que respeita ao desembolso, prazos de carência e amortização e forma de pa gamento, serão negociados entre o Governo do Estado e a Caixa Econô mica Federal.
 
-**Art. 38** - Os encargos do financiamento a ser contratado não poderão exceder os limites estabelecidos pelo Banco Cen - tral do Brasil para operações da espécie.
+**Art. 3º** - Os encargos do financiamento a ser contratado não poderão exceder os limites estabelecidos pelo Banco Cen - tral do Brasil para operações da espécie.
 
-**Art. 49** - Para garantia do financiamento de que trata a presente lei, fica autorizado o Poder Executivo a vincular quo tas do Imposto sobre Circulação de Mercadorias - I.C.M., se obriga a consignar anualmente, em seu Orçamento, durante o prazo de vigência do contrato, recursos necessários à amortização do principal, ju ros e correção monetária.
+**Art. 4º** - Para garantia do financiamento de que trata a presente lei, fica autorizado o Poder Executivo a vincular quo tas do Imposto sobre Circulação de Mercadorias - I.C.M., se obriga a consignar anualmente, em seu Orçamento, durante o prazo de vigência do contrato, recursos necessários à amortização do principal, ju ros e correção monetária.
 
-**Art. 59** - Para utilização dos recursos nas finalida-
+**Art. 5º** - Para utilização dos recursos nas finalida-
 
 des previstas por esta lei, o Poder Executivo fica autorizado promover a abertura dos créditos adicionais que se fizerem necessários, em favor da Secretaria do Interior e Justiça.
 
-**Art. 69** - A administração estadual consignará nos Orçamentos dos exercícios financeiros subsequentes, as dotações necessárias ã cobertura das amortizações do principal e encargos da operação contratada.
+**Art. 6º** - A administração estadual consignará nos Orçamentos dos exercícios financeiros subsequentes, as dotações necessárias ã cobertura das amortizações do principal e encargos da operação contratada.
 
-**Art. 79** - Esta Lei entrara em vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Governo do Estado da Paraíba, em João Pessoa, 22 de junho de 1977; 899 da Proclamação da República. IVAN BICHARA SOBREIRA LAMC Joacil de Brito Pereira
+**Art. 7º** - Esta Lei entrara em vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Governo do Estado da Paraíba, em João Pessoa, 22 de junho de 1977; 899 da Proclamação da República. IVAN BICHARA SOBREIRA LAMC Joacil de Brito Pereira

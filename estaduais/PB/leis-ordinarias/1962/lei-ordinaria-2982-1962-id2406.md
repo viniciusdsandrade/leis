@@ -21,8 +21,8 @@ LEI N.° 2.982 , de 27 de de 19 62 dezembro Abre à Secretaria da Viação e O b
 
 O GOVERNADOR DO ESTADO DA PARAIBA I Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 18** - É aberto à Secretaria da Viação e Obras Públicas, com a vigência de dois exercícios, o crédito especial de dezesseis milhões de cruzeiros (0$16.000.000,00), sendo C.. 8.000.000,00 destinados à aquisição de transformadores elétri - cos e ($8.000.000,00 para a instalação de rêde elétrica na zona rural de Alagoinha, Vila do Conde e Granjas Reunidas Gravatá.
+**Art. 1º** - É aberto à Secretaria da Viação e Obras Públicas, com a vigência de dois exercícios, o crédito especial de dezesseis milhões de cruzeiros (0$16.000.000,00), sendo C.. 8.000.000,00 destinados à aquisição de transformadores elétri - cos e ($8.000.000,00 para a instalação de rêde elétrica na zona rural de Alagoinha, Vila do Conde e Granjas Reunidas Gravatá.
 
-**Art. 28** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João 745 da Proclanção da Repúbl1 - Pessoa, 27 de dezembro de 1962; ca• ни:
+**Art. 2º** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João 745 da Proclanção da Repúbl1 - Pessoa, 27 de dezembro de 1962; ca• ни:
 
 PUBLICADO NO D. OFICIAL DESTA DATA Em 28: 12 \_/ 12021 Rep.

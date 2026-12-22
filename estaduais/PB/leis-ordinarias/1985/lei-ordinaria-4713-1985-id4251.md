@@ -21,7 +21,7 @@ LEI N.° 4.713 junho Reajusta vencimentos, salários, gratificações, soldos e 
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 19** - São reajustados os níveis de retribuição dos servidores civis do Estado - ativos e inativos - de conformidade com os critérios desta Lei e valores mensais fixados em seus Anexos, de acordo com o seguinte detalhamento:
+**Art. 1º** - São reajustados os níveis de retribuição dos servidores civis do Estado - ativos e inativos - de conformidade com os critérios desta Lei e valores mensais fixados em seus Anexos, de acordo com o seguinte detalhamento:
 
 I - o vencimento dos cargos de provimento efetivo inte grantes dos Quadros Permanentes do Serviço Civil da Administração Direta do Poder Executivo, da Secretaria do Tribunal de Justiça, da Corregedoria-Geral da Justiça e da Secretaria do Tribunal de Contas (Anexo I - Tabelas 1, 2, 3, 4, 5, 6, 7 e 8);
 
@@ -57,13 +57,13 @@ XIV - os salários dos servidores do Quadro Espe cial da Administração Direta 
 
 **§ 29** - Os servidores regidos pelo Direito do Trabalho ou que pertençam ao Quadro Especial da Lei Complementar n° 25/81 que ocupem funções para as quais se exija diploma de curso su perior terão o piso salarial mínimo em valor correspondente ao ní - vel de vencimento inicial estabelecido para as categorias funcionais do Grupo Outras Atividades de Nível Superior - ANS-900 (Anexo XV -Ta bela Unica).
 
-**Art. 28** - O soldo dos Policiais-Militares - ativos e inativos - fica reajustado para os valores constantes do A- nexo XXIII, obedecidos os indices de Escalonamento Vertical fixados no artigo 112, da Lei nº 4.410, de 12 de agosto de 1982.
+**Art. 2º** - O soldo dos Policiais-Militares - ativos e inativos - fica reajustado para os valores constantes do A- nexo XXIII, obedecidos os indices de Escalonamento Vertical fixados no artigo 112, da Lei nº 4.410, de 12 de agosto de 1982.
 
 Parágrafo Único - A etapa Escalonada paga atualmente em caráter especial aos Policiais-Militares, fica reduzida, em relação a cada beneficiário, à metade de seu soldo.
 
-**Art. 38** - Os proventos dos funcionários civis inativos são reajustados de acordo com o Anexo XXIV - Tabela Única, respeitados, quando for o caso, os critérios de identidade de categoria e/ou a equivalência de funções com os servidores em atividade, estabelecidos no § 18, do artigo 73, da Constituição do Estado da Paraiba.
+**Art. 3º** - Os proventos dos funcionários civis inativos são reajustados de acordo com o Anexo XXIV - Tabela Única, respeitados, quando for o caso, os critérios de identidade de categoria e/ou a equivalência de funções com os servidores em atividade, estabelecidos no § 18, do artigo 73, da Constituição do Estado da Paraiba.
 
-**Art. 49** - A concessão de gratificação de as - sessoria especial para servidores estaduais obedecerá, em termos per centuais incidentes sobre a retribuição, aos seguintes limites: 50₴
+**Art. 4º** - A concessão de gratificação de as - sessoria especial para servidores estaduais obedecerá, em termos per centuais incidentes sobre a retribuição, aos seguintes limites: 50₴
 
 I - nível DAS-2 e DAS-3: 45%
 
@@ -75,15 +75,15 @@ IV - nivel DAS-6
 
 Parágrafo Único - Observados os limites fixados no "caput" deste artigo, ficam majoradas em 100% (cem por cento) as gratificações de assessoria especial cuja concessão não tenha ocorrido em correspondência a nível próprio de retribuição.
 
-**Art. 59** - As pensões pagas à conta do Estado são reajustadas em 100% (cem por cento).
+**Art. 5º** - As pensões pagas à conta do Estado são reajustadas em 100% (cem por cento).
 
-**Art. 69** - É fixado em CR$ 6.400/ (seis mil e quatrocentos cruzeiros), por dependente, o valor de cada cota Salário-Família.
+**Art. 6º** - É fixado em CR$ 6.400/ (seis mil e quatrocentos cruzeiros), por dependente, o valor de cada cota Salário-Família.
 
-**Art. 79** - Fica majorado em 90% (noventa por cento) o valor de cada uma das cotas percebidas pelos funcionários ativos da Secretaria das Finanças, de que tratam os artigos 19, 29 e 39, da Lei n° 3.364, de 29 de novembro de 1965.
+**Art. 7º** - Fica majorado em 90% (noventa por cento) o valor de cada uma das cotas percebidas pelos funcionários ativos da Secretaria das Finanças, de que tratam os artigos 19, 29 e 39, da Lei n° 3.364, de 29 de novembro de 1965.
 
-**Art. 89** - São reajustados em 90% (noventa por cento) os valores dos níveis de vencimento das categorias funcionais que integram o Quadro de Pessoal dos Órgãos de Regime Especial insti tuídos em razão da Lei n° 4.585, de 14 de março de 1984.
+**Art. 8º** - São reajustados em 90% (noventa por cento) os valores dos níveis de vencimento das categorias funcionais que integram o Quadro de Pessoal dos Órgãos de Regime Especial insti tuídos em razão da Lei n° 4.585, de 14 de março de 1984.
 
-**Art. 99** - A Progressão Funcional dos titulares de cargos de provimento efetivo de Técnico de Controle Externo e de Auxiliar de Controle Externo do Tribunal de Contas (Anexo XIII - Tabela 2) e de Técnico de Controle Interno e de Auxiliar de Controle Interno da Auditoria-Geral do Estado (Anexo XIII - Tabela 3), constituída de cinco (5) níveis, dar-se-á para o nível imediatamente su- ionário, à medida em que este for comple- perior ao ocupado pelo fum tando, respectivamente, 7, 14, 21 e 28 anos de serviço público.
+**Art. 9º** - A Progressão Funcional dos titulares de cargos de provimento efetivo de Técnico de Controle Externo e de Auxiliar de Controle Externo do Tribunal de Contas (Anexo XIII - Tabela 2) e de Técnico de Controle Interno e de Auxiliar de Controle Interno da Auditoria-Geral do Estado (Anexo XIII - Tabela 3), constituída de cinco (5) níveis, dar-se-á para o nível imediatamente su- ionário, à medida em que este for comple- perior ao ocupado pelo fum tando, respectivamente, 7, 14, 21 e 28 anos de serviço público.
 
 **Art. 10** - A Progressão Funcional dos ocupantes de cargos de provimento efetivo do Grupo Policia Civil e Justiça - PCJ-600, constituída de cinco (5) níveis - (Anexo XIV), dar-se-á pa-
 

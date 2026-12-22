@@ -19,8 +19,8 @@ GOVERNO DA PARAÍBA LE N. 1.529 de 11 de setembro de 19 56 Abro ' publicas pela 
 
 O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta • eu sanciono a seguinte Lei:
 
-**Art. 18** - Fica aberto, pela Secretaria da V1 ação e Obras Públicas, o crédito especial de novecentos m1l cruzelros (@$ 900.000,00), destinado à conclusão das obras de ampliação do Teatro Santa Rosa, desta Capital.
+**Art. 1º** - Fica aberto, pela Secretaria da V1 ação e Obras Públicas, o crédito especial de novecentos m1l cruzelros (@$ 900.000,00), destinado à conclusão das obras de ampliação do Teatro Santa Rosa, desta Capital.
 
-**Art. 20** - Revogam-se as disposições em con - trario. Palácio do Govêrno do Estado da Paraíba, João Pessoa, 1I de setembro de 1956, 68e da Proclamação da Re pública. Karis Hidric
+**Art. 2º** - Revogam-se as disposições em con - trario. Palácio do Govêrno do Estado da Paraíba, João Pessoa, 1I de setembro de 1956, 68e da Proclamação da Re pública. Karis Hidric
 
 PUBLICADA NO DIARIO OFICIAL DESTA DATA. GABINETE CIVIL, 13-setembro-1956. (Joacil de Brito Pereira) SECRETARIO DO GOVÊRNO

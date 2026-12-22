@@ -27,9 +27,9 @@ O GOVERNADOR DO ESTADO DA PARAÍBA:
 
 Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 10** Fica instituída a Política Estadual de Combate, Prevenção e Administração das Consequências Ocasionadas pela Seca e Estiagem no Estado da Paraíba, com a finalidade de preservar e restaurar os processos ecológicos essenciais ao ecossistema, disciplinando a execução das ações, obras e serviços necessários para implementação da mesma.
+**Art. 1º** Fica instituída a Política Estadual de Combate, Prevenção e Administração das Consequências Ocasionadas pela Seca e Estiagem no Estado da Paraíba, com a finalidade de preservar e restaurar os processos ecológicos essenciais ao ecossistema, disciplinando a execução das ações, obras e serviços necessários para implementação da mesma.
 
-**Art. 20** A Política Estadual a que se refere o art. 10 orienta-se pelos seguintes princípios:
+**Art. 2º** A Política Estadual a que se refere o art. 10 orienta-se pelos seguintes princípios:
 
 I - a economia do Estado está interligada em todos os setores de atividade, tanto econômico como social; 11 - da prioridade da prevenção dos efeitos da seca e estiagem no Estado da Paraíba sobre o tratamento;
 
@@ -37,7 +37,7 @@ III - para que os proveitos da Política Estadual possam ser efetivos e os seus 
 
 IV - as operações da Política Estadual constituem patrimônio de alto valor econômico e social e como tal devem ser consideradas nas ações de planejamento, execução e manutenção, de modo a assegurar otimização dos recursos e ações. 0. . O.
 
-**Art. 30** A Política Estadual tem por objetivos: l!r "'-
+**Art. 3º** A Política Estadual tem por objetivos: l!r "'-
 
 I - assegurar os benefícios do combate, prevenção e administração das consequências ocasionadas pela seca e estiagem no Estado da Paraíba a toda parcela da população economicamente ativa ligada aos setores atingidos pelos fenômenos naturais. acima;
 

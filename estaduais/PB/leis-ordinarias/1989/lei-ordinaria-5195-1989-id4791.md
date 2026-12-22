@@ -25,15 +25,15 @@ O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta 
 
 Art. lQ - O valor dos vencimentos dos membros do Ministério Público Estadual passa a ser o constante do Anexo a esta Lei.
 
-Art. 2Q - Permanece inalterada em 2 1 0 (dois inteiros) sobre o respectivo vencimento a representação mensal devida aos roem- bros do Ministério Público.
+Art. 2º - Permanece inalterada em 2 1 0 (dois inteiros) sobre o respectivo vencimento a representação mensal devida aos roem- bros do Ministério Público.
 
-Art. 3Q - A gratificação adicional por tempo de serviço, devida aos beneficiários da presente Lei, será calculada na base de 1% (hum por cento) por anuênio, até 35 (trinta e cinco).
+Art. 3º - A gratificação adicional por tempo de serviço, devida aos beneficiários da presente Lei, será calculada na base de 1% (hum por cento) por anuênio, até 35 (trinta e cinco).
 
-Art. 4Q - As vantagens a que se refere esta Lei sao extensivas aos inativos e pensionistas da carreira do Ministério PÚblico.
+Art. 4º - As vantagens a que se refere esta Lei sao extensivas aos inativos e pensionistas da carreira do Ministério PÚblico.
 
-Art. 5Q - Os vencimentos dos membros do Ministério Público serão automaticamente reajustados, nos termos e na forma previstos nos artigos 44 e 45 das disposições constitucionais transitórias da Constituição Estadual vigente.
+Art. 5º - Os vencimentos dos membros do Ministério Público serão automaticamente reajustados, nos termos e na forma previstos nos artigos 44 e 45 das disposições constitucionais transitórias da Constituição Estadual vigente.
 
-**Art. 60** - ~ fixado em trinta e oito cruzados novos e vinte centavos (NCz$ 38,20) o valor de cada cota de salário família.
+**Art. 6º** - ~ fixado em trinta e oito cruzados novos e vinte centavos (NCz$ 38,20) o valor de cada cota de salário família.
 
 /nvs
 
@@ -43,11 +43,11 @@ li / 19ff '"'· RN .'.D OR
 
 - GOVERNO DO mADO DA PARAIBA -2-
 
-**Art. 70** - As despesas decorrentes da aplica- cão desta Lei correrão a conta da dotação própria consignada no areamento do F.stado ao Ministério Público, ficando o Poder Executivo autorizado a abrir, no corrente exercício financeiro, os créditos suplementare s que se fizerem necessários.
+**Art. 7º** - As despesas decorrentes da aplica- cão desta Lei correrão a conta da dotação própria consignada no areamento do F.stado ao Ministério Público, ficando o Poder Executivo autorizado a abrir, no corrente exercício financeiro, os créditos suplementare s que se fizerem necessários.
 
-**Art. 80** - Esta Lei entrará em vigor na data de sua puhlicacão, produzindo seus efeitos financeiros a partir dP. 19 ne outubro no ano corrente.
+**Art. 8º** - Esta Lei entrará em vigor na data de sua puhlicacão, produzindo seus efeitos financeiros a partir dP. 19 ne outubro no ano corrente.
 
-**Art. 99** - Revogam-se as disposições em centrá- rio.
+**Art. 9º** - Revogam-se as disposições em centrá- rio.
 
 PALÃCIO DO GOVERNO DO ESTADO DA PARA!BA, em João Pessoa,10 de novembro de 1989; 1010 da Proclamação da "República.
 

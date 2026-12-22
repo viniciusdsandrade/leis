@@ -21,8 +21,8 @@ LEI N.° 4.340 dezembro Reconhece de Utilidade Públi ca a Parnaso Recreativa da
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 12** - Fica reconhecida de Utilidade Pública a Par- naso Recreativa da Poética Popular (PREPOP), com sede na cidade de Guarabira.
+**Art. 1º** - Fica reconhecida de Utilidade Pública a Par- naso Recreativa da Poética Popular (PREPOP), com sede na cidade de Guarabira.
 
-**Art. 22** - Esta Lei entrará em vigor na data de sua pu blicação, revogadas as disposições em contrário. PALÁCIO DO GOVERNO DO ESTADO DA PARAIBA, em João Pessoa, de 1981; 93º da Proclamação da República. 17 de dezembro (Tarcísio de Miranda Burity) GOVERNADOR (Ananias Pordeus Gadelha) SECRETÁRIO DO INTERIOR E JUSTIÇA
+**Art. 2º** - Esta Lei entrará em vigor na data de sua pu blicação, revogadas as disposições em contrário. PALÁCIO DO GOVERNO DO ESTADO DA PARAIBA, em João Pessoa, de 1981; 93º da Proclamação da República. 17 de dezembro (Tarcísio de Miranda Burity) GOVERNADOR (Ananias Pordeus Gadelha) SECRETÁRIO DO INTERIOR E JUSTIÇA
 
 PUBLICADO NO D. OFILIAL DESTA DATA Em 291/2/1921 Synedis

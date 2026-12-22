@@ -25,9 +25,9 @@ O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta 
 
 Art. lQ - Denomina de "OSCAR MOURA", a Praça de Esporte localizada no Distrito de Riachão, no Município de Araruna.
 
-Art. 2Q - Esta Lei entra em vigor na data de sua p~ blicação.
+Art. 2º - Esta Lei entra em vigor na data de sua p~ blicação.
 
-Art. 3Q - Revogam-se as disposições em contrário.
+Art. 3º - Revogam-se as disposições em contrário.
 
 PALÃCIO DO GOVERNO DO ESTADO DA PARA!BA, em João Pessoa, 28 de agosto de 1992; 1040 da Proclamação da República.
 

@@ -21,6 +21,6 @@ LEI N$ 1,869, DE 12 DE NOVEMBRO DE 1958. Concede subvenção.
 
 O Presidente da Assembléia faz saber que o Poder Legislativo do Estado decreta e promulga a seguinte Leis
 
-**Art. 18** - É concedida à Sociedade "São Vicente de Paulai, de João Pessoa, uma subvenção mensal de G 5.000,00 ( cinco mil cruzeiros).
+**Art. 1º** - É concedida à Sociedade "São Vicente de Paulai, de João Pessoa, uma subvenção mensal de G 5.000,00 ( cinco mil cruzeiros).
 
-**Art. 28** - A presente Lei entrara en vigor a par tir de 18 de Janeiro do corrente exercício, revogadas as dig posições em contrário. Paço da Assembléia Legislativa do Estado da Paraí ban2 de Novembro de 1958. 18 VICE - PRESIDENTE EM EXERCÍCIO Transio demaula Sar 18 SECRETARIO
+**Art. 2º** - A presente Lei entrara en vigor a par tir de 18 de Janeiro do corrente exercício, revogadas as dig posições em contrário. Paço da Assembléia Legislativa do Estado da Paraí ban2 de Novembro de 1958. 18 VICE - PRESIDENTE EM EXERCÍCIO Transio demaula Sar 18 SECRETARIO

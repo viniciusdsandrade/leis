@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 662, de 25 de junho de 1996
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 GOVERNO DO ESTADO DE RONDÔNIA
 
 LEI N2 662 , DE 25 DE JUNHO DE 1996 <
@@ -25,13 +27,13 @@ Declara de utilidade pública a Associação de Meninos e Meni nas Trabalhadores
 
 ço saber que a Assembléia Legislativa decreta e eu sanciono a seguinte Lei:
 
-**Art. 12** - Fica declarada de utilidade
+**Art. 1º** - Fica declarada de utilidade
 
 pública a Associação de Meninos e Meninas Trabalhadores de Cere jeiras-AMMTC, com sede na cidade de Cerejeiras.
 
 Art. 2^ - Esta Lei entra em vigor na data de sua publicação.
 
-**Art. 32** - Revogam-se as disposições em contrário.
+**Art. 3º** - Revogam-se as disposições em contrário.
 
 Palácio do Governo do Estado de Rondo nia, em 25 de junho de 1996, 1082 da República.
 

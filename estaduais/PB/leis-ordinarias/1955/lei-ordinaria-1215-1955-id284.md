@@ -21,11 +21,11 @@ LEI N. 1.215, de 50 de de 19 55 junho Ixtinrio e cris carens no medro Permanente
 
 O Governador do Estado da Paraíba,: son sabor que o Foror Lorislativo decrete e nte Del:
 
-**Art. 18** - Pies ertinto e coper de ircistente Pinanças, criado pelo Decreto-Toi Tecnico de Secr ro de 1947. 960, de 26 de fr
+**Art. 1º** - Pies ertinto e coper de ircistente Pinanças, criado pelo Decreto-Toi Tecnico de Secr ro de 1947. 960, de 26 de fr
 
-**Art. 28** - É criado e cargo de Sub-Procuredor Piscel, pedrão U, incluído entro os isclados de provinento efeti- medro Permanente do Estado, lotado na Secreterio das Finan vo an Parcerofo unico - O Sub-Procurador Fiscal se- ré nomeado pelo Governador de Estado, respeitedes as mesmas condi cocs exigidos pere o previnento do carvo de Procurador.
+**Art. 2º** - É criado e cargo de Sub-Procuredor Piscel, pedrão U, incluído entro os isclados de provinento efeti- medro Permanente do Estado, lotado na Secreterio das Finan vo an Parcerofo unico - O Sub-Procurador Fiscal se- ré nomeado pelo Governador de Estado, respeitedes as mesmas condi cocs exigidos pere o previnento do carvo de Procurador.
 
-**Art. 38** - Ao Sub-Procurador Fiscal compete:
+**Art. 3º** - Ao Sub-Procurador Fiscal compete:
 
 a) substituir o Procurador Fiscal nas suas fal tas e impedi entos;
 

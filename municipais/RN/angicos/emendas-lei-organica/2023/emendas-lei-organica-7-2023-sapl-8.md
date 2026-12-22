@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.angicos.rn.leg.br/norma/8"
 fonte_texto: "https://sapl.angicos.rn.leg.br/media/sapl/public/normajuridica/2023/8/emenda_a_lei_organica_007-2023.pdf"
 sha256_fonte: "0a5e89932f30bdc6373ed5b014fca642cc57cc95f61a51c874f9853475bf6012"
-sha256_texto: "43444d1a4ec1f0c4ccd9b0c77299ecb1c6f282b4ac88a66e23dea62b4b76d6e5"
+sha256_texto: "f35a73504fde435ae271dd82ecf564fdaaea04d967506eb2afd0345a3618bd71"
 baixado_em: "2026-10-15"
 ---
 
@@ -71,7 +71,7 @@ EMAIL:camaraangicos @@yahoo.com.br casos dos impedimentos justificados na notifi
 
 II - Fiscalizada e avaliada, pelo Vereador autor da emenda, quanto aos resultados obtidos. § 11 A não execução da programação orçamentária das emendas parlamentares previstas neste artigo implicará em crime de responsabilidade, nos termos da legislação aplicável.
 
-**Art. 39** Esta Proposta de Emenda à Lei Orgânica entra em vigor na data de sua publicação, revogando-se as disposições em contrário. Gabinete da Presidência da Câmara Municipal de Angicos, em 27 de novembro de 2023. Clóves Tibúrcio da Costa Presidente da Mesa Diretora Editeuza pathares Lopes Vice-Presidente da Mesa Diretora
+**Art. 3º** Esta Proposta de Emenda à Lei Orgânica entra em vigor na data de sua publicação, revogando-se as disposições em contrário. Gabinete da Presidência da Câmara Municipal de Angicos, em 27 de novembro de 2023. Clóves Tibúrcio da Costa Presidente da Mesa Diretora Editeuza pathares Lopes Vice-Presidente da Mesa Diretora
 
 Palacio Vereador Severino dos Ramos Martins
 

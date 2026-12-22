@@ -23,7 +23,7 @@ Dispõe sobre a atualização dos níveis de vencimento das Categorias Funcionai
 
 O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 19** - O nível inicial de vencimento das Categorias Funcionais STC-1901 a STC-1907, do Grupo Ocupacional Outros Serviços Técnico-Científicos passa a corresponder a 535 (quinhentos e trinta e cinco) vezes o valor mensal do Bônus do Tesouro Nacional (BTN), do Governo Federal.
+**Art. 1º** - O nível inicial de vencimento das Categorias Funcionais STC-1901 a STC-1907, do Grupo Ocupacional Outros Serviços Técnico-Científicos passa a corresponder a 535 (quinhentos e trinta e cinco) vezes o valor mensal do Bônus do Tesouro Nacional (BTN), do Governo Federal.
 
 **§ 19** - A atualização dos níveis de vencimento dar-se-á a partir do mês de novembro de 1989, e prevalecerá até a implantação, no Estado da Paraíba, do regime jurídico único para os servidores publicas previsto no art. 39, da Constituição Federal.
 
@@ -31,7 +31,7 @@ O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta 
 
 Lei n9 5.189, de 07 de novembro de 1989, e as categorias similares da Administração Direta Descentralizada e da Direta Desconcentrada.
 
-**Art. 29** - As Categorias Funcionais e funções referidas no artigo anterior não se aplica a sistemática de correçao salarial instituída pelos arts. 99 a 13, da Lei n9 5.189, de 07 de novembro de 1989.
+**Art. 2º** - As Categorias Funcionais e funções referidas no artigo anterior não se aplica a sistemática de correçao salarial instituída pelos arts. 99 a 13, da Lei n9 5.189, de 07 de novembro de 1989.
 
 /nvs
 
@@ -41,11 +41,11 @@ C,\3JNE tF .. , 1L DO GOVERNADOR
 
 - GOVERNO 00 ESTACO OA PARAISA -2-
 
-**Art. 39** - O Secretário da Ad mi nis tra çã o di - vulgará, nas datas op ortunas, e mediante po rta ria , o va lo r do índice mensal de co rreção a ser aplicado ve nc im en to e de sa lá rio ao s ní ve is de s das categorias funcion do s pe lo ar t. 19 , de sta ais ab ra ng i- Lei.
+**Art. 3º** - O Secretário da Ad mi nis tra çã o di - vulgará, nas datas op ortunas, e mediante po rta ria , o va lo r do índice mensal de co rreção a ser aplicado ve nc im en to e de sa lá rio ao s ní ve is de s das categorias funcion do s pe lo ar t. 19 , de sta ais ab ra ng i- Lei.
 
-**Art. 49** - Esta Lei en tra em vigor na data su a pu bli ca çã o. de
+**Art. 4º** - Esta Lei en tra em vigor na data su a pu bli ca çã o. de
 
-**Art. 59** - Revogam-se as disposições em contrário.
+**Art. 5º** - Revogam-se as disposições em contrário.
 
 PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 06 de dezem bro de 1989; 1019 da Pr Re pú bli ca . oc lam aç ão da
 

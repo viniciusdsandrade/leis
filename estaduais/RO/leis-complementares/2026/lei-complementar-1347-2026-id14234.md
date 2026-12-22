@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 1.347, de 31 de agosto de 2026
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 NA DUEL "i'm 0.3- I 09 / a2a2A ‘4Lai
 
 amiga vo rondeniense
@@ -43,15 +45,15 @@ Faço saber que a Assembleia Legislativa do Estado de Rondônia decretou, e eu, 
 
 #### CAPÍTULO I DAS DISPOSIÇÕES GERAIS
 
-**Art. 12** Esta Lei Complementar institui o Programa Estadual de Regularização Ambiental Diferenciado da ESEC — UMIRIZAL — PERAD-ESEC UMIRIZAL, de caráter temporário, para regularização socioambiental da ocupação consolidada da Estação Ecológica do Umirizal, nos termos da competência legislativa estadual, conferida pelo artigo 25, § 19, da Constituição Federal e pela Constituição do Estado de Rondônia.
+**Art. 1º** Esta Lei Complementar institui o Programa Estadual de Regularização Ambiental Diferenciado da ESEC — UMIRIZAL — PERAD-ESEC UMIRIZAL, de caráter temporário, para regularização socioambiental da ocupação consolidada da Estação Ecológica do Umirizal, nos termos da competência legislativa estadual, conferida pelo artigo 25, § 19, da Constituição Federal e pela Constituição do Estado de Rondônia.
 
-**Art. 29** O PERAD-ESEC UMIRIZAL aplicar-se-á aos ocupantes consolidados, definidos como pessoas físicas ou jurídicas que desenvolvam atividades na área, comprovadas por meio de cadastros em sistemas, órgãos ou autarquias da administração pública direta e indireta, até a data de publicação desta Lei Complementar.
+**Art. 2º** O PERAD-ESEC UMIRIZAL aplicar-se-á aos ocupantes consolidados, definidos como pessoas físicas ou jurídicas que desenvolvam atividades na área, comprovadas por meio de cadastros em sistemas, órgãos ou autarquias da administração pública direta e indireta, até a data de publicação desta Lei Complementar.
 
-**Art. 39** A Secretaria de Estado de Finanças - Sefin, a Agência de Defesa Sanitária Agrosilvopastoril do Estado de Rondônia - Idaron e a Secretaria de Estado do Desenvolvimento Ambiental - Sedam deverão emitir todos os documentos necessários ao exercício das atividades agrossilvopastoris e de demais culturas, após a adesão do PERAD-ESEC UMIRIZAL.
+**Art. 3º** A Secretaria de Estado de Finanças - Sefin, a Agência de Defesa Sanitária Agrosilvopastoril do Estado de Rondônia - Idaron e a Secretaria de Estado do Desenvolvimento Ambiental - Sedam deverão emitir todos os documentos necessários ao exercício das atividades agrossilvopastoris e de demais culturas, após a adesão do PERAD-ESEC UMIRIZAL.
 
 #### CAPÍTULO II DA FINALIDADE DO PROGRAMA
 
-**Art. 49** O PERAD-ESEC UMIRIZAL tem a finalidade de regularizar a situação econômica e ambiental, tendo em vista o reconhecimento da inconstitucionalidade da Lei Complementar Estadual n° 999, de 15 de outubro de 2018, e em razão da exploração e ocupação ocorridas em sua área nos últimos 30 (trinta) anos.
+**Art. 4º** O PERAD-ESEC UMIRIZAL tem a finalidade de regularizar a situação econômica e ambiental, tendo em vista o reconhecimento da inconstitucionalidade da Lei Complementar Estadual n° 999, de 15 de outubro de 2018, e em razão da exploração e ocupação ocorridas em sua área nos últimos 30 (trinta) anos.
 
 **Parágrafo único.** A ocupação e a exploração das atividades serão viabilizadas a partir da disponibilidade de infraestrutura e documentação, que permitem a circulação de produtos e o desenvolvimento econômico e social da região.
 
@@ -61,7 +63,7 @@ A amiga u o rundonie rue
 
 #### CAPÍTULO III DO PROGRAMA ESTADUAL DE REGULARIZAÇÃO AMBIENTAL DIFERENCIADA - PERAD-FERS
 
-**Art. 52** A adesão ao PERAD-ESEC UMIRIZAL estará condicionada ao cumprimento dos critérios estabelecidos nesta Lei Complementar, visando assegurar aos ocupantes consolidados a autorização de uso diferenciado da área em que estão estabelecidos, por prazo determinado de 30 (trinta) anos, prorrogável por igual período.
+**Art. 5º** A adesão ao PERAD-ESEC UMIRIZAL estará condicionada ao cumprimento dos critérios estabelecidos nesta Lei Complementar, visando assegurar aos ocupantes consolidados a autorização de uso diferenciado da área em que estão estabelecidos, por prazo determinado de 30 (trinta) anos, prorrogável por igual período.
 
 **Parágrafo único.** A autorização de uso diferenciado da área não gera regularização fundiária definitiva.
 

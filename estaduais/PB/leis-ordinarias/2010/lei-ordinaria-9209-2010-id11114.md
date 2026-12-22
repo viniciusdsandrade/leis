@@ -21,7 +21,7 @@ Estadualiza a Rodovia que liga o Município de Salgado de São Félix ao Municí
 
 o GOVER..NADOR DO EST AnO DA PARAÍJ3A: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 10** Fica estadualizada a rodovia que liga o Município de Salgado de São Félix, PB/082 , ao Mun.icípio de Mogeiro, PB/054, ambas asfaltadas, neste Estado, equivalente a 8 km de extensão em barro.
+**Art. 1º** Fica estadualizada a rodovia que liga o Município de Salgado de São Félix, PB/082 , ao Mun.icípio de Mogeiro, PB/054, ambas asfaltadas, neste Estado, equivalente a 8 km de extensão em barro.
 
 Art. 2" A manutenção, conservação e segurança da rodovia em epígrafe, ficará a cargo do Depill'tamento de Estradas de Rodagem do Estado da Paraíba - DER-PB.
 

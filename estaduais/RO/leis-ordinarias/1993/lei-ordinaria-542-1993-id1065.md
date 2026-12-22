@@ -49,7 +49,7 @@ II - Orçamento da Seguridade Social CR$... 8.676.682.000,00 (Oito bilhões, sei
 
 III - Orçamento de Investimentos CR$... 7.458.685.000,00 (Sete bilhões, quatrocentos e cinquenta e oito mi lhões e seiscentos e oitenta e cinco mil cruzeiros reais).
 
-**Art. 49** - A Despesa, observada a programa ção constante dos quadros anexos que integram esta Lei, apresenta o seguinte desdobramento: EM CR$ 1.000,00 1. RECURSO DO TESOURO DO ESTADO 81.100.000 53.205.893 DESPESAS CORRENTES DESPESAS DE CAPITAL 26.094.107 RESERVA DE CONTINGÊNCIA 1.800.000 2. RECURSOS DOS ÓRGÃOS DA ADMINISTRAÇÃO INDIRETA INCLUSIVE INVESTIMENTOS DAS EMPRESAS (RECURSOS PRÓPRIOS) . 11.054.025 2.1. RECURSOS DO ORÇAMENTO DE INVESTIMENTO 7.458.68šš 2.2. RECURSO DAS FUNDAÇÕES, AUTARQUIAS 3.595.340 TOTAL DA DESPESA. .92.154.025
+**Art. 4º** - A Despesa, observada a programa ção constante dos quadros anexos que integram esta Lei, apresenta o seguinte desdobramento: EM CR$ 1.000,00 1. RECURSO DO TESOURO DO ESTADO 81.100.000 53.205.893 DESPESAS CORRENTES DESPESAS DE CAPITAL 26.094.107 RESERVA DE CONTINGÊNCIA 1.800.000 2. RECURSOS DOS ÓRGÃOS DA ADMINISTRAÇÃO INDIRETA INCLUSIVE INVESTIMENTOS DAS EMPRESAS (RECURSOS PRÓPRIOS) . 11.054.025 2.1. RECURSOS DO ORÇAMENTO DE INVESTIMENTO 7.458.68šš 2.2. RECURSO DAS FUNDAÇÕES, AUTARQUIAS 3.595.340 TOTAL DA DESPESA. .92.154.025
 
 **Art. 5º** - A Despesa total fixada nesta Lei tem o seu desdobramento por órgãos e origem de recursos na forma a seguir: EM CR$ 1.000,00 ÓRGÃOS OUTRAS FONTES TESOURO TOTAL 1. PODER LEGISLATIVO 3.570.00îźŚ ASSEMBLEIA LEGISLATIVA 2.640.00îŚ 930.000 TRIBUNAL DE COTAS 2. PODER JUDICIÁRIO TRIBUNAL DE JUSTIÇA 3.950.000 28.000 3.978.00îźŘ
 
@@ -59,7 +59,7 @@ III - Orçamento de Investimentos CR$... 7.458.685.000,00 (Sete bilhões, quatro
 
 Gabinete do Governador
 
-**Art. 69** - A Despesa do Orçamento de Inves timento das Empresas é fixada no montante de CR$ 10.234.995.000,00 (Dez bilhões, duzentos e trinta e quatro milhões, novecentos e noventa e cin co mil cruzeiros reais), conforme detalhamento por órgão e origem de recursos: EM CR$ 1.000,00 ÓRGÃOS TOTAL ORIGEM DOS RE CURSOS OPERA DE CRE PRÓPRIO CONVÊNIO TESOURO 34.000 634.000ł 600.000 CERON 500.000 1.452.80IŘ 952.801 COHAB 6.386.000 4.700.000 1.070.000 CAERD 616.000 10.00łął 10.000 CMR LOTORO 6.68îŚš 1.680 5.00îîŚ 20. 31źîŚ 59.204 79.51¾ÍŘ BERON ENARO 1.541.000 1.541.000 CEPRORD 10.000 10.000 40.000 75.00ął 115.000 CAGERO 2.776.310 1.805.884 \_\_952.80źłŚ 1:700.00ŘŚ 10.234.995 TOTAL
+**Art. 6º** - A Despesa do Orçamento de Inves timento das Empresas é fixada no montante de CR$ 10.234.995.000,00 (Dez bilhões, duzentos e trinta e quatro milhões, novecentos e noventa e cin co mil cruzeiros reais), conforme detalhamento por órgão e origem de recursos: EM CR$ 1.000,00 ÓRGÃOS TOTAL ORIGEM DOS RE CURSOS OPERA DE CRE PRÓPRIO CONVÊNIO TESOURO 34.000 634.000ł 600.000 CERON 500.000 1.452.80IŘ 952.801 COHAB 6.386.000 4.700.000 1.070.000 CAERD 616.000 10.00łął 10.000 CMR LOTORO 6.68îŚš 1.680 5.00îîŚ 20. 31źîŚ 59.204 79.51¾ÍŘ BERON ENARO 1.541.000 1.541.000 CEPRORD 10.000 10.000 40.000 75.00ął 115.000 CAGERO 2.776.310 1.805.884 \_\_952.80źłŚ 1:700.00ŘŚ 10.234.995 TOTAL
 
 **Art. 7º** - Os valores estimados e fixados constantes desta Lei e os respectivos demonstrativos que a integram, tem os seus preços com base no mês de maio de 1993, com projeção média de 31% (trinta e um por cento) ao mês, em observância ao que preceitua a Lei de Diretrizes Orçamentárias n° 492, de 09 de julho de 1993.
 
@@ -67,7 +67,7 @@ Gabinete do Governador
 
 **§ 29** - Durante o exercício de 1994, tendo como referência o Índice Geral de Preços (IGP), o Poder Executivo praticará a correção constatada aos ingressos de recursos e dispên dios, pela variação mensal do índice considerado, trimestralmente.
 
-**Art. 89** - Fica o Poder Executivo autoriza do :
+**Art. 8º** - Fica o Poder Executivo autoriza do :
 
 I - abrir, durante o exercício de 1994, créditos suplementares até o limite de 30% (trinta por cento) do total das Despesas do Tesouro Estadual, fixada no artigo 40 desta Lei, com observâncià a Lei Federal nº 4320/64, artigo 70 e seus in cisos I e II;
 
@@ -93,7 +93,7 @@ d) a remanejamento ou transferência de re cursos na própria Unidade Orçament�
 
 e) a suplementação de créditos oriunda de convênios e contratos.
 
-**Art. 99** - A autorização contida nos inci sos 1, II; IV, do parágrafo único e suas alíneas "a", "¿" e "e" do Art. 89 des ta Lei, aplica-se também, às entidades Autárquicas, Fundações e Fun dos instituídos pelo Poder Público.
+**Art. 9º** - A autorização contida nos inci sos 1, II; IV, do parágrafo único e suas alíneas "a", "¿" e "e" do Art. 89 des ta Lei, aplica-se também, às entidades Autárquicas, Fundações e Fun dos instituídos pelo Poder Público.
 
 **§ 10** - A abertura de crédito para atender insuficiência de dotações e ajustes Orçamentários das Entidades Au tárquicas, Fundações e Fundos será amparada por ato autorizativo e tospectivos colegiados na forma regimental. consignatório dos
 

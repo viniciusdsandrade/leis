@@ -19,8 +19,8 @@ ESTADO DA PARAIBA ASSEMBLEIA LEGISLATIVA João Pessoa, Pb. IEI N° 1.592, DE 16 
 
 O Presidente da Assembléia faz saber que o Poder la gislativo do Estado decreta e promulga a seguinte Lei:
 
-**Art. 18** - F1ca o Govêrno do Estado autorizado a con ceder a D. Augusta Miranda Ribeiro, viúva do ex-funcionário esta - dual Teobaldo Ribeiro dos Santos, a pensão mensal de 0$ 600,00 (seia centos cruzeiros).
+**Art. 1º** - F1ca o Govêrno do Estado autorizado a con ceder a D. Augusta Miranda Ribeiro, viúva do ex-funcionário esta - dual Teobaldo Ribeiro dos Santos, a pensão mensal de 0$ 600,00 (seia centos cruzeiros).
 
-**Art. 28** - Para ocorrer à despesa desta Le1, fica o Poder Executivo autorizado a abrir, pela Secretaria das Finanças, o crédito especial de @ 2.400,00 (dois n1.1 e quatrocentos cruzeiros, no corrente exercicio.
+**Art. 2º** - Para ocorrer à despesa desta Le1, fica o Poder Executivo autorizado a abrir, pela Secretaria das Finanças, o crédito especial de @ 2.400,00 (dois n1.1 e quatrocentos cruzeiros, no corrente exercicio.
 
-**Art. 30** - A presente Lei entrará em vigor após a sua publicação, revogadas as disposições em contrário. Paço da Assembléia Legislativa do Estado da Paraíba, 16 de Novembro de 1956. Sua tramano de Torca!! PRESIDENTE 18 SEGRETÁRIO ZuneTenen 29 SECRETARIO
+**Art. 3º** - A presente Lei entrará em vigor após a sua publicação, revogadas as disposições em contrário. Paço da Assembléia Legislativa do Estado da Paraíba, 16 de Novembro de 1956. Sua tramano de Torca!! PRESIDENTE 18 SEGRETÁRIO ZuneTenen 29 SECRETARIO

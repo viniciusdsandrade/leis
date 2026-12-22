@@ -21,8 +21,8 @@ LEI N° 1.632 DE 12 DE DEZEMBRO DE 1956 Eleva pensão mensal.
 
 O Presidente da Assembléia faz saber que o Poder Legisla tivo do Estado decreta e promulga a seguinte Leis
 
-**Art. 18** - Pica elevada, para 0$ 800,00 (oltocentos cruxad ros), a pensão mensal concedida a D. Etelvina Augusta de Oliveira, viá va do ex-tenente Joaquim Adauto de Oliveira, da Policia Militar de Eg tado, morto no cumprimento do dever.
+**Art. 1º** - Pica elevada, para 0$ 800,00 (oltocentos cruxad ros), a pensão mensal concedida a D. Etelvina Augusta de Oliveira, viá va do ex-tenente Joaquim Adauto de Oliveira, da Policia Militar de Eg tado, morto no cumprimento do dever.
 
-**Art. 28** - É autorizado o Govêrno do Estado a abrir, no corrente exercicio, um crédito especial de 0) 400,00 (quatrocentos cru zeiros), para cobrir a despesa ora criada.
+**Art. 2º** - É autorizado o Govêrno do Estado a abrir, no corrente exercicio, um crédito especial de 0) 400,00 (quatrocentos cru zeiros), para cobrir a despesa ora criada.
 
-**Art. 30** - Esta Le1 entrará em vigór na data de sua publi cação, revogadas as disposições em contrafio. Paço da Assembléia Legislativa do Estado da Paraiba, 12 de dezembro de 1956. PRESIDENTE (валівцаа) 1\* SECRETÁRIO Intanis A 2ª SECRETÁRIO
+**Art. 3º** - Esta Le1 entrará em vigór na data de sua publi cação, revogadas as disposições em contrafio. Paço da Assembléia Legislativa do Estado da Paraiba, 12 de dezembro de 1956. PRESIDENTE (валівцаа) 1\* SECRETÁRIO Intanis A 2ª SECRETÁRIO

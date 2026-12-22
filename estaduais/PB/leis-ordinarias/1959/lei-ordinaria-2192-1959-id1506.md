@@ -21,7 +21,7 @@ LEI N. 2.192 de 6 de Hovembro de 19 59 Autoriza o Poder Execu tivo a abrir créd
 
 O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta e eu sanci ono a seguinte Lei:
 
-**Art. 12** - Fica o Poder Executivo autorizado a abrir o crédito especial de ( 300.000,00 (trezentos mil cruzeiros), para atender, no corrente exercício, ao pagamento de substituições n o Ministério Publico.
+**Art. 1º** - Fica o Poder Executivo autorizado a abrir o crédito especial de ( 300.000,00 (trezentos mil cruzeiros), para atender, no corrente exercício, ao pagamento de substituições n o Ministério Publico.
 
 **Art. 2º** - A presente Lei entrará en vigor na data de sua publicação, revogadas as disposições en contrário. Palácio do Govêrno do Istado da Paraíba, em João Pessoa, 6 de novembro de 1959; 718 da Proclamação da República.
 

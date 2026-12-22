@@ -21,10 +21,10 @@ LEI N. 2.566 de 8 de Novembro dé 19 61 Autoriza a concessão de pensão e dá o
 
 O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 18** - Aos filhos menores da Sra. Luiza Maria da Con ceição, viúva do ex-funcionário público estadual, Miguel Moreno, fica o Govêrno do Estado autorizado a conceder uma pensão de Cr$ 3.000,00 (três mil cruzeiros) mensais.
+**Art. 1º** - Aos filhos menores da Sra. Luiza Maria da Con ceição, viúva do ex-funcionário público estadual, Miguel Moreno, fica o Govêrno do Estado autorizado a conceder uma pensão de Cr$ 3.000,00 (três mil cruzeiros) mensais.
 
 Art. 2ª - Para ocorrer à despesa constante do artigo an terior, neste e no próximo exercício financeiro, é o Goverador do Estado autorizado a abrir o crédito especial até a importân - cia de C$ 72.000,00 (setenta e dois mil cruzeiros).
 
-**Art. 32** - Revogadas as disposições em contrário, esta Le1 entrará em vigor na data de sua publicação. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 8 de novembro de 1961; 72º da proclamação da República.
+**Art. 3º** - Revogadas as disposições em contrário, esta Le1 entrará em vigor na data de sua publicação. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 8 de novembro de 1961; 72º da proclamação da República.
 
 to

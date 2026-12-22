@@ -27,9 +27,9 @@ O GOVERNADOR DO ESTADO DA PARAÍBA:
 
 Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 10** Fica denominada de Ronaldo Eutiqui Aguiar Loureiro o Restaurante Popular de Campina Grande. neste Estado
+**Art. 1º** Fica denominada de Ronaldo Eutiqui Aguiar Loureiro o Restaurante Popular de Campina Grande. neste Estado
 
-**Art. 20** Esta Lei entra em vigor na data de sua publicação.
+**Art. 2º** Esta Lei entra em vigor na data de sua publicação.
 
 PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 14 de setembro , de 2011; 123 0 da Proclamação da República.
 

@@ -21,7 +21,7 @@ LEI N.° 4.471 Denomina Conjunto Resi dencial, e dá outras providências.
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 19** - Fica denominado de Conjunto Residencial "Prefeito Epifânio Plácido da Silva", o conjunto de casas popula - res em construção pela CHAP, na cidade de Solânea.
+**Art. 1º** - Fica denominado de Conjunto Residencial "Prefeito Epifânio Plácido da Silva", o conjunto de casas popula - res em construção pela CHAP, na cidade de Solânea.
 
 **Art. 2º** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João de 1983; 95º da Proclamação da Repú- Pessoa, 22 de junho blica. WILSON LEITE BRAG GOVERNADOR Enivaldo Ribeiro SECRETÁRIO DE SANEAMENTO E HABITAÇÃO
 

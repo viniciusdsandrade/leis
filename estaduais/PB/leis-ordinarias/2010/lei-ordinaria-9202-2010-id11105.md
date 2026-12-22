@@ -29,8 +29,8 @@ O GOVERNADOR DO ESTADO DA PARAÍBA:
 
 Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 10** Fica concedido o Título de Cidadão Paraibano ao Empresário Guilherme Augusto Machado.
+**Art. 1º** Fica concedido o Título de Cidadão Paraibano ao Empresário Guilherme Augusto Machado.
 
-**Art. 20** Esta Lei entra em vigor na data de sua publicação .
+**Art. 2º** Esta Lei entra em vigor na data de sua publicação .
 
 PALÁCIO DO GOVERI~O DO ESTADO DA PARAÍBA , em João Pessoa, 29 de julho ,de 2010; 1220 da Proclamação da República.

@@ -45,7 +45,7 @@ O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta 
 
 Art. lQ - O índice da gratificação de Regência de Classe "Pó de giz", de que trata o art. 51, inciso VIII da Lei nQ 4.907, de 23 de dezembro de 1986, fica elevado para 60% sessenta por cento), até a vigência de nova política salarial para o Magistério.
 
-Art. 2Q - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário.
+Art. 2º - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário.
 
 PALÃCIO DO GOVERNO DO ESTADO DA PARA!BA, em João Pes soa,14 de janeiro de 1992; 104Q reclamação da República.
 

@@ -21,7 +21,7 @@ LEI N.° 2.840 , de 5 de junho Abre credito especial.
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 19** - Fica aberto, pela Secretaria do Interior e Segurança Pública, o crédito especial de C$1.765.577,40 (hum milhao setecentos e sessenta e cinco mil, quinhentos e serenta e sete cruzeiros e quarenta centavos) destinado a atender ao ragamento da importância correspondente à aquisição do instrumental necessário ao reaparelhamento da Barda de kúsica de Polícia do Estado.
+**Art. 1º** - Fica aberto, pela Secretaria do Interior e Segurança Pública, o crédito especial de C$1.765.577,40 (hum milhao setecentos e sessenta e cinco mil, quinhentos e serenta e sete cruzeiros e quarenta centavos) destinado a atender ao ragamento da importância correspondente à aquisição do instrumental necessário ao reaparelhamento da Barda de kúsica de Polícia do Estado.
 
 **Art. 2º** - Revogam-se as disposiçoes em contrário. Palácio do Govérno do Esiado de Paraíba, em Joao Penaca, 5 de junho de 1962; 748 da Proclamaçao da República.
 

@@ -33,7 +33,7 @@ Art. 44- .......................................................................
 
 "Ili - 1° de janeiro de 2000, se referentes a serviços e/ou mercadorias destinadas a uso ou consumo.·
 
-**Art. 20** - Esta Lei entra em vigor na data de sua publicação.
+**Art. 2º** - Esta Lei entra em vigor na data de sua publicação.
 
 PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 29 de dezembro de 1997; 1ogo da Proclama o da República.
 

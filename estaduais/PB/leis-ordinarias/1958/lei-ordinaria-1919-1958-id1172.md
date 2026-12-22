@@ -21,7 +21,7 @@ LEI N. 1.919, de 29 de Dezembro de 19 58 Autoriza do Govêrno do Eg tado a abrir
 
 O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta e eu sanciono a se guinte Lei;
 
-**Art. 19** - É o Govêrno do Estado autorizado a abrir, com vigen cia em dois exercícios, um crédito especial, até a importência de œ$ ......... 600.000,00 (seiacentos mil cruzeiros), destinado a ocorrer às despesas com a construção de um Grupo Escolar, de quatro salas, na cidade de Serra Redonda , séde do município do mesmo nome.
+**Art. 1º** - É o Govêrno do Estado autorizado a abrir, com vigen cia em dois exercícios, um crédito especial, até a importência de œ$ ......... 600.000,00 (seiacentos mil cruzeiros), destinado a ocorrer às despesas com a construção de um Grupo Escolar, de quatro salas, na cidade de Serra Redonda , séde do município do mesmo nome.
 
 **Art. 2º** - Esta Lei entrará em vigor na data de sua publica - ção, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraiba, em João Pessos, 29 de Dezembro de 1958, 70º da Proclamação da Republica. sedii
 

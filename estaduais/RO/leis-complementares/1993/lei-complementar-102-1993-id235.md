@@ -23,11 +23,11 @@ LEI COMPLEMENTAR N° DE DE 1993. Fixa a lotação númerica dos car gos de provi
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA, faço saber que a Assembléia Legislativa decreta e eu sanciono a se guinte Lei Complementar:
 
-**Art. 19** - Fixa, nos termos dos arts. 79 e 68 da Lei Complementar n° 67, de 09 de dezembro de 1992, a lo tação numérica dos cargos de provimento efetivo da Secretaria de Estado da Saúde, conforme anexo único a esta Lei Complemen tar .
+**Art. 1º** - Fixa, nos termos dos arts. 79 e 68 da Lei Complementar n° 67, de 09 de dezembro de 1992, a lo tação numérica dos cargos de provimento efetivo da Secretaria de Estado da Saúde, conforme anexo único a esta Lei Complemen tar .
 
 **Art. 2°** - Esta Lei Complementar entra em vigor na data de sua publicação.
 
-**Art. 39** - Revogam-se as disposições em contrário. Palácio do Governo do Estado de Rondônia, em 28 de dezembro de 1993, 1050 da República. OSWALDO PIANA FILHO Governador
+**Art. 3º** - Revogam-se as disposições em contrário. Palácio do Governo do Estado de Rondônia, em 28 de dezembro de 1993, 1050 da República. OSWALDO PIANA FILHO Governador
 
 Diário Oficial 1º293000 229112/ 93 Pubicado no
 

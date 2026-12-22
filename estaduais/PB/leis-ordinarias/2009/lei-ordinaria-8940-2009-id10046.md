@@ -29,7 +29,7 @@ Art. ]0 Fica o Poder Púhlico Estadual autorizado a implantar o Projeto de Incen
 
 **Art. 2°** A Secretaria de Estado do Desenvolvimento da Agropecuária e da Pesca - SEDAP - será a instituição responsável pela coordenação do Projeto.
 
-**Art. 30** Para implementação da Política de que trata esta Lei, compete ao estado:
+**Art. 3º** Para implementação da Política de que trata esta Lei, compete ao estado:
 
 I - identificar e delimitar áreas propícias e adequadas à produção;
 

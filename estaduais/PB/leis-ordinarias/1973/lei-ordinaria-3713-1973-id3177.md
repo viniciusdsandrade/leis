@@ -21,8 +21,8 @@ LEI N.° 3.713 , de 26 de junho de 1973 Reconhece de utilidade pública o NUCLEO
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 18** - Fica reconhecido de utilidade pública o Núcleo de Assistência Industrial da Paraíba (NAI).
+**Art. 1º** - Fica reconhecido de utilidade pública o Núcleo de Assistência Industrial da Paraíba (NAI).
 
-**Art. 22** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Governo do Estado da Paraíba, en João Pessoa, 26 de junhde 1973; 85% da Proclamação da República.
+**Art. 2º** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Governo do Estado da Paraíba, en João Pessoa, 26 de junhde 1973; 85% da Proclamação da República.
 
 PUBLICADO NO D. OFICIAL DESTA DATA Em 14\_ 07 / 1273 alineada

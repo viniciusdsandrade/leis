@@ -23,9 +23,9 @@ Dispõe sobre a denominação de Estrada e dá outras providências.
 
 O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanc10no a seguinte Lei:
 
-**Art. 19** - Fica denominada de Industrial LUIZ PEREIRA DE OLIVEIRA, a estrada que liga o distrito de Aparecida, Município de Sousa a Santa Cruz.
+**Art. 1º** - Fica denominada de Industrial LUIZ PEREIRA DE OLIVEIRA, a estrada que liga o distrito de Aparecida, Município de Sousa a Santa Cruz.
 
-**Art. 29** - Esta Lei entrará em vigor, na data de sua publicação, revogadas as disposições em contrário.
+**Art. 2º** - Esta Lei entrará em vigor, na data de sua publicação, revogadas as disposições em contrário.
 
 PALÃCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 11 de abril de 1990; 1029 da Proclamação da República.
 

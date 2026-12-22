@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 521, de 16 de novembro de 1993
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 GOVERNO DO ESTADO DE RONDÔNIA Gabinete do Governador
 
 LEI N° 521 , DE 16 DE NOVEMBRO DE 19 93
@@ -23,11 +25,11 @@ alienar, mediante doação, o imóvel que especifica.
 
 0 GOVERNADOR DO ESTADO DE RONDÔNIA, fa ço saber que a Assembléia Legislativa decreta e eu sanciono a se guinte Lei:
 
-Art. 1Q - Fica o Poder Executivo auto rizado a alienar, mediante doação, em favor do município de Porto Velho, o prédio, construções e melhorias, edifiçadas na área onde funciona a Câmara Municipal de Porto Velho.
+Art. 1º - Fica o Poder Executivo auto rizado a alienar, mediante doação, em favor do município de Porto Velho, o prédio, construções e melhorias, edifiçadas na área onde funciona a Câmara Municipal de Porto Velho.
 
-Art. 2Q - Esta Lei entra em vigor na data de sua publicação.
+Art. 2º - Esta Lei entra em vigor na data de sua publicação.
 
-Art. 3Q - Revogam-se as disposições em contrário.
+Art. 3º - Revogam-se as disposições em contrário.
 
 V Palácio do Governo do Estado de Rondo nia, em 16 de novembro de 199Í\ 105° da República.
 

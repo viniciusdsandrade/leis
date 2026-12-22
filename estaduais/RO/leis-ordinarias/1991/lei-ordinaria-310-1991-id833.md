@@ -21,19 +21,19 @@ LEI N° 310 1991. MAIO DE DE 17 DE Altera Tabela de Vencimentos do Pes soal da A
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA, faço saber que a Assembléia Legislativa decreta e eu sanciono a se guinte Lei:
 
-**Art. 19** - As Tabelas de Vencimentos do Pes soal da Administração Direta do Poder Executivo, são as constan tes dos Anexos I, II, III e IV a esta Lei.
+**Art. 1º** - As Tabelas de Vencimentos do Pes soal da Administração Direta do Poder Executivo, são as constan tes dos Anexos I, II, III e IV a esta Lei.
 
 **Art. 2º** - Fica estipulado para Cr$ 300,00 (trezentos cruzeiros), o valor do salário-família inerente ao funcionário estatutário.
 
 **Art. 3º** - As despesas decorrentes da apli cação desta Lei, correrão por conta do orçamento vigente.
 
-**Art. 49** - O Poder Executivo regulamentará a presente Lei, no que for necessário para a sua execução.
+**Art. 4º** - O Poder Executivo regulamentará a presente Lei, no que for necessário para a sua execução.
 
 **Art. 5º** - Fica incorporado ao vencimento, o abono salarial concedido através da Lei n° 288, de 15 de ju nho de 1990, e regulamentada pelo Decreto n° 5063, de 23 de abril de 1991, no valor de 40% (quarenta por cento).
 
 **Art. 6º** - Esta Lei entra em vigor na data de sua publicação, retroagindo seus efeitos financeiros a par tir de 1º de maio de 1991.
 
-**Art. 70** - Revogam-se as disposições em con trário. Palácio do Governo do Estado de Rondônia, 17 de maio de 1991, 103º da República. em OSWALDO PIANA FILHO ¡ Governador
+**Art. 7º** - Revogam-se as disposições em con trário. Palácio do Governo do Estado de Rondônia, 17 de maio de 1991, 103º da República. em OSWALDO PIANA FILHO ¡ Governador
 
 BOXEBRO D0. PRI NO STO DE TA 809źęŚłę cres O COAREINT e se deperes de percorros do s BOTT S8 - 8ienenerbajedo bate Cit 300 00 810071001 0 0910r 00 0971E10 210771970010020 ESSEITEOR SEREnESTO! 56 - ve desteses decorrerias. desce 91000001007E91 09 2011 8 588 00 79łął basto beto Decreto de 20es deias entrar? 0R 18831 dneceure Bor deurol- AUTOr DE PTT ON TO DE RUTO DE TARTA de pite de 1aaт 1038 de peonerior: CERVIDO STONE SITHO Testudent
 

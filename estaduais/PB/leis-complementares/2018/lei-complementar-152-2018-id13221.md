@@ -169,7 +169,7 @@ XXIV - visando a continuidade e razoável duração dos processos, o Corregedor 
 
 **Parágrafo único.** Caberá ao Corregedor Geral Adjunto na qualidade de substituto, as atribuições deste artigo, bem como outras que lhe forem delegadas pelo Corregedor Geral.
 
-**Art. 90** A Gerência Ex.ecutiva de Disciplina de Militar será ocupada por um oficial, preferencialmente, do último posto da Polícia Militar ou do Corpo de Bombeiro Militar, cabendo--lhe, dentro outras atribuições:
+**Art. 9º** A Gerência Ex.ecutiva de Disciplina de Militar será ocupada por um oficial, preferencialmente, do último posto da Polícia Militar ou do Corpo de Bombeiro Militar, cabendo--lhe, dentro outras atribuições:
 
 I - coordenar e gerenciar a atuação das Comissões Permanentes de disciplina militar;
 

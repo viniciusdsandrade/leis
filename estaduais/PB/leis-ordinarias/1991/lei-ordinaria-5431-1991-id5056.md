@@ -25,7 +25,7 @@ O Governador do Estado da Paraíba, Faço saber que o Poder Legislativo decreta 
 
 Art. lQ- Os débitos relativos ao Imposto sobre Operações relativas à Circulação de Mercadorias - ICM e ao Imposto sobre Operações relativas à Circulação de Mercadorias e sobre Prestações ' de Serviços de Transporte Interestadual e Intermunicipal - ICMS,cons tituídos ou não, vencidos até 31 de dezembro de 1990, poderão ser li quidados, total.ou parcialmente, com cruzados novos depositados no Banco Central do Brasil, na forma do art. 9 da Lei n 8.024, de 12 de abril de 1990, atendidas às condições estabelecidas na Medida Provisória n 297, de 28 de junho de 1991.
 
-Art. 2Q- Os cruzados novos recebidos na forma dispo~ ta nesta Lei poderão ser utilizados para pagamento de eventuais débi tos de responsabilidade do Estado da Paraíba, cujos vencimentos te nham ocorrido até 31 de dezembro de 1990, junto:
+Art. 2º- Os cruzados novos recebidos na forma dispo~ ta nesta Lei poderão ser utilizados para pagamento de eventuais débi tos de responsabilidade do Estado da Paraíba, cujos vencimentos te nham ocorrido até 31 de dezembro de 1990, junto:
 
 I - à Fazenda Nacional e ao Banco Central do Brasil;
 

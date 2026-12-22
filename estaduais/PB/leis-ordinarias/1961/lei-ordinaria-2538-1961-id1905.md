@@ -25,7 +25,7 @@ O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta 
 
 **Parágrafo único** - As beneficiárias perderão o direito à pensão ora estabelecida, de acôrdo com as alíneas h e d, do art. 32, da Lei n° 129, de 23 de setembro de 1948.
 
-**Art. 20** - Para ocorrer às despesas decorrentes da presen te Lei, fica o Poder Executivo autorizado a abrir o crédito necessá rio pela Secretaria competente.
+**Art. 2º** - Para ocorrer às despesas decorrentes da presen te Lei, fica o Poder Executivo autorizado a abrir o crédito necessá rio pela Secretaria competente.
 
 **Art. 3º** - Esta Lei entrará em vigor na data de sua publi cação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 8 de 2º da Proclamação Novembro de 1961; da Republica. editor
 

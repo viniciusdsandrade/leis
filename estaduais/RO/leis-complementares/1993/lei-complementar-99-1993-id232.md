@@ -21,10 +21,10 @@ LEI COMPLEMENTAR NO Altera o anexo II da Lei Comple mentar no 42, de 19 de març
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA, faço saber que a Assembléia Legislativa decreta e eu sanciono a seguin te Lei Complementar:
 
-**Art. 19** - O anexo II da Lei Complementar nº 42, de 19 de março de 1991, alterado pelo Anexo Único da Lei Complementar n° 87, de 02 de agosto de 1993, passa a vigorar acrescido de mais 06 (seis) cargos de Direção e Assessoramento Su periores de Diretor Geral de Casa de Prisão Albergue, símbolo CDS-1.
+**Art. 1º** - O anexo II da Lei Complementar nº 42, de 19 de março de 1991, alterado pelo Anexo Único da Lei Complementar n° 87, de 02 de agosto de 1993, passa a vigorar acrescido de mais 06 (seis) cargos de Direção e Assessoramento Su periores de Diretor Geral de Casa de Prisão Albergue, símbolo CDS-1.
 
 **Art. 2°** - Esta Lei Complementar entra em Vigor na data de sua publicação.
 
-**Art. 30** - Revogam-se as disposições em con trário. Palácio do Governo do Estado de Rondônia, em 27 de dezembro de 1993, 105º da República. OSWALDO PIANA FILHO Governador
+**Art. 3º** - Revogam-se as disposições em con trário. Palácio do Governo do Estado de Rondônia, em 27 de dezembro de 1993, 105º da República. OSWALDO PIANA FILHO Governador
 
 0292900 611 281 121 93 Oficiai Diário Pubicado no

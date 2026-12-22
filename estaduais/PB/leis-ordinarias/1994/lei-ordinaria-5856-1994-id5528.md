@@ -25,7 +25,7 @@ O GOVEI<NADOR DO EST ADO DA PAR AÍB A: Faço sabe r que o Pode r Legislativo de
 
 Art. lQ - Fica reco nhe cida de util idad e púb lica o G~MIO ESTUDANTIL DA ESCOLA PROF ESSOR PEDRO AUGUSTO PORTO CAMINHA - GEPAC, com sede e foro na cida de de João Pess oa, Esta do da Para i ba.
 
-Art. 2Q - Esta Lei entr a em vigo r na data de sua public ação .
+Art. 2º - Esta Lei entr a em vigo r na data de sua public ação .
 
 Art. JQ - Revo gam -se as disp osiç ões em con trár io.
 

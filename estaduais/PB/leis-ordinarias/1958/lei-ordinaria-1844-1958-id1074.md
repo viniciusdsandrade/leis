@@ -21,7 +21,7 @@ LEI N. 1.844, de 29 de de 19 58 agosto Prorroga vigê cie de 1ci.
 
 O Governador do Estado da Paraíba: Paço orber que o Po er Degislativo docreta o eu sanciono a peruinte loi:
 
-**Art. 19** - Fica prorrogada por coio (2) exercícios a vi - scheia da foi n° 1.416, de 26 de Desebro de 1955.
+**Art. 1º** - Fica prorrogada por coio (2) exercícios a vi - scheia da foi n° 1.416, de 26 de Desebro de 1955.
 
 Art. 2e - Est: Lei entrerá es vitor de deu de sua puili cação, povogades de disposições en contrário. Palacio do Govorto do Batero de Pareibo, en João Possos, 29 de mosto de 1953, 70% de Procla eção de Reptolica.
 

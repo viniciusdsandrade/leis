@@ -21,10 +21,10 @@ LEI N8 1.342, DE 18 DE NOVEMBRO DE 1955. Concede pensão,
 
 O Presidente da Assembléia faz saber que o Poder Legiula tivo do Estado decreta • promulga a seguinte leis
 
-**Art. 18** - Fica concedida à da Eulália Maria da Congo pão, Viùva do ex-cabo da Policia M1l1tar do Estado, José Antônio Con • aos seus filhos menores - Celsa, Antônio e Doralico, - uma pensão mensal de ( 1.200,00 (hum m11 e duzentos cruzeiros).
+**Art. 1º** - Fica concedida à da Eulália Maria da Congo pão, Viùva do ex-cabo da Policia M1l1tar do Estado, José Antônio Con • aos seus filhos menores - Celsa, Antônio e Doralico, - uma pensão mensal de ( 1.200,00 (hum m11 e duzentos cruzeiros).
 
-**Art. 28** - A pensão aludida será distribuida da seguinte maneira; (8 600,00 (seiacentos cruzeiros), para a viúva Bulália Maria da Conceição e Cl 200,00 (duzentos cruzeiros) para cada f1lhos
+**Art. 2º** - A pensão aludida será distribuida da seguinte maneira; (8 600,00 (seiacentos cruzeiros), para a viúva Bulália Maria da Conceição e Cl 200,00 (duzentos cruzeiros) para cada f1lhos
 
-**Art. 38** - Fica aberto o crédito especial de 0) 3,600,00 ( três mil e seiscentos cruzeiros) para ocorrer às despesas da presente lei, no corrente exeroício.
+**Art. 3º** - Fica aberto o crédito especial de 0) 3,600,00 ( três mil e seiscentos cruzeiros) para ocorrer às despesas da presente lei, no corrente exeroício.
 
-**Art. 48** - Esta Lei entrará en vigor no dia 18 de Outubro do ano corrente, revogadas as disposições en contrário. Paço da Assembléia Legislativa do Estado da Paraiba, 18 de Novembro de 1955- Remin fumando de ano e PRESIDENTE lelui Bresabasala 10 SECRETÁRIO 20 SECRETÁRIO (Publicado no DIÁRIO DO PODER LEGISLATIVO de 22-novembro-1955)
+**Art. 4º** - Esta Lei entrará en vigor no dia 18 de Outubro do ano corrente, revogadas as disposições en contrário. Paço da Assembléia Legislativa do Estado da Paraiba, 18 de Novembro de 1955- Remin fumando de ano e PRESIDENTE lelui Bresabasala 10 SECRETÁRIO 20 SECRETÁRIO (Publicado no DIÁRIO DO PODER LEGISLATIVO de 22-novembro-1955)

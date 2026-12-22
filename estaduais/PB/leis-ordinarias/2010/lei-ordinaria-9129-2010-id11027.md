@@ -25,7 +25,7 @@ O GOVERNADOR DO ESTADO DA PARAÍBA:
 
 Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 10** Os produtos e os componentes eletro-eletrônicos, considerados como lixos tecnológicos, devem receber uma destinação final adequada que não provoque danos ou impactos negativos ao meio ambiente e à sociedade. , Parágrafo Unico - A responsabilidade pela destinação fiual é solidária entre as empresas que produzam, comercializem ou importem produtos e componentes eletroeletrônicos.
+**Art. 1º** Os produtos e os componentes eletro-eletrônicos, considerados como lixos tecnológicos, devem receber uma destinação final adequada que não provoque danos ou impactos negativos ao meio ambiente e à sociedade. , Parágrafo Unico - A responsabilidade pela destinação fiual é solidária entre as empresas que produzam, comercializem ou importem produtos e componentes eletroeletrônicos.
 
 **Art. 2°** Para efeito desta lei, os lixos tecnológicos são aparelhos eletrodomésticos, equipamentos e componentes eletro-eletrônicos de uso doméstico, iudustrial, comercial e de serviços, que estejam em desuso e sujeitos à disposição fiual, como:
 

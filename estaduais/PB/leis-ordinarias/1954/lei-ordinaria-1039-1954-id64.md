@@ -23,8 +23,8 @@ O Governador do Estado da Paraíba; Faço saber que o Poder Legislativo decreta 
 
 **Art. 1°** - Fica elevada para ) 500,00 (quinhen tos cruzeiros) mensais a pensão concedida a d. Júlia Pires de F1 gueirêdo 0l1veira, viúva do jornalista Aderbal Piragibe de 011 - veira, pela Lei n° 413, de 17 de Janeiro de 1950.
 
-**Art. 20** - Para atender às despesas com a execução da presente Lei, fica aberto o crédito especial ao Govêrno do Estado de @$ 1.800,00 (hum m11 e oitocentos cruzeiros).
+**Art. 2º** - Para atender às despesas com a execução da presente Lei, fica aberto o crédito especial ao Govêrno do Estado de @$ 1.800,00 (hum m11 e oitocentos cruzeiros).
 
-**Art. 30** - A presente Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 2 de abril de 1954; 660 da Proclamação da República. Autanis peds de list
+**Art. 3º** - A presente Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 2 de abril de 1954; 660 da Proclamação da República. Autanis peds de list
 
 Publicada no DIÁRIO OFICIAL desta data. GABINETE CIVIL, 6-abr11-1954

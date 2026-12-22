@@ -27,6 +27,6 @@ Decreto-le1 n° 715, de l1 de agosto de 1945.
 
 **Art. 2°** - Para ocorrer às despesas decorren tes desta lei, fica o Govêrno do Estado autorizado a abrir o crédito especial necessário à execução da mesma.
 
-**Art. 30** - A presente le1 entrará em vigor a partir de sua publicação, revogadas as disposições em contrá rio. Palácio do Govêrno do Estado da Paraíba, en João Pessoa, 27 de novembro de 1951; 638 da Proclamçao da República. Vai přem de se hina
+**Art. 3º** - A presente le1 entrará em vigor a partir de sua publicação, revogadas as disposições em contrá rio. Palácio do Govêrno do Estado da Paraíba, en João Pessoa, 27 de novembro de 1951; 638 da Proclamçao da República. Vai přem de se hina
 
 Publieada no DIÁRIO OFICIAL desta data. SICKETARIA DO GOVERNO, 30-Novembro-1051

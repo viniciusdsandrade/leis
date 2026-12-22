@@ -21,6 +21,6 @@ LEI N. 3.785 Reconhece de Utilidade Pública e dá outras providências.
 
 O GOVERNADOR DO ESTADO DA PARAIBA! Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 18** - Fica reconhecido de ut1l1dade pública, o Solânea Esporte Clube da cidade de Solânea deste Estado.
+**Art. 1º** - Fica reconhecido de ut1l1dade pública, o Solânea Esporte Clube da cidade de Solânea deste Estado.
 
 Art. 2ª - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Governo do Estado da Paraíba, em João Pessoa, 11 de julho de 1975; 87ª da Proclamação da República. Juan Bahone Saes

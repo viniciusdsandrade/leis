@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 319, de 04 de julho de 1991
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 >
 
 GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
@@ -23,11 +25,11 @@ Dispõe sobre a criação de unidades orçamentárias e abre crédito adicional,
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA, fa ço saber que a Assembléia Legislativa decreta e eu sanciono a se 1\*2\* guinte Lei:
 
-Art. 1Q - Fica o Poder Executivo autori. zado a criar as unidades orçamentárias e abrir no corrente exerci cio financeiro, Crédito Adicional Especial no valor de Cr$ 934.769.923,19 (Novecentos e trinta e quatro milhões, setecen tos e sessenta e nove mil, novecentos e vinte e três cruzeiros e dezenove centavos) , conforme programação constante do Anexo I de\_s ta Lei.
+Art. 1º - Fica o Poder Executivo autori. zado a criar as unidades orçamentárias e abrir no corrente exerci cio financeiro, Crédito Adicional Especial no valor de Cr$ 934.769.923,19 (Novecentos e trinta e quatro milhões, setecen tos e sessenta e nove mil, novecentos e vinte e três cruzeiros e dezenove centavos) , conforme programação constante do Anexo I de\_s ta Lei.
 
-Art. 2Q - Para cobertura do crédito cenas tante do artigo anterior, serão utilizados os recursos provenien tes da anulação de dotações orçamentárias indicadas no Anexo II desta Lei.
+Art. 2º - Para cobertura do crédito cenas tante do artigo anterior, serão utilizados os recursos provenien tes da anulação de dotações orçamentárias indicadas no Anexo II desta Lei.
 
-**Art. 39** - Ficam convalidados os Deere
+**Art. 3º** - Ficam convalidados os Deere
 
 tos nQs 5076, de 25 de abril de 1991 e 5112, de 20 de maio de 1991.
 

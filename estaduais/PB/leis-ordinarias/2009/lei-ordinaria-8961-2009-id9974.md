@@ -27,8 +27,8 @@ O GOVERNADOR DO ESTADO DA PARAÍBA:
 
 Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 10** Fica concedido o Título de Cidadão Paraibano ao General-de-Exército Marios Texeira Neto, pelos inestimáveis serviços prestados a sociedade paraibana.
+**Art. 1º** Fica concedido o Título de Cidadão Paraibano ao General-de-Exército Marios Texeira Neto, pelos inestimáveis serviços prestados a sociedade paraibana.
 
-**Art. 20** Esta Lei entra em vigor na data de sua publicação.
+**Art. 2º** Esta Lei entra em vigor na data de sua publicação.
 
 PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 30 de outubro ,de 2009; 121 0 da Proclamação da República.

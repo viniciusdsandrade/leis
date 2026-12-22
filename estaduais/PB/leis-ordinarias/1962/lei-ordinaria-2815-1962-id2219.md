@@ -21,7 +21,7 @@ LEI N.° 15 de 2,815 , de de 19 62 • fevereiro Dispoe sôbre criaçao de escol
 
 O GOVERNADOR DO ESTADO DA PARAIBAI Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei :
 
-**Art. 18** - Fica o Govêrno do Estado autorizado a criar escolas práticas de agricultura nos municípios de Guarabira, Alaga Grande, Teixeira e Santa Rita.
+**Art. 1º** - Fica o Govêrno do Estado autorizado a criar escolas práticas de agricultura nos municípios de Guarabira, Alaga Grande, Teixeira e Santa Rita.
 
 **Art. 2º** - Para ocorrer com as despesas decorrentes da presente Lei, fica o Poder Executivo autorizado a abrir, no corrente exercício, pela Secretaria da Agricultura, créditos especiais, até o montante de Cr$ 1.000.000,00 (hum milhão de cruzeiros).
 

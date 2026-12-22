@@ -21,7 +21,7 @@ LEI N.1.239, de 25 de Julho Autoriza a abertura de crédito espe cial para as co
 
 O Governador do Estado da Paraíba; Faço saber que o Poder Legislativo decreta e eu Sanciono a seguinte Lei:
 
-**Art. 18** - Fica o Poder Executivo autorizado a abrir o crédito especial de @$ 60.000,00 (sessenta mil cruzeiros), destinado a ocorrer às despesas com a comemoração do dia 7 de Sg tembro do corrente ano.
+**Art. 1º** - Fica o Poder Executivo autorizado a abrir o crédito especial de @$ 60.000,00 (sessenta mil cruzeiros), destinado a ocorrer às despesas com a comemoração do dia 7 de Sg tembro do corrente ano.
 
 **Art. 2º** - A presente Lei entrara em vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoaj 25 de Julho de 1955, 670 da Proclamação da Repúbl1- ca.
 

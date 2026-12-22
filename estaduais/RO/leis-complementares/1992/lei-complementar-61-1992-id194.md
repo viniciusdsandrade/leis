@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 61, de 21 de julho de 1992
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 LEI COMPLEMENTAR NQ 61 DE 21 DE JULHO DE 1992.
 
 Dispõe sobre mecanismos e ins truraentos relativos à Política
@@ -27,7 +29,7 @@ O GOVERNADOR DO ESTADO DE RONDÔNIA, fa ço saber que a Assembléia Legislativa 
 
 DAS DISPOSIÇÕES PRELIMINARES
 
-Art. 1Q - A Política de Incentivos ao
+Art. 1º - A Política de Incentivos ao
 
 Desenvolvimento do Estado de Rondônia será executada mediante
 
@@ -53,7 +55,7 @@ r\*f>
 
 GOVERNADORIA 02.
 
-Art. 2Q - Fica criado o Programa de De senvolvimento Industrial, Comercial e Mineral do Estado de Ron dônia - PRODIC que terá por objetivo:
+Art. 2º - Fica criado o Programa de De senvolvimento Industrial, Comercial e Mineral do Estado de Ron dônia - PRODIC que terá por objetivo:
 
 I - incrementar a implantação, a ampli ação e a modernização das atividades de produção e de comer cializaçao de bens e serviços, objetivando o desenvolvimento harmônico e sustentado do Estado;
 
@@ -69,7 +71,7 @@ IV - promover a interiorização do desen volvimento em consonância com o zonea
 
 V - promover e estimular a criação de centros integrados de produção.
 
-Art. 3Q - Para a consecução de seus ob jetivos o Programa de Desenvolvimento Industrial, Comercial e Mineral do Estado de Rondônia - PRODIC contará com um conjunto de ações que compreendem:
+Art. 3º - Para a consecução de seus ob jetivos o Programa de Desenvolvimento Industrial, Comercial e Mineral do Estado de Rondônia - PRODIC contará com um conjunto de ações que compreendem:
 
 I - a concessão de incentivos de natu
 
@@ -87,7 +89,7 @@ VII - promover ações de incentivo e apoio às exportações e importações.
 
 **Parágrafo único** - 0 conjunto de ações definidas no "caput" deste artigo, serão desencadeadas atra vés de sub-programas específicos, a serem institucionalizados no ato da regulamentação desta Lei Complementar.
 
-Art. 4Q - Os incentivos de que trata o inciso I do art. 39 desta Lei Complementar, compreendem:
+Art. 4º - Os incentivos de que trata o inciso I do art. 39 desta Lei Complementar, compreendem:
 
 I - na área tributária:
 
@@ -115,7 +117,7 @@ a) financiamento de projetos de implan tação, ampliação e modernização de 
 
 Do Fundo de Planejamento e de Desenvolvimento Industrial do Estado de Rondônia - FIDER
 
-**Art. 59** - Fica instituído o Fundo de Planejamento e de Desenvolvimento Industrial do Estado de Ron dônia - FIDER, como instrumento de natureza financeira para viabilizar a concessão dos incentivos previstos no art. 49 des\_ ta Lei Complementar.
+**Art. 5º** - Fica instituído o Fundo de Planejamento e de Desenvolvimento Industrial do Estado de Ron dônia - FIDER, como instrumento de natureza financeira para viabilizar a concessão dos incentivos previstos no art. 49 des\_ ta Lei Complementar.
 
 §19-0 Fundo de Planejamento e de De senvolvimento Industrial do Estado de Rondônia - FIDER, será constituído por recursos financeiros provenientes de:
 
@@ -143,7 +145,7 @@ Banco do Estado de Rondônia S.A.
 
 Do Programa de Desenvolvimento Agropecuário e Florestal do Estado de Rondônia - PROAGRI
 
-**Art. 69** - Fica criado o Programa de De senvolvimento Agropecuário e Florestal do Estado de Rondônia- PROAGRI, que terá por objetivos:
+**Art. 6º** - Fica criado o Programa de De senvolvimento Agropecuário e Florestal do Estado de Rondônia- PROAGRI, que terá por objetivos:
 
 I - promover o desenvolvimento de um mo delo de auto-sustentabilidade produtiva, dirigido,prioritária mente, para os setores agropecuário , florestal e pesqueiro ;
 

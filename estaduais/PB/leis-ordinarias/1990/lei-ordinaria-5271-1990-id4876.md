@@ -23,11 +23,11 @@ Reconhece de Utilidade Pública a Associação dos Analistas de Controle Externo
 
 O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 10** - Fica reconhecida de Utilidade Pública a Associação dos Analistas de Controle Externo e Interno do Estado - AACIEX, entidade Sócio-recreativa, com sede e fÔro nesta Capital.
+**Art. 1º** - Fica reconhecida de Utilidade Pública a Associação dos Analistas de Controle Externo e Interno do Estado - AACIEX, entidade Sócio-recreativa, com sede e fÔro nesta Capital.
 
-**Art. 20** - Revogam-se as disposições em contrário.
+**Art. 2º** - Revogam-se as disposições em contrário.
 
-**Art. 30** - Esta Lei entra em vigor na data de sua publicação.
+**Art. 3º** - Esta Lei entra em vigor na data de sua publicação.
 
 PALÃCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa,14 de maio de 1990; 1020 da Proclamação da República.
 

@@ -19,9 +19,9 @@ GOVÊRNO DA PARAÍBA novembro de 29 de de 19 52. LEX N. 63šîș especial da e 1
 
 O Governador do Estado da Paraíba, Faço saber que o Poder Legislativo decreta e eu Sanciono a seguinte Lei:
 
-**Art. 12** - Fica o Govêrno do Estado autorizado a abrir o crédito especial de 0$ 47 600 000,00 (quarenta e sete milhões e seiscentos mil cruzeiros), ou a realizar operação de crédito até a mesma importância, para ocorrer a despesas com a reorganização, reequipamento e expansão dos Serviços flétricos e, bem assim, com a conclusão das obras de Marés, ampliação da réde de agua e esgoto e construçao de reservatórios e zonas de distribuiçao do Abastecimento Dagua de João Pessoa.
+**Art. 1º** - Fica o Govêrno do Estado autorizado a abrir o crédito especial de 0$ 47 600 000,00 (quarenta e sete milhões e seiscentos mil cruzeiros), ou a realizar operação de crédito até a mesma importância, para ocorrer a despesas com a reorganização, reequipamento e expansão dos Serviços flétricos e, bem assim, com a conclusão das obras de Marés, ampliação da réde de agua e esgoto e construçao de reservatórios e zonas de distribuiçao do Abastecimento Dagua de João Pessoa.
 
-**Art. 29** - O crédito autorizado pela presen te Lei terá a seguinte distribuição:
+**Art. 2º** - O crédito autorizado pela presen te Lei terá a seguinte distribuição:
 
 a) reorganização, reequipamento e expansao dos Serviços E- letriços, inclusive aquisiçac de veiculos para transporte coletivo .................... 9 500 000,00 •) conclusao das obras de Mares ......................... 2 40 00,
 
@@ -41,4 +41,4 @@ g) desapropriações, incluindo a ba- 1 500 000,00 cia de Mares .............
 
 h) aquisição de dez mil hodrômetros 4 000 000,00 1) aquisição de um grupo diesel pa- 1 700 000,00 ra Mares .. .... 47 600 000,00 TOTAL
 
-**Art. 32** - O crédito autotizado pela presente Lei terá a vigência de quatro exercícios, revogadas as disposi - ções en contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 29 de novembro de 1951; 63º da Proclamação da República. Jair atual de lima Avi temano de fina
+**Art. 3º** - O crédito autotizado pela presente Lei terá a vigência de quatro exercícios, revogadas as disposi - ções en contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 29 de novembro de 1951; 63º da Proclamação da República. Jair atual de lima Avi temano de fina

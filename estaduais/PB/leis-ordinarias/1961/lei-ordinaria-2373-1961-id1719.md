@@ -21,9 +21,9 @@ LEI N.º2.373, de 23 de Setembro de 19 61. Autoriza o Govêrno do Es tado a assu
 
 O Governador do Estado da Paraíba: Faço saber que o Poder Legisletivo decreta e eu san - ciono a seguinte Lei:
 
-**Art. 19** - Fica o Govêrno do Estado autorizado a assu mir a ressonsabilidade solidíria de empréstimo até o montante de Cr$ 13.500.000,00 (treze milhões e quinhentos mil cruzeiros), ser contraido pela Prefeitura Municiral de Catolé do Rocha, com o Banco Nacional de Desenvolvimento Econômico, Caixa Econômica Federal ou com qualquer outro estabelecimento de crédito.
+**Art. 1º** - Fica o Govêrno do Estado autorizado a assu mir a ressonsabilidade solidíria de empréstimo até o montante de Cr$ 13.500.000,00 (treze milhões e quinhentos mil cruzeiros), ser contraido pela Prefeitura Municiral de Catolé do Rocha, com o Banco Nacional de Desenvolvimento Econômico, Caixa Econômica Federal ou com qualquer outro estabelecimento de crédito.
 
-**Art. 22** - O empréstimo de que trata o artigo anterio r terá aplicação exclusiva na execução do plano de eletrificação dó município de Catolé do Rocha, e para o qual, por Lei Municipal, se rá oferecido em garantia uma parcela a ser ajustada, da quota pre vista no § 49, do artigo 15, da Constituição da República.
+**Art. 2º** - O empréstimo de que trata o artigo anterio r terá aplicação exclusiva na execução do plano de eletrificação dó município de Catolé do Rocha, e para o qual, por Lei Municipal, se rá oferecido em garantia uma parcela a ser ajustada, da quota pre vista no § 49, do artigo 15, da Constituição da República.
 
 **Art. 3º** - Esta Lei entrará em vigor na data de sua pu blicação, revogadas as disposições em contrário. Palácio do Govêmo do Estado da Paraiba, en João Pessoa, 23 de Setembro de 1961; 122 de mo ação da pos na
 

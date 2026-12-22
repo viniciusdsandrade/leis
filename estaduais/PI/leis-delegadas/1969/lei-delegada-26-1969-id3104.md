@@ -29,7 +29,7 @@ Dispõe sôbre a Política Rpdoviária, estabelece diretrizes para a reorganiza�
 
 #### CAPÍTULO I DA POLÍTICA RODOVIÁRIA ESTADUAL
 
-**Art. 10** - A política rodiviária estadual se integra na política nacional de transportes e no programa geral de Govérno do Estado, compreendendo:
+**Art. 1º** - A política rodiviária estadual se integra na política nacional de transportes e no programa geral de Govérno do Estado, compreendendo:
 
 a) o planejamento do sistema rodoviário estadual, intermunicipal, m cro-regional e municipal, no território piauiense; e suas alterações;
 
@@ -47,11 +47,11 @@ g) a aplicação de todos os recursos destinados por lei ou que, de reito, caiba
 
 #### CAPÍTULO II DO DEPARTAMENTO DE ESTRADAS DE RODAGEM DO ESTADO DO PIAUÍ (DER-PI)
 
-**Art. 20** - O Departamento de Estradas de Rodagen do Piauí (DER-PI) é o gão da administração estadual encarregado da execução da política rodoviária
+**Art. 2º** - O Departamento de Estradas de Rodagen do Piauí (DER-PI) é o gão da administração estadual encarregado da execução da política rodoviária
 
 #### CAPÍTULO I DA POLÍTICA RODOVIÁRIA ESTADUAL
 
-**Art. 10** - A política rodiviária estadual se integra na política nacional de transportes e no programa geral de Govérno do Estado, compreendendo:
+**Art. 1º** - A política rodiviária estadual se integra na política nacional de transportes e no programa geral de Govérno do Estado, compreendendo:
 
 a) o planejamento do sistema rodóviário estadual, intermunicipal, mj cro-regional e municipal, no território piauiense; e suas alterações;
 
@@ -69,11 +69,11 @@ g) a aplicação de todos os recursos destinados por lei ou que, de d reito, cai
 
 #### CAPÍTULO II DO DEPARTAMENTO DE ESTRADAS DE RODAGEM DO ESTADO DO PIAUÍ (DER-PI)
 
-**Art. 22** - O Departamento de Estradas de Rodagen do Piauí (DER-PI) é o ór gão da administração estadual encarregado da execução da política rodoviária ¿
+**Art. 2º** - O Departamento de Estradas de Rodagen do Piauí (DER-PI) é o ór gão da administração estadual encarregado da execução da política rodoviária ¿
 
 #### CAPÍTULO I DA POLÍTICA RODOVIÁRIA ESTADUAL
 
-**Art. 10** - A política rodiviária estadual se integra na política nacional de transportes e no programa geral de Govêrno do Estado, compreendendo:
+**Art. 1º** - A política rodiviária estadual se integra na política nacional de transportes e no programa geral de Govêrno do Estado, compreendendo:
 
 a) o planejamento do sistema rodoviário estadual, intermunicipal, mj cro-regional e municipal, no território piauiense; e suas alterações;
 
@@ -91,11 +91,11 @@ g) a aplicação de todos os recursos destinados por lei ou que, de d reito, cai
 
 #### CAPÍTULO II DO DEPARTAMENTO DE ESTRADAS DE RODAGEM DO ESTADO DO PIAUÍ (DER-PI)
 
-**Art. 20** - O Departamento de Estradas de Rodagen do Piauí (DER-PI) é o ór gão da administração estadual encarregado da execução da política rodoviária ¿
+**Art. 2º** - O Departamento de Estradas de Rodagen do Piauí (DER-PI) é o ór gão da administração estadual encarregado da execução da política rodoviária ¿
 
 #### CAPÍTULO I DA POLÍTICA RODOVIÁRIA ESTADUAL
 
-**Art. 10** - A política rodiviária estadual se integra na política nacional de transportes e no programa geral de Govérno do Estado, compreendendo:
+**Art. 1º** - A política rodiviária estadual se integra na política nacional de transportes e no programa geral de Govérno do Estado, compreendendo:
 
 a) o planejamento do sistema rodoviario estadual, intermunicipal, mi cro-regional e municipal, no território piauiense; e suas alterações;
 
@@ -113,11 +113,11 @@ g) a aplicação de todos os recursos destinados por lei ou que, de d reito, cai
 
 #### CAPÍTULO II DO DEPARTAMENTO DE ESTRADAS DE RODAGEM DO ESTADO DO PIAUÍ (DER-PI)
 
-**Art. 28** - O Departamento de Estradas de Rodagem do Piauí (DER-PI) é o ór gão da administração estadual encarregado da execução da política rodoviária ¿
+**Art. 2º** - O Departamento de Estradas de Rodagem do Piauí (DER-PI) é o ór gão da administração estadual encarregado da execução da política rodoviária ¿
 
 -2- Estado, cabendo-lhe todas as atividades técnico-administrativas necessárias à plenitude dos seus objetivos, diretamente ou em cooperação com outros Órgãos e Entidades.
 
-**Art. 30** - O DER-PI é uma entidade de administração indireta, autarqui - ca, com personalidade jurídica de direito público, com autonomia financeira, operacional e administrativa, vinculada diretamente ao Governador do Estado, até que, nos térmos da Constituição Estadual, seja criada a Secretaria de Estado em cuja área de competência esteja enquadrada a sua principal atividade. Tem sede e fôro na Capital do Estado, gozando de todos os privilégios atribuí dos ao Estado, bem como do regime Jurídico aplicado aos seus bens, rendas serviços.
+**Art. 3º** - O DER-PI é uma entidade de administração indireta, autarqui - ca, com personalidade jurídica de direito público, com autonomia financeira, operacional e administrativa, vinculada diretamente ao Governador do Estado, até que, nos térmos da Constituição Estadual, seja criada a Secretaria de Estado em cuja área de competência esteja enquadrada a sua principal atividade. Tem sede e fôro na Capital do Estado, gozando de todos os privilégios atribuí dos ao Estado, bem como do regime Jurídico aplicado aos seus bens, rendas serviços.
 
 **Parágrafo único** - Para o desempenho de suas atribuições, o DER-PI, com autorização expressa do Governador do Estado, poderá celebrar acôrdo e convé nios com a União, outros Estados e Municípios, participar de emprésas públi - cas, sociedades de economia mista, fundações e entidades assemelhaveis, fundos públicos e especiais e de desenvolvimento, afins com os objetivos do DER- PI, delegando-lhes, quando convier, parte de seus encargos ou atribuições.
 

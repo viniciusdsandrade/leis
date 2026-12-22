@@ -23,7 +23,7 @@ O Governador do Estado da Paralba: Pago saber que o Poder Legielativo decreta e 
 
 **Art. 1º** - Fica o Govêrno do Estudo autorizado a elevar do 0E1.200,00 par 4.500,00 a pensão mensal concedida a Fereza, Poucisca e Horia da Conceição da Gana e mélo, filhas solteiras e uniores do dr. Antônio Alfrêdo da Gama e Hélo.
 
-**Art. 29** - O Poder dxecutivo fica autorizado a abrir,no corrente exercício, o crédito necessário às exigências do arti- so anterior.
+**Art. 2º** - O Poder dxecutivo fica autorizado a abrir,no corrente exercício, o crédito necessário às exigências do arti- so anterior.
 
 Art. 3e - A preconte Dei entrará en vicor na data de sua publicação, revogedas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, en João Pes - de esteoro de 1901; 722 de Proclanação da República. 000, 23
 

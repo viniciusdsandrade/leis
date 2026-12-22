@@ -23,7 +23,7 @@ LEI Nº
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA, fa ço saber que a Assembléia Legislativa decreta e eu sanciono a se guinte Lei:
 
-**Art. 19** - O art. 22 da Lei n° 101, de 14 de maio de 1986, passa a vigorar, em conformidade com a Lei Fe deral n° 8911, de 11 de julho de 1994, com a seguinte redação: "Art. 22 - O funcionário do Quadro Efe tivo da Assembléia Legislativa, investido em cargo em comissão , função de confiança, função gratificada, direção e assessoramento superiores, função e chefia intermediária, adicionará à sua remu neração a importância equivalente a fração de um 1/5 (um quinto) ' da gratificação do cargo ou função para o qual foi designado ou nomeado, a cada 12 doze meses de efetivo exercício, até o limite de 5/5 (cinco quintos). $ 19 - Entende-se como gratificação a ser adicionado aos proventos do servidor, a parcela referente à re muneração do cargo para o qual foi designado ou nomeado.
+**Art. 1º** - O art. 22 da Lei n° 101, de 14 de maio de 1986, passa a vigorar, em conformidade com a Lei Fe deral n° 8911, de 11 de julho de 1994, com a seguinte redação: "Art. 22 - O funcionário do Quadro Efe tivo da Assembléia Legislativa, investido em cargo em comissão , função de confiança, função gratificada, direção e assessoramento superiores, função e chefia intermediária, adicionará à sua remu neração a importância equivalente a fração de um 1/5 (um quinto) ' da gratificação do cargo ou função para o qual foi designado ou nomeado, a cada 12 doze meses de efetivo exercício, até o limite de 5/5 (cinco quintos). $ 19 - Entende-se como gratificação a ser adicionado aos proventos do servidor, a parcela referente à re muneração do cargo para o qual foi designado ou nomeado.
 
 **§ 20** - Quando mais de um cargo em houver missão ou de função de direção, chefia ou assessoramento sido exercidos no período de 12 (doze) meses, a parcela a ser adicionada terá como base de cálculo, o exercido por maior tempo, ou superior a 02 (dois), anos.
 
@@ -47,4 +47,4 @@ Lei integra os proventos de aposentadoria e pensões.
 
 **Art. 3°** - Esta Lei entra em vigor na data de sua publicação e seus efeitos financeiros a partir de 1º de outubro de 1994.
 
-**Art. 40** - Revogam-se as disposições em contrário. Palácio do Governo do Estado de Rondô de 1994, 106° da República. novembro nia, em 18 de ¡les OSWALDO PIANA FILHO Governador
+**Art. 4º** - Revogam-se as disposições em contrário. Palácio do Governo do Estado de Rondô de 1994, 106° da República. novembro nia, em 18 de ¡les OSWALDO PIANA FILHO Governador

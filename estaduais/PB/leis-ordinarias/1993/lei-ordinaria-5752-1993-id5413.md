@@ -23,11 +23,11 @@ Concede Título de Cidadão Paraibano ao Dr. José Nello Zerinho Rodrigues, e d�
 
 O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanc10no a seguinte Lri:
 
-**Art. 12** - Fica concedido o Título de Cidadão Paraiba no ao Dr. José Nello Zerinho Rodrigues.
+**Art. 1º** - Fica concedido o Título de Cidadão Paraiba no ao Dr. José Nello Zerinho Rodrigues.
 
-**Art. 22** - Esta Lei entrará em vigor na data de sua publicação.
+**Art. 2º** - Esta Lei entrará em vigor na data de sua publicação.
 
-**Art. 32** - Revogam-se as disposições em contrário.
+**Art. 3º** - Revogam-se as disposições em contrário.
 
 PALÃCIO DO GOVERNO DO ESTADO DA PARA!BA, em João Pe~ soa, 11 de junho de 1993; 1052 da Proclamação da República.
 

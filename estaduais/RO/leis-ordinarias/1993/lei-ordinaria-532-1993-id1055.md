@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 532, de 27 de dezembro de 1993
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 Gabinete do Governador
 
 LEI NQ 532 , DE 27 DE DEZEMBRO DE 1993.
@@ -27,7 +29,7 @@ de 1991, e dá outras providên cias.
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA, faço saber que a Assembléia Legislativa decreta e eu sanciono a seguin te Lei:
 
-Art. 1Q - Fica o Poder Executivo Estadual
+Art. 1º - Fica o Poder Executivo Estadual
 
 autorizado a assumir as dívidas da Companhia de Habitação Popu lar de Rondônia-COHAB/RO e do extinto Beron Crédito Imobiliário S/A-BCI, contraídas junto ã Caixa Econômica Federal até 31 de de zembro de 1991, que não foram abrangidas pelas Leis n°s 438, de 30 de novembro de 1992 e 481, de 28 de junho de 1993.
 
@@ -45,7 +47,7 @@ o\*'sP fl ,rf\* "\^ W &
 
 Gabinete do Governador 02
 
-Art. 4Q - Esta Lei entra em vigor na data de sua publicação.
+Art. 4º - Esta Lei entra em vigor na data de sua publicação.
 
 **Art. 5°** - Revogam-se as disposições em con trario,
 

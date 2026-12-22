@@ -21,15 +21,15 @@ LEI N.° 4.632 , de 05 de de 1984 Outubro Efetiva a elevação à segunda entrâ
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 19** - Fica efetivada a elevação à segunda entrân cia da Comarca de Conceição, na forma do disposto no Art. 334 da Resolução nº 01/75 (Código de Organização Judiciária do Estado da Paraíba).
+**Art. 1º** - Fica efetivada a elevação à segunda entrân cia da Comarca de Conceição, na forma do disposto no Art. 334 da Resolução nº 01/75 (Código de Organização Judiciária do Estado da Paraíba).
 
 Parágrafo Único - Para cumprimento do disposto neste artigo ficam criados um cargo de Juiz de Direito, símbolo PJ-2 e um Pro motor de Justiça, símbolo MP-2.
 
-**Art. 29** -Os serventuários da Justiça em exercício na comarca apostilarão os seus títulos na Secretaria do Interior e Justiça nos trinta (30) dias que se seguirem à elevação da comarca.
+**Art. 2º** -Os serventuários da Justiça em exercício na comarca apostilarão os seus títulos na Secretaria do Interior e Justiça nos trinta (30) dias que se seguirem à elevação da comarca.
 
-**Art. 39** - As despesas decorrentes da execução da pre sente Lei correrão por conta das dotações orçamentárias próprias na parte relativa ao Poder Judiciário.
+**Art. 3º** - As despesas decorrentes da execução da pre sente Lei correrão por conta das dotações orçamentárias próprias na parte relativa ao Poder Judiciário.
 
-**Art. 49** - Revogadas as disposições em contrário, esta
+**Art. 4º** - Revogadas as disposições em contrário, esta
 
 lei entrará em vigor na data de sua publicação.
 

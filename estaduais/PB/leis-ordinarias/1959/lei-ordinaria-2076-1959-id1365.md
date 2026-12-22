@@ -27,21 +27,21 @@ O Governador do Estado da Paraíba: Paço saber que o Poder Legislativo decreta 
 
 **Art. 2º** - Enquanto não se realizam as eleições para Prefeito, Vice-Prefeito e Vereadores, o Foder Executivo do novo muni cípio será exercido por um Trefeito nomeado pelo Covernador do Estado, o qual, alén das atribuições definidas em Lei, poderá elaborar o orgamento e expedir decretos-leis "ad-referendum" da Câmara Munici - pal.
 
-**Art. 39** - is eleições para Prefeito, Vice-Prefeito e Vereadores do município realizar-se-ão em data designada polo Tribunal Regional Eleitoral, de acôrdo com a legislação em vigor.
+**Art. 3º** - is eleições para Prefeito, Vice-Prefeito e Vereadores do município realizar-se-ão em data designada polo Tribunal Regional Eleitoral, de acôrdo com a legislação em vigor.
 
-**Art. 48** - ... (VETADO).
+**Art. 4º** - ... (VETADO).
 
 **Parágrafo único** - ... (VETADO).
 
-**Art. 59** - ... VISADO).
+**Art. 5º** - ... VISADO).
 
-**Art. 68** - ... (VETADO).
+**Art. 6º** - ... (VETADO).
 
 TETA DATA 07/ 5/1959
 
 - 2 -
 
-**Art. 79** - Fica extinto o Sub-Cominsariudo do Polícia do antigo distrito e criado o Comissariado de Polícia do Município de Cubatí, com os respectivos suplentes , na forma da lei em vigor.
+**Art. 7º** - Fica extinto o Sub-Cominsariudo do Polícia do antigo distrito e criado o Comissariado de Polícia do Município de Cubatí, com os respectivos suplentes , na forma da lei em vigor.
 
 **Art. 8º** - Para ocorrer às despesas com a exccução da prosente Lei, fica o Foder Executivo autorizado a abrir o crédito cspecial uté a importância de 0$ 200.000,00 (duzentos mil cruzeiros).
 

@@ -19,12 +19,12 @@ GOVÊRNO DA PARAIBA LI.l N. 2.678 de 22 de dezembro de 1961 Cria no município d
 
 O Governador do Estado da Paraíba: Taço saber que o Poder Legislativo deoreta e ou sanciono a seguinte Lei:
 
-**Art. 12** - Fica criado no município de Brejo do Cruz o distrito Judiciário de 9. José, con séde no povoado de igual nome, que é elevado è categoria de vila.
+**Art. 1º** - Fica criado no município de Brejo do Cruz o distrito Judiciário de 9. José, con séde no povoado de igual nome, que é elevado è categoria de vila.
 
-**Art. 22** - O distrito de S. José terá os limites estabelecidos pelo Decreto que criou o distrito policial.
+**Art. 2º** - O distrito de S. José terá os limites estabelecidos pelo Decreto que criou o distrito policial.
 
-**Art. 39** - Fica criado, igualmente, o Cartório de Registro Civil das Pessoas Naturais a instalar-se no distrito de S. José.
+**Art. 3º** - Fica criado, igualmente, o Cartório de Registro Civil das Pessoas Naturais a instalar-se no distrito de S. José.
 
-**Art. 49** - Esta Lei entrará em vigor na data de sua publioação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, en João Pessoa, 22 de dezembro de 1961; 722 da Proclamação da República. edis
+**Art. 4º** - Esta Lei entrará em vigor na data de sua publioação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, en João Pessoa, 22 de dezembro de 1961; 722 da Proclamação da República. edis
 
 PUBLICADO NO D.O. LESTA LAIN 1m 24/ 12 / 1961 LAGA

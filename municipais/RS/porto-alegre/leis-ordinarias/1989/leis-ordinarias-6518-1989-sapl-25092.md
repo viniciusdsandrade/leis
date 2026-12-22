@@ -12,7 +12,7 @@ versao_texto: "texto integral anexado no SAPL municipal; Processo 7175071750/198
 fonte: "https://legislacao.portoalegre.rs.gov.br/norma/25092"
 fonte_texto: "https://legislacao.portoalegre.rs.gov.br/media/sapl/public/normajuridica/sirel/Lei%206518.pdf"
 sha256_fonte: "98f0f827ab38e0d3309f2a6a64023eb17fa6e967e3064bbc59455f3f0da23bc1"
-sha256_texto: "8bf2388108962a85a9c065085ce3625b8588de52307c5bf40d7473606093e97b"
+sha256_texto: "e3501d5de3aa71f621ca281dff52e898d6dd5efbd390cc945b2b487646d0e81c"
 baixado_em: "2026-12-22"
 ---
 
@@ -28,9 +28,9 @@ Estabelece o montante da reserva de indice construtivo, para fins de alienação
 
 Faço saber que a Câmara Municipal aprovou e eu sanciono a seguinte Lei:
 
-**Art. 12** - A reserva de indice construtivo, alienável na forma da Lei Complementar nº 159, de 22 de julho de 1987, constitui-se dos indices determinados pela Lei nº 5938, de 22 de julho de 1987, e Lei n2 6074, de 31 de dezembro de 1987, que nao tenham sido objeto de alienação.
+**Art. 1º** - A reserva de indice construtivo, alienável na forma da Lei Complementar nº 159, de 22 de julho de 1987, constitui-se dos indices determinados pela Lei nº 5938, de 22 de julho de 1987, e Lei n2 6074, de 31 de dezembro de 1987, que nao tenham sido objeto de alienação.
 
-**Art. 22** - A aplicação dos indices construtivos a que se refere o artigo 1º, desta Lei, far-se-á respectivamente:
+**Art. 2º** - A aplicação dos indices construtivos a que se refere o artigo 1º, desta Lei, far-se-á respectivamente:
 
 I - os indices construtivos residenciais nas Unidades Territoriais de Planejamento previstas nas planilhas que con~ tituem os Anexos I e 11 da presente Lei, observados os limites n~ Ias expressos; 11 - os indices construtivos comerciais no montante
 

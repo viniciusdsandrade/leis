@@ -21,7 +21,7 @@ LEI N. 2.146, de 16 de Julho de 1959 Cria o município de Jua rez Távora,.. (VE
 
 O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta e eu sanci ono a seguinte Iei:
 
-**Art. 19** - Fica criado o município de Juarez Távora , tendo por séde a atual vila do mesmo nome, elevada à categoria de cida de •
+**Art. 1º** - Fica criado o município de Juarez Távora , tendo por séde a atual vila do mesmo nome, elevada à categoria de cida de •
 
 **Parágrafo único** - O município de Juarez Távora compre ende o território do distrito do mesmo nome e terá os linites constantes da Lei n° 318, de 7 de janeiro de 1949.
 
@@ -29,13 +29,13 @@ O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta 
 
 **Art. 3º** ...(VETADO)
 
-**Art. 49** ... (VETADO)
+**Art. 4º** ... (VETADO)
 
-**Art. 58** ... (VETADO)
+**Art. 5º** ... (VETADO)
 
 **Art. 6º** - Fica extinto o Sub-Comissariado de Polícia do antigo distrito de Juarez Távora e criado, em seu lugar, o Comissariado de Polícia do município de igual denominação, com os seus respectivos suplentes, na forma estabelecida pela Lei Estadual em vigor.
 
-**Art. 78** - Para fazer face às despesas decorrentes da execução da presente Lei, fica, desde logo, o Poder ixecutivo autoriza do a abrir um crédito especial até a importância de 0$ 120.000,00 (cen to e vinte mil cruzeiros).
+**Art. 7º** - Para fazer face às despesas decorrentes da execução da presente Lei, fica, desde logo, o Poder ixecutivo autoriza do a abrir um crédito especial até a importância de 0$ 120.000,00 (cen to e vinte mil cruzeiros).
 
 PUBLIADO NO D.D. DESTA DATA /1059 INCORREGOES, EM
 

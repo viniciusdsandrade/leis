@@ -21,9 +21,9 @@ LEI N° 3.361 , de 05 de dezenbro de 19 76 Dá nova redação ao art.49 da lei 3
 
 O GOVERNADOR DO ESTADO DA PARAIBA! Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei :
 
-**Art. 10** - 0 art. 40 da lei 3.957, de 17 de setembro de 1976, alterado pela lei no 3.301, de 21 de outubro de 1976, pas sa a vigorar com a sequinte redação: "Art. 40 - Para garantia do financiamento de que trata a presente Lei, o Poder Executivo fica autorizado a vincular quotas do Imposto sobre Circulação de Mercadorias - ICM, e se obri de ga a consignar, anualmento, em seu Orçamento, durante o prazo vigência do contrato, recursos necessários à amortização do princi pal, juros o correção monetária".
+**Art. 1º** - 0 art. 40 da lei 3.957, de 17 de setembro de 1976, alterado pela lei no 3.301, de 21 de outubro de 1976, pas sa a vigorar com a sequinte redação: "Art. 40 - Para garantia do financiamento de que trata a presente Lei, o Poder Executivo fica autorizado a vincular quotas do Imposto sobre Circulação de Mercadorias - ICM, e se obri de ga a consignar, anualmento, em seu Orçamento, durante o prazo vigência do contrato, recursos necessários à amortização do princi pal, juros o correção monetária".
 
-**Art. 29** Revogadas as disposições em contrário, esta
+**Art. 2º** Revogadas as disposições em contrário, esta
 
 lei entrara em vigor na data de sua publicação. João Palácio do Governo do Estado da Paraíba, em dezembro de 1976; 000 da Proclamação da República. Pessoa, 06 de \_Defere dor
 

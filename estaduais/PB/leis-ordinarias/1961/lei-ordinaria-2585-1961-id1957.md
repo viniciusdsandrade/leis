@@ -23,8 +23,8 @@ O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta 
 
 Art. 1ª - Fica o Govêmo do Estado autorizado a conceder a Ivanildo e Iran, filhoe menores de João Arruda, ex-servidor esta dual, una pensão de c$ 1.200,00 (hum mil e duzentos cruzeiros) men sais.
 
-**Art. 29** - Fice autorizado o Govêrno do Estado a abrir, no presente exeroíolo, um arédito especial de 0$ 1.200,00 (hum mil e duzentos cruzeiros) para atender à despesa ora estipulada.
+**Art. 2º** - Fice autorizado o Govêrno do Estado a abrir, no presente exeroíolo, um arédito especial de 0$ 1.200,00 (hum mil e duzentos cruzeiros) para atender à despesa ora estipulada.
 
-**Art. 38** - O pagamenio desta pensao, nos exeruícios futuros, correrá por conta da dotação orçamentária própria.
+**Art. 3º** - O pagamenio desta pensao, nos exeruícios futuros, correrá por conta da dotação orçamentária própria.
 
-**Art. 40** - Esta Lei entrará en vigor na data de sua publi cação, revogadas se disposições em contrário. do Estado da Paraíba, em João Pessoa, Palácio do Govêrnó 8 de novembro de 1961; 72ª da Proclamação da Repúbiics.
+**Art. 4º** - Esta Lei entrará en vigor na data de sua publi cação, revogadas se disposições em contrário. do Estado da Paraíba, em João Pessoa, Palácio do Govêrnó 8 de novembro de 1961; 72ª da Proclamação da Repúbiics.

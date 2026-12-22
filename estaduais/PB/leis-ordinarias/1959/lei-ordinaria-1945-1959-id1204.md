@@ -21,7 +21,7 @@ O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta 
 
 **Art. 1º** - Fica o Govêrno do Estado autorizado a conce - der uma pensão mensal de ($ 3.000,00 (três mil cruzeiros), a Dona Otacília de Castro Lucena, viúva do Coletor Estadual aposentado , Adelson Barbosa de Lucena.
 
-**Art. 22** - E autorizado o Peder Executivo a abrir o cré- cito especial necessário para a execução da presente Lei, no cor - rente exercício.
+**Art. 2º** - E autorizado o Peder Executivo a abrir o cré- cito especial necessário para a execução da presente Lei, no cor - rente exercício.
 
 **Art. 3º** - Esta Lei entrará em vigor na data de sua publj cação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pesso: 13 de Janeiro de 1959; 712 da Proclamação da Republica. ENI
 

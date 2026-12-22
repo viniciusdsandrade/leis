@@ -23,11 +23,11 @@ Reconhece de Utilidade Pública a Asso- ciacão de Cooperação Agrícola dos Pr
 
 O GOVEI~NADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanc10no a seguinte Lei:
 
-**Art. 10** - Fica reconhecida de utilidade pública, a Associação de Cooperacão Agrícola dos Produtores Rurais do Assentamento 10 de Marco, com sede e foro no município de Pitimbú-PB.
+**Art. 1º** - Fica reconhecida de utilidade pública, a Associação de Cooperacão Agrícola dos Produtores Rurais do Assentamento 10 de Marco, com sede e foro no município de Pitimbú-PB.
 
-**Art. 20** - Esta Lei entra em vigor na data de sua publicação.
+**Art. 2º** - Esta Lei entra em vigor na data de sua publicação.
 
-**Art. 30** - Revogam-se as disposições em contrário.
+**Art. 3º** - Revogam-se as disposições em contrário.
 
 PALÃCIO DO GOVERNO DO ESTADO DA PARA!BA, em João Pessoa, 06 de dezembro de 1994; 1060 da Proclamação da República.
 

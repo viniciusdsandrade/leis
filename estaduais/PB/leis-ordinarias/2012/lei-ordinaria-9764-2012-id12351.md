@@ -27,7 +27,7 @@ O GOVERNADOR DO ESTADO DA PARAÍBA:
 
 Faço saber que o .P oder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 10** Obriga as Escolas da Rede Pública Estadual emitir o Registro de Identificação Escolar - Registro de Identificação - para todas as crianças a partir do 10 ano do ensino fundamental ou a partir da efetivação da matrícula.
+**Art. 1º** Obriga as Escolas da Rede Pública Estadual emitir o Registro de Identificação Escolar - Registro de Identificação - para todas as crianças a partir do 10 ano do ensino fundamental ou a partir da efetivação da matrícula.
 
 Art. 2" Entende-se por Registro de Identificação Escolar, o registro individualizado de todos os alunos do Ensino Fundamental e Médio do Estado da Paraíba, contendo as informações que identificam cada um deles - nome, data de nascimento, nome dos pais, endereço e registro de nascimento - bem como a escola, o nível de ensino e a classe que frequentam a cada ano letivo .
 

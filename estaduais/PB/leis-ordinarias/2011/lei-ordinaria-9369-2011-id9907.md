@@ -31,9 +31,9 @@ O GOVERNADOR DO ESTADO DA PARAÍBA:
 
 Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 10** Fica reconhecida de Utilidade Pública a Associação Comunitária Olívio Vicente Pereira, localizada no Sítio (astro, Zona Rural do Município de Vlulungu, neste Estado.
+**Art. 1º** Fica reconhecida de Utilidade Pública a Associação Comunitária Olívio Vicente Pereira, localizada no Sítio (astro, Zona Rural do Município de Vlulungu, neste Estado.
 
-**Art. 20** Esta Lei entra em vigor na data de sua publicação.
+**Art. 2º** Esta Lei entra em vigor na data de sua publicação.
 
 PALÁCIO DO GOVERNO DO ESTADO DA I' ARAÍBA, em João Pessoa, 03 de Junho , de 201 I; 123° da Pt"Oc1amação da República.
 

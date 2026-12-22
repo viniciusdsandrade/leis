@@ -21,7 +21,7 @@ LEI N.° COMPLEMENTAR N° 18 DE 19 NOVEMBRO DE DISPÕE SOBRE A CRIAÇÃO DA REGI
 
 O GOVERNADOR DO ESTADO DE ALAGOAS, Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 10** - A Região Metropolitana de Maceió, é a unida de organizacional, geoeconômica, social e cultural constituida pelo agrupamento dos municípios de Barra de Santo Antônio, Barra de São Miguel: Coqueiro Sêco; Maceió; Marechal Deodoro; Messias; Pari pueira; Pilar; Rio Largo; Santa Luzia do Norte e Satuba, para integrar a organização, o planejamento e a execução de funções públi cas de interesse comum.
+**Art. 1º** - A Região Metropolitana de Maceió, é a unida de organizacional, geoeconômica, social e cultural constituida pelo agrupamento dos municípios de Barra de Santo Antônio, Barra de São Miguel: Coqueiro Sêco; Maceió; Marechal Deodoro; Messias; Pari pueira; Pilar; Rio Largo; Santa Luzia do Norte e Satuba, para integrar a organização, o planejamento e a execução de funções públi cas de interesse comum.
 
 **Art. 29** - A ampliação da Região Metropolitana de Maceió está condicionada ao atendimento dos seguintes requisitos básicos, verificados entre o âmbito metropolitano e sua área de influência:
 
@@ -127,13 +127,13 @@ XI - Fundo de Desenvolvimento da Região Metropolitana,
 
 Maceió. Parágrafo Unico - O Conselho de Desenvolvimento da Região Metropolitana de Maceió poderá por indicação do seu órgão técnico de apoio, baixar resoluções criando novos instrumentos necessários ao planejamento e gestão metropolitanos.
 
-**Art. 89** - O Conselho de Desenvolvimento Metropolitano será constituído pelos Prefeitos dos Municípios integrantes da Região Metropolitana de Maceió, na condição de membros natos,e por igual número de representantes do poder Executivo Estadual, nomeados por ato do Governador do Estado. §lº - Os representantes do Estado, serão escolhidos entre titulares de Secretarias.
+**Art. 8º** - O Conselho de Desenvolvimento Metropolitano será constituído pelos Prefeitos dos Municípios integrantes da Região Metropolitana de Maceió, na condição de membros natos,e por igual número de representantes do poder Executivo Estadual, nomeados por ato do Governador do Estado. §lº - Os representantes do Estado, serão escolhidos entre titulares de Secretarias.
 
 **§29** - A Presidência do Conselho de Desenvolvimento da Região Metropolitana de Maceió será exercida pelo Secretário de Planejamento do Estado. 93º - Participam, como membros consultivos do Conselho de Desenvolvimento da Região Metropolitana de Maceió três (03) parlamentares estaduais, indicados pela Assembléia Legislativa e um (01) parlamentar representante de cada Câmara Municipal dos Municípios da Região Metropolitanade Maceió.
 
 **§49** - A atividade do conselheiro do Conselho de desenvolvimento da Região Metropolitana de Maceió é considerada serviço pú blico relevante e não ensejará a percepção de qualquer remuneração.
 
-**Art. 99** - O Conselho de Desenvolvimento da Região Metropo litana de Maceió será apoiado nas suas deliberações por Câmaras léc nicas Setoriais, e instituídas para um ou mais dos campos de que trata o Parágrafo Unico do Art. 3º desta Lei.
+**Art. 9º** - O Conselho de Desenvolvimento da Região Metropo litana de Maceió será apoiado nas suas deliberações por Câmaras léc nicas Setoriais, e instituídas para um ou mais dos campos de que trata o Parágrafo Unico do Art. 3º desta Lei.
 
 **§1°** - As deliberações do Conselho de Desenvolvimento da Re gião Metropolitana de Maceió serão sempre precedidas por manifesta ções formais das Câmaras Técnicas Setoriais.
 

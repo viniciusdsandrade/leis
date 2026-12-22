@@ -19,13 +19,13 @@ GOVERNO DA PARAIBA
 
 LEI N. 2.107 de 8 de Maio de 1959 Cria, na Secretaria de Saúde e Assistência Social, o Departamento de Assistência Hospitalar e outras providências. • Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta e eu sanci ono a seguinte Lei:
 
-**Art. 19** - Fica criado, na Secretaria de Saúde e Assig tência Social e subordinado diretamente ao respectivo Secretário, o Departamento de Assistência Hospitalar, com a finalidade de orientar, coordenar, superintender e fiscalizar as atividades dos estabeleci - mentos hospitalares mantidos pelo Estado.
+**Art. 1º** - Fica criado, na Secretaria de Saúde e Assig tência Social e subordinado diretamente ao respectivo Secretário, o Departamento de Assistência Hospitalar, com a finalidade de orientar, coordenar, superintender e fiscalizar as atividades dos estabeleci - mentos hospitalares mantidos pelo Estado.
 
-**Art. 28** - 0 Poder Executivo organizará os serviços ada tritos ao Departamento ora criado, delimitando-lhes a respectiva con petência.
+**Art. 2º** - 0 Poder Executivo organizará os serviços ada tritos ao Departamento ora criado, delimitando-lhes a respectiva con petência.
 
 **Art. 3º** - Fica extinto o Departamento de Paiquiatria- e Higiene Mental, assim como a Divisão de Assistência Hospitalar do Departamento de Saúde, passando os respectivos serviços a integrar o Departamento de Assistência Hospitalar.
 
-**Art. 48** - O atual cargo de Diretor Geral do Departa - mento de Psiquiatria e Higiene Mental passa a denominar-se Diretorfe ral do Departamento de Assiatameia Hospitalar, ficando extinta a fun ção gratificada de Diretor da Divisão de Assistência Hospitalar do Departamento de Saúde.
+**Art. 4º** - O atual cargo de Diretor Geral do Departa - mento de Psiquiatria e Higiene Mental passa a denominar-se Diretorfe ral do Departamento de Assiatameia Hospitalar, ficando extinta a fun ção gratificada de Diretor da Divisão de Assistência Hospitalar do Departamento de Saúde.
 
 PUBLICADO NO D. O NESTA CATA / 19.09
 

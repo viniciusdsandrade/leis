@@ -25,7 +25,7 @@ Dispõe sobre a inclusão do critério de prioridade à mulher vítima de violê
 
 o PRESIDENTE DA ASSEMBLÉIA LEGISLATIVA DO ESTADO DA PARAÍBA Faz saber que a As~embléia Legislativa decreta, e eu, em razão da sanção tácita, nos termos do § 3° c/c o § 7° do art. 65, da Constituição Estadual, Promulgo a seguinte Lei:
 
-**Art. 10** Fica inserido nos critérios de prioridade para reserva de unidades de moradia a grupos específicos já instituídos nos Programas de Habitação Popular do Estado da Paraíba, a porcentagem de 4% (quatro por cento) das moradias para mulheres vítimas de agressão, desde que comprovadamente constatada através de Boletim de Ocorrência - BO, expedido por Distrito Policial e relatório de encaminhamento e acompanhamento elaborado pelo Centro de Referência Especializado de Assistência Social - CREAS ou outro órgão de referência de atendimento à mulher vítima de violência doméstica.
+**Art. 1º** Fica inserido nos critérios de prioridade para reserva de unidades de moradia a grupos específicos já instituídos nos Programas de Habitação Popular do Estado da Paraíba, a porcentagem de 4% (quatro por cento) das moradias para mulheres vítimas de agressão, desde que comprovadamente constatada através de Boletim de Ocorrência - BO, expedido por Distrito Policial e relatório de encaminhamento e acompanhamento elaborado pelo Centro de Referência Especializado de Assistência Social - CREAS ou outro órgão de referência de atendimento à mulher vítima de violência doméstica.
 
 **Art. 2°** As despesas decorrentes da execução desta Lei con'erão à conta de dotações próprias consignadas no orçamento vigente, suplementadas se necessário.
 

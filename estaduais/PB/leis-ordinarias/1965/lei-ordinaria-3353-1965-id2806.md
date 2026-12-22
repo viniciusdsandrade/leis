@@ -23,7 +23,7 @@ O GOVERNADOR DO ESTADO DA PARAIBA Faço saber que o Poder Legislativo decreta e 
 
 **Art. 1º** - Além dos professores licenciados en Filosofia , Ciências e letras, serão encundrados no § 1º do crt. 68, de Lei n° 3.347, de 21 de junho de 1965, os titulares de cargos isolados de provinento ofetivo de professor que sejan possuidores de diploma ou título equivalente, ou de regis tro de Professor fornecido pelo órgão competente do livistério de Educação e Culturo, ficando, deste forma, revogado o § 28, do art. 68, de referida lei estadual n° 3.347. Parágrefo único - Dentro de trinte (30) dias contados da vi gência da presente lei, os professores beneficiados por éste ertigo serão relacionados pela Diretoria dos respectivos estabelecinentos de ensino onde fo rem lotados, para o nocescário encucůrarento adunistrativo.
 
-**Art. 28** - Para cfeito de enquedrosento na escola especial de símbolos e voncinentos de corgos de nível universitário, o de professor ficará clascificado na letre b, do art. 4º, da Lei nº 3.347, já citada, correspon dente ao símbolo UI-}.
+**Art. 2º** - Para cfeito de enquedrosento na escola especial de símbolos e voncinentos de corgos de nível universitário, o de professor ficará clascificado na letre b, do art. 4º, da Lei nº 3.347, já citada, correspon dente ao símbolo UI-}.
 
 **§ 18** - Os salários dos professores contretados licenciados
 
@@ -47,11 +47,11 @@ PUBLICADO NO D. OFICIAL DESTA DAJA Em. 3112-8-6511765 Em 3112-8-681 17605 Ry. u:
 
 **Parágrafo único** - Incumbirá cos colégios e ginásios estadunis, ao Instituto de Educação o ao Instituto Superior de Aducação Ilusical, atr a vés dos souc rezinentos internos, fimar o recine de prestação de horar de trabalho dos professores beneficiados ela resente lei, de acôrdo con o que dispõe ôste artico e con os superiores interésses do ensino, dentro dos atribuições que lhes são conferides polo art. 43, de loi de Diretrizes e Bases de iducarão Nacional.
 
-**Art. 48** - Qualquer que seja e ceterpria do professor, nonendo, contretado ou enterizado e título recério, não poderão ser encurarados nos bone fícios concedidos or este lei, os que não preencira en estrônetes de horárto de trebelio do artico enterior.
+**Art. 4º** - Qualquer que seja e ceterpria do professor, nonendo, contretado ou enterizado e título recério, não poderão ser encurarados nos bone fícios concedidos or este lei, os que não preencira en estrônetes de horárto de trebelio do artico enterior.
 
-**Art. 58** - Pica reduzido de dois or conto (2) pere un e ai - tento e un (1,51) aves dos vencinentos de professor, o chruedo "'calário-cula".
+**Art. 5º** - Pica reduzido de dois or conto (2) pere un e ai - tento e un (1,51) aves dos vencinentos de professor, o chruedo "'calário-cula".
 
-**Art. 68** - Será chessificado no nívo]. F-26 o cervo de Socroté- rio dos Coléctos Estadunto e Institutos de Aducação e no níval F-17, o de Biblio tecério tequivisto dos nestes estabelechientos.
+**Art. 6º** - Será chessificado no nívo]. F-26 o cervo de Socroté- rio dos Coléctos Estadunto e Institutos de Aducação e no níval F-17, o de Biblio tecério tequivisto dos nestes estabelechientos.
 
 **Art. 78** - Para fezer fece es despesas decorrentes do curri - monto deste lei, fies o Covôrno do listado entoriando e chrir o crédito especial. necespério. Art. Ce - eta Lei entrerá en vicor, en relação cos princípios e nornas que adota, ne dete de me ublicecão, selvo cuento co câno efetivo don ser benefícios, mue serão devidos e pertir de 10 de jeneiro de 1066.
 

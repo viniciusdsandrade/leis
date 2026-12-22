@@ -31,17 +31,17 @@ O GOVERNADOR DO ESTADO DA PARAÍBA:
 
 Faço saber que o Poder Legislativo decreta e eu sanCiono a seguinte Lei:
 
-**Art. 10** Fica institlJl'do o "Selo Empresa Solidária com a Vida", destinado às empresas que desenvolvam um programa de esclarecimento e incentivo aos seu~ bmcionários para a doação de sangue e medula óssea.
+**Art. 1º** Fica institlJl'do o "Selo Empresa Solidária com a Vida", destinado às empresas que desenvolvam um programa de esclarecimento e incentivo aos seu~ bmcionários para a doação de sangue e medula óssea.
 
 **Parágrafo único** - Para efeitos desta lei, considera-se empresa solid::íria com a vida, a pessoa jurídica que adote uma política interna permanente, junto aos seu~ funcionários, para informar, conscientizai e estimular a doação voluntária e regular de sangue e o cadastramento para a doação de mec1ula óssea.
 
-**Art. 20** São objetivps da Lei:
+**Art. 2º** São objetivps da Lei:
 
 I - distinguir e homenagear empresas com preocupação social e solid;íria com a vida;
 
 11 - informar e OI ientar os trabalhadores sobre a doação de sangue e sobre os procedimentos para fazer parte do cadastro de doadores, sobre a importância da doação de medula óssea para s~llvar vidas; IH - estimular a~ empresas a concederem oportunidade ou benefIcio ao trabalhador a fim de que o nlesmo possa ir a um banco de sangue ou hemocentro, doar sangue e cadastrar-se como d'lador de medula óssea,
 
-**Art. 30** Fica facult<Hla as empresas que aderirem aos objetivos da Lei:
+**Art. 3º** Fica facult<Hla as empresas que aderirem aos objetivos da Lei:
 
 I - utilizar o "Seh) Empresa Solidária com a Vida" em suas peça:-. publicitárias;
 

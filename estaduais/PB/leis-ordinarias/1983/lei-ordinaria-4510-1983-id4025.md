@@ -21,8 +21,8 @@ LEI N.° 4.510 de 1983 setembro Denomina de FRANCISCO GUEDES DE SOUZA "ORCINO" o
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 10** - Fica denominado de FRANCISCO GUEDES DE SOU ZA "ORCINO" o centro de saúde recém construído na cidade de Cajazeiras, localizado nas proximidades do Hospital Regional da referida cidade.
+**Art. 1º** - Fica denominado de FRANCISCO GUEDES DE SOU ZA "ORCINO" o centro de saúde recém construído na cidade de Cajazeiras, localizado nas proximidades do Hospital Regional da referida cidade.
 
-**Art. 29** - Esta Lei entrara em vigor na data de sua publicação, revogadas as disposições em contrário. PALACIO DO GOVERNO DO ESTADO DA PARAIBA, em João Pessoa, 27 de setembro de 1983; 959 da Proclamação da República. WASON LEITE BRAGA Governador JOSE TOTA DE FIGUEIREDO Secretário da Saude
+**Art. 2º** - Esta Lei entrara em vigor na data de sua publicação, revogadas as disposições em contrário. PALACIO DO GOVERNO DO ESTADO DA PARAIBA, em João Pessoa, 27 de setembro de 1983; 959 da Proclamação da República. WASON LEITE BRAGA Governador JOSE TOTA DE FIGUEIREDO Secretário da Saude
 
 PUBLICADO NO D. OFICIAL DESTA DATA

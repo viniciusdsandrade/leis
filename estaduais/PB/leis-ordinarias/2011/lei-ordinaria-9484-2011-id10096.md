@@ -31,11 +31,11 @@ O GOVERNADOR DO ESTADO DA PARAÍBA:
 
 Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 10** Toma obrigatória a execução do Hino da Paraíba na abertura de solenidades oficiais.
+**Art. 1º** Toma obrigatória a execução do Hino da Paraíba na abertura de solenidades oficiais.
 
 Art. 2" O Poder Público, por seus órgãos, desenvolverá ações e atividades no sentido de publicizar de forma educativa, letra e música do Hino da Paraíba.
 
-**Art. 30** Esta Lei entra em vigor na data de sua publicação.
+**Art. 3º** Esta Lei entra em vigor na data de sua publicação.
 
 PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João essoa, 27 de outubro , de 2011; 1230 da Proclamação da Re úb' ca.
 

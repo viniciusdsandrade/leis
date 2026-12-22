@@ -27,15 +27,15 @@ O GOVERNADOR DO ESTADO DE RONDONIA, faço saber que a Assembleia Legislativa dec
 
 **Art. 1°** - Fica o Poder Executivo autori zado a criar, com personalidade jurídica de natureza fundacio nal, vinculada ao sistema de ensino estadual, a Fundação Univer sidade do Estado de Rondônia, nos termos do artigo 194 da Cons tituição Estadual, e, com amparo nas Leis Federais nos 5.540, de 28 de novembro de 1968, e 4.024, de 20 de dezembro de 1961, go zando de autonomia didático-científica, administrativa e de ges tão financeira e patrimonial, com sede e foro na cidade de Por to Velho.
 
-**Art. 20** - A Fundação Universidade do Es tado de Rondônia, tem por finalidade promover a produção do co nhecimento, o desenvolvimento das ciências, letras e artes, difusão da cultura, a reflexão crítica e a formação profissio nal, direcionados às necessidades de uma sociedade democrática.
+**Art. 2º** - A Fundação Universidade do Es tado de Rondônia, tem por finalidade promover a produção do co nhecimento, o desenvolvimento das ciências, letras e artes, difusão da cultura, a reflexão crítica e a formação profissio nal, direcionados às necessidades de uma sociedade democrática.
 
-**Art. 39** - A organização e o funcionamen to da Fundação Universidade do Estado de Rondônia, levará em con ta as características regionais e o princípio de indissociabili dade entre o ensino, a pesquisa e a extensão se caracterizando por uma organização multidisciplinar, interdisciplinar e multi profissional de forma a desenvolver, além da formação profissio nal, as condições adequadas à realização de pesquisas cientifi produção cultural, bem como sua dissemi cas e tecnológicas e de nação à sociedade.
+**Art. 3º** - A organização e o funcionamen to da Fundação Universidade do Estado de Rondônia, levará em con ta as características regionais e o princípio de indissociabili dade entre o ensino, a pesquisa e a extensão se caracterizando por uma organização multidisciplinar, interdisciplinar e multi profissional de forma a desenvolver, além da formação profissio nal, as condições adequadas à realização de pesquisas cientifi produção cultural, bem como sua dissemi cas e tecnológicas e de nação à sociedade.
 
 1º2930 do dia29 112 1.93 Offctal Diário Pub Icado о0A1Е1 00 силов АІИОС e0 ob alarido?
 
 02. Gobinete do Governodor
 
-**Art. 49** - A Fundação Universidade do Es tado de Rondônia se organizará, necessariamente, com as seguin tes caracteristicas:
+**Art. 4º** - A Fundação Universidade do Es tado de Rondônia se organizará, necessariamente, com as seguin tes caracteristicas:
 
 I - unidade de patrimônio e administração;
 
@@ -51,11 +51,11 @@ V - flexibilidade de métodos e critérios, com vistas às diferenças individua
 
 **Parágrafo único** - Decreto do Poder Execu tivo homologará os Estatutos e Regimentos da Fundação Universi dade do Estado de Rondônia, após aprovação do Conselho Estadual de Educação, em sessão para este fim especialmente convocada.
 
-**Art. 69** - A Fundação Universidade Esta dual de Rondônia poderá interiorizar-se, observada sua capacida de financeira e administrativa e com a devida autorização do Con selho Estadual de Educação competente.
+**Art. 6º** - A Fundação Universidade Esta dual de Rondônia poderá interiorizar-se, observada sua capacida de financeira e administrativa e com a devida autorização do Con selho Estadual de Educação competente.
 
 **Art. 7º** - Fica assegurado a implantação de um Campus Avançado da Fundação Universidade do Estado de Ron dônia no município de Guajará-Mirim.
 
-**Art. 89** - O Poder Executivo Estadual as segurará a Fundação Universidade do Estado de Rondônia as recei
+**Art. 8º** - O Poder Executivo Estadual as segurará a Fundação Universidade do Estado de Rondônia as recei
 
 03. Gabinete do Governador tas necessárias e suficientes à realização de seus objetivos ins titucionais e de sua implantação. $ 19 - O poder público estadual incluirá anualmente no orçamento geral, sob a forma de dotações globais, os recursos destinados a Fundação Universidade do Estado de Ron dônia, compreendidos em dotações distintas relativas a transfe rências correntes e a transferência de capital, correspondente ao orçamento da referida Fundação. $ 20 - Os recursos a que se refere o pa rágrafo anterior serão empenhados em sua totalidade, repassados periodicamente à instituição e considerado, uma vez transferidos, como receita realizada pelo Tesouro Estadual.
 
@@ -63,7 +63,7 @@ V - flexibilidade de métodos e critérios, com vistas às diferenças individua
 
 **§ 50** - Os recursos eventualmente prove nientes de outras fontes de financiamento serão tratados r como créditos adicionais, e serão geridos de acordo com o disposto no Estatuto e Regimento Geral da Instituição.
 
-**Art. 99** - A Fundação Universidade do Esta do de Rondônia poderá celebrar com entidades nacionais e estran geiras públicas ou privadas, convênios, acordos, etc, para fins de realização de seus objetivos, e dispor de recursos financei ros de outras fontes.
+**Art. 9º** - A Fundação Universidade do Esta do de Rondônia poderá celebrar com entidades nacionais e estran geiras públicas ou privadas, convênios, acordos, etc, para fins de realização de seus objetivos, e dispor de recursos financei ros de outras fontes.
 
 **Art. 10** - Com vistas à efetivação da pre sente Lei, fica o Poder Executivo autorizado a:
 

@@ -21,12 +21,12 @@ LEI N.° 5.002 Fica o Poder Executivo autorizado a criar uma escola agrícola e 
 
 O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei;
 
-**Art. 10** - Fica o Poder Executivo autorizado a criar uma Escola Agrícola Profissionalizante na cidade de Princesa Isabel, desta Esta đo •
+**Art. 1º** - Fica o Poder Executivo autorizado a criar uma Escola Agrícola Profissionalizante na cidade de Princesa Isabel, desta Esta đo •
 
-**Art. 20** - A referida Escola terá como objetivo inicial a formação de técnicos agrícolas e manterá programas de extensão no meio rural da região vocacionalmente agrícola polarizada por Princesa Isabel.
+**Art. 2º** - A referida Escola terá como objetivo inicial a formação de técnicos agrícolas e manterá programas de extensão no meio rural da região vocacionalmente agrícola polarizada por Princesa Isabel.
 
-**Art. 30** - Para as atividades didáticas e do campo, o Es tado da Paraíba firmará convênio com a edilidade princesense, com a interve niência do Governo Federal, que dispõe de imóvel rural com área superior a 40 hectares no município de Princesa Isabel.
+**Art. 3º** - Para as atividades didáticas e do campo, o Es tado da Paraíba firmará convênio com a edilidade princesense, com a interve niência do Governo Federal, que dispõe de imóvel rural com área superior a 40 hectares no município de Princesa Isabel.
 
-**Art. 40** - Esta Lei entra em vigor na data de sua publica ção. PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 29 de dezembro de 1987; 999 da Proclamação da República. TARCISIO DE MIRANDA BURITY GOVERNADOR Rui Gomes Dantas Secretário da Educação Mariz Maia Luciano Secretário do Governo
+**Art. 4º** - Esta Lei entra em vigor na data de sua publica ção. PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 29 de dezembro de 1987; 999 da Proclamação da República. TARCISIO DE MIRANDA BURITY GOVERNADOR Rui Gomes Dantas Secretário da Educação Mariz Maia Luciano Secretário do Governo
 
 PURI Ö :O D. CFRIAI !A SECRETARIA DO GOVERNO

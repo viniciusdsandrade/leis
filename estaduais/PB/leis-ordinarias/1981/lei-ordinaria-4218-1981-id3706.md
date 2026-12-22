@@ -43,7 +43,7 @@ II- por Professor, genericamente, os integrantes dos grupos ocupacionais de doc�
 
 III - por especialista em educação, o integrante dos grupos ocupacionais que, nas Unidades' Escolares e demais serviços ou órgaõs de educação, administra, dirige, supervisiona, inspeciona, orienta, planeja, assessora e coordena, assim como todo aquele que cola bora diretamente nessas funções subordina das as normas pedagógicas e aos regulamentos deste Estatuto.
 
-**Art. 39** - Para os efeitos desta Lei, entende-se por :
+**Art. 3º** - Para os efeitos desta Lei, entende-se por :
 
 I - CARGO - O conjunto orgânico de atribuições e responsabilidades cometidas a um funcio nário, criado por Lei, com denominação pró pria, número certo e pagamento pelos co fres do Estado;
 
@@ -57,15 +57,15 @@ V - GRUPO OCUPACIONAL - Conjunto de classes e de séries de classes, ou de ambas
 
 VI - FUNÇÃO GRATIFICADA - Conjunto de deveres e responsabilidades decorrentes de encargos de direção ou chefia, cometidos a pessoal de magistério, mediante ato especial e em caráter transitório, a que corres - ponde uma gratificação. TITULO II QUADRO GERAL Da Estrutura do Magistério CAPITULO I Disposições Gerais
 
-**Art. 48** - O Grupo Ocupacional do Magistério sera consti tuído das seguintes categorias funcionais: - Professor - Código MAG-401 - Supervisor de Ensino - Código MAG-402 - Orientador Educacional - Código MAG-403 - Assistente Social Escolar - Código MAG-404 - Psicólogo Educacional - Código MAG-405 - Inpetor de Ensino - Código MAG-406 - Planejador Educacional - Código MAG-407 - Técnico em Educação - Código MAG-408 - Administrador Escolar - Código MAG-409 - Parágrafo Unico - Os cargos da categoria funcional MAG-401 a MAG-409 estão distribuídos em cinco níveis, para efei to de avanço horizontal do servidor, a cada sete anos de efetivo exercício no magistério, que constitui a progressão funcional.
+**Art. 4º** - O Grupo Ocupacional do Magistério sera consti tuído das seguintes categorias funcionais: - Professor - Código MAG-401 - Supervisor de Ensino - Código MAG-402 - Orientador Educacional - Código MAG-403 - Assistente Social Escolar - Código MAG-404 - Psicólogo Educacional - Código MAG-405 - Inpetor de Ensino - Código MAG-406 - Planejador Educacional - Código MAG-407 - Técnico em Educação - Código MAG-408 - Administrador Escolar - Código MAG-409 - Parágrafo Unico - Os cargos da categoria funcional MAG-401 a MAG-409 estão distribuídos em cinco níveis, para efei to de avanço horizontal do servidor, a cada sete anos de efetivo exercício no magistério, que constitui a progressão funcional.
 
 4 •
 
 #### CAPÍTULO II Do Professor e suas funções
 
-**Art. 59** - No desempenho de suas funções, o professor devera integrar-se no projeto pedagógico da Escola como unidade de ação educacional, desenvolvendo atividades docentes a nível de ensino pré-escolar, de 19 e 29 Graus e educação es pecial, respeitada sua formação específica.
+**Art. 5º** - No desempenho de suas funções, o professor devera integrar-se no projeto pedagógico da Escola como unidade de ação educacional, desenvolvendo atividades docentes a nível de ensino pré-escolar, de 19 e 29 Graus e educação es pecial, respeitada sua formação específica.
 
-**Art. 69** - A categoria funcional - Professor, compre ende todos os cargos do Grupo Ocupacional Magistério cofifica- dos pelo Símbolo MAG- 401, assim distribuidos:
+**Art. 6º** - A categoria funcional - Professor, compre ende todos os cargos do Grupo Ocupacional Magistério cofifica- dos pelo Símbolo MAG- 401, assim distribuidos:
 
 a) - Professor MAG 401 - que exige habilitação espe cífica de 29 Grau, obtida em curso de 3 anos' ou em tempo correspondente a um mínimo đe 2.200 horas de trabalho escolar efetivo.
 
@@ -83,9 +83,9 @@ f) - Professor MAG-401.6 - que exige curso de li cenciatura Plena, mais curso de
 
 g) - Professor MAG 401.7 - que exige curso de li cenciatura Plena e Mestrado na área específica.
 
-**Art. 79** - O Professor em exercício no Ensino Supletivo, em Educação Especial e Educação Pré-Escolar, deverá ter preparo adequado às características especiais do ensino, con soante normas fixadas pela legislação pertinente. CAPITULO III Do Especialista e suas funções
+**Art. 7º** - O Professor em exercício no Ensino Supletivo, em Educação Especial e Educação Pré-Escolar, deverá ter preparo adequado às características especiais do ensino, con soante normas fixadas pela legislação pertinente. CAPITULO III Do Especialista e suas funções
 
-**Art. 89** - São especialistas em Educação:
+**Art. 8º** - São especialistas em Educação:
 
 I - Administrador escolar
 
@@ -103,7 +103,7 @@ VII - Planejador educacional
 
 VIII - Tecnico em educação
 
-**Art. 99** - O Especialista em Educação, para exercer atividades nas unidades de Ensino Supletivo, Educação Espe cial e Pré-Escolar, deverá ter curso de especialização adequa do às caracteristicas da atividade de acordo com as normas fixadas pela legislação pertinente.
+**Art. 9º** - O Especialista em Educação, para exercer atividades nas unidades de Ensino Supletivo, Educação Espe cial e Pré-Escolar, deverá ter curso de especialização adequa do às caracteristicas da atividade de acordo com as normas fixadas pela legislação pertinente.
 
 6 .
 

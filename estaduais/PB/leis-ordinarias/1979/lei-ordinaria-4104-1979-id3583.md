@@ -23,6 +23,6 @@ O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e
 
 **Art. 2º** - Fica sutorizado o Chefe do Poder - Executivo a conceder è Academia Paraibana de Letras,a sub venção anual, ordinária, de cr$ 240.000,00 (duzentos e qua renta mil cruzeiros), resjustável, en cada exercício, sté o 11 mite de 20% (vinte por cento).
 
-**Art.30** - Esta Lei entra em vigor na dota da sua publicação, revogadas as disposições en contrário. Palácio do Governo do Estado da Poraíba, em João Pessos, em 24 de petembro de 1979,918 da Proclamação - da República. jar: PARCELO DE ATON TODAY Vora. ламав і Ananias Pordeus Gagelha Manarrodutra iselda Giselda Navarro Dutra
+**Art.3º** - Esta Lei entra em vigor na dota da sua publicação, revogadas as disposições en contrário. Palácio do Governo do Estado da Poraíba, em João Pessos, em 24 de petembro de 1979,918 da Proclamação - da República. jar: PARCELO DE ATON TODAY Vora. ламав і Ananias Pordeus Gagelha Manarrodutra iselda Giselda Navarro Dutra
 
 1.79

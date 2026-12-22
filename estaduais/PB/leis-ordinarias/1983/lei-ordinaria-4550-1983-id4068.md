@@ -21,7 +21,7 @@ LEI N.° 4.550 , de 05 de de 19 83 dezembro Altera dispositivos da Lei Estadual 
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 10** - 0 "caput" do artigo 30 e o artigo 60 da
+**Art. 1º** - 0 "caput" do artigo 30 e o artigo 60 da
 
 Lei nọ 4.195, de 10 de dezembro de 1980, passam a vigorar com a seguinte redação. "Art. 3Q - A FUNDAÇÃO CASA DE JOSE AMERICO tera como finalidade o desenvolvimento da cultura, da pesquisa e do ensino, cum prindo-lhe, especialmente, a divulgação e o culto da obra e vida de JOSE AMERICO". "Art. 6Q - A FUNDAÇÃO CASA DE JOSE AMERICO serã dirigida por um Presidente, nomeado em comissão pelo Governador do Estado, dentre brasileiros de reconhecido saber".
 
@@ -33,6 +33,6 @@ PUBLICADO NO D. OFICIAL DESTA DATA EM 0ó1 12 / 1°32 Duilis
 
 fl.2. ESTADO DA PARAÍBA rem consideradas, por escolha do próprio Conselho, nos termos do Estatuto, entidades mantenedoras, integrarão o Conselho Delibera tivo, através de representantes de sua livre escolha.
 
-**Art. 20** - Aos servidores da Administração di reta, direta descentralizada e indireta postos à disposição da Fundação são assegurados todos os direitos e vantagens dos res - pectivos cargos e empregos, considerando-se como de efetivo exer cicio no órgão de origem o tempo de serviço prestado à Fundação.
+**Art. 2º** - Aos servidores da Administração di reta, direta descentralizada e indireta postos à disposição da Fundação são assegurados todos os direitos e vantagens dos res - pectivos cargos e empregos, considerando-se como de efetivo exer cicio no órgão de origem o tempo de serviço prestado à Fundação.
 
-**Art. 30** - Esta Lei entrara em vigor na data de sua publicação, revogados o artigo ll, o parágrafo unico e as alineas a, b, c, d e f, do art. 60, da Lei nọ 4.195, de 10 de de zembro de 1980, e demais disposições em contrrio. PALACIO DO GOVERNO DO ESTADO DA PARAIBA, em João Pessoa, 05 de dezembro de 1983; 950 da proclamacão Republica. WILSON LETRA TENAGA Governador José Jackson Carneiro de Carvalho Secretário da Educação e Cultura
+**Art. 3º** - Esta Lei entrara em vigor na data de sua publicação, revogados o artigo ll, o parágrafo unico e as alineas a, b, c, d e f, do art. 60, da Lei nọ 4.195, de 10 de de zembro de 1980, e demais disposições em contrrio. PALACIO DO GOVERNO DO ESTADO DA PARAIBA, em João Pessoa, 05 de dezembro de 1983; 950 da proclamacão Republica. WILSON LETRA TENAGA Governador José Jackson Carneiro de Carvalho Secretário da Educação e Cultura

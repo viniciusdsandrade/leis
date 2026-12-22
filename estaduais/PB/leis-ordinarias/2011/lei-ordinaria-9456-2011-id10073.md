@@ -27,7 +27,7 @@ Institui o Prêmio Educação Exemplar, no âmbito do Poder Executivo Estadual, 
 
 O PRESIDENTE DA ASSEMBLÉIA LEGISLATIVA DO ESTADO DA pARAíBA; Faço saber que o Governador do Estado da Paraíba adotou a Medida Provisória nO 181, de 22 de agosto de 2011; que a Assembléia Legislativa aprovou, e eu, Ricardo Marcelo, Presidente da Mesa da Assembléia Legislativa, para os efeitos do disposto na Emenda Constitucional nO 32 de 2001 da Constituição Federal e do Art. 63, § 3° da Constituição do Estado da Paraíba ele a Resolução nO 982/2005 da Assembléia Legislativa, PROMULGO, a seguinte Lei:
 
-**Art. 10** Fica instituído, no âmbito do Poder Executivo Estadual, o Prêmio Educação Exemplar, a ser concedido aos profissionais da educação em efetivo exercício na Secretaria de Estado da Educação.
+**Art. 1º** Fica instituído, no âmbito do Poder Executivo Estadual, o Prêmio Educação Exemplar, a ser concedido aos profissionais da educação em efetivo exercício na Secretaria de Estado da Educação.
 
 **Parágrafo único.** O Prêmio consiste na fomentação, seleção, valorização e premiação das melhores práticas de gestão participativa com medidas integradas e ações docentes planejadas e executadas por profissionais de educação em exercício nas escolas públicas estaduais de educação básica e que comprovadamente estejam tendo sucesso no enfrentamento dos desafios no processo de ensino e aprendizagem.
 

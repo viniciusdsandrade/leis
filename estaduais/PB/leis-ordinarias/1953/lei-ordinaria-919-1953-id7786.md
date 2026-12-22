@@ -21,8 +21,8 @@ LEI N. 919, de 24 de agosto Reconhece de utilidage pública o Ginasio Santo Anto
 
 O Governador do Estado da Paralba,: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 18** - Ficam reconhecidos como de utilidade pública o Ginasic Santo Antônio e a Escola Técnica de Comércio Santo Antônio, ambos da cidade de Guarabira.
+**Art. 1º** - Ficam reconhecidos como de utilidade pública o Ginasic Santo Antônio e a Escola Técnica de Comércio Santo Antônio, ambos da cidade de Guarabira.
 
-**Art. 20** - Este lei entrara em vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 2l! de agosto de 1953; 658 da Proclamação da Re pública. Jan temmele de limpo Dris Vareja
+**Art. 2º** - Este lei entrara em vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 2l! de agosto de 1953; 658 da Proclamação da Re pública. Jan temmele de limpo Dris Vareja
 
 Publicada no DIÁRIO OFICIAL desta data. SECRETARIA DO GOVERNO, 28-480Sto-1953

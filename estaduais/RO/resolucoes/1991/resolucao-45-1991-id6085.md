@@ -13,6 +13,8 @@ baixado_em: 2026-10-15
 ---
 # Resolução nº 45, de 17 de dezembro de 1991
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 ESTADO DE RONDÔNIA
 
 ASSEMBLÉIA LEGISLATIVA
@@ -29,8 +31,8 @@ Art. lQ - Altera para 50% (cinqüenta por cento) da remuneração o adicional pa
 
 § 2Q - Farão jus ao beneficio estabelecidQ~ no "caput" deste Artigo, somente os funcionários e servidores que estejam lotados e em efetivo exercicio de suas funç6es nesta Casa.
 
-Art. 2Q - Esta Resolução entra em vigor a par tir de sua aprovaçao.
+Art. 2º - Esta Resolução entra em vigor a par tir de sua aprovaçao.
 
-Art. 3Q - Revogam-se as disposiç6es em contrá rio.
+Art. 3º - Revogam-se as disposiç6es em contrá rio.
 
 ASSEMBLÉIA LEGISL~T V , 17 de dezembro de 1991.

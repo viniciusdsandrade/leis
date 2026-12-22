@@ -19,7 +19,7 @@ GOVERNO DA PARAIBA LI N. 2.239 de 2 de ABRIL de 19 60 Autoriza a abertura do cr�
 
 O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 18** - Fica o Poder Executivo autorizado a abrir o cré dito especial da quantia de C$ 2.502.000,00 (dois milhões, quihen tos e dois mil cruzeiros) para ocorrer à despesa com a desapropria ção do terreno medindo 13.900m2, situado à Avenida Jesus de Nazaré, nesta Capital, a que se refere o Decreto nº 277, de 26 de janeiro de 1951, de propriedade do Instituto de Proteção e Assistên cia à Infîncia e destinado à construção do Sanatório de Tuberculo soS.
+**Art. 1º** - Fica o Poder Executivo autorizado a abrir o cré dito especial da quantia de C$ 2.502.000,00 (dois milhões, quihen tos e dois mil cruzeiros) para ocorrer à despesa com a desapropria ção do terreno medindo 13.900m2, situado à Avenida Jesus de Nazaré, nesta Capital, a que se refere o Decreto nº 277, de 26 de janeiro de 1951, de propriedade do Instituto de Proteção e Assistên cia à Infîncia e destinado à construção do Sanatório de Tuberculo soS.
 
 **Art. 2º** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 2 de Abril de 1960. Foi terman is fina
 

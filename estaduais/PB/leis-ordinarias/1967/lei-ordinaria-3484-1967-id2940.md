@@ -21,9 +21,9 @@ LEI N.° 3.484 . de 21 de Agôsto de 19 67 Reconhece de utilidade pública o "Cl
 
 O GOVERNADOR DO ESTADO DA PARAIBA I Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei :
 
-**Art. 18** - Fica reconhecido de utilidade pública o "Clube das Mães", de Pilões.
+**Art. 1º** - Fica reconhecido de utilidade pública o "Clube das Mães", de Pilões.
 
-**Art. 20** - Esta lei entrará en vigor na data de sua publi cação, revogadas as disposições em contrário. Palácio do Govêro do Estado da Paraíba, em João Pessoa, 21 de agôsto de 1967; 790 da Proclamação da República.
+**Art. 2º** - Esta lei entrará en vigor na data de sua publi cação, revogadas as disposições em contrário. Palácio do Govêro do Estado da Paraíba, em João Pessoa, 21 de agôsto de 1967; 790 da Proclamação da República.
 
 PUBLICADO, NO D. OFICIAL DESTA DATA Ern #6y
 

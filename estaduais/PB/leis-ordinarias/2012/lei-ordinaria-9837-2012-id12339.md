@@ -25,7 +25,7 @@ Dispõe sobre a exibição de filme publicitário de advertência contra a pedof
 
 o GOVERNADOR DO ESTADO DA PARAÍBA: Faço sabcr que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 10** Torna obrigatória a exibição de filmes publicitários de advertência contra a pedofilia e a ' prática do abuso e exploração sexual de crianças e adolescentes, antes das sessões dos cinemas de todo o Estado.
+**Art. 1º** Torna obrigatória a exibição de filmes publicitários de advertência contra a pedofilia e a ' prática do abuso e exploração sexual de crianças e adolescentes, antes das sessões dos cinemas de todo o Estado.
 
 **Art. 2°** Os filme ~ publicitários deverão mencionar o serviço executado pela Secretaria de Direitos Humanos da Presidência da República - Disque 100, disponibilizado para recebimento de denúncias de transgressões aos direitos da criança e adolescente.
 

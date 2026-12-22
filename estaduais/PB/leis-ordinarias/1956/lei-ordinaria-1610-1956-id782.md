@@ -21,10 +21,10 @@ LEI N. 1.610, de 20 de novembro Dá nove ralação ao porárrafo Único do art. 
 
 O Governador do Estado da Paraíba: Faço seber que o Poder Inpialetivo decreta e eu serciono a soruinto Tei:
 
-**Art. 18** - C porérroro ínico do art. 68, de
+**Art. 1º** - C porérroro ínico do art. 68, de
 
 Lei n° 1.39, de 21 de dezembro de 1055, press e tor a semin te Irdeção: "O corro de Diretor do DERES seré provido mediento concurso de titulos realizado entro professo - ses diniomedos"
 
-**Art. 22** - Esta Ioi ertrará en virer na data de sua mublicarão, reveredes as disposições em contrério. Palácio do Govêrno do Estado da Parríba, em João Possoa, 20 de novembro de 1056, 688 da Proclamação da Re pública. Hario distin
+**Art. 2º** - Esta Ioi ertrará en virer na data de sua mublicarão, reveredes as disposições em contrério. Palácio do Govêrno do Estado da Parríba, em João Possoa, 20 de novembro de 1056, 688 da Proclamação da Re pública. Hario distin
 
 PUBLICADA NO DIARIO OFICIAL DE 27-NOVEMBRO-1956. GABINETE CIVIL, 27-NOVEMBRO-1956.

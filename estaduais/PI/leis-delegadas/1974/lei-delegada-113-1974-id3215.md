@@ -17,13 +17,13 @@ baixado_em: 2026-10-13
 
 Lei De gaba de 27 demurço de 1974 Estrutura o Quadro de Pessoal Técnico da Secretaria da Agricultura, e dá ou tras providências. GOVERNADOR DO ESTADO DO PIAUI No uso de suas atribuições legais e com fundamento no Ato Institucional no 8, de 02 de abril de 1969, e Resolução n° 122, de 22.03.74, da Assembléia' Legislativa do Estado, faz promulgar a seguinte Lei Delegada:
 
-**Art. 19** - O pessoal técnico e especializado da Secretaria da Agri cultura é o constante das Tabelas anexas a esta Lei Délegada e se consti - tui das carreiras de Técnicos de Nível Médio e Técnicos de Nível Superior.
+**Art. 1º** - O pessoal técnico e especializado da Secretaria da Agri cultura é o constante das Tabelas anexas a esta Lei Délegada e se consti - tui das carreiras de Técnicos de Nível Médio e Técnicos de Nível Superior.
 
 **§ 19** - Consideram-se Técnicos de Nível Médio os portadores de cer tificado de conclusão do ensino de 19 grau/ e/ou do ensino de 29 grau.
 
 **§ 29** - Consideram-se Técnicos de Nível Superior os portadores diplomas de nível superior, obtidos em escolas e universidades públicas ou de• privadas, reconhecidas pelo Governo Federal.
 
-**Art. 29** - A carreira de Técnicos de Nível Médio é formada das sé ries de classes de: 1) Técnico Auxiliar; 2) Técnico em Contabilidade; Técnico em Cooperativismo; 4) Técnico em Classificação de Produtos; •3) Técnico Agrícola. 5)
+**Art. 2º** - A carreira de Técnicos de Nível Médio é formada das sé ries de classes de: 1) Técnico Auxiliar; 2) Técnico em Contabilidade; Técnico em Cooperativismo; 4) Técnico em Classificação de Produtos; •3) Técnico Agrícola. 5)
 
 Parâgrafo único - Conceitua-se:
 
@@ -39,9 +39,9 @@ e) Técnico Agrícola - o portador de certificado de conclusão • đe Curso de
 
 - 2 -
 
-**Art. 39** - Cada série de classes de que trata o artigo anterior é formada de quatro classes, a saber: la) Assistente; 2a) Classe A; 3a) Classe 3; e 4a) Classe C, obedecendo o provimento dos cargos às regras estabelecidas nesta Lei Deleçada.
+**Art. 3º** - Cada série de classes de que trata o artigo anterior é formada de quatro classes, a saber: la) Assistente; 2a) Classe A; 3a) Classe 3; e 4a) Classe C, obedecendo o provimento dos cargos às regras estabelecidas nesta Lei Deleçada.
 
-**Art. 49** - Somente os cargos da classe inicial das séries classes de Técnico em Cooperativisno, Técnico Auxiliar e Técnico em Clas sificação de Produtos, podem ser providos, transitoriamente, por portado res de certificado de conclusão do ensino de le grau, exigido para os demais cargos dessas e das demais séries de classes, o certificado de - conclusão do ensino de 29 grau.
+**Art. 4º** - Somente os cargos da classe inicial das séries classes de Técnico em Cooperativisno, Técnico Auxiliar e Técnico em Clas sificação de Produtos, podem ser providos, transitoriamente, por portado res de certificado de conclusão do ensino de le grau, exigido para os demais cargos dessas e das demais séries de classes, o certificado de - conclusão do ensino de 29 grau.
 
 **§ 10** • Os funcionários na situação definida neste artico, somen te serão promovidos as classes subsequentes, se vierem a concluir o
 

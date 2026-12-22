@@ -111,13 +111,13 @@ vas aos processos de aquisição de material e averiguação da idoneidade dos q
 
 **§ 30** - Considera-se material de uso específico o destinado a atender aos fins peciais do órgão e não utilizado regularmente pelas demais unidades administrativas
 
-**Art. 50** - A organização do Catálogo de Material, atenderá, dentre outros crité rios, a classificação orçamentária da despesa.
+**Art. 5º** - A organização do Catálogo de Material, atenderá, dentre outros crité rios, a classificação orçamentária da despesa.
 
 #### CAPÍTULO III AQUISIÇÃO DE MATERIAIS
 
-**Art. 60** - Os materiais ut1lizados nos órgãos de Administração Direta serão ac quiridos pelo órgão Central de Administração Geral.
+**Art. 6º** - Os materiais ut1lizados nos órgãos de Administração Direta serão ac quiridos pelo órgão Central de Administração Geral.
 
-**Art. 70** - Poderá o dirigente do Órgão Central de Administração Geral, em coor‹ nação com as Secretarias ou órgãos diretamente subordinados ao Governador, propor me didas relativas à centralização ou descentralização, delegação de encargos ou atrib ções na área de administração de material.
+**Art. 7º** - Poderá o dirigente do Órgão Central de Administração Geral, em coor‹ nação com as Secretarias ou órgãos diretamente subordinados ao Governador, propor me didas relativas à centralização ou descentralização, delegação de encargos ou atrib ções na área de administração de material.
 
 **Art. 80** - As aquisições de material obedecerão ao disposto na Lei Delegada n9 de 01.03.69 no que tange a licitação. (Lei de Licitação do Estado).
 
@@ -159,13 +159,13 @@ Art. 4a - Os materiais adequados às necessidades do Serviço Público Estadual,
 
 **§ 30** - Considera-se material de uso específico o destinado a atender aos fins e¡ •ciais do órgão e não utiligado regularmente pelas demais unidades administrativas.
 
-**Art. 50** - A organização do Catálogo de Material, atenderá, dentre outros crité- elos, a classificação orçamentária da despesa.
+**Art. 5º** - A organização do Catálogo de Material, atenderá, dentre outros crité- elos, a classificação orçamentária da despesa.
 
 #### CAPÍTULO III AQUISIÇÃO DE MATERIAIS
 
-**Art. 60** - Os materiais utilizados nos órgãos de Administração Direta serão adquiridos pelo órgão Central de Administração Geral.
+**Art. 6º** - Os materiais utilizados nos órgãos de Administração Direta serão adquiridos pelo órgão Central de Administração Geral.
 
-**Art. 72** - Poderá o dirigente do Órgão Central de Administração Geral, en coorde pação com as Secretarias ou órgãos diretamente subordinados ao Governador, propor medidas relativas à centralização ou descentralização, delegação de encargos ou atribuj ções na área de administração de material.
+**Art. 7º** - Poderá o dirigente do Órgão Central de Administração Geral, en coorde pação com as Secretarias ou órgãos diretamente subordinados ao Governador, propor medidas relativas à centralização ou descentralização, delegação de encargos ou atribuj ções na área de administração de material.
 
 **Art. 80** - As aquisições de material obedecerão ao disposto na Lei Delegada n$ 1 de 01.03.69 no que tange a licitação. (Lei de Licitação do Estado).
 
@@ -205,13 +205,13 @@ Art. 4e - Os materiais adequados às necessidades do Serviço Público Estadual,
 
 **§ 30** - Considera-se material de uso específico o destinado a atender aos fins gi peciais do órgão e não utilizado regularmente pelas denais unidades administrativas.
 
-**Art. 50** - A organização do Catálogo de Material, atenderá, dentre outros critérios, a classificação orçamentária da despesa.
+**Art. 5º** - A organização do Catálogo de Material, atenderá, dentre outros critérios, a classificação orçamentária da despesa.
 
 #### CAPÍTULO III AQUISIÇÃO DE MATERIAIS
 
-**Art. 60** - Os materiais utilizados nos órgãos de Administração Direta serão adquiridos pelo órgão Central de Administração Geral.
+**Art. 6º** - Os materiais utilizados nos órgãos de Administração Direta serão adquiridos pelo órgão Central de Administração Geral.
 
-**Art. 70** - Poderá o dirigente do Órgão Central de Administração Geral, en coorde nação com as Secretarias ou órgãos diretamente subordinados ao Governador, propor medidas relativas à centralização ou descentralização, delegação de encargos ou atribui ções na área de administração de material.
+**Art. 7º** - Poderá o dirigente do Órgão Central de Administração Geral, en coorde nação com as Secretarias ou órgãos diretamente subordinados ao Governador, propor medidas relativas à centralização ou descentralização, delegação de encargos ou atribui ções na área de administração de material.
 
 **Art. 80** - As aquisições de material obedecerão ao disposto na Lei Delegada n) 1 de 01.03.69 no que tange a licitação. (Lei de Licitação do Estado).
 
@@ -543,17 +543,17 @@ Art. 4e - Os materiais adequados às necessidades do Serviço Público Estadual,
 
 **§ 30** - Considera-se material de uso específico o destinado a atender aos fins peciais do órgão e não utilizado regularmente pelas demais unidades administrativa
 
-**Art. 50** - A organização do Catálogo de Material, atenderá, dentre outros crit rios, a classificação orçamentária da despesa.
+**Art. 5º** - A organização do Catálogo de Material, atenderá, dentre outros crit rios, a classificação orçamentária da despesa.
 
 #### CAPÍTULO III AQUISIÇÃO DE MATERIAIS
 
-**Art. 60** - Os materiais utilizados nos órgãos de Administração Direta serão ; quiridos pelo órgão Central de Administração Geral.
+**Art. 6º** - Os materiais utilizados nos órgãos de Administração Direta serão ; quiridos pelo órgão Central de Administração Geral.
 
-**Art. 70** - Poderá o dirigente do Órgão Central de Administração Geral, em coo: nação com as Secretarias ou órgãos diretamente subordinados ao Governador, propor ! didas relativas à centralização ou descentralização, delegação de encargos ou atri ções na área de administração de material.
+**Art. 7º** - Poderá o dirigente do Órgão Central de Administração Geral, em coo: nação com as Secretarias ou órgãos diretamente subordinados ao Governador, propor ! didas relativas à centralização ou descentralização, delegação de encargos ou atri ções na área de administração de material.
 
 Art. 8e - As aquisições de material obedecerão ao disposto na Lei Delegada n de 01.03.69 no que tange a licitação. (Lei de Licitação do Estado).
 
-**Art. 90** - O julgamento de concorrências e tomadas de preços nas aquisições material realizar-se-á por comissão constituída no Departamento de Adninistração G gal • formada:
+**Art. 9º** - O julgamento de concorrências e tomadas de preços nas aquisições material realizar-se-á por comissão constituída no Departamento de Adninistração G gal • formada:
 
 a) pelo Diretor da Divisão de Material, Patrimônio Móvel Serviços Auxiliares;
 
@@ -575,13 +575,13 @@ Art. 4e - Os materiais adequados às necessidades do Serviço Público Estadual,
 
 **§ 30** - Considera-se material de uso específico o destinado a atender aos fins e peciais do órgão e não utilizado regularmente pelas demais unidades administrativas.
 
-**Art. 50** - A organização do Catálogo de Material, atenderá, dentre outros critérios, a classificação orçamentária da despesa.
+**Art. 5º** - A organização do Catálogo de Material, atenderá, dentre outros critérios, a classificação orçamentária da despesa.
 
 #### CAPÍTULO III AQUISIÇÃO DE MATERIAIS
 
-**Art. 60** - Os materiais utilizados nos órgãos de Administração Direta serão adquiridos pelo órgão Central de Administração Geral.
+**Art. 6º** - Os materiais utilizados nos órgãos de Administração Direta serão adquiridos pelo órgão Central de Administração Geral.
 
-**Art. 70** - Poderá o dirigente do Órgão Central de Administração Geral, en coord nação com as Secretarias ou órgãos diretamente subordinados ao Governador, propor medidas relativas à centralização ou descentralização, delegação de encargos ou atribu; ções na área de administração de material.
+**Art. 7º** - Poderá o dirigente do Órgão Central de Administração Geral, en coord nação com as Secretarias ou órgãos diretamente subordinados ao Governador, propor medidas relativas à centralização ou descentralização, delegação de encargos ou atribu; ções na área de administração de material.
 
 **Art. 80** - As aquisições de material obedecerão ao disposto na Lei Delegada n$ ] de 01.03.69 no que tange a licitação. (Lei de Licitação do Estado).
 

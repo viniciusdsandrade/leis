@@ -21,9 +21,9 @@ LEI N.° 2.723 , de 2 de Janeiro de 1962 Cria ur: Fundo Tributário para Reforma
 
 O GOVERNADOR DO ESTADO DA PARAIBAI Faço saber que o Poder Legislativo, decreta e eu sanciono a seguinte Lei :
 
-**Art. 12** - Fica o Poder Executivo autorizado a construir com seus recursos tributarios um Fundo para Reformas Administrativas consideradas de prioridade para a eleva- çao do nível de eficiência do serviço público, nos diversos setores da administração estadual.
+**Art. 1º** - Fica o Poder Executivo autorizado a construir com seus recursos tributarios um Fundo para Reformas Administrativas consideradas de prioridade para a eleva- çao do nível de eficiência do serviço público, nos diversos setores da administração estadual.
 
-**Art. 22** - A fim de estruturar o Fundo de que tra ta o artigo anterior, o Poder Executivo poderá utilizar, anu almente, até 4% da receita tributária do Estado.
+**Art. 2º** - A fim de estruturar o Fundo de que tra ta o artigo anterior, o Poder Executivo poderá utilizar, anu almente, até 4% da receita tributária do Estado.
 
 **Art. 3º** - Para cobertura dos encargos a serem criados com a implantação e manutenção dos serviços técnicos e administrativos que se enquadrem nas finalidades da presen te lei, fica o Poder Executivo autorizado a abrir crédito adicionais até o limite do art. 22, a serem cobertos com excesso sobre a previsao orçamentária da receita mensalmente arrecadada.
 
@@ -31,6 +31,6 @@ O GOVERNADOR DO ESTADO DA PARAIBAI Faço saber que o Poder Legislativo, decreta 
 
 GOVÊRNO DA PARAÍBA - 2-
 
-**Art. 42** - O Fundo devéra ser administrado por um órgao colegiado de que participem a Secretaria das Finanças, o Conselho Estadual do Desenvolvimento e o Departamento do Serviço Público, além de um representante da Secretaria ou De - partamento onde esteja programada, em cada caso especifico, a implantaçao de reformas administrativas.
+**Art. 4º** - O Fundo devéra ser administrado por um órgao colegiado de que participem a Secretaria das Finanças, o Conselho Estadual do Desenvolvimento e o Departamento do Serviço Público, além de um representante da Secretaria ou De - partamento onde esteja programada, em cada caso especifico, a implantaçao de reformas administrativas.
 
-**Art. 52** - A presente Lei entrará em vigor na data de sua publicaçao, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 2 de (Janeiro de 1962; 73º da Proclamaçao da República. Jeans
+**Art. 5º** - A presente Lei entrará em vigor na data de sua publicaçao, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 2 de (Janeiro de 1962; 73º da Proclamaçao da República. Jeans

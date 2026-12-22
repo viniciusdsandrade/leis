@@ -27,21 +27,21 @@ Faço saber que o Poder Legislativo decreta e eu sanciono- a seguinte Lei: Art. 
 
 **Art. 3** 2 - °município de Serra da Raiz será constituido p~ lo território do atual distrito de Serra da Raiz, parte do território do distrito de Duas Estradas e por uma pequena faixa do munící- pio de Belém, de acôrdo com os seguintes limites: a} - Com o município de Mamanguape e Pirpirituba obedecerá à linha divis6ria inter-municipal nos termos da atual Lei de Divi - são Administrativa do Estado; b} - Com o município de Belém, começa na linha férrea da R.F.N., defronte do povoado de Sertãozinho; daí segue, por um ali - nhamento reto, ao marco n Q 20, a oeste da Fazenda Santo Antônio que fica para Belém; daí segue um alinhamento reto até o Engenho Bôa Vista, de cuja frente partirá outra linha reta ao Engenho Lameiro , que fica para Belém e, dalí, ainda em alinhamento reto ao encruza - mento da estrada carroçável de Caiçara com a linha da R.F.N., na • propriedade Tatú; c} - Com o distrito municipal de Caiçara, começa no~cruzamento da estrada carroçável de Caiçara e Duas Estradas com a linha R.F.N., na propriedade Tatú; segue em linha reta até a Casa Grande - da propriedade Califôrnia que fica para Serra da Raiz; partindo em linha reta para Lagoa da Mata, residênoia de Elo! Severino, que fica tambem para Serra da Raiz; daí segue pela estrada de Areia Bran - oa a Estacada, onde se limita com o município de Mamanguape.
 
-**Art. 42** - Enquanto não se verificarem as eleições para o preenchimento dos cargos de prefeito, Vice-Prefeito e Vereadores o
+**Art. 4º** - Enquanto não se verificarem as eleições para o preenchimento dos cargos de prefeito, Vice-Prefeito e Vereadores o
 
 -2-
 
 Poder Executivo será exercido por um Prefeito nomeado pelo GoveE nador do Estado, o qual, al~m das atribuições pr6prias do cargo, poderá elaborar o orçamento e expedir decretos-leis "ad-referen- dum" da Câmara Municipal.
 
-**Art. 52** - As eleições para Prefeito, Vice-Prefeito e Vereadores, realizar-se-ão em data designada pelo Tribunal RegiQ nal Eleitoral, sendo de sete (7) o número de Vereadores.
+**Art. 5º** - As eleições para Prefeito, Vice-Prefeito e Vereadores, realizar-se-ão em data designada pelo Tribunal RegiQ nal Eleitoral, sendo de sete (7) o número de Vereadores.
 
-**Art. 62** - ••• (VETADO).
+**Art. 6º** - ••• (VETADO).
 
 **Parágrafo único** - ••• (VETADO).
 
 **Art. 7** Q - • • • (VETADO).
 
-**Art. 82** - ••• (VETADO).
+**Art. 8º** - ••• (VETADO).
 
 **Art. 9** Q - Fica extinto o Sub-Comissariado de Polícia do distrito de Serra da Raiz e criado o Comissarj.ado de Polícia, com os seus respectivos suplentes, na forma da legislação em vigor.
 

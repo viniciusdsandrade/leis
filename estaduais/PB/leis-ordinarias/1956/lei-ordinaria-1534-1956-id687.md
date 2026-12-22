@@ -21,9 +21,9 @@ LEI N. 1.534, de 19 de setembro de 19 56 Cancela dividas proveniente: de imposto
 
 O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 10** - Ficam canceladas as dividas proveni entes de imposto territorial, referente ao exercício de 1955, em cobrança Judicial ou amigável, desde que o valor do princi pal seja 1gual ou inferior a @$ 100,00 (cem cruzeiros).
+**Art. 1º** - Ficam canceladas as dividas proveni entes de imposto territorial, referente ao exercício de 1955, em cobrança Judicial ou amigável, desde que o valor do princi pal seja 1gual ou inferior a @$ 100,00 (cem cruzeiros).
 
-**Art. 20** - Não cabe direito de restituição aos que, em data anterior à desta lei, satisfizeram o pagamento dos seus débitos.
+**Art. 2º** - Não cabe direito de restituição aos que, em data anterior à desta lei, satisfizeram o pagamento dos seus débitos.
 
 **Art. 3º** - Revogam-se as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 19 de setembro de 1956, 680 da Proclamação da Republica. Harip Ay elebaello fal
 

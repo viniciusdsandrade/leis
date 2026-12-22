@@ -21,7 +21,7 @@ LEI N. 936, de 6 de outubro de 1953 Abre o crédito especial de @$ 96.000,00, pa
 
 O Governador do Estado da Paraíba, Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 19** - Fica aberto o crédito especial de @ 96.000,00 (noventa e seis mil cruzeiros), destinado a cobriro total da despesa com o fornecimento de gêneros alimentícios à Casa do Estudante da Paraíba, pela Cooperativa Mista dos Servidores Públicos Estaduais.
+**Art. 1º** - Fica aberto o crédito especial de @ 96.000,00 (noventa e seis mil cruzeiros), destinado a cobriro total da despesa com o fornecimento de gêneros alimentícios à Casa do Estudante da Paraíba, pela Cooperativa Mista dos Servidores Públicos Estaduais.
 
 **Art. 2º** - A presente Lei entrará em vigor n a data de sua publicação, revogadas as diposições en contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 6 de outubro de 19531 65ª da Proclamação da República.
 

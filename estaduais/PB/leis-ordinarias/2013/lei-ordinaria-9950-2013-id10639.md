@@ -31,7 +31,7 @@ DA POLÍTICA ESTADUAL DE COMBATE À DESERTIFICAÇÃO E MITIGAÇÃO DOS EFEITOS D
 
 **Art. 1°** Esta Lei institui a Política Estadual de Combate à Desertificação e Mitigação dos Efeitos da Seca, fixa seus princípios, objetivos, diretrizes e instrumentos.
 
-**Art. 20** Para os fins previstos nesta Lei, entende-se por:
+**Art. 2º** Para os fins previstos nesta Lei, entende-se por:
 
 I - desertificação: a degradação da terra nas zonas áridas, semiáridas e subúmidas secas resultante8 de vários fatores, incluindo as variações climáticas e as atividades humanas;
 

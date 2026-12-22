@@ -41,7 +41,7 @@ Ali . 1° As entidades organizadoras de concursos públicos destinados a provime
 
 **Art. 3°** A previsão de notificação pessoal só se aplica em relação aos candidatos aprovados ao término do concurso público e por ocasião da nomeação, não sendo aplicável, entretanto, em relação às convocações para as etapas ou fases prev istas durante a realização de concursos públicos.
 
-**Art. 40** As eventuais despesas decorrentes do procedimento de notificação pessoal serão computadas na taxa de inscrição do concurso, cobrada do candidato no ato da inscrição.
+**Art. 4º** As eventuais despesas decorrentes do procedimento de notificação pessoal serão computadas na taxa de inscrição do concurso, cobrada do candidato no ato da inscrição.
 
 **Parágrafo único.** Se necessário, as despesas da execução desta Lei serão suplementadas por conta das dotações orçamentárias do Estado.
 

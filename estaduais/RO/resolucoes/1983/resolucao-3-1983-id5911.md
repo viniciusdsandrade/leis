@@ -13,6 +13,8 @@ baixado_em: 2026-10-15
 ---
 # Resolução nº 3, de 11 de outubro de 1983
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 (~ .qJ; 1ft} -(/ ----- .--
 
 Kfi i!'/tl<l1i-1j9 EST AOO DE RONDÓNIA
@@ -29,9 +31,9 @@ los u~banos dos municípios do Estado de Ro nd on id .
 
 A MESA DA ASSEMBLtIA LEGISLATIVA DO ESTADO DE RONDO NIA, nos termos do inciso XVII, do artj~o 30, da Cpnstituiç~o T Estadual, resolve:
 
-**Artigo 19** - Fica criada Comissão Parlamentar de 1;. que r-a t o , composta dos seguintes Deputados: Arnaldo Martins, I·i,.'] der-e do Paiva, Silvernani Santos, Amir Lando e Jerzy Badocha, p~; ra, no prazo de 120 dias, apurar possiveis irregularidades q\lP estariam ocorrendo com a despublicização das terras dos municipios do Estado, notadamente com as de Porto Velr.o, onde prolif~ ram loteamentos em terras de dominio pGblico. -
+**Artigo 1º** - Fica criada Comissão Parlamentar de 1;. que r-a t o , composta dos seguintes Deputados: Arnaldo Martins, I·i,.'] der-e do Paiva, Silvernani Santos, Amir Lando e Jerzy Badocha, p~; ra, no prazo de 120 dias, apurar possiveis irregularidades q\lP estariam ocorrendo com a despublicização das terras dos municipios do Estado, notadamente com as de Porto Velr.o, onde prolif~ ram loteamentos em terras de dominio pGblico. -
 
-**Artigo 29** - Esta Resolução entrar~ em vlgor na data de sua publicação.
+**Artigo 2º** - Esta Resolução entrar~ em vlgor na data de sua publicação.
 
 Plen~rio das Deliberações, 11 de outubro de 1 983. i "
 

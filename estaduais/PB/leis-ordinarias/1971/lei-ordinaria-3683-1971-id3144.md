@@ -23,4 +23,4 @@ O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e
 
 **Art. 1º** - Fica reconhecido de utilidade publica a FUNDAÇÃO MIRIAN BENEVIDES GADELHA, com séde e fôro na cidade de Sousa neste Estado, com estatutos publicados no Diário Oficial de 30.10.71.
 
-**Art. 22** - A presente Lei entrará em vigor na data de sua publicaçao, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 20 de dezembro de 1971; 83º da Proclamação da República.
+**Art. 2º** - A presente Lei entrará em vigor na data de sua publicaçao, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 20 de dezembro de 1971; 83º da Proclamação da República.

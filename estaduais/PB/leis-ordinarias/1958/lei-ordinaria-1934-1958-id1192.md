@@ -33,7 +33,7 @@ PUBLI ALO LO : Em 3/ / 12 1058
 
 **Art. 3°** - As demais contribuições do Estado cor - respondentes aos exercícios de 1959 e 1960 deverão constar na lei orçamentária respectiva e serão pagas pela forma estabelecida no parágrafo anterior.
 
-**Art. 42** - Os saldos verificados no exercício, se houver, poderão ser utilizados nos anos posteriores, no pagamento de despesas que atendam ao desenvolvimento e expansão do programa estabelecido no convênio, podendo, inclusive, constituir um fundo para a indenização de pessoal em caso de recisão do ajuste, s em que isso importe em modificar as demais contribuições previstas no mesmo acôrdo e correspondente aos exercícios posteriores.
+**Art. 4º** - Os saldos verificados no exercício, se houver, poderão ser utilizados nos anos posteriores, no pagamento de despesas que atendam ao desenvolvimento e expansão do programa estabelecido no convênio, podendo, inclusive, constituir um fundo para a indenização de pessoal em caso de recisão do ajuste, s em que isso importe em modificar as demais contribuições previstas no mesmo acôrdo e correspondente aos exercícios posteriores.
 
 **Art. 5º** - Esta Lei entrará em vigor na data d e sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 30 de Dezembro de 1958, 70° da Proclamação de›República. sedu R. P. C.
 

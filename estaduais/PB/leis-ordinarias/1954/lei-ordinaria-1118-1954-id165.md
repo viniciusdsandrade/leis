@@ -23,11 +23,11 @@ O Governador do Estado da Paraíba,: Faço saber que o Poder Legislativo decreta
 
 **Art. 1º** - Fica concedida aos Oficiais e preçes integrantes do Serviço de Saúdo da Polícia M1l1tar do Estado, a ti tulo de compensação pelo risco no contacto com moléstias infecto - contagiosas, uma gratificação denominada "diária de saúde", a ser paga sôbre um dia dos seus vencimentos, no base dos seguintes percentuais: • 40% Oficiais ..... 30% Graduados ........ Praças ................... 20%
 
-**Art. 20** - Será incorporada aos proventos de reformados militares contemplados pela presente Lei, a gratifica - ção ora instituida.
+**Art. 2º** - Será incorporada aos proventos de reformados militares contemplados pela presente Lei, a gratifica - ção ora instituida.
 
-**Art. 30** - Para atender a despesa decorrente da execução desta Lei, fica o Poder Executivo autorizado a abrir o cré dito espocial que se fizer necessário.
+**Art. 3º** - Para atender a despesa decorrente da execução desta Lei, fica o Poder Executivo autorizado a abrir o cré dito espocial que se fizer necessário.
 
-**Art. 40** - Esta Lei entrará em vigor a partir de 18 de Janeiro de 1955, revogadas as disposições em contrário.
+**Art. 4º** - Esta Lei entrará em vigor a partir de 18 de Janeiro de 1955, revogadas as disposições em contrário.
 
 Publicado no DIÁRIO OFICIAL desta data. SECRETÁRIO DO GOVÊRNO
 

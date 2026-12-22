@@ -25,7 +25,7 @@ O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta 
 
 Art. lQ - O Administrador, nos termos da Lei Federal nQ 4.769/65, quando assumir funções específicas perante a administração direta e indireta do Estado, é obrigado a apresentar registro prévio do Consel ho Regi~ nal de Administração-CRA-Pb •
 
-Art. 2Q - A partir da publicação da presente Lei, será nula de pleno direito, a investidura em desacordo com as exigências do artigo anterior.
+Art. 2º - A partir da publicação da presente Lei, será nula de pleno direito, a investidura em desacordo com as exigências do artigo anterior.
 
 Art. JQ - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário.
 

@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 1.306, de 29 de dezembro de 2003
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 I
 
 LEI N° 1306 ,DE 5 DE JANEIRO DE 2004.
@@ -101,8 +103,8 @@ GOVERNO DO ESTADO DE RONDÔNIA
 
 IV - consolidação da realização física e financeira das metas de projetos e atividades de cada um dos programas de cada Secretaria ou órgão.
 
-**Art. 80** A Análise crítica dos resultados subsidiarão as decisões quanto ao Geren iamento do Plano Plurianual, a elaboração do projeto da lei de diretrizes orçamentárias, alterações no Plano Plurianual e alocação de recursos.
+**Art. 8º** A Análise crítica dos resultados subsidiarão as decisões quanto ao Geren iamento do Plano Plurianual, a elaboração do projeto da lei de diretrizes orçamentárias, alterações no Plano Plurianual e alocação de recursos.
 
-**Art. 90** Esta Lei entra em vigor na data de sua publicação, produzindo seus efeitos a partir de 10 de janeiro de 2004.
+**Art. 9º** Esta Lei entra em vigor na data de sua publicação, produzindo seus efeitos a partir de 10 de janeiro de 2004.
 
 Palácio do Governo do Estado de Rondônia, em 5 de j ane i ro de 2004, 1160 da República.

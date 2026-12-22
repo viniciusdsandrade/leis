@@ -23,10 +23,10 @@ O Governador do Estado da Paraíba, Faço saber que o Poder Legislativo decreta 
 
 **Art. 1º** - Fica isenta de impostos estadu - ais a revenda de pulverizadores e inseticidas feita diretamente apa agricultores ao neoço do custo acrescido das/despesas de trans porte pelas firmas individuais ou coletivas que negociam com algodão ou seus sub-produtos.
 
-**Art. 20** - A Secretaria das Finangas baixará o regulamento necessário a fim de que as firmas interessadas sejam legalmente habilitadas a proceder a revenda de que trata o artigo 1º desta Lei.
+**Art. 2º** - A Secretaria das Finangas baixará o regulamento necessário a fim de que as firmas interessadas sejam legalmente habilitadas a proceder a revenda de que trata o artigo 1º desta Lei.
 
-**Art. 30** - O Govêrno do Estado poderá ceder às firmas interessadas, pulverizadores e inseticidas que tenham sido adquiridos para revenda, na forma que o regulamento da presen te Lei determinar.
+**Art. 3º** - O Govêrno do Estado poderá ceder às firmas interessadas, pulverizadores e inseticidas que tenham sido adquiridos para revenda, na forma que o regulamento da presen te Lei determinar.
 
-**Art. 49** - Revogam-se as disposições em contrario. Palácio do Govêrno do Estado da Paraiba, em Joao Pessoa, 28 de dezembro de 1951; 632 da Proclamação da República.
+**Art. 4º** - Revogam-se as disposições em contrario. Palácio do Govêrno do Estado da Paraiba, em Joao Pessoa, 28 de dezembro de 1951; 632 da Proclamação da República.
 
 Publicada no DIARIO OFICIAL desta data. SECHETARIA DO GOVERNO, 3-Janeiro-1952

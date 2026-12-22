@@ -25,9 +25,9 @@ O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta 
 
 .
 
-**Art. 19** - o Orçamento Geral do Estado para o exerc1c10 . financeiro de 1990, composto pelas Receitas e Despesas do Tesouro Estadual e das Entidades da Administração Direta Descentralizada, Indireta e Fundações instituídas pelo Poder Público fica reajustado em Cr$ 97.836.369.000,00 (noventa e sete bilhões, oitocentos e trinta e seis milhões, trezentos e sessenta e nove mil cruzeiros), sem inclusão e/ou exclusão de projetos e atividades aprovado pela Lei n9 5.210 de 29 de dezembro de 1989.
+**Art. 1º** - o Orçamento Geral do Estado para o exerc1c10 . financeiro de 1990, composto pelas Receitas e Despesas do Tesouro Estadual e das Entidades da Administração Direta Descentralizada, Indireta e Fundações instituídas pelo Poder Público fica reajustado em Cr$ 97.836.369.000,00 (noventa e sete bilhões, oitocentos e trinta e seis milhões, trezentos e sessenta e nove mil cruzeiros), sem inclusão e/ou exclusão de projetos e atividades aprovado pela Lei n9 5.210 de 29 de dezembro de 1989.
 
-**Art. 29** - A Receita reajustada apresenta o seguinte des dobramento, com detalhamento no anexo I.
+**Art. 2º** - A Receita reajustada apresenta o seguinte des dobramento, com detalhamento no anexo I.
 
 /nvs
 
@@ -47,7 +47,7 @@ RECEITAS DE CAPITAL 2.845.026 19.151.576 Operações de Crédito Internas 2.480.
 
 A Receita proveniente das entidades da Administração Direta Descentralizada, Indireta e Fundações (excluídas as Transferências do Tesouro) fica reajustada segundo o coeficiente de 6,2296 do seu va lor original aprovado pela Lei n9 5.210, de 29 de dezembro de 1989, cujo total passará a Cr$ 29.333.087.000,00 (vinte e nove bilhões, trezentos e trinta e três milhões e oitenta e sete mil cruzeiros).
 
-**Art. 39** - A Despesa reajustada apresenta por Categorias Econômicas, Poder e órgãos a seguinte distribuição, com detalha- menta especificado no anexo II. ( Cr $ 1 • OOO, OO)
+**Art. 3º** - A Despesa reajustada apresenta por Categorias Econômicas, Poder e órgãos a seguinte distribuição, com detalha- menta especificado no anexo II. ( Cr $ 1 • OOO, OO)
 
 DESPESA FIXADA DESPESA REAJUSTADA 1 - CATEGORIAS ECONÔMICAS 1990 1990
 
@@ -99,15 +99,15 @@ TA E FUNDAÇÕES (EXCLUfDAS AS TRANSF'ERJ;NCIAS 00 TESOO RO). 29.333.087
 
 TOTAL 97.836.369
 
-**Art. 49** - Fica o Poder Executivo autorizado a aprovar o Quadro de Detalhamento da Despesa relativo ao Excesso de Arrecadação previsto na quantia de Cr$ 84.266.913.000,00 (Oitenta e quatro bilhões, duzentos e sessenta e seis milhões, novecentos e treze mil cru zeiros), conforme disciplinam as Leis n9s. 4.320/64 e 3.654/71.
+**Art. 4º** - Fica o Poder Executivo autorizado a aprovar o Quadro de Detalhamento da Despesa relativo ao Excesso de Arrecadação previsto na quantia de Cr$ 84.266.913.000,00 (Oitenta e quatro bilhões, duzentos e sessenta e seis milhões, novecentos e treze mil cru zeiros), conforme disciplinam as Leis n9s. 4.320/64 e 3.654/71.
 
-**Art. 59** - As condições e autorizações aprovadas pela
+**Art. 5º** - As condições e autorizações aprovadas pela
 
 Lei n9 5.210, de 29 de dezembro de 1989, permanecem inalteradas.
 
-**Art. 69** - Esta Lei entra em vigor na data de sua publicação.
+**Art. 6º** - Esta Lei entra em vigor na data de sua publicação.
 
-**Art. 79** - Revogam-se as disposições em contrário.
+**Art. 7º** - Revogam-se as disposições em contrário.
 
 PALÃCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pes soa, 15 de maio de 1990; 1029 da Proclamação da República.
 

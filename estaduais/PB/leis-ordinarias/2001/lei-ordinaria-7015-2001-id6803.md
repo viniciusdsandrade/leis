@@ -35,6 +35,6 @@ Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei;
 
 !/!jl ~
 
-**Art. 40** - Esta Lei entrará em vigor na data da sua publicação, revogadas as disposições em contrário.
+**Art. 4º** - Esta Lei entrará em vigor na data da sua publicação, revogadas as disposições em contrário.
 
 PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa 2a de setembro de 2001; 112º da Proclamação da República.

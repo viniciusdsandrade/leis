@@ -21,8 +21,8 @@ LEI N.° 4.602 , de 27 de de 19 84 junho Dá denominação de Escola Estadual de
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 19** - A Escola Estadual de 19 Grau no Conjunto "Bivar Olinto" na Cidade de Patos, será denominada de Antonia Araújo.
+**Art. 1º** - A Escola Estadual de 19 Grau no Conjunto "Bivar Olinto" na Cidade de Patos, será denominada de Antonia Araújo.
 
-**Art. 28** - Revogam-se as disposições em contrário. PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 27 de junho de 1984;969 da Proclamação da República. сакании JOSE CARIOS DA SILVA JUNIOR GOVERNADOR EM EXERCÍCIO JOSE JACKSON CARNEIRO DE CARVALHO SECRETARIO DA EDUCAÇÃO E CULTURA
+**Art. 2º** - Revogam-se as disposições em contrário. PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 27 de junho de 1984;969 da Proclamação da República. сакании JOSE CARIOS DA SILVA JUNIOR GOVERNADOR EM EXERCÍCIO JOSE JACKSON CARNEIRO DE CARVALHO SECRETARIO DA EDUCAÇÃO E CULTURA
 
 PUBLICADO NO D. OFICIAL DESTA DATA Em 3015 0611954

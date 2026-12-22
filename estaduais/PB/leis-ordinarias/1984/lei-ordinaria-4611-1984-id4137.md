@@ -21,8 +21,8 @@ LEI N.° 4.611 , de 27 de de 1984 junho Considera de utilidade pública, a Assoc
 
 O GOVERNADOR DO ESTADO DA PARAIBAI Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 18** - Fica considerado de utilidade públi ca a ASSOCIAÇÃO COMUNITÁRIA JARDIM GUAHYBA, nesta Capital.
+**Art. 1º** - Fica considerado de utilidade públi ca a ASSOCIAÇÃO COMUNITÁRIA JARDIM GUAHYBA, nesta Capital.
 
-**Art. 28** - Esta Lei entrará em vigor na data de sua publicação, revogando-se as disposições em contrário. PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 27 de junho de 1984; 969 da Proclamação da Repúbli ca- JOSE CARLOS DA SILVA JUNIOR GOVERNADOR EM EXERCICIO Luiz Silvio Ramalho Secretário do Interior e Justiça
+**Art. 2º** - Esta Lei entrará em vigor na data de sua publicação, revogando-se as disposições em contrário. PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 27 de junho de 1984; 969 da Proclamação da Repúbli ca- JOSE CARLOS DA SILVA JUNIOR GOVERNADOR EM EXERCICIO Luiz Silvio Ramalho Secretário do Interior e Justiça
 
 PUBLICADO NO D. OFICIAL DESTA DATA Em 911 julho/ 19.84 alllaia ......

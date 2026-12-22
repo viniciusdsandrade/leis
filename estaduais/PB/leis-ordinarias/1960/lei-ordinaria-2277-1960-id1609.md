@@ -21,6 +21,6 @@ LEI Nº2277, de 1 de Desembro Autoriza abertura de credito especial de ate a imp
 
 O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 19** - Fica o Poder Executivo autorizado a abrir o crédito eg pecial de até a importância de 0$ 1.000.000,00 (Hum milhão de cruzeiros), deg tinado à aquisição de equipamentos de escritório para a Secretaria do Govêrno.
+**Art. 1º** - Fica o Poder Executivo autorizado a abrir o crédito eg pecial de até a importância de 0$ 1.000.000,00 (Hum milhão de cruzeiros), deg tinado à aquisição de equipamentos de escritório para a Secretaria do Govêrno.
 
 **Art. 2º** - Esta Lei entrara em vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 1º de Dezembro de 1960, 72º da Proclamação da República. foi teman e fina

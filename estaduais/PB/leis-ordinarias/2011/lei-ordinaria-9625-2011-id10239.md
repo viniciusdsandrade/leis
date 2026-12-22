@@ -33,7 +33,7 @@ Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
 #### CAPÍTULO I Das Disposições Iniciais
 
-Art 10 Fica instituído, em confonnidade com o Art. 144, § 5°, da Constituição Federal e nos tennos do Art. 43 da Constituição do Estado da Paraíba, o Código Estadual de Proteção contra Incêndio, Explosão e Controle de Pânico, estabelecendo nonnas de segurança contra inccndio e controle pânico no Estado da Paraíba e dispondo sobre:
+Art 1º Fica instituído, em confonnidade com o Art. 144, § 5°, da Constituição Federal e nos tennos do Art. 43 da Constituição do Estado da Paraíba, o Código Estadual de Proteção contra Incêndio, Explosão e Controle de Pânico, estabelecendo nonnas de segurança contra inccndio e controle pânico no Estado da Paraíba e dispondo sobre:
 
 I a definição de procedimentos técnicos, administrativos e operacionais, para a realização de inspeções, bem como para a análise e aprovação de Projetos de Instalações Preventivas de Pf0teção Contra Incêndio, Explosão e Controle de Pânico em edificações e áreas de risco;
 

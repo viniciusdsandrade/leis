@@ -23,4 +23,4 @@ O Presidente da Assembléia faz saber que o Poder la gislativo do Estado decreta
 
 **Art. 2º** - O Govêrno do Estado fica autorizado a a- bir pela Secretaria de Educação e Cultura o crédito de $ 50.000,00 (cinquenta mil cruzeiros), para ocorrer às despesas criada no artigo anterior.
 
-**Art. 30** - Esta Lei entrara em vigor na data de sua publicação, revogadas as disposições en contrário. Paço da Assembléia Legislativa do Estado da Paraíba, 17 de Julho de 1957• Remin tramante de baryll, PRESIDENTE 10 SECRETÁRIO 2% SECRETÁRIO
+**Art. 3º** - Esta Lei entrara em vigor na data de sua publicação, revogadas as disposições en contrário. Paço da Assembléia Legislativa do Estado da Paraíba, 17 de Julho de 1957• Remin tramante de baryll, PRESIDENTE 10 SECRETÁRIO 2% SECRETÁRIO

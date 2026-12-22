@@ -19,9 +19,9 @@ LEI N° 61 DE 14 DE NOVEMBRO DE 1.985. Cria o Fundo Estadual de Apoio ao Pequeno
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA, faço saber que a ASSEMBLÉIA LEGISLATIVA decreta e eu sanciono a seguinte Lei:
 
-**Art. 19** - Fica criado o Fundo Estadual de Apoio ao Pequeno Produtor Rural-FAPP, com o objetivo de estimular as atividades de pequenos produtores agropecuários, participantes de sociedades cooperativas, associações sem fins lucrativos e pos informais.
+**Art. 1º** - Fica criado o Fundo Estadual de Apoio ao Pequeno Produtor Rural-FAPP, com o objetivo de estimular as atividades de pequenos produtores agropecuários, participantes de sociedades cooperativas, associações sem fins lucrativos e pos informais.
 
-**Art. 29** - 0 instrumento para execução do Fundo Estadual de Apoio ao Pequeno Produtor Rural-FAPP sera o finan ciamento, com juros subsidiados de até 100% (cem por cento) do va lor de aquisição ou dos custos de projetos agropecuários relativa mente aos seguintes produtos:
+**Art. 2º** - 0 instrumento para execução do Fundo Estadual de Apoio ao Pequeno Produtor Rural-FAPP sera o finan ciamento, com juros subsidiados de até 100% (cem por cento) do va lor de aquisição ou dos custos de projetos agropecuários relativa mente aos seguintes produtos:
 
 I - instalações, máquinas, equipamentos e implementos destinados ao aperfeiçoamento do processo produtivo de comercialização;
 

@@ -23,9 +23,9 @@ Altera dispositivo da Lei n9 5.202, de 29 de novembro de 1989.
 
 O GOVERNADOR DO ESTADO DA PARAÍBA: Paço saber que o Poder Legislativo decreta e eu sanc10110 a segninte Lei:
 
-**Art. 19** - O parágrafo único do art. 19 da Lein9 5.202, de 29 de novembro de 1989 passa a vigorar com a seguinte redação: "Art. 19 - ........ ........ ........ ........ ........ . " "Parágrafo Único - Os recursos das operações de credito mencionadas neste artigo, destinar-se-ão, exclusivamente, ao financiamento dos programas, projetos e obras considerados essenciais ao desenvolvimento econômico e social da Paraíba, na forma do Anexo a esta Lei."
+**Art. 1º** - O parágrafo único do art. 19 da Lein9 5.202, de 29 de novembro de 1989 passa a vigorar com a seguinte redação: "Art. 19 - ........ ........ ........ ........ ........ . " "Parágrafo Único - Os recursos das operações de credito mencionadas neste artigo, destinar-se-ão, exclusivamente, ao financiamento dos programas, projetos e obras considerados essenciais ao desenvolvimento econômico e social da Paraíba, na forma do Anexo a esta Lei."
 
-**Art. 29** - Esta Lei entra em vigor na data de sua publicação, revogadas as disposições em contrário. PALÂCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 15 de dezembro de 1989; 1019 da Proclamação da República. ,.... \_)e. \_l)L·c:\_ TARC!SIO DE MIRANDA BURITY GOVERNADOR
+**Art. 2º** - Esta Lei entra em vigor na data de sua publicação, revogadas as disposições em contrário. PALÂCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 15 de dezembro de 1989; 1019 da Proclamação da República. ,.... \_)e. \_l)L·c:\_ TARC!SIO DE MIRANDA BURITY GOVERNADOR
 
 4<u\_s1if;{t:ê:i!:a~ ~~~io das Finanças Luiz Carlos Buriti Pereira Secretário Chefe do Gabinete do Planejamento e Ação Governamental
 

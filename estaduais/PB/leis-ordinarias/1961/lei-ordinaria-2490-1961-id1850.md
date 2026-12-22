@@ -27,6 +27,6 @@ O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta 
 
 **Art. 3º** - O pagamento desta pensao, nos exercícios sub sequentes, correrá por conta da dotação orçamentária própria.
 
-**Art. 40** - Esta Lei entrará em vigor na data de sua pu blicação, revogadas as disposições em contrário. Palácto do Govêrno do Estado da Paraíba, em João PoE 722 da Proclamação de República. soa, 23 de outubro de 1961;
+**Art. 4º** - Esta Lei entrará em vigor na data de sua pu blicação, revogadas as disposições em contrário. Palácto do Govêrno do Estado da Paraíba, em João PoE 722 da Proclamação de República. soa, 23 de outubro de 1961;
 
 PEDL! MEO NO ¡ ПЕРА BATA m 98/10/1061 es

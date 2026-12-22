@@ -25,7 +25,7 @@ O GOVERNADOR DO ESTADO DE RONDÔNIA, faço saber que a Assembléia Legislativa d
 
 CAPÍTULO Das Disposições Preliminares
 
-**Art. 19** - Fica o Poder Executivo autoriza do a atribuir tratamento especial às Microempresas, aos Micropro dutores rurais, às Empresas de pequeno porte, diferenciado dos de mais, simplificado e favorecido, nas áreas tributárias, credití cias e de desenvolvimento empresarial, nos termos desta Lei, sem qualquer prejuízo, nos demais benefícios assegurados pela le gislação tributária especial.
+**Art. 1º** - Fica o Poder Executivo autoriza do a atribuir tratamento especial às Microempresas, aos Micropro dutores rurais, às Empresas de pequeno porte, diferenciado dos de mais, simplificado e favorecido, nas áreas tributárias, credití cias e de desenvolvimento empresarial, nos termos desta Lei, sem qualquer prejuízo, nos demais benefícios assegurados pela le gislação tributária especial.
 
 **§ 1º** - O tratamento previsto neste arti go, fica condicionado, aos contribuintes interessados, no cumpri mento de todas as condições especificadas na presente Lei.
 

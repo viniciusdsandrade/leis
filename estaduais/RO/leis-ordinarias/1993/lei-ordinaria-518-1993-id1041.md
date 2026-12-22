@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 518, de 13 de outubro de 1993
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 ^v
 
 LEI NQ 518 , DE 13 DE OUTUBRO DE 1993
@@ -21,7 +23,7 @@ Dispõe sobre o pagamento de cré ditos tributários na forma que especifica.
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA, faço saber que a Assembléia Legislativa decreta e eu sanciono a seguin te Lei:
 
-Art. 1Q - Os créditos tributários origina rios do Imposto sobre Operações Relativas à Circulação de Mercado rias e sobre Prestações de Serviços de Transportes Interestadual e Intermunicipal e de Comunicação - ICMS, vencidos até 31 de julho de 1993, poderão ser pagos, com acréscimos de juros de mora e da multa, calculados sobre o valor original do Imposto, da seguinte forma:
+Art. 1º - Os créditos tributários origina rios do Imposto sobre Operações Relativas à Circulação de Mercado rias e sobre Prestações de Serviços de Transportes Interestadual e Intermunicipal e de Comunicação - ICMS, vencidos até 31 de julho de 1993, poderão ser pagos, com acréscimos de juros de mora e da multa, calculados sobre o valor original do Imposto, da seguinte forma:
 
 I - redução de juros e da multa em 100% (cem por cento) quando se tratar de pagamento a vista;
 
@@ -47,17 +49,17 @@ v^fl»\* ^sí» >)T
 
 V
 
-Art. 2Q - As reduções previstas nos inci^ sos I e II do artigo anterior, somente surtirão efeitos, se o pa gamento for efetuado ou iniciado, dentro dos primeiros 60 (sessen ta) dias de vigência desta Lei.
+Art. 2º - As reduções previstas nos inci^ sos I e II do artigo anterior, somente surtirão efeitos, se o pa gamento for efetuado ou iniciado, dentro dos primeiros 60 (sessen ta) dias de vigência desta Lei.
 
-Art. 3Q - Ficam cancelados os créditos tri
+Art. 3º - Ficam cancelados os créditos tri
 
 butários referentes a Processos Administrativos Tributários, de valor igual ou inferior a 10 (dez) UPF's-RO (Unidade Padrão Fis cal de Rondônia).
 
-Art. 4Q - As disposições desta Lei não ge ram direito a restituição de importância já recolhida.
+Art. 4º - As disposições desta Lei não ge ram direito a restituição de importância já recolhida.
 
 Art. 5? - Esta Lei entra em vigor na data de sua publicação.
 
-Art. 6Q - Revogam-se as disposições em con trário.
+Art. 6º - Revogam-se as disposições em con trário.
 
 Palácio do Governo do Estado de Rondônia, em 13 de outubro de 1993, 1059 da
 

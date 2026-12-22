@@ -25,11 +25,11 @@ o2" VICE-PRESIDENTE DA ASSEMBLÉIA LEGISLATIVA DO ESTADO DA PARAíBA Faz saber q
 
 #### CAPÍTULO I
 
-**Art. 10** Todos os titulares de unidades consumidoras de água, seja residencial, comercial ou industrial, que reduzirem o consumo de água, terão direito a um bônus desconto de 20% (vinte por cento) sobre a economia realizada.
+**Art. 1º** Todos os titulares de unidades consumidoras de água, seja residencial, comercial ou industrial, que reduzirem o consumo de água, terão direito a um bônus desconto de 20% (vinte por cento) sobre a economia realizada.
 
 **Parágrafo único.** A economia será calculada tomando po~ \ \ ~ base o consumo de água registrado no mesmo m~s do ano anterior. '~ ,
 
-**Art. 20** A CAGEPA-Companhia de Agua e Esgotos da Paraíba, informará aos consumidores o consumo registrado no mesmo mês do ano anterior, bem como lancará diretamente na fatura o desconto mencionado no art.! o desta Lei.
+**Art. 2º** A CAGEPA-Companhia de Agua e Esgotos da Paraíba, informará aos consumidores o consumo registrado no mesmo mês do ano anterior, bem como lancará diretamente na fatura o desconto mencionado no art.! o desta Lei.
 
 **Art. 3** o A CAGEPA fará constar da fatura mensal de água de todos os consumidores do Estado da Paraíba os seguintes dizeres:
 

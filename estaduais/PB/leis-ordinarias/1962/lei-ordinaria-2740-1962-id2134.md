@@ -21,8 +21,8 @@ LEI N. 2.740 , de 2 de Janeiro de 19 62 Autoriza o Govêrno do Estado a elevar a
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber qua o Podar Legislativo, decreta e eu sanciono a seguinte Lei:
 
-**Art. 12** - Fica o Govêrno do Estado autorizado a elevar para G$60.000,00 (sessenta mil cruzeiros) a subvençao concedida anteriormente à Escola Técnica de Comércio Monse-- nhor Constantino Vieira, da cidade de Cajazeiras.
+**Art. 1º** - Fica o Govêrno do Estado autorizado a elevar para G$60.000,00 (sessenta mil cruzeiros) a subvençao concedida anteriormente à Escola Técnica de Comércio Monse-- nhor Constantino Vieira, da cidade de Cajazeiras.
 
-**Art. 22** - As despesas decorrentes da presente Lei, constará do Orçamento do Estado, para o ano de 1962.
+**Art. 2º** - As despesas decorrentes da presente Lei, constará do Orçamento do Estado, para o ano de 1962.
 
 **Art. 3º** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. Palacio do Govêrno do Estado da Faraíba, en João Pessoa, 2 de janeiro de 1962; 73ª da Proclamação da Repúbli ca. canoa

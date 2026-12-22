@@ -25,7 +25,7 @@ O GOVERN ADOR DO ESTADO DA PARAÍBA : Faço saber que o Poder Legislativo decret
 
 DISPOSIÇÃO GERAL
 
-**Art. 10** - Esta Lei estima a receita e fixa a despesa do Orçamen to do Estado para o exercíc io finance iro de 1991, compreendendo:
+**Art. 1º** - Esta Lei estima a receita e fixa a despesa do Orçamen to do Estado para o exercíc io finance iro de 1991, compreendendo:
 
 I - O Orçamen to Fiscal referen te aos Poderes , seus Fundos, órgãos e entidade s da Adminis tração Direta, Direta Descen- tralizad a, Indireta e Fundaçõ es instituí das e mantida s pelo Poder PÚ blico.
 
@@ -43,13 +43,13 @@ III - O Orçamen to das Empresa s em que o Estado, direta ou indireta mente, det
 
 DO ORÇAMENTO FISCAL E DA SEGURIDADE SOCIAL
 
-Art. 2Q - Ficam estimadas as receitas e fixadas as despesas em iguais importâncias como segue:
+Art. 2º - Ficam estimadas as receitas e fixadas as despesas em iguais importâncias como segue:
 
 I - Orçamento Fiscal - Cr$ 148.798.998.000,00 (cento e quarenta e oito bilhões, setecentos e noventa e oito milhões e novecentos e noventa e oito mil cruzeiros).
 
 II - Orçamento da Seguridade Social - Cr$ 21.559.196.000,00 (vinte e um bilhões, quinhentos e cinquenta e nove milhões e cento e noventa e seis mil cruzeiros).
 
-Art. 3Q - As receitas estimadas decorrerão da arrecadação de Tributos, Contribuições e de outras receitas correntes e de capital, previstas na legislação vigente, discriminadas no anexo I, com o seguinte desdobramento:
+Art. 3º - As receitas estimadas decorrerão da arrecadação de Tributos, Contribuições e de outras receitas correntes e de capital, previstas na legislação vigente, discriminadas no anexo I, com o seguinte desdobramento:
 
 Cr$ 1.000,00 (a preço de junho/90)
 
@@ -73,7 +73,7 @@ Receita Total . . . . . . . . . . . . . . . . . . . . . . . . . 170.358.194
 
 -3-
 
-Art. 4Q - A despesa fixada, observará a programação constante no anexo II, e apresenta, por Categorias Econômicas, Poder e Õrgão, a seguinte discriminação:
+Art. 4º - A despesa fixada, observará a programação constante no anexo II, e apresenta, por Categorias Econômicas, Poder e Õrgão, a seguinte discriminação:
 
 Cr$ 1.000,00
 
@@ -127,7 +127,7 @@ Ministério Público . . . . . . . . . . . . . . . . . . . . . . . 1.154.609
 
 -5-
 
-**Art. 50** - Durante a execução orçamentária, fica o Poder Executivo autorizado a:
+**Art. 5º** - Durante a execução orçamentária, fica o Poder Executivo autorizado a:
 
 I - Abrir créditos suplementares, com a finalidade de atender insuficiência nas dotações orçamentárias, até o limite de 20% (vinte por cento) de seu valor em URO, me diante a utilização dos recursos adiante indicados:
 
@@ -145,7 +145,7 @@ II - Contratar operações de crédito até o limite de Cr$ 25.047.269.000,00 (v
 
 DO ORÇAMENTO DAS ESTATAIS
 
-**Art. 60** - A despesa do Orçamento das Estatais, observada a programação anexa a esta Lei é fixada em Cr$ 26.114.530.000,00 (vinte e seis bilhões, cento e quatorze milhões e quinhentos e trinta mil cruzeiros), com o seguinte desdobramento:
+**Art. 6º** - A despesa do Orçamento das Estatais, observada a programação anexa a esta Lei é fixada em Cr$ 26.114.530.000,00 (vinte e seis bilhões, cento e quatorze milhões e quinhentos e trinta mil cruzeiros), com o seguinte desdobramento:
 
 Cr$ 1.000,00 (a preço de junho/90)
 
@@ -157,7 +157,7 @@ Gabinete Civil . . . . . . . . . . . . . . . . . . 994.994 Secretaria da Adminis
 
 TOTAL ••••••••••••••••••••••••••• 26.114.530
 
-**Art. 79** - As fontes de receita, para cobertura da despesa fixada no artigo anterior, decorrentes de geração de recursos próprios, de recursos destinados ao aumento do patrimônio liquido e de operaçôes de crédito internas e externas, são estimadas com o seguinte desdobramento:
+**Art. 7º** - As fontes de receita, para cobertura da despesa fixada no artigo anterior, decorrentes de geração de recursos próprios, de recursos destinados ao aumento do patrimônio liquido e de operaçôes de crédito internas e externas, são estimadas com o seguinte desdobramento:
 
 DETALHAMENTO DAS FONTES DE FINANCIAMENTO DOS INVESTIMENTOS Cr$ 1.000,00
 
@@ -171,11 +171,11 @@ ESPECIFICAÇÃO VALOR
 
 TOTAL •••••••••••••••••••••••••••••••••• 26.114.530
 
-Art. 8Q - Fica o Poder Executivo autorizado a abrir Créditos Suplementares ao Orçamento de Investimentos das Empresas Estatais, até o limite de 20% (vinte por cento) do respectivo valor inicial definido no artigo 10, desta Lei, reajustado pela URO.
+Art. 8º - Fica o Poder Executivo autorizado a abrir Créditos Suplementares ao Orçamento de Investimentos das Empresas Estatais, até o limite de 20% (vinte por cento) do respectivo valor inicial definido no artigo 10, desta Lei, reajustado pela URO.
 
 DISPOSIÇÕES FINAIS
 
-Art. 9Q - As dotações fixadas nesta Lei, também serão consideradas em Unidades de Referência Orçamentária - URO.
+Art. 9º - As dotações fixadas nesta Lei, também serão consideradas em Unidades de Referência Orçamentária - URO.
 
 -7-
 

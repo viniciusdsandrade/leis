@@ -15,10 +15,10 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-**Art. 10** - É fixado en 2 (dois) o número de Inspetores de Divisão, nível 19,
+**Art. 1º** - É fixado en 2 (dois) o número de Inspetores de Divisão, nível 19,
 
-**Art. 20** - Revogadas as disposições em contrário, a presente Lei-Delegada en
+**Art. 2º** - Revogadas as disposições em contrário, a presente Lei-Delegada en
 
-**Art. 10** - É fixado en 2 (dois) o número de Inspetores de Divisão, nível 19,
+**Art. 1º** - É fixado en 2 (dois) o número de Inspetores de Divisão, nível 19,
 
-**Art. 20** - Revogadas as disposições em contrário, a presente Lei-Delegada en
+**Art. 2º** - Revogadas as disposições em contrário, a presente Lei-Delegada en

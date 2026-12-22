@@ -61,7 +61,7 @@ II - DESPESA POR PODER E ÓRGÃO 119.300.000 1- PODER LEGISLATIVO 81.200.000 Ass
 
 ##### SEÇÃO II DA AUTORIZAÇÃO PARA ABERTURA DE CRÉDITO
 
-**Art. 60** - Fica o Poder Executivo autorizado diQ
+**Art. 6º** - Fica o Poder Executivo autorizado diQ
 
 I - abrir, durante o exercicio, créditos suplementares até o limite de 25% (vinte e cinco por cento) do total da despesa fixada no art. 4°, observando o disposto no artigo 43, da Lei Federal n° 4.320, de 17 de março de 1964, e Art. 8° da Lei de Responsabilidade Fiscal.
 

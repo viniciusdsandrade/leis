@@ -21,11 +21,11 @@ LEI N. 1.450, de 21 de março Disnão sôbro a anosentado rie fecultativa dos Ag
 
 O Governador do Estado da Paraíba: Faco sabor que o Poder Legislativo decreta e er sanciono a serninte Ici:
 
-**Art. 18** - Cs Acontes Fiscais, Coletores Efeti vos e Fiscais de Renda do Estado coderão requerer a sua aposenta- deria ao compl-terem vinte e oito (28) anos de servico públicabem como, os carcereiros das Cadeias Públicas do interior, contadoa ra forma da Lei.
+**Art. 1º** - Cs Acontes Fiscais, Coletores Efeti vos e Fiscais de Renda do Estado coderão requerer a sua aposenta- deria ao compl-terem vinte e oito (28) anos de servico públicabem como, os carcereiros das Cadeias Públicas do interior, contadoa ra forma da Lei.
 
-**Art. 20** - Os benefícios da presente Lei sãoex tensivos aos funcionários equiperados aos Agentes Fiscais pelo ar tizo 118, de Lei nº 1.10?, de 7 de dezombro de 1954, lotados nas Recobodories de Ronda de João Pessoa e Campina Grande.
+**Art. 2º** - Os benefícios da presente Lei sãoex tensivos aos funcionários equiperados aos Agentes Fiscais pelo ar tizo 118, de Lei nº 1.10?, de 7 de dezombro de 1954, lotados nas Recobodories de Ronda de João Pessoa e Campina Grande.
 
-**Art. 30** - Ficam revogados os disnositivos da Jei nº 876, de 30 de jenciro de 1953, e os demais em contrário.
+**Art. 3º** - Ficam revogados os disnositivos da Jei nº 876, de 30 de jenciro de 1953, e os demais em contrário.
 
 Art. 4e - Esta Iei entrará em vigor na data de sua publicação. Palácio do Govêrno do Estado da Paraína, em João Possoa, 21 de março de 1956, 680 da Proclamação da República. tario dideiras
 

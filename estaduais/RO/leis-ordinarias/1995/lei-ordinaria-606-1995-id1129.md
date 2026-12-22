@@ -19,10 +19,10 @@ GOVERNO DO ESTADO DE RONDÔNIA JUNHO DE 1995. Autoriza o Poder Executivo a equi 
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA, fa ço saber que a Assembléia Legislativa decreta e eu sanciono seguinte Lei:
 
-**Art. 10** - Fica o Poder Executivo auto rizado a equiparar a alíquota da carga tributária do Imposto sobre Operações relativas à Circulação de Mercadorias e sobre Prestação de Serviços de Transporte Interestadual e Intermuni cipal e de Comunicação - ICMS incidente sobre veículos automo tores novos, equiparando a respectiva carga tributária à vigen te em outras Unidades da Federação.
+**Art. 1º** - Fica o Poder Executivo auto rizado a equiparar a alíquota da carga tributária do Imposto sobre Operações relativas à Circulação de Mercadorias e sobre Prestação de Serviços de Transporte Interestadual e Intermuni cipal e de Comunicação - ICMS incidente sobre veículos automo tores novos, equiparando a respectiva carga tributária à vigen te em outras Unidades da Federação.
 
-**Art. 20** - Esta Lei entra em vigor na da ta de sua publicação retroagindo seus efeitos a lº de maio do corrente ano.
+**Art. 2º** - Esta Lei entra em vigor na da ta de sua publicação retroagindo seus efeitos a lº de maio do corrente ano.
 
-**Art. 30** - Revogam-se as disposições em contrário. Palácio do Governo do Estado de Rondô nia, em 05 de junho de 1995, 107º da República. VALDIR BAUER DE MATOS Governador
+**Art. 3º** - Revogam-se as disposições em contrário. Palácio do Governo do Estado de Rondô nia, em 05 de junho de 1995, 107º da República. VALDIR BAUER DE MATOS Governador
 
 1328010 4107 106195 Offelat Biärio Pubteado no

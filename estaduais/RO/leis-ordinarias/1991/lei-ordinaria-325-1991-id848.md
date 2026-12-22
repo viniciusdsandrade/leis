@@ -21,9 +21,9 @@ LEI Nº 325, DE 15 DE AGOSTO DE 1991. Barbeiro, Institui o dia do Cabeleireiro e
 
 O PRESIDENTE DA ASSEMBLÉIA LEGISLATIVA DO ESTADO DE RON DÔNIA, Faço saber que a Assembléia Legislativa do Estado de Ron dônia decretou, o Governador do Estado de Rondônia sancionou, e eu, Silver Presidente da Assembléia, nos termos do § 7º do Art. 42 da Santos, nani Constituição Estadual, promulgo a seguinte Lei:
 
-**Art. 19** - Fica instituído o dia 03 de novembro como " o "Dia do Barbeiro, Cabeleireiro e Artes Afins"'.
+**Art. 1º** - Fica instituído o dia 03 de novembro como " o "Dia do Barbeiro, Cabeleireiro e Artes Afins"'.
 
-**Art. 29** - Esta Lei entra em vigor na data de sua publica ção.
+**Art. 2º** - Esta Lei entra em vigor na data de sua publica ção.
 
 **Art. 3º** - Revogam-se as disposições em contrário. e agosto de 1991.
 

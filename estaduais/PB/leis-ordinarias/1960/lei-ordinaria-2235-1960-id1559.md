@@ -21,7 +21,7 @@ LEI N. 2,235 de 11 de Abril de 19 60 Autoriza o Govêrno do Estado a construir u
 
 O Governador do Estado da Paralba: Faço saber que o Poder Legislativo decrete e eu sancio no a seguinte Lei:
 
-**Art. 12** - Fica o Govêrno do Estado autorizado a abrir, pela Secretaria de Saúde e Assistência Social, crédito especial a- té a importância de ($ 400.000,00 (quatrocentos mil cruzeiros), des tinado à construção de um Posto de Saúde, na vila de Cuitegí, do mu nicípio de Guarabira, neste Estado.
+**Art. 1º** - Fica o Govêrno do Estado autorizado a abrir, pela Secretaria de Saúde e Assistência Social, crédito especial a- té a importância de ($ 400.000,00 (quatrocentos mil cruzeiros), des tinado à construção de um Posto de Saúde, na vila de Cuitegí, do mu nicípio de Guarabira, neste Estado.
 
 Art. 2e - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 11 de Abril de 1960; 72º da Proclamação da República. Sui teman
 

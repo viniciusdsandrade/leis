@@ -25,9 +25,9 @@ Reconhece de Utilidade Pública a Associação dos Amigos dos Bairros Bela Vista
 
 O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei;
 
-**Art. 10** - Fica reconhecida de Utilidade Pública a Associação dos Amigos dos Bairros Bela Vista e Primavera, com sede à Rua Henrique Pacífico, 204, Guarabira-Pb.
+**Art. 1º** - Fica reconhecida de Utilidade Pública a Associação dos Amigos dos Bairros Bela Vista e Primavera, com sede à Rua Henrique Pacífico, 204, Guarabira-Pb.
 
-**Art. 20** - Esta Lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
+**Art. 2º** - Esta Lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
 
 PALÃCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 24 de maio de 1989; 1010 da Proclamação da República.
 

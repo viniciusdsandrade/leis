@@ -21,6 +21,6 @@ O Presidente da Assembléla faz saber que o Poder Logia lativo do Estado decreta
 
 **Art. 1°** - Fica coneedida a d. Djanira Medeiros de 011- veira, viuva do 2ª Tenente da Polícia Militar, João Batista Go - mes de Oliveira, una pensão mensal de 0$ 900,00 ( novecentos cra- ¿eiros ).
 
-**Art. 28** - Para ocorrer às despesas con a execução da presente Lei, fica aberto ao dovêrno do Estado o crédito especial de 2$ 4.500,00 ( quatro mil e quinhentos cruzeiros ).
+**Art. 2º** - Para ocorrer às despesas con a execução da presente Lei, fica aberto ao dovêrno do Estado o crédito especial de 2$ 4.500,00 ( quatro mil e quinhentos cruzeiros ).
 
 Art. 3e - A presente Lei entrará en vigor a partir de sua publicação, revogadas as disposições em contrário. Paço da Assembleia Logislativa do Estado da Paraiba, em João Pessoa, 17 de abril de 1956. PRESIDENTE 1ª SECRETARIO Saduma Alenco чит 2° SEÇRETARIO PUBLICADA NO DIARIO OFICIAL DO PODER LEGISLATIVO DE 21-ABRIL-1956

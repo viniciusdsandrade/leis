@@ -25,7 +25,7 @@ O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e
 
 **Art. 2º** - Respeitados os critérios de identidade de categori e/ou equivalência de funções estabelecidas no parágrafo primeiro do artic 73, da Constituição do Estado, os proventos dos inativos da Secretaria ¿ Tribunal de Contas do Estado são reajustados nos mesmos percentuais aplica dos aos funcionários em atividade.
 
-**Art. 30** - É reajustado em 100% (cem por cento), o valor c cada cota do Auxílio-Família.
+**Art. 3º** - É reajustado em 100% (cem por cento), o valor c cada cota do Auxílio-Família.
 
 **Art. 49** - O abono que integra as tabelas anexas a esta Lei não se adiciona ao vencimento ou provento para nenhum efeito, nem servira de base-de-cálculo para a concessão de outras vantagens, qualquer que seja o fundamento o pretexto.
 

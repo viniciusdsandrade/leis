@@ -43,7 +43,7 @@ aguas do Rio do Peixe; segue por este até encontrar a Estrada de Rodagem BR-230
 
 **Art. 3.** - A instalação do Município dar-se-á em 1. de Janeiro, com a poss e do Prcfeito,Vice-Prefeito e Vereadores, eleitos em pleito direto e simultâneo com os demais municípios d o País.
 
-**Art. 42** - Esta Lei entra em vigor na data de sua publicação.
+**Art. 4º** - Esta Lei entra em vigor na data de sua publicação.
 
 **Art.5.** - Revogam-se as disposições em contrário
 

@@ -19,14 +19,14 @@ GOVÊRNO DA PARAIBA LIl N. 2.714 de 2 de Janeiro de 1962 Desmembra, em cadeiras 
 
 O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 19** - Ficam desmembradas, em cadeiras autônomas, as disciplinas que compõem a atual cadeira de Desenho e Artes Aplicadas, no currículo de Curso de Formação de Professores , do Instituto de Educação da Paraíba.
+**Art. 1º** - Ficam desmembradas, em cadeiras autônomas, as disciplinas que compõem a atual cadeira de Desenho e Artes Aplicadas, no currículo de Curso de Formação de Professores , do Instituto de Educação da Paraíba.
 
 **Art. 2°** - Fica criado, no Quadro Permanente do Estado, incluído entre os isolados, de provimento efetivo, um (1) cargo de Professor Catedrático, classificado no padrão "O",com a sua lotação fixada no Instituto de Educaçao.
 
-**Art. 39** - É assegurada aos titulares das oadeiras ora criadas, a efetivaçao já prevista na Lei n° 1.376, de 12 de dezembro de 1955.
+**Art. 3º** - É assegurada aos titulares das oadeiras ora criadas, a efetivaçao já prevista na Lei n° 1.376, de 12 de dezembro de 1955.
 
-**Art. 42** - O Chefe do Poder Executivo fica autorizado, para atender ao cumprimento desta Lei, a abrir um crédito especial até €$120.000,00(cento e vinte m1l cruzeiros).
+**Art. 4º** - O Chefe do Poder Executivo fica autorizado, para atender ao cumprimento desta Lei, a abrir um crédito especial até €$120.000,00(cento e vinte m1l cruzeiros).
 
-**Art. 58** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Peg soa, 2 de Janeiro de 1962; 73º da Proclamação da República. tad edio
+**Art. 5º** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Peg soa, 2 de Janeiro de 1962; 73º da Proclamação da República. tad edio
 
 ca

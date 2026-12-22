@@ -21,8 +21,8 @@ LEI N. 2.434 de 1.2 de Outubro de 19 61 Abre crédito especial de Cr .. 3.433.20
 
 O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta e eu san ciono a seguinte Lei:
 
-**Art. 18** - Fica aberto à Secretaria das Finanças o cré dito especial de l$ 3.433.200,00 (três milhões, quatrocentos trinta e três mil e duzentos cruzeiros), para ocorrer ao pagamento de amortização e juros do empréstimo destinado ao abastecimento dágua, esgôto e iluminação elétrica do Loteamento "Jardim Ma naira", contraido com a Caixa Econômica Federal da Paraíba.
+**Art. 1º** - Fica aberto à Secretaria das Finanças o cré dito especial de l$ 3.433.200,00 (três milhões, quatrocentos trinta e três mil e duzentos cruzeiros), para ocorrer ao pagamento de amortização e juros do empréstimo destinado ao abastecimento dágua, esgôto e iluminação elétrica do Loteamento "Jardim Ma naira", contraido com a Caixa Econômica Federal da Paraíba.
 
-**Art. 28** - Revogam-se as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, en João Peg soa, 12 de outubro de 1961; 722 da Proclamação da República. оли
+**Art. 2º** - Revogam-se as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, en João Peg soa, 12 de outubro de 1961; 722 da Proclamação da República. оли
 
 PUBLICADO NO D.O. DESTA DATA F0/15/ 10/19601

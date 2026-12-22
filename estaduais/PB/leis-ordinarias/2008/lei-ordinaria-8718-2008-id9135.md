@@ -31,7 +31,7 @@ Art. I" Os dispositivos abaixo mencionados da Lei n° 7.419, dc 15 de outubro de
 
 **Parágrafo único.** Para os profissionais da educação que prestam serviços nos Centros Paraibanos de Educação Solidária - CEPES, a jomada de b'abalho é de 40 (quarenta) horas semanais .
 
-**Art. 16.** A jornada de trabalho do professor, no exercício da docência nas escolas da rede estad ua l terá:
+**Art. 1º.** A jornada de trabalho do professor, no exercício da docência nas escolas da rede estad ua l terá:
 
 I - 20 (vinte) ho ras semanais em sala de aula, 05 (cinco) horas departamentais e 05 (cinco) horas para atividades extraclasses; [[ - exclus iva mente para os que prestam serviços nos CEPES, 20 (vi nte) horas semanais em sala de aula, 05 (cinco) horas departamentais, 05 (cinco) horas para atividades extraclasses e 10 (dez) horas para atividades no Projeto CEPES,
 

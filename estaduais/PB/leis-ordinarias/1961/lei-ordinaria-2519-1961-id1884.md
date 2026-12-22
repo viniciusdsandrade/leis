@@ -21,7 +21,7 @@ LEI N. °2.519, da 24 de Outubro Cria cargo isolado no Quadro Permanente do Esta
 
 O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 18** - Fica criado, no Quadro Permanente do Estado, incluído entre os isolados de provimento efetivo, o cargo de Assistente de Pessoal, classificado no padrão "Ț" e lotado no Departamento de Educação.
+**Art. 1º** - Fica criado, no Quadro Permanente do Estado, incluído entre os isolados de provimento efetivo, o cargo de Assistente de Pessoal, classificado no padrão "Ț" e lotado no Departamento de Educação.
 
 Art. 2ª - Para ocorrer à despesa de que trata o artigo anterior, fica o Chefe do Executivo autorizado a abrir à Secre taria de Educação e Cultura, o crédito especial de C$90.000,00 (noventa mil cruzeiros).
 

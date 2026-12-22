@@ -35,7 +35,7 @@ Parágrafo Único - O policial-militar na ativa faz jus ainda outras vantagens, 
 
 #### CAPÍTULO II DO SOLDO
 
-**Art. 42** - Soldo é a parte básica dos vencimentos inerentes ao posto ou à graduação do policial-militar da ativa.
+**Art. 4º** - Soldo é a parte básica dos vencimentos inerentes ao posto ou à graduação do policial-militar da ativa.
 
 Parágrafo Único - O soldo do policial-militar é irredutível, não está sujeito a penhom, suflestro ou arresto, senão nos casos especificamente previstos em Lei.
 

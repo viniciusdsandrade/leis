@@ -21,8 +21,8 @@ LEI N. 502 de 28 de novembro de 19 50. Autoriza a concessão de pensão a D. Ant
 
 O Governador do Estado da Paraíba, Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei :
 
-**Art. 10** - Fica o Poder Executivo autoriza do a conceder a pensão mensal de 0$ 300,00 ( trezentos cruzeiros ) a D. Antônia Accioly de Luna Fonseca, viuva de ex serventuário da Justiça - Joel Batista da Fonseca, nos têr mos da Le1 n° 129, de 23 de setembro de 1948.
+**Art. 1º** - Fica o Poder Executivo autoriza do a conceder a pensão mensal de 0$ 300,00 ( trezentos cruzeiros ) a D. Antônia Accioly de Luna Fonseca, viuva de ex serventuário da Justiça - Joel Batista da Fonseca, nos têr mos da Le1 n° 129, de 23 de setembro de 1948.
 
-**Art. 20** - Esta Lei entrará em vigor a par tir de sua publicação, revogadas as disposições em contrariO. Palácio do Governo do Estado da Paraíba ' em Joao Pessoa, 28 de novembro de 1950; 622 da Proclama - ção da República.
+**Art. 2º** - Esta Lei entrará em vigor a par tir de sua publicação, revogadas as disposições em contrariO. Palácio do Governo do Estado da Paraíba ' em Joao Pessoa, 28 de novembro de 1950; 622 da Proclama - ção da República.
 
 Publicado no DIÁRIO OFICIAL desta data. SECRETARIA DO GOVERNO, 28-MovenbrO-1950 Goleltoniz

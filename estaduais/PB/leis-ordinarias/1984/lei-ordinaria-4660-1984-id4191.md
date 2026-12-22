@@ -21,8 +21,8 @@ LEI N.° 4.660 , de 18 de dezembro de 19 84 Reconhece de utilidade pú blica e d
 
 O GOVERNADOR DO ESTADO DA PARAIBAI Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 18** - Fica reconhecida de utilidade pública a Associação de Proteção e Assistência à Maternidade e à Infância Francisca Rosado de Oliveira de Jericó - Estado da Paraíba.
+**Art. 1º** - Fica reconhecida de utilidade pública a Associação de Proteção e Assistência à Maternidade e à Infância Francisca Rosado de Oliveira de Jericó - Estado da Paraíba.
 
-**Art. 29** - Esta Lei entrará em vigor na data de sua publicação. PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 18 de dezembro de 1984; 969 da Proclamação da República. • BRAGR INSON LEIT GOVERNADOR Severino Judivan Cabral de Souza Secretário do Interior e Justica
+**Art. 2º** - Esta Lei entrará em vigor na data de sua publicação. PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 18 de dezembro de 1984; 969 da Proclamação da República. • BRAGR INSON LEIT GOVERNADOR Severino Judivan Cabral de Souza Secretário do Interior e Justica
 
 PUBLICADO NO D. OFICIAL DESTA DATA Em 121\_ 12 / 1984 Sthueids

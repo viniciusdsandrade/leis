@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 5.788, de 05 de junho de 2024
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 Assembleia Legislativa do Estado de Rondônia. RECEi3IDQ A DiTEL Em (n. I LCI Horas O C1 MENSAGEM N° 100/2024-ALE Por:
 
 EXCELENTÍSSIMO SENHOR GOVERNADOR DO ESTADO,
@@ -35,17 +37,17 @@ O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA DO ESTADO DE RONDÔNIA:
 
 Faço saber que a Assembleia Legislativa do Estado de Rondônia decretou, e eu, nos termos do § 72 do artigo 42 da Constituição Estadual, promulgo a seguinte Lei:
 
-**Art. 12** Fica estabelecida a proibição da participação de crianças e adolescentes com idade inferior a 18 inos em eventos, manifestações e movimentás cujo tema seja sexualidade, no âmbito do estado de Rondônia.
+**Art. 1º** Fica estabelecida a proibição da participação de crianças e adolescentes com idade inferior a 18 inos em eventos, manifestações e movimentás cujo tema seja sexualidade, no âmbito do estado de Rondônia.
 
 **Art. 2°** Para os fins desta Lei, considera-se evento, manifestação e movimento cujo tema seja sexualidade aqueles que tenham como objetivo principal a discussão, promoção ou exposição de conteúdos relacionados à sexualidade, tais como orientação sexual, identidade de gênero, práticas sexuais, entre outros.
 
-**Art. 39** É responsabilidade dos organizadores de eventos, manifestações e movimentos cujo tema seja sexualidade verificar a idade dos participantes, exigindo documento oficial de identificação, a fim de assegurar o cumprimento desta Lei.
+**Art. 3º** É responsabilidade dos organizadores de eventos, manifestações e movimentos cujo tema seja sexualidade verificar a idade dos participantes, exigindo documento oficial de identificação, a fim de assegurar o cumprimento desta Lei.
 
-**Art. 49** Os pais ou responsáveis legais que permitirem ou incentivarem a participação de crianças e adolescentes em eventos, manifestações e movimentos cujo tema seja sexualidade estarão sujeitos às sanções previstas nesta Lei.
+**Art. 4º** Os pais ou responsáveis legais que permitirem ou incentivarem a participação de crianças e adolescentes em eventos, manifestações e movimentos cujo tema seja sexualidade estarão sujeitos às sanções previstas nesta Lei.
 
-**Art. 52** A proibição prevista no art. 1° tem como objetivo garantir a preservação da integridade física, emocional e moral das crianças e adolescentes, bem como resguardar seu direito ao desenvolvimento saudável, de acordo com os princípios estabelecidos na Constituição Federal, no Estatuto da Criança e do Adolescente, Lei n° 8.069, de 13 de julho de 1990, e em outras normas vigentes.
+**Art. 5º** A proibição prevista no art. 1° tem como objetivo garantir a preservação da integridade física, emocional e moral das crianças e adolescentes, bem como resguardar seu direito ao desenvolvimento saudável, de acordo com os princípios estabelecidos na Constituição Federal, no Estatuto da Criança e do Adolescente, Lei n° 8.069, de 13 de julho de 1990, e em outras normas vigentes.
 
-**Art. 62** Esta Lei se ampara nos seguintes dispositivos legais:
+**Art. 6º** Esta Lei se ampara nos seguintes dispositivos legais:
 
 I - a Constituição Federal, em seu artigo 227, o qual estabelece como dever da família, da sociedade e do Estado assegurar à criança e ao adolescente o direito à vida, à saúde, à alimentação, à educação, ao lazer, à cultura, à dignidade, ao respeito, à liberdade e à convivência familiar e comunitária, garantindo-lhes proteção integral;
 
@@ -55,7 +57,7 @@ III - a Convenção sobre os Direitos da Criança, ratificada pelo Brasil, que t
 
 IV - as demais legislações vigentes que abordem a responsabilidade dos pais e responsáveis legais na proteção e educação sexual de seus filhos, em consonância com os princípios e valores familiares, respeitando o desenvolvimento gradual da maturidade emocional e intelectual das crianças e adolescentes.
 
-**Art. 72** O descumprimento das disposições desta Lei sujeitará as entidades organizadoras às seguintes penalidades, sem prejuízo de outras sanções cabíveis:
+**Art. 7º** O descumprimento das disposições desta Lei sujeitará as entidades organizadoras às seguintes penalidades, sem prejuízo de outras sanções cabíveis:
 
 I - multa no valor de R$ 50.000,00 (cinquenta mil reais) por cada criança ou adolescente envolvido no evento, manifestação ou movimento;
 
@@ -63,9 +65,9 @@ II - suspensão das atividades da entidade organizadora por um período de 12 (d
 
 III - cassação do alvará de funcionamento da entidade organizadora, nos casos de reiteradas infrações e descumprimento reiterado das determinações desta Lei.
 
-**Art. 82** Os recursos arrecadados com as multas aplicadas serão destinados a programas e projetos voltados para a promoção da saúde e proteção da infância e adolescência, no âmbito estadual.
+**Art. 8º** Os recursos arrecadados com as multas aplicadas serão destinados a programas e projetos voltados para a promoção da saúde e proteção da infância e adolescência, no âmbito estadual.
 
-**Art. 92** Esta Lei entra em vigor na data de sua publicação.
+**Art. 9º** Esta Lei entra em vigor na data de sua publicação.
 
 Deputa ELO CRUZ Presi - ALE/RO
 

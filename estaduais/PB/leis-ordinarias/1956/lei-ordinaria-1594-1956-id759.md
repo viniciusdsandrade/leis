@@ -21,8 +21,8 @@ LEI N° 1.594, DE 16 DE NOVEMBRO DE 1956. Autoriza a concessão de aul x1l1g ao 
 
 O Presidente da Assembléia fas saber que o Poder Legialati vo do Batado decreta e promulga a seguinte lei:
 
-**Art. 18** - Fica o Govêrno do Estado autorisado a concederma auxilio de até @$ 600.000,00 (seiscentos nil cruseiros) ao Colégio da Imaculada Conceição, de Campina Grande.
+**Art. 1º** - Fica o Govêrno do Estado autorisado a concederma auxilio de até @$ 600.000,00 (seiscentos nil cruseiros) ao Colégio da Imaculada Conceição, de Campina Grande.
 
-**Art. 28** - Fica o Govêrno do Estado igualmente autorizado a abrir, no corrente exercício, o crédito especial necessário ao cum primento da presente lei, até a importância estipulada no artigo an terior.
+**Art. 2º** - Fica o Govêrno do Estado igualmente autorizado a abrir, no corrente exercício, o crédito especial necessário ao cum primento da presente lei, até a importância estipulada no artigo an terior.
 
-**Art. 38** - Revogan-se as disposições en contrário. Paço da Assembléia Legislativa do Estado da Paraiba, 16 de Novembro de 1956. Встаня, і 7:11 PRESIDENTE Cessana (a 18 SECRETÁRIO 2\* SECHETARIO
+**Art. 3º** - Revogan-se as disposições en contrário. Paço da Assembléia Legislativa do Estado da Paraiba, 16 de Novembro de 1956. Встаня, і 7:11 PRESIDENTE Cessana (a 18 SECRETÁRIO 2\* SECHETARIO

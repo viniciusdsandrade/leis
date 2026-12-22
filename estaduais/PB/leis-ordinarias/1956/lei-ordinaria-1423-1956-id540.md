@@ -19,9 +19,9 @@ LEI N° 1.423, DE 9 DE JANEIRO DE 1956 Regulamenta a concessão Esoolas de Comer
 
 O PRESIDENTE DA ASSEMBLÉIA faz saber que o Poder Ig gislativo do Estado decreta e promulga a seguinte Lei:
 
-**Art. 18** - O Poder Executivo Estadual, através da Sg ereira de Educação e Saúde, dará assistência financeira aos estubelecimentos de engino comercial no Estado da Paraiba,na corformidade desta Lei.
+**Art. 1º** - O Poder Executivo Estadual, através da Sg ereira de Educação e Saúde, dará assistência financeira aos estubelecimentos de engino comercial no Estado da Paraiba,na corformidade desta Lei.
 
-**Art. 29** - A assistência financeira será dada para :
+**Art. 2º** - A assistência financeira será dada para :
 
 a) - despesas de instalação do estabelecimento;
 
@@ -29,7 +29,7 @@ b) - construção da séde própria;
 
 c) - manutenção do estabelecimento.
 
-**Art. 38** - O auxilio para instalação importará na quntia de 0 30.000,00 (trinta mil cruzeiros) e será pago a- pá a comprovação de que a Divisão do Ensino Comercial do MI nsterio da Educação e Cultura, autorizou o funcionamento do •tabelecimento, mesmo em regime experimental.
+**Art. 3º** - O auxilio para instalação importará na quntia de 0 30.000,00 (trinta mil cruzeiros) e será pago a- pá a comprovação de que a Divisão do Ensino Comercial do MI nsterio da Educação e Cultura, autorizou o funcionamento do •tabelecimento, mesmo em regime experimental.
 
 **Art. 49** - O auxílio para construção é variável e po ¡rá ser concedido pelos seguintes meios!
 
@@ -57,9 +57,9 @@ d) @ 24.000,00 (vinte e quatro mil cruzeiros) para as Escolas Comerciaia do Inte
 
 **Art. 7°** - Os benefícios desta lei serão concedidos a requerimento do diretor do estabelecimento de ensino ou da Associação nantenedora da Escola, dirigido ao Secretario de Estado da Educação e Saúde e deverá, obrigatóriamente, ser acompanhado de laudo técnico opinativo do SENAC.
 
-**Art. 89** - Será cancelado o registro do estabelecimen to que deixr de preencher os requisitos do art. 69, que suspender o sei funcionamento ou que deixar de ser fiacalizado pelo Govêro Federal.
+**Art. 8º** - Será cancelado o registro do estabelecimen to que deixr de preencher os requisitos do art. 69, que suspender o sei funcionamento ou que deixar de ser fiacalizado pelo Govêro Federal.
 
-**Art. 98** - Os auxilios concedidos em leis anteriores e que seja superiores aos concedidos na presente lei, serão mantidos.
+**Art. 9º** - Os auxilios concedidos em leis anteriores e que seja superiores aos concedidos na presente lei, serão mantidos.
 
 Art. 10! - Para fazer face às despesas decorrentes desta lei, a Secretaria de Educação e Saúde fará consignar no orçamento anual, em verba própria, a quantia necessária e cor respondente aos estabelecimentos nela registrados e maie uma quantia suficiente para o auxílio de instalação dos que entra rem em funcionamento durante o exercício.
 

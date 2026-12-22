@@ -25,7 +25,7 @@ O GOVERNADO R DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta
 
 Art. lQ - Fica o Poder Executivo autorizado a conceder a Pensão Especial, de R$ 1.000,00 (hum mil reais) mensais a Senhora MARIA AL~CIA MEIRELES MAIA, filha/depend ente do Dr. SABI- NIANO ALVES DO R!GO MAIA, ex-servidor do Departamento de Estradas de Rodagem do Estado da Paraíba - DER-PB. falecido em 12.04.1994.
 
-Art. 2Q - O benefício ora instituído será reajustado por ocasião da revisão geral dos vencimentos dos servidores estaduais, no mesmo percentual ou valor aplicado.
+Art. 2º - O benefício ora instituído será reajustado por ocasião da revisão geral dos vencimentos dos servidores estaduais, no mesmo percentual ou valor aplicado.
 
 Art. JQ - Revogam-se as disposições em c9ntrário.
 

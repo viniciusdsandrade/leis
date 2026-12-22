@@ -25,9 +25,9 @@ O GOVE RNAD OR DO ESTAD O DA PARA ÍBA: Faço saber que o Poder Legislativo decr
 
 Art. lQ - Fica reconh ecida de utilid ade públic a a Assoc iação Evang élica Benef icient e da Paraíb a - AEBP desta cidade, entida de esta com sede na lª Igreja Batis ta, centro .
 
-Art. 2Q - Esta Lei entrar á em vigor na data de sua public ação.
+Art. 2º - Esta Lei entrar á em vigor na data de sua public ação.
 
-Art. 3Q - Revog adas as dispo sições em contr ário.
+Art. 3º - Revog adas as dispo sições em contr ário.
 
 PALÃCIO DO GOVERNO DO ESTADO DA PARA!BA, em João Pesso a, 22 de setemb ro de 1993; 105Q da Procla mação da Repúb lica.
 

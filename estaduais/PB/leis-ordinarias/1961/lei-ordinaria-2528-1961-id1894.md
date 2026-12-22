@@ -21,13 +21,13 @@ LEI Nº 2.528, de 25 de Outubro de 19 61. Reconhece de utilidade pública e subv
 
 O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 12** - Fica reconhecida de utilidade pública a "Cru zada Rural Dom Bôsco de Combate ao Exôdo", de Campina Grande.
+**Art. 1º** - Fica reconhecida de utilidade pública a "Cru zada Rural Dom Bôsco de Combate ao Exôdo", de Campina Grande.
 
-**Art. 28** - ... (VETADO). (VETADO)
+**Art. 2º** - ... (VETADO). (VETADO)
 
-**Art. 32** - ...
+**Art. 3º** - ...
 
-**Art. 48** - Revogam-se as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pes - soa, de Outubro de 1961; 728 da Proclanação de Hepública.
+**Art. 4º** - Revogam-se as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pes - soa, de Outubro de 1961; 728 da Proclanação de Hepública.
 
 3/ 1o el
 

@@ -29,7 +29,7 @@ O GOVERNADOR DO ESTADO DA PARAÍBA:
 
 Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 10** A farda, uniforme, distintivo e insígnia da Polícia Militar, Polícia Civil, Corpo de Bombeiros e dos demais Órgãos de Segurança Pública do Estado da Paraíba somente poderão ser vendidos.ao próprio Órgão, a Corporação, ao Servidor ou Militar dele integrante.
+**Art. 1º** A farda, uniforme, distintivo e insígnia da Polícia Militar, Polícia Civil, Corpo de Bombeiros e dos demais Órgãos de Segurança Pública do Estado da Paraíba somente poderão ser vendidos.ao próprio Órgão, a Corporação, ao Servidor ou Militar dele integrante.
 
 **§ 10.** A venda direta dos produtos relacionados no caput deste artigo a servidor ou militar depende de autorização expressa do Orgão ou da Corporação a que pertença.
 

@@ -21,19 +21,19 @@ Decreto-Lei n. 196 de 29 de Extingue a Diretoria de Arquivo e Biblioteca Públic
 
 DECRETO :
 
-**Art. 18** - Fica extinta a Diretoria de Arquivo e Biblioteca Pública da Paraíba, e criados os Serviços do Arquivo Público e da Biblioteca Pública.
+**Art. 1º** - Fica extinta a Diretoria de Arquivo e Biblioteca Pública da Paraíba, e criados os Serviços do Arquivo Público e da Biblioteca Pública.
 
-**Art. 20** - Qa serriços mencionados no artigo anterior ficarão subordinados à Secretaria do Interior e Segurança Pública.
+**Art. 2º** - Qa serriços mencionados no artigo anterior ficarão subordinados à Secretaria do Interior e Segurança Pública.
 
 **Art. 3°** - Fica criado o cargo de Chefe de Serviço do Arqui vo, Padrão P, incluido entre os isolados de provimento efetivo, do
 
 G. P. GABINETE DO INTERVENTOR Quadro Unico do Estaao.
 
-**Art. 49** - O cargo de Diretor do Arquivo e Biblioteca Pública passará a figurar nas tabelas anexas ao decreto-lei 140 , com a denominação de Chefe do Serviço da Biblioteca.
+**Art. 4º** - O cargo de Diretor do Arquivo e Biblioteca Pública passará a figurar nas tabelas anexas ao decreto-lei 140 , com a denominação de Chefe do Serviço da Biblioteca.
 
-**Art. 59** - A lotação dos serviços criados por êste decreto-lei será constituida por funcionários do Quadro Único do Estado, requisitados pelo Secretário do Interior, mediante propos ta dos Chefes de serviço, ao D.S.P. que a encaminhará, com pare cer, ao Chefe do Poder Executivo Estadual.
+**Art. 5º** - A lotação dos serviços criados por êste decreto-lei será constituida por funcionários do Quadro Único do Estado, requisitados pelo Secretário do Interior, mediante propos ta dos Chefes de serviço, ao D.S.P. que a encaminhará, com pare cer, ao Chefe do Poder Executivo Estadual.
 
-**Art. 69** - Compete ao Serviço da Biblioteca:
+**Art. 6º** - Compete ao Serviço da Biblioteca:
 
 a) coordenar os trabalhos entre as bibliotecas estaduais e municipais;
 

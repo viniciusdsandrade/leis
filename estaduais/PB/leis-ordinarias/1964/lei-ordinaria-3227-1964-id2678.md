@@ -21,7 +21,7 @@ LEI N.° 3.227 , de 3 de dezembro de 19 64 Autoriza o Governo do Es tado a abrir
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legisiativo decreta e eu sanciono a seguinte Lei :
 
-**Art. 19** - Fica o Poder Executivo autorizado a abrir o crédi to especial de Cr$ 3.000. 000, 00 (três milhões de cruzeiros), destinado à con - cessão de auxílio nessa importância ao "Centro de Recuperação Motôra d Nor destei instituição científica, sediada na cidade do Recife, Estado de Pernam - buco, destinada a promover a reabilitação física, psicológica, vocacional e so cial do incapacitado.
+**Art. 1º** - Fica o Poder Executivo autorizado a abrir o crédi to especial de Cr$ 3.000. 000, 00 (três milhões de cruzeiros), destinado à con - cessão de auxílio nessa importância ao "Centro de Recuperação Motôra d Nor destei instituição científica, sediada na cidade do Recife, Estado de Pernam - buco, destinada a promover a reabilitação física, psicológica, vocacional e so cial do incapacitado.
 
 **Art. 2°** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 3 de 1964; ano 769 da Proclamação da República. de dezembro dill
 

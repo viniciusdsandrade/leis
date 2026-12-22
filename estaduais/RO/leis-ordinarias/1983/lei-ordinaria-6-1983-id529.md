@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 6, de 23 de novembro de 1983
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 •>»#
 
 ESTADO DE RONDÔNIA ASSEMBLÉIA LEGISLATIVA\*
@@ -23,7 +25,7 @@ Dispõe sobre a assistência aos deficientes físicos e dá outras providências
 
 0 PRESIDENTE DA ASSEMBLÉIA LEGISLATIVA DO ESTA DO DE RONDÔNIA: Paço saber que a Assembléia Legislativa do Esta do decreta e eu promulgo nos termos do parágrafo 29 do artigo 48, da Constituição Estadual, a seguinte lei:
 
-Artigo 19 - É assegurada aos deficientes físi cos a melhoria de sua condição sõcio-econômica, especialmente quanto a: 1 - educação especial gratuita, assegurada pelo Estado;
+Artigo 1º - É assegurada aos deficientes físi cos a melhoria de sua condição sõcio-econômica, especialmente quanto a: 1 - educação especial gratuita, assegurada pelo Estado;
 
 II - reabilitação e reinserção na vida econômica e social do Estado-,
 
@@ -33,7 +35,7 @@ IV - possibilidade de acesso a edifícios e logra douros públicos, devendo os C
 
 V - gratuidade nos transportes coletivos onde o Estado ou Município estiver presente como quotista ou acionis ta majoritário e nos transportes coletivos exercidos por empre sas particulares, mediante disposições inseridas no instrumento de concessão ou permissão.
 
-Artigo 29 - Esta lei entrará em vjLgor na data de sua publicação, devendo o Poder Executivo Estadual, dentro de suas atribuições, regulamentá-la, no pra^o de 120/ (cento e vinte) dias . / Artigo 39 - Revogam-se rioyó'
+Artigo 2º - Esta lei entrará em vjLgor na data de sua publicação, devendo o Poder Executivo Estadual, dentro de suas atribuições, regulamentá-la, no pra^o de 120/ (cento e vinte) dias . / Artigo 39 - Revogam-se rioyó'
 
 Assembléia Legisla novembro de 1 983.
 

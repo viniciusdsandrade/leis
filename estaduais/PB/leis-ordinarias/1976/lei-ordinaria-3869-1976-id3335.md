@@ -59,7 +59,7 @@ Lei Federal N° 4.320, de 17 de março de 1964, e 108, da Lei Estadual N° 3.654
 
 **Art. 8°** - O Poder Executivo, no interesse da Administração, poderá designar órgãos centrais para movimentar dotações atribuídas às Unidades Orçamentárias, nos termos do Artigo N° 74, da Lei Estadual N° 3.654, de 10 de fevereiro de 1971.
 
-**Art. 99** - As Despesas a conta de recursos de Outras Fontes, de Entidades da Administração Indireta e de Funda - ções instituidas pelo Poder Público serão discriminadas em seus or çamentos próprios, aprovados em conformidade com a legislação vi - gente, os quais deverão apresentar a mesma forma do Orçamento Geral do Estado.
+**Art. 9º** - As Despesas a conta de recursos de Outras Fontes, de Entidades da Administração Indireta e de Funda - ções instituidas pelo Poder Público serão discriminadas em seus or çamentos próprios, aprovados em conformidade com a legislação vi - gente, os quais deverão apresentar a mesma forma do Orçamento Geral do Estado.
 
 **Art. 10** - A Reserva de Contingência será uti lizada para reforçar, preferencialmente, dotações relativas a en - cargos com pessoal.
 

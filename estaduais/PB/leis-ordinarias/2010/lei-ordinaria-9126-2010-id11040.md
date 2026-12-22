@@ -21,9 +21,9 @@ Concede o Título de Cidadão Paraibano ao Senhor Frederico Almeida de Medeiros.
 
 o GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 10** Fica concedido o Título de Cidadão Paraibano ao Senhor Frederico Almeida de Medeiros pelos relevantes serviços prestados ao povo paraibano.
+**Art. 1º** Fica concedido o Título de Cidadão Paraibano ao Senhor Frederico Almeida de Medeiros pelos relevantes serviços prestados ao povo paraibano.
 
-**Art. 20** Esta Lei entra em vigor na data de sua publicação.
+**Art. 2º** Esta Lei entra em vigor na data de sua publicação.
 
 João Pessoa, 27 de maio
 

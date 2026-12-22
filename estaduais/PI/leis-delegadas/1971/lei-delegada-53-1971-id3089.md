@@ -15,13 +15,13 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-**Art. 10** - É fixado em mais 3 (três) o número de cargos de Procurador, do
+**Art. 1º** - É fixado em mais 3 (três) o número de cargos de Procurador, do
 
-**Art. 20** - É fixado en mais 1 (hum) o número de cargos de Técnico Auxiliar,
+**Art. 2º** - É fixado en mais 1 (hum) o número de cargos de Técnico Auxiliar,
 
-**Art. 30** - É fixado em mais 1 (hum) o número de cargos de Técnico Auxiliar,
+**Art. 3º** - É fixado em mais 1 (hum) o número de cargos de Técnico Auxiliar,
 
-**Art. 40** - Revogadas as disposições em contrário, a presente Lei-Delegada
+**Art. 4º** - Revogadas as disposições em contrário, a presente Lei-Delegada
 
 05 de 08 de 1971 de.
 
@@ -29,22 +29,22 @@ Dispõe sôbre fixação dos Quadros d Pessoal do DER-P1, Secretaria do Govêrno
 
 Usando de suas atribuições legais e com fundamento no que dispõe a Resolu ção n° 90, de 02 de setembro de 1968, revigorada pela de nº 245/70, da Asse
 
-**Art. 10** - É fixado em mais 3 (três) o número de cargos de Procurador, d
+**Art. 1º** - É fixado em mais 3 (três) o número de cargos de Procurador, d
 
-**Art. 20** - É fixado en mais 1 (hum) o número de cargos de Técnico Auxilia Grupo 2 - Nível 17, do quadro de Pessoal da Secretaria do Govêrno.
+**Art. 2º** - É fixado en mais 1 (hum) o número de cargos de Técnico Auxilia Grupo 2 - Nível 17, do quadro de Pessoal da Secretaria do Govêrno.
 
-**Art. 30** - É fixado en mais 1 (hum) o número de cargos de Técnico Auxilia
+**Art. 3º** - É fixado en mais 1 (hum) o número de cargos de Técnico Auxilia
 
-**Art. 40** - Revogadas as disposições em contrário, a presente Lei-Delegada
+**Art. 4º** - Revogadas as disposições em contrário, a presente Lei-Delegada
 
 empsina, 5 de Marco FALACIO DO GOVERNO DO ESTADO DO PIAUÍ,
 
 Eu Racha
 
-**Art. 10** - É fixado em mais 3 (três) o número de cargos de Procurador, do
+**Art. 1º** - É fixado em mais 3 (três) o número de cargos de Procurador, do
 
-**Art. 20** - É fixado en mais 1 (hum) o número de cargos de Técnico Auxiliar,
+**Art. 2º** - É fixado en mais 1 (hum) o número de cargos de Técnico Auxiliar,
 
-**Art. 30** - É fixado em mais 1 (hum) o número de cargos de Técnico Auxiliar,
+**Art. 3º** - É fixado em mais 1 (hum) o número de cargos de Técnico Auxiliar,
 
-**Art. 40** - Revogadas as disposições em contrário, a presente Lei-Delegada
+**Art. 4º** - Revogadas as disposições em contrário, a presente Lei-Delegada

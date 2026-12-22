@@ -25,9 +25,9 @@ O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta 
 
 Art. lQ - Fica denominada de Monsenhor Manoel Vieira a Escola Estadual de lQ e 2Q Graus Pedro Aleixo, localizad a na cidade de Patos, neste Estado.
 
-Art. 2Q - Esta lei entra em vigor na data de sua publicação.
+Art. 2º - Esta lei entra em vigor na data de sua publicação.
 
-Art. 3Q- Revogam-se as disposições em contrário.
+Art. 3º- Revogam-se as disposições em contrário.
 
 PALÃCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa 10 de maio de 1995; 107Q da Proclamação da República.
 

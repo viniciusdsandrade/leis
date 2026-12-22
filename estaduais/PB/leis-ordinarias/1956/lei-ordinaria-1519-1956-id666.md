@@ -21,10 +21,10 @@ LEI N. 1.519, de 5 Abre crédito especial para o fim que especifica.
 
 O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 19** - Fica o Govêrno do Estado autorizado a mandar proceder à reconstrução da estrada que faz a ligação do vale do Fervedouro com a estrada de Natuba, no município de Umbuzeiro e o estudo e retificação no traçado das serras denomi nadas Barra e Bernarda, no município de Aroeiras e Gangorra, no municipio de Campina Grande.
+**Art. 1º** - Fica o Govêrno do Estado autorizado a mandar proceder à reconstrução da estrada que faz a ligação do vale do Fervedouro com a estrada de Natuba, no município de Umbuzeiro e o estudo e retificação no traçado das serras denomi nadas Barra e Bernarda, no município de Aroeiras e Gangorra, no municipio de Campina Grande.
 
 Art. 2" - Fica autorizado o Poder Executivo a abrir o crédito especial de @ 500.000,00 (quinhentos mil cruze1- ros), para dar execução ao artigo anterior.
 
-**Art. 30** - Esta Lel entrara em vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, João Pessoa, 5 de setembro de 1956, 680 da Proclamação da Repú - Haria ditring blica•
+**Art. 3º** - Esta Lel entrara em vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, João Pessoa, 5 de setembro de 1956, 680 da Proclamação da Repú - Haria ditring blica•
 
 PUBLICADA NO DIARIO OFICIAL DE 13-9-1956. GABINETE CIVIL, 14-9-1956. SECRETARIO DO COVERANO (Joacil de

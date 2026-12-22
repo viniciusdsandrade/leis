@@ -23,9 +23,9 @@ Autoriza a criar uma Escola Estadual de 19 Grau e dá outras providências .
 
 O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei;
 
-**Art. 19** Fica o Poder Executivo autorizado a criar uma Es cola Estadual de 19 Grau na Vila de Curral de Cima, no Municipio de Mamangu~ pe.
+**Art. 1º** Fica o Poder Executivo autorizado a criar uma Es cola Estadual de 19 Grau na Vila de Curral de Cima, no Municipio de Mamangu~ pe.
 
-**Art. 29** - Esta Lei entra em vigor na data de sua publica - çáo, revogadas as disposições em contrário.
+**Art. 2º** - Esta Lei entra em vigor na data de sua publica - çáo, revogadas as disposições em contrário.
 
 PALÂCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 24 de maio de 1989; 1019 da Proclamação da República.
 

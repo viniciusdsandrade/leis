@@ -29,7 +29,7 @@ O Presidente da Assembléia faz saber que o Poder Le gioletivo do Estado decreta
 
 **Art. 1º** - Fico o Govêrno do Estado autorizado a ele var de 0$ 100,00 (cem cruzeiros) pare 0$ 200,00 (duzertos cruzeiros), a pensão anteriorminte concedida pelo Estado da Paraíba a Severina Da másio de Silva, viuva do soldado da Polícia Militar Luiz Damásio da silva.
 
-**Art. 28** - Para atender ao aumento da despesa decorrente desta Lei, no presente exercício, fica o Poder Executivo autori zado a abrir o crédito especial que se fizer recessário.
+**Art. 2º** - Para atender ao aumento da despesa decorrente desta Lei, no presente exercício, fica o Poder Executivo autori zado a abrir o crédito especial que se fizer recessário.
 
 **Art. 3º** - A presente Lei entrará em vigor na data de sua publicação, revogadas as disposições en contrário. Paço de Assembléia Legisletiva do Estado da Paraí - be, 10 de Dezembro de 1952. Ivan Bichara Sobreira PRESIDENTE Tertuliano Corrês da Costa Brito 12 SECRETARIO Fernando Paulo Carrilho Milanês 2° SECRETARIO (Publicada no "Diário Oficial" de 23.12.52). 18 19 1 19 1 0 0 1 0 01 09 11 99 89
 

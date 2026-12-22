@@ -29,7 +29,7 @@ O GOVERNADOR DO ESTADO DA PARAÍBA:
 
 Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 10** Fica criado o Programa de Combate e Prevenção ao Câncer de Pele junto aos pescadores, nas comunidades paraibanas, onde h!\ia a pesca profissional.
+**Art. 1º** Fica criado o Programa de Combate e Prevenção ao Câncer de Pele junto aos pescadores, nas comunidades paraibanas, onde h!\ia a pesca profissional.
 
 **Art. 2°** O Programa de Combate e Prevenção ao Câncer de Pele de que trata o artigo anterior, serâ regulamentado e executado pelo Poder Executivo, através da Secretaria de Estado da Saúde em convênio com os municípios.
 

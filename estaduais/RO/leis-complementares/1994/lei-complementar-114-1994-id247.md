@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 114, de 30 de maio de 1994
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 r- GOVERNO DO ESTADO DE RONDÔNIA Gabinete do Governador
 
 LEI COMPLEMENTAR NQ 114 , DE 30 DE MAIO DE 1994.
@@ -23,7 +25,7 @@ reitos da Criança e do Adolescen te-FUNEDCA, e dá outras providên cias.
 
 0 GOVERNADOR DO ESTADO DE RONDÔNIA,faço saber que a Assembléia Legislativa decreta e eu sanciono a se guinte Lei Complementar:
 
-**Art. 19** - Fica instituído o Fundo Esta
+**Art. 1º** - Fica instituído o Fundo Esta
 
 dual dos Direitos da Criança e do Adolescente-FUNEDCA, nos ter mos da Lei Federal nQ 4.320, de 17 de março de 1964, Lei Fe deral nQ 8.069, de 13 de julho de 1991 e da Lei Estadual nQ 355, de 27 de dezembro de 1991, vinculado à Casa Civil tendo por objetivo administrar e obter recursos financeiros destina dos ao desenvolvimento de ações de atendimento â criança e ao adolescente executados pelos órgãos governamentais e não gover namentais.
 
@@ -35,9 +37,9 @@ dual dos Direitos da Criança e do Adolescente-FUNEDCA, nos ter mos da Lei Feder
 
 te a autorização para a aplicação de recursos do Fundo.
 
-Art. 2Q - 0 Fundo ficará subordinado operacionalmente â Casa Civil, para execução das atividades de ornamento e contabilidade dos recursos do mesmo.
+Art. 2º - 0 Fundo ficará subordinado operacionalmente â Casa Civil, para execução das atividades de ornamento e contabilidade dos recursos do mesmo.
 
-Art. 3Q - São receitas do Fundo:
+Art. 3º - São receitas do Fundo:
 
 1 - dotações consignadas anualmente no orçamento estadual, nunca inferior a 01% (um por cento), e as
 

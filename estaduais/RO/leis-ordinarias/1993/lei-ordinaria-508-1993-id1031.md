@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 508, de 24 de agosto de 1993
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 «%• w^it
 
 LEI NQ 508 DE 24 DE AGOSTO DE 1993
@@ -29,7 +31,7 @@ CAPÍTULO
 
 DAS DISPOSIÇÕES PRELIMINARES
 
-Art. 1Q - Esta Lei dispõe sobre os regjL mes penitenciários do Estado, de acordo com a Lei Federal nQ 7.210, de 11 de julho de 1984.
+Art. 1º - Esta Lei dispõe sobre os regjL mes penitenciários do Estado, de acordo com a Lei Federal nQ 7.210, de 11 de julho de 1984.
 
 **Art. 2°** - Os regimes penitenciários pre vistos nesta Lei, respeitam a dignidade da pessoa humana do con denado, do internado e do preso provisório, cujos direitos perma necem íntegros, exceto os atingidos pela lei, pela setença ou dis ciplina.
 
@@ -43,7 +45,7 @@ pWicado no üTêrlo Oflc\*»!
 
 DO REGIME FECHADO
 
-Art. 4Q - No regime fechado, a pena será cumprida em estabelecimento de segurança máxima ou média.
+Art. 4º - No regime fechado, a pena será cumprida em estabelecimento de segurança máxima ou média.
 
 **§ 1°** - Cumprirá pena em regime fechado, o condenado com pena superior a 08 (oito) anos.
 
@@ -57,7 +59,7 @@ Art. 4Q - No regime fechado, a pena será cumprida em estabelecimento de seguran
 
 **§ 69** - o trabalho do condenado será co mum dentro do estabelecimento.
 
-**Art. 59** - É permitido o trabalho exter no, sob vigilância, segundo as aptidões ou as ocupações anterio res do condenado, desde que haja compatibilidade com os objetivos da pena, em serviços ou obras públicas realizadas por órgãos da administração direta ou indireta, ou atividades privadas.
+**Art. 5º** - É permitido o trabalho exter no, sob vigilância, segundo as aptidões ou as ocupações anterio res do condenado, desde que haja compatibilidade com os objetivos da pena, em serviços ou obras públicas realizadas por órgãos da administração direta ou indireta, ou atividades privadas.
 
 03.
 

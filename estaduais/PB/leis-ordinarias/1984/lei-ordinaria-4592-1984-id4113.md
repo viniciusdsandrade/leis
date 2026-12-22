@@ -21,8 +21,8 @@ LEI N.° 4.592 junho Reconhece de utilidade pública a SOCIEDADE DE ASSISTEN CIA
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 18** -Fica reconhecida de utilidade pública a SOCIEDADE DE ASSISTENCIA A EDUCAÇÃO, SAÚDE E IMIGRANTE, (SAESI), com fôro na cidade de Cajaceiras-Pb.
+**Art. 1º** -Fica reconhecida de utilidade pública a SOCIEDADE DE ASSISTENCIA A EDUCAÇÃO, SAÚDE E IMIGRANTE, (SAESI), com fôro na cidade de Cajaceiras-Pb.
 
-**Art. 29** -Esta Lei entrará em vigor na data de sua pu blicação, revogadas as disposições em contrário. PAÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 27 de junho de 1984; 969 da Proclamação da República. JOSE ARLOS DA SOYERNADOR EM EXERCICIC Luiz Silvio Ramalho Secretário do Interior e Justiça
+**Art. 2º** -Esta Lei entrará em vigor na data de sua pu blicação, revogadas as disposições em contrário. PAÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 27 de junho de 1984; 969 da Proclamação da República. JOSE ARLOS DA SOYERNADOR EM EXERCICIC Luiz Silvio Ramalho Secretário do Interior e Justiça
 
 DATA Em 22 / fisha / 1984

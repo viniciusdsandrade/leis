@@ -25,6 +25,6 @@ Art. 1ª - Fica autorizado o Govêrno do Estado a conceder um auxílio até a im
 
 **Art. 2º** - Para fazer face às despesas decorrentes da presente Lei, ficará o Chefe do Executivo, autorizado a abrir o respectivo crédito especial.
 
-**Art. 38** - Esta Lei entrará em vigor, na data de sua públicaçao, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Faraíba, em João Pes goa, 24 de outubro de 1961; 728 da Proclamação de República. розденя
+**Art. 3º** - Esta Lei entrará em vigor, na data de sua públicaçao, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Faraíba, em João Pes goa, 24 de outubro de 1961; 728 da Proclamação de República. розденя
 
 28 10 ex

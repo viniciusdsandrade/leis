@@ -25,7 +25,7 @@ O Governador do Estado da Paraíba; Faço saber que o Poder Legislativo decreta 
 
 **Art. 1º** - Fica revogada a Tabela anexa à Lei nº 890, de 3 de março de 1953, que fixa os proventos da aposenta doria dos serventuarios da Justiça.
 
-**Art. 28** - Os proventos da aposentadoria dos referidos serventuários, serão os constantes da Tabela inclusa.
+**Art. 2º** - Os proventos da aposentadoria dos referidos serventuários, serão os constantes da Tabela inclusa.
 
 **Art. 3º** - Esta Lei entrará em vigor a partir de sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 5 de abr1l de 1954; 660 da Proclamação da República. pois tumula de ling Cazia, heare fora
 

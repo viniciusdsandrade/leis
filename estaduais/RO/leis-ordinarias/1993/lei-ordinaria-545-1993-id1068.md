@@ -23,7 +23,7 @@ O GOVERNADOR DO ESTADO DE RONDÔNIA, faço saber que a Assembléia Legislativa d
 
 **Art. 1º** - É o Poder Executivo autorizado a contratar, nos termos do Art. 37, inciso IX, da Constituição Federal, para atender necessidade inadiável e temporária de ex cepcional interesse público, os empregados celetistas relaciona dos no Anexo Único desta Lei.
 
-**Art. 29** - A contratação a que se refere esta Lei só será permitida para as localidades onde não houver candidatos aprovados e classificados em concursos públicos es pecíficos, realizados nos 02 (dois) últimos anos.
+**Art. 2º** - A contratação a que se refere esta Lei só será permitida para as localidades onde não houver candidatos aprovados e classificados em concursos públicos es pecíficos, realizados nos 02 (dois) últimos anos.
 
 **Art. 3º** - A contratação deverá ter pu blicidade, constante de, no mínimo, as condições, o local e o pe ríodo do contrato, que não excederá a data de 31 de dezembro de 1994, proibida sua renovação.
 
@@ -37,9 +37,9 @@ O GOVERNADOR DO ESTADO DE RONDÔNIA, faço saber que a Assembléia Legislativa d
 
 02. Gabinete do Governador
 
-**Art. 60** - É vedado o desvio de função, inclusive a sua movimentação.
+**Art. 6º** - É vedado o desvio de função, inclusive a sua movimentação.
 
-**Art. 79** - O Poder Executivo abrirá con curso público de provas ou de provas e títulos para suprir as contratações autorizadas nesta Lei.
+**Art. 7º** - O Poder Executivo abrirá con curso público de provas ou de provas e títulos para suprir as contratações autorizadas nesta Lei.
 
 **Parágrafo único** - Os empregados contra tados nos termos desta Lei serão inscritos, obrigatoriamente, nos concursos públicos que o Executivo vier a realizar.
 

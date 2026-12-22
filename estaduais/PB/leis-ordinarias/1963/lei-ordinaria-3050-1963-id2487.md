@@ -21,11 +21,11 @@ LEI N.° 3.050 DE DE 1963 17 DE JUNHO Cria o municipio de Desterro de Malta o d�
 
 O Presidente da Assembléia faz saber que o Poder Legislativo do Estado decreta e promulga a seguinte Lei:
 
-**Art. 19** - Fica orlado o diatrito de Desterro de Malta, tenio por sóde o povoado de Desterro, que pasmará à categoria de Vila.
+**Art. 1º** - Fica orlado o diatrito de Desterro de Malta, tenio por sóde o povoado de Desterro, que pasmará à categoria de Vila.
 
 **Parágrafo único** - O dietrito de Desterro de Malta, ora orlado, terá os seguintes limitees do Forto, com o distrito de Paulente, do muniolplo de Pombal; do Poente, com o município de Pombal; Ao Sul, con o distrito de Condado, até à Pazend a 9. Francisco, partindo da mesma, pela Parenda Castelo e em 11 nha reta até o munioípio de Patos; do Nascente, com o município de Patom.
 
-**Art. 28** - Pica criado o mimicípio do Deterro de Malta, tendo por séde a vila do nesmo none, que passará è og tegoria de cidade.
+**Art. 2º** - Pica criado o mimicípio do Deterro de Malta, tendo por séde a vila do nesmo none, que passará è og tegoria de cidade.
 
 **Parágrafo único** - O município de Desterro de Malta, terá os limites do distrito dêste nome, criado na presente lei.
 
@@ -33,7 +33,7 @@ O Presidente da Assembléia faz saber que o Poder Legislativo do Estado decreta 
 
 Art. 3e - Enquanto não se verificaren as eleições para Frofeito, Plos-Prefeito e Vereadoros, o Poder Exooutiv• do novo município será exereido por un Prefeito nomeado pelo governador do fetudo, o qual, além das atribuições previates em 1e1, olaborará o orçamento e expelirá Deeretos-Loie nad- referendum" da Camara Humieipal.
 
-**Art. 48** - de eleições para Profeito, Tlo0-Pretal- to e Vereadores roalizar-se-ão en dete designada polo Iriba - nal Regional Eleitoral, de soôrdo com a legiolação em vigomi Parágrato únloo - Será de soto (7) o minero de Ve readores à Cânara Munialpal do municipio era oriado.
+**Art. 4º** - de eleições para Profeito, Tlo0-Pretal- to e Vereadores roalizar-se-ão en dete designada polo Iriba - nal Regional Eleitoral, de soôrdo com a legiolação em vigomi Parágrato únloo - Será de soto (7) o minero de Ve readores à Cânara Munialpal do municipio era oriado.
 
 **Art. 5°** - Pies extinto o Subeonisseriado de Polícia do extinto distrito de Desterro e oriado em seu lugar, • Comisoariado de Políoia do munieípio ora oriado.
 

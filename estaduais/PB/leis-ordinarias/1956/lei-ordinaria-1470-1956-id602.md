@@ -21,8 +21,8 @@ LEI N. 1.470, de 11 de abr11 Reconhece de ut1lidade pú blica a Maternidade e Ca
 
 O Governador do Estado da Paralba: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 18** - Fica reconhecida de utilidade públi ca a Maternidade e Casa de Saúde "Nosse Senhora de Fátima", da cidade de Araruna.
+**Art. 1º** - Fica reconhecida de utilidade públi ca a Maternidade e Casa de Saúde "Nosse Senhora de Fátima", da cidade de Araruna.
 
-**Art. 29** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 11 de abril de 1956, 680 da Proclamação da Repúbl1 ca • Faria Airies регіденав
+**Art. 2º** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 11 de abril de 1956, 680 da Proclamação da Repúbl1 ca • Faria Airies регіденав
 
 PUBLICADA NO DIARIO OFICIAL DE ABRIL CORRENTE GABINETE CIVIL DO GOVERNADOR, 17-ABRIL-1956, SECRETARIO DO GOVERNO

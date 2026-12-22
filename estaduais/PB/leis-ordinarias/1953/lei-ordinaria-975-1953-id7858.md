@@ -21,9 +21,9 @@ LEI N. 975, de 2 de dezembro de 1953 Dispõe sôbre a cobranca do imposto de exp
 
 O Governador do Estado da Paralba, Faço saber que o Poder Legislativa decreta e eu sanciono a Se - guinto Lei:
 
-**Art. 18** - A cobranca do Imposto de exportação ras sa a ser feita de acôrdo com o valor oficial das mercadorias, fixado mediante pauta organizada pola Secretaria das Finanças, pa ra vigorar por ura quinzena.
+**Art. 1º** - A cobranca do Imposto de exportação ras sa a ser feita de acôrdo com o valor oficial das mercadorias, fixado mediante pauta organizada pola Secretaria das Finanças, pa ra vigorar por ura quinzena.
 
-**Art. 28** - A comissão de fixação da pauta será con posta de um represontente da Associação Comercial de João Pessoa, do Diretor da Recebedoria e do Diretor Geral do Departamento da Fazenda, sob a presidência do Secretário das Finanças.
+**Art. 2º** - A comissão de fixação da pauta será con posta de um represontente da Associação Comercial de João Pessoa, do Diretor da Recebedoria e do Diretor Geral do Departamento da Fazenda, sob a presidência do Secretário das Finanças.
 
 **§ 18** - Na última semana de cada quinzena, as Recebedorias remeterão à Comissão de pauta os prêços vigorantes nos mercados, para cálculo da média a ser aplicada, de modo a aproxi mar o mais possível o valor oficial ao valor comercial das merca dorias.
 
@@ -37,4 +37,4 @@ Publicada no DIÁRIO OFICIAL desta data. SECRETARIA DO GOVERNO, 5-Dezembro-1953 
 
 qualquer mercadoria que não constar da pauta, o imposto será co brado pelo cotação da praça, verificada pela repartição arrecada dora, e comunicado o fato à comissão de pauta para a inclusão do artiro•
 
-**Art. 42** - A presente Lei revoga todos os dispositivos concernentes à disciplina da fixação do valor oficial dos gêneros de exportação e organização da respectiva pauta, bem assim a lei n° 715, de 4 de janeiro de 1952. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 2 de dezembro de 1953; 652 da Proclamação da República. bas Aluna de de hinos
+**Art. 4º** - A presente Lei revoga todos os dispositivos concernentes à disciplina da fixação do valor oficial dos gêneros de exportação e organização da respectiva pauta, bem assim a lei n° 715, de 4 de janeiro de 1952. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 2 de dezembro de 1953; 652 da Proclamação da República. bas Aluna de de hinos

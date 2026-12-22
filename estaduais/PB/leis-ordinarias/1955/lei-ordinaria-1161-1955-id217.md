@@ -21,9 +21,9 @@ LEI N. 1.161, de 16 de de 19 55 março Reconhece de ut1lidade pú blica e subven
 
 O Governador do Estado da Paraíba; Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 10** - Fica reconhecido de utilidade públi ca ...(VETADO), o Ginásio "'Solon de Lucena", sediado nesta Capi - tal.
+**Art. 1º** - Fica reconhecido de utilidade públi ca ...(VETADO), o Ginásio "'Solon de Lucena", sediado nesta Capi - tal.
 
-**Art. 28** - VETADO.
+**Art. 2º** - VETADO.
 
 Art. 3ª - Revogadas as disposições em contrá rio, esta Lei entrará en vigor na data de sua publicação.
 

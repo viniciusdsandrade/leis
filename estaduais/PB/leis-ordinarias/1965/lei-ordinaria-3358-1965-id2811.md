@@ -25,9 +25,9 @@ O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e
 
 #### CAPÍTULO I
 
-**Art. 19** - As custas e emolumentos pelos atos forenses, pe la expedição e preparo dos feitos judiciais, como pelos atos notariais e extra - -judiciais, serao cobrados de acôrdo com êste Regimento e tabelas anexas.
+**Art. 1º** - As custas e emolumentos pelos atos forenses, pe la expedição e preparo dos feitos judiciais, como pelos atos notariais e extra - -judiciais, serao cobrados de acôrdo com êste Regimento e tabelas anexas.
 
-**Art. 29** - Considerar-se-ao gratuitos os atos previstos em lei ou decorrentes do estilo de cada fôro, não taxados nas tabelas juntas.
+**Art. 2º** - Considerar-se-ao gratuitos os atos previstos em lei ou decorrentes do estilo de cada fôro, não taxados nas tabelas juntas.
 
 Art. 3? - Ressalvado o dispôsto nos $ $ 1? e 2º, do art. 14, bem assim no art. 20 e seus parágrafos, déste Regimento, não constitui obriga ção dos Tabeliães e Escrivães efetuar o recolhimento de tributos relativos a a tos que praticarem, nem diligências, registros ou extrações de certidaes fora dos respectivos Cartórios.
 
@@ -37,23 +37,23 @@ Art. 3? - Ressalvado o dispôsto nos $ $ 1? e 2º, do art. 14, bem assim no art.
 
 #### CAPÍTULO II Da contagem das custas
 
-**Art. 49** - Na conta dos autos serão incluidos, além das custas as despesas de condução, publicação de editais e avisos, de documentos, selos de petições e fôlhas, despesas com serviço postal e telegráfico ou telefônico, ta xas judiciárias, papel, bem como outras quaisquer despesas processuais.
+**Art. 4º** - Na conta dos autos serão incluidos, além das custas as despesas de condução, publicação de editais e avisos, de documentos, selos de petições e fôlhas, despesas com serviço postal e telegráfico ou telefônico, ta xas judiciárias, papel, bem como outras quaisquer despesas processuais.
 
 **Art. 5º** - Contar-se-ão ainda como custas, as despesas com a guarda e conservaçao dos bens depositados, despesas com arrolamento e remoção nas ações de despejo, reintegração de posse, nunciação de obra nova e ações demolitórias.
 
-**Art. 69** - Para os atos que se houverem de praticar fora de Cartório ou Auditório, a parte que tiver requerido ou promovido a diligên - cia, fornecerá a condução aos Juizes, Promotores e demais Serventuários da Justiça.
+**Art. 6º** - Para os atos que se houverem de praticar fora de Cartório ou Auditório, a parte que tiver requerido ou promovido a diligên - cia, fornecerá a condução aos Juizes, Promotores e demais Serventuários da Justiça.
 
 **§ 19** - Quando a parte não fornecer a cundução, cobrar-se -á a respectiva despesa, cujo recibo sera anexado aos autos. 8 2º - Se a diligência se realizar fora da sede da Comarca e se prolongar por mais de um dia, serão também pagas, desde que devidamen te comprovadas, as despesas de estada das pessoas integrantes do Juizo, que de la participarem.
 
 **§ 3º** - Quando não couber à parte fornecer a condução, o Juiz ou o membro do Ministérjo Público poderá requisita-la às autoridades lo - cais.
 
-**Art. 79** - Quando se efetuar no mesmo lugar, seguidamen-
+**Art. 7º** - Quando se efetuar no mesmo lugar, seguidamen-
 
 - 3 - te, mais de um ato ou diligência, relativo a feitos diversos, as despesas d e condução e estada das pessoas integrantes do Juizo, devidas pelos mesmos feitos, serão divididas em partes iguais.
 
-**Art. 89** - A conta das custas será feita na ação, de acôrdo com as tabelas da presente Lei.
+**Art. 8º** - A conta das custas será feita na ação, de acôrdo com as tabelas da presente Lei.
 
-**Art. 99** - As despesas de condução dos Oficiais de Justiça, dos peritos ou outros Serventuários, quando devidas, serao cobradas de confor midade com a distância a ser percorrida, levando-se em conta o custo do trans porte adequado à prática do ato.
+**Art. 9º** - As despesas de condução dos Oficiais de Justiça, dos peritos ou outros Serventuários, quando devidas, serao cobradas de confor midade com a distância a ser percorrida, levando-se em conta o custo do trans porte adequado à prática do ato.
 
 **Art. 10** - Nas certidões, alvarás, ofícios, cartas de sen - tenças e outras peças extraidas dos autos, livros ou documentos, em que a s custas e emolumentos são contados por fôlha, ou página, a primeira página deverá conter quinze (15) linhas e as páginas seguintes vinte e cinco (25) linhas.
 

@@ -23,9 +23,9 @@ LEI N° 428 DE 21 DE JULHO DE Dispõe sobre o Sistema Estadual de Inspeção, Fi
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA, fa ço saber que a Assembléia Legislativa decreta e eu sanciono seguinte Lei:
 
-**Art. 19** - Esta Lei dispõe sobre a execu ção da inspeção, da fiscalização e da defesa sanitária dos pro dutos de origem animal e vegetal no Estado de Rondônia que se destinam ao consumo, nos limites de sua área geográfica, em con sônancia com o disposto nas Leis nºs 1.283, de 18 de dezembro de 1950 e 7.889, de 23 de novembro de 1989.
+**Art. 1º** - Esta Lei dispõe sobre a execu ção da inspeção, da fiscalização e da defesa sanitária dos pro dutos de origem animal e vegetal no Estado de Rondônia que se destinam ao consumo, nos limites de sua área geográfica, em con sônancia com o disposto nas Leis nºs 1.283, de 18 de dezembro de 1950 e 7.889, de 23 de novembro de 1989.
 
-**Art. 29** - Cabe à Secretaria de Estado da Agricultura, Indústria e Comércio, através do Sistema Esta dual de Inspeção, Fiscalização e Defesa Sanitária Animal e Ve getal, como seu órgão executor, dar cumprimento às normas esta belecidas na presente Lei, bem como expedir Certificado de Ins peção Estadual (C.I.E.).
+**Art. 2º** - Cabe à Secretaria de Estado da Agricultura, Indústria e Comércio, através do Sistema Esta dual de Inspeção, Fiscalização e Defesa Sanitária Animal e Ve getal, como seu órgão executor, dar cumprimento às normas esta belecidas na presente Lei, bem como expedir Certificado de Ins peção Estadual (C.I.E.).
 
 **Art. 3º** - A atuação do Sistema Estadual de Inspeção, Fiscalização e Defesa Sanitária Animal e Vegetal é exclusiva nesse setor, implicando na proibição de duplicida de de ações por outros órgãos do Governo do Estado de Rondônia, nos estabelecimentos industriais e propriedades agrícolas, ar mazéns, entrepostos de produtos de origem animal e vegetal, pa ra a mesma finalidade, ressalvada a competência dos órgãos in cumbidos das atividades de saúde pública.
 
@@ -37,7 +37,7 @@ Oficiat n° 2579 do dịa 22 / 07 182 Diário Pubicado no
 
 02. e sanitário dos produtos de origem animal e vegetal preparados, transformados, manipulados, recebidos, acondicionados, deposi tados ou em trânsito.
 
-**Art. 69** - A inspeção, a fiscalização e a defesa sanitária animal e vegetal serão exercidas em regime integral, independentemente de horário convencional do traba lho, estando as suas atividades dirigidas a:
+**Art. 6º** - A inspeção, a fiscalização e a defesa sanitária animal e vegetal serão exercidas em regime integral, independentemente de horário convencional do traba lho, estando as suas atividades dirigidas a:
 
 I - propriedades rurais ou fontes produ toras, e no trânsito de produtos de origem animal e vegetal, destinados à industrialização ou ao consumo, observando-se , quando for o caso, as exigências da Lei no 80, de 18 de dezem bro de 1985, e do Decreto nº 3539, de 03 de dezembro de 1987, ambos do Estado de Rondônia;
 
@@ -69,9 +69,9 @@ VI - ovos e seus derivados;
 
 VII - mel de abelhas, cera e seus deriva dos .
 
-**Art. 89** - Os laboratórios oficiais, quan do solicitados, darão apoio técnico à leitura da análise refe rente aos produtos de origem animal e vegetal.
+**Art. 8º** - Os laboratórios oficiais, quan do solicitados, darão apoio técnico à leitura da análise refe rente aos produtos de origem animal e vegetal.
 
-**Art. 99** - As autoridades de saúde públi ca no exercício do poder de polícia, comunicarão ao Sistema Es tadual de Inspeção, Fiscalização e Defesa Sanitária Animal e Ve getal os resultados das análises sanitárias que realizarem nos produtos de origem animal e vegetal, apreendidos ou inutiliza dos nas diligências e seus encargos.
+**Art. 9º** - As autoridades de saúde públi ca no exercício do poder de polícia, comunicarão ao Sistema Es tadual de Inspeção, Fiscalização e Defesa Sanitária Animal e Ve getal os resultados das análises sanitárias que realizarem nos produtos de origem animal e vegetal, apreendidos ou inutiliza dos nas diligências e seus encargos.
 
 **Art. 10** - A fiscalização e a inspeção de que trata esta Lei serão exercidas em caráter permanente, de acordo com o interesse público.
 

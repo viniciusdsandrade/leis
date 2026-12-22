@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 646, de 27 de dezembro de 1995
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 GOVERNO DO ESTADO DE RONDÔNIA
 
 LEI N° 646 , DE 27 DE DEZEMBRO DE 1995
@@ -21,15 +23,15 @@ Autoriza o Poder Executivo a prorrogar o prazo dos contratos celebrados por for�
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA, faço saber que a Assembléia Legislativa decreta e eu sanciono a se guinte Lei:
 
-Art. 1Q - Fica o Poder Executivo autoriza
+Art. 1º - Fica o Poder Executivo autoriza
 
 do a prorrogar por prazo determinado, os contratos de trabalho celebrados por força das Leis nQs 605, de 02 de maio de 1995 e 617, de 08 de agosto de 1995.
 
 **Parágrafo único** - A prorrogação de que tra ta este artigo terá duração de um ano, a contar de 01 de janejl ro de 1996.
 
-Art. 2Q - As despesas decorrentes da execu ção desta Lei, correrão a conta da verba orçamentária própria da Secretaria de Estado da Educação - SEDUC e da Secretaria de Estado da Saúde - SESAU, suplementadas se necessário.
+Art. 2º - As despesas decorrentes da execu ção desta Lei, correrão a conta da verba orçamentária própria da Secretaria de Estado da Educação - SEDUC e da Secretaria de Estado da Saúde - SESAU, suplementadas se necessário.
 
-Art. 3Q - Esta Lei entra em vigor na data de sua publicação
+Art. 3º - Esta Lei entra em vigor na data de sua publicação
 
 **Art. 4°** - Revogam-se as disposições em con trário.
 

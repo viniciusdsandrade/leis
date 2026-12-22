@@ -23,11 +23,11 @@ Reconhece de utilidade pública e dá outras providências.
 
 O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanc10no a seguinte Lei:
 
-**Art. 10** - Fica reconhecida de utilidade pública a ASSOCIAÇÃO COMUNITÃRIA DOS MORADORES DE MANGABEIRA VI, com sede e foro na cidade de João Pessoa, neste Estado.
+**Art. 1º** - Fica reconhecida de utilidade pública a ASSOCIAÇÃO COMUNITÃRIA DOS MORADORES DE MANGABEIRA VI, com sede e foro na cidade de João Pessoa, neste Estado.
 
-**Art. 20** - Esta Lei entra em vigor na data de sua publicação.
+**Art. 2º** - Esta Lei entra em vigor na data de sua publicação.
 
-**Art. 30** - Revogam-se as disposições em contrário.
+**Art. 3º** - Revogam-se as disposições em contrário.
 
 PALÃCIO DO GOVERNO DO ESTADO DA PARA1BA, em João Pessoa, 18 de novembro de 1991; 1030 da Proclamação da República.
 

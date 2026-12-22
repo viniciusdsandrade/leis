@@ -23,6 +23,6 @@ O Governador do Estado da Paralba, Faço saber que o Poder Legislativo decreta e
 
 **Art. 1°** - Fica concedida a Tereza de Souza Almeida, viúva do Capitão da Polícia M1l1tar do Estado, Heráclito Augusto de Almeida, uma pensão mensal de duzentos cruzeiros (@$ 200,00 ).
 
-**Art. 22** - A presente Lei entrará em vigôr a partir de lº de Janeiro de 1952, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraiba, em João Pessoa, 20 de setembro de 1951; 632 da Proclamação da República.
+**Art. 2º** - A presente Lei entrará em vigôr a partir de lº de Janeiro de 1952, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraiba, em João Pessoa, 20 de setembro de 1951; 632 da Proclamação da República.
 
 Publicada no DIÁRIO OFICIAL de 23 do corrente. SECRETARIA DO GOVERNO, 24-Setembro-1951

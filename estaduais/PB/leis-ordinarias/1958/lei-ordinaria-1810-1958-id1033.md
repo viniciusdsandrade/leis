@@ -17,6 +17,6 @@ baixado_em: 2026-10-13
 
 360 NO 1.C. # 'ditem ESTADO DA PARAÍBA ASSEMBLEIA LEGISLATIVA João Pessoa, Ph IEI U0 1.810, DE 3. DE JANEBRO DE 1950. Inclui dispositivo na Lai no 952, de 5 de Novembro de 1953 tatuto dos Funcionarios Publicos Civis do Estado). O Presidento da Assembléia faz saber que o Poder Legisla tivo do istado decreta e promulga a seguinte lei:
 
-**Art. 18** - Fica o art. 205, du Ie1 n$ 952, de 5 de Novem- uro de 1953, acresoldo do seguinte itan: "IV - Quando acometido de surdes incuravel nos casos en que a audição pela natureza especial do sex viço, é indispensável ao azercício da função."
+**Art. 1º** - Fica o art. 205, du Ie1 n$ 952, de 5 de Novem- uro de 1953, acresoldo do seguinte itan: "IV - Quando acometido de surdes incuravel nos casos en que a audição pela natureza especial do sex viço, é indispensável ao azercício da função."
 
-**Art. 28** - Esta Ici entrara en vigor na data de sua publi cação, revogadas as disposiçõos em contrásio. Paço da Assembléia Legislativa do Estado da Paraiba, 3. de Jane 1ro de 1958. Rama taman de hong PRESIDENTE 18 SECRETÁRIO E dunikuras l 28 SECRETÁRIO
+**Art. 2º** - Esta Ici entrara en vigor na data de sua publi cação, revogadas as disposiçõos em contrásio. Paço da Assembléia Legislativa do Estado da Paraiba, 3. de Jane 1ro de 1958. Rama taman de hong PRESIDENTE 18 SECRETÁRIO E dunikuras l 28 SECRETÁRIO

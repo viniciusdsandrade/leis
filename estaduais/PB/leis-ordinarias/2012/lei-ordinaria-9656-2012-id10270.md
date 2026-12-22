@@ -93,13 +93,13 @@ d) 1 (um) pela Seccional Paraíba da Ordem dos Advogados do Brasil.
 
 **Art. 4°** Incumbe à Secretaria de Governo do Estado da Paraíba prestar apoio administrativo ao Conselho Consultivo do Estado da Paraíba, cabendo ao Chefe da Casa Civil secretariar-lhe as atividades.
 
-**Art. 50** O Conselho Consultivo do Estado da Paraíba reunir-se- á por convocação do Governador, ordinariamente, duas vezes por ano e extraordinariamente sempre que necessário.
+**Art. 5º** O Conselho Consultivo do Estado da Paraíba reunir-se- á por convocação do Governador, ordinariamente, duas vezes por ano e extraordinariamente sempre que necessário.
 
 **§ 10** Secretários de Estado podem ser convocados para partIcIpar da reunião do Conselho, quando constar da pauta questão relacionada com a respectiva Secretaria.
 
 **§ 20** O Secretário convocado na forma do parágrafo anterior não terá direito a voto.
 
-**Art. 60** As reuniões do Conselho Consultivo do Estado da Paraíba serão realizadas com o comparecimento da maioria dos Conselheiros, sendo transmitida pela internet, bem como por outros meios.
+**Art. 6º** As reuniões do Conselho Consultivo do Estado da Paraíba serão realizadas com o comparecimento da maioria dos Conselheiros, sendo transmitida pela internet, bem como por outros meios.
 
 **Art. 7** 0 O Conselho Consultivo do Estado da Paraíba poderá requisitar de órgãos e entidades públicas as informações e estudos que se fizerem necessários ao exercício de suas atribuições.
 

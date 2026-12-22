@@ -21,12 +21,12 @@ LEI N. 158 de 19 de Abre a Secretaria da Agri cultura, Viaçao e Obras Publicas 
 
 O Governador do Estado da Paraíba; Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei :
 
-**Art. 10** - È aberto à Secretaria da Agricultu ra, Viação e Obras Públicas o crédito especial de quinze mi 1hões de cruzeiros ( 15.000.000,00), destinado a ocorrer as despesas com o reequipamento dos serviços de fornecimen to de energia elétrica e transportes e ampliação dos servi ços de abastecimento dágua e esgotos, da Capital.
+**Art. 1º** - È aberto à Secretaria da Agricultu ra, Viação e Obras Públicas o crédito especial de quinze mi 1hões de cruzeiros ( 15.000.000,00), destinado a ocorrer as despesas com o reequipamento dos serviços de fornecimen to de energia elétrica e transportes e ampliação dos servi ços de abastecimento dágua e esgotos, da Capital.
 
 **Art. 2º** - Constitue recurso para a abertura do crédito constante desta lei o produto do empréstimo de quinze milhões de cruzeiros contraido com a Caixa Econômica Federal do Rio de Janeiro.
 
-**Art. 39** - 0 crédito terá vigência até 31 de dezembro de 1950.
+**Art. 3º** - 0 crédito terá vigência até 31 de dezembro de 1950.
 
-**Art. 49** - Revogam-se as disposições em contré rio. Palácio do Govêrno do Estado da Paraíba, em Joao Pessoa, 19 de outubro de 1948; 602 da Proclamação da República. micos de vament
+**Art. 4º** - Revogam-se as disposições em contré rio. Palácio do Govêrno do Estado da Paraíba, em Joao Pessoa, 19 de outubro de 1948; 602 da Proclamação da República. micos de vament
 
 Publicado no diar 1o oficial de 24 de outubro corrente. Secretaria do Governo, 25 de outubro. de 1945. SECRETÁRIO

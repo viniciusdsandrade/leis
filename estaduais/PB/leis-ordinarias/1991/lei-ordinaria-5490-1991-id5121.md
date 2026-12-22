@@ -25,7 +25,7 @@ O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta 
 
 Art. lQ - Fica reconhecido de Utilidade Pública o Centro Assistencial e Comunitário de Boqueirão, situado a Rua José Cordeiro dos Santos, s/n na cidade de Boqueirão - PB.
 
-Art. 2Q - Esta Lei entrará em vigor na data de sua publicação.
+Art. 2º - Esta Lei entrará em vigor na data de sua publicação.
 
 Art. JQ - Revogadas as disposições em contrário.
 

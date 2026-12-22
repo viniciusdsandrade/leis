@@ -21,8 +21,8 @@ LEI N. 1.283, de 20 de setembro turma de concluintes do 1ª ciclo (curso inasial
 
 O Governador do Estado da Paraíba, Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 10** - Fica aberto o crédito especial de .... Q 25.000,00 (vinte e cinco mi]. cruzeiros), destinado a auxiliar a tur ma de concluintes do 18 cíclo (curso ginasial), do Colégio Estadual desta Capital, na sua excursão déste ano.
+**Art. 1º** - Fica aberto o crédito especial de .... Q 25.000,00 (vinte e cinco mi]. cruzeiros), destinado a auxiliar a tur ma de concluintes do 18 cíclo (curso ginasial), do Colégio Estadual desta Capital, na sua excursão déste ano.
 
-**Art. 20** - A presente Lei entrara em vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraiba, em Joao Pes soa, 20 de setembro de 1955; 67º da Proclamação da Republica. Romer alTri quini mende
+**Art. 2º** - A presente Lei entrara em vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraiba, em Joao Pes soa, 20 de setembro de 1955; 67º da Proclamação da Republica. Romer alTri quini mende
 
 Publicada no DIÁRIO OFICIAL desta data.

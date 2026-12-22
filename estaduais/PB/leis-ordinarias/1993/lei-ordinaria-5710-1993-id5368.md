@@ -23,11 +23,11 @@ Reconhece de Utilidade Pública a Associação de Pais e Amigos de Deficientes A
 
 O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 10** - Fica reconhecida de utilidade pública a Associação de Pais e Amigos de Deficientes Auditivos - APADA -Pom bal-Pb., com sede e foro no mesmo município.
+**Art. 1º** - Fica reconhecida de utilidade pública a Associação de Pais e Amigos de Deficientes Auditivos - APADA -Pom bal-Pb., com sede e foro no mesmo município.
 
-**Art. 20** - Esta Lei entrará em vigor na data de sua publicação.
+**Art. 2º** - Esta Lei entrará em vigor na data de sua publicação.
 
-**Art. 30** - Revogam-se as disposições em contrário.
+**Art. 3º** - Revogam-se as disposições em contrário.
 
 PALÃCIO DO GOVERNO DO ESTADO DA PARA!BA, em João Pessoa, Oà de janeiro de 1993; 1050 da Proclamação da República.
 

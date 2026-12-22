@@ -29,7 +29,7 @@ Dispõe sobre a proibição das instituições de ensino particular inscrever no
 
 O PRESIDENTE DA ASSEMBLÉIA LEGISLATiVA DO ESTADO DA PARAÍBA Faz saber que a Assembléia Legislativa decreta, e eu, em razão da sanyão tácita, nos termos do § 3° c/c o § 7° do art. 65, da Constituição Estadual, Promulgo a seguinte Lei:
 
-**Art. 10** Fica expressamente proibida a inscrição do nome dos alunos inadimplentes nos cadastros de restrição ao crédito, Serasa e Serviço de Proteção ao Conswnidor - SPC, pelas instituições de ensino particular, integrantes do Sistema Estadual de Ensino da Paralba.
+**Art. 1º** Fica expressamente proibida a inscrição do nome dos alunos inadimplentes nos cadastros de restrição ao crédito, Serasa e Serviço de Proteção ao Conswnidor - SPC, pelas instituições de ensino particular, integrantes do Sistema Estadual de Ensino da Paralba.
 
 **Art. 2°** O aluno que tiver o nome indevidamente inscrito, poderá, pessoalmente ou por escrito, denunciar a prótica abusiva ao Procon-PB
 

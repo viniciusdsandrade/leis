@@ -21,11 +21,11 @@ LEI N. 1.216, de 5 de de 19 55 Concede reduçao no ir poșto territerial aćs pr
 
 O Governador do Estado da Paraíba,: Pago saber que e Poror Iorielativo decrete e en serofono e cominte Lei:
 
-**Art. 18** - Ao propristório de tróvel revel que tr na se propriedade hebitações rumeis nodostos, ras pro- constr vil e de rfuro de concônto indispenséve? À moradia humana, desti neles è rosta\* tele der rous trabalhaderes e reservar para cada fa rilia, prazo à pospective roralta, um perrono loto poze ser explo rado cor centa e deliberação próprias de trebelhador, será conco- dida uma redução, até o máximo de 30% (trinto por conto), no in - posto territopial corros endente resrectiva repriedade.
+**Art. 1º** - Ao propristório de tróvel revel que tr na se propriedade hebitações rumeis nodostos, ras pro- constr vil e de rfuro de concônto indispenséve? À moradia humana, desti neles è rosta\* tele der rous trabalhaderes e reservar para cada fa rilia, prazo à pospective roralta, um perrono loto poze ser explo rado cor centa e deliberação próprias de trebelhador, será conco- dida uma redução, até o máximo de 30% (trinto por conto), no in - posto territopial corros endente resrectiva repriedade.
 
-**Art. 28** - A redução a que se rofero esta Lei será concella em função de número de habitações construídas, pro porcionolzonte à área de propriedade.
+**Art. 2º** - A redução a que se rofero esta Lei será concella em função de número de habitações construídas, pro porcionolzonte à área de propriedade.
 
-**Art. 38** - O Govêrno regulamentara a presente Loi, estabelecendo o rotimo rera a concessão da redução de imposto, aspim como o tipo de habitação e demais requisitos mínimos ne cersários ao reconhocironto de direito ao benefício desta Lei.
+**Art. 3º** - O Govêrno regulamentara a presente Loi, estabelecendo o rotimo rera a concessão da redução de imposto, aspim como o tipo de habitação e demais requisitos mínimos ne cersários ao reconhocironto de direito ao benefício desta Lei.
 
 Publicada no pARTO OFICIAL desta nata.
 

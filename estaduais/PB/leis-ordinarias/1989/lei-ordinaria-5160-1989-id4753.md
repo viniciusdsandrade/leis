@@ -23,13 +23,13 @@ Dá denominação a Escola Estadual de 10 e 20 Graus e adota outras providência
 
 O GOVERNADOR DO ESTADO DA PARAÍBA: Paço saber que o Poder Legislativo decreta e eu sanciono a seguinte lei:
 
-**Art. 10** - Fica denominada Escola Estadual de 10 e 20 Graus PREFEITO VIRG!LIO DA SILVA a Escola Estadual do Município de Jacaraú que funciona na respectiva sede.
+**Art. 1º** - Fica denominada Escola Estadual de 10 e 20 Graus PREFEITO VIRG!LIO DA SILVA a Escola Estadual do Município de Jacaraú que funciona na respectiva sede.
 
-**Art. 20** - A administração Municipal fará abrir no frontispício do prédio mencionado legenda contendo o nome do homenageado.
+**Art. 2º** - A administração Municipal fará abrir no frontispício do prédio mencionado legenda contendo o nome do homenageado.
 
-**Art. 30** - Esta Lei entra em vigor na data de sua publicação.
+**Art. 3º** - Esta Lei entra em vigor na data de sua publicação.
 
-**Art. 40** - Revogam-se as disposições em contrário.
+**Art. 4º** - Revogam-se as disposições em contrário.
 
 PALÃCIO DO GOVERNO DO ESTADO DA PARA!BA, em João Pessoa, 27 de julho de 1989; 1010 da Proclamação da República.
 

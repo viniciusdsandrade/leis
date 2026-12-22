@@ -37,7 +37,7 @@ V - os proprietários autônomos de caminhões, em relação a 1 (um) dos utiliz
 
 VI - os proprietários de transporte coletivo urbano tipo ônibus, desde que permissionários dessa atividade".
 
-Art. 2Q - Esta Lei entra em vigor na data de sua publicação.
+Art. 2º - Esta Lei entra em vigor na data de sua publicação.
 
 PUBUCADO NO D. OFICIAL {)! ,T,. \ DA TA
 

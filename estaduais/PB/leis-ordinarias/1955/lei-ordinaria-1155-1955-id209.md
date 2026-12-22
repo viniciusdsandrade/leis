@@ -21,8 +21,8 @@ LEI N.1.155, de 14 de merço Auteriza o Governador do Estado a conceder isençao
 
 O Governador do Estado da Paraíba; Faco saber que o Poder Legislativo decreta e ou sanciono a seguinte Lei:
 
-**Art. 18** - Fice autorizado o Governador do Estado a conceder, pelo prazo de cinco (5) anos, em fevor de firma Panordestina Indústria e Corércio, Itda., isenção dos impostos es taduais que incidirem sôbre os produtos de sua fabricação, que se destinarem ao preparo de rações balanceadas para uso de aves ou aninais.
+**Art. 1º** - Fice autorizado o Governador do Estado a conceder, pelo prazo de cinco (5) anos, em fevor de firma Panordestina Indústria e Corércio, Itda., isenção dos impostos es taduais que incidirem sôbre os produtos de sua fabricação, que se destinarem ao preparo de rações balanceadas para uso de aves ou aninais.
 
-**Art. 20** - Esta Lei entrará em vigor a partir de 1l de janeiro de 1955, revogados as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Poscoa, 14 de março de 1955, 67ª da Proclamação da República. bret
+**Art. 2º** - Esta Lei entrará em vigor a partir de 1l de janeiro de 1955, revogados as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Poscoa, 14 de março de 1955, 67ª da Proclamação da República. bret
 
 Publicada no DIÁRIO OFICIAL desta data. GABINETE CIVIL DO GOVERNADOR, 18-março-1955 SECRETARIO DO GOVERNO

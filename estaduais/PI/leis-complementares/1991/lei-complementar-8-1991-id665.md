@@ -33,7 +33,7 @@ Diário Oficial n°\_ Atos de Corrupção e Improbidade Data 27 | /2 / 9/ Admini
 
 O Governador do Estado do Piaui, FAÇO saber que o Poder Legislativo decreta e el sanciono a seguinte LEI COMPLEMENTAR.
 
-**Art. 19** - Fica criada, na estrutura da Procuradoria Geral do Estado, a Procuradoria Especializada de Combate a Atos de Corrupção e Improbidade Administrativa, competindo-lhe:
+**Art. 1º** - Fica criada, na estrutura da Procuradoria Geral do Estado, a Procuradoria Especializada de Combate a Atos de Corrupção e Improbidade Administrativa, competindo-lhe:
 
 I - receber reclamações e denúncias contra ato: de corrupção ou improbidade praticados no âmbito da administração pública, instaurand sindicâncias e inquéritos administrativos de tinados à apuração dos fatos;
 
@@ -43,13 +43,13 @@ III - representar o Chefe do Ministério Pú blico contra ilícitos criminais pa
 
 IV - solicitar, a qualquer repartição pública do Poder Executivo, informações, documentos, certidões e proces sos sob sua responsabilidade.
 
-**Art. 29** - A Procuradoria ora criada será dirigida por um Procurador do Estado, nomeado em comissão pelo Gover nador do Estado. Lei
+**Art. 2º** - A Procuradoria ora criada será dirigida por um Procurador do Estado, nomeado em comissão pelo Gover nador do Estado. Lei
 
-**Art. 39** - A Procuradoria de que trata esta disporá de uma Secretaria de Apoio Administrativo, chefiada por um Bacharel em Direito, nomeado em comissão pelo Governador do Estado.
+**Art. 3º** - A Procuradoria de que trata esta disporá de uma Secretaria de Apoio Administrativo, chefiada por um Bacharel em Direito, nomeado em comissão pelo Governador do Estado.
 
-**Art. 49** - Ficam criados, no Quadro de Pessoal da Procuradoria Geral do Estado, um cargo em comissão de Procura Símbolo dor Chefe, Simbolo DAS-4, e de Chefe da Secretaria, DAS-2.
+**Art. 4º** - Ficam criados, no Quadro de Pessoal da Procuradoria Geral do Estado, um cargo em comissão de Procura Símbolo dor Chefe, Simbolo DAS-4, e de Chefe da Secretaria, DAS-2.
 
-**Art. 59** - As despesas decorrentes da Implantação institui- e funcionamento da Procuradoria Especializada ora da correrão à conta do Orçamento da Procuradoria Geral do Esta đo .
+**Art. 5º** - As despesas decorrentes da Implantação institui- e funcionamento da Procuradoria Especializada ora da correrão à conta do Orçamento da Procuradoria Geral do Esta đo .
 
 **Art. 69** - Fica acrescido ao artigo 10 da Lei Complementar n° 04, de 13 de dezembro de 1990, um inciso de N° IX, com a consequente remuneração dos atuais IX e X para X e XI. "Art. 10 - "IX - receber reclamações e denúncia s contra atos de corrupção e improbidade administrativa lesivos ao erário ou ao patrimônio público estadual, praticados no âmbito da administração pública direta e indireta do Poder Executivo, instau rar sindicâncias ou inquéritos destina- à apuração dos fatos, observados os prin cípios da ampla defesa ou do contraditó rio".
 

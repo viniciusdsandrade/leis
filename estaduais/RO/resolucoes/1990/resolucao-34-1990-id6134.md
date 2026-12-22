@@ -13,6 +13,8 @@ baixado_em: 2026-10-15
 ---
 # Resolução nº 34, de 12 de dezembro de 1990
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 A '" ESTADO DE RONDONIA ASSEMBLÉIA LEG ISLATIV A
 
 RESOLUÇÃO N9 34/90
@@ -25,21 +27,21 @@ A MESA DIRETORA, no uso de suas atribuições que lhe confere o inciso IV do art
 
 R E S O L V E
 
-**Art. 19** - A Consultoria Técnica Legislativa desta As sembléia, pertecencente ao Grupo Ocupacional Atividades de Apoio Legis= lativo, fica estruturada nos têrmos do disposto nos artigos 15, 111 e 21, da Lei 101/86.
+**Art. 1º** - A Consultoria Técnica Legislativa desta As sembléia, pertecencente ao Grupo Ocupacional Atividades de Apoio Legis= lativo, fica estruturada nos têrmos do disposto nos artigos 15, 111 e 21, da Lei 101/86.
 
-**Art. 29** - Os vencimentos dos Consultores Técnicos Le gislativos são os constantes do anexo único desta Resolução, obdecidos- os. preceitos ~o artigo 135, combinado com os artigos 37 XII e 39, § 19 da Constituiçao Federal, e Resolução n9 33 de 23.08.90.
+**Art. 2º** - Os vencimentos dos Consultores Técnicos Le gislativos são os constantes do anexo único desta Resolução, obdecidos- os. preceitos ~o artigo 135, combinado com os artigos 37 XII e 39, § 19 da Constituiçao Federal, e Resolução n9 33 de 23.08.90.
 
-Art. 3Q Os Consultores Técnicos Legislativos, serão ~lassificados em Classes I, 11 e 111, na forma do que dispõe o anexo ' unico, que faz parte integrante da prsente Resolução
+Art. 3º Os Consultores Técnicos Legislativos, serão ~lassificados em Classes I, 11 e 111, na forma do que dispõe o anexo ' unico, que faz parte integrante da prsente Resolução
 
 **Parágrafo único** - A progressão funcional dos Consultores técnicos Legislativos, dar-se-á anualmente, devendo ser contada a partir dos seus enquadramentos, na forma do que dispõe a Lei 101/86.
 
 ESTADO DE RONDÔNIA ASSEMBLÉIA LEGISLATIVA
 
-Art. 4Q - Nenhum funcionário componente da Categoria Funcional Consultor Técnico Legislativo, poderá auferir vencimentos superi~ res ao de Deputad? Estadual.
+Art. 4º - Nenhum funcionário componente da Categoria Funcional Consultor Técnico Legislativo, poderá auferir vencimentos superi~ res ao de Deputad? Estadual.
 
-Art. 5Q - A critério da Presidência, poderão ser designados como Consultores Técnicos Legislativos, funcionários do Grupo Ocupacional Atividades de Apoio Legislativo, enquadrados como Técnico em As suntos Legislativos pela Lei nQ 101/86, com vencimentos e vantagens ine- ~entes ao Cargo de Consultor Técnico Legislativo. \_Art. 6Q - Esta Resolução passa a vigorar a partir da data de sua aprovaçao.
+Art. 5º - A critério da Presidência, poderão ser designados como Consultores Técnicos Legislativos, funcionários do Grupo Ocupacional Atividades de Apoio Legislativo, enquadrados como Técnico em As suntos Legislativos pela Lei nQ 101/86, com vencimentos e vantagens ine- ~entes ao Cargo de Consultor Técnico Legislativo. \_Art. 6Q - Esta Resolução passa a vigorar a partir da data de sua aprovaçao.
 
-Art. 7Q - Revogam-se disposições em contrário.
+Art. 7º - Revogam-se disposições em contrário.
 
 ASSEMBLÉIA LEGISLAT 12 de dezembro de 1990.
 

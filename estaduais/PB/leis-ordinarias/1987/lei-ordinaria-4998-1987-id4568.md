@@ -21,9 +21,9 @@ LEI N.° 4.998 Reconhece de Utilidade Pública a Loja Maçônica, Duque de Caxia
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 10** - Fica reconhecida de Utilidade Pública a Loja Ma çônica Duque de Caxias n 14, com sede na cidade de Itabaiana - PB.
+**Art. 1º** - Fica reconhecida de Utilidade Pública a Loja Ma çônica Duque de Caxias n 14, com sede na cidade de Itabaiana - PB.
 
-**Art. 29** - Esta Lei entrará em vigor na data de sua publi cação, revogadas as disposições em contrário. PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa,
+**Art. 2º** - Esta Lei entrará em vigor na data de sua publi cação, revogadas as disposições em contrário. PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa,
 
 de dezembro de 1987; 999 da Proclamação da República. TARCISIO DE MIRANDA BURITY GOVERNADOR Waldyr Lira dos Santos Lima Secretário do Interior e Justiça maithaic maamo Luciano Mariz Maia Secretário do Governo
 

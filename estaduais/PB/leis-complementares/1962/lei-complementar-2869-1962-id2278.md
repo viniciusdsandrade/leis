@@ -23,7 +23,7 @@ O GOVERNADOR DO ESTADO DA PARAIBA I Faço saber que o Poder Legislativo decreta 
 
 **Art. 1º** - Fica denominada "FLAVIO BEZBRRA DE CARVALHO", a Biblioteca do Colégio Estadual de Campina Grande,
 
-**Art. 22** - Fica, ainda, o Govêrno do Estado autorizado a abrir, pela Secretaria de Educação e Cultura, o crédito especial de até ($500.000,00 (quinhentos mil cruzeiros) para aquisição de livros, móveis e utensflios necessários ao completo funcionamento da Biblioteca.
+**Art. 2º** - Fica, ainda, o Govêrno do Estado autorizado a abrir, pela Secretaria de Educação e Cultura, o crédito especial de até ($500.000,00 (quinhentos mil cruzeiros) para aquisição de livros, móveis e utensflios necessários ao completo funcionamento da Biblioteca.
 
 **Art. 3º** - Esta Lei entrará em vigor na data de sua publica ção, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Parafba, em João Pessoa, 6 de julho de 1962; 742 da Proclamação da República:
 

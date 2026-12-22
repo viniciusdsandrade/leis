@@ -21,9 +21,9 @@ Lei n.
 
 nº 8, de 02 de abril de 1969 e Resolução nº 90, de 02 de setembro de 1968, da
 
-**Art. 10** - São fixados no padrão N$730,00 (setecentos e trinta cruzeiros
+**Art. 1º** - São fixados no padrão N$730,00 (setecentos e trinta cruzeiros
 
-**Art. 20** - Revogadas as disposições em contrário, a presente Lei-Delega-
+**Art. 2º** - Revogadas as disposições em contrário, a presente Lei-Delega-
 
 -STAĎОвoPLАLУ de jurno de 19 69 de 17
 
@@ -31,9 +31,9 @@ Lei n..
 
 nº 8, de 02 de abr1l de 1969 e Resolução nº 90, de 02 de setembro de 1968, da
 
-**Art. 10** - São fixados no padrão N$730,00 (setecentos e trinta cruzeiros
+**Art. 1º** - São fixados no padrão N$730,00 (setecentos e trinta cruzeiros
 
-**Art. 20** - Revogadas as disposições em contrário, a presente Le1-Delega-
+**Art. 2º** - Revogadas as disposições em contrário, a presente Le1-Delega-
 
 ESTADO DO PALY de juino de 19 69. de
 
@@ -41,9 +41,9 @@ Lei n. \*
 
 nº 8, de 02 de abril de 1969 e Resolução nº 90, de 02 de setembro de 1968, da
 
-**Art. 10** - São fixados no padrão N$730,00 (setecentos e trinta cruzeiros
+**Art. 1º** - São fixados no padrão N$730,00 (setecentos e trinta cruzeiros
 
-**Art. 20** - Revogadas as disposições em contrário, a presente Lei-Delega- da entrará em vigor na data de sua publicação. PALÁCIO DO GOVÊRNO DO ESTADO DO PIAUÍ, em Teresina, 17 de julho de 1969 Alid лико Antins Pulsare esplindo Skos Fi Selada, numerada, sancionada e promulgada a presente Lei-Delegada, na Se cretaria do Govêrno, aos dezessete dias do mês de julho do ano de mil novecentos e sessenta e nove. AURITO NUNES FILHO SECRETÁRIO ESTADO DO GOVÊRNO DE
+**Art. 2º** - Revogadas as disposições em contrário, a presente Lei-Delega- da entrará em vigor na data de sua publicação. PALÁCIO DO GOVÊRNO DO ESTADO DO PIAUÍ, em Teresina, 17 de julho de 1969 Alid лико Antins Pulsare esplindo Skos Fi Selada, numerada, sancionada e promulgada a presente Lei-Delegada, na Se cretaria do Govêrno, aos dezessete dias do mês de julho do ano de mil novecentos e sessenta e nove. AURITO NUNES FILHO SECRETÁRIO ESTADO DO GOVÊRNO DE
 
 -STAĎОвoPLАLУ de jurno de 19 69 de 17
 
@@ -51,9 +51,9 @@ Lei n..
 
 nº 8, de 02 de abr1l de 1969 e Resolução nº 90, de 02 de setembro de 1968, da
 
-**Art. 10** - São fixados no padrão N$730,00 (setecentos e trinta cruzeiros
+**Art. 1º** - São fixados no padrão N$730,00 (setecentos e trinta cruzeiros
 
-**Art. 20** - Revogadas as disposições em contrário, a presente Le1-Delega-
+**Art. 2º** - Revogadas as disposições em contrário, a presente Le1-Delega-
 
 da entrara em vigor na data de sua publicaçao. PALÁCIO DO GOVERNO DO ESTADO DO PIAUÍ, em Teresina, 17 de Julho de 1969 шко шу tritinuo 1 lino Arter cArlindo da Cada taurais de 260 439 Selada, numerada, sancionada e promulgada a presente Lei-Delegada, na Se cretaria do Govêrno, aos dezessete dias do mês de julho do ano de mil novecentos e sessenta e nove. AURINO / NUNES FILHO SECRETÁRIO DE ESTADO DO GOVÊRNO
 

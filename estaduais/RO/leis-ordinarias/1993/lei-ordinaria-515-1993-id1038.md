@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 515, de 04 de outubro de 1993
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 ESTADO DE RONDÔNIA ASSEMBLÉIA LEGISLATIVA
 
 LEI NQ 515, DE 04 DE OUTUBRO DE 1993.
@@ -25,9 +27,9 @@ A Assembléia Legislativa do Estado de Rondô nia manteve, e eu, Silvernani Sant
 
 **Parágrafo único** - Na aplicação do disposto neste artigo ficam ressalvados os casos dos portadores, cujas deficiências os tornem inabilitados para o exercício dos Cargos.
 
-Art. 2Q - Esta Lei entra em vigor na data de sua publicação.
+Art. 2º - Esta Lei entra em vigor na data de sua publicação.
 
-Art. 3Q - RevogaipVse as disposições em contrário.
+Art. 3º - RevogaipVse as disposições em contrário.
 
 ASSEMBLÉIA LEGIS VA, 09 de outubro de 1993.
 

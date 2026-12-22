@@ -21,10 +21,10 @@ LEI N. 2.380 de 23 de Setembro de 19 61 Autoriza concessão de subvenção à Ca
 
 O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta e eu sancio no a seguinte Lei!
 
-**Art. 12** - É autorizado o Poder Executivo a conceder subvenção anual de ($ 12.000,00 (doze mil cruzeiros) a Campanha de Educação e Instrução de Menores de Santa Luzia, abrindo para êsse fim no presente exercício financeiro na Se cretaria de Educação e Cultura, crédito especial relativo à quela quantia.
+**Art. 1º** - É autorizado o Poder Executivo a conceder subvenção anual de ($ 12.000,00 (doze mil cruzeiros) a Campanha de Educação e Instrução de Menores de Santa Luzia, abrindo para êsse fim no presente exercício financeiro na Se cretaria de Educação e Cultura, crédito especial relativo à quela quantia.
 
 **Art. 2º** - O pagamento da mencionada subvençao far-se-á mediante prova de registro civil da pessoa juridica beneficiada nesta Lei.
 
-**Art. 32** - Revogam-se as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 23 de Setembro de 1961; 128 da Proclamação da Hapública. MLL/.
+**Art. 3º** - Revogam-se as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 23 de Setembro de 1961; 128 da Proclamação da Hapública. MLL/.
 
 ot

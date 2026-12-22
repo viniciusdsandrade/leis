@@ -25,11 +25,11 @@ Denomina de Professor Edgardo Júlio o Ginásio de Esportes do Colégio Estadual
 
 o GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 10** Fica denominado de Professor Edgardo Júlio o Ginásio de Esportes do Colégio Estadual José Soares de Carvalho, da cidade de Guarabira, neste Estado.
+**Art. 1º** Fica denominado de Professor Edgardo Júlio o Ginásio de Esportes do Colégio Estadual José Soares de Carvalho, da cidade de Guarabira, neste Estado.
 
-**Art. 20** Esta Lei entra em vigor na data de sua publicação.
+**Art. 2º** Esta Lei entra em vigor na data de sua publicação.
 
-**Art. 30** Revogam-se as disposições em contrário.
+**Art. 3º** Revogam-se as disposições em contrário.
 
 , PALÁC10 DO GOVERNO 00 ESTADO DA PARAIBA, em João Pessoa, 29 de ma io de 2006; 1180 da Proclamação da República.
 

@@ -25,7 +25,7 @@ O GOVERNADOR DO ESTADO DA PARAÍBA: faço saber que o Poder Legislativo decreta 
 
 Art. lQ - Fica reconhecida de Utilidade Pública a Associação dos Amigos e Moradores de Araruna - AAMA, com sede e forum na cidade de Araruna.
 
-Art. 2Q - Esta Lei entrará em vigor à partir de sua publicação, revogando-se às disposições em contrário.
+Art. 2º - Esta Lei entrará em vigor à partir de sua publicação, revogando-se às disposições em contrário.
 
 PALÃCIO DO GOVERNO DO ESTADO DA PARA!BA, em João Pessoa, 13 de dezembro de 1989; lOlQ da Proclamação da República.
 

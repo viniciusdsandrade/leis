@@ -19,7 +19,7 @@ baixado_em: 2026-10-13
 
 LEI Nº 816, de 5 de novembro de 1952. Concede auxílio para diferenças de caixa. O GOVERHADOR DO ESTADO DA PARAIBA:
 
-**Art. 18** - De acôrdo com o previsto no artigo 175 do
+**Art. 1º** - De acôrdo com o previsto no artigo 175 do
 
 Decreto-lei n° 202, de 28 de Outubro de 1941, fica concedido o auxílio para diferenças de caixa, na importância de Cr$ 45,00 (quarent a e circo cruzeiros) mensais, ao furcionário da Junta Comercial do Estado que exerce as funçoes de Tesoureiro da aludida entidade.
 
@@ -39,7 +39,7 @@ O GOVERNADOR DO ESTADO DA PARAIBA:
 
 **Art. 2º** - A construção em aprêço poderá ser feita en regime administrativo, empreitada ou em colaboraçao com o Govêrno da República.
 
-**Art. 39** - Para execução da presente Lei fica o Govêr no autorizado a abrir o crédito de 0$ 6.000.000,00 (seis milhões de cruzeiros), com vigência para três exercícios, e, criar uma taxa de melhoria para amortizaçao de dois terços das despesas efetuadas.
+**Art. 3º** - Para execução da presente Lei fica o Govêr no autorizado a abrir o crédito de 0$ 6.000.000,00 (seis milhões de cruzeiros), com vigência para três exercícios, e, criar uma taxa de melhoria para amortizaçao de dois terços das despesas efetuadas.
 
 **Art. 4º** - A presente Lei entrará em vigor na data de sua publiceção.
 

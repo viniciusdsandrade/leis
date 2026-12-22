@@ -21,9 +21,9 @@ LEI N. 3.569, , de 03 deś de 19 69 fevereiro Reconhece de utilidade publica a F
 
 O GOVERNADOR DO ESTADO DA PARAIBA! Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 18** - Fica reconhecida de utilidade públi ca a Fundação Cristã Pessoense Urbano de João Pessoa, com séde nesta Capital.
+**Art. 1º** - Fica reconhecida de utilidade públi ca a Fundação Cristã Pessoense Urbano de João Pessoa, com séde nesta Capital.
 
-**Art. 20** - Revogadas as disposições em contrário, esta Lei entrará em vigor na data de sua publicação. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 03 de fevereirode 1969} 818 da Proclamação da República.
+**Art. 2º** - Revogadas as disposições em contrário, esta Lei entrará em vigor na data de sua publicação. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 03 de fevereirode 1969} 818 da Proclamação da República.
 
 FIRL CADO NO D. OFICIAL DESTA DATA 1 9762
 

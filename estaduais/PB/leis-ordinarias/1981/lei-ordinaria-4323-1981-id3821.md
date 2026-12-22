@@ -21,7 +21,7 @@ LEI N.° 4.323 Altera Dispositivos da Lei n° 3.793, de 15.08.1975 (CÓDIGO DE D
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 19** - Os artigos 1°, 3º, 4°, 5°, 6°, 91, 11, 15, 18, 19 e 29 da Lei n° 3.793, de 15 de agosto de 1975 (CÓDIGO DE DI- REITOS E VANTAGENS DA MAGISTRATURA DO ESTADO DA PARAÍBA), modificada pela Lei n° 3.926, de 17 de outubro de 1977, passam a vigorar com a seguinte redação: "Art. 1º - Os membros do Poder Judiciârio, salvo as restrições expressas na Constituição, gozam das garantias seguintes:
+**Art. 1º** - Os artigos 1°, 3º, 4°, 5°, 6°, 91, 11, 15, 18, 19 e 29 da Lei n° 3.793, de 15 de agosto de 1975 (CÓDIGO DE DI- REITOS E VANTAGENS DA MAGISTRATURA DO ESTADO DA PARAÍBA), modificada pela Lei n° 3.926, de 17 de outubro de 1977, passam a vigorar com a seguinte redação: "Art. 1º - Os membros do Poder Judiciârio, salvo as restrições expressas na Constituição, gozam das garantias seguintes:
 
 I - Vitaliciedade
 

@@ -21,8 +21,8 @@ LEI N. 1.510, de 17 de agosto de 19 56 4 de arço de 1955. 1•152, de
 
 O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 10** - Fica revogada a Lei n° 1.151, de 4 de março de 1955, restabelecendo-se a vigência da tabela anexa à Lei ne 1.043, de 5 de abril de 1954, que regula os proventos dos serventuarios da Justiça aposentados.
+**Art. 1º** - Fica revogada a Lei n° 1.151, de 4 de março de 1955, restabelecendo-se a vigência da tabela anexa à Lei ne 1.043, de 5 de abril de 1954, que regula os proventos dos serventuarios da Justiça aposentados.
 
-**Art. 20** - Revogam-se as disposições em contra rio. Palácio do Govêrno do Estado da Paraíba, em 17 de agosto de 1956, 680 da Proclamação da República.
+**Art. 2º** - Revogam-se as disposições em contra rio. Palácio do Govêrno do Estado da Paraíba, em 17 de agosto de 1956, 680 da Proclamação da República.
 
 Publicada no DIARIO OFICIAL desta data. GABINETE CIVIL, 21-AGOSTO-1956. - SECRETARIO DO GOVERNO

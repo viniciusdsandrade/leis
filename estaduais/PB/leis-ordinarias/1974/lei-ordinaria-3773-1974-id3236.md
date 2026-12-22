@@ -23,6 +23,6 @@ O GOVERNADOR DO ESTADO DA PARAIBA I Faço saber que o Poder Legislativo decreta 
 
 **Art. 1º** - Fica concedido o título de Cidadão Paraibano ao Engenheiro JOSE CARLOS DIAS DE FREITAS.
 
-**Art. 22** - Esta lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Governo do Estado da Paraíba, em João Pessoa, 18 de dezembro de 1974; 86º da Proclamação da Repú - blica. ...
+**Art. 2º** - Esta lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Governo do Estado da Paraíba, em João Pessoa, 18 de dezembro de 1974; 86º da Proclamação da Repú - blica. ...
 
 D. OFICI

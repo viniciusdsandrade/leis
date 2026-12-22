@@ -21,8 +21,8 @@ LEI N.° 4.615 , de 27 de Reconhece de utilida de pública e dá outras providê
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 18** - Fica reconhecida de utilidade pública a ASSOCIAÇÃO DOS SERVIDORES DA JUSTIÇA FEDERAL - SERJUS -, fundada 27 de agosto de 1928.
+**Art. 1º** - Fica reconhecida de utilidade pública a ASSOCIAÇÃO DOS SERVIDORES DA JUSTIÇA FEDERAL - SERJUS -, fundada 27 de agosto de 1928.
 
-**Art. 28** - A presente Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. PALACIO DO GOVERNO DO ESTADO DA PARAIBA, em João Pessoa, 27 de junho de 1984; 969 da Proclamação da República. GOVERNADOR EM EXERCICIO Luiz Silvio Ramalho Secretário do Interior e Justiça
+**Art. 2º** - A presente Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. PALACIO DO GOVERNO DO ESTADO DA PARAIBA, em João Pessoa, 27 de junho de 1984; 969 da Proclamação da República. GOVERNADOR EM EXERCICIO Luiz Silvio Ramalho Secretário do Interior e Justiça
 
 PUBLICADO NO D. OFICIAL DESTA DATA Em 011 filho / 1984 Salaia

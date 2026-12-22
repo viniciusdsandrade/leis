@@ -21,13 +21,13 @@ LEI N. 2.158 de 16 de Setembro de 19 59 Dispõe sôbre cargo do Quadro Permanent
 
 O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta e eu sanci ono a seguinte Lei:
 
-**Art. 19** - Fica classificado no Padrão "2" o cargo de Chefe da Secretaria da Ordem dos Advogados do Brasil, Seção do Es-
+**Art. 1º** - Fica classificado no Padrão "2" o cargo de Chefe da Secretaria da Ordem dos Advogados do Brasil, Seção do Es-
 
 **Parágrafo único** - O titular do cargo beneficiado po r esta Iei não terá direito à percepção do abono provisório criado - pela Lei n° 1.856, de 15 de setembro de 1958.
 
-**Art. 28** - ... (VETADO)
+**Art. 2º** - ... (VETADO)
 
-**Art. 39** - I o Poder Executivo autorizado a abrir no corrente exercício o crédito necessário ao atendimento das despesas decorrentes da presente Lei.
+**Art. 3º** - I o Poder Executivo autorizado a abrir no corrente exercício o crédito necessário ao atendimento das despesas decorrentes da presente Lei.
 
 Art. 4ª - Revogam-se as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pes soa, 16 de setembro de 1959; 71º da Proclamação da República. foi timon e fun
 

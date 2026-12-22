@@ -21,7 +21,7 @@ LEI N.º 3.926 , de 17 de de 19 77 outubro Altera dispositivos de lei e dã outr
 
 O GOVERNADOR DO ESTADO DA PARAIBA! Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 19** - Os dispositivos da Lei nº 3.793, de
+**Art. 1º** - Os dispositivos da Lei nº 3.793, de
 
 de agosto de 1975 (Código de Direitos e Vantagens da Magistratura do Estado da Paraíba), abaixo discriminados, passam a vigorar com a seguinte redação: "Art. 58 -
 

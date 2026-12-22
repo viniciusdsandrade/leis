@@ -29,7 +29,7 @@ o PRESIDENTE DA ASSEMBLÉIA LEGISLATIVA DO ESTADO DA PARAÍBA Faz saber que a As
 
 **Parágrafo único.** Salvo em caso do prestador de serviços precisar utilizar para a sua empresa até 20% (vinte por cento) de seu próprio efetivo de sua outra empresa já constituída, efetuando as suas justificativas junto ao Sistema Nacional de Emprego do Estado - SINEIPB, para análise e aprovação.
 
-**Art. 20** Toda seleção dos candidatos para os cargos a serem preenchidos pela prestadora de serviço contratada pelo Estado, ficará a cargo do Sistema Nacional de Emprego do Estado - SINEIPB, salvo o
+**Art. 2º** Toda seleção dos candidatos para os cargos a serem preenchidos pela prestadora de serviço contratada pelo Estado, ficará a cargo do Sistema Nacional de Emprego do Estado - SINEIPB, salvo o
 
 **Parágrafo único** do art. 1° desta Lei.
 

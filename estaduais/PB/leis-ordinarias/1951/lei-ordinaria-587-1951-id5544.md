@@ -19,7 +19,7 @@ GOVÊRNO DA PARAÍBA 587 de 20 de outubro de 19 51.
 
 LEI N. Inclái no Plano Rodoviário do Estado a estrada S. Joao do Cariri aos limites com Sao Jose do Egito - Estado de Pernambuco. o VIcE-Governador do Estado da Paraiba, Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 18** - Fica incluida no Plano Rodoviário do Estado a estrada, já estudada, que, partindo da cidade de São João do Cariri, toca a vila de São José dos Cordeiros, daí. a té os Limites do Estado com o Município de São José do Egito, do Estado de Pernarbuco.
+**Art. 1º** - Fica incluida no Plano Rodoviário do Estado a estrada, já estudada, que, partindo da cidade de São João do Cariri, toca a vila de São José dos Cordeiros, daí. a té os Limites do Estado com o Município de São José do Egito, do Estado de Pernarbuco.
 
 **Art. 2°** - Revogam-se as disposições em contrario. Palácio do Govêrno do Estado da Paraíba, em Jo ao Pessoa, 20 de outubro de 1951; 638 da Proclamação da Ro- publica. vastande de kima foi teres de fina
 

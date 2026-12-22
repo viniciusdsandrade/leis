@@ -27,7 +27,7 @@ PUBICA DO JVR.D.O. NESTA. DATAf EM 17/ 3 / 1960
 
 -2- ADRÃO VALOR IN CO U 16.000,00 15.000,00 S 14.000,00 R 13.000,00 Q 12.000,00 11.000,00 10.000,00 9.000,00 8.500,00 8.000,00 7.500,00 7.000,00 6.500,00 6.000,00 5.500,00 5.000,00 4.600,00 1.300,00 4.000,00 B 3. 00,00 A 3.600,00
 
-**Art. 29** - Fica classificados:
+**Art. 2º** - Fica classificados:
 
 a) No patrão 2-8, o cargo de Sub-Procurador Geral do Estado;
 
@@ -95,7 +95,7 @@ j) Na classe inicial da carreira de Médico, do Quadro Permanente do Estado, os 
 
 **Art. 7º** - Com a vigência dos benefícios da presente Lei, cessarão os efeitos das leis nes. 1.356, de 15 de setem - bro de 1958, 2.151, de 10 de setembro de 1959, e 2.212, de 27 de janeiro de 1960.
 
-**Art. 82** - Para ocor er às despesas com a execução da presente Dei, no corrente exercício, fica o Poder Executivo au torizado a abrir créditos suplementares às dotações do orçamen to em vigor, até a importância de l) 270.000.000,00 (duzentose setenta milhões de cruzeiros).
+**Art. 8º** - Para ocor er às despesas com a execução da presente Dei, no corrente exercício, fica o Poder Executivo au torizado a abrir créditos suplementares às dotações do orçamen to em vigor, até a importância de l) 270.000.000,00 (duzentose setenta milhões de cruzeiros).
 
 Art. 9e - Revogadas as uisposições em contrário, esta Dei entrará em vigor no dia 19 de furço de 1960.
 

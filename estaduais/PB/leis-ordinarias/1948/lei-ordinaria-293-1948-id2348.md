@@ -19,10 +19,10 @@ ESTADO DA PARAIBA SECRETARIA DA ASSEMBLÉIA LEGISLATIVA JOÃO PESSOA, P, B. LET 
 
 O Presidente da Assembléia faz saber que o Po der Legislativo do Estado decreta e promulga a seguinte Lei:
 
-**Art. 10** - Fica o Govêrno do Estado autorizado a abrir o crédito de cem mil cruzeiros (7100.000,00) para construir no Grupo Escolar "Batista Leite" da cidade de SQU ZA dois salões e um pavilhão, em terreno já murado e per - tencente ao mesmo grupo.
+**Art. 1º** - Fica o Govêrno do Estado autorizado a abrir o crédito de cem mil cruzeiros (7100.000,00) para construir no Grupo Escolar "Batista Leite" da cidade de SQU ZA dois salões e um pavilhão, em terreno já murado e per - tencente ao mesmo grupo.
 
-**Art. 20** - A verba de que trata o artigo 1º ser virá também para o mobiliário concernente aos salões a se - rem construidos.
+**Art. 2º** - A verba de que trata o artigo 1º ser virá também para o mobiliário concernente aos salões a se - rem construidos.
 
-**Art. 30** - Revogam-se as disposições em contrário. Paço da Assembléia Legislativa do Estado da Pa raiba, em 27 de Dezembro de 1948. Larichientant, MLL.
+**Art. 3º** - Revogam-se as disposições em contrário. Paço da Assembléia Legislativa do Estado da Pa raiba, em 27 de Dezembro de 1948. Larichientant, MLL.
 
 PabLloada Do BIÁRIO OFICIAL do 2la 29 de da- SECAETARIA DA ASSENDIÁZA LEGISLATIVA, 29-DO- sambro-1968. 5 Sertario

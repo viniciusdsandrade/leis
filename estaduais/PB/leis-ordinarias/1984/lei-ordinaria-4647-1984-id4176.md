@@ -27,7 +27,7 @@ Parágrafo Único - A gratificação prevista nes ta Lei tem por base o vencimen
 
 **Art. 2º** - O benefício instituído no artigo 19 desta Lei não se aplica à Magistratura, Justiça Militar, Minis tério Público, Conselheiros, Auditores e Procuradores do Tribunal de Contas, integrantes do Grupo Ocupacional Serviços Jurídicos (SJ-300) e titulares de pensões devidas aos ex-governadores.
 
-**Art. 38** - O benefício previsto nesta Lei, é extensivo aos servidores das autarquias regidos pela Lei Comple-
+**Art. 3º** - O benefício previsto nesta Lei, é extensivo aos servidores das autarquias regidos pela Lei Comple-
 
 PUBLICADO NO D. OFICIAL DESTA DATA Em 30 / noverbora 1084 Suleide
 
@@ -35,7 +35,7 @@ mentar n° 08/76, aos inativos e àqueles que percebem pensões à con ta do Tes
 
 Parágrafo Único - No caso de inativos, de reformados e de pensionistas, a gratificação assumirá a forma de abo no, adotando-se, como base-de-cálculo, o valor da pensão, do soldo ou do vencimento-padrão que o inativo perceberia, se em atividade estivesse.
 
-**Art. 49** - A gratificação instituída nesta Lei é excluída do limite de remuneração estabelecida no artigo ll, da
+**Art. 4º** - A gratificação instituída nesta Lei é excluída do limite de remuneração estabelecida no artigo ll, da
 
 Lei n° 4.585, de 14 de março de 1984, e somente será afetada pelo desconto de contribuição previdenciária devida ao Instituto de Pre vidência do Estado da Paraíba-IPEP, além daqueles previstos na Legislação federal.
 

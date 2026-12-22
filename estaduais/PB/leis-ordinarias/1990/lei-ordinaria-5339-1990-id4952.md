@@ -23,9 +23,9 @@ Reconhece de Utilidade Pública a ASSOCIAÇÃO DOS FILHOS E AMIGOS DE GUARABIRA,
 
 O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e cu sanctono a seguinte Lei:
 
-**Art. 10** - Fica reconhecida de Utilidade Pública a ASSOCIAÇÃO DOS FILHOS E AMIGOS DE GUARABIRA, com sede à Av. Cabo Branco, no 1780, João Pessoa - PB.
+**Art. 1º** - Fica reconhecida de Utilidade Pública a ASSOCIAÇÃO DOS FILHOS E AMIGOS DE GUARABIRA, com sede à Av. Cabo Branco, no 1780, João Pessoa - PB.
 
-**Art. 20** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário.
+**Art. 2º** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário.
 
 PALÃCIO DO GOVERNO DO ESTADO DA PARA!BA, em João Pessoa, 30 de novembro de 1990; 1020 da Proclamação da República.
 

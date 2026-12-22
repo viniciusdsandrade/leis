@@ -13,6 +13,8 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 339, de 03 de julho de 2012
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 ESTADO 1)O,N/fVI ASSEM\_ElA LBGlSLATIVA
 
 DECRETO LEGISLATlVO 0339 DE 3 DE JULHO DE 2012
@@ -23,9 +25,9 @@ o PRE IDE TE DA A EMBLEIA LEG I LATJVA DO E TADO DO PlAut Faco saber que 0 Poder
 
 DECRETO LEGl LATIVO
 
-**Art. 10** Fica aprovada a indicacao do nome de Francisco Soares Santos Filho para compor 0 Colendo Conselho Estadual de Educacao. na qualidade de Titular.
+**Art. 1º** Fica aprovada a indicacao do nome de Francisco Soares Santos Filho para compor 0 Colendo Conselho Estadual de Educacao. na qualidade de Titular.
 
-**Art. 20** Este Decreto Legislative entra em vigor na data de sua publicacao.
+**Art. 2º** Este Decreto Legislative entra em vigor na data de sua publicacao.
 
 PALACIO PETRONIO PORTELA, em Teresina (PI), 3 dejulho de 2012.
 

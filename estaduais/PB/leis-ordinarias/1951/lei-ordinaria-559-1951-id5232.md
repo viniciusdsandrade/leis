@@ -45,10 +45,10 @@ Publicada no DIáRio OFICIAL desta data. SECRETARIa DO GOVERNO, 2-Outubro-1951 S
 
 **Parágrafo único** - Transportando cargas par ticulares, os caminhões do S.E.A. terão distintivos em suas placas afim de que sejam cobrados nos Postos Fiscais, os impostos devidos.
 
-**Art. 60** - Fica criado o cargo de Superin - tendente, em comissão, do S.E.A., diretamente subordinado ao Governador do Estado, com os vencimentos de 0) 5 000,00 (cinco mil cruzeiros) mensais, com direito à diária de ($ 70,00, quando em viagem.
+**Art. 6º** - Fica criado o cargo de Superin - tendente, em comissão, do S.E.A., diretamente subordinado ao Governador do Estado, com os vencimentos de 0) 5 000,00 (cinco mil cruzeiros) mensais, com direito à diária de ($ 70,00, quando em viagem.
 
-**Art. 70** - O Superintendente podera requisi tar os funcionarios de que necessitar para o funcionamento do SIE.A.
+**Art. 7º** - O Superintendente podera requisi tar os funcionarios de que necessitar para o funcionamento do SIE.A.
 
 Art. 8e - Fica aberto o crédito especial de $ 6 000 000,00 (seis milhões de cruzeiros), que o Tesouro 1rá depositando no Banco do Estado da Paraíba S/A, em caráter rotativo, conforme as necessidades do S.E.A.
 
-**Art. 90** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 29 de setembro de 1951; 632 da Proclamação da República.
+**Art. 9º** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 29 de setembro de 1951; 632 da Proclamação da República.

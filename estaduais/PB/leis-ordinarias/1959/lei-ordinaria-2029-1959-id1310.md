@@ -21,8 +21,8 @@ LEI N.° 2.029, DE 7 DE ABRIL Eleva pensão.
 
 O Presidente da Assembléia faz saber que o Poder Legislativo do Estado decreta e promulga a seguinte Lei:
 
-**Art. 19** - Fica elevada para 0$ 800,00 (oitocentos cruzeiros), a pensão mensal concedida ao ex-Guarda Notumo 3g verino Severo Junior, da Guarda Noturna de João Pessoa, Pela Lei n° 1.129, de ll de Janeiro de 1955.
+**Art. 1º** - Fica elevada para 0$ 800,00 (oitocentos cruzeiros), a pensão mensal concedida ao ex-Guarda Notumo 3g verino Severo Junior, da Guarda Noturna de João Pessoa, Pela Lei n° 1.129, de ll de Janeiro de 1955.
 
-**Art. 28** - É Autorizado o Govêrno do Estado a abrir, no presente exercício, o crédito especial de €$ 900,00 (ng vecentos cruzeiros), para fazer face à despesa ora criadas
+**Art. 2º** - É Autorizado o Govêrno do Estado a abrir, no presente exercício, o crédito especial de €$ 900,00 (ng vecentos cruzeiros), para fazer face à despesa ora criadas
 
-**Art. 38** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrario. Paço da Assembléia Legislativa do Estado da Pa raíba, 7 de Abril de 1959% Que Semana dine PRESIDENTE Pai Karantas SECRETÁRIO 1• Tares est SECRETÁRIO 2ª
+**Art. 3º** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrario. Paço da Assembléia Legislativa do Estado da Pa raíba, 7 de Abril de 1959% Que Semana dine PRESIDENTE Pai Karantas SECRETÁRIO 1• Tares est SECRETÁRIO 2ª

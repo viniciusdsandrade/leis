@@ -21,7 +21,7 @@ LEI N.° 5.009 de dezembro Altera a Lei nº 4.273, de 21 de agosto de 1981, e de
 
 O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 10** - 0 § 20 do art. 10 da Lei n° 4.273, de 21 de agosto de 1981, passa a vigorar com a seguinte redação: "Art. 12 - ......••
+**Art. 1º** - 0 § 20 do art. 10 da Lei n° 4.273, de 21 de agosto de 1981, passa a vigorar com a seguinte redação: "Art. 12 - ......••
 
 **§ 20** - As categorias funcionais do Grupo Polícia Civil su jeitos ao regime jurídico estabelecido nesta Lei são:
 
@@ -29,13 +29,13 @@ I - Nível Superior: Delegado de Polícia Civil, Perito Cri minal, Perito Médic
 
 II - Nível Médio: Agente de Investigação, Papiloscopista Policial, Escrivão de Polícia, Auxiliar de Perito, Mo torista Policial e Agente de Telecomunicações Poli ciais".
 
-**Art. 29** - Poderão ser enquadrados nas classes iniciais das categorias de Motorista Policial e Agente de Telecomunicações Poli ciais os motoristas e operadores de rádio do Quadro de Pessoal do Esta do, lotados na Secretaria da Segurança Pública na data da publicação
+**Art. 2º** - Poderão ser enquadrados nas classes iniciais das categorias de Motorista Policial e Agente de Telecomunicações Poli ciais os motoristas e operadores de rádio do Quadro de Pessoal do Esta do, lotados na Secretaria da Segurança Pública na data da publicação
 
 Fls. 02 desta Lei.
 
 Parágrafo Único - As vagas remanescentes das categorias funcionais de que trata o "caput" desta artigo, serão preenchidas através de concurso público.
 
-**Art. 39** - Os cargos que compõem as categorias funcionais do Grupo Polícia Civil são desdobrados em quatro clas ses: A, B, C e Especial.
+**Art. 3º** - Os cargos que compõem as categorias funcionais do Grupo Polícia Civil são desdobrados em quatro clas ses: A, B, C e Especial.
 
 **Art. 49** - Fica extinta a categoria funcional de Técnico de Investigações.
 

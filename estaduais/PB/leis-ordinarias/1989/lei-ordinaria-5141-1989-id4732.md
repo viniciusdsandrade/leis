@@ -25,7 +25,7 @@ O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta 
 
 Art. lQ - Fica reconhecida de Utilidade Pública a Fundação Rui Bezerra Cavalcanti com sede na Capital do Estado.
 
-Art. 2Q - A presente Lei entra em vigor na data da sua publicação, revogadas as disposições em contrário.
+Art. 2º - A presente Lei entra em vigor na data da sua publicação, revogadas as disposições em contrário.
 
 PALÃCIO DO GOVERNO DO ESTADO DA PARA!BA, em João Pessoa, 24 de maio de 1989; lOlQ da Proclamação da República.
 

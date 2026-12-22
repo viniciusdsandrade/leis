@@ -21,10 +21,10 @@ LEI N° 275, DE 15 DE DEZEMBRO DE 1948 Concede pensão à viúva e de filhos men
 
 O Presidente da Assembléia faz saber que o Poder Legislativo do Estado decreta e promulga a seguinte Lei:
 
-**Art. 18** - Fica concedida a D. Maria Celestina Le al e aos menores José Anchieta Leal, João Leal Filho, Edith Go mes Leal e Maria de Lourdes Leal, respectivamente, viúva e filhos do oficial de justiça, João Pereira Leal, uma pensão mensal de quatrocentos cruzeiros ( ($ 400,00 ), nos termos e condi ções do art. 38, §§ 18 e 28 da Lei n° 129, de 23 de Setembro de 1948.
+**Art. 1º** - Fica concedida a D. Maria Celestina Le al e aos menores José Anchieta Leal, João Leal Filho, Edith Go mes Leal e Maria de Lourdes Leal, respectivamente, viúva e filhos do oficial de justiça, João Pereira Leal, uma pensão mensal de quatrocentos cruzeiros ( ($ 400,00 ), nos termos e condi ções do art. 38, §§ 18 e 28 da Lei n° 129, de 23 de Setembro de 1948.
 
-**Art. 28** - Do orçamento da despesa deverá constar a verba anual de quatro mil e oitocentos cruzeiros ($4.800,00) para atender ao disposto no artigo anterior.
+**Art. 2º** - Do orçamento da despesa deverá constar a verba anual de quatro mil e oitocentos cruzeiros ($4.800,00) para atender ao disposto no artigo anterior.
 
-**Art. 38** - Esta Lei entrará em vigor a partir de 18 de Janeiro de 1949, revogadas as disposições em contrário. Paço da Assembléia Legislativa do Estado da Pa - raíba, em 15 de Dezembro de 1948. -Haria ditisolanki YEPM/
+**Art. 3º** - Esta Lei entrará em vigor a partir de 18 de Janeiro de 1949, revogadas as disposições em contrário. Paço da Assembléia Legislativa do Estado da Pa - raíba, em 15 de Dezembro de 1948. -Haria ditisolanki YEPM/
 
 Publicado no DIARIO OFICIAL de 17 de demembro corrente• SECRETARIA ASEMBLEÍA, 17-Dezembro-1948 1° Secretario

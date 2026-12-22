@@ -21,7 +21,7 @@ LEI N. 1.465, de 11 de abril Altera denominação de car reifa funcional e da ou
 
 O Governador do EstadO da Paralba: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 10** - A carre1ra de Educadora Sanitária, criada pelo Decreto-Lei n° 846, de 9 de agosto de 1946 e a função isolada de 1gual denominação, aprovada pelo Decreto n° 138, de 10 de Janeiro de 1949, passam a denominar-se Visitadora Sana taria. Paragrafo único - Dentro de trinta (30) dias, os servidores atingidos por êste decreto deverão apostilar, no Departamento do Serviço Público (D.S.P.), os seus respectivos ti tulos.
+**Art. 1º** - A carre1ra de Educadora Sanitária, criada pelo Decreto-Lei n° 846, de 9 de agosto de 1946 e a função isolada de 1gual denominação, aprovada pelo Decreto n° 138, de 10 de Janeiro de 1949, passam a denominar-se Visitadora Sana taria. Paragrafo único - Dentro de trinta (30) dias, os servidores atingidos por êste decreto deverão apostilar, no Departamento do Serviço Público (D.S.P.), os seus respectivos ti tulos.
 
 **Art. 2°** - Revogam-se as disposições em contrá rio. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 11 de abril de 1956, 680 da Proclamação da Repúbli ca • Hario Miliss
 

@@ -21,7 +21,7 @@ LEI N. 1.700 de 9 de Abril de 19 57. Institui o Fundg de Fomen to da Produção 
 
 O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 18** - É instituído, na Secretaria da 4gr1 cultura, Indústria e Conércio, o Fundo de Forento da Produção.
+**Art. 1º** - É instituído, na Secretaria da 4gr1 cultura, Indústria e Conércio, o Fundo de Forento da Produção.
 
 **Art. 2°** - Constituer recursos do Fundo instituido na presente Lei:
 
@@ -47,9 +47,9 @@ h) - as dotações orçamentardas e outros recursos que lhe forer destinados.
 
 art. 4º - a movimentação dos recursos far-se-á por neio de adiantamento, autorizados pelo secretário da 4gricu] tura quando de importâncias não superiores a 0$ 50.000,00 (cinque ta mil cruzeiros) e pelo Chefe do Poder Executivo nos demais ca - sos.
 
-**Art. 58** - Fica criada, na Secretaria da Agricultura, a Divisão Econômica, incumbida da arrecadação e aplicação dos recursos do Fundo.
+**Art. 5º** - Fica criada, na Secretaria da Agricultura, a Divisão Econômica, incumbida da arrecadação e aplicação dos recursos do Fundo.
 
-**Art. 68** - A Divisão Econômica será dirigida por um Agrônono de reconhecida capacidade técnica e administrativa, ne diante gratificação mensal de 6 1.000,00 (hum nil cruzeiros).
+**Art. 6º** - A Divisão Econômica será dirigida por um Agrônono de reconhecida capacidade técnica e administrativa, ne diante gratificação mensal de 6 1.000,00 (hum nil cruzeiros).
 
 **Art. 7°** - Compete, ainda, à Divisão Econômica:
 
@@ -65,11 +65,11 @@ e) - instituir, gratuitamente, o registro pessoal de rendeiros e meieiros;
 
 f) - a realização de leilbes e a venda de animais e material da Secretaria da Agricultura.
 
-**Art. 80** - à revenda de animais e maquinas agrícolas sera feita a agricultores e criadores registrados na Secretaria, mediante paganento à vista ou à prazo não excedente de três
+**Art. 8º** - à revenda de animais e maquinas agrícolas sera feita a agricultores e criadores registrados na Secretaria, mediante paganento à vista ou à prazo não excedente de três
 
 - 3 - (3) anos.
 
-**Art. 98** - A Divisão Econômica reretera, mensalmente, ao Secretário da Agricultura, una demonstração do movimento realizado, e à Secretaria das finanças, até 31 de Janeiro de cada a no, a prestação de contas acompanhada do balanço financeiro do exer cício, para a devida apreciação e julgamento pelos órgãos competentes •
+**Art. 9º** - A Divisão Econômica reretera, mensalmente, ao Secretário da Agricultura, una demonstração do movimento realizado, e à Secretaria das finanças, até 31 de Janeiro de cada a no, a prestação de contas acompanhada do balanço financeiro do exer cício, para a devida apreciação e julgamento pelos órgãos competentes •
 
 **Art. 10°** - A requisição de suprimentos será fej ta mediante cheques nominais, assinados pelo Diretor da Divisão e Visados pelo Secretario da Agricultura.
 

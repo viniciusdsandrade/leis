@@ -21,9 +21,9 @@ LEI N.° 4.477 de 19 83 Reconhece de utilidade pública a ASSOCIAÇÃO MATERNO I
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 18** - Fica reconhecido de utilidade públi ca a Associação Materno Infantil, do povoado denominado JUA , do município de Salgado de São Felix, cuja sigla ASSOMI-juã;
+**Art. 1º** - Fica reconhecido de utilidade públi ca a Associação Materno Infantil, do povoado denominado JUA , do município de Salgado de São Felix, cuja sigla ASSOMI-juã;
 
-**Art. 29** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. PALÁCIO DO GOVERNO DA PARAÍBA, em João Pessoa, de junho de 1983; 95% da Proclamação da República.
+**Art. 2º** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. PALÁCIO DO GOVERNO DA PARAÍBA, em João Pessoa, de junho de 1983; 95% da Proclamação da República.
 
 NILSON LEITE BRAGA | covernador
 

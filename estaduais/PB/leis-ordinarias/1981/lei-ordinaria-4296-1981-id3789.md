@@ -25,6 +25,6 @@ O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e
 
 VII - Ultrapassar 02 (dois) anos de afastamento, continuos ou não, agregado em virtude de ter sido empossado em cargo público civil, não eletivo, inclusive de administração indireta, excetua do o de natureza policial militar"). "Art. 137 - Excetuados os casos de carácter punitivo, o policial militar que, em virtude da aplicação desta Lei, faça jus, men salmente, a uma remuneração inferior à que vinha percebendo, terá direi to a um complemento igual ao valor da diferença encontradaồi
 
-**Art. 29** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. PALÁCIO DO GOVERNO DO ESTADO DA PARAIBA, em João Pessoa, 06 de novembro de 1981; 939 da Proclamação da República. ( Tarcisio de Miranda Burity ) GOVERNADOR ( Geraldo Amorim Navarro ) SECRETÁRIO DA SEGURANÇA POBLICA
+**Art. 2º** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. PALÁCIO DO GOVERNO DO ESTADO DA PARAIBA, em João Pessoa, 06 de novembro de 1981; 939 da Proclamação da República. ( Tarcisio de Miranda Burity ) GOVERNADOR ( Geraldo Amorim Navarro ) SECRETÁRIO DA SEGURANÇA POBLICA
 
 PUBLICADO NO D. OFICIAL DESTA DATA Em / //// 198L 901.

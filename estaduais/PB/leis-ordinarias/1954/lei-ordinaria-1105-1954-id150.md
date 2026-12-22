@@ -21,10 +21,10 @@ LEI NO 1.105, DE 15 DE DEITABRO DE 1954. concede-lhe auxilio e abri bazana, cred
 
 O Presidente da Assembléia fas saber que o Poder Ja gislativo do Estado decreta e promlga a seguinte lei:
 
-**Art. 18** - É considerada de ut1lidado pública a Bosta dade Patrocinadora do Ensipo Secundário e Técnico em Itabaiana.
+**Art. 1º** - É considerada de ut1lidado pública a Bosta dade Patrocinadora do Ensipo Secundário e Técnico em Itabaiana.
 
-**Art. 28** - Pica concedido un auxilio de 0$ 50.000,00 ( cinquenta mil cruzeiros) para a aquisição dos Cabinôtes de Físice, Química e História Natural da Escola Técnica de Comércio MD. Bos - coồại mantida pela mesna Sociedade.
+**Art. 2º** - Pica concedido un auxilio de 0$ 50.000,00 ( cinquenta mil cruzeiros) para a aquisição dos Cabinôtes de Físice, Química e História Natural da Escola Técnica de Comércio MD. Bos - coồại mantida pela mesna Sociedade.
 
-**Art. 38** - Para ocorrer às despesas criadas pela presente Lei, fica o Govêrno do Estado autorizado a abrir o créditosa cossário.
+**Art. 3º** - Para ocorrer às despesas criadas pela presente Lei, fica o Govêrno do Estado autorizado a abrir o créditosa cossário.
 
-**Art. 48** - A presente Lai entrará en vigor na data de sua publicação, revogadas as disposições em contrário. do Estado da Paraíba, Paço da Assembléia Legislati 15 de Desembro de 1954. Cadore SECRETÁRIO (Publicada no DIÁRIO DA ASSEMBLEIA de 19-13-54)
+**Art. 4º** - A presente Lai entrará en vigor na data de sua publicação, revogadas as disposições em contrário. do Estado da Paraíba, Paço da Assembléia Legislati 15 de Desembro de 1954. Cadore SECRETÁRIO (Publicada no DIÁRIO DA ASSEMBLEIA de 19-13-54)

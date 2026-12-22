@@ -21,7 +21,7 @@ LEI N. 2.109 de 8 de de 19 59 Maio Aut riza o Govêrno do Estado a abrir crédit
 
 O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 12** - Pica autorizado o Govêrno do Estado a abrir crédito especial até a importância de 0€ 200.000,00 (duzentos mil cruzeiros) a fim de atender ao que preceitúa a lei nº 1.903, de 10 de Dezembro de 1958.
+**Art. 1º** - Pica autorizado o Govêrno do Estado a abrir crédito especial até a importância de 0€ 200.000,00 (duzentos mil cruzeiros) a fim de atender ao que preceitúa a lei nº 1.903, de 10 de Dezembro de 1958.
 
 **Art. 2º** - üsta Lei entrará em vigor na data de sua publicação, revos des as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 8 de maio de 1959; 71º da Proclamação da República.
 

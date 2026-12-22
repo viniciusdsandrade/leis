@@ -23,7 +23,7 @@ O GOVERNADOR D([) ESTADO DA PARAÍBA:
 
 Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 10** Esta lei estabelece normas de proteção a saúde e de responsabilidade por dano ao consumidor, nos termos do artigo 24, incisos V, VIII e XII, da Constituição Federal, para criação de ambientes de uso coletivo livres de produtos fumígenos.
+**Art. 1º** Esta lei estabelece normas de proteção a saúde e de responsabilidade por dano ao consumidor, nos termos do artigo 24, incisos V, VIII e XII, da Constituição Federal, para criação de ambientes de uso coletivo livres de produtos fumígenos.
 
 Art. 2· Fica proibido no território do Estado da Paraíba, em ambientes de uso coletivo, públicos ou privados, o consumo de cigarros, cigarri lhas, charutos ou de qualquer outro produto fumígeno , derivado ou não do tabaco.
 

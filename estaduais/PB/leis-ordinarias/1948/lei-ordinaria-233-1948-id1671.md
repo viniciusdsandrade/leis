@@ -21,8 +21,8 @@ LEI N. 233 Autoriza abertura de crér dito para aquisição de terren o.
 
 O Governador do Estado da Paraíba; Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei :
 
-**Art. 12** - Fica autorizado o Govêrno do Estado a abrir o crédito de cento e cinquenta mil cruzeiros ( ...C) 150.000,00) para aquisição de um terreno, nesta Capital, des tinado à construção de um edifício para a sede de Inspetoria Regional de Estatística Municipal .
+**Art. 1º** - Fica autorizado o Govêrno do Estado a abrir o crédito de cento e cinquenta mil cruzeiros ( ...C) 150.000,00) para aquisição de um terreno, nesta Capital, des tinado à construção de um edifício para a sede de Inspetoria Regional de Estatística Municipal .
 
-**Art. 22** - Revogam-se as disposições em contrá rio. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 30 de novembro de 19/18; 602 da Proclamação da República. Cruel Linguais atlangBiella PU -
+**Art. 2º** - Revogam-se as disposições em contrá rio. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 30 de novembro de 19/18; 602 da Proclamação da República. Cruel Linguais atlangBiella PU -
 
 Publicado no dia 2 de dezembro corrente no DIÁRIO OFICIAL sBakerkate

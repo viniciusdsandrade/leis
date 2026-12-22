@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; Processo 42415/1988 Nor
 fonte: "https://legislacao.portoalegre.rs.gov.br/norma/24430"
 fonte_texto: "https://legislacao.portoalegre.rs.gov.br/media/sapl/public/normajuridica/sirel/LC%20182.pdf"
 sha256_fonte: "20943b614d297ac4b78e827d659e371d31d14065ee347b4decae4be8ff11d8bd"
-sha256_texto: "328bd65a4d84f0604144f60d6f1ad2f49c8e436f9ce4c4bf11fd7f56e38a9c1d"
+sha256_texto: "f8402d9198f9a9dbc34ffec2f949dbcae0984bd16593f50766c84bfa7b559099"
 baixado_em: "2026-12-07"
 ---
 
@@ -33,7 +33,7 @@ LEI COMPLEMENTAR Nº 182 Dispoe sobre a urbanizaçao da orla do Rio Guaiba, entr
 
 **Parágrafo único** - Os recursos referidos neste artigo serão realizados em moeda corrente nacional e obedecerá ao cronograma de alienação e obras públicas a ser aprovado pela Comissão Coordenadora do Projeto Praia do Guaíba.
 
-**Art. 38** - Ficam desafetadas as áreas descritas no item 4 do Anexo I, tornando-se bens patrimoniais, para realização das alienações referidas no art. 1º.
+**Art. 3º** - Ficam desafetadas as áreas descritas no item 4 do Anexo I, tornando-se bens patrimoniais, para realização das alienações referidas no art. 1º.
 
 **Art. 4º** - Fica autorizado para concessão de uso as áreas EE1, EE2, EE3, EE5, EE6, EE7, EE8, EE9, EE10, EE11 e EE12.
 

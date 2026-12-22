@@ -21,18 +21,18 @@ LEI N.° 4.934 , de 2 de Julho Introduz modificações na legislação pertinent
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 18** - O inciso IX, do artigo 39, e artigo 13, da
+**Art. 1º** - O inciso IX, do artigo 39, e artigo 13, da
 
 Lei n° 4.687, de 04 de março de 1985, passam a vigorar com a seguinte redação: "Inciso IX - Dos órgãos supervisionados: - Fundação Espaço Cultural da Paraíba - FUNESC - Fundação Casa de José Américo - FUJA" "Artigo 13 - A Fundação Espaço Cultural da Paraíba - FUNESC é uma entidade dotada de personalidade juri dica de direito privado, com patrimônio próprio e autonomia administrativa e financeira, regendo-se pela Lei n° 4315, de 04 de dezembro de 1981, e suas alterações, e demais normas de direito civil aplicáveis às fundações".
 
-**Art. 28** - Fica o Governo do Estado autorizado a trans ferir para o patrimônio da Fundação Espaço Cultural da Paraíba-FUNESC todos os bens móveis e imóveis necessários ao seu pleno funcionamen to, na forma disposta no artigo 40 da Lei nº 4.315, de 04 de dezembro de 1981.
+**Art. 2º** - Fica o Governo do Estado autorizado a trans ferir para o patrimônio da Fundação Espaço Cultural da Paraíba-FUNESC todos os bens móveis e imóveis necessários ao seu pleno funcionamen to, na forma disposta no artigo 40 da Lei nº 4.315, de 04 de dezembro de 1981.
 
 PUBLICADO NO D. OFICIAL DESTA DATA fm 03/07 / 1987 SECRETARIA DO GOVERNO REPUBLICADO NO D. OFICIAL DESTA DATA imo4/ 07/ 1987 SECRETARIA DO GOVERNO
 
 Fls. 02
 
-**Art. 39** - A Fundação Espaço Cultural da Paraí ba - FUNESC tera por sede de funcionamento as instalações físicas do Espaço Cultural José Lins do Rego.
+**Art. 3º** - A Fundação Espaço Cultural da Paraí ba - FUNESC tera por sede de funcionamento as instalações físicas do Espaço Cultural José Lins do Rego.
 
-**Art. 49** - Revogados os artigos 22, 23 e 31 da
+**Art. 4º** - Revogados os artigos 22, 23 e 31 da
 
 Lei n° 4.687, de 04 de março de 1985, e demais disposições em con trário, esta Lei entra em vigor na data de sua publicação. PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, Repú João Pessoa 2 de Julho de 1987; 999 da Proclamação da blica. TA TETO DE TENDA BURTI GOVERNADOR

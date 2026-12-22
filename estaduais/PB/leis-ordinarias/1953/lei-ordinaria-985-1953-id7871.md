@@ -59,7 +59,7 @@ funcionamento da Justiça, na conformidade da legislação vigen te, e com juris
 
 **Art. 5** D - Os feitos pendentes, sejam de natureza civil, sejam de natureza criminal, inici ados na Comare a de Pombal, serão remetidos à Comar ca de Malta, onde serão prQ cessados e julgados.
 
-**Art. 60** - Fica fazendo parte da Comarca e a ela pertencendo o Cartório de Registro Civil das Pe ssoas Nat~ rais do antigo distrito de l·falta, e fica criado, na nova Comarca um Cartório de Tabelião Público e de Notas, Oficial do Registro de Imóveis, Re gistro Facultativo de T{tulos e Doeu mentos, de Protestos de Letras e Escrivão do Cível, Órfãos e seus anexos, do Crime e Execuções Criminais.
+**Art. 6º** - Fica fazendo parte da Comarca e a ela pertencendo o Cartório de Registro Civil das Pe ssoas Nat~ rais do antigo distrito de l·falta, e fica criado, na nova Comarca um Cartório de Tabelião Público e de Notas, Oficial do Registro de Imóveis, Re gistro Facultativo de T{tulos e Doeu mentos, de Protestos de Letras e Escrivão do Cível, Órfãos e seus anexos, do Crime e Execuções Criminais.
 
 **Art. 7** D - Fica extinto o Sub-Comissariado de POlícia do antigo distrito e criado o Comissariado de Políci a do município de Malta, com os r espectivos suplentes, na forma da lei vigente.
 

@@ -21,8 +21,8 @@ LEI N. 941, de 26 de outubro de 19 53 Reconhece de utilidade publica a Escola T�
 
 O Governador do Estado da Paralba; Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 10** - Fica reconhecida de ut1lidade públi ca a Escola Técnica de Comércio de Cajazeiras, instalada na cida de do mesmo nome, dêste Estado.
+**Art. 1º** - Fica reconhecida de ut1lidade públi ca a Escola Técnica de Comércio de Cajazeiras, instalada na cida de do mesmo nome, dêste Estado.
 
-**Art. 20** - Revogam¿Se as disposições em contré rio. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 26 de outubro de 1953$ 650 da Proclamação da República. Dia traule de ling
+**Art. 2º** - Revogam¿Se as disposições em contré rio. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 26 de outubro de 1953$ 650 da Proclamação da República. Dia traule de ling
 
 Publicada no DIÁRIO OFICIAL de 1ª do corrente SECRETARÍA DO GOVÊRNO, 3-Novembro 1953

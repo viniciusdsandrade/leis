@@ -21,8 +21,8 @@ LEI N.° 4.849 , de 11 de de 19 86 julho "Denomina de Profa. MARIA DAS MERCÊS C
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 18** - Fica denominada de Escola Estadual de 19 Grau "professora MARIA DAS MERCÊS CORREIA CAVALCANTI", o antigo Grupo Escolar do Sítio Cajazeiras, situado no Distrito de Guarita, Município de Itabaiana.
+**Art. 1º** - Fica denominada de Escola Estadual de 19 Grau "professora MARIA DAS MERCÊS CORREIA CAVALCANTI", o antigo Grupo Escolar do Sítio Cajazeiras, situado no Distrito de Guarita, Município de Itabaiana.
 
-**Art. 29** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, de 1986; 989 da Proclamação da República. 11 de julho MILTON BEZERRA CABRAL GOVERNADOR José Loureiro Lopes Secretário da Educação
+**Art. 2º** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, de 1986; 989 da Proclamação da República. 11 de julho MILTON BEZERRA CABRAL GOVERNADOR José Loureiro Lopes Secretário da Educação
 
 Publicado no D. Oticia) dasta data Em 151 07 1 486 Aquells

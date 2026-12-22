@@ -23,9 +23,9 @@ o GOVERNADOR DO ESTADO DA PARAioA:
 
 Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 10** Fica instituído no calendário estadual o Dia Estadual em Memória das Vítimas de Acidentes e Doenças do Trabalho, que se comemora no dia 28 de Abri l.
+**Art. 1º** Fica instituído no calendário estadual o Dia Estadual em Memória das Vítimas de Acidentes e Doenças do Trabalho, que se comemora no dia 28 de Abri l.
 
-**Art. 20** A Assembléia Legislativa poderá, mediant~ solicitação, priorizar o tributo a essas vítimas quando da definição do tema a ser abordado em Sessões Especiais e Solenes realizadas no mês de Abril de cada ano.
+**Art. 2º** A Assembléia Legislativa poderá, mediant~ solicitação, priorizar o tributo a essas vítimas quando da definição do tema a ser abordado em Sessões Especiais e Solenes realizadas no mês de Abril de cada ano.
 
 **Art. 3°** Os eventos a serem realizados nessa data poderão ser coordenados por entidades representativas dos trabalhadores, especialmente entidades dos trabalhadores da área de saúde, em conjunto com órgãos públicos e privados que atuam nas áreas de segurança do trabalho e saúde do trabalhador.
 

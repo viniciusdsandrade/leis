@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 406, de 15 de junho de 1992
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 fl ^a
 
 LEI NQ 406 DE 15 DE JUNHO DE 1992
@@ -27,13 +29,13 @@ faço saber que a Assembléia Legislativa decreta e eu sanciono a se guinte Lei:
 
 **Art. 1°** - Ficam criados os cargos efetivos, cargos em comissão e funções gratificadas com os vencimen tos correspondentes da Fundação Escola de Serviço Público de Rondo nia-FUNSEPRO, de conformidade com os anexos I, II e III a esta Lei.
 
-Art. 2Q - Aos servidores que, na da ta da publicação desta Lei percebam retribuição superior ao limite fixado, fica assegurada a percepção de diferença, como vantagem pes\_ soai, expressa em valor fixo, nominalmente identificável, a ser ab sorvida pelos aumentos e reajustes, inclusive automáticos e superve nientes.
+Art. 2º - Aos servidores que, na da ta da publicação desta Lei percebam retribuição superior ao limite fixado, fica assegurada a percepção de diferença, como vantagem pes\_ soai, expressa em valor fixo, nominalmente identificável, a ser ab sorvida pelos aumentos e reajustes, inclusive automáticos e superve nientes.
 
 **Art. 3°** - Fica incorporado ao venci mento, o abono salarial concedido pela Lei nQ 346, de 12 de dezem bro de 1991, no valor de Cr$ 50.000,00 (Cinqüenta mil cruzeiros).
 
-Art. 4Q - As gratificações e os sala rios menc 1Q, serão reajustados no mesmo período e índices d ão Direta do Estado.
+Art. 4º - As gratificações e os sala rios menc 1Q, serão reajustados no mesmo período e índices d ão Direta do Estado.
 
-Art. 5Q - As despesas decorrentes da
+Art. 5º - As despesas decorrentes da
 
 J
 
@@ -47,9 +49,9 @@ $> ^./\* <\* «\*' tf
 
 aplicação desta Lei, correrão â conta da dotação orçamentária pró pria, suplementada, se necessário.
 
-Art. 6Q - Esta Lei entra em vigor na data de sua publicação, retroagindo seus efeitos a partir de IQ de fevereiro de 1992.
+Art. 6º - Esta Lei entra em vigor na data de sua publicação, retroagindo seus efeitos a partir de IQ de fevereiro de 1992.
 
-Art. 7Q - Revogam-se as disposições em contrário.
+Art. 7º - Revogam-se as disposições em contrário.
 
 Palácio do Governo do Estado de Ron
 

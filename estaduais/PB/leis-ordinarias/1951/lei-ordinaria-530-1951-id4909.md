@@ -29,7 +29,7 @@ o Governador do Estado da Paralba, Faço saber que o Poder Legislativo decreta e
 
 , Art. lQ - Fica elevada a categoria de cidã , de a atual vila de são João do Cariri, e para ela trans:feri- , , da a sede do Hunicipio e da Comarca de são João do cariri.
 
-Art. 2Q - A instalação se veri:ficará no dia 2 de Abril do corrente ano.
+Art. 2º - A instalação se veri:ficará no dia 2 de Abril do corrente ano.
 
 , Art. 3 Q - Revogam-se as disposições em con trario. , A , Palacio do Governo do Estado da Paraiba,em João Pessoa, 17 de :fevereiro de 1951; 63 Q da Proclamação da , Republica.
 

@@ -12,7 +12,7 @@ versao_texto: "texto integral anexado no SAPL municipal; Autor Executivo Municip
 fonte: "https://sapl.joaopessoa.pb.leg.br/norma/15651"
 fonte_texto: "https://sapl.joaopessoa.pb.leg.br/media/sapl/public/normajuridica/2013/15651/15651_texto_integral.pdf"
 sha256_fonte: "d19984612af73db42fff6260dff5b296921f05361f6fa66860b48ef9bc7a6bce"
-sha256_texto: "82c690e3a54919609d77299983f9fe434ceb1dd6f8e81915edd7185ae996f349"
+sha256_texto: "b671f8b6508b1818d32336b3fb251063123b39ec637058e1f66bdb391334110c"
 baixado_em: "2026-12-22"
 ---
 
@@ -34,7 +34,7 @@ O PREFEITO DO MUNICÍPIO DE JOÃO PESSOA, ESTADO DA PARAÍBA, FAÇO SABER QUE O 
 
 quando proprietário de um único veículo de aluguel por ele próprio dirigido ou dirigido por condutor auxiliar; ou
 
-**Art. 29** Esta Lei Complementar entra em vigor na data de sua publicação, retroagindo seus efeitos allo de janeiro de 2012.
+**Art. 2º** Esta Lei Complementar entra em vigor na data de sua publicação, retroagindo seus efeitos allo de janeiro de 2012.
 
 PAÇO DO GABINETE DA PREFEITURA MUNICIPAL DE JOÃO PESSOA-PB, em 21 de janeiro de 2013.
 

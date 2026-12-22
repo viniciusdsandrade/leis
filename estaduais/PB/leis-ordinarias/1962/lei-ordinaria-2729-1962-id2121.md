@@ -21,8 +21,8 @@ LEI N. 2.729 de 2 de JANEIRO de 1962 Autoriza o Govêrno do Estado e construir p
 
 O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 12** - Fica o Govêrno do Estado autorizado a construir um predio destinado ao Posto Médico da cidade de Serra Branca, deste Estado.
+**Art. 1º** - Fica o Govêrno do Estado autorizado a construir um predio destinado ao Posto Médico da cidade de Serra Branca, deste Estado.
 
-**Art. 29** - Para ocorrer às despesas do artigo anterior, fica o Poder Executivo autorizado a abrir pela Secre taria competente crédito especial até 0$600.000,00(seiscen - tos mil cruzeiros).
+**Art. 2º** - Para ocorrer às despesas do artigo anterior, fica o Poder Executivo autorizado a abrir pela Secre taria competente crédito especial até 0$600.000,00(seiscen - tos mil cruzeiros).
 
-**Art. 39** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 2 de janeiro de 1962; 73º da Proclamagão da Repú - blica. ediu
+**Art. 3º** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 2 de janeiro de 1962; 73º da Proclamagão da Repú - blica. ediu

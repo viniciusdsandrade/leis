@@ -21,7 +21,7 @@ LEI N.O 4.455 de 19°3 de Modifica a estrutura 0188 nizacional básica da Admini
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 10** - A organização básica do Poder Executivo de que trata a lei n° 3.936/77, passa a vigorar com a seguinte estrutura:
+**Art. 1º** - A organização básica do Poder Executivo de que trata a lei n° 3.936/77, passa a vigorar com a seguinte estrutura:
 
 I - GOVERNADORIA
 
@@ -79,11 +79,11 @@ j) Secretaria de Saneamento e Habitação 1) Secretaria de Esportes e Turismo
 
 m) Secretaria de Recursos Hídricos
 
-**Art. 29** - Fica criado o cargo de Secretário do Governo, símbolo SE-1.
+**Art. 2º** - Fica criado o cargo de Secretário do Governo, símbolo SE-1.
 
 **Art. 3º** - Fica transformada em Casa Civil do Governador o atual Cabinete Civil do Governador do Estado.
 
-**Art. 49** - 0 art. 21 da Lei nº 3.936, de 22 de novembro de 197?, passa a vigorar com a seguinte redação. "Art. 21 - À Casa Civil compete:
+**Art. 4º** - 0 art. 21 da Lei nº 3.936, de 22 de novembro de 197?, passa a vigorar com a seguinte redação. "Art. 21 - À Casa Civil compete:
 
 I - assessorar direta e pessoalmente o gover nador em assuntos políticos, sociais e partidários;
 
@@ -103,9 +103,9 @@ VII - Administrar os Palácios da Redenção, d
 
 VIII - exercer outras atividades correlatas".
 
-**Art. 52** - 0 art. 47 da Lei nº 3.936/77, passa a ter a seguinte redação: "Art. 47 - São atribuições de Diretores Gerais de Secretaria, Sub-Secretário Chefe da Casa Civil e Sub- -Secretário Chefe do Gabinete Militar".
+**Art. 5º** - 0 art. 47 da Lei nº 3.936/77, passa a ter a seguinte redação: "Art. 47 - São atribuições de Diretores Gerais de Secretaria, Sub-Secretário Chefe da Casa Civil e Sub- -Secretário Chefe do Gabinete Militar".
 
-**Art. 60** - Compete à Secretaria do Governo:
+**Art. 6º** - Compete à Secretaria do Governo:
 
 I - assessorar direta e pessoalmente o Governador no desempenho de suas atribuições, na área técnico-admi - nistrativo;
 

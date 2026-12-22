@@ -23,8 +23,8 @@ LEI N. 1.782gde 4 de de 1957 dezembro Autoriza o Poder Executivo a adquirir un a
 
 O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 18** - Fica autorizado o Poder Executivo a adquirir um automóvel para a Presidência do Tribunal de Justiça e outro para a Presidência do Tribunal Regional Eleitoral do Estado.
+**Art. 1º** - Fica autorizado o Poder Executivo a adquirir um automóvel para a Presidência do Tribunal de Justiça e outro para a Presidência do Tribunal Regional Eleitoral do Estado.
 
 **Art. 2°** - Fica, 1gualmente, autorizado o PO - der Executivo a abrir o crédito especial necessário para o - correr às despesas decorrentes da presente Le1.
 
-**Art. 30** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 4 de dezembro de 1957, 692 da Proclamação da Rg pública.
+**Art. 3º** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 4 de dezembro de 1957, 692 da Proclamação da Rg pública.

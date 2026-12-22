@@ -21,11 +21,11 @@ LEI N. 3.349 , de 22 de junho de 19 65 Reconhece de utilidade pública a "Socied
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 12** - É reconhecida de utilidade pública a "Sociedade Mantenedora Faculdade de Odontologia de Campina Grande" , fundada em 15 de abril de 1963, com sede e fôro na cidade de Campina Grande, tendo por finalidade a promoção e difusão do ensino da Odontologia.
+**Art. 1º** - É reconhecida de utilidade pública a "Sociedade Mantenedora Faculdade de Odontologia de Campina Grande" , fundada em 15 de abril de 1963, com sede e fôro na cidade de Campina Grande, tendo por finalidade a promoção e difusão do ensino da Odontologia.
 
-**Art. 22** - Fica o Govêrno do Estado autorizado a con ceder à referida entidade, em favor da Faculdade de Odontologia de Campina Grande, a subvenção anual de @$ 15.000.000 (quinze milhões de cruzeiros), a ser paga em parcelas mensais, destinada à aquisi ção de equipamentos e conclusão das obras do prédio respectivo.
+**Art. 2º** - Fica o Govêrno do Estado autorizado a con ceder à referida entidade, em favor da Faculdade de Odontologia de Campina Grande, a subvenção anual de @$ 15.000.000 (quinze milhões de cruzeiros), a ser paga em parcelas mensais, destinada à aquisi ção de equipamentos e conclusão das obras do prédio respectivo.
 
-**Art. 32** - É igualmente, autorizado o Poder Executivo a abrir crédito especial naquela importância, para atender ao cumprimento do dispôsto no artigo precedente.
+**Art. 3º** - É igualmente, autorizado o Poder Executivo a abrir crédito especial naquela importância, para atender ao cumprimento do dispôsto no artigo precedente.
 
 Art. 4e - Revogadas as disposições em contrário, a presente lei entrará em vigor na data de sua publicação. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 22 de junho de 1965; 77 da Proclamação da Repúbitas.
 

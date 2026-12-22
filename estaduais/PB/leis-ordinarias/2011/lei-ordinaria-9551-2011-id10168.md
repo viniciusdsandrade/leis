@@ -29,7 +29,7 @@ O GOVERNADOR DO ESTADO DA PARAÍBA:
 
 Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 10** Fica denominada de Antônio Soares Brasileiro, à bifurcação da estrada PB-364 (aproximadamente no KM 15- 16 sentido Piancó-Igaracy-Aguiar), a extensão de 3 Km de estrada, partindo do Trevo que dá acesso até a cidade de Igaracy, neste Estado.
+**Art. 1º** Fica denominada de Antônio Soares Brasileiro, à bifurcação da estrada PB-364 (aproximadamente no KM 15- 16 sentido Piancó-Igaracy-Aguiar), a extensão de 3 Km de estrada, partindo do Trevo que dá acesso até a cidade de Igaracy, neste Estado.
 
 **Art. 2°** Esta Lei entra em vigor na data de sua publicação.
 

@@ -21,8 +21,8 @@ LEI N° 274, DE 15 DE DEZEMBRO DE 1948 Aumenta para \* 400,00 mensais a pensao d
 
 O Presidente da Assembléia faz saber que o Poder Legislativo do Estado decreta e promulga a seguinte Lei:
 
-**Art. 18** - Fica aumentada para quatrocentos cru - zeiros mensais a pensão de ($ 200,00 concedida a D. Francelina de Almeida Cardoso, viuva do professor Manoel de Almeida Cardo SO •
+**Art. 1º** - Fica aumentada para quatrocentos cru - zeiros mensais a pensão de ($ 200,00 concedida a D. Francelina de Almeida Cardoso, viuva do professor Manoel de Almeida Cardo SO •
 
-**Art. 28** - Esta Lei entrará em vigor a 18 de Ja - neiro de 1949, devendo constar do orçamento da despesa verba ne cessária ao cumprimento do disposto no artigo anterior, revoga das as disposições em contrário. Paço da Assembléia Legislativa do Estado da Pa - raíba, em 15 de Dezembro de 1948. Jack ficheme partęł bluniszena banh YEPM/
+**Art. 2º** - Esta Lei entrará em vigor a 18 de Ja - neiro de 1949, devendo constar do orçamento da despesa verba ne cessária ao cumprimento do disposto no artigo anterior, revoga das as disposições em contrário. Paço da Assembléia Legislativa do Estado da Pa - raíba, em 15 de Dezembro de 1948. Jack ficheme partęł bluniszena banh YEPM/
 
 Publieado no DIÁRIO OFICIAL de 17 de desembre corrento. lª Secretari

@@ -27,15 +27,15 @@ Art. lQ - Fica concedido aos servidores civis e militares do Poder Executivo, an
 
 Parágrafo Onico - Estendem-se os efeitos desta lei aos proventos de aposentadoria e reforma e às pensões.
 
-Art. 2Q - O índice de antecipação ora concedido será deduzido quando da concessão do reajuste geral para os servidores estaduais.
+Art. 2º - O índice de antecipação ora concedido será deduzido quando da concessão do reajuste geral para os servidores estaduais.
 
-Art. 3Q - O disposto nesta lei aplica-se aos servidores das autarquias, órgãos de origem especial e fundações.
+Art. 3º - O disposto nesta lei aplica-se aos servidores das autarquias, órgãos de origem especial e fundações.
 
 Publlcarlo Diário Ofiicial DESTA DATA \c: Em, A 31 \_\_\_Q5\_ -~º- ~~~ Gnbinete Civil do Governuúo1
 
 • GOVERNO DO ESTADO DA PARAIBA Fl 02
 
-Art. 4Q - Esta lei entra em vigor na data de sua publicação.
+Art. 4º - Esta lei entra em vigor na data de sua publicação.
 
 Art. SQ - Revogam-se as disposições em contrário.
 

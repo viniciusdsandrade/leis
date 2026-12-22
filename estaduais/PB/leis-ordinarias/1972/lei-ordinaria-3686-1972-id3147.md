@@ -21,7 +21,7 @@ LEI N.°. 3.606 , de 09 de de 19 72 maio Autorize o Poder Executivo a doar terre
 
 O GOVERNADOR DO ESTADO DA PARAIBA I Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei :
 
-**Art. 12** - É o Poder Executivo autorizado a doar ao Ni nistério de Lerinha un terreno de forma retangular, con érea total de 1.650 m2, situado no loteamento Jerdin Tambeuzinho, com frente para a rua Abdies Gomes de Almcida, numa extensão de 75 metros, ao sul limitando-se con a Quadre Comercial, connosta dos lotes de nes. 15 a 28; ao leste com a rua Nandick Pilgueiras, numa extensão de 22 netros e ao oeste con a rua 14. Parágrefo único - No terreno de que treta este artico deverá ser construído un conjunto residencial destinado aos milita- ros da Lorinha de Guerra do Brosil, en serviço neste Estado.
+**Art. 1º** - É o Poder Executivo autorizado a doar ao Ni nistério de Lerinha un terreno de forma retangular, con érea total de 1.650 m2, situado no loteamento Jerdin Tambeuzinho, com frente para a rua Abdies Gomes de Almcida, numa extensão de 75 metros, ao sul limitando-se con a Quadre Comercial, connosta dos lotes de nes. 15 a 28; ao leste com a rua Nandick Pilgueiras, numa extensão de 22 netros e ao oeste con a rua 14. Parágrefo único - No terreno de que treta este artico deverá ser construído un conjunto residencial destinado aos milita- ros da Lorinha de Guerra do Brosil, en serviço neste Estado.
 
 **Art. 29** - O imóvel a que se refere cota Lei reverterá ao Patrimônio do Estado, caso não seja utilizado, pura o fin indica do no parágrafo único do art. 1e, dentro do prazo de 2 (dois) anos contado a partir de assinatura da escritura de doação.
 

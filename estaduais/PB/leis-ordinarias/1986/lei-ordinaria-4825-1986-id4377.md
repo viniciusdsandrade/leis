@@ -21,8 +21,8 @@ LEI N.º 4.825 , de 04 de de 19 86 junho "Reconhece de Utilidade Pública a ASSO
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 18** - Fica denominada de Utilidade Publica a ASSOCIAÇÃO DA IGREJA METODISTA, situada à Av. Saturnino de Brito, n° 63 - Centro neste município
+**Art. 1º** - Fica denominada de Utilidade Publica a ASSOCIAÇÃO DA IGREJA METODISTA, situada à Av. Saturnino de Brito, n° 63 - Centro neste município
 
-**Art. 28** - Esta Lei entrará em vigor na data de sua publicação. PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 04 de junho de 1986; 988 da Proclamação da República ivando / era avon cata RIVANDO BEZERRA CAVALCANTI Governador José Alves de Oliveira Secretário do Interior e Justiça
+**Art. 2º** - Esta Lei entrará em vigor na data de sua publicação. PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 04 de junho de 1986; 988 da Proclamação da República ivando / era avon cata RIVANDO BEZERRA CAVALCANTI Governador José Alves de Oliveira Secretário do Interior e Justiça
 
 CICADO NO D. OFILIAL DESTA DATA 105/ 06/1986 CRETARIA DO GOVERNO Edua

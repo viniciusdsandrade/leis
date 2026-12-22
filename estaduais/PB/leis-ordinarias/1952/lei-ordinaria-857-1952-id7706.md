@@ -19,6 +19,6 @@ baixado_em: 2026-10-13
 
 LEI N° 857, de 17 de dezembro de 1052. Autoriza o Govêrto do Estado de impostos. conceder isençao O GOVERIADAR DO ESTALO DA PAPAISA: Fago anber que o Poder Leginlativo decreta e eu son cio o a seguinte Ii:
 
-**Art. 18** - Fica o Govêrno do Datado auto izado a con ceder à firme "Infaiete Pires Ferreira", da cidade de Jous , isenção ce impostos estaduais, pelo prazo de cinco (5) aros, para uma fábrica de bereficiemento de cêra de corraúda e seus sub-produtos, a se ins - taler na cidade de Souro.
+**Art. 1º** - Fica o Govêrno do Datado auto izado a con ceder à firme "Infaiete Pires Ferreira", da cidade de Jous , isenção ce impostos estaduais, pelo prazo de cinco (5) aros, para uma fábrica de bereficiemento de cêra de corraúda e seus sub-produtos, a se ins - taler na cidade de Souro.
 
-**Art. 29** - Revogam-se as dimposições em contrério. Palácio do Govêrte do Estado de Paraíbo, en JOsO Pesoca, 17 de dezembro de 1272; 549 da Froclamação da Repúblice. JOSÉ AMERICO Joro Jurema (Publicndo ro "Diério Oficial" de 19.12.52). "......."..... IEI Nº 858, de 19 de dezembro de 1952. Autoriza o Govêrro do Estado a
+**Art. 2º** - Revogam-se as dimposições em contrério. Palácio do Govêrte do Estado de Paraíbo, en JOsO Pesoca, 17 de dezembro de 1272; 549 da Froclamação da Repúblice. JOSÉ AMERICO Joro Jurema (Publicndo ro "Diério Oficial" de 19.12.52). "......."..... IEI Nº 858, de 19 de dezembro de 1952. Autoriza o Govêrro do Estado a

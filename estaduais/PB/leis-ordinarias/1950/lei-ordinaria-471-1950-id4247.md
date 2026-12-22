@@ -21,8 +21,8 @@ LEI N. 471 de 21 de abril Dilata ao exercício de 1950 a vigência do crédito e
 
 O Governador do Estado da Paraíba, Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 10** - Fica dilatada ao exercício de 1950 a vigência do crédito especial de 0$ 500.000,00 (quinhentos m11 cruzeiros), autorizado pela Lei n° 286, de 21 de dezembro de 1948, e destinado à criação da Faculdade de Filosofia e Letras da Paraíba.
+**Art. 1º** - Fica dilatada ao exercício de 1950 a vigência do crédito especial de 0$ 500.000,00 (quinhentos m11 cruzeiros), autorizado pela Lei n° 286, de 21 de dezembro de 1948, e destinado à criação da Faculdade de Filosofia e Letras da Paraíba.
 
-**Art. 22** - Revogam-se as disposições em con trário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 21 de abr11 de 1950; 62ª da Proclamação da República. Und, ligues autent Fritantes. de
+**Art. 2º** - Revogam-se as disposições em con trário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 21 de abr11 de 1950; 62ª da Proclamação da República. Und, ligues autent Fritantes. de
 
 Publicada no DISHIO OFICIAL desta data. SECRETARIA DO GOVÊRNO, 25-Abr11-1950

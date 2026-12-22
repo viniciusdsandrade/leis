@@ -21,10 +21,10 @@ LEI N. 2.343 da 23 de Setembro de 19 61 Abre crédito para fins que especifica.
 
 O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 19** - Para construção e instalação de um prédio para a Coletoria Estadual do Municipio de Bayeux, é o Govêrno do Estado, autorizado a abrir, pela Secretaria de Viação Obras Públicas, o crédito especial até a importância de ($... 1.000.000,00 (hum milhão de cruzeiros).
+**Art. 1º** - Para construção e instalação de um prédio para a Coletoria Estadual do Municipio de Bayeux, é o Govêrno do Estado, autorizado a abrir, pela Secretaria de Viação Obras Públicas, o crédito especial até a importância de ($... 1.000.000,00 (hum milhão de cruzeiros).
 
-**Art. 22** - Tem vigência em quatro exercícios, o crédito de que trata o artigo anterior.
+**Art. 2º** - Tem vigência em quatro exercícios, o crédito de que trata o artigo anterior.
 
-**Art. 32** - Esta Lei entrará em vigor, na data de sua pu blicação, revogadas as disposições em contrário. Palácio do Governo do Estado da Paraíba, em João Pes - goa, em 23 de Setembro de 1961; 72º da Proclamação da Repu blicação. MIL/.
+**Art. 3º** - Esta Lei entrará em vigor, na data de sua pu blicação, revogadas as disposições em contrário. Palácio do Governo do Estado da Paraíba, em João Pes - goa, em 23 de Setembro de 1961; 72º da Proclamação da Repu blicação. MIL/.
 
 PUBLICADO NO D.O DESTA DATA 1: 28,9 / 1061

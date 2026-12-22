@@ -21,7 +21,7 @@ LEI N. 2.055 de 23 de Abri1 Autoriza a abertura do cre dito especial de 0$ 350.0
 
 O Governador do Estado da Paraíba: Paço saber que o Toder Logislativo decreta e eu sancio no a seguinte Lei:
 
-**Art. 19** - Fica o Poder Executivo autorizado a abrir o crédito especial da quantia de d5 350.000,00 (trezentos e cinquenta mil cruzeiros) para atender à desapropriação do terreno a que se re fere o Decreto n° 1.437, de 30 de dezembro de 1950, destinado à cong trução de moradias para pesendores.
+**Art. 1º** - Fica o Poder Executivo autorizado a abrir o crédito especial da quantia de d5 350.000,00 (trezentos e cinquenta mil cruzeiros) para atender à desapropriação do terreno a que se re fere o Decreto n° 1.437, de 30 de dezembro de 1950, destinado à cong trução de moradias para pesendores.
 
 **Art. 2º** - ista Lei entrard en vogor na data da sua publicação, revogadas as disposições en contrário. Palácio do Govêrno do Istado da Paraíba, em João Pessoa 23 de Abril de 1959; 719 da Froclamação da República.
 

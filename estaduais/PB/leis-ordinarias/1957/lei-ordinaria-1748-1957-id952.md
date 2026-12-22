@@ -21,7 +21,7 @@ LEI N. 7.7h0 de 17 de 19psto Reduz dę 50% a dívida ativa di Estado que for liq
 
 O Governador do Estado da Paraíba: Paço saber que o Poder Legislativo decreta e eu sanciono seguinte Lei:
 
-**Art. 19** - Fica reduzida de cinquenta por cento (50%) a dívida ativa do Estado, proveniente de impostos, taxas, contribuiçõe: e multas, que fôr 11quidada no prazo de trinta (30) dias a contar da vi gencia desta Lei.
+**Art. 1º** - Fica reduzida de cinquenta por cento (50%) a dívida ativa do Estado, proveniente de impostos, taxas, contribuiçõe: e multas, que fôr 11quidada no prazo de trinta (30) dias a contar da vi gencia desta Lei.
 
 **Art. 2º** - Os interessados dirigirão requerimento à au toridade administrativa ou judicial competente, reclamando o benefício concedido, que sera deferido se estiver no prazo, sujeitando-se o deve dor ao pagamento das custas judiciais se a cobrança ja estiver ajuizad
 

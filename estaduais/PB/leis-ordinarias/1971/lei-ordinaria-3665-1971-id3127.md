@@ -21,8 +21,8 @@ LEI N.º 3.665 de 19 Concede título de Cidadão Benemérito da Paraíba e da ou
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei :
 
-**Art. 12** - Fica concedido o título de Cidadão Benemé rito da Paraíba ao Jornalista JOSE LEAL RAMOS, pelos seus relevan tes serviços prestados ao jornalismo paraibano.
+**Art. 1º** - Fica concedido o título de Cidadão Benemé rito da Paraíba ao Jornalista JOSE LEAL RAMOS, pelos seus relevan tes serviços prestados ao jornalismo paraibano.
 
-**Art. 22** - Esta Iei entrard em vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pos soa, 14 de setembro de 1971; 832 da Proclamação da República. еникити
+**Art. 2º** - Esta Iei entrard em vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pos soa, 14 de setembro de 1971; 832 da Proclamação da República. еникити
 
 107/

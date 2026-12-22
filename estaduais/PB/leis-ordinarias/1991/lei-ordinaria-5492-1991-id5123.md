@@ -39,7 +39,7 @@ La\_{.,,~.. 4 A .. \_j 191 ..i. . ~-1r<cTE C1 v iL UO GO VE RN AD O&
 
 -2- Parágrafo Onico - Os recursos oriundos do financiamento previsto no inciso I, destinam-se à quitação dos débitos da SAELPA, junto à Companhia Hidroelét rica do São Francisco-CHESF, no montante, ali, especifica do.
 
-Art. 2Q - Esta Lei entra em vigor, na data de sua publicaçã o, revogadas as disposiçõ es em contrário .
+Art. 2º - Esta Lei entra em vigor, na data de sua publicaçã o, revogadas as disposiçõ es em contrário .
 
 PALÃCIO DO GOVERNO DO ESTADO DA PARA!BA, em João Pessoa, 14 de novembro de 1991; 103Q da Proclamaç ão da República.
 

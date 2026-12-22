@@ -25,11 +25,11 @@ O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e
 
 **Art. 2º** - O Chefe do Executivo fica autorizado a conceder un auxílio à referida federação até a quantia de Cr$. 700.000,00 (setecentos mil cruzeiros), para ajudar nas despe - sas com a preparação dos clubes e das decorações das ruas para o carnaval de 1962.
 
-**Art. 38** - (... VETADO).
+**Art. 3º** - (... VETADO).
 
-**Art. 40** - Para ocorrer is despesas com o referido pagamento, o Executivo fica autorizado a abrir o crédito extraordinário da importância respectiva, até a quantia de Cr$. 700.000,00 (setecentos mil cruzeiros).
+**Art. 4º** - Para ocorrer is despesas com o referido pagamento, o Executivo fica autorizado a abrir o crédito extraordinário da importância respectiva, até a quantia de Cr$. 700.000,00 (setecentos mil cruzeiros).
 
-**Art. 52** - Esta Lei entra em vigor na data de sua publicação revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João
+**Art. 5º** - Esta Lei entra em vigor na data de sua publicação revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João
 
 / ... " 30/ 12/ 61
 

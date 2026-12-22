@@ -19,10 +19,10 @@ baixado_em: 2026-10-13
 
 O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 10** - Ficam suprimidas as letras & e 9, d art. 3º, da
+**Art. 1º** - Ficam suprimidas as letras & e 9, d art. 3º, da
 
 Lei n° 780, de 5 de setembro de 1952.
 
-**Art. 28** - O art. 10°, da lei mencionada no artigo anteri oI, passa a ter a seguinte redação: "o Estado garantirá os empréstimos contraídos pêla Caixa, para efeito de financiamento às Cooperativas."
+**Art. 2º** - O art. 10°, da lei mencionada no artigo anteri oI, passa a ter a seguinte redação: "o Estado garantirá os empréstimos contraídos pêla Caixa, para efeito de financiamento às Cooperativas."
 
-**Art. 38** - Revogam-se as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 8 de maio de 1957, 69º da Proclamação da República.
+**Art. 3º** - Revogam-se as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 8 de maio de 1957, 69º da Proclamação da República.

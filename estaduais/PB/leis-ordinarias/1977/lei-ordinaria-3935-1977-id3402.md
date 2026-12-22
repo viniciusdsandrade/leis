@@ -21,7 +21,7 @@ LEI N.° 3.935 , de 17 de novembro de 1977 Reajusta os valores de vencimentos do
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei :
 
-**Art. 19** - Os valores de vencimentos, os símbolos e as denomi nações dos cargos integrantes dos grupos "Direção e Assessoramento Superiores", soal da Secretaria da Assembléia Legislativa, ficam reajustados, respectivamente, na conformidade do que dispõem os Anexos I, II e III desta Lei.
+**Art. 1º** - Os valores de vencimentos, os símbolos e as denomi nações dos cargos integrantes dos grupos "Direção e Assessoramento Superiores", soal da Secretaria da Assembléia Legislativa, ficam reajustados, respectivamente, na conformidade do que dispõem os Anexos I, II e III desta Lei.
 
 **Art. 29** - As Funções Gratificadas designadas pelos símbolos FG-1, FG-2 e FG-3, criadas pelos artigos 24, 27 e 28, da Lei n° 3.802, de 16 de setembro de 1975, ficam reajustadas de acordo com o disposto no Anexo IV desta Lei.
 

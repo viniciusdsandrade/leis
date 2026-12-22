@@ -75,11 +75,11 @@ g) ter altura mínima de 1,60 metros;
 
 h) ser solteiro, exceto se especialista ou artí fice.
 
-**Art. 68** - O preenchimento dos quadros de cabo e terceiro sargento far-se-á mediante aprovação em Curso de Formação de Cabos (CFC) ou de Formação de Sargentos (CFS), e, o dos quadros das graduações seguintes, através de promoções, nos têrmos dêste Estatuto.
+**Art. 6º** - O preenchimento dos quadros de cabo e terceiro sargento far-se-á mediante aprovação em Curso de Formação de Cabos (CFC) ou de Formação de Sargentos (CFS), e, o dos quadros das graduações seguintes, através de promoções, nos têrmos dêste Estatuto.
 
 **Art. 7°** - O preenchimento do quadro de Polícia- Especialistas (QE) far-se-á mediante aprovação nos cursos referidos no artigo anterior, além do curso ou exame da respecti va especialidade.
 
-**Art. 82** - para os fins desta Lei, são adotadas as seguintes definições:
+**Art. 8º** - para os fins desta Lei, são adotadas as seguintes definições:
 
 I - cargo é o conjunto de atribuições definidas
 
@@ -99,7 +99,7 @@ VII - comandante é a denominação genérica dada ao elemento mais graduado ou 
 
 VIII - guarnição é a unidade ou conjunto de unidades, repartições e estabelecimentos militares existentes, per manente ou transitòriamente, em uma mesma localidade.
 
-**Art. 98** - Nesta lei, a referência "militar" abrange todos os postos e graduações da hierarquia policial-mi- litar, e quando o dispositávo se restringir a determinação"cir culo", "pôsto" ou"graduação", a êle fard referência especial.
+**Art. 9º** - Nesta lei, a referência "militar" abrange todos os postos e graduações da hierarquia policial-mi- litar, e quando o dispositávo se restringir a determinação"cir culo", "pôsto" ou"graduação", a êle fard referência especial.
 
 - 5-
 

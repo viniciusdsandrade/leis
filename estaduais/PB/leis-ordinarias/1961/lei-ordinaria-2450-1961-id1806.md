@@ -21,7 +21,7 @@ LEI N. 2.450 de 12 de Outubro de 19 61 Autoriza o Govêrno do Es tado a construi
 
 O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 19** - Fica o Govêrno do Estado, autorizado a constru ir um prédio destinado a Cadeia Pública da cidade de S. João do Cariri, Muni cípio do mesmo nome.
+**Art. 1º** - Fica o Govêrno do Estado, autorizado a constru ir um prédio destinado a Cadeia Pública da cidade de S. João do Cariri, Muni cípio do mesmo nome.
 
 **Art. 2º** - Para ocorrer as despesas do artigo anterior, fica o Governo do Estado, autorizado a abrir o credito especial até un milhão de cruzeiros (0) 1.000.000,00).
 

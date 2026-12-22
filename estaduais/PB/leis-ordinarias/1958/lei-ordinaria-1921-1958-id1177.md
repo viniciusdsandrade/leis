@@ -21,8 +21,8 @@ LEI N. 1.921, de 29 de Dezembro Considera de utilidade pública a Sociedade Mant
 
 O Governador do Estado de Paraíba: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Leis
 
-**Art. 19** - Fica considerada de utilidade pública a Sociedade Mantenedora do Hospital Regional e da Associação de Proteção e Assistência à Ma ternidade e à Infância "Nossa Senhora de Fátima", de Itaporanga.
+**Art. 1º** - Fica considerada de utilidade pública a Sociedade Mantenedora do Hospital Regional e da Associação de Proteção e Assistência à Ma ternidade e à Infância "Nossa Senhora de Fátima", de Itaporanga.
 
-**Art. 22** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrario. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 29 de Dezembro de 1958, 70º da Proclamação da República.
+**Art. 2º** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrario. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 29 de Dezembro de 1958, 70º da Proclamação da República.
 
 PUBLICADO NO D.O. DESTA DATA Em 3 / 1/1959

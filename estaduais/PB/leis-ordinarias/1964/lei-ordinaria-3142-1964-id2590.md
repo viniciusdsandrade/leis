@@ -21,7 +21,7 @@ LEI N.° 3.142 , de 3 de de 19 64 março Autoriza o Poder Executivo a abrir cré
 
 O GOVERNADOR DO ESTADO DA PARAIBA I Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 19** - Fíca o Poder Executivo autorizado a abrir pela Se cretaria de Viação e Obras Públicas, crédito especial até a importância de ..... Cr$ 10.000.000, 00 (dez milhões de cruzeiros), destinado aos serviços de recu peração e ampliação da rêde elétrica de Cabedelo, a serem executados em coope ração com a Prefeitura Municipal daquele Município.
+**Art. 1º** - Fíca o Poder Executivo autorizado a abrir pela Se cretaria de Viação e Obras Públicas, crédito especial até a importância de ..... Cr$ 10.000.000, 00 (dez milhões de cruzeiros), destinado aos serviços de recu peração e ampliação da rêde elétrica de Cabedelo, a serem executados em coope ração com a Prefeitura Municipal daquele Município.
 
 **Art. 2°** - Revogadas as disposições em contrário, esta Lei entrará em vigor na data de sua publicaçao. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 3 de março de 1964; 76° da Proclamação da República. сар б/опання
 

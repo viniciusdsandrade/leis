@@ -23,6 +23,6 @@ O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta 
 
 **Art. 1º** - Fica reconhecida como de utilidade pública, a Escola Comercial "Pedro Augusto de Almeida", da c1- dade de Solânea, sede do munic1p1o de 1gual nome.
 
-**Art. 22** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa 20 de março de 1957, 692 da Proclamação da Repúbl1 Monio detires
+**Art. 2º** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa 20 de março de 1957, 692 da Proclamação da Repúbl1 Monio detires
 
 PUBLICADA NO DIÁRIO OFICIAL DESTA DATA. GABINETE CIVIL, 26-março-1957 SECRETARIA DO GOVERNO

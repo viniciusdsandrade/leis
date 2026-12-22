@@ -23,11 +23,11 @@ Denomina de Dr. Antônio Vieira de Queiroga, o Hemocentro da cidade de Campina G
 
 O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanctono a segumte Lei:
 
-**Art. 10** - Fica denominado de Dr. Antônio Vieira de Que! roga, o Hemocentro da cidade de Campina Grande-Pb.
+**Art. 1º** - Fica denominado de Dr. Antônio Vieira de Que! roga, o Hemocentro da cidade de Campina Grande-Pb.
 
-**Art. 20** - Esta Lei entra em vigor na data de sua publicação.
+**Art. 2º** - Esta Lei entra em vigor na data de sua publicação.
 
-**Art. 30** - Revogam-se as disposições em contrário.
+**Art. 3º** - Revogam-se as disposições em contrário.
 
 PALÃCIO DO GOVERNO DO ESTADO DA PARA!BA, em João Pessoa, 28 de novembro de 1991; 1030 da Proclamação da República.
 

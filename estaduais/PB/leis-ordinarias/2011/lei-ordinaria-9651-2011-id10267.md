@@ -31,7 +31,7 @@ O GOVERNADOR DO ESTADO DA PARAÍBA:
 
 Faço saber qne o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 10** Os limites do município de Cacimba de Dentro passam a ser os seguintes:
+**Art. 1º** Os limites do município de Cacimba de Dentro passam a ser os seguintes:
 
 I - Ao Norte limita-se com o Município de Araruna:
 
@@ -55,6 +55,6 @@ Do P17 deste, segue confrontando com o município de Damião, com azimute de 353
 
 **Art. 2°** Esta Lei entra em vigor na data de sua publicação.
 
-**Art. 30** Revogam-se as disposições em contrário.
+**Art. 3º** Revogam-se as disposições em contrário.
 
 , PALÁCIO DO GOVERNO DO ESTADO DA PARAIBA, em João Pessoa, 29 de dezembro , de 2011; 1230 da Proclamação da ública. , ), \ .~~, RICARDO VIEIRA COUTINHO Governador

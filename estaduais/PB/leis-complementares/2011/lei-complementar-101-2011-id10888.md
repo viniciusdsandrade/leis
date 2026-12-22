@@ -29,11 +29,11 @@ O GOVERNADOR DO ESTADO DA PARAÍBA:
 
 Faço saber que o Poder Legislativo decreta e eu sauciono a seguinte Lei:
 
-**Art. 10** Fica instituída a Região Metropolitana de Guarabira, integrada pelos municípios de Alagoinha. Araçagi, Belém, Borborema, Caiçara, Cuitegi, Dona Inês, Duas Estradas, Lagoa de Dentro, Logradouro, Mulungu, Pilões, Pilõeszinbos, Pirpirituba, Serra da Raiz, Sertãozinbo, Serraria.
+**Art. 1º** Fica instituída a Região Metropolitana de Guarabira, integrada pelos municípios de Alagoinha. Araçagi, Belém, Borborema, Caiçara, Cuitegi, Dona Inês, Duas Estradas, Lagoa de Dentro, Logradouro, Mulungu, Pilões, Pilõeszinbos, Pirpirituba, Serra da Raiz, Sertãozinbo, Serraria.
 
 **Parágrafo único.** Os municípios de que trata o "caput" deste artigo, através de seus dirigentes, deverão, no prazo máximo de noventa dias, comunicar ao Poder Executivo Estadual a sua concordância em participar da Região Metropolitana, sob pena de exclusão.
 
-**Art. 20** A Região Metropolitana de Guarabira, criada na forma do Art. 1° desta Lei, será administrada por um Conselho Administrativo, composto pelo Governador do Estado, que o presidirá, pelo Prefeito de cada Município e um membro de reconhecida capacidade técnica e administrativa, designado pelo Governador do Estado, e pertencente aos quadros dos servidores efetivos do Estado.
+**Art. 2º** A Região Metropolitana de Guarabira, criada na forma do Art. 1° desta Lei, será administrada por um Conselho Administrativo, composto pelo Governador do Estado, que o presidirá, pelo Prefeito de cada Município e um membro de reconhecida capacidade técnica e administrativa, designado pelo Governador do Estado, e pertencente aos quadros dos servidores efetivos do Estado.
 
 li 1" As despesas com a manutenção do Conselho Administrativo deverão constar em dotações próprias no orçamento de cada município participante da região metropolitana.
 

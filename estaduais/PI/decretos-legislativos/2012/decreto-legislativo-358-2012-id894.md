@@ -13,6 +13,8 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 358, de 04 de dezembro de 2012
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 &trAOO DONAUI ASSEMaLEIA. LEG/SLAT/VA
 
 Dispoe sobre a atribuiciio de Titulo de Cidadiio Piauiense ao Senhor Juarez Domingues Carneiro.
@@ -21,11 +23,11 @@ o PRE IDE TE DA AS EMBLEIA LEG) LATIVA DO E TADO DO PIA· i Faco aber que 0 Pode
 
 DECRETO LEGI LA rrvo
 
-**Art. 10** Fica atribuido 0 Titulo de Cidadao Piauiense ao enhor Juarez Domingues Carneiro.
+**Art. 1º** Fica atribuido 0 Titulo de Cidadao Piauiense ao enhor Juarez Domingues Carneiro.
 
-**Art. 20** A entrega da honraria sera feita em Sessao olcne da Assembleia Legislativa.
+**Art. 2º** A entrega da honraria sera feita em Sessao olcne da Assembleia Legislativa.
 
-**Art. 30** E te Decreto Legislative entra em vigor na data de sua publicacao.
+**Art. 3º** E te Decreto Legislative entra em vigor na data de sua publicacao.
 
 pALAcIo PETRONIO PORTELA, em Teresina (PI), 04 de dczernbro de 2012.
 

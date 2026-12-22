@@ -21,7 +21,7 @@ LEI N.º 3.390 , de 30 de de 19 65 Dezembro Transforma cargos isolados , no Quad
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 18** - Os atuais cargos de Aduinistrador da Colônia "Gotú - 110 Vargas", Administrador do Sanatório "Clifford" e Administrador do Manicônio Judiciário, integrantes do Quadro Permanente do Estado, ora de provimento em co missão, pasgam a ficar incluídos entre os isolados, de provimento efetivo, classificados no mesmo nível de retribuição.
+**Art. 1º** - Os atuais cargos de Aduinistrador da Colônia "Gotú - 110 Vargas", Administrador do Sanatório "Clifford" e Administrador do Manicônio Judiciário, integrantes do Quadro Permanente do Estado, ora de provimento em co missão, pasgam a ficar incluídos entre os isolados, de provimento efetivo, classificados no mesmo nível de retribuição.
 
 **Parágrafo único** - Os atuais ocupantes dos cargos a que alude êste artigo apostilarão os seus títulos no competente órgão de pessoal da Secre taria de Estado da Administração Geral.
 

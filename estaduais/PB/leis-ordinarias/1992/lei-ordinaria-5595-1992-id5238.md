@@ -23,9 +23,9 @@ Reconhece de Utilidade Pública, META- Empreendimentos Objetivos, e dá outras p
 
 O GOVERNADOR DO ESTADO DA PARAÍBA: faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 10** - Fica reconhecida de Utilidade PÚblica,META- Empreendimentos Objetivos, com sede e foro no Município de Piancó, Estado da Paraíba.
+**Art. 1º** - Fica reconhecida de Utilidade PÚblica,META- Empreendimentos Objetivos, com sede e foro no Município de Piancó, Estado da Paraíba.
 
-**Art. 20** - Esta Lei entra em vigor na data de sua publicação.
+**Art. 2º** - Esta Lei entra em vigor na data de sua publicação.
 
 Art. Jo - Revogam-se as disposições em contrário.
 

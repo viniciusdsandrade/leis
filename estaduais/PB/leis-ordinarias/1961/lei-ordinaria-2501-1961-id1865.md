@@ -19,9 +19,9 @@ GOVÊRNO DA PARAIBA de 19 61 LEl N. 2.501 de 23 de outubro Autoriza o Govêrno d
 
 O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta e eu san - ciono a seguinte Lei:
 
-**Art. 12** - Fica o Govêrno do Estado autorizado a conce der a Dona Maria das Dôres do Nascimento, viúva do ex-servid or público, João Virgínio do Nascimento, una pensão mensal de (r$.. 3.000,00 (três mil cruzeiros).
+**Art. 1º** - Fica o Govêrno do Estado autorizado a conce der a Dona Maria das Dôres do Nascimento, viúva do ex-servid or público, João Virgínio do Nascimento, una pensão mensal de (r$.. 3.000,00 (três mil cruzeiros).
 
-**Art. 22** - Para fazer face ao que dispõe o artigo ante rior, fica o Chefe do Executivo autorizado a abrir no corren te exercício, o crédito especial de Crã 16.000,00 (dezoito mil cruzeiros).
+**Art. 2º** - Para fazer face ao que dispõe o artigo ante rior, fica o Chefe do Executivo autorizado a abrir no corren te exercício, o crédito especial de Crã 16.000,00 (dezoito mil cruzeiros).
 
 **Art. 3º** - Esta Lei entrará em vigor na data de sua pu blicação, revogadas as disposiçoes em contrário. Palácio do Govêrho do Estado da Paraiba, em João Pessoa, 23 de outubro de 1961; 722 da Proclamação da República.
 

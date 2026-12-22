@@ -21,10 +21,10 @@ LEI N.° 2.859 Reconhece de utilidade publica o Centro Social"Ami gos da Cidade"
 
 O GOVERNADOR DO ESTADO DA PARAIBAI Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 18** - Fica reconhecido de utilidade pública o "Centro Social Amigos da Cidade", no Município de Puxinana, dês te Estado.
+**Art. 1º** - Fica reconhecido de utilidade pública o "Centro Social Amigos da Cidade", no Município de Puxinana, dês te Estado.
 
-**Art. 22** - Fica o Poder Executivo autorizado a con ceder uma subvenção ao referido Centro, até a importância d e C 30.000,00 (trinta mil cruzeiros) mensais, com autorização, a inda, para abrir o crédito especial necessário, no corrente exer cício, para ocorrer ao cumprimento desta Lei.
+**Art. 2º** - Fica o Poder Executivo autorizado a con ceder uma subvenção ao referido Centro, até a importância d e C 30.000,00 (trinta mil cruzeiros) mensais, com autorização, a inda, para abrir o crédito especial necessário, no corrente exer cício, para ocorrer ao cumprimento desta Lei.
 
-**Art. 38** - Revogadas as disposição em contrário, es ta Lei entrará em vigor a partir da data de sua publicação. Palácio do Govêrno do Estado da Paraíba, em João 748 da Proclamação da República. Pessoa, 25 de junho de 1962; volu 2010
+**Art. 3º** - Revogadas as disposição em contrário, es ta Lei entrará em vigor a partir da data de sua publicação. Palácio do Govêrno do Estado da Paraíba, em João 748 da Proclamação da República. Pessoa, 25 de junho de 1962; volu 2010
 
 PUBLICADO NO D. OFICIAL DESTA DATA Em 27) (a \_/ 1962 REP.

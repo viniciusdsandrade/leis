@@ -25,9 +25,9 @@ O GOVERNADOR DO ESTADO DA PARAÍBA: Paço saber que o Poder Legislativo decreta 
 
 Art. lQ - Fica reconhecida de Utilidade Pública a Associação Comunitária São Rafael.
 
-Art. 2Q - Revogam-se as disposições em contrário.
+Art. 2º - Revogam-se as disposições em contrário.
 
-Art. 3Q - Esta lei entrará em vigor na data de sua publicação.
+Art. 3º - Esta lei entrará em vigor na data de sua publicação.
 
 PALÃCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa 12 de outubro de 1990; 102Q da Proclamação da República.
 

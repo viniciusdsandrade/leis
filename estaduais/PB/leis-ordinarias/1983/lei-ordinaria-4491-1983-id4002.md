@@ -23,6 +23,6 @@ O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e
 
 **Art. 1°** - Fica reconhecida de utilidade pública a As- SOCIAÇÃO VIDAL DE NEGREIROS, com sede em Santa Rita.
 
-**Art. 29** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. PALACIO DO GOVERNO DO ESTADO DA PARAIBA, em Joño Pessoa, de 1983; 95° da Proclamação da República. 20 de Julho VILSON LEITE BRAGA GOVERNADOR LUIZ SILVIO RAMALHO SECRETARIO DO INTERIOR E JUSTIÇA
+**Art. 2º** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. PALACIO DO GOVERNO DO ESTADO DA PARAIBA, em Joño Pessoa, de 1983; 95° da Proclamação da República. 20 de Julho VILSON LEITE BRAGA GOVERNADOR LUIZ SILVIO RAMALHO SECRETARIO DO INTERIOR E JUSTIÇA
 
 PUBLICADO NO D. OFICIAL DESTA DAVA Em 2/11 pelho / 1923. outeias

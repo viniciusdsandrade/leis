@@ -45,7 +45,7 @@ Tribunal Regi onal Eleitoral, de acôrdo com a Legislação em vigor.
 
 Art . 62 - Esta Lei entrará e~ vigor na data de sua publicação .
 
-Art. 7Q - Revogam-se a9 dispos i ç~es em contrário .
+Art. 7º - Revogam-se a9 dispos i ç~es em contrário .
 
 Palácio do Govêrno do ' E9~aab~paraíba , em João Pesso a , 26 de dezembro r~;; - 722 da procl~ção da Repúbli - ca . ( // .,~
 

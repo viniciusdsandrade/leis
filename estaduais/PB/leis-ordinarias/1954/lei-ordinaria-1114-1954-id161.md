@@ -21,7 +21,7 @@ LEI N. 1.114, de 27 de dezembro de 19 54 Autoriza a abertura do cré destinado o
 
 O Governador do Estado da Paraíba; Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 10** - É o Executivo autorizado a abrir o crédito espocial de @$ 40.000,00 (quarenta mil cruzeiros, para ocorrer a despesas com a comemoração do Natal dos Pobres a realizar-se em 25 de dezembro de 1954, nesta Canital.
+**Art. 1º** - É o Executivo autorizado a abrir o crédito espocial de @$ 40.000,00 (quarenta mil cruzeiros, para ocorrer a despesas com a comemoração do Natal dos Pobres a realizar-se em 25 de dezembro de 1954, nesta Canital.
 
 **Art. 2º** - Revogam-se as disposições em con - trario. Palácio do Govêrno do Governo do Estado da Paraíba, em João Pessoa, 27 de dezembro de 1954; 660 da Proclamação da República. priter
 

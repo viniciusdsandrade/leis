@@ -21,9 +21,9 @@ LEI N. 2.684 , de 23 de Restaura o Quadro Especial da Secre carla das Finanças 
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo, decreta e eu sanciono a seguinte Lei:
 
-**Art. 18** - Fica restaurado o Quadro Especial da Secretaria das Finanças, para efeito de provimento de car - gos, promoções, transferência, lotação e fixação de vencimentos e vantagens, cuja regulamentação será objeto de decreto do Po - der Executivo, no prazo de quarenta e cinco (45) dias.
+**Art. 1º** - Fica restaurado o Quadro Especial da Secretaria das Finanças, para efeito de provimento de car - gos, promoções, transferência, lotação e fixação de vencimentos e vantagens, cuja regulamentação será objeto de decreto do Po - der Executivo, no prazo de quarenta e cinco (45) dias.
 
-**Art. 22** - A tabela integrante do art. 13 , da Lei n° 250, de 9 de Dezembro de 1948, alterada pela Lei n° . 1.795, de 24 de Dezembro de 1957, passa a vigorar do seguinte modo: Percentagem (%) Arrecadação mensal 0,001
+**Art. 2º** - A tabela integrante do art. 13 , da Lei n° 250, de 9 de Dezembro de 1948, alterada pela Lei n° . 1.795, de 24 de Dezembro de 1957, passa a vigorar do seguinte modo: Percentagem (%) Arrecadação mensal 0,001
 
 a) até Cr$ 150.000.000,00 ---
 
@@ -45,13 +45,13 @@ res ------
 
 **Parágrafo único** - Essa gratificação não será a - tribuida aos que já percebem pelo sistema de remuneração, ou aufiram percentagens de qualquer natureza sôbre as rendas arrecada das .
 
-**Art. 52** - A gratificação será proporcional aos vencimentos e salários dos servidores, excluidas as gratifica - ções adicionais, e não será computada nos proventos de aposentadoria, salvo se o servidor contar nais de dez (10) anos de servi ço ininterrúptos na Secretaria das Finanças.
+**Art. 5º** - A gratificação será proporcional aos vencimentos e salários dos servidores, excluidas as gratifica - ções adicionais, e não será computada nos proventos de aposentadoria, salvo se o servidor contar nais de dez (10) anos de servi ço ininterrúptos na Secretaria das Finanças.
 
 **Parágrafo único** - A gratificação a que se refere o art. 4º desta Lei, não poderá exceder de 100% dos respectiv os vencimentos ou salários.
 
 - 3 -
 
-**Art. 62** - A gratificação compreende uma parte fixa e uma variável em função da arrecadação líquida das rendas tributárias, fixada de acôrdo com a tabela seguinte: PARTE VARIAVEL (%) PARTE FIXA ARRECADAÇÃO MENSAL 0,0005ł Cr$ 150,00
+**Art. 6º** - A gratificação compreende uma parte fixa e uma variável em função da arrecadação líquida das rendas tributárias, fixada de acôrdo com a tabela seguinte: PARTE VARIAVEL (%) PARTE FIXA ARRECADAÇÃO MENSAL 0,0005ł Cr$ 150,00
 
 a) até Cr$ 100.000.000,00 0,0004ł 300,0oł
 
@@ -63,7 +63,7 @@ d) até Cr$ 150.000.000,00 0,0001
 
 e) superior a Cr$ 150.000.000,00 850,00
 
-**Art. 72** - As quotas apuradas na forma do artigo anterior será distribuidas aos servidores, proporcionalmente aos vencimentos ou salários, computados nos seguintes grupos: 5 quotas 12 Grupo até Cr$ 6.000,00
+**Art. 7º** - As quotas apuradas na forma do artigo anterior será distribuidas aos servidores, proporcionalmente aos vencimentos ou salários, computados nos seguintes grupos: 5 quotas 12 Grupo até Cr$ 6.000,00
 
 28 " 8.000,00
 
@@ -75,7 +75,7 @@ e) superior a Cr$ 150.000.000,00 850,00
 
 **Art. 8º** - O servidor pertencente ao Quadro Espe- pecial da Secretaria das Finanças perderá a gratificação a que se refere o art. 4º dêste diploma desde que passe a servir em outra Secretaria ou Departamento estranho à Fazenda Estadual pr prazo superior a trinta (30) dias. Excedendo dêsse prazo, pode rá o servidor requerer ao Chefe do Executivo, a sua volta ale - gando o prejuizo que lhe acarreta a designação.
 
-**Art. 99** - Os servidores do Quadro Especial da Se cretaria das Finanças trabalharão, sempre que necessário, em re gime de tempo integral, sem direito a outra qualquer retribui - ção além das vantagens conferidas neste diploma.
+**Art. 9º** - Os servidores do Quadro Especial da Se cretaria das Finanças trabalharão, sempre que necessário, em re gime de tempo integral, sem direito a outra qualquer retribui - ção além das vantagens conferidas neste diploma.
 
 **Art. 10º** - Aos servidores lotados na Secretaria das Finanças em data anterior a 12 de Novembro de 1961, fica as segurado o direito de permanência no Quadro Especial da mesma Secretaria, para todos os efeitos desta Lei.
 

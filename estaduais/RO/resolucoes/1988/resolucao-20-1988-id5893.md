@@ -13,6 +13,8 @@ baixado_em: 2026-10-15
 ---
 # Resolução nº 20, de 27 de abril de 1988
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 • ESTADO DE RONDONIA
 
 Assembléia Legislativa
@@ -23,8 +25,8 @@ Aprova relatório da CPI, que apurou irregularidades na retirada da madei ra nas
 
 A ASSEMBLÉIA LEGISLATIVA DO ESTADO DE RONDÔNIA, aprovou e eu promulgo a seguinte Resolução:
 
-Art. 1Q - Fica aprovado o relatório da Comissão Parlamen tar de Inquérito que apurou irregularidades na retirada da madeira nas áreas indigenas e ecológicas do Estado, criada pela ATO nQ P/633/87.
+Art. 1º - Fica aprovado o relatório da Comissão Parlamen tar de Inquérito que apurou irregularidades na retirada da madeira nas áreas indigenas e ecológicas do Estado, criada pela ATO nQ P/633/87.
 
-Art. 2Q - Esta Resolução entra em vigor na data de sua publicação.
+Art. 2º - Esta Resolução entra em vigor na data de sua publicação.
 
 ASSEMBLÉIA LEGISLATIVA, 27 de abril de 1988.

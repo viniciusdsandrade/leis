@@ -13,6 +13,8 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 189, de 10 de setembro de 2003
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 Autcr ME.~A DIRE'J'ORA ~~r,"JA ' c,}l,' ',Qtj I ~
 
 -- --..--,=---\_ ,-... . ",.j
@@ -27,9 +29,9 @@ O 'pRESIDENTE DA ASSEMBLÉIA LEGISLATIV A DO ESTADO DE RONDÔNIA decreta:
 
 Faço saber que a Assembléia Legislativa, com fulcro no Decreto Legislativo n? 155, de 27 de setembro de 2001, alterado pelo Decreto Legislativo n? 165, de 28 de julho de 2003, decretou, e eu, Carlão de Oliveira, Presidente, promulgo o seguinte Decreto Legislativo:
 
-**Art. 10** Fica concedida a Medalha do Mérito Legislativo à Senhora Aurélia Banfield, pelos relevantes serviços prestados ao Estado de Rondônia e ao Poder Legislativo.
+**Art. 1º** Fica concedida a Medalha do Mérito Legislativo à Senhora Aurélia Banfield, pelos relevantes serviços prestados ao Estado de Rondônia e ao Poder Legislativo.
 
-**Art. 20** Este Decreto Legislativo entra em vigo a c ta de sua publicação.
+**Art. 2º** Este Decreto Legislativo entra em vigo a c ta de sua publicação.
 
 ASSEMBLÉIA LEGISLA TIV A, 10 de set mbr
 

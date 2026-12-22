@@ -21,8 +21,8 @@ LEI N. 1.26l!, de 15 de setembro Autoriza a abertura de crédito especial de 3 1
 
 O Governador do Estado da Paraíba, Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 18** - Fica o Poder Executivo autorizado a a- bir um crédito especial de () 150.000,00 (cento e cinquenta mil cruzeiros), destinado à aquisição, em uma das praias do litoral paraibano, de tereno para construção da Colônia de Férias dos menores in ternos no Preventório Eunice Weaver.
+**Art. 1º** - Fica o Poder Executivo autorizado a a- bir um crédito especial de () 150.000,00 (cento e cinquenta mil cruzeiros), destinado à aquisição, em uma das praias do litoral paraibano, de tereno para construção da Colônia de Férias dos menores in ternos no Preventório Eunice Weaver.
 
-**Art. 20** - A presente Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 15 de setembro de 1955; 670 da Proclamação da República. rite
+**Art. 2º** - A presente Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 15 de setembro de 1955; 670 da Proclamação da República. rite
 
 publicado no DIÁRIO OFICIAL de 18 do corrento/

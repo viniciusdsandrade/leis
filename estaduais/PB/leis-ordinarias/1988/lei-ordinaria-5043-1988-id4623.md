@@ -21,8 +21,8 @@ LEI N.° 5.043 de JUNHO de 19 88 Reconhece de Utilidade Pública a Associação 
 
 O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 10** - Fica reconhecida de Utilidade Pública à Asso ciação Assistêncial de Conceição no Estado da Paraíba.
+**Art. 1º** - Fica reconhecida de Utilidade Pública à Asso ciação Assistêncial de Conceição no Estado da Paraíba.
 
-**Art. 29** - Esta Lei entra em vigor na data de sua publi cação, revogadas as disposições em contrário. PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pes soa, 21 de junho de 1988; 1000 da Proclamação da República. Tar TARCÍSIO DE MIRANDA BURITY GOVERNADOR Waldyr Lira gos Santos Lima secretário de Justica de Sa Solon Henric mes e Benevides de Gabinete Civil Secretário chefe
+**Art. 2º** - Esta Lei entra em vigor na data de sua publi cação, revogadas as disposições em contrário. PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pes soa, 21 de junho de 1988; 1000 da Proclamação da República. Tar TARCÍSIO DE MIRANDA BURITY GOVERNADOR Waldyr Lira gos Santos Lima secretário de Justica de Sa Solon Henric mes e Benevides de Gabinete Civil Secretário chefe
 
 PUBLICADO NO D. OFICIAL DESTA DATA Em 22 / 00 / 1983 GABINETE CIVIL DO GRYERNADOR

@@ -31,7 +31,7 @@ Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
 **Art. 1°** Fica denominada de Bairro Maria do Canuo Ribeiro o novo Conjunto Habitacional construído pela Companhia Estadual de Habitação Popular - CEHAP, localizado no Município de Cajazeiras, neste Estado.
 
-**Art. 20** Esta Lei entra em vigor na data de sua publicação.
+**Art. 2º** Esta Lei entra em vigor na data de sua publicação.
 
 PALÁCIO DO GOVERNO DO ESTADO DA • PARAIBA, em João Pessoa, 11 de outubro ,de 2011; 1230 da Proclamação da República.
 

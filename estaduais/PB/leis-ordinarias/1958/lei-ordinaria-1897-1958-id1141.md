@@ -21,7 +21,7 @@ LEI N. 1.897 de 9 de Dezembro de 19 58 Abre crédito especial para o fim que esp
 
 O Governador do Estado da Paraíba: Faço sabor que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 12** - Fica o Govêrno do Estado autorizado a construir na cidade de Aroeiras, un predio para a Cadeia Pública.
+**Art. 1º** - Fica o Govêrno do Estado autorizado a construir na cidade de Aroeiras, un predio para a Cadeia Pública.
 
 **Art. 2º** - Fica aberto à Secretaria da Viação e Obras Píbli cas o crédito especial de 200.000,00 (duzentos mil cruzeiros), para dar execução ao artigo anterior.
 

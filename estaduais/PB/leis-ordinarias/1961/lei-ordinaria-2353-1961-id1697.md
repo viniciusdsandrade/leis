@@ -21,7 +21,7 @@ LEI N. 2.353 de 23 de Setembro de 19 61 Concede pensao a De Ideltrude; Coutinho 
 
 O Governador do Estado da Paraíba: Paço saber que o Poder Legislativo decrete e eu san ciono a seguinte Lei:
 
-**Art. 12** - Fica o Govêmo do Estado autorizado conceder a Dª Ideltrudes Coutinho de Queiroz, uma pensão men sal de C 3.000,00 (três mil cruzeiros).
+**Art. 1º** - Fica o Govêmo do Estado autorizado conceder a Dª Ideltrudes Coutinho de Queiroz, uma pensão men sal de C 3.000,00 (três mil cruzeiros).
 
 Art. 2ª - É o Govêrno do Estado autorizado a abrir o crédito especial, necessário ao cunprimento desta lei.
 

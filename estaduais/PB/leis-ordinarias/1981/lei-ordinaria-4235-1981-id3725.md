@@ -23,7 +23,7 @@ O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e
 
 **Art. 1°** - Fica concedido o Título de '"Cidadão Paraiba no" ao Professor José Pedro Nicodemos.
 
-**Art. 29** - Esta Lei entrará em vigor na data de sua pu blicação, revogadas as disposições em contrário. PALACIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 21 de maio de 1981; 93° da Proclamação da República. AL Tam ( Tarcísio de Miranda Burity ) GOVERNADOR ( Ananias Pordeus Gadelha ) SECRETÁRIO DO INTERIOR E JUSTIÇA ( Marcos Lemos Baracuhy ) SECRETÁRIO DA AGRICULFURA E ABASTECIMENTO ( Marcos Ubiratan Guedes Pereira ) SECRETARIO DAS FINANÇAS ( Geraldo Amorim Navarro ) SECRETÁRIO A SEGURANÇA POBLICA
+**Art. 2º** - Esta Lei entrará em vigor na data de sua pu blicação, revogadas as disposições em contrário. PALACIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 21 de maio de 1981; 93° da Proclamação da República. AL Tam ( Tarcísio de Miranda Burity ) GOVERNADOR ( Ananias Pordeus Gadelha ) SECRETÁRIO DO INTERIOR E JUSTIÇA ( Marcos Lemos Baracuhy ) SECRETÁRIO DA AGRICULFURA E ABASTECIMENTO ( Marcos Ubiratan Guedes Pereira ) SECRETARIO DAS FINANÇAS ( Geraldo Amorim Navarro ) SECRETÁRIO A SEGURANÇA POBLICA
 
 \*3 05ŚŘš Apredes
 

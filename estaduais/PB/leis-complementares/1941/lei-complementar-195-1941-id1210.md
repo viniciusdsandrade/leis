@@ -19,7 +19,7 @@ ESTADO DA PARAIBA
 
 Decreto-Lein. 195 de 29 de setembro de 19 41. Altera o art. 14 e seu pa rágrafo, do decreto-lei n°147, de 8 de fevereiro de 1941. O Interventor Federal: NO ESTADO DA PARAIBA, usando das atribuições que lhe são conferidas no inciso IV, do art. 6°, do decreto-lei federal n° 1.202, de 8 de abril de 1939, DECRETA:
 
-**Art. 12** - O art. 14 e seu parágrafo, do capítulo II, do
+**Art. 1º** - O art. 14 e seu parágrafo, do capítulo II, do
 
 decreto-lei 147, de 8 de fevereiro de 1941, passa a vigorar com a seguinte redação: "Art. 14 - Na classificação por antiguidade, quando ocorrer empate, terá preferência sucessivamente:
 

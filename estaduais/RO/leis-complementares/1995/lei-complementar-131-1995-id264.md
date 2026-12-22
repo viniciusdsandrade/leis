@@ -19,7 +19,7 @@ LEI COMPLEMENTAR N° 131 , DE 22 DEJUNHO DE 1995. Dá nova redação ao inciso I
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA, fa go saber que a Assembléia Legislativa decreta e eu sanciono a seguinte Lei Complementar:
 
-**Art. 19** - O Art. 38, da Lei Complemen tar nº 67, de 09 de dezembro de 1992, alterada pela Lei Com plementar n° 78, de 25 de maio de 1993, passa a vigorar com as seguintes alterações: "Art. 38 à Educa - a Gratificação de Apoio III ção, no percentual de 40% (quarenta por cento) do vencimento básico, será concedida ao servidor ocupante de cargos perten centes aos Grupos Ocupacionais Apoio Operacional e Serviços Diversos - ASD-900, e Apoio Técnico Administrativo-ATA-800 , lotado e em efetivo exercício nas escolas da Rede Pública Es tadual de Ensino.
+**Art. 1º** - O Art. 38, da Lei Complemen tar nº 67, de 09 de dezembro de 1992, alterada pela Lei Com plementar n° 78, de 25 de maio de 1993, passa a vigorar com as seguintes alterações: "Art. 38 à Educa - a Gratificação de Apoio III ção, no percentual de 40% (quarenta por cento) do vencimento básico, será concedida ao servidor ocupante de cargos perten centes aos Grupos Ocupacionais Apoio Operacional e Serviços Diversos - ASD-900, e Apoio Técnico Administrativo-ATA-800 , lotado e em efetivo exercício nas escolas da Rede Pública Es tadual de Ensino.
 
 IV - VETADO $ 19 - S 2°
 

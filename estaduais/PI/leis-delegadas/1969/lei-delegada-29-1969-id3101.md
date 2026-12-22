@@ -149,13 +149,13 @@ III - exercer outras atribuições necessárias às atividades de docu mentaçã
 
 #### CAPÍTULO IV DISPOSIÇÕES FINAIS E TRANSITÓRIAS
 
-**Art. 79** - A implantaçao da estrutura do Departamento de que trata esta
+**Art. 7º** - A implantaçao da estrutura do Departamento de que trata esta
 
 lei ocorrerá gradativamente, só se considerando implantados os novos órgãos, a partir da publicação do Regimento e nos têrmos nele dispostos.
 
-**Art. 82** - Na conformidade do disposto na presente lei, fica reorganizado o Departamento Estadual de Estatística -DEE - diretamente subordinado ao Gover nador, mantidas as mesmas denominações, localização, pessoal e instalações atu ais.
+**Art. 8º** - Na conformidade do disposto na presente lei, fica reorganizado o Departamento Estadual de Estatística -DEE - diretamente subordinado ao Gover nador, mantidas as mesmas denominações, localização, pessoal e instalações atu ais.
 
-**Art. 90** - Ficam criados no Departamento Estadual de Estatística os car - gos em comissão constantes do Anexo à presente Lei, com os símbolos e valóres nele especificados.
+**Art. 9º** - Ficam criados no Departamento Estadual de Estatística os car - gos em comissão constantes do Anexo à presente Lei, com os símbolos e valóres nele especificados.
 
 **Art. 10** - Ficam extintos os cargos em comissão e as funções gratificadas existentes na estrutura do Departamento Estadual de Estatística, não constan - tes do Anexo a que se refere o artigo anterior, e automaticamente exonerados atuais ocupantes.
 

@@ -23,7 +23,7 @@ Lei Complementar n° 23, de 11 de janeiro de 1988.
 
 O GOVERNADOR DO ESTADO DE RONDONIA, faço saber que a Assembléia Legislativa decreta e eu sanciono a seguinte Lei Complementar:
 
-**Art. 10** - Ao art. 300, da Lei Com plementar n° 15, de 14 de outubro de 1986, alterada pela Lei Complementar nº 23, de 11 de janeiro de 1988, fica r acrescido de um parágrafo com a redação a seguir, passando o p parágrafo unico a ser o $ lº: " Art. 300 - S 10 - ...
+**Art. 1º** - Ao art. 300, da Lei Com plementar n° 15, de 14 de outubro de 1986, alterada pela Lei Complementar nº 23, de 11 de janeiro de 1988, fica r acrescido de um parágrafo com a redação a seguir, passando o p parágrafo unico a ser o $ lº: " Art. 300 - S 10 - ...
 
 **§ 29** - Os benefícios constantes do artigo 300 e seu $ 1º, somente subsistirão enquanto houver o respectivo repasse de recursos federais, não gerando direitos para fins de incorporação aos vencimentos".
 

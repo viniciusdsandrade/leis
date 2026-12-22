@@ -23,11 +23,11 @@ O GOVERNADOR DO ESTADO DE RONDÔNIA, fa ço saber que a Assembléia Legislativa 
 
 #### CAPÍTULO I Dos Resíduos Sólidos Provenientes de Serviços de Saúde
 
-**Art. 10** - O acondicionamento, o armaze namento, a coleta, o transporte, o tratamento e a disposição final de resíduos sólidos, provenientes de serviços de saúde são dis ciplinados por esta Lei.
+**Art. 1º** - O acondicionamento, o armaze namento, a coleta, o transporte, o tratamento e a disposição final de resíduos sólidos, provenientes de serviços de saúde são dis ciplinados por esta Lei.
 
-**Art. 20** - Para os efeitos desta Lei, os resíduos sólidos, gerados nos estabelecimentos prestadores de ser viços de saúde, são classificados de acordo com o Anexo Único des ta Lei.
+**Art. 2º** - Para os efeitos desta Lei, os resíduos sólidos, gerados nos estabelecimentos prestadores de ser viços de saúde, são classificados de acordo com o Anexo Único des ta Lei.
 
-**Art. 30** - Os serviços de saúde, gerado res de resíduos sólidos, deverão obrigatoriamente, dar-lhes desti no adequado.
+**Art. 3º** - Os serviços de saúde, gerado res de resíduos sólidos, deverão obrigatoriamente, dar-lhes desti no adequado.
 
 **Art. 49** - A administração dos estabele cimentos prestadores de serviços de saúde, em operação ou a serem implantados, deverá apresentar o Plano de Gerenciamento de Resí duos Sólidos, a ser submetido à aprovação pelos órgãos de meio am biente e de saúde, dentro de suas respectivas esferas de competên de acordo com a legislação vigente. S 1º - Na elaboração do Plano de Geren ciamento de Resíduos Sólidos, devem ser considerados princípios que conduzam à reciclagem, bem como as soluções integradas ou con sorciadas, para os sistemas de tratamento e destinação final, de
 
@@ -61,11 +61,11 @@ c) o atendimento aos padrões de qualida de ambiental e de saúde pública.
 
 **§ 3º** - Os resíduos sólidos, perfurantes ou cortantes do Grupo "A" e os perfurantes e cortantes, não pode rão ser reutilizados nem encaminhados para usinas de reciclagem e compostagem.
 
-**Art. 89** - Os resíduos sólidos, perten centes ao Grupo "B", deverão ser submetidos a tratamento e/ou dis posição final específicos, de acordo com as suas características, segundo exigências do órgão estadual de maio ambiente.
+**Art. 8º** - Os resíduos sólidos, perten centes ao Grupo "B", deverão ser submetidos a tratamento e/ou dis posição final específicos, de acordo com as suas características, segundo exigências do órgão estadual de maio ambiente.
 
 **Parágrafo único** - Os medicamentos com data de validade vencidas deverão retornar ao fabricante conforme exigências do órgão estadual de meio ambiente.
 
-**Art. 99** - Os rejeitos radioativos deve rão obedecer às exigências definidas na Norma da Comissão Nacional de Energia Nuclear - CNEN 6.05.
+**Art. 9º** - Os rejeitos radioativos deve rão obedecer às exigências definidas na Norma da Comissão Nacional de Energia Nuclear - CNEN 6.05.
 
 **Art. 10** - Os resíduos sólidos pertencen tes ao Grupo "D" deverão ser coletados pelo sistema municipal de limpeza urbana e receber tratamento e/ou disposição final seme lhante aos dados aos resíduos domiciliares, resguardadas as condições de proteção ao meio ambiente e da saúde pública. Art. ll - Havendo impossibilidade de assegurar a devida segregação dos resíduos sólidos do Grupo "D" , estes deverão ser considerados, na sua totalidade, como integran Grupo "A". tes
 

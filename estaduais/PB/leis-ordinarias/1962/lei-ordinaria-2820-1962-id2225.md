@@ -21,9 +21,9 @@ LEI N.° 2.820 , de 21 de de 19 62 fevereiro Concede aos sacerdo tes católicos 
 
 O GOVERNADOR DO ESTADO DA PARAIBAI Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 12** - É facultado aos sacerdotes católicos , protestantes militantes nas igrejas instaladas no território paraibano e aos despachantes terrestres estaduais o direito de se inscreverem como segurados no Montepio do Estado da Paraíba (MEP).
+**Art. 1º** - É facultado aos sacerdotes católicos , protestantes militantes nas igrejas instaladas no território paraibano e aos despachantes terrestres estaduais o direito de se inscreverem como segurados no Montepio do Estado da Paraíba (MEP).
 
-**Art. 28** - Ao formular o pedido de inscrição, que será dirigido ao Presidente do MIP, declarará o requerente o valor sôbre o qual pagará suas contribuições mensais, não podendo o mesmo ser inferior ao salário mínimo vigente, nem su perior ao dôbro do que vigorar para a Capital do Estado.
+**Art. 2º** - Ao formular o pedido de inscrição, que será dirigido ao Presidente do MIP, declarará o requerente o valor sôbre o qual pagará suas contribuições mensais, não podendo o mesmo ser inferior ao salário mínimo vigente, nem su perior ao dôbro do que vigorar para a Capital do Estado.
 
 **Parágrafo único** - A contribuição mensal a que se refere êste artigo será equivalente à percentagem adotada no Regulamento do MEP para os funcionários em geral, calcula d a sôbre o valor declarado pelo segurado.
 

@@ -19,13 +19,13 @@ LEI N. 2.625 de 15 de Dezembro de 1961 Cria o município de Livramento e determi
 
 O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta e eu sancio no a seguinte Lei:
 
-**Art. 12** - Fica criado o município de Livramento, tendo por séde a atual vila do mesmo nome, elevada à categoria de cida- đe.
+**Art. 1º** - Fica criado o município de Livramento, tendo por séde a atual vila do mesmo nome, elevada à categoria de cida- đe.
 
 **Parágrafo único** - O municipio de Livramento compreende o território do distrito do mesmo nome, conforme limites constantes, assim descriminados: pelo município de Taperoá, começando pelos limites do município de Destérro, no sítio Girau de Capim, em linha reta até encontrar o sítio Poço do Angico, em outra l1 - nha reta até encontrar as Fazendas Riacho Verde e em seguida até encontrar a estrada carroçável de Torres e Salitro e daí em linha reta até encontrar a estrada de Sao José dos Cordeiros. Ao sul, pelo município de São João do Cariri e pelo Es tado de Pernambuco.
 
 **Art. 2º** - Fica extinto o Sub-Comissariado de Polícia do antigo distrito de livramento e criado no seu lugar o Comissaria- do de Polícia do município de igual nome, com os respectivos suplentes, na forma estabelecida pela Lei Estadual em vigor.
 
-**Art. 32** - Para fazer face às despesas decorrentes da execuçao da presente Lei, fica, desde logo, o Poder Executivo autorizado a abrir um crédito especial da importancia de cem mil cru zeiros (C$100.000,00).
+**Art. 3º** - Para fazer face às despesas decorrentes da execuçao da presente Lei, fica, desde logo, o Poder Executivo autorizado a abrir um crédito especial da importancia de cem mil cru zeiros (C$100.000,00).
 
 20.
 
@@ -33,8 +33,8 @@ O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta 
 
 - 2 -
 
-**Art. 42** - As eleições para Prefeito, Vice-Prefeito e Vereadores realizar-se-ao em data designada pelo Tribunal Regio nal Eleitoral.
+**Art. 4º** - As eleições para Prefeito, Vice-Prefeito e Vereadores realizar-se-ao em data designada pelo Tribunal Regio nal Eleitoral.
 
-**Art. 52** - A instalaçao do municipio dar-se-á com a posse dos Prefeito, Vice-Prefeito e Vereadores eleitos, em data designada pelo Tribunal Regional Eleitoral.
+**Art. 5º** - A instalaçao do municipio dar-se-á com a posse dos Prefeito, Vice-Prefeito e Vereadores eleitos, em data designada pelo Tribunal Regional Eleitoral.
 
 Art. 6l - Revogam-se as disposiçoes em contrário. Palacio do Govêrno do Estado da Paraíba, em João Pes goa, 15 de Dezembro de 1961; 72ª da Proclamaçao da República. Legi

@@ -21,9 +21,9 @@ LEI N.° 4.972 de 19 87 outubro Estabelece limite de retribuição na Administra
 
 O PRESIDENTE DA ASSEMBLÉIA LEGISLATIVA DO ESTADO, no exeI cício do cargo de GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei;
 
-**Art. 10** - O limite de retribuição do servidor civil ou mi litar do Estado, ativo ou inativo, pelo exercício de cargo, emprego ou função, será o correspondente à importância equivalente a 80 (oitenta) vezes o valor do vencimento da Referência 1, do Serviço Civil da Admi nistração Direta do Poder Executivo, do Quadro Permanente do Estado. Parágrafo Onico - O valor que exceder ao disposto no caput deste artigo será considerado vantagem pessoal, irreajustável, no minalmente identificável, e antecipação a ser absorvida por majorações futuras.
+**Art. 1º** - O limite de retribuição do servidor civil ou mi litar do Estado, ativo ou inativo, pelo exercício de cargo, emprego ou função, será o correspondente à importância equivalente a 80 (oitenta) vezes o valor do vencimento da Referência 1, do Serviço Civil da Admi nistração Direta do Poder Executivo, do Quadro Permanente do Estado. Parágrafo Onico - O valor que exceder ao disposto no caput deste artigo será considerado vantagem pessoal, irreajustável, no minalmente identificável, e antecipação a ser absorvida por majorações futuras.
 
-**Art. 20** - Para efeito desta Lei, considera-se:
+**Art. 2º** - Para efeito desta Lei, considera-se:
 
 I - servidor, qualquer que seja o regime jurídico ou forma de investidura: a - os funcionários e servidores, de qualquer categoria, da administração direta, inclusive membros do Ministério Público, Procu radores de Estado, dirigentes, servidores e empregados de autarquias; b - os Desembargadores, Juizes, e Conselheiros do Tribu nal de Contas do Estado;
 
@@ -35,7 +35,7 @@ Fls. 02 e associações civis, instituídas por autorização legal ou mantidas 
 
 II - retribuição, a soma das importâncias recebi das em razão de vínculo estatutário ou de emprego, permanente ou temporário, de caráter efetivo ou precário.
 
-**Art. 39** - Excluem-se do limite de que trata esta
+**Art. 3º** - Excluem-se do limite de que trata esta
 
 Lei o salário-família, as diárias, a retribuição pela participação em órgãos colegiados, a ajuda de custo, a gratificação de Natal ou 130 salário, e a contribuição previdenciária.
 

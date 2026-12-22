@@ -21,7 +21,7 @@ LEI N.° 4.339 , de 17 de de 19 81 dezembro Denomina de Capitão PEDRO CAETANO D
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 19** - Fica denominado de Capitão PEDRO CAETANO DOS SANTOS, o atual Distrito Industrial da Cidade de Patos.
+**Art. 1º** - Fica denominado de Capitão PEDRO CAETANO DOS SANTOS, o atual Distrito Industrial da Cidade de Patos.
 
 **Art. 2º** - A presente Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 17 de dezembro de 1981; 93º da Proclamação da República. (Tarcísio de Miranda Burity) GOVERNADOR (Ananias Pordeus Gadelha) SECRETARIO DO INTERIOR E JUSTIÇA
 

@@ -23,7 +23,7 @@ DE OUTUBRO Denomina Jornalista Ivan Marrocos, a Casa da Cultura do Governo do Es
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA, fa ço saber que a Assembleia Legislativa decreta e eu sanciono a guinte Lei:
 
-**Art. 19** - Fica denominada de Jornalista Ivan Marrocos, a Casa da Cultura, pertencente ao Governo do Esta do de Rondônia, na cidade de Porto Velho.
+**Art. 1º** - Fica denominada de Jornalista Ivan Marrocos, a Casa da Cultura, pertencente ao Governo do Esta do de Rondônia, na cidade de Porto Velho.
 
 **Art. 2º** - Esta Lei entra em vigor na da ta de sua publicação.
 

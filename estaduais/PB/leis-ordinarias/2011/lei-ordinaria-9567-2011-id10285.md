@@ -27,7 +27,7 @@ Dispõe sobre a obrigatoriedade de implantação e manutenção de cadastro dos 
 
 o GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 10** O Poder Executivo, através da Secretaria de Estado da Segurança e da Defesa Social e da Secretaria de Estado da Saúde, manterá um cadastro central para prestação de informações a parentes sobre pessoas presas e hospitalizadas em entidades estaduais, desde que a prisão ou hospitalização tenham sido feita sem o conhecimento dos parentes.
+**Art. 1º** O Poder Executivo, através da Secretaria de Estado da Segurança e da Defesa Social e da Secretaria de Estado da Saúde, manterá um cadastro central para prestação de informações a parentes sobre pessoas presas e hospitalizadas em entidades estaduais, desde que a prisão ou hospitalização tenham sido feita sem o conhecimento dos parentes.
 
 § 1" Todas as prisões e hospitalizações realizadas por orgaos estaduais, sem a assistência de parentes, serão cadastradas no mesmo dia e disponibilizoo8s imediatamente.
 

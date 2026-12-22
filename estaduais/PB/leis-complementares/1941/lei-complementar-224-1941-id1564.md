@@ -19,7 +19,7 @@ ESTADO DA PARAÍBA de 31
 
 Decreto - Lei n. 224 de 19 41 de DEZEMBRO Reduz e suplementa dotaçoes orçamentarias no total de 12:000$000. O Interventor Federal: NO ISTADO DA PARAIRA, USADO das atribuições que lhe são corferidas pelo art. 68, inciso IV, do Decreto-lei Federal nº 1.202 de 8 de abril de 1939, e com aprovação do Departamento Administrativo do istado, DECRETA:
 
-ART. 18 - Fica reduzida a importancia de 12:000$000 no Quadro 3 - Secretaria do Interior e Segurança Publica -
+ART. 1º - Fica reduzida a importancia de 12:000$000 no Quadro 3 - Secretaria do Interior e Segurança Publica -
 
 VI - Força Policial. Consignação 8210 - Pessoal Fixo - Capitães.
 

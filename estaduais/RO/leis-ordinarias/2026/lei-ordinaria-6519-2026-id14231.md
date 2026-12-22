@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 6.519, de 31 de agosto de 2026
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 ; Nik ;:m OS / poi . Iwas 44 crotãtateceeto
 
 A aniaja do rOndOniense
@@ -51,7 +53,7 @@ Faço saber que a Assembleia Legislativa do Estado de Rondônia decretou, e eu, 
 
 **Parágrafo único.** Como critério de otimização logística, os serviços nas propriedades privadas serão realizados de forma concentrada, sempre que as equipes e frotas do estado de Rondônia estiverem executando obras de manutenção na mesma rodovia estadual onde o imóvel rural cadastrado se localiza.
 
-**Art. 39** Para a consecução dos objetivos do Programa, fica o produtor rural autorizado a oferecer contrapartidas não-financeiras voluntárias para agilizar a execução das obras, tais como:
+**Art. 3º** Para a consecução dos objetivos do Programa, fica o produtor rural autorizado a oferecer contrapartidas não-financeiras voluntárias para agilizar a execução das obras, tais como:
 
 I - fornecimento de material bruto de jazidas legalmente regularizadas (como cascalho ou pedras) dentro da própria localidade; e
 
@@ -61,7 +63,7 @@ PALÁCIO MARECHAL RONOON I o, etif
 
 A ainiw cio rondomense
 
-**Art. 42** Para ser beneficiário do referido programa, o requerente deverá atender aos seguintes requisitos cumulativos:
+**Art. 4º** Para ser beneficiário do referido programa, o requerente deverá atender aos seguintes requisitos cumulativos:
 
 I - ser produtor ou agricultor rural, enquadrado nos limites de porte estabelecidos no regulamento do Programa;
 
@@ -69,11 +71,11 @@ II - exercer atividades relacionadas com agricultura ou pecuária em exploraçã
 
 III - comprovar regularidade fiscal perante a Fazenda Pública Estadual.
 
-**Art. 52** Todos os serviços deverão ser realizados em estrita consonância com a legislação ambiental vigente, cabendo exclusivamente ao proprietário do imóvel rural a responsabilidade pela elaboração, protocolo e aprovação de projetos ou obtenção de licenças ambientais junto aos órgãos competentes, quando legalmente exigível.
+**Art. 5º** Todos os serviços deverão ser realizados em estrita consonância com a legislação ambiental vigente, cabendo exclusivamente ao proprietário do imóvel rural a responsabilidade pela elaboração, protocolo e aprovação de projetos ou obtenção de licenças ambientais junto aos órgãos competentes, quando legalmente exigível.
 
-**Art. 62** O Poder Executivo regulamentará as normas operacionais complementares necessárias à aplicação desta Lei, incluindo as dotações orçamentárias adequadas e a destinação de frotas voltadas ao cumprimento do Programa.
+**Art. 6º** O Poder Executivo regulamentará as normas operacionais complementares necessárias à aplicação desta Lei, incluindo as dotações orçamentárias adequadas e a destinação de frotas voltadas ao cumprimento do Programa.
 
-**Art. 72** Esta Lei entra em vigor na data de sua publicação.
+**Art. 7º** Esta Lei entra em vigor na data de sua publicação.
 
 Deputa REDANO
 

@@ -21,7 +21,7 @@ LEI N° 297 DE 2I DE DEZEMBRO DE 1948 Restaura denominações pri mitivas de vil
 
 O Presidente da Assembléia faz saber que. o Poder Legislativo do Estado decreta e promulga a seguinte Lei:
 
-**Art. 10** - Os distritos e vilas de Sabugira- na e Caapoan, do municipio de Santa Luzia, passarão a,res pectivamente, denominar-se Várzea e S. José do Sabugí, a partir de 12 de Janeiro de 1949.
+**Art. 1º** - Os distritos e vilas de Sabugira- na e Caapoan, do municipio de Santa Luzia, passarão a,res pectivamente, denominar-se Várzea e S. José do Sabugí, a partir de 12 de Janeiro de 1949.
 
 Art. 2e - Revogam-se as disposições em con trario. Paço da Assembléia Legislativa do Estado da Paraiba, em 27 de Dezembro de 1948. Harialisabants Jack Guilheme Frentz Vioris vez erga bavalcanti MLL•
 

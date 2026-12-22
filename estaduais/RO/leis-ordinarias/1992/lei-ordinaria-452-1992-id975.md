@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 452, de 23 de dezembro de 1992
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 <"\*• <\*.
 
 GOVERNADORIA
@@ -23,7 +25,7 @@ Dá nova redação à Lei n° 215, de 30 de dezembro de 1988, que instituiu a co
 
 , O GOVERNADOR DO ESTADO DE RONDÔNIA, faço sa ber que a Assembléia Legislativa decreta e eu sanciono a seguinte Lei:
 
-Art. 1Q - A Lei n° 215, de 30 de dezembro
+Art. 1º - A Lei n° 215, de 30 de dezembro
 
 de 1988, passa a vigorar com a seguinte redação:
 
@@ -39,7 +41,7 @@ DE VEÍCULOS AUTOMOTORES
 
 DA INCIDÊNCIA
 
-Art. 2Q - O Imposto sobre a Propriedade de Veículos Automotores tem como fato gerador a propriedade de veí^ culos, registrados e licenciados no Estado.
+Art. 2º - O Imposto sobre a Propriedade de Veículos Automotores tem como fato gerador a propriedade de veí^ culos, registrados e licenciados no Estado.
 
 § 1Q - Considera-se ocorrido o fato gerador:
 
@@ -61,7 +63,7 @@ GOVERNADORIA °2\*
 
 DA NÃO INCIDÊNCIA
 
-Art. 3Q - 0 imposto não será cobrado:
+Art. 3º - 0 imposto não será cobrado:
 
 I - da União, dos Estados, do Distrito Fede ral, dos Municípios e das respectivas autarquias;
 
@@ -117,7 +119,7 @@ DA BASE DE CALCULO E DAS ALÍQUOTAS
 
 DA BASE DE CALCULO
 
-Art. 5Q - A base de cálculo do imposto é o valor venal do veículo no momento da ocorrência do fato gerador, corrigido monetariamente até a data de seu efetivo pagamento.
+Art. 5º - A base de cálculo do imposto é o valor venal do veículo no momento da ocorrência do fato gerador, corrigido monetariamente até a data de seu efetivo pagamento.
 
 **§ 19** - Para a fixação do valor venal, pode rá ser levado em consideração o preço médio praticado no mercado de Rondônia, bem/ como os preços médios constantes das publicações especializadas
 
@@ -135,7 +137,7 @@ GOVERNADORIA °4
 
 DAS ALÍQUOTAS
 
-Art. 6Q - As alíquotas do Imposto sobre a Propriedade de Veículos Automotores - IPVA são: 1-2% (dois por cento), para veículo ter restre tipo automóvel e camioneta, de fabricação nacional;
+Art. 6º - As alíquotas do Imposto sobre a Propriedade de Veículos Automotores - IPVA são: 1-2% (dois por cento), para veículo ter restre tipo automóvel e camioneta, de fabricação nacional;
 
 II - 5% (cinco por cento), para veículo de procedência estrangeira;
 
@@ -151,7 +153,7 @@ motonetas, ciclomotores, triciclos e quadriciclos, de fabricação nacional.
 
 DO SUJEITO PASSIVO
 
-**Art. 79** - são contribuintes do imposto as pessoas físicas ou jurídicas:
+**Art. 7º** - são contribuintes do imposto as pessoas físicas ou jurídicas:
 
 I - proprietárias, a qualquer título, devei culo automotor licenciado no Estado de Rondônia pelos órgãos com petentes;
 

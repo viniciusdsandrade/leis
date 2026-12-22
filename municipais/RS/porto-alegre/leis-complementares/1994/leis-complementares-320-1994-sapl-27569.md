@@ -12,7 +12,7 @@ versao_texto: "texto integral anexado no SAPL municipal; Processo 1146111461/199
 fonte: "https://legislacao.portoalegre.rs.gov.br/norma/27569"
 fonte_texto: "https://legislacao.portoalegre.rs.gov.br/media/sapl/public/normajuridica/sirel/LC%20320.pdf"
 sha256_fonte: "3725899f77438e572f06e358c2dfb4e6934d7141353adae7bf8b6b6385ebfd23"
-sha256_texto: "b58cf80d293ce3f1132d006fec60907a14d1f66d2d8afa5ae7145c147891d743"
+sha256_texto: "ec54a6f488fff041050ae33de055771e5827be203fa6b05d9455d7cbe54028ad"
 baixado_em: "2026-12-22"
 ---
 
@@ -46,7 +46,7 @@ Lei Complementar.
 
 **Art. 4º** - É proibida a duplicidade de logradouros ou equipamentos públicos com a mesma denominação, sob pena de nulidade do ato que atribuir a denominação dúplice.
 
-**Art. 52** - A Câmara Municipal, através de oficio, informará ao órgão competente do Executivo Municipal sempre que for protocolado projeto de lei denominando logradouro ou equipamento público.
+**Art. 5º** - A Câmara Municipal, através de oficio, informará ao órgão competente do Executivo Municipal sempre que for protocolado projeto de lei denominando logradouro ou equipamento público.
 
 **Art. 6º** - É permitida a denominação de logradouros irregulares ou c ladestinos de uso público, não implicando oficialização do logradouro de que se tratar, e destinando-se, exclusivamente, para fins de possibili tar a identificação da residência dos municipes e orientar os serviços públicos implantados na área.
 

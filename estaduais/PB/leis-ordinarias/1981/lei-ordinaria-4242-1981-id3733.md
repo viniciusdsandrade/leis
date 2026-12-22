@@ -21,7 +21,7 @@ LEI N.° 4.242 , de 08 de de 19 81 junho Isenta de Licença Policial a pra tica 
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 18** - As sociedades que praticam o Culto Afro-Bra sileiro poderão exercitar as formas externas de sua confissão religiosa, independentemente de registro de obtenção de Licença junto às autoridades policiais.
+**Art. 1º** - As sociedades que praticam o Culto Afro-Bra sileiro poderão exercitar as formas externas de sua confissão religiosa, independentemente de registro de obtenção de Licença junto às autoridades policiais.
 
 **Art. 2°** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, de 1981; 93° da Proclamação da República. 08 de junho ( Tarcísio de Miranda Burity ) GOVERNADOR ( Geraldo Amorim Navarro ) SECRETÁRIO DA SEGURANÇA POBLICA
 

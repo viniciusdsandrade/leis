@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Emenda Constitucional nº 41, de 10 de setembro de 2013
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 Diário Oficial Teresina(PI) - Quarta-feira, 9 de outubro de 2013 • No 193
 
 OF. 1173
@@ -241,9 +243,9 @@ fA aposentadoria, na forma da lei, nao sendo aplicaveis as disposicoes constante
 
 ESTADO DO PlAut ASSDIatDA LE6lSLATWA
 
-**Art. 40** Ficam revogados os incisos HI, VU, VII1. IX e X. do paragrafo unico do art. 77, da Constituicao Estadual.
+**Art. 4º** Ficam revogados os incisos HI, VU, VII1. IX e X. do paragrafo unico do art. 77, da Constituicao Estadual.
 
-**Art. 50** Revogudas as demais disposicoes em contrario, est-a Emenda Constirucional entra em vigor na data de sua publicacao.
+**Art. 5º** Revogudas as demais disposicoes em contrario, est-a Emenda Constirucional entra em vigor na data de sua publicacao.
 
 MESA DIRETORA DA ASSEMBLEIA LEG/SLAT/VA, em Teresina (PI), de 10 de setembro de 2013. -----...\_\_ ~ f/, Dep. T # MISTOCLES FILHO Presidente
 

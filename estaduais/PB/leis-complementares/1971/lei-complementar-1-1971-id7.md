@@ -23,7 +23,7 @@ O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e
 
 LEI ORGANICA DO MINISTERIO FÚBLICO TITULO I DO MINISTERIO FUBLICO Capitulo I Da Composição
 
-**Art. 18** - O Ministério Público, órgão representativo da sociedade junto ao Poder Judiciário, regido nos têrmos desta
+**Art. 1º** - O Ministério Público, órgão representativo da sociedade junto ao Poder Judiciário, regido nos têrmos desta
 
 Lei Orgânica, tem por função específica promover a defesa dos into- rêsses da sociedade e fiscalizar a execução das leis.
 
@@ -51,19 +51,19 @@ Art. 3e - O Ministério Público é organizado em car reira, constituída, na pr
 
 § 3ª \* O ingresso ho cargo inicial da carreire será mediante concurso público de provas e títulos, exigidos os mes- nos requisitos para o concurso de Promotores de Justiça.
 
-**Art. 42** - O Ministério Público tem por chefe o Pro curador Geral da Justiça, que é o seu representante junto ao Tribu nal de Justiça, com o tratamento e as prerrogativas inerentes aos Desembargadores.
+**Art. 4º** - O Ministério Público tem por chefe o Pro curador Geral da Justiça, que é o seu representante junto ao Tribu nal de Justiça, com o tratamento e as prerrogativas inerentes aos Desembargadores.
 
 **Parágrafo único** - O Procurador Geral da Justiça , nomeado na forma estabelecida pela Constituição, é diretamente subordinado ao Governador do Estado.
 
-**Art. 52** - O Ministério Público tem como órgão de jurisdição superior, assin na ordem administrativa como na disci - plinar, o Conselho Superior do Ministério Público, constituído na
+**Art. 5º** - O Ministério Público tem como órgão de jurisdição superior, assin na ordem administrativa como na disci - plinar, o Conselho Superior do Ministério Público, constituído na
 
 - 3- forma prevista pela Constituição do Estado e com as atribuições que lhes são conferidas nesta lei.
 
-**Art. 62** - Os membros do Ministério Público junto à Justiça Militar e ao Tribunal de Contas do Estado exercem suas atribuições em regime de harmonia e colaboração, mas guardan inteira independência entre sí, regendo-se pelas disposições legais que lhes definem, de modo específico, as respectivas funções. TITULO II DA CARRETRA
+**Art. 6º** - Os membros do Ministério Público junto à Justiça Militar e ao Tribunal de Contas do Estado exercem suas atribuições em regime de harmonia e colaboração, mas guardan inteira independência entre sí, regendo-se pelas disposições legais que lhes definem, de modo específico, as respectivas funções. TITULO II DA CARRETRA
 
 #### Capítulo I Da Nomeação e do Concurso
 
-**Art. 78** - As nomeações para os cargos do Ministé - rio Público são realizadas em caráter efetivo ou em comissão.
+**Art. 7º** - As nomeações para os cargos do Ministé - rio Público são realizadas em caráter efetivo ou em comissão.
 
 **§ 12** - A nomeação em caráter efetivo dar-se-á para o cargo inicial de carreira, após aprovação em concurso público de
 

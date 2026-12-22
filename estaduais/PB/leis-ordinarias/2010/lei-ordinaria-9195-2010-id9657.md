@@ -23,7 +23,7 @@ O GOVERJ.'lADOR DO ESTADO DA PARAÍBA:
 
 Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 10** Ficam remitidos os débitos fiscais vencidos, relativos ao ICMS, inscritos ou não em dívida ativa, ainda que ajuizada a sua cobrança, decorrentes de denúncia espontânea, formalizada até 31 de dezembro de 2008. ou consta ntes dc aUlO de infração ou notificação de lançamento, lavrados até 31 de dezembro de 2008, cujos valores atualizados e consolidados em 31 de dezembro de 2009. sejam iguais ou in feriores a R$ 1.000,00 (um mil reai s) .
+**Art. 1º** Ficam remitidos os débitos fiscais vencidos, relativos ao ICMS, inscritos ou não em dívida ativa, ainda que ajuizada a sua cobrança, decorrentes de denúncia espontânea, formalizada até 31 de dezembro de 2008. ou consta ntes dc aUlO de infração ou notificação de lançamento, lavrados até 31 de dezembro de 2008, cujos valores atualizados e consolidados em 31 de dezembro de 2009. sejam iguais ou in feriores a R$ 1.000,00 (um mil reai s) .
 
 § lU Para os efeitos do "capla"', co nsidera-se débil.o fiscal o somatório, individu ali z.ado. por inscrição es tadual do contr ibuinte, do imposto . ad icionado de multas, juros de mora e demais acréscimos previsto s na legislação, atualizados monetariamente.
 

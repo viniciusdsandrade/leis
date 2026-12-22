@@ -21,8 +21,8 @@ LEI N° 218, DE 19 DE NOVEMBRO DE 1948 Concede subvenção è Guarda Noturna da 
 
 O Presidente da Assembleia faz saber que o Poder Legislativo do Estado decreta e promulga a seguinte Lei:
 
-**Art. 18** - Fica subvencionada na importância de C: 6.000,00 ( Seis mil cruzeiros ) mensais a Guarda Noturna da cidade de João Pessoa, enquanto preencher, a critério do Go - vernador do Estado, as suas finalidades.
+**Art. 1º** - Fica subvencionada na importância de C: 6.000,00 ( Seis mil cruzeiros ) mensais a Guarda Noturna da cidade de João Pessoa, enquanto preencher, a critério do Go - vernador do Estado, as suas finalidades.
 
-**Art. 20** - Esta Lei entrara em vigor a partir de 18 de Janeiro de 1949, revogadas as disposições em contrario. Paço da Assembleia Legislativa do Estado da Paraíba, em 19 de Novembro de 1948. PRESIDENTE 18 SECRETARIO 28 SECRETÁRIO
+**Art. 2º** - Esta Lei entrara em vigor a partir de 18 de Janeiro de 1949, revogadas as disposições em contrario. Paço da Assembleia Legislativa do Estado da Paraíba, em 19 de Novembro de 1948. PRESIDENTE 18 SECRETARIO 28 SECRETÁRIO
 
 Publigada no DIARIO UFICIAL de 23 de novembro corrente. SECRUTAtIO DE ASSCELa1A, 23-Novembro- 1948. 1ª Secretário

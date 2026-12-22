@@ -21,8 +21,8 @@ LEI N° 247, DE 3 DE DEZEMBRO DE 1948 Concede auxilio a Federaçao Paraibana de 
 
 O Presidente da Assembleia faz saber que o Poder Legislativo do Estado decreta e promulga a seguinte Lei:
 
-**Art. 18** - Fica o Govêrno do Estado autorizado a abrir o crédito especial de @$ 30.000,00 ( Trinta mil cruzeiros) destinado a auxiliar a Federação Paraíbana de Futebol.
+**Art. 1º** - Fica o Govêrno do Estado autorizado a abrir o crédito especial de @$ 30.000,00 ( Trinta mil cruzeiros) destinado a auxiliar a Federação Paraíbana de Futebol.
 
-**Art. 28** - Esta Lei entrara em vigor na data d e sua publicação, revogadas as disposições em contrário. Paço da Assembléia Legislativa do Estado da Paraíba, em 3 de Dezembro de 1948. Hasiaditinakarit; Jos Gritei ter te Севівзнаван:
+**Art. 2º** - Esta Lei entrara em vigor na data d e sua publicação, revogadas as disposições em contrário. Paço da Assembléia Legislativa do Estado da Paraíba, em 3 de Dezembro de 1948. Hasiaditinakarit; Jos Gritei ter te Севівзнаван:
 
 PUBLICADa no DIÁRIO OFICIAL do día 7 de de- meabro corrente. bro de 1948. - 1° Secretário

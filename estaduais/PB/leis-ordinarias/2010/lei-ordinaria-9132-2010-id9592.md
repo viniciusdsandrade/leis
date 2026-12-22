@@ -29,7 +29,7 @@ O GOVERNADOR DO ESTADO DA PARAÍBA:
 
 Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 10** Fica autorizado ao Poder Público, no âmbito do Estado da Paraíba, a criar Comissão Permanente de combate à pedofilia e à violência contra crianças.
+**Art. 1º** Fica autorizado ao Poder Público, no âmbito do Estado da Paraíba, a criar Comissão Permanente de combate à pedofilia e à violência contra crianças.
 
 **Art. 2°** Essa Comissão se prestará à qualificação de agentes comunitários e de saúde, professores, conselheiros tutelares, preparando-os para um atendimento multidisciplinar rápido e adequado, para todas as crianças vítimas de violência física, sexual e psicológica.
 

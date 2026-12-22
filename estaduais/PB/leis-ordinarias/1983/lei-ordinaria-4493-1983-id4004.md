@@ -21,6 +21,6 @@ LEI N.° 4.493 de 19 83 Dã denominação ao Conjunto Habitacional construído e
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 19** - Denomina-se Padre Malagrida, o Conjunto Ha bitacional, construído pela CEHAP, em Santa Rita, localizado nas imedia ções da Fábrica da Avon.
+**Art. 1º** - Denomina-se Padre Malagrida, o Conjunto Ha bitacional, construído pela CEHAP, em Santa Rita, localizado nas imedia ções da Fábrica da Avon.
 
 **Art. 2°** - Esta Lei entrará em vigor, na data de sua publicação, revogadas as disposições em contrário. PALACIO DO GOVERNO DO ESTADO DA PARAIBA, em João Pessoa, 20 de Julho de 1983; 95º da Proclamação da República. WILSON LEITE BRAGA GOVERNADOR ENIVALDO RIBEIRO SECRETARIO DE SANEAMENTO E HABITAÇÃO

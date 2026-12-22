@@ -23,7 +23,7 @@ LEI N.° 1.963, DE 26 DE JANEIRO DE 1959• Reconhece de utilida de pública e c
 
 O Presidente da Assembléia faz saber que o Poder Legislativo do Estado decreta e promulga a seguinte Lei:
 
-**Art. 18** - Fica reconhecida de ut1lidade publica "Sociedade de Amparo ao Fatudante de Remigio (SAER), com séde na cidade do mesmo nome.
+**Art. 1º** - Fica reconhecida de ut1lidade publica "Sociedade de Amparo ao Fatudante de Remigio (SAER), com séde na cidade do mesmo nome.
 
 **Art. 28** - $ concedida à "Sociedade de Amparo ao $8 tudante de Remigio" (SAER), una subrenção anual de ($ 60.000,00 (sessenta all cruseiros), que deverá ser paga en prestações due decimala de (] 5.000,00 (cinco mil cruzeiros). Art, 38 - Fica aberto à seoretaria das Finangue crédito especial da importância de 0$ 60.000,00 (sessenta 211 cruzeiros), para o exercicio de 1959.
 

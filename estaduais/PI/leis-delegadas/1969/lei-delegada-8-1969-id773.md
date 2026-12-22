@@ -21,15 +21,15 @@ des Orçamentárias.
 
 No uso de suas atribuições legais, com fundamento no disposto no artigo 21 da Constituição do Estado, na Lei nº 2888, de 22 de julho de 1968, e na Resolução nº 90, de 02 de setembro de 1968, da Assembléia Legislativa do Estado, faz promul-
 
-**Art. 10** - O artigo 19 da Lei-Delegada ne 02, de 02 de janeiro de 1969, pas-
+**Art. 1º** - O artigo 19 da Lei-Delegada ne 02, de 02 de janeiro de 1969, pas-
 
 ạparágrafo único - Para efeito do cumprinento do ‚disposto no presen te artigo, o Poder Executivo promovera a necessaria redistribuiçao das dotaçoes".
 
-**Art. 28** - O artigo 16 da Lei-Delegada nº 03, de 02 de janeiro de 1969 e seu
+**Art. 2º** - O artigo 16 da Lei-Delegada nº 03, de 02 de janeiro de 1969 e seu
 
 **Parágrafo único** passan a ter a seguinte redação: "Art. 16 - As Unidades Orçamentarias da Secretaria da Agrial Itura tensao Rural e Coqperativismo, Serviço de Execugao de Programas Projetos Agropecuarios, Serviço de Classificação, Fiscalização, Ex- posiçao e RegistrosỊịồ "Paragrafo unico - Para efeito do cumprimento do disposto no pre sente artigo, o Poder Executivo promovera a necessária redistribui
 
-**Art. 30** - 0 artigo 16 da Lei-Delegada nº 04, de 02 de janeiro de 1969 e seu
+**Art. 3º** - 0 artigo 16 da Lei-Delegada nº 04, de 02 de janeiro de 1969 e seu
 
 tes: Gabinete do Secretario, Assessoria de Programaçao e Orçamento (APO), Serviço de Administração Geral (SAG), Departamento de Obras ublicas, Coordenaçao de Obras Especiaisồại Paragrafo unico - Para efeito do cumprimento do disposto no pre
 
@@ -39,15 +39,15 @@ des Orçamentárias.
 
 No uso de suas atribuições legais, com fundamento no disposto no artigo 21 da Constituição do Estado, na Lei nº 2888, de 22 de julho de 1968, e na Resolução nº 90, de 02 de setembro de 1968, da Assembléia Legislativa do Estado, faz promul-
 
-**Art. 10** - O artigo 19 da Lei-Delegada ne 02, de 02 de janeiro de 1969, pas-
+**Art. 1º** - O artigo 19 da Lei-Delegada ne 02, de 02 de janeiro de 1969, pas-
 
 ạparágrafo único - Para efeito do cumprinento do ‚disposto no presen te artigo, o Poder Executivo promovera a necessaria redistribuiçao das dotaçoes".
 
-**Art. 28** - O artigo 16 da Lei-Delegada nº 03, de 02 de janeiro de 1969 e seu
+**Art. 2º** - O artigo 16 da Lei-Delegada nº 03, de 02 de janeiro de 1969 e seu
 
 **Parágrafo único** passan a ter a seguinte redação: "Art. 16 - As Unidades Orçamentarias da Secretaria da Agrial Itura tensao Rural e Coqperativismo, Serviço de Execugao de Programas Projetos Agropecuarios, Serviço de Classificação, Fiscalização, Ex- posiçao e RegistrosỊịồ "Paragrafo unico - Para efeito do cumprimento do disposto no pre sente artigo, o Poder Executivo promovera a necessária redistribui
 
-**Art. 30** - 0 artigo 16 da Lei-Delegada nº 04, de 02 de janeiro de 1969 e seu
+**Art. 3º** - 0 artigo 16 da Lei-Delegada nº 04, de 02 de janeiro de 1969 e seu
 
 tes: Gabinete do Secretario, Assessoria de Programaçao e Orçamento (APO), Serviço de Administração Geral (SAG), Departamento de Obras ublicas, Coordenaçao de Obras Especiaisồại Paragrafo unico - Para efeito do cumprimento do disposto no pre
 
@@ -57,17 +57,17 @@ des Orçamentárias.
 
 No uso de suas atribuiçoes legais, com fundamento no disposto no artigo 21 da Condução de atro o 50 a 2800, de 22 de jut de 165, o a soluça.
 
-**Art. 10** - O artigo 19 da Lei-Delegada nº 02, de 02 de janeiro de 1969, pas-
+**Art. 1º** - O artigo 19 da Lei-Delegada nº 02, de 02 de janeiro de 1969, pas-
 
 "Parágrafo único - Para efeito do cumprinento do ‚disposto no presen te artigo; o Poder Executivo promovera a necessária redistribuição das dotações".
 
-**Art. 28** - O artigo 16 da Lei-Delegada nº 03, de 02 de janeiro de 1969 e seu
+**Art. 2º** - O artigo 16 da Lei-Delegada nº 03, de 02 de janeiro de 1969 e seu
 
 **Parágrafo único** passan a ter a seguinte redação: "Art. 16 - As Unidades Orgamentarias da Secretaria da Agridiltura constantes da Lei n° 2.950, de 02 de dezembro de 1960 (Lei de Orça nento) ficam substituidas, no exercicio de 1969, pela seguinte: Ga binete do Secretario, Assessoria de Programação e Orçamento (APO), Serviço de Administração Geral (SAG), Coordenação de Pesquisa, Extensao Rural e Coqperativismo, Serviço de Execugao de Programas. Projetos Agropecuarios, serviço de classiricaçao, fiscalizaçao,ix- posiçao e Registros". "Paragrafo único - Para efeito do cumprimento do disposto no
 
 çao das dotaçoesiại.
 
-**Art. 32** - O artigo 16 da Lei-Delegada nº 04, de 02 de janeiro de 1969 e seu
+**Art. 3º** - O artigo 16 da Lei-Delegada nº 04, de 02 de janeiro de 1969 e seu
 
 **Parágrafo único** passan a ter a seguinte redação: "Art. 16 - As Unidades Orçamentárias da Secretaria de Obras Públicas constantes da Lei nº 2950, de 02 de gezembro de 1968 (Lei de Orgamento), ficam substituidas, no exercicio de 1969, pelas seguin tes: Gabinete do Secretario, Assessoria de Programaçao e Orçamento (4PO), Serviço de Administraçao Geral (SAG), Departamento de Obres Publicas, Coordenaçao de Obras Especiais'. iParagrafo unico - Para efeito do cunprimento do disposto no pre artigo, ~o Poder Executivo promovera a necessaria redistribui sente çao das dotacoes".
 
@@ -79,11 +79,11 @@ des Orgamentárias.
 
 No uso de suas atribuições legais, com fundamento no disposto no artigo 21 da Constituição do Estaão, na Lei nº 2888, de 22 de julho de 1968, e na Resolução nº 90, de 02 de setembro de 1968, da Assembléia Legislativa do Estado, faz promul-
 
-**Art. 10** - O artigo 19 da Lei-Delegada nº 02, de 02 de janeiro de 1969, pas-
+**Art. 1º** - O artigo 19 da Lei-Delegada nº 02, de 02 de janeiro de 1969, pas-
 
 "Parágrafo único - Para efeito do cumprinento do ‚disposto no te artigo, o Poder Executivo promovera a necessária redistribuição das dotaçõesồẠịi.
 
-**Art. 20** - O artigo 16 da Lei-Delegada nº 03, de 02 de janeiro de 1969 e seu
+**Art. 2º** - O artigo 16 da Lei-Delegada nº 03, de 02 de janeiro de 1969 e seu
 
 "Art. 16 - As Unidades Orçamentarias da Secretaria da Agria ltura constantes da Lei nº 2.950, de 02 de dezembro de 1968 (Lei de Orça nento) ficam substituídas, no exercício de 1969, pela seguinte: Ga binete do Secretario, Assessoria de Programaçao e Orçamento (APO), Serviço de Administraçao Geral (SAG), Coordenaçao de Pesquisa, Extensão Rural e Cooperativismo, Serviço de Execugão de Progranas Projetos Agropecuarios, Serviço de Classificaçao, Fiscalizaçao,Exposição e Registros". "Parágrafo único - Para efeito do cumprimento do disposto no pre -
 
@@ -115,15 +115,15 @@ des Orgamentárias.
 
 No uso de suas atribuições legais, com fundamento no disposto no artigo 21 da Constituição do Estaão, na Lei nº 2888, de 22 de julho de 1968, e na Resolução nº 90, de 02 de setembro de 1968, da Assembléia Legislativa do Estado, faz promul-
 
-**Art. 10** - O artigo 19 da Lei-Delegada nº 02, de 02 de janeiro de 1969, pas-
+**Art. 1º** - O artigo 19 da Lei-Delegada nº 02, de 02 de janeiro de 1969, pas-
 
 "Parágrafo único - Para efeito do cumprinento do ‚disposto no te artigo, o Poder Executivo promovera a necessária redistribuição das dotaçõesồẠịi.
 
-**Art. 20** - O artigo 16 da Lei-Delegada nº 03, de 02 de janeiro de 1969 e seu
+**Art. 2º** - O artigo 16 da Lei-Delegada nº 03, de 02 de janeiro de 1969 e seu
 
 "Art. 16 - As Unidades Orçamentarias da Secretaria da Agria ltura constantes da Lei nº 2.950, de 02 de dezembro de 1968 (Lei de Orça nento) ficam substituídas, no exercício de 1969, pela seguinte: Ga binete do Secretario, Assessoria de Programaçao e Orçamento (APO), Serviço de Administraçao Geral (SAG), Coordenaçao de Pesquisa, Extensão Rural e Cooperativismo, Serviço de Execugão de Progranas Projetos Agropecuarios, Serviço de Classificaçao, Fiscalizaçao,Exposição e Registros". "Parágrafo único - Para efeito do cumprimento do disposto no pre -
 
-**Art. 39** - 0 artigo 16 da Lei-Delegada nº 04, de 02 de janeiro de 1969 e seu
+**Art. 3º** - 0 artigo 16 da Lei-Delegada nº 04, de 02 de janeiro de 1969 e seu
 
 "Art. 16 - As Unidades Orcamentarias da Secretaria de Obras Públicas constantes da Lei nº 2950, de 02 de dezembro de 1968 (Lei Orçamento), ficam substituídas, no exercício de 1969, pelas seguin tes: Gabinete do Secretario, Assessoria de Programação e Orgamento (APO), Serviço de Administração Geral (SAG), Departamento de Obras Publicas, Coordenaçao de Obras Especiais" "Paragrafo unico - Para efeito do cumprimento do disposto no pre - sente artigo, o Poder Executivo promovera a necessária redistribui çao das dotações".
 

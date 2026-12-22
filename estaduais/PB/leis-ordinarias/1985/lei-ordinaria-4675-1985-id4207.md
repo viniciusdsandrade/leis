@@ -21,9 +21,9 @@ LEI N. 4.675 , de 09 de de 1985 janeiro Dispõe sobre o Quadro de Pessoal da Sec
 
 O GOVERNADOR DO ESTADO DA PARAIBAI Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 19** - O Quadro de Pessoal da Secretaria. do Tribunal de Contas do Estado tem a sua estrutura estabelecida de acordo com a presente lei.
+**Art. 1º** - O Quadro de Pessoal da Secretaria. do Tribunal de Contas do Estado tem a sua estrutura estabelecida de acordo com a presente lei.
 
-**Art. 29** - Classificam-se os cargos da Secre taria do Tribunal de Contas em:
+**Art. 2º** - Classificam-se os cargos da Secre taria do Tribunal de Contas em:
 
 I - DE PROVIMENTO EM COMISSÃO - compreendendo os grupos:
 
@@ -49,13 +49,13 @@ c) Serviços Auxiliares, código TC-SEA-300, com cargos e níveis de vencimento 
 
 III - FUNÇÕES GRATIFICADAS - com denominações e valores, conforme anexo IV, desta lei.
 
-**Art. 39** - A progressão Funcional dos ocupantes dos cargos de provimento efetivo, constituída de cinco (5) níveis, dar-se-á para o nível imediatamente superior ao ocupa do pelo funcionário, à medida em que este for completando, res pectivamente, 7; 14; 21 e 28 anos de serviço público.
+**Art. 3º** - A progressão Funcional dos ocupantes dos cargos de provimento efetivo, constituída de cinco (5) níveis, dar-se-á para o nível imediatamente superior ao ocupa do pelo funcionário, à medida em que este for completando, res pectivamente, 7; 14; 21 e 28 anos de serviço público.
 
-**Art. 49** - O provimento dos cargos integrantes do Grupo Atividades Auxiliares de Gabinete, código TC-AGB-600, recaira em pessoas indicadas pelos titulares de Gabinete, relacionados no anexo IX, desta lei.
+**Art. 4º** - O provimento dos cargos integrantes do Grupo Atividades Auxiliares de Gabinete, código TC-AGB-600, recaira em pessoas indicadas pelos titulares de Gabinete, relacionados no anexo IX, desta lei.
 
-**Art. 59** - O exercício de funções gratificadas e privativo de servidor em atividade e lotado no Quadro de Pessoal do Tribunal de Contas.
+**Art. 5º** - O exercício de funções gratificadas e privativo de servidor em atividade e lotado no Quadro de Pessoal do Tribunal de Contas.
 
-**Art. 68** - O Grupo Direção e Assistência Inter mediária código DAI-200, passa a denominar-se Atividades de Apoio Administrativo, código AAA-200, com cargos e níveis de
+**Art. 6º** - O Grupo Direção e Assistência Inter mediária código DAI-200, passa a denominar-se Atividades de Apoio Administrativo, código AAA-200, com cargos e níveis de
 
 fl.3.
 
@@ -63,13 +63,13 @@ LEI N° 4.675,
 
 DE JANEIRO DE 1985 vencimento definido, conforme anexo II, desta lei.
 
-**Art. 78** - Os Grupos Atividades de Nível Médio, código TC-ANM-500, atividades Auxiliares de Gabinete, código TC-AGB-600 e Funções Gratificadas, terão os cargos e níveis de vencimento, conforme anexos VI, III e IV, respectivamente, des ta lei.
+**Art. 7º** - Os Grupos Atividades de Nível Médio, código TC-ANM-500, atividades Auxiliares de Gabinete, código TC-AGB-600 e Funções Gratificadas, terão os cargos e níveis de vencimento, conforme anexos VI, III e IV, respectivamente, des ta lei.
 
-**Art. 89** - Passarão a integrar os cargos de pro vimento efetivo, constantes dos anexos V. VI e VIII, desta lei, os atuais servidores que, a data de sua publicação, prestam ser viços no Tribunal de Contas, inclusive os que se encontram à sua disposição, através de enquadramento, cujas qualificações essenciais são as exigidas no anexo VIII, desta lei.
+**Art. 8º** - Passarão a integrar os cargos de pro vimento efetivo, constantes dos anexos V. VI e VIII, desta lei, os atuais servidores que, a data de sua publicação, prestam ser viços no Tribunal de Contas, inclusive os que se encontram à sua disposição, através de enquadramento, cujas qualificações essenciais são as exigidas no anexo VIII, desta lei.
 
 Parágrafo Único - Não terão direito ao enquadramento previsto no 'caput' deste artigo os servidores do Qua dro de Tribunal de Contas postos à disposição de outros órgãos.
 
-**Art. 99** - O enquadramento de que trata o artigo anterior sera disciplinado através da Resolução do Tribu - nal de Contas e seus efeitos vigorarão a partir de 19 de março de 1985.
+**Art. 9º** - O enquadramento de que trata o artigo anterior sera disciplinado através da Resolução do Tribu - nal de Contas e seus efeitos vigorarão a partir de 19 de março de 1985.
 
 **Art. 10** - Os níveis de vencimento estabelecidos nos anexos desta lei vigorarão a partir de 19 de março de 1985. Art. ll - Aos valores dos níveis de retribuição de que trata esta lei não se aplica o percentual de reajus tamento previsto no art. 14 da lei n° 4.588, de 19 de junho de 1984.
 

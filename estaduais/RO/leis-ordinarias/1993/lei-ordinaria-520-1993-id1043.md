@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 520, de 29 de outubro de 1993
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 GOVERNO DO ESTADO DE RONDÔNIA Gabinete do Governador
 
 LEI NQ 520 DE 29 DE OUTUBRO DE 1993
@@ -23,7 +25,7 @@ Altera dispositivo da Lei nQ 445, de 23 de dezembro de
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA, fa ço saber que a Assembléia Legislativa decreta e eu sanciono a seguin te Lei:
 
-Art. 1Q - O inciso I do artigo 8° da
+Art. 1º - O inciso I do artigo 8° da
 
 Lei nQ 445, de 23 de dezembro de 1992, alterada pela Lei nQ 482, de 02 de julho de 1993 e pela Lei nQ 498, de 19 de julho de 1993, passa a vigorar com a seguinte redação:
 
@@ -31,7 +33,7 @@ Lei nQ 445, de 23 de dezembro de 1992, alterada pela Lei nQ 482, de 02 de julho 
 
 I - Abrir durante o exercício de 1993, Crédito Suplementar até o limite de 250% (duzentos e cinqüenta por cento) do total da despesa fixada no artigo 2Q da Lei nQ 445, de 23 de dezembro de 1992, observado o disposto no artigo 43, § 1Q e inci\_ sos da Lei Federal nQ 4.320, de 17 de março de 1964".
 
-Art. 2Q - Esta Lei entra em vigor na
+Art. 2º - Esta Lei entra em vigor na
 
 data de sua publicação.
 

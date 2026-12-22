@@ -27,6 +27,6 @@ O Presidente da Assembléia faz saber que o Poder Legislativo do Estado decreta 
 
 **Art. 2°** - A pensão correspondente aos filhos, será 1g tegralmente para a d. Mary Toscano da Silva, à proporção que os meg mos atingirem maior idade.
 
-**Art. 38** - A pensão percebida pela beneficiária d Mary Toscano da Silva, será, por seu falecinento, totalmente paga à beng ficiária Tânia, enquanto solteira.
+**Art. 3º** - A pensão percebida pela beneficiária d Mary Toscano da Silva, será, por seu falecinento, totalmente paga à beng ficiária Tânia, enquanto solteira.
 
-**Art. 49** - Fica o Govêrno do Estado autorizado a abrir sições em contrário. Paço da Acsembléia Legislativa do Estado da Paraíba, 19 de abril de 1956. PRESIDENTE Brenabovelano Cou 18 SECRETÁRIO 28 SECRETÁRIO PUBLICADA NO DIARIO OFICIAL DO PODER LEGISLATIVO DE 2U APRIL-1956
+**Art. 4º** - Fica o Govêrno do Estado autorizado a abrir sições em contrário. Paço da Acsembléia Legislativa do Estado da Paraíba, 19 de abril de 1956. PRESIDENTE Brenabovelano Cou 18 SECRETÁRIO 28 SECRETÁRIO PUBLICADA NO DIARIO OFICIAL DO PODER LEGISLATIVO DE 2U APRIL-1956

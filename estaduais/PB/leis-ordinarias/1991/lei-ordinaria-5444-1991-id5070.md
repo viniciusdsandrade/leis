@@ -25,7 +25,7 @@ O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta 
 
 Art. lQ - Fica reconhecida de utilidade pública a "Fun dação João Agripino" com sede e foro na cidade de Belém de Brejo do Cruz.
 
-Art. 2Q - Esta Lei entra em vigor na data de sua publi cação.
+Art. 2º - Esta Lei entra em vigor na data de sua publi cação.
 
 PALÃCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 20 de agosto de 1991; 103Q da Proclamação da República.
 

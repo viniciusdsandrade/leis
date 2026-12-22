@@ -21,7 +21,7 @@ LEI N.° 4.569 , de 13 de de 19 83 dezembro Reajusta vencimentos, salários, sol
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 19** - São reajustados os níveis de retribuição dos servidores civis do Estado - ativos e inativos - de conformidade com os cri térios desta lei e valores mensais fixados em seus Anexos, de acordo com o desdobramento a seguir:
+**Art. 1º** - São reajustados os níveis de retribuição dos servidores civis do Estado - ativos e inativos - de conformidade com os cri térios desta lei e valores mensais fixados em seus Anexos, de acordo com o desdobramento a seguir:
 
 I - o vencimento dos cargos de provimento efetivo inte grantes dos Quadros Permanentes do Serviço Civil da Administração Direta do Poder Executivo, da Secretaria do Tribunal de Justiça e da Secretaria Tribunal de Contas (Anexo I - Tabelas 1, 2, 3, 4 e 5);
 
@@ -47,21 +47,21 @@ IX - o valor das funções gratificadas da Secre taria do Tribunal de Justiça (
 
 X - o salário dos servidores da Administração Direta do Poder Executivo, da Secretaria do Tribunal de Contas, e do Quadro de Pessoal Civil da Polícia Militar, regidos pelo Direito de Trabalho (Anexo XVI - Tabelas 1 e 2).
 
-**Art. 28** - O soldo dos Policiais-Militares - a tivos ou reformados - fica reajustado na forma do Anexo XVII - Tabela Única, observados os índices do Escalonamento Vertical estabe lecido no artigo 112, e parágrafo único da Lei n° 4.410, de 12 de agosto de 1982.
+**Art. 2º** - O soldo dos Policiais-Militares - a tivos ou reformados - fica reajustado na forma do Anexo XVII - Tabela Única, observados os índices do Escalonamento Vertical estabe lecido no artigo 112, e parágrafo único da Lei n° 4.410, de 12 de agosto de 1982.
 
-**Art. 38** - Os proventos e vantagens dos funcio nários civis e inativos são reajustados em obediência aos crité - rios estabelecidos no Anexo XVIII, Tabela Única.
+**Art. 3º** - Os proventos e vantagens dos funcio nários civis e inativos são reajustados em obediência aos crité - rios estabelecidos no Anexo XVIII, Tabela Única.
 
-**Art. 49** - As pensões pagas à conta do Estado
+**Art. 4º** - As pensões pagas à conta do Estado
 
 ESTADO DA PARAÍBA são reajustadas para os valores constantes do Anexo XIX, Tabela O - nica.
 
-**Art. 59** - As gratificações de funções de asses soria especial são reajustadas em 30% (trinta por cento); as de representação de gabinete em 50% (cinquenta por cento).
+**Art. 5º** - As gratificações de funções de asses soria especial são reajustadas em 30% (trinta por cento); as de representação de gabinete em 50% (cinquenta por cento).
 
-**Art. 69** - É fixado em Cr$ 1.200,00 (hum mil e duzentos cruzeiros), por dependente, o valor do Salário-Familia.
+**Art. 6º** - É fixado em Cr$ 1.200,00 (hum mil e duzentos cruzeiros), por dependente, o valor do Salário-Familia.
 
-**Art. 78** - Esta Lei entrara em vigor na data de sua publicação, prevalecendo os seus benefícios econômicos, a par - tir de 10 de janeiro de 1984.
+**Art. 7º** - Esta Lei entrara em vigor na data de sua publicação, prevalecendo os seus benefícios econômicos, a par - tir de 10 de janeiro de 1984.
 
-**Art. 88** - Revogam-se as disposições em contrário. PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 13 de dezembro de 1983; 959 da Proclamação da Repú- bloca. NIISON LEITE GOVERNADOR Pedro Adelson Guedes dos Santos Secretário das Finanças Adailton Coelho Costa Secretario da Administração Marcelo de Figueiredo Lopes Secretário do Planejamento e C. Geral
+**Art. 8º** - Revogam-se as disposições em contrário. PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 13 de dezembro de 1983; 959 da Proclamação da Repú- bloca. NIISON LEITE GOVERNADOR Pedro Adelson Guedes dos Santos Secretário das Finanças Adailton Coelho Costa Secretario da Administração Marcelo de Figueiredo Lopes Secretário do Planejamento e C. Geral
 
 VENCIMENTO PROPOSTO 61.000,00 60.150,00 60.650,00 60.400,00 60.050,00 60.100,00 60.200,00 60.000,00 60.450,00 60.250,00 60.300,00 60.350,00 60.500,00 60.550,00 60.700,00 60.600,00 SERVIÇO CIVIL DA ADMINISTRAÇÃO DIRETA DO PODER EXECUTIVO VENCIMENTO ATUAL 27.552,00 27.132,00 27.288,00 27.346,00 28.008,00 28.400,00 27.128,00 27.136,00 27.112,00 27.126,00 27.154,00 27.144,00 27.196,00 27.244,00 27.414,00 27.442,00 QUADRO PERMANENTE DO ESTADO NIVEIS TABELA: 1
 

@@ -21,15 +21,15 @@ LEI N° 1.653, DE 15 DE JANEIRO DE 1957. ...... Autoriza a concessão LESTA LATA
 
 O Presidente da Assembléia faz saber que o Poder La gislativo do Estado decreta e promulga a seguinte Lei:
 
-**Art. 18** - Fica o Govêrno do Batado autorizado a con ceder a d. Maria Cícera da Cunha, viúva do ex-sargento da Polícia Militar do Estado, Adalberto Ferreira da Cunha e aos seus filhos menores Adiel, Asenath, Alcion, Alcíria e Azarias, a pensão mensal de un mil cruzeiros (@ 1.000,00).
+**Art. 1º** - Fica o Govêrno do Batado autorizado a con ceder a d. Maria Cícera da Cunha, viúva do ex-sargento da Polícia Militar do Estado, Adalberto Ferreira da Cunha e aos seus filhos menores Adiel, Asenath, Alcion, Alcíria e Azarias, a pensão mensal de un mil cruzeiros (@ 1.000,00).
 
 Art. 2ª - A pensão será paga à base de quinhentos cruzeiros (l 500,00) mensais para de Maria Cícera da Cunha • cem cruzeiros (l 100,00) mensais para cada um dos filhos menores mencionados no artigo primeiro.
 
 Art. 3ª - A pensão concedida na presente lei somente terá prevalência enquanto d. Maria Cícera da Cunha mantiver Vi da honesta e permanecer na viuvez. Perderão o direito aos benefícios da presente lei as menores Asenath e Alcíria, com o casa - mento, e os menores Adiel, Alcion e Azarias com a matoridade.
 
-**Art. 48** - Para atender, no presente exercício, às despêsas decorrentes desta lei, fica o Chefe do Executivo autorizado a abrir, pela Secretaria das Finanças, o crédito especial de três mil cruzeiros (ul 3.000,00).
+**Art. 4º** - Para atender, no presente exercício, às despêsas decorrentes desta lei, fica o Chefe do Executivo autorizado a abrir, pela Secretaria das Finanças, o crédito especial de três mil cruzeiros (ul 3.000,00).
 
-**Art. 50** - Esta Lei entrará en vigor no dia 18 de oy
+**Art. 5º** - Esta Lei entrará en vigor no dia 18 de oy
 
 ESTADO DA PARAIBA ASSEMBLEIA LEGISLATIVA -2-
 

@@ -21,13 +21,13 @@ LEI N. 1.131, de 11 de janeiro de 19 55 Modifica a Lei nº 358, de 10 de outubro
 
 O Governador do Estado da Paraíba : Popp sabor der o Poder Legislativo decrete e eu sanciono a soguinte Toi:
 
-**Art. 18** - Fica instituido o "prêrio Augusto dos Anjos", no importânci- de O 40.000,00 (quarente mil cruzeiros), que sece conferir pruplmente pelo Poder Executivo ao autor ou autores pareibanor residentes no Estado de Pareíba há mais de dois anos.
+**Art. 1º** - Fica instituido o "prêrio Augusto dos Anjos", no importânci- de O 40.000,00 (quarente mil cruzeiros), que sece conferir pruplmente pelo Poder Executivo ao autor ou autores pareibanor residentes no Estado de Pareíba há mais de dois anos.
 
 **§ 18** - A importância constante dêste artigo se rá assim distrimida: A 15.000,00 para ensaio ou ora científica; € 15.000,00 paro obra de ficção (romance, novele ou conjunto de can tos); ($ 10.000,00 paro obra do possia.
 
 **§ 28** - Havendo un só concorrente classificado, caberá a ésto a importâncio total do Prêmio.
 
-**Art. 28** - Os concorrentes poderão inscrever-se de 18 a 31 de jnnciro de cada ano, apresentando os originais dos seus trabalhos datilogrefados ou publicados em livro.
+**Art. 2º** - Os concorrentes poderão inscrever-se de 18 a 31 de jnnciro de cada ano, apresentando os originais dos seus trabalhos datilogrefados ou publicados em livro.
 
 **Art. 38** - A obra ou obras premiadas terão o se cuinto distico: "prômio Mento dos Andes", perescido de eno de sus chterção.
 

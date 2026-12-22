@@ -23,7 +23,7 @@ O Governador do Estado da Paraíba, Faço saber que o Poder Legislativo decreta 
 
 **Art. 1º** - Fica concedido ao Hosrital Pedro I, da cidade de Campina Grande, o auxílio de cinquenta mii cruzeiros () 50.000,00) destinado à aquisição de leitos e rouparia hospitalares.
 
-**Art. 29** - O Poder Executivo abrirá, no corren te exercício, o crédito especial correspondente àquela quantia, que deverá ser entregue à Diretoria do Hospi tal beneficiado.
+**Art. 2º** - O Poder Executivo abrirá, no corren te exercício, o crédito especial correspondente àquela quantia, que deverá ser entregue à Diretoria do Hospi tal beneficiado.
 
 **Art. 3º** - Revogam-se as disposições em contrá rio. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 7 de outubro de 1948; 602 da Proclamação da República. Посіло CCT-
 

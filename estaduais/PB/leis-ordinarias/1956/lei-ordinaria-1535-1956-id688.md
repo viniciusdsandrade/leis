@@ -23,11 +23,11 @@ O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta 
 
 **Art. 1°** - Fica reconhecida de utilidade publ1- ca o Ginásio "Coêlho Lisboa", da cidade de Arela.
 
-**Art. 28** - VETADO.
+**Art. 2º** - VETADO.
 
-**Art. 30** - VETADO.
+**Art. 3º** - VETADO.
 
-**Art. 40** - Revogam-ge as disposições em contrario. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 20 de setembro de 1956, 680 da Proclamação da República. VETO PARCIA:
+**Art. 4º** - Revogam-ge as disposições em contrario. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 20 de setembro de 1956, 680 da Proclamação da República. VETO PARCIA:
 
 PUBLICADA NO DIARIO OFICIAL DESTA DATA. GABINETE CIVIL, 22-setembro-1956. 22-5.16 (Joacil de Brito Pereira) SECRETARIO DO GOVERNO
 

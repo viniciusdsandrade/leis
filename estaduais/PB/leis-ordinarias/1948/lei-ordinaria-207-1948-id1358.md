@@ -23,10 +23,10 @@ O Presidente da Assembléia faz saber que o Poder Legislativo do Estado decreta 
 
 **Art. 1º** - Fica concedida a D. Maria Amada R1 - beiro Barros, viúva de Joaquim Ribeiro Barros, a pensão men - sal de ( 400,00 ( Quatrocentos cruzeiros ).
 
-**Art. 28** - No caso de falecimento da beneficiária, a pensão passará a ser recebida pelas suas filhas, se con tinuarem solteiras e procedendo honestamente.
+**Art. 2º** - No caso de falecimento da beneficiária, a pensão passará a ser recebida pelas suas filhas, se con tinuarem solteiras e procedendo honestamente.
 
-**Art. 38** - É aberto, no corrente exercício, o cré dito especial até ($ 800,00, para atender à despesa prevista neg ta Lei.
+**Art. 3º** - É aberto, no corrente exercício, o cré dito especial até ($ 800,00, para atender à despesa prevista neg ta Lei.
 
-**Art. 48** - Revogam-se as disposições em contrá- r10• Paço da Assembléia Legislativa do Estado da Paraiba, em 11 de Novembro de 1948. PRESIDENTE Janel Frentz lelouisse SBCRETÁRIO esrabavalcarel.
+**Art. 4º** - Revogam-se as disposições em contrá- r10• Paço da Assembléia Legislativa do Estado da Paraiba, em 11 de Novembro de 1948. PRESIDENTE Janel Frentz lelouisse SBCRETÁRIO esrabavalcarel.
 
 Publicada no DIÁRIO OFICIAL de 13 de novembro do corrente ano. SECRETARIA DA ASSEMBLÉIA; 13-Novembro-1948. —TO SECRETÁRIO

@@ -25,9 +25,9 @@ O GOV EHNA DOR DO ESTA DO DA PARA ÍBA: Fac,:o saber que o Poder Legislativo dec
 
 Art. lQ - Fica o Poder Executivo autorizado a contratar, junto à Caixa Econômica Federal, operaçõe s de crédito de~ tinadas à consolidação e ao reescalonamento dos débitos, da Administração Direta e Indireta do Estado da Paraíba, oriundos dos contratos firmados com aquela Instituição, venc idos e não pagos do período de outubro/91, até a data de assinatura do contrato de refinanciamento a que se refere a Lei Federal nQ 8.388, de 30-12-91, em condições e termos permitidos pela legislação vigente.
 
-Art. 2Q - Fica o Poder Executivo autorizado a garantir e refinanciar, junto à Caixa Econômica Fede ral, os débitos dos órgãos da Administração Direta e Indireta, vencidos e não pagos até a assinatura dos contratos e reescalona mento, oriundos do Fundo de Garantia por Tempo de Serviço - FGTS, em condições permitidas pelas normas em vigor.
+Art. 2º - Fica o Poder Executivo autorizado a garantir e refinanciar, junto à Caixa Econômica Fede ral, os débitos dos órgãos da Administração Direta e Indireta, vencidos e não pagos até a assinatura dos contratos e reescalona mento, oriundos do Fundo de Garantia por Tempo de Serviço - FGTS, em condições permitidas pelas normas em vigor.
 
-Art. 3Q - As operações de reescalonamento de que trata esta Lei poderão ser garantidas por quotas do FPE - Fundo de Part icipa ção dos Esta dos, em mont ante nece ssári o à cobe rtura dos encargos decorrentes das lei.
+Art. 3º - As operações de reescalonamento de que trata esta Lei poderão ser garantidas por quotas do FPE - Fundo de Part icipa ção dos Esta dos, em mont ante nece ssári o à cobe rtura dos encargos decorrentes das lei.
 
 CAE/nvs
 
@@ -35,11 +35,11 @@ CAE/nvs
 
 -2-
 
-**Art. 40** - Fica o Poder Executivo, inclusive os órgãos da Administração Indireta, autorizados a abrir créditos su plementares destinados a atender as despesas decorrentes do reescalonamento dos débitos mencionados nesta lei.
+**Art. 4º** - Fica o Poder Executivo, inclusive os órgãos da Administração Indireta, autorizados a abrir créditos su plementares destinados a atender as despesas decorrentes do reescalonamento dos débitos mencionados nesta lei.
 
-**Art. 50** - Os orçamentos anuais dos órgãos da Administração Direta e Indireta do Estado consignarão as dotações necessárias ao atendimento dos encargos decorrentes da presente lei.
+**Art. 5º** - Os orçamentos anuais dos órgãos da Administração Direta e Indireta do Estado consignarão as dotações necessárias ao atendimento dos encargos decorrentes da presente lei.
 
-**Art. 60** - Esta Lei entra em vigor na data de sua publicação, revogadas às disposições em contrário.
+**Art. 6º** - Esta Lei entra em vigor na data de sua publicação, revogadas às disposições em contrário.
 
 PALÃCIO DO GOVERNO DO ESTADO DA PARA!BA,em João Pessoa, 30 de julho de 1992; 1040 da Proclamação da República.
 

@@ -29,7 +29,7 @@ II - III
 
 **§ 3º** - Não farão jus às gratificações previstas nos ítens I e III os servidores definidos no parágrafo anterior, quando colocados à disposição de outros Órgãos".
 
-**Art. 20** - Esta Lei Complementar entra em vigor na data de sua publicação, retroagindo seus efeitos finan ceiros a 1º de janeiro de 1992) disposições
+**Art. 2º** - Esta Lei Complementar entra em vigor na data de sua publicação, retroagindo seus efeitos finan ceiros a 1º de janeiro de 1992) disposições
 
 **Art. 3°** - Revogam-se as em contrário. Paláqio do Governo do Estado de Rondô de 1992, 1040 da República. nia, em 08 de maio OSWALDO PIANA FILHO Governador
 

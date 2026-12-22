@@ -427,7 +427,7 @@ Art. lQ - O Ministério Público é instituição permanente, essencial à funç
 
 Parágrafo Onico - São princípios institucionais do Ministério Público a unidade, a indivisibilidade e a independência funcional.
 
-Art. 2Q - Ao Ministério Público é assegurada autonomia funcional, administrativa e financeira, cabendo-lhe, especialmente:
+Art. 2º - Ao Ministério Público é assegurada autonomia funcional, administrativa e financeira, cabendo-lhe, especialmente:
 
 I - praticar atos próprios de gestão;
 
@@ -471,7 +471,7 @@ XII - exercer outras competências dela de correntes.
 
 Parágrafo Onico - As decisões do Ministério Público fundadas em sua autonomia funcional, administrativa e financeira, obedecidas as formalidades legais, têm eficácia plena e executoriedade imediata, ressalvada a competência constitucional do Poder Judiciário e do Tribunal de Contas.
 
-Art. 3Q - O Ministério Público elaborará a sua proposta orçamentária dentro dos limites estabeLecidos na
+Art. 3º - O Ministério Público elaborará a sua proposta orçamentária dentro dos limites estabeLecidos na
 
 Lei de Diretrizes Orçamentárias, encaminhando-a diretamente ao Governador do Estado, que a submeterá ao Poder Legislativo.
 
@@ -487,7 +487,7 @@ tos suplementares e especiais, ser-lhe-ão entregues até o dia vinte de cada m�
 
 § 4Q - A fiscalização contábil, financeira, orçamentária, operacional e patrimonial do Ministério Público, quanto à legalidade, legitimidade, economicidade, aplicação de dotações e recursos próprios e renúncia de receitas, será exercida pelo Poder Legislativo, mediante controle externo e pelo sistema de controle interno estabelecido nesta Lei.
 
-Art. 4Q - O Ministério Público, sem prejuízo de outras dependências, instalará as Promotorias de Justiça em prédios sob sua administração, integrantes do conjunto arquitetônico dos Foruns.
+Art. 4º - O Ministério Público, sem prejuízo de outras dependências, instalará as Promotorias de Justiça em prédios sob sua administração, integrantes do conjunto arquitetônico dos Foruns.
 
 ### TÍTULO II DA ORGANIZAÇÃO DO MINIST~RIO PÚBLICO
 
@@ -543,7 +543,7 @@ CAPITULO II DOS ÕRGÃOS DA ADMINISTRAÇÃO SUPERIOR
 
 ##### SEÇÃO I DA PROCURADORIA GERAL DE JUSTIÇA
 
-Art. 6Q - A Procuradoria Geral de Justiça, ó~
+Art. 6º - A Procuradoria Geral de Justiça, ó~
 
 gão executivo de Administração Superior do Ministério Público, é dirigida pelo Procurador Geral de Justiça, nomeado pelo Governador do Estado, para mandato de 02 (dois) anos, dentre os Procuradores de Justiça em exercício, maiores de 35 (trinta e cinco) anos, constantes na lista tríplice escolhida 30 (trinta)dias antes do término do mandato em curso, pelo voto dos integrantes do Colégio de Procuradores de Justiça.
 
@@ -557,7 +557,7 @@ gão executivo de Administração Superior do Ministério Público, é dirigida 
 
 §4Q - Resolução do Colégio de Procuradores de Justiça disporá sobre a regulamentação da eleição.
 
-Art. 7Q - O encaminhamento da lista tríplice de Procuradores de Justiça ao Governador de Estado será feita pelo Procurador Geral de Justiça, no prazo de 03 (três) dias, contados de sua elaboração.
+Art. 7º - O encaminhamento da lista tríplice de Procuradores de Justiça ao Governador de Estado será feita pelo Procurador Geral de Justiça, no prazo de 03 (três) dias, contados de sua elaboração.
 
 Art. SQ - O Governador de Estado nomeará o Procurador-Geral de Justiça dentre os Procuradores de Justiça con~ tantes da lista tríplice, cujo ato deverá, além de outros requisi tos, referir-se a mandato e seu respectivo tempo de duração.
 
@@ -565,7 +565,7 @@ Art. SQ - O Governador de Estado nomeará o Procurador-Geral de Justiça dentre 
 
 §2Q - No caso de os integrantes da lista tríplice terem obtido idêntico número de votos, adotar-se-á, como critérios de desempate, sucessivamente, o mais antigo na categoria, o mais antigo na carreira ou o mais idoso.
 
-Art. 9Q - Ocorrendo vacância antes de conclui do o mandato, assumirá, imediatamente, o Procurador de Justiça mais antigo na categoria, o qual convocará o Colégio de Procuradores de Justiça, no prazo de 05 (cinco) dias, para a elaboração de lista tríplice e escolha do Procurador -Geral de Justiça.
+Art. 9º - Ocorrendo vacância antes de conclui do o mandato, assumirá, imediatamente, o Procurador de Justiça mais antigo na categoria, o qual convocará o Colégio de Procuradores de Justiça, no prazo de 05 (cinco) dias, para a elaboração de lista tríplice e escolha do Procurador -Geral de Justiça.
 
 **Parágrafo único** - Cumprirá mandato integral de 02 (dois) anos o Procurador-Geral de Justiça escolhido de lista tríplice que suceder àquele cujo mandato não concluiu.
 

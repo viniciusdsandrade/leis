@@ -21,8 +21,8 @@ LEI N.° 3.679 , de 20 de Reconhece de utilidade pú blica o Ginásio Comercial 
 
 O GOVERNADOR DO ESTADO DA PARAIBAI Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 18** - Fica reconhecido de utilidade pública, o Ginásio Comercial denominado Ministro Osvaldo Trigueiro", da Cidade de Jacaraú, integrante da Fundação "Padre Ibiapina" desta Capital.
+**Art. 1º** - Fica reconhecido de utilidade pública, o Ginásio Comercial denominado Ministro Osvaldo Trigueiro", da Cidade de Jacaraú, integrante da Fundação "Padre Ibiapina" desta Capital.
 
-**Art. 22** - Esta lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 20 de dezembro de 1971; 83ª da Proclamação da República.
+**Art. 2º** - Esta lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 20 de dezembro de 1971; 83ª da Proclamação da República.
 
 EM 23/ 12ł

@@ -19,13 +19,13 @@ LEI N.° 2.834 , de 24 de de 19 62 abril Cria o cargo de 22 Sub-Procura- dor Fis
 
 O GOVERNADOR DO ESTADO DA PARAIBAI Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 18** - Fica criado o cargo isolado, de provimento efetivo, de 22 Sub-Procurador Fiscal, Padrão "2-5", Junto Recebedoria de Rendas de Campina Grande.
+**Art. 1º** - Fica criado o cargo isolado, de provimento efetivo, de 22 Sub-Procurador Fiscal, Padrão "2-5", Junto Recebedoria de Rendas de Campina Grande.
 
-**Art. 22** - Não haverá discriminação entre os Sub-Pro- curadores Fiscais, quanto à nomeação, direitos, vantagens, deveres e atribuições administrativas, comuns à legislação vigen te.
+**Art. 2º** - Não haverá discriminação entre os Sub-Pro- curadores Fiscais, quanto à nomeação, direitos, vantagens, deveres e atribuições administrativas, comuns à legislação vigen te.
 
 **Art. 3º** - Cabe ao 2º Sub-Procurador Fiscal promover a cobrança da dívida ativa, requerer a acompanhar inventários e arrolamentos.
 
-**Art. 42** - 0 22 Sub-Procurador Fiscal é o substituto legal do 18 Sub-Procurador, com exercício na Capital, nas suas faltas e impedimentos, quando funcionará como membro do Tribunal da Fazenda.
+**Art. 4º** - 0 22 Sub-Procurador Fiscal é o substituto legal do 18 Sub-Procurador, com exercício na Capital, nas suas faltas e impedimentos, quando funcionará como membro do Tribunal da Fazenda.
 
 **Art. 5º** - Fica autorizado o Govêrno do Estado a abrir o crédito especial de G$300.000,00 para ocorrer às despesas com a presente lei, no corrente exercício.
 

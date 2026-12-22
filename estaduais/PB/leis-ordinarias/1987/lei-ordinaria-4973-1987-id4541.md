@@ -21,13 +21,13 @@ LEI N.° 4.973 , de 07 de outubro de 19 87 Institui o benefício do vale-transpo
 
 O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 10** - Fica instituído o benefício do vale-transporte para os servidores da Administração Direta do Poder Executivo, dos Po deres Judiciário e Legislativo e do Tribunal de Contas do Estado, que se encontrem no efetivo exercício de suas funções nas cidades de João Pessoa e Campina Grande, para utilização em despesas de deslocamento no percurso residência-trabalho e vice-versa.
+**Art. 1º** - Fica instituído o benefício do vale-transporte para os servidores da Administração Direta do Poder Executivo, dos Po deres Judiciário e Legislativo e do Tribunal de Contas do Estado, que se encontrem no efetivo exercício de suas funções nas cidades de João Pessoa e Campina Grande, para utilização em despesas de deslocamento no percurso residência-trabalho e vice-versa.
 
 Parágrafo Único - O benefício que ora se institui poderá ser estendido aos servidores das Autarquias, Órgãos de Regime Espe cial, Sociedades de Economia Mista e Fundações mantidas pelo Estado.
 
-**Art. 22** - O vale-transporte concedido nos termos desta Lei, seu regulamento e qualquer legislação que lhe for aplicável, não tem natureza salarial nem se incorpora à remuneração do servidor para quaisquer efeitos, bem como não se constitui base de incidência de con tribuição previdenciária.
+**Art. 2º** - O vale-transporte concedido nos termos desta Lei, seu regulamento e qualquer legislação que lhe for aplicável, não tem natureza salarial nem se incorpora à remuneração do servidor para quaisquer efeitos, bem como não se constitui base de incidência de con tribuição previdenciária.
 
-**Art. 30** - O benefício ora concedido implica na aquisi ção, pelas pessoas jurídicas de que trata o artigo 19, dos vales-trans portes necessários ao deslocamento dos beneficários no percurso resi dência-trabalho e vice-versa sempre que os gastos com tais deslocamen tos excederem a 6% (seis por cento) da retribuição do servidor.
+**Art. 3º** - O benefício ora concedido implica na aquisi ção, pelas pessoas jurídicas de que trata o artigo 19, dos vales-trans portes necessários ao deslocamento dos beneficários no percurso resi dência-trabalho e vice-versa sempre que os gastos com tais deslocamen tos excederem a 6% (seis por cento) da retribuição do servidor.
 
 PUBLICADO NO D. OFICIAL DESTA DATA EmD9/10 / 1987 SECRETARIA DO GOVERNO
 

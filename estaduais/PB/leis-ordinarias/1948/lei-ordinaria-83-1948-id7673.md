@@ -23,7 +23,7 @@ O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta 
 
 **Art. 1º** - Fica aberto o crédito especial de dez mil cruzeiros ( 10.000,00), destinado, como contri - buição do Estado, a auxiliar a construção do monumento a se erigie, na vila de Caatingueira, município de Piancó , em homenágem ao cantador popular Inácio da Caatingueira.
 
-**Art. 28** - Do crédito, referido no artigo ante rior, 50% (cinquenta por cento) se destinam à confecção de uma placa de bronze, a qual deverá ser colocada na coluna mestra do monumento e encerrará a seguinte inscrição ạ HOnENAGELI DA PARAIBA 40S SEUS POETAS POPULARES E FOLCLO~ RISTAS."
+**Art. 2º** - Do crédito, referido no artigo ante rior, 50% (cinquenta por cento) se destinam à confecção de uma placa de bronze, a qual deverá ser colocada na coluna mestra do monumento e encerrará a seguinte inscrição ạ HOnENAGELI DA PARAIBA 40S SEUS POETAS POPULARES E FOLCLO~ RISTAS."
 
 **Art. 3°** - 4 quantia mencionada no art. 1° de - verá ser entregue à Comissão encarregada dos trabalhos de construção do monumento, objeto da presente lei, a qua 1 entrará en vigor na data de sua publicação, revogadas as
 

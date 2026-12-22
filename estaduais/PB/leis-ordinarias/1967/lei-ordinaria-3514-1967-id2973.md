@@ -21,8 +21,8 @@ LEI N. 3514 Altera a denominação de Sg cretaria de Estado e dá outras provide
 
 O GOVERNADOR DO ESTADO DA PARAIBA! Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 10** - Passa a denominar-se SECRETARIA DA SAUDE a atual Secretaria de Saúde e Assistência Social.
+**Art. 1º** - Passa a denominar-se SECRETARIA DA SAUDE a atual Secretaria de Saúde e Assistência Social.
 
-**Art. 29** - Esta Lei entrará en vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Governo do Estado da Paraíba em de 1967, 799 da Proclamação da Re- João Pessoa, 28 de dezembro publica.
+**Art. 2º** - Esta Lei entrará en vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Governo do Estado da Paraíba em de 1967, 799 da Proclamação da Re- João Pessoa, 28 de dezembro publica.
 
 PURLICADO NO D. OFICIAL DESTA DATA Em 3/ / 12 / 19/7 Rep. 5- 1-68

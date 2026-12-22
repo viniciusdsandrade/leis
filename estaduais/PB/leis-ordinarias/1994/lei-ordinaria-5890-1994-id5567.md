@@ -21,7 +21,7 @@ CRIA o MUNICí PIO DE CUI'!'!!: DE HAMANGUAPE E DETER/UNA OUTRAS PROVIDl!:N - CI
 
 o GOVEI~NADOr{ DO ESTADO DA PARA1BA: Fa\'o saber que o Poder Legislativo decreta c cu sanciono n srguinle Lei:
 
-**Art. 19** - Fica criado o Município de Cuité de Ma - manguape , desmembrado do Munic ípio de ~lamanguape , t endo por sede o po - voado de igual nome , elevado à categoria de cidade.
+**Art. 1º** - Fica criado o Município de Cuité de Ma - manguape , desmembrado do Munic ípio de ~lamanguape , t endo por sede o po - voado de igual nome , elevado à categoria de cidade.
 
 Paràgrafo 6nico - Os limites do Município de Cui té de Hamanguape sao os seguintes:
 
@@ -35,7 +35,7 @@ lI r - Ao Sul - a começar na ponte sobr e o Rio Miriri, na estrada Mamanguape- 
 
 IV - Ao Leste - a partir das nascentes do Rio Ribei ro , até a foz do Rio Mamanguape , já menci onado .
 
-**Art. 29** - O Munic í pio de Cu ité pe pa s sa
+**Art. 2º** - O Munic í pio de Cu ité pe pa s sa
 
 a integrar a Comarca de t-!amanguape .
 

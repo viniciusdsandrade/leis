@@ -51,13 +51,13 @@ b) Conservatório de Canto Orfeônico da Paraíba, rigo rosamente dentro das nor
 
 **§ 3º** - Desde que convenientemente instalados e em funcionamento os órgaos referidos reste artigo, o Govêrno do Esta do solicitará a sua equiparaçao ou reconhecimento.
 
-**Art. 48** - A administraçao do Teatro Santa Rosa qualquer outro que o Estado venha a construir ou adquirir, passará à subordinação da Divisão de Educação Artística.
+**Art. 4º** - A administraçao do Teatro Santa Rosa qualquer outro que o Estado venha a construir ou adquirir, passará à subordinação da Divisão de Educação Artística.
 
-**Art. 59** - A Divisão de Educação Artística consti - tuirá uma Diretoria, subordinada diretamente à Diretoria Geral do Departamento de Educação; a Escola de Música e o Conservatório de Canto Orfeônico da Paraíba terão cada um, uma Diretoria, subordinada à Diretoria da Divisão; e os demais serviços terao, cada um, uma Chefia, a cargo de professor ou técnico, mediante indicaçao do diretor da Divisão.
+**Art. 5º** - A Divisão de Educação Artística consti - tuirá uma Diretoria, subordinada diretamente à Diretoria Geral do Departamento de Educação; a Escola de Música e o Conservatório de Canto Orfeônico da Paraíba terão cada um, uma Diretoria, subordinada à Diretoria da Divisão; e os demais serviços terao, cada um, uma Chefia, a cargo de professor ou técnico, mediante indicaçao do diretor da Divisão.
 
 **Art. 6º** - Para a diretoria da Escola de Música edo Conservatório de Musica da Paraíba, assim como dos demais servi - ços especializados, poderão ser contratados professores e técni - cos, a juizo do Governador do Estado.
 
-**Art. 79** - Fica a Secretaria de Educação e Saúde au torizada a elaborar o regimento dos órgãos estruturados por esta Lei.
+**Art. 7º** - Fica a Secretaria de Educação e Saúde au torizada a elaborar o regimento dos órgãos estruturados por esta Lei.
 
 **Art. 82** - Revogam-se as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João - Pessoa, 28 de novembro de 1952, 642 da Proclamação da República.
 

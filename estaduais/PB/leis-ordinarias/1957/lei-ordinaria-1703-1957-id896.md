@@ -39,4 +39,4 @@ Art. 6e - Ficam extintas as funções gratificadas de Chefes dos Serviços de Me
 
 Art. 7e - É o Chefe do Poder Executivo autorizado a abrir no exercício de 1957, o crédito necessário à dotação dos cargos isolados criados por Lei.
 
-**Art. 80** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 10 de abril de 1957, 699 da Proclamação da República. Hario Missing
+**Art. 8º** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 10 de abril de 1957, 699 da Proclamação da República. Hario Missing

@@ -37,7 +37,7 @@ Art. 2~ Somente quando comprovada, mediante laudo médico, a ausência de perigo
 
 Parágrafo único, O médico responsável pela emissão do laudo exigido no caput deste artigo fica obrigado a fornecer cópia do referido laudo aos familiares do paciente e, concomitantemente, remetê-la ao Conselho Regional de Medicina - eRM.
 
-**Art. 30** As despesas decorrentes da internação do paciente em Unidade de Terapia Intensiva· UTI de que trata o art. l° desta
+**Art. 3º** As despesas decorrentes da internação do paciente em Unidade de Terapia Intensiva· UTI de que trata o art. l° desta
 
 Lei poderão ser cobradas pelos meios judiciais e extrajudiciai~ próprios.
 
@@ -47,7 +47,7 @@ ESTADO DA PARAíBA
 
 **Art. 4°** Fica obrigada a afixação desta Lei em local público de fácil visualização nos hospitais da rede privada de saúde no âmbito do Estado da Paraíba.
 
-**Art. 50** Esta Lei entra em vIgor na data de sua publicação.
+**Art. 5º** Esta Lei entra em vIgor na data de sua publicação.
 
 Art. 6" Revogam-se as disposições em contrário.
 

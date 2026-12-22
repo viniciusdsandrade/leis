@@ -23,11 +23,11 @@ O GOVERNADOR DO ESTADO DE RONDÔNIA, faço saber que a Assembléia Legislativa d
 
 **Art. 1º** - Fica criado o município Vale do Paraíso com sede na cidade do mesmo nome, desmembrado da área territorial do município de Ouro Preto D'Oeste.
 
-**Art. 20** - O município Vale do Paraíso, tem seus limites assim definidos: partindo do ponto de encon tro da linha 202A com a linha 152 do PIC Ouro Preto, seguindo por este até o encontro com a linha 198A do PIC Ouro Preto, e por esta até o encontro com a linha 212 do PIC Ouro Preto, e por esta até a reta que, partindo da cabeceira do igarapé Esmeril, atinge o igarapé Paraíso no ponto de encontro com o paralelo 10021'16", daí pela citada reta, até o igarapé Paraíso, seguin do por este até sua foz no rio Jaru; segue por este até sua foz no rio Ji-Paraná e por este até o encontro do prolongamento da linha 615 do PIC Adolfo Rool; seguindo pelo citado prolongamen to até o encontro com o prolongamento da linha 202A, pela qual segue até o encontro com a linha 152, ponto de partida.
+**Art. 2º** - O município Vale do Paraíso, tem seus limites assim definidos: partindo do ponto de encon tro da linha 202A com a linha 152 do PIC Ouro Preto, seguindo por este até o encontro com a linha 198A do PIC Ouro Preto, e por esta até o encontro com a linha 212 do PIC Ouro Preto, e por esta até a reta que, partindo da cabeceira do igarapé Esmeril, atinge o igarapé Paraíso no ponto de encontro com o paralelo 10021'16", daí pela citada reta, até o igarapé Paraíso, seguin do por este até sua foz no rio Jaru; segue por este até sua foz no rio Ji-Paraná e por este até o encontro do prolongamento da linha 615 do PIC Adolfo Rool; seguindo pelo citado prolongamen to até o encontro com o prolongamento da linha 202A, pela qual segue até o encontro com a linha 152, ponto de partida.
 
-**Art. 30** - A instalação do município ora criado, dar-se-á com a posse do Prefeito, Vice-Prefeito e Verea dores, eleitos na forma da Lei, nos termos do art. 108, da Cons tituição Estadual.
+**Art. 3º** - A instalação do município ora criado, dar-se-á com a posse do Prefeito, Vice-Prefeito e Verea dores, eleitos na forma da Lei, nos termos do art. 108, da Cons tituição Estadual.
 
-**Art. 49** - Esta Lei entra em vigor na da ta de sua publicação. disposições em
+**Art. 4º** - Esta Lei entra em vigor na da ta de sua publicação. disposições em
 
 **Art. 5°** - Revogam-se as contrário.
 

@@ -21,7 +21,7 @@ LEI N. 2.914 , de 29 de novenbro de 19 62 Autoriza a abertura de cré dito suple
 
 O GOVERNADOR DO ESTADO DA PARAIBAI Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 19** - Fica o Poder Executivo autorizado a abrir crédi - tos até o importância de de 150.000.000,00 (cento e cinquenta milhões de cru reiros), suplementares às dotações constantes de Lei n° 2.60%, de 5 de dezem bro de 1961, que orga a receita e fixa a despesa para o corrente exercício fi nonceiro.
+**Art. 1º** - Fica o Poder Executivo autorizado a abrir crédi - tos até o importância de de 150.000.000,00 (cento e cinquenta milhões de cru reiros), suplementares às dotações constantes de Lei n° 2.60%, de 5 de dezem bro de 1961, que orga a receita e fixa a despesa para o corrente exercício fi nonceiro.
 
 **Art. 2°** - Revogam-se as disposições em contrário. Polácio do Govêrn: do Estado da Paraíba, em João Pessoa, 29 de nove bro de 1923 749 da Proclamação da República 2010 таки
 

@@ -19,6 +19,6 @@ PARADO NO LA ІТА 1A1З - / 10 ESTADO DA PARAÍBA ASSEMBLÉIA LEGISLATIVA Joã
 
 O Presidente da Assembléia faz saber que o Poder La- gislativo do Estado decreta e pronulga a seguinte lei:
 
-**Art. 18** - A pensão concedida pela Le1 n$ 1.208, de 13 de Abril de 1955, ao menor Ney Ramalho Pessoa, filho do ex-Capitão da Polícia Militar do Estado, João de Araújo Pessoa, será convertida ou favor da viúva do mesmo, D. Noêmia Ranalho Pessoa, quando o referido menor atingir a maioridade.
+**Art. 1º** - A pensão concedida pela Le1 n$ 1.208, de 13 de Abril de 1955, ao menor Ney Ramalho Pessoa, filho do ex-Capitão da Polícia Militar do Estado, João de Araújo Pessoa, será convertida ou favor da viúva do mesmo, D. Noêmia Ranalho Pessoa, quando o referido menor atingir a maioridade.
 
-**Art. 20** - Esta lei entrara em vigor na data de sua Ru blicação, revogadas as disposições em contrário. Paço da Assembléia Legislativa do Estado da Paraíba, 27 de Dezembro de 1957• Ramas traumas de madęś PRESIDENTE Semizyalat 18 SECRETÁRIO Edua 20 SECRETÁRIO
+**Art. 2º** - Esta lei entrara em vigor na data de sua Ru blicação, revogadas as disposições em contrário. Paço da Assembléia Legislativa do Estado da Paraíba, 27 de Dezembro de 1957• Ramas traumas de madęś PRESIDENTE Semizyalat 18 SECRETÁRIO Edua 20 SECRETÁRIO

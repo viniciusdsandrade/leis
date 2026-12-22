@@ -21,7 +21,7 @@ LEI N. 1.226, de 13 de Julho de 1955 Reconhece de ut1lidade públi ca a Sociedad
 
 O Governador do Estado da Paraíba, Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 10** - É considerada de utilidade públicaa Sociedade de Assistência e Proteção à Maternidade e à Infância, de Guarabira.
+**Art. 1º** - É considerada de utilidade públicaa Sociedade de Assistência e Proteção à Maternidade e à Infância, de Guarabira.
 
 **Art. 2°** - A presente Lei entrara em vigor na da ta de sua publicação, revogadas as disposições en contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 13 de Julho de 1955, 670 da Proclamação da Repúb11- ca.
 

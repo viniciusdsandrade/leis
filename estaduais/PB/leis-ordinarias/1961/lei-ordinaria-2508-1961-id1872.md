@@ -21,7 +21,7 @@ O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta 
 
 **Art. 1º** - Fica autorizado o Poder Executivo a conceder a abvenção anual de 0$24.000, 00(vinte e quatro mil cruzeiros), à ›ciedade Cultural Beneficente 1º de Julho, com personalidade ju Idica, aituada na cidade de Santa Luzia, e autorizado a elevar e C$12.000,00 para ($36.000,00 a subvenção mensal da Casa "Pe - Iro Américo", de Areia.
 
-**Art. 22** - A presente Lei entrará em vigor na data de sua publicação, ficando o Govêrno autorizado a abrir, pela Secreta - ria de Educação e Cultura, o crédito especial para ocorrer às deg pesas da presente Lei:
+**Art. 2º** - A presente Lei entrará em vigor na data de sua publicação, ficando o Govêrno autorizado a abrir, pela Secreta - ria de Educação e Cultura, o crédito especial para ocorrer às deg pesas da presente Lei:
 
 Art. 3ª - Revogam-se as disp o sições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 24 de outubro de 1961; 72ª da Proclamação da República. фони 3210
 

@@ -21,8 +21,8 @@ LEI N.° 3161, DE 22 DE ABETI DE 184 Prorroga relidade de monourso.
 
 O Presidente da Assembléia faz saber que o Poder Legislativo do Estado decreta e promulga a seguinte Lei:
 
-**Art. 18** - Fios prorrogade por meio um são a va lidade do concureo realizado em 9 de março de 1962, nosta Gajd- tal, para preenchimento de vagas no Ministéric Público do detes 80 -
+**Art. 1º** - Fios prorrogade por meio um são a va lidade do concureo realizado em 9 de março de 1962, nosta Gajd- tal, para preenchimento de vagas no Ministéric Público do detes 80 -
 
-**Art. 28** - Rerogadas de dimpoulçono e contré - rio, este lai entrerá en vigor en 9 de março de 1964. Paço de Assembléia Logialativa do Rutado de Pa raíba, en João Pascoa, 22 de abr11 60 1964. kea Çę
+**Art. 2º** - Rerogadas de dimpoulçono e contré - rio, este lai entrerá en vigor en 9 de março de 1964. Paço de Assembléia Logialativa do Rutado de Pa raíba, en João Pascoa, 22 de abr11 60 1964. kea Çę
 
 PUBLICADO NO D. OFICIAL • DESTA DATA / T7€У

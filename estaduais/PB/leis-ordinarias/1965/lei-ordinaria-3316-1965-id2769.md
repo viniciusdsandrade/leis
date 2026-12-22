@@ -21,18 +21,18 @@ LEI N.° 3.316 , de 28 de de 1965 maio Cria cargos 1solados quadro Permanente do
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 10** - Ficam criados, no quadro Permanente do Estado, incluídos entre os isolados, de provimento efetivo, um cargo de Assistente de Administração, nível F-17, um (1) cargo de Chefe de Serviço do Arquivo Criminal e Estatístico, nível 1-26, com lotação de seus ocupantes fixada na Secretaria da Segurança Pública.
+**Art. 1º** - Ficam criados, no quadro Permanente do Estado, incluídos entre os isolados, de provimento efetivo, um cargo de Assistente de Administração, nível F-17, um (1) cargo de Chefe de Serviço do Arquivo Criminal e Estatístico, nível 1-26, com lotação de seus ocupantes fixada na Secretaria da Segurança Pública.
 
-**Art. 20** - Fica criado, ainda, o cargo de Corregedo r da Polfcia Civil, 1solado de provimento efetivo, símbolo PJ-5, com lotação fixada na Secretaria da Segurança Pública.
+**Art. 2º** - Fica criado, ainda, o cargo de Corregedo r da Polfcia Civil, 1solado de provimento efetivo, símbolo PJ-5, com lotação fixada na Secretaria da Segurança Pública.
 
 **Parágrafo único** - O referido cargo só poderá ser pro vido por Bacharel em Direito, de comprovada experiência e idoneidade moral e terá suas atribuições fixadas por Decreto do Chefe do PQ der Executivo.
 
-**Art. 38** - O inciso III, do art. 210, da Lei n° 952 , de 5 de Novembro de 1953, passa a vigorar com a seguinte redação: "com a vantagem do inciso II, quando o ocupante do cargo isolado tiver permanecido no mesmo durante um (1) ano."
+**Art. 3º** - O inciso III, do art. 210, da Lei n° 952 , de 5 de Novembro de 1953, passa a vigorar com a seguinte redação: "com a vantagem do inciso II, quando o ocupante do cargo isolado tiver permanecido no mesmo durante um (1) ano."
 
 PUBLICADO NO D. OHCIA! DESTA DATA 11365
 
 Em 3101\_
 
-**Art. 40** - É o Chefe do Poder Executivo autorizado a abrir crédito especial até a quantia de ? 492.000 (quatrocentos e noventa e dois mil cruzeiros), para atender aos encargos decorrentes do artigo primeiro.
+**Art. 4º** - É o Chefe do Poder Executivo autorizado a abrir crédito especial até a quantia de ? 492.000 (quatrocentos e noventa e dois mil cruzeiros), para atender aos encargos decorrentes do artigo primeiro.
 
-**Art. 50** - A presente Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 28 de maio de 19659 ano 77º da Proclamação da República. вогонія edis
+**Art. 5º** - A presente Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 28 de maio de 19659 ano 77º da Proclamação da República. вогонія edis

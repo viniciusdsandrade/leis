@@ -29,7 +29,7 @@ CAPITULO I DA INCID!NCIA E DA NÃO-INCID!NCIA
 
 Seçio I DA INCID!NCIA
 
-Art. 2Q. - O imposto de que trata o artigo anterior incide sobre a transmissio "causa mortis" ou a doaçio, a qualquer título, de:
+Art. 2º. - O imposto de que trata o artigo anterior incide sobre a transmissio "causa mortis" ou a doaçio, a qualquer título, de:
 
 I - propriedade ou domínio útil de bem imóvel;
 
@@ -49,7 +49,7 @@ por ato de liberali dade que importe ou se resolva em transmi s- sao de quaisqu 
 
 b) qualque r ato ou fato, não oneroso , que importe ' ou se resolva em transmis são de quaisqu er bens ou direitos , in clusive cessão por ato de liberali dade.
 
-Art. 3Q. - Incluem -se entre as hipótese s definida s no artigo anterio r, além de outras estabele cidas em regulam ento:
+Art. 3º. - Incluem -se entre as hipótese s definida s no artigo anterio r, além de outras estabele cidas em regulam ento:
 
 I - a sucessão legítima ou testame ntária de bens imóveis situados no Estado e de direitos a eles relati - vos;
 
@@ -79,7 +79,7 @@ Ili QOVERNO DO 'STADO DA PARAIBA FLS.03
 
 ##### Seção II DA NÃO - INCID~NCIA
 
-Art. 4Q. - O imposto nao incide sobre:
+Art. 4º. - O imposto nao incide sobre:
 
 I - as transmissões de bens ou direitos ' legados ou doados:
 
@@ -147,7 +147,7 @@ CAPITULO I I I DA AL!QUOTA E DA BASE DE CALCULO
 
 ##### Seção I DA ALÍQUOTA
 
-**Art. 60.** - A alíquota do imposto corresponderá ao limite máximo fixado em resolução do Senado Federal, nos ter mos do art. 155. § lO, inciso IV, da Constituição Federal.
+**Art. 6º.** - A alíquota do imposto corresponderá ao limite máximo fixado em resolução do Senado Federal, nos ter mos do art. 155. § lO, inciso IV, da Constituição Federal.
 
 **Parágrafo único** - Até que seja baixada a resolução referida neste artigo, será adotada a alíquota de 4% (qu~
 
@@ -181,7 +181,7 @@ lQ. - Nas doações com reserva de usufruto ou § na instituição deste em favo
 
 ##### Seção I DO CONTRIBUINTE
 
-Art. 9Q. - Contribuinte do imposto e:
+Art. 9º. - Contribuinte do imposto e:
 
 li GOVERNO 00 ESTADO DA PARAIBA FL'-07
 

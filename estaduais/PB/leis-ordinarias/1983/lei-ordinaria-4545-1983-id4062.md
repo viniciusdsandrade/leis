@@ -21,7 +21,7 @@ LEI N.° 4.545 Autoriza o Poder Executi vo a contratar empréstimo com a Caixa E
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 10** - Fica o Poder Executivo autorizado a contra tar empréstimo com a Caixa Econômica Federal, através do Fundo de Apoio ao Desenvolvimento Social - FAS, no montante de 616.566 (seiscentos e dezesseis mil quinhentas e sessenta e seis) Obrigações Reajustaveis do Tesouro Nacional - ORTN, destinado ao Programa de Saneamento Basico - -Implantação do Sistema e Melhoria de Abastecimento D'água e de Esgotos, cujo valor contratado em ORTN sera ajustado ao cruzeiro na data das liberações dos recursos financiados.
+**Art. 1º** - Fica o Poder Executivo autorizado a contra tar empréstimo com a Caixa Econômica Federal, através do Fundo de Apoio ao Desenvolvimento Social - FAS, no montante de 616.566 (seiscentos e dezesseis mil quinhentas e sessenta e seis) Obrigações Reajustaveis do Tesouro Nacional - ORTN, destinado ao Programa de Saneamento Basico - -Implantação do Sistema e Melhoria de Abastecimento D'água e de Esgotos, cujo valor contratado em ORTN sera ajustado ao cruzeiro na data das liberações dos recursos financiados.
 
 **Art. 29** - As condições de financiamento, no que concerne ao desembolso, prazos do contrato para financiamento, de carência e de amortização, taxas de juros e reembolso, serão negociadas entre o Governo do Estado e a Caixa Econômica Federal, respeitadas as normas sobre a matéria.
 

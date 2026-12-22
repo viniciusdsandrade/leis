@@ -17,31 +17,31 @@ baixado_em: 2026-10-13
 
 Leite 4 e de le de sula de 193% ESTADO DO PAłą \* Despõe sobre a estrutura básica do Ser viço Social do Estado (SERSE) e da outras pro vidências. GOVERNADOR DO ESTADO DO PIAUI No uso de suas atribuições legais e com fundamento no ATo Institucional n° 8, de 02.04.69, e Resolução n° 122, de 22.03.74, da Assembléia Legislativa do Estado, faz promulgar a seguinte Lei Delegada:
 
-**Art. 18** - As atividades do Serviço Social do Estado (SERSE) serão exercidas por: I. Órgão de Administração Direta II. Entidades de Administração indireta que vierem a ser criadas e outras legalmente sujeitas à supervisão e controle do SERSE; III. Mecanismos especiais, de natureza transitória.
+**Art. 1º** - As atividades do Serviço Social do Estado (SERSE) serão exercidas por: I. Órgão de Administração Direta II. Entidades de Administração indireta que vierem a ser criadas e outras legalmente sujeitas à supervisão e controle do SERSE; III. Mecanismos especiais, de natureza transitória.
 
-**Art. 29** - São órgãos de Administração Direta: I. o de assistência direta e imediata ao Presidente do SERSE, Gabinete: II. o de funções consultivas, o Conselho Estadual de Politica cial:
+**Art. 2º** - São órgãos de Administração Direta: I. o de assistência direta e imediata ao Presidente do SERSE, Gabinete: II. o de funções consultivas, o Conselho Estadual de Politica cial:
 
 III. o de estudos, planejamento, avaliação e coordenação, a Assessor ria Técnica; IV. os ligados às atividades-meio: a. o Serviço de Administração Geral; b. o Serviço de Informação e Estatística do Bem Estar Social; v. o de direção, ligado à execução de programas e planos específicos, a Coordenação Executiva; VI. os órgãos setoriais executivos, com subordinação direta, a sa aer, CEntros Sociais, Centros Materno-Infantis, asilos, albergues e outros diretamente subordinados ao SERSE.
 
-**Art. 39** - São órgãos de Administração Indireta: as autarquias, em presas, cooperativas artesanais e outros que vierem a ser criados na área' de atuação do SERSE.
+**Art. 3º** - São órgãos de Administração Indireta: as autarquias, em presas, cooperativas artesanais e outros que vierem a ser criados na área' de atuação do SERSE.
 
-**Art. 49** - São mecanismos especiais, de natureza transitória as Comissões, Grupos-Tarefa, Campanhas, Programas e similares, constituidos pa ra fins específicos.
+**Art. 4º** - São mecanismos especiais, de natureza transitória as Comissões, Grupos-Tarefa, Campanhas, Programas e similares, constituidos pa ra fins específicos.
 
 **Parágrafo único** - O assessoramento jurídico ao SERSE será presta do pela Procuradoria Geral do Estado, nos termos da legislação específica.
 
-**Art. 59** - Salvo expressa determinação legal em contrário, as enti dades de administração indireta estarão sujeitas à supervisão de que tra ta o art. 99 da Lei nº 2.888, de 24 de julho de 1968, exercida por inter médio de órgãosdo SERSE, conforme estabelecido em ato do Presidente des te Õrgão.
+**Art. 5º** - Salvo expressa determinação legal em contrário, as enti dades de administração indireta estarão sujeitas à supervisão de que tra ta o art. 99 da Lei nº 2.888, de 24 de julho de 1968, exercida por inter médio de órgãosdo SERSE, conforme estabelecido em ato do Presidente des te Õrgão.
 
-**Art. 69** - Os órgãos de que trata o art. 29 da presente Lei terão' a competencia e detalhamento de sua organização administrativa definidos em regimento, salvo o Gabinete e o Serviço de Administração Geral (SAG ) para os quais continuará em vigor a legislação anterior, com as modifica ções decorrentes da presente lei.
+**Art. 6º** - Os órgãos de que trata o art. 29 da presente Lei terão' a competencia e detalhamento de sua organização administrativa definidos em regimento, salvo o Gabinete e o Serviço de Administração Geral (SAG ) para os quais continuará em vigor a legislação anterior, com as modifica ções decorrentes da presente lei.
 
 **Parágrafo único** - O Conselho Estadual de Política Social terá - seus objetivos, finalidades e area de atuação definidos em legislação es pecífica,
 
-**Art. 79** - Os mecanismos especiais de que tratam os artigos 19, I e 49, terão sempre trabalho de natureza transitória, ligado ao objetivo' do projeto ou atividade determinada e serão constituidos mediante ato do Presidente do SERSE ou de titulares de órgãos interessados em sua consti tuição, devendo ser integrados por técnicos e pessoal especializado e administrativo, recrutados, de preferencia, dentre os servidores do SERSE.
+**Art. 7º** - Os mecanismos especiais de que tratam os artigos 19, I e 49, terão sempre trabalho de natureza transitória, ligado ao objetivo' do projeto ou atividade determinada e serão constituidos mediante ato do Presidente do SERSE ou de titulares de órgãos interessados em sua consti tuição, devendo ser integrados por técnicos e pessoal especializado e administrativo, recrutados, de preferencia, dentre os servidores do SERSE.
 
-**Art. 89** - O quadro de pessoal do SERviço Social do Estado é constante do Anexo I da presente Lei, regendo-se pelo Estatuto dos funcio nários Públicos Civis do Estado e bem assim o do Quadro Suplementar, int tegrado por cargos extintos ao vagarem, constante do Aenxo II.
+**Art. 8º** - O quadro de pessoal do SERviço Social do Estado é constante do Anexo I da presente Lei, regendo-se pelo Estatuto dos funcio nários Públicos Civis do Estado e bem assim o do Quadro Suplementar, int tegrado por cargos extintos ao vagarem, constante do Aenxo II.
 
 **Parágrafo único** - O quadro de pessoal de que trata o presente ar tigo (Anexos I e II) e o resultante do enquadramento dos servidores em exercício, que não tenham sido objeto de enquadramento anterior e do pes soal ja enquadrado, com as modificações contidas na presente lei.
 
-**Art. 99** - Ficam estruturados em carreira os cardos técnicos do SERSE, de nível médio e de nível superior, na forma do Anexo III.
+**Art. 9º** - Ficam estruturados em carreira os cardos técnicos do SERSE, de nível médio e de nível superior, na forma do Anexo III.
 
 **§ 19** - Mediante ato do Presidente do SERSE, os atuais ocupantes ' dos cargos técnicos constantes do Anexos III serão automaticamente enqua drados na classe A das respectivas carreiras os que tenham até cinco - anos de exercício no cargo ou função; na classe B, os que tenham mais de cinco e menos de dez anos de exercício no cargo ou função; e na classe' C os que tenham mais de dez anos de exercício no cargo.
 

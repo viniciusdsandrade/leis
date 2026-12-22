@@ -21,6 +21,6 @@ DECRETO LEGISLATIVO Nº 3.402, DE 7 DE ABRIL DE 2026. Concede a Medalha do Méri
 
 O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA DO ESTADO DE RONDÔNIA, nos termos do inciso IX do § 1º do artigo 14, do Regimento Interno e do Decreto Legislativo n° 591, de 20 de maio de 2015, alterado pelos Decretos Legislativos n° 627, de 30 de março de 2016, n° 647, de 24 de agosto de 2016, n° 1.124, de 23 de outubro de 2019 e n° 1.503, de 23 de novembro de 2021, promulga o seguinte Decreto Legislativo:
 
-**Art. 19** Fica concedida a Medalha do Mérito Legislativo à Senhora VALDINÉIA ALVES MARTINS, pelos relevantes serviços prestados ao Estado de Rondônia.
+**Art. 1º** Fica concedida a Medalha do Mérito Legislativo à Senhora VALDINÉIA ALVES MARTINS, pelos relevantes serviços prestados ao Estado de Rondônia.
 
 **Art. 2º** Este Decreto Legislativo entra em vigor na data de sua publicação. ASSEMBLEIA LEGISLATIVA, 7 de abril de 2026. Deputado ALEX REDANO Presidente - ALE/RO PALÁCIO MARECHAL RO N2001 VO NO-RO Av Farquar. 2562 CEP: 76801-189 ATENDIMI NTO. (69) 3228-1400 CNP. C4.794 68/0001 68

@@ -25,7 +25,7 @@ O GOVERNADOR DO ESTADO DA PARAÍBA: Paço saber que o Poder Legislativo decreta 
 
 Art. lQ - Fica reconhecida de Utilidade Pública a As sociação Clube Veteranos de Itapororoca, com sede e foro no Município de Itapororoca-P b.
 
-Art. 2Q - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário.
+Art. 2º - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário.
 
 PALÃCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pes soa, 11 de outubro de 1990; 102Q da Proclamação da República.
 

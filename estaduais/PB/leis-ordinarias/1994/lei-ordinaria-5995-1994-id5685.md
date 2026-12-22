@@ -25,9 +25,9 @@ O GOVEI~NADOR DO ESTADO DA PARAÍB A: Faço saber que o Poder Legislativo decret
 
 Art. lQ - Fica reconhe cida de utilidad e pública , a Associaç ão de Desenvo lvimento Comunit ário de Salgadin ho-PB. - ADE COSA - no Municíp io de Salgadin ho, neste Estado.
 
-Art. 2Q - Esta Lei entra em vigor na data de sua publicaç ão.
+Art. 2º - Esta Lei entra em vigor na data de sua publicaç ão.
 
-Art. 3Q - Revogam -se as disposiç ões em contrár io.
+Art. 3º - Revogam -se as disposiç ões em contrár io.
 
 PALÃCIO DO GOVERNO DO ESTADO DA PARA!BA, em João Pessoa, 06 de dezembro de 1994; 106Q da Proclam ação da Repúbli - ca.
 

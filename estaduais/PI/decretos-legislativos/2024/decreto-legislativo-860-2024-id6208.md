@@ -23,7 +23,7 @@ O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA DO ESTADO DO PIAUÍ, Faço saber que a As
 
 DECRETO LEGISLATIVO:
 
-**Art. 19** Fica concedida a Medalha do Mérito Legislativo do estado do Piauí ao Empresário Educacional JOSÉ FRANCISCO PEREIRA DE CASTRO.
+**Art. 1º** Fica concedida a Medalha do Mérito Legislativo do estado do Piauí ao Empresário Educacional JOSÉ FRANCISCO PEREIRA DE CASTRO.
 
 **Art. 2º** A entrega da Medalha e respectivo diploma será feita em solenidade a ser agendada pela Mesa Diretora.
 

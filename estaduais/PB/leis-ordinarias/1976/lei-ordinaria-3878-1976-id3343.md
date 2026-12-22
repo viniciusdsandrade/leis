@@ -21,7 +21,7 @@ LEI N.° 3.878 , de 28 de dezembro Reconhece de utilidade publi ca e dá outras 
 
 O GOVERNADOR DO ESTADO DA PARAIBA I Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei :
 
-**Art. 19** - Fica reconhecida de utilidade pública a Sociedade Espirita "IUZ, AMOR E CARIDADE", com sede na cidade de Campina Grande e com Estatutos publicados no Diário Oficial do dia 08 de abril de 1973.
+**Art. 1º** - Fica reconhecida de utilidade pública a Sociedade Espirita "IUZ, AMOR E CARIDADE", com sede na cidade de Campina Grande e com Estatutos publicados no Diário Oficial do dia 08 de abril de 1973.
 
 **Art. 2º** - Revogadas as disposições em contrário, es ta Lei entra em vigor na data de sua publicação. Palácio do Governo do Estado da Paraíba, em João Pessoa, 28 de dezembro de 1976, 88º da Proclamação da República. 2Balanas
 

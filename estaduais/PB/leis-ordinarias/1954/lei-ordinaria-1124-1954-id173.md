@@ -21,8 +21,8 @@ LEI N. 1.124, de 28 de dezembro de 1954 Considera de ut111dade, pú blica a Sóc
 
 O Governador do Estado da Paraíba; Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 18** Fica considerado de utilidade pública a Sociedado Cdentológica de Campina Grande, para todos os efeitos legais.
+**Art. 1º** Fica considerado de utilidade pública a Sociedado Cdentológica de Campina Grande, para todos os efeitos legais.
 
-**Art. 28** - A presente Lei entrará em vigor na data de sua publicação, revogados as disposiçõos en contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 28 de dezembro de 1954, 668 da Proclamação da Repúb11 ca • Anet E nis leap
+**Art. 2º** - A presente Lei entrará em vigor na data de sua publicação, revogados as disposiçõos en contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 28 de dezembro de 1954, 668 da Proclamação da Repúb11 ca • Anet E nis leap
 
 Publicado no DIÁ?!! OFICIAL desta data. GABINETE CIVIL DO GOVERNADOR, 31.18.195L lute SECRETÁLIO DO COVÊRNO

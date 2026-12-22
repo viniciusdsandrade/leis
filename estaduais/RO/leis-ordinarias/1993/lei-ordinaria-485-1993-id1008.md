@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 485, de 02 de julho de 1993
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 GOVERNO DO ESTADO DE RONDÔNIA Casa Civil
 
 LEI N° 485 , DE 02 DE JULHO DE 1993
@@ -23,13 +25,13 @@ abrir vagas para preenchhL mento do cargo de Técnico Tributário, Código TAF-4
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA, fa ço saber que a Assembléia Legislativa decreta e eu sanciono a se ~ guinte Lei:
 
-Art. 1Q - Fica o Poder Executivo auto
+Art. 1º - Fica o Poder Executivo auto
 
 rizado a abrir vagas, até o quantitativo do 100 (cem), para preen chimento do cargo de Técnico Tributário, Código TAF-40 2, do Grupo
 
 Operacional: Tributação, Arrecadação e Fiscalização-TAF-40 0, da Se cretaria de Estado da Fazenda.
 
-Art. 2Q - Esta Lei entra em vigor na data de sua publicação.
+Art. 2º - Esta Lei entra em vigor na data de sua publicação.
 
 "1
 

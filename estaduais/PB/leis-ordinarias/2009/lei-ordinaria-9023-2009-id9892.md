@@ -23,7 +23,7 @@ O GOVERNADOR DO ESTADO DA PARAÍBA:
 
 Faço saber que o Poder Legislativo decreta e cu sanciono a seguinte Lei:
 
-**Art. 10** Fica concedido o Título de Cidadão Paraibano ao Senhor Jacques Pena.
+**Art. 1º** Fica concedido o Título de Cidadão Paraibano ao Senhor Jacques Pena.
 
 **Art. 2°** Esta Lei entra em vigor na data de sua publicação.
 

@@ -39,9 +39,9 @@ o •• ' ". \_ \_ o. \_ \_ o • \_ \_ \_
 
 Iil - A Oeste: com o Municlpio de Ouro Velho; com ini cio na nascente do Riacho Olho D'Água, dai por uma linha reta até a foz do Riacho da Borboleta no Riacho Jureminha, segue por este riacho ~ montante até sua nascente na divisa interestadual com Pe rnambu co .
 
-**Art. 20** - O Munic1pio de Amparo fica integrado a Co marca de Sumé.
+**Art. 2º** - O Munic1pio de Amparo fica integrado a Co marca de Sumé.
 
-**Art. 30** - A lnstalaç~o do Muni cí pio dar-se-á e m 10 de Janeiro, com a posse do Prefeito,Vice-Prefeito e Vereadores, eleitos em pleito direto e simultâneo com os demais munl- c1pios do Pais.
+**Art. 3º** - A lnstalaç~o do Muni cí pio dar-se-á e m 10 de Janeiro, com a posse do Prefeito,Vice-Prefeito e Vereadores, eleitos em pleito direto e simultâneo com os demais munl- c1pios do Pais.
 
 **Art. 4º** - Esta Lei entra em vigor na data de sua publicação.
 

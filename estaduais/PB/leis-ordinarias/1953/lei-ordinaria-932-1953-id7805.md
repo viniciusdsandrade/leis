@@ -21,8 +21,8 @@ LEI N. 932, de 24 de setembro de 1953 Abre o crédito especial de f. 250.000,00,
 
 O Governador do Estado da Paralbar Faço saber que o Poder Legislativo decreta • eu sanciona a seguinte Lei:
 
-**Art. 10** - Fica aberto à Secretaria da Agricu] tura, Viação e Obras Públicas o crédito especial de M 250.000,00 (duzentos e cinquenta mil cruzeiros), destinado a ocorrer àsdel pesas com a conclusão dos trabalhos do Abastecimento Dágua da cidade de Antenor Navarro, assim distribuídos: Departamento de Obras Públicas: Verba 1 - Pessoal Consignação 8801 - 13 - Pessoal para obras • @ 120.000,00 Verba 2 - Material Permanente Consignação 8802 - 24 - Material para obras e instalações. @ 130.000,00
+**Art. 1º** - Fica aberto à Secretaria da Agricu] tura, Viação e Obras Públicas o crédito especial de M 250.000,00 (duzentos e cinquenta mil cruzeiros), destinado a ocorrer àsdel pesas com a conclusão dos trabalhos do Abastecimento Dágua da cidade de Antenor Navarro, assim distribuídos: Departamento de Obras Públicas: Verba 1 - Pessoal Consignação 8801 - 13 - Pessoal para obras • @ 120.000,00 Verba 2 - Material Permanente Consignação 8802 - 24 - Material para obras e instalações. @ 130.000,00
 
-**Art. 20** - O crédito especial de que trata esta Lei terá vigência por dois anos e para o seu atendimento se rão utilizados os saldos mensalmente apurados entre a Receita e a Despesa locais da Coletoria Estadual da cidade acima menciona da•
+**Art. 2º** - O crédito especial de que trata esta Lei terá vigência por dois anos e para o seu atendimento se rão utilizados os saldos mensalmente apurados entre a Receita e a Despesa locais da Coletoria Estadual da cidade acima menciona da•
 
 Publicada no DIÁRIO OFICIAL do dia 27/9/1953. SECRETARIA DO GOVERNO, 28-Setembro-1953

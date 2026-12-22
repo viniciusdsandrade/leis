@@ -29,7 +29,7 @@ O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta 
 
 Art. lQ - Fica o Poder Executivo autorizado a criar uma Escola de 2Q Grau no bairro de Várzea Nova, Município de Santa Rita
 
-Art. 2Q - Essa Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário.
+Art. 2º - Essa Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário.
 
 PALÃCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 28 de agosto de 1989; lOlQ da Proclamação da República.
 

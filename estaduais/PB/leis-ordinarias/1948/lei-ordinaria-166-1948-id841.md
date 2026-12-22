@@ -19,8 +19,8 @@ ESTADO DA PARAIBA SECRETARIA DA ASSEMBLÉIA LEGISLATIVA JOÃO PESSOA, P.B.
 
 LEI N° 166, DE 5 DE NOVEMBRO DE 1948 Restaura denominações em distritos do municipio Campina Grande. Ạo Presidente da Assembleia faz saber que o Poder Legislativo do Estado decreta e promulga a seguint e lei:"
 
-**Art. 18** - Os distritos e respectivas vilas de Tataguassú e Ipauarana, do municipio de Campina Grande, vol tarão às suas antigas denominações de Queimadas e Lagôa Sêca •
+**Art. 1º** - Os distritos e respectivas vilas de Tataguassú e Ipauarana, do municipio de Campina Grande, vol tarão às suas antigas denominações de Queimadas e Lagôa Sêca •
 
-**Art. 28** - Esta lei entrará em vigor no di a 1 de Janeiro de 1949, revogadas as disposições em contrário. Paço da Assembléia Legislativa do Estado da Paraíba, em 5 de Novembro de 1948.. HariaMilinatant; PRESIDENTE Jack Gritanis Fertez 28 SECRETARI
+**Art. 2º** - Esta lei entrará em vigor no di a 1 de Janeiro de 1949, revogadas as disposições em contrário. Paço da Assembléia Legislativa do Estado da Paraíba, em 5 de Novembro de 1948.. HariaMilinatant; PRESIDENTE Jack Gritanis Fertez 28 SECRETARI
 
 PUBLICADA no Diário Oficial de de novembro corrente. SECRUTARIA DA ASSHIBLÉIA LEGISLATIVA, de AQ vembro de 1948. - 10 Secretário

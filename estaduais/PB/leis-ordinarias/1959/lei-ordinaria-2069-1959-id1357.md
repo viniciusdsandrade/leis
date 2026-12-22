@@ -21,10 +21,10 @@ LEI N. 2.069 de 29 de de 19 59 Abril Abre crédito especial de quinhentos mil cr
 
 O Governador do Estado de Paraíba: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 18** - Fica o Govêrno do Estado autorizado a abrir, pela Secretaria de Viação e Obras Públicas, o crédito especial de Co 500.000,00 (quinhentos mil cruzeiros) destinado à construção de um Grupo Escolar na vila de Cubatí, do Município de Ficuí.
+**Art. 1º** - Fica o Govêrno do Estado autorizado a abrir, pela Secretaria de Viação e Obras Públicas, o crédito especial de Co 500.000,00 (quinhentos mil cruzeiros) destinado à construção de um Grupo Escolar na vila de Cubatí, do Município de Ficuí.
 
 **Parágrafo único** - O crédito previsto no presente arti go terá vigência em dois exercícios.
 
-**Art. 29** - Esta Lei entrará en vigor na data de sua pu blicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Posoa 29 de Abril de 1959; 712 da Proclamação da Repúblion.
+**Art. 2º** - Esta Lei entrará en vigor na data de sua pu blicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Posoa 29 de Abril de 1959; 712 da Proclamação da Repúblion.
 
 PUBLICADO NO D.O. 1 7 12A Fm 3/5

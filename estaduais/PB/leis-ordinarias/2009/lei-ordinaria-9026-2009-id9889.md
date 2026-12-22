@@ -35,7 +35,7 @@ Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte lei:
 
 **Art. 2°** O motorista do coletivo terá autoridade para fazer cumprir as ordens expressas no artigo anterior.
 
-**Art. 30** A desobediência do passageiro ao disposto nesta Lei permitirá ao motorista do éOletivo, na primeira .parada após a infração, retirar o infrator, solicitando ajuda policial, se necessária.
+**Art. 3º** A desobediência do passageiro ao disposto nesta Lei permitirá ao motorista do éOletivo, na primeira .parada após a infração, retirar o infrator, solicitando ajuda policial, se necessária.
 
 **Art. 4°** Esta Lei entra em vigor na data de sua publicação.
 

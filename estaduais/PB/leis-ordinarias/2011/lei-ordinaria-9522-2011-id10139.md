@@ -29,7 +29,7 @@ O GOVERNADOR DO ESTADO DA PARAÍBA:
 
 Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 10** É vedada a discriminação à criança e ao adolescente portador de deficiência ou qualquer doença crônica nos estabelecimentos de ensino, creches ou similares, em instituições públicas ou privadas.
+**Art. 1º** É vedada a discriminação à criança e ao adolescente portador de deficiência ou qualquer doença crônica nos estabelecimentos de ensino, creches ou similares, em instituições públicas ou privadas.
 
 **Art. 2°** O estabelecimento de ensino, creche ou similar, deverá capacitar seu corpo docente e equipe de apoio para acolher a criança e o adolescente portador de deficiência ou doença crônica, propiciando-lhe a integração a todas as atividades educacionais e de lazer que sua condição pessoal possibilite.
 

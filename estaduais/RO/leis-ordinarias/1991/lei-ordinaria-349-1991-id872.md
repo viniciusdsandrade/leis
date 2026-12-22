@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 349, de 18 de dezembro de 1991
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 LEI NO 349 DE 18 DE DEZEMBRO DE 1991.
 
 Cria a Fundação Cultural do Estado de Rondônia - FUNCER, e dá outras providências.
@@ -33,7 +35,7 @@ DA DENOMINAÇÃO, SEDE, FORO E FINALIDADE
 
 DA COMPETÊNCIA
 
-Art. 3Q - Ã Fundação Cultural do Estado de Rondônia, compete
+Art. 3º - Ã Fundação Cultural do Estado de Rondônia, compete
 
 \*\*V $ u 5?^
 
@@ -79,7 +81,7 @@ CAPITULO III
 
 DO PATRIMÔNIO E DA RECEITA
 
-Art. 4Q - 0 Patrimônio da Fundação será constituído:
+Art. 4º - 0 Patrimônio da Fundação será constituído:
 
 I - pelo imóvel onde se encontra instala do o Museu Estadual de Rondônia, com todos os , seus pertences, acervo, mobiliário e equipamentos;
 
@@ -111,7 +113,7 @@ XI - pelos bens e direitos que venham a ser adquiridos com recursos próprios.
 
 § 2Q - No caso de extinção da Fundação, seus bens e direitos passarão a integrar o patrimônio do Estado.
 
-Art. 5Q - Constituem receita da Fundação:
+Art. 5º - Constituem receita da Fundação:
 
 I - dotação consignada anualmente no or çamento do Estado;
 
@@ -153,7 +155,7 @@ IV - Presidência.
 
 **Parágrafo único** - O Estatuto da Fundação conterá o detalhamento de sua estrutura básica.
 
-Art. 7Q - O Conselho Curador será compôs to de 7 (sete) membros e respectivos suplentes, com mandato de 2 (dois) anos, nomeados pelo Governador do Estado dentre pessoas de ilibada reputação e notória competência em assuntos compreen didos nos objetivos e finalidades da Fundação.
+Art. 7º - O Conselho Curador será compôs to de 7 (sete) membros e respectivos suplentes, com mandato de 2 (dois) anos, nomeados pelo Governador do Estado dentre pessoas de ilibada reputação e notória competência em assuntos compreen didos nos objetivos e finalidades da Fundação.
 
 **Parágrafo único** - O mandato dos membros e suplentes do Conselho Curador poderá ser renovado.
 

@@ -87,7 +87,7 @@ Onde: v - e a menor das variações unitárias acumuladas entre dezembro de 1991
 
 R - Assume os seguintes valores: 0,90 - nos meses de fevereiro a julho 0,92 - no mês de agosto 0,94 - no mês de setembro 0,96 - no mês de outubro 0,98 - no mês de novembro 1,00 - no mês de dezembro
 
-Art. 7Q - Na programação de investimento dos órgãos da administração direta, direta descentralizada e indireta, serão observados os seguintes itens:
+Art. 7º - Na programação de investimento dos órgãos da administração direta, direta descentralizada e indireta, serão observados os seguintes itens:
 
 I - projeto em fase de execução terão preferência sobre novos projetos;
 
@@ -101,7 +101,7 @@ Art. BQ - As despesas próprias de órgãos, Fundos, Autarquias, inclusive as Es
 
 poderão ser programadas para atender despesas com investimentos e inversões financeiras, depois de atender integralmente suas necessidades relativas a custeio administrativo e operacional, inclusive pessoal e encargos sociais, despesas de manutenção e modernização, bem como ao pagamento de juros, encargos e amortização da Dívida.
 
-Art. 9Q - Os orçamentos Fiscal e de Investimentos das empresas em que o Estado direto ou indiretamente, detenha a maioria do Capital Social com direito a voto, observarão sua função constitucional de reduzir desigualdade inter-regionais.
+Art. 9º - Os orçamentos Fiscal e de Investimentos das empresas em que o Estado direto ou indiretamente, detenha a maioria do Capital Social com direito a voto, observarão sua função constitucional de reduzir desigualdade inter-regionais.
 
 **Art. 10** - A Lei Orçamentária Anual apresentará, conjuntamente, a programação dos orçamentos fiscal, da Seguridade Social e de Investimentos das empresas estatais, a discriminação da despesa por categoria de programação, indicando-se pelo menos para cada uma:
 

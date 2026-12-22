@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 315, de 03 de julho de 1991
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 r- •s^m GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
 
 LEI NQ 315 DE 03 DE JULHO DE 1991
@@ -21,13 +23,13 @@ Institui a Loteria Estadual de Rondônia-LOTORO, e dá ou trás providências.
 
 0 GOVERNADOR DO ESTADO DE RONDÔNIA, faço saber que a Assembléia Legislativa decreta e eu sanciono a seguinte Lei:
 
-Art. 1Q - A Loteria Estadual de Rondo nia-LOTORO, autorizada a sua criação através da Lei n° 121, de 21 de julho de 1986, é instituída como empresa pública, dotada de personalidade jurídica de direito privado, com patrimônio pró f\*s pria e autonomia administrativa e financeira.
+Art. 1º - A Loteria Estadual de Rondo nia-LOTORO, autorizada a sua criação através da Lei n° 121, de 21 de julho de 1986, é instituída como empresa pública, dotada de personalidade jurídica de direito privado, com patrimônio pró f\*s pria e autonomia administrativa e financeira.
 
 **Parágrafo único** - A Loteria Estadual de Rondônia-LOTORO, vinculada à Secretaria de Estado da Fazenda, tem sede e foro em Porto Velho e atuação em todo o Estado de Rondônia, com prazo de duração indeterminado. Art. 2° - A Loteria Estadual de Rondo nia-LOTORO, tem por objeto a execução, a coordenação e o contro le dos serviços de jogos lotéricos e de prognósticos numéricos por sorteios com premiação, na área de sua atuação.
 
-Art. 3Q - 0 capital inicial da Empre sa é de Cr$ 50.000.000,00 (Cinqüenta milhões de cruzeiros), to talmente subscrito e integralizado pelo Governo do Estado de Rondônia.
+Art. 3º - 0 capital inicial da Empre sa é de Cr$ 50.000.000,00 (Cinqüenta milhões de cruzeiros), to talmente subscrito e integralizado pelo Governo do Estado de Rondônia.
 
-Art. 4Q - O capital inicial da Loteria Estadual de Rondônia-LOTORO, uma vez integralizado, poderá ser aumentado por ato do Poder Executivo Estadual, mediante: 1 - subscrição com recursos do Tesou ro do Estado, quando previsto em orçamento anual;
+Art. 4º - O capital inicial da Loteria Estadual de Rondônia-LOTORO, uma vez integralizado, poderá ser aumentado por ato do Poder Executivo Estadual, mediante: 1 - subscrição com recursos do Tesou ro do Estado, quando previsto em orçamento anual;
 
 II - reservas decorrentes de lucros li
 

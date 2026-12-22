@@ -103,7 +103,7 @@ V - um representante das instituições públicas de . . enSInO supenor.
 
 **§ 20** As entidades e organizações eleitas indicarão seus representantes, que serão designados pelo Governador do Estado.
 
-**Art. 50** Cada conselheiro titular terá o seu suplente, que o substituirá nas suas ausências ou impedimentos.
+**Art. 5º** Cada conselheiro titular terá o seu suplente, que o substituirá nas suas ausências ou impedimentos.
 
 **§ 10** O conselheiro titular decidirá por voto e terá direito ao uso da palavra.
 

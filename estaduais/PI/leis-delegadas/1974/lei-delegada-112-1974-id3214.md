@@ -19,7 +19,7 @@ Lei n. 112 de 37 de Mano de 1974 ESTADO DO PRALA
 
 Usando de suas atribuições legais e com fundamento no Ato Instituci nal n° 8, de 02.04.69 e Resolução nº 122, de 22 de março de 1974, faz pr
 
-**Art. 19** - Ficam estabelecidos os seguintes valores para os cargos e
+**Art. 1º** - Ficam estabelecidos os seguintes valores para os cargos e
 
 ЗС 1.600,00îŚš
 
@@ -31,7 +31,7 @@ Usando de suas atribuições legais e com fundamento no Ato Instituci nal n° 8,
 
 450,00ł
 
-**Art. 29** - Ficam alterados os valores da gratificação de representaç
+**Art. 2º** - Ficam alterados os valores da gratificação de representaç
 
 Lei n. 112 de 27 de Mano de 1974 ESTADO DO PRALY
 
@@ -39,7 +39,7 @@ bunal de Contas do Estado e dã outras pro
 
 Usando de suas atribuições legais e com fundamento no Ato Institucio nal n° 8, de 02.04.69 e Resolução nº 122, de 22 de março de 1974, faz pro
 
-**Art. 19** - Ficam estabelecidos os seguintes valores para os cargos en
+**Art. 1º** - Ficam estabelecidos os seguintes valores para os cargos en
 
 1.600,00Ś
 
@@ -47,13 +47,13 @@ Usando de suas atribuições legais e com fundamento no Ato Institucio nal n° 8
 
 350,00źł
 
-**Art. 29** - Ficam alterados os valores da gratificação de representaç
+**Art. 2º** - Ficam alterados os valores da gratificação de representaç
 
 Lei n. 112 de 37 de Mano de 1974 ESTADO DO PRALA
 
 Usando de suas atribuições legais e com fundamento no Ato Instituci nal n° 8, de 02.04.69 e Resolução nº 122, de 22 de março de 1974, faz pr
 
-**Art. 19** - Ficam estabelecidos os seguintes valores para os cargos e
+**Art. 1º** - Ficam estabelecidos os seguintes valores para os cargos e
 
 ЗС 1.600,00îŚš
 

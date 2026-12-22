@@ -31,7 +31,7 @@ te redação:
 
 Parágrafo Onico - Será concedida, nos termos do regulamento, indenização fixa por dia, aos servidores que se afastarem do seu local de trabalho, sem direito à percepção de diárias, em casos especiais tais como as designações para diligências, trabalhos de campo e cam panha de qualquer natureza; de demarcação, inspeção; de recuperação e manutenção; de topografia, serviços geotécnicos, pesquisa e outros da mesma espécie, fora da zona considerada urbana.
 
-Art. 2Q - O parágrafo único do artigo 174, da Lei Comple mentar nQ 39 de 26 de dezembro de 1985 passa a vigorar com a seguinte redação:
+Art. 2º - O parágrafo único do artigo 174, da Lei Comple mentar nQ 39 de 26 de dezembro de 1985 passa a vigorar com a seguinte redação:
 
 **Art. 174** - Omissis Parágrafo Onico - O período de permanência inferior a 30 (trinta) dias dá direito ao transporte, compreendendo passagem e bagagem. O período superior a 30 (trinta) dias, quando se tratar de desloca mente de servidor para realização de cursos de treinamento e/ou aperfei\_ coamento, assegurará a conversão da ajuda de custo em bolsa de estudo, arbitrada nas condições do artigo anterior, e será paga em parcelas me~ sais, durante o período da concessão e nas datas fixadas no calendári de pagamento dos servidores.
 

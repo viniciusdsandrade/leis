@@ -21,12 +21,12 @@ LEI N. 1.157, de 16 de março de 19 55 Extingue funções e cria cargos no Quadr
 
 O Governador do Estado da Paraíba; Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 10** - São extintas na Tabela "D", do quadro Permanente, duas funções gratificadas de Diretor de Divisão, do Departamento da Fazenda.
+**Art. 1º** - São extintas na Tabela "D", do quadro Permanente, duas funções gratificadas de Diretor de Divisão, do Departamento da Fazenda.
 
-**Art. 20** - Ficam criados no Quadro Permanente e incluidos na Tabela "B" - Cargos Isolados de Provimento Efetivo, dois (2) cargos de Diretor de Divisão, Padrão "O", lotados no Departamento da Fazenda, Divisões de Receita e de Despesa.
+**Art. 2º** - Ficam criados no Quadro Permanente e incluidos na Tabela "B" - Cargos Isolados de Provimento Efetivo, dois (2) cargos de Diretor de Divisão, Padrão "O", lotados no Departamento da Fazenda, Divisões de Receita e de Despesa.
 
 **Parágrafo único** - Os atuais ocupantes das fun ções extintas pela presente Lei passarão a ocupar os cargos ora criados.
 
-**Art. 30** - Revogam-se as disposições em contrá ri0. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 16 de março de 1955, 678 da Proclamação da República • Дивеніс
+**Art. 3º** - Revogam-se as disposições em contrá ri0. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 16 de março de 1955, 678 da Proclamação da República • Дивеніс
 
 Publicada no DIÁRIO OFICIAL desta data. GABINSTE CIVIL DO GOVERNADOR, 19-março-1955 - SECRETARIO DO GOVERNO

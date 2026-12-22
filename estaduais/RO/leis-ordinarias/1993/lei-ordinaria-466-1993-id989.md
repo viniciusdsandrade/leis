@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 466, de 10 de março de 1993
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 LEI NQ 466 , DE 10 DE MARÇO DE 1993.
 
 Dispõe sobre a alteração dos ven cimentos dos servidores do Poder
@@ -21,11 +23,11 @@ Judiciário.
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA, faço saber que a Assembléia Legislativa decreta e eu sanciono a se guinte Lei:
 
-**Art. 19** - Os vencimentos atribuídos aos servidores do Poder Judiciário são os constantes das tabelas ane
+**Art. 1º** - Os vencimentos atribuídos aos servidores do Poder Judiciário são os constantes das tabelas ane
 
 xas a esta Lei.
 
-Art. 2Q - Fica revogado o artigo 33 e pa rágrafo único da Lei nQ 384/92, de 09 de abril de 1992.
+Art. 2º - Fica revogado o artigo 33 e pa rágrafo único da Lei nQ 384/92, de 09 de abril de 1992.
 
 Art. 3s - Aos servidores não ocupantes de cargos comissionados, porém, admitidos em razão de atividade especializada, como, Médico, Assistente Social, Psicólogo e Analista de Sistemas, fica intituída a Gratificação de Repre\_ sentação na ordem de 60% (sessenta por cento) do salário-base.
 
@@ -35,7 +37,7 @@ xo I desta Lei, não se aplicam os reajustes concedidos pela
 
 Lei nQ 465, de 01 de março de 1993.
 
-Art. 5Q - As despesas decorrentes da apli cação da presente Lei correrão â conta de dotação orçamenta ria própria consignadas no Orçamento-Programa, suplementadas, se necessário, nos termos da legislação vigente. I
+Art. 5º - As despesas decorrentes da apli cação da presente Lei correrão â conta de dotação orçamenta ria própria consignadas no Orçamento-Programa, suplementadas, se necessário, nos termos da legislação vigente. I
 
 Cr íl 0 pc o
 
@@ -43,7 +45,7 @@ GOVERNO DO ESTADO DE RONDÔNIA 02,
 
 **Art. 6°** - Esta Lei entra em vigor na da ta de sua publicação, retroagindo seus efeitos financeiros a partir de 1Q de janeiro de 1993.
 
-Art. 7Q - Revogam-se as disposições em contrário,
+Art. 7º - Revogam-se as disposições em contrário,
 
 Palácio do Governo do Estado de Rondônia, em 10 de março de 1993, 105° da República.
 

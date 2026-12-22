@@ -19,10 +19,10 @@ GOVERNO DA PARAÍBA
 
 LEI N. 1.33l1, de 16 de novembro de 19 55 Concela dívidas provenientes de imposto territoriel dos evercicios de 1952, 1952 e 1054. • Governador do Estado da Paraíba: Pego sabor rue o Poder Jegislativo decreta e maione e serinte Jei:
 
-**Art. 10** - ficar es coladas as dívidas proveni entos de imposto territoriel, referentes aos exorcicios de 1052, 1055 e 1954, em cobrence anievol ou judicial, resde que o valor do princiral seje igua] ou inferior a 100,00 (cem cruzeiros). - lão cabo direito de restituição aos
+**Art. 1º** - ficar es coladas as dívidas proveni entos de imposto territoriel, referentes aos exorcicios de 1052, 1055 e 1954, em cobrence anievol ou judicial, resde que o valor do princiral seje igua] ou inferior a 100,00 (cem cruzeiros). - lão cabo direito de restituição aos
 
-**Art. 28** anterior donto foi, satisfizeram o pegamento dos cue débitos.
+**Art. 2º** anterior donto foi, satisfizeram o pegamento dos cue débitos.
 
-**Art. 39** - Novorom-so as disposições em contrá rio. Falácio do Govêmo do Batado da Paraíha, en Jo ão Pessoa, 16 de novembro de 1055, 678 da Proclamação da Repú blica.
+**Art. 3º** - Novorom-so as disposições em contrá rio. Falácio do Govêmo do Batado da Paraíha, en Jo ão Pessoa, 16 de novembro de 1055, 678 da Proclamação da Repú blica.
 
 Publicado no DIÁRIO OFICIAL de 20 do corrente. GABINETE CIVIL, DO GOVERNADOR, 21-dovembro-1955

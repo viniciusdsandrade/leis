@@ -31,6 +31,6 @@ n° 25/8 do dia 24,04:92 Diário Pub.icado no
 
 to autorizado no artigo 1º, serão utilizados recursos provenientes de operações de crédito.
 
-**Art. 49** - Esta Lei entra em vigor na data de sua publicação.
+**Art. 4º** - Esta Lei entra em vigor na data de sua publicação.
 
 **Art. 5º** - Revogam-se as disposições em contrario. Palácio do Governo do Estado de Rondô de 1992, 1049 da República. nia, em 23 de abril OSWALDO PIANA FILHO Governador

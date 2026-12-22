@@ -19,8 +19,8 @@ ESTADO DA PARAIBA ASSEMBLEIA LEGISLATIVA JOÃO PESSOA, P.B. IEI NO 962, DE 16 DE
 
 O Presidente da Assembléia faz saber que o Poder Legisla tivo do Estado deoreta • promulga a seguinte Lei:
 
-**Art. 18** - Fioa elevada para () 420.000,00 (quatrocentos • Vinte mil cruseiros) anuaia, a subrenção concedida à Santa Casa de Misericórdia de João Pessoa.
+**Art. 1º** - Fioa elevada para () 420.000,00 (quatrocentos • Vinte mil cruseiros) anuaia, a subrenção concedida à Santa Casa de Misericórdia de João Pessoa.
 
-**Art. 28** - O pagamento da despesa criada pela presenteia, ocorrerá por conta da Verba 5 - Consignação 8484 - constantes de fal n$ 819, de 30 de Dezembro de 1952, que constitue o Orçamento do Estado para o exercicio financeiro de 1953.
+**Art. 2º** - O pagamento da despesa criada pela presenteia, ocorrerá por conta da Verba 5 - Consignação 8484 - constantes de fal n$ 819, de 30 de Dezembro de 1952, que constitue o Orçamento do Estado para o exercicio financeiro de 1953.
 
-**Art. 38** - A presente Lei entrara en vigor na data de sua publicação, revogadas as disposições en contrário. Paço da Assembléia Legislativa do Estado de Paraíba, to de Novembro de 1953. PRESIDENTE 10 SECRETÁRIO (Publicado no DIÁRIO DA AS E BIFIA de 25-novembro-1953)
+**Art. 3º** - A presente Lei entrara en vigor na data de sua publicação, revogadas as disposições en contrário. Paço da Assembléia Legislativa do Estado de Paraíba, to de Novembro de 1953. PRESIDENTE 10 SECRETÁRIO (Publicado no DIÁRIO DA AS E BIFIA de 25-novembro-1953)

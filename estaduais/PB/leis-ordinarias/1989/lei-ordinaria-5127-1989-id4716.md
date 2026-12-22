@@ -23,13 +23,13 @@ INSTITUI AS TAXAS DE FISCALIZAÇÃO E DE UTILIZAÇÃO DE SERVIÇOS PÚBLICOS E D
 
 O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 19** - Ficam instituídas as Taxas de Fiscalização e de Utilização de Serviços Públicos.
+**Art. 1º** - Ficam instituídas as Taxas de Fiscalização e de Utilização de Serviços Públicos.
 
 #### CAPÍTULO I
 
 DA INCIDeNCIA
 
-**Art. 29** - As Taxas de Fiscalização e de Utilização de Serviços Públicos, cobradas pelo Estado, no ãmbito de suas atribuições, têm como fato gerador o exercício regular do poder de polícia ou a utilização, efetiva ou potencial, de serviço público específico e divisível, prestado ao contribuinte ou posto a sua disposição na forma das TABELAS "A", "B", ''C'' e ''D'', anexas a esta Lei.
+**Art. 2º** - As Taxas de Fiscalização e de Utilização de Serviços Públicos, cobradas pelo Estado, no ãmbito de suas atribuições, têm como fato gerador o exercício regular do poder de polícia ou a utilização, efetiva ou potencial, de serviço público específico e divisível, prestado ao contribuinte ou posto a sua disposição na forma das TABELAS "A", "B", ''C'' e ''D'', anexas a esta Lei.
 
 **§ 19** - Considera-se poder de polícia a atividade da Admi - nistração Pública que, limitando ou disciplinando direito, interesse ou liberdade, regula a prática de ato ou abstenção de fato, em razão de interesse público concernente à segurança, à higiene, a ordem, aos costumes, à disciplina de produção e do mercado, ao exercício de atividades econõmi cas dependentes de concessão ou autorização do Poder Público, à tranquill dade pública ou ao respeito à propriedade e aos direitos individuais ou coletivos.
 
@@ -55,7 +55,7 @@ III - divisíveis, quando suscetíveis de utiliza ção, separadamente, por part
 
 DA NÃO INCID~NCIA
 
-**Art. 39** - A taxa codificada 6.01.01. da TABELA "C" desta Lei não incidirã sobre:
+**Art. 3º** - A taxa codificada 6.01.01. da TABELA "C" desta Lei não incidirã sobre:
 
 I - contrato de concessão; II pagamento de adiantamento de servidores publicas;
 
@@ -63,7 +63,7 @@ III - pagamento inferior a 3 (três) Unidades Fiscais de Referência do Estado d
 
 #### CAPÍTULO III DAS ISENÇÕES
 
-**Art. 49** - São isentos da Taxa de Fiscalização e de Utilização de Serviços Públicos os atos e documentos relati - vos:
+**Art. 4º** - São isentos da Taxa de Fiscalização e de Utilização de Serviços Públicos os atos e documentos relati - vos:
 
 I as finalidades escolares, militares ou elei torais;
 
@@ -85,7 +85,7 @@ X - às empresas públicas estaduais; XI às sociedades de economia mista em que
 
 CAP!TULO IV DAS IMUNIDADES
 
-**Art. 59** São a todos assegurados, independentem ente do pagamento de taxas:
+**Art. 5º** São a todos assegurados, independentem ente do pagamento de taxas:
 
 l - o direito de petição aos Poderes Públicos em defesa de direitos ou contra ilegalidade ou abuso de poder;
 
@@ -93,7 +93,7 @@ Il - a obtenção de certidões em repartições publicas, para defesa de direit
 
 CAP!TULO V DAS ALÍQUOTAS E DA BASE DE CÃLCULO
 
-**Art. 69** - As Taxas de Fiscalização e de Utilização de Serviços Públicos serão cobradas de acordo com as alíquotas con~ tantes das TABELAS "A", "B", "C" e "D" e terão como base de cálculo o Cód. 11000.00t 1
+**Art. 6º** - As Taxas de Fiscalização e de Utilização de Serviços Públicos serão cobradas de acordo com as alíquotas con~ tantes das TABELAS "A", "B", "C" e "D" e terão como base de cálculo o Cód. 11000.00t 1
 
 Jf;
 
@@ -103,7 +103,7 @@ valor da UFR-PB, vigente no roes da ocorrência do fato gerador.
 
 #### CAPÍTULO VI DA FORMA DE PAGAMENTO
 
-**Art. 79** - As Taxas de Fiscalização e de Utilização de Serviços Públicos serão recolhidas atravês de documento próprio, em agência do PARAIBAN ou, na ausência desta, em estabelecimento banéario credenciado ou repartição arrecadadora, a critêrio da Secre taria das Finanças.
+**Art. 7º** - As Taxas de Fiscalização e de Utilização de Serviços Públicos serão recolhidas atravês de documento próprio, em agência do PARAIBAN ou, na ausência desta, em estabelecimento banéario credenciado ou repartição arrecadadora, a critêrio da Secre taria das Finanças.
 
 **§ 19** - Quando, na conformidade das tabelas anexas a esta Lei, o pagamento da taxa deva ser efetuado mensalmente, o contribuinte poderá optar pelo regime de recolhimento anual, com redução de 30% (trinta por cento), desde que faça o pagamento de uma so vez atê o último dia útil do mês anterior ao que se refira o tributo.
 
@@ -111,7 +111,7 @@ valor da UFR-PB, vigente no roes da ocorrência do fato gerador.
 
 DO PRAZO DE PAGAMENTO
 
-**Art. 89** - As taxas serao pagas antes da prestação do serviço ou da ocorrência do respectivo fato gerador.
+**Art. 8º** - As taxas serao pagas antes da prestação do serviço ou da ocorrência do respectivo fato gerador.
 
 Parágrafo único, - O pagamento das taxas com vencimento mensal ou anual deverá ser feito até o último dia útil do mês ou do ano de referência.
 
@@ -121,7 +121,7 @@ Cód, 11000,001
 
 - GOVERNO 00 ESTADO OA PARAISA 5
 
-**Art. 99** - Contribuinte das Taxas de Fiscalização e de Utilização de Serviços Públicos é:
+**Art. 9º** - Contribuinte das Taxas de Fiscalização e de Utilização de Serviços Públicos é:
 
 I - toda pessoa fisica ou jurídica solicitante da prestação do serviço ou do exercício do poder de polícia;
 

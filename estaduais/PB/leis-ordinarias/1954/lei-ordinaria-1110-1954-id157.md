@@ -21,10 +21,10 @@ LEI H0 1.110, DE 15 DE DEZEMBRO DE 1954. Concede pensão à viúva • aos filho
 
 O Presidente da Assenbléia faz saber que o Poder Legisla tivo do Estado decreta e promulga a seguinte lei:
 
-**Art. 18** - Fica concedida a pensão nensal de 0) 2.000,00 ( dois mil cruzeiros) a d. Maria de louries Costa de Iuna Freire, viú va do ex-deputado Juão Lolis de lama Freire, e de 6) 3.000,00 (três mil cruzeiros) sos seus filhos João, Jorge, Ronaldo, Roberto, Sér - 21o, Alexandre e Fernanda, enquanto subsistir a menoridade déstes.
+**Art. 1º** - Fica concedida a pensão nensal de 0) 2.000,00 ( dois mil cruzeiros) a d. Maria de louries Costa de Iuna Freire, viú va do ex-deputado Juão Lolis de lama Freire, e de 6) 3.000,00 (três mil cruzeiros) sos seus filhos João, Jorge, Ronaldo, Roberto, Sér - 21o, Alexandre e Fernanda, enquanto subsistir a menoridade déstes.
 
 **Parágrafo único** - A beneficiária Fernanda somente perderá o direito à pensão prevista neste artigo se vier a contrair núpcias•
 
-**Art. 28** - O Governador do Estado abrirá, no corrente exercfeio, e crédito especial de l 25.000,00 (vinte e cinco mil cru zeiros), para atender à execução da presente le1.
+**Art. 2º** - O Governador do Estado abrirá, no corrente exercfeio, e crédito especial de l 25.000,00 (vinte e cinco mil cru zeiros), para atender à execução da presente le1.
 
-**Art. 38** - Esta Lei é considerada en vigor desde 18 de agosto de 1954, revogadas as disposições em contrário. ¡Assembléia Legislativa do Estado da Paraíba, 15 paco de Dezembro (Publicada no DIÁRIO DA PRESIDENTE ASSEMBIÉIA de 21-dezombro-1954). 10 SECRETÁRIO fundelo Portinho de ao 22 SECRETÁRIO
+**Art. 3º** - Esta Lei é considerada en vigor desde 18 de agosto de 1954, revogadas as disposições em contrário. ¡Assembléia Legislativa do Estado da Paraíba, 15 paco de Dezembro (Publicada no DIÁRIO DA PRESIDENTE ASSEMBIÉIA de 21-dezombro-1954). 10 SECRETÁRIO fundelo Portinho de ao 22 SECRETÁRIO

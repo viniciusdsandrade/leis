@@ -21,7 +21,7 @@ LEI N. 1.385, de 17 de dezembro de 19 55 Autoriza a concessão de um auxi 11o ao
 
 O Governador do Estado da Paralba: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 12** - Fica o Govêrno do Estado autorizado a conceder ao Centro Social "Padre Dehon", desta Capital, um au- x1l1o de $ 200.000,00 (duzentos mil cruzeiros), destinado ao prog seguimento das obras, para conclusão de sua séde.
+**Art. 1º** - Fica o Govêrno do Estado autorizado a conceder ao Centro Social "Padre Dehon", desta Capital, um au- x1l1o de $ 200.000,00 (duzentos mil cruzeiros), destinado ao prog seguimento das obras, para conclusão de sua séde.
 
 **Art. 2º** - Esta Lei entrará em vigor na data de sua publicação e terá a vigência de dois exercícios.
 

@@ -19,6 +19,6 @@ PODERADO NO LA /R /AA Fm. ESTADO DA PARAÍBA ASSEMBLÉIA LEGISLATIVA João Pesso
 
 o Presidente da Assembléia faz saber que o Poder Ia gislativo do Estado decreta e promulga a seguinte Lei:
 
-**Art. 18** - Fica concedida a d. Dersulina Salgado 8g ral, viúva do ex-oficial do Registro Civil, Jose Sobral da Silva s posentado, da cidade de Monteiro, a pensão mensal de 0) ¿¿000,00 ( dois mil cruzeiros).
+**Art. 1º** - Fica concedida a d. Dersulina Salgado 8g ral, viúva do ex-oficial do Registro Civil, Jose Sobral da Silva s posentado, da cidade de Monteiro, a pensão mensal de 0) ¿¿000,00 ( dois mil cruzeiros).
 
-**Art. 20** - Fica aberto o crédito especial de 0 ....• 12.000,00 (doze n11 cruzeiros) para ocorrer às despesas da presente Iei, no corrente exercício, a qual entrará en vigor en 18 de Julho próximo, revogadas as disposições em contrário. Paço da Assembléia Legislativa do Estado da Paraíba, 27 de Dezembro de 1957• Resis trancada de canal PRESIDENTE 18 SECHOTÁRIO Edusenin 20 SECRETARIO
+**Art. 2º** - Fica aberto o crédito especial de 0 ....• 12.000,00 (doze n11 cruzeiros) para ocorrer às despesas da presente Iei, no corrente exercício, a qual entrará en vigor en 18 de Julho próximo, revogadas as disposições em contrário. Paço da Assembléia Legislativa do Estado da Paraíba, 27 de Dezembro de 1957• Resis trancada de canal PRESIDENTE 18 SECHOTÁRIO Edusenin 20 SECRETARIO

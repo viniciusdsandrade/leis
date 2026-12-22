@@ -19,9 +19,9 @@ Delegada
 
 Lei n. 79 de 10 defevereirode 1972 Cria a Assessoria de Acompanhamento e Comunicação do Governo do Estado do Piauí (AGE), e dá outras providencias. D. O. n= 31. de 21.02.72 GOVERNADOR DO ESTADO DO PIAUI No uso de suas atribuições e com fundamento no Ato Institucional nº 8, de 02 de abril de 1969 e Resolução nº 108 de 22 de junho de 1971, faz promulgar a seguinte Lei-Delegada:
 
-**Art. 19** - Fica criada a Assessoria de Acompanhamento e Comunicação do Gover no do Estado do Piauí (AGE),órgão diretamente subordinado ao Chefe do Executivo.
+**Art. 1º** - Fica criada a Assessoria de Acompanhamento e Comunicação do Gover no do Estado do Piauí (AGE),órgão diretamente subordinado ao Chefe do Executivo.
 
-**Art. 29** - A Assessoria de Acompanhamento e Comunicação tém por finalidade assistir o Governador do Estado em todos os assuntos atinentes ao acompanhamento da execução administrativa e de comunicação social, competindo-lhe:
+**Art. 2º** - A Assessoria de Acompanhamento e Comunicação tém por finalidade assistir o Governador do Estado em todos os assuntos atinentes ao acompanhamento da execução administrativa e de comunicação social, competindo-lhe:
 
 I - manter o Chefe do Executivo informado sobre o andamento das realizaçõe governamentais;
 
@@ -33,7 +33,7 @@ IV - captar os anseios de comunidade, de modo a preservar sempre, na consta te a
 
 V - centralizar todos os assuntos referentes à divulgação governamental. DA ESTRUTURA BASICA
 
-**Art. 39** - A Assessoria de Acompanhamento e Comunicação tem a seguinte estr tura:
+**Art. 3º** - A Assessoria de Acompanhamento e Comunicação tem a seguinte estr tura:
 
 I - Coordenação
 

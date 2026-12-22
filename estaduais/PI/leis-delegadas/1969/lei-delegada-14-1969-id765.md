@@ -93,7 +93,7 @@ IV - plano de aplicação do aurílio ou subvenções sociais a ser receb do.
 
 **§ 20** - O paganento dos auxílios e subvenções socicis far-se-é após o jul gamento favorávol, pelos órgãos de fiscalização e contrôlo, das condições fav ráveis de funcionamento e o cumprimento des exigências do parágrafo anterior.
 
-**Art. 20** - a comrovação dos auxílios e subvenções sociais anteriormente recebidos, deverão ser encaminhados ao Pribunal de Contas do Estaão por inter nódio de Secretarie de Estado ou órgão diretanente subordinado ao Governador pela qual receberam o auxílio ou a subvenção social na forma estabelecida
+**Art. 2º** - a comrovação dos auxílios e subvenções sociais anteriormente recebidos, deverão ser encaminhados ao Pribunal de Contas do Estaão por inter nódio de Secretarie de Estado ou órgão diretanente subordinado ao Governador pela qual receberam o auxílio ou a subvenção social na forma estabelecida
 
 **Art. 38** - A lei organentária consignará, anualento, recursos nunca infe riores à proposta do Ezecutivo e suficientes para atender os auxílios e subve ções, obcáccido o critório de afinidade entre a atividade principal da Secret ria de Estado ou írção subordinodo diretamento ao Governador e a finalidade
 

@@ -51,7 +51,7 @@ c) as comarcas criadas pela presente Lei somente serão ing taladas se, além do
 
 **Art. 5º** - As comarcas são classificadas em 3 (três) en - trâncias, para efeito de investidura, promoção e vencimentos dos juízes.
 
-**Art. 60** - Ficam elevados à categoria de comarcas os muni- cínios seguintes: São Manede, São Bento, São Boa Ventura, Boqueirão, Prata, Mulun gu e Bayeux.
+**Art. 6º** - Ficam elevados à categoria de comarcas os muni- cínios seguintes: São Manede, São Bento, São Boa Ventura, Boqueirão, Prata, Mulun gu e Bayeux.
 
 **Art. 7º** - As Comarcas acima ficam classificadas na primei
 

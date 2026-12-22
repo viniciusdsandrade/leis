@@ -21,7 +21,7 @@ LEI N. 2.160 de 15 de Oututro de 1959 Dispõe sôbre redução do Imposto Territ
 
 O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 12** - É concedida redução de 50% (cinquenta por cento) do Imposto Territorial às propriedades de área superior a 20 (vinte) e inferior a 100 (cem) hectares, devidamente cadastradas no Serviço de Estatística da Produção, do Ministério da AGricultura, cujos proprietários provem o preenchimento simultâneo das seguintes condições:
+**Art. 1º** - É concedida redução de 50% (cinquenta por cento) do Imposto Territorial às propriedades de área superior a 20 (vinte) e inferior a 100 (cem) hectares, devidamente cadastradas no Serviço de Estatística da Produção, do Ministério da AGricultura, cujos proprietários provem o preenchimento simultâneo das seguintes condições:
 
 a) Serem sócios quites de cooperativa filiada à Caixa de Crédito Mobiliário;
 

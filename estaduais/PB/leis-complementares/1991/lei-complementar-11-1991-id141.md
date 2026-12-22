@@ -27,11 +27,11 @@ Art. lQ - A remuneração dos servidores públicos percebida, a qualquer título
 
 Parágrafo Onico - A remuneração que esteja sendo paga em desacordo com esta Lei será, a partir da data de sua publicação, reduzida para o limite ora estabelecido.
 
-Art. 2Q - Os valores dos níveis de vencimento, soldo e salário dos servidores públicos civis e militares dos três Poderes, se rão reajustados com periodicidade semestral a partir de lQ de janeiro de 1992, ou nas hipóteses dos §§ 20 e 30, do Art. 3Q, desta Lei.
+Art. 2º - Os valores dos níveis de vencimento, soldo e salário dos servidores públicos civis e militares dos três Poderes, se rão reajustados com periodicidade semestral a partir de lQ de janeiro de 1992, ou nas hipóteses dos §§ 20 e 30, do Art. 3Q, desta Lei.
 
 Parágrafo Onico - Os valores dos símbolos dos cargos comissionados ou funções gratificadas poderão ser reajustados na for ma deste Artigo.
 
-Art. 3Q - Os reajustes de que trata o artigo anterior, serão calculados com base na UNIDADE DE REFE~NCIA (URO) apurada nos seis meses anteriores ao da concessao.
+Art. 3º - Os reajustes de que trata o artigo anterior, serão calculados com base na UNIDADE DE REFE~NCIA (URO) apurada nos seis meses anteriores ao da concessao.
 
 CAE/nvs
 
@@ -51,17 +51,17 @@ CAE/nvs
 
 50 - As receitas correntes referidas nes- § te Artigo sao as diretamente arrecadadas, as transferências federais destinadas a despesas de pessoal, deduzidas as transferências constitucionais aos municípios.
 
-**Art. 40** - O disposto nesta Lei aplica-se igualmente à Administração Indireta e Fundacional.
+**Art. 4º** - O disposto nesta Lei aplica-se igualmente à Administração Indireta e Fundacional.
 
-**Art. 50** - Os vencimentos dos cargos do Poder Legislativo e do Poder Judiciário não poderão ser superiores aos pagos pelo Poder Executivo (Art. 37, XII, CF, e Art. 30, XVI da CE).
+**Art. 5º** - Os vencimentos dos cargos do Poder Legislativo e do Poder Judiciário não poderão ser superiores aos pagos pelo Poder Executivo (Art. 37, XII, CF, e Art. 30, XVI da CE).
 
 Parágrafo Onico - Enquanto não se estabelecer a paridade prevista no caput deste artigo, os vencimentos que estejam fixados a maior não serão majorados.
 
-**Art. 60** - Ficam revogados os arts. 9,10,11, 12, 13 e 14 da Lei no 5.189, de 07 de novembro de 1989; o Art. 22 da Lei no 5.391, de 22 de fevereiro de 1991, e demais dispo siçÕes em contrário.
+**Art. 6º** - Ficam revogados os arts. 9,10,11, 12, 13 e 14 da Lei no 5.189, de 07 de novembro de 1989; o Art. 22 da Lei no 5.391, de 22 de fevereiro de 1991, e demais dispo siçÕes em contrário.
 
 -3-
 
-**Art. 70** - Esta Lei entra em vigor na data de sua publicação.
+**Art. 7º** - Esta Lei entra em vigor na data de sua publicação.
 
 PALÃCIO DO GOVERNO DO ESTADO DA PARA!BA, em João Pessoa, 11 de setembro de 1991; 1030 da Proclamação da Re pública.
 

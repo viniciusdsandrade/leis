@@ -21,10 +21,10 @@ LEI N.º 3.533, , de 30 de abril de 19 68 Transforma cargo e da outras providên
 
 O GOVERNADOR DO ESTADO DA PARAIBA I Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 10** - f transfomado, quando vagar, em isolado de provinen to em comissão, o cargo de Consultor Jurídico, símbolo SJ-12, criado pelo Decre to-lei no 316, de 9 de maio de 1946, isolado de provinento efetivo.
+**Art. 1º** - f transfomado, quando vagar, em isolado de provinen to em comissão, o cargo de Consultor Jurídico, símbolo SJ-12, criado pelo Decre to-lei no 316, de 9 de maio de 1946, isolado de provinento efetivo.
 
-**Art. 20** - Ho impodinento do atual titular, o cargo ora trans - fomado podera ser provido em comissão.
+**Art. 2º** - Ho impodinento do atual titular, o cargo ora trans - fomado podera ser provido em comissão.
 
-**Art. 30** - Esta lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Covêrno do Ristado da Paraíba, en João Pessoa, 30 de abril de 1963; 800 da Proclamação da Pepública.
+**Art. 3º** - Esta lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Covêrno do Ristado da Paraíba, en João Pessoa, 30 de abril de 1963; 800 da Proclamação da Pepública.
 
 PUBLICADO NO D. ORCI DESTA DATA \_/ 12.68 & - :m = H7 Ref. em 18:5-68 e еp. em 15- 5- 68

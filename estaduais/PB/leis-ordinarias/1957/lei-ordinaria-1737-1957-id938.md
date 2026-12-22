@@ -23,8 +23,8 @@ LEI N. 1.737 de 3 de Congodo suxílio e dá ou tras providencias.
 
 O Governador do Estado da Paraba: Faço saber que o Poder Legislativo decreta e cu sancio no a soguinte Ici:
 
-**Art. 18** - É autorizado o Poder Executivo a conceder o auxílio de f) 94.115,00 (novento o quetro mil cento e quinze cruzeiros) à Associação dos Servidoros Públicos no Estedo da Paraíba, para atendor a desposos com a instelação de un Gobinete Dentário.
+**Art. 1º** - É autorizado o Poder Executivo a conceder o auxílio de f) 94.115,00 (novento o quetro mil cento e quinze cruzeiros) à Associação dos Servidoros Públicos no Estedo da Paraíba, para atendor a desposos com a instelação de un Gobinete Dentário.
 
-**Art. 28** - Fica, ainda, autorizado o Govêrno a abrir o crédito correspondente à importância a que se refere o artigo anto- rior.
+**Art. 2º** - Fica, ainda, autorizado o Govêrno a abrir o crédito correspondente à importância a que se refere o artigo anto- rior.
 
-**Art. 38** - Esta Lei entrará em vigor na dato de sua publicação, revogedes as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 3 de julho de 1957, 690 da Proclanação da República.
+**Art. 3º** - Esta Lei entrará em vigor na dato de sua publicação, revogedes as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 3 de julho de 1957, 690 da Proclanação da República.

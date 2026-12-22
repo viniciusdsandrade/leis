@@ -21,7 +21,7 @@ LEI N.1.356, de 29 de novembro Autoriza ao Governo do Estado da contras auxidenc
 
 O Governador do Estado da Paralba: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 12** - Fica o Govêrno do Estado autorizado a abrir o crédito de vinte e cinco mil cruzeiros $ ....... 25.000,00), como auxílio à excursão dos Tecnolandos de 1955, da Escola de Agronomia do Nordeste, de Arela, ao Estado de Amazonas•
+**Art. 1º** - Fica o Govêrno do Estado autorizado a abrir o crédito de vinte e cinco mil cruzeiros $ ....... 25.000,00), como auxílio à excursão dos Tecnolandos de 1955, da Escola de Agronomia do Nordeste, de Arela, ao Estado de Amazonas•
 
 **Art. 2°** - Revogam-se as disposições em con - trário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa 29 de novembro de 1955, 679 da Proclamação da República.
 

@@ -33,13 +33,13 @@ a) executar o levantamento dos estoques comercia- veis das utilidades referidas 
 
 b) fixar preços maximos da venda de mercadorias, no comercio em grosso e a varejo, en todo Estado.
 
-**Art. 69** - Toda pessoa. natural ou juridica, domici- llada no territorio do Estado, será obrigada a prestar á Comia- são, nos prasos que lhe forem marcados, as informações julgadas necessarias á execução do presente Decreto-Lei.
+**Art. 6º** - Toda pessoa. natural ou juridica, domici- llada no territorio do Estado, será obrigada a prestar á Comia- são, nos prasos que lhe forem marcados, as informações julgadas necessarias á execução do presente Decreto-Lei.
 
-**Art. 78** - As infrações ao disposto no artigo anterior,, ou ás decisões da Comissão de Abastecimento, serão passiveis de multa de 100$000 a 5:000$000, 1mposta pela Comissão. Paragrafo unico - Quando a infração se enquadrar mos dispositivos do Decreto-Lei 869, de 18 de Novembro de 1938, que define os crimes contra a economia popular, a Comissão denunciará o infratôr ao Tribunal de Segurança Nacional.
+**Art. 7º** - As infrações ao disposto no artigo anterior,, ou ás decisões da Comissão de Abastecimento, serão passiveis de multa de 100$000 a 5:000$000, 1mposta pela Comissão. Paragrafo unico - Quando a infração se enquadrar mos dispositivos do Decreto-Lei 869, de 18 de Novembro de 1938, que define os crimes contra a economia popular, a Comissão denunciará o infratôr ao Tribunal de Segurança Nacional.
 
 **Art. 8º** - A Comissão entrará a funcionar logo depois de constituida, devendo reunir, ordinariamente, uma vez por semana.
 
-**Art. 92** - A Prefeitura da Capital providenciará os meios para a sua instalação e funcionamento regular.
+**Art. 9º** - A Prefeitura da Capital providenciará os meios para a sua instalação e funcionamento regular.
 
 **Art. 10** - Será considerado serviço publico relevante o prestado pelos membros da Comissão de Abastecimento, salvo renuncia do posto sem motivo justificado a juizo do Governo do Estado.
 

@@ -21,6 +21,6 @@ O Governador do Estado da Paraíba, Faço saber que o Poder Legislativo decreta 
 
 **Art. 1°** - Fica concedida a subvenção anual de @$ 20.000,00 (vinte mil cruzeiros) ao Ginasio Nossa Senhora do Bom Consêlho, da Cidade de Princesa Isabel.
 
-**Art. 22** - Esta lei entrara em vigôr na data de sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 8 de fevereiro de 1951; 63º da Proclamação da Republica.
+**Art. 2º** - Esta lei entrara em vigôr na data de sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 8 de fevereiro de 1951; 63º da Proclamação da Republica.
 
 Publicada no DIÁRIO OFICIAL desta data. SECRETARIA DO GOVÊRNO, 10-Janetro-195- V SECRETÁRIO

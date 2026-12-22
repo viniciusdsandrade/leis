@@ -21,7 +21,7 @@ O GOVERNADOR DO ESTADO DA PARAÍBA:
 
 Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 10** Fica instituído no Calendário Oficial do Estado da Paraíba o Dia do Zootecnista, a ser comemorado no dia 13 de maio.
+**Art. 1º** Fica instituído no Calendário Oficial do Estado da Paraíba o Dia do Zootecnista, a ser comemorado no dia 13 de maio.
 
 **Art. 2°** Esta Lei entra em vigor na data de sua publicação.
 

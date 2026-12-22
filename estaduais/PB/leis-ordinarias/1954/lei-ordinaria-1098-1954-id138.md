@@ -23,6 +23,6 @@ O Governador do Estado da Paraíba; Faço saber que o Poder Legislativo decreta 
 
 **Art. 1°** - Coincidira com as eleições de Presi dente e Vice-Presidente da Republica, de Governador e Vice-Gover- nador do Estado, a data das eleições para Prefeito, Vice-Prefeito e Vereadores a realizarem-se no primeiro domingo de outubro de 1955.
 
-**Art. 22** - Esta Lei entrara em vigor na data de sua publicação, ficando revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 29 de novembro de 1954, 660 da Proclamação da Repu - blica.
+**Art. 2º** - Esta Lei entrara em vigor na data de sua publicação, ficando revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 29 de novembro de 1954, 660 da Proclamação da Repu - blica.
 
 Publicado no DIÁRIO OFICIAL desta data. GABINETE CIVIL DO GOVERNADOR, 3.12.1954 SECRETÁRIO DO GOVÊRNO

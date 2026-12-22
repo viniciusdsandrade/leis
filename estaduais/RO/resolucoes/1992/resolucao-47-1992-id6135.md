@@ -13,6 +13,8 @@ baixado_em: 2026-10-15
 ---
 # Resolução nº 47, de 11 de março de 1992
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 EST ADO DE RONDÓNIA ASSEMBLÉIA LEGISLATIVA
 
 Resolucão nQ 047
@@ -25,8 +27,8 @@ A Assembléia Legislativa do Estado de Rondõ nià, aptovou e eu promulgo a segu
 
 "Art. 2º - Instituir, nos Gabinetest como nfime ro mâx Lmo a lotação de 24 (vinte e que t ro l serv i.dç re s , sendo 18 (dei~ito) ocupantes do Cargo em Comissão e Assessoramento Pâtlâmêhta:t e 06 (seis) do quadro êfetivo da Assembléia Legis latlvàl ficando a sUa distribuição e designação a critério dos Sehhores Deputadost junto ao setor competente".
 
-Art. 2Q - Esta Resolução entra em vigor na da ta de ~ua aprovação, retroaglndo seus efeitos financeiros a partir de 1º de fevereiro de 1992.
+Art. 2º - Esta Resolução entra em vigor na da ta de ~ua aprovação, retroaglndo seus efeitos financeiros a partir de 1º de fevereiro de 1992.
 
-Art. 3Q - Revogam~se as disposições em contrá • r10,
+Art. 3º - Revogam~se as disposições em contrá • r10,
 
 Assembléia de março de 1992.

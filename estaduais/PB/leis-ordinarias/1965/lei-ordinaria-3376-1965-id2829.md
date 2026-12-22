@@ -27,7 +27,7 @@ O GOVERNADOR DO ESTADO DA PARAIBA I Faço saber que o Poder Legislativo decreta 
 
 **Art. 3°** - O Poder Executivo expedirá, dentro de trinta (30) dias, contados da vigência desta Lei, Decreto disciplinando a maté ria, sem prejuizo das instruções complementares baixadas pelos órgãos com petentes da Administração Pública Estadual.
 
-**Art. 49** - A presente Lei entrara em vigor em 1º
+**Art. 4º** - A presente Lei entrara em vigor em 1º
 
 59 : . ta
 

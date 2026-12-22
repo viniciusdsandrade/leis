@@ -21,8 +21,8 @@ LEI N. 1.333, de 16 de novorbro de 1955 Faculta, aos professores do en- cino pri
 
 O Governador do Estado da Paralba: Faço saber que o Foder Legislativo decreta e eu sanciono a seguinte Leis
 
-**Art. 18** - É facultada aos professores do ensino primário e secundário, aos inspetores técnicos e aos ori entadores educacionais, a aposentadoria aos vinte e oito (28) anos de serviço píblico, contados na forma da legislação vie- gente.
+**Art. 1º** - É facultada aos professores do ensino primário e secundário, aos inspetores técnicos e aos ori entadores educacionais, a aposentadoria aos vinte e oito (28) anos de serviço píblico, contados na forma da legislação vie- gente.
 
-**Art. 28** - A presente Lei entrará en vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em Jo ao Pessoa, 16 de novembro de 1955, 670 de Proclamação da Repú blica. Філес.
+**Art. 2º** - A presente Lei entrará en vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em Jo ao Pessoa, 16 de novembro de 1955, 670 de Proclamação da Repú blica. Філес.
 
 Publicado no DIÁRIO OFICIAL de 20 do corrente.

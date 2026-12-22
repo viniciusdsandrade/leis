@@ -21,8 +21,8 @@ LEI NO 1.440, DE 29 DE PEVEREIRO de 1956. Autoriza a concessão de subvençao.
 
 O Presidente da Assembléia fas saber que o Poder la - gislativo do Estado decreta • promulga a seguinte Leis
 
-**Art. 18** - Fica o Governo do Estado autorizado a conos- der una subvenção nensal de ($ 5,000,00 (cinco mil cruzeiros) se Amba latório "Desembargador Movaisi, e una outra, de igual importância,se Hospital Infantil "Walfrédo Guedes Pereira", desta Capital,
+**Art. 1º** - Fica o Governo do Estado autorizado a conos- der una subvenção nensal de ($ 5,000,00 (cinco mil cruzeiros) se Amba latório "Desembargador Movaisi, e una outra, de igual importância,se Hospital Infantil "Walfrédo Guedes Pereira", desta Capital,
 
-**Art. 28** - Para atender às despesas decorrentes desta Le1, no presente exercicio, fica o Poder Executivo autorizado a abrir o crédito especial necessário, até a lisportância de l) 50.000,00 (elg quenta mil cruzeiros).
+**Art. 2º** - Para atender às despesas decorrentes desta Le1, no presente exercicio, fica o Poder Executivo autorizado a abrir o crédito especial necessário, até a lisportância de l) 50.000,00 (elg quenta mil cruzeiros).
 
-**Art. 38** - Esta lei entrará en vigor na data de sua D blicação, revogadas as disposições en contrário. Paço de Assembléla Legislativa do Estado da Paralba • 29 de Fevereiro de 1956. Racia Perane el Casth PRESIDENTS Celunis Bernor bora leau 18 ESCHETÁRIO Nominando Dit Letonio u 28 SECRETÁRIO (TINTICADA TO DIARIO DO PODER LEGISIATIVO DE 3- ARCO-1956).
+**Art. 3º** - Esta lei entrará en vigor na data de sua D blicação, revogadas as disposições en contrário. Paço de Assembléla Legislativa do Estado da Paralba • 29 de Fevereiro de 1956. Racia Perane el Casth PRESIDENTS Celunis Bernor bora leau 18 ESCHETÁRIO Nominando Dit Letonio u 28 SECRETÁRIO (TINTICADA TO DIARIO DO PODER LEGISIATIVO DE 3- ARCO-1956).

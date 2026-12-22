@@ -23,7 +23,7 @@ O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e
 
 #### CAPÍTULO I DO GRUPO DIREÇÃO E ASSESSORAMENTO SUPERIORES
 
-**Art. 19** - o Grupo Direção e Assessoramento Superiores do Tribunal de Contas do Estado, designado pelo Codigo TC-DAS-100, compreende os cargos de provimento em comissão a que são inerentes atividades de planejamento, orientação, coordenação, comando e controle, no mais alto nível hierárquico, com vistas a formulação de planos, programas, normas e critérios a serem seguidos pelos demais níveis.
+**Art. 1º** - o Grupo Direção e Assessoramento Superiores do Tribunal de Contas do Estado, designado pelo Codigo TC-DAS-100, compreende os cargos de provimento em comissão a que são inerentes atividades de planejamento, orientação, coordenação, comando e controle, no mais alto nível hierárquico, com vistas a formulação de planos, programas, normas e critérios a serem seguidos pelos demais níveis.
 
 **Art. 29** - Os cargos integrantes do Grupo referido no artigo anterior, distribuir-se-ao na forma do disposto no art. 14, da Lei n° 3.900/77, em seis (06) ni veis de vencimentos, conforme o anexo I.
 

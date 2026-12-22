@@ -29,11 +29,11 @@ O GOVERNADOR DO ESTADO DA PARAÍBA:
 
 Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 10** As farmácias do Estado da Paraíba, que participam do Programa Farmácia Popular do Governo Federal, ficam obrigadas a afixar em lugar de boa visibilidade, nas suas dependências, a relação dos remédios contemplados pelo programa.
+**Art. 1º** As farmácias do Estado da Paraíba, que participam do Programa Farmácia Popular do Governo Federal, ficam obrigadas a afixar em lugar de boa visibilidade, nas suas dependências, a relação dos remédios contemplados pelo programa.
 
-**Art. 20** Esta Lei entra em vigor na data de sua publicação.
+**Art. 2º** Esta Lei entra em vigor na data de sua publicação.
 
-**Art. 30** Revogam-se as disposições em contrário.
+**Art. 3º** Revogam-se as disposições em contrário.
 
 PALÁCIO DO GOVERNO DO ESTADO DA
 

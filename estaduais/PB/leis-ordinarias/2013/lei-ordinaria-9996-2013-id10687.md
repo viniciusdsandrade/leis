@@ -23,7 +23,7 @@ Institui o Dia Estadual da Aquicultura e a Semana Estadual da Pesca.
 
 O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA DO ESTADO DA PARAÍBA Faz saber que a Assembleia Legislativa decreta, e eu, em razão da sanção tácita, nos termos do § 1° do Ali. 196 da Resolução n° 1.578/2012 (Regimento Interno) c/c o § 7° do 31i. 65, da Constituição Estadual, Promulgo a seguinte Lei:
 
-**Art. 10** Fica instituído o Dia Estadual da Aquicultura, no âmbito do Estado da Paraíba a ser comemorado anualmente no dia 29 de junho, e a Semana Estadual da Pesca a ser comemorada na semana que recai o dia 29 de junho.
+**Art. 1º** Fica instituído o Dia Estadual da Aquicultura, no âmbito do Estado da Paraíba a ser comemorado anualmente no dia 29 de junho, e a Semana Estadual da Pesca a ser comemorada na semana que recai o dia 29 de junho.
 
 **Art. 2** 0 O dia de que trata esta Lei passa a integrar o Calendário Oficial do Estado.
 

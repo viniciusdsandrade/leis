@@ -19,8 +19,8 @@ GOVÊRNO DA PARAIBA LEl N. 1.093, de 29 de novembro de 19 5L Autoriza a constru�
 
 O Governador do Estado da Paraíba,: Faço saber que o Poder Lerislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 12** - Fica o Poder Executivo autorizado a abrir um crédito especial até a importância de oitocentos mil cru zeiros (3 800.000,00), com vigência em dois exercícios, destinado a construção e instalação das Cadeias Publicas das cidades de Pedras de Fôgo e Uirauna, com dependências apropriadas ao funcionamento dos Comissariados de Polícia.
+**Art. 1º** - Fica o Poder Executivo autorizado a abrir um crédito especial até a importância de oitocentos mil cru zeiros (3 800.000,00), com vigência em dois exercícios, destinado a construção e instalação das Cadeias Publicas das cidades de Pedras de Fôgo e Uirauna, com dependências apropriadas ao funcionamento dos Comissariados de Polícia.
 
-**Art. 20** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em Jo ão Pessoa, ?9 de novembro de 1954, 668 da Proclamação da Repúbl1- ca• mite
+**Art. 2º** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em Jo ão Pessoa, ?9 de novembro de 1954, 668 da Proclamação da Repúbl1- ca• mite
 
 Publicado no DIÁRIO OFICIAL desta data GABINETE DO GOVERNADOR, 3.12.195g Ellm SECRETÁRIO DO GOVÊRNO

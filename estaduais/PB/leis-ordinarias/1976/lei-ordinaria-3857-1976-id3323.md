@@ -29,10 +29,10 @@ O GOVERNADOR DO ESTADO DA PARAIBA! Faço saber que o Poder Legislativo decreta e
 
 **Art. 4º** - Em garantia da operação autorizada por esta Lei, o Estado da Paraíba hipotecará os prédios a serem adquiridos ou construídos, além dos respectivos equipamentos instalações adquiridos.
 
-**Art. 50** - Para utilização dos recursos nas fina lidades previstas por esta Lei, fica o Poder Executivo autorizado a promover a abertura dos créditos adicionais que se tornarem necessários em favor da Secretaria da Educação e Cultura.
+**Art. 5º** - Para utilização dos recursos nas fina lidades previstas por esta Lei, fica o Poder Executivo autorizado a promover a abertura dos créditos adicionais que se tornarem necessários em favor da Secretaria da Educação e Cultura.
 
 - 2 -
 
-**Art. 69** - A administração estadual consignará nos orçamentos dos exercícios subsequentes, as dotações necessá - rias à cobertura das amortizações do principal e encargos da operação contratada.
+**Art. 6º** - A administração estadual consignará nos orçamentos dos exercícios subsequentes, as dotações necessá - rias à cobertura das amortizações do principal e encargos da operação contratada.
 
-**Art. 79** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Governo do Estado da Paraíba, em João Pessoa, 17 de setembro de 1976; 889 da Proclamação da República. \_ S
+**Art. 7º** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Governo do Estado da Paraíba, em João Pessoa, 17 de setembro de 1976; 889 da Proclamação da República. \_ S

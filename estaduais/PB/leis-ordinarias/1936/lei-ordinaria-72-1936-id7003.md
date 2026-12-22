@@ -17,6 +17,6 @@ baixado_em: 2026-10-13
 
 Lel n. 71, do 26 de norembro de 1936 Pimore, di 3i de dezembro do corrente anno, o prazo Puta papeito, sem muta, do imposto de Industria e Fro- †¡яь%«. A Assemblia registativa de listado decreta e eu sancciono a lei se.. guiite:
 
-**Art. 19** - Pica presado até 31 de dezembro do corrente anno, o prazo, para paganento sem multa, do Inposto de Industria e Profissão.
+**Art. 1º** - Pica presado até 31 de dezembro do corrente anno, o prazo, para paganento sem multa, do Inposto de Industria e Profissão.
 
 **Art. 2°** - Revogam\_se as disposições em contrario. em João Pessoa, 26 de novembro de 1936, Palacio da Redempção, 479 da Proclamação da Repablica. ARCEIRO DE FIGUEREDO ISTORO GOMES DA SILVA

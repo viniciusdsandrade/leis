@@ -25,7 +25,7 @@ O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta 
 
 Art. lQ - Os cargos de provimento em comissão e as funções gratificadas necessários ao funcionamento da Fundação "Ernani Sátyro" são os constantes dos Anexos I, II e III, a esta Lei.
 
-Art. 2Q - Revogadas as disposições em contrário, esta Lei entra em vigor na data de sua publicação.
+Art. 2º - Revogadas as disposições em contrário, esta Lei entra em vigor na data de sua publicação.
 
 PALÃCIO DO GOVERNO DO ESTADO DA PARA!BA, em João Pessoa, 15 de janeiro de 1991; 103Q da Proclamação da República.
 

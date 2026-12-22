@@ -25,7 +25,7 @@ O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e
 
 **Art. 1°** - Fica o Poder Executivo autorizado a instituir a Funda ção Espaço Cultural da Paraíba - FUNESC, que terã por finalidade promover, preservar e difundir a educação, a cultura e as artes, nas suas di ferentes formas de manifestação e expressão, de modo a contribuir para o desenvolvimento espiritual da população paraibana. de
 
-**Art. 29** - A Fundação, com sede e foro na cidade João Pessoa, Capital do Estado da Paraíba, terã patrimônio próprio, duração indeterminada, gozará de autonomia financeira e administrativa, e adquirirá personalidade jurídica a partir da inscrição dos seus atos constitutivos no Registro Civil das Pessoas Jurídicas. Parágrafo Unico - Nos atos constitutivos da Fundação, o Estado da Paraíba será representado pelo Secretário da Educação e Cultu ra.
+**Art. 2º** - A Fundação, com sede e foro na cidade João Pessoa, Capital do Estado da Paraíba, terã patrimônio próprio, duração indeterminada, gozará de autonomia financeira e administrativa, e adquirirá personalidade jurídica a partir da inscrição dos seus atos constitutivos no Registro Civil das Pessoas Jurídicas. Parágrafo Unico - Nos atos constitutivos da Fundação, o Estado da Paraíba será representado pelo Secretário da Educação e Cultu ra.
 
 **Art. 3º** - A estrutura e o funcionamento da FUNESC reger-se-ão por estatuto aprovado pelo Governador do Estado e normas complementares.
 
@@ -61,7 +61,7 @@ VIII - rendas de qualquer espécie, bem como direi tos autorais próprios ou que
 
 IX - rendimentos oriundos da prestação de servi ços ou outros que venha a auferir.
 
-**Art. 69** - Para os fins previstos nesta lei, a FUNESC poderá celebrar acordos convênios e contratos com entida des públicas e privadas.
+**Art. 6º** - Para os fins previstos nesta lei, a FUNESC poderá celebrar acordos convênios e contratos com entida des públicas e privadas.
 
 f1.3.
 

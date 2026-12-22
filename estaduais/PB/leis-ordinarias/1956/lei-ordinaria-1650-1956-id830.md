@@ -21,8 +21,8 @@ LEI N° 1.650, DE 27 DE DEZEMBRO DE 1956. Autoriza a con cessão de pensão.
 
 O Presidente da Assembléia faz saber que o Poder Legia lativo do Estado decreta e promulga a seguinte Lei:
 
-**Art. 10** - Fica o Govêrno do Estado autorizado a conceder a d. Ester Pires Lima, viúva do ex-fiscal de Trânsito João Ferreira hima, e aos seus quatro filhos menores, a pensão mensal de ... la 1.000,00 (hum m11 cruzeiros).
+**Art. 1º** - Fica o Govêrno do Estado autorizado a conceder a d. Ester Pires Lima, viúva do ex-fiscal de Trânsito João Ferreira hima, e aos seus quatro filhos menores, a pensão mensal de ... la 1.000,00 (hum m11 cruzeiros).
 
-**Art. 28** - O benefício de que trata o artigo anteriof y será assim distribuido: @ 400,00 (quatrocertos cruzeiros) para viúva e o restante para os quatro nenores, dividido en partes 1guala.
+**Art. 2º** - O benefício de que trata o artigo anteriof y será assim distribuido: @ 400,00 (quatrocertos cruzeiros) para viúva e o restante para os quatro nenores, dividido en partes 1guala.
 
-**Art. 38** - Esta lei entrará en vigor a partir de 18 de Janciro de 1957, revogadas as disposições en contrário. Paço da Assembléia Legislativa do Estado da Paraíba,?7 de Dezembro de 1956. Asin tinano de Por th PRESIDENTE exus 3ura tota con 1A SECRETARI 28 SECRETARIO PUBLICADA NO DIARIO DO PODER LEGISLATIVO DE 1-JANEIRO-1957.
+**Art. 3º** - Esta lei entrará en vigor a partir de 18 de Janciro de 1957, revogadas as disposições en contrário. Paço da Assembléia Legislativa do Estado da Paraíba,?7 de Dezembro de 1956. Asin tinano de Por th PRESIDENTE exus 3ura tota con 1A SECRETARI 28 SECRETARIO PUBLICADA NO DIARIO DO PODER LEGISLATIVO DE 1-JANEIRO-1957.
