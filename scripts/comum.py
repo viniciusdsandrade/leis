@@ -30,6 +30,8 @@ import tabelas_word
 import caracteres_invisiveis
 import colunas_pdf
 import hifen_de_linha
+import letras_espacadas
+import tabela_trocada
 import uso_privado
 import windows1252
 
@@ -1852,6 +1854,14 @@ def html_do_docx_ou_rtf(src):
     return por_planilhas(html, tabelas) if tabelas and not motivo else (html, motivo)
 
 
+def com_os_espacos_certos(texto, pdf):
+    """O texto do `pdftotext -layout` com os espaços da leitura crua nas linhas em que ele separou as letras das palavras."""
+    if not letras_espacadas.ha(texto):
+        return texto
+    r = subprocess.run(["pdftotext", "-q", "-raw", "-enc", "UTF-8", pdf, "-"], capture_output=True, timeout=300)
+    return letras_espacadas.corrigir(texto, r.stdout.decode("utf-8", "replace"))
+
+
 def extrair_texto(bruto, url="", content_type=""):
     """Retorna (html, texto): PDF -> pdftotext; imagem -> OCR; DOC/DOCX/ODT/RTF -> textutil; HTML direto.
 
@@ -1875,8 +1885,8 @@ def extrair_texto(bruto, url="", content_type=""):
                     em_colunas, quantas = colunas_pdf.texto(pdf)
                 except (subprocess.SubprocessError, AttributeError):  # o pdftotext falha na página, ou não dá as posições
                     quantas = 0
-                texto = em_colunas if quantas else texto
-        return None, caracteres_invisiveis.do_pdf(texto)
+                texto = com_os_espacos_certos(em_colunas if quantas else texto, pdf)
+        return None, tabela_trocada.ler(caracteres_invisiveis.do_pdf(texto))
     if ext in (".doc", ".docx", ".odt", ".rtf") or bruto[:2] == b"PK" or bruto[:5] == b"{\\rtf" or bruto.startswith(b"\xd0\xcf\x11\xe0\xa1\xb1\x1a\xe1"):
         with tempfile.TemporaryDirectory() as tmp:
             src = os.path.join(tmp, "a" + (".doc" if bruto.startswith(b"\xd0\xcf\x11\xe0") else ext or ".doc"))
@@ -2441,7 +2451,7 @@ def texto_pdf_sem_carimbo_1doc(pdf):
     texto = "\f".join(textos)
     if CARIMBO_1DOC.search(texto):
         return None, "sobrou parte do carimbo de assinatura 1Doc no texto; conferir o recorte da margem"
-    return texto, None
+    return tabela_trocada.ler(com_os_espacos_certos(texto, pdf)), None
 
 
 # PDF sem camada de texto com o carimbo 1Doc: em João Pessoa, o ato sai do 1Doc impresso pelo "Microsoft: Print To

@@ -31,6 +31,12 @@ class GranularidadeSAPLTest(unittest.TestCase):
         r = alertas_multiplos_atos(s, 'Lei', '1265')
         self.assertEqual([tuple(x['epigrafe_diversa']) for x in r], [('DECRETO', '65')])
 
+    def test_epigrafe_do_modelo_de_natal_com_zeros_e_dois_pontos(self):
+        # Natal, norma 6412: a ficha diz Lei 4.489, e o texto, 04490/93
+        s = "LEI ORDINÁRIA N.: 04490/93 Autor: CHEFE DO EXECUTIVO MUNICIPAL Data: 14/10/1993 Ementa:\n\nAutoriza conceder em aforamento terreno."
+        self.assertEqual(alertas_multiplos_atos(s, "LEI ORDINÁRIA", "4490"), [])
+        self.assertEqual([x["epigrafe_diversa"][1] for x in alertas_multiplos_atos(s, "LEI ORDINÁRIA", "4489")], ["4490"])
+
     def test_epigrafe_antiga_sem_data_dos_livros_de_campinas(self):
         s = ('LEI N. 287 ( Declara de utilidade publica os predios ns. 77, 79)\n\n**Art. 1.°** — São considerados.\n\n'
              'LEI N. 288 ( Considera feriados os dias 8 e 9 de Setembro)\n\n**Art. 1.°** - Ficam considerados feriados.\n\n'

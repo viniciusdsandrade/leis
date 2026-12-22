@@ -1,0 +1,1327 @@
+{
+ "_sobre": "Fichas de SAPL municipal com número, data ou anexo errado, conferidas uma a uma no texto anexado, na sequência dos números e nas leis que citam a norma. `retida` deixa a norma fora da coleta, com o motivo; `numero`, `data` e `ementa` trocam o que a ficha traz, e o motivo vai para o cabeçalho em `observacao_numero` e `observacao_data`; `recorte` separa o ato num anexo com outros atos, e `nota_do_texto` diz isso em versao_texto; `epigrafes_conferidas` são números de outras normas que o anexo traz sem ser outro ato. A decisão só vale para o anexo com o `sha256_fonte`: se a fonte trocar o arquivo, o coletor retém a norma até nova conferência.",
+ "sapl.natal.rn.leg.br": {
+  "4": {
+   "sha256_fonte": "d5d979a05d4a1a1eec6530b87197d276f8d89a2d99c6687ca79340ee454f5104",
+   "ementa": "Altera a redação do art. 1º da Lei Municipal nº 6.671, de 15 de maio de 2017, e dá outras providências."
+  },
+  "5": {
+   "sha256_fonte": "e1514d9aa38e484b9716f6a257be347e15fdc6b1f22688b999075c28f07bd065",
+   "epigrafes_conferidas": [
+    "6761"
+   ],
+   "observacao_numero": "A epígrafe do anexo traz 6.761, número de outra lei (05/01/2018); a ficha, a ementa e a sequência confirmam este."
+  },
+  "8": {
+   "sha256_fonte": "4e4de4823f3ae5ed49bd639c8da6871bf363e9b549d1a2bb14d6d081401ba4d9",
+   "epigrafes_conferidas": [
+    "6764"
+   ],
+   "observacao_numero": "A epígrafe do anexo traz 6.764, número de outra lei (05/01/2018); a ficha, a ementa e a sequência confirmam este."
+  },
+  "9": {
+   "sha256_fonte": "176157bb77c3ee3624fa6d23da0e848bc51e614cc602b6cbac42c0c1946c2202",
+   "data": "2018-01-05",
+   "observacao_data": "Data da epígrafe no texto integral; a ficha do SAPL traz 09/01/2018."
+  },
+  "10": {
+   "sha256_fonte": "f12331a96205400ac845452185be959a57bcd4d9537b647522789472feda520a",
+   "data": "2018-01-05",
+   "observacao_data": "Data da epígrafe no texto integral; a ficha do SAPL traz 09/01/2018."
+  },
+  "11": {
+   "sha256_fonte": "120a3d270d760d33eaad3186a0bf0c47dc104e66108ff4086594d1e06cefedba",
+   "data": "2018-01-05",
+   "observacao_data": "Data da epígrafe no texto integral; a ficha do SAPL traz 09/01/2018."
+  },
+  "12": {
+   "sha256_fonte": "a205e46b83af0b525d6b71053cf86d5c0944412e2072d2eead523dc78fd8ce61",
+   "data": "2018-01-05",
+   "observacao_data": "Data da epígrafe no texto integral; a ficha do SAPL traz 09/01/2018."
+  },
+  "13": {
+   "sha256_fonte": "49de2d3b9c28a681cba9265ea4e10d6da0876426473b607215c2d39bb237d442",
+   "data": "2018-01-05",
+   "observacao_data": "Data da epígrafe no texto integral; a ficha do SAPL traz 12/01/2018."
+  },
+  "14": {
+   "sha256_fonte": "0054d7da942091d973ef104f37a0d1c3e395090f460dc8524d96abca272959dd",
+   "data": "2018-01-05",
+   "observacao_data": "Data da epígrafe no texto integral; a ficha do SAPL traz 12/01/2018."
+  },
+  "20": {
+   "sha256_fonte": "1550e0a08c81b951a3dba833a571ef412b3b3205180e3496e0407457d609694d",
+   "data": "2018-01-12",
+   "observacao_data": "Data da epígrafe no texto integral; a ficha do SAPL traz 09/03/2018."
+  },
+  "21": {
+   "sha256_fonte": "a19a2e39b0e0bb10a9a6289d7586b3d925c08519e45977100b0d2323f5e82931",
+   "data": "2018-03-09",
+   "observacao_data": "Data da epígrafe no texto integral; a ficha do SAPL traz 14/03/2018."
+  },
+  "26": {
+   "sha256_fonte": "db70125570a86fd1cab97bdb28d266850627a108081c6e0f0b1b9f9fe4af66cf",
+   "data": "2018-03-19",
+   "observacao_data": "Data da epígrafe no texto integral; a ficha do SAPL traz 20/03/2018."
+  },
+  "27": {
+   "sha256_fonte": "60ee9f237ec9f5228452af061bab515a50141c767575242efd17563ad84d210b",
+   "data": "2018-03-20",
+   "observacao_data": "Data da epígrafe no texto integral; a ficha do SAPL traz 23/03/2018."
+  },
+  "32": {
+   "sha256_fonte": "a85e0d71f8b2d86a76064e45cf4088d0792a80e8cfcb8578504f959c08ac7dc1",
+   "data": "2018-04-06",
+   "observacao_data": "Data da epígrafe no texto integral; a ficha do SAPL traz 07/04/2018."
+  },
+  "37": {
+   "sha256_fonte": "180975ca30bd3ff7c09f7017b62e9edced7ec3af4ced2f1f1b9155b68d937a63",
+   "data": "2018-04-13",
+   "observacao_data": "Data da epígrafe no texto integral; a ficha do SAPL traz 04/04/2018."
+  },
+  "39": {
+   "sha256_fonte": "c43abc855fea0f75792efa5d7d0ce08e03adc42d81653eea80d307b9a20c21d4",
+   "data": "2018-04-25",
+   "observacao_data": "Data da epígrafe no texto integral; a ficha do SAPL traz 20/04/2018."
+  },
+  "55": {
+   "sha256_fonte": "7f4358085182e2e75efd47acfa0429b52a8d84d54a2ee2f748c89c67a31be72e",
+   "data": "2018-05-17",
+   "observacao_data": "Data da epígrafe no texto integral; a ficha do SAPL traz 25/05/2018."
+  },
+  "67": {
+   "sha256_fonte": "41db68d6b45a51878fcd3fb78b753994467fd1a70c6a77878c96bd4ad6008fd1",
+   "data": "2018-06-21",
+   "observacao_data": "Data da epígrafe no texto integral; a ficha do SAPL traz 25/06/2018."
+  },
+  "83": {
+   "sha256_fonte": "903ef34b8c894e7381a71bafc410648baea8730e28b2a752c6d36ddefd2f303b",
+   "data": "2018-07-10",
+   "observacao_data": "Data da epígrafe no texto integral; a ficha do SAPL traz 13/07/2018."
+  },
+  "89": {
+   "sha256_fonte": "81a7fcf8211a92c07717cff0379132d6375d2d9adc2c5d64e3fabd7eae2990a5",
+   "data": "2018-07-19",
+   "observacao_data": "Data da epígrafe no texto integral; a ficha do SAPL traz 23/07/2018."
+  },
+  "91": {
+   "sha256_fonte": "ba6dac8f8d774796dfdba516b92be55a3c8da20a0f223584d91640bcfd345d91",
+   "data": "2018-07-19",
+   "observacao_data": "Data da epígrafe no texto integral; a ficha do SAPL traz 23/07/2018."
+  },
+  "102": {
+   "sha256_fonte": "ac1a0c445a43e829f740856efdb468aec951f207d809205b16b6562c2b94fcdc",
+   "data": "2018-09-11",
+   "observacao_data": "Data da epígrafe no texto integral; a ficha do SAPL traz 12/09/2018."
+  },
+  "110": {
+   "sha256_fonte": "24fad54be4aa65ea363e80609050d3bb04d84af747aef56bb865e46c9c53bb85",
+   "data": "2018-10-08",
+   "observacao_data": "Data da epígrafe no texto integral; a ficha do SAPL traz 05/10/2018."
+  },
+  "114": {
+   "sha256_fonte": "7fc709be39c9d3f35baa6b7deef03480025c9a1479cbe780e3a720c12d3ddcef",
+   "data": "2018-11-19",
+   "observacao_data": "Data da epígrafe no texto integral; a ficha do SAPL traz 12/11/2018."
+  },
+  "122": {
+   "sha256_fonte": "83705411204b032b0819e842a77be5f9ed05d7dd5065690ae630a73e4edb32ca",
+   "epigrafes_conferidas": [
+    "6889"
+   ],
+   "observacao_numero": "A epígrafe do anexo traz 6.889, número de outra lei (25/04/2019); a ficha, a ementa e a sequência confirmam este."
+  },
+  "125": {
+   "sha256_fonte": "526ae24c98af90a465534bf6d5ca1cbbd404a3167ae298285077813ecf055c17",
+   "data": "2019-01-08",
+   "observacao_data": "Data da epígrafe no texto integral; a ficha do SAPL traz 09/01/2019."
+  },
+  "128": {
+   "sha256_fonte": "4941722148746826f79c1279ff67e47bd32ea9406234a943be2735bb2b39ab72",
+   "data": "2017-05-15",
+   "observacao_data": "Data da epígrafe no texto integral; a ficha do SAPL traz 19/04/2017."
+  },
+  "139": {
+   "sha256_fonte": "6d5eb5bd8dd55e9baf1509c20ed692493b7e8f4ecad68cdbb693c90d09b27141",
+   "epigrafes_conferidas": [
+    "6751"
+   ],
+   "observacao_numero": "A epígrafe do anexo traz 6.751, número de outra lei (22/12/2017); a ficha, a ementa e a sequência confirmam este.",
+   "data": "2017-12-22",
+   "observacao_data": "Data da epígrafe no texto integral; a ficha do SAPL traz 21/12/2017."
+  },
+  "141": {
+   "sha256_fonte": "588af5b347f113e804467cc16572268584c58e2c0d2e85d2f269d491255f2cde",
+   "ementa": "Obriga os estabelecimentos públicos e privados no Município do Natal a inserir nas placas de atendimento prioritário o símbolo mundial do autismo, e dá outras providências."
+  },
+  "142": {
+   "sha256_fonte": "9049a1624d08c7f87f35044e89f9749e147539bb41410823acfe4415388fa179",
+   "data": "2017-12-20",
+   "observacao_data": "Data da epígrafe no texto integral; a ficha do SAPL traz 19/12/2017."
+  },
+  "159": {
+   "sha256_fonte": "37e120aa41802eb9d7a9ca947effb251b1d89423560acf89422890ba88206c91",
+   "data": "2017-10-02",
+   "observacao_data": "Data da epígrafe no texto integral; a ficha do SAPL traz 01/10/2017."
+  },
+  "169": {
+   "sha256_fonte": "709635ba4db1ffc6cf2e324d546b60f68b3502960d0477c94deb68052ca63126",
+   "data": "2017-09-11",
+   "observacao_data": "Data da epígrafe no texto integral; a ficha do SAPL traz 08/09/2017."
+  },
+  "176": {
+   "sha256_fonte": "0c91fb61bed3f8f0d7936f59ffa9215aad2d48089a3d71360f336b54d7f8a32b",
+   "data": "2017-08-31",
+   "observacao_data": "Data da epígrafe no texto integral; a ficha do SAPL traz 01/09/2017."
+  },
+  "178": {
+   "sha256_fonte": "073a22741a9d8d969ce14dd389b9bdc728fabae1fe60ea3ca1110d15ea72c9bf",
+   "data": "2017-09-01",
+   "observacao_data": "Data da epígrafe no texto integral; a ficha do SAPL traz 31/08/2017."
+  },
+  "186": {
+   "sha256_fonte": "82e4f41979c9d019e32eec7450748ff7bcffa91aeab754504f7d867ed2e4f7c0",
+   "numero": "6704",
+   "observacao_numero": "Número da epígrafe e do nome do arquivo no SAPL; a ficha traz 6758. A Lei 6.758 é de 2018, e a 6.704 cabe na sequência (6.703, também de 01/08/2017, e 6.705, de 16/08/2017)."
+  },
+  "189": {
+   "sha256_fonte": "34a2714e8b8a9de31a4b95bfba75e7eb92d49edf60205fd02197bc2a520f76fa",
+   "data": "2017-08-04",
+   "observacao_data": "Data da epígrafe no texto integral; a ficha do SAPL traz 31/07/2017."
+  },
+  "197": {
+   "sha256_fonte": "28813340b51883ddd22d8c62e95c010173d7e46dbeaf02b95682282ef252799f",
+   "data": "2017-07-04",
+   "observacao_data": "Data da epígrafe no texto integral; a ficha do SAPL traz 03/07/2017."
+  },
+  "201": {
+   "sha256_fonte": "155738d1418298ab379b57b0f290ae32b09e52101ae0cea5256e8d8815662813",
+   "observacao_data": "Data da ficha, que cabe na sequência das leis vizinhas; a epígrafe do texto traz 03/06/2017, e a publicação é de 03/07/2017."
+  },
+  "209": {
+   "sha256_fonte": "3911910236d20033aad5d1d1b6e8d36130bbaf2c72d7cc305cf69a4257dad298",
+   "data": "2017-06-02",
+   "observacao_data": "Data da epígrafe no texto integral; a ficha do SAPL traz 05/06/2017."
+  },
+  "271": {
+   "sha256_fonte": "88a07e8557afe529d64c7d828c946b9b76b24a43087594b86e6ea7603ed77ab6",
+   "data": "2019-04-08",
+   "observacao_data": "Data da epígrafe no texto integral; a ficha do SAPL traz 16/04/2019."
+  },
+  "357": {
+   "sha256_fonte": "57c99fd670868a143a970517622277c05da084b123f0904d9fb7fddf6167b6dc",
+   "data": "2019-07-15",
+   "observacao_data": "Data da epígrafe no texto integral; a ficha do SAPL traz 15/06/2019."
+  },
+  "453": {
+   "sha256_fonte": "324c2d4347902791ee4189e7c303e0dfa1a981475714b5b8b48dd0665abefae4",
+   "numero": "6989",
+   "epigrafes_conferidas": [
+    "9989"
+   ],
+   "observacao_numero": "A ficha e o anexo trazem 9.989; as leis do Município ainda não passaram de 8.300 em 2026, e a 6.989, que não tem ficha, cabe na sequência (6.990, da mesma data e publicada no mesmo dia)."
+  },
+  "505": {
+   "sha256_fonte": "145a38a5d8b40768185a368ce052401fe398b9ece347f947b41672501455dc9e",
+   "ementa": "Dispõe sobre a proibição do acendimento de fogueiras durante o período dos festejos juninos do ano de 2020."
+  },
+  "567": {
+   "sha256_fonte": "0a1eefb77c2aef7e9ceb346cadf022a1ce953e64bea0379b3476f6988dcccc94",
+   "observacao_data": "Data da ficha, que cabe na sequência das leis vizinhas; a epígrafe do texto traz 19/12/2020, depois da publicação, de 21/10/2020."
+  },
+  "572": {
+   "sha256_fonte": "126a0e2d8cce25854058a3819a20d1da0f46fd995a0dfe7482d8e841e3024c7d",
+   "observacao_data": "Data da ficha, que cabe na sequência das leis vizinhas; a epígrafe do texto traz 26/12/2020, depois da publicação, de 04/11/2020."
+  },
+  "616": {
+   "sha256_fonte": "9de2f49d5f25228f487a430a45106a4380867b550de5b6286fddbd60201f19b7",
+   "epigrafes_conferidas": [
+    "7111"
+   ],
+   "observacao_numero": "A epígrafe do anexo traz 7.111, número de outra lei (15/12/2022); a ficha, a ementa e a sequência confirmam este."
+  },
+  "655": {
+   "sha256_fonte": "9abf8cf08cd5f5207f499b9dbb6e70d528b44a3fd6ce7902af28b79f3986291a",
+   "recorte": {
+    "de": "LEI N.º 6.973 DE 14 DE NOVEMBRO DE 2019",
+    "ate": "PORTARIA Nº. 3670/2019-A.P., DE 12 DE NOVEMBRO DE 2019."
+   },
+   "nota_do_texto": "texto recortado da página do Diário Oficial do Município de 18/11/2019 anexada no SAPL; o mapa do Anexo II e o quadro do Anexo IV só se leem na página, em fonte_texto",
+   "data": "2019-11-14",
+   "observacao_data": "Data da epígrafe no texto integral; a ficha do SAPL traz 14/02/2021."
+  },
+  "715": {
+   "sha256_fonte": "6ffb3f91e688c8aa7572ec1891c76a6909317da5d82fab81b5ce555ca5eda5ef",
+   "retida": "o anexo é o de outra lei, que reconhece como essencial a atividade de restaurantes, bares e similares"
+  },
+  "830": {
+   "sha256_fonte": "02d0b4ea3e7336bb501211b44795ed11219ed6ce10ca92c53dc89ffb1ec97ed8",
+   "retida": "o anexo é o de outra lei, que institui a Política Municipal de Prevenção ao Abandono e Evasão Escolar"
+  },
+  "906": {
+   "sha256_fonte": "261f1e7a707d34c22266ce972f22e40fa46003a401ddde6387d782c8bae2a493",
+   "retida": "o anexo é o da Lei 7.312/2022 (norma 936 do SAPL)"
+  },
+  "918": {
+   "sha256_fonte": "85e648fa9c5da176047b79bfe2695919900f37b1754c900afb1694dc51fabce9",
+   "retida": "o anexo é o de outra lei, que declara patrimônio cultural a festividade de Nossa Senhora da Apresentação"
+  },
+  "1024": {
+   "sha256_fonte": "e2d159f3497338eb49b3799e88ef686b28dadb76c214ce22703d1ddef1aa8aa1",
+   "retida": "o anexo é o da Lei 7.317/2022 (norma 972 do SAPL)"
+  },
+  "1060": {
+   "sha256_fonte": "085876630e15d03268d090f9490a787e79f3c596d1c0ebe295e83921689d0e58",
+   "data": "2022-08-15",
+   "observacao_data": "Data da epígrafe no texto integral; a ficha do SAPL traz 23/08/2022."
+  },
+  "1063": {
+   "sha256_fonte": "a3329544c7cf43e90b73e99ccfd2b3ea0fef9784736e354f25c97f40374d9e3a",
+   "retida": "a ficha repete a Lei 7.389/2022 (norma 1080 do SAPL)"
+  },
+  "1064": {
+   "sha256_fonte": "990f6244aea61b5a0baa589c9c53ab1e6a891f8f922170723e925f021ecc6d03",
+   "retida": "a ficha repete a Lei 7.380/2022 (norma 1076 do SAPL), com o número errado"
+  },
+  "1066": {
+   "sha256_fonte": "5a50eb254c0e2ec7ea68c021b30c5cc78d713de3c65b7bf4fd902c78a966124d",
+   "ementa": "Reconhece de Utilidade Pública Municipal a Associação Norteriograndense de Food Trucks e Food Trailers - ANFOT, e dá outras providências."
+  },
+  "1067": {
+   "sha256_fonte": "771695ec2a28f8a9718b9e878e8f763e71b39bb4b5fba5c959a63974d18b771b",
+   "retida": "a ficha repete a Lei 7.386/2022 (norma 1057 do SAPL), com o número errado"
+  },
+  "1100": {
+   "sha256_fonte": "7d49f1f1c7ba900a40e3ea56b50d8afe3bfd854561b6232fc6518ff6087d1718",
+   "data": "2021-07-10",
+   "observacao_data": "Data da ficha, que a fonte não confirma: a ficha traz o ano 2022 e a publicação em 14/03/2022, e as Leis 7.199 e 7.201 são de 02 e 15/09/2021."
+  },
+  "1180": {
+   "sha256_fonte": "78ab10632b86b779fe3fe740321d9ea0def57ed72569824d0f5800accf08e26f",
+   "epigrafes_conferidas": [
+    "7448"
+   ],
+   "observacao_numero": "Número da ficha; o anexo, que é o arquivo do projeto, traz 7.448. Os anexos das leis de 15/12/2022 repetem os números 7.443 e 7.447, e as fichas seguem a sequência de 7.440 a 7.453."
+  },
+  "1181": {
+   "sha256_fonte": "4ac3e3fb1d55b4cf1c87b4bbeb6b28d6cbc623ff3e67260990aed4c4545c378f",
+   "epigrafes_conferidas": [
+    "7443"
+   ],
+   "observacao_numero": "Número da ficha; o anexo, que é o arquivo do projeto, traz 7.443. Os anexos das leis de 15/12/2022 repetem os números 7.443 e 7.447, e as fichas seguem a sequência de 7.440 a 7.453."
+  },
+  "1185": {
+   "sha256_fonte": "f3e25888b9050a1349160768af5a346dd70f95299f5ec1ffb2b93167a8fbc2b8",
+   "epigrafes_conferidas": [
+    "7444"
+   ],
+   "observacao_numero": "Número da ficha; o anexo, que é o arquivo do projeto, traz 7.444. Os anexos das leis de 15/12/2022 repetem os números 7.443 e 7.447, e as fichas seguem a sequência de 7.440 a 7.453."
+  },
+  "1187": {
+   "sha256_fonte": "c8f40375d5c115eb3d9926003b5c973b2a0a83c67b661d0f1859a1e1f3d7f42f",
+   "epigrafes_conferidas": [
+    "7447"
+   ],
+   "observacao_numero": "Número da ficha; o anexo, que é o arquivo do projeto, traz 7.447. Os anexos das leis de 15/12/2022 repetem os números 7.443 e 7.447, e as fichas seguem a sequência de 7.440 a 7.453."
+  },
+  "1189": {
+   "sha256_fonte": "07bd07f30f12fde74cb5878c0445d97b2d192eb1b2794b82ef04f817d9203272",
+   "retida": "número incerto: a ficha traz 7.111/2020, que é o de outra lei (norma 604), e o anexo, 7.445, que a ficha da norma 1185 dá a outra"
+  },
+  "1190": {
+   "sha256_fonte": "b51ca455531cbfdd6fd5e57bf45c58f3c54200495021c6673a2dc2e8f6184f78",
+   "epigrafes_conferidas": [
+    "7439"
+   ],
+   "observacao_numero": "Número da ficha; o anexo, que é o arquivo do projeto, traz 7.439. Os anexos das leis de 15/12/2022 repetem os números 7.443 e 7.447, e as fichas seguem a sequência de 7.440 a 7.453."
+  },
+  "1222": {
+   "sha256_fonte": "3ac4ab60b93b371c3353ff969c0dd9fe0ecb99a303e4ef1093d4e1fd2025eae2",
+   "retida": "a ficha repete a Lei 7.001/2020 (norma 467 do SAPL)"
+  },
+  "1223": {
+   "sha256_fonte": "8c744c56ec60f30e8e6ec44eaca9b95ef3d3bc672b544020bb3e3ba5ecdde3c6",
+   "retida": "a ficha repete a Lei 6.999/2020 (norma 466 do SAPL)"
+  },
+  "1240": {
+   "sha256_fonte": "726994e10f3e2321e9903e801619fbc9f42cba98fa53776e34d5d50b37ed6cf1",
+   "retida": "o anexo é o da Lei 7.314/2022 (norma 940 do SAPL)"
+  },
+  "1581": {
+   "sha256_fonte": "5349b4d72a7dee0a998ed30e7dc575b5bb83e875ffdc7d9a93ee02a2ee531880",
+   "ementa": "Institui o “Dia Giovani Gabriel de combate ao racismo e genocídio contra as crianças e adolescentes negros” a ser realizado no dia 02 de junho."
+  },
+  "1749": {
+   "sha256_fonte": "4246e01f88cd069ce808e5596fa0adcd29657649fe9be65daacb35b8f675efd4",
+   "data": "2024-05-16",
+   "observacao_data": "Data da epígrafe no texto integral; a ficha do SAPL traz 27/05/2024."
+  },
+  "1767": {
+   "sha256_fonte": "fd4f9bda0a6563360cc947dc2128af287d53e9fa38f0e95c2817685c08f883b3",
+   "data": "2024-05-27",
+   "observacao_data": "Data da epígrafe no texto integral; a ficha do SAPL traz 29/05/2024."
+  },
+  "2862": {
+   "sha256_fonte": "3b3530c9a22c037a250f3efc69ffa254c274eca797176d24f6af1b21ba858ecf",
+   "data": "1961-12-29",
+   "observacao_data": "Data do fecho no texto integral, que cabe na sequência das leis vizinhas; a ficha do SAPL traz 28/12/1961."
+  },
+  "2863": {
+   "sha256_fonte": "f2bdb4d6abbe0c25c7d11002d7cd486a098e805c6c18aade2ff32622e2d4ba32",
+   "data": "1961-12-29",
+   "observacao_data": "Data do fecho no texto integral, que cabe na sequência das leis vizinhas; a ficha do SAPL traz 28/12/1961."
+  },
+  "2868": {
+   "sha256_fonte": "7808a254e781551e4a439b7def306a13802ee4a381b68341fe17c173765a416a",
+   "data": "1962-05-22",
+   "observacao_data": "Data do fecho no texto integral, que cabe na sequência das leis vizinhas; a ficha do SAPL traz 02/05/1962."
+  },
+  "2872": {
+   "sha256_fonte": "0996d4b303879c66be78d4451840758a17e115ed7bee32904f025109c23e1673",
+   "retida": "o anexo só traz a epígrafe e a ementa, sem os artigos"
+  },
+  "2873": {
+   "sha256_fonte": "b52ce730952ba1750440bda62ad0a465fb21f5fc1f84f55cd7dec9dafb6558aa",
+   "data": "1962-05-28",
+   "observacao_data": "Data do fecho no texto integral, que cabe na sequência das leis vizinhas; a ficha do SAPL traz 08/05/1962."
+  },
+  "2874": {
+   "sha256_fonte": "b01702b0a44e545229a9a17810f1bdcee7e020fe84c47d7917f9a4fda6097033",
+   "data": "1962-05-28",
+   "observacao_data": "Data do fecho no texto integral, que cabe na sequência das leis vizinhas; a ficha do SAPL traz 05/05/1962."
+  },
+  "2875": {
+   "sha256_fonte": "744ce4a264d3616d92a7aab0125d0a8396ca9990511facfdc7717144b7784954",
+   "data": "1962-05-28",
+   "observacao_data": "Data do fecho no texto integral, que cabe na sequência das leis vizinhas; a ficha do SAPL traz 05/05/1962."
+  },
+  "2887": {
+   "sha256_fonte": "df16aa6a137f36d987cbf05b8187a76514576967a3f7b06cf0fe7f139559dfe7",
+   "ementa": "Denomina FELINTO MANSO MACIEL uma arteria desta Capital."
+  },
+  "2915": {
+   "sha256_fonte": "e42cf66446e4f5c1186f56a8d9f56b76a9b06258f9faffd0e986489d4db52c6e",
+   "observacao_data": "A data da ficha, repetida no anexo como a da publicação, é anterior ao fecho (28/05/1962), e as leis vizinhas são de setembro de 1962: a fonte deve ter trocado o mês nas duas."
+  },
+  "2916": {
+   "sha256_fonte": "1c3e247f7f6478b84406079a6e63204b36b7f6b5405006db9cdd6e70450a79e2",
+   "data": "1962-09-14",
+   "observacao_data": "Data do fecho no texto integral, que cabe na sequência das leis vizinhas; a ficha do SAPL traz 10/09/1962."
+  },
+  "2931": {
+   "sha256_fonte": "79000d422466ad9da015a424d5b0a9039d1aabd3c6aeda7986d4c6df0de99e14",
+   "data": "1962-12-21",
+   "observacao_data": "Data do fecho no texto integral, que cabe na sequência das leis vizinhas; a ficha do SAPL traz 06/01/1962."
+  },
+  "2943": {
+   "sha256_fonte": "feabbc67c0d092c9d3ad30d60486d4226800f70510d133755d2551cea66aaae9",
+   "data": "1962-12-26",
+   "observacao_data": "Data do fecho no texto integral, que cabe na sequência das leis vizinhas; a ficha do SAPL traz 21/12/1962."
+  },
+  "2944": {
+   "sha256_fonte": "d485fa41ff681ac9f61bafc779db6a511da805080c6a4b512bf228eb1c186c51",
+   "data": "1962-12-27",
+   "observacao_data": "Data do fecho no texto integral, que cabe na sequência das leis vizinhas; a ficha do SAPL traz 04/01/1962."
+  },
+  "3003": {
+   "sha256_fonte": "5b4070e1ebc9c190da5621d7bf24e1649c74be3519efc8555b948be583b254f1",
+   "ementa": "dispõe sobre a alienação dos boxes e salas do CENTRO COMERCIAL DA ESTação RODOVIARIA E DO CENTRO COMERCIAL DAS ROCAS e dá outras providencias."
+  },
+  "3014": {
+   "sha256_fonte": "e4330f6457ae907dcecbd1cc7c63ee28749112a58f674047e42ff7ac8ddfbf71",
+   "data": "1963-11-28",
+   "observacao_data": "Data do fecho no texto integral, que cabe na sequência das leis vizinhas; a ficha do SAPL traz 07/09/1963."
+  },
+  "3015": {
+   "sha256_fonte": "25790d2f44dc94033357e5650d066f18e95299918ff164feb1aa87c5e09d234c",
+   "data": "1963-11-28",
+   "observacao_data": "Data do fecho no texto integral, que cabe na sequência das leis vizinhas; a ficha do SAPL traz 07/09/1963."
+  },
+  "3061": {
+   "sha256_fonte": "6eed69101a698ddab13fa3038999a6aac34384f0bb9c8bc2646fb01865bf50a9",
+   "data": "1964-04-23",
+   "observacao_data": "Data do fecho no texto integral, que cabe na sequência das leis vizinhas; a ficha do SAPL traz 28/03/1964."
+  },
+  "3063": {
+   "sha256_fonte": "fb8ef1dcd8c4182e584ca409f4d32b502e0d5210a5bb7697507ef94d938eabd7",
+   "data": "1964-05-13",
+   "observacao_data": "Data do fecho no texto integral, que cabe na sequência das leis vizinhas; a ficha do SAPL traz 09/05/1964."
+  },
+  "3072": {
+   "sha256_fonte": "dd73120429d3ac4abd35ca76e2cac0155e463b9b51e0b73ec7bfc522d57a8cb1",
+   "data": "1964-08-11",
+   "observacao_data": "Data do fecho no texto integral, que cabe na sequência das leis vizinhas; a ficha do SAPL traz 15/05/1964."
+  },
+  "3080": {
+   "sha256_fonte": "f276491271b854768259017063b7fd019303c610b7a58ee36dd929def193a418",
+   "data": "1964-09-11",
+   "observacao_data": "Data do fecho no texto integral, que cabe na sequência das leis vizinhas; a ficha do SAPL traz 12/02/1964."
+  },
+  "3098": {
+   "sha256_fonte": "bfec51a931ac4e2ddfcdf54b15bc090a23f7c67b0a774e8bf829d078f37999b2",
+   "retida": "o anexo só traz as datas de publicação, sem o texto do código"
+  },
+  "3108": {
+   "sha256_fonte": "7b461b1d5bb77625f61d1832bf5f6b68595da7f81dec7f85ce06675c68978b4a",
+   "data": "1965-12-21",
+   "observacao_data": "Data do fecho no texto integral, a mesma das Leis 1.495 a 1.501, publicadas com esta; a ficha do SAPL traz 15/12/1965."
+  },
+  "3125": {
+   "sha256_fonte": "d7cab23d8287592ea92e92c0ca6c144d7a464a0a581909baf698e20e71ff7013",
+   "data": "1965-09-02",
+   "observacao_data": "Data do fecho no texto integral, que cabe na sequência das leis vizinhas; a ficha do SAPL traz 07/08/1965."
+  },
+  "3129": {
+   "sha256_fonte": "4a5b5b2f14a0c36bbad4a4fedc91e4d5ab73f6da70438b177db4382a7fb849d4",
+   "data": "1965-09-20",
+   "observacao_data": "Data do fecho no texto integral, que cabe na sequência das leis vizinhas; a ficha do SAPL traz 10/10/1965."
+  },
+  "3135": {
+   "sha256_fonte": "2114e89396986b8dd548f9bd61a4818a295979e3e44979459437b989586dc9f7",
+   "recorte": {
+    "ate": "Lei no. 1.491/65"
+   },
+   "nota_do_texto": "o anexo repete, depois desta lei, o mesmo texto com o número 1.491/65, que ficou de fora"
+  },
+  "3138": {
+   "sha256_fonte": "c7b1214e7b120c07bb288c9e76f8cdcef5213be2d1b3e5773690d18418bbfb8c",
+   "data": "1965-12-21",
+   "observacao_data": "Data do fecho no texto integral, que cabe na sequência das leis vizinhas; a ficha do SAPL traz 15/12/1965."
+  },
+  "3139": {
+   "sha256_fonte": "4659d23857f2f7dff15295349d0de2a8a3f63df6db230765a868cd9344f7ffce",
+   "data": "1965-12-21",
+   "observacao_data": "Data do fecho no texto integral, que cabe na sequência das leis vizinhas; a ficha do SAPL traz 15/12/1965."
+  },
+  "3140": {
+   "sha256_fonte": "e18ae6ffc78df49339a1e19c5d77695a40094746404ae4b9449c5e6230b838b4",
+   "data": "1965-12-21",
+   "observacao_data": "Data do fecho no texto integral, que cabe na sequência das leis vizinhas; a ficha do SAPL traz 15/12/1965."
+  },
+  "3141": {
+   "sha256_fonte": "edd2aa00f45fe855e0144b5af4c7cdd083a796a63174c86f5c1707469a0efc98",
+   "data": "1965-12-21",
+   "observacao_data": "Data do fecho no texto integral, que cabe na sequência das leis vizinhas; a ficha do SAPL traz 15/12/1965."
+  },
+  "3142": {
+   "sha256_fonte": "6d1c9d8fdfb2c1efe5f1050d2cc6fa2528c8b375ce3ae76009d36f6971399970",
+   "data": "1965-12-21",
+   "observacao_data": "Data do fecho no texto integral, que cabe na sequência das leis vizinhas; a ficha do SAPL traz 15/12/1965."
+  },
+  "3143": {
+   "sha256_fonte": "318f6db75488079a07e95f2af5f7eaa48cb1be4fcc83bd5b6b60a5a5eed8d8d6",
+   "data": "1965-12-21",
+   "observacao_data": "Data do fecho no texto integral, que cabe na sequência das leis vizinhas; a ficha do SAPL traz 15/12/1965."
+  },
+  "3151": {
+   "sha256_fonte": "5cea9100a87b3766f2ae76153e8499a6ea4f782d18bf75467d083de25fbf3995",
+   "retida": "a ficha repete a Lei 1.507/1965 (norma 3150 do SAPL), com o ano errado (1995)"
+  },
+  "3161": {
+   "sha256_fonte": "4f8356222555f4bf816d323edfa40486f570a5ed053ff39b077ba7a02a215a61",
+   "recorte": {
+    "de": "LEI Nº 1.517/65",
+    "ate": "LEIS MODIFICADORAS DOS ESTATUTOS DOS FUNCIONÁRIOS PÚBLICOS MUNICIPAIS"
+   },
+   "nota_do_texto": "texto recortado da coletânea \"Legislação de Pessoal do Município\", de 1978, que o SAPL anexa a esta lei; as leis que a modificaram e a legislação anexa estão na coletânea, em fonte_texto"
+  },
+  "3169": {
+   "sha256_fonte": "946c116e12b041b9e88a1936eedbedbb96724f6c58f68c999a2189bd7f4b9971",
+   "data": "1966-04-26",
+   "observacao_data": "Data do fecho no texto integral, que cabe na sequência das leis vizinhas; a ficha do SAPL traz 09/03/1966."
+  },
+  "3170": {
+   "sha256_fonte": "462668b545e306219ec8a0aa51927edd2108e113269fde3d3b18562090332ecb",
+   "data": "1966-05-02",
+   "observacao_data": "Data do fecho no texto integral, que cabe na sequência das leis vizinhas; a ficha do SAPL traz 09/03/1966."
+  },
+  "3171": {
+   "sha256_fonte": "19e7365f4c7d76ddf993a23ab425bf7aa356ea66f2b8dbe538bc943893864c61",
+   "data": "1966-05-11",
+   "observacao_data": "Data do fecho no texto integral, que cabe na sequência das leis vizinhas; a ficha do SAPL traz 09/03/1966."
+  },
+  "3191": {
+   "sha256_fonte": "21107667486dd60a76c63f60a67174d17ed013d5e52820afbdd7f8b7cc85a072",
+   "data": "1966-07-18",
+   "observacao_data": "Data do fecho no texto integral, que cabe na sequência das leis vizinhas; a ficha do SAPL traz 20/06/1966."
+  },
+  "3192": {
+   "sha256_fonte": "b2f20c8bf829338da64d76539d46068e2a8141645ec4260748718979d6fee467",
+   "data": "1966-07-25",
+   "observacao_data": "Data do fecho no texto integral, que cabe na sequência das leis vizinhas; a ficha do SAPL traz 27/06/1966."
+  },
+  "3383": {
+   "sha256_fonte": "e5352ab7162e8468d885cc147b1ea1da5524904cb8719626cf257ce0eaff6508",
+   "retida": "a ficha repete a Lei 1.622/1967 (norma 3402 do SAPL), com um algarismo do número errado"
+  },
+  "3386": {
+   "sha256_fonte": "70dc62b773ab7f4aa9d2d37d851165d8669a35d58f81180e0cd1db65dfb5f41d",
+   "data": "1967-01-04",
+   "observacao_data": "Data do fecho no texto integral, que cabe na sequência das leis vizinhas; a ficha do SAPL traz 04/02/1967."
+  },
+  "3388": {
+   "sha256_fonte": "b1d04973981bbcc12e7d63c97259510476e3694ea11b09d3b8fbda1d0b3c515c",
+   "data": "1967-01-04",
+   "observacao_data": "Data do fecho no texto integral, que cabe na sequência das leis vizinhas; a ficha do SAPL traz 04/02/1967."
+  },
+  "3390": {
+   "sha256_fonte": "b671a7786bab99bc122f9d1c4e6b4bb50345fab25e1517d3f1aa892ab5ed19bf",
+   "data": "1967-01-04",
+   "observacao_data": "Dia e mês do fecho no texto integral, com o ano da publicação (11/01/1967); o fecho traz 1961, e a ficha, 04/02/1967."
+  },
+  "3399": {
+   "sha256_fonte": "56c136a50affbfc1ba65ccc040d51d40c925e31c9bd695d69494121f611e1699",
+   "data": "1967-01-17",
+   "observacao_data": "Data do fecho no texto integral, que cabe na sequência das leis vizinhas; a ficha do SAPL traz 17/02/1967."
+  },
+  "3400": {
+   "sha256_fonte": "7892d044c405f41cb7096aeb4ab237bb21736d93ecbe3775560170b278e863af",
+   "data": "1967-01-17",
+   "observacao_data": "Dia e mês do fecho no texto integral, com o ano da publicação (19/01/1967); o fecho traz 1961, e a ficha, 17/02/1967."
+  },
+  "3401": {
+   "sha256_fonte": "9708a569e973a9030740c40da6072bd15efd998a0d535fcd5482643c11a5a9b4",
+   "data": "1967-01-17",
+   "observacao_data": "Dia e mês do fecho no texto integral, com o ano da publicação (19/01/1967); o fecho traz 1961, e a ficha, 17/02/1967."
+  },
+  "3402": {
+   "sha256_fonte": "14379f28a72da13a43750dc94f034e3ecec5238be23127e342f4da63bc2623a5",
+   "data": "1967-03-30",
+   "observacao_data": "Data do fecho no texto integral, que cabe na sequência das leis vizinhas; a ficha do SAPL traz 02/01/1967."
+  },
+  "3430": {
+   "sha256_fonte": "457cb833a316169e360126acfeff18465c522b30cc34fa0750e9502484fe259f",
+   "data": "1967-07-21",
+   "observacao_data": "Data do fecho no texto integral, que cabe na sequência das leis vizinhas; a ficha do SAPL traz 25/05/1967."
+  },
+  "3475": {
+   "sha256_fonte": "ac0fb5da439707aa2ad3af2aeef0d5e36924228fe91163f2f429b727b6c8ac63",
+   "data": "1967-11-28",
+   "observacao_data": "Data do fecho no texto integral, que cabe na sequência das leis vizinhas; a ficha do SAPL traz 29/11/1967."
+  },
+  "3525": {
+   "sha256_fonte": "7faf8b09ea8c53ee085b4e6cfc0315cb43c682a0f8efdf0134c5987a7421d9e7",
+   "data": "1968-06-14",
+   "observacao_data": "Data do fecho no texto integral, que cabe na sequência das leis vizinhas; a ficha do SAPL traz 15/05/1968."
+  },
+  "3593": {
+   "sha256_fonte": "c3e5ed479cbb737832b9f907aa80ef3cb1c48eb5c29f83d9f10ab15aa8d024f0",
+   "data": "1969-05-21",
+   "observacao_data": "Data do fecho no texto integral, que cabe na sequência das leis vizinhas; a ficha do SAPL traz 21/12/1969."
+  },
+  "3611": {
+   "sha256_fonte": "d4e2deaec728fca9c0a40ce4f799933c206f58f08e408547f7f8db9eb2611b96",
+   "observacao_numero": "O número não cabe na data: as Leis 1.836 e 1.838 são de 25/08/1969, e o fecho desta é de 05/12/1969. A fonte não diz qual dos dois está errado."
+  },
+  "3667": {
+   "sha256_fonte": "16ce82ff41b544d60a93c3879d68ebd19f9041be3ba5a3f8106abbfac5596ce4",
+   "numero": "1893",
+   "epigrafes_conferidas": [
+    "1983"
+   ],
+   "observacao_numero": "A ficha e o anexo trazem 1.983, número da lei de 07/05/1971; a Lei 1.909/1970 cita esta como Lei 1.893, de 26/12/69, e a 1.893 cabe na sequência (1.892, de 19/12/1969, e 1.894, de 25/12/1969)."
+  },
+  "3740": {
+   "sha256_fonte": "a2e6e2f6c757dc1c743c6e9f6d22154eaeb3cfbfdd602cf969e7bb9a54429063",
+   "retida": "a ficha repete a Lei 1.962/1970 (norma 3806 do SAPL), com os algarismos do número trocados"
+  },
+  "3770": {
+   "sha256_fonte": "13f367e530d27af672ed984aad7933b7d01920f0a4e47ae5e1b763c038c85ecf",
+   "data": "1970-05-25",
+   "observacao_data": "Data do fecho no texto integral, que cabe na sequência das leis vizinhas; a ficha do SAPL traz 25/06/1970."
+  },
+  "3775": {
+   "sha256_fonte": "e05f9024c433bdbf4581c792746f79bbdf2d496376edd30f44294dd10b318943",
+   "data": "1970-08-20",
+   "observacao_data": "Data do fecho no texto integral, que cabe na sequência das leis vizinhas; a ficha do SAPL traz 20/07/1970."
+  },
+  "3789": {
+   "sha256_fonte": "509bf8a35443d6490b95da11d58c7a1f0e69339e43ef5125e4d6c1a0a2e16133",
+   "data": "1970-12-05",
+   "observacao_data": "Data do cabeçalho no texto integral; a ficha do SAPL traz 14/12/1970."
+  },
+  "3802": {
+   "sha256_fonte": "91316f5326f1864d9e0108761b24d09d6b94257dc31f087a538866d505dd4f41",
+   "data": "1970-12-22",
+   "observacao_data": "Data do fecho no texto integral, que cabe na sequência das leis vizinhas; a ficha do SAPL traz 23/12/1970."
+  },
+  "3883": {
+   "sha256_fonte": "3e6e32a3eb14320fca4314cf4496552bb3f85caf0a5029034abf62d13af7c9d0",
+   "data": "1971-10-29",
+   "observacao_data": "Data do fecho no texto integral, que cabe na sequência das leis vizinhas; a ficha do SAPL traz 20/10/1971."
+  },
+  "3885": {
+   "sha256_fonte": "be29257d7ea0f67817ff913d4bb9b4a48ca0a838abef73513a2acbfbfa722ce2",
+   "data": "1971-10-29",
+   "observacao_data": "Data do fecho no texto integral, que cabe na sequência das leis vizinhas; a ficha do SAPL traz 29/11/1971."
+  },
+  "3904": {
+   "sha256_fonte": "32f88d7208b0548e72e2309a0a903a4b731d64d161fafd721c40730f024d4f38",
+   "data": "1971-12-07",
+   "observacao_data": "Data do fecho no texto integral, que cabe na sequência das leis vizinhas; a ficha do SAPL traz 23/08/1971."
+  },
+  "3930": {
+   "sha256_fonte": "7e2d667c9101aabe8b6abc0a62b3de47ac38056e721c9410583ca9621d01c96a",
+   "data": "1972-06-26",
+   "observacao_data": "Data do fecho no texto integral, que cabe na sequência das leis vizinhas; a ficha do SAPL traz 26/07/1972."
+  },
+  "3937": {
+   "sha256_fonte": "f65aa64c27ad5838b1dcb9757336262eda0bb49c9b5eb6ecc0bd85326ee8031b",
+   "data": "1972-08-17",
+   "observacao_data": "Data do fecho no texto integral, que cabe na sequência das leis vizinhas; a ficha do SAPL traz 17/07/1972."
+  },
+  "3948": {
+   "sha256_fonte": "035729a8017b95113002288f57f4ab7888d7cb5ac000561991c53f245b599abe",
+   "retida": "o anexo é o da Lei 2.105/1972 (norma 3947 do SAPL)"
+  },
+  "3954": {
+   "sha256_fonte": "b99bc076e770236b0e6a572522e995f91aaa0536dab255cfb184bed4382da465",
+   "data": "1972-10-11",
+   "observacao_data": "Data do cabeçalho no texto integral; a ficha do SAPL traz 15/10/1972, depois da publicação (11/10/1972)."
+  },
+  "3957": {
+   "sha256_fonte": "7cc4490764e87395c8f06c82148f5be127a7d7240e157a7c5e6f1eb3339062ed",
+   "data": "1972-11-07",
+   "observacao_data": "Data do fecho no texto integral, que cabe na sequência das leis vizinhas; a ficha do SAPL traz 07/10/1972."
+  },
+  "3987": {
+   "sha256_fonte": "5336d2f2b2171dbe2c2b8979abe54f29345a39c3d1c5aba0d8a6728df72eb9c8",
+   "epigrafes_conferidas": [
+    "7666"
+   ],
+   "observacao_numero": "A epígrafe do anexo traz 7.666, número de outra lei (02/04/2024); a ficha, a ementa e a sequência confirmam este."
+  },
+  "4083": {
+   "sha256_fonte": "128c7f47da5354777e7e1e16b255d50ce8b74129453d668bfa66100017c8e0b2",
+   "epigrafes_conferidas": [
+    "7706"
+   ],
+   "observacao_numero": "A epígrafe do anexo traz 7.706, número de outra lei (27/05/2024); a ficha, a ementa e a sequência confirmam este."
+  },
+  "4092": {
+   "sha256_fonte": "5e2605d0d1d9191e4415125b4f9851b2868aa5ed7405fa350fac0c3c04ebd4ad",
+   "data": "1973-10-04",
+   "observacao_data": "Data do fecho no texto integral, que cabe na sequência das leis vizinhas; a ficha do SAPL traz 27/09/1973."
+  },
+  "4116": {
+   "sha256_fonte": "f25b22c6d938e99e9d2a64a0454bb97e70fc2f5431dacadb67657b931e399ad5",
+   "data": "1974-04-16",
+   "observacao_data": "Data do fecho no texto integral, que cabe na sequência das leis vizinhas; a ficha do SAPL traz 05/04/1974."
+  },
+  "4120": {
+   "sha256_fonte": "403fb29f55c63d1217729c519cd9a9e41e5e12c768e0f4ee63087f361b7deae1",
+   "data": "1974-04-27",
+   "observacao_data": "Data do fecho no texto integral, que cabe na sequência das leis vizinhas; a ficha do SAPL traz 30/04/1974."
+  },
+  "4126": {
+   "sha256_fonte": "31a8a049d57ec15083f9d9209c32065ad4ff663340987cf6412dffd93a9ab55d",
+   "data": "1974-05-24",
+   "observacao_data": "Data do fecho no texto integral, que cabe na sequência das leis vizinhas; a ficha do SAPL traz 21/05/1974."
+  },
+  "4130": {
+   "sha256_fonte": "3edc8d5597c8ea0433b43dc700b474e5c276223ec8d00f7ad862e5eb184230b3",
+   "data": "1974-06-27",
+   "observacao_data": "Data do fecho no texto integral, que cabe na sequência das leis vizinhas; a ficha do SAPL traz 24/06/1974."
+  },
+  "4140": {
+   "sha256_fonte": "c67e40dd2c88e0c4fd9c65cef1701916c71a249052097f12e57206a49c23fc17",
+   "data": "1974-07-12",
+   "observacao_data": "Data do fecho no texto integral, que cabe na sequência das leis vizinhas; a ficha do SAPL traz 12/06/1974."
+  },
+  "4176": {
+   "sha256_fonte": "2040014e9867ae994ce13e414885d7ba2032b70f7ad186d2f0228e448d6dac19",
+   "data": "1974-12-20",
+   "observacao_data": "Data do cabeçalho no texto integral; a ficha do SAPL traz 25/12/1974."
+  },
+  "4186": {
+   "sha256_fonte": "77e1710a11bd66712d8f4d94a086f39855e9684d87d9805f1c1e379b2267d1e2",
+   "data": "1975-03-14",
+   "observacao_data": "Data do fecho no texto integral, que cabe na sequência das leis vizinhas; a ficha do SAPL traz 14/01/1975."
+  },
+  "4209": {
+   "sha256_fonte": "8b487a9aacc21092f76c8c572f30bd096bcb6b4ed89ef0c1c7a7bd20e8c5e121",
+   "data": "1975-09-01",
+   "observacao_data": "Data do fecho no texto integral, que cabe na sequência das leis vizinhas; a ficha do SAPL traz 03/09/1975."
+  },
+  "4282": {
+   "sha256_fonte": "d5c2d062a297c8b176c2560c3a4d145b0d9ab4f797dd87bad5eb9045cd3062c4",
+   "data": "1976-09-15",
+   "observacao_data": "Data do fecho no texto integral, que cabe na sequência das leis vizinhas; a ficha do SAPL traz 15/06/1976."
+  },
+  "4331": {
+   "sha256_fonte": "c3c3cefc278950595b2e82ce48f4bab49c11f36c3b05ab599dd01eb91c8e6459",
+   "observacao_numero": "Número da fonte, provavelmente com um algarismo a mais: as leis de outubro e novembro de 1976 vão de 2.369 a 2.382.",
+   "data": "1976-10-25",
+   "observacao_data": "Data do cabeçalho no texto integral; a ficha do SAPL traz 25/12/1976, depois da publicação (13/11/1976)."
+  },
+  "4360": {
+   "sha256_fonte": "abc9df702c808d1c38c4000e026c71849a47d9f5ee9059abe62d53000fddfec3",
+   "data": "1977-05-02",
+   "observacao_data": "Data do fecho no texto integral, que cabe na sequência das leis vizinhas; a ficha do SAPL traz 02/06/1977."
+  },
+  "4375": {
+   "sha256_fonte": "7ab2277506313d060da7f22b6aa23c081e8861a7c86fb9a89bfd6949f43251c6",
+   "data": "1977-05-24",
+   "observacao_data": "Data do cabeçalho no texto integral; a ficha do SAPL traz 14/05/1977."
+  },
+  "4394": {
+   "sha256_fonte": "b991170264a0aaf097c6c3a7fa07ec46c0c28ad42b8302d489aa1b04b3ee5d66",
+   "data": "1977-08-29",
+   "observacao_data": "Data do fecho no texto integral, que cabe na sequência das leis vizinhas; a ficha do SAPL traz 29/05/1977."
+  },
+  "4397": {
+   "sha256_fonte": "2f702dc60662d00e07d6f4971cd516dcdb55b34b23e0e234c0a45e16ba1b97cf",
+   "data": "1977-09-06",
+   "observacao_data": "Data do cabeçalho no texto integral; a ficha do SAPL traz 08/09/1977."
+  },
+  "4434": {
+   "sha256_fonte": "02ee08b920368fab25b718a327fe2bf455ec6a245de3bf15c9aad2bbe59e6160",
+   "data": "1981-12-08",
+   "observacao_data": "Data do fecho no texto integral, que cabe na sequência das leis vizinhas; a ficha do SAPL traz 08/12/1977."
+  },
+  "4473": {
+   "sha256_fonte": "8c99645748a40b52a2f65b955654a07540dbc646793e0fda479495fce95e81a8",
+   "data": "1978-07-19",
+   "observacao_data": "Data do fecho no texto integral, que cabe na sequência das leis vizinhas; a ficha do SAPL traz 07/04/1978."
+  },
+  "4489": {
+   "sha256_fonte": "40241c6a3818144e19a35cd44a61601c1aef901abff5a321699590fe2951d44b",
+   "data": "1978-09-29",
+   "observacao_data": "Data do fecho no texto integral, que cabe na sequência das leis vizinhas; a ficha do SAPL traz 29/08/1978."
+  },
+  "4504": {
+   "sha256_fonte": "3f61f7161d090d6a664bebc5fc637e1bf7a8035ab2ff00f5a1f83040ca9a867a",
+   "data": "1978-11-01",
+   "observacao_data": "Data do fecho no texto integral, que cabe na sequência das leis vizinhas; a ficha do SAPL traz 01/10/1978."
+  },
+  "4510": {
+   "sha256_fonte": "f5d0114075438dc8a25103626be26fba1914346e4a61409f1c25e7f6ba5be58f",
+   "data": "1978-12-07",
+   "observacao_data": "Data do fecho no texto integral, que cabe na sequência das leis vizinhas; a ficha do SAPL traz 07/10/1978."
+  },
+  "4539": {
+   "sha256_fonte": "d280993391a5c7ed18f2f17575f7d6ca7cfeb07173a2de9ccf7a11cb6d3e2a1d",
+   "data": "1979-05-23",
+   "observacao_data": "Data do cabeçalho no texto integral; a ficha do SAPL traz 26/05/1979."
+  },
+  "4578": {
+   "sha256_fonte": "d81decf8a9d6dbd2bb91be4cef8167818e3f9b398cd97b0246c04d96b33469fe",
+   "data": "1979-11-06",
+   "observacao_data": "Data do fecho no texto integral, que cabe na sequência das leis vizinhas; a ficha do SAPL traz 24/01/1979."
+  },
+  "4588": {
+   "sha256_fonte": "fa539ea57667954b215b7c137fb5860aec6adaae33e2cc34dd949f4c591f61e5",
+   "data": "1979-12-05",
+   "observacao_data": "Data do fecho no texto integral, que cabe na sequência das leis vizinhas; a ficha do SAPL traz 05/11/1979."
+  },
+  "4598": {
+   "sha256_fonte": "d44347217ff1241659e5fd93a9e0ea8bc1bf28580fddc5041ec97207272624f6",
+   "data": "1980-05-08",
+   "observacao_data": "Data do cabeçalho no texto integral; a ficha do SAPL traz 18/05/1980, depois da publicação (15/05/1980)."
+  },
+  "4615": {
+   "sha256_fonte": "7a4587f7a6d15e12ddd6a0e8765b76aa322f38df4f34a795033e998635b8bfb0",
+   "ementa": "Autoriza a conceder em aforamento terreno do Patrimônio Municipal."
+  },
+  "4657": {
+   "sha256_fonte": "7ff29c194e9320448587ec1dc6e65826c5dd28d26351dae9ecc3af821cf320a0",
+   "retida": "o anexo é o da Lei 2.753/1980 (norma 4658 do SAPL)"
+  },
+  "4712": {
+   "sha256_fonte": "69d600e7cf89fcb3c62f0912dbeb977ccd3f65e6214edd8fca121daa0a5d51be",
+   "data": "1981-06-25",
+   "observacao_data": "Data do fecho no texto integral, que cabe na sequência das leis vizinhas; a ficha do SAPL traz 25/05/1981."
+  },
+  "4743": {
+   "sha256_fonte": "e21c9620c2bdd58a914267832270fa549eb18022071638ebe924b25d62f33032",
+   "ementa": "Autoriza a conceder em aforamento terreno do Patrimônio Municipal."
+  },
+  "4763": {
+   "sha256_fonte": "eede81385a8dc3a82f106572574446e7a61ee07778c67b3697ca6ad3f4fe01bf",
+   "data": "1981-11-11",
+   "observacao_data": "Data do cabeçalho no texto integral; a ficha do SAPL traz 20/11/1981, depois da publicação (13/11/1981)."
+  },
+  "4790": {
+   "sha256_fonte": "6080bce33cd07e99f5aecfb6667ee335069cc46ba8771d4d0856b5d4687bdd0c",
+   "retida": "a ficha repete a Lei 2.991/1982 (norma 4899 do SAPL), com um algarismo do número errado"
+  },
+  "4963": {
+   "sha256_fonte": "13b41d213c19374e3bcfc4da1e5545bad7a2ee124b067ce34b89464f05aae02c",
+   "data": "1982-01-20",
+   "observacao_data": "Data do fecho no texto integral, que cabe na sequência das leis vizinhas; a ficha do SAPL traz 20/01/1983."
+  },
+  "4986": {
+   "sha256_fonte": "3e19662b125c12ec189293f11ebdcd1aa2e5091b7e3b78a926bd75a5a5fca6b5",
+   "numero": "3077",
+   "observacao_numero": "Número da epígrafe e do nome do arquivo no SAPL; a ficha traz 3055. A data da ficha é a do texto, e as fichas das Leis 3.077 e 3.078 ficaram com o número errado."
+  },
+  "4987": {
+   "sha256_fonte": "4fa147ad51403ccd90b1b05e57e46f41fba424fe4309635f9f12adb782f10e3a",
+   "numero": "3078",
+   "observacao_numero": "Número da epígrafe e do nome do arquivo no SAPL; a ficha traz 3077. A data da ficha é a do texto, e as fichas das Leis 3.077 e 3.078 ficaram com o número errado."
+  },
+  "4988": {
+   "sha256_fonte": "3d1a87f12abce3cf84cc79ba3402f4e23cca7f0438ec0715f5a2708e10427b5c",
+   "retida": "a ficha repete a Lei 3.079/1983 (norma 4989 do SAPL), com o número errado"
+  },
+  "5040": {
+   "sha256_fonte": "68026a86f3e01423155a9e5c5ae8cf2d3abe0c953e2778d5b198da2b735e59d1",
+   "data": "1983-08-26",
+   "observacao_data": "Data do fecho no texto integral, que cabe na sequência das leis vizinhas; a ficha do SAPL traz 26/09/1983."
+  },
+  "5053": {
+   "sha256_fonte": "4a6a7abb39c3b4dabf096326e7be00ff869bf581896c47370ef0d915c7a1930c",
+   "data": "1983-10-14",
+   "observacao_data": "Data do fecho no texto integral, que cabe na sequência das leis vizinhas; a ficha do SAPL traz 03/10/1983."
+  },
+  "5074": {
+   "sha256_fonte": "7737568ffd700b4f6c17dc3bfc3738c00a5ccacac0f09c2797ff6b07fc59dc10",
+   "data": "1983-12-09",
+   "observacao_data": "Data provável: a ficha e o anexo trazem 03/10/1983, antes do fecho na Câmara (09/11/1983); as Leis 3.165 e 3.166, com o mesmo fecho, são de 09/12/1983."
+  },
+  "5085": {
+   "sha256_fonte": "3840fe62dca32748ac9102a0d07505f9f18c83be6610eeff300d07b5604a8f94",
+   "data": "1984-01-26",
+   "observacao_data": "Data com que as Leis 3607/1987, 3639/1987 e 4157/1992 citam o Plano Diretor (outras o citam pela da publicação, 29/02/1984); a ficha traz 05/12/1983, data do fecho na Câmara."
+  },
+  "5086": {
+   "sha256_fonte": "a4e73fca73f41b9389cd2aa6ea0e24e129999cab282a70a803b4e98369432061",
+   "retida": "a ficha repete a Lei 3.066/1983 (norma 4975 do SAPL), com um algarismo do número errado"
+  },
+  "5088": {
+   "sha256_fonte": "06856bddace13a58e16f732b10ee8acfbdcb24689ff912d5110b2ee55a540a48",
+   "retida": "a ficha repete a Lei 3.177/1984 (norma 5091 do SAPL)"
+  },
+  "5222": {
+   "sha256_fonte": "d52c63720aaf59e7af244d95ff4db9f6afc5b0d637f56cd81fa3fd9a6ef55e61",
+   "data": "1985-01-05",
+   "observacao_data": "Data do fecho no texto integral, que cabe na sequência das leis vizinhas; a ficha do SAPL traz 04/01/1985."
+  },
+  "5257": {
+   "sha256_fonte": "736ffc310c285f8d4c7db7077d9890bd81b9d9e1c167e7fee916862fd3e468b4",
+   "ementa": "Reconhece que e de Utilidade Publica a IGREJA ASSEMBLEIA DE DEUS DO NATAL, Instituição Cristã, com sede e foro nesta Capital."
+  },
+  "5319": {
+   "sha256_fonte": "83e4ec740d9cbcfdda77f44068102fdc9852b23eb16fdae32dd0ba71eda1a064",
+   "data": "1986-04-17",
+   "observacao_data": "Data do fecho no texto integral, que cabe na sequência das leis vizinhas; a ficha do SAPL traz 17/02/1986."
+  },
+  "5349": {
+   "sha256_fonte": "8d10d1bf398f18e69dec2037a1cc5084fca2b7d95d848c13f0af91eaa35d47d7",
+   "data": "1986-06-23",
+   "observacao_data": "Data do fecho no texto integral, que cabe na sequência das leis vizinhas; a ficha do SAPL traz 24/06/1986."
+  },
+  "5350": {
+   "sha256_fonte": "ec480addd8c6d745dc3d9f704d31bf38c08ef3b71592cb03c7c4772b9cc7a519",
+   "data": "1986-06-23",
+   "observacao_data": "Data do fecho no texto integral, que cabe na sequência das leis vizinhas; a ficha do SAPL traz 24/06/1986."
+  },
+  "5356": {
+   "sha256_fonte": "d33966882dd4b400af3330d1eb8cb3e26f232dae13baeb78551d27b9ea1545b2",
+   "data": "1986-06-25",
+   "observacao_data": "Data do fecho no texto integral, que cabe na sequência das leis vizinhas; a ficha do SAPL traz 26/06/1986."
+  },
+  "5538": {
+   "sha256_fonte": "39d9155140fc98a2730e5a7ab940389a7d19c71a411c6062be2ed772e7a9a022",
+   "ementa": "Reconhece de Utilidade Pública a ASSOCIAÇÃO DOS MORADORES DO PARQUE RESIDENCIAL VALE DO PITIMBÚ - AMOVAP, com sede e foro nesta Capital.",
+   "data": "1987-12-02",
+   "observacao_data": "Data do cabeçalho no texto integral; a ficha do SAPL traz 03/12/1987."
+  },
+  "5564": {
+   "sha256_fonte": "426044ef9febb49d2c87a6f683cc46d6239e39a55df19e3a9ba30517ed4e6fc7",
+   "data": "1987-12-28",
+   "observacao_data": "Data do fecho no texto integral, que cabe na sequência das leis vizinhas; a ficha do SAPL traz 28/02/1987."
+  },
+  "5572": {
+   "sha256_fonte": "26addcf6f5bece002c825cec15d8acaef756a8f0a8e1605ea08436156c85c22e",
+   "retida": "a ficha repete a Lei 3.743/1988 (norma 5654 do SAPL), e o anexo traz o número cortado (374/88)"
+  },
+  "5573": {
+   "sha256_fonte": "6a451a66b532afe3ad7df9718c0d7bc614b05cf678e9492bb7b4382359aab587",
+   "numero": "3667",
+   "observacao_numero": "Número da epígrafe e do nome do arquivo no SAPL; a ficha traz 3668. A Lei 3.668/1988 tem ficha própria."
+  },
+  "5715": {
+   "sha256_fonte": "5c243c39204b4014d30f8664458f708523a65d8b30811636eb053c812c259c35",
+   "recorte": {
+    "ate": "Lei no. 3.794, de 10 de Julho de 1989."
+   },
+   "nota_do_texto": "o anexo traz, depois desta lei, o texto da Lei 3.794/1989, que ficou de fora",
+   "data": "1989-08-14",
+   "observacao_data": "Data do fecho no texto integral, que cabe na sequência das leis vizinhas; a ficha do SAPL traz 12/07/1989."
+  },
+  "5739": {
+   "sha256_fonte": "44f11342ec2d456615c377dd54794092699a968644e4350dfe872fa41fde483e",
+   "data": "1989-08-25",
+   "observacao_data": "Data do fecho no texto integral, que cabe na sequência das leis vizinhas; a ficha do SAPL traz 24/08/1989."
+  },
+  "5764": {
+   "sha256_fonte": "a8f81af221d50f68298d5e212fd6fd8b9a63454bbd034e667d97dec49d5cb86f",
+   "ementa": "Reconhece de Utilidade Pública a FEDERAÇÃO DOS SERVIDORES PÚBLICOS DO RIO GRANDE DO NORTE - FESEPURN, com sede e foro nesta Capital."
+  },
+  "5801": {
+   "sha256_fonte": "27f224e278bd503f9dc915608698e35b3487c610ba92d89bc5b5add75e2c63c0",
+   "numero": "3882",
+   "observacao_numero": "Número da epígrafe e do nome do arquivo no SAPL; a ficha traz 3881. A ementa da ficha é a de outra lei.",
+   "ementa": "Aprova o Código Tributário do Município do Natal e dá outras providências.",
+   "data": "1989-12-11",
+   "observacao_data": "Data da epígrafe do anexo; a ficha traz 14/12/1989, data da publicação da lei a que a ementa dela se refere."
+  },
+  "5802": {
+   "sha256_fonte": "6b1ebd29bfa6fd1fd9c3da102a8f2cbf34f2954772d42745a123a85cfdc177ae",
+   "numero": "3883",
+   "observacao_numero": "Número da epígrafe e do nome do arquivo no SAPL; a ficha traz 3882. A Lei 3.882/1989 é o Código Tributário do Município."
+  },
+  "5823": {
+   "sha256_fonte": "3bdaf4fc37865c5aa5cb32840305680d9b704be110855469ee856022a53cbc11",
+   "retida": "o anexo é o da Lei 3.902/1990 (norma 5822 do SAPL)"
+  },
+  "5876": {
+   "sha256_fonte": "d7b21b745d38c5c9d72297258c3f459142ec2938423ef75f9e0b8f073a440368",
+   "data": "1990-08-27",
+   "observacao_data": "Data provável: a ficha e o anexo trazem 27/06/1990, antes do fecho na Câmara (15/08/1990); as Leis 3.953 e 3.954 são de 27/08/1990."
+  },
+  "5889": {
+   "sha256_fonte": "156de7ad8789e6810864bc8ee21146136ac79a34a8956177248c85304b67cf1d",
+   "data": "1990-11-12",
+   "observacao_data": "Data do fecho no texto integral, que cabe na sequência das leis vizinhas; a ficha do SAPL traz 12/12/1990."
+  },
+  "5975": {
+   "sha256_fonte": "d363bb814d346ab94935674201cd6ad0a9701e4e948e509636cb5d06a63c3854",
+   "data": "1991-12-13",
+   "observacao_data": "Data do fecho no texto integral, que cabe na sequência das leis vizinhas; a ficha do SAPL traz 13/11/1991."
+  },
+  "5978": {
+   "sha256_fonte": "9bd63e6cdf25f3c85eaa46c50d513ccd3b565a6d0ff566e509c87765b3193ab6",
+   "data": "1992-05-25",
+   "observacao_data": "Data da ficha e do anexo, confirmada pelo fecho (22/04/1992) e pela publicação (26/05/1992) no texto integral; a ficha traz o ano 1991 e a publicação em 26/05/1991."
+  },
+  "6180": {
+   "sha256_fonte": "7e1c63f48ac149a0f457cb3c3c846163f6f77f3abee6cef237f960a932e48484",
+   "data": "1993-03-18",
+   "observacao_data": "Data do fecho na Câmara; a ficha e o anexo trazem 16/02/1993, antes dele, e a publicação é de 24/03/1993."
+  },
+  "6181": {
+   "sha256_fonte": "92558666eb78ed09cf7bf02948ad0da67d3b990d7d8fbdeaae2ad10b82971361",
+   "data": "1993-03-29",
+   "observacao_data": "Data provável: a ficha e o anexo trazem 04/12/1992, data do fecho na Câmara; a Lei 4.260, publicada no mesmo dia (30/03/1993), é de 29/03/1993."
+  },
+  "6213": {
+   "sha256_fonte": "755a8adde3a7f68511abbfd7a4e9f365fdbbf4d4eae3a41650c8feec08db3eaf",
+   "data": "1993-03-30",
+   "observacao_data": "Data provável: a ficha e o anexo trazem 09/12/1992, data do fecho na Câmara; as Leis 4.290 e 4.292, publicadas no mesmo dia (01/04/1993), são de 30/03/1993."
+  },
+  "6291": {
+   "sha256_fonte": "ce6ab2c04f3bdb940407e1898a73331e2a01ca4f982547fb73d7fe869afa66f6",
+   "data": "1993-04-29",
+   "observacao_data": "Data provável: a ficha e o anexo trazem 29/06/1993, depois da publicação, de 29/04/1993; as Leis 4.368 e 4.370, publicadas no mesmo dia, são de 29/04/1993."
+  },
+  "6369": {
+   "sha256_fonte": "0d55940ea2380bfff34f5137e51480631cd365f16fe507c06f91eba5b0de2e42",
+   "data": "1993-06-21",
+   "observacao_data": "Data provável: a ficha e o anexo trazem 21/07/1993, depois da publicação, de 21/06/1993."
+  },
+  "6374": {
+   "sha256_fonte": "617f9bc524a2882f0eeeca2475fbadc4c0ca0079278d2ba0d5a7dc5493a87337",
+   "data": "1993-07-01",
+   "observacao_data": "Data provável: a ficha e o anexo trazem 15/07/1993, depois da publicação, de 01/07/1993; as Leis 4.450 e 4.451, publicadas no mesmo dia, são de 01/07/1993."
+  },
+  "6381": {
+   "sha256_fonte": "480108198dcbf5364cfa62b07d23e8174dfc92c486a15d39b9929ca4fd008ee6",
+   "data": "1993-07-19",
+   "observacao_data": "Data provável: a ficha e o anexo trazem 19/06/1993, antes do fecho na Câmara (12/07/1993); a Lei 4.461, publicada no mesmo dia (20/07/1993), é de 19/07/1993."
+  },
+  "6411": {
+   "sha256_fonte": "80b6473892d4b79740af8d4a53cd173a5c2c5511a0dff86279633c15cf44465e",
+   "numero": "4489",
+   "observacao_numero": "Número da epígrafe e do nome do arquivo no SAPL; a ficha traz 4488. As fichas das Leis 4.489 a 4.496, de 1993, ficaram com um número a menos."
+  },
+  "6412": {
+   "sha256_fonte": "2c616332fb09fb4ecef49a9b62b1bc4387300b0bab67a276bf653cf14d493f96",
+   "numero": "4490",
+   "observacao_numero": "Número da epígrafe e do nome do arquivo no SAPL; a ficha traz 4489. As fichas das Leis 4.489 a 4.496, de 1993, ficaram com um número a menos."
+  },
+  "6413": {
+   "sha256_fonte": "0766c7cef4fdba0f9d3a92bedf3e07729b87498e19c3c013125dfaec5e945d35",
+   "numero": "4491",
+   "observacao_numero": "Número da epígrafe e do nome do arquivo no SAPL; a ficha traz 4490. As fichas das Leis 4.489 a 4.496, de 1993, ficaram com um número a menos."
+  },
+  "6414": {
+   "sha256_fonte": "9e0277ccacd4a20c394d85bf7ff7a6ab999611b7aaf8dd943e9875a05809ea33",
+   "numero": "4492",
+   "observacao_numero": "Número da epígrafe e do nome do arquivo no SAPL; a ficha traz 4491. As fichas das Leis 4.489 a 4.496, de 1993, ficaram com um número a menos."
+  },
+  "6415": {
+   "sha256_fonte": "1d22db55bb161da29b179fbcf8d381d6f9b65293289792a3453c3dcc5950ad94",
+   "numero": "4493",
+   "observacao_numero": "Número da epígrafe e do nome do arquivo no SAPL; a ficha traz 4492. As fichas das Leis 4.489 a 4.496, de 1993, ficaram com um número a menos."
+  },
+  "6416": {
+   "sha256_fonte": "f0087cee6829a53f8935f32adccfa55b0763da643984488cd610174377ed385a",
+   "numero": "4494",
+   "observacao_numero": "Número da epígrafe e do nome do arquivo no SAPL; a ficha traz 4493. As fichas das Leis 4.489 a 4.496, de 1993, ficaram com um número a menos."
+  },
+  "6417": {
+   "sha256_fonte": "aa7cd57000dcf1aff1e571b3da509d6ad87a16de8a3c13fdf73fd2103083beb2",
+   "numero": "4495",
+   "observacao_numero": "Número da epígrafe e do nome do arquivo no SAPL; a ficha traz 4494. As fichas das Leis 4.489 a 4.496, de 1993, ficaram com um número a menos."
+  },
+  "6418": {
+   "sha256_fonte": "f1dc089914e1278016e52ff89832af924b99de068876f0ea688513e8bf413ce4",
+   "retida": "a ficha repete a Lei 4.496/1993 (norma 6419 do SAPL), com o número errado"
+  },
+  "6419": {
+   "sha256_fonte": "f1dc089914e1278016e52ff89832af924b99de068876f0ea688513e8bf413ce4",
+   "data": "1993-10-25",
+   "observacao_data": "Data do cabeçalho no texto integral; a ficha do SAPL traz 27/10/1993, depois da publicação (26/10/1993)."
+  },
+  "6421": {
+   "sha256_fonte": "0e7786ac22d5a62d8a701bce8b1a1ba539f02fac0d38f61d77661fa397e5c28f",
+   "data": "1993-11-08",
+   "observacao_data": "Data do cabeçalho no texto integral; a ficha do SAPL traz 16/11/1993, depois da publicação (09/11/1993)."
+  },
+  "6523": {
+   "sha256_fonte": "baa59436a4386841a7d395e7d875f4b295c090229531be92553a3c962f2bfe61",
+   "data": "1995-01-10",
+   "observacao_data": "Data provável: a ficha e o anexo trazem 10/12/1994, antes do fecho na Câmara (15/12/1994); as Leis 4.597 e 4.600, publicadas no mesmo dia (11/01/1995), são de 10/01/1995."
+  },
+  "6524": {
+   "sha256_fonte": "d472d8e45f422c0d2c3f00e9673e2cccfb7b40ef2cd7696ef0a5734d47cba56a",
+   "data": "1995-01-10",
+   "observacao_data": "Data provável: a ficha e o anexo trazem 10/12/1994, antes do fecho na Câmara (15/12/1994); as Leis 4.597 e 4.600, publicadas no mesmo dia (11/01/1995), são de 10/01/1995."
+  },
+  "6633": {
+   "sha256_fonte": "e0c1fb095338f933372edb23ba821cc79b16e9521c551b87d4925220a3504b47",
+   "data": "1995-12-05",
+   "observacao_data": "Data provável: a ficha e o anexo trazem 05/10/1995, antes do fecho na Câmara (14/11/1995); as Leis 4.703 e 4.704, publicadas no mesmo dia (06/12/1995), são de 05/12/1995."
+  },
+  "7070": {
+   "sha256_fonte": "3775de51967ee3bf924f0099bcb25feb7c24e44b8a139149690c26af2c01c6ed",
+   "data": "1999-10-29",
+   "observacao_data": "Data provável: a ficha e o anexo trazem 29/12/1999, depois da publicação, de 30/10/1999; vale o mesmo dia no mês da publicação, que cabe na sequência."
+  },
+  "7182": {
+   "sha256_fonte": "5e0d6f065161e653bf036aaeeac1496ddcf2d6229d3ece048144d04388db1b2a",
+   "numero": "5705",
+   "observacao_numero": "Número da epígrafe do anexo; a ficha traz 5250. A Lei 5.250/2001 tem ficha própria, e a 5.705 cabe na sequência (5.704 e 5.706, também publicadas em 11/01/2006).",
+   "data": "2006-01-10",
+   "observacao_data": "Data provável: a ficha e o anexo trazem 10/01/2000, seis anos antes da publicação, de 11/01/2006; as Leis 5.704 e 5.706, publicadas no mesmo dia, são de 10/01/2006."
+  },
+  "7500": {
+   "sha256_fonte": "52e0d5ee0bfd3933b57460fe38b631ce35ea6ca1148ca9d500ada06e01f2a37b",
+   "ementa": "Assegura o direito à prioridade de atendimento em hospitais e postos de saúde (exceto emergências), sediados no Município de Natal, às pessoas idosas e aos portadores de deficiência física, sensorial e mental e dá outras providências."
+  },
+  "7508": {
+   "sha256_fonte": "189f4b72ed1e3766d9a741e7e3ed054e2d9fe5041e2497e050ebe3ebf15e2864",
+   "retida": "é a Lei Promulgada 45/1968, cadastrada como lei ordinária; entra com as leis promulgadas"
+  },
+  "7517": {
+   "sha256_fonte": "326bcb6c666698aa47b6a25da497c679becedf7750e298c0bade3f82e9c61abf",
+   "data": "2004-01-09",
+   "observacao_data": "Data provável: a ficha e o anexo trazem 09/04/2004, depois da publicação, de 16/01/2004; as Leis 5.522 e 5.523 são de 09/01/2004."
+  },
+  "7549": {
+   "sha256_fonte": "b436f3f51546c3b854cc18c82c556ae358fd1545c53bdee4f7bc4123b4ef6ae6",
+   "data": "2004-03-02",
+   "observacao_data": "Data provável: a ficha e o anexo trazem 02/06/2004, depois da publicação, de 04/03/2004; vale o mesmo dia no mês da publicação, que cabe na sequência."
+  },
+  "7677": {
+   "sha256_fonte": "9a04a015bbe2a58fbd4bdba4008bc76dedfee293026618068d646e99920dd80f",
+   "data": "2005-07-28",
+   "observacao_data": "Data do cabeçalho no texto integral; a ficha do SAPL traz 20/07/2005."
+  },
+  "7773": {
+   "sha256_fonte": "d72efc7386c2313b167edaac579b1b75124f8ca9af0686855c69ee8ae72094de",
+   "data": "2006-09-15",
+   "observacao_data": "Data do cabeçalho no texto integral; a ficha do SAPL traz 30/09/2006, depois da publicação (19/09/2006)."
+  },
+  "7838": {
+   "sha256_fonte": "5f39feca48b5c7fec61d959f81434fb543eda03a1c11686013618f45def3b6e0",
+   "data": "2007-10-04",
+   "observacao_data": "Data provável: a ficha e o anexo trazem 04/08/2007, antes do fecho na Câmara (23/08/2007); a Lei 5.813, publicada no mesmo dia (05/10/2007), é de 04/10/2007."
+  },
+  "7866": {
+   "sha256_fonte": "e7208d5aab0a3c782032ffd93c4d813f2ae8cc2ee17459095946c1bf32b3701c",
+   "retida": "a ficha repete a Lei 5.855/2008 (norma 7885 do SAPL), com o número errado"
+  },
+  "7877": {
+   "sha256_fonte": "8973555869ff40758039174af84e7077170f4c5b662e06fe465aa1289e83075e",
+   "data": "2008-01-14",
+   "observacao_data": "Data provável: a ficha e o anexo trazem 14/01/2007, antes do fecho na Câmara (20/12/2007); as Leis 5.845 e 5.846, publicadas no mesmo dia (15/01/2008), são de 14/01/2008."
+  },
+  "7925": {
+   "sha256_fonte": "443bbcec2103cb1da2f77b33e3fbd59ba52a1fff4ebb79c387390856174600fa",
+   "data": "2008-12-27",
+   "observacao_data": "Data provável: a ficha e o anexo trazem 27/08/2008, antes do fecho na Câmara (16/12/2008); vale o mesmo dia no mês da publicação (29/12/2008)."
+  },
+  "7926": {
+   "sha256_fonte": "8ebe9e739a60b903463b67115f2193249a79d5ed5b7cc945c45a45b8689fc816",
+   "data": "2008-12-29",
+   "observacao_data": "Data provável: a ficha e o anexo trazem 29/12/2009, depois da publicação, de 30/12/2008."
+  },
+  "7930": {
+   "sha256_fonte": "0e4ac0b5bc3782183d24f1664001180ff729a9b28fd611b441fd885d5db4ab30",
+   "retida": "é a Lei Complementar 18/1998, cadastrada como lei ordinária; entra com as leis complementares"
+  },
+  "8017": {
+   "sha256_fonte": "a50d317f73ad1841001197613ec0ac4bf7e5a0acfa2c74e0bb47395fc5a2c981",
+   "data": "2009-09-21",
+   "observacao_data": "Data do fecho no texto integral, que cabe na sequência das leis vizinhas; a ficha do SAPL traz 21/09/2010."
+  },
+  "8096": {
+   "sha256_fonte": "56adf300d3ff671081b18d23ea2e070a8e7ee59e10c236e176925572aa4deecc",
+   "data": "2010-01-19",
+   "observacao_data": "Data provável: a ficha e o anexo trazem 19/10/2010, depois da publicação, de 20/01/2010; as Leis 6.051 e 6.052, publicadas no mesmo dia, são de 19/01/2010."
+  },
+  "8161": {
+   "sha256_fonte": "8b7d4a8754124403b05e42b25fb920d45601cd8d224631bd9f9ab6576925e57c",
+   "epigrafes_conferidas": [
+    "4127"
+   ]
+  },
+  "8171": {
+   "sha256_fonte": "46f64b938ce9df5292294bb0a43c691b33f6d7ff5b077b62ff88944a430b07d3",
+   "numero": "6136",
+   "observacao_numero": "Número da epígrafe e do nome do arquivo no SAPL; a ficha traz 6135. A Lei 6207/2011 cita as diretrizes orçamentárias de 2011 como Lei 6.136, de 04 de agosto de 2010; a ficha da 6.136 tem a ementa e a data de outra lei."
+  },
+  "8172": {
+   "sha256_fonte": "46f64b938ce9df5292294bb0a43c691b33f6d7ff5b077b62ff88944a430b07d3",
+   "retida": "o anexo é o da Lei 6.136/2010 (norma 8171 do SAPL), e a ementa da ficha é a de outra lei"
+  },
+  "8210": {
+   "sha256_fonte": "2152b64e3a5b79dec78e46d954b44b739cc06dab5c0f5167e05b327cee786c92",
+   "data": "2010-12-02",
+   "observacao_data": "Data do fecho na Câmara; a ficha e o anexo trazem 04/01/2010, data da publicação com o ano errado (as Leis 6.175 e 6.176, publicadas no mesmo dia, são de 31/12/2010)."
+  },
+  "8218": {
+   "sha256_fonte": "771c20f4a617c9ba1a7dee4ef6405ee64ed665200f7844149db53093abb58b86",
+   "data": "2011-01-13",
+   "observacao_data": "Data do fecho no texto integral, que cabe na sequência das leis vizinhas; a ficha do SAPL traz 13/11/2011."
+  },
+  "8256": {
+   "sha256_fonte": "c6382fda28d1462a9dc9dbd1ed23564229d50d876769f6dca06b0269c324bbf0",
+   "ementa": "Dispõe sobre o \"Projeto Nasce Uma Vida, Plante Uma Árvore\" e dá outras providências."
+  },
+  "8257": {
+   "sha256_fonte": "2cf8b8d60440ef463657559dec31b8dd15d4f9877c9267afb2160ff33e39449a",
+   "ementa": "Concede Dispensa Fiscal da Licença Ambiental as Entidades de Natureza Filantrópica, cujo objeto seja concernente a festejos populares e culturais, conforme as ações legais competentes e dispostas a FUNCARTE, e dá outras providências."
+  },
+  "8416": {
+   "sha256_fonte": "232fded768487d3364c2d740bc8a0d2c2ceb655644fbe627bccfe04a49b6fd47",
+   "retida": "é a Lei Complementar 23/1999, cadastrada como lei ordinária; entra com as leis complementares"
+  },
+  "8431": {
+   "sha256_fonte": "3a240fac6072c14242d9fe8b3d5ee22c2ad8576a281fd569a07b1fd9a15a246d",
+   "retida": "o anexo é o da Lei 6.385/2013 (norma 8430 do SAPL)"
+  },
+  "8512": {
+   "sha256_fonte": "7075dd864fd018ad5d602e43832b28b4b5854361a6255028d4043dc15610752f",
+   "observacao_numero": "O número não cabe na data: as Leis 6.466 e 6.468 são de junho de 2014, e esta foi publicada em 18/09/2014. A fonte não diz qual dos dois está errado."
+  },
+  "8560": {
+   "sha256_fonte": "0c3ee306f930e9cb8a13f0c540fca66ffe24a48583937bbaedab7bcc2d8a670b",
+   "data": "2015-04-15",
+   "observacao_data": "Data do fecho no texto integral, que cabe na sequência das leis vizinhas; a ficha do SAPL traz 15/04/2014."
+  },
+  "8561": {
+   "sha256_fonte": "7fb5fdb8d853e544a057425fb0e5b1d1f3bf19f0ed0440fa577a8e42e2df9ea1",
+   "data": "2015-12-24",
+   "observacao_data": "Data provável: a ficha e o anexo trazem 24/12/2016, um ano depois do fecho na Câmara (02/12/2015); as Leis 6.598 e 6.599 são de 24/12/2015."
+  },
+  "8562": {
+   "sha256_fonte": "72136839a838df207fcf0d182d41cd46ae29bea0d294e30a6030589efe2ee563",
+   "data": "2016-06-02",
+   "observacao_data": "Data da ficha e do anexo, confirmada pelo fecho (11/05/2016) e pela publicação (03/06/2016) no texto integral; a ficha traz o ano 2015 e a publicação em 03/06/2015."
+  },
+  "8649": {
+   "sha256_fonte": "599b712c704e9a4709bc9ca9e7ed4b5103ea4a85606ca24848137d86012a1790",
+   "numero": "6601",
+   "observacao_numero": "Número da epígrafe e do nome do arquivo no SAPL; a ficha traz 6600. A Lei 6.600 tem ficha própria, e a Lei 7354/2022 cita esta como Lei 6.601, de 29 de dezembro de 2015."
+  },
+  "8707": {
+   "sha256_fonte": "279657dea6c863ec4f1a37266ca42a53f5305bbeefe0ba3d27134f375e97a033",
+   "retida": "é a Lei Complementar 26/2000, cadastrada como lei ordinária; entra com as leis complementares"
+  },
+  "8758": {
+   "sha256_fonte": "5cbebaca556ac1f140a651a42b6c5016108a65faca051de7c51c414c1f6a5ff7",
+   "observacao_data": "Data da ficha, que cabe na sequência das leis vizinhas; a epígrafe do texto traz 25/05/2025, depois da publicação, de 21/05/2025."
+  },
+  "8759": {
+   "sha256_fonte": "cb83978f6190980928d0055ec2cfa21bbccc6d8c701854961b06784a206b078a",
+   "observacao_data": "Data da ficha, que cabe na sequência das leis vizinhas; a epígrafe do texto traz 25/05/2025, depois da publicação, de 21/05/2025."
+  },
+  "9264": {
+   "sha256_fonte": "51e2c41ef126cf53f21aebc4ffcee934e49bc05a9f47a62f4642a2a9d04d1ad0",
+   "data": "2026-05-11",
+   "observacao_data": "Data da epígrafe no texto integral; a ficha do SAPL traz 14/05/2026."
+  },
+  "9265": {
+   "sha256_fonte": "6ee58ef5485f7582ca2d55d5e1b9f97ece043009f141afff58aef71124041347",
+   "data": "2026-05-11",
+   "observacao_data": "Data da epígrafe no texto integral; a ficha do SAPL traz 14/05/2026."
+  },
+  "9275": {
+   "sha256_fonte": "cddd5129d0a10bc099ff869355611a25c68137f3fe2b3da9e44246a87a479e82",
+   "epigrafes_conferidas": [
+    "8090"
+   ],
+   "observacao_numero": "A epígrafe do anexo traz 8.090, número de outra lei (23/04/2026); a ficha, a ementa e a sequência confirmam este."
+  },
+  "9278": {
+   "sha256_fonte": "dbb4e708e19fb81b1e80a59fa86066431e043a9b359b79e2ac8d55ba3deb7cc3",
+   "data": "2026-05-26",
+   "observacao_data": "Data da epígrafe no texto integral; a ficha do SAPL traz 22/05/2026."
+  },
+  "9279": {
+   "sha256_fonte": "667c45d847ec664b9a92cf4bb01883b2d921a99e1bb621e37a7a5cf113440551",
+   "data": "2026-05-26",
+   "observacao_data": "Data da epígrafe no texto integral; a ficha do SAPL traz 22/05/2026."
+  },
+  "9309": {
+   "sha256_fonte": "08ab8dd78fff5d045815d82f6712045109b50c9961cb6b3eac734b520c8a72f3",
+   "epigrafes_conferidas": [
+    "8140"
+   ],
+   "observacao_numero": "A epígrafe do anexo traz 8.140, número de outra lei (16/06/2026); a ficha, a ementa e a sequência confirmam este."
+  },
+  "9313": {
+   "sha256_fonte": "49608fdef80a69cad7b2b30a36d6677fac4322ce2f21459f20b15fba80f6dd02",
+   "data": "2026-06-23",
+   "observacao_data": "Data da epígrafe no texto integral; a ficha do SAPL traz 24/06/2026."
+  },
+  "9322": {
+   "sha256_fonte": "e2336a874743ca13f39b769f13c71203e4f4f42692e5e315fe709bc1d8efd999",
+   "epigrafes_conferidas": [
+    "8090"
+   ],
+   "observacao_numero": "A epígrafe do anexo traz 8.090, número de outra lei (23/04/2026); a ficha, a ementa e a sequência confirmam este."
+  },
+  "9374": {
+   "sha256_fonte": "4689d8d48cfe5107b2cd17c44d2a5f837ddf28e68c768b28c177edb3b98640ba",
+   "data": "2026-09-01",
+   "observacao_data": "Data da epígrafe no texto integral; a ficha do SAPL traz 02/09/2026."
+  },
+  "9382": {
+   "sha256_fonte": "8a798b5d26eb866a6ee7f510c234b11be1bb52ea6338fe085ba752dc38dfefd9",
+   "epigrafes_conferidas": [
+    "8200"
+   ],
+   "observacao_numero": "A epígrafe do anexo traz 8.200, número de outra lei (09/09/2026); a ficha, a ementa e a sequência confirmam este."
+  },
+  "9402": {
+   "sha256_fonte": "9dc3b242595eee7363c916b08ac8e96eb44d4666f51172092a4d7e4358d19010",
+   "data": "2026-09-24",
+   "observacao_data": "Data da epígrafe no texto integral; a ficha do SAPL traz 05/10/2026."
+  },
+  "9414": {
+   "sha256_fonte": "77b52d5828121b2004a5023392b6ba3fbaa33f1984f4f1a31a872a485f94e667",
+   "data": "2026-10-29",
+   "observacao_data": "Data da epígrafe no texto integral; a ficha do SAPL traz 29/11/2026."
+  },
+  "9416": {
+   "sha256_fonte": "ff1be4daee5ee5f55d03ae943568a17efdbd0866026f813a866261a0ed14444c",
+   "data": "2026-11-04",
+   "observacao_data": "Data da epígrafe no texto integral; a ficha do SAPL traz 03/11/2026."
+  }
+ }
+}
