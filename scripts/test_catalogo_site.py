@@ -439,6 +439,19 @@ def no_site(secoes, programa, entrada):
     return json.loads(r.stdout)
 
 
+class MotivoDaPendencia(unittest.TestCase):
+    def test_o_jargao_da_revisao_vira_frase_e_o_resto_fica_como_esta(self):
+        for motivo, inicio in (("Suplemento próprio referido pelo decreto ausente da transcrição: somente fecho, assinaturas, nota", "O ato remete a um anexo que a página"),
+                               ("Comando proprio remete a anexo deste decreto; a transcricao termina em assinaturas", "O ato remete a um anexo que a página"),
+                               ("Ponteiro bibliográfico isolado substitui ou remete a suplemento", "No lugar de um anexo, a fonte traz só a indicação"),
+                               ("Objeto próprio aprovado: representação integral ainda não comprovada; suspeita", "O ato aprova ou cita um anexo que não foi achado"),
+                               ("Objeto próprio aprovado: aviso explícito de omissão na fonte textual", "A fonte avisa que uma parte do ato"),
+                               ("A Assembleia só publica a ficha do decreto no catálogo.", "A Assembleia só publica a ficha do decreto no catálogo."),
+                               ("falta o anexo I", "falta o anexo I")):
+            with self.subTest(motivo):
+                self.assertTrue(catalogo_site.motivo_legivel(motivo).startswith(inicio), catalogo_site.motivo_legivel(motivo))
+
+
 @com_o_site
 class Situacao(unittest.TestCase):
     def test_a_pagina_da_norma_segue_a_mesma_regra(self):

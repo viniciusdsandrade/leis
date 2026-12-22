@@ -28,6 +28,7 @@ test_catraca_robots.py
 test_cmbh_sil.py
 test_cmrj.py
 test_colisoes_lote_municipal.py
+test_coletar_relacoes_federais.py
 test_colunas_sapl.py
 test_comum_decodificar.py
 test_comum_executar.py
@@ -67,6 +68,7 @@ test_granularidade_sapl.py
 test_html2md_listas.py
 test_html2md_posicoes.py
 test_identidade_decreto.py
+test_identidade_decreto_ementa.py
 test_identidade_decreto_revisao.py
 test_imagens_pdf_sapl.py
 test_indice_materializacao_ta_v5.py
