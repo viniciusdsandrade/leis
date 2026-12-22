@@ -25,7 +25,7 @@ O GOVERNADOR DO ESTADO DE RONDÔNIA, fa go saber que a Assembléia Legislativa d
 
 **§ 1°** - O montante proveniente da apli cação do percentual de que trata este artigo, poderá ser parce lado em até 3 (três) prestações.
 
-**§ 29** - Os benefícios de que trata o "caput" deste artigo, só serão usufruídos pelos contribuin tes - infratores que saldarem seus débitos no prazo de 90 ( no venta) dias da publicação da presente Lei.
+**§ 2º** - Os benefícios de que trata o "caput" deste artigo, só serão usufruídos pelos contribuin tes - infratores que saldarem seus débitos no prazo de 90 ( no venta) dias da publicação da presente Lei.
 
 **§ 3º** - Os efeitos do disposto neste ar tigo não geram direito à devolução de multas já quitadas.
 

@@ -51,9 +51,9 @@ III - especial, com os proventos integrais, des de que, contando no mínimo 45 (
 
 Parágrafo Único - A verificação e a \_ cessação da incapacidade para o võo declaradas pela Diretoria de Saúde do Ministério da Aeronáutica, não impede o exame pelo Serviço de Saude do Estado. será
 
-**Art. 49** - O provento da aposentadoria calculado com as vantagens de caráter permanente e revisto na mesma data e proporção, sempre que se modificar a remuneração dos servidores em atividade.
+**Art. 4º** - O provento da aposentadoria calculado com as vantagens de caráter permanente e revisto na mesma data e proporção, sempre que se modificar a remuneração dos servidores em atividade.
 
-**Art. 50** - O Piloto de Aviação, servidor públi co estadual, será sujeito ao Regime Jurídico Único disciplinado pela Lei Nº 4.546, de 29 de setembro de 1992 e regulado pelo Decreto Nº 8.864, de 24 de fevereiro de 1993, sem prejuizo da apli cação da Lei Federal Nº 7.183, de 05 de abril de 1984 e outras regras legais pertinentes ao Ministério da Aeronáutica, no que couber .
+**Art. 5º** - O Piloto de Aviação, servidor públi co estadual, será sujeito ao Regime Jurídico Único disciplinado pela Lei Nº 4.546, de 29 de setembro de 1992 e regulado pelo Decreto Nº 8.864, de 24 de fevereiro de 1993, sem prejuizo da apli cação da Lei Federal Nº 7.183, de 05 de abril de 1984 e outras regras legais pertinentes ao Ministério da Aeronáutica, no que couber .
 
 Parágrafo Único - É condição essencial para a admissão de Piloto de Aviação, no serviço público estadual, a prova de habilitação expedida pelo Ministério da Aeronáutica prestação de concurso público, na forma da Lei.
 

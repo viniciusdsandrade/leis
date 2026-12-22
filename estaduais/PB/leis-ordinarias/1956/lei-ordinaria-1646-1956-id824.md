@@ -25,7 +25,7 @@ O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta 
 
 **§ 2°** - O DER obriga-se a iniciar a construção dos edificios necessários às suas instalações dentro do praso de três (3) anos, contados da publicação da presente Le1.
 
-**§ 30** - Revertera ao Estado o terreno cuja dos- ção é autorizada pelà presente Lei, se findo o prazo previato no parágrafo anterior, não houver o DER iniciado as construções • que se destina o mesmo terreno.
+**§ 3º** - Revertera ao Estado o terreno cuja dos- ção é autorizada pelà presente Lei, se findo o prazo previato no parágrafo anterior, não houver o DER iniciado as construções • que se destina o mesmo terreno.
 
 PUBLICADA NO DIARIO OFICIAL DE 27-DEZEMBRO-1956. GABINETE CIVIL, 27-DEZEMBRO-1956. T SBORETARIO DO GOVERNO\*\*
 

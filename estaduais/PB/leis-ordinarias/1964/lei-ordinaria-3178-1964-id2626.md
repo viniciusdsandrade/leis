@@ -27,7 +27,7 @@ O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e
 
 **Art. 3º** - A subvenção fixada no art. 19, poderá ser au - mentada, a critério do Chefe do Govêrno, de modo igual, considerando-se a previsão orçamentáría de cada exercício.
 
-**§ 19** - Para a consignação da subvenção ordinária aludida,
+**§ 1º** - Para a consignação da subvenção ordinária aludida,
 
 PUBLICADO NOS DESTA DATA • 13\_64 Em 17
 

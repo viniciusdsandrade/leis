@@ -33,7 +33,7 @@ VII - Mantidas as raspaccivas antononias, o Procurad Goral o os Procuradores do 
 
 Е. Г. - CASA CIVIL DO GOVERNADOR
 
-§ 10
+§ 1º
 
 § 2°
 
@@ -103,7 +103,7 @@ VI - Aos 69 • 7° Promotores de Justiça, funcionarem nos demais feitos crinin
 
 **§ 1º** - Ficam ressalvados os direitos adquiridos dos Pronotores de Justiça Substitutos efetivos, de 2a, entrância, da Capital • de Campina Grande, de que trata a Lei n° 3.322, de 04 de junho de 1965, aos quais compete atender a substituição dos titula ros das rospectivas Comarcas o das Comarcas visinhas, modiante do- signação do Procurador Coral da Justiça.
 
-**§ 20** - Pican extintos, è nodida que vagarem, Os CAr gos de Promotores de Justiça Substitutos efetivos, de segunda •n- o que trata o ¡ anterior. trancia,
+**§ 2º** - Pican extintos, è nodida que vagarem, Os CAr gos de Promotores de Justiça Substitutos efetivos, de segunda •n- o que trata o ¡ anterior. trancia,
 
 **Art. 66** - Nas comarcas do primeira entrância os Pro serão substituídos pelos Pronotores Substitutos e. na fal motoros, Justiça ta destes, pelos Adjuntos de Promotor ou por Promotor de de outra comarca de igual entrância.
 
@@ -205,7 +205,7 @@ III - prática roitorada de falta puaível con pena do advertência.
 
 **§ 2°** - Para atendimento de concosado de pesão de que trata oste artizo, o istado complementará a que for concodida palo Instituto de Providóncia do Astado de Paraíba.
 
-**§ 30** - Terá direito à pensão o f11ho do membro do Ministório páblico que, por defoito físico ou moléstia incurável .
+**§ 3º** - Terá direito à pensão o f11ho do membro do Ministório páblico que, por defoito físico ou moléstia incurável .
 
 E. P. - CASA CIVIL DO GOVERNADOR 10. não possa prover a própria subsistência e não tenha condições eco- nônicas de fazê-lo. s 4° - perderá o direito à pensão, a viúva que contrair novas núpcias ou o menor cuja incapacidado cessar.
 

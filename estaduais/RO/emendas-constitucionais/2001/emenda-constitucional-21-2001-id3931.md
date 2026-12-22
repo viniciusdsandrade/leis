@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Emenda Constitucional nº 21, de 03 de julho de 2001
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 · yf{lr DEP • DEDÉ MELO E OU ROS ~r ~/ttOf. J~.3. I Di;" ~; 3C; <0~ -J.4 ·J·(lOJ<l
 
 EMENDA CONSTITUCIONAL N° 021/2001
@@ -47,7 +49,7 @@ I - a ordem cronológica somente poderá ser desobedecida ocorrendo relevantes r
 
 **Art. 22.** O servidor que for pai, mãe, tutor ou tutora, curador ou curadora, ou responsável pela criação, educação e proteção de portadores de deficiência fisica e de excepcionais que estejam sob tratamento terapêutico, terá direito a ser dispensado do cumprimento de até cinqüenta por cento da carga horária semanal, sem prejuízo de sua integral remuneração.
 
-**§ 10** •.......•..•.........•••••......•.•.•••••.•••••••..•.•......••••••••••••.•..•.......•....................................................•..•............
+**§ 1º** •.......•..•.........•••••......•.•.•••••.•••••••..•.•......••••••••••••.•..•.......•....................................................•..•............
 
 **§ 2°.** O ~ervidor beneficiado terá a concessão de que trata este artigo, pelo prazo de um ano, podendo ser renovado.
 
@@ -109,7 +111,7 @@ Art.240.
 
 "Art.136-A. Programação constante da lei orçamentária anual, decorrentes de Emendas de parlamentares é de execução obrigatória, até o limite estabelecido em lei.
 
-**§ 10.** As dotações decorrentes de emendas de parlamentares serão identificadas na lei orçamentária anual.
+**§ 1º.** As dotações decorrentes de emendas de parlamentares serão identificadas na lei orçamentária anual.
 
 **§ 2°.** São vedados o cancelamento ou o contingenciame cutivo, de dotação constante da lei orçamentária anual, deco
 

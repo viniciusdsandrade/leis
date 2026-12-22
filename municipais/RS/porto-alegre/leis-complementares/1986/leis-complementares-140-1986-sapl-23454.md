@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; Processo 3099030990/198
 fonte: "https://legislacao.portoalegre.rs.gov.br/norma/23454"
 fonte_texto: "https://legislacao.portoalegre.rs.gov.br/media/sapl/public/normajuridica/sirel/lc%20140.pdf"
 sha256_fonte: "4c43afe712a3f979e18facf823f840a0b76505ad6d0d0d8a9f7d2f1022b1eab2"
-sha256_texto: "e99045334938c469086644c78d6e1245c7f25dd6e0ddb420fb800ef765550e71"
+sha256_texto: "583d7c8df20da526c56f254c241a592dc0b30e5147218e23ded906b7fab0062b"
 baixado_em: "2026-12-07"
 ---
 
@@ -81,7 +81,7 @@ VI - verificar o atendimento das condições previstas no art. 3º desta Lei par
 
 **§ 2º** - As edificações existentes à data desta Lei, que não se destinem vidades vigorante na respectiva Unidade Territorial de Planejamento, ou sejam consideradas toleradas, nos termos do artigo 96, inciso I, da Lei Complementar nº 43, de 21 de julho de 1979.
 
-**§39** - Fica estabelecido o prazo de 180 (cento e oitenta) dias, a contar da data do registro do loteamento, devidamente regularizado, no Ofício Imobiliário competente, ou da py blicação do respectivo edital de chamamento, para os interessados requererem a regularização das edificações autorizada no presente artigo.
+**§3º** - Fica estabelecido o prazo de 180 (cento e oitenta) dias, a contar da data do registro do loteamento, devidamente regularizado, no Ofício Imobiliário competente, ou da py blicação do respectivo edital de chamamento, para os interessados requererem a regularização das edificações autorizada no presente artigo.
 
 **§ 4º** - Fica isenta do pagamento da taxa de licença para execução de obras, prevista na legislação municipal, a re gularização das edificações deferida na forma desta Lei, quando relativa a residência unifamiliares. o disposto nos parágrafos pri
 

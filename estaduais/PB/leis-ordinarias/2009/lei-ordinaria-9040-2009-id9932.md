@@ -67,7 +67,7 @@ VI - as tradições, os costumes,. rituais, as festas das comunidades, manifesta
 
 VII - outros bens e direitos de valor cultural, artístico, estético, histórico, natural, paisaglstico e cientifico de interesse de preservação ou protegidos pelo Estado.
 
-**§ 20** São medidas administrativas de proteçao ao patrimônio cultural a que se refere o inciso IV deste artigo se farão mediante:
+**§ 2º** São medidas administrativas de proteçao ao patrimônio cultural a que se refere o inciso IV deste artigo se farão mediante:
 
 I - inventário 11 - fiscalização; 111 - tombamento;
 

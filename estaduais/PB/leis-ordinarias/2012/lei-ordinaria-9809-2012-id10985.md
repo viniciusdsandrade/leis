@@ -71,11 +71,11 @@ li - exame de aptidão fisica e mental; l i - exame escrito sobre a integralidad
 
 IV - exame de direção veicular, realizado pelo DETRAN-PB, em veículo na categoria pretendida.
 
-**§ 10** O candidato reprovado ou que, por motivo justificado, faltar aos exames de aptidão fisica e mental poderá renová-los por (02) duas vezes sem qualquer ônus.
+**§ 1º** O candidato reprovado ou que, por motivo justificado, faltar aos exames de aptidão fisica e mental poderá renová-los por (02) duas vezes sem qualquer ônus.
 
 **§ 2°** O candidato reprovado ou que, por motivo justificado, faltar aos exames teórico-técnicos e prática de direção veicular poderão renová-los por 05 (cinco) vezes sem qualquer ônus.
 
-**§ 30** O candidato que abandonar o processo após a realização de qualquer exame, ou que não o concluir no prazo de 12 (doze) meses, ficará impossibilitado de participar do programa pelo prazo de 02 (dois) anos.
+**§ 3º** O candidato que abandonar o processo após a realização de qualquer exame, ou que não o concluir no prazo de 12 (doze) meses, ficará impossibilitado de participar do programa pelo prazo de 02 (dois) anos.
 
 **Art. 5°** O Estado da Paraíba, através do Departamento Estadual de Trânsito da Paraíba - DETRAN-PB, arcará com as despesas relativas aos cursos teórico-técnicos e de prática de direção veicular, ministrados pelos Centros de Formação de Condutores - CFCs, na forma prevista em Portaria regulamentadora da Superintendência.
 

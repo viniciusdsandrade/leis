@@ -55,7 +55,7 @@ h) promover a instalação e o funcionanento de nercados expe didores rurais.
 
 **Art. 3º** - A COPAP terá o capital inicial de duzentos ni - Ihões de cruzeiros ( 200.000.000), dividido en cento e quarenta mil ações ordiná rias o sessenta nil preferenciais, no valor de hun mil cruzeiros (C'1.000) cada.
 
-**§ 18** - Assegurada a posição Majoritária do Estado no capi - tal votante, poderá participar do capital social, através de ações ordinárias ou preferencinis, pessoas físicos, entidades privadas, e entidades públicas federais, estaduais e municionis.
+**§ 1º** - Assegurada a posição Majoritária do Estado no capi - tal votante, poderá participar do capital social, através de ações ordinárias ou preferencinis, pessoas físicos, entidades privadas, e entidades públicas federais, estaduais e municionis.
 
 **§ 2º** - O Govêrno do Estado assezurará o dividendo nínimo de 69 (seis por conto) as pessoas físicas ou jurídicas de dircito privado possuido - ras de ações da COPAP, beu como nos subscritores do cabital inicial da Conha - nhia.
 
@@ -91,7 +91,7 @@ f) a promovor a reserva de áreas de propriedade do Estado e desapropriações n
 
 **Art. 10** - O pcasoal recrutado pela COPAP para os seus serviços será discintinado nela le delação trabalhista e, em nenhuna hinotese, poderá obter a condição e direitos inerentes ao servidor público.
 
-**§ 18** - O sistema de remuneração do pessoal da COPAP ben como os honorários de sua Diretoria serão propostos à Assembléia Geral depois de abro- vados pelo Governador do Estado, nos têrnos fixados pelo reginento interno da En- prêse.
+**§ 1º** - O sistema de remuneração do pessoal da COPAP ben como os honorários de sua Diretoria serão propostos à Assembléia Geral depois de abro- vados pelo Governador do Estado, nos têrnos fixados pelo reginento interno da En- prêse.
 
 § 2s - Aos servidores estaduais postos à sua disposição, ne- diante ato do Chefe do Poder Executivo, a COPAP poderá atribuir complenentação sa lerial equivalento, no mirino, à diferença porventura existente entre o total dos vencimentos, direitos e vantagens cue continuaren nercebendo nos órgãos de origem e a renuneração fixado para qual função no COPIP, nos têrnos da parágrafo ante - pior. Art, 1l - Esta Lei entrará en vigor na data de sua publicação, revozadas as disposições em contrário. Falácio do Governo do Egtado da Paraíba, en João Possos, 12 de janciro de 1967; 790 da Proclanação da República:
 

@@ -89,7 +89,7 @@ Lei n. 73 de 20 de dizenbride 1971 Dispõe sôbre promoção dos Ofici ais da Po
 
 **Art. 7º** - Para promoção por qualquer dos princípios é indispensável: 1) o Curso: - de Formação para promoção aos postos de 2º Tenente a Capitão. - de Aperfeiçoamento do Quadro de Combatentes para a promoção ao i posto de oficial superior. - de aperfeiçoamento para os oficiais dos serviços a critério do ' Comandante Geral, para a promoção aos postos de oficial superior.
 
-**§ 19** - Para êste efeito, a bravura deve ser comprovada em ato ou atos não comuns de coragem, audácia, sentiment do dever, exteriorizados em fei - tos indispensáveis ou úteis às operações militares ou policiais-militares, pe los resultados conseguidos ou pelo exemplo dado à tropa, em obediência à mis são recebida e, ainda, pela capacidade de decidir e agir sob o perigo que de fato se tenha efetivado.
+**§ 1º** - Para êste efeito, a bravura deve ser comprovada em ato ou atos não comuns de coragem, audácia, sentiment do dever, exteriorizados em fei - tos indispensáveis ou úteis às operações militares ou policiais-militares, pe los resultados conseguidos ou pelo exemplo dado à tropa, em obediência à mis são recebida e, ainda, pela capacidade de decidir e agir sob o perigo que de fato se tenha efetivado.
 
 **§ 2º** - A promoção por bravura, no âmbito estadual, será feita pelo Go vernador do Estado, por proposta do Comandante Geral da Polícia Militar.
 
@@ -131,7 +131,7 @@ b) os realizados em cursos de Formação de Oficiais da ativa das Fôrças Armad
 
 6) Quando do Quadro dos Serviços de Intendência e de Saúde, para promoção a Capitão e Major, tempo de serviço mínimo arregimentado,nas seguintes condições : - Serviço de Saúde: 2 (dois) anos como Capitão. - Serviço de Intendência: 3 (três) anos como subalterno e 2 (dois) a nos como Capitão.
 
-**§ 19** - São Cursos de Formação de Oficiais:
+**§ 1º** - São Cursos de Formação de Oficiais:
 
 a) os realizados nas Escolas de Formação da Polícia Militar do Piauí ou em qualquer outra congênere do País;
 
@@ -139,17 +139,17 @@ b) os realizados nos Cursos de Formação de Oficiais da Reserva do Exército, c
 
 b) os realizados em cursos de Formação de Oficiais da ativa das Fôrças Armadas do Brasil.
 
-**§ 22** - Com referência ao item 3 déste artigo, no caso de se verificar a incapacidade definitiva, será o oficial reformado de acôrdo com o que prescre ve a Lei de Inatividade; no caso de incapacidade temporária, ser-lhe-á dispen sado, para o acesso ao posto imediato, o requisito a que se refere aquêle item•
+**§ 2º** - Com referência ao item 3 déste artigo, no caso de se verificar a incapacidade definitiva, será o oficial reformado de acôrdo com o que prescre ve a Lei de Inatividade; no caso de incapacidade temporária, ser-lhe-á dispen sado, para o acesso ao posto imediato, o requisito a que se refere aquêle item•
 
 **§ 3º** - As prescrições dos itens 4, 5 e 6 dêste artigo, poderão ser alte radas pelo Poder Executivo, e sòmente por necessidade imperiosa, tendo em vis ta a renovação dos Quadros ou a manutenção do nivelamento entre os postos do Quadro de Combatentes e do Vuadro dos Serviços, podendo ser determinado aumen tos ou reduções de até 50% (cinquenta por cento).
 
-**§ 49** - 0 Poder Executivo regulará, para efeito dêste artigo, as condi - ções de arregimentação para os oficiais do Quadro de Combatentes e dos Serviços, tendo em vista as possibilidades e interêsses da Polícia Militar.
+**§ 4º** - 0 Poder Executivo regulará, para efeito dêste artigo, as condi - ções de arregimentação para os oficiais do Quadro de Combatentes e dos Serviços, tendo em vista as possibilidades e interêsses da Polícia Militar.
 
 **§ 5º** - Ficam dispensados dos itens 5 e 6 dêste artigo: - os oficiais que, no caso de promoção por antiguidade, estejam no exercício de função pública civil; - os oficiais que exercem cargo; considerado; de caráter policial-militar pelo Poder Executivo, e estranho aos Quadros da Polícia Militar do Piauí, até o limite de 4 (quatro) anos; - para os oficiais dos Serviços de Intendência e de Saúde, quando exercendo função específica, respectivamente, de Finanças ou de Subsistência e na Chefia do Serviço de Saúde, ou em Hospital da Polícia Militar do Piauí.
 
 6) Quando do Quadro dos Serviços de Intendência e de Saúde, para promoção a Capitão e Major, tempo de serviço minimo arregimentado,nas seguintes condições : - Serviço de Saúde: 2 (dois) anos como Capitão. - Serviço de Intendência: 3 (três) anos como subalterno e 2 (dois) a nos como Capitão.
 
-**§ 19** - São Cursos de Formação de Oficiais:
+**§ 1º** - São Cursos de Formação de Oficiais:
 
 a) os realizados nas Escolas de Formação da Polícia Militar do Piauí ou em qualquer outra congênere do País;
 
@@ -157,11 +157,11 @@ b) os realizados nos Cursos de Formação de Oficiais da Reserva do Exército, c
 
 b) os realizados em cursos de Formação de Oficiais da ativa das Fôrças Armadas do Brasil.
 
-**§ 22** - Com referência ao item 3 déste artigo, no caso de se verificar a incapacidade definitiva, será o oficial reformado de acôrdo com o que prescre ve a Lei de Inatividade; no caso de incapacidade temporária, ser-lhe-á dispen sado, para o acesso ao posto imediato, o requisito a que se refere aquêle item.
+**§ 2º** - Com referência ao item 3 déste artigo, no caso de se verificar a incapacidade definitiva, será o oficial reformado de acôrdo com o que prescre ve a Lei de Inatividade; no caso de incapacidade temporária, ser-lhe-á dispen sado, para o acesso ao posto imediato, o requisito a que se refere aquêle item.
 
 **§ 3º** - As prescrições dos itens 4, 5 e 6 dêste artigo, poderão ser alte radas pelo Poder Executivo, e sòmente por necessidade imperiosa, tendo em vis ta a renovação dos Quadros ou a manutenção do nivelamento entre os postos do Quadro de Combatentes e do Vuadro dos Serviços, podendo ser determinado aumen tos ou reduções de até 50% (cinquenta por cento).
 
-**§ 49** - 0 Poder Executivo regulará, para efeito dêste artigo, as condi - ções de arregimentação para os oficiais do Quadro de Combatentes e dos Serviços, tendo em vista as possibilidades e interêsses da Polícia Militar.
+**§ 4º** - 0 Poder Executivo regulará, para efeito dêste artigo, as condi - ções de arregimentação para os oficiais do Quadro de Combatentes e dos Serviços, tendo em vista as possibilidades e interêsses da Polícia Militar.
 
 **§ 59** - Ficam dispensados dos itens 5 e 6 dêste artigo: - os oficiais que, no caso de promoção por antiguidade, estejam no exercício de função pública civil; - os oficiais que exercem cargo; considerado, de caráter policial-militar pelo Poder Executivo, e estranho aos Quadros da Polícia Militar do Piauí, até o limite de 4 (quatro) anos; - para os oficiais dos Serviços de Intendência e de Saúde, quando exercendo função específica, respectivamente, de Finanças ou de ‚do Serviço de Saúde, ou em Hospital da Subsistência e na Chefia Polícia Militar do Piauí.
 
@@ -169,7 +169,7 @@ b) os realizados em cursos de Formação de Oficiais da ativa das Fôrças Armad
 
 **Art. 82** - O tempo de serviço computável ou não para fins de promoção e o início e término de sua contagem são regulados pelas Leis de Inatividade dos Militares e de Movimento de Quadros.
 
-**§ 12** - O tempo correspondente ao desempenho de cargo ou posto superior será contado como se todo êle fôsse passado no exercício do cargo de ser verdadeiro posto
+**§ 1º** - O tempo correspondente ao desempenho de cargo ou posto superior será contado como se todo êle fôsse passado no exercício do cargo de ser verdadeiro posto
 
 **§ 29** - O exercício de comando interino de Corpo de Tropa, de Chefia ou Direção de Organização Policial-Militar, por tempo igual ou superior a seis (6) meses consecutivos, será computado como comando, chefia ou direção efeti- vao
 
@@ -177,7 +177,7 @@ b) os realizados em cursos de Formação de Oficiais da ativa das Fôrças Armad
 
 **Art. 82** - O tempo de serviço computável ou não para fins de promoção e o início e término de sua contagem são regulados pelas Leis de Inatividade dos Militares e de Movimento de Quadros.
 
-**§ 10** - O tempo correspondente ao desempenho de cargo ou posto superior será contado como se todo êle fôsse passado no exercício do cargo de ser verdadeiro posto
+**§ 1º** - O tempo correspondente ao desempenho de cargo ou posto superior será contado como se todo êle fôsse passado no exercício do cargo de ser verdadeiro posto
 
 **§ 2º** - O exercício de comando interino de Corpo de Tropa, de Chefia ou Direção de Organização Policial-Militar, por tempo igual ou superior a seis (6) meses consecutivos, será computado como comando, chefia ou direção efetiva.
 
@@ -269,9 +269,9 @@ art. 9º.
 
 **Art. 18** - As vagas abertas em cada posto, em um ou mais Quadros caberão aos oficiais de posto imediatamente inferior: - as de antiguidade, aos de turma de formação mais antiga; - as de merecimento, obedecendo à ordem do respectivo Quadro de Acesso•
 
-**§ 19** - Para efeito dêste artigo, as turmas de formação constituídas de oficiais que concluiram os respectivos cursos de formação em segunda época, se rão considerados como complemento final da turma de formação anterior.
+**§ 1º** - Para efeito dêste artigo, as turmas de formação constituídas de oficiais que concluiram os respectivos cursos de formação em segunda época, se rão considerados como complemento final da turma de formação anterior.
 
-**§ 29** - A distribuição das vagas a que se refere éste artigo, far-se-á , separadamente, pelos princípios de antiguidade e merecimento, na conformidade do art. 12, em quantidades proporcionais ao número de oficiais incluídos nos respectivos "Quadros de Acesso".
+**§ 2º** - A distribuição das vagas a que se refere éste artigo, far-se-á , separadamente, pelos princípios de antiguidade e merecimento, na conformidade do art. 12, em quantidades proporcionais ao número de oficiais incluídos nos respectivos "Quadros de Acesso".
 
 **§ 3º** - Nos Serviços, as vagas abertas em cada posto e Serviço caberão ' aos ificiais de posto imediatamente inferior, obedecendo, dentro de cada prin cípio, os mesmos critérios estabelecidos para o Quadro de Combatentes.
 
@@ -283,9 +283,9 @@ art. 9º.
 
 **Art. 18** - As vagas abertas em cada posto, em um ou mais Quadros caberão aos oficiais de posto imediatamente inferior: - as de antiguidade, aos de turma de formação mais antiga; - as de merecimento, obedecendo à ordem do respectivo Quadro de Acesso•
 
-**§ 19** - Para efeito dêste artigo, as turmas de formação constituídas de oficiais que concluiram os respectivos cursos de formação em segunda época, se rão considerados como complemento final da turma de formação anterior.
+**§ 1º** - Para efeito dêste artigo, as turmas de formação constituídas de oficiais que concluiram os respectivos cursos de formação em segunda época, se rão considerados como complemento final da turma de formação anterior.
 
-**§ 29** - A distribuição das vagas a que se refere éste artigo, far-se-á , separadamente, pelos princípios de antiguidade e merecimento, na conformidade do art. 12, em quantidades proporcionais ao número de oficiais incluídos nos respectivos "Quadros de Acesso".
+**§ 2º** - A distribuição das vagas a que se refere éste artigo, far-se-á , separadamente, pelos princípios de antiguidade e merecimento, na conformidade do art. 12, em quantidades proporcionais ao número de oficiais incluídos nos respectivos "Quadros de Acesso".
 
 **§ 3º** - Nos Serviços, as vagas abertas em cada posto e Serviço caberão ' aos ificiais de posto imediatamente inferior, obedecendo, dentro de cada prin cípio, os mesmos critérios estabelecidos para o Quadro de Combatentes.
 
@@ -297,7 +297,7 @@ art. 9º.
 
 **Art. 18** - As vagas abertas em cada posto, em um ou mais Quadros caberão aos oficiais de posto imediatamente inferior: - as de antiguidade, aos de turma de formação mais antiga; - as de merecimento, obedecendo è ordem do respectivo Quadro de Acesso•
 
-**§ 19** - Para efeito dêste artigo, as turmas de formação constituídas de oficiais que concluiram os respectivos cursos de formação em segunda época, se rão considerados como complemento final da turma de formação anterior.
+**§ 1º** - Para efeito dêste artigo, as turmas de formação constituídas de oficiais que concluiram os respectivos cursos de formação em segunda época, se rão considerados como complemento final da turma de formação anterior.
 
 **§ 2º** - A distribuição das vagas a que se refere êste artigo, far-se-á , separadamente, pelos princípios de antiguidade e merecimento, na conformidade do art. 12, em quantidades proporcionais ao número de oficiais incluídos nos respectivos "Quadros de Acesso".
 
@@ -313,7 +313,7 @@ declarados Aspirante-a-Oficial ou nomeados no mesmo dia, classificados por ordem
 
 § 3e - O deslocamento do último elemento de uma turma de formação, por melhoria ou perda de sua posição hierárquica, decorrente de causas legais,a carretará, para o elemento que o anteceda imediatamente na turma, a ocupa - ção do fim da turma.
 
-**§ 49** - A antiguidade dos oficiais R/2 do Exército, nomeados, em uma mes na data, oficiais da Polícia Militar do Piaúí, será determinada obedecendo à escala de prioridade abaixo: - pelo posto obtido na Reserva do Exército; - pelo tempo de serviço no Exército, contados os tempos de CPOR e dos estágios de instrução e de serviço; - se pertencentes a mesma turma de formação, pela classificação na tur ma, se houver; - pela idade.
+**§ 4º** - A antiguidade dos oficiais R/2 do Exército, nomeados, em uma mes na data, oficiais da Polícia Militar do Piaúí, será determinada obedecendo à escala de prioridade abaixo: - pelo posto obtido na Reserva do Exército; - pelo tempo de serviço no Exército, contados os tempos de CPOR e dos estágios de instrução e de serviço; - se pertencentes a mesma turma de formação, pela classificação na tur ma, se houver; - pela idade.
 
 **Art. 20** - A Lei de Organização dos Quadros de Efetivos regulará as ou tras condições para efeito do art. 17.
 
@@ -325,7 +325,7 @@ declarados Aspirante-a-Oficial ou nomeados no mesmo dia, classificados por ordem
 
 § 3e - O deslocamento do último elemento de uma turma de formação, por melhoria ou perda de sua posição hierárquica, decorrente de causas legais,a carretará, para o elemento que o anteceda imediatamente na turma, a ocupa - ção do fim da turma.
 
-**§ 49** - A antiguidade dos oficiais R/2 do Exército, nomeados, em uma mes na data, oficiais da Polícia Militar do Piaúí, será determinada obedecendo à escala de prioridade abaixo: - pelo posto obtido na Reserva do Exército; - pelo tempo de serviço no Exército, contados os tempos de CPOR e dos estágios de instrução e de serviço; - se pertencentes a mesma turma de formação, pela classificação na tur ma, se houver; - pela idade.
+**§ 4º** - A antiguidade dos oficiais R/2 do Exército, nomeados, em uma mes na data, oficiais da Polícia Militar do Piaúí, será determinada obedecendo à escala de prioridade abaixo: - pelo posto obtido na Reserva do Exército; - pelo tempo de serviço no Exército, contados os tempos de CPOR e dos estágios de instrução e de serviço; - se pertencentes a mesma turma de formação, pela classificação na tur ma, se houver; - pela idade.
 
 **Art. 20** - A Lei de Organização dos Quadros de Efetivos regulará as ou tras condições para efeito do art. 17.
 
@@ -337,7 +337,7 @@ declarados Aspirante-a-Oficial ou nomeados no mesmo dia, classificados por ordem
 
 § 3e - O deslocamento do último elemento de uma turma de formação, por melhoria ou perda de sua posição hierárquica, decorrente de causas legais,a carretará, para o elemento que o anteceda imediatamente na turma, a ocupa - ção do fim da turma.
 
-**§ 49** - A antiguidade dos oficiais R/2 do Exército, nomeados, em uma mes na data, oficiais da Polícia Militar do Piaúí, será determinada obedecendo à escala de prioridade abaixo: - pelo posto obtido na Reserva do Exército; - pelo tempo de serviço no Exército, contados os tempos de CPOR e dos estágios de instrução e de serviço; - se pertencentes a mesma turma de formação, pela classificação na tur ma, se houver; - pela idade.
+**§ 4º** - A antiguidade dos oficiais R/2 do Exército, nomeados, em uma mes na data, oficiais da Polícia Militar do Piaúí, será determinada obedecendo à escala de prioridade abaixo: - pelo posto obtido na Reserva do Exército; - pelo tempo de serviço no Exército, contados os tempos de CPOR e dos estágios de instrução e de serviço; - se pertencentes a mesma turma de formação, pela classificação na tur ma, se houver; - pela idade.
 
 **Art. 20** - A Lei de Organização dos Quadros de Efetivos regulará as ou tras condições para efeito do art. 17.
 
@@ -351,7 +351,7 @@ declarados Aspirante-a-Oficial ou nomeados no mesmo dia, classificados por ordem
 
 **§ 3º** - Aprovados pelo Comandante Geral, os Quadros de Acesso serão pu blicados em Boletim Reservado da Polícia Militar, dentro de prazo de 6 (cin co) dias, para conhecimento exclusivo dos oficiais.
 
-**§ 49** - Ao foicial que discordar de sua classificação ou de qualquer de seu concorrente no Quadro de Acesso, caberá, no prazo de 10 (dez) dias, a contar da leitura do Boletim, a que se refere o parágrafo anterior, na Orga nização Policial-Militar em que estiver servindo, recurso ao Comandante Geral.
+**§ 4º** - Ao foicial que discordar de sua classificação ou de qualquer de seu concorrente no Quadro de Acesso, caberá, no prazo de 10 (dez) dias, a contar da leitura do Boletim, a que se refere o parágrafo anterior, na Orga nização Policial-Militar em que estiver servindo, recurso ao Comandante Geral.
 
 **Art. 22** - O número de oficiais a constituir o Quadro de Acesso pelo ' princípio de merecinento será, no mínimo, igual a duas terças partes do número de vagas para cada posto.
 
@@ -367,7 +367,7 @@ declarados Aspirante-a-Oficial ou nomeados no mesmo dia, classificados por ordem
 
 **§ 3º** - Aprovados pelo Comandante Geral, os Quadros de Acesso serão pu blicados em Boletim Reservado da Polícia Militar, dentro de prazo de 6 (cin co) dias, para conhecimento exclusivo dos oficiais.
 
-**§ 49** - Ao foicial que discordar de sua classificação ou de qualquer de seu concorrente no Quadro de Acesso, caberá, no prazo de 10 (dez) dias, a contar da leitura do Boletim, a que se refere o parágrafo anterior, na Orga nização Policial-Militar em que estiver servindo, recurso ao Comandante Geral.
+**§ 4º** - Ao foicial que discordar de sua classificação ou de qualquer de seu concorrente no Quadro de Acesso, caberá, no prazo de 10 (dez) dias, a contar da leitura do Boletim, a que se refere o parágrafo anterior, na Orga nização Policial-Militar em que estiver servindo, recurso ao Comandante Geral.
 
 **Art. 22** - O número de oficiais a constituir o Quadro de Acesso pelo ' princípio de merecinento será, no mínimo, igual a duas terças partes do número de vagas para cada posto.
 
@@ -377,7 +377,7 @@ CAPITULO VII Da Organização dos Quadros de Acesso
 
 **Art. 21** - Quadrosde Acesso são relações de oficiais em condições de serem promovidos pelos principios de antiguidade e merecimento, organizados segundo o disposto nesta lei.
 
-**§ 19** - Só os óficiais incluídos nos Quadros de Acesso poderão ser pro movidos pelos princípios mencionados neste artigo.
+**§ 1º** - Só os óficiais incluídos nos Quadros de Acesso poderão ser pro movidos pelos princípios mencionados neste artigo.
 
 **§ 2º** - Esses Quadros serão organizados, separadamente, e por Quadro | de Combatentes e de Serviços, para as promoções por antiguidade e merecimen to e deverão ser submetidos à consideração do Comandante Geral da Polícia ' Militar, normalmente, até o dia 15 dos meses de fevereiro e agôsto de cada ano, ou, extraordinàriamente, quando aquela autoridade determinar. '§ 32 - Aprovados pelo Comandante Geral, os Quadros de Acesso serão pu blicados em Boletim Reservado da Polícia Militar, dentro de prazo de 6 (cin co) dias, para conhecimento exclusivo dos oficiais.
 
@@ -535,23 +535,23 @@ CAPITULO VII Da Organização dos Quadros de Acesso
 
 ver agregado em consequência de: 1) licença para tratar de interêssesparticulares; 2) cumprimento de sentença; 3) deserção; 4) extrativio ou desaparecimento; 5) achar-se "sub-judice".
 
-**§ 19** - O oficial agregado pelos motivos abaixo discriminados só concorrerá à promoção por antiguidade: 1) no exercício de cargo público civil temporário ou de funções ci vis consideradas de caráter ou de interêsse militar; 2) quando julgado incapaz temporèriamente, para o serviço militar, após 1 (um) ano de moléstia continuada; 3) em gôzo de licença para tratamento de saúde de pessoa da famí - lia, por prazo superior a 6 (seis) meses; 4) em gôzo de licença para aperfeiçoar seus conhecimentos técnicos ou realizar estudos, no País ou no estrangeiro, por conta pró - pria; 5) em gôzo de licença para exercer atividades de sua especialidade em organizações civis.
+**§ 1º** - O oficial agregado pelos motivos abaixo discriminados só concorrerá à promoção por antiguidade: 1) no exercício de cargo público civil temporário ou de funções ci vis consideradas de caráter ou de interêsse militar; 2) quando julgado incapaz temporèriamente, para o serviço militar, após 1 (um) ano de moléstia continuada; 3) em gôzo de licença para tratamento de saúde de pessoa da famí - lia, por prazo superior a 6 (seis) meses; 4) em gôzo de licença para aperfeiçoar seus conhecimentos técnicos ou realizar estudos, no País ou no estrangeiro, por conta pró - pria; 5) em gôzo de licença para exercer atividades de sua especialidade em organizações civis.
 
 **§ 2º** - Para ingressar ou reingressar no duadro de Acesso por merecimento o oficial abrangido pelos itens 1, 2 e 5 do Parágrafo anterior deverá re - verter ào serviço ativo pelo menos 90 (noventa) dias antes da data da promo - ção.
 
 **§ 3º** - 0 oficial que reverter ao serviço ativo nas condições do Parágra fo anterior não poderá voltar ao exercício de qualquer cargo público temporário, antes de decorrido 1 (um) ano da data de sua promoção por qualquer princípio.
 
-**§ 49** - O oficial agregado por motivo de função que só poderá ser exerci da por policial-militar da Ativa, inclusive em qualquer outra fôrça policial-militar, concorrerá à promoção por quqlquer dos princípios.
+**§ 4º** - O oficial agregado por motivo de função que só poderá ser exerci da por policial-militar da Ativa, inclusive em qualquer outra fôrça policial-militar, concorrerá à promoção por quqlquer dos princípios.
 
 ver agregado em consequência de: 1) licença para tratar de interêssesparticulares; 2) cumprimento de sentença; 3) deserção; 4) extrativio ou desaparecimento; 5) achar-se "sub-judice".
 
-**§ 19** - O oficial agregado pelos motivos abaixo discriminados só concorrerá à promoção por antiguidade: 1) no exercício de cargo público civil temporário ou de funções ci vis consideradas de caráter ou de interêsse militar; 2) quando julgado incapaz temporèriamente, para o serviço militar, após 1 (um) ano de moléstia continuada; 3) em gôzo de licença para tratamento de saúde de pessoa da famí - lia, por prazo superior a 6 (seis) meses; 4) em gôzo de licença para aperfeiçoar seus conhecimentos técnicos ou realizar estudos, no País ou no estrangeiro, por conta pró - pria; 5) em gôzo de licença para exercer atividades de sua especialidade em organizações civis.
+**§ 1º** - O oficial agregado pelos motivos abaixo discriminados só concorrerá à promoção por antiguidade: 1) no exercício de cargo público civil temporário ou de funções ci vis consideradas de caráter ou de interêsse militar; 2) quando julgado incapaz temporèriamente, para o serviço militar, após 1 (um) ano de moléstia continuada; 3) em gôzo de licença para tratamento de saúde de pessoa da famí - lia, por prazo superior a 6 (seis) meses; 4) em gôzo de licença para aperfeiçoar seus conhecimentos técnicos ou realizar estudos, no País ou no estrangeiro, por conta pró - pria; 5) em gôzo de licença para exercer atividades de sua especialidade em organizações civis.
 
 **§ 2º** - Para ingressar ou reingressar no duadro de Acesso por merecimento o oficial abrangido pelos itens 1, 2 e 5 do Parágrafo anterior deverá re - verter ào serviço ativo pelo menos 90 (noventa) dias antes da data da promo - ção.
 
 **§ 3º** - 0 oficial que reverter ao serviço ativo nas condições do Parágra fo anterior não poderá voltar ao exercício de qualquer cargo público temporário, antes de decorrido 1 (um) ano da data de sua promoção por qualquer princípio.
 
-**§ 49** - O oficial agregado por motivo de função que só poderá ser exerci da por policial-militar da Ativa, inclusive em qualquer outra fôrça policial-militar, concorrerá à promoção por quqlquer dos princípios.
+**§ 4º** - O oficial agregado por motivo de função que só poderá ser exerci da por policial-militar da Ativa, inclusive em qualquer outra fôrça policial-militar, concorrerá à promoção por quqlquer dos princípios.
 
 #### CAPÍTULO X Do critério para Contagem de pontos
 

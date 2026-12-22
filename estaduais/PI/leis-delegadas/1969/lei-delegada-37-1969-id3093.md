@@ -57,11 +57,11 @@ vas aos processos de aquisição de material e averiguação da idoneidade dos q
 
 **Art. 40** - Os materiais adequados às necessidades do Serviço Público Estadual,‹ verão constar, do Catálogo de Material, organizado e mantido pelo Departamento de . ministração Geral, com as especificações que se fizerem necessárias.
 
-**§ 18** - Para fins de organização e manutenção do Catálogo de Material, os Órgã setoriais prestarão ao Departamento de Administração Geral a colaboração que fôr so.
+**§ 1º** - Para fins de organização e manutenção do Catálogo de Material, os Órgã setoriais prestarão ao Departamento de Administração Geral a colaboração que fôr so.
 
-**§ 20** - Considera-se material de uso comum o utilizado indistintamente pelos d mais órgãos da Administração.
+**§ 2º** - Considera-se material de uso comum o utilizado indistintamente pelos d mais órgãos da Administração.
 
-**§ 30** - Considera-se material de uso específico o destinado a atender aos fins peciais do órgão e não utilizado regularmente pelas demais unidades administrativa
+**§ 3º** - Considera-se material de uso específico o destinado a atender aos fins peciais do órgão e não utilizado regularmente pelas demais unidades administrativa
 
 **Art. 50** - A organização do Catálogo de Material, atenderá, dentre outros crit rios, a classificação orçamentária da despesa.
 
@@ -89,7 +89,7 @@ c) por um servidor designado pelo Diretor do DAG.
 
 Art. 1l -A entrega de material para o Serviço Público Estadual será feita . local e à repartição indicada pelo órgão de compra, a qual atestará sua aceitação.
 
-**§ 10** - São passíveis de exame sumário na ocasião da entrega:
+**§ 1º** - São passíveis de exame sumário na ocasião da entrega:
 
 I - os documentos comerciais de fornecedor;
 
@@ -99,17 +99,17 @@ III - a qualidade de material, por amostragem;
 
 IV - data e local da entrega.
 
-**§ 20** - Em caso de divergência entre o que fôr apurado no exame previsto no p
+**§ 2º** - Em caso de divergência entre o que fôr apurado no exame previsto no p
 
 vas aos processos de aquisição de material e averiguação da idoneidade dos que trans cionam com o Estado.
 
 **Art. 4°** - Os materiais adequados às necessidades do Serviço Publico Estadual, d verão constar, do Catálogo de Material, organizado e mantido pelo Departamento de A ministração Geral, com as especificações que se fizerem necessárias.
 
-**§ 18** - Para fins de organização e manutenção do Catálogo de Material, os Órgão setoriais prestarão ao Departamento de Administração Geral a colaboração que fôr sol citada.
+**§ 1º** - Para fins de organização e manutenção do Catálogo de Material, os Órgão setoriais prestarão ao Departamento de Administração Geral a colaboração que fôr sol citada.
 
-**§ 20** - Considera-se material de uso comum o utilizado indistintamente pelos de mais órgãos da Administração.
+**§ 2º** - Considera-se material de uso comum o utilizado indistintamente pelos de mais órgãos da Administração.
 
-**§ 30** - Considera-se material de uso específico o destinado a atender aos fins peciais do órgão e não utilizado regularmente pelas demais unidades administrativas
+**§ 3º** - Considera-se material de uso específico o destinado a atender aos fins peciais do órgão e não utilizado regularmente pelas demais unidades administrativas
 
 **Art. 5º** - A organização do Catálogo de Material, atenderá, dentre outros crité rios, a classificação orçamentária da despesa.
 
@@ -137,7 +137,7 @@ c) por um servidor designado pelo Diretor do DAG.
 
 **Art. 11** -A entrega de material para o Serviço Público Estadual será feita • local e à repartição indicada pelo órgão de compra, a qual atestará sua aceitação.
 
-**§ 10** - São passíveis de exame sumário na ocasião da entrega:
+**§ 1º** - São passíveis de exame sumário na ocasião da entrega:
 
 I - os documentos comerciais de fornecedor;
 
@@ -147,7 +147,7 @@ III - a qualidade de material, por amostragem;
 
 IV - data e local da entrega.
 
-**§ 20** - Em caso de divergência entre o que côr apurado no axame previsto no pa
+**§ 2º** - Em caso de divergência entre o que côr apurado no axame previsto no pa
 
 aos processos de aquisição de material e averiguação da idoneidade dos que transa Sr lonam com o Estado.
 
@@ -155,9 +155,9 @@ Art. 4a - Os materiais adequados às necessidades do Serviço Público Estadual,
 
 § 1e - Para fins de organização e manutenção do Catálogo de Material, os Órgãos etoriais prestarão ao Departamento de Administração Geral a colaboração que fôr soli itada.
 
-**§ 20** - Considera-se material de uso comum o utilizado indistintamente pelos de- ais órgãos da Administração.
+**§ 2º** - Considera-se material de uso comum o utilizado indistintamente pelos de- ais órgãos da Administração.
 
-**§ 30** - Considera-se material de uso específico o destinado a atender aos fins e¡ •ciais do órgão e não utiligado regularmente pelas demais unidades administrativas.
+**§ 3º** - Considera-se material de uso específico o destinado a atender aos fins e¡ •ciais do órgão e não utiligado regularmente pelas demais unidades administrativas.
 
 **Art. 5º** - A organização do Catálogo de Material, atenderá, dentre outros crité- elos, a classificação orçamentária da despesa.
 
@@ -201,9 +201,9 @@ Art. 4e - Os materiais adequados às necessidades do Serviço Público Estadual,
 
 § 1ª - Para fins de organização e manutenção do Catalogo de Material, os Órgãos setoriais prestarão ao Departamento de Administração Geral a colaboração que for sol] itada.
 
-**§ 20** - Considera-se material de uso comum o utilizado indistintamente pelos de- ais órgãos da Administração.
+**§ 2º** - Considera-se material de uso comum o utilizado indistintamente pelos de- ais órgãos da Administração.
 
-**§ 30** - Considera-se material de uso específico o destinado a atender aos fins gi peciais do órgão e não utilizado regularmente pelas denais unidades administrativas.
+**§ 3º** - Considera-se material de uso específico o destinado a atender aos fins gi peciais do órgão e não utilizado regularmente pelas denais unidades administrativas.
 
 **Art. 5º** - A organização do Catálogo de Material, atenderá, dentre outros critérios, a classificação orçamentária da despesa.
 
@@ -247,9 +247,9 @@ as aos processos de aquisição de material e averiguação da idoneidade dos qu
 
 § 1e - Para fins de organização e manutenção do Catálogo de Material, os Órgãos retoriais prestarão ao Departamento de Administração Geral a colaboração que fôr soli citada.
 
-**§ 20** - Considera-se material de uso comum o utilizado indistintamente pelos de- ais órgãos da Administração.
+**§ 2º** - Considera-se material de uso comum o utilizado indistintamente pelos de- ais órgãos da Administração.
 
-**§ 30** - Considera-se material de uso específico o destinado a atender aos fins g; peciais do órgão e não utilizado regularmente pelas demais unidades administrativas.
+**§ 3º** - Considera-se material de uso específico o destinado a atender aos fins g; peciais do órgão e não utilizado regularmente pelas demais unidades administrativas.
 
 **Art. 50** - A organização do Catálogo de Material, atenderá, dentre outros critérios, a classificação orçamentária da despesa.
 
@@ -277,7 +277,7 @@ c) por um servidor designado pelo Diretor do DAG.
 
 **Art. 11** -A entrega de material para o Serviço Público Estadual será feita • local e à repartição indicada pelo órgão de compra, a qual atestará sua aceitação.
 
-**§ 10** - São passíveis de exame sumário na ocasião da entrega:
+**§ 1º** - São passíveis de exame sumário na ocasião da entrega:
 
 I - os documentos comerciais de fornecedor;
 
@@ -287,7 +287,7 @@ III - a qualidade de material, por amostragem;
 
 IV - data e local da entrega.
 
-**§ 20** - Em caso de divergência entre o que fôr apurado no exame previsto no par
+**§ 2º** - Em caso de divergência entre o que fôr apurado no exame previsto no par
 
 grafo anterior e os laudos constantes dos documentos do órgão recebedor, o material ra aceito condicionalmente, constando êste fato do recibo dado ao fornecedor.
 
@@ -295,9 +295,9 @@ grafo anterior e os laudos constantes dos documentos do órgão recebedor, o mat
 
 **Art. 13** - O recebimento do material será atestado pelo órgão de compra que jul da necessidade de ensaios técnicos.
 
-**§ 10** - No caso de aceitação condicional o recebimento se dará após os ensaios nicos.
+**§ 1º** - No caso de aceitação condicional o recebimento se dará após os ensaios nicos.
 
-**§ 20** - Em qualquer caso assiste ao Estado o direito de promover os ensaios téc cos que julgar necessários. Art. I4 - Todo o material aceito e recebido será obrigatòriamente escriturado contrôle de estoque e passível de tratamento adequado à sua perfeita conservação.
+**§ 2º** - Em qualquer caso assiste ao Estado o direito de promover os ensaios téc cos que julgar necessários. Art. I4 - Todo o material aceito e recebido será obrigatòriamente escriturado contrôle de estoque e passível de tratamento adequado à sua perfeita conservação.
 
 **Parágrafo único** - O material proveniente de Convênios será registrado separada te, anotando-se o Convênio respectivo e os órgãos que utilizarão o material.
 
@@ -329,9 +329,9 @@ grafo anterior e os laudos constantes dos documentos do órgão recebedor, o mat
 
 **Art. 13** - O recebimento do material será atestado pelo órgão de compra que julg da necessidade de ensaios técnicos.
 
-**§ 10** - No caso de aceitação condicional o recebimento se dara após os ensaios t nicos•
+**§ 1º** - No caso de aceitação condicional o recebimento se dara após os ensaios t nicos•
 
-**§ 20** - Em qualquer caso assiste ao Estado o direito de promover os ensaios técn: cos que julgar necessários.
+**§ 2º** - Em qualquer caso assiste ao Estado o direito de promover os ensaios técn: cos que julgar necessários.
 
 **Art. 14** - Todo o material aceito e recebido sera obrigatoriamente escriturado contrôle de estoque e passível de tratamento adequado à sua perfeita conservação. Paragrafo único - O material proveniente de Convênios será registrado separadam te, anotando-se o Convênio respectivo e os órgãos que utilizarão o material.
 
@@ -365,9 +365,9 @@ grafo anterior e os laudos constantes dos documentos do órgão recebedor, o mat
 
 **Art. 13** - O recebimento do material será atestado pelo órgão de compra que julg da necessidade de ensaios técnicos.
 
-**§ 10** - No caso de aceitação condicional o recebimento se dará após os ensaios t nicos.
+**§ 1º** - No caso de aceitação condicional o recebimento se dará após os ensaios t nicos.
 
-**§ 20** - Em qualquer caso assiste ao Estado o direito de promover os ensaios técn cos que julgar necessários.
+**§ 2º** - Em qualquer caso assiste ao Estado o direito de promover os ensaios técn cos que julgar necessários.
 
 **Art. 14** - Todo o material aceito e recebido será obrigatòriamente escriturado contrôle de estoque e passível de tratamento adequado à sua perfeita conservação.
 
@@ -393,17 +393,17 @@ V - das multas aplicadas e das garantias revertidas a favor d Estado, por inadim
 
 **Art. 18** - A Secretaria de Finanças depositará prèviamente em favor do Fundo Ro tativo de Material importância correspondente ao valor estimado dos materiais a serei adquiridos no período, à conta do mencionado Fundo, tendo em vista a programação final seira e a execução dos programas previstos na Lei de Orçamento.
 
-**§ 16** - cabe ao dirigente do Departamento de Administração Geral, em coordenação son o órgão Central de Orçamento e a Secretaria de Finanças, fixar o valor dos depósi. os a serem feitos no início de cada período.
+**§ 1º** - cabe ao dirigente do Departamento de Administração Geral, em coordenação son o órgão Central de Orçamento e a Secretaria de Finanças, fixar o valor dos depósi. os a serem feitos no início de cada período.
 
-**§ 20** - A fim de manter o contrôle dos depósitos e fornecimento a cada Unidade O; gamentária, o Órgão Central de Material manterá conta corrente para cada uma delas.
+**§ 2º** - A fim de manter o contrôle dos depósitos e fornecimento a cada Unidade O; gamentária, o Órgão Central de Material manterá conta corrente para cada uma delas.
 
 **Art. 19** - O Fundo Rotativo de Material tera orçamento próprio aprovado medi. te Decreto do Poder Executivo.
 
-**§ 10** - Nas aquisições de materiais feitas pelo Fundo Rotativo, os empenhos rão emitidos è conta de seu orçamento e a favor do fornecedor.
+**§ 1º** - Nas aquisições de materiais feitas pelo Fundo Rotativo, os empenhos rão emitidos è conta de seu orçamento e a favor do fornecedor.
 
-**§ 20** - Nos fornecimentos feitos pelo Fundo Rotativo aos órgãos da Administr ção, o Órgão Central de Administração Geral emitirá empenhos contra o orçamento d respectivas Unidades Orçamentárias e a favor do Fundo.
+**§ 2º** - Nos fornecimentos feitos pelo Fundo Rotativo aos órgãos da Administr ção, o Órgão Central de Administração Geral emitirá empenhos contra o orçamento d respectivas Unidades Orçamentárias e a favor do Fundo.
 
-**§ 30** - O fornecimento será realizado pelo preço médio ponderado.
+**§ 3º** - O fornecimento será realizado pelo preço médio ponderado.
 
 **Art. 20** - O Dirigente do Departamento de Administração Geral será responsá vel pela administração do Fundo.
 
@@ -423,9 +423,9 @@ c) de cada unidade administrativa, em relação aos bens so sua responsabilidade
 
 § 1ª - Nas aquisições de materiais feitas pelo Fundo Rotativo, os empenhos s! rão emitidos à conta de seu orçamento e a favor do fornecedor.
 
-**§ 20** - Nos fornecimentos feitos pelo Fundo Rotativo aos órgãos da Administração, o Órgão Central de Administração Geral emitirá empenhos contra o orçamento da; respectivas Unidades Orçamentarias e a favor do Fundo.
+**§ 2º** - Nos fornecimentos feitos pelo Fundo Rotativo aos órgãos da Administração, o Órgão Central de Administração Geral emitirá empenhos contra o orçamento da; respectivas Unidades Orçamentarias e a favor do Fundo.
 
-**§ 30** - O fornecimento será realizado pelo preço médio ponderado.
+**§ 3º** - O fornecimento será realizado pelo preço médio ponderado.
 
 **Art. 20** - O Dirigente do Departamento de Administração Geral será responsa - vel pela administração do Fundo.
 
@@ -443,11 +443,11 @@ c) de cada unidade administrativa, em relação aos bens sob sua responsabilidad
 
 **Art. 19** - O Fundo Rotativo de Material teré orçamento próprio aprovado mediar te Decreto do Poder Executivo.
 
-**§ 10** - Nas aquisições de materiais feitas pelo Fundo Rotativo, os empenhos s' rão emitidos à conta de seu orçamento e a favor do fornecedor.
+**§ 1º** - Nas aquisições de materiais feitas pelo Fundo Rotativo, os empenhos s' rão emitidos à conta de seu orçamento e a favor do fornecedor.
 
-**§ 20** - Nos fornecimentos feitos pelo Fundo Rotativo aos órgãos da Administração, o Órgão Central de Administração Geral emitirá empenhos contra o orçamento da: respectivas Unidades Orgamentárias e a favor do Fundo.
+**§ 2º** - Nos fornecimentos feitos pelo Fundo Rotativo aos órgãos da Administração, o Órgão Central de Administração Geral emitirá empenhos contra o orçamento da: respectivas Unidades Orgamentárias e a favor do Fundo.
 
-**§ 30** - O fornecimento será realizado pelo preço médio ponderado.
+**§ 3º** - O fornecimento será realizado pelo preço médio ponderado.
 
 **Art. 20** - O Dirigente do Departamento de Administração Geral será responsá - vel pela administração do Fundo.
 
@@ -509,7 +509,7 @@ vas aos processos de aquisição de material e averiguação da idoneidade dos q
 
 § 2Q - Considera-se material de uso comum o utilizado indistintamente pelos mais órgãos da Administração.
 
-**§ 30** - Considera-se material de uso específico o destinado a atender aos fi peciais do órgão e não utilizado regularmente pelas demais unidades administrati
+**§ 3º** - Considera-se material de uso específico o destinado a atender aos fi peciais do órgão e não utilizado regularmente pelas demais unidades administrati
 
 **Art. 50** - A organização do Catálogo de Material, atenderá, dentre outros cr rios, a classificação orçamentária da despesa.
 
@@ -537,11 +537,11 @@ vas aos processos de aquisição de material e averiguação da idoneidade dos q
 
 Art. 4e - Os materiais adequados às necessidades do Serviço Público Estadual, verão constar, do Catálogo de Material, organizado e mantido pelo Departamento de ministração Geral, com as especificações que se fizerem necessárias.
 
-**§ 10** - Para fins de organização e manutenção do Catálogo de Material, os Órgã setoriais prestarão ao Departamento de Administração Geral a colaboração que fôr sc citada.
+**§ 1º** - Para fins de organização e manutenção do Catálogo de Material, os Órgã setoriais prestarão ao Departamento de Administração Geral a colaboração que fôr sc citada.
 
-**§ 20** - Considera-se material de uso comum o utilizado indistintamente pelos d mais órgãos da Administração.
+**§ 2º** - Considera-se material de uso comum o utilizado indistintamente pelos d mais órgãos da Administração.
 
-**§ 30** - Considera-se material de uso específico o destinado a atender aos fins peciais do órgão e não utilizado regularmente pelas demais unidades administrativa
+**§ 3º** - Considera-se material de uso específico o destinado a atender aos fins peciais do órgão e não utilizado regularmente pelas demais unidades administrativa
 
 **Art. 5º** - A organização do Catálogo de Material, atenderá, dentre outros crit rios, a classificação orçamentária da despesa.
 
@@ -569,11 +569,11 @@ ras aos processos de aquisição de material e averiguação da idoneidade dos q
 
 Art. 4e - Os materiais adequados às necessidades do Serviço Público Estadual, de verão constar, do Catalogo de Material, organizado e mantido pelo Departamento de Ad ministração Geral, com as especificações que se fizerem necessárias.
 
-**§ 18** - Para fins de organização e manutenção do Catálogo de Material, os Órgãos setoriais prestarão ao Departamento de Administração Geral a colaboração que fôr solj citada.
+**§ 1º** - Para fins de organização e manutenção do Catálogo de Material, os Órgãos setoriais prestarão ao Departamento de Administração Geral a colaboração que fôr solj citada.
 
-**§ 20** - Considera-se material de uso comum o utilizado indistintamente pelos demais órgãos da Administração.
+**§ 2º** - Considera-se material de uso comum o utilizado indistintamente pelos demais órgãos da Administração.
 
-**§ 30** - Considera-se material de uso específico o destinado a atender aos fins e peciais do órgão e não utilizado regularmente pelas demais unidades administrativas.
+**§ 3º** - Considera-se material de uso específico o destinado a atender aos fins e peciais do órgão e não utilizado regularmente pelas demais unidades administrativas.
 
 **Art. 5º** - A organização do Catálogo de Material, atenderá, dentre outros critérios, a classificação orçamentária da despesa.
 

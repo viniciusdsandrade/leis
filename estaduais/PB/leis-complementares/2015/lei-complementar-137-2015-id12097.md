@@ -43,7 +43,7 @@ Art. ) ° O art. 205 da Lei Complementar nO 96, de 3 de dezembro de 2010, passa 
 
 "Art. 211.Haverá três Turmas Recursais, duas na Comarca da Capital c uma na Comarca de Campina Grande.
 
-§ 10O Presidente da Turma Recursal será eleito pelos seus integrantes para um mandato de dois anos, vedada a recondução. (NR)
+§ 1ºO Presidente da Turma Recursal será eleito pelos seus integrantes para um mandato de dois anos, vedada a recondução. (NR)
 
 **§ 2°** As Turmas Recursais com sede na Comarca da Capital terão jurisdição nas comarcas que integram as ra e 6<1 Circunscrições.
 

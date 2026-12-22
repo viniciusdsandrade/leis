@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 181, de 11 de dezembro de 1987
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 L/W GOVERNADORIA
 
 T
@@ -129,9 +131,9 @@ V - quatro (4) representantes da Asso ciação dos Deficientes Fisicos de Rondô
 
 VI - um (1) representante da Assembléia Legislativa.
 
-**§ 12** - Os membros de que trata o item IV, membros natos do Conselho, serão os Diretores do Departamento do Trabalho, do Departamento de Desenvolvimento Comunitário e do Departamento de Bem Estar do Menor, da SETRAPS.
+**§ 1º** - Os membros de que trata o item IV, membros natos do Conselho, serão os Diretores do Departamento do Trabalho, do Departamento de Desenvolvimento Comunitário e do Departamento de Bem Estar do Menor, da SETRAPS.
 
-**§ 22** - Os Diretores de Departamento da SETRAPS não poderão exercer os cargos de Presidente e Vice- Presi. dente do CPDR.
+**§ 2º** - Os Diretores de Departamento da SETRAPS não poderão exercer os cargos de Presidente e Vice- Presi. dente do CPDR.
 
 **Art. 82** - Compete ao Governador do Es tado a nomeação dos Conselheiros, mediante lista tríplice apresen tada pelo Secretário de Estado do Trabalho e Promoção Social,após seleção feita pelos órgãos do Conselho, dentre pessoas de ilibada conduta e conhecedoras da área.
 

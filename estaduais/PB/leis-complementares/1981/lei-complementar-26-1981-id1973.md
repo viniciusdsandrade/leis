@@ -23,9 +23,9 @@ O Governador do Estado da Paraíba Faço saber que o Poder Legislativo decreta e
 
 **Art. 1º** - O Estado da Paraíba é dividido em Municípios e estes, em Distritos.
 
-**Art. 29** - O Município é a unidade territorial do Estado, com autonomia política, administrativa e financeira, assegurada nos ter mos da Constituição da República, da Constituição do Estado e desta Lei.
+**Art. 2º** - O Município é a unidade territorial do Estado, com autonomia política, administrativa e financeira, assegurada nos ter mos da Constituição da República, da Constituição do Estado e desta Lei.
 
-**Art. 30** - O nome do Município será o de sua sede que te- rã a categoria de cidade. O distrito sera designado pelo nome da res - pectiva sede, que terá a categoria de vila.
+**Art. 3º** - O nome do Município será o de sua sede que te- rã a categoria de cidade. O distrito sera designado pelo nome da res - pectiva sede, que terá a categoria de vila.
 
 **§ 19** - A transferência da sede do Município dependera de
 
@@ -37,17 +37,17 @@ PUBLICADO NO D. OFICIAL DESTA DATA 12/1081 Em f/'\_ Ignedes
 
 que se tenha apresentado pelo menos cinquenta por cento (50%) dos eleitores inscritos.
 
-**Art. 49** - Na denominação de Município e de Distrito serão obedecidas as seguintes normas:
+**Art. 4º** - Na denominação de Município e de Distrito serão obedecidas as seguintes normas:
 
 I - não se repetirão nomes de cidades ou de vilas jã existentes;
 
 II - não se utilizarão datas, vocabulos estran - geiros, nomes de pessoas vivas e expressões com mais de três palavras, excluídas as partículas gramaticais.
 
-**Art. 59** - A alteração do nome de Município ou de Distrito sera efetuada por lei estadual, após consulta plebiscitária, mediante representação do Município interessado, assinada pelo Prefeito e por dois terços dos membros da Câmara de Vereadores, respeitado, quanto ao plebiscito, o § 29 do art. 39.
+**Art. 5º** - A alteração do nome de Município ou de Distrito sera efetuada por lei estadual, após consulta plebiscitária, mediante representação do Município interessado, assinada pelo Prefeito e por dois terços dos membros da Câmara de Vereadores, respeitado, quanto ao plebiscito, o § 29 do art. 39.
 
 #### CAPÍTULO II DA CRIAÇÃO DE MUNICÍPIOS E DE DISTRITOS
 
-**Art. 60** - São requisitos para que um território se constitua em Município, além dos fixados em Lei Complementar Federal:
+**Art. 6º** - São requisitos para que um território se constitua em Município, além dos fixados em Lei Complementar Federal:
 
 I - área territorial contínua e não pertencen - te, em mais de trinta por cento (30%), a uma só pessoa física ou jurídica;
 
@@ -55,13 +55,13 @@ II - ser distrito há mais de quatro anos;
 
 III - não interromper a continuidade territorial do Município de origem.
 
-**Art. 79** - A criação de Município que resulte da fusão de área territorial de dois ou mais Municípios, com ex - tinção destes, terá início mediante representação dirigida à Assembléia Legislativa, assinada, no mínimo, por cem eleitores de cada Município interessado.
+**Art. 7º** - A criação de Município que resulte da fusão de área territorial de dois ou mais Municípios, com ex - tinção destes, terá início mediante representação dirigida à Assembléia Legislativa, assinada, no mínimo, por cem eleitores de cada Município interessado.
 
-**Art. 89** - A criação de Município ser comunicada pelo Governador do Estado ao Tribunal Regional Eleitoral, à
+**Art. 8º** - A criação de Município ser comunicada pelo Governador do Estado ao Tribunal Regional Eleitoral, à
 
 Fundação Instituto Brasileiro de Geografia e Estatística, Tribunal de Contas da União e ao Tribunal de Contas do Estado.
 
-**Art. 99** - A lei de criação de Município mencionará:
+**Art. 9º** - A lei de criação de Município mencionará:
 
 I - o nome;
 
@@ -73,9 +73,9 @@ IV - os Distritos, com as respectivas divisas; difícios para instalação da Pr
 
 **Art. 10** - A criação de Município ou Distrito so mente poderá ocorrer no ano anterior ao das eleições municipais e dependera de lei estadual, precedida de comprovação dos re - quisitos estabelecidos na legislação federal e nesta Lei.
 
-**§ 19** - O processo de criação de Município terã início mediante representação dirigida à Assembléia Legislativa, assinada, no mínimo, por cem eleitores, residentes e domici liados na área que se deseja desmembrar. 5 29 - 8aemśš
+**§ 1º** - O processo de criação de Município terã início mediante representação dirigida à Assembléia Legislativa, assinada, no mínimo, por cem eleitores, residentes e domici liados na área que se deseja desmembrar. 5 29 - 8aemśš
 
-**§ 29** - Recebida a representação de que trata o
+**§ 2º** - Recebida a representação de que trata o
 
 **§ 19** deste artigo, a Assembléia Legislativa decidirã, no prazo de trinta dias, pela realização do plebiscito junto às populações dos Municípios interessados, nos termos do $ 28 do art. 39 .
 
@@ -121,21 +121,21 @@ III - na descrição dos limites municipais e das divisas distritais será usada
 
 **Art. 15** - A instalação de Municipio novo far- -se-ã por ocasião da posse do Prefeito, Vice-Prefeito e Verea dores, coincidindo com as dos demais Municipios do Estado.
 
-**§ 18** - Até que tenha legislação própria, ado - tar-se-á no novo Município a legislação daquele de onde proveio a sede e vigente na data de sua instalação.
+**§ 1º** - Até que tenha legislação própria, ado - tar-se-á no novo Município a legislação daquele de onde proveio a sede e vigente na data de sua instalação.
 
-**§ 29** - O território do novo Município continua rá a ser administrado, até sua instalação, pelo Prefeito Município de origem.
+**§ 2º** - O território do novo Município continua rá a ser administrado, até sua instalação, pelo Prefeito Município de origem.
 
 **Art. 16** - Os funcionários estáveis, com mais de dois anos de exercício no território de que foi constituído o novo Município, terão neste assegurados os seus direitos, salvo o caso de opção irretratável, a ser feita no prazo máxi mo de trinta dias, a partir da data da instalação.
 
 **Art. 17** - O novo Município indenizará o de ori gem das dívidas vincendas após a sua críação, contraídas para execução de obras e serviços que tenham beneficiado exclusiva mente o seu território.
 
-**§ 19** - 0 valor da indenização será objeto de a cordo.
+**§ 1º** - 0 valor da indenização será objeto de a cordo.
 
-**§ 29** - Em não havendo acordo quanto ao cálculo das indenizações, cada Prefeito indicará um perito.
+**§ 2º** - Em não havendo acordo quanto ao cálculo das indenizações, cada Prefeito indicará um perito.
 
-**§ 38** - Havendo divergência entre os peritos, o desempate será feito por perito designado pelo Governador do Estado.
+**§ 3º** - Havendo divergência entre os peritos, o desempate será feito por perito designado pelo Governador do Estado.
 
-**§ 49** - Fixado o montante das indenizações, con
+**§ 4º** - Fixado o montante das indenizações, con
 
 signará o novo Município em seus orçamentos, a partir do exer cício seguinte ao da instalação, as dotações necessarias para solvê-las, mediante prestações anuais e iguais e em prazo não superior a cinco anos, salvo os casos em que as dívidas devam ser liquidadas em prazo superior.
 
@@ -147,9 +147,9 @@ signará o novo Município em seus orçamentos, a partir do exer cício seguinte
 
 **Art. 20** - É facultado ao Município, mediante representação assinada, no mínimo, por cem eleitores residentes ou domiciliados na área interessada, requerer à Assem bléia Legislativa a sua incorporação ou anexação a outro Muni cípio.
 
-**§ 19** - Recebido o requerimento, a Assembleia Legislativa ouvirã o Prefeito e a Câmara do Município ao qual deseja anexar-se o Município requerente, decidindo, afinal, pe la realização do plebiscito, junto às populações dos Municípios interessados, nos termos do § 20 do art. 30.
+**§ 1º** - Recebido o requerimento, a Assembleia Legislativa ouvirã o Prefeito e a Câmara do Município ao qual deseja anexar-se o Município requerente, decidindo, afinal, pe la realização do plebiscito, junto às populações dos Municípios interessados, nos termos do § 20 do art. 30.
 
-**§ 29** - O território do Município extinto poderá ser dividido em Distritos, respeitado o disposto no artigo
+**§ 2º** - O território do Município extinto poderá ser dividido em Distritos, respeitado o disposto no artigo
 
 **Art. 21** - A extinção de Município ou de Distri to far-se-ã com a lei de divisão territorial do Estado, obser vado o procedimento previsto no § 19 do art. 30 desta Lei.
 
@@ -251,9 +251,9 @@ VIII - manter a fiscalização sanitária dos ho - téis, pensões, restaurantes
 
 IX - assistir aos agricultores e pecuaristas do Município nos assuntos referentes à conservação do solo, utilização de corretivos e fertilizantes, combate a pragas e animais daninhos, melhoramentos de rebanhos e reflorestamento.
 
-**§ 19** - O Município, ao prestar os serviços mencionados neste artigo, deverá articular-se com os órgãos estaduais, de modo a ser mantida unidade de diretrizes e evi tada duplicação de esforços.
+**§ 1º** - O Município, ao prestar os serviços mencionados neste artigo, deverá articular-se com os órgãos estaduais, de modo a ser mantida unidade de diretrizes e evi tada duplicação de esforços.
 
-**§ 29** - Nos casos deste artigo, o Estado atuara, preferentemente, mediante convênio com o Município.
+**§ 2º** - Nos casos deste artigo, o Estado atuara, preferentemente, mediante convênio com o Município.
 
 **Art. 24** - A concessão de serviço público serã feita na forma da lei municipal, mediante contrato precedido de concorrência publica.
 
@@ -289,9 +289,9 @@ VI - nos Municípios de cinquenta mil e um a cem mil eleitores, dezessete Veread
 
 VII - nos Municípios com mais de cem mil eleitores, dezenove Vereadores.
 
-**§ 19** - A composição mínima da Câmara, em Municí pios sede de Comarca, serã de nove Vereadores.
+**§ 1º** - A composição mínima da Câmara, em Municí pios sede de Comarca, serã de nove Vereadores.
 
-**§ 29** - O numero de Vereadores, em cada legisla tura, será alterado, automaticamente, de acordo com o disposto neste artigo, tendo em vista o total de eleitores inscri - tos no Município, ao encerrar-se o período de alistamento para as eleições municipais.
+**§ 2º** - O numero de Vereadores, em cada legisla tura, será alterado, automaticamente, de acordo com o disposto neste artigo, tendo em vista o total de eleitores inscri - tos no Município, ao encerrar-se o período de alistamento para as eleições municipais.
 
 ##### SEÇÃO II DOS VEREADORES
 
@@ -339,23 +339,23 @@ b) para tratar de interesses particulares;
 
 II - para desempenhar missões temporárias de carâter cultural ou de interesse do Município.
 
-**§ 19** - Para fins de remuneração, considerar- -se-ã como em efetivo exercício o Vereador licenciado nos termos da alínea "a" do item I e do item II.
+**§ 1º** - Para fins de remuneração, considerar- -se-ã como em efetivo exercício o Vereador licenciado nos termos da alínea "a" do item I e do item II.
 
-**§ 29** - Será considerado automaticamente li - cenciado o Vereador investido na função de Secretário Municipal ou na de Prefeito.
+**§ 2º** - Será considerado automaticamente li - cenciado o Vereador investido na função de Secretário Municipal ou na de Prefeito.
 
-**§ 30** - Dar-se-á a convocação do suplente de Vereador nos casos de vaga ou de licença.
+**§ 3º** - Dar-se-á a convocação do suplente de Vereador nos casos de vaga ou de licença.
 
-**§ 40** - Sempre que ocorrer vaga ou licença, o Presidente convocará o respectivo suplente, na primeira ses são ordinária da Câmara.
+**§ 4º** - Sempre que ocorrer vaga ou licença, o Presidente convocará o respectivo suplente, na primeira ses são ordinária da Câmara.
 
-**§ 59** - O suplente convocado deverá tomar pos se dentro do prazo de quinze dias, salvo motivo justo aceito pela Câmara.
+**§ 5º** - O suplente convocado deverá tomar pos se dentro do prazo de quinze dias, salvo motivo justo aceito pela Câmara.
 
-**§ 69** - Em caso de vaga, não havendo suplente,
+**§ 6º** - Em caso de vaga, não havendo suplente,
 
 o Presidente da Câmara comunicará o fato, dentro de quarenta e oito horas, ao Tribunal Eleitoral, a quem compete realizar eleição para preenchê-la, se faltarem mais de quinze
 
 meses para o término do mandato.
 
-**§ 79** - Enquanto a vaga a que se refere o parágrafo anterior não for preenchida, calcular-se-ã o quorum em função dos Vereadores remanescentes.
+**§ 7º** - Enquanto a vaga a que se refere o parágrafo anterior não for preenchida, calcular-se-ã o quorum em função dos Vereadores remanescentes.
 
 ##### SEÇÃO III DAS ATRIBUIÇÕES DA CÂMARA
 
@@ -451,15 +451,15 @@ ano subsequiente à eleição, os Vereadores se reunirão, em ses são solene, s
 
 **Art. 37** - A Câmara de Vereadores reunir-se-a, anualmente, na sede do Município, de 19 de fevereiro a 30 de abril e de 10 de setembro a 30 de novembro.
 
-**§ 19** - A sessão extraordinária da Câmara far - -se-a mediante convocação:
+**§ 1º** - A sessão extraordinária da Câmara far - -se-a mediante convocação:
 
 a) do Prefeito, quando a entender necessária;
 
 b) do seu Presidente, para dar conhecimento ao Plenário da extinção do mandato do Prefeito ou, ainda, para apreciação de denúncia que importe em infração político-admi nistrativa.
 
-**§ 29** - Na sessão legislativa extraordinária, a Câmara somente deliberará sobre a matéria para a qual for convocada.
+**§ 2º** - Na sessão legislativa extraordinária, a Câmara somente deliberará sobre a matéria para a qual for convocada.
 
-**§ 39** - Nos Municípios de população superior a cento e cinquenta mil habitantes, as reuniões ordinárias de que trata o caput deste artigo far-se-ão nos períodos de 19 de março a 30 de junho e de 10 de agosto a 30 de novembro.
+**§ 3º** - Nos Municípios de população superior a cento e cinquenta mil habitantes, as reuniões ordinárias de que trata o caput deste artigo far-se-ão nos períodos de 19 de março a 30 de junho e de 10 de agosto a 30 de novembro.
 
 **Art. 38** - A Câmara de Vereadores compete elaborar seu regimento interno, dispor sobre sua organização, po lícia e provimento de cargos de seus serviços e, especialmen te, sobre:
 
@@ -503,9 +503,9 @@ VIII - será de dois anos o mandato para membro da Mesa, proibida a reeleição.
 
 **Art. 42** - Os Secretários Municipais, ou ocupan tes de funções equivalentes, serão obrigados a comparecer pe rante a Câmara ou qualquer de suas comissões, quando uma ou outra, por deliberação da maioria, os convocar para presta - rem, pessoalmente, informações acerca de assunto previamente determinado.
 
-**§ 10** - A falta de comparecimento, sem justificativa, importa crime de responsabilidade.
+**§ 1º** - A falta de comparecimento, sem justificativa, importa crime de responsabilidade.
 
-**§ 20** - As autoridades a que se refere este aI tigo, a seu pedido, poderão comparecer perante as comissões ou ao plenário da Câmara e discutir projetos relacionados com a Secretaria sob sua direção.
+**§ 2º** - As autoridades a que se refere este aI tigo, a seu pedido, poderão comparecer perante as comissões ou ao plenário da Câmara e discutir projetos relacionados com a Secretaria sob sua direção.
 
 **Art. 43** - Cabera à Mesa da Câmara:
 
@@ -521,7 +521,7 @@ IV - enviar ao Prefeito, para fins do balanço geral do Município, até o dia p
 
 **Art. 44** - Terão forma de decreto legislativo ou de resolução as deliberações da Câmara que independem de sanção do Prefeito.
 
-**§ 19** - Tratam os decretos legislativos de matérias de exclusiva competência da Câmara que tenham efeito externo, tais como:
+**§ 1º** - Tratam os decretos legislativos de matérias de exclusiva competência da Câmara que tenham efeito externo, tais como:
 
 I - concessão de licença ao Prefeito para afastar-se do cargo ou para ausentar-se do Município por mais de quinze dias;
 
@@ -535,7 +535,7 @@ V - cassação do mandato do Prefeito;
 
 VI - concessão de título de cidadão honorário ou qualquer outra homenagem ou honraria.
 
-**§ 29** - Tratam as resoluções de matéria de ca ráter político-administrativo, de sua economia interna, sobre as quais deva a Câmara pronunciar-se em casos concretos, tais como:
+**§ 2º** - Tratam as resoluções de matéria de ca ráter político-administrativo, de sua economia interna, sobre as quais deva a Câmara pronunciar-se em casos concretos, tais como:
 
 I - matéria regimental;
 
@@ -561,11 +561,11 @@ III - resoluções.
 
 **Art. 46** - O Prefeito podera enviar à Câmara Municipal projetos de lei sobre qualquer matéria que não se inclúa na competência privativa da Câmara, os quais, se assim o solicitar, deverão ser apreciados dentro de quaren ta e cinco dias, a contar do recebimento.
 
-**§ 19** - Se o Prefeito considerar urgente matéria, poderá solicitar que a apreciação do projeto se faça em trinta dias.
+**§ 1º** - Se o Prefeito considerar urgente matéria, poderá solicitar que a apreciação do projeto se faça em trinta dias.
 
-**§ 29** - A solicitação do prazo devera ser ex pressa e poderá ser feita depois da remessa do projeto, em qualquer fase de seu andamento, considerando-se a data do recebimento como seu termo inicial.
+**§ 2º** - A solicitação do prazo devera ser ex pressa e poderá ser feita depois da remessa do projeto, em qualquer fase de seu andamento, considerando-se a data do recebimento como seu termo inicial.
 
-**§ 30** - Esgotados esses prazos sem deliberação, serão os projetos considerados aprovados.
+**§ 3º** - Esgotados esses prazos sem deliberação, serão os projetos considerados aprovados.
 
 **§ 49** - Os prazos deste artigo não correm nos períodos de recesso da Câmara nem se aplicam aos proje tos de codificaçao.
 
@@ -605,23 +605,23 @@ bros da Câmara pedir ao seu Presidente a votação em Plenário, que se fará s
 
 **Art. 52** - Aprovado o projeto de lei, o Presidente da Câmara enviá-lo-á ao Prefeito que, aquiescendo, o sancionarã.
 
-**§ 19** - Para o mesmo fim, ser-lhe-ão remetidos os projetos havidos por aprovados nos termos do §
+**§ 1º** - Para o mesmo fim, ser-lhe-ão remetidos os projetos havidos por aprovados nos termos do §
 
 do art. 46.
 
-**§ 29** - Se o Prefeito julgar o projeto, no todo, ou em parte, inconstitucional, ilegal ou contrário ao interesse publico, veta-lo-a, total ou parcialmente, den tro de quinze dias úteis, contados daquele em que o rece - ber, comunicando ao Presidente da Câmara, dentro de quaren ta e oito horas, os motivos do veto. Se a sanção for nega da, quando estiver finda a sessão legislativa, o Prefeito publicara o veto.
+**§ 2º** - Se o Prefeito julgar o projeto, no todo, ou em parte, inconstitucional, ilegal ou contrário ao interesse publico, veta-lo-a, total ou parcialmente, den tro de quinze dias úteis, contados daquele em que o rece - ber, comunicando ao Presidente da Câmara, dentro de quaren ta e oito horas, os motivos do veto. Se a sanção for nega da, quando estiver finda a sessão legislativa, o Prefeito publicara o veto.
 
-**§ 30** - Decorrida a quinzena, o silêncio do Prefeito importara em sanção.
+**§ 3º** - Decorrida a quinzena, o silêncio do Prefeito importara em sanção.
 
-**§ 40** - Comunicado o veto ao Presidente, este convocará a Câmara para apreciá-lo dentro de quinze dias, contados de seu recebimento, considerando-se mantido o veto que, em votação pública não obtiver o voto contrário de dois terços dos membros da Câmara. Nesse caso, será o pro jeto enviado ao Prefeito do Município para promulgação.
+**§ 4º** - Comunicado o veto ao Presidente, este convocará a Câmara para apreciá-lo dentro de quinze dias, contados de seu recebimento, considerando-se mantido o veto que, em votação pública não obtiver o voto contrário de dois terços dos membros da Câmara. Nesse caso, será o pro jeto enviado ao Prefeito do Município para promulgação.
 
-**§ 50** - Se o veto não for apreciado no prazo fixado pelo parágrafo anterior, será considerado mantido.
+**§ 5º** - Se o veto não for apreciado no prazo fixado pelo parágrafo anterior, será considerado mantido.
 
-**§ 69** - Rejeitado o veto, será a lei enviada ao Prefeito para promulgação.
+**§ 6º** - Rejeitado o veto, será a lei enviada ao Prefeito para promulgação.
 
-**§ 70** - Se a lei não for promulgada dentro de quarenta e oito horas pelo Prefeito, nos casos dos §§ 39 e 40 deste artigo, o Presidente da Câmara a promulgará e, se este não o fizer em igual prazo, fã-lo-á o Vice-Presidente, sob pena de responsabilidade.
+**§ 7º** - Se a lei não for promulgada dentro de quarenta e oito horas pelo Prefeito, nos casos dos §§ 39 e 40 deste artigo, o Presidente da Câmara a promulgará e, se este não o fizer em igual prazo, fã-lo-á o Vice-Presidente, sob pena de responsabilidade.
 
-**§ 89** - O prazo previsto no § 40 não corre nos períodos de recesso da Câmara.
+**§ 8º** - O prazo previsto no § 40 não corre nos períodos de recesso da Câmara.
 
 #### CAPÍTULO III DO PODER EXECUTIVO
 
@@ -631,17 +631,17 @@ do art. 46.
 
 **Art. 53** - 0 Prefeito e o Vice-Prefeito pres tarão compromisso e tomarão posse na mesma sessão solene de instalação da Câmara, logo após a eleição da Mesa.
 
-**§ 19** - Se a Mesa não for ou não puder ser e leita, a solenidade de posse será feita sob a presidência de quem estiver dirigindo os trabalhos.
+**§ 1º** - Se a Mesa não for ou não puder ser e leita, a solenidade de posse será feita sob a presidência de quem estiver dirigindo os trabalhos.
 
-**§ 29** - Se, por qualquer motivo, a Câmara não quiser dar posse ao Prefeito e ao Vice-Prefeito, estes poderão prestar compromisso e tomar posse perante o Juiz de Direito da Comarca.
+**§ 2º** - Se, por qualquer motivo, a Câmara não quiser dar posse ao Prefeito e ao Vice-Prefeito, estes poderão prestar compromisso e tomar posse perante o Juiz de Direito da Comarca.
 
-**§ 30** - Se, decorridos dez dias da data fixa da para a posse, o Prefeito ou o Vice-Prefeito, salvo moti vo justificado aceito pela Câmara, não tiver assumido cargo, este será declarado vago pelo Presidente da Câmara. Enquanto não ocorrer a posse do Prefeito, assumirã o Vice- -Prefeito e, na falta ou impedimento deste, o Presidente da Câmara.
+**§ 3º** - Se, decorridos dez dias da data fixa da para a posse, o Prefeito ou o Vice-Prefeito, salvo moti vo justificado aceito pela Câmara, não tiver assumido cargo, este será declarado vago pelo Presidente da Câmara. Enquanto não ocorrer a posse do Prefeito, assumirã o Vice- -Prefeito e, na falta ou impedimento deste, o Presidente da Câmara.
 
-**§ 49** - No ato da posse e ao término do man-
+**§ 4º** - No ato da posse e ao término do man-
 
 dato, o Prefeito devera fazer declaração pública de seus bens •
 
-**§ 59** - O Vice-Prefeito desincompatibilizar - -se-ã e fará declaração pública de seus bens, quando entrar no exercício do cargo.
+**§ 5º** - O Vice-Prefeito desincompatibilizar - -se-ã e fará declaração pública de seus bens, quando entrar no exercício do cargo.
 
 **Art. 54** - Enquanto durar o mandato de Prefei to, o servidor público, da administração centralizada ou descentralizada, ficará afastado do exercício do cargo, emprego ou função, sendo-lhe facultado optar pela sua remuneração.
 
@@ -785,9 +785,9 @@ tações anuais deverão ser incluídas no orçamento de cada exercício, observ
 
 **Art. 70** - Os pagamentos devidos pela fazenda municipal, em virtude de sentença judiciária, far-se-ão na ordem de apresentação dos precatórios e a conta dos cré ditos respectivos, proibida a designação de casos ou de pessoas nas dotações orçamentárias e nos créditos adicio - nais especiais abertos para esse fim.
 
-**§ 19** - É obrigatória a inclusão, no orçamen to das entidades de direito público do Município, de dotações necessárias ao pagamento de seus débitos constantes de precatórios judiciários, apresentados até primeiro de julho.
+**§ 1º** - É obrigatória a inclusão, no orçamen to das entidades de direito público do Município, de dotações necessárias ao pagamento de seus débitos constantes de precatórios judiciários, apresentados até primeiro de julho.
 
-**§ 29** - As dotações orçamentárias e os crédi tos abertos serão consignados ao Poder Judiciário, reco - lhendo-se as importâncias respectivas às repartições compe tentes.
+**§ 2º** - As dotações orçamentárias e os crédi tos abertos serão consignados ao Poder Judiciário, reco - lhendo-se as importâncias respectivas às repartições compe tentes.
 
 ##### SEÇÃO III DA FISCALIZAÇÃO FINANCEIRA E ORÇAMENTÁRIA
 
@@ -809,15 +809,15 @@ II - auditoria financeira e orçamentária sobre aplicação de recursos na admi
 
 **Art. 73** - O Tribunal de Contas do Estado, no desempenho de suas atividades específicas, emitirá pare ¡o do suas ati cer prévio sobre todas as contas do Município.
 
-**§ 19** - Para os efeitos deste artigo, o Prefeito remeterá ao Tribunal de Contas do Estado, até trinta e um de março, as contas do Município, inclusive as da Câmara, referentes ao exercício anterior, acompanhadas da pu blicação do balanço geral.
+**§ 1º** - Para os efeitos deste artigo, o Prefeito remeterá ao Tribunal de Contas do Estado, até trinta e um de março, as contas do Município, inclusive as da Câmara, referentes ao exercício anterior, acompanhadas da pu blicação do balanço geral.
 
-**§ 29** - As contas da Câmara, referentes exercício anterior, deverão ser encaminhadas ao Prefeito a té primeiro de março, tendo em vista o disposto no item XI do artigo 63.
+**§ 2º** - As contas da Câmara, referentes exercício anterior, deverão ser encaminhadas ao Prefeito a té primeiro de março, tendo em vista o disposto no item XI do artigo 63.
 
-**§ 39** - Se a Câmara não remeter ao Executivo suas contas, o Prefeito encaminhara somente a sua, sem pre juízo da responsabilidade do Presidente daquela Casa.
+**§ 3º** - Se a Câmara não remeter ao Executivo suas contas, o Prefeito encaminhara somente a sua, sem pre juízo da responsabilidade do Presidente daquela Casa.
 
-**§ 40** - Serão prestadas, em separado, diretamente ao Tribunal de Contas do Estado, as contas relativas a subvenções, financiamentos, empréstimos e auxílios recebidos do Estado, ou por seu intermédio.
+**§ 4º** - Serão prestadas, em separado, diretamente ao Tribunal de Contas do Estado, as contas relativas a subvenções, financiamentos, empréstimos e auxílios recebidos do Estado, ou por seu intermédio.
 
-**§ 50** - Remetidas as contas do Município ao Tribunal de Contas do Estado, terá este o prazo máximo de dois (02) anos, a contar do recebimento, para emitir o seu parecer, findo o qual, se não tiver havido manifestação, en tender-se-a como recomendada a aprovação.
+**§ 5º** - Remetidas as contas do Município ao Tribunal de Contas do Estado, terá este o prazo máximo de dois (02) anos, a contar do recebimento, para emitir o seu parecer, findo o qual, se não tiver havido manifestação, en tender-se-a como recomendada a aprovação.
 
 **Art. 74** - O julgamento das contas do Prefei to e da Mesa da Câmara dar-se-ã no prazo de quinze dias, a pós o recebimento do parecer mário emitido pelo Tribunal de Contas do Estado, observadas as normas constantes do i tem XIV do artigo 34.
 
@@ -833,7 +833,7 @@ II - mensalmente, até o dia vinte, o balanço da receita e da despesa do mês a
 
 **Art. 77** - É vedada a realização de despesa sem empenho prévio.
 
-**§ 19** - Será feito por estimativa o empenho de despesa cujo valor não se possa determinar, podendo ser, entre outras, para as seguintes:
+**§ 1º** - Será feito por estimativa o empenho de despesa cujo valor não se possa determinar, podendo ser, entre outras, para as seguintes:
 
 I - água, luz e força. gãs e telefone;
 
@@ -853,7 +853,7 @@ III - empréstimos e financiamentos.
 
 carã o nome do credor, a especificação e a importância da despesa, bem como a dedução do valor desta do saldo da dotação própria.
 
-**§ 19** - Dispensa-se a emissão da Nota de Empenho nos seguintes casos:
+**§ 1º** - Dispensa-se a emissão da Nota de Empenho nos seguintes casos:
 
 I - despesas relativas a pessoal e seus encargos;
 
@@ -865,11 +865,11 @@ IV - despesas relativas a consumo de água e energia elétrica, utilização de 
 
 V - despesas provenientes de transferências por força de mandamentos das Constituições Federal e Estadual e desta Lei, da execução de convênios, acordos ou ajustes, entre entidades de direito público interno e entre entidades do direito privado das quais façam parte estas como acionistas;
 
-**§ 29** - serão considerados para fim de regis tro pela contabilidade e para comprovação, os documentos representativos de despesas para os quais se dispensou emissão da Nota de Empenho.
+**§ 2º** - serão considerados para fim de regis tro pela contabilidade e para comprovação, os documentos representativos de despesas para os quais se dispensou emissão da Nota de Empenho.
 
 **Art. 79** - Poderão ser realizadas despesas mediante adiantamento, que consiste na entrega de numera - rio a servidor, designado pela administração, sempre prece dida de empenho na dotação própria.
 
-**§ 19** - São as seguintes as despesas que podem ser feitas por adiantamento:
+**§ 1º** - São as seguintes as despesas que podem ser feitas por adiantamento:
 
 I - despesas miúdas de pronto pagamento;
 
@@ -877,11 +877,11 @@ II - despesas de viagens;
 
 III - compras à vista de materiais fora da Se de do Município.
 
-**§ 29** - O servidor portador de adiantamento fica obrigado a depositar o valor que lhe é confiado em banco designado pela administração, a fim de que os paga - mentos sejam feitos mediante cheques nominativos, ficando dispensados dessa exigência pagamentos iguais ou inferiores a Cr$ 100,00 (cem cruzeiros).
+**§ 2º** - O servidor portador de adiantamento fica obrigado a depositar o valor que lhe é confiado em banco designado pela administração, a fim de que os paga - mentos sejam feitos mediante cheques nominativos, ficando dispensados dessa exigência pagamentos iguais ou inferiores a Cr$ 100,00 (cem cruzeiros).
 
-**§ 39** - 0 servidor portador de adiantamento fica obrigado a apresentar a respectiva prestação de con- trinta dias contados da data do recebimento, sal- tas em vo o que se referir a despesas a serem realizadas fora da se .
+**§ 3º** - 0 servidor portador de adiantamento fica obrigado a apresentar a respectiva prestação de con- trinta dias contados da data do recebimento, sal- tas em vo o que se referir a despesas a serem realizadas fora da se .
 
-**§ 49** - A administração do Município poderã estabelecer a forma de prestação de contas.
+**§ 4º** - A administração do Município poderã estabelecer a forma de prestação de contas.
 
 **Art. 80** - Os Municípios consignarão em cada exercício, nos respectivos orçamentos, para fins de suplementação das dotações orçamentárias autorizadas considera das insuficientes durante a execução do mesmo, dotação que se classificara como RESERVA DE CONTIGÊNCIA.
 
@@ -989,10 +989,10 @@ IX - estimular e apoiar a criação de"Associa de Municípiosi. ções
 
 **Art. 96** - Nos termos da Emenda à Constitui - ção Federal de nº 20, de 20 de outubro de 1981, ficam as Câ maras Municipais autorizadas a fixar em uma única vez e de acordo com os percentuais estabelecidos nesta Lei, novos subsidios para os atuais Prefeitos que se encontrem no de - sempenho do mandato, bem como para os Vice-Prefeitos.
 
-**§ 19** - A remuneração dos atuais Prefeitos
+**§ 1º** - A remuneração dos atuais Prefeitos
 
 não pode ser inferior ao percentual mínimo fixado nesta Lei, obedecidas as proporções estabelecidas no Art.61 e ao dispos to no caput deste artigo.
 
-**§ 29** - Caso as Câmaras não dêm cumprimento ao disposto neste artigo, o Prefeito Municipal, automaticamen - te, determinará a sua execução.
+**§ 2º** - Caso as Câmaras não dêm cumprimento ao disposto neste artigo, o Prefeito Municipal, automaticamen - te, determinará a sua execução.
 
 **Art. 97** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário, especialmente a Lei Complementar n° 2 de 17 de fevereiro de 1981, com as alterações posteriores. Palácio do Governo do Estado da Paraíba, em João Pessoa, de dezembro de 1981; 939 da Proclamação da Republica. ( TARCISIO DE MIRANDA BURITY ) GOVERNADOR ( Ananias Pordeus Gadelha ) SECRETÁRIO DO INTERIOR E JUSTIÇA ( Geraldo Medeiros) SECRETARIO DO PLANEJAMENTO E COORDENAÇÃO GERAL

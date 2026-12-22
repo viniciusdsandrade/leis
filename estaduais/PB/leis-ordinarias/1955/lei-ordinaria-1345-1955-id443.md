@@ -25,23 +25,23 @@ O Governador do Estado da Paralba: Faço saber que o Poder Legislativo decreta e
 
 **Parágrafo único** - O efetivo da Companhia de Bom beiros será de 5 oficiais e 112 praças, de conformidade com o qua dro nº 6.
 
-**Art. 29** - Fica mantido o valor das retribui - ções militares infra discriminadas:
+**Art. 2º** - Fica mantido o valor das retribui - ções militares infra discriminadas:
 
 a) de 2,00 por quilômetro, nos casos previstos pelo Decreto-lei n° 428, de 4 de junho de 1943, tanto para os of1 ciais como para as praças.
 
 b) de ($ 500,00 as representações dos comandan tes do I e II Batalhões, Chefia do S/I., comandantes da Companhia de Bombeiros desta Capital e da Secção de Bombeiros de Campina Gran de •
 
-**Art. 30** - A título de amortização de fardamen to recebido será descontada dos vencimentos das praças, no primel ro ano de alistamento, a quantia mensal de ($ 20,00 e recolhida à Tesouraria Geral onde se escriturara em depósito especial.
+**Art. 3º** - A título de amortização de fardamen to recebido será descontada dos vencimentos das praças, no primel ro ano de alistamento, a quantia mensal de ($ 20,00 e recolhida à Tesouraria Geral onde se escriturara em depósito especial.
 
 Publicado no DIARIO OFICIAL desta data. GABINETE CIVIL DO GOVERNABOR, 23-novembr6-1955 SECREIARIO DO GOVERNO
 
 - 2 -
 
-**§ 10** - As importâncias descontadas serão restitui das nos casos de baixa, promoção a 3e sargento ou elevação a artíri ce de 3ª classe, deduzindo-se, porém, a importância da dívida para com a Fazenda Estadual. Igual restituição se fará às praças que atingirem dez (10) anos de serviço ininterrupto.
+**§ 1º** - As importâncias descontadas serão restitui das nos casos de baixa, promoção a 3e sargento ou elevação a artíri ce de 3ª classe, deduzindo-se, porém, a importância da dívida para com a Fazenda Estadual. Igual restituição se fará às praças que atingirem dez (10) anos de serviço ininterrupto.
 
-**§ 22** - Não se procederá ao ressarcimento às pra - ças que desertaren ou forem expulias, revertendo, nesse caso, o depósito às reservas administrativas da corporação.
+**§ 2º** - Não se procederá ao ressarcimento às pra - ças que desertaren ou forem expulias, revertendo, nesse caso, o depósito às reservas administrativas da corporação.
 
-**§ 30** - O saldo não reclamado no prazo de dois (2) anos será incorporado às reservas administrativas, após o adequado processo.
+**§ 3º** - O saldo não reclamado no prazo de dois (2) anos será incorporado às reservas administrativas, após o adequado processo.
 
 Art. 4e - Ao oficial de dia à Polícia M1l1tar sg rá abonada a etapa de @$ 20,00, bem como duas à razão de ($ 18,00 ca da uma aos sargentos de serviço no quartel, por conta da sub-consia não "gtapa para alimentação" do orçamento vigente.
 

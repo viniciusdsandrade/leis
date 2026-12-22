@@ -27,9 +27,9 @@ O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta 
 
 Art. 3ª - Para constituir o corpo administrativo docente da Escola Normal Estadual de Campina Grande, ficam criados os seguintes cargos: P - "Nł 1 - Diretor 1 - Secretário ............ P - "L" ..... 20 - Professores Catedráticos .... P - "K" 1 - Bibliotecario-Arquivista .... P - "G"
 
-**§ 12** - Os cargos de Diretor e Secretário são de provimento em comissão.
+**§ 1º** - Os cargos de Diretor e Secretário são de provimento em comissão.
 
-**§ 29** - Os cargos de Professores Catedráticos só poderão ser providos efetivamente mediante concurso realizado na for ma da Lei.
+**§ 2º** - Os cargos de Professores Catedráticos só poderão ser providos efetivamente mediante concurso realizado na for ma da Lei.
 
 **Art. 4º** - Somente doze (12) cargos de Professores Ca tedráticos serão dotados nesta Lei e providos no exercício de 1960, quando funcionará apenas a 1ª série do curso pedagógico.
 

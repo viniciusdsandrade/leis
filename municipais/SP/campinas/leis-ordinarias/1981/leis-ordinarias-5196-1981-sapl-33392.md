@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.campinas.sp.leg.br/norma/33392"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1981/33392/33392_texto_integral.pdf"
 sha256_fonte: "c282259ec734318569297f0622732ac51514edb15c554cd83b84de28be66e611"
-sha256_texto: "79e27b9d060f429ba58c6cdb8178fdc2ba6c13da5b2870511d820b3fa53691cd"
+sha256_texto: "d8e9c2d28a8a101a9cc9c3f0ab4cfa3c9fbbd90189ee42c6591c3e1368f2b683"
 baixado_em: "2026-10-30"
 ---
 
@@ -25,7 +25,7 @@ LEI N.o. 5196 DE 22 DE DEZEMBRO DE 1981 de passage dade inten legais perti AUTOR
 
 **Parágrafo único** - A doação fica condicionada à cessão pela donatária, de parte de suas instalações ao Movimento Brasileiro de Alfabetização (MOBRAL), destinadas ao funcionamento de salas de aulas. Artigo 30: - A donatária fica obrigada a executar no prazo de 5 (cinco) anos, a ser contado da data da publicação desta lei. as obras mencionadas no caput do artigo anterior.
 
-**§ 10.** - Se a donatária não atender às condições deste artigo, findo o prazo nele estipulado, ou se for desvirtuada a finalidade da doação, o imóvel reverterá ao patrimônio municipal, sem ônus para a Prefeitura.
+**§ 1º.** - Se a donatária não atender às condições deste artigo, findo o prazo nele estipulado, ou se for desvirtuada a finalidade da doação, o imóvel reverterá ao patrimônio municipal, sem ônus para a Prefeitura.
 
-**§ 20.** - Em caso de reversão, as benfeitorias introduzidas no imóvel passarão a integrar o patrimônio municipal, independentemente de qualquer indenização. Artigo 40. - Se o imóvel, objeto da doação, vier a ser desapropriado pelo poder público, não haverá indenização pelo mesmo, e nem por quaisquer benfeitorias realizadas. Artigo 5o. - As despesas decorrentes da doação de que trata a presente lei, correrão por conta da donatária. Artigo 6o. - Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário. PAÇO MUNICIPAL DE CAMPINAS, aos 22 de dezembro de 1981. DR. FRANCISCO AMARAL Prefeito Municipal Publicada no Departamento de Expediente do Gabinete do Prefeito, na data supra. DR. RUY DE ALMEIDA BARBOSA Secretário Chefe de Gabinete do Prefeito
+**§ 2º.** - Em caso de reversão, as benfeitorias introduzidas no imóvel passarão a integrar o patrimônio municipal, independentemente de qualquer indenização. Artigo 40. - Se o imóvel, objeto da doação, vier a ser desapropriado pelo poder público, não haverá indenização pelo mesmo, e nem por quaisquer benfeitorias realizadas. Artigo 5o. - As despesas decorrentes da doação de que trata a presente lei, correrão por conta da donatária. Artigo 6o. - Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário. PAÇO MUNICIPAL DE CAMPINAS, aos 22 de dezembro de 1981. DR. FRANCISCO AMARAL Prefeito Municipal Publicada no Departamento de Expediente do Gabinete do Prefeito, na data supra. DR. RUY DE ALMEIDA BARBOSA Secretário Chefe de Gabinete do Prefeito
 

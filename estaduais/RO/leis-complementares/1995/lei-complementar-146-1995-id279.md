@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 146, de 27 de dezembro de 1995
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 GOVERNO DO ESTADO DE RONDÔNIA
 
 LEI COMPLEMENTAR N9 146 , DE 22 DE DEZEMBRO DE 1995.
@@ -33,10 +35,10 @@ XVI - deliberar sobre o remanejamento de competência entre varas da mesma Comar
 
 "Art. 41 -
 
-**§ 19** - Compete â Justiça Militar proces\_ sar e julgar os policiais militares e bombeiros nos crimes milita res, definidos em lei,"
+**§ 1º** - Compete â Justiça Militar proces\_ sar e julgar os policiais militares e bombeiros nos crimes milita res, definidos em lei,"
 
 § 2Q -
 
-**§ 39** - Um Promotor de Justiça e um advo gado de ofício funcionarão junto â Auditoria Militar,"
+**§ 3º** - Um Promotor de Justiça e um advo gado de ofício funcionarão junto â Auditoria Militar,"
 
 e>nò^ Wâvr Q\ »&&¥\*

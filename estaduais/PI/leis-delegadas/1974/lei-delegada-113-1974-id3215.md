@@ -19,9 +19,9 @@ Lei De gaba de 27 demurço de 1974 Estrutura o Quadro de Pessoal Técnico da Sec
 
 **Art. 1º** - O pessoal técnico e especializado da Secretaria da Agri cultura é o constante das Tabelas anexas a esta Lei Délegada e se consti - tui das carreiras de Técnicos de Nível Médio e Técnicos de Nível Superior.
 
-**§ 19** - Consideram-se Técnicos de Nível Médio os portadores de cer tificado de conclusão do ensino de 19 grau/ e/ou do ensino de 29 grau.
+**§ 1º** - Consideram-se Técnicos de Nível Médio os portadores de cer tificado de conclusão do ensino de 19 grau/ e/ou do ensino de 29 grau.
 
-**§ 29** - Consideram-se Técnicos de Nível Superior os portadores diplomas de nível superior, obtidos em escolas e universidades públicas ou de• privadas, reconhecidas pelo Governo Federal.
+**§ 2º** - Consideram-se Técnicos de Nível Superior os portadores diplomas de nível superior, obtidos em escolas e universidades públicas ou de• privadas, reconhecidas pelo Governo Federal.
 
 **Art. 2º** - A carreira de Técnicos de Nível Médio é formada das sé ries de classes de: 1) Técnico Auxiliar; 2) Técnico em Contabilidade; Técnico em Cooperativismo; 4) Técnico em Classificação de Produtos; •3) Técnico Agrícola. 5)
 
@@ -43,11 +43,11 @@ e) Técnico Agrícola - o portador de certificado de conclusão • đe Curso de
 
 **Art. 4º** - Somente os cargos da classe inicial das séries classes de Técnico em Cooperativisno, Técnico Auxiliar e Técnico em Clas sificação de Produtos, podem ser providos, transitoriamente, por portado res de certificado de conclusão do ensino de le grau, exigido para os demais cargos dessas e das demais séries de classes, o certificado de - conclusão do ensino de 29 grau.
 
-**§ 10** • Os funcionários na situação definida neste artico, somen te serão promovidos as classes subsequentes, se vierem a concluir o
+**§ 1º** • Os funcionários na situação definida neste artico, somen te serão promovidos as classes subsequentes, se vierem a concluir o
 
 grau.
 
-**§ 29** - As disposições deste artico somente se aplicam aos atua ais funcionários da Secretaria da Agricultura que venham a ser enquadrad dos, na classe inicial das séries referidas, exigido para os que venham a ingressar em qualquer delas, o certificado de conclusão do ensino de 29 grau.
+**§ 2º** - As disposições deste artico somente se aplicam aos atua ais funcionários da Secretaria da Agricultura que venham a ser enquadrad dos, na classe inicial das séries referidas, exigido para os que venham a ingressar em qualquer delas, o certificado de conclusão do ensino de 29 grau.
 
 **Art. 59** - Os atuais ocupantes dos cargos de Técnicos de Nível' Médio estruturados pela presente Lei Delegada serão enquadrados, mantida a natureza definitiva ou provisória do enquadramento decretado nos ter mos da Lei n° 2.990, de 05.11.1969, obedecidas as seguintes regras:
 
@@ -63,11 +63,11 @@ grau, desde que contem todos estes funcionários mais de quatro anos de exercíc
 
 **Art. 49** - Somente os cargos da classe inicial das séries de classes de Técnico em Cooperativismo, Técnico Auxiliar e Técnico em Clas sificação de Produtos, podem ser providos, transitoriamente, por portado res de certificado de conclusão do ensino de 1º grau, exigido para os demais cargos dessas e das demais séries de classes, o certificado de - conclusão do ensino de 29 grau.
 
-**§ 19** - Os funcionários na situação definida neste artigo, somen te serão promovidos as classes subsequentes, se vierem a concluir o
+**§ 1º** - Os funcionários na situação definida neste artigo, somen te serão promovidos as classes subsequentes, se vierem a concluir o
 
 grau.
 
-**§ 28** - As disposições deste artigo somente se aplicam aos atua ais funcionários da Secretaria da Agricultura que venham a ser enquadrad dos, na classe inicial das séries referidas, exigido para os que venham a ingressar em qualquer delas, o certificado de conclusão do ensino de
+**§ 2º** - As disposições deste artigo somente se aplicam aos atua ais funcionários da Secretaria da Agricultura que venham a ser enquadrad dos, na classe inicial das séries referidas, exigido para os que venham a ingressar em qualquer delas, o certificado de conclusão do ensino de
 
 grau.
 
@@ -85,9 +85,9 @@ grau, desde que contem todos estes funcionários mais de dois anos de ex ercíci
 
 d) na classe de Assistente, os demais funcionários.
 
-**§ 19** - O enquadramento provisório submete o funcionário à inscrição "ex-officio" no primeiro concurso que se realizar para provimento do cargo ocupado pelo mesmo.
+**§ 1º** - O enquadramento provisório submete o funcionário à inscrição "ex-officio" no primeiro concurso que se realizar para provimento do cargo ocupado pelo mesmo.
 
-**§ 29** - Aprovado no concurso, após a sua nomeação para cargo da classe inicial, será o funcionário automaticamente promovido para cargo' da classe em que foi provisoriamente enquadradopor esta Lei Delegada.
+**§ 2º** - Aprovado no concurso, após a sua nomeação para cargo da classe inicial, será o funcionário automaticamente promovido para cargo' da classe em que foi provisoriamente enquadradopor esta Lei Delegada.
 
 **Art. 69** - A carreira de Técnicos de Nível Superior é formada ' das séries de Classes de 1) Técnico em Produção Vegetal; 2) Técnico em Produção Animal; 3) Técnico em Desenvolvimento Agro-Pecuário; e, 4) nico em Engenharia Rural.
 

@@ -155,9 +155,9 @@ Art. 18e - Será disciplinado no Estatuto o funcio namento de cursos de caráter
 
 **§ 1°** - Nas faltas e impedimentos do Reitor será ôle substituido por um dos membros do conselho Universitário, eleito pelos seus pares, e, se a substituição se prolongar por mais de trin ta dias, o substituto percebera uma gratificação correspondente a dois terços dos vencimentos do Reitor.
 
-**§ 20** - Ficam, no mesmo Quadro com idêntica lota - ção, criadas as funções gratificadas de Secretário Geral, Diretor da Divisão de Contabilidade, Tesoureiro, Chefe da Secção de Pessoal, Che fe da Secção de Material, Chefe do Arquivo, e Chefe da Portaria, mediante as gratificações mensais de @$ 2.000,00, $ 1.800,00, 0$ 800,00,, $ 700,00, @$ 500,00, @$ 500,00 e @$ 400,00, respectivamente.
+**§ 2º** - Ficam, no mesmo Quadro com idêntica lota - ção, criadas as funções gratificadas de Secretário Geral, Diretor da Divisão de Contabilidade, Tesoureiro, Chefe da Secção de Pessoal, Che fe da Secção de Material, Chefe do Arquivo, e Chefe da Portaria, mediante as gratificações mensais de @$ 2.000,00, $ 1.800,00, 0$ 800,00,, $ 700,00, @$ 500,00, @$ 500,00 e @$ 400,00, respectivamente.
 
-**§ 30** - As funções gratificadas, ora criadas, se - rão exercidas por servidores de confiança do Reitor, mediante ato expresso do Governador do Estado.
+**§ 3º** - As funções gratificadas, ora criadas, se - rão exercidas por servidores de confiança do Reitor, mediante ato expresso do Governador do Estado.
 
 - 7 -
 

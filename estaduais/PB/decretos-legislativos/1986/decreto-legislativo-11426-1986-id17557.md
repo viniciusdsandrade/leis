@@ -55,7 +55,7 @@ a ) Médicos
 
 b) Odontoiógos
 
-**§ 12** - Funcionará no "CENTRO PROFISSIONALIZANTE VALENTINA FIGUEIREDO", como órgão de deliberação coletiva, de caráter consul- : . -o, o conselho Técnico Consultivo, composto de 09 (nove) membros, . ; a oe r :
+**§ 1º** - Funcionará no "CENTRO PROFISSIONALIZANTE VALENTINA FIGUEIREDO", como órgão de deliberação coletiva, de caráter consul- : . -o, o conselho Técnico Consultivo, composto de 09 (nove) membros, . ; a oe r :
 
 a) Administrador Escoalr
 
@@ -71,9 +71,9 @@ f) Um representante da Secretaria da Educação, vinculado à Coordenadoria do E
 
 e) Um representante da Comunidade
 
-**§ 25** - Os membros do Conselho Técnico Consultivo serão de signados pelo Secretário da Educação, para um período de 02 (dois ) anos, permitida a recondução.
+**§ 2º** - Os membros do Conselho Técnico Consultivo serão de signados pelo Secretário da Educação, para um período de 02 (dois ) anos, permitida a recondução.
 
-**§ 35** - A organização e a competência das unidades que in tegram a estrutura administrativa do "CENTRO PROFISSIONALIZANTE VA LENTINA FIGUEIREDO", bem como as atribuições dos respectivos dirigentes, serão definidos por ato do Secretário da Educação.
+**§ 3º** - A organização e a competência das unidades que in tegram a estrutura administrativa do "CENTRO PROFISSIONALIZANTE VA LENTINA FIGUEIREDO", bem como as atribuições dos respectivos dirigentes, serão definidos por ato do Secretário da Educação.
 
 **Art. 4º** - Constituem receitas do "CENTRO PROFISSICNNALI- ZANTE" .
 

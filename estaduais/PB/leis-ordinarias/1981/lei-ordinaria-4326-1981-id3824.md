@@ -43,9 +43,9 @@ F1.02
 
 CAPÍTULO I1 Do Quadro Permanente
 
-**Art. 79** - A classificação dos cargos e funções do Quadro Permanente terã sua estrutura e organização básica estabelecida pelos ANEXOS I, II, III, IV, V, VI, VII, VIII , IX, X e XI, integrados pelos cargos, funções, símbolos e valores alí constantes.
+**Art. 7º** - A classificação dos cargos e funções do Quadro Permanente terã sua estrutura e organização básica estabelecida pelos ANEXOS I, II, III, IV, V, VI, VII, VIII , IX, X e XI, integrados pelos cargos, funções, símbolos e valores alí constantes.
 
-**Art. 80** - Os cargos são de provimento em comis são e de provimento efetivo, enquadrando-se nos seguintes Grupos: PROVIMENTO EM COMISSÃO
+**Art. 8º** - Os cargos são de provimento em comis são e de provimento efetivo, enquadrando-se nos seguintes Grupos: PROVIMENTO EM COMISSÃO
 
 I - Direção e Assessoramento Superior- DAS
 
@@ -71,7 +71,7 @@ X - Funções de Assessoramento de Gabinete-FAG
 
 XI - Funções Gratificadas - FG
 
-**Art. 99** - Os Grupos a que se refere. o artigo an terior, englobando cada qual várias atividades, definem-se como:
+**Art. 9º** - Os Grupos a que se refere. o artigo an terior, englobando cada qual várias atividades, definem-se como:
 
 I - De Direção e Assessoramento Superior o S que tem a seu cargo a direção e o assessoramento superior, a nível administrativo, da Administração do Poder Legislativo, podendo ser regidos pelo critério têcnico e de confiança, exigido curso de nível superior.
 

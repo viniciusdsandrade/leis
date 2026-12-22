@@ -63,27 +63,27 @@ terão remuneração definida no Anexo I, parte integrante desta lei, com execer
 
 **Art. 39** - O provimento nos cargos de que trata esta lei será feito' mediante concurso de prova ou de provas e títulos e a alocação nas diversas - Séries de Classes far-se-á sempre na inicial, com as exceções constantes dos' paragrafos deste artigo.
 
-**§ 19** - O promeiro concurso para as Séries de Classes referidas nas letras "b", "c", "d'$ "e" "f'#' será realizado internamente, onde todos os fun cionários da Secretaria da Fazenda, estáveis ou não, serão inscritos ex-offi- cio na sua clientela obrigatôria, facultando-se a inscrição aos demais servi dores da mesma Secretaria.
+**§ 1º** - O promeiro concurso para as Séries de Classes referidas nas letras "b", "c", "d'$ "e" "f'#' será realizado internamente, onde todos os fun cionários da Secretaria da Fazenda, estáveis ou não, serão inscritos ex-offi- cio na sua clientela obrigatôria, facultando-se a inscrição aos demais servi dores da mesma Secretaria.
 
-**§ 29** - A alocação nas dicersas Classes, dos aprovados inscritos na forma'do parágrafo anterior, far-se-á por ordem de classificação.
+**§ 2º** - A alocação nas dicersas Classes, dos aprovados inscritos na forma'do parágrafo anterior, far-se-á por ordem de classificação.
 
-**§ 39** - Os funcionârios da Secretaria da Fazenda admitidos mediante' concurso para os cargos que atualmente ocupam, serão transpostos à Classe A, da Série de Classes imediatamente superior à de sua clientela obrigatória, - constante do Anexo I, sem prejuízo de, se lhe aprouver, habilitarem-se a qual quer outra Serie de Classes ou Classe, através de concurso a que se refere es
+**§ 3º** - Os funcionârios da Secretaria da Fazenda admitidos mediante' concurso para os cargos que atualmente ocupam, serão transpostos à Classe A, da Série de Classes imediatamente superior à de sua clientela obrigatória, - constante do Anexo I, sem prejuízo de, se lhe aprouver, habilitarem-se a qual quer outra Serie de Classes ou Classe, através de concurso a que se refere es
 
 **Art. 3º** - O provimento nos cargos de que trata esta lei será feito' mediante concurso de prova ou de provas e títulos e a alocação nas diversas - Séries de Classes far-se-á sempre na inicial, com as exceções constantes dos' parágrafos deste artigo.
 
 **§ 1º** - O promeiro concurso para as Séries de Classes referidas nas letras "b", "c% "d#' "e" "f" será realizado internamente, onde todos os fun cionários da Secretaria da Fazenda, estáveis ou não, serão inscritos ex-offi- cio na sua clientela obrigatôria, facultando-se a inscrição aos demais servi dores da mesma Secretaria.
 
-**§ 28** - A alocação nas dicersas Classes, dos aprovados inscritos na forma do parágrafo anterior, far-se-á por ordem de classificação.
+**§ 2º** - A alocação nas dicersas Classes, dos aprovados inscritos na forma do parágrafo anterior, far-se-á por ordem de classificação.
 
-**§ 39** - Os funcionârios da Secretaria da Fazenda admitidos mediante' concurso para os cargos que atualmente ocupam, serão transpostos à Classe A, da série de Classes imediatamente superior à de sua clientela obrigatória, - constante do Anexo I, sem prejuízo de, se lhe aprouver, habilitarem-se a qual quer outra Série de Classes ou Classe, através de concurso a que se refere es
+**§ 3º** - Os funcionârios da Secretaria da Fazenda admitidos mediante' concurso para os cargos que atualmente ocupam, serão transpostos à Classe A, da série de Classes imediatamente superior à de sua clientela obrigatória, - constante do Anexo I, sem prejuízo de, se lhe aprouver, habilitarem-se a qual quer outra Série de Classes ou Classe, através de concurso a que se refere es
 
 te artigo.
 
 **Art. 4º** - O concurso é obrigatório para os funcionários não es táveis, facultando-se para os estáveis e efetivos.
 
-**§ 19** - Os funcionários estáveis que não se submeterem ao \_con curso ou não lograrem aprovação, serão transpostos para a Classe D da sé rie de classes imediatamente inferior à de sua clientela obrigatória, sen do cliente obrigatórios da última Série de Classes, serão transpostos pa ra a Classe D, da mesma Série.
+**§ 1º** - Os funcionários estáveis que não se submeterem ao \_con curso ou não lograrem aprovação, serão transpostos para a Classe D da sé rie de classes imediatamente inferior à de sua clientela obrigatória, sen do cliente obrigatórios da última Série de Classes, serão transpostos pa ra a Classe D, da mesma Série.
 
-**§ 29** - Os funcionários não estáveis, que não lograrem aprova - ção no concurso, serão transpostos para a Classe C da Série de Classes i mediatamente inferior à de sua clientela obrigatória e sendo clientes o brigatórios, serão transpostos para a Classe A da e mesma Série.
+**§ 2º** - Os funcionários não estáveis, que não lograrem aprova - ção no concurso, serão transpostos para a Classe C da Série de Classes i mediatamente inferior à de sua clientela obrigatória e sendo clientes o brigatórios, serão transpostos para a Classe A da e mesma Série.
 
 **§ 39** - A remuneração dos funcionários transpostos na forma dos §§ 10 e 29 deste artigo, não será reduzida, existindo porém, diferença - para mais, entre a atual remuneração e a da classe para a qual foram - transpostos, esta será absorvida nos aumentos posteriores concedidos aos funcionários do Estado.
 
@@ -93,15 +93,15 @@ Lei n° 2.854, de 09 de março de 1968.
 
 **Art. 59** - O concurso de que trata o § 19, do art. 39, deverá - ser realizado no prazo mínimo de 90 (noventa), e no máximo de 360 (trezentos e sessenta) dias, de modo a que todos os funcionários da secretaria da Fazenda tenham oportunidade de submeter-se ao mesmo, de acordo com as suas possibilidades intelectuais.
 
-**§ 19** - O programa específico a cada Série de Classes, critérios de inscrição, aprovação, alocação, distribuição, e lotação, serão definidos por Portaria do Secretaria da Fazenda.
+**§ 1º** - O programa específico a cada Série de Classes, critérios de inscrição, aprovação, alocação, distribuição, e lotação, serão definidos por Portaria do Secretaria da Fazenda.
 
-**§ 29** - O Regulamento definirá e tipificará:
+**§ 2º** - O Regulamento definirá e tipificará:
 
 I - atribuições e encargos a cada Série de Classes;
 
 II - critério de promoção vertical entre classes e horizontal - entre Série de Classes.
 
-**§ 39** - O disposto no parágrafo anterior aplicar-se-á também à Série de Classes Agente Fiscal dos Tributos Estaduais exceto c item II, por já existir Lei que a f defina.
+**§ 3º** - O disposto no parágrafo anterior aplicar-se-á também à Série de Classes Agente Fiscal dos Tributos Estaduais exceto c item II, por já existir Lei que a f defina.
 
 Art= 69 - A transposição de que trata o § 3º do art. 39 desta' lei, será efetuada após a publicação deste diploma legal e a dos §§ 19 e 29, após a homologação do concurso da Classe respectiva.
 
@@ -113,9 +113,9 @@ I - Quadro Definitivo: composto dos funcionários aprovados no concurso e dos tr
 
 II - Quadro Provisório: composto dos funcionários transpostos - na forma dos §§ 19 e 29 do art. 49.
 
-**§ 19** - Os funcionários componentes dos Quadros deste artigo - cumprirão obrigatoriamente etapa de trabalho nunca inferior a 8 (oito )- horas por dia.
+**§ 1º** - Os funcionários componentes dos Quadros deste artigo - cumprirão obrigatoriamente etapa de trabalho nunca inferior a 8 (oito )- horas por dia.
 
-**§ 29** - Não haverá gratificação por serviços extraordinários, ho ra extra ou noturna, para funcionários que não cumprirem no mês a etapa - dia quantificada no § l9 deste artigo.
+**§ 2º** - Não haverá gratificação por serviços extraordinários, ho ra extra ou noturna, para funcionários que não cumprirem no mês a etapa - dia quantificada no § l9 deste artigo.
 
 **Art. 69** - A transposição de que trata o § 30 do art. 3º desta' lei, será efetuada após a publicação deste diploma legal e a dos §§ 19 e 29, após a homologação do concurso da Classe respectiva.
 
@@ -127,9 +127,9 @@ I - Quadro Definitivo: composto dos funcionários aprovados no concurso e dos tr
 
 II - Quadro Provisório: composto dos funcionários transpostos - na forma dos §§ 19 e 29 do art. 49.
 
-**§ 19** - Os funcionários componentes dos Quadros deste artigo - cumprirão obrigatoriamente etapa de trabalho nunca inferior a 8 (oito )- horas por dia.
+**§ 1º** - Os funcionários componentes dos Quadros deste artigo - cumprirão obrigatoriamente etapa de trabalho nunca inferior a 8 (oito )- horas por dia.
 
-**§ 29** - Não haverá gratificação por serviços extraordinários, ho ra extra ou noturna, para funcionários que não cumprirem no mês a etapa - dia quantificada no § lº deste artigo.
+**§ 2º** - Não haverá gratificação por serviços extraordinários, ho ra extra ou noturna, para funcionários que não cumprirem no mês a etapa - dia quantificada no § lº deste artigo.
 
 **Art. 89** - Ficam extintos todos os cargos constantes da Lei nº 3.013, de ll de dezembro de 1969 e da Lei Delegada n° 55, de 09 de março de 1971.
 

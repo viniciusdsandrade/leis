@@ -27,9 +27,9 @@ O GOVERNADOR DO ESTADO DA PARA1BA: Faço saber que o Poder Legislativo decreta e
 
 **Art. 2º** - Os servidores que possuem diploma de curso superior, lotados ou com exercício no Sistema Central de Planejamento, até 15 de junho de 1990, e que nessa situação permaneçam até a data da publicação desta lei, têm assegurada, mediante opção, a inclusão na classe e nível inicial de vencimento do Grupo Ocupacional de que trata esta lei.
 
-**§ 19** - Os servidores optantes terão o prazo de 30 (trinta) dias, a contar da publicação desta lei, para requerer o benefício junto à Secretaria da Administração.
+**§ 1º** - Os servidores optantes terão o prazo de 30 (trinta) dias, a contar da publicação desta lei, para requerer o benefício junto à Secretaria da Administração.
 
-**§ 29** - A declaração de inclusão implica, automaticamente, a transformação do cargo ou função permanente do servidor no cargo que venha a ocupar no Grupo Ocupacional Ciência, Pesquisa e Tecnologia-CIPES-- 1100.
+**§ 2º** - A declaração de inclusão implica, automaticamente, a transformação do cargo ou função permanente do servidor no cargo que venha a ocupar no Grupo Ocupacional Ciência, Pesquisa e Tecnologia-CIPES-- 1100.
 
 /nvs
 

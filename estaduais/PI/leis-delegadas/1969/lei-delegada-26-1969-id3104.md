@@ -321,9 +321,9 @@ das de Rodagem ficará automaticamente imitido na posse do bem em desapropriaç�
 
 **Art. 20** - Os recursos previstos no artigo anterior, a serem distribuídos tri mestralmente pelo DNER, serão integralmente aplicados pelo Estado e Municípios, na execução dos Planos Rodoviários Estadual e Municipal, os quais deverão se articu - lar e compatibilizar com as diretrizes desta Lei e do Plano Rodoviário Nacional de modo a obter-se um sistema rodoviário integrado de âmbito nacional.
 
-**§ 10** - Para cumprimento do disposto neste artigo, o Estado submeterá suas pri gramações rodoviárias anuais à aprovação do Conselho Nacional de Transportes, atra vés do DNER.
+**§ 1º** - Para cumprimento do disposto neste artigo, o Estado submeterá suas pri gramações rodoviárias anuais à aprovação do Conselho Nacional de Transportes, atra vés do DNER.
 
-**§ 20** - Os Municípios submeterão suas programações anuais à aprovação do DER PIo
+**§ 2º** - Os Municípios submeterão suas programações anuais à aprovação do DER PIo
 
 das de Rodagem ficará automaticamente imitido na posse do bem em desapropriação.
 

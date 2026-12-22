@@ -31,17 +31,17 @@ PUBLICADO NO D. OFE DESTA DATA \_/ 19\_ Em
 
 **Art. 4º** - A distribuição das dotações pelos órgãos competentes das unidades administrativas constantes dos anexos a esta Lei e a discriminação das dotações atribuidas a cada unidade orçamentária serão feitas mediante a expedição de orçamentos analíticos para cada subane pelos xo pelos órgãos competentes dos Poderes Legislativo e Judiciário e Secretários de Estado, no prazo de trinta (30) dias, a contar da publicação desta Lei, observado o disposto na Lei Federal nº 4. 320, de 17 de março de 1964.
 
-**§ 19** - Os orçamentos analíticos de que trata este arti go serão obrigatoriamente publicados no Diário Oficial do Estado e somente poderão ser alterados até 31 de outubro fe 1867.
+**§ 1º** - Os orçamentos analíticos de que trata este arti go serão obrigatoriamente publicados no Diário Oficial do Estado e somente poderão ser alterados até 31 de outubro fe 1867.
 
-**§ 29** - Os balanços gerais do Estado apresentarão as despesas orçamentárias na forma deste artigo, devendo a Secretaria das Fi nanças expedir instruções a todas as repartições para o fiel cumprimento
+**§ 2º** - Os balanços gerais do Estado apresentarão as despesas orçamentárias na forma deste artigo, devendo a Secretaria das Fi nanças expedir instruções a todas as repartições para o fiel cumprimento
 
 ·3 - 3 - do dispôsto neste parágrafo.
 
 **Art. 5º** - A execução da Despesa será procedida levando-se em conta a evolução da Receita e as exigências físicas dos servi ços, programas, projetos e obras a cargo dos diferentes órgãos e entidades integrantes da estrutura administrativa do Estado.
 
-**§ 19** - O Poder Executivo é autorizado a estabelecer um fundo de reserva de até 30% (trinta por cento) da receita tributáría pre vista, cuja liberação somente se fará no segundo semestre do exercício.
+**§ 1º** - O Poder Executivo é autorizado a estabelecer um fundo de reserva de até 30% (trinta por cento) da receita tributáría pre vista, cuja liberação somente se fará no segundo semestre do exercício.
 
-**§ 29** - A movimentação das dotações consignadas aos órgãos e entidades do Poder Executivo será disciplinada pelo Governador do Estado de modo a permitir melhor programação e maior eficiência das respectivas atividades.
+**§ 2º** - A movimentação das dotações consignadas aos órgãos e entidades do Poder Executivo será disciplinada pelo Governador do Estado de modo a permitir melhor programação e maior eficiência das respectivas atividades.
 
 **Art. 6º** - O excedente de receita eventualmente verificado na execução do Orçamento aprovado pela presente Lei constituirá fundo especial destinado, prioritariamente, a atender aos encargos financei ros relacionados especificamente com o desenvolvimento econômico e social do Estado.
 

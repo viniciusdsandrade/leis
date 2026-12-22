@@ -25,7 +25,7 @@ Dispõe sôbre a apuração do resultado financeiro dos órgãos da Administraç
 
 § 2ª - A baixa de que trata o parágrafo anterior independerá de abertura de crédito especial e constituirá variação patrimonial do exercício corrente.
 
-**§ 30** - O disposto neste artigo não isenta das sanções legais os responsávei por emprego indevido dos dinheiros públicos:
+**§ 3º** - O disposto neste artigo não isenta das sanções legais os responsávei por emprego indevido dos dinheiros públicos:
 
 **Art. 2º** - Os atos relativos à execução do Orcamento Anual limitar-se-ão ac exercício financeiro correspondente.
 
@@ -39,7 +39,7 @@ Dispõe sôbre a apuração do resultado financeiro dos órgãos da Administraç
 
 § 2ª - A baixa de que trata o parágrafo anterior independerá de abertura de crédito especial e constituirá variação patrimonial do exercício corrente.
 
-**§ 30** - O disposto neste artigo não isenta das sanções legais os responsávei por emprego indevido dos dinheiros públicos:
+**§ 3º** - O disposto neste artigo não isenta das sanções legais os responsávei por emprego indevido dos dinheiros públicos:
 
 **Art. 2º** - Os atos relativos à execução do Orcamento Anual limitar-se-ão ac exercício financeiro correspondente.
 
@@ -53,9 +53,9 @@ II - a despesa de transferência em favor de entidade pública ou privada, legal
 
 **Art. 40** - Os registros de restos a pagar far-se-ão por exercício e por cre dor, distinguindo-se as despesas processadas das não processadas.
 
-**§ 10** - Constituem-se despesas processadas, além das caracterizadas no iten II do art. 30 desta lei-Delegada, aqueles cujo fornecimento de material, exocução da obra ou prestação de serviço tenha se verificado até a data do encerramento do exercicio financeiro.
+**§ 1º** - Constituem-se despesas processadas, além das caracterizadas no iten II do art. 30 desta lei-Delegada, aqueles cujo fornecimento de material, exocução da obra ou prestação de serviço tenha se verificado até a data do encerramento do exercicio financeiro.
 
-**§ 20** - São despesas não processadas as que, empenhadas, estejam na dependên cia da apuração do fornecinento do material, execução da obra ou prestação do ser viço• Art. 50 - As contas bancárias dos orgaos da Administraçao Direta serãoen - cerradas pelos saldos que apresentarem em 51 de dezembro, reabrindo-se-as com 1- dênticos saldos, automaticamente, no início do exercicio financeiro seguinte.
+**§ 2º** - São despesas não processadas as que, empenhadas, estejam na dependên cia da apuração do fornecinento do material, execução da obra ou prestação do ser viço• Art. 50 - As contas bancárias dos orgaos da Administraçao Direta serãoen - cerradas pelos saldos que apresentarem em 51 de dezembro, reabrindo-se-as com 1- dênticos saldos, automaticamente, no início do exercicio financeiro seguinte.
 
 **Parágrafo único** - As importâncias com que forem reabertas as contas serão consideradas cotas liberadas no exercício vigente e atenderão, primeiramente, à liquidação dos resíduos passivos.
 

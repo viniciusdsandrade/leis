@@ -65,7 +65,7 @@ Ar!. 6° O art. 30 da Lei Complementar nO 18, de 13 de julho de
 
 "Art. 30. Salvo disposição em contrário, para efeito do disposto nesta Lei Complementar, os prazos serão contínuos, não se intelTompendo nem se suspendendo nos finai s de semana e feriados , e serão computados excluindo-se o dia do início e incluindo-se o dia do vencimento.
 
-**§10** Considera-se prorrogado o prazo até o primeiro dia útil subsequente, se o início o término coincidir com final de semana, feriado ou dia em que o Tribunal não esteja em funcionamento ou que tenha encerrado o expediente antes da hora normal;
+**§1º** Considera-se prorrogado o prazo até o primeiro dia útil subsequente, se o início o término coincidir com final de semana, feriado ou dia em que o Tribunal não esteja em funcionamento ou que tenha encerrado o expediente antes da hora normal;
 
 **§2°** Considera-se como data da publicação o primeiro dia útil seguinte ao da disponibilização da informação no Diário Oficial Eletrônico do Tribunal;
 

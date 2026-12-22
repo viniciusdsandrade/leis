@@ -31,19 +31,19 @@ O Governador do Estado da Paraíba: Faço saber que o Poder Legisativo decreta e
 
 **Art. 4º** - Ficam criados vinte cargos de Catedráticos, padrao "Q", nomeados sob o regime da Lei n° 1.376, de 12/12/1955, e cor respondentes às diversas cadeiras, devendo tais nomeações SOr feitas à medida que as mesmas funcionam.
 
-**§ 18** - Para o ato da nomeaçao, serão exigidos dos candidatos os requisitos previstos na Lei Orgânica do Ensino Secundário e legislaçao complementar.
+**§ 1º** - Para o ato da nomeaçao, serão exigidos dos candidatos os requisitos previstos na Lei Orgânica do Ensino Secundário e legislaçao complementar.
 
-**§ 22** - O catedrático está obrigado a ministrar nove (9) au las semanais, sendo as aulas excedentes pagas consoante fazem os estabelecimentos estaduais de ensino secundário.
+**§ 2º** - O catedrático está obrigado a ministrar nove (9) au las semanais, sendo as aulas excedentes pagas consoante fazem os estabelecimentos estaduais de ensino secundário.
 
-**§ 38** - Pode o Govêrno do Estado, tratando-se de turmas su
+**§ 3º** - Pode o Govêrno do Estado, tratando-se de turmas su
 
 plementares, contratar professores em regine de pro-labore.
 
 **Art. 5º** - O corpo administrativo compor-se-a de un Diretor, cargo en comissao, padrão "p", de un Secretário, padrao "R", e de um Bibliotecário-arquivista, padrao "M", car gos isolados de provimento efetivo.
 
-**§ 18** - As nomeaçoes, em caráter efetivo, depende rao das condiçoes específicas dos candidatos.
+**§ 1º** - As nomeaçoes, em caráter efetivo, depende rao das condiçoes específicas dos candidatos.
 
-**§ 22** - Demais funcionários imprescindíveis, serao aproveitados dos Quadros do funcionalismo público estadual.
+**§ 2º** - Demais funcionários imprescindíveis, serao aproveitados dos Quadros do funcionalismo público estadual.
 
 **Art. 6º** - O Ginásio Estadual de Patos será inteiramente gratuito, nao sendo permitida a cobrança de taxas.
 

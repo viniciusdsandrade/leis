@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 47, de 23 de julho de 1985
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 •^
 
 LEI N9 47, DE 23 DE JULHO DE 1985
@@ -29,9 +31,9 @@ Faço saber que a Assembléia Legislativa, de cretou, o Governador do Estado san
 
 **Art. 29** - No exercício de suas atribuições, poderão as Comissões Parlamentares de Inquérito criadas na Assembléia Legislativa, determinar as diligências que reputarem necessárias, requerer a convocação de Secreta rios de Estado e de dirigentes de Órgãos da Administração Pública Direta e de Entidades da Administração Pública In v\* direta, tomar o depoimento de quaisquer autoridades esta duais ou municipais, e ouvir os indiciados, inquirir tes\_ temunhas sob compromisso, requisitar informações e docu mentos de repartições públicas estaduais.
 
-**§ 19** - As Comissões Parlamentares de Inquér\_i to funcionarão na sede da respectiva Casa Legislativa.
+**§ 1º** - As Comissões Parlamentares de Inquér\_i to funcionarão na sede da respectiva Casa Legislativa.
 
-**§ 29** - Havendo necessidade, na apuração dos fatos, de depoimentos de integrantes de órgãos federais, somente após as competentes autorizações dos Ministé rios a que os órgãos forem subordinados, é que as declara ções poderão ser tomadas.
+**§ 2º** - Havendo necessidade, na apuração dos fatos, de depoimentos de integrantes de órgãos federais, somente após as competentes autorizações dos Ministé rios a que os órgãos forem subordinados, é que as declara ções poderão ser tomadas.
 
 **Art. 39** - Aplicam-se âs Comissões Parlamenta res de Inquérito criadas nas Câmaras Municipais, as pres^ crições contidas no "caput" do artigo anterior, adaptadas à esfera municipal.
 
@@ -49,9 +51,9 @@ T
 
 **Art. 49** - Indiciadosetestemunhas serão intima dos de acordo com as prescrições estabelecidas na legislação penal.
 
-**§ 19** - Em caso do não comparecimento do depoen te, sem motivo justificado, a sua intimação será solicitada ao juiz criminal da localidade em que resida ou se encontre.
+**§ 1º** - Em caso do não comparecimento do depoen te, sem motivo justificado, a sua intimação será solicitada ao juiz criminal da localidade em que resida ou se encontre.
 
-**§ 29** - Os Secretários de Estado, além do cumpri mento da intimação através das providências previstas no pa rãgrafo anterior, também incorrerão em crime de responsabili. dade, conforme preceitua a Constituição Estadual.
+**§ 2º** - Os Secretários de Estado, além do cumpri mento da intimação através das providências previstas no pa rãgrafo anterior, também incorrerão em crime de responsabili. dade, conforme preceitua a Constituição Estadual.
 
 **Art. 59** - Por solicitação do Presidente da Co missão Parlamentar de Inquérito, o Presidente da respectiva t Casa Legislativa deverá mover ação penal contra aquele que:
 
@@ -61,9 +63,9 @@ II - fazer afirmação falsa, negar ou calar a verdade, como testemunha, perito,
 
 **Art. 69** - As Comissões Parlamentares de Inquéri to apresentarão relatório de seus trabalhos à respectiva Casa Legislativa, concluindo por projeto de resolução.
 
-**§ 19** - Se forem diversos os fatos objeto do in quérito, a Comissão dará o seu parecer, em separado, sobre ca da um, podendo fazê-lo antes mesmo de finda a investigação dos demais.
+**§ 1º** - Se forem diversos os fatos objeto do in quérito, a Comissão dará o seu parecer, em separado, sobre ca da um, podendo fazê-lo antes mesmo de finda a investigação dos demais.
 
-**§ 29** - Os projetos de resolução deverão ser submetidos a plenário.
+**§ 2º** - Os projetos de resolução deverão ser submetidos a plenário.
 
 Art. 79-0 processo e a instrução dos inquér^L tos obedecerão ao que prescreve esta Lei e âs normas do pro cesso penal.
 

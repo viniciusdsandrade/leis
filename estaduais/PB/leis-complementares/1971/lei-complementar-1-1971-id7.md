@@ -65,13 +65,13 @@ Art. 3e - O Ministério Público é organizado em car reira, constituída, na pr
 
 **Art. 7º** - As nomeações para os cargos do Ministé - rio Público são realizadas em caráter efetivo ou em comissão.
 
-**§ 12** - A nomeação em caráter efetivo dar-se-á para o cargo inicial de carreira, após aprovação em concurso público de
+**§ 1º** - A nomeação em caráter efetivo dar-se-á para o cargo inicial de carreira, após aprovação em concurso público de
 
 títulos e provas, homologado pelo Conselho Superior do Ministério Público, e por ato do Governador do Estado, a quem será encaminhada a lista tríplice para cada vaga, observando-se o disposto n o
 
 Art. 96, § 2º, da Constituição Estadual, em relação a Juizes, ca - bendo ao Conselho Superior do Ministério Público promover novo con curso se solicitado pelo Governador do Estado.
 
-**§ 22** - São nomeados em comissão:
+**§ 2º** - São nomeados em comissão:
 
 I - O Procurador Geral da Justiça; e
 
@@ -83,9 +83,9 @@ Art. 9e - Ocorrendo vaga de cargo inicial de car - reira, o Procurador Geral da 
 
 - 4 -
 
-**§ 19** - 0 prazo de inscrição é de sessenta dias , contados da primeira publicação.
+**§ 1º** - 0 prazo de inscrição é de sessenta dias , contados da primeira publicação.
 
-**§ 29** - O pedido de inscrição deve ser dirigido ao presidente do Conselho Superior do Ministério Público, acompanhado de documentos que comprovem, quanto ao candidato:
+**§ 2º** - O pedido de inscrição deve ser dirigido ao presidente do Conselho Superior do Ministério Público, acompanhado de documentos que comprovem, quanto ao candidato:
 
 I - ser brasileiro nato;
 
@@ -101,15 +101,15 @@ VI - mão estar indiciado, ou ter sido condenado, em ações penais, executivas 
 
 VII - o desempenho de funções ou cargos públicos, as sim como de atividades privadas, consoante curriculum vítae funcional e profissional.
 
-**§ 38** - Com o pedido de inscrição, o candidato po - de, ainda, apresentar titulos que o recomendem ao exercício da fun ção pública e trabalhos jurídicos que atestem sua capaciaade intelectual e atividade forense.
+**§ 3º** - Com o pedido de inscrição, o candidato po - de, ainda, apresentar titulos que o recomendem ao exercício da fun ção pública e trabalhos jurídicos que atestem sua capaciaade intelectual e atividade forense.
 
-**§ 42** - O Presidente do Conselho Superior do Ministério Público, após receber o pedido de inscrição e antes do seu deferimento, adotará providências para que o candidato seja submetido à inspeção de saúde e exame psicotécnico, que comprovem a sua aptidão física e vocacional para o exercício do cargo.
+**§ 4º** - O Presidente do Conselho Superior do Ministério Público, após receber o pedido de inscrição e antes do seu deferimento, adotará providências para que o candidato seja submetido à inspeção de saúde e exame psicotécnico, que comprovem a sua aptidão física e vocacional para o exercício do cargo.
 
 - 5-
 
-**§ 58** - Somente podem ser inscritos ao concurso os candidatos que satisfizerem os requisitos dos parágrafos 1º, 2ª e 42 dêste artigo.
+**§ 5º** - Somente podem ser inscritos ao concurso os candidatos que satisfizerem os requisitos dos parágrafos 1º, 2ª e 42 dêste artigo.
 
-**§ 68** - Para o deferimento da inscrição, o Conselho Superior do Ministério Público, depois de verificar que os candida tos satisfazem todos os requisitos dos parágrafos 19, 22 e 48 dêste artigo, apreciará, livremente, em escrutínio secreto, a idoneidade moral de cada um, negando a inscrição aos que não satisfize - rem êste requisito.
+**§ 6º** - Para o deferimento da inscrição, o Conselho Superior do Ministério Público, depois de verificar que os candida tos satisfazem todos os requisitos dos parágrafos 19, 22 e 48 dêste artigo, apreciará, livremente, em escrutínio secreto, a idoneidade moral de cada um, negando a inscrição aos que não satisfize - rem êste requisito.
 
 **Art. 10** - Deferidas as inscrições, o Conselho Su - perior do Ministério Público, dentro de dez dias, organizará os ' pontos do programa, publicando-os em seguida, no Diário da Justiça en três edições consecutivas.
 
@@ -147,13 +147,13 @@ X - Direito Tributário.
 
 **§ 2º** - Será desde logo eliminado do concurso o can didato que durante a prova se comunicar de qualquer forma con pessoas estranhas à comissão examinadora ou fizer uso de notas e apon tamentos de que apresentar prova com sinal evidente de identificação•
 
-**§ 39** - A prova oral constará de arguição do candida to, por tempo não superior a dez minutos para cada exaninador, sôbre ponto de cada uma das matérias constantes do programa, sortea- do na hora. • Serão atribuídas notas de zero a dez a '
+**§ 3º** - A prova oral constará de arguição do candida to, por tempo não superior a dez minutos para cada exaninador, sôbre ponto de cada uma das matérias constantes do programa, sortea- do na hora. • Serão atribuídas notas de zero a dez a '
 
 **Art. 13** cada uma das provas, inclusive a de títulos, obederendo-se, quanto à valoração dêstes, à regulamentação baixada pelo Conselho Superior do Ministério Público, no edital de abertura do concurso.
 
-**§ 12** - No julgamento da prova escrita, cada um dos membros da comissão examinadora atribuirá, separadamente, notas à denúncia e a cada quesito. A nota dos quesitos será a média das atribuídas, isoladamente, a cada um dêles, e a da prova será a média das notas dadas à denúncia e aos quesitos.
+**§ 1º** - No julgamento da prova escrita, cada um dos membros da comissão examinadora atribuirá, separadamente, notas à denúncia e a cada quesito. A nota dos quesitos será a média das atribuídas, isoladamente, a cada um dêles, e a da prova será a média das notas dadas à denúncia e aos quesitos.
 
-**§ 22** - Sômente poderá participar da prova oral candidato que obtiver aprovação na prova escrita.
+**§ 2º** - Sômente poderá participar da prova oral candidato que obtiver aprovação na prova escrita.
 
 - 7 -
 
@@ -173,15 +173,15 @@ I - O Procurador Geral da Justiça, perante o Gover nador do Estado, na forma es
 
 II - e os demais/membros do Ministério Público, perante o Procurador Geral da Justiça.
 
-**§ 19** - Em caso de nomeação, o prazo para a posse é de trinta dias, contados da publicação do ato no Diário Oficial , prorrogável por igual período, a juízo do Governador do Estado.
+**§ 1º** - Em caso de nomeação, o prazo para a posse é de trinta dias, contados da publicação do ato no Diário Oficial , prorrogável por igual período, a juízo do Governador do Estado.
 
-**§ 22** - A posse é deferida ao nomeado ou a procurador com podêres especiais, e constará do têrmo lavrado em livro "' próprio.
+**§ 2º** - A posse é deferida ao nomeado ou a procurador com podêres especiais, e constará do têrmo lavrado em livro "' próprio.
 
 **§ 3º** - Nos demais casos de provimento, a posse se efetiva pela simples averbação feita pelo Procurador Geral da Justiça, no título respectivo, no prazo instituído para o início do
 
 exercício.
 
-**§ 42** - Para tomar posse no cargo inicial da carreira, o nomeado apresentará declaração de bens.
+**§ 4º** - Para tomar posse no cargo inicial da carreira, o nomeado apresentará declaração de bens.
 
 **Art. 17** - O decurso do prazo sem a posse importa em recusa à nomeação.
 
@@ -189,13 +189,13 @@ exercício.
 
 **Art. 18** - O prazo para o início do exercício, em qual quer caso, é de trinta dias, contados da posse, ou da data da publicação do ato de remoção, promoção, reversão, reintegração aproveitamento.
 
-**§ 18** - O decurso do prazo para início do exercício sem que êste se tenha verificado, importa:
+**§ 1º** - O decurso do prazo para início do exercício sem que êste se tenha verificado, importa:
 
 I - em perda do cargo, nos casos de nomeação, apro - veitamento do membro do Ministério Público em disponibilidade e re noção ex-officio;
 
 II - em revogação do ato de promoção ou de remoção a pedido.
 
-**§ 22** - Ocorrendo motivo justo, o membro do Ministério público poderá requerer ao Procurador Geral da Justiça prorrogação do prazo para início do exercício, que não poderá ser superior a 30 dias.
+**§ 2º** - Ocorrendo motivo justo, o membro do Ministério público poderá requerer ao Procurador Geral da Justiça prorrogação do prazo para início do exercício, que não poderá ser superior a 30 dias.
 
 **§ 32** - Em qualquer hipótese, o membro do Ministério Público é obrigado a comunicar ao Procurador Geral da Justiça, no mesmo dia, por telegrana ou sob registro postal, o início do exercício no cargo. Capitulo III Da Promoção Ari. 19 - A promoção dos membros do Ministério Público, de entrância a entrância é feita pelo Goverador do Estado, observado o critério de dois têrços por merecimento e um por antiguidade, adotando-se o mesmo critério em relação às promoções para segunda instância.
 
@@ -225,9 +225,9 @@ II - em revogação do ato de promoção ou de remoção a pedido.
 
 **Art. 25** - A remoção a pedido é condicionada ao interêsse público, a juízo do Governador do Estado.
 
-**§ 12** - Ocorrendo a vaga, a Procuradoria Geral da Justiça providenciará a publicação do edital de vacância no Diário da Justiça, por três vêzes, em edições consecutivas.
+**§ 1º** - Ocorrendo a vaga, a Procuradoria Geral da Justiça providenciará a publicação do edital de vacância no Diário da Justiça, por três vêzes, em edições consecutivas.
 
-**§ 22** - O pedido de remoção pode ser feito dentro ' do prazo de dez dias a partir da primeira publicação do edital, ao Procurador Geral da Justiça, o qual, decorrido o prazo remeterá "' lista dos postulantes ao Governador do Estado, acompanhada de in - formação sôbre a vida funcional de cada um.
+**§ 2º** - O pedido de remoção pode ser feito dentro ' do prazo de dez dias a partir da primeira publicação do edital, ao Procurador Geral da Justiça, o qual, decorrido o prazo remeterá "' lista dos postulantes ao Governador do Estado, acompanhada de in - formação sôbre a vida funcional de cada um.
 
 **§ 3º** - Sob pena de nulidade do respectivo ato sômen te pode ser incluido em lista de remoção a pedido, o membro do Ministério Público que, comprovadamente residir na séde de sua comarca, ou lugar em que esteja exercendo funções, não estranhas aos seus misteres, por designação do Governador ou do Procurador Geral da Justiça,
 
@@ -239,13 +239,13 @@ II - em revogação do ato de promoção ou de remoção a pedido.
 
 - 11 - entrância, bem assin entre os Procuradores de Justiça, ouvido o Conselho Superior do Ministério Público.
 
-**§ 18** - A concessão da permuta é condicionada ao interêsse público, a juízo do Goverador do Estado.
+**§ 1º** - A concessão da permuta é condicionada ao interêsse público, a juízo do Goverador do Estado.
 
 **§ 2º** - E proibida a permuta, quando um dos interes sados fôr o mais antigo na entrância, ou tenha de atingir, dentro de um ano, a aposentadoria compulsória.
 
 **Art. 28** - Para a pernuta e a remoção, a pedido , dos Promotores de Justiça e Advogados de Ofício, é exigido pelo menos um ano de efetivo exercício na Comarca ou na Zona respectiva, excetuada, quanto a remoção, a hipótese de nenhum dos interes sados preencher êsse requisito.
 
-**§ 12** - Em caso de desdobramento de cargo do Minis tério Público, seu titular poderá optar pelo provimento do novo ' cargo, dentro de dez dias seguintes à publicação da lei, através de requerimento ao Procurador Geral da Justiça.
+**§ 1º** - Em caso de desdobramento de cargo do Minis tério Público, seu titular poderá optar pelo provimento do novo ' cargo, dentro de dez dias seguintes à publicação da lei, através de requerimento ao Procurador Geral da Justiça.
 
 **§ 2º** - Em caso de decesso de entrância da Comarca, o membro do Ministério Público permanecerá nesta com as vantagens e direitos de sua entrância, até ser promovido ou aposentado.
 
@@ -259,7 +259,7 @@ II - aos setenta anos de idade, compulsóriamente;
 
 III - por invalidez, a pedido, ou por iniciativa do Conselho Superior do Ministério Público, nos têrmos dos Estatutos dos Funcionários Públicos Civis do Estado.
 
-**§ 12** - Os proventos da aposentadoria não poderão ' ser superiores ao vencimento do cargo e adicionais por tempo de ser
+**§ 1º** - Os proventos da aposentadoria não poderão ' ser superiores ao vencimento do cargo e adicionais por tempo de ser
 
 - 12 - Viço.
 
@@ -285,7 +285,7 @@ III - por invalidez, a pedido, ou por iniciativa do Conselho Superior do Minist�
 
 **§ 1º** - O membro do Ministério Público que estiver no cargo de que era titular o reintegrado será exonerado, ou removido para Comarca de igual entrância, se houver vaga e se tiver ' prestado concurso. Em caso contrário, se estável e ocupava outro cargo, a êste será reconduzido, sen direito a indenização.
 
-**§ 22** - Se o cargo que ocupava houver sido extinto, o reintegrado será posto em disponibilidade, com vencimentos pro - porcionais.
+**§ 2º** - Se o cargo que ocupava houver sido extinto, o reintegrado será posto em disponibilidade, com vencimentos pro - porcionais.
 
 **Art. 34** - O reintegrado será submetido à inspeção de saúde, sendo aposentado se considerado incapaz.
 
@@ -387,11 +387,11 @@ XXXII - exercer qualquer outra atribuição, mesmo não especificada em lei, mas
 
 **Art. 45** - A Secretaria será constituida por um Secretário da Procuradoria Geral da Justiça, designado pelo Procurador Geral, un Oficial de Administração, dois Auxiliares de Administração, un Contador, dois Motoristas, un Servente e un Contínuo, re - quisitados pelo Procurador ao Governador dentre os servidores do quadro do Poder Executivo.
 
-**§ 18** - O Secretário da Procuradoria Geral da Justiça exercerá, cumulativamente as funções de Secretário do Conselho Superior do Ministério Público.
+**§ 1º** - O Secretário da Procuradoria Geral da Justiça exercerá, cumulativamente as funções de Secretário do Conselho Superior do Ministério Público.
 
-**§ 22** - Serão aproveitados na Secretaria os funcioná - rios que nela já prestan serviço, completando-se o quadro com funcionários requisitados de outras repartições do Estado.
+**§ 2º** - Serão aproveitados na Secretaria os funcioná - rios que nela já prestan serviço, completando-se o quadro com funcionários requisitados de outras repartições do Estado.
 
-**§ 32** - 0 Secretário da Procuradoria Geral do Ministério público fará jús a gratificação pelo exercício da função, fixa da em decreto pelo Chefe do Poder Executivo. CAPITULO III Dos Procuradores da Justiça
+**§ 3º** - 0 Secretário da Procuradoria Geral do Ministério público fará jús a gratificação pelo exercício da função, fixa da em decreto pelo Chefe do Poder Executivo. CAPITULO III Dos Procuradores da Justiça
 
 **Art. 46** - Os Procuradores da Justiça ocupam o últino grau da carreira do Ministério Público, destinado, exclusivamente
 
@@ -609,7 +609,7 @@ II - ao 2ª Promotor, funcionar nos atos e feitos da competência do Juíz da 2�
 
 **Art. 60** - Os Advogados de Ofício exercem suas atri buíções funcionais em zona de jurisdição constituida por grupa - mento de comarcas de primeira e segunda entrâncias ou de segun da e terceira entrâncias nos têrmos do artigo seguinte:
 
-**§ 12** - Os Advogados de Ofício residirão, obrigatò- rianente, na séde de sua zona de jurisdição, que é a primeira co marca mencionada na relação constante do artigo seguinte, e rece berão ajuda de custo correspondente a transporte e diária, sempre que tiver, de executar serviços fóra da séde.
+**§ 1º** - Os Advogados de Ofício residirão, obrigatò- rianente, na séde de sua zona de jurisdição, que é a primeira co marca mencionada na relação constante do artigo seguinte, e rece berão ajuda de custo correspondente a transporte e diária, sempre que tiver, de executar serviços fóra da séde.
 
 **§ 2º** - As zonas de jurisdição que têm por séde Capital e Campina Grande serão servidas por cinco e seis Advogados de offcio, respectivamente, e as demais, por um.
 
@@ -647,35 +647,35 @@ VIII - praticar/ cessuais, todos os atos necessários à defesa do direito do as
 
 **§ 1º** - Nas Comarcas que não sejam séde das respectivas zonas de jurisdição, o Advogado de Ofício sômente funcionárá nos processos referentes a crimes punidos com pena de reclusão, compare cendo apenas às audiências e às sessões do juri, pelo que sempre que tiver de falar nos autos êstes lhe serão remetidos.
 
-**§ 29** - O Procurador Geral da Justiça deverá baixar ins truções indicando as varas em João Pessoa e Campina Grande nas quais devam funcionar os advogados de ofício dessas duas comarcas.
+**§ 2º** - O Procurador Geral da Justiça deverá baixar ins truções indicando as varas em João Pessoa e Campina Grande nas quais devam funcionar os advogados de ofício dessas duas comarcas.
 
-**§ 38** - A atribuição prevista no inciso VI dêste artigo
+**§ 3º** - A atribuição prevista no inciso VI dêste artigo
 
 - 30 - deverá ser exercida pelo advogado de ofício que funcionar junto à 7ª vara da Capital e na 5ª de Campina Grande. CAPITULO VIII Dos Promotores de Justiça Substitutos
 
 **Art. 65** - Os cargos de Promotor da Justiça, cujos ti tulares se encontram servindo em outras comarcas ou repartições do Ninistério Público, ou em atividades alheias à sua função, ou que estiverem vagos em virtude de não haver candidatos legalmente habilitados em concurso para o respectivo provimento, poderão ser preenchidos por substitutos graduados em direito e nomeados em caráter interino.
 
-**§ 18** - Os Promotores de Justiça Substitutos, nomea - dos interinamente, na forma dêste artigo, serão automaticamente exonerados quando o titular reassumir ou fôr provido o cargo por nomeação em caráter efetivo.
+**§ 1º** - Os Promotores de Justiça Substitutos, nomea - dos interinamente, na forma dêste artigo, serão automaticamente exonerados quando o titular reassumir ou fôr provido o cargo por nomeação em caráter efetivo.
 
-**§ 22** - Os Promotores de Justiça Substitutos, quando no exercício do cargo, terão as mesmas atribuições, perceberão os mesmos vencimentos e farão jús às mesmas vantagens dos substituidos •
+**§ 2º** - Os Promotores de Justiça Substitutos, quando no exercício do cargo, terão as mesmas atribuições, perceberão os mesmos vencimentos e farão jús às mesmas vantagens dos substituidos •
 
 **§ 3º** - Aos Promotores de Justiça Substitutos efeti - vos, de 2ª entrância, da Capital e Campina Grande, de que trata a lei nº 3.322, de 4 de junho de 1965, compete atender à substitu ição dos titulares das respectivas comarcas e das comarcas vizinhas, mediante designação do Procurador Geral da Justiça. CAPITULO IX Dos Adjuntos de Promotor de Justiça
 
 **Art. 66** - Nas comarcas de primeira entrância, os Promotores de Justiça serão substituidos, nas hipóteses do art. 65 , por Adjunto de Promotor de Justiça.
 
-**§ 12** - Os Adjuntos de Promotor de Justiça serão nomeados, livremente, por ato do Goverador do Estado, de preferência dentre estudantes matriculados nos dois últimos anos das esco las de direito, por período de quatro anos, podendo ser exonerados a qualquer tempo.
+**§ 1º** - Os Adjuntos de Promotor de Justiça serão nomeados, livremente, por ato do Goverador do Estado, de preferência dentre estudantes matriculados nos dois últimos anos das esco las de direito, por período de quatro anos, podendo ser exonerados a qualquer tempo.
 
 - 31 -
 
-**§ 22** - Quando já titulados ou alunos dos quarto e quinte anos das escolas de direito, os Adjuntos quando em exerci cio da Promotoria desempenharão tôdas as funções do Promotor de Justiça, menos a de representante da União.
+**§ 2º** - Quando já titulados ou alunos dos quarto e quinte anos das escolas de direito, os Adjuntos quando em exerci cio da Promotoria desempenharão tôdas as funções do Promotor de Justiça, menos a de representante da União.
 
-**§ 38** - O Adjunto, quando não possuidor das qualificações previstas no parágrafo anterior, desempenhará as atri - buições normais de Promotor de Justiça, menos a de representar a União, oferecer libelo, funcionar em juri, promover e funcionar nas ações de nulidade de casamento, funcionar nos pedidos de venda ou oneração de bens de incapazes e exercer as Curadorias da Provedoria, Resíduos Fundações e Massas Falidas.
+**§ 3º** - O Adjunto, quando não possuidor das qualificações previstas no parágrafo anterior, desempenhará as atri - buições normais de Promotor de Justiça, menos a de representar a União, oferecer libelo, funcionar em juri, promover e funcionar nas ações de nulidade de casamento, funcionar nos pedidos de venda ou oneração de bens de incapazes e exercer as Curadorias da Provedoria, Resíduos Fundações e Massas Falidas.
 
-**§ 48** - Na ocorrência da hipótese prevista no pará grafo anterior, funcionará, no impedimento do Adjunto, o Promo - tor de comarca mais próxima ou de mais fácil acesso, de acôrdo com tabela de substituições organizada pelo Conselho Superior do Ministério Publico.
+**§ 4º** - Na ocorrência da hipótese prevista no pará grafo anterior, funcionará, no impedimento do Adjunto, o Promo - tor de comarca mais próxima ou de mais fácil acesso, de acôrdo com tabela de substituições organizada pelo Conselho Superior do Ministério Publico.
 
-**§ 58** - O Adjunto de Promotor, quando em exercício perceberá, integralmente, as custas estabelecidas para os Promotores de Justiça e terá os vencimentos fixados em lei.
+**§ 5º** - O Adjunto de Promotor, quando em exercício perceberá, integralmente, as custas estabelecidas para os Promotores de Justiça e terá os vencimentos fixados em lei.
 
-**§ 68** - 0 Adjunto de Promotor de Justiça é automàticamente afastado do exercício da Promotoria quando o titular reassumir ou' fôr provido o cargo.
+**§ 6º** - 0 Adjunto de Promotor de Justiça é automàticamente afastado do exercício da Promotoria quando o titular reassumir ou' fôr provido o cargo.
 
 #### Capítulo I Dos Estagiários
 
@@ -777,7 +777,7 @@ XIV - exercer outras atribuições que lhe forem outorga das em lei. TITULO IV D
 
 **Art. 77** - 0 Procurador Geral da Justiça será substituido, nos seus afastamentos do cargo, por um Procurador de Justiça, à escolha e por ato do Governador do Estado.
 
-**§ 18** - 0 Procurador Geral da Justiça e seu substituto designado nos têrmos dêste artigo não poderão se afastar, simul /do exercício dos seus cargos, em gêzo de férias ou li- tâneamente, cenças.
+**§ 1º** - 0 Procurador Geral da Justiça e seu substituto designado nos têrmos dêste artigo não poderão se afastar, simul /do exercício dos seus cargos, em gêzo de férias ou li- tâneamente, cenças.
 
 § 2% - Nos impedimentos processuais, a substituição se dará pelo l2 Procurador en exercício.
 
@@ -873,9 +873,9 @@ I - a sessenta dias consecutivos de férias individuais, em cada ano;
 
 II - a férias coletivas, coincidentes com as previstas na lei de Organização Judiciária, observado o dis - posto no art. 105 da Constituição do Estado.
 
-**§ 12** - As férias individuais não poderão ser gozadas juntamente com as coletivas, nem os membros do Ministério Público poderão gozá-las ao mesmo tempo que os seus subati tutos imediatos.
+**§ 1º** - As férias individuais não poderão ser gozadas juntamente com as coletivas, nem os membros do Ministério Público poderão gozá-las ao mesmo tempo que os seus subati tutos imediatos.
 
-**§ 22** - Nas comarcas da Capital e de Campina Grande, os membros do Ministério Público só poderão gozar férias até três ao mesmo tempo.
+**§ 2º** - Nas comarcas da Capital e de Campina Grande, os membros do Ministério Público só poderão gozar férias até três ao mesmo tempo.
 
 **Art. 94** - As férias dos membros do Ministério Público são requeridas ao Procurador Geral da Justiça, com vin te dias de antecedência, instruindo-se o pedido com:
 
@@ -1189,9 +1189,9 @@ II - insubsistência da pena para efeito de reincidência. TITULO IX Disposiçõ
 
 **Art. 146** - A viúva e filhos menores do membro do Ministério Público falecido em consequência de acidente ou agressão não provocada, no serviço ou em decorrência dêste serd paga pensão, e - quivalente aos vencimentos do cargo.
 
-**§ 18** - Para atendimento da concessão da pensão de que trata êste artigo, o Estado complementará a que fôr concedida pelo Instituto de Previdência do Estado da Paraíba.
+**§ 1º** - Para atendimento da concessão da pensão de que trata êste artigo, o Estado complementará a que fôr concedida pelo Instituto de Previdência do Estado da Paraíba.
 
-**§ 22** - Terá direito à pensão o filho do membro do Ni - nistério Público que, por defeito físico ou moléstia inourável, não possa prover a própria subsistência e não tenha condições econômi - cas de fazê-lo.
+**§ 2º** - Terá direito à pensão o filho do membro do Ni - nistério Público que, por defeito físico ou moléstia inourável, não possa prover a própria subsistência e não tenha condições econômi - cas de fazê-lo.
 
 § 38-Perderá direito à pensão a viúva que contrair novas núpcias ou o menor cuja incapacidade cessar.
 

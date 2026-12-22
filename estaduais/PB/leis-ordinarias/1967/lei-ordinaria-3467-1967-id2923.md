@@ -37,9 +37,9 @@ e) sargentos......... 12,00
 
 f) cabos e soldados .. 4,00
 
-**§ 19** - Não terá direito às vantagens dêste artigo militar que já perceba gratificação inerente a outra função.
+**§ 1º** - Não terá direito às vantagens dêste artigo militar que já perceba gratificação inerente a outra função.
 
-**§ 29** - O militar, quando no exercício de delegacia ou
+**§ 2º** - O militar, quando no exercício de delegacia ou
 
 OLICADO NO D. OI . -/ 1267
 
@@ -47,15 +47,15 @@ OLICADO NO D. OI . -/ 1267
 
 **Art. 3º** - É fixada em NCr$ 0,01 (um centavo novo) por quilômetro a ajuda de custo estabelecida pelo Decreto-Lei n° 428, de 4 de junho de 1943.
 
-**Art. 49** - As diárias previstas no Decreto-Lei 428, de 4 de junho de 1943, passarão a ter os seguintes valores: Oficiais . NCr$ 8,00 Subtenentes e sargentos 5,00 Cabos e soldados. 3,00 - O militar da ativa terá direito à gratifica -
+**Art. 4º** - As diárias previstas no Decreto-Lei 428, de 4 de junho de 1943, passarão a ter os seguintes valores: Oficiais . NCr$ 8,00 Subtenentes e sargentos 5,00 Cabos e soldados. 3,00 - O militar da ativa terá direito à gratifica -
 
-**Art. 50** - ção de 15 % (quinze por cento) sobre o valor dos seus vencimentos, para farda mento.
+**Art. 5º** - ção de 15 % (quinze por cento) sobre o valor dos seus vencimentos, para farda mento.
 
 **Parágrafo único** - Os cabos e soldados receberão a gratificação de que trata êste artigo, em tecido adquirido por uma comissão designada pelo Comandante Geral.
 
-**Art. 69** - É fixada em NCr$ 1,60 (hum cruzeiro e sessenta centavos novos) para oficiais e praças, a etapa de alimentação criada pela Lei n° 1. 516, de 30 de agosto de 1956, e regulamentada pelo Decreto n° 1.109, de 2 de dezembro de 1956.
+**Art. 6º** - É fixada em NCr$ 1,60 (hum cruzeiro e sessenta centavos novos) para oficiais e praças, a etapa de alimentação criada pela Lei n° 1. 516, de 30 de agosto de 1956, e regulamentada pelo Decreto n° 1.109, de 2 de dezembro de 1956.
 
-**Art. 79** - A família do militar que falecer conceder - -se-á, a título de funeral, a importância correspondente a um mês de venci - mentos, desde que não tenha idêntico direito pelo Montepio do Estado da Pa -
+**Art. 7º** - A família do militar que falecer conceder - -se-á, a título de funeral, a importância correspondente a um mês de venci - mentos, desde que não tenha idêntico direito pelo Montepio do Estado da Pa -
 
 - 3 - raíba.
 

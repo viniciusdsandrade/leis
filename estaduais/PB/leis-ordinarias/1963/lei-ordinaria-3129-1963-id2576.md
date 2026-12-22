@@ -69,11 +69,11 @@ k) fiscalizando as concorrências públicas ou coletas de preço para a aquisiç
 
 **Art. 6º** - Os recursos previstos na Lei n° 3.084, de 11 de outubro de 1963, deverão ser complementados pelas quotas do Estado no Fun - do Federal de Eletrificação, pelos recursos orçamentários ou extra-orçamen- tários federais, dotações inscritas nos Planos Diretores da Superintendência d Desenvolvimento do Nordeste (SUDENE) e rendimentos fixos ou variáveis do ca pital público investido nos serviços elétricos, ou na indústria local de equipa - mentos e materiais elétricos.
 
-**§ 19** - As quotas dos Municípios no Fundo Federal de Ele - trificação podem igualmente complementar o Fundo Estadual de Eletrificação , mediante a assinatura de convênio que prescreva a execução de obras e servi - ços no território de sua jurisdição e estabeleça normas destinadas à unificação dos sistemas elétricos do Estado, notadamente no setor da distribuição da e - nergia elétrica.
+**§ 1º** - As quotas dos Municípios no Fundo Federal de Ele - trificação podem igualmente complementar o Fundo Estadual de Eletrificação , mediante a assinatura de convênio que prescreva a execução de obras e servi - ços no território de sua jurisdição e estabeleça normas destinadas à unificação dos sistemas elétricos do Estado, notadamente no setor da distribuição da e - nergia elétrica.
 
-**§ 29** - Dispensar-se-á a assinatura de convênio com os Mu nicípios compreendidos nas áreas onde o Estado disponha de sociedade mista geradora ou distribuidora de energia elétrica, nos termos da legislação fe - deral vigente.
+**§ 2º** - Dispensar-se-á a assinatura de convênio com os Mu nicípios compreendidos nas áreas onde o Estado disponha de sociedade mista geradora ou distribuidora de energia elétrica, nos termos da legislação fe - deral vigente.
 
-**§ 39** - Os recursos financeiros à disposição do Conselho Es tadual de Aguas e Energia Elétrica (CEAEE) serão depositados e movimenta - dos no Banco oficial do Estado e, supletivamente, na rede bancária oficial da União.
+**§ 3º** - Os recursos financeiros à disposição do Conselho Es tadual de Aguas e Energia Elétrica (CEAEE) serão depositados e movimenta - dos no Banco oficial do Estado e, supletivamente, na rede bancária oficial da União.
 
 **Art. 7º** - A iluminação pública é benefício de ordem local e, assim, os respectivos encargos correspondem às administrações munici - pais.
 
@@ -85,9 +85,9 @@ k) fiscalizando as concorrências públicas ou coletas de preço para a aquisiç
 
 **Art. 10º** - Parte das disponibilidades financeiras administradas pelo Conselho Estadual de Aguas e Energia Elétrica (CEAEE) será reservada, anual e obrigatoriamente, para a elaboração e execução de projetos de eletrificação rural.
 
-**§ 19** - O Plano Estadual de Eletrificação contemplará a execução de projetos-piloto, para efeito de eletrificação rural, nas diversas zonas geo-econômicas do Estado, de modo a beneficiar as pequenas e médias propriedades agro-pastoris.
+**§ 1º** - O Plano Estadual de Eletrificação contemplará a execução de projetos-piloto, para efeito de eletrificação rural, nas diversas zonas geo-econômicas do Estado, de modo a beneficiar as pequenas e médias propriedades agro-pastoris.
 
-**§ 29** - O Conselho Estadual de Aguas e Energia Elétrica (CEAEE) fomentará, em colaboração com o Departamento de Assistência ao Cooperativismo (DAC) e órgãos, agências ou setôres federais pertinentes, a criação e expansão de cooperativas que se destinem à eletrificação rural.
+**§ 2º** - O Conselho Estadual de Aguas e Energia Elétrica (CEAEE) fomentará, em colaboração com o Departamento de Assistência ao Cooperativismo (DAC) e órgãos, agências ou setôres federais pertinentes, a criação e expansão de cooperativas que se destinem à eletrificação rural.
 
 **Art. 11** - Fica o Fundo do Desenvolvimento Agrícola e In -
 

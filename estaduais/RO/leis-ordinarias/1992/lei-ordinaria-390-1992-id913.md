@@ -93,19 +93,19 @@ j) um (01) Prefeito, indicado, pela Associação dos Prefeitos do Estado de Rond
 
 **Art. 5º** - O desempenho do mandato do membro do Conselho é gratuito, proibida a percepção de gratificação ou outra forma de remuneração, e reconhecido como serviço de re levante valor social.
 
-**Art. 69** - Fica criado na Estrutura da Secreta ria Especial de Ação Comunitária, uma Divisão que trate dos interesses dos Deficientes, devendo esta, seguir normas e di retrizes emanadas do CEAPD.
+**Art. 6º** - Fica criado na Estrutura da Secreta ria Especial de Ação Comunitária, uma Divisão que trate dos interesses dos Deficientes, devendo esta, seguir normas e di retrizes emanadas do CEAPD.
 
 **Parágrafo único** - A Divisão de que trata "caput" desde artigo será, obrigatoriamente, ocupada por um deficiente.
 
-**Art. 70** - 0 Conselho será coadjuvado por um grupo permanente de funcionários administrativos, técnicos e especialistas, encarregado de estudar todas as questões que lhes sejam submetidas, exercer a Secretaria do Conselho dar publicidade às suas atividades.
+**Art. 7º** - 0 Conselho será coadjuvado por um grupo permanente de funcionários administrativos, técnicos e especialistas, encarregado de estudar todas as questões que lhes sejam submetidas, exercer a Secretaria do Conselho dar publicidade às suas atividades.
 
 **Parágrafo único** - Não serão criados cargos nem empregos para os fins deste artigo.
 
-**Art. 89** - O Conselho reunir-se-á pelo menos seis (06) vezes ao ano, por iniciativa do seu Presidente.
+**Art. 8º** - O Conselho reunir-se-á pelo menos seis (06) vezes ao ano, por iniciativa do seu Presidente.
 
 **Parágrafo único** - Poderá ainda ser convocado extraordinariamente pelo Presidente, ou a requerimento de um terço (1/3) de seus membros, para ocupar-se de assuntos espe cíficos.
 
-**Art. 99** - O Conselho deverá ser constituído e instalado num prazo máximo de sesenta (60) dias após a publi cação desta Lei e o seu não cumprimento implicará em crime de responsabilidade a ser apurado em processo regular pe lo Poder Legislativo do Estado.
+**Art. 9º** - O Conselho deverá ser constituído e instalado num prazo máximo de sesenta (60) dias após a publi cação desta Lei e o seu não cumprimento implicará em crime de responsabilidade a ser apurado em processo regular pe lo Poder Legislativo do Estado.
 
 #### CAPÍTULO II DAS PESSOAS DEFICIENTES
 

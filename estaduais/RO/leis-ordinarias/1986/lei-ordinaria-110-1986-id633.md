@@ -31,12 +31,12 @@ O GOVERNADOR DO ESTADO DE RONDONIA, faço sa ber que a Assembléia Legislativa d
 
 **Art. 5º** - A sede do CTRM localizar-se-á na cidade de Porto Velho e, à medida em que for do interesse do Esta do, o Governo do Estado criará Núcleos nos municípios previamente qualificados.
 
-**Art. 69** - O Poder Executivo regulamentará a presente Lei no prazo de 120 (cento e vinte) dias após a sua publi cação.
+**Art. 6º** - O Poder Executivo regulamentará a presente Lei no prazo de 120 (cento e vinte) dias após a sua publi cação.
 
 orienag / 087 de de 18 106 186. Diário Peiteado no
 
 • 2
 
-**Art. 70** - Esta Lei entra em vigor na data de sua publicação.
+**Art. 7º** - Esta Lei entra em vigor na data de sua publicação.
 
-**Art. 89** - Revogam-se as disposições em con trário. ANGELO ANGELIN Governador
+**Art. 8º** - Revogam-se as disposições em con trário. ANGELO ANGELIN Governador

@@ -51,7 +51,7 @@ ESTADO DA PABAÍBA
 
 **§ 3º** - Previamente à realização da revista íntima, o Diretor do Estabelecimento Penal fornecerá ao visitante, Declaração escrita sobre os motivos e fatos objetivos em que será baseado o referido procedimento.
 
-**§ 40** - Em casos em que as condições de tempo forem impeditivas da formulação do documento antes da revista íntima, a Declaração será fornecida até 24 horas depois da revista, sob pena de sanção administrativa.
+**§ 4º** - Em casos em que as condições de tempo forem impeditivas da formulação do documento antes da revista íntima, a Declaração será fornecida até 24 horas depois da revista, sob pena de sanção administrativa.
 
 **§ 5º** - Quando necessária sua realização, a revista deverá ser efetuada de forma privada, por pessoal do mesmo sexo do visitante e com formação na área da saúde.
 

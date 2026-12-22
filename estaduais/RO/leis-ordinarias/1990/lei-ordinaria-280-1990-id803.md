@@ -103,7 +103,7 @@ Art. 7º - VETADO .
 
 § 1Q - VETADO .
 
-**§ 29** - VETADO .
+**§ 2º** - VETADO .
 
 **Art. 8º** - VETADO .
 

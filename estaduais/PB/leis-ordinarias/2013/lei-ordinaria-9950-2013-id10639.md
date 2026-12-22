@@ -181,7 +181,7 @@ IV - fornecer subsídios e estrutura de divulgação para pesquisas, programas, 
 
 **Art. 14.** O diagnóstico e zoneamento das áreas susceptíveis e afetadas pela desertificação consistem, respectivamente, no levantamento de informações sobre potencialidades e fragilidades socioambientais, de estrutura fundiária e de infraestrutura produtiva do semiárido paraibano, e na divisão deste território em zonas, de acordo com as especificidades diagnosticadas em cada localidade, destacando-se áreas prioritárias para intervenção.
 
-**§ 10** O objetivo do diagnóstico e zoneamento das áreas susceptíveis e afetadas pela desertificação é garantir o tratamento adequado a cada área, assegurando que as ações de combate à desertificação e mitigação dos efeitos da seca considerem as peculiaridades do semiárido paraibano.
+**§ 1º** O objetivo do diagnóstico e zoneamento das áreas susceptíveis e afetadas pela desertificação é garantir o tratamento adequado a cada área, assegurando que as ações de combate à desertificação e mitigação dos efeitos da seca considerem as peculiaridades do semiárido paraibano.
 
 **§ 2°** O diagnóstico e zoneamento das áreas susceptíveis e afetadas pela desertificação deverá ser desenvolvido em consonância com o Zoneamento Ecológico-Econômico do Nordeste.
 

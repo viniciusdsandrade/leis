@@ -10,7 +10,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.antas.ba.leg.br/norma/25"
 fonte_texto: "https://sapl.antas.ba.leg.br/media/sapl/public/normajuridica/2011/25/lei_organica_antas.pdf"
 sha256_fonte: "3eb4faf310f6f93ee284e2c5757877bc4694a4ab8198d8e42f2a60e77cf8d698"
-sha256_texto: "81ed1719c3459fab44db903c6a82938a82926a791dc43640b9036c54dccffada"
+sha256_texto: "115469a2a768b572181698349e3010581b6f8c16420a9f9f19ff97b30cff3667"
 baixado_em: "2026-10-15"
 ---
 
@@ -440,7 +440,7 @@ XXVI — julgar o Prefeito, o vice-Prefeito e os Vereadores nos casos previstos 
 
 **Art. 28** — As sessões da Câmara serão realizadas em recinto destinado ao seu funcionamento, considerando-se nulas as que forem realizadas fora dele.
 
-**§ 19** — Comprovada a impossibilidade de acesso àquele recinto ou outra causa impeditiva de sua utilização, poderão as sessões realizar-se em outro local da sede do Município, por decisão da maioria dos seus membros.
+**§ 1º** — Comprovada a impossibilidade de acesso àquele recinto ou outra causa impeditiva de sua utilização, poderão as sessões realizar-se em outro local da sede do Município, por decisão da maioria dos seus membros.
 
 § 2: — As sessões especiais convocadas pela Câmara, por iniciativa da Mesa ou a requerimento de qualquer Vereador, podendo realizar-se em qualquer local do território municipal, desde que adequado, sendo vedada a sua remuneração.
 
@@ -660,7 +660,7 @@ VIII — leis orçamentárias e de autorização de abertura de créditos suplem
 
 **§ 5°** — O veto será apreciado no prazo de 30 dias a contar do seu recebimento, somente podendo ser rejeitado pelo voto da maioria absoluta dos Vereadores.
 
-**§ 69** - Rejeitado o veto, a matéria que constituíra seu objeto será enviada ao Prefeito para promulgação.
+**§ 6º** - Rejeitado o veto, a matéria que constituíra seu objeto será enviada ao Prefeito para promulgação.
 
 § 7: — Se a lei não for promulgada dentro de 48 horas pelo Prefeito, o Presidente da Câmara a promulgará em igual prazo.
 
@@ -724,7 +724,7 @@ SEÇÃO VIIIÙ DOS VEREADORES
 
 **§ 3º** - Os Vereadores serão submetidos a julgamento pelo Tribunal de Alçada, nos termos da Constituição Estadual.
 
-**§ 49** — Os Vereadores não serão obrigados a testemunhar perante a Câmara, sobre informações recebidas ou prestadas em razão do exercicio do mandato, nem sobre as pessoas que lhes confiaram ou deles receberam ‚informações.
+**§ 4º** — Os Vereadores não serão obrigados a testemunhar perante a Câmara, sobre informações recebidas ou prestadas em razão do exercicio do mandato, nem sobre as pessoas que lhes confiaram ou deles receberam ‚informações.
 
 ###### SUBSEÇÃO I DAS INCOMPATIBILIDADES
 
@@ -968,7 +968,7 @@ Parágrafo Único — No caso deste artigo e de ausência em missão oficial, o 
 
 **Art. 99** - A realização da consulta popular será organizada pelo Poder Executivo, com o auxílio do Juiz Eleitoral da Zona, no prazo de dois meses da data da apresentação da proposição.
 
-**§ 19** - Serão adotadas cédulas oficiais que conterão SIM ou NÃO, indicando, respectivamente, aprovação ou rejeição.
+**§ 1º** - Serão adotadas cédulas oficiais que conterão SIM ou NÃO, indicando, respectivamente, aprovação ou rejeição.
 
 **§ 2º** — A proposição será considerada aprovada se o resultado lhe tiver sido favorável pelo voto da maioria dos eleitores que comparecerem as urnas em manifestação a que se tenha apresentado pelo menos 50% da totalidade dos eleitores envolvidos.
 
@@ -990,7 +990,7 @@ II - pela Câmara Municipal nas infrações político-administrativas, nos termo
 
 § 3: — Se, decorridos 180 dias, o processo não estiver concluído, será arquivado.
 
-**§ 49** - O Prefeito, na vigência do mandato, não pode ser responsabilizado por atos estranhos ao exercício de suas funções.
+**§ 4º** - O Prefeito, na vigência do mandato, não pode ser responsabilizado por atos estranhos ao exercício de suas funções.
 
 **Art. 102** — O Prefeito perderá o mandato: 1 — por cassação nos termos do inciso Il e dos parágrafos do artigo anterior, quando:
 
@@ -1032,7 +1032,7 @@ III — recebida, pelo Tribunal de Justiça a denúncia, ficará o Prefeito susp
 
 **Art. 105** — A administração pública municipal é o conjunto de órgãos institucionais, materiais, financeiros e humanos destinados à execução das decisões do govemo municipal.
 
-**§ 19** - A administração pública municipal é direta quando realizada por órgãos da Prefeitura ou da Câmara. BAHIA. QUINTA-FEIRA, 06 de Outubro de 2011 11
+**§ 1º** - A administração pública municipal é direta quando realizada por órgãos da Prefeitura ou da Câmara. BAHIA. QUINTA-FEIRA, 06 de Outubro de 2011 11
 
 **§ 2º** — A administração é indireta quando realizada por autarquias, sociedades de economia mista ou empresas públicas.
 
@@ -1120,7 +1120,7 @@ d) aos sessenta e cinco anos de idade, se homem, e aos sessenta, se mulher, com 
 
 § 3: - Nenhum servidor inativo perceberá menos do salário mínimo, salvo a observância do princípio da proporcionalidade, na forma deste artigo. •O benefício da pensão por morte corresponderá à totalidade dos
 
-**§ 49** vencimentos ou proventos do servidor falecido, até o limite estabelecido em lei, observado o disposto no § 2° deste artigo. - Aplica-se, ao servidor público, o disposto no art. 202, § 2° da Constituição Federal. Diário Oficial
+**§ 4º** vencimentos ou proventos do servidor falecido, até o limite estabelecido em lei, observado o disposto no § 2° deste artigo. - Aplica-se, ao servidor público, o disposto no art. 202, § 2° da Constituição Federal. Diário Oficial
 
 **Art. 110** — São estáveis após dois anos de efetivo exercício, os servidores nomeados em virtude de concurso público.
 
@@ -1142,7 +1142,7 @@ d) aos sessenta e cinco anos de idade, se homem, e aos sessenta, se mulher, com 
 
 **Art. 116** - A publicação das leis e dos atos municipais far-se-á em órgão oficial ou, não havendo, em órgãos da imprensa local.
 
-**§ 19** — No caso de não haver periódicos no Município, a publicação será feita mediante afixação, em local próprio e de acesso público, na sede da Prefeitura ou Câmara Municipal.
+**§ 1º** — No caso de não haver periódicos no Município, a publicação será feita mediante afixação, em local próprio e de acesso público, na sede da Prefeitura ou Câmara Municipal.
 
 § 2: — A escolha do órgão de imprensa particular para divulgação dos atos municipais será feita por meio de licitação em que se levará em conta, além do preço, a tiragem e a distribuição.
 

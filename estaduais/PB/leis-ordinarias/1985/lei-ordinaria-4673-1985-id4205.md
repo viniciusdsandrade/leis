@@ -55,15 +55,15 @@ III - Funções Gratificadas, com denominações e va lores estabelecidos confor
 
 **Art. 5º** - A Progressão Funcional dos ocupantes dos cargos de provimento efetivo, dar-se-á para o nível imediatamen te superior ao ocupado pelo funcionário, à medida em que este for completado, respectivamente, 7; 14; 21 e 28 anos de serviço públi - cO .
 
-**Art. 69** - Poderão integrar os cargos de provi - mento efetivo constantes dos Anexos III, IV, V e VIII, os servido - res que prestam serviço nas Secretarias do Tribunal de Justiça e Corregedoria Geral da Justiça, através de enquadramento, desde que comprovem o exercício nos cargos pretendidos e preencham as exigências a serem estipuladas por Resolução do Tribunal de Justiça.
+**Art. 6º** - Poderão integrar os cargos de provi - mento efetivo constantes dos Anexos III, IV, V e VIII, os servido - res que prestam serviço nas Secretarias do Tribunal de Justiça e Corregedoria Geral da Justiça, através de enquadramento, desde que comprovem o exercício nos cargos pretendidos e preencham as exigências a serem estipuladas por Resolução do Tribunal de Justiça.
 
-**Art. 70** - Ficam mantidas, em seus valores atu - ais as gratificações pela prestação de serviço em regime de tempo integral deferidas aos servidores da Secretaria do Tribunal de Justiça.
+**Art. 7º** - Ficam mantidas, em seus valores atu - ais as gratificações pela prestação de serviço em regime de tempo integral deferidas aos servidores da Secretaria do Tribunal de Justiça.
 
 Parágrafo Único - A gratificação a que se refere este artigo será paga, doravante, como "Vantagem Pessoal Irrea - justável", e não servirá de base para qualquer concessão ou incenti vo funcional.
 
-**Art. 89** - Respeitado o disposto no artigo anterior, ficam revogadas quaisquer disposições normativas e regulamentares pertinentes à concessão de gratificação pela prestação de ser viço em regime de tempo integral a servidores da Secretaria do Tribunal de Justiça.
+**Art. 8º** - Respeitado o disposto no artigo anterior, ficam revogadas quaisquer disposições normativas e regulamentares pertinentes à concessão de gratificação pela prestação de ser viço em regime de tempo integral a servidores da Secretaria do Tribunal de Justiça.
 
-**Art. 99** - Aos valores dos níveis de retribuição de que trata esta Lei, não se aplica o percentual de reajustamento previsto no artigo 14 da Lei n° 4.588, de 19.06.1984.
+**Art. 9º** - Aos valores dos níveis de retribuição de que trata esta Lei, não se aplica o percentual de reajustamento previsto no artigo 14 da Lei n° 4.588, de 19.06.1984.
 
 **Art. 10** - São declarados extintos, no Quadro de Pessoal da Secretaria do Tribunal de Justiça, os cargos e funções não constantes desta lei.
 

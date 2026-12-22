@@ -245,13 +245,13 @@ IX - um representante do Instituto Nacio nal de Seguridade Social.
 
 pectivos suplentes serão indicados pelo Presidente da Fundação de Amparo ao Menor Carente e Ação Social de Rondônia e nomeados pelo Governador do Estado.
 
-**§ 19** - Os titulares dos órgãos de que trata o Art. 10, apresentarão ao Presidente da Fundação de Am paro ao Menor Carente e Ação Social de Rondônia, em 30 (trinta) dias, a partir da vigência desta Lei, os nomes dos seus repre sentantes titulares e suplentes, junto ao Conselho Estadual do Idoso.
+**§ 1º** - Os titulares dos órgãos de que trata o Art. 10, apresentarão ao Presidente da Fundação de Am paro ao Menor Carente e Ação Social de Rondônia, em 30 (trinta) dias, a partir da vigência desta Lei, os nomes dos seus repre sentantes titulares e suplentes, junto ao Conselho Estadual do Idoso.
 
-**§ 29** - Os membros titulares terão man dato de 3 (três) anos, renovados em 1/3 (um terço) anualmente.
+**§ 2º** - Os membros titulares terão man dato de 3 (três) anos, renovados em 1/3 (um terço) anualmente.
 
-**§ 39** - As funções de membros do Conse lho não serão remuneradas, sendo seu exercício considerado de relevante serviço para atendimento da pessoa idosa.
+**§ 3º** - As funções de membros do Conse lho não serão remuneradas, sendo seu exercício considerado de relevante serviço para atendimento da pessoa idosa.
 
-**§ 49** - A instalação do Conselho dar- -se-á no prazo de 45 (quarenta e cinco) dias após a publicação desta Lei.
+**§ 4º** - A instalação do Conselho dar- -se-á no prazo de 45 (quarenta e cinco) dias após a publicação desta Lei.
 
 **Art. 12** - A Fundação de Amparo ao Me nor Carente e Ação Social de Rondônia desempenhará as funções de Secretaria Executiva do Conselho.
 

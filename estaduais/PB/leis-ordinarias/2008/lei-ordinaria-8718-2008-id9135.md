@@ -37,7 +37,7 @@ I - 20 (vinte) ho ras semanais em sala de aula, 05 (cinco) horas departamentais 
 
 **§ 1°** Consideram-se atividades extraelasses a preparação e avaliação do trabalho didático, a e laboração e a correção das ativ idades, articulação com a comunidade e o aperfeiçoamento profissional, de acordo com a proposta pedagógica da unidade de ens ino,
 
-**§ 20** A Secretaria da Educação e Cultura, atendendo às necessidades do Sistema Estadual de Ensin o, poderá convocar o professor para <g
+**§ 2º** A Secretaria da Educação e Cultura, atendendo às necessidades do Sistema Estadual de Ensin o, poderá convocar o professor para <g
 
 ESTADO DA PARAÍBA
 

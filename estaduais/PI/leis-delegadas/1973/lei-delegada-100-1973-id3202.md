@@ -195,9 +195,9 @@ Subseção 1.1 Das Delegacias Distritais
 
 **Art. 22** - As Delegacias Distritais, respeitadas as competências atribuídas aos órgãos especializados, compete a direção e execução dos serviços de polícia judiciária, no âmbito de suas jurisdições.
 
-**§ 19** - As infrações penais cuja apuração seja atribuída às De legacias Especializadas terão as providências preliminares à sua eluci dação tomadas pela Delegacia Distrital da jurisdição em que ocorrerem, cabendo-lhe promover as diligências e investigações que se fizerem nee cessárias.
+**§ 1º** - As infrações penais cuja apuração seja atribuída às De legacias Especializadas terão as providências preliminares à sua eluci dação tomadas pela Delegacia Distrital da jurisdição em que ocorrerem, cabendo-lhe promover as diligências e investigações que se fizerem nee cessárias.
 
-**§ 29** - Haverá 6 (seis) Delegacias Distritais, na Capital, com' área de jurisdição fixada por ato do Secretário da Justiça e Segurança Pública.
+**§ 2º** - Haverá 6 (seis) Delegacias Distritais, na Capital, com' área de jurisdição fixada por ato do Secretário da Justiça e Segurança Pública.
 
 coordenação, supervišão, orientação e controle das atividades de polícia em geral, de perícia e identificação e de administração de estabelecimentos penais.
 
@@ -215,9 +215,9 @@ Subseção 1.1 Das Delegacias Distritais
 
 **Art. 22** - As Delegacias Distritais, respeitadas as competências atribuídas aos órgãos especializados, compete a direção e execução dos serviços de polícia judiciária, no âmbito de suas jurisdições.
 
-**§ 19** - As infrações penais cuja apuração seja atribuída às De legacias Especializadas terão as providências preliminares à sua eluci dação tomadas pela Delegacia Distrital da jurisdição em que ocorrerem, cabendo-lhe promover as diligências e investigações que se fizerem nee cessárias.
+**§ 1º** - As infrações penais cuja apuração seja atribuída às De legacias Especializadas terão as providências preliminares à sua eluci dação tomadas pela Delegacia Distrital da jurisdição em que ocorrerem, cabendo-lhe promover as diligências e investigações que se fizerem nee cessárias.
 
-**§ 29** - Haverá 6 (seis) Delegacias Distritais, na Capital, com' área de jurisdição fixada por ato do Secretário da Justiça e Segurança Pública.
+**§ 2º** - Haverá 6 (seis) Delegacias Distritais, na Capital, com' área de jurisdição fixada por ato do Secretário da Justiça e Segurança Pública.
 
 Subseção 1.2 Das Delegacias Especializadas
 
@@ -299,9 +299,9 @@ Subseção 2 Do Departamento de Polítia do Interior
 
 **Art. 33** - O Depratamento de Polícia do Interior destina-se supervisionar, coordenar, orientar e controlar as atividades de polí - cia judiciária desenvolvidas pelas Delegacias policiais situadas no in terior do Estado.
 
-**§ 18** - As Delegacias do Interior serão distribuídas em 11 (onze) Delegacias Regionais, 6 (seis) Delegacias Distritais e 110 (cento e dez) Delegacias de Polícia, com sede nos municípios e respectivas jurisdi - ções delimitadas por ato do Secretário da Justiça e Segurança Pública.
+**§ 1º** - As Delegacias do Interior serão distribuídas em 11 (onze) Delegacias Regionais, 6 (seis) Delegacias Distritais e 110 (cento e dez) Delegacias de Polícia, com sede nos municípios e respectivas jurisdi - ções delimitadas por ato do Secretário da Justiça e Segurança Pública.
 
-**§ 20** - Compete às Delegacias REgionais, além de suas atribuições de polícia, supervisionar, orientar, coordenar e controlar as Delega - cias Distritais e as Delegacias de Polícia situadas no âmbito de suas - respectivas jurisdição.
+**§ 2º** - Compete às Delegacias REgionais, além de suas atribuições de polícia, supervisionar, orientar, coordenar e controlar as Delega - cias Distritais e as Delegacias de Polícia situadas no âmbito de suas - respectivas jurisdição.
 
 Subseção 3 Do Instituto de Criminalística
 
@@ -325,31 +325,9 @@ Subseção 5 Do Instituto de Medicina Legal
 
 **Art. 39** - O Instituto de Medicina Legal compreende: I. Serviço de Perícia ao Vivo II. Serviço de Perícia ao Morto III. Serviço de Laboratório IV. Seção de Arquivo
 
-**§ 19** - As sub-unidades e as atribuições dos órgãos integrantes do Instituto de Medicina Legal serão fixados no Regulamento.
+**§ 1º** - As sub-unidades e as atribuições dos órgãos integrantes do Instituto de Medicina Legal serão fixados no Regulamento.
 
-**§ 29** - O Instituto de Medicina Legal poderá firmar convênios com entidades, públicas ou privada, que exerçãm atividades correlatas ou afins, com o objetivo de assegurar a execução integrada de seus serviços.
-
-**Art. 35** - O Instituto de Criminalística compreende: 1. Serviço de Perícia Interna II. Serviço de Perícia Externa III. Serviço de Cadastro e Arquivo
-
-**Parágrafo único** - As sub-unidades e as atribuições dos órgãos in tegrantes do Instituto de Criminalística serão fixados no Regulamento.
-
-Subseção 4 Do Instituto de Identificação
-
-**Art. 36** - O Instituto de Identificação tem por finalidade ofere - cer apoio e meios técnicos e cientifícos aos órgãos da Secretaria, competindo-lhe a execução dos serviços de identificação civil e criminal.
-
-**Art. 37** - O Instituto de Identificação compreende: I. Serviço de Identificação II. Serviço de Datiloscopia III. Serviço de Arquivo Central
-
-**Parágrafo único** - As sub-unidades e as atribuições dos órgãos inte grantes do Instituto de Identificação serão fixados no Regulamento.
-
-Subseção 5 Do Instituto de Medicina Legal
-
-**Art. 38** - O Instituto de Medicina Legal tem por finalidade empres tar apoio técnico e cientifíco aos órgãos da Secretaria, competindo-lhe a execução, orientação e pesquisa de assuntos relativos à Medicina Legal.
-
-**Art. 39** - O Instituto de Medicina Legal compreende: I. Serviço de Perícia ao Vivo II. Serviço de Perícia ao Morto III. Serviço de Laboratório IV. Seção de Arquivo
-
-**§ 19** - As sub-unidades e as atribuições dos órgãos integrantes do Instituto de Medicina Legal serão fixados no Regulamento.
-
-**§ 29** - O Instituto de Medicina Legal poderá firmar convênios com entidades, públicas ou privada, que exerçãm atividades correlatas ou afins, com o objetivo de assegurar a execução integrada de seus serviços.
+**§ 2º** - O Instituto de Medicina Legal poderá firmar convênios com entidades, públicas ou privada, que exerçãm atividades correlatas ou afins, com o objetivo de assegurar a execução integrada de seus serviços.
 
 **Art. 35** - O Instituto de Criminalística compreende: 1. Serviço de Perícia Interna II. Serviço de Perícia Externa III. Serviço de Cadastro e Arquivo
 
@@ -369,9 +347,31 @@ Subseção 5 Do Instituto de Medicina Legal
 
 **Art. 39** - O Instituto de Medicina Legal compreende: I. Serviço de Perícia ao Vivo II. Serviço de Perícia ao Morto III. Serviço de Laboratório IV. Seção de Arquivo
 
-**§ 19** - As sub-unidades e as atribuições dos órgãos integrantes do Instituto de Medicina Legal serão fixados no Regulamento.
+**§ 1º** - As sub-unidades e as atribuições dos órgãos integrantes do Instituto de Medicina Legal serão fixados no Regulamento.
 
-**§ 29** - O Instituto de Medicina Legal poderá firmar convênios com entidades, públicas ou privada, que exerçãm atividades correlatas ou afins, com o objetivo de assegurar a execução integrada de seus serviços.
+**§ 2º** - O Instituto de Medicina Legal poderá firmar convênios com entidades, públicas ou privada, que exerçãm atividades correlatas ou afins, com o objetivo de assegurar a execução integrada de seus serviços.
+
+**Art. 35** - O Instituto de Criminalística compreende: 1. Serviço de Perícia Interna II. Serviço de Perícia Externa III. Serviço de Cadastro e Arquivo
+
+**Parágrafo único** - As sub-unidades e as atribuições dos órgãos in tegrantes do Instituto de Criminalística serão fixados no Regulamento.
+
+Subseção 4 Do Instituto de Identificação
+
+**Art. 36** - O Instituto de Identificação tem por finalidade ofere - cer apoio e meios técnicos e cientifícos aos órgãos da Secretaria, competindo-lhe a execução dos serviços de identificação civil e criminal.
+
+**Art. 37** - O Instituto de Identificação compreende: I. Serviço de Identificação II. Serviço de Datiloscopia III. Serviço de Arquivo Central
+
+**Parágrafo único** - As sub-unidades e as atribuições dos órgãos inte grantes do Instituto de Identificação serão fixados no Regulamento.
+
+Subseção 5 Do Instituto de Medicina Legal
+
+**Art. 38** - O Instituto de Medicina Legal tem por finalidade empres tar apoio técnico e cientifíco aos órgãos da Secretaria, competindo-lhe a execução, orientação e pesquisa de assuntos relativos à Medicina Legal.
+
+**Art. 39** - O Instituto de Medicina Legal compreende: I. Serviço de Perícia ao Vivo II. Serviço de Perícia ao Morto III. Serviço de Laboratório IV. Seção de Arquivo
+
+**§ 1º** - As sub-unidades e as atribuições dos órgãos integrantes do Instituto de Medicina Legal serão fixados no Regulamento.
+
+**§ 2º** - O Instituto de Medicina Legal poderá firmar convênios com entidades, públicas ou privada, que exerçãm atividades correlatas ou afins, com o objetivo de assegurar a execução integrada de seus serviços.
 
 Subseção 6 Da Central de Operações
 
@@ -1149,13 +1149,13 @@ d) fixada de efetivos operacionais de acordo com as reais necessidades de funcio
 
 **Art. 72** - Os ocupantes dos cargos extintos e em extinção serão enquadra dos e aproveitados nos novos cargos, de acordo com processo seletivo, habilita ção ou especialização profissional comprovada e correlação de função.
 
-**§ 19** - Os atuais ocupantes de cargos em comissão de natureza policial - poderão ser aproveitados, provisoriamente, a critério da comissão de enquadramento, em cargo de Delegado de Polícia até a respectiva habilitação na forma ' regulamentar.
+**§ 1º** - Os atuais ocupantes de cargos em comissão de natureza policial - poderão ser aproveitados, provisoriamente, a critério da comissão de enquadramento, em cargo de Delegado de Polícia até a respectiva habilitação na forma ' regulamentar.
 
-**§ 28** - O enquadramento só se torna definitivo após aprovação do servidor em curso especial da Escola de Polícia.
+**§ 2º** - O enquadramento só se torna definitivo após aprovação do servidor em curso especial da Escola de Polícia.
 
-**§ 39** - Os servidores que, de qualquer forma, não obtiverem aproveitamen to nos novos cargos serão postos à disposição do Departamento de Administração Geral para relotação em outros órgãos da Administração Pública.
+**§ 3º** - Os servidores que, de qualquer forma, não obtiverem aproveitamen to nos novos cargos serão postos à disposição do Departamento de Administração Geral para relotação em outros órgãos da Administração Pública.
 
-**§ 49** - Nenhum servidor sofrerá decesso ou prejuízo em seus direitos vantagens, decorrentes do enquadramento ou relotação em outros órgãos da Admin nistração Pública.
+**§ 4º** - Nenhum servidor sofrerá decesso ou prejuízo em seus direitos vantagens, decorrentes do enquadramento ou relotação em outros órgãos da Admin nistração Pública.
 
 função correspondente a 50% (cinquenta por cento) do símbolo 1-C, do Anexo I, desta Lei.
 
@@ -1177,13 +1177,13 @@ d) fixada de efetivos operacionais de acordo com as reais necessidades de funcio
 
 **Art. 72** - Os ocupantes dos cargos extintos e em extinção serão enquadra dos e aproveitados nos novos cargos, de acordo com processo seletivo, habilita ção ou especialização profissional comprovada e correlação de função.
 
-**§ 19** - Os atuais ocupantes de cargos em comissão de natureza policial - poderão ser aproveitados, provisoriamente, a critério da comissão de enquadramento, em cargo de Delegado de Polícia até a respectiva habilitação na forma ' regulamentar.
+**§ 1º** - Os atuais ocupantes de cargos em comissão de natureza policial - poderão ser aproveitados, provisoriamente, a critério da comissão de enquadramento, em cargo de Delegado de Polícia até a respectiva habilitação na forma ' regulamentar.
 
-**§ 29** - O enquadramento só se torna definitivo após aprovação do servidor em curso especial da Escola de Polícia.
+**§ 2º** - O enquadramento só se torna definitivo após aprovação do servidor em curso especial da Escola de Polícia.
 
-**§ 39** - Os servidores que, de qualquer forma, não obtiverem aproveitamen to nos novos cargos serão postos à disposição do Departamento de Administração Geral para relotação em outros órgãos da Administração Pública.
+**§ 3º** - Os servidores que, de qualquer forma, não obtiverem aproveitamen to nos novos cargos serão postos à disposição do Departamento de Administração Geral para relotação em outros órgãos da Administração Pública.
 
-**§ 49** - Nenhum servidor sofrerá decesso ou prejuízo em seus direitos vantagens, decorrentes do enquadramento ou relotação em outros órgãos da Admin nistração Pública.
+**§ 4º** - Nenhum servidor sofrerá decesso ou prejuízo em seus direitos vantagens, decorrentes do enquadramento ou relotação em outros órgãos da Admin nistração Pública.
 
 **Art. 73** - O Secretário da Justiça e Segurança Pública constituirá uma - comissão especial para promover o enquadramento do pessoal, devendo apresentar ao Chefe do Poder Executivo, dentro de 60 (sessenta) dias, projeto do enquadra mento provisório, na forma do artigo anterior.
 

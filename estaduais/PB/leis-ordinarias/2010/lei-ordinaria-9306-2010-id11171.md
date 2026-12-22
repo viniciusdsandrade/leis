@@ -25,7 +25,7 @@ Faço saber que o Poder Legislativo decreta e cu sanciono a seguinte Lei:
 
 **Art. 1º** Ficam obrigados os bancos a disponibilizar em suas agências bancárias situadas no Estado da Paraíba, caixas eletrônicos adaptados para deficientes físicos e cadeirantes que possibilitem a estes efetuar todos os tipos de transação bancária possíveis nos caixas eletrônicos regulares.
 
-**§ 10** A adaptação de que trata o caput deste ,utigo deve beneficiar os deficient es auditivos, visuais e físicos, através dos meios tecnológicos apropriados.
+**§ 1º** A adaptação de que trata o caput deste ,utigo deve beneficiar os deficient es auditivos, visuais e físicos, através dos meios tecnológicos apropriados.
 
 **§ 2°** Devem estar disponíveis, para uso por parte dos cadeirantes caixas eletrônicos de altma reduzida.
 

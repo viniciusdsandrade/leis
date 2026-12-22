@@ -27,19 +27,19 @@ O GOVERNADOR DO ESTADO DE ALAGOAS, Faço saber que o Poder Legislativo decreta e
 
 **Art. 3º** - São elegíveis os integrantes vitalícios da carreira, que preenchendo os demais requisitos exigidos na presente lei, tenham requerido sua inscrição como candidato até cinco dias, a contar da publicação na imprensa oficial do edital de chamamento a ser baixado pela Procuradoria-Geral de Justiça.
 
-**§ 19** - A lista dos candidatos inscritos será publicada no órgão oficial até três dias após o encerramento das inscrições.
+**§ 1º** - A lista dos candidatos inscritos será publicada no órgão oficial até três dias após o encerramento das inscrições.
 
-**§ 29** - Os ocupantes dos cargos de Procurador-Geral de Justiça e Corregedor-Geral do Ministério Público, após a homologação de suas inscrições, deverão se afastar das respectivas funções até a publicação oficial dos resultados na formação da lista tríplice.
+**§ 2º** - Os ocupantes dos cargos de Procurador-Geral de Justiça e Corregedor-Geral do Ministério Público, após a homologação de suas inscrições, deverão se afastar das respectivas funções até a publicação oficial dos resultados na formação da lista tríplice.
 
 -2-
 
 **Art. 4º** - Cabe ao Colégio de Procuradores, no prazo estabelecido no art. 39, "caput", desta lei, designar a Comissão E- leitoral, composta de três membros efetivos e três suplentes.
 
-**§ 19** - Findo o prazo acima estabelecido sem que tenha o Colégio de Procuradores procedido na designação da Comissão Eleito ral, cumpre ao Procurador-Geral de Justiça fazê-lo.
+**§ 1º** - Findo o prazo acima estabelecido sem que tenha o Colégio de Procuradores procedido na designação da Comissão Eleito ral, cumpre ao Procurador-Geral de Justiça fazê-lo.
 
-**§ 29** - A entidade de classe do Ministério Público indicara, através de sua Diretoria, um dos membros efetivos da Comis - são Eleitoral, tendo, no entanto, que fazê-lo no primeiro dia do prazo mencionado no "caput" deste artigo, onde a designação do mes mo se tornará obrigatória.
+**§ 2º** - A entidade de classe do Ministério Público indicara, através de sua Diretoria, um dos membros efetivos da Comis - são Eleitoral, tendo, no entanto, que fazê-lo no primeiro dia do prazo mencionado no "caput" deste artigo, onde a designação do mes mo se tornará obrigatória.
 
-**§ 39** - O Presidente da Comissão Eleitoral será o mais antigo de seus membros na carreira.
+**§ 3º** - O Presidente da Comissão Eleitoral será o mais antigo de seus membros na carreira.
 
 **Art. 5º** - Compete à Comissão Eleitoral dirigir o proces so eleitoral, cumprindo-lhe para tanto:
 

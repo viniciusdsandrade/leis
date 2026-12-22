@@ -133,13 +133,13 @@ III - o órgão colegiado, aos respectivos membros;
 
 IV - o titular do setor de recursos humanos da Secretaria da Administração, ou quem o represente, aos nomeados para o exercício dos demais cargos.
 
-**§ 20** - A posse ocorrerá no prazo de tlinta dias contados da publicação do ato de provimento.
+**§ 2º** - A posse ocorrerá no prazo de tlinta dias contados da publicação do ato de provimento.
 
 **§ 3°** - A requelimento do interessado ou de seu representante legal, o prazo para a posse poderá ser prorrogado, uma única vez e até o máximo de trinta dias, a contar do término do prazo previsto no parágrafo anterior, a critério da autolidade competente.
 
-**§ 40** - Só haverá posse nos casos de provimento de cargo por nomeação.
+**§ 4º** - Só haverá posse nos casos de provimento de cargo por nomeação.
 
-**§ 50** - No ato da posse, o servidor apresentará declaração dos bens e valores que constituem seu patrimônio e declaração quanto ao exercício ou não de outro cargo, emprego ou função pública.
+**§ 5º** - No ato da posse, o servidor apresentará declaração dos bens e valores que constituem seu patrimônio e declaração quanto ao exercício ou não de outro cargo, emprego ou função pública.
 
 **§ 6º** - Será tomado sem efeito o ato de provimento se a posse não ocorrer no prazo previsto neste artigo.~
 
@@ -243,7 +243,7 @@ e) haja cargo vago.
 
 § 1o - Na hipótese de o cargo ter sido extinto, o servidor ficará em disponibilidade, observado o disposto nos artigOs 28 e 29.
 
-**§ 20** - Encontrando-se provido o cargo, seu eventual ocupante será reconduzido ao cargo que exerceu anteriormente, sem direito à indenização, aproveitado em outro cargo ou posto em disponibilidade.
+**§ 2º** - Encontrando-se provido o cargo, seu eventual ocupante será reconduzido ao cargo que exerceu anteriormente, sem direito à indenização, aproveitado em outro cargo ou posto em disponibilidade.
 
 ##### SEÇÃO IX DA RECONDUÇÃO
 
@@ -677,7 +677,7 @@ II - em casos previstos em leis espeáficas.
 
 **§ 2°** - Na hipótese de o servidor cedido a empresa pública ou sociedade de economia mista, nos termos das respectivas normas, optar pela remuneração do cargo efetivo, a entidade cessionária reembolsará as despesas realizadas pelo órgão ou entidade cedente.
 
-**§ 30** - A cessão far-se-á mediante Portaria publicada no Oiálio Oficial do Estado.
+**§ 3º** - A cessão far-se-á mediante Portaria publicada no Oiálio Oficial do Estado.
 
 **§ 4º** - Mediante autorização expressa do Governador, o servidor do Poder Executivo, para fim determinado e a prazo certo, poderá ter exerácio em outro órgão da Administração Estadual direta e indireta que não tenha quadro próplio de pessoal.
 
@@ -1085,7 +1085,7 @@ Parâgrafo llnico - No caso de servidor públko, sua Intimação será, com a an
 
 **§ 1°** - As testemunhas serão inquiridas separadamente, preservada a lnoomunlcablHdade.
 
-**§ 20** - Na hipótese de depoimentos oontradHórtos ou que se lnftrmem, proceder-se-á à acareação entre os depoentes envoMdos.
+**§ 2º** - Na hipótese de depoimentos oontradHórtos ou que se lnftrmem, proceder-se-á à acareação entre os depoentes envoMdos.
 
 **Art. 147** - Condukla a inquirição das testemunhas, a comissão promoverá o interrogatório do acusado, observados os procedimentos previstos nos arUgos 145 e 146.
 
@@ -1105,7 +1105,7 @@ Paragrafo íanico - O Incidente de sanidade mental será processado em autos apa
 
 **§ 2º** - No <aso de recusa do Indiciado em apor o ciente na cópia da citatão, o prazo para defesa mntar-se-á da data declarada, em termo próplio, lavrado pelo servidor encarregado de fazê.la e assinado por 2 (duas) testemunhas.
 
-**§ 30** - Havendo mais de um indiciado, o prazo estabelecido no parágrafo anterior será romum.
+**§ 3º** - Havendo mais de um indiciado, o prazo estabelecido no parágrafo anterior será romum.
 
 **§ 4°** - o prazo de defesa poderá ser suspenso para exeru;ão de diligências reputadas indispensáveis, re1Dmando-se sua rontagem no término destas últimas.
 
@@ -1267,7 +1267,7 @@ Ili - oomprovante de freqüência à escola, a partir dos 7 (sell!) anos.
 
 **§ 3°** - Quando o pedido de salárlo-famDia envolver Inválido, será obrtgator1amenll! lnstnído por laudo da perícia médica oompell!nll!.
 
-**§ 40** - \lerilicada, a qualquer ll!mpo, a falsidade dos documentos apresentados para habilttaÇ!o ao salário-família, sera suspenso o seu pagamento e dell!nnlnada a reposição ao Erário das importâncias indevldamenll! percebidas, em parcelas não excedenll!s a 10% (dez por cento) da remuneraÇ!o bruta do servidor, sem prejuízo da lnstauraÇ!o do oompell!nll! processo dlsdplinar.
+**§ 4º** - \lerilicada, a qualquer ll!mpo, a falsidade dos documentos apresentados para habilttaÇ!o ao salário-família, sera suspenso o seu pagamento e dell!nnlnada a reposição ao Erário das importâncias indevldamenll! percebidas, em parcelas não excedenll!s a 10% (dez por cento) da remuneraÇ!o bruta do servidor, sem prejuízo da lnstauraÇ!o do oompell!nll! processo dlsdplinar.
 
 SEÇÃOm DA UCENÇA PARA TRATAMENTO DE SAÚDE
 
@@ -1345,7 +1345,7 @@ vigor desta Lei, contarem, no minimo, mais de 04 (quatro) anos ininterruptos de 
 
 § 1o - Com exceção da hipótese prevista no caput, nenhum aaésdmo ou incorporação de vantagens ao vencimento do cargo efetlvo será concedido a partir da entrada em vigor desta lei.
 
-**§ 20** - Os aoéscimos incorporados ao vencimento dos servidores alftes aa vigência desta Lei continuarão a ser pagos pelos seus valores nominais a título de vantagem pessoal, sendo reajustados de acordo com o art. 37, inciso X, da Constituição Federal.
+**§ 2º** - Os aoéscimos incorporados ao vencimento dos servidores alftes aa vigência desta Lei continuarão a ser pagos pelos seus valores nominais a título de vantagem pessoal, sendo reajustados de acordo com o art. 37, inciso X, da Constituição Federal.
 
 **§ 3º** - o aoéscimo ao vendmento que estiver sendo percebido na data da vigência desta lei, a título de abono de pennanênda, será pago apenas até a concessão da aposentadoria do beneficiário.
 

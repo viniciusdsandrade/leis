@@ -79,9 +79,9 @@ VIII - CONTRATO - a pessoa física ou jurídica signatária de contrato com o Es
 
 Fls. 04 licitados, quando houver projeto básico aprovado pela autoridade com petente, e contratados somente quando existir previsão de recursos orçamentarios.
 
-**§ 10** - 0 disposto neste artigo aplica-se aos casos de dispensa e de inexigibilidade de licitação.
+**§ 1º** - 0 disposto neste artigo aplica-se aos casos de dispensa e de inexigibilidade de licitação.
 
-**§ 20** - A infrigência do disposto neste artigo implica nulidade dos atos ou contratos realizados e a responsabilida de de quem lhes tenha dado causa.
+**§ 2º** - A infrigência do disposto neste artigo implica nulidade dos atos ou contratos realizados e a responsabilida de de quem lhes tenha dado causa.
 
 **Art. 7º** - A execução das obras e dos serviços deve programar-se, sempre, em sua totalidade, previstos seus custos atual e final e considerados os prazos de sua execução. premente da nea so
 
@@ -91,19 +91,19 @@ Fls. 04 licitados, quando houver projeto básico aprovado pela autoridade com pe
 
 **§ 30** - Em qualquer caso, a autorização da des pesa será feita para o custo final da obra ou serviço projetado.
 
-**Art. 89** - Não poderá participar da licitação ou da execução de obra ou serviço:
+**Art. 8º** - Não poderá participar da licitação ou da execução de obra ou serviço:
 
 I - o autor do projeto, pessoa física ou juri dica - contratado por adjudicação direta;
 
 II - empresa, isoladamente ou em consórcio, da qual o autor do projeto seja dirigente, ge rente, acionista ou controlador, responsá vel técnico ou subcontratado, bem como ser vidor ou dirigente do órgão ou entidade contratante.
 
-**§ 10** - E permitida a participação do autor do projeto ou empresa a que se refere o item II, deste artigo, na lici tação de obra ou serviço ou na sua execução, como consultor ou técni co, exclusivamente a serviço da Administração interessada.
+**§ 1º** - E permitida a participação do autor do projeto ou empresa a que se refere o item II, deste artigo, na lici tação de obra ou serviço ou na sua execução, como consultor ou técni co, exclusivamente a serviço da Administração interessada.
 
-**§ 20** - O disposto neste artigo não impede a li citação ou contratação de obra ou serviço, que inclua a elaboração de projeto executivo como encargo do contratado ou pelo preço previa mente fixado pela Administração.
+**§ 2º** - O disposto neste artigo não impede a li citação ou contratação de obra ou serviço, que inclua a elaboração de projeto executivo como encargo do contratado ou pelo preço previa mente fixado pela Administração.
 
 Fls. 05
 
-**Art. 90** - As obras e serviços poderão ser exe cutados nos seguintes regimes:
+**Art. 9º** - As obras e serviços poderão ser exe cutados nos seguintes regimes:
 
 I - execução direta;
 
@@ -215,11 +215,11 @@ IV - concurso;
 
 v - leilão.
 
-**§ 19** - Concorrência é a modalidade de licitação entre quaisquer interessados que, na fase inicial de habilitação preli minar, comprovem possuir os requisitos mínimos de qualificação exigidos no edital para a execução de seu objeto.
+**§ 1º** - Concorrência é a modalidade de licitação entre quaisquer interessados que, na fase inicial de habilitação preli minar, comprovem possuir os requisitos mínimos de qualificação exigidos no edital para a execução de seu objeto.
 
-**§ 29** - Tomada de preços é a modalidade de licitação entre in teressados previamente cadastrados, observada a necessária qualificação.
+**§ 2º** - Tomada de preços é a modalidade de licitação entre in teressados previamente cadastrados, observada a necessária qualificação.
 
-**§ 30** - Convite é a modalidade de licitação entre, no mínimo 03 (três) interessados do ramo pertinente ao seu objeto, cadastrados ou não, escolhi dos pela unidade administrativa.
+**§ 3º** - Convite é a modalidade de licitação entre, no mínimo 03 (três) interessados do ramo pertinente ao seu objeto, cadastrados ou não, escolhi dos pela unidade administrativa.
 
 **§ 49** - Concurso é a modalidade de licitação entre quaisquer interessados para a escolha de trabalho técnico ou artístico, mediante a instituição de prêmios aos vencedores.
 
@@ -299,11 +299,11 @@ III - idoneidade financeira;
 
 IV - regularidade fiscal.
 
-**§ 10** - A documentação relativa à capacidade ju rídica conforme o caso, consistirá em: 1 - cédula de identidade; 2 - registro comercial, no caso de empresa indi vidual; 3 - ato construtivo, estatuto ou contrato cial em vigor, devidamente registrados, em se tratando de sociedades comerciais, e, no caso de sociedade por ações, acompanhados de documentos de eleição de seus administra dores; 4 - inscrição do ato constitutivo, no caso de sociedade civil, acompanhada de prova de di retoria em exercício; 5 - decreto de autorização, devidamente arquiva do, em se tratando de empresa ou sociedade estrangeira em funcionamento no país.
+**§ 1º** - A documentação relativa à capacidade ju rídica conforme o caso, consistirá em: 1 - cédula de identidade; 2 - registro comercial, no caso de empresa indi vidual; 3 - ato construtivo, estatuto ou contrato cial em vigor, devidamente registrados, em se tratando de sociedades comerciais, e, no caso de sociedade por ações, acompanhados de documentos de eleição de seus administra dores; 4 - inscrição do ato constitutivo, no caso de sociedade civil, acompanhada de prova de di retoria em exercício; 5 - decreto de autorização, devidamente arquiva do, em se tratando de empresa ou sociedade estrangeira em funcionamento no país.
 
-**§ 20** - A documentação relativa à capacidade téc nica, conforme o caso, consistirá em: 1 - registro ou inscrição na entidade profissio nal competente, 2 - comprovação de aptidão para desempenho de atividade pertinente e compatível, em quan tidades e prazos com o objeto da licitação, e indicação das instalações e do aparelha mento técnico adequado e disponível para a realização do objeto da licitação; 3 - prova do atendimento de requisitos previs tos em lei especial, quando for o caso.
+**§ 2º** - A documentação relativa à capacidade téc nica, conforme o caso, consistirá em: 1 - registro ou inscrição na entidade profissio nal competente, 2 - comprovação de aptidão para desempenho de atividade pertinente e compatível, em quan tidades e prazos com o objeto da licitação, e indicação das instalações e do aparelha mento técnico adequado e disponível para a realização do objeto da licitação; 3 - prova do atendimento de requisitos previs tos em lei especial, quando for o caso.
 
-**§ 30** - A documentação relativa à idoneidade financeira, conforme o caso, consistirá em: 1 - demonstrações contábeis do último exercício que comprovem a boa situação financeira da empresa;
+**§ 3º** - A documentação relativa à idoneidade financeira, conforme o caso, consistirá em: 1 - demonstrações contábeis do último exercício que comprovem a boa situação financeira da empresa;
 
 Fls. 13 2 - certidão negativa de pedido de falência ou concordata, ou execução patrimonial, expedi da pelo distribuidor da sede da pessoa juri dica ou domicílio da pessoa física. regularidade
 
@@ -333,9 +333,9 @@ III - apresentação dos documentos exigidos no ar tigo anterior, por parte de c
 
 IV - impedimento de participação de empresa con sorciada, na mesma licitação, através de mais de um consórcio ou isoladamente.
 
-**§ 10** - No consórcio de empresas nacionais e es trangeiras a liderança caberá, obrigatoriamente, a empresa nacio nal, observado o disposto no item II deste artigo.
+**§ 1º** - No consórcio de empresas nacionais e es trangeiras a liderança caberá, obrigatoriamente, a empresa nacio nal, observado o disposto no item II deste artigo.
 
-**§ 29** - 0 licitante vencedor fica obrigado a pro mover, antes da celebração do contrato, a constituição e registro do consórcio, nos termos do compromisso referido no item I deste ar tigo.
+**§ 2º** - 0 licitante vencedor fica obrigado a pro mover, antes da celebração do contrato, a constituição e registro do consórcio, nos termos do compromisso referido no item I deste ar tigo.
 
 ##### SEÇÃO III REGISTROS CADASTRAIS
 
@@ -413,9 +413,9 @@ Fls. 17
 
 **Art. 33** - A Administração não pode descumprir as normas e condições do edital, a que se acha estritamente vincula da -
 
-**§ 10** - Decairá do direito de impugnar, perante a Administração, os termos do edital de licitação aquele que, ten do-o aceitado sem objeção, venha a apontar depois do julgamento fa lhas ou irregularidades, que o viciariam, hipótese em que tal comu nicação não terá efeito de recurso.
+**§ 1º** - Decairá do direito de impugnar, perante a Administração, os termos do edital de licitação aquele que, ten do-o aceitado sem objeção, venha a apontar depois do julgamento fa lhas ou irregularidades, que o viciariam, hipótese em que tal comu nicação não terá efeito de recurso.
 
-**§ 20** - A inabilitação do licitante importa pre clusão do seu direito de participar das fases subsequentes do proce dimento licitatório.
+**§ 2º** - A inabilitação do licitante importa pre clusão do seu direito de participar das fases subsequentes do proce dimento licitatório.
 
 **Art. 34** - Nas concorrências de âmbito interna cional, o edital deverá ajustar-se às diretrizes da política monetá ria e do comércio exterior e atender às exigências dos órgãos com petentes.
 
@@ -453,13 +453,13 @@ IV - prazo;
 
 V - outros previstos no edital ou no convite.
 
-**§ 10** - Será obrigatória a justificação escrita não da Comissão Julgadora ou do responsável pelo convite, quando for escolhida a proposta de menor preço.
+**§ 1º** - Será obrigatória a justificação escrita não da Comissão Julgadora ou do responsável pelo convite, quando for escolhida a proposta de menor preço.
 
 Fls. 19
 
-**§ 20** - Não se considerará qualquer oferta de van tagem não prevista no edital ou no convite, nem preço ou vantagem ba seada nas ofertas dos demais licitantes.
+**§ 2º** - Não se considerará qualquer oferta de van tagem não prevista no edital ou no convite, nem preço ou vantagem ba seada nas ofertas dos demais licitantes.
 
-**§ 30** - Não se admitirá proposta que apresente preços unitários simbólicos, irrisórios ou de valor zero, ainda que o ato convocatório da licitação não tenha estabelecido limites mini mos .
+**§ 3º** - Não se admitirá proposta que apresente preços unitários simbólicos, irrisórios ou de valor zero, ainda que o ato convocatório da licitação não tenha estabelecido limites mini mos .
 
 **Art. 37** - O julgamento das propostas será objeti vo, devendo, a Comissão de Licitação ou o responsável pelo convite , realizá-lo em conformidade com os tipos de licitação, os critérios previamente estabelecidos no ato convocatório e de acordo com os fa tores exclusivamente nele referidos.
 
@@ -525,9 +525,9 @@ Fls. 21 avaliado pela Administração, para base do preço inicial de venda.
 
 **Art. 44** - Os contratos administrativos de que trata esta Lei regulam-se pelas suas cláusulas e pelos preceitos de direito público, aplicando-se-lhes, supletivamente, disposições de direito privado.
 
-**§ 10** - Os contratos devem estabelecer com clare za e precisão as condições para sua execução, expressas em cláusu las que definam os direitos, obrigações e responsabilidade das par tes, em conformidade com os termos da licitação e da proposta a que se vinculam.
+**§ 1º** - Os contratos devem estabelecer com clare za e precisão as condições para sua execução, expressas em cláusu las que definam os direitos, obrigações e responsabilidade das par tes, em conformidade com os termos da licitação e da proposta a que se vinculam.
 
-**§ 20** - Os contratos que dispensam licitação de vem atender aos termos do ato que os autorizou e da proposta, quan do for o caso.
+**§ 2º** - Os contratos que dispensam licitação de vem atender aos termos do ato que os autorizou e da proposta, quan do for o caso.
 
 **Art. 45** - São cláusulas necessárias em todo con trato as que estabeleçam:
 
@@ -603,7 +603,7 @@ Fls. 25 aplica aos casos de extrema e comprovada urgência, se a eventual de mor
 
 **Art. 52** - O "termo de contrato" é obrigatório no caso de concorrência e no de tomada de preços, em que o valor do contrato exceda a CZ$ 3.989.000,00, e, facultativo nos demais, em que a Administração poderá substituí-lo por outros instrumentos há beis, tais como "carta-contrat¿o¿ "nota de empenho de despesa", "au torização de compra" ou "ordem de execução de serviço".
 
-**§ 10** - Será fornecida aos interessados, sempre que possível, a minuta do futuro contrato.
+**§ 1º** - Será fornecida aos interessados, sempre que possível, a minuta do futuro contrato.
 
 **§ 29** - Na "cart-contrato", "nota de empenho de despesa", "autorização de compra", "ordem de execução de Serviço' ou outros instrumentos hábeis, aplica-se, no que couber, o disposto no art. 45. $ 30 - Aplica-se o disposto nos artigos 45, 48, 49, 50, 51 e demais normas gerais, no que couber: a - aos contratos de seguro, de financiamento , de locação, em que o Poder Público seja 10 catário, e aos demais cujo conteúdo seja re gido, predominantemente, por normas de di reito privado; b - aos contratos em que o Estado for parte, co mo usuário de serviço público.
 
@@ -631,13 +631,13 @@ Fls. 27
 
 c - quando necessária a modificação da for cir ma de pagamento, por imposição de cunstâncias supervenientes, mantido valor inicial; a - para restabelecer a relação, que as par tes pactuaram inicialmente, entre os en cargos do contratado e a retribuição da Administração para a justa remuneração da obra, serviço ou fornecimento, obje tivando a manutenção do inicial equili brio econômico e financeiro do contra to.
 
-**§ 10** - O contratado fica obrigado a acei supressões tar, nas mesmas condições contratuais, os acréscimos ou se fizerem nas obras, serviços ou compras, até 25% do valor ini que cial do contrato, e, no caso particular de reforma de edifício ou de equipamento, até o limite de 50% para os seus acréscimos.
+**§ 1º** - O contratado fica obrigado a acei supressões tar, nas mesmas condições contratuais, os acréscimos ou se fizerem nas obras, serviços ou compras, até 25% do valor ini que cial do contrato, e, no caso particular de reforma de edifício ou de equipamento, até o limite de 50% para os seus acréscimos.
 
-**§ 20** - Se no contrato não houverem sido con templados preços unitários para obras ou serviços esses serão fixa dos mediante acordo entre as partes, respeitados os limites estabele cidos no parágrafo anterior.
+**§ 2º** - Se no contrato não houverem sido con templados preços unitários para obras ou serviços esses serão fixa dos mediante acordo entre as partes, respeitados os limites estabele cidos no parágrafo anterior.
 
-**§ 30** - No caso de supressão de obras ou ser viços, se o contratado já houver adquirido os materiais e posto no local dos trabalhos, deverão ser pagos pela Administração pelos cus tos de aquisição, regularmente comprovados.
+**§ 3º** - No caso de supressão de obras ou ser viços, se o contratado já houver adquirido os materiais e posto no local dos trabalhos, deverão ser pagos pela Administração pelos cus tos de aquisição, regularmente comprovados.
 
-**§ 40** - No caso de acréscimo de obras, servi ços ou compras, os aditamentos contratuais poderão ultrapassar os li mites previstos no $ 10 deste artigo, desde que não haja alteração do objeto do contrato. $ 50 - Qualquer 1e
+**§ 4º** - No caso de acréscimo de obras, servi ços ou compras, os aditamentos contratuais poderão ultrapassar os li mites previstos no $ 10 deste artigo, desde que não haja alteração do objeto do contrato. $ 50 - Qualquer 1e
 
 **§ 59** - Quaisquer tributos ou encargos gais, criados, alterados ou extintos, após a assinatura do contrato, de comprovada repercussão nos preços contratados, implicarão a revi são destes para mais ou para menos, conforme o caso.
 
@@ -661,9 +661,9 @@ Fls. 2฿
 
 **Art. 61** - O contratado é responsável pelos en cargos trabalhistas, previdenciarios, fiscais e comerciais, resul tantes da execução do contrato.
 
-**§ 10** - A inadimplência do contratado, com refe rência aos encargos referidos neste artigo, não transfere à Adminis tração Estadual a responsabilidade de seu pagamento, nem poderá one rar o objeto do contrato ou restringir a regularização e o uso das obras e edificações, inclusive perante o Registro de Imóveis.
+**§ 1º** - A inadimplência do contratado, com refe rência aos encargos referidos neste artigo, não transfere à Adminis tração Estadual a responsabilidade de seu pagamento, nem poderá one rar o objeto do contrato ou restringir a regularização e o uso das obras e edificações, inclusive perante o Registro de Imóveis.
 
-**§ 20** - A Administração poderá exigir, também , seguro para garantia de pessoas e bens, devendo essa exigência cons tar do edital da licitação ou do convite.
+**§ 2º** - A Administração poderá exigir, também , seguro para garantia de pessoas e bens, devendo essa exigência cons tar do edital da licitação ou do convite.
 
 Fls. 29
 
@@ -677,9 +677,9 @@ art. 59.
 
 II - em se tratando de compras: poste a - provisoriamente, para efeito de rior verificação da conformidade do mate rial com a especificação; b - definitivamente, após a verificação da qualidade e quantidade do material e con sequente aceitação.
 
-**§ 10** - Nos casos de aquisição de equipamen tos de grande vulto, o recebimento far-se-á mediante termo circuns tanciado e, nos demais, mediante recibo.
+**§ 1º** - Nos casos de aquisição de equipamen tos de grande vulto, o recebimento far-se-á mediante termo circuns tanciado e, nos demais, mediante recibo.
 
-**§ 20** - O recebimento provisório ou definiti vo não exclui a responsabilidade civil pela solidez e segurança da obra, nem a ético-profissional, pela perfeita execução do contrato. $ 39 - O prazo a que se refere a alínea "b", do item I, deste artigo, não poderá ser superior a cento e vinte dias, salvo em casos excepcionais, devidamente justificados e previs tos no edital.
+**§ 2º** - O recebimento provisório ou definiti vo não exclui a responsabilidade civil pela solidez e segurança da obra, nem a ético-profissional, pela perfeita execução do contrato. $ 39 - O prazo a que se refere a alínea "b", do item I, deste artigo, não poderá ser superior a cento e vinte dias, salvo em casos excepcionais, devidamente justificados e previs tos no edital.
 
 **Art. 64** - Poderá ser dispensado o recebimen
 
@@ -771,11 +771,11 @@ III - a execução da garantia contratual, para ressarcimento da Administração
 
 IV - retenção dos créditos decorrentes do con trato, até o limite dos prejuízos causados à Administração.
 
-**§ 10** - A aplicação das medidas previstas nos itens I e II fica a critério da Administração, que poderá dar conti nuidade à obra ou serviço por execução direta ou indireta.
+**§ 1º** - A aplicação das medidas previstas nos itens I e II fica a critério da Administração, que poderá dar conti nuidade à obra ou serviço por execução direta ou indireta.
 
-**§ 20** - É permitido à Administração, no caso de concordata do contratado, manter o contrato, assumindo o controle de determinadas atividades necessárias à sua execução.
+**§ 2º** - É permitido à Administração, no caso de concordata do contratado, manter o contrato, assumindo o controle de determinadas atividades necessárias à sua execução.
 
-**§ 30** - Na hipótese do item II deste artigo, o ato deverá ser precedido de autorização expressa do Secretário de Estado competente ou autoridade equivalente.
+**§ 3º** - Na hipótese do item II deste artigo, o ato deverá ser precedido de autorização expressa do Secretário de Estado competente ou autoridade equivalente.
 
 #### CAPÍTULO IV PENALIDADES
 
@@ -787,9 +787,9 @@ IV - retenção dos créditos decorrentes do con trato, até o limite dos preju�
 
 Fls. 34
 
-**§ 10** - A multa a que alude este artigo não im pede que a Administração rescinda unilateralmente o contrato e apli que as outras sanções previstas nesta Lei.
+**§ 1º** - A multa a que alude este artigo não im pede que a Administração rescinda unilateralmente o contrato e apli que as outras sanções previstas nesta Lei.
 
-**§ 29** - A multa será descontada dos pagamentos ou da garantia do respectivo contrato, ou, ainda, quando for o ca so, cobrada judicialmente.
+**§ 2º** - A multa será descontada dos pagamentos ou da garantia do respectivo contrato, ou, ainda, quando for o ca so, cobrada judicialmente.
 
 **Art. 73** - Pela inexecução total ou parcial do contrato a Administração poderá, garantida prévia defesa, aplicar ao contratado as seguintes sanções:
 

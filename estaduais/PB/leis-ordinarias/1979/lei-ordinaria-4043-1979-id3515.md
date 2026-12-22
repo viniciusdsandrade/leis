@@ -25,19 +25,19 @@ O GOVERNADOR DO ESTADO DA PARAIBAI Faço saber que o Poder Legislativo decreta e
 
 **Art. 1º** - O Grupo Tributação, Arrecadação e Fiscali zação, designado pelo código IAF-500, compreende os cargos de pro viemento efetivo, a que são inerentes atividades de tributação, ar recadação e fiscalização de tributos estaduais.
 
-**Art. 29** - O Grupo Tributação, Arrecadação e Fiscali zação, será constituído da Categoria Funcional Agente Fiscal da Fazenda Estadual, código TAF - 501, integrada pelas seguintes clas ses: Agente Fiscal da Fazenda Estadual, código TAF - 501.1 Agente Fiscal da Fazenda Estadual, código TAF - 501.2 Agente Fiscal da Fazenda Estadual, código TAF - 501.3 codigo TAF - 501.4 Agente Fiscal da Fazenda Estadual, Agente Fiscal da Fazenda Estadual,. código TAF - 501.5
+**Art. 2º** - O Grupo Tributação, Arrecadação e Fiscali zação, será constituído da Categoria Funcional Agente Fiscal da Fazenda Estadual, código TAF - 501, integrada pelas seguintes clas ses: Agente Fiscal da Fazenda Estadual, código TAF - 501.1 Agente Fiscal da Fazenda Estadual, código TAF - 501.2 Agente Fiscal da Fazenda Estadual, código TAF - 501.3 codigo TAF - 501.4 Agente Fiscal da Fazenda Estadual, Agente Fiscal da Fazenda Estadual,. código TAF - 501.5
 
-**Art. 30** - As classes integrantes da Categoria Funci onal TAF-501 distribuir-se-ão, de acordo com o art. 14, da Lei n?
+**Art. 3º** - As classes integrantes da Categoria Funci onal TAF-501 distribuir-se-ão, de acordo com o art. 14, da Lei n?
 
 Дер.: 1 71.79
 
 2. 3.900, de 28 de junho de 1977, em 05 (cinco) níveis de vencimento, conforme o Anexo Único a esta Lei.
 
-**Art. 49** - O Grupo a que se refere esta lei sera composto de 1.000 (mil) cargos, sendo 540 (quinhentos e quarenta) na classe TAF - 501.1 e os demais distribuidos as outras classes.
+**Art. 4º** - O Grupo a que se refere esta lei sera composto de 1.000 (mil) cargos, sendo 540 (quinhentos e quarenta) na classe TAF - 501.1 e os demais distribuidos as outras classes.
 
 #### CAPÍTULO II DA COMPOSIÇÃO DAS CLASSES
 
-**Art. 59** - Passarão a integrar as classes de que trata o art. 29 desta lei, mediante transposição, a requerimento, os atuais ocupantes de cargos de Agente Fiscal da Fazenda Estadual e seguintes de Agente Fiscal de Tributos Estaduais, observados os critérios:
+**Art. 5º** - Passarão a integrar as classes de que trata o art. 29 desta lei, mediante transposição, a requerimento, os atuais ocupantes de cargos de Agente Fiscal da Fazenda Estadual e seguintes de Agente Fiscal de Tributos Estaduais, observados os critérios:
 
 I - Na classe TAF-501.1
 
@@ -67,17 +67,17 @@ b) ... VETADO
 
 c) ... VETADO VETADO ... VETADO a)
 
-**Art. 69** - O requerimento de que trata o artigo ante rior, deverá ser dirigido ao Secretário da Administração, no prazo de 90 (noventa) dias, após a publicação desta Lei.
+**Art. 6º** - O requerimento de que trata o artigo ante rior, deverá ser dirigido ao Secretário da Administração, no prazo de 90 (noventa) dias, após a publicação desta Lei.
 
-**Art. 70** - A transposição de que trata o artigo 59, só aproveita aos Agentes Fiscais que, à data da publicação desta lei, se encontrarem em efetivo exercício do cargo ... VETADO.
+**Art. 7º** - A transposição de que trata o artigo 59, só aproveita aos Agentes Fiscais que, à data da publicação desta lei, se encontrarem em efetivo exercício do cargo ... VETADO.
 
 Parágrafo Único. Excetuam-se do disposto neste arti go aqueles que, embora afastados de suas funções, estejam exercendo cargos de Secretario de Estado, Secretário de Prefeitura Municipal, de Direção e Assessoramento Superior na área federal, estadual ou municipal, e os afastados para o exercício de mandato ele tivo.
 
-**Art. 89** - Os funcionários transpostos nos termos do artigo 50 desta lei, adquirem a estabilidade observado o prazo fixado no artigo 71, da Constituição do Estado.
+**Art. 8º** - Os funcionários transpostos nos termos do artigo 50 desta lei, adquirem a estabilidade observado o prazo fixado no artigo 71, da Constituição do Estado.
 
 #### CAPÍTULO III DA PROGRESSÃO FUNCIONAL
 
-**Art. 99** - A progressão funcional dos ocupantes de cargos do Grupo TAF - 500, far-se-ã, automaticamente, para o nível imediatamente superior ao ocupado pelo funcionário, observados os seguintes critérios:
+**Art. 9º** - A progressão funcional dos ocupantes de cargos do Grupo TAF - 500, far-se-ã, automaticamente, para o nível imediatamente superior ao ocupado pelo funcionário, observados os seguintes critérios:
 
 I - Para o nível 2, os que contarem mais de 07 (sete) anos de serviço no cargo;
 
@@ -95,9 +95,9 @@ IV - Para o nível 5, os que contarem mais de 28 (vinte e oito) anos de serviço
 
 **Art. 10** - O provimento dos cargos do Grupo Iri butação, Arrecadação e Fiscalização dar-se-á mediante concurso público de provas ou de provas e títulos, para a classe TAF-501.1 e, por ascensão funcional, para as demais.
 
-**§ 19** - Para inscrever-se em concurso público para o Grupo de que trata esta lei, o condidato devera possuir cur so de 29 Grau completo e contar, no mínimo, 21 (vinte e um) anos completos.
+**§ 1º** - Para inscrever-se em concurso público para o Grupo de que trata esta lei, o condidato devera possuir cur so de 29 Grau completo e contar, no mínimo, 21 (vinte e um) anos completos.
 
-**§ 29** - Os concursos serão realizados nos Dis - classe tritos Geo-Administrativos onde se verificarem vagas na TAF-501.1.
+**§ 2º** - Os concursos serão realizados nos Dis - classe tritos Geo-Administrativos onde se verificarem vagas na TAF-501.1.
 
 **Art. 11** - O funcionârio nomeado mediante concur so publico ingressarã no nível inicial da classe TAF - 501.1 e só poderá requerer progressão ou ascensão funcional decorrido o estã- gio probatório.
 
@@ -115,9 +115,9 @@ III - Para a classe TAF-501.4, os integrantes das classes TAF - 501.1, 501.2 e 5
 
 IV - Para a classe TAF-501.5, os integrantes das classes TAF - 501.2, 501.3 e 501.4, que possuam curso superior de Administração, Direito, Economia e Ciências Contábeis,mais curso de especialização, na área fazendária de no mínimo 400 (qua trocentas) horas. ... VETADO
 
-**§ 19** ••• VETADO
+**§ 1º** ••• VETADO
 
-§ 29
+§ 2º
 
 **Art. 13** - A ascensão funcional deveri ser requerida ao Secretário da Administração, devendo ser anexados ao re querimento documentos que comprovem as exigências do artigo anterior.
 

@@ -113,9 +113,9 @@ II - funcionários públicos federais, da adninistração direta e indi reta, re
 
 III - empregados contratados sob o regime da Consolidação das Leis do Trabalho (CLT), mediante expressa e prévia autorização do Governador do Estado .
 
-**§ 12** - A designação de funcionáros estaduais para o EPGOPI-Br. será feita pelo Governador do Estado, que fixará, en cada caso, a gratificação a ser paga enquanto perdurar a adição ao referido órgão.
+**§ 1º** - A designação de funcionáros estaduais para o EPGOPI-Br. será feita pelo Governador do Estado, que fixará, en cada caso, a gratificação a ser paga enquanto perdurar a adição ao referido órgão.
 
-§ 20\_ Os funcionários a que se refere o íten I dêste artigo contribuirão, mensalmente, para o órgão de previdência do Estado. Os servidores mencionados no ítem II, para a entidade previdenciária a que estiverem vinculados, e os contratados, para o Instituto Nacional de Previdência Social (INPS).
+§ 2º\_ Os funcionários a que se refere o íten I dêste artigo contribuirão, mensalmente, para o órgão de previdência do Estado. Os servidores mencionados no ítem II, para a entidade previdenciária a que estiverem vinculados, e os contratados, para o Instituto Nacional de Previdência Social (INPS).
 
 **Art. 5º** - É fixada en Cr$2.000,00 (dois mil cruzeiros) a gratificação de representação mensal do Diretor do Escritório de Representação do Govêrno do Estado do Piauí en Brasília (ERGOPI-Br.).
 

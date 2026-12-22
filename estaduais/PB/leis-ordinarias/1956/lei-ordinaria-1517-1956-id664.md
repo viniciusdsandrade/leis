@@ -273,9 +273,9 @@ art. 21 - A seguir, o Tribunal Especial se reunirá para discutir e votar o pare
 
 **Art. 31** - A revelia do acusado não importara transferência do julgamento nem a perempção da acusação.
 
-**§ 10** - A revelia do acusado importará no adiamento do julgamento, para o qual o Presidente da Assembléia designará novo dia nomeando um advogado para defender o revel.
+**§ 1º** - A revelia do acusado importará no adiamento do julgamento, para o qual o Presidente da Assembléia designará novo dia nomeando um advogado para defender o revel.
 
-**§ 20** - do defensor nomeado será facultado o exame de tôdas as peças do processo, pelc prazo de quarenta e oito (48 ) horas, na Secretaria da Assembléia.
+**§ 2º** - do defensor nomeado será facultado o exame de tôdas as peças do processo, pelc prazo de quarenta e oito (48 ) horas, na Secretaria da Assembléia.
 
 **Art. 32** - No dia definitivamente aprazado para o julgamento, será aberta a sessão e permitido o ingresso das partes ou dos seus procuradores, exluindo, então, p Presidente, os deputados impedidos, impedimento que poderá ser oposto pelo acusador, ou pelo acusado e invocado por qualquer deputado.
 
@@ -315,9 +315,9 @@ CAPÍTULO ÚNICO Da Denúncia, da Acusação, da Defesa e do Julgamento
 
 **Art. 44** - De Prefeitos serão processados por crimes de responsabilidade por iniciativa do Tribunal Especial, ou por pro vocaçao de qualquer vereador municipal. Nesta última hipótese, é imprescindível representação assinada, com firma reconhecida e instruida con todos os documentos que a comprovem, ou declaração da im possibilidade de juntá-los, indicando-se, neste caso, o local onde ' possam ser encontrados.
 
-**§ 10** - Nos crimes em que houver prova testemunhal, a representação deverá conter o rol das testemunhas, em número de três a cinco.
+**§ 1º** - Nos crimes em que houver prova testemunhal, a representação deverá conter o rol das testemunhas, em número de três a cinco.
 
-**§ 20** - A representação não será recebida, nem o prg cesso sera instaurado, se o Prefeito houver deixado definitivamente o cargo, por qualquer motivo.
+**§ 2º** - A representação não será recebida, nem o prg cesso sera instaurado, se o Prefeito houver deixado definitivamente o cargo, por qualquer motivo.
 
 **Art. 45** - Recebida a representação, o Presidente do Tribunal Especial sorteará um dentre os seus membros para oferecer denúncia, dentro do prazo de cinco (5) dias. Paragrafo único - O relator sorteado poderá optar pe lo arquivarento da representação, se chegar à conclusão de que fatos apontados contra o acusado não constituem crime. Se o Presidente do frilunal Especial tiver o mesmo entendimento, cruenará o arquivarento do processo e, em caso contrário, designará um dentre os juízes para oferecer e denúncia.
 

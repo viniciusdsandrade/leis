@@ -12,7 +12,7 @@ versao_texto: "texto integral anexado no SAPL municipal; Processo 32191/1992 Nor
 fonte: "https://legislacao.portoalegre.rs.gov.br/norma/26729"
 fonte_texto: "https://legislacao.portoalegre.rs.gov.br/media/sapl/public/normajuridica/sirel/LC%20282.pdf"
 sha256_fonte: "423701fdb64476cce963ac6d53596ff29e053ea1ee3d5e49af5c3c1d4b3b8c99"
-sha256_texto: "d8c60cf989158ab09038fa22791502ccdae4bbfc74e173aa3a228a88a3364fab"
+sha256_texto: "c6ff4b2b130a1fe5ec6407f045a3c5b25b4bcaaeb8ec4549ba6551d8243b568a"
 baixado_em: "2026-12-22"
 ---
 
@@ -30,7 +30,7 @@ Faço saber, no uso das atribuições que me obrigam os parágrafos 52 e 72, do 
 
 "Art. 32• O processo de consulta plebiscitária dar-se-á por ocasião de pleitos municipais, sendo coincidentes a estes em data, horários e locais.
 
-§ 12• A coordenação dos trabalhos preparatórios ao plebiscito será feita por uma comissão composta por:
+§ 1º• A coordenação dos trabalhos preparatórios ao plebiscito será feita por uma comissão composta por:
 
 a) três vereadores;
 
@@ -40,9 +40,9 @@ c) um representante convidado do Ministério Público;
 
 d) um representante convidado do Tribunal Regional Eleitoral.
 
-§ 22• O processo de plebiscito, em todas as suas fases operacionais, será realizado por funcionários públicos do Municipio, especialmente convocados para a tarefa, podendo ser convidado o Tribunal Regional Eleit07 ral para a.coordenação dos trabalhos.
+§ 2º• O processo de plebiscito, em todas as suas fases operacionais, será realizado por funcionários públicos do Municipio, especialmente convocados para a tarefa, podendo ser convidado o Tribunal Regional Eleit07 ral para a.coordenação dos trabalhos.
 
-§ 32• Serão designados funcionários municipais em número suficiente para a realização das atividades que envolvam a realização do plebisci-
+§ 3º• Serão designados funcionários municipais em número suficiente para a realização das atividades que envolvam a realização do plebisci-
 
 GABINETE DA PRESIDÊNCIA DA CÂMARA MuvjIC ~ JUNHO DE 1993. . ALEGRE, 22 ( DE
 
@@ -68,7 +68,7 @@ o PREFEITO MUNICIPAL DE PORTO ALEGRE. Faço saber que a Câmara Municipal aprovo
 
 **Art. 4º** - A realização de plebiscito e a pauta dos assuntos a serem consultados serão definidas em Lei Ordinária votada pela Câmara Municipal até o prazo máximo de 90 (noventa) dias antes do pleito municipal.
 
-**§ 12** - A Câmara Municipal poderá convidar membrosda sociedade civil organizada para a discussão e o debate dos assuntos a respeito dos quais será a população consultada.
+**§ 1º** - A Câmara Municipal poderá convidar membrosda sociedade civil organizada para a discussão e o debate dos assuntos a respeito dos quais será a população consultada.
 
 **§ 2º** - O Executivo Municipal poderá encaminhar, através de Projeto de Lei, proposta de realização de plebiscito, com a definição dos assuntos que pretende consultar a população. I
 

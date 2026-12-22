@@ -23,17 +23,17 @@ O Presidente da Assembléia Legislativa do Estado de Rondônia manteve e eu, Osw
 
 **Parágrafo único** - Os depósitos dos valores lados nas condenações serão efetuados em conta vinculada à cau sa, mesmo que as sentenças continuem pendentes de recursos.
 
-**Art. 29** - As partes favorecidas nas demandas judi ciais contra o Estado, ou pessoas a ele ligadas, requererão Fazenda Estadual a efetivação do respectivo depósito, anexando ao requerimento a cópia autenticada da sentença.
+**Art. 2º** - As partes favorecidas nas demandas judi ciais contra o Estado, ou pessoas a ele ligadas, requererão Fazenda Estadual a efetivação do respectivo depósito, anexando ao requerimento a cópia autenticada da sentença.
 
-**Art. 30** - Terão atualização de seus valores, e in • dexação pelo IPC, os requerimentos apresentados até 19 de julho de cada ano, cujas importâncias deverão ser depositadas até o final do exercício seguinte.
+**Art. 3º** - Terão atualização de seus valores, e in • dexação pelo IPC, os requerimentos apresentados até 19 de julho de cada ano, cujas importâncias deverão ser depositadas até o final do exercício seguinte.
 
-**Art. 49** - O disposto nesta Lei incidirá sobre as causas que se encontrem em grau de recurso, cujos valores já te nham sido estipulados em condenação.
+**Art. 4º** - O disposto nesta Lei incidirá sobre as causas que se encontrem em grau de recurso, cujos valores já te nham sido estipulados em condenação.
 
 2154 10 Wi2 20/10/PJłą Oficial Diário Pub Icado
 
-**Art. 59** - Serão processados na forma estipulada nesta Lei todas as causas de valor determinado pendentes de li quidação, por ocasião da realização das mesmas, ainda que trans correndo recurso. fica
+**Art. 5º** - Serão processados na forma estipulada nesta Lei todas as causas de valor determinado pendentes de li quidação, por ocasião da realização das mesmas, ainda que trans correndo recurso. fica
 
-**Art. 69** - Os valores das respectivas causas montan rão em conta vinculada até o julgamento final, quando os tes se reverterão de imediato às partes vencedoras.
+**Art. 6º** - Os valores das respectivas causas montan rão em conta vinculada até o julgamento final, quando os tes se reverterão de imediato às partes vencedoras.
 
 **Art. 7º** - Sendo o Estado o vencedor da causa, a im portância se reverterá ao mesmo como crédito suplementar.
 

@@ -35,9 +35,9 @@ PUBLICADO NO D. OFICIAL DESTA DATA 11>65
 
 - 2 - tedrático, de provimento efetivo, Nível F-14, para as cátedras corresponden - tes às cadeiras das diversas séries, devendo tais nomeações serem feitas à me dida que as mesmas funcionem.
 
-**§ 19** - Para o ato de nomeação, serão exigidos dos candidatos os requisitos da Lei Orgânica do Ensino Secundário e legislação complemen tar.
+**§ 1º** - Para o ato de nomeação, serão exigidos dos candidatos os requisitos da Lei Orgânica do Ensino Secundário e legislação complemen tar.
 
-**§ 29** - Os Professores estão obrigados a ministrar nove (9) aulas semanais, sendo as aulas excedentes pagas conforme as medidas adota - das nos estabelecimentos oficiais de ensino secundário do Estado.
+**§ 2º** - Os Professores estão obrigados a ministrar nove (9) aulas semanais, sendo as aulas excedentes pagas conforme as medidas adota - das nos estabelecimentos oficiais de ensino secundário do Estado.
 
 **Art. 5º** - O corpo administrativo compor-se-á de um Diretor, cargo em comissão, Nível F-15, de um Secretário, Nível F-12, de um Bi bliotecário-Arquivista e de um Tesoureito, Nível F-11, cargos isolados, de pro Y vimento efetivo, sendo que os demais funcionários serão aproveitados do Qua - dro de Funcionários Públicos do Estado.
 

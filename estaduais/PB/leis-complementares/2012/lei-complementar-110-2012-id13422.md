@@ -29,7 +29,7 @@ o PRESIDENTE DA ASSEMBLÉIA LEGISLATIVA DO ESTADO DA PARAÍBA Faz saber que a As
 
 **Art. 2º** A Região Metropolitana de Barra de Santa Rosa, criada na forma do art. 10 desta Lei, será administrada por um Conselbo Administrativo, composto pelo Governador do Estado, que o presidirá, pelo Prefeito de cada Município e, um membro de reconhecida capacidade técnica e administrativa, designado pelo Governador do Estado, e pertencente ao quadro dos servidores efetivos do Estado.
 
-**§ 10** As despesas com a manutenção do Conselbo Administrativo, deverão constar em dotações própri no orçamento de cada município participante da região metropolitana.
+**§ 1º** As despesas com a manutenção do Conselbo Administrativo, deverão constar em dotações própri no orçamento de cada município participante da região metropolitana.
 
 **§ 2°** Os Secretários de Estado da Secretaria de Estado de Planejamento e Gestão, Secretaria de Estado da Educação, Secretaria de Estado da Cultura e Secretaria Estado da Saúde, terão o apoio técnico administrativo da SUPLAN no que couber, executando as decisões do Conselho.
 

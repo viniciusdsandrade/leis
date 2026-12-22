@@ -53,7 +53,7 @@ IV - bens móveis e imóveis de seu domínio; e, V - receitas eventuais.
 
 § 3Q - A alienação de bens móveis da Fundação de^Engenharia \_Pública de Rondônia - FUNDEPRO dependerá da prévia aprovação da Procuradoria Geral do Estado e homologa ção do Governador do Estado.
 
-**§ 40** - a Fundação de Engenharia Pública de Rondônia - FUNDEPRO prestará contas ao Tribunal de Contas do Estado e ao Conselho Regional de Engenharia, Arquitetura e Agronomia de Rondônia - CREA/RO.
+**§ 4º** - a Fundação de Engenharia Pública de Rondônia - FUNDEPRO prestará contas ao Tribunal de Contas do Estado e ao Conselho Regional de Engenharia, Arquitetura e Agronomia de Rondônia - CREA/RO.
 
 **Art. 6º** - 0 Regime Jurídico do pessoal da Fundação Pública de Rondônia - FUNDEPRO será o da Legislação Trabalhista.
 

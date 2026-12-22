@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 260, de 08 de janeiro de 1990
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 GOVERNADORIA 01
 
 LEI N9260 DE 08 DF JANEIRO DE 1990.
@@ -27,7 +29,7 @@ DA DEFINIÇÃO
 
 Art. I9 - Todos os serviços de transporte rodo viário intermunicipal de passageiros, em execução, deverão ajustar-se a esta nova Lei.
 
-Art. 2Q - 0 serviço público de transporte rodo viário intermunicipal de passageiros será executado pelo Estado ou outorgado, na forma desta Lei às empresas particulares, aqui denomi nadas de transportadoras.
+Art. 2º - 0 serviço público de transporte rodo viário intermunicipal de passageiros será executado pelo Estado ou outorgado, na forma desta Lei às empresas particulares, aqui denomi nadas de transportadoras.
 
 **Parágrafo único** - A execução desse serviço pú blico poderá ser delegada a empresas particulares sob a forma de permissão ou concessão.
 
@@ -49,9 +51,9 @@ r 02 "^
 
 §4Q\_0 Presidente do Conselho Estadual de Trans porte de Passageiros terá, alem do voto de qualidade, quando necessá rio, voto de desempate. § b- - 0 mandato dos Conselheiros será de 02 (dois) anos, findo o qual devera ser renovada a constituição do Con selho, na forma deste artigo,assegurado o direito de recondução.
 
-**§ 65** - Os membros do Conselho perceberão"Jeton" por sessão a qual comparecerem,cujo valor será fixado por Decreto do Poder Executivo.
+**§ 6º** - Os membros do Conselho perceberão"Jeton" por sessão a qual comparecerem,cujo valor será fixado por Decreto do Poder Executivo.
 
-**§ 72** - Ao Conselho Estadual de Transporte de Passageiros, compete:
+**§ 7º** - Ao Conselho Estadual de Transporte de Passageiros, compete:
 
 I - apreciar todos os assuntos referentes ao tráfego intermunicipal;
 
@@ -305,9 +307,9 @@ II - direito de defesa da permissionária.
 
 **Art. 22** - A concessão será delegada por Resolução do Conselho Estadual de Transporte de Passageiros (CETP) e precedida de concorrência publica.
 
-**§ 12** - o DER/RO encaminhará a CETP , após estudos necessários, o pedido para abertura de concorrência.
+**§ 1º** - o DER/RO encaminhará a CETP , após estudos necessários, o pedido para abertura de concorrência.
 
-**§ 25** - Autorizada a abertura de concorrên cia, esta será efetuada pela CETP, observada a legislação pertinente.
+**§ 2º** - Autorizada a abertura de concorrên cia, esta será efetuada pela CETP, observada a legislação pertinente.
 
 **Art. 23** - No caso de regularização de li\_ nha permitida, o DER/RO solicitará ao CETP a abertura de concorrência ate o prazo máximo de 60 (sessenta ) dias antes do término da permis são.
 
@@ -545,9 +547,9 @@ VII - balanço contábil e demonstrativo da conta de lucros e perdas do ultimo e
 
 VIII - fotografia colorida da dianteira, tra seira, lateral esquerda e direita de um veículo da frota, que ca racterize a pintura da transportadora.
 
-**§ 22** - os documentos constantes dos itens V e VII deverão ser renovados anualmente até o dia 30 do més de junho e as alterações estatutárias ou contratuais apresentadas até 30 dias após seu registro na Junta Comercial.
+**§ 2º** - os documentos constantes dos itens V e VII deverão ser renovados anualmente até o dia 30 do més de junho e as alterações estatutárias ou contratuais apresentadas até 30 dias após seu registro na Junta Comercial.
 
-**§ 35** - A renovação do registro para as transpor tadoras detentoras de serviços de permissão ou concessão deveraser feita junto com os respectivos contratos, e as demais transporta doras a cada 5 (cinco) anos.
+**§ 3º** - A renovação do registro para as transpor tadoras detentoras de serviços de permissão ou concessão deveraser feita junto com os respectivos contratos, e as demais transporta doras a cada 5 (cinco) anos.
 
 Art. 46/-=^\Deferido o pedido de registro, para receber o respectivo^Vcelrtificádo, a transportadora deverá apresen tar o comprovante de aeppsito da caução, em moeda corrente junto ao Banco do Estado delRohdonia em nome do DER/RO, no valor corres pondente ao seguinte e\s^lonam^nto, em função do número de veícu los da frota:
 
@@ -867,7 +869,7 @@ r "^ GOVERNADOR IA
 
 § 2Q - Poderão ser cobrados e integrar a pre ço final da passagem, taxas de embarque ou de utilização de rodoviá ria, de uso de balsas e pedágios, desde que sejam emitidos compro vantes anexos ao bilhete de passagem.
 
-**§ 39** - As importâncias referidas nos parágra fos anteriores so poderão ser cobradas após homologadas e autoriza das pelo DER/RO.
+**§ 3º** - As importâncias referidas nos parágra fos anteriores so poderão ser cobradas após homologadas e autoriza das pelo DER/RO.
 
 ##### Seção III Do Transporte de Bagagem
 
@@ -1171,7 +1173,7 @@ o ciente, o autuante consignara o fato no verso do Auto ou Boletim
 
 de Ocorrência.
 
-**§ 35** - Lavrado o Auto, não poderá ser inutilizado, nem sustado o curso do processo correspondente, devendo
+**§ 3º** - Lavrado o Auto, não poderá ser inutilizado, nem sustado o curso do processo correspondente, devendo
 
 o autuante remetê-lo à autoridade superior, ainda que haja incorrido em erro ou engano no preenchimento, hipótese em que prestara as
 
@@ -1197,7 +1199,7 @@ r 36 ^
 
 § 2^ - Na votação, o Presidente da Co missão terá direito a voto normal e de qualidade.
 
-**§ 32** - Se a decisão for contrária, a transportadora poderá recorrer ao CETP, ainda com efeito suspensivo e obrigatoriedade de caução, correspondente ao valor da multa, com provada mediante a apresentação da Guia de Recolhimento, no prazo de 10 (dez) dias, a contar do conhecimento da denegaçao do recurso.
+**§ 3º** - Se a decisão for contrária, a transportadora poderá recorrer ao CETP, ainda com efeito suspensivo e obrigatoriedade de caução, correspondente ao valor da multa, com provada mediante a apresentação da Guia de Recolhimento, no prazo de 10 (dez) dias, a contar do conhecimento da denegaçao do recurso.
 
 **Art. 112** - A transportadora terá o prazo de 15 (quinze) dias para pagamento da multa, contados:
 

@@ -33,7 +33,7 @@ I - ao Imposto sobre a Propriedade de Veículos Automotores - IPVA;
 
 II - à Taxa de prestação de serviços do DETRAN, nos termos do anexo I da Lei nO 7.656 de 10 de setembro 2004.
 
-**§ 10** Para os efeitos do caput, entende-se como débito tributário o somatório dos tributos, da atualização monetária, nos termos previstos na legislação vigente, e dos éscimos legaís, nestes compreendidos os juros e a multa de mor
+**§ 1º** Para os efeitos do caput, entende-se como débito tributário o somatório dos tributos, da atualização monetária, nos termos previstos na legislação vigente, e dos éscimos legaís, nestes compreendidos os juros e a multa de mor
 
 **§ 2°** A concessão do parcelamento dar-se-á a requerimento do contribuinte até 90 (noventa) dias após a publicação desta Lei e será homologada pelo Fisco, no momento do pagamento da parcela única ou da primeira parcela.
 

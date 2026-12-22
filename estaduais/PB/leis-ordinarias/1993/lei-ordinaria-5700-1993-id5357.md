@@ -71,7 +71,7 @@ to e uma gratificação de exercício, de 1,0 (hum vírgula zero) inteiro do res
 
 C A P 1 T U L O III Das Disposic;Ões Gerais
 
-**Art. 59** - Serão devidas aos Servidores Auxiliares do Ministério Público as seguintes vantagens:
+**Art. 5º** - Serão devidas aos Servidores Auxiliares do Ministério Público as seguintes vantagens:
 
 I - Indenizações
 
@@ -79,13 +79,13 @@ II - Gratificações
 
 III - Adicionais
 
-**§ 19** - As gratificações incidirão sempre sobre o valor do vencimento, na referência e nível a que pertença o servidor, e serão inacumuláveis, exceto a natalina e a gratificação pelo exercício de atividades insalubres, perigosas e penosas em relação às demais.
+**§ 1º** - As gratificações incidirão sempre sobre o valor do vencimento, na referência e nível a que pertença o servidor, e serão inacumuláveis, exceto a natalina e a gratificação pelo exercício de atividades insalubres, perigosas e penosas em relação às demais.
 
-**§ 29** - Os adicionais por tempo de serviço serao calculados à base de 1% (um por cento), por anuênio, atê 35 (trinta e cinco), a partir do segundo ano de exercício.
+**§ 2º** - Os adicionais por tempo de serviço serao calculados à base de 1% (um por cento), por anuênio, atê 35 (trinta e cinco), a partir do segundo ano de exercício.
 
-**§ 39** - A vantagem prevista no inciso II deste artigo pode ra ser conferida, em casos excepcionais e de extrema necessidade, a servidor es públicos à disposiç ão do Ministé rio Público e aos contratados na forma do inciso IX do artigo 37 da Constituição Federal e do art. 12 da Lei Estadual N9 5.391, de 22 de fevereiro de 1991.
+**§ 3º** - A vantagem prevista no inciso II deste artigo pode ra ser conferida, em casos excepcionais e de extrema necessidade, a servidor es públicos à disposiç ão do Ministé rio Público e aos contratados na forma do inciso IX do artigo 37 da Constituição Federal e do art. 12 da Lei Estadual N9 5.391, de 22 de fevereiro de 1991.
 
-**Art. 60** - O Regulamento Administrativo do Quadro de Servidores Auxiliares do Ministério Público considerar-se-à parte integrante, complementar e subsidiário desta Lei.
+**Art. 6º** - O Regulamento Administrativo do Quadro de Servidores Auxiliares do Ministério Público considerar-se-à parte integrante, complementar e subsidiário desta Lei.
 
 **§ 19** - A Estrutura Organizacional, o desenvolvimento das carreiras, as competências e atribuições dos cargos, os direitos e deveres, o regime disciplinar, :e::ev::~:::~' ee<ão diepoeto e ~ gulamento de que trata o caput
 
@@ -101,13 +101,13 @@ C A P 1 T U L O IV
 
 Das Disposições Finais e Transitõrias
 
-**Art. 70** - Os cargos efetivos e em comissão do quadro de Servidores Auxiliares do Ministério Público, com os respectivos val2 rs de vencimentos iniciais, e os grupos a que pertencem, são definidos nos Anexos desta Lei, sem prejuízo dos atuais ocupantes dos cargos em Comissão de Assessor do Conselho Superior do Ministério Público, de Diretor de Planejamento, Tesoureiro, Coordenador de Serviços Gerais e Assessor de Expediente e Comunicação da Diretoria Administrativa.
+**Art. 7º** - Os cargos efetivos e em comissão do quadro de Servidores Auxiliares do Ministério Público, com os respectivos val2 rs de vencimentos iniciais, e os grupos a que pertencem, são definidos nos Anexos desta Lei, sem prejuízo dos atuais ocupantes dos cargos em Comissão de Assessor do Conselho Superior do Ministério Público, de Diretor de Planejamento, Tesoureiro, Coordenador de Serviços Gerais e Assessor de Expediente e Comunicação da Diretoria Administrativa.
 
 **Parágrafo único** - Os ocupantes dos cargos em comissão referidos na última parte do caput deste artigo, perceberão, a título de gratificação de exercício, a retribuição auferida, atualmente, até a vacância dos mesmos.
 
-**Art. 80** - Fica mantido o disposto no art. Jo da lei 5.240, de 24 de janeiro de 1990, com as alterações introduzidas pela Lei NO 5.549, de 14 de janeiro de 1992, face a existência de Grupo Ocupacional único, observada a mesma denominação dos cargos.
+**Art. 8º** - Fica mantido o disposto no art. Jo da lei 5.240, de 24 de janeiro de 1990, com as alterações introduzidas pela Lei NO 5.549, de 14 de janeiro de 1992, face a existência de Grupo Ocupacional único, observada a mesma denominação dos cargos.
 
-**Art. 90** - são considerados sem efeito todos os atos que concederam gratificação de atividades especiais e de tempo integral~-
+**Art. 9º** - são considerados sem efeito todos os atos que concederam gratificação de atividades especiais e de tempo integral~-
 
 . ~
 

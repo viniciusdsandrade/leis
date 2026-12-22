@@ -29,13 +29,13 @@ O Governador do Estado da Paralba: Faço saber que o Poder Iegislativo decreta e
 
 **Art. 3º** - São inalteráveis a divisão e organização judici'ria dentro de cinco (5) anos, a contar de lei que estabelecer, nalvo exceção prevista na Constituição Pederal.
 
-**§ 12** - Nenhuma alteração ou mudança será feita na classificação ou nas sédes das comarcas sem prévia consulta
+**§ 1º** - Nenhuma alteração ou mudança será feita na classificação ou nas sédes das comarcas sem prévia consulta
 
 PUBLICADO NO D.O. DESTA DATA / 19\_
 
 no Tribunal de Justiça.
 
-**§ 22** - A supressão de comtrons, ben como o rebaiza mento ou elevação de entrâncias somente se tornarão efetivas , quando se verificar o afastamento dos respectivos juizes toga - dos.
+**§ 2º** - A supressão de comtrons, ben como o rebaiza mento ou elevação de entrâncias somente se tornarão efetivas , quando se verificar o afastamento dos respectivos juizes toga - dos.
 
 **Art. 4º** - Para a criação e instalação de nova co - marca é imprescindível que o mnicípio que a vier compreende r disponha dos seguintes requisitos:
 
@@ -69,7 +69,7 @@ Art. 7e - Cudo conrca terá un Juiz de Direito, palvo a do Capital, onde hever? 
 
 § 1ª - Os Juínes de Direito dos comprcas da Capital e Campina Grande funcionarão com os eserivaes cujos ofícios cor responden, no ordem numérica, do las veras rospectivas, res - Nilmano 2e ntribuições privativas ontabelccidos nonta Lei. Os foitos da competência privativa do juia mubstituto, Proceasedos no Cartório No SExto Copital, ser na com 2ra Pastério do quinto ofício Sorão procoreados •ficio. competêncis privativa do Arca de Cupin Cronde os Teitos 0 baituto naquele comarca. Juiz 0. dentes espec
 
-**§ 29** - Cada com 200 nos, de preferência bacha : quatro (4) Evo jula, nomescoz ital e de Grande CERTI! RAS CONFIC pois en direito. tempo vestidura li mitado no e competênci Lei.
+**§ 2º** - Cada com 200 nos, de preferência bacha : quatro (4) Evo jula, nomescoz ital e de Grande CERTI! RAS CONFIC pois en direito. tempo vestidura li mitado no e competênci Lei.
 
 **Art. 00** - 2kururr? Diretor Juiz de Diveito da 19 Vara.
 
@@ -243,7 +243,7 @@ a) se há pescoas detidas cu interradas ilegalmente
 
 b) se os chifícios e suas deperdêncian oferecem vitis atórias cordições de higiene e se há celso, utensilios e instrunentos destinados a castigos.
 
-**§ 19** - 0 corregedor dará sudiência nos prêsos in tornados pra receber-lhes se queixas e reclamações e providen eina a rompeito.
+**§ 1º** - 0 corregedor dará sudiência nos prêsos in tornados pra receber-lhes se queixas e reclamações e providen eina a rompeito.
 
 **§ 2º** - Quando constatar a existência de coaça o, manifentamente ilegal, commicará o fato no representante Ministério Público local para que Sste providencio como de direito.
 
@@ -275,7 +275,7 @@ c) Organização dos arquivos, tombamentos dos nó veio e utensílios o reparaç
 
 **Art. 48** - O corregedor terá à rue disposição os oficiais de justiça le qualquer comares e requisitará das cutori dedes loenis e fêrgo nocosairia I ronlimção dos diligênciasque determinar.
 
-**§ 19** - O Pronotor da comarca em que se abrir correição auxiliará os trabalhos da corregeloria. Havendo mais
+**§ 1º** - O Pronotor da comarca em que se abrir correição auxiliará os trabalhos da corregeloria. Havendo mais
 
 — 1S ~ de um Promotor funcionará aquele que o corregedor designar.
 
@@ -581,7 +581,7 @@ c) - promover, assistir e acompanhar as reclamações dos empregados, em matéri
 
 **Art. 100** - Para os meos que excederem de competência dos dajuntos, funcionará como Promotor o da comres mais pró xima.
 
-**§ 10** - à comarca de Solelado serf corvida pelo 12 Promotor Publico de Cumpin Crando e a de Cabecciro, polo 29.
+**§ 1º** - à comarca de Solelado serf corvida pelo 12 Promotor Publico de Cumpin Crando e a de Cabecciro, polo 29.
 
 **§ 2** 9 - Nn contreu previam de Fronctor, o Adjunto pomente exercerá enes funções, on criter de matotituição.
 
@@ -1017,9 +1017,9 @@ b) - por inv lides comprovado. 2 - Paculintivamente, nem dependência de inspeç
 
 - 90 - 1et. 250 - Os Juizes, membros do Ministério Público e Serventu'rios da Justiça são obrigados e ter residência na lo coltade que fôr a sede de seus cargos. Salvo exceções previstas na Lei ou motivo de fôrça maior, não se ausentarão por mais de quarenta e oito (48) horas, sem passar o exercício, sob pe- e perda dos vencimentos corres- na de rempono dilionde criminal pondentes nos liso do afastamento.
 
-**§ 10** - De o afastamento se prolongar além de trinta (30) dina, nem motivo junto, o cargo será considerado vago por abandono, o que será constatado em processo regalar
+**§ 1º** - De o afastamento se prolongar além de trinta (30) dina, nem motivo junto, o cargo será considerado vago por abandono, o que será constatado em processo regalar
 
-**§ 20** - hesso que o exercício não tenha sido transmi tido, o subatituto lejel do titular do corgo é obrigado a assu- ní-lo imodiniamento, sob pena de responsabilidade. iri. 2n1 - pempre que se afastarem do chrzo os jui- ses, mambros do Ministerio Publico e Serventuario da Justiça, eg monio pão o pto sos pous superiores hierfr uicos. Os Desembar codores, Procurador Seral do Istado, Correcedores e funcionfri- os da Decrolaris do Tribunal de Justiça e da Corregedoria terão residência obri Nória na Capital do Estado. Parigrito único - O Desembercador poderá faltar a- di mês, sem que seja obrigado a justificar sessoes 20L
+**§ 2º** - hesso que o exercício não tenha sido transmi tido, o subatituto lejel do titular do corgo é obrigado a assu- ní-lo imodiniamento, sob pena de responsabilidade. iri. 2n1 - pempre que se afastarem do chrzo os jui- ses, mambros do Ministerio Publico e Serventuario da Justiça, eg monio pão o pto sos pous superiores hierfr uicos. Os Desembar codores, Procurador Seral do Istado, Correcedores e funcionfri- os da Decrolaris do Tribunal de Justiça e da Corregedoria terão residência obri Nória na Capital do Estado. Parigrito único - O Desembercador poderá faltar a- di mês, sem que seja obrigado a justificar sessoes 20L
 
 **Art. 252** - Durante as férias individunis e as licen los, membros do Ministério Público e Serventuá- gas, polorão ausenter-se das contreas onde sorvirem, ga, JUe 110: porém, comunicar aos seus supericres ou pessoas a quem
 
@@ -1055,9 +1055,9 @@ c) - ne cubos tiverem igual tempo de serviço o mais antico no serviço público
 
 **Art. 251** - Não poderão requerer nem funcionar como advovado os que forem cônjuges, parentes ou afins do Juiz, nos têrmos do art. 257.
 
-**§ 19** - Picorá o Juiz impedido, ce a intervenção do advogado se for em virtude de distribuiçuo obrigatória ou de ter sido constituido procurador do réu, salvo se a incompatibi lidade tiver sido procurada maliciosamente.
+**§ 1º** - Picorá o Juiz impedido, ce a intervenção do advogado se for em virtude de distribuiçuo obrigatória ou de ter sido constituido procurador do réu, salvo se a incompatibi lidade tiver sido procurada maliciosamente.
 
-**§ 29** - A incompatibilidade se resolverá contra o alvorado se a rus intervenção ocorrer no curso da causa.
+**§ 2º** - A incompatibilidade se resolverá contra o alvorado se a rus intervenção ocorrer no curso da causa.
 
 **Art. 262** - O Juiz deverá declaror-ec impedido se houver funcionado na crasa como Juia de instância inferior, re presentente do Miniatério Público, alvogado, Árbitro, perito ou testemunho.
 

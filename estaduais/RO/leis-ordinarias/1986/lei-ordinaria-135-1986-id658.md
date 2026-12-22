@@ -35,7 +35,7 @@ I - contribuintes obrigatórios;
 
 II - contribuintes facultativos.
 
-**§ 10** - São contribuintes obrigatórios: a - os servidores públicos civis da admi
+**§ 1º** - São contribuintes obrigatórios: a - os servidores públicos civis da admi
 
 123110186 Diérie suplemento
 
@@ -43,7 +43,7 @@ II - contribuintes facultativos.
 
 c - os servidores públicos do Ministério Públi co do Estado, ativos e inativos; d - os servidores públicos do Tribunal de Contas do Estado, ativos e inativos; e - os servidores públicos da Assembléia Legis lativa do Estado, ativos e inativos; f - os ocupantes dos cargos estaduais em comis são ; g - o Governador, o Vice-Governador e os Secre tários de Estado.
 
-**§ 29** - São contribuintes facultativos: ocupantes de cargos ou funções de cara a -\_os ter temporário; b - os serventuários de Justiça não remunerados pelos cofres públicos.
+**§ 2º** - São contribuintes facultativos: ocupantes de cargos ou funções de cara a -\_os ter temporário; b - os serventuários de Justiça não remunerados pelos cofres públicos.
 
 **§ 3º** - Ambas as categorias terão os mesmos di reitos e obrigações previstos nesta Lei.
 
@@ -63,11 +63,11 @@ IV - os filhos solteiros quando estudantes até a idade de 24 anos e não exerç
 
 V - as pessoas declaradas inválidas ou incapa zes que, mediante autorização judicial, viverem sob a guarda e sus tento do associado.
 
-**§ 19** - Os enteados, filhos adotivos e filhos ilegítimos equiparam-se aos filhos legítimos para os efeitos desta Lei.
+**§ 1º** - Os enteados, filhos adotivos e filhos ilegítimos equiparam-se aos filhos legítimos para os efeitos desta Lei.
 
-**§ 29** - A dependência por invalidez ou incapa cidade só será considerada mediante laudo expedido por junta medica.
+**§ 2º** - A dependência por invalidez ou incapa cidade só será considerada mediante laudo expedido por junta medica.
 
-**Art. 69** - A perda da qualidade de dependente ocorrerá:
+**Art. 6º** - A perda da qualidade de dependente ocorrerá:
 
 I - para o cônjuge, pela cessação da socieda de conjugal, desde que não ocorra a obrigatoriedade de pagamento de pensão alimentícia;
 
@@ -77,25 +77,25 @@ III - para os inválidos ou incapazes, pela ces sação de invalidez ou incapaci
 
 IV - para a (o) companheira (o), pela compro vação de posterior casamento ou novo concubinato.
 
-**Art. 70** - As inscrições dos associados obriga tórios ou facultativos, bem como de seus dependentes, dar-se-ão de acordo com as normas estabelecidas no regulamento.
+**Art. 7º** - As inscrições dos associados obriga tórios ou facultativos, bem como de seus dependentes, dar-se-ão de acordo com as normas estabelecidas no regulamento.
 
-**Art. 80** - As prestações asseguradas pelo IPERON consistem em:
+**Art. 8º** - As prestações asseguradas pelo IPERON consistem em:
 
 I - benefícios, representados pela prestação pecuniária exigível pelo associado e seus dependentes;
 
 II - serviços, representados pela prestação as sistencial a ser proporcionada ao associado e seus dependentes e pensionistas.
 
-**§ 10** - São benefícios:
+**§ 1º** - São benefícios:
 
 . 4 a - o auxílio-natalidade; b - o auxílio-funeral;
 
 c - a pensão-mensal, por morte do associado, devida aos dependentes; d - seguro de vida-pecúlio, por morte do associado, devido aos seus dependentes, nos termos da legislação pertinente.
 
-**§ 29** - São serviços: a - a assistência financeira; b - a assistência médica, hospitalar, odonto lógica, farmacêutica e laboratorial;
+**§ 2º** - São serviços: a - a assistência financeira; b - a assistência médica, hospitalar, odonto lógica, farmacêutica e laboratorial;
 
 c - a assistência social; d - outros serviços previstos no regulamento.
 
-**Art. 99** - Os benefícios e serviços menciona dos no artigo anterior serão disciplinados no regulamento desta Lei.
+**Art. 9º** - Os benefícios e serviços menciona dos no artigo anterior serão disciplinados no regulamento desta Lei.
 
 **§ 19** - O "auxílio-natalidade' e o "auxílio - funeral" serão devidos na ocorrência dos fatos geradores de cada respectivo benefício, sendo o primeiro pago ao associado e corres pondente a única cota e o segundo pago aos dependentes do associado ou a quem comprovar ter suportado as despesas do funeral do associa do, também através de única cota, sendo ambos os valores fixados no regulamento.
 
@@ -105,9 +105,9 @@ c - a assistência social; d - outros serviços previstos no regulamento.
 
 . 5
 
-**§ 10** - O pagamento do benefício que trata es te artigo dar-se-á ao cônjuge supérstite ou aos dependentes, confor me disposições em regulamento.
+**§ 1º** - O pagamento do benefício que trata es te artigo dar-se-á ao cônjuge supérstite ou aos dependentes, confor me disposições em regulamento.
 
-**§ 20** - O valor do benefício da pensão a ser concedido aos beneficiários não poderá ser, em nenhuma circunstância, inferior ao menor vencimento da tabela do Estado. • será
+**§ 2º** - O valor do benefício da pensão a ser concedido aos beneficiários não poderá ser, em nenhuma circunstância, inferior ao menor vencimento da tabela do Estado. • será
 
 **Art. 11** - O benefício da pensão-mensal devido a partir do mês em que for requerido.
 
@@ -191,13 +191,13 @@ I - quatro (4) membros representantes do Governo do Estado, sendo: a - três (3)
 
 II - três (3) membros representantes do funcionalismo público estadual, escolhidos dentre os associados do IPERON.
 
-**§ 10** - Os representantes do funcionalis mo público estadual serão indicados, em lista tríplice, pelas en tidades de classe devidamente reconhecidas e nomeados pelo Gover nador do Estado.
+**§ 1º** - Os representantes do funcionalis mo público estadual serão indicados, em lista tríplice, pelas en tidades de classe devidamente reconhecidas e nomeados pelo Gover nador do Estado.
 
-**§ 29** - Cada conselheiro terá um suplen te, juntamente indicado e nomeado.
+**§ 2º** - Cada conselheiro terá um suplen te, juntamente indicado e nomeado.
 
-**§ 30** - Os membros do Conselho, represen tantes do funcionalismo público estadual terão um mandato de dois (2) anos, sendo permitida a recondução uma única vez.
+**§ 3º** - Os membros do Conselho, represen tantes do funcionalismo público estadual terão um mandato de dois (2) anos, sendo permitida a recondução uma única vez.
 
-**§ 49** - O Voto de Minerva caberá, em ca so de empate, nas votações do Conselho Deliberativo, ao Presidente do IPERON.
+**§ 4º** - O Voto de Minerva caberá, em ca so de empate, nas votações do Conselho Deliberativo, ao Presidente do IPERON.
 
 **Art. 23** - A Diretoria Executiva do IPERON será composta de:
 

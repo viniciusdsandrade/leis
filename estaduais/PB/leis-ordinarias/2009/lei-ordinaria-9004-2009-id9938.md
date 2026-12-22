@@ -47,7 +47,7 @@ b) inativos e em efetivo exerclcio de cargo comissionado junto à Procuradoria G
 
 1« - despesas de custeio relacionadas às atividades do Fundo.
 
-**§ 10** - O beneficiário da bolsa prevista no inciso IV obrigar-se-á a permanecer, no mmimo, por I (um) ano após o término do benefício em exercício na Procuradoria Geral do Estado, sob pena de indenização ao FUNPEPB pela despesa realizada.
+**§ 1º** - O beneficiário da bolsa prevista no inciso IV obrigar-se-á a permanecer, no mmimo, por I (um) ano após o término do benefício em exercício na Procuradoria Geral do Estado, sob pena de indenização ao FUNPEPB pela despesa realizada.
 
 **§ 2°** A forma e os critérios de apuração e desembolso da parcela dos Honorários Advocaticios divididos entre os Procuradores, previsto no inciso Vil!, serão disciplínados em Resolução do Conselho Gestor a que se refere o artigo 4" dessa lei, levando em consideração a divisão igualitária entre os Procuradores da ativa e em efetivo exerci cio no cargo de Procurador de Estado.
 

@@ -37,9 +37,9 @@ III - Delegado de Polícia - 3ã classe;
 
 IV - Delegado de Polícia - Classe Especial.
 
-**§ 12** - os atuais Delegados de Polícia, Classe"B" em estágio probatório, e os pertencentes a mesma Classe, já está veis; os integrantes da Classe "C" e os da Classe Especial, ficam, respectivamente, enquadrados na 1§ Classe, na 2ã Classe, na 3 Cias. se e na Classe Especial.
+**§ 1º** - os atuais Delegados de Polícia, Classe"B" em estágio probatório, e os pertencentes a mesma Classe, já está veis; os integrantes da Classe "C" e os da Classe Especial, ficam, respectivamente, enquadrados na 1§ Classe, na 2ã Classe, na 3 Cias. se e na Classe Especial.
 
-**§ 22** - VETADO.
+**§ 2º** - VETADO.
 
 **Art. 2º** - Os vencimentos de Delegados de Poli. cia são os constantes no anexo único desta Lei Complementar, obede. cidos os preceitos dos artigos 241 e 135 combinados com o inciso XII, do Art. 37 e § 12 do Art. 39 da Constituição Federal.
 

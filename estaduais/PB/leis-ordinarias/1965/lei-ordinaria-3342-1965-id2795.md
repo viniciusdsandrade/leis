@@ -41,7 +41,7 @@ IV - O atual cargo de Diretor do Serviço de Documentação do DSP, que passa de
 
 **Art. 3º** - Ficam criados 2 cargos de Sub-Procurador Jurídico, isolados de provimento efetivo, simbolo PJ-5, lotados na Secretaria de Estado da Administração Geral. Parágrafo Unico - São extensivos ao Sub-Procurador os direitos e vantagens concedidos, por lei aos Procuradores Jurídicos das Secretarias de Estado.
 
-**Art. 49** - Ficam criados no quadro Permanente do Estado, com lotação fixada no Departamento Central de Planejamento Administrativo da Secretaria de Estado da Administracão Geral, os seguintes cargos:
+**Art. 4º** - Ficam criados no quadro Permanente do Estado, com lotação fixada no Departamento Central de Planejamento Administrativo da Secretaria de Estado da Administracão Geral, os seguintes cargos:
 
 I - Cargo de provimento em comissão: 1 - cargo de Diretor Geral do Departamento Central de Planejamento Administrativo, símbolo CD-3.
 
@@ -61,7 +61,7 @@ III - Cargos de Carreira:
 
 a) - 2 cargos de Contínuo, nível F-1. . b) - 1 cargo de Auxiliar de Escritório, nível... F-2.
 
-**Art. 50** - Ficam criados no Quadro Permanente do Estado, com lotação fixada no Departamento Central de Pessoal da Secretaria de Estado da Administrarão Geral, os seguintes cargos:
+**Art. 5º** - Ficam criados no Quadro Permanente do Estado, com lotação fixada no Departamento Central de Pessoal da Secretaria de Estado da Administrarão Geral, os seguintes cargos:
 
 I - Cargo de provimento em comissão: 1 cargo de Diretor Geral do Departamento Central de Pessoal, símbolo CD-3.
 
@@ -77,7 +77,7 @@ d) 1 cargo de Bibliotecário, nível F-17•
 
 e) 1 cargo de Datilógrafo, nível F-14.
 
-**Art. 68** - Ficam criados no qualro Permanente do Estado, com lotação fixada no Departamento Central de Material da
+**Art. 6º** - Ficam criados no qualro Permanente do Estado, com lotação fixada no Departamento Central de Material da
 
 - Ц - Secretaria de Estado da Administração Geral, os seguintes cargos:
 
@@ -185,11 +185,11 @@ b) 1 cargo de Contínuo, nível F-1
 
 -7 -
 
-**§ 18** - No prazo de 30 (trinta) dias, a contar da publi cação desta Lei, o Poder Executivo baixará decreto estabelecendo o enquadramento dos atuais servidores, com relação nominal e respectiva classificação.
+**§ 1º** - No prazo de 30 (trinta) dias, a contar da publi cação desta Lei, o Poder Executivo baixará decreto estabelecendo o enquadramento dos atuais servidores, com relação nominal e respectiva classificação.
 
-**§ 20** - 0 enquadramento será feito por um Grupo de Trabalho designado pelo Chefe do Poder Executivo, constituído de 3 .... (três) servidores da Secretaria de Estado da Administração Geral , sob a presidência de 1 (um) técnico da mesma Secretaria, todos servi dores estáveis, escolhidos dentre àquêles de reconhecida experiência em assuntos de administração no Serviço Público.
+**§ 2º** - 0 enquadramento será feito por um Grupo de Trabalho designado pelo Chefe do Poder Executivo, constituído de 3 .... (três) servidores da Secretaria de Estado da Administração Geral , sob a presidência de 1 (um) técnico da mesma Secretaria, todos servi dores estáveis, escolhidos dentre àquêles de reconhecida experiência em assuntos de administração no Serviço Público.
 
-**§ 30** - No enquadramento serão observados os critério s de natureza, complexidade e gráu de responsabilidade das tarefas específicas desempenhadas, atualmente, em cada caso concreto.
+**§ 3º** - No enquadramento serão observados os critério s de natureza, complexidade e gráu de responsabilidade das tarefas específicas desempenhadas, atualmente, em cada caso concreto.
 
 § 4e - Baixado o Decreto de que trata o § 19, deste ar t1g0, o órgão competente da Secretaria de Estado da Administração Ge ral, cará a apostila declaratória da Classificação, nos títulos dos servidores nominalmente relacionados.
 

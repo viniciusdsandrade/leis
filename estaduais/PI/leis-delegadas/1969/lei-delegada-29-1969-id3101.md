@@ -51,11 +51,11 @@ CAPÍTULO Ił FINALIDADES E COMPETÊNCIAS DO DEPARTAMENTO ESTADUAL DE ESTATÍSTI
 
 **Art. 20** - O Departamento Estadual de Estatística - D.E.E. - tem a seguin te estrutura basica: 1 - Gabinete do Diretor; 2 - Divisão de Coleta; 3 - Divisão de Apuração e Análises; 4 - Divisão de Documentação e Divulgação.
 
-**§ 10** - O Departamento Estadual de Estatística - D.E.E. - será dirigido ' por um Diretor nomeado pelo Governador do Estado;
+**§ 1º** - O Departamento Estadual de Estatística - D.E.E. - será dirigido ' por um Diretor nomeado pelo Governador do Estado;
 
-**§ 20** - O assessoramento jurídico ao Departamento Estadual de Estatística será prestado pelo Departamento Jurídico do Estado, nos térmos da legislação es pecífica.
+**§ 2º** - O assessoramento jurídico ao Departamento Estadual de Estatística será prestado pelo Departamento Jurídico do Estado, nos térmos da legislação es pecífica.
 
-**§ 30** - As atividades internas de programação, orçamento e organização ad ministrativa do Departamento Estadual de Estatística serão exercidas sob a ori entação técnica de um Assessor de Programação e Orçamento. CAPITULO III ESTRUTURA E COMPETÊNCIAS DOS ÓRGÃOS
+**§ 3º** - As atividades internas de programação, orçamento e organização ad ministrativa do Departamento Estadual de Estatística serão exercidas sob a ori entação técnica de um Assessor de Programação e Orçamento. CAPITULO III ESTRUTURA E COMPETÊNCIAS DOS ÓRGÃOS
 
 ##### SEÇÃO I DO GABINETE DO DIRETOR
 

@@ -33,13 +33,13 @@ CLINETE CIVI. DO/
 
 II - • ....... 01) 02) 03) 04) 05) 06) 07) 08) aos 19 e 29 Promotores de Justiça do 18 e 29 Tribunais do Júri, funcionar, privativamente, nos atos e feitos da competência dos referidos Tribunais e de seus Juizes, inclusive no habeas-corpus, quando solicitados; 09)
 
-**§ 19** - As Curadorias com atuação junto aos Jui- Promotorias zados Especiais Cíveis e as de Justiça com atuação junto aos Juizados Especiais Criminais exercerão as suas atribuições na conformidade do disposto nos arts. 34 a 43 desta Lei e demais disposições atinentes à competência de tais Juizados.
+**§ 1º** - As Curadorias com atuação junto aos Jui- Promotorias zados Especiais Cíveis e as de Justiça com atuação junto aos Juizados Especiais Criminais exercerão as suas atribuições na conformidade do disposto nos arts. 34 a 43 desta Lei e demais disposições atinentes à competência de tais Juizados.
 
-**§ 29** - Relativamente às Curadorias com atribuições junto aos Juizados Especiais Cíveis, o Egrégio Colégio de Procuradores de Justiça deliberará, por Resolução, acerca da necessidade, ou não, de sua instalação. nesta lei também se estendem aos promoto-
+**§ 2º** - Relativamente às Curadorias com atribuições junto aos Juizados Especiais Cíveis, o Egrégio Colégio de Procuradores de Justiça deliberará, por Resolução, acerca da necessidade, ou não, de sua instalação. nesta lei também se estendem aos promoto-
 
-**§ 39** - As atribuições administrativas previstas Campina res de Justiça da Capital e de Grande.
+**§ 3º** - As atribuições administrativas previstas Campina res de Justiça da Capital e de Grande.
 
-**§ 49** - À medida em que as Varas destas Comarcas forem sendo criadas ou desdobradas, operar-se-á, automaticamente, a criação ou o desdobramento da Promotoria de Justiça correspondente, de forma a que haja, sempre, tantas Promotorias de Justiça quantas sejam as Varas existentes."
+**§ 4º** - À medida em que as Varas destas Comarcas forem sendo criadas ou desdobradas, operar-se-á, automaticamente, a criação ou o desdobramento da Promotoria de Justiça correspondente, de forma a que haja, sempre, tantas Promotorias de Justiça quantas sejam as Varas existentes."
 
 - 3 -
 
@@ -63,9 +63,9 @@ IX - aos 19 e 29 Promotores de Justiça da Comarca de Itaporanga, funcionar, no 
 
 X - aos 19 e 28 Promotores de Justiça da Comarca de Esperança, funcionar, no que couber, em todos os atos e feitos da competência dos Juízes da 10 e 2ª Varas, respectivamente.
 
-**§ 19** - ..........
+**§ 1º** - ..........
 
-**§ 28** ..........
+**§ 2º** ..........
 
 **§ 39** - As Curadorias com atuação junto aos Juizados Especiais Cíveis e as Promotorias de Justiça com atuação junto aos Juizados Especiais Criminais exercerão as suas atribuições na conformidade do disposto nos arts. 34 a 43 desta Lei e demais dis- competência posições legais atinentes à de tais Juizados.
 

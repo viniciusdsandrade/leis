@@ -61,11 +61,11 @@ d) por emprestimos de qualquer natureza, a longo prazo, desde que satisfaçam à
 
 **Art. 62** - A Caixa será administrada por um Gerente, de nomeação do Governador do Estado, e por um Conselho de Administração , constituido do Diretor do Departamento de Assistência ao Cooperati - vismo, como Presidente; do Gerente, e de um representante da Sedreta - ria das Finanças, designado, anualmente, pelo respectivo Secretário.
 
-**§ 12** - As deliberações do Conselho serão tomadas por maioria de votos.
+**§ 1º** - As deliberações do Conselho serão tomadas por maioria de votos.
 
-**§ 28** - Das decisões do Conselho caberá recurso, com efeito suspensivo, para o Secretário da Agricultura, Viação e Obras Públicas.
+**§ 2º** - Das decisões do Conselho caberá recurso, com efeito suspensivo, para o Secretário da Agricultura, Viação e Obras Públicas.
 
-**§ 38** - O Conselho reunir-se-á, ordinariamente, ao me - nos uma vez por mês, e extraordinariamente, sempre que convocado pelo Presidente ou mediante solicitaçao do Gerente.
+**§ 3º** - O Conselho reunir-se-á, ordinariamente, ao me - nos uma vez por mês, e extraordinariamente, sempre que convocado pelo Presidente ou mediante solicitaçao do Gerente.
 
 **Art. 78** - Ao Gerente cabe executar as deliberações do Conselho, relativas às operações da Caixa, seguindo, no que diz respei to a tais operações, a orientação do Diretor do Departamento de Assistência ao Cooperativismo.
 

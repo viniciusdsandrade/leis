@@ -37,9 +37,9 @@ II - o Departamento Estadual de Trânsito -DETRAN, órgão executivo, cuja natur
 
 **Art. 39** - O Departamento Estadual de Trânsito - - DETRAN, transformado em Autarquia, nos termos desta lei, tem personalidade jurídica, autonomia administrativa e financeira, sede e foro na capital do Estado, gozara de todas as prerrogativas legais asseguradas aos órgãos públicos, e vincula-se à Secretaria da Segurança Pública.
 
-**§ 19** - A jurisdição do DETRAN estende-se a todo o Estado da Paraíba.
+**§ 1º** - A jurisdição do DETRAN estende-se a todo o Estado da Paraíba.
 
-**§ 29** - A vinculação referida neste artigo é definida pela observância dos seguintes aspectos relacionados à super visão administrativa e financeira do DETRAN:
+**§ 2º** - A vinculação referida neste artigo é definida pela observância dos seguintes aspectos relacionados à super visão administrativa e financeira do DETRAN:
 
 a) aprovação de planos e programas de trabalho;
 
@@ -127,11 +127,11 @@ IV - ORGÃOS DE ASSESSORAMENTO Assessorias
 
 V - ÓRGÃOS AUXILIARES DA DIRETORIA GERAL.
 
-**§ 19** - O Conselho Diretor será a reunião dos direto res do DETRAN para tomada de decisão referente a assuntos de inte - resse geral e coordenação executiva das atividades do DETRAN, bem co mo a fixação dos objetivos, diretrizes, programas, orçamentos e pro cedimentos, conforme dispuser o Regimento.
+**§ 1º** - O Conselho Diretor será a reunião dos direto res do DETRAN para tomada de decisão referente a assuntos de inte - resse geral e coordenação executiva das atividades do DETRAN, bem co mo a fixação dos objetivos, diretrizes, programas, orçamentos e pro cedimentos, conforme dispuser o Regimento.
 
-**§ 29** - Poderão ser convocados a tomar parte no Conselho Diretor, sem direito a voto, os titulares dos órgãos de asses soramento e auxiliares, a critério do Diretor Geral.
+**§ 2º** - Poderão ser convocados a tomar parte no Conselho Diretor, sem direito a voto, os titulares dos órgãos de asses soramento e auxiliares, a critério do Diretor Geral.
 
-**§ 39** - A Junta Administrativa de Recursos de Infrações - JARI, será composta de três membros, designados pelo Governa dor do Estado, sendo:
+**§ 3º** - A Junta Administrativa de Recursos de Infrações - JARI, será composta de três membros, designados pelo Governa dor do Estado, sendo:
 
 a) um Presidente, indicado pelo Conselho Estadual de Transito;
 
@@ -139,7 +139,7 @@ b) um representante do DETRAN;
 
 c) um representante do Sindicato dos Condutores de Veículos.
 
-**§ 48** - As Diretorias, em número de quatro (4), são as seguintes:
+**§ 4º** - As Diretorias, em número de quatro (4), são as seguintes:
 
 a) Diretoria Geral - DG
 
@@ -149,15 +149,15 @@ c) Diretoria de Operações - DO
 
 d) Diretoria de Administração - DA
 
-**§ 59** - A Diretoria Geral será o órgão executivo do DET RAN .
+**§ 5º** - A Diretoria Geral será o órgão executivo do DET RAN .
 
-**§ 60** - Os demais órgãos do DETRAN, serão definidos
+**§ 6º** - Os demais órgãos do DETRAN, serão definidos
 
 -6 - no Regulamento da Autarquia a ser aprovado por Decreto do Chefe do Poder Executivo, mediante proposta do Conselho Diretor, consubstanci ada em Resolução, e encaminhada pelo Secretário da Segurança Pública.
 
-**§ 70** - As Circunscrições Regionais de Trânsito te - rão sua estrutura, competência e finalidades definidas no Regulamen to do DETRAN, levando-se em consideração a importância urbana das sedes municipais sob sua jurisdição e o número de veículos de cada região.
+**§ 7º** - As Circunscrições Regionais de Trânsito te - rão sua estrutura, competência e finalidades definidas no Regulamen to do DETRAN, levando-se em consideração a importância urbana das sedes municipais sob sua jurisdição e o número de veículos de cada região.
 
-**§ 89** - São órgãos de assessoramento:
+**§ 8º** - São órgãos de assessoramento:
 
 a) Assessoria Jurídica
 
@@ -275,9 +275,9 @@ IX - os recursos decorrentes de contratos e convê nios; X outras rendas eventua
 
 **Art. 12** - O pessoal do DETRAN será regido pelas nor mas da Legislação Trabalhista.
 
-**§ 19** - A admissão de pessoal será feita, obrigatoria mente, mediante contrato, após aprovação em exames seletivos que incluirão a apresentação dos antecedentes educacionais e profissionais devidamente comprovados ou em concursos públicos, nos termos de Reso lução do Conselho Diretor.
+**§ 1º** - A admissão de pessoal será feita, obrigatoria mente, mediante contrato, após aprovação em exames seletivos que incluirão a apresentação dos antecedentes educacionais e profissionais devidamente comprovados ou em concursos públicos, nos termos de Reso lução do Conselho Diretor.
 
-**§ 28** - Os cargos em comissão dos órgãos executivos de direção superior serão providos pelo Chefe do Poder Executivo, sen do da competência do Diretor Geral da Autarquia a nomeação para demais cargos comissionados.
+**§ 2º** - Os cargos em comissão dos órgãos executivos de direção superior serão providos pelo Chefe do Poder Executivo, sen do da competência do Diretor Geral da Autarquia a nomeação para demais cargos comissionados.
 
 **Art. 13** - O número de cargos, empregos e funções, sua classificação e respectivos valores salariais são os constantes dos
 
@@ -355,9 +355,9 @@ o Governador do Estado autorizado a transferir, sempre que se zer necessãrio, r
 
 **Art. 29** - Passam a integrar o Patrimônio do DETRAN os móveis, imóveis, veículos, documentos e demais bens de proprieda de do Estado, atualmente utilizados pelo Departamento Estadual de Trânsito da Secretaria da Segurança Pública.
 
-**§ 19** - O Chefe do Poder Executivo designara uma comissão para tombar, avaliar e incorporar à Autarquia todo o acervo do órgão transformado por esta lei.
+**§ 1º** - O Chefe do Poder Executivo designara uma comissão para tombar, avaliar e incorporar à Autarquia todo o acervo do órgão transformado por esta lei.
 
-**§ 29** - A comissão terá o prazo de trinta (30) dias pa ra a conclusão dos trabalhos a ela cometidos.
+**§ 2º** - A comissão terá o prazo de trinta (30) dias pa ra a conclusão dos trabalhos a ela cometidos.
 
 **Art. 30** - Ficam transferidas para a Autarquia instituída. nesta lei todas as dotações atribuídas no vigente orçamento do Estado ao atual Departamento Estadual de Trânsito.
 

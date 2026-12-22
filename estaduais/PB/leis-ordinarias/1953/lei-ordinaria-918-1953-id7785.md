@@ -23,9 +23,9 @@ O Governador do Estado da Paralba; Faço saber que o Poder Legislativo decreta e
 
 **Art. 1º** - Fica concedida a Cristina Azevedo Pe reira de Mélo, viúva de Nabuco Percira de Vélo, e aos filhos menores, Newton, Diana e Ângela Pereira de Mélo, una pensão no valor de $ 2.000,00 (dois mil cruzeiros) mensais.
 
-**Art. 29** - A pensão concedida será partilhada entre a viúva e filhos, una metade cabendo aquela e a outra a estes, enquanto subsistir sua menoridade.
+**Art. 2º** - A pensão concedida será partilhada entre a viúva e filhos, una metade cabendo aquela e a outra a estes, enquanto subsistir sua menoridade.
 
-**Art. 30** - Para ocorrer às despesas com a execução da presente lei, no exercício em curso, fica o Govêrno do Estado autorizado a abrir o crédito especial até a importância de $ 10.000,00 (dez m11 cruzeiros).
+**Art. 3º** - Para ocorrer às despesas com a execução da presente lei, no exercício em curso, fica o Govêrno do Estado autorizado a abrir o crédito especial até a importância de $ 10.000,00 (dez m11 cruzeiros).
 
 Art. 4e - Esta lei entrará em vigor a partir da sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 20 de agosto de 1953; 650 da Proclamação da Re publica. jenni le de linera
 

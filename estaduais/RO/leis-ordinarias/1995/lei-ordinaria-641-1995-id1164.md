@@ -79,13 +79,13 @@ d) de 19 (dezenove) a 24 (vinte e quatro ) parcelas, 60% (sessenta por cento);
 
 e) de 25 (vinte e cinco) a 36 (trinta e seis) parcelas, 50% (cinqüenta por cento).
 
-**§ 19** - o disposto neste artigo alcança, tam bém, os créditos tributários ainda não constituídos e que ve nham a ser confessados espontaneamente.
+**§ 1º** - o disposto neste artigo alcança, tam bém, os créditos tributários ainda não constituídos e que ve nham a ser confessados espontaneamente.
 
-**§ 29** - 0 atraso no pagamento das parcelas implicará na renúncia aos benefícios deste artigo, sujeitando o contribuinte ao pagamento do saldo do parcelamento com os acréscimos da legislação.
+**§ 2º** - 0 atraso no pagamento das parcelas implicará na renúncia aos benefícios deste artigo, sujeitando o contribuinte ao pagamento do saldo do parcelamento com os acréscimos da legislação.
 
-**§ 39** - As disposições deste artigo não ge ram direito a restituição de importância já recolhida.
+**§ 3º** - As disposições deste artigo não ge ram direito a restituição de importância já recolhida.
 
-**§ 49** - O Secretário de Estado da Fazenda baixará as normas que se fizerem necessárias ã aplicação do be nefício previsto neste artigo.
+**§ 4º** - O Secretário de Estado da Fazenda baixará as normas que se fizerem necessárias ã aplicação do be nefício previsto neste artigo.
 
 **Art. 5º** - Fica o Poder Executivo autoriza
 

@@ -37,15 +37,15 @@ PUBLICADO NO D. OFICIAL DESTA DATA En 231/2/1983 Suedes
 
 2. ESTADO DA PARAÍBA
 
-**Art. 69** - Fica extinta a Gratificação de Servi ços Auxiliares (GSA), criada pelo artigo 11 da Lei nọ 4.168, de 10 de setembro de 1980.
+**Art. 6º** - Fica extinta a Gratificação de Servi ços Auxiliares (GSA), criada pelo artigo 11 da Lei nọ 4.168, de 10 de setembro de 1980.
 
-**Art. 70** - A partir da vigência desta lei, Gratificação de Apoio Parlamentar (GAP), criada pela Lei no 4.326, de 11 de setembro de 1981, será devida aos integrantes das categorias funcionais constantes dos Anexos a esta Lei e nos percentuais a seguir indicados, incidentes sobre o vencimento do funcionario:
+**Art. 7º** - A partir da vigência desta lei, Gratificação de Apoio Parlamentar (GAP), criada pela Lei no 4.326, de 11 de setembro de 1981, será devida aos integrantes das categorias funcionais constantes dos Anexos a esta Lei e nos percentuais a seguir indicados, incidentes sobre o vencimento do funcionario:
 
 ANEXOS PERCENTUAL 50% II 50% III 30 % Paragrafo Onico - A partir da vigência desta Lei, fica extinta a Gratificação de Apoio Parlamentar (GAP) ora concedida aos integrantes das categorias e classes funcionais constantes dos Anexos IV, V, VI, VII, VIII, IX, X, XI e XII.
 
-**Art. 80** - Fica instituída para os integrantes da Categoria Funcional PROCURADOR, do Grupo Serviços Jurídicos, código PL-SJ-300, uma Gratificação de Representação, devida ã base de 40% (quarenta por cento) do vencimento.
+**Art. 8º** - Fica instituída para os integrantes da Categoria Funcional PROCURADOR, do Grupo Serviços Jurídicos, código PL-SJ-300, uma Gratificação de Representação, devida ã base de 40% (quarenta por cento) do vencimento.
 
-**Art. 99** - Fica instituida a Gratificação de Função de Assessoramento e Assistência - FAA, que poderã ser concedida a servidores da Secretaria do Poder Legislativo ou postos a sua disposição, a critério da Mesa Diretora, obedecidos os limites e condições seguintes:
+**Art. 9º** - Fica instituida a Gratificação de Função de Assessoramento e Assistência - FAA, que poderã ser concedida a servidores da Secretaria do Poder Legislativo ou postos a sua disposição, a critério da Mesa Diretora, obedecidos os limites e condições seguintes:
 
 3. ESTADO DA PARAÍBA QUANTIDADE PERCENTUAL no de servidores!(sobre o venci- GRUPOS OCUPACIONAIS a serem beneficialmento padrão ou salário-base) ¡dos pela FAA) PL-GSA-100 - Serviços Auxi
 
@@ -57,13 +57,13 @@ Auxiliares PL-SAS-900 - Serv. Assist. e de Saude
 
 PL-ANS-600 - Atividades de Nível Superior
 
-**§ 10** - E da competência da Mesa Diretora do Poder Legislativo o ato de concessão individual da gratificação Função de Assessoramento e Assistência - FAA, devendo ser publicado no Diario do Poder Legislativo.
+**§ 1º** - E da competência da Mesa Diretora do Poder Legislativo o ato de concessão individual da gratificação Função de Assessoramento e Assistência - FAA, devendo ser publicado no Diario do Poder Legislativo.
 
-**§ 20** - Os servidores que forem designados pa ra o exercicio de Função de Assesscramento e Assistência - FAA, ficarão sujeitos a regime especial de trabalho, sem qualquer remuneração adicional, vedada, ainda, a percepção cumulativa de funçoes gratificadas, de representação de cargos em comissão ou de gabinete.
+**§ 2º** - Os servidores que forem designados pa ra o exercicio de Função de Assesscramento e Assistência - FAA, ficarão sujeitos a regime especial de trabalho, sem qualquer remuneração adicional, vedada, ainda, a percepção cumulativa de funçoes gratificadas, de representação de cargos em comissão ou de gabinete.
 
-**§ 30** - A Função de Assessoramento e Assistên cia-FAA é incorporável aos proventos de aposentadoria, obedecidas as disposições pertinentes do Estatuto dos Funcionários Públicos Civis do Estado.
+**§ 3º** - A Função de Assessoramento e Assistên cia-FAA é incorporável aos proventos de aposentadoria, obedecidas as disposições pertinentes do Estatuto dos Funcionários Públicos Civis do Estado.
 
-**§ 40** - A Gratificação de Função de Assessora mento e Assistência (FAA) poderã ser atribuida individualmente
+**§ 4º** - A Gratificação de Função de Assessora mento e Assistência (FAA) poderã ser atribuida individualmente
 
 4 . ESTADO DA PARAÍBA por Ato da Mesa Diretora do Poder Legislativo a servidores postos a disposição, os quais ficarão sujeitos a horário especial de tra balho, em forma de percentual que não exceda - em valor pecuniã- rio - o vencimento, o padrão ou salãrio-base do servidor no órgão cedente, obedecidos os seguintes limites: ORGÃO / UNIDADE DE EXERCICIO NO DE SERVIDORES MESA
 
@@ -79,9 +79,9 @@ COMISSÃO TECNICA
 
 PROCURADORIA JURIDICA
 
-**§ 50** - Para os efeitos do parágrafo anterior é estipulada em quinze (15) vezes a retribuição integral do simbo lo PL-DAS-l a disponibilidade mensal a ser utilizada.
+**§ 5º** - Para os efeitos do parágrafo anterior é estipulada em quinze (15) vezes a retribuição integral do simbo lo PL-DAS-l a disponibilidade mensal a ser utilizada.
 
-**§ 60** - A Assembleia Legislativa só poderá pedir a cessao de servidores de outros orgãos quando o ato for fundamentado na necessidade de prover cargos em comissão ou • função gratificada, ou para prestar assessoramento ou assistência aos or gãos e unidades constantes do paragrafo quarto.
+**§ 6º** - A Assembleia Legislativa só poderá pedir a cessao de servidores de outros orgãos quando o ato for fundamentado na necessidade de prover cargos em comissão ou • função gratificada, ou para prestar assessoramento ou assistência aos or gãos e unidades constantes do paragrafo quarto.
 
 **Art. 10** - A Mesa Diretora da Assembléia Legis lativa constituira Comissão Especial de Enquadramento de Cargos para proceder ao aproveitamento de servidores em vagas existentes no Quadro Permanente até o dia 31 de março de 1984, obedecidas as normas e criterios a serem estabelecidos em Ato da Mesa.
 

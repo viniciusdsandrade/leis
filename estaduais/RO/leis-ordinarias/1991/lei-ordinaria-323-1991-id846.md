@@ -53,7 +53,7 @@ Art. 2º - A lei orçamentária anual para o exer cício de 1992 devera ser comp
 
 **Art. 5°** - As receitas próprias de órgãos, fun dos, autarquias, inclusive as especiais, fundações instituídas e mantidas pelo Estado, bem como das empresas públicas e socie dade de economia mista a que se refere o artigo 22 desta Lei,so mente poderão ser programadas para atender as despesas com in vestimentos e inversões financeiras, depois de atender,integral mente, as suas necessidades relativas ao custeio administrativo e operacional, inclusive pessoal e encargos sociais, bem como ao pagamento de juros, encargos e amortização de dívida.
 
-**§ 15** - Na destinação dos recursos de que trata o "caput" deste artigo para atender as despesas com investimen tos, serão priorizadas as contrapartidas de financiamento de agências e organismos internacionais.
+**§ 1º** - Na destinação dos recursos de que trata o "caput" deste artigo para atender as despesas com investimen tos, serão priorizadas as contrapartidas de financiamento de agências e organismos internacionais.
 
 § 2S - A lei orçamentária incluirá, na previ são da receita e sua aplicação, todos os recursos de transferên cias, inclusive os créditos oriundos de convênios.
 
@@ -191,7 +191,7 @@ GOVERNADORIA 07
 
 **Art. 21** - Os percentuais de que trata o artigo 18 serão calculados com base na receita própria líquida do Esta do.
 
-**§ 19** - Entende-se por receita própria líquida do Estado a receita geral, exceto operações de crédito, a recei ta diretamente arrecadada pelos órgãos e entidades da Adminis tração Indireta, as transferências constitucionais aos municí pios e receitas de convênios.
+**§ 1º** - Entende-se por receita própria líquida do Estado a receita geral, exceto operações de crédito, a recei ta diretamente arrecadada pelos órgãos e entidades da Adminis tração Indireta, as transferências constitucionais aos municí pios e receitas de convênios.
 
 § 2Q - Durante a execução orçamentária, os per centuais referidos nos "caput" relativos aos Pcderes Legislativo e Judiciário serão calculados sobre a receita própria líquida realizada.
 
@@ -205,7 +205,7 @@ PREVISTO NO ARTIGO 165 DA CONSTITUIÇÃO FEDERAL
 
 Art. 22-0 orçamento de investimento, previs to no artigo 165, § 59, inciso II da Constituição Federal, será apresentado para cada empresa pública e para cada sociedade de economia mista em que o Estado detenha a maioria do capital so ^ciai com direito a voto.
 
-**§ 19** - Não se aplica ao orçamento de que trata este Capítulo o disposto no artigo 35 e no Título VI da Lei nQ ^4320, de 17 de março de 1964.
+**§ 1º** - Não se aplica ao orçamento de que trata este Capítulo o disposto no artigo 35 e no Título VI da Lei nQ ^4320, de 17 de março de 1964.
 
 § 2Q - 0 projeto de lei orçamentária será acom panhado, por empresa, de um demonstrativo da origem dos recur sos esperados, bem como da aplicação destes, compatível com a demonstração a que se refere o artigo 188 da Lei n9 6404, de 15 de dezembro de 1976.
 
@@ -317,7 +317,7 @@ Governador do Estado, serão acompanhados, na sua publicação,por exposição d
 
 **Art. 30** - A mensagem que encaminhar o projeto da lei orçamentária anual à Assembléia Legislativa deverá expli citar a situação observada no exercício de 1990 em relação aos limites a que se refere o artigo 167, inciso III, o artigo 169 da Constituição Federal e o artigo 38 do Ato das Disposições Constitucionais Transitórias, bem como, se necessário, a adapta ção a esses limites nos termos dos artigos 37 e 38, parágrafo único, do Ato das Disposições Constitucionais Transitórias.
 
-**§ 19** - Constará, também, da mensagem de que trata o "caput" deste artigo relatório informando a consistên cia macroeconômica da programação proposta, inclusive eviden ciando:
+**§ 1º** - Constará, também, da mensagem de que trata o "caput" deste artigo relatório informando a consistên cia macroeconômica da programação proposta, inclusive eviden ciando:
 
 I - a compatibilidade da política fiscal;
 
@@ -401,7 +401,7 @@ anexo, a política de aplicação de cada agência financeira ofi ciai de foment
 
 rios de remuneração que, pelo menos, lhes preservem o valor.
 
-**§ 49** - A concessão de empréstimos e financia mentos das agências financeiras oficiais de fomento a municípios, inclusive às suas entidades da administração indireta, funda ções, empresas e sociedades controladas, sem prejuízos das de mais normas regulamentares, fica condicionada à comprovação a que se refere o artigo 89 desta Lei.
+**§ 4º** - A concessão de empréstimos e financia mentos das agências financeiras oficiais de fomento a municípios, inclusive às suas entidades da administração indireta, funda ções, empresas e sociedades controladas, sem prejuízos das de mais normas regulamentares, fica condicionada à comprovação a que se refere o artigo 89 desta Lei.
 
 #### CAPÍTULO VIII
 
@@ -417,13 +417,13 @@ GOVERNADORIA 15.
 
 caminhado à sanção, na forma e nível de detalhamento estabeleci do nesta Lei, inclusive em meio magnético de processamento ele trônico.
 
-**§ 19** - Encaminhado o projeto de lei orçamenta ria à sanção, a sua programação, aprovada pela Assembléia Legis lativa, relativa às despesas com pessoal e encargos sociais, po derá ser executada até o mês em que se deu o encaminhamento à Governadoria.
+**§ 1º** - Encaminhado o projeto de lei orçamenta ria à sanção, a sua programação, aprovada pela Assembléia Legis lativa, relativa às despesas com pessoal e encargos sociais, po derá ser executada até o mês em que se deu o encaminhamento à Governadoria.
 
-**§ 29** - Considerar-se-ã antecipação de crédito à conta de lei orçamentária anual a utilização dos recursos au torizados neste artigo.
+**§ 2º** - Considerar-se-ã antecipação de crédito à conta de lei orçamentária anual a utilização dos recursos au torizados neste artigo.
 
-**§ 39** - Os eventuais saldos negativos apura dos serão ajustados após a sanção governamental à lei orçamenta ria anual, mediante a abertura de créditos adicionais suplemen tares.
+**§ 3º** - Os eventuais saldos negativos apura dos serão ajustados após a sanção governamental à lei orçamenta ria anual, mediante a abertura de créditos adicionais suplemen tares.
 
-**§ 49** - A Secretaria de Estado do Planejamento e Coordenação Geral, no prazo de 20 (vinte) dias após a publica ção da lei orçamentária anual divulgará, por unidade orçamenta ria de cada órgão, fundo e entidade que integrem os orçamentos fiscal e da seguridade social, os quadros de detalhamento de despesa, especificando, para cada categoria de programação, no seu menor nível, os elementos de despesas e respectivos desdo bramentos com os valores corrigidos e fixados na forma desta Lei.
+**§ 4º** - A Secretaria de Estado do Planejamento e Coordenação Geral, no prazo de 20 (vinte) dias após a publica ção da lei orçamentária anual divulgará, por unidade orçamenta ria de cada órgão, fundo e entidade que integrem os orçamentos fiscal e da seguridade social, os quadros de detalhamento de despesa, especificando, para cada categoria de programação, no seu menor nível, os elementos de despesas e respectivos desdo bramentos com os valores corrigidos e fixados na forma desta Lei.
 
 **Art. 39** - Os recursos internos e externos, bem como oriundos dos Programas Integrados de Desenvolvimento da Re gião Noroeste do Brasil - Polonoroeste e Agropecuário e Flores tal do Estado de Rondônia - PLANAFLORO, serão geridos orçamenta ria e financeiramente, por exclusividade, pela Secretaria de Es tado do Planejamento e Coordenação Geral e Secretaria de Estado \U da Fazenda, respectivamente, y
 

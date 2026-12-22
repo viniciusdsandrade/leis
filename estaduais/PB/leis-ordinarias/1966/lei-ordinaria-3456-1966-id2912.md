@@ -51,11 +51,11 @@ e) o Procurador Regional da República;
 
 f) o Diretor do Departamento de Presídios do Estado.
 
-**§ 19** - O Procurador Geral do Estado exerce a Presidência do Conselho.
+**§ 1º** - O Procurador Geral do Estado exerce a Presidência do Conselho.
 
 § 2Q - Ao Procurador Geral do Estado, na qualidade de membro do Conselho, é facultado indicar substituto, dentre os membros do Mi - nistério Público.
 
-**§ 30** - Nas faltas ou impedimentos do seu presidente nato, o Conselho sera dirigido pelo Presidente-Substituto, designado, dentre
+**§ 3º** - Nas faltas ou impedimentos do seu presidente nato, o Conselho sera dirigido pelo Presidente-Substituto, designado, dentre
 
 - 3 - os seus membros, pelo Governador do Estado.
 

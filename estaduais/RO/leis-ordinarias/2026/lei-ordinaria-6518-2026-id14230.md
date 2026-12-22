@@ -57,7 +57,7 @@ PALÁCIO MARECHAL RONDON
 
 DO ESTADO DE RONDÔNIA A ainiis Jopcnavmen:,..
 
-**§ 32** Se no atendimento médico-hospitalar previsto neste artigo for constatado por equipe médica que o tratamento exigido é de alta complexidade não existente no Hospital Tiradentes de Porto Velho, a Astir, com a plena concordância do estado de Rondônia, poderá transferir o paciente para hospital público do estado ou para o sistema de saúde privado existente no estado de Rondônia, cujas despesas serão suportadas pela Secretaria de Estado da Saúde.
+**§ 3º** Se no atendimento médico-hospitalar previsto neste artigo for constatado por equipe médica que o tratamento exigido é de alta complexidade não existente no Hospital Tiradentes de Porto Velho, a Astir, com a plena concordância do estado de Rondônia, poderá transferir o paciente para hospital público do estado ou para o sistema de saúde privado existente no estado de Rondônia, cujas despesas serão suportadas pela Secretaria de Estado da Saúde.
 
 **§ 42** A transferência de paciente para outro hospital público do estado ou da rede privada, pela exigência de tratamento de alta complexidade não existente no Hospital Tiradentes da Astir, nos termos do § 39 deste artigo e art. 12 -F desta Lei, será disciplinada em Termo de Parceria a ser firmado entre o estado de Rondônia, por meio da Secretaria de Estado da Saúde, e a Astir.
 

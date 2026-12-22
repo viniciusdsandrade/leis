@@ -59,9 +59,9 @@ j) Serviço de Administração Geral - SAG; 1) Assessoria de Comunicação e Inf
 
 **Art. 69** - Ficam criados os seguintes cargos em comissão: 1 - Diretor de Departamento, símbolo 1 C 4 - Assessores Especiais, símbolo 1 C 1 - Chefe Serviço de Programação e Orçamento, símbolo 2 C 2 - Assessores, símbolo 3 c.
 
-**§ 19** - A organização, a competência as atribuições do Pessoal e o funcionamento dos órgãos mencionados no art. 49 serã- fixados em regulamen tos próprios, nos termos da legislação em vigor.
+**§ 1º** - A organização, a competência as atribuições do Pessoal e o funcionamento dos órgãos mencionados no art. 49 serã- fixados em regulamen tos próprios, nos termos da legislação em vigor.
 
-**§ 29** - Fica o Secretário da Industria e Comércio autorizado constituir, em sua Secretaria e sem que estes determinem vínculos empregatícios para com o Estado, Grupos-Tarefa, para a execução de encargos especiais e de projetos prioritários, fixando a sua competência, organização e prazos de duração tão logo concluam as tarefas que lhes foram atribuídas.
+**§ 2º** - Fica o Secretário da Industria e Comércio autorizado constituir, em sua Secretaria e sem que estes determinem vínculos empregatícios para com o Estado, Grupos-Tarefa, para a execução de encargos especiais e de projetos prioritários, fixando a sua competência, organização e prazos de duração tão logo concluam as tarefas que lhes foram atribuídas.
 
 **Art. 79** - Ficam vinculados à Secretaria da Industria e Comércio:
 
@@ -101,9 +101,9 @@ g) Coordenador Estadual da Fundação Projeto Piauí.
 
 **Art. 11** - O Secretário da Industria e Comércio é responsável, pe rante o Governador, pela supervisão dos órgãos da administração estadual ' enquadrados em sua área de competência.
 
-**§ 19** - A supervisão de que trata este artigo, será exercida pela Secretaria da Indústria e Comércio através da orientação, coordenação e controle das atividades dos órgãos da administração direta e das entidades vinculadas e suas subsidiárias, nos termos desta Lei Delegada.
+**§ 1º** - A supervisão de que trata este artigo, será exercida pela Secretaria da Indústria e Comércio através da orientação, coordenação e controle das atividades dos órgãos da administração direta e das entidades vinculadas e suas subsidiárias, nos termos desta Lei Delegada.
 
-**§ 29** - Esta supervisão exercer-se-á mediante a adoção das seguintes medidas além de outras estabelecidas em regulamento:
+**§ 2º** - Esta supervisão exercer-se-á mediante a adoção das seguintes medidas além de outras estabelecidas em regulamento:
 
 a) indicação pelo Secretário dos dirigentes da entidade e dos mem bros dos seus : colegiados conforme sua natureza jurídica;
 

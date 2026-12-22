@@ -29,17 +29,17 @@ O GOVERNADOR DO ESTADO DE RONDÔNIA, fa ço saber que a Assembléia Legislativa 
 
 **Art. 5°** - Ficam autorizados os pagamen tos das prestações vincendas, a título de lances-livres, desde que tais pagamentos, aos preços vigentes ao dia, liquidem parcelas finais de cada grupo, com o fim de abreviar a participação do Estado nos consórcios, tudo condicionado à existência de recursos financei ros disponíveis.
 
-**Art. 69** - Fica, o Governador do Estado,
+**Art. 6º** - Fica, o Governador do Estado,
 
 Diárlo Offcla! Pub'Icado no Republicado for incorreção 16107191 n°2326 is dia DOE N° 2359, de 30.08.91
 
 02. autorizado a realizar, se necessário for, operações de crédito, com o fim de realizar os pagamentos dos lances iniciais, intermediários ou finais, antecipação de prestações vincendas, observando-se o li mite estabelecido pelo art. 167, inciso III da Constituição Federal, junto às entidades financeiras, a própria administração do consór cio, ou junto às empresas ou revendedoras dos equipamentos ou veícu los .
 
-**Art. 70** - Para dar cumprimento às deter minações da presente Lei, fica, ainda, autorizado o Chefe do Execu tivo Estadual, a abrir créditos adicionais, de natureza especial , destinados à cobertura das despesas a serem contratadas, à conta de dotação específica e mediante as indicações dos recursos a serem utilizados.
+**Art. 7º** - Para dar cumprimento às deter minações da presente Lei, fica, ainda, autorizado o Chefe do Execu tivo Estadual, a abrir créditos adicionais, de natureza especial , destinados à cobertura das despesas a serem contratadas, à conta de dotação específica e mediante as indicações dos recursos a serem utilizados.
 
-**Art. 89** - Para cumprimento satisfatório do pagamento das prestações ou cotas de adesão, serão oferecidas parte dos percentuais da participação dos recursos financeiros do Estado, Fundo de Participação do Estado-FPE, junto à entidade bancá ria repassadora.
+**Art. 8º** - Para cumprimento satisfatório do pagamento das prestações ou cotas de adesão, serão oferecidas parte dos percentuais da participação dos recursos financeiros do Estado, Fundo de Participação do Estado-FPE, junto à entidade bancá ria repassadora.
 
-**Art. 99** - O Poder Executivo Estadual, re gulamentará a presente Lei, em 30 (trinta) dias, a contar da data de sua publicação.
+**Art. 9º** - O Poder Executivo Estadual, re gulamentará a presente Lei, em 30 (trinta) dias, a contar da data de sua publicação.
 
 **Art. 10** - A presente Lei entra em vigor na data de sua publicação.
 

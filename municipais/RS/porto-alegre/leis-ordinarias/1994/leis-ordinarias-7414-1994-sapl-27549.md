@@ -12,7 +12,7 @@ versao_texto: "texto integral anexado no SAPL municipal; Processo 3793537935/199
 fonte: "https://legislacao.portoalegre.rs.gov.br/norma/27549"
 fonte_texto: "https://legislacao.portoalegre.rs.gov.br/media/sapl/public/normajuridica/sirel/Lei%207414.pdf"
 sha256_fonte: "94dcfe83e16a6cb764f97157c3b64462355d6626d5d2e6275f864a1c6980f712"
-sha256_texto: "7baeed2ffdd562cbc6c96645ff460c5376f641f021062455bd900964288d53d3"
+sha256_texto: "3a8e89cd6cd12e32d76f41d1662510cd303ad0e6e6ec2a1572353e01bc485139"
 baixado_em: "2026-12-22"
 ---
 
@@ -112,7 +112,7 @@ QTD DENOMINAÇÃO CÓDIGO 01 Chefe do Serviço Social 1.1.1.6 02 Auxiliar Técni
 
 **Art. 10** - Fica a FESC autorizada excepcionalmente a contratar recursos humanos, sob o regime da Consolidação das Leis do Trabalho, através de processo de seleção pública, para suprir necessidades emergenciais e derivadas das novas atribuições, por tempo não superior a 12 (doze) meses, vedada a renovação de contratos.
 
-**§12** - Considera-se caráter excepcional, para os efeitos desta Lei, a impossibilidade da realização de concurso público até a data de 31 de maio de 1994, considerando~ impeditivo na legislação em face do ano eleitoral.
+**§1º** - Considera-se caráter excepcional, para os efeitos desta Lei, a impossibilidade da realização de concurso público até a data de 31 de maio de 1994, considerando~ impeditivo na legislação em face do ano eleitoral.
 
 **§2º** - Considera-se car~ter emergencial a necessidade de suprir a demanda do atendimento na área de assistência social à população carente do Município, novas atribuições dadas à Fundação, como Órgão de Assistência Social.
 

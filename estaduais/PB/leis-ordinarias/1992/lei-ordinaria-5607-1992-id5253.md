@@ -171,13 +171,13 @@ II - PROMOÇÃO: Passagem de uma classe para a imediatamente superior da mesma c
 
 **Art. 17** - A promoçao, restrita aos integrantes de cargos de carreira de múltiplas classes, dar-se-á do nível de classe a que o funcionário pertencer para idêntico nível da classe imediatamente superior e dependerá da quantidade de vagas existentes nesta Última, preenchendo-se ditas vagas por merecimento e por antiguidade, nas proporções de dois e um terços, respectivamente.
 
-**§ 10** - o funcionário será promovido:
+**§ 1º** - o funcionário será promovido:
 
 a) por merecimento, no máximo duas vezes, a cada dez anos de tempo líquido de serviço ao TC-Pb.;
 
 b) por antiguidade, quando o funcionário estiver, há pelo menos um ano, no Último nível das classes A ou B.
 
-**§ 20** - No caso de empate para promoção ou no caso de número de vagas inferior ao de concorrentes à mesma, a classificação destes será feita mediante aplicação sucessiva dos critérios de maior tempo de serviço público e de maior idade.
+**§ 2º** - No caso de empate para promoção ou no caso de número de vagas inferior ao de concorrentes à mesma, a classificação destes será feita mediante aplicação sucessiva dos critérios de maior tempo de serviço público e de maior idade.
 
 **Art. 18** - Não concorrerão à progressão nem à promoção os funcionários que, no decorrer do interstício exigido:
 

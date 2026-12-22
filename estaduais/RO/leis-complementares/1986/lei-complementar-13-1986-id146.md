@@ -23,7 +23,7 @@ O GOVERNADOR DO ESTADO DE RONDÔNIA, faço saber que a Assembleia Legislativa de
 
 **Parágrafo único** - Além das c competências estabelecidas no Decreto n° 14, de 31 de dezembro de 1981, compe à Secretaria de Estado da Agricultura e Abastecimento a res te ponsabilidade pelo planejamento, coordenação, execução e controle dos programas de fomento e apoio à produção, de organização dos produtores, de recursos naturais renováveis e de abastecimento relacionados às políticas de estoques reguladores, estabilização e ajustes de preço e da execução de programas de alimentos para a população carente.
 
-**Art. 29** - A estrutura básica da Secreta ria de Estado da Agricultura e Abastecimento passa a ser acresci da dos seguintes órgãos:
+**Art. 2º** - A estrutura básica da Secreta ria de Estado da Agricultura e Abastecimento passa a ser acresci da dos seguintes órgãos:
 
 I - O atual Departamento de Desenvolvimen to da Produção fica transformado nos Departamentos de Produção Ve getal e de Produção Animal;
 
@@ -57,9 +57,9 @@ V - Ficam criadas as Delegacias de Agri cultura e Abastecimento.
 
 **Parágrafo único** - As Delegacias de Agri cultura e Abastecimento serão localizadas na sede dos municipios do Estado de Rondônia.
 
-**Art. 30** - Caberá ao Poder Executivo expe dir decreto estabelecendo competência, atribuições e encargos dos órgãos da Secretaria de Agricultura e Abastecimento.
+**Art. 3º** - Caberá ao Poder Executivo expe dir decreto estabelecendo competência, atribuições e encargos dos órgãos da Secretaria de Agricultura e Abastecimento.
 
-**Art. 40** - Ficam criadas, na estrutura bá sica da Secretaria de Estado da Agricultura e Abastecimento, as funções de confiança constantes do Anexo I desta Lei Complementar.
+**Art. 4º** - Ficam criadas, na estrutura bá sica da Secretaria de Estado da Agricultura e Abastecimento, as funções de confiança constantes do Anexo I desta Lei Complementar.
 
 **Art. 5º** - As despesas resultantes para a operacionalização das novas funções da Secretaria de Estado e para
 

@@ -33,7 +33,7 @@ i
 
 Art. 1º - Fica o Poder Executivo auto rizado a contratar docentes por tempo determinado, para atender a necessidade inadiável e temporária de excepcional interesse públi co.
 
-**§ 15** - As contratações de que trata es te artigo deverão obedecer a seguinte escala de preferência na con formidade com a escala de habilitação prevista na Lei Federal nQ 5692/71:
+**§ 1º** - As contratações de que trata es te artigo deverão obedecer a seguinte escala de preferência na con formidade com a escala de habilitação prevista na Lei Federal nQ 5692/71:
 
 I - Licenciatura Plena;
 

@@ -23,7 +23,7 @@ o GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta 
 
 Art. 1" As distribuidoras de energia elétrica promoverão campanha educativa permanente para divulgar a Tarifa Social de Energia Elétrica no Estado.
 
-**§ 10** A campanha educativa de que trata esta Lei consiste na divulgação do direito a desconto na tari fa de energia elétrica para as famílias que se inscreverem no Cadastro Único instituído pela Lcl Federal nO 12.2 12, de 20 de janeiro de 2010.
+**§ 1º** A campanha educativa de que trata esta Lei consiste na divulgação do direito a desconto na tari fa de energia elétrica para as famílias que se inscreverem no Cadastro Único instituído pela Lcl Federal nO 12.2 12, de 20 de janeiro de 2010.
 
 **§ 2°** A divulgação da campanha se dará por meio de:
 

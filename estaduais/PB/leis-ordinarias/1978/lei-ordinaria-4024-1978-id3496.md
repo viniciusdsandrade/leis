@@ -55,9 +55,9 @@ d) colaborar, por qualquer forma, mas sempre de modo inequívoco ou doloso, em s
 
 **Art. 59** - O Conselho de Disciplina é com - posto de 03 (três) oficiais da Polícia Militar do Estado, da ativa.
 
-**§ 19** - O membro mais antigo do Conselho de Disciplina, no mínimo um oficial intermediário, é o presidente; que se lhe segue em antiguidade é o interrogante e relator, e o mais recente, o escrivão.
+**§ 1º** - O membro mais antigo do Conselho de Disciplina, no mínimo um oficial intermediário, é o presidente; que se lhe segue em antiguidade é o interrogante e relator, e o mais recente, o escrivão.
 
-**§ 29** - Não podem fazer parte do Conselho de Disciplina:
+**§ 2º** - Não podem fazer parte do Conselho de Disciplina:
 
 a) o oficial que formulou a acusação;
 
@@ -113,9 +113,9 @@ a) a razão pela qual a praça foi julgada cul- pada está prevista nos ítens I
 
 b) se, pelo crime cometido, previsto no item ativa III do art. 20, a praça foi julgada incapaz de permanecer na ou na inatividade.
 
-**§ 19** - O despacho que determina o arquivamento do processo deve ser publicado oficialmente e transcrito nos as - sentamentos da praça, se esta é da ativa.
+**§ 1º** - O despacho que determina o arquivamento do processo deve ser publicado oficialmente e transcrito nos as - sentamentos da praça, se esta é da ativa.
 
-**§ 29** - A reforma da praça é efetuada no grau hierárquico que possui na ativa, com proventos proporcionais ao tempo de serviço.
+**§ 2º** - A reforma da praça é efetuada no grau hierárquico que possui na ativa, com proventos proporcionais ao tempo de serviço.
 
 **Art. 14** - O acusado ou, no caso de revelia, o oficial que acompanhou o processo, pode interpor recurso da decisão do Conselho de Disciplina ou da solução posterior do Comandante-Ge - ral da Polícia Militar do Estado.
 

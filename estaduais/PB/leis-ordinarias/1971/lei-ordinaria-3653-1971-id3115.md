@@ -33,7 +33,7 @@ II - Suplementar, integrado pelos atuais cargos e fun ções, considerados autom
 
 **Art. 32** - Os cargos do Quadro Permanente são de provimento efetivo ou em comissão.
 
-**§ 18** - Os cargos de provimento efetivo são dispostos em classe única ou séries de classes, distribuidas por grupos ocupacionais e serviços, correspondendo a cada classe níveis de 1 a 17, na forma do Anexo I.
+**§ 1º** - Os cargos de provimento efetivo são dispostos em classe única ou séries de classes, distribuidas por grupos ocupacionais e serviços, correspondendo a cada classe níveis de 1 a 17, na forma do Anexo I.
 
 1971 9 02 Repi
 
@@ -59,7 +59,7 @@ Art. 8ª - Os atuais servidores da Secretaria d a Assembléia Legislativa poder�
 
 - 3 -
 
-**§ 18** - Na concorrência para o mesmo cargo, os servidores serão classificados com observância dos seguintes critérios de prioridade, pela ordem indicada:
+**§ 1º** - Na concorrência para o mesmo cargo, os servidores serão classificados com observância dos seguintes critérios de prioridade, pela ordem indicada:
 
 I - ... VETADO
 
@@ -73,7 +73,7 @@ V - Assiduidade, apurada pelo percentual de faltas sôbre o tempo de serviço pr
 
 VI - Disciplina, aferida pelo número e grau das penalidades sofridas.
 
-**§ 28** - Consideram-se cargos, funções ou emprêgos de natureza semelhante ou afim, de que trata o Inciso II, os que reu - nam, simultâneamente, atribuições e denominações semelhantes ou a - fins às do cargo pleiteado no Quadro Permanente.
+**§ 2º** - Consideram-se cargos, funções ou emprêgos de natureza semelhante ou afim, de que trata o Inciso II, os que reu - nam, simultâneamente, atribuições e denominações semelhantes ou a - fins às do cargo pleiteado no Quadro Permanente.
 
 **§ 3º** - Aplicados os critérios de classificação estabelecidos neste artigo e havendo empate, a classificação será feita através de prova.
 
@@ -155,17 +155,17 @@ missões
 
 - 6 -
 
-**§ 12** - Ficam, igualmente, transformados em cargos de provimento em comissão, os atuais cargos de Assessor Legislativo e Tesoureiro, ambos de provimento efetivo.
+**§ 1º** - Ficam, igualmente, transformados em cargos de provimento em comissão, os atuais cargos de Assessor Legislativo e Tesoureiro, ambos de provimento efetivo.
 
 § 2ª - Os cargos transformados em comissão sômente serão providos por esta forma, quando vierem a vagar, assegurados aos atuais titulares todos os direitos e vantagens decorrentes de lei.
 
 § 3ª - No impedimento dos atuais titulares, os ' cargos ora transformados poderão ser providos em comissão pelo período do impedimento.
 
-**§ 42** - Ao Secretário Executivo compete dirigir to dos os trabalhos da Secretaria, auxiliado pelo Sub-Secretário para Assuntos Legislativos e pelo Sub-Secretário para Assuntos Administrativos, competindo-lhe as mesmas atribuições, responsabilidades, prerrogativas, direitos e vantagens estabelecidos no atual Regulamento da Secretaria da Assembléia e demais leis a ¿le pertinentes.
+**§ 4º** - Ao Secretário Executivo compete dirigir to dos os trabalhos da Secretaria, auxiliado pelo Sub-Secretário para Assuntos Legislativos e pelo Sub-Secretário para Assuntos Administrativos, competindo-lhe as mesmas atribuições, responsabilidades, prerrogativas, direitos e vantagens estabelecidos no atual Regulamento da Secretaria da Assembléia e demais leis a ¿le pertinentes.
 
-**§ 58** - O Sub-Secretário para Assuntos Legislati - vos terá a seu cargo dirigir os trabalhos de natureza legislativa, inclusive o de confecção dos Anais da Assembléia, ficando a §le di retamente subordinadas as Divisões Legislativa e Taquigrafia e de Documentação e Arquivo, sem prejuízo das atribuições do Secretá rio Executivo.
+**§ 5º** - O Sub-Secretário para Assuntos Legislati - vos terá a seu cargo dirigir os trabalhos de natureza legislativa, inclusive o de confecção dos Anais da Assembléia, ficando a §le di retamente subordinadas as Divisões Legislativa e Taquigrafia e de Documentação e Arquivo, sem prejuízo das atribuições do Secretá rio Executivo.
 
-**§ 69** - O Sub-Secretário pera Assuntos Administrativos tera a seu cargo dirigir os trabalhos relacionados com a administração, subordinando-se a Ele diretamente as Divisões de Serviços Gerais e de Orçamento, Pessoal e Material, sem prejuizo das atribuições do Secretário Executivo.
+**§ 6º** - O Sub-Secretário pera Assuntos Administrativos tera a seu cargo dirigir os trabalhos relacionados com a administração, subordinando-se a Ele diretamente as Divisões de Serviços Gerais e de Orçamento, Pessoal e Material, sem prejuizo das atribuições do Secretário Executivo.
 
 **Art. 14** - Os cargos que permanecerem vagos após o decurso do prazo fixado para o pedido de enquadramento dos servido res legislativos, poderão ser providos pelos atuais servidores do Poder Executivo que se encontrem prestando serviço no Poder Legia- lativo, desde que preencham os requisitos para o provimento
 
@@ -187,11 +187,11 @@ missões
 
 - 8 = tembro de 1970.
 
-**§ 18** - O abono concedido pela Resolução nº 306, de 17 de fevereiro de 1967, bem como a gratificação de representação ficam incorporados ao salário ou vencimento dos funcionários da Assem - bléia Legislativa, para efeito do cálculo de majoração de que trata êste artigo e para todos os fins legais, consideradas extintas aque - las vantagens depois de incorporadas.
+**§ 1º** - O abono concedido pela Resolução nº 306, de 17 de fevereiro de 1967, bem como a gratificação de representação ficam incorporados ao salário ou vencimento dos funcionários da Assem - bléia Legislativa, para efeito do cálculo de majoração de que trata êste artigo e para todos os fins legais, consideradas extintas aque - las vantagens depois de incorporadas.
 
-**§ 28** - ... VETADO
+**§ 2º** - ... VETADO
 
-**§ 32** - Os valores de vencimentos dos atuais ocupan tes dos cargos de Secretário Executivo, Sub-Secretário para Assuntos Legislativos, Sub-Secretário para Assuntos Administrativos, Diretor da Divisão Legislativa, Diretor da Divisão Taquigráfica, Assessor Legislativo, Tesoureiro e Secretário das Comissões, corresponderão a o total da retribuição mensal fixada no Anexo II, vigorando os novos va lores a partir da data da majoração de que trata o presente artigo.
+**§ 3º** - Os valores de vencimentos dos atuais ocupan tes dos cargos de Secretário Executivo, Sub-Secretário para Assuntos Legislativos, Sub-Secretário para Assuntos Administrativos, Diretor da Divisão Legislativa, Diretor da Divisão Taquigráfica, Assessor Legislativo, Tesoureiro e Secretário das Comissões, corresponderão a o total da retribuição mensal fixada no Anexo II, vigorando os novos va lores a partir da data da majoração de que trata o presente artigo.
 
 **Art. 20** - São majorados em cinquenta por cento (50%) o salário família e o salário-esposa devidos a todos os servido res da Assembléia Legislativa.
 

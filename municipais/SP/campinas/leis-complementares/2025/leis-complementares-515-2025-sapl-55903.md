@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.campinas.sp.leg.br/norma/55903"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2025/55903/lei_complementar_no_515_-_2024.pdf"
 sha256_fonte: "0dea1c651d474d1627560437be5d2f68388689035db0cca56de7e915e0bce1fb"
-sha256_texto: "b5af909877f846ff9f50dce56636aba7cead5abe265c5082e47861de9ae8d9b8"
+sha256_texto: "54a6000dfeb4faaf420c1091b3635532cc8e68f82406a00fc8aa8a4859395dd6"
 baixado_em: "2026-10-21"
 ---
 
@@ -237,7 +237,7 @@ b) no caso de o empregado jó perceber remuneração total superior à fixada no
 
 "CLÁUSULA 30° (Da nomeação e mandato) - Os membros da Diretoria Colegiada serão indicados peio Presidente do Agência Reguladora ARES-PC) para mandatos fixos e não coincidentes, sendo sua nomeação condicionada a sabatina e aprovação da Assembleia Geral por maioria simples dos presentes. (NR)
 
-**§ 19** - Os critérios técnicos para investidura do cargo, prazo de duração dos mandatos, vacáncia e quarentena dos Diretores serão disciplinados no estatuto da Agência Reguladora ARES-PC. (NR)
+**§ 1º** - Os critérios técnicos para investidura do cargo, prazo de duração dos mandatos, vacáncia e quarentena dos Diretores serão disciplinados no estatuto da Agência Reguladora ARES-PC. (NR)
 
 § 2ª - Os Diretores serão remunerados conforme dispõe o Anexo I deste Protocolo de Intenções, sendo permitido do empregado da Agência Reguladora ARES-PCI, investido no função de Diretor, optar por sua remuneração ou por manter aquela do seu cargo. (NR) da para algum das targds de bie dar, ele sei perturatica mente afast de de mus uns rigido se omeado paro algum dos cargos passará a exercer as funções de Diretor. (NR) E IP. Na hinitase de ucrincin no curso do mandato, ale será comnlatada por seu sucessor nomendo ao forma aprecantado no caput desto Cláurulo, que c exercará com plenitude até o seu térmica."
 
@@ -545,7 +545,7 @@ Parágrafo Único - O estatuto definirá regras para formação e gestão dos fu
 
 **Art. 81** - Alterar a redação do coput e dos §§ 19 e 2º da Cláusula 81ª, que passam a vigorar com as seguintes redações: "CLÁUSULA 81° (Dos efeitos) - A retirado não prejudicará as obrigações já constituidos entre o Município consorciado que se retira e o Consórcio Público Agência Reguladora ARES-PCJ. (NR)
 
-**§ 15** - Os bens destinados oo Consórcio Público Agência Reguladora ARES-PC), pelo Municipio consorciado que se retira, não serão revertidos ou retrocedidas, excetuadas os hipóteses de decisão de 2/3 (dois terços) dos Municipios consorciados, monifestados em Assembleia Geral. (NR)
+**§ 1º** - Os bens destinados oo Consórcio Público Agência Reguladora ARES-PC), pelo Municipio consorciado que se retira, não serão revertidos ou retrocedidas, excetuadas os hipóteses de decisão de 2/3 (dois terços) dos Municipios consorciados, monifestados em Assembleia Geral. (NR)
 
 **§ 2º** - Os bens destinados ao Consórcio Público Agência Reguladora ARES-PC/ pelo Município consorciado que se retira, e não revertidos ou retrocedidos, como previsto no § 19, ficarão automaticamente incorporados do património da Agéncia Reguladora ARES-PCJ." (NR)
 
@@ -553,7 +553,7 @@ Parágrafo Único - O estatuto definirá regras para formação e gestão dos fu
 
 **§ 1º** - A exclusão somente acorrerá após prévia suspensão, pelo período de 90 (noventa) dias, prazo esse em que o Municipio consorciado poderá se reabilitar, por deliberação da Diretoria Colegiada. (NR)
 
-**§ 29** - O estatuto poderá prever outras hipóteses de exclusão, bem como de outras espécies de pena a serem aplicados a Município consorciado que vier a incorrer em atos que prejudiquem cu desabonem o Consórcio. " (NR)
+**§ 2º** - O estatuto poderá prever outras hipóteses de exclusão, bem como de outras espécies de pena a serem aplicados a Município consorciado que vier a incorrer em atos que prejudiquem cu desabonem o Consórcio. " (NR)
 
 **Art. 83** - Alterar a redação do caput da Cláusula 834, que passa a vigorar com a seguinte redação: "CLAUSULA 83° (Do procedimento) - O estatuto estabelecerá o procedimento administrativo para a aplicação da pena de exclusão, respeitado a direito à ampla defesa e ao contraditário." (NR) [...]
 
@@ -583,7 +583,7 @@ V - eletividode de todos os órgãos dirigentes da Agência Reguladora ARES-PCI;
 
 **Art. 88** - Alterar a redação do coput e dos 55 19, 29, e 39 da Cláusula 89?, que passam a vigorar com as seguintes redações: "CLAUSULA 89ª (Do mondato do primeiro Presidente) - O mandato do primeiro Presidente da Agéncia Reguladora ARES-PCJ encerrar-se-á no dia 31 de dezembro de 2012, porém, caso este tenha sido recieito Prefeita, terá seu mandato prorrogada pro tempore até a eleição e posse do Presidente sucessor. (NR)
 
-**§ 19** - Caso o Presidente da Agência Reguladora ARES-PC) não seja reeleito, será sucedido pelo 1º Vice- Presidente, caso este tenha sida recleito Prefeita, que responderá legalmente pela Agéncia Reguiadora ARES- PC) até a eleição e posse do novo Presidente. (NR)
+**§ 1º** - Caso o Presidente da Agência Reguladora ARES-PC) não seja reeleito, será sucedido pelo 1º Vice- Presidente, caso este tenha sida recleito Prefeita, que responderá legalmente pela Agéncia Reguiadora ARES- PC) até a eleição e posse do novo Presidente. (NR)
 
 **§ 2º** - Coso o 19 Vice-Presidente do Agéncio Reguladora ARES-PC) não sejo reeíeito, será sucedido pelo 2º Vice-Presidente, caso este tenha sido reeleito Prefeito, que responderá legalmente pela Agência Reguladora
 

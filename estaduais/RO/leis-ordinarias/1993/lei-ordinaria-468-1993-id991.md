@@ -37,10 +37,10 @@ VI - incentivar e promover a produção dos produtos obtidos a partir da fauna e
 
 Art. 2º - o Estado instalará e manterá labo ratório para extração e análise de produtos, podendo para tal, angariar recursos financeiros, através de doações, no Brasil e no Exterior, bem como, através de financiamento de médio e longo prazo, junto às instituições financeiras.
 
-**Art. 39** - 0 Poder... Executivo, no prazo de 90 (noventa)dias, expedirá decreto/|regulamentando a presente Lei.
+**Art. 3º** - 0 Poder... Executivo, no prazo de 90 (noventa)dias, expedirá decreto/|regulamentando a presente Lei.
 
-**Art. 40** - Esta Lei entra em vigor na data de sua publicação,
+**Art. 4º** - Esta Lei entra em vigor na data de sua publicação,
 
-**Art. 59** - Revogam-se as disposições em contrario.
+**Art. 5º** - Revogam-se as disposições em contrario.
 
 ASSEMBLÉIA LEGISLATIVA,, 12 de abril de 1993

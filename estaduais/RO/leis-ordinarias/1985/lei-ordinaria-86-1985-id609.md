@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 86, de 23 de dezembro de 1985
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 • \*
 
 LEI N\* 86 DE 23 DE DEZEMBRO DE 1.985
@@ -49,7 +51,7 @@ III - 1,5% (um e meio por cento) do valor venal fixado para os demais veículos,
 
 § 1? - Em se tratando de veículo de pro cedência estrangeira, o valor venal será o constante do documento relativo ao desembaraço aduaneiro.
 
-**§ 29** - 0 imposto de que trata esse arti go poderá ser dividido em ate três (3) parcelas.
+**§ 2º** - 0 imposto de que trata esse arti go poderá ser dividido em ate três (3) parcelas.
 
 Art. 49-0 imposto será devido anual\_ mente e cobrado segundo escala estabelecida em correspondência com o algarismo final da placa de identificação do veículo, nos seguin tes meses:
 
@@ -109,9 +111,9 @@ na capacidade bruta de tração do cavalo-mecânico do peso deste
 
 Art. 99-0 imposto de que trata esta Lei, ê vinculado ao veículo e deverá ser recolhido, segundo for es tabelecido em regulamento, obrigatoriamente no município de domi cílio, residência, sede ou filial do proprietário do veículo ou de quem detém o domínio útil ou a sua posse.
 
-**§ 19** - No caso de alienação do veículo, o comprovante do pagamento será transferido ao novo proprietário para efeito de registro ou averbação no õrgão do trânsito.
+**§ 1º** - No caso de alienação do veículo, o comprovante do pagamento será transferido ao novo proprietário para efeito de registro ou averbação no õrgão do trânsito.
 
-**§ 29** - No caso de transferência do veí culo regularizado em outra Unidade da Federação, não será exigido novo pagamento de imposto, respeitando-se o prazo de validade do recolhimento.
+**§ 2º** - No caso de transferência do veí culo regularizado em outra Unidade da Federação, não será exigido novo pagamento de imposto, respeitando-se o prazo de validade do recolhimento.
 
 **Art. 10** - Os proprietários ou possuido res de veículos automotores que, depois da época do recolhimento do imposto, transitarem sem o comprovante desse pagamento, ficarão sujeitos a multa igual ao valor correspondente a 10 (dez) Obriga ções Reajustaveis do Tesouro Nacional (ORTN) fixado para o mês em que se verificar a irregularidade, sem prejuízo da retenção do veí^ culo, se for o caso.
 

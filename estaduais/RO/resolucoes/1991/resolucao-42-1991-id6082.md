@@ -29,9 +29,9 @@ A ASSEMBL~IA LEGISLATIVA DO ESTADO DE RONDONIA, aprovou e eu promulgo a seguinte
 
 **Art. 2º** Os usuarlOS terão até 30 (trinta dia.s para a entrega do veículo à Divisão de Transporte, prazo neces sário para as providências legais ao cumprimento do estabeleci do no Art. 19 desta Resolução.
 
-**§ 19** - O não cumprimento do disposto no "caput" deste artigo implicará em providências para busca e apreensao do veículo.
+**§ 1º** - O não cumprimento do disposto no "caput" deste artigo implicará em providências para busca e apreensao do veículo.
 
-**§ 29** - O recebimento do veículo ficará a cargo da Comissão de Alienação de Bens que promoverá a sua avaliação mediante conferência com o termo de Responsabilidade.
+**§ 2º** - O recebimento do veículo ficará a cargo da Comissão de Alienação de Bens que promoverá a sua avaliação mediante conferência com o termo de Responsabilidade.
 
 **Art. 3º** - Esta Resolução entra em vigor na data de sua publicação.
 

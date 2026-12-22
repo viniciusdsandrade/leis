@@ -311,11 +311,11 @@ XI - manter sistemas de monitoramento da qualidade da água potável distribuíd
 
 **§ 1°** Somente, serão considerados investimentos, custos ou despesas com a prestação dos serviços, aqueles discriminados em instrumentos administrativos de regulação, ao qual será dada ampla publicidade, inclusive por meio do sítio mantido pelo ente regulador na rede mundial de computadores.
 
-**§ 20** Os prestadores de serviços de abastecimento de água e esgotamento sanitário são obrigados a manter serviço específico de atendimento às reclamações de usuários de fácil acesso, que funcione, no mínimo, durante o mesmo horário do seu expediente normal e com capacidade para dar provimento às reclamações com presteza e eficiência.
+**§ 2º** Os prestadores de serviços de abastecimento de água e esgotamento sanitário são obrigados a manter serviço específico de atendimento às reclamações de usuários de fácil acesso, que funcione, no mínimo, durante o mesmo horário do seu expediente normal e com capacidade para dar provimento às reclamações com presteza e eficiência.
 
 **§ 3** 0 Excetuados os caso previstos nas normas do titular, da entidade de regulação e de meio ambiente, toda edificação permanente urbana será conectada às redes públicas de abastecimento de água e de esgotamento sanitário disponíveis e sujeita ao pagamento das tarifas e de outros preços públicos decorrentes da conexão e do uso desses serviços.
 
-**§ 40** A instalação hidráulica predial ligada à rede pública de abastecimento de água não poderá ser também alimentada por outras fontes fornecedoras de águas.
+**§ 4º** A instalação hidráulica predial ligada à rede pública de abastecimento de água não poderá ser também alimentada por outras fontes fornecedoras de águas.
 
 Seçãoll Dos Direitos dos Prestadores
 
@@ -323,11 +323,11 @@ Seçãoll Dos Direitos dos Prestadores
 
 I - receber justa remuneração pelos serviços prestados; 11 - participar da elaboração da regulação.
 
-**§ 10** A remuneração dos prestadores de serviço, abrangendo as despesas de operação e manutenção, depreciação, amortização e remuneração de investimentos, dar-se-á por meio dos pagamentos efetuados pelos usuários a título de tarifas correspondentes aos serviços prestados ou colocados à sua disposição, ou de preços de serviços correlatos, obedecidos as condições fixadas nos instrumentos regulatórios.
+**§ 1º** A remuneração dos prestadores de serviço, abrangendo as despesas de operação e manutenção, depreciação, amortização e remuneração de investimentos, dar-se-á por meio dos pagamentos efetuados pelos usuários a título de tarifas correspondentes aos serviços prestados ou colocados à sua disposição, ou de preços de serviços correlatos, obedecidos as condições fixadas nos instrumentos regulatórios.
 
-**§ 20** Para fins de cálculo da justa remuneração, bem como para assegurá-la mantendo o equilíbrio-econômico fmanceiro do ajuste, quando necessária a revisão ou ajuste de tarifas, para majorá-las ou reduzi-las, os valores investidos pelo prestador do serviço, no cumprimento de suas obrigações legais e contratuais, constituirão créditos perante o Poder Concedente, titular dos serviços na forma e prazos previstos no contrato de programa.
+**§ 2º** Para fins de cálculo da justa remuneração, bem como para assegurá-la mantendo o equilíbrio-econômico fmanceiro do ajuste, quando necessária a revisão ou ajuste de tarifas, para majorá-las ou reduzi-las, os valores investidos pelo prestador do serviço, no cumprimento de suas obrigações legais e contratuais, constituirão créditos perante o Poder Concedente, titular dos serviços na forma e prazos previstos no contrato de programa.
 
-**§ 30** Os investimentos realizados, os valores amortizados, a depreciação e os respectivos saldos, somente serão reconhecidos se inscritos nos registros a cargo do ente regulador, após avaliação técnico-econômica específica, obedecido o que dispuser o instrumento administrativo de regulação.
+**§ 3º** Os investimentos realizados, os valores amortizados, a depreciação e os respectivos saldos, somente serão reconhecidos se inscritos nos registros a cargo do ente regulador, após avaliação técnico-econômica específica, obedecido o que dispuser o instrumento administrativo de regulação.
 
 **§ 4°** Os registros mencionados no § 3° deste artigo são públicos, devendo ser divulgados no sítio mantido pelo ente regulador na rede mundial de computadores. garantido o seu acesso a qualquer interessado.
 

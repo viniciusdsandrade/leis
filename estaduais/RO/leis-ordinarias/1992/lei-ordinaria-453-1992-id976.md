@@ -59,7 +59,7 @@ Parágrafo único^>-<Çaso não sejam observados os procedimentos, condições�
 
 ta Lei, a base de cálculo do imposto é o preço máximo, ou único, de venda a varejo, fixado pelo fabricante ou pela autoridade com petente, ou, na sua falta desse preço, o valor da operação pratica da pelo substituto, incluídos os valores correspondentes a fretes e carretos, seguros, impostos e outros encargos transferíveis ao varejista, acrescido de percentual de margem de lucro fixado pela legislação.
 
-**§ 19** - As mercadorias e respectivos percen tuais a que se refere este artigo serão determinados por ato do Poder Executivo.
+**§ 1º** - As mercadorias e respectivos percen tuais a que se refere este artigo serão determinados por ato do Poder Executivo.
 
 § 2Q - Em substituição ao critério de fixa ção de margem de lucro, a base de cálculo poderá ser determinada em ato normativo da autoridade administrativa com base nos preços correntes praticados pelos varejistas.
 
@@ -113,7 +113,7 @@ GOVERNO DO ESTADO DE RONDÔNIA Q5
 
 Art. 48-0 crédito tributário será atuali zado monetariamente, tendo como termo inicial a data em que o dé bito deveria ter sido pago e termo final a data do efetivo paga mento, com base na variação do referencial estabelecido pela União para a atualização de tributos federais.
 
-**§ 15** - As multas não proporcionais ao valor do imposto terão como termo inicial de atualização monetária a data de emissão do Auto de Infração.
+**§ 1º** - As multas não proporcionais ao valor do imposto terão como termo inicial de atualização monetária a data de emissão do Auto de Infração.
 
 § 2Q - Considera-se data do vencimento, pa ra cálculo da atualização monetária da multa proporcional, aquela do respectivo imposto.
 
@@ -227,13 +227,13 @@ XXV - romper, violar, danificar ou deslocar Ia cre colocado pelo fisco, para con
 
 II - 30% (trinta por cento) no caso de paga mento do crédito tributário do 319 dia da ciência do respectivo auto até o 309 dia contado da ciência da decisão de lã instância.
 
-**§ 19** - O disposto neste artigo não se / apljL
+**§ 1º** - O disposto neste artigo não se / apljL
 
 GOVERNADORIA 10.
 
 ca as penalidades dos incisos VI, XIII, XIV, XV, XVI, XIX eXXI do art. 81 e as previstas no art. 82.
 
-**§ 29** - As penalidades previstas no inciso I, do art. 81 serão reduzidas de acordo com o artigo 152.
+**§ 2º** - As penalidades previstas no inciso I, do art. 81 serão reduzidas de acordo com o artigo 152.
 
 **Art. 103** -
 

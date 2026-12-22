@@ -31,7 +31,7 @@ Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
 **Art. 1º** Fica transformada a atual Secretaria Especial de Estado da Representação Institucional - SERl na Secretaria de Estado do Desenvolvimento e da Articulação Municipal- SEDAM,
 
-**§ 10** A Secretaria de Estado do Desenvolvimento e da Articulação Municipal tem sede e foro na Capital do Estado da Paraíba,
+**§ 1º** A Secretaria de Estado do Desenvolvimento e da Articulação Municipal tem sede e foro na Capital do Estado da Paraíba,
 
 **§ 2** 0 Ficam transformados os cargos especificados, na forma do Anexo I desta Lei, sem que haja qualquer alteração na despesa com pessoal.
 

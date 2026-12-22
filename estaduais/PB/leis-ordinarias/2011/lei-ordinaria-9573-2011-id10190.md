@@ -25,9 +25,9 @@ o PRESIDENTE DA ASSEMBLÉIA LEGISLATIVA DO ESTADO DA PARAÍBA Faz saber que a As
 
 **Art. 2º** O Poder Executivo, através de suas secretarias e órgãos, destacará nas peças publicitárias, placas, fachadas, oficios e documentos pertinentes, o nome do empreendimento denominado por sua respectiva Lei Estadual.
 
-**§ 10** Os prédios e obras públicas já inauguradas e ou em funcionamento, deverão seguir o contido no caput do art. 10, no prazo máximo de 180 (cento e oitenta) dias.
+**§ 1º** Os prédios e obras públicas já inauguradas e ou em funcionamento, deverão seguir o contido no caput do art. 10, no prazo máximo de 180 (cento e oitenta) dias.
 
-**§ 20** As obras que porventura sejam inauguradas e ou concluídas após a aprovação desta Lei, deverão seguir o contido no caput do art. 10.
+**§ 2º** As obras que porventura sejam inauguradas e ou concluídas após a aprovação desta Lei, deverão seguir o contido no caput do art. 10.
 
 **Art. 3º** Esta Lei entra em vigor na data de sua publicação.
 

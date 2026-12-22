@@ -81,7 +81,7 @@ II - Reformado - quando dispensado definitivamente de prestação de serviço na
 
 -2-
 
-**Art. 79** - A condição jurídica dos policiais-militares é definida pelos dispositivos da Constituição que lhes forem aplicáveis, por éste Estatu to, pelas leis e pelos regulamentos que lhes outorguem direito, prerrogativas e lhes impõem deveres e obrigações.
+**Art. 7º** - A condição jurídica dos policiais-militares é definida pelos dispositivos da Constituição que lhes forem aplicáveis, por éste Estatu to, pelas leis e pelos regulamentos que lhes outorguem direito, prerrogativas e lhes impõem deveres e obrigações.
 
 **Parágrafo único** - Estenden-se às praças especiais as disposições dêste artigo.'
 
@@ -89,7 +89,7 @@ II - Reformado - quando dispensado definitivamente de prestação de serviço na
 
 **Art. 80** - Carreira Policial-Militar é a profissão caracterizada por a tividade continuada e inteiranente devotada às finalidades precípuas da PM.
 
-**§ 18** - A Carreira Policial-Militar é privativa do militar da ativa. I nicia-se com o ingresso na PM e obedece is diversas sequências de graus hi- erarquicos.
+**§ 1º** - A Carreira Policial-Militar é privativa do militar da ativa. I nicia-se com o ingresso na PM e obedece is diversas sequências de graus hi- erarquicos.
 
 **§ 2º** - A carreira de oficial da P.P1 é privativa dos brasileiros natos.
 
@@ -97,9 +97,9 @@ II - Reformado - quando dispensado definitivamente de prestação de serviço na
 
 **Art. 98** - O ingresso na PMP1 é acessível a todos os brasileiros, sem distinção de raça ou de crença religiosa, mediante incorporação, inclusão , matrícula ou nomeação e observadas as condições prescritas em lei e nos regulamentos da PMP1.
 
-**§ 10** - quando houver conveniência para o serviço da PIPi, o brasileiro possuidor de reconhecida competência técnico-profissional ou de notória cultura, poderá, mediante sua aquiescência, ser incluído nos quadros da PiPi, quer seja en caráter provisório ou definitivo.
+**§ 1º** - quando houver conveniência para o serviço da PIPi, o brasileiro possuidor de reconhecida competência técnico-profissional ou de notória cultura, poderá, mediante sua aquiescência, ser incluído nos quadros da PiPi, quer seja en caráter provisório ou definitivo.
 
-**§ 20** - A inclusão a que se refere o parágrafo anterior será feita no grau hierárquico compatível com as atividades civis exercidas pelo incluído, com as responsabilidades que lhe serão atribuídas e na condição de asseme - lhado a êsse mesmo grau hierárquico.
+**§ 2º** - A inclusão a que se refere o parágrafo anterior será feita no grau hierárquico compatível com as atividades civis exercidas pelo incluído, com as responsabilidades que lhe serão atribuídas e na condição de asseme - lhado a êsse mesmo grau hierárquico.
 
 **Art. 10** - Para a admissão nos estabelecinentos de ensino de formação de oficiais e de graduados, além das condições relativas à nacionalidade, idade, aptidão intelectual, capacidade física e idoneidade moral, é necessário que o candidato não professe doutrinas nocivas às instituições sociais e políticas, vigentes no País, nen exorça atividades prejudiciais ou perigo sas à segurança nacional.
 
@@ -115,7 +115,7 @@ II - Reformado - quando dispensado definitivamente de prestação de serviço na
 
 **Art. 80** - Carreira Policial-Militar é a profissão caracterizada por a tividade continuada e inteiranente devotada às finalidades precípuas da PM.
 
-**§ 18** - A Carreira Policial-Militar é privativa do militar da ativa. I nicia-se com o ingresso na PM e obedece is diversas sequências de graus hi- erarquicos.
+**§ 1º** - A Carreira Policial-Militar é privativa do militar da ativa. I nicia-se com o ingresso na PM e obedece is diversas sequências de graus hi- erarquicos.
 
 **§ 2º** - A carreira de oficial da P.P1 é privativa dos brasileiros natos.
 
@@ -123,9 +123,9 @@ II - Reformado - quando dispensado definitivamente de prestação de serviço na
 
 **Art. 98** - O ingresso na PMP1 é acessível a todos os brasileiros, sem distinção de raça ou de crença religiosa, mediante incorporação, inclusão , matrícula ou nomeação e observadas as condições prescritas em lei e nos regulamentos da PMP1.
 
-**§ 10** - quando houver conveniência para o serviço da PIPi, o brasileiro possuidor de reconhecida competência técnico-profissional ou de notória cultura, poderá, mediante sua aquiescência, ser incluído nos quadros da PiPi, quer seja en caráter provisório ou definitivo.
+**§ 1º** - quando houver conveniência para o serviço da PIPi, o brasileiro possuidor de reconhecida competência técnico-profissional ou de notória cultura, poderá, mediante sua aquiescência, ser incluído nos quadros da PiPi, quer seja en caráter provisório ou definitivo.
 
-**§ 20** - A inclusão a que se refere o parágrafo anterior será feita no grau hierárquico compatível com as atividades civis exercidas pelo incluído, com as responsabilidades que lhe serão atribuídas e na condição de asseme - lhado a êsse mesmo grau hierárquico.
+**§ 2º** - A inclusão a que se refere o parágrafo anterior será feita no grau hierárquico compatível com as atividades civis exercidas pelo incluído, com as responsabilidades que lhe serão atribuídas e na condição de asseme - lhado a êsse mesmo grau hierárquico.
 
 **Art. 10** - Para a admissão nos estabelecinentos de ensino de formação de oficiais e de graduados, além das condições relativas à nacionalidade, idade, aptidão intelectual, capacidade física e idoneidade moral, é necessário que o candidato não professe doutrinas nocivas às instituições sociais e políticas, vigentes no País, nen exorça atividades prejudiciais ou perigo sas à segurança nacional.
 
@@ -141,7 +141,7 @@ II - Reformado - quando dispensado definitivamente de prestação de serviço na
 
 Art. 8e - Carreira Policial-Militar é a profissão caracterizada por a tividade continuada e inteiramente devotada às finalidades precípuas da PM.
 
-**§ 10** - A Carreira Policial-Militar é privativa do militar da ativa. I nicia-se com o ingresso na PM e obedece às diversas sequências de graus hierárquicos.
+**§ 1º** - A Carreira Policial-Militar é privativa do militar da ativa. I nicia-se com o ingresso na PM e obedece às diversas sequências de graus hierárquicos.
 
 **§ 2º** - A carreira de oficial da P.P1 é privativa dos brasileiros natos.
 
@@ -149,9 +149,9 @@ Art. 8e - Carreira Policial-Militar é a profissão caracterizada por a tividade
 
 **Art. 9º** - O ingresso na PMP1 é acessível a todos os brasileiros, sen distinção de raça ou de crença religiosa, mediante incorporação, inclusão , matrícula ou nomeação e observadas as condições prescritas em lei e nos regulamentos da PMP1.
 
-**§ 10** - quando houver conveniência para o serviço da PuPi, o brasileiro possuidor de reconhecida competência técnico-profissional ou de notória cultura, poderá, mediante sua aquiescência, ser incluído nos quadros da PiPi, quer seja en caráter provisório ou definitivo.
+**§ 1º** - quando houver conveniência para o serviço da PuPi, o brasileiro possuidor de reconhecida competência técnico-profissional ou de notória cultura, poderá, mediante sua aquiescência, ser incluído nos quadros da PiPi, quer seja en caráter provisório ou definitivo.
 
-**§ 20** - A inclusão a que se refere o parágrafo anterior será feita no grau hierárquico compatível con as atividades civis exercidas pelo incluído, com as responsabilidades que lhe serão atribuídas e na condição de asseme - lhado a êsse mesmo grau hierárquico.
+**§ 2º** - A inclusão a que se refere o parágrafo anterior será feita no grau hierárquico compatível con as atividades civis exercidas pelo incluído, com as responsabilidades que lhe serão atribuídas e na condição de asseme - lhado a êsse mesmo grau hierárquico.
 
 **Art. 10** - Para a admissão nos estabelecimentos de ensino de formação de oficiais e de graduados, alén das condições relativas à nacionalidade, idade, aptidão intelectual, capacidade física e idoneidade moral, é necessario que o candidato não professe doutrinas nocivas as instituicões sociais e políticas, vigentes no País, nem exorça atividades prejudiciais ou perigo sas à segurança nacional.
 
@@ -161,47 +161,47 @@ CAPITULO II Da Hierarquia Policial-Militar
 
 **Art. 12** - A hierarquia e a disciplina são a base institucional da ' PMP1. A autoridade e a responsabilidade crescem con o grau hierárquico.
 
-**§ 10** - A hierarquia militar é a ordenação da autoridade, en níveis di ferentes, dentro da estrutura da P.Pi.
+**§ 1º** - A hierarquia militar é a ordenação da autoridade, en níveis di ferentes, dentro da estrutura da P.Pi.
 
-**§ 20** - A disciplina e o respeito é hierarquia devem ser mantidos em tôdas as circunstâncias da vida, entre nilitares da ativa ou da iserva, re- forado ou asilado.
+**§ 2º** - A disciplina e o respeito é hierarquia devem ser mantidos em tôdas as circunstâncias da vida, entre nilitares da ativa ou da iserva, re- forado ou asilado.
 
 **§ 3º** - Disciplina é a rigorosa observância e o acatamento integral ¡ das leis, regulamentos, normas e disposições que fundanentam o organismo policial-militar e coordenan seu funcionamento regular e harmônico, traduzind do-se pelo perfeito cumprinento do dever por parte de todos e de cada um ' dos componentes désse organismo.
 
 **Art. 13** - A escala hierárquica na PMP1 é fixada nos parágrafos e quadro seguintes:
 
-**§ 10** - Pôsto é o grau hierárquico do oficial, conferido por ato do Go vernador do Estado e confirmado en Carta-Patente. Graduação é o grau hierár quico da praça, conferido pela autoridade policial-militar competente.
+**§ 1º** - Pôsto é o grau hierárquico do oficial, conferido por ato do Go vernador do Estado e confirmado en Carta-Patente. Graduação é o grau hierár quico da praça, conferido pela autoridade policial-militar competente.
 
-**§ 20** - A antiguidade em cada pôsto ou graduação é contada a partir da
+**§ 2º** - A antiguidade em cada pôsto ou graduação é contada a partir da
 
 CAPITULO II Da Hierarquia Policial-Militar
 
 **Art. 12** - A hierarquia e a disciplina são a base institucional da ' PMP1. A autoridade e a responsabilidade crescem con o grau hierárquico.
 
-**§ 10** - A hierarquia militar é a ordenação da autoridade, en níveis di ferentes, dentro da estrutura da P.Pi.
+**§ 1º** - A hierarquia militar é a ordenação da autoridade, en níveis di ferentes, dentro da estrutura da P.Pi.
 
-**§ 20** - A disciplina e o respeito é hierarquia devem ser mantidos em tôdas as circunstâncias da vida, entre nilitares da ativa ou da iserva, re- forado ou asilado.
+**§ 2º** - A disciplina e o respeito é hierarquia devem ser mantidos em tôdas as circunstâncias da vida, entre nilitares da ativa ou da iserva, re- forado ou asilado.
 
 **§ 3º** - Disciplina é a rigorosa observância e o acatamento integral ¡ das leis, regulamentos, normas e disposições que fundanentam o organismo policial-militar e coordenan seu funcionamento regular e harmônico, traduzind do-se pelo perfeito cumprinento do dever por parte de todos e de cada um ' dos componentes désse organismo.
 
 **Art. 13** - A escala hierárquica na PMP1 é fixada nos parágrafos e quadro seguintes:
 
-**§ 10** - Pôsto é o grau hierárquico do oficial, conferido por ato do Go vernador do Estado e confirmado en Carta-Patente. Graduação é o grau hierár quico da praça, conferido pela autoridade policial-militar competente.
+**§ 1º** - Pôsto é o grau hierárquico do oficial, conferido por ato do Go vernador do Estado e confirmado en Carta-Patente. Graduação é o grau hierár quico da praça, conferido pela autoridade policial-militar competente.
 
-**§ 20** - A antiguidade em cada pôsto ou graduação é contada a partir da
+**§ 2º** - A antiguidade em cada pôsto ou graduação é contada a partir da
 
 #### CAPÍTULO II Da Hierarquia Policial-Militar
 
 **Art. 12** - A hierarquia e a disciplina são a base institucional da PMP1. A autoridade e a responsabilidade crescem con o grau hierárquico.
 
-**§ 10** - ¾ hierarquia militar é a ordenação da autoridade, en níveis di ferentes, dentro da estrutura da PIPi.
+**§ 1º** - ¾ hierarquia militar é a ordenação da autoridade, en níveis di ferentes, dentro da estrutura da PIPi.
 
-**§ 20** - A disciplina e o respeito à hierarquia devem ser mantidos em tôdas as circunstâncias da vida, entre militares da ativa ou da rserva, reformado ou asilado.
+**§ 2º** - A disciplina e o respeito à hierarquia devem ser mantidos em tôdas as circunstâncias da vida, entre militares da ativa ou da rserva, reformado ou asilado.
 
-**§ 30** - Disciplina é a rigorosa observância e o acatamento integral ' das leis, regulamentos, normas e disposições que fundanentam o organismo policial-militar e coordenam seu funcionamento regular e harmônico, traduzine do-se pelo perfeito cumprinento do dever por parte de todos e de cada um ' dos componentes dêsse organismo.
+**§ 3º** - Disciplina é a rigorosa observância e o acatamento integral ' das leis, regulamentos, normas e disposições que fundanentam o organismo policial-militar e coordenam seu funcionamento regular e harmônico, traduzine do-se pelo perfeito cumprinento do dever por parte de todos e de cada um ' dos componentes dêsse organismo.
 
 **Art. 13** - A escala hierárquica na PiP1 é fixada nos parágrafos e quadro seguintes:
 
-**§ 10** - Pôsto é o grau hierarquico do oficial, conferido por ato do Go vernador do Estado e confirmado en Carta-Patente. Graduação é o grau hierár quico da praça, conferido pela autoridade policial-militar competente.
+**§ 1º** - Pôsto é o grau hierarquico do oficial, conferido por ato do Go vernador do Estado e confirmado en Carta-Patente. Graduação é o grau hierár quico da praça, conferido pela autoridade policial-militar competente.
 
 **§ 29** - A antiguidade em cada pôsto ou graduação é contada a partir da
 
@@ -245,7 +245,7 @@ b) nos demais casos, pela antiguidade nos postos ou graduação an terior; se, a
 
 § 4e - Em igualdade de pôsto ou graduação, os policiais-militares da ativa têm precedência sobre os da inatividade.
 
-**§ 50** - Será regulada em lei especial a antiguidade do policial-mil1 - tar da reserva, quando, transitòriamente, no serviço ativo.
+**§ 5º** - Será regulada em lei especial a antiguidade do policial-mil1 - tar da reserva, quando, transitòriamente, no serviço ativo.
 
 **Art. 14** - A precedência entre os policiais-militares do mesmo grau hi erárquico é assegurada pela antiguidade relativa, salvo nos casos de precedência funcional estebelecidos em lei ou regulamento.
 
@@ -289,9 +289,9 @@ f) Cabos e soldados.
 
 **Art. 22** - O exercício de atividade específica da profissão na PiP1, ca racteriza a função policial-militar.
 
-**§ 10** - As funções exercidas pelos policiais-militares da ativa, sãi ' definidas nas leis e regulamentos especiais.
+**§ 1º** - As funções exercidas pelos policiais-militares da ativa, sãi ' definidas nas leis e regulamentos especiais.
 
-**§ 20** - Os integrantes da reserva remunerada ou não, quando em serviço ativo transitório, exercem funções correspondentes aos da ativa.
+**§ 2º** - Os integrantes da reserva remunerada ou não, quando em serviço ativo transitório, exercem funções correspondentes aos da ativa.
 
 **Art. 23** - Dentro da função policial-militar, o oficial poderá exercer cargo, comissão ou encargos compatíveis com o seu pôsto, e a praça, atri - buições para cada graduação.
 
@@ -301,7 +301,7 @@ f) Cabos e soldados.
 
 **Art. 25** - O oficial ou graduado que se revelar incompatível com a fun ção que exerce, será dela afastado.
 
-**§ 10** - O afastamento da função acarreta, além de outras providências legais:
+**§ 1º** - O afastamento da função acarreta, além de outras providências legais:
 
 a) privação do exercício dessa, ou de qualquer outra correspon - dente ao pôsto ou graduação;
 
@@ -323,9 +323,9 @@ b) fora da Capital, os Comandantes de Batalhão, que deverão submeter o ato ao 
 
 **Art. 22** - O exercício de atividade específica da profissão na PiP1, ca racteriza a função policial-militar.
 
-**§ 10** - As funções exercidas pelos policiais-militares da ativa, sãi ' definidas nas leis e regulamentos especiais.
+**§ 1º** - As funções exercidas pelos policiais-militares da ativa, sãi ' definidas nas leis e regulamentos especiais.
 
-**§ 20** - Os integrantes da reserva remunerada ou não, quando em serviço ativo transitório, exercem funções correspondentes aos da ativa.
+**§ 2º** - Os integrantes da reserva remunerada ou não, quando em serviço ativo transitório, exercem funções correspondentes aos da ativa.
 
 **Art. 23** - Dentro da função policial-militar, o oficial poderá exercer cargo, comissão ou encargos compatíveis com o seu pôsto, e a praça, atri - buições para cada graduação.
 
@@ -335,7 +335,7 @@ b) fora da Capital, os Comandantes de Batalhão, que deverão submeter o ato ao 
 
 **Art. 25** - O oficial ou graduado que se revelar incompatível com a fun ção que exerce, será dela afastado.
 
-**§ 10** - O afastamento da função acarreta, além de outras providências legais:
+**§ 1º** - O afastamento da função acarreta, além de outras providências legais:
 
 a) privação do exercício dessa, ou de qualquer outra correspon - dente ao pôsto ou graduação;
 
@@ -357,9 +357,9 @@ b) fora da Capital, os Comandantes de Batalhão, que deverão submeter o ato ao 
 
 **Art. 22** - O exercício de atividade específica da profissão na PiP1, ca racteriza a função policial-militar.
 
-**§ 10** - As funções exercidas pelos policiais-militares da ativa, sãi ' definidas nas leis e regulamentos especiais.
+**§ 1º** - As funções exercidas pelos policiais-militares da ativa, sãi ' definidas nas leis e regulamentos especiais.
 
-**§ 20** - Os integrantes da reserva remunerada ou não, quando em serviço ativo transitório, exercem funções correspondentes aos da ativa.
+**§ 2º** - Os integrantes da reserva remunerada ou não, quando em serviço ativo transitório, exercem funções correspondentes aos da ativa.
 
 **Art. 23** - Dentro da função policial-militar, o oficial poderá exercer cargo, comissão ou encargos compatíveis com o seu pôsto, e a praça, atri - buições para cada graduação.
 
@@ -369,7 +369,7 @@ b) fora da Capital, os Comandantes de Batalhão, que deverão submeter o ato ao 
 
 **Art. 25** - O oficial ou graduado que se revelar incompatível com a fun ção que exerce, será dela afastado.
 
-**§ 10** - O afastamento da função acarreta, além de outras providências legais:
+**§ 1º** - O afastamento da função acarreta, além de outras providências legais:
 
 a) privação do exercício dessa, ou de qualquer outra correspon - dente ao pôsto ou graduação;
 
@@ -579,7 +579,7 @@ s) zelar pelo bom nome das Fôrças Arnadas e das Fôrças Auxiliares e de cada 
 
 **Art. 36** - Ao policial-militar da ativa, ressalvado o disposto nos pa rágrafos 20 e 30 dêste artigo, é vedado exercer atividades remuneradas en organizações ou emprêsas privadas de qualquer natureza.
 
-**§ 19** - Os policiais-militares da reserva, quando no serviço ativo ' transitório, fican proibidos de tratar nos corpos, repartições públicas civis ou militares, e em qualquer estabelecimento militar, de interêsses da indústria ou comércio, a que estiverem associados.
+**§ 1º** - Os policiais-militares da reserva, quando no serviço ativo ' transitório, fican proibidos de tratar nos corpos, repartições públicas civis ou militares, e em qualquer estabelecimento militar, de interêsses da indústria ou comércio, a que estiverem associados.
 
 **§ 2º** - Os policiais-militares da ativa podem exercer, diretamente, a gestão de seus bens, desde que não infrinjam o disposto no presente atti- go• § 7ª - Aos policiais-militares cujo ingresso na PMPi se faz jus apos formação técnico-profissional externa, mediante concurso, no intuito de desenvolver a prática profissional, é permitido o exercício em caráter ' particular de atividades técnico-profissionais remuneradas, no meio civil, desde que não haja prejuizo para o serviço.
 
@@ -595,7 +595,7 @@ s) zelar pelo bom nome das Fôrças Arnadas e das Fôrças Auxiliares e de cada 
 
 **Art. 41** - Os subtenentes e os sargentos são auxiliares dos oficiais em tôdas as atividades profissionais, particularmente no que se refere à instrução, ao adestramento, à disciplina e à administração.
 
-**§ 10** - Incumbe-lhes assegurar, pelas praças que lhes estiverem diretamente subordinadas a observância minuciosa e ininterrupta das ordens, das regras do serviço e das normas operativas, mantendo a coesão e o moral das mesmas em tôdas as circunstâncias.
+**§ 1º** - Incumbe-lhes assegurar, pelas praças que lhes estiverem diretamente subordinadas a observância minuciosa e ininterrupta das ordens, das regras do serviço e das normas operativas, mantendo a coesão e o moral das mesmas em tôdas as circunstâncias.
 
 **§ 2º** - No comando de elenentos de tropa ou no cumprimento dos seus en cargos de serviços, de instrução e de adestramento, devem impor-se pela lealdade, pelo exemplo e pela capacidade profissional e técnica.
 
@@ -613,7 +613,7 @@ s) zelar pelo bom nome das Fôrças Arnadas e das Fôrças Auxiliares e de cada 
 
 **Art. 41** - Os subtenentes e os sargentos são auxiliares dos oficiais em tôdas as atividades profissionais, particularmente no que se refere à instrução, ao adestramento, à disciplina e à administração.
 
-**§ 10** - Incumbe-lhes assegurar, pelas praças que lhes estiverem diretamente subordinadas a observância minuciosa e ininterrupta das ordens, das regras do serviço e das normas operativas, mantendo a coesão e o moral das mesmas em tôdas as circunstâncias.
+**§ 1º** - Incumbe-lhes assegurar, pelas praças que lhes estiverem diretamente subordinadas a observância minuciosa e ininterrupta das ordens, das regras do serviço e das normas operativas, mantendo a coesão e o moral das mesmas em tôdas as circunstâncias.
 
 **§ 2º** - No comando de elenentos de tropa ou no cumprimento dos seus en cargos de serviços, de instrução e de adestramento, devem impor-se pela lealdade, pelo exemplo e pela capacidade profissional e técnica.
 
@@ -631,9 +631,9 @@ CAPITULO IV Do Comando e de Subordinação
 
 **Art. 41** - Os subtenentes e os sargentos são auxiliares dos oficiais em tôdas as atividades profissionais, particularmente no que se refere à instrução, ao adestranento, à disciplina e à administração.
 
-**§ 12** - Incumbe-lhes asségurar, pelas praças que lhes estiverem diretamente subordinadas a observância minuciosa e ininterrupta das ordens, das regras do serviço e das normas operativas, mantendo a coesão e o moral das mesmas em tôdas as circunstâncias.
+**§ 1º** - Incumbe-lhes asségurar, pelas praças que lhes estiverem diretamente subordinadas a observância minuciosa e ininterrupta das ordens, das regras do serviço e das normas operativas, mantendo a coesão e o moral das mesmas em tôdas as circunstâncias.
 
-**§ 20** - No comando de elenentos de tropa ou no cumprimento dos seus en cargos de serviços, de instrução e de adestramento, devem impor-se pela lealdade, pelo exemplo e pela capacidade profissional e técnica.
+**§ 2º** - No comando de elenentos de tropa ou no cumprimento dos seus en cargos de serviços, de instrução e de adestramento, devem impor-se pela lealdade, pelo exemplo e pela capacidade profissional e técnica.
 
 **Art. 42** - Os cabos e os soldados são essencialmente os elementos de execução.
 
@@ -659,9 +659,9 @@ CAPITULO IV Do Comando e de Subordinação
 
 **Art. 47** - Os regulamentos disciplinares adotados ou da PMPi especificarão e classificarão as contravenções ou transgressões e estabelecerão ' as normas relativas à amplitude e aplicação das penas disciplinares, à / classificação do comportamento policial-militar, à interposição de recursos às penas disciplinares, à reabilitação da praça expulsa e à concessão de récompensa.
 
-**§ 10** - A pena disciplinar de impedimento, detenção ou prisão não pode ultrapassar trinta (30) anos.
+**§ 1º** - A pena disciplinar de impedimento, detenção ou prisão não pode ultrapassar trinta (30) anos.
 
-**§ 20** - à praça especial, aplican-se, também, as disposições discipli neres previstas no regulamento do estabelecimento de ensino militar onde estiver matriculado.
+**§ 2º** - à praça especial, aplican-se, também, as disposições discipli neres previstas no regulamento do estabelecimento de ensino militar onde estiver matriculado.
 
 -6-
 
@@ -683,9 +683,9 @@ CAPITULO IV Do Comando e de Subordinação
 
 **Art. 47** - Os regulamentos disciplinares adotados ou da PMPi especificarão e classificarão as contravenções ou transgressões e estabelecerão ' as normas relativas à amplitude e aplicação das penas disciplinares, à / classificação do comportamento policial-militar, à interposição de recursos às penas disciplinares, à reabilitação da praça expulsa e à concessão de récompensa.
 
-**§ 10** - A pena disciplinar de impedimento, detenção ou prisão não pode ultrapassar trinta (30) anos.
+**§ 1º** - A pena disciplinar de impedimento, detenção ou prisão não pode ultrapassar trinta (30) anos.
 
-**§ 20** - à praça especial, aplican-se, também, as disposições discipli neres previstas no regulamento do estabelecimento de ensino militar onde estiver matriculado.
+**§ 2º** - à praça especial, aplican-se, também, as disposições discipli neres previstas no regulamento do estabelecimento de ensino militar onde estiver matriculado.
 
 - 6-
 
@@ -707,9 +707,9 @@ CAPITULO IV Do Comando e de Subordinação
 
 **Art. 47** - Os regulamentos disciplinares adotados ou da PMPi especificarão e classificarão as contravenções ou transgressões e estabelecerão ' as normas relativas à amplitude e aplicação das penas disciplinares, à / classificação do comportamento policial-militar, è interposição de recursos às penas disciplinares, à reabilitação da praça expulsa e à concessão de récompensa.
 
-**§ 12** - A pena disciplinar de impedimento, detenção ou prisão não pode ultrapassar trinta (30) anos.
+**§ 1º** - A pena disciplinar de impedimento, detenção ou prisão não pode ultrapassar trinta (30) anos.
 
-**§ 20** - à praça especial, aplican-se, tambén, as disposições discipli nures previstas no regulamento do estabelecimento de ensino militar onde estiver matriculado.
+**§ 2º** - à praça especial, aplican-se, tambén, as disposições discipli nures previstas no regulamento do estabelecimento de ensino militar onde estiver matriculado.
 
 ##### Seção III Da Incapacidade Moral e Profissional
 
@@ -879,13 +879,13 @@ p) percepção do salário-família.
 
 **Art. 54** - Os vencimentos e proventos e outros direitos são estabeleci dos em lei específica.
 
-**§ 10** - Vencimentos são o quantitativo mensal em dinheiro devião ao pe licial-militar na ativa e compreende:
+**§ 1º** - Vencimentos são o quantitativo mensal em dinheiro devião ao pe licial-militar na ativa e compreende:
 
 a) sôldo;
 
 b) gratificações.
 
-**§ 29** - Proventos são o quantitativo em dinheiro que o policial-mili -
+**§ 2º** - Proventos são o quantitativo em dinheiro que o policial-mili -
 
 n) assistência social e nédico-hospitalar para si e seus de - pendentes, nas condições estabelecidas pelo Poder Executivo;
 
@@ -899,13 +899,13 @@ p) percepção do salário-família.
 
 **Art. 54** - Os vencimentos e proventos e outros direitos são estabeleci dos em lei específica.
 
-**§ 10** - Vencimentos são o quantitativo mensal em dinheiro devião ao pe licial-militar na ativa e compreende:
+**§ 1º** - Vencimentos são o quantitativo mensal em dinheiro devião ao pe licial-militar na ativa e compreende:
 
 a) sôldo;
 
 b) gratificações.
 
-**§ 29** - Proventos são o quantitativo em dinheiro que o policial-mili -
+**§ 2º** - Proventos são o quantitativo em dinheiro que o policial-mili -
 
 n) assistência social e médico-hospitalar para si e seus de - pendentes, nas condições estabelecidas pelo Poder Executivo;
 
@@ -951,7 +951,7 @@ Seção III Da Promoção • Art. 57 - O acesso na hierarquia militar é gradua
 
 **Art. 59** - As recompensas constituen reconhecimento dos bons serviços prestados pelos policiais-militares.
 
-**§ 10** - São recompensas militares:
+**§ 1º** - São recompensas militares:
 
 a) prêmios de Honra ao Mérito;
 
@@ -973,7 +973,7 @@ a) sôldo ou cotas de sôldo;
 
 b) gratificação e idenização incorporáveis.
 
-**§ 30** - A remuneração é devida na conformidade de bases e direitos estabelecidos em lei específica.
+**§ 3º** - A remuneração é devida na conformidade de bases e direitos estabelecidos em lei específica.
 
 **Art. 55** - O sôldo é irredutível, não está sujeito a penhora, seques - tro ou arresto, senão nos casos especìficamente previstos em lei.
 
@@ -991,7 +991,7 @@ Seção III Da Promoção • Art. 57 - O acesso na hierarquia militar é gradua
 
 **Art. 59** - As recompensas constituen reconhecimento dos bons serviços prestados pelos policiais-militares.
 
-**§ 10** - São recompensas militares:
+**§ 1º** - São recompensas militares:
 
 a) prêmios de Honra ao Mérito;
 
@@ -1013,7 +1013,7 @@ a) sôldo ou cotas de sôldo;
 
 b) gratificação e idenização incorporáveis.
 
-**§ 30** - A remuneração é devida na conformidade de bases e direitos estabelecidos em lei específica.
+**§ 3º** - A remuneração é devida na conformidade de bases e direitos estabelecidos em lei específica.
 
 **Art. 55** - O sôldo é irredutível, não está sujeito a penhora, seques - tro ou arresto, senão nos casos especìficamente previstos em lei.
 
@@ -1031,7 +1031,7 @@ Seção III Da Promoção • Art. 57 - O acesso na hierarquia militar é gradua
 
 **Art. 59** - As recompensas constituen reconhecimento dos bons serviços prestados pelos policiais-militares.
 
-**§ 10** - São recompensas militares:
+**§ 1º** - São recompensas militares:
 
 a) prêmios de Honra ao Mérito;
 
@@ -1111,9 +1111,9 @@ f) trânsito.
 
 **Art. 62** - As férias são dispensas totais do serviço concedidas anualmente aos policiais-militares, de nodo obrigatório e de acôrdo com as pres crições regulamentares.
 
-**§ 10** - As punicções decorrentes de transgressões disciplinares não in pedem d gôzo de férias.
+**§ 1º** - As punicções decorrentes de transgressões disciplinares não in pedem d gôzo de férias.
 
-**§ 20** - Somente em caso de interésse da segurança nacional ou de manut tenção da ordem, os policiais-militares deixarão de gozar o período de férias a que tiveren direito, podendo, neste caso, ocorrer a acumulação de dois períodos .
+**§ 2º** - Somente em caso de interésse da segurança nacional ou de manut tenção da ordem, os policiais-militares deixarão de gozar o período de férias a que tiveren direito, podendo, neste caso, ocorrer a acumulação de dois períodos .
 
 § 3ª - As férias escolares são fixadas pelos regulanentos dos diferen tes estabelecimentos de ensino• Seçao VI Das Licenças
 
@@ -1129,15 +1129,15 @@ b) interêsse particular.
 
 **Art. 64** - A licença especial, prevista na alínea d, do § 12, do art. 59, déste Estatuto, tem a duração de seis meses para cada decênio de efeti vo serviço prestado pelo policial-militar, com os vencimentos previstos na forma da legislação vigente.
 
-**§ 10** - A licença especial não invalida nem é prejudicada por qualquer outra licença conse uente de moléstia, ou ferimento em campanha, guerra ou atos de serviço. O período da licença especial não interrompe a contagem ' de tempo de efetivo serviço, e os períodos gozados pelo policial-militar ¡ são computados pelo dôbro, desde o início da praça, para fins exclusivos d inatividade.
+**§ 1º** - A licença especial não invalida nem é prejudicada por qualquer outra licença conse uente de moléstia, ou ferimento em campanha, guerra ou atos de serviço. O período da licença especial não interrompe a contagem ' de tempo de efetivo serviço, e os períodos gozados pelo policial-militar ¡ são computados pelo dôbro, desde o início da praça, para fins exclusivos d inatividade.
 
 § 2ª - A licença especial concedida ao policial-militar poderá ser in terrompida:
 
 **Art. 62** - As férias são dispensas totais do serviço eoncedidas anualmente aos policiais-militares, de nodo obrigatório e de acôrdo com as pres crições regulamentares.
 
-**§ 10** - As punicções decorrentes de transgressões disciplinares não in pedem d gôzo de férias.
+**§ 1º** - As punicções decorrentes de transgressões disciplinares não in pedem d gôzo de férias.
 
-**§ 20** - sòmente em caso de interêsse da segurança nacional ou de manut tenção da ordem, os policiais-militares deixarão de gozar o período de férias a que tiverem direito, podendo, neste caso, ocorrer a acumulação de dois períodod .
+**§ 2º** - sòmente em caso de interêsse da segurança nacional ou de manut tenção da ordem, os policiais-militares deixarão de gozar o período de férias a que tiverem direito, podendo, neste caso, ocorrer a acumulação de dois períodod .
 
 **§ 3º** - As férias escolares são fixadas pelos regulamentos dos diferen tes estabelecimentos de ensino.
 
@@ -1155,9 +1155,9 @@ b) interêsse particular.
 
 **Art. 64** - A licença especial, prevista na alínea d, do § 12, do art. 59, dêste Estatuto, tem a duração de seis meses para cada decênio de efeti vo serviço prestado pelo policial-militar, com os vencimentos previstos na forma da legislação vigente.
 
-**§ 10** - A licença especial não invalida nem é prejudicada por qualquer outra licença conse uente de moléstia, ou ferimento em caapanha, guerra ou atos de serviço. O período da licença especial não interrompe a contagem ' de tempo de efetivo serviço, e os períodos gozados pelo policial-militar ¡ são computados pelo dôbro, desde o início da praça, para fins exclusivos de inatividade.
+**§ 1º** - A licença especial não invalida nem é prejudicada por qualquer outra licença conse uente de moléstia, ou ferimento em caapanha, guerra ou atos de serviço. O período da licença especial não interrompe a contagem ' de tempo de efetivo serviço, e os períodos gozados pelo policial-militar ¡ são computados pelo dôbro, desde o início da praça, para fins exclusivos de inatividade.
 
-**§ 28** - A licença especial concedida ao policial-militar poderá ser in terrompida:
+**§ 2º** - A licença especial concedida ao policial-militar poderá ser in terrompida:
 
 - 9-
 
@@ -1183,9 +1183,9 @@ b) interêsse particular.
 
 **Art. 64** - A licença especial, prevista na alínea d, do § 12, do art. 59, dêste Estatuto, tem a duração de seis meses para cada decênio de efeti vo serviço prestado pelo policial-militar, com os vencimentos previstos na forma da legislação vigente.
 
-**§ 10** - A licença especial não invalida nem é prejudicada por qualquer outra licença conse uente de moléstia, ou ferimento em campanha, guerra ou atos de serviço. O período da licença especial não interrompe a contagem ' de tempo de efetivo serviço, e os períodos gozados pelo policial-militar 1 são computados pelo dôbro, desde o início da praça, para fins exclusivos d inatividade.
+**§ 1º** - A licença especial não invalida nem é prejudicada por qualquer outra licença conse uente de moléstia, ou ferimento em campanha, guerra ou atos de serviço. O período da licença especial não interrompe a contagem ' de tempo de efetivo serviço, e os períodos gozados pelo policial-militar 1 são computados pelo dôbro, desde o início da praça, para fins exclusivos d inatividade.
 
-**§ 20** - A licença especial concedida ao policial-militar poderá ser in terrompida:
+**§ 2º** - A licença especial concedida ao policial-militar poderá ser in terrompida:
 
 a) en caso de mobilização geral;
 
@@ -1195,7 +1195,7 @@ c) par: cumprimento de sentença ou de punição disciplinar que im porte en res
 
 d) em caso de pronúncia em processo criminal ou indiciação em inquérito polícial-militar, a juízo da autoridade que efetivou a pronúncia ' ou a indiciação.
 
-**§ 30** - Durante o período de licença especial o policial-militar poderá ser exonerado de cargos ou dispensado das funçães que exerça, sendo obrigatória, no caso de licença superior a três neses, a exoneração ou dis- porra de 84, de sete do de o intra se do e é regulada pelo corandonte
+**§ 3º** - Durante o período de licença especial o policial-militar poderá ser exonerado de cargos ou dispensado das funçães que exerça, sendo obrigatória, no caso de licença superior a três neses, a exoneração ou dis- porra de 84, de sete do de o intra se do e é regulada pelo corandonte
 
 #### CAPÍTULO II Das Prerrogativas Soçao I Definição e Manutenção
 
@@ -1239,7 +1239,7 @@ d) en caso de pronúncia em processo criminal ou indiciação em inquérito poli
 
 **Art. 66** - As prerrogativas dos policiais-militares representam as hon ras, dignidades e distinções devidas aos postos, graduações e funções.
 
-**§ 10** - São Prerrogativas dos policiais-militares:
+**§ 1º** - São Prerrogativas dos policiais-militares:
 
 a) uso privativo dos uniformes, títulos, insígnias e distintivos militares correspondentes ao pôsto ou graduação, quadro ou Corpo, função ' ou cargo;
 
@@ -1323,11 +1323,11 @@ d) para discutir ou provocar discussões pela imprensa a respeito de asauntos po
 
 **Art. 69** - O uso dos uniformes é privativo dos militares em serviço ativo das Fôrças Armadas e das Fôrças Auxiliares.
 
-**§ 18** - O policial-militar fardado tem as obrigações correspondentes ' ao uniforme e s insígnias que usa.
+**§ 1º** - O policial-militar fardado tem as obrigações correspondentes ' ao uniforme e s insígnias que usa.
 
-**§ 20** - • uso indevido do uniforme é crime, ficando o infrator sujeito às penas da lei.
+**§ 2º** - • uso indevido do uniforme é crime, ficando o infrator sujeito às penas da lei.
 
-**§ 38** - O uso dos uniformes no estrangeiro só é permitido no exercício de atividades militares oficialnente determinadas ou autorizadas pelo Govêrno.
+**§ 3º** - O uso dos uniformes no estrangeiro só é permitido no exercício de atividades militares oficialnente determinadas ou autorizadas pelo Govêrno.
 
 **§ 4º** - É expressamente proibido o uso dos uniformes em manifestações de caráter político-partidário.
 
@@ -1341,7 +1341,7 @@ d) para discutir ou provocar discussões pela imprensa a respeito de asauntos po
 
 **Art. 69** - O uso dos uniformes é privativo dos militares em serviço ativo das Fôrças Armadas e das Forças Auxiliares.
 
-**§ 10** - O policial-militar fardado ten as obrigações correspondentes ' ao uniforme e as insígnias que usa.
+**§ 1º** - O policial-militar fardado ten as obrigações correspondentes ' ao uniforme e as insígnias que usa.
 
 § 2e - O uso indevido do uniforne é crime, ficando o infrator sujeito 's penas da lei.
 
@@ -1353,9 +1353,9 @@ d) para discutir ou provocar discussões pela imprensa a respeito de asauntos po
 
 **Art. 71** - Os policiais-militares da inatividade remunerada poderão usar uniformes em solenidades militares, cerimônias cívicas comemorativas ' das grandes datas nacionais e atos sociais solenes.
 
-**§ 10** - Os policiais-militares da inatividade renunerada que pratica - rem atos indignos poderão, por decisão do Comandante Geral da PiPi, ser pro ibidos de usar uniformes.
+**§ 1º** - Os policiais-militares da inatividade renunerada que pratica - rem atos indignos poderão, por decisão do Comandante Geral da PiPi, ser pro ibidos de usar uniformes.
 
-**§ 20** - O uso de unfformes pelos asilados é regulado em legislação es pecial.
+**§ 2º** - O uso de unfformes pelos asilados é regulado em legislação es pecial.
 
 **Art. 72** - É vedado a uso, por qualquer elemento civil, ou por parte ' de organizações civis, de uniformes, emblemas, insígnias ou distintivos que ofereçam semelhança com os adotados nas Fôrças Armadas e Fộrças Auxiliares,
 
@@ -1373,7 +1373,7 @@ d) para discutir ou provocar discussões pela imprensa a respeito de asauntos po
 
 **§ 1º** - Os policiais-militares da inatividade remunerada que pratica - rem atos indignos poderão, por dècisão do Comandante Geral da PMP1,ser pro ibidos de usar uniformes.
 
-**§ 20** - O uso de unfformes pelos asilados é regulado em legislação es pecial.
+**§ 2º** - O uso de unfformes pelos asilados é regulado em legislação es pecial.
 
 **Art. 72** - É vedado a uso, por qualquer elemento civil, ou por parte ' de organizações civis, de uniformes, emblemas, insígnias ou distintivos que ofereçam semelhança com os adotados nas Fôrças Armadas e Fôrças Auxiliares,
 
@@ -1447,29 +1447,9 @@ lei específica.
 
 **Art. 78** - Os militares começan a contar tempo de serviço, a partir da data de sua incorporação en qualquer organização militar das Fôrças Armadas ou das Forças Auxiliates.
 
-**§ 10** - Considera-se como data de incorporação, para os fins dêste arti go, a data do ato da inclusão do convocado ou voluntário em uma Organização Militar da Ativa ou da data de matrícula ou adnissão en qualquer órgão de formação de oficiais ou praças das Forças Arnadas ou das Forças Auxiliares.
+**§ 1º** - Considera-se como data de incorporação, para os fins dêste arti go, a data do ato da inclusão do convocado ou voluntário em uma Organização Militar da Ativa ou da data de matrícula ou adnissão en qualquer órgão de formação de oficiais ou praças das Forças Arnadas ou das Forças Auxiliares.
 
-**§ 20** - O militar reincluído recomeça a contar tempo de serviço na data de sua reinclusão.
-
-**Art. 79** - Na apuração de tempo de serviço do nilitar, será feita dis - tinção entre:
-
-a) tempo de efetivo serviço;
-
-b) anos de serviço.
-
-**Art. 80** - Tempo de efetivo serviço e o espaço de tempo, contado dia a dia, entre a data da incorporação e a data do desligamento do serviço ativo mesmo que seja parcelado.
-
-**§ 10** - O tempo de serviço em campanha é computado, como tempo de efeti vo serviço, pelo dôbro, de acôrdo con a legislação en vigor.
-
-### TÍTULO VI Disposições Diversas
-
-#### CAPÍTULO I Do Tempo de Serviço
-
-**Art. 78** - Os militares começan a contar tempo de serviço, a partir da data de sua incorporação en qualquer organização militar das Fôrças Armadas ou das Forças Auxiliates.
-
-**§ 10** - Considera-se como data de incorporação, para os fins dêste arti go, a data do ato da inclusão do convocado ou voluntário em uma Organização Militar da Ativa ou da data de matrícula ou adnissão en qualquer órgão de formação de oficiais ou praças das Forças Arnadas ou das Forças Auxiliares.
-
-**§ 20** - O militar reincluído recomeça a contar tempo de serviço na data de sua reinclusão.
+**§ 2º** - O militar reincluído recomeça a contar tempo de serviço na data de sua reinclusão.
 
 **Art. 79** - Na apuração de tempo de serviço do nilitar, será feita dis - tinção entre:
 
@@ -1487,9 +1467,29 @@ b) anos de serviço.
 
 **Art. 78** - Os militares começan a contar tempo de serviço, a partir da data de sua incorporação en qualquer organização militar das Fôrças Armadas ou das Forças Auxiliates.
 
-**§ 10** - Considera-se como data de incorporação, para os fins dêste arti go, a data do ato da inclusão do convocado ou voluntário em uma Organização Militar da Ativa ou da data de matrícula ou adnissão en qualquer órgão de formação de oficiais ou praças das Forças Arnadas ou das Forças Auxiliares.
+**§ 1º** - Considera-se como data de incorporação, para os fins dêste arti go, a data do ato da inclusão do convocado ou voluntário em uma Organização Militar da Ativa ou da data de matrícula ou adnissão en qualquer órgão de formação de oficiais ou praças das Forças Arnadas ou das Forças Auxiliares.
 
-**§ 20** - O militar reincluído recomeça a contar tempo de serviço na data de sua reinclusão.
+**§ 2º** - O militar reincluído recomeça a contar tempo de serviço na data de sua reinclusão.
+
+**Art. 79** - Na apuração de tempo de serviço do nilitar, será feita dis - tinção entre:
+
+a) tempo de efetivo serviço;
+
+b) anos de serviço.
+
+**Art. 80** - Tempo de efetivo serviço e o espaço de tempo, contado dia a dia, entre a data da incorporação e a data do desligamento do serviço ativo mesmo que seja parcelado.
+
+**§ 10** - O tempo de serviço em campanha é computado, como tempo de efeti vo serviço, pelo dôbro, de acôrdo con a legislação en vigor.
+
+### TÍTULO VI Disposições Diversas
+
+#### CAPÍTULO I Do Tempo de Serviço
+
+**Art. 78** - Os militares começan a contar tempo de serviço, a partir da data de sua incorporação en qualquer organização militar das Fôrças Armadas ou das Forças Auxiliates.
+
+**§ 1º** - Considera-se como data de incorporação, para os fins dêste arti go, a data do ato da inclusão do convocado ou voluntário em uma Organização Militar da Ativa ou da data de matrícula ou adnissão en qualquer órgão de formação de oficiais ou praças das Forças Arnadas ou das Forças Auxiliares.
+
+**§ 2º** - O militar reincluído recomeça a contar tempo de serviço na data de sua reinclusão.
 
 **Art. 79** - Na apuração de tempo de serviço do nilitar, será feita dis - tinção entre:
 
@@ -1509,7 +1509,7 @@ b) anos de serviço.
 
 § 1ª - Conșidera-se cono data de incorporação, para os fins dêste arti go, a data do ato da inclusão do convocado ou voluntário em uma Organização Militar da Ativa ou da data de matrícula ou admissão em qualquer órgão de formação de oficiais ou praças das Fôrças Armadas ou das Fôrças Auxiliares.
 
-**§ 20** - O militar reincluído recomeça a contar tempo de serviço na data de sua reinclusão.
+**§ 2º** - O militar reincluído recomeça a contar tempo de serviço na data de sua reinclusão.
 
 **Art. 79** - Na apuração de tempo de serviço do militar, será feita dis - tinção entre:
 
@@ -1529,7 +1529,7 @@ b) anos de serviço.
 
 § 1ª - Considera-se como data de incorporação, para os fins dêste arti ou das Fôrças Auxiliates. go, a data do ato da inclusão do convocado ou voluntário en uma Organização Militar da Ativa ou da data de matrícula ou admissão en qualquer órgão de formação de oficiais ou praças das Fôrças Armadas ou das Fôrças Auxiliares.
 
-**§ 20** - O militar reincluído recomeça a contar tempo de serviço na data
+**§ 2º** - O militar reincluído recomeça a contar tempo de serviço na data
 
 **Art. 79** - Na apuração de tompo de serviço do militar, será feita dis - de sua reinclusão. tinção entre:
 
@@ -1549,7 +1549,7 @@ b) anos de serviço. dia, entre a data da incorporação e a data do desligament
 
 § 1l - Considera-se como data de incorporação, para os fins dêste ar go, a data do ato da inclusão do convocado ou voluntário em uma Organizaç •Militar da Ativa ou da data de matrícula ou admissão en qualquer órgão formação de oficiais ou praças das Fôrças Armadas ou das Fôrças Auxiliare
 
-**§ 20** - O militar reincluído recomeça a contar tempo de serviço na da de sua reinclusão.
+**§ 2º** - O militar reincluído recomeça a contar tempo de serviço na da de sua reinclusão.
 
 **Art. 79** - Na apuração de tempo de serviço do militar, será feita dis tinção entre:
 
@@ -1567,9 +1567,9 @@ b) anos de serviço.
 
 **Art. 78** - Os militares começan a contar tempo de serviço, a partir da data de sua incorporação em qualquer organização militar das Fôrças Armadas ou das Fôrças Auxiliates.
 
-**§ 10** - Conșidera-se como data de incorporação, para os fins dêste arti go, a data do ato da inclusão do convocado ou voluntário em uma Organização Militar da Ativa ou da data de matrícula ou adnissão em qualquer órgão de formação de oficiais ou praças das Fôrças Armadas ou das Fôrças Auxiliares.
+**§ 1º** - Conșidera-se como data de incorporação, para os fins dêste arti go, a data do ato da inclusão do convocado ou voluntário em uma Organização Militar da Ativa ou da data de matrícula ou adnissão em qualquer órgão de formação de oficiais ou praças das Fôrças Armadas ou das Fôrças Auxiliares.
 
-**§ 20** - O militar reincluído recomeça a contar tempo de serviço na data de sua reinclusão.
+**§ 2º** - O militar reincluído recomeça a contar tempo de serviço na data de sua reinclusão.
 
 **Art. 79** - Na apuração de tompo de serviço do militar, será feita dis - tinção entre:
 
@@ -1615,9 +1615,9 @@ c) tempo relativo a cada licença especial gozada, contado en dôbro. . o 19 - O
 
 **Art. 82** - O policial-militar da ativa, noneado para qualquer cargo público civil temporário, não eletivo, inclusive da adninistraçao indireta, fi cara agregado ao respectivo quadro, enquanto permanecer em exercício e sò - nente poderá ser promovido por antiguidade, contando-se-lhe o tempo de serviço apenas para aquela promoção e transferência para a inatividade.
 
-**§ 12** - 0 policial-militar a que se refere éste artigo, depois de dois (2) anos de afastamento, contínuos ou não, será transferido, na forma da lei, para a inatividade
+**§ 1º** - 0 policial-militar a que se refere éste artigo, depois de dois (2) anos de afastamento, contínuos ou não, será transferido, na forma da lei, para a inatividade
 
-**§ 20** - Enquanto perceber remuneração do cargo a que se refere o pará - grafo anterior, o policial-militar da ativa não terá direito aos vencimen - tos e vantagens do seu pósto, assegurada a opção.
+**§ 2º** - Enquanto perceber remuneração do cargo a que se refere o pará - grafo anterior, o policial-militar da ativa não terá direito aos vencimen - tos e vantagens do seu pósto, assegurada a opção.
 
 **Art. 83** - O tempo que o policial-militar passou ou vier a passar afastado de suas funções, em consequência de ferimentos recebidos, em combate ' ou na manutenção da ordem pública, ou de moléstia adquirida em campanha, será computado como se êle o tivesse passado no exercício efetivo daquelas / funções.
 
@@ -1639,9 +1639,9 @@ c) tempo relativo a cada licença especial gozada, contado en dôbro• • § 1
 
 **Art. 82** - O policial-militar da ativa, nomeado para qualquer cargo público civil temporário, não eletivo, inclusive da adninistração indireta, fi cara agregado ao respectivo quadro, enquanto permanecer em exercício e sò - mente poderá ser promovido por antiguidade, contando-se-lhe o tempo de serviço apenas para aquela promoção e transferência para a inatividade.
 
-**§ 10** - O policial-militar a que se refere éste artigo, depois de dois (2) anos de afastamento, contínuos ou não, será transferido, na forma lei, para a inatividade
+**§ 1º** - O policial-militar a que se refere éste artigo, depois de dois (2) anos de afastamento, contínuos ou não, será transferido, na forma lei, para a inatividade
 
-**§ 20** - Enquanto perceber remuneração do cargo a que se refere o pará - grafo anterior, o policial-militar da ativa não terá direito aos vencimen - tos e vantagens do seu pôsto, assegurada a opção.
+**§ 2º** - Enquanto perceber remuneração do cargo a que se refere o pará - grafo anterior, o policial-militar da ativa não terá direito aos vencimen - tos e vantagens do seu pôsto, assegurada a opção.
 
 **Art. 83** - O tempo que o policial-militar passou ou vier a passar afastado de suas funções, em consequência de ferimentos recebidos, en combate ' ou na manutenção da ordem pública, ou de moléstia adquirida em campanha, será computado como se êle o tivesse passado no exercício efetivo daquelas / funções.
 
@@ -1711,7 +1711,7 @@ j) quando transferido de quadro, aguardando colocação na escala hierárquica q
 
 **Art. 87** - O policial-nilitar agregado reverte no serviço ativo tão logo cesse o motivo que determinou sua agregação, voltando a ocupar o lugar que lhe cabe na respectiva escala numérica.
 
-**§ 12** - É lícito ao Govêrno, em qualquer tenpo, determinar a reversão do policial-militar agregado, exceto nos casos previstos nas alíneas b, E, f, & e 1, do artigo 85.
+**§ 1º** - É lícito ao Govêrno, em qualquer tenpo, determinar a reversão do policial-militar agregado, exceto nos casos previstos nas alíneas b, E, f, & e 1, do artigo 85.
 
 **§ 29** - Sempre que a reversão de un policial-militar acarretar exceso no seu Quadro ou Organização Militar ou Corpo, no respectivo pôsto ou graduação, o policial-militar figurará no nesmo, homólogo ao que lhe seguirá em antigui dade, será considerado excedente e devendo entrar na escala numérica na pri- neira vaga que se verificar.
 
@@ -1735,7 +1735,7 @@ j) quando transferido de quadro, aguardando colocação na escala hierárquica q
 
 **Art. 87** - O policial-nilitar agregado reverte no serviço ativo tão logo cesse o motivo que determinou sua agregação, voltando a ocupar o lugar que lhe cabe na respectiva escala numérica.
 
-**§ 12** - É lícito ao Govêrno, em qualquer tenpo, determinar a reversão do policial-militar agregado, exceto nos casos previstos nas alíneas b, E, f, & e 1, do artigo 85.
+**§ 1º** - É lícito ao Govêrno, em qualquer tenpo, determinar a reversão do policial-militar agregado, exceto nos casos previstos nas alíneas b, E, f, & e 1, do artigo 85.
 
 **§ 29** - Sempre que a reversão de un policial-militar acarretar exceso no seu Quadro ou Organização Militar ou Corpo, no respectivo pôsto ou graduação, o policial-militar figurará no nesmo, homólogo ao que lhe seguirá em antigui dade, será considerado excedente e devendo entrar na escala numérica na pri- neira vaga que se verificar.
 
@@ -1779,9 +1779,9 @@ a) a pedido;
 
 b) "ex-officio".
 
-**§ 10** - A transferência para a reserva remunerada do policial-militar que completar o tempo de serviço que lhe proporciona a recompensa prevista na letra f do artigo 59, só será condicionada ao disposto no artigo 90.
+**§ 1º** - A transferência para a reserva remunerada do policial-militar que completar o tempo de serviço que lhe proporciona a recompensa prevista na letra f do artigo 59, só será condicionada ao disposto no artigo 90.
 
-**§ 20** - A lei estabelecera os limites de idade e outras condições para a transferência dos policiais-nilitares à inatividade.
+**§ 2º** - A lei estabelecera os limites de idade e outras condições para a transferência dos policiais-nilitares à inatividade.
 
 **§ 3º** - A nomeação do policial-militar da ativa para cargo público perma nente, estranho à sua carreira, sònente se verificará nediante permissão do Governador do Estado, resultando, em decorrência, a transferência "ex-offi - cio" do policial-militar para a reserva, con os direitos e deveres definidos em lei.
 
@@ -1819,9 +1819,9 @@ b) "ex-officio". § le - A transferência para a reserva remunerada do policial-
 
 **Art. 95** - Os proventos do policial-militar reformado por alienação mental, enquanto não ocorrer a designação judicial de curador, serão pagos aos beneficiários, desde que êstes o tenham sob sua guarda e responsabilidade e lhe dispensem tratamento humano e condígno.
 
-**§ 10** - A interdição judicial do policial-militar reformado nas condi - ções deste artigo deverá ser providenciada junto ao Ministério Público, por iniciativa dos parentes, beneficiários os responsáveis, até sessenta (60) di as a contar da data do ato da reforma.
+**§ 1º** - A interdição judicial do policial-militar reformado nas condi - ções deste artigo deverá ser providenciada junto ao Ministério Público, por iniciativa dos parentes, beneficiários os responsáveis, até sessenta (60) di as a contar da data do ato da reforma.
 
-**§ 28** - A interdição será providenciada pela PiPi, devendo o reformado ' ser internado em instituição apropriada, militar ou nao, quando:
+**§ 2º** - A interdição será providenciada pela PiPi, devendo o reformado ' ser internado em instituição apropriada, militar ou nao, quando:
 
 a) não forem satisfeitas as condições de tratamento exigidas neste artigo;
 
@@ -1847,9 +1847,9 @@ b) não houver beneficiários, parentes ou responsáveis.
 
 **Art. 95** - Os proventos do policial-militar reformado por alienação mental, enquanto não ocorrer a designação judicial de curador, serão pagos aos beneficiários, desde que êstes o tenham sob sua guarda e responsabilidade e lhe dispensem tratamento humano e condígno.
 
-**§ 10** - A interdição judicial do policial-militar reformado nas condi - ções deste artigo deverá ser providenciada junto ao Ministério Público, por iniciativa dos parentes, beneficiários os responsáveis, até sessenta (60) di as a contar da data do ato da reforma.
+**§ 1º** - A interdição judicial do policial-militar reformado nas condi - ções deste artigo deverá ser providenciada junto ao Ministério Público, por iniciativa dos parentes, beneficiários os responsáveis, até sessenta (60) di as a contar da data do ato da reforma.
 
-**§ 28** - A interdição será providenciada pela PiPi, devendo o reformado ' ser internado em instituição apropriada, militar ou nao, quando:
+**§ 2º** - A interdição será providenciada pela PiPi, devendo o reformado ' ser internado em instituição apropriada, militar ou nao, quando:
 
 a) não forem satisfeitas as condições de tratamento exigidas neste artigo;
 
@@ -1899,7 +1899,7 @@ b) "ex-officio".
 
 § 1e - A demissão a pedido, só poderá ser concedida ao oficial que contar menos de cinco anos de oficialato quando éste indenizar, aos cofres públicos, as despesas feitas pelo Estado para sua preparação e formação.
 
-**§ 29** - No caso de o oficial ter feito qualquer curso ou estagio de dura ção 1gual ou superior a 6 (seis) meses por conta do Estado, e não tendo de - corrido mais de 3 (três) anos de efetivo serviço de seu término, a demissão só será concedida mediante indenização de todas as despesas correspondentes ao referido curso ou estágio, acrescidas das previstas no § 12, déste artigo e das diferenças de vencimentos, se fôr o caso.
+**§ 2º** - No caso de o oficial ter feito qualquer curso ou estagio de dura ção 1gual ou superior a 6 (seis) meses por conta do Estado, e não tendo de - corrido mais de 3 (três) anos de efetivo serviço de seu término, a demissão só será concedida mediante indenização de todas as despesas correspondentes ao referido curso ou estágio, acrescidas das previstas no § 12, déste artigo e das diferenças de vencimentos, se fôr o caso.
 
 ##### Seção II Da Demissão do Oficial Artì 98 - A demissão do serviço ativo - regulada em lei específica, será:
 
@@ -1909,9 +1909,9 @@ b) "ex-officio".
 
 **Art. 99** - A demissão a pedido, sem indenização aos cofres públicos, é facultada ao oficial que contar mais de cinco anos de oficialato.
 
-**§ 12** - A demissão a pedido, só poderá ser concedida ao oficial que contar menos de cinco anos de oficialato quando éste indenizar, aos cofres públicos, as despesas feitas pelo Estado para sua preparação e formação.
+**§ 1º** - A demissão a pedido, só poderá ser concedida ao oficial que contar menos de cinco anos de oficialato quando éste indenizar, aos cofres públicos, as despesas feitas pelo Estado para sua preparação e formação.
 
-**§ 29** - No caso de o oficial ter feito qualquer curso ou estágio de dura ção 1gual ou superior a 6 (seis) meses por conta do Estado, e não tendo de - corrido mais de 3 (três) anos de efetivo serviço de seu término, a demissão só sera concedida mediante indenização de todas as despesas correspondentes ao referido curso ou estágio, acrescidas das previstas no § 12, déste artigo e das diferenças de vencimentos, se fôr o caso.
+**§ 2º** - No caso de o oficial ter feito qualquer curso ou estágio de dura ção 1gual ou superior a 6 (seis) meses por conta do Estado, e não tendo de - corrido mais de 3 (três) anos de efetivo serviço de seu término, a demissão só sera concedida mediante indenização de todas as despesas correspondentes ao referido curso ou estágio, acrescidas das previstas no § 12, déste artigo e das diferenças de vencimentos, se fôr o caso.
 
 ##### Seção II Da Demissão do Oficial Artì 98 - A demissão do serviço ativo - regulada em lei específica, será:
 
@@ -1921,15 +1921,15 @@ b) "ex-officio".
 
 **Art. 99** - A demissão a pedido, sem indenização aos cofres públicos, é facultada ao oficial que contar mais de cinco anos de oficialato.
 
-**§ 10** - A demissão a pedido, só poderá ser concedida ao oficial que contar menos de cinco anos de oficialato quando êste indenizar, aos cofres públicos, as despesas feitas pelo Estado para sua preparação e formação.
+**§ 1º** - A demissão a pedido, só poderá ser concedida ao oficial que contar menos de cinco anos de oficialato quando êste indenizar, aos cofres públicos, as despesas feitas pelo Estado para sua preparação e formação.
 
-**§ 22** - No caso de o oficial ter feito qualquer curso ou estágio de dura ção igual ou superior a 6 (seis) meses por conta do Estado, e não tendo de - corrido mais de 3 (três) anos de efetivo serviço de seu término, a demissão só será concedida mediante indenização de tôdas as despesas correspondentes ao referido curso ou estágio, acrescidas das previstas no § 12, dêste artigo e das diferenças de vencimentos, se fôr o caso.
+**§ 2º** - No caso de o oficial ter feito qualquer curso ou estágio de dura ção igual ou superior a 6 (seis) meses por conta do Estado, e não tendo de - corrido mais de 3 (três) anos de efetivo serviço de seu término, a demissão só será concedida mediante indenização de tôdas as despesas correspondentes ao referido curso ou estágio, acrescidas das previstas no § 12, dêste artigo e das diferenças de vencimentos, se fôr o caso.
 
 -15-
 
-**§ 30** - O calculo da indenizaçãoa que se refere o § 1º será efetuado pela Diretoria de Finanças da Polícia Militar.
+**§ 3º** - O calculo da indenizaçãoa que se refere o § 1º será efetuado pela Diretoria de Finanças da Polícia Militar.
 
-**§ 40** - O oficial denitido, a pedido, ingressará na reserva não remunera da con o mesmo pôsto e na situação regulada pela legislação específica.
+**§ 4º** - O oficial denitido, a pedido, ingressará na reserva não remunera da con o mesmo pôsto e na situação regulada pela legislação específica.
 
 § 5ª - O direito à demissão a pedido pode ser suspenso, a critério do ' Govérno, na vigência de estado de guerra, estado de sítio ou en caso de nobi lização.
 
@@ -1949,15 +1949,15 @@ a) a pedido;
 
 b) "ex-officio".
 
-**§ 10** - No caso de a praça ter feito qualquer curso ou estágio de dura - ção igual ou superior a 6 (seis) meses por conta do Estado e não tendo decor rido mais de 3 (três) anós de efetivo serviço de seu término, o licéncianen to a pedido só será concedido mediante indenização de tôdas as despesas correspondentes ao referido curso ou estágio, acrescidas das feitas pelo Estado para sua preparação e formação, se fôr o caso.
+**§ 1º** - No caso de a praça ter feito qualquer curso ou estágio de dura - ção igual ou superior a 6 (seis) meses por conta do Estado e não tendo decor rido mais de 3 (três) anós de efetivo serviço de seu término, o licéncianen to a pedido só será concedido mediante indenização de tôdas as despesas correspondentes ao referido curso ou estágio, acrescidas das feitas pelo Estado para sua preparação e formação, se fôr o caso.
 
-**§ 20** - O direito ao licenciamento poderá ser suspenso, a critério do Go vêrno, na vigência do estado de guerra, estado de sítio ou em caso de nobili zação.
+**§ 2º** - O direito ao licenciamento poderá ser suspenso, a critério do Go vêrno, na vigência do estado de guerra, estado de sítio ou em caso de nobili zação.
 
 -15-
 
-**§ 30** - O calculo da indenizaçãoa que se refere o § 1º será efetuado pela Diretoria de Finanças da Polícia Militar.
+**§ 3º** - O calculo da indenizaçãoa que se refere o § 1º será efetuado pela Diretoria de Finanças da Polícia Militar.
 
-**§ 40** - O oficial denitido, a pedido, ingressará na reserva não remunera da con o mesmo pôsto e na situação regulada pela legislação específica.
+**§ 4º** - O oficial denitido, a pedido, ingressará na reserva não remunera da con o mesmo pôsto e na situação regulada pela legislação específica.
 
 § 5ª - O direito à demissão a pedido pode ser suspenso, a critério do ' Govérno, na vigência de estado de guerra, estado de sítio ou en caso de nobi lização.
 
@@ -1977,17 +1977,17 @@ a) a pedido;
 
 b) "ex-officio".
 
-**§ 10** - No caso de a praça ter feito qualquer curso ou estágio de dura - ção igual ou superior a 6 (seis) meses por conta do Estado e não tendo decor rido mais de 3 (três) anós de efetivo serviço de seu término, o licéncianen to a pedido só será concedido mediante indenização de tôdas as despesas correspondentes ao referido curso ou estágio, acrescidas das feitas pelo Estado para sua preparação e formação, se fôr o caso.
+**§ 1º** - No caso de a praça ter feito qualquer curso ou estágio de dura - ção igual ou superior a 6 (seis) meses por conta do Estado e não tendo decor rido mais de 3 (três) anós de efetivo serviço de seu término, o licéncianen to a pedido só será concedido mediante indenização de tôdas as despesas correspondentes ao referido curso ou estágio, acrescidas das feitas pelo Estado para sua preparação e formação, se fôr o caso.
 
-**§ 20** - O direito ao licenciamento poderá ser suspenso, a critério do Go vêrno, na vigência do estado de guerra, estado de sítio ou em caso de nobili zação.
+**§ 2º** - O direito ao licenciamento poderá ser suspenso, a critério do Go vêrno, na vigência do estado de guerra, estado de sítio ou em caso de nobili zação.
 
 -15-
 
-**§ 30** - O cálculo da indenizaçãoa que se refere o § 1º sera efetuado pela Diretoria de Finanças da Polícia Militar.
+**§ 3º** - O cálculo da indenizaçãoa que se refere o § 1º sera efetuado pela Diretoria de Finanças da Polícia Militar.
 
-**§ 40** - O oficial denitido, a pedido, ingressará na reserva não remunera da con o mesmo pôsto e na situação regulada pela legislação específica.
+**§ 4º** - O oficial denitido, a pedido, ingressará na reserva não remunera da con o mesmo pôsto e na situação regulada pela legislação específica.
 
-**§ 52** - O direito à demissão a pedido pode ser suspenso, a critério do ' Govêrno, na vigência de estado de guerra, estado de sítio ou en caso de nobi lização.
+**§ 5º** - O direito à demissão a pedido pode ser suspenso, a critério do ' Govêrno, na vigência de estado de guerra, estado de sítio ou en caso de nobi lização.
 
 **Art. 100** - A demissão "ex-officio" do oficial acarreta a perda de pósto e patente, se verificada nos seguintes casos:
 
@@ -2005,9 +2005,9 @@ a) a pedido;
 
 b) "ex-officio".
 
-**§ 10** - No caso de a praça ter feito qualquer curso ou estágio de dura - ção igual ou superior a 6 (seis) meses por conta do Estado e não tendo decor rido mais de 3 (três) ands de efetivo serviço de seu término, o licénciamen to a pedido só será concedido mediante indenização de tôdas as despesas correspondentes ao referido curso ou estágio, acrescidas das feitas pelo Estado para sua preparação e formação, se fôr o caso.
+**§ 1º** - No caso de a praça ter feito qualquer curso ou estágio de dura - ção igual ou superior a 6 (seis) meses por conta do Estado e não tendo decor rido mais de 3 (três) ands de efetivo serviço de seu término, o licénciamen to a pedido só será concedido mediante indenização de tôdas as despesas correspondentes ao referido curso ou estágio, acrescidas das feitas pelo Estado para sua preparação e formação, se fôr o caso.
 
-**§ 20** - o direito ao licenciamento poderé ser suspenso, a critério do Go vêrno, na vigência do estado de guerra, estado de sítio ou em caso de nobili zação.
+**§ 2º** - o direito ao licenciamento poderé ser suspenso, a critério do Go vêrno, na vigência do estado de guerra, estado de sítio ou em caso de nobili zação.
 
 #### CAPÍTULO IV Da Expulsão e Reabilitação da Praça
 
@@ -2043,7 +2043,7 @@ b) Quando fôr pasível dessa pena, em virtude de sentença Judiciária de Tribu
 
 **Art. 106** - A praça expulsa poderá ser relacionada como reservista ou receber certificado de dispensa do serviço militar, mediante processo de re conciliação iniciado a seu requerimento, desde que comprove ter mantido con duta civil irrepreensivel durante, pelo menos, dois anos contados a partir' da data da expulsão ou, quando diver sido aplicada em decorrência de crime! a partir da data do término do cumprinento da sentença.
 
-**§ 10** - A praça reabilitada, conforme o disposto no presente artigo,' recebera:
+**§ 1º** - A praça reabilitada, conforme o disposto no presente artigo,' recebera:
 
 a) Certificado de reservista quando a expulsão não tiver sido apli cada em decorrência da prática de crine;
 
@@ -2051,7 +2051,7 @@ b) certificado de reservista ou dispensa do serviço militar, quando a expulsão
 
 c) certificado de dispensa do serviço militar nos casos não abrangidos nas alíneas a e h acima.
 
-**§ 20** - As normas relativas ao processo de reabilidação da praça ex pulsa, bem como ao fornecimento de certificados nos casos especificados no parágrafo anterior, bão estabelecidas nos regulanentos da Polícia ¡litar - do Piauí.
+**§ 2º** - As normas relativas ao processo de reabilidação da praça ex pulsa, bem como ao fornecimento de certificados nos casos especificados no parágrafo anterior, bão estabelecidas nos regulanentos da Polícia ¡litar - do Piauí.
 
 - 16 -
 
@@ -2087,9 +2087,9 @@ b) Ausentar-se, sem licença, da unidade onde serve ou local onde deve permanece
 
 **Art. 108** - O policial-militar será considerado desertor nos casos. - previstos na legislação penal militar.
 
-**§ 10** - A reinclusão do policial-militar considerado desertor depende de sentença do Conselho de Justiça.
+**§ 1º** - A reinclusão do policial-militar considerado desertor depende de sentença do Conselho de Justiça.
 
-**§ 20** - Considera-se interrompido o serviğo militar da praça, sem estabilidade assegurada, que desertar.
+**§ 2º** - Considera-se interrompido o serviğo militar da praça, sem estabilidade assegurada, que desertar.
 
 #### CAPÍTULO VI Do Desaparecimento e do Extravio
 
@@ -2103,9 +2103,9 @@ b) Ausentar-se, sem licença, da unidade onde serve ou local onde deve permanece
 
 **Art. 108** - O policial-militar será considerado desertor nos casos. - previstos na legislação penal militar.
 
-**§ 10** - A reinclusão do policial-militar considerado desertor depende de sentença do Conselho de Justiça.
+**§ 1º** - A reinclusão do policial-militar considerado desertor depende de sentença do Conselho de Justiça.
 
-**§ 20** - Considera-se interrompido o serviğo militar da praça, sem estabilidade assegurada, que desertar.
+**§ 2º** - Considera-se interrompido o serviğo militar da praça, sem estabilidade assegurada, que desertar.
 
 #### CAPÍTULO VI Do Desaparecimento e do Extravio
 
@@ -2119,9 +2119,9 @@ b) Ausentar-se, sem licença, da unidade onde serve ou local onde deve permanece
 
 **Art. 108** - 0 policial-militar será considerado desertor nos casos - previstos na legislação penal militar.
 
-**§ 10** - A reinclusão do policial-militar considerado desertor depende de sentença do Conselho de Justiça.
+**§ 1º** - A reinclusão do policial-militar considerado desertor depende de sentença do Conselho de Justiça.
 
-**§ 20** - Considera-se interrompido o serviço militar da praça, sem estabilidade assegurada, que desertar.
+**§ 2º** - Considera-se interrompido o serviço militar da praça, sem estabilidade assegurada, que desertar.
 
 #### CAPÍTULO VI Do Desaparecimento e do Extravio
 
@@ -2133,9 +2133,9 @@ CAPÍTULO VEI Do Reformado por Doença, Moléstia ou Enfermidade
 
 Art. 1l1 - O palicial-militar da ativa que foi ou vier a ser reformado - por doença, moléstia ou enfermidade que o torne total ou permanente inválido para qualquer trabalho e sem possibilidade de provar os meios de sua subsistência du rante o período en que, por êsse motivo, se encontrar recolhido a Asilo ou inter nado en Instituição apropriada, militar ou não, fará jus a un auxilio-invalidez.
 
-**§ 10** - quando, por deficiência hospitalar, ou prescrição médica, comprova da por Junta !ilitar de Saúde, o policial-militar nas condições acima receber t- tratamento na própria residência, também fará jus ao auxilio -invalidez.
+**§ 1º** - quando, por deficiência hospitalar, ou prescrição médica, comprova da por Junta !ilitar de Saúde, o policial-militar nas condições acima receber t- tratamento na própria residência, também fará jus ao auxilio -invalidez.
 
-**§ 20** - O valor do auxilio-invalidez e a forma de seu pagamento serão regu lados em lei específica.
+**§ 2º** - O valor do auxilio-invalidez e a forma de seu pagamento serão regu lados em lei específica.
 
 ### TÍTULO VII Das disposíções Finais e Transitórias
 
@@ -2163,9 +2163,9 @@ Art. 109- É considerado desaparecido o policial-militar que, no desempenho de q
 
 Art. 1ll - O palicial-militar da ativa que foi ou vier a ser reformado - por doença, moléstia ou enfermidade que o torne total ou permanente inválido para qualquer trabalho e sem possibilidade de provar os meios de sua subsistência du rante o período em que, por êsse motivo, se encontrar recolhido a Asilo ou inter nado em Instituição apropriada, militar ou não, fará jus a un auxilio-invalidez.
 
-**§ 18** - quando, por deficiência hospitalar, ou prescrição médica, comprova da por Junta :ilitar de Saúde, o policial-militar nas condições acima receber t- tratamento na própria residência, também fará jus ao auxilio -invalidez.
+**§ 1º** - quando, por deficiência hospitalar, ou prescrição médica, comprova da por Junta :ilitar de Saúde, o policial-militar nas condições acima receber t- tratamento na própria residência, também fará jus ao auxilio -invalidez.
 
-**§ 20** - O valor do auxilio-invalidez e a forma de seu pagamento serão regu lados en lei específica.
+**§ 2º** - O valor do auxilio-invalidez e a forma de seu pagamento serão regu lados en lei específica.
 
 ### TÍTULO VII Das disposições Finais e Transitórias
 

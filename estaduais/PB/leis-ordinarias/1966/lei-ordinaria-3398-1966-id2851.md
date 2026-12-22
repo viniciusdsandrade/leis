@@ -39,9 +39,9 @@ OFICIAL DATA 113.66
 
 - 2 - sino, serão enquadrados de acôrdo com a classificação estabelecida no anexo II, A proveitaaos os servidores que já vêm exercendo funções correspondentes na E.F.P.
 
-**§ 18** - No prazo de trinta (30) dias, a contar da publicação deg ta Lei, o Poder Executivo expedirá decreto, estabelecendo o enquadramento dos atu ais servidores, com relação noninal e respectiva classificação.
+**§ 1º** - No prazo de trinta (30) dias, a contar da publicação deg ta Lei, o Poder Executivo expedirá decreto, estabelecendo o enquadramento dos atu ais servidores, com relação noninal e respectiva classificação.
 
-**§ 22** - O enquadramento referido no parázrafo precedente será le vado a efeito por um grupo de trabalho, designado pelo Chefe do Poder Executivo e constituido de dois (2) funcionários estáveis da Secretaria de Educação e Cultu - ra, de reconhecida experiência e tirocínio de administração no Serviço Público , sob a presidência de um (1) técnico da Secretaria da Administração Geral.
+**§ 2º** - O enquadramento referido no parázrafo precedente será le vado a efeito por um grupo de trabalho, designado pelo Chefe do Poder Executivo e constituido de dois (2) funcionários estáveis da Secretaria de Educação e Cultu - ra, de reconhecida experiência e tirocínio de administração no Serviço Público , sob a presidência de um (1) técnico da Secretaria da Administração Geral.
 
 **§ 3º** - No enquadramento serão observados os critérios de nature za, complexidade e grau de responsabi!idade de tarefas especificamente atribuidas, atualmente a cada servidor.
 

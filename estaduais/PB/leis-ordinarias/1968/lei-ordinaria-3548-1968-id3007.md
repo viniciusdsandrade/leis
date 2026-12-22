@@ -31,7 +31,7 @@ PUSLY ND D. OFCIAL DESTA DATA Em. 131
 
 - 2 -
 
-**§ 10** - Nos exercícios de 1968 e 1969, o Poder Exe cutivo poderá aplicar até Ncr$5.600.000,00 (cinco milhões e seis centos mil cruzeiros novos) na execução das obras e no pagamento dos encargos financeiros de que trata êste artigo, por conta de dotações orçamentárias globais para despêsas de capital.
+**§ 1º** - Nos exercícios de 1968 e 1969, o Poder Exe cutivo poderá aplicar até Ncr$5.600.000,00 (cinco milhões e seis centos mil cruzeiros novos) na execução das obras e no pagamento dos encargos financeiros de que trata êste artigo, por conta de dotações orçamentárias globais para despêsas de capital.
 
 § 2ª - O Chefe do Poder Executivo, hos exercícios de 7969 e 1970, poderá abrir créditos especiais até o montante de Nor$6.000.000,00 (seis milhões de cruzeiros novos) para fins especificados nesta Lei.
 

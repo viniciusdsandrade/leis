@@ -57,9 +57,9 @@ II - Suplementar, integrado pelos atuais cargos e funções, considerados automa
 
 **§ 49** - O anexo III enumera os cargos em comissão, os símbolos e a retribuição que lhes corresponde. Artigo 59 - O provimento dos cargos efetivos do Quadro Pemanen te de classe única ou inicial de séries de classes, será feito mediante concurso público de provas ou de provas e títulos, ressalvado o disposto nesta lei.
 
-**§ 19** - Além de concurso público, é qualificação essepcral para provimento dos cargos de que trata êste artigo a estabelecida no Anexo I. $ 29 - Os demais requisitos para provimento dos cargos e as a - tribuições, responsabilidades e características de cada classe serão fixados em Decreto. Artigo 69 - Os cargos em comissão gerão providos por ato do Governador do Estado e exercidos em tempo integral, Paragrafo Único - As atribuições, responsabilidades e denominação específica dos cargos em comissão serão defínidas nas leis orgânicas ou nos regimentos das respectivas repartições. Artigo 79 - Para atender aos encargos de chefia, assessoramento, secretariado e outros previstos em lei ou regulamento, o Poder Executivo, obedecidos os níveis fixados no Anexo IV, criará funções gratificadas, cujo exercício sera privativo de servidores do Estado e não conștituirá emprego. $ 19 - O valor da função gratificada será somado aos vencimentos do servidor, enquanto êste exercê-la.
+**§ 1º** - Além de concurso público, é qualificação essepcral para provimento dos cargos de que trata êste artigo a estabelecida no Anexo I. $ 29 - Os demais requisitos para provimento dos cargos e as a - tribuições, responsabilidades e características de cada classe serão fixados em Decreto. Artigo 69 - Os cargos em comissão gerão providos por ato do Governador do Estado e exercidos em tempo integral, Paragrafo Único - As atribuições, responsabilidades e denominação específica dos cargos em comissão serão defínidas nas leis orgânicas ou nos regimentos das respectivas repartições. Artigo 79 - Para atender aos encargos de chefia, assessoramento, secretariado e outros previstos em lei ou regulamento, o Poder Executivo, obedecidos os níveis fixados no Anexo IV, criará funções gratificadas, cujo exercício sera privativo de servidores do Estado e não conștituirá emprego. $ 19 - O valor da função gratificada será somado aos vencimentos do servidor, enquanto êste exercê-la.
 
-**§ 28** - O Poder Executivo regulamentará a classificação das fun - ções gratificadas, om base nos princípios da hierarquia funcional, atribuições, responsabilidades e volume de trabalho. Artigo 89 - A promoção obedecerá aos critérios de merecimento e antiguidade
+**§ 2º** - O Poder Executivo regulamentará a classificação das fun - ções gratificadas, om base nos princípios da hierarquia funcional, atribuições, responsabilidades e volume de trabalho. Artigo 89 - A promoção obedecerá aos critérios de merecimento e antiguidade
 
 **§ 19** - As vagas a serem providas mediante promoção serão distribuidas, em cada caso, na razão de un têrço por antiguida-
 
@@ -151,7 +151,7 @@ I - O enquadramento nos grupos ocupacionais de outros serviços.
 
 II - O enquadramento em classe de grupos ocupacionais do Serviço EDUCAÇÃO que abranjam ramo de ensino diversos do em que se encontrarem à data da publicação desta lei.
 
-**§ 19** - Para efeito de enquadramento, assemelham-se ao Professor de Ensino Médio os que, à data da publicação desta lei, tí verem mais de dez anos de serviço no magistério do ensino médio, na qualidade de Catedrático ou de Professor com exame de suficiência.
+**§ 1º** - Para efeito de enquadramento, assemelham-se ao Professor de Ensino Médio os que, à data da publicação desta lei, tí verem mais de dez anos de serviço no magistério do ensino médio, na qualidade de Catedrático ou de Professor com exame de suficiência.
 
 **§ 29** - Os atuais ocupantes de cargos e funções de magistério que não lograrem enquadramento terão direito, independentemen te de concurso, a ingresso em vaga existente na classe única ou
 

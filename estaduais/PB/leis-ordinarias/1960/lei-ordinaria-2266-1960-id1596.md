@@ -29,7 +29,7 @@ O Presidente da Assembléia faz saber que o Poder Legislativo do Estado decreta 
 
 § 1ª - Os planos de que trata o artigo deteral narão, no periodo respectivo, as linhas fundamentala da políti ea de desenvolvinento e as netas especificas de administração.
 
-**§ 20** - Os planos conterão medidas relativas à colaboração técnies entre os diversos niveia de Govêrno, à coorda nação e contrôle dos setores e atividades adninistrativas e à ava liação e correção das providênolas executivas.
+**§ 2º** - Os planos conterão medidas relativas à colaboração técnies entre os diversos niveia de Govêrno, à coorda nação e contrôle dos setores e atividades adninistrativas e à ava liação e correção das providênolas executivas.
 
 **Art. 38** - Compete ao Conselho Estadual do senvolvimento a elaboração dos planos a que se refere o artigo en terior.
 

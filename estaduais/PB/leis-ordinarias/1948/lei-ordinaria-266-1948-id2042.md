@@ -55,11 +55,11 @@ c) estudar o seu funcionamento e prover as suas necessidades.
 
 **Art. 5º** - O S.J.P. e S.C.G. são constituidos, ca da um, de : Divisão Técnica Divisão Administrativa
 
-**§ 12** - A' Divisão Técnica (D.T.) compete manter, conservar, estudar, projetar, executar e fiscalizar os serviços a cargo do respectivo Saneamento, e compreende : Secção de Agua
+**§ 1º** - A' Divisão Técnica (D.T.) compete manter, conservar, estudar, projetar, executar e fiscalizar os serviços a cargo do respectivo Saneamento, e compreende : Secção de Agua
 
 - 3 - Secção de Esgôto Oficinas.
 
-**§ 20** - A' Divisão Administrativa (D.A.) compe te executar os serviços de expediente, controle do pessoal.e do material, recebimento de taxas e contabilidade do Sanea - mento, e compreende : Secção de Expediente e Pessoal Secção de Material Secção de Recebimento Secção de Contabilidade
+**§ 2º** - A' Divisão Administrativa (D.A.) compe te executar os serviços de expediente, controle do pessoal.e do material, recebimento de taxas e contabilidade do Sanea - mento, e compreende : Secção de Expediente e Pessoal Secção de Material Secção de Recebimento Secção de Contabilidade
 
 **Art. 6º** - Os Serviços de Abastecimento de A- gua, no interior, serão organizados à medida que forem sendo concluidas as respectivas instalações.
 

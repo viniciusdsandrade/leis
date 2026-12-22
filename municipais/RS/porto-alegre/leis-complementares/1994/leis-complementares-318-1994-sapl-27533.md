@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; Processo 1027610276/199
 fonte: "https://legislacao.portoalegre.rs.gov.br/norma/27533"
 fonte_texto: "https://legislacao.portoalegre.rs.gov.br/media/sapl/public/normajuridica/sirel/lc%20318%20fl.%2001.jpg"
 sha256_fonte: "72b316c1e89b6764cc4865ef3b90d3e17d5074ddbfb73f623f870e80b27a0437"
-sha256_texto: "47b70219714962b60f834b7722f1594acfda27059ab0bf7abbdd347e3d05dd3f"
+sha256_texto: "7f22e07bb9668ae823a59e2fcdf6d3162f9cfb5aae663546907773edc979aa47"
 baixado_em: "2026-12-07"
 ---
 
@@ -25,9 +25,9 @@ LEI COMPLEMENTAR Nº 318 Cria o Conselho Municipal de Transportes Urbanos (COMTU
 
 **Art. 1º** - Fica institucionalizado e reformulado o Conselho Municipal de Transportes Urbanos (COMTU).
 
-**§ 19** - VETADO.
+**§ 1º** - VETADO.
 
-**§ 28** - O Conselho contará com infra-estrutura para o atendimento de seus serviços tecnicos e administrativos, deven- previstos recursos no orçamento da Secretaria Municipal do ser dos Transportes (SMT) para este fim.
+**§ 2º** - O Conselho contará com infra-estrutura para o atendimento de seus serviços tecnicos e administrativos, deven- previstos recursos no orçamento da Secretaria Municipal do ser dos Transportes (SMT) para este fim.
 
 **Art. 2º** - O Conselho será constituído por 21 (vin- os seguintes órgãos é entidades: te e um membros, representando
 

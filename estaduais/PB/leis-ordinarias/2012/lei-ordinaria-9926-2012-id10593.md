@@ -267,7 +267,7 @@ II - à apresentação do Certificado Fitossanitário de Origem (CFO) que certif
 
 **Art. 33.** A Defesa Agropecuária poderá, em casos eSpeCIaIS, proibir, restringir ou estabelecer condições para o trânsito de vegetais de peculiar interesse do Estado.
 
-**§ 10** Os vegetais que venham a sofrer restrições titossanitárias deverão, quando em trânsito, estar também acompanhados de Permissão de Trânsito Vegetal (PTV), emitida por Engenheiro Agrônomo.
+**§ 1º** Os vegetais que venham a sofrer restrições titossanitárias deverão, quando em trânsito, estar também acompanhados de Permissão de Trânsito Vegetal (PTV), emitida por Engenheiro Agrônomo.
 
 § 2" A Permissão de Trânsito Vegetal somente poderá ser emitida mediante a apresentação, fundamentada, do respectivo Certificado Fitossanitário de Origem (CFO).
 
@@ -285,7 +285,7 @@ I - pode ser obrigada a retomá-lo ou a fazê-lo retomar ao local de origem;
 
 II - deve cumprir ou fazer cumprir a medida administrativa, sanitária ou sancionatória que lhe seja aplicada, segundo a gravidad."do caso,
 
-**§ 10** O retomo de animal, carga, vegetal e suas partes ou de outro bem ao local de origem:
+**§ 1º** O retomo de animal, carga, vegetal e suas partes ou de outro bem ao local de origem:
 
 I - deve ser feito, neste Estado, mediante o acompanhamento de agente da Defesa Agropecuária ou de terceiro autorizado ou contratado;
 
@@ -445,9 +445,9 @@ c) 200 (duzentas) UFRPB para a infração da pessoa que retira ou rompe, ou que 
 
 d) 100 (cem) UFRPB para a infração da pessoa que adentra ou se movimenta indevidamente no domicílio, estabelecimento ou local interditado, propiciando condições favoráveis para causar ou disseminar doença ou parasito em animal ou pessoa, caso não tenha ocorrido a entrada, saída ou movimentação de animais ou de outros bens.
 
-**§ 10** As penalidades são aplicáveis, alternativa ou cumulativamente, ao proprietário ou ao responsável pelo animal, domicílio, estabelecimento, local ou por outro bem, assim como à pessoa cujo comportamento ilícito está compreendido nas disposições do caput, I, "'c" e '''d'', conforme o caso.
+**§ 1º** As penalidades são aplicáveis, alternativa ou cumulativamente, ao proprietário ou ao responsável pelo animal, domicílio, estabelecimento, local ou por outro bem, assim como à pessoa cujo comportamento ilícito está compreendido nas disposições do caput, I, "'c" e '''d'', conforme o caso.
 
-**§ 20** Nos casos deste artigo, as penalidades não são aplicáveis diante de autorização da autoridade da Defesa Agropecuária do
+**§ 2º** Nos casos deste artigo, as penalidades não são aplicáveis diante de autorização da autoridade da Defesa Agropecuária do
 
 p{ Estado, desde que adotadas as medidas profiláticas necessárias para impedir a incidência ou a disseminação de doença ou de parasito.
 
@@ -477,7 +477,7 @@ animal provindo de outro estabelecimento, domicílio ou local, ainda que situado
 
 c) os nascimentos e mortes de animais e outros eventos ou fatos de interesse.
 
-**§ 10** Penalidades:
+**§ 1º** Penalidades:
 
 I - multa equivalente a 5 ( cinco) UFRPB por unidade de bovino, bubalino, equídeo, ratitas, ou por grupo de dez unidades de ou fração de caprinos, ovinos, suídeo ou de outro animal, ou ainda por lote de 1000 (mil) unidades ou fração de aves ou peixes.
 
@@ -505,7 +505,7 @@ c) à ocorrência de enfermidades, tratamentos, indicações, soluções técnic
 
 d) a outras matérias de interesse da administração, relacionadas com aves, suídeos ou outros animais.
 
-**§ 10** Penalidades:
+**§ 1º** Penalidades:
 
 I - multas equivalentes a:
 
@@ -783,7 +783,7 @@ d) com base ou fundamento em informação ou documento falsificado;
 
 e) com emenda ou rasura não ressalvada expressamente, ou com emenda ou rasura que não é admitida.
 
-**§ 10** Penalidades:
+**§ 1º** Penalidades:
 
 I - multas equivalentes a:
 
@@ -845,7 +845,7 @@ Infração relativa à falta de comprovação de arrendamento, cessão de nso, c
 
 I - multa equivalente a 80 (oitenta) UFRPB.
 
-**§ 10** As penalidades são aplicáveis, alternativa ou cumulativamente, conforme o caso:
+**§ 1º** As penalidades são aplicáveis, alternativa ou cumulativamente, conforme o caso:
 
 I - ao arrendatário, beneficiário do empréstimo, cessionário, comodatário ou locatário; 11 - ao arrendante. cedente, comodante, emprestador ou locador, relativamente aos bens em referência.
 
@@ -943,7 +943,7 @@ b) autorização, certificação, controle, credenciamento, habilitação, homol
 
 11 - indicando domicílio ou estabelecimento fictício, assim considerado aquele que, forjado ou constituído por meio fraudulento ou de ato simulado, não tem existência real para o exercício de atividade com animal ou outro bem:
 
-**§ 10** Penalidades:
+**§ 1º** Penalidades:
 
 I - multas equivalentes a:
 
@@ -1055,7 +1055,7 @@ S3 ~
 
 **Art. 89.** Prescreve em cinco anos a ação da administração objetivando apurar a prática de infrações contra à defesa agropecuária, contada da data da prática do ato, ou, no caso de infração permanente ou continuada, do dia em que esta tiver cessado.
 
-**§ 10** Considera-se iniciada a ação de apuração de infração agropecuária pela administração com a lavratura do auto de infração.
+**§ 1º** Considera-se iniciada a ação de apuração de infração agropecuária pela administração com a lavratura do auto de infração.
 
 § 2" Incide a prescrição no procedimento de apuração do auto de infração paralisado por mais de três anos, pendente de julgamento ou despacho, cujos autos serão arquivados de oficio ou mediante requerimento da parte interessada, sem prejuízo da apuração da responsabilidade funcional decorrente da paralisação. S4
 
@@ -1195,7 +1195,7 @@ Art.l08. A autoridade da defesa agropecuária, mediante decisão fundamentada em
 
 **Art. 109.** Os bens apreendidos deverão ficar sob a guarda do órgão ou entidade responsável pela fiscalização, podendo, excepcionalmente, ser confiados à fiel depositário, até o julgamento do processo administrativo.
 
-**§ 10** A critério da administração, o depósito poderá ser confiado:
+**§ 1º** A critério da administração, o depósito poderá ser confiado:
 
 I - a órgãos e entidades de caráter ambiental, beneficente, científico, cultural, educacional, hospitalar, penal e militar; ou
 
@@ -1371,7 +1371,7 @@ II -lavratura de auto de infração;
 
 III - denúncia, de pessoa natural ou jurídica.
 
-**§ 10** A reclamação poderá ser formulada por procurador com habilitação específica ou pelo cidadão usuário cessionário de direito de pessoa natural ou jurídica.
+**§ 1º** A reclamação poderá ser formulada por procurador com habilitação específica ou pelo cidadão usuário cessionário de direito de pessoa natural ou jurídica.
 
 § 2" O cessionário de direito de pessoa jurídica não poderá formular reclamação em favor da pessoa jurídica cedente.
 
@@ -1475,9 +1475,9 @@ III - por telegrama ou outro meio que assegure a celieza da ciência do interess
 
 **Art. 144.** O auto de infração que apresentar VIClO insanável deverá ser declarado nulo pelo Gerente Executivo da Defesa Agropecuária, que determinará o arquivamento do processo, após o pronunciamento do órgão da Assessoria Jurídica a que esteja vinculado.
 
-**§ 10** Para os efeitos do caput, considera-se vício insanável aquele em que a correção da autuação implica modificação do fato descrito no auto de infração.
+**§ 1º** Para os efeitos do caput, considera-se vício insanável aquele em que a correção da autuação implica modificação do fato descrito no auto de infração.
 
-**§ 20** Nos casos em que o auto de infração for declarado nulo e estiver caracterizada a conduta ou atividade lesiva à defesa agropecuária, deverá ser lavrado novo auto, observadas as regras relativas à prescrição.
+**§ 2º** Nos casos em que o auto de infração for declarado nulo e estiver caracterizada a conduta ou atividade lesiva à defesa agropecuária, deverá ser lavrado novo auto, observadas as regras relativas à prescrição.
 
 **§ 3°** O erro no enquadramento legal da infração não implica vício insanável, podendo ser alterado pela autoridade julgadora mediante decisão fundamentada que retifique o auto de infração.
 
@@ -1553,7 +1553,7 @@ Parágrafo UDlCO. Depois que o processo administrativo for encaminhado para emis
 
 \_ Art. 158. Oferecida ou não a defesa, a autoridade julgadora, no prazo de trinta dias, julgará o auto de infração, oecidindo sobre a aplicação das penalidades.
 
-**§ 10** As medidas administrativas cautelares que forem aplicadas no momento da autuação deverão ser apreciadas no ato decisório, sob pena de ineficácia.
+**§ 1º** As medidas administrativas cautelares que forem aplicadas no momento da autuação deverão ser apreciadas no ato decisório, sob pena de ineficácia.
 
 § 2" A inobserváncia do prazo para julgamento não torna nula a decisão da autoridade julgadora e o processo.
 
@@ -1575,7 +1575,7 @@ Ar!. 159. A decisão deverá ser motivada, com a indicação dos fatos e fundame
 
 **Art. 162.** Da decisão proferida pela autoridade julgadora caberá recurso no prazo de dez dias.
 
-**§ 10** O recurso de que trata este artigo será dirigido à autoridade administrativa julgadora que proferiu a decisão na defesa, a qual, se não a reconsiderar no prazo de cinco dias, o encaminhará ao Conselho de Recurso Agropecuário (CRA).
+**§ 1º** O recurso de que trata este artigo será dirigido à autoridade administrativa julgadora que proferiu a decisão na defesa, a qual, se não a reconsiderar no prazo de cinco dias, o encaminhará ao Conselho de Recurso Agropecuário (CRA).
 
 § 2" A interposição de recurso administrativo independe de caução.
 
@@ -1749,7 +1749,7 @@ IV - manutenção de espaços públicos que tenham como objetivo a defesa agrope
 
 **Art.189.** A decisão sobre o pedido de conversão é discricionária, podendo a administração, em uecisão motivada, deferir ou não o pedido fonnulado, ponderando as circunstãncias atenuantes e agravantes.
 
-**§ 10** São circunstâncias que favorecem a conversão:
+**§ 1º** São circunstâncias que favorecem a conversão:
 
 I - baixo grau de instrução ou escolaridade do agente infrator;
 

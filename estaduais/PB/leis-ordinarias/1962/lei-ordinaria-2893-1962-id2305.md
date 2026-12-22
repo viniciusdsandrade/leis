@@ -31,7 +31,7 @@ O GOVERNADOR DO ESTADO DA PARAIBA I Faço saber que o Poder Legislativo decreta 
 
 **Art. 4º** - Ficam criado vinte (20) cargos de cate dráticos, Padrão "S", ... (VETADO) e correspondentes às diver - sas cadeiras, devendo tais nomeações ser feitas à medida que as mesmas funcionem.
 
-**§ 18** - Para o ato de nomeação, serão exigidos dos candidatos os requisitos na Lei Orgância do Ensino Secundário.
+**§ 1º** - Para o ato de nomeação, serão exigidos dos candidatos os requisitos na Lei Orgância do Ensino Secundário.
 
 PUBLICADO NO D. OFICIAL DESTA DATA 17 62 Em\_
 
@@ -39,11 +39,11 @@ PUBLICADO NO D. OFICIAL DESTA DATA 17 62 Em\_
 
 **§ 2º** - 0 Catedrático está obrigado a ministrar nove (9) aulas semanais, sendo as aulas excedentes pagas con soante fazem os Estabelecimentos Estaduais do Ensino Secundá rio.
 
-**§ 32** - Pode o Govêrno do Estado, tratando-se de turmas suplementares, contratar professores em regime de " pro-laboreiại
+**§ 3º** - Pode o Govêrno do Estado, tratando-se de turmas suplementares, contratar professores em regime de " pro-laboreiại
 
 **Art. 5º** - O corpo administrativo compor-se - á de um Diretor, cargo em comissão, padrão "I"; de um Secretá rio, padrão "R"; de um Bibliotecário, padrão "M"; de um Ar quivista, padrão "M"; cargos isolados de provimento efetivo.
 
-**§ 10** - As nomeações em caráter efetivo, depen derão das condições específicas dos candidatos.
+**§ 1º** - As nomeações em caráter efetivo, depen derão das condições específicas dos candidatos.
 
 **§ 2º** - Os demais funcionários imprescindíveis serão aproveitados dos Quadros do Funcionalismo Público Esta dual.
 

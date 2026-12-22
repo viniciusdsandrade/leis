@@ -23,9 +23,9 @@ O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta 
 
 **Art. 1º** - Ficam reajustados em 1578 (cento e cinquenta e sete por cento) os valores dos níveis iniciais de vencimento, referências, salários, proventos e soldos dos servidores ci vis e militares, ativos e inativos, do Poder Executivo.
 
-**§ 18** - O benefício ora concedido será extensivo aos servidores das Autarquias, Órgãos de Regime Especial e Fundações mantidas pelo Estado.
+**§ 1º** - O benefício ora concedido será extensivo aos servidores das Autarquias, Órgãos de Regime Especial e Fundações mantidas pelo Estado.
 
-**§ 28** - O reajuste de que trata este artigo será efe tuado em duas parcelas iguais, não cumulativas de 78,58 (setenta e oito vírgula cinco por cento), nos meses de agosto e setembro de 1992.
+**§ 2º** - O reajuste de que trata este artigo será efe tuado em duas parcelas iguais, não cumulativas de 78,58 (setenta e oito vírgula cinco por cento), nos meses de agosto e setembro de 1992.
 
 **Art. 2º** - Os cargos de provimento em comissão e as funções de confiança serão reajustados na forma prevista no artigo precedente.
 

@@ -23,7 +23,7 @@ O GOVERNADOR DO ESTADO DA PARAIBAI Faço saber que o Poder Legislativo decreta e
 
 **Art. 1º** - Fica autorizado o Govêrno do Estado, a criar Hospi tais de Pronto Socôrro Odontológico, nas cidades de João Pessoa e Campina Grande e nas que se fizerem necessário.
 
-**§ 19** - O Govêrno do Estado, poderá fazê-lo isoladamente por conta do Estado, ou em acôrdos com as Prefeituras Municipais interessadas no assunto ou ainda, com instituições públicas em geral, e particulares.
+**§ 1º** - O Govêrno do Estado, poderá fazê-lo isoladamente por conta do Estado, ou em acôrdos com as Prefeituras Municipais interessadas no assunto ou ainda, com instituições públicas em geral, e particulares.
 
 **§ 2º** - Os referidos Hospitais, funcionarão em prédios própri os, mas, enquanto não fôr possível as suas construções e instalações, anexos aos Hospitais de Pronto Socôrro, Centros de Saúde, Postos de Higiene ou outras quaisquer unidades médicas, adaptáveis, existentes.
 

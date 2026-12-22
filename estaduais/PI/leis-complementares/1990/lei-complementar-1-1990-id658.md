@@ -269,7 +269,7 @@ I - polícia judiciária e administrativa de seguran ça ;
 
 II - polícia técnica e científica.
 
-**§ 19** - A polícia judiciária e administrativa de se gurança é composta pelas autoridades policiais civis e seus agentes e pelas autoridades administrativas de segurança, competin - do-lhes:
+**§ 1º** - A polícia judiciária e administrativa de se gurança é composta pelas autoridades policiais civis e seus agentes e pelas autoridades administrativas de segurança, competin - do-lhes:
 
 I - a apuração das infrações penais;
 
@@ -277,7 +277,7 @@ II - os serviços cartorarios de estatistica policial e criminal;
 
 III - o exercício das funções de polícia judiciária.
 
-**§ 29** - A polícia técnica e científica é composta pelos auxiliares das autoridades policiais civis, competindo-lhes:
+**§ 2º** - A polícia técnica e científica é composta pelos auxiliares das autoridades policiais civis, competindo-lhes:
 
 I - o apoiamento técnico e científico;
 
@@ -313,7 +313,7 @@ I - polícia judiciária e administrativa de seguran ça ;
 
 II - polícia técnica e cientifica.
 
-**§ 19** - A polícia judiciária e administrativa de se gurança é composta pelas autoridades policiais civis e seus agentes e pelas autoridades administrativas de segurança, competin - do-lhes:
+**§ 1º** - A polícia judiciária e administrativa de se gurança é composta pelas autoridades policiais civis e seus agentes e pelas autoridades administrativas de segurança, competin - do-lhes:
 
 I - a apuração das infrações penais;
 
@@ -321,7 +321,7 @@ II - os serviços cartorários de estatística: policial e criminal;
 
 III - o exercício das funções de polícia judiciária.
 
-**§ 29** - A polícia técnica e científica é composta pelos auxiliares das autoridades policiais civis, competindo-lhes:
+**§ 2º** - A polícia técnica e científica é composta pelos auxiliares das autoridades policiais civis, competindo-lhes:
 
 I - o apoiamento técnico e científico;
 
@@ -347,9 +347,9 @@ IV - os escrivães de polícia. - 05 -
 
 **Art. 20** - Considera-se autoridade policial o dele gado de polícia que, investido por lei, tem a seu cargo a direção das atividades de polícia judiciária e de polícia administrativa' de segurança pública.
 
-**§ 19** - Considera-se agente da autoridade policial o policial civil encarregado da prática de atos investigatórios ou coercitivos, destinados a prevenir ou reprimir infrações penais, sob a direção mediata ou imediata de delegado de polícia. poli -
+**§ 1º** - Considera-se agente da autoridade policial o policial civil encarregado da prática de atos investigatórios ou coercitivos, destinados a prevenir ou reprimir infrações penais, sob a direção mediata ou imediata de delegado de polícia. poli -
 
-**§ 29** - Considera-se auxiliar da autoridade cial, o funcionário policial civil, de nível médio ou superior, en carregado do apoiamento técnico e científico à atividade fim da policia civil.
+**§ 2º** - Considera-se auxiliar da autoridade cial, o funcionário policial civil, de nível médio ou superior, en carregado do apoiamento técnico e científico à atividade fim da policia civil.
 
 **Art. 21** - O ingresso na polícia civil de carreira' será feito na categoria de classe única e nas classes iniciais das categorias desdobráveis em classe, mediante concurso público de provas e de provas e títulos, e curso de formação, promovido pe la Academia de Polícia Civil do Estado do Piauí (APC), facultado a pessoas de ambos os sexos, obedecendo rigorosamente, entre outros, os seguintes requisitos:
 
@@ -369,9 +369,9 @@ a) curso superior de direito, para delegado de policia; - 06 -
 
 **Art. 20** - Considera-se autoridade policial o dele gado de polícia que, investido por lei, tem a seu cargo a direção das atividades de polícia judiciária e de polícia administrativa' de segurança pública.
 
-**§ 19** - Considera-se agente da autoridade policial o policial civil encarregado da prática de atos investigatórios ou coercitivos, destinados a prevenir ou reprimir infrações penais, sob a direção mediata ou imediata de delegado de polícia.
+**§ 1º** - Considera-se agente da autoridade policial o policial civil encarregado da prática de atos investigatórios ou coercitivos, destinados a prevenir ou reprimir infrações penais, sob a direção mediata ou imediata de delegado de polícia.
 
-**§ 29** - Considera-se auxiliar da autoridade poli - cial, o funcionário policial civil, de nível médio ou superior, en carregado do apoiamento técnico e científico à atividade fim polícia civil.
+**§ 2º** - Considera-se auxiliar da autoridade poli - cial, o funcionário policial civil, de nível médio ou superior, en carregado do apoiamento técnico e científico à atividade fim polícia civil.
 
 **Art. 21** - O ingresso na polícia civil de carreira' será feito na categoria de classe única e nas classes iniciais das categorias desdobráveis em classe, mediante concurso público de provas e de provas e títulos, e curso de formação, promovido pe la Academia de Polícia Civil do Estado do Piauí (APC), facultado a pessoas de ambos os sexos, obedecendo rigorosamente, entre outros, os seguintes requisitos:
 
@@ -395,11 +395,11 @@ e) curso de segundo grau do ensino médio, para investigador de polícia, comiss
 
 **Art. 23** - Com a nomeação, o policial civil de car - reira será submetido a estágio probatório de dois anos, durante' os quais serão apuradas as condições de permanência ou não na carreira policial civil do quadro de pessoal da polícia civil do Esta do do Piauí.
 
-**§ 19** - O policial civil de carreira em estágio probatório não poderá exercer cargo em comissão ou função gratificada, salvo os delegados de polícia, nomeados para exercer este cargo.
+**§ 1º** - O policial civil de carreira em estágio probatório não poderá exercer cargo em comissão ou função gratificada, salvo os delegados de polícia, nomeados para exercer este cargo.
 
-**§ 29** - Para efeito de tempo de serviço, será contado o período de curso da Academia de Polícia Civil para o policial civil aprovado no respectivo curso, inicial de sua formação profis sional.
+**§ 2º** - Para efeito de tempo de serviço, será contado o período de curso da Academia de Polícia Civil para o policial civil aprovado no respectivo curso, inicial de sua formação profis sional.
 
-**§ 39** - Antes de atingir dois anos de exercício, incluindo o período do curso de formação na Academia de Polícia, policial civil de carreira que solicitar exoneração deverá ressarcir ao erário estadual, do valor pecuniario correspondente aos cus tos do curso de sua formação profissional, acrescido de juro e a - tualização monetária. - 07 -
+**§ 3º** - Antes de atingir dois anos de exercício, incluindo o período do curso de formação na Academia de Polícia, policial civil de carreira que solicitar exoneração deverá ressarcir ao erário estadual, do valor pecuniario correspondente aos cus tos do curso de sua formação profissional, acrescido de juro e a - tualização monetária. - 07 -
 
 b) curso superior de química, de biologia, de física, de engenharia, de ciências contábeis, de bioquímica, de minero logia, ou de farmácia, para perito criminal;
 
@@ -415,7 +415,7 @@ f) curso do primeiro grau do ensino médio, para a - gente de polícia.
 
 **Art. 23** - Com a nomeação, o policial civil de car - reira será submetido a estágio probatório de dois anos, durante' os quais serão apuradas as condições de permanência ou não na carreira policial civil do quadro de pessoal da polícia civil do Esta do do Piauí.
 
-**§ 19** - 0 policial civil de carreira em estágio probatório não poderá exercer cargo em comissão ou função gratificada, salvo os delegados de policia, nomeados para exercer este cargo.
+**§ 1º** - 0 policial civil de carreira em estágio probatório não poderá exercer cargo em comissão ou função gratificada, salvo os delegados de policia, nomeados para exercer este cargo.
 
 **§ 29** - Para efeito de tempo de serviço, será contado o período de curso da Academia de Polícia Civil para o policial civil aprovado no respectivo curso, inicial de sua formação profis sional.
 
@@ -485,9 +485,9 @@ I - medalha do serviço policial;
 
 II - medalha do mérito policial.
 
-**§ 18** - A medalha do serviço policial será conferida ao policial civil que completar dez anos de serviço prestado sem faltas e sem punições; a medalha do mérito policial será conferida ao policial civil que se destacar pela prática de ato, que mereça registro especial, por excepcional cumprimento do dever da polícia civil.
+**§ 1º** - A medalha do serviço policial será conferida ao policial civil que completar dez anos de serviço prestado sem faltas e sem punições; a medalha do mérito policial será conferida ao policial civil que se destacar pela prática de ato, que mereça registro especial, por excepcional cumprimento do dever da polícia civil.
 
-**§ 29** - As recompensas poderão ser conferidas a outras autoridades ou personalidades que houverem prestado relevan - tes serviços à causa da segurança pública. - 09 -
+**§ 2º** - As recompensas poderão ser conferidas a outras autoridades ou personalidades que houverem prestado relevan - tes serviços à causa da segurança pública. - 09 -
 
 **Art. 26** - Compete aos auxiliares das autoridades po liciais civis: 1 - praticar atos necessários aos procedimentos das perícias policiais criminais, quando requisitados;
 
@@ -507,9 +507,9 @@ I - medalha do serviço policial;
 
 II - medalha do mérito policial.
 
-**§ 19** - A medalha do serviço policial será conferida ao policial civil que completar dez anos de serviço prestado sem faltas e sem punições; a medalha do mérito policial será conferida ao policial civil que se destacar pela prática de ato, que mereça registro especial, por excepcional cumprimento do dever da polícia civil.
+**§ 1º** - A medalha do serviço policial será conferida ao policial civil que completar dez anos de serviço prestado sem faltas e sem punições; a medalha do mérito policial será conferida ao policial civil que se destacar pela prática de ato, que mereça registro especial, por excepcional cumprimento do dever da polícia civil.
 
-**§ 29** - As recompensas poderão ser conferidas a ou- ta autoras à causa da segurança pública. 1), tras autoridades ou personalidades que houverem prestado relevan - - 09 -
+**§ 2º** - As recompensas poderão ser conferidas a ou- ta autoras à causa da segurança pública. 1), tras autoridades ou personalidades que houverem prestado relevan - - 09 -
 
 TITULO III DO PROVIMENTO E DA VACANCIA Capitulo I Do Provimento
 
@@ -629,13 +629,13 @@ Parágrafo Único-O interstício não será exigido quan do houver vaga e não h
 
 **Art. 37** - As promoções nas carreiras policiais serão realizadas a cada seis Meses, alternadamente, à razão de cinquenta por cento por antiguidade e por merecimento - 11 -
 
-**§ 19** - A promoção por antiguidade será determinada pelo tempo de efetivo exercício na classe.
+**§ 1º** - A promoção por antiguidade será determinada pelo tempo de efetivo exercício na classe.
 
-**§ 29** - Havendo fusão de clásses, a antiguidade abrangerá o efetivo exercício na classe anterior.
+**§ 2º** - Havendo fusão de clásses, a antiguidade abrangerá o efetivo exercício na classe anterior.
 
-**§ 30** - Quando o policial civil de carreira for no meado novamente por concurso, a ele é assegurado o tempo de servi ço na classe a que pertencia, para efeito de antiguidade para pro moção.
+**§ 3º** - Quando o policial civil de carreira for no meado novamente por concurso, a ele é assegurado o tempo de servi ço na classe a que pertencia, para efeito de antiguidade para pro moção.
 
-**§ 49** - Ocorrendo empate na antiguidade na classe , terá preferencia o policial de maior tempo de serviço da espécie; havendo, ainda, empate, o de maior tempo de serviço público; persistindo-o o de maior prole; persistindo, ainda, o mais idoso, su cessivamente.
+**§ 4º** - Ocorrendo empate na antiguidade na classe , terá preferencia o policial de maior tempo de serviço da espécie; havendo, ainda, empate, o de maior tempo de serviço público; persistindo-o o de maior prole; persistindo, ainda, o mais idoso, su cessivamente.
 
 **Art. 38** - Para efeito de apuração de antiguidade na classe, será considerado como de efetivo exercicio, o afastamento previsto no artigo 161.
 
@@ -653,7 +653,7 @@ Parágrafo Único - O policial civil transferido de uma categoria para outra lev
 
 **Art. 44** - A lista para promoção por merecimento con terá tantos nomes quantos forem as vagas, mais dois para cada vaga. - 12 -
 
-**§ 19** - A promoção por antiguidade será determinada pelo tempo de efetivo exercício na classe.
+**§ 1º** - A promoção por antiguidade será determinada pelo tempo de efetivo exercício na classe.
 
 **§ 29** - Havendo fusão de clásses, a antiguidade abrangerá o efetivo exercício na classe anterior.
 
@@ -677,9 +677,9 @@ Parágrafo Único - O policial civil transferido de uma categoria para outra lev
 
 **Art. 44** - A lista para promoção por merecimento con terá tantos nomes quantos forem as vagas, mais dois para cada vaga. - 12 -
 
-**§ 19** - Figurando o policial em três listas consecutivas ou cinco alternadamente, a ele é assegurado o direito à promo ção por merecimento.
+**§ 1º** - Figurando o policial em três listas consecutivas ou cinco alternadamente, a ele é assegurado o direito à promo ção por merecimento.
 
-**§ 29** - Para cada promoção por merecimento será avaliado novamente o mérito.
+**§ 2º** - Para cada promoção por merecimento será avaliado novamente o mérito.
 
 **Art. 45** - Será declarado promovido o policial civil que vier a falecer ou se aposentar sem que tenha sido efetivada a promoção que lhe cabia.
 
@@ -687,9 +687,9 @@ Parágrafo Único - O policial civil transferido de uma categoria para outra lev
 
 **Art. 47** - Em benefício daquele a quem de direito ca bia a promoção será declarado sem efeito o ato que houver decretado indevidamente a promoção.
 
-**§ 19** - O policial civil promovido indevidamente não ficará obrigado a restituir o que houver recebido a maior.
+**§ 1º** - O policial civil promovido indevidamente não ficará obrigado a restituir o que houver recebido a maior.
 
-**§ 28** - Aquele a quem cabia a promoção será indeniza do da diferença do vencimento ou remuneração a qual tiver direito.
+**§ 2º** - Aquele a quem cabia a promoção será indeniza do da diferença do vencimento ou remuneração a qual tiver direito.
 
 ##### Seção IV Da progressão horizontal
 
@@ -707,9 +707,9 @@ II - de delegado de segunda classe para delegado de primeira classe;
 
 III - de delegado de polícia de primeira classe a delegado de classe especial; - 13 -
 
-**§ 19** - Figurando o policial em três listas consecutivas ou cinco alternadamente, a ele é assegurado o direito à promo ção por merecimento.
+**§ 1º** - Figurando o policial em três listas consecutivas ou cinco alternadamente, a ele é assegurado o direito à promo ção por merecimento.
 
-**§ 29** - Para cada promoção por merecimento será avaliado novamente o mérito.
+**§ 2º** - Para cada promoção por merecimento será avaliado novamente o mérito.
 
 **Art. 45** - Será declarado promovido o policial civil que vier a falecer ou se aposentar sem que tenha sido efetivada a promoção que lhe cabia.
 
@@ -717,17 +717,17 @@ III - de delegado de polícia de primeira classe a delegado de classe especial; 
 
 **Art. 47** - Em benefício daquele a quem de direito ca bia a promoção será declarado sem efeito o ato que houver decretado indevidamente a promoção.
 
-**§ 10** - O policial civil promovido indevidamente não ficará obrigado a restituir o que houver recebido a maior.
+**§ 1º** - O policial civil promovido indevidamente não ficará obrigado a restituir o que houver recebido a maior.
 
-**§ 28** - Aquele a quem cabia a promoção será indeniza do da diferença do vencimento ou remuneração a qual tiver direito.
+**§ 2º** - Aquele a quem cabia a promoção será indeniza do da diferença do vencimento ou remuneração a qual tiver direito.
 
 ##### Seção IV Da progressão horizontal
 
 **Art. 48** - Progressão horizontal é a elevação defini. da no inciso I, do artigo 34.
 
-**§ 19** - A elevação será rigorosamente cumprida na for ma da lei.
+**§ 1º** - A elevação será rigorosamente cumprida na for ma da lei.
 
-**§ 29** - As categorias a que se referem estes disposi tivos, pertinentes a progressão horizontal, são as desdobráveis em classe, constante do artigo 11.
+**§ 2º** - As categorias a que se referem estes disposi tivos, pertinentes a progressão horizontal, são as desdobráveis em classe, constante do artigo 11.
 
 **Art. 49** - A promoção por progressão horizontal será feita:
 
@@ -753,11 +753,11 @@ IX - de papiloscopista policial de segunda classe à primeira classe.
 
 **Art. 50** - Promoção por progressão vertical, é a ele vação a cargo afim, imediatamente superior, inicial de outra categoria, pertencente à mesma linha de atividadespoliciais civis.
 
-**§ 19** - As linhas de atividades policiais civis são as constantes do artigo 11.
+**§ 1º** - As linhas de atividades policiais civis são as constantes do artigo 11.
 
-**§ 29** - A elevação na forma de progressão vertical , será rigorosamente obedecida na forma dos dispositivos desta se - ção.
+**§ 2º** - A elevação na forma de progressão vertical , será rigorosamente obedecida na forma dos dispositivos desta se - ção.
 
-**§ 39** - O policial civil em estágio probatório não te rá a promoção vertical, ainda que haja vaga e não haja candidatoha bilitado para ocupá-la.
+**§ 3º** - O policial civil em estágio probatório não te rá a promoção vertical, ainda que haja vaga e não haja candidatoha bilitado para ocupá-la.
 
 **Art. 51** - As nomeações por promoção vertical abrangerão apenas a metade das vagas existentes na classe inicial das respectivas categorias, restando a outra metade para preenchimento por concurso público.
 
@@ -785,11 +785,11 @@ IX - de papiloscopista policial de segunda classe à primeira classe.
 
 **Art. 50** - Promoção por progressão vertical, é a ele vação a cargo afim, imediatamente superior, inicial de outra categoria, pertencente à mesma linha de atividadespoliciais civis.
 
-**§ 10** - As linhas de atividades policiais civis são as constantes do artigo 11.
+**§ 1º** - As linhas de atividades policiais civis são as constantes do artigo 11.
 
-**§ 20** - A elevação na forma de progressão vertical , sera rigorosamente obedecida na forma dos dispositivos desta se - ção.
+**§ 2º** - A elevação na forma de progressão vertical , sera rigorosamente obedecida na forma dos dispositivos desta se - ção.
 
-**§ 39** - 0 policial civil em estágio probatório não te rá a promoção vertical, ainda que haja vaga e não haja candidato ha bilitado para ocupá-la.
+**§ 3º** - 0 policial civil em estágio probatório não te rá a promoção vertical, ainda que haja vaga e não haja candidato ha bilitado para ocupá-la.
 
 **Art. 51** - As nomeações por promoção vertical abrangerão apenas a metade das vagas existentes na classe inicial das respectivas categorias, restando a outra metade para preenchimento por concurso público.
 
@@ -855,29 +855,29 @@ Seção VIT Do aproveitamento
 
 **Art. 55** - O aproveitamento será feito sendo que a administração obrigada a efetivá-lo na primeira oportu nidade que surgir, assegurado ao policial civil o direito ao aproveitamento no cargo anteriormente por ele ocupado, na hipótese de vir o cargo a ser restabelecido.
 
-**§ 18** - O aproveitamento dependerá de prova de capacidade mediante inspeção médica. - 15 -
+**§ 1º** - O aproveitamento dependerá de prova de capacidade mediante inspeção médica. - 15 -
 
-**§ 29** - Provada a incapacidade definitiva em inspeção médica, será decretada a aposentadoria.
+**§ 2º** - Provada a incapacidade definitiva em inspeção médica, será decretada a aposentadoria.
 
-**§ 39** - Será tornado sem efeito o aproveitamento, não cessada a disponibilidade do policial civil que, aproveitado, tomar posse dentro dos prazos legais.
+**§ 3º** - Será tornado sem efeito o aproveitamento, não cessada a disponibilidade do policial civil que, aproveitado, tomar posse dentro dos prazos legais.
 
 ##### Seção VIII Da reversão
 
 **Art. 56** - Reversão é o ato pelo qual o policial civil aposentado reingressa no serviço, após verificação em processo, de que não subsistem os motivos determinantes da aposentadoria.
 
-**§ 19** - A reversão ocorrerá a pedido ou ex-offício.
+**§ 1º** - A reversão ocorrerá a pedido ou ex-offício.
 
-**§ 28** - Não se procederá a reversão ex-offício se policial civil na inatividade contar mais de vinte e cinco anos de serviço público e tiver mais de cinquenta e cinco anos de idade.
+**§ 2º** - Não se procederá a reversão ex-offício se policial civil na inatividade contar mais de vinte e cinco anos de serviço público e tiver mais de cinquenta e cinco anos de idade.
 
-**§ 39** - Não poderá efetuar-se a reversão sem que, mediante inspeção médica, fique comprovada a capacidade do policial ' civil para o exercício da função pólicial civil.
+**§ 3º** - Não poderá efetuar-se a reversão sem que, mediante inspeção médica, fique comprovada a capacidade do policial ' civil para o exercício da função pólicial civil.
 
-**§ 49** - Após processo regular, será cassada a aposentadoria do policial civil que, revertendo, não tomar posse dentro do prazo legal.
+**§ 4º** - Após processo regular, será cassada a aposentadoria do policial civil que, revertendo, não tomar posse dentro do prazo legal.
 
 **Art. 57** - A reversão será feita para cargo da mesma denominação.
 
-**§ 18** - Em casos especiais, poderá o policial civil aposentado reverter ao serviço em cargo compatível, pela sua nature za e vencimentos, com o anteriormente ocupado.
+**§ 1º** - Em casos especiais, poderá o policial civil aposentado reverter ao serviço em cargo compatível, pela sua nature za e vencimentos, com o anteriormente ocupado.
 
-**§ 29** - A reversão ex-offício não poderá ter lugar em cargo de vencimentos e vantagens inferiores aos proventos da aposen tadoria.
+**§ 2º** - A reversão ex-offício não poderá ter lugar em cargo de vencimentos e vantagens inferiores aos proventos da aposen tadoria.
 
 **Art. 58** - A reversão do policial civil dependerá da existência de vaga.
 
@@ -893,19 +893,19 @@ Seção VIT Do aproveitamento
 
 **Art. 56** - Reversão é o ato pelo qual o policial civil aposentado reingressa no serviço, após verificação em processo, de que não subsistem os motivos determinantes da aposentadoria.
 
-**§ 19** - A reversão ocorrerá a pedido ou ex-officio.
+**§ 1º** - A reversão ocorrerá a pedido ou ex-officio.
 
-**§ 28** - Não se procederá a reversão ex-offício se policial civil na inatividade contar mais de vinte e cinco anos de serviço público e tiver mais de cinquenta e cinco anos de idade.
+**§ 2º** - Não se procederá a reversão ex-offício se policial civil na inatividade contar mais de vinte e cinco anos de serviço público e tiver mais de cinquenta e cinco anos de idade.
 
-**§ 30** - Não poderá efetuar-se a reversão sem que, mediante inspeção médica, fique comprovada a capacidade do policial ' civil para o exercício da função pólicial civil.
+**§ 3º** - Não poderá efetuar-se a reversão sem que, mediante inspeção médica, fique comprovada a capacidade do policial ' civil para o exercício da função pólicial civil.
 
-**§ 49** - Após processo regular, será cassada a aposentadoria do policial civil que, revertendo, não tomar posse dentro do prazo legal.
+**§ 4º** - Após processo regular, será cassada a aposentadoria do policial civil que, revertendo, não tomar posse dentro do prazo legal.
 
 **Art. 57** - A reversão será feita para cargo da mesma denominação.
 
-**§ 19** - Em casos especiais, poderá o policial civil aposentado reverter ao serviço em cargo compatível, pela sua nature za e vencimentos, com o anteriormente ocupado.
+**§ 1º** - Em casos especiais, poderá o policial civil aposentado reverter ao serviço em cargo compatível, pela sua nature za e vencimentos, com o anteriormente ocupado.
 
-**§ 29** - A reversão ex-offício não poderá ter lugar em cargo de vencimentos e vantagens inferiores aos proventos da aposen tadoria.
+**§ 2º** - A reversão ex-offício não poderá ter lugar em cargo de vencimentos e vantagens inferiores aos proventos da aposen tadoria.
 
 **Art. 58** - A reversão do policial civil dependerá da existência de vaga.
 
@@ -923,15 +923,15 @@ Parágrafo Único - Não haverá posse, mais simples ano tações no registro de
 
 **Art. 61** - O policial civil nomeado deverá tomar posse no prazo de trinta dias, contados da publicação do respectivo a- to, no Diario Oficial do Estado do Piaui.
 
-**§ 19** - A requerimento do nomeado ou de seu representante legal, a autoridade competente para dar posse poderá prorro - gar o prazo até o máximo de trinta dias, contados da data de seu tér mino.
+**§ 1º** - A requerimento do nomeado ou de seu representante legal, a autoridade competente para dar posse poderá prorro - gar o prazo até o máximo de trinta dias, contados da data de seu tér mino.
 
-**§ 29** - A posse será solene, compreendendo na primeira investidura o compromisso policial civil, assinatura do termo de posse, e entrega de credenciais e da arma de serviço.
+**§ 2º** - A posse será solene, compreendendo na primeira investidura o compromisso policial civil, assinatura do termo de posse, e entrega de credenciais e da arma de serviço.
 
-**§ 39** - 0 ato de posse será presidido pelo Secretá - rio de Segurança ou por autoridade policial ou administrativa de se gurança por ele designado.
+**§ 3º** - 0 ato de posse será presidido pelo Secretá - rio de Segurança ou por autoridade policial ou administrativa de se gurança por ele designado.
 
-**§ 49** - O compromisso assumido, por ocasião da soleni dade de posse é o seguinte: "Prometo observar e fazer observar rigo rosa obediência às leis, especialmente às normas contidas no ESTATU TO DOS POLICIAIS CIVIS DO ESTADO DO PIAUÍ, desempenhar minhas funções com desprendimento e probidade, respeitar a disciplina e a hierarquia policial civil e zelar pela reputação e honorabilidade do órgão policial a que ora passo a servir".
+**§ 4º** - O compromisso assumido, por ocasião da soleni dade de posse é o seguinte: "Prometo observar e fazer observar rigo rosa obediência às leis, especialmente às normas contidas no ESTATU TO DOS POLICIAIS CIVIS DO ESTADO DO PIAUÍ, desempenhar minhas funções com desprendimento e probidade, respeitar a disciplina e a hierarquia policial civil e zelar pela reputação e honorabilidade do órgão policial a que ora passo a servir".
 
-**§ 59** - Sempre que possível a Secretaria de Segurança pontado comuna do do nervidores do septo NRTY realizará solenidade de posse conjunta, na existência de mais de um empossado, perante a comunidade de servidores do órgão. - 17 -
+**§ 5º** - Sempre que possível a Secretaria de Segurança pontado comuna do do nervidores do septo NRTY realizará solenidade de posse conjunta, na existência de mais de um empossado, perante a comunidade de servidores do órgão. - 17 -
 
 vidades inerentes de seu cargo, com ressarcimento dos vencimentos e vantagens, e todos os direitos de seu cargo.
 
@@ -945,17 +945,17 @@ Parágrafo Único - Não haverá posse, mais simples ano tações no registro de
 
 **Art. 61** - O policial civil nomeado deverá tomar posse no prazo de trinta dias, contados da publicação do respectivo a- to, no Diário Oficial do Estado do Piauí.
 
-**§ 19** - A requerimento do nomeado ou de seu representante legal, a autoridade competente para dar posse poderá prorro - gar o prazo até o máximo de trinta dias, contados da data de seu tér mino.
+**§ 1º** - A requerimento do nomeado ou de seu representante legal, a autoridade competente para dar posse poderá prorro - gar o prazo até o máximo de trinta dias, contados da data de seu tér mino.
 
-**§ 29** - A posse será solene, compreendendo na primeira investidura o compromisso policial civil, assinatura do termo de posse, e entrega de credenciais e da arma de serviço.
+**§ 2º** - A posse será solene, compreendendo na primeira investidura o compromisso policial civil, assinatura do termo de posse, e entrega de credenciais e da arma de serviço.
 
-**§ 39** - 0 ato de posse será presidido pelo Secretá - rio de Segurança ou por autoridade policial ou administrativa de se gurança por ele designado.
+**§ 3º** - 0 ato de posse será presidido pelo Secretá - rio de Segurança ou por autoridade policial ou administrativa de se gurança por ele designado.
 
-**§ 49** - O compromisso assumido, por ocasião da soleni dade de posse é o seguinte: "Prometo observar e fazer observar rigo rosa obediência às leis, especialmente às normas contidas no ESTATU TO DOS POLICIAIS CIVIS DO ESTADO DO PIAUÍ, desempenhar minhas funções com desprendimento e probidade, respeitar a disciplina e hierarquia policial civil e zelar pela reputação e honorabilidade do órgão policial a que ora passo a servir".
+**§ 4º** - O compromisso assumido, por ocasião da soleni dade de posse é o seguinte: "Prometo observar e fazer observar rigo rosa obediência às leis, especialmente às normas contidas no ESTATU TO DOS POLICIAIS CIVIS DO ESTADO DO PIAUÍ, desempenhar minhas funções com desprendimento e probidade, respeitar a disciplina e hierarquia policial civil e zelar pela reputação e honorabilidade do órgão policial a que ora passo a servir".
 
-**§ 59** - Sempre que possível a Secretaria de Segurança apoiado perante a comuniando de servidores de rio KY realizará solenidade de posse conjunta, na existência de mais de um - 17 -
+**§ 5º** - Sempre que possível a Secretaria de Segurança apoiado perante a comuniando de servidores de rio KY realizará solenidade de posse conjunta, na existência de mais de um - 17 -
 
-**§ 69** - 0 policial civil é obrigado a declarar, por escrito, no ato de sua posse, os bens e valores que constituem o seu patrimônio.
+**§ 6º** - 0 policial civil é obrigado a declarar, por escrito, no ato de sua posse, os bens e valores que constituem o seu patrimônio.
 
 **Art. 62** - São competentes para dar posse:
 
@@ -971,9 +971,9 @@ I - da data da publicação do ato, no caso de reinte gração;
 
 II - da data de posse, nos demais casos.
 
-**§ 19** - 0 prazo poderá ser prorrogado por mais trinta dias.
+**§ 1º** - 0 prazo poderá ser prorrogado por mais trinta dias.
 
-**§ 28** - No interesse do serviço policial, o Secretário de Segurança poderá fixar data para o início do exercício, den tro do prazo do parágrafo anterior.
+**§ 2º** - No interesse do serviço policial, o Secretário de Segurança poderá fixar data para o início do exercício, den tro do prazo do parágrafo anterior.
 
 **Art. 64** - Os policiais civis terão exercício em qualquer repartição policial, da secretaria de Segurança, na capital'ou no interior do Estado, em que forem lotados.
 
@@ -997,9 +997,9 @@ I - da data da publicação do ato, no caso de reinte gração;
 
 Il - da data de posse, nos demais casos.
 
-**§ 19** - O prazo poderá ser prorrogado por mais trinta dias.
+**§ 1º** - O prazo poderá ser prorrogado por mais trinta dias.
 
-**§ 29** - No interesse do serviço policial, o Secretário de Segurança poderá fixar data para o inicio do exercício,den tro do prazo do parágrafo anterior.
+**§ 2º** - No interesse do serviço policial, o Secretário de Segurança poderá fixar data para o inicio do exercício,den tro do prazo do parágrafo anterior.
 
 **Art. 64** - Os policiais civis terão exercício em qualquer repartição policial, da Secretaria de segurança, na capital'ou no interior do Estado, em que forem lotados.
 
@@ -1041,9 +1041,9 @@ b) na hipótese do disposto nas constituições federal e estadual;
 
 c) quando se tratar de cargo em comissão.
 
-**§ 18** - No caso previsto no inciso II, alinea "c", policial civil de carreira será exonerado apenas do cargo em comissão.
+**§ 1º** - No caso previsto no inciso II, alinea "c", policial civil de carreira será exonerado apenas do cargo em comissão.
 
-**§ 20** - Em se tratando de função gratificada, o policial civil, será destituído apenas desta. - 19 -
+**§ 2º** - Em se tratando de função gratificada, o policial civil, será destituído apenas desta. - 19 -
 
 Parágrafo Único - O exercício do cargo, neste caso, independe de posse, e só gerará direito para efeito de tempo de ser viço, se aprovado o policial civil no respectivo curso de sua forma çao profissional. Capitulo IV Da vacância
 
@@ -1079,9 +1079,9 @@ b) na hipótese do disposto nas constituições federal e estadual;
 
 c) quando se tratar de cargo em comissão.
 
-**§ 18** - No caso previsto no inciso II, alinea "c", policial civil de carreira sera exonerado apenas do cargo em comissão.
+**§ 1º** - No caso previsto no inciso II, alinea "c", policial civil de carreira sera exonerado apenas do cargo em comissão.
 
-**§ 29** -Em se tratando de função gratificada, o policial civil, sera destituido apenas desta. - 19 -
+**§ 2º** -Em se tratando de função gratificada, o policial civil, sera destituido apenas desta. - 19 -
 
 ##### Seção III Da demissão
 
@@ -1109,9 +1109,9 @@ a) após trinta anos de serviço, desde que conte, pelo menos, vinte anos de exe
 
 b) após vinte e cinco anos de serviço em cargo de natureza policial.
 
-**§ 19** - Serão computados em dobro, para os efeitos le gais, exceto para efeito de promoção, os periodos de licença espe cial por tempo de serviço, e de férias não gozadas.
+**§ 1º** - Serão computados em dobro, para os efeitos le gais, exceto para efeito de promoção, os periodos de licença espe cial por tempo de serviço, e de férias não gozadas.
 
-**§ 29** - Será computado, para os efeitos legais, período em que o policial haja servido em outro órgão da administra ção, na forma do artigo 149. - 20 -
+**§ 2º** - Será computado, para os efeitos legais, período em que o policial haja servido em outro órgão da administra ção, na forma do artigo 149. - 20 -
 
 ##### Seção III Da demissão
 
@@ -1139,13 +1139,13 @@ a) após trinta anos de serviço, desde que conte, pelo menos, vinte anos de exe
 
 b) após vinte e cinco anos de serviço em cargo de natureza policial.
 
-**§ 19** - Serão computados em dobro, para os efeitos le gais, exceto para efeito de promoção, os períodos de licença espe cial por tempo de serviço, e de férias não gozadas.
+**§ 1º** - Serão computados em dobro, para os efeitos le gais, exceto para efeito de promoção, os períodos de licença espe cial por tempo de serviço, e de férias não gozadas.
 
-**§ 29** - Será computado, para os efeitos legais, período em que o policial haja servido em outro órgão da adninistra ção, na forma do artigo 149. - 20 -
+**§ 2º** - Será computado, para os efeitos legais, período em que o policial haja servido em outro órgão da adninistra ção, na forma do artigo 149. - 20 -
 
-**§ 38** - Os proventos da aposentadoria do policial se rão revistos, na mesma proporção e na mesma data, sempre que se modificar a remuneração dos policiais civis em atividade, sendo tam bém estendido aos inativos quaisquer benefícios ou vantagens pos teriormente concedidos aos policiais civis em atividade, inclusive quando decorrentes da transformação ou reclassificação do cargo ou função em que se deu a aposentadoria, na forma da lei.
+**§ 3º** - Os proventos da aposentadoria do policial se rão revistos, na mesma proporção e na mesma data, sempre que se modificar a remuneração dos policiais civis em atividade, sendo tam bém estendido aos inativos quaisquer benefícios ou vantagens pos teriormente concedidos aos policiais civis em atividade, inclusive quando decorrentes da transformação ou reclassificação do cargo ou função em que se deu a aposentadoria, na forma da lei.
 
-**§ 49** - O benefício da pensão por morte do policial civil corresponderá à totalidade dos vencimentos ou proventos do policial civil falecido, até o limite estabelecido em lei, observa do o disposto no parágrafo anterior.
+**§ 4º** - O benefício da pensão por morte do policial civil corresponderá à totalidade dos vencimentos ou proventos do policial civil falecido, até o limite estabelecido em lei, observa do o disposto no parágrafo anterior.
 
 **Art. 74** - O policial civil aposentado terá seus proventos revistos nas mesmas condições e bases de percentuais da revi são do vencimento e das vantagens do policial civil do serviço ativo.
 
@@ -1321,9 +1321,9 @@ IV - decorrido o prazo constante do inciso II, será o auxílio funeral pago ao 
 
 **Art. 93** - O auxílio acidente é devido ao policial civil de carreira acidentado no exercício de sua função.
 
-**§ 19** - O auxilio é a indenização correspondente a um salário referência vigente na data do acidente, pago ao policial ci vil que vier a sofrer acidente em razão de serviço, no exercício de sua função, e de que resulte incapacidade por um período de até trinta dias.
+**§ 1º** - O auxilio é a indenização correspondente a um salário referência vigente na data do acidente, pago ao policial ci vil que vier a sofrer acidente em razão de serviço, no exercício de sua função, e de que resulte incapacidade por um período de até trinta dias.
 
-**§ 29** - Se, em razão do acidente, o policial civil ficar incapacitado por um período de até cento e vinte dias, essa indenização será de trinta por cento do vencimento básico do poli cial acidentado. - 24 -
+**§ 2º** - Se, em razão do acidente, o policial civil ficar incapacitado por um período de até cento e vinte dias, essa indenização será de trinta por cento do vencimento básico do poli cial acidentado. - 24 -
 
 **§ 19** - O auxílio funeral é o equivalente a dois salários referência, vigentesna data do óbito.
 
@@ -1341,11 +1341,11 @@ IV - decorrido o prazo constante do inciso II, será o auxílio funeral pago ao 
 
 **Art. 93** - O auxílio acidente é devido ao policial civil de carreira acidentado no exercício de sua função.
 
-**§ 19** - O auxilio é a indenização correspondente a um salário referência vigente na data do acidente, pago ao policial ci vil que vier a sofrer acidente em razão de serviço, no exercício de sua função, e de que resulte incapacidade por um período de até trinta dias.
+**§ 1º** - O auxilio é a indenização correspondente a um salário referência vigente na data do acidente, pago ao policial ci vil que vier a sofrer acidente em razão de serviço, no exercício de sua função, e de que resulte incapacidade por um período de até trinta dias.
 
-**§ 29** - Se, em razão do acidente, o policial civil ficar incapacitado por um período de até cento e vinte dias, essa indenização será de trinta por cento do vencimento básico do poli cial acidentado. - 24-
+**§ 2º** - Se, em razão do acidente, o policial civil ficar incapacitado por um período de até cento e vinte dias, essa indenização será de trinta por cento do vencimento básico do poli cial acidentado. - 24-
 
-**§ 38** - O acidente do policial de que trata o § 19, deverá ser atestado por médico credenciado e comunicado pelo chefe do órgão a que pertença o policial civil acidentado, devendo ser homologado pelo Secretário de Segurança.
+**§ 3º** - O acidente do policial de que trata o § 19, deverá ser atestado por médico credenciado e comunicado pelo chefe do órgão a que pertença o policial civil acidentado, devendo ser homologado pelo Secretário de Segurança.
 
 **Art. 94** - 0 policial civil fará jus ao salário-famí- lia, na forma estabelecida para os demais funcionários públicos civis do Estado do Piaui.
 
@@ -1407,9 +1407,9 @@ Parágrafo Único - A gratificação será calculada à razão de setenta por ce
 
 **Art. 100** - 0 policial civil fará jus a uma gratificação por curso de formação, reciclagem, especialização e outros a fins, cursados na Escola de Polícia Civil do Estado do Piauí, e em academias de polícia, nacional ou estrangeiras, com duração de pelo menos trinta horas aula.
 
-**§ 10** - A gratificação é devida ao policial civil em virtude de este haver, com a realização dos cursos, proporcionado' ao serviço policial civil aprimoramentos profissionais.
+**§ 1º** - A gratificação é devida ao policial civil em virtude de este haver, com a realização dos cursos, proporcionado' ao serviço policial civil aprimoramentos profissionais.
 
-**§ 29** - A gratificação será calculada à razão de dez por cento sobre o vencimento básico do policial civil de carreira, por cada curso, realizado, não podendo ultrapassar, para efeito de gratificação, o número de cinco cursos.
+**§ 2º** - A gratificação será calculada à razão de dez por cento sobre o vencimento básico do policial civil de carreira, por cada curso, realizado, não podendo ultrapassar, para efeito de gratificação, o número de cinco cursos.
 
 **Art. 101** - 0 policial civil fará jus à gratificação de adicional por tempo de serviço, obedecendo à seguinte tabela:
 
@@ -1433,9 +1433,9 @@ VII - após trinta anos, dois por cento para cada novo ano de exercício. TITULO
 
 **Art. 100** - 0 policial civil fará jus a uma gratificação por curso de formação, reciclagem, especialização e outros a fins, cursados na Escola de Polícia Civil do Estado do Piauí, e em academias de polícia, nacional ou estrangeiras, com duração de pelo menos trinta horas aula.
 
-**§ 10** - A gratificação é devida ao policial civil em virtude de este haver, com a realização dos cursos, proporcionado' ao serviço policial civil aprimoramentos profissionais.
+**§ 1º** - A gratificação é devida ao policial civil em virtude de este haver, com a realização dos cursos, proporcionado' ao serviço policial civil aprimoramentos profissionais.
 
-**§ 29** - A gratificação será calculada à razão de dez por cento sobre o vencimento básico do policial civil de carreira, por cada curso, realizado, não podendo ultrapassar, para efeito de gratificação, o número de cinco cursos.
+**§ 2º** - A gratificação será calculada à razão de dez por cento sobre o vencimento básico do policial civil de carreira, por cada curso, realizado, não podendo ultrapassar, para efeito de gratificação, o número de cinco cursos.
 
 **Art. 101** - 0 policial civil fará jus à gratificação de adicional por tempo de serviço, obedecendo à seguinte tabela:
 
@@ -1667,9 +1667,9 @@ XVII - dar informações falsas a seus pares, principalmente a seus superiores h
 
 **Art. 108** - A responsabilidade civil decorre de procedimento doloso ou culposo, que importe em prejuízo do Estado ou de terceiro.
 
-**§ 18** - A indenização de prejuízo causada pelo policial civil ao erário estadual no que exceder as forças da fiança po derá ser liquidada mediante desconto em prestações mensais não exce dentes da décima parte da remuneração, à míngua de outros bens que respondam pela indenização.
+**§ 1º** - A indenização de prejuízo causada pelo policial civil ao erário estadual no que exceder as forças da fiança po derá ser liquidada mediante desconto em prestações mensais não exce dentes da décima parte da remuneração, à míngua de outros bens que respondam pela indenização.
 
-**§ 29** - Tratando-se de dano causado a terceiros, res ponde o policial civil perante o erário público em ação regressiva proposta, depois de transitar em julgado a decisão de última instân cia que houver condenado a fazenda estadual aindenizar o terceiro prejudicado.
+**§ 2º** - Tratando-se de dano causado a terceiros, res ponde o policial civil perante o erário público em ação regressiva proposta, depois de transitar em julgado a decisão de última instân cia que houver condenado a fazenda estadual aindenizar o terceiro prejudicado.
 
 **Art. 109** - A responsabilidade penal abrange os cri mes e contravenções imputados ao policial civil nessa qualidade.
 
@@ -1691,9 +1691,9 @@ XVII - dar informações falsas a seus pares, principalmente a seus superiores h
 
 **Art. 108** - A responsabilidade civil decorre de procedimento doloso ou culposo, que importe em prejuizo do Estado ou de terceiro.
 
-**§ 18** - A indenização de prejuízo causada pelo policial civil ao erário estadual no que exceder as forças da fiança po derá ser liquidada mediante desconto em prestações mensais não exce dentes da décima parte da remuneração, à míngua de outros bens que respondam pela indenização.
+**§ 1º** - A indenização de prejuízo causada pelo policial civil ao erário estadual no que exceder as forças da fiança po derá ser liquidada mediante desconto em prestações mensais não exce dentes da décima parte da remuneração, à míngua de outros bens que respondam pela indenização.
 
-**§ 29** - Tratando-se de dano causado a terceiros, res ponde o policial civil perante o erário público em ação regressiva proposta, depois de transitar em julgado a decisão de última instân cia que houver condenado a fazenda estadual aindenizar o terceiro prejudicado.
+**§ 2º** - Tratando-se de dano causado a terceiros, res ponde o policial civil perante o erário público em ação regressiva proposta, depois de transitar em julgado a decisão de última instân cia que houver condenado a fazenda estadual aindenizar o terceiro prejudicado.
 
 **Art. 109** - A responsabilidade penal abrange os cri mes e contravenções imputados ao policial civil nessa qualidade.
 
@@ -1959,11 +1959,11 @@ VI - o subsecretário de segurança, nos casos de suspensão de até quinze dias
 
 **Art. 135** - Aos delegados e aos comissários de polí cia cabe o pedido por escrito, aos seus superiores hierárquicos imedi atos, pela aplicação de repreensão, e de suspensão de até dez dias, de seus subordinados imediatos.
 
-**§ 19** - 0 pedido deverá ser fundamentado em documento que narre detalhadamente o fato, nas suas circunstâncias.
+**§ 1º** - 0 pedido deverá ser fundamentado em documento que narre detalhadamente o fato, nas suas circunstâncias.
 
-**§ 29** - A autoridade rogada observará o pedido, que acatará ou não.
+**§ 2º** - A autoridade rogada observará o pedido, que acatará ou não.
 
-**§ 38** - Sendo falsa a imputação, o suplicante será pu nido disciplinarmente:
+**§ 3º** - Sendo falsa a imputação, o suplicante será pu nido disciplinarmente:
 
 I - com repreensão, se o pedido for verdadeiro, mas incerto, em relação à pessoa; I1 - com suspensão, se o pedido for falso;
 
@@ -1983,11 +1983,11 @@ Parágrafo Único - Não será admitida a reiteração do pedido de revisão do 
 
 **Art. 135** - Aos delegados e aos comissários de poli cia cabe o pedido por escrito, aos seus superiores hierárquicos imedi atos, pela aplicação de repreensão, e de suspensão de até dez dias, de seus subordinados imediatos.
 
-**§ 19** - O pedido deverá ser fundamentado em documento que narre detalhadamente o fato, nas suas circunstâncias.
+**§ 1º** - O pedido deverá ser fundamentado em documento que narre detalhadamente o fato, nas suas circunstâncias.
 
-**§ 29** - A autoridade rogada observará o pedido, que acatará ou não.
+**§ 2º** - A autoridade rogada observará o pedido, que acatará ou não.
 
-**§ 38** - Sendo falsa a imputação, o suplicante será pu nido disciplinarmente:
+**§ 3º** - Sendo falsa a imputação, o suplicante será pu nido disciplinarmente:
 
 I - com repreensão, se o pedido for verdadeiro, mas incerto, em relação à pessoa; I1 - com suspensão, se o pedido for falso;
 
@@ -2011,9 +2011,9 @@ Parágrafo Único - A petição será instruída com as provas de que o requeren
 
 **Art. 141** - Julgada procedente a revisão, poderá ser cancelada ou notificada a medida disciplinar imposta ou anulado processo.
 
-**§ 19** - Se a medida disciplinar cancelada for demis são o requerente será reintegrado.
+**§ 1º** - Se a medida disciplinar cancelada for demis são o requerente será reintegrado.
 
-**§ 29** - Procedente a revisão, o requerente policial civil será ressarcido dos prejuízos que tiver sofrido e terá restabe lecidos todos os direitos atingidos. com repreensão ou suspensão de até trinta dias poderá requerer ao Secretario de Segurança o cancelamento da notificação registrada em seus assentamentos, decorridos dois anos da decisão final que as aplicou.
+**§ 2º** - Procedente a revisão, o requerente policial civil será ressarcido dos prejuízos que tiver sofrido e terá restabe lecidos todos os direitos atingidos. com repreensão ou suspensão de até trinta dias poderá requerer ao Secretario de Segurança o cancelamento da notificação registrada em seus assentamentos, decorridos dois anos da decisão final que as aplicou.
 
 #### Capítulo VI Do afastamento preventivo
 
@@ -2027,9 +2027,9 @@ Parágrafo Único - A petição será instruída com as provas de que o requeren
 
 **Art. 141** - Julgada procedente a revisão, poderá ser cancelada ou notificada a medida disciplinar imposta ou anulado processo.
 
-**§ 10** - Se a medida disciplinar cancelada for demis são o requerente será reintegrado.
+**§ 1º** - Se a medida disciplinar cancelada for demis são o requerente será reintegrado.
 
-**§ 29** - Procedente a revisão, o requerente policial civil será ressarcido dos prejuízos que tiver sofrido e terá restabe lecidos todos os direitos atingidos.
+**§ 2º** - Procedente a revisão, o requerente policial civil será ressarcido dos prejuízos que tiver sofrido e terá restabe lecidos todos os direitos atingidos.
 
 **Art. 142** - O policial civil que houver sido punido com repreensão ou suspensão de até trinta dias poderá requerer ao Secretário de Segurança o cancelamento da notificação registrada em seus assentamentos, decorridos dois anos da decisão final que as aplicou.
 
@@ -2067,9 +2067,9 @@ I - em dois anos, para faltas sujeitas às medidas disciplinares de repreensão 
 
 II - em cinco anos, para as faltas sujeitas às medidas disciplinares de demissão, de cassação da aposentadoria ou disponibilidade.
 
-**§ 19** - O prazo prescricional começa a fluir da data do evento punivel disciplinarmente e interrompe-se pela instauração do processo ou procedimento disciplinar.
+**§ 1º** - O prazo prescricional começa a fluir da data do evento punivel disciplinarmente e interrompe-se pela instauração do processo ou procedimento disciplinar.
 
-**§ 29** - A falta prevista como crime ou contraven - ção na Lei penal prescreverá juntamente com estes.
+**§ 2º** - A falta prevista como crime ou contraven - ção na Lei penal prescreverá juntamente com estes.
 
 #### Capítulo VIII Dos direitos
 
@@ -2103,9 +2103,9 @@ I - em dois anos, para faltas sujeitas às medidas disciplinares de repreensão 
 
 II - em cinco anos, para as faltas sujeitas às medidas disciplinares de demissão, de cassação da aposentadoria ' ou disponibilidade.
 
-**§ 19** - O prazo prescricional começa a fluir da data do evento punível disciplinarmente e interrompe-se pela instauração do processo ou procedimento disciplinar.
+**§ 1º** - O prazo prescricional começa a fluir da data do evento punível disciplinarmente e interrompe-se pela instauração do processo ou procedimento disciplinar.
 
-**§ 29** - A falta prevista como crime ou contraven - ção na Lei penal prescreverá juntamente com estes.
+**§ 2º** - A falta prevista como crime ou contraven - ção na Lei penal prescreverá juntamente com estes.
 
 #### Capítulo VIII Dos direitos
 
@@ -2189,9 +2189,9 @@ IV - o distintivo. Parágrafo Unico - Os símbolos serão instituídos em lei.
 
 **Art. 154** - É assegurada pensão especial aos beneficiários dependentes do policial civil da ativa que vier a falecer em razão de serviço ou moléstia dele decorrente.
 
-**§ 19** - A pensão alcançará os beneficiários, dependentes do policial civil que, atingido por invalidez permanente, vier a falecer em consequência dela, no valor correspondente aos proventos do cargo que o falecido ocupava.
+**§ 1º** - A pensão alcançará os beneficiários, dependentes do policial civil que, atingido por invalidez permanente, vier a falecer em consequência dela, no valor correspondente aos proventos do cargo que o falecido ocupava.
 
-**§ 29** - Os beneficiários são os referidos no estatuto dos funcionários públicos civis do Estado do Piauí.
+**§ 2º** - Os beneficiários são os referidos no estatuto dos funcionários públicos civis do Estado do Piauí.
 
 **Art. 155** - O policial civil se identificará pela Carteira de identidade Policial a ser expedida pelo instituto de Identificação da Secretaria de Segurança, dentro de noventa dias, da data da publicação deste estatuto, e terá validade em todo território nacio nal, eliminando a validade de outras identidades policiais civis existentes. - 40 -
 
@@ -2219,15 +2219,15 @@ Parágrafo Único - Os símbolos serão instituídos em lei.
 
 **Art. 154** - É assegurada pensão especial aos beneficiários dependentes do policial civil da ativa que vier a falecer em razão de serviço ou moléstia dele decorrente.
 
-**§ 10** - A pensão alcançará os beneficiários, dependentes do policial civil que, atingido por invalidez permanente, vier falecer em consequência dela, no valor correspondente aos proventos do cargo que o falecido ocupava.
+**§ 1º** - A pensão alcançará os beneficiários, dependentes do policial civil que, atingido por invalidez permanente, vier falecer em consequência dela, no valor correspondente aos proventos do cargo que o falecido ocupava.
 
-**§ 29** - Os beneficiários são os referidos no estatuto dos funcionários públicos civis do Estado do Piaui.
+**§ 2º** - Os beneficiários são os referidos no estatuto dos funcionários públicos civis do Estado do Piaui.
 
 **Art. 155** - O policial civil se identificará pela Carteira de Identidade Policial a ser expedida pelo Instituto de Identificação da Secretaria de Segurança, dentro de noventa dias, da data da publicação deste estatuto, e terá validade em todo território nacio nal, eliminando a validade de outras identidades policiais civis existentes. - 40 -
 
-**§ 19** - Após a identificação, o policial civil terá acesso aos locais sujeitos a vigilância da polícia, tais como: ônibus urbano:, cinemas, boates, circos, parques de diversão, "dancings" e similares.
+**§ 1º** - Após a identificação, o policial civil terá acesso aos locais sujeitos a vigilância da polícia, tais como: ônibus urbano:, cinemas, boates, circos, parques de diversão, "dancings" e similares.
 
-**§ 29** - 0 policial civil da inatividade terá direito à identidade policial em que conste sua condição de inatividade tendo esta cor diferente da do policial em atividade. civil de carreira da atividade
+**§ 2º** - 0 policial civil da inatividade terá direito à identidade policial em que conste sua condição de inatividade tendo esta cor diferente da do policial em atividade. civil de carreira da atividade
 
 **Art. 156** - 0 policial terá direito a uma arma de fogo de propriedade do Estado, que lhe é cedida sob cautela, ficando responsável por qualquer dano, desvio ou extravio que com ela ocorra, por negligência ou por má fé. Parágrafo Unico - O policial civil da inatividade terá direito ao uso de arma de fogo, de sua propriedade, excetoosdefi cientes mentais.
 
@@ -2251,9 +2251,9 @@ III - seja indicado para o exercício de cargo em comissão, função de direç�
 
 Parágrafo Único - As disposições obedecerão o stabe- - 41 -
 
-**§ 19** - Após a identificação, o policial civil terá acesso aos locais sujeitos a vigilância da polícia, tais como: diversão, ônibus urbano:, cinemas, boates, circos, parques de "dancings" e similares.
+**§ 1º** - Após a identificação, o policial civil terá acesso aos locais sujeitos a vigilância da polícia, tais como: diversão, ônibus urbano:, cinemas, boates, circos, parques de "dancings" e similares.
 
-**§ 29** - O policial civil da inatividade terá direito à identidade policial em que conste sua condição de inatividade tendo esta cor diferente da do policial em atividade.
+**§ 2º** - O policial civil da inatividade terá direito à identidade policial em que conste sua condição de inatividade tendo esta cor diferente da do policial em atividade.
 
 **Art. 156** - O policial civil de carreira da atividade terá direito a uma arma de fogo de propriedade do Estado, que lhe é cedida sob cautela, ficando responsável por qualquer dano, desvio ou extravio que com ela ocorra, por negligência ou por má fé.
 
@@ -2507,9 +2507,9 @@ V - AUXILIAR DE PERICIA. - 46 -
 
 esta.
 
-**§ 19** - O mandato dos membros do Conselho de Polícia Ci vil é de dois anos, exceto os dos membros natos, que o integrarão en quanto estiverem nesta condição.
+**§ 1º** - O mandato dos membros do Conselho de Polícia Ci vil é de dois anos, exceto os dos membros natos, que o integrarão en quanto estiverem nesta condição.
 
-**§ 29** - Os membros eleitos somente poderão ser reeleitos uma vez para período consecutivo, podendo, depois de vencido um período sem mandato, exercê-lo novamente.
+**§ 2º** - Os membros eleitos somente poderão ser reeleitos uma vez para período consecutivo, podendo, depois de vencido um período sem mandato, exercê-lo novamente.
 
 **Art. 168** - As atribuições da Corregedoria de Polícia Ci vil são as de fiscalizar as atividades desenvolvidas pelos funcioná rios e órgãos policiais e o exercício da função intermediadora entre o Poder Judiciário e a Secretaria de Segurança.
 
@@ -2521,9 +2521,9 @@ Parágrafo Único - A estrutura da corregedoria compreen de uma secretaria e um 
 
 esta.
 
-**§ 19** - O mandato dos membros do Conselho de Policia Ci vil é de dois anos, exceto os dos membros natos, que o integrarão en quanto estiverem nesta condição.
+**§ 1º** - O mandato dos membros do Conselho de Policia Ci vil é de dois anos, exceto os dos membros natos, que o integrarão en quanto estiverem nesta condição.
 
-**§ 29** - Os membros eleitos somente poderão ser reeleitos uma vez para período consecutivo, podendo, depois de vencido um período sem mandato, exercê-lo novamente.
+**§ 2º** - Os membros eleitos somente poderão ser reeleitos uma vez para período consecutivo, podendo, depois de vencido um período sem mandato, exercê-lo novamente.
 
 **Art. 168** - As atribuições da Corregedoria de Polícia Ci vil são as de fiscalizar as atividades desenvolvidas pelos funcioná rios e órgãos policiais e o exercício da função intermediadora entre o Poder Judiciário e a Secretaria de Segurança.
 

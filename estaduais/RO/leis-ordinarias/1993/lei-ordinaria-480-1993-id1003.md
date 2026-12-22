@@ -127,7 +127,7 @@ $ 29 - A presidência do Conselho Esta dual do Bem-Estar Social será exercida p
 
 **§ 1º** - As decisões do Conselho serão tomadas com a presença de, no mínimo 03 (três) de seus membros , tendo o Presidente o voto de qualidade.
 
-**§ 29** - O Conselho Estadual do Bem-Estar Poder Exe Social poderá solicitar a colaboração de servidores do cutivo para assessoramento em suas reuniões, podendo constituir uma Secretaria Executiva.
+**§ 2º** - O Conselho Estadual do Bem-Estar Poder Exe Social poderá solicitar a colaboração de servidores do cutivo para assessoramento em suas reuniões, podendo constituir uma Secretaria Executiva.
 
 **§ 3º** - Para o seu pleno funcionamento, o Conselho Estadual do Bem-Estar Social fica autorizado autilizar os serviços infra-estruturais das unídades administrativas do Po der Executivo.
 

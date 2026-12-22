@@ -111,11 +111,11 @@ III - Os Projetos e Atividades descreverão objetivos e metas que caracterizem a
 
 IV - Alocação rnicrorregional do programa de tra balho.
 
-**§ 19** - A classificação a que se refere o inciso I do "caput" deste artigo, corresponde aos agrupamentos de elementos de natureza da despesa conforme definir a Lei Orçamentária.
+**§ 1º** - A classificação a que se refere o inciso I do "caput" deste artigo, corresponde aos agrupamentos de elementos de natureza da despesa conforme definir a Lei Orçamentária.
 
-**§ 29** As despesas e as receitas do orçamento a nual, serao apresentadas de forma sintética e agregada, evidenciando o déficit ou o superávit corrente e o total de cada um dos orçarnen - tos.
+**§ 2º** As despesas e as receitas do orçamento a nual, serao apresentadas de forma sintética e agregada, evidenciando o déficit ou o superávit corrente e o total de cada um dos orçarnen - tos.
 
-**§ 39** - A Lei Orçamentária incluirá, dentre outros, demonstrativo das receitas obedecendo ao previsto no art. 29,
+**§ 3º** - A Lei Orçamentária incluirá, dentre outros, demonstrativo das receitas obedecendo ao previsto no art. 29,
 
 **§ 19** da Lei n9 4.320, de 17 de março de 1964.
 

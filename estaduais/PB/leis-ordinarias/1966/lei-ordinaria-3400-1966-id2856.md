@@ -23,9 +23,9 @@ O GOVERNADOR DO ESTADO DA PARAIBA I Faço saber que o Poder Legislativo decreta 
 
 **Art. 1º** - É concedida isenção do imposto de vendas e con signações aos produtos agrícolas, constantes de pauta do Conselho do Desenvolvimento Econômico, que constituam matéria prima para indústria sediada em território do Estado.
 
-**§ 19** - O Conselho do Desenvolvimento Econômico organizará pauta dos produtos agrícolas, mediante proposta do Governador do Estado.
+**§ 1º** - O Conselho do Desenvolvimento Econômico organizará pauta dos produtos agrícolas, mediante proposta do Governador do Estado.
 
-**§ 29** - Os produtos incluidos em pauta terão permanência mínima assegurada de dois anos.
+**§ 2º** - Os produtos incluidos em pauta terão permanência mínima assegurada de dois anos.
 
 **§ 3º** - A pauta de que trata êste artigo será publicada no Diário Oficial do Estado e vigorará a partir da data de sua publicação.
 

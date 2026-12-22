@@ -35,9 +35,9 @@ GOVERNO DA PARAÍBA - 2 -
 
 **Art. 3º** - São inalteráveis a Divisão e Organização Judici aria dentro de cinco (5) anos, a contar da lei que as estabelecer, salvo exceçã o prevista na Constituição Federal.
 
-**§ 10** - Nenhuma alteração ou mudança será feita na classificação ou nas sedes das Comarcas sem prévia consulta ao Tribunal de Justiça.
+**§ 1º** - Nenhuma alteração ou mudança será feita na classificação ou nas sedes das Comarcas sem prévia consulta ao Tribunal de Justiça.
 
-**§ 22** - A supressão de Comarca e o rebaixamento de entrância somente se tornarão efetivos quando se verificar o afastamento dos respectivos juizes togados.
+**§ 2º** - A supressão de Comarca e o rebaixamento de entrância somente se tornarão efetivos quando se verificar o afastamento dos respectivos juizes togados.
 
 **§ 3º** - A elevação de entrância não implica na promoção au tomatica do juiz ou promotor. Contudo, a pronoção ocorrerá independentemente d e vaga, na hipótese do juiz ou promotor atingir o lugar mais antigo na respectiva lig ta e a promoção imediatamente anterior ter sido por merecimento.
 
@@ -281,7 +281,7 @@ GOVERNO DA PARAÍBA - 14 - do desempenho das junções judiciais.
 
 § 1e - A nomeação será feita pelo Governador do Estado, medi - ante lista tríplice, sempre que fôr possível, organizada pelo Tribunal, que de liberara com os seus membros.
 
-**§ 28** - Recebida a lista tríplice, o Governador do Estado, terá (10) dias úteis para a lavratura do ato. Esgotado êsse prazo, considerar-se - a nomeado o primeiro da lista.
+**§ 2º** - Recebida a lista tríplice, o Governador do Estado, terá (10) dias úteis para a lavratura do ato. Esgotado êsse prazo, considerar-se - a nomeado o primeiro da lista.
 
 **Art. 38** - Para inscrição no concurso o candidato preencherá os seguintes requisitos: 1 - ser brasileiro nato, estar no gozo dos seus direitos políticos e quite com os serviços militar e eleitoral; 2 - ser bacharel ou doutor em direito, por Faculdade ofici a 1 ou reconhecida; 3 - ter mais de vinte e cinco (25) anos e menos de cinquen t a (50) anos de idade, salvo os membros do Ministério Público do Estado; 4 - não sofrer de enfermidade mental ou de moléstia infecto contagiosa e possuir aptidão física para o exercício das funções, tudo comprovado por inspeção de saúde feita no Departamento de Saúde do Estado ; 5 - ter aptidão vocacional, comprovada por exame psicoténico, feito de acordo com o rogulamento expedido pelo fribunal; 6 - apresentar provas de idoneidade moral.
 
@@ -307,7 +307,7 @@ GOVÊRNO DA PARAIBA - 16 = a Juiz que estiver em condição de ser o primeiro pr
 
 **Art. 44** - As promoções de Juiz de Direito serão feitas por merecimento e antiguidade, alternadamente, e consoante o disposto na Consti tuição Federal.
 
-**§ 18** - Sómente após dois (2) anos de efetivo exercício no cargo, poderá qualquer juiz ser promovido.
+**§ 1º** - Sómente após dois (2) anos de efetivo exercício no cargo, poderá qualquer juiz ser promovido.
 
 § 2e - É facultado ao juiz aceitar ou não o acesso , sem que a renúncia ou não aceitação da promoção, importe em alteração da sua situação na respectiva lista de antiguidade. Recusando o juiz a promoção, será promovido o imediato, se a vaga fôr por antiguidade, completando-se a lista tri plice, caso o preenchimento tenha de ser feito por merecimento. SECÇÃO III \_ ATRIBUIÇO E S DAS
 
@@ -373,7 +373,7 @@ a) - se há pessoas detidas ou internadas ilegalmente ou de modo diverso do pres
 
 b) - se os edifícios e suas dependências oferecem satisfató rias condições de higiene e se há cela, utensílio e instrumento destinados a casti gos .
 
-**§ 12** - O Corregedor dará audiência aos prêsos e internados, para receber-lhes as queixas e reclamações e providenciar a respeito.
+**§ 1º** - O Corregedor dará audiência aos prêsos e internados, para receber-lhes as queixas e reclamações e providenciar a respeito.
 
 § 2e - Quando constatar a existência de coação ilegal, comu nicará o fato ao representante do Ministério Público local, para que êste providen cie como de direito.
 
@@ -555,15 +555,15 @@ GOVERNO DA PARAÍBA - 29 -
 
 **§ 1º** - No concurso de competência entre os Juizes das 1ª, 22 e 6ª Varas, da comarca da Capital, a do primeiro prevalecerá sôbre a dos imediatos e a do segundo sôbre a do último.
 
-**§ 20** - Na competência privativa se incluem os respecti vos processos preventivos, dependentes e acessórios, bem como o cumprimento de car tas de ordem e precatorias relativas à matéria da privatividade.
+**§ 2º** - Na competência privativa se incluem os respecti vos processos preventivos, dependentes e acessórios, bem como o cumprimento de car tas de ordem e precatorias relativas à matéria da privatividade.
 
 Art. 8] - Os Juizes de Direito da Capital e de Campina Grande se substituem, recìprocamente, segundo a ordem numérica das Varas, sendo que o último será substituido pelo primeiro, quando ocorrer impedimento, suspeição , proibição ou afastanento eventual de qualouer déles, ou falta de Juiz Substituto . Nesta última hipótese não é pormitida a substituição de mais de uma Vara.
 
-**§ 18** - No caso de afastamento eventual, a substituição sera autonatica, independentemente de comunicação, tratando-se de pedidos de"habeas corpus"' ou mandado de securança.
+**§ 1º** - No caso de afastamento eventual, a substituição sera autonatica, independentemente de comunicação, tratando-se de pedidos de"habeas corpus"' ou mandado de securança.
 
-**§ 20** - Para conhecimento dêsses pedidos, nos dias em que não houver expediente forense, ficará sempre um Juiz de plantão, conforme esca la organizada pelo Presidente do Tribunal de Justiça. Passado o prazo do plantão, o processo seguirá com o Juiz competente.
+**§ 2º** - Para conhecimento dêsses pedidos, nos dias em que não houver expediente forense, ficará sempre um Juiz de plantão, conforme esca la organizada pelo Presidente do Tribunal de Justiça. Passado o prazo do plantão, o processo seguirá com o Juiz competente.
 
-**§ 38** - Na comarca de Campina Grande, também ficará um Juiz de Plantão, para despacho dos feitos que tenham andanento nos períodos de fé rias coletivas, na hipótese de afastamento da sede da comarca de algum Juiz em exercício.
+**§ 3º** - Na comarca de Campina Grande, também ficará um Juiz de Plantão, para despacho dos feitos que tenham andanento nos períodos de fé rias coletivas, na hipótese de afastamento da sede da comarca de algum Juiz em exercício.
 
 **§ 4º** - Terminado o plantão, na situação anterior, Juiz poderá zozar o período de férias correspondente, dentro do prazo de seis (6) meses, ou adicioná-lo ao seu tempo de serviço. a Foro, da Capital e Campina
 
@@ -997,9 +997,9 @@ III - Funcionar nos processos de habilitação de casamento ' seus incidentes. C
 
 **Art. 128** - Haverá nas Comarcas da Capital e de Campina Gr: de, respectivamente, 5 (cinco) advogados de ofício, cada, e bem assim 1 (um) em ca uma das Comarcas de Patos, Sousa, Cajazeiras, Piancó, Guarabira e Santa Rita, com e cargo de defender, no civel e no crime, as partos que solicitarem o benefício da J tiga gratuita na forma da legislação federal vigente.
 
-**§ 18** - O carro de Advogado de Ofício, equiparado ao de Pr motor de ..... (VETADO) entrância, para efeitos de percepção de vencimentos e ¿ vantagens, será incluido entre os isolados de provimento efetivo, privativo de ba charel en direito.
+**§ 1º** - O carro de Advogado de Ofício, equiparado ao de Pr motor de ..... (VETADO) entrância, para efeitos de percepção de vencimentos e ¿ vantagens, será incluido entre os isolados de provimento efetivo, privativo de ba charel en direito.
 
-**§ 29** - Dentro de suas atribuições, o idvogado de Ofício i sempenhará as tarefas que lhes forem cometidos pelo Procurador Geral do istado, quem ficam subordinados, nos mesmos têrmos dos Promotores Públicos, ressalvada competência do Conselho Superior do MInistério Público para a imposição de penas ¿ ciplinares. Ari. 129 - O Procurador Geral do Estado, requlanentará exercício da função dos Advorados de Ofício, fizendo a competência de cada un disciplinando suas atribuições.
+**§ 2º** - Dentro de suas atribuições, o idvogado de Ofício i sempenhará as tarefas que lhes forem cometidos pelo Procurador Geral do istado, quem ficam subordinados, nos mesmos têrmos dos Promotores Públicos, ressalvada competência do Conselho Superior do MInistério Público para a imposição de penas ¿ ciplinares. Ari. 129 - O Procurador Geral do Estado, requlanentará exercício da função dos Advorados de Ofício, fizendo a competência de cada un disciplinando suas atribuições.
 
 GOVÊRNO DA PARAIBA - 50 - ral, e indicar ao Chefe do Executivo o que deva ser promovido, se a vêz fôr por an tiquidade;
 
@@ -1413,7 +1413,7 @@ GOVÈRNO DA PARAIBA - 67 - de indicação do titular efetivo do respectivo Cart�
 
 GOVÊRNO DA PARAIBA - 68 -
 
-**§ 19** - O exercicio se congidera comp'eto, pra os efeitos lereia, a portir do die de sua comunicação.
+**§ 1º** - O exercicio se congidera comp'eto, pra os efeitos lereia, a portir do die de sua comunicação.
 
 § 2e - O Juiz ou funcionário promovido, transferido ou removido, rue estiver em gôzo do licença, férias ou no desempenho de qualquer comis são, na época da promoção, transferência ou remoção, o prazo para assunir o exercicio des novas funções será contado da data em que terminarem as licenças, férias ou comiasões. irt. 189 - 0 compromisso será tomado mediante têrmo lavrado en livro próprio e assinado pelo funcionario que lavrar o têrno.
 
@@ -1495,7 +1495,7 @@ IX - O Secretario da Diretoria do Forum da Capital e Campi na Grande. Parácrafo
 
 GOVERNO DA PARAIBA - 72 -
 
-**§ 18** - O Sub-Procurador Geral e os Pronotores Publicos , nos substituições para que foren convocados ou desionados, terão on vencinentos dos carvos dos titulares substituídos;
+**§ 1º** - O Sub-Procurador Geral e os Pronotores Publicos , nos substituições para que foren convocados ou desionados, terão on vencinentos dos carvos dos titulares substituídos;
 
 **§ 29** - Os Juizes de Direito, cuando acunularen o exerci - cio de cutra conarca, perceberão uma gratificação correspondente à netade dos ven cimentos do cargo en cue se verificar a substituição.
 
@@ -1569,7 +1569,7 @@ art. 2?3 - Não poderão cozar férias, simultâneamente, mais de um Desembarqud
 
 **§ 1º** - Nas comarcas da Capital e Campina Grande as férias dos Juizes serão escaladas pelo Presidente do Tribunal, na lª quinzena de de zembro do ano anterior.
 
-**§ 20** - Exceto nas comarcas da Capital e de Campina Grande, não poderno entrar en çôzo de férias, sinu tâneamente, Juizes, Promotores e Escriväo da nessa conarca, ou dois ou mais serventuarios de idênticas atribuições
+**§ 2º** - Exceto nas comarcas da Capital e de Campina Grande, não poderno entrar en çôzo de férias, sinu tâneamente, Juizes, Promotores e Escriväo da nessa conarca, ou dois ou mais serventuarios de idênticas atribuições
 
 **Art. 225** - Em nenhuna hipótese os cartórios deixarão de dar expediente e atender ao sorviço mublico, sendo ressectivos serventuários suba
 
@@ -1673,9 +1673,9 @@ VII - O tempo de disponibilidade a que o magistrado não houver dado causa.
 
 **Art. 244** - O Secretário do Tribunal organizará no princí pio de cada ano, de acôrdo com o modêlo adotado pelo Tribunal, as listas de antiguidade dos Juizes de Direito, apresentando-as até o dia 15 de março ao Presidente e ôste, feitas as alterações ou corrigendas necessárias, submeterá as listas ao conhecimento e aprovação do Tribunal Pleno:
 
-**§ 18** - Para dar inteiro cumprimento às disposições dêste artigo, o Presidente do Tribunal poderá requisitar das repartições do Estado quaia quer informações ou esclarecimentos; '
+**§ 1º** - Para dar inteiro cumprimento às disposições dêste artigo, o Presidente do Tribunal poderá requisitar das repartições do Estado quaia quer informações ou esclarecimentos; '
 
-**§ 20** - Uma vez aprovada pelo Tribunal, a lista será lan- gada no livro competente e publicada no Órgão Oficial até o dia 18 de abril, vigorando enquanto não fôr substituida pela que se organizar na revisão seguinte , ressalvadas, porém, as alterações que resultarem de julgamento das reclamações.
+**§ 2º** - Uma vez aprovada pelo Tribunal, a lista será lan- gada no livro competente e publicada no Órgão Oficial até o dia 18 de abril, vigorando enquanto não fôr substituida pela que se organizar na revisão seguinte , ressalvadas, porém, as alterações que resultarem de julgamento das reclamações.
 
 **Art. 245** - Contra a lista de antiguidade poderão os Ju1- zes que se julgarem prejudicados apresentarreclamações no prazo de trinta (30)diss, a contar de sua publicação no Orgão Oficial. O processo para o julganento das reclamações será regulado pelo Regulamento Interno do Tribunal.
 
@@ -1777,7 +1777,7 @@ III - Se ambos tiverem igual tempo de serviço, o nais antigo no serviço públi
 
 **Art. 266** - Nenhum juiz, promotor, serventuario e funcioná rio da Justiça, suplente ou adjunto, poderá ser nomeado, promovido por merecimento, removido ou transferido para comarca ou vara em que se verificar qualquer das incompatibilidades acima previstas. Identica proibição se observará no nomeação do Procurador Geral e de Desembargador, nas hipóteses do art. 134, n°s IV e V da Constituição Federal.
 
-**§ 18** - A inobservância do preceito, além de acarretar a
+**§ 1º** - A inobservância do preceito, além de acarretar a
 
 GOVERNO DA PARAÍBA - 85 - ineficácia do ato, importará em pena de responsabilidade para o beneficiário. para quem lhe receber o compromisso ou der posse.
 
@@ -1785,9 +1785,9 @@ GOVERNO DA PARAÍBA - 85 - ineficácia do ato, importará em pena de responsabil
 
 **Art. 267** - Não poderão requerer nem funcionar como advo- fado, curador a lide ou serventuário "ad-hoc", os que fôrem cônjuges, parentes ou afins do juiz, nas condições do art, 261.
 
-**§ 18** - Ficará o juiz impedido, se a intervenção do advogado se der em virtude de distribuição obrigatória ou de ter sido constituido pro curador do réu, salvo se a incompatibilidade tiver sido procurada naliciosamenta
+**§ 1º** - Ficará o juiz impedido, se a intervenção do advogado se der em virtude de distribuição obrigatória ou de ter sido constituido pro curador do réu, salvo se a incompatibilidade tiver sido procurada naliciosamenta
 
-**§ 28** - A incompatibilidade se resolverá contra o advogado, se a sua intervenção ocorrer no curgo da causa.
+**§ 2º** - A incompatibilidade se resolverá contra o advogado, se a sua intervenção ocorrer no curgo da causa.
 
 **Art. 268** - Os magistrados, membros do Ministério Público, serventuários, funcionários e auxiliares da Justiça devem declarar-se impedido ou suspeito, nos casos previstos na legislação processual, sob pena de responsabili dade •
 

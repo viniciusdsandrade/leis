@@ -43,9 +43,9 @@ L ..ICA D O NO D. OFICIA ICm TA DESTA DA - { 3 / \_ { )~\_\_; 19 q / i.\_ NADORV
 
 Lei aqueles que prestam serviço em caráter temporário ao Estado da Paraíba, os contratados por prazo determinado, os que estão vinculados a contratos caracterizado s por "Pro Tempere", os emer- genciados e os remunerados à conta da dotação "Serviços de Terceiros e Encargos''e os que não p:issuam estabilidade no serviço público.
 
-**§10** - Os colaboradore s à Administraçã o elencados no 'caput' deste artigo permanecerão nas funções para as quais foram contratados, até o termo final dos respectivos instrumentos de contrato.
+**§1º** - Os colaboradore s à Administraçã o elencados no 'caput' deste artigo permanecerão nas funções para as quais foram contratados, até o termo final dos respectivos instrumentos de contrato.
 
-**§20** - Os contratos referidoij ao p~rágrafo anterior têm natureza de direito público, enquadram-se na forma típica dos contratos administrativ os, e serão adequados, a p~rtir de lQ de janeiro de 1991, ao ato administrativ o padronizado previsto no Artigo 12, desta Lei.
+**§2º** - Os contratos referidoij ao p~rágrafo anterior têm natureza de direito público, enquadram-se na forma típica dos contratos administrativ os, e serão adequados, a p~rtir de lQ de janeiro de 1991, ao ato administrativ o padronizado previsto no Artigo 12, desta Lei.
 
 **Art. 4o** - A partir do termo inicial de vigênci~ desta Lei, o Serviço Civil da Administraçã o Direta do Poder Executivo compreende os seguintes Quadros:
 
@@ -177,9 +177,9 @@ IX - a execução de serviços técnicos, por profissio - nais de notória espec
 
 **Art. 14** - As admissões de que trata este artigo serão feitas, em regra, pelo prazo de até seis (06) meses, e restringir-se -ão ao período do ano civil e do respectivo exercício orçamentá rio, vedada a prorrogaç ão.
 
-**§ 10** - Em casos especiais (incisos I a VIII, do artigo anterior) , e mediante justificat iva fundament ada do órgão proponent e, poderá a admissão ser autorizad a pelo prazo máximo de doze (12) meses, respeitado o período do ano civil e o respectivo exercício orçamentá rio.
+**§ 1º** - Em casos especiais (incisos I a VIII, do artigo anterior) , e mediante justificat iva fundament ada do órgão proponent e, poderá a admissão ser autorizad a pelo prazo máximo de doze (12) meses, respeitado o período do ano civil e o respectivo exercício orçamentá rio.
 
-**§ 20** - Na hipótese do inciso IX, do artigo anterior, a contrataçã o poderá ocorrer pelo prazo máximo de vinte e quatro (24) meses, observada s as demais exigência s do parágrafo anterior.
+**§ 2º** - Na hipótese do inciso IX, do artigo anterior, a contrataçã o poderá ocorrer pelo prazo máximo de vinte e quatro (24) meses, observada s as demais exigência s do parágrafo anterior.
 
 **Art. 15** - A admissão será autorizad a pelo Chefe do Poder Executivo , mediante proposta, devidamen te justificad a, do Secretário de Estado em cuja área a admissão se faça indispens á- vel, o qual assinará o termo de contrato respectiv o, conjuntam ente com o Secretário da Administr ação.
 

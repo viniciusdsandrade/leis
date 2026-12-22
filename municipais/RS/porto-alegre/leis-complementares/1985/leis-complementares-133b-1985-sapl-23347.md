@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; Norma_133b_19851231_1.h
 fonte: "https://legislacao.portoalegre.rs.gov.br/norma/23347"
 fonte_texto: "https://legislacao.portoalegre.rs.gov.br/media/sapl/public/normajuridica/sirel/LC%20133%20original.pdf"
 sha256_fonte: "e79925e69507f9aa58dc88aa3f7af4534d5e2d459c025a923904e6354c40e5aa"
-sha256_texto: "96cb5092c5cc91f5f49827a0d0c8fdb7b12a5061f2ce162a2d4297849a2545d7"
+sha256_texto: "2270ad75aa494b81e8f9af5b430e1304ca432f692913ead4f18bb48c9e3953a1"
 baixado_em: "2026-12-22"
 ---
 
@@ -817,9 +817,9 @@ VI - ascendente, sem rendimento próprio que viva às suas expensas.
 
 I - que os dependentes relacionados neste artigo vivam efetivamente às expensas do funcionário ou inativo; TI- que a invalidez de que trata o inciso TIe V deste artigo seja comprovada mediante inspeção médica, pelo órgão competente do Município.
 
-**§ 49** - No caso de ambos os cônjuges serem funcionários públicos, o direito de um não exclui o do outro.
+**§ 4º** - No caso de ambos os cônjuges serem funcionários públicos, o direito de um não exclui o do outro.
 
-**§ 59** - Se os cônjuges não viverem em comum, o abono será concedido unicamente ao que tiver os dependentes sob sua guarda ou, se ambos os tiverem, de acordo com a respectiva distribuição.
+**§ 5º** - Se os cônjuges não viverem em comum, o abono será concedido unicamente ao que tiver os dependentes sob sua guarda ou, se ambos os tiverem, de acordo com a respectiva distribuição.
 
 **§ 6.°** - Quando os filhos estiverem mediante autorização judicial, sob a guarda e responsabilidade de outra pessoa, a ela será pago o abono familiar.
 
@@ -1445,7 +1445,7 @@ V- as demais chefias, no caso de repreensão.
 
 **Art. 216** - Cabe ao Prefeito ordenar, fundamentadamente e por escrito, a prisão administrativa do responsável por dinheiro, valores e outros bens pertencentes à Fazenda Municipal ou que se acharem sob a guarda desta, no caso de alcance ou omissão em prestar contas nos devidos prazos.
 
-**§ 19** - O prefeito, ao ordenar a prisão, comunicará imediatamente o fato à autoridade judiciária competente e providenciará no sentido de ser realizado, com urgência, processo de tomada de contas.
+**§ 1º** - O prefeito, ao ordenar a prisão, comunicará imediatamente o fato à autoridade judiciária competente e providenciará no sentido de ser realizado, com urgência, processo de tomada de contas.
 
 **§ 2.°** - A prisão administrativa não excederá de noventa dias.
 
@@ -1701,7 +1701,7 @@ I - Excluir-se-á o dia do inicio e incluir-se-á o do vencimento; 11 - Quando o
 
 **§ 2.°** - Os funcio.nários a que se refere o parágrafo anterior, que não manifestarem sua opção, terão computado aquele tempo de serviço para efeitos de interação do qüinqüênio, na forma desta Lei.
 
-**§ 39** - No caso de opção por conversão em dinheiro, a percepção do valor correspondente será deferida ao funcionário, no mês subseqüente ao que implementaria o direito. à licença-prêmio integral, na forma da legislação anterior.
+**§ 3º** - No caso de opção por conversão em dinheiro, a percepção do valor correspondente será deferida ao funcionário, no mês subseqüente ao que implementaria o direito. à licença-prêmio integral, na forma da legislação anterior.
 
 **§ 4.°** - Para os efeitos deste artigo, o funcionário. terá noventa dias, a contar da data da vigência desta lei, para formalizar a sua opção junto ao órgão de recursos humanQ.S.
 

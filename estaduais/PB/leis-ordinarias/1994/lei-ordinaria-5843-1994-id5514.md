@@ -109,7 +109,7 @@ V - Interdição tota l ou parcial do es tabelecimento, quando a infração cons
 
 § 3Q - A interd o at en di m en to da s iç ão po de rá se r le ex ig ên ci as qu e m ot va da ap os ivarem a sançao.
 
-**§ 40** - Se a inte te rm os do pa rá gr af rd iç ão nã o fo r le va o an te ri or , de co rr da no s la da o re sp ec tiv o id os 12 m es es , se rá ca nc eregistro.
+**§ 4º** - Se a inte te rm os do pa rá gr af rd iç ão nã o fo r le va o an te ri or , de co rr da no s la da o re sp ec tiv o id os 12 m es es , se rá ca nc eregistro.
 
 **Art. 17** - As pena do ar ti go pr ec ed en lid ad es im po st as na te se rã o ap lic ad as fo rm a du çã o da SA IA , co m pe la Co or de na do ria de Pr orecurso voluntário para:
 

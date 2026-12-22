@@ -27,9 +27,9 @@ O GOVERNADOR DO ESTADO DO PIAUÍ: Usando das atribuiçoes que lhe sao conferidas
 
 **Art. 2º** - As compras, obras e serviços efetuar-se-ão com estrita observân- ia do princípio da licitação.
 
-**§ 10** - A licitação só será dispensada nos casos previstos nesta lei.
+**§ 1º** - A licitação só será dispensada nos casos previstos nesta lei.
 
-**§ 20** - É dispensavel a licitação:
+**§ 2º** - É dispensavel a licitação:
 
 a) em grave perturbação dá ordem pública ou calamidade pública;
 
@@ -79,9 +79,9 @@ O GOVERNADOR DO ESTADO DO PIAUÍ: Usando das atribuições que lhe são conferid
 
 **Art. 29** - As compras, obras e serviços efetuar-se-ão con estrita obsorvân cia do princípio da licitação.
 
-**§ 18** - A licitação só será dispensada nos casos previstos nesta lei.
+**§ 1º** - A licitação só será dispensada nos casos previstos nesta lei.
 
-**§ 20** - É dispensável a licitação:
+**§ 2º** - É dispensável a licitação:
 
 a) em grave perturbação dá ordem pública ou calanidade pública;
 
@@ -107,9 +107,9 @@ O GOVERNADOR DO ESTADO DO PIAUÍ: Usando das atribuições que lhe são conferid
 
 **Art. 29** - As compras, obras e serviços efetuar-se-ão con estrita obsorvân cia do princípio da licitação.
 
-**§ 18** - A licitação só será dispensada nos casos previstos nesta lei.
+**§ 1º** - A licitação só será dispensada nos casos previstos nesta lei.
 
-**§ 20** - É dispensável a licitação:
+**§ 2º** - É dispensável a licitação:
 
 a) em grave perturbação dá ordem pública ou calanidade pública;
 
@@ -163,17 +163,17 @@ III - Convite. oncorrência é a modalidade de licitação a que deve recorrer a
 
 § 5ª - Convite é a modalidade de licitação entre interessados no ramo pertinente ao objeto da licitação, em núnero mínimo de 3 (três), escolhidos pela Unidade Administrativas registrados ou não, e convocados, por escrito, com antecedência de três (3) dias úteis.
 
-**§ 68** - Quando se tratar de compras ou serviços, cabe realizar concorrência, se o seu valor fôr igual ou superior a 5.000 (cinco mil) vêzes o valor is ma - salari o mínimo, tomada de preços, se inferior aquele valor e igual ou supe rior a cincuenta vézes o valor do maior salário mínimo mensal, observado o dis posto na alínea i, do paragrafo 29, do art. 20.
+**§ 6º** - Quando se tratar de compras ou serviços, cabe realizar concorrência, se o seu valor fôr igual ou superior a 5.000 (cinco mil) vêzes o valor is ma - salari o mínimo, tomada de preços, se inferior aquele valor e igual ou supe rior a cincuenta vézes o valor do maior salário mínimo mensal, observado o dis posto na alínea i, do paragrafo 29, do art. 20.
 
-**§ 79** - tuando se tratar de obras, caberá realizar concorrência, se o valor fôrigual ou superior a 7.500 (sete mil e quinhentas) vêzes o valor do maior sa lário mínimo mensal; tomada de preços, se inferior aquele valor e igual ou supe rior a 250 (duzentos e cinquenta) vêzes o valor do maior salário-mínimo mensal convite, se inferiro a 250 (duzentos e cinquenta) vêzes o valor do maior salário-mínimo mensal, observado o disposto na alínea 1, do parágrafo 28, do art. 20.
+**§ 7º** - tuando se tratar de obras, caberá realizar concorrência, se o valor fôrigual ou superior a 7.500 (sete mil e quinhentas) vêzes o valor do maior sa lário mínimo mensal; tomada de preços, se inferior aquele valor e igual ou supe rior a 250 (duzentos e cinquenta) vêzes o valor do maior salário-mínimo mensal convite, se inferiro a 250 (duzentos e cinquenta) vêzes o valor do maior salário-mínimo mensal, observado o disposto na alínea 1, do parágrafo 28, do art. 20.
 
-**§ 82** - Nos casos em que couber tomada de preços, a autoridade administrati va poderá preferir a concorrência, sempre que julgar conveniente.
+**§ 8º** - Nos casos em que couber tomada de preços, a autoridade administrati va poderá preferir a concorrência, sempre que julgar conveniente.
 
 **Art. 49** - Para a realização de tomada de preços, as Unidades Administrativas manterão registros cadastrais de habilitação de firmas, periòdicamente atu alizados e consoantes com as qualificações específicas estabelecidas em função da natureza e vulto dos fornecimentos, obras ou serviços.
 
-**§ 10** - Serão fornecidos certificados de regístro aos interessados inscri - tos, elgalmente.
+**§ 1º** - Serão fornecidos certificados de regístro aos interessados inscri - tos, elgalmente.
 
-**§ 20** - As Unidades Administrativas que, incidentalmente, não disponham de registro cadastral próprio, poderão socorrer-se do de outra.
+**§ 2º** - As Unidades Administrativas que, incidentalmente, não disponham de registro cadastral próprio, poderão socorrer-se do de outra.
 
 **Art. 50** - A publicidade das licitações será assegurada: 1. No caso de concorrência mediante publicação, em órgão oficial,e na imprensa diária, com antecedência mínima de quinze dias corridos, de notí - cia resumida de sua abertura com indicação do local em que os interessados poderão obter o ‚edital e tôdas as informações necessárias; 2. no caso de tomada de preços, mediante afixação de ddital, com - antecedência de 8 (oito) dias corridos, em local acessível aos interessados e comunicaçao as entidades de classe que os representam. Paragrafo único - A administração poderá utilizar outros meios de informação ao seu alcance, para maior divulgação das licitações, com o objetivo de am pliar a área de competição.
 
@@ -185,9 +185,9 @@ I - dia, hora e local;
 
 **Art. 49** - Para a realização de tomada de preços, as Unidades Administrativas manterão registros cadastrais de habilitação de firmas, periòdicamente atu alizados e consoantes com as qualificações específicas estabelecidas em função da natureza e vulto dos fornecimentos, obras ou serviços.
 
-**§ 10** - Serão fornecidos certificados de regístro aos interessados inscri - tos, elgalmente.
+**§ 1º** - Serão fornecidos certificados de regístro aos interessados inscri - tos, elgalmente.
 
-**§ 20** - As Unidades Administrativas que, incidentalmente, não disponham de registro cadastral próprio, poderão socorrer-se do de outra.
+**§ 2º** - As Unidades Administrativas que, incidentalmente, não disponham de registro cadastral próprio, poderão socorrer-se do de outra.
 
 **Art. 50** - A publicidade das licitações será assegurada: 1. No caso de concorrência mediante publicação, em órgão oficial,e na imprensa diária, com antecedência mínima de quinze dias corridos, de notí - cia resumida de sua abertura com indicação do local em que os interessados poderão obter o ‚edital e tôdas as informações necessárias; 2. no caso de tomada de preços, mediante afixação de ddital, com - antecedência de 8 (oito) dias corridos, em local acessível aos interessados e comunicaçao as entidades de classe que os representam. Paragrafo único - A administração poderá utilizar outros meios de informação ao seu alcance, para maior divulgação das licitações, com o objetivo de am pliar a área de competição.
 

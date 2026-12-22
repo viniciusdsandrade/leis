@@ -21,13 +21,13 @@ LEI N° 5998 DE 06 DE MARCO DE 1998 ALTERA A LEI 5.969, DE 01 DE DEZEMBRO DE 199
 
 **Art. 1º** - A Lei 5.969, de 01 de dezembro de 1997, que ins tituiu o Adicional Agropecuário, passa a viger com a seguinte redação: "Art. 10 - É instituído o Adicional Agropecuário, vantagem pecuniária de natureza modal, de percepção transitória, cuja con cessão observará os pressupostos e os critérios de cálculo definidos nesta lei.
 
-**Art. 29** - O Adicional de que trata o artigo anterior'seda Agricultura e Irrigação- rá concedido, no âmbito da Secretaria - SEAGRI, mediante portaria de seu titular, observados o quantitativo de servidores por Subgrupo e Nível e o multiplicador definido no
+**Art. 2º** - O Adicional de que trata o artigo anterior'seda Agricultura e Irrigação- rá concedido, no âmbito da Secretaria - SEAGRI, mediante portaria de seu titular, observados o quantitativo de servidores por Subgrupo e Nível e o multiplicador definido no
 
 anexo único a esta lei.
 
 **Parágrafo único** - A concessão do Adicional Agropecuário aos servidores da Fundação Estadual de Planejamento Agricola-FCEPA e , do Instituto de Terras de Alagoas - ITERAL, nas mesmas condições do caput, é da competência dos Presidentes de cada uma daquelas entidades •
 
-**Art. 30** - É destinatário do Adicional Agropecuário, exclu sivamente, o servidor que ocupante de cargo permanente de provimento efetivo dos Quadros do Serviço Civil do Poder Executivo, da Fundação Estadual de Planejamento Agrícola-FCEPA e do Instituto de Terras de Alagoas-IVERAL, seja:
+**Art. 3º** - É destinatário do Adicional Agropecuário, exclu sivamente, o servidor que ocupante de cargo permanente de provimento efetivo dos Quadros do Serviço Civil do Poder Executivo, da Fundação Estadual de Planejamento Agrícola-FCEPA e do Instituto de Terras de Alagoas-IVERAL, seja:
 
 I- lotado e tenha exereício na Sorretaria da Agricultura;
 
@@ -35,11 +35,11 @@ II - Pertença aos Quadros da Fundação Estadual de de Planejamento Agrícola -
 
 **Parágrafo único** - O servidor a que for deferido o Adicional Agropecuário, fica obrigado a cumprir jornada de 40 (quarenta) horas semanais de trabalho.
 
-**Art. 49** - Independentemente do Subgrupo e do nivel em que classificado o cargo ocupado pelo servidor, o Adicional Agropecuário terá por base de cálculo o piso vencimental atribuído aos servidores do Quadro Permanente do Serviço Civil do de Poder Executivo com jornada de 20 (vinte) horas semanais trabalho, excluído o valor do abono de que tratám as Leis 5.865, de 21 de novembro de 1996 e 5.942, de 31 de julho de 1997, sobre o qual incidirá o multiplicador definido no anexo único a esta lei.
+**Art. 4º** - Independentemente do Subgrupo e do nivel em que classificado o cargo ocupado pelo servidor, o Adicional Agropecuário terá por base de cálculo o piso vencimental atribuído aos servidores do Quadro Permanente do Serviço Civil do de Poder Executivo com jornada de 20 (vinte) horas semanais trabalho, excluído o valor do abono de que tratám as Leis 5.865, de 21 de novembro de 1996 e 5.942, de 31 de julho de 1997, sobre o qual incidirá o multiplicador definido no anexo único a esta lei.
 
-**Art. 59** - O Adicional Agropecuário não se incorpora à remuneração do servidor a que venha a ser concedido, nem integra a base de cálculo de qualquer outra vantagem pecuniária que lhe seja ou venha a ser concedida.
+**Art. 5º** - O Adicional Agropecuário não se incorpora à remuneração do servidor a que venha a ser concedido, nem integra a base de cálculo de qualquer outra vantagem pecuniária que lhe seja ou venha a ser concedida.
 
-**Art. 60** - Suspender-se-á automaticamente a percepção do Adicional instituído por esta lei, na hipótese de o ser vidor vir a afastar-se, mesmo que temporariamente, das funções que estiver a desempenhar no âmbito da Secretaria da Agricultu ra, da Fundação Estadual de Planejamento Agrícola - FCEPA, ou do Instituto de Terrras de Alagoas - ITERAL, salvo se o fizer por motivo de:
+**Art. 6º** - Suspender-se-á automaticamente a percepção do Adicional instituído por esta lei, na hipótese de o ser vidor vir a afastar-se, mesmo que temporariamente, das funções que estiver a desempenhar no âmbito da Secretaria da Agricultu ra, da Fundação Estadual de Planejamento Agrícola - FCEPA, ou do Instituto de Terrras de Alagoas - ITERAL, salvo se o fizer por motivo de:
 
 I - férias;
 
@@ -55,7 +55,7 @@ d) prêmio assiduidade.
 
 III- afastamento para a realização, no país ou no exterior, de curso de qualificação profissional diretamente relacionado com a atividade própria do cargo que ocupe.
 
-**Art. 79** - O valor do Adicional instituído por esta lei comporá os cálculos dos proventos da aposentadoria, desde que o servidor a esteja auferindo há pelo menos 05 (cinco) anos ininterruptos ao ensejo da protocolização do pedido de transferência para a inatividade.
+**Art. 7º** - O valor do Adicional instituído por esta lei comporá os cálculos dos proventos da aposentadoria, desde que o servidor a esteja auferindo há pelo menos 05 (cinco) anos ininterruptos ao ensejo da protocolização do pedido de transferência para a inatividade.
 
 **Art. 89** - O adicional de que trata esta lei em nenhuma hipótese poderá ser deferido a ocupantes de cargos da carreira jurídica, nem a servidores que, postos à disposição da Secreta ria de Agricultura, não provenham de órgãos ou entidades a elas vinculados."
 

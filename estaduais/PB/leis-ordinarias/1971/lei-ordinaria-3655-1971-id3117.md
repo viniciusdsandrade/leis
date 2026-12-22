@@ -61,13 +61,13 @@ VII - nomear os suplentes de Juízes de Direito;
 
 VIII - remover, inclusive na hipótese de permuta, promover, colocar em disponibilidade, aposentar, exone servidores de que tratam os inci rar e demitir os sos anteriores.
 
-**§ 12** - I de três anos de exercício efetivo na Magis - omoção do Juiz de Direi tratura do Estado o int to a Desembargador.
+**§ 1º** - I de três anos de exercício efetivo na Magis - omoção do Juiz de Direi tratura do Estado o int to a Desembargador.
 
-**§ 20** - É de três anos de exercício efetivo em cada en trância o interstício mínimo para promoção de Juízes de Direito.
+**§ 2º** - É de três anos de exercício efetivo em cada en trância o interstício mínimo para promoção de Juízes de Direito.
 
 - 3 -
 
-**§ 32** - Os Escreventes, substitutos de Tabeliães , de Escrivães e de Oficiais de Registros Públicos serão indicados, à nomeação, pelos titulares dos ofícios em que devam servir.
+**§ 3º** - Os Escreventes, substitutos de Tabeliães , de Escrivães e de Oficiais de Registros Públicos serão indicados, à nomeação, pelos titulares dos ofícios em que devam servir.
 
 **§ 4º** - Constitui requisito essencial para inscrição em concurso público de Juiz de Direito a aprovação em exame ' psicotécnico especialmente procedido com esta finalidade.
 

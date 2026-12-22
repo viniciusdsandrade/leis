@@ -169,9 +169,9 @@ Parágrafo Único - Outros órgãos poderão vir a com por a estrutura administr
 
 **Art. 26** - O IEDSON atenderá prioritariamente a to dos os servidores públicos estaduais, encaminhados pelo Instituto de Previdência do Estado da Paraíba (IPEP).
 
-**§ 19** - O Instituto de Previdência do Estado da Pa raíba (IPEP) somente encaminhará pacientes a outra unidade hospita do lar se constatada a impossibilidade de atendimento por parte IEDSON -
+**§ 1º** - O Instituto de Previdência do Estado da Pa raíba (IPEP) somente encaminhará pacientes a outra unidade hospita do lar se constatada a impossibilidade de atendimento por parte IEDSON -
 
-**§ 29** - O Instituto de Previdência do Estado da raíba (IPEP) terá redução de vinte por cento (20%) nas contas pagas ao IEDSON, calculadas com relação ao preço devido a outras insti tuições.
+**§ 2º** - O Instituto de Previdência do Estado da raíba (IPEP) terá redução de vinte por cento (20%) nas contas pagas ao IEDSON, calculadas com relação ao preço devido a outras insti tuições.
 
 **Art. 27** - Serão firmados convênios especiais para manutenção de programas gerais coordenados pela Secretaria da Saú de, através da FUSEP, relativas a assistência devida aos servidores estaduais.
 

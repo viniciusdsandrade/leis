@@ -105,7 +105,7 @@ IV - alimentação;
 
 V - diárias e transporte, quando em deslocamento para a realização de atividades fora da sede.
 
-**§ 10** Será do Órgão onde desempenham a função o ônus da despesa prevista neste artigo, paga segundo os critérios e procedimentos da folha de pagamento de pessoal, não incidindo qualquer desconto previdenciário, mas sujeito aos impostos gerais na forma da legislação tributária em vigor, e descontos em decorrência de cumprimento de ordens judiciais.
+**§ 1º** Será do Órgão onde desempenham a função o ônus da despesa prevista neste artigo, paga segundo os critérios e procedimentos da folha de pagamento de pessoal, não incidindo qualquer desconto previdenciário, mas sujeito aos impostos gerais na forma da legislação tributária em vigor, e descontos em decorrência de cumprimento de ordens judiciais.
 
 **§ 2°** A Corporação deverá constatar, através dos assentamentos funcionais e previdenciários do inte~tado, da eventual
 

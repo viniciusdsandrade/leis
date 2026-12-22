@@ -29,9 +29,9 @@ Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
 **Art. 1º** Fica estabelecida a obrigatoriedade da apresentação da Carteira de Saúde da Criança ou o Cartão de Saúde da Criança no ato da inscrição para a matrícula em creches, escolas, maternais, jardins de inrancia e berçários, da rede pública e particular do Estado da Paraíba.
 
-**§ 10** A Carteira de Saúde da Criança ou o Cartão da Criança deverão estar atualizados em todos os itens de acompanhamento am bulatorial, no ato da matrícula.
+**§ 1º** A Carteira de Saúde da Criança ou o Cartão da Criança deverão estar atualizados em todos os itens de acompanhamento am bulatorial, no ato da matrícula.
 
-**§ 20** Em relação à situação de vacinação, as crianças deverão estar imunizadas com todas as vacinas contidas no calendário básico de imunização.
+**§ 2º** Em relação à situação de vacinação, as crianças deverão estar imunizadas com todas as vacinas contidas no calendário básico de imunização.
 
 **Art. 2º** O prazo para apresentação do comprovante exigido no artigo anterior será de até 60 (sessenta) dias, pelos pais ou responsáveis pelas crianças que já estejam frequentando estas instituições de educação, a contar da data da publicação da presente Lei.
 

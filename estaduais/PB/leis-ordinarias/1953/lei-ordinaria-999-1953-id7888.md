@@ -33,11 +33,11 @@ b) - de fi 300,00 - representação aos conandan tes do II Batalhão, da Companh
 
 Publicada no DIÁRIO OFICIAL desta data. SECRETARIA DO GOVÊRNO, 29-Dezembro 1953 Claren SECRETÁRIO
 
-**§ 10** - As importâncias descontadas serão restituidas nos casos de baixa, promoção a 3º sargento ou elevação a artífice de 38 classe, deduzindo-se, porém, a importância da dívida para com a Fazenda Estadual. Igual restituição se fará às praças que atingirem dez (10) anos de serviço ininterrupto.
+**§ 1º** - As importâncias descontadas serão restituidas nos casos de baixa, promoção a 3º sargento ou elevação a artífice de 38 classe, deduzindo-se, porém, a importância da dívida para com a Fazenda Estadual. Igual restituição se fará às praças que atingirem dez (10) anos de serviço ininterrupto.
 
 **§ 2º** - Não se procederá ao ressarcimento às praças que desertarem ou fôrem expulsas, revertendo nesse caso, o depósito às reservas administrativas da Corporação.
 
-**§ 30** - O saldo não reclamado no prazo de dois (2) anos será incorporado às reservas administrativas, após o adequado processo.
+**§ 3º** - O saldo não reclamado no prazo de dois (2) anos será incorporado às reservas administrativas, após o adequado processo.
 
 **Art. 4º** - Ao oficial de dia à Polícia Militar será abonada a etapa de () 18,00, ben como duas (2) à razão de cada uma, aos sargentos de cerviço no Quartel, por con- € 12,00 ta da sub-consignação - "Etapa para alinentação", do orçamento vigente.
 

@@ -45,11 +45,11 @@ VI - nos Municípios de sete mil quinhentos e hum a quinze mil habitantes, 20% (
 
 VII - nos Municípios com população inferior a sete mil e quinhentos habitantes, 15% (quinze por cento).
 
-**§ 18** - 0 disposto neste artigo aplica-se aos Prefeitos nomeados:
+**§ 1º** - 0 disposto neste artigo aplica-se aos Prefeitos nomeados:
 
-**§ 29** - O substituto de Prefeito, quando em exercício, receberá subsídio e verba de representação iguais aos daquele, não fazendo jús a percepção de qualquer outra vantagem paga pelos cofres municipais, res peitada a hipótese do art. 54.
+**§ 2º** - O substituto de Prefeito, quando em exercício, receberá subsídio e verba de representação iguais aos daquele, não fazendo jús a percepção de qualquer outra vantagem paga pelos cofres municipais, res peitada a hipótese do art. 54.
 
-**§ 39** - A atualização da remuneração de que trata este artigo, far-se-á automaticamen te sempre que houver alteração na remuneração dos Deputados Estaduais.
+**§ 3º** - A atualização da remuneração de que trata este artigo, far-se-á automaticamen te sempre que houver alteração na remuneração dos Deputados Estaduais.
 
 **Art. 62** - A remuneração dos Vice-Prefei - tos, compreendendo 2/3 (dois terços) de subsídio e 1/3 (hum terço) de verba de re presentação, corresponderá, no seu total, a 50% (cinquenta por cento) do que perceber o Prefeito a qualquer título.
 

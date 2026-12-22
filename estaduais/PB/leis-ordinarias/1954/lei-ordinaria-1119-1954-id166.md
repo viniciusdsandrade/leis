@@ -35,7 +35,7 @@ Publicado no DIÁRIO OFICIAL desta data. GADINITE CIVIL DO GOVERNADOR, 31.12.195
 
 - 2 -
 
-**§ 20** - Os benefícios do parágrafo anterior serão extensivos aos atuais regentes de classe, referência I e aos Professo res Padrão "A", portadores do diploma de professor.
+**§ 2º** - Os benefícios do parágrafo anterior serão extensivos aos atuais regentes de classe, referência I e aos Professo res Padrão "A", portadores do diploma de professor.
 
 **Art. 3º** - Os atuais ocupantes das Classes "C", 'D} "E"' e "F", passarão a ocupar a classe imediatamente superior.
 

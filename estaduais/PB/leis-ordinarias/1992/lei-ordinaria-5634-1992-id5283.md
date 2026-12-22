@@ -49,9 +49,9 @@ II - trin ta e cinc o refe rênc ias hori zon tais, de prog ress ão auto máti 
 
 **Art. 40** - Os carg os em com issão , de livr e pr2 vime nto, comp reend em, em cada grup o, atrib uiçõ es pres tant es a de senv olve r tare fas espe cífic as de níve is supe rior , gere ncia l, de exec ução e de asse ssor ame nto.
 
-**§ 10** - A remu nera çao dos carg os em com issão comp reen de um venc imen to, uma repr esen taçã o e uma grat ifica ção de exer cíci o, esta s com perc entu ais esta bele cido s no Regu lame nto Adm inist rativ o do Trib unal de Just iça.
+**§ 1º** - A remu nera çao dos carg os em com issão comp reen de um venc imen to, uma repr esen taçã o e uma grat ifica ção de exer cíci o, esta s com perc entu ais esta bele cido s no Regu lame nto Adm inist rativ o do Trib unal de Just iça.
 
-**§ 20** - A repr esen taçã o de que trat a o pará - graf o ante rior , pres ta-s e ao pree nchi men to de cond içõe s soci ais iner ente s ao dese mpen ho das atrib uiçõ es do carg o, e não se inco r pera , a qual quer títu lo, aos venc imen tos.
+**§ 2º** - A repr esen taçã o de que trat a o pará - graf o ante rior , pres ta-s e ao pree nchi men to de cond içõe s soci ais iner ente s ao dese mpen ho das atrib uiçõ es do carg o, e não se inco r pera , a qual quer títu lo, aos venc imen tos.
 
 **Art. 50** - As funç ões de conf ianç a são atri - buiç ões de níve l supe rior , gere ncia l e secu ndár io,co nsoa nte seus níve is, e dest inar -se- ão a serv idor es públ icos que dese nvol vam atrib uiçõ es de rele vant e serv iço ou no coma ndo de grup os de trabalh os espe cífic os, no Trib unal de Just iça e na Corr eged oria Geral de Just iça.
 
@@ -69,9 +69,9 @@ II - gratificações;
 
 III - adicionais.
 
-**§10** - As espécies de gratificação e adicionais, bem corno os percentuais, serão dispostos no Regulamento Ai rninistrativo do Tribunal de Justiça, e obedecerão ao disposto nos incisos XI e XIV, do art. 37, da Constituição Federal.
+**§1º** - As espécies de gratificação e adicionais, bem corno os percentuais, serão dispostos no Regulamento Ai rninistrativo do Tribunal de Justiça, e obedecerão ao disposto nos incisos XI e XIV, do art. 37, da Constituição Federal.
 
-**§ 20** - As gratificações incidirão sempre sobre o valor do vencimento, na referência e nivel a que pertença o servidor, e serão inacumuláveis, exceto a natalina e a gratificação pelo exercicio de atividades insalubres, perigosas e penosas em relação às demais.
+**§ 2º** - As gratificações incidirão sempre sobre o valor do vencimento, na referência e nivel a que pertença o servidor, e serão inacumuláveis, exceto a natalina e a gratificação pelo exercicio de atividades insalubres, perigosas e penosas em relação às demais.
 
 30 - As vantagens previstas neste artigo P2 §
 

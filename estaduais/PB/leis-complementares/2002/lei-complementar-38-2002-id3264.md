@@ -87,7 +87,7 @@ Art. go - Ficam revogadas as alíneas "an, "bn e "e", do artigo 22, da Lei Compl
 
 **§ 2º** .............................................................
 
-**§ 30** O Regimento Interno do Tribunal disciplinará o procedimento da correição parcial."
+**§ 3º** O Regimento Interno do Tribunal disciplinará o procedimento da correição parcial."
 
 Art. 10.- O artigo 23, da Lei Complementar n.º 25, de 27 de junho de 1996, passa a ter a seguinte redação, acrescentando-se ainda um parágrafo único:
 

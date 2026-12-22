@@ -27,7 +27,7 @@ o PRESIDENTE DA ASSEMBLÉIA LEGISLATIVA DO ESTADO DA PARAÍBA Faz saber que a As
 
 I - atraso de 60 (sessenta) dias no pagamento de uma fatura, desde que existam duas faturas vencidas;
 
-**§ 10** - Com a antecedência de 30 (trinta) dias, a empresa prestadora de serviços emitirá comunicado ao consumidor, por carta com aviso de recebimento, abordando a possibilidade de corte no fornecimento de energia elétrica e/ou água.
+**§ 1º** - Com a antecedência de 30 (trinta) dias, a empresa prestadora de serviços emitirá comunicado ao consumidor, por carta com aviso de recebimento, abordando a possibilidade de corte no fornecimento de energia elétrica e/ou água.
 
 § 2" O corte do fomecimenlo do produto somente acontecerá na presença de um consumidor residente no domicilio.
 
@@ -37,9 +37,9 @@ it(iU-1 I.
 
 I - Caso não atendida fica o Órgão de Defesa do Consumidor, nos termos do Decreto Federal n° 2181, de 20 de março de 1997, apta a fazer cumprir a legislação reparando os danos.
 
-**§ 10** - A suspensão do fornecimento será considerada indevida quando a fatura em atraso tiver sido paga até 6 (seis) dias anteriores ao corte da água e!ou energia elétrica.
+**§ 1º** - A suspensão do fornecimento será considerada indevida quando a fatura em atraso tiver sido paga até 6 (seis) dias anteriores ao corte da água e!ou energia elétrica.
 
-**§ 20** - Fica o consumidor prejudicado apto a reivindicar judicialmente a efetiva prevenção e reparação de danos patrimoniais e morais, individuais, coletivos e difusos pelos constrangimentos.
+**§ 2º** - Fica o consumidor prejudicado apto a reivindicar judicialmente a efetiva prevenção e reparação de danos patrimoniais e morais, individuais, coletivos e difusos pelos constrangimentos.
 
 **Art. 3°** - Na hipótese de atraso no pagamento da fatura, sem prejUlZO de outros procedimentos previstos na legislação, será cobrada multa de, no máximo, 2% (dois por cento) sobre o valor total da fatura em atraso, e a cobrança não poderá incidir sobre o valor da multa eventualmente aplicada na fatura anterior, ficando expressamente proibida a cobrança de taxa de religação.
 

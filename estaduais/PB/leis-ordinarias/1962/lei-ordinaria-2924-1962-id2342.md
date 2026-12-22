@@ -23,9 +23,9 @@ O Presidente da Assembléia faz saber que o Poder Legislativo do Estado decreta 
 
 **Art. 28** - O terreno er questão destinar-se é à loonli: ação dos imbreie pablicos federale, octoduais, runios palo, autárquicos, entidados proticalaros de cartões associati vo, não podendo a Prefoltura, sob hipóteso alguns, cedor e sua posse ou transforir o seu doninio, parcial ou total, a portiog
 
-**§ 18** - Fion assogurodo à Cooperativa Agrico la Miota de Puxinana Ltda. o ao Contro SoolalẠAalgos de C100- do¿Ạạ¿ de Parinano, o direito do posoe das quairas 10 • o rostas- te de quadre 17, ouja qundra ao cosplota cor: torreno Já portog conto a partiouleres, respontivamento,
+**§ 1º** - Fion assogurodo à Cooperativa Agrico la Miota de Puxinana Ltda. o ao Contro SoolalẠAalgos de C100- do¿Ạạ¿ de Parinano, o direito do posoe das quairas 10 • o rostas- te de quadre 17, ouja qundra ao cosplota cor: torreno Já portog conto a partiouleres, respontivamento,
 
-**§ 20** - A porgão do torreno que resta dae e dificaçõos provietas noste artigo, floará à diaposição da fug dação da casa Popular, para coetrução de Tilas operarias, Art, 3e - sata Loi entrará en vigor na data de sua pablionção, rorogadas se dieposições de contrário. Paço da senembleia Legielativa do Retado
+**§ 2º** - A porgão do torreno que resta dae e dificaçõos provietas noste artigo, floará à diaposição da fug dação da casa Popular, para coetrução de Tilas operarias, Art, 3e - sata Loi entrará en vigor na data de sua pablionção, rorogadas se dieposições de contrário. Paço da senembleia Legielativa do Retado
 
 . 30 faen
 

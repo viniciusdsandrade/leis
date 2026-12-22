@@ -33,9 +33,9 @@ NOD. PLIF DESTA DATA - 26/ 7 \_/ 1:68
 
 - 2 -
 
-**Art. 49** - O Diretor Geral será assistido por una Conda são de Controle Financeiro (C.C.F.) composta de 3 (trés) nembros, noneados polo Governador do Estado, sendo 1 (un) representante do Instituto Nacional de Pôsos e Medidas, 1 (um) representante da Seoretaria Ixtraordinaria de Planajamento e Coordenação Boonômica • 1 (un) representante da Seoreta- ria das Finanças.
+**Art. 4º** - O Diretor Geral será assistido por una Conda são de Controle Financeiro (C.C.F.) composta de 3 (trés) nembros, noneados polo Governador do Estado, sendo 1 (un) representante do Instituto Nacional de Pôsos e Medidas, 1 (um) representante da Seoretaria Ixtraordinaria de Planajamento e Coordenação Boonômica • 1 (un) representante da Seoreta- ria das Finanças.
 
-**Art. 50** - Compete è Comissão de Controle Financeiro:
+**Art. 5º** - Compete è Comissão de Controle Financeiro:
 
 a) reunir-se, ordinarianente, binensalmente e, extra ordinariamente, quando convocada pelo sou Presidente ou por dola tergos (2/3) dos sous membros, sendo as decisõos tonadas por maioria, cabendo o voto de desempate ao Presidente;
 
@@ -45,7 +45,7 @@ e) aprovar, sa últiza remião do ano, o plano de des- posas proposto pelo Diret
 
 d) propor ao Diretor Geral as medidas que julgar convenientes • necessárias ao porfeito funcionamento do órgão • melhor con - trole de sua recoita e despesa.
 
-**Art. 68** - O mandato dos membros da Conlasão de Controle Financoiro será de dois anos • poderá sor renovado por mais un periodo. $ 18 - À presença dos sombros da Comissão às reu miãos será obrigatória, perdendo o mandato aquele que faltar a 3 (tres) reimiõos consocutiras ou a 6 (Bois) alternadas, salvo notivo de fórça naior devidamente comprovada, ficando en qualquer dos casos, sem direito à gratificação.
+**Art. 6º** - O mandato dos membros da Conlasão de Controle Financoiro será de dois anos • poderá sor renovado por mais un periodo. $ 18 - À presença dos sombros da Comissão às reu miãos será obrigatória, perdendo o mandato aquele que faltar a 3 (tres) reimiõos consocutiras ou a 6 (Bois) alternadas, salvo notivo de fórça naior devidamente comprovada, ficando en qualquer dos casos, sem direito à gratificação.
 
 **§ 29** - O Presidente da Condasão de Controle Financoi ro sorá escolhido pelos sous membros, por meio de votação, no infeio de cada ano.
 
@@ -53,11 +53,11 @@ d) propor ao Diretor Geral as medidas que julgar convenientes • necessárias a
 
 **§ 30** - O Presidente será substituido, nos seus impedi mentos, polo membro mais idoso da Conissão.
 
-**Art. 79** - Os membros da Comissão perceberão, por sessão a que comparecerem, una gratificação correspondente a 50% ( cinquenta por cento) do Salário Mínino vigente na região.
+**Art. 7º** - Os membros da Comissão perceberão, por sessão a que comparecerem, una gratificação correspondente a 50% ( cinquenta por cento) do Salário Mínino vigente na região.
 
-**Art. 88** - As atribuições do Presidente da Comiasão constarão do Regimento elaborado pola propria Coniasão de Contróle Financei ro e aprovado polo Secretário Extraordinário do Planajanento • Coordenação Iconomica.
+**Art. 8º** - As atribuições do Presidente da Comiasão constarão do Regimento elaborado pola propria Coniasão de Contróle Financei ro e aprovado polo Secretário Extraordinário do Planajanento • Coordenação Iconomica.
 
-**Art. 98** - São atribuições do Diretor Geral do IPR1-PB:
+**Art. 9º** - São atribuições do Diretor Geral do IPR1-PB:
 
 a) dirigir, coordenar e fiscalizar as atividados do Instituto;
 

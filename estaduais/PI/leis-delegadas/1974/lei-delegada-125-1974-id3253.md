@@ -229,9 +229,9 @@ V - Divisão Médica e Psicotécnica;
 
 VI - Divisão de Aprendizagem e Habilitação.
 
-**§ 19** - A estrutura e as atribuições dos órgãos da Diretoria Técnie ca serão fixados no Regulamento.
+**§ 1º** - A estrutura e as atribuições dos órgãos da Diretoria Técnie ca serão fixados no Regulamento.
 
-**§ 29** - A Divisão de Fiscalização poderá ser chefiada por um Oficial da Polícia Militar do Estado. Suo-Seção II Da Diretoria Administrativa
+**§ 2º** - A Divisão de Fiscalização poderá ser chefiada por um Oficial da Polícia Militar do Estado. Suo-Seção II Da Diretoria Administrativa
 
 **Art. 23** - Compete à Diretoria Administrativa:
 

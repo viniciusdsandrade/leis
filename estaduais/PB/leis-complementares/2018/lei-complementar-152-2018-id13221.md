@@ -29,7 +29,7 @@ Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
 § 1Q A Corregedoria Geral da Secretaria de Estado da Segurança e da Defesa. Social-- COGER, órgão superior de controle disciplinar interno, caberá a execução e coordenação das ações disciplinares e correcionais, com o objetivo e finalidade de apurar a responsabilidade disciplinar dos servidores integrantes da polícia judiciária, da polícia militar, do bombeiro militar, do DETRAN e demais servidores vinculados à Secretaria de Estado da Segurança e da Defesa Social.
 
-**§ 20** As Corregedorias dos órgãos operativos integr~O o Sistema Geral de Disciplina e funcionarão como Corregedorias AUX~S à
+**§ 2º** As Corregedorias dos órgãos operativos integr~O o Sistema Geral de Disciplina e funcionarão como Corregedorias AUX~S à
 
 ESTADO DA PARAíBA
 
@@ -81,7 +81,7 @@ XIX - participar ecolaoorar com as Academias de formação e capacitação profi
 
 **Art. 4°** A oposição, o retardamento t a resistência injustificada e o não atendimento às requisições da Corregedoria Geral sujeitarão os servidores da Polícia Civil, MUitares estaduais, DETRAN/PB e demais servidores vinculados à Secretaria de Estado da Segurança e da Defesa Social à aplicação de sanção administrativa disciplinar, sem prejuízo da responsabilidade penal e improbidade administrativ~ estabelecida na Lei Nacional n Q 8.429, de 02 de junho de 1992, quando couber, e demais disposições legais aplicáveis.
 
-**§ 10** O prazo para cumprimento das requisições é de até 15 (quinze) dias corridos, podendo ser prorrogado, a juizo da autoridade requisitante, sob pena de responsabilidade do infrator.
+**§ 1º** O prazo para cumprimento das requisições é de até 15 (quinze) dias corridos, podendo ser prorrogado, a juizo da autoridade requisitante, sob pena de responsabilidade do infrator.
 
 **§ 2°** Tratando-se de documento de caráter sigiloso, reservado ou confidencial, será feito seu encaminhamento com tais anúncios de classificação, observadas .r igorosamente as normas legais, sob pena de responsabilidade de quem as violar.
 
@@ -293,7 +293,7 @@ I - Conselhos Militares Permanente de Justificação, compostos, cada um, por 03
 
 II - Conselhos Militares Permanentes de Disciplina, compostos, cada um, por, no mínimo, 03 (três) Oficiais, sejam MUitares e Bombeiros Militares Estaduais, tendo, no mínimo, O1 (um) Oficial intermediário, recaindo sobre o mais antigo a presidência da comissão, um assistente e o mais moderno que servirá como secretário.
 
-**§ 10** Por requisição do titular da SESDS, os Comandantes Gerais da Policia Militar e do Corpo de Bombeiros apresentarão a relação dos militares para comporem as Comissões Permanentes de Conselho de Justificação e Disciplina, ouvido o Corregedor Geral em razão da demanda e hierarquia.
+**§ 1º** Por requisição do titular da SESDS, os Comandantes Gerais da Policia Militar e do Corpo de Bombeiros apresentarão a relação dos militares para comporem as Comissões Permanentes de Conselho de Justificação e Disciplina, ouvido o Corregedor Geral em razão da demanda e hierarquia.
 
 **§ 2°** Quando a apuração dos fatos praticados por poHciais militares e bombeiros militares estaduais envolver praças estáveis e nioestáveis, 11 competência para apuração será do Conselho de Disciplina, cuja composição está previsto no caput deste artigo.
 
@@ -313,7 +313,7 @@ II - correção formal e jurídica dos processos administrativos~ sindicâncias,
 
 IV - cumprimento dos planos de metas e das tarefas deteTnÚnadas pelo Controlador Geral.
 
-**§ 10** Sempre que o interesse do serviço exigir aos policiais civis e militares, lotados na Corregedoria Geral da SESDSIPB, poderá ser conferido, em caráter temporário, encargos de apoio aos trabalhos desenvolvidos nas organizações policiais civis e militares estaduais.
+**§ 1º** Sempre que o interesse do serviço exigir aos policiais civis e militares, lotados na Corregedoria Geral da SESDSIPB, poderá ser conferido, em caráter temporário, encargos de apoio aos trabalhos desenvolvidos nas organizações policiais civis e militares estaduais.
 
 **§ 2°** O Corregedor Geral poderá para fins de manutenção ou substituição determinar, a qualquer tempo, a reavaliação de desempenho e produtividade dos servidores em atividade na Corregedoria Geral.
 

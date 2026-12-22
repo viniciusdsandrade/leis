@@ -33,7 +33,7 @@ III - prevenção à falsificação e à propaganda enganosa de medicamentos;
 
 IV - uso abusivo de drogas.
 
-**§ 10** A programação dos eventos de que trata o caput será responsabilidade da Direção de cada unidade de ensino.
+**§ 1º** A programação dos eventos de que trata o caput será responsabilidade da Direção de cada unidade de ensino.
 
 **§ 2** 0 A coordenação técnica dos eventos ficará a cargo dos professores da área de ciências biológicas, em articulação com os organismos oficiais de saúde da região em que se localize o estabelecimento de ensino, e o ConseIbo Regional de Farmácia do Estado da Paraíba.
 

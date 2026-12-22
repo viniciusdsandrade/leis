@@ -119,15 +119,15 @@ III - coordenar o fluxo de informações e as relações publicas de interêsse 
 
 IV - exercer as atividades de administração geral relativas ao pessoal do Departamento.
 
-**§ 19** - A Secretaria será dirigida por um Secretário de livre nomeação a de missão do Governador.
+**§ 1º** - A Secretaria será dirigida por um Secretário de livre nomeação a de missão do Governador.
 
-**§ 29** - Para atender aos seus serviços a Secretaria contara com o pessoal ' discriminado no Quadro Anexo.
+**§ 2º** - Para atender aos seus serviços a Secretaria contara com o pessoal ' discriminado no Quadro Anexo.
 
 **Art. 5º** - A Procuradoria será integrada pelos Procuradores do Estado, competindo-lhes as atividades de natureza técnico-jurídica derivadas das competênci as enumeradas no art. 10 desta Lei.
 
-**§ 10** - Quando necessário, poderá o Advogado Geral do Estado instituir, Junto a qualquer Secretaria de Estado ou órgão outro da administração pública dire\* ta, uma representação do Departamento, a cargo de Procurador do Estado para ésse fim designado.
+**§ 1º** - Quando necessário, poderá o Advogado Geral do Estado instituir, Junto a qualquer Secretaria de Estado ou órgão outro da administração pública dire\* ta, uma representação do Departamento, a cargo de Procurador do Estado para ésse fim designado.
 
-**§ 20** - Na hipótese prevista no parágrafo anterior, a representação terá o apoio administrativo do pessoal da própria Secretaria ou órgãos interessados.
+**§ 2º** - Na hipótese prevista no parágrafo anterior, a representação terá o apoio administrativo do pessoal da própria Secretaria ou órgãos interessados.
 
 **Art. 60** - Nas comarcas do interior do Estado, a representação judicial do Estado será deferida aos membros locais do Ministério Público, os quais, para és se fim exclusivo, se vincularão à chefia do Departamento, da qual devem receber as devidas instruções, prestando contas de suas atividades.
 
@@ -153,15 +153,15 @@ III - coordenar o fluxo de informações e as relações públicas de interêsse
 
 IV - exercer as atividades de administração geral relativas ao pessoal do Departamento.
 
-**§ 10** - A Secretaria será dirigida por um Secretário de livre nomeação a de missão do Governador.
+**§ 1º** - A Secretaria será dirigida por um Secretário de livre nomeação a de missão do Governador.
 
 **§ 2º** - Para atender aos seus serviços a Secretaria contará com o pessoal ' discriminado no Quadro Anexo.
 
 **Art. 50** - A Procuradoria será integrada pelos Procuradores do Estado, competindo-lhes as atividades de natureza técnico-jurídica derivadas das competênci as enumeradas no art. 1º desta Lei.
 
-**§ 10** - Quando necessário, poderá o Advogado Geral do Estado instituir, junto a qualquer Secretaria de Estado ou órgão outro da administração pública diret ta, uma representação do Departamento, a cargo de Procurador do Estado para ésse fim designado.
+**§ 1º** - Quando necessário, poderá o Advogado Geral do Estado instituir, junto a qualquer Secretaria de Estado ou órgão outro da administração pública diret ta, uma representação do Departamento, a cargo de Procurador do Estado para ésse fim designado.
 
-**§ 20** - Na hipótese prevista no parágrafo anterior, a representação terá o apolo administrativo do pessoal da própria Secretaria ou órgãos interessados.
+**§ 2º** - Na hipótese prevista no parágrafo anterior, a representação terá o apolo administrativo do pessoal da própria Secretaria ou órgãos interessados.
 
 **Art. 62** - Nas comarcas do interior do Estado, a representação judicial do Estado será deferida aos membros locais do Ministério Público, os quais, para és se fim exclusivo, se vincularão à chefia do Departamento, da qual devem receber as devidas instruções, prestando contas de suas atividades.
 
@@ -187,15 +187,15 @@ III - coordenar o fluxo de informações e as relações públicas de interêsse
 
 IV - exercer as atividades de administração geral relativas ao pessoal do Departamento.
 
-**§ 10** - A Secretaria será dirigida por um Secretário de livre nomeação a de missão do Governador.
+**§ 1º** - A Secretaria será dirigida por um Secretário de livre nomeação a de missão do Governador.
 
-**§ 29** - Para atender aos seus serviços a Secretaria contará com o pessoal ' discriminado no Quadro Anexo.
+**§ 2º** - Para atender aos seus serviços a Secretaria contará com o pessoal ' discriminado no Quadro Anexo.
 
 **Art. 59** - A Procuradoria será integrada pelos Procuradores do Estado, competindo-lhes as atividades de natureza técnico-jurídica derivadas das competênci as enumeradas no art. 10 desta Lei.
 
-**§ 10** - Quando necessário, poderá o Advogado Geral do Estado instituir, junto a qualquer Secretaria de Estado ou órgão outro da administração pública dire\* ta, uma representação do Departamento, a cargo de Procurador do Estado para êsse fim designado.
+**§ 1º** - Quando necessário, poderá o Advogado Geral do Estado instituir, junto a qualquer Secretaria de Estado ou órgão outro da administração pública dire\* ta, uma representação do Departamento, a cargo de Procurador do Estado para êsse fim designado.
 
-**§ 20** - Na hipótese prevista no parágrafo anterior, a representação terá o apolo administrativo do pessoal da própria Secretaria ou órgãos interessados.
+**§ 2º** - Na hipótese prevista no parágrafo anterior, a representação terá o apolo administrativo do pessoal da própria Secretaria ou órgãos interessados.
 
 **Art. 60** - Nas comarcas do interior do Estado, a representação judicial do Estado será deferida aos membros locais do Ministério Público, os quais, para ês se fim exclusivo, se vincularão à chefia do Departamento, da qual devem receber as devidas instruções, prestando contas de suas atividades.
 

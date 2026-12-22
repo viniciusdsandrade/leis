@@ -23,9 +23,9 @@ Emenda Constitucional n° 1, de 22 de dezembro de 1965, sanciona e promulga a se
 
 **Art. 19** - É o Govêrno do Estado da Paraíba autorizado a ga rantir empréstimo que venha a ser contraído pela S.A. de Eletrificação da Paraíba (SAEIPA), destinado exclusivamente a programa de obras e serviços de e nergia elétrica.
 
-**§ 10** - A garantia de que trata esta Lei poderá ser dada a - través de aval do Chefe do Poder Executivo em títulos emitidos pela SAFIPA em favor das Centrais Elétricas Brasileiras S.A. (Eletrobrás) ou de estabeleci - mento de crédito oficial da União.
+**§ 1º** - A garantia de que trata esta Lei poderá ser dada a - través de aval do Chefe do Poder Executivo em títulos emitidos pela SAFIPA em favor das Centrais Elétricas Brasileiras S.A. (Eletrobrás) ou de estabeleci - mento de crédito oficial da União.
 
-**§ 20** - Poderá também a garantia consistir na vinculação de quotas do Imposto Único sobre Energia Elétrica destinadas ao Estado da Paraíba através de procuração do Chefe do Poder Executivo que outorgue poderes ir revogáveis e irretratáveis ao órgão financiador para o seu recebimento no Ban co Nacional de Desenvolvimento Econômico, no caso de inadimplemento dos com - promissos assumidos pela SAIPA.
+**§ 2º** - Poderá também a garantia consistir na vinculação de quotas do Imposto Único sobre Energia Elétrica destinadas ao Estado da Paraíba através de procuração do Chefe do Poder Executivo que outorgue poderes ir revogáveis e irretratáveis ao órgão financiador para o seu recebimento no Ban co Nacional de Desenvolvimento Econômico, no caso de inadimplemento dos com - promissos assumidos pela SAIPA.
 
 PUBLICADO NO D. OFICIAL DESTA DATA Em 421 1/ 11766 Luleide
 

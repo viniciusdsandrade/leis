@@ -55,9 +55,9 @@ VII - lotação é o número de cargos de cada classe, fixado, em decreto, para 
 
 **Art. 69** - Os cargos podem ser de provimento efe tivo ou de provimento em comissão.
 
-**§ 18** - Os cargos de provimento efetivo se dispõem em classes únicas e séries de classes.
+**§ 1º** - Os cargos de provimento efetivo se dispõem em classes únicas e séries de classes.
 
-**§ 20** - Os cargos de provimento em comissão compreendem:
+**§ 2º** - Os cargos de provimento em comissão compreendem:
 
 I - os de dircção e chefia das repartições pú - blicas;
 
@@ -77,7 +77,7 @@ III - outros, cujo provimento, em virtude de lei, dependa da confiança pessoal.
 
 **Art. 10** - Os cargos de provimento em comissão se destinam a atender a encargos de direção, de consulta ou de asses soraménto.
 
-**§ 19** - Os cargos de que trata este artigo serão providos mediante livre escolha do Chefe do Poder Executivo.
+**§ 1º** - Os cargos de que trata este artigo serão providos mediante livre escolha do Chefe do Poder Executivo.
 
 **§ 29** - A escolha dos ocupantes de cargos em comissão poderá recair, ou não, em funcionário do Estado.
 
@@ -171,9 +171,9 @@ VIII - habilitação prévia em concurso público, nos casos de provimento inici
 
 IX - cumprimento das condições especiais previstas em lei ou regulamento para determinados cargos.
 
-**§ 19** - A prova das condições a que se referem os incisos I e II deste artigo, não será exigida nos casos de transferência, aproveitamento e reversão, nem, para estes últimos, a do inciso VIII.
+**§ 1º** - A prova das condições a que se referem os incisos I e II deste artigo, não será exigida nos casos de transferência, aproveitamento e reversão, nem, para estes últimos, a do inciso VIII.
 
-**§ 29** - Salvo os casos de acumulação legal, nin-
+**§ 2º** - Salvo os casos de acumulação legal, nin-
 
 -7- guém poderá ser empossado em cargo público efetivo sem declarar que não exerce outro cargo ou função pública da União, dos Esta dos, do Distrito Federal, dos Territórios, dos Municipios, autarquias, empresas públicas, sociedades de economia mista ou fundações instituídas pelo poder público, ou sem provar que solicitou exoneração ou dispensa do cargo ou da função que ocupava em qualquer dessas entidades.
 
@@ -223,7 +223,7 @@ III - em apólice de seguro fidelidade funcional e mitida por instituto oficial 
 
 - 9- do em virtude de concurso e durante o qual são apurados os re - quisitos necessários a sua confirmação no cargo.
 
-**§ 10** - São requisitos de que trata este artigo:
+**§ 1º** - São requisitos de que trata este artigo:
 
 I - idoneidade moral;
 
@@ -233,19 +233,19 @@ III - disciplina;
 
 IV - eficiência.
 
-**§ 20** - Se, no curso do estágio probatório, o funcionário não preencher qualquer dos requisitos enumerados no parágrafo anterior, sera demitido.
+**§ 2º** - Se, no curso do estágio probatório, o funcionário não preencher qualquer dos requisitos enumerados no parágrafo anterior, sera demitido.
 
-**§ 39** - Para apuração do merecimento do estagiário em relação a cada um dos requisitos, o diretor da reparti - ção em que sirva informarã, reservadamente, ao órgão de pessoal sobre o funcionário.
+**§ 3º** - Para apuração do merecimento do estagiário em relação a cada um dos requisitos, o diretor da reparti - ção em que sirva informarã, reservadamente, ao órgão de pessoal sobre o funcionário.
 
-**§ 49** - De posse dos elementos informativos, órgão de pessoal emitirá parecer escrito que, se contrário confirmação, sera dada vista ao estagiário para, no prazo de dez (10) dias, apresentar defesa.
+**§ 4º** - De posse dos elementos informativos, órgão de pessoal emitirá parecer escrito que, se contrário confirmação, sera dada vista ao estagiário para, no prazo de dez (10) dias, apresentar defesa.
 
-**§ 59** - Julgado o parecer e a defesa, o Secretãrio da Administração, a quem será remetido o processo, se consi derar aconselhável a demissão do funcionário, encaminhará expediente ao Governador do Estado, para o respectivo decreto.
+**§ 5º** - Julgado o parecer e a defesa, o Secretãrio da Administração, a quem será remetido o processo, se consi derar aconselhável a demissão do funcionário, encaminhará expediente ao Governador do Estado, para o respectivo decreto.
 
-**§ 69** - Se o despacho do Secretário for favorá - vel à permanência do funcionário, a confirmação independerá do qualquer novo ato.
+**§ 6º** - Se o despacho do Secretário for favorá - vel à permanência do funcionário, a confirmação independerá do qualquer novo ato.
 
-**§ 79** - A apuração dos requisitos de que trato este artigo devera iniciar-se quatro (4) meses antes de findo o estágio para que a demissão, se indicada, possa dar-se até o seu término.
+**§ 7º** - A apuração dos requisitos de que trato este artigo devera iniciar-se quatro (4) meses antes de findo o estágio para que a demissão, se indicada, possa dar-se até o seu término.
 
-**§ 89** - Findo o prazo do estágio sem que haja de missão, será o funcionário automaticamente confirmado no cargo. CAPITULO VII Do Exercício
+**§ 8º** - Findo o prazo do estágio sem que haja de missão, será o funcionário automaticamente confirmado no cargo. CAPITULO VII Do Exercício
 
 - 10 -
 
@@ -259,17 +259,17 @@ I - da data da publicação do ato, nos casos de remoção e reintegração;
 
 II - da data da posse, nos demais casos.
 
-**§ 18** - Os prazos previstos neste artigo poderão, a requerimento do interessado, e a juízo da autoridade competen te, ser prorrogados por vinte (20) dias.
+**§ 1º** - Os prazos previstos neste artigo poderão, a requerimento do interessado, e a juízo da autoridade competen te, ser prorrogados por vinte (20) dias.
 
-**§ 28** - Na hipótese de remoção do funcionário, quando em ferias ou licenciado - salvo nas licenças para o trato de interesses particulares - o prazo para o exercício será contado da data em que voltar ao serviço.
+**§ 2º** - Na hipótese de remoção do funcionário, quando em ferias ou licenciado - salvo nas licenças para o trato de interesses particulares - o prazo para o exercício será contado da data em que voltar ao serviço.
 
 **Art. 42** - O funcionário poderá ser posto à disposição de órgãos de administração direta ou descentralizada, fe deral, estadual e municipal, a critério do Governador do Esta - do, para fim determinado e pelo prazo máximo de quatro (4) nos.
 
-**§ 19** - Nos termos deste artigo, o funcionario posto à disposição continuará vinculado ao órgão administrativo a que servia.
+**§ 1º** - Nos termos deste artigo, o funcionario posto à disposição continuará vinculado ao órgão administrativo a que servia.
 
-**§ 29** - Findo o prazo ou cessados os motivos determinantes do afastamento, o funcionario devera apresentar-so à repartição de origem.
+**§ 2º** - Findo o prazo ou cessados os motivos determinantes do afastamento, o funcionario devera apresentar-so à repartição de origem.
 
-**§ 38** - 0 afastamento previsto neste artigo pode
+**§ 3º** - 0 afastamento previsto neste artigo pode
 
 - 11 - rá ser cancelado, a qualquer tempo, se não for comunicada, mensalmente, a freqüência do funcionário.
 
@@ -291,19 +291,19 @@ II - da data da posse, nos demais casos.
 
 - 12 - do cargo, para participar de provas de competições desportivas, dentro ou fora do Estado.
 
-**§ 18** - O afastamento de que trata este artigo, será precedido de justificação do órgão competente.
+**§ 1º** - O afastamento de que trata este artigo, será precedido de justificação do órgão competente.
 
-**§ 20** - O funcionário será afastado, por prazo certo, sem prejuízo do vencimento, quando representar o Brasil ou o Estado em competições desportivas oficiais.
+**§ 2º** - O funcionário será afastado, por prazo certo, sem prejuízo do vencimento, quando representar o Brasil ou o Estado em competições desportivas oficiais.
 
 SEÇÃO ÚNICA Da Remoção
 
 **Art. 52** - Remoção é o deslocamento do funcionã- rio de un para outro órgão ou unidade administrativa, e se processará a pedido ou de ofício, atendidos o interesse e a conve niência da administração.
 
-**§ 19** - A remoção respeitará a lotação dos órgãos ou unidades administrativas interessadas e sera realizada, no âmbito de cada um, pelos respectivos Secretários, cabendo ao Secretário da Administração efetuá-la, de uma para outra Secretaria ou órgão diretamente subordinado ao Governador.
+**§ 1º** - A remoção respeitará a lotação dos órgãos ou unidades administrativas interessadas e sera realizada, no âmbito de cada um, pelos respectivos Secretários, cabendo ao Secretário da Administração efetuá-la, de uma para outra Secretaria ou órgão diretamente subordinado ao Governador.
 
-**§ 29** - A remoção dos membros do magistério obedecerá a regulamentação própria.
+**§ 2º** - A remoção dos membros do magistério obedecerá a regulamentação própria.
 
-**§ 39** - ... VETADO.
+**§ 3º** - ... VETADO.
 
 **Art. 53** - A remoção por permuta serã processada a pedido escrito de ambos os interessados, com anuência dos res pectivos chefes e de acordo com as disposições desta Seção. CAPITULO VIII Da Promoção
 
@@ -323,9 +323,9 @@ SEÇÃO ÚNICA Da Remoção
 
 **Art. 60** - O merecimento é a demonstração positiva, pelo funcionário, durante a sua permanência na classe, de as siduidade, pontualidade, capacidade e eficiência, espírito de compreensão de deveres, ética profissional e, ainda, de qualificação para o desempenho das atribuições da classe superior.
 
-**§ 19** - O merecimento do funcionário é adquirido na classe.
+**§ 1º** - O merecimento do funcionário é adquirido na classe.
 
-**§ 29** - Somente poderão concorrer à promoção os funcionarios colocados nos dois terços (2/3) superiores da lista de antiguidade dos integrantes da classe.
+**§ 2º** - Somente poderão concorrer à promoção os funcionarios colocados nos dois terços (2/3) superiores da lista de antiguidade dos integrantes da classe.
 
 Art. 6l - A antiguidade sera determinada pelo tempo de efetivo exercício na classe, apurado em dias.
 
@@ -339,9 +339,9 @@ Parágrafo Único - ¡lavendo fusão de classes, a al tiguidade abrangerá o efe
 
 **Art. 64** - Em benefício daquele a quem, de direito, cabia a promoção, será declarado sem efeito o ato que a houver decretado indevidamente.
 
-**§ 19** - O funcionârio promovido indevidamente, fi cara desobrigado de restituir o que, a mais, houver percebido.
+**§ 1º** - O funcionârio promovido indevidamente, fi cara desobrigado de restituir o que, a mais, houver percebido.
 
-**§ 29** - Sera indenizado da diferença de vencimento a que tiver direito, o funcionário ao qual cabia a promoção. CAPITULO IX Do Acesso
+**§ 2º** - Sera indenizado da diferença de vencimento a que tiver direito, o funcionário ao qual cabia a promoção. CAPITULO IX Do Acesso
 
 **Art. 65** - Acesso é o ingresso do funcionario, de acordo com as linhas estabelecidas em lei, em cargo de outra clu se, única ou inicial de nível mais elevado, mediante aprovação em concurso de provas, ou habilitação em curso especial mantico pelo Estado. Parágrafo Unico - Caberá acesso:
 
@@ -401,15 +401,15 @@ V - de cargo de classe única para outro, de clas se única diferente.
 
 **Art. 77** - O aproveitamento dar-se-á, tanto quanto possível, em cargo de natureza e nível de vencimento correspondente ao que o funcionãrio ocupava, não podendo ser feito em cargo de nível superior.
 
-**§ 10** - Se o aproveitamento se der em cargo de nível de vencimento inferior ao provento da disponibilidade, terá o funcionário o direito à diferença.
+**§ 1º** - Se o aproveitamento se der em cargo de nível de vencimento inferior ao provento da disponibilidade, terá o funcionário o direito à diferença.
 
 - 17 -
 
-**§ 28** - Em nenhum caso poderá efetuar-se o aproveitamento sem que, mediante inspeção médica, fique provada capacidade para o exercício do cargo.
+**§ 2º** - Em nenhum caso poderá efetuar-se o aproveitamento sem que, mediante inspeção médica, fique provada capacidade para o exercício do cargo.
 
-**§ 39** - Se, dentro dos prazos legais, o funciona rio não tomar posse e entrar em exercício no cargo em que houver sido aproveitado, será tornado sem efeito o aproveitamento e cassada a disponibilidade, com a perda de todos os direitos de sua situação anterior.
+**§ 3º** - Se, dentro dos prazos legais, o funciona rio não tomar posse e entrar em exercício no cargo em que houver sido aproveitado, será tornado sem efeito o aproveitamento e cassada a disponibilidade, com a perda de todos os direitos de sua situação anterior.
 
-**§ 49** - O funcionário em disponibilidade, for julgado, mediante inspeção médica, incapacitado para o exer cício do cargo, será aposentado, levando-se em consideração, pa ra o cálculo da aposentadoria, o período de disponibilidade.
+**§ 4º** - O funcionário em disponibilidade, for julgado, mediante inspeção médica, incapacitado para o exer cício do cargo, será aposentado, levando-se em consideração, pa ra o cálculo da aposentadoria, o período de disponibilidade.
 
 **Art. 73** - Havendo mais de um concorrente à mesma vaga, terá preferência o de maior tempo de disponibilidade e, em caso de empate, o de maior tempo de serviço público. CAPITULO XIII Da Substituição
 
@@ -573,13 +573,13 @@ II - compulsoriamente, aos setenta (70) anos idade;
 
 III - voluntariamente, aos trinta e cinco (35) anos de serviço.
 
-**§ 19** - A aposentadoria voluntária, em relação às mulheres, será concedida aos trinta (30) anos de serviço.
+**§ 1º** - A aposentadoria voluntária, em relação às mulheres, será concedida aos trinta (30) anos de serviço.
 
-**§ 28** - No caso de invalidez, a aposentadoria se ra sempre precedida por tempo continuo não inferior a vinte e quatro (24) meses, salvo quando a Junta Médica declarar a incapacidade definitiva para o serviço público.
+**§ 2º** - No caso de invalidez, a aposentadoria se ra sempre precedida por tempo continuo não inferior a vinte e quatro (24) meses, salvo quando a Junta Médica declarar a incapacidade definitiva para o serviço público.
 
-**§ 39** - Na hipótese da aposentadoria voluntária, o funcionãrio aguardará, em exercício, a publicação do ato respectivo, salvo se estiver, legalmente, afastado do cargo.
+**§ 3º** - Na hipótese da aposentadoria voluntária, o funcionãrio aguardará, em exercício, a publicação do ato respectivo, salvo se estiver, legalmente, afastado do cargo.
 
-**§ 49** - Tratando-se de aposentadoria compulsória, o funcionário é dispensado de comparecer ao serviço, a partir
+**§ 4º** - Tratando-se de aposentadoria compulsória, o funcionário é dispensado de comparecer ao serviço, a partir
 
 - 24 - da data em que completar a idade limite, independentemente do ato que a declarar.
 
@@ -613,15 +613,15 @@ capítulo próprio desta lei.
 
 **Art. 112** - O funcionário gozará, regularmente , trinta (30) dias de férias por ano.
 
-**§ 19** - É vedado levar, à conta de férias, qualquer falta ao serviço.
+**§ 1º** - É vedado levar, à conta de férias, qualquer falta ao serviço.
 
-**§ 29** - Somente depois do primeiro ano de exercício, contado do ingresso no serviço público, adquirira o funcionário o direito a férias, as quais corresponderão ao ano er
+**§ 2º** - Somente depois do primeiro ano de exercício, contado do ingresso no serviço público, adquirira o funcionário o direito a férias, as quais corresponderão ao ano er
 
 - 26 - que se complementar esse periodo.
 
-**§ 30** - É proibida a acumulação de férias, salvo imperiosa necessidade de serviço e pelo máximo de dois (2) períodos consecutivos.
+**§ 3º** - É proibida a acumulação de férias, salvo imperiosa necessidade de serviço e pelo máximo de dois (2) períodos consecutivos.
 
-**§ 49** - Durante as férias o funcionário terá direito a todas as vantagens do cargo, como se estivesse em exercí cio.
+**§ 4º** - Durante as férias o funcionário terá direito a todas as vantagens do cargo, como se estivesse em exercí cio.
 
 **Art. 113** - O funcionário transferido ou removio», quando em gozo de férias, não será obrigado a apresentar-se ar tes de terminá-las.
 
@@ -667,11 +667,11 @@ VIII - em caráter especial (prêmio).
 
 **Art. 123** - A licença para tratamento de saúde : concedida de ofício ou a pedido do funcionário, ou de seu repr‹ tante legal, quando o próprio não possa fazê-lo.
 
-**§ 10** - Nas hipóteses deste artigo, torna-se iri pensável a inspeção médica, que será realizada no órgão come.
+**§ 1º** - Nas hipóteses deste artigo, torna-se iri pensável a inspeção médica, que será realizada no órgão come.
 
 - 28 -ł e, quando necessário, no local onde se encontre o funcionário.
 
-**§ 29** - Incumbe à chefia imediata promover a apro- sentação do funcionário à inspeção médica, sempre que for solicitada.
+**§ 2º** - Incumbe à chefia imediata promover a apro- sentação do funcionário à inspeção médica, sempre que for solicitada.
 
 **Art. 124** - A inspeção médica será feita por médicos do Estado, lotados em órgão da Secretaria da Administração, ou por aqueles aos quais este transferir ou delegar as respectivas il tribuições.
 
@@ -713,9 +713,9 @@ VIII - em caráter especial (prêmio).
 
 **Art. 131** - A funcionária gestante será concedici cença com vencimento integral, pelo prazo de três (3) meses, me‹ ante inspeção médica.
 
-**§ 19** - Salvo prescrição médica em contrário, a cença sera concedida a partir do início do oitavo mês de gestaçi
+**§ 1º** - Salvo prescrição médica em contrário, a cença sera concedida a partir do início do oitavo mês de gestaçi
 
-**§ 28** - Quando a saúde do recém-nascido exigir a:
+**§ 2º** - Quando a saúde do recém-nascido exigir a:
 
 - 30 - sistência especial, será concedida licença à funcionária pelo prazo necessário, a critério do médico e nos termos do artigo anterior.
 
@@ -723,11 +723,11 @@ VIII - em caráter especial (prêmio).
 
 **Art. 132** - Ao funcionário que for convocado para « serviço militar e outros encargos de segurança nacional, será concedida licença remunerada.
 
-**§ 18** - A licença será concedida à vista de documo! to oficial que prove a incorporação.
+**§ 1º** - A licença será concedida à vista de documo! to oficial que prove a incorporação.
 
-**§ 29** - Do vencimento, descontar-se-á a importânci que o funcionário perceber na qualidade de incorporado, salvo optar pelas vantagens do serviço militar.
+**§ 2º** - Do vencimento, descontar-se-á a importânci que o funcionário perceber na qualidade de incorporado, salvo optar pelas vantagens do serviço militar.
 
-**§ 39** - Ao funcionário desincorporado conceder-se- prazo não excedente de trinta (30) dias, para que reassuma o exer cício, sem perda do vencimento.
+**§ 3º** - Ao funcionário desincorporado conceder-se- prazo não excedente de trinta (30) dias, para que reassuma o exer cício, sem perda do vencimento.
 
 **Art. 133** - Ao funcionário oficial da reserva das Forças Armadas será também concedida licença com vencimento dura. te os estágios previstos nos regulamentos militares quando, pe. serviço militar, não perceber qualquer vantagem pecuniária. Parágrafo Unico - Quando o estágio for remunerad assegurar-se-á o direito de opção.
 
@@ -735,13 +735,13 @@ VIII - em caráter especial (prêmio).
 
 **Art. 134** - Ao funcionario casado conceder-se-ã j cença sem vencimento, quando o cônjuge, também funcionário ou mi tar, for mandado servir, independente de solicitação, em outro ¡ to do Estado ou do território nacional.
 
-**§ 19** - A licença dependera de requerimento devi‹ mente instruído, que deverá ser renovado de dois em dois anos.
+**§ 1º** - A licença dependera de requerimento devi‹ mente instruído, que deverá ser renovado de dois em dois anos.
 
-**§ 29** - Ixistindo, no novo local de residência, : partição estadual, o funcionário nela será lotado, havendo clal enquanto durar a permanência ali do cônjuge.
+**§ 2º** - Ixistindo, no novo local de residência, : partição estadual, o funcionário nela será lotado, havendo clal enquanto durar a permanência ali do cônjuge.
 
 - 31 -
 
-**§ 39** - Finda a causa da licença, o funcionário deverá reassumir o exercício dentro de trinta (30) dias, a partir dos quais a sua ausência será computada como de faltas ao trabalho.
+**§ 3º** - Finda a causa da licença, o funcionário deverá reassumir o exercício dentro de trinta (30) dias, a partir dos quais a sua ausência será computada como de faltas ao trabalho.
 
 **Art. 135** - Independentemente do regresso do cônjuge, o funcionário poderá reassumir o exercício a qualquer tempo, não podendo, neste caso, renovar o pedido de licença, senão depois de decorridos dois (2) anos de data da reassunção, salvo se o cônjuge for novamente transferido para outro lugar.
 
@@ -915,9 +915,9 @@ I - quando não se transportar para o local da miss '
 
 II - quando, antes de terminada a incumbência, reg: sar, pedir exoneração ou abandonar o serviço.
 
-**§ 10** - a restituição é de exclusiva responsabilid: pessoal.
+**§ 1º** - a restituição é de exclusiva responsabilid: pessoal.
 
-**§ 29** - Não haverá obrigação de restituir:
+**§ 2º** - Não haverá obrigação de restituir:
 
 a) quando o regresso do funcionário for determina independentemente de solicitação, ou decorrer de doença comproval : ou por motivo de força maior;
 
@@ -929,15 +929,15 @@ b) quando o pedido de exoneração for apresentado venta (90) dias após a desig
 
 - 38 - riamente da respectiva sede, no desempenho de suas atribuições, ou em missão de estudo, desde que relacionada com o cargo que exerce, poderá ser concedida, além do transporte, uma diária a título do indenização das despesas de alimentação e pousada.
 
-**§ 19** - Não será concedida diária ao funcionário r‹ movido ou transferido, durante o período de trânsito.
+**§ 1º** - Não será concedida diária ao funcionário r‹ movido ou transferido, durante o período de trânsito.
 
-**§ 29** - Não caberá a concessão de diária ao funcion i rio, quando seu deslocamento constituir exigência permanente do cu: go ou função.
+**§ 2º** - Não caberá a concessão de diária ao funcion i rio, quando seu deslocamento constituir exigência permanente do cu: go ou função.
 
-**§ 39** - Entende-se por sede o município onde o ful: onário tem exercício.
+**§ 3º** - Entende-se por sede o município onde o ful: onário tem exercício.
 
-**§ 48** - O disposto no "caput" deste artigo não aplica aos casos de missão ou estudo fora do país.
+**§ 4º** - O disposto no "caput" deste artigo não aplica aos casos de missão ou estudo fora do país.
 
-**§ 59** - As diárias relativas aos deslocamentos funcionarios para outros Estados ou Distrito Federal serão fixa‹ por decreto.
+**§ 5º** - As diárias relativas aos deslocamentos funcionarios para outros Estados ou Distrito Federal serão fixa‹ por decreto.
 
 **Art. 171** - O funcionário que, indevidamente, ceber diária, será obrigado a restituí-la, de uma só vez, fica: ainda sujeito à punição disciplinar.
 

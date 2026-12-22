@@ -51,23 +51,23 @@ Art. 4º - No regime fechado, a pena será cumprida em estabelecimento de segura
 
 § 2Q - O regime de que trata este artigo tem como caráter prevalente os princípios de segurança, ordem e disciplina, sujeitando o condenado às atividades físicas adequa das.
 
-**§ 39** - O condenado será submetido, no iní. cio do cumprimento da pena a exame criminológico de classificação para individualização da pena, realizado pela Comissão de Classi\_ ficação , Disciplina e Triagem do estabelecimento prisional.
+**§ 3º** - O condenado será submetido, no iní. cio do cumprimento da pena a exame criminológico de classificação para individualização da pena, realizado pela Comissão de Classi\_ ficação , Disciplina e Triagem do estabelecimento prisional.
 
-**§ 49** - Nos primeiros três meses da perma nência do condenado no regime de que trata o "caput" deste arti go, serão observadas pela Comissão de Classificação, Disciplina e Triagem do estabelecimento prisional e pelo Centro de Observa ção, a personalidade do condenado e sua integração ã vida comum, com o objetivo de proporcionar ao interno, trabalho, instrução, formação profissional, recreação, bem como assistência religiosa.
+**§ 4º** - Nos primeiros três meses da perma nência do condenado no regime de que trata o "caput" deste arti go, serão observadas pela Comissão de Classificação, Disciplina e Triagem do estabelecimento prisional e pelo Centro de Observa ção, a personalidade do condenado e sua integração ã vida comum, com o objetivo de proporcionar ao interno, trabalho, instrução, formação profissional, recreação, bem como assistência religiosa.
 
-**§ 59** - No regime fechado, o condenado ficará sujeito ao trabalho, no período diurno e a isolamento, du rante o repouso noturno.
+**§ 5º** - No regime fechado, o condenado ficará sujeito ao trabalho, no período diurno e a isolamento, du rante o repouso noturno.
 
-**§ 69** - o trabalho do condenado será co mum dentro do estabelecimento.
+**§ 6º** - o trabalho do condenado será co mum dentro do estabelecimento.
 
 **Art. 5º** - É permitido o trabalho exter no, sob vigilância, segundo as aptidões ou as ocupações anterio res do condenado, desde que haja compatibilidade com os objetivos da pena, em serviços ou obras públicas realizadas por órgãos da administração direta ou indireta, ou atividades privadas.
 
 03.
 
-**§ 19** - o limite máximo do número de pre sos será de 10% (dez por cento) do total de empregados da obra.
+**§ 1º** - o limite máximo do número de pre sos será de 10% (dez por cento) do total de empregados da obra.
 
-**§ 29** - Caberá ao órgão da administração, à entidade ou a empresa empreiteira, o pagamento ou remuneração desse trabalho, cujo valor não poderá ser inferior a 3/4 ( três quartos) do salário mínimo vigente.
+**§ 2º** - Caberá ao órgão da administração, à entidade ou a empresa empreiteira, o pagamento ou remuneração desse trabalho, cujo valor não poderá ser inferior a 3/4 ( três quartos) do salário mínimo vigente.
 
-**§ 39** - A prestação de trabalho ã entida de privada, dependerá do consentimento expresso do condenado.
+**§ 3º** - A prestação de trabalho ã entida de privada, dependerá do consentimento expresso do condenado.
 
 #### CAPÍTULO III
 
@@ -81,9 +81,9 @@ DAS DISPOSIÇÕES GERAIS
 
 Art. 79-0 regime semi-aberto é destina do a condenado não reincidente, cuja pena seja superior a 04 (qua tro) anos e não exceda a 08 (oito) anos, por decisão do juiz do processo, sendo cumprida em colônia agrícola, industrial ou simi\_ lar.
 
-**§ 19** - Também devem ser destinados ao re gime semi-aberto os condenados, não reincidentes, a pena igual ou inferior a 04 (quatro) anos se, em decorrência das circunstân cias judiciais do disposto no artigo 59 do Código Penal, não ti verem condições de iniciar o cumprimento da pena em regime aber to.
+**§ 1º** - Também devem ser destinados ao re gime semi-aberto os condenados, não reincidentes, a pena igual ou inferior a 04 (quatro) anos se, em decorrência das circunstân cias judiciais do disposto no artigo 59 do Código Penal, não ti verem condições de iniciar o cumprimento da pena em regime aber to.
 
-**§ 29** - Também os condenados que houverem cumprido, pelo menos, 1/6 (um sexto) da pena em regime fechado e o seu mérito indicar a progressão.
+**§ 2º** - Também os condenados que houverem cumprido, pelo menos, 1/6 (um sexto) da pena em regime fechado e o seu mérito indicar a progressão.
 
 ##### SEÇÃO II
 
@@ -149,9 +149,9 @@ I - praticar fato definido como crime doloso ou fato grave;
 
 II - sofrer condenação, por crime ante rior, cuja pena somada ao restante da pena em execução, torne in cabível o regime.
 
-**§ 19** - o condenado será transferido do regime aberto se, além das faltas referidas nos incisos anterio res, frustar os fins da execução ou não pagar a multa cumulativa mente imposta.
+**§ 1º** - o condenado será transferido do regime aberto se, além das faltas referidas nos incisos anterio res, frustar os fins da execução ou não pagar a multa cumulativa mente imposta.
 
-**§ 29** - Nas hipóteses do inciso I e do parágrafo anterior, deve-se ouvir previamente o condenado.
+**§ 2º** - Nas hipóteses do inciso I e do parágrafo anterior, deve-se ouvir previamente o condenado.
 
 **Art. 21** - Os presos albergados deverão observar as seguintes normas de conduta:
 
@@ -185,19 +185,19 @@ DO TRABALHO
 
 Art. 23-0 trabalho do condenado, co mo um dever social e condições de dignidade humana, terá finali dade educativa e produtiva.
 
-**§ 19** - Aplicam-se â organização e aos métodos de trabalho as precauções relativas a segurança ea higie\_ ne.
+**§ 1º** - Aplicam-se â organização e aos métodos de trabalho as precauções relativas a segurança ea higie\_ ne.
 
-**§ 29** - Serão tomadas as providências ne cessárias para indenizar o condenado por eventuais acidentes ocor ridos no trabalho, ou enfermidades profissionais, em condições similares àquelas que a lei prevê para os trabalhadores livres.
+**§ 2º** - Serão tomadas as providências ne cessárias para indenizar o condenado por eventuais acidentes ocor ridos no trabalho, ou enfermidades profissionais, em condições similares àquelas que a lei prevê para os trabalhadores livres.
 
 08.
 
-**§ 39** - o trabalho do condenado não es
+**§ 3º** - o trabalho do condenado não es
 
 tá sujeito ao regime da Consolidação das Leis do Trabalho.
 
 **Art. 24** - A remuneração que o condena do faz jus, pela prestação do trabalho, não será inferior a 3/4 (três quartos) do salário mínimo, quando trabalhar em serviços da administração penitenciária, e obras públicas administradas por órgãos governamentais, e não será inferior a 2/3 (dois ter ços) da remuneração paga aos trabalhadores livres, quando presta dos às entidades privadas.
 
-**§ 19** - o produto da remuneração pelo trabalho executado pelo condenado, deverá atender:
+**§ 1º** - o produto da remuneração pelo trabalho executado pelo condenado, deverá atender:
 
 I - a indenização dos danos causados pe Io crime, desde que determinado judicialmente e não reparados por outros meios;
 
@@ -207,9 +207,9 @@ III - às pequenas despesas pessoais;
 
 IV - ressarcimento ao Estado com as des\_ pesas realizadas com a manutenção do condenado, sem prejuízo das destinações previstas nos incisos anteriores.
 
-**§ 29** - As proporções a serem deduzidas da remuneração percebida pelo condenado e especificada no parágra fo anterior, serão, respectivamente de: 10% (dez por cento); 25% (vinte e cinco por cento); 20% (vinte por cento) e 15% (quinze por cento), ressalvadas outras aplicações legais, e a parte res tante, constituirá o pecúlio, em caderneta de poupança oficial , que será entregue ao condenado, quando posto em liberdade.
+**§ 2º** - As proporções a serem deduzidas da remuneração percebida pelo condenado e especificada no parágra fo anterior, serão, respectivamente de: 10% (dez por cento); 25% (vinte e cinco por cento); 20% (vinte por cento) e 15% (quinze por cento), ressalvadas outras aplicações legais, e a parte res tante, constituirá o pecúlio, em caderneta de poupança oficial , que será entregue ao condenado, quando posto em liberdade.
 
-**§ 39** - A administração dos percentuais especificados no parágrafo anterior, será feita pelo Fundo Pen\_i tenciário.
+**§ 3º** - A administração dos percentuais especificados no parágrafo anterior, será feita pelo Fundo Pen\_i tenciário.
 
 **Art. 25** - Não serão remuneradas as ta
 
@@ -247,7 +247,7 @@ DA REMISSÃO
 
 em regime fechado ou semi-aberto remirá, pelo trabalho, parte do tempo da execução da pena.
 
-**§ 16** - A contagem do tempo para o fim áes\_ te artigo será feita de 01 (um) dia de pena, para 03 (três) dias de trabalho .
+**§ 1º** - A contagem do tempo para o fim áes\_ te artigo será feita de 01 (um) dia de pena, para 03 (três) dias de trabalho .
 
 § 2Q - 0 condenado impossibilitado de prosseguir no trabalho, por acidente, continuará a beneficiar-se com a remissão até poder voltar novamente ao trabalho.
 

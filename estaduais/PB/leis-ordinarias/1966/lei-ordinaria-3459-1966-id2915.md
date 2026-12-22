@@ -39,9 +39,9 @@ PIRE CADO NO D. OFICIAL DESTA DATA Em 0// / 1267 пер. ст 20/467
 
 **Art. 2º** - Fica o Poder Executivo autorizado a adotar todas e quaisquer providências necessárias à constituição, por escritura pública, da COMPANHIA DE AGUAS E ESGOTOS DA PARAIBA (CAGEPA), vinculada à Se - cretaria de Viação e Obras Públicas e estruturada sob a forma de sociedade de economia mista, com sede e foro na cidade de João Pessoa, jurisdição em todo o território da Paraíba e maioria do Estado no capital com direito a voto.
 
-**§ 19** - A CAGEPA poderá ser constituída com capital social inferior ao autorizado no Estatuto, na forma da legislação vigente.
+**§ 1º** - A CAGEPA poderá ser constituída com capital social inferior ao autorizado no Estatuto, na forma da legislação vigente.
 
-**§ 29** - O Estado será representado nos atos constitutivos e nas Assembléias Gerais da CAGEPA pelo Secretário de Viação e Obras Pública ao qual compete, também, idêntica representação junto às emprêsas de água e esgoto de que o Estado participe diretamente ou através de entidade autárquicas.
+**§ 2º** - O Estado será representado nos atos constitutivos e nas Assembléias Gerais da CAGEPA pelo Secretário de Viação e Obras Pública ao qual compete, também, idêntica representação junto às emprêsas de água e esgoto de que o Estado participe diretamente ou através de entidade autárquicas.
 
 **Art. 3º** - A CAGEPA terá por finalidade:
 
@@ -71,9 +71,9 @@ h) contratar os serviços técnicos e administrativos neces - sários ao desenvo
 
 **Art. 5º** - O Poder Executivo incorporará à CAGEPA, sob a forma de capital, de uma só vez ou progressivamente, o acêrvo constituído pelo patrimônio do Departamento de Obras e Saneamento do Estado (DOSE) e pe lo patrimônio dos serviços de água e esgoto implantados ou em implantação pelo Estado e não subordinados à administração de entidades autonomas.
 
-**§ 19** - Serão igualmente incorporadas à CAGEPA, nos termos dêste artigo, as ações de Emprêsas titulares da exploração de serviços de água e esgoto que tenham sido adquiridas ou venham a sê-lo pelo Estado ou por entidades autárquicas estaduais.
+**§ 1º** - Serão igualmente incorporadas à CAGEPA, nos termos dêste artigo, as ações de Emprêsas titulares da exploração de serviços de água e esgoto que tenham sido adquiridas ou venham a sê-lo pelo Estado ou por entidades autárquicas estaduais.
 
-**§ 29** - Os bens e direitos ora atribuídos à CAGEPA passarão desde logo à sua posse e administração, devendo ser avaliados, para efeib de incorporação ao capital social, na forma da lei.
+**§ 2º** - Os bens e direitos ora atribuídos à CAGEPA passarão desde logo à sua posse e administração, devendo ser avaliados, para efeib de incorporação ao capital social, na forma da lei.
 
 **§ 39** - Antes da respectiva incorporação e sempre que re - comendável técnica e econômicamente, poderão ser vendidos ou transferidos bens do acêrvo atribuído à CAGEPA nêste artigo, mediante, em cada caso, expo sição fundamentada do Secretário de Viação e Obras Públicas, aprovada pelo Co vernador do Estado e publicada no Diário Oficial. $ 49 - O produto das vendas que se fizerem nos termos do parágrafo anterior será, obrigatóriamente, incorporado ao capital social da CAGEPA, antes do fim do exercício em que ocorrer cada venda e, até a incor - poração, será contabilizado em conta especial.
 
@@ -83,9 +83,9 @@ h) contratar os serviços técnicos e administrativos neces - sários ao desenvo
 
 **Art. 6º** - O pessoal recrutado pela CAGEPA para os seus serviços será disciplinado pela legislação trabalhista e, em nenhuma hipótese, poderá obter a condição e direitos inerentes ao servidor público.
 
-**§ 19** - O sistema de remuneração do pessoal da CAGEPA bem como os honorários de sua Diretoria serão propostos à Assembléia Geral depois de aprovados pelo Governador do Estado, nos termos fixados pelo regimento interno da Empresa.
+**§ 1º** - O sistema de remuneração do pessoal da CAGEPA bem como os honorários de sua Diretoria serão propostos à Assembléia Geral depois de aprovados pelo Governador do Estado, nos termos fixados pelo regimento interno da Empresa.
 
-**§ 29** - Aos servidores estaduais postos à sua disposição, me diante ato do Chefe do Poder Executivo, a CAGEPA poderá atribuir complemen tação salarial equivalente, no máximo, à diferença porventura existente entre o total dos vencimentos, direitos e vantagens que continuarem percebendo nos órgãos de origem e a remuneração fixada para igual função na CAGEPA, nos ter mos do parágrafo anterior.
+**§ 2º** - Aos servidores estaduais postos à sua disposição, me diante ato do Chefe do Poder Executivo, a CAGEPA poderá atribuir complemen tação salarial equivalente, no máximo, à diferença porventura existente entre o total dos vencimentos, direitos e vantagens que continuarem percebendo nos órgãos de origem e a remuneração fixada para igual função na CAGEPA, nos ter mos do parágrafo anterior.
 
 **Art. 7º** - A CAGEPA é declarada de utilidade pública, goza rá dos favores de desapropriação por utilidade pública na forma da legislação vigente, e seus atos constitutivos e modificativos, assim como seus bens, recei tas, serviços, direitos e operações serão isentos de quaisquer tributos estaduais.
 

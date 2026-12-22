@@ -29,19 +29,19 @@ O Governador do Estado da Paraiba, Faço saber que o Poder Legislativo decreta e
 
 **Art. 4º** - A administração da Faculdade se rá exercida pelo Diretor, pelo Conselho Técnico-Administrativo e pela Congregação.
 
-**§ 18** - O Diretor, órgão executivo da dire ção técnica e administrativa da Faculdade, será designado pelo Governador do Estado, sendo a escolha feita em face da lista tríplice organizada pela Congregação, dentre professores catedráticos do estabelecimento.
+**§ 1º** - O Diretor, órgão executivo da dire ção técnica e administrativa da Faculdade, será designado pelo Governador do Estado, sendo a escolha feita em face da lista tríplice organizada pela Congregação, dentre professores catedráticos do estabelecimento.
 
-**§ 20** - O Conselho Técnico-Administrativo, orgão dellbertativo da Faculdade, será constituido por cinco professores catedráticos em exercício, escolhidos pela Congregação eleitos por dois anos.
+**§ 2º** - O Conselho Técnico-Administrativo, orgão dellbertativo da Faculdade, será constituido por cinco professores catedráticos em exercício, escolhidos pela Congregação eleitos por dois anos.
 
 Publicada no DIÁRIO OFICIAL de 8 do corrente. SECRITARTA DO GOVERNO, 10-Dezembro-1951 tore
 
 2.
 
-**§ 30** - A Congregação da Faculdade, orgão superior da sua direção didática, será constituida pelos professores catedráticos, pelos professores contratados no exercício de suas cadeiras, pelos docentes 11vres substituindo catedráticos, por um representante dos docentes livres eleito pelos seus pares, anualmente, em eleição presidida pelo Diretor.
+**§ 3º** - A Congregação da Faculdade, orgão superior da sua direção didática, será constituida pelos professores catedráticos, pelos professores contratados no exercício de suas cadeiras, pelos docentes 11vres substituindo catedráticos, por um representante dos docentes livres eleito pelos seus pares, anualmente, em eleição presidida pelo Diretor.
 
-**Art. 59** - Até que venha a funcionar regularmente a Congregação, quando deverá ser observado o disposto no pa Bagrafo 12 do artigo 42, desta Le1, o Diretor será nomeado pelo Governador do Estado, para o que fica criado, em caráter pro visório, o respectivo cargo, classificado no padrão O.
+**Art. 5º** - Até que venha a funcionar regularmente a Congregação, quando deverá ser observado o disposto no pa Bagrafo 12 do artigo 42, desta Le1, o Diretor será nomeado pelo Governador do Estado, para o que fica criado, em caráter pro visório, o respectivo cargo, classificado no padrão O.
 
-**Art. 60** - O Diretor da Faculdade de Odontologia da Paraíba, designado na forma do artigo 4e, perceberá além dos vencimentos do cargo de professor a gratificação de representa ção de 9itocentos cruzeiros ( ($ 800,00 ) mensais.
+**Art. 6º** - O Diretor da Faculdade de Odontologia da Paraíba, designado na forma do artigo 4e, perceberá além dos vencimentos do cargo de professor a gratificação de representa ção de 9itocentos cruzeiros ( ($ 800,00 ) mensais.
 
 **Art. 7º** - Depois de autorizado o funcionamento da Faculdade pelo Govêrno Federal serão criados os cargos professores, em número necessário a atender ès exigências do ensino, a serem preenchidos por concurso, de acôrdo com a le - gislação federal.
 

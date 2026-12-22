@@ -33,12 +33,12 @@ LEI Nº 785 de 22 de setembro de 1952 Altera a Organização Judiciária do Esta
 
 **Art. 2°** - O Tribunal funcionará como Tribunal Pleno, ou dividido em três Câmaras, designadas por ordem rumérica.
 
-**§ 18** - O Tribunal Pleno, constituido pelas 1ª • 2 \* Câmaras reunidas, deliberara com presença de, pelo menos, seis votantes desempedidos.
+**§ 1º** - O Tribunal Pleno, constituido pelas 1ª • 2 \* Câmaras reunidas, deliberara com presença de, pelo menos, seis votantes desempedidos.
 
 § 2ª - Compoem a 1ª Câmara os cinco desembargadore s mais antigos e a 2ª os cinco mais novos. Deliberará cada Camara com a presença mínima de três votantes desempedidos.
 
-**§ 38** - A 3ª Câmara será composta do Presidente do Tri bunal e dois desembargadores, sorteados anualmente, um na lª e outro na 2ª Câmara.
+**§ 3º** - A 3ª Câmara será composta do Presidente do Tri bunal e dois desembargadores, sorteados anualmente, um na lª e outro na 2ª Câmara.
 
-**§ 49** - As funções de membro da 3ª Câmara serão obrigatórias, podendo, entretanto, o desembargador sorteado recusá-las , se houver servido em caráter efetivo no ano anterior.
+**§ 4º** - As funções de membro da 3ª Câmara serão obrigatórias, podendo, entretanto, o desembargador sorteado recusá-las , se houver servido em caráter efetivo no ano anterior.
 
 **Art. 3º** - O Presidente do Tribunal presidirá as sessões do Tribunal Pleno e das câmaras, com voto na 3ª, cabendo-lhe -

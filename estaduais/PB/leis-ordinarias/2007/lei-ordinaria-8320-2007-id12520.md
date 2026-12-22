@@ -111,7 +111,7 @@ VII - 1 (um) representante da Companhia de Água e Esgotos do Estado da Paraiba 
 
 VIII - 2 (dois) representantes de Movimentos Populares.
 
-**§ 10** Os membros do Conselho Estadual da Habitação de Interesse Social e respectivos suplentes serão nomeados pelo Governador do Estado, para wn mandato de 02 (dois) anos, permitida a recondução.
+**§ 1º** Os membros do Conselho Estadual da Habitação de Interesse Social e respectivos suplentes serão nomeados pelo Governador do Estado, para wn mandato de 02 (dois) anos, permitida a recondução.
 
 **§ 2°** Será convidado a participar do Conselho Estadual da Habitação de Interesse Social, sem direito a voto, um representante da Caixa Econômica Federal - CEF.
 
@@ -193,7 +193,7 @@ VII - pesquisas visando ao desenvolvimento e ao aperfeiçoamento de tecnologias 
 
 VIII - outros programas e intervenções na forma aprovada pelo Conselho Estadual de Habitação de Interesse Social.
 
-**§ 10** Será admitida a aquisição de áreas de terras vinculada à implantação de projetos habitacionais ce
+**§ 1º** Será admitida a aquisição de áreas de terras vinculada à implantação de projetos habitacionais ce
 
 ,.
 

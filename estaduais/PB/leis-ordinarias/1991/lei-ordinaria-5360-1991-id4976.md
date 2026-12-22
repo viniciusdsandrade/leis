@@ -189,7 +189,7 @@ S 1º - O comparecimento ao trabalho poderá ser exigido aos sábados, domingos,
 
 **Art. 13** - Além das proibições de ordem geral prevista no Estatuto dos Servidores Públicos Civis do Estado da Paraíba, aos integrantes do TAF-500 é vedado o exercício de outra atividade pública ou privada.
 
-**§ 18** - Para os efeitos deste artigo, considera-se atividade proibida aquela:
+**§ 1º** - Para os efeitos deste artigo, considera-se atividade proibida aquela:
 
 I - exercida na qualidade de empregado, mandatário ou representante mercantil, profissional liberal, traba- Ihador autônomo ou similares;
 
@@ -201,7 +201,7 @@ III - resultante de função ou mandato em sociedade civil ou de fundação, sal
 
 IV - que se identifique com a direção, interesse ou participação em conselho de empresa fornecedora, ou que realize qualquer modalidade de contrato com o Estado.
 
-**§ 29** - Não se compreende na proibição a que se refere este artigo o exercício de cargos que se constituem em acumulação permitida na Constituição do Estado.
+**§ 2º** - Não se compreende na proibição a que se refere este artigo o exercício de cargos que se constituem em acumulação permitida na Constituição do Estado.
 
 #### CAPÍTULO IV ESTRUTURAÇÃO DA CARREIRA
 

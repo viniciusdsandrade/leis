@@ -89,7 +89,7 @@ ou colocados ã disposição do Instituto, poderão optar pelo qua dro efetivo, 
 
 § 4Q - Fica incorporado ao vencimento, o abono salarial concedido pela Lei nQ 346, de 12 de dezembro de 1991, no valor de Cr$ 50.000,00 (Cinqüenta mil cruzeiros).
 
-**§50** - V E T A D O .
+**§5º** - V E T A D O .
 
 Art. 8º - As despesas decorrentes da aplicação do art. 7Q, correrão ã conta da dotação orçamentária própria, suplementada, se necessário.
 

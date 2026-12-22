@@ -41,21 +41,21 @@ promulgação da referida Lei, exceto quando a data criando o novo Município vi
 
 No caso de ocorrer a eleição por Resolução do Tri
 
-**§ 19** bunal Regional Eleitoral, a instalação do Município se dará com
+**§ 1º** bunal Regional Eleitoral, a instalação do Município se dará com
 
 posse conjunta do Prefeito, Vice-Prefeito e Vereadores, as quais deverão ocorrer até 30 (trinta) dias após a diplomação dos eleitos pelo Juízo Eleitoral.
 
-**§ 29** A eleição do Administrador Municipal deverá ocorrer em Sessão Extraordinária 30 (trinta) dias após a promulgação da
+**§ 2º** A eleição do Administrador Municipal deverá ocorrer em Sessão Extraordinária 30 (trinta) dias após a promulgação da
 
 Lei que criou o Município, através de escrutínio secreto, por meio de cédula eleitoral contendo os nomes dos candidatos indicados pelos Senhores Deputados, sendo eleito o candidato que obtiver o maior número de votos válidos.
 
-**§ 39** Os candidatos indicados pelos Senhores Deputados de verão preencher os mesmos requisitos estabelecidos pela Legislação E leitoral para os candidatos a Prefeito nas eleições gerais.
+**§ 3º** Os candidatos indicados pelos Senhores Deputados de verão preencher os mesmos requisitos estabelecidos pela Legislação E leitoral para os candidatos a Prefeito nas eleições gerais.
 
-**§ 49** Aplica-se ao Administrador de Município e seus parentes, o disposto no § 79 do artigo 14 da Constituição Federal.
+**§ 4º** Aplica-se ao Administrador de Município e seus parentes, o disposto no § 79 do artigo 14 da Constituição Federal.
 
-**§ 59** A posse do Administrador eleito deverá ocorrer em sessão solene perante a Assembléia Legislativa Estadual até 30 (trinta) dias após sua eleição.
+**§ 5º** A posse do Administrador eleito deverá ocorrer em sessão solene perante a Assembléia Legislativa Estadual até 30 (trinta) dias após sua eleição.
 
-**§ 69** O Administrador Municipal poderá ser destituído pe la maioria dos 2/3 (dois terços) da Assembléia Legislativa Estadual, resguardados os seguintes preceitos:
+**§ 6º** O Administrador Municipal poderá ser destituído pe la maioria dos 2/3 (dois terços) da Assembléia Legislativa Estadual, resguardados os seguintes preceitos:
 
 I - Por solicitação do Governador do Estado;
 
@@ -63,9 +63,9 @@ II - Por representação de 2/3 ou mais Deputados;
 
 III - Por representação popular, assinada por 1/3 (um terço) dos eleitores domiciliados ou residentes há mais de 01 (um) ano no Novo Município, com as assinaturas, dos signatários reconhecidas em Cartório Público.
 
-**§ 79** Caso ocorra a solicitação ou representação para des tituição do administrador, a Assembléia Legislativa deverá se manifes tar em Sessão Extraordinária especialmente convocada com esta finalidade, no prazo de 30 (trinta) dias a contar da data do recebimento da representação ou solicitação dos interessados.
+**§ 7º** Caso ocorra a solicitação ou representação para des tituição do administrador, a Assembléia Legislativa deverá se manifes tar em Sessão Extraordinária especialmente convocada com esta finalidade, no prazo de 30 (trinta) dias a contar da data do recebimento da representação ou solicitação dos interessados.
 
-**§ 89** Caso seja destituído o Administrador Municipal, Presidente da Assembléia Legislativa na mesma sessão convocará Sessão Extraordinária para 30 (trinta) minutos após o encerramento da anterior para que seja procedida nova eleição de acordo com o que determina a presente lei."
+**§ 8º** Caso seja destituído o Administrador Municipal, Presidente da Assembléia Legislativa na mesma sessão convocará Sessão Extraordinária para 30 (trinta) minutos após o encerramento da anterior para que seja procedida nova eleição de acordo com o que determina a presente lei."
 
 **Art. 4º** O artigo 89 da Lei Complementar n° 01, de 27.03.
 

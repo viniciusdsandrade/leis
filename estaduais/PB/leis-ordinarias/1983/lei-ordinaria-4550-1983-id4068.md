@@ -25,9 +25,9 @@ O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e
 
 Lei nọ 4.195, de 10 de dezembro de 1980, passam a vigorar com a seguinte redação. "Art. 3Q - A FUNDAÇÃO CASA DE JOSE AMERICO tera como finalidade o desenvolvimento da cultura, da pesquisa e do ensino, cum prindo-lhe, especialmente, a divulgação e o culto da obra e vida de JOSE AMERICO". "Art. 6Q - A FUNDAÇÃO CASA DE JOSE AMERICO serã dirigida por um Presidente, nomeado em comissão pelo Governador do Estado, dentre brasileiros de reconhecido saber".
 
-**§ 10** - O Presidente da Fundação será assistido por um Secretario-Executivo, nomeado pelo Governador do Estado, por indicação do Presidente da Fundação, por um Conselho Deliberativo e um Conselho Fiscal, cujas composições, competências e atribuições serão definidas no Estatuto da Fundação a ser aprovado pelo Governador do Estado.
+**§ 1º** - O Presidente da Fundação será assistido por um Secretario-Executivo, nomeado pelo Governador do Estado, por indicação do Presidente da Fundação, por um Conselho Deliberativo e um Conselho Fiscal, cujas composições, competências e atribuições serão definidas no Estatuto da Fundação a ser aprovado pelo Governador do Estado.
 
-**§ 20** - As entidades, publicas ou privadas que, pela colaboração efetiva, regular e permanente que prestarem a Fundação, fo-
+**§ 2º** - As entidades, publicas ou privadas que, pela colaboração efetiva, regular e permanente que prestarem a Fundação, fo-
 
 PUBLICADO NO D. OFICIAL DESTA DATA EM 0ó1 12 / 1°32 Duilis
 

@@ -113,7 +113,7 @@ b) Seções: - De Suprimento (DAL/1) - De Manutenção (DAL/2) - De Saúde (DAL/
 
 **Art. 16** - A Ajudância-Geral tem a seu cargo as fun ções administrativas do Comando Geral considerado como Unidade Administrativa, bem como outras atividades de pessoal para a Corpora ção como um todo.
 
-**§ 19** - Compete a Ajudância-Geral:
+**§ 1º** - Compete a Ajudância-Geral:
 
 I - Trabalhos de Secretaria;
 
@@ -131,7 +131,7 @@ VI - Apoio e segurança do Quartel do Comando-Geral;
 
 VII - Serviços gerais do Quartel do Comando-Geral.
 
-**§ 29** - Compõe a Ajudância-Geral:
+**§ 2º** - Compõe a Ajudância-Geral:
 
 a) Ajudante Geral
 
@@ -147,9 +147,9 @@ e) Companhia de Comando
 
 **Art. 17** - A Comissão de Promoções de Oficiais presidida pelo Comandante-Geral e a Comissão de Promoções de Praças presidida pelo Chefe do Estado-Maior, terão a sua composição fixada por regulamento, aprovado por Decreto do Chefe do Poder Executi vO .
 
-**§ 19** - Quando necessárias, poderão ser ainda criadas outras Comissões, de caráter temporário, a critério do Coman - dante-Geral.
+**§ 1º** - Quando necessárias, poderão ser ainda criadas outras Comissões, de caráter temporário, a critério do Coman - dante-Geral.
 
-**§ 29** - As Comissões a que se refere este artigo se rão compostas por membros natos e outros da escolha do Comandante Geral.
+**§ 2º** - As Comissões a que se refere este artigo se rão compostas por membros natos e outros da escolha do Comandante Geral.
 
 ##### SEÇÃO VI DA PROCURADORIA JURÍDICA
 
@@ -207,15 +207,15 @@ III - De Expediente.
 
 **Art. 30** - Os órgãos de execução da Polícia Militar constituem as Unidades Operacionais da Corporação.
 
-**§ 19** - Compõe os Órgãos de Execução:
+**§ 1º** - Compõe os Órgãos de Execução:
 
 a) Unidades de Polícia Militar;
 
 b) Unidades de Bombeiros.
 
-**§ 29** - As Unidades de Polícia Militar são as que têm a seu cargo as diférentes missões policiais-militares.
+**§ 2º** - As Unidades de Polícia Militar são as que têm a seu cargo as diférentes missões policiais-militares.
 
-**§ 39** - As Unidades de Bombeiros são as que têm a seu cargo as missões do Corpo de Bombeiros da Polícia Militar, cujo Comando são subordinadas diretamente. Art; 31 - As Unidades de Polícia Militar da Capi tal e as do Interior ficarão subordinadas, respectivamente, do Co - mando de Policiamento da Capital e ao Comando de Policiamento do In terior, órgãos responsáveis perante o Comandante-Geral, pela manutenção da ordem públic na Capital e no Interior do Estado, de acor do com as diretrizes e normas emanadas do Comandante-Geral. Parmgrafo Onico - Os Comandos do Policiamento da Capital (CPC) e do Int rior (CPI) têm a seguinte organização:
+**§ 3º** - As Unidades de Bombeiros são as que têm a seu cargo as missões do Corpo de Bombeiros da Polícia Militar, cujo Comando são subordinadas diretamente. Art; 31 - As Unidades de Polícia Militar da Capi tal e as do Interior ficarão subordinadas, respectivamente, do Co - mando de Policiamento da Capital e ao Comando de Policiamento do In terior, órgãos responsáveis perante o Comandante-Geral, pela manutenção da ordem públic na Capital e no Interior do Estado, de acor do com as diretrizes e normas emanadas do Comandante-Geral. Parmgrafo Onico - Os Comandos do Policiamento da Capital (CPC) e do Int rior (CPI) têm a seguinte organização:
 
 a) Comandante
 
@@ -265,11 +265,11 @@ c) Seção de Comando e Serviços
 
 d) Seção • Incêndio
 
-**§ 18** - A •ção de Incêndio contarã com três Sub - M. seções de Incêndio e uma Substição de Salvamento e Proteção.
+**§ 1º** - A •ção de Incêndio contarã com três Sub - M. seções de Incêndio e uma Substição de Salvamento e Proteção.
 
 - 15 -
 
-**§ 28** - Quando uma Unidade de extinção de incêndio integrar missões de hisca e salvamento deverá ser dotada de uma Seção de Busca e Salvamento.
+**§ 2º** - Quando uma Unidade de extinção de incêndio integrar missões de hisca e salvamento deverá ser dotada de uma Seção de Busca e Salvamento.
 
 **Art. 45** - Os Subgrupamentos de Indêndio compreendem:
 
@@ -553,7 +553,7 @@ n) estiver em dívida para com a Fazenda Pública, por alcan ce.
 
 **§ 1º** - O oficial que incidir na letra "b" deste artigo, se rá submetido a Conselho de Justificação "ex-offício".
 
-**§ 28** - Recebido o relatório do Conselho de Justificação, instaurado na forma do parágrafo 1°, o Governador do Estado, em sua decisão, se for o caso, considerará o oficial não habilitado para o acesso em caráter definitivo, na forma do Estatuto dos Policiais-Militares.
+**§ 2º** - Recebido o relatório do Conselho de Justificação, instaurado na forma do parágrafo 1°, o Governador do Estado, em sua decisão, se for o caso, considerará o oficial não habilitado para o acesso em caráter definitivo, na forma do Estatuto dos Policiais-Militares.
 
 **§ 3º** - Será excluído de qualquer Quadro de Acesso o oficial que incidir em uma das circunstâncias previstas neste artigo ou ainda:
 

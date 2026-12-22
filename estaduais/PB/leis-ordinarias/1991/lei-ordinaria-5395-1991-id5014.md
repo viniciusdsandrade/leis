@@ -29,7 +29,7 @@ II - em até 3 (três) parcelas mensais e sucessivas, com abatimento de 758 (set
 
 III - em até 6 (seis) parcelas mensais e sucessivas, com abatimento de 508 (cinglenta por cento) de multas e juros.
 
-**§ 18** - Os parcelamentos de que tratam os incisos II e III deste artigo serão requeridos pelos contribuintes à Secretaria das Finanças, através das repartições arrecadadoras, devendo primeira parcela ser recolhida até o dia 30 de abril de 1991.
+**§ 1º** - Os parcelamentos de que tratam os incisos II e III deste artigo serão requeridos pelos contribuintes à Secretaria das Finanças, através das repartições arrecadadoras, devendo primeira parcela ser recolhida até o dia 30 de abril de 1991.
 
 Stat
 
@@ -41,21 +41,21 @@ CANET:
 
 -2-
 
-**§ 29** - A apresentação do requerimento implica confissão irretratável do débito fiscal e expressa renúncia a qualquer defesa ou recurso administrativo, bem como desistência dos já interpostos.
+**§ 2º** - A apresentação do requerimento implica confissão irretratável do débito fiscal e expressa renúncia a qualquer defesa ou recurso administrativo, bem como desistência dos já interpostos.
 
-**§ 39** - Aplicam-se as disposições deste artigo, no que couber, aos saldos devedores dos processos de parcelamento inscritos ou não na Dívida Ativa do Estado.
+**§ 3º** - Aplicam-se as disposições deste artigo, no que couber, aos saldos devedores dos processos de parcelamento inscritos ou não na Dívida Ativa do Estado.
 
-**§ 49** - O não pagamento, na data aprazada, de qualquer das parcelas, na forma prevista nos incisos II e III deste artigo implicará na cessação do benefício concedido e pro vidências com vista à execução judicial.
+**§ 4º** - O não pagamento, na data aprazada, de qualquer das parcelas, na forma prevista nos incisos II e III deste artigo implicará na cessação do benefício concedido e pro vidências com vista à execução judicial.
 
-**§58** - VETADO.
+**§5º** - VETADO.
 
 **Art. 2º** - Ficam cancelados os créditos tributários principais constituídos ou não, até 31 de dezembro de 1989, decorrentes do Imposto sobre Circulação de Mercadorias- ICM, cujo valor atualizado monetariamente não ultrapasse a 100 (cem) Unidades Fiscais de Referência (UFR-PB), estabelecida para o mês de março do ano em curso, relativamente à totalidade do débito de cada contribuinte.
 
-**§ 18** - O benefício de que trata este artigo, independe de requerimento do interessado e alcança o débito, se ja qual for a fase em que se encontre o respectivo processo.
+**§ 1º** - O benefício de que trata este artigo, independe de requerimento do interessado e alcança o débito, se ja qual for a fase em que se encontre o respectivo processo.
 
-**§ 28** - Os processos em fase de execução judicial serão extintos a requerimento do representante da Fazenda Pública em juízo.
+**§ 2º** - Os processos em fase de execução judicial serão extintos a requerimento do representante da Fazenda Pública em juízo.
 
-**§ 38** - Para os efeitos deste artigo, considera-se crédito tributário o somatório dos valores atualizados do imposto e da multa, bem como dos demais acréscimos legais.
+**§ 3º** - Para os efeitos deste artigo, considera-se crédito tributário o somatório dos valores atualizados do imposto e da multa, bem como dos demais acréscimos legais.
 
 **Art. 3º** - A anistia e a remissão concedidas por esta lei não conferem ao sujeito passivo beneficiado qualquer direito à restituição ou compensação de importância recolhidas até a data de sua vigência.
 

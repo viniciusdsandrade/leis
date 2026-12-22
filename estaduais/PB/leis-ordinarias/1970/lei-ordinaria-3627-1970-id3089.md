@@ -67,7 +67,7 @@ III - Se imputável a mais de un, contra quem tiver menos tempo de exercício, o
 
 Art. 8e - O Tribunal dividir-se-á em duas Câmaras, cada una composta de três Membros.
 
-**§ 19** - Os componentes das Câmaras serão escolhidos, mediante sorteio, ne sessão en que fôr procedida a primeira eleição pa ra Presidente e Vice-Presidente, e servirão por prazo indeterminados
+**§ 1º** - Os componentes das Câmaras serão escolhidos, mediante sorteio, ne sessão en que fôr procedida a primeira eleição pa ra Presidente e Vice-Presidente, e servirão por prazo indeterminados
 
 **§ 2º** - O Presidente do Tribunal não participará da composição das Câmaras.
 
@@ -93,7 +93,7 @@ Parágrafo Único - Os candidatos a provimento do cargo ' de Auditor deverão pr
 
 **Art. 15** - A Procuradoria compõe-se de um Procurador Geral e dois Procuradores, nomeados pelo Governador do Estado dentre bra sileiros, bacharéis em Direito, que preencham os requisitos exigidos para o cargo de Conselheiro.
 
-**§ 19** - Os cargos de Procurador serão providos mediante' concurso publico de provas, ou de provas e títulos, conforme dispu - ser o Regimento Interno, e o de Procurador-Geral será provido em Comissão.
+**§ 1º** - Os cargos de Procurador serão providos mediante' concurso publico de provas, ou de provas e títulos, conforme dispu - ser o Regimento Interno, e o de Procurador-Geral será provido em Comissão.
 
 **§ 2º** - Os procuradores não poderão exercer funções ou comissões na Secretaria-Geral: CAPITULO VI Da Secretaria Geral
 

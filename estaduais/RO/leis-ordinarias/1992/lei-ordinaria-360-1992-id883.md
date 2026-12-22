@@ -25,7 +25,7 @@ O GOVERNADOR DO ESTADO DE RONDÔNIA , faço saber que a Assembléia Legislativa 
 
 **Art. 1°** - O servidor, quando convoca do por Federação Desportiva Especializada, para compor a Comissão Técnica de Representação Estadual, ou vá participar de competição interestadual ou internacional será liberado do serviço no órgão on de estiver lotado, sem prejuízo de seus vencimentos e vantagens.
 
-**§ 19** - Com prazo, não inferior a quinze dias úteis à concessão da liberação, caberá â Federação Espe cializada, a comunicação ao órgão ao qual esteja lotado o servidor, indicando desde logo sua qualificação funcional e o período em que estará a serviço desta.
+**§ 1º** - Com prazo, não inferior a quinze dias úteis à concessão da liberação, caberá â Federação Espe cializada, a comunicação ao órgão ao qual esteja lotado o servidor, indicando desde logo sua qualificação funcional e o período em que estará a serviço desta.
 
 § 2Q - A Federação requisitante deve rá apresentar, todo primeiro dia útil de cada mês, a respectiva fo lha de ponto devidamente assinada, ao órgão do qual o servidor este ja vinculado.
 
@@ -45,13 +45,13 @@ sica, devendo porém, apresentar ofício da entidade requisitante, â secretaria
 
 Art. 69-0 servidor estadual, convo cado para participar de representação estadual ou nacional desporti\_ va, ficará a partir da data do início do treinamento, liberado da presença em serviço, quando o horário de treino coincidir com o do expediente.
 
-**§ 19** - Quando da viagem de delegação para disputar competição, o servidor será liberado inteiramente do ponto 24 (vinte e quatro) horas antes do deslocamento , asseguran do-se ao ponto todas as vantagens funcionais enquanto durar a conces são.
+**§ 1º** - Quando da viagem de delegação para disputar competição, o servidor será liberado inteiramente do ponto 24 (vinte e quatro) horas antes do deslocamento , asseguran do-se ao ponto todas as vantagens funcionais enquanto durar a conces são.
 
-**§ 29** - Caso a competição seja reali\_ zada no município onde o servidor esteja lotado, ele será liberado inteiramente do ponto a partir de 24 (vinte e quatro) horas antes da data marcada.
+**§ 2º** - Caso a competição seja reali\_ zada no município onde o servidor esteja lotado, ele será liberado inteiramente do ponto a partir de 24 (vinte e quatro) horas antes da data marcada.
 
-**§ 39** - Nos casos em que o servidor tenha de se deslocar de um a outro município para participar de treinamento, enquanto este durar, facultar-se-á, ao servidor a lota ção em órgão e função similar ã de origem, no município onde est^L ver treinando.
+**§ 3º** - Nos casos em que o servidor tenha de se deslocar de um a outro município para participar de treinamento, enquanto este durar, facultar-se-á, ao servidor a lota ção em órgão e função similar ã de origem, no município onde est^L ver treinando.
 
-**§ 49** - Quando se tratar de convoca ção para participar de representação nacional e o treinamento e jo gos forem fora do Estado, o servidor será liberado a partir de sua convocação e deslocamento.
+**§ 4º** - Quando se tratar de convoca ção para participar de representação nacional e o treinamento e jo gos forem fora do Estado, o servidor será liberado a partir de sua convocação e deslocamento.
 
 **Art. 79** - Cumpridas as atividades de que trata a presente Lei, o convocado deverá:
 

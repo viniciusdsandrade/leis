@@ -101,13 +101,13 @@ o) - MINISTÉRIO PÚBLICO, compreendendo Procuradoria Geral do Estado.
 
 **Art. 50** - A distribuição das dotações, segundo o objeto da des pesa, constará de orçamentos analíticos aprovados pelos órgãos competentes do Tribunal de Justiça, da Assembléia Legislativa e do Poder Executivo, no prazo de trinta (30) dias a contar da publicação desta Lei.
 
-**§ 19** - A aprovação dos orçamentos analíticos de que se trata será feita, em relação ao Poder Executivo, pelos dirigentes das unidades orça - mentárias indicadas no artigo anterior, mediante portaria.
+**§ 1º** - A aprovação dos orçamentos analíticos de que se trata será feita, em relação ao Poder Executivo, pelos dirigentes das unidades orça - mentárias indicadas no artigo anterior, mediante portaria.
 
-**§ 29** - As unidades orçamentárias integrantes do Poder Executivo poderão distribuir, pelos respectivos órgãos competentes, mediante portaria, as dotações que lhes foram atribuídas para "Despesas Correntes", segundo a con veniência da execução orçamentária.
+**§ 2º** - As unidades orçamentárias integrantes do Poder Executivo poderão distribuir, pelos respectivos órgãos competentes, mediante portaria, as dotações que lhes foram atribuídas para "Despesas Correntes", segundo a con veniência da execução orçamentária.
 
-**§ 30** - Os orçamentos analiticos e as portarias de que tratam os parágrafos anteriores serão obrigatõriamente publicados no Diário Oficial do Estado e samente poderão ser alterados até 30.11.1969 (trinta de novembro d e mil novecentos e sessenta e nove).
+**§ 3º** - Os orçamentos analiticos e as portarias de que tratam os parágrafos anteriores serão obrigatõriamente publicados no Diário Oficial do Estado e samente poderão ser alterados até 30.11.1969 (trinta de novembro d e mil novecentos e sessenta e nove).
 
-**§ 49** - Os balanços gerais do Estado apresentarão as despesas orçamentárias na forma desta lei, devendo, para tal fim, a Secretaria das Finan ças expedir as instruções que se fizerem necessárias. Art, 69 - A execução da DESPESA será feita levando-se em conta a evolução da RECEITA e as exigências físicas dos serviços, programas, projetos e obras a cargo de cada unidade orçamentária.
+**§ 4º** - Os balanços gerais do Estado apresentarão as despesas orçamentárias na forma desta lei, devendo, para tal fim, a Secretaria das Finan ças expedir as instruções que se fizerem necessárias. Art, 69 - A execução da DESPESA será feita levando-se em conta a evolução da RECEITA e as exigências físicas dos serviços, programas, projetos e obras a cargo de cada unidade orçamentária.
 
 **Parágrafo único** - O PODER EXECUTIVO é autorizado a estabelecer
 
@@ -115,15 +115,15 @@ o) - MINISTÉRIO PÚBLICO, compreendendo Procuradoria Geral do Estado.
 
 Art. 7º - A movimentação das dotações consignadas às unidades orçamentárias subordinadas ao PODER EXECUTIVO será disciplinada pelo Govemador do Estado, de modo a permitir melhor programação e maior eficiência das respectivas atividades, obedecidas, ao que couber, as normas gerais constantes dos pa ragrafos seguintes.
 
-**§ 19** - As dotações destinadas à execução de obras publicas, in clusive conservação e reparação de bens imóveis, consignadas nas rubricas orçamentárias próprias ou na rubrica "Serviços em Regime de Programação Especial"po derão ser, a critério do Chefe do Poder Executivo, creditadas diretamente a o FEOPE, para aplicação pela SUPIAN, nos têrmos da lei n° 3.457, de 31.12.1966.
+**§ 1º** - As dotações destinadas à execução de obras publicas, in clusive conservação e reparação de bens imóveis, consignadas nas rubricas orçamentárias próprias ou na rubrica "Serviços em Regime de Programação Especial"po derão ser, a critério do Chefe do Poder Executivo, creditadas diretamente a o FEOPE, para aplicação pela SUPIAN, nos têrmos da lei n° 3.457, de 31.12.1966.
 
-**§ 29** - As despesas correntes da SUPLAN não poderão exceder de dez por cento (10%) dos recursos creditados ao FEOPE, nos têrmos do parágrafo anterior.
+**§ 2º** - As despesas correntes da SUPLAN não poderão exceder de dez por cento (10%) dos recursos creditados ao FEOPE, nos têrmos do parágrafo anterior.
 
-**§ 30** - Não se incluem no dispôsto no § 19 as obras públicas compreendidas na esfera executiva do DER, da SAFIPA, da CACEPA, da SANECAP e da SANESA, embora estas entidades possam firmar convênios com a SUPLAN para execução das ditas obras.
+**§ 3º** - Não se incluem no dispôsto no § 19 as obras públicas compreendidas na esfera executiva do DER, da SAFIPA, da CACEPA, da SANECAP e da SANESA, embora estas entidades possam firmar convênios com a SUPLAN para execução das ditas obras.
 
-**§ 49** - Os recursos orçamentários transferidos pelo Estado a qualquer das sociedades de economia mista mencionadas no parágrafo anterior serão incorporados aos respectivos capitais sociais ou contabilizados em fundos especiais das mesmas sociedades a critério do Chefe do Poder Executivo.
+**§ 4º** - Os recursos orçamentários transferidos pelo Estado a qualquer das sociedades de economia mista mencionadas no parágrafo anterior serão incorporados aos respectivos capitais sociais ou contabilizados em fundos especiais das mesmas sociedades a critério do Chefe do Poder Executivo.
 
-**§ 59** - O Governador do Estado podera estabelecer unidades descentralizadas de execução orçamentária, para os fins dos artigos 65 e 66 da lei Federal n° 4.320, de 17 de março de 1964, bem como mandar empenhar globalmente em favor das unidades orçamentarias subordinadas ao Poder Executivo as quotas que estabelecer para o normal desenvolvimento dos trabalhos de cada unidade, res peitado o limite máximo das respectivas dotações orçamentárias.
+**§ 5º** - O Governador do Estado podera estabelecer unidades descentralizadas de execução orçamentária, para os fins dos artigos 65 e 66 da lei Federal n° 4.320, de 17 de março de 1964, bem como mandar empenhar globalmente em favor das unidades orçamentarias subordinadas ao Poder Executivo as quotas que estabelecer para o normal desenvolvimento dos trabalhos de cada unidade, res peitado o limite máximo das respectivas dotações orçamentárias.
 
 **Art. 8º** - O excedente da RECEITA eventualmente verificado n a
 

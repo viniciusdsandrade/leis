@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; Processo 2980429804/199
 fonte: "https://legislacao.portoalegre.rs.gov.br/norma/27449"
 fonte_texto: "https://legislacao.portoalegre.rs.gov.br/media/sapl/public/normajuridica/sirel/lc%20312.pdf"
 sha256_fonte: "1f965cb3c0f366b5efc9446d02eed781043861537e44896ff48e8d9453d75ca8"
-sha256_texto: "c884a1855e2b214c62ac8194e142188bd6ca5ab961d9ad0c8abf6be79fc76879"
+sha256_texto: "2d1e7f6ca9bc642f655e7ab6ee341f74b6f9c87104aa0a29930acb435e56683e"
 baixado_em: "2026-12-07"
 ---
 
@@ -49,11 +49,11 @@ c) possuam suas áreas atingidas pelo traçado do Plano Diretor de Desenvolvimen
 
 **Art. 3º** - Os imóveis com área inferior a 22500m' (vinte e dois mil e quinhentos metros quadrados) serão elencados para edificação ou parcelamento e edificação compulsória, e os de area superior serão identificados para parcelamento compulsorio.
 
-**§ 19** - Os imóveis com área. superior a 22500m' (vinte e dois mil e quinhentos metros quadrados) e que forem destinados ao uso não residencial poderão optar pela edificação compulsoria sem . etapa do fracionamento, atendido o art. 4º a desta Lei Complementar.
+**§ 1º** - Os imóveis com área. superior a 22500m' (vinte e dois mil e quinhentos metros quadrados) e que forem destinados ao uso não residencial poderão optar pela edificação compulsoria sem . etapa do fracionamento, atendido o art. 4º a desta Lei Complementar.
 
-**§ 29** - Quando a opção do proprietário for de 10- teamento da área, a compulsoriedade fica vinculada ao parcelamen to do solo, mesmo para áreas inferiores a 22500m' (vinte e dois mil e quinhentos metros quadrados).
+**§ 2º** - Quando a opção do proprietário for de 10- teamento da área, a compulsoriedade fica vinculada ao parcelamen to do solo, mesmo para áreas inferiores a 22500m' (vinte e dois mil e quinhentos metros quadrados).
 
-**§ 39** - Para efeitos de delimitação dos imóveis, podem ser resultantes da soma das áreas de terrenos vizi- estes nhos e de um mesmo proprietário.
+**§ 3º** - Para efeitos de delimitação dos imóveis, podem ser resultantes da soma das áreas de terrenos vizi- estes nhos e de um mesmo proprietário.
 
 **§ 4º** - Para efeito do que dispõe o "caput" deste artigo, poderá ser considerada a soma total das áreas dos terrenos pertencentes ao mesmo proprietário, situados na mesma AUOP.
 
@@ -63,7 +63,7 @@ c) possuam suas áreas atingidas pelo traçado do Plano Diretor de Desenvolvimen
 
 **Art. 5º** - Para assegurar o cumprimento da função social da propriedade urbana o Poder Executivo encaminhará, a- de mente tradicipal dente de do os de caderna reato nualmente, e Ocupação Prioritárias (AUOPs), devendo tal identificação relacionar todos os imóveis enquadrados nas definições estabelecidas nesta Lei Complementar.
 
-**§ 19** - As AUOPs são áreas dotadas, ou próximas, de infra-estrutura urbana básica, situadas em zona urbana de ocupação intensiva, que contenham em seus limites terrenos urbanos que descumprem a função social da propriedade.
+**§ 1º** - As AUOPs são áreas dotadas, ou próximas, de infra-estrutura urbana básica, situadas em zona urbana de ocupação intensiva, que contenham em seus limites terrenos urbanos que descumprem a função social da propriedade.
 
 **§ 2º** - Na definição da AUOPs, fica assegurada a participação do Conselho Municipal competente.
 

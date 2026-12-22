@@ -23,7 +23,7 @@ O GOVERNADOR DO ESTADO DE RONDÔNIA, faço saber que a Assem bléia Legislativa 
 
 **Art. 1º** - Esta Lei regula a remuneração dos policiais-milita res da Polícia Militar do Estado de Rondônia, a qual compreende vencimentos ou proventos e indenizações, e dispõe sobre outros direitos.
 
-**Art. 29** - Para os efeitos desta Lei, adotam-se as seguintes conceituações :
+**Art. 2º** - Para os efeitos desta Lei, adotam-se as seguintes conceituações :
 
 I - Comandante - é o título genérico dado ao policial- mili tar, correspondente ao de Diretor, Chefe ou outra denominação que tenha ou venha a ter aquele que, investido de autoridade decorrente de leis e regula mentos, for responsável pela administração, emprego, instrução e disciplina de uma Organização Policial-Militar;
 
@@ -51,19 +51,19 @@ XII - Cursos ou Estágios - somente se aplicam a esta Lei os legalmente reconhec
 
 XIII - Estado-Maior Geral - é a denominação dada, nesta Lei,ao Estado-Maior da Corporação. TITULO II DA REMUNERAÇÃO DO POLICIAL-MILITAR NA ATIVA CAPITULO I DA REMUNERAÇÃO
 
-**Art. 30** - A remuneração do policial-militar na ativa compre ende :
+**Art. 3º** - A remuneração do policial-militar na ativa compre ende :
 
 I - Vencimentos - quantitativo mensal em dinheiro, compreen dendo o soldo e as gratificações;
 
 II - Indenizações - de conformidade com o capítulo IV, deste Titulo.
 
-**Art. 40** - Para o cálculo das gratificações e indenizações des critas nos capítulos III e IV deste Título usar-se-á a "Base de Cálculo"', cons tituída do soldo do posto ou graduação, acrescido de dez por cento (10%).
+**Art. 4º** - Para o cálculo das gratificações e indenizações des critas nos capítulos III e IV deste Título usar-se-á a "Base de Cálculo"', cons tituída do soldo do posto ou graduação, acrescido de dez por cento (10%).
 
-**Art. 50** - O policial-militar que, por sentença passada em jul gado, for absolvido de crime que lhe tenha sido imputado, terá direito às gra tificações e indenizações que deixou de receber no período em que esteve afas tado do serviço, à disposição da justiça. Paragrafo único - Do indulto, perdão, comutação ou livramento condicional, não decorre direito do policial-militar a qualquer remuneração a que tenha deixado de fazer jus por força de dispositivo desta Lei ou de legis lação peculiar.
+**Art. 5º** - O policial-militar que, por sentença passada em jul gado, for absolvido de crime que lhe tenha sido imputado, terá direito às gra tificações e indenizações que deixou de receber no período em que esteve afas tado do serviço, à disposição da justiça. Paragrafo único - Do indulto, perdão, comutação ou livramento condicional, não decorre direito do policial-militar a qualquer remuneração a que tenha deixado de fazer jus por força de dispositivo desta Lei ou de legis lação peculiar.
 
-**Art. 69** - Aplica-se ao policial-militar desaparecido ou extra viado, no que se refere às gratificações e indenizações, o previsto no artigo 12 e seus parágrafos desta Lei.
+**Art. 6º** - Aplica-se ao policial-militar desaparecido ou extra viado, no que se refere às gratificações e indenizações, o previsto no artigo 12 e seus parágrafos desta Lei.
 
-**Art. 79** - Suspende-se o pagamento das gratificações e das in denizações aos policiais-militares, nos seguintes casos:
+**Art. 7º** - Suspende-se o pagamento das gratificações e das in denizações aos policiais-militares, nos seguintes casos:
 
 I - em licença para tratar de interesse particular;
 
@@ -83,11 +83,11 @@ VIII - no período de ausência não justificada.
 
 #### CAPÍTULO II SOLDO DO
 
-**Art. 89** - Soldo é a parte básica dos vencimentos inerentes ao posto ou a graduação do policial-militar da ativa.
+**Art. 8º** - Soldo é a parte básica dos vencimentos inerentes ao posto ou a graduação do policial-militar da ativa.
 
 **Parágrafo único** - O soldo de policial-militar é irredutível, não está sujeito a penhora, sequestro ou arresto, exceto nos casos especifica mente previstos em lei.
 
-**Art. 99** - O direito do policial-militar ao soldo tem início na data:
+**Art. 9º** - O direito do policial-militar ao soldo tem início na data:
 
 I - do ato de promoção, nomeação ou designação para o servi ço ativo, para o Oficial;
 
@@ -125,9 +125,9 @@ IV - falecimento.
 
 **Art. 12** - O policial-militar considerado desaparecido ou ex traviado, em caso de calamidade pública, em viagem, ou no desempenho de qual quer serviço ou operação policial-militar, terá o soldo pago aos que teriam direito à sua pensão de policial-militar.
 
-**§ 19** - No caso previsto neste artigo, decorrido seis (06) meses, far-se-á a habilitação dos beneficiários, na forma da lei, cessando o pagamento do soldo.
+**§ 1º** - No caso previsto neste artigo, decorrido seis (06) meses, far-se-á a habilitação dos beneficiários, na forma da lei, cessando o pagamento do soldo.
 
-**§ 29** - Verificando-se o reaparecimento do policial-militar, e apuradas as causas de seu afastamento, caber-lhe-a, se for o caso, o paga mento da diferença entre o soldo a que faria jus se tivesse permanecido serviço e a pensão recebida pelos beneficiários.
+**§ 2º** - Verificando-se o reaparecimento do policial-militar, e apuradas as causas de seu afastamento, caber-lhe-a, se for o caso, o paga mento da diferença entre o soldo a que faria jus se tivesse permanecido serviço e a pensão recebida pelos beneficiários.
 
 **Art. 13** - O policial-militar no exercício de cargo ou comis são, cujo desempenho seja privativo de posto ou graduação superior ao seu, percebe o soldo daquele posto, ou graduação.
 
@@ -137,11 +137,11 @@ GOVERNO DO ESTADO DE RONDONIA
 
 ou comissão for atribuível a mais de um posto ou graduação, ao substituto ca be o soldo correspondente ao menor deles.
 
-**§ 20** - Para os efeitos do disposto neste artigo, prevalecem os postos e graduações correspondentes aos cargos ou comissões estabelecidas em Quadro de Efetivo, Quadro de Organização ou dispositivo legal.
+**§ 2º** - Para os efeitos do disposto neste artigo, prevalecem os postos e graduações correspondentes aos cargos ou comissões estabelecidas em Quadro de Efetivo, Quadro de Organização ou dispositivo legal.
 
-**§ 30** - Não poderá o substituto perceber o soldo superior a mais de um posto ou graduação acima de que possuir, se houver policial - mili tar mais antigo na Organização Policial Militar em função ou cargo inferior à vaga aberta.
+**§ 3º** - Não poderá o substituto perceber o soldo superior a mais de um posto ou graduação acima de que possuir, se houver policial - mili tar mais antigo na Organização Policial Militar em função ou cargo inferior à vaga aberta.
 
-**§ 49** - O disposto neste artigo não se aplica às substituições temporárias até trinta (30) dias.
+**§ 4º** - O disposto neste artigo não se aplica às substituições temporárias até trinta (30) dias.
 
 **Art. 14** - O policial-militar receberá o soldo de seu posto ou graduação, quando exercer cargo ou comissão atribuído indistintamente, dois (2) ou mais postos ou graduações e possuir qualquer destes. CAPITULO III DAS GRATIFICAÇÕES
 
@@ -165,9 +165,9 @@ III - gratificação de risco de vida.
 
 **Art. 19** - Ao completar o primeiro quinquênio de tempo de efe serviço tivo serviço, o policial-militar percebe a gratificação de tempo de no valor de cinco por cento (5%) da Base de Cálculo.
 
-**§ 10** - A partir do primeiro quinquênio, o policial-militar percebe a Gratificação de Tempo de Serviço, cujo valor é de tantas quotas de um por cento (1%) da Base de Calculo, quantos forem os anos de tempo de efeti vo serviço.
+**§ 1º** - A partir do primeiro quinquênio, o policial-militar percebe a Gratificação de Tempo de Serviço, cujo valor é de tantas quotas de um por cento (1%) da Base de Calculo, quantos forem os anos de tempo de efeti vo serviço.
 
-**§ 20** - O direito à gratificação começa no dia seguinte em que o policial-militar completar o primeiro quinquênio e, a partir daí, a ca da ano de efetivo serviço, computado na forma da legislação vigente e reconhe cido mediante publicação em Boletim da Corporação.
+**§ 2º** - O direito à gratificação começa no dia seguinte em que o policial-militar completar o primeiro quinquênio e, a partir daí, a ca da ano de efetivo serviço, computado na forma da legislação vigente e reconhe cido mediante publicação em Boletim da Corporação.
 
 ##### SEÇÃO III DA GRATIFICAÇÃO DE MOTORISTA
 
@@ -217,7 +217,7 @@ GOVERNO DO ESTADO DE RONDONIA
 
 'Art. 25 - A Indenização de Representação destina-se a atender às despesas extraordinárias, decorrentes de ordem social ou profissional, ine rentes à apresentação e ao bom desempenho de atividades em determinadas condi ções .
 
-**§ 10** - A Indenização de Representação de que trata este arti go é devida ao policial-militar, nas seguintes especificações:
+**§ 1º** - A Indenização de Representação de que trata este arti go é devida ao policial-militar, nas seguintes especificações:
 
 I - quando no desempenho de suas obrigações, referidas à Base de Cálculo: a - Oficial Superior: trinta e cinco por cento (35%); b - Oficial Intermediário: trinta por cento (30%);
 
@@ -235,7 +235,7 @@ V - Dez por cento (10%) às praças, quando no exercício da
 
 função de músico, motorista do Comandante-Geral, do Subcomandante e Chefe do Estado-Maior Geral, ou ainda, na de Estafeta das Organizações Policiais Mili tares com autonomia ou semi-autonomia administrativa.
 
-**§ 20** - Aplicam-se as disposições da alínea "c", do inciso I, deste artigo, ao Aspirante a Oficial PM, quando no efetivo desempenho da fun ção atribuída privativamente a Oficial Subalterno.
+**§ 2º** - Aplicam-se as disposições da alínea "c", do inciso I, deste artigo, ao Aspirante a Oficial PM, quando no efetivo desempenho da fun ção atribuída privativamente a Oficial Subalterno.
 
 **§ 3º** - Excetuadas as indenizações de que trata o inciso deste artigo, que poderão ser percebidas simultaneamente com qualquer outra, as demais são inacumuláveis, atribuindo-se ao policial-militar, na hipotese de acumulação proibida, a indenização de maior valor.
 
@@ -289,13 +289,13 @@ IV - vinte e cinco por cento (25%), para Curso de Formação de Oficiais e Sarge
 
 V - dez por cento (10%), para Cursos de Formação de Cabos e Soldados.
 
-**§ 19** - A equivalência de Cursos referidos neste artigo será estabelecida pelas Normas de Equivalência de Cursos, baixadas às Polícias Mi litares e aos Corpos de Bombeiros Militares pelo Estado Maior do Exército, a través da Inspetoria Geral das Polícias Militares.
+**§ 1º** - A equivalência de Cursos referidos neste artigo será estabelecida pelas Normas de Equivalência de Cursos, baixadas às Polícias Mi litares e aos Corpos de Bombeiros Militares pelo Estado Maior do Exército, a través da Inspetoria Geral das Polícias Militares.
 
 § 2? - Os Cursos ou Estágios de extensão ou especialização, com duração igual ou superior a quarenta e cinco (45) dias letivos ou cento e oi atenta (180) horas-aula, realizados no País ou no exterior, são computados pa ra efeitos deste artigo.
 
-**§ 30** - Ao policial-militar que possuir mais de um curso ou estágio, somente será atribuída a gratificação de maior valor percentual.
+**§ 3º** - Ao policial-militar que possuir mais de um curso ou estágio, somente será atribuída a gratificação de maior valor percentual.
 
-**§ 49** - A indenização estabelecida neste artigo é devida a partir da data de conclusão do respectivo curso ou estágio, quando custeado pela Corporação; ou após o deferimento do requerimento, quando a conclusão se der antes do ingresso na Polícia Militar.
+**§ 4º** - A indenização estabelecida neste artigo é devida a partir da data de conclusão do respectivo curso ou estágio, quando custeado pela Corporação; ou após o deferimento do requerimento, quando a conclusão se der antes do ingresso na Polícia Militar.
 
 ##### SEÇÃO V DA TROPA
 
@@ -363,9 +363,9 @@ III - durante o afastamento da sede por menos de seis (6) horas consecutivas.
 
 **Art. 41** - O policial-militar designado para curso ou estagio fora do Estado, fara jus a um quantitativo no valor de uma diária por dia de afastamento.
 
-**§ 10** - Para efeito deste artigo, não se considera o acréscimo previsto no parágrafo segundo do artigo 37.
+**§ 1º** - Para efeito deste artigo, não se considera o acréscimo previsto no parágrafo segundo do artigo 37.
 
-**§ 29** - O previsto neste artigo não se aplica ao policial-mili tar designado para Curso de Formação ( de Oficial, de Sargento, de Cabo e de Soldado), que receberá cinquenta por cento (50%) do valor de uma diária por dia de afastamento.
+**§ 2º** - O previsto neste artigo não se aplica ao policial-mili tar designado para Curso de Formação ( de Oficial, de Sargento, de Cabo e de Soldado), que receberá cinquenta por cento (50%) do valor de uma diária por dia de afastamento.
 
 **Art. 42** - No caso de falecimento do policial-militar, seus herdeiros não restituirão as diárias que ele haja recebido adiantadamente.
 
@@ -459,7 +459,7 @@ Seção.
 
 **Art. 53** - A Indenização de Compensação Orgânica, cujo valor correspondente a trinta por cento (30%) da Base de Cálculo, é destinada a com pensar os desgastes orgânicos, consequentes dos danos psicossomáticos, resultantes do desempenho continuado da atividade especial com Raio X ou substâncias radioativas e de mergulho com escafandro ou com aparelho.
 
-**§ 19** - A atividade especial referida neste artigo deverá ser exercida em cumprimento de missão, plano de provas ou de exercícios deter minados e homologados pelo Comandante Geral.
+**§ 1º** - A atividade especial referida neste artigo deverá ser exercida em cumprimento de missão, plano de provas ou de exercícios deter minados e homologados pelo Comandante Geral.
 
 **§ 2º** - É inacumulável o pagamento da indenização de que tra ta este artigo, quando o policial-militar desenvolver ambas atividades.
 
@@ -541,9 +541,9 @@ CAPITULO V DOS OUTROS DIREITOS
 
 II e III, do artigo 98 desta Lei.
 
-**§ 10** - A hospitalização para o policial-militar não enqua drado neste artigo será gratuita até sessenta (60) dias, consecutivos ou não, em cada ano civil.
+**§ 1º** - A hospitalização para o policial-militar não enqua drado neste artigo será gratuita até sessenta (60) dias, consecutivos ou não, em cada ano civil.
 
-**§ 20** - Todo policial-militar terá tratamento por conta do Estado, ressavaldas as indenizaçoes mencionadas em dispositivo legal.
+**§ 2º** - Todo policial-militar terá tratamento por conta do Estado, ressavaldas as indenizaçoes mencionadas em dispositivo legal.
 
 **Art. 66** - Para os efeitos do disposto no artigo anterior, a internação de policial-militar em clínicas ou hospitais especializados ou não, nacionais ou estrangeiros, estranhos aos serviços hospitalares da Corporação , será autorizada nos seguintes casos:
 
@@ -651,11 +651,11 @@ III - indenizações incorporáveis;
 
 IV - adicional de inatividade.
 
-**§ 10** - A remuneração dos policiais-militares na inatividade será revista sempre que ocorrer modificação na remuneração dos policiais-mi litares na ativa.
+**§ 1º** - A remuneração dos policiais-militares na inatividade será revista sempre que ocorrer modificação na remuneração dos policiais-mi litares na ativa.
 
 GOVERNO DO ESTADO DE RONDONIA
 
-**§ 29** - A "Base de Cálculo" para o pagamento das gratifica ções, das indenizações e dos auxílios dos policiais-militares na inatividade se ra o valor do soldo ou quotas a que o policial-militar fizer jus na inativida de, acrescido de dez por cento (10%).
+**§ 2º** - A "Base de Cálculo" para o pagamento das gratifica ções, das indenizações e dos auxílios dos policiais-militares na inatividade se ra o valor do soldo ou quotas a que o policial-militar fizer jus na inativida de, acrescido de dez por cento (10%).
 
 **Art. 85** - O policial-militar ao ser transferido para a reser va faz jus:
 
@@ -737,7 +737,7 @@ III - doença, moléstia ou enfermidade adquirida em tempo de paz, tendo relaç�
 
 IV - acidente, doença, moléstia ou enfermidade embora s em relação de causa e efeito com o serviço, desde que seja considerado inválido, impossibilitado total e permanentemente para qualquer trabalho.
 
-**§ 19** - O policial-militar acidentado durante o deslocamento de sua residência para o local de trabalho e deste para sua residência, será considerado em serviço.
+**§ 1º** - O policial-militar acidentado durante o deslocamento de sua residência para o local de trabalho e deste para sua residência, será considerado em serviço.
 
 **§ 29** - A Indenização de Compensação Orgânica é calculada em seu valor máximo, para os fins deste artigo, quando a incapacidade for prove niente da especialidade do policial-militar.
 
@@ -753,21 +753,21 @@ I - necessitar de internação em instituição apropriada;
 
 II - necessitar de assistência ou de cuidado permanente de enfermagem.
 
-**§ 19** - Quando, por deficiência hospitalar ou prescrição mé dica, comprovada por Junta de Saúde, o policial militar nas condições acima tratamento na própria residência, também fará jus ao Auxílio- Invali receber dez •
+**§ 1º** - Quando, por deficiência hospitalar ou prescrição mé dica, comprovada por Junta de Saúde, o policial militar nas condições acima tratamento na própria residência, também fará jus ao Auxílio- Invali receber dez •
 
-**§ 29** - Para continuidade do direito ao recebimento do Auxílio-Invalidez, o policial militar ficará sujeito a apresentar, anualmente, declaração de que não exerce nenhuma atividade remunerada, pública ou privada, e, a critério da administração, a submeter-se, periodicamente, à Inspeção de Saude de Controle, sendo que, no caso de Oficial mentalmente enfermo ou de
+**§ 2º** - Para continuidade do direito ao recebimento do Auxílio-Invalidez, o policial militar ficará sujeito a apresentar, anualmente, declaração de que não exerce nenhuma atividade remunerada, pública ou privada, e, a critério da administração, a submeter-se, periodicamente, à Inspeção de Saude de Controle, sendo que, no caso de Oficial mentalmente enfermo ou de
 
 GOVERNO DO ESTADO DE RONDONIA
 
 Praça, aquela deverá ser firmada por dois Oficiais da ativa da Polícia Mili tar do Estado.
 
-**§ 30** - O Auxílio-Invalidez será suspenso, automaticamente, pe lo Comandante-Geral da corporação, se for verificado que o policial-militar be neficiado exerce ou tenha exercido após o recebimento do auxílio, qualquer ati vidade remunerada, sem prejuízo de outras sanções cabíveis, bem como se, em inspeção de saúde, for constatado não se encontrar nas condições previstas nes te artigo.
+**§ 3º** - O Auxílio-Invalidez será suspenso, automaticamente, pe lo Comandante-Geral da corporação, se for verificado que o policial-militar be neficiado exerce ou tenha exercido após o recebimento do auxílio, qualquer ati vidade remunerada, sem prejuízo de outras sanções cabíveis, bem como se, em inspeção de saúde, for constatado não se encontrar nas condições previstas nes te artigo.
 
-**§ 49** - O policial-militar de que trata este Capítulo terá direito ao transporte, quando for obrigado a se afastar do seu domicilio, para ser submetido a Inspeção de Saúde de Controle, prevista no § 2y deste artigo.
+**§ 4º** - O policial-militar de que trata este Capítulo terá direito ao transporte, quando for obrigado a se afastar do seu domicilio, para ser submetido a Inspeção de Saúde de Controle, prevista no § 2y deste artigo.
 
 **§ 5º** - Caso o policial-militar venha a fixar domicílio em outra Unidade da Federação, as exigências contidas no parágrafo segundo deste artigo serão supridas por documentos emitidos pela Junta de Saúde e por dois (2) Oficiais da Polícia Militar daquele Estado.
 
-**§ 60** - O Auxílio-Invalidez não poderá ser inferior ao valor do soldo de Cabo PM.
+**§ 6º** - O Auxílio-Invalidez não poderá ser inferior ao valor do soldo de Cabo PM.
 
 #### CAPÍTULO IV DAS INDENIZAÇÕES INCORPORÁVEIS
 
@@ -777,9 +777,9 @@ I - indenização de Habilitação Policial Militar;
 
 II - indenização de Compensação Orgânica.
 
-**§ 10** - As indenizações de que trata este artigo com valores iguais aos estabelecidos para o policial-militar da ativa, são isentas de qualquer tributação.
+**§ 1º** - As indenizações de que trata este artigo com valores iguais aos estabelecidos para o policial-militar da ativa, são isentas de qualquer tributação.
 
-**§ 20** - As indenizações na inatividade, calculadas sobre a Base de Cálculo descrita no § 20 do art. 84 desta Lei, serão devidas de confor midade com o posto ou graduação atingido pelo policial-militar ao passar para a reserva ou reforma.
+**§ 2º** - As indenizações na inatividade, calculadas sobre a Base de Cálculo descrita no § 20 do art. 84 desta Lei, serão devidas de confor midade com o posto ou graduação atingido pelo policial-militar ao passar para a reserva ou reforma.
 
 CAPITULO V DO ADICIONAL DE INATIVIDADE
 

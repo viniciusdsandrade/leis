@@ -25,7 +25,7 @@ O GOVERNADOR DO ESTADO DE RONDÔNIA, faço saber que a Assembléia Legislativa d
 
 **Art. 1º** - Esta Lei dispõe sobre o Pla no Plurianual para o triênio 1993/95, que, de conformidade com o disposto no Art. 165, $ 1º, da Constituição Federal, estabelece pa ra o período, de forma regionalizada, as diretrizes, objetivos e me tas da Administração Publica, para as despesas de capital e outras delas. decorrentes, e para as relativas aos programas de duração con tinuada.
 
-**§ 10** - Para o cumprimento das dispo sições constitucionais que disciplinam o Plano Plurianual, conside ram-se:
+**§ 1º** - Para o cumprimento das dispo sições constitucionais que disciplinam o Plano Plurianual, conside ram-se:
 
 I - Diretrizes, o conjunto de crité rios de ação e de decisão que deve disciplinar e orientar os diver sos aspectos envolvidos no processo de planejamento;
 
@@ -33,7 +33,7 @@ II - Objetivos, os resultados que se pretende alcançar com a realização das a
 
 III - Metas, a especificação e a quan tificação dos objetivos estabelecidos.
 
-**§ 20** - As diretrizes, os objetivos, e as metas que se refere este artigo estão especificados no bojo desta Lei, obedecendo a seguinte estruturação:
+**§ 2º** - As diretrizes, os objetivos, e as metas que se refere este artigo estão especificados no bojo desta Lei, obedecendo a seguinte estruturação:
 
 ВОЕВИО DO BELYDO DE ВОЙДОЙТУ ВОЛЕВИУДОВІУ DE 26 88 08 00 preboe O CORRE DOR DO REINDO DE BORDONEY le sinsternet Bate o entento talitaa: dner de conterroide dou: chorro do stateres o de von conteterioso poderer correrine eu de poetastanto sopitos! bate os desbesta go estress e 7700 do 0620 e de decreto dos 0uns crecib 7uer. Bronedesenror COMER estorneior
 

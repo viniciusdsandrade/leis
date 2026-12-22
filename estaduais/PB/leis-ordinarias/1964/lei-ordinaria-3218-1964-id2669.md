@@ -105,9 +105,9 @@ D - 9 1.080,00 D - 10 1.090,00 1.100,00 D - 11 1,110,00 D - 12 D - 13 1.120,00 D
 
 **Art. 10** - As gratificações de função atribuídas a servidores estaduais, passam a ficar vinculadas aos seguintes símbolos e valores men - sais : FG - 1 Cr$ 10.000,00 FG - 2 20.000,00 FG - 3 30.000,00 FG - 4 50. 000, 00ł
 
-**§ 19** - O enquadramento das funções gratificadas, a que alude êste artigo, na escala ora estabelecida, far-se-á dentro do prazo de sessenta (60) dias, por Decreto do Poder Executivo, através de estudo da Secretaria de Estado da Administração Geral, ouvidos, necessàriamente, os setôres com petentes.
+**§ 1º** - O enquadramento das funções gratificadas, a que alude êste artigo, na escala ora estabelecida, far-se-á dentro do prazo de sessenta (60) dias, por Decreto do Poder Executivo, através de estudo da Secretaria de Estado da Administração Geral, ouvidos, necessàriamente, os setôres com petentes.
 
-**§ 29** - O critério de enquadramento fundamentar-se-á, precipuamente, na hierarquização das funções, tendo em vista a soma de atribui - ções e o grau de responsabilidade de cada uma.
+**§ 2º** - O critério de enquadramento fundamentar-se-á, precipuamente, na hierarquização das funções, tendo em vista a soma de atribui - ções e o grau de responsabilidade de cada uma.
 
 **Art. 11** - Os oficiais e Praças da Polícia Militar do Estado passarão a ter os seus vencimentos escalonados de conformidade com os seguintes símbolos e valores mensais: Simbolos Postos e graduações Vencimentos mensais (Cr$) Coronel .... PM -14 225.000,00 Tenente Coronel.... 200. 000, 0ął PM -13
 

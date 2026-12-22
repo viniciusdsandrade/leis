@@ -25,15 +25,15 @@ O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e
 
 **Art. 1º** - o Grupo Direção e Assessoramento Superiores do Tribunal de Contas do Estado, designado pelo Codigo TC-DAS-100, compreende os cargos de provimento em comissão a que são inerentes atividades de planejamento, orientação, coordenação, comando e controle, no mais alto nível hierárquico, com vistas a formulação de planos, programas, normas e critérios a serem seguidos pelos demais níveis.
 
-**Art. 29** - Os cargos integrantes do Grupo referido no artigo anterior, distribuir-se-ao na forma do disposto no art. 14, da Lei n° 3.900/77, em seis (06) ni veis de vencimentos, conforme o anexo I.
+**Art. 2º** - Os cargos integrantes do Grupo referido no artigo anterior, distribuir-se-ao na forma do disposto no art. 14, da Lei n° 3.900/77, em seis (06) ni veis de vencimentos, conforme o anexo I.
 
-**Art. 30** - O Grupo Direção e Assessoramento Superiores sera consti tuido das seguintes categorias funcionais:
+**Art. 3º** - O Grupo Direção e Assessoramento Superiores sera consti tuido das seguintes categorias funcionais:
 
 I - Direção Superior Código TC-DAS-101
 
 II - Assessoramento Superior Código TC-DAS-102
 
-**Art. 49** - Os cargos ou funções do Tribunal de Contas do Estado que se ajustarem às características previstas no artigo 19, passarão a integrar as categorias funcionais de que trata o artigo anterior, mediante transformação ou reclassificação.
+**Art. 4º** - Os cargos ou funções do Tribunal de Contas do Estado que se ajustarem às características previstas no artigo 19, passarão a integrar as categorias funcionais de que trata o artigo anterior, mediante transformação ou reclassificação.
 
 LADO NO D. OFICIAL DESTA DATA 1: 031 02 / 18°
 
@@ -41,21 +41,21 @@ ESTADO DA PARAIBA 2.
 
 #### CAPÍTULO II DO GRUPO DIREÇÃO E ASSISTÊNCIA INTERMEDIÁRIA
 
-**Art. 59** - O Grupo Direção e Assistência Intermediária serã integrado por cargos de provimento em comissão a que são inerentes atividades de direção, envolvendo orientação, coordenação e controle, bem assim os de assistência, em nível intermediário, com vistas à execução de planos, programas e projetos estabelecidos pelos escalões superiores.
+**Art. 5º** - O Grupo Direção e Assistência Intermediária serã integrado por cargos de provimento em comissão a que são inerentes atividades de direção, envolvendo orientação, coordenação e controle, bem assim os de assistência, em nível intermediário, com vistas à execução de planos, programas e projetos estabelecidos pelos escalões superiores.
 
-**Art. 69** - Os cargos integrantes do Grupo DAI, a que se refere o artigo anterior, distribuir-se-ão em três (03) níveis de vencimentos, con forme o anexo II.
+**Art. 6º** - Os cargos integrantes do Grupo DAI, a que se refere o artigo anterior, distribuir-se-ão em três (03) níveis de vencimentos, con forme o anexo II.
 
-**Art. 79** - O Grupo Direção e Assistência Intermediária sera constituido das seguintes categorias funcionais:
+**Art. 7º** - O Grupo Direção e Assistência Intermediária sera constituido das seguintes categorias funcionais:
 
 I - Direção Intermediária Código TC-DAI-201
 
 II - Assistência Intermediária Código IC-DAI.202
 
-**Art. 89** - Os cargos ou funções do Tribunal de Contas do Es tado, que se ajustarem às características previstas no artigo 59, passarão a integrar as categorias funcionais previstas no artigo anterior, mediante transformação ou reclassificação.
+**Art. 8º** - Os cargos ou funções do Tribunal de Contas do Es tado, que se ajustarem às características previstas no artigo 59, passarão a integrar as categorias funcionais previstas no artigo anterior, mediante transformação ou reclassificação.
 
 #### CAPÍTULO III DO GRUPO OCUPACIONAL OUTRAS ATIVIDADES DE NÍVEL SUPERIOR
 
-**Art. 90** - Os cargos integrantes do Grupo outras ATIVIDADES DE NÍVEL SUPERIOR, Código IC-ANS-400, do Quadro de Pessoal da Secretaria do Tribunal de Contas do Estado, a que se refere a Lei n° 3.867, de 14 de dezembro de 1976, terão quantitativos e níveis de vencimento de acordo com o Anexo III.
+**Art. 9º** - Os cargos integrantes do Grupo outras ATIVIDADES DE NÍVEL SUPERIOR, Código IC-ANS-400, do Quadro de Pessoal da Secretaria do Tribunal de Contas do Estado, a que se refere a Lei n° 3.867, de 14 de dezembro de 1976, terão quantitativos e níveis de vencimento de acordo com o Anexo III.
 
 **Art. 10** - A progressão funcional dos ocupantes de cargos do Grupo outras ATIVIDADES DE NÍVEL SUPERIOR far-se-a para o nivel imediatamente superior ao ocupado pelo funcionãrio, observados os seguintes critérios:
 

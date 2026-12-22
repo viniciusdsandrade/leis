@@ -29,7 +29,7 @@ f) certificado de conclusão do curso secundário fundamental feito em estabelec
 
 **§ 1º** - A frequência dos alunos em qualquer dos anos do curso será obrigatória não podendo ser promovido o aluno que tenha comparecido a 3/4 partes das aulas, exercícios práticos ou excursões, er cada disciplina.
 
-**§ 20** - Os alunos natriculados que não mantiverem bom comportamento social serão eliminados da matrícula, mediante gin dicancia regularmente processada. Serviço Fublico. § único - Enquanto não forem realizados os concursos previatos neste artico, serao degignados professores, com grati- ricaçao por aula, ou aproveitaños professores em disponibilidade mário e Desenho e Trabalhos Kanuais, que ficam incluidos na relação dos car os extintos quando vagarem das tabelas anexas ao
+**§ 2º** - Os alunos natriculados que não mantiverem bom comportamento social serão eliminados da matrícula, mediante gin dicancia regularmente processada. Serviço Fublico. § único - Enquanto não forem realizados os concursos previatos neste artico, serao degignados professores, com grati- ricaçao por aula, ou aproveitaños professores em disponibilidade mário e Desenho e Trabalhos Kanuais, que ficam incluidos na relação dos car os extintos quando vagarem das tabelas anexas ao
 
 Decreto-lei 140 de 30 de dezembro de 1910, aproveitando-se o gal do da dotação, quando extintos, no provinonto dos cargos de fro- essor, padrão L, mencionados no art. 69.
 

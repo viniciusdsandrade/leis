@@ -53,9 +53,9 @@ XIII - os salários dos servidores da Administração Direta do Poder Executivo,
 
 XIV - os salários dos servidores do Quadro Espe cial da Administração Direta do Poder Executivo, criado pela Lei Complementar n° 25/81 (Anexo XXII - Tabela Unica).
 
-**§ 19** - A representação estabelecida em forma de percentuais no § 19, do art. 20, da Lei n° 4.588, de 19 de junho de 1984, fica elevada para 100% (cem por cento) sobre o vencimento respectivo, já incluída na retribuição fixada nos Anexos II, III e
+**§ 1º** - A representação estabelecida em forma de percentuais no § 19, do art. 20, da Lei n° 4.588, de 19 de junho de 1984, fica elevada para 100% (cem por cento) sobre o vencimento respectivo, já incluída na retribuição fixada nos Anexos II, III e
 
-**§ 29** - Os servidores regidos pelo Direito do Trabalho ou que pertençam ao Quadro Especial da Lei Complementar n° 25/81 que ocupem funções para as quais se exija diploma de curso su perior terão o piso salarial mínimo em valor correspondente ao ní - vel de vencimento inicial estabelecido para as categorias funcionais do Grupo Outras Atividades de Nível Superior - ANS-900 (Anexo XV -Ta bela Unica).
+**§ 2º** - Os servidores regidos pelo Direito do Trabalho ou que pertençam ao Quadro Especial da Lei Complementar n° 25/81 que ocupem funções para as quais se exija diploma de curso su perior terão o piso salarial mínimo em valor correspondente ao ní - vel de vencimento inicial estabelecido para as categorias funcionais do Grupo Outras Atividades de Nível Superior - ANS-900 (Anexo XV -Ta bela Unica).
 
 **Art. 2º** - O soldo dos Policiais-Militares - ativos e inativos - fica reajustado para os valores constantes do A- nexo XXIII, obedecidos os indices de Escalonamento Vertical fixados no artigo 112, da Lei nº 4.410, de 12 de agosto de 1982.
 
@@ -89,9 +89,9 @@ Parágrafo Único - Observados os limites fixados no "caput" deste artigo, ficam
 
 ra o nível imediatamente superior ao ocupado pelo funcionário, à me dida em que este for completando, respectivamente, 7, 14, 21 e 28 anos de serviço público. Art. ll - As custas e honorários devidos aos membros do Ministério Público, aos integrantes do Grupo de Serviços Jurídicos SJ-300 e aos Advogados de Ofício, são fixados em valor correspondente a 20% (vinte por cento) da respectiva retribuição.
 
-**§ 18** - Fica excluída a participação dos Mem - bros do Ministério Público, dos integrantes do Grupo de Serviços Ju rídicos e dos Advogados de Ofício, de que trata a Lei n° 3.358, de 02 de agosto de 1965 (Regimento de Custas).
+**§ 1º** - Fica excluída a participação dos Mem - bros do Ministério Público, dos integrantes do Grupo de Serviços Ju rídicos e dos Advogados de Ofício, de que trata a Lei n° 3.358, de 02 de agosto de 1965 (Regimento de Custas).
 
-**§ 28** - A vantagem estabelecida no "caput" des te artigo é incorporável ao provento de aposentadoria.
+**§ 2º** - A vantagem estabelecida no "caput" des te artigo é incorporável ao provento de aposentadoria.
 
 **Art. 12** - É instituída para as categorias fun cionais PCJ-607 a PCJ-616, do Grupo Polícia Civil e Justiça, uma Gratificação de Atividades Especiais, devida à base de 100% (cem por cento) do respectivo vencimento.
 

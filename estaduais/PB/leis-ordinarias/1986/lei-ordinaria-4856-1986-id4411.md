@@ -65,9 +65,9 @@ Parágrafo Único - Em caráter de excepcionalidade e, de acordo com as condiç�
 
 **Art. 5º** - Os recursos oriundos das dotações que se referem os itens I, II e III do artigo 38 desta Lei, se rão depositados pela Secretaria das Finanças em conta especial vinculada no Banco do Estado da Paraíba S/A - PARAIBAN, à ordem do Fundo de Apoio ao Desenvolvimento Industrial da Paraiba - FAIN e serão utilizados segundo as disposições regulamentares do Fun do e observância da legislação pertinente.
 
-**§ 19** - Os recursos previstos nos ítens IV a VI caso não haja dispositivo contratual ou convenial em contrário serão também depositados na conta especial e vinculada, citada neste artigo;
+**§ 1º** - Os recursos previstos nos ítens IV a VI caso não haja dispositivo contratual ou convenial em contrário serão também depositados na conta especial e vinculada, citada neste artigo;
 
-**§ 29** - No caso de extinção do Fundo de Apoio Desenvolvimento Industrial da Paraíba, o seu patrimônio será in corporado à conta de capital da Superintendência de Industriali zação do Estado da Paraíba - SINEP.
+**§ 2º** - No caso de extinção do Fundo de Apoio Desenvolvimento Industrial da Paraíba, o seu patrimônio será in corporado à conta de capital da Superintendência de Industriali zação do Estado da Paraíba - SINEP.
 
 **Art. 6º** - As condições para empréstimos, finan ciamentos e prestações de garantias, inclusive prazos e encargos financeiros, serão definidos no instrumento regulamentador do Fundo.
 
@@ -79,7 +79,7 @@ Parágrafo Único - O Banco do Estado da Paraíba S/A - PARAIBAN, poderá cobrar
 
 Fls. 04 signados Superintendente, Superintendente Adjunto Financeiro Superintendente Adjunto Administrativo.
 
-**§ 19** - Os membros do Conselho Deliberativo rão designados pelo Chefe do Executivo Estadual e representarão, respectivamente:
+**§ 1º** - Os membros do Conselho Deliberativo rão designados pelo Chefe do Executivo Estadual e representarão, respectivamente:
 
 a) a Secretaria da Indústria e do Comércio;
 
@@ -95,9 +95,9 @@ f) a Federação das Indústrias do Estado da Pa raíba - FIEP;
 
 g) o Centro das Indústrias do Estado da Paraí ba - CIEP.
 
-**§ 29** - Para a designação dos representantes dos órgãos classistas referidos nas letras "f" e "g" do § 19, FIEP e o CIEP submeterão, ao Chefe do Executivo, listas tripli ces com a indicação de empresários ou executivos de reconhecida idoneidade entre os quais deverá recair a escolha.
+**§ 2º** - Para a designação dos representantes dos órgãos classistas referidos nas letras "f" e "g" do § 19, FIEP e o CIEP submeterão, ao Chefe do Executivo, listas tripli ces com a indicação de empresários ou executivos de reconhecida idoneidade entre os quais deverá recair a escolha.
 
-**§ 38** - Caberá ao Conselho Deliberativo do FAIN a indicação de um dos seus membros para a Presidência deste cole giado o qual exercera, automaticamente, as funções de Superinten dente do Fundo.
+**§ 3º** - Caberá ao Conselho Deliberativo do FAIN a indicação de um dos seus membros para a Presidência deste cole giado o qual exercera, automaticamente, as funções de Superinten dente do Fundo.
 
 **§ 49** - O Superintendente Adjunto Financeiro e o Superintendente Adjunto Administrativo serão de livre escolha do Chefe do Executivo.
 
@@ -109,9 +109,9 @@ Fls. 05 dos projetos e solicitações de estímulos financeiros e a eventual con
 
 **Art. 10** - Ao Superintendente compete a representa ção universal do FAIN, em juízo ou fora dele, podendo, eventual mente, em suas ausências ou impedimentos, delegar responsabilida des específicas e restritas a um dos outros Superintendentes Ad juntos. conjunto
 
-**§ 19** - Compete ao Superintendente, em com o Superintendente Adjunto Financeiro, a celebração dos contra tos de financiamento com recursos do FAIN;
+**§ 1º** - Compete ao Superintendente, em com o Superintendente Adjunto Financeiro, a celebração dos contra tos de financiamento com recursos do FAIN;
 
-**§ 29** - Todo o expediente, liberações e processos em geral terão, obrigatoriamente, a assinatura do Superintendente e a de um dos outros Superintendentes Adjuntos, na competência que lhe for pertinente.
+**§ 2º** - Todo o expediente, liberações e processos em geral terão, obrigatoriamente, a assinatura do Superintendente e a de um dos outros Superintendentes Adjuntos, na competência que lhe for pertinente.
 
 **Art. 11** - Fica o Chefe do Poder Executivo autori Indus zado a regulamentar o Fundo de Apoio ao Desenvolvimento trial da Paraíba, mediante Decreto. de
 

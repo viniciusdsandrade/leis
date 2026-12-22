@@ -59,11 +59,11 @@ Art. 4º - são criados 03 (três) cargos de Promotor de Justiça Curador, sendo
 
 **Art. 7º** - Os servidores públicos que, ao tempo de vigência desta Lei, estiverem à disposição da Procuradoria Geral de Justiça poderão, vencido o período proibitivo da Justiça Eleitoral (Lei n9 6.091/74, Art. 13), optar no prazo de 10 (dez) dias, pelos cargos a que aludem os Anexos IV e V da presente Lei, para os quais se achem devidamente habilitados.
 
-**Art. 89** - t de trinta (30%) por cento a gratificação mensal devida aos Promotores de Justiça quando em substituição cumulativa, calculada segundo o disposto na Lei Orgânica.
+**Art. 8º** - t de trinta (30%) por cento a gratificação mensal devida aos Promotores de Justiça quando em substituição cumulativa, calculada segundo o disposto na Lei Orgânica.
 
 -4-
 
-**Art. 90** - As despesas decorrentes da aplicaçao desta Lei correrão à conta das dotações orçamentárias próprias, consignadas no Orçamento do Estado ao Ministério Público, suplementadas, se necessário, nos termos da legislação em vigor.
+**Art. 9º** - As despesas decorrentes da aplicaçao desta Lei correrão à conta das dotações orçamentárias próprias, consignadas no Orçamento do Estado ao Ministério Público, suplementadas, se necessário, nos termos da legislação em vigor.
 
 **Art. 10** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições legais em contrário.
 

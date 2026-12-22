@@ -23,7 +23,7 @@ o GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta 
 
 **Art. 1°** Fica instituída a Semana Estadual da Saúde do Homem, a ser realizada anualmente, na segunda semana do mês de agosto.
 
-**§ 10** As atividades da Semana da Saúde do Homem serão desenvolvidas em todo o Estado da Paraiba, a partir de estruturas organizadas regionalmente, adotando-se todas as medidas necessárias a fim de atingir em cada região, todos os individuos do universo masculino.
+**§ 1º** As atividades da Semana da Saúde do Homem serão desenvolvidas em todo o Estado da Paraiba, a partir de estruturas organizadas regionalmente, adotando-se todas as medidas necessárias a fim de atingir em cada região, todos os individuos do universo masculino.
 
 § 2" As campanhas publicitárias da Secretaria de Estado da Saúde conterão inserções com informações sobre os principais temas relativos à saúde do homem.
 

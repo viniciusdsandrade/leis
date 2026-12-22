@@ -59,11 +59,11 @@ VII - impedimento de acesso a créditos esta duais;
 
 VIII- inacessibilidade a cadastros e proc edimentos licitÓreta. rios realizados pela administração direta e indi
 
-**§ 12** - - As penas previstas nos incisos I e IV serao apli ca-
+**§ 1º** - - As penas previstas nos incisos I e IV serao apli ca-
 
 das progressivamente.
 
-**§ 22** - A multa prevista no inciso II vari ará de 10 a 1.000 unidade fiscal que ve- UFIR (Unidade Fiscal de Referência) ou outra nha substitui-la.
+**§ 2º** - A multa prevista no inciso II vari ará de 10 a 1.000 unidade fiscal que ve- UFIR (Unidade Fiscal de Referência) ou outra nha substitui-la.
 
 Lei será feita
 

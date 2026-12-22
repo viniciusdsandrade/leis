@@ -135,7 +135,7 @@ IV - comprovação da regularidade jurídico-fiscal e da boa situação econômi
 
 V - comprovação de experiência técnica para desempenho da atividade objeto do Contrato de Gestão.
 
-**§ 10** A comprovação da boa situação fmanceira da entidade far-se-á através do cálculo de índices contábeis usualmente aceitos.
+**§ 1º** A comprovação da boa situação fmanceira da entidade far-se-á através do cálculo de índices contábeis usualmente aceitos.
 
 **§ 2°** A exigência do inciso V deste artigo limitar-se-á à demonstração, pela entidade, de sua experiência gerencial na área relativa ao serviço a ser transferido, bem como da capacidade técnica do seu corpo funcional, podendo o edital estabelecer, conforme recomende o interesse público, e considerando a natureza dos serviços a serem transferidos, tempo mínimo de existência prévia das entidades interessadas a participar do procedimento de seleção.
 
@@ -221,9 +221,9 @@ II - quanto ao aprimoramento da gestão da Organização Social e à otimizaçã
 
 **Art. 22.** Na hipótese de risco quanto ao regular cumprimento das obrigações assumidas no Contrato de Gestão, poderá o Estado assumir a execução dos serviços que foram transferidos, a fim de manter a sua continuidade.
 
-**§ 10** A intervenção será feita através de Decreto do Governador do Estado, que indicará o interventor e mencionará os objetivos, limites e duração, a qual não ultrapassará 180 (cento e oitel}ta) dias.
+**§ 1º** A intervenção será feita através de Decreto do Governador do Estado, que indicará o interventor e mencionará os objetivos, limites e duração, a qual não ultrapassará 180 (cento e oitel}ta) dias.
 
-**§ 20** Decretada a intervenção, o Secretário de Estado a quem compete a supervisão, fiscalização e avaliação da execução de Contrato de Gestão deverá, no prazo de 30 (trinta) dias, contados da publicação do ato respectivo, instaurar procedimento administrativo para apurar as causas determinantes da medida e definir responsabilidades, assegurado o direito de ampla defesa.
+**§ 2º** Decretada a intervenção, o Secretário de Estado a quem compete a supervisão, fiscalização e avaliação da execução de Contrato de Gestão deverá, no prazo de 30 (trinta) dias, contados da publicação do ato respectivo, instaurar procedimento administrativo para apurar as causas determinantes da medida e definir responsabilidades, assegurado o direito de ampla defesa.
 
 **§ 3°** Cessadas as causas detenninantes da intervenção e não constatada culpa dos gestores, a Organização Social retornará à execução dos serviços.
 
@@ -263,7 +263,7 @@ I - relotado, com o respectivo cargo, com ou sem mudança de sede, para outro ó
 
 **Art. 31.** Para o cumprimento do contrato de gestão, poderão ser destinados, às organizações sociais, pessoal, serviços e bens públicos, através de permissão de uso, dispensada a licitação, consoante cláusula expressa do contrato de gestão.
 
-**§ 10** São assegurados às organizações SOCUIlS os créditos previstos no orçamento e as respectivas liberações financeiras, de acordo com o cronograma de desembolso previsto no contrato de gestão.
+**§ 1º** São assegurados às organizações SOCUIlS os créditos previstos no orçamento e as respectivas liberações financeiras, de acordo com o cronograma de desembolso previsto no contrato de gestão.
 
 **§ 2°** Poderá ser adicionada, aos créditos orçamentários destinados ao custeio do contrato de gestão, parcela de recursos para compensar desligamento de servidor cedido, desde que haja justificativa expressa da necessidade.
 

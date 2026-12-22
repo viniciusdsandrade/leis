@@ -77,7 +77,7 @@ IV - Anular parcialmente, para ocorrer a despesa pre vista no Item II, do artigo
 
 - 5 -
 
-**§ 22** - Os servidores que não forem aproveitados nos quadros da Companhia, ficarão à disposição da Secretaria da Administração, para efeito de posterior relotação en outros órgãos da administração estadual.
+**§ 2º** - Os servidores que não forem aproveitados nos quadros da Companhia, ficarão à disposição da Secretaria da Administração, para efeito de posterior relotação en outros órgãos da administração estadual.
 
 **§ 3º** - Os cargos dos érgãos dissolvidos em de - corrência desta lei, serão, igualmente, declarados extintos, à proporção que vagarem.
 

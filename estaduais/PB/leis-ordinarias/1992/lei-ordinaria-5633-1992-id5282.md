@@ -43,7 +43,7 @@ CAE/nvs
 
 **Art. 40** - Os títul os espe ciais a serem emit idos pelo Estado, para efeito do disposto no art. 30 desta Lei, denomina r-se- ão Nota Espe cial Fina ncei ra do Teso uro do Estado da Paraíba - NEFTPB e Letra Espe cial Fina ncei ra do Teso uro do Estado da Paraíba - LEFTPB.
 
-**§ 10** - A Nota Espe cial Fina ncei ra do Teso uro do Estado da Paraíba - LEFTPB sera emitida com as características abaixo:
+**§ 1º** - A Nota Espe cial Fina ncei ra do Teso uro do Estado da Paraíba - LEFTPB sera emitida com as características abaixo:
 
 I - valor nominal: múltiplo de Cr$ 1.000,00(hum mil cruzeiros);
 
@@ -61,7 +61,7 @@ VI - forma de colocação: ao par, direto a União;
 
 VII - resgate de princi pal e dos juros: trimes - tralmente, sempre no lo dia útil de cada trimestre.
 
-**§ 20** - A Letra Especial Financeira do Tesouro do Estado da Paraíba - LEFTPB será emitida com as seguintes características:
+**§ 2º** - A Letra Especial Financeira do Tesouro do Estado da Paraíba - LEFTPB será emitida com as seguintes características:
 
 I - valor nominal: múltiplo de Cr$ 1.000,00(hum mil cruzeiros);
 
@@ -75,9 +75,9 @@ V - modalidade: nominativa e negociável a partir do vencimento; e
 
 VI - resgate: trimestralmente, sempre no lO(primeiro) dia útil de cada trimestre.
 
-**§ 30** - A Nota Especial Financeira do Tesouro do Estado da Paraíba - NEFTPB sera emitida em garantia das operaçoes de refinanciamento das dívidas oriundas de operações de crédito interno e externo e a Letra Especial Financeira do Tesouro do Estado da Paraíba - LEFTPB, em garantia do refinanciamento da dívida mobiliária.
+**§ 3º** - A Nota Especial Financeira do Tesouro do Estado da Paraíba - NEFTPB sera emitida em garantia das operaçoes de refinanciamento das dívidas oriundas de operações de crédito interno e externo e a Letra Especial Financeira do Tesouro do Estado da Paraíba - LEFTPB, em garantia do refinanciamento da dívida mobiliária.
 
-**§40** - Os títulos públic os estadu ais especi ais a que se refere esta Lei têm poder liberatório nas datas dos seus vencimentos sobre as receitas próprias do Estado, nos respectivos montan tes da dívida refinan ciada a serem deposi tadas junto ao Te-
+**§4º** - Os títulos públic os estadu ais especi ais a que se refere esta Lei têm poder liberatório nas datas dos seus vencimentos sobre as receitas próprias do Estado, nos respectivos montan tes da dívida refinan ciada a serem deposi tadas junto ao Te-
 
 ~ souro Nacional.
 

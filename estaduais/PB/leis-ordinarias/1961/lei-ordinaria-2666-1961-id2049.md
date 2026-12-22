@@ -27,9 +27,9 @@ O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber qua o Poder Legislativo, decreta 
 
 **Art. 2º** - As eleições para Prefeito, Vice-Prefei- to e Vereadores realizar-se-ão em data designada pelo tribu nal Regional Eleitoral, de acôrdo com a legislação em vigor.
 
-**§ 12** - Enquanto não se verificarem as eleições a que se refere êste artigo, o Governador do Estado nomeará um Pre Peito que exercerá o cargo em todas as atribuições legais que lhe são inerentes.
+**§ 1º** - Enquanto não se verificarem as eleições a que se refere êste artigo, o Governador do Estado nomeará um Pre Peito que exercerá o cargo em todas as atribuições legais que lhe são inerentes.
 
-**§ 29** - Será de sete (7) o número de Vereadores a Câmara Municipal do municipio criado.
+**§ 2º** - Será de sete (7) o número de Vereadores a Câmara Municipal do municipio criado.
 
 **Art. 3º** - Fica extinto o Sub-Comissariado de Polí cia do antigo distrito de Paulista e criado em seu lugar o Co - missariado de Polícia de Paulista, ora criado, com os respectivos suplentes, na forma da lei vigente.
 

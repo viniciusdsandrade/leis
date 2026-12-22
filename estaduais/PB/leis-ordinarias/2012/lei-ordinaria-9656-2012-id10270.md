@@ -81,7 +81,7 @@ d) 1 (um) pela Seccional Paraíba da Ordem dos Advogados do Brasil.
 
 **§ 3°** Os membros referidos no inciso VII deste artigo terão suplentes, com eles juntamente nomeados ou eleitos, os quais serão convocados nas situações previstas no parágrafo anterior.
 
-**§ 40** O tempo de mandato referido no inciso VII deste artigo será contado a partir da data da posse dos respectivos Conselheiros.
+**§ 4º** O tempo de mandato referido no inciso VII deste artigo será contado a partir da data da posse dos respectivos Conselheiros.
 
 **§ 5°** Aos membros do Conselho Consultivo do Estado da Paraíba, enquanto no exercício do mandato, são asseguradas as garantias conferidas aos Secretários de Estado e as honras correspondentes a esse posicionamento hierárquico, inclusive o seu julgamento, nos cnmes comuns, pelo Tribunal de Justiça do Estado da Paraíba.
 
@@ -95,9 +95,9 @@ d) 1 (um) pela Seccional Paraíba da Ordem dos Advogados do Brasil.
 
 **Art. 5º** O Conselho Consultivo do Estado da Paraíba reunir-se- á por convocação do Governador, ordinariamente, duas vezes por ano e extraordinariamente sempre que necessário.
 
-**§ 10** Secretários de Estado podem ser convocados para partIcIpar da reunião do Conselho, quando constar da pauta questão relacionada com a respectiva Secretaria.
+**§ 1º** Secretários de Estado podem ser convocados para partIcIpar da reunião do Conselho, quando constar da pauta questão relacionada com a respectiva Secretaria.
 
-**§ 20** O Secretário convocado na forma do parágrafo anterior não terá direito a voto.
+**§ 2º** O Secretário convocado na forma do parágrafo anterior não terá direito a voto.
 
 **Art. 6º** As reuniões do Conselho Consultivo do Estado da Paraíba serão realizadas com o comparecimento da maioria dos Conselheiros, sendo transmitida pela internet, bem como por outros meios.
 

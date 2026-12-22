@@ -27,9 +27,9 @@ O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e
 
 **Art. 3º** - (... VETADO).
 
-**§ 12** - Para o ato de nomeação, serão exigidos dos candidatos os requisitos previstos na Lei Orgânica do Ensino Se cundário.
+**§ 1º** - Para o ato de nomeação, serão exigidos dos candidatos os requisitos previstos na Lei Orgânica do Ensino Se cundário.
 
-**§ 28** - Os catedráticos estão obrigados a minis - trar nove (9) aulas semanais, sendo paga a aula excedente à razão de Cr$ 60,00 (sessenta cruzeiros).
+**§ 2º** - Os catedráticos estão obrigados a minis - trar nove (9) aulas semanais, sendo paga a aula excedente à razão de Cr$ 60,00 (sessenta cruzeiros).
 
 **Art. 4º** - O corpo administrativo compor-se-á de
 

@@ -25,9 +25,9 @@ ro Faço saber que a ASSEMBLÉIA LEGISLATIVA de creta e eu sanciono a seguinte L
 
 **Art. 2º** 0 programa consistira no plantio de árvores as margens das rodovias estaduais. ! ! i
 
-**§ 19** Preferencialmente deverão ser uti 1j\_ zadas espécies frutíferas da região, como também outras que se adaptarem ao ecossistema regional e julgadas tecnicamente preferT vei s .
+**§ 1º** Preferencialmente deverão ser uti 1j\_ zadas espécies frutíferas da região, como também outras que se adaptarem ao ecossistema regional e julgadas tecnicamente preferT vei s .
 
-**§ 29** Para a execução dos serviços deco^ rentes desta Lei, o DER/RO poderá celebrar convênio com os MunicT pios, Clubes de Serviço, Escolas Públicas e Órgãos da União e do Estado que tenham interesse no evento.
+**§ 2º** Para a execução dos serviços deco^ rentes desta Lei, o DER/RO poderá celebrar convênio com os MunicT pios, Clubes de Serviço, Escolas Públicas e Órgãos da União e do Estado que tenham interesse no evento.
 
 • -
 

@@ -47,9 +47,9 @@ III - por pessoal de magistério todo integran te dos grupos ocupacionais, que e
 
 **Art. 32** - O Quadro Geral do Magistério de 10 e 22 Graus do Estado da Paraíba é integrado pelos cargos compreendidos nos Quadros Permanente e Suplementar, anexos a este Esta tuto.
 
-**§ 18** - No Quadro Permanente agrupam-se o s cargos de Professores e de Especialistas em Educação, cujos ocupantes possuem a qualificação prevista na Legislação Federal.
+**§ 1º** - No Quadro Permanente agrupam-se o s cargos de Professores e de Especialistas em Educação, cujos ocupantes possuem a qualificação prevista na Legislação Federal.
 
-**§ 22** - O Quadro Suplementar compreende:
+**§ 2º** - O Quadro Suplementar compreende:
 
 I - Os cargos de magistério cujos atuais ocu pantes não possuem a qualificação de que trata o parágrafo
 
@@ -161,7 +161,7 @@ Art. 1l - Para investidura no cargo de Administrador Escolar de le Grau, do ensi
 
 **§ 1º** - 0 Administrador Escolar de 1º Grau tem competência para exercer suas atribuições em Estabelecimentos de Ensino de 12 Grau.
 
-**§ 28** - 0 Administrador Escolar de 22 Grau tem competência para exercer suas atribuições em Estabelecimentos de Ensino de 18 e/ou 22 Graus, bem como nos Centros de Treinamen-
+**§ 2º** - 0 Administrador Escolar de 22 Grau tem competência para exercer suas atribuições em Estabelecimentos de Ensino de 18 e/ou 22 Graus, bem como nos Centros de Treinamen-
 
 - 8 - to•
 
@@ -485,7 +485,7 @@ III - um cargo de professor com outro técnico ou científico.
 
 **§ 1º** - Em qualquer dos casos é imprescindível verificar se há correlação de matéria e compatibilidade de horários.
 
-**§ 22** - A proibição de acumular proventos esten de-se aos aposentados, salvo nos casos previstos na Constituição Es tadual.
+**§ 2º** - A proibição de acumular proventos esten de-se aos aposentados, salvo nos casos previstos na Constituição Es tadual.
 
 § 3ª - Para efeito de acumulação serão conside rados cargos técnicos os de especialistas em educação.
 
@@ -527,7 +527,7 @@ III - por invalidez, com vencimentos integrais quando sofrerem acidente em servi
 
 § 1ª - As horas que excederem à carga horária das aulas semanais serão remuneradas e deverão corresponder ao período de trabalho "extra classe" efetivamente realizado: atividades práticas, pesquisas, elaboração de testes e provas, planejamento e assistência ao aluno em recuperação, e outras atividades previstas no regimento escolar.
 
-**§ 22** - Nenhum professor poderá ser admitido pa ra o exercício regular do magistério com uma carga horária inferior a 10 (dez) horas-aula.
+**§ 2º** - Nenhum professor poderá ser admitido pa ra o exercício regular do magistério com uma carga horária inferior a 10 (dez) horas-aula.
 
 § 3ª - Quando se tratar de Professor do quadro permanente e na impossibilidade de observar o disposto neste artigo, a carga horária deverá ser complementada junto à administração esco lar.
 
@@ -803,7 +803,7 @@ Parágrafo Único - O pagamento da remuneração estabelecida neste artigo será
 
 - 37 -
 
-**§ 19** - Aos Diretores de que trata este arti go aplicam-se as normas do inciso I, Art. 127 deste Estatuto.
+**§ 1º** - Aos Diretores de que trata este arti go aplicam-se as normas do inciso I, Art. 127 deste Estatuto.
 
 **§ 2º** - Na implantação da Reforma do Ensino nas unidades escolares declinadas neste artigo, os cargos de direção e docência deverão sempre que possível ser exercidos por especialistas e professores habilitados na forma da lei.
 

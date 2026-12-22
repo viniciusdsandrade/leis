@@ -12,7 +12,7 @@ versao_texto: "texto integral anexado no SAPL municipal; Processo 4011140111/198
 fonte: "https://legislacao.portoalegre.rs.gov.br/norma/25202"
 fonte_texto: "https://legislacao.portoalegre.rs.gov.br/media/sapl/public/normajuridica/sirel/LC%20218.pdf"
 sha256_fonte: "442749a290d707045375e99c7296a8181c36de58234ac273c3b1fe4b6b116886"
-sha256_texto: "47f6ddc221deaa0206153fbe5cda5c7e370d42dba954e1fa6cf252ded96948a0"
+sha256_texto: "1735cacee23e6fa522fe48cc483694bc6c6b731379f22a1ef78355d62387ca89"
 baixado_em: "2026-12-22"
 ---
 
@@ -46,17 +46,17 @@ O PREFEITO MUNICIPAL DE PORTO ALEGRE. Faço saber que a Cimara Municipal aprovou
 
 ,-- .....
 
-**§ 12** - O Executivo Municipal atualizará, na convocação de cada licitação, o valor estabelecido neste artigo, de acordo com o preconizado na NBR - Norma Brasileira para Avaliaç~o de Imóveis Urbanos da ABNT - Associação Brasileira de Normas Tecnicas.
+**§ 1º** - O Executivo Municipal atualizará, na convocação de cada licitação, o valor estabelecido neste artigo, de acordo com o preconizado na NBR - Norma Brasileira para Avaliaç~o de Imóveis Urbanos da ABNT - Associação Brasileira de Normas Tecnicas.
 
-**§ 22** - A venda das áreas territoriais será ~ vista ou a prazo, observada neste ~ltimo cáso a correção monetária estabelecida em Edital.
+**§ 2º** - A venda das áreas territoriais será ~ vista ou a prazo, observada neste ~ltimo cáso a correção monetária estabelecida em Edital.
 
 **Art. 5º** - A área máxima a ser adjudicada em cada
 
 I - 250m2 (duzentos e cinqüenta metros quadrados) por empregado de transportadora ou de consórcio de transportadoras, no Setor de Terminais Privados; 11 - 30.000m2 (trinta mil metros quadrados) nos de mais setores do Porto Seco, exclu1do o Setor de Terminais Priva=- dos.
 
-**§ 12** - Considera-se empregado, para efeitos do dis posto no inciso I deste artigo, aquele que registrado na forma da legislação pertinente em vigor, tenha efetivamente prestado seu trabalho em Porto Alegre, no setor de operação de cargas da trans portadora concorr~nte, no ano anterior ao do processo licitató~ rio de venda.
+**§ 1º** - Considera-se empregado, para efeitos do dis posto no inciso I deste artigo, aquele que registrado na forma da legislação pertinente em vigor, tenha efetivamente prestado seu trabalho em Porto Alegre, no setor de operação de cargas da trans portadora concorr~nte, no ano anterior ao do processo licitató~ rio de venda.
 
-**§ 22** - Em qualquer hipótese, a área objeto de com pra e venda não poderá ser inferior a 2.000m2 (dois mil metros quadrados).
+**§ 2º** - Em qualquer hipótese, a área objeto de com pra e venda não poderá ser inferior a 2.000m2 (dois mil metros quadrados).
 
 **Art. 6º** - Os instrumentos de compra e venda de áreas territoriais firmados com base na presente Lei Complementar, atendidas as demais formalidades essenciais à validade do nee0- cio jur1dico, deverão conter, obrigatoriamente, as seguintes Clrul sulas e condições:
 

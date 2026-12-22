@@ -57,7 +57,7 @@ II - 16% (dezesseis por cento), para os fatos geradores ocorridos no período o 
 
 III - 19% (dezenove por cento), em relação aos fatos geradores ocorridos no período de lO de janeiro a 31 de dezembro de 2010.
 
-**§ 10** O imposto apurado na fora deste artigo deverá ser integralmente recolhido, em moeda corrente, em até dez dias úteis, contados da data da entrada em vigor desta Lei, através de Documento de Arrecadação Estadual - DAR, modelo 1.
+**§ 1º** O imposto apurado na fora deste artigo deverá ser integralmente recolhido, em moeda corrente, em até dez dias úteis, contados da data da entrada em vigor desta Lei, através de Documento de Arrecadação Estadual - DAR, modelo 1.
 
 **§ 2°** O benefício fiscal previsto neste artigo:
 

@@ -31,13 +31,13 @@ III - Construir um fundo especial destinado à construção da "Casa do Médico"
 
 **Art. 2º** - Para atender ao previsto no artigo anterior, fica instituida uma taxa de "Assistência aos Médicos", cobrada em sêlo adesivo no valor de 0$ 2,00 (dois cruzeiros), que deverá ser colocado, obrigatòriamente, nos atestados de saúde , passados no Estado.
 
-**§ 10** - Para o efeito da presente Lei, fíca de finido como "Atestado de saude" todo atestado ou certificado sô bre matéria médica, assinado por médico, excluindo-se os atesta
+**§ 1º** - Para o efeito da presente Lei, fíca de finido como "Atestado de saude" todo atestado ou certificado sô bre matéria médica, assinado por médico, excluindo-se os atesta
 
 Publicada no DIÁRIO OFICIAL desta data. GABINETE CIVIL, 6 de abr11 de 1954
 
 dos de óbito.
 
-**§ 29** - Estão isentos do pagamento da taxa:
+**§ 2º** - Estão isentos do pagamento da taxa:
 
 a) - os atestados de saúde para fins milita res;
 
@@ -55,15 +55,15 @@ Art. 4e - As distribuições, vendas, revalidações, multas, fiscalização ger
 
 **Parágrafo único** - Sem prejuizo do disposto nes te artigo incumbe também a fiscalização da taxa na parte que lhes fôr atinente, aos chefes e demais funcionários das Repartições Esteduais, às autoridades policiais e judiciárias e aos só cios da Associação Médica Paraibana, sem que, porém, percebam qualquer percentagem por éste ato.
 
-**Art. 59** - Os selos serão vendidos nas reparti ções arrecadadoras pela forma adotada para os demais selos esta duais, cabendo aos funcionários das coletorias as percentagens a que têm direito.
+**Art. 5º** - Os selos serão vendidos nas reparti ções arrecadadoras pela forma adotada para os demais selos esta duais, cabendo aos funcionários das coletorias as percentagens a que têm direito.
 
-**Art. 60** - É facultativo o pagamento por verba, quando por qualquer motivo não houver selos em estoque na repar tição competente.
+**Art. 6º** - É facultativo o pagamento por verba, quando por qualquer motivo não houver selos em estoque na repar tição competente.
 
 - 3 -
 
-**Art. 70** - É expressamente pro1bido as Reparti ções Públicas encaminharem ou juntarem a processados atesta dos sujeitos ao pagamento da taxa, sem que estejam devidamente sela dos •
+**Art. 7º** - É expressamente pro1bido as Reparti ções Públicas encaminharem ou juntarem a processados atesta dos sujeitos ao pagamento da taxa, sem que estejam devidamente sela dos •
 
-**Art. 82** - O Estado delegará a execução do Ser viço de Assistência Social aos Médicos à Associação Médica Pa - raibana.
+**Art. 8º** - O Estado delegará a execução do Ser viço de Assistência Social aos Médicos à Associação Médica Pa - raibana.
 
 **Art. 9º** - Da renda da taxa instituida na pre\* sente Le1 será reduzida a percentagem de vinte por cento (20%), que reverterá a renda ordinária, destinando-se a melhoramentos fiscais e contáveis da Secretaria das Finanças.
 

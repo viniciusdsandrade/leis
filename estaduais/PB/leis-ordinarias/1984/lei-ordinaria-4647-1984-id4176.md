@@ -39,12 +39,12 @@ Parágrafo Único - No caso de inativos, de reformados e de pensionistas, a grat
 
 Lei n° 4.585, de 14 de março de 1984, e somente será afetada pelo desconto de contribuição previdenciária devida ao Instituto de Pre vidência do Estado da Paraíba-IPEP, além daqueles previstos na Legislação federal.
 
-**Art. 59** - O Chefe do Poder Executivo definirá o detalhamento da concessão e regulamentará a forma e condições de pagamento do beneficio de que trata esta Lei, podendo antecipar me tade do pagamento para o mês de junho do ano correspondente, caso em que adotará, como base-de-cálculo, o valor vigente no referido mês.
+**Art. 5º** - O Chefe do Poder Executivo definirá o detalhamento da concessão e regulamentará a forma e condições de pagamento do beneficio de que trata esta Lei, podendo antecipar me tade do pagamento para o mês de junho do ano correspondente, caso em que adotará, como base-de-cálculo, o valor vigente no referido mês.
 
-**Art. 60** - A diferença a que se refere o artigo 58 da Lei n° 4.585, de 14 de março de 1984, perde definitivamen te o caráter da irreajustabilidade e, para os efeitos do artigo 19 desta Lei, adiciona-se ao padrão de vencimento de cada um dos bene ficiários.
+**Art. 6º** - A diferença a que se refere o artigo 58 da Lei n° 4.585, de 14 de março de 1984, perde definitivamen te o caráter da irreajustabilidade e, para os efeitos do artigo 19 desta Lei, adiciona-se ao padrão de vencimento de cada um dos bene ficiários.
 
-**Art. 79** - Fica o Poder Executivo autorizado a proceder, no corrente exercício financeiro, com vigência ate o final do Exercício de 1985, a abertura de crédito especial de valor não superior a Cr$ 21.000.000.000 (vinte e hum bilhões de cruzei - ros), destinados a cobrir despesas decorrentes desta Lei.
+**Art. 7º** - Fica o Poder Executivo autorizado a proceder, no corrente exercício financeiro, com vigência ate o final do Exercício de 1985, a abertura de crédito especial de valor não superior a Cr$ 21.000.000.000 (vinte e hum bilhões de cruzei - ros), destinados a cobrir despesas decorrentes desta Lei.
 
-**Art. 89** - Esta Lei entra em vigor na data da sua publicação, revogadas as disposições em contrário.
+**Art. 8º** - Esta Lei entra em vigor na data da sua publicação, revogadas as disposições em contrário.
 
 PALÁCIO DO GOVERNO DO ESTADO DA PARAIBA, em João Pessoa, 29 de novembro de 1984; 969 da Proclamação da República. WILSON LEITE BRAG GOVERNADOR Pedro Adelson Guedes dos Santos Secretário das Finanças Carlos Alberto Pinto Mangueira Secretário da Administração

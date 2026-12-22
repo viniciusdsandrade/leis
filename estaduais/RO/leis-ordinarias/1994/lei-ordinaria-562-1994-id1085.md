@@ -27,13 +27,13 @@ O GOVERNADOR DO ESTADO DE RONDÔNIA, fa ço saber que a Assembléia Legislativa 
 
 Art. 1º - Fica o Poder Executivo Es\_ tadual autorizado a abrir, no orçamento anual de 1994, crédito adi cional suplementar equivalente a 30.000.000 URV (trinta milhões rffc \*\*" • de Unidades Reais de Valor).
 
-**§ 19** - Os recursos de que trata o ca
+**§ 1º** - Os recursos de que trata o ca
 
 put" deste artigo serão alocados na seguinte programação: 2502.07.40.020.1.239 - Programa de
 
 Ações de Desenvolvimento Regional.
 
-**§ 25** - Fica a Secretaria de Estado do Planejamento e Coordenação Geral autorizada a instituir na progra mação referida no parágrafo anterior os elementos de despesa, bem como quaisquer outras medidas necessárias â implementação do Pro jeto, vinculando o F.P.E. como garantia do empréstimo.
+**§ 2º** - Fica a Secretaria de Estado do Planejamento e Coordenação Geral autorizada a instituir na progra mação referida no parágrafo anterior os elementos de despesa, bem como quaisquer outras medidas necessárias â implementação do Pro jeto, vinculando o F.P.E. como garantia do empréstimo.
 
 Art. 2º - Fica, também, o Poder Execu tivo Estadual autorizado a contratar financiamento junto à inicia tiva privada, até o montante referido no artigo 1Q desta Lei, des ^^tinado, exclusivamente, à aplicação no setor energético estadual , conforme anexo I.
 

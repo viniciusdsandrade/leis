@@ -45,15 +45,15 @@ O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e
 
 Fls. 02 de reajustamentos automáticos no mês de maio de cada ano, a partir 1987.
 
-**§ 19** - Nos termos do Decreto-Lei n° 2.284/86 , o reajustamento geral para os servidores do Poder Legislativo na da inte ta-base fixada neste artigo obedecerá à variação acumulada gral, se positivo, do Índice de Preços ao Consumidor (IPC) estabele cido pelo Governo Federal ou outro que lhe venha a substituir, des de que resulte igual ou inferior ao índice de variação da corrente do Estado no periodo a que se referir.
+**§ 1º** - Nos termos do Decreto-Lei n° 2.284/86 , o reajustamento geral para os servidores do Poder Legislativo na da inte ta-base fixada neste artigo obedecerá à variação acumulada gral, se positivo, do Índice de Preços ao Consumidor (IPC) estabele cido pelo Governo Federal ou outro que lhe venha a substituir, des de que resulte igual ou inferior ao índice de variação da corrente do Estado no periodo a que se referir.
 
-**§ 29** - Fica extinta a semestralidade adotada pelo artigo 19, da Lei n° 4.590/84.
+**§ 2º** - Fica extinta a semestralidade adotada pelo artigo 19, da Lei n° 4.590/84.
 
 **Art. 59** - Extraordinariamente, e a partir de 18 de maio de 1986, os vencimentos, salários, proventos e ww outras formas básicas de retribuição serão reajustadas automaticamente pe la variação acumulada do I.P.C., toda vez que tal acumulação atin gir ou ultrapassar 20% (vinte por cento) observado o disposto no ar tigo 49.
 
-**§ 19** - O reajustamento extraordinário e automá tico instituído neste artigo será considerado como antecipação sala rial e incorporado à retribuição aos servidores nos raajustamentos futuros, concedidos na data-base do artigo 49.
+**§ 1º** - O reajustamento extraordinário e automá tico instituído neste artigo será considerado como antecipação sala rial e incorporado à retribuição aos servidores nos raajustamentos futuros, concedidos na data-base do artigo 49.
 
-**§ 29** - Para efeito de implantação do reajusta mento tratado neste artigo, o Poder Legislativo tomará por base as tabelas explicativas referentes aos índices de reajustamento que se rão baixados por Decreto do Poder Executivo.
+**§ 2º** - Para efeito de implantação do reajusta mento tratado neste artigo, o Poder Legislativo tomará por base as tabelas explicativas referentes aos índices de reajustamento que se rão baixados por Decreto do Poder Executivo.
 
 **Art. 69** - É assegurado aos atuais servidores que exercem cargo em substituição, no Quadro de Pessoal da Secreta ria da Assembléia, o direito de permanência no mesmo cargo, bem co mo aos servidores postos à disposição de outros órgãos públicos pa ra o exercício de cargos de Chefia, direção e assessoramento equiva lentes a cargos comissionados e funções do Serviço Civil da Adminis tração Direta do Poder Executivo, o direito à contagem do respecti vo tempo de serviço para efeito de adição e gozo das vantagens do artigo 154, da Lei Complementar n° 39, de 26 de dezembro de 1985.
 

@@ -41,19 +41,19 @@ VO D. OFICIAL A DATA En 221
 
 **Art. 5º** - As dotações destinadas a obras públicas, como tam bém, a aquisição de imóveis e a serviços em regime de programação especial que impliquem na execução de obras, serão movimentadas pela SUPLAN, de acordo com os critérios adotados pelo Chefe do Poder Executivo.
 
-**Art. 69** - Para a execução deste Orçamento, fica o Poder Exe cutivo autorizado a contratar, mediante as garantias que ajustar, operações de crédito por antecipação de receita, até o limite previsto no art. 46 da Consti tuição Estadual.
+**Art. 6º** - Para a execução deste Orçamento, fica o Poder Exe cutivo autorizado a contratar, mediante as garantias que ajustar, operações de crédito por antecipação de receita, até o limite previsto no art. 46 da Consti tuição Estadual.
 
-**Art. 70** - O Poder Executivo é autorizado a abrir créditos su plementares até o limite 20% da Despesa fixada nesta Lei, utilizando como recur sos os definidos nos artigos 43, da Lei Federal nº 4.320, de 17 de março de 1964, e 108, da Lei Estadual n° 3.654, de 10 de fevereiro de 1971.
+**Art. 7º** - O Poder Executivo é autorizado a abrir créditos su plementares até o limite 20% da Despesa fixada nesta Lei, utilizando como recur sos os definidos nos artigos 43, da Lei Federal nº 4.320, de 17 de março de 1964, e 108, da Lei Estadual n° 3.654, de 10 de fevereiro de 1971.
 
-**§ 10** - Não se incluem nos limites deste artigo os creditos suplementares abertos com a cobertura de recursos colocados à disposição do Es tado pela Uniao ou outras entidades, nacionais ou estrangeiras, com destinação
+**§ 1º** - Não se incluem nos limites deste artigo os creditos suplementares abertos com a cobertura de recursos colocados à disposição do Es tado pela Uniao ou outras entidades, nacionais ou estrangeiras, com destinação
 
 5. específica e que não tenham sido previstos no Orçamento, observados os limites dos referidos recursos.
 
-**§ 20** - Serão suplementados, pelo valor do excesso de arreca dação sobre a previsão orçamentária, os créditos orçamentarios que correspondem a aplicação do produto das receitas vinculadas.
+**§ 2º** - Serão suplementados, pelo valor do excesso de arreca dação sobre a previsão orçamentária, os créditos orçamentarios que correspondem a aplicação do produto das receitas vinculadas.
 
-**Art. 89** - O Poder Executivo, no interesse da Administração , podera designar órgãos centrais para movimentar dotações atribuídas às Unidades Orçamentárias, nos termos do Artigo nº 74, da Lei Estadual nº 3.654, de 10 de fe vereiro de 1971.
+**Art. 8º** - O Poder Executivo, no interesse da Administração , podera designar órgãos centrais para movimentar dotações atribuídas às Unidades Orçamentárias, nos termos do Artigo nº 74, da Lei Estadual nº 3.654, de 10 de fe vereiro de 1971.
 
-**Art. 99** - As despesas a conta de recursos de Outras Fontes, de Entidades da Administração Indireta e de Fundações instituídas pelo Poder Pú blico serão discriminadas em seus orçamentos próprios, aprovados em conformida de com a legislação vigente, os quais deverão apresentar a mesma forma do Orça mento Geral do Estado.
+**Art. 9º** - As despesas a conta de recursos de Outras Fontes, de Entidades da Administração Indireta e de Fundações instituídas pelo Poder Pú blico serão discriminadas em seus orçamentos próprios, aprovados em conformida de com a legislação vigente, os quais deverão apresentar a mesma forma do Orça mento Geral do Estado.
 
 **Art. 10** - A Reserva de Contingência será utilizada para re forçar, preferencialmente, dotações relativas a encargos com pessoal.
 

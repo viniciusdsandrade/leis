@@ -31,7 +31,7 @@ NO D. OFICIAL PUBLICADO DESTA DATA En 23/
 
 - 2 - ta lei, observado o disposto neste artigo.
 
-**§ 12** - A remuneração dos Professores do antigo Ensino primário será paga com base em uma carga de trabalho de 20 (vinte) horas-aulas semanais e de acordo com os valores e a qualificação profissional constantes da Tabela 1.
+**§ 1º** - A remuneração dos Professores do antigo Ensino primário será paga com base em uma carga de trabalho de 20 (vinte) horas-aulas semanais e de acordo com os valores e a qualificação profissional constantes da Tabela 1.
 
 **§ 2º** - Aos professores com exercício em unidades de ensino, onde estiverem sendo implantadas as quatro séries i niciais do ensino de 1º grau, será paga uma remuneração mensal, à razão de Cr$ 2,76 (dois cruzeiros e setenta e seis centavos) hora-aula, até o limite de 30 (trinta) horas semanais, aí incluí - das as horas dedicadas às reuniões departamentais, atividades de recuperação e outras exigidas pela implantação do regime da lei Fe deral nº 5.692, de 11 de agosto de 1971.
 

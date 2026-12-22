@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Emenda Constitucional nº 27, de 11 de outubro de 2002
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 ----\_-.-~--: 'I;' DEP.HAIWLDO/CHICO PARA1BA DC ll~O ,", l~ W 't«!Z
 
 ESTADO DE RONDÔNIA ASSEMBLÉIA LEGISLATIVA
@@ -29,9 +31,9 @@ A MESA DIRETORA DA ASSEMBLEIA LEGISLATIVA DO ESTADO DE RONDONIA, nos termos do �
 
 "Art, 136 .
 
-**§ 10** Não será permitido incluir na Lei Orçamentária anual, dispositivo que autoriza o Poder Executivo a abrir créditos adicionais.
+**§ 1º** Não será permitido incluir na Lei Orçamentária anual, dispositivo que autoriza o Poder Executivo a abrir créditos adicionais.
 
-**§ 20** O projeto de lei solicitando a abertura de crédito adicional deverá especificar o montante em moeda corrente, a origem e a destinação dos recursos do crédito a ser autorizado".
+**§ 2º** O projeto de lei solicitando a abertura de crédito adicional deverá especificar o montante em moeda corrente, a origem e a destinação dos recursos do crédito a ser autorizado".
 
 ta da sua Promulgação.
 

@@ -23,7 +23,7 @@ O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e
 
 **Art. 1º** - Fica concedido a todos os servidores esta - duais da Administração Direta e da Direta Descentralizada do Poder Exe - cutivo e aos Poderes Legislativo e Judiciário, nos meses de novembro e dezembro do ano em curso, um abono provisório correspondente a 30% (trin ta por cento) do vencimento de cada beneficiário.
 
-**§ 19** - A base-de-cálculo do abono de que trata este artigo será:
+**§ 1º** - A base-de-cálculo do abono de que trata este artigo será:
 
 I - o vencimento padrão, no caso de funcionário ati - vo ;
 
@@ -33,7 +33,7 @@ III - o provento básico, no caso de aposentado;
 
 IV - o triplo do soldo, no caso de militar ativo e ina tivo.
 
-**§ 29** - A base de cálculo estabelecida no parágrafo an terior não será acrescida de nenhum elemento, qualquer que seja o pretex to que o vincule ao significado de vencimento, salário, provento ou soldo .
+**§ 2º** - A base de cálculo estabelecida no parágrafo an terior não será acrescida de nenhum elemento, qualquer que seja o pretex to que o vincule ao significado de vencimento, salário, provento ou soldo .
 
 **Art. 2º** - Após procedidos os cálculos do abono concedido por esta Lei, proceder-se-á à complementação prevista nos parágra - fos primeiro e segundo do artigo 19 da Lei n° 4.698, de 17 de maio de 1985.
 

@@ -25,7 +25,7 @@ O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e
 
 **§ 1°** - A área a ser doada, que se destinará, exclusivamente, à construção de uma praça de esportes, reverterá, automaticamente, ao pa trimônio do Estado, se, no prazo de dois (2) anos, não fôr iniciada a constru - ção a que se destina, sem que assista à entidade beneficiada qualquer direito a indenização ou reclamação.
 
-**§ 29** - O projeto de construção da praça de esportes de que trata o parágrafo anteríor deverá ser, prèviamente, submetido ao exame e a - provação das Secretarias de Educação e Cultura (SEC) e Viação e Obras Públi - cas (SVOP).
+**§ 2º** - O projeto de construção da praça de esportes de que trata o parágrafo anteríor deverá ser, prèviamente, submetido ao exame e a - provação das Secretarias de Educação e Cultura (SEC) e Viação e Obras Públi - cas (SVOP).
 
 PUBLICADO NO D. OFICIAL DESTA DATA Em 291 4 \_/ 1>64
 

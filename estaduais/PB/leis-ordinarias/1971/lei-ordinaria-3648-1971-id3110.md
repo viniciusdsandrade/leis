@@ -115,7 +115,7 @@ III - representar a Fazenda do Estado nos process o s de arrolamentos, inventár
 
 IV - emitir pareceres e responder consultas sôbre matérias jurídica de interêsse da Fazenda do Estado, por solicita ção dos órgãos da Secretaria das Finanças.
 
-**§ 12** - A representação da Fazenda do Estado, referida no inciso III, será exercida pelos Promotores de Justiça nas comarcas onde não tiverem séde os Procuradores da Fazenda.
+**§ 1º** - A representação da Fazenda do Estado, referida no inciso III, será exercida pelos Promotores de Justiça nas comarcas onde não tiverem séde os Procuradores da Fazenda.
 
 § 2ª - Sem prejuizo do disposto no parágrafo anterior, os Procuradores da Fazenda poderão intervir nos feitos de que trata o inciso III dêste artigo, quando autorizados expressamente pelo Procurador Chefe da Fazenda, para preservar interê a se
 
@@ -127,7 +127,7 @@ IV - emitir pareceres e responder consultas sôbre matérias jurídica de inter�
 
 **Art. 11** - Os Procuradores da Fazenda exercerão suas atribuições, preferencialmente, nas regiões fiscais indicadas nesta lei, podendo, entretanto, o Procurador Chefe determinar a qualquer dos procuradores o acompanhamento de feitos específicos noutras regiões.
 
-**§ 18** - Os Procuradores da Pazenda lotados em Cam pina Grande e João Pessoa atuarão nos feitos de suas respectivas regiões fiscais de acôrdo com a distribuição dirigida pelo Procurador Chefe, na forma regulamentar.
+**§ 1º** - Os Procuradores da Pazenda lotados em Cam pina Grande e João Pessoa atuarão nos feitos de suas respectivas regiões fiscais de acôrdo com a distribuição dirigida pelo Procurador Chefe, na forma regulamentar.
 
 **§ 2º** - A distribuição a/que se refere êste artigo não exonera o Procurador da obrigação de agir, tempestivamente, para preservar os interêsses da Fazenda do Estado.
 

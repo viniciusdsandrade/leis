@@ -63,9 +63,9 @@ escolhidos para representar cada uma das seguin tes áreas do conhecimento: Enge
 
 a) o Diretor de Administração e Finanças.
 
-**§ 19** - O Presidente da Assessoria Técnico-Científico será o Diretor Executivo da FAPESQ.
+**§ 1º** - O Presidente da Assessoria Técnico-Científico será o Diretor Executivo da FAPESQ.
 
-**§ 29** - Os representantes da comunidade técnico-científica serão escolhidos pelo Conselho Estadual de Ciência e Tecnologia, segundo critérios estabelecidos nos Estatutos da FAPESO.
+**§ 2º** - Os representantes da comunidade técnico-científica serão escolhidos pelo Conselho Estadual de Ciência e Tecnologia, segundo critérios estabelecidos nos Estatutos da FAPESO.
 
 **Art. 9º** - O Conselho Fiscal será composto por 3 (três) membros efetivos e igual número de suplentes, escolhidos e nomeados pelo Governador do Estado.
 

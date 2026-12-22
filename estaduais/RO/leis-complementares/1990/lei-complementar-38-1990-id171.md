@@ -45,7 +45,7 @@ IV - remuneração mensal, a soma das importân cias recebidas em espécie, a qu
 
 **§ 1º** - Aos servidores que, na data de vigên cia desta Lei Complementar percebam retribuição supe rior ao limite fixado, fica assegurada a percepção da diferença, como vantagem pessoal, expressa em valor fixo, nominalmente identificável a ser absorvida pelos aumentos e reajustes, inclusive automáticos, superve nientes a esta Lei Complementar.
 
-**§ 29** - Nas hipóteses de acumulação constitu cionalmente admitida, o limite estabelecido neste arti go será observado em relação a cada cargo, emprego função.
+**§ 2º** - Nas hipóteses de acumulação constitu cionalmente admitida, o limite estabelecido neste arti go será observado em relação a cada cargo, emprego função.
 
 **§ 3º** - VETADO.
 

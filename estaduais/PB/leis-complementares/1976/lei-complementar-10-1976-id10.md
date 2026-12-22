@@ -29,12 +29,12 @@ I - 1) Fixar, no último ano de cada legislatu- subsídios dos Prefeitos e ra, p
 
 - 2 - De 30.001 60.000 até a 50% 60.001 De 120.000 até a 65% 120.001 De 200.000 até a 80% De mais de 200.000 a 90%
 
-**§ 19** - A representação de que trata este artigo correspondera a 30% (trinta por cento) do vencimento ão Prefeito.
+**§ 1º** - A representação de que trata este artigo correspondera a 30% (trinta por cento) do vencimento ão Prefeito.
 
-**§ 29** - Ao Vice-Prefeito serão fixados subsídios nunca superiores a 50% (cinquenta por cento) dos fixados ao Prefeito.
+**§ 2º** - Ao Vice-Prefeito serão fixados subsídios nunca superiores a 50% (cinquenta por cento) dos fixados ao Prefeito.
 
-**§ 39** - O substituto do Prefeito, quando em exercício, receberá subsídios iguais aos daquele, vedada a per cepção de qualquer outra retribuíção paga pelos cofres municipais-
+**§ 3º** - O substituto do Prefeito, quando em exercício, receberá subsídios iguais aos daquele, vedada a per cepção de qualquer outra retribuíção paga pelos cofres municipais-
 
-**§ 49** - Os dados de população para efeito do disposto neste artigo são os correspondentes à data base do úl timo censo, acrescidos do percentual anual de crescimento, cal culado em índice fixado pelo IBGE."
+**§ 4º** - Os dados de população para efeito do disposto neste artigo são os correspondentes à data base do úl timo censo, acrescidos do percentual anual de crescimento, cal culado em índice fixado pelo IBGE."
 
 **Art. 28** - Esta Lei Complementar entrarã vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Governo do Estado da Paraíba, em João Pessoa, 21 de outubro de 1976; 889 da Proclamação da República. →- Shan do

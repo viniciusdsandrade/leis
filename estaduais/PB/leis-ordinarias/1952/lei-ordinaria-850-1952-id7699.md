@@ -91,13 +91,13 @@ j) - regimento interno.
 
 **Art. 81** - Os estabelecimentos municipais, ou particulares, que pretendam instalar curso de ensino normal do primeiro, ou segundo ciclo, nos termos do mesmo Regulamento, deverão requerê-lo ao Chefe do Executivo Estadual, até o dia 30 de Junho de cada ano.
 
-**§ 10** - Em vista das exigências contidas nas alíneas & b e I, do artigo precedente, deverá constar dos requerimentos de equi paraçao, declaraçao de patrimônio nunca inferior a Gr$ 100.000,00 (cem mil cruzeiros) para os estabelecimentos de ensino do primeiro cíclo , e de Cr$ 200.000,00 (duzentos mil cruzeiros), para os do segundo cíclo.
+**§ 1º** - Em vista das exigências contidas nas alíneas & b e I, do artigo precedente, deverá constar dos requerimentos de equi paraçao, declaraçao de patrimônio nunca inferior a Gr$ 100.000,00 (cem mil cruzeiros) para os estabelecimentos de ensino do primeiro cíclo , e de Cr$ 200.000,00 (duzentos mil cruzeiros), para os do segundo cíclo.
 
 **§ 2º** - Para apreciaçao das exigências estabelecidas ma alínea e, do mesmo artigo, deverá ser anexada aos requerimentos uma relação especificada dos títulos de cada professor.
 
 **Art. 92** - O Diretor do Departamento de Educação, atra vés da Superintendência do Ensino Normal, designará uma comissao espe cial de três membros pertencentes ao magistério normal e secundário , para emitir parecer nos processos relativos a pedido de equiparaçao.
 
-**§ 19** - 0 parecer a que se refere êste artigo, será elaborado, depois que a comissão examinar o processado do estabeleci - mento de ensino que pleitear equiparaçao e realizar tódas as diligências julgadas necessárias, a fim de verificar se o mesmo estabelecimen to se acha em condições de satisfazer as exigências da legislaçao vigente.
+**§ 1º** - 0 parecer a que se refere êste artigo, será elaborado, depois que a comissão examinar o processado do estabeleci - mento de ensino que pleitear equiparaçao e realizar tódas as diligências julgadas necessárias, a fim de verificar se o mesmo estabelecimen to se acha em condições de satisfazer as exigências da legislaçao vigente.
 
 **§ 2º** - A Comissao de que trata o presente artigo terá direito a uma gratificaçao especial, antecinadamente arbitrada pelo Diretor do Departamento de Educação, cabendo o ônus respectivo ao estabelecimento de ersino interessado no assunto.
 
@@ -277,19 +277,19 @@ TOTAL 12 "
 
 **Art. 20º** - Os cursos de especializaçao do ersino normal serao ministrados em um ano e somente poderao funcionar no Instituto de Educaçao.
 
-**§ 18** - Os cursos de especializaçao serão organizado s e instalados por iniciativa da Diretoria do Instituto de Educação , dependendo, porém, o seu funcionamento de autorizaçao expressa do Departamento de Educaçao.
+**§ 1º** - Os cursos de especializaçao serão organizado s e instalados por iniciativa da Diretoria do Instituto de Educação , dependendo, porém, o seu funcionamento de autorizaçao expressa do Departamento de Educaçao.
 
-**§ 20** - Nenhum curso de especializaçao poderá ser ins-
+**§ 2º** - Nenhum curso de especializaçao poderá ser ins-
 
 - 12 - - 198 - talado com matricula inferior a quinze (15) alunos, nen devera ser ultrapassado o limite de quarenta (40), para cada turma.
 
 **Art. 212** - As aulas dos cursos de especializaçao , sempre em caráter extraordinário, seráo ministradas, preferentemen te, pelos professores catedráticos e docentes do Instituto de Educação, e, na falta dêstes, pelos das Faculdades de Filosofia e do Colégio Estadual da Paraíba, levando-se, porém, em conta a afinida de ou a identidade de matérias.
 
-**§ 18** - Para a regência das disciplinas que não forem assim providas, poderão ser contratados professores especializados pertencentes ao corpo docente dos estabelecimentos de ensino men - cionados no presente artigo, ou estranhos aos mesmos estabelecimen tos.
+**§ 1º** - Para a regência das disciplinas que não forem assim providas, poderão ser contratados professores especializados pertencentes ao corpo docente dos estabelecimentos de ensino men - cionados no presente artigo, ou estranhos aos mesmos estabelecimen tos.
 
 § 2e - A designação, ou contrato, dos professores pa ra os cursos que forem instalados na forma acima prescrita, será feita por ato do Chefe do Executivo Estadual, mediante indicaçao do Diretor do Instituto de Educação, devidamente encaminhada pelo Departamento de Educação.
 
-**§ 32** - Aos profescores designados, ou contratados, pa ra os cursos de especialização será atribuida uma gratificação, se gundo o critério de aula ministrada.
+**§ 3º** - Aos profescores designados, ou contratados, pa ra os cursos de especialização será atribuida uma gratificação, se gundo o critério de aula ministrada.
 
 **Art. 22º** - Aos professores das diferentes discipli - nas dos cursos de especializaçao compete elaborar os respectivospo gramas de ensino, os quais deverao ser submetidos a aprovação do Departamento de Educação, através da Superintendência do EnsinoNor mal do Estado.
 
@@ -393,9 +393,9 @@ e) - as aulas de desenho, artes aplicadas, música e canto orfeônico e educaç�
 
 **Art. 389** - Os programas de ensino das diversas dia ciplinas constantes do curso de formação de professores primários, do Instituto de Educação, serão elaborados pelos respectivos pro - fessores e depois de apreciados pelo Conselno Técnico, na forma es tabelecida pelo Regimento Interno daquele Instituto, submetidos à aprovação do Departamento de Educação.
 
-**§ 18** - Os programas postos em vigor serão triena] mente revistos pelos resnectivos professores, que, entretanto, somente poderão alterá-los, ou substituí-los, mediante estrita obser vancia dos dispositivos fixados neste artigo.
+**§ 1º** - Os programas postos em vigor serão triena] mente revistos pelos resnectivos professores, que, entretanto, somente poderão alterá-los, ou substituí-los, mediante estrita obser vancia dos dispositivos fixados neste artigo.
 
-**§ 28** - Os programas vigentes no curso de formação de professores do Instituto de Educação, deverão ser rigorosamente observados nos demais estabelecimentos que mantenham curso de se - gundo ciclo de ensino normal.
+**§ 2º** - Os programas vigentes no curso de formação de professores do Instituto de Educação, deverão ser rigorosamente observados nos demais estabelecimentos que mantenham curso de se - gundo ciclo de ensino normal.
 
 **Art. 398** - Serão oportunamente expedidos pelo Departamento de Educação, através da Superintendência do Ensino Normal, os programas de ensino das diversas disciplinas dos cursos - normais regionais.
 
@@ -541,7 +541,7 @@ III - análise gramatical do trecho sorteado, compre endendo os diferentes ponto
 
 **Art. 688** - Não será permitida adaptação ao curso normal de segundo ciclo, para efeito de matrícula na segunda terceira série respectivas, de alunos dos cursos científico, ou clássico.
 
-**§ 19** - Ficarão dispensados da exigência do exame de admissão os candidatos à matrícula na primeira série daquele cur 3o, aprovados com média global igual ou superior a sete (7) na pri meira, ou na segunda série, dos cursos científico, ou clássico.
+**§ 1º** - Ficarão dispensados da exigência do exame de admissão os candidatos à matrícula na primeira série daquele cur 3o, aprovados com média global igual ou superior a sete (7) na pri meira, ou na segunda série, dos cursos científico, ou clássico.
 
 **§ 2º** - Os portadores de certificados de conclusao de qualquer dêstes cois cursos poderão ser matriculados na segun da série do curso de formação de professores, mediante prestação de exame de adaptação das disciplinas da primeira série do aludido cur so, não estudades no segundo ciclo do ensino secundário.
 
@@ -573,7 +573,7 @@ III - análise gramatical do trecho sorteado, compre endendo os diferentes ponto
 
 - 26 - - 212 -
 
-**§ 19** - Sobre os assuntos do ponto sorteado deverao ger formuladas, no mínimo, três questões, relativas às diferen t e s partes do ponto.
+**§ 1º** - Sobre os assuntos do ponto sorteado deverao ger formuladas, no mínimo, três questões, relativas às diferen t e s partes do ponto.
 
 § 2ª - As provas escritas somente serao assinadas em talão anexo, de modo a permitir posterior identificação, pormeio de números, observado o disposto no parágrafo único do artigo 57.
 
@@ -583,7 +583,7 @@ III - análise gramatical do trecho sorteado, compre endendo os diferentes ponto
 
 **§ 1º** - O primeiro examinador será o professor de a deira; o segundo, o professor de mesma matéria, ou de matéria corre lata.
 
-**§ 29** - Serao nulas as provas realizadas perante - bancas ircompletas.
+**§ 2º** - Serao nulas as provas realizadas perante - bancas ircompletas.
 
 **Art. 78º** - Nas provas orais, a nota firal será a média aritmética das notas conferidas pelos três membros da comis - , sao examinadora.
 
@@ -609,9 +609,9 @@ a) - doença impeditiva do trabalho escolar, com - provada pelo Serviço de Higi
 
 b) - luto em consequência de falecimento de pes - soa de sua família, ocorrido no decurso das provas ou exames.
 
-**§ 18** - 4 segunda chamada deverá ser requerida pelo aluno, ou seu representante legal, ao Diretor do estabelecimento, até o terceiro dia útil após a verificação da falta.
+**§ 1º** - 4 segunda chamada deverá ser requerida pelo aluno, ou seu representante legal, ao Diretor do estabelecimento, até o terceiro dia útil após a verificação da falta.
 
-**§ 29** - Somente será permitida a segunda chamada p ra a prova parcial e os exames finaio de primeira época, até trinta dias depois da primeira, e para os exames de segunda época, até
+**§ 2º** - Somente será permitida a segunda chamada p ra a prova parcial e os exames finaio de primeira época, até trinta dias depois da primeira, e para os exames de segunda época, até
 
 - 28 - - 214 - o último dia útil de fevereiro.
 
@@ -775,7 +775,7 @@ Art. 112e - No caso de recorrer o aluno, ou candidato, a meios fraudulentos, na 
 
 Art. 118% - Todos os estabelecimentos de ensino nor - mal manterão escolas primárias anexas, que terão a função específic a de servir como campo de observação, demonstração e prática de ensin o aos professores e alunos dos referidos estabelecimentos.
 
-**§ 10** - Cada curso normal regional deverá manter, no mínimo, duas escolas primárias isoladas.
+**§ 1º** - Cada curso normal regional deverá manter, no mínimo, duas escolas primárias isoladas.
 
 **§ 2º** - Cada escola normal manterá um grupo escolar e um jardim da infância.
 

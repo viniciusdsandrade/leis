@@ -33,14 +33,14 @@ PUBLICADO NO D. OFICIAL DESTA DATA EmD9/10 / 1987 SECRETARIA DO GOVERNO
 
 Fls. 02
 
-**Art. 49** - É vedada a concessão do vale-transpor te aos servidores que percebam qualquer ajuda de custo relativa a transportes, salvo se a este renunciarem expressamente.
+**Art. 4º** - É vedada a concessão do vale-transpor te aos servidores que percebam qualquer ajuda de custo relativa a transportes, salvo se a este renunciarem expressamente.
 
-**Art. 50** - Os vales-transportes comercializados até a data de qualquer reajuste tarifário das pasagens de transpor tes coletivos terão validade pelo prazo de 30 (trinta) dias após o respectivo reajuste.
+**Art. 5º** - Os vales-transportes comercializados até a data de qualquer reajuste tarifário das pasagens de transpor tes coletivos terão validade pelo prazo de 30 (trinta) dias após o respectivo reajuste.
 
-**Art. 69** - O Poder Executivo regulamentará esta
+**Art. 6º** - O Poder Executivo regulamentará esta
 
 Lei no prazo de 30 (trinta) dias.
 
-**Art. 70** - Revogam-se as disposições em contrá rio.
+**Art. 7º** - Revogam-se as disposições em contrá rio.
 
-**Art. 89** - Esta Lei entra em vigor na data de sua publicação. PALACIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 07 de outubro de 1987; 999 da Proclamação da República. Sarino@ TARCÍSIO DE MIRANDA BURITY GOVERNADOR carolait! Luciano Mariz Maia Secretário do Governo Manoel Sales Sobrinho Secretario da Administração
+**Art. 8º** - Esta Lei entra em vigor na data de sua publicação. PALACIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 07 de outubro de 1987; 999 da Proclamação da República. Sarino@ TARCÍSIO DE MIRANDA BURITY GOVERNADOR carolait! Luciano Mariz Maia Secretário do Governo Manoel Sales Sobrinho Secretario da Administração

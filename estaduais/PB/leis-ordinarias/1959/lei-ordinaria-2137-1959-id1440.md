@@ -45,7 +45,7 @@ PEB! Fm 20
 
 **§ 2º** - Não se procederá ao ressarcimento às praças que desertarem ou forem expulsas, revertendo, nesse caso, o depósito, às re servas administrativas da Corporação.
 
-**§ 39** - O saldo não reclamado no prazo de dois (2) anos , será incorporado às reservas administrativas, após o adequado processo.
+**§ 3º** - O saldo não reclamado no prazo de dois (2) anos , será incorporado às reservas administrativas, após o adequado processo.
 
 **Art. 5º** - São fixadas em ($4.000,00 (quatro mil cruzciros) os funerais de oficial; em 0$3.000,00(trés mil cruzeiros) os funerais de Sub-Tenentes e Sargentos, e, em ($2.000,00(dois mil cruzeiros) os fane - rais de praças (cabos e soldados), inclusive reformados.
 

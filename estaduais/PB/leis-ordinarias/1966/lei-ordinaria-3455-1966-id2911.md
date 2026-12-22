@@ -107,11 +107,11 @@ c) manteren escrituração de suas receitas e despesas, en livros revestidos das
 
 **Art. 6º** - A base de cálculo do impôsto é, em geral, o valor venal dos bens ou direitos, no momento da transmissão ou da cessão, segundo a estimativa fiscal aceita pelo contribuinte.
 
-**§ 10** - Não havendo acôrdo entre a Fazenda e o contribu
+**§ 1º** - Não havendo acôrdo entre a Fazenda e o contribu
 
 - 5 - GOVÊRNO DA PARAÍBA inte, o valor será deterninado por avaliação contraditória, na forma regulanentar.
 
-**§ 29** - 0 valor estabelecido na forma déste artigo preva lece pelo prazo de 90 (noventa) dias, findo o qual sen o paganento do impôsto, far -ge-á nova avaliação.
+**§ 2º** - 0 valor estabelecido na forma déste artigo preva lece pelo prazo de 90 (noventa) dias, findo o qual sen o paganento do impôsto, far -ge-á nova avaliação.
 
 **Art. 7º** - Nos casos abaixo especificados, a base é:
 

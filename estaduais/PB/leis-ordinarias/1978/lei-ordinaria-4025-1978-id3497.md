@@ -25,29 +25,29 @@ O Governador do Estado da Paraíba Faço saber que, de acordo com o art. 31, § 
 
 **Art. 1º** - O Quadro de Oficiais de Administração(Q0A) e o Quadro de Oficiais Especialistas (QE), reestruturados pela presente Lei, serão constituídos de 29s Tenentes PM; 19s Tenentes PM e Capitães PM.
 
-**§ 10** - O acesso ao primeiro posto far-se- entre os SubTenentes PM (BM) e 19s Sargentos PM (BM) (Combatentes) para o QOA e entre os SubTenentes PM (BM) e 19s Sargentos Especialistas PM (BM) para o QOE, de conformidade com as normas estabelecidas na presente Lei.
+**§ 1º** - O acesso ao primeiro posto far-se- entre os SubTenentes PM (BM) e 19s Sargentos PM (BM) (Combatentes) para o QOA e entre os SubTenentes PM (BM) e 19s Sargentos Especialistas PM (BM) para o QOE, de conformidade com as normas estabelecidas na presente Lei.
 
-**§ 29** - As praças pertencentes às Qualificações Poli ciais-Militares Particulares que não possuam especialidades correlatas que as habilitem ao Q0E, concorrerão ao ingresso no QOA em condições de igualdade com os Combatentes.
+**§ 2º** - As praças pertencentes às Qualificações Poli ciais-Militares Particulares que não possuam especialidades correlatas que as habilitem ao Q0E, concorrerão ao ingresso no QOA em condições de igualdade com os Combatentes.
 
 **Art. 2º** - Os integrantes dos QOA e Q0E destinam-se, respectivamente, ao exercício de funções de caráter burocrático e especializado em todos os Órgãos da Corporação que, por sua natureza, não sejam privativas de outros Quadros, e que não possam ou não devam ser exercidas por civis habilitados.
 
-**Art. 39** - Os Oficiais do QOA e do Q0E só poderão exercer as funçoes especificas dos seus respectivos Quadros e constantes belo Comandante • dos Quadros de Organizaçao da Polícia Militar, elaborado,
+**Art. 3º** - Os Oficiais do QOA e do Q0E só poderão exercer as funçoes especificas dos seus respectivos Quadros e constantes belo Comandante • dos Quadros de Organizaçao da Polícia Militar, elaborado,
 
 2. -Geral da Corporação e aprovados pelo Governador do Estado, ouvido o Estado Maior do Exercito.
 
-**Art. 40** - Os Oficiais do Q0A e do QOE só con correrão às substituições nas funções privativas de seus respectivos Quadros, nos termos estabelecidos nos Quadros de Organização da Polícia Militar.
+**Art. 4º** - Os Oficiais do Q0A e do QOE só con correrão às substituições nas funções privativas de seus respectivos Quadros, nos termos estabelecidos nos Quadros de Organização da Polícia Militar.
 
 Parágrafo Único - Os Oficiais do QOA e QE somente poderão exercer cargos de Chefia quando os Oficiais subordinados forem todos desses Quadros.
 
-**Art. 59** - É vedado aos Oficiais do QOA e QOE a transferência de um para outro Quadro, ou desses para qualquer ou tro da Polícia Militar ou Corpo de Bombeiros.
+**Art. 5º** - É vedado aos Oficiais do QOA e QOE a transferência de um para outro Quadro, ou desses para qualquer ou tro da Polícia Militar ou Corpo de Bombeiros.
 
-**Art. 69** - É vedado, também, aos integrantes do QOA e do QOE, matrícula no Curso de Aperfeiçoamento de Oficiais, de acordo com o disposto no art. 14, do Decreto Federal n° 66.862, de 08 de julho de 1970 (R-200). da
+**Art. 6º** - É vedado, também, aos integrantes do QOA e do QOE, matrícula no Curso de Aperfeiçoamento de Oficiais, de acordo com o disposto no art. 14, do Decreto Federal n° 66.862, de 08 de julho de 1970 (R-200). da
 
-**Art. 79** - De acordo com as necessidades Polícia Militar, poderá o Comandante-Geral providenciar a matrícula de Oficiais do Q0A e do Q0E em cursos de especialização, de grau re ferente às suas atividades profissionais.
+**Art. 7º** - De acordo com as necessidades Polícia Militar, poderá o Comandante-Geral providenciar a matrícula de Oficiais do Q0A e do Q0E em cursos de especialização, de grau re ferente às suas atividades profissionais.
 
-**Art. 89** - O Poder Executivo Estadual, median te proposta do Comandante-Geral da Polícia Militar e ouvido o Estado-Maior do Exército, discriminará as especialidades que constituirão o QOE e as funções inerentes ao mesmo, e ao QOA, bem como as Qualificações Policiais Militares das Praças Especialístas PM (BM), que concorrerão ao acesso às diversas especialidades constituintes do QUE.
+**Art. 8º** - O Poder Executivo Estadual, median te proposta do Comandante-Geral da Polícia Militar e ouvido o Estado-Maior do Exército, discriminará as especialidades que constituirão o QOE e as funções inerentes ao mesmo, e ao QOA, bem como as Qualificações Policiais Militares das Praças Especialístas PM (BM), que concorrerão ao acesso às diversas especialidades constituintes do QUE.
 
-**Art. 99** - Ressalvadas as restrições expressas na presente Lei, os Oficiais do Q0A e do QOE têm, os mesmos deveres, direitos, regalias, prerrogativas, vencimentos e vantagens dos Oficiais da Polícia Militar, de igual posto.
+**Art. 9º** - Ressalvadas as restrições expressas na presente Lei, os Oficiais do Q0A e do QOE têm, os mesmos deveres, direitos, regalias, prerrogativas, vencimentos e vantagens dos Oficiais da Polícia Militar, de igual posto.
 
 #### CAPÍTULO II DA SELEÇÃO E INGRESSO NOS QUADROS E NO CURSOS DE ADMINISTRAÇÃO E ESPECIALISTAS
 
@@ -55,9 +55,9 @@ Parágrafo Único - Os Oficiais do QOA e QE somente poderão exercer cargos de C
 
 3.
 
-**§ 19** - Compete ao Comandante-Geral baixar as instruções para o ingresso, funcionamento e condições de aprovação do Curso, bem como a fixação do número de matrículas, de acordo com o número de vagas existentes nesses Quadros, acrescidas de vinte por cento.
+**§ 1º** - Compete ao Comandante-Geral baixar as instruções para o ingresso, funcionamento e condições de aprovação do Curso, bem como a fixação do número de matrículas, de acordo com o número de vagas existentes nesses Quadros, acrescidas de vinte por cento.
 
-**§ 29** - Caso a Polícia Militar não tenha condições de fazer funcionar os Cursos de que trata este artigo, deve- rã consultar a IGPM no tocante à realização dos mesmos em outras Corporações ou, mediante convênio com entidades estatais, paraestatais ou particulares.
+**§ 2º** - Caso a Polícia Militar não tenha condições de fazer funcionar os Cursos de que trata este artigo, deve- rã consultar a IGPM no tocante à realização dos mesmos em outras Corporações ou, mediante convênio com entidades estatais, paraestatais ou particulares.
 
 **Art. 11** - Concorrerão ao ingresso no QOA e no Q0E, conforme o disposto nos parágrafos 19 e 29 do art. 19 desta Lei, os SubTenentes PM (BM) e 19s Sargentos PM (BM) Combatentes e os SubTenentes PM (BM) e 19s Sargentos PM (BM) integrantes das QPMP que enquadram as Praças Especialistas cujas Qualificações Policiais -Militares Particulares sejam reguladas nos termos do art. 89 desta Lei.
 

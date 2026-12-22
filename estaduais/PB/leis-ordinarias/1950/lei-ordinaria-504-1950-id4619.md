@@ -43,9 +43,9 @@ sentação do Comando Geral, que será arbitrada pelo Chefe do Executivo, confor
 
 **§1°** - As quantias descontadas serão restituidas quando as praças obtiveren baixa, ou forem promovidas a 38 sargento, ou elevadas a artífice de terceira classe, de duzindo-se, porém, a importância das dívidas para com a Fa - Igual restituição se fará àquelas qua atin zenda Estadual. girem dez (10) anos de serviço ininterrupto.
 
-**§20** - Essa restituição não se fara, entretanto, às praças que forem: expulsas ou desertaren, revertendo, nêsse caso, às economias administrativas da Corporação.
+**§2º** - Essa restituição não se fara, entretanto, às praças que forem: expulsas ou desertaren, revertendo, nêsse caso, às economias administrativas da Corporação.
 
-**§32** - Os saldos não reclamados dentro do prazo de dois anos serão incorporados às economias adminis - trativas, depois de regular processo.
+**§3º** - Os saldos não reclamados dentro do prazo de dois anos serão incorporados às economias adminis - trativas, depois de regular processo.
 
 Art. 7e - Ao oficial de dia à Polícia M111 tar será abonada uma etapa arranchada, no valor de () 18,00 , bem como duas, à razão de 0) 12,00 cada uma, aos sargentos de serviço no Quartel da referida Corporação, por conta da sub-consignação etapas para alimentação, do Orçanento vigente.
 

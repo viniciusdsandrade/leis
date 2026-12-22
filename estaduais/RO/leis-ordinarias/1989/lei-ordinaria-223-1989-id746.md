@@ -815,7 +815,7 @@ nes incisos deste artigo, transfere-se para o período ou periodos se guintes, s
 
 § 4Q - A apuração a que se refere o inciso I deste artigo será efetuada por mês.
 
-**§ 52** - No total do débito, em cada período con siderado, devem estar compreendidas as importâncias relativas:
+**§ 5º** - No total do débito, em cada período con siderado, devem estar compreendidas as importâncias relativas:
 
 I - às saídas e prestações com débito;
 
@@ -823,7 +823,7 @@ II - outros débitos;
 
 III - estornos de créditos.
 
-**§ 62** - No total de crédito, em cada período cen- siderado, devem estar ccmpr^ri importâncias relativas:
+**§ 6º** - No total de crédito, em cada período cen- siderado, devem estar ccmpr^ri importâncias relativas:
 
 entradas e prestações;
 
@@ -839,7 +839,7 @@ IV - eventual saldo credor do periodo an
 
 terior.
 
-**§ 72** \_ o imposto relativo ao período considera do será demonstrado mensalmente em livros e documentos fiscais pró prios, aprovados em Convênios ou Ajustes.
+**§ 7º** \_ o imposto relativo ao período considera do será demonstrado mensalmente em livros e documentos fiscais pró prios, aprovados em Convênios ou Ajustes.
 
 **Art. 37** - Mediante convênios, celebrados na forma de Lei Complementar, e facultado a opção pelo aba.timento de uma percentagem fixa a titulo de montante do imposto cobrado relativamen
 
@@ -1113,7 +1113,7 @@ manterá um serviço para registro, acompanhamento e controle dos re gimes espec
 
 § 1Ê - Incumbe às autoridades fiscais, atenden do às conveniências da administração fazendária, propor ac Secretá rio de Estado da Fazenda a reformulação ou revogação das concessões.
 
-**§ 25** - Os acordes celebrados (inciso I do ar tigo anterior) deverão ser numerados em ordem seqüencial.
+**§ 2º** - Os acordes celebrados (inciso I do ar tigo anterior) deverão ser numerados em ordem seqüencial.
 
 #### CAPÍTULO XIV
 

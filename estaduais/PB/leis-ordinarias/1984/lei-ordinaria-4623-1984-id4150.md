@@ -23,9 +23,9 @@ O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e
 
 **Art. 1º** - Fica o Poder Executivo Estadual autori zado a contratar, inclusive através de Órgãos de sua Administração In direta e Direta Descentralizada, operações de crédito, até o limite má ximo de US$ 120.000.000,00 (cento e vinte milhões de dólares), em valo res que poderão ser convertidos em qualquer outra moeda estrangeira ou nacional, na oportunidade da concessão dos respectivos empréstimos.
 
-**§ 19** - Os recursos das operações de crédito men cionados no presente artigo destinar-se-ão a investimentos prioritári os, nas áreas dos serviços públicos essenciais, bem como na execução de programas e projetos de desenvolvimento sócio-econômico do Estado.
+**§ 1º** - Os recursos das operações de crédito men cionados no presente artigo destinar-se-ão a investimentos prioritári os, nas áreas dos serviços públicos essenciais, bem como na execução de programas e projetos de desenvolvimento sócio-econômico do Estado.
 
-**§ 28** - No caso de empréstimos a realizar-se medi ante as disposições da Resolução n° 63/67, o Órgão contratante renunci ará á imunidade ao Imposto de Renda, consoante normas específicas esta belecidas pelo Banco Central do Brasil.
+**§ 2º** - No caso de empréstimos a realizar-se medi ante as disposições da Resolução n° 63/67, o Órgão contratante renunci ará á imunidade ao Imposto de Renda, consoante normas específicas esta belecidas pelo Banco Central do Brasil.
 
 **Art. 2º** - Os prazos e formas de amortização e de carência, taxas de juros, despesas de comissão e outros encargos rela tivos aos empréstimos previstos no artigo primeiro desta Lei deverão atender aos limites estatuídos pelo Banco Central do Brasil.
 

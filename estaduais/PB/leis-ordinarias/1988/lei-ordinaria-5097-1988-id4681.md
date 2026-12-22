@@ -25,11 +25,11 @@ O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta 
 
 **Art. 1º** - t concedido aos servidores estaduais, civis e militares, ativos e inativos da Administração Direta do Poder Executivo, do Poder Judiciário e do Tribunal de Contas, um abono provisório equivalente a 100%(cem por cento) ao respectivo vencimento, salário ou soldo, não podenno ser inferior a cz$ 15.552 (quinze mil, quinhentos e cinque nta e dois cruzados).
 
-**§ 19** - O disposto neste artigo nao prejudicará a percepção do abono concedido pelas Leis n9s. 5.072, 5.073 e 5.074, de 23.08.8 8, e 5.092, de 13.10.88.
+**§ 1º** - O disposto neste artigo nao prejudicará a percepção do abono concedido pelas Leis n9s. 5.072, 5.073 e 5.074, de 23.08.8 8, e 5.092, de 13.10.88.
 
-**§ 29** - Aos funcionários aposentados nos cargos de símbolo CD-1 e CD-2, que não possuem correspondente na atividade, o abono será concedido em valor equivalente à retribuição do cargo de provimento em comiss ão, símbolo DAS-2.
+**§ 2º** - Aos funcionários aposentados nos cargos de símbolo CD-1 e CD-2, que não possuem correspondente na atividade, o abono será concedido em valor equivalente à retribuição do cargo de provimento em comiss ão, símbolo DAS-2.
 
-**§ 39** - O abono dos servidores regidos pela Consolidação das Leis do Trabalho (CLT) será igual ao valor do vencimento atribuído ao cargo do Quadro Permanente, quando houver identidade de funções.
+**§ 3º** - O abono dos servidores regidos pela Consolidação das Leis do Trabalho (CLT) será igual ao valor do vencimento atribuído ao cargo do Quadro Permanente, quando houver identidade de funções.
 
 b.~ ~~I -0;\Jí!A !DB&íJ:'!A bJt!.QJ;\_ // .11 ef~-- ,Jil$0'00vàNAlfQ!k OABINE.TE.. ot i, J4 --· ~·
 

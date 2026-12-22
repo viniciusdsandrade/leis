@@ -35,7 +35,7 @@ o Governador do Estado da Paraíba, Faço saber que o Poder Legislativo decreta 
 
 e de seus Juízes, inclusive no habeas -corpus, qua~ do sol ic i tados; 12) 13) ....... ......................................... 1
 
-**Art. 29** - O artigo 45 da Lei Complementar n9 28, de 06 de julho de 1982 (LEI ORGJ!;NICA DO MINISTeRIO POBLICO), com a nova redação dada pela Lei Complementar n9 08, de 21 de janeiro de 1991, passa a vigorar com as seguintes modificações:
+**Art. 2º** - O artigo 45 da Lei Complementar n9 28, de 06 de julho de 1982 (LEI ORGJ!;NICA DO MINISTeRIO POBLICO), com a nova redação dada pela Lei Complementar n9 08, de 21 de janeiro de 1991, passa a vigorar com as seguintes modificações:
 
 "Art. 45 - Os Promotores de Justiça das Comarcas de Patos, Cajazeiras, Sousa, Piancó , Santa Rita, Guarabira,Bayeux, Pombal, Itaporanga e Esperança serão classificados em ordem numerica ascendente, exercendo as atribUições que lhes são pertinentes junto ao Juizo respectivo, incumbindo-lhes:
 
@@ -55,11 +55,11 @@ IX - aos 19 e 29 Promotores de Justiça da Comarca de Itaporanga, funcionar, no 
 
 X - aos 19 e 29 Promotores de Justiça da Comarca de Esperança, funcionar, no que couber, em todos os atos e feitos da competência dos Juízes da 1~ e 2~ Varas, respectivamente .
 
-**§ 19** ..... . ........................ ... .. .... .. ..
+**§ 1º** ..... . ........................ ... .. .... .. ..
 
-**§ 29** .................. ...... ..... .... . .. .......
+**§ 2º** .................. ...... ..... .... . .. .......
 
-**§ 39** As Curadorias com atuação junto aos Juizados Especiais Cíveis e as Promotorias de Justiça com atuação junto aos Juizados Especiais Criminais exercerão as suas a - tribuições na conformidade do disposto nos arts. 34 a 43 desta Lei e demais disposições legais atinentes à competênc~ de tais Juizados.
+**§ 3º** As Curadorias com atuação junto aos Juizados Especiais Cíveis e as Promotorias de Justiça com atuação junto aos Juizados Especiais Criminais exercerão as suas a - tribuições na conformidade do disposto nos arts. 34 a 43 desta Lei e demais disposições legais atinentes à competênc~ de tais Juizados.
 
 II -
 
@@ -67,11 +67,11 @@ II -
 
 09)
 
-**§ 19** - As Curadorias com atuação junto aos Juizados Especiais Cíveis e as Promotorias de Justiça com atuação junto aos Juizados Especiais Criminais exercerão as suas atribui çõe s na conformidade do disposto nos arts . 34 a 43 desta Lei e demais disposições atinentes à competência de tais Juizados.
+**§ 1º** - As Curadorias com atuação junto aos Juizados Especiais Cíveis e as Promotorias de Justiça com atuação junto aos Juizados Especiais Criminais exercerão as suas atribui çõe s na conformidade do disposto nos arts . 34 a 43 desta Lei e demais disposições atinentes à competência de tais Juizados.
 
-**§ 29** - Relativamente às Curadorias com atribui - ções junto aos Juizados Especiais Cíveis, o Egrégio Co l égio de Procuradores de Jus - tiça deliberarã, por Resolução, acerca da necessidade, ou não, de sua instalação .
+**§ 2º** - Relativamente às Curadorias com atribui - ções junto aos Juizados Especiais Cíveis, o Egrégio Co l égio de Procuradores de Jus - tiça deliberarã, por Resolução, acerca da necessidade, ou não, de sua instalação .
 
-**§ 39** - As atribuições admi nistrativas previstas nesta Lei também se estendem aos Promotores de Justiça da Capital e de Campina Grande.
+**§ 3º** - As atribuições admi nistrativas previstas nesta Lei também se estendem aos Promotores de Justiça da Capital e de Campina Grande.
 
 **§ 49** - A medida em que as Varas destas Comarcas forem sendo criadas ou desdobradas, operar - se-á, automaticamente, a criação ou o desdobramento da Promotoria de Justiça correspondente, de forma a que haja, sempre, tantas Promotorias de Justiça quan -~ tas sejam as Varas existentes." ~
 
@@ -81,11 +81,11 @@ II -
 
 **§ 50** - A medida em que Varas forem sendo criadas ou desdobradas nestas Comarcas, operar-se - á, automaticamente, a criação ou desdobramento da Promotoria de Justiça correspondente, de forma a que haja, sempre, tantas Promotorias de Justiça quantas sejam as Varas existentes" ..
 
-**Art. 30** - O Promotor de Justiça titular da atual romotoria de Justiça única das Comarcas de Pombal e Itaporang a p~ aerá optar pela titularidade da 2ª Promotoria de Justiça ou pela ~a doria dos direitos difusos das referidas Comarcas.
+**Art. 3º** - O Promotor de Justiça titular da atual romotoria de Justiça única das Comarcas de Pombal e Itaporang a p~ aerá optar pela titularidade da 2ª Promotoria de Justiça ou pela ~a doria dos direitos difusos das referidas Comarcas.
 
-**Art. 40** - As atribuições dos membros do Ministé - o Público referidos nesta Lei somente vigorarão a partir da ins- ~lação dos Tribunais do Júri e das Varas criadas pela Lei nQ ~.434/9 l, mantidas as atribuições atuais.
+**Art. 4º** - As atribuições dos membros do Ministé - o Público referidos nesta Lei somente vigorarão a partir da ins- ~lação dos Tribunais do Júri e das Varas criadas pela Lei nQ ~.434/9 l, mantidas as atribuições atuais.
 
-**Art. 50** - Respeitado o disposto no artigo ante - or, esta,Lei entrará em vigor na data de sua publicação, revoga - as disposições legais em contrário.
+**Art. 5º** - Respeitado o disposto no artigo ante - or, esta,Lei entrará em vigor na data de sua publicação, revoga - as disposições legais em contrário.
 
 PALAcIO DO GOVERNO DO ESTADO DA PARAíBA, em João S50a, 21 de novembro de 1991; 1030 da proclamaçáo da República .
 

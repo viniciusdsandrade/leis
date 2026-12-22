@@ -23,8 +23,8 @@ O Presidente da Assembléia faz saber que o Poder Legislativo do Estado decreta 
 
 **Art. 1º** - Fica o Governo do Estado autorizado a elevar para d 1.000,00 (hum mil cruzeiros) nensais, a pensão concedida a De Ceoilla Pimentel de Castro, viúva do ex-fumoioni rio Inácio Firaino de Castro.
 
-**Art. 29** - Pica, igualmente, o Govôrno do Bete do autorizado a abrir o crédito especial de ($ 5.400,00 (olnos nil e quatrocentos cruzeiros) para correr às despesas desta lal, no corrente exarefcio.
+**Art. 2º** - Pica, igualmente, o Govôrno do Bete do autorizado a abrir o crédito especial de ($ 5.400,00 (olnos nil e quatrocentos cruzeiros) para correr às despesas desta lal, no corrente exarefcio.
 
-**Art. 30** - Constará dos futuros orçamentos • verba destinada ao cumprimento da presente lai.
+**Art. 3º** - Constará dos futuros orçamentos • verba destinada ao cumprimento da presente lai.
 
-**Art. 49** - Esta Lei entrará en vigor no dia 19 de Abril de 1959, revogados as disposições en contrário. Paço da Assembléia Legislativa do Estado da Paraíba, 22 de Outubro de Ir temana 1959• PRESIDENIS Умас 10 ESCRETÁRIO 20 SECRETÁRIO
+**Art. 4º** - Esta Lei entrará en vigor no dia 19 de Abril de 1959, revogados as disposições en contrário. Paço da Assembléia Legislativa do Estado da Paraíba, 22 de Outubro de Ir temana 1959• PRESIDENIS Умас 10 ESCRETÁRIO 20 SECRETÁRIO

@@ -85,9 +85,9 @@ III - contribuições provenientes de pessoas físicas, ou jurídicas, inclusive
 
 £1/4
 
-**§ 19** - O Quadro de Pessoal da Fundação, e suas altera ções, será aprovado mediante decreto do Chefe do Poder Executivo.
+**§ 1º** - O Quadro de Pessoal da Fundação, e suas altera ções, será aprovado mediante decreto do Chefe do Poder Executivo.
 
-**§ 29** - A Fundação fica autorizada a contratar serviços técnicos e especializados de pessoas de indiscutida capacidade - sem vínculo empreguício - para a realização de tarefas especi ais compreendidas no elenco de sua competência institucional.
+**§ 2º** - A Fundação fica autorizada a contratar serviços técnicos e especializados de pessoas de indiscutida capacidade - sem vínculo empreguício - para a realização de tarefas especi ais compreendidas no elenco de sua competência institucional.
 
 **Art. 10** - Para o desempenho de suas atividades institucionais, é a Fundação autorizada a firmar convênios, acordos, ajustes, contratos, e outros atos equivalentes, com entidades e ór gãos públicos ou privados, agências governamentais e outros orga - nismos de assistência técnica.
 

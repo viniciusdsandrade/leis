@@ -129,9 +129,9 @@ c - O Presidente da Associação de classe dos Procuradores d - O Procurador Cor
 
 II - 3 Membros nomeados pelo Governador do Esta do, para um mandato de dois (2) anos, den tre os representantes das diversas classes da carreira.
 
-**§ 19** - A cada membro corresponde um suplente , nomeado na dorma do inciso II deste artigo.
+**§ 1º** - A cada membro corresponde um suplente , nomeado na dorma do inciso II deste artigo.
 
-**§ 29** - Os suplentes substituirão os membros
+**§ 2º** - Os suplentes substituirão os membros
 
 Fls. 07 efetivos, em suas faltas, ausências e impedimento e complementarão o biênio em caso de vacância.
 
@@ -247,13 +247,13 @@ c - ser maior de 2l anos d - atender às demais exigências fixadas para o concu
 
 **Art. 25** - O provimento para a 1ª Classe e Clas se Especial far-se-á por promoção, obedecidos os critérios alterna dos de duas (02) vagas por merecimento e uma por antiguidade.
 
-**§ 19** - A promoção por merecimento recairá quele que for escolhido pelo Governador dentre os integrantes lista tríplice elaborada pelo Conselho de Procuradores.
+**§ 1º** - A promoção por merecimento recairá quele que for escolhido pelo Governador dentre os integrantes lista tríplice elaborada pelo Conselho de Procuradores.
 
-**§ 29** - A promoção por antiguidade será deferi da ao Procurador mais antigo na classe a que pertencer, podendo, en tretanto, o Conselho de 'Procuradores, pelo quorum qualificado dois terços dos seus componentes, e por motivos relevantes, recur sar-lhe a indicação, passando, neste caso, ao colocado na posição imediatamente anterior.
+**§ 2º** - A promoção por antiguidade será deferi da ao Procurador mais antigo na classe a que pertencer, podendo, en tretanto, o Conselho de 'Procuradores, pelo quorum qualificado dois terços dos seus componentes, e por motivos relevantes, recur sar-lhe a indicação, passando, neste caso, ao colocado na posição imediatamente anterior.
 
-**§ 39** - Será de dois anos na classe o intersti cio para a promoção.
+**§ 3º** - Será de dois anos na classe o intersti cio para a promoção.
 
-**§ 49** - O desempate na classificação por anti guidade ou merecimento proceder-se-á segundo critérios estabeleci dos no Regulamento de promoções.
+**§ 4º** - O desempate na classificação por anti guidade ou merecimento proceder-se-á segundo critérios estabeleci dos no Regulamento de promoções.
 
 **Art. 26** - O merecimento para efeito de promo ção sera apurado pelo Conselho de Procuradores, obedecendo os guintes critérios:
 
@@ -271,19 +271,19 @@ V - trabalhos jurídicos publicados;
 
 VI - exercício de cargos em comissão na adminis tração estadual.
 
-**§ 19** - Os critérios especificados neste artigo serão definidos pelo sistema de pontos, cujos limites máximos são , respectivamente, 60 (sessenta), 40 (quarenta), 30 (trinta), 30 (trin ta), 20 (vinte) e 20 (vinte).
+**§ 1º** - Os critérios especificados neste artigo serão definidos pelo sistema de pontos, cujos limites máximos são , respectivamente, 60 (sessenta), 40 (quarenta), 30 (trinta), 30 (trin ta), 20 (vinte) e 20 (vinte).
 
-**§ 29** - Os atributos computados para uma promo ção não poderão ser considerados para promoções posteriores.
+**§ 2º** - Os atributos computados para uma promo ção não poderão ser considerados para promoções posteriores.
 
-**§ 39** - Para a observância do disposto no pará grafo anterior, o órgão de pessoal da PGE fará os registros necessá rios nos respectivos prontuários.
+**§ 3º** - Para a observância do disposto no pará grafo anterior, o órgão de pessoal da PGE fará os registros necessá rios nos respectivos prontuários.
 
 ##### SEÇÃO II POSSE DA
 
 **Art. 27** - O Procurador do Estado tomará posse no prazo de trinta (30) dias, contado da publicação do decreto de nomeação no Diário Oficial, prorrogável por igual tempo, por ato do Procurador Geral do Estado.
 
-**§ 19** - A posse será dada pelo Procurador Geral do Estado em sessão solene do Conselho de Procuradores, mediante as sinatura do termo em que o empossado promete cumprir fielmente os deveres e atribuições do cargo.
+**§ 1º** - A posse será dada pelo Procurador Geral do Estado em sessão solene do Conselho de Procuradores, mediante as sinatura do termo em que o empossado promete cumprir fielmente os deveres e atribuições do cargo.
 
-**§ 28** - No ato de posse, o empossado apresenta rá:
+**§ 2º** - No ato de posse, o empossado apresenta rá:
 
 I - declaração de bens e valores que consti tuem o seu patrimônio;
 
@@ -291,7 +291,7 @@ II - declaração de que não exerce outro cargo , emprego ou função pública 
 
 Fls. 14 quias, empresas públicas ou sociedade de economia mista, ou prova de que solicitou exoneração ou dispensa do cargo, emprego ou função que ocupava em qualquer dessas entidades, ressalvadas a hipótese de acu mulação legal.
 
-**§ 39** - É condição indispensável para a posse a prova de sanidade fisica e mental, constante de laudo de junta me dica oficial.
+**§ 3º** - É condição indispensável para a posse a prova de sanidade fisica e mental, constante de laudo de junta me dica oficial.
 
 ##### SEÇÃO III DO ESTÁGIO PROBATÓRIO
 
@@ -311,21 +311,21 @@ V - eficiência. sera
 
 **Art. 29** - O desempenho do Procurador acompanhado e avaliado pelo Procurador Geral Adjunto, através de ati vidades desenvolvidas no exercício do cargo.
 
-**§ 18** - O Procurador Geral Adjunto, até o 218 (vigéssimo primeiro) mês de estágio, encaminhará relatório circuns tanciado ao Conselho de Procuradores, em que concluirá pela confirma ção ou não, do Procurador no cargo.
+**§ 1º** - O Procurador Geral Adjunto, até o 218 (vigéssimo primeiro) mês de estágio, encaminhará relatório circuns tanciado ao Conselho de Procuradores, em que concluirá pela confirma ção ou não, do Procurador no cargo.
 
-**§ 29** - Se o relatório for no sentido da não-confirmação, dele terá ciência o interessado, que poderá ofece cer alegações de defesa e produzir provas no prazo de 10 (dez) dias.
+**§ 2º** - Se o relatório for no sentido da não-confirmação, dele terá ciência o interessado, que poderá ofece cer alegações de defesa e produzir provas no prazo de 10 (dez) dias.
 
 **Art. 30** - Competirá ao Conselho de Procurado res decidir, no prazo de sessenta (60) dias do recebimento do relató
 
 Fls. 15 rio, pela confirmação ou não, do Procurador do Estado no cargo.
 
-**§ 19** - Se a decisão for pela confirmação, o Procurador Geral do Estado expedirá o competente ato declaratório , no prazo de trinta (30) dias da ciência da decisão.
+**§ 1º** - Se a decisão for pela confirmação, o Procurador Geral do Estado expedirá o competente ato declaratório , no prazo de trinta (30) dias da ciência da decisão.
 
-**§ 29** - Se a decisão for pela não-confirmação, o Procurador do Estado será afastado do cargo, mediante Portaria do Procurador Geral do Estado propondo ao Governador do Estado a exone ração.
+**§ 2º** - Se a decisão for pela não-confirmação, o Procurador do Estado será afastado do cargo, mediante Portaria do Procurador Geral do Estado propondo ao Governador do Estado a exone ração.
 
-**§ 38** - O silêncio do Conselho de Procurado res ou do Procurador Geral do Estado, no caso de que trata este ar tigo e seu parágrafo primeiro, implica na estabilidade do Procura dor julgado.
+**§ 3º** - O silêncio do Conselho de Procurado res ou do Procurador Geral do Estado, no caso de que trata este ar tigo e seu parágrafo primeiro, implica na estabilidade do Procura dor julgado.
 
-**§ 49** - Não haverá estágio probatório para o Procurador do Estado que já goza de estabilidade alcançada pelo exercício de outro cargo no Estado.
+**§ 4º** - Não haverá estágio probatório para o Procurador do Estado que já goza de estabilidade alcançada pelo exercício de outro cargo no Estado.
 
 **Art. 31** - C Conselho de Procuradoresproferirá. decisão antes do Procurador do Estado completar 2 (dois) anos de exercicio.
 
@@ -391,11 +391,11 @@ VII - outros previstos em lei.
 
 **Art. 43** - As férias dos Procuradores do Esta do são de sessenta (60) dias, concedidas pelo Procurador Geral do Es tado, na forma regimental.
 
-**§ 19** - É vedado levar à conta das férias qual quer falta ao serviço.
+**§ 1º** - É vedado levar à conta das férias qual quer falta ao serviço.
 
-**§ 29** - As férias não gozadas serão contadas em dobro para todos os efeitos legais.
+**§ 2º** - As férias não gozadas serão contadas em dobro para todos os efeitos legais.
 
-**§ 39** - Durante as férias, o integrante do quadro de Procuradores do Estado terá todas as vantagens do cargo , como se estivesse em atividade.
+**§ 3º** - Durante as férias, o integrante do quadro de Procuradores do Estado terá todas as vantagens do cargo , como se estivesse em atividade.
 
 ##### SEÇÃO II DAS VANTAGENS
 
@@ -407,9 +407,9 @@ Fls. 18 como se estivesse em atividade.
 
 **Art. 44** - A retribuição dos Procuradores do Estado não sofrerá descontos além dos previstos em lei, salvo quando tratar-se de: prestação de alimentos determinada judicialmente, repo sição ou ressarcimento à Fazenda Pública e consignação a seu próprio pedido.
 
-**§ 19** - As reposições e ressarcimentos devidos à Fazenda Pública serão descontados em parcelas mensais, não exceden tes à décima parte do vencimento, salvo quando o obrigado solicitar exoneração.
+**§ 1º** - As reposições e ressarcimentos devidos à Fazenda Pública serão descontados em parcelas mensais, não exceden tes à décima parte do vencimento, salvo quando o obrigado solicitar exoneração.
 
-**§ 28** - Quando o Procurador, nessa circunstan ins cia, for demitido, exonerado ou falecer, a quantia devida será crita como divida ativa a ser cobrada executivamente.
+**§ 2º** - Quando o Procurador, nessa circunstan ins cia, for demitido, exonerado ou falecer, a quantia devida será crita como divida ativa a ser cobrada executivamente.
 
 **Art. 45** - Além do vencimento, os membros da serie de classes de Procurador, terão direito às seguintes:
 
@@ -441,23 +441,23 @@ XIII - gratificação de chefia
 
 XIV - outras especificadas em lei.
 
-**§ 19** - ... VETADO
+**§ 1º** - ... VETADO
 
 Fls. 19
 
-**§ 28** - A representação corresponde a 100% (cem por cento) do vencimento ...VETADO e se integra ao mesmo para todos os efeitos legais.
+**§ 2º** - A representação corresponde a 100% (cem por cento) do vencimento ...VETADO e se integra ao mesmo para todos os efeitos legais.
 
-**§ 38** - As vantagens de que tratam os III, IV, V, VII, VIII, IX e XII obedecem, no que couber, às disposi ções da Lei Complementar n° 39 de 26 de dezembro de 1985.
+**§ 3º** - As vantagens de que tratam os III, IV, V, VII, VIII, IX e XII obedecem, no que couber, às disposi ções da Lei Complementar n° 39 de 26 de dezembro de 1985.
 
-**§ 49** - A gratificação de função é a que corres ponde ao exercício de função gratificada existente no quadro da Pro curadoria Geral do Estado.
+**§ 4º** - A gratificação de função é a que corres ponde ao exercício de função gratificada existente no quadro da Pro curadoria Geral do Estado.
 
-**§ 59** - A gratificação especial é alcançada pe lo Procurador que ao se aposentar, conte mais de três (3) anos de permanência no último nivel de sua classe, e corresponde a 20% (vin te por cento) de sua remuneração, incluindo ai a gratificação das co missões que vier percebendo por período superior a dois (2) anos.
+**§ 5º** - A gratificação especial é alcançada pe lo Procurador que ao se aposentar, conte mais de três (3) anos de permanência no último nivel de sua classe, e corresponde a 20% (vin te por cento) de sua remuneração, incluindo ai a gratificação das co missões que vier percebendo por período superior a dois (2) anos.
 
-**§ 69** - A gratificação como membro do Conselho de Procuradoria destina-se a remunerar a presença e atuação do Procu rador nas sessões do colegiado.
+**§ 6º** - A gratificação como membro do Conselho de Procuradoria destina-se a remunerar a presença e atuação do Procu rador nas sessões do colegiado.
 
-**§ 79** - A gratificação de chefia é devida Procurador que dirige Procuradoria Especializada e corresponde 40% (quarenta por cento) do vencimento basico.
+**§ 7º** - A gratificação de chefia é devida Procurador que dirige Procuradoria Especializada e corresponde 40% (quarenta por cento) do vencimento basico.
 
-**§ 89** - A gratificação especial corresponde ascensão especial a que faz jus o Procurador do Estado que ao se apo sentar esteja no último nível e na última classe da série do quadro da carreira, conforme estabelece o artigo 231 da Lei Complementar n° 39, de 26 de dezembro de 1985.
+**§ 8º** - A gratificação especial corresponde ascensão especial a que faz jus o Procurador do Estado que ao se apo sentar esteja no último nível e na última classe da série do quadro da carreira, conforme estabelece o artigo 231 da Lei Complementar n° 39, de 26 de dezembro de 1985.
 
 ### TÍTULO III DO REGIME DISCIPLINAR CAPITULO I DOS DEVERES
 
@@ -589,9 +589,9 @@ Parágrafo Único - O processo administrativo precederá sempre a aplicação da
 
 **Art. 62** - O processo administrativo será rea lizado por uma comissão composta de três (3) Procuradores do Esta do, sempre que possível de classe igual ou superior à do indiciado.
 
-**§ 19** - Será pedida a instauração de sindicância, quando a falta funcional não se revelar evidente ou for incer ta a perticipação do integrante do quadro de Procuradores.
+**§ 1º** - Será pedida a instauração de sindicância, quando a falta funcional não se revelar evidente ou for incer ta a perticipação do integrante do quadro de Procuradores.
 
-**§ 29** - Quando a sindicância revelar a ocorrên cia de falta que possa implicar em pena de suspensão superior a trinta (30) dias, demissão, cassação de aposentadoria ou da disponi bilidade, será obrigatória a instauração de inquérito administrativo.
+**§ 2º** - Quando a sindicância revelar a ocorrên cia de falta que possa implicar em pena de suspensão superior a trinta (30) dias, demissão, cassação de aposentadoria ou da disponi bilidade, será obrigatória a instauração de inquérito administrativo.
 
 **Art. 63** - Ressalvadas as disposições espe revi ciais desta Lei, o processo administrativo disciplinar e sua são obedecerão às normas gerais estabelecidas no Estatuto dos Fun cionários Públicos Civis do Estado, e, nos casos omissos, no Código Penal.
 
@@ -621,15 +621,15 @@ Fls. 26
 
 **Art. 68** - Instaurado o inquérito, o Presiden te requisitara, dentre os funcionários públicos estáveis do Esta do, o secretário da comissão.
 
-**§ 19** - A comissão terá o prazo de noventa (90) dias, contado da data da publicação da designação, prorrogá - vel por igual período, se necessário, para a conclusão dos traba lhos.
+**§ 1º** - A comissão terá o prazo de noventa (90) dias, contado da data da publicação da designação, prorrogá - vel por igual período, se necessário, para a conclusão dos traba lhos.
 
-**§ 28** - Concluidos os trabalhos, a comissão terá o prazo de cinco (5) dias para o relatório, o qual será enca minhado, juntamente com os autos, ao Procurador Geral do Estado pa ra os procedimentos cabíveis.
+**§ 2º** - Concluidos os trabalhos, a comissão terá o prazo de cinco (5) dias para o relatório, o qual será enca minhado, juntamente com os autos, ao Procurador Geral do Estado pa ra os procedimentos cabíveis.
 
 **Art. 69** - Da decisão tomada pelo Conselho de Procuradores caberá recurso, no prazo de dez (10) dias, contado da ciência, para o Governador do Estado.
 
-**§ 19** - O recurso será apresentado em petição fundamentada, ao Presidente do Conselho, que o mandará juntar aos autos, remetendo-os, no prazo de cinco (5) dias para a decisão do Governador.
+**§ 1º** - O recurso será apresentado em petição fundamentada, ao Presidente do Conselho, que o mandará juntar aos autos, remetendo-os, no prazo de cinco (5) dias para a decisão do Governador.
 
-**§ 29** - Recebido o recurso, o Chefe do Poder Executivo terá o prazo de trinta (30) dias para proferir a decisão final.
+**§ 2º** - Recebido o recurso, o Chefe do Poder Executivo terá o prazo de trinta (30) dias para proferir a decisão final.
 
 ##### SEÇÃO IV DA REVISÃO
 
@@ -645,9 +645,9 @@ Fls. 27
 
 **Art. 71** - A revisão será sempre requerida ao Governador do Estado, o qual, dentro do prazo de dez (10) dias , constituirá comissão especial para procedê-la.
 
-**§ 19** - A Comissão Especial terá o prazo de sessenta (60) dias, contado da publicação do ato que a constituiu, para concluir os trabalhos e apresentar relatório conclusivo.
+**§ 1º** - A Comissão Especial terá o prazo de sessenta (60) dias, contado da publicação do ato que a constituiu, para concluir os trabalhos e apresentar relatório conclusivo.
 
-**§ 29** - Recebido o relatório, acompanhado dos autos, o Governador dentro de dez (10) dias, proferirá o julgamen to.
+**§ 2º** - Recebido o relatório, acompanhado dos autos, o Governador dentro de dez (10) dias, proferirá o julgamen to.
 
 **Art. 72** - A revisão poderá ser requerida qualquer tempo, em petição fundamentada, com elementos ou provas de que dispuser o acusado ou com a indicação das que pretenda pro duzir.
 
@@ -663,11 +663,11 @@ CAPÍTULO ÚNICO DISPOSIÇÕES FINAIS
 
 **Art. 75** - Ao cônjuge e filhos menores dos in tegrantes da carreira de Procurador do Estado, será paga pensão complementar, na forma das disposições do art. 239, da Lei Comple mentar n° 39, de 26 de dezembro de 1985.
 
-**§ 10** - Terá direito a pensão o filho maior
+**§ 1º** - Terá direito a pensão o filho maior
 
 Fls. 28 do Procurador do Estado que, por defeito físico ou moléstia incu rável, não possa prover a sua própria subsistência.
 
-**§ 29** - O cônjuge que convolar novas núpcias perderá o direito à pensão concedida nos termos desta Lei.
+**§ 2º** - O cônjuge que convolar novas núpcias perderá o direito à pensão concedida nos termos desta Lei.
 
 **Art. 76** - Ao Procurador do Estado aposenta do, estendem-se todos os direitos e vantagens pertinentes ao ser vidor em atividade do Quadro da Procuradoria Geral do Estado nenhuma hipótese, seus proventos poderão ser inferiores à retri buição do Procurador efetivo de igual classe e nível, salvo no que tange à vantagem pessoal.
 

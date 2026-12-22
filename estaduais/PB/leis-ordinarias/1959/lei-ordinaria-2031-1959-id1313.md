@@ -61,7 +61,7 @@ d) outras contribuiçoes orçamentárias ou de crédi - tos adicionais;
 
 e) o rendimento das aplicaçoes do FAGRIN nas emprêsas mencionadas nos artigos 42 e 7º, e o produto das alienaçoes a que se refere o artigo 9º.
 
-**§ 10** - O recolhimento ao FAGRIN das receitas previs tas neste artigo será feito, automaticamente, pela Secretaria das Finanças, logo que se verifique o excesso de arrecadação pre visto.
+**§ 1º** - O recolhimento ao FAGRIN das receitas previs tas neste artigo será feito, automaticamente, pela Secretaria das Finanças, logo que se verifique o excesso de arrecadação pre visto.
 
 **§ 2º** - No presente exercício, o Govêrno poderá abrir crédito especial até o limite de G$ 50.000.000,00 (cinquen ta milhoes de cruzeiros) em favor do FAGRIN, com recursos prove nientes da anulação de dotações orçamentárias da despesa a seu critério, ressalvadas as dotações que decorrem de leis próprias e as relativas a auxílios em geral.
 

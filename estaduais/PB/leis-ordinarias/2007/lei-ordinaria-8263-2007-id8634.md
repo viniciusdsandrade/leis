@@ -117,7 +117,7 @@ I - ...... ............................................................... .. ..
 
 **§ 1°** .. .. .. ................. ................ ....... .................. ...... .
 
-**§ 20** ........................................................................... . ....................
+**§ 2º** ........................................................................... . ....................
 
 **§ 3°** As categorias de programação de que trata esta Lei serão identificadas por programas, projetos, atividades ou operações especiais e grupo de natureza de despesa, sendo que, quando se tratar de investimentos, serão apropriados de forma específica com indicação de suas metas físicas, quantificação e localização. (VETADO)
 

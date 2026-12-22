@@ -57,7 +57,7 @@ do pedido de parcelamento, que a solicitação seja formulada até 60 (sessenta)
 
 previstos no art. 813, do Regulamento do ICMS, aprovado pelo Decreto ne 14.100, de 27-09-91.
 
-**§ 58** - A apresentação do requerimento im-
+**§ 5º** - A apresentação do requerimento im-
 
 plica em confissão irretratável do débito fiscal e expressa \_re- núncia a qualquer defesa ou recurso administrativo, bem como desistência dos já interpostos.
 

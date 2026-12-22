@@ -29,9 +29,9 @@ Art. 3e - O Serviço ora criado sera inte - grado por funcionários já lotados 
 
 **Art. 4º** - Fica criada a função gratificada de Chefe do Serviço de Educação Sanitária, mediante a grat1 ficação mensal de $ 400,00 ( quatrocentos cruzeiros ).
 
-**§ 10** - Só poderá ser indicado para essa fun ção o funcionarios que tiver realizado curso especializado referente ao serviço de educação ou estatística sanitária.
+**§ 1º** - Só poderá ser indicado para essa fun ção o funcionarios que tiver realizado curso especializado referente ao serviço de educação ou estatística sanitária.
 
-**§ 20** - O Chefe do S.5.5. terá, entre outras
+**§ 2º** - O Chefe do S.5.5. terá, entre outras
 
 Publicada no DIARIO OFICIAL desta data. SECRETARIA DO GOVERNO, 4 de malo de 1950 кнельм
 

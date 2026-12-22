@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 56, de 30 de setembro de 1985
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 r~ ""N
 
 LEI N? 56 DE 30 DE SETEMBRO DE 1985.
@@ -53,9 +55,9 @@ VI - examinar propostas finais de en quadramento de servidores e au mentos de se
 
 **Art. 39** - Os membros do Conselho, cria do por esta Lei, reunir-se-ão bimestralmente ou em caráter extraordi nãrio para exercerem as atividades inerentes ãs finalidades do Conse lho previstas no artigo anterior.
 
-**§ 19** - Os membros do Conselho não terão qualquer remuneração pecuniária.
+**§ 1º** - Os membros do Conselho não terão qualquer remuneração pecuniária.
 
-**§ 29** - Serão considerados serviços públicos relevantes as atividades exercidas pelos membros do Conse lho.
+**§ 2º** - Serão considerados serviços públicos relevantes as atividades exercidas pelos membros do Conse lho.
 
 **Art. 49** - Comporão o Conselho de Política Salarial do Estado de Rondônia-COPASER os seguintes membros: I - 0 Secretário de Estado da Admi nistração-SEAD - Presidente nato;
 
@@ -83,13 +85,13 @@ IX - um representante dos servidores da área jurídica do Governo;
 
 X - um representante das categorias profissionais de economia, finan ças e administração.
 
-**§ 19** - Substituirão o Presidente e o Vice-Presidente do Conselho, em suas faltas e impedimentos, os seus eventuais substitutos nas respectivas Secretarias.
+**§ 1º** - Substituirão o Presidente e o Vice-Presidente do Conselho, em suas faltas e impedimentos, os seus eventuais substitutos nas respectivas Secretarias.
 
-**§ 29** - Será elaborada ata em cada reunião do Conselho, por redator indicado pelo Presidente.
+**§ 2º** - Será elaborada ata em cada reunião do Conselho, por redator indicado pelo Presidente.
 
-**§ 39** - A ata registrará todos os acontecimentos e ocorrências que surgirem no decorrer da reunião do Conselho, bem assim deverá ser registrada a presença de cada membro.
+**§ 3º** - A ata registrará todos os acontecimentos e ocorrências que surgirem no decorrer da reunião do Conselho, bem assim deverá ser registrada a presença de cada membro.
 
-**§ 49** - 0 Conselho, sempre que contar com a presença de maioria simples de seus membros, reunir-se-ã nas dependências da Secretaria de Estado do Planejamento e Coordenação Geral-SEPLAN.
+**§ 4º** - 0 Conselho, sempre que contar com a presença de maioria simples de seus membros, reunir-se-ã nas dependências da Secretaria de Estado do Planejamento e Coordenação Geral-SEPLAN.
 
 **Art. 59** - A convocação extraordinária se rã feita pelo Governador do Estado, pelo Presidente do Conselho e pelo Vice-Presidente, este quando estiver no exercício da Presidên cia.
 

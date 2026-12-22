@@ -77,11 +77,11 @@ volução do veículo auto-motor, dar-se-ão nas formas dos $$ 28 3º deste arti
 
 ca e o Departamento Estadual de Trânsito - DETRAN, farão publicar no Diário Oficial do Estado todo ato de apreensão e devolução de veículo auto-motor, imediatamente após sua efetuação.
 
-**§ 18** - 0 Estado será responsabilizado por
+**§ 1º** - 0 Estado será responsabilizado por
 
 qualquer dano que possa vir a sofrer o veículo apreendido, obrigando-se ao pagamento da indenização quando da devolução do mesто.
 
-**§ 20** - A publicação do ato de que trata o
+**§ 2º** - A publicação do ato de que trata o
 
 "caput" deste artigo, far-se-á com rigorosa observação ao que pre ceitua o art. 2º desta Lei.
 

@@ -61,9 +61,9 @@ IV - Conselho Regional de Desportos
 
 V - Setor Especial de Convenios
 
-**§ 10** - Os cargos de Chefia das Assessories de que trata éste artigo são de provimento em comissão e exercidos por pessoas de livre escolha do Secretário de Estado (Secretário de Educação e Cultura).
+**§ 1º** - Os cargos de Chefia das Assessories de que trata éste artigo são de provimento em comissão e exercidos por pessoas de livre escolha do Secretário de Estado (Secretário de Educação e Cultura).
 
-**§ 29** - Responderá pelo expediente do Secretário, nas suas faltas ou impedimen,tos eventuais, um dos seus assessores por éle expressamente designado.
+**§ 2º** - Responderá pelo expediente do Secretário, nas suas faltas ou impedimen,tos eventuais, um dos seus assessores por éle expressamente designado.
 
 #### CAPÍTULO II DOS ÓRGÃOS DE ASSESSORANENTO DIRETO DO GABINTE
 

@@ -47,9 +47,9 @@ parágrafo único - Excetuam-se da presente proibição os ve ículos utilizados
 
 **Art. 50** - os veículos oficiais, inclusive os de autar - quias, serão obrigatóriamente assinalados por meio de um retângulo, pintado em lo cal visível, com as dimensões de sessenta (60) por quinze (15) centímetros, em carpo branco e letras pretas, contendo a expressão "COVERNO DO ESTADO" - PB, bem. como a denominação do Departamento ou Serviço a que pertencerem, com a sigla iden tificadora da Secretaria de Estado a que estiverem subordinados.
 
-**§ 10** - As viaturas pertencentes às Sociedades de Economia Mista, nas quais o Estado fôr majoritário em ações, seja qual for a forma de em - placamento, ficam sujeitas às normas do presente artigo.
+**§ 1º** - As viaturas pertencentes às Sociedades de Economia Mista, nas quais o Estado fôr majoritário em ações, seja qual for a forma de em - placamento, ficam sujeitas às normas do presente artigo.
 
-**§ 20** - Ficam excluídos da determinação dêste artigo os au tomóveis de representação referidos no art. 29.
+**§ 2º** - Ficam excluídos da determinação dêste artigo os au tomóveis de representação referidos no art. 29.
 
 **Art. 69** - (VETADO)
 

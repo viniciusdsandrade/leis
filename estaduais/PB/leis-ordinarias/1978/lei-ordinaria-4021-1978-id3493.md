@@ -93,11 +93,11 @@ d) para o nivel 5, os que contarem mais de vinte e oito (28) anos de efetivo exe
 
 5.
 
-**§ 10** - Os funcionarios que estiverem afastados da Administração Direta do Poder Executivo, têm o prazo de trinta (30) dias, contados da publicação desta Lei, para retornarem as re partições de origem, salvo aqueles que estiverem ocupando cargos de Direção e Assessoramento Superiores.
+**§ 1º** - Os funcionarios que estiverem afastados da Administração Direta do Poder Executivo, têm o prazo de trinta (30) dias, contados da publicação desta Lei, para retornarem as re partições de origem, salvo aqueles que estiverem ocupando cargos de Direção e Assessoramento Superiores.
 
-**§ 29** - Decorrido esse prazo os funcionarios que não retornarem as suas repartições serão imediatamente incluídos no Quadro Suplementar do Estado, sendo vedado requerer enqua - dramento no Grupo Ocupacional objeto desta Lei.
+**§ 2º** - Decorrido esse prazo os funcionarios que não retornarem as suas repartições serão imediatamente incluídos no Quadro Suplementar do Estado, sendo vedado requerer enqua - dramento no Grupo Ocupacional objeto desta Lei.
 
-**§ 39** - 0 funcionario apos sua inclusão no Grupo ANS-900, só poderã ser colocado a disposição de órgãos da Administração Indireta ou estranhos ao serviço publico estadual, para ocupar cargo de Direção ou Assessoramento Superior, salvo os casos previstos em lei.
+**§ 3º** - 0 funcionario apos sua inclusão no Grupo ANS-900, só poderã ser colocado a disposição de órgãos da Administração Indireta ou estranhos ao serviço publico estadual, para ocupar cargo de Direção ou Assessoramento Superior, salvo os casos previstos em lei.
 
 Art. 1l - Os funcionários deverão requerer enqua - dramento no prazo de sessenta (60) dias, contados da publicação desta Lei, em formulario próprio a ser distribuído pela Secretaria da Administração.
 

@@ -23,9 +23,9 @@ O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e
 
 **Art. 1º** - Os servidores admitidos para o Serviço Civil da Administração Direta do Poder Executivo, sob contrato trabalhista , com base na Lei Complementar n° 25, de 19 de dezembro de 1981, terão prazo até o dia 31 de dezembro de 1986 para formalizarem a opção pelas funções de natureza permanente de que trata o artigo 49 da referida Lei.
 
-**§ 19** - A manifestação da opção prevista neste artigo , bem como na Lei n° 4.676, de 05 de fevereiro de 1985 e suas correspon dentes normas complementares, tem o efeito de converter a relação tra balhista em vínculo de natureza contratual administrativa.
+**§ 1º** - A manifestação da opção prevista neste artigo , bem como na Lei n° 4.676, de 05 de fevereiro de 1985 e suas correspon dentes normas complementares, tem o efeito de converter a relação tra balhista em vínculo de natureza contratual administrativa.
 
-**§ 29** - Decreto governamental definirá a permanência de servidores sob contrato trabalhista, no Serviço Civil da Administração Direta do Poder Executivo.
+**§ 2º** - Decreto governamental definirá a permanência de servidores sob contrato trabalhista, no Serviço Civil da Administração Direta do Poder Executivo.
 
 **Art. 2º** - O servidor que tiver o vinculo contratual redefinido, na forma do artigo anterior, fica desvinculado do quadro celetista, devendo permanecer em função administrativa de mesma denomi nação e vencimento da que vinha exercendo, vedada qualquer alteração , inclusive aditivo contratual.
 
@@ -39,13 +39,13 @@ At. 30 - ca proconos de de nota de 205 1° março de 1987. larização funcional
 
 Decretos de n° 10.602, de 27 de fevereiro de 1985; de n° 11.074, de 21 de novembro de 1985; de n° 11.226, de 26 de fevereiro de 1986, e de n° 11.479, de 06 de agosto de 1986, e Orientações Normativas da Secretaria da Administração, sem prejuízo de regulamentação especí fica a ser baixada pelo Poder Executivo.
 
-**§ 19** - Ressalvadas as disposições estatutárias, o enquadramento não poderá resultar ônus para os cofres estaduais , nem em decréscimo salarial para o servidor.
+**§ 1º** - Ressalvadas as disposições estatutárias, o enquadramento não poderá resultar ônus para os cofres estaduais , nem em decréscimo salarial para o servidor.
 
-**§ 29** - O termo inicial de contagem do tempo de serviço, para efeito do estágio probatório, retroage à data em que o servidor tenha entrado em exercício, qualquer que tenha sido o título a que se deu a admissão e a forma de remuneração.
+**§ 2º** - O termo inicial de contagem do tempo de serviço, para efeito do estágio probatório, retroage à data em que o servidor tenha entrado em exercício, qualquer que tenha sido o título a que se deu a admissão e a forma de remuneração.
 
-**§ 39** - É vedada a concessão de qualquer beneficio de natureza pecuniária relativa ao período antecedente à comple tação da investidura, nos casos de prorrogação de posse ou de exer cício por iniciativa da administração.
+**§ 3º** - É vedada a concessão de qualquer beneficio de natureza pecuniária relativa ao período antecedente à comple tação da investidura, nos casos de prorrogação de posse ou de exer cício por iniciativa da administração.
 
-**§ 49** - Não serão admitidas retificações contra tuais que impliquem em cometer ao servidor atribuições diversas das que esteja exercendo de fato ou para cujo desempenho não possua a escolaridade exigida por lei.
+**§ 4º** - Não serão admitidas retificações contra tuais que impliquem em cometer ao servidor atribuições diversas das que esteja exercendo de fato ou para cujo desempenho não possua a escolaridade exigida por lei.
 
 **Art. 4º** - Os termos desta Lei são extensivos situa aos servidores que se encontrem, atualmente, nas seguintes ções;
 

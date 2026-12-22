@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 108, de 09 de junho de 1986
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 1»4J ft^i #/JlMll, GOVERNADORIA VONDÔNIA,
 
 T
@@ -61,8 +63,8 @@ Art. 49-0 Juizado será constituído por um juiz diretor e pelo colégio recursa
 
 Lei Federal n9 7.244, de 07 de novembro de 1984, serão designados pelo Presidente do Tribunal de Justiça, na forma do art. 12.
 
-**§ 19** - Os árbitros serão escolhidos pelas partes dentre advogados indicados pela Ordem dos Advogados do Bra sil, Secção de Rondônia,
+**§ 1º** - Os árbitros serão escolhidos pelas partes dentre advogados indicados pela Ordem dos Advogados do Bra sil, Secção de Rondônia,
 
-**§ 29** - As funções de árbitro e de concilia dor poderão ser exercidas por uma ünica pessoa, preenchidos os re quisitos legais do § 19 e art. 12, respectivamente.
+**§ 2º** - As funções de árbitro e de concilia dor poderão ser exercidas por uma ünica pessoa, preenchidos os re quisitos legais do § 19 e art. 12, respectivamente.
 
-**§ 39** - 0 horário de funcionamento do Juiza do Especial de Pequenas Causas será fixado pelo Tribunal Pleno.
+**§ 3º** - 0 horário de funcionamento do Juiza do Especial de Pequenas Causas será fixado pelo Tribunal Pleno.

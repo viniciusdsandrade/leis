@@ -27,7 +27,7 @@ O Governador do Estado da Paraíba; Faço saber que o Poder Legislativo decreta 
 
 **§ 1°** - Será integral o pagamento à professora substituta, sempre que a titular se afastar do cargo sem ven cimentos.
 
-**§ 29** - Conceder-se-á um terço (1/3) dos vencimentos do cargo à professora, titular ou substituta, que, em regime de acumulação, fôr designada para reger outra cadeira, em horário compatível com o de sua classe.
+**§ 2º** - Conceder-se-á um terço (1/3) dos vencimentos do cargo à professora, titular ou substituta, que, em regime de acumulação, fôr designada para reger outra cadeira, em horário compatível com o de sua classe.
 
 **Art. 3°** - Fica o Poder Executivo autorizado a abrir o crédito especial de @$ 250.000,00 (duzentos e cinquenta
 

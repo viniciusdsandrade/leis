@@ -135,13 +135,13 @@ operativos da Secretaria de Estado da Segurança e da Defesa Social e da Secreta
 
 **Art. 11.** A Corregedoria Geral será integrada por 06 (seis) Gerências Executivas conforme o disposto no art. 3° desta Lei, dirigidas por Gerentes, nomeados para cargo em comissão pelo Governador do Estado.
 
-**§ 10** Os Gerentes Executivos, além das suas atribuições precípuas, serão responsáveis por proceder às inspeções, acompanhar correições ordinárias e extraordinárias, poderão ter outras atribu ições estabelecidas em regulamento que estabelecerá também os procedimentos quanto à homologação dos resultados de tais diligências por parte do Corregedor Geral.
+**§ 1º** Os Gerentes Executivos, além das suas atribuições precípuas, serão responsáveis por proceder às inspeções, acompanhar correições ordinárias e extraordinárias, poderão ter outras atribu ições estabelecidas em regulamento que estabelecerá também os procedimentos quanto à homologação dos resultados de tais diligências por parte do Corregedor Geral.
 
 **§ 2** 0 As Corregedorias internas ela Polícia Civil, ela Polícia Militar, do Corpo de Bombeiros Militar. e da Secretaria de Estado da Administração Penitenciária passarão a funcionar como órgãos auxiliares de suas respectivas gerências.
 
 **Art. 12.** Ficam criadas, no âmbito da Corregedoria Geral, compondo as Gerências, as seguintes Comissões de Disciplina:
 
-**§ 10** No âmbito da Gerência Executiva de Disciplina da Polícia Militar:
+**§ 1º** No âmbito da Gerência Executiva de Disciplina da Polícia Militar:
 
 I - 03 (três) Pennanenles ele Disciplina Policial Militar, com exerC1ClO circunscricional no âmbito de toelo o Estado da Paraíba,
 
@@ -255,7 +255,7 @@ após o devido registro, à Corregedoria Geral, cópia da respectiva portaria e,
 
 **Art. 28.** Compete ao Co rregedor Geral, por portaria, mediante a homologação do Secretário de Estado da Segurança e da Defesa Social ou do Secretário de Estado da Adm inistra ção Penitenciária conforme a peculiaridade do caso, em razão da lotação do servidor, quando recomendar a moralidade administrativa ou a repercussão do fato, determinar o afastamento preventivo das funções exercidas por Policiais Civi s, Militares Estaduais e Agentes Penitenciários da Secretaria de Estado da Administração Penitenciária, que estejam submetidos a procedimento adminis trat ivo disciplinar, por prática de ato incompatível com a função pública e/o u a moralidade adminjstrativa, sem prejuízo da remuneração, ressalvadas as vantagens pecuniárias de caráter individual relativas à natureza ou ao local de trabalho em razão do exercício ou função .
 
-**§ 10** Para fins de aplicação deste artigo, será admitido o afastamento do servidor na ocorrência das seguintes situações:
+**§ 1º** Para fins de aplicação deste artigo, será admitido o afastamento do servidor na ocorrência das seguintes situações:
 
 assegurar a instru ção de procedimentos administrativos disciplinares; TI - viabilizar a correta aplicação de sanção disciplinar;
 
@@ -299,7 +299,7 @@ IV - não ter sido condenado em processo criminal.
 
 **Art. 35.** As corregedorias da Polícia Civil e da Administração Penitenciária deverão, no prazo máximo de 90 (noventa) dias, contados da publicação desta Lei, concluir todos os processos administrativos disciplinares e sindicâncias em tramitação, efetuar o inventário e a transferência de toda documentação, arquivos, denúncias e sindicâncias pendentes de instauração para a Corregedoria Geral.
 
-**§ 10** O prazo a que se reporta este arligo somente incidirá com relação aos procedimentos disciplinares dos Conselhos de Disciplina e de Justificação que estejam tramitando no âmbito da Polícia Militar e Corpo de Bombeiros Militar, uma vez que os Inquéritos Policiais Militares - IPMs, as sindicâncias e os Formulários de Apuração de Transg ressão Disciplinar - FATO, destes órgãos continuarão a ser feitas por intermédio de suas corregedorias auxiliares.
+**§ 1º** O prazo a que se reporta este arligo somente incidirá com relação aos procedimentos disciplinares dos Conselhos de Disciplina e de Justificação que estejam tramitando no âmbito da Polícia Militar e Corpo de Bombeiros Militar, uma vez que os Inquéritos Policiais Militares - IPMs, as sindicâncias e os Formulários de Apuração de Transg ressão Disciplinar - FATO, destes órgãos continuarão a ser feitas por intermédio de suas corregedorias auxiliares.
 
 § 2" Enquanto não concluídos inteiramente o inventário e a transferência dos materiais vertidos no capul do presente artigo, os servidores civis e militares atualmente lotados naquelas corregedorias continuarão responsáveis pela guarda e manutenção dos processos em tramitação e arquivados, existentes naqueles órgãos.
 

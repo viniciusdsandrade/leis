@@ -109,9 +109,9 @@ XII - Exercer outras competências necessárias ao cumprimento de suas finalidad
 
 1.1 - Gabinete do SEcretário 1.2 - Assessoria Especial 1.3 - Serviço de Exeedientes Lex6018tivos 1.4 - Assessoria de Programação e Orçamento 125 - Serviço de Expediente 2. ÓRGÃO DE ADMINISTRAÇÃO ESPECIFICA 2.1 - Serv. de Retr. e Rep. de Sinal de TV 3. ÓRGÃOS DE ADMINISTRAÇÃO DIRETA 3.1 - Serviço de Administração Geral - SAG 3.1.1 - Seção de Pessoal 3.1.2 - Seção de Material 3.1.3 - $edão de Protocolo 3.1.4 - Seção de Serviços Auxiliares - Serviço de Controle Financeiro 3.2 4. ÓRGÃOS DE ADMINISTRAÇÃO INDIRETA 4.1 - Inst. de Assist. Prev. do Estado do Piauí - IAPEP 4.2 - Departamento Estadual de Estatística - DEE
 
-**§ 19** - A Assessoria Jurídica à Secretaria do Governo será exer cida através da Procuradoria Geral do Estado, nos termos da legislação especifica.
+**§ 1º** - A Assessoria Jurídica à Secretaria do Governo será exer cida através da Procuradoria Geral do Estado, nos termos da legislação especifica.
 
-**§ 29** - As atividades de programação e orçamento serão exerci - das pela APO na forma definida no Regimento da Secretaria do Governo e segun do dispuser a legislação específica.
+**§ 2º** - As atividades de programação e orçamento serão exerci - das pela APO na forma definida no Regimento da Secretaria do Governo e segun do dispuser a legislação específica.
 
 #### CAPÍTULO II COMPETÊNCIA DOS ÓRGÃOS
 

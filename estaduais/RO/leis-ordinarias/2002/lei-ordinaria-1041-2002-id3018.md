@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 1.041, de 28 de janeiro de 2002
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 ~ A tYlpt '''~.,''"." ../."'" ..•.....•..•.• " PQ, fll~,9/1 dL ~,'1J"JJl .. I...ri!.. GOVERNO DO ESTADO DE RONDONIA
 
 I'rl cst - '2 ~ . ot!r. Z CO(f) y\_ v
@@ -271,13 +273,13 @@ CAPÍTULO Jl DOS DIREITOS DO POLICIAL CIVIL DO ESTADO AO PASSAR PARA A INATIVIDA
 
 **Art. 22.** O Policial Civil do Estado que contar mais de 30 (trinta) anos de serviço, se homem, e mais de 25 (vinte e cinco) anos, se mulher, ao passar para a inatividade por tempo de serviço, ou quando a passagem para a inatividade for motivada por incapacidade definitiva., fará jus ao valor de uma remuneração correspondente à última classe que exercia na atividade.
 
-**§ 10** Quando a passagem para a inatividade for motivada por incapacidade definitiva sem relação de causa e efeito com o serviço, a remuneração de que trata este artigo será proporcional aos anos de serviço computáveis para a inatividade.
+**§ 1º** Quando a passagem para a inatividade for motivada por incapacidade definitiva sem relação de causa e efeito com o serviço, a remuneração de que trata este artigo será proporcional aos anos de serviço computáveis para a inatividade.
 
-**§ 20** Quando a incapacidade definitiva tiver relação de causa e efeito com as condições inerentes ao serviço, será devida uma remuneração igual ao da classe imediata a que possuía na ativa, ou com um acréscimo de 20% (vinte por cento), em se tratando de Policial Civil do Estado de última classe.
+**§ 2º** Quando a incapacidade definitiva tiver relação de causa e efeito com as condições inerentes ao serviço, será devida uma remuneração igual ao da classe imediata a que possuía na ativa, ou com um acréscimo de 20% (vinte por cento), em se tratando de Policial Civil do Estado de última classe.
 
 **Art. 23.** O Policial Civil do Estado passará para a inatividade aos 30 (trinta) Oll mais anos de contribuição, se homem, e 25 (vinte e cinco) ou mais anos de contribuição, se mulher, desde que conte, pelo menos, 20 (vinte) anos de tempo efetivo de serviço estritamente policial, percebendo remuneração da classe imediatamente superior a que pertencia e um acréscimo de 20%(vinte por cento) sobre o provento caso esteja na classe especial.
 
-**§ 10** O Policial Civil do Estado, fará jus a provento igual à remuneração integral da classe imediatamente superior, ou a um acréscimo de 20% (vinte por cento) sobre o provento, se a contribuição previdenciária houver incidido sobre a classe imediatamente superior, ou remuneração normal acrescida de 20% (vinte por cento) para o Policial Civil do Estado na última classe, nos últimos cinco anos que • antecederam a passagem para a inatividade, cabendo: c/- ~',
+**§ 1º** O Policial Civil do Estado, fará jus a provento igual à remuneração integral da classe imediatamente superior, ou a um acréscimo de 20% (vinte por cento) sobre o provento, se a contribuição previdenciária houver incidido sobre a classe imediatamente superior, ou remuneração normal acrescida de 20% (vinte por cento) para o Policial Civil do Estado na última classe, nos últimos cinco anos que • antecederam a passagem para a inatividade, cabendo: c/- ~',
 
 $..:
 
@@ -361,9 +363,9 @@ GOVERNAOORIA
 
 **Art. 32.** Quando o Policial Civil do Estado for considerado desaparecido nos termos da lei, quando em atividade, sua remuneração será depositada em conta Poupança a disposição do juízo da Vara' da Fazenda Pública, cuja liberação ficará condicionada ao correspondente alvará judicial.
 
-**§ 10** No caso previsto neste artigo, decorridos 06 (seis) meses, do ato declaratório do desaparecimento, far-se-á habilitação dos beneficiários à pensão, cessando o pagamento da remuneração.
+**§ 1º** No caso previsto neste artigo, decorridos 06 (seis) meses, do ato declaratório do desaparecimento, far-se-á habilitação dos beneficiários à pensão, cessando o pagamento da remuneração.
 
-**§ 20** Reaparecendo o Policial Civil do Estado, e apuradas as causas de seu afastamento, caber-Ihe-á, se for o caso, o pagamento da diferença entre a que faria jus se tivesse permanecido em serviço, e a remuneração paga aos seus dependentes, ou à pensão paga aos seus bencficiários. \'
+**§ 2º** Reaparecendo o Policial Civil do Estado, e apuradas as causas de seu afastamento, caber-Ihe-á, se for o caso, o pagamento da diferença entre a que faria jus se tivesse permanecido em serviço, e a remuneração paga aos seus dependentes, ou à pensão paga aos seus bencficiários. \'
 
 **Art. 33.** As despesas decorrentes do cumprimento da presente Lei, correrão à conta das dotações orçamentárias de Pessoal da Secretaria de Estado da Segurança, Defesa e Cidadania.
 

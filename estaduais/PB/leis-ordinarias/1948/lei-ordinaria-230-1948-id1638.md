@@ -125,7 +125,7 @@ d) reversão
 
 **Art. 21** - A admissão de diarista será feita, res peitado o limite do crédito próprio, mediante proposta do diretor da repartição ou chefe do serviço, encaminhada pelo res pectivo Secretário ao Departamento do Serviço Publico, que a submeterá à aprovação do Governador do Estado.
 
-**§ 18** - A proposta indicará o local, a natureza do trabalho e o crédito e será acompanhada dos seguintes documen tos :
+**§ 1º** - A proposta indicará o local, a natureza do trabalho e o crédito e será acompanhada dos seguintes documen tos :
 
 a) atestado de boa conduta firmado por pessoa 1 dônea;
 
@@ -133,7 +133,7 @@ b) atestado de capacidade para o desempenho da função;
 
 c) atestado de vacina.
 
-**§ 22** - Aprovada a proposta, o D.S.P. providencia rá a sua publicação no órgão oficial, dará ciência ao Chefe do serviço para a expedição da portaria de admissão e promoveráa abortura do assentamento individual.
+**§ 2º** - Aprovada a proposta, o D.S.P. providencia rá a sua publicação no órgão oficial, dará ciência ao Chefe do serviço para a expedição da portaria de admissão e promoveráa abortura do assentamento individual.
 
 - 6 -
 
@@ -159,15 +159,15 @@ Art. 2l! - No fim de cada ano, os chefes de servi ço enviarão ao D.S.P., as re
 
 **Art. 30** - A melhoria de salário só poderá ocor - rer quendo houver vaga na referência imediatamente superior da respectiva série funcional da Tabela Numérica de Mensalistas.
 
-**§ 12** - Somente depois de dois anos de interstí - cio na referência, poderá o mensalista obter melhoria de salá rio.
+**§ 1º** - Somente depois de dois anos de interstí - cio na referência, poderá o mensalista obter melhoria de salá rio.
 
-**§ 22** - sem o interstício, só poderá o mensalista ter melhoria de salário se na mosma referência e série funcio nalnenum outro houver completado, não podendo, porém, nêste caso obter nova melhoria de salário antes de decorridos dois anos•
+**§ 2º** - sem o interstício, só poderá o mensalista ter melhoria de salário se na mosma referência e série funcio nalnenum outro houver completado, não podendo, porém, nêste caso obter nova melhoria de salário antes de decorridos dois anos•
 
 **Art. 31** - A melhoria de salário será proposta pe lo chefe do serviço, por intermédio do D.S.P..
 
 **§ 1º** - O D.S.P. examinerá a proposta e a subme - terá, com perecer, à aprovação do Governador do Estado.
 
-**§ 22** - Aprovada a proposta, o D.S.P. promoverá a expedição da portaria para assinatura do Secretário ou diri - rente de órgão diretamente subordinado ao Exocutivo; a publi cação de ato; a anotação no assentamento individual, e a co-
+**§ 2º** - Aprovada a proposta, o D.S.P. promoverá a expedição da portaria para assinatura do Secretário ou diri - rente de órgão diretamente subordinado ao Exocutivo; a publi cação de ato; a anotação no assentamento individual, e a co-
 
 - 8 - municação do Departamento da Fazenda. CAPITULC VII Da Transferência
 

@@ -51,7 +51,7 @@ g) certificado de aprovação en exame de admissão ou vestibular, nos termos de
 
 - 242 - - 3 - tico for-se-á mediente concurso efetuado na forma da Legislação en vi-
 
-**§ 20** - Enquanto não foren providos na forma do pará- gréfico interior, os cargos de Professor Catedrático poderão ser ocupa dos interinamente.
+**§ 2º** - Enquanto não foren providos na forma do pará- gréfico interior, os cargos de Professor Catedrático poderão ser ocupa dos interinamente.
 
 **Art. 7º** - Fica crinda a função de Diretor da Escol a de Profensores, con a gratificação anual de N 12.000,00 (doze mil cry zeiros), que será exercida por un professor da iscola designado pelolo vernador do Estado.
 
@@ -59,11 +59,11 @@ g) certificado de aprovação en exame de admissão ou vestibular, nos termos de
 
 **Art. 9º** - Os professores dos Colégios Estaduais de João Pessoa e Campina Grande, são obrigados a ministrar, no máximo, do ze (12) nulas semanais de cada matéria de que é titular, podendo acumu lar até duas (2) cadeiras, observadas as disposições legais em vigor.
 
-**§ 18** - Par efeito da remuneração, consideram-se 2œ3 turnos escolares: o diurno e o noturno.
+**§ 1º** - Par efeito da remuneração, consideram-se 2œ3 turnos escolares: o diurno e o noturno.
 
-**§ 20** - As disciplinas de turno da noite serão regi - das pelos titulares das respectivas disciplinas no turno do dia.
+**§ 2º** - As disciplinas de turno da noite serão regi - das pelos titulares das respectivas disciplinas no turno do dia.
 
-**§ 38** - Paro efeito de remuneração, poderão ser consi deredas uma só disciplina, ou disciplinas distintas, de acôrdo com as necessidades do ensino, Histório Geral e do Brosil, Geografin Geral e do Brosil, Trabalhos Nanuais e Economia Doméstica. 5 4e - As nulos de coda matéria que excederen o núme ro de doze (12), serão remmerados à razão de r$ 30,00 (trinta cruzeiros) por hora de trebalho, considerendo-se como tal cinquenta (50) minutos de aula durante o dia e quarenta (40) à noite. 3 5º - Em nenhuna hipótese poderá o núnero de aulas extroordinárias exceder de cinco (5) por dia. 3 69 - O Diretor do Colégio, quando ocupente do car- So de Professor, fico obrigado a ministrar uma aula por dia.
+**§ 3º** - Paro efeito de remuneração, poderão ser consi deredas uma só disciplina, ou disciplinas distintas, de acôrdo com as necessidades do ensino, Histório Geral e do Brosil, Geografin Geral e do Brosil, Trabalhos Nanuais e Economia Doméstica. 5 4e - As nulos de coda matéria que excederen o núme ro de doze (12), serão remmerados à razão de r$ 30,00 (trinta cruzeiros) por hora de trebalho, considerendo-se como tal cinquenta (50) minutos de aula durante o dia e quarenta (40) à noite. 3 5º - Em nenhuna hipótese poderá o núnero de aulas extroordinárias exceder de cinco (5) por dia. 3 69 - O Diretor do Colégio, quando ocupente do car- So de Professor, fico obrigado a ministrar uma aula por dia.
 
 - 243 - - 4 -
 
@@ -79,9 +79,9 @@ g) certificado de aprovação en exame de admissão ou vestibular, nos termos de
 
 **Art. 14°** - O ingresso na classe O, inicial da carrei ra de Professor; será feito mediante concurso realizado pelo Departa - mento do Serviço Público, observadas na normas regulamentares.
 
-**§ 19** - Enquanto existiren ocupantes efetivos de car- cos da classe B, ora extinta, as vagas verificadas na classe C serão preenchidas com a promoção dos atuais ocupantes da classe B.
+**§ 1º** - Enquanto existiren ocupantes efetivos de car- cos da classe B, ora extinta, as vagas verificadas na classe C serão preenchidas com a promoção dos atuais ocupantes da classe B.
 
-**§ 29** - No provimento da classe inicial da carreirade Professor, os interinos e os extranumerários que exercem, como nensa - listas, a função de Regentes de Classe, há nais de cinco anos, serão a proveitados, mediante concurso de títulos.
+**§ 2º** - No provimento da classe inicial da carreirade Professor, os interinos e os extranumerários que exercem, como nensa - listas, a função de Regentes de Classe, há nais de cinco anos, serão a proveitados, mediante concurso de títulos.
 
 **Art. 159** - A partir de data de publicação desta Lei nenhuma nomeação poderá ser feita para as vagas que ocorrerem na clas-
 

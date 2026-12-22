@@ -31,7 +31,7 @@ Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
 "Art. 4° .. o •••• ••••••••••••• • •••••••• •• •••••••••••••••••••••••••••••••• , •••••••••
 
-**§ 10** ...................................................... " ........................ .
+**§ 1º** ...................................................... " ........................ .
 
 **§ 2°** O Conselho reunir-se-á ordinariamente na última semana dos meses de fevereiro e agosto, em dia, hora e local a ser comunicado com antecedência mínima de 48 (quarenta e oito) horas, e, extraordinariamente, a qualquer tempo por convocação de seu Presidente ou do Secretário de Estado do Turismo e do Desenvolvimento Econômico.
 

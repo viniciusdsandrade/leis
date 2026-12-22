@@ -23,9 +23,9 @@ O Presidente da Assembléia faz saber que o Poder Legislativo do Estado decreta 
 
 **Art. 1º** - O iten II, do art. 203, da lei no 952, de 5 de Novembro de 1953, passa a ter a seguinte redação: "II - a pedido, quando contar trinta (30) anos de serviço%
 
-**Art. 29** - Fica acrescentado ao referido artigo 205, um R$ rágraio com a seguinte redação: "§ 38 - estendem-se aos funcionários das autarquias •sta- duais, os dispositivos do presente artigoại
+**Art. 2º** - Fica acrescentado ao referido artigo 205, um R$ rágraio com a seguinte redação: "§ 38 - estendem-se aos funcionários das autarquias •sta- duais, os dispositivos do presente artigoại
 
-**Art. 30** - O art. 210 da citada lei passa a ter a seguinte redação: "Art. 210 - O funcionário que contar trinta (30) anos de serviço será aposentado:
+**Art. 3º** - O art. 210 da citada lei passa a ter a seguinte redação: "Art. 210 - O funcionário que contar trinta (30) anos de serviço será aposentado:
 
 I - com provento correspondente ao vencimento ou remumera ção da classe imediatamente superior;
 
@@ -37,4 +37,4 @@ IV - com as vantagens de Conterño ou da Pração GratIFIando, desde que tenha �
 
 - 2 -
 
-**Art. 48** - Esta lai entrará en vigor na data de sua pabli cação, revogadas as disposições en contrário. Paço da Assembléia Legislativa do Istado da Paraíba, 23 de Dezembro de 1957• PRESIDANNE lebesisa 18 SPERSTERIO 28 SECRETÁRIO
+**Art. 4º** - Esta lai entrará en vigor na data de sua pabli cação, revogadas as disposições en contrário. Paço da Assembléia Legislativa do Istado da Paraíba, 23 de Dezembro de 1957• PRESIDANNE lebesisa 18 SPERSTERIO 28 SECRETÁRIO

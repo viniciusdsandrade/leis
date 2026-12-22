@@ -55,9 +55,9 @@ V - 50% (cinquenta por cento) para ocorrer às despesas acrescidas na forma do a
 
 **§ 20** - Quando, em determinado processo, não houver intervenção de qualquer dos Servidores ou Serventuários a que alude o parágrafo anterior, a quota que lhe seria destinada serã distribuída proporcionalmente entre os demais. Art,29 - O cumprimento dos prazos estabeleci dos em lei assegurará a percepção em dobro da vantagem prevista no artigo anterior.
 
-**§ 19** - A apuração do cumprimento de prazos, para os fins de que trata este artigo, far-se-á por ocasião do recolhimento do débito respectivo.
+**§ 1º** - A apuração do cumprimento de prazos, para os fins de que trata este artigo, far-se-á por ocasião do recolhimento do débito respectivo.
 
-**§ 29** - Em relação aos processos em curso para os efeitos da percepção da vantagem prevista neste artigo não serão considerados os atos praticados antes da vigência desta lei.
+**§ 2º** - Em relação aos processos em curso para os efeitos da percepção da vantagem prevista neste artigo não serão considerados os atos praticados antes da vigência desta lei.
 
 **Art. 39** - 0 saldo que porventura remanescer a pós a distribuição da vantagem de que trata esta lei revertera ao Tesouro do Estado.
 

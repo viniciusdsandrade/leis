@@ -85,11 +85,11 @@ II - Desenvolvimento Econômico; - 1 (um) membro;
 
 III- Ciência e Tecnologia; 1 (um) membro.
 
-**§ 28** - Três (3) membros, portadores do título de Doutor ou equi valente, serão escolhidos pelo Governador do Estado dentre os indica - dos em listastríplices apresentados conjuntamente pelos demais Institu tos de Ensino Superior e de Pesquisa da rede Pública, em funcionamento permanente no Estado de Alagoas.
+**§ 2º** - Três (3) membros, portadores do título de Doutor ou equi valente, serão escolhidos pelo Governador do Estado dentre os indica - dos em listastríplices apresentados conjuntamente pelos demais Institu tos de Ensino Superior e de Pesquisa da rede Pública, em funcionamento permanente no Estado de Alagoas.
 
-**§ 38** - Três (3) membros, portadores do titulo de Doutor ou equi valente, Serão escolhidos pelo Governador do Estado dentre os indica - dos em lista tríplice pela Universidade Federal de Alagoas, sendo: - 1 (um) da área de Ciências Exatas, Naturais e Tecnológi- ' cas, 11 - 1 (um) da área de Ciências Sociais, Humanas e Artes; ¡Il- 1 (um) da área de Ciências Biológicas e da Saúde.
+**§ 3º** - Três (3) membros, portadores do titulo de Doutor ou equi valente, Serão escolhidos pelo Governador do Estado dentre os indica - dos em lista tríplice pela Universidade Federal de Alagoas, sendo: - 1 (um) da área de Ciências Exatas, Naturais e Tecnológi- ' cas, 11 - 1 (um) da área de Ciências Sociais, Humanas e Artes; ¡Il- 1 (um) da área de Ciências Biológicas e da Saúde.
 
-**§ 49** - Para efeito deste artigo o título de Doutor, ou seu equi valente, é aquele reconhecido pela Universidade Federal de Alagoas.
+**§ 4º** - Para efeito deste artigo o título de Doutor, ou seu equi valente, é aquele reconhecido pela Universidade Federal de Alagoas.
 
 **Art. 9º** - O mandato de cada Conselheiro será de 6 (seis) anos, não podendo ser renovado.
 
@@ -131,13 +131,13 @@ VII-fixar o número de Assessores Técnico-Científicos. § le - O Conselho Supe
 
 **§ 4º** - O Diretor Científico será indicado pelo Conselho Supe - rior, com mandato de 2 (dois) anos podendo ser reconduzido somente • uma vez.
 
-**§ 58** - O Diretor Científico será necessariamente portador do '
+**§ 5º** - O Diretor Científico será necessariamente portador do '
 
 título de Doutor ou equivalente..
 
 **§ 6º** - A função de Diretor Científico não será remunerada.
 
-**§ 70** - Ao Diretor Científico compete escolher os membros da Assessoria Técnico-Científica.
+**§ 7º** - Ao Diretor Científico compete escolher os membros da Assessoria Técnico-Científica.
 
 **§ 8º** - O Diretor Científico é membro nato da Assessoria Técnico-Científica.
 
@@ -181,7 +181,7 @@ II - orientar e auxiliar o Conselho Administrativo e ' Científico no cumpriment
 
 em casos especiais.
 
-**§ 30** - A função de Assessor Técnico-Científico não será remune
+**§ 3º** - A função de Assessor Técnico-Científico não será remune
 
 § 4e - Os recursos contra as decisões da Assessoria Técnico-Ci rada. entífica serão apreciados e decididos pelo Conselho Superior. CAPITULO IV DO PESSOAL E SUAS ATRIBUIÇÕES
 

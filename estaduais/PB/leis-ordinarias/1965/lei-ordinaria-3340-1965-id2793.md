@@ -47,15 +47,15 @@ V - (VETADO) ...
 
 **Art. 6º** - (VETADO) ...
 
-**Art. 79** - Será concedida a título de auxílio-fune ral, à família do oficial ou praga da Polícia Militar, que vier a falecer, a importância correspondente a um (1) mês de vencimen tos.
+**Art. 7º** - Será concedida a título de auxílio-fune ral, à família do oficial ou praga da Polícia Militar, que vier a falecer, a importância correspondente a um (1) mês de vencimen tos.
 
-**Art. 80** - As diárias a que se refere o art. 32 do
+**Art. 8º** - As diárias a que se refere o art. 32 do
 
 Decreto-Lei nº 1120, de l de junho de 1943, passarão a vigorar com os seguintes valores: Oficial superior 2.000 Capitão ..... 1.400 . .... 19 e 20 Tenentes 1.200
 
 Subtenentes e Sargentos Cabos e Soldados
 
-**Art. 99** - Somente se permitirá descontos dos vencimentos dos oficiais, que tenha sido previsto em lei, ou por éles expressamente autorizado.
+**Art. 9º** - Somente se permitirá descontos dos vencimentos dos oficiais, que tenha sido previsto em lei, ou por éles expressamente autorizado.
 
 **Art. 10** - Os quadros e mapas anexos ficam fazendo parte integrante desta Lei. Art. ll - A presente Lei entrará en vigor a par - tir de le de janeiro do corrente exercício, revogadas as dispo - sições em contrário.
 

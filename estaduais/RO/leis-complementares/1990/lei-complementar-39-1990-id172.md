@@ -39,9 +39,9 @@ Lei Complementar de modo a assegurar ao Funcionário Público o seu desenvolvime
 
 **Art. 4º** - Os cargos públicos, criados por lei, terão denominação própria, número certo e serão pagos pelos co fres públicos para provimento em caráter efetivo ou em comissão.
 
-**§ 10** - Cargo, como posto de trabalho, é conjunto de atribuições, deveres e responsabilidades, compatíveis com a estrutura organizacional, cometida a um funcionario.
+**§ 1º** - Cargo, como posto de trabalho, é conjunto de atribuições, deveres e responsabilidades, compatíveis com a estrutura organizacional, cometida a um funcionario.
 
-**§ 20** - Os cargos efetivos serão providos me diante prévio e adequado concurso público de provas e titulos. $ 3º - Os cargos em comissão, de livre pro vimento e exoneração pela autoridade competente, são os declarados no plano de carreira, obedecida a proibição de nomeação de parentes até o 2° Grau.
+**§ 2º** - Os cargos efetivos serão providos me diante prévio e adequado concurso público de provas e titulos. $ 3º - Os cargos em comissão, de livre pro vimento e exoneração pela autoridade competente, são os declarados no plano de carreira, obedecida a proibição de nomeação de parentes até o 2° Grau.
 
 **Art. 5º** - Os cargos públicos são acessíveis aos brasileiros que preencham os requisitos estabelecidos em lei.
 
@@ -137,9 +137,9 @@ III - em caráter temporário, para substitutos de cargos em comissão.
 
 **Art. 19** - E requisito indispensavel para a ascensão, a aprovação em concurso interno, realizado simultanea mente com o concurso público, observados os mesmos critérios.
 
-**§ 19** - Cinquenta por cento das vagas exis tentes e fixadas no edital do concurso público serão reservadas aos funcionários da carreira, candidatos a ascensão, os quais terão clas sificação distinta dos demais concorrentes.
+**§ 1º** - Cinquenta por cento das vagas exis tentes e fixadas no edital do concurso público serão reservadas aos funcionários da carreira, candidatos a ascensão, os quais terão clas sificação distinta dos demais concorrentes.
 
-**§ 29** - As vagas destinadas a ascensão fun cional que não forem providas serão imediatamente destinadas ao de mais candidatos habilitados na primeira etapa.
+**§ 2º** - As vagas destinadas a ascensão fun cional que não forem providas serão imediatamente destinadas ao de mais candidatos habilitados na primeira etapa.
 
 **Art. 20** - Além de outros requisitos apu rados em processos seletivo específico, são ainda indispensáveis pa ra o acesso, os seguintes:
 
@@ -179,9 +179,9 @@ derá de prova de capacidade física e mental mediante inspeção por junta méd
 
 **Art. 27** - Na ocorrência de vaga no Quadro de Pessoal do Estado, o aproveitamento terá preferência sobre as demais formas de provimento.
 
-**§ 10** - Havendo mais de um concorrente à mes ma vaga, terá preferência o de maior tempo de disponibilidade e, em caso de empate, o de maior tempo de serviço público estadual.
+**§ 1º** - Havendo mais de um concorrente à mes ma vaga, terá preferência o de maior tempo de disponibilidade e, em caso de empate, o de maior tempo de serviço público estadual.
 
-**§ 29** - O aproveitamento far-se-á a pedido ou "ex-offício", no interesse da administração.
+**§ 2º** - O aproveitamento far-se-á a pedido ou "ex-offício", no interesse da administração.
 
 **Art. 28** - Será tornado sem efeito o aprovei tamento e cassada a disponibilidade se o funcionário não tomar pos se no prazo legal, salvo por motivo de doença comprovada em inspe ção médica por órgão oficial ou de exercício de mandato eletivo, ca so em que ficará adiada até 15 (quinze) dias úteis, após a cessa ção do impedimento.
 
@@ -189,9 +189,9 @@ derá de prova de capacidade física e mental mediante inspeção por junta méd
 
 **Art. 29** - Reversão é o retorno à atividade de funcionário aposentado por invalidez, quando insubsistentes os motivos determinantes da aposentadoria, dependendo sempre da exis tência de vaga.
 
-**§ 19** - A reversão da-se-á a requerimento do interessado ou "ex-offício".
+**§ 1º** - A reversão da-se-á a requerimento do interessado ou "ex-offício".
 
-**§ 29** - Em nenhum caso dar-se-á no mesmo car go ou no resultante de sua transformação.
+**§ 2º** - Em nenhum caso dar-se-á no mesmo car go ou no resultante de sua transformação.
 
 **Parágrafo único** - Em hipótese alguma, a re versão poderá ser decretada em cargo de vencimento ou remuneração inferior ao provento de inatividade, excluídas, para este efeito, as vantagens ja incoporadas por força de legislação anterior.
 
@@ -261,9 +261,9 @@ III - o Secretário de Estado da Administra ção e Recursos Humanos, aos demais
 
 Art 46 - A posse em cargo público depen derá de prévia inspeção médica oficial.
 
-**§ 19** - A deficiência fisica, comprovada mente estacionária, não impedirá a posse desde que não obste o de sempenho normal das atribuições do cargo.
+**§ 1º** - A deficiência fisica, comprovada mente estacionária, não impedirá a posse desde que não obste o de sempenho normal das atribuições do cargo.
 
-**§ 29** - Ao funcionário admitido nos ter mos do parágrafo anterior não se concederá quaisquer vantagens, di reitos ou benefícios em razão da deficiência existente à época da admissão.
+**§ 2º** - Ao funcionário admitido nos ter mos do parágrafo anterior não se concederá quaisquer vantagens, di reitos ou benefícios em razão da deficiência existente à época da admissão.
 
 **Art. 47** - A posse dar-se-á mediante pro curação específica em caso de doença comprovada.
 
@@ -271,7 +271,7 @@ Art 46 - A posse em cargo público depen derá de prévia inspeção médica ofi
 
 **Art. 48** - Exercício é o efetivo desempe nho das atribuições do cargo.
 
-**§ 10** - Também é considerado em exercício o servidor sob licença para o exercício do mandato sindical.
+**§ 1º** - Também é considerado em exercício o servidor sob licença para o exercício do mandato sindical.
 
 11.
 
@@ -285,11 +285,11 @@ II - publicação oficial do ato, nos demais casos;
 
 III - cessação do impodimento, na hipótese do artigo 47.
 
-**§ 10** - A promoção não interrompe o exercí cio que e contado da nova classe, a partir da data da publicação do respectivo ato.
+**§ 1º** - A promoção não interrompe o exercí cio que e contado da nova classe, a partir da data da publicação do respectivo ato.
 
-**§ 22** - A pessoa nomeada que não entrar em exercício do cargo no prazo legal terá o ato nomeatório sem efeito. ¡ para
+**§ 2º** - A pessoa nomeada que não entrar em exercício do cargo no prazo legal terá o ato nomeatório sem efeito. ¡ para
 
-**§ 30** - 0 responsável pelo controle fins do disposto no parágrafo anterior, deverá informar à autorida de competente a não assunção do cargo, devendo ser responsabiliza do caso haja omissão de informação.
+**§ 3º** - 0 responsável pelo controle fins do disposto no parágrafo anterior, deverá informar à autorida de competente a não assunção do cargo, devendo ser responsabiliza do caso haja omissão de informação.
 
 **Art. 50** - Somente em casos especiais e me diante prévia e expressa autorização do Chefe do Poder Executivo, o funcionário poderá ter exercício fora do órgão de sua lotação e des de que seja exclusivamente com ônus para o órgão requisitante.
 
@@ -297,9 +297,9 @@ III - cessação do impodimento, na hipótese do artigo 47.
 
 **Art. 51** - O cargo de provimento efetivo fica sujeito a quarenta horas semanais trabalho, salvo quando a lei estabelecer duração diversa.
 
-**§ 10** - Além do cumprimento no disposto des te artigo, o exercício de cargo em comissão exigirá do seu ocupan te integral dedicação ao serviço, podendo ser convocado sempre que houver interesse dos serviços.
+**§ 1º** - Além do cumprimento no disposto des te artigo, o exercício de cargo em comissão exigirá do seu ocupan te integral dedicação ao serviço, podendo ser convocado sempre que houver interesse dos serviços.
 
-**§ 20** - Em regulamento específico, o Chefe do Poder Executivo estabelecera jornada de trabalho dos docentes,
+**§ 2º** - Em regulamento específico, o Chefe do Poder Executivo estabelecera jornada de trabalho dos docentes,
 
 12.
 
@@ -483,7 +483,7 @@ I - a título de compensação das despesas motivadas pela viagem e instalação
 
 II - para fazer face a despesas de viagem fora do País, em objeto de serviço.
 
-**§ 19** - A ajuda de custo é calculada bre a remuneração do funcionário, na importância correspondente até 03 (tres) meses, conforme estabelecer o Regulamento a ser blicado em 30 (trinta) dias.
+**§ 1º** - A ajuda de custo é calculada bre a remuneração do funcionário, na importância correspondente até 03 (tres) meses, conforme estabelecer o Regulamento a ser blicado em 30 (trinta) dias.
 
 **§ 2°** - Quando de tratar de viagem para fora do País, compete ao Chefe do Poder Executivo, o arbitramento da ajuda de custo, independentemente do limite correspondente a es se Poder, estabelecendo que:
 
@@ -571,23 +571,23 @@ XV - LIMINAR CONCEDIDA.
 
 XVI - LIMINAR CONCEDIDA.
 
-**§ 19** - Os adicionais e gratificações de que trata esta seção incidirão sobre o vencimento acrescido das vantagens de caráter permanente, sempre que não for estabelecida outra forma em lei.
+**§ 1º** - Os adicionais e gratificações de que trata esta seção incidirão sobre o vencimento acrescido das vantagens de caráter permanente, sempre que não for estabelecida outra forma em lei.
 
-**§ 29** - Aos funcionários designados como membros de comissão de provas ou concursos públicos ou quando no desempenho de atividade de professor ou orientador em programas de formação ou de aperfeiçoamento, e, desde que, fora do horário nor mal de expediente, será concedida uma gratificação por encargos de cursos ou concursos à base de 10% (dez por cento), calculado na for ma do § 19 deste artigo, a ser regulamentada pelo Poder Executivo.
+**§ 2º** - Aos funcionários designados como membros de comissão de provas ou concursos públicos ou quando no desempenho de atividade de professor ou orientador em programas de formação ou de aperfeiçoamento, e, desde que, fora do horário nor mal de expediente, será concedida uma gratificação por encargos de cursos ou concursos à base de 10% (dez por cento), calculado na for ma do § 19 deste artigo, a ser regulamentada pelo Poder Executivo.
 
-**§ 30** - Aos funcionários designados para participar do Conselho de Recursos Fiscais será concedida uma gra tificação por participação em órgão de deliberação coletiva, obser vada a legislação específica.
+**§ 3º** - Aos funcionários designados para participar do Conselho de Recursos Fiscais será concedida uma gra tificação por participação em órgão de deliberação coletiva, obser vada a legislação específica.
 
-**§ 40** - LIMINAR CONCEDIDA.
+**§ 4º** - LIMINAR CONCEDIDA.
 
 ###### Subseção I Do Adicional por Tempo de Serviço
 
 **Art. 85** - O adicional por tempo de servi ço será devido à razão de 2¿ (dois por cento) por ano de efetivo serviço incidente sobre a sua remuneração.
 
-**§ 10** - O funcionário fará jus ao adicio nal a partir do mês em que completar o anuênio.
+**§ 1º** - O funcionário fará jus ao adicio nal a partir do mês em que completar o anuênio.
 
 22.
 
-**§ 22** - Quando da passagem do funcionário à inatividade, a incorporação da gratificação adicional será inte gral, se decretada a aposentadoria com proventos correspondentes à totalidade do vencimento ou da remunerçaão e proporcional ao tempo de serviço, na hipótese de assim ser a mesma estabelecida.
+**§ 2º** - Quando da passagem do funcionário à inatividade, a incorporação da gratificação adicional será inte gral, se decretada a aposentadoria com proventos correspondentes à totalidade do vencimento ou da remunerçaão e proporcional ao tempo de serviço, na hipótese de assim ser a mesma estabelecida.
 
 **Art. 86** - O funcionário que exercer le gal e acumulativamente mais de um cargo, terá direito à gratifica ção adicional em relação a cada um deles isoladamente.
 
@@ -627,15 +627,15 @@ Subseção Do Adicional de Férias será
 
 24.
 
-**§ 10** - A bonificação natalina será paga até o dia 20 (vinte) do mês de dezembro, juntamente com a respecti va remuneração ou proventos.
+**§ 1º** - A bonificação natalina será paga até o dia 20 (vinte) do mês de dezembro, juntamente com a respecti va remuneração ou proventos.
 
-**§ 29** - LIMINAR CONCEDIDA.
+**§ 2º** - LIMINAR CONCEDIDA.
 
 **Art. 94** - Quando o funcionario perceber, além do vencimento ou remuneração fixa, parte variável, a bonifica ção natalina corresponderá à soma da parte fixa mais a media arit mética da parte variável paga até o mês de novembro, inclusive.
 
-**§ 10** - No caso de acumulação constitucio nal, será devida a bonificação natalina em ambos os cargos ou fun ções.
+**§ 1º** - No caso de acumulação constitucio nal, será devida a bonificação natalina em ambos os cargos ou fun ções.
 
-**§ 29** - A bonificação natalina não será levada em conta para efeito de contribuição previdenciária.
+**§ 2º** - A bonificação natalina não será levada em conta para efeito de contribuição previdenciária.
 
 ###### Subseção VIII Da Gratificação de Produtividade
 
@@ -647,7 +647,7 @@ I - aos Auditores de Tributos EstẺ duais, código NS-308, o valor corresponden
 
 II - aos Assistentes Técnico-Tributários, código NS-349, aos Agentes de Arrecadação, cód. NM-202, aos Auxi liares de Serviços Fiscais, cód. NE-131, e aos Fiscais da Secreta ria de Estado do Meio Ambiente e Desenvolvimento Regional, Secreta ria de Estado da Saúde, Instituto de Pesos e Medidas do Estado- -IPEM, Departamento Estadual de Trânsito - DETRAN, Polícia Militar e Corpo de Bombeiros, o valor correspondente ao número de pontus obtidos no mês, computados na forma disciplinada em Resolução dos respectivos Secretários de Estado, Diretores das Autarquias ou Co mandante da Polícia Militar, à razão de 0,10 (dez centésimos) da Unidade Padrão Fiscal do Estado de Rondônia - UPF/RO, por ponto, até o limite máximo de 500 (quinhentos) pontos, podendo os pontos excedentes ao limite máximo, serem computados nos meses subsequen tes, não podendo os pontos excedentes serem superiores à 20% (vin te por cento) do limite máximo estabelecido. categorias
 
-**§ 19** - Aos integrantes das mencionadas nos incisos I e II deste artigo, investidos em cargos de confiança, em comissão ou em serviços considerados relevantes pela administração fazendária, é devida a gratificação a que se re fere este artigo.
+**§ 1º** - Aos integrantes das mencionadas nos incisos I e II deste artigo, investidos em cargos de confiança, em comissão ou em serviços considerados relevantes pela administração fazendária, é devida a gratificação a que se re fere este artigo.
 
 **§ 29** - As Resoluções a que se referem os incisos I e II deste artigo serão elaboradas por comissão designa da pelo Secretário de Estado da Econômia e Planejamento, de livre escolha entre os integrantes das mencionadas categorias.
 
@@ -673,7 +673,7 @@ a) 30% (trinta por cento) sobre o venci mento base aos cargos de Auditor Fiscal 
 
 b) LIMINAR CONCEDIDA.
 
-**§ 22** - As gratificações baseadas nos incisos II, III e IV, deste artigo não são acumuláveis.
+**§ 2º** - As gratificações baseadas nos incisos II, III e IV, deste artigo não são acumuláveis.
 
 **§ 3º** - Por ato do Poder Executivo será regulamentada a Gratificação Especial, a ser publicada em 30 (trin ta) dias. $ 49 - LIMINAR CONCEDIDA.
 
@@ -719,9 +719,9 @@ RONDÔNIA GOVERNO DO ESTADO DE
 
 **Art. 104** - Independente de solicitação, será pago ao funcionário por ocasião das férias um adicional de pe 1o menos 1/3 (um terço) da remuneração correspondente ao periodo de férias.
 
-**§ 10** - No caso de o funcionário exercer função de direção, chefia, assessoramento ou assistência ou ocupar cargo em comissão, a respectiva vantagem será calculada sobre a re muneração que estiver auferindo.
+**§ 1º** - No caso de o funcionário exercer função de direção, chefia, assessoramento ou assistência ou ocupar cargo em comissão, a respectiva vantagem será calculada sobre a re muneração que estiver auferindo.
 
-**§ 20** - As licenças para mandato sindical e qualificação profissional serão remuneradas.
+**§ 2º** - As licenças para mandato sindical e qualificação profissional serão remuneradas.
 
 **Art. 105** - O funcionário em regime de acumulação legal, receberá o adicional de ferias calculado sobre a remuneração dos dois cargos.
 
@@ -775,13 +775,13 @@ IX - para aperfeiçoamento e qualificação profissional.
 
 30 .
 
-**§ 10** - São condições indispensáveis para a concessão da licença prevista nesta seção:
+**§ 1º** - São condições indispensáveis para a concessão da licença prevista nesta seção:
 
 I - prova da doença em inspeção médica;
 
 II - ser indispensável a assistência pes soal do funcionário e que seja incompatível com o exercício simul tâneo do cargo.
 
-**§ 20** - A licença a que se refere este ar tigo será:
+**§ 2º** - A licença a que se refere este ar tigo será:
 
 I - com remuneração integral até o oita vo mês;
 
@@ -805,9 +805,9 @@ Seção Da Licença para o Serviço Militar
 
 **Art. 116** - O funcionário terá direito à licença para acompanhar o cônjuge ou companheiro que for deslocado para outro Estado da Federação, para o exterior ou para o exerci cio eletivo.
 
-**§ 10** - A licença será sem remuneração, sal vo se existir no novo local da residência, unidade pública esta dual onde possa o funcionário exercer as atividades do cargo em que estiver enquadrado.
+**§ 1º** - A licença será sem remuneração, sal vo se existir no novo local da residência, unidade pública esta dual onde possa o funcionário exercer as atividades do cargo em que estiver enquadrado.
 
-**§ 29** - A licença será concedida mediante pedido devidamente instruído que deverá ser renovado de 2 (dois) em 2 (dois) anos.
+**§ 2º** - A licença será concedida mediante pedido devidamente instruído que deverá ser renovado de 2 (dois) em 2 (dois) anos.
 
 ##### Seção IV Da Licença para Atividade Política
 
@@ -819,13 +819,13 @@ Seção Da Licença para o Serviço Militar
 
 **Art. 118** - O funcionário podera obter li cença sem vencimentos para tratar de interesses particulares, juízo da administração.
 
-**§ 10** - O funcionário aguardara em exer cício a concessão da licença.
+**§ 1º** - O funcionário aguardara em exer cício a concessão da licença.
 
-**§ 20** - A licença não perdurará por tempo superior a 2 (dois) anos e só poderá ser renovada depois de decor
+**§ 2º** - A licença não perdurará por tempo superior a 2 (dois) anos e só poderá ser renovada depois de decor
 
 32. ridos 02 (dois) anos do término da anterior, qualquer que seja o tempo de licença.
 
-**§ 30** - O disposto nesta seção não se apli ca ao funcionário em estário probatório.
+**§ 3º** - O disposto nesta seção não se apli ca ao funcionário em estário probatório.
 
 **Art. 119** - O funcionário poderá desistir da licença a qualquer iempo.
 
@@ -853,9 +853,9 @@ I - licença por motivo de doença em pes
 
 II - licença para atividade politica.
 
-**§ 10** - As faltas injustificadas ao servi ço retardarão a concessão da licença prevista neste artigo, na pro porção de um mês para cada falta.
+**§ 1º** - As faltas injustificadas ao servi ço retardarão a concessão da licença prevista neste artigo, na pro porção de um mês para cada falta.
 
-**§ 29** - Fara os efeitos deste artigo, sus pensão é a cessação temporária da contagem do tempo, sobrestando-a a contar do início de determinado ato juridico-administrativo a sua contagem a partir da cessação do mesmo.
+**§ 2º** - Fara os efeitos deste artigo, sus pensão é a cessação temporária da contagem do tempo, sobrestando-a a contar do início de determinado ato juridico-administrativo a sua contagem a partir da cessação do mesmo.
 
 **Art. 125** - Interrompe a contagem do tem po de serviço para efeito de apuração do quinquênio:
 
@@ -909,17 +909,17 @@ IV - por um dia ao mês para recebimento da remuneração salarial.
 
 **Art. 131** - Poderá ser concedido horário especial ao funcionário estudante, quando comprovada a incompatibi lidade entre o horário escolar e o da repartição, sem prejuízo do exercício do cargo.
 
-**§ 10** - Para efeito do disposto neste ar tigo, será exigida a compensação de horário na repartição, respeitada a duração semanal do trabalho.
+**§ 1º** - Para efeito do disposto neste ar tigo, será exigida a compensação de horário na repartição, respeitada a duração semanal do trabalho.
 
-**§ 29** - LIMINAR CONCEDIDA.
+**§ 2º** - LIMINAR CONCEDIDA.
 
 #### CAPÍTULO VII DO TEMPO DE SERVIÇO
 
 **Art. 132** - Será feita, em dias, a apura ção do tempo de serviço.
 
-**§ 19** - O número de dias será convertido em anos, considerando-se o ano como 365 (trezentos e sessenta e cin co) dias.
+**§ 1º** - O número de dias será convertido em anos, considerando-se o ano como 365 (trezentos e sessenta e cin co) dias.
 
-**§ 29** - Feita a conversão, os dias restan tes até 180 (cento e oitenta) não serão computados, arredondando-se para 01 (um) ano quando excederem a esse número, nos casos de cálcu los de proventos de aposentadoria proporcional e disponibilidade.
+**§ 2º** - Feita a conversão, os dias restan tes até 180 (cento e oitenta) não serão computados, arredondando-se para 01 (um) ano quando excederem a esse número, nos casos de cálcu los de proventos de aposentadoria proporcional e disponibilidade.
 
 **Art. 133** - Considera-se como efetivo exer cício, além das ausências previstas no artigo 130, o afastamento mo tivado por :
 
@@ -975,7 +975,7 @@ V - o tempo de serviço em atividade pri vada, vinculado à Previdência Social.
 
 **§ 1º** - O tempo de serviço somente será contado uma vez para cada efeito, vedada a acumulação do que tiver sido prestada concomitantemente.
 
-**§ 29** - Não será contado o tempo de ser viço que já tenha sido base para concessão de aposentadoria por outro sistema. $ 30 - Será paga pensão especial vitali cia, com vencimentos integrais, aos dependentes do servidor que vier a falecer em razão do serviço.
+**§ 2º** - Não será contado o tempo de ser viço que já tenha sido base para concessão de aposentadoria por outro sistema. $ 30 - Será paga pensão especial vitali cia, com vencimentos integrais, aos dependentes do servidor que vier a falecer em razão do serviço.
 
 **Art. 135** - Não será computado, para ne nhum efeito, o tempo:
 
@@ -989,7 +989,7 @@ III - da licença por motivo de afastamen to do cônjuge. CAPITULO VIII DO DIREI
 
 **Art. 137** - O requerimento é cabível pa ra defesa de direito ou de interesse legítimo e representação con tra abuso de autoridade ou desvio de poder.
 
-**§ 10** - O direito de requerer será exer cido perante a autoridade competente, em razão da matéria e sempre por intermédio daquele a que estiver imediatamente subordinado funcionário.
+**§ 1º** - O direito de requerer será exer cido perante a autoridade competente, em razão da matéria e sempre por intermédio daquele a que estiver imediatamente subordinado funcionário.
 
 **§ 2º** - A representação deve ser encami nhada pela via hierárquica e será obrigatoriamente apreciada pela autoridade superior àquele a qual é interposta.
 
@@ -1165,9 +1165,9 @@ II - proporcional ao tempo de serviço, nos demais casos.
 
 **Art. 161** - O auxílio-natalidade é devi do à funcionário, por motivo de nascimento de filho, em quantia equi valente a um vencimento mínimo de plano de carreira do órgão ou en tidade, inclusive no caso de nati-morto.
 
-**§ 10** - Na hipótese de parto múltiplo, o valor será acrescido de 100% (cem por cento para cada filho ).
+**§ 1º** - Na hipótese de parto múltiplo, o valor será acrescido de 100% (cem por cento para cada filho ).
 
-**§ 20** - O auxílio será pago ao cônjuge ou companheiro, funcionário público, quando a parturiente não for funcionária.
+**§ 2º** - O auxílio será pago ao cônjuge ou companheiro, funcionário público, quando a parturiente não for funcionária.
 
 ##### Seção III Do Salário-Família
 
@@ -1197,9 +1197,9 @@ II - o menor de vinte e um anos que, me
 
 **Art. 168** - Para licença: até trinta dias, a inspeção médica será feita por médico do setor de assis tência do órgão de pessoal e, se por prazo superior, por junta me dica oficial.
 
-**§ 10** - Sempre que necessário, a inspe ção médica será realizada na residência do funcionário ou no esta belecimento hospitalar onde se encontrar internado.
+**§ 1º** - Sempre que necessário, a inspe ção médica será realizada na residência do funcionário ou no esta belecimento hospitalar onde se encontrar internado.
 
-**§ 20** - Inexistindo médico do órgão ou entidade no local onde se encontra o funcionário, será aceito ates tado emitido por médico particular.
+**§ 2º** - Inexistindo médico do órgão ou entidade no local onde se encontra o funcionário, será aceito ates tado emitido por médico particular.
 
 **Art. 169** - Findo o prazo da licença, o funcionário será submetido a nova inspeção médica, que concluirá
 
@@ -1215,9 +1215,9 @@ Seção Da Licença à Gestanete, à Adotante e da Licença-Paternidade
 
 **§ 2º** - No caso de nascimento prematuro, a licença terá início a partir do parto.
 
-**§ 39** - No caso de nati-morto, decorri dos 60 (sessenta) dias do evento, a funcionária será submetida a exame médico e, se julgada apta, reassumira o exercicio.
+**§ 3º** - No caso de nati-morto, decorri dos 60 (sessenta) dias do evento, a funcionária será submetida a exame médico e, se julgada apta, reassumira o exercicio.
 
-**§ 49** - No caso de aborto não criminoso, atestado por médico oficial, a funcionária terá direito a trinta dias úteis.
+**§ 4º** - No caso de aborto não criminoso, atestado por médico oficial, a funcionária terá direito a trinta dias úteis.
 
 **Art. 174** - Para amamentar o próprio filho, até a idade de seis meses, a funcionária lactente terá direi to, durante a jornada de trabalho, a duas horas de descanso, que podera ser parcelada em dois períodos de uma hora.
 
@@ -1279,9 +1279,9 @@ c) o irmão órfão de pai e padrasto, até vinte e um anos de idade, e o invál
 
 d) a pessoa designada que vivia na de pendência econômica do funcionário, até vinte e um anos de idade ou, se inválida, enquanto durar a invalidez.
 
-**§ 19** - A concessão de pensão vitalícia aos beneficiários de que tratam as alíneas "a" a "c" do inciso I deste artigo, excluí desse direito os demais beneficiários referi dos nas alíneas "¿" e "e".
+**§ 1º** - A concessão de pensão vitalícia aos beneficiários de que tratam as alíneas "a" a "c" do inciso I deste artigo, excluí desse direito os demais beneficiários referi dos nas alíneas "¿" e "e".
 
-**§ 29** - A concessão da pensão temporária
+**§ 2º** - A concessão da pensão temporária
 
 49 . aos beneficiários de que tratam as alíneas "a" e "b" do inciso II deste artigo, exclui desse direito os demais beneficiários referi dos nas alíneas "c" e "d".
 
@@ -1363,11 +1363,11 @@ II - da data da declaração de ausência ou do dia do desaparecimento do funcio
 
 **Art. 194** - O auxílio-funeral é devido à família do funcionário falecido na atividade ou do aposentado, em valor equivalente a um mês da remuneração ou provento.
 
-**§ 10** - No caso de acumulação legal de cargos o auxílio será pago a cada um deles.
+**§ 1º** - No caso de acumulação legal de cargos o auxílio será pago a cada um deles.
 
-**§ 20** - O auxílio será devido também, ao funcionário, por morte do cônjuge, companheiro ou dependente econômico.
+**§ 2º** - O auxílio será devido também, ao funcionário, por morte do cônjuge, companheiro ou dependente econômico.
 
-**§ 30** - O auxílio será pago no prazo de quarenta e oito horas, por meio de procedimento sumaríssimo, a pes soa da familia que houver custeado o funeral.
+**§ 3º** - O auxílio será pago no prazo de quarenta e oito horas, por meio de procedimento sumaríssimo, a pes soa da familia que houver custeado o funeral.
 
 52.
 
@@ -1399,9 +1399,9 @@ II - metade da remuneração, durante afastamento em virtude de condenação, po
 
 **Art. 199** - O Plano de Seguridade Social do funcionário será custeado com o produto da arrecadação de contri buições sociais obrigatórias dos funcionários dos três Poderes do Estado, das autarquias e das fundações públicas.
 
-**§ 19** - A contribuição do funcionário, di ferenciada em função da remuneração mensal, bem como dos órgãos entidades, será fixada em lei, não podendo ser superior a 2¿ ( dois por cento) do vencimento.
+**§ 1º** - A contribuição do funcionário, di ferenciada em função da remuneração mensal, bem como dos órgãos entidades, será fixada em lei, não podendo ser superior a 2¿ ( dois por cento) do vencimento.
 
-**§ 29** - O custeio da aposentadoria é de responsabilidade integral do Estado.
+**§ 2º** - O custeio da aposentadoria é de responsabilidade integral do Estado.
 
 ### TÍTULO V DO REGIME DISCIPLINAR CAPITULO I DOS DEVERES
 
@@ -1643,9 +1643,9 @@ IXIII - importar ou exportar, usar, reme ter, preparar, produzir, fabricar, adqu
 
 **Art. 210** - A responsabilidade civil é decorrente de procedimento omisso ou comisso, doloso ou culposo, que importe em prejuízo da Fazenda Pública Estadual ou de terceiros.
 
-**§ 10** - A indenização de prejuízo causa do à Fazenda Pública Estadual poderá ser liquidada nos termos do ar tigo 69, desta Lei Complementar, à míngua de outros bens que respon dam pela indenização.
+**§ 1º** - A indenização de prejuízo causa do à Fazenda Pública Estadual poderá ser liquidada nos termos do ar tigo 69, desta Lei Complementar, à míngua de outros bens que respon dam pela indenização.
 
-**§ 29** - Tratando-se de dano causado a terceiros, responderá o funcionário público estadual, emação regres siva proposta depois de transitar em julgado a decisão de última ins tância que houver concenado a Fazenda a indenizar o terceiro preju dicado.
+**§ 2º** - Tratando-se de dano causado a terceiros, responderá o funcionário público estadual, emação regres siva proposta depois de transitar em julgado a decisão de última ins tância que houver concenado a Fazenda a indenizar o terceiro preju dicado.
 
 **Art. 211** - A responsabilidade penal abrange os crimes e contravenções imputados ao funcionarionessa qua lidade.
 
@@ -1707,11 +1707,11 @@ parágrafo único - Serão punidos com pe na de repreensão, as transgressões d
 
 **§ 3º** - O funcionário suspenso perderá todas as vantagens e direitos decorrentes do exercicio do cargo.
 
-**§ 49** - Havendo conveniência para o ser viço, a pena de suspensão poderá ser convertida em multa, na base de 50% (cinquenta por cento) por dia de vencimento ou remuneração, obri gando-se, o funcionário a permanecer em serviço.
+**§ 4º** - Havendo conveniência para o ser viço, a pena de suspensão poderá ser convertida em multa, na base de 50% (cinquenta por cento) por dia de vencimento ou remuneração, obri gando-se, o funcionário a permanecer em serviço.
 
-**§ 50** - A aplicação das penas de repre ensão e suspensão até 15 (quinze) dias independe de processo admi nistrativo.
+**§ 5º** - A aplicação das penas de repre ensão e suspensão até 15 (quinze) dias independe de processo admi nistrativo.
 
-**§ 69** - A aplicação da pena de suspen ção por mais de 15 (quinze) dias dependerá, em qualquer caso, de apu ração de falta em processo administrativo, em que se assegure ao
+**§ 6º** - A aplicação da pena de suspen ção por mais de 15 (quinze) dias dependerá, em qualquer caso, de apu ração de falta em processo administrativo, em que se assegure ao
 
 64.
 
@@ -1765,7 +1765,7 @@ III - em 120 (cento e vinte) dias, quanto às transgressões puníveis com a pen
 
 **Art. 227** - Compete aos chefes do Poder Executivo, do Poder Legislativo e do Poder Judiciário, bem como aos responsáveis pelo Tribunal de Contas e Ministério Público prorroga rem até 90 (noventa) dias, o prazo de suspensão já ordenada, findo o qual cessará os respectivos efeitos ainda que o processo não esteja concluido.
 
-**§ 19** - Não decidido o processo no pra zo de 90 (noventa) dias, o indiciado reassumirá automaticamente o exer cício de seu cargo ou função, aguardando aí o julgamento.
+**§ 1º** - Não decidido o processo no pra zo de 90 (noventa) dias, o indiciado reassumirá automaticamente o exer cício de seu cargo ou função, aguardando aí o julgamento.
 
 **§ 2º** - No caso de alcance ou malversa ção de dinheiro público, apurado devidamente, o afastamento do funcio nário se prolongará, em regime de exceção, até decisão final do pro cesso administrativo disciplinar.
 
@@ -1785,15 +1785,15 @@ TITULO VI DO PROCESSO ADMINISTRATIVO
 
 **Art. 229** - Haverá uma Comissão perma nente de Processo Administrativo Disciplinar do Estado, subordinada ao gabinete do Secretário de Estado da Administração e Recursos Humanos, destinada a realizar Processo Administrativo Disciplinar do Poder Exe cutivo.
 
-**§ 19** - Os membros da Comissão serão de signados pelo Secretário da Administração e Recursos Humanos, com aprovação do Governador.
+**§ 1º** - Os membros da Comissão serão de signados pelo Secretário da Administração e Recursos Humanos, com aprovação do Governador.
 
-**§ 29** - A Comissão Permanente de Proces so Administrativo Disciplinar do Estado será estruturada e regulamen tada através do Decreto do Chefe do Poder Executivo, a ser publicado em 30 (trinta) dias.
+**§ 2º** - A Comissão Permanente de Proces so Administrativo Disciplinar do Estado será estruturada e regulamen tada através do Decreto do Chefe do Poder Executivo, a ser publicado em 30 (trinta) dias.
 
-**§ 39** - Caberá à Comissão de Processo Administrativo do Estado supervisionar as comissões de sindicância instituídas no âmbito das unidades da Adminstração Direta.
+**§ 3º** - Caberá à Comissão de Processo Administrativo do Estado supervisionar as comissões de sindicância instituídas no âmbito das unidades da Adminstração Direta.
 
-**§ 40** - Cada unidade administrativa, no âmbito de sua competência e jurisdição, manterá uma comissão de sindi cância em caráter permanente.
+**§ 4º** - Cada unidade administrativa, no âmbito de sua competência e jurisdição, manterá uma comissão de sindi cância em caráter permanente.
 
-**§ 50** - Os membros da comissão de sindi cância são de designação do titular da respectiva unidade administra tiva.
+**§ 5º** - Os membros da comissão de sindi cância são de designação do titular da respectiva unidade administra tiva.
 
 **Art. 230** - Não poderá ser encarregado de proceder a sindicância, nem parte da Comissão Permanente, mesmo como secretário desta, parente consaguíneo ou afim em linha reta ou colateral, até o segundo grau, inclusive denunciante ou indiciado.
 
@@ -1823,7 +1823,7 @@ TITULO VI DO PROCESSO ADMINISTRATIVO
 
 **Art. 236** - Após a Portaria de instaura ção terá a comissão o prazo de 60 (sessenta) dias para relatar o pro cesso sendo admitida a sua prorrogação por igual prazo, quando as cir cunstâncias o exigirem.
 
-**§ 10** - Instaurado o processo discipli nar, determinará o presidente a citação do acusado para interrogató rio, com prazo minimo de 24 (vinte e quatro) horas, será acompanhado de extrato da Portaria de instauração, que conterá a acusação imputa da ao acusado com todas as suas características.
+**§ 1º** - Instaurado o processo discipli nar, determinará o presidente a citação do acusado para interrogató rio, com prazo minimo de 24 (vinte e quatro) horas, será acompanhado de extrato da Portaria de instauração, que conterá a acusação imputa da ao acusado com todas as suas características.
 
 **§ 2º** - Achado-se o acusado em lugar in certo e não sabido, ou por se ocultar para não receber a citação, expe dir-se-á edital, com prazo de 15 (quinze) dias, publicado 03 ( três ) vezes no Diário Oficial do Estado. $ 30 - O prazo a que se refere o pará grafo anterior, será contado da última publicação certificando o Se cretário, no processo, as datas em que as publicações foram feitas. $ 49 - Após o interrogarório, deverá abrir-se o prazo de 05 (cinco) dias para apresentação de defesa pré via, na qual o acusado deverá requerer as provas a serem produzidas na instrução, apresentando rol de testemunhas até o máximo 10 ( dez ) dias, as quais serão notificadas. $ 5º - Respeitado o limite de que tra ta o "caput" deste artigo, poderá o acusado, durante a produção de provas, substituir as testemunhas.
 
@@ -1843,9 +1843,9 @@ TITULO VI DO PROCESSO ADMINISTRATIVO
 
 **Art. 240** - Recebido o processo, a auto ridade que determinou a sua instauração, julgá-lo-á no prazo de 30 (trinta) dias a contar de seu recebimento.
 
-**§ 19** - A autoridade neste artigo pode rá solicitar parecer de qualquer órgão ou funcionário sobre o proces so, desde que o julgamento seja proferido no prazo legal.
+**§ 1º** - A autoridade neste artigo pode rá solicitar parecer de qualquer órgão ou funcionário sobre o proces so, desde que o julgamento seja proferido no prazo legal.
 
-**§ 29** - O julgamento deverá ser funda mentado, promovendo ainda a autoridade a expedição dos atos decorren tes e as providências necessárias à sua execução, inclusive, a aplica ção da penalidade.
+**§ 2º** - O julgamento deverá ser funda mentado, promovendo ainda a autoridade a expedição dos atos decorren tes e as providências necessárias à sua execução, inclusive, a aplica ção da penalidade.
 
 **Art. 241** - Quando escaparem à sua alça
 
@@ -1867,13 +1867,13 @@ TITULO VI DO PROCESSO ADMINISTRATIVO
 
 72. da apuração.
 
-**§ 10** - Após o interrogatório, o sindi cado apresentará rol de testemunhas, no máximo 05 (cinco).
+**§ 1º** - Após o interrogatório, o sindi cado apresentará rol de testemunhas, no máximo 05 (cinco).
 
-**§ 20** - A autoridade sindicante podera indeferir as diligências consideradas procrastinatória ou desnecessá ria à apuração do fato, em despacho fundadamentado.
+**§ 2º** - A autoridade sindicante podera indeferir as diligências consideradas procrastinatória ou desnecessá ria à apuração do fato, em despacho fundadamentado.
 
-**§ 39** - Julgada procedente a argüição feita ao sindicado, o Presidente da Comissão, notificá-lo-á, por es crito, para apresentar sua defesa escrita no prazo de 10 (dez) dias, contados do recebimento da notificação.
+**§ 3º** - Julgada procedente a argüição feita ao sindicado, o Presidente da Comissão, notificá-lo-á, por es crito, para apresentar sua defesa escrita no prazo de 10 (dez) dias, contados do recebimento da notificação.
 
-**§ 49** - Quando não for apresentada defe sa pelo sindicado, ser-lhe-á nomeado defensor dativo.
+**§ 4º** - Quando não for apresentada defe sa pelo sindicado, ser-lhe-á nomeado defensor dativo.
 
 **Art. 247** - Compete aos Presidentes de autarquias e fundações, designar os membros da Comissão Sindicante.
 
@@ -1889,7 +1889,7 @@ TITULO VI DO PROCESSO ADMINISTRATIVO
 
 **Art. 250** - O requerimento ser dirigi do à mesma autoridade que houver imposto a pena disciplinar. fará
 
-**§ 10** - Na incial, o requerente uma exposição dos fatos e circunstâncias capazes de modificar o julga mento originário e pedirá a designação do dia e hora para inquirição das testemunhas que arrolar.
+**§ 1º** - Na incial, o requerente uma exposição dos fatos e circunstâncias capazes de modificar o julga mento originário e pedirá a designação do dia e hora para inquirição das testemunhas que arrolar.
 
 **§ 29** - Será considerada informante
 
@@ -1935,9 +1935,9 @@ V - permitir a execução de serviço, pro fissional de notória especializaçã
 
 VI - atender a outras situações de urgên cia que vierem a ser definidas em lei.
 
-**§ 10** - As contratações de que trata es te artigo terão dotação específica e não poderão ultrapassar o pra zo de seis meses, exceto nas hipóteses dos incisos II e IV, cujo prazo máximo será de doze meses e do inciso V, cujo prazo será de vinte e quatro meses, prazo estes que serão improrrogáveis.
+**§ 1º** - As contratações de que trata es te artigo terão dotação específica e não poderão ultrapassar o pra zo de seis meses, exceto nas hipóteses dos incisos II e IV, cujo prazo máximo será de doze meses e do inciso V, cujo prazo será de vinte e quatro meses, prazo estes que serão improrrogáveis.
 
-**§ 20** - O recrutamento será feito median te processo seletivo simplificado, sujeito a ampla divulgação em jornal de grande circulação e observará os critérios definidos em regulamento, exceto na hipótese prevista no inciso III deste artigo.
+**§ 2º** - O recrutamento será feito median te processo seletivo simplificado, sujeito a ampla divulgação em jornal de grande circulação e observará os critérios definidos em regulamento, exceto na hipótese prevista no inciso III deste artigo.
 
 **Art. 258** - É vedado o desvio de função de pessoa contratada, na forma deste titulo, bem como sua recontra tação, sob pena de nulidade do contrato e responsabilidade adminis trativa e civil da autoridade contratante.
 

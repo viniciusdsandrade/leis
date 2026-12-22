@@ -107,7 +107,7 @@ Subseção 11 Da Remoção e da Permuta no Tribunal de Justiça
 
 Ar!. 12. Os desembargadores poderão permutar de câmara ou, voluntariamente, remover-se para aquela em que haja vaga, mediante requerimento aprovado pelo voto da maioria simples dos membros do Tribunal de Justiça.
 
-**§ 10** Em caso de mais de um pedido de remoção, terá preferência o desembargador mais antigo.
+**§ 1º** Em caso de mais de um pedido de remoção, terá preferência o desembargador mais antigo.
 
 § 2' O Regimento Interno do Tribunal de Justiça disporá sobre o procedimento para os pedidos de remoção e permuta.
 
@@ -143,9 +143,9 @@ b) três desembargadores suplentes.
 
 **Art. 17.** A direção do Tribunal de Justiça é exercida pelo presidente. vice-presidente e corregedor-geral de Justiça, eleitos dentre os desembargadores mais antigos do Tribunal de Justiça, pelo voto da maioria absoluta de seus membros, por votação secreta, para um mandato de dois anos, proibida a reeleição.
 
-**§ 10** O desembargador que houver exercido quaisquer cargos de direção por quatro anos, consecutivos ou alternados, ou o de presidente, não figurará mais entre os elegíveis, até que se esgotem todos os nomes, na ordem de antiguidade.
+**§ 1º** O desembargador que houver exercido quaisquer cargos de direção por quatro anos, consecutivos ou alternados, ou o de presidente, não figurará mais entre os elegíveis, até que se esgotem todos os nomes, na ordem de antiguidade.
 
-**§ 20** A aceitação do cargo é obrigatória, salvo recusa manifestada e aceita antes da eleição.
+**§ 2º** A aceitação do cargo é obrigatória, salvo recusa manifestada e aceita antes da eleição.
 
 § 3" O disposto no caput e §§ I" e 2" deste artigo não se aplica ao desembargador eleito para completar período de mandato inferior a um ano.
 
@@ -237,7 +237,7 @@ CAPÍTULO 11 DOS ANTEPROJETOS DE LEI E DOS PROJETOS DE RESOLUÇÃO
 
 **Art. 41.** Os anteprojetos de lei de iniciativa do Tribunal de Justiça e os projetos de resolução que disponham sobre matéria de sua competência originária serão analisados pela respectiva comissão e, em seguida, irão ao plenário do Tribunal de Justiça para discussão e aprovação.
 
-**§ 10** A proposta de anteprojeto de lei e a iniciativa de resolução ao Tribunal de Justiça caberão a qualquer desembargador, salvo quando o respectivo anteprojeto ou iniciativa de resolução dispuserem sobre proposta que implique em aumento de despesa, hipótese em que a propositura será exclusiva do presidente do Tribunal de Justiça.
+**§ 1º** A proposta de anteprojeto de lei e a iniciativa de resolução ao Tribunal de Justiça caberão a qualquer desembargador, salvo quando o respectivo anteprojeto ou iniciativa de resolução dispuserem sobre proposta que implique em aumento de despesa, hipótese em que a propositura será exclusiva do presidente do Tribunal de Justiça.
 
 § 2' Os anteprojetos de lei terão quorum de instalação de dois terços dos membros do Tribunal de Justiça e quorum de aprovação de maioria absoluta.
 
@@ -257,7 +257,7 @@ I - nas comarcas com mais de um Tribunal do Júri, por, no mínimo, cinco perío
 
 II - nas demais comarcas, por quatro períodos mensais, nos meses de fevereiro, maio, agosto e novembro, ficando a cargo do juiz a designação das sessões de instrução e julgamento.
 
-**§ 10** Quando, por motivo de força maior, não houver reunião do Tribunal do Júri na época detenninada, deverá realizar-se no mês seguinte.
+**§ 1º** Quando, por motivo de força maior, não houver reunião do Tribunal do Júri na época detenninada, deverá realizar-se no mês seguinte.
 
 **§ 2°** Em caráter excepcional, a critério do juiz-presidente ou por detenninação do Conselho da Magistratura, o Tribunal do Júri reunir-se-á extraordinariamente.
 
@@ -281,7 +281,7 @@ Seção 11 Do Juiz de Direito Auxiliar
 
 **Art. 48.** O cargo inicial na magistratura de carreira do Estado é o de juiz substituto.
 
-**§ 10** Após ser empossado no cargo, o juiz substituto será designado pelo Tribunal de Justiça para cumprir o biênio probatório no exercício de comarca de primeira entrância que estiver vaga.
+**§ 1º** Após ser empossado no cargo, o juiz substituto será designado pelo Tribunal de Justiça para cumprir o biênio probatório no exercício de comarca de primeira entrância que estiver vaga.
 
 **§ 2°** Excepcionalmente, o Tribunal de Justiça poderá designar o juiz substituto para cumprir o biênio probatório no exercício de unidade judiciária integrante de comarca de segunda entrância, desde que esteja vaga e não haja juiz de direito interessado no seu provimento.
 
@@ -367,7 +367,7 @@ AI1- 54. Declarado o ato de vacãncia do cargo de magistrado advindo do Ministé
 
 **Art. 58.** O Tribunal de Justiça constituirá comissão do concurso, integrada por cinco membros, sendo quatro escolhidos dentre desembargadores e juízes que integram a terceira entrância e um representante da Ordem dos Advogados do Brasil -Seccional da Paraíba.
 
-**§ 10.** A comissão do concurso será presidida por um desembargador indicado pelo Tribunal de Justiça.
+**§ 1º.** A comissão do concurso será presidida por um desembargador indicado pelo Tribunal de Justiça.
 
 **§ 2°** A comissão do concurso poderá designar comissão examinadora para as provas escrita e oral.
 
@@ -409,7 +409,7 @@ IV - tiver servidor que lhe seja hierarquicamente subordinado; ou subordinado ao
 
 V - participar de sociedade, como administrador ou não, em cursos fonnais ou infonnais voltados à preparação de candidatos a concurso público para ingresso na carreira da magistratura.
 
-**§ 10** O magistrado que exercer a atividade descrita no inciso 11 deste artigo; ou detiver participação societária na fonna disposta no inciso V deste artigo, estará impedido de integrar a comissão do concurso e a comissão examinadora, quando designada, até três anos contados da cessação das respectivas atividades.
+**§ 1º** O magistrado que exercer a atividade descrita no inciso 11 deste artigo; ou detiver participação societária na fonna disposta no inciso V deste artigo, estará impedido de integrar a comissão do concurso e a comissão examinadora, quando designada, até três anos contados da cessação das respectivas atividades.
 
 **§ 2** 0 Os motivos de suspeição e de impedimento discriminados neste artigo deverão ser comunicados por escrito ao presidente da comissão do concurso, até cinco dias úteis a contar da publicação da relação dos candidatos inscritos no Diário Oficial.
 
@@ -533,7 +533,7 @@ V - o juiz exercer as suas funções em mais de uma unidade judiciária por mais
 
 **§ 7°** Ocorrendo empate entre os concorrentes, quer para efeito de classificação, quer para efeito de concorrência a novo escrutínio, será realizada nova votação, limitando-se os sufrágios aos nomes dos candidatos que houverem empatado.
 
-**§ 80** Persistindo o empate, o presidente do Tribunal de Justiça proferirá voto de desempate.
+**§ 8º** Persistindo o empate, o presidente do Tribunal de Justiça proferirá voto de desempate.
 
 **Art. 88.** O cargo vago será provido pelo juiz classificado na lista tríplice que obtiver o maior número de votos dos membros do Tribunal de Justiça.
 
@@ -543,7 +543,7 @@ Seção 11 Do Provimento de Cargo por Consecutividade ou Alternância em Lista d
 
 **Art. 90.** É obrigatória a remoção, a promoção ou o acesso do juiz que figurar por três vezes consecutivas ou cinco vezes alternadas em lista de merecimento.
 
-**§ 10** Havendo mais de um juiz entre os integrantes da lista de merecimento, com as condições referidas no caput deste artigo, o cargo vago será provido pelo juiz mais votado; persistindo o empate, o presidente do TriblUlal de Justiça proferirá voto de desempate.
+**§ 1º** Havendo mais de um juiz entre os integrantes da lista de merecimento, com as condições referidas no caput deste artigo, o cargo vago será provido pelo juiz mais votado; persistindo o empate, o presidente do TriblUlal de Justiça proferirá voto de desempate.
 
 § 2" Na hipótese do § I" deste artigo, será assegurado ao vencido o direito de figurar nas próximas listas de merecimento, se o requerer, constituindo direito subjetivo sua automática remoção, promoção ou acesso por merecimento à vaga seguinte.
 
@@ -559,7 +559,7 @@ Seção 11 Do Provimento de Cargo por Consecutividade ou Alternância em Lista d
 
 dois terços de seus membros, conforme procedimento próprio e assegurada a ampla defesa, repetindo-se a votação até fixar-se a indicação.
 
-**§ 10** Havendo recusa, o juiz recusado não perderá sua colocação na lista de antiguidade, devendo o Tribunal de Justiça apreciar seu nome sempre que ocorrer vaga a ser provida por antiguidade e à qual possa concorrer.
+**§ 1º** Havendo recusa, o juiz recusado não perderá sua colocação na lista de antiguidade, devendo o Tribunal de Justiça apreciar seu nome sempre que ocorrer vaga a ser provida por antiguidade e à qual possa concorrer.
 
 **§ 2°** O Regimento Interno do Tribunal de Justiça disporá sobre o procedimento para a recusa de juiz na forma prevista no caput deste artigo.
 
@@ -729,9 +729,9 @@ d) abono de permanência em serviço, no mesmo valor da contribuição previdenc
 
 e) auxílio-funeral, para fazer face às despesas do funeral de magistrado, no valor correspondente a cem por cento do subsídio mensal ou dos proventos da aposentadoria do respectivo magistrado.
 
-**§ 10** A soma das verbas remuneratórias previstas nas alíneas a até i do inciso I deste artigo com o subsídio mensal não poderá exceder o teto remuneratório constitucional.
+**§ 1º** A soma das verbas remuneratórias previstas nas alíneas a até i do inciso I deste artigo com o subsídio mensal não poderá exceder o teto remuneratório constitucional.
 
-**§ 20** As verbas remuneratórias previstas nas alíneas j e 1 do inciso I deste artigo não podem exceder o valor do teto remuneratório constitucional, embora não se somem entre si nem com a remuneração do mês em que se der o pagamento.
+**§ 2º** As verbas remuneratórias previstas nas alíneas j e 1 do inciso I deste artigo não podem exceder o valor do teto remuneratório constitucional, embora não se somem entre si nem com a remuneração do mês em que se der o pagamento.
 
 **§ 3°** As verbas indenizatórias previstas nas alíneas a, b, c, d, e e do inciso II deste artigo ficam excluídas da incidência do teto remuneratório constitucional.
 
@@ -879,7 +879,7 @@ II - ocorrência de risco pessoal à incolumidade física do juiz ou a de sua fa
 
 III - inexistência de imóvel oficial na comarca ou de imóvel disponível para locação.
 
-**§ 10** A autorização só será concedida após prévia inspeção feita pela Corregedoria-Geral de Justiça, que apresentará relatório circunstanciado opinando pela autorização ou não.
+**§ 1º** A autorização só será concedida após prévia inspeção feita pela Corregedoria-Geral de Justiça, que apresentará relatório circunstanciado opinando pela autorização ou não.
 
 § 2" Resolução do Tribunal de Justiça poderá dispor sobre outros casos de autorização.
 
@@ -911,7 +911,7 @@ V - aposentadoria por interesse público;
 
 VI - perda do cargo (CF. inciso I. art. 95).
 
-**§ 10** A pena de advertência somente é aplicada ao juiz do primeiro grau de jurisdição que for negligente no cumprimento dos deveres do cargo.
+**§ 1º** A pena de advertência somente é aplicada ao juiz do primeiro grau de jurisdição que for negligente no cumprimento dos deveres do cargo.
 
 **§ 2°** A pena de censura somente é aplicada ao juiz do primeiro grau de jurisdição que incorrer em reiterada negligência no cumprimento dos deveres do cargo, ou, nos casos de procedimento incorreto, se a infração não justificar punição mais grave.
 
@@ -951,9 +951,9 @@ Seção 11 Da Prescrição
 
 I - em dois anos, para as ilÚrações puníveis com advertência; 11 - em três anos, para as ilÚrações puníveis com censura; 111 - em cinco anos, para as infrações puníveis com remoção compulsória, disponibilidade, aposentadoria compulsória ou perda do cargo.
 
-**§ 10** O prazo de prescrição começa a correr da data em que o fato se tomou conhecido.
+**§ 1º** O prazo de prescrição começa a correr da data em que o fato se tomou conhecido.
 
-**§ 20** Os prazos de prescrição, previstos na lei penal, aplicam-se às infrações disciplinares capituladas também como crime.
+**§ 2º** Os prazos de prescrição, previstos na lei penal, aplicam-se às infrações disciplinares capituladas também como crime.
 
 **§ 3°** A abertura de sindicância ou a instauração de processo disciplinar interrompe o curso da prescrição, até a decisão final proferida pelo órgão competente.
 
@@ -1249,7 +1249,7 @@ VI - cumprir carta precatória relativa à matéria de sua competência.
 
 **Art. 191.** O cartório de vara Militar terá seus cargos preenchidos por membros da Polícia Militar e/ou do Corpo de Bombeiros do Estado. habilitados para o exercício da função, sem prejuízo da participação de servidores da justiça comum, quando necessário.
 
-**§ 10** O cartório será chefiado por um militar graduado (primeiro sargento ou subtenente) ou por um oficial até a patente de capitão, requisitado mediante indicação do juiz competente ao comandante-geral da Polícia Militar, através de ato do presidente do Tribunal de Justiça.
+**§ 1º** O cartório será chefiado por um militar graduado (primeiro sargento ou subtenente) ou por um oficial até a patente de capitão, requisitado mediante indicação do juiz competente ao comandante-geral da Polícia Militar, através de ato do presidente do Tribunal de Justiça.
 
 **§ 2°** O militar a serviço de vara militar tem fé de ofício quando da prática dos atos inerentes às respectivas funções, que correspondem à ftmção de analista judiciário. de técnico judiciário, de movimentador e de oficial de justiça.
 
@@ -1383,9 +1383,9 @@ II - nas demais comarcas-sedes de Circunscrição Judiciária, onde houver insta
 
 **§ 1** 0 A Twma Recursal será secretariada pelo Analista Judiciário, e, na sua falta, por um dos Técnicos Judiciários/Área Judiciária que se encontrar lotado no Banco de Recursos Humanos das respectivas comarcas-sedes.
 
-**§ 20** O servidor designado para secretariar as tunnas recursais das comarcas- sedes da Terceira, Quarta e Sexta Circunscrições Judiciárias, exercerá a função de confiança de chefe de Secretaria de Turma Recursal, nívelL
+**§ 2º** O servidor designado para secretariar as tunnas recursais das comarcas- sedes da Terceira, Quarta e Sexta Circunscrições Judiciárias, exercerá a função de confiança de chefe de Secretaria de Turma Recursal, nívelL
 
-**§ 30** O servidor designado para secretariar as turmas recursais das comarcas- sedes da Primeira e Segunda Circunscrições Judiciárias, exercerá a função de confiança de chefe de Secretaria de Turma Recursal, nivel 11.
+**§ 3º** O servidor designado para secretariar as turmas recursais das comarcas- sedes da Primeira e Segunda Circunscrições Judiciárias, exercerá a função de confiança de chefe de Secretaria de Turma Recursal, nivel 11.
 
 **§ 40** A designação para as funções a que fazem referência os §§ 2° e 3° deste artigo, será realizada pelo Presidente do Tribunal de Justiça, ouvido o juiz presidente da respectiva Twma.
 
@@ -1407,9 +1407,9 @@ Ar!. 216. A designação do juiz leigo será realizada pelo presidente do Tribun
 
 **Art. 217.** O conciliador será recrutado, preferencialmente, dentre bacharéis em Direito.
 
-**§ 10** • O recrutamento do conciliador independe de aprovação em seleção pública de provas e títulos.
+**§ 1º** • O recrutamento do conciliador independe de aprovação em seleção pública de provas e títulos.
 
-**§ 20** O exercício da função de conciliador por, no mínimo, um ano e dezesseis horas mensais, é considerado atividade jurídica, para fins de comprovação junto às bancas dos concursos para o ingresso nas carreiras da Magistratura e do Ministério Público.
+**§ 2º** O exercício da função de conciliador por, no mínimo, um ano e dezesseis horas mensais, é considerado atividade jurídica, para fins de comprovação junto às bancas dos concursos para o ingresso nas carreiras da Magistratura e do Ministério Público.
 
 § 3' Resolução do Tribunal de Justiça disporá sobre a forma de recrutamento do conciliador.
 
@@ -1429,7 +1429,7 @@ Ar!. 220. Resolução do Tribunal de Justiça disporá sobre o funcionamento do 
 
 **Art. 221.** Em cada sede de comarca haverá, quando necessário, um juiz de paz e dois suplentes, eleitos pelo voto direto, universal e secreto, com mandato de quatro anos, permitida a reeleição por um mandato.
 
-**§ 10** O juiz de paz, nos limites territoriais da comarca, terá atribuições de habilitar e celebrar casamentos, e exercer funções conciliatórias sem caráter de jurisdição, sem prejuízo da prática de iguais atos pelo juiz de Direito em exercício na comarca, no que for de sua competência.
+**§ 1º** O juiz de paz, nos limites territoriais da comarca, terá atribuições de habilitar e celebrar casamentos, e exercer funções conciliatórias sem caráter de jurisdição, sem prejuízo da prática de iguais atos pelo juiz de Direito em exercício na comarca, no que for de sua competência.
 
 § 2' A impugnação à regularidade do processo de habilitação matrimonial, a arguição de impedimentos ou qualquer incidente suscitado, serão decididos pelo juiz de Direito competente para a matéria de registro civil.
 
@@ -1525,7 +1525,7 @@ III - nos fóruns com cinco a doze varas, um Diretor de Fórum, nível IH, um Ge
 
 IV - nos fóruns com treze ou mais varas, um Diretor de Fórum, nível IV, um Gerente de Fórum - nível IV e, no mÚlimo, três Auxiliares Judiciários;
 
-**§ 10** O juiz que responder pela Diretoria de Fórum perceberá verba remuneratória na fanna disposta no art. 118, alínea c, itens 1, 2, 3 e 4 desta Lei.
+**§ 1º** O juiz que responder pela Diretoria de Fórum perceberá verba remuneratória na fanna disposta no art. 118, alínea c, itens 1, 2, 3 e 4 desta Lei.
 
 **§ 2°** No caso do inciso IV, o juiz que responder pela Diretoria de Fórum poderá ser autorizado a afastar-se da atividade jurisdicional, hipótese em que não perceberá a verba remuneratória a que faz referência o § 10 deste artigo.
 
@@ -1635,7 +1635,7 @@ IV - em todas as comarcas do Estado, a distribuição será feita através de si
 
 I - a comarca-sede da Primeira Circunscrição Judiciária por, no mínimo, um Analista Judiciário/Especialidade Contabilidade e oito Técnicos Judiciários, sendo cinco da Área Judiciária e três da Área Administrativa; 11 - a comarca-sede da Segunda Circunscrição Judiciária por, no mínimo, um Analista Judiciário/Especialidade Contabilidade e cinco Técnicos Judiciários, sendo três da Área Judiciária e dois da Área Administrativa; 111 - nas demais comarcas-sedes de Circunscrição Judiciária por, no mínimo, um Analista Judiciário/Especialidade Contabilidade e três Técnicos Judiciários, sendo dois da Área Judiciária e um da Área Administrativa.
 
-**§ 10** A Contadoria Judicial será chefiada por um dos Analistas Judiciários/Especialidade Contabilidade e, na sua falta, por um dos Técnicos Judiciários/ Área Administrativa ou Judiciária, que se encontrar lotado no Banco de Recursos Humanos das respectivas comarcas-sedes.
+**§ 1º** A Contadoria Judicial será chefiada por um dos Analistas Judiciários/Especialidade Contabilidade e, na sua falta, por um dos Técnicos Judiciários/ Área Administrativa ou Judiciária, que se encontrar lotado no Banco de Recursos Humanos das respectivas comarcas-sedes.
 
 **§ 2°** O servidor designado para chefiar as Contadorias Judiciais das comarcas- sedes da Terceira, Quarta, Quinta e Sexta Circunscrições Judiciárias, exercerá a função de confiança de chefe de Contadoria Judicial, nível I.
 
@@ -1681,9 +1681,9 @@ IV - Auxiliar Judiciário,
 
 **§ 2°** Para o provimento do cargo de Oficial de Justiça, exige-se graduação em curso de nível superior.
 
-**§ 30** Para o provimento do cargo de Técnico Judiciário, exige-se escolaridade mínima de nível médio completo.
+**§ 3º** Para o provimento do cargo de Técnico Judiciário, exige-se escolaridade mínima de nível médio completo.
 
-**§ 40** Para o provimento do cargo de Auxiliar Judiciário, exige-se a escolaridade mínima de nível fundamental completo.
+**§ 4º** Para o provimento do cargo de Auxiliar Judiciário, exige-se a escolaridade mínima de nível fundamental completo.
 
 **Art. 261.** Os cargos de Analista Judiciário. Técnico Judiciário e Auxiliar Judiciário integram o Banco de Recursos Humanos das comarcas do Estado.
 
@@ -1699,7 +1699,7 @@ I - um Analista Judiciário;
 
 II- três Técnicos Judiciários!Área Judiciária.
 
-**§ 10** Não haverá designação máxima de servidores para os cartórios de Justiça, dependendo a designação de número superior ao discrintinado nos incisos I e II deste artigo à comprovada necessidade do serviço.
+**§ 1º** Não haverá designação máxima de servidores para os cartórios de Justiça, dependendo a designação de número superior ao discrintinado nos incisos I e II deste artigo à comprovada necessidade do serviço.
 
 § 2· Resolução do Tribunal de Justiça disporá sobre o modelo para o dimensionamento de equipes nas unidades judiciárias do Estado.
 
@@ -1873,9 +1873,9 @@ Parágrafo único, O Tribunal de Justiça, atendendo à natureza do serviço, po
 
 Art. 279, O servidor da Justiça não pode afastar-se dos cartórios durante o expediente forense, salvo para cumprir diligências. devendo os respectivos cartórios de justiça permanecer abertos durante os horários estabelecidos, sujeitando-se os infratores às penalidades previstas em lei.
 
-**§ 10** Não haverá expediente forense aos sábados, salvo para a prática de atos indispensáveis à salvaguarda de direitos e outros atos, a critério do Tribunal de Justiça.
+**§ 1º** Não haverá expediente forense aos sábados, salvo para a prática de atos indispensáveis à salvaguarda de direitos e outros atos, a critério do Tribunal de Justiça.
 
-**§ 20** Os pontos facultativos que a União, o Estado ou o Município decretarem não prejudicarão quaisquer atos do serviço forense.
+**§ 2º** Os pontos facultativos que a União, o Estado ou o Município decretarem não prejudicarão quaisquer atos do serviço forense.
 
 **Art. 280.** Resolução do Tribunal de Justiça disporá sobre o expediente forense em todas as comarcas do Estado.
 
@@ -1909,7 +1909,7 @@ b) os declarados em lei estadual;
 
 **Art. 286.** Cabe correição parcial para sanear erros ou abusos que importem na inversão tumultuária de atos e fórmulas legais, na paralisação injustificada dos feitos ou na prorrogação abusiva de prazos, quando, para o caso, não haja recurso previsto em lei.
 
-**§ 10** O pedido de correição parcial poderá ser fonnulado pelos interessados ou pelo Ministério Público, perante o Tribunal de Justiça, sem prejuízo do andamento do feito.
+**§ 1º** O pedido de correição parcial poderá ser fonnulado pelos interessados ou pelo Ministério Público, perante o Tribunal de Justiça, sem prejuízo do andamento do feito.
 
 § 2" O Regimento Interno do Tribunal de Justiça disporá sobre o procedimento da correição parcial e a competência para processá-la e julgá-la.
 
@@ -2179,13 +2179,13 @@ II - a equivalência entre os cargos; IH - não contar os permutantes com menos 
 
 Ar!. 335. Cada Juizado de Violência Doméstica e Familiar Contra a Mulher contará com equipe multidisciplinar. formada por Analista Judiciário - Especialidade Medicina Psiquiátrica e Analistas Judiciários - Especialidades Assistente Social e Psicologia.
 
-**§ 10** Os cargos de Analista Judiciário - Especialidades Medicina Psiquiátrica. Assistente Social e Psicologia integram os Bancos de Recursos Humanos das comarcas- sedes da Primeira e Segunda Circunscrições Judiciárias, na forma do Anexo XII desta Lei.
+**§ 1º** Os cargos de Analista Judiciário - Especialidades Medicina Psiquiátrica. Assistente Social e Psicologia integram os Bancos de Recursos Humanos das comarcas- sedes da Primeira e Segunda Circunscrições Judiciárias, na forma do Anexo XII desta Lei.
 
 **§ 2°** Resolução do Tribunal de Justiça disporá sobre o funcionamento da equipe multidisciplinar dos Juizados de Violência Doméstica e Familiar contra a Mulher.
 
 **Art. 336.** Cada comarca-sede de circunscrição judiciária contará com equipe multidisciplinar, fonnada por Analistas Judiciários - Especialidades Assistente Social, Psicologia e Pedagogia, que prestarão apoio às varas da infância e da juventude das comarcas integrantes das respectivas circunscrições.
 
-**§ 10** Os cargos de Analista Judiciário - Especialidades Assistente Social, Psicologia e Pedagogia, integram os Bancos de Recursos Humanos das comarcas-sedes de circunscrição judiciária, na fonna do Anexo XIII desta Lei.
+**§ 1º** Os cargos de Analista Judiciário - Especialidades Assistente Social, Psicologia e Pedagogia, integram os Bancos de Recursos Humanos das comarcas-sedes de circunscrição judiciária, na fonna do Anexo XIII desta Lei.
 
 **§ 2°** Resolução do Tribunal de Justiça disporá sobre o funcionamento da equipe multidisciplinar das comarcas-sedes de circunscrição e a distribuição dos profissionais a que faz referência o caput deste artigo, pelos setores das varas da infância e da juventude da circunscrição judiciária.
 
@@ -2227,7 +2227,7 @@ IX - o Município de Serra da Raiz. termo judiciário da Comarca de Pirpirituba.
 
 **Art. 344.** O Tribunal de Justiça poderá contratar pessoal por tempo detenninado, para atender a necessidade temporária de excepcional interesse público, mediante contrato administrativo.
 
-**§ 10** Considera-se de excepcional interesse público:
+**§ 1º** Considera-se de excepcional interesse público:
 
 I - o atendimento de situações que, por sua natureza, detenham características extraordinárias e inadiáveis e delas decorram ameaça ou risco à execução, fiscalização, supervisão ou gerenciamento de obras e serviços; 11 - a execução de serviços técnicos, por profissionais especializados na área de tecnologia da informação.
 
@@ -2329,7 +2329,7 @@ XII - na Comarca de Mamanguape, o Juizado Especial Misto.
 
 § 2" Até que seja instalada a 2' Vara de Sucessões da Comarca da Capital, criada na alínea a, inciso 1, deste artigo, a competência da respectiva unidade judiciária caberá às Varas Cíveis da Comarca da Capital, por distribuição.
 
-**§ 30** Até que sejam instalados os Juizados de Violência Doméstica e Familiar contra a Mulher, criados na alínea f, inciso I e alínea e, inciso IV, deste artigo, a competência das respectivas unidades judiciárias caberá às varas crintinais das Comarcas da Capital e de Campina Grande, por distribuição,
+**§ 3º** Até que sejam instalados os Juizados de Violência Doméstica e Familiar contra a Mulher, criados na alínea f, inciso I e alínea e, inciso IV, deste artigo, a competência das respectivas unidades judiciárias caberá às varas crintinais das Comarcas da Capital e de Campina Grande, por distribuição,
 
 **§ 4°** Até que sejam instaladas as 4R , 5R e 6R Varas Regionais de Mangabeira, criadas nas alíneas g, h e i, inciso 1, deste artigo, a competência das unidades judiciárias das respectivas comarcas permanecerá inalterada.
 
@@ -2709,7 +2709,7 @@ III - 02 de nível 111.
 
 **Art. 27.** Ficam criadas, na estrutura administrativa do primeiro grau de jurisdição. as Contadorias Judiciais, que serão instaladas nas comarcas-sedes da Primeira, Segunda. Terceira, Quarta, Quinta e Sexta Circunscrições Judiciárias do Estado.
 
-**§ 10** Até que sejam instaladas as Contadorias Judiciais. criadas no caput deste artigo, a função de contador judiciário continua sendo desempenhada pelo servidor designado para o oficialato de serventia das comarcas do Estado.
+**§ 1º** Até que sejam instaladas as Contadorias Judiciais. criadas no caput deste artigo, a função de contador judiciário continua sendo desempenhada pelo servidor designado para o oficialato de serventia das comarcas do Estado.
 
 § 2" Ato da Presidência do Tribunal de Justiça instalará as Contadorias Judiciais do Estado.
 

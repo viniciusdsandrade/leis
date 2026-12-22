@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; Processo 7404974049/198
 fonte: "https://legislacao.portoalegre.rs.gov.br/norma/22651"
 fonte_texto: "https://legislacao.portoalegre.rs.gov.br/media/sapl/public/normajuridica/sirel/LC%2099.pdf"
 sha256_fonte: "500ac0d789b7f82c3a257870ac8f97e93636c9a779d8c26d15bf0674841f9b86"
-sha256_texto: "251d73451819b946c5e76a4a64cec85c23c02f628d092eedfee9bc0c92b74ad7"
+sha256_texto: "9cea1077475cfd51c4bc6946d0e48eead95f67694da443c2c2e2ad26b53e5ff7"
 baixado_em: "2026-12-07"
 ---
 
@@ -25,11 +25,11 @@ LEI COMPLEMENTAR No 99 Introduz alterações em áreas terri- no e dá outras pr
 
 **Art. 1°** - Fica modificada a Unidade Territorial Re da Unidade Territorial Seccional Intensiva 19, pela sidencial 21'área hoje abrangida pela Unidade Territorial Indus- agregacão da trial 29, da Unidade Territorial Seccional Intensiva 19 e pela ex clusão de parte da área por ela hoje abrangida.
 
-**§ 19** - A Unidade Territorial Residencial 27, da U- nidade Territorial Seccional Intensiva 19, passa a ter os limites, traçado e convenções constantes da planta anexa.
+**§ 1º** - A Unidade Territorial Residencial 27, da U- nidade Territorial Seccional Intensiva 19, passa a ter os limites, traçado e convenções constantes da planta anexa.
 
-**§ 29** - A Área destacada da Unidade Territorial Residencial 27, referida no "caput" deste artigo, passa a constituir Residencial 29, da Unidade Territorial Sec- .a Unidade Territorial cional Intensiva 19, cujos limites, traçado e convenções constam da planta anexa.
+**§ 2º** - A Área destacada da Unidade Territorial Residencial 27, referida no "caput" deste artigo, passa a constituir Residencial 29, da Unidade Territorial Sec- .a Unidade Territorial cional Intensiva 19, cujos limites, traçado e convenções constam da planta anexa.
 
-**§ 39** - Fica extinta a Unidade Territorial Industrial 29, da Unidade Territorial Seccional Intensiva 19.
+**§ 3º** - Fica extinta a Unidade Territorial Industrial 29, da Unidade Territorial Seccional Intensiva 19.
 
 **Art. 2º** - O regime urbanístico e dos equipamentos urbanos da Unidade Territorial Residencial 29, da Unidade Territo rial Seccional Intensiva 19, fica estabelecido pela inclusão, nas plantas do Anexo 1, a teor do art. 81 da Lei Complementar n° 43, de 21 de julho de 1979, do seguinte código numérico:
 

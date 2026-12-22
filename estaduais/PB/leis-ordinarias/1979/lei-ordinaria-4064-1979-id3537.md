@@ -31,7 +31,7 @@ c) Os percentuais atribuídos nas letras a e b, são fixa- símbolos dos em 40% 
 
 Parágrafo Único - Os policiais-militares que se encon - tram realizando curso em organizações congêneres, farão jus a indenização de representação no percentual de 100% (cem por cento) do valor do soldo correspondente, prevalecendo em relação a indenização de igual denominação, a de maior valor" "Art. 49 1 - Subtenentes e Sargentos - 5% (cinco por cento).
 
-**§ 19** - As indenizações de que trata este artigo não são acumulaveis, atribuindo-se ao policial-militar que detenha mais de uma delas, a de maior valor.
+**§ 1º** - As indenizações de que trata este artigo não são acumulaveis, atribuindo-se ao policial-militar que detenha mais de uma delas, a de maior valor.
 
 **§ 29** - Para efeito do estabelecido neste artigo, as expressões "Comandante" e "Cargo" serão considerados na acepção das definições desta Lei". "Art. 89 - ......"
 

@@ -19,7 +19,7 @@ baixado_em: 2026-10-13
 
 § 1ª - Só terá efeito a cobrança da fração quando esta exceder de cinco (5) quilômetros, medidas as distân - cias a partir dos pontos inicieis estabelecidos pelo Departamento de Estradas de Rodagem.
 
-**§ 29** - Os caminhões e automóveis de aluguel, que trafegarem pen carga, pagarao apenas metade da taxa respectiva.
+**§ 2º** - Os caminhões e automóveis de aluguel, que trafegarem pen carga, pagarao apenas metade da taxa respectiva.
 
 **Art. 3º** - Quando o veículo trafegar várias vezes ao dia no mesmo trajéto, em obediência a horários pré-estabe lecidos, será concedido abatimento proporcional na tabela, a ser fixado no Regulamento da presente Lei.
 

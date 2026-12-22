@@ -59,13 +59,13 @@ F1.05 CONSELHO ESTADUAL DE CULTURA
 
 **Art. 5º** - O Conselho Estadual de Cultura tem por finalidade zelar pelo cumprimento de leis e normas sobre' assuntos culturais, exercer função normativa e consultiva e orientar a ação cultural em matéria doutrinâria e de pla nejamento. CONSELHO REGIONAL DE DESPORTOS
 
-**Art. 69** - O Conselho Regional de Desportos tem por finalidade zelar pelo cumprimento de leis e normas sobre' assuntos desportivos, exercendo a sua autoridade como ôr - gão consultivo do Governo do Estado em tudo que disser res peito à proteção dada por este aos Desportos. GABINETE DO SECRETÁRIO
+**Art. 6º** - O Conselho Regional de Desportos tem por finalidade zelar pelo cumprimento de leis e normas sobre' assuntos desportivos, exercendo a sua autoridade como ôr - gão consultivo do Governo do Estado em tudo que disser res peito à proteção dada por este aos Desportos. GABINETE DO SECRETÁRIO
 
-**Art. 70** - 0 Gabinete do Secretârio tem por finalidade assistir o Secretário em suas representações social e funcional. PROCURADORIA JURIDICA
+**Art. 7º** - 0 Gabinete do Secretârio tem por finalidade assistir o Secretário em suas representações social e funcional. PROCURADORIA JURIDICA
 
-**Art. 89** - A Procuradoria Jurídica tem por finalida de emitir parecer... em processos e assuntos que envolvem ' matéria jurídica e cujo exame lhe seja detenminado pelo Se cretário, Chefe de Gabinete, Diretores Gerais, Coordenador Geral e Coordenadores Setorial e Técnico. COORDENADORIA GERAL DE PLANEJAMENTO SUPERIOR
+**Art. 8º** - A Procuradoria Jurídica tem por finalida de emitir parecer... em processos e assuntos que envolvem ' matéria jurídica e cujo exame lhe seja detenminado pelo Se cretário, Chefe de Gabinete, Diretores Gerais, Coordenador Geral e Coordenadores Setorial e Técnico. COORDENADORIA GERAL DE PLANEJAMENTO SUPERIOR
 
-**Art. 99** - A Coordenadoria Geral de Planejamento ' Superior subordina-se, tecnicamente, à Secretaria do Plane
+**Art. 9º** - A Coordenadoria Geral de Planejamento ' Superior subordina-se, tecnicamente, à Secretaria do Plane
 
 F1.06 jamento e Coordenação Geral, no que se refere as atividades de Planejamento, Orçamento e Modernização Administrati va, na sua área de atuação e, ã Secretaria da Administra - ção, no que se refere às atividades de recursos humanos. ASSESSORIA DE RECURSOS HUMANOS
 

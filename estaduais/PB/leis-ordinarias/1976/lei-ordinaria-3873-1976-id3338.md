@@ -23,9 +23,9 @@ O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e
 
 **Art. 1º** - Fica criado, na estrutura da Secretaria das Finanças, o Departamento de Controle Interno, incumbido de, no âmbito da Administração Direta e Indireta dos três Poderes do Estado, exercer as funções de controle previstas nos artigos 180 a 105, da Lei rstalual no 3.454, de 10 de fevereiro de 1971, sobre as pessoas, serviços, órqãos e entidades neles enunciados.
 
-**Art. 29** - o controle de que trata o artigo anteri or abrangerá, também, as empresas privadas sob controle direto e indireto do Estado, mediante participação no capital ou por via de contratos ou comissões e as sociedades civis que, por delegação legal ou atravês de convênios, excrçam atividades de interes se da administração pública estadual.
+**Art. 2º** - o controle de que trata o artigo anteri or abrangerá, também, as empresas privadas sob controle direto e indireto do Estado, mediante participação no capital ou por via de contratos ou comissões e as sociedades civis que, por delegação legal ou atravês de convênios, excrçam atividades de interes se da administração pública estadual.
 
-**Art. 30** - Para os efeitos desta Lei, ficam cria - dos no Quadro Permanente do Serviço Civil da Administração Direta do Poder Executivo, el (un) cargo de Diretor de Departamento, símbolo C-3 e o2 (dois) cargos de Diretor de Divisão, Símbolo C-4, de provimento em comissão.
+**Art. 3º** - Para os efeitos desta Lei, ficam cria - dos no Quadro Permanente do Serviço Civil da Administração Direta do Poder Executivo, el (un) cargo de Diretor de Departamento, símbolo C-3 e o2 (dois) cargos de Diretor de Divisão, Símbolo C-4, de provimento em comissão.
 
 **Art. 40** - Os cargos em comissão de que trata o ar tigo anterior, obrigam a prestação de serviços em regime de tempo integral o dedicação exclusiva e scrão providos, proferencial monto, por Iconomista e/ou bacharéie em Ciências Contâbois, nome
 

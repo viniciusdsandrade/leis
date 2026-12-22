@@ -127,7 +127,7 @@ I - até o dia 15 do mês subseqüente ao en cerramento do exercício social, pa
 
 II - até o 29 dia de fevereiro do exerci cio seguinte, as Empresas Públicas e Sociedades de Economia Mis ta.
 
-**§ 10** - Os titulares da Administração Di reta e Indireta, darão ciência dentro do prazo máximo de 10 (dez) dias, a contar do recebimento da comunicação ou conhecimento do fato, em caso de:
+**§ 1º** - Os titulares da Administração Di reta e Indireta, darão ciência dentro do prazo máximo de 10 (dez) dias, a contar do recebimento da comunicação ou conhecimento do fato, em caso de:
 
 I - impugnação de despesas feitas por adiantamento;
 
@@ -165,11 +165,11 @@ VI - substituição ou falecimento de respon sáveis pela guarda do material e d
 
 **§ 1º** - As autoridades referidas neste ar tigo, de posse dos relatórios e pareceres da Auditoria, havendo gravidade, determinarão, na forma da lei, a apuração da responsa bilidade.
 
-**§ 29** - A Auditoria-Geral do Poder Execu tivo acompanhará o cumprimento das providências previstas neste artigo.
+**§ 2º** - A Auditoria-Geral do Poder Execu tivo acompanhará o cumprimento das providências previstas neste artigo.
 
-**§ 30** - Ocorrendo omissão na adoção de me didas saneadoras sobre fatos de que resultem danos ao erário pú blico, inclusive na apuração de responsabilidades, o Auditor-Ge ral a submeterá ao Chefe do Poder Executivo, no prazo de 05 (cin co) dias úteis, para as providências cabíveis.
+**§ 3º** - Ocorrendo omissão na adoção de me didas saneadoras sobre fatos de que resultem danos ao erário pú blico, inclusive na apuração de responsabilidades, o Auditor-Ge ral a submeterá ao Chefe do Poder Executivo, no prazo de 05 (cin co) dias úteis, para as providências cabíveis.
 
-**§ 49** - Findo o prazo do parágrafo ante rior, as pendências e irregularidades detectadas pela Auditoria Geral do Poder Executivo, serão de pronto encaminhadas à Coorde nadoria Geral de Contabilidade para os devidos registros e/ ou ajustes.
+**§ 4º** - Findo o prazo do parágrafo ante rior, as pendências e irregularidades detectadas pela Auditoria Geral do Poder Executivo, serão de pronto encaminhadas à Coorde nadoria Geral de Contabilidade para os devidos registros e/ ou ajustes.
 
 ##### SEÇÃO I DA CARREIRA DE AUDITOR, ASSISTENTE DE CONTROLE INTERNO E TÉCNICO DE CONTROLE INTERNO
 

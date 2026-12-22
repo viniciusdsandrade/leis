@@ -119,9 +119,9 @@ V - executar outras tarefas correlatas.
 
 **Art. 7º** - Os servidores indispensáveis ao exer cício das atividades da Secretaria ora criada serão requisitados da administração direta, direta descentralizada e indireta, do Estado.
 
-**Art. 89** - O Chefe do Poder Executivo baixará os atos necessários à reestruturação da Casa Civil, à organização da Secretaria do Governo e definirá, por Decreto, a competência da Secretaria Extraordinária para a Coordenação dos Escritórios de Representação do Governo nos Estados.
+**Art. 8º** - O Chefe do Poder Executivo baixará os atos necessários à reestruturação da Casa Civil, à organização da Secretaria do Governo e definirá, por Decreto, a competência da Secretaria Extraordinária para a Coordenação dos Escritórios de Representação do Governo nos Estados.
 
-**Art. 90** - Fica o Chefe do Poder Executivo puto 1- 30 - 760 e 200 e Me Pesi o pato
+**Art. 9º** - Fica o Chefe do Poder Executivo puto 1- 30 - 760 e 200 e Me Pesi o pato
 
 ESTADO DA PARAÍBA TEI N° 4.455, de 14 de março de 1983 rizado a abrir, no corrente exercício, o crédito especial de Cr$ 5.500.000,00 (cinco milhões e quinhentos mil cruzeiros) para fazer face as despesas com a execução da presente lei.
 

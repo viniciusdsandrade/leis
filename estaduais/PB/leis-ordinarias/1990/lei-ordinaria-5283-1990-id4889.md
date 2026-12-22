@@ -27,9 +27,9 @@ O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta 
 
 **Art. 2º** - A Gratificação de Produtividade instituída pela Lei n9 3.600/69, e artigos 197, inciso V, e 202, da Lei Complementar n9 39/85, a que fazem jus os integrantes do Grupo Tributação, Arrecadação e Fiscalização - TAF-500 será reajustada trimestralmente e paga pelo sistema de pontos - até o limite de 500 (quinhentos),correspondendo, cada um, a 0,428 (quatrocentos e vinte e oito milésimos) e 0,321 (trezentos e vinte e um milésimos) do valor da Unidade Fiscal de Referência (UFR-PB) do primeiro mês do trimestre civil, para as Categorias Funcionais TAF-501 e TAF-502, respectivamente.
 
-**§ 19** - A percepçao mensal da gratificação far-se-á sem prejuízo das antecipações autorizadas pelo artigo 1 O, da Lei n9 5. 189 / 89.
+**§ 1º** - A percepçao mensal da gratificação far-se-á sem prejuízo das antecipações autorizadas pelo artigo 1 O, da Lei n9 5. 189 / 89.
 
-**§ 29** - V E T A D O.
+**§ 2º** - V E T A D O.
 
 /nvs
 

@@ -67,7 +67,7 @@ Art. 49-0 Juizado será constituído por um Juiz Diretor e pelo Colégio Recursa
 
 Lei Federal nQ 7.244, de 07 de novembro de 1984, serão designa dos pelo Presidente do Tribunal de Justiça, na forma do art. 11.
 
-**§ 19** - Os árbitros serão escolhidos pe Ias partes dentre advogados indicados pela Ordem dos Advogados do Brasil, Secção de Rondônia.
+**§ 1º** - Os árbitros serão escolhidos pe Ias partes dentre advogados indicados pela Ordem dos Advogados do Brasil, Secção de Rondônia.
 
 **§ 2°** - As funções de árbitro e de conci liador poderão ser exercidas por uma única pessoa, preenchidos os requisitos legais do § 1° e art. 12, respectivamente.
 

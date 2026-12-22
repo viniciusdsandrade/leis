@@ -269,9 +269,9 @@ V) promover a participação comunitária no desenvolvimento de programas region
 
 **Art. 19** - Fica criado o Fundo de Saúde do Estado do Piauí - FUNSAÚDE, de natureza contábil, como instrumento de suporte financeiro para o desenvolvimen to e execução de programas de saúde e saneamento, coordenados ou desenvolvidos pe la SESAPI.
 
-**§ 19** - Constituirão receitas do FUNSAÚDE: dotação orçamentária do Estado, créditos adicionais, convênios de prestação de serviços, auxílios, subven ções, contribuições destinadas a viabilizar programas especiais de saúde e saneamento elementar e receitas operacionais.
+**§ 1º** - Constituirão receitas do FUNSAÚDE: dotação orçamentária do Estado, créditos adicionais, convênios de prestação de serviços, auxílios, subven ções, contribuições destinadas a viabilizar programas especiais de saúde e saneamento elementar e receitas operacionais.
 
-**§ 29** - A gestão dos recursos financeiros caberá à SESAPI na forma que for estabelecida por decreto do Poder Executivo.
+**§ 2º** - A gestão dos recursos financeiros caberá à SESAPI na forma que for estabelecida por decreto do Poder Executivo.
 
 **Art. 20** - Os Cargos em Comissão e as Funções Gratificadas da Secreta ria são constantes dos Anexos I e II desta Lei-Delegada, com os respectivos símbo los neles especificados.
 
@@ -323,9 +323,9 @@ SIMBOLO : ЗС 1C 1C 2C 2C
 
 **Art. 19** - Fica criado o Fundo de Saúde do Estado do Piauí - FUNSAÚDE, de natureza contábil, como instrumento de suporte financeiro para o desenvolvimen to e execução de programas de saúde e saneamento, coordenados ou desenvolvidos pe la SESAPI.
 
-**§ 19** - Constituirão receitas do FUNSAÚDE: dotação orçamentária do Estado, créditos adicionais, convênios de prestação de serviços, auxílios, subven ções, contribuições destinadas a viabilizar programas especiais de saúde e saneamento elementar e receitas operacionais.
+**§ 1º** - Constituirão receitas do FUNSAÚDE: dotação orçamentária do Estado, créditos adicionais, convênios de prestação de serviços, auxílios, subven ções, contribuições destinadas a viabilizar programas especiais de saúde e saneamento elementar e receitas operacionais.
 
-**§ 29** - A gestão dos recursos financeiros caberá à SESAPI na forma que for estabelecida por decreto do Poder Executivo.
+**§ 2º** - A gestão dos recursos financeiros caberá à SESAPI na forma que for estabelecida por decreto do Poder Executivo.
 
 **Art. 20** - Os Cargos em Comissão e as Funções Gratificadas da Secreta ria são constantes dos Anexos I e II desta Lei-Delegada, com os respectivos símbo los neles especificados.
 
@@ -611,9 +611,9 @@ SIMBOLO FG-7 FG-6 FG-7 FG-7 ∞o o QUANTIDADE
 
 **Art. 19** - Fica criado o Fundo de Saúde do Estado do Piauí - FUNSAÚDE, de natureza contábil, como instrumento de suporte financeiro para o desenvolvimen to e execução de programas de saúde e saneamento, coordenados ou desenvolvidos pe la SESAPI.
 
-**§ 19** - Constituirão receitas do FUNSAÚDE: dotação orçamentária do Estado, créditos adicionais, convênios de prestação de serviços, auxílios, subven ções, contribuições destinadas a viabilizar programas especiais de saúde e saneamento elementar e receitas operacionais.
+**§ 1º** - Constituirão receitas do FUNSAÚDE: dotação orçamentária do Estado, créditos adicionais, convênios de prestação de serviços, auxílios, subven ções, contribuições destinadas a viabilizar programas especiais de saúde e saneamento elementar e receitas operacionais.
 
-**§ 29** - A gestão dos recursos financeiros caberá à SESAPI na forma que for estabelecida por decreto do Poder Executivo.
+**§ 2º** - A gestão dos recursos financeiros caberá à SESAPI na forma que for estabelecida por decreto do Poder Executivo.
 
 **Art. 20** - Os Cargos em Comissão e as Funções Gratificadas da Secreta ria são constantes dos Anexos I e II desta Lei-Delegada, com os respectivos símbo los neles especificados.
 

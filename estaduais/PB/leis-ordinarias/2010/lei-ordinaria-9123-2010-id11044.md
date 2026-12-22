@@ -27,13 +27,13 @@ Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
 **Art. 10** O solo agrícola é patrimônio nacional e, por consequência, cabe ao Estado, aos proprietários de direito, aos ocupantes temporários e à comunidade preservá-lo, exercendo-se nele o direito de propriedade ou posse temporária, com as limitações estabelecidas em lei.
 
-**§ 10** - Considere-se solo agrícola, para os efeitos desta lei, aquele cuja aptidão e destinação for exploração agro-silvopastoril.
+**§ 1º** - Considere-se solo agrícola, para os efeitos desta lei, aquele cuja aptidão e destinação for exploração agro-silvopastoril.
 
 **§ 2** 0 - As ações ou omissões contrarias as disposições desta lei, na utilização e exploração do solo agrícola, são consideradas nocivas aos interesses do Estado.
 
 Art. r A utilização do solo agrícola será subordinada a um planejamento que levará em conta sua capacidade de uso e indicará o emprego de tecnologia adequada.
 
-**§ 10** \_ O planejamento disposto neste artigo será realizado:
+**§ 1º** \_ O planejamento disposto neste artigo será realizado:
 
 a) por organismos instituídos pelo Estado;
 
@@ -155,7 +155,7 @@ O artigo 7° do Projeto em tela contém vício de inconstitucionalidade formal o
 
 Art. 7°, O Poder Público Estadual e Municipal'deverá promover a recuperação das áreas em processo de degradação, sem desapropriá-las se esta iniciativa não partir do proprietário.
 
-**§ 10.** Nas áreas onde este tratamento for efetivado. as despesas serão lançadas à conta do proprietário omisso. que fica obrigado a ressarci-las num prazo máximo de 5 (cinco) anos, com o valor atualizado.
+**§ 1º.** Nas áreas onde este tratamento for efetivado. as despesas serão lançadas à conta do proprietário omisso. que fica obrigado a ressarci-las num prazo máximo de 5 (cinco) anos, com o valor atualizado.
 
 **§2°.** No caso da área recuperada não apresentar condições de aproveitamento, será considerada como área de preservação pennanente, devendo ser gravada perpetuidade sem ônus para o proprietário.
 

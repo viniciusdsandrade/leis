@@ -49,7 +49,7 @@ f) contribuir para o desenvolvimento da solidariedade hu mana, especialmente no 
 
 **Art. 40** - A Universidade da Parafba compor-se-a, inicial mente, dos seguintes estabelecimentos de ensino superior: 1) Faculdade de Filosofia da Paraíba 2) Faculdade de Odontologia 3) Escola Politécnica da Paraíba 4) Faculdade de Direito (agregada) 5) Faculdade de Medicina (agregada) 6) Faculdade de Ciências Econômicas (agregada) 7) Escola de Engenharia da Paraíba (agregada).
 
-**§ 10** - Fará também parte da Universidade da Paraiba a Es cola de Enfermagem a ser criada pelo Estado, no município da Capital.
+**§ 1º** - Fará também parte da Universidade da Paraiba a Es cola de Enfermagem a ser criada pelo Estado, no município da Capital.
 
 **§ 2º** - Será permitida a incorporação de estabelecimento de ensino ou instituto superior desde que não haja, na mesma cidade , estabelecimento congênere na Universidade.
 
@@ -69,9 +69,9 @@ b) - que possue recursos permanentes capazes de lhe garan tir funcionamento regu
 
 c) - que está devidamente reconhecido pelo Govêrno Fede - ral.
 
-**§ 10** - Não sera permitida a incorporação de estabelecimen to de ensino ou instituto superior de que haja congênere na Universida de •
+**§ 1º** - Não sera permitida a incorporação de estabelecimen to de ensino ou instituto superior de que haja congênere na Universida de •
 
-**§ 20** - Independentemente de incorporação, quaisquer 1nst1 tuições públicas ou privadas poderão colaborar com a Universidade, mediante acôrdos especiais firmados entre as mesmas e o Reitor da Univer sidade, quando autorizado pelo Consolhe-Timeitário.
+**§ 2º** - Independentemente de incorporação, quaisquer 1nst1 tuições públicas ou privadas poderão colaborar com a Universidade, mediante acôrdos especiais firmados entre as mesmas e o Reitor da Univer sidade, quando autorizado pelo Consolhe-Timeitário.
 
 - 4 -
 
@@ -251,7 +251,7 @@ d) quadro comparativo entre a despesa fixada e a despesa realizada.
 
 **Art. 30** - A lei que frizar anualmente a despesa do Esta do da Paraíba consignara a subvenção necessaria ao pagamento de todo o pessoal permanente e extraordinário da Reitoria e ao custeio dos seus programas de atividades como o total de subvenções a serem distribuidas pela Reitoria às escolas congregadas na Universidade e ain da, a verba necessária ao material indispensável, encargos e servi - ços, obras e equipamentos da Reitoria e das Escolas subvencionadas.
 
-**§ 10** - As doações referentes ao pessoal docente e administrativo serão pagas pela Secretaria das Finanças, segundo as fo - lhas de exercício expedidas mensalmente pela Reitoria.
+**§ 1º** - As doações referentes ao pessoal docente e administrativo serão pagas pela Secretaria das Finanças, segundo as fo - lhas de exercício expedidas mensalmente pela Reitoria.
 
 **§ 2°** - As doações destinadas a subvenções entre as di versas escolas congregadas, bem como as que se destinam ao material, encargos e serviços, obras e equipamentos serão depositadas no iní - cio de cada ano financeiro em estabelecimento bancario a disposição do Reitor da Universidade, o qual movimentara a dita conta por meio de cheques, à medida das necessidades.
 

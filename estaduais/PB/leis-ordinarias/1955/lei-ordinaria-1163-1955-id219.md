@@ -83,9 +83,9 @@ II - GABINETE MILITAR 1 Chefe de Garage, padrão J 1 Sub-Chefe de Garage, padrã
 
 **Art. 10** - Ficam extintas as funções gratificadas de Diretor de Expediente e Chefe de Garage, bem como, os cargos 180- lados de Ajudante de Mordomo, padrão B, Bibliotecário, padrão H, Por teiros, padrão E e o de Mordomo, padrão O, en comissão, todos lota - dos na Secretaria do Govêrno.
 
-**§ 10** - Os atuais ocupantes das funções e cargos extintos neste artigo passarão a ocupar idênticos cargos no Quadro ora criado.
+**§ 1º** - Os atuais ocupantes das funções e cargos extintos neste artigo passarão a ocupar idênticos cargos no Quadro ora criado.
 
-**§ 20** - Os demais cargos lotados na Secretaria do Govêrno serão transferidos posteriormente, para outras repartições, observada a conveniência do serviço público.
+**§ 2º** - Os demais cargos lotados na Secretaria do Govêrno serão transferidos posteriormente, para outras repartições, observada a conveniência do serviço público.
 
 **Art. 11** - Nas carreiras abaixo discriminadas, cri am-se os cargos seguintes; 1 cargo de Almoxarife classe I 2 cargos de Arquivista classo G 4 cargos de Contabilista classe G 10 cargos de Fiscal de Trânsito clásse E 10 cargos de Guarda Civil classe E 10 cargos de Investigador classe E 3 cargos de Motorista classe H
 
@@ -97,7 +97,7 @@ II - GABINETE MILITAR 1 Chefe de Garage, padrão J 1 Sub-Chefe de Garage, padrã
 
 **Art. 13** - As carreiras de Atendente, Educadora Sanitária, Guarda-Sanitário e Técnico de Laboratório, voltam a ter esta estrutura: Atendente classes: A, B, C, D e E Educadora Sanitária classes: B, C, D • E Guarda-Sanitário classes: C, D, E • F Técnico de Laboratório classes: 0, H e I
 
-**§ 10** - Passarão automatica e respectivamente às classes A, B, C, D • B, os atuais ocupantes das classes C, D, B, F e Q, da carreira de Atendente} às classes B, C, D e E, os atuais ocupantes das classes D, E, F e G da carreira de Educadora Sanita - ria; às classes C, D, E e F, os atuais ocupantes das classes E, F, G e H da carreira de Guarda Sanitário; às classes 0, H e I, os atuais ocupantes das classes I, J • K da carreira de Técnico de Labo ratório.
+**§ 1º** - Passarão automatica e respectivamente às classes A, B, C, D • B, os atuais ocupantes das classes C, D, B, F e Q, da carreira de Atendente} às classes B, C, D e E, os atuais ocupantes das classes D, E, F e G da carreira de Educadora Sanita - ria; às classes C, D, E e F, os atuais ocupantes das classes E, F, G e H da carreira de Guarda Sanitário; às classes 0, H e I, os atuais ocupantes das classes I, J • K da carreira de Técnico de Labo ratório.
 
 **§ 2°** - Fica assegurado o direito à percepção de diferença de vencimentos, mesmo no caso de promoção, ao funcionário que, por fôrça da reestruturação de que trata êste artigo, venha a sofrer diminuição do seu ordenado. art. I4 - 7 carreira de Denvista, integrante do Quadro Permanente do Estado, fica reestruturada dêste modos 2 cargos da classe Q 2 cargos da classe P
 

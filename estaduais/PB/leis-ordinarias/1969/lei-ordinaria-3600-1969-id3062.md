@@ -83,9 +83,9 @@ III - diferença entre o valor da remuneração média men -
 
 IV - adicionais, calculados sóbre a soma dos valores correspondentes aos incisos "I" e "III", quando de vidos.
 
-**§ 10** - A diferença de que trata o inciso "III" é carac terizada como vantagem pessoal, identificável nominalmente, e será percebida a- té que seja totalmente absorvida pelos aumentos do padrão de vencimento ou sala rio, inclusive sob a forma de abono, observando o dispôsto no parágrafo seguinte.
+**§ 1º** - A diferença de que trata o inciso "III" é carac terizada como vantagem pessoal, identificável nominalmente, e será percebida a- té que seja totalmente absorvida pelos aumentos do padrão de vencimento ou sala rio, inclusive sob a forma de abono, observando o dispôsto no parágrafo seguinte.
 
-**§ 29** - No caso de elevação de vencimento ou salário em decorrência de enquadramento, pelo critério do mérito, a absorção, de que trata o parágrafo anterior será de apenas 50% (cinquenta por cento) do aumento.
+**§ 2º** - No caso de elevação de vencimento ou salário em decorrência de enquadramento, pelo critério do mérito, a absorção, de que trata o parágrafo anterior será de apenas 50% (cinquenta por cento) do aumento.
 
 **Art. 89** - Os servidores aposentados de acórdo com sistema de remmeração extinto pela presente lei passarão a perceber, mensalmen te, o equivalente à média dos proventos recebidos no período de janeiro a outubro de 1969, observado o dispôsto no parágrafo segundo do artigo 102 da Constituição do Brasil.
 

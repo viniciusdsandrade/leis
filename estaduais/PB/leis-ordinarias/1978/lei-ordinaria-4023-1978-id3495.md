@@ -29,7 +29,7 @@ O Governador do Estado da Paraíba Faço saber que, de acordo com o art. 31, § 
 
 **Art. 3º** - Acrescenta ao art. 90 da Lei 3.909, de 14 de julho de 1977, os seguintes incisos: quota "VIII - For o oficial abrangido pela compulsória." "IX - For a praça abrangida pela quota compu\_ sória, na forma a ser regulada pelo Governador do Estado, por proposta do Comandante-Geral da Polícia Militar."
 
-**Art. 49** - O inciso VI, do art. 94, da Lei n? 3.909, de 14 de julho de 1977, passa a ter a seguinte redação: "Art. 94 ..
+**Art. 4º** - O inciso VI, do art. 94, da Lei n? 3.909, de 14 de julho de 1977, passa a ter a seguinte redação: "Art. 94 ..
 
 I -
 
@@ -43,8 +43,8 @@ V - Sendo Aspirante a Oficial PM, ou pra
 
 VI - ça com estabilidade assegurada, for para tal indicado ao Comandante-Geral da Polícia Militar em julgamento de Conselho de Disciplina. "
 
-**Art. 50** - O inciso I, do Art. 112 da Lei n° 3.909, de 14 de julho de 1977, passa a ter a seguinte redação: ẠArt. 112 tal "I - Sobre os quais houver pronunciado sentença o Conselho Permanente de Justiça ou houverem sido condena dos em sentença passada em julgado por aquele Conselho ou Tribunal Civil à pena restritiva de liberdade individual superior
+**Art. 5º** - O inciso I, do Art. 112 da Lei n° 3.909, de 14 de julho de 1977, passa a ter a seguinte redação: ẠArt. 112 tal "I - Sobre os quais houver pronunciado sentença o Conselho Permanente de Justiça ou houverem sido condena dos em sentença passada em julgado por aquele Conselho ou Tribunal Civil à pena restritiva de liberdade individual superior
 
 3. (dois) anos ou, ainda, nos crimes previstos na legislação especial concernente a Segurança Nacional, à pena de qualquer duração.
 
-**Art. 69** - Esta Lei entra em vigor na data de sua publicação, revogadas as disposições em contrário. PALÁCIO DO GOVERNO DO ESTADO DA PARAIBA, em João Pessoa, 30 de novembro de 1978; 909 da Proclamação da Repú blica. Terceira Prato Terceiro Neto /GOVERNADOR
+**Art. 6º** - Esta Lei entra em vigor na data de sua publicação, revogadas as disposições em contrário. PALÁCIO DO GOVERNO DO ESTADO DA PARAIBA, em João Pessoa, 30 de novembro de 1978; 909 da Proclamação da Repú blica. Terceira Prato Terceiro Neto /GOVERNADOR

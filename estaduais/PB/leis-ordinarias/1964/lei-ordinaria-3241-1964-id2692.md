@@ -27,7 +27,7 @@ PUBLICADO NO D. OF DESTA DATA Em31 / 2 / 1764 Pep. em 22. 1.65
 
 - 2 - VALORES NÍVEIS 110. 000, 00 Cr$ ST -10 120.000,00 ST-11 130. 000, 00 ST -12 140.000,00 ST-13 150.000,00 ST-14 160.000,00 ST -15 170.000,00 ST-16
 
-**§ 19** - Os cargos de provimento efetivo de Tesoureiro e Assistente Técnico, passarão a integrar o nível TJ-1, ora criado, e que fica crescido à escala acima mencionada, correspondend ao nível PL-1, do Quadro de Pessoal da Secretaria da Assembleia Legislativa do Estado, com vencimen - tos mensais de Cr$ 220. 000,00 (duzentos e vinte mil cruzeiros).
+**§ 1º** - Os cargos de provimento efetivo de Tesoureiro e Assistente Técnico, passarão a integrar o nível TJ-1, ora criado, e que fica crescido à escala acima mencionada, correspondend ao nível PL-1, do Quadro de Pessoal da Secretaria da Assembleia Legislativa do Estado, com vencimen - tos mensais de Cr$ 220. 000,00 (duzentos e vinte mil cruzeiros).
 
 § 2? - Para complementação da Escala de níveis numéricos a que se refere êste artigo, desintegrado com o enquadramento em outros ní - veis dos cargos de Subsecretário, Tesoureiro e Assistente Técnico, ficam criados no Quadro de Pessoal da Secretaria do Tribunal estabelecido pela Lei nº 2.972, de 19.12.1962, três cargos de Oficial Judiciário, distribuídos nos Ní - veis ST-14, ST-15 e ST-16, que serão providos mediante acesso por promoção dos integrantes dos níveis inferiores da carreira, obedecidos os critérios fixa - dos no Regimento Interno da Secretaria do Tribunal de Justiça.
 

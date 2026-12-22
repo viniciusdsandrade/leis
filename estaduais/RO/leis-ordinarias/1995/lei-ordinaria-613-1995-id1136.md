@@ -25,7 +25,7 @@ O GOVERNADOR DO ESTADO DE RONDÔNIA, fa ço saber que a Assembléia Legislativa 
 
 **Art. 3º** - O valor do ressarcimento será correspondente ao fixado pelos órgãos federais reguladores do se guro-saúde e das demais modalidades de medicina de grupo ou ta bela do próprio plano de saúde do paciente-beneficiário.
 
-**Art. 49** - Para reconhecimento do valor devido, a unidade credenciada que promover o atendimento do be neficiário do plano de saúde, deverá adotar os seguintes proce dimentos:
+**Art. 4º** - Para reconhecimento do valor devido, a unidade credenciada que promover o atendimento do be neficiário do plano de saúde, deverá adotar os seguintes proce dimentos:
 
 I - registro, na ficha de atendimento do paciente, da condição de beneficiário no plano de saúde
 
@@ -49,9 +49,9 @@ e) formulário padrão do reembolso/ressar cimento da entidade mantenedora a que
 
 **Parágrafo único** - A documentação elenca da neste artigo, será encaminhada à entidade mantenedora do pla no de saúde, com cópia para arquivo da unidade, para fins de re cebimento do reembolso/ressarcimento.
 
-**Art. 50** - Quando a assistência médica hospitalar ou ambulatorial for prestada por estabelecimento pri vado, integrante, por convênio ou contrato, do Sistema Unico de Saúde - SUS, o dirigente do estabelecimento promoverá as ações dos incisos I e II do artigo anterior e encaminhará a documenta ção para que a autoridade promova as medidas constantes do pará grafo único do art. 49 desta Lei.
+**Art. 5º** - Quando a assistência médica hospitalar ou ambulatorial for prestada por estabelecimento pri vado, integrante, por convênio ou contrato, do Sistema Unico de Saúde - SUS, o dirigente do estabelecimento promoverá as ações dos incisos I e II do artigo anterior e encaminhará a documenta ção para que a autoridade promova as medidas constantes do pará grafo único do art. 49 desta Lei.
 
-**Art. 60** - A receita gerada pelo reembol so/ressarcimento de despesas prevista nesta Lei será considera da recursos de outras fontes para o financiamento do Sistema
+**Art. 6º** - A receita gerada pelo reembol so/ressarcimento de despesas prevista nesta Lei será considera da recursos de outras fontes para o financiamento do Sistema
 
 03.
 
@@ -59,8 +59,8 @@ conforme Lei Federal n° 8080/90, que dispõe sobre a Lei Orgâni ca de Saúde e
 
 **Art. 7º** - A Secretaria de Estado da Saú de, padronizará formulários e procedimentos para a execução des ta Lei.
 
-**Art. 89** - É vedado à rede privada cre denciada promover o reembolso de despesas "sponte propria" e fo ra dos parâmetros estabelecidos nesta Lei, sob pena de declara ção de inidoneidade e descredenciamento do Sistema Único de Saú de - SUS.
+**Art. 8º** - É vedado à rede privada cre denciada promover o reembolso de despesas "sponte propria" e fo ra dos parâmetros estabelecidos nesta Lei, sob pena de declara ção de inidoneidade e descredenciamento do Sistema Único de Saú de - SUS.
 
-**Art. 90** - Esta Lei entra em vigor na da ta de sua publicação.
+**Art. 9º** - Esta Lei entra em vigor na da ta de sua publicação.
 
 **Art. 10** - Revogam-se as disposições em contrário. Palácio do Governo do Estado de Rondô 31 de julho de 1995, 107º da República. nia, em VALDIR pOPPIDE MATOS governado

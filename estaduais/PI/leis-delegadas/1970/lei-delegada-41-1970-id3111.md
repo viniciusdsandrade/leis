@@ -37,11 +37,11 @@ II - Fessoal de Administração; e
 
 III - Fessoal Técnico.
 
-**§ 16** = Os cargos do Pessoal do Ensino Médio poderão constituir, em corres pondência compesta classificação, grupos ocupacionais distintos, para efeito de vencimentos, salários e ventagens, direitos, deveres, obrigações e respon sabilidades.
+**§ 1º** = Os cargos do Pessoal do Ensino Médio poderão constituir, em corres pondência compesta classificação, grupos ocupacionais distintos, para efeito de vencimentos, salários e ventagens, direitos, deveres, obrigações e respon sabilidades.
 
-**§ 29** - Pertence ao Pessoal Docente o ocupante de cargo que, no estabelecimento de ensino, está encarregido, de formo permenente e direta, do ensino e da educação do aluno.
+**§ 2º** - Pertence ao Pessoal Docente o ocupante de cargo que, no estabelecimento de ensino, está encarregido, de formo permenente e direta, do ensino e da educação do aluno.
 
-**§ 30** - Pertence ao Pessoal Aministrativo o ocupante de cargo que, forma permanente e direta, no estebelecimento de ensino e nos órgãos interme diórios e superiores da Secretaria de Rucação e Cultura, dirige, administra e fiscaliza o pessoal a seu cargo e os serviços de competência do respectivo estabelecimento ou órgão, ou, ainda, assessora ou coordena as atividades do Pessoal Docente, do Pessoal Técnico e as das direções e chefias.
+**§ 3º** - Pertence ao Pessoal Aministrativo o ocupante de cargo que, forma permanente e direta, no estebelecimento de ensino e nos órgãos interme diórios e superiores da Secretaria de Rucação e Cultura, dirige, administra e fiscaliza o pessoal a seu cargo e os serviços de competência do respectivo estabelecimento ou órgão, ou, ainda, assessora ou coordena as atividades do Pessoal Docente, do Pessoal Técnico e as das direções e chefias.
 
 **§ 42** - Pertence ao Pessoal Técnico o ocupante de cargo que, de permanente e direta, supervisiona e orienta o ensino do Pessoal Docente e as atividades do Pessoal Administrativo, tendo em vista as recomendações da
 
@@ -67,7 +67,7 @@ I - Professôres de Ansino Médio; e
 
 II - Instritores de Insino Médio.
 
-**§ 19** - Os Frefessôres de Ensino Médio serão enquadrados em classe ou série de classes, levando-se en consideração o tempo de serviço e o dis posto no art. 122 de Lei n° 2387, de 05 de julho de 1968, no prazo estabelecido no art. 14 da Lei nº 2990, de 05 de novembro de 1969.
+**§ 1º** - Os Frefessôres de Ensino Médio serão enquadrados em classe ou série de classes, levando-se en consideração o tempo de serviço e o dis posto no art. 122 de Lei n° 2387, de 05 de julho de 1968, no prazo estabelecido no art. 14 da Lei nº 2990, de 05 de novembro de 1969.
 
 **§ 2º** - 1 categoria de Instrutores de Ansino Médio é constituída dos docentes não portadores de registro para o megistério, mas que tenham auto rização pera exercê-lo.
 
@@ -87,7 +87,7 @@ I - Parte Permanente; e
 
 II - Ferte Suplementar.
 
-**§ 18** - A Parte Permanente é integrada pelos cergos de Frofessôres de Ensino Médio e os de provimento em comissão.
+**§ 1º** - A Parte Permanente é integrada pelos cergos de Frofessôres de Ensino Médio e os de provimento em comissão.
 
 **§ 2º** - A Parte Suplementar é constituída dos cargos previstos no pa- régrito 2º, do ert. 42, dêste Ist-tuto.
 
@@ -99,7 +99,7 @@ I - Professôres de Ensino Médio; e
 
 II - Instrutores de Ensino Médio.
 
-**§ 19** - Os Prefessôres de Ensino Médio serão enquadrados em classe ou série de classes, levando-se em consideração o tempo de serviço e o dis posto no art. 122 da Lei nº 2887, de 05 de julho de 1968, no prazo estabelecido no art. 14 da Lei nº 2990, de 05 de novembro de 1969.
+**§ 1º** - Os Prefessôres de Ensino Médio serão enquadrados em classe ou série de classes, levando-se em consideração o tempo de serviço e o dis posto no art. 122 da Lei nº 2887, de 05 de julho de 1968, no prazo estabelecido no art. 14 da Lei nº 2990, de 05 de novembro de 1969.
 
 **§ 2º** - A categoria de Instrutores de Ensino Médio é constituída dos docentes não portadores de registro para o magistério, mas que tenham auta rização para exercê-lo.
 
@@ -121,9 +121,9 @@ I - Parte Permanente; e
 
 II - Parte Suplementar.
 
-**§ 10** - A Parte Permanente é integrada pelos cargos de Professôres de Ensino Médio e os de provimento em comissão.
+**§ 1º** - A Parte Permanente é integrada pelos cargos de Professôres de Ensino Médio e os de provimento em comissão.
 
-**§ 22** - A Parte Suplementar é constituída dos cargos previstos no parágrafo 29, do ert. 42, dêste Estatuto.
+**§ 2º** - A Parte Suplementar é constituída dos cargos previstos no parágrafo 29, do ert. 42, dêste Estatuto.
 
 pedagogia e demais ciências da Educação.
 
@@ -133,7 +133,7 @@ I - Professôres de Ensino Médio; e
 
 II - Instrutores de Ensino Médio.
 
-**§ 19** - Os Prefessôres de Ensino Médio serão enquadrados em classe ou série de classes, levando-se em consideração o tempo de serviço e o dis posto no art. 122 da Lei nº 2887, de 05 de julho de 1968, no prazo estabelecido no art. 14 da Lei nº 2990, de 05 de novembro de 1969.
+**§ 1º** - Os Prefessôres de Ensino Médio serão enquadrados em classe ou série de classes, levando-se em consideração o tempo de serviço e o dis posto no art. 122 da Lei nº 2887, de 05 de julho de 1968, no prazo estabelecido no art. 14 da Lei nº 2990, de 05 de novembro de 1969.
 
 **§ 2º** - A categoria de Instrutores de Ensino Médio é constituída dos docentes não portadores de registro para o magistério, mas que tenham auta rização para exercê-lo.
 
@@ -155,7 +155,7 @@ I - Parte Permanente; e
 
 II - Parte Suplementar.
 
-**§ 10** - A Parte Permanente é integrada pelos cargos de Professôres de Ensino Médio e os de provimento em comissão.
+**§ 1º** - A Parte Permanente é integrada pelos cargos de Professôres de Ensino Médio e os de provimento em comissão.
 
 **§ 22** - A Parte Suplementar é constituída dos cargos previstos no parágrafo 29, do ert. 42, dêste Estatuto.
 
@@ -239,7 +239,7 @@ II - a outros determinados em lei.
 
 **Art. 13** - Os cargos de Insino Médio são acesesíveis a todos os brasi leiros, respeitadas as exigências fixadas em lei.
 
-**§ 12** - Só pode ser provido em cargos do Ensino Médio quem satisfizer os seguintes requisitos:
+**§ 1º** - Só pode ser provido em cargos do Ensino Médio quem satisfizer os seguintes requisitos:
 
 I - ser brasileiro nato ou naturalizado;
 
@@ -259,7 +259,7 @@ VII - possuir aptidão para o exercício de função; e
 
 VIII - ter setisfeito as condições especiais exigidas por lei (habilitação legal).
 
-**§ 20** - Fica dispensado de limite méximo de idade o ocupante de cargo público.
+**§ 2º** - Fica dispensado de limite méximo de idade o ocupante de cargo público.
 
 **Art. 14** - Os cargos do Ensino Médio são providos mediante:
 
@@ -341,9 +341,9 @@ d) prova prática (se a dispiplina o exigir).
 
 **Art. 17** - A inscrição para o concurso público destinado ao provimento dos cargos de magistério de nível médio será aberta pelo órgão competente ' da Secretaria da Educação e Cultura, dentro de 60 ( sessenta) dias da ocorrência dé vega, devendo realizar-se no prazo de 180 (cento e oitenta) dias, a contar do encerramento de inscrição.
 
-**§ 19** - O prazo para a inscrição será fixado em edital, observadas as normas contidas no Decreto nº 911, de 31 de dezembro de 1968.
+**§ 1º** - O prazo para a inscrição será fixado em edital, observadas as normas contidas no Decreto nº 911, de 31 de dezembro de 1968.
 
-**§ 29** - Só poderão inscrever-se como condidatos ao concurso regulado ' neste ertigo os docentes que tenham registro, no órgão competente, para o ' megistério de disciplina, ou autorização para lecionar, nos têrmos de lesta lação em vizor.
+**§ 2º** - Só poderão inscrever-se como condidatos ao concurso regulado ' neste ertigo os docentes que tenham registro, no órgão competente, para o ' megistério de disciplina, ou autorização para lecionar, nos têrmos de lesta lação em vizor.
 
 **Art. 18** - O concurso para provimento dos cargos do Ensino Médio será julgedo por uma comissão de três membros, escolhidos entre professôres, de ensino médio ou superior, da matéria a que se referir o concurso, ou de dig ciplina afim. • § 19 - 1 comissão será constituída por porteria do Secretário de Educação e Cultura.
 
@@ -353,9 +353,9 @@ d) prova prática (se a dispiplina o exigir).
 
 **Art. 17** - A inscrição pare o concurso público destinado ao provimento dos cargos de magistério de nível médio será aberta pelo órgão competente ' da Secretaria da Educação e Cultura, dentro de 60 ( sessenta) dias da ocorrência de vega, devendo realizer-se no prazo de 180 (cento e oitenta)dias, a contar do encerramento de inscrição.
 
-**§ 10** - O prazo para a inscrição será fixado em edital, observadas as normas contidas no Decreto nº 911, de 31 de dezembro de 1968.
+**§ 1º** - O prazo para a inscrição será fixado em edital, observadas as normas contidas no Decreto nº 911, de 31 de dezembro de 1968.
 
-**§ 29** - Só poderão inscrever-se como cendidatos ao concurso regulado ' neste artigo os docentes que tenham registro, no órgão competente, para o ' magistério da disciplina, ou autorização para lecioner, nos têrmos de lecis lação em vigor.
+**§ 2º** - Só poderão inscrever-se como cendidatos ao concurso regulado ' neste artigo os docentes que tenham registro, no órgão competente, para o ' magistério da disciplina, ou autorização para lecioner, nos têrmos de lecis lação em vigor.
 
 **Art. 18** - O concurso para provimento dos cargos do Insino Médio será julgedo por uma comissão de três membros, escolhidos entre professôres, de ensino médio ou superior, da matéria a que se referir o concurso, ou de dia ciplina afim. ' § 19 - ! comissão será constituída por portaria do Secretério de Educação e Cultura.
 
@@ -453,7 +453,7 @@ II - a critério da administração, quando se trater de corgo em comissão. - A
 
 c - as atividedos culturais que, não tendo caráter profissional. ou lucrativo, se destinem à difusão e enlicação de idéias e conhecimentos.
 
-**§ 20** - Poderé ser remunerada a prestação dos serviços indicados ras alíneas a e l do parégrafo enterior.
+**§ 2º** - Poderé ser remunerada a prestação dos serviços indicados ras alíneas a e l do parégrafo enterior.
 
 **Art. 30** - O regime de tempo integral aplica-se a carsos e funções, inclusive de direção e chefia, que, por sua ratureza, exigem de seus ocupan tes a realização ou a orientação de trobalho de investigação científica técnico-científica, ou serviços especiais.
 
@@ -465,7 +465,7 @@ c - as atividedos culturais que, não tendo caráter profissional. ou lucrativo,
 
 **§ 1º** - Não se compreendem nas proibições dêste artigo: a - o exercício em órgão de deliberação coletiva, desde que re Lecionado com o cargo; b - o exercício de atividades do magistério na sede de insti - tuição, desde que se limitem cos casos e condições previstos neste Estituto ou no Regimento do estebelecimento; e - as atividades culturais que, não tendo caráter profissional. ou lucretivo, se destinem à difusão e enlicação de idéias e conhecimentos.
 
-**§ 20** - Poderá ser remunerada a prestação dos serviços indicados ras alíneas a e h do parágrafo anterior.
+**§ 2º** - Poderá ser remunerada a prestação dos serviços indicados ras alíneas a e h do parágrafo anterior.
 
 **Art. 30** - O regime de tempo integral aplica-se a cargos e funções, inclusive de direção e chefia, que, por sua natureza, exigem de seus ocupan tes a realização ou a orientação de trobalho de investigação científica ou técnico-científica, ou serviços especiais.
 
@@ -489,15 +489,15 @@ II - a de um cergo de professor com outro técnico ou científico;
 
 III - a de um cargo de professor com um de Juiz
 
-**§ 19** - In qualquer dos casos, a acumulação somente será permitida quan do houver correlação de matérias e compatibilidades de horários.
+**§ 1º** - In qualquer dos casos, a acumulação somente será permitida quan do houver correlação de matérias e compatibilidades de horários.
 
-**§ 28** - 1 proibição de acumular estende-se a cargos, funções, ou emprê sos em autarquias, emprêsas públicas e sociecades de economia mista.
+**§ 2º** - 1 proibição de acumular estende-se a cargos, funções, ou emprê sos em autarquias, emprêsas públicas e sociecades de economia mista.
 
 **§ 3º** - A proibição de acumuler proventos não se aplica aos aposenta - dos, quanto ao exercício de mandato eletivo, cargo em comissão, ou ao con - trato para prestação de serviços técnicos ou especializados.
 
-**§ 42** - 1 decisão sôbre correlação de matérias, para os efeitos dêste artigo, será baseada em perecer do Conselho Estedual de Iducação.
+**§ 4º** - 1 decisão sôbre correlação de matérias, para os efeitos dêste artigo, será baseada em perecer do Conselho Estedual de Iducação.
 
-**§ 52** - Não será permitida, no mesmo estabelecimento, a acumulação de dois cargos de magistério, ou de um cargo de megistério com outro técnico ' ou científico, respeitadas as situações anteriormente constituídas.
+**§ 5º** - Não será permitida, no mesmo estabelecimento, a acumulação de dois cargos de magistério, ou de um cargo de megistério com outro técnico ' ou científico, respeitadas as situações anteriormente constituídas.
 
 ### TÍTULO III DIREITOS E VANTAGENS
 
@@ -519,15 +519,15 @@ II - a de um cergo de professor com outro técnico ou científico;
 
 III - a de um cargo de professor com um de Juiz
 
-**§ 19** - In qualquer dos casos, a acumulação somente será permitida quan do houver correlação de matérias e compatibilidades de horários.
+**§ 1º** - In qualquer dos casos, a acumulação somente será permitida quan do houver correlação de matérias e compatibilidades de horários.
 
-**§ 28** - 1 proibição de acumular estende-se a cargos, funções, ou emprê sos em autarquias, emprêsas públicas e sociecades de economia mista.
+**§ 2º** - 1 proibição de acumular estende-se a cargos, funções, ou emprê sos em autarquias, emprêsas públicas e sociecades de economia mista.
 
 **§ 3º** - A proibição de acumuler proventos não se aplica aos aposenta - dos, quanto ao exercício de mandato eletivo, cargo em comissão, ou ao con - trato para prestação de serviços técnicos ou especializados.
 
-**§ 42** - 1 decisão sôbre correlação de matérias, para os efeitos dêste artigo, será baseada em perecer do Conselho Estedual de Iducação.
+**§ 4º** - 1 decisão sôbre correlação de matérias, para os efeitos dêste artigo, será baseada em perecer do Conselho Estedual de Iducação.
 
-**§ 52** - Não será permitida, no mesmo estabelecimento, a acumulação de dois cargos de magistério, ou de um cargo de megistério com outro técnico ' ou científico, respeitadas as situações anteriormente constituídas.
+**§ 5º** - Não será permitida, no mesmo estabelecimento, a acumulação de dois cargos de magistério, ou de um cargo de megistério com outro técnico ' ou científico, respeitadas as situações anteriormente constituídas.
 
 ### TÍTULO III DIREITOS E VANTAGENS
 
@@ -543,9 +543,9 @@ CAPITULO II DAS AULAS IXCEDENTES
 
 **Art. 39** - Considera-se aula excedente a que ultrapassar o número de aulas mensais previstas no artigo 25 dêste Estatuto.
 
-**§ 19** - O salário aula excedente será fixado por decreto do Governador do Estado.
+**§ 1º** - O salário aula excedente será fixado por decreto do Governador do Estado.
 
-**§ 29** - Não fera jus a remuneração por aula excedente o docente em re- sime de tempo integral.
+**§ 2º** - Não fera jus a remuneração por aula excedente o docente em re- sime de tempo integral.
 
 **Art. 40** - As aulas exeedentes deverão ser distribuídas equivalente en tre os docentes da mesma disciplina, em cada categoria, levando-se em conta a assiduidade e a dedicação no exercício da função.
 
@@ -563,9 +563,9 @@ II - bôlsas de estudo ou pessagens destinadas a viagens de observações, curso
 
 III - percepção de vencimentos integreis e de tôdas as vanta gens em cujo gozo se encontrar, quando do afastamento para aperfeiçoar-se em instituição nacional ou estrangeira, bem como para comperecer a congressos ou reuniões cientificas, desde que prèviemente autorizado pelo Chefe do Poder Executivo.
 
-**§ 10** - Os benefícios discriminados neste artigo só serão concedi - ¿os quando seus motivos atenderem aos interêsses do ensino e do Estado, comprovados mediante perecer do órgão competente da Secretaria de Iducação culturas § 20 - Para êste ofeito, estenden-so po
+**§ 1º** - Os benefícios discriminados neste artigo só serão concedi - ¿os quando seus motivos atenderem aos interêsses do ensino e do Estado, comprovados mediante perecer do órgão competente da Secretaria de Iducação culturas § 20 - Para êste ofeito, estenden-so po
 
-**§ 29** - Para este efeito, entendem-se por cursos quaisquer modalida des de reuniões de estudos, pramovidos pelos órgãos educacionais competent- tes•
+**§ 2º** - Para este efeito, entendem-se por cursos quaisquer modalida des de reuniões de estudos, pramovidos pelos órgãos educacionais competent- tes•
 
 **Art. 45** - As demais vantagens e que fazem jus os docentes de ensino médio, são regulamentadas pelo Estatuto dos Funcionérios Públicos Civis do Estado, salvo as situações anteriormente constituídas.
 
@@ -573,7 +573,7 @@ III - percepção de vencimentos integreis e de tôdas as vanta gens em cujo goz
 
 **Art. 46** - As categorias de pessoal docente do Ensino Médio de um ' mesmo estabelecimento terão representação, com direito a voto, na congraga- Ção.
 
-**§ 19** - Os regimentos das unidades de ensino mécio disporão sôbre a composição e o funcionamento de seus órgãos colegiados, respeitado o estabe lecido na Capítulo V, do Iítulo VI, dêste Estetuto.
+**§ 1º** - Os regimentos das unidades de ensino mécio disporão sôbre a composição e o funcionamento de seus órgãos colegiados, respeitado o estabe lecido na Capítulo V, do Iítulo VI, dêste Estetuto.
 
 § 2é - Os professôres vitalícios e os estáveis são membros natos ! da Congregação•
 
@@ -587,7 +587,7 @@ III - percepção de vencimentos integrais e de todas as vanta gens em cujo gozo
 
 **§ 1º** - Os benefícios discriminados neste artigo só serão concedi - dos quando seus motivos atenderem aos interêsses do ensino e do Estido, comprovados mediante parecer do órgão competente da Secretaria de Educação Cultura.
 
-**§ 29** - Para este efeito, entendem-se por cursos quaisquer modalida des de reuniões de estudos, pramovidos pelos órgãos educacionais competent- tes•
+**§ 2º** - Para este efeito, entendem-se por cursos quaisquer modalida des de reuniões de estudos, pramovidos pelos órgãos educacionais competent- tes•
 
 **Art. 45** - As demais vantagens e que fazem jus os docentes de ensino médio, são regulamentadas pelo Estatuto dos Funcionários Públicos Civis do Estado, salvo as situações anteriormente constituídas.
 
@@ -595,13 +595,13 @@ III - percepção de vencimentos integrais e de todas as vanta gens em cujo gozo
 
 **Art. 46** - As categorias de pessoal docente do Ensino Médio de um ' mesmo estabelecimento terão representação, com direito a voto, na congraga- Ção.
 
-**§ 19** - Os regimentos das unidades de ensino médio disporão sôbre a composição e o funcionaento de seus órgãos colegiados, respeitado o estabe lecido na Capítulo V, do Título VI, dêste Estetuto.
+**§ 1º** - Os regimentos das unidades de ensino médio disporão sôbre a composição e o funcionaento de seus órgãos colegiados, respeitado o estabe lecido na Capítulo V, do Título VI, dêste Estetuto.
 
 **§ 2º** - Os professôres vitalícios e os estáveis são membros natos ! da Congregação•
 
 TITULO IV DAS FERIAS Ert. 47 - As férias dos docentes de nível médio são usufruídas no período de férias escolares, não podendo ser inferiores a 60 (sessenta)dias por ano, dos quais, pelo menos, 30 (trinta) dias devem ser consecutivos. , Art. 48 - Durante as férias, o professor tem direito a tôdas as vantegens que lhe são asseguradas pelo exercício do cargo.
 
-**§ 19** - É proibido levar à conta de férias qualquer falta ao traba 1h0•
+**§ 1º** - É proibido levar à conta de férias qualquer falta ao traba 1h0•
 
 **§ 2º** - No período de férias, os professôres estarão sujeitos a con vácação, dentro de seu horário normal de trabalho, para realização de traba lhos docentes. CAPITULO V DAS LICENÇAS
 
@@ -617,7 +617,7 @@ TITULO IV DAS FARIAS
 
 **Art. 47** - As férias dos docentes de nível médio são usufruídas no período de férias escolares, não podendo ser inferiores a 60 (sessenta)dias por ano, dos quais, pelo menos, 30 (trinta) dias devem ser consecutivos. rt. 48 - Durante as férias, o professor tem direito a tôdas as vantegens que lhe são asseguradas pelo exercício do cargo.
 
-**§ 12** - É proibido levar à conta de férias qualquer falta ao traba 1h0 •
+**§ 1º** - É proibido levar à conta de férias qualquer falta ao traba 1h0 •
 
 **§ 29** - No período de férias, os professôres estarão sujeitos a con vácação, dentro de sau horário normal de trabalho, para realização de traba lhos docentes• CAPITULO V DAS LICENÇAS rt. 49 - 1 licença dos decentes de nível médio, excetuada a do pessoal submetido ao regime contratual, será concedida de acôrdo com as nor mas do Estatuto dos Funcionários Públicos Civis do Estado. • §'19 - 'o docente que, há mais de três anos, venha ministrando au las excedentes, aplica-se, no caso de licença prêmio, o disposto no parágra fo único, do art. 92, do Decreto nº 944, de 08 de março de 1969.
 
@@ -705,9 +705,9 @@ n - apresentary anualmente, nos prazos legais, à Secretaria de Educação e Cul
 
 **Art. 69** - 1 congregação será constituída pelos professôres do Insino Médio.
 
-**§ 10** - 1 presidência da congregação dos professôres será exercida pelo Diretor do Estabelecimento, e, nos seus impedimentos, pelo Vice-Diretor.
+**§ 1º** - 1 presidência da congregação dos professôres será exercida pelo Diretor do Estabelecimento, e, nos seus impedimentos, pelo Vice-Diretor.
 
-**§ 29** - Os representantes dos docentes contratados não farão parte das reuniões da Congregação quando a deliberação a ser tomada fôr referente a re alização de concurso para provimento efetivo de cargos do Ensino Médio.
+**§ 2º** - Os representantes dos docentes contratados não farão parte das reuniões da Congregação quando a deliberação a ser tomada fôr referente a re alização de concurso para provimento efetivo de cargos do Ensino Médio.
 
 **Art. 70** - Compete à Congregação: a - deliberar, em face de consultas da Diretoria, ou por inici ativa própria, sôbre tôdas as questões que, direta ou indiretamente, interes sem a vida do Estabelecimento; , b - exercer as demais atribuições definidas neste Estatuto e ' no Regimento do Estabelecimento a que pertence.
 
@@ -723,9 +723,9 @@ n - apresentary anualmente, nos prazos legais, à Secretaria de Educação e Cul
 
 **Art. 69** - 1 congregação será constituída pelos professôres do Insino Médio.
 
-**§ 10** - 1 presidência da congregação dos professôres será exercida pelo Diretor do Estabelecimento, e, nos seus impedimentos, pelo Vice-Diretor.
+**§ 1º** - 1 presidência da congregação dos professôres será exercida pelo Diretor do Estabelecimento, e, nos seus impedimentos, pelo Vice-Diretor.
 
-**§ 29** - Os representantes dos docentes contratados não farão parte das reuniões da Congregação quando a deliberação a ser tomada fôr referente a re alização de concurso para provimento efetivo de cargos do Ensino Médio.
+**§ 2º** - Os representantes dos docentes contratados não farão parte das reuniões da Congregação quando a deliberação a ser tomada fôr referente a re alização de concurso para provimento efetivo de cargos do Ensino Médio.
 
 **Art. 70** - Compete à Congregação: a - deliberar, em face de consultas da Diretoria, ou por inici ativa própria, sôbre tôdas as questões que, direta ou indiretamente, interes sem a vida do Estabelecimento; , b - exercer as demais atribuições definidas neste Estatuto e ' no Regimento do Estabelecimento a que pertence.
 

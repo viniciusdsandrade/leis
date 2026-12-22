@@ -29,9 +29,9 @@ O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e
 
 **Art. 4º** - Ficam criados treze (13) cargos de Pro fessor .... (VETADO), com nível de vencimento do Padrão \*N" e correspondente às cadeiras das diversas séries.
 
-**§ 12** - Para o ato de nomeação serão exigidos dos candidatos os requisitos previstos na Lei Orgânica do EnsinoSe cundário.
+**§ 1º** - Para o ato de nomeação serão exigidos dos candidatos os requisitos previstos na Lei Orgânica do EnsinoSe cundário.
 
-**§ 22** - Os Professores ficam obrigados a ministrar nove (9) aulas semanais, sendo-lhes paga cada aula excedente de acôrdo com as tabelas adotadas para os Colégios Estaduais de
+**§ 2º** - Os Professores ficam obrigados a ministrar nove (9) aulas semanais, sendo-lhes paga cada aula excedente de acôrdo com as tabelas adotadas para os Colégios Estaduais de
 
 PUBLICADO NO D. OFICIAL DESTA DATA Em 2/ 1I / 10 62
 

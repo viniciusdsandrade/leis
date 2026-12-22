@@ -35,7 +35,7 @@ o PRESIDENTE DA ASSEMBLÉIA LEGISLATlVA DO ESTADO DA PARAÍBA Faz saber que a As
 
 Art. r Fica obrigada a exigência de exames médico de aptidão ao esforço físico em todas as academias de ginástica do Estado da Paraíba, que deverão exigir, no ato da matrícula, que o aluno apresente o atestado médico considerando-o apto ao treinamento físico, o qual deverá ser renovado a cada 06 (seis) meses.
 
-**§ 10** A efetivação da matrícula ficará condicionada à apresentação do atestado médico que autorize a prática de exercícios fisicos.
+**§ 1º** A efetivação da matrícula ficará condicionada à apresentação do atestado médico que autorize a prática de exercícios fisicos.
 
 **§ 2°** O atestado deverá ser anexado à ficha do aluno.
 

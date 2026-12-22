@@ -47,7 +47,7 @@ f) serão promovidas outras finalidades de caráter cul tural estabelecidas em s
 
 **Art. 42** - A administração superior da Fundação será exercida pelo Presidente do Conselho Diretor, nomeado por ato do Governa dor do Estado, dentre pessoas de ilibada reputação e notórios conhecimen tos educacionais, com mandato de 4 (quatro) anos, permitida a recondução e, contará com um Vice-Presidente de igual nomeação.
 
-**§ 12** - 0 Conselho Diretor será composto de 9 (nove) membros, a saber:
+**§ 1º** - 0 Conselho Diretor será composto de 9 (nove) membros, a saber:
 
 a) pelo Presidente do Conselho Diretor, competindo-lhe a administração da Fundação;
 
@@ -55,9 +55,9 @@ b) pelo Diretor do Centro de Ensino Superior da Funda çao;
 
 c) por 7 (sete) membros escolhidos entre pessoas de ilibada reputação e notória competência.
 
-**§ 22** - Será de 3 (três) anos o mandato dos membros do Conselho Diretor previsto na alínea "c" do parágrafo anterior, sendo permi tido a sua recondução.
+**§ 2º** - Será de 3 (três) anos o mandato dos membros do Conselho Diretor previsto na alínea "c" do parágrafo anterior, sendo permi tido a sua recondução.
 
-**§ 32** - Os membros do Conselho Diretor designarão entre seus membros o secretário e o tesoureiro da Fundação.
+**§ 3º** - Os membros do Conselho Diretor designarão entre seus membros o secretário e o tesoureiro da Fundação.
 
 Art. 52-0 Conselho Diretor reunir-se-á, ordinariamen te, uma vez em cada trimestre e, extraordinariamente, sempre que convocado pelo seu Presidente ou por 1/3 (um terço) de seus membros.
 

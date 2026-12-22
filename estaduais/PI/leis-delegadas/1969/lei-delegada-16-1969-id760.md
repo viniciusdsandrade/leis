@@ -221,7 +221,7 @@ II - realizar estudos sôbre as repartições arrecadadoras e sô - bre fiscaliz
 
 ##### Seção IV Do Departamento da Fazenda
 
-**Art. 69** - 0 Departamento da Fazenda ten por finalidade supervisionar, orientar e controlar a arrecadação dasreceita públicas, com a estrutura a se guir enumerada:
+**Art. 6º** - 0 Departamento da Fazenda ten por finalidade supervisionar, orientar e controlar a arrecadação dasreceita públicas, com a estrutura a se guir enumerada:
 
 I - Divisao de Receita;
 

@@ -23,13 +23,13 @@ O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e
 
 **Art. 1º** - Os valores de vencimentos, os símbolos e as denomi nações dos cargos integrantes dos grupos "Direção e Assessoramento Superiores", soal da Secretaria da Assembléia Legislativa, ficam reajustados, respectivamente, na conformidade do que dispõem os Anexos I, II e III desta Lei.
 
-**Art. 29** - As Funções Gratificadas designadas pelos símbolos FG-1, FG-2 e FG-3, criadas pelos artigos 24, 27 e 28, da Lei n° 3.802, de 16 de setembro de 1975, ficam reajustadas de acordo com o disposto no Anexo IV desta Lei.
+**Art. 2º** - As Funções Gratificadas designadas pelos símbolos FG-1, FG-2 e FG-3, criadas pelos artigos 24, 27 e 28, da Lei n° 3.802, de 16 de setembro de 1975, ficam reajustadas de acordo com o disposto no Anexo IV desta Lei.
 
-**Art. 30** - Respeitado o disposto no art. 18, da Lei n? 3.653, de 08 de fevereiro de 1971, e no art. 21 da Lei n° 3.802, de 16 de setembro de 1975, os funcionários inativos da Assembléia Legislativa ficam com os seus venci mentos reajustados em 40% (quarenta por cento).
+**Art. 3º** - Respeitado o disposto no art. 18, da Lei n? 3.653, de 08 de fevereiro de 1971, e no art. 21 da Lei n° 3.802, de 16 de setembro de 1975, os funcionários inativos da Assembléia Legislativa ficam com os seus venci mentos reajustados em 40% (quarenta por cento).
 
-**Art. 49** - O salário-família dos servidores do Poder Legislati vo terã o seu valor reajustado para Cr$ 50,00 (cinqüenta cruzeiros), observada a Legislação pertinente.
+**Art. 4º** - O salário-família dos servidores do Poder Legislati vo terã o seu valor reajustado para Cr$ 50,00 (cinqüenta cruzeiros), observada a Legislação pertinente.
 
-**Art. 59** - Os salarios dos servidores da Secretaria da Assem bleia, contratados pelo regime da Consolidação das Leis do Trabalho (CLT) ficam majorados em 30% (trinta por cento).
+**Art. 5º** - Os salarios dos servidores da Secretaria da Assem bleia, contratados pelo regime da Consolidação das Leis do Trabalho (CLT) ficam majorados em 30% (trinta por cento).
 
 !IAL ¡A U IA ./ 1977 im 19:
 
@@ -37,17 +37,17 @@ O GOVERNO SECRETAR!-
 
 Parágrafo 19 - Não farão jus ao reajustamento previsto neste artigo, os servidores admitidos ou que tiveram seus contratos de trabalho reno vados hã menos de um (1) ano, contado da vigência desta Lei, exceto os que per cebem salário inferior ao mínimo vigente para o Estado. Paragrafo 29 - No caso do Paragrafo anterior a majoração se ra automaticamente atribuída, à proporção que o servidor venha a completar (1) ano da admissão ou da renovação do contrato. Parágrafo 30 - O salário dos telefonistas contratados não po derão ser inferiores ao vencimento atribuído aos cargos de denominação idêntica do Serviço Civil da Administração do Poder Executivo.
 
-**Art. 69** - O vencimento dos atuais titulares dos cargos de Se cretário Executivo, Sub-Secretário Administrativo, Sub-Secretario Legislativo, Assessor de Imprensa, Assessor de Relações Públicas, Secretário das Comissões, Diretor da Divisão Legislativa, Diretor da Divisão de Documentação e Arquivo, Di retor da Divisão de Orçamento, Pessoal e Material, Diretor da Divisão Taquigra fica e Tesoureiro, em face das garantias que lhes foram asseguradas pelo Art.19,
+**Art. 6º** - O vencimento dos atuais titulares dos cargos de Se cretário Executivo, Sub-Secretário Administrativo, Sub-Secretario Legislativo, Assessor de Imprensa, Assessor de Relações Públicas, Secretário das Comissões, Diretor da Divisão Legislativa, Diretor da Divisão de Documentação e Arquivo, Di retor da Divisão de Orçamento, Pessoal e Material, Diretor da Divisão Taquigra fica e Tesoureiro, em face das garantias que lhes foram asseguradas pelo Art.19,
 
 § 3°, da Lei n° 3.653, de 08 de fevereiro de 1971, corresponderão ao total da retribuição mensal fixada nos Anexos I e II da presente Lei.
 
-**Art. 70** - Ressalvado o disposto no Art. 70 da Lei nº 3.859, de 15 de outubro de 1976, os atuais ocupantes dos cargos "extintos quando gar", terão os valores dos seus vencimentos reajustados em 30% (trinta por cen to).
+**Art. 7º** - Ressalvado o disposto no Art. 70 da Lei nº 3.859, de 15 de outubro de 1976, os atuais ocupantes dos cargos "extintos quando gar", terão os valores dos seus vencimentos reajustados em 30% (trinta por cen to).
 
-**Art. 89** - Ficam acrescidas de duas (2) Funções Gratificadas de Assessor de Gabinete, FG-1, as Comissões Técnicas da Assembléia Legislativa, para atender às Comissões de Trabalho, Assistência Social e Turismo, e de Negó cios Municipais e Serviço Público, criadas pela Resolução n° 347, de 30 de mar ço de 1977, desta Assembléia e criados, no Grupo Serviços Auxiliares, do Quadro de Pessoal da mesma Assembleia, dois (2) cargos na categoria funcional Agente Redator de Anais, PL-GSA-102-A; dois (2) cargos na categoria funcional Agente de Revisão Taquigráfica, PL-GSA-103-A; dois (2) cargos na categoría funcional de Agente Redator Auxiliar, PL-GS-A; três (3) cargos de Agente Auxiliar Legisla tivo, PL-GSA-A; um (1) cargo de Agente Auxiliar de Contador, PL-GSA-112-A; dois (2) cargos de Agente de Transporte Legislativo, PL-GSA-118-C e dois (2) cargos de Agente de Recepção, PL-GSA-121-A.
+**Art. 8º** - Ficam acrescidas de duas (2) Funções Gratificadas de Assessor de Gabinete, FG-1, as Comissões Técnicas da Assembléia Legislativa, para atender às Comissões de Trabalho, Assistência Social e Turismo, e de Negó cios Municipais e Serviço Público, criadas pela Resolução n° 347, de 30 de mar ço de 1977, desta Assembléia e criados, no Grupo Serviços Auxiliares, do Quadro de Pessoal da mesma Assembleia, dois (2) cargos na categoria funcional Agente Redator de Anais, PL-GSA-102-A; dois (2) cargos na categoria funcional Agente de Revisão Taquigráfica, PL-GSA-103-A; dois (2) cargos na categoría funcional de Agente Redator Auxiliar, PL-GS-A; três (3) cargos de Agente Auxiliar Legisla tivo, PL-GSA-A; um (1) cargo de Agente Auxiliar de Contador, PL-GSA-112-A; dois (2) cargos de Agente de Transporte Legislativo, PL-GSA-118-C e dois (2) cargos de Agente de Recepção, PL-GSA-121-A.
 
 \_3 \_ Paragrafo Único - Os cargos criados neste artigo serão preen chidos, obedecidas, pela ordem, as seguintes exigências: 1 - pelos concursados porventura existentes; 2 - mediante enquadramento solicitado por servidores do Qua dro da Secretaria da Assembleia Legislativa que venham exercendo, ha mais de dois anos, as funções específicas dos cargos ora criados ou funções assemelhadas, obedeci das ainda as normas a serem baixadas pela Mesa da Assem bléia; 3 - por concurso publico, no prazo de 90 dias, para os car gos criados que não forem providos nos termos dos itens anteriores; 4 - será de 30 días, a partir da publicação desta Lei, o pra zo para requerer os benefícios previstos no item 2; 5 - a Mesa da Assembléia designara Comissao Especial para re ceber, analisar e julgar os processos de enquadramento.
 
-**Art. 99** - O cargo de Agente de Operação Eletro-Mecânica pas sara a denominar-se "Coordenador de Operação Eletro-Mecânica", com classifica ção prevista no Anexo I desta Lei, e será transformado em cargo em Comissão quan do vagar, assegurados ao titular atual todos os direitos e vantagens decorren tes de Lei, e vencimentos na forma do artigo 69 deste Diploma.
+**Art. 9º** - O cargo de Agente de Operação Eletro-Mecânica pas sara a denominar-se "Coordenador de Operação Eletro-Mecânica", com classifica ção prevista no Anexo I desta Lei, e será transformado em cargo em Comissão quan do vagar, assegurados ao titular atual todos os direitos e vantagens decorren tes de Lei, e vencimentos na forma do artigo 69 deste Diploma.
 
 **Art. 10** - São respeitados todos os direitos e vantagens asse gurados aos servidores legislativos por Leis e Resoluções anteriores, e revoga das as disposições em contrário.
 

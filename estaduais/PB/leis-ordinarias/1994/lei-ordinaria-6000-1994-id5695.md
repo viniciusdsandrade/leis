@@ -53,11 +53,11 @@ V - empréstimos, financiamentos ou recursos a fundo perdido de qualquer origem;
 
 VI - outras fontes de recursos de origem interna ou externa.
 
-**§ 18** - O Estado poderá firmar convênios com os Municípios, onde estes renunciem à parcela, total ou parcial, a que fazem jus na receita do ICMS, oriunda do recolhimento feito pelas empresas incentivadas localizadas em seu território, observado o disposto no parágrafo seguinte.
+**§ 1º** - O Estado poderá firmar convênios com os Municípios, onde estes renunciem à parcela, total ou parcial, a que fazem jus na receita do ICMS, oriunda do recolhimento feito pelas empresas incentivadas localizadas em seu território, observado o disposto no parágrafo seguinte.
 
 GOVERNO DO ESTADO DA PARAIBA -3-
 
-**§ 20** - Na liberação mensal da participação dos Municipios no ICMS, o Estado reterá, da parcela pertencente ao Município convenente, o percentual definido no convênio, calculado sobre ICMS recolhido pelas empresas incentivadas, depositando o respectivo valor na conta do FAIN no PARAIBAN.
+**§ 2º** - Na liberação mensal da participação dos Municipios no ICMS, o Estado reterá, da parcela pertencente ao Município convenente, o percentual definido no convênio, calculado sobre ICMS recolhido pelas empresas incentivadas, depositando o respectivo valor na conta do FAIN no PARAIBAN.
 
 **Art. 5º** - O Fundo de Apoio ao Desenvolvimento Industrial da Paraíba - FAIN, beneficiará exclusivamente as empresas com foro e domicilio fiscal no Estado da Paraíba através das seguintes modalidades:
 
@@ -73,7 +73,7 @@ Parágrafo Único - Em caráter de excepcionalidade e, de acordo com as condiç�
 
 Lei serão obrigatoriamente, depositados no Banco do Estado da Paraí ba, que será o Agente Financeiro do FAIN.
 
-**§ 18** - Os valores decorrentes dos recolhimentos de que trata o inciso I, do referido artigo, serão pagos pelas empresas be neficiárias, incluídos no total do ICMS devido, e creditados na Con ta Única, devendo ser transferidos, ato-contínuo, para a conta do FAIN, mantida no mesmo Banco.
+**§ 1º** - Os valores decorrentes dos recolhimentos de que trata o inciso I, do referido artigo, serão pagos pelas empresas be neficiárias, incluídos no total do ICMS devido, e creditados na Con ta Única, devendo ser transferidos, ato-contínuo, para a conta do FAIN, mantida no mesmo Banco.
 
 **§ 29** - Para cumprimento do disposto no parágrafo anterior, a parcela destinada ao Fundo constará. destaque no Documento de Arrecadação Estadual - DAR.
 
@@ -115,7 +115,7 @@ h) Federação das Indústrias do Estado da Paraíba-FIEP;
 
 1) Centro de Indústria do Estado da Paraíba - CIEP.
 
-**§ 18** - Para a designação dos representantes dos órgãos Classistas referidos nas letras "'" e "'", a FIEP e O CIEP submeterão ao Chefe do Executivo, listas tríplices com a indicação de empresários ou executivos de reconhecida idoneidade, entre os quais deverá recair a escolha.
+**§ 1º** - Para a designação dos representantes dos órgãos Classistas referidos nas letras "'" e "'", a FIEP e O CIEP submeterão ao Chefe do Executivo, listas tríplices com a indicação de empresários ou executivos de reconhecida idoneidade, entre os quais deverá recair a escolha.
 
 **§ 29** - O mandato dos Conselheiros do FAIN terá a vigên cia de 02 (dois) anos, facultada a recondução.
 

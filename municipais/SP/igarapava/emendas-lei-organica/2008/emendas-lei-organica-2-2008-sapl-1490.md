@@ -10,7 +10,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.igarapava.sp.leg.br/norma/1490"
 fonte_texto: "https://sapl.igarapava.sp.leg.br/media/sapl/public/normajuridica/2008/1490/emenda_a_lei_organica_002.2008.pdf"
 sha256_fonte: "c6f37914dbdb2da2dda41f55a781396ec400264b568a5f0f73e01ee20c5487c9"
-sha256_texto: "e907b849f4ca4ff8c8a453e6986ac9a10515ce727c06a05d55103b6ace13b88e"
+sha256_texto: "58e73087260be8279031c83e048631d001c214d2fdc5f117fb7a27e0e722bbb9"
 baixado_em: "2026-10-15"
 ---
 
@@ -1332,9 +1332,9 @@ III - os orçamentos anuais".
 
 **§ 2°** - A lei de diretrizes orçamentárias compreenderá as metas e prioridades da administração pública municipal, incluindo as despesas de capital para o exercício financeiro subseqüente, orientará a elaboração da lei orçamentária anual e disporá sobre as alterações na legislação tributária.
 
-**§ 30** - Os planos e programas municipais, regionais e setoriais previstos na Lei Orgânica serão elaborados em consonância com o plano plurianual e apreciados pela Câmara Municipal.
+**§ 3º** - Os planos e programas municipais, regionais e setoriais previstos na Lei Orgânica serão elaborados em consonância com o plano plurianual e apreciados pela Câmara Municipal.
 
-**§ 40** - A lei orçamentária anual compreenderá:
+**§ 4º** - A lei orçamentária anual compreenderá:
 
 BOER LEGISLATO
 
@@ -1382,7 +1382,7 @@ Praça João Gomes da Silva n° 548 -- Fone/Fax (16) 3172-1023 - 3172-5624 - SP
 
 seção, as demais normas relativas ao processo legislativo.
 
-**§ 90** - Os recursos que, em decorrência de veto, emenda ou rejeição do projeto de lei orçamentária anual, ficarem sem despesas correspondentes poderão ser utilizados, conforme o caso, mediante creditos especiais ou suplementares, com prévia e específica autorização legislativa.
+**§ 9º** - Os recursos que, em decorrência de veto, emenda ou rejeição do projeto de lei orçamentária anual, ficarem sem despesas correspondentes poderão ser utilizados, conforme o caso, mediante creditos especiais ou suplementares, com prévia e específica autorização legislativa.
 
 **Art. 1.51.** Título IV - Da Ordem Econômica e Social passa a ser Título IV - Do Desenvoivimento do Município e os Capítulos, Seções e artigos de 132. a 205., passam a vigorar com a seguinte redação, incluído os art. 205 A. e 205.B:
 
@@ -1524,7 +1524,7 @@ II - o Município aplicará o produto da receita que porventura venha a obter em
 
 **Art. 148.** O Município, nos limites de sua competência, instituira, por lei, seu plano de saneamento, estabelecendo, em cooperação com a União e o Estado, as diretrizes e os programas para as ações nesse campo, as quais deverão prever a utilização racional da água, do solo e do ar, de modo compativel com a preservação e melhoria da qualidade de vida de seus habitantes, da saúde pública e do meio ambiente e com a eficiência e eficácia dos serviços públicos de saneamento.
 
-**§ 10.** - As ações planejadas do Município no campo do saneamento atenderão, entre outros, aos seguintes objetivos:
+**§ 1º.** - As ações planejadas do Município no campo do saneamento atenderão, entre outros, aos seguintes objetivos:
 
 I - extensão do abastecimento de água potável a toda a população do Municipio;
 
@@ -1534,7 +1534,7 @@ III - tratamento adequado dos esgotos domiciliares e industriais;
 
 IV - destinação adequada ao lixo domiciliar e hospitalar e aos rejeitos industriais.
 
-**§ 20.** - A captação, tratamento, condução, distribuição e fornecimento de água potável e a coleta, condução, tratamento e destinação final dos esgotos sanitários, serviços públicos de interesse local, que obedecerá aos seguintes preceitos:
+**§ 2º.** - A captação, tratamento, condução, distribuição e fornecimento de água potável e a coleta, condução, tratamento e destinação final dos esgotos sanitários, serviços públicos de interesse local, que obedecerá aos seguintes preceitos:
 
 I - execução dos serviços de água e esgotos, com exclusividade, por entidade da administração direta ou indireta do Município ou concessão mediante processo nos termos da lei;
 

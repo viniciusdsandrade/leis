@@ -9598,7 +9598,7 @@
     },
     {
       "path": "estaduais/GO/decretos-lei/1939/dl-1533-1939-id102300.md",
-      "sha256_md": "09154d1b65058164d685d53717e38e18e4f7bb952061ecedd076762059cdffa1",
+      "sha256_md": "d98f5ebb74cc8c54e501cfac23d3b23de78cf480f89b7669c023acb84563a8bb",
       "estado": "texto_por_ocr_sem_revisao",
       "motivo": "O texto do ato veio por OCR do arquivo digitalizado ligado à página da fonte, sem revisão: pode ter erro de reconhecimento, inclusive no número e na data.",
       "evidencia": {
@@ -10040,7 +10040,7 @@
     },
     {
       "path": "estaduais/GO/decretos-lei/1939/dl-1629-1939-id102316.md",
-      "sha256_md": "0ee3227934b40cecae69864c502baf05ef9fd4ddf5f1e59a1a2afea16c23cba1",
+      "sha256_md": "b3b34b20ba2ef170963bc1fc7154c726608a1a767d61658fedd37430d3e94eb9",
       "estado": "texto_por_ocr_sem_revisao",
       "motivo": "O texto do ato veio por OCR do arquivo digitalizado ligado à página da fonte, sem revisão: pode ter erro de reconhecimento, inclusive no número e na data.",
       "evidencia": {
@@ -13816,7 +13816,7 @@
     },
     {
       "path": "estaduais/GO/decretos-lei/1939/dl-2122-1939-id102439.md",
-      "sha256_md": "24163c0f52ca176efcbb5110e08a79d96ea1bb0cceeb2f8bb8d5d1e9f6ccf34a",
+      "sha256_md": "91e9d2525058b3d3334d9d2bd849b6670a768515a06150af55495d9828b42fe3",
       "estado": "texto_por_ocr_sem_revisao",
       "motivo": "O texto do ato veio por OCR do arquivo digitalizado ligado à página da fonte, sem revisão: pode ter erro de reconhecimento, inclusive no número e na data.",
       "evidencia": {
@@ -30042,7 +30042,7 @@
     },
     {
       "path": "estaduais/GO/decretos-lei/1942/dl-5259-1942-id101768.md",
-      "sha256_md": "8a0ffb43768ad24af005b575f79d6aa5b62b4524b015f87c327c890b020c7428",
+      "sha256_md": "bd46cedbbd9300d5a4e230434f0fcb5bdbd478d2fca33bb736ff7d50326e7400",
       "estado": "texto_por_ocr_sem_revisao",
       "motivo": "O texto do ato veio por OCR do arquivo digitalizado ligado à página da fonte, sem revisão: pode ter erro de reconhecimento, inclusive no número e na data.",
       "evidencia": {
@@ -30332,7 +30332,7 @@
     },
     {
       "path": "estaduais/GO/decretos-lei/1942/dl-5352-1942-id101778.md",
-      "sha256_md": "4d859469bd08abc5631a557ff207513eab076b765b61f5ca0e4c318fab751301",
+      "sha256_md": "eaef5ffc419429d1c8d87ac6207f3a2aaa8ebe7c637ec7c97bb937cb241d82b4",
       "estado": "texto_por_ocr_sem_revisao",
       "motivo": "O texto do ato veio por OCR do arquivo digitalizado ligado à página da fonte, sem revisão: pode ter erro de reconhecimento, inclusive no número e na data.",
       "evidencia": {
@@ -31092,7 +31092,7 @@
     },
     {
       "path": "estaduais/GO/decretos-lei/1942/dl-5560-1942-id101803.md",
-      "sha256_md": "f44e1741ad99e76ea92c82877a84bac2c7861fa5715afeec8a20b950fe704e1a",
+      "sha256_md": "aa729a20092683d569764028e7756d5e2fd1e0c2fc73e3b11d21e410abc73014",
       "estado": "texto_por_ocr_sem_revisao",
       "motivo": "O texto do ato veio por OCR do arquivo digitalizado ligado à página da fonte, sem revisão: pode ter erro de reconhecimento, inclusive no número e na data.",
       "evidencia": {
@@ -32064,7 +32064,7 @@
     },
     {
       "path": "estaduais/GO/decretos-lei/1942/dl-5770-1942-id101833.md",
-      "sha256_md": "846fb8d421fae113cfc6e98e16b528331cbb36d250d360a0dea483029ef6eb9d",
+      "sha256_md": "2d9b869354bec10a9a9dd86eedd2c524f2404821319ecffe59773e03cc4b12db",
       "estado": "texto_por_ocr_sem_revisao",
       "motivo": "O texto do ato veio por OCR do arquivo digitalizado ligado à página da fonte, sem revisão: pode ter erro de reconhecimento, inclusive no número e na data.",
       "evidencia": {
@@ -33622,7 +33622,7 @@
     },
     {
       "path": "estaduais/GO/decretos-lei/1942/dl-5966-1942-id101882.md",
-      "sha256_md": "2f7f7683c10349c86bb87ca9f38f7ca112b5d81900505b4c5f3326c193c8ee89",
+      "sha256_md": "9e3b0c80338520d7059952d9788482ef0e71ccb77aadc9f50597df44f8944066",
       "estado": "texto_por_ocr_sem_revisao",
       "motivo": "O texto do ato veio por OCR do arquivo digitalizado ligado à página da fonte, sem revisão: pode ter erro de reconhecimento, inclusive no número e na data.",
       "evidencia": {
@@ -34478,7 +34478,7 @@
     },
     {
       "path": "estaduais/GO/decretos-lei/1942/dl-6613-1942-id101910.md",
-      "sha256_md": "94a2da9473cb4ea42349b4e69ae4608c95d0c4b56ba152037efa465bb0341d6d",
+      "sha256_md": "3b7c655a1d7958a8d756c35fe895b79c056bd5cbd71e4b1d25a7fa5a59571471",
       "estado": "texto_por_ocr_sem_revisao",
       "motivo": "O texto do ato veio por OCR do arquivo digitalizado ligado à página da fonte, sem revisão: pode ter erro de reconhecimento, inclusive no número e na data.",
       "evidencia": {
@@ -36252,7 +36252,7 @@
     },
     {
       "path": "estaduais/GO/decretos-lei/1943/dl-7599-1943-id101721.md",
-      "sha256_md": "6e833dd964a7be6e368445326a1b3768955541011347423291d189e4f7fce69a",
+      "sha256_md": "296667bd2cb29a352a5e12c48f2c3d3f66e1ea7199fb7183d5ecf0db37186933",
       "estado": "texto_por_ocr_sem_revisao",
       "motivo": "O texto do ato veio por OCR do arquivo digitalizado ligado à página da fonte, sem revisão: pode ter erro de reconhecimento, inclusive no número e na data.",
       "evidencia": {
@@ -36968,7 +36968,7 @@
     },
     {
       "path": "estaduais/GO/decretos-lei/1943/dl-7852-1943-id101744.md",
-      "sha256_md": "ea84c43c4d940d4b60133dd5205a9b0835658aea0938696fec7d5369a64b1b71",
+      "sha256_md": "bb2fe5e946e180757ef2085e46b3de203590a4a3d534b8b7a6bf71ab8a1ffe04",
       "estado": "texto_por_ocr_sem_revisao",
       "motivo": "O texto do ato veio por OCR do arquivo digitalizado ligado à página da fonte, sem revisão: pode ter erro de reconhecimento, inclusive no número e na data.",
       "evidencia": {
@@ -38458,7 +38458,7 @@
     },
     {
       "path": "estaduais/GO/decretos-lei/1944/dl-076-1944-id101644.md",
-      "sha256_md": "6a50e3026a17acb86436c4ff8f34d851cacc675844bec775adae0e6aee26a59e",
+      "sha256_md": "fbe8ba0304744d88c34940d13db4f6240446f5c40ea65abed758ef47c9e92b68",
       "estado": "texto_por_ocr_sem_revisao",
       "motivo": "O texto do ato veio por OCR do arquivo digitalizado ligado à página da fonte, sem revisão: pode ter erro de reconhecimento, inclusive no número e na data.",
       "evidencia": {
@@ -38998,7 +38998,7 @@
     },
     {
       "path": "estaduais/GO/decretos-lei/1944/dl-155-1944-id101664.md",
-      "sha256_md": "1cf3eb21c8813b960136d30252c77ca7f0f221b42d5f5923b9e19ada143a46e9",
+      "sha256_md": "047c06e3e3b49c03b5667fc47605097fc70b27719a1b6189c3e01f4fc308fe1c",
       "estado": "texto_por_ocr_sem_revisao",
       "motivo": "O texto do ato veio por OCR do arquivo digitalizado ligado à página da fonte, sem revisão: pode ter erro de reconhecimento, inclusive no número e na data.",
       "evidencia": {
@@ -39434,7 +39434,7 @@
     },
     {
       "path": "estaduais/GO/decretos-lei/1944/dl-234-1944-id101682.md",
-      "sha256_md": "9cde44f4af48a4a4d8ea5e645537e50f2222d875bb248ff70b8c459d94e2e387",
+      "sha256_md": "04844dff8187c35e88494218ada7012ea7691c692b3d0cb6d885017e29a5d47b",
       "estado": "texto_por_ocr_sem_revisao",
       "motivo": "O texto do ato veio por OCR do arquivo digitalizado ligado à página da fonte, sem revisão: pode ter erro de reconhecimento, inclusive no número e na data.",
       "evidencia": {
@@ -39854,7 +39854,7 @@
     },
     {
       "path": "estaduais/GO/decretos-lei/1945/dl-006-1945-id101414.md",
-      "sha256_md": "0cf6afcac305af5fbc3e9253b27bda9bf1e8dbd7a21da9cd136267c57cd6f382",
+      "sha256_md": "670faa512130e62077ad6abc8627eb59f6d01b60c8ff0f47ab626edca37f72a7",
       "estado": "texto_por_ocr_sem_revisao",
       "motivo": "O texto do ato veio por OCR do arquivo digitalizado ligado à página da fonte, sem revisão: pode ter erro de reconhecimento, inclusive no número e na data.",
       "evidencia": {
@@ -40080,7 +40080,7 @@
     },
     {
       "path": "estaduais/GO/decretos-lei/1945/dl-015-1945-id101422.md",
-      "sha256_md": "29ad1caa3e741337c0a4fec8e19242c28af339437ce1f0eeb0e0bef45decd204",
+      "sha256_md": "6ec47b9a18ea4f3b4daf92835861f10a63dde935cf8373e79770441188ced555",
       "estado": "texto_por_ocr_sem_revisao",
       "motivo": "O texto do ato veio por OCR do arquivo digitalizado ligado à página da fonte, sem revisão: pode ter erro de reconhecimento, inclusive no número e na data.",
       "evidencia": {
@@ -40792,7 +40792,7 @@
     },
     {
       "path": "estaduais/GO/decretos-lei/1945/dl-073-1945-id101472.md",
-      "sha256_md": "12c2a20e9fb6b966b8f44f306d02938636c84b9b9cb412cb97e89c536518d8d2",
+      "sha256_md": "a1daac2b15aaaa140d7f00ab0ac0b1eeef84445ce40eccb356d82550376de4f8",
       "estado": "texto_por_ocr_sem_revisao",
       "motivo": "O texto do ato veio por OCR do arquivo digitalizado ligado à página da fonte, sem revisão: pode ter erro de reconhecimento, inclusive no número e na data.",
       "evidencia": {
@@ -40888,7 +40888,7 @@
     },
     {
       "path": "estaduais/GO/decretos-lei/1945/dl-083-1945-id101475.md",
-      "sha256_md": "47ea8a38993faa4e4fdcdbb725e846fed546aa63474e9547d7054384773d6654",
+      "sha256_md": "aa53abdd386bc5ac4120145a3080adb5d9762a2d73b10c2731fae86dc6bd5994",
       "estado": "texto_por_ocr_sem_revisao",
       "motivo": "O texto do ato veio por OCR do arquivo digitalizado ligado à página da fonte, sem revisão: pode ter erro de reconhecimento, inclusive no número e na data.",
       "evidencia": {
@@ -41428,7 +41428,7 @@
     },
     {
       "path": "estaduais/GO/decretos-lei/1945/dl-253-1945-id101495.md",
-      "sha256_md": "a3098bcf56ea3a27dbe468ea38b3a4f38fdab1820f3a1a82c7668f8b519da51f",
+      "sha256_md": "7b32134edada4887ca5367c9a1590033391c4922a552607623d14167415207c7",
       "estado": "texto_por_ocr_sem_revisao",
       "motivo": "O texto do ato veio por OCR do arquivo digitalizado ligado à página da fonte, sem revisão: pode ter erro de reconhecimento, inclusive no número e na data.",
       "evidencia": {
@@ -111385,7 +111385,7 @@
     },
     {
       "path": "estaduais/GO/decretos/1973/dec-045-1973-id71895.md",
-      "sha256_md": "2d6af1cd454f8ee47a386fc38a0014c3027ebfc2ee497daefbed391e6ef2222c",
+      "sha256_md": "51b695922c04d663cf3bc2fcc6207cc09e521636cddbbf77e1dc0f45d47eb67e",
       "estado": "texto_por_ocr_sem_revisao",
       "motivo": "O texto do ato veio por OCR do arquivo digitalizado ligado à página da fonte, sem revisão: pode ter erro de reconhecimento, inclusive no número e na data.",
       "evidencia": {
@@ -114035,7 +114035,7 @@
     },
     {
       "path": "estaduais/GO/decretos/1974/dec-001-1974-id68420.md",
-      "sha256_md": "aaae2a067918860fdaf16176e07600e75fa02deb88a05f32e09dccff3831aff8",
+      "sha256_md": "1e23f9047e3f6db4cf8254ff7520f01dbab286a64d2d8564c4118f26d1e5f1a1",
       "estado": "texto_por_ocr_sem_revisao",
       "motivo": "O texto do ato veio por OCR do arquivo digitalizado ligado à página da fonte, sem revisão: pode ter erro de reconhecimento, inclusive no número e na data.",
       "evidencia": {
@@ -114409,7 +114409,7 @@
     },
     {
       "path": "estaduais/GO/decretos/1974/dec-013-1974-id68432.md",
-      "sha256_md": "1b5c62f70ee7dc501472de30396749d4ca755e1091bf53ea4866473bdf7083cc",
+      "sha256_md": "3c4e798a30ef5b6f4bd8503b5b339b2c75c1517ab7167e0099af72611ed4c6ca",
       "estado": "texto_por_ocr_sem_revisao",
       "motivo": "O texto do ato veio por OCR do arquivo digitalizado ligado à página da fonte, sem revisão: pode ter erro de reconhecimento, inclusive no número e na data.",
       "evidencia": {
@@ -114917,7 +114917,7 @@
     },
     {
       "path": "estaduais/GO/decretos/1974/dec-034-1974-id68453.md",
-      "sha256_md": "b965563c2eaf8c8619ebd47726af9c9a6190d5619ca2e71b599b969e73739a6d",
+      "sha256_md": "b6cbe2f4668f516d527e4881424438ce356163ecac966d9931a0dc1e9226e72b",
       "estado": "texto_por_ocr_sem_revisao",
       "motivo": "O texto do ato veio por OCR do arquivo digitalizado ligado à página da fonte, sem revisão: pode ter erro de reconhecimento, inclusive no número e na data.",
       "evidencia": {
@@ -115345,7 +115345,7 @@
     },
     {
       "path": "estaduais/GO/decretos/1974/dec-056-1974-id68475.md",
-      "sha256_md": "47f0f5b3e0a71d3c72de8c291b366c0a981dd75a773dd3ea39ef7938bd86be93",
+      "sha256_md": "4db80637856293eec9406f4239088f6754f8cf93539b80f12ee41244055ac963",
       "estado": "texto_por_ocr_sem_revisao",
       "motivo": "O texto do ato veio por OCR do arquivo digitalizado ligado à página da fonte, sem revisão: pode ter erro de reconhecimento, inclusive no número e na data.",
       "evidencia": {
@@ -117643,7 +117643,7 @@
     },
     {
       "path": "estaduais/GO/decretos/1974/dec-156-1974-id68572.md",
-      "sha256_md": "a0de87b7ab0742f27fd667026b660a3fe747f11e3fb7aa1e78539b77534cae28",
+      "sha256_md": "78dc4959e01d36a1b7add584196c751863fc6624fe539819830fab154ac03209",
       "estado": "texto_por_ocr_sem_revisao",
       "motivo": "O texto do ato veio por OCR do arquivo digitalizado ligado à página da fonte, sem revisão: pode ter erro de reconhecimento, inclusive no número e na data.",
       "evidencia": {
@@ -118913,7 +118913,7 @@
     },
     {
       "path": "estaduais/GO/decretos/1974/dec-197-1974-id68612.md",
-      "sha256_md": "edb9e22fdb0828b78bc52a3142df618427eae201dfb9e96cfbe77b5145cff9a5",
+      "sha256_md": "1fdd97170b08ada40d480f75a12bb1c7c30e4f9787d169b8f43b2d2a51a12f38",
       "estado": "texto_por_ocr_sem_revisao",
       "motivo": "O texto do ato veio por OCR do arquivo digitalizado ligado à página da fonte, sem revisão: pode ter erro de reconhecimento, inclusive no número e na data.",
       "evidencia": {
@@ -120891,7 +120891,7 @@
     },
     {
       "path": "estaduais/GO/decretos/1974/dec-262-1974-id68676.md",
-      "sha256_md": "48de8db851dc0e1bd170f81d612980de203e4ff5de5d8de488127f4469548a47",
+      "sha256_md": "9db6eb04c8c1df5673065ecfc0c224cd183aad5eea06712810ec07a1e65f32d7",
       "estado": "texto_por_ocr_sem_revisao",
       "motivo": "O texto do ato veio por OCR do arquivo digitalizado ligado à página da fonte, sem revisão: pode ter erro de reconhecimento, inclusive no número e na data.",
       "evidencia": {
@@ -121211,7 +121211,7 @@
     },
     {
       "path": "estaduais/GO/decretos/1974/dec-273-1974-id68687.md",
-      "sha256_md": "e1c33a22014f7bcb34c870d04ab3c9169910b0a054f2d42edddbeee89ef54dd5",
+      "sha256_md": "a0dc7b7de26df335cf8142d0261dff0e695bf98298a2abd4bfe29d59893d98d3",
       "estado": "texto_por_ocr_sem_revisao",
       "motivo": "O texto do ato veio por OCR do arquivo digitalizado ligado à página da fonte, sem revisão: pode ter erro de reconhecimento, inclusive no número e na data.",
       "evidencia": {
@@ -123841,7 +123841,7 @@
     },
     {
       "path": "estaduais/GO/decretos/1974/dec-360-1974-id68771.md",
-      "sha256_md": "f6add314c743884c76d09d38b5491bde51a3f30b7cb4c873f3e71c551623c876",
+      "sha256_md": "c587b7e55b1174a56b34360d769b66fa210aaa21bb188f180a7b4838b076cb4a",
       "estado": "texto_por_ocr_sem_revisao",
       "motivo": "O texto do ato veio por OCR do arquivo digitalizado ligado à página da fonte, sem revisão: pode ter erro de reconhecimento, inclusive no número e na data.",
       "evidencia": {
@@ -126523,7 +126523,7 @@
     },
     {
       "path": "estaduais/GO/decretos/1975/dec-460-1975-id68776.md",
-      "sha256_md": "fb5bd1c5c1bda300d678ee8463cdf8f4bed9cfb0afbb767215b8c81761103476",
+      "sha256_md": "43f7b877feea89a3c54922a7c75417ef0d36d174ba69bddc67a3f3e931826acc",
       "estado": "texto_por_ocr_sem_revisao",
       "motivo": "O texto do ato veio por OCR do arquivo digitalizado ligado à página da fonte, sem revisão: pode ter erro de reconhecimento, inclusive no número e na data.",
       "evidencia": {
@@ -129529,7 +129529,7 @@
     },
     {
       "path": "estaduais/GO/decretos/1975/dec-581-1975-id68857.md",
-      "sha256_md": "39e80016540a5075723795c9adffa02692ddd9c82e8b4cc243677594c49291f4",
+      "sha256_md": "2505ad62250869fa62e0573ff81e46c7025a4c645ffaf944b7981e3e32f6c165",
       "estado": "texto_por_ocr_sem_revisao",
       "motivo": "O texto do ato veio por OCR do arquivo digitalizado ligado à página da fonte, sem revisão: pode ter erro de reconhecimento, inclusive no número e na data.",
       "evidencia": {
@@ -130385,7 +130385,7 @@
     },
     {
       "path": "estaduais/GO/decretos/1975/dec-614-1975-id68898.md",
-      "sha256_md": "6c0160e966b0f78434fdcfb3300f162001a4c93f60bbb08d1cddd5e332824253",
+      "sha256_md": "7357d795b9ae8e65a0b064e32653a70f31a27fabc3f6535576879e9befa04733",
       "estado": "texto_por_ocr_sem_revisao",
       "motivo": "O texto do ato veio por OCR do arquivo digitalizado ligado à página da fonte, sem revisão: pode ter erro de reconhecimento, inclusive no número e na data.",
       "evidencia": {
@@ -133249,7 +133249,7 @@
     },
     {
       "path": "estaduais/GO/decretos/1975/dec-733-1975-id69013.md",
-      "sha256_md": "71506b9e278dadf4d446e30c53b7e6a95a85611c13ebc6a7d58a7f0d97e69b10",
+      "sha256_md": "d71c6368c0834677093c379ccbc55df781959bcded5e5a8e594f165e62861be7",
       "estado": "texto_por_ocr_sem_revisao",
       "motivo": "O texto do ato veio por OCR do arquivo digitalizado ligado à página da fonte, sem revisão: pode ter erro de reconhecimento, inclusive no número e na data.",
       "evidencia": {
@@ -133303,7 +133303,7 @@
     },
     {
       "path": "estaduais/GO/decretos/1975/dec-735-1975-id69015.md",
-      "sha256_md": "98f4ef5294a6f64f5bad168eaea851d3e79046eea08480d0924c77801df247f3",
+      "sha256_md": "466e20081837ce5838e6783dedee7eee777baf1f4535b9e25aac26bcabf77ef0",
       "estado": "texto_por_ocr_sem_revisao",
       "motivo": "O texto do ato veio por OCR do arquivo digitalizado ligado à página da fonte, sem revisão: pode ter erro de reconhecimento, inclusive no número e na data.",
       "evidencia": {
@@ -134691,7 +134691,7 @@
     },
     {
       "path": "estaduais/GO/decretos/1975/dec-793-1975-id69235.md",
-      "sha256_md": "d34f8ee24f80980662ad7bf1ad05bd233f7989dcb44530d6711e04a72d7752bf",
+      "sha256_md": "94e74d749bd0fb4cf42e6172146b3b620e1533a1b6b1bf7c63793ea66d2e84f4",
       "estado": "texto_por_ocr_sem_revisao",
       "motivo": "O texto do ato veio por OCR do arquivo digitalizado ligado à página da fonte, sem revisão: pode ter erro de reconhecimento, inclusive no número e na data.",
       "evidencia": {
@@ -134755,7 +134755,7 @@
     },
     {
       "path": "estaduais/GO/decretos/1975/dec-794-1975-id69236.md",
-      "sha256_md": "c591616fb2436e3f12bfec1b11a6161a7c369420e9a343b6bb89a55029fbe07f",
+      "sha256_md": "9e99f353c81a313291054f7209bd6f04e6a1b6b48b7d0013078efc805104b81b",
       "estado": "texto_por_ocr_sem_revisao",
       "motivo": "O texto do ato veio por OCR do arquivo digitalizado ligado à página da fonte, sem revisão: pode ter erro de reconhecimento, inclusive no número e na data.",
       "evidencia": {
@@ -135183,7 +135183,7 @@
     },
     {
       "path": "estaduais/GO/decretos/1976/dec-0805-1976-id68111.md",
-      "sha256_md": "6518a708dd59d919b5ac7f2dd3a3430c69364ef1fecc696bc88f90ab87e7ce27",
+      "sha256_md": "5483db89617aaacd0a14347156ffccb33ff3332ce9558a52bd09d0bdd12d84cb",
       "estado": "texto_por_ocr_sem_revisao",
       "motivo": "O texto do ato veio por OCR do arquivo digitalizado ligado à página da fonte, sem revisão: pode ter erro de reconhecimento, inclusive no número e na data.",
       "evidencia": {
@@ -135461,7 +135461,7 @@
     },
     {
       "path": "estaduais/GO/decretos/1976/dec-0814-1976-id68120.md",
-      "sha256_md": "657416f81d0b4bd3d52fb6d3fa59c58c0a134c3cb05f98327f9059023117d10c",
+      "sha256_md": "044861e303b99cdedee84523ee935897db6da5595686990d8fc761c9dbe38bb7",
       "estado": "texto_por_ocr_sem_revisao",
       "motivo": "O texto do ato veio por OCR do arquivo digitalizado ligado à página da fonte, sem revisão: pode ter erro de reconhecimento, inclusive no número e na data.",
       "evidencia": {
@@ -135943,7 +135943,7 @@
     },
     {
       "path": "estaduais/GO/decretos/1976/dec-0830-1976-id68136.md",
-      "sha256_md": "e60aeb30a7c4343d29f82780f675e66f1993eda62bfba1b3ea986e3142d83c4e",
+      "sha256_md": "962c289fe119737cb0349e4a24a5878c55781c8a327c40b8f02020ed4a97502e",
       "estado": "texto_por_ocr_sem_revisao",
       "motivo": "O texto do ato veio por OCR do arquivo digitalizado ligado à página da fonte, sem revisão: pode ter erro de reconhecimento, inclusive no número e na data.",
       "evidencia": {
@@ -136665,7 +136665,7 @@
     },
     {
       "path": "estaduais/GO/decretos/1976/dec-0856-1976-id68162.md",
-      "sha256_md": "d3116eb9e7e1d6076624ecd34aa23ab6d025f3d870a837519b05cba7fb63a42a",
+      "sha256_md": "2ab4870ba89da74a863a9b421d18d5e8b482f60e42e2ecd4ac004e2be87bbb91",
       "estado": "texto_por_ocr_sem_revisao",
       "motivo": "O texto do ato veio por OCR do arquivo digitalizado ligado à página da fonte, sem revisão: pode ter erro de reconhecimento, inclusive no número e na data.",
       "evidencia": {
@@ -137721,7 +137721,7 @@
     },
     {
       "path": "estaduais/GO/decretos/1976/dec-0895-1976-id68200.md",
-      "sha256_md": "98065843a532e3615b63901fcf494eeff2ba399e273ea77be8ccbf2ad69a747c",
+      "sha256_md": "3e25dffc2d2b6e655e952cd34d0d52e72e1b4f0750f116aa29ce2726a094bc8c",
       "estado": "texto_por_ocr_sem_revisao",
       "motivo": "O texto do ato veio por OCR do arquivo digitalizado ligado à página da fonte, sem revisão: pode ter erro de reconhecimento, inclusive no número e na data.",
       "evidencia": {
@@ -137807,7 +137807,7 @@
     },
     {
       "path": "estaduais/GO/decretos/1976/dec-0898-1976-id68221.md",
-      "sha256_md": "e55981d055ac855f6295fff06e9ec11ff718e888fb7279f4b2d77e6b80a420d3",
+      "sha256_md": "7808191d179e2a11616d563bc0b8d43de847d20bc52011eefa2f6e92f7dc8d70",
       "estado": "texto_por_ocr_sem_revisao",
       "motivo": "O texto do ato veio por OCR do arquivo digitalizado ligado à página da fonte, sem revisão: pode ter erro de reconhecimento, inclusive no número e na data.",
       "evidencia": {
@@ -139479,7 +139479,7 @@
     },
     {
       "path": "estaduais/GO/decretos/1976/dec-0957-1976-id67869.md",
-      "sha256_md": "54b2882fad9f47a3b1839314c50621f62f9a4f0aee457ed433e102411d359b6d",
+      "sha256_md": "2438ae8c589ee63488d439156606cba4dc54a6ed66a6f29c573c2a6f0568e3f2",
       "estado": "texto_por_ocr_sem_revisao",
       "motivo": "O texto do ato veio por OCR do arquivo digitalizado ligado à página da fonte, sem revisão: pode ter erro de reconhecimento, inclusive no número e na data.",
       "evidencia": {
@@ -139543,7 +139543,7 @@
     },
     {
       "path": "estaduais/GO/decretos/1976/dec-0959-1976-id67867.md",
-      "sha256_md": "a84e4b94b57b91519551cd120637f449f2927f0e095c6e89de3ab3145ed01901",
+      "sha256_md": "665e33798f1b9d4b8388e5e62c51b7a00aab621298def6899060369c9b19e3dc",
       "estado": "texto_por_ocr_sem_revisao",
       "motivo": "O texto do ato veio por OCR do arquivo digitalizado ligado à página da fonte, sem revisão: pode ter erro de reconhecimento, inclusive no número e na data.",
       "evidencia": {
@@ -141913,7 +141913,7 @@
     },
     {
       "path": "estaduais/GO/decretos/1976/dec-1052-1976-id67960.md",
-      "sha256_md": "caf186ff840174137a3fe1e71c1dcef73a33614bebb6521e883760f86eae11a8",
+      "sha256_md": "7fef018486ff35a6ba7d5db6b94139cc62042d34d0d4d114d6308c2f5e016b9b",
       "estado": "texto_por_ocr_sem_revisao",
       "motivo": "O texto do ato veio por OCR do arquivo digitalizado ligado à página da fonte, sem revisão: pode ter erro de reconhecimento, inclusive no número e na data.",
       "evidencia": {
@@ -144869,7 +144869,7 @@
     },
     {
       "path": "estaduais/GO/decretos/1976/dec-1171-1976-id68078.md",
-      "sha256_md": "61d68ab64ac42d3fa18590969cebc6af482abaaca6b9741863431fe81bde8071",
+      "sha256_md": "3d1bbe89fb9f24859fef708d3986c9e149f74ed6bac8c75f7d6e8cd98ec690ed",
       "estado": "texto_por_ocr_sem_revisao",
       "motivo": "O texto do ato veio por OCR do arquivo digitalizado ligado à página da fonte, sem revisão: pode ter erro de reconhecimento, inclusive no número e na data.",
       "evidencia": {
@@ -145181,7 +145181,7 @@
     },
     {
       "path": "estaduais/GO/decretos/1976/dec-1189-1976-id68098.md",
-      "sha256_md": "b3beb5cc7f95e0fa4258e70be283031f6be830b2a98213f83c63ab35f69fdc13",
+      "sha256_md": "3112b17a872280a719b0e8dcbf75918b6d6235c44b386d1e352166c12d3354b0",
       "estado": "texto_por_ocr_sem_revisao",
       "motivo": "O texto do ato veio por OCR do arquivo digitalizado ligado à página da fonte, sem revisão: pode ter erro de reconhecimento, inclusive no número e na data.",
       "evidencia": {
@@ -145655,7 +145655,7 @@
     },
     {
       "path": "estaduais/GO/decretos/1977/dec-1204-1977-id67652.md",
-      "sha256_md": "de0f1c9abbe5a77f0cb790f80f29856b69667647e7cf00cc31a093bb2d6a3e40",
+      "sha256_md": "ce3a4ad2d6c6f8fdc8c5688ed5fe25745277f8de5e50bb5829464b35b33d496a",
       "estado": "texto_por_ocr_sem_revisao",
       "motivo": "O texto do ato veio por OCR do arquivo digitalizado ligado à página da fonte, sem revisão: pode ter erro de reconhecimento, inclusive no número e na data.",
       "evidencia": {
@@ -145847,7 +145847,7 @@
     },
     {
       "path": "estaduais/GO/decretos/1977/dec-1210-1977-id67658.md",
-      "sha256_md": "400959295b75fd51a8add64d18c7fa90cc8e7be63a8b0e9ba59691060e6dac01",
+      "sha256_md": "4dc6706c10d5ba39276cdc8e273af4915cf124bb3433342f84f2ae81265173c7",
       "estado": "texto_por_ocr_sem_revisao",
       "motivo": "O texto do ato veio por OCR do arquivo digitalizado ligado à página da fonte, sem revisão: pode ter erro de reconhecimento, inclusive no número e na data.",
       "evidencia": {
@@ -146231,7 +146231,7 @@
     },
     {
       "path": "estaduais/GO/decretos/1977/dec-1222-1977-id67671.md",
-      "sha256_md": "636a3f52ed74cfe42361215e5d806d2f827f7ae4a3df8e024da3697b5fc22c3b",
+      "sha256_md": "e9f3118881f1c26694722e9742c5d083fc1e9401a7eebefc0b6fd96c86366cd6",
       "estado": "texto_por_ocr_sem_revisao",
       "motivo": "O texto do ato veio por OCR do arquivo digitalizado ligado à página da fonte, sem revisão: pode ter erro de reconhecimento, inclusive no número e na data.",
       "evidencia": {
@@ -148623,7 +148623,7 @@
     },
     {
       "path": "estaduais/GO/decretos/1977/dec-1305-1977-id67749.md",
-      "sha256_md": "e492eb7606df795302474ceb01f52c480be0e8c852edacdec3f2b5c90df0ec08",
+      "sha256_md": "a36cb45839276912a509b04f599117fca94ccaeefe76bbc4e92ffc70378d54b8",
       "estado": "texto_por_ocr_sem_revisao",
       "motivo": "O texto do ato veio por OCR do arquivo digitalizado ligado à página da fonte, sem revisão: pode ter erro de reconhecimento, inclusive no número e na data.",
       "evidencia": {
@@ -148655,7 +148655,7 @@
     },
     {
       "path": "estaduais/GO/decretos/1977/dec-1306-1977-id67750.md",
-      "sha256_md": "0fecb91a098d6d9466651ba5468d3a4b7d701f62c973708a3b75bcb56dc71a3c",
+      "sha256_md": "9f1aeca61054998d1821a5c109a945d0fc43c13b8f50509a59f56ef854bebdc2",
       "estado": "texto_por_ocr_sem_revisao",
       "motivo": "O texto do ato veio por OCR do arquivo digitalizado ligado à página da fonte, sem revisão: pode ter erro de reconhecimento, inclusive no número e na data.",
       "evidencia": {
@@ -148687,7 +148687,7 @@
     },
     {
       "path": "estaduais/GO/decretos/1977/dec-1307-1977-id67751.md",
-      "sha256_md": "e8d1f1bc2806f478c95e3059a94f585996c2a627c692d570f7375434e9003f96",
+      "sha256_md": "18306fb0a0f73d672d697dbc4eaed0ce66100b7d0dc5d58c909ab066851c1923",
       "estado": "texto_por_ocr_sem_revisao",
       "motivo": "O texto do ato veio por OCR do arquivo digitalizado ligado à página da fonte, sem revisão: pode ter erro de reconhecimento, inclusive no número e na data.",
       "evidencia": {
@@ -148943,7 +148943,7 @@
     },
     {
       "path": "estaduais/GO/decretos/1977/dec-1315-1977-id67759.md",
-      "sha256_md": "172f8681ded06c563b7c927f79878e653174a7a6d3983935757197f2809ea6f7",
+      "sha256_md": "a025b1b4cceb2b0206514c7bdee4bb17d73eb4a3c3df6ad9e09262aa94db8133",
       "estado": "texto_por_ocr_sem_revisao",
       "motivo": "O texto do ato veio por OCR do arquivo digitalizado ligado à página da fonte, sem revisão: pode ter erro de reconhecimento, inclusive no número e na data.",
       "evidencia": {
@@ -149811,7 +149811,7 @@
     },
     {
       "path": "estaduais/GO/decretos/1977/dec-1345-1977-id67788.md",
-      "sha256_md": "e3268e86444bfc4adc67c01ec1450dd04e07b35399bc408ce9f66e677c45757e",
+      "sha256_md": "c8a89360ba729f354ede9bf2a64404193cb098b715b70193f1f23e30bc4826e8",
       "estado": "texto_por_ocr_sem_revisao",
       "motivo": "O texto do ato veio por OCR do arquivo digitalizado ligado à página da fonte, sem revisão: pode ter erro de reconhecimento, inclusive no número e na data.",
       "evidencia": {
@@ -151513,7 +151513,7 @@
     },
     {
       "path": "estaduais/GO/decretos/1978/dec-1479-1978-id69392.md",
-      "sha256_md": "e9b11f135ccbe98e6b8ed3ec98216e21e6b976194f4b432b921af2074fbbcfa4",
+      "sha256_md": "30cb44e144d12d43e986fa9ef52ce1eb2cb4ef9fed2f3ef830858d20c79cf81a",
       "estado": "texto_por_ocr_sem_revisao",
       "motivo": "O texto do ato veio por OCR do arquivo digitalizado ligado à página da fonte, sem revisão: pode ter erro de reconhecimento, inclusive no número e na data.",
       "evidencia": {
@@ -152047,7 +152047,7 @@
     },
     {
       "path": "estaduais/GO/decretos/1978/dec-1501-1978-id69409.md",
-      "sha256_md": "c3c066d38539237536dff5411398b91339e974a412d1d0f879ab7efb61b33090",
+      "sha256_md": "b47d7b27487439770cd995d8ef3155564851ea7e56a9c90a7b77548cdffc08f5",
       "estado": "texto_por_ocr_sem_revisao",
       "motivo": "O texto do ato veio por OCR do arquivo digitalizado ligado à página da fonte, sem revisão: pode ter erro de reconhecimento, inclusive no número e na data.",
       "evidencia": {
@@ -152463,7 +152463,7 @@
     },
     {
       "path": "estaduais/GO/decretos/1978/dec-1526-1978-id69421.md",
-      "sha256_md": "d4e76e4b2a9f092fb2327a8f0ca5b04572a828e3dce23571b0a6448f7b77cd98",
+      "sha256_md": "c597b1d1416cc2c9a288d3189437ee2e61b414053e65179e2f6590e2ecc874ec",
       "estado": "texto_por_ocr_sem_revisao",
       "motivo": "O texto do ato veio por OCR do arquivo digitalizado ligado à página da fonte, sem revisão: pode ter erro de reconhecimento, inclusive no número e na data.",
       "evidencia": {
@@ -152829,7 +152829,7 @@
     },
     {
       "path": "estaduais/GO/decretos/1978/dec-1540-1978-id69434.md",
-      "sha256_md": "a922d815652d7ebc0ed24b641d4436b6f492a46b2c08aefaa538cbab4a165b7a",
+      "sha256_md": "82665dd41ad72bf1d37e622a7f719bffa13589a3ee69eabd65de46337144b002",
       "estado": "texto_por_ocr_sem_revisao",
       "motivo": "O texto do ato veio por OCR do arquivo digitalizado ligado à página da fonte, sem revisão: pode ter erro de reconhecimento, inclusive no número e na data.",
       "evidencia": {
@@ -153805,7 +153805,7 @@
     },
     {
       "path": "estaduais/GO/decretos/1978/dec-1579-1978-id69467.md",
-      "sha256_md": "dba4968a8fa4f812c5703a9dd06e296ff7fbc7beac07e9d098f92dee8771d2b0",
+      "sha256_md": "a718de9dc4f23f66b3ad02c6299f51db0b5882fa807f8233296037a88cb789cb",
       "estado": "texto_por_ocr_sem_revisao",
       "motivo": "O texto do ato veio por OCR do arquivo digitalizado ligado à página da fonte, sem revisão: pode ter erro de reconhecimento, inclusive no número e na data.",
       "evidencia": {
@@ -183064,7 +183064,7 @@
     },
     {
       "path": "estaduais/GO/leis-ordinarias/1947/lei-37-1947-id98256.md",
-      "sha256_md": "a90d3467cafae8efbeac10b881ff3939992b6fc7c32f8e14a12fa0b99ffcd2f2",
+      "sha256_md": "c806393f94b879f0b5b0c01fb9416c3f01c104d618cce94b52e6b4d99889d58a",
       "estado": "texto_por_ocr_sem_revisao",
       "motivo": "O texto do ato veio por OCR do arquivo digitalizado ligado à página da fonte, sem revisão: pode ter erro de reconhecimento, inclusive no número e na data.",
       "evidencia": {
@@ -184026,7 +184026,7 @@
     },
     {
       "path": "estaduais/GO/leis-ordinarias/1947/lei-76-1947-id98295.md",
-      "sha256_md": "8e2978a0b7be51e867963f223535daac6c27b77969ea114c80d240a16d7e98e8",
+      "sha256_md": "07893be0ff8345e93c5f8bb4d9034b31d9825990dc57d92446046927c1b29856",
       "estado": "texto_por_ocr_sem_revisao",
       "motivo": "O texto do ato veio por OCR do arquivo digitalizado ligado à página da fonte, sem revisão: pode ter erro de reconhecimento, inclusive no número e na data.",
       "evidencia": {
@@ -184368,7 +184368,7 @@
     },
     {
       "path": "estaduais/GO/leis-ordinarias/1947/lei-88-1947-id98307.md",
-      "sha256_md": "fa2878d29380b07b26df89ba2f7db6ab41edf4d2e60668bb886200a9a45e3629",
+      "sha256_md": "4002da3bb48fd06d6fe7dbc098fbbd14834918c08e66935e6c948015a25aa9a4",
       "estado": "texto_por_ocr_sem_revisao",
       "motivo": "O texto do ato veio por OCR do arquivo digitalizado ligado à página da fonte, sem revisão: pode ter erro de reconhecimento, inclusive no número e na data.",
       "evidencia": {
@@ -184400,7 +184400,7 @@
     },
     {
       "path": "estaduais/GO/leis-ordinarias/1947/lei-89-1947-id98308.md",
-      "sha256_md": "e4dfe185aec31a45aacd1ac654c6a287039e4f1f26e4106f80d49168dfefd5a0",
+      "sha256_md": "0757e520e67ae6479da174257be0d873935f797d040d751d770485a5a88a471f",
       "estado": "texto_por_ocr_sem_revisao",
       "motivo": "O texto do ato veio por OCR do arquivo digitalizado ligado à página da fonte, sem revisão: pode ter erro de reconhecimento, inclusive no número e na data.",
       "evidencia": {
@@ -187048,7 +187048,7 @@
     },
     {
       "path": "estaduais/GO/leis-ordinarias/1948/lei-212-1948-id98123.md",
-      "sha256_md": "21b2bd74673a7260ecc3a792ffde0e33b730b6f6b1f7e8cd37f222e7c552cbed",
+      "sha256_md": "78d7c3aa62421abb7ed4c5fbe8533198bc5bafcc224ef170c9a12a235e2aba5c",
       "estado": "texto_por_ocr_sem_revisao",
       "motivo": "O texto do ato veio por OCR do arquivo digitalizado ligado à página da fonte, sem revisão: pode ter erro de reconhecimento, inclusive no número e na data.",
       "evidencia": {
@@ -187080,7 +187080,7 @@
     },
     {
       "path": "estaduais/GO/leis-ordinarias/1948/lei-213-1948-id98124.md",
-      "sha256_md": "aded4080fe89a1ec76ec4fd11ec0b74049c5044c8fdbd324cbdc5bb159a659ba",
+      "sha256_md": "ee5437da35b943237ac9b65223736ba5f9df3f3b38aad040e0f4f83e263c615f",
       "estado": "texto_por_ocr_sem_revisao",
       "motivo": "O texto do ato veio por OCR do arquivo digitalizado ligado à página da fonte, sem revisão: pode ter erro de reconhecimento, inclusive no número e na data.",
       "evidencia": {
@@ -187490,7 +187490,7 @@
     },
     {
       "path": "estaduais/GO/leis-ordinarias/1948/lei-232-1948-id98140.md",
-      "sha256_md": "803514c498b5f045801dc66cff013207f8eb69d396c38e6c394b537fc265abbd",
+      "sha256_md": "4ddbeaf980a2327df3ef65d62746aa1fee7a2338d8317e2cab62b41ad1151eaf",
       "estado": "texto_por_ocr_sem_revisao",
       "motivo": "O texto do ato veio por OCR do arquivo digitalizado ligado à página da fonte, sem revisão: pode ter erro de reconhecimento, inclusive no número e na data.",
       "evidencia": {
@@ -188182,7 +188182,7 @@
     },
     {
       "path": "estaduais/GO/leis-ordinarias/1948/lei-275-1948-id98168.md",
-      "sha256_md": "873d16b7f1793dd7ff6f7ea4e935bcb7b454fdae2fbf84a311dd4b2e908b1d45",
+      "sha256_md": "0525ec36fe55fc717aedffe4085ec5a9b5d566960b759ba2b5bfaf69bf7e2e35",
       "estado": "texto_por_ocr_sem_revisao",
       "motivo": "O texto do ato veio por OCR do arquivo digitalizado ligado à página da fonte, sem revisão: pode ter erro de reconhecimento, inclusive no número e na data.",
       "evidencia": {
@@ -188444,7 +188444,7 @@
     },
     {
       "path": "estaduais/GO/leis-ordinarias/1948/lei-288-1948-id98181.md",
-      "sha256_md": "d56cb4088102c7c8b9641abccc4cc049f07e02ae0c255516eda76788ec7422ff",
+      "sha256_md": "28299035a472f848ddd17ab2c550a183084d5012bfd918e50366fa738f5bb40f",
       "estado": "texto_por_ocr_sem_revisao",
       "motivo": "O texto do ato veio por OCR do arquivo digitalizado ligado à página da fonte, sem revisão: pode ter erro de reconhecimento, inclusive no número e na data.",
       "evidencia": {
@@ -188542,7 +188542,7 @@
     },
     {
       "path": "estaduais/GO/leis-ordinarias/1948/lei-292-1948-id98185.md",
-      "sha256_md": "629571f9198207a7f09c6dcf75c48f23f06d9f80f9d29e2967aa082b4e1f1510",
+      "sha256_md": "4fdf185f0fb263daf1ef685765e261e28ffd0e91a1b604eccaa1fa9c647fae8c",
       "estado": "texto_por_ocr_sem_revisao",
       "motivo": "O texto do ato veio por OCR do arquivo digitalizado ligado à página da fonte, sem revisão: pode ter erro de reconhecimento, inclusive no número e na data.",
       "evidencia": {
@@ -188908,7 +188908,7 @@
     },
     {
       "path": "estaduais/GO/leis-ordinarias/1948/lei-306-1948-id98198.md",
-      "sha256_md": "3802b2718b49861938d4c62fc92f774cadea7a43df278f8b51d8c66121b816ad",
+      "sha256_md": "3a585008bc9cbc1704528272cf68b11934ae1f9584f6b00391ee8fa6a7d77491",
       "estado": "texto_por_ocr_sem_revisao",
       "motivo": "O texto do ato veio por OCR do arquivo digitalizado ligado à página da fonte, sem revisão: pode ter erro de reconhecimento, inclusive no número e na data.",
       "evidencia": {
@@ -189082,7 +189082,7 @@
     },
     {
       "path": "estaduais/GO/leis-ordinarias/1948/lei-314-1948-id98205.md",
-      "sha256_md": "ef01207f34375a540df755f65970c5d1b6095f325721344b0cc1b1f6648b5f56",
+      "sha256_md": "3b989bc9891b73d784aef30ba6cd3258ba59a52ff1f34ec1ad9211aaee83fdb3",
       "estado": "texto_por_ocr_sem_revisao",
       "motivo": "O texto do ato veio por OCR do arquivo digitalizado ligado à página da fonte, sem revisão: pode ter erro de reconhecimento, inclusive no número e na data.",
       "evidencia": {
@@ -190272,7 +190272,7 @@
     },
     {
       "path": "estaduais/GO/leis-ordinarias/1949/lei-364-1949-id97929.md",
-      "sha256_md": "dab325ee53511d621f729925b40e3ce7980e4e10a3651b0cb8c8b411edb2d0ae",
+      "sha256_md": "1e21c24cb5878354a01ac4717deca43610abe26e29cf5cbdae27e354bca08adf",
       "estado": "texto_por_ocr_sem_revisao",
       "motivo": "O texto do ato veio por OCR do arquivo digitalizado ligado à página da fonte, sem revisão: pode ter erro de reconhecimento, inclusive no número e na data.",
       "evidencia": {
@@ -193346,7 +193346,7 @@
     },
     {
       "path": "estaduais/GO/leis-ordinarias/1951/lei-477-1951-id97784.md",
-      "sha256_md": "bd938a02e899402bbcf23380b383bcd09031b38ef3b60079ed5557419822b08a",
+      "sha256_md": "7c68da4e95d4c5556a7c3f59acc640c0346782ee9a76c3939c633a9189497f92",
       "estado": "texto_por_ocr_sem_revisao",
       "motivo": "O texto do ato veio por OCR do arquivo digitalizado ligado à página da fonte, sem revisão: pode ter erro de reconhecimento, inclusive no número e na data.",
       "evidencia": {
@@ -202594,7 +202594,7 @@
     },
     {
       "path": "estaduais/GO/leis-ordinarias/1953/lei-921-1953-id97589.md",
-      "sha256_md": "ceafe14b8d4ca1fcce0ce0af4dc3c204a3e55bfd760a02b9800d759bf9bb4683",
+      "sha256_md": "f0e868bc64650e95457b7c8ec14818e73de19f90b11e76e9cb2c47816b5426ba",
       "estado": "texto_por_ocr_sem_revisao",
       "motivo": "O texto do ato veio por OCR do arquivo digitalizado ligado à página da fonte, sem revisão: pode ter erro de reconhecimento, inclusive no número e na data.",
       "evidencia": {
@@ -203016,7 +203016,7 @@
     },
     {
       "path": "estaduais/GO/leis-ordinarias/1953/lei-938-1953-id97606.md",
-      "sha256_md": "7f8f96e0017f43d33e398437331338a24e57efde74d7fe647f7996a8aa6e32e2",
+      "sha256_md": "0d15fcc96de18f3d8c7501a2588eea5a34b19f26370ba45496923a79aa32524f",
       "estado": "texto_por_ocr_sem_revisao",
       "motivo": "O texto do ato veio por OCR do arquivo digitalizado ligado à página da fonte, sem revisão: pode ter erro de reconhecimento, inclusive no número e na data.",
       "evidencia": {
@@ -203376,7 +203376,7 @@
     },
     {
       "path": "estaduais/GO/leis-ordinarias/1953/lei-953-1953-id97621.md",
-      "sha256_md": "c625c011c2026514faa6794e02f5c5d9333257bdbf86a35af407060e0840c0ff",
+      "sha256_md": "c6e0c72e41fce017e6116928345d91c1bf85555a59c9d6ea267f4502d6b23744",
       "estado": "texto_por_ocr_sem_revisao",
       "motivo": "O texto do ato veio por OCR do arquivo digitalizado ligado à página da fonte, sem revisão: pode ter erro de reconhecimento, inclusive no número e na data.",
       "evidencia": {
@@ -203452,7 +203452,7 @@
     },
     {
       "path": "estaduais/GO/leis-ordinarias/1953/lei-956-1953-id97624.md",
-      "sha256_md": "24b9cf7d32682f2abc57f005d0daae9935d2e00a1fd48f59a7c3fa8b50aa9131",
+      "sha256_md": "0b82cb53131828b943f2057848536d7952404239df41dadbd8c64a7b09aa6dc2",
       "estado": "texto_por_ocr_sem_revisao",
       "motivo": "O texto do ato veio por OCR do arquivo digitalizado ligado à página da fonte, sem revisão: pode ter erro de reconhecimento, inclusive no número e na data.",
       "evidencia": {
@@ -204698,7 +204698,7 @@
     },
     {
       "path": "estaduais/GO/leis-ordinarias/1954/lei-1000-1954-id97361.md",
-      "sha256_md": "1abad22f908647d576a870d113dac69f1c08d60f2005dc305b4e5d206f0d9af3",
+      "sha256_md": "61c03d0ed00ed792939f3c680fbf945fba67df9229334d6eb882feb0f537fb2a",
       "estado": "texto_por_ocr_sem_revisao",
       "motivo": "O texto do ato veio por OCR do arquivo digitalizado ligado à página da fonte, sem revisão: pode ter erro de reconhecimento, inclusive no número e na data.",
       "evidencia": {
@@ -204838,7 +204838,7 @@
     },
     {
       "path": "estaduais/GO/leis-ordinarias/1954/lei-1005-1954-id97366.md",
-      "sha256_md": "99aa0ffe92dfbac720014f1b1240f4f3bd0cae37fdd9ac528e713e72154d57a0",
+      "sha256_md": "4fd035b29db4f8b2414ccd911b2689199ab02279b9cb7216a07508ddbeddf8fc",
       "estado": "texto_por_ocr_sem_revisao",
       "motivo": "O texto do ato veio por OCR do arquivo digitalizado ligado à página da fonte, sem revisão: pode ter erro de reconhecimento, inclusive no número e na data.",
       "evidencia": {
@@ -222908,7 +222908,7 @@
     },
     {
       "path": "estaduais/GO/leis-ordinarias/1957/lei-1788-1957-id96845.md",
-      "sha256_md": "00f3925731906f8669a7d9bab0cda773ba022bcb41e886e17ec74f3a9cde6313",
+      "sha256_md": "79720947c18cfdc6e7dfac8ec61626d9b5b124d82277646f2f748937758116d4",
       "estado": "texto_por_ocr_sem_revisao",
       "motivo": "O texto do ato veio por OCR do arquivo digitalizado ligado à página da fonte, sem revisão: pode ter erro de reconhecimento, inclusive no número e na data.",
       "evidencia": {
@@ -224590,7 +224590,7 @@
     },
     {
       "path": "estaduais/GO/leis-ordinarias/1958/lei-1855-1958-id96042.md",
-      "sha256_md": "36eaf80823efa5ba84545a70a7dd5a17a56b41e100ddcfff8ea489383136a264",
+      "sha256_md": "b1fcb94b16c25abe925833e9bf3123c1500594e5071c7d3a09273d041a83d6c2",
       "estado": "texto_por_ocr_sem_revisao",
       "motivo": "O texto do ato veio por OCR do arquivo digitalizado ligado à página da fonte, sem revisão: pode ter erro de reconhecimento, inclusive no número e na data.",
       "evidencia": {
@@ -227174,7 +227174,7 @@
     },
     {
       "path": "estaduais/GO/leis-ordinarias/1958/lei-1980-1958-id96151.md",
-      "sha256_md": "4db603b2fd7391f19002ea0a4f3cfe96b2f85e0a0d2288fe7375fb2b8e284a9b",
+      "sha256_md": "fe25240ead149aac89bf3a956f6ddf4414ec5fee510ab11b82aab0840737803b",
       "estado": "texto_por_ocr_sem_revisao",
       "motivo": "O texto do ato veio por OCR do arquivo digitalizado ligado à página da fonte, sem revisão: pode ter erro de reconhecimento, inclusive no número e na data.",
       "evidencia": {
@@ -233330,7 +233330,7 @@
     },
     {
       "path": "estaduais/GO/leis-ordinarias/1958/lei-2362-1958-id96423.md",
-      "sha256_md": "91536ca8967f853d5c03918e77151f20b681979eef133f9596371c7dcc7980ab",
+      "sha256_md": "8229a5456c088dd87224d296405b9bc955e35f5119a8158fec3b6c5368ba3584",
       "estado": "texto_por_ocr_sem_revisao",
       "motivo": "O texto do ato veio por OCR do arquivo digitalizado ligado à página da fonte, sem revisão: pode ter erro de reconhecimento, inclusive no número e na data.",
       "evidencia": {
@@ -234608,7 +234608,7 @@
     },
     {
       "path": "estaduais/GO/leis-ordinarias/1958/lei-2430-1958-id96476.md",
-      "sha256_md": "9c1ce2bb6fd9f1222ed09d72ed047a311781e0330e334d743c081b07cdb474d6",
+      "sha256_md": "993f14694f45a013ba5d22ac86b48abee18af1c60061e1388ac425b12dd18129",
       "estado": "texto_por_ocr_sem_revisao",
       "motivo": "O texto do ato veio por OCR do arquivo digitalizado ligado à página da fonte, sem revisão: pode ter erro de reconhecimento, inclusive no número e na data.",
       "evidencia": {
@@ -235098,7 +235098,7 @@
     },
     {
       "path": "estaduais/GO/leis-ordinarias/1958/lei-2455-1958-id96496.md",
-      "sha256_md": "1df3003cc42c10223577cb95d180d08308ef7f755321f32dafcb229263d1247a",
+      "sha256_md": "52dde5a0ab433762d08d4d36859d5dee3694daf2317608a903adb2e34fd7a741",
       "estado": "texto_por_ocr_sem_revisao",
       "motivo": "O texto do ato veio por OCR do arquivo digitalizado ligado à página da fonte, sem revisão: pode ter erro de reconhecimento, inclusive no número e na data.",
       "evidencia": {
@@ -273402,7 +273402,7 @@
     },
     {
       "path": "estaduais/GO/leis-ordinarias/1962/lei-4007-1962-id94048.md",
-      "sha256_md": "24a673e4bcd808abe0078188b713c5f980c21bb3aae58338166a2a4a05228830",
+      "sha256_md": "66404a84296ea2faf318d62f95258466246460114fcdb8a1462c598c4c397cd8",
       "estado": "texto_por_ocr_sem_revisao",
       "motivo": "O texto do ato veio por OCR do arquivo digitalizado ligado à página da fonte, sem revisão: pode ter erro de reconhecimento, inclusive no número e na data.",
       "evidencia": {
@@ -273630,7 +273630,7 @@
     },
     {
       "path": "estaduais/GO/leis-ordinarias/1962/lei-4017-1962-id94058.md",
-      "sha256_md": "ce88bd756a464ca9449370be14f743ee5fc09c3769e745e5bfc2aed668c28539",
+      "sha256_md": "fdbd14c6d6af4fc0e8c14aa2c9ea7d8fb7358f6dcb383040d31323b2b79ad381",
       "estado": "texto_por_ocr_sem_revisao",
       "motivo": "O texto do ato veio por OCR do arquivo digitalizado ligado à página da fonte, sem revisão: pode ter erro de reconhecimento, inclusive no número e na data.",
       "evidencia": {
@@ -274196,7 +274196,7 @@
     },
     {
       "path": "estaduais/GO/leis-ordinarias/1962/lei-4041-1962-id94082.md",
-      "sha256_md": "4eadf23a18804b837628e30748af5dbc2f7b7e3c0eddaeb7eb79ecc162973702",
+      "sha256_md": "f00f7dfb1029bf3ad80683790c171ba10eaec9d9f7844753126fa95657766101",
       "estado": "texto_por_ocr_sem_revisao",
       "motivo": "O texto do ato veio por OCR do arquivo digitalizado ligado à página da fonte, sem revisão: pode ter erro de reconhecimento, inclusive no número e na data.",
       "evidencia": {
@@ -274228,7 +274228,7 @@
     },
     {
       "path": "estaduais/GO/leis-ordinarias/1962/lei-4042-1962-id94083.md",
-      "sha256_md": "e816a6005bace83daa613b5940390e62cf8cee8076af7ca9c475630adc82ccd4",
+      "sha256_md": "a4570b6863a9d29b7e53794a4fb84b1e9c695931c3c68c6f705007ea6ca1dc9c",
       "estado": "texto_por_ocr_sem_revisao",
       "motivo": "O texto do ato veio por OCR do arquivo digitalizado ligado à página da fonte, sem revisão: pode ter erro de reconhecimento, inclusive no número e na data.",
       "evidencia": {
@@ -280428,7 +280428,7 @@
     },
     {
       "path": "estaduais/GO/leis-ordinarias/1962/lei-4300-1962-id94341.md",
-      "sha256_md": "1b9eb3b3f4b16f1fbdb1aac230c99be44bd64bf42523086456f54cf0fdaccfe6",
+      "sha256_md": "54e271dd26eb69c4064fefed2d501bddd96b84ae0542cb3049cf83100f5674a8",
       "estado": "texto_por_ocr_sem_revisao",
       "motivo": "O texto do ato veio por OCR do arquivo digitalizado ligado à página da fonte, sem revisão: pode ter erro de reconhecimento, inclusive no número e na data.",
       "evidencia": {
@@ -282934,7 +282934,7 @@
     },
     {
       "path": "estaduais/GO/leis-ordinarias/1963/lei-4418-1963-id93374.md",
-      "sha256_md": "a4499ba686edbf58ec41976d4336329209230f1de967876c5ae243327fc9ab87",
+      "sha256_md": "b3846cd92ff12b8351dad0322e0115e2ef7e801602a50dc7860e58b633ba2062",
       "estado": "texto_por_ocr_sem_revisao",
       "motivo": "O texto do ato veio por OCR do arquivo digitalizado ligado à página da fonte, sem revisão: pode ter erro de reconhecimento, inclusive no número e na data.",
       "evidencia": {
@@ -311692,7 +311692,7 @@
     },
     {
       "path": "estaduais/GO/leis-ordinarias/1965/lei-5754-1965-id92088.md",
-      "sha256_md": "6dd5dc27586e23709f14d27a717255baeaaa5b1fbb868b26a487f9e64be585b9",
+      "sha256_md": "5082b101569ea5f9a074a05b23eb1f9ac77797bb9f2f0ab7a8a1e79852f84f82",
       "estado": "texto_por_ocr_sem_revisao",
       "motivo": "O texto do ato veio por OCR do arquivo digitalizado ligado à página da fonte, sem revisão: pode ter erro de reconhecimento, inclusive no número e na data.",
       "evidencia": {
@@ -317750,7 +317750,7 @@
     },
     {
       "path": "estaduais/GO/leis-ordinarias/1965/lei-6011-1965-id92299.md",
-      "sha256_md": "afb4c103fa2f4a2f32b228bdb930998e30652eb39578553c6ffa9b5085e8b034",
+      "sha256_md": "cd7cf523fcf2cf119dc665b2a09f9cc71538a2b81d8d22a16772b2540f90cb99",
       "estado": "texto_por_ocr_sem_revisao",
       "motivo": "O texto do ato veio por OCR do arquivo digitalizado ligado à página da fonte, sem revisão: pode ter erro de reconhecimento, inclusive no número e na data.",
       "evidencia": {
@@ -324834,7 +324834,7 @@
     },
     {
       "path": "estaduais/GO/leis-ordinarias/1966/lei-6294-1966-id91831.md",
-      "sha256_md": "6103d492e76867fa97e3bc7283b66d13a0124c93ff46c994ca56c362f131e892",
+      "sha256_md": "e20b43c545d28c3bdf463465a7658859c455f43e45091dcaeca9d7d38b995163",
       "estado": "texto_por_ocr_sem_revisao",
       "motivo": "O texto do ato veio por OCR do arquivo digitalizado ligado à página da fonte, sem revisão: pode ter erro de reconhecimento, inclusive no número e na data.",
       "evidencia": {
@@ -326048,7 +326048,7 @@
     },
     {
       "path": "estaduais/GO/leis-ordinarias/1966/lei-6341-1966-id91879.md",
-      "sha256_md": "1671d60aa85eba207558a9045e9238c98647f85eec79995f78cc6e2e47702386",
+      "sha256_md": "acff2bd2e28d123d66c0f11a271f4839a5db67a4100cae69662676921dbc4725",
       "estado": "texto_por_ocr_sem_revisao",
       "motivo": "O texto do ato veio por OCR do arquivo digitalizado ligado à página da fonte, sem revisão: pode ter erro de reconhecimento, inclusive no número e na data.",
       "evidencia": {
@@ -326352,7 +326352,7 @@
     },
     {
       "path": "estaduais/GO/leis-ordinarias/1966/lei-6353-1966-id91891.md",
-      "sha256_md": "8a5ee2bdadbe3ead52d365d7aafa2ad2633d327a341d4ffbd2ea2966bfe8f572",
+      "sha256_md": "f652dd61e6a1844d921a6305451601758b63076af44f3c06ad96ebc53d5fcf3c",
       "estado": "texto_por_ocr_sem_revisao",
       "motivo": "O texto do ato veio por OCR do arquivo digitalizado ligado à página da fonte, sem revisão: pode ter erro de reconhecimento, inclusive no número e na data.",
       "evidencia": {
@@ -326428,7 +326428,7 @@
     },
     {
       "path": "estaduais/GO/leis-ordinarias/1966/lei-6356-1966-id91894.md",
-      "sha256_md": "e289f9363f7541eb6bd1bda1fcf46a8c514c5148da30990eae2d306845535016",
+      "sha256_md": "811e321ce2eb03286165a41dff92448bd4e5647290dc4f99e6b119d6c7ab1fee",
       "estado": "texto_por_ocr_sem_revisao",
       "motivo": "O texto do ato veio por OCR do arquivo digitalizado ligado à página da fonte, sem revisão: pode ter erro de reconhecimento, inclusive no número e na data.",
       "evidencia": {
@@ -327984,7 +327984,7 @@
     },
     {
       "path": "estaduais/GO/leis-ordinarias/1966/lei-6410-1966-id91937.md",
-      "sha256_md": "21d915662b28f66d3e8c490324f86364bedbd5cf2e83a061693da5017a90e50a",
+      "sha256_md": "b3c39becc2ce1e2dfbe1d334549be377320f2c6f3cdf1d67394f73d4fa88519a",
       "estado": "texto_por_ocr_sem_revisao",
       "motivo": "O texto do ato veio por OCR do arquivo digitalizado ligado à página da fonte, sem revisão: pode ter erro de reconhecimento, inclusive no número e na data.",
       "evidencia": {
@@ -329600,7 +329600,7 @@
     },
     {
       "path": "estaduais/GO/leis-ordinarias/1966/lei-6474-1966-id92005.md",
-      "sha256_md": "4ba6799171d22dd9f8e2be2468daaac4e7868f8fce4e27b1211459ed3f9bc421",
+      "sha256_md": "2a5b564635ae719db3c91f6c73fc42c9790c4226b55a1fa3ca96b740ff06b647",
       "estado": "texto_por_ocr_sem_revisao",
       "motivo": "O texto do ato veio por OCR do arquivo digitalizado ligado à página da fonte, sem revisão: pode ter erro de reconhecimento, inclusive no número e na data.",
       "evidencia": {
@@ -329782,7 +329782,7 @@
     },
     {
       "path": "estaduais/GO/leis-ordinarias/1966/lei-6480-1966-id92011.md",
-      "sha256_md": "985f090fadb730abbf888915bc22a776b35fa90f2003098d7b1750fb016d934b",
+      "sha256_md": "717c62ef3002a020bbf9c0477ef3a41f36518b2c0283813129aecf59d79523cc",
       "estado": "texto_por_ocr_sem_revisao",
       "motivo": "O texto do ato veio por OCR do arquivo digitalizado ligado à página da fonte, sem revisão: pode ter erro de reconhecimento, inclusive no número e na data.",
       "evidencia": {
@@ -330342,7 +330342,7 @@
     },
     {
       "path": "estaduais/GO/leis-ordinarias/1966/lei-6500-1966-id92031.md",
-      "sha256_md": "c8949387746bdd2a0ebff22e2ccba10eb3edc8125bddfc457173c4fbd64d2498",
+      "sha256_md": "4a0950231d44c43401baa551525828f3c6abe9793a49141630d4289c3373f645",
       "estado": "texto_por_ocr_sem_revisao",
       "motivo": "O texto do ato veio por OCR do arquivo digitalizado ligado à página da fonte, sem revisão: pode ter erro de reconhecimento, inclusive no número e na data.",
       "evidencia": {
@@ -330374,7 +330374,7 @@
     },
     {
       "path": "estaduais/GO/leis-ordinarias/1966/lei-6501-1966-id92032.md",
-      "sha256_md": "b46e6289353bea78d331443b3519877a6d13465897cb17fc75ea6d6faac5b2b5",
+      "sha256_md": "2966a30f3762a91479f2217f7a13ab1e2e1c98a1c83b9adcfb13dee8ee478607",
       "estado": "texto_por_ocr_sem_revisao",
       "motivo": "O texto do ato veio por OCR do arquivo digitalizado ligado à página da fonte, sem revisão: pode ter erro de reconhecimento, inclusive no número e na data.",
       "evidencia": {
@@ -331104,7 +331104,7 @@
     },
     {
       "path": "estaduais/GO/leis-ordinarias/1967/lei-6532-1967-id91555.md",
-      "sha256_md": "561b0a1411c7632064699df577531e3777f1593405747f472cf483681ff1400e",
+      "sha256_md": "cf059fd7c9f13c523d568db8829e9d719f80bb8912492dcf42656b6861f166db",
       "estado": "texto_por_ocr_sem_revisao",
       "motivo": "O texto do ato veio por OCR do arquivo digitalizado ligado à página da fonte, sem revisão: pode ter erro de reconhecimento, inclusive no número e na data.",
       "evidencia": {
@@ -331840,7 +331840,7 @@
     },
     {
       "path": "estaduais/GO/leis-ordinarias/1967/lei-6560-1967-id91577.md",
-      "sha256_md": "aa69c4b29c7e12fa81439bf2dfed19ae6374dce54a436c0d5ae48c6ecd38e44d",
+      "sha256_md": "3f88320683f808a82640bfaf3de687c685ab4a6774d1c14ce98b9ed511c640bb",
       "estado": "texto_por_ocr_sem_revisao",
       "motivo": "O texto do ato veio por OCR do arquivo digitalizado ligado à página da fonte, sem revisão: pode ter erro de reconhecimento, inclusive no número e na data.",
       "evidencia": {
@@ -333022,7 +333022,7 @@
     },
     {
       "path": "estaduais/GO/leis-ordinarias/1967/lei-6607-1967-id91609.md",
-      "sha256_md": "9b2cda021f93b48cbb84f68f9286227114d76209eff37d92cc11f189ba77a5c7",
+      "sha256_md": "f54bdf04b24a9e680d41aca336fc42083e3e37356a1aec22961e45b597359bf3",
       "estado": "texto_por_ocr_sem_revisao",
       "motivo": "O texto do ato veio por OCR do arquivo digitalizado ligado à página da fonte, sem revisão: pode ter erro de reconhecimento, inclusive no número e na data.",
       "evidencia": {
@@ -333054,7 +333054,7 @@
     },
     {
       "path": "estaduais/GO/leis-ordinarias/1967/lei-6608-1967-id91610.md",
-      "sha256_md": "bf7a47971a8327b3882b7cab65a9204631ff474e344d5ec84b9c9eef9999d365",
+      "sha256_md": "a8ee40996d60725da1fda2e460420d517cc6d6876832257de4d34976217ef848",
       "estado": "texto_por_ocr_sem_revisao",
       "motivo": "O texto do ato veio por OCR do arquivo digitalizado ligado à página da fonte, sem revisão: pode ter erro de reconhecimento, inclusive no número e na data.",
       "evidencia": {
@@ -333118,7 +333118,7 @@
     },
     {
       "path": "estaduais/GO/leis-ordinarias/1967/lei-6610-1967-id91612.md",
-      "sha256_md": "a56749404344ea7d255774848b248ecc96222d30cfbdc7bfc441c2674fda5ebe",
+      "sha256_md": "e8539fa61fdada662bb26a852d8d7a17091a8f13366a73add2330e1ad6345688",
       "estado": "texto_por_ocr_sem_revisao",
       "motivo": "O texto do ato veio por OCR do arquivo digitalizado ligado à página da fonte, sem revisão: pode ter erro de reconhecimento, inclusive no número e na data.",
       "evidencia": {
@@ -336802,7 +336802,7 @@
     },
     {
       "path": "estaduais/GO/leis-ordinarias/1967/lei-6750-1967-id91669.md",
-      "sha256_md": "5dbef3d1fa4707d8cbdda98140e0475d59d9e764980581e0f98e3ddef997b303",
+      "sha256_md": "8b604507b9482150781453b283492ebec0b324d23e855b63de0dd085e86c31e6",
       "estado": "texto_por_ocr_sem_revisao",
       "motivo": "O texto do ato veio por OCR do arquivo digitalizado ligado à página da fonte, sem revisão: pode ter erro de reconhecimento, inclusive no número e na data.",
       "evidencia": {
@@ -338116,7 +338116,7 @@
     },
     {
       "path": "estaduais/GO/leis-ordinarias/1967/lei-6797-1967-id91701.md",
-      "sha256_md": "f6204738d29ba8658d67f12caf8191fbd0542c782984fb19558939d0bdba85e6",
+      "sha256_md": "b5f139f87c563673e155617074355509bbab0b1042b72d9ac18152e79f1d157f",
       "estado": "texto_por_ocr_sem_revisao",
       "motivo": "O texto do ato veio por OCR do arquivo digitalizado ligado à página da fonte, sem revisão: pode ter erro de reconhecimento, inclusive no número e na data.",
       "evidencia": {
@@ -338256,7 +338256,7 @@
     },
     {
       "path": "estaduais/GO/leis-ordinarias/1967/lei-6803-1967-id91707.md",
-      "sha256_md": "e9d2823ce3fdad37b1485a9429d8a1b927c127aa5239b83f5d4434e97d36552a",
+      "sha256_md": "06cb40366e5edcd631f2a519e7416a262f2049b0629f0a1f60fe68c6a8802567",
       "estado": "texto_por_ocr_sem_revisao",
       "motivo": "O texto do ato veio por OCR do arquivo digitalizado ligado à página da fonte, sem revisão: pode ter erro de reconhecimento, inclusive no número e na data.",
       "evidencia": {
@@ -338440,7 +338440,7 @@
     },
     {
       "path": "estaduais/GO/leis-ordinarias/1967/lei-6810-1967-id91712.md",
-      "sha256_md": "ddda0a69278b34544909303b7fafe2d1a0e2c76242ca625ceb2acfa353e174ab",
+      "sha256_md": "966feebe36a0fc3482d6730f5028106e9997c6eb52cab4499384d3ef9f55467e",
       "estado": "texto_por_ocr_sem_revisao",
       "motivo": "O texto do ato veio por OCR do arquivo digitalizado ligado à página da fonte, sem revisão: pode ter erro de reconhecimento, inclusive no número e na data.",
       "evidencia": {
@@ -340114,7 +340114,7 @@
     },
     {
       "path": "estaduais/GO/leis-ordinarias/1968/lei-6884-1968-id91178.md",
-      "sha256_md": "ac5e3fee347731f6683e8683de38a41a2ccffdf71da645ec3ddf300f96717a38",
+      "sha256_md": "aeafff186dad54604349da1c42a8b6e9af167565e433b9cec88a45f60a5e9296",
       "estado": "texto_por_ocr_sem_revisao",
       "motivo": "O texto do ato veio por OCR do arquivo digitalizado ligado à página da fonte, sem revisão: pode ter erro de reconhecimento, inclusive no número e na data.",
       "evidencia": {
@@ -343654,7 +343654,7 @@
     },
     {
       "path": "estaduais/GO/leis-ordinarias/1968/lei-7040-1968-id91261.md",
-      "sha256_md": "185d393a5dc58f00cb8492b286fab6f91db2e37a9354ba6c8cc5f6fd951d7ce4",
+      "sha256_md": "288a08c4e5b56d0dea10f3bf3d58b4732ca0098f82fff9c77c6d501218b7d0b4",
       "estado": "texto_por_ocr_sem_revisao",
       "motivo": "O texto do ato veio por OCR do arquivo digitalizado ligado à página da fonte, sem revisão: pode ter erro de reconhecimento, inclusive no número e na data.",
       "evidencia": {
@@ -346106,7 +346106,7 @@
     },
     {
       "path": "estaduais/GO/leis-ordinarias/1968/lei-7129-1968-id91329.md",
-      "sha256_md": "e42b14e0cf42cec1fd70c2844763508fea392c7e8916e9230f72671b2f9bc5f7",
+      "sha256_md": "7f548a18909164f078e0da6855445d33f206965cd4bef3741a71cd2882568175",
       "estado": "texto_por_ocr_sem_revisao",
       "motivo": "O texto do ato veio por OCR do arquivo digitalizado ligado à página da fonte, sem revisão: pode ter erro de reconhecimento, inclusive no número e na data.",
       "evidencia": {
@@ -346516,7 +346516,7 @@
     },
     {
       "path": "estaduais/GO/leis-ordinarias/1968/lei-7144-1968-id91364.md",
-      "sha256_md": "13648c23acd1180ef076d011f219fba7a154cbf4bb3c122482fa38fc1ba81e8d",
+      "sha256_md": "4999f0c10c14b18007603b8def69476e38908d832f83e22375e47c260f1caa97",
       "estado": "texto_por_ocr_sem_revisao",
       "motivo": "O texto do ato veio por OCR do arquivo digitalizado ligado à página da fonte, sem revisão: pode ter erro de reconhecimento, inclusive no número e na data.",
       "evidencia": {
@@ -348916,7 +348916,7 @@
     },
     {
       "path": "estaduais/GO/leis-ordinarias/1968/lei-7236-1968-id91429.md",
-      "sha256_md": "22e6ad4e5d92d20bf147bd3cc63d57b81e3d336f0a50d0aeafac578b79ad8890",
+      "sha256_md": "c26bb31f39434c4c95211e8123c2b7a30350576f488b9709fa3de62f4811f2a2",
       "estado": "texto_por_ocr_sem_revisao",
       "motivo": "O texto do ato veio por OCR do arquivo digitalizado ligado à página da fonte, sem revisão: pode ter erro de reconhecimento, inclusive no número e na data.",
       "evidencia": {
@@ -349816,7 +349816,7 @@
     },
     {
       "path": "estaduais/GO/leis-ordinarias/1968/lei-7267-1968-id91469.md",
-      "sha256_md": "608b24ac14b5870d4465b4952c8b4d6085946ba8047bcf70fbf5f287845d8a9a",
+      "sha256_md": "49f96d560ffa0aa3d5858a129860d8aa42a71491b7d8c5070c8736df260432ff",
       "estado": "texto_por_ocr_sem_revisao",
       "motivo": "O texto do ato veio por OCR do arquivo digitalizado ligado à página da fonte, sem revisão: pode ter erro de reconhecimento, inclusive no número e na data.",
       "evidencia": {
@@ -349848,7 +349848,7 @@
     },
     {
       "path": "estaduais/GO/leis-ordinarias/1973/lei-7750-1973-id95573.md",
-      "sha256_md": "d45755bee21649e13b8fd3148add8c49fbef3667659fa08c2e4a0a1e2cae853b",
+      "sha256_md": "3de79b1dd6c0f61ee8fa38166c338f6a04c35dc2a5d7de54ce43b82b8ec4390a",
       "estado": "texto_por_ocr_sem_revisao",
       "motivo": "O texto do ato veio por OCR do arquivo digitalizado ligado à página da fonte, sem revisão: pode ter erro de reconhecimento, inclusive no número e na data.",
       "evidencia": {

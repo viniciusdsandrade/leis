@@ -147,9 +147,9 @@ c - Orientador MAG-403.4 - exige habilitação em curso de Licenciatura Plena em
 
 **Art. 16** - O Assistente Social Escolar é o especi alista em educação que tem a função de apoiar o processo educa cional escolar, em sua atividade específica de integração soci al, de participação grupal e ação comunitária.
 
-**§ 19** - A função do Assistente Social Escolar se entende no conjunto integrado do processo educacional, em apoio à atividade de orientação educacional e pedagógica.
+**§ 1º** - A função do Assistente Social Escolar se entende no conjunto integrado do processo educacional, em apoio à atividade de orientação educacional e pedagógica.
 
-**§ 29** - A ação do Assistente Social Escolar se de senvolverá em estreita cooperação com professores, especialistas, famílias e comunidade.
+**§ 2º** - A ação do Assistente Social Escolar se de senvolverá em estreita cooperação com professores, especialistas, famílias e comunidade.
 
 **Art. 17** - A categoria funcional-Assistente Social Escolar-compreende os cargos do Grupo Ocupacional Magisté - rio, codificados da seguinte forma: a - Assistente Social Escolar MAG-404.1 - exige graduação em Serviço Social, mais créditos integralizados nas disciplinas Psicologia da Aprendizagem, Estrutura e Funcionamento do Ensino de 19 e 28 Graus, Didática e Sociologia da Educação; 2 - exige b - Assistente Social Escolar M os requisitos do cargo iniciao da carreira e curso de especialização a nível de Pós-Gradu ação, na área específica, com carga horária mí nima, de acordo com a legislação vigente;
 
@@ -161,9 +161,9 @@ c - Assistente Social Escolar MAG-404.3 - exige os requisitos previstos na letra
 
 **Art. 18** - O Psicólogo Educacional é o especialis ta em educação que tem a função de apoiar o processo educacional escolar, em sua atividade específica de aconselhamento, de apoio e de aplicação de recursos psico-técnicos no processo de ensino-aprendizagem e nas atividades de orientação educacional e pedagógica.
 
-**§ 19** - A função do Psicólogo Educacional se desenvolve em apoio da orientação didático-pedagógica e educacio nal.
+**§ 1º** - A função do Psicólogo Educacional se desenvolve em apoio da orientação didático-pedagógica e educacio nal.
 
-**§ 29** - A função do Psicôlogo Educacional se desenvolverá em estreita cooperação com os professores, especialistas, família e comunidade. /Psicólogo Educa-
+**§ 2º** - A função do Psicôlogo Educacional se desenvolverá em estreita cooperação com os professores, especialistas, família e comunidade. /Psicólogo Educa-
 
 **Art. 19** - A categoria funciona cional-compreende os cargos do Grupo Ocipacippal Magistério, eg dificados da seguinte forma: a - Psicólogo Educacional MAG-405.1 - exige curso superior de Psicologia acrescido de estã- gio e créditos integralizados nas discipli nas: Psicologia da Aprendizagem, Estrututa e Funcionamento do Ensino de 19 e 29 Graus e Didática; b - Psicólogo Educacional MAG-405.2 - exige os requisitos do ítem "a", acrescidos de curso de especialização a nível de Pós-Graduação , na área específica, com carga horária mínima, de acordo com a legislação vigente;
 
@@ -175,9 +175,9 @@ c - Psicólogo Educacional MAG-405.3 - exige os re quisitos do ítem "a" e curso
 
 **Art. 20** - O Inspetor de Ensino é o especialista em Educação que tem a função de assegurar a integração e a unidade do sistema de ensino, zelando pela abservância das normas em vista da consecução de seus objetivos.
 
-**§ 19** - A Inspeção do Ensino abrange todos os ní veis (pré-escolar, educação especial, 19 e 29 Graus) do ensino nas redes estadual, municipal e particular.
+**§ 1º** - A Inspeção do Ensino abrange todos os ní veis (pré-escolar, educação especial, 19 e 29 Graus) do ensino nas redes estadual, municipal e particular.
 
-**§ 29** - O Inspetor do Ensino no exercício de sua função prestará seus serviços no sentido de orientar e ajudar as unidades de ensino.
+**§ 2º** - O Inspetor do Ensino no exercício de sua função prestará seus serviços no sentido de orientar e ajudar as unidades de ensino.
 
 **Art. 21** - A categoria funcional-Inspetor de Ensino-compreende os cargos do Grupo Ocupacional Magistério, codi ficados da seguinte forma: a - Inspetor MAG-406.1 - exige habilitação em curso de graduação específica; b - Inspetor MAG-406.2 - exige habilitação em curso de graudação específica e especializa ção a nível de Pós-Graduação, em curso com carga horária minima, de acordo com a legis lação vigente;
 
@@ -189,9 +189,9 @@ c - Inspetor MAG-106.3 - exige habilitação em curso de graduadão e Mestrado n
 
 **Art. 22** - O Planejador Educacional é o especialista em educação que presta o concurso de sua competência téc nica, metodológica e teórica na elaboração, na coordenação, no acompanhamento, na avaliação e controle de plano, programas projetos de natureza educacional.
 
-**§ 19** - O planejamento educacional se distingue, como especialização na área sócio-econômica da educação, do pla nejamento do ensino, como especialização na área didática-peda gógica.
+**§ 1º** - O planejamento educacional se distingue, como especialização na área sócio-econômica da educação, do pla nejamento do ensino, como especialização na área didática-peda gógica.
 
-**§ 29** - O Planejador Educacional será chamado a servir a nível do sistema estadual, tendo em vista a compatibi setorial lidade do planejamento educacional com a planifica‹ e global do desenvolvimento sócio-ecônomico do Es •jador Edu-
+**§ 2º** - O Planejador Educacional será chamado a servir a nível do sistema estadual, tendo em vista a compatibi setorial lidade do planejamento educacional com a planifica‹ e global do desenvolvimento sócio-ecônomico do Es •jador Edu-
 
 **Art. 23** - A categoria funcional Plane cacional, compreende os cargos do Grupo Ocupacional Magistério codificados no Simbolo MAG-407, da seguinte forma: a - Planejador Educacional MAG-407.1 - exige ha bilitação em curso superior, mais especiali zação na área específica, com carga horária mínima, de acordo com a legislação vigente; b - Planejador Educacional MAG-407.2 - exige os requisitos da alínea anterior e cursos de Pós-Graduação em Planejamento Educacional , com carga horária mínima, de acordo com a le gislação vigente;
 
@@ -255,11 +255,11 @@ II - pelo vencimento do cargo de que é titular efe tivo, acrescido da gratifica
 
 **Art. 32** - A substituição, em cargos ou funções do magistério, obedecerá às normas de caráter geral estabelecidas para os demais cargos públicos.
 
-**§ 19** - Nos casos de licença, afastamento por motivo de ordem legal ou retardamento de posse de servidor nomea- avitar prejuí do, permitir-se-á contrato de emergência, a fim d zo às atividades escolares.
+**§ 1º** - Nos casos de licença, afastamento por motivo de ordem legal ou retardamento de posse de servidor nomea- avitar prejuí do, permitir-se-á contrato de emergência, a fim d zo às atividades escolares.
 
-**§ 28** - A substituição em caráter de emergência , recairá preferencialmente, em professor ou especialista em Educação, já vinculado ao Sistema Estadual de Ensino, repeitando - se, em qualquer hipótese, a habilitação e qualificação do candi dato.
+**§ 2º** - A substituição em caráter de emergência , recairá preferencialmente, em professor ou especialista em Educação, já vinculado ao Sistema Estadual de Ensino, repeitando - se, em qualquer hipótese, a habilitação e qualificação do candi dato.
 
-**§ 30** - O contrato de emergência é de competência do Secretário da Educação e Cultura.
+**§ 3º** - O contrato de emergência é de competência do Secretário da Educação e Cultura.
 
 **Art. 33** - O servidor contratado em carater de emergência deverá entrar em exercício, no prazo improrrogável de oito (8) dias, contado da data de publicação do ato.
 
@@ -401,13 +401,13 @@ II - para participação em simpósios, congressos, outras promoções similares
 
 22. terior; desde que referentes à Educação e ao Magistério.
 
-**§ 19** - O afastamento somente poderá ser concedido me - diante prévia assinatura do Têrno de Compromisso, em que o candidato se dori gue a prestar serviços ao Sistema Oficial de Ensino, na área de qualificação obtida, e por prazo igual a duas vezes o período de afastamento, sob pena de restituir aos cofres publicos os vencimentos e vantagens durante o mesmo percebidos, calculados em seu valor atualizado.
+**§ 1º** - O afastamento somente poderá ser concedido me - diante prévia assinatura do Têrno de Compromisso, em que o candidato se dori gue a prestar serviços ao Sistema Oficial de Ensino, na área de qualificação obtida, e por prazo igual a duas vezes o período de afastamento, sob pena de restituir aos cofres publicos os vencimentos e vantagens durante o mesmo percebidos, calculados em seu valor atualizado.
 
-**§ 29** - O membro do magistério sujeito ao regime de
+**§ 2º** - O membro do magistério sujeito ao regime de
 
 (quarenta) horas, semanais, sempre que afastado para curso de qualificação pro fissional, na mesma localidade em que servir terá reduzida sua obrigação de trabalho para 20 (vinte) horas semanais.
 
-**§ 39** - Tratando-se de servidor ocupante de dois (2) car gos ou função do Magistério Oficial, a autorização para afastamento, no caso do Parágrafo anterior, abrangerá apenas um cargo, ressalvada a hipótese de indispensável dedicação exclusiva.
+**§ 3º** - Tratando-se de servidor ocupante de dois (2) car gos ou função do Magistério Oficial, a autorização para afastamento, no caso do Parágrafo anterior, abrangerá apenas um cargo, ressalvada a hipótese de indispensável dedicação exclusiva.
 
 **Art. 60** - O servidor aguardará no exercício de suas funções a publicação do ato autorizando o afastamento, cuja expedição compete:
 
@@ -415,9 +415,9 @@ I - ao Governador do Estado, quando se tratar de cur so fora do Estado ou no Ext
 
 II - 20 Secretário da Bátucação e cultura, quio do se tra - tar de curso realizado no Estado.
 
-**§ 19** - o ato autorizativo sera precedido de parecer do Secretário da Educação e Cultura quando da competência exclusiva do Governador e do Diretor Geral a que estiver subordinado o servidor, quanto da com petência do titular da Pasta.
+**§ 1º** - o ato autorizativo sera precedido de parecer do Secretário da Educação e Cultura quando da competência exclusiva do Governador e do Diretor Geral a que estiver subordinado o servidor, quanto da com petência do titular da Pasta.
 
-**§ 29** - O afastamento não autorizado configurará falta disciplinar, ficando o agente sujeito às sanções previstas neste ista- tuto.
+**§ 2º** - O afastamento não autorizado configurará falta disciplinar, ficando o agente sujeito às sanções previstas neste ista- tuto.
 
 **Art. 61** - Enquanto durar o afastamento, fica vedado ao servidor assumir qualquer função remmerada, seja pública ou particular, sob pena de restituição nos valores atualizados, dos vencimentos e vantagens per cebidos no período de afastamento de suas atividades no Magistério Oficial.
 
@@ -501,7 +501,7 @@ III - por invalidez, com proventos integrais, quan do sofrer acidente em serviç
 
 **§ 1°** - As Escolas de 1° e 2° Graus, que funcionem em turno único, serão dirigidas apenas por um (1) Administrador Es colar.
 
-**§ 28** - Em se tratando de Escola Rural Padrão "A", com apenas 01 (uma) sala de aula, não se aplicam os critérios esta belecidos no artigo, ficando o seu comando administrativo sob a responsabilidade do professor em atividade.
+**§ 2º** - Em se tratando de Escola Rural Padrão "A", com apenas 01 (uma) sala de aula, não se aplicam os critérios esta belecidos no artigo, ficando o seu comando administrativo sob a responsabilidade do professor em atividade.
 
 **§ 3º** - Os Complexos Educacionais constituirão padrão especial de escola.
 
@@ -637,9 +637,9 @@ c -120 aulas - no caso de Regime I-40 Parágrafo Unico - A apuração das faltas
 
 **Art. 100** - O docente em regência de classe obrigado ao cumprimento do número de horas/aula, segundo a grade curricular adotada na Unidade Escolar, exceto si e afastado por força de dispositivo legal.
 
-**§ 18** - A Unidade Escolar procederá, mensalmente , ao levantamento das faltas cometidas pelos Regentes de Classe e organizará o calendário das aulas complementares devidas, a título de reposição.
+**§ 1º** - A Unidade Escolar procederá, mensalmente , ao levantamento das faltas cometidas pelos Regentes de Classe e organizará o calendário das aulas complementares devidas, a título de reposição.
 
-**§ 28** - Enquanto o número de horas/aula do docente não estiver completo, não se dara a conclusão do ano letivo, na atividade, área de estudo ou disciplina em que se verificar a ocorrência.
+**§ 2º** - Enquanto o número de horas/aula do docente não estiver completo, não se dara a conclusão do ano letivo, na atividade, área de estudo ou disciplina em que se verificar a ocorrência.
 
 ### TÍTULO V Das Disposições Gerais e Transitóriais
 

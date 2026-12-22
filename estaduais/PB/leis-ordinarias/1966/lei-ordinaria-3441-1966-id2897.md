@@ -31,7 +31,7 @@ provimento efetivo, quando houver, ficam transformados em funções gratificadas
 
 lei passam a integrar, nas Autarquias, quadro suplementar e serão extintos quando vagarem.
 
-**§ 19** - Os titulares dos cargos transformados poderão ser nomeado em comissão; para os mesmos cargos, designados para inte - grar Grupos de Trabalho ou comissão, ou ainda, aproveitados em outros car
+**§ 1º** - Os titulares dos cargos transformados poderão ser nomeado em comissão; para os mesmos cargos, designados para inte - grar Grupos de Trabalho ou comissão, ou ainda, aproveitados em outros car
 
 PUBLICADO NO D. OFICIAL DESTA DATA Em 30, 10 / 1266 Sinara
 

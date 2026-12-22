@@ -49,11 +49,11 @@ II - Órgãos Setoriais - Assessorias de Programação e Orçamento (APO'S);
 
 III - Órgãos Regionais - Assessorias Fegionais de Progranação e Crgamento (ARPOIS) ;
 
-**§ 19** - As Assessorias de Programação e Crgamento estão hieràrquicamente su bordinadas aos Secretários de Estado ou aos dirigentes de órgãos ou entidades a cuja estrutura pertençan, respectivamente.
+**§ 1º** - As Assessorias de Programação e Crgamento estão hieràrquicamente su bordinadas aos Secretários de Estado ou aos dirigentes de órgãos ou entidades a cuja estrutura pertençan, respectivamente.
 
-**§ 29** - A orientação técnica, mediante normas e instruções das atividades' exercidas pelos órgãos setoriais e regionais do Sistema é da competência da Coor denação do Desenvolvimento do Estado (CODESE).
+**§ 2º** - A orientação técnica, mediante normas e instruções das atividades' exercidas pelos órgãos setoriais e regionais do Sistema é da competência da Coor denação do Desenvolvimento do Estado (CODESE).
 
-**§ 38** - Onde, por adequação de estrutura e método de trabalho, houver As-- sessôres de Programação e Organento, quer na administração direta, quer na regio nalizada, os respectivos assessôres integrem o Sistema disciplinado nesta Lei-De legada.
+**§ 3º** - Onde, por adequação de estrutura e método de trabalho, houver As-- sessôres de Programação e Organento, quer na administração direta, quer na regio nalizada, os respectivos assessôres integrem o Sistema disciplinado nesta Lei-De legada.
 
 **Art. 39** - 4 criação e implantação de órgãos regionais de planejamento se regem pelas normas de legislação específica sôbre adiminstração regionalizada sem prejuízo da ação normativa, coordenadora e de contrôle que conpete ao órgão central do Sistema.
 
@@ -67,11 +67,11 @@ II - Órgãos Setoriais - Assessorias de Programação e Orçamento (APO'S);
 
 III - Órgãos Regionais - Assessorias Fegionais de Progranação e Crganento (ARPOIS);
 
-**§ 18** - As Assessorias de Programação e Crgamento estão hieràrquicamente su bordinadas aos Secretários de Estado ou aos dirigentes de órgãos ou entidades a cuja estrutura pertençan, respectivamente.
+**§ 1º** - As Assessorias de Programação e Crgamento estão hieràrquicamente su bordinadas aos Secretários de Estado ou aos dirigentes de órgãos ou entidades a cuja estrutura pertençan, respectivamente.
 
-**§ 29** - A orientação técnica, mediante normas e instruções das atividades' exercidas pelos órgãos setoriais e regionais do Sistema é da competência da Coor denação do Desenvolvimento do Estado (CODESE).
+**§ 2º** - A orientação técnica, mediante normas e instruções das atividades' exercidas pelos órgãos setoriais e regionais do Sistema é da competência da Coor denação do Desenvolvimento do Estado (CODESE).
 
-**§ 38** - Onde, por adequação de estrutura e método de trabalho, houver As-- sessôres de Programação e Organento, quer na administração direta, quer na regio nalizada, os respectivos assessôres integrem o Sistema disciplinado nesta Lei-De legada
+**§ 3º** - Onde, por adequação de estrutura e método de trabalho, houver As-- sessôres de Programação e Organento, quer na administração direta, quer na regio nalizada, os respectivos assessôres integrem o Sistema disciplinado nesta Lei-De legada
 
 **Art. 39** - 4 criação e implantação de órgãos regionais de planejamento se regem pelas rormas de legislação específica sôbre adiminstração regionalizada sem prejuízo da ação normativa, coordenadora e de contrôle que compete ao órgão central do Sistema.
 
@@ -225,7 +225,7 @@ VI - Divisão de Geologia (DG).
 
 § 1e - A ordenação de Desenvolvimento do Estado (CODESE) será dirigida por un Coordenador Geral, nomeado pelo Governador do Estado, com títulos e prer rogativas de Secretário de Estado para o Planejamento.
 
-**§ 20** - O assessoramento jurídico à Coordenação do Desenvolvimento do Es-
+**§ 2º** - O assessoramento jurídico à Coordenação do Desenvolvimento do Es-
 
 #### CAPÍTULO III ESTRUTURA BÁSICA DA COORDENAÇÃO DO DESENVOLVIMENTO DO ESTADO (CODESE)
 
@@ -243,7 +243,7 @@ VI - Divisão de Geologia (DG).
 
 § 1e - A ordenação de Desenvolvimento do Estado (CODESE) será dirigida por un Coordenador Geral, nomeado pelo Governador do Estado, com títulos e prer rogativas de Secretário de Estado para o Planejamento.
 
-**§ 20** - O assessoramento jurídico à Coordenação do Desenvolvimento do Es-
+**§ 2º** - O assessoramento jurídico à Coordenação do Desenvolvimento do Es-
 
 #### CAPÍTULO III ESTRUTURA BÁSICA DA COORDENAÇÃO DO DESENVOLVIMENTO DO ESTADO (CODESE)
 
@@ -261,7 +261,7 @@ VI - Divisão de Geologia (DG).
 
 § 1e - A ordenação de Desenvolvimento do Estado (CODESE) será dirigida por un Coordenador Geral, nomeado pelo Governador do Estado, com títulos e prer rogativas de Secretário de Estado para o Planejamento.
 
-**§ 20** - O assessoramento jurídico à Coordenação do Desenvolvimento do Es-
+**§ 2º** - O assessoramento jurídico à Coordenação do Desenvolvimento do Es-
 
 - 3- tado (CODESE) será prestado pelo Departamento Jurídico do Estado, nos têrnos de legislação específica.
 

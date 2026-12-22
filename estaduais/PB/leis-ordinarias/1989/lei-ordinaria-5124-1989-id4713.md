@@ -81,15 +81,15 @@ c) os imóveis cujo valor venal não ultrapas se a 100 (cem) vezes o salário m�
 
 imóvel ao tempo do lançamento da Contribuição de Melhoria, trans mitindo-se a responsabilidade aos adquirentes ou sucessores a qualquer título.
 
-**§ 19** - No caso de enfiteuse responde pela
+**§ 1º** - No caso de enfiteuse responde pela
 
 Contribuição de Melhoria o enfiteuta.
 
-**§ 29** - Quando houver condomínio, quer de
+**§ 2º** - Quando houver condomínio, quer de
 
 simples terreno, quer de terreno e edificação, a contribuição será lançada em nome de todos os condôminos, que serão responsáveis na proporção de sua quota.
 
-**§ 38** - Tratando-se de loteamento, cada lote
+**§ 3º** - Tratando-se de loteamento, cada lote
 
 constituirá unidade autônoma sujeita à Contribuição de Melhoria.
 

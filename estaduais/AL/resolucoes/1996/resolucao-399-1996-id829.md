@@ -39,11 +39,11 @@ IV - valor integral correspondente a gratificação natalina, vencida e não per
 
 **§ 3º** - A adesão instituída por esta Resolução é franqueada aos servidores em gozo de licença alternativa ou sem vencimentos, ou em disponibilidade remunerada.
 
-**§ 49** - 0 funcionário que aderir ao programa de incentivo de exoneração voluntária, nos primeiros 30 (trinta) dias, contados da data da publicação desta Resolução, fará jus a um adicional calculado sobre o valor total da indenização, nos seguintes percentuais: - 20% (vinte por cento) para os que aderirem até o 15º (dé cimo quinto) dias; - 10% (dez por cento) para as adesões que vierem a se dar do 162 (décimo sexto) ao 25º (vigéssimo quinto) dias; - 5% (cinco por cento) para aqueles que entrarem do 26º (vi géssimo sexto) ao 302 (trigéssimo) dias.
+**§ 4º** - 0 funcionário que aderir ao programa de incentivo de exoneração voluntária, nos primeiros 30 (trinta) dias, contados da data da publicação desta Resolução, fará jus a um adicional calculado sobre o valor total da indenização, nos seguintes percentuais: - 20% (vinte por cento) para os que aderirem até o 15º (dé cimo quinto) dias; - 10% (dez por cento) para as adesões que vierem a se dar do 162 (décimo sexto) ao 25º (vigéssimo quinto) dias; - 5% (cinco por cento) para aqueles que entrarem do 26º (vi géssimo sexto) ao 302 (trigéssimo) dias.
 
 **§ 5º** - O pagamento das verbas mencionadas no art. 2º e o adi cional referido no III, se for o caso, será feito integral e concomi tantemente com a expedição do ato de exoneração do servidor.
 
-**§ 69** - Não poderá participar do programa de incentivo a exo neração voluntária o funcionário:
+**§ 6º** - Não poderá participar do programa de incentivo a exo neração voluntária o funcionário:
 
 I - que estiver cumprindo estágio probatório;
 

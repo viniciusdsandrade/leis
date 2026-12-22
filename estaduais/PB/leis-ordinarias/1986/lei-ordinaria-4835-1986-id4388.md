@@ -41,11 +41,11 @@ Pı!
 
 **Art. 4º** - A pensão complementar será paga dire tamente ao cônjuge sobrevivente, ou na falta deste aos filhos menores ou responsável legal, inclusive a parcela pertencente aos fi - lhos menores, caso em que o chefe da família atua como responsável.
 
-**§ 19** - A parcela pertencente ao cônjuge tem ca ráter de permanência, somente se extinguindo na eventualidade de ca samento civil, renúncia ou decisão judicial transitada em julgado.
+**§ 1º** - A parcela pertencente ao cônjuge tem ca ráter de permanência, somente se extinguindo na eventualidade de ca samento civil, renúncia ou decisão judicial transitada em julgado.
 
-**§ 29** - A parcela pertencente aos filhos divi - dir-se-á em quotas, se dois ou mais forem os beneficiários, rever - tendo em favor dos quotistas remanescentes as quotas dos que vierem a perder essa condição.
+**§ 2º** - A parcela pertencente aos filhos divi - dir-se-á em quotas, se dois ou mais forem os beneficiários, rever - tendo em favor dos quotistas remanescentes as quotas dos que vierem a perder essa condição.
 
-**§ 39** - Perderá a condição de quotista o dependente que:
+**§ 3º** - Perderá a condição de quotista o dependente que:
 
 I - atingir a maioridade civil, salvo se porta dor de moléstia que o impossibilite de tra balhar;
 

@@ -29,9 +29,9 @@ O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e
 
 lei passam a integrar quadro suplementar e serão extintos quando vagaren,
 
-**§ 12** - Os titulares dos cargos transformados poderão ser nomeados, em comisgão, para os mesmos cargos, designados para integrar grupos de trabalho ou comissões, ou, ainda, aproveitados em outros cargos, sem prejuizo de vencimentos e vantagens.
+**§ 1º** - Os titulares dos cargos transformados poderão ser nomeados, em comisgão, para os mesmos cargos, designados para integrar grupos de trabalho ou comissões, ou, ainda, aproveitados em outros cargos, sem prejuizo de vencimentos e vantagens.
 
-**§ 22** - Quando não aproveitados na forma do parágrafo anterior, os funcionários atingidos por êste artigo poderão ser postos em disponibilidade.
+**§ 2º** - Quando não aproveitados na forma do parágrafo anterior, os funcionários atingidos por êste artigo poderão ser postos em disponibilidade.
 
 79 .. 99-571
 

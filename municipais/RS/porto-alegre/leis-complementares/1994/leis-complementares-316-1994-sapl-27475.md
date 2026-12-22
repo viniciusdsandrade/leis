@@ -12,7 +12,7 @@ versao_texto: "texto integral anexado no SAPL municipal; Processo 3681436814/199
 fonte: "https://legislacao.portoalegre.rs.gov.br/norma/27475"
 fonte_texto: "https://legislacao.portoalegre.rs.gov.br/media/sapl/public/normajuridica/sirel/LC%20316.pdf"
 sha256_fonte: "7efaa1da1d8731a228681bfb185377c95b8fa429a8da3ef1455d9e153c8c4e69"
-sha256_texto: "107c6f705d96fa529f0d27987cef9b688c0ae7a88d5c506fa9329d4a33665d26"
+sha256_texto: "beac55fb3361e72d6165fc9f7b2c6621858bd685a7af68cc83b1fb1f5c210a6f"
 baixado_em: "2026-12-22"
 ---
 
@@ -128,7 +128,7 @@ a 22.500,00m de área máxima, delimitado por vias dos tipos RV 111. 3 e RV.II1.
 
 **§ 2º** - Consideram-se comunitários, para os efeitos desta Lei, os equipamentos públicos, de lazer, cultura, educação, saúde e segurança, os dois últimos de caráter local.
 
-**§ 32** - Para efeito do cálculo da população, será considerada a densidade bruta prevista na Unidade Terri torial de Planejamento onde se insere o imóvel.
+**§ 3º** - Para efeito do cálculo da população, será considerada a densidade bruta prevista na Unidade Terri torial de Planejamento onde se insere o imóvel.
 
 **§ 4º** - Da área de destinação pública poderão ser descontadas para efeito da aplicação do artigo 170:
 
@@ -142,15 +142,15 @@ L ..J
 
 -,
 
-**§ 52** - Nas áreas destinadas a praças e escolas, em decorrência de loteamento, o Município poderá implantar outros equipamentos comunitários com função complementar aos primeiros, em atendimento as carências constatadas em função do detalhamento das Unidades Territoriais de Planejamento, a critério do Sistema Municipal de Planejamento e Coordenação do Desenvolvimento Urbano e ouvida a comunidade.
+**§ 5º** - Nas áreas destinadas a praças e escolas, em decorrência de loteamento, o Município poderá implantar outros equipamentos comunitários com função complementar aos primeiros, em atendimento as carências constatadas em função do detalhamento das Unidades Territoriais de Planejamento, a critério do Sistema Municipal de Planejamento e Coordenação do Desenvolvimento Urbano e ouvida a comunidade.
 
-**§ 62** - O Municipio poderá autorizar a implantação de equipamentos comunitários de saúde e segurança local, por solicitação da comunidade e a critério do SMPCDU.
+**§ 6º** - O Municipio poderá autorizar a implantação de equipamentos comunitários de saúde e segurança local, por solicitação da comunidade e a critério do SMPCDU.
 
-**§ 72** - Os padrões para equipamentos comunitários proporcionais a densidade prevista para a Unidade Terri torial de Planejamento, serão objeto de regulamentação pelo SMPCDU.
+**§ 7º** - Os padrões para equipamentos comunitários proporcionais a densidade prevista para a Unidade Terri torial de Planejamento, serão objeto de regulamentação pelo SMPCDU.
 
 **Art. 186** - A porcentagem de áreas de destinação pública, referidas no artigo 185, excetuadas aquelas referentes aos equipamentos urbanos previstos na alínea ~ do § 42, as quais serão dimensionadas de acordo com as necessidades do loteamento, não poderão em qualquer hipótese, ser inferiores a 35% (trinta e cinco por cento), nem superiores a 50% (cinqüenta por cento), salvo o acréscimo no limite máximo, por proposta do loteador, aceita pelo Sistema Municipal de Planejamento e Coordenação do Desenvolvimento Urbano.
 
-**§ 12** - No loteamento de parcela resul tante de desmembramento, aprovado a partir de 30 de julho de 1979, a reserva de área de destinação pública far-se-á na forma prevista, no "caput" deste artigo, mediante cômputo da destinação de área já ocorrida quando do desmembramento.
+**§ 1º** - No loteamento de parcela resul tante de desmembramento, aprovado a partir de 30 de julho de 1979, a reserva de área de destinação pública far-se-á na forma prevista, no "caput" deste artigo, mediante cômputo da destinação de área já ocorrida quando do desmembramento.
 
 **§ 22** - Na hipótese do somatório das áreas de destinação pública, as quais tenham sido dimensionadas com base nos padrões urbanisticos, não atingir o percentual de 35% (trinta e cinco por cento) a complementação de área, até este limite mínimo, far-se-á na forma de terrenos urbanizados, os quais serão descritos e caracterizados no projeto e memorial discritivo do loteamento, como lotes destinados à implantação da rede viária do Municipio ou equipamentos comunitários, na forma do artigo 188 e seu § 12, a critério do SMPCDU. I § 32 - Nos loteamentos executados com a interve- I niência do Poder Público e das entidades referidas no artigo I I
 

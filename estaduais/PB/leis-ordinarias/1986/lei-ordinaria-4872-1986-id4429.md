@@ -115,13 +115,13 @@ d) - quaisquer outros assuntos de educação que se incluam no âmbito de sua co
 
 **Art. 5º** - Depende de homologação do Secretário da Educação as deliberações do Conselho de conteúdo normativo, res salvadas as pertinentes à sua economia interna.
 
-**§ 19** - A homologação no todo ou em parte será feita no prazo de dez (10) dias, contado a partir da data do conhe cimento oficial.
+**§ 1º** - A homologação no todo ou em parte será feita no prazo de dez (10) dias, contado a partir da data do conhe cimento oficial.
 
-**§ 29** - Decorrido o prazo a que se refere o pa rágrafo anterior, sem comunicação ao Conselho do veto do Secretá rio da Educação, considerar-se-ão homologadas as deliberações.
+**§ 2º** - Decorrido o prazo a que se refere o pa rágrafo anterior, sem comunicação ao Conselho do veto do Secretá rio da Educação, considerar-se-ão homologadas as deliberações.
 
-**§ 39** - Na hipótese do veto, o Conselho tem dez (10) dias para se manifestar, podendo rejeita-lo por maioria de dois terços (2/3) dos seus membros, prevalecendo na hipótese, resolução.
+**§ 3º** - Na hipótese do veto, o Conselho tem dez (10) dias para se manifestar, podendo rejeita-lo por maioria de dois terços (2/3) dos seus membros, prevalecendo na hipótese, resolução.
 
-**§ 49** - Esgotado o prazo, o silêncio do Conse lho importara em acolhimento do veto.
+**§ 4º** - Esgotado o prazo, o silêncio do Conse lho importara em acolhimento do veto.
 
 **Art. 6º** - Para os fins do disposto no artigo 59 e seus parágrafos, não serão contados os dias compreendidos nos períodos de recesso do Conselho, bem como aqueles em que o proces so estiver em diligência.
 

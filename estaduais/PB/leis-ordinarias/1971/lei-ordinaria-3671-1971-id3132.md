@@ -71,9 +71,9 @@ II - Nome e enderêço do contribuinte, número de sua inscrição no Cadastro G
 
 **Art. 5º** - Os Diretores de Recebedorias e Coletores, após o deferimento do pedido de parcelamento ou pagamento da divi da ajuizada, deverão remeter no prazo de 72 (setenta e duas) ho - ras, expediente à Procuradoria da Fazenda para que esta requeira, conforme o caso, o sobrestamento ou a desistência da ação.
 
-**§ 18** - Ocorrendo o sobrestamento da ação e havendo bens oferecidos a penhora, esta permanecerá como garantia do débi to até o pagamento final.
+**§ 1º** - Ocorrendo o sobrestamento da ação e havendo bens oferecidos a penhora, esta permanecerá como garantia do débi to até o pagamento final.
 
-**§ 20** - Mediante requerimento do contribuinte pode -
+**§ 2º** - Mediante requerimento do contribuinte pode -
 
 - 4 - rá, a critério do Secretário das Finanças, após ouvida a Procura doria da Fazenda, ser autorizada a substituição dos bens penhora dos por outra garantia real ou pessoal.
 
@@ -81,7 +81,7 @@ II - Nome e enderêço do contribuinte, número de sua inscrição no Cadastro G
 
 **§ 1º** - O interessado requererá à repartição arreca dadora do seu domicílio a aplicação do disposto neste artigo, no prazo estabelecido no art. 3º desta Lei, anexando ao pedido uma via ou cópia autenticada da Guia de Recolhimento demonstrando a existência de saldo credor a ser utilizado.
 
-**§ 22** - O requerimento será incorporado ao processo fiscal e despachado pelo chefe da repartição arrecadadora local.
+**§ 2º** - O requerimento será incorporado ao processo fiscal e despachado pelo chefe da repartição arrecadadora local.
 
 **Art. 7º** - O atraso por mais de 30 (trinta) dias no pagamento de qualquer parcela ou no recolhimento normal do Impôs to sôbre Circulação de Mercadorias incidente sôbre as operações que o contribuinte realizar durante o transcurso do parcelamen - to, desde que a falta tenha sido apurada em processo fiscal, acarretará o cancelamento automático dos benefícios e o vencimento antecipado de todo o débito com restabelecimento da multa no seu valor integral e da correção monetária sôbre o impôsto remanescente além de ser o contribuinte declarado devedor remisso.
 

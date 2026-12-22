@@ -21,13 +21,13 @@ O Governador do Estado da Paraíba, Faço saber que, nos termos do art. 54, inci
 
 Art. 1e - O artigo 12 da Lei n° 3.496, de 21 de outu bre de 1967, passa a vigorar con a seguinte redação: Artigo 18 - Fica o Poder Executivo autorizado a garan tir solidariamente as obrigações a serem contraídas pela sociedade de economia mista SANEAMENTO DA CAPITAL S/A (SANECAP), por força do contrato de abertura de crédito a ser firmado con o BANCO DO NORDESTE DO BRASIL S/A (BNB), para execução do projeto de ampliação dos sorviços de abastecimentos dágua da Cidade de João Pessoa, Capital do Estado.
 
-**§ 19** - O empréstimo de que trata éste artigo compreende a parcela de Ner$ 2 179 200,00 (dois milhões cento e setenta e nova ni1 • duzentos eruzeiros novos), correspondente a US$ 681 000,00 (seiscentos e oiten ta e um mil dólares norte-americanos), oriundo de recursos próprios do BIB, • a parcela de US$ 2 225 000,00 (dois milhões duzentos e vinto e cinco mil dólares norte-americanos), oriunda do reempréstimo, pelo BIB, de rocursos que obte ve junto ao BANCO INTERAMERICANO DE DESENVOLVIMENTO (BID).
+**§ 1º** - O empréstimo de que trata éste artigo compreende a parcela de Ner$ 2 179 200,00 (dois milhões cento e setenta e nova ni1 • duzentos eruzeiros novos), correspondente a US$ 681 000,00 (seiscentos e oiten ta e um mil dólares norte-americanos), oriundo de recursos próprios do BIB, • a parcela de US$ 2 225 000,00 (dois milhões duzentos e vinto e cinco mil dólares norte-americanos), oriunda do reempréstimo, pelo BIB, de rocursos que obte ve junto ao BANCO INTERAMERICANO DE DESENVOLVIMENTO (BID).
 
 PUBL'CADD NO D. DESTA DAT . 1968šŘ 91\_11 Em. Aimorela
 
 - 2-
 
-**§ 28** - O prazo de amortização da dívida, juros, comis sãos, serviços e demais encargos serão negociados polo SANECAP com o BNB.
+**§ 2º** - O prazo de amortização da dívida, juros, comis sãos, serviços e demais encargos serão negociados polo SANECAP com o BNB.
 
 **Art. 2º** - Durante a fase de desembolso da parte do empréstimo en moeda nacional e sempre que ocorrer elevação da taxa de câmbio do dólar norto-americano, o montante do crédito não desembolsado po derá sor reajustado de modo que, en sua exprossão em moeda nacional, soja mantida a equivaléncia do valor denominado en dólar, considerada a nova taxa estabelecida.
 

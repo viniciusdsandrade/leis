@@ -99,13 +99,13 @@ IV - um representante da Federação dos Municípios do Estado da Paraíba; e
 
 V - um representante das instituições públicas de . . enSInO supenor.
 
-**§ 10** As entidades e organizações referidas nos incisos II e III do caput serão eleitas por meio de processo aberto a todas as entidades e organizações cuja finalidade seja relacionada com as políticas de segurança pública, confonne convocação pública e critérios objetivos previamente definidos pelo CONESDS.
+**§ 1º** As entidades e organizações referidas nos incisos II e III do caput serão eleitas por meio de processo aberto a todas as entidades e organizações cuja finalidade seja relacionada com as políticas de segurança pública, confonne convocação pública e critérios objetivos previamente definidos pelo CONESDS.
 
-**§ 20** As entidades e organizações eleitas indicarão seus representantes, que serão designados pelo Governador do Estado.
+**§ 2º** As entidades e organizações eleitas indicarão seus representantes, que serão designados pelo Governador do Estado.
 
 **Art. 5º** Cada conselheiro titular terá o seu suplente, que o substituirá nas suas ausências ou impedimentos.
 
-**§ 10** O conselheiro titular decidirá por voto e terá direito ao uso da palavra.
+**§ 1º** O conselheiro titular decidirá por voto e terá direito ao uso da palavra.
 
 **§ 2** o O conselheiro suplente, com direito a voz, poderá participar das reuniões do colegiado, mas o direito de ~r será por ele exercido somente, quando da ausência do titular. [v'l.
 

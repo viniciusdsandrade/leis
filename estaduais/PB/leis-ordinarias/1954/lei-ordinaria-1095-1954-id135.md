@@ -33,7 +33,7 @@ c) Secção de Orientação Educacional.
 
 **Art.3º** - A Divisão de Pesquisas e Orientação Educacional será provida por professores portadores de diploma de aperfeiçoamento em Medidas e Orientação Educacionais, conferido pe 10 I.N.E.P. ou outra instituição técnico-pedagógica, reconhecida pelo Estado.
 
-**§ 10** - O cargo de Diretor da Divisão de Medidas e Orientação Educacional será isolado e de provimento efetivo,
+**§ 1º** - O cargo de Diretor da Divisão de Medidas e Orientação Educacional será isolado e de provimento efetivo,
 
 Publicado no DIÁRIO OFICIAL desta data. GABINETE CIVIL DO GOVERNADOR, 3.12.1954 SECRETARIO DO GOVERNO
 

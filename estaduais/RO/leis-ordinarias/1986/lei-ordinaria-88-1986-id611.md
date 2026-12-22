@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 88, de 07 de janeiro de 1986
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 LEI N9 81 DE 07 DE JANEIRO DE 1986
 
 Dispõe sobre a criação do Sistema Estadual do Meio Am
@@ -49,19 +51,19 @@ X - a coordenação de atividades da admjl nistração publica relacionadas com 
 
 **Art. 39** Para efeito desta Lei conside ra-se :
 
-**§ 19** - Meio Ambiente, tudo que envolve e condiciona o homem, constituindo o seu mundo, e da suporte para a sua estabilidade física, suas condições psico-socias e propicia sua promoção cultural, econômica e social.
+**§ 1º** - Meio Ambiente, tudo que envolve e condiciona o homem, constituindo o seu mundo, e da suporte para a sua estabilidade física, suas condições psico-socias e propicia sua promoção cultural, econômica e social.
 
-**§ 29** - Recursos naturais, os componentes da litosfera, hidrosfera, atmosfera e biosfera, passíveis de se rem explorados como insumos para diferentes setores da economia.
+**§ 2º** - Recursos naturais, os componentes da litosfera, hidrosfera, atmosfera e biosfera, passíveis de se rem explorados como insumos para diferentes setores da economia.
 
-**§ 39** - Recursos ambientais, os recursos naturais e os demais componentes dos ecossistemas necessários ã manutenção do equilíbrio ecológico, â proteção do patrimônio cul
+**§ 3º** - Recursos ambientais, os recursos naturais e os demais componentes dos ecossistemas necessários ã manutenção do equilíbrio ecológico, â proteção do patrimônio cul
 
 .3
 
 tural, histórico, arqueológico, pré-histõrico e turístico, e ã qualidade de mio ambiente associada a qualidade de vida.
 
-**§ 49** - Degradação ambiental, a alteração adversa das características fisionômicas e ecodinâmicas do meio ambiente.
+**§ 4º** - Degradação ambiental, a alteração adversa das características fisionômicas e ecodinâmicas do meio ambiente.
 
-**§ 59** - Poluição, toda e qualquer altera ção dos padrões de qualidade e da disponibilidade dos recursos ambientais e naturais, resultantes de atividade que:
+**§ 5º** - Poluição, toda e qualquer altera ção dos padrões de qualidade e da disponibilidade dos recursos ambientais e naturais, resultantes de atividade que:
 
 I - prejudiquem a saúde, a segurança e o bem-estar das populações ou que possam vir a comprometer, direta e indiretamente, seus valores culturais;
 
@@ -71,7 +73,7 @@ III - afetem, desfavoravelmente, a biota;
 
 VI - comprometam as condições estéticas e sanitárias do meio ambiente; V - alterem desfavoravelmente o patrimô nio cultural, histérico, arqueológico e pré-historico; VI - lancem matérias ou energia em desacor do com os padrões ambientais estabelecidos.
 
-**§ 69** Poluídor, é toda pessoa física ou jurídica de direito público ou privado, responsável, direta e indi retamente, por atividade que possa ser enquadrada nos parágrafos 49 e 59 deste Artigo.
+**§ 6º** Poluídor, é toda pessoa física ou jurídica de direito público ou privado, responsável, direta e indi retamente, por atividade que possa ser enquadrada nos parágrafos 49 e 59 deste Artigo.
 
 **Art. 4** 9 - 0 Sistema Estadual de Meio Am biente é composto de:
 

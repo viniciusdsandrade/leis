@@ -205,11 +205,11 @@ V - estar quites com o serviço mili. tar.
 
 Segurança Pública, em caráter experimental e transitório, para a formação técnico-profissional.
 
-**§ 12** - a admissão de que trata este artigo far-se-á com retribuição equivalente a do vencimento e de mais vantagens do cargo vago a que se candidatar o concursado.
+**§ 1º** - a admissão de que trata este artigo far-se-á com retribuição equivalente a do vencimento e de mais vantagens do cargo vago a que se candidatar o concursado.
 
-**§ 22** - Sendo funcionário ou servidor, o candidato matriculado ficará afastado do seu cargo ou função-ati. vidade, até o término do concurso junto à Escola de Polícia Civil, sem prejuízo do vencimento ou salários e demais vantagens , cóntando-se-lhe o tempo de serviço para todos os efeitos legais.
+**§ 2º** - Sendo funcionário ou servidor, o candidato matriculado ficará afastado do seu cargo ou função-ati. vidade, até o término do concurso junto à Escola de Polícia Civil, sem prejuízo do vencimento ou salários e demais vantagens , cóntando-se-lhe o tempo de serviço para todos os efeitos legais.
 
-**§ 32** - É facultado ao funcionário ou servidor, afastado nos termos do parágrafo anterior, optar pela retribuição prevista no § l2.
+**§ 3º** - É facultado ao funcionário ou servidor, afastado nos termos do parágrafo anterior, optar pela retribuição prevista no § l2.
 
 Art. 11-0 candidato terá sua matrí. cuia cancelada e será dispensado no curso de formação, nas hipote ses em que:
 
@@ -263,7 +263,7 @@ endendo, na primeira investidura, o compromisso policial, a assina tura do respe
 
 § 2e - Para o funcionário em férias ou em licença, exceto no caso de licença para tratar de interesses particulares, o prazo para a posse será contado a partir da data em que ele voltar ao serviço.
 
-**§ 32** - Se a posse não se der dentro do prazo inicial e da prorrogação ou da revalidação, desde que con cedido, será a nomeação tornada sem efeito.
+**§ 3º** - Se a posse não se der dentro do prazo inicial e da prorrogação ou da revalidação, desde que con cedido, será a nomeação tornada sem efeito.
 
 #### CAPÍTULO IV DO EXERCÍCIO k.
 

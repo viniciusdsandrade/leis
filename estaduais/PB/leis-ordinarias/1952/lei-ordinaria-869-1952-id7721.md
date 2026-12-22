@@ -29,9 +29,9 @@ Osías Nacre Gores (Publicada no "Diário Oficial" de 3.1.53). "" 1" 1 1 1 1 19 
 
 **Art. 2º** - Poderá o Covêrno do Estado, vedados os no- nopólios, arrendar ou ceder o exploração dos bens pertencentes ao pa - trimônio estadual, existentes na Estância Hidro-Mineral de Brejo das Freiras, à pessoa ou pessoas físicas reconhecidamente idôneas, a Insti tuições Socinis ou Entidades Autárquicas de fins assistenciais, de âmbito federal, estaduel ou municipal, celebrando contrato, convênio ou acôrdo.
 
-**§ 18** - O arrendanento ou sessão de exploração com - preenderá a utilização das fontes termais de Brejo das Freiras, cuja concessão está outorgada no datado.
+**§ 1º** - O arrendanento ou sessão de exploração com - preenderá a utilização das fontes termais de Brejo das Freiras, cuja concessão está outorgada no datado.
 
-**§ 28** - 1 Instituição Social ou Entidade Autárquica , arrendatária ou cessionária da exploração dos bens a que alude Este ar tigo, obrigar-se-á a manter um serviço de hospedaria para o público, au jos pregos constarão de tabela prèvinmente aprovada pelo Govêrno do Eg tido.
+**§ 2º** - 1 Instituição Social ou Entidade Autárquica , arrendatária ou cessionária da exploração dos bens a que alude Este ar tigo, obrigar-se-á a manter um serviço de hospedaria para o público, au jos pregos constarão de tabela prèvinmente aprovada pelo Govêrno do Eg tido.
 
 Art. 3e - O prezo de arrendamento ou cessão de explo reção não excederá de dez (10) anos, renovável por mais dez (10), se assim convier eo interesse publico.
 

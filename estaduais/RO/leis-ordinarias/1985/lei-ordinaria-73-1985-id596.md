@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 73, de 03 de dezembro de 1985
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 LEI N? 73 DE 03 DE DEZEMBRO DE 1.98 5
 
 Altera disposições do Cõd\_i go de Organização e Divisão Ju diciãrias do Estado.
@@ -53,9 +55,9 @@ c) como Juizes Corregedores junto a Corre gedoria de Justiça,
 
 § 3? - Os Juizes de Direito, não titulares de Varas, serão designados para qualquer Comarca, pelo Presidente do Tribunal, após indicação feita pelo Corregedor Geral, observado o interesse do serviço.
 
-**§ 49** - Ocorrendo vacância do cargo de Juiz Titular de Vara, se não houver pedido de remoção, na forma estabele cida em lei, o Tribunal de Justiça farã designação, em caráter defi\_ nitivo,de ocupante de cargo de Juiz de Direito não titular de Va ra, para a vaga de titular existente.
+**§ 4º** - Ocorrendo vacância do cargo de Juiz Titular de Vara, se não houver pedido de remoção, na forma estabele cida em lei, o Tribunal de Justiça farã designação, em caráter defi\_ nitivo,de ocupante de cargo de Juiz de Direito não titular de Va ra, para a vaga de titular existente.
 
-**§ 59** - Para a designação prevista no para grafo anterior, serã respeitada a ordem de antigüidade dos Juizes no cargo e, na hipótese de empate, a ordem de classificação no con curso.
+**§ 5º** - Para a designação prevista no para grafo anterior, serã respeitada a ordem de antigüidade dos Juizes no cargo e, na hipótese de empate, a ordem de classificação no con curso.
 
 **§ 6°** - Se o Juiz, ao ser consultado, não aceitar a designação, prosseguira no exercicio das funções defini das nesta Lei, sem prejuízo da designação para a vaga subsequente.
 
@@ -67,7 +69,7 @@ r~ "\
 
 que trata esta Lei terão as mesmas garantias e prerrogativas dos Juizes de Direito titulares, sujeitos a idêntica disciplina judicia ria".
 
-**Art. 39** - 0 art. 157 do Código de Organiza ção e Divisão Judiciarias passa a ter a seguinte redação:
+**Art. 3º** - 0 art. 157 do Código de Organiza ção e Divisão Judiciarias passa a ter a seguinte redação:
 
 "Art. 157 - Nas quatro primeiras Comarcas de que trata este Capítulo, Ariquemes, Caçoai, Guaj arã-Mirim e Pi\_ menta Bueno, a prestação jurisdicional serã efetuada por Juizes de Direito de:
 

@@ -33,7 +33,7 @@ IV - Objetivo - é a expressão qualitativa das mudanças que deverão ocorrer c
 
 V - Metas - são produtos quantificados a serem obtidos com a execução das ações contidas no Plano. obje
 
-**§ 20** - Os programas, subprogramas,
+**§ 2º** - Os programas, subprogramas,
 
 Offclat 1º3415 do dia 22/12/95 Diário Publicado no SUPLEMEHTO 80 0ETO 0 SS A0 LEEE 180 ARIVOD O B303055 002081010e1 810100001 0 00075010 estes serido a Iarioso ao ass 00 0000800 882330110 8000002501 Bor on Tonto e note Bras aos orton or narra? 001001010 80 POTO 10RRE A M00 phone ole
 
@@ -43,16 +43,16 @@ tivos e metas a que se refere este artigo, estão especificados no bojo desta Le
 
 **Art. 3º** - O Plano Plurianual será ajusta do anualmente, conforme determina a Emenda Constitucional nº 01, de 24 de agosto de 1990, no que se refere especificamente ao QUA DRO II, no qual estão contidas as metas por município, visando adequá-lo às circunstâncias emergentes no contexto sócio-econômi co e financeiro.
 
-**Art. 49** - O Plano Plurianual é compatível com o Orçamento Geral do Estado - 1996, a nível de programas subprogramas, como também em fiel observância ao que preceitua a 1ª Aproximação do Zoneamento Sócio-Econômico-Ecológico de Rondô nia e com a Lei de Diretrizes Orçamentárias de cada exercício.
+**Art. 4º** - O Plano Plurianual é compatível com o Orçamento Geral do Estado - 1996, a nível de programas subprogramas, como também em fiel observância ao que preceitua a 1ª Aproximação do Zoneamento Sócio-Econômico-Ecológico de Rondô nia e com a Lei de Diretrizes Orçamentárias de cada exercício.
 
-**Art. 50** - Para o cumprimento do disposto nesta Lei, o Governo Estadual, adotará as seguintes linhas de ação:
+**Art. 5º** - Para o cumprimento do disposto nesta Lei, o Governo Estadual, adotará as seguintes linhas de ação:
 
 a) redução da participação relativa dos gastos com pessoal e outros custeios na despesa pública estadual;
 
 b) modernização e racionalização da Admi nistração Pública Estadual.
 
-**Art. 60** - O Poder Executivo poderá aumen tar ou diminuir as metas estabelecidas neste Plano, a fim de com patibilizar as despesas com as receitas.
+**Art. 6º** - O Poder Executivo poderá aumen tar ou diminuir as metas estabelecidas neste Plano, a fim de com patibilizar as despesas com as receitas.
 
-**Art. 70** - Esta Lei entra em vigor, em 19 de janeiro de 1996.
+**Art. 7º** - Esta Lei entra em vigor, em 19 de janeiro de 1996.
 
-**Art. 89** - Revogam-se as disposições em contrario. Palácio do Governo do Estado de Rondônia, em 22 de dezembro de 1996, 1080 da República. VALDIR PAUPE DE MATOS Governador
+**Art. 8º** - Revogam-se as disposições em contrario. Palácio do Governo do Estado de Rondônia, em 22 de dezembro de 1996, 1080 da República. VALDIR PAUPE DE MATOS Governador

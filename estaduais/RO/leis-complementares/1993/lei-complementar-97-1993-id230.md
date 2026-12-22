@@ -39,7 +39,7 @@ O GOVERNADOR DO ESTADO DE RONDÔNIA, faço saber que a Assembléia Legislativa d
 
 e fiscalização, o controle e execução da política de trânsito no âmbito da competência do Estado, nos limites das atribuições definidas pelo Código Nacional de Trânsito. Esta
 
-**Art. 59** - Compete ao Departamento dual de Trânsito-DETRAN/RO:
+**Art. 5º** - Compete ao Departamento dual de Trânsito-DETRAN/RO:
 
 I - planejar, organizar, executar e con trolar as atividades relacionadas com o trânsito no âmbito de sua competência, cumprindo e fazendo cumprir a legislação espe cífica e aplicando as sanções nela previstas;
 
@@ -119,7 +119,7 @@ XXVIII - celebrar convênios ou acordos de coo peração com órgãos público o
 
 XXIX - outras atribuições que lhe sejam con feridas. CAPITULO II DA RECEITA
 
-**Art. 60** - Constituem receitas do Departa mento Estadual de Trânsito de Rondônia - DETRAN/RO: orçamentárias específi
+**Art. 6º** - Constituem receitas do Departa mento Estadual de Trânsito de Rondônia - DETRAN/RO: orçamentárias específi
 
 I - as dotações cas;
 

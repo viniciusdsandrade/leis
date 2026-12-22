@@ -53,9 +53,9 @@ I - Companhia Editora do Piauí (COMEPI);
 
 II - Instituições culturais que, em virtude de convênio, se vincula rem a Secretaria da Cultura.
 
-**§ 19** - O Secretârio poderá constituir grupos-tarefa, regulando lhes - os encargos especiais e a duração.
+**§ 1º** - O Secretârio poderá constituir grupos-tarefa, regulando lhes - os encargos especiais e a duração.
 
-**§ 29** - O assessoramento jurídico à Secretaria da Cultura será prestado pela Procuradoria Geral do Estado.
+**§ 2º** - O assessoramento jurídico à Secretaria da Cultura será prestado pela Procuradoria Geral do Estado.
 
 CAPITULO III ESTRUTURA DOS ÓRGÃOS
 
@@ -115,9 +115,9 @@ III - Divisão de Publicações e Documentação;
 
 IV - Divisão de Turismo.
 
-**§ 19** - Compreendem-se na Divisão de Atividades Artísticas o Teatro "4 de Setembro" e outros teatros, que se vincularem à Secretaria, em virtude de convênios.
+**§ 1º** - Compreendem-se na Divisão de Atividades Artísticas o Teatro "4 de Setembro" e outros teatros, que se vincularem à Secretaria, em virtude de convênios.
 
-**§ 29** - Na Divisão de Atividades Literárias e Cientifícas se in cluem as instituições literárias e científicas, que se vincularem Secretaria, em virtude de convênios.
+**§ 2º** - Na Divisão de Atividades Literárias e Cientifícas se in cluem as instituições literárias e científicas, que se vincularem Secretaria, em virtude de convênios.
 
 ##### Seção IV DO DEPARTAMENTO DO PATRIMÔNIO NATURAL E CULTURAL
 
@@ -153,9 +153,9 @@ III - Divisão de Publicações e Documentação;
 
 IV - Divisão de Turismo.
 
-**§ 19** - Compreendem-se na Divisão de Atividades Artisticas o Teatro "4 de Setembro" e outros teatros, que se vincularem à Secretaria, em virtude de convênios. in
+**§ 1º** - Compreendem-se na Divisão de Atividades Artisticas o Teatro "4 de Setembro" e outros teatros, que se vincularem à Secretaria, em virtude de convênios. in
 
-**§ 29** - Na Divisão de Atividades Literárias e Cientificas se cluem as instituições literárias e científicas, que se vincularem Secretaria, em virtude de convênios.
+**§ 2º** - Na Divisão de Atividades Literárias e Cientificas se cluem as instituições literárias e científicas, que se vincularem Secretaria, em virtude de convênios.
 
 ##### Seção IV DO DEPARTAMENTO DO PATRIMÕNIO NATURAL E CULTURAL
 

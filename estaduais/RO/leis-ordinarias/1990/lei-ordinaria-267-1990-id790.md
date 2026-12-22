@@ -37,8 +37,8 @@ d) manter a Secretaria de Estado do Trabalho . e Promoção Social permanentemen
 
 Oficial 1: 207 de dia 10/04/90 Diario Pubilcado no
 
-**Art. 49** - O Poder Executivo, no prazo de 120 (cento e vinte) dias baixará decreto regulamentando a presente Lei.
+**Art. 4º** - O Poder Executivo, no prazo de 120 (cento e vinte) dias baixará decreto regulamentando a presente Lei.
 
-**Art. 50** - Esta Lei entra em vigor na data de sua publicação.
+**Art. 5º** - Esta Lei entra em vigor na data de sua publicação.
 
-**Art. 60** - Revogam-se as disposições em con trário. ASSEMBLEIA LEGISLATIVA, 02 de abril de 1990. Deputado Oswaldo Piana Presidente
+**Art. 6º** - Revogam-se as disposições em con trário. ASSEMBLEIA LEGISLATIVA, 02 de abril de 1990. Deputado Oswaldo Piana Presidente

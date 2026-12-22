@@ -23,7 +23,7 @@ O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e
 
 **Art. 1º** - Esta lei estabelece normas e princípios para ordenar, metodizar, disciplinar e fiscalizar a Administração Financei ra do Estado da paraiba, em todos os seus aspectos.
 
-**§ 10** - São consideradas normas complementares a esta Lei:
+**§ 1º** - São consideradas normas complementares a esta Lei:
 
 a) os Regulamentos do Poder Executivo;
 
@@ -33,13 +33,13 @@ c) as Resoluções e Decisões do Tribunal de Contas, quan do a eles se atribua,
 
 d) as Circulares e outras Normas expedidas pela Contadoria Geral do Estado e pelos Órgãos do Contrôle In terno.
 
-**§ 20** - As normas complementares de que trata o parágra fo anterior abrangerão tão sòmente cada Título desta lei.
+**§ 2º** - As normas complementares de que trata o parágra fo anterior abrangerão tão sòmente cada Título desta lei.
 
 [n 20: 02 Penso fede Rep. em 11.02.72
 
 2-
 
-**§ 39** - Quando da alteração ou revogação de qualquer dispositivo constante desta lei ou de suas normas complementares , será feita a republicação integral do Título modificado.
+**§ 3º** - Quando da alteração ou revogação de qualquer dispositivo constante desta lei ou de suas normas complementares , será feita a republicação integral do Título modificado.
 
 **Art. 2º** - Na execução desta lei objetivar-ge-ão, sempre, a padronização e a uniformidade dos critérios administrati vos, técnicos e jurídicos pertinentes à Administração Financeira do Estado.
 
@@ -115,7 +115,7 @@ VII - a dívida ativa, constituída dos valores de tributos, rendas ou multas de
 
 - 5 - e receitas relativas a todos os Podêres, órgãos e fundos, tanto da administração direta quanto da indireta, excluídas apenas as entidades que não recebam subvenções ou transfêrências à conta do Orga mento.
 
-**§ 12** - A inclusão, no Orçamento anual, da despesa e receita dos órgãos da administração indireta será feita em dotações globais e não lhes prejudicará a autonomia na gestão dos seus recursos, nos têrmos da legislação específica.
+**§ 1º** - A inclusão, no Orçamento anual, da despesa e receita dos órgãos da administração indireta será feita em dotações globais e não lhes prejudicará a autonomia na gestão dos seus recursos, nos têrmos da legislação específica.
 
 **§ 22** - A previsão da receita abrangerá tôdas as rendas e suprimentos de fundos, inclusive o produto de operações de crédito• e 38 - Nenhum projeto, programa, obra ou despesa, cuja execução se prolongue além de um exercício financeiro, podera ter verba consignada no Orgamento anual, nem ser iniciado ou con - tratado sem prévia inclusão no Orçamento Plurianual de Investimentos, ou sem lei anterior que o autorize e fixe o montante das verbas que anualmente constarão do Orçamento, durante todo o prazo de sua execução.
 
@@ -159,7 +159,7 @@ IV- Especificação dos programas especiais de trabalho custeados por dotações
 
 **§ 1º** - Não serão objeto de deliberação, pelo Poder Legislativo, emendas de que decorra aumento da despesa global ou de cada órgão, projeto ou programa, ou as que visem a modifi - car o seu montante, natureza ou objetivo.
 
-**§ 22** - Ressalvado o disposto no parágrafo anteri or, os projetos de lei referidos neste artigo sòmente sofrerão emendas nas comissões permanentes, cujo pronunciamento será defini tivo, salvo se um têrço dos membros da Assembléia Legislativa pedir ao seu Presidente a votação em plendrio, sem discussão, de
+**§ 2º** - Ressalvado o disposto no parágrafo anteri or, os projetos de lei referidos neste artigo sòmente sofrerão emendas nas comissões permanentes, cujo pronunciamento será defini tivo, salvo se um têrço dos membros da Assembléia Legislativa pedir ao seu Presidente a votação em plendrio, sem discussão, de
 
 emenda aprovada ou rejeitada nas comissões.
 
@@ -203,7 +203,7 @@ II - a determinação dos objetivos a serem atingidos em sua execução..
 
 **Art. 27** - A lei do Orçamento conterá a discriminação da Receita e Despesa de forma a evidenciar a política econômi co-financeira e o programa de trabalho do Govêrno, obedecidos os princípios de unidade, universalidade, anualidade e exclusividade.
 
-**§ 10** - Integrarão e acompanharão a lei do Orçamento os quadros, anexos, sumários e outros elementos determinados pe la legislação federal aplicável.
+**§ 1º** - Integrarão e acompanharão a lei do Orçamento os quadros, anexos, sumários e outros elementos determinados pe la legislação federal aplicável.
 
 **§ 2º** - A lei do Orçamento poderá conter autoriza - ção ao Poder Executivo para:
 
@@ -215,7 +215,7 @@ c) aplicar o saldo ou cobrir o ¡deficit", conforme o caso.
 
 § 3ª - O produto estimado de perações de crédito e de alienação de bens imóveis sômente se incluirá na Receita quan do as operações forem especificamente autorizadas pelo Poder Legis dativo em forma que possibilite ao Poder Executivo realizá-las no exercício.
 
-**§ 49** - A autorização legislativa a que se refere o parágrafo anterior, no tocante a operações de crédito, poderá cons tar da própria lei do Orçamento.
+**§ 4º** - A autorização legislativa a que se refere o parágrafo anterior, no tocante a operações de crédito, poderá cons tar da própria lei do Orçamento.
 
 **Art. 28** - A lei do Orçamento obedecerá aos requisi tos estabelecidos no artigo 12 desta lei.
 
@@ -227,11 +227,11 @@ c) aplicar o saldo ou cobrir o ¡deficit", conforme o caso.
 
 **Art. 30** - Tôdas as receitas e despesas constarão da lei de Orçamento pelos seus totais, vedadas quaisquer deduções.
 
-**§ 10** - Tôdas as receitas e despesas serão indi cadas em moeda nacional.
+**§ 1º** - Tôdas as receitas e despesas serão indi cadas em moeda nacional.
 
-**§ 28** - As cotas de receitas, que as entidadas publicas e as pessoas juridicas devam transfeçir a outras, in - cluir-ge-ão como despesa no Orçamento das entidades que as for negam, e, como receita, no das pessoas jurídicas que as devam
+**§ 2º** - As cotas de receitas, que as entidadas publicas e as pessoas juridicas devam transfeçir a outras, in - cluir-ge-ão como despesa no Orçamento das entidades que as for negam, e, como receita, no das pessoas jurídicas que as devam
 
-**§ 38** - Para cumprimento do disposto no parágra fo anterior, o cálculo das cotas terá por base os dados apura - dos no Balanço do exercício anterior àquela em que se elaborar a proposta orçamentária do órgão obrigado à transferência.
+**§ 3º** - Para cumprimento do disposto no parágra fo anterior, o cálculo das cotas terá por base os dados apura - dos no Balanço do exercício anterior àquela em que se elaborar a proposta orçamentária do órgão obrigado à transferência.
 
 **Art. 31** - A discriminação da Receita e da Despesa será identificada por uma codificação decimal, fixada em regulamento, em que se conjugarão, distintamente, os algarismos da codificação local e os algarismos da codificação padronizada federal
 
@@ -289,13 +289,13 @@ II - promover amparo ao menor, ao adolescente, ou adulto desajustado ou enfêrmo
 
 III - promover a defesa da saúde coletiva ou a assistência médico-social ou educacional.
 
-**§ 12** - O Estado poderá auxiliar as entidades enumeradas neste artigo na construção de prédios, na aquisição de equipamentosou instalações, mediante plano de aplicação apresentado pela instituição e aprovado pelo órgão competente do Poder Executivo•
+**§ 1º** - O Estado poderá auxiliar as entidades enumeradas neste artigo na construção de prédios, na aquisição de equipamentosou instalações, mediante plano de aplicação apresentado pela instituição e aprovado pelo órgão competente do Poder Executivo•
 
-**§ 22** - O estabelecimento ou instituição beneficiada peb Estado prestará contas, ao órgão estadual competente, de correta aplicação dada ao auxílio ou à subrenção recebida, não podendo receber outro benefício antes do cumprimento dessa obrigação.
+**§ 2º** - O estabelecimento ou instituição beneficiada peb Estado prestará contas, ao órgão estadual competente, de correta aplicação dada ao auxílio ou à subrenção recebida, não podendo receber outro benefício antes do cumprimento dessa obrigação.
 
-**§ 38** - As subvenções e suxílios ordinários con- cédidos anualmente não poderão ultrapassar, para cada instituição de 100 (cem) salários-mínimos regionais, salvo quando decorrerem de lei especial.
+**§ 3º** - As subvenções e suxílios ordinários con- cédidos anualmente não poderão ultrapassar, para cada instituição de 100 (cem) salários-mínimos regionais, salvo quando decorrerem de lei especial.
 
-**§ 42** - Não será permitido conceder subvenções ou auxílios a culto religioso.
+**§ 4º** - Não será permitido conceder subvenções ou auxílios a culto religioso.
 
 **Art. 43** - A concessão de subvenções sociais vi- sara à prestação de serviços essenciais de assistência social,mé dica e educacional, quando a suplementação dos recursos de ori - gem privada, aplicada a ésses objetivos, revelar-se mais econômi cas.
 
@@ -357,7 +357,7 @@ IV - disciplinar os pedidos de liberação de re - cursos por parte das unidades
 
 V - permitir o contrôle financeiro da execuçao orçamentaria,
 
-**§ 18** - O cronograma de desembôlso poderá ser elaborado em duas etapas, cada uma abrangendo um semestre.
+**§ 1º** - O cronograma de desembôlso poderá ser elaborado em duas etapas, cada uma abrangendo um semestre.
 
 § 2ª - Sendo o cronograma de desembôlso elabora do em duas etapas, deverá a etapa referente ao 22 semestre estar aprovada até o dia 20 de junho.
 
@@ -391,7 +391,7 @@ V - permitir o contrôle financeiro da execuçao orçamentaria,
 
 § 1l- É admitida a delegação de competência para a arrecadação da receita pública, mediante ato do Secretário das Finanças, em casos pepeciais.
 
-**§ 22** - O mesmo ato regulará, se fôr o caso, as condições especiais, inclusive quanto aos prazos, para o recolhi mento da arrecadação realizada na forma do parágrafo anterior, ob servado o disposto no ítem II do artigo 63.
+**§ 2º** - O mesmo ato regulará, se fôr o caso, as condições especiais, inclusive quanto aos prazos, para o recolhi mento da arrecadação realizada na forma do parágrafo anterior, ob servado o disposto no ítem II do artigo 63.
 
 **Art. 59** - Os agentes da arrecadação darão, aos contribuintes ou devedores, comproventes, autenticados e firma - dos na forma regulamentar, dos valores recebidos, sendo vedada a expedição de cópias ou segundas vias dos recibos.
 
@@ -399,11 +399,11 @@ V - permitir o contrôle financeiro da execuçao orçamentaria,
 
 **Art. 61** - Serão classificados pa/receita orça - mentária, sob as rubricas próprias constantes da lei anual, tô - das as receitas arrecadadas, inclusive as provenientes de operações de crédito ainda que não previstas no Orçamento.
 
-**§ 12** - Incluem-se nas disposições dêste artigo os recolhimentos, ocorridos em exercícios posteriores ao de origem, de saldos de adiantamento e de valores pagos a mais ou inde vidos, atendidos à conta de créditos próprios.
+**§ 1º** - Incluem-se nas disposições dêste artigo os recolhimentos, ocorridos em exercícios posteriores ao de origem, de saldos de adiantamento e de valores pagos a mais ou inde vidos, atendidos à conta de créditos próprios.
 
 **§ 2º** - Excetuam-se das disposiçoes dêste artigo os recursos obtidos de operações de créditos realizados por ante cipação de receitas
 
-**§ 39** - As operações de crédito só poderão ser efetuadas mediante autorização expressa em lei orçamentária ou especial
+**§ 3º** - As operações de crédito só poderão ser efetuadas mediante autorização expressa em lei orçamentária ou especial
 
 **Art. 62** - Os servidores encarregados do proces so de arrecadação da receita do Estado são responsáveis pela pra tica dos atos necessários à sua efetivação.
 
@@ -427,7 +427,7 @@ II - pelos chefes das repartições arrecadadoras, ao órgão central de tesoura
 
 - 20 -
 
-**§ 18** - Os responsáveis que não efetuarem os reco lhimentos no prazo fixado nos artigos 63 e 64 consideram-se emal cance, devendo a reposição ser feita dentro de 24 (vinte e qua - tro) horas, sem prejuízo:
+**§ 1º** - Os responsáveis que não efetuarem os reco lhimentos no prazo fixado nos artigos 63 e 64 consideram-se emal cance, devendo a reposição ser feita dentro de 24 (vinte e qua - tro) horas, sem prejuízo:
 
 a) da multa de 10% (dez por cento) sóbre o total retido;
 
@@ -477,19 +477,19 @@ e) - a declaração de ter sido o valor deduzido do saldo da dotação, firmada 
 
 **Art. 72** - É vedada a realização de despesa sem prévio em por penho.
 
-**§ 19** - Será feito estimativa o empenho da despêsa cujo montante não se possa determinar. - A despêsa que, por determinação legal, se tenha
+**§ 1º** - Será feito estimativa o empenho da despêsa cujo montante não se possa determinar. - A despêsa que, por determinação legal, se tenha
 
-**§ 29** de realizar em vários exercicios, só será empenhada, em cada ano pelos quantitativos correspondentes ao exercício do compromisso.
+**§ 2º** de realizar em vários exercicios, só será empenhada, em cada ano pelos quantitativos correspondentes ao exercício do compromisso.
 
-**§ 30** - Além de outras hipóteses previstas em legisla - ção própria, é dispensada a emissão da nota de enpenho no caso das despesas de pessoal correspondentes a vencimentos remunerações salá rios e outras vantagens fixadas em leis gerais ou especial.
+**§ 3º** - Além de outras hipóteses previstas em legisla - ção própria, é dispensada a emissão da nota de enpenho no caso das despesas de pessoal correspondentes a vencimentos remunerações salá rios e outras vantagens fixadas em leis gerais ou especial.
 
 **§ 4º** - Nos casos dos encargos da Dívida Pública Fundada é pormitida a emissão a posterior das notas de empenho.
 
 **Art. 73** - lão deverá ser utilizada, dentro de cada dota - ção e trimestre, importância superior à quarta parte da soma anual para a mesma fixa. - Não se compreendemessa proibição os saldos não
 
-**§ 19** utilizados das cotas dos simestres anteriores.
+**§ 1º** utilizados das cotas dos simestres anteriores.
 
-**§ 22** - Se, em face de razões relevantes a dotação não puder ser aplicada uniformemente no curso do exercício, as autorida des mencionadas nos itens I a VIII do artigo 68 poderão autorizar distribuição trimestral diversa, observada a programação financeira do desembôlso.
+**§ 2º** - Se, em face de razões relevantes a dotação não puder ser aplicada uniformemente no curso do exercício, as autorida des mencionadas nos itens I a VIII do artigo 68 poderão autorizar distribuição trimestral diversa, observada a programação financeira do desembôlso.
 
 **Art. 74** - As dotações atribuidas às diversas unidades orçamentárias poderão quando expressamente determinado na lei do Orça mento ser movimentadas por órgãos centrais de administração geral.
 
@@ -513,7 +513,7 @@ II - a importância exata a pagar;
 
 III - a quem se deve pagar a importância para extin - guir a obrigação.
 
-**§ 19** - 1 liquidação terá por base.
+**§ 1º** - 1 liquidação terá por base.
 
 a) - o contrato, ajuste ou acôrdo, se houver;
 
@@ -525,7 +525,7 @@ d) - o atestado de recebimento do material de presta ção do serviço, ou da ex
 
 e) - a prova de quitação pelo credor das obrigações fiscais incidentes sôbre o objeto da liquidação.
 
-**§ 22** - los casos de realização de obras ou aquisição e instalação de equipamentos especiais será indispensável declaração as sinada por profissional habilitando do Estado em que ateste sua execu ção as condições técnicas de realização e a concordância com plantas, projetos, orçamentos e especificações respectivas.
+**§ 2º** - los casos de realização de obras ou aquisição e instalação de equipamentos especiais será indispensável declaração as sinada por profissional habilitando do Estado em que ateste sua execu ção as condições técnicas de realização e a concordância com plantas, projetos, orçamentos e especificações respectivas.
 
 **Art. 78** - A liquidação da despesa será feita pelos serviços de contabilidades.
 
@@ -551,11 +551,11 @@ títulos da divida pública à vista de ordens de pagamento.
 
 **§ 1º** - As despesas pagáveis fora do Estado, por forne cimento de material e serviços, podem ser satisfeitas nediante order de pagamento ou renessa de cambiais, por intermedio do Banco do Ista do da Paraiba S/A ou de outros estabelecinentos indicados pelo Secre tário das Finanças.
 
-**§ 20** - Na hipótese de serem encontrados erros na sero. sião do exane de docunentos de despesa, a ordem de pagamento não exa rada devendo os servidores incumbidos do preparo levar o fato ao nhecimento de seus superiores imediatos,
+**§ 2º** - Na hipótese de serem encontrados erros na sero. sião do exane de docunentos de despesa, a ordem de pagamento não exa rada devendo os servidores incumbidos do preparo levar o fato ao nhecimento de seus superiores imediatos,
 
 **Art. 82** - A quitação nas ordens de pagamento que compre- endan descontos a favor do Estado ou de terceiros pode ser dada pela soma liquida efetivamente paga.
 
-**§ 10** - Tratando-se de retenção que deva ser creditada en conta especial ao proprio credor será exigida quitação pelo total da orden recolhendo-se, como receita extra-orçamentária e mediante quia, a importância retida.
+**§ 1º** - Tratando-se de retenção que deva ser creditada en conta especial ao proprio credor será exigida quitação pelo total da orden recolhendo-se, como receita extra-orçamentária e mediante quia, a importância retida.
 
 **§ 2º** - O não recolhimento da quantia da retenção conta especial implica responsabilidade civil, penal e disciplinar do servidor.
 
@@ -661,13 +661,13 @@ ESTADO DA PARAÍBA - 28 - órgão interessado e os respectivos recibos de pagame
 
 **Art. 95** - Os responsáveis por adiantamentos prestarão con tas de sua aplicação dentro de no máximo 30 (trinta) dias contados do últino dia útil do perícdo de utilização indicado nas respectivas Lotas de Empenho, sob pena de multa de 12 (um por cento) ao mês cal culada sôbre o total do adiantamento.
 
-**§ 10** - A multa de 1½ (um por cento) correrá até a da ta da entrega do processo de comprovação e da restituição do saldo, se houver;
+**§ 1º** - A multa de 1½ (um por cento) correrá até a da ta da entrega do processo de comprovação e da restituição do saldo, se houver;
 
 § 2ª - Na aplicação da nora, considerar-se-á o motivo de força maior.
 
-**§ 30** - Os responsáveis por adiantamentos serão considerados em alcance se não apresentarem a comprovação até 30 (trinta) dias após a imposição da multa referida neste artigo, caso em que será promovida a cobrança.
+**§ 3º** - Os responsáveis por adiantamentos serão considerados em alcance se não apresentarem a comprovação até 30 (trinta) dias após a imposição da multa referida neste artigo, caso em que será promovida a cobrança.
 
-**§ 40** - Se o alcance ocorrer no exercicio em que houver sido concedido o adiantamento o débito do responsável correspon derá à anulação da despêsa e, se o exercício já estiver encerrado , o alcance equivalerá a uma superveniência ativa.
+**§ 4º** - Se o alcance ocorrer no exercicio em que houver sido concedido o adiantamento o débito do responsável correspon derá à anulação da despêsa e, se o exercício já estiver encerrado , o alcance equivalerá a uma superveniência ativa.
 
 **Art. 95** - A comprovação dos adiantamentos será feita me
 
@@ -707,9 +707,9 @@ II - das obras ou serviços executados.
 
 **§ 1º** - Para os efeitos do item I, os materiais deverão ser entregues a almoxarifes ou responsáveis, que manterão siste mas de escrituração, salvo no caso de material em canteiro de obras, de formo a evidenciar, a qualquer momento as existências as entra - das e as saídas devidamente comprovadas por notas fiscais faturas e requisições conforme o caso.
 
-**§ 22** - L'o caso do iten II, o Tribunal de Contas pode rá solicitar a verificação da exata comprovação do adiantamento por técnicos do Estado.
+**§ 2º** - L'o caso do iten II, o Tribunal de Contas pode rá solicitar a verificação da exata comprovação do adiantamento por técnicos do Estado.
 
-**§ 32** - Nos casos de:
+**§ 3º** - Nos casos de:
 
 a) - inobservância do § 10 será imposta, ao titu - lar do adiantamento, aos almoxarifes ou responsáveis por material , isolada ou solidárianente, a multa de 1 (um) a 2 (dois) salários-mi ninos regionais pelo órgão de fiscalização ou contrôle que apurar a irregularidade; b) - irregularidades na execução de obranou serviço, será flosado o valor correspondente, quando fôr o caso, sem pre juízo da nulta a ser aplicada nas condições estipuladas na letra"a" dêste parágrafo.
 
@@ -737,7 +737,7 @@ III - extraordinário, os destinados a despesas ur- centes e imprevistas, en cas
 
 **§ 1º** - Quando se tratar de recursos colocados à disposição do Estado pela União ou outras entidades, racionais ou es - trangeiras con destinação especifica e que não tenhan sido previs - tos no Orçanento ou o tenham sido de forma insuficiente, o Poder Exe cutivo poderá abrir o respectivo crédito adicional, observados cos limites dos recursos.
 
-**§ 29** - É vedada a autorização para a abertura de cré ditos limitados.
+**§ 2º** - É vedada a autorização para a abertura de cré ditos limitados.
 
 **Art. 108** - A abertura de créditos suplementares e especi ais depende da existência de recursos disponíveis para ocorrer despêsa.
 
@@ -841,9 +841,9 @@ IV - realizados à conta de créditos próprios desti- nodos a financiámentos d
 
 **Art. 120** - Os bens e valores rão amoedados pertencentes a terceiros e rocolhidos as repartições do Estado, serão vendidos en hasta público, decorridos 5 (cinco) anos do seu recebimento, devendo as importâncias respectivas ser levadas à conta de depósitos e credi tados sos respectivos possuidores, rosalvada disposição especial fixando prazo menor
 
-**§ 10** - Não se incluem neste dispositivo os valores em caução nen os recolhidos en virtude de orden judicial.
+**§ 1º** - Não se incluem neste dispositivo os valores em caução nen os recolhidos en virtude de orden judicial.
 
-**§ 20** - Tratando-se de bens pereciveis ou de valor in ferior a 10 (dez) salários-míninos regionais cuja guarda seja onerosa, a Administração poderá vendê-los en hasta pública, independentemente do recurso do prazo fixado neste artigo.
+**§ 2º** - Tratando-se de bens pereciveis ou de valor in ferior a 10 (dez) salários-míninos regionais cuja guarda seja onerosa, a Administração poderá vendê-los en hasta pública, independentemente do recurso do prazo fixado neste artigo.
 
 **Art. 121** - Sobre os depositos, o Istado não pagará juros, salvo convenção em contrário ou no caso de mora. CAPITULO II Da Despêsa Extra-Orgamentária
 
@@ -1017,11 +1017,11 @@ ESTADO DA PARAÍBA - 41-
 
 **Art. 159** - Os elementos patrimoniais figurarão, em Ge ral, pelos seus valores históricos de incorporação, atualizados no- netàriamente através de reavaliações reajustamentes de cotação e conversões.
 
-**§ 10** - Serão reajustadas na data do levantamento ! dos balanços gerais do exercício, as cotações dos títulos e papeis de crédito que, por sua natureza, sejan suscetíveis de alteração no seu valor.
+**§ 1º** - Serão reajustadas na data do levantamento ! dos balanços gerais do exercício, as cotações dos títulos e papeis de crédito que, por sua natureza, sejan suscetíveis de alteração no seu valor.
 
 ESTADO DA PARAÍBA - 42 -
 
-**§ 20** - Serão convertidos à taxa cambial vigente, na data de levantamento dos balanços gerais do exercicio, os valores e creditos ativos o passivos o passivos em moeda entrangeira.
+**§ 2º** - Serão convertidos à taxa cambial vigente, na data de levantamento dos balanços gerais do exercicio, os valores e creditos ativos o passivos o passivos em moeda entrangeira.
 
 **Art. 160** - 1s variações resultantes das atualizações mo netários, refcridas no artico anterior não implicação, de modo algun, qualquer afetação de ordem orçamentária, constituindo superveniência ou insubcistências, conformo correspondam a aumentos ou diminuições, respectivamente.
 
@@ -1095,7 +1095,7 @@ b) passivas, quando provoquem acréscimos no Passivo Real ou decrèscimos no Ati
 
 **§ 3º** - Definem-se como insubsistências as baixas no patrimônio que não decorram da execução orçamentária, sendo ativas, quando equivalerem a baixas no Ativo Real, e passivas quando corres ponderem a decréscimos no Passivo Real.
 
-**§ 49** - Os resultados da gestão apresentam três as - pectos:
+**§ 4º** - Os resultados da gestão apresentam três as - pectos:
 
 a) o orçamentário ou aquêle que, do confronto entre a receita arrecadada e a despesa realizada, demonstra, conforme as posições finais de uma outra e de sua soma algébrica, o superavit ou de ficit da execução do Orçamento;
 
@@ -1165,7 +1165,7 @@ e) de relações jurídicas que, sem anteriores reflexos
 
 **Art. 172** - As contas do Passivo consignam a existência e a movimentação das obrigações e das responsabilidades da Fazenda.
 
-**§ 18** - As Contas do Passivo Real registram a existên cia a e movimentação das obrigações e das responsabilidades cuja exigibilidade não admite dúvida, visto representarem dividas 11- quidas e certas, subdividindo-se em:
+**§ 1º** - As Contas do Passivo Real registram a existên cia a e movimentação das obrigações e das responsabilidades cuja exigibilidade não admite dúvida, visto representarem dividas 11- quidas e certas, subdividindo-se em:
 
 a) contas do Fassivo Financeiro, quando consignam a existência e a movimentação das obrigações e das responsabilidades decorrentes das receitas extra-orçamentárias, abrangidas nos depósitos exigíveis a que alude o parágrafo único do artigo 115;
 
@@ -1173,13 +1173,13 @@ b) contas do Passivo Permanente, quando registram a existência e a movimentaç�
 
 **§ 2º** - As contas do Passivo Transitório consignam a existência e a movimentação dos valores não restituíveis de re - ceita extra-orçamentária aludidos no artigo 119.
 
-**§ 38** - A conta do Saldo Patrimonial consigna a movi mentação do patrimônio líquido, decorrente da diferença entre Ativo e o Passivo, a qual: ao n Ativo superior
+**§ 3º** - A conta do Saldo Patrimonial consigna a movi mentação do patrimônio líquido, decorrente da diferença entre Ativo e o Passivo, a qual: ao n Ativo superior
 
 a) se positiva, resultando de u Passivo, constituirá o Ativo Real Iíquido e figu- rara no Passivo;
 
 b) se negativa, originando-se de um Passivo superior ao Ativo, constituirá o Passivo Real Descoberto e figurara no Ativo.
 
-**§ 42** - 0é resultados da execução orçamentária e das variações patrimoniais e o saldo patrimonial, mencionados no § 4 do artigo 167, constituem os elementos da apuração do patrimônio líquido•
+**§ 4º** - 0é resultados da execução orçamentária e das variações patrimoniais e o saldo patrimonial, mencionados no § 4 do artigo 167, constituem os elementos da apuração do patrimônio líquido•
 
 - 55 - Capitulo Y Das Contas de Ordem
 
@@ -1305,11 +1305,11 @@ XIII - baixar instruções para a fiel execução dêste capí tulo; > XIV - exe
 
 **Art. 191** - 0 Tribunal dará parecer prévio, em sessen ta días contados da data da entrega, sóbre as contas que o Gover - nador do Estado prestar anualmente.
 
-**§ 19** - As Contas do Governador serão apresentadas , concomitantemente, ao Tribunal de Contas e à Assembléia Legislativa dentro de sessenta dias após a abertura da sessão legislativa.
+**§ 1º** - As Contas do Governador serão apresentadas , concomitantemente, ao Tribunal de Contas e à Assembléia Legislativa dentro de sessenta dias após a abertura da sessão legislativa.
 
-**§ 28** - Não sendo as mesmas enviadas dentro de prazo previsto no § 1s dEste artigo, o fato será comunicado à Assembléia Legislativa, para os fins de direito.
+**§ 2º** - Não sendo as mesmas enviadas dentro de prazo previsto no § 1s dEste artigo, o fato será comunicado à Assembléia Legislativa, para os fins de direito.
 
-**§ 38** - O Tribunal deverá apresentar minucioso relato rio conclusivo sôbre os resultados do exercicio financeiro, louvan do-se, no caso de não apresentação das contas no prazo legal, nos elementos colhidos ao exercer a auditoria financeira e orçamenta - ria e nos seus assentamentos.
+**§ 3º** - O Tribunal deverá apresentar minucioso relato rio conclusivo sôbre os resultados do exercicio financeiro, louvan do-se, no caso de não apresentação das contas no prazo legal, nos elementos colhidos ao exercer a auditoria financeira e orçamenta - ria e nos seus assentamentos.
 
 **Art. 192** - A auditoria financeira e orçamentária , que será exercida sobre as contas das unidades administrativas dos três Podêres do Estado, tem por fim a fiscalização das pessoas sujeitas à jurisdição do Tribunal e o exame das contas dos responsáveis•
 
@@ -1397,11 +1397,11 @@ b) o direito que se atribui ao Estado sôbre a garan - tia, na hipótese de inad
 
 c) o domicílio legal do outro contratante e o do fiador se houver.
 
-**§ 10** - São nulos de pleno direito os contratos verbais, salvo nos casos de compra e contratação de serviços, cujo valor, não exceda os limites previstos na letra "i" do § 1ª do artigo 210.
+**§ 1º** - São nulos de pleno direito os contratos verbais, salvo nos casos de compra e contratação de serviços, cujo valor, não exceda os limites previstos na letra "i" do § 1ª do artigo 210.
 
-**§ 20** - Salvo disposição de lei em contrário, os con - tratos não terão prazo de vigência superior a cinco anos, neste com putadas as prorrogações.
+**§ 2º** - Salvo disposição de lei em contrário, os con - tratos não terão prazo de vigência superior a cinco anos, neste com putadas as prorrogações.
 
-**§ 38** - Nos contratos de locação de imóveis, de equipa mentos ou de execução de obras de grande vulto, poderá ser ultrapas sado o prazo previsto no parágrafo anterior.
+**§ 3º** - Nos contratos de locação de imóveis, de equipa mentos ou de execução de obras de grande vulto, poderá ser ultrapas sado o prazo previsto no parágrafo anterior.
 
 **Art. 198** - As despesas decorrentes da celebração dos contratos cabem àquele que contratar com o Estado, salvo casos espe ciais em que, por interêsse exclusivo do Estado e mediante conven - ção expressa, devam ficar a cargo do Govêrno Estadual.
 
@@ -1445,7 +1445,7 @@ b) maturo o dopositados na obra anteriormente à vari ação de prêços no merc
 
 **Art. 210** - As licitações para compras, obras e servi gos regem-se, na Administração Direta e nas Autarquias, pelas normas consubstanciadas nêste capítulo e disposições complementares a provadas em decreto.
 
-**§ 18** - As compras, obras e serviços efetuar-se-ão ' con estrita observância do princípio da licitação, que só poderá ' ser dispensada:
+**§ 1º** - As compras, obras e serviços efetuar-se-ão ' con estrita observância do princípio da licitação, que só poderá ' ser dispensada:
 
 a) nos casos de guerra, grave perturbação da ordem al calamidade publica;
 
@@ -1477,25 +1477,25 @@ II - a tomada de prêços;
 
 III - o convite.
 
-**§ 18** - Concorrência é a modalidade de licitação a que deve recorrer a Administração nos casos de compras, obras ou serviços de vulto, em que se admite a participação de qualquer licitante a - través de convocação da maior amplitude.
+**§ 1º** - Concorrência é a modalidade de licitação a que deve recorrer a Administração nos casos de compras, obras ou serviços de vulto, em que se admite a participação de qualquer licitante a - través de convocação da maior amplitude.
 
-**§ 22** - Nas concorrências haverá, obrigatóriamente, u- ma fase inicial de habilitação preliminar, destinada a comprovar a plena qualificação dos interessados para realização do fornecimento ou execução da obra ou do serviço programados.
+**§ 2º** - Nas concorrências haverá, obrigatóriamente, u- ma fase inicial de habilitação preliminar, destinada a comprovar a plena qualificação dos interessados para realização do fornecimento ou execução da obra ou do serviço programados.
 
 **§ 3º** - Tomada de preços é a modalidade de licitação ' entre interessados préviamente registrados, observada a necessária habilitação.
 
-**§ 42** - Convite é a modalidade de licitação entre inte ressados no ramo pertinente ao objeto da licitação, em número mínimo de três, escolhidos pela unidade administrativa, registrados ou não, e convocados por escrito com antecedência mívima de 3 (três) ' dias úteis.
+**§ 4º** - Convite é a modalidade de licitação entre inte ressados no ramo pertinente ao objeto da licitação, em número mínimo de três, escolhidos pela unidade administrativa, registrados ou não, e convocados por escrito com antecedência mívima de 3 (três) ' dias úteis.
 
-**§ 52** - Quando se tratar de compras pu serviços, cabe realizar concorrência se seu vulto fôr igual ou superior a 5.000 "' (cinco mil) vêzes o valor do maior salário mínimo; tomada de prê - ços, se inferior àquele valor e igual ou superior a 50 (cinquenta) vêzes o valor do maior salario minimo, convite, se inferior a 50 (cinquenta) vêzes o valor do maior salário mínimo e superior a 5 (cinco) vezes o valor do maior salário mínimo.
+**§ 5º** - Quando se tratar de compras pu serviços, cabe realizar concorrência se seu vulto fôr igual ou superior a 5.000 "' (cinco mil) vêzes o valor do maior salário mínimo; tomada de prê - ços, se inferior àquele valor e igual ou superior a 50 (cinquenta) vêzes o valor do maior salario minimo, convite, se inferior a 50 (cinquenta) vêzes o valor do maior salário mínimo e superior a 5 (cinco) vezes o valor do maior salário mínimo.
 
 - 70 -
 
-**§ 68** - Quando se tratar de obras, caberá realizar con corrência se o seu vulto fôr igual ou superior a 7.500 (sete mil e quinhentas) vêzes o valor do maior salário-mínimo; tomadas de prê - ço, se inferior àquele valor e igual ou superior a 250 (duzentos e cinquenta) vêzes o valor do maior salário-mínimo, o convite, se inferior a 250 (duzentos e cinquenta) vêzes o valor do maior salário- mínino, observado o disposto na letra "i" do § 1s do artigo 210.
+**§ 6º** - Quando se tratar de obras, caberá realizar con corrência se o seu vulto fôr igual ou superior a 7.500 (sete mil e quinhentas) vêzes o valor do maior salário-mínimo; tomadas de prê - ço, se inferior àquele valor e igual ou superior a 250 (duzentos e cinquenta) vêzes o valor do maior salário-mínimo, o convite, se inferior a 250 (duzentos e cinquenta) vêzes o valor do maior salário- mínino, observado o disposto na letra "i" do § 1s do artigo 210.
 
-**§ 72** - Nos casos em que couber tomada de prêços, autoridade administrativa poderá preferir a concorrência, sempre ' que julgar conveniente.
+**§ 7º** - Nos casos em que couber tomada de prêços, autoridade administrativa poderá preferir a concorrência, sempre ' que julgar conveniente.
 
 **Art. 212** - Para a realização de tomadas de prêços, as unidades administrativas manterão registros cadastrais de habilitação de firmas, periòdicamente atualizados e consoantes com as quall ficações específicas estabelecidas em função da natureza e do vulto dos fornecimentos, obras ou serviços.
 
-**§ 10** - Serão fornecidos certificados de registro aos interessados inscritos.
+**§ 1º** - Serão fornecidos certificados de registro aos interessados inscritos.
 
 **§ 2°** - As unidades administrativas que incidentalmente não disponham de registro cadastral poderão socorrer-se do de ou tra.
 
@@ -1617,9 +1617,9 @@ III - declaração de inidoneidade gara licitar na Admi - nistração estadual. 
 
 **Art. 238** - Os dirigentes das autarquias estão sujeitos à prestação de contas e só mediante ato do Tribunal de Contas ' podem ser liberados de suas responsabilidades.
 
-**§ 12** - Para os efeitos dêste artigo, as entidades men cionadas são obrigadas a remeter aos respectivos órgãos de contrô - le interno até 28 de fevereiro de cada ano, para pronunciamento em 30 (trinta) dias, os demonstrativos da gestão do exercício anterior, organizados na conformidade do disposto no artigo 240 e acompanha - dos dos elementos referidos nas letras a, b, Q, d, e, e f do § 3ª dêste artigo.
+**§ 1º** - Para os efeitos dêste artigo, as entidades men cionadas são obrigadas a remeter aos respectivos órgãos de contrô - le interno até 28 de fevereiro de cada ano, para pronunciamento em 30 (trinta) dias, os demonstrativos da gestão do exercício anterior, organizados na conformidade do disposto no artigo 240 e acompanha - dos dos elementos referidos nas letras a, b, Q, d, e, e f do § 3ª dêste artigo.
 
-**§ 22** - A inobservância do prazo fixado no parágrafo' anterior sujeitara os responsáveis à multa de 2 (dois) a 5 (cinco) salários-mínimos regionais por mês ou fração excedente.
+**§ 2º** - A inobservância do prazo fixado no parágrafo' anterior sujeitara os responsáveis à multa de 2 (dois) a 5 (cinco) salários-mínimos regionais por mês ou fração excedente.
 
 § 3ª - Os administradores das autarquias deverão ens caminhar ao Tribunal de Contas, até 15 de abril do exercício subsequente ao considerado, os processos de tomadas de contas, instrui - dos com os seguintes elementos:
 
@@ -1695,7 +1695,7 @@ lei estadual e mantidas total ou parcialmente pelo Estado, os contrôles serão 
 
 **Art. 253** - Constitui Fundo Especial o produto de receitas especificadas que, por lei, se vinculem à realização de determinados objetivos ou serviços.
 
-**§ 18** - 0 orçamento anual compreendera obrigatóriamen te as despesas e receitas relativas aos fundos especiais.
+**§ 1º** - 0 orçamento anual compreendera obrigatóriamen te as despesas e receitas relativas aos fundos especiais.
 
 **§ 2º** - É vedada a vinculação do produto da arrecadaçao de qualquer tributo a determinado fundo especial.
 
@@ -1713,9 +1713,9 @@ lei estadual e mantidas total ou parcialmente pelo Estado, os contrôles serão 
 
 **Art. 258** - Constado o excesso de regeita em fundo es pecial, deverá a entidade responsável pela gestão, apresentar plano de aplicação dos recursos excedentes, no prazo de 60 (sessenta)dias.
 
-**§ 19** - Para refôrço de dotação de Fundo Especial, con siderar-se-á o excesso de arrecadação, de que trata êste artigo, como fonte específica para abertura de crédito suplementar ao Fundo.
+**§ 1º** - Para refôrço de dotação de Fundo Especial, con siderar-se-á o excesso de arrecadação, de que trata êste artigo, como fonte específica para abertura de crédito suplementar ao Fundo.
 
-**§ 22** - Não existindo para o exercício em que fôr constatado o excesso de receita, necessidade de sua aplicação, poderá o Poder Executivo utilizá-lo na execução de programação financeira anual.
+**§ 2º** - Não existindo para o exercício em que fôr constatado o excesso de receita, necessidade de sua aplicação, poderá o Poder Executivo utilizá-lo na execução de programação financeira anual.
 
 ~ 81 -
 
@@ -1727,9 +1727,9 @@ lei estadual e mantidas total ou parcialmente pelo Estado, os contrôles serão 
 
 **Art. 261** - Os órgãos encarregados da contabilização dos fundos especiais remeterão ao Tribunal de Contas, dentro d o prazo de 90 (noventa) dias seguintes ao mês a que se referirem os respectivos balancetes de receita e despesa.
 
-**§ 19** - Os Órgãos a que se refere éste artigo declara rão, expressamente, constar dos balancetes a contabilização de to das as operações econômico-financeiras.
+**§ 1º** - Os Órgãos a que se refere éste artigo declara rão, expressamente, constar dos balancetes a contabilização de to das as operações econômico-financeiras.
 
-**§ 29** - Deverao acompanhar os balancetes o parecer da unidade de contrôle interno da administração estadual.
+**§ 2º** - Deverao acompanhar os balancetes o parecer da unidade de contrôle interno da administração estadual.
 
 - 82 - TITULO XV Da Responsabilidade, Multas, Infrações e Penas Disciplinares
 
@@ -1753,7 +1753,7 @@ lei estadual e mantidas total ou parcialmente pelo Estado, os contrôles serão 
 
 **Art. 266** - Os servidores encarregados do paga mento, arrecadação ou guarda de dinheiro do Estado, ou responsáveis por quaisquer de seus bens, só entrarão em exercício após haverem prestado fiança, na forma da lei.
 
-**§ 12** - Na hipótese de alcance, sera responsável solidàriamente, até o limite da fiança regulamentar, a autoridade que houver permitido o exercício de responsável independentemente de fiança, salvo o caso de substituição automática, previs ta em lei ou regulamento.
+**§ 1º** - Na hipótese de alcance, sera responsável solidàriamente, até o limite da fiança regulamentar, a autoridade que houver permitido o exercício de responsável independentemente de fiança, salvo o caso de substituição automática, previs ta em lei ou regulamento.
 
 **§ 2º** - A aceitação da fiança não dependerá de julgamento do Tribunal de Contas, cabendo, a éste, porém, verificar se a mesma foi prestada por todos os responsáveis por bens do Estado.
 

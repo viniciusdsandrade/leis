@@ -27,7 +27,7 @@ Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
 **§ 1º** - O pagamento do valor dos lotes, adquiridos pelos agricultores, efetuar-se-á em prestações anuais e pelo prazo de dez a quinze anos.
 
-**§ 22** - A nenhuma pessoa será permitido adquirir mais de um lote, quer por compra direta ao Estado, ou por transação posterior com ou entre os agricultores adquirentes.
+**§ 2º** - A nenhuma pessoa será permitido adquirir mais de um lote, quer por compra direta ao Estado, ou por transação posterior com ou entre os agricultores adquirentes.
 
 **Art. 4º** - Para ocorrer às despesas com a exe-
 

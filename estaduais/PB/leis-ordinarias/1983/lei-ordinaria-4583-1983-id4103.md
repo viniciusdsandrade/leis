@@ -47,31 +47,31 @@ III - balanços das entidades da administração in direta, sujeitas à aprecia�
 
 IV - inspeção em órgãos ou entidades de que trata o item I, quando o relatório de auditoria e respectivo certificado apontarem irregularidades nas con - tas;
 
-**§ 18** - Quando a iniciativa pertencer a Deputa do, será obrigatoriamente ouvida, antes de sua apreciação, pelo Plenário, a Comissão Técnica pertinente a que se refere o "caput" deste artigo.
+**§ 1º** - Quando a iniciativa pertencer a Deputa do, será obrigatoriamente ouvida, antes de sua apreciação, pelo Plenário, a Comissão Técnica pertinente a que se refere o "caput" deste artigo.
 
-**§ 29** - As informações de que trata este artigo deverão ser prestadas dentro de 30 (trinta) dias e a inspeção deverá ser realizada no prazo de 60 (sessenta) dias, salvo prorrogação que deverá ser previamente pedida à Assembléia Legislativa, que solicitará a providências.
+**§ 2º** - As informações de que trata este artigo deverão ser prestadas dentro de 30 (trinta) dias e a inspeção deverá ser realizada no prazo de 60 (sessenta) dias, salvo prorrogação que deverá ser previamente pedida à Assembléia Legislativa, que solicitará a providências.
 
 **Art. 4º** - O pedido de informações, a inspeção, a diligência ou a investigação que envolverem atos ou despesas de natureza secreta, serão formulados e atendidos com observância des ta classificação, sob pena de responsabilidade de quem a violar, a purada na forma da Lei.
 
-**Art. 59** - No exercício de suas atribuições, o Tribunal de Contas do Estado, representará à Assembléia Legislativa e ao Poder Executivo sobre irregularidades ou abusos por ele verificados no Estado (VETADO), com indicação dos responsáveis.
+**Art. 5º** - No exercício de suas atribuições, o Tribunal de Contas do Estado, representará à Assembléia Legislativa e ao Poder Executivo sobre irregularidades ou abusos por ele verificados no Estado (VETADO), com indicação dos responsáveis.
 
-**§ 18** - Na hipótese da aplicação de sanções pe lo Tribunal de Contas do Estado, nos casos em que julgar desneces- rária a representação, este dará ciência à Assembléia Legislati - va, para conhecimento da Comissão Técnica respectiva.
+**§ 1º** - Na hipótese da aplicação de sanções pe lo Tribunal de Contas do Estado, nos casos em que julgar desneces- rária a representação, este dará ciência à Assembléia Legislati - va, para conhecimento da Comissão Técnica respectiva.
 
-**§ 29** - Recebida a representação, o Presidente da Assembléia Legislativa distribuirá à Comissão de Finanças, Orça mento e Tomada de Contas, que emitirá parecer, concluindo pela apresentação de Projeto de Decreto Legislativo.
+**§ 2º** - Recebida a representação, o Presidente da Assembléia Legislativa distribuirá à Comissão de Finanças, Orça mento e Tomada de Contas, que emitirá parecer, concluindo pela apresentação de Projeto de Decreto Legislativo.
 
 ESTADO DA PARAÍBA
 
-**Art. 60** - Os processos de tomada de contas serão julgados pelo Tribunal de Contas, no prazo de 90 (noventa) dias, a contar da data do recebimento, salvo motivo justo, reconhecido pelo Plenário do Tribunal.
+**Art. 6º** - Os processos de tomada de contas serão julgados pelo Tribunal de Contas, no prazo de 90 (noventa) dias, a contar da data do recebimento, salvo motivo justo, reconhecido pelo Plenário do Tribunal.
 
-**Art. 70** - As entidades públicas com personalidade juridica de direito privado, cujo capital pertença exclusiva ou majoritariamente ao Estado, aos Municipios ou a qualquer entidade da respectiva administração indireta, ficam submetidas a fiscalização financeira do Tribunal de Contas competente, sem prejuízo do controle interno exercido pelo Poder Executivo.
+**Art. 7º** - As entidades públicas com personalidade juridica de direito privado, cujo capital pertença exclusiva ou majoritariamente ao Estado, aos Municipios ou a qualquer entidade da respectiva administração indireta, ficam submetidas a fiscalização financeira do Tribunal de Contas competente, sem prejuízo do controle interno exercido pelo Poder Executivo.
 
-**§ 10** - A fiscalização prevista neste artigo, respeitará as peculiaridades de funcionamento da entidade, limitando-se a verificar a exatidão das contas e a legitimidade dos atos, e levará em conta os seus objetivos, natureza empresarial e operação, segundo os métodos do setor privado da economia.
+**§ 1º** - A fiscalização prevista neste artigo, respeitará as peculiaridades de funcionamento da entidade, limitando-se a verificar a exatidão das contas e a legitimidade dos atos, e levará em conta os seus objetivos, natureza empresarial e operação, segundo os métodos do setor privado da economia.
 
-**§ 20** - E vedado a imposição de normas não previstas na legislação geral ou especifica.
+**§ 2º** - E vedado a imposição de normas não previstas na legislação geral ou especifica.
 
-**Art. 80** - Aplicam-se os preceitos desta Lei no que couber as fundações instituidas ou mantidas pelo Poder Público estadual.
+**Art. 8º** - Aplicam-se os preceitos desta Lei no que couber as fundações instituidas ou mantidas pelo Poder Público estadual.
 
-**Art. 90** - 0 Tribunal de Contas no exercicio da fiscalização referida no artigo 80, não interferirã na políti ca adotada pela entidade para a consecução dos objetivos estatu- tarios e contratuais.
+**Art. 9º** - 0 Tribunal de Contas no exercicio da fiscalização referida no artigo 80, não interferirã na políti ca adotada pela entidade para a consecução dos objetivos estatu- tarios e contratuais.
 
 **Art. 10** - No julgamento das contas, o Tribunal de Contas tomarã por base o relatorio anual, ou balanços relativos ao encerramento do exercício, assim como os certificados de auditoria e o parecer dos órgãos que devem pronunciar-se sobre as contas.
 

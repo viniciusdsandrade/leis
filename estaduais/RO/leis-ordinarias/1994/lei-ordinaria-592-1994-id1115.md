@@ -29,7 +29,7 @@ O GOVERNADOR DO ESTADO DE RONDÔNIA, fa ço saber que a Assembléia Legislativa 
 
 **Art. 3º** - Os serviços de saúde, gerado res de resíduos sólidos, deverão obrigatoriamente, dar-lhes desti no adequado.
 
-**Art. 49** - A administração dos estabele cimentos prestadores de serviços de saúde, em operação ou a serem implantados, deverá apresentar o Plano de Gerenciamento de Resí duos Sólidos, a ser submetido à aprovação pelos órgãos de meio am biente e de saúde, dentro de suas respectivas esferas de competên de acordo com a legislação vigente. S 1º - Na elaboração do Plano de Geren ciamento de Resíduos Sólidos, devem ser considerados princípios que conduzam à reciclagem, bem como as soluções integradas ou con sorciadas, para os sistemas de tratamento e destinação final, de
+**Art. 4º** - A administração dos estabele cimentos prestadores de serviços de saúde, em operação ou a serem implantados, deverá apresentar o Plano de Gerenciamento de Resí duos Sólidos, a ser submetido à aprovação pelos órgãos de meio am biente e de saúde, dentro de suas respectivas esferas de competên de acordo com a legislação vigente. S 1º - Na elaboração do Plano de Geren ciamento de Resíduos Sólidos, devem ser considerados princípios que conduzam à reciclagem, bem como as soluções integradas ou con sorciadas, para os sistemas de tratamento e destinação final, de
 
 d0 dia 101/0/94 Oficial Diário BORESHO DO EBVDO 60 ob stendon Pubicado no 3120 OTO MO8 0 POLONTRAS 065888 68 5001 Panoro Broos 05 8001938R 180 5369 80587 AVOT 051308 90.0 5LE.
 
@@ -37,13 +37,13 @@ d0 dia 101/0/94 Oficial Diário BORESHO DO EBVDO 60 ob stendon Pubicado no 3120 
 
 acordo com as diretrizes estabelecidas pelos órgãos de meio ambi ente e de saúde competentes. $ 29 - Os órgãos de meio ambiente e de saúde definirão, em conjunto, critérios para determinar quais os estabelecimentos que estão obrigados a apresentar o plano referi do neste artigo. S 30 - Os estabelecidos prestadores de serviços de saúde terão um responšável técnico, devidamente regis trado em conselho profissional, para o correto gerenciamento dos resíduos sólidos gerados em decorrência de suas atividades.
 
-**Art. 50** - Os resíduos sólidos serão acon dicionados, adequadamente, atendendo as normas aplicáveis da Asso ciação Brasileira de Nutrientes Tóxicos - ABNT e demais disposi ções legais vigentes.
+**Art. 5º** - Os resíduos sólidos serão acon dicionados, adequadamente, atendendo as normas aplicáveis da Asso ciação Brasileira de Nutrientes Tóxicos - ABNT e demais disposi ções legais vigentes.
 
-**§ 10** - Os resíduos sólidos, pertencentes ao Grupo "A", do Anexo Único desta Lei, serão acondicionados • em sacos plásticos com a simbologia de substância infectante.
+**§ 1º** - Os resíduos sólidos, pertencentes ao Grupo "A", do Anexo Único desta Lei, serão acondicionados • em sacos plásticos com a simbologia de substância infectante.
 
 **§ 2º** - Havendo, dentre os resíduos men cionados no parágrafo anterior, outros perfurantes ou cortantes, estes serão acondicionados, previamente, em recipiente rígido, es tanque, vedado e identificado pela simbologia de substância infec tante.
 
-**Art. 69** - O transporte dos resíduos SO lidos pertencentes aos Grupos "A', "Be "C deverá atender ao
+**Art. 6º** - O transporte dos resíduos SO lidos pertencentes aos Grupos "A', "Be "C deverá atender ao
 
 Decreto Federal n° 96.044, de 18 de maio de 1988.
 

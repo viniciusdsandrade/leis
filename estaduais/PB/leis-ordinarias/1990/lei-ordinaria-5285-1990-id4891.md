@@ -27,9 +27,9 @@ O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber / que o Poder Legislativo decret
 
 **Art. 3º** - Os índices das Gratificações de Regência de Classe e de Produtividade, a que se refere o Artigo 51, Inciso VIII e IX, da Lei ne 4.907, de 23 de dezembro de 1985, ficam reduzidos para, respectivamente, 408 (quarenta por cento) e 208 (vinte por cen to).
 
-**§18** - VETA DO.
+**§1º** - VETA DO.
 
-**§ 29** - O Índice aplicado para correção do vencimento do Grupo Magistério - MAG-400 - estende-se aos prestadores de serviço em regime "pro-tempore".
+**§ 2º** - O Índice aplicado para correção do vencimento do Grupo Magistério - MAG-400 - estende-se aos prestadores de serviço em regime "pro-tempore".
 
 **Art. 4º** - Adquirirá estabilidade no serviço público, o servidor que, admitido a qualquer título, tenha completado ou venha a completar cinco anos de efetivo serviço público.
 

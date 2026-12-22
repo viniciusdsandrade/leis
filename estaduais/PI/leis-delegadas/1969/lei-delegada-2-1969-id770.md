@@ -319,45 +319,11 @@ V - fiscalizar as entidades que recebam subvenções do Estado;
 
 VI - exercer outras atribuições necessárias ao cumprimento de suas fina lidades.
 
-**§ 10** - Os Secretários de Estado e dirigentes de outros órgãos subordinados diretamente ao Governador poderão determinar a realização de sindicâne cias na área de suas respectivas juriddições, como ato preparatório de solicitação de auditagem, devendo comunicar os seus resultados à Auditoria Contá bil.
+**§ 1º** - Os Secretários de Estado e dirigentes de outros órgãos subordinados diretamente ao Governador poderão determinar a realização de sindicâne cias na área de suas respectivas juriddições, como ato preparatório de solicitação de auditagem, devendo comunicar os seus resultados à Auditoria Contá bil.
 
-**§ 20** - A Auditoria Contábil não terá subdivisões estruturais, podendo constituir grupos de trabalho de caráter temporário, inclusive com a partici pação de consultores especiais.
+**§ 2º** - A Auditoria Contábil não terá subdivisões estruturais, podendo constituir grupos de trabalho de caráter temporário, inclusive com a partici pação de consultores especiais.
 
-**§ 30** - As atividades técnicas da Auditória Contábil poderão ser desempenhadas por profissionais contratados ou emprêsas especializadas, sempre que se mostre insuficiente ou inadequado o pessoal a que se refere o parágrafo an terior.
-
-- З nial e no relativo a suas relações com os visitantes oficiais e representantes do Corpo Diplomático.
-
-##### Seção IV Do Serviço de Expediente
-
-**Art. 60** - Ao Serviço de Expediente, compete:
-
-I - preparar o expediente da Secretaria e doạỊiovernador, inclusive sua correspondência oficial;
-
-II - processar e registrar os papéis que tenham curso pela Secretaria;
-
-III - promover a publicação oficial dos atos do Governador.
-
-##### Seção V Da Auditoria Contábil
-
-**Art. 70** - À Auditoria Contábil, quando autorizada por ato governamen - tal, compete:
-
-I - executar serviços de auditagem em base contínua, visando a verificação do exato cumprimento das normas contábeis estabelecidas;
-
-II - efetuar, em caráter especial, por indicação do Governador ou solicitação de Secretário de Estado ou dirigente de outro órgão àquele subordina do, auditagem em órgão ou entidade sob sua respectiva jurisdição;
-
-III - examinar, por meio de amostragem estatística, ou em profundidade, a exatidão dos registros efetuados pelas diversas unidades administrativas;
-
-IV - inspecionar a tomada de contas de responsáveis, o levantamento de estoques e a conferencia de inventários;
-
-V - fiscalizar as entidades que recebam subvenções do Estado;
-
-VI - exercer outras atribuições necessárias ao cumprimento de suas fina lidades.
-
-**§ 10** - Os Secretários de Estado e dirigentes de outros órgãos subordinados diretamente ao Governador poderão determinar a realização de sindicâne cias na área de suas respectivas juriddições, como ato preparatório de solicitação de auditagem, devendo comunicar os seus resultados à Auditoria Contá bil.
-
-**§ 20** - A Auditoria Contábil não terá subdivisões estruturais, podendo constituir grupos de trabalho de caráter temporário, inclusive com a partici pação de consultores especiais.
-
-**§ 30** - As atividades técnicas da Auditória Contábil poderão ser desempenhadas por profissionais contratados ou emprêsas especializadas, sempre que se mostre insuficiente ou inadequado o pessoal a que se refere o parágrafo an terior.
+**§ 3º** - As atividades técnicas da Auditória Contábil poderão ser desempenhadas por profissionais contratados ou emprêsas especializadas, sempre que se mostre insuficiente ou inadequado o pessoal a que se refere o parágrafo an terior.
 
 - З nial e no relativo a suas relações com os visitantes oficiais e representantes do Corpo Diplomático.
 
@@ -387,13 +353,47 @@ V - fiscalizar as entidades que recebam subvenções do Estado;
 
 VI - exercer outras atribuições necessárias ao cumprimento de suas fina lidades.
 
-**§ 10** - Os Secretários de Estado e dirigentes de outros órgãos subordinados diretamente ao Governador poderão determinar a realização de sindicâne cias na área de suas respectivas juriddições, como ato preparatório de solicitação de auditagem, devendo comunicar os seus resultados à Auditoria Contá bil.
+**§ 1º** - Os Secretários de Estado e dirigentes de outros órgãos subordinados diretamente ao Governador poderão determinar a realização de sindicâne cias na área de suas respectivas juriddições, como ato preparatório de solicitação de auditagem, devendo comunicar os seus resultados à Auditoria Contá bil.
 
-**§ 20** - A Auditoria Contábil não terá subdivisões estruturais, podendo constituir grupos de trabalho de caráter temporário, inclusive com a partici pação de consultores especiais.
+**§ 2º** - A Auditoria Contábil não terá subdivisões estruturais, podendo constituir grupos de trabalho de caráter temporário, inclusive com a partici pação de consultores especiais.
 
-**§ 30** - As atividades técnicas da Auditória Contábil poderão ser desempenhadas por profissionais contratados ou emprêsas especializadas, sempre que se mostre insuficiente ou inadequado o pessoal a que se refere o parágrafo an terior.
+**§ 3º** - As atividades técnicas da Auditória Contábil poderão ser desempenhadas por profissionais contratados ou emprêsas especializadas, sempre que se mostre insuficiente ou inadequado o pessoal a que se refere o parágrafo an terior.
 
-**§ 40** - A Auditoria Contábil exercerá as suas atividades com o fim de ye rificar e apurar:
+- З nial e no relativo a suas relações com os visitantes oficiais e representantes do Corpo Diplomático.
+
+##### Seção IV Do Serviço de Expediente
+
+**Art. 60** - Ao Serviço de Expediente, compete:
+
+I - preparar o expediente da Secretaria e doạỊiovernador, inclusive sua correspondência oficial;
+
+II - processar e registrar os papéis que tenham curso pela Secretaria;
+
+III - promover a publicação oficial dos atos do Governador.
+
+##### Seção V Da Auditoria Contábil
+
+**Art. 70** - À Auditoria Contábil, quando autorizada por ato governamen - tal, compete:
+
+I - executar serviços de auditagem em base contínua, visando a verificação do exato cumprimento das normas contábeis estabelecidas;
+
+II - efetuar, em caráter especial, por indicação do Governador ou solicitação de Secretário de Estado ou dirigente de outro órgão àquele subordina do, auditagem em órgão ou entidade sob sua respectiva jurisdição;
+
+III - examinar, por meio de amostragem estatística, ou em profundidade, a exatidão dos registros efetuados pelas diversas unidades administrativas;
+
+IV - inspecionar a tomada de contas de responsáveis, o levantamento de estoques e a conferencia de inventários;
+
+V - fiscalizar as entidades que recebam subvenções do Estado;
+
+VI - exercer outras atribuições necessárias ao cumprimento de suas fina lidades.
+
+**§ 1º** - Os Secretários de Estado e dirigentes de outros órgãos subordinados diretamente ao Governador poderão determinar a realização de sindicâne cias na área de suas respectivas juriddições, como ato preparatório de solicitação de auditagem, devendo comunicar os seus resultados à Auditoria Contá bil.
+
+**§ 2º** - A Auditoria Contábil não terá subdivisões estruturais, podendo constituir grupos de trabalho de caráter temporário, inclusive com a partici pação de consultores especiais.
+
+**§ 3º** - As atividades técnicas da Auditória Contábil poderão ser desempenhadas por profissionais contratados ou emprêsas especializadas, sempre que se mostre insuficiente ou inadequado o pessoal a que se refere o parágrafo an terior.
+
+**§ 4º** - A Auditoria Contábil exercerá as suas atividades com o fim de ye rificar e apurar:
 
 a) a legalidade de todos os atos dos quais resultem arrecadação de re ceita, recebimento de rendas ou fundos, realização de despesas, nascimento ou extinção de direitos e obrigações para o Estado;
 
@@ -401,7 +401,7 @@ b) a fidelidade funcional dos agentes de administração que tenham sob suas res
 
 c) a exação des responsaveis pela execução dos programas de trabalho, pela aquisição de bens ou serviços ou pela realização de obras ou prestação de serviços.
 
-**§ 59** - A Auditoria Contábil exercerá os contrôles previstos nos têrmos do artigo anterior de modo a proporcionar as condições técnicas necessárias ao exercício do contrôle externo a cargo do Poder Legislativo, con auxílio do Tribunal de Contas, disciplinado na Constituição, do Estado e na legislação es pecífica, de modo a permitir o seu perfeito desempenho. 4-
+**§ 5º** - A Auditoria Contábil exercerá os contrôles previstos nos têrmos do artigo anterior de modo a proporcionar as condições técnicas necessárias ao exercício do contrôle externo a cargo do Poder Legislativo, con auxílio do Tribunal de Contas, disciplinado na Constituição, do Estado e na legislação es pecífica, de modo a permitir o seu perfeito desempenho. 4-
 
 **Art. 82** - A Administração dos palácios ficará sob a responsabilidade do mordomo, competindo-lhe a supervisão, coordenação e orientação das atividades necessarias ao exercício das competências abaixo enumeradas:
 

@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Emenda Constitucional nº 42, de 17 de dezembro de 2013
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 8 Teresina(PI) - Quinta-feira, 4 de setembro de 2014 • N o 168
 
 Of. 758 Of. 755
@@ -37,9 +39,9 @@ Art. lOA Constituicao do Estado do Piaui passa a vigorar acrescida do seguinte a
 
 "Art. 179-A. t obrigatoria a execuciio dos creditos constantes da Lei Orcamentdria AnuaJ, resultantes de emendas parlamentares, financiadas exclusivamente com recUTSOSconsignados na reserva parlamentar institulda com a finalidade de dar cobertura as referenciodas emendas.
 
-§ 10Aplicam-se aos creditos decorrentes das emendas parlamentares de que trata 0 captu as mesmas normas e obriga~~es acessorias de execucdo orcamentaria previstas na legislaiiio especifica sobre a materia.
+§ 1ºAplicam-se aos creditos decorrentes das emendas parlamentares de que trata 0 captu as mesmas normas e obriga~~es acessorias de execucdo orcamentaria previstas na legislaiiio especifica sobre a materia.
 
-**§ 20** 0 Poder Execiaivo inscreverd em Restos a Pagar os valores dos saldos orcamentdrios, referentes as emendas parlamentares de que trata 0 caput, que se verifiquem no final de coda exerclcio ."
+**§ 2º** 0 Poder Execiaivo inscreverd em Restos a Pagar os valores dos saldos orcamentdrios, referentes as emendas parlamentares de que trata 0 caput, que se verifiquem no final de coda exerclcio ."
 
 **Art. 20** A reserva parlamentar de que trata 0 art.' 179-A referida no art. r tera como valor de referenda seis decimos por cento da receita corrente llquida fixada no Projeto de Lei Orcamentdria Anual para 0 exercicio de 2013.
 

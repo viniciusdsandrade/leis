@@ -139,25 +139,25 @@ GOVERNO DA PARAÍBA 8 .
 
 Capítulo I DISPOSIÇÕES GERAIS Artigo 18 - As prestações de seguridade social consitem em benefíci os, previstos nos itens I a IV do artigo 19, e serviços, previstos nos itens V a VIII do mesmo artigo.
 
-**§ 19** - Considera-se BENEFÍCIO a prestação pecuniária as segurada obrigatõriamente aos beneficiários, nos têrmos dêste Regulamento.
+**§ 1º** - Considera-se BENEFÍCIO a prestação pecuniária as segurada obrigatõriamente aos beneficiários, nos têrmos dêste Regulamento.
 
-**§ 29** - Considera-se SERVIÇO a prestação assistencial ' proporcionada aos beneficiários dentro das limitações técnicas, administrativas e financeiras do IPEP.
+**§ 2º** - Considera-se SERVIÇO a prestação assistencial ' proporcionada aos beneficiários dentro das limitações técnicas, administrativas e financeiras do IPEP.
 
-**§ 39** - As prestações de seguridade social sômente serão devidas aos segurados que estejam em dia com recolhimento das respectivas contribuições.
+**§ 3º** - As prestações de seguridade social sômente serão devidas aos segurados que estejam em dia com recolhimento das respectivas contribuições.
 
 Capítulo II DA PENSÃO Artigo 19 - Aos beneficiários do segurado que falecer será paga,men salmente, pensão equivalente a até 90% (noventa por cen to) do salário contribuição do segurado, à data do respectivo falecimento.
 
-**§ 19** - A pensão de que trata êste artigo será constituí da de uma cota familiar, igual a 40% (quarenta ' do salário-contribuição do segurado, acresci por cento) da de tantas parcelas de 10% (dez por cento) do mesmo sa lário quantos forem os beneficiários, até o máximo de cinco (5).
+**§ 1º** - A pensão de que trata êste artigo será constituí da de uma cota familiar, igual a 40% (quarenta ' do salário-contribuição do segurado, acresci por cento) da de tantas parcelas de 10% (dez por cento) do mesmo sa lário quantos forem os beneficiários, até o máximo de cinco (5).
 
 9.
 
-**§ 29** - O valor total determinado de acôrdo com o parágrafo anterior será rateado em cotas iguais entre todos os beneficiários.
+**§ 2º** - O valor total determinado de acôrdo com o parágrafo anterior será rateado em cotas iguais entre todos os beneficiários.
 
-**§ 39** - A pensão será devida integralmente a partir do mês em que ocorrer a morte do segurado.
+**§ 3º** - A pensão será devida integralmente a partir do mês em que ocorrer a morte do segurado.
 
-**§ 49** - Qualquer beneficiário, habilitado à época do fa lecimento do segurado, poderá requerer a pensão de que trata êste artigo.
+**§ 4º** - Qualquer beneficiário, habilitado à época do fa lecimento do segurado, poderá requerer a pensão de que trata êste artigo.
 
-**§ 59** - A pensão será calculada e concedida em rela - ção ao número de beneficiários habilitados à época do falecimento do segurado, sendo recalculada quan do da habilitação ou eliminação de beneficiários, posterior aquela data. Artigo 20 - As pensões serão reajustadas automaticamente, no pri - meiro dia útil de cada exercício, de acôrdo com o disposto nos parágrafos seguintes.
+**§ 5º** - A pensão será calculada e concedida em rela - ção ao número de beneficiários habilitados à época do falecimento do segurado, sendo recalculada quan do da habilitação ou eliminação de beneficiários, posterior aquela data. Artigo 20 - As pensões serão reajustadas automaticamente, no pri - meiro dia útil de cada exercício, de acôrdo com o disposto nos parágrafos seguintes.
 
 **Parágrafo único** - O índice aplicável a cada reajustamento anual é o correspondente à variação percentual da receita de contribuição de segurados, efetivamente arrecadada pelo IPEP no ante-penúltimo e no penúltimo exercícios anteriores ao em que se proceder ao calculo do reajustamento.
 
@@ -173,7 +173,7 @@ IV - pela cessação da invalidez, no caso de pensionistas maiores invalidos;
 
 V - pela cessação dos motivos que justificaram a pensão, no caso dos carentes de recursos.
 
-**§ 19** - Extinguindo-se uma ou mais cotas de pensão, proce der-se-á a novo cálculo e a novo rateio do benefí cio, na forma do artigo 19.
+**§ 1º** - Extinguindo-se uma ou mais cotas de pensão, proce der-se-á a novo cálculo e a novo rateio do benefí cio, na forma do artigo 19.
 
 **§ 29** - Com a extinção da cota do último pensionista, extinguir-se-á também a pensão.
 
@@ -183,7 +183,7 @@ Capítulo III DO AUXÍLIO RECLUSÃO Artigo 22 - Auxílio-reclusão é o benefíc
 
 11.
 
-**§ 19** - O auxílio-reclusão sômente será pago integralmente se o segurado detento ou recluso não estiver percebendo vencimento ou provento de inatividade.
+**§ 1º** - O auxílio-reclusão sômente será pago integralmente se o segurado detento ou recluso não estiver percebendo vencimento ou provento de inatividade.
 
 **§ 29** - Se, durante a detenção ou reclusão, o segurado so frer redução de vencimentos, os seus beneficiários farão jús a auxílio-reclusão equivalente à mencionada redução. Artigo 24 - Na hipótese de falecimento de segurado detento ou recluso, o auxílio-reclusão converter-se-á automaticamente em pensão, calculada de acôrdo com as normas aplicáveis a êste benefí - ciO. Artigo 25 - O auxílio-reclusão será requerido pela pessoa que se encontrar na chefia da família do segurado detento ou recluso e comprovar:
 
@@ -205,11 +205,11 @@ Capítulo V DO AUXÍLIO NATALIDADE tigo 29 - Auxílio-natalidade é o benefício
 
 13.
 
-**§ 19** - O auxílio-natalidade é igual a 50% (cinquenta por cento) do vencimento de que trata o $ 19 do artigo 79.
+**§ 1º** - O auxílio-natalidade é igual a 50% (cinquenta por cento) do vencimento de que trata o $ 19 do artigo 79.
 
-**§ 29** - No caso do nacimento de mais de um filho do segurado, serao devidos tantos auxílios-natalidade quantos forem os filhos nascidos.
+**§ 2º** - No caso do nacimento de mais de um filho do segurado, serao devidos tantos auxílios-natalidade quantos forem os filhos nascidos.
 
-**§ 30** - A gestante nao segurada, habilitada como benefici ária do segurado à época do seu falecimento, quer na condição de espôsa, quer na de companheira, terá di - reito ao recebimento do auxílio-natalidade, desde que o parto ocorra até 300 (trezentos) dias, no máximo, após a morte do segurado.
+**§ 3º** - A gestante nao segurada, habilitada como benefici ária do segurado à época do seu falecimento, quer na condição de espôsa, quer na de companheira, terá di - reito ao recebimento do auxílio-natalidade, desde que o parto ocorra até 300 (trezentos) dias, no máximo, após a morte do segurado.
 
 **§ 49** - Considera-se parto, para os efeitos dêste artigo, o evento ocorrido a partir do 60 (sexto) mês de gestação. $ 59 - O auxílio-natalidade deverá ser requerido no prazo de 180 (cento e oitenta) dias, a contar da da- lo parto, sob pena de prescrição. Para comprovação da exigência referida no $ 39 do artigo terior, a gestante não segurada deverá apresentar ao o médico, declarando a data da efetivação do parto e cer do segurado.
 
@@ -249,9 +249,9 @@ IV - a remuneração do segurado.
 
 16 . Artigo 35 - O IPEP manterá Setor de Farmácia, para venda de medicamentos aos segurados e seus beneficiários.
 
-**§ 19** - O Setor de Farmácia terá autonomia financeira e contabilidade própria, supervisionada pelo Departamento de Finanças.
+**§ 1º** - O Setor de Farmácia terá autonomia financeira e contabilidade própria, supervisionada pelo Departamento de Finanças.
 
-**§ 29** - O funcionamento do Setor de Farmácia será disci plinado pelas normas aprovadas pelo Conselho Deli berativo do IPEP e os seus servidores serão regidos pela Legislação Trabalhista. Capitulo VII DA ASSISTÊNCIA ODONTOLÓGICA Artigo 36 - Assistência Odontológica é o conjunto de serviços de odontologia, prestado pelo IPEP aos seus segurados e bene ficiários, compreendendo tratamentos clínico, cirúrgico, endodôntico, protético, odonto-pediátrico e ortodôntico. Artigo 37 - A assistência odontológica será prestada em consultórios do IPEP ou em consultórios particulares credenciados de acôrdo com as normas do artigo 32. Artigo 38 - Serão gratuitos os seguintés serviços odontológicos;
+**§ 2º** - O funcionamento do Setor de Farmácia será disci plinado pelas normas aprovadas pelo Conselho Deli berativo do IPEP e os seus servidores serão regidos pela Legislação Trabalhista. Capitulo VII DA ASSISTÊNCIA ODONTOLÓGICA Artigo 36 - Assistência Odontológica é o conjunto de serviços de odontologia, prestado pelo IPEP aos seus segurados e bene ficiários, compreendendo tratamentos clínico, cirúrgico, endodôntico, protético, odonto-pediátrico e ortodôntico. Artigo 37 - A assistência odontológica será prestada em consultórios do IPEP ou em consultórios particulares credenciados de acôrdo com as normas do artigo 32. Artigo 38 - Serão gratuitos os seguintés serviços odontológicos;
 
 I - exame bucal e preenchimento da respectiva ficha;
 
@@ -331,9 +331,9 @@ VI - ocorrências excepcionais, perfeitamente caracteri zadas e comprovadas, a c
 
 Seção V EMPRÉSTIMO IMOBILIÁRIO Artigo 50 - O empréstimo imobiliário destina-se à construção ou aqui sição de casa própria pelo segurado que não a possuir , bem como à reforma e ampliação de habitação pertencente a segurado que não possuir outro imóvel.
 
-**§ 19** - O empréstimo referido neste artigo poderá ser estendido à aquisição de terreno para construção da casa própria.
+**§ 1º** - O empréstimo referido neste artigo poderá ser estendido à aquisição de terreno para construção da casa própria.
 
-**§ 29** - É vedada a concessão de empréstimo imobiliário pa ra construção ou aquisição de casa própria a segu rado que, sem prévia anuência do IPEP, haja alienado imó vel adquirido com financiamento do IPEP ou do extinto MEP •
+**§ 2º** - É vedada a concessão de empréstimo imobiliário pa ra construção ou aquisição de casa própria a segu rado que, sem prévia anuência do IPEP, haja alienado imó vel adquirido com financiamento do IPEP ou do extinto MEP •
 
 22 . Artigo 51 - O empréstimo imobiliário não poderá ser superior a
 
@@ -365,11 +365,11 @@ II - contribuição mensal do Estado e dos órgãos de sua administração indir
 
 III - contribuição mensal das prefeituras municipais ' do Estado, que mantenham convênios com o IPEP, na forma dêste Regulamento, de valor pelo menos equivalente ao total das contribuições dos seus servidores, de acôrdo com o plano de custeio referido no artigo anterior. Artigo 57 - Para os fins déste Regulamento, entende-se por SALÁRIO- CONTRIBUIÇÃO a soma paga ou devida pelos cofres públi - cos, a título remuneratório, inclusive vencimento, salário, proven - tos de aposentadoria, reforma ou disponibilidade, gratificações, adi cionais ou acréscimo por tempo de serviço, abonos de qualquer espécie, comissões e demais formas de retribuição.
 
-**§ 19** - O salário-contribuição não poderá ser inferior à arti- metade do vencimento referido no § 19 do go 79.
+**§ 1º** - O salário-contribuição não poderá ser inferior à arti- metade do vencimento referido no § 19 do go 79.
 
-**§ 29** - O segurado facultativo contribuirá para o IPEP na base de dôbro do último salário contribuição, po - dendo optar pelo dôbro dos vencimentos ou proventos do cargo que ocupava, a medida em que êstes forem alterados!
+**§ 2º** - O segurado facultativo contribuirá para o IPEP na base de dôbro do último salário contribuição, po - dendo optar pelo dôbro dos vencimentos ou proventos do cargo que ocupava, a medida em que êstes forem alterados!
 
-**§ 39** - Os servidores estaduais segurados, que não percebe rem pelos cofres do Estado, contribuirão para IPEP na base do duplo do valor correspondente ao nível de vencimentos pelo qual devam ser calculados seus proventos de aposentadoria.
+**§ 3º** - Os servidores estaduais segurados, que não percebe rem pelos cofres do Estado, contribuirão para IPEP na base do duplo do valor correspondente ao nível de vencimentos pelo qual devam ser calculados seus proventos de aposentadoria.
 
 25.
 
@@ -415,11 +415,11 @@ II - as reservas matemáticas dos pecúlios facultativos e planos de poupança;
 
 III - as reservas de contingência ou o "deficit" técnicO -
 
-**§ 19** - As reservas matematicas do plano previdencial constituem os valores, ao fim de cada exercício, dos compromissos assumidos pelo : IPEP, relativamente aos beneficiários em gôzo de prestações.
+**§ 1º** - As reservas matematicas do plano previdencial constituem os valores, ao fim de cada exercício, dos compromissos assumidos pelo : IPEP, relativamente aos beneficiários em gôzo de prestações.
 
 29 :
 
-**§ 29** - As reservas matemáticas dos pecúlios faculcativos e planos de poupança representam o excesso do operações, sóbre o valor dos compromissos dos pelos segurados abrangidos.
+**§ 2º** - As reservas matemáticas dos pecúlios faculcativos e planos de poupança representam o excesso do operações, sóbre o valor dos compromissos dos pelos segurados abrangidos.
 
 **§ 39** - As reservas de contingência ou o "deficit" técnico representam, respectivamente, o exces so ou a deficiência de cobertura no ativo das re servas matemáticas.
 
@@ -463,11 +463,11 @@ b) - Divisão de Financiamentos Imobiliários (DIMÓVEL)
 
 31.
 
-**§ 19** - O Regimento Interno do IPEP, atendendo às necessidades dos serviços, definira as atribuições específicas das divisões indicadas neste artigo, bem como as seções que as integrarão e respectivas tribuições, observada a competência de cada órgão bá sico, estabelecida no Capítulo seguinte.
+**§ 1º** - O Regimento Interno do IPEP, atendendo às necessidades dos serviços, definira as atribuições específicas das divisões indicadas neste artigo, bem como as seções que as integrarão e respectivas tribuições, observada a competência de cada órgão bá sico, estabelecida no Capítulo seguinte.
 
-**§ 29** - O Presidente do IPEP, o Chefe do Gabinete os Diretores de Departamento são nomeados pe lo Governador do Estado, sendo nomeados ou designa - dos pelo Presidente do IPEP, conformé o caso, os titulares dos demais cargos e funções de chefia e asses soramento.
+**§ 2º** - O Presidente do IPEP, o Chefe do Gabinete os Diretores de Departamento são nomeados pe lo Governador do Estado, sendo nomeados ou designa - dos pelo Presidente do IPEP, conformé o caso, os titulares dos demais cargos e funções de chefia e asses soramento.
 
-**§ 39** - O Presidente do IPEP designará, entre os seus servidores, os substitutos eventuais de todos os titulares referidos no parágrafo anterior, no caso de impedimentos que não ultrapassem 60 (essenta ) dias, competindo ao Governador do Estado a designa - ção de substitutos eventuais para os titulares que lhe cabe nomear, quando de impedimentos que ultrapas sem o prazo aqui estabelecido.
+**§ 3º** - O Presidente do IPEP designará, entre os seus servidores, os substitutos eventuais de todos os titulares referidos no parágrafo anterior, no caso de impedimentos que não ultrapassem 60 (essenta ) dias, competindo ao Governador do Estado a designa - ção de substitutos eventuais para os titulares que lhe cabe nomear, quando de impedimentos que ultrapas sem o prazo aqui estabelecido.
 
 32 .
 
@@ -489,9 +489,9 @@ VI - Chefe da Procuradoria Juridica do IPEP,
 
 VII - Presidente da Associação dos Servidores Públicos do Estado da Paraíba (ASPEP).
 
-**§ 19** - Os membros do CONDEL serão substituídos, em suas faltas e impedimentos, pelos representantes que designarem.
+**§ 1º** - Os membros do CONDEL serão substituídos, em suas faltas e impedimentos, pelos representantes que designarem.
 
-**§ 29** - O Diretor da Divisão de Expediente e Estatística é o Secretário do CONDEL. Artigo 75 - Compete ao CONDEL deliberar sôbre:
+**§ 2º** - O Diretor da Divisão de Expediente e Estatística é o Secretário do CONDEL. Artigo 75 - Compete ao CONDEL deliberar sôbre:
 
 I - Regimento Interno do IPEP e suas alterações;
 
@@ -513,9 +513,9 @@ VIII - Operações de assistência financeira que se enquadrarem no inciso VI do
 
 IX - Propostas de alterações dêste Regulamento.
 
-**§ 19** - Além das atribuições indicadas nos incisos dêste artigo, o CONDEL exercerá funções de contrôle fiscalização gerais, facultando-se a qualqeur dos seus membros o acesso a serviços e informações do IPEP, cientificado o seu Presidente.
+**§ 1º** - Além das atribuições indicadas nos incisos dêste artigo, o CONDEL exercerá funções de contrôle fiscalização gerais, facultando-se a qualqeur dos seus membros o acesso a serviços e informações do IPEP, cientificado o seu Presidente.
 
-**§ 29** - São sujeitas à homologação do Governador do Estado as deliberações do CONDEL sobre:
+**§ 2º** - São sujeitas à homologação do Governador do Estado as deliberações do CONDEL sobre:
 
 I - Planos e Programas Anuais de trabalho do IPEP respectivas alterações;
 
@@ -531,7 +531,7 @@ VI - Alterações dêste Regulamento.
 
 34. tigo 76 - o CONDEL reunir-se-á, ordinariamente, pelo menos uma vez por mês e, extraordinariamente, quando convocado pelo esidente do IPEP ou pela maioria dos seus membros.
 
-**§ 19** - As reuniões do CONDEL serão presididas por um dos seus membros, indicado em sistema de rodísio e a- clamado no início de cada reunião.
+**§ 1º** - As reuniões do CONDEL serão presididas por um dos seus membros, indicado em sistema de rodísio e a- clamado no início de cada reunião.
 
 **§ 29** - As reuniões somente tratarão de matéria incluída na respectiva pauta, com antecedência mínima de 24 (vinte e quatro) horas, salvo deliberação unânime de todos os membros presentes. S 39 - As matérias objeto de deliberação do CONDEL devem ser previamente examinadas pelos órgãos técnicos do IPEP, cuja opinião constará de parecer escrito do Pre sidente.
 
@@ -661,9 +661,9 @@ II - SUPLEMENTAR, integrado pelos atuais cargos, funções é emprêgos do extin
 
 **Parágrafo único** - Além do concurso público, constituem re quisitos essenciais ao provimento dos cargos de que trata êste artigo os previstos para cargos da mesma denominação, na Lei no. 3.625, de 31 de agosto de 1970. Artigo 95 - Ressalvada a competência do Governador do Estado, os atos de admissão e exoneração de servidores do IPEP compe tem ao seu Presidente e serão obrigatóriamente publicados no Diário Oficial do Estado.
 
-**§ 19** - A admissão de pessoal, a qualquer título, depende da existência de vaga e prévia autorização do Governador do Estado.
+**§ 1º** - A admissão de pessoal, a qualquer título, depende da existência de vaga e prévia autorização do Governador do Estado.
 
-**§ 29** - A admissão em desacôrdo com o disposto neste arti go será nula e a autoridade que a houver determi\_ nado responderá pelos encargos financeiros dela decorren tes . Artigo 96 - Para atender a encargos de chefia, assessoramento, secretariado e outros, o Regimento Interno do IPEP, observado o Anexo III dêste Regulamento, definirá o número de funções gratificadas, cujo exercício será privativo dos funcionários do IPEP e não constituirá emprêgo.
+**§ 2º** - A admissão em desacôrdo com o disposto neste arti go será nula e a autoridade que a houver determi\_ nado responderá pelos encargos financeiros dela decorren tes . Artigo 96 - Para atender a encargos de chefia, assessoramento, secretariado e outros, o Regimento Interno do IPEP, observado o Anexo III dêste Regulamento, definirá o número de funções gratificadas, cujo exercício será privativo dos funcionários do IPEP e não constituirá emprêgo.
 
 **Parágrafo único** - O valor da função gratificada será somado aos vencimentos do servidor, enquanto êste exercê-la.
 
@@ -677,7 +677,7 @@ Capítulo II DO APROVEITAMENTO, NO QUADRO PERMANENTE, DOS ATUAIS OCUPANTES DO QU
 
 TÍtulo III DISPOSIÇÕES GERAIS E TRANSITÓRIAS Artigo 103 - O IPEP gozará de tôdas as prerrogativas legais ineren - tes aos órgãos da administração do Estado, inclusive a ' de isenção de custas e emolumentos judiciais. Artigo 104 - As custas e emolumentos devidos pela lavratura, transcrição, inscrição, registro e averbação de contratos , pactos adjetos e aditivos relacionados com financiamentos imobiliá - rios do IPEP serão cobrados à razão de 25% (vinte e cinco por cento) do valor previsto no Regimento de Custas do Estado. Artigo 105 - Observado o disposto neste artigo e desde que o número de servidores municipais incorporados, em cada caso, ao quadro de segurados do IPEP atenda às limitações técnico-atuariais, o IPEP poderá estender o plano de seguridade social de que trata êste Regulamento aos servidores dos Municípios do Estado e firmar convê - nios com as respectivas Prefeituras.
 
-**§ 19** - A celebração dos convênios de que se trata depende da existência de lei municipal autorizando a prestação de garantia do recolhimento pelas Prefeituras, estabelecendo a inscrição imediata e obrigatória dos segura - dos mencionados no inciso VIII do artigo 39, e obrigando a aceitação irrevogável do disposto nos parágrafos se - guintes.
+**§ 1º** - A celebração dos convênios de que se trata depende da existência de lei municipal autorizando a prestação de garantia do recolhimento pelas Prefeituras, estabelecendo a inscrição imediata e obrigatória dos segura - dos mencionados no inciso VIII do artigo 39, e obrigando a aceitação irrevogável do disposto nos parágrafos se - guintes.
 
 45 -
 

@@ -75,7 +75,7 @@ a) o estímulo no necessitado, fazendo-o participar ativanente los rojetos die r
 
 e) e ardílio ratental, plato so anino in - levourazal para não prejuliear o tratrosto Indicado nos leis itons anterioros.
 
-**§ 20** - A orientação técnica das obras sociais consiste em:
+**§ 2º** - A orientação técnica das obras sociais consiste em:
 
 a) realização de pesquisas, afim de verificar se a instituição particular que requer matrícula é dirigida por pessoas capazes e de reconhecida idoneidade moral, está aparelhada para atingir os fins determinados nos estatutos e tem finalidade que corresponda às necessidades do meio social a que se destina;
 

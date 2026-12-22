@@ -57,15 +57,15 @@ II - Órgãos Setoriais
 
 III - Órgãos Seccionais Artigo 49 - Compõem o Sistema Estadual de Planeja mento todos os órgãos da administração direta e indireta do Estado, bem como as Fundações instituídas pelo poder público estadu - al, incumbidos especificamente das atividades discriminadas no ar tigo 18 desta Lei.
 
-**§ 19** - A Secretaria do Planejamento e Coordenação ama e as Assessorias de Planejamen Geral é o órgão centi to das demais Secretarias sao seus orgaos setoriais.
+**§ 1º** - A Secretaria do Planejamento e Coordenação ama e as Assessorias de Planejamen Geral é o órgão centi to das demais Secretarias sao seus orgaos setoriais.
 
-**§ 29** - São órgãos seccionais do Sistema as unidades que, em cada entidade da Administração Indireta e Fundações, exerçam as funções definidas no artigo 19 desta Lei.
+**§ 2º** - São órgãos seccionais do Sistema as unidades que, em cada entidade da Administração Indireta e Fundações, exerçam as funções definidas no artigo 19 desta Lei.
 
 - 3 -
 
-**§ 39** - Os órgãos componentes do Sistema receberão orientação normativa e técnica do órgão central, sem prejuízo de sua subordinação administrativa ao órgão ou entidade em cuja estrutura estejam integrados.
+**§ 3º** - Os órgãos componentes do Sistema receberão orientação normativa e técnica do órgão central, sem prejuízo de sua subordinação administrativa ao órgão ou entidade em cuja estrutura estejam integrados.
 
-**§ 49** - A articulação entre o órgão central e os ór gãos seccionais se fará por intermédio dos órgãos setoriais das secretarias a que estiverem vinculados. Artigo 50 - Ao órgão central do Sistema compete a coordenação geral das atividades de planejamento, cabendo-lhe, pri mordialmente:
+**§ 4º** - A articulação entre o órgão central e os ór gãos seccionais se fará por intermédio dos órgãos setoriais das secretarias a que estiverem vinculados. Artigo 50 - Ao órgão central do Sistema compete a coordenação geral das atividades de planejamento, cabendo-lhe, pri mordialmente:
 
 I - articular-se com o Sistema Federal de Planejamento, ao nível de seu órgão central, visando compatibilizar e integrar as ações do planejamento estadual às diretrizes nacionais de desenvolvimento;
 
@@ -115,9 +115,9 @@ IX - zelar pela articulação entre o órgão central e os órgãos seccionais d
 
 X - desenvolver outras atividades compatíveis com o Sistema, na forma que lhes for determi nada pelo órgão central.
 
-**§ 19** - Aos órgãos setoriais cabe, também, articular-se com os órgãos federais correspondentes visando à formulação de política setorial integrada e harmônica.
+**§ 1º** - Aos órgãos setoriais cabe, também, articular-se com os órgãos federais correspondentes visando à formulação de política setorial integrada e harmônica.
 
-**§ 29** - Poderão ainda os órgãos setoriais articular-se através do órgão central do Sistema para o atingimento dos objetivos contidos no artigo 29. Artigo 79 - Aos órgãos seccionais do Sistema com petem, em suas respectivas áreas, as atividades relacionadas no artigo 19 e, ainda, a observância do artigo 69 nos ítens que lhes couber, articulando-se com o órgão setorial respectivo e. através deste, com o órgão central. Artigo 90 - Constituem instrumentos básicos para o funcionamento do Sistema Estadual de Planejamento:
+**§ 2º** - Poderão ainda os órgãos setoriais articular-se através do órgão central do Sistema para o atingimento dos objetivos contidos no artigo 29. Artigo 79 - Aos órgãos seccionais do Sistema com petem, em suas respectivas áreas, as atividades relacionadas no artigo 19 e, ainda, a observância do artigo 69 nos ítens que lhes couber, articulando-se com o órgão setorial respectivo e. através deste, com o órgão central. Artigo 90 - Constituem instrumentos básicos para o funcionamento do Sistema Estadual de Planejamento:
 
 I - Plano de Ação do Governo;
 
@@ -131,13 +131,13 @@ V - Programação Financeira de Desembolso;
 
 VI - Planos, Programas e Projetos Especiais. Artigo 99 - Fica transformado em Conselho de Desenvolvimento Estadual-CDE, o Conselho de Desenvolvimento Econô- de mico da Paraíba, criado pela Lei nº 3.787, de 14 de julho 1975.
 
-**§ 19** - O Conselho de Desenvolvimento Estadual tem como finalidade assessorar o Governador na formulação de políticas, estratégias e arretindo para e desenvolvimento do Estado e terá o seu regimento aprovado por Decreto do Poder Executivo.
+**§ 1º** - O Conselho de Desenvolvimento Estadual tem como finalidade assessorar o Governador na formulação de políticas, estratégias e arretindo para e desenvolvimento do Estado e terá o seu regimento aprovado por Decreto do Poder Executivo.
 
-**§ 29** - O CDE, presidido pelo Governador do Estado, tem como membros permanentes os Secretários de Estado.
+**§ 2º** - O CDE, presidido pelo Governador do Estado, tem como membros permanentes os Secretários de Estado.
 
 - 6 -
 
-**§ 39** - O Secretario do Planejamento e Coordenação Geral é o Secretário Geral do Conselho. Artigo 10 - Fica criada, com personalidade jurídica de direito privado e supervisionada pela Secretaria do Planejamento e Coordenação Geral, a Fundação Instituto de Planejamento da Paraiba - FIPIAN, com a finalidade de promover e realizar estudos e pesquisas econômico-sociais, levantamentos estatisticos e de apoiar a Secretaria do Planejamento e Coordenação Geral na elabora ção dos instrumentos básicos do Sistema Estadual de Planejamento. Artigo 11 - Fica criada empresa sob a denominação de Companhia de Processamento de Dados da Paraíba - CODATA, vincula da à Secretaria do Planejamento e Coordenação Geral, com personali dade Jurídica de direito privado e a finalidade de realizar o processamento eletrônico de informações.
+**§ 3º** - O Secretario do Planejamento e Coordenação Geral é o Secretário Geral do Conselho. Artigo 10 - Fica criada, com personalidade jurídica de direito privado e supervisionada pela Secretaria do Planejamento e Coordenação Geral, a Fundação Instituto de Planejamento da Paraiba - FIPIAN, com a finalidade de promover e realizar estudos e pesquisas econômico-sociais, levantamentos estatisticos e de apoiar a Secretaria do Planejamento e Coordenação Geral na elabora ção dos instrumentos básicos do Sistema Estadual de Planejamento. Artigo 11 - Fica criada empresa sob a denominação de Companhia de Processamento de Dados da Paraíba - CODATA, vincula da à Secretaria do Planejamento e Coordenação Geral, com personali dade Jurídica de direito privado e a finalidade de realizar o processamento eletrônico de informações.
 
 Parágrafo Único - Serão usuários da CODATA os órgãos da Administração direta e indireta do Estado, bem como as fun dações criadas pelo Poder Público Estadual, salvo quando impossível o atendimento da demanda, hipótese em que os usuários poderão contratar serviços de terceiros, obedecida a legislação pertinente. Artigo 12 - Como órgão normativo e para definir as políticas e diretrizes de informática e processamento eletrônico de dados do setor público estadual, fica criado o Conselho Superior de Informática do Estado da Paraíba - CONSIP. Artigo 13 - Integra o Conselho Superior de Informá tica do Estado da Paraíba:
 

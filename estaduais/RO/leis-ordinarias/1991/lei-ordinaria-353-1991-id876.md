@@ -45,9 +45,9 @@ III - 25% (vinte e cinco por cento) até 28 de fevereiro de 1992.
 
 **Art. 3º** - As disposições contidas no artigo anterior não geram direito a restituição de importância já recolhida.
 
-**Art. 49** - O disposto no artigo 10 entra em vigor a partir de 1º de janeiro de 1992.
+**Art. 4º** - O disposto no artigo 10 entra em vigor a partir de 1º de janeiro de 1992.
 
-**Art. 50** - Esta Lei entra em vigor na da ta de sua publicação.
+**Art. 5º** - Esta Lei entra em vigor na da ta de sua publicação.
 
 03.
 

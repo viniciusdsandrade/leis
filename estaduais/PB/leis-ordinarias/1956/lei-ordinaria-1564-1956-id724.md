@@ -25,13 +25,13 @@ O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta 
 
 **Art. 2º** - Se a indústria não tiver similar no Estado, utilizar matéria prima local e o capital de investimen to fôr superior a 0} 15.000.000,00 (quinze milhões de cruzeiros) o prazo da 1senção será de 10 (dez) anos; se superior a f..... 10,000.000,00 (dez milhões de cruzeiros), de 8 (o1tc) anos; se superior a ($ 3.000.000,00 (três milhões de cruzeiros), de 5(cin co) anos, e se inferior a esta última quantia, de 3(três) anos.
 
-**§ 10** - Havendo indústria sirilar, a isenção se rá de 10 (dez) anos, se o capital fôr superior a f$ 30.000.000,00 (trinta milhões de cruzeiros); por 5 (cinco) anos, se o capita fôr superior a ($ 20.000.000,00 (vinte milhões de cruzeiros); e por 3 (três) anos, se superior a l$ 3.000.000,00 (três milhões de cruzeiros).
+**§ 1º** - Havendo indústria sirilar, a isenção se rá de 10 (dez) anos, se o capital fôr superior a f$ 30.000.000,00 (trinta milhões de cruzeiros); por 5 (cinco) anos, se o capita fôr superior a ($ 20.000.000,00 (vinte milhões de cruzeiros); e por 3 (três) anos, se superior a l$ 3.000.000,00 (três milhões de cruzeiros).
 
 PUBLICADA NO DIARIO OFICIAL DE 27-OUTUBRO-1956 GABINETE CIVIL, 27-OUTUBRO-1956. (Joacil de Brito Pereira) SECRETARIO DO GOVERN
 
 - 2 -
 
-**§ 20** - Não utilizando matéria prima do Estado, a indústria gozará dos favores acima enumerados, reduzidos à me tade os prazos de isenção, desde que satisfaça às condições des ta Lei.
+**§ 2º** - Não utilizando matéria prima do Estado, a indústria gozará dos favores acima enumerados, reduzidos à me tade os prazos de isenção, desde que satisfaça às condições des ta Lei.
 
 **Art. 3º** - Os pedidos de isenção, devidamente instruídos, deverão ser dirigidos ao Governador do Estado, ma- nifestendo-se sôbre os mesmos a Secretaria das Finanças.
 

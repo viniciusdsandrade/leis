@@ -45,7 +45,7 @@ III - transporte sob os aspectos do uso adequado.
 
 **Art. 4°** As ações governamentais para a implementação do disposto nesta Lei, ou dela decorrentes, serão coordenadas pela Secretaria de Estado da Segurança e da Defe~OCia1.
 
-**§ 10** - Deverão participar e cooperar com a Secretaria de Estado da Segurança e da Defesa Social todos os órgãos públicos estaduais, e, em especial:
+**§ 1º** - Deverão participar e cooperar com a Secretaria de Estado da Segurança e da Defesa Social todos os órgãos públicos estaduais, e, em especial:
 
 I - Instituto de Pesos e Medidas do Estado da Paraíba - IPEM;
 
@@ -189,15 +189,15 @@ Seção 11 Das Condições de uso e Revenda
 
 **Art. 14.** O uso indevido do "P - 13" tipifica infração, punível administrativamente, sem prejuízo das sanções civis e criminais aplicáveis.
 
-**§ 10** Considera-se indevido qualquer uso do bótão "P - 13" que não o exclusivamente doméstico.
+**§ 1º** Considera-se indevido qualquer uso do bótão "P - 13" que não o exclusivamente doméstico.
 
-**§ 20** Na mesma pena incorre quem vender ou de qualquer forma contribuir para o uso indevido.
+**§ 2º** Na mesma pena incorre quem vender ou de qualquer forma contribuir para o uso indevido.
 
 **Art. 15.** A requalificação é um processo de avaliação do estado de um recipiente transportável de aço para gás liquefeito de petróleo (GLP).
 
-**§ 10** Considera-se rejeitado todo o recipiente que não se encontrar em condições para o enchimento, apresentando não conformidade com normas da Associação Brasileira de Normas Técnicas.
+**§ 1º** Considera-se rejeitado todo o recipiente que não se encontrar em condições para o enchimento, apresentando não conformidade com normas da Associação Brasileira de Normas Técnicas.
 
-**§ 20** Todo recipiente rejeitado deverá, conforme o caso, ser reparado pela manutenção, requalificado ou destruído.
+**§ 2º** Todo recipiente rejeitado deverá, conforme o caso, ser reparado pela manutenção, requalificado ou destruído.
 
 **Art. 16.** O processo de requalificação determinará se o recipiente continuará em uso, ou não.
 
@@ -243,15 +243,15 @@ III - as distribuidoras que operam no Estado da Paraíba deverão no prazo de 90
 
 **Art. 27.** Os revendedores e veículos distribuidores de gás GLP deverão dispor de balança decimal em perfeito estado de conservação e funcionamento, aferida pelo INMETRO para pesagem do gás comercializado.
 
-**§ 10** Nos locais de revenda e nos veículos de distribuição deverão ser afixada placa visível para o consumidor indicando o preço do quilograma de gás.
+**§ 1º** Nos locais de revenda e nos veículos de distribuição deverão ser afixada placa visível para o consumidor indicando o preço do quilograma de gás.
 
-**§ 20** O peso dos botijões de gás GLP (tara) deverá estar gravado de f',rma clara e indelével no seu corpo.
+**§ 2º** O peso dos botijões de gás GLP (tara) deverá estar gravado de f',rma clara e indelével no seu corpo.
 
 **Art. 28.** Os revendedores pesarão, no ato da venda, o botijão comercializado a fim de que o consumidor certifique-se da quantidade de gás bquido contida no recipiente.
 
-**§ 10** No caso de troca de botijão vazio por cheio, o revendedor deverá pesar cada recipiente que está recebendo e informar seu peso ao consumidor.
+**§ 1º** No caso de troca de botijão vazio por cheio, o revendedor deverá pesar cada recipiente que está recebendo e informar seu peso ao consumidor.
 
-**§ 20** Caso o peso do botijão vazio ultrapasse o peso nele gravado, o revendedor deverá abater o peso a maior da quantidade de gás que está sendo ,endida.
+**§ 2º** Caso o peso do botijão vazio ultrapasse o peso nele gravado, o revendedor deverá abater o peso a maior da quantidade de gás que está sendo ,endida.
 
 CAPITULO III DISPOSIÇÕES FINAIS
 

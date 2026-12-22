@@ -41,11 +41,11 @@ V - CARREIRA - agrupamento de classes escalo- a hierarquia, dentro de um cargo e
 
 VI - CLASSE - Conjunto de parcelas escalona- das em um cargo, constituindo-se de graus de acesso na carreira.
 
-**Art. 39** - Os cargos que compõem o Quadro de Salários dos Servidores do Departamento Estadual Cargos e DETRAN são de carreira, formados de quatro de Trânsito - classes, e em comissão, de acordo com os anexos a esta Lel Complementar.
+**Art. 3º** - Os cargos que compõem o Quadro de Salários dos Servidores do Departamento Estadual Cargos e DETRAN são de carreira, formados de quatro de Trânsito - classes, e em comissão, de acordo com os anexos a esta Lel Complementar.
 
 #### CAPÍTULO II DO QUADRO GERAL DE PESSOAL - O Quadro Geral de Pessoal do
 
-**Art. 40** Departamento Estadual de Trânsito - DETRAN é composto por carreira, de caráter efetivo e permanente, e por cargos de e funções de confiança, sendo, comissão OS ocupacionais distribuídos primeiros, integrantes de grupos em classes de carreira, da seguinte forma:
+**Art. 4º** Departamento Estadual de Trânsito - DETRAN é composto por carreira, de caráter efetivo e permanente, e por cargos de e funções de confiança, sendo, comissão OS ocupacionais distribuídos primeiros, integrantes de grupos em classes de carreira, da seguinte forma:
 
 a) CARGOS DE CARREIRA - PROVIMENTO EFETIVO GRUPO I - GRUPO OCUPACIONAL TÉCNICO SUPERIOR: composto por servidores de nível superior para a execução de dos mais elevados graus de complexi- tarefas especializadas dade e responsabilidade: - Administrador; - Analista de Sistema; - Arquiteto;
 
@@ -59,7 +59,7 @@ b) CARGOS ISOLADOS - PROVIMENTO EM COMISSÃO - Diretor-Geral; - Diretor-Geral Ad
 
 c) FUNÇÕES DE CONFIANÇA - Presidente de Comissão; - Chefe de Seção/Núcleo - Membro de Comissão; - Secretária de Gabinete I; - Secretária de Gabinete II; - Motorista de Gabinete I; - Motorista de Gabinete II; - Assistente de Secretária I; Assistente de Secretária II; - Chefe de Seção - CIRETRAN de lª Categoria; - Chefe de Seção - CIRETRAN de 2ª Categoria; - Chefe de Seção - CIRETRAN de 3ª Categoria; - Recepcionista; - Subchefe. efetivo
 
-**Art. 59** - Os cargos de provimento serão organizados em carrei- artigo anterior constantes do ras, no quadro permanente, com a seguinte estrutura:
+**Art. 5º** - Os cargos de provimento serão organizados em carrei- artigo anterior constantes do ras, no quadro permanente, com a seguinte estrutura:
 
 I - classe especial;
 
@@ -139,13 +139,13 @@ IV - 1a classe - 40%.
 
 **Art. 17** - As promoções por merecimento depen- prova de habilitação, observada a ordem de classifi- dem de cação dos candidatos.
 
-**§ 10** - Perderá o direito à promoção por merecimento o servidor que:
+**§ 1º** - Perderá o direito à promoção por merecimento o servidor que:
 
 I - nos últimos 03 (três) anos houver sofrido pena disciplinar; de 20 (vinte)
 
 II - tiver faltado por mais dias consecutivos ou alternados dentro do período do intersticio, injustificadamente.
 
-**§ 29** - Perderá o direito à promoção por antigüidade o servidor que:
+**§ 2º** - Perderá o direito à promoção por antigüidade o servidor que:
 
 I - durante o interstício tiver faltado por mais de 20 (vinte) dias consecutivos ou alternados, injustificadamente;
 

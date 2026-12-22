@@ -25,7 +25,7 @@ O Presidente da ASSEMBLÉIA LEGISLATIVA faz saber que o Poder Legislativo decret
 
 **Art. 168** - As emendas são supressivas, aglutina- tivas, substitutivas, aditivas e modificativas.
 
-**§ 10** - Emenda Supressiva: é a que manda erradicar qualquer parte da outra proposição.
+**§ 1º** - Emenda Supressiva: é a que manda erradicar qualquer parte da outra proposição.
 
 **§ 20** - Emenda Aglutinativa: é a que resulta da fusão de outras emendas ou destas com o texto, por transação tendente à aproximação dos respectivos objetos. $ 3º - Emenda Substitutiva: é a apresentada como sucedânea a parte de outra proposição, denominando-se "substitutivo" quando alterar, substancial ou formalmente, em seu conjunto; considera-se formal a alteração que vise exclusivamente ao aperfeiçoamento da técnica legislativa.
 

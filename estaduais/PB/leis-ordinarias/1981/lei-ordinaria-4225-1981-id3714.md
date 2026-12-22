@@ -23,9 +23,9 @@ O Presidente da Assembleia Legislativa faz saber que o Poder Legislativo do Esta
 
 **Art. 1º** - A remuneração dos Presidentes, Diretores ou Administradores de Empresas Públicas, Sociedades de Economía Mis- será estabelecida pelas Assembléjas Gerais respectivas, não po- ta, dendo, em hipôtese alguna, ultrapassar os vencimentos de Secretário de Estado.
 
-**§ 10** - A Assembléta Geral poderá conceder gratificação aos Diretores ou Adiinistradores quando o balanço acusar (3] - dos superiores devidarente comprovados aos de ano anterior.
+**§ 1º** - A Assembléta Geral poderá conceder gratificação aos Diretores ou Adiinistradores quando o balanço acusar (3] - dos superiores devidarente comprovados aos de ano anterior.
 
-**§ 20** - A gratificação a que se refere o paragrafo anterior, em hipotese alguna, podera excedar a l/3 (us terço) da remuneração.
+**§ 2º** - A gratificação a que se refere o paragrafo anterior, em hipotese alguna, podera excedar a l/3 (us terço) da remuneração.
 
 **Art. 2º** - Esta lei entra ee vigor na data de publicação, revogadas as disposições es contrario. Paço da Assembleta Legislatiya do Estado da Paral ba, em João Pessoa, 30 de janeiro de 1981. Evalde Conçalves / PRESIDENTE EgTaro SECRETARIął Madruga Mutale Mucio Wanderley Sátypo 20 SECRETARIO
 

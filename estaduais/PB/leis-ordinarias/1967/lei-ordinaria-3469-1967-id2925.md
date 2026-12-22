@@ -37,11 +37,11 @@ PUBLICADO NO D. OFICIAL DESTA DATA Em 3^1
 
 **Art. 4º** - O pessoal do extinto Departamento de A - guas e Esgôtos da Capital indicado a prestar serviços ao SANECAP poderá , a qualquer tempo, optar entre ser pôsto à sua disposição, sem a perda d o vínculo funcional de servidor público, ou integrar-se no quadro da empresa, sob o regime da legislação trabalhista.
 
-**§ 19** - O servidor que optar pelo regime da legisla - ção trabalhista terá direito à contagem do tempo de serviço público anterior, até o máximo de cinco (5) anos, para efeito de estabilidade e indenização no caso de despedida.
+**§ 1º** - O servidor que optar pelo regime da legisla - ção trabalhista terá direito à contagem do tempo de serviço público anterior, até o máximo de cinco (5) anos, para efeito de estabilidade e indenização no caso de despedida.
 
-**§ 29** - Ao pessoal que optar pelo regime jurídico do servidor público o SANECAP assegurará, exclusivamente, o pagamento d e seus vencimentos.
+**§ 2º** - Ao pessoal que optar pelo regime jurídico do servidor público o SANECAP assegurará, exclusivamente, o pagamento d e seus vencimentos.
 
-**§ 39** - A qualquer tempo o SANECAP poderá devol - ver ao serviço público estadual o servidor que optar pelo regime do Estatuto dos Funcionários.
+**§ 3º** - A qualquer tempo o SANECAP poderá devol - ver ao serviço público estadual o servidor que optar pelo regime do Estatuto dos Funcionários.
 
 **Art. 5º** - É o Poder Executivo autorizado a abrir o
 

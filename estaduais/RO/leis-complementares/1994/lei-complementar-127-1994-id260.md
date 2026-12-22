@@ -53,7 +53,7 @@ III - progressão vertical por titulação profissional.
 
 **Art. 60** - A progressão vertical por ti tulação profissional, é a passagem do servidor para novo posi cionamento na carreira, na referência inicial da nova classe, após obtenção e comprovação de capacitação e habilitação pro fissional exigida em lei, existência de vaga e o interesse e conveniência da administração pública.
 
-**§ 10** - A progressão de que trata este artigo dar-se-á a qualquer tempo, desde que o servidor hajaven cido o estágio probatório.
+**§ 1º** - A progressão de que trata este artigo dar-se-á a qualquer tempo, desde que o servidor hajaven cido o estágio probatório.
 
 **§ 2°** - Em nenhma hipótese, uma mesma ti tulação profissional poderá ser utilizada em mais de uma forma de progressão
 

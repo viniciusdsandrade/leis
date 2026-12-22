@@ -29,7 +29,7 @@ O GOVERNADOR DO ESTADO DE RONDONIA , faço saber que a Assembléia Legislativa d
 
 **Art. 3º** - Para os efeitos desta Lei Complementar, servidor público é a pessoa legalmente investida em cargo público.
 
-**Art. 49** - Cargo público é o conjunto de atribuições e responsabilidades de natureza permanente cometida ou cometíveis a servidor público, com denominação própria, quantida de certa, prevista em lei e pagamento pelos cofres públicos, de pro vimento em caráter efetivo ou em comissão.
+**Art. 4º** - Cargo público é o conjunto de atribuições e responsabilidades de natureza permanente cometida ou cometíveis a servidor público, com denominação própria, quantida de certa, prevista em lei e pagamento pelos cofres públicos, de pro vimento em caráter efetivo ou em comissão.
 
 G0AFBHO DO BELVDO DE 26121500/292 ВОЛЕВИУВОВІУ LE O TER DE 08 D pE 20 pRE DE RETOR 00 T Sostener sersion bonrien ere tenson jenenen Puntarior estanteriere o sesteor unico con genentoene Erase ane este aterras en en contarsor
 
@@ -37,17 +37,17 @@ GOVERNO DO ESTADO DE RONDÔNIA
 
 02.
 
-**Art. 50** - Os cargos públicos, acessí veis a todos os brasileiros, são criados por lei, com denominação pró pria e vencimento pago pelos cofres públicos, para provimento em ca ráter efetivo ou em comissão. $ 10 - Os cargos públicos de provi mento efetivo serão organizados em grupos ocupacionais. S 29 - VETA DO •
+**Art. 5º** - Os cargos públicos, acessí veis a todos os brasileiros, são criados por lei, com denominação pró pria e vencimento pago pelos cofres públicos, para provimento em ca ráter efetivo ou em comissão. $ 10 - Os cargos públicos de provi mento efetivo serão organizados em grupos ocupacionais. S 29 - VETA DO •
 
-**Art. 69** - É vedado atribuir ao servi dor público outros serviços, além dos inerentes ao cargo de que se ja o titular, salvo quando designado para o exercício de cargo em co missão, função gratificada ou para integrar comissões ou grupos de trabalho.
+**Art. 6º** - É vedado atribuir ao servi dor público outros serviços, além dos inerentes ao cargo de que se ja o titular, salvo quando designado para o exercício de cargo em co missão, função gratificada ou para integrar comissões ou grupos de trabalho.
 
-**Art. 79** - É proibida a prestação de serviços gratuitos, salvo nos casos previstos em lei.
+**Art. 7º** - É proibida a prestação de serviços gratuitos, salvo nos casos previstos em lei.
 
 ### TÍTULO II DO PROVIMENTO, DA VACÂNCIA, DA MOVIMENTAÇÃO E DA SUBSTITUIÇÃO CAPITULO I DO PROVIMENTO
 
 ##### SEÇÃO I DAS DISPOSIÇÕES GERAIS
 
-**Art. 89** - São requisitos básicos pa ra investidura em cargo público:
+**Art. 8º** - São requisitos básicos pa ra investidura em cargo público:
 
 I - a nacionalidade brasileira;
 
@@ -67,7 +67,7 @@ VI - aptidão física e mental, compro vada em inspeção médica;
 
 VII - habilitação em concurso público, salvo quando se tratar de cargos para os quais a lei assim unão. exija. $ 19 - Para o provimento de cargo de natureza técnica exigir-se-á a respectiva habilitação profissional. $ 22 - As pessoas portadores de deficiência é assegurado o direito de se inscrever em concurso público para provimento de cargos, cujas atribuições sejam compatíveis com sua deficiência e o disposto no Art. 79, inciso XXXI, da Constitui ção Federal.
 
-**Art. 99** - O provimento de cargo pú blico far-se-á mediante ato da autoridade competente de cada Poder, do Ministério Público e do Tribunal de Contas.
+**Art. 9º** - O provimento de cargo pú blico far-se-á mediante ato da autoridade competente de cada Poder, do Ministério Público e do Tribunal de Contas.
 
 **Art. 10** - A investidura em cargo pú blico ocorre com a posse.
 
@@ -101,9 +101,9 @@ IX - VETADO •
 
 **Art. 14** - O concurso público tem va lidade de até 02 (dois) anos podendo ser prorrogado uma única vez, por igual periodo.
 
-**§ 19** - As condições de realização do concurso serão fixadas em edital, publicado no Diario Oficial do Es tado e divulgado pelos veículos de comunicação.
+**§ 1º** - As condições de realização do concurso serão fixadas em edital, publicado no Diario Oficial do Es tado e divulgado pelos veículos de comunicação.
 
-**§ 29** - Não se abrirá novo concurso enquanto houver candidato aprovado em concurso anterior com prazo de validade não expirado.
+**§ 2º** - Não se abrirá novo concurso enquanto houver candidato aprovado em concurso anterior com prazo de validade não expirado.
 
 ##### SEÇÃO III DA NOMEAÇÃO
 
@@ -235,15 +235,15 @@ $ 20 - Encontrando-se provido o car go, o servidor exercerá suas atribuições 
 
 **Art. 34** - Reintegração é a reinvesti dura do servidor estável no cargo anteriormente ocupado ou no resul tante de sua transformação, quando invalidada a sua demissão por de cisão administrativa ou judicial, com ressarcimento de todas as van tagens.
 
-**§ 10** - A decisão administrativa que determinar a reintegração é sempre proferida em pedido de reconside ração, em recurso ou em revisão de processo.
+**§ 1º** - A decisão administrativa que determinar a reintegração é sempre proferida em pedido de reconside ração, em recurso ou em revisão de processo.
 
-**§ 29** - Encontrando-se provido o car go, seu eventual ocupante, é reconduzido a seu cargo de origem, sem dis direito a indenização, aproveitado em outro cargo ou posto em ponibilidade remunerada. $ 3º - Na hipótese do cargo ter sido extinto, o servidor ficará em disponibilidade observado o disposto nos artigos 37 e 38.
+**§ 2º** - Encontrando-se provido o car go, seu eventual ocupante, é reconduzido a seu cargo de origem, sem dis direito a indenização, aproveitado em outro cargo ou posto em ponibilidade remunerada. $ 3º - Na hipótese do cargo ter sido extinto, o servidor ficará em disponibilidade observado o disposto nos artigos 37 e 38.
 
 ##### SEÇÃO XII DA RECONDUÇÃO
 
 **Art. 35** - Recondução é o retorno do servidor estável ao cargo por ele anteriormente ocupado.
 
-**§ 19** - A recondução decorre de:
+**§ 1º** - A recondução decorre de:
 
 I - inabilitação em estágio probató rio relativo a outro cargo;
 
@@ -367,7 +367,7 @@ alinea b do artigo 49.
 
 **Art. 52** - Relotação é a movimentação do servidor a pedido ou "ex-officio", de uma unidade administativa para outra dentro do mesmo órgão, por ato do titular do órgão, com ou sem alteração do domicílio ou residência, respeitada a existên cia de vagas no quadro lotacional.
 
-**§ 10** - São unidades administrativas, para efeito deste artigo, as unidades escolares, sanitárias, hospita lares, regionais, residenciais, as Delegacias, as representações e os órgãos colegiados.
+**§ 1º** - São unidades administrativas, para efeito deste artigo, as unidades escolares, sanitárias, hospita lares, regionais, residenciais, as Delegacias, as representações e os órgãos colegiados.
 
 **§ 29** - Nos casos de estruturação de órgão, entidades ou unidades, bem como no da readaptação de que tra ta o artigo 31, os servidores estáveis serão relotados em outras ati vidades afins.
 
@@ -419,9 +419,9 @@ SEÇÃO ÚNICA DA FREQUENCIA E DO HORÁRIO
 
 **Art. 61** - O servidor que não compa recer ao serviço por motivo de doença ou força maior, deverá comu nicar à chefia imediata.
 
-**§ 10** - As faltas ao serviço por mo tivo de doença são justificadas para fins disciplinares, de anota ção no assentamento individual e pagamento, desde que a impossibi lidade do comparecimento seja abonada pela chefia imediata, median te atestado médico expedido pelo órgão médico oficial, até 24 (vin te e quatro) horas após o comparecimento.
+**§ 1º** - As faltas ao serviço por mo tivo de doença são justificadas para fins disciplinares, de anota ção no assentamento individual e pagamento, desde que a impossibi lidade do comparecimento seja abonada pela chefia imediata, median te atestado médico expedido pelo órgão médico oficial, até 24 (vin te e quatro) horas após o comparecimento.
 
-**§ 20** - As faltas ao serviço por do ença em pessoa da familia, através de atestado médico oficial são justificadas na forma e para fins estabelecidos no paragrafo anterior. S 39 - VE TA D O
+**§ 2º** - As faltas ao serviço por do ença em pessoa da familia, através de atestado médico oficial são justificadas na forma e para fins estabelecidos no paragrafo anterior. S 39 - VE TA D O
 
 GOVERNO DO ESTADO DE RONDÔNIA
 
@@ -483,9 +483,9 @@ III - adicionais;
 
 IV - gratificações.
 
-**§ 19** - As idenizações não se incor poram ao vencimento ou provento para qualquer efeito.
+**§ 1º** - As idenizações não se incor poram ao vencimento ou provento para qualquer efeito.
 
-**§ 29** - As gratificações e os adicio nais incorporam-se ao vencimento ou provento, nos casos e condições previstos em lei.
+**§ 2º** - As gratificações e os adicio nais incorporam-se ao vencimento ou provento, nos casos e condições previstos em lei.
 
 **Art. 70** - As vantagens pecuniárias percebidas pelo servidor público não são computadas nem acumuladas para fins de concessão de acréscimos ulteriores, sob o mesmo títu lo ou idêntico fundamento.
 
@@ -509,7 +509,7 @@ III - transporte.
 
 **Art. 73** - A ajuda de custo destina -se às despesas de instalação do servidor que, no interesse do ser viço, passar a ter exercício em nova sede, com mudança de domici lio em carater permanente.
 
-**§ 10** - Correm por conta da adminis tração as despesas de transporte do servidor e de sua família, com preendendo passagem, bagagem e bens pessoais.
+**§ 1º** - Correm por conta da adminis tração as despesas de transporte do servidor e de sua família, com preendendo passagem, bagagem e bens pessoais.
 
 **§ 29** - À família do servidor que fa lecer na nova sede são assegurados ajuda de custo e transporte pa ra a localidade de origem, dentro do prazo de 01 (um) ano, contado do óbito. $ 39 - A ajuda de custo é calculada sobre a remuneração do servidor, na importância correspondente até 03 (três) meses, conforme estabelecer o regulamento.
 
@@ -639,9 +639,9 @@ IV - VETA DO.
 
 **Art. 94** - É vedado conceder gratificação por serviço extraordinário, com o objetivo de remunerar outros serviços de encargos.
 
-**§ 10** - O servidor que receber a im portância relativa a serviço extraordinário que não prestou, será obrigado a restituí-la de uma só vez, ficando ainda sujeito à puni ção disciplinar.
+**§ 1º** - O servidor que receber a im portância relativa a serviço extraordinário que não prestou, será obrigado a restituí-la de uma só vez, ficando ainda sujeito à puni ção disciplinar.
 
-**§ 20** - Será responsabilizada a auto ridade que infrigir o disposto no "caput" deste artigo.
+**§ 2º** - Será responsabilizada a auto ridade que infrigir o disposto no "caput" deste artigo.
 
 **Art. 95** - Será punido com pena de sus pensão e, na reincidência, com a demissão, o servidor que:
 
@@ -743,7 +743,7 @@ Projeto de Lei ou Decreto de real importância, aprovado pelo Chefe do Poder Exe
 
 **§ 1º** - A escala de férias deverá ser elaborada no mês de novembro do ano em curso, objetivando sua apli cação no ano seguinte, podendo ser alterada de acordo com a premen te necessidade de serviço.
 
-**§ 29** - É vedado levar à conta das fé rias qualquer falta ao trabalho.
+**§ 2º** - É vedado levar à conta das fé rias qualquer falta ao trabalho.
 
 **§ 39** - Somente depois do primeiro ano de exercicio, adquirirá o servidor direito a férias. 5 49 - É proibida a acumulação de fé
 
@@ -815,11 +815,11 @@ IX - VE TA DO. inciso $ 19 - A licença prevista no I será precedida de exame p
 
 **Art. 120** - O servidor terá direito à licença para acompanhar o cônjuge ou companheiro que for deslocado para outro Estado da Federação, para o exterior ou para o exercício eletivo.
 
-**§ 10** - A licença será sem remuneração, salvo se existir no novo local da residência, unidade pública esta ervidor exercer as atividades do cargo em que es dual onde possa o s tiver enquadrado.
+**§ 1º** - A licença será sem remuneração, salvo se existir no novo local da residência, unidade pública esta ervidor exercer as atividades do cargo em que es dual onde possa o s tiver enquadrado.
 
 36.
 
-**§ 29** - A licença será concedida me diante pedido e podera ser renovada de 02 (dois) em 02 (dois) anos.
+**§ 2º** - A licença será concedida me diante pedido e podera ser renovada de 02 (dois) em 02 (dois) anos.
 
 ##### SEÇÃO IV DA LICENÇA PARA O SERVIÇO MILITAR
 
@@ -1007,11 +1007,11 @@ VI - correspondente ao desempenho de mandato eletivo federal, estadual, municipa
 
 VII - em atividade privada, vinculada à Previdência Social.
 
-**§ 19** - É vedada a contagem cumulati va de tempo de serviço prestado, concomitantemente, em mais de um car go ou função de órgão ou entidade dos Poderes da União, Estado, Dis trito Federal e Município, Autarquia, Fundação Pública, Sociedade de Economia Mista e Empresa Pública.
+**§ 1º** - É vedada a contagem cumulati va de tempo de serviço prestado, concomitantemente, em mais de um car go ou função de órgão ou entidade dos Poderes da União, Estado, Dis trito Federal e Município, Autarquia, Fundação Pública, Sociedade de Economia Mista e Empresa Pública.
 
-**§ 29** - Não será contado o tempo de serviço que já tenha sido base para concessão de aposentadoria por outro sistema.
+**§ 2º** - Não será contado o tempo de serviço que já tenha sido base para concessão de aposentadoria por outro sistema.
 
-**§ 39** - Será contado em dobro o tempo‹ de serviço prestado às forças armadas em operações de guerra.
+**§ 3º** - Será contado em dobro o tempo‹ de serviço prestado às forças armadas em operações de guerra.
 
 **Art. 140** - A comprovação do tempo de serviço, para efeito de averbação é procedido mediante certidão ori ginal, contendo os seguintes requisitos:
 
@@ -1065,7 +1065,7 @@ II - das decisões sobre os recursos, sucessivamente interpostos. $ 10 - O recur
 
 **§ 2º** - Nenhum recurso pode ser diri gido mais de uma vez à mesma autoridade.
 
-**§ 39** - O recurso é encaminhado por intermédio da autoridade a que o requerente esteja imediatamente su bordinado. $ 49 - Os pedidos de reconsideração e os recursos não têm efeito suspensivo;. os que sejam providos, po rém, dão lugar às retificações necessárias, retroagindo seus efeitos à data do ato impugnado.
+**§ 3º** - O recurso é encaminhado por intermédio da autoridade a que o requerente esteja imediatamente su bordinado. $ 49 - Os pedidos de reconsideração e os recursos não têm efeito suspensivo;. os que sejam providos, po rém, dão lugar às retificações necessárias, retroagindo seus efeitos à data do ato impugnado.
 
 **Art. 147** - O prazo para interposição de pedido de reconsideração ou de recurso é de 30 (trinta) dias, ciência pelo interessado, da decisão contar da publicação ou da re corrida..
 
@@ -1183,9 +1183,9 @@ XIX - deixar de pagar dívidas ou pen sões a que esteja obrigado em virtude de 
 
 **Art. 161** - A responsabilidade civil decorre de procedimento doloso ou culposo que importe em prejuízo do patrimônio do Estado ou terceiros.
 
-**§ 10** - A indenização pelos prejuízos causados à Fazenda Pública pode ser liquidada através de desconto em folha, em parcelas mensais inferiores à décima parte da remuneração ou provento.
+**§ 1º** - A indenização pelos prejuízos causados à Fazenda Pública pode ser liquidada através de desconto em folha, em parcelas mensais inferiores à décima parte da remuneração ou provento.
 
-**§ 29** - Tratando-se de dano causado a terceiros, o servidor responde perante a Fazenda Pública, em ação re gressiva.
+**§ 2º** - Tratando-se de dano causado a terceiros, o servidor responde perante a Fazenda Pública, em ação re gressiva.
 
 **Art. 162** - A responsabilidade penal abrange os crimes e contravenções imputados ao servidor, nessa qua lidade.
 
@@ -1309,11 +1309,11 @@ GOVERNO DO ESTADO DE RONDÔNIA 53 .
 
 lada no inciso VI e VII, do artigo 169.
 
-**§ 19** - A demissão incompatibiliza o ex-servidor para nova investidura em cargo público do Estado, depen dendo das circunstâncias atenuantes ou gravantes, pelo prazo de 05 (cinco) anos o qual constará sempre dos atos de demissão.
+**§ 1º** - A demissão incompatibiliza o ex-servidor para nova investidura em cargo público do Estado, depen dendo das circunstâncias atenuantes ou gravantes, pelo prazo de 05 (cinco) anos o qual constará sempre dos atos de demissão.
 
-**§ 29** - Configura abandono de cargo a ausência. intencional do servidor ao serviço por mais de 30 (trin ta) dias consecutivos.
+**§ 2º** - Configura abandono de cargo a ausência. intencional do servidor ao serviço por mais de 30 (trin ta) dias consecutivos.
 
-**§ 39** - Entende-se por inassiduidade habitual a falta ao serviço, sem causa justificada, por 60 (sessen ta) dias, interçaladamente, durante o período de 12 (doze) meses.
+**§ 3º** - Entende-se por inassiduidade habitual a falta ao serviço, sem causa justificada, por 60 (sessen ta) dias, interçaladamente, durante o período de 12 (doze) meses.
 
 **Art. 171** - A cassação de aposentado ria ou disponibilidade aplica-se:
 
@@ -1421,13 +1421,13 @@ GOVERNO DO ESTADO DE RONDÔNIA
 
 57.
 
-**§ 19** - Após o interrogatório, o sin dicado apresentará rol de testemunhas, no máximo 05 (cinco).
+**§ 1º** - Após o interrogatório, o sin dicado apresentará rol de testemunhas, no máximo 05 (cinco).
 
-**§ 29** - A autoridade sindicante pode rá indeferir as diligências consideradas procrastinatórias ou desne cessárias à apuração do fato, em despacho fundamentado.
+**§ 2º** - A autoridade sindicante pode rá indeferir as diligências consideradas procrastinatórias ou desne cessárias à apuração do fato, em despacho fundamentado.
 
-**§ 39** - Julgada procedente a argüição feita ao sindicado, o Presidente da Comissão notifica-lo-á, por es crito, para apresentar sua defesa escrita no prazo de 10 (dez) dias, contados do recebimento da notificação.
+**§ 3º** - Julgada procedente a argüição feita ao sindicado, o Presidente da Comissão notifica-lo-á, por es crito, para apresentar sua defesa escrita no prazo de 10 (dez) dias, contados do recebimento da notificação.
 
-**§ 49** - Quando não for apresentada de fesa pelo sindicado, ser-lhe-á nomeado defensor dativo.
+**§ 4º** - Quando não for apresentada de fesa pelo sindicado, ser-lhe-á nomeado defensor dativo.
 
 **Art. 185** - Compete aos Secretários de Estado, Presidentes de Autarquias e Fundações, designar os mem bros da Comissão Sindicante.
 
@@ -1463,7 +1463,7 @@ se em fatos ou denúncias, tiver ciência de irregularidade no serviço público
 
 59.
 
-**§ 19** - Instaurado o processo discipli nar, determinará o presidente a citação do acusado para interroga tório, com prazo mínimo de 24 (vinte e quatro) horas, que será acompanhado de extrato da portaria de instauração, que conterá a acusação imputada ao acusado com todas as suas caracteristicas.
+**§ 1º** - Instaurado o processo discipli nar, determinará o presidente a citação do acusado para interroga tório, com prazo mínimo de 24 (vinte e quatro) horas, que será acompanhado de extrato da portaria de instauração, que conterá a acusação imputada ao acusado com todas as suas caracteristicas.
 
 **§ 29** - Achando-se o acusado em lugar incerto e não sabido, ou por se ocultar para não receber a citação, expedir-se-á edital, com prazo de 15 (quinze) dias, publica do 03 (três) vezes no Diário Oficial do Estado, em dias consecuti vos. $ 39 - O prazo a que se refere o pará grafo anterior, será contado da última publicação certificando o Secretário, no processo, as datas em que as publicações foram fei tas.
 
@@ -1525,9 +1525,9 @@ representante para acompanhamento do processo.
 
 **Art. 204** - As testemunhas são intima das a depor mediante mandado, expedido pelo Presidente da Comissão, devendo a segunda via, com ciente do interessado, ser anexada aos autos.
 
-**§ 10** - Se o testemunho é de servidor, a expedição do mandado é comunicada ao chefe da repartição onde ser ve, com indicação do dia e da hora marcada para a inquirição.
+**§ 1º** - Se o testemunho é de servidor, a expedição do mandado é comunicada ao chefe da repartição onde ser ve, com indicação do dia e da hora marcada para a inquirição.
 
-**§ 29** - As testemunhas são inquiridas em separado e, na hipótese de depoimentos contraditórios ou que se infirmem, procede-se à acareação entre os depoentes.
+**§ 2º** - As testemunhas são inquiridas em separado e, na hipótese de depoimentos contraditórios ou que se infirmem, procede-se à acareação entre os depoentes.
 
 **Art. 205** - É assegurado ao acusado o direito de arrolar e reinquirir testemunhas por intermédio do presi dente, produzir provas e contra-provas e formular quesitos, quando se
 
@@ -1541,9 +1541,9 @@ tratar de prova pericial.
 
 **Art. 207** - A fase instrutória encer ra-se com o relatório de instrução, no qual são resumidos os fatos e as respectivas provas, tipificada a infração disciplinar e formulada a indiciação do acusado.
 
-**§ 10** - O indiciado é citado, por man dado expedido pelo presidente da comissão, para apresentar defesa am pla, no prazo de 10 (dez) dias, assegurando-se-lhe cópia do processo.
+**§ 1º** - O indiciado é citado, por man dado expedido pelo presidente da comissão, para apresentar defesa am pla, no prazo de 10 (dez) dias, assegurando-se-lhe cópia do processo.
 
-**§ 20** - Havendo mais de um indiciado, o prazo é comum e de 20 (vinte) dias.
+**§ 2º** - Havendo mais de um indiciado, o prazo é comum e de 20 (vinte) dias.
 
 **§ 30** - 0 prazo de defesa pode ser prorrogado pelo dobro para diligências reputadas indispensáveis. $ 40 - Em caso de recusa do indicia do, em apor o ciente na cópia da citação, o prazo para defesa passa a contar da data declarada em termo próprio, pelo membro da comissão que fez a citação. $ 59 - O indiciado que mudar de resi dência fica obrigado a comunicar à comissão, o lugar onde poderá ser encontrado.
 
@@ -1591,13 +1591,13 @@ III - à contagem do período de suspen são preventiva e ao pagamento do vencim
 
 **Art. 215** - Verificada a existência do vício insanável, a autoridade julgadora declarará a nulidade total ou parcial do processo e ordenará a constituição de outra comissão, para instauração de novo, processo.
 
-**§ 10** - O julgamento fora do prazo le
+**§ 1º** - O julgamento fora do prazo le
 
 GOVERNO DO ESTADO DE RONDÔNIA 66.
 
 gal não implica nulidade de processo.
 
-**§ 29** - A autoridade julgadora que der causa à prescrição de que trata o art. 179 será responsabilizada na forma do artigo 163.
+**§ 2º** - A autoridade julgadora que der causa à prescrição de que trata o art. 179 será responsabilizada na forma do artigo 163.
 
 **Art. 216** - Extinta a punibilidade pe la prescrição, a autoridade julgadora determinará o registro do fato nos assentamentos individuais do servidor.
 
@@ -1691,9 +1691,9 @@ c) auxílio-funeral;
 
 d) auxílio-reclusão.
 
-**§ 10** - As aposentadorias e pensões se rão concedidas e mantidas pela entidade previdenciária à qual se en contra vinculado o servidor, observando-se o disposto nesta Lei Com plementar.
+**§ 1º** - As aposentadorias e pensões se rão concedidas e mantidas pela entidade previdenciária à qual se en contra vinculado o servidor, observando-se o disposto nesta Lei Com plementar.
 
-**§ 20** - O recebimento indevido de bene ficio havido por fraude, dolo ou má fé implicará a devolução ao erá rio do total auferido, sem prejuízo da ação penal cabível.
+**§ 2º** - O recebimento indevido de bene ficio havido por fraude, dolo ou má fé implicará a devolução ao erá rio do total auferido, sem prejuízo da ação penal cabível.
 
 #### CAPÍTULO II DOS BENEFICIOS
 
@@ -1771,9 +1771,9 @@ II - VE TA DO. 'SEÇÃO II DO AUXÍLIO NATALIDADE
 
 **Art. 240** - O auxilio-natalidade é devido a servidora, por motivo de nascimento de filho, em quan tia equivalente ao menor vencimento da Tabela do Estado, nunca inferior ao salário mínimo vigente, inclusive no caso de nati morto, custeado pela entidade previdenciária.
 
-**§ 10** - Na hipótese de parto múl acrescido de 100% (cem por cento) por nas tiplo, o valor sera cituro.
+**§ 1º** - Na hipótese de parto múl acrescido de 100% (cem por cento) por nas tiplo, o valor sera cituro.
 
-**§ 20** - O auxílio será pago ao cônjuge ou companheiro, servidor público, quando a parturiente não for servidora.
+**§ 2º** - O auxílio será pago ao cônjuge ou companheiro, servidor público, quando a parturiente não for servidora.
 
 73.
 

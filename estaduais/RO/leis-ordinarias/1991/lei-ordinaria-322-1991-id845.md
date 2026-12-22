@@ -33,7 +33,7 @@ Art. 2º - A captação de recursos, para exe cução desta Lei, ficará a crit�
 
 **Art. 3°** - Os benefícios desta Lei se desti\_ nam à classe trabalhadora, com renda familiar de até 05 ( cinco) salários mínimos.
 
-**§ 19** - As prestações dos beneficiados serão cobradas em cotas mensais, cujos valores oscilarão entre 10%(dez por cento) a 20% (vinte por cento) da renda familiar.
+**§ 1º** - As prestações dos beneficiados serão cobradas em cotas mensais, cujos valores oscilarão entre 10%(dez por cento) a 20% (vinte por cento) da renda familiar.
 
 **§ 2°** - Terão prioridade de atendimento das unidades habitacionais os possuidores de lotes urbanos.
 

@@ -77,9 +77,9 @@ II - o restante do débito será pago em quatro (4) anos subsequentes, vencívei
 
 ASSEMBLEIA LEGISLATIVA
 
-**§ 10** - Será firmado convênio entre os Órgãos estaduais referidos neste artigo, estabelecendo as normas e os critérios de repasses dos valores firmados nos contratos de financiamento.
+**§ 1º** - Será firmado convênio entre os Órgãos estaduais referidos neste artigo, estabelecendo as normas e os critérios de repasses dos valores firmados nos contratos de financiamento.
 
-**§ 20** - O sistema de financiamento será feito com base nos juros compativeis com a política agrícola do Estado. - Após firmado o contrato, o mesmo será $ 30 registrado em cartório e averbado junto ao título definitivo de Colonização e Reforma do Instituto Agrária - INCRA ou Escritura Pública da terra, até a sua liquidação.
+**§ 2º** - O sistema de financiamento será feito com base nos juros compativeis com a política agrícola do Estado. - Após firmado o contrato, o mesmo será $ 30 registrado em cartório e averbado junto ao título definitivo de Colonização e Reforma do Instituto Agrária - INCRA ou Escritura Pública da terra, até a sua liquidação.
 
 **Art. 9º** - Os projetos, maquinários e obras de financiados, construção civil, pela Lei presente poderão ser adquiridos de Indústrias, Complementar, só Comércio e Profissionais Liberais, estabelecidos com sede e domicilio fiscal no Estado de Rondonia.
 

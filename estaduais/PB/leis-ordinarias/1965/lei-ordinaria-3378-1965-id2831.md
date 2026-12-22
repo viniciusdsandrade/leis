@@ -35,11 +35,11 @@ GOVERNO DA PARAIBA - 2 -
 
 **Art. 6º** - No prazo de trinta (30) dias da data da publicação da presente Lei, o Chefe do Poder Executivo baixará Decreto estabelecendo o enquadramento dos atuais servidores, com relação nominal e respectiva classificação.
 
-**§ 12** - O enquadramento será feito por um grupo de trabalho designado pelo Chefe do Poder Executivo, constituido de dois servidores da Secretaria do Interior e Justiça, sob a presidência de um técnico da Secretaria de Estado da Adninistração Geral, todos servidores estáveis, escolhidos dentre aquéles de reconhecida experiência em assunto de administração no Serviço Público.
+**§ 1º** - O enquadramento será feito por um grupo de trabalho designado pelo Chefe do Poder Executivo, constituido de dois servidores da Secretaria do Interior e Justiça, sob a presidência de um técnico da Secretaria de Estado da Adninistração Geral, todos servidores estáveis, escolhidos dentre aquéles de reconhecida experiência em assunto de administração no Serviço Público.
 
 **§ 2º** - No enquadramento serão observados os critérios de natureza, complexidade e grau de responsabilidade das tarefas específicas desempenhadas, atualmente em cada caso concreto.
 
-**§ 32** - Baixado o Decreto de que trata êste artigo, o órgão, competente da Secretaria de Estado da Administração Geral fará a apostila declaratória da classificação nos títulos servidores nominalmente relacionados.
+**§ 3º** - Baixado o Decreto de que trata êste artigo, o órgão, competente da Secretaria de Estado da Administração Geral fará a apostila declaratória da classificação nos títulos servidores nominalmente relacionados.
 
 **Art. 7º** - Serão também apostilados os títulos dos servidores inativos, para efeito de revisão de proventos assegurada na Lei nº 1 851 , de 10 de Setembro de 1958.
 

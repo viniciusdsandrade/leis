@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.campinas.sp.leg.br/norma/23470"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1991/23470/23470_texto_integral.pdf"
 sha256_fonte: "97bf467413c6f28eafd074fab185b2c39be0ea9dde0f6ee458751a4f3e7e432d"
-sha256_texto: "f730a3d3c5ad38ec6acbe03b703b5285e6bc4bf025f6b35ffa5285c7d95e346c"
+sha256_texto: "b264390c22aa5f9009ff2886c459ddc5863c6a1690c14c160bb3f04a6fbfa31e"
 baixado_em: "2026-11-01"
 ---
 
@@ -47,11 +47,11 @@ da referida lei n° 1.399/55, e o nesta estabelecido, quando aquele fo1 inferior
 
 b) mediante reembolso parcelado pelo servidor à Prefeitura, nos termos do disposto na alínea "b" do inciso II deste arti go, quando se tratar de morte do dependente.
 
-**§ 19** - O valor do auxílio funeral será reajustado de acordo com a variação de preços da "Tabela de Funerais" da SETEC, referentes ao tipo 03 - Super Luxo A, correndo por conta do servidor os itos excedentes decorrentes da escolha de outro tipo de funeral;
+**§ 1º** - O valor do auxílio funeral será reajustado de acordo com a variação de preços da "Tabela de Funerais" da SETEC, referentes ao tipo 03 - Super Luxo A, correndo por conta do servidor os itos excedentes decorrentes da escolha de outro tipo de funeral;
 
-**§ 29** - O valor do auxílio visa cobrir as despesas com Mal referente aos serviços prestados pela SETEC, não incluindo forem prestados por empresas privadas;
+**§ 2º** - O valor do auxílio visa cobrir as despesas com Mal referente aos serviços prestados pela SETEC, não incluindo forem prestados por empresas privadas;
 
-**§ 39** - Em nenhuma hipótese este benefício poderá ser acumulado com outro da mesma natureza concedido pela Prefeitura, bendo a esta a imediata compensação ou descontosintegrais na folha de pagamento do servidor ou na quitação dos direitos deixados. Artigo 49 - O convênio de que trata o artigo 19 desta
+**§ 3º** - Em nenhuma hipótese este benefício poderá ser acumulado com outro da mesma natureza concedido pela Prefeitura, bendo a esta a imediata compensação ou descontosintegrais na folha de pagamento do servidor ou na quitação dos direitos deixados. Artigo 49 - O convênio de que trata o artigo 19 desta
 
 lei fixará, entre outras, as seguintes competências:
 

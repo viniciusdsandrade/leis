@@ -63,9 +63,9 @@ XVI - Nova redação à letra: "b) - Lista tríplice para nomeação de Desembar
 
 **Art. 10** - Nova redação ao art. 65: "Art. 65 - Compete aos Juizes de Direito das la., 2a., 3a., 4a., 5a., 6a., 8a., 9a. e 10a. Varas Cíveis processar e julgar, por distribuição, as causas de procedimentos comum, especial, de execução e de jurisdição contenciosa e voluntária.
 
-**§ 19** - As Varas da Fazenda Pública serão também contempladas com a distribuição de processos de execução por título extra judicial, inventário e arrolamentos.
+**§ 1º** - As Varas da Fazenda Pública serão também contempladas com a distribuição de processos de execução por título extra judicial, inventário e arrolamentos.
 
-**§ 28** - O Juiz de Direito que conhecer do testamento, terá jurisdição preventa para processar o inven tario ou arrolamento."
+**§ 2º** - O Juiz de Direito que conhecer do testamento, terá jurisdição preventa para processar o inven tario ou arrolamento."
 
 **Art. 11** - É revogado o art. 66.
 
