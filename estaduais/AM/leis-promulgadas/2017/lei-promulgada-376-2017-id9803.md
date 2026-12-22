@@ -1,9 +1,10 @@
 ---
-titulo: "Lei Promulgada nº 376, de 18 de maio de 2017"
+titulo: "Lei Promulgada nº 376, de 17 de maio de 2017"
 uf: "AM"
 tipo: "Lei Promulgada"
 numero: "376"
-data: 2017-05-18
+data: 2017-05-17
+data_da_ficha: 2017-05-18
 ementa: "DISPÕE SOBRE EQUIPARAÇÃO DAS MÁS-FORMAÇÕES CONGÊNITAS, FENDA PALATINA, FISSURA LABIOPALATINA, ÀS DEFICIÊNCIAS FÍSICAS, PARA EFEITOS JURÍDICOS."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "e-DOALEAM n. 937"
@@ -11,7 +12,7 @@ fonte: "https://sapl.al.am.leg.br/norma/9803"
 arquivo: "https://sapl.al.am.leg.br/media/sapl/public/normajuridica/2017/9803/9803_texto_integral.pdf"
 baixado_em: 2026-10-13
 ---
-# Lei Promulgada nº 376, de 18 de maio de 2017
+# Lei Promulgada nº 376, de 17 de maio de 2017
 
 Poder Legislativo Assembleia Legislativa do Estado do Amazonas
 

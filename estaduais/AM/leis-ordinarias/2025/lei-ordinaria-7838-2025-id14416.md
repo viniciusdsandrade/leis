@@ -1,9 +1,10 @@
 ---
-titulo: "Lei Ordinária nº 7.838, de 24 de novembro de 2025"
+titulo: "Lei Ordinária nº 7.838, de 18 de novembro de 2025"
 uf: "AM"
 tipo: "Lei Ordinária"
 numero: "7838"
-data: 2025-11-24
+data: 2025-11-18
+data_da_ficha: 2025-11-24
 ementa: "DISPÕE sobre vedação à instalação de tomadas e pontos de energia em estabelecimentos prisionais."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "e-DOALEAM nº 2378"
@@ -11,7 +12,7 @@ fonte: "https://sapl.al.am.leg.br/norma/14416"
 arquivo: "https://sapl.al.am.leg.br/media/sapl/public/normajuridica/2025/14416/7838.pdf"
 baixado_em: 2026-10-13
 ---
-# Lei Ordinária nº 7.838, de 24 de novembro de 2025
+# Lei Ordinária nº 7.838, de 18 de novembro de 2025
 
 LEI Nº 7.838, DE 18 DE NOVEMBRO DE 2025.
 

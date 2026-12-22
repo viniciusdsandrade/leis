@@ -1,9 +1,10 @@
 ---
-titulo: "Lei ordinária nº 1.867, de 22 de fevereiro de 2008"
+titulo: "Lei ordinária nº 1.867, de 13 de fevereiro de 2008"
 uf: "RO"
 tipo: "Lei Ordinária"
 numero: "1867"
-data: 2008-02-22
+data: 2008-02-13
+data_da_ficha: 2008-02-22
 ementa: "ALTERA E ACRESCENTA PARÁGRAFOS AO ART. 1º DA LEI Nº 972, DE 15 DE MAIO DE 2001."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "DOE. 936"
@@ -11,7 +12,7 @@ fonte: "https://sapl.al.ro.leg.br/norma/4034"
 arquivo: "https://sapl.al.ro.leg.br/media/sapl/public/normajuridica/2008/4034/4034_texto_integral.pdf"
 baixado_em: 2026-10-13
 ---
-# Lei ordinária nº 1.867, de 22 de fevereiro de 2008
+# Lei ordinária nº 1.867, de 13 de fevereiro de 2008
 
 GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
 

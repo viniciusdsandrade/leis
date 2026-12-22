@@ -1,9 +1,10 @@
 ---
-titulo: "Lei Ordinária nº 6.607, de 18 de dezembro de 2023"
+titulo: "Lei Ordinária nº 6.607, de 12 de dezembro de 2023"
 uf: "AM"
 tipo: "Lei Ordinária"
 numero: "6607"
-data: 2023-12-18
+data: 2023-12-12
+data_da_ficha: 2023-12-18
 ementa: "Institui no âmbito do Estado, o Dia Estadual do Capelão Civil."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "e-DOALEAM nº 2147"
@@ -11,7 +12,7 @@ fonte: "https://sapl.al.am.leg.br/norma/12878"
 arquivo: "https://sapl.al.am.leg.br/media/sapl/public/normajuridica/2023/12878/6607.pdf"
 baixado_em: 2026-10-13
 ---
-# Lei Ordinária nº 6.607, de 18 de dezembro de 2023
+# Lei Ordinária nº 6.607, de 12 de dezembro de 2023
 
 PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
 

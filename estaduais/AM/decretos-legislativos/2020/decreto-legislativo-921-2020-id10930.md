@@ -1,9 +1,10 @@
 ---
-titulo: "Decreto Legislativo nº 921, de 21 de maio de 2020"
+titulo: "Decreto Legislativo nº 921, de 20 de maio de 2020"
 uf: "AM"
 tipo: "Decreto Legislativo"
 numero: "921"
-data: 2020-05-21
+data: 2020-05-20
+data_da_ficha: 2020-05-21
 ementa: "RECONHECE, PARA OS FINS DO ART. 65 DA LEI COMPLEMENTAR Nº 101, DE 4 DE MAIO DE 2000, A OCORRÊNCIA DO ESTADO DE CALAMIDADE PÚBLICA, NO MUNICÍPIO DE CANUTAMA, NOS TERMOS DA SOLICITAÇÃO DO PREFEITO MUNICIPAL DE CANUTAMA COM EFEITOS ATÉ O DIA 31/12/2020, EM RAZÃO DA PANDEMIA DA COVID-19, ENCAMINHADA POR MEIO DE MENSAGEM 01/2020 E DO OFÍCIO Nº 039-GAB/PMC, DE 06 DE MAIO DE 2020, QUE ENCAMINHA DECRETO Nº 14-GAB/PMC, DE 06 DE MAIO DE 2020."
 publicacao: "e-DOALEAM N. 1.497"
 versao_texto: "original (arquivo anexado ao SAPL)"
@@ -11,7 +12,7 @@ fonte: "https://sapl.al.am.leg.br/norma/10930"
 arquivo: "https://sapl.al.am.leg.br/media/sapl/public/normajuridica/2020/10930/decreto_921.pdf"
 baixado_em: 2026-10-15
 ---
-# Decreto Legislativo nº 921, de 21 de maio de 2020
+# Decreto Legislativo nº 921, de 20 de maio de 2020
 
 PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
 

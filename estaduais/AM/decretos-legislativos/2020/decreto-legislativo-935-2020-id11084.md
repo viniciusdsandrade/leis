@@ -1,9 +1,10 @@
 ---
-titulo: "Decreto Legislativo nº 935, de 05 de novembro de 2020"
+titulo: "Decreto Legislativo nº 935, de 28 de outubro de 2020"
 uf: "AM"
 tipo: "Decreto Legislativo"
 numero: "935"
-data: 2020-11-05
+data: 2020-10-28
+data_da_ficha: 2020-11-05
 ementa: "APROVA a indicação de nomes para a composição dos Conselhos de Administração e Fiscal da Fundação Fundo Previdenciário do Estado do Amazonas - AMAZONPREV."
 publicacao: "e-DOALEAM N. 1.580"
 versao_texto: "original (arquivo anexado ao SAPL)"
@@ -11,7 +12,7 @@ fonte: "https://sapl.al.am.leg.br/norma/11084"
 arquivo: "https://sapl.al.am.leg.br/media/sapl/public/normajuridica/2020/11084/935.pdf"
 baixado_em: 2026-10-15
 ---
-# Decreto Legislativo nº 935, de 05 de novembro de 2020
+# Decreto Legislativo nº 935, de 28 de outubro de 2020
 
 PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
 

@@ -1,9 +1,10 @@
 ---
-titulo: "Decreto Legislativo nº 1.132, de 29 de outubro de 2025"
+titulo: "Decreto Legislativo nº 1.132, de 21 de outubro de 2025"
 uf: "AM"
 tipo: "Decreto Legislativo"
 numero: "1132"
-data: 2025-10-29
+data: 2025-10-21
+data_da_ficha: 2025-10-29
 ementa: "APROVA a indicação dos nomes que especifica para composição do Conselho Fiscal da Agência de Desenvolvimento Sustentável do Amazonas – ADS."
 publicacao: "e-DOALEAM nº 2372"
 versao_texto: "original (arquivo anexado ao SAPL)"
@@ -11,7 +12,7 @@ fonte: "https://sapl.al.am.leg.br/norma/14348"
 arquivo: "https://sapl.al.am.leg.br/media/sapl/public/normajuridica/2025/14348/1132.pdf"
 baixado_em: 2026-10-15
 ---
-# Decreto Legislativo nº 1.132, de 29 de outubro de 2025
+# Decreto Legislativo nº 1.132, de 21 de outubro de 2025
 
 PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
 

@@ -1,9 +1,10 @@
 ---
-titulo: "Decreto Legislativo nº 1.138, de 15 de dezembro de 2025"
+titulo: "Decreto Legislativo nº 1.138, de 11 de dezembro de 2025"
 uf: "AM"
 tipo: "Decreto Legislativo"
 numero: "1138"
-data: 2025-12-15
+data: 2025-12-11
+data_da_ficha: 2025-12-15
 ementa: "APROVA a designação do nome que especifica para composição do Conselho de Administração da Fundação Fundo Previdenciário do Estado Do Amazonas –Amazonprev."
 publicacao: "e-DOALEAM nº 2386"
 versao_texto: "original (arquivo anexado ao SAPL)"
@@ -11,7 +12,7 @@ fonte: "https://sapl.al.am.leg.br/norma/14651"
 arquivo: "https://sapl.al.am.leg.br/media/sapl/public/normajuridica/2025/14651/1138.pdf"
 baixado_em: 2026-10-15
 ---
-# Decreto Legislativo nº 1.138, de 15 de dezembro de 2025
+# Decreto Legislativo nº 1.138, de 11 de dezembro de 2025
 
 PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
 

@@ -1,9 +1,10 @@
 ---
-titulo: "Decreto Legislativo nº 1.056, de 25 de agosto de 2023"
+titulo: "Decreto Legislativo nº 1.056, de 23 de agosto de 2023"
 uf: "AM"
 tipo: "Decreto Legislativo"
 numero: "1056"
-data: 2023-08-25
+data: 2023-08-23
+data_da_ficha: 2023-08-25
 ementa: "Aprova a Prestação de Contas Anual do Tribunal de Contas do Estado do Amazonas, referente ao exercício de 2022."
 publicacao: ""
 versao_texto: "original (arquivo anexado ao SAPL)"
@@ -11,7 +12,7 @@ fonte: "https://sapl.al.am.leg.br/norma/12614"
 arquivo: "https://sapl.al.am.leg.br/media/sapl/public/normajuridica/2023/12614/1.056.pdf"
 baixado_em: 2026-10-15
 ---
-# Decreto Legislativo nº 1.056, de 25 de agosto de 2023
+# Decreto Legislativo nº 1.056, de 23 de agosto de 2023
 
 PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
 

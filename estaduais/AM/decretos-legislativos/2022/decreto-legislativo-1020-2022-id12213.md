@@ -1,9 +1,10 @@
 ---
-titulo: "Decreto Legislativo nº 1.020, de 15 de dezembro de 2022"
+titulo: "Decreto Legislativo nº 1.020, de 12 de dezembro de 2022"
 uf: "AM"
 tipo: "Decreto Legislativo"
 numero: "1020"
-data: 2022-12-15
+data: 2022-12-12
+data_da_ficha: 2022-12-15
 ementa: "APROVA os nomes indicados para composição do Conselho Estadual de Assistência Social – CEAS."
 publicacao: "e-DOALEAM n. 1971"
 versao_texto: "original (arquivo anexado ao SAPL)"
@@ -11,7 +12,7 @@ fonte: "https://sapl.al.am.leg.br/norma/12213"
 arquivo: "https://sapl.al.am.leg.br/media/sapl/public/normajuridica/2022/12213/1020.pdf"
 baixado_em: 2026-10-15
 ---
-# Decreto Legislativo nº 1.020, de 15 de dezembro de 2022
+# Decreto Legislativo nº 1.020, de 12 de dezembro de 2022
 
 DECRETO LEGISLATIVO Nº 1.020, DE 12 DE DEZEMBRO DE 2022.
 

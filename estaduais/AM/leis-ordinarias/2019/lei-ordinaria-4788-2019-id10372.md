@@ -1,9 +1,10 @@
 ---
-titulo: "Lei Ordinária nº 4.788, de 01 de março de 2019"
+titulo: "Lei Ordinária nº 4.788, de 27 de fevereiro de 2019"
 uf: "AM"
 tipo: "Lei Ordinária"
 numero: "4788"
-data: 2019-03-01
+data: 2019-02-27
+data_da_ficha: 2019-03-01
 ementa: "DISPÕE SOBRE A OBRIGATORIEDADE POR PARTE DE CASAS NOTURNAS, BARES E CONGÊNERES, DE EXIGIR DAQUELES QUE ESTEJAM PORTANDO ARMA DE FOGO, QUE ASSINEM TERMO DE IDENTIFICAÇÃO E RESPONSABILIDADE POR POSSE DE ARMA DE FOGO E QUE SEJAM ESTES IMPEDIDOS DE CONSUMIR BEBIDAS ALCOÓLICAS E DÁ OUTRAS PROVIDÊNCIAS."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "e-DOALEAM nº 1273"
@@ -11,7 +12,7 @@ fonte: "https://sapl.al.am.leg.br/norma/10372"
 arquivo: "https://sapl.al.am.leg.br/media/sapl/public/normajuridica/2019/10372/lei_4788.pdf"
 baixado_em: 2026-10-13
 ---
-# Lei Ordinária nº 4.788, de 01 de março de 2019
+# Lei Ordinária nº 4.788, de 27 de fevereiro de 2019
 
 LEI N. 4.788, DE 27 DE FEVEREIRO DE 2019.
 

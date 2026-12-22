@@ -1,9 +1,10 @@
 ---
-titulo: "Decreto Legislativo nº 889, de 14 de fevereiro de 2020"
+titulo: "Decreto Legislativo nº 889, de 12 de fevereiro de 2020"
 uf: "AM"
 tipo: "Decreto Legislativo"
 numero: "889"
-data: 2020-02-14
+data: 2020-02-12
+data_da_ficha: 2020-02-14
 ementa: "APROVA OS NOMES INDICADOS PARA COMPOR O COMITÊ ESTADUAL DE TRANSPARÊNCIA PÚBLICA."
 publicacao: "e-DOALEAM N. 1.452"
 versao_texto: "original (arquivo anexado ao SAPL)"
@@ -11,7 +12,7 @@ fonte: "https://sapl.al.am.leg.br/norma/10827"
 arquivo: "https://sapl.al.am.leg.br/media/sapl/public/normajuridica/2020/10827/decreto_889.pdf"
 baixado_em: 2026-10-15
 ---
-# Decreto Legislativo nº 889, de 14 de fevereiro de 2020
+# Decreto Legislativo nº 889, de 12 de fevereiro de 2020
 
 PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
 

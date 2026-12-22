@@ -1,9 +1,10 @@
 ---
-titulo: "Lei Ordinária nº 5.365, de 30 de dezembro de 2020"
+titulo: "Lei Ordinária nº 5.365, de 29 de dezembro de 2020"
 uf: "AM"
 tipo: "Lei Ordinária"
 numero: "5365"
-data: 2020-12-30
+data: 2020-12-29
+data_da_ficha: 2020-12-30
 ementa: "Estima a receita e fixa a despesa do Estado para o exercício financeiro de 2021 (LOA)."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "D.O.E. N. 34.402"
@@ -11,7 +12,7 @@ fonte: "https://sapl.al.am.leg.br/norma/11173"
 arquivo: "https://sapl.al.am.leg.br/media/sapl/public/normajuridica/2020/11173/5365.pdf"
 baixado_em: 2026-10-13
 ---
-# Lei Ordinária nº 5.365, de 30 de dezembro de 2020
+# Lei Ordinária nº 5.365, de 29 de dezembro de 2020
 
 LEI N. 5.365, DE 29 DE DEZEMBRO DE 2020.
 

@@ -1,9 +1,10 @@
 ---
-titulo: "Lei Complementar nº 24, de 27 de julho de 1989"
+titulo: "Lei Complementar nº 24, de 26 de julho de 1989"
 uf: "RO"
 tipo: "Lei Complementar"
 numero: "24"
-data: 1989-07-27
+data: 1989-07-26
+data_da_ficha: 1989-07-27
 ementa: "DISPÕE SOBRE AS REMUNERAÇÕES DOS MEMBROS DO MINISTÉRIO PÚBLICO DO ESTADO E DO PESSOAL DO QUADRO ADMINISTRATIVO, E DÁ OUTRAS PROVIDÊNCIAS. (ADIN 3783)"
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "D.O nº 1847, de 28/07/89Errata"
@@ -11,7 +12,7 @@ fonte: "https://sapl.al.ro.leg.br/norma/157"
 arquivo: "https://sapl.al.ro.leg.br/media/sapl/public/normajuridica/1989/157/157_texto_integral.pdf"
 baixado_em: 2026-10-13
 ---
-# Lei Complementar nº 24, de 27 de julho de 1989
+# Lei Complementar nº 24, de 26 de julho de 1989
 
 GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
 

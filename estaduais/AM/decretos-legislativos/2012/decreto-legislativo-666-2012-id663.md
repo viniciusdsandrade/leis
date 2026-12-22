@@ -1,9 +1,10 @@
 ---
-titulo: "Decreto Legislativo nº 666, de 17 de agosto de 2012"
+titulo: "Decreto Legislativo nº 666, de 14 de agosto de 2012"
 uf: "AM"
 tipo: "Decreto Legislativo"
 numero: "666"
-data: 2012-08-17
+data: 2012-08-14
+data_da_ficha: 2012-08-17
 ementa: "APROVA os nomes constantes no anexo único, indicados pelo Secretário de Estado de Segurança Pública, para recondução, dispensa e designação dos membros dos Conselhos de Justificação e de Disciplina da Polícia Militar e do Corpo de Bombeiros Militar do Estado do Amazonas."
 publicacao: ""
 versao_texto: "original (arquivo anexado ao SAPL)"
@@ -11,7 +12,7 @@ fonte: "https://sapl.al.am.leg.br/norma/663"
 arquivo: "https://sapl.al.am.leg.br/media/sapl/public/normajuridica/2012/663/663_texto_integral.pdf"
 baixado_em: 2026-10-15
 ---
-# Decreto Legislativo nº 666, de 17 de agosto de 2012
+# Decreto Legislativo nº 666, de 14 de agosto de 2012
 
 PODER LEGISLATIVO
 

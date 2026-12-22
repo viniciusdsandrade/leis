@@ -1,9 +1,10 @@
 ---
-titulo: "Lei Ordinária nº 4.521, de 08 de novembro de 2017"
+titulo: "Lei Ordinária nº 4.521, de 01 de novembro de 2017"
 uf: "AM"
 tipo: "Lei Ordinária"
 numero: "4521"
-data: 2017-11-08
+data: 2017-11-01
+data_da_ficha: 2017-11-08
 ementa: "REAJUSTA O VENCIMENTO DOS SERVIDORES EFETIVOS E APOSENTADOS DA ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS, ASSIM COMO RETIFICA O ANEXO DA LEI PROMULGADA Nº 256, DE 15 DE ABRIL DE 2015."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "DOE - n. 33.640"
@@ -11,7 +12,7 @@ fonte: "https://sapl.al.am.leg.br/norma/9968"
 arquivo: "https://sapl.al.am.leg.br/media/sapl/public/normajuridica/2017/9968/9968_texto_integral.pdf"
 baixado_em: 2026-10-13
 ---
-# Lei Ordinária nº 4.521, de 08 de novembro de 2017
+# Lei Ordinária nº 4.521, de 01 de novembro de 2017
 
 LEI N. 4.521, DE 1.º DE NOVEMBRO DE 2017.
 

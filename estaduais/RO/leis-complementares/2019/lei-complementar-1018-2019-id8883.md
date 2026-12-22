@@ -1,9 +1,10 @@
 ---
-titulo: "Lei Complementar nº 1.018, de 30 de abril de 2019"
+titulo: "Lei Complementar nº 1.018, de 29 de abril de 2019"
 uf: "RO"
 tipo: "Lei Complementar"
 numero: "1018"
-data: 2019-04-30
+data: 2019-04-29
+data_da_ficha: 2019-04-30
 ementa: "Altera o Código de Organização e Divisão Judiciário do Estado de Rondônia e dá outras providências."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "D.O.E Nº 078"
@@ -11,7 +12,7 @@ fonte: "https://sapl.al.ro.leg.br/norma/8883"
 arquivo: "https://sapl.al.ro.leg.br/media/sapl/public/normajuridica/2019/8883/lc1018.pdf"
 baixado_em: 2026-10-13
 ---
-# Lei Complementar nº 1.018, de 30 de abril de 2019
+# Lei Complementar nº 1.018, de 29 de abril de 2019
 
 Casa Civil - CASA CIVIL
 

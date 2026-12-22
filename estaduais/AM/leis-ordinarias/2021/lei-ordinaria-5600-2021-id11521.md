@@ -1,9 +1,10 @@
 ---
-titulo: "Lei Ordinária nº 5.600, de 01 de outubro de 2021"
+titulo: "Lei Ordinária nº 5.600, de 29 de setembro de 2021"
 uf: "AM"
 tipo: "Lei Ordinária"
 numero: "5600"
-data: 2021-10-01
+data: 2021-09-29
+data_da_ficha: 2021-10-01
 ementa: "DISPÕE SOBRE O AJUSTE DAS FATURAS DE ENERGIA ELÉTRICA DURANTE O PLANO DE CONTIGÊNCIA DA SECRETARIA DE ESTADO DA SAÚDE (SUSAM), RELACIONADO AO COVID-19 (NOVO CORONAVÍRUS)."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "e-DOALEAM N. 1.766"
@@ -11,7 +12,7 @@ fonte: "https://sapl.al.am.leg.br/norma/11521"
 arquivo: "https://sapl.al.am.leg.br/media/sapl/public/normajuridica/2021/11521/5600.pdf"
 baixado_em: 2026-10-13
 ---
-# Lei Ordinária nº 5.600, de 01 de outubro de 2021
+# Lei Ordinária nº 5.600, de 29 de setembro de 2021
 
 PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
 

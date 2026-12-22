@@ -1,9 +1,10 @@
 ---
-titulo: "Lei Ordinária nº 5.756, de 28 de dezembro de 2021"
+titulo: "Lei Ordinária nº 5.756, de 23 de dezembro de 2021"
 uf: "AM"
 tipo: "Lei Ordinária"
 numero: "5756"
-data: 2021-12-28
+data: 2021-12-23
+data_da_ficha: 2021-12-28
 ementa: "INCORPORA à legislação tributária do Estado os Convênios ICMS celebrados no âmbito do Conselho Nacional de Política Fazendária e dá outras providências."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "D.O.E. N. 34.651"
@@ -11,7 +12,7 @@ fonte: "https://sapl.al.am.leg.br/norma/11717"
 arquivo: "https://sapl.al.am.leg.br/media/sapl/public/normajuridica/2022/11717/5756.pdf"
 baixado_em: 2026-10-13
 ---
-# Lei Ordinária nº 5.756, de 28 de dezembro de 2021
+# Lei Ordinária nº 5.756, de 23 de dezembro de 2021
 
 LEI N. 5.756, DE 23 DE DEZEMBRO DE 2021.
 

@@ -1,9 +1,10 @@
 ---
-titulo: "Decreto Legislativo nº 718, de 14 de setembro de 2017"
+titulo: "Decreto Legislativo nº 718, de 13 de setembro de 2017"
 uf: "RO"
 tipo: "Decreto Legislativo"
 numero: "718"
-data: 2017-09-14
+data: 2017-09-13
+data_da_ficha: 2017-09-14
 ementa: "CONCEDE MEDALHA DO MÉRITO LEGISLATIVO AO SENHOR ANDRÉ SOUSA CAMPOS DE OLIVEIRA."
 publicacao: "D.O.ALE Nº 152"
 versao_texto: "original (arquivo anexado ao SAPL)"
@@ -11,7 +12,7 @@ fonte: "https://sapl.al.ro.leg.br/norma/8052"
 arquivo: "https://sapl.al.ro.leg.br/media/sapl/public/normajuridica/2017/8052/8052_texto_integral.pdf"
 baixado_em: 2026-10-15
 ---
-# Decreto Legislativo nº 718, de 14 de setembro de 2017
+# Decreto Legislativo nº 718, de 13 de setembro de 2017
 
 Autor'J:/ a2:.~!:&y!J:ILJS;~~ 0:0. n°.).50
 

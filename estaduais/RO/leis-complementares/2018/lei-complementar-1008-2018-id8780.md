@@ -1,9 +1,10 @@
 ---
-titulo: "Lei Complementar nº 1.008, de 21 de dezembro de 2018"
+titulo: "Lei Complementar nº 1.008, de 20 de dezembro de 2018"
 uf: "RO"
 tipo: "Lei Complementar"
 numero: "1008"
-data: 2018-12-21
+data: 2018-12-20
+data_da_ficha: 2018-12-21
 ementa: "Dispõe sobre nomeações em Cargos de Direção Superior e Funções Gratificadas vinculadas ao Sistema Penitenciário do Estado de Rondônia."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "D.O.E Nº 234"
@@ -11,7 +12,7 @@ fonte: "https://sapl.al.ro.leg.br/norma/8780"
 arquivo: "https://sapl.al.ro.leg.br/media/sapl/public/normajuridica/2018/8780/lc1008.pdf"
 baixado_em: 2026-10-13
 ---
-# Lei Complementar nº 1.008, de 21 de dezembro de 2018
+# Lei Complementar nº 1.008, de 20 de dezembro de 2018
 
 CASA CIVIL - CASA CIVIL
 

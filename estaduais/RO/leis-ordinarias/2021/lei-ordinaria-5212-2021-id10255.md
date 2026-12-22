@@ -1,9 +1,10 @@
 ---
-titulo: "Lei ordinária nº 5.212, de 17 de dezembro de 2021"
+titulo: "Lei ordinária nº 5.212, de 12 de dezembro de 2021"
 uf: "RO"
 tipo: "Lei Ordinária"
 numero: "5212"
-data: 2021-12-17
+data: 2021-12-12
+data_da_ficha: 2021-12-17
 ementa: "Concede ao município de Cujubim o Título de Capital Estadual do Abacaxi."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "D.O.E. nº 248"
@@ -11,7 +12,7 @@ fonte: "https://sapl.al.ro.leg.br/norma/10255"
 arquivo: "https://sapl.al.ro.leg.br/media/sapl/public/normajuridica/2021/10255/l5212.pdf"
 baixado_em: 2026-10-13
 ---
-# Lei ordinária nº 5.212, de 17 de dezembro de 2021
+# Lei ordinária nº 5.212, de 12 de dezembro de 2021
 
 22/12/2021 13:47 SEI/ABC - 0022690930 - Lei
 

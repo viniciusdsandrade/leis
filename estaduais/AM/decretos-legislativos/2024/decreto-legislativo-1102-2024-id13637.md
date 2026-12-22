@@ -1,9 +1,10 @@
 ---
-titulo: "Decreto Legislativo nº 1.102, de 17 de dezembro de 2024"
+titulo: "Decreto Legislativo nº 1.102, de 13 de dezembro de 2024"
 uf: "AM"
 tipo: "Decreto Legislativo"
 numero: "1102"
-data: 2024-12-17
+data: 2024-12-13
+data_da_ficha: 2024-12-17
 ementa: "APROVA a indicação dos nomes que especifica para composição do Conselho Estadual de Regulação e Controle dos Serviços Públicos Concedidos do Estados do Amazonas - CERCON."
 publicacao: "e-DOALEAM nº 2257"
 versao_texto: "original (arquivo anexado ao SAPL)"
@@ -11,7 +12,7 @@ fonte: "https://sapl.al.am.leg.br/norma/13637"
 arquivo: "https://sapl.al.am.leg.br/media/sapl/public/normajuridica/2024/13637/1102.pdf"
 baixado_em: 2026-10-15
 ---
-# Decreto Legislativo nº 1.102, de 17 de dezembro de 2024
+# Decreto Legislativo nº 1.102, de 13 de dezembro de 2024
 
 DECRETO LEGISLATIVO Nº 1.102, DE 13 DE DEZEMBRO DE 2024.
 

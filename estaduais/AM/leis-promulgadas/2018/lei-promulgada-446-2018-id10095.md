@@ -1,9 +1,10 @@
 ---
-titulo: "Lei Promulgada nº 446, de 25 de maio de 2018"
+titulo: "Lei Promulgada nº 446, de 23 de maio de 2018"
 uf: "AM"
 tipo: "Lei Promulgada"
 numero: "446"
-data: 2018-05-25
+data: 2018-05-23
+data_da_ficha: 2018-05-25
 ementa: "INSTITUI no Estado do Amazonas constar em todos os editais de licitação e contratos diretos sem licitação a exigência de reserva de 5% (cinco por cento) das vagas de emprego para mulheres na área de construção de obras públicas."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "e-DOALEAM N. 1.128"
@@ -11,7 +12,7 @@ fonte: "https://sapl.al.am.leg.br/norma/10095"
 arquivo: "https://sapl.al.am.leg.br/media/sapl/public/normajuridica/2018/10095/10095_texto_integral.pdf"
 baixado_em: 2026-10-13
 ---
-# Lei Promulgada nº 446, de 25 de maio de 2018
+# Lei Promulgada nº 446, de 23 de maio de 2018
 
 Poder Legislativo Assembleia Legislativa do Estado do Amazonas
 

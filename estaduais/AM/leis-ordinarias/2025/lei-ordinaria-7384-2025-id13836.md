@@ -1,9 +1,10 @@
 ---
-titulo: "Lei Ordinária nº 7.384, de 14 de fevereiro de 2025"
+titulo: "Lei Ordinária nº 7.384, de 13 de fevereiro de 2025"
 uf: "AM"
 tipo: "Lei Ordinária"
 numero: "7384"
-data: 2025-02-14
+data: 2025-02-13
+data_da_ficha: 2025-02-14
 ementa: "Altera, na forma que especifica, a Lei nº 5.032, de 4 de dezembro de 2019, que “VEDA, no Estado do Amazonas, a nomeação para cargos em comissão de pessoas que tenham sido condenadas com base na Lei Federal n. 11.340, de 7 de agosto de 2006.”"
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "e-DOALEAM nº 2277"
@@ -11,7 +12,7 @@ fonte: "https://sapl.al.am.leg.br/norma/13836"
 arquivo: "https://sapl.al.am.leg.br/media/sapl/public/normajuridica/2025/13836/7384.pdf"
 baixado_em: 2026-10-13
 ---
-# Lei Ordinária nº 7.384, de 14 de fevereiro de 2025
+# Lei Ordinária nº 7.384, de 13 de fevereiro de 2025
 
 PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
 

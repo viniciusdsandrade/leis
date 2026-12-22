@@ -1,9 +1,10 @@
 ---
-titulo: "Decreto Legislativo nº 1.126, de 01 de setembro de 2025"
+titulo: "Decreto Legislativo nº 1.126, de 27 de agosto de 2025"
 uf: "AM"
 tipo: "Decreto Legislativo"
 numero: "1126"
-data: 2025-09-01
+data: 2025-08-27
+data_da_ficha: 2025-09-01
 ementa: "APROVA a indicação dos nomes que especifica para composição do 2º Conselho Permanente de Disciplina da Polícia Militar do Estado do Amazonas."
 publicacao: "e-DOALEAM nº 2347"
 versao_texto: "original (arquivo anexado ao SAPL)"
@@ -11,7 +12,7 @@ fonte: "https://sapl.al.am.leg.br/norma/14336"
 arquivo: "https://sapl.al.am.leg.br/media/sapl/public/normajuridica/2025/14336/1126.pdf"
 baixado_em: 2026-10-15
 ---
-# Decreto Legislativo nº 1.126, de 01 de setembro de 2025
+# Decreto Legislativo nº 1.126, de 27 de agosto de 2025
 
 PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
 

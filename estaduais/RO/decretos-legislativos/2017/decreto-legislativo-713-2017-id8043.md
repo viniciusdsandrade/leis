@@ -1,9 +1,10 @@
 ---
-titulo: "Decreto Legislativo nº 713, de 01 de setembro de 2017"
+titulo: "Decreto Legislativo nº 713, de 31 de agosto de 2017"
 uf: "RO"
 tipo: "Decreto Legislativo"
 numero: "713"
-data: 2017-09-01
+data: 2017-08-31
+data_da_ficha: 2017-09-01
 ementa: "CONCEDE MEDALHA DO MÉRITO LEGISLATIVO AO DR. ELIFAZ DE FREITAS CABRAL, EM ALUSÃO AOS RELEVANTES SERVIÇOS PRESTADOS EM FAVOR DO ESTADO DE RONDÔNIA."
 publicacao: "D.O.ALE Nº 145"
 versao_texto: "original (arquivo anexado ao SAPL)"
@@ -11,7 +12,7 @@ fonte: "https://sapl.al.ro.leg.br/norma/8043"
 arquivo: "https://sapl.al.ro.leg.br/media/sapl/public/normajuridica/2017/8043/8043_texto_integral.pdf"
 baixado_em: 2026-10-15
 ---
-# Decreto Legislativo nº 713, de 01 de setembro de 2017
+# Decreto Legislativo nº 713, de 31 de agosto de 2017
 
 Assembleia Legislativa do Estado de Rondônia
 

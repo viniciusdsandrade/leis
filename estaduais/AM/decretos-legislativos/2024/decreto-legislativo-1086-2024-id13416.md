@@ -1,9 +1,10 @@
 ---
-titulo: "Decreto Legislativo nº 1.086, de 16 de setembro de 2024"
+titulo: "Decreto Legislativo nº 1.086, de 04 de setembro de 2024"
 uf: "AM"
 tipo: "Decreto Legislativo"
 numero: "1086"
-data: 2024-09-16
+data: 2024-09-04
+data_da_ficha: 2024-09-16
 ementa: "APROVA a recondução do nome que especifica para composição do Conselho Permanente Disciplinar do Corpo de Bombeiros Militar do Amazonas."
 publicacao: "e-DOALEAM nº 2230"
 versao_texto: "original (arquivo anexado ao SAPL)"
@@ -11,7 +12,7 @@ fonte: "https://sapl.al.am.leg.br/norma/13416"
 arquivo: "https://sapl.al.am.leg.br/media/sapl/public/normajuridica/2024/13416/1086.pdf"
 baixado_em: 2026-10-15
 ---
-# Decreto Legislativo nº 1.086, de 16 de setembro de 2024
+# Decreto Legislativo nº 1.086, de 04 de setembro de 2024
 
 PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
 

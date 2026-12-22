@@ -1,9 +1,10 @@
 ---
-titulo: "Decreto Legislativo nº 1.159, de 26 de agosto de 2026"
+titulo: "Decreto Legislativo nº 1.159, de 25 de agosto de 2026"
 uf: "AM"
 tipo: "Decreto Legislativo"
 numero: "1159"
-data: 2026-08-26
+data: 2026-08-25
+data_da_ficha: 2026-08-26
 ementa: "APROVA a designação como Membros para comporem o CONSELHO ESTADUAL DE REGULAÇÃO E CONTROLE DOS SERVIÇOS PÚBLICOS CONCEDIDOS DO ESTADO DO AMAZONAS – CERCON"
 publicacao: "e-DOALEAM nº 2495"
 versao_texto: "original (arquivo anexado ao SAPL)"
@@ -11,7 +12,7 @@ fonte: "https://sapl.al.am.leg.br/norma/15140"
 arquivo: "https://sapl.al.am.leg.br/media/sapl/public/normajuridica/2026/15140/1159.pdf"
 baixado_em: 2026-10-15
 ---
-# Decreto Legislativo nº 1.159, de 26 de agosto de 2026
+# Decreto Legislativo nº 1.159, de 25 de agosto de 2026
 
 DECRETO LEGISLATIVO Nº 1.159, DE 25 DE AGOSTO DE 2026.
 

@@ -1,9 +1,10 @@
 ---
-titulo: "Decreto Legislativo nº 1.073, de 11 de abril de 2024"
+titulo: "Decreto Legislativo nº 1.073, de 10 de abril de 2024"
 uf: "AM"
 tipo: "Decreto Legislativo"
 numero: "1073"
-data: 2024-04-11
+data: 2024-04-10
+data_da_ficha: 2024-04-11
 ementa: "APROVA a indicação do nome que especifica para composição do Conselho Estadual de Trânsito do Amazonas - CETRAN/AM."
 publicacao: "e-DOALEAM nº 2183"
 versao_texto: "original (arquivo anexado ao SAPL)"
@@ -11,7 +12,7 @@ fonte: "https://sapl.al.am.leg.br/norma/13148"
 arquivo: "https://sapl.al.am.leg.br/media/sapl/public/normajuridica/2024/13148/1073.pdf"
 baixado_em: 2026-10-15
 ---
-# Decreto Legislativo nº 1.073, de 11 de abril de 2024
+# Decreto Legislativo nº 1.073, de 10 de abril de 2024
 
 PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
 

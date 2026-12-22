@@ -1,9 +1,10 @@
 ---
-titulo: "Lei Ordinária nº 4.729, de 27 de dezembro de 2018"
+titulo: "Lei Ordinária nº 4.729, de 19 de dezembro de 2018"
 uf: "AM"
 tipo: "Lei Ordinária"
 numero: "4729"
-data: 2018-12-27
+data: 2018-12-19
+data_da_ficha: 2018-12-27
 ementa: "FIXA O SUBSÍDIO DOS DEPUTADOS ESTADUAIS."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "D.O.E. N. 33.908"
@@ -11,7 +12,7 @@ fonte: "https://sapl.al.am.leg.br/norma/10302"
 arquivo: "https://sapl.al.am.leg.br/media/sapl/public/normajuridica/2018/10302/lei_4729.pdf"
 baixado_em: 2026-10-13
 ---
-# Lei Ordinária nº 4.729, de 27 de dezembro de 2018
+# Lei Ordinária nº 4.729, de 19 de dezembro de 2018
 
 Poder Legislativo Assembleia Legislativa do Estado do Amazonas
 

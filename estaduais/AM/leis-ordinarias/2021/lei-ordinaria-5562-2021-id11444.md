@@ -1,9 +1,10 @@
 ---
-titulo: "Lei Ordinária nº 5.562, de 18 de agosto de 2021"
+titulo: "Lei Ordinária nº 5.562, de 17 de agosto de 2021"
 uf: "AM"
 tipo: "Lei Ordinária"
 numero: "5562"
-data: 2021-08-18
+data: 2021-08-17
+data_da_ficha: 2021-08-18
 ementa: "DECLARA DE UTILIDADE PÚBLICA A SOCIEDADE AMIGOS DA MARINHA – SOAMAR – MANAUS – AM."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: ""
@@ -11,7 +12,7 @@ fonte: "https://sapl.al.am.leg.br/norma/11444"
 arquivo: "https://sapl.al.am.leg.br/media/sapl/public/normajuridica/2021/11444/5562.pdf"
 baixado_em: 2026-10-13
 ---
-# Lei Ordinária nº 5.562, de 18 de agosto de 2021
+# Lei Ordinária nº 5.562, de 17 de agosto de 2021
 
 PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
 

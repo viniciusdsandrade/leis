@@ -1,9 +1,10 @@
 ---
-titulo: "Lei Complementar nº 1.017, de 30 de abril de 2019"
+titulo: "Lei Complementar nº 1.017, de 29 de abril de 2019"
 uf: "RO"
 tipo: "Lei Complementar"
 numero: "1017"
-data: 2019-04-30
+data: 2019-04-29
+data_da_ficha: 2019-04-30
 ementa: "Altera a Lei Complementar nº 94, de 3 de novembro de 1993, que trata do Código de Organização Judiciária do Estado de Rondônia."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "D.O.E Nº 078"
@@ -11,7 +12,7 @@ fonte: "https://sapl.al.ro.leg.br/norma/8882"
 arquivo: "https://sapl.al.ro.leg.br/media/sapl/public/normajuridica/2019/8882/lc1017.pdf"
 baixado_em: 2026-10-13
 ---
-# Lei Complementar nº 1.017, de 30 de abril de 2019
+# Lei Complementar nº 1.017, de 29 de abril de 2019
 
 Casa Civil - CASA CIVIL
 

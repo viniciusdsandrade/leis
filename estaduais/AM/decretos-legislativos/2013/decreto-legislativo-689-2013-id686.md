@@ -1,9 +1,10 @@
 ---
-titulo: "Decreto Legislativo nº 689, de 05 de junho de 2013"
+titulo: "Decreto Legislativo nº 689, de 29 de maio de 2013"
 uf: "AM"
 tipo: "Decreto Legislativo"
 numero: "689"
-data: 2013-06-05
+data: 2013-05-29
+data_da_ficha: 2013-06-05
 ementa: "APROVA os nomes para comporem o Conselho Estadual de Acompanhamento e Controle Social do Fundo de Manutenção e Desenvolvimento da Educação Básica e de Valorização dos Profissionais da Educação - Conselho do FUNDEB."
 publicacao: ""
 versao_texto: "original (arquivo anexado ao SAPL)"
@@ -11,7 +12,7 @@ fonte: "https://sapl.al.am.leg.br/norma/686"
 arquivo: "https://sapl.al.am.leg.br/media/sapl/public/normajuridica/2013/686/686_texto_integral.pdf"
 baixado_em: 2026-10-15
 ---
-# Decreto Legislativo nº 689, de 05 de junho de 2013
+# Decreto Legislativo nº 689, de 29 de maio de 2013
 
 PODER LEGISLATIVO
 

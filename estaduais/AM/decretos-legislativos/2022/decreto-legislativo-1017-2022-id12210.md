@@ -1,9 +1,10 @@
 ---
-titulo: "Decreto Legislativo nº 1.017, de 15 de dezembro de 2022"
+titulo: "Decreto Legislativo nº 1.017, de 12 de dezembro de 2022"
 uf: "AM"
 tipo: "Decreto Legislativo"
 numero: "1017"
-data: 2022-12-15
+data: 2022-12-12
+data_da_ficha: 2022-12-15
 ementa: "APROVA o nome indicado para a composição do Conselho Estadual de Cultura - CONEC/AM (CARLOS EDUARDO SOUZA DE ANDRADE)."
 publicacao: "e-DOALEAM n. 1971"
 versao_texto: "original (arquivo anexado ao SAPL)"
@@ -11,7 +12,7 @@ fonte: "https://sapl.al.am.leg.br/norma/12210"
 arquivo: "https://sapl.al.am.leg.br/media/sapl/public/normajuridica/2022/12210/1017.pdf"
 baixado_em: 2026-10-15
 ---
-# Decreto Legislativo nº 1.017, de 15 de dezembro de 2022
+# Decreto Legislativo nº 1.017, de 12 de dezembro de 2022
 
 PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
 

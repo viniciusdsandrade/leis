@@ -1,9 +1,10 @@
 ---
-titulo: "Decreto Legislativo nº 161, de 16 de maio de 2002"
+titulo: "Decreto Legislativo nº 161, de 08 de maio de 2002"
 uf: "RO"
 tipo: "Decreto Legislativo"
 numero: "161"
-data: 2002-05-16
+data: 2002-05-08
+data_da_ficha: 2002-05-16
 ementa: "DETERMINA A REALIZAÇÃO DE CONSULTA PLEBISCITÁRIA, REFERENTE À CRIAÇÃO DO MUNICÍPIO DE EXTREMA DE RONDÔNIA."
 publicacao: "DOE. 4983"
 versao_texto: "original (arquivo anexado ao SAPL)"
@@ -11,7 +12,7 @@ fonte: "https://sapl.al.ro.leg.br/norma/4549"
 arquivo: "https://sapl.al.ro.leg.br/media/sapl/public/normajuridica/2002/4549/4549_texto_integral.doc"
 baixado_em: 2026-10-15
 ---
-# Decreto Legislativo nº 161, de 16 de maio de 2002
+# Decreto Legislativo nº 161, de 08 de maio de 2002
 
 **DECRETO LEGISLATIVO Nº 161, DE 08 DE MAIO DE 2002.**
 

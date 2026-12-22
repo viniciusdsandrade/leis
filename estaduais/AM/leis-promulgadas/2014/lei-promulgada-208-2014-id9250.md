@@ -1,9 +1,10 @@
 ---
-titulo: "Lei Promulgada nº 208, de 28 de novembro de 2014"
+titulo: "Lei Promulgada nº 208, de 13 de novembro de 2014"
 uf: "AM"
 tipo: "Lei Promulgada"
 numero: "208"
-data: 2014-11-28
+data: 2014-11-13
+data_da_ficha: 2014-11-28
 ementa: "ASSEGURA ao titular de cartão de crédito o direito de ser informado sobre a cobrança de tarifa de manutenção ou de inatividade."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: ""
@@ -11,7 +12,7 @@ fonte: "https://sapl.al.am.leg.br/norma/9250"
 arquivo: "https://sapl.al.am.leg.br/media/sapl/public/normajuridica/2014/9250/9250_texto_integral.pdf"
 baixado_em: 2026-10-13
 ---
-# Lei Promulgada nº 208, de 28 de novembro de 2014
+# Lei Promulgada nº 208, de 13 de novembro de 2014
 
 PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
 

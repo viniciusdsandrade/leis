@@ -1,9 +1,10 @@
 ---
-titulo: "Lei Ordinária nº 5.126, de 20 de fevereiro de 2020"
+titulo: "Lei Ordinária nº 5.126, de 19 de fevereiro de 2020"
 uf: "AM"
 tipo: "Lei Ordinária"
 numero: "5126"
-data: 2020-02-20
+data: 2020-02-19
+data_da_ficha: 2020-02-20
 ementa: "CONSIDERA DE UTILIDADE PÚBLICA A ASSOCIAÇÃO DE APOIO LAR DE VITÓRIAS E DÁ OUTRAS PROVIDÊNCIAS."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "e-DOALEAM nº 1.454"
@@ -11,7 +12,7 @@ fonte: "https://sapl.al.am.leg.br/norma/10860"
 arquivo: "https://sapl.al.am.leg.br/media/sapl/public/normajuridica/2020/10860/5126.pdf"
 baixado_em: 2026-10-13
 ---
-# Lei Ordinária nº 5.126, de 20 de fevereiro de 2020
+# Lei Ordinária nº 5.126, de 19 de fevereiro de 2020
 
 PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
 

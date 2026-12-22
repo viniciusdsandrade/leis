@@ -1,9 +1,10 @@
 ---
-titulo: "Lei Ordinária nº 5.438, de 15 de abril de 2021"
+titulo: "Lei Ordinária nº 5.438, de 14 de abril de 2021"
 uf: "AM"
 tipo: "Lei Ordinária"
 numero: "5438"
-data: 2021-04-15
+data: 2021-04-14
+data_da_ficha: 2021-04-15
 ementa: "INSTITUI O DIA ESTADUAL DA SOBERANIA NACIONAL SOBRE A FLORESTA E REGIÃO AMAZÔNICA A SER COMEMORADO NO DIA 05 DE SETEMBRO E ESTABELECE O CALENDÁRIO COMEMORATIVO PARA DESENVOLVIMENTO DE ATIVIDADES ESCOLARES DE EDUCAÇÃO MORAL E CÍVICA, ABORDANDO O TEMA SOBERANIA NACIONAL SOBRE A FLORESTA E REGIÃO AMAZÔNICA."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "e-DOALEAM N. 1.672"
@@ -11,7 +12,7 @@ fonte: "https://sapl.al.am.leg.br/norma/11274"
 arquivo: "https://sapl.al.am.leg.br/media/sapl/public/normajuridica/2021/11274/5438.pdf"
 baixado_em: 2026-10-13
 ---
-# Lei Ordinária nº 5.438, de 15 de abril de 2021
+# Lei Ordinária nº 5.438, de 14 de abril de 2021
 
 LEI N. 5.438, DE 14 DE ABRIL DE 2021.
 

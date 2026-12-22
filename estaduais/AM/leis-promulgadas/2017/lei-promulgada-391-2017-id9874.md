@@ -1,9 +1,10 @@
 ---
-titulo: "Lei Promulgada nº 391, de 05 de julho de 2017"
+titulo: "Lei Promulgada nº 391, de 28 de junho de 2017"
 uf: "AM"
 tipo: "Lei Promulgada"
 numero: "391"
-data: 2017-07-05
+data: 2017-06-28
+data_da_ficha: 2017-07-05
 ementa: "Autoriza o Poder Executivo a instituir, no Estado do Amazonas, o Programa Família Hospedeira."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "e-DOALEAM n. 963"
@@ -11,7 +12,7 @@ fonte: "https://sapl.al.am.leg.br/norma/9874"
 arquivo: "https://sapl.al.am.leg.br/media/sapl/public/normajuridica/2017/9874/9874_texto_integral.pdf"
 baixado_em: 2026-10-13
 ---
-# Lei Promulgada nº 391, de 05 de julho de 2017
+# Lei Promulgada nº 391, de 28 de junho de 2017
 
 LEI PROMULGADA N. 391, DE 28 DE JUNHO DE 2017.
 

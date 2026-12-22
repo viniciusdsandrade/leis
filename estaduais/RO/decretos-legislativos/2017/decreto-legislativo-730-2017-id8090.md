@@ -1,9 +1,10 @@
 ---
-titulo: "Decreto Legislativo nº 730, de 13 de outubro de 2017"
+titulo: "Decreto Legislativo nº 730, de 11 de outubro de 2017"
 uf: "RO"
 tipo: "Decreto Legislativo"
 numero: "730"
-data: 2017-10-13
+data: 2017-10-11
+data_da_ficha: 2017-10-13
 ementa: "CONCEDE MEDALHA DO MÉRITO LEGISLATIVO AO SENHOR ISOLINO GOMES DA SILVA, PIONEIRO E DESBRAVADOR DO MUNICÍPIO DE PIMENTA BUENO."
 publicacao: "D.O.ALE Nº 171"
 versao_texto: "original (arquivo anexado ao SAPL)"
@@ -11,7 +12,7 @@ fonte: "https://sapl.al.ro.leg.br/norma/8090"
 arquivo: "https://sapl.al.ro.leg.br/media/sapl/public/normajuridica/2017/8090/8090_texto_integral.pdf"
 baixado_em: 2026-10-15
 ---
-# Decreto Legislativo nº 730, de 13 de outubro de 2017
+# Decreto Legislativo nº 730, de 11 de outubro de 2017
 
 Autor Jlep.!Jft Q{b Ó:Pr>ff D. O. n°.JU de&~~~
 

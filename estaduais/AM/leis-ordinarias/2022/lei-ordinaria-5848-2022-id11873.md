@@ -1,9 +1,10 @@
 ---
-titulo: "Lei Ordinária nº 5.848, de 28 de abril de 2022"
+titulo: "Lei Ordinária nº 5.848, de 27 de abril de 2022"
 uf: "AM"
 tipo: "Lei Ordinária"
 numero: "5848"
-data: 2022-04-28
+data: 2022-04-27
+data_da_ficha: 2022-04-28
 ementa: "ALTERA A LEI PROMULGADA N. 309, DE 23 DE DEZEMBRO DE 2015, QUE “DISPÕE SOBRE A OBRIGATORIEDADE DE VAGAS NAS ESCOLAS PARA CRIANÇAS E ADOLESCENTES, CUJAS MÃES ENCONTRAM-SE EM SITUAÇÃO DE VIOLÊNCIA DOMÉSTICA E/OU FAMILIAR NO ESTADO DO AMAZONAS”."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "e-DOALEAM N. 1.872"
@@ -11,7 +12,7 @@ fonte: "https://sapl.al.am.leg.br/norma/11873"
 arquivo: "https://sapl.al.am.leg.br/media/sapl/public/normajuridica/2022/11873/5848.pdf"
 baixado_em: 2026-10-13
 ---
-# Lei Ordinária nº 5.848, de 28 de abril de 2022
+# Lei Ordinária nº 5.848, de 27 de abril de 2022
 
 PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
 

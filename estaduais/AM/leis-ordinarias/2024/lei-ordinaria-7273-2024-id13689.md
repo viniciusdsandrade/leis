@@ -1,9 +1,10 @@
 ---
-titulo: "Lei Ordinária nº 7.273, de 26 de dezembro de 2024"
+titulo: "Lei Ordinária nº 7.273, de 23 de dezembro de 2024"
 uf: "AM"
 tipo: "Lei Ordinária"
 numero: "7273"
-data: 2024-12-26
+data: 2024-12-23
+data_da_ficha: 2024-12-26
 ementa: "ALTERA os incisos III, V e VI e acrescenta o inciso IX ao § 2.º do artigo 1.º, INCLUI o § 3.º ao artigo 1.º da Lei n.º 6.194, de 3 de janeiro de 2023, que ‘DISPÕE sobre a obrigatoriedade da publicação, em sítio eletrônico oficial, de informações detalhadas a respeito das renúncias fiscais no âmbito do Estado do Amazonas’, e dá outras providências."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "D.O.E. nº 35.373"
@@ -11,7 +12,7 @@ fonte: "https://sapl.al.am.leg.br/norma/13689"
 arquivo: "https://sapl.al.am.leg.br/media/sapl/public/normajuridica/2024/13689/7273.pdf"
 baixado_em: 2026-10-13
 ---
-# Lei Ordinária nº 7.273, de 26 de dezembro de 2024
+# Lei Ordinária nº 7.273, de 23 de dezembro de 2024
 
 PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
 

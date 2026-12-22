@@ -1,9 +1,10 @@
 ---
-titulo: "Lei Ordinária nº 8.499, de 13 de agosto de 2026"
+titulo: "Lei Ordinária nº 8.499, de 12 de agosto de 2026"
 uf: "AM"
 tipo: "Lei Ordinária"
 numero: "8499"
-data: 2026-08-13
+data: 2026-08-12
+data_da_ficha: 2026-08-13
 ementa: "Institui o Dia Estadual de Valorização da Ação Social Evangélica, no âmbito do Estado do Amazonas."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "e-DOALEAM nº 2488"
@@ -11,7 +12,7 @@ fonte: "https://sapl.al.am.leg.br/norma/15115"
 arquivo: "https://sapl.al.am.leg.br/media/sapl/public/normajuridica/2026/15115/8499.pdf"
 baixado_em: 2026-10-13
 ---
-# Lei Ordinária nº 8.499, de 13 de agosto de 2026
+# Lei Ordinária nº 8.499, de 12 de agosto de 2026
 
 PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
 

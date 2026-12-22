@@ -1,9 +1,10 @@
 ---
-titulo: "Lei Ordinária nº 5.409, de 25 de fevereiro de 2021"
+titulo: "Lei Ordinária nº 5.409, de 24 de fevereiro de 2021"
 uf: "AM"
 tipo: "Lei Ordinária"
 numero: "5409"
-data: 2021-02-25
+data: 2021-02-24
+data_da_ficha: 2021-02-25
 ementa: "ALTERA, na forma que especifica, a Lei n. 2.368-C, de 22 de dezembro de 1995, que “DISPÕE sobre a reorganização do Conselho Estadual dos Direitos da Criança e do Adolescente, e dá outras providências. ”"
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "e-DOALEAM N. 1.642"
@@ -11,7 +12,7 @@ fonte: "https://sapl.al.am.leg.br/norma/11237"
 arquivo: "https://sapl.al.am.leg.br/media/sapl/public/normajuridica/2021/11237/5409.pdf"
 baixado_em: 2026-10-13
 ---
-# Lei Ordinária nº 5.409, de 25 de fevereiro de 2021
+# Lei Ordinária nº 5.409, de 24 de fevereiro de 2021
 
 PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
 

@@ -1,9 +1,10 @@
 ---
-titulo: "Lei ordinária nº 4.363, de 24 de agosto de 2018"
+titulo: "Lei ordinária nº 4.363, de 23 de agosto de 2018"
 uf: "RO"
 tipo: "Lei Ordinária"
 numero: "4363"
-data: 2018-08-24
+data: 2018-08-23
+data_da_ficha: 2018-08-24
 ementa: "AUTORIZA O PODER EXECUTIVO A ABRIR CRÉDITO ADICIONAL SUPLEMENTAR POR ANULAÇÃO, ATÉ O MONTANTE DE R$ 41.757.000,00, EM FAVOR DA UNIDADE ORÇAMENTÁRIA: SUPERINTENDÊNCIA DE GESTÃO DOS GASTOS PÚBLICOS ADMINISTRATIVOS - SUGESP."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "D.O.E Nº 156"
@@ -11,7 +12,7 @@ fonte: "https://sapl.al.ro.leg.br/norma/8539"
 arquivo: "https://sapl.al.ro.leg.br/media/sapl/public/normajuridica/2018/8539/8539_texto_integral.pdf"
 baixado_em: 2026-10-13
 ---
-# Lei ordinária nº 4.363, de 24 de agosto de 2018
+# Lei ordinária nº 4.363, de 23 de agosto de 2018
 
 LEI N. 4.363, DE 23 DE AGOSTO DE 2018.
 

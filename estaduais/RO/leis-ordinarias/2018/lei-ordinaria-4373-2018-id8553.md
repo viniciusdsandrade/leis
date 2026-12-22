@@ -1,9 +1,10 @@
 ---
-titulo: "Lei ordinária nº 4.373, de 17 de setembro de 2018"
+titulo: "Lei ordinária nº 4.373, de 13 de setembro de 2018"
 uf: "RO"
 tipo: "Lei Ordinária"
 numero: "4373"
-data: 2018-09-17
+data: 2018-09-13
+data_da_ficha: 2018-09-17
 ementa: "AUTORIZA O PODER EXECUTIVO A ABRIR CRÉDITO SUPLEMENTAR POR EXCESSO DE ARRECADAÇÃO, ATÉ O MONTANTE DE R$ 909.629,19, EM FAVOR DA UNIDADE ORÇAMENTÁRIA: FUNDO PENITENCIÁRIO - FUPEN."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "D.O.E Nº 171"
@@ -11,7 +12,7 @@ fonte: "https://sapl.al.ro.leg.br/norma/8553"
 arquivo: "https://sapl.al.ro.leg.br/media/sapl/public/normajuridica/2018/8553/8553_texto_integral.pdf"
 baixado_em: 2026-10-13
 ---
-# Lei ordinária nº 4.373, de 17 de setembro de 2018
+# Lei ordinária nº 4.373, de 13 de setembro de 2018
 
 CASA CIVIL - CASA CIVIL
 

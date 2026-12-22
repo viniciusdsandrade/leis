@@ -1,9 +1,10 @@
 ---
-titulo: "Decreto Legislativo nº 734, de 25 de outubro de 2017"
+titulo: "Decreto Legislativo nº 734, de 23 de outubro de 2017"
 uf: "RO"
 tipo: "Decreto Legislativo"
 numero: "734"
-data: 2017-10-25
+data: 2017-10-23
+data_da_ficha: 2017-10-25
 ementa: "CONCEDE TÍTULO HONORÍFICO DE HONRA AO MÉRITO AO EX-PARLAMENTAR E MÉDICO DOUTOR JOÃO BATISTA DE LIMA."
 publicacao: "D.O.ALE Nº 178"
 versao_texto: "original (arquivo anexado ao SAPL)"
@@ -11,7 +12,7 @@ fonte: "https://sapl.al.ro.leg.br/norma/8099"
 arquivo: "https://sapl.al.ro.leg.br/media/sapl/public/normajuridica/2017/8099/8099_texto_integral.pdf"
 baixado_em: 2026-10-15
 ---
-# Decreto Legislativo nº 734, de 25 de outubro de 2017
+# Decreto Legislativo nº 734, de 23 de outubro de 2017
 
 Assemb1eiaLegislativa do Estado de Rondônia
 

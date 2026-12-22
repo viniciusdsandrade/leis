@@ -1,9 +1,10 @@
 ---
-titulo: "Decreto Legislativo nº 717, de 01 de setembro de 2017"
+titulo: "Decreto Legislativo nº 717, de 31 de agosto de 2017"
 uf: "RO"
 tipo: "Decreto Legislativo"
 numero: "717"
-data: 2017-09-01
+data: 2017-08-31
+data_da_ficha: 2017-09-01
 ementa: "CONCEDE TÍTULO DE CIDADÃO HONORÍFICO DO ESTADO DE RONDÔNIA AO SENHOR FRANCISCO REGINALDO JOCA."
 publicacao: "D.O.ALE Nº 145"
 versao_texto: "original (arquivo anexado ao SAPL)"
@@ -11,7 +12,7 @@ fonte: "https://sapl.al.ro.leg.br/norma/8047"
 arquivo: "https://sapl.al.ro.leg.br/media/sapl/public/normajuridica/2017/8047/8047_texto_integral.pdf"
 baixado_em: 2026-10-15
 ---
-# Decreto Legislativo nº 717, de 01 de setembro de 2017
+# Decreto Legislativo nº 717, de 31 de agosto de 2017
 
 Autor..:-oj~~~~;..;..:... D, 0, nO .J~5 d~/Ql/~
 

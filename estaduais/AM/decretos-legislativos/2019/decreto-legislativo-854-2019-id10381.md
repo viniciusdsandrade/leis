@@ -1,9 +1,10 @@
 ---
-titulo: "Decreto Legislativo nº 854, de 11 de abril de 2019"
+titulo: "Decreto Legislativo nº 854, de 03 de abril de 2019"
 uf: "AM"
 tipo: "Decreto Legislativo"
 numero: "854"
-data: 2019-04-11
+data: 2019-04-03
+data_da_ficha: 2019-04-11
 ementa: "APROVA OS NOMES INDICADOS QUE CUMPRIRÃO O MANDATO JUNTO AO CONSELHO ESTADUAL DE EDUCAÇÃO - CEE."
 publicacao: "e-DOALEAM N. 1.297"
 versao_texto: "original (arquivo anexado ao SAPL)"
@@ -11,7 +12,7 @@ fonte: "https://sapl.al.am.leg.br/norma/10381"
 arquivo: "https://sapl.al.am.leg.br/media/sapl/public/normajuridica/2019/10381/decreto_854.pdf"
 baixado_em: 2026-10-15
 ---
-# Decreto Legislativo nº 854, de 11 de abril de 2019
+# Decreto Legislativo nº 854, de 03 de abril de 2019
 
 DECRETO LEGISLATIVO N. 854, DE 3 DE ABRIL DE 2019.
 

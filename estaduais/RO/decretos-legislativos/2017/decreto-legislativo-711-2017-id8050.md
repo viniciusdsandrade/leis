@@ -1,9 +1,10 @@
 ---
-titulo: "Decreto Legislativo nº 711, de 17 de agosto de 2017"
+titulo: "Decreto Legislativo nº 711, de 16 de agosto de 2017"
 uf: "RO"
 tipo: "Decreto Legislativo"
 numero: "711"
-data: 2017-08-17
+data: 2017-08-16
+data_da_ficha: 2017-08-17
 ementa: "APROVA A INDICAÇÃO DE NOME SABATINADO PARA O CARGO DE MEMBRO DO MECANISMO ESTADUAL PARA PREVENÇÃO E COMBATE A TORTURA. CANDIDATO: ADILSON DE OLIVEIRA SILVA."
 publicacao: "D.O.ALE Nº 134"
 versao_texto: "original (arquivo anexado ao SAPL)"
@@ -11,7 +12,7 @@ fonte: "https://sapl.al.ro.leg.br/norma/8050"
 arquivo: "https://sapl.al.ro.leg.br/media/sapl/public/normajuridica/2017/8050/8050_texto_integral.pdf"
 baixado_em: 2026-10-15
 ---
-# Decreto Legislativo nº 711, de 17 de agosto de 2017
+# Decreto Legislativo nº 711, de 16 de agosto de 2017
 
 Autor·.1&~~~~~~\ D. O. nO Jôlt
 

@@ -1,9 +1,10 @@
 ---
-titulo: "Decreto Legislativo nº 1.053, de 14 de julho de 2023"
+titulo: "Decreto Legislativo nº 1.053, de 12 de julho de 2023"
 uf: "AM"
 tipo: "Decreto Legislativo"
 numero: "1053"
-data: 2023-07-14
+data: 2023-07-12
+data_da_ficha: 2023-07-14
 ementa: "APROVA a indicação do nome de Frederico Siqueira Ferreira como membro titular do Conselho Penitenciário do Estado do Amazonas – COPEN."
 publicacao: "e-DOALEAM nº 2080"
 versao_texto: "original (arquivo anexado ao SAPL)"
@@ -11,7 +12,7 @@ fonte: "https://sapl.al.am.leg.br/norma/12512"
 arquivo: "https://sapl.al.am.leg.br/media/sapl/public/normajuridica/2023/12512/1053.pdf"
 baixado_em: 2026-10-15
 ---
-# Decreto Legislativo nº 1.053, de 14 de julho de 2023
+# Decreto Legislativo nº 1.053, de 12 de julho de 2023
 
 PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
 

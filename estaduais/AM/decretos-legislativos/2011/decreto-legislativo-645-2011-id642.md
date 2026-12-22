@@ -1,9 +1,10 @@
 ---
-titulo: "Decreto Legislativo nº 645, de 14 de dezembro de 2011"
+titulo: "Decreto Legislativo nº 645, de 13 de dezembro de 2011"
 uf: "AM"
 tipo: "Decreto Legislativo"
 numero: "645"
-data: 2011-12-14
+data: 2011-12-13
+data_da_ficha: 2011-12-14
 ementa: "APROVA a indicação dos nomes de MUNI LOURENÇO SILVA JÚNIOR e REJANE DE SOUZA PERES em Substituição a CLAÚDIA HELENA PERDIGÃO GUERRA PACÍFICO e JOSÉ PACIFICO PIRES FILHO, para comporem o Conselho de Recursos Fiscais da Secretaria de Estado da Fazenda – SEFAZ, conforme indicação do Excelentíssimo Senhor Presidente da Federação da Agricultura do Estado do Amazonas - FAEA."
 publicacao: ""
 versao_texto: "original (arquivo anexado ao SAPL)"
@@ -11,7 +12,7 @@ fonte: "https://sapl.al.am.leg.br/norma/642"
 arquivo: "https://sapl.al.am.leg.br/media/sapl/public/normajuridica/2011/642/642_texto_integral.pdf"
 baixado_em: 2026-10-15
 ---
-# Decreto Legislativo nº 645, de 14 de dezembro de 2011
+# Decreto Legislativo nº 645, de 13 de dezembro de 2011
 
 PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
 

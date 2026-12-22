@@ -1,9 +1,10 @@
 ---
-titulo: "Decreto Legislativo nº 947, de 26 de fevereiro de 2021"
+titulo: "Decreto Legislativo nº 947, de 24 de fevereiro de 2021"
 uf: "AM"
 tipo: "Decreto Legislativo"
 numero: "947"
-data: 2021-02-26
+data: 2021-02-24
+data_da_ficha: 2021-02-26
 ementa: "Reconhece, para os fins do art. 65 da Lei Complementar nº 101, de 04 de maio de 2000, a ocorrência do estado de calamidade pública, no Município de BERURI, nos termos da solicitação do Prefeito do Município de BERURI, pelo prazo de 180 (cento e oitenta) dias, a contar de 08 de janeiro de 2021, em razão da continuidade e agravamento da pandemia da COVID-19, solicitada por meio de Mensagem nº 001/2021-GPMB, do Chefe do Executivo Municipal, datada de 22 de janeiro de 2021, que encaminha Decreto Municipal nº 015/2021-GPMB, de 08 de janeiro de 2021."
 publicacao: "e-DOALEAM N. 1.643"
 versao_texto: "original (arquivo anexado ao SAPL)"
@@ -11,7 +12,7 @@ fonte: "https://sapl.al.am.leg.br/norma/11209"
 arquivo: "https://sapl.al.am.leg.br/media/sapl/public/normajuridica/2021/11209/947.pdf"
 baixado_em: 2026-10-15
 ---
-# Decreto Legislativo nº 947, de 26 de fevereiro de 2021
+# Decreto Legislativo nº 947, de 24 de fevereiro de 2021
 
 DECRETO LEGISLATIVO N. 947, DE 24 DE FEVEREIRO DE 2021.
 

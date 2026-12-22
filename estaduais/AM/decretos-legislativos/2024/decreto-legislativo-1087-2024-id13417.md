@@ -1,9 +1,10 @@
 ---
-titulo: "Decreto Legislativo nº 1.087, de 16 de setembro de 2024"
+titulo: "Decreto Legislativo nº 1.087, de 04 de setembro de 2024"
 uf: "AM"
 tipo: "Decreto Legislativo"
 numero: "1087"
-data: 2024-09-16
+data: 2024-09-04
+data_da_ficha: 2024-09-16
 ementa: "APROVA a recondução dos nomes que especifica para composição do 1º e 6º Conselhos Permanentes de Disciplina e do Conselho Permanente de Justificação da Polícia Militar do Estado do Amazonas."
 publicacao: ""
 versao_texto: "original (arquivo anexado ao SAPL)"
@@ -11,7 +12,7 @@ fonte: "https://sapl.al.am.leg.br/norma/13417"
 arquivo: "https://sapl.al.am.leg.br/media/sapl/public/normajuridica/2024/13417/1087.pdf"
 baixado_em: 2026-10-15
 ---
-# Decreto Legislativo nº 1.087, de 16 de setembro de 2024
+# Decreto Legislativo nº 1.087, de 04 de setembro de 2024
 
 ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
 

@@ -1,9 +1,10 @@
 ---
-titulo: "Lei Ordinária nº 5.601, de 01 de outubro de 2021"
+titulo: "Lei Ordinária nº 5.601, de 29 de setembro de 2021"
 uf: "AM"
 tipo: "Lei Ordinária"
 numero: "5601"
-data: 2021-10-01
+data: 2021-09-29
+data_da_ficha: 2021-10-01
 ementa: "DISPÕE SOBRE A VALIDADE DAS RECEITAS MÉDICAS COM PRAZO INDETERMINADO DURANTE A PANDEMIA DA COVID-19"
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "e-DOALEAM N. 1.766"
@@ -11,7 +12,7 @@ fonte: "https://sapl.al.am.leg.br/norma/11522"
 arquivo: "https://sapl.al.am.leg.br/media/sapl/public/normajuridica/2021/11522/5601.pdf"
 baixado_em: 2026-10-13
 ---
-# Lei Ordinária nº 5.601, de 01 de outubro de 2021
+# Lei Ordinária nº 5.601, de 29 de setembro de 2021
 
 PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
 

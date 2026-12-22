@@ -1,9 +1,10 @@
 ---
-titulo: "Lei ordinária nº 4.412, de 20 de novembro de 2018"
+titulo: "Lei ordinária nº 4.412, de 19 de novembro de 2018"
 uf: "RO"
 tipo: "Lei Ordinária"
 numero: "4412"
-data: 2018-11-20
+data: 2018-11-19
+data_da_ficha: 2018-11-20
 ementa: "AUTORIZA O PODER EXECUTIVO A ABRIR CRÉDITO ADICIONAL SUPLEMENTAR POR ANULAÇÃO, ATÉ O MONTANTE DE R$ 1.932.100,00, EM FAVOR DA UNIDADE ORÇAMENTÁRIA: FUNDO DE INVESTIMENTO E DESENVOLVIMENTO INDUSTRIAL DO ESTADO DE RONDÔNIA - FIDER."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "D.O.E Nº 211"
@@ -11,7 +12,7 @@ fonte: "https://sapl.al.ro.leg.br/norma/8634"
 arquivo: "https://sapl.al.ro.leg.br/media/sapl/public/normajuridica/2018/8634/l4412.pdf"
 baixado_em: 2026-10-13
 ---
-# Lei ordinária nº 4.412, de 20 de novembro de 2018
+# Lei ordinária nº 4.412, de 19 de novembro de 2018
 
 CASA CIVIL - CASA CIVIL
 

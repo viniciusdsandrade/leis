@@ -1,9 +1,10 @@
 ---
-titulo: "Decreto Legislativo nº 1.048, de 07 de junho de 2023"
+titulo: "Decreto Legislativo nº 1.048, de 06 de junho de 2023"
 uf: "AM"
 tipo: "Decreto Legislativo"
 numero: "1048"
-data: 2023-06-07
+data: 2023-06-06
+data_da_ficha: 2023-06-07
 ementa: "APROVA os nomes que especifica para composição do Conselho Estadual de Regulação e Controle dos Serviços Públicos."
 publicacao: "e-DOALEAM nº 2062"
 versao_texto: "original (arquivo anexado ao SAPL)"
@@ -11,7 +12,7 @@ fonte: "https://sapl.al.am.leg.br/norma/12443"
 arquivo: "https://sapl.al.am.leg.br/media/sapl/public/normajuridica/2023/12443/1048.pdf"
 baixado_em: 2026-10-15
 ---
-# Decreto Legislativo nº 1.048, de 07 de junho de 2023
+# Decreto Legislativo nº 1.048, de 06 de junho de 2023
 
 PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
 

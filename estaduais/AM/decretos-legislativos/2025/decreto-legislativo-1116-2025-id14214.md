@@ -1,9 +1,10 @@
 ---
-titulo: "Decreto Legislativo nº 1.116, de 03 de julho de 2025"
+titulo: "Decreto Legislativo nº 1.116, de 24 de junho de 2025"
 uf: "AM"
 tipo: "Decreto Legislativo"
 numero: "1116"
-data: 2025-07-03
+data: 2025-06-24
+data_da_ficha: 2025-07-03
 ementa: "APROVA a indicação dos nomes que especifica para composição do Conselho Estadual de Defesa do Consumidor – Condecon."
 publicacao: "e-DOALEAM nº 2325"
 versao_texto: "original (arquivo anexado ao SAPL)"
@@ -11,7 +12,7 @@ fonte: "https://sapl.al.am.leg.br/norma/14214"
 arquivo: "https://sapl.al.am.leg.br/media/sapl/public/normajuridica/2025/14214/1116.pdf"
 baixado_em: 2026-10-15
 ---
-# Decreto Legislativo nº 1.116, de 03 de julho de 2025
+# Decreto Legislativo nº 1.116, de 24 de junho de 2025
 
 DECRETO LEGISLATIVO Nº 1.116, DE 24 DE JUNHO DE 2025.
 

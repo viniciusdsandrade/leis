@@ -1,9 +1,10 @@
 ---
-titulo: "Lei Ordinária nº 7.008, de 16 de setembro de 2024"
+titulo: "Lei Ordinária nº 7.008, de 04 de setembro de 2024"
 uf: "AM"
 tipo: "Lei Ordinária"
 numero: "7008"
-data: 2024-09-16
+data: 2024-09-04
+data_da_ficha: 2024-09-16
 ementa: "GARANTE a realização de avaliação de segunda chamada aos alunos de instituição pública e privada de ensino, e dá outras providências."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "e-DOALEAM nº 2230"
@@ -11,7 +12,7 @@ fonte: "https://sapl.al.am.leg.br/norma/13411"
 arquivo: "https://sapl.al.am.leg.br/media/sapl/public/normajuridica/2024/13411/7008.pdf"
 baixado_em: 2026-10-13
 ---
-# Lei Ordinária nº 7.008, de 16 de setembro de 2024
+# Lei Ordinária nº 7.008, de 04 de setembro de 2024
 
 PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
 

@@ -1,9 +1,10 @@
 ---
-titulo: "Lei Promulgada nº 447, de 25 de maio de 2018"
+titulo: "Lei Promulgada nº 447, de 23 de maio de 2018"
 uf: "AM"
 tipo: "Lei Promulgada"
 numero: "447"
-data: 2018-05-25
+data: 2018-05-23
+data_da_ficha: 2018-05-25
 ementa: "DISPÕE sobre reserva de vagas nas empresas que prestam serviços ao Estado do Amazonas para egressos do sistema socioeducativo e adolescentes em cumprimento de medida socioeducativa."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "e-DOALEAM N. 1.128"
@@ -11,7 +12,7 @@ fonte: "https://sapl.al.am.leg.br/norma/10096"
 arquivo: "https://sapl.al.am.leg.br/media/sapl/public/normajuridica/2018/10096/10096_texto_integral.pdf"
 baixado_em: 2026-10-13
 ---
-# Lei Promulgada nº 447, de 25 de maio de 2018
+# Lei Promulgada nº 447, de 23 de maio de 2018
 
 LEI PROMULGADA N. 447, DE 23 DE MAIO DE 2018.
 

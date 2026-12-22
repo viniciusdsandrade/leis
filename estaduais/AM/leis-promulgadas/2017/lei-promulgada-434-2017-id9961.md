@@ -1,9 +1,10 @@
 ---
-titulo: "Lei Promulgada nº 434, de 19 de outubro de 2017"
+titulo: "Lei Promulgada nº 434, de 18 de outubro de 2017"
 uf: "AM"
 tipo: "Lei Promulgada"
 numero: "434"
-data: 2017-10-19
+data: 2017-10-18
+data_da_ficha: 2017-10-19
 ementa: "INSTITUI a Política Estadual de Prevenção e Combate às Doenças Associadas aos Distúrbios Alimentares, como bulimia, anorexia e obesidade mórbida, e dá outras providências."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "e-DOALEAM n. 1014"
@@ -11,7 +12,7 @@ fonte: "https://sapl.al.am.leg.br/norma/9961"
 arquivo: "https://sapl.al.am.leg.br/media/sapl/public/normajuridica/2017/9961/9961_texto_integral.pdf"
 baixado_em: 2026-10-13
 ---
-# Lei Promulgada nº 434, de 19 de outubro de 2017
+# Lei Promulgada nº 434, de 18 de outubro de 2017
 
 LEI PROMULGADA N. 434, DE 18 DE OUTUBRO DE 2017.
 

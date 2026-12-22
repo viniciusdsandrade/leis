@@ -1,9 +1,10 @@
 ---
-titulo: "Lei Ordinária nº 5.347, de 18 de dezembro de 2020"
+titulo: "Lei Ordinária nº 5.347, de 16 de dezembro de 2020"
 uf: "AM"
 tipo: "Lei Ordinária"
 numero: "5347"
-data: 2020-12-18
+data: 2020-12-16
+data_da_ficha: 2020-12-18
 ementa: "Fica vedado o reajuste que majore tarifas de serviço público concedido, durante a vigência de estado de emergência da saúde ou calamidade pública que incorra na necessidade de isolamento social."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "e-DOALEAM nº 1605"
@@ -11,7 +12,7 @@ fonte: "https://sapl.al.am.leg.br/norma/11177"
 arquivo: "https://sapl.al.am.leg.br/media/sapl/public/normajuridica/2020/11177/5347.pdf"
 baixado_em: 2026-10-13
 ---
-# Lei Ordinária nº 5.347, de 18 de dezembro de 2020
+# Lei Ordinária nº 5.347, de 16 de dezembro de 2020
 
 PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
 

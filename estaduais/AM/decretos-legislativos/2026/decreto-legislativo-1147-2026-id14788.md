@@ -1,9 +1,10 @@
 ---
-titulo: "Decreto Legislativo nº 1.147, de 30 de abril de 2026"
+titulo: "Decreto Legislativo nº 1.147, de 29 de abril de 2026"
 uf: "AM"
 tipo: "Decreto Legislativo"
 numero: "1147"
-data: 2026-04-30
+data: 2026-04-29
+data_da_ficha: 2026-04-30
 ementa: "APROVA a designação e a recondução dos nomes que especifica para composição do Conselho Estadual de Trânsito – CETRAN-AM."
 publicacao: "e-DOALEAM nº 2435"
 versao_texto: "original (arquivo anexado ao SAPL)"
@@ -11,7 +12,7 @@ fonte: "https://sapl.al.am.leg.br/norma/14788"
 arquivo: "https://sapl.al.am.leg.br/media/sapl/public/normajuridica/2026/14788/1147.pdf"
 baixado_em: 2026-10-15
 ---
-# Decreto Legislativo nº 1.147, de 30 de abril de 2026
+# Decreto Legislativo nº 1.147, de 29 de abril de 2026
 
 DECRETO LEGISLATIVO Nº 1.147, DE 29 DE ABRIL DE 2026.
 

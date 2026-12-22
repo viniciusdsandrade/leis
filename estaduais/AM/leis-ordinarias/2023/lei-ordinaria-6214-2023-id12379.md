@@ -1,9 +1,10 @@
 ---
-titulo: "Lei Ordinária nº 6.214, de 16 de março de 2023"
+titulo: "Lei Ordinária nº 6.214, de 15 de março de 2023"
 uf: "AM"
 tipo: "Lei Ordinária"
 numero: "6214"
-data: 2023-03-16
+data: 2023-03-15
+data_da_ficha: 2023-03-16
 ementa: "Dispõe sobre o reajuste dos Vencimentos e Vantagens dos servidores do Poder Judiciário - Exercício 2023, conforme previsto na Lei Estadual n.º 3.226/2008."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "D.O.E. nº 34.946"
@@ -11,7 +12,7 @@ fonte: "https://sapl.al.am.leg.br/norma/12379"
 arquivo: "https://sapl.al.am.leg.br/media/sapl/public/normajuridica/2023/12379/6214.pdf"
 baixado_em: 2026-10-13
 ---
-# Lei Ordinária nº 6.214, de 16 de março de 2023
+# Lei Ordinária nº 6.214, de 15 de março de 2023
 
 LEI Nº 6.214, DE 15 DE MARÇO DE 2023.
 

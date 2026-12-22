@@ -1,9 +1,10 @@
 ---
-titulo: "Decreto Legislativo nº 1.044, de 07 de junho de 2023"
+titulo: "Decreto Legislativo nº 1.044, de 06 de junho de 2023"
 uf: "AM"
 tipo: "Decreto Legislativo"
 numero: "1044"
-data: 2023-06-07
+data: 2023-06-06
+data_da_ficha: 2023-06-07
 ementa: "APROVA o nome do Senhor Mauro Augusto Dourado Menezes para compor, como membro titular, o Conselho de Patrimônio Histórico e Artístico do Estado do Amazonas - COPHAM."
 publicacao: "e-DOALEAM nº 2062"
 versao_texto: "original (arquivo anexado ao SAPL)"
@@ -11,7 +12,7 @@ fonte: "https://sapl.al.am.leg.br/norma/12439"
 arquivo: "https://sapl.al.am.leg.br/media/sapl/public/normajuridica/2023/12439/1044.pdf"
 baixado_em: 2026-10-15
 ---
-# Decreto Legislativo nº 1.044, de 07 de junho de 2023
+# Decreto Legislativo nº 1.044, de 06 de junho de 2023
 
 PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
 

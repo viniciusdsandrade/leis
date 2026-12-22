@@ -1,9 +1,10 @@
 ---
-titulo: "Decreto Legislativo nº 110, de 10 de março de 1994"
+titulo: "Decreto Legislativo nº 110, de 01 de março de 1994"
 uf: "RO"
 tipo: "Decreto Legislativo"
 numero: "110"
-data: 1994-03-10
+data: 1994-03-01
+data_da_ficha: 1994-03-10
 ementa: "DETERMINA A REALIZAÇÃO DE CONSULTA PLEBISCITÁRIA RELATIVA A CRIAÇÃO DO MUNICÍPIO DE CHUPINGUAIA."
 publicacao: "DOE. 2981"
 versao_texto: "original (arquivo anexado ao SAPL)"
@@ -11,7 +12,7 @@ fonte: "https://sapl.al.ro.leg.br/norma/4485"
 arquivo: "https://sapl.al.ro.leg.br/media/sapl/public/normajuridica/1994/4485/4485_texto_integral.doc"
 baixado_em: 2026-10-15
 ---
-# Decreto Legislativo nº 110, de 10 de março de 1994
+# Decreto Legislativo nº 110, de 01 de março de 1994
 
 **DECRETO LEGISLATIVO N° 110, DE 1 DE MARÇO DE 1994.**
 

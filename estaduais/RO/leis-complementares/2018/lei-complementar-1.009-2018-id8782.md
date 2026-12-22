@@ -1,9 +1,10 @@
 ---
-titulo: "Lei Complementar nº 1.009, de 21 de dezembro de 2018"
+titulo: "Lei Complementar nº 1.009, de 20 de dezembro de 2018"
 uf: "RO"
 tipo: "Lei Complementar"
 numero: "1.009"
-data: 2018-12-21
+data: 2018-12-20
+data_da_ficha: 2018-12-21
 ementa: "Acrescenta o art. 2º-A à Lei Complementar nº 194, de 1º de dezembro de 1997, e dá outras providências."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "D.O.E Nº 234"
@@ -11,7 +12,7 @@ fonte: "https://sapl.al.ro.leg.br/norma/8782"
 arquivo: "https://sapl.al.ro.leg.br/media/sapl/public/normajuridica/2018/8782/lc1009.pdf"
 baixado_em: 2026-10-13
 ---
-# Lei Complementar nº 1.009, de 21 de dezembro de 2018
+# Lei Complementar nº 1.009, de 20 de dezembro de 2018
 
 CASA CIVIL - CASA CIVIL
 

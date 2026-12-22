@@ -1,9 +1,10 @@
 ---
-titulo: "Lei ordinária nº 4.459, de 13 de março de 2019"
+titulo: "Lei ordinária nº 4.459, de 12 de março de 2019"
 uf: "RO"
 tipo: "Lei Ordinária"
 numero: "4459"
-data: 2019-03-13
+data: 2019-03-12
+data_da_ficha: 2019-03-13
 ementa: "Institui o Dia da Defensoria Pública do Estado de Rondônia."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "D.O.E Nº 046"
@@ -11,7 +12,7 @@ fonte: "https://sapl.al.ro.leg.br/norma/8811"
 arquivo: "https://sapl.al.ro.leg.br/media/sapl/public/normajuridica/2019/8811/l4459.pdf"
 baixado_em: 2026-10-13
 ---
-# Lei ordinária nº 4.459, de 13 de março de 2019
+# Lei ordinária nº 4.459, de 12 de março de 2019
 
 13/03/2019 SEI/ABC - 4999310 - Lei
 

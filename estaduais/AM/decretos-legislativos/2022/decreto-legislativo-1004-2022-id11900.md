@@ -1,9 +1,10 @@
 ---
-titulo: "Decreto Legislativo nº 1.004, de 13 de maio de 2022"
+titulo: "Decreto Legislativo nº 1.004, de 11 de maio de 2022"
 uf: "AM"
 tipo: "Decreto Legislativo"
 numero: "1004"
-data: 2022-05-13
+data: 2022-05-11
+data_da_ficha: 2022-05-13
 ementa: "Aprova os nomes indicados para a composição do Conselho Estadual de Segurança Alimentar e Nutricional - CONSEA/AM."
 publicacao: "e-DOALEAM N. 1.879"
 versao_texto: "original (arquivo anexado ao SAPL)"
@@ -11,7 +12,7 @@ fonte: "https://sapl.al.am.leg.br/norma/11900"
 arquivo: "https://sapl.al.am.leg.br/media/sapl/public/normajuridica/2022/11900/1004.pdf"
 baixado_em: 2026-10-15
 ---
-# Decreto Legislativo nº 1.004, de 13 de maio de 2022
+# Decreto Legislativo nº 1.004, de 11 de maio de 2022
 
 DECRETO LEGISLATIVO N. 1004, DE 11 DE MAIO DE 2022.
 

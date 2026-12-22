@@ -1,9 +1,10 @@
 ---
-titulo: "Decreto Legislativo nº 990, de 16 de dezembro de 2021"
+titulo: "Decreto Legislativo nº 990, de 15 de dezembro de 2021"
 uf: "AM"
 tipo: "Decreto Legislativo"
 numero: "990"
-data: 2021-12-16
+data: 2021-12-15
+data_da_ficha: 2021-12-16
 ementa: "APROVA o nome indicado para composição do Conselho de Administração da Fundação Fundo Previdenciário do Estado do Amazonas – AMAZONPREV."
 publicacao: "e-DOALEAM n. 1806"
 versao_texto: "original (arquivo anexado ao SAPL)"
@@ -11,7 +12,7 @@ fonte: "https://sapl.al.am.leg.br/norma/11671"
 arquivo: "https://sapl.al.am.leg.br/media/sapl/public/normajuridica/2021/11671/990.pdf"
 baixado_em: 2026-10-15
 ---
-# Decreto Legislativo nº 990, de 16 de dezembro de 2021
+# Decreto Legislativo nº 990, de 15 de dezembro de 2021
 
 PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
 

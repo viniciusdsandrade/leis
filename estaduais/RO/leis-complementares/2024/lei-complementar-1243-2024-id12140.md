@@ -1,9 +1,10 @@
 ---
-titulo: "Lei Complementar nº 1.243, de 25 de junho de 2024"
+titulo: "Lei Complementar nº 1.243, de 24 de junho de 2024"
 uf: "RO"
 tipo: "Lei Complementar"
 numero: "1243"
-data: 2024-06-25
+data: 2024-06-24
+data_da_ficha: 2024-06-25
 ementa: "Altera e acrescenta dispositivos à Lei Complementar nº 1.056, de 26 de fevereiro de 2020, que “Estabelece a Estrutura Organizacional Político-Administrativa da Assembleia Legislativa do Estado de Rondônia.” e altera e acrescenta dispositivos à Lei Complementar nº 731, de 30 de setembro de 2013, que “Reestrutura o Plano de Carreira, Cargos e Remuneração e o Quadro de Pessoal da Assembleia Legislativa do Estado de Rondônia.”"
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "D.O.E nº 115"
@@ -11,7 +12,7 @@ fonte: "https://sapl.al.ro.leg.br/norma/12140"
 arquivo: "https://sapl.al.ro.leg.br/media/sapl/public/normajuridica/2024/12140/sei_0049945423_lei_complementar_n__1.243_.pdf"
 baixado_em: 2026-10-13
 ---
-# Lei Complementar nº 1.243, de 25 de junho de 2024
+# Lei Complementar nº 1.243, de 24 de junho de 2024
 
 Diário Oficial do Estado de Rondônia nº 115 Disponibilização: 25/06/2024 Publicação: 25/06/2024
 

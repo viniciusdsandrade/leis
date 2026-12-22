@@ -1,9 +1,10 @@
 ---
-titulo: "Lei ordinária nº 5.264, de 12 de janeiro de 2022"
+titulo: "Lei ordinária nº 5.264, de 11 de janeiro de 2022"
 uf: "RO"
 tipo: "Lei Ordinária"
 numero: "5264"
-data: 2022-01-12
+data: 2022-01-11
+data_da_ficha: 2022-01-12
 ementa: "Concede o título de Capital do Tambaqui à cidade de Ariquemes/RO."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "D.O.E. nº 7.1 - SUPLEMENTO"
@@ -11,7 +12,7 @@ fonte: "https://sapl.al.ro.leg.br/norma/10360"
 arquivo: "https://sapl.al.ro.leg.br/media/sapl/public/normajuridica/2022/10360/l5264.pdf"
 baixado_em: 2026-10-13
 ---
-# Lei ordinária nº 5.264, de 12 de janeiro de 2022
+# Lei ordinária nº 5.264, de 11 de janeiro de 2022
 
 13/01/2022 09:48 SEI/ABC - 0023211079 - Lei
 

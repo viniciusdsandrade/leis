@@ -1,9 +1,10 @@
 ---
-titulo: "Lei Ordinária nº 4.799, de 12 de abril de 2019"
+titulo: "Lei Ordinária nº 4.799, de 03 de abril de 2019"
 uf: "AM"
 tipo: "Lei Ordinária"
 numero: "4799"
-data: 2019-04-12
+data: 2019-04-03
+data_da_ficha: 2019-04-12
 ementa: "DISPÕE SOBRE A PERMISSÃO PARA A VISITAÇÃO DE ANIMAIS DOMÉSTICOS E DE ESTIMAÇÃO EM HOSPITAIS PÚBLICOS, PRIVADOS, CONVENIADOS E CADASTRADOS NO SISTEMA ÚNICO DE SAÚDE (SUS) NO ESTADO DO AMAZONAS E DÁ OUTRAS PROVIDÊNCIAS."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "e-DOALEAM nº 1298"
@@ -11,7 +12,7 @@ fonte: "https://sapl.al.am.leg.br/norma/10392"
 arquivo: "https://sapl.al.am.leg.br/media/sapl/public/normajuridica/2019/10392/4799.pdf"
 baixado_em: 2026-10-13
 ---
-# Lei Ordinária nº 4.799, de 12 de abril de 2019
+# Lei Ordinária nº 4.799, de 03 de abril de 2019
 
 LEI N. 4.799, DE 3 DE ABRIL DE 2019.
 

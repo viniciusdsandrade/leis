@@ -1,9 +1,10 @@
 ---
-titulo: "Lei Ordinária nº 4.696, de 29 de novembro de 2018"
+titulo: "Lei Ordinária nº 4.696, de 28 de novembro de 2018"
 uf: "AM"
 tipo: "Lei Ordinária"
 numero: "4696"
-data: 2018-11-29
+data: 2018-11-28
+data_da_ficha: 2018-11-29
 ementa: "DECLARA COMO PATRIMÔNIO CULTURAL DO ESTADO DO AMAZONAS, DE NATUREZA IMATERIAL, O “FESTIVAL FOLCLÓRICO DE NOVA OLINDA DO NORTE”."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "D.O.E. N. 33.890"
@@ -11,7 +12,7 @@ fonte: "https://sapl.al.am.leg.br/norma/10246"
 arquivo: "https://sapl.al.am.leg.br/media/sapl/public/normajuridica/2018/10246/lei_4696.pdf"
 baixado_em: 2026-10-13
 ---
-# Lei Ordinária nº 4.696, de 29 de novembro de 2018
+# Lei Ordinária nº 4.696, de 28 de novembro de 2018
 
 Poder Legislativo Assembleia Legislativa do Estado do Amazonas
 

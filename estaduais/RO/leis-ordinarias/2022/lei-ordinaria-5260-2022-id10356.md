@@ -1,9 +1,10 @@
 ---
-titulo: "Lei ordinária nº 5.260, de 12 de janeiro de 2022"
+titulo: "Lei ordinária nº 5.260, de 11 de janeiro de 2022"
 uf: "RO"
 tipo: "Lei Ordinária"
 numero: "5260"
-data: 2022-01-12
+data: 2022-01-11
+data_da_ficha: 2022-01-12
 ementa: "Institui o dia 29 de março como o dia Estadual em memória aos cidadãos que faleceram em virtude à covid-19 no Estado de Rondônia e dá outras providências."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "D.O.E. nº 7.1 - SUPLEMENTO"
@@ -11,7 +12,7 @@ fonte: "https://sapl.al.ro.leg.br/norma/10356"
 arquivo: "https://sapl.al.ro.leg.br/media/sapl/public/normajuridica/2022/10356/l5260.pdf"
 baixado_em: 2026-10-13
 ---
-# Lei ordinária nº 5.260, de 12 de janeiro de 2022
+# Lei ordinária nº 5.260, de 11 de janeiro de 2022
 
 13/01/2022 09:27 SEI/ABC - 0023114344 - Lei
 

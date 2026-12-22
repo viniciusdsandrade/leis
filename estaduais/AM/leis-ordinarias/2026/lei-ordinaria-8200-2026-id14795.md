@@ -1,9 +1,10 @@
 ---
-titulo: "Lei Ordinária nº 8.200, de 28 de abril de 2026"
+titulo: "Lei Ordinária nº 8.200, de 22 de abril de 2026"
 uf: "AM"
 tipo: "Lei Ordinária"
 numero: "8200"
-data: 2026-04-28
+data: 2026-04-22
+data_da_ficha: 2026-04-28
 ementa: "Dispõe sobre o reconhecimento do Jaraqui como Patrimônio Cultural de Natureza Imaterial do Estado do Amazonas e dá outras providências."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "e-DOALEAM nº 2435"
@@ -11,7 +12,7 @@ fonte: "https://sapl.al.am.leg.br/norma/14795"
 arquivo: "https://sapl.al.am.leg.br/media/sapl/public/normajuridica/2026/14795/8200.pdf"
 baixado_em: 2026-10-13
 ---
-# Lei Ordinária nº 8.200, de 28 de abril de 2026
+# Lei Ordinária nº 8.200, de 22 de abril de 2026
 
 PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
 

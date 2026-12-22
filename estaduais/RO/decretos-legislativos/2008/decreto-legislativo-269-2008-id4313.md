@@ -1,9 +1,10 @@
 ---
-titulo: "Decreto Legislativo nº 269, de 10 de dezembro de 2008"
+titulo: "Decreto Legislativo nº 269, de 09 de dezembro de 2008"
 uf: "RO"
 tipo: "Decreto Legislativo"
 numero: "269"
-data: 2008-12-10
+data: 2008-12-09
+data_da_ficha: 2008-12-10
 ementa: "CONCEDE TÍTULO HONORÍFICO DE HONRA AO MÉRITO A ADVOGADA DIRLAINE JAQUELINE CASSOL DE SOUZA."
 publicacao: "D/ale 90"
 versao_texto: "original (arquivo anexado ao SAPL)"
@@ -11,7 +12,7 @@ fonte: "https://sapl.al.ro.leg.br/norma/4313"
 arquivo: "https://sapl.al.ro.leg.br/media/sapl/public/normajuridica/2008/4313/4313_texto_integral.pdf"
 baixado_em: 2026-10-15
 ---
-# Decreto Legislativo nº 269, de 10 de dezembro de 2008
+# Decreto Legislativo nº 269, de 09 de dezembro de 2008
 
 Autor~~~~~~~~~-;;- D. ~n°--=:.~\_
 

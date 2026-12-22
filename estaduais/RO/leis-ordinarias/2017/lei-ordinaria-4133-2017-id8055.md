@@ -1,9 +1,10 @@
 ---
-titulo: "Lei ordinária nº 4.133, de 14 de setembro de 2017"
+titulo: "Lei ordinária nº 4.133, de 06 de setembro de 2017"
 uf: "RO"
 tipo: "Lei Ordinária"
 numero: "4133"
-data: 2017-09-14
+data: 2017-09-06
+data_da_ficha: 2017-09-14
 ementa: "DECLARA DE UTILIDADE PÚBLICA A \"ASSOCIAÇÃO VOLUNTÁRIA ANIMAL\", COM SEDE E FÓRUM NA CIDADE DE PORTO VELHO."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "D.O.E. nº 172"
@@ -11,7 +12,7 @@ fonte: "https://sapl.al.ro.leg.br/norma/8055"
 arquivo: "https://sapl.al.ro.leg.br/media/sapl/public/normajuridica/2017/8055/8055_texto_integral.pdf"
 baixado_em: 2026-10-13
 ---
-# Lei ordinária nº 4.133, de 14 de setembro de 2017
+# Lei ordinária nº 4.133, de 06 de setembro de 2017
 
 Autor~~~~~~~1 D. O. nO .J~o2.J
 

@@ -1,9 +1,10 @@
 ---
-titulo: "Lei ordinária nº 4.411, de 19 de novembro de 2018"
+titulo: "Lei ordinária nº 4.411, de 14 de novembro de 2018"
 uf: "RO"
 tipo: "Lei Ordinária"
 numero: "4411"
-data: 2018-11-19
+data: 2018-11-14
+data_da_ficha: 2018-11-19
 ementa: "ALTERA A DENOMINAÇÃO DA CATEGORIA FUNCIONAL DE DATILOSCOPISTA POLICIAL, DO GRUPO POLÍCIA CIVIL, PARA PERITO PAPILOSCOPISTA."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "D.O.E Nº 210"
@@ -11,7 +12,7 @@ fonte: "https://sapl.al.ro.leg.br/norma/8633"
 arquivo: "https://sapl.al.ro.leg.br/media/sapl/public/normajuridica/2018/8633/l4411.pdf"
 baixado_em: 2026-10-13
 ---
-# Lei ordinária nº 4.411, de 19 de novembro de 2018
+# Lei ordinária nº 4.411, de 14 de novembro de 2018
 
 19/11/2018 SEI/ABC - 3690428 - Lei
 

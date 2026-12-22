@@ -1,9 +1,10 @@
 ---
-titulo: "Decreto Legislativo nº 1.161, de 18 de setembro de 2026"
+titulo: "Decreto Legislativo nº 1.161, de 16 de setembro de 2026"
 uf: "AM"
 tipo: "Decreto Legislativo"
 numero: "1161"
-data: 2026-09-18
+data: 2026-09-16
+data_da_ficha: 2026-09-18
 ementa: "APROVA a designação como Presidente, Membros Titulares e Membros Suplentes do Conselho Penitenciário do Estado do Amazonas - COPEN."
 publicacao: "e-DOALEAM nº 2508"
 versao_texto: "original (arquivo anexado ao SAPL)"
@@ -11,7 +12,7 @@ fonte: "https://sapl.al.am.leg.br/norma/15163"
 arquivo: "https://sapl.al.am.leg.br/media/sapl/public/normajuridica/2026/15163/1161.pdf"
 baixado_em: 2026-10-15
 ---
-# Decreto Legislativo nº 1.161, de 18 de setembro de 2026
+# Decreto Legislativo nº 1.161, de 16 de setembro de 2026
 
 DECRETO LEGISLATIVO Nº 1.161, DE 16 DE SETEMBRO DE 2026.
 

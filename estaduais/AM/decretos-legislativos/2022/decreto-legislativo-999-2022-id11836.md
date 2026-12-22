@@ -1,9 +1,10 @@
 ---
-titulo: "Decreto Legislativo nº 999, de 07 de abril de 2022"
+titulo: "Decreto Legislativo nº 999, de 06 de abril de 2022"
 uf: "AM"
 tipo: "Decreto Legislativo"
 numero: "999"
-data: 2022-04-07
+data: 2022-04-06
+data_da_ficha: 2022-04-07
 ementa: "APROVA o nome indicado para compor o Conselho Permanente de Disciplina do Corpo de Bombeiros Militar do Estado do Amazonas."
 publicacao: "e-DOALEAM N. 1.861"
 versao_texto: "original (arquivo anexado ao SAPL)"
@@ -11,7 +12,7 @@ fonte: "https://sapl.al.am.leg.br/norma/11836"
 arquivo: "https://sapl.al.am.leg.br/media/sapl/public/normajuridica/2022/11836/999.pdf"
 baixado_em: 2026-10-15
 ---
-# Decreto Legislativo nº 999, de 07 de abril de 2022
+# Decreto Legislativo nº 999, de 06 de abril de 2022
 
 PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
 

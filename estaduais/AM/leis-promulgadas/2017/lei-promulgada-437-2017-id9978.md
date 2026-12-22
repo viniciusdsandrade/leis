@@ -1,9 +1,10 @@
 ---
-titulo: "Lei Promulgada nº 437, de 13 de dezembro de 2017"
+titulo: "Lei Promulgada nº 437, de 06 de dezembro de 2017"
 uf: "AM"
 tipo: "Lei Promulgada"
 numero: "437"
-data: 2017-12-13
+data: 2017-12-06
+data_da_ficha: 2017-12-13
 ementa: "INSTITUI O PROGRAMA ESTADUAL DE ENVELHECIMENTO ATIVO NO ÂMBITO DO ESTADO DO AMAZONAS E DÁ OUTRAS PROVIDÊNCIAS."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: ""
@@ -11,7 +12,7 @@ fonte: "https://sapl.al.am.leg.br/norma/9978"
 arquivo: "https://sapl.al.am.leg.br/media/sapl/public/normajuridica/2017/9978/9978_texto_integral.pdf"
 baixado_em: 2026-10-13
 ---
-# Lei Promulgada nº 437, de 13 de dezembro de 2017
+# Lei Promulgada nº 437, de 06 de dezembro de 2017
 
 LEI PROMULGADA N. 437, DE 6 DE DEZEMBRO DE 2017.
 

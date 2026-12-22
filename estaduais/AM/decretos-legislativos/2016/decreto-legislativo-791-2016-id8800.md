@@ -1,9 +1,10 @@
 ---
-titulo: "Decreto Legislativo nº 791, de 08 de julho de 2016"
+titulo: "Decreto Legislativo nº 791, de 05 de julho de 2016"
 uf: "AM"
 tipo: "Decreto Legislativo"
 numero: "791"
-data: 2016-07-08
+data: 2016-07-05
+data_da_ficha: 2016-07-08
 ementa: "APROVA A PRESTAÇÃO DE CONTAS DO GOVERNO DO ESTADO DO AMAZONAS, REFERENTE AO EXERCÍCIO DE 2015."
 publicacao: "e-DOALEAM n. 794"
 versao_texto: "original (arquivo anexado ao SAPL)"
@@ -11,7 +12,7 @@ fonte: "https://sapl.al.am.leg.br/norma/8800"
 arquivo: "https://sapl.al.am.leg.br/media/sapl/public/normajuridica/2016/8800/decreto_791.pdf"
 baixado_em: 2026-10-15
 ---
-# Decreto Legislativo nº 791, de 08 de julho de 2016
+# Decreto Legislativo nº 791, de 05 de julho de 2016
 
 Poder Legislativo Assembleia Legislativa do Estado do Amazonas
 

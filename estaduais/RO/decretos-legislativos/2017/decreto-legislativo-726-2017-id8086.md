@@ -1,9 +1,10 @@
 ---
-titulo: "Decreto Legislativo nº 726, de 13 de outubro de 2017"
+titulo: "Decreto Legislativo nº 726, de 11 de outubro de 2017"
 uf: "RO"
 tipo: "Decreto Legislativo"
 numero: "726"
-data: 2017-10-13
+data: 2017-10-11
+data_da_ficha: 2017-10-13
 ementa: "CONCEDE MEDALHA DE MÉRITO LEGISLATIVO IN MEMORIAN AO SENHOR SEBASTIÃO FELIX REIS, EM ALUSÃO AOS RELEVANTES SERVIÇOS PRESTADOS EM FAVOR DO ESTADO DE RONDÔNIA."
 publicacao: "D.O.ALE Nº 171"
 versao_texto: "original (arquivo anexado ao SAPL)"
@@ -11,7 +12,7 @@ fonte: "https://sapl.al.ro.leg.br/norma/8086"
 arquivo: "https://sapl.al.ro.leg.br/media/sapl/public/normajuridica/2017/8086/8086_texto_integral.pdf"
 baixado_em: 2026-10-15
 ---
-# Decreto Legislativo nº 726, de 13 de outubro de 2017
+# Decreto Legislativo nº 726, de 11 de outubro de 2017
 
 Auto~2)p.J),,? 0i!ª~~l./ D. O. nO Jt.1 de&../J.Q./~ '=1-
 

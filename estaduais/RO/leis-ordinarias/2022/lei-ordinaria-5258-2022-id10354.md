@@ -1,9 +1,10 @@
 ---
-titulo: "Lei ordinária nº 5.258, de 12 de janeiro de 2022"
+titulo: "Lei ordinária nº 5.258, de 11 de janeiro de 2022"
 uf: "RO"
 tipo: "Lei Ordinária"
 numero: "5258"
-data: 2022-01-12
+data: 2022-01-11
+data_da_ficha: 2022-01-12
 ementa: "Determina a afixação de cartaz informativo nas delegacias de polícia, alertando sobre o direito da mulher, criança, adolescente, idoso, enfermo ou portador de deficiência de solicitar medidas protetivas de urgência."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "D.O.E. nº 7.1 - SUPLEMENTO"
@@ -11,7 +12,7 @@ fonte: "https://sapl.al.ro.leg.br/norma/10354"
 arquivo: "https://sapl.al.ro.leg.br/media/sapl/public/normajuridica/2022/10354/l5258.pdf"
 baixado_em: 2026-10-13
 ---
-# Lei ordinária nº 5.258, de 12 de janeiro de 2022
+# Lei ordinária nº 5.258, de 11 de janeiro de 2022
 
 13/01/2022 09:15 SEI/ABC - 0023356493 - Lei
 

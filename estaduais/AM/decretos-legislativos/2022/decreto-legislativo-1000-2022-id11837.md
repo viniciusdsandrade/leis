@@ -1,9 +1,10 @@
 ---
-titulo: "Decreto Legislativo nº 1.000, de 07 de abril de 2022"
+titulo: "Decreto Legislativo nº 1.000, de 06 de abril de 2022"
 uf: "AM"
 tipo: "Decreto Legislativo"
 numero: "1000"
-data: 2022-04-07
+data: 2022-04-06
+data_da_ficha: 2022-04-07
 ementa: "APROVA os nomes indicados para a composição do Conselho Penitenciário do Estado do Amazonas – COPEN."
 publicacao: "e-DOALEAM N. 1.861"
 versao_texto: "original (arquivo anexado ao SAPL)"
@@ -11,7 +12,7 @@ fonte: "https://sapl.al.am.leg.br/norma/11837"
 arquivo: "https://sapl.al.am.leg.br/media/sapl/public/normajuridica/2022/11837/1000.pdf"
 baixado_em: 2026-10-15
 ---
-# Decreto Legislativo nº 1.000, de 07 de abril de 2022
+# Decreto Legislativo nº 1.000, de 06 de abril de 2022
 
 DECRETO LEGISLATIVO Nº 1.000, DE 6 DE ABRIL DE 2022.
 

@@ -1,9 +1,10 @@
 ---
-titulo: "Lei ordinária nº 4.389, de 28 de setembro de 2018"
+titulo: "Lei ordinária nº 4.389, de 27 de setembro de 2018"
 uf: "RO"
 tipo: "Lei Ordinária"
 numero: "4389"
-data: 2018-09-28
+data: 2018-09-27
+data_da_ficha: 2018-09-28
 ementa: "ACRESCENTA O § 5 AO ARTIGO 12 DA LEI Nº 3.307, DE 19 DE DEZEMBRO DE 2013, QUE “REGULA-MENTA AS TRANSFERÊNCIAS DE RECURSOS DA ADMINISTRAÇÃO DIRETA E INDIRETA DO ESTADO DE RONDÔNIA, MEDIANTE CONVÊNIOS FINANCEIROS, CONTRATOS DE REPASSE E TERMOS DE COOPERAÇÃO E DÁ OUTRAS PROVIDÊNCIAS. ”"
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "D.O.E Nº 180"
@@ -11,7 +12,7 @@ fonte: "https://sapl.al.ro.leg.br/norma/8562"
 arquivo: "https://sapl.al.ro.leg.br/media/sapl/public/normajuridica/2018/8562/8562_texto_integral.pdf"
 baixado_em: 2026-10-13
 ---
-# Lei ordinária nº 4.389, de 28 de setembro de 2018
+# Lei ordinária nº 4.389, de 27 de setembro de 2018
 
 27/09/2018 SEI/ABC - 3170809 - Lei
 

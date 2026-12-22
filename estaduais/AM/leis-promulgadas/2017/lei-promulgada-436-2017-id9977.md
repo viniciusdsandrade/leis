@@ -1,9 +1,10 @@
 ---
-titulo: "Lei Promulgada nº 436, de 13 de dezembro de 2017"
+titulo: "Lei Promulgada nº 436, de 06 de dezembro de 2017"
 uf: "AM"
 tipo: "Lei Promulgada"
 numero: "436"
-data: 2017-12-13
+data: 2017-12-06
+data_da_ficha: 2017-12-13
 ementa: "DISPÕE SOBRE A INCLUSÃO DE QUADRAS POLIESPORTIVAS NOS PROJETOS DE CONSTRUÇÃO DE ESCOLAS PÚBLICAS ESTADUAIS E DÁ OUTRAS PROVIDÊNCIAS."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "e-DOALEAM n. 1.042"
@@ -11,7 +12,7 @@ fonte: "https://sapl.al.am.leg.br/norma/9977"
 arquivo: "https://sapl.al.am.leg.br/media/sapl/public/normajuridica/2017/9977/9977_texto_integral.pdf"
 baixado_em: 2026-10-13
 ---
-# Lei Promulgada nº 436, de 13 de dezembro de 2017
+# Lei Promulgada nº 436, de 06 de dezembro de 2017
 
 Poder Legislativo Assembleia Legislativa do Estado do Amazonas
 

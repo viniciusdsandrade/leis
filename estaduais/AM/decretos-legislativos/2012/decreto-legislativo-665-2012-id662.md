@@ -1,9 +1,10 @@
 ---
-titulo: "Decreto Legislativo nº 665, de 18 de julho de 2012"
+titulo: "Decreto Legislativo nº 665, de 12 de julho de 2012"
 uf: "AM"
 tipo: "Decreto Legislativo"
 numero: "665"
-data: 2012-07-18
+data: 2012-07-12
+data_da_ficha: 2012-07-18
 ementa: "DECRETO LEGISLATIVO N. 665, DE 12 DE JULHO DE 2012.APROVA a indicação do nome pela Corregedoria Geral do Sistema de Segurança Pública, o Cel. QOPM RR JOAQUIM DE MATOS FILHO, na função de Presidente da Comissão Permanente de Justificação (PMAM), em substituição ao Cel. QOPM RR JOSÉ FRANCISCO BONATES CORRÊA."
 publicacao: ""
 versao_texto: "original (arquivo anexado ao SAPL)"
@@ -11,7 +12,7 @@ fonte: "https://sapl.al.am.leg.br/norma/662"
 arquivo: "https://sapl.al.am.leg.br/media/sapl/public/normajuridica/2012/662/662_texto_integral.pdf"
 baixado_em: 2026-10-15
 ---
-# Decreto Legislativo nº 665, de 18 de julho de 2012
+# Decreto Legislativo nº 665, de 12 de julho de 2012
 
 PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
 

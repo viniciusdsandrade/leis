@@ -1,9 +1,10 @@
 ---
-titulo: "Lei ordinária nº 4.446, de 21 de dezembro de 2018"
+titulo: "Lei ordinária nº 4.446, de 20 de dezembro de 2018"
 uf: "RO"
 tipo: "Lei Ordinária"
 numero: "4446"
-data: 2018-12-21
+data: 2018-12-20
+data_da_ficha: 2018-12-21
 ementa: "institui o Programa \"Infância sem pornografia\", que dispõe sobre o respeito dos serviços públicos estaduais à dignidade especial de crianças e adolescentes, pessoas em desenvolvimento e em condição de especial fragilidade psicológica."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "D.O.E Nº 234"
@@ -11,7 +12,7 @@ fonte: "https://sapl.al.ro.leg.br/norma/8784"
 arquivo: "https://sapl.al.ro.leg.br/media/sapl/public/normajuridica/2018/8784/l4446.pdf"
 baixado_em: 2026-10-13
 ---
-# Lei ordinária nº 4.446, de 21 de dezembro de 2018
+# Lei ordinária nº 4.446, de 20 de dezembro de 2018
 
 CASA CIVIL - CASA CIVIL
 

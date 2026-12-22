@@ -1,9 +1,10 @@
 ---
-titulo: "Decreto Legislativo nº 1.059, de 03 de outubro de 2023"
+titulo: "Decreto Legislativo nº 1.059, de 27 de setembro de 2023"
 uf: "AM"
 tipo: "Decreto Legislativo"
 numero: "1059"
-data: 2023-10-03
+data: 2023-09-27
+data_da_ficha: 2023-10-03
 ementa: "APROVA os nomes que especifica para composição do Conselho Fiscal da Agência de Desenvolvimento Sustentável do Amazonas - ADS."
 publicacao: "e-DOALEAM nº 2114"
 versao_texto: "original (arquivo anexado ao SAPL)"
@@ -11,7 +12,7 @@ fonte: "https://sapl.al.am.leg.br/norma/12702"
 arquivo: "https://sapl.al.am.leg.br/media/sapl/public/normajuridica/2023/12702/1059.pdf"
 baixado_em: 2026-10-15
 ---
-# Decreto Legislativo nº 1.059, de 03 de outubro de 2023
+# Decreto Legislativo nº 1.059, de 27 de setembro de 2023
 
 PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
 

@@ -1,9 +1,10 @@
 ---
-titulo: "Decreto Legislativo nº 825, de 25 de julho de 2018"
+titulo: "Decreto Legislativo nº 825, de 12 de julho de 2018"
 uf: "AM"
 tipo: "Decreto Legislativo"
 numero: "825"
-data: 2018-07-25
+data: 2018-07-12
+data_da_ficha: 2018-07-25
 ementa: "SUSTA OS EFEITOS DA PORTARIA N. 2.841/2018 - DETRAN-AM/DP, DE 21 DE JUNHO DE 2018, E DA PORTARIA N. 1.606/2018-DP/DETRAN-AM, DE 26 DE ABRIL DE 2018."
 publicacao: "e-DOALEAM n. 1.159"
 versao_texto: "original (arquivo anexado ao SAPL)"
@@ -11,7 +12,7 @@ fonte: "https://sapl.al.am.leg.br/norma/10137"
 arquivo: "https://sapl.al.am.leg.br/media/sapl/public/normajuridica/2018/10137/10137_texto_integral.pdf"
 baixado_em: 2026-10-15
 ---
-# Decreto Legislativo nº 825, de 25 de julho de 2018
+# Decreto Legislativo nº 825, de 12 de julho de 2018
 
 Poder Legislativo Assembleia Legislativa do Estado do Amazonas
 

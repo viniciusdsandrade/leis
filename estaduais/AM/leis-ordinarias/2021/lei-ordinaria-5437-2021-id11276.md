@@ -1,9 +1,10 @@
 ---
-titulo: "Lei Ordinária nº 5.437, de 16 de abril de 2021"
+titulo: "Lei Ordinária nº 5.437, de 14 de abril de 2021"
 uf: "AM"
 tipo: "Lei Ordinária"
 numero: "5437"
-data: 2021-04-16
+data: 2021-04-14
+data_da_ficha: 2021-04-16
 ementa: "DISPÕE SOBRE O REMANEJAMENTO DE 124 VAGAS DA CLASSE INICIAL DE DELEGADO DE POLÍCIA PARA REPOSICIONAMENTO NO CARGO DE COMISSÁRIO DE POLÍCIA – CLASSE ÚNICA, REPRISTINADO COM O JULGAMENTO DA ADI 3.415, E POSTERIOR RELOCAÇÃO DESSAS VAGAS QUE VIEREM A SER DESOCUPADAS PARA A CLASSE INICIAL DE PROVIMENTO EFETIVO DE DELEGADO DE POLÍCIA DA POLÍCIA CIVIL DO ESTADO DO AMAZONAS, CRIA ATRIBUIÇÕES LEGAIS DO CARGO DE COMISSÁRIO DE POLÍCIA – CLASSE ÚNICA, E DÁ OUTRAS PROVIDÊNCIAS"
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "e-DOALEAM N. 1.673"
@@ -11,7 +12,7 @@ fonte: "https://sapl.al.am.leg.br/norma/11276"
 arquivo: "https://sapl.al.am.leg.br/media/sapl/public/normajuridica/2021/11276/5437.pdf"
 baixado_em: 2026-10-13
 ---
-# Lei Ordinária nº 5.437, de 16 de abril de 2021
+# Lei Ordinária nº 5.437, de 14 de abril de 2021
 
 LEI N. 5.437, DE 14 DE ABRIL DE 2021.
 

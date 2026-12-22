@@ -1,9 +1,10 @@
 ---
-titulo: "Lei ordinária nº 4.131, de 14 de setembro de 2017"
+titulo: "Lei ordinária nº 4.131, de 05 de setembro de 2017"
 uf: "RO"
 tipo: "Lei Ordinária"
 numero: "4131"
-data: 2017-09-14
+data: 2017-09-05
+data_da_ficha: 2017-09-14
 ementa: "ALTERA DISPOSITIVOS DA LEI N. 3.686, DE 08 DE DEZEMBRO DE 2015, QUE \"DISPÕE SOBRE LICENCIAMENTO AMBIENTAL DO ESTADO DE RONDÔNIA E DÁ OUTRAS PROVIDÊNCIAS."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "D.O.E. nº 172"
@@ -11,7 +12,7 @@ fonte: "https://sapl.al.ro.leg.br/norma/8053"
 arquivo: "https://sapl.al.ro.leg.br/media/sapl/public/normajuridica/2017/8053/8053_texto_integral.pdf"
 baixado_em: 2026-10-13
 ---
-# Lei ordinária nº 4.131, de 14 de setembro de 2017
+# Lei ordinária nº 4.131, de 05 de setembro de 2017
 
 Autor-.:m~~~~~'-W D. O. nO j 1-0
 

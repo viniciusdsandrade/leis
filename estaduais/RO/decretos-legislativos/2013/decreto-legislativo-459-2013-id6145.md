@@ -1,9 +1,10 @@
 ---
-titulo: "Decreto Legislativo nº 459, de 27 de fevereiro de 2013"
+titulo: "Decreto Legislativo nº 459, de 21 de fevereiro de 2013"
 uf: "RO"
 tipo: "Decreto Legislativo"
 numero: "459"
-data: 2013-02-27
+data: 2013-02-21
+data_da_ficha: 2013-02-27
 ementa: "CONCEDE MEDALHA DO MÉRITO LEGISLATIVO AO 3º SGT/MT, LAÉRCIO FERRAZ DE SOUZA."
 publicacao: "D.O.da ALE/RO nº 025"
 versao_texto: "original (arquivo anexado ao SAPL)"
@@ -11,7 +12,7 @@ fonte: "https://sapl.al.ro.leg.br/norma/6145"
 arquivo: "https://sapl.al.ro.leg.br/media/sapl/public/normajuridica/2013/6145/6145_texto_integral.pdf"
 baixado_em: 2026-10-15
 ---
-# Decreto Legislativo nº 459, de 27 de fevereiro de 2013
+# Decreto Legislativo nº 459, de 21 de fevereiro de 2013
 
 --- :,~~~.'i."~~~i' ... ~,.'... 1j" I~
 

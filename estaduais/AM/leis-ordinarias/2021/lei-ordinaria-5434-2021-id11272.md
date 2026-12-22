@@ -1,9 +1,10 @@
 ---
-titulo: "Lei Ordinária nº 5.434, de 15 de abril de 2021"
+titulo: "Lei Ordinária nº 5.434, de 14 de abril de 2021"
 uf: "AM"
 tipo: "Lei Ordinária"
 numero: "5434"
-data: 2021-04-15
+data: 2021-04-14
+data_da_ficha: 2021-04-15
 ementa: "CRIA O SISTEMA DE TRANSPORTE DE ÓRGÃOS E TECIDOS HUMANOS PARA FINS DE TRANSPLANTE NO ÂMBITO DO ESTADO DO AMAZONAS"
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "e-DOALEAM N. 1.672"
@@ -11,7 +12,7 @@ fonte: "https://sapl.al.am.leg.br/norma/11272"
 arquivo: "https://sapl.al.am.leg.br/media/sapl/public/normajuridica/2021/11272/5434.pdf"
 baixado_em: 2026-10-13
 ---
-# Lei Ordinária nº 5.434, de 15 de abril de 2021
+# Lei Ordinária nº 5.434, de 14 de abril de 2021
 
 PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
 

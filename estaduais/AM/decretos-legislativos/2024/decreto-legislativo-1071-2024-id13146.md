@@ -1,9 +1,10 @@
 ---
-titulo: "Decreto Legislativo nº 1.071, de 11 de abril de 2024"
+titulo: "Decreto Legislativo nº 1.071, de 10 de abril de 2024"
 uf: "AM"
 tipo: "Decreto Legislativo"
 numero: "1071"
-data: 2024-04-11
+data: 2024-04-10
+data_da_ficha: 2024-04-11
 ementa: "APROVA as indicações dos nomes que especifica para composição do Conselho Estadual de Cultura - CONEC/AM."
 publicacao: "e-DOALEAM nº 2183"
 versao_texto: "original (arquivo anexado ao SAPL)"
@@ -11,7 +12,7 @@ fonte: "https://sapl.al.am.leg.br/norma/13146"
 arquivo: "https://sapl.al.am.leg.br/media/sapl/public/normajuridica/2024/13146/1071.pdf"
 baixado_em: 2026-10-15
 ---
-# Decreto Legislativo nº 1.071, de 11 de abril de 2024
+# Decreto Legislativo nº 1.071, de 10 de abril de 2024
 
 DECRETO LEGISLATIVO Nº 1071, DE 10 DE ABRIL DE 2024.
 

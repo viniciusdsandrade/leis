@@ -1,9 +1,10 @@
 ---
-titulo: "Lei Complementar nº 991, de 10 de agosto de 2018"
+titulo: "Lei Complementar nº 991, de 09 de agosto de 2018"
 uf: "RO"
 tipo: "Lei Complementar"
 numero: "991"
-data: 2018-08-10
+data: 2018-08-09
+data_da_ficha: 2018-08-10
 ementa: "ACRESCENTA O ARTIGO 68-A À LEI COMPLEMENTAR Nº 432, DE 3 DE MARÇO DE 2008, QUE “DISPÕE SOBRE A NOVA ORGANIZAÇÃO DO REGIME PRÓPRIO DE PREVIDÊNCIA SOCIAL DOS SERVIDORES PÚBLICOS CIVIS E MILITARES DO ESTADO DE RONDÔNIA E DÁ OUTRAS PROVIDÊNCIAS”."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "D.O.E Nº 146"
@@ -11,7 +12,7 @@ fonte: "https://sapl.al.ro.leg.br/norma/8524"
 arquivo: "https://sapl.al.ro.leg.br/media/sapl/public/normajuridica/2018/8524/8524_texto_integral.pdf"
 baixado_em: 2026-10-13
 ---
-# Lei Complementar nº 991, de 10 de agosto de 2018
+# Lei Complementar nº 991, de 09 de agosto de 2018
 
 CASA CIVIL - CASA CIVIL
 

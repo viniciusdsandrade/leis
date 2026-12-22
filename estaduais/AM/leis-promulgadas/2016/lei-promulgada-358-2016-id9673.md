@@ -1,9 +1,10 @@
 ---
-titulo: "Lei Promulgada nº 358, de 28 de dezembro de 2016"
+titulo: "Lei Promulgada nº 358, de 21 de dezembro de 2016"
 uf: "AM"
 tipo: "Lei Promulgada"
 numero: "358"
-data: 2016-12-28
+data: 2016-12-21
+data_da_ficha: 2016-12-28
 ementa: "Obriga os estabelecimentos de supermercados informar aos consumidores os caixas disponíveis para atendimento no intuito de evitar filas desnecessárias."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: ""
@@ -11,7 +12,7 @@ fonte: "https://sapl.al.am.leg.br/norma/9673"
 arquivo: "https://sapl.al.am.leg.br/media/sapl/public/normajuridica/2016/9673/9673_texto_integral.pdf"
 baixado_em: 2026-10-13
 ---
-# Lei Promulgada nº 358, de 28 de dezembro de 2016
+# Lei Promulgada nº 358, de 21 de dezembro de 2016
 
 Poder Legislativo Assembleia Legislativa do Estado do Amazonas
 

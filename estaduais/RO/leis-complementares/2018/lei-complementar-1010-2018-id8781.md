@@ -1,9 +1,10 @@
 ---
-titulo: "Lei Complementar nº 1.010, de 26 de dezembro de 2018"
+titulo: "Lei Complementar nº 1.010, de 21 de dezembro de 2018"
 uf: "RO"
 tipo: "Lei Complementar"
 numero: "1010"
-data: 2018-12-26
+data: 2018-12-21
+data_da_ficha: 2018-12-26
 ementa: "Dispõe sobre a possibilidade de alienação de bens imóveis do patrimônio do Tribunal de Contas do Estado de Rondônia e acrescenta o art. 118-A à Lei Complementar nº 859, de 18 de fevereiro de 2016, e dá outras providências."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "D.O.E Nº 235"
@@ -11,7 +12,7 @@ fonte: "https://sapl.al.ro.leg.br/norma/8781"
 arquivo: "https://sapl.al.ro.leg.br/media/sapl/public/normajuridica/2018/8781/lc1010.pdf"
 baixado_em: 2026-10-13
 ---
-# Lei Complementar nº 1.010, de 26 de dezembro de 2018
+# Lei Complementar nº 1.010, de 21 de dezembro de 2018
 
 27/12/2018 SEI/ABC - 4144654 - Lei Complementar
 

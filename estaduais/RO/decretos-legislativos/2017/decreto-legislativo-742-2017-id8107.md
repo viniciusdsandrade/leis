@@ -1,9 +1,10 @@
 ---
-titulo: "Decreto Legislativo nº 742, de 25 de outubro de 2017"
+titulo: "Decreto Legislativo nº 742, de 23 de outubro de 2017"
 uf: "RO"
 tipo: "Decreto Legislativo"
 numero: "742"
-data: 2017-10-25
+data: 2017-10-23
+data_da_ficha: 2017-10-25
 ementa: "CONCEDE TÍTULO DE CIDADÃO HONORÍFICO DO ESTADO DE RONDÔNIA AO SENHOR WAGNER GARCIA DE FREITAS."
 publicacao: "D.O.ALE Nº 178"
 versao_texto: "original (arquivo anexado ao SAPL)"
@@ -11,7 +12,7 @@ fonte: "https://sapl.al.ro.leg.br/norma/8107"
 arquivo: "https://sapl.al.ro.leg.br/media/sapl/public/normajuridica/2017/8107/8107_texto_integral.pdf"
 baixado_em: 2026-10-15
 ---
-# Decreto Legislativo nº 742, de 25 de outubro de 2017
+# Decreto Legislativo nº 742, de 23 de outubro de 2017
 
 Assembleia Legislativa do Estado de Rondônia
 

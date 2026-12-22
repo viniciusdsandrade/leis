@@ -1,9 +1,10 @@
 ---
-titulo: "Decreto Legislativo nº 869, de 04 de outubro de 2019"
+titulo: "Decreto Legislativo nº 869, de 03 de outubro de 2019"
 uf: "AM"
 tipo: "Decreto Legislativo"
 numero: "869"
-data: 2019-10-04
+data: 2019-10-03
+data_da_ficha: 2019-10-04
 ementa: "APROVA A PRESTAÇÃO DE CONTAS DO TRIBUNAL DE CONTAS DO ESTADO DO AMAZONAS, REFERENTE AO EXERCÍCIO 2015."
 publicacao: "e-DOALEAM N. 1.391"
 versao_texto: "original (arquivo anexado ao SAPL)"
@@ -11,7 +12,7 @@ fonte: "https://sapl.al.am.leg.br/norma/10575"
 arquivo: "https://sapl.al.am.leg.br/media/sapl/public/normajuridica/2019/10575/decreto_869.pdf"
 baixado_em: 2026-10-15
 ---
-# Decreto Legislativo nº 869, de 04 de outubro de 2019
+# Decreto Legislativo nº 869, de 03 de outubro de 2019
 
 PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
 

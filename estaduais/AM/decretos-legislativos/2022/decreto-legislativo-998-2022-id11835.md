@@ -1,9 +1,10 @@
 ---
-titulo: "Decreto Legislativo nº 998, de 07 de abril de 2022"
+titulo: "Decreto Legislativo nº 998, de 06 de abril de 2022"
 uf: "AM"
 tipo: "Decreto Legislativo"
 numero: "998"
-data: 2022-04-07
+data: 2022-04-06
+data_da_ficha: 2022-04-07
 ementa: "APROVA a Recondução do nome indicado para composição do 6º Conselho Permanente de Disciplina da Policia Militar do Estado do Amazonas."
 publicacao: "e-DOALEAM N. 1.861"
 versao_texto: "original (arquivo anexado ao SAPL)"
@@ -11,7 +12,7 @@ fonte: "https://sapl.al.am.leg.br/norma/11835"
 arquivo: "https://sapl.al.am.leg.br/media/sapl/public/normajuridica/2022/11835/998.pdf"
 baixado_em: 2026-10-15
 ---
-# Decreto Legislativo nº 998, de 07 de abril de 2022
+# Decreto Legislativo nº 998, de 06 de abril de 2022
 
 PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
 

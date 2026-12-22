@@ -1,9 +1,10 @@
 ---
-titulo: "Decreto Legislativo nº 1.062, de 18 de dezembro de 2023"
+titulo: "Decreto Legislativo nº 1.062, de 12 de dezembro de 2023"
 uf: "AM"
 tipo: "Decreto Legislativo"
 numero: "1062"
-data: 2023-12-18
+data: 2023-12-12
+data_da_ficha: 2023-12-18
 ementa: "APROVA os nomes que especifica para composição do 3º e 5º Conselhos Permanentes de Disciplina da Polícia Militar do Estado do Amazonas."
 publicacao: "e-DOALEAM nº 2147"
 versao_texto: "original (arquivo anexado ao SAPL)"
@@ -11,7 +12,7 @@ fonte: "https://sapl.al.am.leg.br/norma/12870"
 arquivo: "https://sapl.al.am.leg.br/media/sapl/public/normajuridica/2023/12870/1062.doc.pdf"
 baixado_em: 2026-10-15
 ---
-# Decreto Legislativo nº 1.062, de 18 de dezembro de 2023
+# Decreto Legislativo nº 1.062, de 12 de dezembro de 2023
 
 DECRETO LEGISLATIVO Nº 1062, DE 12 DE DEZEMBRO DE 2023.
 

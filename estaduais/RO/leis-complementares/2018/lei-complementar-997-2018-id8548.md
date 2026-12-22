@@ -1,9 +1,10 @@
 ---
-titulo: "Lei Complementar nº 997, de 28 de setembro de 2018"
+titulo: "Lei Complementar nº 997, de 27 de setembro de 2018"
 uf: "RO"
 tipo: "Lei Complementar"
 numero: "997"
-data: 2018-09-28
+data: 2018-09-27
+data_da_ficha: 2018-09-28
 ementa: "REVOGA A LEI COMPLEMENTAR Nº 960, DE 4 DE DEZEMBRO DE 2017, QUE \"CRIA CONSELHOS DE ADMINISTRAÇÃO NO ÂMBITO DAS AUTARQUIAS, FUNDAÇÕES, EMPRESAS PÚBLICAS ESTADUAIS E SOCIEDADES DE ECONOMIA MISTA, CONTROLADAS DIRETA E INDIRETAMENTE PELO ESTADO DE RONDÔNIA E DÁ OUTRAS PROVIDÊNCIAS\"."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "D.O.E Nº 180"
@@ -11,7 +12,7 @@ fonte: "https://sapl.al.ro.leg.br/norma/8548"
 arquivo: "https://sapl.al.ro.leg.br/media/sapl/public/normajuridica/2018/8548/8548_texto_integral.pdf"
 baixado_em: 2026-10-13
 ---
-# Lei Complementar nº 997, de 28 de setembro de 2018
+# Lei Complementar nº 997, de 27 de setembro de 2018
 
 27/09/2018 SEI/ABC - 3169690 - Lei
 

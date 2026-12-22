@@ -1,9 +1,10 @@
 ---
-titulo: "Decreto Legislativo nº 1.160, de 09 de setembro de 2026"
+titulo: "Decreto Legislativo nº 1.160, de 08 de setembro de 2026"
 uf: "AM"
 tipo: "Decreto Legislativo"
 numero: "1160"
-data: 2026-09-09
+data: 2026-09-08
+data_da_ficha: 2026-09-09
 ementa: "APROVA a indicação do nome que especifica para composição Conselho de Administração da Fundação Fundo Previdenciário do Estado do Amazonas – Amazonprev."
 publicacao: "e-DOALEAM nº 2503"
 versao_texto: "original (arquivo anexado ao SAPL)"
@@ -11,7 +12,7 @@ fonte: "https://sapl.al.am.leg.br/norma/15162"
 arquivo: "https://sapl.al.am.leg.br/media/sapl/public/normajuridica/2026/15162/1160.pdf"
 baixado_em: 2026-10-15
 ---
-# Decreto Legislativo nº 1.160, de 09 de setembro de 2026
+# Decreto Legislativo nº 1.160, de 08 de setembro de 2026
 
 PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
 

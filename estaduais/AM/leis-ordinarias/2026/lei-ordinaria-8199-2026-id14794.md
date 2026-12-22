@@ -1,9 +1,10 @@
 ---
-titulo: "Lei Ordinária nº 8.199, de 28 de abril de 2026"
+titulo: "Lei Ordinária nº 8.199, de 22 de abril de 2026"
 uf: "AM"
 tipo: "Lei Ordinária"
 numero: "8199"
-data: 2026-04-28
+data: 2026-04-22
+data_da_ficha: 2026-04-28
 ementa: "Altera, na forma que específica, a Lei Ordinária nº 7.131, de 17 de outubro de 2024, que “DECLARA como Patrimônio Cultural de Natureza Imaterial do Estado do Amazonas, a “Cultura Gospel”.(reconhecer a cultura Cristã como um segmento cultural relevante no Estado do Amazonas)"
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "e-DOALEAM nº 2435"
@@ -11,7 +12,7 @@ fonte: "https://sapl.al.am.leg.br/norma/14794"
 arquivo: "https://sapl.al.am.leg.br/media/sapl/public/normajuridica/2026/14794/8199.pdf"
 baixado_em: 2026-10-13
 ---
-# Lei Ordinária nº 8.199, de 28 de abril de 2026
+# Lei Ordinária nº 8.199, de 22 de abril de 2026
 
 PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
 

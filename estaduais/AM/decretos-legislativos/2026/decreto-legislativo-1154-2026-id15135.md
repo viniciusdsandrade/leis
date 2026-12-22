@@ -1,9 +1,10 @@
 ---
-titulo: "Decreto Legislativo nº 1.154, de 21 de agosto de 2026"
+titulo: "Decreto Legislativo nº 1.154, de 19 de agosto de 2026"
 uf: "AM"
 tipo: "Decreto Legislativo"
 numero: "1154"
-data: 2026-08-21
+data: 2026-08-19
+data_da_ficha: 2026-08-21
 ementa: "APROVA a indicação do nome que especifica para composição da COMISSÃO PERMAMENTE DE DISCIPLINA DA POLÍCIA MILITAR DA CORREGEDORIA GERAL DO SISTEMA DE SEGURANÇA PÚBLICA DO ESTADO DO AMAZONAS."
 publicacao: "e-DOALEAM nº 2493"
 versao_texto: "original (arquivo anexado ao SAPL)"
@@ -11,7 +12,7 @@ fonte: "https://sapl.al.am.leg.br/norma/15135"
 arquivo: "https://sapl.al.am.leg.br/media/sapl/public/normajuridica/2026/15135/1154.pdf"
 baixado_em: 2026-10-15
 ---
-# Decreto Legislativo nº 1.154, de 21 de agosto de 2026
+# Decreto Legislativo nº 1.154, de 19 de agosto de 2026
 
 PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
 

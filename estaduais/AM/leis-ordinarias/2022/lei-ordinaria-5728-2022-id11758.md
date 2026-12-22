@@ -1,9 +1,10 @@
 ---
-titulo: "Lei Ordinária nº 5.728, de 16 de fevereiro de 2022"
+titulo: "Lei Ordinária nº 5.728, de 09 de fevereiro de 2022"
 uf: "AM"
 tipo: "Lei Ordinária"
 numero: "5728"
-data: 2022-02-16
+data: 2022-02-09
+data_da_ficha: 2022-02-16
 ementa: "Institui, no sítio eletrônico da Secretaria de Estado Educação e Desporto, o Portal da Transparência das Escolas Públicas Estaduais, e adota outras providências."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "e-DOALEAM N. 1.837"
@@ -11,7 +12,7 @@ fonte: "https://sapl.al.am.leg.br/norma/11758"
 arquivo: "https://sapl.al.am.leg.br/media/sapl/public/normajuridica/2022/11758/5728.pdf"
 baixado_em: 2026-10-13
 ---
-# Lei Ordinária nº 5.728, de 16 de fevereiro de 2022
+# Lei Ordinária nº 5.728, de 09 de fevereiro de 2022
 
 LEI N. 5.728, DE 9 DE FEVEREIRO DE 2022.
 

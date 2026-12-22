@@ -1,9 +1,10 @@
 ---
-titulo: "Decreto Legislativo nº 1.111, de 28 de abril de 2025"
+titulo: "Decreto Legislativo nº 1.111, de 23 de abril de 2025"
 uf: "AM"
 tipo: "Decreto Legislativo"
 numero: "1111"
-data: 2025-04-28
+data: 2025-04-23
+data_da_ficha: 2025-04-28
 ementa: "APROVA a recondução dos nomes que especifica para composição do Conselho Permanente Disciplinar do Corpo de Bombeiros Militar do Amazonas."
 publicacao: "e-DOALEAM nº 2302"
 versao_texto: "original (arquivo anexado ao SAPL)"
@@ -11,7 +12,7 @@ fonte: "https://sapl.al.am.leg.br/norma/13905"
 arquivo: "https://sapl.al.am.leg.br/media/sapl/public/normajuridica/2025/13905/1111.pdf"
 baixado_em: 2026-10-15
 ---
-# Decreto Legislativo nº 1.111, de 28 de abril de 2025
+# Decreto Legislativo nº 1.111, de 23 de abril de 2025
 
 PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
 

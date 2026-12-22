@@ -1,9 +1,10 @@
 ---
-titulo: "Lei Promulgada nº 402, de 06 de julho de 2017"
+titulo: "Lei Promulgada nº 402, de 05 de julho de 2017"
 uf: "AM"
 tipo: "Lei Promulgada"
 numero: "402"
-data: 2017-07-06
+data: 2017-07-05
+data_da_ficha: 2017-07-06
 ementa: "Dispõe sobre a criação do Núcleo Estadual de Informações sobre a Violência contra a Criança e o Adolescente no Estado do Amazonas."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "e-DOALEAM n. 964"
@@ -11,7 +12,7 @@ fonte: "https://sapl.al.am.leg.br/norma/9890"
 arquivo: "https://sapl.al.am.leg.br/media/sapl/public/normajuridica/2017/9890/9890_texto_integral.pdf"
 baixado_em: 2026-10-13
 ---
-# Lei Promulgada nº 402, de 06 de julho de 2017
+# Lei Promulgada nº 402, de 05 de julho de 2017
 
 LEI PROMULGADA N. 402, DE 5 DE JULHO DE 2017.
 

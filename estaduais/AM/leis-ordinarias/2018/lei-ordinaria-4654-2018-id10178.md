@@ -1,9 +1,10 @@
 ---
-titulo: "Lei Ordinária nº 4.654, de 12 de setembro de 2018"
+titulo: "Lei Ordinária nº 4.654, de 29 de agosto de 2018"
 uf: "AM"
 tipo: "Lei Ordinária"
 numero: "4654"
-data: 2018-09-12
+data: 2018-08-29
+data_da_ficha: 2018-09-12
 ementa: "INSTITUI NO ÂMBITO DO ESTADO DO AMAZONAS O PROGRAMA DE ASSISTÊNCIA ÀS PESSOAS PORTADORAS DA DOENÇA CELÍACA E DÁ OUTRAS PROVIDÊNCIAS."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "D.O.E. N. 33.842"
@@ -11,7 +12,7 @@ fonte: "https://sapl.al.am.leg.br/norma/10178"
 arquivo: "https://sapl.al.am.leg.br/media/sapl/public/normajuridica/2018/10178/10178_texto_integral.pdf"
 baixado_em: 2026-10-13
 ---
-# Lei Ordinária nº 4.654, de 12 de setembro de 2018
+# Lei Ordinária nº 4.654, de 29 de agosto de 2018
 
 Poder Legislativo Assembleia Legislativa do Estado do Amazonas
 

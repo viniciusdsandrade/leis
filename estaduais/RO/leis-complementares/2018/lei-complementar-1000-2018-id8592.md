@@ -1,9 +1,10 @@
 ---
-titulo: "Lei Complementar nº 1.000, de 01 de novembro de 2018"
+titulo: "Lei Complementar nº 1.000, de 31 de outubro de 2018"
 uf: "RO"
 tipo: "Lei Complementar"
 numero: "1000"
-data: 2018-11-01
+data: 2018-10-31
+data_da_ficha: 2018-11-01
 ementa: "DISPÕE SOBRE A ADVOCACIA PÚBLICA NA ADMINISTRAÇÃO INDIRETA DO ESTADO DE RONDônia e altera, ACRESCENTA E REVOGA DISPOSITIVOS DA LEI ORGÂNICA DA PROCURADORIA GERAL DO ESTADO DE RONDÔNIA."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "D.O.E Nº 201"
@@ -11,7 +12,7 @@ fonte: "https://sapl.al.ro.leg.br/norma/8592"
 arquivo: "https://sapl.al.ro.leg.br/media/sapl/public/normajuridica/2018/8592/lc1000.pdf"
 baixado_em: 2026-10-13
 ---
-# Lei Complementar nº 1.000, de 01 de novembro de 2018
+# Lei Complementar nº 1.000, de 31 de outubro de 2018
 
 CASA CIVIL - CASA CIVIL
 

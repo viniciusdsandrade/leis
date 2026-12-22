@@ -1,9 +1,10 @@
 ---
-titulo: "Decreto Legislativo nº 128, de 13 de maio de 1996"
+titulo: "Decreto Legislativo nº 128, de 08 de maio de 1996"
 uf: "RO"
 tipo: "Decreto Legislativo"
 numero: "128"
-data: 1996-05-13
+data: 1996-05-08
+data_da_ficha: 1996-05-13
 ementa: "SUSPENDE A EXECUÇÃO DAS LEIS NºS 437, DE 07/10/92 E 529, DE 13/12/93."
 publicacao: "DOE . 3507"
 versao_texto: "original (arquivo anexado ao SAPL)"
@@ -11,7 +12,7 @@ fonte: "https://sapl.al.ro.leg.br/norma/4503"
 arquivo: "https://sapl.al.ro.leg.br/media/sapl/public/normajuridica/1996/4503/4503_texto_integral.pdf"
 baixado_em: 2026-10-15
 ---
-# Decreto Legislativo nº 128, de 13 de maio de 1996
+# Decreto Legislativo nº 128, de 08 de maio de 1996
 
 """'\_U .r... dC~.I\_ ..Q5..\_../ ln..QG.:. f .. i~~:lãiiíu :!Qf:f~lp~ ;t /2 ...0: I. 3 ......../ .....º-s..........I lt..2G:\_\_
 

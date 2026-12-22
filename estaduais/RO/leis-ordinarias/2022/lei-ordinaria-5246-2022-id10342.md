@@ -1,9 +1,10 @@
 ---
-titulo: "Lei ordinária nº 5.246, de 12 de janeiro de 2022"
+titulo: "Lei ordinária nº 5.246, de 10 de janeiro de 2022"
 uf: "RO"
 tipo: "Lei Ordinária"
 numero: "5246"
-data: 2022-01-12
+data: 2022-01-10
+data_da_ficha: 2022-01-12
 ementa: "Estima a receita e fixa a despesa do Estado de Rondônia para o exercício financeiro de 2022."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "D.O.E. nº 7.1 - SUPLEMENTO"
@@ -11,7 +12,7 @@ fonte: "https://sapl.al.ro.leg.br/norma/10342"
 arquivo: "https://sapl.al.ro.leg.br/media/sapl/public/normajuridica/2022/10342/lei_no_5246_-2022.pdf"
 baixado_em: 2026-10-13
 ---
-# Lei ordinária nº 5.246, de 12 de janeiro de 2022
+# Lei ordinária nº 5.246, de 10 de janeiro de 2022
 
 LEI N° 5.246, DE 10 DE JANEIRO DE 2022.
 

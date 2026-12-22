@@ -1,9 +1,10 @@
 ---
-titulo: "Decreto Legislativo nº 862, de 05 de junho de 2019"
+titulo: "Decreto Legislativo nº 862, de 23 de maio de 2019"
 uf: "AM"
 tipo: "Decreto Legislativo"
 numero: "862"
-data: 2019-06-05
+data: 2019-05-23
+data_da_ficha: 2019-06-05
 ementa: "APROVA OS NOMES PARA COMPOR O 2º CONSELHO PERMANENTE DE DISCIPLINA E O CONSELHO DE JUSTIFICAÇÃO DA POLÍCIA MILITAR."
 publicacao: "e-DOALEAM N. 1.330"
 versao_texto: "original (arquivo anexado ao SAPL)"
@@ -11,7 +12,7 @@ fonte: "https://sapl.al.am.leg.br/norma/10452"
 arquivo: "https://sapl.al.am.leg.br/media/sapl/public/normajuridica/2019/10452/decreto_862.pdf"
 baixado_em: 2026-10-15
 ---
-# Decreto Legislativo nº 862, de 05 de junho de 2019
+# Decreto Legislativo nº 862, de 23 de maio de 2019
 
 PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
 

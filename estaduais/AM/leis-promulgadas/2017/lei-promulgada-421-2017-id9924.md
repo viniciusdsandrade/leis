@@ -1,9 +1,10 @@
 ---
-titulo: "Lei Promulgada nº 421, de 14 de setembro de 2017"
+titulo: "Lei Promulgada nº 421, de 30 de agosto de 2017"
 uf: "AM"
 tipo: "Lei Promulgada"
 numero: "421"
-data: 2017-09-14
+data: 2017-08-30
+data_da_ficha: 2017-09-14
 ementa: "INSTITUI o teste rápido para o vírus HIV e o Programa de Prevenção Precoce do Vírus da Imunodeficiência Adquirida (HIV) na gravidez no âmbito do Estado do Amazonas."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "e-DOALEAM n. 994"
@@ -11,7 +12,7 @@ fonte: "https://sapl.al.am.leg.br/norma/9924"
 arquivo: "https://sapl.al.am.leg.br/media/sapl/public/normajuridica/2017/9924/9924_texto_integral.pdf"
 baixado_em: 2026-10-13
 ---
-# Lei Promulgada nº 421, de 14 de setembro de 2017
+# Lei Promulgada nº 421, de 30 de agosto de 2017
 
 Poder Legislativo Assembleia Legislativa do Estado do Amazonas
 

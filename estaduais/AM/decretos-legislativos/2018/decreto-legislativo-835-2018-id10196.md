@@ -1,9 +1,10 @@
 ---
-titulo: "Decreto Legislativo nº 835, de 11 de outubro de 2018"
+titulo: "Decreto Legislativo nº 835, de 10 de outubro de 2018"
 uf: "AM"
 tipo: "Decreto Legislativo"
 numero: "835"
-data: 2018-10-11
+data: 2018-10-10
+data_da_ficha: 2018-10-11
 ementa: "APROVA OS NOMES INDICADOS, EM SUBSTITUIÇÃO, PARA CUMPRIMENTO DE RESTANTE DE MANDATO JUNTO AO CONSELHO PENITENCIÁRIO DO ESTADO DO AMAZONAS - COPEN."
 publicacao: "e-DOALEAM N. 1.199"
 versao_texto: "original (arquivo anexado ao SAPL)"
@@ -11,7 +12,7 @@ fonte: "https://sapl.al.am.leg.br/norma/10196"
 arquivo: "https://sapl.al.am.leg.br/media/sapl/public/normajuridica/2018/10196/decreto_835.pdf"
 baixado_em: 2026-10-15
 ---
-# Decreto Legislativo nº 835, de 11 de outubro de 2018
+# Decreto Legislativo nº 835, de 10 de outubro de 2018
 
 Poder Legislativo Assembleia Legislativa do Estado do Amazonas
 

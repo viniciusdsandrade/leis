@@ -1,9 +1,10 @@
 ---
-titulo: "Lei Ordinária nº 8.196, de 28 de abril de 2026"
+titulo: "Lei Ordinária nº 8.196, de 22 de abril de 2026"
 uf: "AM"
 tipo: "Lei Ordinária"
 numero: "8196"
-data: 2026-04-28
+data: 2026-04-22
+data_da_ficha: 2026-04-28
 ementa: "Altera e acrescenta dispositivos à Lei nº 6.458, de 22 de setembro de 2023, que “Consolida a legislação relativa à pessoa com o Transtorno do Espectro do Autismo - TEA e dá outras providências.” (matrícula na escola da rede pública estadual mais próxima à sua residência ou ao endereço profissional dos responsáveis)"
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "e-DOALEAM nº 2435"
@@ -11,7 +12,7 @@ fonte: "https://sapl.al.am.leg.br/norma/14791"
 arquivo: "https://sapl.al.am.leg.br/media/sapl/public/normajuridica/2026/14791/8196.pdf"
 baixado_em: 2026-10-13
 ---
-# Lei Ordinária nº 8.196, de 28 de abril de 2026
+# Lei Ordinária nº 8.196, de 22 de abril de 2026
 
 PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
 

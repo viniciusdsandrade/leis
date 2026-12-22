@@ -1,9 +1,10 @@
 ---
-titulo: "Lei ordinária nº 4.430, de 12 de dezembro de 2018"
+titulo: "Lei ordinária nº 4.430, de 11 de dezembro de 2018"
 uf: "RO"
 tipo: "Lei Ordinária"
 numero: "4430"
-data: 2018-12-12
+data: 2018-12-11
+data_da_ficha: 2018-12-12
 ementa: "INSTITUI O \"DIA DO CAPOERISTA\"."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "D.O.E nº 227"
@@ -11,7 +12,7 @@ fonte: "https://sapl.al.ro.leg.br/norma/8741"
 arquivo: "https://sapl.al.ro.leg.br/media/sapl/public/normajuridica/2018/8741/l4430.pdf"
 baixado_em: 2026-10-13
 ---
-# Lei ordinária nº 4.430, de 12 de dezembro de 2018
+# Lei ordinária nº 4.430, de 11 de dezembro de 2018
 
 11/12/2018 SEI/ABC - 3989047 - Lei
 

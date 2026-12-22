@@ -1,9 +1,10 @@
 ---
-titulo: "Lei ordinária nº 4.457, de 26 de fevereiro de 2019"
+titulo: "Lei ordinária nº 4.457, de 22 de fevereiro de 2019"
 uf: "RO"
 tipo: "Lei Ordinária"
 numero: "4457"
-data: 2019-02-26
+data: 2019-02-22
+data_da_ficha: 2019-02-26
 ementa: "AUTORIZA O PODER EXECUTIVO A ABRIR CRÉDITO ADICIONAL SUPLEMENTAR POR ANULAÇÃO, ATÉ O MONTANTE DE R$ 1.130.000,00, EM FAVOR DA UNIDADE ORÇAMENTÁRIA: FUNDO ESTADUAL DE SAÚDE - FES."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "D.O.E Nº 038"
@@ -11,7 +12,7 @@ fonte: "https://sapl.al.ro.leg.br/norma/8808"
 arquivo: "https://sapl.al.ro.leg.br/media/sapl/public/normajuridica/2019/8808/l4457.pdf"
 baixado_em: 2026-10-13
 ---
-# Lei ordinária nº 4.457, de 26 de fevereiro de 2019
+# Lei ordinária nº 4.457, de 22 de fevereiro de 2019
 
 CASA CIVIL - CASA CIVIL
 

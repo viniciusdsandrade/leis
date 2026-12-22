@@ -1,9 +1,10 @@
 ---
-titulo: "Lei Ordinária nº 5.559, de 18 de agosto de 2021"
+titulo: "Lei Ordinária nº 5.559, de 17 de agosto de 2021"
 uf: "AM"
 tipo: "Lei Ordinária"
 numero: "5559"
-data: 2021-08-18
+data: 2021-08-17
+data_da_ficha: 2021-08-18
 ementa: "Altera, na forma que especifica, a Lei 5.113 de 15 de Janeiro de 2020, que “Dispõe sobre a realização do exame de ecocardiograma fetal no Estado do Amazonas e dá outras providências”."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "e-DOALEAM N. 1.741"
@@ -11,7 +12,7 @@ fonte: "https://sapl.al.am.leg.br/norma/11441"
 arquivo: "https://sapl.al.am.leg.br/media/sapl/public/normajuridica/2021/11441/5559.pdf"
 baixado_em: 2026-10-13
 ---
-# Lei Ordinária nº 5.559, de 18 de agosto de 2021
+# Lei Ordinária nº 5.559, de 17 de agosto de 2021
 
 LEI N. 5.559, DE 17 DE AGOSTO DE 2021.
 

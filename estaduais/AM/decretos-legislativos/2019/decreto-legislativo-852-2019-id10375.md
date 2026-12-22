@@ -1,9 +1,10 @@
 ---
-titulo: "Decreto Legislativo nº 852, de 22 de março de 2019"
+titulo: "Decreto Legislativo nº 852, de 21 de março de 2019"
 uf: "AM"
 tipo: "Decreto Legislativo"
 numero: "852"
-data: 2019-03-22
+data: 2019-03-21
+data_da_ficha: 2019-03-22
 ementa: "APROVA OS NOMES INDICADOS QUE CUMPRIRÃO O MANDATO JUNTO AO CONSELHO ESTADUAL DE REGULAÇÃO E CONTROLE DOS SERVIÇOS PÚBLICOS CONCEDIDOS DO ESTADO DO AMAZONAS - CERCON."
 publicacao: "e-DOALEAM N. 1.283"
 versao_texto: "original (arquivo anexado ao SAPL)"
@@ -11,7 +12,7 @@ fonte: "https://sapl.al.am.leg.br/norma/10375"
 arquivo: "https://sapl.al.am.leg.br/media/sapl/public/normajuridica/2019/10375/decreto_852.pdf"
 baixado_em: 2026-10-15
 ---
-# Decreto Legislativo nº 852, de 22 de março de 2019
+# Decreto Legislativo nº 852, de 21 de março de 2019
 
 Poder Legislativo Assembleia Legislativa do Estado do Amazonas
 

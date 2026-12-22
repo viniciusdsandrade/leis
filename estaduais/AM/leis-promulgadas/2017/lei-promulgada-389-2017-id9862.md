@@ -1,9 +1,10 @@
 ---
-titulo: "Lei Promulgada nº 389, de 05 de julho de 2017"
+titulo: "Lei Promulgada nº 389, de 28 de junho de 2017"
 uf: "AM"
 tipo: "Lei Promulgada"
 numero: "389"
-data: 2017-07-05
+data: 2017-06-28
+data_da_ficha: 2017-07-05
 ementa: "DISPÕE sobre a definição como curso de graduação superior, para efeito de processo de admissão de pessoal, no âmbito do serviço público estadual, os cursos superiores de tecnologia."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "e-DOALEAM n. 963"
@@ -11,7 +12,7 @@ fonte: "https://sapl.al.am.leg.br/norma/9862"
 arquivo: "https://sapl.al.am.leg.br/media/sapl/public/normajuridica/2017/9862/9862_texto_integral.pdf"
 baixado_em: 2026-10-13
 ---
-# Lei Promulgada nº 389, de 05 de julho de 2017
+# Lei Promulgada nº 389, de 28 de junho de 2017
 
 Poder Legislativo Assembleia Legislativa do Estado do Amazonas
 

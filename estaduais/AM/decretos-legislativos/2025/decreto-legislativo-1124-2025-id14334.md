@@ -1,9 +1,10 @@
 ---
-titulo: "Decreto Legislativo nº 1.124, de 01 de setembro de 2025"
+titulo: "Decreto Legislativo nº 1.124, de 27 de agosto de 2025"
 uf: "AM"
 tipo: "Decreto Legislativo"
 numero: "1124"
-data: 2025-09-01
+data: 2025-08-27
+data_da_ficha: 2025-09-01
 ementa: "APROVA a indicação dos nomes que especifica para composição do Conselho Deliberativo e do Conselho Fiscal da Agência Amazonense de Desenvolvimento Cultural – AADC."
 publicacao: "e-DOALEAM nº 2347"
 versao_texto: "original (arquivo anexado ao SAPL)"
@@ -11,7 +12,7 @@ fonte: "https://sapl.al.am.leg.br/norma/14334"
 arquivo: "https://sapl.al.am.leg.br/media/sapl/public/normajuridica/2025/14334/1124.pdf"
 baixado_em: 2026-10-15
 ---
-# Decreto Legislativo nº 1.124, de 01 de setembro de 2025
+# Decreto Legislativo nº 1.124, de 27 de agosto de 2025
 
 DECRETO LEGISLATIVO Nº 1.124, DE 27 DE AGOSTO DE 2025.
 

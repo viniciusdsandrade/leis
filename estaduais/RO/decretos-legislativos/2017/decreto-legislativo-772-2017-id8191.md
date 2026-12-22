@@ -1,9 +1,10 @@
 ---
-titulo: "Decreto Legislativo nº 772, de 07 de dezembro de 2017"
+titulo: "Decreto Legislativo nº 772, de 06 de dezembro de 2017"
 uf: "RO"
 tipo: "Decreto Legislativo"
 numero: "772"
-data: 2017-12-07
+data: 2017-12-06
+data_da_ficha: 2017-12-07
 ementa: "CONCEDE MEDALHA DO MÉRITO LEGISLATIVO AO SENHOR ELSON FERREIRA DE SOUZA, POPULARMENTE CONHECIDO COMO ELSINHO, JOGADOR DE FUTEBOL PROFISSIONAL DO KAWASAKI FRONTALE, PELOS RELEVANTES SERVIÇOS REALIZADOS AO ESPORTE DO ESTADO DE RONDÔNIA."
 publicacao: "D.O.ALE Nº 206"
 versao_texto: "original (arquivo anexado ao SAPL)"
@@ -11,7 +12,7 @@ fonte: "https://sapl.al.ro.leg.br/norma/8191"
 arquivo: "https://sapl.al.ro.leg.br/media/sapl/public/normajuridica/2017/8191/8191_texto_integral.pdf"
 baixado_em: 2026-10-15
 ---
-# Decreto Legislativo nº 772, de 07 de dezembro de 2017
+# Decreto Legislativo nº 772, de 06 de dezembro de 2017
 
 Assembleia Legislativa do Estado de Rondônia
 

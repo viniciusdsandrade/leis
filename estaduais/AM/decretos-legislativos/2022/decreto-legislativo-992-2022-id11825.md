@@ -1,9 +1,10 @@
 ---
-titulo: "Decreto Legislativo nº 992, de 11 de março de 2022"
+titulo: "Decreto Legislativo nº 992, de 09 de março de 2022"
 uf: "AM"
 tipo: "Decreto Legislativo"
 numero: "992"
-data: 2022-03-11
+data: 2022-03-09
+data_da_ficha: 2022-03-11
 ementa: "APROVA os nomes indicados para composição do Conselho Curador da Fundação Televisão e Rádio Cultura do Amazonas – FUNTEC."
 publicacao: "e-DOALEAM N. 1.846"
 versao_texto: "original (arquivo anexado ao SAPL)"
@@ -11,7 +12,7 @@ fonte: "https://sapl.al.am.leg.br/norma/11825"
 arquivo: "https://sapl.al.am.leg.br/media/sapl/public/normajuridica/2022/11825/992.pdf"
 baixado_em: 2026-10-15
 ---
-# Decreto Legislativo nº 992, de 11 de março de 2022
+# Decreto Legislativo nº 992, de 09 de março de 2022
 
 DECRETO LEGISLATIVO N. 992, DE 9 DE MARÇO DE 2022.
 

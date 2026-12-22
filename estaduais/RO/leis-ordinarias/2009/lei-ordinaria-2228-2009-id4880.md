@@ -1,9 +1,10 @@
 ---
-titulo: "Lei ordinária nº 2.228, de 28 de dezembro de 2009"
+titulo: "Lei ordinária nº 2.228, de 23 de dezembro de 2009"
 uf: "RO"
 tipo: "Lei Ordinária"
 numero: "2228"
-data: 2009-12-28
+data: 2009-12-23
+data_da_ficha: 2009-12-28
 ementa: "ALTERA, ACRESCENTA E REVOGA DISPOSITIVOS DA LEI Nº 959, DE 28 DE DEZEMBRO DE 2000."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "DOE.  1396"
@@ -11,7 +12,7 @@ fonte: "https://sapl.al.ro.leg.br/norma/4880"
 arquivo: "https://sapl.al.ro.leg.br/media/sapl/public/normajuridica/2009/4880/4880_texto_integral.pdf"
 baixado_em: 2026-10-13
 ---
-# Lei ordinária nº 2.228, de 28 de dezembro de 2009
+# Lei ordinária nº 2.228, de 23 de dezembro de 2009
 
 LEI N° 2228, DE 23 DE DEZEMBRO DE 2009.
 

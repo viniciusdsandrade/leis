@@ -1,9 +1,10 @@
 ---
-titulo: "Lei Complementar nº 1.007, de 14 de dezembro de 2018"
+titulo: "Lei Complementar nº 1.007, de 13 de dezembro de 2018"
 uf: "RO"
 tipo: "Lei Complementar"
 numero: "1007"
-data: 2018-12-14
+data: 2018-12-13
+data_da_ficha: 2018-12-14
 ementa: "CRIA O FUNDO ESTADUAL DE SEGURANÇA PÚBLICA - FUNESP E DÁ OUTRAS PROVIDÊNCIAS."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "D.O.E Nº 229"
@@ -11,7 +12,7 @@ fonte: "https://sapl.al.ro.leg.br/norma/8755"
 arquivo: "https://sapl.al.ro.leg.br/media/sapl/public/normajuridica/2018/8755/lc1007.pdf"
 baixado_em: 2026-10-13
 ---
-# Lei Complementar nº 1.007, de 14 de dezembro de 2018
+# Lei Complementar nº 1.007, de 13 de dezembro de 2018
 
 CASA CIVIL - CASA CIVIL
 

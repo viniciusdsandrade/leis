@@ -1,9 +1,10 @@
 ---
-titulo: "Lei ordinária nº 4.509, de 05 de junho de 2019"
+titulo: "Lei ordinária nº 4.509, de 04 de junho de 2019"
 uf: "RO"
 tipo: "Lei Ordinária"
 numero: "4509"
-data: 2019-06-05
+data: 2019-06-04
+data_da_ficha: 2019-06-05
 ementa: "Autoriza o Poder Executivo a abrir crédito suplementar por superávit financeiro, até o montante de R$ 1.878.352,39, em favor da Unidade Orçamentária: Secretaria de Estado da Agricultura - SEAGRI."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "D.O.E nº 102"
@@ -11,7 +12,7 @@ fonte: "https://sapl.al.ro.leg.br/norma/8913"
 arquivo: "https://sapl.al.ro.leg.br/media/sapl/public/normajuridica/2019/8913/l4509.pdf"
 baixado_em: 2026-10-13
 ---
-# Lei ordinária nº 4.509, de 05 de junho de 2019
+# Lei ordinária nº 4.509, de 04 de junho de 2019
 
 GOVERNADORIA - CASA CIVIL
 

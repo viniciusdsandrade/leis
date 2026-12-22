@@ -1,9 +1,10 @@
 ---
-titulo: "Lei ordinária nº 5.256, de 12 de janeiro de 2022"
+titulo: "Lei ordinária nº 5.256, de 11 de janeiro de 2022"
 uf: "RO"
 tipo: "Lei Ordinária"
 numero: "5256"
-data: 2022-01-12
+data: 2022-01-11
+data_da_ficha: 2022-01-12
 ementa: "Denomina de \"Rodovia do Café - José Emilio Paulista\", a rodovia 486, entre os trechos que interligam os municípios de Cacoal e Espigão D'Oeste no Estado de Rondônia."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "D.O.E. nº 7.1 - SUPLEMENTO"
@@ -11,7 +12,7 @@ fonte: "https://sapl.al.ro.leg.br/norma/10352"
 arquivo: "https://sapl.al.ro.leg.br/media/sapl/public/normajuridica/2022/10352/l5256.pdf"
 baixado_em: 2026-10-13
 ---
-# Lei ordinária nº 5.256, de 12 de janeiro de 2022
+# Lei ordinária nº 5.256, de 11 de janeiro de 2022
 
 13/01/2022 09:12 SEI/ABC - 0023215464 - Lei
 

@@ -1,9 +1,10 @@
 ---
-titulo: "Lei ordinária nº 4.135, de 21 de setembro de 2017"
+titulo: "Lei ordinária nº 4.135, de 18 de setembro de 2017"
 uf: "RO"
 tipo: "Lei Ordinária"
 numero: "4135"
-data: 2017-09-21
+data: 2017-09-18
+data_da_ficha: 2017-09-21
 ementa: "ALTERA O INCISO IV DO ARTIGO 2º DA LEI Nº 1.143, DE 12 DE DEZEMBRO DE 2002."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "D.O.E. nº 177"
@@ -11,7 +12,7 @@ fonte: "https://sapl.al.ro.leg.br/norma/8060"
 arquivo: "https://sapl.al.ro.leg.br/media/sapl/public/normajuridica/2017/8060/8060_texto_integral.pdf"
 baixado_em: 2026-10-13
 ---
-# Lei ordinária nº 4.135, de 21 de setembro de 2017
+# Lei ordinária nº 4.135, de 18 de setembro de 2017
 
 Assembleia Legislativa do Estado de Rondônia
 

@@ -1,9 +1,10 @@
 ---
-titulo: "Lei Ordinária nº 6.390, de 24 de agosto de 2023"
+titulo: "Lei Ordinária nº 6.390, de 16 de agosto de 2023"
 uf: "AM"
 tipo: "Lei Ordinária"
 numero: "6390"
-data: 2023-08-24
+data: 2023-08-16
+data_da_ficha: 2023-08-24
 ementa: "Assegura às lactantes e lactentes o direito à amamentação em áreas de uso coletivo, de domínio público ou privado, livres de discriminação, constrangimento ou assédio, e dá outras providências."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "e-DOALEAM nº 2100"
@@ -11,7 +12,7 @@ fonte: "https://sapl.al.am.leg.br/norma/12611"
 arquivo: "https://sapl.al.am.leg.br/media/sapl/public/normajuridica/2023/12611/6390.pdf"
 baixado_em: 2026-10-13
 ---
-# Lei Ordinária nº 6.390, de 24 de agosto de 2023
+# Lei Ordinária nº 6.390, de 16 de agosto de 2023
 
 LEI Nº 6.390, DE 16 DE AGOSTO DE 2023.
 

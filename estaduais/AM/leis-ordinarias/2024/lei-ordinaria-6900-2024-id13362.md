@@ -1,9 +1,10 @@
 ---
-titulo: "Lei Ordinária nº 6.900, de 20 de junho de 2024"
+titulo: "Lei Ordinária nº 6.900, de 19 de junho de 2024"
 uf: "AM"
 tipo: "Lei Ordinária"
 numero: "6900"
-data: 2024-06-20
+data: 2024-06-19
+data_da_ficha: 2024-06-20
 ementa: "Institui a semana estadual de conscientização sobre doutrinação nas escolas."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: ""
@@ -11,7 +12,7 @@ fonte: "https://sapl.al.am.leg.br/norma/13362"
 arquivo: "https://sapl.al.am.leg.br/media/sapl/public/normajuridica/2024/13362/6900.pdf"
 baixado_em: 2026-10-13
 ---
-# Lei Ordinária nº 6.900, de 20 de junho de 2024
+# Lei Ordinária nº 6.900, de 19 de junho de 2024
 
 PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
 

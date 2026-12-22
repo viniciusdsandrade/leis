@@ -1,9 +1,10 @@
 ---
-titulo: "Decreto Legislativo nº 934, de 04 de setembro de 2020"
+titulo: "Decreto Legislativo nº 934, de 02 de setembro de 2020"
 uf: "AM"
 tipo: "Decreto Legislativo"
 numero: "934"
-data: 2020-09-04
+data: 2020-09-02
+data_da_ficha: 2020-09-04
 ementa: "Reconhece, para os fins do art. 65 da Lei Complementar nº 101, de 4 de maio de 2000, a ocorrência do estado de calamidade pública, no Município de Novo Aripuanã, nos termos da solicitação do Prefeito Municipal de Novo Aripuanã com efeitos até o dia 31/12/2020, em razão da pandemia da COVID-19, solicitada por meio do Ofício nº 061/2020-GPMNA, de 1º de junho de 2020, que encaminha Decreto nº 085-A/2020, de 20 de abril de 2020."
 publicacao: "e-DOALEAM N. 1.548"
 versao_texto: "original (arquivo anexado ao SAPL)"
@@ -11,7 +12,7 @@ fonte: "https://sapl.al.am.leg.br/norma/11073"
 arquivo: "https://sapl.al.am.leg.br/media/sapl/public/normajuridica/2020/11073/934.pdf"
 baixado_em: 2026-10-15
 ---
-# Decreto Legislativo nº 934, de 04 de setembro de 2020
+# Decreto Legislativo nº 934, de 02 de setembro de 2020
 
 PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
 

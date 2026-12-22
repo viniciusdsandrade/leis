@@ -1,9 +1,10 @@
 ---
-titulo: "Decreto Legislativo nº 1.135, de 19 de dezembro de 2025"
+titulo: "Decreto Legislativo nº 1.135, de 10 de dezembro de 2025"
 uf: "AM"
 tipo: "Decreto Legislativo"
 numero: "1135"
-data: 2025-12-19
+data: 2025-12-10
+data_da_ficha: 2025-12-19
 ementa: "APROVA a indicação do nome que especifica para composição do Conselho Estadual de Trânsito do Amazonas – CETRAN/AM."
 publicacao: "e-DOALEAM nº 2388"
 versao_texto: "original (arquivo anexado ao SAPL)"
@@ -11,7 +12,7 @@ fonte: "https://sapl.al.am.leg.br/norma/14648"
 arquivo: "https://sapl.al.am.leg.br/media/sapl/public/normajuridica/2025/14648/1135.doc.pdf"
 baixado_em: 2026-10-15
 ---
-# Decreto Legislativo nº 1.135, de 19 de dezembro de 2025
+# Decreto Legislativo nº 1.135, de 10 de dezembro de 2025
 
 PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
 

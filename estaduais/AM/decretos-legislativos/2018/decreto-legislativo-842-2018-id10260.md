@@ -1,9 +1,10 @@
 ---
-titulo: "Decreto Legislativo nº 842, de 13 de dezembro de 2018"
+titulo: "Decreto Legislativo nº 842, de 12 de dezembro de 2018"
 uf: "AM"
 tipo: "Decreto Legislativo"
 numero: "842"
-data: 2018-12-13
+data: 2018-12-12
+data_da_ficha: 2018-12-13
 ementa: "APROVA o nome indicado para compor o Conselho Permanente de Justificação da Polícia Militar do Estado do Amazonas."
 publicacao: "e-DOALEAM, N. 1.232"
 versao_texto: "original (arquivo anexado ao SAPL)"
@@ -11,7 +12,7 @@ fonte: "https://sapl.al.am.leg.br/norma/10260"
 arquivo: "https://sapl.al.am.leg.br/media/sapl/public/normajuridica/2018/10260/decreto_842.pdf"
 baixado_em: 2026-10-15
 ---
-# Decreto Legislativo nº 842, de 13 de dezembro de 2018
+# Decreto Legislativo nº 842, de 12 de dezembro de 2018
 
 Poder Legislativo Assembleia Legislativa do Estado do Amazonas
 

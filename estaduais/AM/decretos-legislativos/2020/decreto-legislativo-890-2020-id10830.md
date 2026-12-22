@@ -1,9 +1,10 @@
 ---
-titulo: "Decreto Legislativo nº 890, de 20 de fevereiro de 2020"
+titulo: "Decreto Legislativo nº 890, de 19 de fevereiro de 2020"
 uf: "AM"
 tipo: "Decreto Legislativo"
 numero: "890"
-data: 2020-02-20
+data: 2020-02-19
+data_da_ficha: 2020-02-20
 ementa: "APROVA O NOME PARA COMPOR O CONSELHO CURADOR DA FUNDAÇÃO TELEVISÃO E RÁDIO CULTURA DO AMAZONAS - FUNTEC."
 publicacao: "e-DOALEAM N. 1.454"
 versao_texto: "original (arquivo anexado ao SAPL)"
@@ -11,7 +12,7 @@ fonte: "https://sapl.al.am.leg.br/norma/10830"
 arquivo: "https://sapl.al.am.leg.br/media/sapl/public/normajuridica/2020/10830/decreto_890.pdf"
 baixado_em: 2026-10-15
 ---
-# Decreto Legislativo nº 890, de 20 de fevereiro de 2020
+# Decreto Legislativo nº 890, de 19 de fevereiro de 2020
 
 PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
 

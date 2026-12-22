@@ -1,9 +1,10 @@
 ---
-titulo: "Decreto Legislativo nº 865, de 18 de junho de 2019"
+titulo: "Decreto Legislativo nº 865, de 12 de junho de 2019"
 uf: "AM"
 tipo: "Decreto Legislativo"
 numero: "865"
-data: 2019-06-18
+data: 2019-06-12
+data_da_ficha: 2019-06-18
 ementa: "APROVA OS NOMES PARA COMPOR O CONSELHO DE RECURSOS FISCAIS."
 publicacao: "e-DOALEAM N. 1.339"
 versao_texto: "original (arquivo anexado ao SAPL)"
@@ -11,7 +12,7 @@ fonte: "https://sapl.al.am.leg.br/norma/10458"
 arquivo: "https://sapl.al.am.leg.br/media/sapl/public/normajuridica/2019/10458/decreto_865.pdf"
 baixado_em: 2026-10-15
 ---
-# Decreto Legislativo nº 865, de 18 de junho de 2019
+# Decreto Legislativo nº 865, de 12 de junho de 2019
 
 PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
 

@@ -1,9 +1,10 @@
 ---
-titulo: "Decreto Legislativo nº 1.001, de 28 de abril de 2022"
+titulo: "Decreto Legislativo nº 1.001, de 27 de abril de 2022"
 uf: "AM"
 tipo: "Decreto Legislativo"
 numero: "1001"
-data: 2022-04-28
+data: 2022-04-27
+data_da_ficha: 2022-04-28
 ementa: "APROVA AS INDICAÇÕES DOS NOMES PARA COMPOREM, O CONSELHO FISCAL DA AGÊNCIA AMAZONENSE DE DESENVOLVIMENTO ECONÔMICO, SOCIAL E AMBIENTAL - AADESAM."
 publicacao: "e-DOALEAM N. 1872"
 versao_texto: "original (arquivo anexado ao SAPL)"
@@ -11,7 +12,7 @@ fonte: "https://sapl.al.am.leg.br/norma/11874"
 arquivo: "https://sapl.al.am.leg.br/media/sapl/public/normajuridica/2022/11874/1001.pdf"
 baixado_em: 2026-10-15
 ---
-# Decreto Legislativo nº 1.001, de 28 de abril de 2022
+# Decreto Legislativo nº 1.001, de 27 de abril de 2022
 
 PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
 

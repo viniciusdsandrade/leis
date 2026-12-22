@@ -1,9 +1,10 @@
 ---
-titulo: "Lei ordinária nº 4.432, de 14 de dezembro de 2018"
+titulo: "Lei ordinária nº 4.432, de 13 de dezembro de 2018"
 uf: "RO"
 tipo: "Lei Ordinária"
 numero: "4432"
-data: 2018-12-14
+data: 2018-12-13
+data_da_ficha: 2018-12-14
 ementa: "OBRIGA OS FORNECEDORES DE BENS E SERVIÇOS LOCALIZADOS NO ESTADO DE RONDÔNIA A FIXAR DATA E TURNO PARA ENTREGA DE PRODUTOS OU REALIZAÇÃO DE SERVIÇOS AOS CONSUMIDORES."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "D.O.E Nº 229"
@@ -11,7 +12,7 @@ fonte: "https://sapl.al.ro.leg.br/norma/8756"
 arquivo: "https://sapl.al.ro.leg.br/media/sapl/public/normajuridica/2018/8756/l4432.pdf"
 baixado_em: 2026-10-13
 ---
-# Lei ordinária nº 4.432, de 14 de dezembro de 2018
+# Lei ordinária nº 4.432, de 13 de dezembro de 2018
 
 CASA CIVIL - CASA CIVIL
 

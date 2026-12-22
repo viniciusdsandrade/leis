@@ -1,9 +1,10 @@
 ---
-titulo: "Decreto Legislativo nº 770, de 23 de novembro de 2017"
+titulo: "Decreto Legislativo nº 770, de 22 de novembro de 2017"
 uf: "RO"
 tipo: "Decreto Legislativo"
 numero: "770"
-data: 2017-11-23
+data: 2017-11-22
+data_da_ficha: 2017-11-23
 ementa: "CONCEDE TÍTULO HONORÍFICO DE CIDADÃO DO ESTADO DE RONDÔNIA AO SUB TENENTE PM RAIMUNDO SOARES DO NASCIMENTO."
 publicacao: "D.O.ALE Nº 196"
 versao_texto: "original (arquivo anexado ao SAPL)"
@@ -11,7 +12,7 @@ fonte: "https://sapl.al.ro.leg.br/norma/8174"
 arquivo: "https://sapl.al.ro.leg.br/media/sapl/public/normajuridica/2017/8174/8174_texto_integral.pdf"
 baixado_em: 2026-10-15
 ---
-# Decreto Legislativo nº 770, de 23 de novembro de 2017
+# Decreto Legislativo nº 770, de 22 de novembro de 2017
 
 Assembleia Legislativa do Estado de Rondônia
 

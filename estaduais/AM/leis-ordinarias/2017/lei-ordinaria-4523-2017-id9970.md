@@ -1,9 +1,10 @@
 ---
-titulo: "Lei Ordinária nº 4.523, de 14 de novembro de 2017"
+titulo: "Lei Ordinária nº 4.523, de 13 de novembro de 2017"
 uf: "AM"
 tipo: "Lei Ordinária"
 numero: "4523"
-data: 2017-11-14
+data: 2017-11-13
+data_da_ficha: 2017-11-14
 ementa: "DISPÕE SOBRE A REVISÃO GERAL ANUAL DOS VENCIMENTOS E PROVENTOS DOS SERVIDORES PÚBLICOS ATIVOS E INATIVOS E PENSIONISTAS DO TRIBUNAL DE CONTAS DO ESTADO DO AMAZONAS E DÁ OUTRAS PROVIDÊNCIAS."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "DOE - n. 33.644"
@@ -11,7 +12,7 @@ fonte: "https://sapl.al.am.leg.br/norma/9970"
 arquivo: "https://sapl.al.am.leg.br/media/sapl/public/normajuridica/2017/9970/9970_texto_integral.pdf"
 baixado_em: 2026-10-13
 ---
-# Lei Ordinária nº 4.523, de 14 de novembro de 2017
+# Lei Ordinária nº 4.523, de 13 de novembro de 2017
 
 LEI N. 4.523, DE 13 DE NOVEMBRO DE 2017.
 

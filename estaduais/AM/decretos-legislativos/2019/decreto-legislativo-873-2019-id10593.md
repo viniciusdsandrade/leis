@@ -1,9 +1,10 @@
 ---
-titulo: "Decreto Legislativo nº 873, de 11 de outubro de 2019"
+titulo: "Decreto Legislativo nº 873, de 10 de outubro de 2019"
 uf: "AM"
 tipo: "Decreto Legislativo"
 numero: "873"
-data: 2019-10-11
+data: 2019-10-10
+data_da_ficha: 2019-10-11
 ementa: "APROVA OS NOMES PARA COMPOR O CONSELHO FISCAL DA FUNDAÇÃO FUNDO PREVIDENCIÁRIO DO ESTADO DO AMAZONAS - AMAZONPREV."
 publicacao: "e-DOALEAM N. 1.394"
 versao_texto: "original (arquivo anexado ao SAPL)"
@@ -11,7 +12,7 @@ fonte: "https://sapl.al.am.leg.br/norma/10593"
 arquivo: "https://sapl.al.am.leg.br/media/sapl/public/normajuridica/2019/10593/decreto_873_jHkqIP5.pdf"
 baixado_em: 2026-10-15
 ---
-# Decreto Legislativo nº 873, de 11 de outubro de 2019
+# Decreto Legislativo nº 873, de 10 de outubro de 2019
 
 PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
 

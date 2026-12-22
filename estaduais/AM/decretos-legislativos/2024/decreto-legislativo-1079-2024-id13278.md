@@ -1,9 +1,10 @@
 ---
-titulo: "Decreto Legislativo nº 1.079, de 02 de julho de 2024"
+titulo: "Decreto Legislativo nº 1.079, de 26 de junho de 2024"
 uf: "AM"
 tipo: "Decreto Legislativo"
 numero: "1079"
-data: 2024-07-02
+data: 2024-06-26
+data_da_ficha: 2024-07-02
 ementa: "APROVA a indicação dos nomes que especifica para composição do Conselho Estadual de Combate à Discriminação LGBT - CECOD."
 publicacao: "e-DOALEAM nº 2208"
 versao_texto: "original (arquivo anexado ao SAPL)"
@@ -11,7 +12,7 @@ fonte: "https://sapl.al.am.leg.br/norma/13278"
 arquivo: "https://sapl.al.am.leg.br/media/sapl/public/normajuridica/2024/13278/1079.pdf"
 baixado_em: 2026-10-15
 ---
-# Decreto Legislativo nº 1.079, de 02 de julho de 2024
+# Decreto Legislativo nº 1.079, de 26 de junho de 2024
 
 DECRETO LEGISLATIVO Nº 1.079, DE 26 DE JUNHO DE 2024.
 

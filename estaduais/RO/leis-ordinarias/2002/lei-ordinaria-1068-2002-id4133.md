@@ -1,9 +1,10 @@
 ---
-titulo: "Lei ordinária nº 1.068, de 22 de abril de 2002"
+titulo: "Lei ordinária nº 1.068, de 19 de abril de 2002"
 uf: "RO"
 tipo: "Lei Ordinária"
 numero: "1068"
-data: 2002-04-22
+data: 2002-04-19
+data_da_ficha: 2002-04-22
 ementa: "ALTERA A ESTRUTURA DE REMUNERAÇÃO DOS GRUPOS OCUPACIONAIS QUE NOMINA, ATUALIZANDO-A EM RELAÇÃO À MOEDA CORRENTE DO PAÍS, EXCLUINDO-OS DO CAPÍTULO XIII E RESPECTIVAS SEÇÕES - ARTIGOS 31 A 47, DA LEI COMPLEMENTAR Nº 67, DE 9 DE DEZEMBRO DE 1985."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "DOE Nº  4966"
@@ -11,7 +12,7 @@ fonte: "https://sapl.al.ro.leg.br/norma/4133"
 arquivo: "https://sapl.al.ro.leg.br/media/sapl/public/normajuridica/2002/4133/4133_texto_integral.pdf"
 baixado_em: 2026-10-13
 ---
-# Lei ordinária nº 1.068, de 22 de abril de 2002
+# Lei ordinária nº 1.068, de 19 de abril de 2002
 
 ! i /
 

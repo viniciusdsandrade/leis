@@ -1,9 +1,10 @@
 ---
-titulo: "Lei Promulgada nº 387, de 27 de junho de 2017"
+titulo: "Lei Promulgada nº 387, de 22 de junho de 2017"
 uf: "AM"
 tipo: "Lei Promulgada"
 numero: "387"
-data: 2017-06-27
+data: 2017-06-22
+data_da_ficha: 2017-06-27
 ementa: "Cria o Programa de incentivo à produção literária e cultural no Estado do Amazonas."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "e-DOALEAM n. 957"
@@ -11,7 +12,7 @@ fonte: "https://sapl.al.am.leg.br/norma/9860"
 arquivo: "https://sapl.al.am.leg.br/media/sapl/public/normajuridica/2017/9860/9860_texto_integral.pdf"
 baixado_em: 2026-10-13
 ---
-# Lei Promulgada nº 387, de 27 de junho de 2017
+# Lei Promulgada nº 387, de 22 de junho de 2017
 
 LEI PROMULGADA N. 387, DE 22 DE JUNHO DE 2017.
 

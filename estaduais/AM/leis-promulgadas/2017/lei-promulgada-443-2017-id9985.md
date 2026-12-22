@@ -1,9 +1,10 @@
 ---
-titulo: "Lei Promulgada nº 443, de 20 de dezembro de 2017"
+titulo: "Lei Promulgada nº 443, de 19 de dezembro de 2017"
 uf: "AM"
 tipo: "Lei Promulgada"
 numero: "443"
-data: 2017-12-20
+data: 2017-12-19
+data_da_ficha: 2017-12-20
 ementa: "ALTERA, NA FORMA QUE ESPECIFICA, A LEI N. 2.667, DE 19 DE JULHO DE 2001, QUE “AUTORIZA O PODER EXECUTIVO A ALIENAR OS IMÓVEIS QUE MENCIONA PARA FINS QUE ESPECIFICA E DÁ OUTRAS PROVIDÊNCIAS.”."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "e-DOALEAM n. 1047"
@@ -11,7 +12,7 @@ fonte: "https://sapl.al.am.leg.br/norma/9985"
 arquivo: "https://sapl.al.am.leg.br/media/sapl/public/normajuridica/2017/9985/9985_texto_integral.pdf"
 baixado_em: 2026-10-13
 ---
-# Lei Promulgada nº 443, de 20 de dezembro de 2017
+# Lei Promulgada nº 443, de 19 de dezembro de 2017
 
 LEI PROMULGADA N. 443, DE 19 DE DEZEMBRO DE 2017.
 

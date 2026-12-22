@@ -1,9 +1,10 @@
 ---
-titulo: "Lei Promulgada nº 354, de 28 de dezembro de 2016"
+titulo: "Lei Promulgada nº 354, de 21 de dezembro de 2016"
 uf: "AM"
 tipo: "Lei Promulgada"
 numero: "354"
-data: 2016-12-28
+data: 2016-12-21
+data_da_ficha: 2016-12-28
 ementa: "Dispõe sobre a obrigatoriedade dos hospitais públicos conveniados ao SUS ou rede particular,a informar através de cartazes,sobre o direito de acompanhante à parturiente."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "e-DOALEAM n. 869"
@@ -11,7 +12,7 @@ fonte: "https://sapl.al.am.leg.br/norma/9669"
 arquivo: "https://sapl.al.am.leg.br/media/sapl/public/normajuridica/2016/9669/9669_texto_integral.pdf"
 baixado_em: 2026-10-13
 ---
-# Lei Promulgada nº 354, de 28 de dezembro de 2016
+# Lei Promulgada nº 354, de 21 de dezembro de 2016
 
 Poder Legislativo Assembleia Legislativa do Estado do Amazonas
 

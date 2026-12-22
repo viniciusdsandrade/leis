@@ -1,9 +1,10 @@
 ---
-titulo: "Lei ordinária nº 4.460, de 13 de março de 2019"
+titulo: "Lei ordinária nº 4.460, de 12 de março de 2019"
 uf: "RO"
 tipo: "Lei Ordinária"
 numero: "4460"
-data: 2019-03-13
+data: 2019-03-12
+data_da_ficha: 2019-03-13
 ementa: "DISPÕE SOBRE A CONCESSÃO DE PODERES AOS ADVOGADOS CONSTITUÍDOS PARA PROCEDEREM À AUTENTICAÇÃO EM CÓPIAS SIMPLES DE DOCUMENTOS A SEREM JUNTADOS EM AUTOS DE PROCEDIMENTOS ADMINISTRATIVOS NO ÂMBITO DE ÓRGÃOS DA ADMINISTRAÇÃO PÚBLICA DO ESTADO DE RONDÔNIA E DÁ OUTRAS PROVIDÊNCIAS."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "D.O.E Nº 046"
@@ -11,7 +12,7 @@ fonte: "https://sapl.al.ro.leg.br/norma/8810"
 arquivo: "https://sapl.al.ro.leg.br/media/sapl/public/normajuridica/2019/8810/l4460.pdf"
 baixado_em: 2026-10-13
 ---
-# Lei ordinária nº 4.460, de 13 de março de 2019
+# Lei ordinária nº 4.460, de 12 de março de 2019
 
 13/03/2019 SEI/ABC - 4973512 - Lei
 

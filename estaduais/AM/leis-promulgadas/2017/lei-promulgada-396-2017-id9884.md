@@ -1,9 +1,10 @@
 ---
-titulo: "Lei Promulgada nº 396, de 06 de julho de 2017"
+titulo: "Lei Promulgada nº 396, de 05 de julho de 2017"
 uf: "AM"
 tipo: "Lei Promulgada"
 numero: "396"
-data: 2017-07-06
+data: 2017-07-05
+data_da_ficha: 2017-07-06
 ementa: "OBRIGA os estabelecimentos comerciais que preparam e/ou servem refeições tais como, restaurantes, lanches e afins, que possuam mais de 20 (vinte) mesas para atendimento ao público, a disponibilizarem cardápios em Braille aos consumidores portadores de deficiência visual, no âmbito do Estado do Amazonas."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "e-DOALEAM n. 964"
@@ -11,7 +12,7 @@ fonte: "https://sapl.al.am.leg.br/norma/9884"
 arquivo: "https://sapl.al.am.leg.br/media/sapl/public/normajuridica/2017/9884/9884_texto_integral.pdf"
 baixado_em: 2026-10-13
 ---
-# Lei Promulgada nº 396, de 06 de julho de 2017
+# Lei Promulgada nº 396, de 05 de julho de 2017
 
 Poder Legislativo Assembleia Legislativa do Estado do Amazonas
 

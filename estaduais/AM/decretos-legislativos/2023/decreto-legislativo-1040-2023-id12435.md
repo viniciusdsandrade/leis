@@ -1,9 +1,10 @@
 ---
-titulo: "Decreto Legislativo nº 1.040, de 07 de junho de 2023"
+titulo: "Decreto Legislativo nº 1.040, de 06 de junho de 2023"
 uf: "AM"
 tipo: "Decreto Legislativo"
 numero: "1040"
-data: 2023-06-07
+data: 2023-06-06
+data_da_ficha: 2023-06-07
 ementa: "APROVA a recondução do Capitão QOAPM Jorge Rodrigues Dias como 1º membro do Conselho Permanente de Disciplina da Polícia Militar do Amazonas."
 publicacao: "e-DOALEAM nº 2062"
 versao_texto: "original (arquivo anexado ao SAPL)"
@@ -11,7 +12,7 @@ fonte: "https://sapl.al.am.leg.br/norma/12435"
 arquivo: "https://sapl.al.am.leg.br/media/sapl/public/normajuridica/2023/12435/1040.pdf"
 baixado_em: 2026-10-15
 ---
-# Decreto Legislativo nº 1.040, de 07 de junho de 2023
+# Decreto Legislativo nº 1.040, de 06 de junho de 2023
 
 PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
 

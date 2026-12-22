@@ -1,9 +1,10 @@
 ---
-titulo: "Decreto Legislativo nº 735, de 25 de outubro de 2017"
+titulo: "Decreto Legislativo nº 735, de 23 de outubro de 2017"
 uf: "RO"
 tipo: "Decreto Legislativo"
 numero: "735"
-data: 2017-10-25
+data: 2017-10-23
+data_da_ficha: 2017-10-25
 ementa: "CONCEDE A MEDALHA DO MÉRITO LEGISLATIVO A SENHORA MARIA ALZIRA RIBEIRO CAVALCANTE."
 publicacao: "D.O.ALE Nº 178"
 versao_texto: "original (arquivo anexado ao SAPL)"
@@ -11,7 +12,7 @@ fonte: "https://sapl.al.ro.leg.br/norma/8100"
 arquivo: "https://sapl.al.ro.leg.br/media/sapl/public/normajuridica/2017/8100/8100_texto_integral.pdf"
 baixado_em: 2026-10-15
 ---
-# Decreto Legislativo nº 735, de 25 de outubro de 2017
+# Decreto Legislativo nº 735, de 23 de outubro de 2017
 
 Autor'~\é$~~~~~...!1 D.O.n o ~i-~ d~ ~IAO loWl
 

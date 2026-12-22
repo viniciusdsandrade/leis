@@ -1,9 +1,10 @@
 ---
-titulo: "Lei ordinária nº 4.174, de 09 de novembro de 2017"
+titulo: "Lei ordinária nº 4.174, de 08 de novembro de 2017"
 uf: "RO"
 tipo: "Lei Ordinária"
 numero: "4174"
-data: 2017-11-09
+data: 2017-11-08
+data_da_ficha: 2017-11-09
 ementa: "ALTERA A REDAÇÃO DO ART. 1º, DA LEI ESTADUAL 1631/06 E DÁ OUTRAS PROVIDÊNCIAS."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "D.O.E. nº 210"
@@ -11,7 +12,7 @@ fonte: "https://sapl.al.ro.leg.br/norma/8160"
 arquivo: "https://sapl.al.ro.leg.br/media/sapl/public/normajuridica/2017/8160/8160_texto_integral.pdf"
 baixado_em: 2026-10-13
 ---
-# Lei ordinária nº 4.174, de 09 de novembro de 2017
+# Lei ordinária nº 4.174, de 08 de novembro de 2017
 
 Assembleia Legislativa do Estado de Rondônia
 

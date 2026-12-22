@@ -1,9 +1,10 @@
 ---
-titulo: "Lei Promulgada nº 351, de 28 de dezembro de 2016"
+titulo: "Lei Promulgada nº 351, de 21 de dezembro de 2016"
 uf: "AM"
 tipo: "Lei Promulgada"
 numero: "351"
-data: 2016-12-28
+data: 2016-12-21
+data_da_ficha: 2016-12-28
 ementa: "DISPÕE SOBRE O TEMPO MÁXIMO DE ESPERA PARA ATENDIMENTO NAS LOJAS DE OPERADORAS DE TELEFONIA FIXA,CELULAR E PRESTADORA DE INTERNET E TV PAGA."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "e-DOALEAM n. 869"
@@ -11,7 +12,7 @@ fonte: "https://sapl.al.am.leg.br/norma/9666"
 arquivo: "https://sapl.al.am.leg.br/media/sapl/public/normajuridica/2016/9666/9666_texto_integral.pdf"
 baixado_em: 2026-10-13
 ---
-# Lei Promulgada nº 351, de 28 de dezembro de 2016
+# Lei Promulgada nº 351, de 21 de dezembro de 2016
 
 Poder Legislativo Assembleia Legislativa do Estado do Amazonas
 

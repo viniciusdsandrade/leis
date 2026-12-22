@@ -1,9 +1,10 @@
 ---
-titulo: "Lei Ordinária nº 4.705, de 11 de dezembro de 2018"
+titulo: "Lei Ordinária nº 4.705, de 05 de dezembro de 2018"
 uf: "AM"
 tipo: "Lei Ordinária"
 numero: "4705"
-data: 2018-12-11
+data: 2018-12-05
+data_da_ficha: 2018-12-11
 ementa: "ALTERA A LEI N. 4.579, DE 09 DE ABRIL DE 2018, NA FORMA QUE ESPECIFICA (REAJUSTA O VENCIMENTO DOS SERVIDORES EFETIVOS, ATIVOS E APOSENTADOS DA ALEAM)."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "D.O.E. N. 33.833"
@@ -11,7 +12,7 @@ fonte: "https://sapl.al.am.leg.br/norma/10263"
 arquivo: "https://sapl.al.am.leg.br/media/sapl/public/normajuridica/2018/10263/lei_n._4.705.pdf"
 baixado_em: 2026-10-13
 ---
-# Lei Ordinária nº 4.705, de 11 de dezembro de 2018
+# Lei Ordinária nº 4.705, de 05 de dezembro de 2018
 
 Poder Legislativo Assembleia Legislativa do Estado do Amazonas
 

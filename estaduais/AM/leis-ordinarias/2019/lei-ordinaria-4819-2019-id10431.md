@@ -1,9 +1,10 @@
 ---
-titulo: "Lei Ordinária nº 4.819, de 10 de maio de 2019"
+titulo: "Lei Ordinária nº 4.819, de 09 de maio de 2019"
 uf: "AM"
 tipo: "Lei Ordinária"
 numero: "4819"
-data: 2019-05-10
+data: 2019-05-09
+data_da_ficha: 2019-05-10
 ementa: "INSTITUI O DIA ESTADUAL DO AUDITOR DE CONTROLE EXTERNO E DÁ OUTRAS PROVIDÊNCIAS."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "e-DOALEAM nº 1313"
@@ -11,7 +12,7 @@ fonte: "https://sapl.al.am.leg.br/norma/10431"
 arquivo: "https://sapl.al.am.leg.br/media/sapl/public/normajuridica/2019/10431/4819_nYub8QL.pdf"
 baixado_em: 2026-10-13
 ---
-# Lei Ordinária nº 4.819, de 10 de maio de 2019
+# Lei Ordinária nº 4.819, de 09 de maio de 2019
 
 PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
 

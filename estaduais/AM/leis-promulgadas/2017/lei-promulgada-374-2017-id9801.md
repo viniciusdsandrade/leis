@@ -1,9 +1,10 @@
 ---
-titulo: "Lei Promulgada nº 374, de 18 de maio de 2017"
+titulo: "Lei Promulgada nº 374, de 17 de maio de 2017"
 uf: "AM"
 tipo: "Lei Promulgada"
 numero: "374"
-data: 2017-05-18
+data: 2017-05-17
+data_da_ficha: 2017-05-18
 ementa: "ESTABELECE NORMAS PARA ATENDIMENTO A VÍTIMAS DO CRIME DE PEDOFILIA,EM HOSPITAIS INSTALADOS NO ESTADO,CRIANDO PARA TANTO,UMA ALA PROVENDO TRATAMENTO ESPECÍFICO A ESTA MODALIDADE DE VIOLÊNCIA."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "e-DOALEAM n. 937"
@@ -11,7 +12,7 @@ fonte: "https://sapl.al.am.leg.br/norma/9801"
 arquivo: "https://sapl.al.am.leg.br/media/sapl/public/normajuridica/2017/9801/9801_texto_integral.pdf"
 baixado_em: 2026-10-13
 ---
-# Lei Promulgada nº 374, de 18 de maio de 2017
+# Lei Promulgada nº 374, de 17 de maio de 2017
 
 LEI PROMULGADA N. 374, DE 17 DE MAIO DE 2017.
 

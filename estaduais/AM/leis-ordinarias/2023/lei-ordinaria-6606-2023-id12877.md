@@ -1,9 +1,10 @@
 ---
-titulo: "Lei Ordinária nº 6.606, de 18 de dezembro de 2023"
+titulo: "Lei Ordinária nº 6.606, de 12 de dezembro de 2023"
 uf: "AM"
 tipo: "Lei Ordinária"
 numero: "6606"
-data: 2023-12-18
+data: 2023-12-12
+data_da_ficha: 2023-12-18
 ementa: "Dispõe sobre a Política Estadual de Atendimento às Mulheres em Situação de Privação de Liberdade e Egressas do Sistema Prisional, no Estado do Amazonas."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "e-DOALEAM nº 2147"
@@ -11,7 +12,7 @@ fonte: "https://sapl.al.am.leg.br/norma/12877"
 arquivo: "https://sapl.al.am.leg.br/media/sapl/public/normajuridica/2023/12877/6606.pdf"
 baixado_em: 2026-10-13
 ---
-# Lei Ordinária nº 6.606, de 18 de dezembro de 2023
+# Lei Ordinária nº 6.606, de 12 de dezembro de 2023
 
 LEI Nº 6.606, DE 12 DE DEZEMBRO DE 2023.
 

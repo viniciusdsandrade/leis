@@ -1,9 +1,10 @@
 ---
-titulo: "Lei Ordinária nº 5.647, de 21 de outubro de 2021"
+titulo: "Lei Ordinária nº 5.647, de 20 de outubro de 2021"
 uf: "AM"
 tipo: "Lei Ordinária"
 numero: "5647"
-data: 2021-10-21
+data: 2021-10-20
+data_da_ficha: 2021-10-21
 ementa: "Dispõe sobre a obrigatoriedade da detecção do teste de COVID-19 em todas as amostras de sangue de doadores no âmbito do Estado do Amazonas."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "e-DOALEAM N. 1.777"
@@ -11,7 +12,7 @@ fonte: "https://sapl.al.am.leg.br/norma/11542"
 arquivo: "https://sapl.al.am.leg.br/media/sapl/public/normajuridica/2021/11542/5647.pdf"
 baixado_em: 2026-10-13
 ---
-# Lei Ordinária nº 5.647, de 21 de outubro de 2021
+# Lei Ordinária nº 5.647, de 20 de outubro de 2021
 
 PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
 

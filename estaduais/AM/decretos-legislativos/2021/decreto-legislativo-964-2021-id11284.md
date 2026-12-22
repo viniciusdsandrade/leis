@@ -1,9 +1,10 @@
 ---
-titulo: "Decreto Legislativo nº 964, de 06 de maio de 2021"
+titulo: "Decreto Legislativo nº 964, de 05 de maio de 2021"
 uf: "AM"
 tipo: "Decreto Legislativo"
 numero: "964"
-data: 2021-05-06
+data: 2021-05-05
+data_da_ficha: 2021-05-06
 ementa: "APROVA a indicação do nome para compor o Conselho Fiscal da Agência de Desenvolvimento Sustentável do Amazonas - ADS."
 publicacao: "e-DOALEAM N. 1.686"
 versao_texto: "original (arquivo anexado ao SAPL)"
@@ -11,7 +12,7 @@ fonte: "https://sapl.al.am.leg.br/norma/11284"
 arquivo: "https://sapl.al.am.leg.br/media/sapl/public/normajuridica/2021/11284/964.pdf"
 baixado_em: 2026-10-15
 ---
-# Decreto Legislativo nº 964, de 06 de maio de 2021
+# Decreto Legislativo nº 964, de 05 de maio de 2021
 
 PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
 

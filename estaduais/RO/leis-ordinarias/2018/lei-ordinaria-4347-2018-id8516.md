@@ -1,9 +1,10 @@
 ---
-titulo: "Lei ordinária nº 4.347, de 07 de agosto de 2018"
+titulo: "Lei ordinária nº 4.347, de 06 de agosto de 2018"
 uf: "RO"
 tipo: "Lei Ordinária"
 numero: "4347"
-data: 2018-08-07
+data: 2018-08-06
+data_da_ficha: 2018-08-07
 ementa: "AUTORIZA O PODER EXECUTIVO A ABRIR CRÉDITO SUPLEMENTAR POR SUPERÁVIT FINANCEIRO, ATÉ O MONTANTE DE R$ 1.544.000,00, EM FAVOR DA UNIDADE ORÇAMENTÁRIA: AGÊNCIA DE DEFESA SANITÁRIA AGROSILVOPASTORIL DO ESTADO DE RONDÔNIA."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "D.O.E Nº 143"
@@ -11,7 +12,7 @@ fonte: "https://sapl.al.ro.leg.br/norma/8516"
 arquivo: "https://sapl.al.ro.leg.br/media/sapl/public/normajuridica/2018/8516/8516_texto_integral.pdf"
 baixado_em: 2026-10-13
 ---
-# Lei ordinária nº 4.347, de 07 de agosto de 2018
+# Lei ordinária nº 4.347, de 06 de agosto de 2018
 
 CASA CIVIL - CASA CIVIL
 

@@ -1,9 +1,10 @@
 ---
-titulo: "Decreto Legislativo nº 868, de 04 de outubro de 2019"
+titulo: "Decreto Legislativo nº 868, de 03 de outubro de 2019"
 uf: "AM"
 tipo: "Decreto Legislativo"
 numero: "868"
-data: 2019-10-04
+data: 2019-10-03
+data_da_ficha: 2019-10-04
 ementa: "APROVA OS NOMES PARA COMPOR O CONSELHO PENITENCIÁRIO DO ESTADO DO AMAZONAS - COPEN."
 publicacao: "e-DOALEAM N. 1.391"
 versao_texto: "original (arquivo anexado ao SAPL)"
@@ -11,7 +12,7 @@ fonte: "https://sapl.al.am.leg.br/norma/10574"
 arquivo: "https://sapl.al.am.leg.br/media/sapl/public/normajuridica/2019/10574/decreto_868.pdf"
 baixado_em: 2026-10-15
 ---
-# Decreto Legislativo nº 868, de 04 de outubro de 2019
+# Decreto Legislativo nº 868, de 03 de outubro de 2019
 
 PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
 

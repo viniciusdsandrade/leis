@@ -1,9 +1,10 @@
 ---
-titulo: "Decreto Legislativo nº 1.156, de 26 de agosto de 2026"
+titulo: "Decreto Legislativo nº 1.156, de 25 de agosto de 2026"
 uf: "AM"
 tipo: "Decreto Legislativo"
 numero: "1156"
-data: 2026-08-26
+data: 2026-08-25
+data_da_ficha: 2026-08-26
 ementa: "APROVA a indicação do nome que especifica como membro titular para composição do Conselho Estadual e Regulação e Controle de Serviços Públicos-CERCON."
 publicacao: "e-DOALEAM nº 2495"
 versao_texto: "original (arquivo anexado ao SAPL)"
@@ -11,7 +12,7 @@ fonte: "https://sapl.al.am.leg.br/norma/15137"
 arquivo: "https://sapl.al.am.leg.br/media/sapl/public/normajuridica/2026/15137/1156.pdf"
 baixado_em: 2026-10-15
 ---
-# Decreto Legislativo nº 1.156, de 26 de agosto de 2026
+# Decreto Legislativo nº 1.156, de 25 de agosto de 2026
 
 PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
 

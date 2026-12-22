@@ -1,9 +1,10 @@
 ---
-titulo: "Lei Promulgada nº 380, de 05 de junho de 2017"
+titulo: "Lei Promulgada nº 380, de 31 de maio de 2017"
 uf: "AM"
 tipo: "Lei Promulgada"
 numero: "380"
-data: 2017-06-05
+data: 2017-05-31
+data_da_ficha: 2017-06-05
 ementa: "INSITUI O CADASTRO DE EMBARQUE DE CRIANÇAS E ADOLESCENTE - MENORES DE 16 (DEZESSEIS) ANOS, NOS AEROCLUBES, PORTOS, E RODOVIÁRIAS NO ÂMBITO DO ESTADO DO AMAZONAS E DÁ OUTRAS PROVIDÊNCIAS."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "e-DOALEAM n. 947"
@@ -11,7 +12,7 @@ fonte: "https://sapl.al.am.leg.br/norma/9813"
 arquivo: "https://sapl.al.am.leg.br/media/sapl/public/normajuridica/2017/9813/9813_texto_integral.pdf"
 baixado_em: 2026-10-13
 ---
-# Lei Promulgada nº 380, de 05 de junho de 2017
+# Lei Promulgada nº 380, de 31 de maio de 2017
 
 LEI PROMULGADA N. 380, DE 31 DE MAIO DE 2017.
 

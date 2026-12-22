@@ -1,9 +1,10 @@
 ---
-titulo: "Lei Ordinária nº 8.316, de 09 de junho de 2026"
+titulo: "Lei Ordinária nº 8.316, de 26 de maio de 2026"
 uf: "AM"
 tipo: "Lei Ordinária"
 numero: "8316"
-data: 2026-06-09
+data: 2026-05-26
+data_da_ficha: 2026-06-09
 ementa: "Dispõe sobre o reconhecimento do Hino do Estado do Amazonas como Patrimônio Cultural de Natureza Imaterial do Estado do Amazonas e dá outras providências."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "e-DOALEAM nº 2456"
@@ -11,7 +12,7 @@ fonte: "https://sapl.al.am.leg.br/norma/14956"
 arquivo: "https://sapl.al.am.leg.br/media/sapl/public/normajuridica/2026/14956/8316.pdf"
 baixado_em: 2026-10-13
 ---
-# Lei Ordinária nº 8.316, de 09 de junho de 2026
+# Lei Ordinária nº 8.316, de 26 de maio de 2026
 
 PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
 

@@ -1,9 +1,10 @@
 ---
-titulo: "Decreto Legislativo nº 318, de 08 de abril de 2010"
+titulo: "Decreto Legislativo nº 318, de 07 de abril de 2010"
 uf: "RO"
 tipo: "Decreto Legislativo"
 numero: "318"
-data: 2010-04-08
+data: 2010-04-07
+data_da_ficha: 2010-04-08
 ementa: "CONCEDE TÍTULO DE HONRA AO MÉRITO À ENTIDADE GLOMARON, GRANDE LOJA MAÇÔNICA DO ESTADO DE RONDÔNIA."
 publicacao: "DOA. 027"
 versao_texto: "original (arquivo anexado ao SAPL)"
@@ -11,7 +12,7 @@ fonte: "https://sapl.al.ro.leg.br/norma/4985"
 arquivo: "https://sapl.al.ro.leg.br/media/sapl/public/normajuridica/2010/4985/4985_texto_integral.pdf"
 baixado_em: 2026-10-15
 ---
-# Decreto Legislativo nº 318, de 08 de abril de 2010
+# Decreto Legislativo nº 318, de 07 de abril de 2010
 
 ESTADO DE RONDÔNIA ASSEMBLÉIA LEGISLATIVA
 

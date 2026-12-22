@@ -1,9 +1,10 @@
 ---
-titulo: "Lei Ordinária nº 7.272, de 26 de dezembro de 2024"
+titulo: "Lei Ordinária nº 7.272, de 23 de dezembro de 2024"
 uf: "AM"
 tipo: "Lei Ordinária"
 numero: "7272"
-data: 2024-12-26
+data: 2024-12-23
+data_da_ficha: 2024-12-26
 ementa: "ESTABELECE alterações na tabela de vencimentos dos Servidores Administrativos do Ministério Público do Estado do Amazonas, e dá outras providências."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "D.O.E. nº 35.373"
@@ -11,7 +12,7 @@ fonte: "https://sapl.al.am.leg.br/norma/13688"
 arquivo: "https://sapl.al.am.leg.br/media/sapl/public/normajuridica/2024/13688/7272.pdf"
 baixado_em: 2026-10-13
 ---
-# Lei Ordinária nº 7.272, de 26 de dezembro de 2024
+# Lei Ordinária nº 7.272, de 23 de dezembro de 2024
 
 ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
 

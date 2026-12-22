@@ -1,9 +1,10 @@
 ---
-titulo: "Decreto Legislativo nº 1.150, de 21 de maio de 2026"
+titulo: "Decreto Legislativo nº 1.150, de 20 de maio de 2026"
 uf: "AM"
 tipo: "Decreto Legislativo"
 numero: "1150"
-data: 2026-05-21
+data: 2026-05-20
+data_da_ficha: 2026-05-21
 ementa: "APROVA a indicação dos nomes que especifica para composição do Conselho Estadual de Regulação e Controle dos Serviços Públicos Concedidos do Estado do Amazonas – CERCON."
 publicacao: "e-DOALEAM nº 2446"
 versao_texto: "original (arquivo anexado ao SAPL)"
@@ -11,7 +12,7 @@ fonte: "https://sapl.al.am.leg.br/norma/14883"
 arquivo: "https://sapl.al.am.leg.br/media/sapl/public/normajuridica/2026/14883/1150.pdf"
 baixado_em: 2026-10-15
 ---
-# Decreto Legislativo nº 1.150, de 21 de maio de 2026
+# Decreto Legislativo nº 1.150, de 20 de maio de 2026
 
 PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
 

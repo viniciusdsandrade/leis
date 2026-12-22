@@ -1,9 +1,10 @@
 ---
-titulo: "Lei ordinária nº 5.257, de 12 de janeiro de 2022"
+titulo: "Lei ordinária nº 5.257, de 11 de janeiro de 2022"
 uf: "RO"
 tipo: "Lei Ordinária"
 numero: "5257"
-data: 2022-01-12
+data: 2022-01-11
+data_da_ficha: 2022-01-12
 ementa: "Dispõe sobre a obrigatoriedade disponibilização de álcool em gel 70% em frente aos elevadores para higienização das mãos dos usuários nas edificações residenciais e empresariais no âmbito do Estado de Rondônia."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "D.O.E. nº 7.1 - SUPLEMENTO"
@@ -11,7 +12,7 @@ fonte: "https://sapl.al.ro.leg.br/norma/10353"
 arquivo: "https://sapl.al.ro.leg.br/media/sapl/public/normajuridica/2022/10353/l5257.pdf"
 baixado_em: 2026-10-13
 ---
-# Lei ordinária nº 5.257, de 12 de janeiro de 2022
+# Lei ordinária nº 5.257, de 11 de janeiro de 2022
 
 Diário Oficial do Estado de Rondônia nº 7 Disponibilização: 13/01/2022 Publicação: 12/01/2022
 

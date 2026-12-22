@@ -1,9 +1,10 @@
 ---
-titulo: "Decreto Legislativo nº 1.162, de 18 de setembro de 2026"
+titulo: "Decreto Legislativo nº 1.162, de 16 de setembro de 2026"
 uf: "AM"
 tipo: "Decreto Legislativo"
 numero: "1162"
-data: 2026-09-18
+data: 2026-09-16
+data_da_ficha: 2026-09-18
 ementa: "APROVA a indicação dos nomes que especifica para a composição do Conselho Fiscal da Fundação de Amparo à Pesquisa do Estado do Amazonas – FAPEAM."
 publicacao: "e-DOALEAM nº 2508"
 versao_texto: "original (arquivo anexado ao SAPL)"
@@ -11,7 +12,7 @@ fonte: "https://sapl.al.am.leg.br/norma/15164"
 arquivo: "https://sapl.al.am.leg.br/media/sapl/public/normajuridica/2026/15164/1162.pdf"
 baixado_em: 2026-10-15
 ---
-# Decreto Legislativo nº 1.162, de 18 de setembro de 2026
+# Decreto Legislativo nº 1.162, de 16 de setembro de 2026
 
 ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
 

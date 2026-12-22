@@ -1,9 +1,10 @@
 ---
-titulo: "Decreto Legislativo nº 1.107, de 14 de fevereiro de 2025"
+titulo: "Decreto Legislativo nº 1.107, de 13 de fevereiro de 2025"
 uf: "AM"
 tipo: "Decreto Legislativo"
 numero: "1107"
-data: 2025-02-14
+data: 2025-02-13
+data_da_ficha: 2025-02-14
 ementa: "APROVA a indicação dos nomes que especifica para composição do Conselho de Recursos Fiscais da Secretaria de Estado da Fazenda."
 publicacao: "e-DOALEAM nº 2277"
 versao_texto: "original (arquivo anexado ao SAPL)"
@@ -11,7 +12,7 @@ fonte: "https://sapl.al.am.leg.br/norma/13846"
 arquivo: "https://sapl.al.am.leg.br/media/sapl/public/normajuridica/2025/13846/1107.pdf"
 baixado_em: 2026-10-15
 ---
-# Decreto Legislativo nº 1.107, de 14 de fevereiro de 2025
+# Decreto Legislativo nº 1.107, de 13 de fevereiro de 2025
 
 PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
 

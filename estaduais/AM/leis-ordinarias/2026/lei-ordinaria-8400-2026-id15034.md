@@ -1,9 +1,10 @@
 ---
-titulo: "Lei Ordinária nº 8.400, de 24 de junho de 2026"
+titulo: "Lei Ordinária nº 8.400, de 23 de junho de 2026"
 uf: "AM"
 tipo: "Lei Ordinária"
 numero: "8400"
-data: 2026-06-24
+data: 2026-06-23
+data_da_ficha: 2026-06-24
 ementa: "Declara como Patrimônio Cultural de Natureza Imaterial a Festa da Santíssima Trindade."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "e-DOALEAM nº 22464"
@@ -11,7 +12,7 @@ fonte: "https://sapl.al.am.leg.br/norma/15034"
 arquivo: "https://sapl.al.am.leg.br/media/sapl/public/normajuridica/2026/15034/8400.pdf"
 baixado_em: 2026-10-13
 ---
-# Lei Ordinária nº 8.400, de 24 de junho de 2026
+# Lei Ordinária nº 8.400, de 23 de junho de 2026
 
 PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
 

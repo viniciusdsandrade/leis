@@ -1,9 +1,10 @@
 ---
-titulo: "Lei ordinária nº 4.364, de 24 de agosto de 2018"
+titulo: "Lei ordinária nº 4.364, de 23 de agosto de 2018"
 uf: "RO"
 tipo: "Lei Ordinária"
 numero: "4364"
-data: 2018-08-24
+data: 2018-08-23
+data_da_ficha: 2018-08-24
 ementa: "AUTORIZA O PODER EXECUTIVO A ABRIR CRÉDITO ADICIONAL SUPLEMENTAR POR ANULAÇÃO, ATÉ O MONTANTE DE R$ 52.567.181,68, EM FAVOR DAS UNIDADES ORÇAMENTÁRIAS: SUGESP, IPEM , SESDEC, PM, SEDUC, FES E SEJUS."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "D.O.E Nº 156"
@@ -11,7 +12,7 @@ fonte: "https://sapl.al.ro.leg.br/norma/8540"
 arquivo: "https://sapl.al.ro.leg.br/media/sapl/public/normajuridica/2018/8540/8540_texto_integral.pdf"
 baixado_em: 2026-10-13
 ---
-# Lei ordinária nº 4.364, de 24 de agosto de 2018
+# Lei ordinária nº 4.364, de 23 de agosto de 2018
 
 LEI N. 4.364, DE 23 DE AGOSTO DE 2018.
 

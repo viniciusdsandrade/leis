@@ -1,9 +1,10 @@
 ---
-titulo: "Lei Ordinária nº 7.441, de 28 de abril de 2025"
+titulo: "Lei Ordinária nº 7.441, de 23 de abril de 2025"
 uf: "AM"
 tipo: "Lei Ordinária"
 numero: "7441"
-data: 2025-04-28
+data: 2025-04-23
+data_da_ficha: 2025-04-28
 ementa: "Dispõe sobre a prestação de serviços do profissional de Educação Física nos hospitais públicos, do Estado do Amazonas."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "e-DOALEAM nº 2302"
@@ -11,7 +12,7 @@ fonte: "https://sapl.al.am.leg.br/norma/13913"
 arquivo: "https://sapl.al.am.leg.br/media/sapl/public/normajuridica/2025/13913/7441.pdf"
 baixado_em: 2026-10-13
 ---
-# Lei Ordinária nº 7.441, de 28 de abril de 2025
+# Lei Ordinária nº 7.441, de 23 de abril de 2025
 
 LEI Nº 7.441, DE 23 DE ABRIL DE 2025.
 

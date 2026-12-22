@@ -1,9 +1,10 @@
 ---
-titulo: "Lei ordinária nº 5.248, de 12 de janeiro de 2022"
+titulo: "Lei ordinária nº 5.248, de 11 de janeiro de 2022"
 uf: "RO"
 tipo: "Lei Ordinária"
 numero: "5248"
-data: 2022-01-12
+data: 2022-01-11
+data_da_ficha: 2022-01-12
 ementa: "Dispõe sobre prestação de assistência religiosa nas entidades hospitalares públicas no Estado de Rondônia."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "D.O.E. nº 7.1 - SUPLEMENTO"
@@ -11,7 +12,7 @@ fonte: "https://sapl.al.ro.leg.br/norma/10344"
 arquivo: "https://sapl.al.ro.leg.br/media/sapl/public/normajuridica/2022/10344/l5248.pdf"
 baixado_em: 2026-10-13
 ---
-# Lei ordinária nº 5.248, de 12 de janeiro de 2022
+# Lei ordinária nº 5.248, de 11 de janeiro de 2022
 
 13/01/2022 08:37 SEI/ABC - 0023318841 - Lei
 

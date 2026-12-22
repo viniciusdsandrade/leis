@@ -1,9 +1,10 @@
 ---
-titulo: "Lei Complementar nº 171, de 28 de maio de 1997"
+titulo: "Lei Complementar nº 171, de 23 de maio de 1997"
 uf: "RO"
 tipo: "Lei Complementar"
 numero: "171"
-data: 1997-05-28
+data: 1997-05-23
+data_da_ficha: 1997-05-28
 ementa: "ALTERA E ACRESCENTA DISPOSITIVOS À LEI COMPLEMENTAR Nº 52, DE 20 DE DEZEMBRO DE 1991, ALTERADA PELA LEI COMPLEMENTAR Nº 152, DE 24 DE JUNHO DE 1996."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "D.O nº 3764, de 28/05/97D.O n°"
@@ -11,7 +12,7 @@ fonte: "https://sapl.al.ro.leg.br/norma/304"
 arquivo: "https://sapl.al.ro.leg.br/media/sapl/public/normajuridica/1997/304/304_texto_integral.pdf"
 baixado_em: 2026-10-13
 ---
-# Lei Complementar nº 171, de 28 de maio de 1997
+# Lei Complementar nº 171, de 23 de maio de 1997
 
 LEI COMPLEMENTAR N° 171, DE 23 DE MAIO DE 1997.
 

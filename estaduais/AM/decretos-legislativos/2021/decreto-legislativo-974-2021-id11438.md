@@ -1,9 +1,10 @@
 ---
-titulo: "Decreto Legislativo nº 974, de 16 de agosto de 2021"
+titulo: "Decreto Legislativo nº 974, de 11 de agosto de 2021"
 uf: "AM"
 tipo: "Decreto Legislativo"
 numero: "974"
-data: 2021-08-16
+data: 2021-08-11
+data_da_ficha: 2021-08-16
 ementa: "APROVA a indicação do nome para compor o Conselho de Administração da AGÊNCIA DE DESENVOLVIMENTO SUSTENTÁVEL DO AMAZONAS – ADS."
 publicacao: "e-DOALEAM N. 1.739"
 versao_texto: "original (arquivo anexado ao SAPL)"
@@ -11,7 +12,7 @@ fonte: "https://sapl.al.am.leg.br/norma/11438"
 arquivo: "https://sapl.al.am.leg.br/media/sapl/public/normajuridica/2021/11438/974.pdf"
 baixado_em: 2026-10-15
 ---
-# Decreto Legislativo nº 974, de 16 de agosto de 2021
+# Decreto Legislativo nº 974, de 11 de agosto de 2021
 
 PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
 

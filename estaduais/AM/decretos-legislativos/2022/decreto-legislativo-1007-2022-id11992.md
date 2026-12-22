@@ -1,9 +1,10 @@
 ---
-titulo: "Decreto Legislativo nº 1.007, de 24 de junho de 2022"
+titulo: "Decreto Legislativo nº 1.007, de 22 de junho de 2022"
 uf: "AM"
 tipo: "Decreto Legislativo"
 numero: "1007"
-data: 2022-06-24
+data: 2022-06-22
+data_da_ficha: 2022-06-24
 ementa: "SUSTA os efeitos do Decreto nº 39.442, de 15 de agosto de 2018, que autoriza a cessão de uso do Distrito Industrial de Microempresas e Empresas de Pequeno Porte do Amazonas – DIMPE “Ozias Monteiro Rodrigues”, à Universidade do Estado do Amazonas, com a interveniência da Fundação Universitas de Estudo Amazônicos/F-UEA."
 publicacao: "e-DOALEAM n. 1899"
 versao_texto: "original (arquivo anexado ao SAPL)"
@@ -11,7 +12,7 @@ fonte: "https://sapl.al.am.leg.br/norma/11992"
 arquivo: "https://sapl.al.am.leg.br/media/sapl/public/normajuridica/2022/11992/1007.pdf"
 baixado_em: 2026-10-15
 ---
-# Decreto Legislativo nº 1.007, de 24 de junho de 2022
+# Decreto Legislativo nº 1.007, de 22 de junho de 2022
 
 PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
 

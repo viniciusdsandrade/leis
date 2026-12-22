@@ -1,9 +1,10 @@
 ---
-titulo: "Decreto Legislativo nº 1.134, de 07 de novembro de 2025"
+titulo: "Decreto Legislativo nº 1.134, de 05 de novembro de 2025"
 uf: "AM"
 tipo: "Decreto Legislativo"
 numero: "1134"
-data: 2025-11-07
+data: 2025-11-05
+data_da_ficha: 2025-11-07
 ementa: "APROVA a indicação dos nomes que especifica para composição do Conselho Fiscal da Fundação Fundo Previdenciário do Estado do Amazonas – AMAZONPREV."
 publicacao: "e-DOALEAM nº 2375"
 versao_texto: "original (arquivo anexado ao SAPL)"
@@ -11,7 +12,7 @@ fonte: "https://sapl.al.am.leg.br/norma/14412"
 arquivo: "https://sapl.al.am.leg.br/media/sapl/public/normajuridica/2025/14412/1134.pdf"
 baixado_em: 2026-10-15
 ---
-# Decreto Legislativo nº 1.134, de 07 de novembro de 2025
+# Decreto Legislativo nº 1.134, de 05 de novembro de 2025
 
 DECRETO LEGISLATIVO Nº 1.134, DE 5 DE NOVEMBRO DE 2025.
 

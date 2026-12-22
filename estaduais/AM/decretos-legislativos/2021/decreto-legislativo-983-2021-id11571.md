@@ -1,9 +1,10 @@
 ---
-titulo: "Decreto Legislativo nº 983, de 04 de novembro de 2021"
+titulo: "Decreto Legislativo nº 983, de 27 de outubro de 2021"
 uf: "AM"
 tipo: "Decreto Legislativo"
 numero: "983"
-data: 2021-11-04
+data: 2021-10-27
+data_da_ficha: 2021-11-04
 ementa: "APROVA os nomes indicados para composição do Conselho de Alimentação Escolar – CAE/AM."
 publicacao: "e-DOALEAM N. 1.783"
 versao_texto: "original (arquivo anexado ao SAPL)"
@@ -11,7 +12,7 @@ fonte: "https://sapl.al.am.leg.br/norma/11571"
 arquivo: "https://sapl.al.am.leg.br/media/sapl/public/normajuridica/2021/11571/983.pdf"
 baixado_em: 2026-10-15
 ---
-# Decreto Legislativo nº 983, de 04 de novembro de 2021
+# Decreto Legislativo nº 983, de 27 de outubro de 2021
 
 PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
 

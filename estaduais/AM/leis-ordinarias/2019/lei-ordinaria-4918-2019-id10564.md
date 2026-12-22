@@ -1,9 +1,10 @@
 ---
-titulo: "Lei Ordinária nº 4.918, de 16 de setembro de 2019"
+titulo: "Lei Ordinária nº 4.918, de 12 de setembro de 2019"
 uf: "AM"
 tipo: "Lei Ordinária"
 numero: "4918"
-data: 2019-09-16
+data: 2019-09-12
+data_da_ficha: 2019-09-16
 ementa: "DISPÕE SOBRE A DISPONIBILIZAÇÃO DE ALIMENTO E ÁGUA AOS ANIMAIS DE RUA PELOS CIDADÃOS EM ESPAÇOS PÚBLICOS NO ESTADO DO AMAZONAS."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "e-DOALEAM nº 1382"
@@ -11,7 +12,7 @@ fonte: "https://sapl.al.am.leg.br/norma/10564"
 arquivo: "https://sapl.al.am.leg.br/media/sapl/public/normajuridica/2019/10564/lei_n._4918.pdf"
 baixado_em: 2026-10-13
 ---
-# Lei Ordinária nº 4.918, de 16 de setembro de 2019
+# Lei Ordinária nº 4.918, de 12 de setembro de 2019
 
 PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
 

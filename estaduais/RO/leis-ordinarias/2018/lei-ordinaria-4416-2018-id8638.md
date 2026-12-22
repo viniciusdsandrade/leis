@@ -1,9 +1,10 @@
 ---
-titulo: "Lei ordinária nº 4.416, de 20 de novembro de 2018"
+titulo: "Lei ordinária nº 4.416, de 19 de novembro de 2018"
 uf: "RO"
 tipo: "Lei Ordinária"
 numero: "4416"
-data: 2018-11-20
+data: 2018-11-19
+data_da_ficha: 2018-11-20
 ementa: "ALTERA A LEI Nº 4.071, DE 22 DE MAIO DE 2017, QUE \"AUTORIZA A COMPENSAÇÃO DE CRÉDITOS DEVIDOS AO PODER EXECUTIVO - FONTE 0100, COM CRÉDITOS TRIBUTÁRIOS DO INSTITUTO DE PREVIDÊNCIA DOS SERVIDORES DO ESTADO DE RONDÔNIA - IPERON, EM RAZÃO DO PAGAMENTO DE REMUNERAÇÃO DE SERVIDORES APOSENTADOS QUE PERMANECEM INTEGRADOS À FOLHA DE PAGAMENTO DA ADMINISTRAÇÃO DIRETA."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "D.O.E Nº 211"
@@ -11,7 +12,7 @@ fonte: "https://sapl.al.ro.leg.br/norma/8638"
 arquivo: "https://sapl.al.ro.leg.br/media/sapl/public/normajuridica/2018/8638/l4416.pdf"
 baixado_em: 2026-10-13
 ---
-# Lei ordinária nº 4.416, de 20 de novembro de 2018
+# Lei ordinária nº 4.416, de 19 de novembro de 2018
 
 CASA CIVIL - CASA CIVIL
 

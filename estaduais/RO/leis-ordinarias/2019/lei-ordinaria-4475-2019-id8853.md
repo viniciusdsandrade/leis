@@ -1,9 +1,10 @@
 ---
-titulo: "Lei ordinária nº 4.475, de 30 de abril de 2019"
+titulo: "Lei ordinária nº 4.475, de 29 de abril de 2019"
 uf: "RO"
 tipo: "Lei Ordinária"
 numero: "4475"
-data: 2019-04-30
+data: 2019-04-29
+data_da_ficha: 2019-04-30
 ementa: "Autoriza o Poder Executivo a transferir, ao Município de Jaru, mediante doação, o imóvel pertencente ao Estado de Rondônia, e revoga a Lei nº 4.043, de 20 de abril de 2017."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "D.O.E Nº 078"
@@ -11,7 +12,7 @@ fonte: "https://sapl.al.ro.leg.br/norma/8853"
 arquivo: "https://sapl.al.ro.leg.br/media/sapl/public/normajuridica/2019/8853/l4475.pdf"
 baixado_em: 2026-10-13
 ---
-# Lei ordinária nº 4.475, de 30 de abril de 2019
+# Lei ordinária nº 4.475, de 29 de abril de 2019
 
 Casa Civil - CASA CIVIL
 

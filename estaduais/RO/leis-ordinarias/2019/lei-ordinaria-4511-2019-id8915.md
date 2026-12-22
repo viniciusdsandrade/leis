@@ -1,9 +1,10 @@
 ---
-titulo: "Lei ordinária nº 4.511, de 05 de junho de 2019"
+titulo: "Lei ordinária nº 4.511, de 04 de junho de 2019"
 uf: "RO"
 tipo: "Lei Ordinária"
 numero: "4511"
-data: 2019-06-05
+data: 2019-06-04
+data_da_ficha: 2019-06-05
 ementa: "Autoriza o Poder Executivo a abrir crédito suplementar por superávit financeiro, até o valor de R$ 12.202.927,46, em favor da Unidade Orçamentária: Defensoria Pública do Estado de Rondônia - DPE."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "D.O.E nº 102"
@@ -11,7 +12,7 @@ fonte: "https://sapl.al.ro.leg.br/norma/8915"
 arquivo: "https://sapl.al.ro.leg.br/media/sapl/public/normajuridica/2019/8915/l4511.pdf"
 baixado_em: 2026-10-13
 ---
-# Lei ordinária nº 4.511, de 05 de junho de 2019
+# Lei ordinária nº 4.511, de 04 de junho de 2019
 
 GOVERNADORIA - CASA CIVIL
 

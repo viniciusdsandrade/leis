@@ -1,9 +1,10 @@
 ---
-titulo: "Lei Complementar nº 203, de 03 de abril de 1998"
+titulo: "Lei Complementar nº 203, de 02 de abril de 1998"
 uf: "RO"
 tipo: "Lei Complementar"
 numero: "203"
-data: 1998-04-03
+data: 1998-04-02
+data_da_ficha: 1998-04-03
 ementa: "DÁ NOVA REDAÇÃO AO § 2º DO ART. 1º DA LEI COMPLEMENTAR Nº 152, DE 24 DE JUNHO DE 1996, ALTERADA PELA LEI COMPLEMENTAR Nº 171, DE 23 DE MAIO DE 1997. PROMULGADO PELA ALE"
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "D. O. nº  3974 de  03/04/98D.O"
@@ -11,7 +12,7 @@ fonte: "https://sapl.al.ro.leg.br/norma/336"
 arquivo: "https://sapl.al.ro.leg.br/media/sapl/public/normajuridica/1998/336/336_texto_integral.pdf"
 baixado_em: 2026-10-13
 ---
-# Lei Complementar nº 203, de 03 de abril de 1998
+# Lei Complementar nº 203, de 02 de abril de 1998
 
 MM ESTADO DE RONDÔNIA ASSEMBLÉIA LEGISLATIVA
 

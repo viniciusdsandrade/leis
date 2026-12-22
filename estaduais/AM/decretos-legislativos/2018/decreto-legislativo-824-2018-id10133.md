@@ -1,9 +1,10 @@
 ---
-titulo: "Decreto Legislativo nº 824, de 05 de julho de 2018"
+titulo: "Decreto Legislativo nº 824, de 27 de junho de 2018"
 uf: "AM"
 tipo: "Decreto Legislativo"
 numero: "824"
-data: 2018-07-05
+data: 2018-06-27
+data_da_ficha: 2018-07-05
 ementa: "APROVA OS NOMES INDICADOS PARA COMPOR O 1º, 3º, 4º, 5º E 6º CONSELHOS PERMANENTES DE DISCIPLINA DA PMAM."
 publicacao: "e-DOALEAM N. 1.147"
 versao_texto: "original (arquivo anexado ao SAPL)"
@@ -11,7 +12,7 @@ fonte: "https://sapl.al.am.leg.br/norma/10133"
 arquivo: "https://sapl.al.am.leg.br/media/sapl/public/normajuridica/2018/10133/10133_texto_integral.pdf"
 baixado_em: 2026-10-15
 ---
-# Decreto Legislativo nº 824, de 05 de julho de 2018
+# Decreto Legislativo nº 824, de 27 de junho de 2018
 
 DECRETO LEGISLATIVO N. 824, DE 27 DE JUNHO DE 2018.
 

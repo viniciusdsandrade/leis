@@ -1,9 +1,10 @@
 ---
-titulo: "Lei ordinária nº 4.183, de 21 de novembro de 2017"
+titulo: "Lei ordinária nº 4.183, de 16 de novembro de 2017"
 uf: "RO"
 tipo: "Lei Ordinária"
 numero: "4183"
-data: 2017-11-21
+data: 2017-11-16
+data_da_ficha: 2017-11-21
 ementa: "ALTERA DISPOSITIVO DA LEI N° 3.500, DE 19 DE JANEIRO DE 2015, QUE \"FIXA O SUBSIDIO DO GOVERNADOR, DO VICE-GOVERNADOR E DE SECRETÁRIO DE ESTADO NOS TERMOS DO § 2° DO ARTIGO 28 DA CONSTITUIÇÃO FEDERAL."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "D.O.E. nº 217"
@@ -11,7 +12,7 @@ fonte: "https://sapl.al.ro.leg.br/norma/8169"
 arquivo: "https://sapl.al.ro.leg.br/media/sapl/public/normajuridica/2017/8169/8169_texto_integral.pdf"
 baixado_em: 2026-10-13
 ---
-# Lei ordinária nº 4.183, de 21 de novembro de 2017
+# Lei ordinária nº 4.183, de 16 de novembro de 2017
 
 Autor~~r!2!!::L~~~a.-1 D. Ó. nO a2j~ de2.l/J,iJ.ºª=!
 

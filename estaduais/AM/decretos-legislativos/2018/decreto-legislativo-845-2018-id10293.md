@@ -1,9 +1,10 @@
 ---
-titulo: "Decreto Legislativo nº 845, de 27 de dezembro de 2018"
+titulo: "Decreto Legislativo nº 845, de 21 de dezembro de 2018"
 uf: "AM"
 tipo: "Decreto Legislativo"
 numero: "845"
-data: 2018-12-27
+data: 2018-12-21
+data_da_ficha: 2018-12-27
 ementa: "APROVA OS NOMES INDICADOS PARA A COMPOSIÇÃO DO CONSELHO FISCAL DA FUNDAÇÃO FUNDO PREVIDENCIÁRIO DO ESTADO DO AMAZONAS – AMAZONPREV."
 publicacao: "e-DOALEAM, N. 1.239"
 versao_texto: "original (arquivo anexado ao SAPL)"
@@ -11,7 +12,7 @@ fonte: "https://sapl.al.am.leg.br/norma/10293"
 arquivo: "https://sapl.al.am.leg.br/media/sapl/public/normajuridica/2018/10293/decreto_845.pdf"
 baixado_em: 2026-10-15
 ---
-# Decreto Legislativo nº 845, de 27 de dezembro de 2018
+# Decreto Legislativo nº 845, de 21 de dezembro de 2018
 
 Poder Legislativo Assembleia Legislativa do Estado do Amazonas
 

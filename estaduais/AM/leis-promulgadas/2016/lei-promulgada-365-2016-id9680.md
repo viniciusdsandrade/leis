@@ -1,9 +1,10 @@
 ---
-titulo: "Lei Promulgada nº 365, de 28 de dezembro de 2016"
+titulo: "Lei Promulgada nº 365, de 22 de dezembro de 2016"
 uf: "AM"
 tipo: "Lei Promulgada"
 numero: "365"
-data: 2016-12-28
+data: 2016-12-22
+data_da_ficha: 2016-12-28
 ementa: "DISPÕE sobre a criação do “Programa Estadual de Combate e Prevenção ao Câncer de Pele” junto aos pescadores profissionais do Estado do Amazonas."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "e-DOALEAM n. 869"
@@ -11,7 +12,7 @@ fonte: "https://sapl.al.am.leg.br/norma/9680"
 arquivo: "https://sapl.al.am.leg.br/media/sapl/public/normajuridica/2016/9680/9680_texto_integral.pdf"
 baixado_em: 2026-10-13
 ---
-# Lei Promulgada nº 365, de 28 de dezembro de 2016
+# Lei Promulgada nº 365, de 22 de dezembro de 2016
 
 Poder Legislativo Assembleia Legislativa do Estado do Amazonas
 

@@ -1,9 +1,10 @@
 ---
-titulo: "Decreto Legislativo nº 997, de 07 de abril de 2022"
+titulo: "Decreto Legislativo nº 997, de 06 de abril de 2022"
 uf: "AM"
 tipo: "Decreto Legislativo"
 numero: "997"
-data: 2022-04-07
+data: 2022-04-06
+data_da_ficha: 2022-04-07
 ementa: "APROVA os nomes indicados para composição dos 3º, 4º, e 6º Conselhos Permanentes de Disciplina da Polícia Militar do Estado do Amazonas, da Corregedoria Geral do Sistema de Segurança Pública do Estado do Amazonas."
 publicacao: "e-DOALEAM N. 1.861"
 versao_texto: "original (arquivo anexado ao SAPL)"
@@ -11,7 +12,7 @@ fonte: "https://sapl.al.am.leg.br/norma/11834"
 arquivo: "https://sapl.al.am.leg.br/media/sapl/public/normajuridica/2022/11834/997.pdf"
 baixado_em: 2026-10-15
 ---
-# Decreto Legislativo nº 997, de 07 de abril de 2022
+# Decreto Legislativo nº 997, de 06 de abril de 2022
 
 DECRETO LEGISLATIVO N. 997, DE 6 DE ABRIL DE 2022.
 

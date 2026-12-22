@@ -1,9 +1,10 @@
 ---
-titulo: "Decreto Legislativo nº 270, de 10 de dezembro de 2008"
+titulo: "Decreto Legislativo nº 270, de 09 de dezembro de 2008"
 uf: "RO"
 tipo: "Decreto Legislativo"
 numero: "270"
-data: 2008-12-10
+data: 2008-12-09
+data_da_ficha: 2008-12-10
 ementa: "CONCEDE A MEDALHA DO MÉRITO LEGISLATIVO AO CEL PM DELNER FREIRE."
 publicacao: "D/ALE"
 versao_texto: "original (arquivo anexado ao SAPL)"
@@ -11,7 +12,7 @@ fonte: "https://sapl.al.ro.leg.br/norma/4312"
 arquivo: "https://sapl.al.ro.leg.br/media/sapl/public/normajuridica/2008/4312/4312_texto_integral.pdf"
 baixado_em: 2026-10-15
 ---
-# Decreto Legislativo nº 270, de 10 de dezembro de 2008
+# Decreto Legislativo nº 270, de 09 de dezembro de 2008
 
 AutorM~~~~~~-L.01'1~~::- · D.l(;bn° OO[f) de /VO I~~
 

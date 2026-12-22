@@ -1,9 +1,10 @@
 ---
-titulo: "Decreto Legislativo nº 872, de 11 de outubro de 2019"
+titulo: "Decreto Legislativo nº 872, de 10 de outubro de 2019"
 uf: "AM"
 tipo: "Decreto Legislativo"
 numero: "872"
-data: 2019-10-11
+data: 2019-10-10
+data_da_ficha: 2019-10-11
 ementa: "ALTERA O DECRETO LEGISLATIVO N. 801, DE 22 DE MARÇO DE 2017 QUE “APROVA OS NOMES INDICADOS PARA COMPOR O CONSELHO ESTADUAL DOS DIREITOS DA MULHER - CEDIM/AM”, NA FORMA QUE ESPECIFICA."
 publicacao: "e-DOALEAM N. 1.394"
 versao_texto: "original (arquivo anexado ao SAPL)"
@@ -11,7 +12,7 @@ fonte: "https://sapl.al.am.leg.br/norma/10592"
 arquivo: "https://sapl.al.am.leg.br/media/sapl/public/normajuridica/2019/10592/decreto_872.pdf"
 baixado_em: 2026-10-15
 ---
-# Decreto Legislativo nº 872, de 11 de outubro de 2019
+# Decreto Legislativo nº 872, de 10 de outubro de 2019
 
 PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
 

@@ -1,9 +1,10 @@
 ---
-titulo: "Lei Ordinária nº 8.291, de 21 de maio de 2026"
+titulo: "Lei Ordinária nº 8.291, de 20 de maio de 2026"
 uf: "AM"
 tipo: "Lei Ordinária"
 numero: "8291"
-data: 2026-05-21
+data: 2026-05-20
+data_da_ficha: 2026-05-21
 ementa: "Institui o Plano Estadual de intercâmbio entre o Estado do Amazonas e Israel."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "e-DOALEAM nº 2446"
@@ -11,7 +12,7 @@ fonte: "https://sapl.al.am.leg.br/norma/14880"
 arquivo: "https://sapl.al.am.leg.br/media/sapl/public/normajuridica/2026/14880/8291.pdf"
 baixado_em: 2026-10-13
 ---
-# Lei Ordinária nº 8.291, de 21 de maio de 2026
+# Lei Ordinária nº 8.291, de 20 de maio de 2026
 
 LEI Nº 8.291, DE 20 DE MAIO DE 2026.
 

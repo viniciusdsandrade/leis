@@ -1,9 +1,10 @@
 ---
-titulo: "Lei Ordinária nº 5.435, de 15 de abril de 2021"
+titulo: "Lei Ordinária nº 5.435, de 14 de abril de 2021"
 uf: "AM"
 tipo: "Lei Ordinária"
 numero: "5435"
-data: 2021-04-15
+data: 2021-04-14
+data_da_ficha: 2021-04-15
 ementa: "ESTABELECE MEDIDAS E PROCEDIMENTOS PARA OS CASOS DE VIOLÊNCIA CONTRA PROFISSIONAIS DA EDUCAÇÃO OCORRIDOS NO ÂMBITO DAS ESCOLAS PÚBLICAS ESTADUAIS."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "e-DOALEAM N. 1.672"
@@ -11,7 +12,7 @@ fonte: "https://sapl.al.am.leg.br/norma/11273"
 arquivo: "https://sapl.al.am.leg.br/media/sapl/public/normajuridica/2021/11273/5435.pdf"
 baixado_em: 2026-10-13
 ---
-# Lei Ordinária nº 5.435, de 15 de abril de 2021
+# Lei Ordinária nº 5.435, de 14 de abril de 2021
 
 LEI N. 5.435, DE 14 DE ABRIL DE 2021.
 

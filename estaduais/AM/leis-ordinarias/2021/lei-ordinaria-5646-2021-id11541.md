@@ -1,9 +1,10 @@
 ---
-titulo: "Lei Ordinária nº 5.646, de 21 de outubro de 2021"
+titulo: "Lei Ordinária nº 5.646, de 20 de outubro de 2021"
 uf: "AM"
 tipo: "Lei Ordinária"
 numero: "5646"
-data: 2021-10-21
+data: 2021-10-20
+data_da_ficha: 2021-10-21
 ementa: "Estabelece penalidades administrativas aos agentes públicos que cometerem atos de corrupção e improbidade envolvendo recursos e bens destinados ao enfrentamento de pandemias e/ou calamidade pública."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "e-DOALEAM N. 1.777"
@@ -11,7 +12,7 @@ fonte: "https://sapl.al.am.leg.br/norma/11541"
 arquivo: "https://sapl.al.am.leg.br/media/sapl/public/normajuridica/2021/11541/5646.pdf"
 baixado_em: 2026-10-13
 ---
-# Lei Ordinária nº 5.646, de 21 de outubro de 2021
+# Lei Ordinária nº 5.646, de 20 de outubro de 2021
 
 PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
 

@@ -1,9 +1,10 @@
 ---
-titulo: "Lei Ordinária nº 7.542, de 25 de junho de 2025"
+titulo: "Lei Ordinária nº 7.542, de 18 de junho de 2025"
 uf: "AM"
 tipo: "Lei Ordinária"
 numero: "7542"
-data: 2025-06-25
+data: 2025-06-18
+data_da_ficha: 2025-06-25
 ementa: "Dispõe sobre a fixação do critério do sexo biológico em testes de aptidão física ou provas práticas em concursos públicos estaduais no Amazonas."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "e-DOALEAM nº 2326"
@@ -11,7 +12,7 @@ fonte: "https://sapl.al.am.leg.br/norma/14227"
 arquivo: "https://sapl.al.am.leg.br/media/sapl/public/normajuridica/2025/14227/7542.pdf"
 baixado_em: 2026-10-13
 ---
-# Lei Ordinária nº 7.542, de 25 de junho de 2025
+# Lei Ordinária nº 7.542, de 18 de junho de 2025
 
 PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
 

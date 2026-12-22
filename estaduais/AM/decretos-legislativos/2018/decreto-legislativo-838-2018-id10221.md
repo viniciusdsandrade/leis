@@ -1,9 +1,10 @@
 ---
-titulo: "Decreto Legislativo nº 838, de 06 de novembro de 2018"
+titulo: "Decreto Legislativo nº 838, de 31 de outubro de 2018"
 uf: "AM"
 tipo: "Decreto Legislativo"
 numero: "838"
-data: 2018-11-06
+data: 2018-10-31
+data_da_ficha: 2018-11-06
 ementa: "APROVA os nomes de cidadãos que cumprirão mandato junto ao Conselho Estadual de Assistência Social – CEAS."
 publicacao: "e-DOALEAM N. 1.210"
 versao_texto: "original (arquivo anexado ao SAPL)"
@@ -11,7 +12,7 @@ fonte: "https://sapl.al.am.leg.br/norma/10221"
 arquivo: "https://sapl.al.am.leg.br/media/sapl/public/normajuridica/2018/10221/dec._838.pdf"
 baixado_em: 2026-10-15
 ---
-# Decreto Legislativo nº 838, de 06 de novembro de 2018
+# Decreto Legislativo nº 838, de 31 de outubro de 2018
 
 DECRETO LEGISLATIVO N. 838, DE 31 DE OUTUBRO DE 2018.
 

@@ -1,9 +1,10 @@
 ---
-titulo: "Lei Ordinária nº 7.390, de 14 de fevereiro de 2025"
+titulo: "Lei Ordinária nº 7.390, de 13 de fevereiro de 2025"
 uf: "AM"
 tipo: "Lei Ordinária"
 numero: "7390"
-data: 2025-02-14
+data: 2025-02-13
+data_da_ficha: 2025-02-14
 ementa: "Dispõe sobre a implementação de políticas públicas para apoiar e proteger as mulheres que vivem em áreas rurais, quilombolas, indígenas e de comunidades tradicionais, visando erradicar a violência de gênero e promover a igualdade de direitos nessas comunidades."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "e-DOALEAM nº 2277"
@@ -11,7 +12,7 @@ fonte: "https://sapl.al.am.leg.br/norma/13842"
 arquivo: "https://sapl.al.am.leg.br/media/sapl/public/normajuridica/2025/13842/7390.pdf"
 baixado_em: 2026-10-13
 ---
-# Lei Ordinária nº 7.390, de 14 de fevereiro de 2025
+# Lei Ordinária nº 7.390, de 13 de fevereiro de 2025
 
 LEI Nº 7.390, DE 13 DE FEVEREIRO DE 2025.
 

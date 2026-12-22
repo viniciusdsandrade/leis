@@ -1,9 +1,10 @@
 ---
-titulo: "Lei Ordinária nº 5.561, de 18 de agosto de 2021"
+titulo: "Lei Ordinária nº 5.561, de 17 de agosto de 2021"
 uf: "AM"
 tipo: "Lei Ordinária"
 numero: "5561"
-data: 2021-08-18
+data: 2021-08-17
+data_da_ficha: 2021-08-18
 ementa: "ESTABELECE O FORNECIMENTO DE PERUCA ÀS PESSOAS COM ALOPECIA PROVOCADA PELA APLICAÇÃO DA QUIMIOTERAPIA E DÁ OUTRAS PROVIDÊNCIAS."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "e-DOALEAM N. 1.741"
@@ -11,7 +12,7 @@ fonte: "https://sapl.al.am.leg.br/norma/11443"
 arquivo: "https://sapl.al.am.leg.br/media/sapl/public/normajuridica/2021/11443/5561.pdf"
 baixado_em: 2026-10-13
 ---
-# Lei Ordinária nº 5.561, de 18 de agosto de 2021
+# Lei Ordinária nº 5.561, de 17 de agosto de 2021
 
 PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
 

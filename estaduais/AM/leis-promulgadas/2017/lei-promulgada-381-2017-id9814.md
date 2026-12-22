@@ -1,9 +1,10 @@
 ---
-titulo: "Lei Promulgada nº 381, de 05 de junho de 2017"
+titulo: "Lei Promulgada nº 381, de 31 de maio de 2017"
 uf: "AM"
 tipo: "Lei Promulgada"
 numero: "381"
-data: 2017-06-05
+data: 2017-05-31
+data_da_ficha: 2017-06-05
 ementa: "Dispõe sobre a obrigação do Poder Público Estadual de fornecer informações relativas a obras públicas em execução às Câmaras Municipais dos Municípios interessados."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "e-DOALEAM n. 947"
@@ -11,7 +12,7 @@ fonte: "https://sapl.al.am.leg.br/norma/9814"
 arquivo: "https://sapl.al.am.leg.br/media/sapl/public/normajuridica/2017/9814/9814_texto_integral.pdf"
 baixado_em: 2026-10-13
 ---
-# Lei Promulgada nº 381, de 05 de junho de 2017
+# Lei Promulgada nº 381, de 31 de maio de 2017
 
 Poder Legislativo Assembleia Legislativa do Estado do Amazonas
 

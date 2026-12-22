@@ -1,9 +1,10 @@
 ---
-titulo: "Lei Promulgada nº 113, de 22 de junho de 2012"
+titulo: "Lei Promulgada nº 113, de 14 de junho de 2012"
 uf: "AM"
 tipo: "Lei Promulgada"
 numero: "113"
-data: 2012-06-22
+data: 2012-06-14
+data_da_ficha: 2012-06-22
 ementa: "DISPÕE sobre a obrigatoriedade das empresas potencialmente poluidoras contratarem responsável técnico em meio ambiente e dá outras providências."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: ""
@@ -11,7 +12,7 @@ fonte: "https://sapl.al.am.leg.br/norma/9066"
 arquivo: "https://sapl.al.am.leg.br/media/sapl/public/normajuridica/2012/9066/9066_texto_integral.pdf"
 baixado_em: 2026-10-13
 ---
-# Lei Promulgada nº 113, de 22 de junho de 2012
+# Lei Promulgada nº 113, de 14 de junho de 2012
 
 PODER LEGISLATIVO
 

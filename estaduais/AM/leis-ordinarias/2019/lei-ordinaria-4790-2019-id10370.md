@@ -1,9 +1,10 @@
 ---
-titulo: "Lei Ordinária nº 4.790, de 01 de março de 2019"
+titulo: "Lei Ordinária nº 4.790, de 27 de fevereiro de 2019"
 uf: "AM"
 tipo: "Lei Ordinária"
 numero: "4790"
-data: 2019-03-01
+data: 2019-02-27
+data_da_ficha: 2019-03-01
 ementa: "DISPÕE SOBRE AS MEDIDAS A SEREM ADOTADAS PARA IDENTIFICAR, ACOMPANHAR E AUXILIAR O ALUNO COM TRANSTORNO DO DÉFICIT DE ATENÇÃO E HIPERATIVIDADE – TDAH E/OU DISLEXIA NA REDE PÚBLICA E PRIVADA DE ENSINO DO ESTADO DO AMAZONAS E DÁ OUTRAS PROVIDÊNCIAS."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "e-DOALEAM nº 1273"
@@ -11,7 +12,7 @@ fonte: "https://sapl.al.am.leg.br/norma/10370"
 arquivo: "https://sapl.al.am.leg.br/media/sapl/public/normajuridica/2019/10370/lei_4790.pdf"
 baixado_em: 2026-10-13
 ---
-# Lei Ordinária nº 4.790, de 01 de março de 2019
+# Lei Ordinária nº 4.790, de 27 de fevereiro de 2019
 
 LEI N. 4.790, DE 27 DE FEVEREIRO DE 2019.
 

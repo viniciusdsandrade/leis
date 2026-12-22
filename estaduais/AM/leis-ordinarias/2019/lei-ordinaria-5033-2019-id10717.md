@@ -1,9 +1,10 @@
 ---
-titulo: "Lei Ordinária nº 5.033, de 06 de dezembro de 2019"
+titulo: "Lei Ordinária nº 5.033, de 04 de dezembro de 2019"
 uf: "AM"
 tipo: "Lei Ordinária"
 numero: "5033"
-data: 2019-12-06
+data: 2019-12-04
+data_da_ficha: 2019-12-06
 ementa: "DISPÕE SOBRE A POLÍTICA ESTADUAL DE APOIO À AGRICULTURA URBANA E DÁ OUTRAS PROVIDÊNCIAS."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "e-DOALEAM nº 1422"
@@ -11,7 +12,7 @@ fonte: "https://sapl.al.am.leg.br/norma/10717"
 arquivo: "https://sapl.al.am.leg.br/media/sapl/public/normajuridica/2019/10717/5033.pdf"
 baixado_em: 2026-10-13
 ---
-# Lei Ordinária nº 5.033, de 06 de dezembro de 2019
+# Lei Ordinária nº 5.033, de 04 de dezembro de 2019
 
 LEI N. 5.033, DE 4 DE DEZEMBRO DE 2019.
 

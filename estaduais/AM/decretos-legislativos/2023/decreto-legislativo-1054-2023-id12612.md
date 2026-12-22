@@ -1,9 +1,10 @@
 ---
-titulo: "Decreto Legislativo nº 1.054, de 25 de agosto de 2023"
+titulo: "Decreto Legislativo nº 1.054, de 23 de agosto de 2023"
 uf: "AM"
 tipo: "Decreto Legislativo"
 numero: "1054"
-data: 2023-08-25
+data: 2023-08-23
+data_da_ficha: 2023-08-25
 ementa: "APROVA os nomes que especifica para composição do Conselho Estadual dos Direitos da Mulher – CEDIM/AM."
 publicacao: "e-DOALEAM nº 2101"
 versao_texto: "original (arquivo anexado ao SAPL)"
@@ -11,7 +12,7 @@ fonte: "https://sapl.al.am.leg.br/norma/12612"
 arquivo: "https://sapl.al.am.leg.br/media/sapl/public/normajuridica/2023/12612/1.054.pdf"
 baixado_em: 2026-10-15
 ---
-# Decreto Legislativo nº 1.054, de 25 de agosto de 2023
+# Decreto Legislativo nº 1.054, de 23 de agosto de 2023
 
 DECRETO LEGISLATIVO Nº 1.054, DE 23 DE AGOSTO DE 2023.
 

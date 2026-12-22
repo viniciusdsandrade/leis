@@ -1,9 +1,10 @@
 ---
-titulo: "Decreto Legislativo nº 977, de 01 de outubro de 2021"
+titulo: "Decreto Legislativo nº 977, de 30 de setembro de 2021"
 uf: "AM"
 tipo: "Decreto Legislativo"
 numero: "977"
-data: 2021-10-01
+data: 2021-09-30
+data_da_ficha: 2021-10-01
 ementa: "APROVA o nome indicado para a composição do Conselho Penitenciário do Estado do Amazonas."
 publicacao: "e-DOALEAM N. 1.766"
 versao_texto: "original (arquivo anexado ao SAPL)"
@@ -11,7 +12,7 @@ fonte: "https://sapl.al.am.leg.br/norma/11527"
 arquivo: "https://sapl.al.am.leg.br/media/sapl/public/normajuridica/2021/11527/977.pdf"
 baixado_em: 2026-10-15
 ---
-# Decreto Legislativo nº 977, de 01 de outubro de 2021
+# Decreto Legislativo nº 977, de 30 de setembro de 2021
 
 PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
 

@@ -1,9 +1,10 @@
 ---
-titulo: "Lei Ordinária nº 5.012, de 13 de novembro de 2019"
+titulo: "Lei Ordinária nº 5.012, de 11 de novembro de 2019"
 uf: "AM"
 tipo: "Lei Ordinária"
 numero: "5012"
-data: 2019-11-13
+data: 2019-11-11
+data_da_ficha: 2019-11-13
 ementa: "DISPÕE SOBRE A PROIBIÇÃO DA COBRANÇA DE VALORES ADICIONAIS, SOBRETAXA PARA MATRÍCULA OU MENSALIDADE DE ESTUDANTES COM SÍNDROME DE DOWN, AUTISMO, TRANSTORNO INVASIVO DO DESENVOLVIMENTO OU OUTRAS SÍNDROMES."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "D.O.E. N. 34.124"
@@ -11,7 +12,7 @@ fonte: "https://sapl.al.am.leg.br/norma/10665"
 arquivo: "https://sapl.al.am.leg.br/media/sapl/public/normajuridica/2019/10665/5012.pdf"
 baixado_em: 2026-10-13
 ---
-# Lei Ordinária nº 5.012, de 13 de novembro de 2019
+# Lei Ordinária nº 5.012, de 11 de novembro de 2019
 
 PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
 

@@ -14,6 +14,7 @@ import sys
 
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), ".."))
 from comum import RAIZ_ESTADUAIS, caminhos, decodificar, documento_para_md, executar, gravar  # noqa: E402
+from data_da_epigrafe import corrigir as com_a_data_da_epigrafe  # noqa: E402
 from robots_txt import RedeConformeRobots  # noqa: E402
 
 UF = "MT"
@@ -102,6 +103,7 @@ def processar(it):
         ("urn", it["urn"] if it["urn"] != "constituicao" else ""),
         ("fonte", fonte_pagina),
     ]
+    titulo, meta = com_a_data_da_epigrafe(titulo, meta, corpo)
     gravar(md, fonte, doc, meta, f"# {titulo}\n\n{corpo}")
     return "ok", None
 

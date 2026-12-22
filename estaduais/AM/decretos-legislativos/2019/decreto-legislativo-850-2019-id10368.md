@@ -1,9 +1,10 @@
 ---
-titulo: "Decreto Legislativo nº 850, de 01 de março de 2019"
+titulo: "Decreto Legislativo nº 850, de 27 de fevereiro de 2019"
 uf: "AM"
 tipo: "Decreto Legislativo"
 numero: "850"
-data: 2019-03-01
+data: 2019-02-27
+data_da_ficha: 2019-03-01
 ementa: "APROVA O NOME INDICADO QUE CUMPRIRÁ O MANDATO JUNTO AO CONSELHO ESTADUAL DE TRÂNSITO DO AMAZONAS – CETRAN/AM."
 publicacao: "e-DOALEAM N. 1.273"
 versao_texto: "original (arquivo anexado ao SAPL)"
@@ -11,7 +12,7 @@ fonte: "https://sapl.al.am.leg.br/norma/10368"
 arquivo: "https://sapl.al.am.leg.br/media/sapl/public/normajuridica/2019/10368/dec_850.pdf"
 baixado_em: 2026-10-15
 ---
-# Decreto Legislativo nº 850, de 01 de março de 2019
+# Decreto Legislativo nº 850, de 27 de fevereiro de 2019
 
 Poder Legislativo Assembleia Legislativa do Estado do Amazonas
 

@@ -1,9 +1,10 @@
 ---
-titulo: "Lei ordinária nº 4.513, de 07 de junho de 2019"
+titulo: "Lei ordinária nº 4.513, de 06 de junho de 2019"
 uf: "RO"
 tipo: "Lei Ordinária"
 numero: "4513"
-data: 2019-06-07
+data: 2019-06-06
+data_da_ficha: 2019-06-07
 ementa: "Institui dia 22 de setembro o \"Dia Estadual Sem Carro\", no âmbito do Estado de Rondônia."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "D.O.E Nº 104"
@@ -11,7 +12,7 @@ fonte: "https://sapl.al.ro.leg.br/norma/8909"
 arquivo: "https://sapl.al.ro.leg.br/media/sapl/public/normajuridica/2019/8909/l4513.pdf"
 baixado_em: 2026-10-13
 ---
-# Lei ordinária nº 4.513, de 07 de junho de 2019
+# Lei ordinária nº 4.513, de 06 de junho de 2019
 
 GOVERNADORIA - CASA CIVIL
 

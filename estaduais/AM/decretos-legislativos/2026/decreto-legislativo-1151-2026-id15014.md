@@ -1,9 +1,10 @@
 ---
-titulo: "Decreto Legislativo nº 1.151, de 19 de junho de 2026"
+titulo: "Decreto Legislativo nº 1.151, de 16 de junho de 2026"
 uf: "AM"
 tipo: "Decreto Legislativo"
 numero: "1151"
-data: 2026-06-19
+data: 2026-06-16
+data_da_ficha: 2026-06-19
 ementa: "APROVA a indicação do nome que especifica para composição do Conselho Estadual de Trânsito do Estado do Amazonas – CETRAN/AM."
 publicacao: "e-DOALEAM nº 2461"
 versao_texto: "original (arquivo anexado ao SAPL)"
@@ -11,7 +12,7 @@ fonte: "https://sapl.al.am.leg.br/norma/15014"
 arquivo: "https://sapl.al.am.leg.br/media/sapl/public/normajuridica/2026/15014/1151.pdf"
 baixado_em: 2026-10-15
 ---
-# Decreto Legislativo nº 1.151, de 19 de junho de 2026
+# Decreto Legislativo nº 1.151, de 16 de junho de 2026
 
 PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
 

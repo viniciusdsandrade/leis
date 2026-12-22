@@ -1,9 +1,10 @@
 ---
-titulo: "Lei Promulgada nº 423, de 14 de setembro de 2017"
+titulo: "Lei Promulgada nº 423, de 30 de agosto de 2017"
 uf: "AM"
 tipo: "Lei Promulgada"
 numero: "423"
-data: 2017-09-14
+data: 2017-08-30
+data_da_ficha: 2017-09-14
 ementa: "CRIA o “Programa de Apoio aos Portadores de Asma” e implanta o serviço especializado a pacientes asmáticos nos hospitais do Estado do Amazonas."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "e-DOALEAM n. 994"
@@ -11,7 +12,7 @@ fonte: "https://sapl.al.am.leg.br/norma/9926"
 arquivo: "https://sapl.al.am.leg.br/media/sapl/public/normajuridica/2017/9926/9926_texto_integral.pdf"
 baixado_em: 2026-10-13
 ---
-# Lei Promulgada nº 423, de 14 de setembro de 2017
+# Lei Promulgada nº 423, de 30 de agosto de 2017
 
 LEI PROMULGADA N. 423, DE 30 DE AGOSTO DE 2017.
 

@@ -1,9 +1,10 @@
 ---
-titulo: "Lei Ordinária nº 5.046, de 19 de dezembro de 2019"
+titulo: "Lei Ordinária nº 5.046, de 18 de dezembro de 2019"
 uf: "AM"
 tipo: "Lei Ordinária"
 numero: "5046"
-data: 2019-12-19
+data: 2019-12-18
+data_da_ficha: 2019-12-19
 ementa: "DECLARA DE UTILIDADE PÚBLICA A LORD’S SCHOOL CURSOS LIVRES."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "e-DOALEAM nº 1430"
@@ -11,7 +12,7 @@ fonte: "https://sapl.al.am.leg.br/norma/10727"
 arquivo: "https://sapl.al.am.leg.br/media/sapl/public/normajuridica/2019/10727/lei_5046.pdf"
 baixado_em: 2026-10-13
 ---
-# Lei Ordinária nº 5.046, de 19 de dezembro de 2019
+# Lei Ordinária nº 5.046, de 18 de dezembro de 2019
 
 PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
 

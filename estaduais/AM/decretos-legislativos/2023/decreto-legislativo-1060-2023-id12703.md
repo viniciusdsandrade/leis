@@ -1,9 +1,10 @@
 ---
-titulo: "Decreto Legislativo nº 1.060, de 06 de outubro de 2023"
+titulo: "Decreto Legislativo nº 1.060, de 05 de outubro de 2023"
 uf: "AM"
 tipo: "Decreto Legislativo"
 numero: "1060"
-data: 2023-10-06
+data: 2023-10-05
+data_da_ficha: 2023-10-06
 ementa: "APROVA o nome que especifica para compor o Conselho Estadual de Cultura – CONEC/AM (Pedro Henrique Secatti Cacheado)."
 publicacao: "e-DOALEAM nº 2116"
 versao_texto: "original (arquivo anexado ao SAPL)"
@@ -11,7 +12,7 @@ fonte: "https://sapl.al.am.leg.br/norma/12703"
 arquivo: "https://sapl.al.am.leg.br/media/sapl/public/normajuridica/2023/12703/1060.pdf"
 baixado_em: 2026-10-15
 ---
-# Decreto Legislativo nº 1.060, de 06 de outubro de 2023
+# Decreto Legislativo nº 1.060, de 05 de outubro de 2023
 
 PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
 

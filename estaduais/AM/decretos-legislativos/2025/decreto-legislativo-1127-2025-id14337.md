@@ -1,9 +1,10 @@
 ---
-titulo: "Decreto Legislativo nº 1.127, de 01 de setembro de 2025"
+titulo: "Decreto Legislativo nº 1.127, de 27 de agosto de 2025"
 uf: "AM"
 tipo: "Decreto Legislativo"
 numero: "1127"
-data: 2025-09-01
+data: 2025-08-27
+data_da_ficha: 2025-09-01
 ementa: "APROVA a indicação dos nomes que especifica para composição do Conselho Estadual do Idoso - CEI."
 publicacao: "e-DOALEAM nº 2347"
 versao_texto: "original (arquivo anexado ao SAPL)"
@@ -11,7 +12,7 @@ fonte: "https://sapl.al.am.leg.br/norma/14337"
 arquivo: "https://sapl.al.am.leg.br/media/sapl/public/normajuridica/2025/14337/1127.pdf"
 baixado_em: 2026-10-15
 ---
-# Decreto Legislativo nº 1.127, de 01 de setembro de 2025
+# Decreto Legislativo nº 1.127, de 27 de agosto de 2025
 
 DECRETO LEGISLATIVO Nº 1.127, DE 27 DE AGOSTO DE 2025.
 

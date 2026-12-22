@@ -1,9 +1,10 @@
 ---
-titulo: "Lei ordinária nº 4.177, de 09 de novembro de 2017"
+titulo: "Lei ordinária nº 4.177, de 08 de novembro de 2017"
 uf: "RO"
 tipo: "Lei Ordinária"
 numero: "4177"
-data: 2017-11-09
+data: 2017-11-08
+data_da_ficha: 2017-11-09
 ementa: "ALTERA AS REDAÇÕES: DA EMENTA, DOS ARTS. 1º, 5º, 6º, 7º E ACRESCENTA OS ARTS.8º E 9º, A LEI Nº 4.013/2017, QUE AUTORIZA O PODER EXECUTIVO ESTADUAL A CRIAÇÃO DO PRÊMIO PROFESSOR NOTA DEZ PARA OS EDUCADORES DO ENSINO FUNDAMENTAL E MÉDIO DA REDE ESTADUAL, E DÁ OUTRAS PROVIDÊNCIAS\"."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "D.O.E. nº 210"
@@ -11,7 +12,7 @@ fonte: "https://sapl.al.ro.leg.br/norma/8163"
 arquivo: "https://sapl.al.ro.leg.br/media/sapl/public/normajuridica/2017/8163/8163_texto_integral.pdf"
 baixado_em: 2026-10-13
 ---
-# Lei ordinária nº 4.177, de 09 de novembro de 2017
+# Lei ordinária nº 4.177, de 08 de novembro de 2017
 
 Autor·.JI~:$JJ'J..!.lJ.~~~~ D. O. n,oeQ,W-
 

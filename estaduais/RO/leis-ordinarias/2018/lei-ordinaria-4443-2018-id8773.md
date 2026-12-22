@@ -1,9 +1,10 @@
 ---
-titulo: "Lei ordinária nº 4.443, de 20 de dezembro de 2018"
+titulo: "Lei ordinária nº 4.443, de 19 de dezembro de 2018"
 uf: "RO"
 tipo: "Lei Ordinária"
 numero: "4443"
-data: 2018-12-20
+data: 2018-12-19
+data_da_ficha: 2018-12-20
 ementa: "Estabelece multa em caso de abandono ou omissão e dispõe sobre a guarda responsável de animais."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "D.O.E Nº 233"
@@ -11,7 +12,7 @@ fonte: "https://sapl.al.ro.leg.br/norma/8773"
 arquivo: "https://sapl.al.ro.leg.br/media/sapl/public/normajuridica/2018/8773/l4443.pdf"
 baixado_em: 2026-10-13
 ---
-# Lei ordinária nº 4.443, de 20 de dezembro de 2018
+# Lei ordinária nº 4.443, de 19 de dezembro de 2018
 
 CASA CIVIL - CASA CIVIL
 

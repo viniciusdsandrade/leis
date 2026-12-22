@@ -1,9 +1,10 @@
 ---
-titulo: "Decreto Legislativo nº 986, de 10 de dezembro de 2021"
+titulo: "Decreto Legislativo nº 986, de 07 de dezembro de 2021"
 uf: "AM"
 tipo: "Decreto Legislativo"
 numero: "986"
-data: 2021-12-10
+data: 2021-12-07
+data_da_ficha: 2021-12-10
 ementa: "APROVA os nomes indicados para composição dos 1.º, 2.º, 4.º e 5.º Conselhos Permanentes de Disciplina da Polícia Militar do Estado do Amazonas."
 publicacao: "e-DOALEAM n. 1802"
 versao_texto: "original (arquivo anexado ao SAPL)"
@@ -11,7 +12,7 @@ fonte: "https://sapl.al.am.leg.br/norma/11648"
 arquivo: "https://sapl.al.am.leg.br/media/sapl/public/normajuridica/2021/11648/986.pdf"
 baixado_em: 2026-10-15
 ---
-# Decreto Legislativo nº 986, de 10 de dezembro de 2021
+# Decreto Legislativo nº 986, de 07 de dezembro de 2021
 
 PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
 

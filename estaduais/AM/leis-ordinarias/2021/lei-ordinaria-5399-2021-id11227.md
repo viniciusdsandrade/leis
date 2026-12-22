@@ -1,9 +1,10 @@
 ---
-titulo: "Lei Ordinária nº 5.399, de 25 de fevereiro de 2021"
+titulo: "Lei Ordinária nº 5.399, de 24 de fevereiro de 2021"
 uf: "AM"
 tipo: "Lei Ordinária"
 numero: "5399"
-data: 2021-02-25
+data: 2021-02-24
+data_da_ficha: 2021-02-25
 ementa: "Dispõe sobre a realização do Exame de Oximetria de Pulso e/ou de Dedo como protocolo de triagem nos pacientes suspeitos com Covid-19 atendidos nos hospitais, clínicas médicas e postos de atendimentos de saúde públicos e privados do estado."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "e-DOALEAM N. 1.642"
@@ -11,7 +12,7 @@ fonte: "https://sapl.al.am.leg.br/norma/11227"
 arquivo: "https://sapl.al.am.leg.br/media/sapl/public/normajuridica/2021/11227/5399.pdf"
 baixado_em: 2026-10-13
 ---
-# Lei Ordinária nº 5.399, de 25 de fevereiro de 2021
+# Lei Ordinária nº 5.399, de 24 de fevereiro de 2021
 
 PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
 

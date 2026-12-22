@@ -1,9 +1,10 @@
 ---
-titulo: "Decreto Legislativo nº 1.030, de 24 de março de 2023"
+titulo: "Decreto Legislativo nº 1.030, de 15 de março de 2023"
 uf: "AM"
 tipo: "Decreto Legislativo"
 numero: "1030"
-data: 2023-03-24
+data: 2023-03-15
+data_da_ficha: 2023-03-24
 ementa: "APROVA os nomes indicados para a composição do Conselho Estadual de Educação Indígena – CEEI-AM."
 publicacao: "e-DOALEAM n. 2020"
 versao_texto: "original (arquivo anexado ao SAPL)"
@@ -11,7 +12,7 @@ fonte: "https://sapl.al.am.leg.br/norma/12372"
 arquivo: "https://sapl.al.am.leg.br/media/sapl/public/normajuridica/2023/12372/decreto_no_1030.pdf"
 baixado_em: 2026-10-15
 ---
-# Decreto Legislativo nº 1.030, de 24 de março de 2023
+# Decreto Legislativo nº 1.030, de 15 de março de 2023
 
 DECRETO LEGISLATIVO Nº 1.030, DE 15 DE MARÇO DE 2023.
 

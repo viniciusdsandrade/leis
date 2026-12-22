@@ -1,9 +1,10 @@
 ---
-titulo: "Decreto Legislativo nº 979, de 21 de outubro de 2021"
+titulo: "Decreto Legislativo nº 979, de 20 de outubro de 2021"
 uf: "AM"
 tipo: "Decreto Legislativo"
 numero: "979"
-data: 2021-10-21
+data: 2021-10-20
+data_da_ficha: 2021-10-21
 ementa: "APROVA a indicação do Coronel PM EDNILTON RIBEIRO COUTINHO, para exercer a função de 1.º Membro do Conselho Permanente de Justificação da PMAM, da Corregedoria Geral do Sistema de Segurança Pública do Estado do Amazonas."
 publicacao: "e-DOALEAM N. 1.777"
 versao_texto: "original (arquivo anexado ao SAPL)"
@@ -11,7 +12,7 @@ fonte: "https://sapl.al.am.leg.br/norma/11549"
 arquivo: "https://sapl.al.am.leg.br/media/sapl/public/normajuridica/2021/11549/979.pdf"
 baixado_em: 2026-10-15
 ---
-# Decreto Legislativo nº 979, de 21 de outubro de 2021
+# Decreto Legislativo nº 979, de 20 de outubro de 2021
 
 PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
 

@@ -1,9 +1,10 @@
 ---
-titulo: "Lei Promulgada nº 163, de 12 de julho de 2013"
+titulo: "Lei Promulgada nº 163, de 10 de julho de 2013"
 uf: "AM"
 tipo: "Lei Promulgada"
 numero: "163"
-data: 2013-07-12
+data: 2013-07-10
+data_da_ficha: 2013-07-12
 ementa: "INSTITUI a obrigatoriedade de reserva de mesas e cadeiras para idosos, pessoas com deficiência e para mulheres gestantes, nas praças de alimentação dos shoppings centers, bares e nos restaurantes no âmbito do Estado."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: ""
@@ -11,7 +12,7 @@ fonte: "https://sapl.al.am.leg.br/norma/9160"
 arquivo: "https://sapl.al.am.leg.br/media/sapl/public/normajuridica/2013/9160/9160_texto_integral.pdf"
 baixado_em: 2026-10-13
 ---
-# Lei Promulgada nº 163, de 12 de julho de 2013
+# Lei Promulgada nº 163, de 10 de julho de 2013
 
 PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
 

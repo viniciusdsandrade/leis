@@ -1,9 +1,10 @@
 ---
-titulo: "Lei Complementar nº 1.056, de 28 de fevereiro de 2020"
+titulo: "Lei Complementar nº 1.056, de 26 de fevereiro de 2020"
 uf: "RO"
 tipo: "Lei Complementar"
 numero: "1056"
-data: 2020-02-28
+data: 2020-02-26
+data_da_ficha: 2020-02-28
 ementa: "Estabelece a Estrutura Organizacional Político-Administrativa da Assembleia Legislativa do Estado de Rondônia."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "D.O.E nº 038"
@@ -11,7 +12,7 @@ fonte: "https://sapl.al.ro.leg.br/norma/9283"
 arquivo: "https://sapl.al.ro.leg.br/media/sapl/public/normajuridica/2020/9283/lc_1056.pdf"
 baixado_em: 2026-10-13
 ---
-# Lei Complementar nº 1.056, de 28 de fevereiro de 2020
+# Lei Complementar nº 1.056, de 26 de fevereiro de 2020
 
 Diário Oficial do Estado de Rondônia nº 38 Disponibilização: 28/02/2020 Publicação: 28/02/2020
 

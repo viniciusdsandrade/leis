@@ -1,9 +1,10 @@
 ---
-titulo: "Lei ordinária nº 861, de 20 de dezembro de 1999"
+titulo: "Lei ordinária nº 861, de 17 de dezembro de 1999"
 uf: "RO"
 tipo: "Lei Ordinária"
 numero: "861"
-data: 1999-12-20
+data: 1999-12-17
+data_da_ficha: 1999-12-20
 ementa: "AUTORIZA O PODER EXECUTIVO A CRIAR O PROGRAMA DE PROFISSIONALIZAÇÃO INFORMAL DE AGRICULTORES DO ESTADO DE RONDÔNIA, E DÁ OUTRAS PROVIDÊNCIAS."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "D.O. n° 4394, 20/12/99"
@@ -11,7 +12,7 @@ fonte: "https://sapl.al.ro.leg.br/norma/1384"
 arquivo: "https://sapl.al.ro.leg.br/media/sapl/public/normajuridica/1999/1384/1384_texto_integral.pdf"
 baixado_em: 2026-10-13
 ---
-# Lei ordinária nº 861, de 20 de dezembro de 1999
+# Lei ordinária nº 861, de 17 de dezembro de 1999
 
 ••
 

@@ -1,9 +1,10 @@
 ---
-titulo: "Lei Ordinária nº 5.407, de 25 de fevereiro de 2021"
+titulo: "Lei Ordinária nº 5.407, de 24 de fevereiro de 2021"
 uf: "AM"
 tipo: "Lei Ordinária"
 numero: "5407"
-data: 2021-02-25
+data: 2021-02-24
+data_da_ficha: 2021-02-25
 ementa: "Lei publicada pelo Diário Oficial do Legislativo n. 1.642, de 25.2.2021, e pelo Diário Oficial do Estado n. 34.455, de 11.3.2021."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "e-DOALEAM N. 1.642"
@@ -11,7 +12,7 @@ fonte: "https://sapl.al.am.leg.br/norma/11235"
 arquivo: "https://sapl.al.am.leg.br/media/sapl/public/normajuridica/2021/11235/5407.pdf"
 baixado_em: 2026-10-13
 ---
-# Lei Ordinária nº 5.407, de 25 de fevereiro de 2021
+# Lei Ordinária nº 5.407, de 24 de fevereiro de 2021
 
 PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
 

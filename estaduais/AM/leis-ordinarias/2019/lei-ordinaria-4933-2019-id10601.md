@@ -1,9 +1,10 @@
 ---
-titulo: "Lei Ordinária nº 4.933, de 15 de outubro de 2019"
+titulo: "Lei Ordinária nº 4.933, de 10 de outubro de 2019"
 uf: "AM"
 tipo: "Lei Ordinária"
 numero: "4933"
-data: 2019-10-15
+data: 2019-10-10
+data_da_ficha: 2019-10-15
 ementa: "DESIGNA COMO VETERANOS OS AGENTES DAS FORÇAS DE SEGURANÇA REFORMADOS OU APOSENTADOS NO ÂMBITO DO ESTADO DO AMAZONAS."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "D.O.E. N. 34.106"
@@ -11,7 +12,7 @@ fonte: "https://sapl.al.am.leg.br/norma/10601"
 arquivo: "https://sapl.al.am.leg.br/media/sapl/public/normajuridica/2019/10601/lei_4933.pdf"
 baixado_em: 2026-10-13
 ---
-# Lei Ordinária nº 4.933, de 15 de outubro de 2019
+# Lei Ordinária nº 4.933, de 10 de outubro de 2019
 
 PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
 

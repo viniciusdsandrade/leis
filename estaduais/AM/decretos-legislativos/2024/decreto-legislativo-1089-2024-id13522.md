@@ -1,9 +1,10 @@
 ---
-titulo: "Decreto Legislativo nº 1.089, de 08 de novembro de 2024"
+titulo: "Decreto Legislativo nº 1.089, de 05 de novembro de 2024"
 uf: "AM"
 tipo: "Decreto Legislativo"
 numero: "1089"
-data: 2024-11-08
+data: 2024-11-05
+data_da_ficha: 2024-11-08
 ementa: "APROVA a indicação dos nomes que especifica para composição do Conselho Estadual de Defesa do Consumidor - CONDECON."
 publicacao: "e-DOALEAM nº 2245"
 versao_texto: "original (arquivo anexado ao SAPL)"
@@ -11,7 +12,7 @@ fonte: "https://sapl.al.am.leg.br/norma/13522"
 arquivo: "https://sapl.al.am.leg.br/media/sapl/public/normajuridica/2024/13522/1089.pdf"
 baixado_em: 2026-10-15
 ---
-# Decreto Legislativo nº 1.089, de 08 de novembro de 2024
+# Decreto Legislativo nº 1.089, de 05 de novembro de 2024
 
 DECRETO LEGISLATIVO Nº 1.089, DE 5 DE NOVEMBRO DE 2024.
 

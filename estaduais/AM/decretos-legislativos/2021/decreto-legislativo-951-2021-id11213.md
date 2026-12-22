@@ -1,9 +1,10 @@
 ---
-titulo: "Decreto Legislativo nº 951, de 26 de fevereiro de 2021"
+titulo: "Decreto Legislativo nº 951, de 24 de fevereiro de 2021"
 uf: "AM"
 tipo: "Decreto Legislativo"
 numero: "951"
-data: 2021-02-26
+data: 2021-02-24
+data_da_ficha: 2021-02-26
 ementa: "Reconhece, para os fins do art. 65 da Lei Complementar nº 101, de 04 de maio de 2000, a ocorrência do estado de calamidade pública, no Município de AUTAZES, nos termos da solicitação do Prefeito do Município de AUTAZES, com efeitos até 31 de Dezembro 2021, em razão da continuidade e agravamento da pandemia da COVID-19, solicitada por meio do OFÍCIO N° 012/2021/PMA-GP de 28 de Janeiro de 2021 que encaminha o Decreto Municipal N. 019/2021, DE 27 DE JANEIRO DE 2021."
 publicacao: "e-DOALEAM N. 1.643"
 versao_texto: "original (arquivo anexado ao SAPL)"
@@ -11,7 +12,7 @@ fonte: "https://sapl.al.am.leg.br/norma/11213"
 arquivo: "https://sapl.al.am.leg.br/media/sapl/public/normajuridica/2021/11213/951.pdf"
 baixado_em: 2026-10-15
 ---
-# Decreto Legislativo nº 951, de 26 de fevereiro de 2021
+# Decreto Legislativo nº 951, de 24 de fevereiro de 2021
 
 DECRETO LEGISLATIVO N. 951, DE 24 DE FEVEREIRO DE 2021.
 

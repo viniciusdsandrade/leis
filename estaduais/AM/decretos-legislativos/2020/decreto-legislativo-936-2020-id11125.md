@@ -1,9 +1,10 @@
 ---
-titulo: "Decreto Legislativo nº 936, de 04 de dezembro de 2020"
+titulo: "Decreto Legislativo nº 936, de 03 de dezembro de 2020"
 uf: "AM"
 tipo: "Decreto Legislativo"
 numero: "936"
-data: 2020-12-04
+data: 2020-12-03
+data_da_ficha: 2020-12-04
 ementa: "APROVA a indicação dos nomes para a composição do Conselho Estadual dos Direitos da Criança e do Adolescente do Amazonas - CEDCA/AM."
 publicacao: "e-DOALEAM N. 1.599"
 versao_texto: "original (arquivo anexado ao SAPL)"
@@ -11,7 +12,7 @@ fonte: "https://sapl.al.am.leg.br/norma/11125"
 arquivo: "https://sapl.al.am.leg.br/media/sapl/public/normajuridica/2020/11125/936.pdf"
 baixado_em: 2026-10-15
 ---
-# Decreto Legislativo nº 936, de 04 de dezembro de 2020
+# Decreto Legislativo nº 936, de 03 de dezembro de 2020
 
 DECRETO LEGISLATIVO N. 936, DE 3 DE DEZEMBRO DE 2020.
 

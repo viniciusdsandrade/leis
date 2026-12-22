@@ -1,9 +1,10 @@
 ---
-titulo: "Lei Ordinária nº 5.345, de 18 de dezembro de 2020"
+titulo: "Lei Ordinária nº 5.345, de 16 de dezembro de 2020"
 uf: "AM"
 tipo: "Lei Ordinária"
 numero: "5345"
-data: 2020-12-18
+data: 2020-12-16
+data_da_ficha: 2020-12-18
 ementa: "Assegura a disponibilização de profissional apto a se comunicar na Língua Brasileira de Sinais - Libras nas unidades e nos órgãos da rede pública de saúde do Amazonas que prestam atendimento à população."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "e-DOALEAM nº 1605"
@@ -11,7 +12,7 @@ fonte: "https://sapl.al.am.leg.br/norma/11175"
 arquivo: "https://sapl.al.am.leg.br/media/sapl/public/normajuridica/2020/11175/5345.pdf"
 baixado_em: 2026-10-13
 ---
-# Lei Ordinária nº 5.345, de 18 de dezembro de 2020
+# Lei Ordinária nº 5.345, de 16 de dezembro de 2020
 
 PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
 

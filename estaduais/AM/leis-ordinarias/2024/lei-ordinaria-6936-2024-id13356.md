@@ -1,9 +1,10 @@
 ---
-titulo: "Lei Ordinária nº 6.936, de 02 de julho de 2024"
+titulo: "Lei Ordinária nº 6.936, de 26 de junho de 2024"
 uf: "AM"
 tipo: "Lei Ordinária"
 numero: "6936"
-data: 2024-07-02
+data: 2024-06-26
+data_da_ficha: 2024-07-02
 ementa: "Dispõe sobre a prioridade na remoção de Agentes de Segurança Pública que possuam filhos ou dependentes com algum tipo de deficiência."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "e-DOALEAM nº 2208"
@@ -11,7 +12,7 @@ fonte: "https://sapl.al.am.leg.br/norma/13356"
 arquivo: "https://sapl.al.am.leg.br/media/sapl/public/normajuridica/2024/13356/6936.pdf"
 baixado_em: 2026-10-13
 ---
-# Lei Ordinária nº 6.936, de 02 de julho de 2024
+# Lei Ordinária nº 6.936, de 26 de junho de 2024
 
 PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
 

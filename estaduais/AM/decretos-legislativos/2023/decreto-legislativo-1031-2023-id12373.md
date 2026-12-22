@@ -1,9 +1,10 @@
 ---
-titulo: "Decreto Legislativo nº 1.031, de 17 de março de 2023"
+titulo: "Decreto Legislativo nº 1.031, de 15 de março de 2023"
 uf: "AM"
 tipo: "Decreto Legislativo"
 numero: "1031"
-data: 2023-03-17
+data: 2023-03-15
+data_da_ficha: 2023-03-17
 ementa: "APROVA os nomes indicados para a composição do Conselho Estadual de Assistência Social do Amazonas - CEAS."
 publicacao: "e-DOALEAM n. 2016"
 versao_texto: "original (arquivo anexado ao SAPL)"
@@ -11,7 +12,7 @@ fonte: "https://sapl.al.am.leg.br/norma/12373"
 arquivo: "https://sapl.al.am.leg.br/media/sapl/public/normajuridica/2023/12373/decreto_no_1031.pdf"
 baixado_em: 2026-10-15
 ---
-# Decreto Legislativo nº 1.031, de 17 de março de 2023
+# Decreto Legislativo nº 1.031, de 15 de março de 2023
 
 DECRETO LEGISLATIVO Nº 1.031, DE 15 DE MARÇO DE 2023.
 

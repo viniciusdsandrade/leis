@@ -1,9 +1,10 @@
 ---
-titulo: "Lei Ordinária nº 5.020, de 13 de novembro de 2019"
+titulo: "Lei Ordinária nº 5.020, de 11 de novembro de 2019"
 uf: "AM"
 tipo: "Lei Ordinária"
 numero: "5020"
-data: 2019-11-13
+data: 2019-11-11
+data_da_ficha: 2019-11-13
 ementa: "DISPÕE SOBRE O TRATAMENTO DIFERENCIADO, SIMPLIFICADO E FAVORECIDO ÀS MICROEMPRESAS, ÀS EMPRESAS DE PEQUENO PORTE, ÀS SOCIEDADES COOPERATIVAS, AOS AGRICULTORES FAMILIARES, AOS PRODUTORES RURAIS PESSOA FÍSICA E AOS MICROEMPREENDEDORES INDIVIDUAIS NAS CONTRATAÇÕES PÚBLICAS REALIZADAS NO ÂMBITO DA ADMINISTRAÇÃO ESTADUAL."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "D.O.E. N. 34.124"
@@ -11,7 +12,7 @@ fonte: "https://sapl.al.am.leg.br/norma/10673"
 arquivo: "https://sapl.al.am.leg.br/media/sapl/public/normajuridica/2019/10673/5020.pdf"
 baixado_em: 2026-10-13
 ---
-# Lei Ordinária nº 5.020, de 13 de novembro de 2019
+# Lei Ordinária nº 5.020, de 11 de novembro de 2019
 
 LEI N. 5.020, DE 11 DE NOVEMBRO DE 2019.
 

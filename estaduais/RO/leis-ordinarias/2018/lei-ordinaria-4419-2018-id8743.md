@@ -1,9 +1,10 @@
 ---
-titulo: "Lei ordinária nº 4.419, de 03 de dezembro de 2018"
+titulo: "Lei ordinária nº 4.419, de 30 de novembro de 2018"
 uf: "RO"
 tipo: "Lei Ordinária"
 numero: "4419"
-data: 2018-12-03
+data: 2018-11-30
+data_da_ficha: 2018-12-03
 ementa: "AUTORIZA O PODER EXECUTIVO A TRANSFERIR PARA O INSTITUTO DE PREVIDÊNCIA DOS SERVIDORES PÚBLICOS DO ESTADO DE RONDÔNIA - IPERON, MEDIANTE DOAÇÃO, TERRENO PERTENCENTE AO ESTADO DE RONDÔNIA."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "D.O.E nº 220"
@@ -11,7 +12,7 @@ fonte: "https://sapl.al.ro.leg.br/norma/8743"
 arquivo: "https://sapl.al.ro.leg.br/media/sapl/public/normajuridica/2018/8743/l4419.pdf"
 baixado_em: 2026-10-13
 ---
-# Lei ordinária nº 4.419, de 03 de dezembro de 2018
+# Lei ordinária nº 4.419, de 30 de novembro de 2018
 
 CASA CIVIL - CASA CIVIL
 
