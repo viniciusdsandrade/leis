@@ -12,7 +12,9 @@ Mantido por **[Vinícius Andrade](https://github.com/viniciusdsandrade)** · [de
 **[Consulta no navegador](https://viniciusdsandrade.github.io/leis/)**: busca por número, ano ou
 palavras da ementa, navegação pelas pastas e leitura de cada norma, com sumário, link direto para
 cada artigo, para as normas que o texto cita e para a fonte oficial. O site é refeito a cada
-atualização deste repositório.
+atualização deste repositório. A página
+[O que o acervo cobre](https://viniciusdsandrade.github.io/leis/#/cobertura) mostra os anos de cada
+estado, município e órgão, e os anos sem nenhuma norma.
 
 > [!IMPORTANT]
 > Os textos têm caráter informativo e **não substituem a publicação oficial**. São conversões

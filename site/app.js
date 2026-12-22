@@ -1020,7 +1020,8 @@
     });
     if (!filhos.length) return null;
     return el('section', { class: 'bloco', 'aria-labelledby': 't-areas' },
-      el('div', { class: 'bloco-cabeca' }, el('h2', { id: 't-areas' }, 'Navegar pelo acervo')),
+      el('div', { class: 'bloco-cabeca' }, el('h2', { id: 't-areas' }, 'Navegar pelo acervo'),
+        el('a', { class: 'botao fantasma', href: '#/cobertura' }, 'Ver o que o acervo cobre')),
       el('ul', { class: 'areas' }, filhos.map(function (no) {
         return el('li', null, el('a', { class: 'area', href: '#/p/' + codificar(no.caminho) },
           el('span', { class: 'area-nome' }, rotulo(no)), el('span', { class: 'area-num' }, plural(no.t, 'norma', 'normas')),
@@ -1070,6 +1071,101 @@
       blocoNovas(),
       blocoAreas(),
       blocoGarantias());
+    telaPronta(minha);
+  }
+
+  // ---------------------------------------------------------------- cobertura
+
+  var COBERTURA = [
+    ['federal', 'Tipo de norma', 'Por tipo de norma, dos atos do Império aos de hoje.'],
+    ['estaduais', 'Unidade da federação', 'As assembleias e os governos publicam na internet partes diferentes do que editaram; por isso o começo e o tamanho mudam muito de um estado para outro.'],
+    ['municipais', 'Município', null],
+    ['reguladores', 'Órgão', 'Portarias, resoluções e instruções de órgãos federais. Quase todas vêm do Diário Oficial da União de 2017 em diante.'],
+    ['jurisprudencia', 'Tribunal', 'Súmulas e precedentes que valem para muitos processos, e não todas as decisões. Não estão separados por ano.'],
+    ['tratados', 'Assunto', 'Uma seleção de tratados e convenções que o Brasil assinou.']
+  ];
+  var MUNICIPIO_NA_COBERTURA = 100;  // com menos normas que isso, o município só entra na contagem do estado
+  var PRIMEIRA_DECADA = 1890;        // o que vem antes divide a primeira coluna da faixa
+
+  // {ano: normas} de tudo o que está abaixo da pasta; ano impossível é erro de data na origem
+  function normasPorAno(no) {
+    var soma = new Map(), teto = new Date().getFullYear() + 1;
+    (function visitar(n) {
+      (n.s || []).forEach(function (f) {
+        var ano = anoDe(f);
+        if (!ehAno(f)) visitar(f);
+        else if (ano >= 1800 && ano <= teto && f.t) soma.set(ano, (soma.get(ano) || 0) + f.t);
+      });
+    })(no);
+    return soma;
+  }
+
+  // [[ano, ano], …]: os intervalos sem nenhuma norma entre o primeiro e o último ano
+  function anosVazios(anos) {
+    var vazios = [];
+    for (var k = 1; k < anos.length; k++) if (anos[k] > anos[k - 1] + 1) vazios.push([anos[k - 1] + 1, anos[k] - 1]);
+    return vazios;
+  }
+
+  function linhaDaCobertura(no, nome, ultimaDecada, comAnos) {
+    var porAno = normasPorAno(no), anos = Array.from(porAno.keys()).sort(function (a, b) { return a - b; });
+    var porDecada = [], maximo = 0, vazios = anosVazios(anos), quantos = 0;
+    for (var d = PRIMEIRA_DECADA - 10; d <= ultimaDecada; d += 10) porDecada.push(0);
+    porAno.forEach(function (n, ano) { porDecada[Math.max(0, Math.floor((ano - PRIMEIRA_DECADA) / 10) + 1)] += n; });
+    porDecada.forEach(function (n) { if (n > maximo) maximo = n; });
+    vazios.forEach(function (v) { quantos += v[1] - v[0] + 1; });
+    return el('tr', null,
+      el('th', { scope: 'row' }, el('a', { href: '#/p/' + codificar(no.caminho) }, nome)),
+      el('td', { class: 'num' }, numeroBR(no.t)),
+      !comAnos ? null : [el('td', null, anos.length ? (anos.length > 1 ? anos[0] + ' a ' + anos[anos.length - 1] : String(anos[0])) : '–'),
+      el('td', { class: 'faixa-celula' }, anos.length ? el('span', { class: 'faixa', 'aria-hidden': 'true' }, porDecada.map(function (n, k) {
+        return el('i', { class: n ? 'calor-' + Math.max(1, Math.ceil(5 * Math.sqrt(n / maximo))) : null,
+          title: (k ? 'Década de ' + (PRIMEIRA_DECADA + 10 * (k - 1)) : 'Antes de ' + PRIMEIRA_DECADA) + ': ' + (n ? plural(n, 'norma', 'normas') : 'nenhuma norma') });
+      })) : null),
+      el('td', { class: 'lacunas' }, !anos.length ? '–' : !quantos ? 'nenhum' : vazios.length <= 2 ?
+        vazios.map(function (v) { return v[0] === v[1] ? String(v[0]) : v[0] + ' a ' + v[1]; }).join(', ') :
+        el('span', { title: vazios.map(function (v) { return v[0] === v[1] ? v[0] : v[0] + ' a ' + v[1]; }).join(', ') }, plural(quantos, 'ano', 'anos')))]);
+  }
+
+  function tabelaDaCobertura(area, coluna, comAnos) {
+    var ultimaDecada = Math.floor(new Date().getFullYear() / 10) * 10, municipal = area.n === 'municipais', nos = [], menores = new Map();
+    area.s.forEach(function (f) {
+      if (!municipal) { nos.push([f, rotulo(f)]); return; }
+      (f.s || []).forEach(function (m) {
+        if (m.t >= MUNICIPIO_NA_COBERTURA) nos.push([m, rotulo(m) + ' (' + f.n + ')']); else menores.set(f, (menores.get(f) || 0) + 1);
+      });
+    });
+    nos.sort(area.n === 'federal' || area.n === 'jurisprudencia' ? function (a, b) { return ordemDasPastas(a[0], b[0]); } :
+      function (a, b) { return municipal ? b[0].t - a[0].t : colacao.compare(a[1], b[1]); });
+    var ufs = Array.from(menores.keys()).sort(function (a, b) { return colacao.compare(rotulo(a), rotulo(b)); }), quantos = 0;
+    menores.forEach(function (n) { quantos += n; });
+    return [
+      el('div', { class: 'rolagem', role: 'region', tabindex: '0', 'aria-label': 'Tabela: ' + rotulo(area) },
+        el('table', { class: 'cobertura' },
+          el('thead', null, el('tr', null, el('th', { scope: 'col' }, coluna), el('th', { scope: 'col', class: 'num' }, 'Normas'),
+            comAnos ? ['Período', 'Por década', 'Anos sem norma'].map(function (x) { return el('th', { scope: 'col' }, x); }) : null)),
+          el('tbody', null, nos.map(function (x) { return linhaDaCobertura(x[0], x[1], ultimaDecada, comAnos); })))),
+      quantos ? el('details', { class: 'tabela-dados' }, el('summary', null, 'Mais ' + plural(quantos, 'município', 'municípios') + ' com poucas normas'),
+        el('p', null, 'Têm menos de ' + MUNICIPIO_NA_COBERTURA + ' normas no acervo; de muitos há só a lei orgânica.'),
+        el('p', { class: 'fichas' }, ufs.map(function (f) { return el('a', { class: 'ficha-link', href: '#/p/' + codificar(f.caminho) }, rotulo(f) + ' (' + menores.get(f) + ')'); }))) : null];
+  }
+
+  function telaCobertura(minha) {
+    definirTitulo('O que o acervo cobre');
+    var areas = COBERTURA.filter(function (x) { var no = porCaminho.get(x[0]); return no && no.s; });
+    trocar(app,
+      el('nav', { class: 'trilha', 'aria-label': 'Caminho no acervo' }, el('ol', null, el('li', null, el('a', { href: '#/' }, 'Início')))),
+      el('header', { class: 'cabeca' }, el('h1', null, 'O que o acervo cobre'),
+        el('p', { class: 'descricao' }, 'O acervo tem ' + plural(estado.total, 'norma', 'normas') + ', mas não tem tudo. Aqui está de que anos são as normas de cada lugar e em que anos não há nenhuma. ' +
+          'Se a busca não achar uma norma, ela pode existir e ainda não estar aqui.')),
+      areas.map(function (x) {
+        var no = porCaminho.get(x[0]), id = 't-cob-' + x[0], municipal = x[0] === 'municipais', comAnos = normasPorAno(no).size > 0;
+        return el('section', { class: 'bloco', 'aria-labelledby': id },
+          el('div', { class: 'bloco-cabeca' }, el('h2', { id: id }, rotulo(no)), !comAnos ? null : el('p', { class: 'legenda-calor', 'aria-hidden': 'true' }, 'menos',
+            [1, 2, 3, 4, 5].map(function (n) { return el('i', { class: 'calor-' + n }); }), 'mais normas na década')),
+          el('p', { class: 'cobertura-nota' }, municipal ? 'Os municípios com pelo menos ' + MUNICIPIO_NA_COBERTURA + ' normas, do maior para o menor.' : x[2]),
+          tabelaDaCobertura(no, x[1], comAnos));
+      }));
     telaPronta(minha);
   }
 
@@ -4042,7 +4138,8 @@
       escopo !== arvore ? 'Nenhuma norma de ' + nomeDaPasta(escopo) + ' tem todos esses termos no título ou na ementa.' :
         'Nenhuma norma tem todos esses termos juntos no título ou na ementa.';
     return el('div', { class: 'vazio grande' }, el('h2', null, 'Nenhuma norma encontrada'), el('p', null, explicacao),
-      acoes.length ? el('p', { class: 'acoes-vazio' }, acoes) : null);
+      acoes.length ? el('p', { class: 'acoes-vazio' }, acoes) : null,
+      el('p', null, 'A norma pode existir e ainda não estar aqui: veja ', el('a', { href: '#/cobertura' }, 'o que o acervo cobre'), '.'));
   }
 
   // Período, tipo e vigência. O botão ou o Enter aplicam o período; o tipo e a caixa valem na hora.
@@ -4204,6 +4301,7 @@
     else if (h.indexOf('/p/') === 0) telaPasta(decodificar(h.slice(3)).replace(/\/+$/, ''), params, minha);
     else if (h.indexOf('/d/') === 0) telaDocumento(decodificar(h.slice(3)), params, minha);
     else if (h === '/busca') telaBusca(params, minha);
+    else if (h === '/cobertura') telaCobertura(minha);
     else naoEncontrado(null, minha);
     if (!nav.restaurar && !(h.indexOf('/d/') === 0 && (params.get('art') || params.get('sec')))) window.scrollTo(0, 0);
   }
