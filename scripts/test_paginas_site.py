@@ -134,7 +134,7 @@ class MesmaRegraDoLeitor(unittest.TestCase):
         with open(os.path.join(SITE, "icones.svg"), encoding="utf-8") as f:
             sprite = dict(re.findall(r'<symbol id="([a-z-]+)"[^>]*>(.*)</symbol>', f.read()))
         self.assertGreater(len(app), 15)
-        for nome in set(sprite) - {"compartilhar", "marca", "lua", "sol"}:  # os que o leitor não tem ou traz no index.html
+        for nome in set(sprite) - {"marca", "lua", "sol"}:  # os que o leitor traz no index.html
             with self.subTest(nome):
                 self.assertEqual(sprite[nome], app[nome])
 
@@ -172,7 +172,7 @@ ACERVO = {
                            fonte=FONTE, versao_texto="compilado", baixado_em="2026-01-02")
     + "# Lei nº 8.078\n\nArt. 1º Normas do consumidor.\n\nArt. 49. O consumidor pode desistir, como diz a Lei nº 9.870, de 23 de novembro de 1999." + RESTO,
     CLT + ".md": cabecalho(titulo="Decreto-Lei nº 5.452 de 01/05/1943", tipo="Decreto-Lei", numero="5452", data="1943-05-01", ementa="Aprova a Consolidação das Leis do Trabalho.", fonte=FONTE)
-    + "Art. 473. O empregado poderá deixar de comparecer." + RESTO,
+    + "Art. 473. O empregado poderá deixar de comparecer." + RESTO * 20,  # um texto longo
     "federal/leis-ordinarias/1999/lei-9870-1999-11-23.md":
         cabecalho(titulo="Lei nº 9.870 de 23/11/1999", tipo="Lei Ordinária", numero="9870", data="1999-11-23", ementa='Anuidades "escolares" <b>e</b> outras.', fonte=FONTE, versao_texto="original",
                   baixado_em="2026-01-02") + "Art. 1º O valor.\n\nArt. 2º O prazo." + RESTO,
@@ -326,6 +326,13 @@ class SitePronto(unittest.TestCase):
         outra = sem_etiquetas(self.paginas["federal/leis-ordinarias/1999/lei-9870-1999-11-23.html"])
         self.assertIn("Texto original, sem as mudanças posteriores.", outra)
         self.assertIn("Mudou depois: Lei nº 14.000 de 19/05/2020 alterou", outra)
+
+    def test_procurar_no_texto_so_quando_ele_e_longo(self):
+        with open(APP_JS, encoding="utf-8") as f:
+            self.assertEqual(int(re.search(r"var LONGO = (\d+);", f.read())[1]), paginas_site.TEXTO_LONGO)
+        self.assertIn('<div class="acoes" data-longo><a class="botao primario"', self.paginas[CLT + ".html"])
+        self.assertIn('<div class="acoes"><a class="botao primario"', self.paginas[CDC + ".html"])
+        self.assertNotIn("<button", self.paginas[CDC + ".html"].split('<div class="acoes">', 1)[1])  # os outros botões precisam do pagina.js
 
     def test_a_norma_sem_vigor_avisa(self):
         html = self.paginas["federal/leis-ordinarias/2020/lei-14000-2020-05-19.html"]

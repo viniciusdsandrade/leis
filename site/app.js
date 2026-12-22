@@ -25,6 +25,7 @@
   var MAX_RECENTES = 8;           // normas e buscas lembradas no navegador
   var SUMARIO_ABERTO = 60;        // entradas do sumário visíveis antes de recolher os níveis de baixo
   var MIN_ARTIGOS = 8;            // a partir daí a norma ganha o campo "Ir para o art."
+  var LONGO = 4000;               // caracteres a partir dos quais a norma ganha o "Procurar no texto" (TEXTO_LONGO, em paginas_site.py)
   var MIN_EXTENSO = 400;          // parágrafos a partir dos quais o texto é tratado como extenso
   var MAX_MEMORIA = 120;          // respostas JSON guardadas; passando disso, sai a usada há mais tempo
   // Num texto extenso o navegador pode calcular o leiaute só dos parágrafos perto da janela
@@ -85,6 +86,9 @@
     lupa: '<circle cx="11" cy="11" r="7"/><path d="m20 20-3.6-3.6"/>',
     'seta-dir': '<path d="M5 12h14M13 6l6 6-6 6"/>',
     'seta-esq': '<path d="M19 12H5M11 6l-6 6 6 6"/>',
+    filtros: '<path d="M4 7.5h9M18 7.5h2M4 16.5h2M11 16.5h9"/><circle cx="15.5" cy="7.5" r="2.5"/><circle cx="8.5" cy="16.5" r="2.5"/>',
+    compartilhar: '<path d="M12 15V4M8 7.5 12 3.5l4 4"/><path d="M8 11H6.5A1.5 1.5 0 0 0 5 12.5v6A1.5 1.5 0 0 0 6.5 20h11a1.5 1.5 0 0 0 1.5-1.5v-6a1.5 1.5 0 0 0-1.5-1.5H16"/>',
+    mais: '<circle cx="5.5" cy="12" r="1"/><circle cx="12" cy="12" r="1"/><circle cx="18.5" cy="12" r="1"/>',
     externo: '<path d="M14 5h5v5M19 5l-8 8"/><path d="M11 7H6.5A1.5 1.5 0 0 0 5 8.5v9A1.5 1.5 0 0 0 6.5 19h9a1.5 1.5 0 0 0 1.5-1.5V13"/>',
     link: '<path d="M10 14a4 4 0 0 0 5.7 0l3-3A4 4 0 0 0 13 5.3l-1 1"/><path d="M14 10a4 4 0 0 0-5.7 0l-3 3a4 4 0 0 0 5.7 5.7l1-1"/>',
     citar: '<path d="M10 7H6.5A1.5 1.5 0 0 0 5 8.5V12h5V7zM10 12c0 2.6-1.2 4.2-3.5 5M19 7h-3.5A1.5 1.5 0 0 0 14 8.5V12h5V7zM19 12c0 2.6-1.2 4.2-3.5 5"/>',
@@ -128,19 +132,19 @@
       var bytes = new Uint8Array(b);
       if (bytes[0] !== 0x1f || bytes[1] !== 0x8b) return b;
       if ('DecompressionStream' in window) return new Response(new Blob([b]).stream().pipeThrough(new DecompressionStream('gzip'))).arrayBuffer();
-      return carregarInflar().then(function () { return window.inflar(bytes); });
+      return carregarScript('inflar.js').then(function () { return window.inflar(bytes); });
     }).then(function (b) { return JSON.parse(new TextDecoder().decode(b)); });
   }
 
-  var pInflar = null;
+  var scripts = {};               // arquivo -> Promise: o que só é carregado quando alguém precisa
 
-  function carregarInflar() {
-    if (!pInflar) {
-      pInflar = new Promise(function (pronto, falhou) {
-        document.head.appendChild(el('script', { src: 'inflar.js', onload: pronto, onerror: function () { pInflar = null; falhou(new Error('inflar.js não carregou')); } }));
+  function carregarScript(arquivo) {
+    if (!scripts[arquivo]) {
+      scripts[arquivo] = new Promise(function (pronto, falhou) {
+        document.head.appendChild(el('script', { src: arquivo, onload: pronto, onerror: function () { delete scripts[arquivo]; falhou(new Error(arquivo + ' não carregou')); } }));
       });
     }
-    return pInflar;
+    return scripts[arquivo];
   }
 
   function obterJSON(url, semCache) {
@@ -202,6 +206,12 @@
     if (!(marcas & TEM_PAGINA)) return enderecoDaTela(semArtigo);
     var parametros = new URLSearchParams(location.hash.split('?')[1] || ''), artigo = semArtigo ? null : idDoArtigo(parametros.get('art'));
     return location.origin + location.pathname + codificar(caminho.replace(/\.md$/, '')) + (artigo ? '#art-' + artigo : '');
+  }
+
+  // Onde a norma se lê: na página própria, se o catálogo diz que ela tem uma, ou aqui no leitor.
+  function linkDeLeitura(caminho, marcas, artigo) {
+    if (marcas & TEM_PAGINA) return codificar(caminho.replace(/\.md$/, '')) + (artigo ? '#art-' + artigo : '');
+    return '#/d/' + codificar(caminho) + (artigo ? '?art=' + artigo : '');
   }
 
   function urlTexto(caminho) {
@@ -271,7 +281,7 @@
     var v = ler('recentes', []), saida = [];
     if (!Array.isArray(v)) return saida;
     v.forEach(function (r) {
-      if (r && caminhoValido(r.c) && typeof r.t === 'string' && r.t) saida.push({ c: r.c, t: r.t, e: typeof r.e === 'string' ? r.e : '' });
+      if (r && caminhoValido(r.c) && typeof r.t === 'string' && r.t) saida.push({ c: r.c, t: r.t, e: typeof r.e === 'string' ? r.e : '', p: r.p ? 1 : 0 });
     });
     return saida;
   }
@@ -546,6 +556,7 @@
   var chaveAtual = null;
   var nav = { restaurar: null, focado: false, inicial: true };
   var proximoFoco = null;         // seletor a focar na próxima tela, no lugar do título
+  var manterFoco = false;         // a próxima ida a um artigo não tira o foco de onde está: é quem procura no texto que a pede
   var focoSilencioso = false;     // foco posto pela página, não pela pessoa: o campo de busca não abre as sugestões
   var ultimoLink = null;          // href do último link usado na tela (o Safari não põe o foco no link clicado)
 
@@ -705,7 +716,7 @@
         saida.push({ icone: 'relogio', nome: b, extra: 'Busca recente', href: '#/busca?q=' + encodeURIComponent(b) });
       });
       recentesGuardados().slice(0, 3).forEach(function (r) {
-        saida.push({ icone: 'documento', nome: r.t, extra: 'Vista há pouco', href: '#/d/' + codificar(r.c) });
+        saida.push({ icone: 'documento', nome: r.t, extra: 'Vista há pouco', href: linkDeLeitura(r.c, r.p && TEM_PAGINA) });
       });
       return saida.slice(0, limite);
     }
@@ -721,7 +732,7 @@
     });
     codigos.sort(function (a, b) { return (b === exato) - (a === exato); });
     codigos.slice(0, 3).forEach(function (c) {
-      saida.push({ icone: 'documento', nome: completar(c.nome, palavras), extra: c.ref, fim: c.sigla, href: '#/d/' + codificar(c.caminho) });
+      saida.push({ icone: 'documento', nome: completar(c.nome, palavras), extra: c.ref, fim: c.sigla, href: linkDeLeitura(c.caminho, TEM_PAGINA) });
     });
     var pastas = pastasParaSugerir().filter(function (p) { return comeca.every(function (re) { return re.test(p.chave); }); });
     var primeira = comeca[0];
@@ -984,7 +995,7 @@
           anunciar('Histórico apagado deste navegador.');
         } }, 'Limpar histórico')),
       docs.length ? el('ul', { class: 'recentes' }, docs.slice(0, 6).map(function (r) {
-        return el('li', null, el('a', { class: 'recente', href: '#/d/' + codificar(r.c) }, el('strong', null, r.t), r.e ? el('span', null, r.e) : null));
+        return el('li', null, el('a', { class: 'recente', href: linkDeLeitura(r.c, r.p && TEM_PAGINA) }, el('strong', null, r.t), r.e ? el('span', null, r.e) : null));
       })) : null,
       buscas.length ? el('p', { class: 'fichas' }, el('span', null, 'Buscas recentes:'), buscas.slice(0, 6).map(function (b) {
         return el('a', { class: 'ficha-link', href: '#/busca?q=' + encodeURIComponent(b) }, b);
@@ -1425,7 +1436,7 @@
       el('span', { class: 'norma-data' }, doc[3] ? dataBR(doc[3]) : ''),
       el('div', { class: 'norma-corpo' },
         noDaPasta && noDaPasta !== arvore ? el('a', { class: 'norma-local', href: '#/p/' + codificar(noDaPasta.caminho) }, nomeDaPasta(noDaPasta)) : null,
-        el('a', { class: 'norma-titulo' + (caixaAlta(titulo) ? ' caixa-alta' : ''), href: '#/d/' + codificar(caminho) }, realce(titulo, re)),
+        el('a', { class: 'norma-titulo' + (caixaAlta(titulo) ? ' caixa-alta' : ''), href: linkDeLeitura(caminho, doc[6]) }, realce(titulo, re)),
         resumo ? el('p', { class: 'norma-resumo' + (doTexto ? ' do-texto' : '') + (caixaAlta(resumo) ? ' caixa-alta' : '') },
           doTexto ? el('span', { class: 'visualmente-oculto' }, 'Início do texto: ') : null, realce(resumo, re)) : null,
         el('p', { class: 'norma-meta' },
@@ -1545,9 +1556,10 @@
     return -1;
   }
 
-  function registrarRecente(caminho, titulo, ementa) {
+  // a página própria da norma também registra: ver registrarRecente() em pagina.js
+  function registrarRecente(caminho, titulo, ementa, marcas) {
     var lista = recentesGuardados().filter(function (r) { return r.c !== caminho; });
-    lista.unshift({ c: caminho, t: titulo, e: ementa ? (ementa.length > 140 ? ementa.slice(0, 139).trim() + '…' : ementa) : '' });
+    lista.unshift({ c: caminho, t: titulo, e: ementa ? (ementa.length > 140 ? ementa.slice(0, 139).trim() + '…' : ementa) : '', p: marcas & TEM_PAGINA ? 1 : 0 });
     gravar('recentes', lista.slice(0, MAX_RECENTES));
   }
 
@@ -1614,7 +1626,7 @@
     var fonte = /^https?:\/\//.test(c.fonte || '') ? c.fonte : endereco;
     return [autor, epigrafe, ementa, c.publicacao, 'Disponível em: ' + fonte,
       'Acesso em: ' + hoje.getDate() + ' ' + MESES_ABREVIADOS[hoje.getMonth()] + ' ' + hoje.getFullYear()]
-      .filter(Boolean).map(function (x) { return String(x).trim().replace(/[.\s]+$/, ''); }).join('. ') + '.';
+      .filter(Boolean).map(function (x) { return String(x).replace(/\s+/g, ' ').trim().replace(/[.\s]+$/, ''); }).join('. ') + '.';
   }
 
   // a mesma regra de sem_vigor() em scripts/catalogo_site.py; `revogada: false` com a base do Senado dizendo "NotInForce" é a
@@ -1645,6 +1657,19 @@
   // "adct-107-a" -> "107-A do ADCT"
   function nomeDoArtigo(id) {
     return String(id).replace(/^adct-/i, '').toUpperCase() + (/^adct-/i.test(id) ? ' do ADCT' : '');
+  }
+
+  // o nome da norma, e a procura, à mão quando o título sai da tela
+  function ligarFaixa(h1, titulo, ementa, procurar) {
+    if (!window.IntersectionObserver) return;
+    var faixa = el('div', { class: 'norma-atual' }, el('div', { class: 'env' },
+      el('p', { 'aria-hidden': 'true' }, titulo, ementa ? el('span', null, ' · ' + (ementa.length > 90 ? ementa.slice(0, 89).trim() + '…' : ementa)) : null),
+      procurar ? el('button', { type: 'button', 'aria-label': 'Procurar no texto', onclick: procurar }, 'Procurar') : null));
+    var vigia = new IntersectionObserver(function (v) { faixa.classList.toggle('visivel', !v[0].isIntersecting && v[0].boundingClientRect.top < 0); });
+    app.prepend(faixa);
+    vigia.observe(h1);
+    document.documentElement.classList.add('com-barra');
+    limpezas.push(function () { vigia.disconnect(); document.documentElement.classList.remove('com-barra'); });
   }
 
   function montarDocumento(ctx, texto, dados, relacoes) {
@@ -1700,17 +1725,44 @@
     if (marcas & OCR) avisos.push(aviso('info', [el('strong', null, 'Texto lido por OCR. '), 'Veio de um documento escaneado e pode ter erros de reconhecimento: confira o original antes de citar.']));
     if (marcas & PENDENTE) avisos.push(aviso('', [el('strong', null, 'Pode estar incompleto. '), pendencia || 'O texto ainda não foi conferido por inteiro: pode faltar um anexo ou uma imagem.']));
 
+    // a Constituição não tem cabeçalho: a fonte dela é o link da primeira nota
+    if (!c.fonte) c.fonte = (/^> Fonte: \[[^\]]*\]\((https?:\/\/[^)\s]+)\)/m.exec(corpoMd) || [])[1];
     var fonte = /^https?:\/\//.test(c.fonte || '') ? c.fonte : null;
     var citacoes = buscaDeCitacoes(c, ctx.pasta);
+    var longo = corpoMd.length >= LONGO, procura = null;
+    function procurar(ev) {
+      var gatilho = ev.currentTarget;
+      carregarScript('procurar.js').then(function () {
+        if (ctx.minha !== rota) return;
+        procura = procura || window.procurarNoTexto({
+          texto: textoEl,
+          escondidos: function () { return [textoEl.classList.contains('sem-riscos') && '.trocado', textoEl.classList.contains('sem-notas') && '.nota:not(.situacao), .mudanca'].filter(Boolean).join(', '); },
+          irAoArtigo: function (id) {
+            var destino = '#/d/' + codificar(ctx.caminho) + '?art=' + id;
+            if (location.hash === destino) irPara(new URLSearchParams('art=' + id)); else { manterFoco = true; location.hash = destino; }
+          }
+        });
+        procura.abrir(gatilho);
+      }).catch(function () { recado('A procura não carregou. Tente de novo.', true); });
+    }
+    limpezas.push(function () { if (procura) procura.encerrar(); });
+    // em tela estreita ficam os quatro mais usados; os outros abrem por "Mais opções"
     var acoes = el('div', { class: 'acoes' },
       fonte ? externo(fonte, 'Fonte oficial', 'botao primario') : null,
-      el('button', { class: 'botao', type: 'button', onclick: function (ev) { copiarComAviso(enderecoDaNorma(ctx.caminho, marcas), 'Link copiado.', 'Link desta norma', ev.currentTarget); } }, icone('link'), 'Copiar link'),
-      el('button', { class: 'botao', type: 'button', onclick: function (ev) {
+      longo ? el('button', { class: 'botao', type: 'button', onclick: procurar }, icone('lupa'), 'Procurar no texto') : null,
+      navigator.share ? el('button', { class: 'botao', type: 'button', onclick: function () {
+        navigator.share({ title: document.title, url: enderecoDaNorma(ctx.caminho, marcas) }).catch(function () { /* a pessoa desistiu */ });
+      } }, icone('compartilhar'), 'Compartilhar') : null,
+      el('button', { class: 'botao' + (navigator.share ? ' menos-usado' : ''), type: 'button', onclick: function (ev) { copiarComAviso(enderecoDaNorma(ctx.caminho, marcas), 'Link copiado.', 'Link desta norma', ev.currentTarget); } }, icone('link'), 'Copiar link'),
+      el('button', { class: 'botao menos-usado', type: 'button', onclick: function (ev) {
         copiarComAviso(referencia(c, ctx.caminho, titulo, ementa, enderecoDaNorma(ctx.caminho, marcas, true)), 'Referência copiada. Confira os dados antes de usar.', 'Referência (modelo ABNT)', ev.currentTarget);
       } }, icone('citar'), 'Copiar referência'),
-      citacoes ? el('a', { class: 'botao', href: linkBusca(citacoes.q, porCaminho.get(citacoes.em) || arvore, 'relevancia', 0),
-        title: 'Busca o número desta norma no título e na ementa das outras' }, icone('lupa'), 'Buscar quem cita') : null,
-      el('button', { class: 'botao', type: 'button', onclick: function () { window.print(); } }, icone('imprimir'), 'Imprimir'));
+      citacoes ? el('a', { class: 'botao menos-usado', href: linkBusca(citacoes.q, porCaminho.get(citacoes.em) || arvore, 'relevancia', 0),
+        title: 'Busca o número desta norma no título e na ementa das outras' }, icone('ramo'), 'Buscar quem cita') : null,
+      el('button', { class: 'botao menos-usado', type: 'button', onclick: function () { window.print(); } }, icone('imprimir'), 'Imprimir'),
+      el('button', { class: 'botao mais-opcoes', type: 'button', onclick: function (ev) {
+        ev.currentTarget.lastChild.textContent = acoes.classList.toggle('todas') ? 'Menos opções' : 'Mais opções';
+      } }, icone('mais'), 'Mais opções'));
 
     var principais = [], tecnicos = [];
     lido.ordem.forEach(function (k) {
@@ -1741,16 +1793,17 @@
       var aoLado = vizinhasPeloNumero(dados.docs, indice, /^jurisprudencia\//.test(ctx.pasta)), ant = aoLado[0], prox = aoLado[1];
       if (ant || prox) {
         vizinhas = el('nav', { class: 'vizinhas', 'aria-label': 'Outras normas desta pasta' },
-          ant ? el('a', { class: 'vizinha', rel: 'prev', href: '#/d/' + codificar(caminhoDe(ctx.pasta, ant[0] + '.md')) },
+          ant ? el('a', { class: 'vizinha', rel: 'prev', href: linkDeLeitura(caminhoDe(ctx.pasta, ant[0] + '.md'), ant[6]) },
             el('small', null, icone('seta-esq'), 'Anterior na pasta'), el('strong', null, semMarcas(ant[1]))) : null,
-          prox ? el('a', { class: 'vizinha proxima', rel: 'next', href: '#/d/' + codificar(caminhoDe(ctx.pasta, prox[0] + '.md')) },
+          prox ? el('a', { class: 'vizinha proxima', rel: 'next', href: linkDeLeitura(caminhoDe(ctx.pasta, prox[0] + '.md'), prox[6]) },
             el('small', null, 'Próxima na pasta', icone('seta-dir')), el('strong', null, semMarcas(prox[1]))) : null);
       }
     }
     trocar(ctx.corpo, grade, vizinhas,
       el('p', { class: 'so-impressao' }, 'Texto informativo, que não substitui a publicação oficial' + (fonte ? ' (' + fonte + ')' : '') +
         '. Impresso de ' + enderecoDaNorma(ctx.caminho, marcas, true) + ' em ' + dataBR(new Date().toISOString().slice(0, 10)) + '.'));
-    registrarRecente(ctx.caminho, titulo, ementa);
+    registrarRecente(ctx.caminho, titulo, ementa, marcas);
+    ligarFaixa(ctx.titulo, titulo, ementa, longo ? procurar : null);
     cabecaPronta(ctx.minha);
 
     function abrirRelacoes() {
@@ -3700,7 +3753,7 @@
     faixa.setStart(ini.no, ini.pos);
     faixa.setEnd(fim.no, fim.pos);
     if (faixa.cloneContents().querySelector('a')) return;  // link dentro de link não existe em HTML
-    var link = el('a', { class: 'citada', href: '#/d/' + codificar(achada.caminho) + (c.artigo ? '?art=' + c.artigo : ''),
+    var link = el('a', { class: 'citada', href: linkDeLeitura(achada.caminho, achada.marcas, c.artigo),
       title: (c.artigo ? 'Art. ' + nomeDoArtigo(c.artigo) + ' · ' : '') + achada.titulo + (achada.resumo ? '. ' + achada.resumo : '') +
         (achada.marcas & SEM_VIGOR ? ' (sem vigor, segundo a fonte)' : '') });
     link.appendChild(faixa.extractContents());
@@ -3822,7 +3875,8 @@
     var p = pasta.split('/'), numero = String(c.numero || '').replace(/\./g, ''), ano = (/^\d{4}/.exec(c.data || '') || [''])[0];
     var niveis = { federal: 0, estaduais: 2, municipais: 3, reguladores: 2 }[p[0]];
     if (niveis === undefined || !/^\d+$/.test(numero) || !Number(numero) || !ano) return null;
-    var ato = semAcento(String(c.tipo || p[p.length - 2] || '').toLowerCase()).split(/[^a-z]+/)[0].replace(/^(lei|decreto)s$/, '$1');
+    if (p.indexOf('lei-organica') > 0) return null;  // ninguém a cita pelo número
+    var ato = String(c.tipo || p[p.length - 2] || '').toLowerCase().split(/[^a-zà-ú]+/)[0].replace(/^(lei|decreto)s$/, '$1');
     numero = numeroBR(Number(numero));
     if (!niveis) return { q: numero + '/' + ano, em: '' };
     return { q: (ato + ' ' + numero).trim() + (numero.length < 4 ? '/' + ano : ''), em: p.slice(0, niveis).join('/') };
@@ -3918,8 +3972,8 @@
     return (TIPO_ALTO.test(tipo) ? 3 : TIPO_MEDIO.test(tipo) ? 2 : 1) * 4 + ESFERA[p[0]];
   }
 
-  // ordem: "relevancia" (pontos, peso da pasta, ano), "recentes" (ano) ou "acervo" (id); no empate,
-  // o id maior (a norma mais nova da pasta) vem antes
+  // ordem: "relevancia" (pontos, peso da pasta, ano), "recentes" ou "antigas" (ano) ou "acervo" (id); no
+  // empate, o id maior (a norma mais nova da pasta) vem antes, menos em "antigas". A sem ano fica no fim.
   function ordenar(r, ordem, anos) {
     if (ordem === 'acervo') return r.ids;
     var ids = r.ids, D = 8388608;  // 2^23, acima do maior id
@@ -3928,11 +3982,11 @@
       while (f + 1 < folhas.length && folhas[f + 1].i <= ids[k]) f++;  // ids crescentes: a pasta só avança
       var chave = anos[ids[k]] || folhas[f].ano;
       if (ordem === 'relevancia') chave += (r.pontos[k] * 16 + folhas[f].peso) * 4096;
-      chaves[k] = -(chave * D + ids[k]);
+      chaves[k] = ordem === 'antigas' ? (chave || 9999) * D + ids[k] : -(chave * D + ids[k]);
     }
     chaves.sort();
     var saida = new Int32Array(ids.length);
-    for (k = 0; k < ids.length; k++) saida[k] = (-chaves[k]) % D;
+    for (k = 0; k < ids.length; k++) saida[k] = Math.abs(chaves[k]) % D;
     return saida;
   }
 
@@ -3948,7 +4002,7 @@
     return new RegExp('(^|[^a-z0-9])(' + partes.join('|') + ')(?![a-z0-9])', 'g');
   }
 
-  var ORDENS_BUSCA = { relevancia: 'Mais relevantes', recentes: 'Mais recentes', acervo: 'Pasta do acervo' };
+  var ORDENS_BUSCA = { relevancia: 'Mais relevantes', recentes: 'Mais recentes', antigas: 'Mais antigas', acervo: 'Pasta do acervo' };
 
   function linkBusca(consulta, escopo, ordem, pagina, filtro) {
     return '#/busca?q=' + encodeURIComponent(consulta) + (escopo && escopo !== arvore ? '&em=' + encodeURIComponent(escopo.caminho) : '') +
@@ -3969,7 +4023,7 @@
     var corpo = el('div', { class: 'busca-corpo' });
     trocar(app,
       trilha(noEscopo ? escopo : null, 'Busca'),
-      el('header', { class: 'cabeca' },
+      el('header', { class: 'cabeca' + (consulta ? ' da-busca' : '') },
         el('h1', null, consulta ? 'Resultados para “' + consulta + '”' : ondeBusca),
         criarBusca({ rotulo: ondeBusca + ' por número, ano ou palavras da ementa', valor: consulta, fixo: noEscopo ? escopo : null, filtro: filtro, dica: noEscopo ? ondeBusca : null }),
         noEscopo ? el('p', { class: 'escopo-linha' }, icone('pasta'), el('span', null, 'Só em ', el('strong', null, nomeDaPasta(escopo))),
@@ -3978,7 +4032,7 @@
 
     var itens = analisarConsulta(consulta);
     var melhor = consulta ? apelidos.get(semPontuacao(consulta)) : null;
-    var cartao = melhor ? el('a', { class: 'melhor', href: '#/d/' + codificar(melhor.caminho) },
+    var cartao = melhor ? el('a', { class: 'melhor', href: linkDeLeitura(melhor.caminho, TEM_PAGINA) },
       el('span', { class: 'melhor-rotulo' }, 'Talvez você procure'), el('strong', null, melhor.nome), el('span', { class: 'melhor-ref' }, melhor.ref), icone('seta-dir')) : null;
     if (!itens.length) {
       if (!consulta && !nav.inicial && !nav.restaurar) proximoFoco = '.busca-grande input';
@@ -4009,6 +4063,10 @@
     });
   }
 
+  // Em tela estreita os filtros abrem por um botão. A tela é refeita a cada escolha: enquanto a consulta
+  // for a mesma, eles (e a lista de pastas) seguem abertos.
+  var abertos = { consulta: null, pastas: false };
+
   // "Onde": do acervo inteiro até a pasta da busca e, abaixo dela, as subpastas que têm resultado.
   // Um clique estreita ou alarga a busca; em tela estreita a lista abre pelo botão.
   function refinar(b, escopo, consulta, ordem, filtro) {
@@ -4038,12 +4096,12 @@
       mais.remove();
       escondidos[0].querySelector('a').focus();
     } }, 'Mostrar mais ' + numeroBR(escondidos.length)) : null;
-    var alternar = el('button', { class: 'botao refinar-alternar', type: 'button', 'aria-expanded': 'false', onclick: function () {
-      var abrir = alternar.getAttribute('aria-expanded') !== 'true';
-      alternar.setAttribute('aria-expanded', String(abrir));
-      caixa.classList.toggle('aberta', abrir);
+    var alternar = el('button', { class: 'botao refinar-alternar', type: 'button', 'aria-expanded': String(abertos.pastas), onclick: function () {
+      abertos.pastas = !abertos.pastas;
+      alternar.setAttribute('aria-expanded', String(abertos.pastas));
+      caixa.classList.toggle('aberta', abertos.pastas);
     } }, icone('pasta'), 'Filtrar por pasta', icone('chevron'));
-    var caixa = el('nav', { class: 'refinar', 'aria-label': 'Filtrar os resultados por pasta' },
+    var caixa = el('nav', { class: 'refinar' + (abertos.pastas ? ' aberta' : ''), 'aria-label': 'Filtrar os resultados por pasta' },
       el('h2', { class: 'lateral-titulo' }, 'Onde'), alternar, el('div', { class: 'refinar-corpo' }, el('ul', null, linhas), mais));
     return caixa;
   }
@@ -4162,14 +4220,30 @@
     seletor.value = ordem;
     var lista = el('div', null, esqueleto('Carregando os resultados…', 4));
     var re = regexDestaque(b.itens);
-    trocar(alvo, cartao,
-      el('div', { class: 'busca-grade' },
-        refinar(b, escopo, consulta, ordem, filtro),
-        el('section', { class: 'resultados', 'aria-label': 'Resultados' },
-          el('div', { class: 'ferramentas' },
-            el('p', { class: 'contador' }, el('strong', null, numeroBR(total)), total === 1 ? ' norma' : ' normas', noEscopo ? ' em ' + nomeDaPasta(escopo) : ''),
-            total > 1 ? el('div', { class: 'rotulado em-linha' }, el('label', { for: 'ordem-busca' }, 'Ordenar por'), seletor) : null),
-          formularioDoFiltro(consulta, escopo, ordem, filtro), avisos, lista)));
+    if (abertos.consulta !== consulta) abertos = { consulta: null, pastas: false };
+    function abrirFiltros(sim) {
+      abertos.consulta = sim ? consulta : null;
+      grade.classList.toggle('aberta', sim);
+      alternar.setAttribute('aria-expanded', String(sim));
+    }
+    var escolhidos = (filtro.tipo ? 1 : 0) + (filtro.de || filtro.ate ? 1 : 0) + (filtro.vigor ? 1 : 0) + (noEscopo ? 1 : 0);
+    var alternar = el('button', { class: 'botao filtros-alternar', type: 'button', 'aria-expanded': String(!!abertos.consulta), 'aria-controls': 'filtros',
+      onclick: function () { abrirFiltros(!abertos.consulta); } }, icone('filtros'), 'Filtrar e ordenar',
+      escolhidos ? el('span', { class: 'conta' }, escolhidos, el('span', { class: 'visualmente-oculto' }, escolhidos === 1 ? ' filtro ligado' : ' filtros ligados')) : null);
+    var grade = el('div', { class: 'busca-grade' + (abertos.consulta ? ' aberta' : '') },
+      el('div', { class: 'contagem' },
+        el('p', { class: 'contador' }, el('strong', null, numeroBR(total)), total === 1 ? ' norma' : ' normas',
+          noEscopo ? el('span', { class: 'onde' }, ' em ' + nomeDaPasta(escopo)) : null), alternar),
+      el('div', { class: 'filtros', id: 'filtros' },
+        total > 1 ? el('div', { class: 'rotulado em-linha ordem' }, el('label', { for: 'ordem-busca' }, 'Ordenar por'), seletor) : null,
+        formularioDoFiltro(consulta, escopo, ordem, filtro), refinar(b, escopo, consulta, ordem, filtro),
+        el('button', { class: 'botao primario filtros-ver', type: 'button', onclick: function () {
+          abrirFiltros(false);
+          alternar.focus({ preventScroll: true });
+          grade.scrollIntoView({ block: 'start' });
+        } }, total === 1 ? 'Ver a norma' : 'Ver as ' + numeroBR(total) + ' normas')),
+      el('section', { class: 'resultados', 'aria-label': 'Resultados' }, avisos, lista));
+    trocar(alvo, cartao, grade);
 
     var ids = Array.prototype.slice.call(ordenados.subarray(pagina * POR_PAGINA, (pagina + 1) * POR_PAGINA));
     var pastas = new Map();
@@ -4185,7 +4259,7 @@
         if (doc[6] & (SEM_VIGOR | OCR | PENDENTE)) comSelo = true;
         ul.appendChild(itemNorma(f.caminho, doc, id - f.i, d, re, f));
       });
-      trocar(lista, comSelo ? legendaSelos() : null, ul,
+      trocar(lista, ul, comSelo ? legendaSelos() : null,
         paginacao(pagina, paginas, function (p) { return linkBusca(consulta, escopo, ordem, p, filtro); }));
       anunciar(plural(total, 'norma encontrada', 'normas encontradas') + (paginas > 1 ? '. Página ' + (pagina + 1) + ' de ' + numeroBR(paginas) + '.' : '.'));
       telaPronta(minha);
@@ -4238,10 +4312,12 @@
     var q = '', i = h.indexOf('?');
     if (i >= 0) { q = h.slice(i + 1); h = h.slice(0, i); }
     var params = new URLSearchParams(q);
+    var focar = !manterFoco;
+    manterFoco = false;
     // outro artigo ou outra seção da norma que já está na tela: só rola até lá
     if (h.indexOf('/d/') === 0 && docAberto && docAberto.pronto && docAberto.caminho === decodificar(h.slice(3))) {
       fecharFolhas();  // o sumário aberto em tela estreita ficaria por cima do trecho
-      if (nav.restaurar) docAberto.repor(nav.restaurar); else docAberto.irPara(params, true);
+      if (nav.restaurar) docAberto.repor(nav.restaurar); else docAberto.irPara(params, focar);
       return;
     }
     var minha = ++rota;

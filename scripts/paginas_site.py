@@ -36,6 +36,7 @@ MINIMO_DE_TEXTO = 200        # caracteres: abaixo disso a fonte não trouxe o te
 ARTIGOS_DE_LEI_ORGANICA = 30  # as câmaras cadastram com esse tipo emendas, leis comuns e até portarias; a menor de verdade tem 36 artigos
 RELACOES_MINIMAS = 3         # normas que mudam ou regulamentam outra: o corte das federais antigas
 RELACOES_VISTAS, RELACOES_NA_PAGINA = 8, 60
+TEXTO_LONGO = 4_000          # caracteres: umas seis telas de celular; daí em diante a página ganha o "Procurar no texto" (LONGO, em app.js)
 URLS_POR_MAPA = 45_000       # o protocolo aceita 50 mil por arquivo
 DESDE_A_CONSTITUICAO, DESDE_ATOS, DESDE_LOCAIS = "1988-10-05", "2023-01-01", "2026-01-01"
 LEIS = ("leis-ordinarias", "leis-complementares")
@@ -739,17 +740,15 @@ class Site:
         html = "".join((
             self.cabeca(raiz, n.caminho, titulo_da_aba, descricao, {"@context": "https://schema.org", "@graph": [lei, migalhas]}, "article",
                         f'<link rel="alternate" type="text/markdown" href="{a_(markdown)}">\n'),
-            self.topo(raiz), f'<div class="norma-atual" aria-hidden="true"><div class="env">{e_(codigo["nome"] if codigo else nome)}{barra}</div></div>\n<div class="doc">\n', trilha,
+            self.topo(raiz), f'<div class="norma-atual"><div class="env"><p aria-hidden="true">{e_(codigo["nome"] if codigo else nome)}{barra}</p></div></div>\n<div class="doc">\n', trilha,
             f'<header class="doc-cabeca">\n<p class="doc-meta">{meta}{self.selos(raiz, marcas)}</p>\n<h1>{h1}</h1>\n',
             f'<p class="ementa{" caixa-alta" if marcacao.caixa_alta(ementa) else ""}">{e_(ementa)}</p>\n' if ementa else "",
             self.avisos(n, raiz, campos, marcas, sofre, texto, corpo != inteiro),
-            '<div class="acoes">', externo(fonte, "Fonte oficial", raiz, "botao primario") if fonte else "",
-            f'<button class="botao" type="button" data-compartilhar hidden>{icone(raiz, "compartilhar")}Compartilhar</button>'
-            f'<button class="botao" type="button" data-copiar hidden>{icone(raiz, "link")}Copiar link</button>'
-            f'<a class="botao" href="{leitor}">{icone(raiz, "documento")}Citar e imprimir</a></div>\n',
+            # os outros botões dependem de JavaScript e saem de pagina.js: procurar no texto (se ele é longo), compartilhar, copiar, imprimir
+            f'<div class="acoes"{" data-longo" if len(corpo) >= TEXTO_LONGO else ""}>', externo(fonte, "Fonte oficial", raiz, "botao primario") if fonte else "", "</div>\n",
             self.relacoes(raiz, sofre, faz),
             f'<details class="detalhes{" seguinte" if sofre or faz else ""}"><summary>Detalhes da norma</summary><div class="detalhes-corpo"><dl class="ficha">{ficha}</dl>'
-            f'<ul class="links-fonte"><li>{externo(markdown, "Texto em Markdown", raiz)}</li><li>{externo(f"https://github.com/{self.repo}/blob/main/{codificar(n.caminho)}.md", "Arquivo e histórico no GitHub", raiz)}</li></ul></div></details>\n',
+            f'<ul class="links-fonte"><li><a href="{leitor}">Abrir no leitor do site</a></li><li>{externo(markdown, "Texto em Markdown", raiz)}</li><li>{externo(f"https://github.com/{self.repo}/blob/main/{codificar(n.caminho)}.md", "Arquivo e histórico no GitHub", raiz)}</li></ul></div></details>\n',
             f'</header>\n<div class="doc-corpo"><div class="doc-grade{"" if sumario else " sem-lateral"}">\n', sumario,
             f'<article class="texto{extenso}">\n', texto.html, "</article>\n</div></div>\n",
             f'<nav class="vizinhas" aria-label="Outras normas desta pasta">{lados}</nav>\n' if lados else "", "</div>\n", self.rodape(raiz)))
