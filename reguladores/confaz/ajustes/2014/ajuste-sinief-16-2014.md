@@ -5,7 +5,6 @@ tipo: "Ajuste SINIEF"
 numero: "16"
 data: 2014-08-26
 ementa: "Disciplina procedimentos fiscais para regularização de diferença no preço ou na quantidade de gás natural, em operações internas e interestaduais, transportados via modal dutoviário."
-revogada: null
 situacao_fonte: "Revogado, a partir de 01.09.21, pelo Ajuste SINIEF 22/21."
 versao_texto: "texto do portal do CONFAZ (www.confaz.fazenda.gov.br), com as notas de alteração, prorrogação e revogação que o portal acrescenta ao ato; não substitui a publicação no Diário Oficial da União"
 publicacao: "Publicado no DOU de 27.08.14, pelo Despacho 155/14 ."
@@ -13,6 +12,8 @@ data_publicacao: "2014-08-27"
 fonte: "https://www.confaz.fazenda.gov.br/legislacao/ajustes/2014/AJ_016_14"
 sha256_html_fonte: "6354756e9991a120403d3dd134621ca46e743b5d3747d232ef36dbe55d30da56"
 baixado_em: 2026-11-23
+situacao: "Revogado, a partir de 01.09.21, pelo Ajuste SINIEF 22/21"
+revogada: true
 ---
 # Ajuste SINIEF nº 16, de 26 de agosto de 2014
 

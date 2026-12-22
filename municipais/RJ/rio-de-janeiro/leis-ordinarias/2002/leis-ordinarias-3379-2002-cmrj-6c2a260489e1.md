@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/6C
 sha256_fonte: "7189341cf02aa2285d80a4590912ca45fb0e7f2335ded35ff3d69b1b2439090d"
 sha256_texto: "59182be5a54b8fe733d7eeab2c28c7978fbc270ef0d43ac62419d7fb69d15992"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 3379, de 27 de março de 2002

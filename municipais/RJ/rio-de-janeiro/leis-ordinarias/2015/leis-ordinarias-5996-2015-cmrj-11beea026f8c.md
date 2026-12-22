@@ -16,6 +16,7 @@ sha256_fonte: "2ffaaa23799972ed43e0dbaaf0c3195025883c267fc285541097a083c42f5466"
 sha256_texto: "ad812e95f217360d832297b900f58dc24097b172001ab86da1fc5346e96c608b"
 baixado_em: "2026-10-29"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Ordinária nº 5996, de 21 de outubro de 2015

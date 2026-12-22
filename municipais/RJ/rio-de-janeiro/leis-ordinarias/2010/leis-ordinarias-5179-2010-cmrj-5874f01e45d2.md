@@ -16,6 +16,7 @@ sha256_fonte: "e743ecd4a78e8db339e8bb2243924275d810464431c1caa89d59f8d51e627bdc"
 sha256_texto: "6aa584be25d94437e14401f654fbecf4661e68fc894a1f614b3daccda92dc65c"
 baixado_em: "2026-10-29"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Ordinária nº 5179, de 31 de maio de 2010

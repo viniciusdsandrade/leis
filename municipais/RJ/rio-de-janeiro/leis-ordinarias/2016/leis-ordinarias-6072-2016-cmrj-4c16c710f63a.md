@@ -16,6 +16,7 @@ sha256_fonte: "9cbc2c0b67dbb9ef3e8fddcee5ce56b992b5e0806d8255689713aa5582e9aee3"
 sha256_texto: "2c266a3115fc975ccc70bc6fb70469526bdce22fec0db2fab8360ec345a7c400"
 baixado_em: "2026-10-29"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Ordinária nº 6072, de 23 de maio de 2016

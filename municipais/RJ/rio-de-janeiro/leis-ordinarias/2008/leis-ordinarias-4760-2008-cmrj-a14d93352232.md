@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/A1
 sha256_fonte: "9fa11c96530594c2d158ec0dc4349dec1097ab5f096a8fb5c4003d04033e9690"
 sha256_texto: "d8082b377760e7e795535bf71c5f02f9f087d006f6587e340b3267d539c591be"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 4760, de 23 de janeiro de 2008

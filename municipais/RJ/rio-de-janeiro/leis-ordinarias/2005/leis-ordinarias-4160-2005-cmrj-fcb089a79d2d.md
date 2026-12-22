@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/FC
 sha256_fonte: "fea90884313f1b8b54faa4d2d3074eab5d26dc93da81393fc9ab43f8815646e2"
 sha256_texto: "f201c32b0dd164cec2aca91f3b0045bbb4c5090c172fac9a4ea07ea7455cee76"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 4160, de 30 de agosto de 2005

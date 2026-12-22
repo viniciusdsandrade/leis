@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/C0
 sha256_fonte: "b7e34294599583b463ee510f1b224581f1354c767796896eb7ba7fe3e63e7e6b"
 sha256_texto: "dd7ac25132853ab89157f8f089ea5415f5b27a0937621ff2f380a4d6417381f0"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 3001, de 13 de janeiro de 2000

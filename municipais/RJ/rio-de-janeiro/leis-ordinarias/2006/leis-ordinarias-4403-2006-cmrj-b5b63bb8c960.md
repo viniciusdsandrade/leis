@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/B5
 sha256_fonte: "70efc113933ee88a33873427c8ab06e2d843c63b9a674dae25e2c1d9c9ada029"
 sha256_texto: "1a19fa05e729c3544e4ed31f0128150c986735e977d22c44e7393ba8908e8503"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 4403, de 19 de setembro de 2006

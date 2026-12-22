@@ -16,6 +16,7 @@ sha256_fonte: "4ec4dd1db7f9ee9ef7d7541af51186a70224961879f529cb0875e2ba3fde04a7"
 sha256_texto: "103997c8b9b40f7b561bf14a5d2a1c62999d57a279e17bb089f402709a7bdbc8"
 baixado_em: "2026-10-29"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Ordinária nº 5496, de 1 de agosto de 2012

@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/3A
 sha256_fonte: "32eab21e8bfab7f3347c33df54be5bf6cc616b6b4584d0a36ccee6a025becd0a"
 sha256_texto: "eb05fdea014f711e0b5c8a60d8cfb3fe2f3e4a22a020c15119652729aca91eba"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 3471, de 16 de dezembro de 2002

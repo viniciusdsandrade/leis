@@ -16,6 +16,7 @@ sha256_fonte: "d57b29ee2fd152e35d844eb8c575d84669e69da6740f77cfcf31330afbfb19ff"
 sha256_texto: "5173f4e7f4bb173d9368bc479023bac6506e8c2291026142d7441b4a8361dafd"
 baixado_em: "2026-10-29"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Ordinária nº 5524, de 25 de setembro de 2012

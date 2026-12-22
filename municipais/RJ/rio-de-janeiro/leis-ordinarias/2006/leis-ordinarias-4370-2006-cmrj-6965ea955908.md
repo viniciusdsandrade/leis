@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/69
 sha256_fonte: "611108bb545103458dce4d675b30373aaf423385bdaa9f9e485796d3f89da4ef"
 sha256_texto: "f5d2291f7ee3014e829c6f8acef5784bbc1fab6b9020a02db7b2170450d29b57"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 4370, de 6 de junho de 2006

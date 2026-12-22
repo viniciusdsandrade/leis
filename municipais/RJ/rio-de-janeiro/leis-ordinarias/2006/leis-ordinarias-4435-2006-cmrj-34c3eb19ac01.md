@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/34
 sha256_fonte: "27238015d00f68488c352f13146fc09f44872ee4dd9561cf7b4b82c0799a66af"
 sha256_texto: "6f48b011dcb4a92a4575a943e6d73e092181c8368f2e2a4f2d2930d56de95e29"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 4435, de 14 de dezembro de 2006

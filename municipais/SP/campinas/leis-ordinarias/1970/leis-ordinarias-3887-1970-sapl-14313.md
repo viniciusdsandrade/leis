@@ -13,6 +13,8 @@ fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/19
 sha256_fonte: "513d4fe6a139ecd8c0e16692442491cc9facbe17a9520769b25c1d344acf26c5"
 sha256_texto: "89340883398a7aa301e794eccf96713c85d5d40184c051019b580a59e639644e"
 baixado_em: "2026-10-30"
+situacao: "Revogada pela Lei nº 4.025"
+revogada: true
 ---
 
 # Lei nº 3.887, de 04 de setembro de 1970

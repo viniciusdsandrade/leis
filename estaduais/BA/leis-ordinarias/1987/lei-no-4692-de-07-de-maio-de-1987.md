@@ -9,6 +9,8 @@ versao_texto: "texto do Portal de Legislação da Bahia"
 publicacao: ""
 fonte: "https://www.legislabahia.ba.gov.br/documentos/lei-no-4692-de-07-de-maio-de-1987"
 baixado_em: 2026-10-13
+situacao: "Revogada pelo art. 74 da Lei nº 4.800, de 22 de agosto de 1988"
+revogada: true
 ---
 # Lei Ordinária nº 4692, de 07/05/1987
 

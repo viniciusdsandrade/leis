@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/8A
 sha256_fonte: "f1bff208a6675932ed84bf691811526d9d45cb21f5804b31dfa6ce724f46f0c2"
 sha256_texto: "5d0b0ef73b60ecd31551fed0279d0b69278d10ca6381debc852b44f81c3a2512"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 4520, de 29 de maio de 2007

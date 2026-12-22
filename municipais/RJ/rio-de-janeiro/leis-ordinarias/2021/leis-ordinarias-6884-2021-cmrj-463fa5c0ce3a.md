@@ -16,6 +16,7 @@ sha256_fonte: "a5a666abc0285db0468ffc2ff8d6267a97c6c29bf063662cbf4df04f6c4ef98a"
 sha256_texto: "0505efd4e900917c19b7802009f9526ced449325ef34f237c27a78a71e5f499b"
 baixado_em: "2026-10-29"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Ordinária nº 6884, de 26 de abril de 2021

@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/5D
 sha256_fonte: "0d4664ee9a4c358db5a74adffcb4fdbe7c720c5f7664c2c29aeaa27ded8860c4"
 sha256_texto: "299b1eba5f43f907f8d2be92e7979b7b4df915d06a193b3d1cbebc2f5c3985d2"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 4445, de 22 de dezembro de 2006

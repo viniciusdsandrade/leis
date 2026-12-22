@@ -16,6 +16,7 @@ sha256_fonte: "99be2d926f5ed3c12abb5afef216c309772ec786a26548632e92da056e050aad"
 sha256_texto: "a4c70a509f6efaa7667c519d14feadd39eb4d0fa7f55e59539b6dc225890d440"
 baixado_em: "2026-10-29"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Ordinária nº 5404, de 16 de maio de 2012

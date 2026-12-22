@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/F2
 sha256_fonte: "6cfdf16e416743fcb2120e950500539d86f94023c7cdf5498c17cb6f7a3e35e8"
 sha256_texto: "3acb0baeedcabddfa346053d4493b9e82371eed23cb4cdf561a4617bad9ae867"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 2723, de 15 de dezembro de 1998

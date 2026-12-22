@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/7B
 sha256_fonte: "15616955dceb57272e2425d9eb879272a7e220b82decfc5c4b84e0328f96fc71"
 sha256_texto: "92398ab8454f5897364ef810e8e76a37037482a26252c1cdfce0e20b80228ff6"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 4424, de 14 de dezembro de 2006

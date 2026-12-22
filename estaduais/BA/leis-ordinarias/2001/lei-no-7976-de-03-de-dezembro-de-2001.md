@@ -9,6 +9,8 @@ versao_texto: "texto do Portal de Legislação da Bahia"
 publicacao: ""
 fonte: "https://www.legislabahia.ba.gov.br/documentos/lei-no-7976-de-03-de-dezembro-de-2001"
 baixado_em: 2026-10-13
+situacao: "Revogada pelo art. 42 da Lei nº 13.205, de 17 de dezembro de 2014"
+revogada: true
 ---
 # Lei Ordinária nº 7976, de 03/12/2001
 

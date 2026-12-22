@@ -13,6 +13,8 @@ fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/19
 sha256_fonte: "45a3b1258b581eea64718c2ecfabb2af7d6f26f7d5ab1f2cdd3d0f64502c5ad6"
 sha256_texto: "f08c6022cc50df644f29cc5b11e2965333f90693917b41c1cd8b446c47eae73c"
 baixado_em: "2026-10-30"
+situacao: "Revogada pela Lei n° 4.990/74"
+revogada: true
 ---
 
 # Lei nº 3.908, de 05 de outubro de 1970

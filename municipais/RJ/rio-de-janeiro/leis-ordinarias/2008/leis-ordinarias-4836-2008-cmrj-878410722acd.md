@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/87
 sha256_fonte: "03086e9279f476141160e4541ea20ea702bfd5071c675708f999ccb99992091f"
 sha256_texto: "89630762aedd0d23f11cd20629df12c5c1d41d6acd4acbbbfca71d868357e823"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 4836, de 15 de maio de 2008

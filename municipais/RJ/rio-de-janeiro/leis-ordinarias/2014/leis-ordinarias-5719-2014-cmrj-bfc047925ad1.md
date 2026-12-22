@@ -16,6 +16,7 @@ sha256_fonte: "12f92ad6940d74cc93e0b5a02293ec6d2ec55e9c078ba650ed69a3a2dd3c75b5"
 sha256_texto: "8c3f2f8deceefc86c2e8c6d861f7ae4b1d5bfecb7b766992e5efc7e9da06fa1b"
 baixado_em: "2026-10-29"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Ordinária nº 5719, de 31 de março de 2014

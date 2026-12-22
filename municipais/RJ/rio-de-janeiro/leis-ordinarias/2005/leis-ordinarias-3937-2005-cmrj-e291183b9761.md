@@ -16,6 +16,7 @@ sha256_fonte: "f7a39ff53d85495a40115f867e2378867756e92d8ef667f3c021d1e35b5bcd40"
 sha256_texto: "3d23232d58eee0e737b98c0c26f55d5036ec110bf15c1793969427a8d6913f52"
 baixado_em: "2026-10-29"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Ordinária nº 3937, de 15 de março de 2005

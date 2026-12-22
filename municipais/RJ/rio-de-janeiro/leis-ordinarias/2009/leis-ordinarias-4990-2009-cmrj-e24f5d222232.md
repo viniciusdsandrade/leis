@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/E2
 sha256_fonte: "79c4a0bee8b14ca1d9f07ed837b7495a437f8b86992d867a45883430a17e36a1"
 sha256_texto: "2eed56b9861e69e7e9ee9a71f96f7dcb4fbe94670f4e0df5fc706e4341d4516b"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 4990, de 22 de janeiro de 2009

@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/6E
 sha256_fonte: "cf91a11051318d7d39231033b5453bedd633511f82484b57f220f264e1ba96de"
 sha256_texto: "7431d299b390d7e11337b27c465384d5624e0e6d52591bef48af175a287344b0"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 2823, de 22 de junho de 1999

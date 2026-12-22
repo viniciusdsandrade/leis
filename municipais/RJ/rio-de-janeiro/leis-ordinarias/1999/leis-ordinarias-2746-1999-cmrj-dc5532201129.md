@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/DC
 sha256_fonte: "6ede9bfe7bcca87196814936a61e88a2a6c211049328ddbb80daa48a0cc64a6b"
 sha256_texto: "f2466902f3475fc863e61fbc25ffd319b968ae6ff88da034b3807954a561bdb4"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 2746, de 16 de março de 1999

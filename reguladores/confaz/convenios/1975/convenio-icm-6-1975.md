@@ -5,7 +5,6 @@ tipo: "Convênio ICM"
 numero: "6"
 data: 1975-04-15
 ementa: "Concede isenção do ICM nas saídas de produtos classificados nas posições 73.26.01.00, 73.14.01.01 e 87.01.00.00 e nas saídas de máquinas e implementos agrícolas."
-revogada: null
 situacao_fonte: "Revogado a partir de 01.01.85 pelo Conv. ICM 20/84."
 versao_texto: "texto do portal do CONFAZ (www.confaz.fazenda.gov.br), com as notas de alteração, prorrogação e revogação que o portal acrescenta ao ato; não substitui a publicação no Diário Oficial da União"
 publicacao: "Publicado no DOU de 23.04.75."
@@ -13,6 +12,8 @@ data_publicacao: "1975-04-23"
 fonte: "https://www.confaz.fazenda.gov.br/legislacao/convenios/1975/CV006_75"
 sha256_html_fonte: "da35ae49fdd866c67fe3a1348a17850f5cdaff1dc0df1216530561e45e22bf9c"
 baixado_em: 2026-11-23
+situacao: "Revogado a partir de 01.01.85 pelo Conv. ICM"
+revogada: true
 ---
 # Convênio ICM nº 6, de 15 de abril de 1975
 

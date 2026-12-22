@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/C3
 sha256_fonte: "c22e105062ef113c2bba940599cc98f11fe09b69e00e1e5e093215f892aa3bb7"
 sha256_texto: "95a302d5d8d46963a0bbe59b681f9bac36f51eeadaef1043aae030717a349b3a"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 5062, de 29 de junho de 2009

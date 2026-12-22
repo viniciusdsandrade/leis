@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/9F
 sha256_fonte: "b33e028ee0b51784307b806064ea71d67b4a86c1a71c457d03bf0694c0b5c624"
 sha256_texto: "1053749b324ba389a4e2fc811ff647de7c262b2f1959f5cded9147464b55f197"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 2892, de 18 de outubro de 1999

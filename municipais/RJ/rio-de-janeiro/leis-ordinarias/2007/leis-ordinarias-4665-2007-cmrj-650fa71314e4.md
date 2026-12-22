@@ -16,6 +16,7 @@ sha256_fonte: "bd6d03b5d04cd35070939eced3fd7b78fef0d76a6dd14197c02a57e18129f816"
 sha256_texto: "dc3c33b3255f054e825e0981c585a0b22f7e9a30b2f4ffee2ebe2fcba906dadd"
 baixado_em: "2026-10-29"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Ordinária nº 4665, de 2 de outubro de 2007

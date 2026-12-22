@@ -16,6 +16,7 @@ sha256_fonte: "89432ce8e2eb0bbe39c73019838165874349d1eecaf98a369bb5829957861fa9"
 sha256_texto: "29179fd42abf87b23fd560df6629d9a32eee216b35a18d0fb344cc201387ddb0"
 baixado_em: "2026-10-29"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Ordinária nº 3248, de 11 de julho de 2001

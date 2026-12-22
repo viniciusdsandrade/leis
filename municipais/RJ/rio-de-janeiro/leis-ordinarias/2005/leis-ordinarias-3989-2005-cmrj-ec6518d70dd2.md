@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/EC
 sha256_fonte: "e0dcc1fd76b92abab522f762888d97eb7d26438b6367c0002058aec17bff2a39"
 sha256_texto: "1c59870663a19b2a5d51828b4f123093f0a931baa70623f19e6ca47beaec00db"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 3989, de 12 de abril de 2005

@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/2B
 sha256_fonte: "f65d61d7740c51b87697990cba69af6c21c07d6702750d88bea075c027902cbd"
 sha256_texto: "0c04778292d82e89a00c2a4894ea4322be0e9c10e86689a7968e37180ce7c861"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 3105, de 13 de setembro de 2000

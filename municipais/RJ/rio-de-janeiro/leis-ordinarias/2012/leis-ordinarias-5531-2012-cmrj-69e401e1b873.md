@@ -16,6 +16,7 @@ sha256_fonte: "c4d5c77f60cae163df4918949abb6bb7eed5a3b59940f7487cb3f3ffba33f5fe"
 sha256_texto: "c84a4fa476d03ba91abc7b8fa602785f230bcc560cdee2663c5267fdc8884d0e"
 baixado_em: "2026-10-29"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Ordinária nº 5531, de 25 de setembro de 2012

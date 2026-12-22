@@ -16,6 +16,7 @@ sha256_fonte: "c3d6aa14c9ccb229a5f504b81905a2410340c9de308a0cab69c24038bdf2e325"
 sha256_texto: "bbb1177c7132c4622f58d57ebec4c9b62f65b0e3c7171762a5795edf28871438"
 baixado_em: "2026-10-29"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Ordinária nº 5252, de 25 de março de 2011

@@ -13,6 +13,8 @@ fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/19
 sha256_fonte: "70fc5a4aeea37caeae3fe855f23c523a2442ab70b1b2d1d54eefa8a8f6f77385"
 sha256_texto: "f250f27c5ea62643b60cf3a55e50f2ef49414f8b4ec63e489fb180f65116d337"
 baixado_em: "2026-10-30"
+situacao: "Revogada pela Lei 1.525/ ver Lei 1.487/56"
+revogada: true
 ---
 
 # Lei nº 1.459, de 27 de abril de 1956

@@ -16,6 +16,7 @@ sha256_fonte: "c198d517d32ecd0d1094484bc202a11b00c721b2ff1de56d0b96bd5357f1150d"
 sha256_texto: "5a31f673209bb2cd2534406b1183ba9d614441b453d4b85753c5d7335e4b7c7c"
 baixado_em: "2026-10-29"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Ordinária nº 5518, de 14 de setembro de 2012

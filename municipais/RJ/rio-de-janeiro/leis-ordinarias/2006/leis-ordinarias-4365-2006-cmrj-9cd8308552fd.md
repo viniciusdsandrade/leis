@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/9C
 sha256_fonte: "a2f992988abb41d32ab2129efb655664a59162036c4d0a1cfe6d130c86786ff6"
 sha256_texto: "2f675767891572dae944f19713c1e9848487dca5254fe0cac4258438c0070fd8"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 4365, de 31 de maio de 2006

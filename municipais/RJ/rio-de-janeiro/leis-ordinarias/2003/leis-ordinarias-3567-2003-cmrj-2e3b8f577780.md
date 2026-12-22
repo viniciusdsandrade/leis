@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/2E
 sha256_fonte: "66abe63c259b727d6d4fe9aa85830bbccbe1914f8b9489e663861c2121e326e0"
 sha256_texto: "6c44361ba6226d21caf56ed53dc82dac0d30504055b6ebcea006ed5f69e44ca9"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 3567, de 22 de maio de 2003

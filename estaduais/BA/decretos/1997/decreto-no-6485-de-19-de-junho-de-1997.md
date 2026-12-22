@@ -9,6 +9,8 @@ publicacao: ""
 versao_texto: "texto do Portal de Legislação da Bahia"
 fonte: "https://www.legislabahia.ba.gov.br/documentos/decreto-no-6485-de-19-de-junho-de-1997"
 baixado_em: 2026-10-16
+situacao: "Revogado pelo art. 3º do Decreto nº 7.036, de 20 de novembro de 1997"
+revogada: true
 ---
 # Decreto nº 6485, de 19/06/1997
 

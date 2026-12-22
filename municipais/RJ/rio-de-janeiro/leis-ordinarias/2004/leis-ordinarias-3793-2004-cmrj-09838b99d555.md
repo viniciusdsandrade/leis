@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/09
 sha256_fonte: "4361c12602c111266434d9ec1793745204f0d6da4c393c4c8ce67223340ceb32"
 sha256_texto: "a1842725125b0afefc01960d7556a3b18205452ec854ddd022222f1ca987e5b8"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 3793, de 6 de julho de 2004

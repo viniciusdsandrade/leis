@@ -13,6 +13,8 @@ fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/19
 sha256_fonte: "c889266e2272ec49d0665a33604e840a2d8c0feb725ae1b6301bca880623edbb"
 sha256_texto: "5abcd70023bb8580b26133e46ce7e37b31d4a0b6c7383e833aecc79d977afaed"
 baixado_em: "2026-10-30"
+situacao: "Revogada pela Lei n.º 3370, de 29 de outubro de 1965"
+revogada: true
 ---
 
 # Lei nº 2.421, de 11 de março de 1961

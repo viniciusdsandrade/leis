@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/00
 sha256_fonte: "4d38b90b945c7fc99ce5fb39bc67fab30479be20c19b05d93ab2960cade9dac4"
 sha256_texto: "f5cfa8a0270f0577d888595fe7d26bcc5909b40498e3172d641a2ad84ff07fc7"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 3554, de 13 de maio de 2003

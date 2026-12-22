@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/4E
 sha256_fonte: "38472a1c68a0eab2f5ddce9e694e069cffdc28e7dba214ab4fc96a05e9d541ca"
 sha256_texto: "bb41d1c86ebe960658df3b0bf88e2277d5a00ba86f91b0cd8a4728fd3414e7e6"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 5541, de 7 de novembro de 2012

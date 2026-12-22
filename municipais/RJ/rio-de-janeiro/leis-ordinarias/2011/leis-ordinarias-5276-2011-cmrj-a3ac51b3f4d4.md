@@ -16,6 +16,7 @@ sha256_fonte: "0c2f033307ad081b1dc62edb47a198ad4dff032c7ad59cf76f0e5570c62a7a02"
 sha256_texto: "6cff957780fc832d28504eb7988263dd9390cc5eee99f950072ea0e41d8a4fae"
 baixado_em: "2026-10-29"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Ordinária nº 5276, de 27 de junho de 2011

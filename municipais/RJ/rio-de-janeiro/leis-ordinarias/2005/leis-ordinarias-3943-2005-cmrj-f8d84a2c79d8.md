@@ -16,6 +16,7 @@ sha256_fonte: "5c9a3f7e5aca29a3e57f1f582c7903941f502d5ce83c79e24ba7b402b6230ef3"
 sha256_texto: "dded005d684fef22742382ae462fbccf7c9c869589984a715768a23c51009493"
 baixado_em: "2026-10-29"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Ordinária nº 3943, de 16 de março de 2005

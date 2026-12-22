@@ -16,6 +16,7 @@ sha256_fonte: "42497506ba8f327cf10d6bd14af3d5e9a244bb32558652acff1373477472c4d5"
 sha256_texto: "c05a08d45fb388fff6cab3cea0d6e9ca51f71726503533e5a877df8f6b5c9986"
 baixado_em: "2026-10-28"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Complementar nº 153, de 30 de março de 2015

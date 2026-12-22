@@ -16,6 +16,7 @@ sha256_fonte: "c0e854a409b730a8758b3a8438d45d8b8be19176b4197ec5a8a2dfeef67e9faa"
 sha256_texto: "94beaa1e792fb78bab4a8ccf0e035203038c047d76e0582eacba99b7ad4d0a3e"
 baixado_em: "2026-10-29"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Ordinária nº 3795, de 6 de julho de 2004

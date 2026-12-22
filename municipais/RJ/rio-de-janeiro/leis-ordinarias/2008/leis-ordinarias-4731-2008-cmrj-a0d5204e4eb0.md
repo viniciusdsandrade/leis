@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/A0
 sha256_fonte: "1ad5b05e4ecc7ce30c798d3d5df335ac2a31a660e47c81b47ecb71f77424a6a0"
 sha256_texto: "bd108d1242a5cf23275fc2e34cdba17d94804c56fecfb3390bafb94590511eaf"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 4731, de 4 de janeiro de 2008

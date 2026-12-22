@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/A0
 sha256_fonte: "6d14de62b8551ff58c15e6e512430bf0b31154c85efaf4ff5ae223a87b01a3d3"
 sha256_texto: "bbef5cff238e6384af582f741da4bc92dc2baac5e0e9322c5376a79bdc9ef84c"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 4526, de 14 de junho de 2007

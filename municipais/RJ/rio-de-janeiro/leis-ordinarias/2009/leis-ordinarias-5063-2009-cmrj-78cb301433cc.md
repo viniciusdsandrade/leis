@@ -16,6 +16,7 @@ sha256_fonte: "7f3b484c1acd0804891f9851ed13139ebeb405b072e9fe2edf9171ce052362bd"
 sha256_texto: "c132faa655b91661b4939d2bf82fe75fc67baccdb4573cfb01c1dc8d4fa553f1"
 baixado_em: "2026-10-29"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Ordinária nº 5063, de 30 de junho de 2009

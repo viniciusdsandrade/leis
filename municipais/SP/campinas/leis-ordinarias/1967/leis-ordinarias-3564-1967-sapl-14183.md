@@ -13,6 +13,8 @@ fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/19
 sha256_fonte: "dee665d9e67d3e6fdffee7d8f770d49a6b525e12a4a1b5137e3d7faaad510a25"
 sha256_texto: "640dbdfb1c926b5b58edff0abc6e9b876e0de845580054ccd6303da2115ed90d"
 baixado_em: "2026-10-30"
+situacao: "Revogado pela Lei nº 3.980"
+revogada: true
 ---
 
 # Lei nº 3.564, de 21 de fevereiro de 1967

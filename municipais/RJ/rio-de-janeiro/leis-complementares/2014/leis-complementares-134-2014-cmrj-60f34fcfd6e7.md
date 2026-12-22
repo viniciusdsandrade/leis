@@ -16,6 +16,7 @@ sha256_fonte: "21567ab3b870af4cb52cb39bd5133c61fcdd63fe3f8b5b98029d5c1b6f4557bf"
 sha256_texto: "611e91166ef1952ab0924c41da64a76938ba58c2a0e5b761c21d694880f5325f"
 baixado_em: "2026-10-28"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Complementar nº 134, de 24 de março de 2014

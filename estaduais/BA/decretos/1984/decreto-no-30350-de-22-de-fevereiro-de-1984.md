@@ -9,6 +9,8 @@ publicacao: ""
 versao_texto: "texto do Portal de Legislação da Bahia"
 fonte: "https://www.legislabahia.ba.gov.br/documentos/decreto-no-30350-de-22-de-fevereiro-de-1984"
 baixado_em: 2026-10-16
+situacao: "Revogado pelo Decreto nº 32.948 de 17 de março de 1986"
+revogada: true
 ---
 # Decreto nº 30350, de 22/02/1984
 

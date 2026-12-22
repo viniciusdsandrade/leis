@@ -13,6 +13,8 @@ fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/19
 sha256_fonte: "5a06179bbce7ad709625914a5ca4c8b6f8202f1723b3c0f021b3d252dccfc814"
 sha256_texto: "ac97d1e091cb2cde224e90806764a4bd077fb6cfdbe7a1a1a1022c9d57f3a21b"
 baixado_em: "2026-10-30"
+situacao: "Revogada pela Lei 9724"
+revogada: true
 ---
 
 # Lei nº 9.631, de 15 de janeiro de 1998

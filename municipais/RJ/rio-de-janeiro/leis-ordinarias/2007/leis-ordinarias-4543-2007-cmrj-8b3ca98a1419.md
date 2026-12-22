@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/8B
 sha256_fonte: "909cc3ca816d2ca4a9b630cb54a5e13e7a2af30f77eac20bf555f30d715146eb"
 sha256_texto: "f64b6d75816de33c40159f0ef795fd14a7d435a575932a09343800991b0a1d04"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 4543, de 9 de julho de 2007

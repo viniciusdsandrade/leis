@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/C7
 sha256_fonte: "1ad262586ffff0bb1336acd7fa22ea6187f10634ab6d53220e2b4885467ff1ea"
 sha256_texto: "2c358e268df552f846cdb59ad66ac3a9ab813c026e08c286d6b64693fd5ee81f"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 4176, de 2 de setembro de 2005

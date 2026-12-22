@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/F7
 sha256_fonte: "e55cf51d1bc58185b313e05b5b74815dd1ce7513d33e52f5bf6d11dad33f2cbc"
 sha256_texto: "9c73fa2c6f7a797edbf81a1f9e70c0493f9e9cc4b91fe5a264c3dad45bfdd9e3"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 2965, de 7 de janeiro de 2000

@@ -16,6 +16,7 @@ sha256_fonte: "5d8e0c6e2388f8dd52190f812a8b17088c64c8f7ac3c0b2a9fe3f34f4d362a42"
 sha256_texto: "71f6b50385ffd5268955f4f8a9d8b267c6967ca12800a2561a41ac093e04d39f"
 baixado_em: "2026-10-29"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Ordinária nº 4802, de 2 de abril de 2008

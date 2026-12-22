@@ -9,6 +9,8 @@ versao_texto: "texto do Portal de Legislação da Bahia"
 publicacao: ""
 fonte: "https://www.legislabahia.ba.gov.br/documentos/lei-no-820-de-26-de-maio-de-1956"
 baixado_em: 2026-10-13
+situacao: "Revogada pelo art. 4º da Lei nº 7.131, de 10 de junho de 1997"
+revogada: true
 ---
 # Lei Ordinária nº 820, de 26/05/1956
 

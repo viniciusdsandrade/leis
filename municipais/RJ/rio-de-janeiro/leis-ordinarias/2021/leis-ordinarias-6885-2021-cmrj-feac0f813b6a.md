@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/FE
 sha256_fonte: "1fc7ddc7425aa9a7b2b93c3107f925e7d369089f372dbc2ddad5212e37124518"
 sha256_texto: "4654f9b8be64e90a5f119dcd0093748528fa4be8bfda849cab25d636cb9d90ce"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 6885, de 26 de abril de 2021

@@ -16,6 +16,7 @@ sha256_fonte: "5d4a5f02395e11d9c3423a815d6ec3ab5481be2de8af8f1d925667d61126a0e6"
 sha256_texto: "56b68a0010811caddecdae34ed4e4aaef7d612a2901d0dda18280c12e17ed3c1"
 baixado_em: "2026-10-29"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Ordinária nº 4585, de 18 de setembro de 2007

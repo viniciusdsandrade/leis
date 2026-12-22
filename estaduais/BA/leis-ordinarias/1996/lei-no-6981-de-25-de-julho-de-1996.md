@@ -9,6 +9,8 @@ versao_texto: "texto do Portal de Legislação da Bahia"
 publicacao: ""
 fonte: "https://www.legislabahia.ba.gov.br/documentos/lei-no-6981-de-25-de-julho-de-1996"
 baixado_em: 2026-10-13
+situacao: "Revogada pelo art. 24 da Lei nº 11.043, de 09 de maio de 2008"
+revogada: true
 ---
 # Lei Ordinária nº 6981, de 25/07/1996
 

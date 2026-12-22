@@ -16,6 +16,7 @@ sha256_fonte: "74dbb06a2e575768fa902cc7af67cb50fd982efb41afe7a2a4fc1a1d31c52ed7"
 sha256_texto: "c7085fb40bf850f8beadd807402eea02c52069b235c1b219cc7d70158caa33f8"
 baixado_em: "2026-10-29"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Ordinária nº 4479, de 21 de março de 2007

@@ -13,6 +13,8 @@ fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/19
 sha256_fonte: "f89a28258ea9e7c644f9d07ae22147fbd05306202b8fd4e236547553794dde27"
 sha256_texto: "0093a32004177080ee6ba6d0458de9245f2160312cd1ddaade275d1838b4e893"
 baixado_em: "2026-10-30"
+situacao: "Revogada pela Lei 5870"
+revogada: true
 ---
 
 # Lei nº 5.478, de 09 de outubro de 1984

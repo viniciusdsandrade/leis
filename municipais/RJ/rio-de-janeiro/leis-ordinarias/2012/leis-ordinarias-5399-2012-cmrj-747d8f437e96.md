@@ -16,6 +16,7 @@ sha256_fonte: "c760208ce7abc7070b45825d94e00c461ec38135e15a5fc8c1658b2311b2b1f6"
 sha256_texto: "f838f3b5b55866e1ad4fbd3d5639e6099e68b6fa45bf6b5b19ebd69be3879bb8"
 baixado_em: "2026-10-29"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Ordinária nº 5399, de 10 de maio de 2012

@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/B7
 sha256_fonte: "de702d25c5ba2d09ce462aadddad5382733ec6ff5e0c6d84a943826d7699b03c"
 sha256_texto: "74849b479958a52a3c355718d473973c0337718f18f2e226f7831718f359da92"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 3963, de 31 de março de 2005

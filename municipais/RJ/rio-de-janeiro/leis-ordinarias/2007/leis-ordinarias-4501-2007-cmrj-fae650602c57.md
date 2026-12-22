@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/FA
 sha256_fonte: "af7cb270066fbaad77848720ed88b0e9ba303644468ed2678501a48bcef4ea30"
 sha256_texto: "fb103e8aee6d26ddd5875366cfb2ed5f5d7c53d3061392c5538a9183f39ad244"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 4501, de 17 de maio de 2007

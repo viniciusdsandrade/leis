@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/9F
 sha256_fonte: "7767225af96c94773e649fe1cfec1adcc9ce6b44789a548f6950a193980deb71"
 sha256_texto: "8cba15857c666a9231d84daa4f592385dc5d0edfff907ca8f5fcd3c1e1586d12"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 4260, de 9 de janeiro de 2006

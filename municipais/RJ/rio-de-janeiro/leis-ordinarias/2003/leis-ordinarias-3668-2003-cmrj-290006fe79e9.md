@@ -16,6 +16,7 @@ sha256_fonte: "f01576c7618ff89e0656301b08880416ac472cbb440d28c6b54262e2be233721"
 sha256_texto: "d445cafee5b99bd6f1352e76c7a3c2906548ffbb34fafb309d8446c25ee4ef87"
 baixado_em: "2026-10-29"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Ordinária nº 3668, de 24 de outubro de 2003

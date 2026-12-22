@@ -16,6 +16,7 @@ sha256_fonte: "9a9767fedce2744e5f9a4b575cd1e50f2102b25e4ee1de4142fac7a9f385815a"
 sha256_texto: "bc0421ae157770b19d45b19e3e213ca288e2b55912443cfd30f81fd392561072"
 baixado_em: "2026-10-29"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Ordinária nº 4131, de 18 de julho de 2005

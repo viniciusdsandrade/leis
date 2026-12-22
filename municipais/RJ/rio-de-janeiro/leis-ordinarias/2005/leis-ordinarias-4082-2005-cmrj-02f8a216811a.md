@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/02
 sha256_fonte: "73b7f51d8417dcfb797c4b1f5f94e4240b1569108558626e244a5dd003d5efeb"
 sha256_texto: "572cad82899f3df3d4fc4a53a562bc63bdfd35f2c8f538203142594efb558d7e"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 4082, de 24 de maio de 2005

@@ -9,6 +9,8 @@ versao_texto: "texto do Portal de Legislação da Bahia"
 publicacao: ""
 fonte: "https://www.legislabahia.ba.gov.br/documentos/lei-no-4793-de-25-de-julho-de-1988"
 baixado_em: 2026-10-13
+situacao: "Revogada pelo art. 57 da Lei nº 8.352, de 02 de setembro de 2002"
+revogada: true
 ---
 # Lei Ordinária nº 4793, de 25/07/1988
 

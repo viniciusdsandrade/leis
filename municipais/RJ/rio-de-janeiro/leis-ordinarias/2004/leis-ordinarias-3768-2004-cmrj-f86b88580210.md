@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/F8
 sha256_fonte: "54feaefb2695394233b67d3f374b84546df3bf1602d1b97a5f7efa1ecc52ff76"
 sha256_texto: "97065f502ecb283be93d44fa3bbc16e879e382a4b7899f7ae3a0d3312da1fdd2"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 3768, de 4 de junho de 2004

@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/59
 sha256_fonte: "b05e56880187204bc9340a53b2a6e1f6c3083269e42aa00ee6bb319347bc3c81"
 sha256_texto: "9237fe8e97082cb2d2b6a3f31c4d441cd90fead0dc3e1d7dad460fc1c0ab3a44"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 2821, de 21 de junho de 1999

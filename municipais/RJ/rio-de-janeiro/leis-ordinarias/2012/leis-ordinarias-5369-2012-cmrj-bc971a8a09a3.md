@@ -16,6 +16,7 @@ sha256_fonte: "ca9621d7e474c305e7c1baffbf2067d6eefbe8b2360aeb4b2ec868d1546096a7"
 sha256_texto: "6d8b0b8ba7b3f8d0619a91ce903811840254eabf99f8b264aed7e43cc7e8f088"
 baixado_em: "2026-10-29"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Ordinária nº 5369, de 27 de março de 2012

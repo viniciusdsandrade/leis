@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/33
 sha256_fonte: "5fbc265aff9d9e8c26c0e0e6381717b2c98f1f38d6bb6ace3c41ed5f83f4e1e8"
 sha256_texto: "266e0edba4401ff01f48d925e09762cdd0c1d852e792677bfb9da25ae0148a6c"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 3467, de 12 de dezembro de 2002

@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/7B
 sha256_fonte: "e9b3bdcb33e8eec447b18dca0543ca66168c7fd7c99a87fcb33b65d946d5a4c9"
 sha256_texto: "4c0caae69906b7a3fa041996989edde6be2867b7e4a8ed006a1125e96b620df2"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 4891, de 9 de setembro de 2008

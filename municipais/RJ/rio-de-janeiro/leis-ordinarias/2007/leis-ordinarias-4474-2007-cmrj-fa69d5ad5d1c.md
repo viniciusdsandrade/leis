@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/FA
 sha256_fonte: "6660024617b44041e1c3e53f476c5f5e83fa4adec97a37073d21add8ca3c2f72"
 sha256_texto: "ca84704c6abe0e94af53fd04b710e67c29f5839c7144a0ad6f058cd8162351bb"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 4474, de 16 de janeiro de 2007

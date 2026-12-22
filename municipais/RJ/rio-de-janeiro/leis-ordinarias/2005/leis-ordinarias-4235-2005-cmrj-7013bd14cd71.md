@@ -16,6 +16,7 @@ sha256_fonte: "143156dad2a8eb098c623f5a971e03efe9dfcb474767254e5dc2a9863e687a91"
 sha256_texto: "ab05368f0de322fa2526146e61ee2b44bfe7a8742e9bc4530d3a8f2f149fb82d"
 baixado_em: "2026-10-29"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Ordinária nº 4235, de 17 de novembro de 2005

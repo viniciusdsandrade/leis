@@ -16,6 +16,7 @@ sha256_fonte: "51b5e8db69a968105740215be361462983930702c2bff666e1dbc106bfad5ff9"
 sha256_texto: "becc9b33c05a590a777d5349cafb0f65e2dc25377b3a64904afc54e94a7294a2"
 baixado_em: "2026-10-29"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Ordinária nº 3652, de 26 de setembro de 2003

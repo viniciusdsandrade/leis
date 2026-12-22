@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/28
 sha256_fonte: "efae0366cb0542ca350fe5896b16f61616a5063e625937d5fabf4220551934e3"
 sha256_texto: "78764a1b328bfa7e6024bf099c42ea8ba96f54fefc46fb236928798278a9369a"
 baixado_em: "2026-10-28"
-revogada: null
+revogada: true
 ---
 
 # Lei Complementar nº 106, de 30 de dezembro de 2009

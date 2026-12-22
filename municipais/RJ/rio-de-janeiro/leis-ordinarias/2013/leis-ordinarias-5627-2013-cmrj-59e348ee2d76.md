@@ -16,6 +16,7 @@ sha256_fonte: "bb3b3067f61e9adec22015021821676c3832dd0c0c12a61442765ccb2a97fbb2"
 sha256_texto: "93902813c5dd63e2c0f68b7c65e57d55a4ebda92549fa83acd68703c1c85b061"
 baixado_em: "2026-10-29"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Ordinária nº 5627, de 7 de outubro de 2013

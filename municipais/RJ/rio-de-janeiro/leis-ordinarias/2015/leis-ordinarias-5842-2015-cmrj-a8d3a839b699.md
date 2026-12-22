@@ -16,6 +16,7 @@ sha256_fonte: "0155f944ce48833ddf1f38319a3be672e96c615a52ad21ea3c9457cdc480be4d"
 sha256_texto: "d48e6923adc5dfb0837f57dd63f2347a161b38dd972125ac6ee514d10cc72488"
 baixado_em: "2026-10-29"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Ordinária nº 5842, de 23 de março de 2015

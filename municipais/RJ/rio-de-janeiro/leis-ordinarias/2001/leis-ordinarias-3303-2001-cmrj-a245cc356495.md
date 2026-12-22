@@ -16,6 +16,7 @@ sha256_fonte: "e6538af023ef09b5a6540910517f64cc250294330dba10f0bcf1e8cbc4aef048"
 sha256_texto: "2c6ce43749b56f56fe7107522ed1f857bed65889f6cf75519cbd0bf9631f0fd6"
 baixado_em: "2026-10-29"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Ordinária nº 3303, de 21 de novembro de 2001

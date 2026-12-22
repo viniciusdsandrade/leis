@@ -13,6 +13,8 @@ fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/19
 sha256_fonte: "5a351e39c5c3514b14510f60f9be2b01b609036eef46040523d6be34336a0382"
 sha256_texto: "b9a218e27eacc0650369f7d5bf60e91cc895c339ab92ac2515eeacfefc98ad60"
 baixado_em: "2026-10-30"
+situacao: "Revogada pela Lei nº 8.475"
+revogada: true
 ---
 
 # Lei nº 8.113, de 09 de dezembro de 1994

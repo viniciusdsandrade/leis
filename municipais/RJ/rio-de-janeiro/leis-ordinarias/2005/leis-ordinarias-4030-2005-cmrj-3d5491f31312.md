@@ -16,6 +16,7 @@ sha256_fonte: "742e7e94e14c7c9b70bfaaf2ce7f43ac8300daa99170bfa60275f8e35e826a44"
 sha256_texto: "a08bc570d1ce2bfd3dfa448974d423a4fb61907ffa230d21243adc83cf0b8230"
 baixado_em: "2026-10-29"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Ordinária nº 4030, de 10 de maio de 2005

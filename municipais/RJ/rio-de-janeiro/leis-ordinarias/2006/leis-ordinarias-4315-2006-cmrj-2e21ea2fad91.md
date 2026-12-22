@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/2E
 sha256_fonte: "379bc03d347bcd974ec4cf2034432ec179aaf00d9e01fdf8d31f8a84c46745d9"
 sha256_texto: "bee0a955377b21d1f128d8f43118c3b4c420c90f27d701a8eb0d22671a0e2c07"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 4315, de 26 de abril de 2006

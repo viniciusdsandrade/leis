@@ -9,6 +9,8 @@ publicacao: ""
 versao_texto: "texto do Portal de Legislação da Bahia"
 fonte: "https://www.legislabahia.ba.gov.br/documentos/decreto-no-33222-de-30-de-maio-de-1986"
 baixado_em: 2026-10-16
+situacao: "Revogado pelo Decreto nº 498 de 04 de novembro de 1987"
+revogada: true
 ---
 # Decreto nº 33222, de 30/05/1986
 

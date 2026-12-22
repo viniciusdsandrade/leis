@@ -16,6 +16,7 @@ sha256_fonte: "a20969b4e83f92d19f15d09e9452b67b411eadd3642c3baf29e2f47b82bf504b"
 sha256_texto: "dab0aa5f0037f4956f6833378ba688d91f3b2308a406069465ba2be09239b532"
 baixado_em: "2026-10-29"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Ordinária nº 6840, de 18 de dezembro de 2020

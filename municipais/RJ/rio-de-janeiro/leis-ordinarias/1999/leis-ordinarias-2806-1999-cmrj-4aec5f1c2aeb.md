@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/4A
 sha256_fonte: "4b12e142a0382cbe5d34505eaf0510546ec7c0e083562cb722ae001ce2993927"
 sha256_texto: "7bb7331998441c7d748286519f4d0df5ddba9d7ddac1791e85caa174b7280fe8"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 2806, de 28 de maio de 1999

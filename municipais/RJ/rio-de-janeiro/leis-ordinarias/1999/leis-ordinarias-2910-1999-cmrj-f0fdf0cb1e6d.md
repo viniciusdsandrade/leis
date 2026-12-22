@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/F0
 sha256_fonte: "2040280cfaac22a844742fee959b97f48e2b365e375fcd8321466b4ea1d65f9a"
 sha256_texto: "d65bef246b0a1bcdd737fb91995b25a36a5e733ff92dd4d1a33f0161788e47eb"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 2910, de 29 de outubro de 1999

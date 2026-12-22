@@ -16,6 +16,7 @@ sha256_fonte: "ee52bc0ea0cc4c8d743cbc7d81cb2f96d7bf5b528f14b49950910380236d6314"
 sha256_texto: "f5dcb438007f734935e22cf59a412f4438eff71f0807e1633906702647e82431"
 baixado_em: "2026-10-29"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Ordinária nº 5282, de 27 de junho de 2011

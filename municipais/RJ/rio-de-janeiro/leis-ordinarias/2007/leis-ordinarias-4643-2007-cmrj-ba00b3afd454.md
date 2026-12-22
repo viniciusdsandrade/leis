@@ -16,6 +16,7 @@ sha256_fonte: "496ce042fe042f3a97de33247a50cb519542e1ffd4022e0e35d9002e401bc540"
 sha256_texto: "ad76c1be37972b0eed3c0affa594f1c62a7982a5c4aba0032af7280050fff799"
 baixado_em: "2026-10-29"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Ordinária nº 4643, de 26 de setembro de 2007

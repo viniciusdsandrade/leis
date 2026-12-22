@@ -9,6 +9,8 @@ versao_texto: "texto do Portal de Legislação da Bahia"
 publicacao: ""
 fonte: "https://www.legislabahia.ba.gov.br/documentos/lei-no-12364-de-25-de-novembro-de-2011"
 baixado_em: 2026-10-13
+situacao: "Revogada pelo art.14 da Lei nº 12.603, de 03 de dezembro de 2012"
+revogada: true
 ---
 # Lei Ordinária nº 12364, de 25/11/2011
 

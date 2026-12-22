@@ -9,6 +9,8 @@ versao_texto: "texto do Portal de Legislação da Bahia"
 publicacao: ""
 fonte: "https://www.legislabahia.ba.gov.br/documentos/lei-no-2930-de-11-de-maio-de-1971"
 baixado_em: 2026-10-13
+situacao: "Revogada pelo art. 15 da Lei nº 3.385, de 06 de junho de 1975"
+revogada: true
 ---
 # Lei Ordinária nº 2930, de 11/05/1971
 

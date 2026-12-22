@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/D5
 sha256_fonte: "cce747f441e4f1c78fe7d5244e49feee413b545917b5b8515e93e85d29473cad"
 sha256_texto: "751b3e960b2303fb5dcd9820f77a9f7e500bef8d611af8ca5dfb7570eeb46459"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 5134, de 22 de dezembro de 2009

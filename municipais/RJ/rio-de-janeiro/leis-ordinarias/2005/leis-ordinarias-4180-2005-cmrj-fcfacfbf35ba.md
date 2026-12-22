@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/FC
 sha256_fonte: "0f4b6b1f048b0eb2e0afee4b692dc3a241655a4e5791e4c4c118d2817db8bded"
 sha256_texto: "f9a233d03249e6b0f7113afb6ad636c27ff8a445c3a2181e36eb3d50d84d8463"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 4180, de 9 de setembro de 2005

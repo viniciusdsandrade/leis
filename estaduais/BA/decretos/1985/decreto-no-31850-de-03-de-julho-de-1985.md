@@ -9,6 +9,8 @@ publicacao: ""
 versao_texto: "texto do Portal de Legislação da Bahia"
 fonte: "https://www.legislabahia.ba.gov.br/documentos/decreto-no-31850-de-03-de-julho-de-1985"
 baixado_em: 2026-10-16
+situacao: "Revogado pelo Decreto nº 3.295 de 06 de julho de 1994"
+revogada: true
 ---
 # Decreto nº 31850, de 03/07/1985
 

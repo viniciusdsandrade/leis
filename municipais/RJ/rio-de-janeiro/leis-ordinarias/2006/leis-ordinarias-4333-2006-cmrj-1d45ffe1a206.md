@@ -16,6 +16,7 @@ sha256_fonte: "7b3f24a4b49509982f8cc49ec2a419237cded87b3729f0ce69ceaac040d3a6ad"
 sha256_texto: "d043fa434e643761dacd5f5cd4e18ef22bb568695cf303e19721b23eda2a6649"
 baixado_em: "2026-10-29"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Ordinária nº 4333, de 10 de maio de 2006

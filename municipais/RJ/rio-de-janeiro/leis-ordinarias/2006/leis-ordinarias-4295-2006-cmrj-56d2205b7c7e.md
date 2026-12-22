@@ -16,6 +16,7 @@ sha256_fonte: "eb22786fe75af8f998203d5309c86134009071fd06978b294da24cd7a813e456"
 sha256_texto: "a8529a1145198bc4ce54d742e251ff359c55d9081a2242c55ee6775a82919259"
 baixado_em: "2026-10-29"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Ordinária nº 4295, de 5 de abril de 2006

@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/7C
 sha256_fonte: "f731003b2b5577e74aa45d62e9230e4fc07fe3bf6db7674e860c99ff710fb741"
 sha256_texto: "cda4519f0bc2eade86d585d86be93b0ff687ab5ae7c0cdd0cd96a9087a933e26"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 4521, de 29 de maio de 2007

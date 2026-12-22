@@ -16,6 +16,7 @@ sha256_fonte: "9fce5f938d0cf96f2cf5a33017432d5ad3e914b082b8cc12b2d979c00e28f910"
 sha256_texto: "295d1bec20054b12c05bb8ce45985583b58dd3fe7e7321b7e8e62ac736ddec88"
 baixado_em: "2026-10-28"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Complementar nº 188, de 11 de maio de 2018

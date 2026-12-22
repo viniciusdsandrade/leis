@@ -16,6 +16,7 @@ sha256_fonte: "021ce85f63320d52064d79c008655b476626bd341db5edb3824e6faf45e5d142"
 sha256_texto: "9319a3ebecb6f593e4a7ab08c097e350309b43018ba5ca64800adb741a42d1d9"
 baixado_em: "2026-10-29"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Ordinária nº 5519, de 14 de setembro de 2012

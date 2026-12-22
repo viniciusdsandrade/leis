@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/B3
 sha256_fonte: "10a7a381415375abb98511b1ad2e168e48b1cc4339d20c0184aba1dcb7906c6e"
 sha256_texto: "88581390e042f31b813156fc1f940721fee052bc3e0222426ab51d18679c8360"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 4860, de 25 de junho de 2008

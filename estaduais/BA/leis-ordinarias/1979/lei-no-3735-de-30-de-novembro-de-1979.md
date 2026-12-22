@@ -9,6 +9,8 @@ versao_texto: "texto do Portal de Legislação da Bahia"
 publicacao: ""
 fonte: "https://www.legislabahia.ba.gov.br/documentos/lei-no-3735-de-30-de-novembro-de-1979"
 baixado_em: 2026-10-13
+situacao: "Revogada pelo art. 2º da Lei nº 4.398, de 21 de dezembro de 1984"
+revogada: true
 ---
 # Lei Ordinária nº 3735, de 30/11/1979
 

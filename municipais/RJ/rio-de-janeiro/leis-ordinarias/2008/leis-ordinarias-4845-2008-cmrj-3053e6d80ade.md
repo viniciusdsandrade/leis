@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/30
 sha256_fonte: "c06a2bc697cc55731d9fe4aca3d5ce3353ab61cb1a5274f51d09504fdaf0f4bc"
 sha256_texto: "fb6e2c75674734e84f2a21149437e9a668c42e4f9e630b7cddf64eaef2b90fce"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 4845, de 30 de maio de 2008

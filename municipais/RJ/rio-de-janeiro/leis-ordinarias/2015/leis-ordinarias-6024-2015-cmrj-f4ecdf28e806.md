@@ -16,6 +16,7 @@ sha256_fonte: "4e3ee88bc307e9b516656cebbf2ca8d2690ba49900a88245e30a70f9a5ebc53d"
 sha256_texto: "3ff4c4c8acf6c4384dc57ecedd65d6ebf3f24c456c2e94d4e27810cd0fd02b41"
 baixado_em: "2026-10-29"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Ordinária nº 6024, de 25 de novembro de 2015

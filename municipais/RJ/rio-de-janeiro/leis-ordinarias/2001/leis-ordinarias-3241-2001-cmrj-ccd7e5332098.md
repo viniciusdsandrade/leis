@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/CC
 sha256_fonte: "728bc3e0a3e29ede85c11534bf0dbfc747e101fd2653a114db98b257168d4e46"
 sha256_texto: "8f6e7eac8ce181453116b28ffa283ecea585d7f6f7c198385774fcf38eec9f61"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 3241, de 6 de julho de 2001

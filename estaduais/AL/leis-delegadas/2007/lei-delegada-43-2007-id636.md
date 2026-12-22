@@ -10,6 +10,8 @@ publicacao: ""
 fonte: "https://sapl.al.al.leg.br/norma/636"
 arquivo: "https://sapl.al.al.leg.br/media/sapl/public/normajuridica/2007/636/636_texto_integral.pdf"
 baixado_em: 2026-10-13
+situacao: "Revogada pela Lei Delegada n° 44, de 8 de abril de 2011"
+revogada: true
 ---
 # LEI DELEGADA nº 43, de 28 de junho de 2007
 

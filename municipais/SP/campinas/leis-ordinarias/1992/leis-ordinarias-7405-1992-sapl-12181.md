@@ -13,6 +13,8 @@ fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/19
 sha256_fonte: "7d97d6b566c2166eafdda8fbf1548e75b7ab216381f707d9475b8dc4d57f8651"
 sha256_texto: "8b4c4ba43992435447d09fdd9e788fbc5829d2fb7ddcf2463d957f8ead61629c"
 baixado_em: "2026-10-30"
+situacao: "Revogada pela Lei 10552"
+revogada: true
 ---
 
 # Lei nº 7.405, de 29 de dezembro de 1992

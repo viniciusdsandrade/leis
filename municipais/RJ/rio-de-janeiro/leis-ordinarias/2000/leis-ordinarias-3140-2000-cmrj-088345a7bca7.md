@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/08
 sha256_fonte: "4de8d390727501c9d5ad28d26affcb3695dd722d3fb9be8cbfa5173dd1703e3b"
 sha256_texto: "0dca5f3b3a4aa1d696e9c60d38dcbbdee7a2db5dbccb1654195c8e0d51e207d8"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 3140, de 5 de dezembro de 2000

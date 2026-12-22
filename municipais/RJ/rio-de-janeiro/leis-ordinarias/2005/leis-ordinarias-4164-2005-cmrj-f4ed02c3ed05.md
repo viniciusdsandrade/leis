@@ -16,6 +16,7 @@ sha256_fonte: "099176f81af4185a9eb06ecd28df55ef8707a8de65397030819528afddddc000"
 sha256_texto: "97fcb4ffdeb402bd2771640efd400f7c57a430b76a5413bf7721ab379b3a05bf"
 baixado_em: "2026-10-29"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Ordinária nº 4164, de 31 de agosto de 2005

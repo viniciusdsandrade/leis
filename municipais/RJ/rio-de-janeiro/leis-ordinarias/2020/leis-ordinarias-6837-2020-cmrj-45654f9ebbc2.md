@@ -16,6 +16,7 @@ sha256_fonte: "24b4d6b143e2cfc2ba7e83052a6e0946767daf008132649427a6979c68f76a73"
 sha256_texto: "07965cd24bf0a4f6cc010b79427ca73d7932b966b2831a6aa09b8031ad80bfc4"
 baixado_em: "2026-10-29"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Ordinária nº 6837, de 16 de dezembro de 2020

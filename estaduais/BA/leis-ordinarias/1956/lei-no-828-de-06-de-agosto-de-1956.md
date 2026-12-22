@@ -9,6 +9,8 @@ versao_texto: "texto do Portal de Legislação da Bahia"
 publicacao: ""
 fonte: "https://www.legislabahia.ba.gov.br/documentos/lei-no-828-de-06-de-agosto-de-1956"
 baixado_em: 2026-10-13
+situacao: "Revogado pelo art. 2º da Lei nº 1.618, de 15 de fevereiro de 1962"
+revogada: true
 ---
 # Lei Ordinária nº 828, de 06/08/1956
 

@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/DB
 sha256_fonte: "d294b998aad7dbc9b01dfebe2db92a352b2946729af0d3031276f924f6ba6da5"
 sha256_texto: "adae7cddf600d26197e0fe60af58d8581e588a75fd43c113796c46acc20cfd84"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 4203, de 17 de outubro de 2005

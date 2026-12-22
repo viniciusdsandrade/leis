@@ -16,6 +16,7 @@ sha256_fonte: "551f222edd2b95e500584ab3820a7158736823e8e4d63b6fda23e589f0b62433"
 sha256_texto: "1cf4ed2edf955c983f7bdc08c3da2ec4320d495633c9d4fd87496a021d21ff52"
 baixado_em: "2026-10-29"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Ordinária nº 5457, de 19 de junho de 2012

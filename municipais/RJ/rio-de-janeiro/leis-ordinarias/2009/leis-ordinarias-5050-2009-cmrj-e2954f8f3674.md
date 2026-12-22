@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/E2
 sha256_fonte: "0ed82adc4f6ecba40c6c60f6a971f8ec791bbfef87ce83e01b26d036fcfabfb8"
 sha256_texto: "ef77bde06fe4e992c4c62ec08058311d4b21c837dc007999dbdfff21c6fb18d1"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 5050, de 29 de junho de 2009

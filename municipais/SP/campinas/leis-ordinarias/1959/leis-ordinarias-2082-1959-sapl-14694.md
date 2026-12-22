@@ -13,6 +13,8 @@ fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/19
 sha256_fonte: "033fb07cb39f1f98f472350d68c2cec91b797226f44049cc2279026dbeafb95a"
 sha256_texto: "66297bc437c929188a40455622172f4ec35c43c1580c1e6ed40523133ed70a95"
 baixado_em: "2026-10-30"
+situacao: "Revogada pela Lei nº 2486"
+revogada: true
 ---
 
 # Lei nº 2.082, de 08 de julho de 1959

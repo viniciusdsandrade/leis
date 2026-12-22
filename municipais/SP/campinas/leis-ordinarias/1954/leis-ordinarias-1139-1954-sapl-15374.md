@@ -13,6 +13,8 @@ fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/19
 sha256_fonte: "8a246e3d9a863cc06ed64fb3d48473737b6fceae960dfd0373d62917dfb5f6ca"
 sha256_texto: "7cd721fa58df2ea021ebb2e4db982a02721347ba0aae1011d78d8d24a4bade49"
 baixado_em: "2026-10-30"
+situacao: "Revogada pela Lei 6328/90"
+revogada: true
 ---
 
 # Lei nº 1.139, de 07 de junho de 1954

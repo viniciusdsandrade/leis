@@ -16,6 +16,7 @@ sha256_fonte: "6175979abf8a0514a4709771078f836d9b89529674818adfa80ee95dafcc8a8d"
 sha256_texto: "1b40bd3b6082b1e9b0d062de140e926a6a7700d5d75a39983f1f0570dcff32b9"
 baixado_em: "2026-10-29"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Ordinária nº 7602, de 13 de outubro de 2022

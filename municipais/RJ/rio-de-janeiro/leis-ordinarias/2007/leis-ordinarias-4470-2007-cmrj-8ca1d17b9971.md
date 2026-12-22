@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/8C
 sha256_fonte: "26388df855ba465a01a3c2b391df2bf77d50623048a42b7fec6aa65da205c180"
 sha256_texto: "9f2a1b1abb3d0e4b5612fa610474b3ccff6c580756370e50732959693d7bb82d"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 4470, de 16 de janeiro de 2007

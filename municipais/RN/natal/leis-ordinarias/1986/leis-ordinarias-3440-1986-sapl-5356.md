@@ -17,6 +17,8 @@ baixado_em: "2026-12-22"
 data_no_cadastro: "1986-06-26"
 observacao_data: "Data do fecho no texto integral, que cabe na sequência das leis vizinhas; a ficha do SAPL traz 26/06/1986."
 ano_na_fonte: "1986"
+situacao: "Revogada pela Lei nº 3.505, de 30 de dezembro de 1986"
+revogada: true
 ---
 
 # LEI ORDINÁRIA nº 3.440, de 25 de junho de 1986

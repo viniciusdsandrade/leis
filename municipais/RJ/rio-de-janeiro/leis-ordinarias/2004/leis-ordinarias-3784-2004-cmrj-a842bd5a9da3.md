@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/A8
 sha256_fonte: "60b56f23bf073022113e5192fdfb53251043e97627d04109365856f15696b817"
 sha256_texto: "b4261dc211514251f1f0268f0d20ea6abfa7d49b2dd1bd5b4e4fe6e638d0b9cd"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 3784, de 25 de junho de 2004

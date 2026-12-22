@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/5A
 sha256_fonte: "c62059d0ce5fd3a1bac1339202f7d09216a844fbd935c1c7e82951b9af3a5ae2"
 sha256_texto: "fa2b5a0f86030e8f10e985d7e768ba34fda98124b0012fafb1080d328969e0df"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 5245, de 17 de janeiro de 2011

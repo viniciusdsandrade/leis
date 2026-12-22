@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/A0
 sha256_fonte: "397ef8d84189fdaa62db9f778b3a3c42aad98436bc48e6ec4a2f2b9afad87df5"
 sha256_texto: "1e6bee48abb7924ca1d15f7f6092138279bcffd6af1df4a81cc62d073695f016"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 3152, de 12 de dezembro de 2000

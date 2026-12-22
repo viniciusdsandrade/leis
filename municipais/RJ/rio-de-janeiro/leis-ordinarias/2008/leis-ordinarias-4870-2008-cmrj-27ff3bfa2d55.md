@@ -16,6 +16,7 @@ sha256_fonte: "8f91fdfbfc0f2369704185fa7499084871b9f0d8fb4a15ad25f7cc4c7978720e"
 sha256_texto: "8a11de6de5d3f16df68f9809d673dded8252ad998f12a6123d64100b7ee26ad0"
 baixado_em: "2026-10-29"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Ordinária nº 4870, de 9 de julho de 2008

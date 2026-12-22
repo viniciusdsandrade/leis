@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/83
 sha256_fonte: "b5a696a66c1ed6790632ef02d8c87de6024deafb7ff487edf96388f51806c561"
 sha256_texto: "1d8e4813098e47295e4deef3e4472ed03b5eba3f89645fd4ec45af628527b9da"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 2980, de 11 de janeiro de 2000

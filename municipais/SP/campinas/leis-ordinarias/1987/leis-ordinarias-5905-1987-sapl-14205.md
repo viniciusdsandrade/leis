@@ -13,6 +13,8 @@ fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/19
 sha256_fonte: "b6122797443fdac35cf25bdf1e2345090b1944a4ec58d8cc3cdb584939f7f836"
 sha256_texto: "a9c9e6c2e862c5b4ad18fd54321fa8e2ee149fca0b9c5ea6afed6e1ac0710476"
 baixado_em: "2026-10-30"
+situacao: "Revogada pela Lei nº 5991"
+revogada: true
 ---
 
 # Lei nº 5.905, de 31 de dezembro de 1987

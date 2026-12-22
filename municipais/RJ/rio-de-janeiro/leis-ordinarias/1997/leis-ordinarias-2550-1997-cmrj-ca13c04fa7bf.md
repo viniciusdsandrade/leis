@@ -16,6 +16,7 @@ sha256_fonte: "3ec07e61114aafb92cd307fc28907d9ecbedfb4f3faba2e8ff1447dababc59b8"
 sha256_texto: "88798461bc7a800beb62382646c05a64c54e321b66ef529310e7eb23691e0ed0"
 baixado_em: "2026-10-29"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Ordinária nº 2550, de 13 de junho de 1997

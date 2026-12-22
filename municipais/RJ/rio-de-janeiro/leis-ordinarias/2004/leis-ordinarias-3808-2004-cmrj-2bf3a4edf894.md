@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/2B
 sha256_fonte: "882d067f687d7a1d3c98b4317b51bc0332185d9ec29069c78a26bb643883a664"
 sha256_texto: "e79e490d3abba981aa81c6ef381daca53681ef984f029151d58db3883ec78f93"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 3808, de 26 de julho de 2004

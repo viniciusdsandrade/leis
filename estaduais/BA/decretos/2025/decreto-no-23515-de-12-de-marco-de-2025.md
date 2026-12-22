@@ -9,7 +9,8 @@ publicacao: "DOE quinta-feira, 13 de Março de 2025"
 versao_texto: "texto do Portal de Legislação da Bahia"
 fonte: "https://www.legislabahia.ba.gov.br/documentos/decreto-no-23515-de-12-de-marco-de-2025"
 baixado_em: 2026-10-16
-revogada: null
+situacao: "Revogado pelo Decreto 23.837 de 22 de Julho de 2025"
+revogada: true
 ---
 # Decreto nº 23515, de 12/03/2025
 

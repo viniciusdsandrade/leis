@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/9C
 sha256_fonte: "66642c353fc7f1038afa82fafd95088ae1a0208f2333eeb6e98915d44757b894"
 sha256_texto: "496482b807d9ef026fabda7a587b0c1b7689bcc90b24b72b05f9d0648da0dce9"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 4213, de 19 de outubro de 2005

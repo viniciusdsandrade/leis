@@ -13,6 +13,8 @@ fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/19
 sha256_fonte: "ff06b5e2c947d37775d66ead440c384c59a151780b4adb7467ee94e1692a8b8c"
 sha256_texto: "77de7fd3a4785e9769074fcee670dfaf5806d7155a8dc785ef43827e249316b3"
 baixado_em: "2026-10-30"
+situacao: "Revogada pela Lei n° 5.767, de 16/01/1987 (art. 48)"
+revogada: true
 ---
 
 # Lei nº 5.544, de 13 de março de 1985

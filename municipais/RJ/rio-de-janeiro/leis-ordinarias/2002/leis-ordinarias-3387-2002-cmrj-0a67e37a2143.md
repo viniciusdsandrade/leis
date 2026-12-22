@@ -16,6 +16,7 @@ sha256_fonte: "a35b2be70b017e1913f524411270df099299de3649229fa55099c72a85338a6d"
 sha256_texto: "ca808bbce3e6df7d60fb443aed0eef7b5c9a7074a45be4dbc5307d5d4493571f"
 baixado_em: "2026-10-29"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Ordinária nº 3387, de 26 de abril de 2002

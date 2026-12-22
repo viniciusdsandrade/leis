@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/B8
 sha256_fonte: "30f67498d88ce484e31540a47c149833a6ee399fd3ed5af33a7caefee1c33f05"
 sha256_texto: "84b5e77d2d578fb6fd33ba574119aa555d60ed0999ddf8103e147379e959b624"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 4706, de 7 de novembro de 2007

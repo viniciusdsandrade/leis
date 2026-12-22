@@ -9,6 +9,8 @@ versao_texto: "texto do Portal de Legislação da Bahia"
 publicacao: ""
 fonte: "https://www.legislabahia.ba.gov.br/documentos/lei-no-382-de-19-de-fevereiro-de-1951"
 baixado_em: 2026-10-13
+situacao: "Revogada pelo art. 6º da Lei nº 635, de 15 de março de 1954"
+revogada: true
 ---
 # Lei Ordinária nº 382, de 19/02/1951
 

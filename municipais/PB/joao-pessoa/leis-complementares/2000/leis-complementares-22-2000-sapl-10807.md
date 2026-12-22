@@ -13,6 +13,8 @@ fonte_texto: "https://sapl.joaopessoa.pb.leg.br/media/sapl/public/normajuridica/
 sha256_fonte: "6aa00c3beecfc0dd348a108b7eb6a00a06bb4b572bae8740c24b85a61e6b8fbf"
 sha256_texto: "eb47b311cf61b3b4787d6e3bb5a34726f9142ebc59a5102e4c15adcdf5d8f187"
 baixado_em: "2026-12-07"
+situacao: "Revogada pela Lei Complementar nº 38/2005"
+revogada: true
 ---
 
 # Lei Complementar nº 22, de 29 de dezembro de 2000

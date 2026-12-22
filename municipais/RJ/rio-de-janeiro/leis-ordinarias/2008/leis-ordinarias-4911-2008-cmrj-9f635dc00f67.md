@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/9F
 sha256_fonte: "b440cff1b744a189f9c07ec56184c8ea1b4c8af373297c7467f5748c7effa64a"
 sha256_texto: "2b6f2df1eb5e0438abf8977f2ee3431e796cbcc83614008a079e9f153b5beeb4"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 4911, de 24 de setembro de 2008

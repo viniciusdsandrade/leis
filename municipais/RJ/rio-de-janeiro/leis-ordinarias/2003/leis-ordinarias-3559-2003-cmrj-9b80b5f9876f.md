@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/9B
 sha256_fonte: "f33c6a3e2eeb4fa0d2fe90796eb38302212e956f11e4e47b2826a5f3ee646801"
 sha256_texto: "5dba7b9af2b81176542119bd1629665d24283905a08e40c289b55fc922346ab8"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 3559, de 16 de maio de 2003

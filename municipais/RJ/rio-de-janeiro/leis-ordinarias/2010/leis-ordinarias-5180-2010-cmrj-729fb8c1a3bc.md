@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/72
 sha256_fonte: "2d4d9f748023f6d529f94f3f4be8427ddb2686630d5dbb0fff081109b5949c5a"
 sha256_texto: "62568b97efe6922c5d09b3ac7ad1523654543f7db29aad8ca2b6e14b8855dd50"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 5180, de 7 de junho de 2010

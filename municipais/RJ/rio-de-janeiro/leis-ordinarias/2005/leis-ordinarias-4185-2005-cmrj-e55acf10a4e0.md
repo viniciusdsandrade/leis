@@ -16,6 +16,7 @@ sha256_fonte: "e7aeb81911bc36cfa25523664cd579739ce0bc0a13661a3b4b83bc5ffc423fc8"
 sha256_texto: "b569a84ff219d71fb920699ebc09137050302b244518032021fe64840495837e"
 baixado_em: "2026-10-29"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Ordinária nº 4185, de 20 de setembro de 2005

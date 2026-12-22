@@ -16,6 +16,7 @@ sha256_fonte: "ecb11ec2da1a840e19b136b2291a502a4ea18b5a98cfb12c0b9dd074716cbe8c"
 sha256_texto: "73070487ec7c601d50a1d65013792fd7502d9815f3f6d241983dc34e45560323"
 baixado_em: "2026-10-29"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Ordinária nº 5955, de 16 de setembro de 2015

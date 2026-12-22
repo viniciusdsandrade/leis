@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/D6
 sha256_fonte: "d37013325ba96b53e8e467f04e01dda59b4f92ef7d02c42bd5b93782a783edb2"
 sha256_texto: "998c3a0de255877dc27162dc67c70e4bec635c49a0fd823a92fc1ccf26d5c594"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 2839, de 22 de julho de 1999

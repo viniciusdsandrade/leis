@@ -16,6 +16,7 @@ sha256_fonte: "9ce2cf061f3e743ff423189b4df1cdfa427b0f12f95bf6cac4e93ac56f767e0e"
 sha256_texto: "e5524e19f12ad338312654b311f2e76814c38094cda69b8c70a186582e2d6c8d"
 baixado_em: "2026-10-29"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Ordinária nº 3174, de 2 de janeiro de 2001

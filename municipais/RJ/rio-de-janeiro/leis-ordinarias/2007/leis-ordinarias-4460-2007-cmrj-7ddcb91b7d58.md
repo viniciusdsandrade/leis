@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/7D
 sha256_fonte: "2f2ee0fbf748ac85f8fd9ce21fb088605393214073b289cee14c017b33b0244d"
 sha256_texto: "aafd20105bfd27b7ae4be84eea235a1854cdf1fd4e5fb865201f3d074bfb391f"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 4460, de 10 de janeiro de 2007

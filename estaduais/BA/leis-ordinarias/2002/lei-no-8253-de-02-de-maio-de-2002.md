@@ -9,6 +9,8 @@ versao_texto: "texto do Portal de Legislação da Bahia"
 publicacao: ""
 fonte: "https://www.legislabahia.ba.gov.br/documentos/lei-no-8253-de-02-de-maio-de-2002"
 baixado_em: 2026-10-13
+situacao: "Revogada pelo art. 293 da Lei Complementar nº 26, de 28 de junho de 2006"
+revogada: true
 ---
 # Lei Ordinária nº 8253, de 02/05/2002
 

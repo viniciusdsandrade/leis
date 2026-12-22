@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/49
 sha256_fonte: "88aac8ef604f3bff983b6887a898ec51590c8fdb15936ba12185eafbd4819a91"
 sha256_texto: "eba9275cb30e4badfd1eeea88c1532ff63fd0e139613bd9c8ca025cbec12f247"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 3797, de 12 de julho de 2004

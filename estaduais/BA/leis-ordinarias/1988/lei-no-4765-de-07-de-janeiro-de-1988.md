@@ -9,6 +9,8 @@ versao_texto: "texto do Portal de Legislação da Bahia"
 publicacao: ""
 fonte: "https://www.legislabahia.ba.gov.br/documentos/lei-no-4765-de-07-de-janeiro-de-1988"
 baixado_em: 2026-10-13
+situacao: "Revogada pelo art. 66 da Lei nº 6.915, de 10 de novembro de 1995"
+revogada: true
 ---
 # Lei Ordinária nº 4765, de 07/01/1988
 

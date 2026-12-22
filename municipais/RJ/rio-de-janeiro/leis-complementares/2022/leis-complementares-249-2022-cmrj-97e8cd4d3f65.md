@@ -16,6 +16,7 @@ sha256_fonte: "fc0b1c4705fcf801f3609cec6192624f2951e5342b1d63d8b8329bc2917c0f0c"
 sha256_texto: "6785744600d96913d32e90a7c858f57290d2fcb1dc5e3a6d7bc6cab70ae9c69b"
 baixado_em: "2026-10-28"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Complementar nº 249, de 4 de maio de 2022

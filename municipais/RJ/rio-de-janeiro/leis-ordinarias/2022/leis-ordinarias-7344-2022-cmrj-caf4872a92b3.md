@@ -16,6 +16,7 @@ sha256_fonte: "9e69d60d3a6f1c25cd64956662a223daec42ed1783aad8ca618a516ac5711ee5"
 sha256_texto: "364c862808c9b9b4c1d08eee4a2347ad533361a633cb98edadac8416c1f08017"
 baixado_em: "2026-10-29"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Ordinária nº 7344, de 4 de maio de 2022

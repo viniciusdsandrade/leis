@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/4F
 sha256_fonte: "bda9e518821b1e1386f6e3901471785a9a45ed8beb07b016fd5da806f6707348"
 sha256_texto: "3553318a3906e726874ab545ef8ca9bbdd04de9d1f029f2b5f8da8f58a4de9fc"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 3302, de 13 de novembro de 2001

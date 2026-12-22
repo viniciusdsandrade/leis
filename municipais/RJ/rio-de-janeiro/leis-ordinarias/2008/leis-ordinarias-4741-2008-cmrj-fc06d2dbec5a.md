@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/FC
 sha256_fonte: "5e8b224d6370db7108e195c8f5dec40aa7263d99644e5ab2a59da2d1635afb05"
 sha256_texto: "6f2cc886b0a32036d96e543ae51e952fffe6023ee1eae2dff27982eccaea77f7"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 4741, de 7 de janeiro de 2008

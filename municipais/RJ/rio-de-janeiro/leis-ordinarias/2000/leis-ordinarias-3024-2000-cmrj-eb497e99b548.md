@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/EB
 sha256_fonte: "b6d762d0e6064619000e3a1f481d7cd57f9e63806ce5e640119c5e065ada308e"
 sha256_texto: "2b01034ce0c06e88e731a30bde8daddbc2743be05ab8ec9641ddebc6f5a29002"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 3024, de 5 de maio de 2000

@@ -4,13 +4,14 @@ orgao: "Conselho Nacional de Política Fazendária (CONFAZ)"
 tipo: "Convênio AE"
 numero: "8"
 data: 1970-12-15
-revogada: null
 versao_texto: "texto do portal do CONFAZ (www.confaz.fazenda.gov.br), com as notas de alteração, prorrogação e revogação que o portal acrescenta ao ato; não substitui a publicação no Diário Oficial da União"
 publicacao: "Publicado no DOU de 31.12.70."
 data_publicacao: "1970-12-31"
 fonte: "https://www.confaz.fazenda.gov.br/legislacao/convenios/1970/CV008_70"
 sha256_html_fonte: "2bcb507418af32db3165d9d4c35546910a89452ffb85c49ca9ef23a05201c54c"
 baixado_em: 2026-11-23
+situacao: "Revogado pelo Conv. ICM"
+revogada: true
 ---
 # Convênio AE nº 8, de 15 de dezembro de 1970
 

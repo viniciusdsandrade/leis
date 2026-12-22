@@ -9,6 +9,8 @@ versao_texto: "texto do Portal de Legislação da Bahia"
 publicacao: ""
 fonte: "https://www.legislabahia.ba.gov.br/documentos/lei-no-3797-de-23-de-maio-de-1980"
 baixado_em: 2026-10-13
+situacao: "Revogada pelo art. 4º da Lei nº 3.953, de 27 de novembro de 1981"
+revogada: true
 ---
 # Lei Ordinária nº 3797, de 23/05/1980
 

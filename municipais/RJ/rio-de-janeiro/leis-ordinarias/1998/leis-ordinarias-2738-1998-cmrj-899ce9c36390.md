@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/89
 sha256_fonte: "aa977ccc6e056ab2957c9836a1d758011674ddd33d0a3f73ca2ccb992178f6c2"
 sha256_texto: "37172dcbf84e4e6073d5df9fa0f0c9e164d446e5ffff385c54c5ef2d8f40ad71"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 2738, de 31 de dezembro de 1998

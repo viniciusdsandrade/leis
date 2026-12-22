@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/02
 sha256_fonte: "0b3a363ff5c5715a6d6c2c4d3093186acc0e705ecf63e12161d63ac3ef66a4eb"
 sha256_texto: "907f3606912add7f0668f70e52f3c201d35f466226e9c827c0f2f8ecadc208d8"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 2579, de 8 de outubro de 1997

@@ -16,6 +16,7 @@ sha256_fonte: "b484a8b010d1bbbee198ec103a57cdcb781d07739a71235b4db391d5e6f2ec28"
 sha256_texto: "089f241d4253e59c0c7c5ce9b0adcfb132b2adf4f9d6f4866d760e4ba3dce872"
 baixado_em: "2026-10-29"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Ordinária nº 4023, de 3 de maio de 2005

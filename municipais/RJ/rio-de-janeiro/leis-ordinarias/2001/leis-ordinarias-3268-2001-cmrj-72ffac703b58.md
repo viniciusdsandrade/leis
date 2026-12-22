@@ -16,6 +16,7 @@ sha256_fonte: "fb9f3da3c529ab718474e83b86c6680828ebec8690785516ae4ca3e4eae0ab92"
 sha256_texto: "e750fe927e90b2f447b7ebe71855d653e02d0fdfe15e2804758e8d3c9889b735"
 baixado_em: "2026-10-29"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Ordinária nº 3268, de 29 de agosto de 2001

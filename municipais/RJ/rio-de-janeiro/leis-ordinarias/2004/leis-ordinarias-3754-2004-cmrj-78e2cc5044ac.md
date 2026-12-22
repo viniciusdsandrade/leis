@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/78
 sha256_fonte: "67e7d656edd77684307365094da3d7519405986f3afb2043d9e890a3dd657a19"
 sha256_texto: "c5a47787c6761fac735dd1d6d946ca4cbfca172d0e72da96303dc8fdc44c6e66"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 3754, de 20 de maio de 2004

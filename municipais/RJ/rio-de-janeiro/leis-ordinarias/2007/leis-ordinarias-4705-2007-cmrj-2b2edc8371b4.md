@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/2B
 sha256_fonte: "81bda47baba7cf0fb973ecaf1e3c31e0679e6910ddee5bc1e2b4a52ef6141571"
 sha256_texto: "b7f4c2c5862c47a73b821568410c1fc0c474d445a9c30fb8aa86df1dc8ba18fd"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 4705, de 7 de novembro de 2007

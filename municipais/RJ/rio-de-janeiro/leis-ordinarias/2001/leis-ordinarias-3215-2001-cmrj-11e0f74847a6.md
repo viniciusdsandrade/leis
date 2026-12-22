@@ -16,6 +16,7 @@ sha256_fonte: "dbf688c4d6b2ae66a6951466fc0070560134797f1d48b44042fa2d1e428d6f2f"
 sha256_texto: "1d7fdfddd830a863171ea0d5cd1e62969e02bc1ca7c1a182154f2fb3c2e27e6e"
 baixado_em: "2026-10-29"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Ordinária nº 3215, de 11 de abril de 2001

@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/B8
 sha256_fonte: "83361363d2b2d084dfd20e95d3c36fca11941721914ab3fa49e38c085920944e"
 sha256_texto: "c02f04858f5cfe2a2939499f2c6685cc236ddd4ea13a7259fd3d23232cba1e2d"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 4145, de 26 de julho de 2005

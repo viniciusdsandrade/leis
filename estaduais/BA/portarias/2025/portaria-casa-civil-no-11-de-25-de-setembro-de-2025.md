@@ -6,10 +6,11 @@ numero: "11"
 data: 2025-09-25
 ementa: ""
 publicacao: "DOE sexta-feira, 26 de Setembro de 2025"
-revogada: null
 versao_texto: "texto do Portal de Legislação da Bahia"
 fonte: "https://www.legislabahia.ba.gov.br/documentos/portaria-casa-civil-no-11-de-25-de-setembro-de-2025"
 baixado_em: 2026-11-14
+situacao: "Revogada pela Portaria 02 de 02 de Fevereiro de 2026"
+revogada: true
 ---
 # Portaria nº 11, de 25/09/2025
 

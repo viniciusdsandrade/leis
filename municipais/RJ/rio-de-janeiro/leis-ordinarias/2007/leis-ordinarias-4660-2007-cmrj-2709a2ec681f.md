@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/27
 sha256_fonte: "ddd736999c8ccc414364ffeb78e92560bc71f1a493ba803947df9b6ae42c4878"
 sha256_texto: "fd99e53ad88ba0d13ff0fddab206a82ea20bfcd9f9ac93698dcf9af37fd24971"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 4660, de 2 de outubro de 2007

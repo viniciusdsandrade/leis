@@ -9,6 +9,8 @@ versao_texto: "texto do Portal de Legislação da Bahia"
 publicacao: ""
 fonte: "https://www.legislabahia.ba.gov.br/documentos/lei-no-11622-de-30-de-dezembro-de-2009"
 baixado_em: 2026-10-13
+situacao: "Revogada pelo art. 3º da Lei nº 12.203, de 18 de março de 2011"
+revogada: true
 ---
 # Lei Ordinária nº 11622, de 30/12/2009
 

@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/5F
 sha256_fonte: "94d8b7620a5daba2433665d6e581b8e41e74653cd1c09873e428abe5936a581b"
 sha256_texto: "5b0abf0b5f7fa1eae7f3d7c721a101f592b7596acec1172581019eb9422b0617"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 5047, de 22 de junho de 2009

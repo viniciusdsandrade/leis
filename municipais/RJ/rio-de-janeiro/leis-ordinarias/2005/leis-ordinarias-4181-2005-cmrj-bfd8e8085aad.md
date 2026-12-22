@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/BF
 sha256_fonte: "1254477e390f4be07f424da8673df7cc784857a5121b3626329f6922f18b5eec"
 sha256_texto: "a51d247221b22511b9f5d076b38f77337e3699185a826e4c74277ce697bea250"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 4181, de 13 de setembro de 2005

@@ -16,6 +16,7 @@ sha256_fonte: "f661ca6d6978f862fa4aa266c77b76b2ba8b62fbbf3834b957642153f2d7322d"
 sha256_texto: "281400a0b3b3f24ae14e82e3f0cd4e690f9c71a3943aa4eea69ca7b0cdcb907b"
 baixado_em: "2026-10-29"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Ordinária nº 3568, de 22 de maio de 2003

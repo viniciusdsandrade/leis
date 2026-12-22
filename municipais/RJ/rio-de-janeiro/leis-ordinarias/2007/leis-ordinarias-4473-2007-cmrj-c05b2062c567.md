@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/C0
 sha256_fonte: "9afa5e949ece65d5542f11a64f970e518e84a4af560f61662cc2721eb98b7be2"
 sha256_texto: "d217f86ca1f086a78196d455671729f32a9bc854373802d94741314a8b0f7019"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 4473, de 16 de janeiro de 2007

@@ -16,6 +16,7 @@ sha256_fonte: "0d628926645cbabd0ff5fb7d057389188651bf8add6b931afd24415f12966cc2"
 sha256_texto: "4a24790d50d36a4047d75e2fa954296b39a22c2aee96b1404f1c8f24c4685bc0"
 baixado_em: "2026-10-29"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Ordinária nº 4070, de 24 de maio de 2005

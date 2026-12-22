@@ -16,6 +16,7 @@ sha256_fonte: "d20bdc63c7d8cef357c3bdd691a8475a633d0374aa290b8b895731f2cea72027"
 sha256_texto: "e0e0776dc080508d608189545274f1caadef1e29fc4f360a9830824d220789fc"
 baixado_em: "2026-10-29"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Ordinária nº 6052, de 21 de março de 2016

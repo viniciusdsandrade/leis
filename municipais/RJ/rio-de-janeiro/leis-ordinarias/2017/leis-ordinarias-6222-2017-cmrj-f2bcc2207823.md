@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/F2
 sha256_fonte: "7e35ab13d233f7965b95cf978f396e99ef7672c14b4e9143560ee7a373e77fd0"
 sha256_texto: "dd5d3eef79473cabc2f1a515314b3dbc988150f4b2dcea83e9dbe3732d04248d"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 6222, de 3 de julho de 2017

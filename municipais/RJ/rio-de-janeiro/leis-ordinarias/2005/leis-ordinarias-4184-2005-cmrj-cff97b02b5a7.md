@@ -16,6 +16,7 @@ sha256_fonte: "699f5d01435ac9f5348d1fad38465be8fd98a16a009ed6b7e890a68e306cecc0"
 sha256_texto: "7110e2e64f5183b7412bce277650dd67103e27aa4dc0bfd4abd1e3c51841e080"
 baixado_em: "2026-10-29"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Ordinária nº 4184, de 20 de setembro de 2005

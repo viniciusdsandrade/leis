@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/EE
 sha256_fonte: "b6b7a8feb450cc64b7f2e517f0eb7ba9af1ab82e859e1066767c93a4a724ad5d"
 sha256_texto: "77d5be4834e916b91b34b9051339b71a6c586df68b5d6f42269b2a15e1b868b7"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 3826, de 8 de setembro de 2004

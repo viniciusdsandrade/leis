@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/41
 sha256_fonte: "446a19aa974249a1e3fbb0862039424e890186239483fb80749ce5606189aaa7"
 sha256_texto: "e087f8ff75d98d2f105d04f3f29f607406f4172a0a8bbf61f00feefc61637863"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 4542, de 9 de julho de 2007

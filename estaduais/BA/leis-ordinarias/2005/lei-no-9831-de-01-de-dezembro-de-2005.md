@@ -9,6 +9,8 @@ versao_texto: "texto do Portal de Legislação da Bahia"
 publicacao: ""
 fonte: "https://www.legislabahia.ba.gov.br/documentos/lei-no-9831-de-01-de-dezembro-de-2005"
 baixado_em: 2026-10-13
+situacao: "Revogada pelo art. 8º da Lei nº 11.055, de 26 de junho de 2008"
+revogada: true
 ---
 # Lei Ordinária nº 9831, de 01/12/2005
 

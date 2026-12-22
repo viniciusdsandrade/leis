@@ -9,6 +9,8 @@ publicacao: ""
 versao_texto: "texto do Portal de Legislação da Bahia"
 fonte: "https://www.legislabahia.ba.gov.br/documentos/decreto-no-32526-de-19-de-novembro-de-1985"
 baixado_em: 2026-10-16
+situacao: "Revogado pelo Decreto nº 2.400 de 11 de maio de 1989"
+revogada: true
 ---
 # Decreto nº 32526, de 19/11/1985
 

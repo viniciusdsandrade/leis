@@ -10,6 +10,8 @@ publicacao: "DOE"
 fonte: "https://sapl.al.al.leg.br/norma/624"
 arquivo: "https://sapl.al.al.leg.br/media/sapl/public/normajuridica/2003/624/624_texto_integral.pdf"
 baixado_em: 2026-10-13
+situacao: "Revogada pela Lei n° 7.114, de 5 de novembro de 2009"
+revogada: true
 ---
 # LEI DELEGADA nº 31, de 23 de abril de 2003
 

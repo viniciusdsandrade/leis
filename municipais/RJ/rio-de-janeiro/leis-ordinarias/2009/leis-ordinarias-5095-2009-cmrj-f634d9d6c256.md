@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/F6
 sha256_fonte: "0424a2ee6dae1ecfc87f050af2a448cca75b5302a8c813ee34c274b2043f0b6d"
 sha256_texto: "a2024bff0ffe0847731b78b1635b3f635c93ca7ad07fcfa46acedc61efef6750"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 5095, de 6 de outubro de 2009

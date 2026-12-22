@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/44
 sha256_fonte: "528f0955837251a0b0e6023136aa69f3f23b18c894e35bae6b0d49f0cef5a6bb"
 sha256_texto: "3cafedc2756852d8e86c9981be9f1f3ea8c88cda2bb84d8d7d03957e148ff3f8"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 4828, de 14 de maio de 2008

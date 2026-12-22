@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/3E
 sha256_fonte: "ea7ce2b31202f047857cc2b932b98622962962a9b93c4a85520d3b96c0283172"
 sha256_texto: "dbfced20c518c44350ab722c990b44372077a26c3971e74ab5ebc26052de8902"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 3828, de 8 de setembro de 2004

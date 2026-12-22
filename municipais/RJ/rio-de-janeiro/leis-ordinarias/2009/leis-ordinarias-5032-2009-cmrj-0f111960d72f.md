@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/0F
 sha256_fonte: "cbca22641eeb12734c49db25937657328e0d4c2c4e9642e963acdc13ea3b9704"
 sha256_texto: "36f3d7be00ac4c3221f850e6ba3d8a107131481e80df949ac8a542234198a396"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 5032, de 19 de maio de 2009

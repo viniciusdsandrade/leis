@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/60
 sha256_fonte: "301b5ba75a1a1bb587b18759f600b6b53a67f2bd7c68e89f73916d630155c4e1"
 sha256_texto: "03bf5d8c97bd10d195d3b61741228bca452ef0e35e6da46c99ab9374ff9a34d2"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 3647, de 22 de setembro de 2003

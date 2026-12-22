@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/20
 sha256_fonte: "a9c696389766614ce8c21e639463a93273304afaa75e41a1d5bc152d843dbe40"
 sha256_texto: "ff0532c238cd04a1076d53914d83e4249d532889990e87627d53bcfe539ee681"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 2659, de 29 de junho de 1998

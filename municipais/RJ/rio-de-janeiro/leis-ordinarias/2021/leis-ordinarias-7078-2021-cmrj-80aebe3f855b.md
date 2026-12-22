@@ -16,6 +16,7 @@ sha256_fonte: "b686bc893a0a8c8061b693539fa1d522f0e3342b4a1c7e5412ce553aa5ed70ed"
 sha256_texto: "b3eccc8e7650c3634112263ae412d2e933e62b717a70ba5f4d9a3fdc0e5935dd"
 baixado_em: "2026-10-29"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Ordinária nº 7078, de 20 de outubro de 2021

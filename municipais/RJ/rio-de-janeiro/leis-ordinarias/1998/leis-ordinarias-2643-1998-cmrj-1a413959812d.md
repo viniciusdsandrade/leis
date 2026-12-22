@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/1A
 sha256_fonte: "a24cc1d3e80b40b4a538c344dcb17f60c297894bf32b867d2d81ac4b0a729d21"
 sha256_texto: "d941b8473808102932ca6def6da36a6f674e24bca117570e37c09d494906efb6"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 2643, de 27 de maio de 1998

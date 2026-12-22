@@ -9,6 +9,8 @@ versao_texto: "texto do Portal de Legislação da Bahia"
 publicacao: ""
 fonte: "https://www.legislabahia.ba.gov.br/documentos/lei-no-6371-de-18-de-marco-de-1992"
 baixado_em: 2026-10-13
+situacao: "Revogada pelo art. 29 da Lei nº 7.033, de 06 de fevereiro de 1997"
+revogada: true
 ---
 # Lei Ordinária nº 6371, de 18/03/1992
 

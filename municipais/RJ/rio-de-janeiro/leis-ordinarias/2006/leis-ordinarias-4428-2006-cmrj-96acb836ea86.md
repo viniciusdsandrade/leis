@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/96
 sha256_fonte: "c0072e6169793ea12590259c12260a3c73a429d099d1f0ecc0e9eb86d7635978"
 sha256_texto: "83b08a26ad623e0284f261b24adf695c1ad05e13d5c8b0a5693ee0098d996a74"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 4428, de 14 de dezembro de 2006

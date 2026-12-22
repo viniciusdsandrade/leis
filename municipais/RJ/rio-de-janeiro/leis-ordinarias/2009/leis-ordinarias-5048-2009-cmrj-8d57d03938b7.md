@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/8D
 sha256_fonte: "dd1cdbc0808e5ddbaf2839a9b07a3fda3307ec64e73245b641098d31e56f9546"
 sha256_texto: "cdd063f7f39ffe81a7eb62b3cf88fbf349e7ff2b7b229dc58ff34b8ba450e6f1"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 5048, de 22 de junho de 2009

@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/EB
 sha256_fonte: "1d2902e0d2a4c6ab5705a1714a725a28cc33b9e72c57b26035706d09f2e8d519"
 sha256_texto: "e81e498bb44f43635aadb1276509db475e6eae8315f4d23447c28cdb07381110"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 4142, de 20 de julho de 2005

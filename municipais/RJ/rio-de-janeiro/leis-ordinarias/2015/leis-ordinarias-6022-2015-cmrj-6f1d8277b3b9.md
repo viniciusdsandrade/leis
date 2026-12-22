@@ -16,6 +16,7 @@ sha256_fonte: "500ce11d373dafcc9fcb979f4d31f3545c77b38e9e2bf23f8eb53978d46d8808"
 sha256_texto: "41c69ac1680b26c8a5a7c419864e07dce35746b856153055cbd84ddded373bc0"
 baixado_em: "2026-10-29"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Ordinária nº 6022, de 25 de novembro de 2015

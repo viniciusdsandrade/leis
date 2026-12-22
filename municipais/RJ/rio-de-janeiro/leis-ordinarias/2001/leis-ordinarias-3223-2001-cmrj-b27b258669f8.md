@@ -16,6 +16,7 @@ sha256_fonte: "b5daef11b97e8aadddae7306a691ac9c4ebe9474962ae3dd778ec3c47c411989"
 sha256_texto: "8e9b52e3495dc23cbf9cf91201a12355381d6b52a7a77992e57c0f5e5876a95b"
 baixado_em: "2026-10-29"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Ordinária nº 3223, de 23 de abril de 2001

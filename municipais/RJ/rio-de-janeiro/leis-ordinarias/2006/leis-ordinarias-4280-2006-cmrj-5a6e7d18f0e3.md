@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/5A
 sha256_fonte: "b9fb1640bb2d07715cf4fb3cfdca62d6045d17ca78b42c0bc2885b5d87397ff6"
 sha256_texto: "7e065f5e5ca99a2357c14ff670541243360649b9ded4583f98cef705b24b16b9"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 4280, de 3 de abril de 2006

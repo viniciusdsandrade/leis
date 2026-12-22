@@ -16,6 +16,7 @@ sha256_fonte: "87f97b069735eec2f31fa6d7787657889310c67f1a1deae79bcaadb1756c265c"
 sha256_texto: "f15a27787fce6d41407d3479b4bcc92e4efdd4d81fcea1207d2fe15a4541adab"
 baixado_em: "2026-10-29"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Ordinária nº 7321, de 28 de abril de 2022

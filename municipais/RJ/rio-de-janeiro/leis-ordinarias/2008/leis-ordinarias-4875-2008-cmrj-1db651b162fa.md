@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/1D
 sha256_fonte: "8564794911cd2a00059fcf5525b432a5923dd48757e0ee2c6084c6113bda4f18"
 sha256_texto: "962c2a5420aa0132be5dc5340409846399e70ac1bdf913875a13e8a55e8bd40e"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 4875, de 22 de julho de 2008

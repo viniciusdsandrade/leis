@@ -16,6 +16,7 @@ sha256_fonte: "8e027c4d8042c1197dfe7af973a941928409a8a0846382f1c0650de5609f5de4"
 sha256_texto: "7daf20402631fcebbcb7b0f1a4ea99a07cceb13f17712be28a74c82537670977"
 baixado_em: "2026-10-29"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Ordinária nº 4232, de 3 de novembro de 2005

@@ -16,6 +16,7 @@ sha256_fonte: "3618977ba3b77a325df2f1559879783fd695dec48246e9f0be8d62d8c09e7b09"
 sha256_texto: "1a925994729222c1c19cc55dd1abb4e39138bedb1c3a5d91464a7c5debfff458"
 baixado_em: "2026-10-29"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Ordinária nº 3245, de 9 de julho de 2001

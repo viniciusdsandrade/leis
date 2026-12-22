@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/CF
 sha256_fonte: "c1474a356e1c0881cd5da8c4ae835690fe91caddca353674b36dce1fa5c1a82a"
 sha256_texto: "4d24863bb4b3a876d3b512eaaea77e85a6b42fc75c4df0dafeef30ed4f1e882d"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 5233, de 4 de janeiro de 2011

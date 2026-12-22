@@ -16,6 +16,7 @@ sha256_fonte: "c798d92d192b4bb2302654e5f43faedd5e98d15cb3f8843458dc3e882ad192c0"
 sha256_texto: "5f340cbc54e37733ad0a8b7cca0023100d2be2fd79e0be738ac5d0d5c3ada85f"
 baixado_em: "2026-10-29"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Ordinária nº 4201, de 13 de outubro de 2005

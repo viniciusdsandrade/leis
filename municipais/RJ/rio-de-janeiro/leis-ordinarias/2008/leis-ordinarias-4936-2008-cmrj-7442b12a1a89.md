@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/74
 sha256_fonte: "96bf35e04c744627a7738bde5fa6139c4d27e48128efb243d0025de0ef777922"
 sha256_texto: "63ec22c7a837bdc5b85a46fc514979f9f8cce0165383f4a8f624600eb08bcfee"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 4936, de 1 de dezembro de 2008

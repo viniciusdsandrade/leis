@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/39
 sha256_fonte: "d0e0bf230f8b1a4015b57f467b18b398c57df1ec3a2e31677f70db419a091ff5"
 sha256_texto: "3137d158fcb1877a403d80e7e188e83e9e1ba62303473b853ddf280fed338f05"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 4404, de 19 de setembro de 2006

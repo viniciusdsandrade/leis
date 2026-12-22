@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/5D
 sha256_fonte: "93c21f50e9c8fe0702fb49563ff25dac23d462d64c4f976b3b24ca04213860d2"
 sha256_texto: "a59564834deee76bcf1d66ec539cb2aa5c54e620697e36a157825eb4b01da169"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 3038, de 16 de junho de 2000

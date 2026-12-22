@@ -13,6 +13,8 @@ fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/19
 sha256_fonte: "188152925c7927cdc424a405f4fd00b9f0cd451b8b7a0fde31befe8d53bb083e"
 sha256_texto: "2e84776469442dbfd2cbc72073f4ce95286aecf9d2c929e320f881240243531a"
 baixado_em: "2026-10-30"
+situacao: "Revogada pelas Leis n°s 3.664/68 e 3.706/68"
+revogada: true
 ---
 
 # Lei nº 3.133, de 23 de novembro de 1964

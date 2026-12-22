@@ -16,6 +16,7 @@ sha256_fonte: "ed5e921b3b880eb32e89136f3925055b29fc3219bd0090c2c0c1454ca0129678"
 sha256_texto: "9b03be2ba4f08b980213ed4a6df4c92236816ddddeebe276c552dfcd149c95b9"
 baixado_em: "2026-10-29"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Ordinária nº 6049, de 17 de março de 2016

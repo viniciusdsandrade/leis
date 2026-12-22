@@ -16,6 +16,7 @@ sha256_fonte: "c9b25d85a72ea9dcabf24b2dd1142934f8f3eac946e306dbf4dcd7f0640d28ed"
 sha256_texto: "27a7fd7d1a665949bdbd6b10803ee1d4ce406526ba416b412eccb2cf77f36f81"
 baixado_em: "2026-10-29"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Ordinária nº 5841, de 18 de março de 2015

@@ -13,6 +13,8 @@ fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/19
 sha256_fonte: "b2dc7c88336c21a46ee6e42ad22a9da0ad23f976e282b0c9aad802a43a8627ae"
 sha256_texto: "f02bac6d762fcdb692483736abad7f9da398399927fd083a57c5495c4c07868a"
 baixado_em: "2026-10-30"
+situacao: "Revogada pela Lei nº 3.303/65"
+revogada: true
 ---
 
 # Lei nº 3.192, de 31 de dezembro de 1964

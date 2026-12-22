@@ -16,6 +16,7 @@ sha256_fonte: "17481c3b4d99e3c5b3d5f4d1710d1c320cf30b83039a721e36d0200d18b30816"
 sha256_texto: "50180901a9e246dfbb1cbf7596de922fad2f6562ba3bd833ca0f0aa0f17cdcb9"
 baixado_em: "2026-10-28"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Complementar nº 242, de 22 de março de 2022

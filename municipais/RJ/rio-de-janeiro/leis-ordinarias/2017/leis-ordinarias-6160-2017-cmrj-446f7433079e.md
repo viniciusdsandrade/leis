@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/44
 sha256_fonte: "5796a4da37399d0a1316e24dc382223b5facc877c1a09e340ea3a686a71098b3"
 sha256_texto: "cc09b058cbf4db2461a5e46e1afb44bd29fd7c2523c19b31ef94a011215d9443"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 6160, de 4 de maio de 2017

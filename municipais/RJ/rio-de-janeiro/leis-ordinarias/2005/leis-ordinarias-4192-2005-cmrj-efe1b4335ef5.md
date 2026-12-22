@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/EF
 sha256_fonte: "510fa0c991e0a026e566fcb57935d196fea3a88dea905d90acaf822f4da08b12"
 sha256_texto: "7a4d91fbfeee90f2ea46ab8a4746f00bab35bfa5d4cd7feb5653b76e00bf97c3"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 4192, de 29 de setembro de 2005

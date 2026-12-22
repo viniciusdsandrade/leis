@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/22
 sha256_fonte: "9d535bb563a1fb0f6dc86b9d19db3b6f91c5fc3c2e602043ba9a9f04c2d9c0d2"
 sha256_texto: "6352e9938ac7464fc040e06a65b968ac6cd6546e46f1cd0f5f0fd2f5d73966d4"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 5060, de 29 de junho de 2009

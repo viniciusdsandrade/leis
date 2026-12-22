@@ -9,6 +9,8 @@ publicacao: ""
 versao_texto: "texto do Portal de Legislação da Bahia"
 fonte: "https://www.legislabahia.ba.gov.br/documentos/decreto-no-32780-de-27-de-dezembro-de-1985"
 baixado_em: 2026-10-16
+situacao: "Revogado pelo Decreto nº 33.359 de 11 de julho de 1986"
+revogada: true
 ---
 # Decreto nº 32780, de 27/12/1985
 

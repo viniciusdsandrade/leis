@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/A5
 sha256_fonte: "994ca65645163a4171f24c11f4c5e7f7fa8dbafbb6dc084db8c2910a91912ed3"
 sha256_texto: "953d9c671c18cb13049c51c94f70b60a786e4cab077f99626d8e8f005c3759b6"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 4985, de 22 de janeiro de 2009

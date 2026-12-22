@@ -13,6 +13,8 @@ fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/19
 sha256_fonte: "a345de89264034ed7fad7c5a586bf6c8aa0364604f890748f22cd11e463e5f4e"
 sha256_texto: "8482c1049a789a022cead680fcd7fdbf99a292853595277b42e8c5c9edf70f15"
 baixado_em: "2026-10-30"
+situacao: "Revogada pela Lei 5578"
+revogada: true
 ---
 
 # Lei nº 5.440, de 02 de julho de 1984

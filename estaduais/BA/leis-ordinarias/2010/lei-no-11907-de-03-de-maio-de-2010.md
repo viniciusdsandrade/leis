@@ -9,6 +9,8 @@ versao_texto: "texto do Portal de Legislação da Bahia"
 publicacao: ""
 fonte: "https://www.legislabahia.ba.gov.br/documentos/lei-no-11907-de-03-de-maio-de-2010"
 baixado_em: 2026-10-13
+situacao: "Revogada pelo Art. 5º da Lei nº 12.589, de 16 de agosto de 2012P"
+revogada: true
 ---
 # Lei Ordinária nº 11907, de 03/05/2010
 

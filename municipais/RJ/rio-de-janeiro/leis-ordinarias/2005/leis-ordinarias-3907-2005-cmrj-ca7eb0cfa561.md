@@ -16,6 +16,7 @@ sha256_fonte: "d8c4b2fe60fb45fab803ac97a84cfcab710ea22027a68318265dd371ba17f9d2"
 sha256_texto: "474e7e0158cacafadbd98da2398d1f6e8a424fb260ac620fc8c47873fcec23e7"
 baixado_em: "2026-10-29"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Ordinária nº 3907, de 8 de março de 2005

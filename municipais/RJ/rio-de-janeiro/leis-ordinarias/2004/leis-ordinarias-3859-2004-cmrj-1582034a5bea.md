@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/15
 sha256_fonte: "c0ce1adbee2c9b15634512956f20b8261c1ae3bafb39f7df1e7288af99fd0131"
 sha256_texto: "54c9e09f4385c7049b761c8a912996314b0946140cf7b47df4cccb4429b7f552"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 3859, de 26 de novembro de 2004

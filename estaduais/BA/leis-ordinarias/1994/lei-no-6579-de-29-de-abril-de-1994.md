@@ -9,6 +9,8 @@ versao_texto: "texto do Portal de Legislação da Bahia"
 publicacao: ""
 fonte: "https://www.legislabahia.ba.gov.br/documentos/lei-no-6579-de-29-de-abril-de-1994"
 baixado_em: 2026-10-13
+situacao: "Revogada pelo art. 19 da Lei nº 12.586, de 04 de julho de 2012"
+revogada: true
 ---
 # Lei Ordinária nº 6579, de 29/04/1994
 

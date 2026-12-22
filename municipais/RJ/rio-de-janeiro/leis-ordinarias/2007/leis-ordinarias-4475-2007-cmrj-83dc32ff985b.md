@@ -16,6 +16,7 @@ sha256_fonte: "4e1c62d35cc937c917218973f2e3e92e1495a7bd0f87805ff20e76f33bf49569"
 sha256_texto: "30f78c2379f8ad998d19db4d47d0c9ca482ac7f411e61f62b52a8bd553b3661e"
 baixado_em: "2026-10-29"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Ordinária nº 4475, de 20 de março de 2007

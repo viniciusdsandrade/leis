@@ -16,6 +16,7 @@ sha256_fonte: "8dac80324b9314c2b22ea96a08e25bf120dfde5afa4197d5e670f030ec951ca6"
 sha256_texto: "38e23c100207af6a34d8e9156fb62c92bc75c48b96f6940c076ae614f39f9f07"
 baixado_em: "2026-10-29"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Ordinária nº 3955, de 16 de março de 2005

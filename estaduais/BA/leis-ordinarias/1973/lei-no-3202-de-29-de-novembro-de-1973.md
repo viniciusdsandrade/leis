@@ -9,6 +9,8 @@ versao_texto: "texto do Portal de Legislação da Bahia"
 publicacao: ""
 fonte: "https://www.legislabahia.ba.gov.br/documentos/lei-no-3202-de-29-de-novembro-de-1973"
 baixado_em: 2026-10-13
+situacao: "Revogada pelo art. 5º da Lei nº 4.256, de 24 de maio de 1984"
+revogada: true
 ---
 # Lei Ordinária nº 3202, de 29/11/1973
 

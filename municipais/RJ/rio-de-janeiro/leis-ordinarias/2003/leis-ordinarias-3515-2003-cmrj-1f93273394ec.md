@@ -16,6 +16,7 @@ sha256_fonte: "c22b03e5bd54755d1241cb9a3656afba68cf9a5beec13bb9c9dd68b28e8cc95e"
 sha256_texto: "24f477350b1d1cc57f8106d90aa59782f922faa6bd0bdd1bfa4b863967c7548c"
 baixado_em: "2026-10-29"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Ordinária nº 3515, de 20 de março de 2003

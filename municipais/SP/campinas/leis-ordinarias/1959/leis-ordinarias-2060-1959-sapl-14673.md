@@ -13,6 +13,8 @@ fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/19
 sha256_fonte: "7665017c794b438c7b365821756304b8f9133c6997536757072d49fdf2fb4303"
 sha256_texto: "02c300b89bf747c88ab3045d2c4199936c342029bc8e303b65062e1b079fa14e"
 baixado_em: "2026-10-30"
+situacao: "Revogada pela Lei nº 3567/67"
+revogada: true
 ---
 
 # Lei nº 2.060, de 05 de junho de 1959

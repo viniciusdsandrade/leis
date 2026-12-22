@@ -13,6 +13,8 @@ fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/19
 sha256_fonte: "f5a75169579699240064ce14de9bdd43cd41f9003fd9042987603fdabfadc21b"
 sha256_texto: "dd595ff8ff0c52a7c51bc6e8f0154c9dd5c72b16ebd40ac2d47a0b8a07e82955"
 baixado_em: "2026-10-30"
+situacao: "Revogada pela Lei nº 3811"
+revogada: true
 ---
 
 # Lei nº 3.615, de 18 de outubro de 1967

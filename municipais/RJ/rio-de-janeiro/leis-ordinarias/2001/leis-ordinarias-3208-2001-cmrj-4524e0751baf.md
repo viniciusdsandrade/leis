@@ -16,6 +16,7 @@ sha256_fonte: "bf9a5b8cf8199258d402f4234f673d6fd9dfe03edca3891d01faeb147a387eee"
 sha256_texto: "4d21aa5d8a7bfb06830ed092b693e49e35c7ffc0dfa7ba7603c0ed508ccd5b5b"
 baixado_em: "2026-10-29"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Ordinária nº 3208, de 30 de março de 2001

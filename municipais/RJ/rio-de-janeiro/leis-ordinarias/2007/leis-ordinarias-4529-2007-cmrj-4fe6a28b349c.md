@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/4F
 sha256_fonte: "d07824d35017cc79d7c2662374736f60cb568ddf072ddd25c5b0e07ccf9df21c"
 sha256_texto: "a29308d2face4ba9203fba057fcdd78fd9ac079017622aad7d765c221713c52e"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 4529, de 25 de junho de 2007

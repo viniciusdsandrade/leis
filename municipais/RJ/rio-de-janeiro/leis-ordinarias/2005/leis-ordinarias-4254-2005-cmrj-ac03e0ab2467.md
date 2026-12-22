@@ -16,6 +16,7 @@ sha256_fonte: "ab1cd785d18e93c35c9f1779e6e46e3f999b9e1fe2bdeeff471c5e55aadef732"
 sha256_texto: "5c3169521c58ebebc354e457719c8c04642ddabb9d255747e6542e97e44ed3ab"
 baixado_em: "2026-10-29"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Ordinária nº 4254, de 20 de dezembro de 2005

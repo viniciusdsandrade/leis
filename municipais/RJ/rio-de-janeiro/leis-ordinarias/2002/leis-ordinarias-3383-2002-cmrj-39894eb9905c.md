@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/39
 sha256_fonte: "8e46e57220cbc6a66f3c31b6cc1e6d0dd08fee3746e447f15007a1167ba5e119"
 sha256_texto: "c5736caa63a836f85a01e6289e65fcdd9feb8bd56c3dfbd655670747b1e58869"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 3383, de 3 de abril de 2002

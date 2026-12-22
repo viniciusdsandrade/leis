@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/14
 sha256_fonte: "eedc77ed766f3c15c687c647d67ddb0db33b8a7648ca00a34c1d094163a544ef"
 sha256_texto: "0c7f82cda929882943831fe9ca9e69ed761006f348f41c522f8fbb7db61dd3c1"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 6573, de 28 de maio de 2019

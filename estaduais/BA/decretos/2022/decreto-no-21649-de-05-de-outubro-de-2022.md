@@ -9,7 +9,8 @@ publicacao: "DOE quinta-feira, 6 de Outubro de 2022"
 versao_texto: "texto do Portal de Legislação da Bahia"
 fonte: "https://www.legislabahia.ba.gov.br/documentos/decreto-no-21649-de-05-de-outubro-de-2022"
 baixado_em: 2026-10-16
-revogada: null
+situacao: "Revogado pelo Decreto nº 22.616 de 02 de fevereiro de 2024"
+revogada: true
 ---
 # Decreto nº 21649, de 05/10/2022
 

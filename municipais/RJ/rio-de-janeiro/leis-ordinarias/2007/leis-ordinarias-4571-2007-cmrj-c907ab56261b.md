@@ -16,6 +16,7 @@ sha256_fonte: "1d9cfcbe89826f134ff19681806eae4ea5d679f116d19ee4992350caa0b27af9"
 sha256_texto: "f7ee37557904883dcd8499dcbd0c1c8bdde93a316a04e0b7c1f5d755c5549772"
 baixado_em: "2026-10-29"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Ordinária nº 4571, de 18 de setembro de 2007

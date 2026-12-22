@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/2E
 sha256_fonte: "ee4a2d9421c7c20a4de4c392f35e67204839a456843d4ea398b8ba938cd1da33"
 sha256_texto: "4ea6083378d3bc2406ee464f6c22d4279e37edf6e551ae712a62bf1fa04a2dbe"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 2578, de 30 de setembro de 1997

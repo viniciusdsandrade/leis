@@ -9,6 +9,8 @@ publicacao: ""
 versao_texto: "texto do Portal de Legislação da Bahia"
 fonte: "https://www.legislabahia.ba.gov.br/documentos/decreto-no-28866-de-11-de-junho-de-1982"
 baixado_em: 2026-10-16
+situacao: "Revogado pelo art. 3º do Decreto nº 29.891 de 21 de setembro de 1983"
+revogada: true
 ---
 # Decreto nº 28866, de 11/06/1982
 

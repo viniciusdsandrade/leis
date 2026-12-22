@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/BC
 sha256_fonte: "09aa58de819cf3a4bd2cded1e80a9d98479273e32f31288cd83bdd88e3534a3e"
 sha256_texto: "7db5ac4a93c6f1b2218136c86d04fa3072074ab27e04e920ae5da017407eb804"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 4647, de 26 de setembro de 2007

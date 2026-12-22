@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/DF
 sha256_fonte: "8cfb0154de46ee05f0e8f1a8bf9da9cf219c24c5bb3561f7743f8546f10897e2"
 sha256_texto: "a9480577f4ac27c2ea636a1a054588fb7804d1498bdd6e32bf073c777d45db6a"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 5201, de 30 de junho de 2010

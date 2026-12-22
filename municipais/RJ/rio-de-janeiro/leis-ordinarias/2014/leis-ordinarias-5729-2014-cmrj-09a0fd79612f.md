@@ -16,6 +16,7 @@ sha256_fonte: "2f6bde16190f92538014287f15f62622b9682ebdb424463494fedf6d3a4892ab"
 sha256_texto: "37c6f2713296b559c43e3a02b5d6c84494c0732a38a31fecfe707382a34a5ff6"
 baixado_em: "2026-10-29"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Ordinária nº 5729, de 10 de abril de 2014

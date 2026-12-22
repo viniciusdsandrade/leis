@@ -13,6 +13,8 @@ fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/19
 sha256_fonte: "857a5a33bc0293feea0ba6040b491311149cc91c4340cf4ea5d05b3bead5fc1f"
 sha256_texto: "99f36ff7ad5c0db952891bfc0699f5c2df7f46a0ee30f184e2f893440dfbae93"
 baixado_em: "2026-10-30"
+situacao: "Revogado pela Lei 6.249"
+revogada: true
 ---
 
 # Lei nº 1.098, de 07 de abril de 1954

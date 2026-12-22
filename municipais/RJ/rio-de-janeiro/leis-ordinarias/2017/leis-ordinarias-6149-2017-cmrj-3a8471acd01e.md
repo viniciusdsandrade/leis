@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/3A
 sha256_fonte: "34969f87efa8355cbe3820b7343353c5744578c754d23b7baa39ebaa5e0eaaec"
 sha256_texto: "65989020fd1fef5194639954314cd088ba03ae002e2511c1a29b90a09c7be741"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 6149, de 18 de abril de 2017

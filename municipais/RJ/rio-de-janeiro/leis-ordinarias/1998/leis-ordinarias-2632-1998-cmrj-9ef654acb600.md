@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/9E
 sha256_fonte: "5bf6f1b7e741594a746cc917bd66ed38f93ed78fbd3d58bc994faaa0a70aef64"
 sha256_texto: "9bc3a8aa835f666d5ea06a96e73de77972484647ec8cd41422472c5ba5b2b826"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 2632, de 24 de maio de 1998

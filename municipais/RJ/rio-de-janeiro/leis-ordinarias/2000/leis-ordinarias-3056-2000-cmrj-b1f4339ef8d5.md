@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/B1
 sha256_fonte: "abb2e137580d0ae3ed4e483dc7d69232a668a70e0fefdcae23005c36e18e7de2"
 sha256_texto: "0478746033a3c58f961669995eb1f910afa1eaaf92619551ed95ee811dbf38a0"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 3056, de 18 de julho de 2000

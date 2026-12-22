@@ -16,6 +16,7 @@ sha256_fonte: "1fbba0c72c4192835102b398b4cc8c93e945c7bd5f0a23d20471e0cb2ce1c61a"
 sha256_texto: "ae0d9fb6fc084fca602875411edc23cea5c1f57920c8cf97794855d604c3d5e2"
 baixado_em: "2026-10-29"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Ordinária nº 5632, de 30 de outubro de 2013

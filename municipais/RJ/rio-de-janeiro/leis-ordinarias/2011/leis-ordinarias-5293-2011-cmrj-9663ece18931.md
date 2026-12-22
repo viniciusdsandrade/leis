@@ -16,6 +16,7 @@ sha256_fonte: "c74993badf951ea7a77091f276e7bcf8ac20926d5cd997d5d484613bf2ed9a00"
 sha256_texto: "55900e59512ae1445a339234fecbc61f50482368d62e7006bf20e4b5bedb8b5f"
 baixado_em: "2026-10-29"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Ordinária nº 5293, de 11 de julho de 2011

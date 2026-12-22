@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/16
 sha256_fonte: "08991f31574ead5096de2eff3b756ac679fdd19d12730871ebfc980b7bfbb4d4"
 sha256_texto: "0fe3e43cd04320be2c1a4b56f968fc3e5aa735ceda2ff6a54814109b36e66f7f"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 4029, de 6 de maio de 2005

@@ -9,7 +9,8 @@ publicacao: "DOE sexta-feira, 7 de Junho de 2024"
 versao_texto: "texto do Portal de Legislação da Bahia"
 fonte: "https://www.legislabahia.ba.gov.br/documentos/decreto-no-22861-de-06-de-junho-de-2024"
 baixado_em: 2026-10-16
-revogada: null
+situacao: "Revogado pelo Decreto nº 23.317 de 27 de dezembro de 2024"
+revogada: true
 ---
 # Decreto nº 22861, de 06/06/2024
 

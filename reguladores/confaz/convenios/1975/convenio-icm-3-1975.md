@@ -5,7 +5,6 @@ tipo: "Convênio ICM"
 numero: "3"
 data: 1975-04-15
 ementa: "Dispõe sobre a concessão de crédito presumido do ICM nas saídas de mercadorias importadas, vinculadas à Política de Abastecimento do Governo Federal."
-revogada: null
 situacao_fonte: "Revogado a partir de 19.07.85 pelo Conv. ICM 17/85."
 versao_texto: "texto do portal do CONFAZ (www.confaz.fazenda.gov.br), com as notas de alteração, prorrogação e revogação que o portal acrescenta ao ato; não substitui a publicação no Diário Oficial da União"
 publicacao: "Publicado no DOU de 23.04.75."
@@ -13,6 +12,8 @@ data_publicacao: "1975-04-23"
 fonte: "https://www.confaz.fazenda.gov.br/legislacao/convenios/1975/CV003_75"
 sha256_html_fonte: "672b4fa150f34c9c7019f7c0424111f1a09940e177051215de9e3152bae05162"
 baixado_em: 2026-11-23
+situacao: "Revogado a partir de 19.07.85 pelo Conv. ICM"
+revogada: true
 ---
 # Convênio ICM nº 3, de 15 de abril de 1975
 

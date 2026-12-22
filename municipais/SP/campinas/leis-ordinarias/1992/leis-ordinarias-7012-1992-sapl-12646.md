@@ -13,6 +13,8 @@ fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/19
 sha256_fonte: "0ec03d33c6b494f934f4573678d3ef18a1f7746d2a02280a6e9fbc44f649a4a5"
 sha256_texto: "8b863fbd667eccbf32bfdfc438f7ee0c85e75fb92aef8a86d1e28c039339776b"
 baixado_em: "2026-10-30"
+situacao: "Revogada pela Lei nº 11263"
+revogada: true
 ---
 
 # Lei nº 7.012, de 02 de junho de 1992

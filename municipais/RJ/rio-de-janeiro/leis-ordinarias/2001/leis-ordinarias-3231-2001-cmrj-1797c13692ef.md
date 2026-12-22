@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/17
 sha256_fonte: "3828d9cf04d0a57ec01f3607a06a86f75a4ae3a4f92135c209824f4b8c8a3de2"
 sha256_texto: "612124430ff19f78fbf3b64b3e46fb55b430c4c4a864f41355ce09afd3dae0b7"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 3231, de 30 de maio de 2001

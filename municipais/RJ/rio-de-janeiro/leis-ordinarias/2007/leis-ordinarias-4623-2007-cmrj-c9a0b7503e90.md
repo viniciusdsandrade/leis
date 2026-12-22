@@ -16,6 +16,7 @@ sha256_fonte: "ce5f8fb7b550c34429177088787694b14166fc4f9d48a32a04aa9be853444cfb"
 sha256_texto: "007d76f18612cc81c9e063a7af5da3ef974ca977f7b3f893f095ae5c2c5d6958"
 baixado_em: "2026-10-29"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Ordinária nº 4623, de 25 de setembro de 2007

@@ -16,6 +16,7 @@ sha256_fonte: "b28f9af8de170710cdbc80aadda015ed6deae38dfc22bc6455f27d36a0dabc83"
 sha256_texto: "21370b545ed8bfa3c9f5b735d35c6427e916625b253718959ce15a380dda0822"
 baixado_em: "2026-10-29"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Ordinária nº 4103, de 15 de junho de 2005

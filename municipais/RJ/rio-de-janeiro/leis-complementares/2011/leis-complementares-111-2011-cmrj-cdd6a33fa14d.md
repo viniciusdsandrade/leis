@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/CD
 sha256_fonte: "f3b9e540f101c3f8151e355aeb6f26b81e047ecd1d7a9a1a577816d1df2992b6"
 sha256_texto: "bbbf616f52f0c8885a03ae6fe244d6b18f5561e8b179b6582ed757a2c3e5c4f7"
 baixado_em: "2026-10-28"
-revogada: null
+revogada: true
 ---
 
 # Lei Complementar nº 111, de 1 de fevereiro de 2011

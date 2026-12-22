@@ -13,6 +13,8 @@ fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/19
 sha256_fonte: "57414a6d15a9800af34a0e8f336423a2b347faaf7385c4845787751831abad1a"
 sha256_texto: "da201bebed5cbb76aba29c41ffb9278d581f61789c8405a11b0a85d08ade7a40"
 baixado_em: "2026-10-30"
+situacao: "Revogada pela Lei 10178"
+revogada: true
 ---
 
 # Lei nº 8.647, de 13 de dezembro de 1995

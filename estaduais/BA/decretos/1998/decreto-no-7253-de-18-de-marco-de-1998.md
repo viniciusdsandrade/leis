@@ -9,6 +9,8 @@ publicacao: ""
 versao_texto: "texto do Portal de Legislação da Bahia"
 fonte: "https://www.legislabahia.ba.gov.br/documentos/decreto-no-7253-de-18-de-marco-de-1998"
 baixado_em: 2026-10-16
+situacao: "Revogado pelo art. 15 do Decreto nº 9.486, de 12 de julho de 2005"
+revogada: true
 ---
 # Decreto nº 7253, de 18/03/1998
 

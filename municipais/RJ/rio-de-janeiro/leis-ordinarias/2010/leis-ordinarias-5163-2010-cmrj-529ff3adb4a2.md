@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/52
 sha256_fonte: "6d11086756cd026c005af70e59a0d4a48f7be2ad81f119834fdc10199890b2f0"
 sha256_texto: "4642d26a060adc970da873ce953862717c404f0fada84392762f259cb72457fb"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 5163, de 30 de abril de 2010

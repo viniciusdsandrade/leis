@@ -16,6 +16,7 @@ sha256_fonte: "1b27c459eb2e81e8c883649c3e4b496ccb2534c3573dd0fba759644250a163a9"
 sha256_texto: "e1f13cf0b23202ee81d921345a970eee49d095c0275b0d58905b1dd1a5cf5a0e"
 baixado_em: "2026-10-29"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Ordinária nº 3650, de 23 de setembro de 2003

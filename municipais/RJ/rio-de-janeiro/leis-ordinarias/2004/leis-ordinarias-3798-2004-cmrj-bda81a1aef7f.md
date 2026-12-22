@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/BD
 sha256_fonte: "301720fb9c7c86e2d9742dd2df1ffafa742d99892410bbb2309a1faa0b046cdc"
 sha256_texto: "df44a674610e1033c77c4d3431fc8af2b2e49a8a556a43cb668a39d0aa4402d7"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 3798, de 12 de julho de 2004

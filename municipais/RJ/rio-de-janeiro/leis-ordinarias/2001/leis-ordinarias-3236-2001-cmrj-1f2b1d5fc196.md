@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/1F
 sha256_fonte: "1071ac3dba596bf8568188a56c646466d25b81d6ce9397b4240aa74a7cae8e8e"
 sha256_texto: "9bdb868fc0690f4c60d118372607cdd59c2f12436ce80693e204210625f49e53"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 3236, de 11 de julho de 2001

@@ -16,6 +16,7 @@ sha256_fonte: "67bde0af8fd28ab245df5174465ff79f4da82e9744925780a30a1f20b83b115a"
 sha256_texto: "6a8fbdf114b58aaf25a0f03b63c7bc24e096c1e3f4e108da08b2e28999b013fe"
 baixado_em: "2026-10-29"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Ordinária nº 6058, de 31 de março de 2016

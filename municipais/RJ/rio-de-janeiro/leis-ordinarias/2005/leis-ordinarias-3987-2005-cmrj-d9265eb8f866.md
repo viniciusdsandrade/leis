@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/D9
 sha256_fonte: "747b5f021317994abf6aa0c256f809f2b9d80e63f2455588169b531bc01afdcb"
 sha256_texto: "b14cb98ef2199335fd411d032ab301370b6ac7df30a3c5e59d9d1950f50894f4"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 3987, de 11 de abril de 2005

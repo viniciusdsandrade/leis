@@ -16,6 +16,7 @@ sha256_fonte: "5e50435a8ceb1b4ffc41423d7449b5e5d8ec8c3fcf0d9ec4eefb0d7ff33efb0a"
 sha256_texto: "37ea8bb7d1b017be212b9b6d894927c04bf6fb6fb24e618eaabf036bd9a55605"
 baixado_em: "2026-10-29"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Ordinária nº 3441, de 22 de outubro de 2002

@@ -16,6 +16,7 @@ sha256_fonte: "7147e149f88afe7ddde320361f60a384b86a4db54a14a4fd50c8065a91b5e94e"
 sha256_texto: "c6c633b7335eef99d09b39abc8ce1bac7aea2b1744bf383f265d3cd4a65c69a4"
 baixado_em: "2026-10-28"
 revogada: null
+vigente_fonte: false
 ---
 
 # Emenda à Lei Orgânica nº 26, de 16 de julho de 2014

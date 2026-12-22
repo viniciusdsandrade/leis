@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/40
 sha256_fonte: "f71e77d17c6b3dfa5be72c9e791f307f841c1f6721ae80a20171ff84b8c91b67"
 sha256_texto: "9383b75374ecbe4e86544adcc6362d7b87724d009dbea78aba162f0addee7b22"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 3048, de 29 de junho de 2000

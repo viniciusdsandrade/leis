@@ -16,6 +16,7 @@ sha256_fonte: "a59653028b7a21b8a674ae78feeca7d9b91fb76f4defa6140141e14660cc0c3c"
 sha256_texto: "74c0fe591fd56fc4062104e8ef23d85563de2e0a9f8eaa057772c8e33b76b8ed"
 baixado_em: "2026-10-29"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Ordinária nº 6374, de 25 de junho de 2018

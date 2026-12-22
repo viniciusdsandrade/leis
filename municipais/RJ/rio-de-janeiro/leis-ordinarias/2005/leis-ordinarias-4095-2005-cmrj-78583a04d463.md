@@ -16,6 +16,7 @@ sha256_fonte: "cf2bb90aa4abca34260ef6c05a5ceff02d8c73c89b507cf5f631fa6823946fc0"
 sha256_texto: "2972a6572599c988a692640947ce6a32709067563ee31a8c6253914722a4a026"
 baixado_em: "2026-10-29"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Ordinária nº 4095, de 8 de junho de 2005

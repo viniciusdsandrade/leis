@@ -13,6 +13,8 @@ fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/19
 sha256_fonte: "11583afe4509b3b7845274145a97b11f731a7c67cf820eb116e281857a38c7a9"
 sha256_texto: "2f277745c3eaaa5b582e95c0b571be5f957224ef939ff9f32bd96683d2d2baf6"
 baixado_em: "2026-10-30"
+situacao: "Revogada pela Lei nº 3965/71"
+revogada: true
 ---
 
 # Lei nº 2.062, de 09 de junho de 1959

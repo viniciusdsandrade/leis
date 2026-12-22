@@ -16,6 +16,7 @@ sha256_fonte: "697dc21d47c0a57d3d9012f8e29fa9268b7447acc91c28631318a46fb1b0fda4"
 sha256_texto: "7dcc0541bfdca6130a0f44e399a4a5461c0bfe624c8fb2585e34085b046b871e"
 baixado_em: "2026-10-29"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Ordinária nº 4133, de 18 de julho de 2005

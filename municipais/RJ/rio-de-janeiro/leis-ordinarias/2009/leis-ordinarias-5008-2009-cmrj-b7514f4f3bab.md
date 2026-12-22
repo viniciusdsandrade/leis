@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/B7
 sha256_fonte: "2bb65ad411e429c96a9510d27d6cec6c43a78243957519fcfb92cf259efe2063"
 sha256_texto: "861093efbf23e3236832dca93910b0d0686ab144cac4ae45288035fd3f1b82f4"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 5008, de 22 de abril de 2009

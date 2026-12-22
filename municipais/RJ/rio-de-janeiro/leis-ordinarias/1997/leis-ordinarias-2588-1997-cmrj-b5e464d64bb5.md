@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/B5
 sha256_fonte: "5bb18982c737a86c9fd5ba036f0b49e66cf0965bf0fd9db7d9af48cd2c512803"
 sha256_texto: "fc82541bbba471becae3fd6d3046b8263735bb71151580013979de69644b1f23"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 2588, de 26 de novembro de 1997

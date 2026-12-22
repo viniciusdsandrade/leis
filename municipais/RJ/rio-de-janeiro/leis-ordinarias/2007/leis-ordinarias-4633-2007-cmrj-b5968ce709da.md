@@ -16,6 +16,7 @@ sha256_fonte: "ebb27ae95dbbc46b83758bea78adb2d7b169ed112efd71b1dafc4503ad532ecd"
 sha256_texto: "b76fb7f0a3f0281965173ae276d958caf93cf16da19cf17b6045c35ef47e4e85"
 baixado_em: "2026-10-29"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Ordinária nº 4633, de 26 de setembro de 2007

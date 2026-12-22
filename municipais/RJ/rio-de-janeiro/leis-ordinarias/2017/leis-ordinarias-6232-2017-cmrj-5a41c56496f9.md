@@ -16,6 +16,7 @@ sha256_fonte: "cb0054e0af8537410145818bc0672a804274a60178888c26824b273d03ef3c59"
 sha256_texto: "6d8b24edc231df93e1b01e5440b74ae7e0012a24cbd8ca31592ebb47342da8ed"
 baixado_em: "2026-10-29"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Ordinária nº 6232, de 9 de agosto de 2017

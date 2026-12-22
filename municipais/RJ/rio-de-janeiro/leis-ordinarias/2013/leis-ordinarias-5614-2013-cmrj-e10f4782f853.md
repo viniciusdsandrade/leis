@@ -16,6 +16,7 @@ sha256_fonte: "1818a2e706c955d86970e6d0e9af688ffc47eb29286c203e436a3235a066c3e6"
 sha256_texto: "a6500ffe1d2846cee8b3526ad5f47bd9211411f19b494f02b475a3f401452093"
 baixado_em: "2026-10-29"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Ordinária nº 5614, de 16 de agosto de 2013

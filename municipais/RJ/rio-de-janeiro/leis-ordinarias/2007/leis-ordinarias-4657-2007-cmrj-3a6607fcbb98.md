@@ -16,6 +16,7 @@ sha256_fonte: "7880426be05aa8eace14249002a751e4b8ebc29bbcd804b6c29d492e739c737b"
 sha256_texto: "4e0dfc23f403f97928f0ffcbc5f989e4ea840227f2589c19a545c7b99500058b"
 baixado_em: "2026-10-29"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Ordinária nº 4657, de 2 de outubro de 2007

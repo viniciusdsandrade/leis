@@ -16,6 +16,7 @@ sha256_fonte: "3429a8e6456a82a0e6bcd56eab02488e3c6aa3d3523cefdd9b42adc33de99287"
 sha256_texto: "59435c4e5a7b4961fb56455bbfa05ed8a1b427db7f25210b70dd7a331440a84c"
 baixado_em: "2026-10-29"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Ordinária nº 3549, de 16 de abril de 2003

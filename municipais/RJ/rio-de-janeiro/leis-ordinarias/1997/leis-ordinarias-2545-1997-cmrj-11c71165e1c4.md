@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/11
 sha256_fonte: "b8c8476739ed1610c4b68e68aaa3c9aa24af5df0730c726264ee166f56208bef"
 sha256_texto: "7aa151b15a193f3c9f58f102dcc2b59037a5fd55d8ba0d1b1095d56e9f9990aa"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 2545, de 12 de maio de 1997

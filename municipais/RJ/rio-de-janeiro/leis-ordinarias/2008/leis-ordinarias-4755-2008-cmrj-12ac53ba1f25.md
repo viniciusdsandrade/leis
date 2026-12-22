@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/12
 sha256_fonte: "92eedac6bbb498f44e14c6b6af1525f0ff0aa0142d8cece2813685589ea28bd3"
 sha256_texto: "2ea94e3bb58764fe6848097971111b1718c95d3ce4ede6573a15134dbcc5188f"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 4755, de 23 de janeiro de 2008

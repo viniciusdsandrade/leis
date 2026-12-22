@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/68
 sha256_fonte: "57484545b82bec7695adb0be04613755965dba2375171801c8128e5be7aa60c8"
 sha256_texto: "f18a2bc39b2fffd85d461bd42ef9cbe73e31ea7469ef983dda0eea910f3a7c0d"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 4877, de 22 de julho de 2008

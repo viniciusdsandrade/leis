@@ -13,6 +13,8 @@ fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/19
 sha256_fonte: "f4058a72454b8dc8baf6d7ec390c1d9c29b9606d2b0f6688a503089451485d24"
 sha256_texto: "07685971f865e2ff7065a32068a4b6e308af8b7bd317eb252f2bd49b50e3e264"
 baixado_em: "2026-10-30"
+situacao: "Revogada pela Lei 6360"
+revogada: true
 ---
 
 # Lei nº 6.158, de 28 de dezembro de 1989

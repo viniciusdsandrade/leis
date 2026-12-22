@@ -9,6 +9,8 @@ publicacao: ""
 versao_texto: "texto do Portal de Legislação da Bahia"
 fonte: "https://www.legislabahia.ba.gov.br/documentos/decreto-no-2002-de-25-de-marco-de-1993"
 baixado_em: 2026-10-16
+situacao: "Revogado pelo art. 1º do Decreto nº 2.104, de 05 de maio de 1993"
+revogada: true
 ---
 # Decreto nº 2002, de 25/03/1993
 

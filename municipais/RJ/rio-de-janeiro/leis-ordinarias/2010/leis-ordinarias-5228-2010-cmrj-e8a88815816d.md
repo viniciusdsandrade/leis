@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/E8
 sha256_fonte: "059d3b43638ab60a361de48ca40d5986497f8c9510fc081e4f1b1a409d56674b"
 sha256_texto: "b8397b0412da204917be86c49af22df83a7d4e631d0f0807e42ad9fd1c361087"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 5228, de 24 de novembro de 2010

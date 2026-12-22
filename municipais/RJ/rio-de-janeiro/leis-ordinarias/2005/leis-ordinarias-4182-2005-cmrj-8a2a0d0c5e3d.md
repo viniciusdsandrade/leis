@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/8A
 sha256_fonte: "ba344597a5b09489af6b4d8402019af4ffae36a796989f5f4452226f700627d1"
 sha256_texto: "9d278252ecf9d58617e452f613670d6eccec61a5e14c46c4587b1ba3970e832d"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 4182, de 13 de setembro de 2005

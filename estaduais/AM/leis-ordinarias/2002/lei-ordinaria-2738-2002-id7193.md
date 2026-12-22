@@ -10,6 +10,8 @@ publicacao: ""
 fonte: "https://sapl.al.am.leg.br/norma/7193"
 arquivo: "https://sapl.al.am.leg.br/media/sapl/public/normajuridica/2002/7193/7193_texto_integral.pdf"
 baixado_em: 2026-10-13
+situacao: "Revogada pela Lei nº 2783/2003"
+revogada: true
 ---
 # Lei Ordinária nº 2.738, de 04 de julho de 2002
 

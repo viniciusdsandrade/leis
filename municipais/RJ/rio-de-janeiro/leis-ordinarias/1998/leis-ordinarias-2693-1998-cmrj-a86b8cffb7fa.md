@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/A8
 sha256_fonte: "a5723cbd9dcd96ac334aa3153c8f88ff9f285e5a024e6090d278747da61907ea"
 sha256_texto: "65f1da11eaa6af9108ad7be032f8c338576ac96cccfff98e9fadc30e27d994c8"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 2693, de 2 de dezembro de 1998

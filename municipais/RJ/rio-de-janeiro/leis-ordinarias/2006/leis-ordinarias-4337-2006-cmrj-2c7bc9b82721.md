@@ -16,6 +16,7 @@ sha256_fonte: "38f907e951c72ea028111afca249c49ca614847a8948b9b40b79065fcdb6a3d9"
 sha256_texto: "a47e4efa64dae0a592085c30549008103c66817029d601a041b6488169874151"
 baixado_em: "2026-10-29"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Ordinária nº 4337, de 10 de maio de 2006

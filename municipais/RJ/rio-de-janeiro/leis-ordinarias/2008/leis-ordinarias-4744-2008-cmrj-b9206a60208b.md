@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/B9
 sha256_fonte: "e1d01594bcb0b1949f9dd8a5d3f5c34c0fe42fe1254fc2ac5acdf842e08a0b59"
 sha256_texto: "f0c6c46ced6b3495f3ed808f0ad43f0e0cef1a0b25ff5f16591ffafd86559542"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 4744, de 7 de janeiro de 2008

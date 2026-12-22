@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/A3
 sha256_fonte: "65f6e0630c0bd2bfcd1b284a6c6105bb673321dd69cb8fdad1a6537d8bb77cc5"
 sha256_texto: "353355ea3b11a2b3f49728833712fa7020338e7a02132d6c4ca2e9656c4c2c25"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 3879, de 27 de dezembro de 2018

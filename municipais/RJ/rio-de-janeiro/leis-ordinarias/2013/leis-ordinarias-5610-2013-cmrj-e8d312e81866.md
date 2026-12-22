@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/E8
 sha256_fonte: "c5f2b577bfec044e9b9f6f882f196bffeb2db849f5cb0d1642a3cecb22767148"
 sha256_texto: "a05c6c9d27b6a0f763e0c31ff2b057a0250e4ecb008cf3a256499e3def2e9924"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 5610, de 12 de julho de 2013

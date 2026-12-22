@@ -16,6 +16,7 @@ sha256_fonte: "5d84994dd41174965ca24a30e4635b64968fb72f8251f106c5fb25dbf286f5cf"
 sha256_texto: "33c189972db7bd120a839921c5196638c0a2d4e1478556ba815cac017553ae1e"
 baixado_em: "2026-10-29"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Ordinária nº 3840, de 28 de outubro de 2004

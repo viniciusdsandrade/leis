@@ -16,6 +16,7 @@ sha256_fonte: "6cc28f71c81c45c21af2ca45e4b773f88e893a0e38be9c6ed599c3fec19859e0"
 sha256_texto: "e1b510070d36eba893b32c9ab54ec5fe219805d10e39bf11a2137ef2cae7f469"
 baixado_em: "2026-10-29"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Ordinária nº 7881, de 18 de maio de 2023

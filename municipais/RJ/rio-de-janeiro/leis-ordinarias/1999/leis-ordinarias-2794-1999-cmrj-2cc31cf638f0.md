@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/2C
 sha256_fonte: "02436d4a4c2e9f4965fe660d48fc091ca95762f371558ac04cd75b2075a82e80"
 sha256_texto: "84c041449ae68590e28a2c3c5893fb369df46bb74fe320d639527a9b5af1743f"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 2794, de 27 de abril de 1999

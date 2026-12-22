@@ -16,6 +16,7 @@ sha256_fonte: "ad004498be65a1a3afbf332634884f36a89b5cc20363db7d3a83e14a02672b60"
 sha256_texto: "5611f4bb93add117fb96e4f437c7b0c8be1c5fd5a2bcf12a03d49f283e650548"
 baixado_em: "2026-10-29"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Ordinária nº 6000, de 21 de outubro de 2015

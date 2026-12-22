@@ -16,6 +16,7 @@ sha256_fonte: "f864cbc03a611bac4b6df9882e8861bb49ec25bf4072cbd4ea5ce4b8ed554793"
 sha256_texto: "6fdb3d53d381d66a775a20ec769c34efc61f413943462d3022c22cc9a404762b"
 baixado_em: "2026-10-29"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Ordinária nº 6867, de 22 de abril de 2021

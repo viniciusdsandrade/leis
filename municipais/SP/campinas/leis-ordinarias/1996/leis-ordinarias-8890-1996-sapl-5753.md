@@ -13,6 +13,8 @@ fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/19
 sha256_fonte: "35c8865e1c3f61ad931f32057d07ea42e46d5bd0f59a77723c8d9fc354894492"
 sha256_texto: "e7d34b9da93e68222207d2ce583a85b3545e1e7dd26d332d905b50df40278b12"
 baixado_em: "2026-10-30"
+situacao: "Revogada pela 9927"
+revogada: true
 ---
 
 # Lei nº 8.890, de 11 de julho de 1996

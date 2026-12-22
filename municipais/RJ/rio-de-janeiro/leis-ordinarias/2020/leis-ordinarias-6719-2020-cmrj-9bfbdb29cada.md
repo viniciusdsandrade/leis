@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/9B
 sha256_fonte: "ff1a5637a07aaa3bf2ba666b1250802521fd4dc319716597cec2dd8f671edda2"
 sha256_texto: "a51a352d98c651e672a7be0b7da2880650f2cdba77d9f5a3e13e0d923a7660a1"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 6719, de 20 de março de 2020

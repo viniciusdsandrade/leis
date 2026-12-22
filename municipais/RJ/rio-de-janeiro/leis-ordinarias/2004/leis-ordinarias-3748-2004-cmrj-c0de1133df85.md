@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/C0
 sha256_fonte: "5912adac180b2f264b1d56a748333d438c930af128db268746c60a1ae85bb8f8"
 sha256_texto: "75640e19644270b34f8ac780235d52fe10bbe31d7afbe58922ec079fb22d2d97"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 3748, de 11 de maio de 2004

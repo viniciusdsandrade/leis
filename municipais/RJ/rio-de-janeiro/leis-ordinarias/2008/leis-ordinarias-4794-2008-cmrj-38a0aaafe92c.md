@@ -16,6 +16,7 @@ sha256_fonte: "715f7b5eb0e26de5f139a4a8bc337f261c3dbfdb5b66c76f098ec682c2240076"
 sha256_texto: "9ac7599ed1514db720fd19aa03cc2f4a6c409d478973a369b89a4a426dad8bbc"
 baixado_em: "2026-10-29"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Ordinária nº 4794, de 2 de abril de 2008

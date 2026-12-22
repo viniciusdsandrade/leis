@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/66
 sha256_fonte: "2c0a9da20a39e3139478d6f1ee5280e2b4422920cf240828ff529f8f703dd1eb"
 sha256_texto: "49fa754ee0089fcaab5bca778bad18b87c1567d8ff06cffa8a68dc26e90f7679"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 3232, de 1 de julho de 2001

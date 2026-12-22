@@ -13,6 +13,8 @@ fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/19
 sha256_fonte: "850ac58df3430cece8e888dfbba14df0e3f4a8f1a8ca4a1653224be1b62c249a"
 sha256_texto: "ed1ef4194abc5b29087cdb403fec27b98fe0b75c915f5520db9c278a59d14835"
 baixado_em: "2026-10-30"
+situacao: "Revogada pela Lei 4269/73"
+revogada: true
 ---
 
 # Lei nº 3.792, de 11 de setembro de 1969

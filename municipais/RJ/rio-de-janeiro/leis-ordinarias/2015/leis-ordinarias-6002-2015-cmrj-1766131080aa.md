@@ -16,6 +16,7 @@ sha256_fonte: "f77bc182d0bdd7365fdf8a494359bfde751e3eecea2e0941a247331b8952755b"
 sha256_texto: "2afcadfda0cd9a1e91bf27289556358ec5204c8f8eb3f3fc9b33a131078e3740"
 baixado_em: "2026-10-29"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Ordinária nº 6002, de 21 de outubro de 2015

@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/0F
 sha256_fonte: "542b56b114ff6d4412d9f0e4d0e79d771c3a04c0310ff2da956885c906559f41"
 sha256_texto: "9864fcfd6ef402933b21537e4acd807dd84f1bea79d264e28211c5d8ccfcabe4"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 4914, de 25 de setembro de 2008

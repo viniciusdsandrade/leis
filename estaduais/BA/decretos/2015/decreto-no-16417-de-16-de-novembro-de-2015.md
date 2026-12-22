@@ -9,6 +9,8 @@ publicacao: ""
 versao_texto: "texto do Portal de Legislação da Bahia"
 fonte: "https://www.legislabahia.ba.gov.br/documentos/decreto-no-16417-de-16-de-novembro-de-2015"
 baixado_em: 2026-10-16
+situacao: "Revogado pelo Decreto 19.551 de 20 de março de 2020"
+revogada: true
 ---
 # Decreto nº 16417, de 16/11/2015
 

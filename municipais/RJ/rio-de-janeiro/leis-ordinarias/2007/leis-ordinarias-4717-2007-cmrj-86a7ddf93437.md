@@ -16,6 +16,7 @@ sha256_fonte: "b94d3d6c44c814f193b13ba828afa5e37155f982c7e9db9d37d359cacad41acb"
 sha256_texto: "afd06a692b2bed0aa419f92c26b99433531b6a0ad067dde904e5a6496d648957"
 baixado_em: "2026-10-29"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Ordinária nº 4717, de 11 de dezembro de 2007

@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/DE
 sha256_fonte: "9c9ee264ca8f3343dafe37e897a908d3be472f3e7c2d91d2272faa019fa8711a"
 sha256_texto: "94e179d2989ce5936472c04be0de33c15ccab06f659867f0c299c6a8cf855917"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 3496, de 14 de janeiro de 2003

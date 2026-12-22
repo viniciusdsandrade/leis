@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/10
 sha256_fonte: "0d33d4cad3f1d7abf5bf2a0ef4fa462f19a289bfb9c8a2e87d9ed181c2a93013"
 sha256_texto: "68491f43c9406843a1be65f8d5e63833cee609c9aa2df9291cfc62a40de78e3b"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 3655, de 1 de outubro de 2003

@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/29
 sha256_fonte: "3b50534875ecd81dd5c86dd8ad1e6325912eb6a0d6c1113d6c878600dec051d0"
 sha256_texto: "0f30710b3df17274f810b5b64dd259dbe588d686421372954465300566e5bc87"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 5176, de 31 de maio de 2010

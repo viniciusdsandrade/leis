@@ -16,6 +16,7 @@ sha256_fonte: "7baafb5653239523126f3f6ac45a6da89ccc2931ef1d7d62e57406882e129c4e"
 sha256_texto: "1f138131da096d1458c610fecf8affd3257ecc378ae7f0dc3063902beee84aa2"
 baixado_em: "2026-10-29"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Ordinária nº 3893, de 5 de janeiro de 2005

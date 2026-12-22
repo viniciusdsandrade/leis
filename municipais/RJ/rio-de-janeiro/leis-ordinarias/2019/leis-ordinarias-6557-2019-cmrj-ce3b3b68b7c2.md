@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/CE
 sha256_fonte: "ed504c42d8fc79ba13e9245f4ca073d49899c9626f5889a90bcce26b7a73d2c5"
 sha256_texto: "98357cbf2992bada795cd2eb6479466ab5d6bfef2648148c79923c49783c30fa"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 6557, de 25 de abril de 2019

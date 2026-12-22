@@ -16,6 +16,7 @@ sha256_fonte: "267870c5452198be1fcbef8de1e1a685d25cf1149e9aa77966a7084f0506bd30"
 sha256_texto: "e0dd442900dc011ee6f7c5c0f53ebed7ead3608ecfb660a016dbf0adb15a6cc6"
 baixado_em: "2026-10-29"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Ordinária nº 6241, de 5 de setembro de 2017

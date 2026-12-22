@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/F5
 sha256_fonte: "16599aadb3b88492a469460b87d6f1c522cc0218d109c88eeef166bd408a1ad1"
 sha256_texto: "0076e91238970e1cf11712acbf2f8a5bd0e81613144b65e4505b6749db281cc9"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 3415, de 19 de junho de 2002

@@ -16,6 +16,7 @@ sha256_fonte: "510ad65c81ec3af87d76bd2630f451d01275462a8341e915bed24ee35b774b99"
 sha256_texto: "7d4a1fd815350a1f305aa76bceeed78545b405775a499e2df172ccc1b600d0de"
 baixado_em: "2026-10-29"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Ordinária nº 5621, de 25 de setembro de 2013

@@ -16,6 +16,7 @@ sha256_fonte: "8aaed16424cf0e5dbc163e849b57c9eee8600a94de62ebe1bc93d72ea47fb05a"
 sha256_texto: "99ce063c135084e5570aff9cf2b115ecd851dfea07d98ebe663e0dcfe638b7be"
 baixado_em: "2026-10-28"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Complementar nº 53, de 12 de dezembro de 2001

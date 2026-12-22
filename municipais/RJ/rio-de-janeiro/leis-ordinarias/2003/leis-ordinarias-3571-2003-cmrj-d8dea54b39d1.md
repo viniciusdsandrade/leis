@@ -16,6 +16,7 @@ sha256_fonte: "b693c1237aace56974b4911c15dc35bae6a6e42351bdef5c27b511ae813d2c30"
 sha256_texto: "da2f47e1a47b741d24cb1df850d697feca960d61055ce0582490fbb3a977a40d"
 baixado_em: "2026-10-29"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Ordinária nº 3571, de 27 de maio de 2003

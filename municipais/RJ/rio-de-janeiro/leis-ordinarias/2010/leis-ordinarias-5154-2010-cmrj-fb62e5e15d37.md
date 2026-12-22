@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/FB
 sha256_fonte: "3eb524695126a901bf467566c2645b1bdabc8c95f9fb606289250935c35a52e1"
 sha256_texto: "0bd6babc23e78e36bea5cdaddf845e3e7bf9b38e524863134bab9387979e1010"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 5154, de 30 de abril de 2010

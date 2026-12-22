@@ -13,6 +13,8 @@ fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/19
 sha256_fonte: "d6dc0258ff53b34c9b2a8a05a0d51d7cfc0de991795d34228902fba8ec5c547e"
 sha256_texto: "1393edcc44a2bba7b608af43948886981dbc12d41c42dfd1d536f79979363fc9"
 baixado_em: "2026-10-30"
+situacao: "Revogada pela Lei n° 5.767, de 16/01/1987 (art.48)"
+revogada: true
 ---
 
 # Lei nº 5.166, de 27 de novembro de 1981

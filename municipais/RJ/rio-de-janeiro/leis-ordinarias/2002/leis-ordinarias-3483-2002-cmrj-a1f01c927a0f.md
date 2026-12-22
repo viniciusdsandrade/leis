@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/A1
 sha256_fonte: "4aefaae25e0f5e14035737a9ead6216860448f7caafbe5d30f64871db7505bb4"
 sha256_texto: "ea6f6389108b86b8442e11d57bb29b01d2504a76fef6b4ae0b73fce5a6a89473"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 3483, de 20 de dezembro de 2002

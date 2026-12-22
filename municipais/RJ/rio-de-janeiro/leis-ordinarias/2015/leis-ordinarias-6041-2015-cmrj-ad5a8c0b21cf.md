@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/AD
 sha256_fonte: "cd1834442da53724533d12b648c19828df21989d5937a606cf0249125b2e9b76"
 sha256_texto: "934ac10dd0d5c3798fa386ac3a14e43000c24a43b405b6d6b9fdc38e1650dcc9"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 6041, de 29 de dezembro de 2015

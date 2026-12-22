@@ -13,6 +13,8 @@ fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/19
 sha256_fonte: "535606c1bda0f180632eeb0dbc5c655c0f6c7f8c41a6aaebea2512c64c3d41aa"
 sha256_texto: "9bb64466134541810b3a52e2f6a9a834da76709d2d1d8eda210aae673af8b2b4"
 baixado_em: "2026-10-30"
+situacao: "Revogada pela Lei 9572"
+revogada: true
 ---
 
 # Lei nº 8.697, de 21 de dezembro de 1995

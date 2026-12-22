@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/74
 sha256_fonte: "b1121504e9e86d49d8862c3655d893532cc4718a5bdb0cdac7df71588e5db49c"
 sha256_texto: "0ba0a117e831652e64e0a6f69466bb3413710a7706515e31f9a304d381186a75"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 3494, de 14 de janeiro de 2003

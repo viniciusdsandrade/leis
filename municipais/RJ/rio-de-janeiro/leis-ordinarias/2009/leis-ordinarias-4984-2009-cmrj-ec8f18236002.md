@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/EC
 sha256_fonte: "31f5e05dcad0f87f7a0b1e1b71de665dc818da3c05392af43c35543602a290af"
 sha256_texto: "5592e1038f4728e5f4b70c5a1c18a6b55ba24578711cea5ab4a7f8f1565823ee"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 4984, de 22 de janeiro de 2009

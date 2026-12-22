@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/0F
 sha256_fonte: "a791210dcf93be25bb6498d8825bc7ea452f941cb45533ab4af237e33918613e"
 sha256_texto: "a7fbcf7a0519eff4223df11435d92b69e29e572f8682965211e6a1f376a05fcd"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 5139, de 7 de janeiro de 2010

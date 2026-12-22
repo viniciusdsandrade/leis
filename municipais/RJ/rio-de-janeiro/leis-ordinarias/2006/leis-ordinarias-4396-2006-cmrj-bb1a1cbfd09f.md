@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/BB
 sha256_fonte: "8a5636248bc8f9a5765e71489eb3f6c5577adaee39fae43f5f3f329372ed4c9d"
 sha256_texto: "28db7537a665335fee1a99d23e247472ef2d7ffb454e6025a1961cdd441574eb"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 4396, de 13 de setembro de 2006

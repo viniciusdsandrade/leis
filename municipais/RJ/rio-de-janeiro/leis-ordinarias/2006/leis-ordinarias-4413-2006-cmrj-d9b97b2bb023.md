@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/D9
 sha256_fonte: "bdb895a4820cf167ee6d218d678c0e0b554e003cfba6deec73498f3d8e70a36f"
 sha256_texto: "c075e8ff2ccd508cb8f62188441206d4c083ac445010d7f927c79d162e414f9a"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 4413, de 26 de setembro de 2006

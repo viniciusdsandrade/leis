@@ -16,6 +16,7 @@ sha256_fonte: "351cf1148e0400553f66fb9ec610c406e5835d3958503f80268c23028986ac2f"
 sha256_texto: "775fb172c013e431fd308e6e33bbdfed9440ce4cf46db2bcc20bafd7ade91692"
 baixado_em: "2026-10-29"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Ordinária nº 4958, de 3 de dezembro de 2008

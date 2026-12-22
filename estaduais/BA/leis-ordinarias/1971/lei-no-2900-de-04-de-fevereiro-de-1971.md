@@ -9,6 +9,8 @@ versao_texto: "texto do Portal de Legislação da Bahia"
 publicacao: ""
 fonte: "https://www.legislabahia.ba.gov.br/documentos/lei-no-2900-de-04-de-fevereiro-de-1971"
 baixado_em: 2026-10-13
+situacao: "Revogada pelo art. 23 da Lei nº 3.366, de 16 de janeiro de 1975"
+revogada: true
 ---
 # Lei Ordinária nº 2900, de 04/02/1971
 

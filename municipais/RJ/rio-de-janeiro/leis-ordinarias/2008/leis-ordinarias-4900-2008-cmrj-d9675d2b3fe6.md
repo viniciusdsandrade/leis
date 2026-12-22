@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/D9
 sha256_fonte: "fdbab10447cc1a39437429ab1fc06e694323bcbc8addf5835901ea9315ed277b"
 sha256_texto: "95d62c9c8a11450b5d8444edda3074e69272e3640af8a1ef318798939bf658c2"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 4900, de 17 de setembro de 2008

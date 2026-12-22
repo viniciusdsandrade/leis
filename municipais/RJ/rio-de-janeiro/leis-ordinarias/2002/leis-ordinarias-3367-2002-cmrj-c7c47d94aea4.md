@@ -16,6 +16,7 @@ sha256_fonte: "92c180825393bdeab456037dc48797d479f01977858b995803b753ed229feff5"
 sha256_texto: "901905d823eb9f402a8cb2a0fb37497fe7e00ff4555f4acc9a9edff69eacefee"
 baixado_em: "2026-10-29"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Ordinária nº 3367, de 20 de março de 2002

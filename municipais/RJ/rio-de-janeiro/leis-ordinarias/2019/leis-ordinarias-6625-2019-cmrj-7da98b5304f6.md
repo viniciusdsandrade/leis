@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/7D
 sha256_fonte: "242de5507c3d8c0551b43c0e0ca0db1fbc5c4d5c1fbc3684845a0ed0ca276376"
 sha256_texto: "c24df61b87b1c313895eb04e2f1e8699ee2333581fd29e51929ba2f1fa1c10f3"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 6625, de 22 de julho de 2019

@@ -16,6 +16,7 @@ sha256_fonte: "34a0a2ebe5ca77b528c8e748e36591fbd1b82de9ab8505c4b4cf4722a4e0cb33"
 sha256_texto: "7db78b19359b749880e7a07f4794daa895eb8a19134118655dd7a9e2ff090a3c"
 baixado_em: "2026-10-29"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Ordinária nº 6277, de 21 de novembro de 2017

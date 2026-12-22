@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/BB
 sha256_fonte: "29ab3bd5c1300d4948b3d6dd78e2688c3873a4588fe8bc81fc9e9aaee4e2bde3"
 sha256_texto: "0ac0b53b8436656eea6ca37cf2c057cc50cbb212d42be3539007ecc0bae5d450"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 4126, de 1 de julho de 2005

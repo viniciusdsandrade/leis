@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/3B
 sha256_fonte: "b6bb7877ae339feeda6ef37a8b05d5b443e53769e833e6dcfbe6f39cd791c34f"
 sha256_texto: "84dabb1de483d5cef12c7fcb1acb8070ec0dcc102c02ae145e3a9987d8b01041"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 4465, de 16 de janeiro de 2007

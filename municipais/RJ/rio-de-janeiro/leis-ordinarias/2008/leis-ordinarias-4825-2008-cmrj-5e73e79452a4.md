@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/5E
 sha256_fonte: "cdef8811d8adb49b69e122770210bc22d99aead85e03a875701462af826014de"
 sha256_texto: "e41ede85fe5405a8856b5eef52daed84815a9608488c68c5ac07bff1f3496b83"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 4825, de 14 de maio de 2008

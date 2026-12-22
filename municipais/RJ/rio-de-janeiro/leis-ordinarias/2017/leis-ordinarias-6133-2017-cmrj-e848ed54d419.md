@@ -16,6 +16,7 @@ sha256_fonte: "10521f68043f1770a651c01a4d39b13981393b007019c50461896cf0151147d7"
 sha256_texto: "d150425b52ed1f0df847fbf384014087e5202e9d41d3db5113bdf9ad66a90297"
 baixado_em: "2026-10-29"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Ordinária nº 6133, de 15 de março de 2017

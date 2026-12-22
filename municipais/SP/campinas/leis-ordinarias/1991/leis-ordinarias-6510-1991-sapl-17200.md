@@ -13,6 +13,8 @@ fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/19
 sha256_fonte: "e65dd310a2b2233bc51239ed6ac82002d77d66407c8fe3b182ae54d61cb97491"
 sha256_texto: "5251723d8a0b14a3e2a009aa40f92478ed41b5dbb5b6f056e49296d62154aa6c"
 baixado_em: "2026-10-30"
+situacao: "Revogada pela Lei 7597"
+revogada: true
 ---
 
 # Lei nº 6.510, de 12 de junho de 1991

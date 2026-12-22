@@ -16,6 +16,7 @@ sha256_fonte: "244546041879fe87f1a6fae1e0a72a969f117c803db912a15d79af2a45c036eb"
 sha256_texto: "445368ad8549e4d90d22d95498fb5b916b1e8409a9517729674406bdaf43aac3"
 baixado_em: "2026-10-29"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Ordinária nº 3265, de 23 de agosto de 2001

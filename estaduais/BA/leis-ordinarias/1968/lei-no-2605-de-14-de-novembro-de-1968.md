@@ -9,6 +9,8 @@ versao_texto: "texto do Portal de Legislação da Bahia"
 publicacao: ""
 fonte: "https://www.legislabahia.ba.gov.br/documentos/lei-no-2605-de-14-de-novembro-de-1968"
 baixado_em: 2026-10-13
+situacao: "Revogada pelo art. 10 da Lei nº 3.259, de 15 de maio de 1974"
+revogada: true
 ---
 # Lei Ordinária nº 2605, de 14/11/1968
 

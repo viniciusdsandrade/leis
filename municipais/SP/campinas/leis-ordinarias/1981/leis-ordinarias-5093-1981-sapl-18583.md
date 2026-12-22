@@ -13,6 +13,8 @@ fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/19
 sha256_fonte: "8e9ccc6b9b7829fd4625f29c8f6c78eaf4876a587710e0ab2118f2047013016c"
 sha256_texto: "d0f12a7e64177eedf73f480738b8d81cd1af9f99167d675cf9382a93bf6d1d55"
 baixado_em: "2026-10-30"
+situacao: "Revogada pela Lei 5.921"
+revogada: true
 ---
 
 # Lei nº 5.093, de 20 de maio de 1981

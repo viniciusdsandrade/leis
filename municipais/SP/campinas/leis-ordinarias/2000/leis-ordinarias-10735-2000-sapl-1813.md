@@ -13,6 +13,8 @@ fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/20
 sha256_fonte: "a238b5a4c0f332d98d8d6065e420fef08bd338968a0c65cca2dda2e9437d93f8"
 sha256_texto: "6a08c6e5165aaf8da78c953d2171120414e463088a89c884ef3b542f3890a002"
 baixado_em: "2026-10-22"
+situacao: "Revogada pela Lei n° 11.107, de 21/12/2001"
+revogada: true
 ---
 
 # Lei nº 10.735, de 21 de dezembro de 2000

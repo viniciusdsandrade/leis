@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/D9
 sha256_fonte: "3fc918212b2d1b981c6f9678eb830418b58711c1d679b8327b4c4ecf34b44ac6"
 sha256_texto: "3775a2ea329788c649ca82f587aa2011c9229a3e7511ed0af3debc3cb1cbba9a"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 4245, de 16 de dezembro de 2005

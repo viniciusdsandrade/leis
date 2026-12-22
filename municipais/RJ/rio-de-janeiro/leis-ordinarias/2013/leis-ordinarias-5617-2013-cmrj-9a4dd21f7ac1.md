@@ -16,6 +16,7 @@ sha256_fonte: "405d0f6f210268709f2500a2b34cce928b2f1843738a9a4f7bcad5d0a37f2719"
 sha256_texto: "8c33af83dd799ae17ddec9b6cfa1b02e3759ce2503fc3ce7e3a54c5335cb8520"
 baixado_em: "2026-10-29"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Ordinária nº 5617, de 16 de agosto de 2013

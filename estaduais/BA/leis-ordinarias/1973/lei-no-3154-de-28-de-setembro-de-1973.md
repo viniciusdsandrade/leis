@@ -9,6 +9,8 @@ versao_texto: "texto do Portal de Legislação da Bahia"
 publicacao: ""
 fonte: "https://www.legislabahia.ba.gov.br/documentos/lei-no-3154-de-28-de-setembro-de-1973"
 baixado_em: 2026-10-13
+situacao: "Revogada pelo art. 23 da Lei nº 3.366, de 16 de janeiro de 1975"
+revogada: true
 ---
 # Lei Ordinária nº 3154, de 28/09/1973
 

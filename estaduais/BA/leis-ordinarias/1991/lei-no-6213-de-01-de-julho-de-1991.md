@@ -9,6 +9,8 @@ versao_texto: "texto do Portal de Legislação da Bahia"
 publicacao: ""
 fonte: "https://www.legislabahia.ba.gov.br/documentos/lei-no-6213-de-01-de-julho-de-1991"
 baixado_em: 2026-10-13
+situacao: "Revogada pela art. 6º da Lei nº 6.670, de 21 de julho de 1994"
+revogada: true
 ---
 # Lei Ordinária nº 6213, de 01/07/1991
 

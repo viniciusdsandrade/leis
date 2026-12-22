@@ -9,6 +9,8 @@ versao_texto: "texto do Portal de Legislação da Bahia"
 publicacao: ""
 fonte: "https://www.legislabahia.ba.gov.br/documentos/lei-no-12617-de-28-de-dezembro-de-2012"
 baixado_em: 2026-10-13
+situacao: "Revogada pela Lei 13.729 , de 05 de julho de 2017"
+revogada: true
 ---
 # Lei Ordinária nº 12617, de 28/12/2012
 

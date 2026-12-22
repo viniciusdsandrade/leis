@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/46
 sha256_fonte: "0e761aaca72922ff076473bd2c75b0ff95c042c654d3395bcdda70e4bbe9b383"
 sha256_texto: "11b0edb5d6735a104d08b6f5c01b2953f13ec9a024ebc857c738d4c84d648235"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 3287, de 26 de outubro de 2001

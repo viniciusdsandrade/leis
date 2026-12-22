@@ -9,6 +9,8 @@ publicacao: ""
 versao_texto: "texto do Portal de Legislação da Bahia"
 fonte: "https://www.legislabahia.ba.gov.br/documentos/decreto-no-15986-de-06-de-marco-de-2015"
 baixado_em: 2026-10-16
+situacao: "Revogado pelo Art. 5º do Decreto nº 23.132 de 10 de outubro de 2024"
+revogada: true
 ---
 # Decreto nº 15986, de 06/03/2015
 

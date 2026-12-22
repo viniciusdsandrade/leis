@@ -16,6 +16,7 @@ sha256_fonte: "89182d88d1f7ce231a89fe26da26e099981eaa23a3eecd13124223732fa9c6e7"
 sha256_texto: "93bafe060a7dd9ddb34f9037df191b4090463d27f5be4a928b3f5bbd40e02e3e"
 baixado_em: "2026-10-29"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Ordinária nº 3712, de 15 de dezembro de 2003

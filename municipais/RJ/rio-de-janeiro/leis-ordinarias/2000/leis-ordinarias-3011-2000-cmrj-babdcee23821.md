@@ -16,6 +16,7 @@ sha256_fonte: "6138a0d6953d1f7911858809bda0dbb2f8ab8a2ce304e357924ef6c88fba6060"
 sha256_texto: "31a8a66984bc22342dc840babf4875b22a9e740d7f767ac8460ffa252b0cacee"
 baixado_em: "2026-10-29"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Ordinária nº 3011, de 23 de março de 2000

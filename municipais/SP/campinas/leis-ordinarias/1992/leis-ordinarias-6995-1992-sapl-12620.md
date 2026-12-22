@@ -13,6 +13,8 @@ fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/19
 sha256_fonte: "f9853c6a1cc04cd2d0a2a176ae5c9af7d4cab439ebab10d2e5f50a7bd085d72c"
 sha256_texto: "dfd06fca6e2ea279d87dc115851d0bc5bd49b9784f044f59cb7aba9c1ec9e92a"
 baixado_em: "2026-10-30"
+situacao: "Revogada pela lei 68732"
+revogada: true
 ---
 
 # Lei nº 6.995, de 15 de maio de 1992

@@ -13,6 +13,8 @@ fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/19
 sha256_fonte: "f92d3f26bcc3be7d21c0901ee4b660e96b7373d1a30636df3617cc1b396bf735"
 sha256_texto: "793e86b8e7917561aad9536335308441c7b76c9fc3ac3121f1e54b91a8951986"
 baixado_em: "2026-10-30"
+situacao: "Revogada pela Lei 5.348"
+revogada: true
 ---
 
 # Lei nº 1.678, de 13 de dezembro de 1956

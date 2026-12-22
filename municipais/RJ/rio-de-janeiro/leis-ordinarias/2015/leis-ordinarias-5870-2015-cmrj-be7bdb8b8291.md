@@ -16,6 +16,7 @@ sha256_fonte: "4790dbd464548c9d4f34ade52b8e9705c9f846eed3166316a59d26e816741337"
 sha256_texto: "f4b1abb582c806b9d4d0bd8707b5044166b32b80d62112c3316fe45f028c9cee"
 baixado_em: "2026-10-29"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Ordinária nº 5870, de 2 de julho de 2015

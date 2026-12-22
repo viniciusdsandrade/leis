@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/61
 sha256_fonte: "1e79ceedc118cea497a2e771ec9e2f97357666ee8066b790ec1a35397ac6f327"
 sha256_texto: "4f4e9ce9e3f0aa5031c5933fb83dfe5e4c19c2324bacdc14c4eb0ec96fb0a9a2"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 4344, de 10 de maio de 2006

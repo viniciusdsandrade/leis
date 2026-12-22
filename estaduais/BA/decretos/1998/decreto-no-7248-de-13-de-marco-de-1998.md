@@ -9,6 +9,8 @@ publicacao: ""
 versao_texto: "texto do Portal de Legislação da Bahia"
 fonte: "https://www.legislabahia.ba.gov.br/documentos/decreto-no-7248-de-13-de-marco-de-1998"
 baixado_em: 2026-10-16
+situacao: "Revogado pelo art. 11 do Decreto nº 8.273, de 25 de junho de 2002"
+revogada: true
 ---
 # Decreto nº 7248, de 13/03/1998
 

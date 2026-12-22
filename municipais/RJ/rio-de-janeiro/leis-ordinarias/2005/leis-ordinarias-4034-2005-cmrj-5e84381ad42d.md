@@ -16,6 +16,7 @@ sha256_fonte: "ba88cba6577e355d32e56e219467b899be144f2bdbf23b9ceedb95770618fb5b"
 sha256_texto: "5e9a470f852a7e7f07c052f57b6936a008eb91d92f8f02135baf8f56d0b2496b"
 baixado_em: "2026-10-29"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Ordinária nº 4034, de 11 de maio de 2005

@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/4C
 sha256_fonte: "5c3629344c1f9d1b8d563dda1cee64a00bc4b59712ed1c8158d8ab149580c160"
 sha256_texto: "d3f1c760a2143ddca7ce82b05573a767b6c0ce868c5cc7d102b0b2464777890e"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 3858, de 26 de novembro de 2004

@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/98
 sha256_fonte: "4f5cb97c040f137fbc3062d4c68ae6f49ef668a255a1fcc81b01f41513cfcc31"
 sha256_texto: "4a07a17a2f474a525e6b0039419df20b13c3483df173ee2bbccf3be62240a547"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 5363, de 19 de janeiro de 2012

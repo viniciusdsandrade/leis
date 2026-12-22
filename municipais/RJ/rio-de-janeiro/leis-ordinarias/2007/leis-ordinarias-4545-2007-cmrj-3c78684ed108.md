@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/3C
 sha256_fonte: "8b4aef1cd3df04210e44ebbba344e05f492ebbdd3dfb9a40a73187f52fe56360"
 sha256_texto: "5e5c5a9f8eb0ad80bdb210aa2afa7af89ee29ba9cd7913110499d3974540b601"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 4545, de 12 de julho de 2007

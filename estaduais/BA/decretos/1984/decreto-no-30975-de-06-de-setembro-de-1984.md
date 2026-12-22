@@ -9,6 +9,8 @@ publicacao: ""
 versao_texto: "texto do Portal de Legislação da Bahia"
 fonte: "https://www.legislabahia.ba.gov.br/documentos/decreto-no-30975-de-06-de-setembro-de-1984"
 baixado_em: 2026-10-16
+situacao: "Revogado pelo Decreto nº 31.647 de 02 de maio de 1985"
+revogada: true
 ---
 # Decreto nº 30975, de 06/09/1984
 

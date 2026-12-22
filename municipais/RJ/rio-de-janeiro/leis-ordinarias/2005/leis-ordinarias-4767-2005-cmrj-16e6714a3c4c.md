@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/16
 sha256_fonte: "976aac597c3d59a6525019f2bfa981ffe78a08450f9b95f4607c25d9b12e592b"
 sha256_texto: "8c1dd278932af3fae81d9c35f398c43247865dcc46f119372be1876188080ac5"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 4767, de 12 de janeiro de 2005

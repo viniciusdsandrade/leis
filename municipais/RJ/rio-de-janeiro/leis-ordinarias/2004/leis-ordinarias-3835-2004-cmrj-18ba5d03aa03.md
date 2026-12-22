@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/18
 sha256_fonte: "6d46761bed09259b5c4dd25ff137514c447df23091afb9c56ee8e633fe6c66b6"
 sha256_texto: "d9d9f65f1cf2f1412d1128d6b7dbbd8084963ad666ae890e66e85b314ffb9dcf"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 3835, de 9 de setembro de 2004

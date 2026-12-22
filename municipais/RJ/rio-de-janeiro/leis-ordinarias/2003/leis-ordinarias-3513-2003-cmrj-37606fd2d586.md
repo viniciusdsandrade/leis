@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/37
 sha256_fonte: "a3c4c87246ff438cea282c6ed68da864ddc605cbeba284e9d4053f104df61f4f"
 sha256_texto: "f51063513231654dcad409052d393f1fd2724569960157ff213a77938aead2c6"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 3513, de 16 de janeiro de 2003

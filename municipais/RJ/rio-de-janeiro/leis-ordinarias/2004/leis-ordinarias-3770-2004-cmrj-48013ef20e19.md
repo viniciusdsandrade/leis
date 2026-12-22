@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/48
 sha256_fonte: "bc68488ac75fc97748b2fff4d53e0368b940ba808d6bdec93d1d7d7505105426"
 sha256_texto: "e471cb027ce544820869fbfbeef19959a6c6c98724690c48f2f1ceb2d0fc5403"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 3770, de 14 de junho de 2004

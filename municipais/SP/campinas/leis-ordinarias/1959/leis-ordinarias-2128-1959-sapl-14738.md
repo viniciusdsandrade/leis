@@ -13,6 +13,8 @@ fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/19
 sha256_fonte: "9cab5b9b693313795c07972a6fee96a932aa13a76e795d6c1d7cc9caf97ab649"
 sha256_texto: "c550afcfc0c544382e2064c95ce976c2322907764f61d80c0a5d1f59de9ce411"
 baixado_em: "2026-10-30"
+situacao: "Revogada pela Lei nº 2349"
+revogada: true
 ---
 
 # Lei nº 2.128, de 02 de setembro de 1959

@@ -13,6 +13,8 @@ fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/19
 sha256_fonte: "a881f3932ba4b1864f8bfee1098fd99c3e20e1f9548210f73bd126ef64efc944"
 sha256_texto: "027dbdd058d15f2b69c1128d6d38e769c73c0e8d16d05c7a9a8725186c67d428"
 baixado_em: "2026-10-30"
+situacao: "Revogado pela Lei nº 6681"
+revogada: true
 ---
 
 # Lei nº 3.348, de 07 de outubro de 1965

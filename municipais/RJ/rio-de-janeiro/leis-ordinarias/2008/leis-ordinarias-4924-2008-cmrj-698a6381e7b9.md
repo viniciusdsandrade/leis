@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/69
 sha256_fonte: "ebfe411632e9c05e78dcd0379b80d875d02126f8bb1ab07b41d0a46c2aace1cc"
 sha256_texto: "54059ecfbf2be4edaed9da48e7608f8332a51b73beab9086aad511e60f65751c"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 4924, de 17 de outubro de 2008

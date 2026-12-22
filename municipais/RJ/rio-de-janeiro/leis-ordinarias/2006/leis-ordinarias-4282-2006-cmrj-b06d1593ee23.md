@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/B0
 sha256_fonte: "1f9a2184821ddf3094f4b20c09958a86ee351ebed9c86b29a139c9e0f66fb335"
 sha256_texto: "1ece739cf1ccae313a80e22c9299ee8a3b8f6cdbc4213215e6af821927b6be99"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 4282, de 3 de abril de 2006

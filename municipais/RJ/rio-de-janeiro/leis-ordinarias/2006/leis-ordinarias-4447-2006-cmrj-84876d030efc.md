@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/84
 sha256_fonte: "0dd1b87329198e92c78774e0879fd96108b880a4cc0cc846dc33743fa99ec2e4"
 sha256_texto: "108d1a6978075a21a08bbfeabae87eb0d12ad76827107e58d5d28fe3683e5fc1"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 4447, de 22 de dezembro de 2006

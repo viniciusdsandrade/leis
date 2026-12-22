@@ -16,6 +16,7 @@ sha256_fonte: "3b9a6f374b660264371ddf692e391a27125a08a5a1ea5b79281a1fb67059df8b"
 sha256_texto: "f43007226e9db393dfdf7010f4be3b032fb087adbf45b0ce261a4c736f38c62b"
 baixado_em: "2026-10-29"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Ordinária nº 3663, de 8 de outubro de 2003

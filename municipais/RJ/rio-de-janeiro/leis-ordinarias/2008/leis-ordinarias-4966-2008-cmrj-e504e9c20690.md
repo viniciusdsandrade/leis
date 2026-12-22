@@ -16,6 +16,7 @@ sha256_fonte: "bdc0b05ce3f81d72bacb30964eb399212eec85682c3beae13a38c6900635b746"
 sha256_texto: "604ef94b3fa16a84eac807fdec051d9bd0d62fc60a22442d5c10e276ea072ef9"
 baixado_em: "2026-10-29"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Ordinária nº 4966, de 3 de dezembro de 2008

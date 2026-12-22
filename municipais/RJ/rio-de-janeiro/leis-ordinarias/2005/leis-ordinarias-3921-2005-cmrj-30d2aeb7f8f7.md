@@ -16,6 +16,7 @@ sha256_fonte: "f0d2a4c649412ba52ebbc11583f41aa36d434cdf03dc021183c1b9ab50572ac7"
 sha256_texto: "37fc1e400d60708b43354f5abfa2f2816ecaab7358541becdea3136312e46567"
 baixado_em: "2026-10-29"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Ordinária nº 3921, de 15 de março de 2005

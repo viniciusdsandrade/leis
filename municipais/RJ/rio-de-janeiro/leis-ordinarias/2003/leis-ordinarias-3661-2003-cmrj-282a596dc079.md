@@ -16,6 +16,7 @@ sha256_fonte: "4021f2bbd1eb2a9fbceb5ba131c8c79f7d2de18bb7f2a7fc3b2b05c0fb339365"
 sha256_texto: "d24b29649a8ed37fc5ad76a9746dce7fe03549f17005c428d63ad2a4ef1ab191"
 baixado_em: "2026-10-29"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Ordinária nº 3661, de 8 de outubro de 2003

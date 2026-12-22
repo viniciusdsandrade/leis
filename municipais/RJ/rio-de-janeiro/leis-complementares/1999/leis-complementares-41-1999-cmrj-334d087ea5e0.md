@@ -16,6 +16,7 @@ sha256_fonte: "b72f648c2fcebfbae15d29b62243aa0cd7ca30ca5f887e372755e8f91c2aa20d"
 sha256_texto: "2ed29e6fa6717cd9e87bc9c5b945fc1c52ca7440ab58e7840f015d6bd2664583"
 baixado_em: "2026-10-28"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Complementar nº 41, de 7 de outubro de 1999

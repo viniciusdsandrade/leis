@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/CB
 sha256_fonte: "2b793b9484351fd68175e0fdc810fbdc7c17fa3024aa6d4d5e0f55fb5d9f10f4"
 sha256_texto: "1c0639afc50990b8d4a45604b002f9cc990c5edd58c211e36684da5510dfd988"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 4179, de 8 de setembro de 2005

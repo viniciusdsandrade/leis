@@ -9,6 +9,8 @@ versao_texto: "texto do Portal de Legislação da Bahia"
 publicacao: ""
 fonte: "https://www.legislabahia.ba.gov.br/documentos/lei-no-3858-de-03-de-novembro-de-1980"
 baixado_em: 2026-10-13
+situacao: "Revogada pelo art. 73 da Lei nº 7.799, de 07 de fevereiro de 2001"
+revogada: true
 ---
 # Lei Ordinária nº 3858, de 03/11/1980
 

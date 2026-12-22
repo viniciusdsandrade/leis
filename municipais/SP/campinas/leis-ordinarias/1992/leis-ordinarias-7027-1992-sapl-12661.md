@@ -13,6 +13,8 @@ fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/19
 sha256_fonte: "04dfe9be25ab6ca5b939781aa0569810f0d9f16ae69b7a03e3cedff370aaa6e6"
 sha256_texto: "a07d3d612287f1a345c1ef874f0b14b93c988cf20fc67cd02c642e8a9b539f47"
 baixado_em: "2026-10-30"
+situacao: "Revogada pela Lei nº 7864"
+revogada: true
 ---
 
 # Lei nº 7.027, de 15 de junho de 1992

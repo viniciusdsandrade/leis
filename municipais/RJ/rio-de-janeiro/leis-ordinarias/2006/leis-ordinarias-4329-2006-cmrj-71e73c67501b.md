@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/71
 sha256_fonte: "ef090b711527f69a2d29d0a8757adb3b32cab683e35e42a76d3931c2e6e18faa"
 sha256_texto: "9a3d15cfc15b0c05004bfdaee67c59c79bf1bb18981e1e5dfe09226066228a17"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 4329, de 8 de maio de 2006

@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/9A
 sha256_fonte: "2ed7794ebda3f4715292597749dd460ef696b8442adda60cf5c5382d4ad8f9e8"
 sha256_texto: "a3bdc3376171b4f53ef43e864472297c5554f0a4f3e6167093505f1c7f307cea"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 3317, de 7 de dezembro de 2001

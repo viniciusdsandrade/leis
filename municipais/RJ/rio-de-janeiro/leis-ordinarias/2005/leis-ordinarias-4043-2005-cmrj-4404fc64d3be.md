@@ -16,6 +16,7 @@ sha256_fonte: "bf29a023a6d6b7e8b1b8bdee8eea228268dabb8fffa4bb0dcf76dc576cd20299"
 sha256_texto: "d68fa79085987e152b8ec575b4e90883279c895228ac0b0651625fc0f783f872"
 baixado_em: "2026-10-29"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Ordinária nº 4043, de 11 de maio de 2005

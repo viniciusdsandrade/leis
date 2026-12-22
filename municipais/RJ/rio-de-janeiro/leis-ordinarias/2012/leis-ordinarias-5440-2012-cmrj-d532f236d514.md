@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/D5
 sha256_fonte: "5f243e10f392001f0d6fd8165106a01ae06cbe0dd4ac82a95e2a3f9a5bbeab3c"
 sha256_texto: "8f7117bed00b7536496b026bc5a08261489132e34b2d88b6cd0fbbd01fb1da47"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 5440, de 12 de junho de 2012

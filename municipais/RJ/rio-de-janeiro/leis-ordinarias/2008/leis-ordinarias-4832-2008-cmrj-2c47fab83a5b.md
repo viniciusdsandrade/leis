@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/2C
 sha256_fonte: "5c3a04bc5bff9d7d1b4536411b68b29dabb7a20afe9845da3c8b286c18933f3f"
 sha256_texto: "4d033a974ca2186e23699f723cf91b5194c8d6d060f4e382374b6d04b9a16860"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 4832, de 14 de maio de 2008

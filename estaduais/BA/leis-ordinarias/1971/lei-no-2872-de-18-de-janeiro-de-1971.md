@@ -9,6 +9,8 @@ versao_texto: "texto do Portal de Legislação da Bahia"
 publicacao: ""
 fonte: "https://www.legislabahia.ba.gov.br/documentos/lei-no-2872-de-18-de-janeiro-de-1971"
 baixado_em: 2026-10-13
+situacao: "Revogada pelo art. 3º da Lei nº 3.083, de 12 de dezembro de 1972"
+revogada: true
 ---
 # Lei Ordinária nº 2872, de 18/01/1971
 

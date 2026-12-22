@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/BD
 sha256_fonte: "bc26982428a106dc633b3dc1d2ce839064a62e7dd9f6e727394d17bf273447dd"
 sha256_texto: "b0a63d77e096a1ec423291ba9ffd3488ab0f533a94cebd2c3875a535eca5af3f"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 3997, de 14 de abril de 2005

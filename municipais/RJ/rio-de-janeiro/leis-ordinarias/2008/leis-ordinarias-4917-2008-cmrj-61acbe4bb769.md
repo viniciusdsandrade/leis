@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/61
 sha256_fonte: "8f0e72dc4bf8d0333c585df2e169e0e23a486631670e3916bec1d4807c62e471"
 sha256_texto: "610469261bfb41888d172642d26afab62693ec5d157b7640daf6244932d34ee4"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 4917, de 6 de outubro de 2008

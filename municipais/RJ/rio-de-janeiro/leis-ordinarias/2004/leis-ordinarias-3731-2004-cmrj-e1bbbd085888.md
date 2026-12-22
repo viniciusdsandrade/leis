@@ -16,6 +16,7 @@ sha256_fonte: "f53f5f8aa5411b653fee236368ab2f066b77ffb0014f147e24a36199c712fccd"
 sha256_texto: "a143af65079ec14fff46f433200b71d7b487dad7fa992398720ffd649902fad0"
 baixado_em: "2026-10-29"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Ordinária nº 3731, de 1 de abril de 2004

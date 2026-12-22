@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/9E
 sha256_fonte: "310c92c8e8e9b9f3627242ad66b6201c177b6337cddcaf06905bcec9e5f8addd"
 sha256_texto: "8090e30f8a743cd41dcfffbbe37306417b6e9f2263de1452decdb58ef7ccd444"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 4461, de 10 de janeiro de 2007

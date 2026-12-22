@@ -16,6 +16,7 @@ sha256_fonte: "516f5803cd8d366073061b5989ad8b04829af584b022c02263df3111bf8d54a4"
 sha256_texto: "de6e6178983a3db0c34d725dd25f0a89ebb5e2a09c5361d6f7ef1252056abbde"
 baixado_em: "2026-10-29"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Ordinária nº 5736, de 10 de abril de 2014

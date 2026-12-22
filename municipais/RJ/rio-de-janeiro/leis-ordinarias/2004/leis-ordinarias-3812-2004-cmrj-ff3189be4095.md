@@ -16,6 +16,7 @@ sha256_fonte: "168f7d2c04fc6a71b1bba40cb472f10eb73bcb97319350b68291a1b833eaf0a7"
 sha256_texto: "8eb64b0efb224756a13b2f98156ebb49c845c53ac1cea66f9b93e11fedc896a4"
 baixado_em: "2026-10-29"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Ordinária nº 3812, de 27 de julho de 2004

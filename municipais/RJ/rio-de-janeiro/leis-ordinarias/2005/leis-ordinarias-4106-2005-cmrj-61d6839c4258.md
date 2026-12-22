@@ -16,6 +16,7 @@ sha256_fonte: "8db10e63ca5d4c69db0fdf3bc2196fb01f8f9d0e70a4f29f4ca2853fb0a0b00c"
 sha256_texto: "018bcbf133d5c1d8b907967325daf9b7aca130599980da27cd4c1eb9c01aacd0"
 baixado_em: "2026-10-29"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Ordinária nº 4106, de 22 de junho de 2005

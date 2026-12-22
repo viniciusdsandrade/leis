@@ -16,6 +16,7 @@ sha256_fonte: "61305a722c5b050585645917531a1873cdcdc414504de5fe2b6e830bd842fe39"
 sha256_texto: "f3bd53761646d76957eb805dc4c238c92ae77be5753f8f7dbfabd5d9611bcb90"
 baixado_em: "2026-10-29"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Ordinária nº 3633, de 4 de setembro de 2003

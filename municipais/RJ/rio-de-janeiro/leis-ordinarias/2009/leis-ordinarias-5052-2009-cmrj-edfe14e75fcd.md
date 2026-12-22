@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/ED
 sha256_fonte: "af7d3fa5bdc00a85c53078898a686de02fca0c98c9101454dfe446ea4544a614"
 sha256_texto: "0235725d6a087aeefa94bd38c72c88e867b2b7718fe9a24d7774274eee78292e"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 5052, de 29 de junho de 2009

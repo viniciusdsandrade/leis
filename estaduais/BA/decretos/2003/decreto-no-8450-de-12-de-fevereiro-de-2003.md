@@ -9,6 +9,8 @@ publicacao: ""
 versao_texto: "texto do Portal de Legislação da Bahia"
 fonte: "https://www.legislabahia.ba.gov.br/documentos/decreto-no-8450-de-12-de-fevereiro-de-2003"
 baixado_em: 2026-10-16
+situacao: "Revogado pelo Decreto nº 19.298 de 22 de outubro de 2019"
+revogada: true
 ---
 # Decreto nº 8450, de 12/02/2003
 

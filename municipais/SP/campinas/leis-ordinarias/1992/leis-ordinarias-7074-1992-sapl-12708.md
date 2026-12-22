@@ -13,6 +13,8 @@ fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/19
 sha256_fonte: "d41692663888ac840f7d676b2df2af78cfb8562a6cc5f3c8c6c392052040d3a8"
 sha256_texto: "17b5cc2f1b511d36a1de084ef643b8e922bb35db889fb06d4ad34ea41ad9cabf"
 baixado_em: "2026-10-30"
+situacao: "Revogada pela Lei 8231 de 27 de dezembro de 1994"
+revogada: true
 ---
 
 # Lei nº 7.074, de 14 de julho de 1992

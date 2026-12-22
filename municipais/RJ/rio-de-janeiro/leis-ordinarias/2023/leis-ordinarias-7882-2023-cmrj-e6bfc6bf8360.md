@@ -16,6 +16,7 @@ sha256_fonte: "df91c62a43938a2e1cc7f478951e4713e3e860cdf2a27cf4a73b06719dc13c8a"
 sha256_texto: "5212d89d4a85929408a09657471ddae17282ef1d94cd37f4d45271903204e224"
 baixado_em: "2026-10-29"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Ordinária nº 7882, de 18 de maio de 2023

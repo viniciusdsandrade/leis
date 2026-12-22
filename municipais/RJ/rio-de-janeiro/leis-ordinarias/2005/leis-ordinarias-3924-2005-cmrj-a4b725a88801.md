@@ -16,6 +16,7 @@ sha256_fonte: "474438af4a54b85bcc4f0b2bf7f3159d8187e1b3ca5f7ba00d9603bb0912314a"
 sha256_texto: "fe05fd95019535d7fc946bbe379a69b8c5117aad25fe9b9d8480bebb78961027"
 baixado_em: "2026-10-29"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Ordinária nº 3924, de 15 de março de 2005

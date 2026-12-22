@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/CE
 sha256_fonte: "1a5ad94240b5835a4820b1824b98f89921b0c984425f3d35f4afcc6923060703"
 sha256_texto: "d3e7c522405e5cda09b1dc18223d9615cff02aeb9c3ee58d14f3bc7db9534021"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 4449, de 22 de dezembro de 2006

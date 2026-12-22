@@ -16,6 +16,7 @@ sha256_fonte: "d1ec728e62621b2416a66ac9e7ad183fea0de3de0b9621da22cc55b2ec3b1a86"
 sha256_texto: "f024a80029c75f009637f7972dc25999fae4d777463c9866709fc8b124bea934"
 baixado_em: "2026-10-29"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Ordinária nº 4343, de 10 de maio de 2006

@@ -16,6 +16,7 @@ sha256_fonte: "c5a0a2f1d4c130e320ae305420670705fa9c3b16181d56c1b935086eb3722f03"
 sha256_texto: "b9fc358f0c2bf4033cd00f9a19463c1b5faa0a901d35804f26a9cbcdbc129a6a"
 baixado_em: "2026-10-29"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Ordinária nº 3118, de 3 de outubro de 2000

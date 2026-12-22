@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/C1
 sha256_fonte: "e3d00c2a676250cc6def9687211e19d70886752f74327bfbbcc7afbc7cb0eda8"
 sha256_texto: "0eb678cd366102d21c9d928f8fe40a349856d6fb0c283b8d9157bc8818b6ff0a"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 5877, de 8 de julho de 2015

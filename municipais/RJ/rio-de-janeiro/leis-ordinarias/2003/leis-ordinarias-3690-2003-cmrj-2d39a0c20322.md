@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/2D
 sha256_fonte: "86f5a0021c70b6273c65024e3f43d216268007d3bb7a40319bf2fce6e7c07b2f"
 sha256_texto: "6640170f28f4a6678c080ebb4d0934f00f30849afdbfef6a939cb7b9f04d3cb0"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 3690, de 24 de novembro de 2003

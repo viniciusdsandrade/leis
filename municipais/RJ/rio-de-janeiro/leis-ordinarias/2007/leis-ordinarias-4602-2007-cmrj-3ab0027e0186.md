@@ -16,6 +16,7 @@ sha256_fonte: "9363dab0fd59e640fa614e48d983672becac8a69a69ae9dc5257c777c678ad66"
 sha256_texto: "6c9eb32d851012f3cfddb1b88d5d17fd64c70d6038d6463ff4cb967beab69985"
 baixado_em: "2026-10-29"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Ordinária nº 4602, de 25 de setembro de 2007

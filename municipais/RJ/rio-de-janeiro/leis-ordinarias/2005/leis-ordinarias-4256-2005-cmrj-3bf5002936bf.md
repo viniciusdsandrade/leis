@@ -16,6 +16,7 @@ sha256_fonte: "3c7e3eae3876878bd522a258ea7e55e68329a9b19f4caded7df023cad867b988"
 sha256_texto: "da1959608b8a6c6e89325b65cc81b00d4376fa41ecd3aee965bdebfa00b74309"
 baixado_em: "2026-10-29"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Ordinária nº 4256, de 20 de dezembro de 2005

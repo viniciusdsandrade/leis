@@ -14,6 +14,8 @@ fonte_texto: "https://sapl.natal.rn.leg.br/media/sapl/public/normajuridica/1985/
 sha256_fonte: "b3dad9511fc4e557b61b5df3e61a1af000b42d8b2bcf789b6b1b55bc890d5f46"
 sha256_texto: "279ffb5c3672c92ab3ee4020ba7dfdb355a7b19a96fce0aac22e52218f181c7b"
 baixado_em: "2026-12-22"
+situacao: "Revogada pela Lei nº 3.741, de 10 de novembro de 1988"
+revogada: true
 ---
 
 # LEI ORDINÁRIA nº 3.376, de 06 de dezembro de 1985

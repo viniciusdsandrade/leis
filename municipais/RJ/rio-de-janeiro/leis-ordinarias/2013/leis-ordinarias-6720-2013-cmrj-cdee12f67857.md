@@ -16,6 +16,7 @@ sha256_fonte: "288edf3d65e8051602c4566eda217932a592ba0cdf6d75bdace8d434bb9862b2"
 sha256_texto: "b35d2c701d5979516348af4adbc2e4e256afc55e65e0bbb831dc15b4aaa0ead9"
 baixado_em: "2026-10-29"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Ordinária nº 6720, de 4 de dezembro de 2013

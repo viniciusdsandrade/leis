@@ -9,6 +9,8 @@ versao_texto: "texto do Portal de Legislação da Bahia"
 publicacao: ""
 fonte: "https://www.legislabahia.ba.gov.br/documentos/lei-no-2393-de-13-de-outubro-de-1966"
 baixado_em: 2026-10-13
+situacao: "Revogada pelo art. 6º da Lei nº 8.965, de 22 de dezembro de 2003"
+revogada: true
 ---
 # Lei Ordinária nº 2393, de 13/10/1966
 

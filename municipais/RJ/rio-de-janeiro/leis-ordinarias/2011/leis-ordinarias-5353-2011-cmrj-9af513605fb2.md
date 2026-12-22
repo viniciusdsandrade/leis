@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/9A
 sha256_fonte: "5053642323ec54655e29ada48ad8ca756a1fbd03d9cc116657a7f239ac331d21"
 sha256_texto: "aca3f1fb119ae15176454566e4d85fc47a82cbac6572ebeab48c10542df87654"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 5353, de 29 de dezembro de 2011

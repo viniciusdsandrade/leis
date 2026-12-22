@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/0C
 sha256_fonte: "ae41423cd91ee406e42905f50b6a9b9ab05459bdf3ff22b6015c0dfcce3eae59"
 sha256_texto: "959ce4cb61ef8a24a380c7c0246e1f4dc9217c0be02d47afb36c79dc01e1377d"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 3757, de 25 de maio de 2004

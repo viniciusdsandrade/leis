@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/96
 sha256_fonte: "ebfd7d3fe18b9212529aa4569da9ae56836f2de80bfe12e78f6b9ef8d37be5fa"
 sha256_texto: "e22addb5901bdbd792177d7e0540bf57f678e09f4aec6ca1bdbf0c8b9013c5e6"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 2536, de 25 de fevereiro de 1997

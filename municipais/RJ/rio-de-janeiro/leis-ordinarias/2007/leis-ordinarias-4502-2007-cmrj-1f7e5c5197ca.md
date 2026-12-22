@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/1F
 sha256_fonte: "80c026c120c67b93db15b624c59c6a2ba102d261b3e27bf8241e5f0a67400ef9"
 sha256_texto: "744fcbb9873a9bbfc91247e58f499b1d9f602aa62a64093397f5fa1a7ec42f18"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 4502, de 17 de maio de 2007

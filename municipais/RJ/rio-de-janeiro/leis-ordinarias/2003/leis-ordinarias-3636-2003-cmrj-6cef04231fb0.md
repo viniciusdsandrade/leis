@@ -16,6 +16,7 @@ sha256_fonte: "db08f8bd6809e4ffa1b081c950647ccf58fcc5b8bd26b3e4cbed2a5778414427"
 sha256_texto: "275e7191660f85cde880a30bd2c2a3ae5a40c2ae02f08ddf01d30c231da606ee"
 baixado_em: "2026-10-29"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Ordinária nº 3636, de 10 de setembro de 2003

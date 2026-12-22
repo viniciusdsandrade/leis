@@ -16,6 +16,7 @@ sha256_fonte: "f9ee81f66782f3c22b5dd68d562433b7de5cf336e05fd0548bc68914e16018af"
 sha256_texto: "d03d81d435e45e5be162fb3216d26e366d38e8d71d45c97e1e4543e34c4246c1"
 baixado_em: "2026-10-29"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Ordinária nº 5285, de 27 de junho de 2011

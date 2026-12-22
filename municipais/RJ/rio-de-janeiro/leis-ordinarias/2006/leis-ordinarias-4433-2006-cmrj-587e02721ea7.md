@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/58
 sha256_fonte: "fed9753661f3ad7471d745191cc20060fde09bcc25f1464a35d8aeeaed1e9965"
 sha256_texto: "67931c4f53469fb68db314b11b819da26fc60de5c6c102a9879f956e53aa749c"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 4433, de 14 de dezembro de 2006

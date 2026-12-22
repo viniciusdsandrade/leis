@@ -9,6 +9,8 @@ versao_texto: "texto do Portal de Legislação da Bahia"
 publicacao: ""
 fonte: "https://www.legislabahia.ba.gov.br/documentos/lei-no-5828-de-13-de-junho-de-1990"
 baixado_em: 2026-10-13
+situacao: "Revogada pelo art. 20 da Lei nº 8.361, de 23 de setembro de 2002"
+revogada: true
 ---
 # Lei Ordinária nº 5828, de 13/06/1990
 

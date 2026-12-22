@@ -16,6 +16,7 @@ sha256_fonte: "2fd39402595dec25c1252b3d67e03f22258a63dfb6e0a4e914329eaf3e4435c4"
 sha256_texto: "6d01dd4d057b8747678456e03db6208aa91c3f69cd616d01805cbf2d808ade44"
 baixado_em: "2026-10-29"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Ordinária nº 3369, de 27 de março de 2002

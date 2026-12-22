@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/D5
 sha256_fonte: "0957ec841addf42bc30a4c8afbc49ca58212f80c63fb34f2fd004453308dc588"
 sha256_texto: "90b3befcdcb454a398b353b10e8b544e5ddd5057d740a856c40f97a621e622de"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 3713, de 17 de dezembro de 2003

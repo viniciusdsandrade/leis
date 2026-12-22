@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/FB
 sha256_fonte: "11495ff92739e3c0a684fcdc2c744d17abae16b5ba8c1f109176847392c4890f"
 sha256_texto: "a187401e5fe78935dd38b424c07332bd023d92de7c8bb2ba4dd86acacfd611cb"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 5025, de 14 de maio de 2009

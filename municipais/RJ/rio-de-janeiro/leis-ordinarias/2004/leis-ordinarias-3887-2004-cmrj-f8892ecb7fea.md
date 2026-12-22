@@ -16,6 +16,7 @@ sha256_fonte: "5dec6f9dca1fa5ec0e8d54c36decdd8649fecd721ea27aaaa9221195464645b7"
 sha256_texto: "940ff1e2a6f9f2b438d633d4cbd5cdcf40f43b18c761c2468461140c07619a9a"
 baixado_em: "2026-10-29"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Ordinária nº 3887, de 29 de dezembro de 2004

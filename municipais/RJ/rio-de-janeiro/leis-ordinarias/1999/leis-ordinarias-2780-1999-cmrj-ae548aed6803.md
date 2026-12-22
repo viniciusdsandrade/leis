@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/AE
 sha256_fonte: "b7e46588e30b67f1307b0ca0b17e588fbadbd75145e4a74b67fbddc69fbbf4d1"
 sha256_texto: "516ab3de1af2658fc6509a228fc59be79e445642e456db5f862f509dd6d23939"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 2780, de 20 de abril de 1999

@@ -16,6 +16,7 @@ sha256_fonte: "281e0defdd758a0fe8d58d4e5472b569ad1b85b84ab13b8fed567b91699467c1"
 sha256_texto: "66f49652356946dcb2d8e4a5f58bcc1ddac0dd3a1816401f9d37514519781af4"
 baixado_em: "2026-10-29"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Ordinária nº 3417, de 27 de junho de 2002

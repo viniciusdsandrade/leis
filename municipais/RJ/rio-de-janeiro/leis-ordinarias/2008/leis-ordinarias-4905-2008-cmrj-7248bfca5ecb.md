@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/72
 sha256_fonte: "255b9941fa2eca4dbe3b554f9c3e10bccb9e8ecb51cb26fde733d0f85eb6d33c"
 sha256_texto: "7d5029987477efaff8d160a457b0b7557e67caa0e5856e3cc42d019f975fa3a0"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 4905, de 22 de setembro de 2008

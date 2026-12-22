@@ -16,6 +16,7 @@ sha256_fonte: "d711f4027c0e7b6cb80636260fddd158e8bfaa5ad972ea6c1baeafeaa406ad50"
 sha256_texto: "d69f316eb886ce9e94d9e9a9e827dbb7f8574f9620ef0699d8e730fe05e02bf8"
 baixado_em: "2026-10-29"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Ordinária nº 6048, de 2 de março de 2016

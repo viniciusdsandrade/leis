@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/55
 sha256_fonte: "d09d1c6568dfad0366d209596555e09daa9627d3e769790fe6fb2406012017f3"
 sha256_texto: "2b708e9ee205925dc558bc1b69a2fbb899a3424c3da99df72d23c3b6d08f246d"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 2699, de 8 de dezembro de 1998

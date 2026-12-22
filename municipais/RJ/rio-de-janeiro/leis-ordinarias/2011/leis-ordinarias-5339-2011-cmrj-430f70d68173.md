@@ -16,6 +16,7 @@ sha256_fonte: "850362e64b4b2a6103a656cb99a4c069381a38c908363f9bff2ab896279828ed"
 sha256_texto: "4b1929e13a0438d94c5382f120b1e054a440d65a2de1e870bd20916ea9e71de0"
 baixado_em: "2026-10-29"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Ordinária nº 5339, de 19 de dezembro de 2011

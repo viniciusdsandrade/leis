@@ -16,6 +16,7 @@ sha256_fonte: "6486f7df6db931cc01bb75be88a9a5ebcdd658ee2a2b7f20a2088fd7c47eec15"
 sha256_texto: "459f351688680eb66d688230ba25cf5d491259a1939aea00b03ad7f4be180d54"
 baixado_em: "2026-10-29"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Ordinária nº 4728, de 12 de dezembro de 2007

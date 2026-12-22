@@ -16,6 +16,7 @@ sha256_fonte: "66d9df4bbac907c031b35699b63da1de6a73036131a5af3eac0b203bdf603ce2"
 sha256_texto: "04bda1e462d19a3d6d4e40a0bff494c5fbce0ac9c64c9fcae9a24c10ad318e44"
 baixado_em: "2026-10-29"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Ordinária nº 8182, de 14 de novembro de 2023

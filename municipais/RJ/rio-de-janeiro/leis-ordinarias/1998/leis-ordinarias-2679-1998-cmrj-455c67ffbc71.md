@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/45
 sha256_fonte: "18e44702653d8b8b1b468bbd84759bfe6de36dbdf0c066a4d15567ded62b8b29"
 sha256_texto: "8c298d42ae8593432c76aa356700bfbd2be326531399f1185b25cfc5cce08387"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 2679, de 18 de setembro de 1998

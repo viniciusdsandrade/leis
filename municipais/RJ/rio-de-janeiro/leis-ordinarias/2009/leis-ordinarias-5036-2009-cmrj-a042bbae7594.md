@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/A0
 sha256_fonte: "1884b4813d9b83f6da70ad18d09ca28a28aae336dbaabf6694dad3ce513f20a9"
 sha256_texto: "a5efc64444647178c0d0f7ccf6c387b1d0f257e54cbf0f18b3798043355ab3c0"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 5036, de 26 de maio de 2009

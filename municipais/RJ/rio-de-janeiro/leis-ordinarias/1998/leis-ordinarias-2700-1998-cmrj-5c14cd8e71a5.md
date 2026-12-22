@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/5C
 sha256_fonte: "24f3c6ef6567c73589872521e5da6e1beecff8c59021a6167eb5de1cd7aeca52"
 sha256_texto: "9ae2ed4cca43335dc4ce0b1a9eba636cecfc81efc8400d0cc3c73c346b99b998"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 2700, de 8 de dezembro de 1998

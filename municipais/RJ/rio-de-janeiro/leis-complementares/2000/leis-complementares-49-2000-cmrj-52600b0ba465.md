@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/52
 sha256_fonte: "b7eecd46d777f66e6f718cfeb224b5a3c0b5b5262f7a7ca2111ef414cd463ded"
 sha256_texto: "e473c039463f1729303a7ab338444d90d0dd701ad1986abb9620fe0d0a3255c1"
 baixado_em: "2026-10-28"
-revogada: null
+revogada: true
 ---
 
 # Lei Complementar nº 49, de 27 de dezembro de 2000

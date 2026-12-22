@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/57
 sha256_fonte: "b964d292f14fe54b04e4c4f21b46101ca5d67d0c82f1fca3aa94ce1b0c941568"
 sha256_texto: "bc494c93e96b09d48893a734d9641736e5c740a449c64b0a43ea029194ee5a03"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 4702, de 6 de novembro de 2007

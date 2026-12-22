@@ -16,6 +16,7 @@ sha256_fonte: "0788891c964dfb8653e12ef9c4522004a36436917076900f2ddc335cc18265e7"
 sha256_texto: "62c74feb0b59d5d97c6c962cc29e0dc79b8d9d8dc9418f11c38f56dfcc319c78"
 baixado_em: "2026-10-29"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Ordinária nº 4589, de 19 de setembro de 2007

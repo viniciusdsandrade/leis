@@ -9,6 +9,8 @@ versao_texto: "texto do Portal de Legislação da Bahia"
 publicacao: ""
 fonte: "https://www.legislabahia.ba.gov.br/documentos/lei-no-12827-de-04-de-julho-de-2013"
 baixado_em: 2026-10-13
+situacao: "Revogado pela Lei 15.127 de 03 de março de 2026"
+revogada: true
 ---
 # Lei Ordinária nº 12827, de 04/07/2013
 

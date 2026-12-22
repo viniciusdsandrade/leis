@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/32
 sha256_fonte: "c18a2fb03e6974ea4005c5e5995e9a36ace1aadaf4e3d616010a16905f2c4c89"
 sha256_texto: "0545a1c95ca413e862c982625cc30e2c266fcc651654df7791951b9847849ab2"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 5005, de 22 de abril de 2009

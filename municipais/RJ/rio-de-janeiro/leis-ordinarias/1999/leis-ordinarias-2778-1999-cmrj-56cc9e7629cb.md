@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/56
 sha256_fonte: "12571fdaf41cc3b411f206e3e8528900d4c724f996ff72a24601e743b5e8e9fc"
 sha256_texto: "a79b89b571fdd6748fb1cd0462b8a0e64d5e32ed7ac70b3dd9999c0816009f12"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 2778, de 20 de abril de 1999

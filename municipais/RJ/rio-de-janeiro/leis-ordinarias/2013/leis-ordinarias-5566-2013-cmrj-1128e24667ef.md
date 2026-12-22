@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/11
 sha256_fonte: "5c64dc2c5fb67404fceea5f98e9d740112db587cc7a76a6465f7fb94884f7058"
 sha256_texto: "f77ef2be4dbe20c7b9434e14102408a61c2b1d09fe19d5974f053aac42c93e35"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 5566, de 12 de abril de 2013

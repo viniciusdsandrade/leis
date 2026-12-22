@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/89
 sha256_fonte: "cd7146a546f34b867f5518252315852d54aad22087904573f096503a2b6561dc"
 sha256_texto: "d9399001be521f6dabb23dbe812754d8947d74d56017c715d531807d3fb4eefc"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 7156, de 29 de novembro de 2021

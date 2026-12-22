@@ -16,6 +16,7 @@ sha256_fonte: "710b99ffc930f12c5dc94d1b178e5cdd8496b9acf91aac791839b7e8bfd60e84"
 sha256_texto: "7e18e5d430c4a71b7192f16f596b28e539ddcb7864a85bfe9342ba5cf1ffe38f"
 baixado_em: "2026-10-29"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Ordinária nº 4573, de 18 de setembro de 2007

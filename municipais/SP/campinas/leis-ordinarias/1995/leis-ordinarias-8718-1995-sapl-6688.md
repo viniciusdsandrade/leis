@@ -13,6 +13,8 @@ fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/19
 sha256_fonte: "01fd36aa070c90d785c9393cd755a613e5d7e0c78a0492b7f546a5f09e50c16b"
 sha256_texto: "278d15243aa8d650760a8e6fa7e1f7b79f1424c9fbcde224d4b6c8f045d8b78f"
 baixado_em: "2026-10-30"
+situacao: "Revogada pela Lei 9951"
+revogada: true
 ---
 
 # Lei nº 8.718, de 27 de dezembro de 1995

@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/75
 sha256_fonte: "3056b7cc8da1aa1efe6abaf502cb762e28676b4487b8cec8b90884e8eafbdfa8"
 sha256_texto: "0f7775fb58bf29f6e2fdc1ab1ef3c35e3e6172eeba5e816b555579722b28bed7"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 6376, de 25 de junho de 2018

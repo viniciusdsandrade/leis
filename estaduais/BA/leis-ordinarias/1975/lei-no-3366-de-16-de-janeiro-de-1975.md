@@ -9,6 +9,8 @@ versao_texto: "texto do Portal de Legislação da Bahia"
 publicacao: ""
 fonte: "https://www.legislabahia.ba.gov.br/documentos/lei-no-3366-de-16-de-janeiro-de-1975"
 baixado_em: 2026-10-13
+situacao: "Revogada pelo art. 37 da Lei Delegada nº 28, de 28 de fevereiro de 1983"
+revogada: true
 ---
 # Lei Ordinária nº 3366, de 16/01/1975
 

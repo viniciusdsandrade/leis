@@ -16,6 +16,7 @@ sha256_fonte: "5fd53386e0a8212104dd05f872c0215685d6588452c8daa4e7d424b26a0a09c5"
 sha256_texto: "c1680f94557dd6eb8fb306913f856661860d30b5f9ebc3263e630aebaea3f36b"
 baixado_em: "2026-10-29"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Ordinária nº 2958, de 30 de dezembro de 1999

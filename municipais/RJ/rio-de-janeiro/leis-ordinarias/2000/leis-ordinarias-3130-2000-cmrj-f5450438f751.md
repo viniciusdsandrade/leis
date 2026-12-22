@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/F5
 sha256_fonte: "add0eecf66de116654d77eba8ca82b7e288000544ce64c036a256535b65bf4b4"
 sha256_texto: "042edcb2c9b83d94de051a4033daab149b89ee2d5a6cdbcb631dbf1b6b2df9c7"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 3130, de 5 de dezembro de 2000

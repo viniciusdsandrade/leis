@@ -13,6 +13,8 @@ fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/19
 sha256_fonte: "e298036d0d841d4389041df6764e2e09437d0db32854478fad7b44285fb9eeee"
 sha256_texto: "cb7f2a381703dc9343a1e03a9043bde723be2804dcdb53065a6e2519b2710d76"
 baixado_em: "2026-10-30"
+situacao: "Revogada pela Lei nº 4.301 de 5/7/73"
+revogada: true
 ---
 
 # Lei nº 3.893, de 18 de setembro de 1970

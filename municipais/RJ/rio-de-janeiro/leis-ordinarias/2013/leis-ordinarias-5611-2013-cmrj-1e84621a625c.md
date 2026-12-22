@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/1E
 sha256_fonte: "2ac5b6c9f25ac2d2a2b643e7520cf98e892febd041811ebfaeeca5f2b9c2504f"
 sha256_texto: "b16d1d4617f1e95db9fa74c15973a896a80fbd5d1c055a91e2565a0f965bc1f6"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 5611, de 12 de julho de 2013

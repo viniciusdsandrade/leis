@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/51
 sha256_fonte: "daaf7baeae526e4bb63d4477284ea8d9e8564acedad956fc4f0d9fe9962a0eab"
 sha256_texto: "5bfb88bf875ff06319fd2f90b79fd379a1372f338244ce0de71c3a541f8a0c64"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 4740, de 7 de janeiro de 2008

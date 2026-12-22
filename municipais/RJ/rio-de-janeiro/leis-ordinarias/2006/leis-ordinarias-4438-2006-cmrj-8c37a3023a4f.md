@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/8C
 sha256_fonte: "8a6176271dbd128a58db6077ce3808e745fe2e8e073e497255710dfcdcdfd1ed"
 sha256_texto: "d1399c2d59def84b499f5cf99abc76dba7984d336ae5d9df247940dc5d5e00d5"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 4438, de 14 de dezembro de 2006

@@ -9,6 +9,8 @@ versao_texto: "texto do Portal de Legislação da Bahia"
 publicacao: ""
 fonte: "https://www.legislabahia.ba.gov.br/documentos/lei-no-412-de-12-de-setembro-de-1951"
 baixado_em: 2026-10-13
+situacao: "Revogada pelo art. 4º da Lei nº 2.997, de 03 de dezembro de 1971"
+revogada: true
 ---
 # Lei Ordinária nº 412, de 12/09/1951
 

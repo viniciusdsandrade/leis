@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/E4
 sha256_fonte: "0174b218d6985adcab897f31543f6f4636f8fff6e9a7fc1f3885f94be2a2486c"
 sha256_texto: "399dc72fedf356f69a1b7a7e54b6c4934d5725dbf02d29ba23e1361afc1774b7"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 2691, de 2 de dezembro de 1998

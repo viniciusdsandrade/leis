@@ -16,6 +16,7 @@ sha256_fonte: "24c657805add85b87bbebaf1caefad98eca3d2dea27400163bf1e8b3fa3dec6e"
 sha256_texto: "8bc144a70830db66b13235e37ebe67eb997443eee1e72e1e9ff9eecbc2bc45d3"
 baixado_em: "2026-10-29"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Ordinária nº 4582, de 18 de setembro de 2007

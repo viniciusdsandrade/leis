@@ -9,6 +9,8 @@ versao_texto: "texto do Portal de Legislação da Bahia"
 publicacao: ""
 fonte: "https://www.legislabahia.ba.gov.br/documentos/lei-no-4236-de-18-de-maio-de-1984"
 baixado_em: 2026-10-13
+situacao: "Revogada pelo art. 3º da Lei nº 4.815, de 28 de dezembro de 1988"
+revogada: true
 ---
 # Lei Ordinária nº 4236, de 18/05/1984
 

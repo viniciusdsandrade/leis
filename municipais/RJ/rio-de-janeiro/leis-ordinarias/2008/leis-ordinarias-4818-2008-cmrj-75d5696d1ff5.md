@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/75
 sha256_fonte: "4c83d57374d363e44f0da79b5ef6012714cf14fef19e5e4bc2a0de79aea1a4ec"
 sha256_texto: "75f9787a6af32801b132efe6e7175a18ed872802b87f4c6aae2fea07f88c2853"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 4818, de 6 de maio de 2008

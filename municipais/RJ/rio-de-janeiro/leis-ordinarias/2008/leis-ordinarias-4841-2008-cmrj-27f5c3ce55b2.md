@@ -16,6 +16,7 @@ sha256_fonte: "f83deb42ac7c26d0276bd3349dda753ea0a2654288855b4385f0b5aaec9aedfc"
 sha256_texto: "54dca3533cc24cef30d89c40498003cfec4c6b4db492f5a20812e4b2c2033ed9"
 baixado_em: "2026-10-29"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Ordinária nº 4841, de 27 de maio de 2008

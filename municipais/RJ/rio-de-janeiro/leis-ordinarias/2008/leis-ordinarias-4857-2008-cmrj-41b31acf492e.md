@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/41
 sha256_fonte: "f16577c5e78c4c4493448c71d3e30cbb96d80580ade631ac1e41912c1efb7b68"
 sha256_texto: "3f3504ca9f74d6820bd9d2622312ff197288d4d29268487b686d306d12db65eb"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 4857, de 10 de junho de 2008

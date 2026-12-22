@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/3F
 sha256_fonte: "384314f6f2e713c13f4f1a06368013dbddffbfbbc4305510f85eb041d66c21a8"
 sha256_texto: "6409312918a2d32e60a321e491188d2dd72c4aa7c910489aaf18afcdd1c18c8f"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 2526, de 16 de dezembro de 1996

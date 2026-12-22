@@ -16,6 +16,7 @@ sha256_fonte: "0775e5cba6f55e8c0d21a07d04a166d046685884adf17bf5ab7110920292402d"
 sha256_texto: "cffa4d02cac23cea2cab8a118f93dc4fc5da5b2f1d9f29af016fb0f2046f38ca"
 baixado_em: "2026-10-29"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Ordinária nº 2933, de 24 de novembro de 1999

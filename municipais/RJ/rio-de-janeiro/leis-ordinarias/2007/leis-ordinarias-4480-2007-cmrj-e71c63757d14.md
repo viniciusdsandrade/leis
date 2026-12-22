@@ -16,6 +16,7 @@ sha256_fonte: "93d3f4c9b46b1abd48cf4cca847bbfab9861ddf2e380bb4cfc6ed49c11615b90"
 sha256_texto: "1116f4cc7969d5fef637cd7af3b9ed421c020b0bb0998468278ef0b095a79118"
 baixado_em: "2026-10-29"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Ordinária nº 4480, de 27 de março de 2007

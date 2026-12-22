@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/97
 sha256_fonte: "c84ee5edbff46f426187096b6705a8593b8a6ba0d5b35a8cf34052226f406578"
 sha256_texto: "5b4991cccb4150c1436e6dad3bfbd195650ce6e4c993f75a8e8e858c76137904"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 4697, de 26 de outubro de 2007

@@ -9,6 +9,8 @@ versao_texto: "texto do Portal de Legislação da Bahia"
 publicacao: ""
 fonte: "https://www.legislabahia.ba.gov.br/documentos/lei-no-249-de-17-de-marco-de-1950"
 baixado_em: 2026-10-13
+situacao: "Revogada pelo art. 29 da Lei nº 3.104, de 28 de maio de 1972"
+revogada: true
 ---
 # Lei Ordinária nº 249, de 17/03/1950
 

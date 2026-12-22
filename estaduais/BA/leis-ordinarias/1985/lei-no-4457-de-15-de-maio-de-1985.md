@@ -9,6 +9,8 @@ versao_texto: "texto do Portal de Legislação da Bahia"
 publicacao: ""
 fonte: "https://www.legislabahia.ba.gov.br/documentos/lei-no-4457-de-15-de-maio-de-1985"
 baixado_em: 2026-10-13
+situacao: "Revogado pelo art. 74 da Lei nº 4.800, de 22 de agosto de 1988"
+revogada: true
 ---
 # Lei Ordinária nº 4457, de 15/05/1985
 

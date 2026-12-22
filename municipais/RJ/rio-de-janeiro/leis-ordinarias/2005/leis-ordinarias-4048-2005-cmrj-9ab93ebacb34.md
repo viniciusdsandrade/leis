@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/9A
 sha256_fonte: "524501166bb839910216c5d4eaf0457dff92c56d7c1731262db9e9369a25a45e"
 sha256_texto: "33f0046680d63a76f6701df00d20b06352c30353208af6b5bfdba8f2b6fe5054"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 4048, de 12 de maio de 2005

@@ -16,6 +16,7 @@ sha256_fonte: "5e6545a816007631e795a354acd503438b64d100875466d995397c849b81e578"
 sha256_texto: "6461d5596f799ec91da54204570469d64d096eec316c18e53f2d51f887064855"
 baixado_em: "2026-10-29"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Ordinária nº 4167, de 31 de agosto de 2005

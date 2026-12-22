@@ -5,7 +5,6 @@ tipo: "Convênio ICM"
 numero: "22"
 data: 1975-11-05
 ementa: "Dispõe sobre isenção de matérias-primas fornecidas à Casa da Moeda do Brasil."
-revogada: null
 situacao_fonte: "Revogado a partir de 01.10.87 pelo Conv. ICM 34/87."
 versao_texto: "texto do portal do CONFAZ (www.confaz.fazenda.gov.br), com as notas de alteração, prorrogação e revogação que o portal acrescenta ao ato; não substitui a publicação no Diário Oficial da União"
 publicacao: "Publicado no DOU de 13.11.75."
@@ -13,6 +12,8 @@ data_publicacao: "1975-11-13"
 fonte: "https://www.confaz.fazenda.gov.br/legislacao/convenios/1975/CV022_75"
 sha256_html_fonte: "c010cc08d57c2b35c5432d312fb0250b4da8bd8cbead9b9f81adf3d739c7d8db"
 baixado_em: 2026-11-23
+situacao: "Revogado a partir de 01.10.87 pelo Conv. ICM"
+revogada: true
 ---
 # Convênio ICM nº 22, de 5 de novembro de 1975
 

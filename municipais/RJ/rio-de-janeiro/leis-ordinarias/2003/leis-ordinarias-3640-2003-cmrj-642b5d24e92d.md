@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/64
 sha256_fonte: "0818ba7ee0579c43ff6ee240ef2cef0d42131e35be8d82e39b8f4e7949871962"
 sha256_texto: "e15fad757e58045d1115ae18b11ce2f68e09d1bd86d79774273309679dfccbf3"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 3640, de 12 de setembro de 2003

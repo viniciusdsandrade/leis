@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/E4
 sha256_fonte: "7fb7a2b3dc6e3274e869c05082b1ae40907fa1a801d583e0e3f5bbb821d11d26"
 sha256_texto: "b6e12ec239ca4575af7dc8d2188bd9cda8c062b0f852e8cca7a8cc990e16ec62"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 2502, de 26 de novembro de 1996

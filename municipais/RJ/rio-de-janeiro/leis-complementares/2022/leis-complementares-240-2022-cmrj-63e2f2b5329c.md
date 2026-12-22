@@ -16,6 +16,7 @@ sha256_fonte: "ecf0440f2c87c726414c1f714dba65528334a8a598e6300c7afeda4e28918059"
 sha256_texto: "e644ad53971aa3d1998071f9365f5ba3df947612fbe906c326859b2e7eba7a85"
 baixado_em: "2026-10-28"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Complementar nº 240, de 4 de março de 2022

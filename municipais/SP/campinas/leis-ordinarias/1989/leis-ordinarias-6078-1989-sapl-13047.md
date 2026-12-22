@@ -13,6 +13,8 @@ fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/19
 sha256_fonte: "8b6d594eadb3f7fba1813e231aad6caa42b2347f852ec257fc4eb7faa354eec6"
 sha256_texto: "661efcf7abd2beb27530455da56ffecb2f135cadb0c022f18002282d229abe9a"
 baixado_em: "2026-10-30"
+situacao: "Revogada pela Lei 8883"
+revogada: true
 ---
 
 # Lei nº 6.078, de 29 de agosto de 1989

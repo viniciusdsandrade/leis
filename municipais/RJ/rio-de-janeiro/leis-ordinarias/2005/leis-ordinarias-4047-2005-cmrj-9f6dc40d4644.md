@@ -16,6 +16,7 @@ sha256_fonte: "2e895208a1dc44eb68bebd9b560eb02a6187e6523f2735bef1beac4e62daa937"
 sha256_texto: "05402db17c3c7b427726102d6a58f2d0108854ffd696989ad1ac02f4f318e648"
 baixado_em: "2026-10-29"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Ordinária nº 4047, de 11 de maio de 2005

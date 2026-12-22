@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/75
 sha256_fonte: "75eaaf9ab546c42ac4cd449e08b3bc39a5dd62279e5ee25ef8fa8f31a72f785a"
 sha256_texto: "92317e0e1082cf678acaf356137125c4bd623f07c2ed49ef8c6fe79e239b5281"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 7169, de 2 de dezembro de 2021

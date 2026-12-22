@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/97
 sha256_fonte: "c603cd8af23dfabf33b35e91514fcca15b7442f6a2c14b28464565f2e5011c46"
 sha256_texto: "b3991540cc678a371caa13848c7ddeaff32d71aec883c8df9e3983a7ac16a2a6"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 3390, de 6 de maio de 2002

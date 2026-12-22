@@ -16,6 +16,7 @@ sha256_fonte: "afe0a6e22d45feffb996f481893eaf6739c3de8d8f4b3e4c3494d114a50b6249"
 sha256_texto: "695a8ae891c72da2b7e6d23dc67aa9648897851d2d234a2af8898b0576dd3cf4"
 baixado_em: "2026-10-29"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Ordinária nº 6721, de 22 de março de 2020

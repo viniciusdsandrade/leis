@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/0F
 sha256_fonte: "c474bd58ea658fc4e5a7f31876641b8d90bc8893275474dcb19394cb739f21ae"
 sha256_texto: "cf90918cd53508068f17fbd71c6970d20430cbbf0194501bb4cd381077bff16e"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 4300, de 11 de abril de 2006

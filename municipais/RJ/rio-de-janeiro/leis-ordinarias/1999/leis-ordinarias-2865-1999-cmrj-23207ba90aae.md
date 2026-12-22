@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/23
 sha256_fonte: "169b7f9917f6d7747a8a80ee81e7a9a5f219c763f645ff305b9e69aa95fa6c69"
 sha256_texto: "9da59a851a1bf3114917ad94a59dfec4c15b6b2a91f60ab33e6ad679ef689548"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 2865, de 23 de setembro de 1999

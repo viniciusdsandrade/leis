@@ -13,6 +13,8 @@ fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/19
 sha256_fonte: "3dac0aafae72bfdf9b864abecd451c90d80b9be2b7943626f40c7e39fdbbd56b"
 sha256_texto: "74a2738e81c4fb2e0262aa92ba4a8ce1d637dcc8d1968b2483e6aa0ede7dd979"
 baixado_em: "2026-10-30"
+situacao: "Revogada pela Lei n° 3.093"
+revogada: true
 ---
 
 # Lei nº 3.084, de 26 de agosto de 1964

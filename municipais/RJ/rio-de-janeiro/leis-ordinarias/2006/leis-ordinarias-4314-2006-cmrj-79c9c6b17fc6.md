@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/79
 sha256_fonte: "48fda928ea5d18f1ae8ec5f5801b69bc292aaf545e189b85c932a188a2c867bf"
 sha256_texto: "55607ce458a7b2b3f23be91970afd127bc902c5f60bc70bdbc152879092d2334"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 4314, de 24 de abril de 2006

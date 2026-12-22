@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/50
 sha256_fonte: "ebe9b67abe654e9cfa6a3ed160fad26fb30c8de3c2bb69da82bb9c9935ebe97a"
 sha256_texto: "f9fddc5bb058a1671150365a143987077b403fe38a97b4427310cbde58c646e3"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 3402, de 27 de dezembro de 2018

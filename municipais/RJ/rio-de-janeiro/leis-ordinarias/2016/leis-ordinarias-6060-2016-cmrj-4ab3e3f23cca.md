@@ -16,6 +16,7 @@ sha256_fonte: "02845317138c04c053cbb28e7920b29963f8928475e96dcff3ba7ac08dd3043e"
 sha256_texto: "7891d02eeb5ec053325af5b24afd12a25de21534687574b31ef0a110d9077710"
 baixado_em: "2026-10-29"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Ordinária nº 6060, de 31 de março de 2016

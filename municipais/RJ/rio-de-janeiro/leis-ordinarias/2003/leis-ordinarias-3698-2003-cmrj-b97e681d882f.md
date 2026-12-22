@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/B9
 sha256_fonte: "a8b66faf26f58a276c8bad3c8ac82517a4d611b5087d3393448e5cdd14a2cd45"
 sha256_texto: "3620af507807830a99fb501b16a165c752fb8a8d337a26a916e2fd3d51ef974c"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 3698, de 9 de dezembro de 2003

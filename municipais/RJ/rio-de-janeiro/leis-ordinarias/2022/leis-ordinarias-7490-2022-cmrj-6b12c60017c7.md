@@ -16,6 +16,7 @@ sha256_fonte: "a4d25ba1a0c2a13ecc4c3c7861f8804a771609db3ccb1cfed74cd014f142dd8e"
 sha256_texto: "12be8800e3d139873e6c9dea325e36252d5b12f7b1ecf1d32197da819ca86337"
 baixado_em: "2026-10-29"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Ordinária nº 7490, de 11 de agosto de 2022

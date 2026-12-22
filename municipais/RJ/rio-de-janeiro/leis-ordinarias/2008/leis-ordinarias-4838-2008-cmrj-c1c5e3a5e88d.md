@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/C1
 sha256_fonte: "2f009994d027b114cc603ece91ec0616c08441ed16e710971f69fa768da781a1"
 sha256_texto: "5d949bd3269c8d2d48706fa522f92eed76fbfad5592613c88aea0d418e16faea"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 4838, de 27 de maio de 2008

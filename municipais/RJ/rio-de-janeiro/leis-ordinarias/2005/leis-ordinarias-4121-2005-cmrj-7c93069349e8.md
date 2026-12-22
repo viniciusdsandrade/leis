@@ -16,6 +16,7 @@ sha256_fonte: "65c093a076c2a234a508ab541c6c857128ed1c4c01784c1010aea838003b3009"
 sha256_texto: "ce350dc974ccde994208df5efcca574f07a616c4493493eeb6fef8bd3ef032a4"
 baixado_em: "2026-10-29"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Ordinária nº 4121, de 30 de junho de 2005

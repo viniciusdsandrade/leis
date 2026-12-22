@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/2A
 sha256_fonte: "fc029817e7a9cc4cae51916e50efd6a3a1e429ea207ded1f0ecd53e94f496e80"
 sha256_texto: "a12923a37c9edc4ee03be2bef1eaa2ed9447318168b8c975c5cdec44304af24f"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 4464, de 10 de janeiro de 2007

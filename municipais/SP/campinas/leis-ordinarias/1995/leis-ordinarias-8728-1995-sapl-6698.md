@@ -13,6 +13,8 @@ fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/19
 sha256_fonte: "d5acecd8d4063a890239997419c2dca16eb5737cabdeb051960aef13c6bf68c9"
 sha256_texto: "0c9c9918214f2a51cf78e965a1d97ad2951ab2a740a6e2c755ff4487b33f23fe"
 baixado_em: "2026-10-30"
+situacao: "Revogada pela Lei 9903"
+revogada: true
 ---
 
 # Lei nº 8.728, de 28 de dezembro de 1995

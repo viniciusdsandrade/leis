@@ -16,6 +16,7 @@ sha256_fonte: "4065e201db4e7519b5bd4e67f88e48eb3eb6369ff5aeeb98cb86f131157e4f09"
 sha256_texto: "92821d5a7c56954a215b33ebe42f9e9eb1c831b14f6853c92860c6093d4c939f"
 baixado_em: "2026-10-29"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Ordinária nº 3200, de 27 de março de 2001

@@ -13,6 +13,8 @@ fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/19
 sha256_fonte: "2a67e02a4c02fc377df55a754636e42bf0610be424e9c687650cbde3719a878f"
 sha256_texto: "b9b126139c8930f15e32ba801be6663b65ffa6f8cbc6bd4a37c443d4c7c3a242"
 baixado_em: "2026-10-30"
+situacao: "Revogada pela Lei 6508"
+revogada: true
 ---
 
 # Lei nº 6.301, de 05 de novembro de 1990

@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/C9
 sha256_fonte: "1a31067c5a0417144b6ed891d62d2032832f69a7ca77d04f14f87a6b71d01b20"
 sha256_texto: "dbf34f6edd5c2078a2cd660b3469cd10394263dc4d3fb09d1ee571a6eac1fe05"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 4354, de 23 de maio de 2006

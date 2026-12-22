@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/BB
 sha256_fonte: "751aac4b9e45b966a4a2510e7d56c47230f3bb1b8e7e97db5ecc416b5e01f498"
 sha256_texto: "6215d8f6d68ff7deaa39b02037d72671a28a1867802027307705cdc59e65c820"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 3060, de 20 de julho de 2000

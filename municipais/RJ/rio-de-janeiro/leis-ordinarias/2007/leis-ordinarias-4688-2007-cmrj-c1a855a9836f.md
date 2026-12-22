@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/C1
 sha256_fonte: "1d8ddc99a53f953e2f36bb4f98189652c4a2b458ffbc5330109534e0a8c3a67c"
 sha256_texto: "c095aa2a02c435d3f387d1b07cd8edd87682a8ed36e690e67fa54060449bf5f9"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 4688, de 24 de outubro de 2007

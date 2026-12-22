@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/87
 sha256_fonte: "0742320554d15701ec4c08712b6f443c01fce5b1f3fb2f5a72c89c7b7c9d5f2a"
 sha256_texto: "144d207dc1c9043b595930a6bf5788cecac26e81a27b0523bcaf9c9cf083661e"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 3388, de 6 de maio de 2002

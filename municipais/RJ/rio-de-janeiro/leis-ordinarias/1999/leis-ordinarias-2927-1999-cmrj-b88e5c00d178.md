@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/B8
 sha256_fonte: "6942868a0a462939094bf111094cf90b5241309915427a7f8934414f98bca55c"
 sha256_texto: "8052b116b3709282e92f182db28917d48b5f421562d4c59c31849a798776d16e"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 2927, de 19 de novembro de 1999

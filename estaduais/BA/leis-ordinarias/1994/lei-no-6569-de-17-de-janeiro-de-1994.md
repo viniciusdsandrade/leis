@@ -9,6 +9,8 @@ versao_texto: "texto do Portal de Legislação da Bahia"
 publicacao: ""
 fonte: "https://www.legislabahia.ba.gov.br/documentos/lei-no-6569-de-17-de-janeiro-de-1994"
 baixado_em: 2026-10-13
+situacao: "Revogada pelo art. 211 da Lei nº 10.431, de 20 de dezembro de 2006"
+revogada: true
 ---
 # Lei Ordinária nº 6569, de 17/01/1994
 

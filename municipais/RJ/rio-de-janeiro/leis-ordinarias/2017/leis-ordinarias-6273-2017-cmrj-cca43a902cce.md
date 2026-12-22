@@ -16,6 +16,7 @@ sha256_fonte: "02f91db001a1b1c3b7c8d7695c95ba08f131a60f94704c24050227f553f23a75"
 sha256_texto: "725c1a07b674a728894c68e6319df64aba03a489fd5154b796533f311701eafd"
 baixado_em: "2026-10-29"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Ordinária nº 6273, de 13 de novembro de 2017

@@ -16,6 +16,7 @@ sha256_fonte: "5fac1650d70e7942378374f86ae03ce68156a60c1fa3d794013bdfc67d5c1d01"
 sha256_texto: "f6bbaf0649bd6dbb020266e8f275b966cea0923856aaae7e170903578d9b5463"
 baixado_em: "2026-10-29"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Ordinária nº 3543, de 16 de abril de 2003

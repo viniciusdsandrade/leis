@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/2A
 sha256_fonte: "a689853b5c5928beff84db5237a4435933b2bd17537de15134a440c7bb5afb39"
 sha256_texto: "c5aa89d8d11b099be36acdbf30766583b14d2afbb489ac3cd2852a5ea647c6d3"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 4214, de 19 de outubro de 2005

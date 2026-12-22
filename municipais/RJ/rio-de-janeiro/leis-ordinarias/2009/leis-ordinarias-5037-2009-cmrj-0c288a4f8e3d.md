@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/0C
 sha256_fonte: "629e4ad954d7fb9e6d67f54bdfd353d1eedfa66d45857304979212809c9c3c57"
 sha256_texto: "a91aa570d98eaddc68e96819038f7740466a8b33131b8341162c136aa01f7846"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 5037, de 26 de maio de 2009

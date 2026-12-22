@@ -16,6 +16,7 @@ sha256_fonte: "9804c723cd503581a98aec31efffca1812ab39f1c69b92b745fad35f64485dc0"
 sha256_texto: "1017f97fd57c7f7cca40eb28a68d4b5d1b923742710b7e9997d4f7b2c7b82dfa"
 baixado_em: "2026-10-29"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Ordinária nº 2919, de 5 de novembro de 1999

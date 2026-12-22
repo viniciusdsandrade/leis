@@ -16,6 +16,7 @@ sha256_fonte: "1dfba73b15a689d38887b760ef27ab48e21a04d366eea81fa70c17018454512d"
 sha256_texto: "53f522fa2269c28121302ff73d3e0da23058a55d6011dce0d4bc7e4f70509824"
 baixado_em: "2026-10-29"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Ordinária nº 6206, de 21 de junho de 2017

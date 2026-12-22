@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/D0
 sha256_fonte: "172614e7bf87b6ce9f78f1af19ab31643499fd2ae2115241a41afea817f06c11"
 sha256_texto: "b4bc973ee8b9b8515343c5749bb296c28b3baee33e8f18727d457fc0503a73d6"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 3739, de 27 de dezembro de 2018

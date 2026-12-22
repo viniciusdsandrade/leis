@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/CB
 sha256_fonte: "ab606463e62ddf80f5b37fe75b735435d1b21cf8d52addc3ab5db1c5d624dd3e"
 sha256_texto: "93d3044c432cc178b10c19f43458ace2e3b956d5d450ab17caca5b3b5a3bf4f4"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 5890, de 15 de julho de 2015

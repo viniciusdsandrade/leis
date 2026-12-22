@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/FF
 sha256_fonte: "2e4fa32d06256426f87a42d4c6ee9bddb9255f848fb96f91651bcb62ad656f8b"
 sha256_texto: "04e55f682bef2b63956e215d7508704334fd799ee9ac4b0603ccf5fbe108b7c6"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 3039, de 16 de junho de 2000

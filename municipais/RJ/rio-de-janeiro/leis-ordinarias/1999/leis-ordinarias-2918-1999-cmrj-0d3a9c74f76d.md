@@ -16,6 +16,7 @@ sha256_fonte: "a5ce6a77acf146ee0bc61d93c1bdad80cb483d306f5c9843e77603cd16607a53"
 sha256_texto: "8abf9d9f0c762ed08a448d2fc7817f6ea1d7a45bff62ece8f0cf00d9ebbea3b2"
 baixado_em: "2026-10-29"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Ordinária nº 2918, de 29 de outubro de 1999

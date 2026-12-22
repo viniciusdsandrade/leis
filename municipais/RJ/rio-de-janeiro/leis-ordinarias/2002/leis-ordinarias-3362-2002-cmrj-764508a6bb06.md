@@ -16,6 +16,7 @@ sha256_fonte: "ef7d7c627788f774b45f3507c2b0c7f969d8dbfb892ff2a76cd31758c59df0d8"
 sha256_texto: "aee98505d7d8edaa194cee396bbe9eb3ea0483926959a39bf8960ef2082fbc16"
 baixado_em: "2026-10-29"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Ordinária nº 3362, de 8 de março de 2002

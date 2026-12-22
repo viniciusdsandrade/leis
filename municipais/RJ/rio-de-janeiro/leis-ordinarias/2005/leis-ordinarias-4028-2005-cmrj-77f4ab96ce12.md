@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/77
 sha256_fonte: "c2d9dc0942f0492e4735e6995539deb7b33397cf60ffe1bccb054c60505f1124"
 sha256_texto: "fb76fa8e3b6654ae2141fcd7ca3037b018403cf30eee039ade785f00fc604f77"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 4028, de 4 de maio de 2005

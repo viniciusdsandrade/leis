@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/A2
 sha256_fonte: "64c91554d2fcc942632a8f3e8ee985640443531159c529a5de5f7299fbaee5a1"
 sha256_texto: "af39f5e0b9a2622b1597cab107bb2f58311aec214c3920790302db972a0eceb8"
 baixado_em: "2026-10-28"
-revogada: null
+revogada: true
 ---
 
 # Lei Complementar nº 166, de 16 de janeiro de 2024

@@ -13,6 +13,8 @@ fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/19
 sha256_fonte: "42be407558d16d4973dcf9e0ef904f58d5182a5365401f7a714a4fa19ee3d89c"
 sha256_texto: "8b1e3bafd80fbe9be12259af65d668a424dc624762e641c8057fdd92bf3ec7c3"
 baixado_em: "2026-10-30"
+situacao: "Revogada pela Lei n° 3.253"
+revogada: true
 ---
 
 # Lei nº 3.101, de 30 de outubro de 1964

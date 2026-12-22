@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/29
 sha256_fonte: "11f96e9575d168cf445a97f4632117546516aa2b641388d4be3ce4a2064462c6"
 sha256_texto: "fbb03a5224ba1fb4ca336c86337000787b04241ac4ca9e760d6513216bc21579"
 baixado_em: "2026-10-28"
-revogada: null
+revogada: true
 ---
 
 # Lei Complementar nº 45, de 11 de janeiro de 2000

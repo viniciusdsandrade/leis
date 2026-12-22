@@ -16,6 +16,7 @@ sha256_fonte: "03ffc0e47911c5b79ba795d4c9d55b15be8f9971993dd3cf625d9618ec849f9d"
 sha256_texto: "c4995b45551445b51d9e03ddf38c4af272d5a3fecfd6d449556bd98c7b01e066"
 baixado_em: "2026-10-29"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Ordinária nº 6459, de 8 de janeiro de 2019

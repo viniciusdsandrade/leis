@@ -9,7 +9,8 @@ publicacao: "DOE sexta-feira, 17 de Fevereiro de 2023"
 versao_texto: "texto do Portal de Legislação da Bahia"
 fonte: "https://www.legislabahia.ba.gov.br/documentos/decreto-no-21910-de-16-de-fevereiro-de-2023"
 baixado_em: 2026-10-16
-revogada: null
+situacao: "Revogado pelo Art. 3º do Decreto nº 23.260 de 09 de dezembro de 2024"
+revogada: true
 ---
 # Decreto nº 21910, de 16/02/2023
 

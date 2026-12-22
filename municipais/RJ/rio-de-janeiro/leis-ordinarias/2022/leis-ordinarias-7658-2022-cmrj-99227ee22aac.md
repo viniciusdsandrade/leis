@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/99
 sha256_fonte: "9792dd854254026b014601526c002e74dd4cdef9972bdf170fd68ed24242e7c3"
 sha256_texto: "f4f7203e90900237f55b536f979af580a8473aba84715fc57aed908cb83d60bc"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 7658, de 21 de novembro de 2022

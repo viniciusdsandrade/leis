@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/2C
 sha256_fonte: "34aa18cf4b4a1f6c89713d3b7c3d5f58a55face822e9aa190018c5b617f78966"
 sha256_texto: "f2bf1e7022eb7fea20b333c55fb05f7fe5d6846c36a7ed77d7a63d973a63d60c"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 6384, de 4 de julho de 2018

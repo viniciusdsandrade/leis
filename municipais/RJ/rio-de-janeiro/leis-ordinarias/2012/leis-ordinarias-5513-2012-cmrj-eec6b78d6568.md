@@ -16,6 +16,7 @@ sha256_fonte: "33ea8c9655a30368cd4d7579ca8e2cec209d9eec72c90ea4746ac24e5f4af153"
 sha256_texto: "f9c8ea3f2d0a954b69f67d77765871a33709315bc483a826f86561ecc78d5ea9"
 baixado_em: "2026-10-29"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Ordinária nº 5513, de 17 de agosto de 2012

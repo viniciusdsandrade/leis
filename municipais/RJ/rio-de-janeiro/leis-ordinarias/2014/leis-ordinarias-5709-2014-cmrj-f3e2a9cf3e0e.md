@@ -16,6 +16,7 @@ sha256_fonte: "8ba6e2a3dbee70ae948c5920b5ad077e15a3ec0c52030ceaebb344cd24311150"
 sha256_texto: "24b70d06f4203746b1b6623850c9de50f6e53418d7d9e63b71cbb2345505efff"
 baixado_em: "2026-10-29"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Ordinária nº 5709, de 31 de março de 2014

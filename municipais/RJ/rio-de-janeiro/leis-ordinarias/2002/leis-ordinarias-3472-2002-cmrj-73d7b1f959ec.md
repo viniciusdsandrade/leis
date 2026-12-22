@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/73
 sha256_fonte: "c425a77409466faeb224e2c9b93cf8a7660d562e7d507b027e0acbefbf360f2b"
 sha256_texto: "8530a1bb3658f079ac1a75000e7324d8b880e13566686b7f829c7166e362de9b"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 3472, de 16 de dezembro de 2002

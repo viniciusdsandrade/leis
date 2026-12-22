@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/CF
 sha256_fonte: "b1c32fb622b7c883ba96b3116c5087ace3a291bdc8123795ec135e7d11c464f4"
 sha256_texto: "75a9892cd32276ca867df1586146e67e3d9007ed483c6a38ed4530706e583f30"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 5073, de 11 de setembro de 2009

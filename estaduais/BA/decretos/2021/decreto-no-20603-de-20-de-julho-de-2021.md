@@ -9,7 +9,8 @@ publicacao: "DOE quarta-feira, 21 de Julho de 2021"
 versao_texto: "texto do Portal de Legislação da Bahia"
 fonte: "https://www.legislabahia.ba.gov.br/documentos/decreto-no-20603-de-20-de-julho-de-2021"
 baixado_em: 2026-10-16
-revogada: null
+situacao: "Revogado pelo Decreto nº 22.938 de 07 de agosto de 2024"
+revogada: true
 ---
 # Decreto nº 20603, de 20/07/2021
 

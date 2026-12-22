@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/0D
 sha256_fonte: "c0a6f053f1436979139d83a75fbc01377b7bdc9764eafd0620d547ebf22c6621"
 sha256_texto: "765d8c40c1ac4053e857268516fafd69be3cde393d94323252255cc35ace88c0"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 2731, de 24 de dezembro de 1998

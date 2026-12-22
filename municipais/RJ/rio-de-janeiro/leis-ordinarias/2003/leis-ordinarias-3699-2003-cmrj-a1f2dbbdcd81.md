@@ -16,6 +16,7 @@ sha256_fonte: "c3fac8f13dd11463b5372f3213c26720f591d91b2c57f2a36047743455832acc"
 sha256_texto: "36f5d6d2bc185682b136d9f80d5d2a6a6e20b61ed6ebd6a8c478b9f3177d87de"
 baixado_em: "2026-10-29"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Ordinária nº 3699, de 11 de dezembro de 2003

@@ -9,6 +9,8 @@ versao_texto: "texto do Portal de Legislação da Bahia"
 publicacao: ""
 fonte: "https://www.legislabahia.ba.gov.br/documentos/lei-no-7259-de-21-de-janeiro-de-1998"
 baixado_em: 2026-10-13
+situacao: "Revogada pelo art. 23 da Lei nº 9.848, de 29 de dezembro de 2005"
+revogada: true
 ---
 # Lei Ordinária nº 7259, de 21/01/1998
 

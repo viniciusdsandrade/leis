@@ -16,6 +16,7 @@ sha256_fonte: "140959524b72bbc23e7873e8289d135d321de4d44989df8d02c7347500ee9692"
 sha256_texto: "40b70d5a81e213250bdc619fd4c38523cc552ed16b1791a5697e67127f18ee20"
 baixado_em: "2026-10-29"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Ordinária nº 4083, de 24 de maio de 2005

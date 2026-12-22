@@ -10,6 +10,8 @@ publicacao: "DOE"
 fonte: "https://sapl.al.al.leg.br/norma/629"
 arquivo: "https://sapl.al.al.leg.br/media/sapl/public/normajuridica/2003/629/629_texto_integral.pdf"
 baixado_em: 2026-10-13
+situacao: "Revogada pela Lei n.º 6.457, de 21 de janeiro de 2004"
+revogada: true
 ---
 # LEI DELEGADA nº 36, de 23 de abril de 2003
 

@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/49
 sha256_fonte: "51de597d6b9bc0fbcd0c6dba8b1acb4b54c9a765dccf856f581ad0085e9f017c"
 sha256_texto: "fe135b5738713ef012feff1301e07aa0344e072b0bf641331e7e856e5a57ad95"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 3788, de 29 de junho de 2004

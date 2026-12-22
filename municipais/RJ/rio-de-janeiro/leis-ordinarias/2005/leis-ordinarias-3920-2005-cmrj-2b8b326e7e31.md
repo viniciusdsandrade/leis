@@ -16,6 +16,7 @@ sha256_fonte: "103b0e1b4c59d0d79e41ea6d41f15ad82309ce5acbeb312ab9089c19fd0ffeab"
 sha256_texto: "adbef4e75ca9ce06b03b2e43459ffc2368f0c63acc8062ce1ef84e9a86870a84"
 baixado_em: "2026-10-29"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Ordinária nº 3920, de 10 de março de 2005

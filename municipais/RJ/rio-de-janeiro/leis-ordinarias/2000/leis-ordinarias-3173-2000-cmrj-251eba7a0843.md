@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/25
 sha256_fonte: "930e41e3735675ed0cf49ea2135156c1180ad2e1d249cdd43e94ec0e33979cd6"
 sha256_texto: "bde482205ae9cc161d433777460bac2221206b4255af77189af2c18d6170795f"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 3173, de 29 de dezembro de 2000

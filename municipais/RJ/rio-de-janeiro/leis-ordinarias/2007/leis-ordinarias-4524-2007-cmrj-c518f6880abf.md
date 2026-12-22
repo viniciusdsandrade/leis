@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/C5
 sha256_fonte: "ad60329e033274e41345dde5e1c3732af97db53facc5fe96ed8d8746f0c87da4"
 sha256_texto: "da1a426a4f36149908aac669e8443199df20d4486f38f731a457071b1f530709"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 4524, de 11 de junho de 2007

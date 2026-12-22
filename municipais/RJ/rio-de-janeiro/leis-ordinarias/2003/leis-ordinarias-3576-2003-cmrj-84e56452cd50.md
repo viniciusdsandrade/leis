@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/84
 sha256_fonte: "26839f94db8eb30e9df20621ba2f5fdb2724b384be09aada2cc594fd09773af6"
 sha256_texto: "f4366bb8361ffc39411320fa65adfddff8cea51f5d6b099e4f5defb6579f2486"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 3576, de 6 de junho de 2003

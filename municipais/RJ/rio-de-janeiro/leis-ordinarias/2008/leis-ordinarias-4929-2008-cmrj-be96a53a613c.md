@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/BE
 sha256_fonte: "5d5f73e5f1cabc5dc957827da76ba7abcb1032231c1e012daa2dcec6a75dbb21"
 sha256_texto: "25239964ff736f1c0fe7103794650f7fc2fdd2e411b7789a5768b4888cebd27e"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 4929, de 21 de outubro de 2008

@@ -16,6 +16,7 @@ sha256_fonte: "998485a721e083eed13553b26bbe11619c50d632254e60a90ace53220c9faa44"
 sha256_texto: "97c26e63836e5df000dd9563e0128b5bfb07180679ad5eed1ff03c2d74f96f17"
 baixado_em: "2026-10-29"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Ordinária nº 4388, de 28 de agosto de 2006

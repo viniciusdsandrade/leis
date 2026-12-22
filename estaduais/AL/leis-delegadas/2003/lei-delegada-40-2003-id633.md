@@ -10,6 +10,8 @@ publicacao: "DOE"
 fonte: "https://sapl.al.al.leg.br/norma/633"
 arquivo: "https://sapl.al.al.leg.br/media/sapl/public/normajuridica/2003/633/633_texto_integral.pdf"
 baixado_em: 2026-10-13
+situacao: "Revogada pelas Leis nº 6.422, de 17 de dezembro de 2003 e n° 6.448, de 2 de Janeiro de 2004"
+revogada: true
 ---
 # LEI DELEGADA nº 40, de 23 de abril de 2003
 

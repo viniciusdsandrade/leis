@@ -16,6 +16,7 @@ sha256_fonte: "a122c7df1cfdf953992681d9886c9f006c308c6be2f6b116903d39da6376a395"
 sha256_texto: "ce859a8f29c2453119b686169527149c1489e0b95f0da8c6e298da4371a111e5"
 baixado_em: "2026-10-29"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Ordinária nº 3984, de 8 de abril de 2005

@@ -9,7 +9,8 @@ publicacao: "DOE terça-feira, 17 de Maio de 2022"
 versao_texto: "texto do Portal de Legislação da Bahia"
 fonte: "https://www.legislabahia.ba.gov.br/documentos/decreto-no-21406-de-16-de-maio-de-2022"
 baixado_em: 2026-10-16
-revogada: null
+situacao: "Revogado pelo o Art. 1º do Decreto nº 24.470 de 02 de abril de 2026"
+revogada: true
 ---
 # Decreto nº 21406, de 16/05/2022
 

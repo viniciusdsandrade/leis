@@ -16,6 +16,7 @@ sha256_fonte: "2b846ab61d896eaf26c1fbbdd9a8026f8379771d065e7eee806a1d6d5807963e"
 sha256_texto: "a367676288cb2180f00be6a97e149e50706ad4be3d57a355fc30c947948a917b"
 baixado_em: "2026-10-29"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Ordinária nº 3524, de 31 de março de 2003

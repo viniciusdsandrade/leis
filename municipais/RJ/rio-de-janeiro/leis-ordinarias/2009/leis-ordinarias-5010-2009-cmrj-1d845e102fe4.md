@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/1D
 sha256_fonte: "a0f0e7b37239e3393bfa496307f30932150fe779f86463822c444467a4e25105"
 sha256_texto: "75da66bf9d79454b14244e6b266d5f603307017b5f650b4a64adc4c60b2ddc91"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 5010, de 24 de abril de 2009

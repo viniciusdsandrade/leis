@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/DC
 sha256_fonte: "22d2a8abbb2891b01ee25485f4c0e96ada839008f846f8eadc16e284127b9b09"
 sha256_texto: "ab90c8587bc961ff9935574826fa2279e601b2f48f6a7eae2c266b6aa213de69"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 3292, de 31 de outubro de 2001

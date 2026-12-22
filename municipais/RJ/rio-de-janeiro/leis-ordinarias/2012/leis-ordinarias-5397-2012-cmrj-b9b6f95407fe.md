@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/B9
 sha256_fonte: "8f9692ee3af4b2574539d79ef3b179f3ec0587427cf3430cf836a7e3c63f7b79"
 sha256_texto: "266277020e1d5260fae7af735f3a5388afe5aaafbf13bcfeb8e4728b071c4a0a"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 5397, de 8 de maio de 2012

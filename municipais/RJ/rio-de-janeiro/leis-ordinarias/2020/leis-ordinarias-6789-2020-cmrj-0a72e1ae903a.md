@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/0A
 sha256_fonte: "f4820102ae26bbb03eb38c1a19679179bb47e08d24f6d6f0208f093dbe356055"
 sha256_texto: "8d92cfd35201d1d37a671d58b1f6faba8d1e39c18459d98a1d32cbb449a5d467"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 6789, de 28 de outubro de 2020

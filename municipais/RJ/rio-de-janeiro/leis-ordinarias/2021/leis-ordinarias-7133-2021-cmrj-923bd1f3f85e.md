@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/92
 sha256_fonte: "07c5b3a0a29814f208257c7f88c1c24f7d567b42a1ecb5dd28e59ec8696e0177"
 sha256_texto: "57bd1d66e8e9cfa07eb2bd780514b19ba6c95c338680f3d1cb9a985e17f37759"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 7133, de 22 de novembro de 2021

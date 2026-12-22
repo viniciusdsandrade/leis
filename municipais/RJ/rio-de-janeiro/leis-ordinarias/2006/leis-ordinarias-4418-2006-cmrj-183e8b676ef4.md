@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/18
 sha256_fonte: "4be4866070839fb609af53b50d207440f0eda285243f1d7a04993050ea7e2559"
 sha256_texto: "0d6e6fa5504174a7afc5caa82047ac7cf8660b2350c39090d178961a60ec652b"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 4418, de 17 de outubro de 2006

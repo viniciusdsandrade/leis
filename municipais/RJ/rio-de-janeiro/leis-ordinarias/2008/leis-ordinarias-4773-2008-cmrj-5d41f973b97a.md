@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/5D
 sha256_fonte: "cba4b308a56d8dc6cb3d8d19f1a2d40c105f548e9e6a05c350966463feeb42bf"
 sha256_texto: "77adb0ed21d0fb0f5a16d0374f00b079974742f30b0526d616dfcdb5295c5a5f"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 4773, de 28 de janeiro de 2008

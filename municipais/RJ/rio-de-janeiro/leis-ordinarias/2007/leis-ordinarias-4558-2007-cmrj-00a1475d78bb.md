@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/00
 sha256_fonte: "9bfb8bd82542c7f26ea1f359468687f8d5358b50def0624e8c1010f1b5fc7ec4"
 sha256_texto: "c1fc864c21a1eff66db01f3adae8e28346c130e175abae64ee25ac90b68ec807"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 4558, de 18 de julho de 2007

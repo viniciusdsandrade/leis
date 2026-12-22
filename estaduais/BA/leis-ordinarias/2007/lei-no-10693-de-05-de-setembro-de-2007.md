@@ -9,6 +9,8 @@ versao_texto: "texto do Portal de Legislação da Bahia"
 publicacao: ""
 fonte: "https://www.legislabahia.ba.gov.br/documentos/lei-no-10693-de-05-de-setembro-de-2007"
 baixado_em: 2026-10-13
+situacao: "Revogado pela Lei 15.127 de 03 de março de 2026"
+revogada: true
 ---
 # Lei Ordinária nº 10693, de 05/09/2007
 

@@ -16,6 +16,7 @@ sha256_fonte: "cabfd27aadee3404d4135e6750cb84793924f3017c9995bce69086c84b401912"
 sha256_texto: "3864d2e3ae498ff87468b9802ecc7ab4df475aafdc393872eca74f877281f0c2"
 baixado_em: "2026-10-28"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Complementar nº 33, de 28 de novembro de 1997

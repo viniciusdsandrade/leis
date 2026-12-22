@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/32
 sha256_fonte: "8d7206f522361060c14d84600160bee7230420dde5433b3646728dba692ce511"
 sha256_texto: "daebd927ad3fb01a9bca8bcd71f7599032fe1b8c1b4763132fea366b729afa54"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 5177, de 31 de maio de 2010

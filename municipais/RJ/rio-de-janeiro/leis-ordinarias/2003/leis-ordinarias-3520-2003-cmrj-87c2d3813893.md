@@ -16,6 +16,7 @@ sha256_fonte: "1982db95013598e8a46776120c7707e7d6bf0c8bb63dcb10f32f06d3fc96e046"
 sha256_texto: "3f085a0b34964653b157c3e38ba82324fd0c8ceb4be328123c78f8b8a6f1aba7"
 baixado_em: "2026-10-29"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Ordinária nº 3520, de 25 de março de 2003

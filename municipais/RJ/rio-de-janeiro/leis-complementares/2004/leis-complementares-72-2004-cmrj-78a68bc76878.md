@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/78
 sha256_fonte: "6da1501a6ada854a234952d616c778fc6ee0b9a97ef5466a27a15cfe638d77c3"
 sha256_texto: "14c1d4ad573ae96dd2f23341b96a12e6a6161c596bb7aaa9ae89861cd3a00aad"
 baixado_em: "2026-10-28"
-revogada: null
+revogada: true
 ---
 
 # Lei Complementar nº 72, de 27 de julho de 2004

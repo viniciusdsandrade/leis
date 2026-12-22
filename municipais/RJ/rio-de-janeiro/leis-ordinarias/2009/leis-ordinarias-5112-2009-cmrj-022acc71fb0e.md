@@ -16,6 +16,7 @@ sha256_fonte: "ed7a65431d511b450bb6472c1f8af94574a2cc03cf4eb4a49fe30d6da8e9c7e3"
 sha256_texto: "2cc63901eac340ddf478e44d307190ce084494adaa3fff3de4e24dce30ca0a8c"
 baixado_em: "2026-10-29"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Ordinária nº 5112, de 12 de novembro de 2009

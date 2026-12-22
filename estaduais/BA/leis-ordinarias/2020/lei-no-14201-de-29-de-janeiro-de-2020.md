@@ -9,6 +9,8 @@ versao_texto: "texto do Portal de Legislação da Bahia"
 publicacao: "DOE quinta-feira, 30 de Janeiro de 2020"
 fonte: "https://www.legislabahia.ba.gov.br/documentos/lei-no-14201-de-29-de-janeiro-de-2020"
 baixado_em: 2026-10-13
+situacao: "Revogado pelo Art. 1º da Lei nº 14.915 de 27 de maio de 2025"
+revogada: true
 ---
 # Lei Ordinária nº 14201, de 29/01/2020
 

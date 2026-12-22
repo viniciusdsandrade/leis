@@ -9,7 +9,8 @@ publicacao: "DOE sexta-feira, 25 de Março de 2022"
 versao_texto: "texto do Portal de Legislação da Bahia"
 fonte: "https://www.legislabahia.ba.gov.br/documentos/decreto-no-21259-de-24-de-marco-de-2022"
 baixado_em: 2026-10-16
-revogada: null
+situacao: "Revogado pelo Decreto 22.837 de 23 de maio de 2024"
+revogada: true
 ---
 # Decreto nº 21259, de 24/03/2022
 

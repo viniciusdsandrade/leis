@@ -16,6 +16,7 @@ sha256_fonte: "b0d4581b3bc259e2ccdb14ac7947293d84d198763cdf72767f942cc2db96ceb6"
 sha256_texto: "4c0ea2f2c150f1e39aa855d6fcf4599a4a81f48d04e9feb31cbb449d364c677d"
 baixado_em: "2026-10-29"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Ordinária nº 5365, de 27 de março de 2012

@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/B0
 sha256_fonte: "f1da0b0d4b0a2c6ceb728b2894389312fe5e40d86792b3d07491f48666ab9993"
 sha256_texto: "f37a1b0044710f814bbc5ff5bd73d753748ae60959ddc6ef87c2a4afb7d766be"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 4173, de 1 de setembro de 2005

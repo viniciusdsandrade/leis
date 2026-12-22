@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/31
 sha256_fonte: "0134f67f1a4bda681765c30702b01963d0ea06367195c6157a6b0ea5417b66c4"
 sha256_texto: "f4f9d0106f10b5c9613ba76c64a3d6d9f89727b126c1b1692d2411bb8d9598e5"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 3761, de 27 de maio de 2004

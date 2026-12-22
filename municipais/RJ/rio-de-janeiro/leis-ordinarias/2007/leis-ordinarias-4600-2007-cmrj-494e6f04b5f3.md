@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/49
 sha256_fonte: "14175c34a5c8b9e10f9f89df07e02ecfefe24b8122667f54bc45151ee886d950"
 sha256_texto: "a796d17f524f24a874362a314dfcecc13595802f82fdd2214d780ca1c7ef88bd"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 4600, de 25 de setembro de 2007

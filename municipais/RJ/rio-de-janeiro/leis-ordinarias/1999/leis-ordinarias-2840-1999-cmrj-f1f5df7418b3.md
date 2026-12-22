@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/F1
 sha256_fonte: "618ff486b4eb49a786c59e2d6486aff5a52378edb561b7407cf6149562a1eb17"
 sha256_texto: "11605dccc70c6b0e37b104f53707b2815cee0884f4540ab9ef657220f626bbbf"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 2840, de 22 de julho de 1999

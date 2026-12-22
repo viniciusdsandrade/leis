@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/C8
 sha256_fonte: "34819e2dd827d3213c200a96bb3d04213a14be2aa9dd8b57cb5e7524e2f214a5"
 sha256_texto: "0fac271486cfab2b37fee1a49f590b5972f0be397776e70f6afbd7d10130f7a9"
 baixado_em: "2026-10-28"
-revogada: null
+revogada: true
 ---
 
 # Lei Complementar nº 260, de 22 de maio de 2023

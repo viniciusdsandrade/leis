@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/3E
 sha256_fonte: "fa81246cd7b58e5c817b62bcdecfd45846c1ea1e673d0ccb14b5d062de144d78"
 sha256_texto: "f27512b7a6d51913e7e3efe1146bec46a404df3b42d6fc5315d2ea960a67ed9e"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 2748, de 23 de março de 1999

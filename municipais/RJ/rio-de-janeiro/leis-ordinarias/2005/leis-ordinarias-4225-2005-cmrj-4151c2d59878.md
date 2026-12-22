@@ -16,6 +16,7 @@ sha256_fonte: "1cdb5c12b4be5fc756dff11aff957d55ca87383de59ad44c25d457b77a98b288"
 sha256_texto: "bbdf7b198df0bf072c0a1a366d19daf4fe696fdcfd34aacfd1c0668db770ff81"
 baixado_em: "2026-10-29"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Ordinária nº 4225, de 27 de outubro de 2005

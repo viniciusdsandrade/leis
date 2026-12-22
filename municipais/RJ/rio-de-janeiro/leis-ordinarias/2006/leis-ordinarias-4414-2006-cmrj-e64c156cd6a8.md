@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/E6
 sha256_fonte: "4505ab8da10dda2476d132105ad81085bc653f1a7cb75b859a4a11877a7954fe"
 sha256_texto: "88541d81e5275c50773951d05c3bc5a2d02b52fc1a720d9235fc0a6059e744ff"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 4414, de 26 de setembro de 2006

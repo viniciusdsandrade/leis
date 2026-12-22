@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/77
 sha256_fonte: "6fe4348c24e092d5cbf5146e3b45f092039c911078e2be7e4a7a65ec7d0f9edc"
 sha256_texto: "8f1b91e61c48c530957269abf9f73571cc0f0ccdb53ac9434641ba3fc3de8190"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 3877, de 15 de dezembro de 2004

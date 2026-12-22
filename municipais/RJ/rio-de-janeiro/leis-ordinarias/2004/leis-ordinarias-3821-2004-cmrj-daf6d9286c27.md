@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/DA
 sha256_fonte: "f68db34f641063409f106cddff16c9a7b6236491d8fc124fa6696e2d3d42748c"
 sha256_texto: "22676c870705110e8e223b44e0838b5902f151edf9ab17858629c18dfd4689f6"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 3821, de 17 de agosto de 2004

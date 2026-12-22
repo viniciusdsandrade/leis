@@ -16,6 +16,7 @@ sha256_fonte: "8b17b02acf72b37b744fd5f29492129c2715301301654027d77f6147eb4e8986"
 sha256_texto: "9e46b9be9443749b5530e800400ac89969a11d7663076c5dfb5f625da3cab2fe"
 baixado_em: "2026-10-29"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Ordinária nº 6768, de 31 de agosto de 2020

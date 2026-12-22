@@ -5,7 +5,6 @@ tipo: "Convênio ICM"
 numero: "23"
 data: 1975-11-05
 ementa: "Estende os benefícios do Convênio ICM 09/75 às subcontratações."
-revogada: null
 situacao_fonte: "Revogado a partir de 27.12.83 pelo Conv. ICM 26/83."
 versao_texto: "texto do portal do CONFAZ (www.confaz.fazenda.gov.br), com as notas de alteração, prorrogação e revogação que o portal acrescenta ao ato; não substitui a publicação no Diário Oficial da União"
 publicacao: "Publicado no DOU de 13.11.75."
@@ -13,6 +12,8 @@ data_publicacao: "1975-11-13"
 fonte: "https://www.confaz.fazenda.gov.br/legislacao/convenios/1975/CV023_75"
 sha256_html_fonte: "3e4e7ed1d02678a193bbcfbacacbcb97dd291275aadad225765beacc36f793cd"
 baixado_em: 2026-11-23
+situacao: "Revogado a partir de 27.12.83 pelo Conv. ICM"
+revogada: true
 ---
 # Convênio ICM nº 23, de 5 de novembro de 1975
 

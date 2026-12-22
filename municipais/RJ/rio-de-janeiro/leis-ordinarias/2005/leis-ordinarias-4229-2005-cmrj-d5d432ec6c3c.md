@@ -16,6 +16,7 @@ sha256_fonte: "090987d01238f084711692d46123e5917e7a46b633a21992d3b555a21278933e"
 sha256_texto: "9e15dad7f7580cd49103eec04b382da748f8e62d853bec0b2d4d9093dd6cdd69"
 baixado_em: "2026-10-29"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Ordinária nº 4229, de 27 de outubro de 2005

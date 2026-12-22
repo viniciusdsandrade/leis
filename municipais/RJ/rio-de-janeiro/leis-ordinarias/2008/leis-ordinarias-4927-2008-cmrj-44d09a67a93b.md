@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/44
 sha256_fonte: "81de2b095018bae8b952da0ac3d9f8ff81c8e58b243e9c50bb5a2ad8e24ec9df"
 sha256_texto: "22d9a1ceacc6b6cd5b3da8facf50055d03e19f75727555e42c5c97997460d8f1"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 4927, de 21 de outubro de 2008

@@ -9,6 +9,8 @@ versao_texto: "texto do Portal de Legislação da Bahia"
 publicacao: ""
 fonte: "https://www.legislabahia.ba.gov.br/documentos/lei-no-7027-de-29-de-janeiro-de-1997"
 baixado_em: 2026-10-13
+situacao: "Revogada pelo art. 46 da Lei nº 8.647, de 29 de julho de 2003"
+revogada: true
 ---
 # Lei Ordinária nº 7027, de 29/01/1997
 

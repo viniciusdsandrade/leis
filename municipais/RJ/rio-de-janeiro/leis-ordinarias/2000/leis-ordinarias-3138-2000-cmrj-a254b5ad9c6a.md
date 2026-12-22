@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/A2
 sha256_fonte: "d7c68bf20653686741803883aae608cdf9787c3c58b17aa72304ad02cd9c2a2c"
 sha256_texto: "e5be3ec045535ee708b2465237d30661794de8b76145f3e6fc01d3719b7232be"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 3138, de 5 de dezembro de 2000

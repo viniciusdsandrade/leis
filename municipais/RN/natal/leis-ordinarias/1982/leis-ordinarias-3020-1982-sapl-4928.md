@@ -14,6 +14,8 @@ fonte_texto: "https://sapl.natal.rn.leg.br/media/sapl/public/normajuridica/1982/
 sha256_fonte: "e7c4a2b0bd279c30ecb0ee0bdb3796bcb46374461b61105ec42c0efb553dee12"
 sha256_texto: "f7b8a11934ca672a4b71baa5a477a5970ce8cebf6950de313fba5f3e0a94a469"
 baixado_em: "2026-12-22"
+situacao: "Revogada pela Lei nº 3.741, de 10 de novembro de 1988"
+revogada: true
 ---
 
 # LEI ORDINÁRIA nº 3.020, de 06 de dezembro de 1982

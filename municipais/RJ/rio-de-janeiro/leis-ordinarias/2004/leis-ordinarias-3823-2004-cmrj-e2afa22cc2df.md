@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/E2
 sha256_fonte: "9b5c507875bc89de46e69491e9e44d918981af735a91e077a7f6f53d237a3dba"
 sha256_texto: "2ad1cee35fdb27b230dd71e609b5a062cb3fa7419a21e17602bf48187615db44"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 3823, de 26 de agosto de 2004

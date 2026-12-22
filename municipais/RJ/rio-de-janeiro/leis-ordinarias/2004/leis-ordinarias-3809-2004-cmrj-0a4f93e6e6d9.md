@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/0A
 sha256_fonte: "94f3a9988fa63ec5df3d5a1b766eceee80406a710f5516f0ead62182b55485c1"
 sha256_texto: "cbe84b51ff98ccd57a05c858601c823a25c54fe0c86b8af6e830ab30d62126b3"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 3809, de 26 de julho de 2004

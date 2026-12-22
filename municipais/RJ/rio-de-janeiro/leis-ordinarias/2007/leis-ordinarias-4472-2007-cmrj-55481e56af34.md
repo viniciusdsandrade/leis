@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/55
 sha256_fonte: "24bd4f5bcc23be2604f13b135e6e021b4c1ee4146586ceb02361d3ca745f7841"
 sha256_texto: "f7dfc4c0c7c3c96cde465293fd7d0c3a5b7e54770332ac3f98e124cf8475ae76"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 4472, de 16 de janeiro de 2007

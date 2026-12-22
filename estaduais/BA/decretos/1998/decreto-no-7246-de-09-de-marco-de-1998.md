@@ -9,6 +9,8 @@ publicacao: ""
 versao_texto: "texto do Portal de Legislação da Bahia"
 fonte: "https://www.legislabahia.ba.gov.br/documentos/decreto-no-7246-de-09-de-marco-de-1998"
 baixado_em: 2026-10-16
+situacao: "Revogado pelo art. 3º do Decreto nº 7.823, de 09 de outubro de 2000"
+revogada: true
 ---
 # Decreto nº 7246, de 09/03/1998
 

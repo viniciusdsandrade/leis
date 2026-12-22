@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/A7
 sha256_fonte: "9041e24fdbe079ad40191dd5eecfd4294105be402a85813edd557aef551e8d73"
 sha256_texto: "6eabc5146577335462d600720bd1097e933b5b6db34646aafa7d7cb2ea2501be"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 7203, de 21 de dezembro de 2021

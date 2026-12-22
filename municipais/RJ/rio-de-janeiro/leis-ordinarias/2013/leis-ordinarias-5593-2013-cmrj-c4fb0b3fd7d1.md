@@ -16,6 +16,7 @@ sha256_fonte: "e497f9bb69625973b161b1812fa33e278a609d9fb9e48cf8026670c3cae84547"
 sha256_texto: "d76ee71e2a129e1f641afd05cd60950daa0ad43529d1446569116e556e40991b"
 baixado_em: "2026-10-29"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Ordinária nº 5593, de 13 de junho de 2013

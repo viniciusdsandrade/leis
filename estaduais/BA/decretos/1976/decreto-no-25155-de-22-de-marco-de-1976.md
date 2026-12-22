@@ -9,6 +9,8 @@ publicacao: ""
 versao_texto: "texto do Portal de Legislação da Bahia"
 fonte: "https://www.legislabahia.ba.gov.br/documentos/decreto-no-25155-de-22-de-marco-de-1976"
 baixado_em: 2026-10-16
+situacao: "Revogado pelo 27.187 de 25 de janeiro de 1980"
+revogada: true
 ---
 # Decreto nº 25155, de 22/03/1976
 

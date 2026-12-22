@@ -9,6 +9,8 @@ versao_texto: "texto do Portal de Legislação da Bahia"
 publicacao: ""
 fonte: "https://www.legislabahia.ba.gov.br/documentos/lei-no-12604-de-14-de-dezembro-de-2012"
 baixado_em: 2026-10-13
+situacao: "Revogada pelo art. 5º da Lei nº 12.912 , de 11 de outubro de 2013"
+revogada: true
 ---
 # Lei Ordinária nº 12604, de 14/12/2012
 

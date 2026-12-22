@@ -16,6 +16,7 @@ sha256_fonte: "e5e524b7f432ab8783c30707a28c8c44df951c990511da2086060f5a911a5b63"
 sha256_texto: "835ab72cf65fed6cf9fc7c779ce93e8f9854e5285f198013c4983967b4f69bc8"
 baixado_em: "2026-10-29"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Ordinária nº 5694, de 27 de março de 2014

@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/93
 sha256_fonte: "f87ade38691b6eb0fe78b4e19fd6432500641828bb59a1dabe9b30d63d99dcaa"
 sha256_texto: "5fe16b60ed630e4766883b64ac5f42d7f94da8d646fe3443114b7adaf905f026"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 3865, de 2 de dezembro de 2004

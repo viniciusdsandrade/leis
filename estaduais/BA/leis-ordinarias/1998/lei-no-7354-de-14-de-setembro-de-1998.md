@@ -9,6 +9,8 @@ versao_texto: "texto do Portal de Legislação da Bahia"
 publicacao: ""
 fonte: "https://www.legislabahia.ba.gov.br/documentos/lei-no-7354-de-14-de-setembro-de-1998"
 baixado_em: 2026-10-13
+situacao: "Revogada pelo art. 16 da Lei nº 8.194, de 21 de janeiro de 2002"
+revogada: true
 ---
 # Lei Ordinária nº 7354, de 14/09/1998
 

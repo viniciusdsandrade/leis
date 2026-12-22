@@ -16,6 +16,7 @@ sha256_fonte: "e4f96aefb59694d41fbe1bc617396e0127fbf814a04ef16ca6607d4ea4652f07"
 sha256_texto: "213175be1cb2d4551a4382fd0d6e6a65bbeccaa05ec4bd6a0c7f2ea30c7c22ed"
 baixado_em: "2026-10-29"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Ordinária nº 6663, de 1 de novembro de 2019

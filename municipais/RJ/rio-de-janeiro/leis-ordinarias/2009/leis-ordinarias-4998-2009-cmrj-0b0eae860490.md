@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/0B
 sha256_fonte: "bf164660e044ace506f4bddc49c9201aa4d209d7287384de7ba9a15ae0ed386b"
 sha256_texto: "2737f8a47b5c2b5d484ab619a90bb1ac28821a2055ddeb5e44fe1798b30c6f26"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 4998, de 14 de abril de 2009

@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/A4
 sha256_fonte: "d97c2f755aa35c5e2eb4ef01a4050bf9d609c881c3e7a916440ccc7e73a3b505"
 sha256_texto: "d4a68ff6534c98a91207d211cc062dd8594fcc23c5cb52c7bd864d24a69ee845"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 4375, de 19 de junho de 2006

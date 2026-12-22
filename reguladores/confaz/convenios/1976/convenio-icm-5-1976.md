@@ -5,13 +5,14 @@ tipo: "Convênio ICM"
 numero: "5"
 data: 1976-03-18
 ementa: "Dispõe sobre operações com café cru."
-revogada: null
 versao_texto: "texto do portal do CONFAZ (www.confaz.fazenda.gov.br), com as notas de alteração, prorrogação e revogação que o portal acrescenta ao ato; não substitui a publicação no Diário Oficial da União"
 publicacao: "Publicado no DOU de 24.03.76. Ratificação Nacional DOU de 14.04.76 pelo Ato Declaratório AP 06/76 . Alterado pelo Conv. ICM 13/76 , 07/81 , 13/83 , 01/85 , 18/85 , 07/86 , 29/86 , 64/86 , 27/87 . Ver Protoc. AE-9/72 , ICM 07/80 , 02/84 , 01/85 , 02/85 , 09/85 , 14/88 . Ver Conv. ICM 01/85 , que convalida o Prot. ICM 05/76 , efeitos a partir de 03.04.85. Ver Conv. ICM 07/86 , 16/87 . Ver Conv. ICM 27/87 , que estabelece regras complementares na sua cláusula segunda. Ver Conv. ICM 62/87 , que estabelece condições para a aplicação das disposições previstas no \"caput\" da cláusula primeira. Ver Conv. ICM 45/88 , que trata do ICM incidente sobre a cota de contribuição. Ver Conv. ICM 58/88 , que trata do ICM incidente sobre a cota de contribuição e sobre o DRDV. Revogado pelo Conv. ICMS 15/90 , efeitos a partir de 01.07.90."
 data_publicacao: "1976-03-24"
 fonte: "https://www.confaz.fazenda.gov.br/legislacao/convenios/1976/CV005_76"
 sha256_html_fonte: "34ba55d6c74dcd30481f2e861231320d985f992ac14c5672f4c73ab8d3df695a"
 baixado_em: 2026-11-23
+situacao: "Revogado pelo Conv. ICMS 15/90 , efeitos a partir de 01.07.90"
+revogada: true
 ---
 # Convênio ICM nº 5, de 18 de março de 1976
 

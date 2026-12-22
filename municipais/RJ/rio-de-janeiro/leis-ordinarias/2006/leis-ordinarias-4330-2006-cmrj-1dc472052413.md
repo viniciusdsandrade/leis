@@ -16,6 +16,7 @@ sha256_fonte: "f5601abdf400322b415b27e51479acc43a1b72d413e8a4d6cbbdbdbb58abb8f7"
 sha256_texto: "898f0ebfb543292964010ce711e6a4816a93b2fabc9cc093d24ccdb2554cde73"
 baixado_em: "2026-10-29"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Ordinária nº 4330, de 10 de maio de 2006

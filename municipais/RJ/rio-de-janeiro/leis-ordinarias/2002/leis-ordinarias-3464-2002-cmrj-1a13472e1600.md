@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/1A
 sha256_fonte: "97b8dea2baade46ae298d63c413487710a43bd75a1e04f9c9c075d86791242f6"
 sha256_texto: "8495ac1743eaacf8483f3759365bff4f8da055a57bd0cf291eff72cf81d43455"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 3464, de 11 de dezembro de 2002

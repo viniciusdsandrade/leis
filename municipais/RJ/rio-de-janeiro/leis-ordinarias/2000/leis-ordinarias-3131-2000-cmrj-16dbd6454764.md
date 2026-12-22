@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/16
 sha256_fonte: "0c7d5ef26f805222ea34043eac7fec3feb303e77618deb75e4c6b856288987ae"
 sha256_texto: "a8c4e80b50c485f6fd6ec8ddb84c87e3cdda2b66dd7f26a410f5cd4d2935f895"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 3131, de 5 de dezembro de 2000

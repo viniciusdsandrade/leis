@@ -5,7 +5,6 @@ tipo: "Ajuste SINIEF"
 numero: "16"
 data: 2020-07-30
 ementa: "Altera o Convênio s/nº, de 15 de dezembro de 1970, e o Ajuste SINIEF 27/19, de 13 de dezembro de 2019."
-revogada: null
 situacao_fonte: "Revogado, a partir de 01.06.22, pelo Ajuste SINIEF 03/22."
 versao_texto: "texto do portal do CONFAZ (www.confaz.fazenda.gov.br), com as notas de alteração, prorrogação e revogação que o portal acrescenta ao ato; não substitui a publicação no Diário Oficial da União"
 publicacao: "Publicado no DOU de 03.08.2020 pelo Despacho 55/20."
@@ -13,6 +12,8 @@ data_publicacao: "2020-08-03"
 fonte: "https://www.confaz.fazenda.gov.br/legislacao/ajustes/2020/ajuste-sinief-16-20"
 sha256_html_fonte: "50b88a106031970a848e69dde6ecab15b18d93e7bf8fbb8ca47ffc074c476853"
 baixado_em: 2026-11-23
+situacao: "Revogado, a partir de 01.06.22, pelo Ajuste SINIEF 03/22"
+revogada: true
 ---
 # Ajuste SINIEF nº 16, de 30 de julho de 2020
 

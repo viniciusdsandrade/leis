@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/7C
 sha256_fonte: "633921a956d0a1f5f62453e9d0a6cfd766ee167d2ab2c417e76d76585f04e7c0"
 sha256_texto: "9f46b83eb205ea1e2d9926630b6127e7cbfc3d01f99ae4ee5493003754bbe628"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 4729, de 20 de dezembro de 2007

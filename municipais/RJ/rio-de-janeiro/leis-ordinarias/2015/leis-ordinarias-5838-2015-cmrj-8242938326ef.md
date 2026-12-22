@@ -16,6 +16,7 @@ sha256_fonte: "caf0395ce400124a76934919e73c6b61632f233dd8b9ef8d603053f2560fa12f"
 sha256_texto: "611edb88a2f18012e15a2172b609fe34e9774cbc100b90345ead074c0b022673"
 baixado_em: "2026-10-29"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Ordinária nº 5838, de 12 de março de 2015

@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/35
 sha256_fonte: "eb6c6299660e452eec08791d7464fa2e2171cbeab9dc701a85c17a1ce20a392e"
 sha256_texto: "53caa80d3cc5fb81a8a4aa9b7d4b6a3220ef3d1cf365bc909a140063d1fb9cc8"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 4259, de 9 de janeiro de 2006

@@ -16,6 +16,7 @@ sha256_fonte: "7b8bdcf7e4663ab45e68b812b2bd7f940b5eea70854ea55c1c6d6ab3aed39444"
 sha256_texto: "ae57e926a730f5fa396489f01c7a3bb122be134a60b368dba4998270278b2cc3"
 baixado_em: "2026-10-29"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Ordinária nº 5835, de 29 de dezembro de 2014

@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/50
 sha256_fonte: "0e78d29c690239e017e215d48c36295205b8c05f88ffb829d5f605a4b0a10b9d"
 sha256_texto: "3ca191efa274d6c3c01ea4943e1c0449e161a54db230bee87932a89416304527"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 2503, de 26 de novembro de 1996

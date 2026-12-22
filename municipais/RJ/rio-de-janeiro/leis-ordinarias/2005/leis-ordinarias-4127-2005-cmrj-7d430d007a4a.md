@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/7D
 sha256_fonte: "3317af1c79a31a370a8d581fe2c2de3f67441a2ef92221de98871a05858a88d5"
 sha256_texto: "c5513e596aa7990c25a8ffdc20a416deb6a86614199a33e9e5db21bddb960233"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 4127, de 12 de julho de 2005

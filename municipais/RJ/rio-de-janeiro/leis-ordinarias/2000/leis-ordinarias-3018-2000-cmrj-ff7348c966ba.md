@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/FF
 sha256_fonte: "f233daa1302040e9290eb4ecd2d2bebe2ea381d218ed5230f998d68567424fd9"
 sha256_texto: "506eb3cdbd49cbdf22a2cf6aeded1d75678f265f67eb0d0a15d5c68d67534bc1"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 3018, de 27 de abril de 2000

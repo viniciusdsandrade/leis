@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/A3
 sha256_fonte: "50933b948c0377811aa3b17f9d2b9a8816c41b87ba64e640aed5236823a388d0"
 sha256_texto: "32736370175247f8d9b1c4f57c0d540b9dd5885e5935924a5a157760b208dee1"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 4703, de 6 de novembro de 2007

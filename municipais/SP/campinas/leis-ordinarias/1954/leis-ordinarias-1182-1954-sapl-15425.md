@@ -13,6 +13,8 @@ fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/19
 sha256_fonte: "8206d515adc09b0957af1137869c8c3bcfd5942a3048e1bfa4a319979be48892"
 sha256_texto: "2f107b6a839e9fd057e8ee762bcaf6fe8656dc6e9e144804cc07df54d561af1e"
 baixado_em: "2026-10-30"
+situacao: "Revogada pela Lei nº 3961/70"
+revogada: true
 ---
 
 # Lei nº 1.182, de 23 de agosto de 1954

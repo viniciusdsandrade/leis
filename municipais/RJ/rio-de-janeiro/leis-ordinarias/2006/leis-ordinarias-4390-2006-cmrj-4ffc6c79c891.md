@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/4F
 sha256_fonte: "00ab0c5047caa877f3d799272173d6baa954c23faa42e9c6cb1e6cc8cd619706"
 sha256_texto: "49bd2115d8b0a8efcf16e8792548c6a2ffdcd214244ecef832a6a7492a71db0e"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 4390, de 5 de setembro de 2006

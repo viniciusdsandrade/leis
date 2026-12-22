@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/BE
 sha256_fonte: "0c1ba97d3a1d0f366bd3daa6372241c9524a17cba77e4189dc4908b376d10eaa"
 sha256_texto: "98276a925753ed43aa312bdce2bd0ad51e8852d961f9fdfeb8b5fd5a1e02269d"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 2979, de 11 de janeiro de 2000

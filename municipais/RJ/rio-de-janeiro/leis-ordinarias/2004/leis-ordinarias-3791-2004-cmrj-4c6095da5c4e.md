@@ -16,6 +16,7 @@ sha256_fonte: "458067921a3fcd206beacc901fe1ba544520502260e686360e8665efe73f9186"
 sha256_texto: "f0b5283c63a369d9962c25db4e277b8bb7829072d1e66864c0d85d936d601d09"
 baixado_em: "2026-10-29"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Ordinária nº 3791, de 1 de julho de 2004

@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/B2
 sha256_fonte: "7be738cdf024b8161a78c06ea717e11bd3a87c9aeedee47cf3d6dc5783c11df2"
 sha256_texto: "5c7b9311d4b71b790e4372dfa27dc414a486b73a401d2d83ca475c0628f4844d"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 7201, de 21 de dezembro de 2021

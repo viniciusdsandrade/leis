@@ -16,6 +16,7 @@ sha256_fonte: "ef9d547ff4aa8ba6a6f741b062e4ca8c597e7eff2b9e23c7ca7007089617d2db"
 sha256_texto: "519333cd252beb24034bd3956eaf36622b4e141d4d0cca2c24bee7c9b5b0c768"
 baixado_em: "2026-10-29"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Ordinária nº 7258, de 17 de março de 2022

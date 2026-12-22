@@ -16,6 +16,7 @@ sha256_fonte: "4dd3210d92b2d3b595c448d6e3a7281c931c89ff5f8281e3a9f5f1075aee947d"
 sha256_texto: "e3b6f44b4df36b445a84442ed9383b5638e96c9c28c2df657130f9b606f26bef"
 baixado_em: "2026-10-29"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Ordinária nº 4654, de 26 de setembro de 2007

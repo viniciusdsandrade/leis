@@ -16,6 +16,7 @@ sha256_fonte: "23e1d070bdc075bcd432342f98bd603c9c50aefecbad4f8202f0a3c9ff296580"
 sha256_texto: "b014ee463349fd5f068d770c14ea4c45ec7d518bc6de25815383d24adef6bc2b"
 baixado_em: "2026-10-29"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Ordinária nº 3721, de 16 de março de 2004

@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/22
 sha256_fonte: "4be26aec0cfb87254aa03096433bb80eed213488ec5367e63c39c5c02bb29413"
 sha256_texto: "9146637e6dafc73bc152442edb9afea152dc164ebbf2304d369ff98fda82c42b"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 3817, de 28 de julho de 2004

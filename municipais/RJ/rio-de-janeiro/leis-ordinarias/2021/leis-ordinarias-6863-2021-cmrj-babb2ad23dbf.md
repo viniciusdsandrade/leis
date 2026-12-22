@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/BA
 sha256_fonte: "a672cce4b898fd8ef71b4271204962812d3f2a0e0e5d5b6aa93e2ddfe1a45fac"
 sha256_texto: "2365546e2802a161f65715f20d1aa50055c15f388ae42d0add3bca2934dbba07"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 6863, de 22 de abril de 2021

@@ -16,6 +16,7 @@ sha256_fonte: "ee4f6f4e44380eadac6ce99ddccfb2e2fd5701c12c73a75ca3dc74a06b936ec0"
 sha256_texto: "0b68b35bb73ddc399067be7e662a0e6d9560aef2a68690892ac07ed16c0e7566"
 baixado_em: "2026-10-29"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Ordinária nº 4872, de 9 de julho de 2008

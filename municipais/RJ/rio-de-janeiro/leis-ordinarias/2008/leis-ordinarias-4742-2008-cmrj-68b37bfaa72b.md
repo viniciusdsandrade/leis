@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/68
 sha256_fonte: "76cb4ad41e1db60d6a2218100045ba9880c10490d3d03d96043fc9f066d591d8"
 sha256_texto: "7ba9785f4cde7ae94df77fa8f88952e0ad576fa941cea58041c856e86d1774c3"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 4742, de 7 de janeiro de 2008

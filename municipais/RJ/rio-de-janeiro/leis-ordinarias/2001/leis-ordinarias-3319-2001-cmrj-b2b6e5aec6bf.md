@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/B2
 sha256_fonte: "5ca6b457399a5f013cd389b32577b922e336e99513ab2ae30e502d1541a30ea9"
 sha256_texto: "e35e4172907dc57ca9023ceaf59f37f05abb8382fc3691c833c8fc437e88c7ad"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 3319, de 10 de dezembro de 2001

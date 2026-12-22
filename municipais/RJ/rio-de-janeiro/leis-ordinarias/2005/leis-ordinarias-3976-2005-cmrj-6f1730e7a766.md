@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/6F
 sha256_fonte: "e31359a831046c1b6a49c53dcd42f050f0150fb20bba5bc801bebb19013b9c10"
 sha256_texto: "d654bf3873b5b872e25520470ed8faa2c2c215be4b81c15a5df65d31f7ab8cc5"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 3976, de 6 de abril de 2005

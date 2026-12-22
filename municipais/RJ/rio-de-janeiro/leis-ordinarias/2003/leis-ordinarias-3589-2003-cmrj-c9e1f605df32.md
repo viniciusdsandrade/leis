@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/C9
 sha256_fonte: "78fb67c199d98a8bb574f700624bf22ff6314b00f708ab8fe167c3b25c11084d"
 sha256_texto: "ccfcaa14ec17d0a823cf7cf10f5aee774de79599920317f22cfc08dcae9932e4"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 3589, de 17 de junho de 2003

@@ -16,6 +16,7 @@ sha256_fonte: "1b18ca89cccb016313655533a33ab40d5bcc1f5f880a85f018eeb5761422187d"
 sha256_texto: "9bba908c645196bf4e1a4979b4b6396ae6994f62e5287f96666268ca735ff400"
 baixado_em: "2026-10-29"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Ordinária nº 4601, de 25 de setembro de 2007

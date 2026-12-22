@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/2A
 sha256_fonte: "9bd452fcbe59d44ad7be679bbe072d4f47e1758212894be63e8859f1aa59be02"
 sha256_texto: "967ed328148f12f5a03a5721df9252dfda4121b6ae7543684b163eaad81c0949"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 4368, de 31 de maio de 2006

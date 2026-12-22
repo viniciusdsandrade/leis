@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/FB
 sha256_fonte: "7a3d89c3fe067ed8db4b9ac721b7f3710700b54d1d2fcc45c762853117a79628"
 sha256_texto: "46c78e140f914ed88201f0fbc84980b2656af3407ee5f86a5202cbe06e54442b"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 3752, de 18 de maio de 2004

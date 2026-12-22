@@ -16,6 +16,7 @@ sha256_fonte: "f5d559f73dfbbeee6e0c7c00072b781e8e39401279067fcb271d8344c5d637e9"
 sha256_texto: "0a120e21beb9fe9fdb1356d5e6233a2e7acff57e2e253b92fdd42796f421f029"
 baixado_em: "2026-10-29"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Ordinária nº 3381, de 3 de abril de 2002

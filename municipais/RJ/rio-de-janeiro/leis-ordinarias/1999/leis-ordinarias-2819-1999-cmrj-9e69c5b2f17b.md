@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/9E
 sha256_fonte: "e1ab4e6164079896ed8f1e286f370c71bd191a0d13152d9b4e9d565989503692"
 sha256_texto: "524367d357051ff57f4b8c09aefda2096d355348693e8a50c62cee637be636ff"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 2819, de 21 de junho de 1999

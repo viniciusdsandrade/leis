@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/8A
 sha256_fonte: "de6a707b8c8892569afdf5e69f58499d53d0972ca1b637bf368d49a54333d142"
 sha256_texto: "21092d2075d1f763da988688451c4a48d4d0cab7598c5d6ce8487dcce7dede3a"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 4704, de 6 de novembro de 2007

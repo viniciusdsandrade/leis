@@ -10,6 +10,8 @@ publicacao: "DOE"
 fonte: "https://sapl.al.al.leg.br/norma/621"
 arquivo: "https://sapl.al.al.leg.br/media/sapl/public/normajuridica/2003/621/621_texto_integral.pdf"
 baixado_em: 2026-10-13
+situacao: "Revogada pela Lei nº 6.427, de 17 de dezembro de 2003"
+revogada: true
 ---
 # LEI DELEGADA nº 28, de 15 de abril de 2003
 

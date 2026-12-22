@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/3A
 sha256_fonte: "58e64f9d7a69478aa2509d1f2f6203137091069ff751776ac2b1cbe5b50b1f83"
 sha256_texto: "b2996acb009690694f8b11c9b33d1a29d83f54fd09f4985438686b4a9bf5e94b"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 5642, de 18 de dezembro de 2013

@@ -9,6 +9,8 @@ versao_texto: "texto do Portal de Legislação da Bahia"
 publicacao: ""
 fonte: "https://www.legislabahia.ba.gov.br/documentos/lei-no-4694-de-09-de-junho-de-1987"
 baixado_em: 2026-10-13
+situacao: "Revogada pelo art. 14 da Lei nº 8.480, de 24 de outubro de 2002"
+revogada: true
 ---
 # Lei Ordinária nº 4694, de 09/06/1987
 

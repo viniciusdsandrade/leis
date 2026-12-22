@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/08
 sha256_fonte: "e3a2cfbe83bf142f29d0e0ed116924b3596ee0ed1cc37017e65c14ebef76db5c"
 sha256_texto: "cf2ab041a3dd7f401723c8a736d61deb698847667da093500f1e9865bec3e52d"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 4708, de 9 de novembro de 2007

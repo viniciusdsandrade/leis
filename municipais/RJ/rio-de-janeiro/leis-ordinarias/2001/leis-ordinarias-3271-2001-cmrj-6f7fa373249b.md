@@ -16,6 +16,7 @@ sha256_fonte: "17ef741f7bc62a85ca57c43a33215b867c48cf817254245d9edeb3a862861ed3"
 sha256_texto: "81a498fef5a1a3dc1181ba9bb9557cf0d39746ee508294675c33358dcdef484b"
 baixado_em: "2026-10-29"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Ordinária nº 3271, de 30 de agosto de 2001

@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/B6
 sha256_fonte: "9795842454a15ef4366c35c3f3bf0fffcc164414433647bbbdb3322bc32672a8"
 sha256_texto: "a103e5bdd98a0bcba50d3dfe208c629de6c485b056f5a2e63195711157d23229"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 3681, de 7 de novembro de 2003

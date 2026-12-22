@@ -13,6 +13,8 @@ fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/19
 sha256_fonte: "42d8f41535d965be1d77025c6452f6b393be3e08c3bcf7f592afc8732a5cf679"
 sha256_texto: "828f0cc679840e3baa503492e1c1e5ee998a91a02d1d0056055c15cb594dd2e5"
 baixado_em: "2026-10-30"
+situacao: "Revogada pela Lei nº 4782/78"
+revogada: true
 ---
 
 # Lei nº 3.476, de 04 de julho de 1966

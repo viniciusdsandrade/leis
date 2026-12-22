@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/9B
 sha256_fonte: "b0dd96229f5247d41b433cb670627cf15e52814b737777acd484900aa1dc0a5c"
 sha256_texto: "960d1c1800c0e87ef0def5032fb2e0567a22170479569d76eb023e063f3315c2"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 3102, de 13 de setembro de 2000

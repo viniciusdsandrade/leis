@@ -16,6 +16,7 @@ sha256_fonte: "8f54ab8f09a188535e77634f38ddbb5e847286240e1e20ad362bfe635558c096"
 sha256_texto: "efb2131fa37efa89e0750b2f6138519fb13ea387adf1b36d17421fbb59e5ddc9"
 baixado_em: "2026-10-29"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Ordinária nº 4020, de 28 de abril de 2005

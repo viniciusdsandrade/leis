@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/BC
 sha256_fonte: "5cc541a6a9dbb9ccc1c7262693e2851fea6a45cce203d874d604082fd2e57948"
 sha256_texto: "6981fc1157018566e3df1b000a1452507d91ff4e3a0d5b8c9441c82f0ff0d53a"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 5058, de 29 de junho de 2009

@@ -9,6 +9,8 @@ versao_texto: "texto do Portal de Legislação da Bahia"
 publicacao: ""
 fonte: "https://www.legislabahia.ba.gov.br/documentos/lei-no-2521-a-de-23-de-fevereiro-de-1968"
 baixado_em: 2026-10-13
+situacao: "Revogada pelo art. 64 da Lei nº 3.375, de 31 de janeiro de 1975"
+revogada: true
 ---
 # Lei Ordinária nº 2521, de 23/02/1968
 

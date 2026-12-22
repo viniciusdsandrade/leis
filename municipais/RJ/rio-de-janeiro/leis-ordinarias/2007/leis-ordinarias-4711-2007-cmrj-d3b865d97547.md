@@ -16,6 +16,7 @@ sha256_fonte: "b23cc002ce3f0642473065fe064b2b12b2817c19b99303938fa0437d1445e806"
 sha256_texto: "e86ffbbd93cf526f15b6b5114da2c185b3e4f319f0af737bd66163a7b7094ff9"
 baixado_em: "2026-10-29"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Ordinária nº 4711, de 23 de novembro de 2007

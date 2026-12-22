@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/09
 sha256_fonte: "a09488de70c26118b94d9e1f2323afbd85b8e4fb0f52bd04a8c1dac7a66651aa"
 sha256_texto: "a429ca1f36c101ec17dff8c61002325f5744c5ae5b2783cdf7c6ed553e4b898f"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 3448, de 29 de novembro de 2002

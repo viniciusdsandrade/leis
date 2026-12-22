@@ -9,6 +9,8 @@ versao_texto: "texto do Portal de Legislação da Bahia"
 publicacao: ""
 fonte: "https://www.legislabahia.ba.gov.br/documentos/lei-no-2847-de-22-de-outubro-de-1970"
 baixado_em: 2026-10-13
+situacao: "Revogada pelo art. 2º da Lei nº 3.064, de 01 de dezembro de 1972"
+revogada: true
 ---
 # Lei Ordinária nº 2847, de 22/10/1970
 

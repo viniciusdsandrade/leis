@@ -13,6 +13,8 @@ fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/19
 sha256_fonte: "0b86e8edb75e90fe07d39f052bd837cd8d6d4bbb5fb2e4159b97a2c1ab69c694"
 sha256_texto: "79ecad01dec625caef2d6d0b1643110cd8fc2741cb32a050434928952491d9e7"
 baixado_em: "2026-10-30"
+situacao: "Revogada pela Lei nº 3664 – 15/05/1968"
+revogada: true
 ---
 
 # Lei nº 2.969, de 30 de dezembro de 1963

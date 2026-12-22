@@ -16,6 +16,7 @@ sha256_fonte: "4abc27085dc70b89c6742fdef032b773eabeb7e576c6d9ec906ae92e60b6223b"
 sha256_texto: "065c571c1981176816c603197cca095ec411603049334dc1d1e5b221cfd64a59"
 baixado_em: "2026-10-29"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Ordinária nº 5038, de 27 de maio de 2009

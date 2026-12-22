@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/9F
 sha256_fonte: "31284ecd9fcd56bb92dc8eefa0006bc4ca54ce478929c54e95a9b0a621692172"
 sha256_texto: "0b0b2dfbaf04231c7f997e237bc0575684682b7c06e8394dbb34e0223b97045f"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 3403, de 3 de junho de 2002

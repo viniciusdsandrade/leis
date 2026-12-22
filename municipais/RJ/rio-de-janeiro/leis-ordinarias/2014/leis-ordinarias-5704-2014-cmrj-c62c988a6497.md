@@ -16,6 +16,7 @@ sha256_fonte: "a61dd7c98cc1b6e7d884b519950efb0678878d833449133952dcc65c98fcc194"
 sha256_texto: "690c54534014d6f3a139e6f487478a463b054911bc63af2675521ebf412bd10f"
 baixado_em: "2026-10-29"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Ordinária nº 5704, de 31 de março de 2014

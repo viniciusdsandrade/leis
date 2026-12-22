@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/4D
 sha256_fonte: "66e691d161096a910c3a2ce69f36ddf881f14368b23978eb732693e723a5bda5"
 sha256_texto: "b17887a600c0c090bf16bb8cda1a167cd54c605d9f483b286d85c0e67f46ae72"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 5156, de 30 de abril de 2010

@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/AB
 sha256_fonte: "b6ca7650adafffb40065671748a3506bc26c2f4da9bdd4c79381c95604cb109b"
 sha256_texto: "920808b1fc2c77dcd8277435bb2be7304612c187de0ccf2c0b605f3ca80bf46f"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 6957, de 15 de junho de 2021

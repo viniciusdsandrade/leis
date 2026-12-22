@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/15
 sha256_fonte: "5926f800c53ea5f9b5da65231da537c7b59b17390e336aed8f8323be1829eefe"
 sha256_texto: "1ef0dfd35f23f13366e7cf295de4e63ca089dd17b3dd4bda9ab4cc9a6d3c1834"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 4489, de 16 de abril de 2007

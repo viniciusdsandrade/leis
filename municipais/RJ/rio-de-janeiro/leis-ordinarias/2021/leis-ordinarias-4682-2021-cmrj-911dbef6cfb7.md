@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/91
 sha256_fonte: "c727e34d6dcac99ecf9a13ca7d450bb88af5faec4866ccbd2b4e79c91d6bfa5e"
 sha256_texto: "e55d302b317c01cb55518e87f262e7a3bed61cd2d8a9836f623489e416b4e160"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 4682, de 11 de maio de 2021

@@ -16,6 +16,7 @@ sha256_fonte: "3a458c517ba34670c196fcf3064ad6ccdeef34e0625bae298b0c659497ebab01"
 sha256_texto: "01d3cb47418a836d2ba1bc080ba141523f4975b4da783e648fe1f014074bb83c"
 baixado_em: "2026-10-29"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Ordinária nº 3193, de 23 de março de 2001

@@ -9,6 +9,8 @@ versao_texto: "texto do Portal de Legislação da Bahia"
 publicacao: ""
 fonte: "https://www.legislabahia.ba.gov.br/documentos/lei-no-4549-de-30-de-outubro-de-1985"
 baixado_em: 2026-10-13
+situacao: "Revogada pelo art. 303 da Lei Complementar nº 11, de 18 de janeiro de 1996"
+revogada: true
 ---
 # Lei Ordinária nº 4549, de 30/10/1985
 

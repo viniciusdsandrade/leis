@@ -16,6 +16,7 @@ sha256_fonte: "7fb9e1916f3d545e1e4339e6d494c0514a57d560b106dafafbde42333fc6b7ec"
 sha256_texto: "b82ba2218d3fe7a3cae7b4aef08296ed92e57784fdd4f0f90f66233c1b01841b"
 baixado_em: "2026-10-29"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Ordinária nº 7820, de 23 de março de 2023

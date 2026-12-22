@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/EC
 sha256_fonte: "7a26c488fa14a630e8ba1d0710b1c95fbb1afb5659c93b46c120ad78fd7c9637"
 sha256_texto: "804924a542b80408990c1020b8b8ddf49b1b4acce17cef702424c1ead5f1f301"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 4691, de 24 de outubro de 2007

@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/F7
 sha256_fonte: "ab98c973b30c4ee1a513b234fbe1dfa65e5bd2e6e45e1ef54a712c3898ca79dd"
 sha256_texto: "59b48042fcda0c16c32c6fe80f11ec60df4c9ef1bbaeaab63c2aff8ab3c21143"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 3144, de 5 de dezembro de 2000

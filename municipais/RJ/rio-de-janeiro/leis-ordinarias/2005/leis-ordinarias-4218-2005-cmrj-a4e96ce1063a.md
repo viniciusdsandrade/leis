@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/A4
 sha256_fonte: "9894eb40e5fd5aa026b21cca28572aa5a213339bf556b7f876ac262cb86a7cdd"
 sha256_texto: "b7c83f192bdc1df90bd1083221da5acb2b7045318dbe648672208cc6611c4daf"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 4218, de 19 de outubro de 2005

@@ -16,6 +16,7 @@ sha256_fonte: "efa9e218a67126d70a95abcd02ed8eb4eb0b5b60e6d856bc126e1090d275ea4e"
 sha256_texto: "66ba39a2a84f9d5224adc452ca9f631557c36b6d258f20a87c79401a6d9023eb"
 baixado_em: "2026-10-29"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Ordinária nº 4645, de 26 de setembro de 2007

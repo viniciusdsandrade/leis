@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/5C
 sha256_fonte: "1cfbaed544845d880fdc19c13807dcec0451c05d467cf1b5c8de605f8d1e507a"
 sha256_texto: "76b9c77cbd5d143cfe8d7d23253cb014ffbf948bcacdcd3bc38c11a08b91e532"
 baixado_em: "2026-10-28"
-revogada: null
+revogada: true
 ---
 
 # Lei Complementar nº 77, de 28 de abril de 2005

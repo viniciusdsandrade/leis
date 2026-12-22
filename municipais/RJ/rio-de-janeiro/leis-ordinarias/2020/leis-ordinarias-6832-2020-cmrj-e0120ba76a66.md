@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/E0
 sha256_fonte: "977bf9012a21d7717c2540b6a15d43df9721b191e34d123a2215a041ff61f889"
 sha256_texto: "c9f711ab42321ef1735c046c8d18faf8f787766e29571148afe654a308f3390f"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 6832, de 14 de dezembro de 2020

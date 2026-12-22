@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/67
 sha256_fonte: "f5e8adf26245a5ceaa652a00b94cc231148103449f6d75ddac6357e8cf40a23e"
 sha256_texto: "1b7994f821db32a8c3a4509c5bec2b4c5b478aeec6218989e74daa766c0ecd24"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 3983, de 8 de abril de 2005

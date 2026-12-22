@@ -16,6 +16,7 @@ sha256_fonte: "64fe2da3f0d44f4c0609686256e020ab5d16f35ffa482ff3586001f4e8c74af4"
 sha256_texto: "70f3ecccfc08259aa2f11314ff15ccb84cb2161fd760f46d27b1f2f75123eb7d"
 baixado_em: "2026-10-29"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Ordinária nº 7516, de 12 de setembro de 2022

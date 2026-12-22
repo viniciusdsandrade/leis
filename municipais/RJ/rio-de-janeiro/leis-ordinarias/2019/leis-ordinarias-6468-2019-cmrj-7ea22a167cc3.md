@@ -16,6 +16,7 @@ sha256_fonte: "fdef03952ce28bcd8e59256c864112a11f26239bafb6cd72f4864f681bcc79df"
 sha256_texto: "d92ffc524bbda71d8b11485f09531cf886256612de945f202fe0ecdd50b7bd68"
 baixado_em: "2026-10-29"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Ordinária nº 6468, de 8 de janeiro de 2019

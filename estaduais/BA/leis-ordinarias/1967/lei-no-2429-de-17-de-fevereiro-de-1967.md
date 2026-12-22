@@ -9,6 +9,8 @@ versao_texto: "texto do Portal de Legislação da Bahia"
 publicacao: ""
 fonte: "https://www.legislabahia.ba.gov.br/documentos/lei-no-2429-de-17-de-fevereiro-de-1967"
 baixado_em: 2026-10-13
+situacao: "Revogada pelo art. 132 da Lei nº 3.803, de 16 de junho de 1980"
+revogada: true
 ---
 # Lei Ordinária nº 2429, de 17/02/1967
 

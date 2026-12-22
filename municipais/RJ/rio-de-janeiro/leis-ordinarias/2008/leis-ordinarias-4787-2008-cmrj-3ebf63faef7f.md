@@ -16,6 +16,7 @@ sha256_fonte: "1be3dcdd678d54db664a02966ced158c69be2d157f2a3b79e888369d9e0622ce"
 sha256_texto: "83ad18e313814b6fc1a8858a837829768b84fd4db834c717c8019fa65d7462fd"
 baixado_em: "2026-10-29"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Ordinária nº 4787, de 2 de abril de 2008

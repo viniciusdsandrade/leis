@@ -16,6 +16,7 @@ sha256_fonte: "8e54c8f51c7175af855141793f2e39e94a5c365788fcaba80ae5b213d6b9c10c"
 sha256_texto: "cc0186aa96d1f80d25781ce1416366eec88b9e246c41e5db1d293cd69b950bfc"
 baixado_em: "2026-10-29"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Ordinária nº 6298, de 29 de novembro de 2017

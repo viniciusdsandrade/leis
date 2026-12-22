@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/1F
 sha256_fonte: "ce9fefa284ca0baf980e5131a0d5c82645d62139a3e5571131b27a5c16b9d54e"
 sha256_texto: "4881be3899c079676e5279f537d5911883696713d845cc18fe67da12cf60a102"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 4207, de 17 de outubro de 2005

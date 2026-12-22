@@ -16,6 +16,7 @@ sha256_fonte: "86a1cf6c64e0c505aadf49cc21fca89e4b36b121a4f520db0b3a90cd2001b307"
 sha256_texto: "6637bdcb40930b8c5ad617164e2d19f2c78826fec175225abadf3509a80e6f7d"
 baixado_em: "2026-10-29"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Ordinária nº 4715, de 11 de dezembro de 2007

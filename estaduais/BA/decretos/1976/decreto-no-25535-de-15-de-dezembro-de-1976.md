@@ -9,6 +9,8 @@ publicacao: "DOE quinta-feira, 16 de Dezembro de 1976"
 versao_texto: "texto do Portal de Legislação da Bahia"
 fonte: "https://www.legislabahia.ba.gov.br/documentos/decreto-no-25535-de-15-de-dezembro-de-1976"
 baixado_em: 2026-10-16
+situacao: "Revogado pelo Decreto 26.285 de 09 de agosto de 1978"
+revogada: true
 ---
 # Decreto nº 25535, de 15/12/1976
 

@@ -16,6 +16,7 @@ sha256_fonte: "f3cef9f153a6f91319356080d6fe386c377919ed25dba9aac70b730aa01acfe2"
 sha256_texto: "5ef157b7c9f28eb2ac981ff9dfc7a22ff249cfe69b7f61c8fbcfe3d8c39d5eec"
 baixado_em: "2026-10-29"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Ordinária nº 4031, de 11 de maio de 2005

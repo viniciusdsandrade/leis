@@ -13,6 +13,8 @@ fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/19
 sha256_fonte: "b56fc0ec3759cfc7748bc08f18b62b9f193a4574a740829f042e017812fde0cd"
 sha256_texto: "16523c5391c3fca439ae89df6f091cb0ea566db43a3c8e13fbf63e5756e9c056"
 baixado_em: "2026-10-30"
+situacao: "Revogada pela Lei 3.667/17-5-68"
+revogada: true
 ---
 
 # Lei nº 1.212, de 06 de outubro de 1954

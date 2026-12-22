@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/BB
 sha256_fonte: "486a13a0364752942873d8e2b23480d9d337638ca7e9c7ae053e21352d0eca9e"
 sha256_texto: "ce9370225ba3c620631913225d76aaecff03db2c7494ef62327f408b10c9bae4"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 3386, de 22 de abril de 2002

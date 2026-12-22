@@ -10,6 +10,8 @@ publicacao: ""
 fonte: "https://sapl.al.am.leg.br/norma/7553"
 arquivo: "https://sapl.al.am.leg.br/media/sapl/public/normajuridica/2006/7553/7553_texto_integral.pdf"
 baixado_em: 2026-10-13
+situacao: "Revogada pela Lei nº 3656/2011"
+revogada: true
 ---
 # Lei Ordinária nº 3.098, de 13 de dezembro de 2006
 

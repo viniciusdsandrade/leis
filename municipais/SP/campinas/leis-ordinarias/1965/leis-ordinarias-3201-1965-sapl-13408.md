@@ -13,6 +13,8 @@ fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/19
 sha256_fonte: "5db796bfab9e36e545f135a862b77c57b3001fa695c081b9e292a13efc6b35d1"
 sha256_texto: "89f6d405d654aa32df65c7e4c6d7ac6eb68499ddf59dc0ec56579a6b9221b9ec"
 baixado_em: "2026-10-30"
+situacao: "Revogada pela Lei 8442"
+revogada: true
 ---
 
 # Lei nº 3.201, de 07 de janeiro de 1965

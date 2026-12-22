@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/2D
 sha256_fonte: "90b4267ca418ab26a6642e3ddf6c6df498158e0469f6fd832021a5d03a4da457"
 sha256_texto: "64d1c50030102474649799de4b26778bedadd3f6d0be112724b548a8b40f415b"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 3806, de 23 de julho de 2004

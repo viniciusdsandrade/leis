@@ -16,6 +16,7 @@ sha256_fonte: "b3c0ddb534c6b7ed93369f78d739bc29f93cad92fffd06f09afc1613741a0111"
 sha256_texto: "24c19e5b1d543150a13016d52585723294ab0a8e492c19d2ae852225d4f37756"
 baixado_em: "2026-10-29"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Ordinária nº 5948, de 16 de setembro de 2015

@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/C2
 sha256_fonte: "4d4ceb43358ad738f022003546176713f42fd229d74e7ee2edb30202b40e6eee"
 sha256_texto: "e06aafef8a0be2ce5802ef90e669e31112f900acf8527c12a50fe99f2a0a6034"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 3847, de 18 de novembro de 2004

@@ -9,6 +9,8 @@ publicacao: ""
 versao_texto: "texto do Portal de Legislação da Bahia"
 fonte: "https://www.legislabahia.ba.gov.br/documentos/decreto-no-25201-de-03-de-maio-de-1976"
 baixado_em: 2026-10-16
+situacao: "Revogado pelo Decreto 27.688 de 17 de novembro de 1980"
+revogada: true
 ---
 # Decreto nº 25201, de 03/05/1976
 

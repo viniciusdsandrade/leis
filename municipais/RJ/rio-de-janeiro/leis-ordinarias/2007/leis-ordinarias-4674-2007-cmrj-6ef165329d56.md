@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/6E
 sha256_fonte: "9d92911ccd5a78e86f1d15e822c8871671d086da3f159074e27aecf3d39d2d6e"
 sha256_texto: "8567b2ac74d0ac5cace3e5ea939449cd70cead42dacbe576f316f3dc75202e58"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 4674, de 5 de outubro de 2007

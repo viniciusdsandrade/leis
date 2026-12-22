@@ -16,6 +16,7 @@ sha256_fonte: "173ecb2896bd4c342db923692f5eb3bd84e3184deac6fc79f4557a71f6684c16"
 sha256_texto: "1e9254e5d8626575f5f1c0fe9881d6b0b99fc3c4cf9e117ac5f5aca8b93a8531"
 baixado_em: "2026-10-29"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Ordinária nº 5817, de 10 de dezembro de 2014

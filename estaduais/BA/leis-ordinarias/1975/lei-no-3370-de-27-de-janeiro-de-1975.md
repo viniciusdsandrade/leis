@@ -9,6 +9,8 @@ versao_texto: "texto do Portal de Legislação da Bahia"
 publicacao: ""
 fonte: "https://www.legislabahia.ba.gov.br/documentos/lei-no-3370-de-27-de-janeiro-de-1975"
 baixado_em: 2026-10-13
+situacao: "Revogada pelo art. 28 da Lei nº 3.692, de 05 de janeiro de 1979"
+revogada: true
 ---
 # Lei Ordinária nº 3370, de 27/01/1975
 

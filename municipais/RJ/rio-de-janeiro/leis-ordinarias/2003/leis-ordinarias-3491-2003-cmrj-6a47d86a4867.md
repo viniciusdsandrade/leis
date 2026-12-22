@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/6A
 sha256_fonte: "ef1bd3736741b78e817ba047b1161670199b261ad1bdcb608d14d08986237efc"
 sha256_texto: "6b83a86cd5565b93dc2638424a25db1dbd2a50505c40e3164ad4fda74298ff33"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 3491, de 14 de janeiro de 2003

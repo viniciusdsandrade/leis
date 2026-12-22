@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/05
 sha256_fonte: "689c5f689cfcad4297dd5115b69ff3f033a19b1261c76e8897f6f50af985c745"
 sha256_texto: "fcd53ac4bd9b66dcf5d25448623a703323579ee60b5b0e7827bac15db9f69f20"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 4926, de 17 de outubro de 2008

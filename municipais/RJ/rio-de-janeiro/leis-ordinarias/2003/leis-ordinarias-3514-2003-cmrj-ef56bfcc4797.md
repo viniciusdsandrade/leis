@@ -16,6 +16,7 @@ sha256_fonte: "b604cc534880479bbf27f0f421e6ce55dd660e6fe85d3550a8f48c24db3af977"
 sha256_texto: "8d7058711e146265a484c7d885186c909ff1db96ea93a9cba32b7f0f77006c5a"
 baixado_em: "2026-10-29"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Ordinária nº 3514, de 20 de março de 2003

@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/6A
 sha256_fonte: "2fa2fe3993d39118c9159b3291e65a5c506d8deb58989eda8735f6b4b7a09cde"
 sha256_texto: "b300136369b2cf962e58113337e231f2c718f8dcde5839b2b557d14d5c271b57"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 3836, de 10 de setembro de 2004

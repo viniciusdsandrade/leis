@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/4B
 sha256_fonte: "1a32425736766f14c25e085d959f53ad8fb689fe02dfc301f9d5f9b9c50008db"
 sha256_texto: "5b99ef599562d5cda11c0a9c6ee42db69602fe2932e5157f21541af286055020"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 3233, de 1 de junho de 2001

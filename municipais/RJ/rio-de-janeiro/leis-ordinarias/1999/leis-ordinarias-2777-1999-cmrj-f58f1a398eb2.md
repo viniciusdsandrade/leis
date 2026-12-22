@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/F5
 sha256_fonte: "cc2772310f86b811befc8cf3024b8005caa06822de181efd560c9576f9fd0fc6"
 sha256_texto: "e7e1f2fc14d5dac863d12da62c5fa5cc3d8392af10d5f42ed71d54feb86ead66"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 2777, de 20 de abril de 1999

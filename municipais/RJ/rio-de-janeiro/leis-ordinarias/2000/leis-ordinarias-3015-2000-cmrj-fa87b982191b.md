@@ -16,6 +16,7 @@ sha256_fonte: "6527ccd861286bf1dfdadaec55f42b2e4bc315ebfda7c4279486f551276f4a89"
 sha256_texto: "f4793ca1d6e57275123652118fdcff1e468d80757114e58fdff50c9867cb01c9"
 baixado_em: "2026-10-29"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Ordinária nº 3015, de 30 de março de 2000

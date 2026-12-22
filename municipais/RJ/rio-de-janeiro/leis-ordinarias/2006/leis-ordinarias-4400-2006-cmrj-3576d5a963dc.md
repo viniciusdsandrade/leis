@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/35
 sha256_fonte: "29996486fbba357d2cc0afa069702b6ed3ca69e4a95c3002215aa4fa6dfe6d6c"
 sha256_texto: "f8e17fa442b685580b7684f52d8ff52732fad86041c2eb3518376e2233595834"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 4400, de 19 de setembro de 2006

@@ -10,6 +10,8 @@ publicacao: "DOE"
 fonte: "https://sapl.al.al.leg.br/norma/607"
 arquivo: "https://sapl.al.al.leg.br/media/sapl/public/normajuridica/2003/607/607_texto_integral.pdf"
 baixado_em: 2026-10-13
+situacao: "Revogada pela Lei nº 6.422, de 17 de dezembro de 2003"
+revogada: true
 ---
 # LEI DELEGADA nº 16, de 19 de março de 2003
 

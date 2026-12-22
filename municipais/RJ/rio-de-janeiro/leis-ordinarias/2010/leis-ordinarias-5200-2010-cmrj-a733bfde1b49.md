@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/A7
 sha256_fonte: "d6f2d43e75e888e398fd7a661a535c9ee9eaacffe8390123e92f9a09ba56b3e7"
 sha256_texto: "f86ef0353baef0434613aa73c7fed75407272fa6767acaefb6d2b5d0783df8d4"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 5200, de 30 de junho de 2010

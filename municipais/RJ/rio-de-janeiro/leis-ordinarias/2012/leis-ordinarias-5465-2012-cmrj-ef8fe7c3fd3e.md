@@ -16,6 +16,7 @@ sha256_fonte: "0058ca5e70882f31179f3e72f47b0c30cad565b05d1da0cae921835cbfab3a20"
 sha256_texto: "0db377197fddf2320c60468a254a31bf184fcdcc619dfb1029f5436675cbbb7a"
 baixado_em: "2026-10-29"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Ordinária nº 5465, de 26 de junho de 2012

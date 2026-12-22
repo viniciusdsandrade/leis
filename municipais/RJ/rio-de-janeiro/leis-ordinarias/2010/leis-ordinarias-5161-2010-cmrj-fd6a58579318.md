@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/FD
 sha256_fonte: "c6044dab560eb030778963b47a91e3b9fd1c8b8795c2f561da92892f439be23e"
 sha256_texto: "066ec9a33afe66b84b7ec577a60bdebfc6ed83a027d07e2d7dce9a4bd4bcb68d"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 5161, de 30 de abril de 2010

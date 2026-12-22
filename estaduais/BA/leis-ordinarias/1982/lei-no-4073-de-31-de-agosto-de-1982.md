@@ -9,6 +9,8 @@ versao_texto: "texto do Portal de Legislação da Bahia"
 publicacao: ""
 fonte: "https://www.legislabahia.ba.gov.br/documentos/lei-no-4073-de-31-de-agosto-de-1982"
 baixado_em: 2026-10-13
+situacao: "Revogada pelo art. 3º da Lei nº 4.265, de 22 de junho de 1984"
+revogada: true
 ---
 # Lei Ordinária nº 4073, de 31/08/1982
 

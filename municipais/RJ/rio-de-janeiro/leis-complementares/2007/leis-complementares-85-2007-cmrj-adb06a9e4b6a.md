@@ -16,6 +16,7 @@ sha256_fonte: "217e9a26362c32ad2da0bcce1ddab98c02a06a8aeab343d922a817f52e556530"
 sha256_texto: "0ae8e1a13fbf7d8cac2e607e6c9985140a4b650c84679b6eb8037fbe881612ab"
 baixado_em: "2026-10-28"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Complementar nº 85, de 11 de dezembro de 2007

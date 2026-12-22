@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/F2
 sha256_fonte: "3ba70e8b29f0814eec5005c8f76dd332db379848dd253f8f2323eb6396a62149"
 sha256_texto: "b22df2785c5cae9d49f8cedcdea54f5b746099db9e3581762f6b83523e3bab59"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 4392, de 11 de setembro de 2006

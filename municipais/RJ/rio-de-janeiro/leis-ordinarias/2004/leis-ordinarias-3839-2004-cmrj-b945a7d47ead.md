@@ -16,6 +16,7 @@ sha256_fonte: "c06f3ac12406fe39c20552b718f86b077ebecffdfbb704e645b042405133ad5f"
 sha256_texto: "134ca0b1746905ad9f19098a5714a55ba220c8ce45c014dbcaa15885fb91ee28"
 baixado_em: "2026-10-29"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Ordinária nº 3839, de 28 de outubro de 2004

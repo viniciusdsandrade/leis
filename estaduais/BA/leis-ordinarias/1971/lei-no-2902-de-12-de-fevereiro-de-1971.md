@@ -9,6 +9,8 @@ versao_texto: "texto do Portal de Legislação da Bahia"
 publicacao: ""
 fonte: "https://www.legislabahia.ba.gov.br/documentos/lei-no-2902-de-12-de-fevereiro-de-1971"
 baixado_em: 2026-10-13
+situacao: "Revogada pelo art. 126 da Lei nº 3.531, de 10 de novembro de 1976"
+revogada: true
 ---
 # Lei Ordinária nº 2902, de 12/02/1971
 

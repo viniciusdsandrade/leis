@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/38
 sha256_fonte: "5a69742ed117c0d3733419cc80315c84e143dbac283d857f7a14555d88ea8ec6"
 sha256_texto: "3adf5d129c0a160cc45258bae9aacc9eb72565145dba7818864ecd03b8950a7c"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 2800, de 30 de abril de 1999

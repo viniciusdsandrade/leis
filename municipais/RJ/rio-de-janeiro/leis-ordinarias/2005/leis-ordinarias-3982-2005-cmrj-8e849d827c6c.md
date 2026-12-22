@@ -16,6 +16,7 @@ sha256_fonte: "9248302383b5f6cc3159e3cf6b3a1a06605d6685fe1e04b5a3c6256edbe459a9"
 sha256_texto: "8fe887b1194989dff038a54fc7eb2b38b38437544a3fbf49ad4a09dcac8661f6"
 baixado_em: "2026-10-29"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Ordinária nº 3982, de 8 de abril de 2005

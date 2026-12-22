@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/DB
 sha256_fonte: "10bc3e146326598bba723a7eb77175912ef79f84d8e1abb2fdff718f37baa950"
 sha256_texto: "28dea22fc3738636711aa76b855b591d336f4689b2cccd0e1e1f1af74b85e5ff"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 3645, de 17 de setembro de 2003

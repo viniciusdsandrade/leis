@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/0D
 sha256_fonte: "b1e52ef113226e67b5304963abfdfea01917107ce282074668935805fb2991a7"
 sha256_texto: "e9632116314d05f0f9b534b45efc88bb39698de6cecb80d3dfa3ebbff1d883bb"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 2633, de 26 de maio de 1998

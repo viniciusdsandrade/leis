@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/E2
 sha256_fonte: "94e1278772f50ccbdd108737db636cb89492266941835270aca04621b6c55799"
 sha256_texto: "bfc5b8debd0046fce50da2376a558cdbce1547ce49413f4fe5e05eee4a806cd1"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 4989, de 22 de janeiro de 2009

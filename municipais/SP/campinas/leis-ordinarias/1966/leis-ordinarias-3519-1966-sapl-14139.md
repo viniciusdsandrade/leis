@@ -13,6 +13,8 @@ fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/19
 sha256_fonte: "78ce9df399fe55098638a55cfe81137a1f0808b012f843cc58376b4c9d7ab089"
 sha256_texto: "5a7b2bbc26dce0daa646c1be09cbf0f3a1ac1966e7a727fdb87af67e2e45cf58"
 baixado_em: "2026-10-30"
+situacao: "Revogada pela Lei nº 3.807/69"
+revogada: true
 ---
 
 # Lei nº 3.519, de 27 de outubro de 1966

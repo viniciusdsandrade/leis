@@ -16,6 +16,7 @@ sha256_fonte: "728298e31965b04612bf7cae5f3ce918081c043c7ff15eb08764842dc06a7e9a"
 sha256_texto: "15bfc1ec42035264d2dd0328eb020905a70e5914cd71c180eb04a94b3cee7304"
 baixado_em: "2026-10-29"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Ordinária nº 3363, de 8 de março de 2002

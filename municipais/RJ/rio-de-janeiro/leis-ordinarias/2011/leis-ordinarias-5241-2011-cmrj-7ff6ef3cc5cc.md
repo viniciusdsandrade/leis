@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/7F
 sha256_fonte: "dda07683e0380f5b4243a98e9b20d1f5b9fd249a57fce901e96e2e039691fe8b"
 sha256_texto: "5fa7bc8e918aee8abdcba49278abf17788be4f96ed922591e49a3ef2558a7b14"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 5241, de 11 de janeiro de 2011

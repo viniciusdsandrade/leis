@@ -16,6 +16,7 @@ sha256_fonte: "23dfec271ea087aac93ea686d481835c86c962d363e2340c3f3ad481d7cb08f5"
 sha256_texto: "2e9baab3f57f9834d59782e4902d9577785b96d5548763e3b1fa3dde769a1b37"
 baixado_em: "2026-10-29"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Ordinária nº 6367, de 12 de junho de 2018

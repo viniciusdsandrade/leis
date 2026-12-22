@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/10
 sha256_fonte: "62603586a951473af41f88f1351fe117f26436f2b9129b5b812f966d88385f82"
 sha256_texto: "f984d8d275d3d8faf13a0422598f5182e66f9c5b1c2988a67a30c50cc7aed5fd"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 2583, de 16 de maio de 1997

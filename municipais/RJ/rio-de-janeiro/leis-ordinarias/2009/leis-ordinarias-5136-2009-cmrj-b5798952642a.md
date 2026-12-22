@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/B5
 sha256_fonte: "61c7ab3bc9f56a04dab22df1064457aeb9a86bbe3d6ec47e62fd21386fa09810"
 sha256_texto: "d862e65f690bbaf4bb0ffa63d14e7c8b8161ed8b3f1f81aa753df30eba6f66b7"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 5136, de 22 de dezembro de 2009

@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/1A
 sha256_fonte: "d95d9629a7f4c297e0163ec9c11097632a94871dd0db534064f5f27bee0ec742"
 sha256_texto: "26ec925f612b573c059129359a6f34448ec76edcfe743ec8497c97c430a50e4e"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 3999, de 14 de abril de 2005

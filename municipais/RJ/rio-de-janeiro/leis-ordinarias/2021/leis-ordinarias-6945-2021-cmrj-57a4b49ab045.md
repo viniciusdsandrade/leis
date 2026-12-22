@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/57
 sha256_fonte: "d20da0e3ea7858f986ebc08cc3d12db58b04d08b7388a4aafd20d98d79abe893"
 sha256_texto: "01d2799ccb3653eef9664f33c8e99d19cacdecf65c1eabaf44bfa188e2665809"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 6945, de 14 de junho de 2021

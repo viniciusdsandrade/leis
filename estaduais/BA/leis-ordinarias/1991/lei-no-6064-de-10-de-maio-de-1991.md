@@ -9,6 +9,8 @@ versao_texto: "texto do Portal de Legislação da Bahia"
 publicacao: ""
 fonte: "https://www.legislabahia.ba.gov.br/documentos/lei-no-6064-de-10-de-maio-de-1991"
 baixado_em: 2026-10-13
+situacao: "Revogada pelo art. 23 da Lei nº 6.371, de 18 de março de 1992"
+revogada: true
 ---
 # Lei Ordinária nº 6064, de 10/05/1991
 

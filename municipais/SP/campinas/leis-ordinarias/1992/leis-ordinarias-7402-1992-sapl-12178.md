@@ -13,6 +13,8 @@ fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/19
 sha256_fonte: "5f9cbcbf987725a4ddf3a190bc4a6f3891b4a7bc545c4af21dae798e7ae60d18"
 sha256_texto: "98749f7f1e164d55492a8b13d2c7134912e66d83ead61bc1b392f0d50de075eb"
 baixado_em: "2026-10-30"
+situacao: "Revogada pela Lei 8861"
+revogada: true
 ---
 
 # Lei nº 7.402, de 29 de dezembro de 1992

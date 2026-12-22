@@ -9,6 +9,8 @@ publicacao: ""
 versao_texto: "texto do Portal de Legislação da Bahia"
 fonte: "https://www.legislabahia.ba.gov.br/documentos/decreto-no-32369-de-21-de-outubro-de-1985"
 baixado_em: 2026-10-16
+situacao: "Revogado pelo Decreto nº 506 de 10 de novembro de 1987"
+revogada: true
 ---
 # Decreto nº 32369, de 21/10/1985
 

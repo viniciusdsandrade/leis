@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/D0
 sha256_fonte: "8fa539a2e2aad94ecedc113b5320c65b4e8e9f73c9e4d1aae7b55be4a1636f4e"
 sha256_texto: "ad2ecc8de50e103fd6b0bebab821a69aecb675b3ef74feb05627c18688386383"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 2861, de 21 de setembro de 1999

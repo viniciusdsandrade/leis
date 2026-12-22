@@ -13,6 +13,8 @@ fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/19
 sha256_fonte: "339a23a0a210e32b0aefd67aed056709563867b8704cd90c1b7e252fe26b945c"
 sha256_texto: "cec6fc204c8bb808d10d8b2632e2448432c6125555935a107826ca0cccbd8e82"
 baixado_em: "2026-10-30"
+situacao: "Revogada pela Lei nº 9.903"
+revogada: true
 ---
 
 # Lei nº 8.003, de 11 de agosto de 1994

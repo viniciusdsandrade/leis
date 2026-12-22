@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/8C
 sha256_fonte: "7facaaeb394b172009169c560156f17c9ee139982f5182e22ef72d3628eba91e"
 sha256_texto: "bad88d2aec1ad2c0e522435a7fdf21b2d98cadc9523c2296517d0a5b79ca52b9"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 3333, de 14 de dezembro de 2001

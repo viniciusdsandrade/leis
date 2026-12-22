@@ -16,6 +16,7 @@ sha256_fonte: "88508fe8b2a7b8cfd57c89060991ed7e42b2afa432a2969e93c7769ea1a5765f"
 sha256_texto: "4aa4bc3cd9375ea326dee6dc7182d25b50b54f2b371b2b80d13d84b6fbabc114"
 baixado_em: "2026-10-29"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Ordinária nº 3619, de 22 de agosto de 2003

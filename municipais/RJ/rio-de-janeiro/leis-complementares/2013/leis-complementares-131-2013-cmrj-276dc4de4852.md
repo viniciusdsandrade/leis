@@ -16,6 +16,7 @@ sha256_fonte: "0b52a9aab355cf16933d30317282db0f809414a8cdab9d8e9c8db788b8e6c83e"
 sha256_texto: "e29d1bb6399f0d231a25d7f9848ce166663e0580bd22af0136e9853ddfb9a97c"
 baixado_em: "2026-10-28"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Complementar nº 131, de 6 de dezembro de 2013

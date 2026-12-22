@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/6E
 sha256_fonte: "499543ecc8110b5cba38e862faf96fc4165c96ea4995fb1d619e2a382aa21ca5"
 sha256_texto: "d770b2f0f4f56c2cabf238de774220b7e6b872b23f90f61dc8eddffd5948cace"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 3364, de 14 de março de 2002

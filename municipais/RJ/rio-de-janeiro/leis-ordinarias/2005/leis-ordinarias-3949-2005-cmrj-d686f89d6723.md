@@ -16,6 +16,7 @@ sha256_fonte: "25637ee1e2c8bbab657465563f11cf38b400805f95b8820c50a0d0bd9e9f1fcf"
 sha256_texto: "789073d593b2b7dbd3b4c58f5b7116d2eadaf5045344476fcb9063daf9298ce9"
 baixado_em: "2026-10-29"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Ordinária nº 3949, de 16 de março de 2005

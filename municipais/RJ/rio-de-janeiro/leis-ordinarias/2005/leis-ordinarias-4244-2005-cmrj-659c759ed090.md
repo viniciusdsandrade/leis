@@ -16,6 +16,7 @@ sha256_fonte: "b055a3641b011a15004910840e6b7ebf3528e891722c620afc48141ff7558d2e"
 sha256_texto: "c7c401f93fc057f37f410b1ef4d48857b138ce7dd53cf6a0e3d8bec60fc0dcb7"
 baixado_em: "2026-10-29"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Ordinária nº 4244, de 12 de dezembro de 2005

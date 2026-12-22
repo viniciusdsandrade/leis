@@ -16,6 +16,7 @@ sha256_fonte: "80a25c0e0db1e373b307377a95dfbfa798170a93f4afa4e2d72b765a654e07bb"
 sha256_texto: "e224091e00b7c573cb1f221b1f3a89f855254429e6a5157b27368ccdf7373b07"
 baixado_em: "2026-10-29"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Ordinária nº 5562, de 5 de abril de 2013

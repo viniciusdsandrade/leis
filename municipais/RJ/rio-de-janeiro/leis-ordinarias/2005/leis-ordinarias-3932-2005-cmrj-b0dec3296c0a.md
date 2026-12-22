@@ -16,6 +16,7 @@ sha256_fonte: "d984ecc7039b8913cdc4c8f3f00728613e8b610d699a008c8029f3c4fcd1f6b0"
 sha256_texto: "ebe37a015a7e2172d48596f6024ca6573d131cddadb215954cb58fc4893e6a7e"
 baixado_em: "2026-10-29"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Ordinária nº 3932, de 15 de março de 2005

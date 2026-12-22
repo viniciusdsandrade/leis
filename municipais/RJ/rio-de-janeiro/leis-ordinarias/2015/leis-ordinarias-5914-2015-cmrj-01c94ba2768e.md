@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/01
 sha256_fonte: "0aabecca58adc9fa0427e14f7690db5e137e1c141b6ae8c49466485b56a853d8"
 sha256_texto: "04280a10c86abce779fda75660b49106f847e975b40f8da4eaacbfd6ac78da18"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 5914, de 16 de julho de 2015

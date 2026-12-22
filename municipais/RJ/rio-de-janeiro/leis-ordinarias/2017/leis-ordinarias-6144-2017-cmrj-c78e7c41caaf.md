@@ -16,6 +16,7 @@ sha256_fonte: "e92e818c4fa0a7b50c5383ef606d1878d117303489390d50eae2b5c6e264d42d"
 sha256_texto: "0642ca27f74458637dac708b16dcb6b64c47947b8ee86ae8d2a4c19e5ad65f4c"
 baixado_em: "2026-10-29"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Ordinária nº 6144, de 27 de março de 2017

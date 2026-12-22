@@ -16,6 +16,7 @@ sha256_fonte: "c6b20e3b487103f9e9fc350d2f5523f63130c17946cc436d8c1b2f5f9c6b3ad0"
 sha256_texto: "aa1ee654c144d3c025d5cce2fd0ae3d4024e1b44e8b9be0f65ec23f40294a346"
 baixado_em: "2026-10-29"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Ordinária nº 6314, de 3 de janeiro de 2018

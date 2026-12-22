@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/85
 sha256_fonte: "1ba855ab2f4dd3d021caa20cf7acfbfd441cd5fbde3bca88271928fdc579f6ef"
 sha256_texto: "e169937c9fce5a09277c9e44bc64343ee92b775d32766d6dfc8343e7f1fd43d3"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 3677, de 7 de novembro de 2003

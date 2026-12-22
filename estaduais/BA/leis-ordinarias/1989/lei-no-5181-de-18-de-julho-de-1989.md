@@ -9,6 +9,8 @@ versao_texto: "texto do Portal de Legislação da Bahia"
 publicacao: ""
 fonte: "https://www.legislabahia.ba.gov.br/documentos/lei-no-5181-de-18-de-julho-de-1989"
 baixado_em: 2026-10-13
+situacao: "Revogada pelo art. 37 da Lei nº 5.979, de 23 de setembro de 1990"
+revogada: true
 ---
 # Lei Ordinária nº 5181, de 18/07/1989
 

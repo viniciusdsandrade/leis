@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/C3
 sha256_fonte: "250fc5f99635e23f8bf799d7dba2f0d26f811004d4e8205b2c1ff2267b342135"
 sha256_texto: "c126650cf84dd313d7744369a53b2b148796175423f79ae1247e9f1427cf430c"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 3715, de 17 de dezembro de 2003

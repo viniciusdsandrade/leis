@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/1B
 sha256_fonte: "6e9c1e6badd6e9b2ba81f818abfbbdeb0e63357727ba053f48b13b6d2a0d58e9"
 sha256_texto: "31cc947b77a54f0d273d04c5131ea3ddccb04d1a8450a6dedcff854cf8642767"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 2928, de 19 de novembro de 1999

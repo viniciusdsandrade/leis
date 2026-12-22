@@ -16,6 +16,7 @@ sha256_fonte: "b2bfdc56406218ac68096f9f9f19d4dbef9c98ec050e2838aa4fa61735b64543"
 sha256_texto: "bf20a0204c58660a4537dd616e5443a397f98c83b2cf585e2e3dd42525d89289"
 baixado_em: "2026-10-29"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Ordinária nº 3875, de 15 de dezembro de 2004

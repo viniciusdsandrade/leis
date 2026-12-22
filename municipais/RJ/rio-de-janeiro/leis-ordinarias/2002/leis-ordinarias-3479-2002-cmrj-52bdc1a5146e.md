@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/52
 sha256_fonte: "9fb74b32c1dea24e5165595bb833af50f2244bf4f32c076084200078720bf2a6"
 sha256_texto: "735aa15498067030cc19417074735362fad41f3afa78780b6d7b1e51451d99f0"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 3479, de 20 de dezembro de 2002

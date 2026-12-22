@@ -16,6 +16,7 @@ sha256_fonte: "5ab8c961a1db387cbaecadf94981ff2375e1e28eb7bc58b869c0b26c80dbcd0f"
 sha256_texto: "eba0dfebe4741bda46d72d5d4b6fdc8736e7c6ab35d5f4c0f9eea9023209a0c8"
 baixado_em: "2026-10-29"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Ordinária nº 4032, de 11 de maio de 2005

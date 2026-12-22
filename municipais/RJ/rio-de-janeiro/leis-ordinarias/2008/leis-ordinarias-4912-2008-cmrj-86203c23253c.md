@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/86
 sha256_fonte: "4e33dc1cf50102593fe93ac362aa606e41b5a5cb878eb7c507f333350e07de23"
 sha256_texto: "474508c7d827973a35aa36cce4b44acb73a7adac433ef8e9013f8eecb7af9a9f"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 4912, de 25 de setembro de 2008

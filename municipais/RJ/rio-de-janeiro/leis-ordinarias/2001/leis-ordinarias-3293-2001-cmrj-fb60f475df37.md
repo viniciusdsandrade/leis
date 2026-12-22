@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/FB
 sha256_fonte: "c56e0ad416f2dded7b8753fe088bd541501b70aecafb4651e533bfa4a371563e"
 sha256_texto: "c0d27a9b1de4c0dcf0cb06ef4309e6a7c16cae5ec5003f4decdfdfeba028b0a8"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 3293, de 31 de outubro de 2001

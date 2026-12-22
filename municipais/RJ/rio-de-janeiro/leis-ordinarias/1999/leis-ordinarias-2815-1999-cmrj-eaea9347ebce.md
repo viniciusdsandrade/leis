@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/EA
 sha256_fonte: "fbe397bb79a577772671c75c0db067ae67a7357121ceb6e9e6c1ff55f3cbf7f3"
 sha256_texto: "b8921a2f582fa19e5e78d1f2a809088408fcfdd56290826d913d59a5a00c142e"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 2815, de 16 de junho de 1999

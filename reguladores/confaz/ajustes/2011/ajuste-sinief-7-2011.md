@@ -5,7 +5,6 @@ tipo: "Ajuste SINIEF"
 numero: "7"
 data: 2011-08-05
 ementa: "Dispõe sobre a concessão de regime especial nas operações de venda de mercadorias realizadas dentro de aeronaves em voos domésticos."
-revogada: null
 situacao_fonte: "Revogado, a partir de 01.01.25, pelo Ajuste SINIEF 22/24."
 versao_texto: "texto do portal do CONFAZ (www.confaz.fazenda.gov.br), com as notas de alteração, prorrogação e revogação que o portal acrescenta ao ato; não substitui a publicação no Diário Oficial da União"
 publicacao: "Publicado no DOU de 08.08.11, pelo Despacho 142/11 ."
@@ -13,6 +12,8 @@ data_publicacao: "2011-08-08"
 fonte: "https://www.confaz.fazenda.gov.br/legislacao/ajustes/2011/AJ_007_11"
 sha256_html_fonte: "7b44425938b781a2422716b3d71df95cba25bed2d9232dcf13a5e429448c57d6"
 baixado_em: 2026-11-23
+situacao: "Revogado, a partir de 01.01.25, pelo Ajuste SINIEF 22/24"
+revogada: true
 ---
 # Ajuste SINIEF nº 7, de 5 de agosto de 2011
 

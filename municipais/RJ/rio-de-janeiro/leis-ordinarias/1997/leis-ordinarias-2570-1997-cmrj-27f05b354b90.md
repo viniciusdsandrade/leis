@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/27
 sha256_fonte: "cbf8f07d8ede36ca59073f8fc24c2e50caf78ff303c1b326f514e14035b15d70"
 sha256_texto: "f905265a012d614656c4497e8317366f47151199e0a55ed8c3c4dfb948b94d29"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 2570, de 23 de setembro de 1997

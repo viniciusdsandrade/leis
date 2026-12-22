@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/A1
 sha256_fonte: "420b86955c48758a90102b7ce515c20b217410ba5d52da51681179efd2f0c27f"
 sha256_texto: "9e0b516b8230c698c2237daae80e7458acd20e566646a70ed6dadc18267193df"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 3604, de 14 de julho de 2003

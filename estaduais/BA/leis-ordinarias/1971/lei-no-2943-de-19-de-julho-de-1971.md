@@ -9,6 +9,8 @@ versao_texto: "texto do Portal de Legislação da Bahia"
 publicacao: ""
 fonte: "https://www.legislabahia.ba.gov.br/documentos/lei-no-2943-de-19-de-julho-de-1971"
 baixado_em: 2026-10-13
+situacao: "Revogada pelo art. 5º da Lei nº 7.602, de 16 de março de 2000"
+revogada: true
 ---
 # Lei Ordinária nº 2943, de 19/07/1971
 

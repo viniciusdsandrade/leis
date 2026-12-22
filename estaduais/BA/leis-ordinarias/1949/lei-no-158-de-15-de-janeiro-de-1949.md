@@ -9,6 +9,8 @@ versao_texto: "texto do Portal de Legislação da Bahia"
 publicacao: ""
 fonte: "https://www.legislabahia.ba.gov.br/documentos/lei-no-158-de-15-de-janeiro-de-1949"
 baixado_em: 2026-10-13
+situacao: "Revogada pelo art. 90 da Lei nº 1.554, de 17 de novembro de 1961"
+revogada: true
 ---
 # Lei Ordinária nº 158, de 15/01/1949
 

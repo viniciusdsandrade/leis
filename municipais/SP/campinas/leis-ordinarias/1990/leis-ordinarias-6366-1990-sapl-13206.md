@@ -13,6 +13,8 @@ fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/19
 sha256_fonte: "ea12e8928d2ddccc5210c95419a88403c2213d4f08bc936a52756a3aebb35f96"
 sha256_texto: "dc6f37d0d4b4acac98e833f784caaf1cab8e8c701942bc509eed0d40a9e5e35f"
 baixado_em: "2026-10-30"
+situacao: "Revogada pela Lei 7005"
+revogada: true
 ---
 
 # Lei nº 6.366, de 27 de dezembro de 1990

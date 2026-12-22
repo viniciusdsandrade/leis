@@ -16,6 +16,7 @@ sha256_fonte: "dcac490ace43f339455b9afbfa169b713f80279688484aaebccf8dee024d0170"
 sha256_texto: "a66378bcc69a28030430ad7af43946c4c17d28169f0c5abbe2a998016876c6df"
 baixado_em: "2026-10-29"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Ordinária nº 3546, de 15 de abril de 2003

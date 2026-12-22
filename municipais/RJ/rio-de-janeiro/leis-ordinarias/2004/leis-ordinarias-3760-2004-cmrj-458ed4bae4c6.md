@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/45
 sha256_fonte: "9f1cc5d67991da719a48d91e38b15f6cba2e82eeb5c626bc2f8131ba5e25be41"
 sha256_texto: "2e3c804ef997c3646c2ecee5f5d9b54dddb83fe0d34f6846e965571ed5d12048"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 3760, de 27 de maio de 2004

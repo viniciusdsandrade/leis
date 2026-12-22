@@ -9,6 +9,8 @@ publicacao: "DOE sexta-feira, 9 de Julho de 1976"
 versao_texto: "texto do Portal de Legislação da Bahia"
 fonte: "https://www.legislabahia.ba.gov.br/documentos/decreto-no-25267-de-08-de-julho-de-1976"
 baixado_em: 2026-10-16
+situacao: "Revogado pelo Decreto nº 25.707 de 22 de junho de 1977"
+revogada: true
 ---
 # Decreto nº 25267, de 08/07/1976
 

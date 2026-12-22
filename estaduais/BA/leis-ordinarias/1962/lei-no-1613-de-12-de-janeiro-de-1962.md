@@ -9,6 +9,8 @@ versao_texto: "texto do Portal de Legislação da Bahia"
 publicacao: ""
 fonte: "https://www.legislabahia.ba.gov.br/documentos/lei-no-1613-de-12-de-janeiro-de-1962"
 baixado_em: 2026-10-13
+situacao: "Revogada pelo art. 296 da Lei nº 2.323, de 11 de abril de 1966"
+revogada: true
 ---
 # Lei Ordinária nº 1613, de 12/01/1962
 

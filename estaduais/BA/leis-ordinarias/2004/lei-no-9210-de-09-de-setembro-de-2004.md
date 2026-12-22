@@ -9,6 +9,8 @@ versao_texto: "texto do Portal de Legislação da Bahia"
 publicacao: ""
 fonte: "https://www.legislabahia.ba.gov.br/documentos/lei-no-9210-de-09-de-setembro-de-2004"
 baixado_em: 2026-10-13
+situacao: "Revogada pelo art. 5º da Lei nº 9.838, de 14 de dezembro de 2005"
+revogada: true
 ---
 # Lei Ordinária nº 9210, de 09/09/2004
 

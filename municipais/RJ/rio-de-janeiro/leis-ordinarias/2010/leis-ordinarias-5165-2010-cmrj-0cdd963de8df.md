@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/0C
 sha256_fonte: "44bfb11783f556fa78ff4fcb6b938ede871684724cfdb1fc57a63d731e61ac00"
 sha256_texto: "621f34372f6a216ab5dc8255c0de86a2fd81359fb20e6ba34e337ed87c1bd1ef"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 5165, de 4 de maio de 2010

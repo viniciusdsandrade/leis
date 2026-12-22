@@ -16,6 +16,7 @@ sha256_fonte: "16f5da0753e542d01e6a43b1be776580e273333d68c060849487bf478547d8c3"
 sha256_texto: "3dcbbc6b7a678c3bbb5e00ce03c85fc4706fb0a1c35b734dec8a35f6d6afbb87"
 baixado_em: "2026-10-28"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Complementar nº 141, de 16 de julho de 2014

@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/E8
 sha256_fonte: "0b5806884840bd99b1a87c1132c669b082a237d45af433a8a83a5b370b40e18e"
 sha256_texto: "3a1394d48519d5cb6f46954ce71576382ea664cfe7974e31a48f509348c705a6"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 3753, de 20 de maio de 2004

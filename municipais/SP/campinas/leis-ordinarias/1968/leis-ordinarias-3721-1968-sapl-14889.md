@@ -13,6 +13,8 @@ fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/19
 sha256_fonte: "2dbcf4467ef157d50b73df7132496fdfca6e9173d022000abe30d954617c438f"
 sha256_texto: "b750944d1d6ede80c04a94707adc3459cef4775e42795dc00797d434750be7c6"
 baixado_em: "2026-10-30"
+situacao: "Revogada pela Lei 6306"
+revogada: true
 ---
 
 # Lei nº 3.721, de 18 de dezembro de 1968

@@ -16,6 +16,7 @@ sha256_fonte: "aa8717a784c027e9ec39895fce18367180e4cf41033076dbed9fd6cbf79d7de8"
 sha256_texto: "9f54454b098ae52e600aa825362d4482168bbdfff912724e528afaa204e0cdf0"
 baixado_em: "2026-10-29"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Ordinária nº 5629, de 7 de outubro de 2013

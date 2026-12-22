@@ -16,6 +16,7 @@ sha256_fonte: "09b00e1ce32e53692587f8b9ec64c295b03e0fdc92f9d07261df528fa0b60169"
 sha256_texto: "369b4c6ff68287ff1de46708a3bc4d9a4dbf2d38d191bef7bf2006f9095039fd"
 baixado_em: "2026-10-29"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Ordinária nº 3550, de 24 de abril de 2003

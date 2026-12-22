@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/F3
 sha256_fonte: "650432afd19cbb2fd7a837620ebc661eaa18b9b4b86a43982f186d5d39a2682e"
 sha256_texto: "3928bf3a8b10a9c6007a28c57dc9b2740ac2daaa3624ea7da9bba590369512dd"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 4933, de 26 de novembro de 2008

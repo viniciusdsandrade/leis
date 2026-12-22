@@ -9,6 +9,8 @@ versao_texto: "texto do Portal de Legislação da Bahia"
 publicacao: "DOE quarta-feira, 31 de Dezembro de 1997"
 fonte: "https://www.legislabahia.ba.gov.br/documentos/lei-complementar-no-13-de-30-de-dezembro-de-1997"
 baixado_em: 2026-10-13
+situacao: "Revogado pela Lei Complementar 53 de 31 de agosto de 2022"
+revogada: true
 ---
 # Lei Complementar nº 13, de 30/12/1997
 

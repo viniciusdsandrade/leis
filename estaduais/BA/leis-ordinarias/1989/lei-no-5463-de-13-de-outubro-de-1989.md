@@ -9,6 +9,8 @@ versao_texto: "texto do Portal de Legislação da Bahia"
 publicacao: ""
 fonte: "https://www.legislabahia.ba.gov.br/documentos/lei-no-5463-de-13-de-outubro-de-1989"
 baixado_em: 2026-10-13
+situacao: "Revogada pelo art. 60 da Lei nº 6.074, de 22 de maio de 1991"
+revogada: true
 ---
 # Lei Ordinária nº 5463, de 13/10/1989
 

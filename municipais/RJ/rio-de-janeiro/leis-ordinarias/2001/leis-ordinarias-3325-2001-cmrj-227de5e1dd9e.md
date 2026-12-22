@@ -16,6 +16,7 @@ sha256_fonte: "7d2a7ad95ff169050aa358e981ae405a8c186a2ca54627763ae632ead4507cfe"
 sha256_texto: "6dec5d2f0e727527c47b8ab7e0ea174f26fb1fac736620a998bd732551bf858f"
 baixado_em: "2026-10-29"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Ordinária nº 3325, de 12 de dezembro de 2001

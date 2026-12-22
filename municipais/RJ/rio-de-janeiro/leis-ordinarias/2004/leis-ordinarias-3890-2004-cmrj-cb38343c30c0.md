@@ -16,6 +16,7 @@ sha256_fonte: "bac695edbd624225ba8f60e9c8438173e2752b7970b62b52efd36c4a568f841d"
 sha256_texto: "857985462fba909c6eb966812757b7e33bfba0f968cf7a439f2f71a218cd88cb"
 baixado_em: "2026-10-29"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Ordinária nº 3890, de 29 de dezembro de 2004

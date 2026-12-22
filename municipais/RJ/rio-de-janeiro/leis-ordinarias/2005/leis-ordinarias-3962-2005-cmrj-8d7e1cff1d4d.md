@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/8D
 sha256_fonte: "bc4ff565bd9964aa3da7280759f65124a2eb2bf29234f15a38efcc38a2c704f8"
 sha256_texto: "c74a7b649cae335409e2d4d5e92978fb6aaba321923ed1c6c41028961772e3ce"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 3962, de 29 de março de 2005

@@ -9,6 +9,8 @@ versao_texto: "texto do Portal de Legislação da Bahia"
 publicacao: ""
 fonte: "https://www.legislabahia.ba.gov.br/documentos/ld-no-46-de-03-de-maio-de-1983"
 baixado_em: 2026-10-13
+situacao: "Revogada pelo art. 15 da Lei nº 7.308, de 02 de fevereiro de 1998"
+revogada: true
 ---
 # Lei Delegada nº 46, de 03/05/1983
 

@@ -9,6 +9,8 @@ versao_texto: "texto do Portal de Legislação da Bahia"
 publicacao: ""
 fonte: "https://www.legislabahia.ba.gov.br/documentos/lei-no-3495-de-07-de-julho-de-1976"
 baixado_em: 2026-10-13
+situacao: "Revogada pelo art. 10 da Lei nº 3.700, de 31 de maio de 1979"
+revogada: true
 ---
 # Lei Ordinária nº 3495, de 07/07/1976
 

@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/D8
 sha256_fonte: "1e38b71b29fcd5f222ad091d6d8fa5713b194920adbe790dd3be8240d44417be"
 sha256_texto: "80c7d9602246fe3ed690a692f57edd68a2b4677e6304d7780e349f3c2c18d8bd"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 3608, de 23 de julho de 2003

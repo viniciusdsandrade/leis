@@ -16,6 +16,7 @@ sha256_fonte: "2652f1ece1442b483d59d95af503f4c524ade775f262bb69039cf5dae1be5fd5"
 sha256_texto: "9d19661215b543614c166a36423f9c06b0396b9029f529a27e228d6c735d582e"
 baixado_em: "2026-10-29"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Ordinária nº 4039, de 11 de maio de 2005

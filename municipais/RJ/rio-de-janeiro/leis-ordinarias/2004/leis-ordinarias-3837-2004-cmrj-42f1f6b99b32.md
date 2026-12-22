@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/42
 sha256_fonte: "a89886e47fb6c157404d5398b57c954678f51109025ba01859e4a7e00a31ca3e"
 sha256_texto: "5f8a6a8fc92cad274eafe2a0e5634eb614807289ea056b1564e654068ecf6116"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 3837, de 10 de setembro de 2004

@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/89
 sha256_fonte: "065731bcacd84bc8b6f27df71eb2dac9d14ff844dacf1ef82778d8117ba6e50d"
 sha256_texto: "b7dde7743969233fa868b3fe7fffea485c7d9debca82dd02fd6238a5d109df30"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 4831, de 14 de maio de 2008

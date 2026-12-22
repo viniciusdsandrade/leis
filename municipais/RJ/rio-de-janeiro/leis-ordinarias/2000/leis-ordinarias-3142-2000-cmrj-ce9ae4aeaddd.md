@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/CE
 sha256_fonte: "5cf73a9cdaf6973cd38656af4646a4d30f6682a2adbe95de4fd2f9f5b9f55723"
 sha256_texto: "6c41c5750e50ab764caeba5ab993ca44dbfb516dd7fe9023fae9c0419e02f70a"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 3142, de 5 de dezembro de 2000

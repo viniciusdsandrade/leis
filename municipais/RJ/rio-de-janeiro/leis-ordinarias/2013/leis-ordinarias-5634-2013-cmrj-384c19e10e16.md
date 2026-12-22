@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/38
 sha256_fonte: "62fa37e9017559e76202dc075cc43151aed7f071003c3a8d000ecaecddc798b7"
 sha256_texto: "460f7ff1d39361d647c76ede20893f25743cdc773e129380804ea3bbd46c364e"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 5634, de 3 de dezembro de 2013

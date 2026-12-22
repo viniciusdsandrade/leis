@@ -16,6 +16,7 @@ sha256_fonte: "59508db660fd445221c2996b25aebe9bb5357e86beae8dab475842aa0f4f58cb"
 sha256_texto: "08cca89f2137ce4df9a00b99f6ea12620665dd0aae36e19c967a5e1f45cbc0f7"
 baixado_em: "2026-10-29"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Ordinária nº 4296, de 5 de abril de 2006

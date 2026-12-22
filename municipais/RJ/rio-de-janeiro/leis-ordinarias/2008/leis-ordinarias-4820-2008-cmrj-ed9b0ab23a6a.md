@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/ED
 sha256_fonte: "6894241e828a52af627182a4fde3a894f92888e8b2ae82f538020a09d8151083"
 sha256_texto: "13751f653c0e1503117a5d0893d612abb8497571915b10ba4a312fe66924a1ee"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 4820, de 6 de maio de 2008

@@ -9,6 +9,8 @@ versao_texto: "texto do Portal de Legislação da Bahia"
 publicacao: ""
 fonte: "https://www.legislabahia.ba.gov.br/documentos/lei-no-9387-de-18-de-janeiro-de-2005"
 baixado_em: 2026-10-13
+situacao: "Revogada pelo art. 20 da Lei nº 11.366, de 29 de janeiro de 2009"
+revogada: true
 ---
 # Lei Ordinária nº 9387, de 18/01/2005
 

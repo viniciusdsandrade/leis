@@ -16,6 +16,7 @@ sha256_fonte: "6d6ade112ebdbb6a70e40c097027f0dd7aae0c7d03e2d8b231675c68b647f901"
 sha256_texto: "d011c5abcd2c0534cb8ee1f51ecedb46dd4c3c6253c8b03d9ef528a90e8f3c99"
 baixado_em: "2026-10-29"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Ordinária nº 4116, de 22 de junho de 2005

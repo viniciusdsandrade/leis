@@ -16,6 +16,7 @@ sha256_fonte: "88ecd7808a6d2327bebe9816324296b185b5b8e28fdc37b18c1bbf1bfcbcc21a"
 sha256_texto: "ecb15969646cd1f9667c309e8a77b435a86c0817a9c9026cdaed9950d09de93c"
 baixado_em: "2026-10-29"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Ordinária nº 4099, de 15 de junho de 2005

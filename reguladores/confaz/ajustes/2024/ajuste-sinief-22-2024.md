@@ -5,7 +5,6 @@ tipo: "Ajuste SINIEF"
 numero: "22"
 data: 2024-12-06
 ementa: "Dispõe sobre procedimentos nas operações de venda a bordo realizadas dentro de aeronaves em voos domésticos e revoga o Ajuste SINIEF nº 7, de 5 de agosto de 2011."
-revogada: null
 situacao_fonte: "Revogado, a partir de 01.09.25, pelo Ajuste SINIEF 21/25."
 versao_texto: "texto do portal do CONFAZ (www.confaz.fazenda.gov.br), com as notas de alteração, prorrogação e revogação que o portal acrescenta ao ato; não substitui a publicação no Diário Oficial da União"
 publicacao: "Publicado no DOU de 12.12.24, pelo Despacho 53/24."
@@ -13,6 +12,8 @@ data_publicacao: "2024-12-12"
 fonte: "https://www.confaz.fazenda.gov.br/legislacao/ajustes/2024/AJ022_24"
 sha256_html_fonte: "c9c44bdd3e0fabbe88744864b6d005654a7930e4339001afe7f71928231e16b2"
 baixado_em: 2026-11-23
+situacao: "Revogado, a partir de 01.09.25, pelo Ajuste SINIEF 21/25"
+revogada: true
 ---
 # Ajuste SINIEF nº 22, de 6 de dezembro de 2024
 

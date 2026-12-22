@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/75
 sha256_fonte: "2b0bddd43cadb447ae9463ec2d50d6a437af18853e11fd293baa2866c304a5a2"
 sha256_texto: "8e0a503203546311809c7e3fc4fd3faa3f44f6de2bac73a3edbd3a6bd80a87a8"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 2779, de 20 de abril de 1999

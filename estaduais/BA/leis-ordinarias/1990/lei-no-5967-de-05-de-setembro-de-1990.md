@@ -9,6 +9,8 @@ versao_texto: "texto do Portal de Legislação da Bahia"
 publicacao: ""
 fonte: "https://www.legislabahia.ba.gov.br/documentos/lei-no-5967-de-05-de-setembro-de-1990"
 baixado_em: 2026-10-13
+situacao: "Revogada pelo art. 4º da Lei nº 7.940, de 24 de outubro de 2001"
+revogada: true
 ---
 # Lei Ordinária nº 5967, de 05/09/1990
 

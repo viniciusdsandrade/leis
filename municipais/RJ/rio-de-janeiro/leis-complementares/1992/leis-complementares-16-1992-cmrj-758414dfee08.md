@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/75
 sha256_fonte: "76aa9cced77f517667af159833f39a43585be0ea6959c7409d43b3b1b7c7ee74"
 sha256_texto: "0617af0ba898ccfb1c58ee6fa12ae9c7d8170dfdfcaa95c50fe687d4ea5f8ae5"
 baixado_em: "2026-10-28"
-revogada: null
+revogada: true
 ---
 
 # Lei Complementar nº 16, de 4 de junho de 1992

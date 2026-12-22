@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/90
 sha256_fonte: "05d93301d960852f84dd04bd1e297f4059498090f50c286100e5c189dcc26c2b"
 sha256_texto: "7c575029fb557b631526261f9f8694fb19c5d1843d3b9082d43dead166cd1769"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 6992, de 12 de julho de 2021

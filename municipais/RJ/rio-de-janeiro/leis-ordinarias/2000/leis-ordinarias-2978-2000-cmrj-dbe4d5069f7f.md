@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/DB
 sha256_fonte: "1a7eeb98dd2d0a68517db957f8bbbf5c2ab2c7724349c241cffba1a69aa6b0a8"
 sha256_texto: "8279867bd05c90e7f977313d17d67b30f708b9cfb40976086b2ad1ee833951c2"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 2978, de 11 de janeiro de 2000

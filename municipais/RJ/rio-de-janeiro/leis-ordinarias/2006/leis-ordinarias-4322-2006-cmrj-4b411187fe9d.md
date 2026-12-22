@@ -16,6 +16,7 @@ sha256_fonte: "88013549f4a1cbf07c0ebd110df12abb6e137d8787dda7f69589c3defbcb6866"
 sha256_texto: "a2ac6d5c975c95db125ba9539521b8289c2d906760adf37b04736429580fcd06"
 baixado_em: "2026-10-29"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Ordinária nº 4322, de 27 de abril de 2006

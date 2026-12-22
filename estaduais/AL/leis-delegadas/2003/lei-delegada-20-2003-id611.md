@@ -10,6 +10,8 @@ publicacao: "DOE"
 fonte: "https://sapl.al.al.leg.br/norma/611"
 arquivo: "https://sapl.al.al.leg.br/media/sapl/public/normajuridica/2003/611/611_texto_integral.pdf"
 baixado_em: 2026-10-13
+situacao: "Revogada pela Lei nº 6.422, de 17 de dezembro de 2003"
+revogada: true
 ---
 # LEI DELEGADA nº 20, de 04 de abril de 2003
 

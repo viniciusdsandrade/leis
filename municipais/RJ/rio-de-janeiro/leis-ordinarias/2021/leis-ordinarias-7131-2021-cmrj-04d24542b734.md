@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/04
 sha256_fonte: "70f8b30961cd7f86475fb1619245de4184118332d241eb57d56d88b2ecc25d5b"
 sha256_texto: "2831bb186866a78a460ad67489d262fb2a2471c0e08f6fa1426012d6f3a19e62"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 7131, de 22 de novembro de 2021

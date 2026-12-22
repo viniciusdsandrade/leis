@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/F4
 sha256_fonte: "ec4da39cce16c52276f20a0713b61fb3688b7784f36ab0828405f28546384cf2"
 sha256_texto: "ab1884636a4452ef42fbc5702328725c548daf9048e50fa32d8ee603a76f61d8"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 4532, de 27 de junho de 2007

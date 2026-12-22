@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/82
 sha256_fonte: "93b0100840e3f3fcefd31d7a9febcc682df032390db71a47ccc6e6ae99785589"
 sha256_texto: "6b4e342d605db37161c2b7379a58f31258714667b86fd4187267bcf37c1da007"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 5821, de 15 de dezembro de 2014

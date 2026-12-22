@@ -9,6 +9,8 @@ versao_texto: "texto do Portal de Legislação da Bahia"
 publicacao: ""
 fonte: "https://www.legislabahia.ba.gov.br/documentos/lei-no-6425-de-05-de-novembro-de-1992"
 baixado_em: 2026-10-13
+situacao: "Revogada pela Lei nº 13.152 , de 16 de abril de 2014"
+revogada: true
 ---
 # Lei Ordinária nº 6425, de 05/11/1992
 

@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/C1
 sha256_fonte: "b112529ad96b9e3d28e7491836799a8384007d979a7ace91b3078137da4bd919"
 sha256_texto: "47fbd6b3c31c150eefb01d3ad8939e5cdcaf2062e095025d598856d585671661"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 3405, de 11 de junho de 2002

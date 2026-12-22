@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/3F
 sha256_fonte: "b0b906ab25ae8ee5c6a419a20b920bdb687e7597aa85b0c99324821aca5fd88f"
 sha256_texto: "b1502d00c77051a89b60f013bfdc08bdbd536b4240df90655da08d356c8f2916"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 3010, de 18 de janeiro de 2000

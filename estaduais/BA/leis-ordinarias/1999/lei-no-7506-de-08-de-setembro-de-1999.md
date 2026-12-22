@@ -9,6 +9,8 @@ versao_texto: "texto do Portal de Legislação da Bahia"
 publicacao: ""
 fonte: "https://www.legislabahia.ba.gov.br/documentos/lei-no-7506-de-08-de-setembro-de-1999"
 baixado_em: 2026-10-13
+situacao: "Revogada pelo art. 131 da Lei nº 8.889, de 01 de dezembro de 2003"
+revogada: true
 ---
 # Lei Ordinária nº 7506, de 08/09/1999
 

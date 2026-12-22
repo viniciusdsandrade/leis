@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/49
 sha256_fonte: "2b1374b125b1de7229051350f0b5628b468af3c80f59aad2f003d2d7c4e396b6"
 sha256_texto: "2fe7d3747f45f795a1f87d09f6b2d5224a211e8c5ab5a96a5cc834bddb1f8ee6"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 3235, de 11 de junho de 2001

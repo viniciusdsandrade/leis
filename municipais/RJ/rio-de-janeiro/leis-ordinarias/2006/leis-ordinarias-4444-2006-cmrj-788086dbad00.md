@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/78
 sha256_fonte: "5bbdc5b2083301b3f3b288a3cd2f1e7e72deaa44ec8117d4776245bcab6b673e"
 sha256_texto: "b292ef893e3acea3e2c506d32a10c137e556806915f743d5f24133c96af93add"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 4444, de 22 de dezembro de 2006

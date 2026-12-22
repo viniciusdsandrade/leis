@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/74
 sha256_fonte: "a7797b3fa2b4fdb6306199dad868b29be6ab7f473992626be2b7395f1dbcbf92"
 sha256_texto: "fa83554a5f3848906353b119f319cd008f68106350bd744092834c4db31dfc4e"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 5024, de 14 de maio de 2009

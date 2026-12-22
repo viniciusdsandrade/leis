@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/15
 sha256_fonte: "9afd92c91b1ff54842180a7803350d6a3a01d64059f4705cfc5be42bdcbf899d"
 sha256_texto: "3492342827e72ce011c7395e34cd475cce9b9e43e51ab0896c3ab9b8a53c6649"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 4764, de 23 de janeiro de 2008

@@ -16,6 +16,7 @@ sha256_fonte: "34d99f695c65518ef3acaf1fc4f942af3768b588f1dfde23fa740f55969320af"
 sha256_texto: "f7682415588b5447b6f15a1b41de52f00a0abdf2d89e71216bb3186c0403baa9"
 baixado_em: "2026-10-29"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Ordinária nº 6499, de 25 de março de 2019

@@ -9,6 +9,8 @@ versao_texto: "texto do Portal de Legislação da Bahia"
 publicacao: ""
 fonte: "https://www.legislabahia.ba.gov.br/documentos/lei-no-4658-de-26-de-dezembro-de-1985"
 baixado_em: 2026-10-13
+situacao: "Revogada pelo art. 143 da Lei nº 8.253, de 02 de maio de 2002"
+revogada: true
 ---
 # Lei Ordinária nº 4658, de 26/12/1985
 

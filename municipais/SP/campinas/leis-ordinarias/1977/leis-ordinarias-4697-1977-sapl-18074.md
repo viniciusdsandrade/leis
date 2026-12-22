@@ -13,6 +13,8 @@ fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/19
 sha256_fonte: "be4a57f913892d5e06f0461dc4b0689901d1ada6d69eb2e366ecea2671283531"
 sha256_texto: "f1b82a63b1710c7482bad4d3dc4c12f11b2b688334227f96b77b542b898047ec"
 baixado_em: "2026-10-30"
+situacao: "Revogada pela Lei n.º 4989/80"
+revogada: true
 ---
 
 # Lei nº 4.697, de 12 de janeiro de 1977

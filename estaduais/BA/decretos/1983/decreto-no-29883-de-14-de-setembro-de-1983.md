@@ -9,6 +9,8 @@ publicacao: ""
 versao_texto: "texto do Portal de Legislação da Bahia"
 fonte: "https://www.legislabahia.ba.gov.br/documentos/decreto-no-29883-de-14-de-setembro-de-1983"
 baixado_em: 2026-10-16
+situacao: "Revogado pelo Decreto nº 30.614 de 12 de junho de 1984"
+revogada: true
 ---
 # Decreto nº 29883, de 14/09/1983
 

@@ -16,6 +16,7 @@ sha256_fonte: "25f2eb35a04d4be427f613718619c4fdf0d35f84ac1321e597982de88cbdb28a"
 sha256_texto: "3e0fa020c9e200080c2485af6c22fbcb4a76cf45f1211da337fbf91e512a2ee3"
 baixado_em: "2026-10-29"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Ordinária nº 3547, de 16 de abril de 2003

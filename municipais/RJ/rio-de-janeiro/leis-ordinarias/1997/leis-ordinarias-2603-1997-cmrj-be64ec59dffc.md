@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/BE
 sha256_fonte: "8573defcc100647bce30bd13df4bd9c35300211163ffe757899d66cba282da31"
 sha256_texto: "12967ed9ae53e217e55798e71310f34162269074efb76140eb44eb6ba7586dbb"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 2603, de 9 de dezembro de 1997

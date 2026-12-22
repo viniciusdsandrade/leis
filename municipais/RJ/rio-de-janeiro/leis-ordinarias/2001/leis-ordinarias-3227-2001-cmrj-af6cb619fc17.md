@@ -16,6 +16,7 @@ sha256_fonte: "cffbbc0000bbe0092a05d0e60f8273162e459390eb47eb741b2a1e092fb912cd"
 sha256_texto: "f67403da68c55ddf937527a0a61dcbe00c58f846e8cba2d9550613a62e3c5ad0"
 baixado_em: "2026-10-29"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Ordinária nº 3227, de 26 de abril de 2001

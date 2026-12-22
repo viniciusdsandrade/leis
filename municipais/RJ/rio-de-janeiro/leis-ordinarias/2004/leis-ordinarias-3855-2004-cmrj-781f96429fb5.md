@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/78
 sha256_fonte: "3872c38e7a036491761cc20651491c229dc6d5829f377fd048e242f4ca256431"
 sha256_texto: "c256642d019edd283bae76636181b2c384966bc5917983071f567cbb4543ed97"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 3855, de 24 de novembro de 2004

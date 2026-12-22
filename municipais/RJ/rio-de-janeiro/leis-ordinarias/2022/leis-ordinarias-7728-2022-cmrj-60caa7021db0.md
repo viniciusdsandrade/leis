@@ -16,6 +16,7 @@ sha256_fonte: "5fb7440069a95f1fed6e6f024ecc056f4a521450d4c36acb45eb795aeb6754bd"
 sha256_texto: "346f4d1b3a6db3cbc4feb126e2779c4420060b60d9175a28620615711d4b234c"
 baixado_em: "2026-10-29"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Ordinária nº 7728, de 20 de dezembro de 2022

@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/81
 sha256_fonte: "7a6b6265d90a0c967fee4518d8ddde302183b3abcff0c2dd9cc3d0114fe50d60"
 sha256_texto: "3e1ab76c3f6c846328e928e29c95a7a35ebba413a579d9c1ac946b95180884c7"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 4555, de 18 de julho de 2007

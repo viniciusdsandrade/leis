@@ -16,6 +16,7 @@ sha256_fonte: "5f2840152a3b788bac3e2210a2a5073b23766e5ffdd261c74353ec69bd5c067b"
 sha256_texto: "1dd1294aa80bb6121a13041c59ecdd585bad6bce694aa5b1e373f70669be68f3"
 baixado_em: "2026-10-29"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Ordinária nº 4050, de 18 de maio de 2005

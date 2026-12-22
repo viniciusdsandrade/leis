@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/FB
 sha256_fonte: "9173dda818ea7ad1b9a3d71df2f322f5aaa2d5da33858b456e6a2581c9fe36d5"
 sha256_texto: "66affbd52c7a35eb9eb1430f73e3ef5d1ccec01278f5b508ef2db6f0d79eee2a"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 4671, de 5 de outubro de 2007

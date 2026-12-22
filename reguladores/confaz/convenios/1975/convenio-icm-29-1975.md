@@ -5,7 +5,6 @@ tipo: "Convênio ICM"
 numero: "29"
 data: 1975-11-05
 ementa: "Altera as relações de equipamentos industriais beneficiados pelo Convênio AE-8/74."
-revogada: null
 situacao_fonte: "Revogado a partir de 01.01.85 pelo Conv. ICM 20/84."
 versao_texto: "texto do portal do CONFAZ (www.confaz.fazenda.gov.br), com as notas de alteração, prorrogação e revogação que o portal acrescenta ao ato; não substitui a publicação no Diário Oficial da União"
 publicacao: "Publicado no DOU de 13.11.75."
@@ -13,6 +12,8 @@ data_publicacao: "1975-11-13"
 fonte: "https://www.confaz.fazenda.gov.br/legislacao/convenios/1975/CV029_75"
 sha256_html_fonte: "3ecb5821bd338b1f9218d1041745f57d27376b31a9929fb531c4d4cea1ae2c44"
 baixado_em: 2026-11-23
+situacao: "Revogado a partir de 01.01.85 pelo Conv. ICM"
+revogada: true
 ---
 # Convênio ICM nº 29, de 5 de novembro de 1975
 

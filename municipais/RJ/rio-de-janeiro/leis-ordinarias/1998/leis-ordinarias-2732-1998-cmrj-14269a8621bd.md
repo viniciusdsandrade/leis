@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/14
 sha256_fonte: "23328ef36374b2e6b04f32ae01a795adfc37b29021d16cfe787a89b6637dac24"
 sha256_texto: "28e0b0e8edea5a21b032a1030c23faad2ec5f58524a344842d9106546f07ee97"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 2732, de 24 de dezembro de 1998

@@ -16,6 +16,7 @@ sha256_fonte: "260191bfd846bc8b76e6541a621f8c0310aea7e71683bad76735dfecef6c76d4"
 sha256_texto: "8d79f6498bcc08a4f43c793ff1d61a81d7eaa2956af115f4fe0dc7cb9665c272"
 baixado_em: "2026-10-28"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Complementar nº 122, de 26 de junho de 2012

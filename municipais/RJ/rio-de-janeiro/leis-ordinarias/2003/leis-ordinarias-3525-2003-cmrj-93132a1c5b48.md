@@ -16,6 +16,7 @@ sha256_fonte: "38c3ee5a5202bdd09521025afa1c0e39d6593ede87dcc025e4688a13e475e100"
 sha256_texto: "f3a932072edbc2a631cfe1ca1c40653354a9f551c11400ff5afe5cbb84275a14"
 baixado_em: "2026-10-29"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Ordinária nº 3525, de 7 de abril de 2003

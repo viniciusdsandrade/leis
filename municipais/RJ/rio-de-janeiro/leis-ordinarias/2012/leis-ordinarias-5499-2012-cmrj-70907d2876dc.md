@@ -16,6 +16,7 @@ sha256_fonte: "3a49ec27f965913b68b84bb174e579693c3137a61a174d0c8d303350b030fd60"
 sha256_texto: "1b43345a53135d528e8f8fdea9264b22832c95122e2e58dc0f40a059eeccc181"
 baixado_em: "2026-10-29"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Ordinária nº 5499, de 17 de agosto de 2012

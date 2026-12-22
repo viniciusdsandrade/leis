@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/ED
 sha256_fonte: "773c85f9cfbd664fa81ecfe9223607a6c93a2630e27ef32c0419e347dcb12462"
 sha256_texto: "a906548f14f7f92011c4b811a7cd9b85fb1b4eb16523555c52a43a5cec9c145e"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 2784, de 23 de abril de 1999

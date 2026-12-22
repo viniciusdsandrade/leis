@@ -9,6 +9,8 @@ versao_texto: "texto do Portal de Legislação da Bahia"
 publicacao: ""
 fonte: "https://www.legislabahia.ba.gov.br/documentos/lei-no-2953-de-16-de-setembro-de-1971"
 baixado_em: 2026-10-13
+situacao: "Revogada pelo art. 6º da Lei nº 3.042, de 17 de outubro de 1972"
+revogada: true
 ---
 # Lei Ordinária nº 2953, de 16/09/1971
 

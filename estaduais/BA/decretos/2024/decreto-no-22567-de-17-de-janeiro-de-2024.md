@@ -9,7 +9,8 @@ publicacao: "DOE quinta-feira, 18 de Janeiro de 2024"
 versao_texto: "texto do Portal de Legislação da Bahia"
 fonte: "https://www.legislabahia.ba.gov.br/documentos/decreto-no-22567-de-17-de-janeiro-de-2024"
 baixado_em: 2026-10-16
-revogada: null
+situacao: "Revogado pelo Decreto 22.978 de 12 de agosto de 2024"
+revogada: true
 ---
 # Decreto nº 22567, de 17/01/2024
 

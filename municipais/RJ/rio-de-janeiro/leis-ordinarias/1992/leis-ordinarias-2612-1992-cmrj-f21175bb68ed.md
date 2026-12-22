@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/F2
 sha256_fonte: "b4094ee0a58b0a32c1a46a7a1b5e0755eb37a1c0d493f1cc69362c271b9a002d"
 sha256_texto: "0c945e0d7dac450b4f737b4cc6178ef8fce083957d205baa6bb38752ccf54e9f"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 2612, de 27 de julho de 1992

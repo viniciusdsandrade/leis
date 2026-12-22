@@ -16,6 +16,7 @@ sha256_fonte: "37d680e7645fb3a642c70e4b895d0b81f8f2ba09a729212e9f3310401f074f8a"
 sha256_texto: "36d020b6674330b6b1d8c3443a1ada87f2e1f139045d35e79b36f9a6697df3f4"
 baixado_em: "2026-10-29"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Ordinária nº 5042, de 18 de junho de 2009

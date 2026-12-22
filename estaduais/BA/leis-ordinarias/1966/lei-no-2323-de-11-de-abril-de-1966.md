@@ -9,6 +9,8 @@ versao_texto: "texto do Portal de Legislação da Bahia"
 publicacao: ""
 fonte: "https://www.legislabahia.ba.gov.br/documentos/lei-no-2323-de-11-de-abril-de-1966"
 baixado_em: 2026-10-13
+situacao: "Parcialmente revogada pelo art. 270 da Lei 6.677 de 23 de setembro de 1994, exceto o artigo 182 e seus parágrafos"
+revogada: null
 ---
 # Lei Ordinária nº 2323, de 11/04/1966
 

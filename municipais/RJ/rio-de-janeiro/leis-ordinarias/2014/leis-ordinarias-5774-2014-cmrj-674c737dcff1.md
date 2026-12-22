@@ -16,6 +16,7 @@ sha256_fonte: "10190885d382cd61e8ed5a1d014b8a58408fa3181c176b19961ac3b42464c913"
 sha256_texto: "fceafd4da9c5d3e43b52b20119fe9e1350d8e36e9a0f43972736d92a61d694f5"
 baixado_em: "2026-10-29"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Ordinária nº 5774, de 16 de julho de 2014

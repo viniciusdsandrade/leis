@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/33
 sha256_fonte: "13064f3d7aa00577d6cba24cc5bf8704ba51b1ecf6408d905fc2d1a5c0082f0c"
 sha256_texto: "872e2f72d61ce32697995be42c6bc5a0abfadc86acfcd9337e45085d7184720b"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 6688, de 19 de dezembro de 2019

@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/CE
 sha256_fonte: "fc94424b9dae6b5155d1321cb8fd29d0104bb664aac5ba32c3db6c8cdb6e0dc5"
 sha256_texto: "879f7213db88b7057354f2f192dded3627dc52b6cf176997de9f058ac45a8250"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 5049, de 13 de junho de 2006

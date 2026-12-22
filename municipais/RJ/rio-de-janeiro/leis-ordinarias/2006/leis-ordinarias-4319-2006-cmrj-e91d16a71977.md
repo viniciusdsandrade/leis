@@ -16,6 +16,7 @@ sha256_fonte: "e23dadffae136a64573d9fc5b21462657112228d3c2bac5f82c80b91a6529d19"
 sha256_texto: "0738ff5618045809ee468b3cd31f292f1b72f97c120642af798b9bad91d4c283"
 baixado_em: "2026-10-29"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Ordinária nº 4319, de 27 de abril de 2006

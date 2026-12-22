@@ -16,6 +16,7 @@ sha256_fonte: "3ecdc37f9bd15849c793848d055c3d40c8e395cccf10c1e54f839117cd15172c"
 sha256_texto: "9c0eb49cca003ebe71c434b44ddb1cdb6eb6b33b9fd36ad2b6bc90fef3d45bcd"
 baixado_em: "2026-10-29"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Ordinária nº 4064, de 24 de maio de 2005

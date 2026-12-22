@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/FB
 sha256_fonte: "3e4c8f0a12fcf56a9626a414fa98846672e1774e20b3cb63386ba4f6a6218797"
 sha256_texto: "27b37a1eca9f3e5d1785a6dcbe95cf56e411c64772dbbecc885e0d2540d7a4c9"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 5056, de 29 de junho de 2009

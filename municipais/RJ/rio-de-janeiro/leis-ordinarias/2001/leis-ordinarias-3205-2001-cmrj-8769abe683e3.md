@@ -16,6 +16,7 @@ sha256_fonte: "938d9cf45d2991623f9d1786995dfd6fac0c7067f29c67cfeb531c02ecf6d485"
 sha256_texto: "f88e7ef8dee52718ec95c27660e6784689a77487a0cf6e38098522ad3cbaccc8"
 baixado_em: "2026-10-29"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Ordinária nº 3205, de 27 de março de 2001

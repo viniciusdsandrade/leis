@@ -9,6 +9,8 @@ publicacao: ""
 versao_texto: "texto do Portal de Legislação da Bahia"
 fonte: "https://www.legislabahia.ba.gov.br/documentos/decreto-no-15037-de-08-de-abril-de-2014"
 baixado_em: 2026-10-16
+situacao: "Revogado pelo Decreto nº 16.592 , de 18 de fevereiro de 2016"
+revogada: true
 ---
 # Decreto nº 15037, de 08/04/2014
 

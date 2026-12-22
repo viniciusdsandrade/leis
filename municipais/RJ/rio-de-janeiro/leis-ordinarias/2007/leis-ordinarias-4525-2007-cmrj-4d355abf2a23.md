@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/4D
 sha256_fonte: "0762c1ec230202182a1464f59648329f2fc253a14fa3a4ab801e7f454a6acc38"
 sha256_texto: "b25454986962ae465b52d8064bc52711f8ecf0f17a8d73bccece6b8da7604eb9"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 4525, de 14 de junho de 2007

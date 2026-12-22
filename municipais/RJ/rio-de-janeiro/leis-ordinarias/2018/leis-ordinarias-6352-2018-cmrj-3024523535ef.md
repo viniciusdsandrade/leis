@@ -16,6 +16,7 @@ sha256_fonte: "6f36a86abe44093a9ffdf50f955c8610999de8322c453bc9e0e875f9725b8a8e"
 sha256_texto: "4ad19699a70a9d09cd6d5ac35ab59a40376fb1fe6f57b40ef54474223d9f31ff"
 baixado_em: "2026-10-29"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Ordinária nº 6352, de 8 de maio de 2018

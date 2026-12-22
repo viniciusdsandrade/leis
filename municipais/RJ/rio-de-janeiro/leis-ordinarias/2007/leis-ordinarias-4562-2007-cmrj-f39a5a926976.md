@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/F3
 sha256_fonte: "b09a9b23666600fbc86b3ad73e81dcbbee0d3ce3c011658c50e0013ff41117d8"
 sha256_texto: "c395f23e2219d7eed9ca21d4bcb293c15550d35b5a6082e4e3df1ee2952a4825"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 4562, de 18 de julho de 2007

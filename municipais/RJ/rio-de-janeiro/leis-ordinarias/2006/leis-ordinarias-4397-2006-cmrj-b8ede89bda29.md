@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/B8
 sha256_fonte: "f728579f5d7167088fb20190b091091cb0bc3773d933480f4d454cf2fb02bb87"
 sha256_texto: "af8a24844fa040b6b12a46337a9ed9bb7f43f6c1102a48d0a818559dfd98aca3"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 4397, de 15 de setembro de 2006

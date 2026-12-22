@@ -9,6 +9,8 @@ publicacao: "DOE sexta-feira, 13 de Julho de 2018"
 versao_texto: "texto do Portal de Legislação da Bahia"
 fonte: "https://www.legislabahia.ba.gov.br/documentos/decreto-no-18489-de-12-de-julho-de-2018"
 baixado_em: 2026-10-16
+situacao: "Revogado pelo Art. 5º do Decreto nº 23.132 de 10 de outubro de 2024"
+revogada: true
 ---
 # Decreto nº 18489, de 12/07/2018
 

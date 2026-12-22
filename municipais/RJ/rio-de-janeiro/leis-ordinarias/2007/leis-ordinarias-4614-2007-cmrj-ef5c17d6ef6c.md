@@ -16,6 +16,7 @@ sha256_fonte: "cb9076c58f74e505b74699c676809d15bf17fdb1902647a2a0e490ba96d8a69c"
 sha256_texto: "8c69c69ef21f0a008a0ff8e5f74c7a4e5b24f6f14cb84fc8b23b0776f69b6f9a"
 baixado_em: "2026-10-29"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Ordinária nº 4614, de 25 de setembro de 2007

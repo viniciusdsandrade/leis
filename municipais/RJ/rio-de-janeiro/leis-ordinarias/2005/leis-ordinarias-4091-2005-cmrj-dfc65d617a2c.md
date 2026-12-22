@@ -16,6 +16,7 @@ sha256_fonte: "eaa6aa72ad10e9badbbb412aa20a64f4ed805d083b289da48af3bc95b1ea50cc"
 sha256_texto: "43094ad77dadb425db487afec7878528b64c7cdcda562cab51bfdd83d748bd41"
 baixado_em: "2026-10-29"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Ordinária nº 4091, de 8 de junho de 2005

@@ -16,6 +16,7 @@ sha256_fonte: "93fd481312b82ae2c811e4e54d93518364e429dcd6e0ff9bca3828daca0ea02d"
 sha256_texto: "4525b0952041dd5792874a3af4fd0465e9c6c0e61643fbba20aab7b304150cc0"
 baixado_em: "2026-10-29"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Ordinária nº 6236, de 5 de setembro de 2017

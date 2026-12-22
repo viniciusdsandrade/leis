@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/21
 sha256_fonte: "5b58269055a02f11d607dfc7f09aced5dafd23cf5a15fee3520dd59e4522ab18"
 sha256_texto: "3bf6c5e5a6acfd012d48ae4724940cdadaf63cd9ef4e46ef88a8aa310933bb12"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 4822, de 7 de maio de 2008

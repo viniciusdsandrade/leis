@@ -16,6 +16,7 @@ sha256_fonte: "7369610fa4abab2c246c26de15a47007561a28adb32c7531493caca1982b967c"
 sha256_texto: "5101965dbd73c345c0d1112c3e616b9a6793df2069b2400afe7b75f8495204a9"
 baixado_em: "2026-10-29"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Ordinária nº 5396, de 7 de maio de 2012

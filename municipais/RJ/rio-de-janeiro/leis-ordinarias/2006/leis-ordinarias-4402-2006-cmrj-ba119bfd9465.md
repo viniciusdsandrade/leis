@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/BA
 sha256_fonte: "e3c1666ca29b3da6d24a488dd682277bf3a44d032d30c521a07f5e55db040001"
 sha256_texto: "ba808f06896c8961ee0c935f1ce3b58eeb45cd866657d35fd75ac178448ada5b"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 4402, de 19 de setembro de 2006

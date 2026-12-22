@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/29
 sha256_fonte: "ef72d3f191b2521fc8458624b718ee0bed40c638d5dffd68dcf69a6f6bc19763"
 sha256_texto: "c915c27503cb20139f99382bdceb6387005b7efed22e0148721cda2f058c51f0"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 5198, de 30 de junho de 2010

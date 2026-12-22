@@ -9,7 +9,8 @@ publicacao: "DOE sábado, 28 de Agosto de 2021"
 versao_texto: "texto do Portal de Legislação da Bahia"
 fonte: "https://www.legislabahia.ba.gov.br/documentos/decreto-no-20683-de-27-de-agosto-de-2021"
 baixado_em: 2026-10-16
-revogada: null
+situacao: "Revogado pelo Decreto nº 23.335 de 06 de janeiro de 2025"
+revogada: true
 ---
 # Decreto nº 20683, de 27/08/2021
 

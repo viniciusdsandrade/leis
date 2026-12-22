@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/7B
 sha256_fonte: "6c5efec0f5139b89f1e088f34df202f8b8ea0b5413d85bd608a2dbc6896102ba"
 sha256_texto: "4c26c6c716b20b92a8f8f0fb477a00c3336724cf63e4a7a89533419e1fb37b41"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 3834, de 9 de setembro de 2004

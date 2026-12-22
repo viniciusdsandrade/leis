@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/4B
 sha256_fonte: "41b2e983bc2fdd6a410a747761928444af1e7f32ef6a1457fb0d9c21be1c28c1"
 sha256_texto: "2d4b306d8ab18bf38710704fa40272cf451f970658dee803a0daff798685703d"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 3766, de 3 de junho de 2004

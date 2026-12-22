@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/2F
 sha256_fonte: "ec0a27ef3a312ea5493fa7900af3be151ab6b5bf8a3c1afe8389da732242efdf"
 sha256_texto: "00297ed8a89da03e4ec63ddeb4b86572d9cd4beb3c2130040b13b5d3c64584d8"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 3132, de 5 de dezembro de 2000

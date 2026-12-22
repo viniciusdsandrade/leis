@@ -16,6 +16,7 @@ sha256_fonte: "391e46651d78e7a5b222136040e0c383cbbe8023db64be60855f22d898e8fbd2"
 sha256_texto: "afbdeb37d2da1da4c2c10aff0e4dc5dedc916d56f9606a2d0634861a8be2af8e"
 baixado_em: "2026-10-29"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Ordinária nº 4087, de 1 de junho de 2005

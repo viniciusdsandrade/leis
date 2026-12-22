@@ -5,7 +5,6 @@ tipo: "Convênio ICM"
 numero: "20"
 data: 1975-11-05
 ementa: "Dá nova redação ao parágrafo 2º, da cláusula primeira, do Convênio AE-2/73, de 7 de fevereiro de 1973."
-revogada: null
 situacao_fonte: "Revogado a partir de 01.01.84 pelo Conv. ICM 35/83, para os Estados mencionados na sua cláusula sexta, EXCETO em relação às operações interestaduais que ocorrerem até 31.12.88, com as mercadorias que especifica, que tenham por origem ou destino os Estados das Regiões Norte, Nordeste e Distrito Federal. Sem eficácia em virtude de legislação posterior."
 versao_texto: "texto do portal do CONFAZ (www.confaz.fazenda.gov.br), com as notas de alteração, prorrogação e revogação que o portal acrescenta ao ato; não substitui a publicação no Diário Oficial da União"
 publicacao: "Publicado no DOU de 13.11.75."
@@ -13,6 +12,8 @@ data_publicacao: "1975-11-13"
 fonte: "https://www.confaz.fazenda.gov.br/legislacao/convenios/1975/CV020_75"
 sha256_html_fonte: "c0a591bfe28bcb87aed91f5a8af8566699f7a0785101b9a64a3b6be8abdd7bf7"
 baixado_em: 2026-11-23
+situacao: "Revogado a partir de 01.01.84 pelo Conv. ICM"
+revogada: true
 ---
 # Convênio ICM nº 20, de 5 de novembro de 1975
 

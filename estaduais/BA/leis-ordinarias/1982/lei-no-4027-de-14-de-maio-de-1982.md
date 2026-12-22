@@ -9,6 +9,8 @@ versao_texto: "texto do Portal de Legislação da Bahia"
 publicacao: ""
 fonte: "https://www.legislabahia.ba.gov.br/documentos/lei-no-4027-de-14-de-maio-de-1982"
 baixado_em: 2026-10-13
+situacao: "Revogada pelo art. 20 da Lei nº 4.117, de 29 de abril de 1983"
+revogada: true
 ---
 # Lei Ordinária nº 4027, de 14/05/1982
 

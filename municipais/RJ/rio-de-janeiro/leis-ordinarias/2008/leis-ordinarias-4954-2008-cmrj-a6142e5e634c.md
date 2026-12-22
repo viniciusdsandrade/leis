@@ -16,6 +16,7 @@ sha256_fonte: "acec511d71786c251f4c977eba6f112159ecfd6269dc479265f84596b99eabb9"
 sha256_texto: "10b6c72628294e5ccd5de80d1b5cf42f8e6034a3642017cbe652a74d218825dc"
 baixado_em: "2026-10-29"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Ordinária nº 4954, de 2 de dezembro de 2008

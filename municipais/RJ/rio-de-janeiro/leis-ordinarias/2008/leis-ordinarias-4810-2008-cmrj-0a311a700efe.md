@@ -16,6 +16,7 @@ sha256_fonte: "f1b6959931fb6c20fc319706a8b0414f38074e97eb3f2025e00adb50b54536f1"
 sha256_texto: "e79fd85de897faa45b592aeeffebb4c68ad3d561bafe472751aca9564272f5b8"
 baixado_em: "2026-10-29"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Ordinária nº 4810, de 2 de abril de 2008

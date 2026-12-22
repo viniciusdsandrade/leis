@@ -16,6 +16,7 @@ sha256_fonte: "b21ea1dd8f4e5a5bde2ab18ec614119702a0751e5251409e60d7598231fac61e"
 sha256_texto: "592ab3f5535660b4bb7d14ff2b5d7cc0d10558dc225fee66c16a9506796cb9ef"
 baixado_em: "2026-10-29"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Ordinária nº 3878, de 15 de dezembro de 2004

@@ -16,6 +16,7 @@ sha256_fonte: "212bf820400a130b6186542279c8a97f81463e54a6f50cafb3c671ce94d1c2d5"
 sha256_texto: "d694d90ac2efe9f6ca045c362514a9666c4b00ca84e7fe8a2776dfb505b3fed9"
 baixado_em: "2026-10-29"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Ordinária nº 3394, de 15 de maio de 2002

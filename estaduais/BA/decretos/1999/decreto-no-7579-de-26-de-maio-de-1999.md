@@ -9,6 +9,8 @@ publicacao: ""
 versao_texto: "texto do Portal de Legislação da Bahia"
 fonte: "https://www.legislabahia.ba.gov.br/documentos/decreto-no-7579-de-26-de-maio-de-1999"
 baixado_em: 2026-10-16
+situacao: "Revogado pelo Art. 10 do Decreto nº 14.202 de 09 de novembro de 2012"
+revogada: true
 ---
 # Decreto nº 7579, de 26/05/1999
 

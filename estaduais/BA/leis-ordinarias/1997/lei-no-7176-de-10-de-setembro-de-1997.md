@@ -9,6 +9,8 @@ versao_texto: "texto do Portal de Legislação da Bahia"
 publicacao: ""
 fonte: "https://www.legislabahia.ba.gov.br/documentos/lei-no-7176-de-10-de-setembro-de-1997"
 baixado_em: 2026-10-13
+situacao: "Revogada pelo art. 14 da Lei nº 13.466, de 22 de dezembro de 2015"
+revogada: true
 ---
 # Lei Ordinária nº 7176, de 10/09/1997
 

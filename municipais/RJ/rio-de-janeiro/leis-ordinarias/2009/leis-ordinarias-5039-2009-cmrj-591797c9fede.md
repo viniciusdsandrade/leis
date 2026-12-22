@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/59
 sha256_fonte: "a9f5225acab8b91dce48661e470ac0c9325895141f8bc8acd19689913ce5e8f0"
 sha256_texto: "3c354e140086f77d92f932b58fef43612033abf37f6f8ad818b137da6f087d92"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 5039, de 2 de junho de 2009

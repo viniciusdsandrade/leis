@@ -16,6 +16,7 @@ sha256_fonte: "02557db4612161523ddde124de463e21694b2562499dc86c6191eb4fd89d6558"
 sha256_texto: "71907d7012f92a01ecacf1c23b6e817afaf5a3dbf0e0d685bd5678ee7f91b3a1"
 baixado_em: "2026-10-29"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Ordinária nº 3939, de 15 de março de 2005

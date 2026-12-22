@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/23
 sha256_fonte: "6ab03816d058f00495baadaf9c928e4a1f7a12d5a4971231e68cf640324747f5"
 sha256_texto: "b4c5255a268bf251d82f8e880da8323101409d87ab78b8dec3789cf62c445eb6"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 3764, de 12 de dezembro de 2023

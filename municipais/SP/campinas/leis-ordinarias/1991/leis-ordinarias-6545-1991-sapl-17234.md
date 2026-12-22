@@ -13,6 +13,8 @@ fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/19
 sha256_fonte: "0828c2e206c8a97667779ff56e671f7fcc281a0f48921e7f09f9b37540e2369d"
 sha256_texto: "7f47b401c87dfa94c78167323b798627f1237660e4ac33211148196a28e1d0f7"
 baixado_em: "2026-10-30"
+situacao: "Revogada pela Lei nº 9064"
+revogada: true
 ---
 
 # Lei nº 6.545, de 02 de julho de 1991

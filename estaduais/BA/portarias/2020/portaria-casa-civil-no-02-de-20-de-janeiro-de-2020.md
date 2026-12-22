@@ -6,10 +6,11 @@ numero: "02"
 data: 2020-01-20
 ementa: ""
 publicacao: "DOE terça-feira, 21 de Janeiro de 2020"
-revogada: null
 versao_texto: "texto do Portal de Legislação da Bahia"
 fonte: "https://www.legislabahia.ba.gov.br/documentos/portaria-casa-civil-no-02-de-20-de-janeiro-de-2020"
 baixado_em: 2026-11-14
+situacao: "Revogada pela Portaria Casa Civil nº 24 de 10 de novembro de 2021"
+revogada: true
 ---
 # Portaria nº 02, de 20/01/2020
 

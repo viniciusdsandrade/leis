@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/45
 sha256_fonte: "21066428b8cfee341a6d0ff4442daaf90fa83b28b79d782adceec9a39a77eb7a"
 sha256_texto: "a115bc8e9a1c72b63a94a71a5842eb8c95832c7baa2a6c3575b2370aaae68849"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 3615, de 22 de agosto de 2003

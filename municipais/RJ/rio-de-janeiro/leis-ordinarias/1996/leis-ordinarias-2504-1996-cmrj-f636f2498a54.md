@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/F6
 sha256_fonte: "37316f4b4bc6f5dc1a61c327deceb5413ec14b27c2c7964eb9c2004bb20626ec"
 sha256_texto: "39ae6ae96d8f80c8b075236facd0a6a817a0865d00c13f8624c41079cd96a720"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 2504, de 26 de novembro de 1996

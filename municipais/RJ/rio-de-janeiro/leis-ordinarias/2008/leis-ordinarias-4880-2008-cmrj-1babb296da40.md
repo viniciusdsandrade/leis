@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/1B
 sha256_fonte: "7f713fe597bc757f47f4bf6ec6567260cb2be8789e137c2233ae31a43e88ee0b"
 sha256_texto: "ef287ab3059d7896e35bbdd97e57a49b85c181fe1fe54e436aae93018303c07c"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 4880, de 22 de julho de 2008

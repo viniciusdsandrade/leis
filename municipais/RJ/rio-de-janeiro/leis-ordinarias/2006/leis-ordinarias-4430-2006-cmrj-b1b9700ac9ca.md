@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/B1
 sha256_fonte: "19eb60a5b4f4bf2449bca609793661d536aa0a433d11557901fafdcbddcc39bd"
 sha256_texto: "619ec4aabb07739fd804f66ed8c7742af3234eb4e1a3530b03fbbf7ec87dcff5"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 4430, de 14 de dezembro de 2006

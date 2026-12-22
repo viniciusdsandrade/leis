@@ -193,6 +193,10 @@ e `sha256_texto` registram a proveniência do texto. Quando o texto vem de uma f
 ficha, como no exemplo, `fonte` continua apontando para a ficha oficial, `fonte_texto` aponta para
 a página do texto e `versao_texto` diz de onde ele veio.
 
+Várias fontes só dizem que a norma foi revogada numa nota no alto do texto. `scripts/situacao_da_nota.py` leva essa
+nota para `situacao` e marca `revogada: true`; rode-o depois de cada coleta. `vigente_fonte: false` quer dizer que a
+fonte dá a norma como sem vigor por outro motivo, como inconstitucionalidade ou efeitos cessados.
+
 O campo `tipo` usa o vocabulário canônico de `CANONICO`, em `scripts/comum.py`, que
 `scripts/normalizar.py` reaplica ao acervo gravado; por isso `lei-ordinaria` e
 `leis-ordinarias`, ou `Lei` e `LEI ORDINARIA`, não coexistem.

@@ -16,6 +16,7 @@ sha256_fonte: "176e8f9a46cd3d29e6e792d1de5392bb5c02e852f0b3a6e5a24ff1e9fd899977"
 sha256_texto: "6c15294b5170ba89722e39479c9b650dad9148318a0d38e4d583058ce9481e4b"
 baixado_em: "2026-10-29"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Ordinária nº 4002, de 15 de abril de 2005

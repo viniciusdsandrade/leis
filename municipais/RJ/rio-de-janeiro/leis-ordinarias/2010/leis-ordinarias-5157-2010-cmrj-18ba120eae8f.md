@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/18
 sha256_fonte: "f0f09131c2c52657b81e79730aafb2a12ce491e4dbc4392d083e28e60e64ec7b"
 sha256_texto: "59190ee50c330469c6717101f9dbf68c6dbd2e6d67ad446eb044a7b1d2eae3be"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 5157, de 30 de abril de 2010

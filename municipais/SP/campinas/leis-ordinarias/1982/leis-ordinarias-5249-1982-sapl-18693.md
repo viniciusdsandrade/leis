@@ -13,6 +13,8 @@ fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/19
 sha256_fonte: "ac66462cf1ec347d407d2cae8d2ab0facaf952a968425babb9b41e1790b9f8ca"
 sha256_texto: "12235a6308c3368a7bf44e4617c873e5e3a3901b63b26408238c0079c4d4294f"
 baixado_em: "2026-10-30"
+situacao: "Revogada pela Lei 5782"
+revogada: true
 ---
 
 # Lei nº 5.249, de 10 de maio de 1982

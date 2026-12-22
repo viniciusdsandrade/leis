@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/68
 sha256_fonte: "39653dee29ba8ac49154155cf70e6d576223898866791f85b62f9df9afa1e5bb"
 sha256_texto: "b33a6aa004e2bdc3c984f6d0691096c4b8a4714e2a61ef10129168b216c27cf5"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 5017, de 6 de maio de 2009

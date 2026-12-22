@@ -16,6 +16,7 @@ sha256_fonte: "74319e34cdcb3dd062f2b76f0fa61f4253452ab61bae390b9cb9bc4db161f838"
 sha256_texto: "e5a92db2e8c30c54ae94890274742fa6ea80f7cb787fba1b87e83298d5b85d58"
 baixado_em: "2026-10-29"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Ordinária nº 4123, de 30 de junho de 2005

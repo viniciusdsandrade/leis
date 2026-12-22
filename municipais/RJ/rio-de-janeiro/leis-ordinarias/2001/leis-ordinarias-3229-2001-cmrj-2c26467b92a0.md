@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/2C
 sha256_fonte: "ffc0502ddd2408578eb349a5839f4b2cad11a620ccbc0c38e7fa180e80540b6f"
 sha256_texto: "5211143c230e47d6cd59893b73a20f73a656165cef87dc39bbfe57001ba5a77b"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 3229, de 24 de maio de 2001

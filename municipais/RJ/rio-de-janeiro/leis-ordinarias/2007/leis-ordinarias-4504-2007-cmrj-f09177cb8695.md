@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/F0
 sha256_fonte: "72136aa92693f3b404d558dfbdfb2c2a2600732784348f06bd72221a7d29f4cc"
 sha256_texto: "e30320e525cc2e650380cd2a6191241d3ddef627e8035a973cddc253ae1e3cfa"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 4504, de 24 de maio de 2007

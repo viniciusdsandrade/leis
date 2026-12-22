@@ -9,6 +9,8 @@ versao_texto: "texto do Portal de Legislação da Bahia"
 publicacao: ""
 fonte: "https://www.legislabahia.ba.gov.br/documentos/lei-no-8268-de-04-de-julho-de-2002"
 baixado_em: 2026-10-13
+situacao: "Revogada pelo Art. 17 da Lei nº 12.593, de 25 de outubro de 2012"
+revogada: true
 ---
 # Lei Ordinária nº 8268, de 04/07/2002
 

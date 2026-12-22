@@ -13,6 +13,8 @@ fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/19
 sha256_fonte: "fd4dd9919fd203aa35febe2e9c8f39d790a9ec80313e0a7fd0583ae9c4004a1e"
 sha256_texto: "342f7b0437f1b09c0a65e10c3a950be71323252ec3d901d48d6737307f7f3831"
 baixado_em: "2026-10-30"
+situacao: "Revogada pela Lei nº 2452"
+revogada: true
 ---
 
 # Lei nº 2.132, de 02 de setembro de 1959

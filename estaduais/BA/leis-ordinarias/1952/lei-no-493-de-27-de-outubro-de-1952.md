@@ -9,6 +9,8 @@ versao_texto: "texto do Portal de Legislação da Bahia"
 publicacao: ""
 fonte: "https://www.legislabahia.ba.gov.br/documentos/lei-no-493-de-27-de-outubro-de-1952"
 baixado_em: 2026-10-13
+situacao: "Revogada pelo art. 7º da Lei nº 2.313, de 15 de fevereiro de 1966"
+revogada: true
 ---
 # Lei Ordinária nº 493, de 27/10/1952
 

@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/75
 sha256_fonte: "c23f38ceaf9321c9160039416fdbfa81f7b8a9c9814ef0c3d8e1365996bdfff1"
 sha256_texto: "e0171a6b03374d3c213225b13c1fca0cb8a7b2baf228f9a0614f9535e39e225c"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 8205, de 28 de novembro de 2023

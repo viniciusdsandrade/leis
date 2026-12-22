@@ -13,6 +13,8 @@ fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/19
 sha256_fonte: "500b295be7fea97be2a7299bb74be308ac556efb90c4f84108dc888cfd1e2106"
 sha256_texto: "7579515df75c6e1d6b3a2fffea2280ccb9ece44d3e8dd176906d87e902bf47f0"
 baixado_em: "2026-10-30"
+situacao: "Revogada pela Lei 1.258/55"
+revogada: true
 ---
 
 # Lei nº 1.205, de 21 de setembro de 1954

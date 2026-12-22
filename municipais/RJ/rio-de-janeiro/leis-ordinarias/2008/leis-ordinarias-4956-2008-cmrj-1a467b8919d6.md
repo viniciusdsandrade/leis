@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/1A
 sha256_fonte: "2223e4ffaa884c90a0a8fd8931b61408997b2a93b197c988ce248ceb8f3fae10"
 sha256_texto: "f0ae3cdb9a4bac50e2f6d7ee915dcd7bc99a1d543f864f5fdbf2db0b73bbdc5e"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 4956, de 3 de dezembro de 2008

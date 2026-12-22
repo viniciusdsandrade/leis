@@ -5,7 +5,6 @@ tipo: "Ajuste SINIEF"
 numero: "8"
 data: 2008-07-04
 ementa: "Dispõe sobre as remessas de mercadorias destinadas a demonstração e mostruário."
-revogada: null
 situacao_fonte: "Revogado, a partir de 01.06.18, pelo Ajuste SINIEF 02/18."
 versao_texto: "texto do portal do CONFAZ (www.confaz.fazenda.gov.br), com as notas de alteração, prorrogação e revogação que o portal acrescenta ao ato; não substitui a publicação no Diário Oficial da União"
 publicacao: "Publicado no DOU de 08.07.08, pelo Despacho 47/08."
@@ -13,6 +12,8 @@ data_publicacao: "2008-07-08"
 fonte: "https://www.confaz.fazenda.gov.br/legislacao/ajustes/2008/AJ_008_08"
 sha256_html_fonte: "217a3078fd8677292a71534c2149b5f95254ce9973d8937e177d70abf531168c"
 baixado_em: 2026-11-23
+situacao: "Revogado, a partir de 01.06.18, pelo Ajuste SINIEF 02/18"
+revogada: true
 ---
 # Ajuste SINIEF nº 8, de 4 de julho de 2008
 

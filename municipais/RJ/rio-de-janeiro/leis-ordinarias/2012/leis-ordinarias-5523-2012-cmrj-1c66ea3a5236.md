@@ -16,6 +16,7 @@ sha256_fonte: "2763a966f9cc54dc60e91b8a9c99d18a0059be66ed52151db0cb50be28c4f8d8"
 sha256_texto: "12a1ba36017c195b8656915b680d104760a2cfb8f101f503d7ad6f5eadc92085"
 baixado_em: "2026-10-29"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Ordinária nº 5523, de 19 de setembro de 2012

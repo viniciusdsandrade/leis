@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/11
 sha256_fonte: "1e246f1bab9a09819e1b8d1077e7bde37df984f5e9b822302ec0be2648cd2758"
 sha256_texto: "f8c0aa705bfce88a77c2b7da4f3df0cf8f474029ffa14aad97bb4ea1ff87cb3d"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 3609, de 23 de julho de 2003

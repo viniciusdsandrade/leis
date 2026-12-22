@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/90
 sha256_fonte: "378f16146ea06477c8709a8b1010d8d462f3ca7098c232387e82805686d9f51b"
 sha256_texto: "67dfb7f23b7950e8b504bac6f50138eb9aac2004f8444cc20b6738b90c90caef"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 3128, de 1 de dezembro de 2000

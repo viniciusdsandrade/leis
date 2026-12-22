@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/A0
 sha256_fonte: "042aaf9cb9c0fe079879cbd288dc47e3571512c7f3ad34fed9518dad133eb005"
 sha256_texto: "4a80fd56f1655ba2e0c8c9216f344dfea292c6365de0126a09131281ed5184e7"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 4922, de 17 de outubro de 2008

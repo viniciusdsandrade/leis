@@ -16,6 +16,7 @@ sha256_fonte: "d51e99944b728e51b7bb02d3c53d8215ef1270898d26f695c9ae9471dae49636"
 sha256_texto: "05bfb6e7d37dc5529aa2b8b074cc1e0fd11883d4e4672feff9cabe3d8c91741e"
 baixado_em: "2026-10-29"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Ordinária nº 4094, de 8 de junho de 2005

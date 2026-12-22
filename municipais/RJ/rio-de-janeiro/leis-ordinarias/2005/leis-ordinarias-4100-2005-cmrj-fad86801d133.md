@@ -16,6 +16,7 @@ sha256_fonte: "1ef3f273870053674c37261fec1259d802cb206131886f6f009794b106fee016"
 sha256_texto: "c0912771d3c95fb83fd2f92f005e8b1614a938a0b71ff4f942628010909a3b23"
 baixado_em: "2026-10-29"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Ordinária nº 4100, de 15 de junho de 2005

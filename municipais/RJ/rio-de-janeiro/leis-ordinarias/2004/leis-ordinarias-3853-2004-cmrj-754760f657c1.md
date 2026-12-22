@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/75
 sha256_fonte: "c6066e5a84133e1caf26402b22146b566903699e3912470c7f9f4cacdf1d9b64"
 sha256_texto: "91d1f42730978aa6d8c57e10317451b47eff1c7b5d83b6b658e87408ec306b6c"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 3853, de 24 de novembro de 2004

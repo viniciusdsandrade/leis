@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/D4
 sha256_fonte: "6a0369692b473671b7f11abe622aa24ed93a836eb1f9dfa7ab4f91b180516bd3"
 sha256_texto: "a82a04e2dbc43357d55d6ae7d9c97b67bbc009f2ad5fa9641f87d135c136c6e3"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 3542, de 16 de abril de 2003

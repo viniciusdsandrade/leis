@@ -16,6 +16,7 @@ sha256_fonte: "adbddfc4ef6cdd1b07f70ddaeb781734df0c88e58f93f9c1e0efc3e097496a69"
 sha256_texto: "7e3bbda811af2b285a7848de01bfd88e4b933076406b8cbec32bba93474c340d"
 baixado_em: "2026-10-29"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Ordinária nº 4621, de 25 de setembro de 2007

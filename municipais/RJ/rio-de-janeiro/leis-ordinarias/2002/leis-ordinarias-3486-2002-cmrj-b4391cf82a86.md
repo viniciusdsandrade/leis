@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/B4
 sha256_fonte: "d5e5738995a18fed8ac57203d29008e70f486b04ff51cc15a633e73bc47e8dd9"
 sha256_texto: "f27efeb58794ae595b0bb2641052b4f7364219166a7fd3bbe2f4f91ac1199c36"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 3486, de 26 de dezembro de 2002

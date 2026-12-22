@@ -9,6 +9,8 @@ versao_texto: "texto do Portal de Legislação da Bahia"
 publicacao: ""
 fonte: "https://www.legislabahia.ba.gov.br/documentos/lei-no-12045-de-04-de-janeiro-de-2011"
 baixado_em: 2026-10-13
+situacao: "Revogada pela Lei nº 12.611 , de 28 de dezembro de 2012"
+revogada: true
 ---
 # Lei Ordinária nº 12045, de 04/01/2011
 

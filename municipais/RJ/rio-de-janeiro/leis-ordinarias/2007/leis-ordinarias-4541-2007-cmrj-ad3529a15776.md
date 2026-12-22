@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/AD
 sha256_fonte: "fa86882c106110c8443bedee37097964d1c4a0bc743f55dea4e2f939e926b366"
 sha256_texto: "3f04adc9993ba14b1837f1b27cbe49c3f58ba51e2622b99ee154dd05b7b9a8ba"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 4541, de 9 de julho de 2007

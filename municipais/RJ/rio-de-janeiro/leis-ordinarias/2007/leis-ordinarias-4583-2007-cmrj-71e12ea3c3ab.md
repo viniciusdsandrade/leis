@@ -16,6 +16,7 @@ sha256_fonte: "d9d0853b894397f451ce0ef36b76d7b3b84d9cc8fbaec9f20bba059fd4ce60f8"
 sha256_texto: "25e563be9d3c1fcf0f7a94a0b155fb665a03a01055c650a265828ed8ae27525b"
 baixado_em: "2026-10-29"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Ordinária nº 4583, de 18 de setembro de 2007

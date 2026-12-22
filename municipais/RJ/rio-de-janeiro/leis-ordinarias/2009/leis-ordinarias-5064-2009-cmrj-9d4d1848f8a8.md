@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/9D
 sha256_fonte: "c5fc5101f2a3b1d19ca5c4b4330ee30d61c09fe1fe3fcbbe319ec363bb95b425"
 sha256_texto: "5c1d3cc722d53ead73d87962eecf5ff0440855e464a1807c2d96a996417daafd"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 5064, de 8 de julho de 2009

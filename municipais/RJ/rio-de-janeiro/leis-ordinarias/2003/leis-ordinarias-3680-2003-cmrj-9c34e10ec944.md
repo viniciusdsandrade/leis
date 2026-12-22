@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/9C
 sha256_fonte: "c7bb729ce83a8136e3b0d0ea145a91fc8aab2283f3c244c72e97ec594d3c1d53"
 sha256_texto: "b088f9e16160e3e0dfa61b24d3dc9dc58d23db7f82ecaa29bf255f2716afbede"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 3680, de 7 de novembro de 2003

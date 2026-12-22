@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/89
 sha256_fonte: "ec60b5d6141124f58b12d9aec81941cf47f5f4b363e5654b529902eb86f539ce"
 sha256_texto: "b34add5f32743c4ec3e5da995e7e7673971017675fd9520ba47e5d165399bc16"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 3320, de 10 de dezembro de 2001

@@ -16,6 +16,7 @@ sha256_fonte: "e9c6643ed8fb1fe3b156b0d4ef2c3b29adfaf3ba5e39992a3e36c6301c2d7705"
 sha256_texto: "d6a2be33defb2e9a3a5e574ae8eb56bcb30dd52086427cab0b4d5f4b5f6fb068"
 baixado_em: "2026-10-29"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Ordinária nº 7879, de 18 de maio de 2023

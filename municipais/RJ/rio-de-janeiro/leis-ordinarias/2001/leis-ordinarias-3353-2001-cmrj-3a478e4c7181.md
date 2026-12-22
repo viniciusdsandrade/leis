@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/3A
 sha256_fonte: "777ce1e58dedb0e26bd6218a51ed34e765ca209754b757be3f3b6726419bd07d"
 sha256_texto: "dcd799282445f45b16dbee445a50cd582ec6b60758a901d1f87be461ac364b52"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 3353, de 28 de dezembro de 2001

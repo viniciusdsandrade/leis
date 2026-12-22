@@ -9,6 +9,8 @@ versao_texto: "texto do Portal de Legislação da Bahia"
 publicacao: "DOE quarta-feira, 2 de Março de 2005"
 fonte: "https://www.legislabahia.ba.gov.br/documentos/lei-no-9433-de-01-de-marco-de-2005"
 baixado_em: 2026-10-13
+situacao: "Revogada pelo art. 69 da Lei nº 14.634 de 29 de novembro de 2023"
+revogada: true
 ---
 # Lei Ordinária nº 9433, de 01/03/2005
 

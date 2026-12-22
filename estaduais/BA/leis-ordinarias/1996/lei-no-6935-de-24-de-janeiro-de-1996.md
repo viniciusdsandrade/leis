@@ -9,6 +9,8 @@ versao_texto: "texto do Portal de Legislação da Bahia"
 publicacao: ""
 fonte: "https://www.legislabahia.ba.gov.br/documentos/lei-no-6935-de-24-de-janeiro-de-1996"
 baixado_em: 2026-10-13
+situacao: "Revogada pelo art. 21 da Lei nº 7.251, de 09 de janeiro de 1998"
+revogada: true
 ---
 # Lei Ordinária nº 6935, de 24/01/1996
 

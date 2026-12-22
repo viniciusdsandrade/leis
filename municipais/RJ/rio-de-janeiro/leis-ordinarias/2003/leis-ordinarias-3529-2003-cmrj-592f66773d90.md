@@ -16,6 +16,7 @@ sha256_fonte: "a691cf0f0922e480f690bc3442c66e3b1526bff268c270f5fc49894f211a36f5"
 sha256_texto: "087600fa8a0a7ff29ad1af0ae78190763d5f72978d3f5c8e29c6ad9e859eb39d"
 baixado_em: "2026-10-29"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Ordinária nº 3529, de 7 de abril de 2003

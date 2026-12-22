@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/AA
 sha256_fonte: "8dc85141096b72e5f1bfbd8bd68658866dcc7731889fc8ca1fe0db1ec7899f15"
 sha256_texto: "4859d96cbc4c2f538c70771d62f689ca33edfcbe288c25512f0dfe9efe418a8e"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 4410, de 20 de setembro de 2006

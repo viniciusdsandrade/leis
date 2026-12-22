@@ -16,6 +16,7 @@ sha256_fonte: "000ecfa7a90daaf1063189b0878590d72cc0b26729f386c4ab705252539e67dc"
 sha256_texto: "0c942d15b02d2157a6bc43ebceb105ed46cbeb7490a081017cad00f13da5fbe5"
 baixado_em: "2026-10-29"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Ordinária nº 6899, de 18 de maio de 2021

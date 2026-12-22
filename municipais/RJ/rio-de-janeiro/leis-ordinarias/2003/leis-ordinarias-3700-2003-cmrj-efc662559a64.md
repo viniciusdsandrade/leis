@@ -16,6 +16,7 @@ sha256_fonte: "2b36db4b753369330c3e096e8372c3f8a6da5e8a5ace1947b83477de0fd026f7"
 sha256_texto: "1cb940092f65df733eecb157622091cff7776c6281d0384ed368a4efe62fa4e0"
 baixado_em: "2026-10-29"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Ordinária nº 3700, de 11 de dezembro de 2003

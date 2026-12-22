@@ -16,6 +16,7 @@ sha256_fonte: "88b85a7826c72317e335d692e41347c00c0f79efea92cc0e1ab4fac6bec69a66"
 sha256_texto: "defc862d470e06f7018718170929acd058c9de3305dbb28a95eee71f184c3436"
 baixado_em: "2026-10-29"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Ordinária nº 3195, de 23 de março de 2001

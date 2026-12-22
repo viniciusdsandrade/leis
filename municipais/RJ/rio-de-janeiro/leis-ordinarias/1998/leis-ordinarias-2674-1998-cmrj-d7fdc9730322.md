@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/D7
 sha256_fonte: "2c6e9bdc0e3bd300267e96dd380380204dc674859fa132917b0d6a3a41e1fc8f"
 sha256_texto: "3fc53f97574b1a3102ae3ba3cd9d727d84c67e8877d9e105394d457f8e1da42e"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 2674, de 17 de setembro de 1998

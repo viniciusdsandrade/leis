@@ -16,6 +16,7 @@ sha256_fonte: "bad8450a323478b9e08d96ea3c3e07b3223b2befeeec89a4fe8871360f88c076"
 sha256_texto: "03c0d158479035c207dc66725bf4e26ebad10b473275895e73050f893387a132"
 baixado_em: "2026-10-29"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Ordinária nº 2761, de 7 de abril de 1999

@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/1E
 sha256_fonte: "68119d67d23dc0978a0bf7a5067e32cb58c4ed805f97adcbc749365ef11aea08"
 sha256_texto: "4c14c6a05f62588c1d20f52dc4466c22ac6753d0f73f8eb1df6e4ba57efb47a4"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 4747, de 8 de janeiro de 2008

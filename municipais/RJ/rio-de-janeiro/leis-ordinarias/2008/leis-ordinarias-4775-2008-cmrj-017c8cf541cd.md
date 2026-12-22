@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/01
 sha256_fonte: "d6b32e91d692be0ac841f38d98dbff3099d8ef3251d26fc97fc12274adf97b02"
 sha256_texto: "49ed5c9859996535763a4d3ebedfe9eb965b7007193936e261a059a7f048806c"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 4775, de 29 de janeiro de 2008

@@ -13,6 +13,8 @@ fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/19
 sha256_fonte: "dfc742cdf32f6a378f651c6003f88306161777da2c3b3f59bb66bc1a09db1464"
 sha256_texto: "43495cb2d32831e4ab55695cc9130c552f15e622d877e3d796a8842420736049"
 baixado_em: "2026-10-30"
+situacao: "Revogada pela Lei nº 10845"
+revogada: true
 ---
 
 # Lei nº 7.006, de 01 de junho de 1992

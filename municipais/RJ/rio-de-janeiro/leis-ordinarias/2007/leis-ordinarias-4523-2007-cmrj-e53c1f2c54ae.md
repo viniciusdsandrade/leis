@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/E5
 sha256_fonte: "c788e8bb1fc5d6344ec59ab0a835c2ff1d7e29b1c186269fbb26621d3867937a"
 sha256_texto: "e1f12f4d503b5ace3b44c8ae0715245f4eb40e0f8fddc98ef9a49648b038372c"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 4523, de 31 de maio de 2007

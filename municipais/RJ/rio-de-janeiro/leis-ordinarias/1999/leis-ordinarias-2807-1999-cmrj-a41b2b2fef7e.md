@@ -16,6 +16,7 @@ sha256_fonte: "a5c091dba5f3df88eec3860cdfc1bec57f08bb1907a1ab6879aca3ef21d941f9"
 sha256_texto: "9e18a433ef0d4e4f3a134e30a3c7a0a1a0b53ec63b368dbd399c7512e16b2ae4"
 baixado_em: "2026-10-29"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Ordinária nº 2807, de 28 de maio de 1999

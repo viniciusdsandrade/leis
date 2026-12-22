@@ -16,6 +16,7 @@ sha256_fonte: "8f0274b1e739439dbd9102bc4d3e68912f016729961642db3a89d1867c034e5f"
 sha256_texto: "2130ef0edb2b14fd1827eb0cd71c29fc8c55a43ccce1ec3da70ec3d3a5b808a4"
 baixado_em: "2026-10-29"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Ordinária nº 4497, de 26 de abril de 2007

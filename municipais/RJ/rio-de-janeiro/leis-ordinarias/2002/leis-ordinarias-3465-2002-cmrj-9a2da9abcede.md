@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/9A
 sha256_fonte: "16ea190be39ffb799cc009046bcd0e413e15990a47cb6ec50426a6b324401144"
 sha256_texto: "a8e0c2d6c480abde2204f171c1a9a306705d6542bbdb956ecabba601b0b36e5b"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 3465, de 11 de dezembro de 2002

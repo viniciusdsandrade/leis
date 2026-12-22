@@ -16,6 +16,7 @@ sha256_fonte: "77c828090c19e9e7ebc1092a93508d2d084c846c41aee52512ee38230d84e636"
 sha256_texto: "5cedf4a542bd56c63daab7420ed2b6116ce6d7a4f6789006474d3185e1d222f9"
 baixado_em: "2026-10-29"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Ordinária nº 6897, de 18 de maio de 2021

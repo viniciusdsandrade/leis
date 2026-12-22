@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/C0
 sha256_fonte: "be5b5c74c5197cdaee9682eca067f6915581d4a05a5000e765a51b7931c77416"
 sha256_texto: "7dd4e1265e59f599e3a2c2fa82e3c01fbcd1f9b9a65a05bd4d533cb218357148"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 3072, de 27 de julho de 2000

@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/AA
 sha256_fonte: "e7df3da4992d1a3ff481c0f4ee8475bafc5891806b6487a6b37de1a23b44d12e"
 sha256_texto: "916e668a472bd9833bf4b82c47e319baa9f0defe4ac6c46cb77f2092a3cc3065"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 3735, de 14 de abril de 2004

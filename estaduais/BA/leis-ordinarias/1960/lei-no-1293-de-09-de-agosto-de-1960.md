@@ -9,6 +9,8 @@ versao_texto: "texto do Portal de Legislação da Bahia"
 publicacao: ""
 fonte: "https://www.legislabahia.ba.gov.br/documentos/lei-no-1293-de-09-de-agosto-de-1960"
 baixado_em: 2026-10-13
+situacao: "Revogado pelo art. 21 da Lei nº 1.549, de 16 de novembro de 1961"
+revogada: true
 ---
 # Lei Ordinária nº 1293, de 09/08/1960
 

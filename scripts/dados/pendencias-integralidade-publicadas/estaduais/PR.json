@@ -749,7 +749,7 @@
     },
     {
       "path": "estaduais/PR/resolucoes/2015/res-15-2015-id139908.md",
-      "sha256_md": "ac0046c4fe91fa93bf6d21bcb8fc834b23717df1ce8a49e661a9b718a058efa0",
+      "sha256_md": "b0fad45199375dc2bc063a71b4330b5fcc810fdb9087f1c23a69187e9251b727",
       "estado": "anexo_em_arquivo_sem_transcricao",
       "motivo": "Arquivo anexo do ato (PDF com página escaneada, imagem ou camada textual insuficiente, ou arquivo que não é PDF) sem transcrição fiel: o arquivo traz o texto do ato e identifica o anexo, sem o conteúdo dele.",
       "evidencia": {
@@ -3125,7 +3125,7 @@
     },
     {
       "path": "estaduais/PR/decretos/2017/dec-7599-2017-id179578.md",
-      "sha256_md": "d2bf5a12120dd91c4ada0f65b9cff34cda7e2543ac6a85a5be8a400fb7deb23c",
+      "sha256_md": "565a620f1a5fb2ebb1bf750a57d6082fe491fff0d199c28ee198905642993d2e",
       "estado": "anexo_em_arquivo_sem_transcricao",
       "motivo": "Arquivo anexo do ato (PDF com página escaneada, imagem ou camada textual insuficiente, ou arquivo que não é PDF) sem transcrição fiel: o arquivo traz o texto do ato e identifica o anexo, sem o conteúdo dele.",
       "evidencia": {
@@ -3463,7 +3463,7 @@
     },
     {
       "path": "estaduais/PR/decretos/2018/dec-8663-2018-id189549.md",
-      "sha256_md": "0ee4011295e386ee5e4b8f4a51f6ee2b8ef91bee13fbffeff944d06c12c59166",
+      "sha256_md": "b92b7fb9ecfcc5deacdd3212865a7505bc3f4ee9946ef94d11cf6346eca52881",
       "estado": "anexo_em_arquivo_sem_transcricao",
       "motivo": "Arquivo anexo do ato (PDF com página escaneada, imagem ou camada textual insuficiente, ou arquivo que não é PDF) sem transcrição fiel: o arquivo traz o texto do ato e identifica o anexo, sem o conteúdo dele.",
       "evidencia": {
@@ -3751,7 +3751,7 @@
     },
     {
       "path": "estaduais/PR/decretos/2019/dec-1230-2019-id219195.md",
-      "sha256_md": "8374598cf2a8de7591b75fa50809622526d5f78bdb09b7262c76c3700a568788",
+      "sha256_md": "2044aa894bf235493557bebd1805385073e804c4930b0fac9ecab9f1268c1762",
       "estado": "anexo_em_arquivo_sem_transcricao",
       "motivo": "Arquivo anexo do ato (PDF com página escaneada, imagem ou camada textual insuficiente, ou arquivo que não é PDF) sem transcrição fiel: o arquivo traz o texto do ato e identifica o anexo, sem o conteúdo dele.",
       "evidencia": {
@@ -3799,7 +3799,7 @@
     },
     {
       "path": "estaduais/PR/decretos/2019/dec-3540-2019-id229590.md",
-      "sha256_md": "60daf65ed7a1fdcee550415f1a983a0123fbd3312c58765645b99d3981292bcc",
+      "sha256_md": "f0d1bc440c337bea57f0bb37f86d3a75bf9ffa0d191def9ec6c767875d7277f0",
       "estado": "anexo_em_arquivo_sem_transcricao",
       "motivo": "Arquivo anexo do ato (PDF com página escaneada, imagem ou camada textual insuficiente, ou arquivo que não é PDF) sem transcrição fiel: o arquivo traz o texto do ato e identifica o anexo, sem o conteúdo dele.",
       "evidencia": {
@@ -3847,7 +3847,7 @@
     },
     {
       "path": "estaduais/PR/decretos/2020/dec-4294-2020-id233004.md",
-      "sha256_md": "f2c15ba83d84aa3f5773778884aa328dc5e87726123539375ac7fa975e117239",
+      "sha256_md": "758dd3c84c51048b2fb08c9d28dcd04f4f9dbe3b6aafedbf2abf54e6345e7739",
       "estado": "anexo_em_arquivo_sem_transcricao",
       "motivo": "Arquivo anexo do ato (PDF com página escaneada, imagem ou camada textual insuficiente, ou arquivo que não é PDF) sem transcrição fiel: o arquivo traz o texto do ato e identifica o anexo, sem o conteúdo dele.",
       "evidencia": {
@@ -3871,7 +3871,7 @@
     },
     {
       "path": "estaduais/PR/decretos/2020/dec-4915-2020-id235592.md",
-      "sha256_md": "096fe2f32013ec0d295199710df8569c6fd00eac107e4e123984d8ca591e2f08",
+      "sha256_md": "5971c59275117988b8d89f8da2034824a027f60e28f333aa41754320a0ca47ad",
       "estado": "anexo_em_arquivo_sem_transcricao",
       "motivo": "Arquivo anexo do ato (PDF com página escaneada, imagem ou camada textual insuficiente, ou arquivo que não é PDF) sem transcrição fiel: o arquivo traz o texto do ato e identifica o anexo, sem o conteúdo dele.",
       "evidencia": {
@@ -3943,7 +3943,7 @@
     },
     {
       "path": "estaduais/PR/decretos/2020/dec-5681-2020-id239214.md",
-      "sha256_md": "d2e32f133a125967defd1fb07e2e4b35807cdaefcc6746bd804413647acc8589",
+      "sha256_md": "9de90eaa2b8421aa531e84fccd523e864735ea553084c58f32fae6d5c620d3db",
       "estado": "anexo_em_arquivo_sem_transcricao",
       "motivo": "Arquivo anexo do ato (PDF com página escaneada, imagem ou camada textual insuficiente, ou arquivo que não é PDF) sem transcrição fiel: o arquivo traz o texto do ato e identifica o anexo, sem o conteúdo dele.",
       "evidencia": {
@@ -4135,7 +4135,7 @@
     },
     {
       "path": "estaduais/PR/decretos/2021/dec-7418-2021-id247100.md",
-      "sha256_md": "2446d03206b492546e0da3cbf55fa466ae603618f629f707abb3e9bbd07ac3cd",
+      "sha256_md": "f4c2cd45f1905fde2481ba344d72c05db15779421814afa9e8f1a350bd88d2c7",
       "estado": "anexo_em_arquivo_sem_transcricao",
       "motivo": "Arquivo anexo do ato (PDF com página escaneada, imagem ou camada textual insuficiente, ou arquivo que não é PDF) sem transcrição fiel: o arquivo traz o texto do ato e identifica o anexo, sem o conteúdo dele.",
       "evidencia": {
@@ -4207,7 +4207,7 @@
     },
     {
       "path": "estaduais/PR/decretos/2021/dec-7792-2021-id249105.md",
-      "sha256_md": "47f849cb37686b5dc10e6a90cdf6922cd7050024498a7a8180b7c88569acb385",
+      "sha256_md": "6548a647f86b2aa697afff556c95bdd07a4ac8614320c091fd75483642dd82f0",
       "estado": "anexo_em_arquivo_sem_transcricao",
       "motivo": "Arquivo anexo do ato (PDF com página escaneada, imagem ou camada textual insuficiente, ou arquivo que não é PDF) sem transcrição fiel: o arquivo traz o texto do ato e identifica o anexo, sem o conteúdo dele.",
       "evidencia": {
@@ -4303,7 +4303,7 @@
     },
     {
       "path": "estaduais/PR/decretos/2021/dec-9206-2021-id254659.md",
-      "sha256_md": "a2067b93998e8aa88e79af699ad1bf8928388c5c656b3c8af7277527241ba452",
+      "sha256_md": "68aa564fdc25ad69fae199e11d12e82d11fd8fbde36cabe74498fab776701d14",
       "estado": "anexo_em_arquivo_sem_transcricao",
       "motivo": "Arquivo anexo do ato (PDF com página escaneada, imagem ou camada textual insuficiente, ou arquivo que não é PDF) sem transcrição fiel: o arquivo traz o texto do ato e identifica o anexo, sem o conteúdo dele.",
       "evidencia": {
@@ -4447,7 +4447,7 @@
     },
     {
       "path": "estaduais/PR/decretos/2022/dec-11421-2022-id266606.md",
-      "sha256_md": "3495ed1bf50ed750932d7a3371c51b7bab8c625237285872a8e54f063cce509f",
+      "sha256_md": "bdc51f04abccb5a51c71ee6ac5dc745ffc1b5518afcd1691445a6fa3791effc7",
       "estado": "anexo_em_arquivo_sem_transcricao",
       "motivo": "Arquivo anexo do ato (PDF com página escaneada, imagem ou camada textual insuficiente, ou arquivo que não é PDF) sem transcrição fiel: o arquivo traz o texto do ato e identifica o anexo, sem o conteúdo dele.",
       "evidencia": {
@@ -4639,7 +4639,7 @@
     },
     {
       "path": "estaduais/PR/decretos/2023/dec-2658-2023-id299187.md",
-      "sha256_md": "529af193cef1308d61838f5ed90e2b5de045b50f66aa26d5887d0c13fc5f534f",
+      "sha256_md": "52e793226e4c04c3605863a3ac6a42d008ca5542f1323ff9d6369c0dbc76d47c",
       "estado": "anexo_em_arquivo_sem_transcricao",
       "motivo": "Arquivo anexo do ato (PDF com página escaneada, imagem ou camada textual insuficiente, ou arquivo que não é PDF) sem transcrição fiel: o arquivo traz o texto do ato e identifica o anexo, sem o conteúdo dele.",
       "evidencia": {
@@ -4687,7 +4687,7 @@
     },
     {
       "path": "estaduais/PR/decretos/2023/dec-2998-2023-id302710.md",
-      "sha256_md": "84d0a1ef59549bd4780cab1f40857aa5999f72a2be6f45ad801f5333e1c47689",
+      "sha256_md": "45edc7e99c2bd7b43c09b7a17960454fd52b57f594dbba9f592de42cd46cd75d",
       "estado": "anexo_em_arquivo_sem_transcricao",
       "motivo": "Arquivo anexo do ato (PDF com página escaneada, imagem ou camada textual insuficiente, ou arquivo que não é PDF) sem transcrição fiel: o arquivo traz o texto do ato e identifica o anexo, sem o conteúdo dele.",
       "evidencia": {
@@ -4735,7 +4735,7 @@
     },
     {
       "path": "estaduais/PR/decretos/2023/dec-3533-2023-id306450.md",
-      "sha256_md": "0b659c92815126f91728d77fbb59ec7210e49262a8574daa4d2f1d15abb7ea1a",
+      "sha256_md": "9ae98f4eeff282edc7a946eda7f95cc040e3346557242b49468113b0c25b8723",
       "estado": "anexo_em_arquivo_sem_transcricao",
       "motivo": "Arquivo anexo do ato (PDF com página escaneada, imagem ou camada textual insuficiente, ou arquivo que não é PDF) sem transcrição fiel: o arquivo traz o texto do ato e identifica o anexo, sem o conteúdo dele.",
       "evidencia": {
@@ -4831,7 +4831,7 @@
     },
     {
       "path": "estaduais/PR/decretos/2023/dec-4448-2023-id315620.md",
-      "sha256_md": "085a78baa7ce6ad2117f069eb1bbf52b8e7d61ff639e1bc7d2c384f32dc972f3",
+      "sha256_md": "af094877f61ac4901128457fd41621d1fb9e1a9fd6a152587ece511e746b639f",
       "estado": "anexo_em_arquivo_sem_transcricao",
       "motivo": "Arquivo anexo do ato (PDF com página escaneada, imagem ou camada textual insuficiente, ou arquivo que não é PDF) sem transcrição fiel: o arquivo traz o texto do ato e identifica o anexo, sem o conteúdo dele.",
       "evidencia": {
@@ -5167,7 +5167,7 @@
     },
     {
       "path": "estaduais/PR/decretos/2024/dec-6072-2024-id327856.md",
-      "sha256_md": "27b83be3d1c87ea0601e39536d4afa21b5b1d26beea0751e929452e95ca17b63",
+      "sha256_md": "c9cc366c5751d8eb25ad61cf95a7cb2f165b5b8f8537b61df9775fe5cb81b2c2",
       "estado": "anexo_em_arquivo_sem_transcricao",
       "motivo": "Arquivo anexo do ato (PDF com página escaneada, imagem ou camada textual insuficiente, ou arquivo que não é PDF) sem transcrição fiel: o arquivo traz o texto do ato e identifica o anexo, sem o conteúdo dele.",
       "evidencia": {
@@ -5287,7 +5287,7 @@
     },
     {
       "path": "estaduais/PR/decretos/2024/dec-7706-2024-id341839.md",
-      "sha256_md": "6605ca57ae59395a18b9de40d55ec972b0a615651dd7f28bc9eeedcf4c8ffe79",
+      "sha256_md": "b1a8635c6ea93ee7ec77e82a598511962041af0c0dcee28fdab482ed1ec9522c",
       "estado": "anexo_em_arquivo_sem_transcricao",
       "motivo": "Arquivo anexo do ato (PDF com página escaneada, imagem ou camada textual insuficiente, ou arquivo que não é PDF) sem transcrição fiel: o arquivo traz o texto do ato e identifica o anexo, sem o conteúdo dele.",
       "evidencia": {
@@ -5335,7 +5335,7 @@
     },
     {
       "path": "estaduais/PR/decretos/2024/dec-7854-2024-id343271.md",
-      "sha256_md": "221ca8695dc97ffe4f05f93cc7c465795aa419f96ab16e126d7816c3cca0e5f1",
+      "sha256_md": "3e1883f0c6cab91df7051591f94e1ecc19d1632a9690c9a04da16dcdf8eae3c6",
       "estado": "anexo_em_arquivo_sem_transcricao",
       "motivo": "Arquivo anexo do ato (PDF com página escaneada, imagem ou camada textual insuficiente, ou arquivo que não é PDF) sem transcrição fiel: o arquivo traz o texto do ato e identifica o anexo, sem o conteúdo dele.",
       "evidencia": {
@@ -6037,7 +6037,7 @@
     },
     {
       "path": "estaduais/PR/decretos/2025/dec-9710-2025-id358356.md",
-      "sha256_md": "31181664d96e2ca5cc3fc8ba0130c0e0da620f3249e9dc698895f07b7ea34803",
+      "sha256_md": "c1905d274a5eb18c4273bb7dad8898663bdab0e4404d4e76476f4859fbb620fb",
       "estado": "anexo_em_arquivo_sem_transcricao",
       "motivo": "Arquivo anexo do ato (PDF com página escaneada, imagem ou camada textual insuficiente, ou arquivo que não é PDF) sem transcrição fiel: o arquivo traz o texto do ato e identifica o anexo, sem o conteúdo dele.",
       "evidencia": {
@@ -6061,7 +6061,7 @@
     },
     {
       "path": "estaduais/PR/decretos/2025/dec-9711-2025-id358357.md",
-      "sha256_md": "2370ef4af7059073efe96f12c8060588499b880e2365648882951d7d87cf08b3",
+      "sha256_md": "c4c8e1d27ec1ba7e3f93b4e0ceb15a9902a44a83bfa97a80de12d337d5803a8a",
       "estado": "anexo_em_arquivo_sem_transcricao",
       "motivo": "Arquivo anexo do ato (PDF com página escaneada, imagem ou camada textual insuficiente, ou arquivo que não é PDF) sem transcrição fiel: o arquivo traz o texto do ato e identifica o anexo, sem o conteúdo dele.",
       "evidencia": {
@@ -12662,7 +12662,7 @@
     },
     {
       "path": "estaduais/PR/decretos/2015/dec-2413-2015-id146713.md",
-      "sha256_md": "b363c5c05b49b031d1a2dc31b254a79f1c2c2bdeef5a069bae6c150d1eaa6f8f",
+      "sha256_md": "b6e582ed84cbc94b848fb407828b10f39366879b86673f3837b9b6c8cdd69b0a",
       "estado": "anexo_em_arquivo_sem_transcricao",
       "motivo": "Arquivo anexo do ato (PDF com página escaneada, imagem ou camada textual insuficiente, ou arquivo que não é PDF) sem transcrição fiel: o arquivo traz o texto do ato e identifica o anexo, sem o conteúdo dele.",
       "evidencia": {
@@ -13670,7 +13670,7 @@
     },
     {
       "path": "estaduais/PR/decretos/2015/dec-26-2015-id135121.md",
-      "sha256_md": "e794a9dbba3d9f39572d2e9a1384c9d918621e9ab70dcf1be4629146073f8edf",
+      "sha256_md": "bc180143a502057fc833a6b5e7ccadc02d029840b23fd6435f56d01a38e5a70c",
       "estado": "anexo_em_arquivo_sem_transcricao",
       "motivo": "Arquivo anexo do ato (PDF com página escaneada, imagem ou camada textual insuficiente, ou arquivo que não é PDF) sem transcrição fiel: o arquivo traz o texto do ato e identifica o anexo, sem o conteúdo dele.",
       "evidencia": {
@@ -16838,7 +16838,7 @@
     },
     {
       "path": "estaduais/PR/decretos/2015/dec-3062-2015-id150737.md",
-      "sha256_md": "8d8f39ab218070ef3ef8fd42cb2542b15d7d3cf3792e1e730336dd71278ab6ec",
+      "sha256_md": "67ac619b56e5b3013edc552c21cb86754d71285cd98f9306518acd0ce35ee1e1",
       "estado": "anexo_em_arquivo_sem_transcricao",
       "motivo": "Arquivo anexo do ato (PDF com página escaneada, imagem ou camada textual insuficiente, ou arquivo que não é PDF) sem transcrição fiel: o arquivo traz o texto do ato e identifica o anexo, sem o conteúdo dele.",
       "evidencia": {
@@ -18974,7 +18974,7 @@
     },
     {
       "path": "estaduais/PR/decretos/2015/dec-446-2015-id136186.md",
-      "sha256_md": "56ad83476f1b3959025f9c1067dc2ffee0188193bda53a234b033aeb0ec32263",
+      "sha256_md": "d6eaa9c76f334299ea01792ab2e36dfab452158484bc168879984f47ba04c910",
       "estado": "anexo_em_arquivo_sem_transcricao",
       "motivo": "Arquivo anexo do ato (PDF com página escaneada, imagem ou camada textual insuficiente, ou arquivo que não é PDF) sem transcrição fiel: o arquivo traz o texto do ato e identifica o anexo, sem o conteúdo dele.",
       "evidencia": {
@@ -18998,7 +18998,7 @@
     },
     {
       "path": "estaduais/PR/decretos/2015/dec-447-2015-id136181.md",
-      "sha256_md": "a6bf2232060bf9e35a26dc7395f43dc65687122b600977eea56e129769ac3ca9",
+      "sha256_md": "1d18ac2337a3eaa17d7bddf5503f31c88138b4fd7c74acac60bac114b43da03b",
       "estado": "anexo_em_arquivo_sem_transcricao",
       "motivo": "Arquivo anexo do ato (PDF com página escaneada, imagem ou camada textual insuficiente, ou arquivo que não é PDF) sem transcrição fiel: o arquivo traz o texto do ato e identifica o anexo, sem o conteúdo dele.",
       "evidencia": {
@@ -23438,7 +23438,7 @@
     },
     {
       "path": "estaduais/PR/decretos/2016/dec-3983-2016-id155916.md",
-      "sha256_md": "a7e5c98dce1f3ee7e02a6ab97f06134817ce35a942df7031511320b10cdf7000",
+      "sha256_md": "00c108e093a907cb2eac125add6885051dca2241f32740d9a7ed2470ea3a1d87",
       "estado": "anexo_em_arquivo_sem_transcricao",
       "motivo": "Arquivo anexo do ato (PDF com página escaneada, imagem ou camada textual insuficiente, ou arquivo que não é PDF) sem transcrição fiel: o arquivo traz o texto do ato e identifica o anexo, sem o conteúdo dele.",
       "evidencia": {
@@ -25862,7 +25862,7 @@
     },
     {
       "path": "estaduais/PR/decretos/2016/dec-4289-2016-id157623.md",
-      "sha256_md": "5bc5e6aa0231bc26209119e8961320134b9481b3ae8665736d7b2023ffc0bff8",
+      "sha256_md": "d86378ab9804e9dd3d0b309e080c8214339aa88f126890c4abd223c837fd6520",
       "estado": "anexo_em_arquivo_sem_transcricao",
       "motivo": "Arquivo anexo do ato (PDF com página escaneada, imagem ou camada textual insuficiente, ou arquivo que não é PDF) sem transcrição fiel: o arquivo traz o texto do ato e identifica o anexo, sem o conteúdo dele.",
       "evidencia": {
@@ -28551,7 +28551,7 @@
     },
     {
       "path": "estaduais/PR/decretos/2016/dec-4662-2016-id159676.md",
-      "sha256_md": "edacfe95a8ff7ac8c64f177d59fb049ff945120529c3169c33d454a9cb90f90e",
+      "sha256_md": "1d573a3bfd129060139ebdc3f3abec93f489a26eb3df60c6ff395acb30678014",
       "estado": "anexo_em_arquivo_sem_transcricao",
       "motivo": "Arquivo anexo do ato (PDF com página escaneada, imagem ou camada textual insuficiente, ou arquivo que não é PDF) sem transcrição fiel: o arquivo traz o texto do ato e identifica o anexo, sem o conteúdo dele.",
       "evidencia": {
@@ -32367,7 +32367,7 @@
     },
     {
       "path": "estaduais/PR/decretos/2013/dec-7152-2013-id85725.md",
-      "sha256_md": "fbe76191341857fe02cde120a5a4bbb8e6c1d16805147bf5c1382fed17eb328b",
+      "sha256_md": "ef0142edf9352962ece56e8a50fdd08ea97942350cab75bad3571cf689c2d670",
       "estado": "anexo_em_arquivo_sem_transcricao",
       "motivo": "Arquivo anexo do ato (PDF com página escaneada, imagem ou camada textual insuficiente, ou arquivo que não é PDF) sem transcrição fiel: o arquivo traz o texto do ato e identifica o anexo, sem o conteúdo dele.",
       "evidencia": {
@@ -32391,7 +32391,7 @@
     },
     {
       "path": "estaduais/PR/decretos/2013/dec-7153-2013-id85727.md",
-      "sha256_md": "8d111b97c91f76d96db2f49f58a0aac38fd0b268a3bdd2fa0db88f9552aca7cd",
+      "sha256_md": "3e6215217a86cc5e03b97209dc56f4816d8be4cc0279eb286a06cc06327c0662",
       "estado": "anexo_em_arquivo_sem_transcricao",
       "motivo": "Arquivo anexo do ato (PDF com página escaneada, imagem ou camada textual insuficiente, ou arquivo que não é PDF) sem transcrição fiel: o arquivo traz o texto do ato e identifica o anexo, sem o conteúdo dele.",
       "evidencia": {
@@ -33303,7 +33303,7 @@
     },
     {
       "path": "estaduais/PR/decretos/2013/dec-7492-2013-id89169.md",
-      "sha256_md": "ec240dbc9e005b83569cf570113c5649c5591f458a48524e59f5a6e9499e8df0",
+      "sha256_md": "040d92beedf911507de5c548ac177de55582ae0291cb3ad8b64c8d71ca711aa8",
       "estado": "anexo_em_arquivo_sem_transcricao",
       "motivo": "Arquivo anexo do ato (PDF com página escaneada, imagem ou camada textual insuficiente, ou arquivo que não é PDF) sem transcrição fiel: o arquivo traz o texto do ato e identifica o anexo, sem o conteúdo dele.",
       "evidencia": {
@@ -34383,7 +34383,7 @@
     },
     {
       "path": "estaduais/PR/decretos/2013/dec-7934-2013-id92432.md",
-      "sha256_md": "a24bb2f65661d88e730d00ccb192a7c44d34a82bafe371410bc122d3feebbfe0",
+      "sha256_md": "8b3c5e9960eb9dec3885585b3ea244e5c559df3515e1d0682fc1f1a9fa5a1391",
       "estado": "anexo_em_arquivo_sem_transcricao",
       "motivo": "Arquivo anexo do ato (PDF com página escaneada, imagem ou camada textual insuficiente, ou arquivo que não é PDF) sem transcrição fiel: o arquivo traz o texto do ato e identifica o anexo, sem o conteúdo dele.",
       "evidencia": {
@@ -38775,7 +38775,7 @@
     },
     {
       "path": "estaduais/PR/decretos/2013/dec-8732-2013-id100038.md",
-      "sha256_md": "e46541aee266178f9f12f200d0314e914a576752f0ec5c98359628362904e436",
+      "sha256_md": "b5356c8af4265fc365d38deeb1195b1931e214df0a4f90e240569a5da50ddf1b",
       "estado": "anexo_em_arquivo_sem_transcricao",
       "motivo": "Arquivo anexo do ato (PDF com página escaneada, imagem ou camada textual insuficiente, ou arquivo que não é PDF) sem transcrição fiel: o arquivo traz o texto do ato e identifica o anexo, sem o conteúdo dele.",
       "evidencia": {
@@ -42639,7 +42639,7 @@
     },
     {
       "path": "estaduais/PR/decretos/2013/dec-9506-2013-id110087.md",
-      "sha256_md": "7f6ac0acfda555b4e06df272efb3a510cfadf6f27a16233653246aa80e01951b",
+      "sha256_md": "9bfdccc65cc027364901c0c4f1394199a7e334fc002948e816e78f89c7d3fa93",
       "estado": "anexo_em_arquivo_sem_transcricao",
       "motivo": "Arquivo anexo do ato (PDF com página escaneada, imagem ou camada textual insuficiente, ou arquivo que não é PDF) sem transcrição fiel: o arquivo traz o texto do ato e identifica o anexo, sem o conteúdo dele.",
       "evidencia": {
@@ -42663,7 +42663,7 @@
     },
     {
       "path": "estaduais/PR/decretos/2013/dec-9510-2013-id110073.md",
-      "sha256_md": "7b11a5d841d56a3183ac178a164857afc3e304a9a30711b6a75cacff9fc00af8",
+      "sha256_md": "e6cfc41934b3f3e27069f34bdffb5098085d29cff2ce8e62c26d209cecf6260b",
       "estado": "anexo_em_arquivo_sem_transcricao",
       "motivo": "Arquivo anexo do ato (PDF com página escaneada, imagem ou camada textual insuficiente, ou arquivo que não é PDF) sem transcrição fiel: o arquivo traz o texto do ato e identifica o anexo, sem o conteúdo dele.",
       "evidencia": {
@@ -44422,7 +44422,7 @@
     },
     {
       "path": "estaduais/PR/decretos/2013/dec-9737-2013-id111913.md",
-      "sha256_md": "c52b0aaee86f51205c414ea81ce54aa95a94bdad85ded17e5788297f947e9835",
+      "sha256_md": "c7dcffff32d6668a5c7f725151484103029254c278283a14bf6a6a21caa15c78",
       "estado": "anexo_em_arquivo_sem_transcricao",
       "motivo": "Arquivo anexo do ato (PDF com página escaneada, imagem ou camada textual insuficiente, ou arquivo que não é PDF) sem transcrição fiel: o arquivo traz o texto do ato e identifica o anexo, sem o conteúdo dele.",
       "evidencia": {
@@ -44470,7 +44470,7 @@
     },
     {
       "path": "estaduais/PR/decretos/2013/dec-9762-2013-id111964.md",
-      "sha256_md": "c4e557063a700d209590302d6a5e2a483739df6d7022da980b1f09e89ff0ebcd",
+      "sha256_md": "a3ae02a4f4748d08857abf3d4ac44219bf4e9025cdf020ed9ea6dc227d4d73a5",
       "estado": "anexo_em_arquivo_sem_transcricao",
       "motivo": "Arquivo anexo do ato (PDF com página escaneada, imagem ou camada textual insuficiente, ou arquivo que não é PDF) sem transcrição fiel: o arquivo traz o texto do ato e identifica o anexo, sem o conteúdo dele.",
       "evidencia": {
@@ -46847,7 +46847,7 @@
     },
     {
       "path": "estaduais/PR/decretos/2014/dec-10714-2014-id116872.md",
-      "sha256_md": "8e2f2c720f0b37e1db0f0085445cbd7376c631fdec4ef4a7867383572ebb722c",
+      "sha256_md": "a04afafdc4eb4feae2dba617db687eceae692ee079ce5e743f8e84391db4eb10",
       "estado": "anexo_em_arquivo_sem_transcricao",
       "motivo": "Arquivo anexo do ato (PDF com página escaneada, imagem ou camada textual insuficiente, ou arquivo que não é PDF) sem transcrição fiel: o arquivo traz o texto do ato e identifica o anexo, sem o conteúdo dele.",
       "evidencia": {
@@ -48671,7 +48671,7 @@
     },
     {
       "path": "estaduais/PR/decretos/2014/dec-11208-2014-id120492.md",
-      "sha256_md": "7d294b3354dfc2264c4a58ba572ca9351d9f23e10a9b883efc76e954cdb3b510",
+      "sha256_md": "84fb98f448b20037b6e699d5762f41007533dbbaadfed01bfd99a1b33c5e0162",
       "estado": "anexo_em_arquivo_sem_transcricao",
       "motivo": "Arquivo anexo do ato (PDF com página escaneada, imagem ou camada textual insuficiente, ou arquivo que não é PDF) sem transcrição fiel: o arquivo traz o texto do ato e identifica o anexo, sem o conteúdo dele.",
       "evidencia": {
@@ -51623,7 +51623,7 @@
     },
     {
       "path": "estaduais/PR/decretos/2014/dec-11832-2014-id126243.md",
-      "sha256_md": "0fabca7e830ff94f990f532e078f79fb0e730404446ec7d24281f67da5229afb",
+      "sha256_md": "e4226a6fd95eeaddff5c98af263da3fd0504835f6d223abb9ff6c51db0b62ca2",
       "estado": "anexo_em_arquivo_sem_transcricao",
       "motivo": "Arquivo anexo do ato (PDF com página escaneada, imagem ou camada textual insuficiente, ou arquivo que não é PDF) sem transcrição fiel: o arquivo traz o texto do ato e identifica o anexo, sem o conteúdo dele.",
       "evidencia": {
@@ -52391,7 +52391,7 @@
     },
     {
       "path": "estaduais/PR/decretos/2014/dec-12022-2014-id128623.md",
-      "sha256_md": "71460f4a5da68e832f017a89cb200b0d92112cd2cdca9bbd256f7bf07e9f097f",
+      "sha256_md": "c9f75ce5235e6c2d25bdfcc6dcf82bcf3325cfa8a7a575b0ca88062981793f01",
       "estado": "anexo_em_arquivo_sem_transcricao",
       "motivo": "Arquivo anexo do ato (PDF com página escaneada, imagem ou camada textual insuficiente, ou arquivo que não é PDF) sem transcrição fiel: o arquivo traz o texto do ato e identifica o anexo, sem o conteúdo dele.",
       "evidencia": {
@@ -53351,7 +53351,7 @@
     },
     {
       "path": "estaduais/PR/decretos/2014/dec-12418-2014-id131597.md",
-      "sha256_md": "a014e26d4c96d1a3ad72a3030ad00b255fdca178b1f4df043469444343961582",
+      "sha256_md": "45e965adb2e7290772d878a1b72b2b79e1b8a051a890b17c9b43b6929df8d0c9",
       "estado": "anexo_em_arquivo_sem_transcricao",
       "motivo": "Arquivo anexo do ato (PDF com página escaneada, imagem ou camada textual insuficiente, ou arquivo que não é PDF) sem transcrição fiel: o arquivo traz o texto do ato e identifica o anexo, sem o conteúdo dele.",
       "evidencia": {
@@ -54671,7 +54671,7 @@
     },
     {
       "path": "estaduais/PR/decretos/2014/dec-12728-2014-id133957.md",
-      "sha256_md": "cad39efe2c142efb384ec9e7083b54949817239fb1cabcb1da6340305036d156",
+      "sha256_md": "962cd5201797f6f73cd9f5443edd5c7ef93c3d27ed91248f11fa77fd501fa02b",
       "estado": "anexo_em_arquivo_sem_transcricao",
       "motivo": "Arquivo anexo do ato (PDF com página escaneada, imagem ou camada textual insuficiente, ou arquivo que não é PDF) sem transcrição fiel: o arquivo traz o texto do ato e identifica o anexo, sem o conteúdo dele.",
       "evidencia": {
@@ -55103,7 +55103,7 @@
     },
     {
       "path": "estaduais/PR/decretos/2014/dec-9942-2014-id113082.md",
-      "sha256_md": "0dca14c71e487a0a400cd4d1911bf458d2a6961bd9bff68655b70ee3aedf0cc2",
+      "sha256_md": "87c87dce28276846c309b8f50b6f3d1d1a4d6d01c3c9aee0eeac1c1b8b81d81e",
       "estado": "anexo_em_arquivo_sem_transcricao",
       "motivo": "Arquivo anexo do ato (PDF com página escaneada, imagem ou camada textual insuficiente, ou arquivo que não é PDF) sem transcrição fiel: o arquivo traz o texto do ato e identifica o anexo, sem o conteúdo dele.",
       "evidencia": {
@@ -55127,7 +55127,7 @@
     },
     {
       "path": "estaduais/PR/decretos/2014/dec-9978-2014-id113119.md",
-      "sha256_md": "f7a94377e69585d4ea77adb425ff72feb64095d550fafb7b4ab34e7ff634a6b1",
+      "sha256_md": "10d184e42c97e0e79e0225f49a83295526f812220665ac018f944377013b7b60",
       "estado": "anexo_em_arquivo_sem_transcricao",
       "motivo": "Arquivo anexo do ato (PDF com página escaneada, imagem ou camada textual insuficiente, ou arquivo que não é PDF) sem transcrição fiel: o arquivo traz o texto do ato e identifica o anexo, sem o conteúdo dele.",
       "evidencia": {
@@ -55200,7 +55200,7 @@
     },
     {
       "path": "estaduais/PR/decretos/2009/dec-4124-2009-id50426.md",
-      "sha256_md": "cf874679692f16cc408e1fbd98ddb1ebfba4f8dd99c9b9e52e3ab255e8d207c9",
+      "sha256_md": "b45beb11b4baa341527fe2f453999aa1eab63d9dc32f830325bd026d32a0f040",
       "estado": "anexo_em_arquivo_sem_transcricao",
       "motivo": "Arquivo anexo do ato (PDF com página escaneada, imagem ou camada textual insuficiente, ou arquivo que não é PDF) sem transcrição fiel: o arquivo traz o texto do ato e identifica o anexo, sem o conteúdo dele.",
       "evidencia": {
@@ -55392,7 +55392,7 @@
     },
     {
       "path": "estaduais/PR/decretos/2009/dec-4215-2009-id50020.md",
-      "sha256_md": "1e46ddaa520ba5a8c6eab9190040020f37b75c717e9b13b35e18b8a1773c9399",
+      "sha256_md": "6f17eac822df4f90bd8c39bbe493a6a22ec4e706b2e24a5215c90ce3fdfb0683",
       "estado": "anexo_em_arquivo_sem_transcricao",
       "motivo": "Arquivo anexo do ato (PDF com página escaneada, imagem ou camada textual insuficiente, ou arquivo que não é PDF) sem transcrição fiel: o arquivo traz o texto do ato e identifica o anexo, sem o conteúdo dele.",
       "evidencia": {
@@ -56280,7 +56280,7 @@
     },
     {
       "path": "estaduais/PR/decretos/2009/dec-4427-2009-id49069.md",
-      "sha256_md": "79e29ff9f2e84e0e2aace9e373807ab745d9f8f06e9bbfbb58d5fb3fc3eecd02",
+      "sha256_md": "4f146b46df0217df0069c74939a2b60cedc5f08f64081088056ff22126389a4c",
       "estado": "anexo_em_arquivo_sem_transcricao",
       "motivo": "Arquivo anexo do ato (PDF com página escaneada, imagem ou camada textual insuficiente, ou arquivo que não é PDF) sem transcrição fiel: o arquivo traz o texto do ato e identifica o anexo, sem o conteúdo dele.",
       "evidencia": {
@@ -58800,7 +58800,7 @@
     },
     {
       "path": "estaduais/PR/decretos/2009/dec-4837-2009-id45939.md",
-      "sha256_md": "1a7e457318d1b85956f73526d508f64ecd2de2115ce3286f86e1d8fc6188de48",
+      "sha256_md": "2bad55cc7fab655f8a38df0f8abfd1e4691eb047eb3ca140c54440b97285cdbf",
       "estado": "anexo_em_arquivo_sem_transcricao",
       "motivo": "Arquivo anexo do ato (PDF com página escaneada, imagem ou camada textual insuficiente, ou arquivo que não é PDF) sem transcrição fiel: o arquivo traz o texto do ato e identifica o anexo, sem o conteúdo dele.",
       "evidencia": {
@@ -59616,7 +59616,7 @@
     },
     {
       "path": "estaduais/PR/decretos/2009/dec-4983-2009-id44618.md",
-      "sha256_md": "0a0743a052283f24478d4fe3ca255c0dc1fad73a22207ab56c7b115526e438ff",
+      "sha256_md": "a63f486444c8d4c29d6b24cde8fe7b1d016935b2acea58a3d5e199cbc6d3b844",
       "estado": "anexo_em_arquivo_sem_transcricao",
       "motivo": "Arquivo anexo do ato (PDF com página escaneada, imagem ou camada textual insuficiente, ou arquivo que não é PDF) sem transcrição fiel: o arquivo traz o texto do ato e identifica o anexo, sem o conteúdo dele.",
       "evidencia": {
@@ -60312,7 +60312,7 @@
     },
     {
       "path": "estaduais/PR/decretos/2009/dec-5047-2009-id47397.md",
-      "sha256_md": "dedcfb2953c5d58a87dd4e952b82e22f456fe67bbf2150f6d8bebbe74d14fda0",
+      "sha256_md": "faeb37f4e573f0472c61c05cef482ba994ce9f7ee1b40df0eaa7800c0a546d2e",
       "estado": "anexo_em_arquivo_sem_transcricao",
       "motivo": "Arquivo anexo do ato (PDF com página escaneada, imagem ou camada textual insuficiente, ou arquivo que não é PDF) sem transcrição fiel: o arquivo traz o texto do ato e identifica o anexo, sem o conteúdo dele.",
       "evidencia": {
@@ -60432,7 +60432,7 @@
     },
     {
       "path": "estaduais/PR/decretos/2009/dec-5065-2009-id50541.md",
-      "sha256_md": "95563db802eb2df0840257d5a94527be6519d5491112805fd7ed52d5e89a295a",
+      "sha256_md": "2f288571a0329ccb7e1ef1f35b40d0c97710e87d532f7fe5d3551169d7d8d586",
       "estado": "anexo_em_arquivo_sem_transcricao",
       "motivo": "Arquivo anexo do ato (PDF com página escaneada, imagem ou camada textual insuficiente, ou arquivo que não é PDF) sem transcrição fiel: o arquivo traz o texto do ato e identifica o anexo, sem o conteúdo dele.",
       "evidencia": {
@@ -61272,7 +61272,7 @@
     },
     {
       "path": "estaduais/PR/decretos/2009/dec-5166-2009-id51092.md",
-      "sha256_md": "8c86a2c65ef5d2f17491977bd860639f12aa89eff78bf3ff621e07d439c1cd15",
+      "sha256_md": "0ec41e1bd5aa60d17c2ca76d2199ca5a97b9ea17610797c4d4be9124797d8881",
       "estado": "anexo_em_arquivo_sem_transcricao",
       "motivo": "Arquivo anexo do ato (PDF com página escaneada, imagem ou camada textual insuficiente, ou arquivo que não é PDF) sem transcrição fiel: o arquivo traz o texto do ato e identifica o anexo, sem o conteúdo dele.",
       "evidencia": {
@@ -62088,7 +62088,7 @@
     },
     {
       "path": "estaduais/PR/decretos/2009/dec-5326-2009-id53726.md",
-      "sha256_md": "47935baa66fa04f66caf87ba04ac13a7e95b604b4a081413dfebc46ceaf41624",
+      "sha256_md": "49ff6f73369e470ad3ef7616942b523e75d9eb1d757208cf64234a887cfa0fe1",
       "estado": "anexo_em_arquivo_sem_transcricao",
       "motivo": "Arquivo anexo do ato (PDF com página escaneada, imagem ou camada textual insuficiente, ou arquivo que não é PDF) sem transcrição fiel: o arquivo traz o texto do ato e identifica o anexo, sem o conteúdo dele.",
       "evidencia": {
@@ -63984,7 +63984,7 @@
     },
     {
       "path": "estaduais/PR/decretos/2009/dec-5585-2009-id54282.md",
-      "sha256_md": "5f47804e839c55618dd57ea21144f4ba1f134fc6ae9e65fb562a3404635ab411",
+      "sha256_md": "0dc9ed0e1fe9bb40c7c5570ca0d63eb43dd76b208bbd5027b829602d8ad58404",
       "estado": "anexo_em_arquivo_sem_transcricao",
       "motivo": "Arquivo anexo do ato (PDF com página escaneada, imagem ou camada textual insuficiente, ou arquivo que não é PDF) sem transcrição fiel: o arquivo traz o texto do ato e identifica o anexo, sem o conteúdo dele.",
       "evidencia": {
@@ -66360,7 +66360,7 @@
     },
     {
       "path": "estaduais/PR/decretos/2009/dec-5821-2009-id54718.md",
-      "sha256_md": "e88102f3f85584de3219490d9f778ae00e01737bf180b8cb2665ea3263bef96e",
+      "sha256_md": "f5a58c9b226ebe31b34bbbc84c36488bc3f5d7e15148e4499b9dd37ef1e8764b",
       "estado": "anexo_em_arquivo_sem_transcricao",
       "motivo": "Arquivo anexo do ato (PDF com página escaneada, imagem ou camada textual insuficiente, ou arquivo que não é PDF) sem transcrição fiel: o arquivo traz o texto do ato e identifica o anexo, sem o conteúdo dele.",
       "evidencia": {
@@ -67800,7 +67800,7 @@
     },
     {
       "path": "estaduais/PR/decretos/2009/dec-5983-2009-id54883.md",
-      "sha256_md": "2251fc5ce4a58f54b82611691f478bedcd0edaf5cd3e980a96637a3db98b0b83",
+      "sha256_md": "17e4548ba32d6829bebf08d27c893ee30579e1daa9c06e16baea8329bd2bde42",
       "estado": "anexo_em_arquivo_sem_transcricao",
       "motivo": "Arquivo anexo do ato (PDF com página escaneada, imagem ou camada textual insuficiente, ou arquivo que não é PDF) sem transcrição fiel: o arquivo traz o texto do ato e identifica o anexo, sem o conteúdo dele.",
       "evidencia": {
@@ -68136,7 +68136,7 @@
     },
     {
       "path": "estaduais/PR/decretos/2010/dec-6171-2010-id58778.md",
-      "sha256_md": "46620b941879fe70e0b1ab2e63924357947a8a8638881c6f3e9ba3b55157914a",
+      "sha256_md": "90378452bf3b4e65dbea525dcff344623c8776793b3bc308aedd01801a0870ad",
       "estado": "anexo_em_arquivo_sem_transcricao",
       "motivo": "Arquivo anexo do ato (PDF com página escaneada, imagem ou camada textual insuficiente, ou arquivo que não é PDF) sem transcrição fiel: o arquivo traz o texto do ato e identifica o anexo, sem o conteúdo dele.",
       "evidencia": {
@@ -68856,7 +68856,7 @@
     },
     {
       "path": "estaduais/PR/decretos/2010/dec-6323-2010-id55265.md",
-      "sha256_md": "1a12da8f635fc67da02051a950fa14955eb7d4cf8b25ab385b2b2fd952a81062",
+      "sha256_md": "83ec74bc00224ae305138b9c992e93c0e10a785e84c8b3647098b314dfb58789",
       "estado": "anexo_em_arquivo_sem_transcricao",
       "motivo": "Arquivo anexo do ato (PDF com página escaneada, imagem ou camada textual insuficiente, ou arquivo que não é PDF) sem transcrição fiel: o arquivo traz o texto do ato e identifica o anexo, sem o conteúdo dele.",
       "evidencia": {
@@ -69960,7 +69960,7 @@
     },
     {
       "path": "estaduais/PR/decretos/2010/dec-6490-2010-id55443.md",
-      "sha256_md": "63e2feb93e59d3deb0df9321a43e2dc46611cbdd3b36c7b545058e10dfb3b094",
+      "sha256_md": "b00f43c369f89ba30b914ea488aefaf078b45b0388b90daa7d0121b72b04fece",
       "estado": "anexo_em_arquivo_sem_transcricao",
       "motivo": "Arquivo anexo do ato (PDF com página escaneada, imagem ou camada textual insuficiente, ou arquivo que não é PDF) sem transcrição fiel: o arquivo traz o texto do ato e identifica o anexo, sem o conteúdo dele.",
       "evidencia": {
@@ -70680,7 +70680,7 @@
     },
     {
       "path": "estaduais/PR/decretos/2010/dec-6603-2010-id55587.md",
-      "sha256_md": "a8c31a32874ad174ee52d4d47665e3d5d713bb438f9b9ba8ab8b83801d5875ac",
+      "sha256_md": "c0d8f79d3fc724531b3a34240dff74325019e63789470c499456d3fa0c2e3201",
       "estado": "anexo_em_arquivo_sem_transcricao",
       "motivo": "Arquivo anexo do ato (PDF com página escaneada, imagem ou camada textual insuficiente, ou arquivo que não é PDF) sem transcrição fiel: o arquivo traz o texto do ato e identifica o anexo, sem o conteúdo dele.",
       "evidencia": {
@@ -70752,7 +70752,7 @@
     },
     {
       "path": "estaduais/PR/decretos/2010/dec-6646-2010-id55631.md",
-      "sha256_md": "a30fe36a4050a2ef7f92b61839f2439d87e1b0d298121a882ee23b3bcbb9642f",
+      "sha256_md": "9d1e8fc501363d5bec0e6c21f77c9a13f9a20daf1f367072fabbde536e95e16e",
       "estado": "anexo_em_arquivo_sem_transcricao",
       "motivo": "Arquivo anexo do ato (PDF com página escaneada, imagem ou camada textual insuficiente, ou arquivo que não é PDF) sem transcrição fiel: o arquivo traz o texto do ato e identifica o anexo, sem o conteúdo dele.",
       "evidencia": {
@@ -72168,7 +72168,7 @@
     },
     {
       "path": "estaduais/PR/decretos/2010/dec-7514-2010-id56844.md",
-      "sha256_md": "683356dc6af76a0e1812fe259e3e8c6595789bd9ac773eb12460a540acde0401",
+      "sha256_md": "f0e074d0ed85f9a878bfec11c073cb782613a8839bebfdd9b8d5963766966dc5",
       "estado": "anexo_em_arquivo_sem_transcricao",
       "motivo": "Arquivo anexo do ato (PDF com página escaneada, imagem ou camada textual insuficiente, ou arquivo que não é PDF) sem transcrição fiel: o arquivo traz o texto do ato e identifica o anexo, sem o conteúdo dele.",
       "evidencia": {
@@ -72216,7 +72216,7 @@
     },
     {
       "path": "estaduais/PR/decretos/2010/dec-8938-2010-id57125.md",
-      "sha256_md": "61d65ac5c80ac0e51434c35bb2fab457af5ee4be6bcacddb79cd7ddcbd730bef",
+      "sha256_md": "9630abc5742d85495bca79f5d173b7a9523805fcecc74a45b6700278e5d973a9",
       "estado": "anexo_em_arquivo_sem_transcricao",
       "motivo": "Arquivo anexo do ato (PDF com página escaneada, imagem ou camada textual insuficiente, ou arquivo que não é PDF) sem transcrição fiel: o arquivo traz o texto do ato e identifica o anexo, sem o conteúdo dele.",
       "evidencia": {
@@ -72288,7 +72288,7 @@
     },
     {
       "path": "estaduais/PR/decretos/2010/dec-9174-2010-id58554.md",
-      "sha256_md": "8972e65291e08c72c1bd2e352e01d2539e09c63fb507056e2b4c84054bfcd4e1",
+      "sha256_md": "a6bc557e6ffa5cf9d9b82201a079a98b5412c3f94eea8893d62193d51cf1ca55",
       "estado": "anexo_em_arquivo_sem_transcricao",
       "motivo": "Arquivo anexo do ato (PDF com página escaneada, imagem ou camada textual insuficiente, ou arquivo que não é PDF) sem transcrição fiel: o arquivo traz o texto do ato e identifica o anexo, sem o conteúdo dele.",
       "evidencia": {
@@ -72336,7 +72336,7 @@
     },
     {
       "path": "estaduais/PR/decretos/2010/dec-9189-2010-id58733.md",
-      "sha256_md": "87f1e0a126d85c1cc29b14d31bc0d66dbeb8a51d434b779db276e90d2ea6c78d",
+      "sha256_md": "e9b02509c3ff8d25fef285e01aa876b6d384130fb2fc31907baac6c7e0fcc4c6",
       "estado": "anexo_em_arquivo_sem_transcricao",
       "motivo": "Arquivo anexo do ato (PDF com página escaneada, imagem ou camada textual insuficiente, ou arquivo que não é PDF) sem transcrição fiel: o arquivo traz o texto do ato e identifica o anexo, sem o conteúdo dele.",
       "evidencia": {
@@ -72384,7 +72384,7 @@
     },
     {
       "path": "estaduais/PR/decretos/2011/dec-2706-2011-id61836.md",
-      "sha256_md": "5e32c011ccbb8499ad1994547e72ac7d26d1cfdd5970f3329eef326c717f689b",
+      "sha256_md": "6f9977ac901e5845fd04f1e82e2694e9d2b1705c244ef4bf09e70a59bd379550",
       "estado": "anexo_em_arquivo_sem_transcricao",
       "motivo": "Arquivo anexo do ato (PDF com página escaneada, imagem ou camada textual insuficiente, ou arquivo que não é PDF) sem transcrição fiel: o arquivo traz o texto do ato e identifica o anexo, sem o conteúdo dele.",
       "evidencia": {
@@ -72672,7 +72672,7 @@
     },
     {
       "path": "estaduais/PR/decretos/2012/dec-4137-2012-id65875.md",
-      "sha256_md": "eb67321f2e6e108408bbfd843af8eaf8ec4d7aa4da8094bc765ede262d7132aa",
+      "sha256_md": "f43facb7518adb87f9f5de611682e695593fbe05e1237a8c2791b1dfced8db8e",
       "estado": "anexo_em_arquivo_sem_transcricao",
       "motivo": "Arquivo anexo do ato (PDF com página escaneada, imagem ou camada textual insuficiente, ou arquivo que não é PDF) sem transcrição fiel: o arquivo traz o texto do ato e identifica o anexo, sem o conteúdo dele.",
       "evidencia": {
@@ -74544,7 +74544,7 @@
     },
     {
       "path": "estaduais/PR/decretos/2012/dec-5753-2012-id74323.md",
-      "sha256_md": "640a7c3ed4ef2db75dde80a9c2b7d57e2ac80cc3cf1c2264361f0eeb856c59c9",
+      "sha256_md": "0eb2591c67bc7a0f0a31a0e7390b1420a273727c9562e5d318e1091867d1427a",
       "estado": "anexo_em_arquivo_sem_transcricao",
       "motivo": "Arquivo anexo do ato (PDF com página escaneada, imagem ou camada textual insuficiente, ou arquivo que não é PDF) sem transcrição fiel: o arquivo traz o texto do ato e identifica o anexo, sem o conteúdo dele.",
       "evidencia": {
@@ -76057,7 +76057,7 @@
     },
     {
       "path": "estaduais/PR/decretos/2012/dec-6194-2012-id77988.md",
-      "sha256_md": "8d398ae162b7e44d963edc746a4751f077b9d6615a667347973b354042152825",
+      "sha256_md": "4fa2706e727605132d27377ccd3fa1c38c7dd9e296b6324e1ce952dcc549935e",
       "estado": "anexo_em_arquivo_sem_transcricao",
       "motivo": "Arquivo anexo do ato (PDF com página escaneada, imagem ou camada textual insuficiente, ou arquivo que não é PDF) sem transcrição fiel: o arquivo traz o texto do ato e identifica o anexo, sem o conteúdo dele.",
       "evidencia": {
@@ -76633,7 +76633,7 @@
     },
     {
       "path": "estaduais/PR/decretos/2012/dec-6230-2012-id78452.md",
-      "sha256_md": "14fd64d60fbf0c4c182ae569b5385ce7084795c975993d4f07366914790c81d3",
+      "sha256_md": "341248f678c7283f4dc82b1467ee3322937edccdafd78208584856607d0b1cd9",
       "estado": "anexo_em_arquivo_sem_transcricao",
       "motivo": "Arquivo anexo do ato (PDF com página escaneada, imagem ou camada textual insuficiente, ou arquivo que não é PDF) sem transcrição fiel: o arquivo traz o texto do ato e identifica o anexo, sem o conteúdo dele.",
       "evidencia": {
@@ -78169,7 +78169,7 @@
     },
     {
       "path": "estaduais/PR/decretos/2012/dec-6602-2012-id82468.md",
-      "sha256_md": "19b959d8926f3f0afd3166ec238c792d04a33ff634f34c5a81ffdb7271e835f8",
+      "sha256_md": "e3a15c88919156bbb151b4e8b09d28bc128fa0eabfe81e9a0e8a521c3dff53bb",
       "estado": "anexo_em_arquivo_sem_transcricao",
       "motivo": "Arquivo anexo do ato (PDF com página escaneada, imagem ou camada textual insuficiente, ou arquivo que não é PDF) sem transcrição fiel: o arquivo traz o texto do ato e identifica o anexo, sem o conteúdo dele.",
       "evidencia": {
@@ -79081,7 +79081,7 @@
     },
     {
       "path": "estaduais/PR/decretos/2012/dec-6797-2012-id83267.md",
-      "sha256_md": "fede1d076fc5bda9bd01a848c7a1f6efc66a7506b891fc3065243ea78cc5875d",
+      "sha256_md": "5fb66e26996afb7222a58e3c62d5f025c1bb2b026d9536f47e21bf80fcaee566",
       "estado": "anexo_em_arquivo_sem_transcricao",
       "motivo": "Arquivo anexo do ato (PDF com página escaneada, imagem ou camada textual insuficiente, ou arquivo que não é PDF) sem transcrição fiel: o arquivo traz o texto do ato e identifica o anexo, sem o conteúdo dele.",
       "evidencia": {
@@ -81026,7 +81026,7 @@
     },
     {
       "path": "estaduais/PR/leis-ordinarias/1969/lei-5957-1969-id11275.md",
-      "sha256_md": "1266a7bd830ed208bc21677d07116b4b82fff2bed84eaaaa1e91a6e53a288997",
+      "sha256_md": "465862a325c3515e9b09fe8b04adf946147a24e2be391c1fe6b85de6a32af51b",
       "estado": "anexo_em_arquivo_sem_transcricao",
       "motivo": "Arquivo anexo do ato (PDF com página escaneada, imagem ou camada textual insuficiente, ou arquivo que não é PDF) sem transcrição fiel: o arquivo traz o texto do ato e identifica o anexo, sem o conteúdo dele.",
       "evidencia": {
@@ -81122,7 +81122,7 @@
     },
     {
       "path": "estaduais/PR/leis-ordinarias/1970/lei-6070-1970-id9695.md",
-      "sha256_md": "180407b0c44f065614bcae7e8c12b682c65296f80fed128fa3e8e4b6c7f4d012",
+      "sha256_md": "64c8eecb03cce489e27ac2013af54f9b9fc6bc2e70ed882d3e4e2480d1a59760",
       "estado": "anexo_em_arquivo_sem_transcricao",
       "motivo": "Arquivo anexo do ato (PDF com página escaneada, imagem ou camada textual insuficiente, ou arquivo que não é PDF) sem transcrição fiel: o arquivo traz o texto do ato e identifica o anexo, sem o conteúdo dele.",
       "evidencia": {
@@ -81146,7 +81146,7 @@
     },
     {
       "path": "estaduais/PR/leis-ordinarias/1970/lei-6117-1970-id9909.md",
-      "sha256_md": "bc26f91b0e83f1d24c7604cb81df512fca0a4a608e57c674c8b103efd9f417d9",
+      "sha256_md": "8a7fad8cf6628feb00ca1bbd7fb1b52832a55bf6a6fa0f1ba3fda4fdff7810b0",
       "estado": "anexo_em_arquivo_sem_transcricao",
       "motivo": "Arquivo anexo do ato (PDF com página escaneada, imagem ou camada textual insuficiente, ou arquivo que não é PDF) sem transcrição fiel: o arquivo traz o texto do ato e identifica o anexo, sem o conteúdo dele.",
       "evidencia": {
@@ -81506,7 +81506,7 @@
     },
     {
       "path": "estaduais/PR/leis-ordinarias/1974/lei-6638-1974-id9867.md",
-      "sha256_md": "939f58a1346da0b3e92b9faac8c264d195205db85d5189b935ec8bc51f85d2e6",
+      "sha256_md": "9e70a0400ea7513ac61bebbd8febd0357914bdf092591e4807900d549dc169cd",
       "estado": "anexo_em_arquivo_sem_transcricao",
       "motivo": "Arquivo anexo do ato (PDF com página escaneada, imagem ou camada textual insuficiente, ou arquivo que não é PDF) sem transcrição fiel: o arquivo traz o texto do ato e identifica o anexo, sem o conteúdo dele.",
       "evidencia": {
@@ -81530,7 +81530,7 @@
     },
     {
       "path": "estaduais/PR/leis-ordinarias/1974/lei-6638-1974-id9874.md",
-      "sha256_md": "343a11def32380ddab351eb56bd5a25081290b14ed6165d7fca7692e42e060ff",
+      "sha256_md": "4aa83abe76fab14b8e330a332baf28de217c16b56624114dfc195a24345d0be7",
       "estado": "anexo_em_arquivo_sem_transcricao",
       "motivo": "Arquivo anexo do ato (PDF com página escaneada, imagem ou camada textual insuficiente, ou arquivo que não é PDF) sem transcrição fiel: o arquivo traz o texto do ato e identifica o anexo, sem o conteúdo dele.",
       "evidencia": {
@@ -81578,7 +81578,7 @@
     },
     {
       "path": "estaduais/PR/leis-ordinarias/1975/lei-6766-1975-id9878.md",
-      "sha256_md": "dfb6877f13c6d88f094daa1ee55a0d90271a27bd7fce90eb49719ac595ec3af6",
+      "sha256_md": "70f1b28597b9ca0da1be96f4d2f14e838f6c3743c5f22a463da261ace852c54b",
       "estado": "anexo_em_arquivo_sem_transcricao",
       "motivo": "Arquivo anexo do ato (PDF com página escaneada, imagem ou camada textual insuficiente, ou arquivo que não é PDF) sem transcrição fiel: o arquivo traz o texto do ato e identifica o anexo, sem o conteúdo dele.",
       "evidencia": {
@@ -81746,7 +81746,7 @@
     },
     {
       "path": "estaduais/PR/leis-ordinarias/1977/lei-6972-1977-id10446.md",
-      "sha256_md": "9f0ff6396326ca20deafa51bd72a35a843f46db7e8e15b76c6ce45e93814567b",
+      "sha256_md": "80e94d0cf2c6ee24363f78eb99baa735b6032b9ee9e8e47bb27a1f2a0bd7c8de",
       "estado": "anexo_em_arquivo_sem_transcricao",
       "motivo": "Arquivo anexo do ato (PDF com página escaneada, imagem ou camada textual insuficiente, ou arquivo que não é PDF) sem transcrição fiel: o arquivo traz o texto do ato e identifica o anexo, sem o conteúdo dele.",
       "evidencia": {
@@ -81818,7 +81818,7 @@
     },
     {
       "path": "estaduais/PR/leis-ordinarias/1978/lei-7047-1978-id8880.md",
-      "sha256_md": "b2f83f8574c25d9e793d22c71d80df6617e63eb25ad58d7f2003f4c6088d71ea",
+      "sha256_md": "5a1ce492995bcf4dc2f27ce2429e6c5610311564125720ae79734957467c4730",
       "estado": "anexo_em_arquivo_sem_transcricao",
       "motivo": "Arquivo anexo do ato (PDF com página escaneada, imagem ou camada textual insuficiente, ou arquivo que não é PDF) sem transcrição fiel: o arquivo traz o texto do ato e identifica o anexo, sem o conteúdo dele.",
       "evidencia": {
@@ -81842,7 +81842,7 @@
     },
     {
       "path": "estaduais/PR/leis-ordinarias/1978/lei-7051-1978-id8900.md",
-      "sha256_md": "2492268bf8920cc3ef287fe44ac49df7d87e52ec3fb523adb354569e5aca74bd",
+      "sha256_md": "40b0da80dfd89ca9a6d371f6a59a39ba21927d6992f54282d3bc2da6245daf2d",
       "estado": "anexo_em_arquivo_sem_transcricao",
       "motivo": "Arquivo anexo do ato (PDF com página escaneada, imagem ou camada textual insuficiente, ou arquivo que não é PDF) sem transcrição fiel: o arquivo traz o texto do ato e identifica o anexo, sem o conteúdo dele.",
       "evidencia": {
@@ -81986,7 +81986,7 @@
     },
     {
       "path": "estaduais/PR/leis-ordinarias/1979/lei-7257-1979-id9772.md",
-      "sha256_md": "9cf1634b3d13a33892b126ecb3c4873aab68a65b379785afa07afc5ec3d608af",
+      "sha256_md": "975ba34c53e95efc5da3d09c35e7e3a710d2242521890e2faa9d5d8ca0454387",
       "estado": "anexo_em_arquivo_sem_transcricao",
       "motivo": "Arquivo anexo do ato (PDF com página escaneada, imagem ou camada textual insuficiente, ou arquivo que não é PDF) sem transcrição fiel: o arquivo traz o texto do ato e identifica o anexo, sem o conteúdo dele.",
       "evidencia": {
@@ -82130,7 +82130,7 @@
     },
     {
       "path": "estaduais/PR/leis-ordinarias/1980/lei-7424-1980-id8946.md",
-      "sha256_md": "06280bc775313ea2b9d3050fbe936cb28f555647fe6b88ded9d03c891c6c465e",
+      "sha256_md": "4eb985ec953856e5c7d77acb99f62e6950a2310ee5d5a28c1995d108d6ab7477",
       "estado": "anexo_em_arquivo_sem_transcricao",
       "motivo": "Arquivo anexo do ato (PDF com página escaneada, imagem ou camada textual insuficiente, ou arquivo que não é PDF) sem transcrição fiel: o arquivo traz o texto do ato e identifica o anexo, sem o conteúdo dele.",
       "evidencia": {
@@ -82514,7 +82514,7 @@
     },
     {
       "path": "estaduais/PR/leis-ordinarias/1983/lei-7812-1983-id8856.md",
-      "sha256_md": "daeb9d6e3564d3472d803834b2a68834943d00e7d61926b0127d608cdd8c8f62",
+      "sha256_md": "300db8b7607521559abcb784f0333bd9e30f72428841bb392cafba8efb0fa19b",
       "estado": "anexo_em_arquivo_sem_transcricao",
       "motivo": "Arquivo anexo do ato (PDF com página escaneada, imagem ou camada textual insuficiente, ou arquivo que não é PDF) sem transcrição fiel: o arquivo traz o texto do ato e identifica o anexo, sem o conteúdo dele.",
       "evidencia": {
@@ -82778,7 +82778,7 @@
     },
     {
       "path": "estaduais/PR/leis-ordinarias/1985/lei-8082-1985-id8164.md",
-      "sha256_md": "282988a69823f242c09eeec0b82d76f395a8d393b3b29a3048d0e1a39c0e4e8b",
+      "sha256_md": "98c15c672040797567256d8ee0947b8ffd0ffc08d6c948f58edf14f723b7f266",
       "estado": "anexo_em_arquivo_sem_transcricao",
       "motivo": "Arquivo anexo do ato (PDF com página escaneada, imagem ou camada textual insuficiente, ou arquivo que não é PDF) sem transcrição fiel: o arquivo traz o texto do ato e identifica o anexo, sem o conteúdo dele.",
       "evidencia": {
@@ -83234,7 +83234,7 @@
     },
     {
       "path": "estaduais/PR/leis-ordinarias/1988/lei-8925-1988-id11137.md",
-      "sha256_md": "0bfdd805f55464656897c6cbd7fa3c6a5395a7e3b5a21ed07dc828a8008465fb",
+      "sha256_md": "8caef873a707b08fd6b11344d01168762098bbdb9a52fb6076f0cd359b19ad46",
       "estado": "anexo_em_arquivo_sem_transcricao",
       "motivo": "Arquivo anexo do ato (PDF com página escaneada, imagem ou camada textual insuficiente, ou arquivo que não é PDF) sem transcrição fiel: o arquivo traz o texto do ato e identifica o anexo, sem o conteúdo dele.",
       "evidencia": {
@@ -83330,7 +83330,7 @@
     },
     {
       "path": "estaduais/PR/leis-ordinarias/1989/lei-9174-1989-id5218.md",
-      "sha256_md": "5da7de62496f04697ff9994274a2b7dc73bd4def065e1557251499d4da67d69f",
+      "sha256_md": "7741fa4e9c506f1d68fb3b52343d3b2c879445ec46810253b0b921ccb892b68f",
       "estado": "anexo_em_arquivo_sem_transcricao",
       "motivo": "Arquivo anexo do ato (PDF com página escaneada, imagem ou camada textual insuficiente, ou arquivo que não é PDF) sem transcrição fiel: o arquivo traz o texto do ato e identifica o anexo, sem o conteúdo dele.",
       "evidencia": {
@@ -83402,7 +83402,7 @@
     },
     {
       "path": "estaduais/PR/leis-ordinarias/1990/lei-9216-1990-id7964.md",
-      "sha256_md": "d641d0411b3819b33a1a0f4b09746d09894ff450cbeb462fe0251029005a14a6",
+      "sha256_md": "4dcc2a2efdb37b4182d9a0884cf3fd6dc524d2409314c384364e9b7cf8395bcf",
       "estado": "anexo_em_arquivo_sem_transcricao",
       "motivo": "Arquivo anexo do ato (PDF com página escaneada, imagem ou camada textual insuficiente, ou arquivo que não é PDF) sem transcrição fiel: o arquivo traz o texto do ato e identifica o anexo, sem o conteúdo dele.",
       "evidencia": {
@@ -83811,7 +83811,7 @@
     },
     {
       "path": "estaduais/PR/leis-ordinarias/1990/lei-9491-1990-id4924.md",
-      "sha256_md": "bbedf6916642d14aeff46c710d9c1191e4fe7eae55114ac39e2d15e039b19123",
+      "sha256_md": "9160f340a42f9e2d9a96a32ddcaa709de9bfb0ad892bac039d91a3e5aa633954",
       "estado": "anexo_em_arquivo_sem_transcricao",
       "motivo": "Arquivo anexo do ato (PDF com página escaneada, imagem ou camada textual insuficiente, ou arquivo que não é PDF) sem transcrição fiel: o arquivo traz o texto do ato e identifica o anexo, sem o conteúdo dele.",
       "evidencia": {
@@ -84291,7 +84291,7 @@
     },
     {
       "path": "estaduais/PR/leis-ordinarias/1992/lei-10125-1992-id6413.md",
-      "sha256_md": "40646b72e3167f601575a5e3004945e56a913a3be71674ca54f1104a9ed3a332",
+      "sha256_md": "c841018c9b01df10e5e55b7d868f0d41f490871a2732c49217df2095ac7de249",
       "estado": "anexo_em_arquivo_sem_transcricao",
       "motivo": "Arquivo anexo do ato (PDF com página escaneada, imagem ou camada textual insuficiente, ou arquivo que não é PDF) sem transcrição fiel: o arquivo traz o texto do ato e identifica o anexo, sem o conteúdo dele.",
       "evidencia": {
@@ -84965,7 +84965,7 @@
     },
     {
       "path": "estaduais/PR/leis-ordinarias/1994/lei-10730-1994-id6227.md",
-      "sha256_md": "16a357d395cb6c147086fd4141bf57d87afd8521995ff1fbc7a5cffbb80d2c1a",
+      "sha256_md": "128f8f8847fac2d544812efafc2287f320eaf9a37585405da692a08a17716559",
       "estado": "anexo_em_arquivo_sem_transcricao",
       "motivo": "Arquivo anexo do ato (PDF com página escaneada, imagem ou camada textual insuficiente, ou arquivo que não é PDF) sem transcrição fiel: o arquivo traz o texto do ato e identifica o anexo, sem o conteúdo dele.",
       "evidencia": {
@@ -85253,7 +85253,7 @@
     },
     {
       "path": "estaduais/PR/leis-ordinarias/1995/lei-11280-1995-id9201.md",
-      "sha256_md": "27719abfd9b94808461b02e9f1a0df4eaa415efd08be6e1a4d769775a65a949d",
+      "sha256_md": "41d2ee37d0c6363cbfb2c026a2078d23b751352d1dd7d7cdafa4c8ffa1e6e2b6",
       "estado": "anexo_em_arquivo_sem_transcricao",
       "motivo": "Arquivo anexo do ato (PDF com página escaneada, imagem ou camada textual insuficiente, ou arquivo que não é PDF) sem transcrição fiel: o arquivo traz o texto do ato e identifica o anexo, sem o conteúdo dele.",
       "evidencia": {
@@ -85400,7 +85400,7 @@
     },
     {
       "path": "estaduais/PR/leis-ordinarias/1997/lei-11737-1997-id5435.md",
-      "sha256_md": "d050e105ce7b1438be5212cc8aa3932ac37d62e0aee0669a13975680e95c0882",
+      "sha256_md": "33fec8c077cadf3e7d82f10a82ee10e891fe4ed4354c1f90c5998718fc01ebfd",
       "estado": "anexo_em_arquivo_sem_transcricao",
       "motivo": "Arquivo anexo do ato (PDF com página escaneada, imagem ou camada textual insuficiente, ou arquivo que não é PDF) sem transcrição fiel: o arquivo traz o texto do ato e identifica o anexo, sem o conteúdo dele.",
       "evidencia": {
@@ -85424,7 +85424,7 @@
     },
     {
       "path": "estaduais/PR/leis-ordinarias/1997/lei-11864-1997-id8681.md",
-      "sha256_md": "7e0fd3c5154663efe29b98998adab5ca9c0ec6088d9240ae8edebda6dc7eebdd",
+      "sha256_md": "390a20a5fa2e0f097f256a1b5681f94287ceb7acdd37a736e749e227b2dabe6b",
       "estado": "anexo_em_arquivo_sem_transcricao",
       "motivo": "Arquivo anexo do ato (PDF com página escaneada, imagem ou camada textual insuficiente, ou arquivo que não é PDF) sem transcrição fiel: o arquivo traz o texto do ato e identifica o anexo, sem o conteúdo dele.",
       "evidencia": {
@@ -86155,7 +86155,7 @@
     },
     {
       "path": "estaduais/PR/leis-ordinarias/2006/lei-15179-2006-id6005.md",
-      "sha256_md": "362ebbdfa43a02d82fce253f29762b367f71c81853da4a36f5bc5e7e4ce54e44",
+      "sha256_md": "936f6fb2070f1a0c0f83a95766439d8606af7e36f3880a2faa252ec7ecf256e2",
       "estado": "anexo_em_arquivo_sem_transcricao",
       "motivo": "Arquivo anexo do ato (PDF com página escaneada, imagem ou camada textual insuficiente, ou arquivo que não é PDF) sem transcrição fiel: o arquivo traz o texto do ato e identifica o anexo, sem o conteúdo dele.",
       "evidencia": {
@@ -86517,7 +86517,7 @@
     },
     {
       "path": "estaduais/PR/leis-ordinarias/2008/lei-15949-2008-id12703.md",
-      "sha256_md": "c86c54b5b53522906a3afcb14055c538aa294d1b6ae4f6f4535d4a2ba0f075e5",
+      "sha256_md": "2fa864b6b85d6243c60c2cb228c539514bf226cc985dcc79fb6f33d266ae1a34",
       "estado": "anexo_em_arquivo_sem_transcricao",
       "motivo": "Arquivo anexo do ato (PDF com página escaneada, imagem ou camada textual insuficiente, ou arquivo que não é PDF) sem transcrição fiel: o arquivo traz o texto do ato e identifica o anexo, sem o conteúdo dele.",
       "evidencia": {
@@ -86713,7 +86713,7 @@
     },
     {
       "path": "estaduais/PR/leis-ordinarias/2009/lei-16037-2009-id17537.md",
-      "sha256_md": "da4ea7e8e507fb9a32fe875b515f9f2f56021252767ed553c9688a2f6cee6fc9",
+      "sha256_md": "5587677d7af587c6427be48fa27a33924722f20ef68bc4c9cd59e2d00be6fe34",
       "estado": "anexo_em_arquivo_sem_transcricao",
       "motivo": "Arquivo anexo do ato (PDF com página escaneada, imagem ou camada textual insuficiente, ou arquivo que não é PDF) sem transcrição fiel: o arquivo traz o texto do ato e identifica o anexo, sem o conteúdo dele.",
       "evidencia": {
@@ -86810,7 +86810,7 @@
     },
     {
       "path": "estaduais/PR/leis-ordinarias/2009/lei-16267-2009-id52954.md",
-      "sha256_md": "0a87e2c7929c588634f78bd29629fb6e0e826f66703e403071e78e45152c4c5b",
+      "sha256_md": "061e626e36e99f384af32fcac99e0f1c0198ff0182f0670e587af10c89f05060",
       "estado": "anexo_em_arquivo_sem_transcricao",
       "motivo": "Arquivo anexo do ato (PDF com página escaneada, imagem ou camada textual insuficiente, ou arquivo que não é PDF) sem transcrição fiel: o arquivo traz o texto do ato e identifica o anexo, sem o conteúdo dele.",
       "evidencia": {
@@ -86979,7 +86979,7 @@
     },
     {
       "path": "estaduais/PR/leis-ordinarias/2009/lei-16372-2009-id53393.md",
-      "sha256_md": "14476ded368c523801988cfd7b63a086d579259079f6bd25c85f369460125d48",
+      "sha256_md": "b70bf58192b8de7039ed477b3e01c95e2c3eee00c2b62290d5a36f954b431b1a",
       "estado": "anexo_em_arquivo_sem_transcricao",
       "motivo": "Arquivo anexo do ato (PDF com página escaneada, imagem ou camada textual insuficiente, ou arquivo que não é PDF) sem transcrição fiel: o arquivo traz o texto do ato e identifica o anexo, sem o conteúdo dele.",
       "evidencia": {
@@ -87003,7 +87003,7 @@
     },
     {
       "path": "estaduais/PR/leis-ordinarias/2010/lei-16470-2010-id54498.md",
-      "sha256_md": "329398e8a0ae7294a095bd5016d87c539fd8502221ed22f20ac12b2d0dd78129",
+      "sha256_md": "b413ef0258b73989459b53bd37746a095f8c0b6c256edff52be86cee8621897d",
       "estado": "anexo_em_arquivo_sem_transcricao",
       "motivo": "Arquivo anexo do ato (PDF com página escaneada, imagem ou camada textual insuficiente, ou arquivo que não é PDF) sem transcrição fiel: o arquivo traz o texto do ato e identifica o anexo, sem o conteúdo dele.",
       "evidencia": {
@@ -87147,7 +87147,7 @@
     },
     {
       "path": "estaduais/PR/leis-ordinarias/2012/lei-17045-2012-id64050.md",
-      "sha256_md": "7d821029bb04384c17c943c26a0804d5629e85e1aafef9519fdc586c4bdd3a0c",
+      "sha256_md": "a2de086a74e73db004d7e26d0cb2e77b409763c171144797ef63bfb6efd620ce",
       "estado": "anexo_em_arquivo_sem_transcricao",
       "motivo": "Arquivo anexo do ato (PDF com página escaneada, imagem ou camada textual insuficiente, ou arquivo que não é PDF) sem transcrição fiel: o arquivo traz o texto do ato e identifica o anexo, sem o conteúdo dele.",
       "evidencia": {
@@ -87316,7 +87316,7 @@
     },
     {
       "path": "estaduais/PR/leis-ordinarias/2012/lei-17135-2012-id67289.md",
-      "sha256_md": "0b8a677a42e2484407bfc7a2316c38cbb81cf475a9e257db515976f305edc6b2",
+      "sha256_md": "d121825fa9bab2eaefb85ee614239e9a48f178891435ec4c383c0a7396e7dc9b",
       "estado": "anexo_em_arquivo_sem_transcricao",
       "motivo": "Arquivo anexo do ato (PDF com página escaneada, imagem ou camada textual insuficiente, ou arquivo que não é PDF) sem transcrição fiel: o arquivo traz o texto do ato e identifica o anexo, sem o conteúdo dele.",
       "evidencia": {
@@ -87388,7 +87388,7 @@
     },
     {
       "path": "estaduais/PR/leis-ordinarias/2012/lei-17187-2012-id69198.md",
-      "sha256_md": "28ee0a6c036b126655fe097df3e10faa411ecadfced2072bd000fb1e049ebd79",
+      "sha256_md": "39a27eac226b114ee075685fe92b2699ac9d381e921bf81c767ddda1bf2605c7",
       "estado": "anexo_em_arquivo_sem_transcricao",
       "motivo": "Arquivo anexo do ato (PDF com página escaneada, imagem ou camada textual insuficiente, ou arquivo que não é PDF) sem transcrição fiel: o arquivo traz o texto do ato e identifica o anexo, sem o conteúdo dele.",
       "evidencia": {
@@ -88687,7 +88687,7 @@
     },
     {
       "path": "estaduais/PR/leis-ordinarias/2014/lei-18008-2014-id116506.md",
-      "sha256_md": "cdd6ff1c72756e71a12f6c6b5f930fb5b9f28257bcdbb139feeb0d2d778d2baf",
+      "sha256_md": "2e0c4c78ce72361c09d97308b6c3e9c77f8f91adaada7ffb7d9e231b26ed795e",
       "estado": "anexo_em_arquivo_sem_transcricao",
       "motivo": "Arquivo anexo do ato (PDF com página escaneada, imagem ou camada textual insuficiente, ou arquivo que não é PDF) sem transcrição fiel: o arquivo traz o texto do ato e identifica o anexo, sem o conteúdo dele.",
       "evidencia": {
@@ -88735,7 +88735,7 @@
     },
     {
       "path": "estaduais/PR/leis-ordinarias/2014/lei-18054-2014-id117651.md",
-      "sha256_md": "ebbfb018c6826066367ad9b481a1db0d441bb2dd8eb8ac317119a86ce36c4211",
+      "sha256_md": "5b7e4f887f11382b8cb5926a05ff0fc2a01162354273a092d323546f6eb9156d",
       "estado": "anexo_em_arquivo_sem_transcricao",
       "motivo": "Arquivo anexo do ato (PDF com página escaneada, imagem ou camada textual insuficiente, ou arquivo que não é PDF) sem transcrição fiel: o arquivo traz o texto do ato e identifica o anexo, sem o conteúdo dele.",
       "evidencia": {
@@ -89119,7 +89119,7 @@
     },
     {
       "path": "estaduais/PR/leis-ordinarias/2014/lei-18177-2014-id125726.md",
-      "sha256_md": "d69bcf539361a451641fd65272f667abc60cd8912ffbea524e0e3a15b94b1e52",
+      "sha256_md": "2f8ffd64ada82ae904d7351a8cc3c85346003b0ea0ee11014ab96443e725af52",
       "estado": "anexo_em_arquivo_sem_transcricao",
       "motivo": "Arquivo anexo do ato (PDF com página escaneada, imagem ou camada textual insuficiente, ou arquivo que não é PDF) sem transcrição fiel: o arquivo traz o texto do ato e identifica o anexo, sem o conteúdo dele.",
       "evidencia": {
@@ -89527,7 +89527,7 @@
     },
     {
       "path": "estaduais/PR/leis-ordinarias/2016/lei-18805-2016-id158295.md",
-      "sha256_md": "655cc8ce3d0a2ebed26c578649f59cfbe6c5bdceb64f2f967347b8ed99c60cf6",
+      "sha256_md": "bb4d4501471b5fa8ef8689ac62f24d5946eaeecf433c1a91314f3a55cdfa670e",
       "estado": "anexo_em_arquivo_sem_transcricao",
       "motivo": "Arquivo anexo do ato (PDF com página escaneada, imagem ou camada textual insuficiente, ou arquivo que não é PDF) sem transcrição fiel: o arquivo traz o texto do ato e identifica o anexo, sem o conteúdo dele.",
       "evidencia": {
@@ -89599,7 +89599,7 @@
     },
     {
       "path": "estaduais/PR/leis-ordinarias/2016/lei-18919-2016-id166433.md",
-      "sha256_md": "b616fde836e894ebf95cc27a9711e60332edb0c13d77ad2d651617a9ac8596ae",
+      "sha256_md": "f10ffa36de929297d71edf2c460296fbaaf34ada92c4ec07a16f6e8f807ba494",
       "estado": "anexo_em_arquivo_sem_transcricao",
       "motivo": "Arquivo anexo do ato (PDF com página escaneada, imagem ou camada textual insuficiente, ou arquivo que não é PDF) sem transcrição fiel: o arquivo traz o texto do ato e identifica o anexo, sem o conteúdo dele.",
       "evidencia": {
@@ -90104,7 +90104,7 @@
     },
     {
       "path": "estaduais/PR/leis-ordinarias/2019/lei-19851-2019-id220076.md",
-      "sha256_md": "6d38d6f485c77c0e33bfae1f04141a80c1160f5f4c64f13d5449b0f7d2f2b387",
+      "sha256_md": "09e44c6ae526c81ecc1fa0617945b2606ce78815995f56be6f3de32415499894",
       "estado": "anexo_em_arquivo_sem_transcricao",
       "motivo": "Arquivo anexo do ato (PDF com página escaneada, imagem ou camada textual insuficiente, ou arquivo que não é PDF) sem transcrição fiel: o arquivo traz o texto do ato e identifica o anexo, sem o conteúdo dele.",
       "evidencia": {
@@ -90369,7 +90369,7 @@
     },
     {
       "path": "estaduais/PR/leis-ordinarias/2019/lei-20043-2019-id230185.md",
-      "sha256_md": "574f965189df74a2d079557e779abf50b31e902624a7657c98a2d22962a86065",
+      "sha256_md": "cf91be285db958a9a29cc0c2cd3969c606db85eb640b74ca2fa0f66e1b8fbb41",
       "estado": "anexo_em_arquivo_sem_transcricao",
       "motivo": "Arquivo anexo do ato (PDF com página escaneada, imagem ou camada textual insuficiente, ou arquivo que não é PDF) sem transcrição fiel: o arquivo traz o texto do ato e identifica o anexo, sem o conteúdo dele.",
       "evidencia": {
@@ -90489,7 +90489,7 @@
     },
     {
       "path": "estaduais/PR/leis-ordinarias/2019/lei-20123-2019-id230468.md",
-      "sha256_md": "e2b9ef34ab21a54ab315b93d3bdccdc3403d2ebe498edd9dbb71f5112292c477",
+      "sha256_md": "d5624f012af7d02904fa8fb4b1a611836824646180a742fc3e19fc27ce709d85",
       "estado": "anexo_em_arquivo_sem_transcricao",
       "motivo": "Arquivo anexo do ato (PDF com página escaneada, imagem ou camada textual insuficiente, ou arquivo que não é PDF) sem transcrição fiel: o arquivo traz o texto do ato e identifica o anexo, sem o conteúdo dele.",
       "evidencia": {
@@ -90585,7 +90585,7 @@
     },
     {
       "path": "estaduais/PR/leis-ordinarias/2020/lei-20244-2020-id235553.md",
-      "sha256_md": "46224ad776f7ef680247550134fd70e74215f5fe5ffad04ac44ae107014692de",
+      "sha256_md": "bd838a8589754a2ba420f988094d20c01cc5ba8bef7a50cbdeb02c4c30274601",
       "estado": "anexo_em_arquivo_sem_transcricao",
       "motivo": "Arquivo anexo do ato (PDF com página escaneada, imagem ou camada textual insuficiente, ou arquivo que não é PDF) sem transcrição fiel: o arquivo traz o texto do ato e identifica o anexo, sem o conteúdo dele.",
       "evidencia": {
@@ -91401,7 +91401,7 @@
     },
     {
       "path": "estaduais/PR/leis-ordinarias/2022/lei-21112-2022-id267336.md",
-      "sha256_md": "381abd8d7c85e978702325eb60da4883ab582374604d72484f0e42edfd670f49",
+      "sha256_md": "d6d6c78cb53946633a689b805d5face8ff3ff361fe90ff1c2ba4c6db5d366827",
       "estado": "anexo_em_arquivo_sem_transcricao",
       "motivo": "Arquivo anexo do ato (PDF com página escaneada, imagem ou camada textual insuficiente, ou arquivo que não é PDF) sem transcrição fiel: o arquivo traz o texto do ato e identifica o anexo, sem o conteúdo dele.",
       "evidencia": {
@@ -96489,7 +96489,7 @@
     },
     {
       "path": "estaduais/PR/decretos/2008/dec-2818-2008-id44668.md",
-      "sha256_md": "c1b2a254d2332084591e7322f270cdb8b840b6f1598f84f7ca539b0072f7e464",
+      "sha256_md": "d89cfc85f5a25cc583a1a64836d977ef009624494376428be7f533a4c5b720a4",
       "estado": "anexo_em_arquivo_sem_transcricao",
       "motivo": "Arquivo anexo do ato (PDF com página escaneada, imagem ou camada textual insuficiente, ou arquivo que não é PDF) sem transcrição fiel: o arquivo traz o texto do ato e identifica o anexo, sem o conteúdo dele.",
       "evidencia": {
@@ -96825,7 +96825,7 @@
     },
     {
       "path": "estaduais/PR/decretos/2008/dec-2836-2008-id44730.md",
-      "sha256_md": "9b5e0db46bb45690afa32fc92142bcf08282a49dab00a40fc19f7954098a25b8",
+      "sha256_md": "74e26522b10f1f3c91f54fe51e4ca165af6d70cee908674ca9d34d1f6159d898",
       "estado": "anexo_em_arquivo_sem_transcricao",
       "motivo": "Arquivo anexo do ato (PDF com página escaneada, imagem ou camada textual insuficiente, ou arquivo que não é PDF) sem transcrição fiel: o arquivo traz o texto do ato e identifica o anexo, sem o conteúdo dele.",
       "evidencia": {
@@ -97017,7 +97017,7 @@
     },
     {
       "path": "estaduais/PR/decretos/2008/dec-2848-2008-id44802.md",
-      "sha256_md": "2da2a2fb09f4b75d17c8b5c45bea7bd8b1958fc6437a91de4270572f3b8492f7",
+      "sha256_md": "e45d81502ed6a2ede39c4a4abb3118b9d14d3c6373b4182d56b86b233e60fdb2",
       "estado": "anexo_em_arquivo_sem_transcricao",
       "motivo": "Arquivo anexo do ato (PDF com página escaneada, imagem ou camada textual insuficiente, ou arquivo que não é PDF) sem transcrição fiel: o arquivo traz o texto do ato e identifica o anexo, sem o conteúdo dele.",
       "evidencia": {
@@ -101025,7 +101025,7 @@
     },
     {
       "path": "estaduais/PR/decretos/2008/dec-3404-2008-id48456.md",
-      "sha256_md": "2512930bbb8d91ff90c9d38ab7d20e28577752401f551bd27b82551a2530d317",
+      "sha256_md": "1fbff5eb5879f36fd169d8610b4bfa2cad710d0abee322fe23d8877a6b9c136b",
       "estado": "anexo_em_arquivo_sem_transcricao",
       "motivo": "Arquivo anexo do ato (PDF com página escaneada, imagem ou camada textual insuficiente, ou arquivo que não é PDF) sem transcrição fiel: o arquivo traz o texto do ato e identifica o anexo, sem o conteúdo dele.",
       "evidencia": {
@@ -101049,7 +101049,7 @@
     },
     {
       "path": "estaduais/PR/decretos/2008/dec-3411-2008-id48466.md",
-      "sha256_md": "126b56be7a99d0ba3f0ba16aa17e0b0181233f1cee6e63371b518697c631d772",
+      "sha256_md": "ad7381957dc2bef68f2bc46945b25f15ab63d489a43608310c19cfb021f9eaf1",
       "estado": "anexo_em_arquivo_sem_transcricao",
       "motivo": "Arquivo anexo do ato (PDF com página escaneada, imagem ou camada textual insuficiente, ou arquivo que não é PDF) sem transcrição fiel: o arquivo traz o texto do ato e identifica o anexo, sem o conteúdo dele.",
       "evidencia": {
@@ -108417,7 +108417,7 @@
     },
     {
       "path": "estaduais/PR/decretos/2007/dec-1132-2007-id49376.md",
-      "sha256_md": "406e395a6f96541089e107b44352d4ce7e65c5d7e634e47a76ba17cdd3f9d66c",
+      "sha256_md": "f284895f88b54b15ba67088d89615e564e57547661ee680de76976935459a1b1",
       "estado": "anexo_em_arquivo_sem_transcricao",
       "motivo": "Arquivo anexo do ato (PDF com página escaneada, imagem ou camada textual insuficiente, ou arquivo que não é PDF) sem transcrição fiel: o arquivo traz o texto do ato e identifica o anexo, sem o conteúdo dele.",
       "evidencia": {
@@ -109833,7 +109833,7 @@
     },
     {
       "path": "estaduais/PR/decretos/2007/dec-1308-2007-id49818.md",
-      "sha256_md": "8b25585a8dae5359f362c0ed0f7f844cd238abbd3f7b6258e57a7da137e14c5f",
+      "sha256_md": "57a5acc1ed499dbf7ceb5bc3d7de5f6b14f5a7441faa38185a84092f883ec070",
       "estado": "anexo_em_arquivo_sem_transcricao",
       "motivo": "Arquivo anexo do ato (PDF com página escaneada, imagem ou camada textual insuficiente, ou arquivo que não é PDF) sem transcrição fiel: o arquivo traz o texto do ato e identifica o anexo, sem o conteúdo dele.",
       "evidencia": {
@@ -110025,7 +110025,7 @@
     },
     {
       "path": "estaduais/PR/decretos/2007/dec-1356-2007-id49884.md",
-      "sha256_md": "ce80acab966f62ae29bc792c786db1886066426221e04fca9ef4146bf889db8a",
+      "sha256_md": "233355158417a97edbb86f3107174952dad8828c2f3b4aa84bd69c61b51d8b4f",
       "estado": "anexo_em_arquivo_sem_transcricao",
       "motivo": "Arquivo anexo do ato (PDF com página escaneada, imagem ou camada textual insuficiente, ou arquivo que não é PDF) sem transcrição fiel: o arquivo traz o texto do ato e identifica o anexo, sem o conteúdo dele.",
       "evidencia": {
@@ -110481,7 +110481,7 @@
     },
     {
       "path": "estaduais/PR/decretos/2007/dec-1396-2007-id50067.md",
-      "sha256_md": "7643e664eb1acbc1b4af12d591dd7e0ed5f989a31282f2483a83d1d451c9aa0c",
+      "sha256_md": "822ca788ef41e61d482e998985c255fc62312a064ec58b9667a2df5aaebb298d",
       "estado": "anexo_em_arquivo_sem_transcricao",
       "motivo": "Arquivo anexo do ato (PDF com página escaneada, imagem ou camada textual insuficiente, ou arquivo que não é PDF) sem transcrição fiel: o arquivo traz o texto do ato e identifica o anexo, sem o conteúdo dele.",
       "evidencia": {
@@ -113745,7 +113745,7 @@
     },
     {
       "path": "estaduais/PR/decretos/2007/dec-1800-2007-id51340.md",
-      "sha256_md": "84cfb92e057180e3a0c96e39e90bac8d98a7581ab42c9f1462667b7187dbe3a9",
+      "sha256_md": "8f81f7fc5e5488c8b45fc968863af370b21f50941842d359f0dbbe4ff0bb7809",
       "estado": "anexo_em_arquivo_sem_transcricao",
       "motivo": "Arquivo anexo do ato (PDF com página escaneada, imagem ou camada textual insuficiente, ou arquivo que não é PDF) sem transcrição fiel: o arquivo traz o texto do ato e identifica o anexo, sem o conteúdo dele.",
       "evidencia": {
@@ -114705,7 +114705,7 @@
     },
     {
       "path": "estaduais/PR/decretos/2007/dec-188-2007-id43655.md",
-      "sha256_md": "04b3c85ddc44e4e676a127b35fb33d95977b9501695a3e8e7bc3d1a915f9597f",
+      "sha256_md": "81d9ad28e331b0a940456e431f81fac592a77def7bd4dab4d0ad8397c07dcd57",
       "estado": "anexo_em_arquivo_sem_transcricao",
       "motivo": "Arquivo anexo do ato (PDF com página escaneada, imagem ou camada textual insuficiente, ou arquivo que não é PDF) sem transcrição fiel: o arquivo traz o texto do ato e identifica o anexo, sem o conteúdo dele.",
       "evidencia": {
@@ -115857,7 +115857,7 @@
     },
     {
       "path": "estaduais/PR/decretos/2007/dec-1980-2007-id51859.md",
-      "sha256_md": "07c61cc757c549b8dddff8faa067e2dbe82de7ef41a7c390870a3ccf042b9d5e",
+      "sha256_md": "a3f27f011c0631fc038b86bdd868b1b3f50abffa1feef3490586cce0c4ba72b4",
       "estado": "anexo_em_arquivo_sem_transcricao",
       "motivo": "Arquivo anexo do ato (PDF com página escaneada, imagem ou camada textual insuficiente, ou arquivo que não é PDF) sem transcrição fiel: o arquivo traz o texto do ato e identifica o anexo, sem o conteúdo dele.",
       "evidencia": {
@@ -116361,7 +116361,7 @@
     },
     {
       "path": "estaduais/PR/decretos/2007/dec-274-2007-id44252.md",
-      "sha256_md": "4e331fef0b2d3ad42949b7e7ed175d92bcbef7d4d9638c07a33db498af35b4f7",
+      "sha256_md": "b079ced89a551a6b47f8bf1932ff6ee9a45f1d1223b7e00321ef4922c7a5d4de",
       "estado": "anexo_em_arquivo_sem_transcricao",
       "motivo": "Arquivo anexo do ato (PDF com página escaneada, imagem ou camada textual insuficiente, ou arquivo que não é PDF) sem transcrição fiel: o arquivo traz o texto do ato e identifica o anexo, sem o conteúdo dele.",
       "evidencia": {
@@ -116649,7 +116649,7 @@
     },
     {
       "path": "estaduais/PR/decretos/2007/dec-350-2007-id44568.md",
-      "sha256_md": "56846f3f83c3a97eb0cfa45e42fe1a5c7a7d937c573ed18d3b649419f021ddc0",
+      "sha256_md": "050a26384bc18e2d6c6a860ab23f0f3035fd1c6deb3dc90eaddc2ec3b010aba2",
       "estado": "anexo_em_arquivo_sem_transcricao",
       "motivo": "Arquivo anexo do ato (PDF com página escaneada, imagem ou camada textual insuficiente, ou arquivo que não é PDF) sem transcrição fiel: o arquivo traz o texto do ato e identifica o anexo, sem o conteúdo dele.",
       "evidencia": {
@@ -117297,7 +117297,7 @@
     },
     {
       "path": "estaduais/PR/decretos/2007/dec-572-2007-id45908.md",
-      "sha256_md": "ddb808fd061321c94a3c700b438744f70d72c5132cc019a61934ce1525e05202",
+      "sha256_md": "af5b1acb99f35c86fb3df0f755b8b7e4ec82bd4bd8d0afa6f0b4b7615314a5c1",
       "estado": "anexo_em_arquivo_sem_transcricao",
       "motivo": "Arquivo anexo do ato (PDF com página escaneada, imagem ou camada textual insuficiente, ou arquivo que não é PDF) sem transcrição fiel: o arquivo traz o texto do ato e identifica o anexo, sem o conteúdo dele.",
       "evidencia": {
@@ -118329,7 +118329,7 @@
     },
     {
       "path": "estaduais/PR/decretos/2007/dec-770-2007-id47104.md",
-      "sha256_md": "8db64ae68bdedf6f61b0f62ae97b8a5efe227e0b0dee9fd29e907c896259c5b6",
+      "sha256_md": "7b9724114a50e55788132fb2cf412c6effd916f3f1b074a01ddc4619a5e46b10",
       "estado": "anexo_em_arquivo_sem_transcricao",
       "motivo": "Arquivo anexo do ato (PDF com página escaneada, imagem ou camada textual insuficiente, ou arquivo que não é PDF) sem transcrição fiel: o arquivo traz o texto do ato e identifica o anexo, sem o conteúdo dele.",
       "evidencia": {
@@ -118353,7 +118353,7 @@
     },
     {
       "path": "estaduais/PR/decretos/2007/dec-777-2007-id47129.md",
-      "sha256_md": "ba92c3e9a9aefe1fd98beddd87f65757d3ec6c8a38ec37f19405f1dd50839a24",
+      "sha256_md": "fca2693630af0ae91244934178da8b116fad26a88a5e087800ef005ee50784d3",
       "estado": "anexo_em_arquivo_sem_transcricao",
       "motivo": "Arquivo anexo do ato (PDF com página escaneada, imagem ou camada textual insuficiente, ou arquivo que não é PDF) sem transcrição fiel: o arquivo traz o texto do ato e identifica o anexo, sem o conteúdo dele.",
       "evidencia": {
@@ -118929,7 +118929,7 @@
     },
     {
       "path": "estaduais/PR/decretos/2007/dec-880-2007-id48151.md",
-      "sha256_md": "e6fb092ac1332c6880b80662147a2e09f376a378773895309a2b43405d62066c",
+      "sha256_md": "f4876a4e7b8015241dadc867e0e21585ff702aa9a3d09d2fd91a4589a1c19d24",
       "estado": "anexo_em_arquivo_sem_transcricao",
       "motivo": "Arquivo anexo do ato (PDF com página escaneada, imagem ou camada textual insuficiente, ou arquivo que não é PDF) sem transcrição fiel: o arquivo traz o texto do ato e identifica o anexo, sem o conteúdo dele.",
       "evidencia": {
@@ -119361,7 +119361,7 @@
     },
     {
       "path": "estaduais/PR/decretos/2006/dec-6025-2006-id40245.md",
-      "sha256_md": "0c2f6ddefc542a74cfd8e32b495f44244c3ce5fdf43fdc89dbb995f97913031a",
+      "sha256_md": "ecd2c03f8f1060693d49b853e980c211a7627827da66b0d50a0f390c4745e4b7",
       "estado": "anexo_em_arquivo_sem_transcricao",
       "motivo": "Arquivo anexo do ato (PDF com página escaneada, imagem ou camada textual insuficiente, ou arquivo que não é PDF) sem transcrição fiel: o arquivo traz o texto do ato e identifica o anexo, sem o conteúdo dele.",
       "evidencia": {
@@ -119601,7 +119601,7 @@
     },
     {
       "path": "estaduais/PR/decretos/2006/dec-6107-2006-id40549.md",
-      "sha256_md": "c14233af8e7c6f7703eb212fb25e0fc9d75975e0752311e59204ddb89cfa7392",
+      "sha256_md": "8953481e54cad5d71544049ef8b6620e2f03c4151bb3c4d4e032aac1060f53a7",
       "estado": "anexo_em_arquivo_sem_transcricao",
       "motivo": "Arquivo anexo do ato (PDF com página escaneada, imagem ou camada textual insuficiente, ou arquivo que não é PDF) sem transcrição fiel: o arquivo traz o texto do ato e identifica o anexo, sem o conteúdo dele.",
       "evidencia": {
@@ -125913,7 +125913,7 @@
     },
     {
       "path": "estaduais/PR/decretos/2006/dec-7142-2006-id47206.md",
-      "sha256_md": "783ab829541626244378c2ec534b14c9b72bde39aa913f4ad49d6a9edaaeb3b1",
+      "sha256_md": "58115555f5edb79bd6d316f73eed372e0f6aa4198968116f96cffc7af73f2184",
       "estado": "anexo_em_arquivo_sem_transcricao",
       "motivo": "Arquivo anexo do ato (PDF com página escaneada, imagem ou camada textual insuficiente, ou arquivo que não é PDF) sem transcrição fiel: o arquivo traz o texto do ato e identifica o anexo, sem o conteúdo dele.",
       "evidencia": {
@@ -131985,7 +131985,7 @@
     },
     {
       "path": "estaduais/PR/decretos/2005/dec-4267-2005-id41236.md",
-      "sha256_md": "66d553f70e12f5a3b8be31eeeacb8264ab26b7f91b62727974a67298667e95b3",
+      "sha256_md": "ed35a4c6aa552929ce270716b8fbaf408a0d729b3811b2fbf6a8a7a973738599",
       "estado": "anexo_em_arquivo_sem_transcricao",
       "motivo": "Arquivo anexo do ato (PDF com página escaneada, imagem ou camada textual insuficiente, ou arquivo que não é PDF) sem transcrição fiel: o arquivo traz o texto do ato e identifica o anexo, sem o conteúdo dele.",
       "evidencia": {
@@ -132591,7 +132591,7 @@
     },
     {
       "path": "estaduais/PR/decretos/2005/dec-4489-2005-id48037.md",
-      "sha256_md": "db201e9af33394abea9ac5e8ebf0aab3cf48bab37d943dca33fe44e3fc4cc441",
+      "sha256_md": "107f8ab0fe304ed47664cc10d309121ec318fd513943327784cdca775c2d498f",
       "estado": "anexo_em_arquivo_sem_transcricao",
       "motivo": "Arquivo anexo do ato (PDF com página escaneada, imagem ou camada textual insuficiente, ou arquivo que não é PDF) sem transcrição fiel: o arquivo traz o texto do ato e identifica o anexo, sem o conteúdo dele.",
       "evidencia": {
@@ -134703,7 +134703,7 @@
     },
     {
       "path": "estaduais/PR/decretos/2005/dec-4980-2005-id45579.md",
-      "sha256_md": "36ef2bef343d5cc3f6c440787c6de99c253237435cd2a2c987154a9e5c502541",
+      "sha256_md": "0fafd0748a75d3073396339e611371f33720070064cb2749bee520ad5ee8ff3a",
       "estado": "anexo_em_arquivo_sem_transcricao",
       "motivo": "Arquivo anexo do ato (PDF com página escaneada, imagem ou camada textual insuficiente, ou arquivo que não é PDF) sem transcrição fiel: o arquivo traz o texto do ato e identifica o anexo, sem o conteúdo dele.",
       "evidencia": {
@@ -134871,7 +134871,7 @@
     },
     {
       "path": "estaduais/PR/decretos/2005/dec-5044-2005-id45460.md",
-      "sha256_md": "f0b11e663a7caef22dcf0dfabdebfe3d7e5871145ba99b24d668fe7ee2bd69c1",
+      "sha256_md": "6e9d383b9b172d4cbbcf5ffb43e3da910727643212dd8b00ed4f55bf6f80c47d",
       "estado": "anexo_em_arquivo_sem_transcricao",
       "motivo": "Arquivo anexo do ato (PDF com página escaneada, imagem ou camada textual insuficiente, ou arquivo que não é PDF) sem transcrição fiel: o arquivo traz o texto do ato e identifica o anexo, sem o conteúdo dele.",
       "evidencia": {
@@ -135327,7 +135327,7 @@
     },
     {
       "path": "estaduais/PR/decretos/2005/dec-5111-2005-id45141.md",
-      "sha256_md": "6c2ea3cb15f5799d5243fcf5b8b246dc13bd2d4f44a1aad005293535e1a7ad5d",
+      "sha256_md": "c3370441e84c148a85827249774b6a259d43624166c5931e2ca4b48bcd3046c7",
       "estado": "anexo_em_arquivo_sem_transcricao",
       "motivo": "Arquivo anexo do ato (PDF com página escaneada, imagem ou camada textual insuficiente, ou arquivo que não é PDF) sem transcrição fiel: o arquivo traz o texto do ato e identifica o anexo, sem o conteúdo dele.",
       "evidencia": {
@@ -136287,7 +136287,7 @@
     },
     {
       "path": "estaduais/PR/decretos/2005/dec-5244-2005-id43827.md",
-      "sha256_md": "ec91dc782590834bd3988edf07c600bc15f12f0929888e83dae4594f8e544ff8",
+      "sha256_md": "121d97d89518789277f22b09e49ac330c9c52caeeb6307e7f91ca67740875901",
       "estado": "anexo_em_arquivo_sem_transcricao",
       "motivo": "Arquivo anexo do ato (PDF com página escaneada, imagem ou camada textual insuficiente, ou arquivo que não é PDF) sem transcrição fiel: o arquivo traz o texto do ato e identifica o anexo, sem o conteúdo dele.",
       "evidencia": {
@@ -136311,7 +136311,7 @@
     },
     {
       "path": "estaduais/PR/decretos/2005/dec-5246-2005-id43651.md",
-      "sha256_md": "dcb8c5fa565a1b91a6fe3c7d0c7b287345f3e8be71970696a83229f46c9d2d2d",
+      "sha256_md": "572458f25bff8a1a35cbe17ff2302c1929116ccd5e94269756f40860612c4dbf",
       "estado": "anexo_em_arquivo_sem_transcricao",
       "motivo": "Arquivo anexo do ato (PDF com página escaneada, imagem ou camada textual insuficiente, ou arquivo que não é PDF) sem transcrição fiel: o arquivo traz o texto do ato e identifica o anexo, sem o conteúdo dele.",
       "evidencia": {
@@ -142575,7 +142575,7 @@
     },
     {
       "path": "estaduais/PR/decretos/2005/dec-5887-2005-id40299.md",
-      "sha256_md": "830f744f5a1cf95800bb436ef12668a01d730be101dc3f85364b1ac990cedfe8",
+      "sha256_md": "787393cc204231a2f7c028adf462b6dd56530ecf052dffe678cdee6e98d86d01",
       "estado": "anexo_em_arquivo_sem_transcricao",
       "motivo": "Arquivo anexo do ato (PDF com página escaneada, imagem ou camada textual insuficiente, ou arquivo que não é PDF) sem transcrição fiel: o arquivo traz o texto do ato e identifica o anexo, sem o conteúdo dele.",
       "evidencia": {
@@ -143895,7 +143895,7 @@
     },
     {
       "path": "estaduais/PR/decretos/2004/dec-2485-2004-id28879.md",
-      "sha256_md": "e87d86f9dfffc51eb61cc3833b1a2712454f724e09b57241af3f90ede46ac706",
+      "sha256_md": "cc9fde701f146bb0c3bbc71b9d6841b60543a15459da3eafc0027cb6231ee177",
       "estado": "anexo_em_arquivo_sem_transcricao",
       "motivo": "Arquivo anexo do ato (PDF com página escaneada, imagem ou camada textual insuficiente, ou arquivo que não é PDF) sem transcrição fiel: o arquivo traz o texto do ato e identifica o anexo, sem o conteúdo dele.",
       "evidencia": {
@@ -147897,7 +147897,7 @@
     },
     {
       "path": "estaduais/PR/decretos/2004/dec-3346-2004-id38476.md",
-      "sha256_md": "2e923c3b5ed7c4e339bd5710f03183248d6769406c72865c6bb25cbef7cd05fe",
+      "sha256_md": "321b073350bdb6fd2441fca81cbcb2429b4e1eff1c49d7c8de0dc479e6bc5ce2",
       "estado": "anexo_em_arquivo_sem_transcricao",
       "motivo": "Arquivo anexo do ato (PDF com página escaneada, imagem ou camada textual insuficiente, ou arquivo que não é PDF) sem transcrição fiel: o arquivo traz o texto do ato e identifica o anexo, sem o conteúdo dele.",
       "evidencia": {
@@ -148665,7 +148665,7 @@
     },
     {
       "path": "estaduais/PR/decretos/2004/dec-3498-2004-id40684.md",
-      "sha256_md": "6ce55fb95254f8c4f7605d99fe90504fee0d8187e89c80865186528d9a0142c4",
+      "sha256_md": "326c67a30b00d80fcd525635ccb53dfd2a10a2f6787a78cde1880787be8927ec",
       "estado": "anexo_em_arquivo_sem_transcricao",
       "motivo": "Arquivo anexo do ato (PDF com página escaneada, imagem ou camada textual insuficiente, ou arquivo que não é PDF) sem transcrição fiel: o arquivo traz o texto do ato e identifica o anexo, sem o conteúdo dele.",
       "evidencia": {
@@ -149073,7 +149073,7 @@
     },
     {
       "path": "estaduais/PR/decretos/2004/dec-3547-2004-id40846.md",
-      "sha256_md": "22c4e2740b554d2bad4840654e0b8399694cb6c96ddef9c627e45559e8861f37",
+      "sha256_md": "05c77bf3dbf59188c1e74eb5b3936912eea2b8f10345d6d95e6c1bc8512d2872",
       "estado": "anexo_em_arquivo_sem_transcricao",
       "motivo": "Arquivo anexo do ato (PDF com página escaneada, imagem ou camada textual insuficiente, ou arquivo que não é PDF) sem transcrição fiel: o arquivo traz o texto do ato e identifica o anexo, sem o conteúdo dele.",
       "evidencia": {
@@ -152313,7 +152313,7 @@
     },
     {
       "path": "estaduais/PR/decretos/2004/dec-3875-2004-id55723.md",
-      "sha256_md": "cdd1c31b1d9cb16d99a15dc5434cd25a0e92113bf43bc26f461ab2b79697d426",
+      "sha256_md": "ae0227683f32591782eb15161740acb9f7f128380f6d401bf85d381b6f691455",
       "estado": "anexo_em_arquivo_sem_transcricao",
       "motivo": "Arquivo anexo do ato (PDF com página escaneada, imagem ou camada textual insuficiente, ou arquivo que não é PDF) sem transcrição fiel: o arquivo traz o texto do ato e identifica o anexo, sem o conteúdo dele.",
       "evidencia": {
@@ -153609,7 +153609,7 @@
     },
     {
       "path": "estaduais/PR/decretos/2004/dec-4041-2004-id44463.md",
-      "sha256_md": "01f7710c1c676f3d0dd5bc8b9dac015fa7e5383a85dfda176db699ce16d6a165",
+      "sha256_md": "fdc9707d6d85c013a34c42a0381fa9b9f140ab41a3147f048692475062a4ad57",
       "estado": "anexo_em_arquivo_sem_transcricao",
       "motivo": "Arquivo anexo do ato (PDF com página escaneada, imagem ou camada textual insuficiente, ou arquivo que não é PDF) sem transcrição fiel: o arquivo traz o texto do ato e identifica o anexo, sem o conteúdo dele.",
       "evidencia": {
@@ -154209,7 +154209,7 @@
     },
     {
       "path": "estaduais/PR/decretos/2003/dec-1384-2003-id33797.md",
-      "sha256_md": "27ee097637fde8d90559ecff64bca040c785a64e2ddfaadb35749f037c0bd5e1",
+      "sha256_md": "4e1ce6d51d8a97a06f5a716058dbdca9a85e967f155fcc222c637b1ec176e146",
       "estado": "anexo_em_arquivo_sem_transcricao",
       "motivo": "Arquivo anexo do ato (PDF com página escaneada, imagem ou camada textual insuficiente, ou arquivo que não é PDF) sem transcrição fiel: o arquivo traz o texto do ato e identifica o anexo, sem o conteúdo dele.",
       "evidencia": {
@@ -154233,7 +154233,7 @@
     },
     {
       "path": "estaduais/PR/decretos/2003/dec-1426-2003-id33918.md",
-      "sha256_md": "715beb0f7d79941acba93aa756ab8671026b81c3ddfd2a288e01c5f9e70021de",
+      "sha256_md": "e127c623e7ae45a539cac0fb4d9d3205b44d0e0f3ac2c1f7b92a6f2239543de0",
       "estado": "anexo_em_arquivo_sem_transcricao",
       "motivo": "Arquivo anexo do ato (PDF com página escaneada, imagem ou camada textual insuficiente, ou arquivo que não é PDF) sem transcrição fiel: o arquivo traz o texto do ato e identifica o anexo, sem o conteúdo dele.",
       "evidencia": {
@@ -154675,7 +154675,7 @@
     },
     {
       "path": "estaduais/PR/decretos/2003/dec-2085-2003-id37690.md",
-      "sha256_md": "2d7dc9bf508dbadf7c291b9734da7fa34920ca93780af22613001a94ad3e87a3",
+      "sha256_md": "db3b05a421f42806191d4048209ed811a72f2cdef8617a752b91427e90555b83",
       "estado": "anexo_em_arquivo_sem_transcricao",
       "motivo": "Arquivo anexo do ato (PDF com página escaneada, imagem ou camada textual insuficiente, ou arquivo que não é PDF) sem transcrição fiel: o arquivo traz o texto do ato e identifica o anexo, sem o conteúdo dele.",
       "evidencia": {
@@ -154847,7 +154847,7 @@
     },
     {
       "path": "estaduais/PR/decretos/2003/dec-2365-2003-id38927.md",
-      "sha256_md": "cad86af8ce34a21d4dfb5e9d2cdb93a6d577743409a2e81120ed8a2153683663",
+      "sha256_md": "b6ca4b1a4dfb04e97bb42154e816cd0de71350b0dec4c607642544c4294f553e",
       "estado": "anexo_em_arquivo_sem_transcricao",
       "motivo": "Arquivo anexo do ato (PDF com página escaneada, imagem ou camada textual insuficiente, ou arquivo que não é PDF) sem transcrição fiel: o arquivo traz o texto do ato e identifica o anexo, sem o conteúdo dele.",
       "evidencia": {
@@ -155967,7 +155967,7 @@
     },
     {
       "path": "estaduais/PR/decretos/2003/dec-578-2003-id29694.md",
-      "sha256_md": "26a9bede9053295e46d41d9cc43af5e30f8913af8748ce5199b1aa19969724f6",
+      "sha256_md": "954d597f847332f510d48733582035033bc3e7d2cfcacf216e40fade2baad71a",
       "estado": "anexo_em_arquivo_sem_transcricao",
       "motivo": "Arquivo anexo do ato (PDF com página escaneada, imagem ou camada textual insuficiente, ou arquivo que não é PDF) sem transcrição fiel: o arquivo traz o texto do ato e identifica o anexo, sem o conteúdo dele.",
       "evidencia": {
@@ -155992,7 +155992,7 @@
     },
     {
       "path": "estaduais/PR/decretos/2003/dec-579-2003-id29696.md",
-      "sha256_md": "5466844b4a7a51c2a39d43d8486fc72c0a26d1be878294fed674f4c1d70d1e4c",
+      "sha256_md": "74fc2556cf39787cec21fdffda7977f807bd69935c00a8d1eff6414e820b4c97",
       "estado": "anexo_em_arquivo_sem_transcricao",
       "motivo": "Arquivo anexo do ato (PDF com página escaneada, imagem ou camada textual insuficiente, ou arquivo que não é PDF) sem transcrição fiel: o arquivo traz o texto do ato e identifica o anexo, sem o conteúdo dele.",
       "evidencia": {
@@ -156017,7 +156017,7 @@
     },
     {
       "path": "estaduais/PR/decretos/2003/dec-582-2003-id29711.md",
-      "sha256_md": "e87985030ac300669d7a93342f14fc866e6cc1668a90fb95adf15af5c8e03ffa",
+      "sha256_md": "4e7566526a9b72cb3561b7469034e577a3143bbb243de80fd007f7318f52060d",
       "estado": "anexo_em_arquivo_sem_transcricao",
       "motivo": "Arquivo anexo do ato (PDF com página escaneada, imagem ou camada textual insuficiente, ou arquivo que não é PDF) sem transcrição fiel: o arquivo traz o texto do ato e identifica o anexo, sem o conteúdo dele.",
       "evidencia": {
@@ -156958,7 +156958,7 @@
     },
     {
       "path": "estaduais/PR/decretos/2002/dec-5356-2002-id27399.md",
-      "sha256_md": "99607427339d90c13f6032cee9107b9f4ec9cdaef6e4508ef6f1155b5bedb98c",
+      "sha256_md": "7991dfdbca6f09ebf66f1bac6fb262cacabaef3211badbe64eb2526cb911213a",
       "estado": "anexo_em_arquivo_sem_transcricao",
       "motivo": "Arquivo anexo do ato (PDF com página escaneada, imagem ou camada textual insuficiente, ou arquivo que não é PDF) sem transcrição fiel: o arquivo traz o texto do ato e identifica o anexo, sem o conteúdo dele.",
       "evidencia": {
@@ -157198,7 +157198,7 @@
     },
     {
       "path": "estaduais/PR/decretos/2002/dec-5975-2002-id34772.md",
-      "sha256_md": "6081b4526b685f1ece829d7c8e24a23df19e05da3bdb178538c35654614b9dd1",
+      "sha256_md": "cc56576306599c27caa3bae6c52f6afb340ac41775a4417e023e3d529e9e4d1c",
       "estado": "anexo_em_arquivo_sem_transcricao",
       "motivo": "Arquivo anexo do ato (PDF com página escaneada, imagem ou camada textual insuficiente, ou arquivo que não é PDF) sem transcrição fiel: o arquivo traz o texto do ato e identifica o anexo, sem o conteúdo dele.",
       "evidencia": {
@@ -159604,7 +159604,7 @@
     },
     {
       "path": "estaduais/PR/decretos/2002/dec-6416-2002-id37946.md",
-      "sha256_md": "d46d278c609256324e859cde1c6aed544d11f9f2c83c6973c59175d18bb2dc22",
+      "sha256_md": "07f8a8628567cab167162c111e90e73664afc8cf616d756f720371127332d2d6",
       "estado": "anexo_em_arquivo_sem_transcricao",
       "motivo": "Arquivo anexo do ato (PDF com página escaneada, imagem ou camada textual insuficiente, ou arquivo que não é PDF) sem transcrição fiel: o arquivo traz o texto do ato e identifica o anexo, sem o conteúdo dele.",
       "evidencia": {
@@ -159628,7 +159628,7 @@
     },
     {
       "path": "estaduais/PR/decretos/2002/dec-6420-2002-id37960.md",
-      "sha256_md": "c3e95c85b4374e6d4f87454de5bc2f7acd616f62b57f80db7cd3cd5ff7ab1c68",
+      "sha256_md": "96dbef1dc661718a14b28bf78b99c76e465606f7c7c0e6c302d9457dcdf4b57a",
       "estado": "anexo_em_arquivo_sem_transcricao",
       "motivo": "Arquivo anexo do ato (PDF com página escaneada, imagem ou camada textual insuficiente, ou arquivo que não é PDF) sem transcrição fiel: o arquivo traz o texto do ato e identifica o anexo, sem o conteúdo dele.",
       "evidencia": {
@@ -160276,7 +160276,7 @@
     },
     {
       "path": "estaduais/PR/decretos/2002/dec-6485-2002-id38522.md",
-      "sha256_md": "7e8ffd9cb10e118d36c0325464a96479b27b8b5666445a3e01fffa307dbb259b",
+      "sha256_md": "eacfce259b3e7bed420c67e71ae352d11bdd447da64fe691dfab581d98c3bf2c",
       "estado": "anexo_em_arquivo_sem_transcricao",
       "motivo": "Arquivo anexo do ato (PDF com página escaneada, imagem ou camada textual insuficiente, ou arquivo que não é PDF) sem transcrição fiel: o arquivo traz o texto do ato e identifica o anexo, sem o conteúdo dele.",
       "evidencia": {
@@ -160396,7 +160396,7 @@
     },
     {
       "path": "estaduais/PR/decretos/2002/dec-6507-2002-id38736.md",
-      "sha256_md": "3baf032091990532935d38fc07ae8c51ecb560e2828858fc1db357a08ba6f8ed",
+      "sha256_md": "5219c87eb3fd1b88884f6d31d8c12facafb043238c6d72e0a4b4a26b32da1285",
       "estado": "anexo_em_arquivo_sem_transcricao",
       "motivo": "Arquivo anexo do ato (PDF com página escaneada, imagem ou camada textual insuficiente, ou arquivo que não é PDF) sem transcrição fiel: o arquivo traz o texto do ato e identifica o anexo, sem o conteúdo dele.",
       "evidencia": {
@@ -162724,7 +162724,7 @@
     },
     {
       "path": "estaduais/PR/decretos/2001/dec-3488-2001-id40358.md",
-      "sha256_md": "45f6ce5af497e4fca9df7e8bf62981738fb18576ab2aeb7f8fddee8a39bc649c",
+      "sha256_md": "ff135bb564b8486ae5e5fde04158cd610a5196bc7feb6156cce852c093178a93",
       "estado": "anexo_em_arquivo_sem_transcricao",
       "motivo": "Arquivo anexo do ato (PDF com página escaneada, imagem ou camada textual insuficiente, ou arquivo que não é PDF) sem transcrição fiel: o arquivo traz o texto do ato e identifica o anexo, sem o conteúdo dele.",
       "evidencia": {
@@ -162772,7 +162772,7 @@
     },
     {
       "path": "estaduais/PR/decretos/2001/dec-4514-2001-id31932.md",
-      "sha256_md": "4784450d0f2974c6ef61265b1cfee914bcb821cb9e8a66d0708639a694636a55",
+      "sha256_md": "c33879bce7e04142e18678298158b317989160f1b61ca76d2c0134e79da50153",
       "estado": "anexo_em_arquivo_sem_transcricao",
       "motivo": "Arquivo anexo do ato (PDF com página escaneada, imagem ou camada textual insuficiente, ou arquivo que não é PDF) sem transcrição fiel: o arquivo traz o texto do ato e identifica o anexo, sem o conteúdo dele.",
       "evidencia": {
@@ -162796,7 +162796,7 @@
     },
     {
       "path": "estaduais/PR/decretos/2001/dec-4653-2001-id30375.md",
-      "sha256_md": "481cabfd273bfa2d0d0c9f9c5d78bc2169462810afcb0717a7d83fff7da2a8ba",
+      "sha256_md": "91579b20021988c13b03a5754978f5450de52b6e80e28e27c945a7e000119f55",
       "estado": "anexo_em_arquivo_sem_transcricao",
       "motivo": "Arquivo anexo do ato (PDF com página escaneada, imagem ou camada textual insuficiente, ou arquivo que não é PDF) sem transcrição fiel: o arquivo traz o texto do ato e identifica o anexo, sem o conteúdo dele.",
       "evidencia": {
@@ -162943,7 +162943,7 @@
     },
     {
       "path": "estaduais/PR/decretos/2001/dec-5123-2001-id26478.md",
-      "sha256_md": "92c48358bec0a7788cf2cbaef67357f731dd840a11bd3bfa608ceaca429b8747",
+      "sha256_md": "ad04146a8597e4004cfe299b18415d7e8a711c482664abbf4829f4b3e51c3de7",
       "estado": "anexo_em_arquivo_sem_transcricao",
       "motivo": "Arquivo anexo do ato (PDF com página escaneada, imagem ou camada textual insuficiente, ou arquivo que não é PDF) sem transcrição fiel: o arquivo traz o texto do ato e identifica o anexo, sem o conteúdo dele.",
       "evidencia": {
@@ -164708,7 +164708,7 @@
     },
     {
       "path": "estaduais/PR/decretos/1999/dec-1343-1999-id24522.md",
-      "sha256_md": "bdffdb71c2ded5c2245f5c8b2f176a27c84baebda1ee05ca1c6d1ad0ac7d6d0a",
+      "sha256_md": "0c6e4c62e849a40c2b7a13519b4b1253ac847ecb0e2ae44caf772195f915f385",
       "estado": "anexo_em_arquivo_sem_transcricao",
       "motivo": "Arquivo anexo do ato (PDF com página escaneada, imagem ou camada textual insuficiente, ou arquivo que não é PDF) sem transcrição fiel: o arquivo traz o texto do ato e identifica o anexo, sem o conteúdo dele.",
       "evidencia": {
@@ -165452,7 +165452,7 @@
     },
     {
       "path": "estaduais/PR/decretos/1999/dec-1513-1999-id22801.md",
-      "sha256_md": "ddb53fd9627ecb465a09ba6dd451f2fbb78a1dbee298bf89bac4742be0e8b6dd",
+      "sha256_md": "a8bda518521ce3ff6998f7638d5d43f5d173af47849b7e92dd9e0c16b783e4f7",
       "estado": "anexo_em_arquivo_sem_transcricao",
       "motivo": "Arquivo anexo do ato (PDF com página escaneada, imagem ou camada textual insuficiente, ou arquivo que não é PDF) sem transcrição fiel: o arquivo traz o texto do ato e identifica o anexo, sem o conteúdo dele.",
       "evidencia": {
@@ -166844,7 +166844,7 @@
     },
     {
       "path": "estaduais/PR/decretos/1999/dec-1675-1999-id21110.md",
-      "sha256_md": "cb485803f22f6d9ca32c3e17b94153da90183e8ed60f6eced384e15be2508033",
+      "sha256_md": "65047b8ac1f4df00f18d07cec527caa33f8b6f10d5304a23ca1a6fd65b005b06",
       "estado": "anexo_em_arquivo_sem_transcricao",
       "motivo": "Arquivo anexo do ato (PDF com página escaneada, imagem ou camada textual insuficiente, ou arquivo que não é PDF) sem transcrição fiel: o arquivo traz o texto do ato e identifica o anexo, sem o conteúdo dele.",
       "evidencia": {
@@ -168884,7 +168884,7 @@
     },
     {
       "path": "estaduais/PR/decretos/1999/dec-720-1999-id30228.md",
-      "sha256_md": "5c41725293be535f6029e8a11b0e2e0e1ae31e8dd6e9122176a8a41e95ef40fe",
+      "sha256_md": "61871ce26ded62e33663d34d2a8dda2e62f209d1ea57d09fc7e0d1ff0da7dec6",
       "estado": "anexo_em_arquivo_sem_transcricao",
       "motivo": "Arquivo anexo do ato (PDF com página escaneada, imagem ou camada textual insuficiente, ou arquivo que não é PDF) sem transcrição fiel: o arquivo traz o texto do ato e identifica o anexo, sem o conteúdo dele.",
       "evidencia": {
@@ -170156,7 +170156,7 @@
     },
     {
       "path": "estaduais/PR/decretos/1998/dec-4002-1998-id50861.md",
-      "sha256_md": "b663d36f40f7e2998aca4804c1ab8f73d1f919d784e96f29abd5d04450c89da9",
+      "sha256_md": "69df0a9d5eda0fb9b46420414282ad41d634d4142410965cdd1339ab488fb682",
       "estado": "anexo_em_arquivo_sem_transcricao",
       "motivo": "Arquivo anexo do ato (PDF com página escaneada, imagem ou camada textual insuficiente, ou arquivo que não é PDF) sem transcrição fiel: o arquivo traz o texto do ato e identifica o anexo, sem o conteúdo dele.",
       "evidencia": {
@@ -175364,7 +175364,7 @@
     },
     {
       "path": "estaduais/PR/decretos/1998/dec-4620-1998-id39139.md",
-      "sha256_md": "a927144d1d17f18d47c17a717910f083008c33c837a705e88d2d5a1dc446697e",
+      "sha256_md": "6b981759f7e3b2e6fd09a7c0d2d836ee4e23b0ec457be47fe6320bd1f4bb74b4",
       "estado": "anexo_em_arquivo_sem_transcricao",
       "motivo": "Arquivo anexo do ato (PDF com página escaneada, imagem ou camada textual insuficiente, ou arquivo que não é PDF) sem transcrição fiel: o arquivo traz o texto do ato e identifica o anexo, sem o conteúdo dele.",
       "evidencia": {
@@ -175580,7 +175580,7 @@
     },
     {
       "path": "estaduais/PR/decretos/1998/dec-4684-1998-id52516.md",
-      "sha256_md": "3ee9ec2d55586a4434807a69e513028810991e7d7b2a04f06f988e371cb47e62",
+      "sha256_md": "f7d9f27acbb16dc7c50c9b45490d09d0c65ce57f3274415ae8352c1ab39a0d45",
       "estado": "anexo_em_arquivo_sem_transcricao",
       "motivo": "Arquivo anexo do ato (PDF com página escaneada, imagem ou camada textual insuficiente, ou arquivo que não é PDF) sem transcrição fiel: o arquivo traz o texto do ato e identifica o anexo, sem o conteúdo dele.",
       "evidencia": {
@@ -176492,7 +176492,7 @@
     },
     {
       "path": "estaduais/PR/decretos/1998/dec-4766-1998-id33197.md",
-      "sha256_md": "1190da086f21839d6939c753e6f3f8ddc38ee209b962c79063e4a7538efec8f1",
+      "sha256_md": "1ae1d2d9039472059499a114c974b6409356c23d564c87ff855247b6946cd89c",
       "estado": "anexo_em_arquivo_sem_transcricao",
       "motivo": "Arquivo anexo do ato (PDF com página escaneada, imagem ou camada textual insuficiente, ou arquivo que não é PDF) sem transcrição fiel: o arquivo traz o texto do ato e identifica o anexo, sem o conteúdo dele.",
       "evidencia": {
@@ -176516,7 +176516,7 @@
     },
     {
       "path": "estaduais/PR/decretos/1998/dec-4767-1998-id33196.md",
-      "sha256_md": "ea54c803c4ad49edd86e6de360ca4d17af176068b5ec0409825d8c0fb923effb",
+      "sha256_md": "0ef91510e22da8ff8ebc108795247eaecba069b1f9047c2250b468becd2d7513",
       "estado": "anexo_em_arquivo_sem_transcricao",
       "motivo": "Arquivo anexo do ato (PDF com página escaneada, imagem ou camada textual insuficiente, ou arquivo que não é PDF) sem transcrição fiel: o arquivo traz o texto do ato e identifica o anexo, sem o conteúdo dele.",
       "evidencia": {
@@ -177476,7 +177476,7 @@
     },
     {
       "path": "estaduais/PR/decretos/1998/dec-4960-1998-id29709.md",
-      "sha256_md": "b9b8dff34e97f55a7d317cb0411df69b0f4c847c383709eccc1061582ee0c176",
+      "sha256_md": "289be357c15e2bd04dab6956bf84b53cfe6a27c9aee055e8dc003b7fb81fd1c0",
       "estado": "anexo_em_arquivo_sem_transcricao",
       "motivo": "Arquivo anexo do ato (PDF com página escaneada, imagem ou camada textual insuficiente, ou arquivo que não é PDF) sem transcrição fiel: o arquivo traz o texto do ato e identifica o anexo, sem o conteúdo dele.",
       "evidencia": {
@@ -178892,7 +178892,7 @@
     },
     {
       "path": "estaduais/PR/decretos/1997/dec-2837-1997-id20586.md",
-      "sha256_md": "43ffb8b73f140823f2fbc75ef12c8198ee64938640e633f4d290aac44a214c97",
+      "sha256_md": "3e667be8759b9afabefb8e2568f4549391fa2f77b9fbd5ecf636b474f9101dbd",
       "estado": "anexo_em_arquivo_sem_transcricao",
       "motivo": "Arquivo anexo do ato (PDF com página escaneada, imagem ou camada textual insuficiente, ou arquivo que não é PDF) sem transcrição fiel: o arquivo traz o texto do ato e identifica o anexo, sem o conteúdo dele.",
       "evidencia": {
@@ -178916,7 +178916,7 @@
     },
     {
       "path": "estaduais/PR/decretos/1997/dec-2838-1997-id20587.md",
-      "sha256_md": "63df90b6aaa15acacd77d762bdabef0c1ed7f096d0639561464ae88758ceadcb",
+      "sha256_md": "ee7c5e9cdcb549cfb130f5fdf84ea641deac25b5d09ef18ed1c4fb8e2d48044a",
       "estado": "anexo_em_arquivo_sem_transcricao",
       "motivo": "Arquivo anexo do ato (PDF com página escaneada, imagem ou camada textual insuficiente, ou arquivo que não é PDF) sem transcrição fiel: o arquivo traz o texto do ato e identifica o anexo, sem o conteúdo dele.",
       "evidencia": {
@@ -181004,7 +181004,7 @@
     },
     {
       "path": "estaduais/PR/decretos/1997/dec-3481-1997-id54078.md",
-      "sha256_md": "a6d938b7016a70781c90b980b11b63706d9f95836a7113f2a06fbd8313171e97",
+      "sha256_md": "19a5c8320b83d523141388299e141e07c5a14397f39661d67a703f7029dce26a",
       "estado": "anexo_em_arquivo_sem_transcricao",
       "motivo": "Arquivo anexo do ato (PDF com página escaneada, imagem ou camada textual insuficiente, ou arquivo que não é PDF) sem transcrição fiel: o arquivo traz o texto do ato e identifica o anexo, sem o conteúdo dele.",
       "evidencia": {
@@ -189068,7 +189068,7 @@
     },
     {
       "path": "estaduais/PR/decretos/1996/dec-1814-1996-id25126.md",
-      "sha256_md": "d94b1be0073a5cf6cc72c254f6d929c830c7d2b28b5327d641d20d71de62830f",
+      "sha256_md": "5735652435f8d09fb86d76def38b8b4e1a40f6fe7c1d3c55e6bb79226bd99eac",
       "estado": "anexo_em_arquivo_sem_transcricao",
       "motivo": "Arquivo anexo do ato (PDF com página escaneada, imagem ou camada textual insuficiente, ou arquivo que não é PDF) sem transcrição fiel: o arquivo traz o texto do ato e identifica o anexo, sem o conteúdo dele.",
       "evidencia": {
@@ -189188,7 +189188,7 @@
     },
     {
       "path": "estaduais/PR/decretos/1996/dec-1830-1996-id25091.md",
-      "sha256_md": "af08840be7e949433b254f5de0788c4d3e262a9859c7b49832454edd0d077102",
+      "sha256_md": "799385e7a09500789a42b5ff589156bb47201a1c8ec0ab150edd30b04a4559c5",
       "estado": "anexo_em_arquivo_sem_transcricao",
       "motivo": "Arquivo anexo do ato (PDF com página escaneada, imagem ou camada textual insuficiente, ou arquivo que não é PDF) sem transcrição fiel: o arquivo traz o texto do ato e identifica o anexo, sem o conteúdo dele.",
       "evidencia": {
@@ -189644,7 +189644,7 @@
     },
     {
       "path": "estaduais/PR/decretos/1996/dec-1920-1996-id24087.md",
-      "sha256_md": "5395e5d8c787786ceaa29aa56b00d3658071e37300cd261631daf67bec61e32b",
+      "sha256_md": "5367651250070b8bff5318dda32843306d17d422b3338a20bbecbf2208f94a45",
       "estado": "anexo_em_arquivo_sem_transcricao",
       "motivo": "Arquivo anexo do ato (PDF com página escaneada, imagem ou camada textual insuficiente, ou arquivo que não é PDF) sem transcrição fiel: o arquivo traz o texto do ato e identifica o anexo, sem o conteúdo dele.",
       "evidencia": {
@@ -199172,7 +199172,7 @@
     },
     {
       "path": "estaduais/PR/decretos/1995/dec-1275-1995-id35915.md",
-      "sha256_md": "809bfccf1929ef6fdec51199e542f9cab535a683996ca9d480ada0ae618c1391",
+      "sha256_md": "02d277c6446fa99edc8a476a87c734df7902b5ca0995333bf2c618d2a21365da",
       "estado": "anexo_em_arquivo_sem_transcricao",
       "motivo": "Arquivo anexo do ato (PDF com página escaneada, imagem ou camada textual insuficiente, ou arquivo que não é PDF) sem transcrição fiel: o arquivo traz o texto do ato e identifica o anexo, sem o conteúdo dele.",
       "evidencia": {
@@ -203156,7 +203156,7 @@
     },
     {
       "path": "estaduais/PR/decretos/1995/dec-237-1995-id22261.md",
-      "sha256_md": "14badf11fcd90e317e911205a19ab7c3a6817c310eff6657508c4609eaf16cb7",
+      "sha256_md": "33aad1f0a405f3d3dedefcb97af9032b2b0ee34b0b449ee7676027ce89a75252",
       "estado": "anexo_em_arquivo_sem_transcricao",
       "motivo": "Arquivo anexo do ato (PDF com página escaneada, imagem ou camada textual insuficiente, ou arquivo que não é PDF) sem transcrição fiel: o arquivo traz o texto do ato e identifica o anexo, sem o conteúdo dele.",
       "evidencia": {
@@ -204668,7 +204668,7 @@
     },
     {
       "path": "estaduais/PR/decretos/1995/dec-641-1995-id53360.md",
-      "sha256_md": "5f053b5a383141eb682e05eaadc3f76ffefc57cd3a2c9a133d03a96831c75827",
+      "sha256_md": "8730c8bcd95f4bdf3dfb481a9eca611b96d93796f2e159189914fc3cbded6194",
       "estado": "anexo_em_arquivo_sem_transcricao",
       "motivo": "Arquivo anexo do ato (PDF com página escaneada, imagem ou camada textual insuficiente, ou arquivo que não é PDF) sem transcrição fiel: o arquivo traz o texto do ato e identifica o anexo, sem o conteúdo dele.",
       "evidencia": {
@@ -204956,7 +204956,7 @@
     },
     {
       "path": "estaduais/PR/decretos/1995/dec-673-1995-id28360.md",
-      "sha256_md": "4f445ecc3a32fd558a6c9381f04f80357a8502137a19b59b25b2d0c68b2ca3a3",
+      "sha256_md": "949ea3c9eda5cd3c3e65c96e9ba5307be1b9b45ed6ecba7988f880d134943e47",
       "estado": "anexo_em_arquivo_sem_transcricao",
       "motivo": "Arquivo anexo do ato (PDF com página escaneada, imagem ou camada textual insuficiente, ou arquivo que não é PDF) sem transcrição fiel: o arquivo traz o texto do ato e identifica o anexo, sem o conteúdo dele.",
       "evidencia": {
@@ -205076,7 +205076,7 @@
     },
     {
       "path": "estaduais/PR/decretos/1995/dec-698-1995-id28856.md",
-      "sha256_md": "a6ab31cffe4cddc83060eaa3102a711d65b993178fdaafb8704317119d321613",
+      "sha256_md": "e0610d9e62f339972073cb0f87be269f47f8be23d9584286850c900d7e128694",
       "estado": "anexo_em_arquivo_sem_transcricao",
       "motivo": "Arquivo anexo do ato (PDF com página escaneada, imagem ou camada textual insuficiente, ou arquivo que não é PDF) sem transcrição fiel: o arquivo traz o texto do ato e identifica o anexo, sem o conteúdo dele.",
       "evidencia": {
@@ -205100,7 +205100,7 @@
     },
     {
       "path": "estaduais/PR/decretos/1995/dec-699-1995-id28857.md",
-      "sha256_md": "8d32f61e7e965d8e631346789c6d48d4e8ae0eedf647347aa88e754bd50cebdf",
+      "sha256_md": "2165a411725558f92f64601ccdc78db34ca8dc79b795ee74e971fa4c457278be",
       "estado": "anexo_em_arquivo_sem_transcricao",
       "motivo": "Arquivo anexo do ato (PDF com página escaneada, imagem ou camada textual insuficiente, ou arquivo que não é PDF) sem transcrição fiel: o arquivo traz o texto do ato e identifica o anexo, sem o conteúdo dele.",
       "evidencia": {
@@ -207044,7 +207044,7 @@
     },
     {
       "path": "estaduais/PR/decretos/1995/dec-958-1995-id31179.md",
-      "sha256_md": "28e0162549f40e2a1d196bc5d384f751212ec82664d984f3de6f83b7595e1a37",
+      "sha256_md": "eabf6832eea0c2d756485c1f3b32963a010a82ce330c04d5bab06abf9ded8007",
       "estado": "anexo_em_arquivo_sem_transcricao",
       "motivo": "Arquivo anexo do ato (PDF com página escaneada, imagem ou camada textual insuficiente, ou arquivo que não é PDF) sem transcrição fiel: o arquivo traz o texto do ato e identifica o anexo, sem o conteúdo dele.",
       "evidencia": {
@@ -207956,7 +207956,7 @@
     },
     {
       "path": "estaduais/PR/decretos/1994/dec-3024-1994-id19618.md",
-      "sha256_md": "548a6c170b494cd3ed85c797866caa7da8cf98cacdc79903fd5118c78d9f6101",
+      "sha256_md": "9f55534f924cb0c645619421a9b65885d1f64ec46eadc86ae24f326c13f5d48e",
       "estado": "anexo_em_arquivo_sem_transcricao",
       "motivo": "Arquivo anexo do ato (PDF com página escaneada, imagem ou camada textual insuficiente, ou arquivo que não é PDF) sem transcrição fiel: o arquivo traz o texto do ato e identifica o anexo, sem o conteúdo dele.",
       "evidencia": {
@@ -210668,7 +210668,7 @@
     },
     {
       "path": "estaduais/PR/decretos/1994/dec-4166-1994-id23915.md",
-      "sha256_md": "abb2506d10a958189056819974f3e6fb4966b5a11020f41c04427042e2689209",
+      "sha256_md": "4d502c583b2c30c3f846c76ee8b92a06e042a5d4a0953be00e78cfb88494c27c",
       "estado": "anexo_em_arquivo_sem_transcricao",
       "motivo": "Arquivo anexo do ato (PDF com página escaneada, imagem ou camada textual insuficiente, ou arquivo que não é PDF) sem transcrição fiel: o arquivo traz o texto do ato e identifica o anexo, sem o conteúdo dele.",
       "evidencia": {
@@ -211172,7 +211172,7 @@
     },
     {
       "path": "estaduais/PR/decretos/1994/dec-4220-1994-id23199.md",
-      "sha256_md": "ddadc7943458c4887d7ab747e7aa327eabfbdab4b3cfc1a8c2aa3e5af64ba7bb",
+      "sha256_md": "a865b3fb26eb6473be19c2d6fdc7c4a8dd74ebd85595d5c966d654f076ed9cdb",
       "estado": "anexo_em_arquivo_sem_transcricao",
       "motivo": "Arquivo anexo do ato (PDF com página escaneada, imagem ou camada textual insuficiente, ou arquivo que não é PDF) sem transcrição fiel: o arquivo traz o texto do ato e identifica o anexo, sem o conteúdo dele.",
       "evidencia": {
@@ -214181,7 +214181,7 @@
     },
     {
       "path": "estaduais/PR/decretos/1994/dec-4526-1994-id20276.md",
-      "sha256_md": "6bc7d516efffc7d51ab8d930cc2e3c63b36bc515e84030b4e6e41e240bb59336",
+      "sha256_md": "93bb6c029dd3f390e4d24d36581b55efd93a978d967f3db9efcf63e4cac6c225",
       "estado": "anexo_em_arquivo_sem_transcricao",
       "motivo": "Arquivo anexo do ato (PDF com página escaneada, imagem ou camada textual insuficiente, ou arquivo que não é PDF) sem transcrição fiel: o arquivo traz o texto do ato e identifica o anexo, sem o conteúdo dele.",
       "evidencia": {
@@ -219802,7 +219802,7 @@
     },
     {
       "path": "estaduais/PR/decretos/1993/dec-2788-1993-id24596.md",
-      "sha256_md": "f19bc58c6c770fc2cad186aa0926561d39d766d912eb166e212754b43e6cdf68",
+      "sha256_md": "a9c0d1828efbbb95805941c9c45b301c07162901d1792e9ba5cd1d1b300df8ba",
       "estado": "anexo_em_arquivo_sem_transcricao",
       "motivo": "Arquivo anexo do ato (PDF com página escaneada, imagem ou camada textual insuficiente, ou arquivo que não é PDF) sem transcrição fiel: o arquivo traz o texto do ato e identifica o anexo, sem o conteúdo dele.",
       "evidencia": {
@@ -223211,7 +223211,7 @@
     },
     {
       "path": "estaduais/PR/decretos/1992/dec-1341-1992-id31235.md",
-      "sha256_md": "61dabd25841078d3a9c6730aa15f7971be615ccaa7a5ced43b5df5ee75e90bda",
+      "sha256_md": "105e303b8de9b4d5ae4361163009302f4f7048129e51578480e4056c3afd57fe",
       "estado": "anexo_em_arquivo_sem_transcricao",
       "motivo": "Arquivo anexo do ato (PDF com página escaneada, imagem ou camada textual insuficiente, ou arquivo que não é PDF) sem transcrição fiel: o arquivo traz o texto do ato e identifica o anexo, sem o conteúdo dele.",
       "evidencia": {
@@ -223235,7 +223235,7 @@
     },
     {
       "path": "estaduais/PR/decretos/1992/dec-1342-1992-id31240.md",
-      "sha256_md": "9efeec4a28e668a8d3a673c831e0e2a042d7ab96bea41b213eb3123018865cad",
+      "sha256_md": "0e4c8c04b3222cbc01afa2f9e3ff33a1f9e770050dd3eacb7e9d43e4a45e24ef",
       "estado": "anexo_em_arquivo_sem_transcricao",
       "motivo": "Arquivo anexo do ato (PDF com página escaneada, imagem ou camada textual insuficiente, ou arquivo que não é PDF) sem transcrição fiel: o arquivo traz o texto do ato e identifica o anexo, sem o conteúdo dele.",
       "evidencia": {
@@ -223475,7 +223475,7 @@
     },
     {
       "path": "estaduais/PR/decretos/1992/dec-1399-1992-id31953.md",
-      "sha256_md": "479dc9ad5a871c9929351bd252794d34b84d841f5ec56e1235d87f4a3d4e7076",
+      "sha256_md": "85d8b6038860c0ce67b51105a2d10ca0b158e215dcb95de6b0133bfa1ee979c9",
       "estado": "anexo_em_arquivo_sem_transcricao",
       "motivo": "Arquivo anexo do ato (PDF com página escaneada, imagem ou camada textual insuficiente, ou arquivo que não é PDF) sem transcrição fiel: o arquivo traz o texto do ato e identifica o anexo, sem o conteúdo dele.",
       "evidencia": {
@@ -223667,7 +223667,7 @@
     },
     {
       "path": "estaduais/PR/decretos/1992/dec-1419-1992-id32269.md",
-      "sha256_md": "fdf514b1dc03f66aea9494f9982d5575be151aa56bb39e3eda737457d4bc31a0",
+      "sha256_md": "732242574e9f09dad0005d820a2b2ee070c33e23d1ab702afe08e1ad06a793f8",
       "estado": "anexo_em_arquivo_sem_transcricao",
       "motivo": "Arquivo anexo do ato (PDF com página escaneada, imagem ou camada textual insuficiente, ou arquivo que não é PDF) sem transcrição fiel: o arquivo traz o texto do ato e identifica o anexo, sem o conteúdo dele.",
       "evidencia": {
@@ -224627,7 +224627,7 @@
     },
     {
       "path": "estaduais/PR/decretos/1992/dec-1590-1992-id33912.md",
-      "sha256_md": "105355b609eac8bce44ff24d5b0500a14c3636074e98d21a7e015a4fb6e232bd",
+      "sha256_md": "5acf8ed5cbd5ea5f103ab206764524ac9c88340ab7d4e2687ef7a2c5c3e701d1",
       "estado": "anexo_em_arquivo_sem_transcricao",
       "motivo": "Arquivo anexo do ato (PDF com página escaneada, imagem ou camada textual insuficiente, ou arquivo que não é PDF) sem transcrição fiel: o arquivo traz o texto do ato e identifica o anexo, sem o conteúdo dele.",
       "evidencia": {
@@ -224867,7 +224867,7 @@
     },
     {
       "path": "estaduais/PR/decretos/1992/dec-1626-1992-id34227.md",
-      "sha256_md": "45c01106813f4f476aab28a516bbdd7889e4c1a23295a7bf0713bdaf25f89230",
+      "sha256_md": "e504861dcc3b075736c8820c409085587de78817578a49905b8d9ee26709abb1",
       "estado": "anexo_em_arquivo_sem_transcricao",
       "motivo": "Arquivo anexo do ato (PDF com página escaneada, imagem ou camada textual insuficiente, ou arquivo que não é PDF) sem transcrição fiel: o arquivo traz o texto do ato e identifica o anexo, sem o conteúdo dele.",
       "evidencia": {
@@ -227628,7 +227628,7 @@
     },
     {
       "path": "estaduais/PR/decretos/1992/dec-1909-1992-id36171.md",
-      "sha256_md": "ea557848aec60bca4c86434ae1afefdebc6813bc2d1814a23997fb581ad239ba",
+      "sha256_md": "748ee462fc44f99c155abac2abd2203ae5f025447df272bf5e014bcfd83ce656",
       "estado": "anexo_em_arquivo_sem_transcricao",
       "motivo": "Arquivo anexo do ato (PDF com página escaneada, imagem ou camada textual insuficiente, ou arquivo que não é PDF) sem transcrição fiel: o arquivo traz o texto do ato e identifica o anexo, sem o conteúdo dele.",
       "evidencia": {
@@ -229884,7 +229884,7 @@
     },
     {
       "path": "estaduais/PR/decretos/1991/dec-609-1991-id23281.md",
-      "sha256_md": "7fbdffe01c81e89ba426c8a057055b527d5066e2c0c596b3e41e076fcb3d35c2",
+      "sha256_md": "c5c8c67cd6d8cd27e1081f671322c93764c078ad1a1cce1b949c428b4efcdd70",
       "estado": "anexo_em_arquivo_sem_transcricao",
       "motivo": "Arquivo anexo do ato (PDF com página escaneada, imagem ou camada textual insuficiente, ou arquivo que não é PDF) sem transcrição fiel: o arquivo traz o texto do ato e identifica o anexo, sem o conteúdo dele.",
       "evidencia": {
@@ -230532,7 +230532,7 @@
     },
     {
       "path": "estaduais/PR/decretos/1991/dec-748-1991-id25033.md",
-      "sha256_md": "4ffcf91e0bc5ffffc9b0b808fbf5132f8b3135458e7a577de66aaf16a43c6a09",
+      "sha256_md": "60f43fc1dd0a7b07bd3ae788139e4b093ac9034498e8f0c766a6eb0b2edbbc84",
       "estado": "anexo_em_arquivo_sem_transcricao",
       "motivo": "Arquivo anexo do ato (PDF com página escaneada, imagem ou camada textual insuficiente, ou arquivo que não é PDF) sem transcrição fiel: o arquivo traz o texto do ato e identifica o anexo, sem o conteúdo dele.",
       "evidencia": {
@@ -231396,7 +231396,7 @@
     },
     {
       "path": "estaduais/PR/decretos/1991/dec-7727-1991-id28644.md",
-      "sha256_md": "ccaa12bdb80d022f41c4fe25cca7acf77c482b20e0e6bcfa58e8f6db3ee1b52a",
+      "sha256_md": "3d983dce03884f81313fd5ef68b53ce0432e3ff9fc7366e34990c06df93e2f34",
       "estado": "anexo_em_arquivo_sem_transcricao",
       "motivo": "Arquivo anexo do ato (PDF com página escaneada, imagem ou camada textual insuficiente, ou arquivo que não é PDF) sem transcrição fiel: o arquivo traz o texto do ato e identifica o anexo, sem o conteúdo dele.",
       "evidencia": {
@@ -232884,7 +232884,7 @@
     },
     {
       "path": "estaduais/PR/decretos/1990/dec-6502-1990-id19596.md",
-      "sha256_md": "81b71ef6e5b949978e1c88af9c9f71854281ad1d1bff228de276bec61bb392e9",
+      "sha256_md": "451351648686a8e13bb99421558b59c843710688d821f86ea331120418d6c68b",
       "estado": "anexo_em_arquivo_sem_transcricao",
       "motivo": "Arquivo anexo do ato (PDF com página escaneada, imagem ou camada textual insuficiente, ou arquivo que não é PDF) sem transcrição fiel: o arquivo traz o texto do ato e identifica o anexo, sem o conteúdo dele.",
       "evidencia": {
@@ -232980,7 +232980,7 @@
     },
     {
       "path": "estaduais/PR/decretos/1990/dec-6528-1990-id19563.md",
-      "sha256_md": "1a211481aa7ce46fadb84a24b6b900e3c47cb238101c64545d85b6912d8514d4",
+      "sha256_md": "a1cd01862e923db048650d6b8b739954a3e2f6adba64260ab3bbf6185f3c6d97",
       "estado": "anexo_em_arquivo_sem_transcricao",
       "motivo": "Arquivo anexo do ato (PDF com página escaneada, imagem ou camada textual insuficiente, ou arquivo que não é PDF) sem transcrição fiel: o arquivo traz o texto do ato e identifica o anexo, sem o conteúdo dele.",
       "evidencia": {
@@ -234060,7 +234060,7 @@
     },
     {
       "path": "estaduais/PR/decretos/1990/dec-6887-1990-id18739.md",
-      "sha256_md": "92ec788869513ff684d36aedd04e4b487c01b96e2c699c06f99cdec280a3663b",
+      "sha256_md": "484014b61b754187c2180bb61ebcb972156634ea4100ee27eb723a19d37a1927",
       "estado": "anexo_em_arquivo_sem_transcricao",
       "motivo": "Arquivo anexo do ato (PDF com página escaneada, imagem ou camada textual insuficiente, ou arquivo que não é PDF) sem transcrição fiel: o arquivo traz o texto do ato e identifica o anexo, sem o conteúdo dele.",
       "evidencia": {
@@ -234180,7 +234180,7 @@
     },
     {
       "path": "estaduais/PR/decretos/1990/dec-6908-1990-id18649.md",
-      "sha256_md": "b0c4fdcf01eb72ab7af0873755aadfa2cfbe45be3af37a51aa01081778eebaef",
+      "sha256_md": "e58aefe7ad6e29bb3adb3b7985144a9c126d7875ad43f96280c8bec6f60df158",
       "estado": "anexo_em_arquivo_sem_transcricao",
       "motivo": "Arquivo anexo do ato (PDF com página escaneada, imagem ou camada textual insuficiente, ou arquivo que não é PDF) sem transcrição fiel: o arquivo traz o texto do ato e identifica o anexo, sem o conteúdo dele.",
       "evidencia": {
@@ -236244,7 +236244,7 @@
     },
     {
       "path": "estaduais/PR/decretos/1990/dec-7145-1990-id17888.md",
-      "sha256_md": "1a6681c57c4d4d5d4fff4a4f5250bac7a5be1b5dfc320375f37eda10802d2a08",
+      "sha256_md": "e63afe634d8dae422d9156798ca4e577b909771f67a642eaf6dc7e213646bea4",
       "estado": "anexo_em_arquivo_sem_transcricao",
       "motivo": "Arquivo anexo do ato (PDF com página escaneada, imagem ou camada textual insuficiente, ou arquivo que não é PDF) sem transcrição fiel: o arquivo traz o texto do ato e identifica o anexo, sem o conteúdo dele.",
       "evidencia": {
@@ -238932,7 +238932,7 @@
     },
     {
       "path": "estaduais/PR/decretos/1990/dec-7501-1990-id16969.md",
-      "sha256_md": "36538dde2206d2a4166050cb0bad00283c05c26ba0e53b3a43446f6c5fcd5e81",
+      "sha256_md": "eae153b58350a119890525318c02e3c345a4a8bcfa6a10eb6ca835a5aef43f17",
       "estado": "anexo_em_arquivo_sem_transcricao",
       "motivo": "Arquivo anexo do ato (PDF com página escaneada, imagem ou camada textual insuficiente, ou arquivo que não é PDF) sem transcrição fiel: o arquivo traz o texto do ato e identifica o anexo, sem o conteúdo dele.",
       "evidencia": {
@@ -239172,7 +239172,7 @@
     },
     {
       "path": "estaduais/PR/decretos/1990/dec-7521-1990-id16939.md",
-      "sha256_md": "2f36c7a89a4d1d5cea4082ab613f299ae3b86d4ac346bf7e8b23f71a53b28177",
+      "sha256_md": "5af8f71a0546b1e2a28bccdaeb3ecc63adee3b176fc80340be03c480dde86d0a",
       "estado": "anexo_em_arquivo_sem_transcricao",
       "motivo": "Arquivo anexo do ato (PDF com página escaneada, imagem ou camada textual insuficiente, ou arquivo que não é PDF) sem transcrição fiel: o arquivo traz o texto do ato e identifica o anexo, sem o conteúdo dele.",
       "evidencia": {
@@ -241452,7 +241452,7 @@
     },
     {
       "path": "estaduais/PR/decretos/1989/dec-4952-1989-id34187.md",
-      "sha256_md": "cfec2e0e1790a06086c3a0ca4052fd23b05ac0370218ca9b26379e2aa007feac",
+      "sha256_md": "27114b29c7ff13123616cda810519ed7f669b717cf1f73ac3816be51aa8c4014",
       "estado": "anexo_em_arquivo_sem_transcricao",
       "motivo": "Arquivo anexo do ato (PDF com página escaneada, imagem ou camada textual insuficiente, ou arquivo que não é PDF) sem transcrição fiel: o arquivo traz o texto do ato e identifica o anexo, sem o conteúdo dele.",
       "evidencia": {
@@ -242196,7 +242196,7 @@
     },
     {
       "path": "estaduais/PR/decretos/1989/dec-5010-1989-id33373.md",
-      "sha256_md": "5880df9e2bb58f00cf1d7d6a7c19ae7c7fe01d666c3ead2b98c751edf6bcf52f",
+      "sha256_md": "affdbfd309842c95e5907d4d0c1940161ca0ce38d889a0da96564ed124f1b72b",
       "estado": "anexo_em_arquivo_sem_transcricao",
       "motivo": "Arquivo anexo do ato (PDF com página escaneada, imagem ou camada textual insuficiente, ou arquivo que não é PDF) sem transcrição fiel: o arquivo traz o texto do ato e identifica o anexo, sem o conteúdo dele.",
       "evidencia": {
@@ -242244,7 +242244,7 @@
     },
     {
       "path": "estaduais/PR/decretos/1989/dec-5012-1989-id33024.md",
-      "sha256_md": "500ecbdee4d0b5eb9613066506ce996e103834e6b897f6fbc39c5bdf713b174b",
+      "sha256_md": "341d8ece1765989cfc46f5e11ae439b09ec30c32ca898997810b596c651d801e",
       "estado": "anexo_em_arquivo_sem_transcricao",
       "motivo": "Arquivo anexo do ato (PDF com página escaneada, imagem ou camada textual insuficiente, ou arquivo que não é PDF) sem transcrição fiel: o arquivo traz o texto do ato e identifica o anexo, sem o conteúdo dele.",
       "evidencia": {
@@ -246996,7 +246996,7 @@
     },
     {
       "path": "estaduais/PR/decretos/1989/dec-5335-1989-id30044.md",
-      "sha256_md": "1f8ad3f5d037240bf30f15c355521879c619e9fdb31284c6af95a36a265dd137",
+      "sha256_md": "85f0389051346612fafbd02fb375b4f0700e1c99057067067e4e26d194d72fef",
       "estado": "anexo_em_arquivo_sem_transcricao",
       "motivo": "Arquivo anexo do ato (PDF com página escaneada, imagem ou camada textual insuficiente, ou arquivo que não é PDF) sem transcrição fiel: o arquivo traz o texto do ato e identifica o anexo, sem o conteúdo dele.",
       "evidencia": {
@@ -252516,7 +252516,7 @@
     },
     {
       "path": "estaduais/PR/decretos/1989/dec-5657-1989-id27779.md",
-      "sha256_md": "423c5f3db6df6a5ad40bdcbf775bb69900150d901924fef1ae238c57c3f2a69c",
+      "sha256_md": "d9a38f1cd635d719c445f1634d146114a051cdcad427270f7b48cb8b4e124705",
       "estado": "anexo_em_arquivo_sem_transcricao",
       "motivo": "Arquivo anexo do ato (PDF com página escaneada, imagem ou camada textual insuficiente, ou arquivo que não é PDF) sem transcrição fiel: o arquivo traz o texto do ato e identifica o anexo, sem o conteúdo dele.",
       "evidencia": {
@@ -254028,7 +254028,7 @@
     },
     {
       "path": "estaduais/PR/decretos/1989/dec-5728-1989-id26697.md",
-      "sha256_md": "8485e41840f78306d8d7ffae9404a5a66367a0f9d004d9172915752ebd02ee2e",
+      "sha256_md": "cfe1044b6fbeb89c0164ac970230b704ab6cc86d302e7a9b89f3cc33bd147501",
       "estado": "anexo_em_arquivo_sem_transcricao",
       "motivo": "Arquivo anexo do ato (PDF com página escaneada, imagem ou camada textual insuficiente, ou arquivo que não é PDF) sem transcrição fiel: o arquivo traz o texto do ato e identifica o anexo, sem o conteúdo dele.",
       "evidencia": {
@@ -254580,7 +254580,7 @@
     },
     {
       "path": "estaduais/PR/decretos/1989/dec-5760-1989-id26359.md",
-      "sha256_md": "58ad577de2470ea22d32f4d07ac4b4f4ded0d6c6893062de386b59757f849a74",
+      "sha256_md": "d3e647ee1da18b77e0bd78def46686901f2fc8c3cbb079e7a17474c48e5c911c",
       "estado": "anexo_em_arquivo_sem_transcricao",
       "motivo": "Arquivo anexo do ato (PDF com página escaneada, imagem ou camada textual insuficiente, ou arquivo que não é PDF) sem transcrição fiel: o arquivo traz o texto do ato e identifica o anexo, sem o conteúdo dele.",
       "evidencia": {
@@ -254604,7 +254604,7 @@
     },
     {
       "path": "estaduais/PR/decretos/1989/dec-5763-1989-id26351.md",
-      "sha256_md": "d1288c3b21ea76dd551ad2cc6edf0f771a92d927dc7b8bca23ca65c7cfac601b",
+      "sha256_md": "2b3e928e94990c50405788be2a4ce1543e47b59ba5e261c0090f4b4a2d0da9fe",
       "estado": "anexo_em_arquivo_sem_transcricao",
       "motivo": "Arquivo anexo do ato (PDF com página escaneada, imagem ou camada textual insuficiente, ou arquivo que não é PDF) sem transcrição fiel: o arquivo traz o texto do ato e identifica o anexo, sem o conteúdo dele.",
       "evidencia": {
@@ -254628,7 +254628,7 @@
     },
     {
       "path": "estaduais/PR/decretos/1989/dec-5769-1989-id26328.md",
-      "sha256_md": "bb59e55bb5fa472facb382746a4eb733175cfab06871eecfe98c8a3a58387b9b",
+      "sha256_md": "3ce644872ead99342f085f9a7a67a654413cb39365cf875e7877e32bf49e7acc",
       "estado": "anexo_em_arquivo_sem_transcricao",
       "motivo": "Arquivo anexo do ato (PDF com página escaneada, imagem ou camada textual insuficiente, ou arquivo que não é PDF) sem transcrição fiel: o arquivo traz o texto do ato e identifica o anexo, sem o conteúdo dele.",
       "evidencia": {
@@ -260748,7 +260748,7 @@
     },
     {
       "path": "estaduais/PR/decretos/1989/dec-6070-1989-id21395.md",
-      "sha256_md": "23cf3f47918fa69b851666e3c3ecd4336b566c48c3f836a2dbc755fad743d0dd",
+      "sha256_md": "20e6e8b12f522ac8e74abb4e8c03b72d58b321f51586626891cb3215d68c2404",
       "estado": "anexo_em_arquivo_sem_transcricao",
       "motivo": "Arquivo anexo do ato (PDF com página escaneada, imagem ou camada textual insuficiente, ou arquivo que não é PDF) sem transcrição fiel: o arquivo traz o texto do ato e identifica o anexo, sem o conteúdo dele.",
       "evidencia": {
@@ -268826,7 +268826,7 @@
     },
     {
       "path": "estaduais/PR/decretos/1988/dec-2270-1988-id46857.md",
-      "sha256_md": "2e86c61322d6d61a3e96853a723ffbac9dc46690990b38c518b1f620337c5393",
+      "sha256_md": "6226dc696ed5419fa4f88e487a4ce855da400d210344ee917b87d019d030a019",
       "estado": "anexo_em_arquivo_sem_transcricao",
       "motivo": "Arquivo anexo do ato (PDF com página escaneada, imagem ou camada textual insuficiente, ou arquivo que não é PDF) sem transcrição fiel: o arquivo traz o texto do ato e identifica o anexo, sem o conteúdo dele.",
       "evidencia": {
@@ -286778,7 +286778,7 @@
     },
     {
       "path": "estaduais/PR/decretos/1988/dec-3926-1988-id20982.md",
-      "sha256_md": "70615c3cf08a484a1e50b6ad65c1d695ecb4c70dee40184cd4d971624432180b",
+      "sha256_md": "441f12ae8e07c9ffec17cd6530900d671bb2ab46febdfadccde97e0c9416657e",
       "estado": "anexo_em_arquivo_sem_transcricao",
       "motivo": "Arquivo anexo do ato (PDF com página escaneada, imagem ou camada textual insuficiente, ou arquivo que não é PDF) sem transcrição fiel: o arquivo traz o texto do ato e identifica o anexo, sem o conteúdo dele.",
       "evidencia": {
@@ -297818,7 +297818,7 @@
     },
     {
       "path": "estaduais/PR/decretos/1978/dec-4884-1978-id275299.md",
-      "sha256_md": "a4d355e6df09b9623cb854b03a46a4ebb2221f4f89665dff5637e26fca2df829",
+      "sha256_md": "034e6f19b6a7fc0273ecc565be19a8d6dd0a32b5fffa99b5810d72361d8eb04f",
       "estado": "anexo_em_arquivo_sem_transcricao",
       "motivo": "Arquivo anexo do ato (PDF com página escaneada, imagem ou camada textual insuficiente, ou arquivo que não é PDF) sem transcrição fiel: o arquivo traz o texto do ato e identifica o anexo, sem o conteúdo dele.",
       "evidencia": {
@@ -297950,7 +297950,7 @@
     },
     {
       "path": "estaduais/PR/decretos/2009/dec-4167-2009-id53558.md",
-      "sha256_md": "dbde8e28bade0cfeeb686af32712acaf9a0aa117a3571413e42b19e20297ae34",
+      "sha256_md": "1d785a2dc5e277ee0aae7ca5214a7877103b6fbeb093a7fde44eee8b7dfc68a8",
       "estado": "anexo_em_arquivo_sem_transcricao",
       "motivo": "Arquivo anexo do ato (PDF com página escaneada, imagem ou camada textual insuficiente, ou arquivo que não é PDF) sem transcrição fiel: o arquivo traz o texto do ato e identifica o anexo, sem o conteúdo dele.",
       "evidencia": {
@@ -298214,7 +298214,7 @@
     },
     {
       "path": "estaduais/PR/decretos/2009/dec-4488-2009-id48633.md",
-      "sha256_md": "541477f04c199a86f73d24f6651d5fe27ed4add7371d0ee5fc43153b6a4fe26e",
+      "sha256_md": "ea9d1deff9c74ce26c2b12d9a030cfeb8c06e30ca9a582db91601618eebb2a73",
       "estado": "anexo_em_arquivo_sem_transcricao",
       "motivo": "Arquivo anexo do ato (PDF com página escaneada, imagem ou camada textual insuficiente, ou arquivo que não é PDF) sem transcrição fiel: o arquivo traz o texto do ato e identifica o anexo, sem o conteúdo dele.",
       "evidencia": {
@@ -298772,7 +298772,7 @@
     },
     {
       "path": "estaduais/PR/decretos/2009/dec-5862-2009-id54760.md",
-      "sha256_md": "a3f8b049e4c023a9d4e235940ef07db96c9360bc12f5b6e3fdea3044d75a945c",
+      "sha256_md": "d839127052ea67424a56bcacb9e7fa482b222ed385e971f412dbfbd6ab5b297c",
       "estado": "anexo_em_arquivo_sem_transcricao",
       "motivo": "Arquivo anexo do ato (PDF com página escaneada, imagem ou camada textual insuficiente, ou arquivo que não é PDF) sem transcrição fiel: o arquivo traz o texto do ato e identifica o anexo, sem o conteúdo dele.",
       "evidencia": {
@@ -298916,7 +298916,7 @@
     },
     {
       "path": "estaduais/PR/decretos/2010/dec-7878-2010-id57405.md",
-      "sha256_md": "30d934156b17517cfd0a77d31eefbcfc0c632b067a883139671d97491e5a0467",
+      "sha256_md": "d769634893993fbc1bbcbfc77bbe4d383b3d37c1b87a4a6b0d643209b4da3f08",
       "estado": "anexo_em_arquivo_sem_transcricao",
       "motivo": "Arquivo anexo do ato (PDF com página escaneada, imagem ou camada textual insuficiente, ou arquivo que não é PDF) sem transcrição fiel: o arquivo traz o texto do ato e identifica o anexo, sem o conteúdo dele.",
       "evidencia": {
@@ -299369,7 +299369,7 @@
     },
     {
       "path": "estaduais/PR/decretos/2014/dec-10871-2014-id117630.md",
-      "sha256_md": "def50114ba611ef81302279f5938331701b7eec1681a5a6d360c4319015de75b",
+      "sha256_md": "99c4c83ef335165f779dedca01e340d405ab69edb0e8395a3812b64935d95db0",
       "estado": "anexo_em_arquivo_sem_transcricao",
       "motivo": "Arquivo anexo do ato (PDF com página escaneada, imagem ou camada textual insuficiente, ou arquivo que não é PDF) sem transcrição fiel: o arquivo traz o texto do ato e identifica o anexo, sem o conteúdo dele.",
       "evidencia": {
@@ -299537,7 +299537,7 @@
     },
     {
       "path": "estaduais/PR/decretos/2016/dec-5233-2016-id163037.md",
-      "sha256_md": "76ae33a5eb9bc13e298bd097e9f5c24e06753c7987645b53493b38d6acd6cadf",
+      "sha256_md": "f36b29a013be7f00afaff633f853a3ef08b1710f51cd0d085251a3671c99bf2b",
       "estado": "anexo_em_arquivo_sem_transcricao",
       "motivo": "Arquivo anexo do ato (PDF com página escaneada, imagem ou camada textual insuficiente, ou arquivo que não é PDF) sem transcrição fiel: o arquivo traz o texto do ato e identifica o anexo, sem o conteúdo dele.",
       "evidencia": {
@@ -299843,7 +299843,7 @@
     },
     {
       "path": "estaduais/PR/decretos/2018/dec-8657-2018-id189527.md",
-      "sha256_md": "b5e00b61afce37092dab4f9d0495eae60e78666ca98ebca3f0ba5c807d06a99d",
+      "sha256_md": "54632067e1332f79ca0184323a581fe2bd52f120c2f28c2202860a573e01d27a",
       "estado": "anexo_em_arquivo_sem_transcricao",
       "motivo": "Arquivo anexo do ato (PDF com página escaneada, imagem ou camada textual insuficiente, ou arquivo que não é PDF) sem transcrição fiel: o arquivo traz o texto do ato e identifica o anexo, sem o conteúdo dele.",
       "evidencia": {
@@ -300049,7 +300049,7 @@
     },
     {
       "path": "estaduais/PR/decretos/2020/dec-5811-2020-id239818.md",
-      "sha256_md": "cf666400550f3b73cf93d7734f16407b3c6358d2cd8debf149e5ca2cd16b85a0",
+      "sha256_md": "031c25944f8590287705b2e374f110bf9e0691a1402a8deda5e86519e6133cc0",
       "estado": "anexo_em_arquivo_sem_transcricao",
       "motivo": "Arquivo anexo do ato (PDF com página escaneada, imagem ou camada textual insuficiente, ou arquivo que não é PDF) sem transcrição fiel: o arquivo traz o texto do ato e identifica o anexo, sem o conteúdo dele.",
       "evidencia": {
@@ -300121,7 +300121,7 @@
     },
     {
       "path": "estaduais/PR/decretos/2021/dec-8352-2021-id251811.md",
-      "sha256_md": "7c1a0d0df6607062e1652a6503d2b42c9f52176777051d1650c2f62faac0d487",
+      "sha256_md": "48fb9bbb3ec24e156a2b13f74aab3b769a5db7b523cbd73c5ede4686a0bf54c5",
       "estado": "anexo_em_arquivo_sem_transcricao",
       "motivo": "Arquivo anexo do ato (PDF com página escaneada, imagem ou camada textual insuficiente, ou arquivo que não é PDF) sem transcrição fiel: o arquivo traz o texto do ato e identifica o anexo, sem o conteúdo dele.",
       "evidencia": {
@@ -300232,7 +300232,7 @@
     },
     {
       "path": "estaduais/PR/decretos/2021/dec-9878-2021-id257971.md",
-      "sha256_md": "4b059fde6bf5f422f3bf5d6fe0abd8d657129459b67717a1a3e81ca90a948b79",
+      "sha256_md": "b4767aa5698801a1e0811f5a2f37cda8185256abd3953b0a7aeaef60ec39c60d",
       "estado": "anexo_em_arquivo_sem_transcricao",
       "motivo": "Arquivo anexo do ato (PDF com página escaneada, imagem ou camada textual insuficiente, ou arquivo que não é PDF) sem transcrição fiel: o arquivo traz o texto do ato e identifica o anexo, sem o conteúdo dele.",
       "evidencia": {
@@ -300262,7 +300262,7 @@
     },
     {
       "path": "estaduais/PR/decretos/2021/dec-9880-2021-id258024.md",
-      "sha256_md": "eb75ed5ba60e61752c6d00a12a4f64b93db28c485cb24435187b973c2c783f1b",
+      "sha256_md": "24c2412bc9fb8deb707c656373d4ad9ceca866dbbe38cbe17cf1d8245c88f29e",
       "estado": "anexo_em_arquivo_sem_transcricao",
       "motivo": "Arquivo anexo do ato (PDF com página escaneada, imagem ou camada textual insuficiente, ou arquivo que não é PDF) sem transcrição fiel: o arquivo traz o texto do ato e identifica o anexo, sem o conteúdo dele.",
       "evidencia": {
@@ -300286,7 +300286,7 @@
     },
     {
       "path": "estaduais/PR/decretos/2022/dec-10816-2022-id263515.md",
-      "sha256_md": "1ae8cbe6a722bad830b3f02330d1e747b8c34e87e059de9a7914ab806df4bed0",
+      "sha256_md": "6096030cf774c384fd91e1ab9fe5950913c0bf84d4f2e8a910603b10de600262",
       "estado": "anexo_em_arquivo_sem_transcricao",
       "motivo": "Arquivo anexo do ato (PDF com página escaneada, imagem ou camada textual insuficiente, ou arquivo que não é PDF) sem transcrição fiel: o arquivo traz o texto do ato e identifica o anexo, sem o conteúdo dele.",
       "evidencia": {
@@ -300412,7 +300412,7 @@
     },
     {
       "path": "estaduais/PR/decretos/2022/dec-11971-2022-id270134.md",
-      "sha256_md": "7233b09f9b33a8f95c9ab19bbba99fc44bd5111fa8cae7b7f8b958fe306cc1cf",
+      "sha256_md": "95f5671e36eaf4c0750ae0fda181e26b04702c972c0ba1d0b998cef95faeb8be",
       "estado": "anexo_em_arquivo_sem_transcricao",
       "motivo": "Arquivo anexo do ato (PDF com página escaneada, imagem ou camada textual insuficiente, ou arquivo que não é PDF) sem transcrição fiel: o arquivo traz o texto do ato e identifica o anexo, sem o conteúdo dele.",
       "evidencia": {
@@ -301559,7 +301559,7 @@
     },
     {
       "path": "estaduais/PR/leis-ordinarias/1967/lei-5482-1967-id10346.md",
-      "sha256_md": "4ba8e5ff781b7160573d481981bc7fc0d0eee4cee4c0a349e436c8e7dc84053c",
+      "sha256_md": "3d61a5802fd610370b8260da8fa2ce9319b8be3480d87627a70f386f7a862da4",
       "estado": "anexo_em_arquivo_sem_transcricao",
       "motivo": "Arquivo anexo do ato (PDF com página escaneada, imagem ou camada textual insuficiente, ou arquivo que não é PDF) sem transcrição fiel: o arquivo traz o texto do ato e identifica o anexo, sem o conteúdo dele.",
       "evidencia": {
@@ -302334,7 +302334,7 @@
     },
     {
       "path": "estaduais/PR/leis-ordinarias/2006/lei-15050-2006-id3543.md",
-      "sha256_md": "792b040ed886747f4e5cef69f3aa57e67e76e7cc178ba8dfce00feefc2819c0c",
+      "sha256_md": "9eff083d95d2520927d567e10c21248e62ab713aec89a30e7bdb217cabfcbf88",
       "estado": "anexo_em_arquivo_sem_transcricao",
       "motivo": "Arquivo anexo do ato (PDF com página escaneada, imagem ou camada textual insuficiente, ou arquivo que não é PDF) sem transcrição fiel: o arquivo traz o texto do ato e identifica o anexo, sem o conteúdo dele.",
       "evidencia": {
@@ -302728,7 +302728,7 @@
     },
     {
       "path": "estaduais/PR/leis-ordinarias/2012/lei-17170-2012-id68426.md",
-      "sha256_md": "095149ddf704a330130da3e0db9fef119bff69906e4aadb64a8b4049cf004df9",
+      "sha256_md": "7a207ab7b2781f241dfc41c81b70862a4a8b66030fb577125b232c0881690d74",
       "estado": "anexo_em_arquivo_sem_transcricao",
       "motivo": "Arquivo anexo do ato (PDF com página escaneada, imagem ou camada textual insuficiente, ou arquivo que não é PDF) sem transcrição fiel: o arquivo traz o texto do ato e identifica o anexo, sem o conteúdo dele.",
       "evidencia": {
@@ -302764,7 +302764,7 @@
     },
     {
       "path": "estaduais/PR/leis-ordinarias/2012/lei-17171-2012-id68433.md",
-      "sha256_md": "f78061d1d4e6c671f4dbfb059b2e1eaac4d0f4ee00fe4c94286815cfaa7cedd3",
+      "sha256_md": "2630bedb1333fe9049cf1bc892f6973302518019c7da36c0c422dc1f0cfb8900",
       "estado": "anexo_em_arquivo_sem_transcricao",
       "motivo": "Arquivo anexo do ato (PDF com página escaneada, imagem ou camada textual insuficiente, ou arquivo que não é PDF) sem transcrição fiel: o arquivo traz o texto do ato e identifica o anexo, sem o conteúdo dele.",
       "evidencia": {
@@ -304522,7 +304522,7 @@
     },
     {
       "path": "estaduais/PR/leis-ordinarias/2023/lei-21849-2023-id315767.md",
-      "sha256_md": "ddd2e4d9f8f5a990668f4585c7d463960fa2eff617e658bf05fc928dd27bfec8",
+      "sha256_md": "aa3208f5a0876c6f4fce232749c511a0837ac083d8ff8cd9c137921b55bb64ad",
       "estado": "anexo_em_arquivo_sem_transcricao",
       "motivo": "Arquivo anexo do ato (PDF com página escaneada, imagem ou camada textual insuficiente, ou arquivo que não é PDF) sem transcrição fiel: o arquivo traz o texto do ato e identifica o anexo, sem o conteúdo dele.",
       "evidencia": {
@@ -305133,7 +305133,7 @@
     },
     {
       "path": "estaduais/PR/resolucoes/2024/res-01-2024-id316708.md",
-      "sha256_md": "a672118fbc64686eb5c0ecf3c120b87a2dcc9d2c41fa6ee7166a4931aaf02d4d",
+      "sha256_md": "19f86600ee692166507f3b4d9d5e128c339af95280fe4ea61d567c9463143970",
       "estado": "anexo_em_arquivo_sem_transcricao",
       "motivo": "Arquivo anexo do ato (PDF com página escaneada, imagem ou camada textual insuficiente, ou arquivo que não é PDF) sem transcrição fiel: o arquivo traz o texto do ato e identifica o anexo, sem o conteúdo dele.",
       "evidencia": {

@@ -9,6 +9,8 @@ versao_texto: "texto do Portal de Legislação da Bahia"
 publicacao: ""
 fonte: "https://www.legislabahia.ba.gov.br/documentos/lei-no-3713-de-12-de-setembro-de-1979"
 baixado_em: 2026-10-13
+situacao: "Revogada pelo art. 5º da Lei nº 4.256, de 24 de maio de 1984"
+revogada: true
 ---
 # Lei Ordinária nº 3713, de 12/09/1979
 

@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/AE
 sha256_fonte: "681330c35c871f4cbb5ef0466b58d3d0a096581b06db6171abb2c7941914dae5"
 sha256_texto: "8b6c61e7e3559b00a7849e33906e8074a20fd37714be6deccb4ba6385b0a3fad"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 3595, de 30 de junho de 2003

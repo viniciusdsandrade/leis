@@ -9,6 +9,8 @@ versao_texto: "texto do Portal de Legislação da Bahia"
 publicacao: ""
 fonte: "https://www.legislabahia.ba.gov.br/documentos/lei-no-7810-de-08-de-maio-de-2001"
 baixado_em: 2026-10-13
+situacao: "Revogada pelo art. 5º da Lei nº 8.575, de 13 de janeiro de 2003"
+revogada: true
 ---
 # Lei Ordinária nº 7810, de 08/05/2001
 

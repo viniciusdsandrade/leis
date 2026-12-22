@@ -13,6 +13,8 @@ fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/19
 sha256_fonte: "aab2a28ef438204623383431177b586a215ac1284c9648612f341496d999753a"
 sha256_texto: "a26a4a2543e92c656869f2a8101b5b4ad27cca0420779d886bde9e63a0781ff0"
 baixado_em: "2026-10-30"
+situacao: "Revogada pela Lei 5561"
+revogada: true
 ---
 
 # Lei nº 2.719, de 23 de agosto de 1962

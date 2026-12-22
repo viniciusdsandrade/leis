@@ -16,6 +16,7 @@ sha256_fonte: "19d305f702e86e22c8ddef4b7a01e6716e35dcfbb54296d32ee9d31bb7a65d61"
 sha256_texto: "942f98588dd7450e73ae95f0afc0ec459d66e0cf3ad1485594c95ebf32f40536"
 baixado_em: "2026-10-29"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Ordinária nº 3928, de 15 de março de 2005

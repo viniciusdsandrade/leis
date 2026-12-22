@@ -16,6 +16,7 @@ sha256_fonte: "ef6e2bc6153bd32290d14dee3f5edb918ac32c070c90396421fbd8e399f3e2d6"
 sha256_texto: "5000b6e79dba1e2a8e287ba4dda794c0b7ff2a230489a38c5468fed53cfc3c3c"
 baixado_em: "2026-10-29"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Ordinária nº 4975, de 3 de dezembro de 2008

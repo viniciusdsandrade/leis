@@ -16,6 +16,7 @@ sha256_fonte: "ed5bb116e85c254748c3823d19d039042f68e42cd773e6997d7d9b5b79e1aff7"
 sha256_texto: "e67b03c4c495c774af4e26e2d59c60952c8ea5ac518eae54ffc94cd6a2979b07"
 baixado_em: "2026-10-29"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Ordinária nº 5221, de 21 de setembro de 2010

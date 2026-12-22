@@ -16,6 +16,7 @@ sha256_fonte: "be36db381074fe53423356fe1941a380509a6f8308f35c00e1af27df1fd34d62"
 sha256_texto: "befa60308accf4aedd74f3086422c6010afcf928a2b8dcd40099a3f9cd845880"
 baixado_em: "2026-10-29"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Ordinária nº 5959, de 16 de setembro de 2015

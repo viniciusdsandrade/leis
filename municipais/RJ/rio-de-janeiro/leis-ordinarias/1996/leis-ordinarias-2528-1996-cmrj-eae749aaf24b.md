@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/EA
 sha256_fonte: "60e96a041e1a38ae0db141a536838ab6c5c1d8b7035fd60e0082d8562f205451"
 sha256_texto: "fe62b4ec16d320fcda6408cca138712b7ccdf771dd72e9a267a0d3b46f3b2990"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 2528, de 18 de dezembro de 1996

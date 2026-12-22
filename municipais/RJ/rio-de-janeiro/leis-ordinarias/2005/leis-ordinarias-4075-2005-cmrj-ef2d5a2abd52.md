@@ -16,6 +16,7 @@ sha256_fonte: "288e5a0533ab7948bd61c13c93dd78d6de74d7726fc859c9fea6a30bc60abf18"
 sha256_texto: "c411460d246c816f8c65d890b35ad34cb6577a2c19ba4bf29878e0409aafa21e"
 baixado_em: "2026-10-29"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Ordinária nº 4075, de 24 de maio de 2005

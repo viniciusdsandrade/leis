@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/C8
 sha256_fonte: "4ac009014c880656bd52a99798e3681968ccc9037b65eeae396ed996eddfba0c"
 sha256_texto: "b5e415617fa18bd1e1d0a55c30f3fbd7e51d08552a0ed046b1d7b1f87ce5614e"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 7194, de 15 de dezembro de 2021

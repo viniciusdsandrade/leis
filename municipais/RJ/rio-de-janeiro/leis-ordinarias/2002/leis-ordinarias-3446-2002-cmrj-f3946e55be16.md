@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/F3
 sha256_fonte: "43bf01e5f77283c7bea905f7da8bbb2793c0fc2833794fba48110744720d8e08"
 sha256_texto: "9483260f1c7ebd59f83ba0718d8a1c907a91bd69b0a687656a34e3a8b4f3c294"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 3446, de 18 de novembro de 2002

@@ -5,7 +5,6 @@ tipo: "Convênio ICM"
 numero: "37"
 data: 1975-12-10
 ementa: "Estende às saídas de gado caprino e carnes caprinas o tratamento tributário estabelecido para o gado bovino e carnes bovinas."
-revogada: null
 situacao_fonte: "Revogado a partir de 02.01.78 pelo Conv. ICM 35/77."
 versao_texto: "texto do portal do CONFAZ (www.confaz.fazenda.gov.br), com as notas de alteração, prorrogação e revogação que o portal acrescenta ao ato; não substitui a publicação no Diário Oficial da União"
 publicacao: "Publicado no DOU de 15.12.75."
@@ -13,6 +12,8 @@ data_publicacao: "1975-12-15"
 fonte: "https://www.confaz.fazenda.gov.br/legislacao/convenios/1975/CV037_75"
 sha256_html_fonte: "5f7b61a669edf1cbb8afabf231eff1ab6b658df06975620f242e923da03f274c"
 baixado_em: 2026-11-23
+situacao: "Revogado a partir de 02.01.78 pelo Conv. ICM"
+revogada: true
 ---
 # Convênio ICM nº 37, de 10 de dezembro de 1975
 

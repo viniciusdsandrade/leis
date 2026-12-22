@@ -9,6 +9,8 @@ publicacao: ""
 versao_texto: "texto do Portal de Legislação da Bahia"
 fonte: "https://www.legislabahia.ba.gov.br/documentos/decreto-no-29868-de-13-de-setembro-de-1983"
 baixado_em: 2026-10-16
+situacao: "Revogado pelo Decreto nº 1.107 de 24 de maio de 1988"
+revogada: true
 ---
 # Decreto nº 29868, de 13/09/1983
 

@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/54
 sha256_fonte: "0361f339494ca50c3e78246aabec4667ce46c30ed1ab607266becca40f3b2abc"
 sha256_texto: "c4b9bec49b455e16403f23462bbaa9aea021498adee8a35be592b01f5cb5738f"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 2639, de 27 de maio de 1998

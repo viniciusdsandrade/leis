@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/2E
 sha256_fonte: "85df27305ae33370cf402ae02b30a5219939b39b884ed70a8c4e8dea1bd0d6f1"
 sha256_texto: "00b7bce5979ad22ddb367a6a0b568636375cc3ac30361f46e9c6515d0cc3b299"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 5013, de 6 de maio de 2009

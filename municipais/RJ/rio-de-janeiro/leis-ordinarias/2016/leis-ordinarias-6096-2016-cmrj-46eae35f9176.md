@@ -16,6 +16,7 @@ sha256_fonte: "eddd24fd2491a5370b2e3ef3dd525fdbd98a8b1437fb40419fb5edce69faac15"
 sha256_texto: "473827c8fc32d8ef765c7c1f56ddf86fb7890a708ca4fbc91d49eaf6f17829d3"
 baixado_em: "2026-10-29"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Ordinária nº 6096, de 19 de outubro de 2016

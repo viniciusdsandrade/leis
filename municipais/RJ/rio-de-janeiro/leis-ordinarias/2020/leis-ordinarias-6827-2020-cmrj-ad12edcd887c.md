@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/AD
 sha256_fonte: "ecfa36bf032fe7c922b4384d7bb2780b871f7cfe52097d1fd37d447fea2d2a03"
 sha256_texto: "e47d5ebb5969d3cf29aad84e3f80c355ddd1b0a8bbfa6a1f13529c5d8123c83c"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 6827, de 14 de dezembro de 2020

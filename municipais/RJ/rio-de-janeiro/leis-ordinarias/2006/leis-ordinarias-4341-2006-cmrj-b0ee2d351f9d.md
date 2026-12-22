@@ -16,6 +16,7 @@ sha256_fonte: "04752e1a187b8f2bb068d20fd85aa894c9a6624600b42c13f6f9c75f42a61457"
 sha256_texto: "c549764ecbbec978d6ce420c0dacd7e07952791346b7aa4df6d99833f6c0ae80"
 baixado_em: "2026-10-29"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Ordinária nº 4341, de 10 de maio de 2006

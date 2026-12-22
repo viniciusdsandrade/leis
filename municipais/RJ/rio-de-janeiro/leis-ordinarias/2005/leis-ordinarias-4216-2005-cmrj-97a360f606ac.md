@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/97
 sha256_fonte: "98f3cab58e0b8759d89852ebd48ad9afa794c92de675734ec3c951b387d48c11"
 sha256_texto: "fedcb238ca66491ce7c247a507d4e0ebbcbc736ac71cca75e302384089157d6e"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 4216, de 19 de outubro de 2005

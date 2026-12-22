@@ -16,6 +16,7 @@ sha256_fonte: "3f71b391daf79afa42989b2b012d0da639a6d1018e9f85bf6c4ce956b65b4c47"
 sha256_texto: "2c982f9ed236430b1c04998945f2017e1462969649b25f9ea4df8a13f2df7b2a"
 baixado_em: "2026-10-29"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Ordinária nº 4666, de 2 de outubro de 2007

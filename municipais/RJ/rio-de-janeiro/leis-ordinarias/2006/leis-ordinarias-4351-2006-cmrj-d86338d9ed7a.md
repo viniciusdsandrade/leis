@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/D8
 sha256_fonte: "78f8162517d546937007fc2e851fab286cbe32be09fead5173ff0c3fa4f94f26"
 sha256_texto: "215c3ad7423f5042f70d99c0413ab569efa25382003b8929c602bf299cd931b2"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 4351, de 19 de maio de 2006

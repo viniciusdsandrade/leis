@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/BC
 sha256_fonte: "0c40e32c5c575cc859a1fb53d5e84cf9b4bb9f51b41953d782cccf0ebc1a3f5b"
 sha256_texto: "1ec8d7dc534dbc6383e60dabbfb19c41b09dd6ab64f5dcd54eeaa6796bc01254"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 2584, de 11 de novembro de 1997

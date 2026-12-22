@@ -9,6 +9,8 @@ versao_texto: "texto do Portal de Legislação da Bahia"
 publicacao: ""
 fonte: "https://www.legislabahia.ba.gov.br/documentos/lei-no-8347-de-27-de-agosto-de-2002"
 baixado_em: 2026-10-13
+situacao: "Revogada pelo art. 23 da Lei nº 9.848, de 29 de dezembro de 2005"
+revogada: true
 ---
 # Lei Ordinária nº 8347, de 27/08/2002
 

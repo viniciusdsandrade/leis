@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/CF
 sha256_fonte: "cbfefcda14b5091c1f151564661f7c5a5ea435ba52bd13e4b8331d3cf086541d"
 sha256_texto: "a5fc3f59f11478245f41e8387bda0e070985416c43a83363a9707208f9b08c33"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 3234, de 11 de julho de 2001

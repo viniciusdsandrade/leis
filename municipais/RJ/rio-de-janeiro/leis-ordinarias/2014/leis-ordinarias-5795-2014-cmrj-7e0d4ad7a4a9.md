@@ -16,6 +16,7 @@ sha256_fonte: "b61153f8831ac1830bd0714453fae8135c1025e24d06d2bb3d042bcc3dc74a80"
 sha256_texto: "8595c4b89e9905593ce1d43014fd39703dba962918ffac35238848d00a886b43"
 baixado_em: "2026-10-29"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Ordinária nº 5795, de 6 de outubro de 2014

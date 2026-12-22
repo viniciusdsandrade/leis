@@ -16,6 +16,7 @@ sha256_fonte: "a253ba081f5adce612f322d17a50771bc838b816d5146c46af6ce5a88090e97d"
 sha256_texto: "3e007b3b19cd0bc36465f2cd7e42b78ac8f07ba024b9447ec6fd1bdf6eed5e1b"
 baixado_em: "2026-10-29"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Ordinária nº 3659, de 6 de outubro de 2003

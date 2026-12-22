@@ -13,6 +13,8 @@ fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/19
 sha256_fonte: "e24437de9df52a6607b28026815435fe5e96841979aa6f6aabec52c94d6c4b2d"
 sha256_texto: "b028eb1b519ed40076d43f008d65b3c643aefccf7dd53dc856759d577b987fab"
 baixado_em: "2026-10-30"
+situacao: "Revogada pela Lei nº 8888"
+revogada: true
 ---
 
 # Lei nº 8.485, de 04 de outubro de 1995

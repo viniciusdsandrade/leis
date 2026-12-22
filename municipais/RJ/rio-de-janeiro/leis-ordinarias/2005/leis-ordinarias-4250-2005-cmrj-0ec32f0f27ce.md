@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/0E
 sha256_fonte: "9315bb717421e641495147cf4f274f591ad0a4ad960594a09fdb1aece618d22e"
 sha256_texto: "18db737d3d341904e9aeaf0715045ee52acbf61d1a57964dd2089f4d46a095a5"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 4250, de 16 de dezembro de 2005

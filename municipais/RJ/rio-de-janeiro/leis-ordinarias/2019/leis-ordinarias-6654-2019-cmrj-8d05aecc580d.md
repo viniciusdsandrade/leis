@@ -16,6 +16,7 @@ sha256_fonte: "1f9b4bb4372fc426523a3d5d5853f3e11136d2486de6d3c47fe4d1d1a98b2d42"
 sha256_texto: "b285fc6b1f94cdcbf39a5efefedb60303facd2762afa2ab201b195d744772e4e"
 baixado_em: "2026-10-29"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Ordinária nº 6654, de 15 de outubro de 2019

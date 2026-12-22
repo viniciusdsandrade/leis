@@ -16,6 +16,7 @@ sha256_fonte: "95893826eb06b9e313308c9ca418ada7998aa4b050f2c6cf32c798abb42dae87"
 sha256_texto: "ce0378c368eacef3ce5f15da44e087e8ef6f0d1a7cee30965295866f6b6179a8"
 baixado_em: "2026-10-29"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Ordinária nº 5784, de 19 de agosto de 2014

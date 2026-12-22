@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/41
 sha256_fonte: "c789c499329643c16be71924b9940c2813eb0ecc2e715775af36480f48cea4d4"
 sha256_texto: "5520739eb61a6974f95fce9b40dabaa0c20cf6cb83e36ee8e99c9895ccd54c8f"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 4544, de 12 de julho de 2007

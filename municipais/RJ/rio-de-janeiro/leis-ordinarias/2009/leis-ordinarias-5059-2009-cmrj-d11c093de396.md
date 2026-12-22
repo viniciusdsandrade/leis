@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/D1
 sha256_fonte: "fa00db01c51a6d3d01f668afc850ca573f05d34edefdd398e36ee8234f41081d"
 sha256_texto: "e37690a02775b150fc84c196573d4ba1a07c47e8397f385b5c1a632817150b5d"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 5059, de 29 de junho de 2009

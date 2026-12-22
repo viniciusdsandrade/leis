@@ -16,6 +16,7 @@ sha256_fonte: "58a0bee507ed1c5d60e22b8660fb8569c10262d91ebb64f6e6fd0e3986d3ef6f"
 sha256_texto: "7502da60efef89f593f684fdb67850323f84bb2668ca94b6f8e002aa86c982b3"
 baixado_em: "2026-10-29"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Ordinária nº 4576, de 18 de setembro de 2007

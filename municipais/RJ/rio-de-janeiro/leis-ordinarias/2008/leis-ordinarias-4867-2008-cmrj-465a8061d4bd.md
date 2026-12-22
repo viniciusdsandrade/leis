@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/46
 sha256_fonte: "ef53168cdb0f85cd7dcdbb3f46531ca20456382f4900af8085a0c9b78189eaaf"
 sha256_texto: "5313784f72adf0088d88f031ae9cab42c8159b7762ab4fcd08be74752fee768d"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 4867, de 8 de julho de 2008

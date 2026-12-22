@@ -13,6 +13,8 @@ fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/19
 sha256_fonte: "0f4a282e2ea0e848852b199b85186ebb12310c9b60116b99fc4935d455f1183f"
 sha256_texto: "77747549fe367f09907cba6b7231265c127916473b71bbf6af1f284d27c638ba"
 baixado_em: "2026-10-30"
+situacao: "Revogada pela Lei 6306"
+revogada: true
 ---
 
 # Lei nº 2.913, de 11 de outubro de 1963

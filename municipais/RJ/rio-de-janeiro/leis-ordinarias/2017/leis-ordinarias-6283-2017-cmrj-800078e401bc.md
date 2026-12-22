@@ -16,6 +16,7 @@ sha256_fonte: "a18d18b40f223d1a8114d1c7bf339433c6a7853276e264c5ec5fce71843fd10e"
 sha256_texto: "03877ebfdbe39ed60c5aa3053915be62fba42d3ac003bd13f2954eeab02ce7f9"
 baixado_em: "2026-10-29"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Ordinária nº 6283, de 21 de novembro de 2017

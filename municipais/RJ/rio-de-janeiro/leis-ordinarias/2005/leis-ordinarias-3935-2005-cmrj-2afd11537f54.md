@@ -16,6 +16,7 @@ sha256_fonte: "6d057d23063b0aaf462350e52e03880f43cda4fda87e86547069d2d532e23a54"
 sha256_texto: "9eeafd6d0a25f761b6e0874f3dbf5a0a40e0a686a84342c92d4f9860e047c1a1"
 baixado_em: "2026-10-29"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Ordinária nº 3935, de 15 de março de 2005

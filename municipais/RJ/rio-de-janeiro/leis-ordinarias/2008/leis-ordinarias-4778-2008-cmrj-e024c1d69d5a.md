@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/E0
 sha256_fonte: "ba4a38cd47072b6afeb2301ce532b0d706a602659e40bb93059346e1e19e7304"
 sha256_texto: "c62a557d4e84591d6082e7cfdfc2799a9d54cf671d8927c3eac24c0fd3bb62e8"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 4778, de 30 de janeiro de 2008

@@ -16,6 +16,7 @@ sha256_fonte: "948c8ad147d20744ff679a45481fefad9eeac6e549b2f631a4866d281f0d9e50"
 sha256_texto: "a79cd87dcd6177c0a66e8e187a0fe68d2372269a31cdc27fadb96afc3875b8b0"
 baixado_em: "2026-10-28"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Complementar nº 219, de 19 de agosto de 2020

@@ -13,6 +13,8 @@ fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/19
 sha256_fonte: "f4c5cd1b2398c8e5fe6146b73e833a8884e9e16e58886492b1afa39443e99e21"
 sha256_texto: "7d975ae126b23171e29c762ec1be56744f76dd188c8ab0e6e280838a5df07916"
 baixado_em: "2026-10-30"
+situacao: "Revogada pela Lei nº 8244 de 2/1/95"
+revogada: true
 ---
 
 # Lei nº 6.524, de 13 de junho de 1991

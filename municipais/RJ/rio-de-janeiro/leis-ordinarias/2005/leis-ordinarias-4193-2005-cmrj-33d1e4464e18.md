@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/33
 sha256_fonte: "b7ca58de2994e5243ce5ab2ae3887e2d3ac8ea1c3e8a71e4b9429cbc1831b1ca"
 sha256_texto: "08acdacd90bae018b97c437b6a5f1066cea909e01ac2d5c612ccbac2fe2e9bc6"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 4193, de 29 de setembro de 2005

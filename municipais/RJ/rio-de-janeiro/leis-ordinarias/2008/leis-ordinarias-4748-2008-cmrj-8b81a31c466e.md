@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/8B
 sha256_fonte: "f60aeb4c209a666f1dcce1acf5c58bb091c89ba4adf1fd9504900ce533e8d554"
 sha256_texto: "4bd8ee669183d1dd5a522eb737c488b19c357ea25cdb5b94f8d7518b1319ca7a"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 4748, de 8 de janeiro de 2008

@@ -16,6 +16,7 @@ sha256_fonte: "2165073cb057892a9b0ef1f402cc146d46cf0f039e6ace6c8de2d880d951ba97"
 sha256_texto: "aff2796bb43fc976a6f089039458dd7928f718b43cf989f31663ef830a1b14e8"
 baixado_em: "2026-10-28"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Complementar nº 177, de 5 de setembro de 2017

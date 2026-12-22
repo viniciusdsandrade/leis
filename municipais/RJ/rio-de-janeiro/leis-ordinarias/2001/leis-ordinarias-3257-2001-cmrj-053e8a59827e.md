@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/05
 sha256_fonte: "b151c53dcbae7b62d7f0bece6b8cb237a3dc23bd0087df1d6efbbe380dcbb4e2"
 sha256_texto: "b30c848e92bb4fe9fdeef52b77cc97c83e4dd1f60ba975e05e176aac393ce443"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 3257, de 23 de julho de 2001

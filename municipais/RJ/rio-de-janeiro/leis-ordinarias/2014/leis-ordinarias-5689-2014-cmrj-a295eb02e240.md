@@ -16,6 +16,7 @@ sha256_fonte: "0c65fcaf8ceba70787c3e8ca8b0e5e9d5d0b147eb1496553f097ce069e6a01d6"
 sha256_texto: "78b694f927c9c642526b6c4631d3c8255dd34ca54f593f97c20d5aa78cb9a019"
 baixado_em: "2026-10-29"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Ordinária nº 5689, de 24 de março de 2014

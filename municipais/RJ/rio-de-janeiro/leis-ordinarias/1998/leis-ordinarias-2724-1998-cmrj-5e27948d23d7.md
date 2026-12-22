@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/5E
 sha256_fonte: "bc14d9eacdbceac1be73f6f682326681f69d6ce62a2d9b782a08819fbcc13d76"
 sha256_texto: "774099d4bcc7b8e2744e211bb6b7fcbf03ee49ee5d30b12c4d4c69371b0b33f4"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 2724, de 14 de dezembro de 1998

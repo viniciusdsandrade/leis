@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/9A
 sha256_fonte: "9b178e811caabd13bb7d25d70382b090b1f319c79359fd25f0096b6783c22ffb"
 sha256_texto: "0276c8cdc850d4d555ae0b3c2bdcba886f94e144705feb8a195df8fd743ce742"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 5086, de 29 de setembro de 2009

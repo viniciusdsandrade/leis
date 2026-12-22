@@ -9,6 +9,8 @@ versao_texto: "texto do Portal de Legislação da Bahia"
 publicacao: ""
 fonte: "https://www.legislabahia.ba.gov.br/documentos/lei-no-3468-de-17-de-maio-de-1976"
 baixado_em: 2026-10-13
+situacao: "Revogada pelo art. 66 da Lei nº 6.915, de 10 de novembro de 1995"
+revogada: true
 ---
 # Lei Ordinária nº 3468, de 17/05/1976
 

@@ -16,6 +16,7 @@ sha256_fonte: "b8cf5bc274f085ba30dc00818c47c7b930cc3d0053c1e43ea8ebacd0c8d66842"
 sha256_texto: "f94a3f5a1d818517dd8f3a77c83ce090a2fc6186dec0a78d17ac5cfa47070b6f"
 baixado_em: "2026-10-29"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Ordinária nº 4240, de 17 de novembro de 2005

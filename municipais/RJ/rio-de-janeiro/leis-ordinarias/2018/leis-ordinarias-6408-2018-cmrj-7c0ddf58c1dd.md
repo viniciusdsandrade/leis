@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/7C
 sha256_fonte: "5c14f3be9645acf79735549f2c44b0358c633b390f2af35e0fea4b261b27fe37"
 sha256_texto: "828604068c0d86781148228f8a64d8115b6045fcfca01c9494f727ada0436c3d"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 6408, de 12 de setembro de 2018

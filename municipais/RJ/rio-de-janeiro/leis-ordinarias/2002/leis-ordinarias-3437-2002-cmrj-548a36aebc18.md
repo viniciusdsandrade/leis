@@ -16,6 +16,7 @@ sha256_fonte: "3ce2943d18dd8d0a97f2a1b8d2af6faeac589d00abe5c2cad07d4e3f992502f9"
 sha256_texto: "70597ca36147acf7f6df6d5c3bd0ece841832a90469dcf0b1427707bdfb46430"
 baixado_em: "2026-10-29"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Ordinária nº 3437, de 19 de setembro de 2002

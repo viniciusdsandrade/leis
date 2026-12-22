@@ -16,6 +16,7 @@ sha256_fonte: "2c9b15a71e919f7241bfdf58d52f9cd60410bcbf490a0dabb3dfeeab81a3229e"
 sha256_texto: "36d64cd4117821e45c0a52cfbaba4dfcc773f31096b5af2f4cd36003d9a71b44"
 baixado_em: "2026-10-29"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Ordinária nº 3888, de 29 de dezembro de 2004

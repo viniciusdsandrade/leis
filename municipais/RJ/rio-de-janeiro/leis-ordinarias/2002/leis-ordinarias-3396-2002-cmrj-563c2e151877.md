@@ -16,6 +16,7 @@ sha256_fonte: "9e7849874d378d4968142e7ab6ca5eb2132dbd3e939920f2e18849307c678fdf"
 sha256_texto: "a8f516bf2edd25c541cfc12cfa730e2ee479b93cdd6ba30eb5ed4f1a1c126881"
 baixado_em: "2026-10-29"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Ordinária nº 3396, de 15 de maio de 2002

@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/03
 sha256_fonte: "18d4a29e37d5877b4d62e29081da07582572a1fd734e0b7290e3bd8c1b00273c"
 sha256_texto: "ba8ce720d61fd1dcb2a4e04f1271cee1fa4d00889acd8f55a72ecd1844c49be5"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 4013, de 20 de abril de 2005

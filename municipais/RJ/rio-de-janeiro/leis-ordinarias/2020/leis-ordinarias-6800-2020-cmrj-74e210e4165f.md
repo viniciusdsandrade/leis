@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/74
 sha256_fonte: "1684d82282e7873bfc6368a6ed669c908cdb8e1a0ea99fce6060bee2db6c58f5"
 sha256_texto: "c0163e947267a3f1740fef3fd7d9b8f66b822e68889c63c88b24d73a7d042a96"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 6800, de 5 de novembro de 2020

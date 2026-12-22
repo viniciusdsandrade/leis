@@ -16,6 +16,7 @@ sha256_fonte: "0e757443fa51de3b4dcb4ee24aea575fe721d2cde453e0c7ba01393c12fd2513"
 sha256_texto: "6a1e32c26cad97b9039868ce0704feb105eda661b001241b1f7c84b16efc16c3"
 baixado_em: "2026-10-29"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Ordinária nº 3737, de 27 de abril de 2004

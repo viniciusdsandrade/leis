@@ -9,6 +9,8 @@ versao_texto: "texto do Portal de Legislação da Bahia"
 publicacao: ""
 fonte: "https://www.legislabahia.ba.gov.br/documentos/lei-no-7978-de-05-de-dezembro-de-2001"
 baixado_em: 2026-10-13
+situacao: "Revogado pela Lei nº 11.376 , de 05 de fevereiro de 2009"
+revogada: true
 ---
 # Lei Ordinária nº 7978, de 05/12/2001
 

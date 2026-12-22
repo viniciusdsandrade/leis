@@ -16,6 +16,7 @@ sha256_fonte: "79e98b7d50a9a5db5d354b06a6a04268c81744669e74039739b2835e9e0293d2"
 sha256_texto: "7ff044aec1017717f7b134a040971e5ba027e8f7a948165dd8895b339fa90afd"
 baixado_em: "2026-10-29"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Ordinária nº 4037, de 11 de maio de 2005
