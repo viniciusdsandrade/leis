@@ -15,7 +15,8 @@ import sys
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from comum import AVISO_OCR_COLUNAS, decodificar, documento_para_md, normalizar_chave, ocr_disponivel, sem_html, yaml_str
 from robots_txt import RedeConformeRobots
-from granularidade_sapl import EPIGRAFE, EPIGRAFES_ANTIGAS, alertas_multiplos_atos, alertas_outras_publicacoes, classe, numero_base
+from granularidade_sapl import (EPIGRAFE, EPIGRAFES_ANTIGAS, alertas_multiplos_atos, alertas_outras_publicacoes, classe, normal,
+                                numero_base)
 
 RAIZ = Path(__file__).resolve().parent.parent / "municipais"
 FONTES = [("Lapa", "PR", "sapl.lapa.pr.leg.br"),
@@ -268,9 +269,18 @@ ROTULO_ARTIGO_OCR = re.compile(r"(?i)\b(?:Art(?:igo)?|Atigo|Arigo|Artgo)\W{0,3}(
 FORMULA_DE_PROMULGACAO = re.compile(r"(?i)promulg|decreta|resolve|sancion|seguinte\s+(?:lei|decreto|resolu)")
 
 
+# Natal: o rótulo do primeiro artigo sem o número ("Art º- Fica"), sem "Art." ("1º- Fica"), sem o "r" ("At. 1o -") ou
+# com dois pontos ("Art.. 1º -"). Vale no começo do parágrafo, depois da fórmula e com o Art. 2º em seguida.
+PRIMEIRO_ROTULO_COM_DEFEITO = re.compile(
+    r"(?ism)(?:seguinte\s+(?:lei|decreto|resolução)|decreta|resolve|promulg\w+)[^\n]{0,40}\n+(?:#[^\n]*\n+)*"
+    r"\W{0,4}(?:A(?:rt|t)\W{0,3}(?:1\s*)?[º°o]|1\s*[º°])\s*[-–—](?=.*?^\W{0,4}Art\W{0,3}2\s*[º°o])")
+
+
 def corpo_integral_reconhecivel(corpo, emenda=False):
     # "Arti. 1º" e "Art . 1°" são erros de digitação da fonte; "Art. 10" e "Art. 12" não são o primeiro artigo
     if re.search(r"art(?:i|igo)?\s*\.?\s*1(?:[º°o]|\b)|art(?:igo|\.)\s*[úu]nico", corpo, re.I):
+        return True
+    if PRIMEIRO_ROTULO_COM_DEFEITO.search(corpo):
         return True
     if corpo.startswith("> Texto obtido por OCR"):
         rotulo = ROTULO_ARTIGO_OCR.search(corpo)
@@ -302,6 +312,59 @@ def texto_de_outra_norma(host, identificador):
     if not TEXTO_DE_OUTRA_NORMA.exists():
         return None
     return json.loads(TEXTO_DE_OUTRA_NORMA.read_text()).get(host, {}).get(str(identificador))
+
+
+FICHAS_CONFERIDAS = Path(__file__).resolve().parent / "dados/sapl-fichas-conferidas.json"
+
+
+def ficha_conferida(host, identificador):
+    """O que a conferência decidiu sobre a ficha com número, data ou anexo errado ({} quando não há nada a mudar).
+
+    `retida` deixa a norma fora; `numero`, `data` e `ementa` trocam o que a ficha traz, com o motivo em
+    `observacao_numero` e `observacao_data`; `recorte` ({"de", "ate"}) tira o ato de um anexo com outros atos;
+    `epigrafes_conferidas` são os números de outras normas que o anexo traz sem ser outro ato."""
+    if not FICHAS_CONFERIDAS.exists():
+        return {}
+    return json.loads(FICHAS_CONFERIDAS.read_text(encoding="utf-8")).get(host, {}).get(str(identificador)) or {}
+
+
+def com_a_ficha_conferida(norma, conferida):
+    """A ficha com o número, a data e a ementa da conferência; o título do SAPL acompanha, e a original não muda."""
+    nova = {**norma, **{c: conferida[c] for c in ("numero", "data", "ementa") if c in conferida}}
+    if "numero" in conferida:
+        milhar = f"{int(conferida['numero']):,}".replace(",", ".")
+        nova["__str__"] = re.sub(r"(?i)(n[º°o.]+\s*)\d[\d.]*", lambda m: m[1] + milhar, nova["__str__"], count=1)
+    if "data" in conferida:
+        nova["__str__"] = titulo_com_data(nova["__str__"], conferida["data"])
+    return nova
+
+
+def sem_ponto_de_milhar(numero):
+    """"7.318" é 7318: o ponto deixaria a norma fora da ordem e um espaço no nome do arquivo."""
+    return re.sub(r"(?<=\d)\.(?=\d{3}(?!\d))", "", str(numero))
+
+
+def ementa_confirmada(ementa, corpo):
+    """A ementa da ficha quando o texto a confirma, ou "": há fichas com a ementa de outra norma.
+
+    Confirma quando 60% das palavras de quatro letras ou mais estão no texto. A conta ignora acentos e espaços, que a
+    ficha, o PDF e o OCR trazem diferentes."""
+    ementa = " ".join(sem_html(ementa or "").split())
+    junto = re.sub(r"[\W_]+", "", normal(corpo))
+    palavras = [p for p in re.findall(r"[^\W_]+", normal(ementa)) if len(p) >= 4]
+    return ementa if palavras and sum(p in junto for p in palavras) >= 0.6 * len(palavras) else ""
+
+
+def recortar_entre(corpo, de=None, ate=None):
+    """O ato de um anexo que traz outros atos: de `de` (inclusive) até `ate` (exclusive), que aparecem uma vez só."""
+    for marca in filter(None, (de, ate)):
+        if corpo.count(marca) != 1:
+            raise RuntimeError(f"recorte da ficha conferida: {corpo.count(marca)} ocorrências de {marca!r} no anexo; rever")
+    inicio = corpo.index(de) if de else 0
+    fim = corpo.index(ate) if ate else len(corpo)
+    if fim <= inicio:
+        raise RuntimeError("recorte da ficha conferida: o fim vem antes do começo; rever")
+    return corpo[inicio:fim].strip()
 
 
 def motivo_retencao(cache, identificador, bruto):
@@ -347,6 +410,41 @@ def data_da_epigrafe(corpo, norma):
     if str(data.year) != str(norma["ano"]) or not 0 <= (publicacao - data).days <= 60:
         return None
     return data.isoformat()
+
+
+# SAPLs em que a ficha da lei antiga traz a data da publicação no lugar da data da lei. Em Natal, as leis de 1961 a 1973 e
+# de 1989 fecham com o Prefeito ("Prefeitura Municipal de Natal, 20 de julho de 1962"), saem no Diário Oficial dias depois,
+# e é com a data do fecho que as outras leis as citam (13 citações contra 1).
+FECHO_DO_PREFEITO = {"sapl.natal.rn.leg.br": r"PREFEITURA MUNICIPAL D[EO] NATAL|PALACIO FEL\w+ CAM\w+"}  # "Felipe câmarao", "Feliep Camrao"
+DATA_NA_NOTA = re.compile(r"\d\s*/\s*\d{1,2}\s*/|\d\s*[º°O]?\s+DE\s+[A-Z]+\s+(?:DE\s+)?\d")
+
+
+def traz_a_data(texto, data_iso):
+    """A data está escrita no texto (em maiúsculas e sem acento), por extenso ou em algarismos?"""
+    d = dt.date.fromisoformat(data_iso)
+    mes = normal(MESES_PT[d.month - 1])
+    return bool(re.search(rf"\b0?{d.day}\s*[º°O]?\s*(?:DE\s+)?{mes}\s*(?:DE\s+)?{d.year // 1000}\.?{d.year % 1000:03d}\b"
+                          rf"|\b0?{d.day}\s*/\s*0?{d.month}\s*/+\s*(?:{d.year}|{d.year % 100:02d})\b", texto))
+
+
+def data_da_sancao(host, corpo, norma):
+    """A data do fecho do Prefeito, quando a ficha traz no lugar dela a da publicação; None quando não é o caso.
+
+    O fecho tem de ser de 1 a 60 dias antes, e nem a ficha nem a nota do fim do texto podem dizer que a publicação foi em
+    outro dia: a nota traz a data da ficha ("Públicado no D.O de 28/12/61.") ou não traz data ("Públicado no D.O").
+    """
+    lugar, data = FECHO_DO_PREFEITO.get(host), norma.get("data") or ""
+    if not lugar or not data:
+        return None
+    texto = normal(corpo)
+    notas = [nota for nota in re.findall(r"\bPUBLIC[^\n]{0,60}", texto) if DATA_NA_NOTA.search(nota)]
+    if norma["data_publicacao"] != data if norma.get("data_publicacao") else notas and not any(traz_a_data(nota, data) for nota in notas):
+        return None
+    fechos = [data_de_fecho(m) for m in re.finditer(rf"(?:{lugar})[^\n]{{0,40}}?\b(\d{{1,2}})\s*[º°O]?\s*(?:DE\s+)?([A-Z]+)\s+(?:DE\s+)?(\d\.?\d{{3}})\b", texto)]
+    if not fechos or not fechos[-1]:
+        return None
+    dias = (dt.date.fromisoformat(data) - dt.date.fromisoformat(fechos[-1])).days
+    return fechos[-1] if 1 <= dias <= 60 else None
 
 
 def titulo_com_data(titulo, data_iso):
@@ -609,7 +707,7 @@ def mes_por_extenso(palavra):
 
 def data_de_fecho(m):
     try:
-        return dt.date(int(m[3]), mes_por_extenso(m[2]) or 0, int(m[1])).isoformat()
+        return dt.date(int(m[3].replace(".", "")), mes_por_extenso(m[2]) or 0, int(m[1])).isoformat()
     except ValueError:
         return None
 
@@ -842,6 +940,10 @@ def executar(fontes, rps, modo="organicas", max_documentos=0, ano_filtro=None, s
                     indice.extend(d["results"])
                     for n in d["results"]:
                         try:
+                            ficha = n  # a do cadastro; `n` pode vir corrigida pela conferência
+                            conferida = ficha_conferida(host, n["id"])
+                            if conferida:
+                                n = com_a_ficha_conferida(n, conferida)
                             emenda = "emenda" in tipo["descricao"].lower()
                             categoria, tipo_canonico = categoria_norma(tipo["descricao"], n)
                             identity = f"https://{host}/norma/{n['id']}"
@@ -873,6 +975,10 @@ def executar(fontes, rps, modo="organicas", max_documentos=0, ano_filtro=None, s
                             b = obter(url, fonte)
                             if troca and hashlib.sha256(b).hexdigest() != troca["sha256_fonte"]:
                                 raise RuntimeError("PDF de outra norma registrado mudou na fonte; revisar a troca")
+                            if conferida and hashlib.sha256(b).hexdigest() != conferida["sha256_fonte"]:
+                                raise RuntimeError("o anexo da ficha conferida mudou na fonte; refazer a conferência")
+                            if conferida.get("retida"):
+                                raise RuntimeError("ficha conferida e retida: " + conferida["retida"])
                             retencao = motivo_retencao(cache, n["id"], b)
                             if retencao:
                                 raise RuntimeError("fonte retida para revisão de integralidade: " + retencao)
@@ -885,6 +991,10 @@ def executar(fontes, rps, modo="organicas", max_documentos=0, ano_filtro=None, s
                             if motivo:
                                 raise RuntimeError(motivo)
                             notas_texto = [nota_recorte] if nota_recorte else []
+                            if conferida.get("recorte"):
+                                corpo = recortar_entre(corpo, **conferida["recorte"])
+                            if conferida.get("nota_do_texto"):
+                                notas_texto.append(conferida["nota_do_texto"])
                             if host == "sapl.campinas.sp.leg.br":
                                 corpo, notas_texto = limpar_carimbo_campinas(corpo)
                                 if pagina_do_diario_oficial_campinas(corpo):
@@ -913,7 +1023,8 @@ def executar(fontes, rps, modo="organicas", max_documentos=0, ano_filtro=None, s
                                 raise RuntimeError("o anexo não abre com a epígrafe da própria norma; conferir a identidade do documento")
                             if troca:
                                 notas_texto.append(troca["nota"])
-                            granularidade = alertas_multiplos_atos(corpo, tipo["descricao"], n["numero"])
+                            granularidade = [a for a in alertas_multiplos_atos(corpo, tipo["descricao"], n["numero"])
+                                             if a["epigrafe_diversa"][1] not in conferida.get("epigrafes_conferidas", ())]
                             outras_publicacoes = alertas_outras_publicacoes(corpo)
                             if outras_publicacoes:
                                 raise RuntimeError("possível aviso/extrato de outra publicação no anexo; revisar: " + json.dumps(outras_publicacoes, ensure_ascii=False))
@@ -932,9 +1043,9 @@ def executar(fontes, rps, modo="organicas", max_documentos=0, ano_filtro=None, s
                                 pulado += 1
                                 continue
                             data = n.get("data") or ""
-                            data_cadastro = "" if n.get("data_do_fecho") else data
+                            data_cadastro = "" if n.get("data_do_fecho") else ficha.get("data") or ""
                             ano_documento = str(n["ano"])
-                            observacao_data = ""
+                            observacao_data = conferida.get("observacao_data", "")
                             if host == "sapl.lapa.pr.leg.br" and n["id"] == 3799:
                                 if "Edifício da Câmara Municipal da Lapa, em 4 de abril de 1990" not in corpo:
                                     raise RuntimeError("assinatura da lei orgânica Lapa não confirmada")
@@ -956,8 +1067,12 @@ def executar(fontes, rps, modo="organicas", max_documentos=0, ano_filtro=None, s
                                 data = corrigida
                                 observacao_data = (f"Data da epígrafe no texto integral, confirmada pela publicação em {n['data_publicacao']}; "
                                                    f"o cadastro SAPL traz {data_cadastro}.")
+                            sancao = None if observacao_data else data_da_sancao(host, corpo, n)
+                            if sancao:
+                                data = sancao
+                                observacao_data = "Data do fecho do Prefeito no texto integral; a ficha do SAPL traz a da publicação."
                             ano = data[:4] if data else ano_documento
-                            numero = str(n["numero"])
+                            numero = sem_ponto_de_milhar(n["numero"])
                             titulo = n["__str__"]
                             meta = {"titulo": titulo, "tipo": tipo_canonico, "tipo_na_fonte": tipo["descricao"],
                                     "numero": numero, "data": data, "municipio": nome, "uf": uf,
@@ -965,6 +1080,17 @@ def executar(fontes, rps, modo="organicas", max_documentos=0, ano_filtro=None, s
                                     "fonte": identity, "fonte_texto": url,
                                     "sha256_fonte": hashlib.sha256(b).hexdigest(), "sha256_texto": digest,
                                     "baixado_em": dt.date.today().isoformat()}
+                            ementa = ementa_confirmada(n.get("ementa"), corpo)
+                            if ementa:  # entre a data e o município, como nas outras coleções
+                                itens = list(meta.items())
+                                lugar = list(meta).index("municipio")
+                                meta = dict(itens[:lugar] + [("ementa", ementa)] + itens[lugar:])
+                            if conferida.get("observacao_numero"):
+                                if numero != sem_ponto_de_milhar(ficha["numero"]):
+                                    meta["numero_no_cadastro"] = str(ficha["numero"])
+                                meta["observacao_numero"] = conferida["observacao_numero"]
+                            if data == data_cadastro and observacao_data:
+                                meta["observacao_data"] = observacao_data
                             if data != data_cadastro:
                                 meta["data_no_cadastro"] = data_cadastro
                                 meta["observacao_data"] = observacao_data

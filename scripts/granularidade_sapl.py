@@ -9,8 +9,8 @@ import unicodedata
 EPIGRAFE = re.compile(
     r"^(?:\s*[*#]+\s*)?"
     r"(?P<tipo>EMENDA(?:\s+[AÀ]\s+(?:LEI\s+ORG[ÂA]NICA|LOMAN))?|"
-    r"LEI(?:\s+(?:COMPLEMENTAR|MUNICIPAL|PROMULGADA))?|DECRETO(?:\s+(?:LEGISLATIVO|MUNICIPAL))?|PORTARIA|RESOLU[ÇC][ÃA]O)"
-    r"\s+(?:N(?:[.º°Oo\s])*\s*)?(?P<numero>\d[\d.]*(?:-[A-Z])?)"
+    r"LEI(?:\s+(?:COMPLEMENTAR|MUNICIPAL|ORDIN[ÁA]RIA|PROMULGADA))?|DECRETO(?:\s+(?:LEGISLATIVO|MUNICIPAL))?|PORTARIA|RESOLU[ÇC][ÃA]O)"
+    r"\s+(?:N(?:[.:º°Oo\s])*\s*)?(?P<numero>\d[\d.]*(?:-[A-Z])?)"
     r"(?:\s*/\s*\d{2,4}\b|\s*[,–—-]?\s+DE\s+\d{1,2}(?:[º°])?(?:\s|/))",
     re.I | re.M)
 # Livros de leis antigos (Campinas, 1890 a 1948): a epígrafe não tem data; vem com a ementa entre
