@@ -487,6 +487,28 @@ def ler_blobs(repo, blobs, limite=LIMITE_CABECALHO, inteiros=frozenset()):
             raise RuntimeError(f"git cat-file terminou com código {proc.returncode}")
 
 
+SEM_O_ANEXO = "O ato remete a um anexo que a página da fonte não traz (projeto, orçamento, planta, tabela, estatuto ou regulamento)."
+# O registro guarda o motivo nas palavras da revisão que achou a lacuna; quem lê a norma precisa saber só o que falta.
+MOTIVOS_LEGIVEIS = [(re.compile(padrao, re.I), frase) for padrao, frase in (
+    (r"Suplemento próprio (?:referido|baixado) pelo decreto ausente|Comando proprio remete a anexo deste decreto|Aprovação própria aponta suplemento|"
+     r"Projeto, planta ou especificações próprias|Aprovação de objeto identificado sem reprodução|Tabela ou relação própria determinada pelo decreto|"
+     r"Relação própria que determina a alteração da tabela|Anexo próprio referido pelo normativo ausente", SEM_O_ANEXO),
+    (r"Ponteiro (?:bibliográfico|CLBR)", "No lugar de um anexo, a fonte traz só a indicação de onde ele foi publicado (volume e página da Coleção das Leis)."),
+    (r"Marcador editorial explícito", "A fonte troca um trecho do ato por uma nota editorial."),
+    (r"Relação prometida pelo comando próprio substituída por pontilhado", "A fonte traz pontilhado no lugar de uma relação de nomes ou dados do ato."),
+    (r"Objeto gráfico (?:do regulamento )?próprio", "O ato remete a desenhos ou modelos que a página da fonte não traz."),
+    (r"Aprovação própria de documento sem remissão explícita", "O ato aprova um documento que a página da fonte não traz; falta conferir se ele foi publicado junto."),
+    (r"Objeto próprio aprovado: representação integral|Remissão a anexo próprio sem representação identificada",
+     "O ato aprova ou cita um anexo que não foi achado no texto da fonte; falta conferir."),
+    (r"Aviso explícito de material não reproduzido|Objeto próprio aprovado: aviso explícito de omissão", "A fonte avisa que uma parte do ato não foi reproduzida na página."),
+    (r"Alerta conservador de renderização", "A conversão de uma lista ou de um quadro da página ainda não foi conferida."),
+)]
+
+
+def motivo_legivel(motivo):
+    return next((frase for padrao, frase in MOTIVOS_LEGIVEIS if padrao.match(motivo)), motivo)
+
+
 def ler_pendencias(repo, itens):
     """{caminho: motivo} do registro de pendências de integralidade."""
     pendentes = {}
@@ -499,7 +521,7 @@ def ler_pendencias(repo, itens):
             continue
         for p in dados.get("pendentes", []) if isinstance(dados, dict) else []:
             if isinstance(p, dict) and isinstance(p.get("path"), str):
-                pendentes[p["path"]] = str(p.get("motivo") or p.get("estado") or "integralidade não validada")[:400]
+                pendentes[p["path"]] = motivo_legivel(str(p.get("motivo") or p.get("estado") or "integralidade não validada"))[:400]
     return pendentes
 
 
