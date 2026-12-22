@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 371, de 28 de janeiro de 2026
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 Estado de Roraima Amazânia: patrimâni.o dos brasa.leitos"
 
 LEI COMPLEMENTAR NQ 371, DE 28 DE JANEIRO DE 2026
@@ -23,7 +25,7 @@ O GOVERNADOR DO ESTADO DE RORAIMA Façosaber que a AssembleiaLegislativa aprovou
 
 Art. le A Lei Complementar nQ 257, de 24 de julho de 2017 passa a vigorar com a seguinte redação: Art. le 0 efetivo do Corpo de Bombeiros Mi.l.i.tar do Estado de Rorai.mafi.ca di.atribuído. quanto aos seus postos e graduações, de acordo com os quanta.tati.vos constantes do Anexo {Jni.co desta Lei Complementar." (NR}
 
-Art. 2Q Fica acrescido o Anexo Unico à Lei. Complemenl:ar n9 257. de 2017, com a di.atribuição do efetivo do Corpo de Bombeiros Militar do Estado de Roraima.
+Art. 2º Fica acrescido o Anexo Unico à Lei. Complemenl:ar n9 257. de 2017, com a di.atribuição do efetivo do Corpo de Bombeiros Militar do Estado de Roraima.
 
 Art. 3e Ficamrevogadosos incisos l a Vll do art le da Lei Complementar nQ 257 de 2017
 

@@ -13,24 +13,39 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.305, de 31 de dezembro de 2025
 
-bt:{/{3RK - 2065196$ - Leí Ordinê!"ia
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Estado de Roraima ''Álna â tia: património dos brasileiros" Lri x'd.3QS , nE'3x OE nXZZÜBxo DX 2025.
+VUI INGULO, 17.60 StI/GRR - 20651965 - Lei Ordinária
 
-dílspaedsabreeaExccUlvo. em cülnissão no âmbito da adminisaação
+Estado de Roraima
 
-O GO'çURN:\DOR DO ESTADODEROitAIMA Faço saber que a Assembleia Legislativa aprovou e eu sanciona a seguinte Lei
+"Amazônia: patrimônio dos brasileiros"
 
-comissão, constantes do Anexo Único desta lei. da administração díreta da Poder Executivo, os cargos em
+LEIN°2305, DE 31 DE DEZEMBRO DE 2025. Dispõe sobre a criação de cargos em comissão no âmbito da administração direta do Poder Executivo.
 
-do Poder Execllti aa ila fama do -- ' gos om criados serão distribuídos ou remandaíios por ato do Chefe necesádadeda Adiúnisüaçãa. " ' 'ti, incisa u, aa Lei n" 498, de 19 de julho de 20-05,de acordo com a
+O GOVERNADOR DO ESTADO DE RORAIMA: Faço saber que a Assembleia Legislativa aprovou e eu sanciono a seguinte Lei:
 
-próprias do Poder Executivo despesasde6an$ates desta !ei c.orrerão à conta das dat:açõesorçamentárin
+**Art. 1°** Ficam criados, no âmbito da administração direta do Poder Executivo, os cargos em comissão, constantes do Anexo Único desta lei.
 
-Art. 3' Esta lei enfia em vigor na data de suapublicação.
+do Poder Escuro, a Parágrafo único. Os cargos ora criados serão distribuídos ou remanejados por ato do rende idos do ano do conte necessidade da Administração.
 
-ANE.XOÚNICO QUÁ.DRO OE CARGOS COIWISSION.ANOS
+**Art. 2°** As despesas decorrentes desta lei correrão à conta das dotações orçamentárias próprias do Poder Executivo.
 
-2Ü651965v2
+**Art. 3º** Esta lei entra em vigor na data de sua publicação.
 
-httPs://seí.rr gav.bt7sei/canil'dador.Php?açao=documcnta.fmprímir-wBbhaçati.pligum=an ma..Vlsüelüa&Éddo rm nía 2Zng?937&inavistem.
+Palácio Senador Hélio Campos/RR, 3J de 2025.
+
+(assinatura eletrônica) • ANTONIO DENARIUM
+
+Governador do Estado de Roraima
+
+ANEXO ÚNICO
+
+QUADRO DE CARGOS COMISSIONADOS
+
+| CÓDIGO | CARGO | QUANTIDADE! VALOR | TOTAL |
+|---|---|---|---|
+| SUBSÍDIO SECRETÁRIO ADJUNTO |  | RS 22.829,00 R$ 297.948,00 |  |
+| 13101.0003371/2025.69 |  |  | 20651965v2 |
+
+https://sei.rrgov.br/sei/controlador.php?acao=documento\_imprimit\_web&acso\_orgem-arvore\_visuelzardid\_ documento=22592837&infra\_sistem.. 1/1

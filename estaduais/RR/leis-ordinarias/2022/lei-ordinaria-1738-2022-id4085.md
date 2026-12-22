@@ -13,74 +13,99 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 1.738, de 24 de novembro de 2022
 
-Estado de Roraima Amazânia: património dos brasileiros
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI Ne 1.738, DE 24 DE NOVEMBRO DE 2022
+-
 
-Autoriza o Poder Executivo a abrir ao Orçamento Fiscal do Estado, em favor da Fundação de Amparo à Pesquisa do Estado de Roraima - FAPERR,Crédito Especial por Anulação de Dotações Orçamentárias. no valor global de R$ 400.000,00 (quatrocentos mil reais), para os fins que especifica.
+Estado de Roraima
 
-O GOVERNADORDO ESTADO DERORAIMA: Faço saber que a AssembleiaLegislativaaprovou e eu sanciona a seguinte Lei:
+"Amazônia: patrimônio dos brasileiros"
 
-Art. le Ficao Poder Executivo autorizado a abrir ao Orçamento Fiscal do Estado(Leing 1.625,de 14 de janeirode 2022),em favor da Fundação de Amparo à Pesquisa do Estado de Roraima - FAPERR.Crédito Especial por Anulação de DotaçõesOrçamentárias, no valor globalde R$400.000,00 (quatrocentosmil reais),conforme detalhamentoconstante do anexo 1,desta Lei.
+LEI Nº 1.738, DE 24 DE NOVEMBRO DE 2022.
 
-Art. 2Q A presente abertura de Crédito Especialtem por finalidade atender ao disposto na Lei nQ 1.641, de 25 de janeiro de 2022, alterada pelo Art. ge da Lei n9 1.663, de 01 de abril de 2022
+atoriza o Poder Executivo a abrir ao Orçamento Fiscal tado, em favor da Fundação de Amparo à Pesquisa Estado de Roraima - FAPERR, Crédito Especial por Anulação de Dotações Orçamentárias no 400.000,00 (quatrocentos mil reais), para os fins que especifica.
 
-Art. 3e Os recursosnecessáriosà execuçãodo dispostono art. IQ decorrerão da abertura de Crédito Especial por Anulação de Dotações Orçamentárias, dentro da Secretaria de Estado da Agricultura. Desenvolvimentoe Inovação - SEADI, no valor global R$ 400.000,00(quatrocentos mil reais), constantes do anexo 11,desta Lei.
+O GOVERNADOR DO ESTADO DE RORAIMA:
 
-Art. 4g Esta Lei entra em vigor na data de sua Publicação
+Faço saber que a Assembleia Legislativa aprovou e eu sanciono seguinte Lei:
 
-Palácio Senador Hélio Campos/RR. 24 de novembro de 2022
+**Art. 1º** Fica o Poder Executivo autorizado a abrir ao Orçamento Fiscal do Estado (Lei n° 1.625, de 14 de janeiro de 2022), em favor da Fundação de Amparo à Pesquisa do Estado de Roraima - FAPERR, Crédito Especial por Anulação de Dotações Orçamentárias, no valor global de R$ 400.000,00 (quatrocentos mil reais), conforme detalhamento constante do anexo I, desta Lei.
 
-(assinatura eietrânica) ANTONIO DENARIUM Governador do Estado de Roraima
+**Art. 2º** A presente abertura de Crédito Especial tem por finalidade atender ao disposto na Lei n° 1.641, de 25 de janeiro de 2022, alterada pelo Art. 9ª da Leinº 1.663, de 01 de abril de 2022.
 
-ANEXOI
+**Art. 3º** Os recursos necessários à execução do disposto no art. 18, decorrerão da abertura de Crédito Especial por Anulação de Orçamentarias dente da secretaria de Estado da Agricultura, Desenvotvimento e
 
-f"- .R.{= A ?"""$v!! /r)í\"l"{ fí í=f'"''.!<=! B: 'Tívf"'\ K{)"7"'>'2-1 ,'$ q$=} 4R'{Í]4 f\f\'i H&€1j'>ÍI')'}
+- SEADI, no valor global R$ 400.000,00 (quatrocentos reais). constantes do anexo II, desta Lei.
 
-í.8 SEcieE.TmÂ nE lsl.;lno nÁ. AeaiCULm:b DE.STNVOLlmiTO rINOVAÇ.âo, . SE:ADI 18]Ü2 FU?ÇDÂÇÁO DE dual\RO ÀFESQIaSADQEST.\BODE ROR.AULA: Fj\FERIR
+**Art. 4º** Esta Lei entra em vigor na data de sua Publicação
 
-f05i'r'E: !al COTA ?J4RTEDQ lmm;o DE ?.ARmeI?AÇÃo Dos E$11ADosE DO DISTRITO FEDERAL- FPE
+Palácio Senador Hélio Campos/RR, 24 de novembro de 2022.
 
-\:MEXO l
+ANTONIO DENARIUM
 
-PRtlGRNXLADE RXBÀ\l HO(St@LEàlmnAçÃ0}
+Governador do Estado de Roraima
 
-ES?EClncAÇÂO Iritl pRonTo aln:MADE TOT.ÂI
+ANEXO I • I8 SECKETARIA DE ESTADO DA AGRICULTURA, DESENVOLVIMENTO E INOVAÇÃO - SEADI 18202 FUNDAÇÃO DE AMPARO À PESQUISA DO ESTADO DE RORAIMA - FAPERR FONTE: 101 - COTA PARTE DO FUNDO DE PARTICIPAÇÃO DOS ESTADOS E DO DISTRITO FEDERAL - FPE
 
-CaNelA E TECNOLOGIA DIFUSÃO aO COFIIZCÜ®NTO CIElÍThiCO E TECNOLÓGICO mENeIA, ]ZCNOLaclau ?zsQtxsA E nESENVolxlàÍElÍTO
+ANEXO I CRÉDITO ESPECIAL
 
-FORhíUIAR, ?R03ãOVER E E)(ECUTJ\RAS POLITICAS DE CIÊNCIA. TE(;NOE.QGLàE h\V V.AIr.AU.I\LLUL.AIX PIOVAÇAO: IL ES'ííbÍULC), hiEI)LENTE bIL\ZULU. t UÀIEN 10, ,4?010, FOh:!ENTE, J\lIDa). PROãíOçÃO PROh10ÇAOE DIFUSÃO DIFUSÃODa DO CONHECER-lEnTO vlsi\xno o DESENvoLlFExIENTO Sacio-AÀinlcqT.iii p.m4 .a bín.zOnA D.AQul\L©lmE OE \fInA DA?O?En.qÇÃO
+PROGRAMA DE TRABALHO - (SUPLEMENTAÇÃO)
 
-à?OIQ Â GERAÇÃO DEE&@REENDBENTOS INQ\':!DORES & C!?eTELllA RORilnÍA DESPESASCORRE:qlE 33$0.4;
+| CÓDIGO | ESPECIFICAÇÃO | ETE PROJETO | ATIVIDADE | TOTAL |
+|---|---|---|---|---|
+| CIÊNCIA E TÉCNOLOGLA |  |  | 400.000,00 | 400.000,00 |
+|  | DIFUSÃO DO CONHECIMENTO CIENTÍFICO E TECNOLÓGICO |  | 400.000,00 | 400.000,00 |
+|  | CIÊNCIA, TECNOLOGIA, PESQUISA E DESENVOLVIMENTO |  | 400.000,00 | 400.000,00 |
 
-DESPESASCJ\PÍTAL $460.41 ! TOTJ\l 4Q8.@80.80 4Q0.e®8.B8
+FORMULAR, PROMOVER E EXECUTAR AS POLÍTICAS DE CIÊNCIA, TECNOLOGLA E NOVAÇÃO, MEDIANTE ESTÍMULO, FOMENTO, APOIO, PROMOÇÃO E DIFUSÃO DO CONHECIMENTO VISANDO O DESENVOLVIMENTO SÓCIO-AMBIENTAL PARA A MELHORIA DA QUALIDADE DE VIDA DA POPULAÇÃO
 
-## ANEXO ll
+19.573.084.3565 APOIO À GERAÇÃO DE EMPREENDIMENTOS INOVADORES & CENTELLA RORANIA
 
-!8 SE(:RET.mA DE EST.ADO DA .ACRiCULmb DESEN\:OL\:lXIENTO E INOX.AÇAO - SE.ADI !sloi SECRXTÉlnixnE [ST.A])o OA.âcsictL]i :LnEs]!qx'oi,x'i$1u\no ElnolrAÇAO - sl.Ânl F01-iTIE: 10} - {1FOTA?.ÂRT.EDO FI.Hn:0 DE P.AR'HCIPÂÇAO DOS ESTADOS E DO DISTR11'0 !.EDERJ\l - FPE
+| DESPESAS CORRENTE | 101 | 0,00 | 250.000,00 | 350,000,00 |
+|---|---|---|---|---|
+| 3360.41 |  | 0,00 | 250.000,00 | 250.000,00 |
+| DESPESAS CAPITAL | 101 |  | 0,00 150.000,00 | 150.000,00 |
+| 4460.41 | N | 0,00 | 150.000,00 | 150.000,00 |
+|  | TOTAL |  | 400.000,00 | 400.000,00 |
 
-.rsmon : ,nliiiii;i;;iãii PROGRAÀLADERÁB.UHQ - (ADHn.AçÃ0)
+## ANEXO II
 
-CODiGQ rs?zcmc.AÇAO lntl pxoino l .àmm.tol l TOTn,
+18 SECRETARIA DE ESTADO DA AGRICULTURA, DESENVOLVIMENTO E INOVAÇÃO - SEADI 18101 SECRETARIA DE ESTADO DA AGRICULTURA, DESENVOLVIMENTO E INOVAÇÃO - SEAD:
 
-PRODUÇÃO =iDUSTRl?\l i)ESEN\FOLV®MN0 DOS SE'laRES PRODÇTF.'0S
+FONTE: 101 - COTA PARTE DO FUNDO DE PARTICIPAÇÃO DOS ESTADOS E DO DISTRITO FEDERAL - FPE
 
-haLHORAR O DESEÀdnNHO DOS SETORES
+ANEXO II CRÉDITO ESPECIAL
 
-4PO[O A GER.AÇÃO DE EhíPREE]ÇD]À]ENTOS l?iO\ ODORES & CENIELllA RORi\IRIA DESPESAS CORREqlE 33®.{ã
+PROGRAMA DE TRABALHO - (ANULAÇÃO)
 
-DESPESAS CÀ}RT.\l
+| CÓDIGO | ESPECIFICAÇÃO | FTE PROJETO | ATIVIDADE | TOTAL |
+|---|---|---|---|---|
+| INDÚSTRIA |  |  | 100.000,00 | 400.000,00 |
+| PRODUÇÃO INDUSTRIAL |  |  | 400.000,00 | 400.000,00 |
+|  | DESENVOLVIMENTO DOS SETORES PRODUTIVOS |  | 100.000,00 | 400.000,00 |
 
-TOTj\l 4B0.8$0.Qe
+MELHORAR O DESEMPENHO DOS SETORES
 
-Documento assinado eletronicamente por Antonio Denarium. Governador da Estado de Roraima, em 24/11/2022, às 12:48 conforme Art. 5e, Xlll, "b", do Decreto NQ27.971-E/2019.
+22.662.072.3565 APOIO À GERAÇÃO DE EMPREENDIMENTOS INOVADORES & CENTELHA RORAIMA
 
-W Bi\!3g)B A autenticidade do documento pode ser conferida no endereço o código CRCFFB58F2A.
+DESPESAS CORRENTE
 
-l cx; f') r informando o código verricador 6959148 e
+|  |  | 0,00 | 250.000,00 | 250.000,00 |
+|---|---|---|---|---|
+| 3360.41 |  |  |  |  |
+|  |  | 0,00 | 250.000,00 | 250.000,00 |
+| DESPESAS CAPITAL | 101 | 0,00 | 150.000,00 | 150.000,00 |
+| 4460.41 | N | 0,00 | 150.000,00 | 150.000,00 |
+|  | TOTAL |  | 400.000,00 | 400.000,00 |
 
-f'Ã (=A tp'x!\./$1 /:"3Â"T"; /} i=r=Í(=} /R'r:v/"'i H<1%' Q"{ /'; qÇ} 4 Hqf14 f\f%'iate)/'>Í]')'}
+sei! a Documento assinado eletronicamente por Antonio Denarium,
 
-16101.001669/2022.34 6972314v2
+Governador do Estado de Roraima, em 24/11/2022, às 12:48 eletrónica
 
-rB/\ 'Í"! /# Gfl q} Â "í"ê\ /!'l 4 'lf '1"} Q
+conforme Art. 5º, XIII, "b", do Decreto Nº 27.971-E/2019.
+
+A autenticidade do documento pode ser conferida no endereço https:l/sei.rr.gov.br/autenticar informando o código verificador 6959148 e • código CRC FFB58F2A.
+
+Lei Arinaro PACA PUNATIA COOL ATINA 607991A 16101.001669/2022.34 6972314V2
+
+loi drinéro PARA PIUNATI ERCI ATMO 6079Q1A C5/ 16104 A0184012097 24 lna z

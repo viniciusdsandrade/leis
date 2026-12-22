@@ -13,20 +13,28 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 30, de 09 de junho de 2026
 
-® y118?$aigX ASSEMBLEIA i.EGISLATlvA DO ESTADO DE RORAiMA ãjjgjporaima
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-DECRETOLEGISLATIVO N.030/2026
+O Roraima
 
-Declara de utilidade pública a Associaçãode Apoio a Pessoas com Câncer .do Interior do Estado de Roraima -- Casa Lázaro.
+ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA sembicia Legislati
 
-A ASSEMBLEIA LEGISLATIVA DO ESTADODE RORAIMA fauz saberqueo Plenário aprovou e eu, presidenteda Assembleia Legislativa, promulga o seÊluintedecreto legislativo:
+DECRETO LEGISLATIVO N. 030/2026
 
-Art. I' Fica declarada de utilidade pública, nos termos da Lei Estadual n. 050, de 12 de novembro de ] 993, a Associação de Apoio a Pessoascom Câncer do Interior do Estado de Roraima CasaLázaro, associaçãosem fins lucrativos, inscrita no CNPJ n. 47.349.086/0001-
+Declara de utilidade pública a Associação de Apoio a Pessoas com Câncer do Interior do Estado de Roraima - Casa Lázaro.
 
-**Parágrafo único.** A entidade a que se refere o caput deste decreto legislativo são assegurados os direitos, obrigações e vantagens da legislação vigente.
+A ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA faz saber que o Plenário aprovou e eu, presidente da Assembleia Legislativa, promulgo o seguinte decreto legislativo:
 
-Art. 2' Este Decreto Legislativo entra em vigor na data de sua publicaç:ão.
+**Art. 1°** Fica declarada de utilidade pública, nos termos da Lei Estadual n. 050, de 12 de novembro de 1993, a Associação de Apoio a Pessoas com Câncer do Interior do Estado de Roraima - Casa Lázaro, associação sem fins lucrativos, inscrita no CNPJ n. 47.349.086/0001- 26.
 
-Palácio Antõnio Augusto Martins, 09 de junho de 2026
+**Parágrafo único.** À entidade a que se refere o caput deste decreto legislativo são assegurados os direitos, obrigações e vantagens da legislação vigente.
 
-Praçado Centro Cívico, 202 -- Centro -- CEP 69301-380 Boa Vista Roraima -- Brasil. Fone (95) 4009-5500/5501 ALE-RR na internet: https://al.rr.leg.br/.
+**Art. 2°** Este Decreto Legislativo entra em vigor na data de sua publicação.
+
+Palácio Antônio Augusto Martins, 09 de junho de 2026.
+
+Estadual JORGE EVERTON
+
+Presidente em Exer Assembleia Legislativa do Estado de Roraima
+
+Praça do Centro Cívico, 202 - Centro - CEP 69301-380 - Boa Vista - Roraima - Brasil. Fone (95) 4009-5500/5501. ALE-RR na internet: https://al.rr.leg.br/.

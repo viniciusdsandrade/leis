@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 808, de 03 de junho de 2011
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 GOVERNO DE RORAIMA "Amazônia: Patrimônio dos Brasileiros"
 
 LEI N° 808 DE 3 DE JUNHO DE 2011. I "Fixa o índice de revisão geral anual, exercício 2011, preceituada no art. 37, inciso X, da Constituição Federal de 1988 e art. 20-C da Constituição Estadual, c/c art. Io da Lei n° 769, de 05 de abril de 2010, para as CO CO

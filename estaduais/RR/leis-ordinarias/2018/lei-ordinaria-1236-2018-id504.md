@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 1.236, de 22 de janeiro de 2018
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 LEI N° 1236 DE 22 DE JANEIRO DE 2018.
 
 Autoriza o Poder Executivo a criar o Programa de Apadrinhamento Afetivo "Um Lar Para os Idosos" no âmbito do Estado de Roraima e dá outras providências.

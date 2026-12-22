@@ -13,36 +13,50 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 1.901, de 19 de dezembro de 2023
 
-Estado de Roraima "Amazõnia: património dos brasileiros"
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI Ne 1.901, DE lg DE DEZEMBRO DE 2023
+Estado de Roraima
 
-Altera dispositivos da Lei nQ1.121, de 17 de novembro de 2016, que autoriza o Poder Executivo a afetar ao tribunal de Justiça de Roraima o Palácio Latife Salomão.
+"Amazônia: patrimônio dos brasileiros"
 
-O GOVERNADOR DO ESTADO DERORAIMA: Faço saber que a Assembleia Legislativa aprovou e eu sanciono a seguinte Lei:
+LEI Nº 1.901, DE 19 DE DEZEMBRO DE 2023.
 
-Art. IQ O caput do artigo IQ da Lei ng 1.121, de 17 de novembro de 2016, passa a vigorar com a seguinte redução:
+Altera dispositivos da Lei n° 1.121, de 17 de novembro de 2016, que autoriza o Poder Executivo a afetar ao Tribunal de Justiça de Roraima o Palácio Latife Salomão.
 
-Art. le Ficam afetados ao tribunal de Justiça do Estado de Roraima - 'URRos seguintes imóveis: (NR)
+O GOVERNADOR DO ESTADO DE RORAIMA:
 
-Art. 2e Ficam acrescentados os incisos XXV e XXVI ao artigo le da Lei ne 1.121, de 17 de novembro de 2016, com as seguintes redações:
+Faço saber que a Assembleia Legislativa aprovou e eu sanciono a seguinte Lei:
 
-Art. ]e [...]
+**Art. 1º** O caput do artigo 1º da Lei n° 1.121, de 17 de novembro de 2016, passa a vigorar com a seguinte redação:
 
-XXV- Lote de ferra Urbanone 306, da Quadra337, na Avenida General Ataíde leive, no Município de Boa Vista. Matrícula ne 12238; (AC) XXV[- Lote de Berra Urbano nQ 346, da Quadra 42, na Avenida Nossa Senhora de Fátima, no Município de Mucajaí, Matrícula ng 711. (AC)
+**Art. 1º** Ficam afetados ao Tribunal de Justiça do Estado de Roraima - TIRR os seguintes imóveis: (NR)
 
-Art. 3e Esta Lei entra em vigor na data de sua publicação, revogando se as disposições em contrário.
+**Art. 2º** Ficam acrescentados os incisos XXV e XXVI ao artigo 1º da Lei nº 1.121, de 17 de novembro de 2016, com as seguintes redações:
 
-PalácioSenador Hélio Campos/RR, 19 de dezembro de 2023
+Art. 1°|...] I..1
 
-l.assinatura eletrânica} ANTONIO DENARIUM Governador do Estado de Roraima
+XXV - Lote de Terra Urbano nº 306, da Quadra 337, na Avenida General Ataíde Teive, no Município de Boa Vista, Matrícula nº 12238; (AC)
 
-Documento assinado eletronicamente por Antonio $e Denarium, Governador do Estado de Roraima, em 19/12/2023,às 20:36. conforme Art. 5e, Xlll, ''b'', do Decreto Ne 27.971-E/2019.
+XXVI - Lote de Terra Urbano nº 346, da Quadra 42, na Avenida Nossa Senhora de Fátima, no Município de Mucajaí, Matrícula nº 711. (AC)
 
-Lei Ordi êr[ C;q$Â C]Vi]/DÂTL/LgG]$1/\Tive) 1] ] 70$32 $Ei1510],OO$975/2023.68 / Pg.]
+**Art. 3º** Esta Lei entra em vigor na data de sua publicação, revogando-se as disposições em contrário.
 
-W A autenticidade do documento pode ser conferida no endereço informando o código verificador 11146083 e o código CRC F7053B33. '
+Palácio Senador Hélio Campos/RR, 19 de dezembro de 2023.
+
+(assinatura eletrônica) ANTONIO DENARIUM
+
+Governador do Estado de Roraima
+
+sei. Documento assinado eletronicamente por Antonio
+
+Denarium, Governador do Estado de Roraima, em 19/12/2023, às assinatura eletrônica
+
+20:36, conforme Art. 5º, XIII, "b", do Decreto Nº 27.971-E/2019.
+
+Lei Ordinária CASA CIVIL/DATL/LEGISLATIVO 11170632 SEI 15101.005975/2023.68 / pg. 1
+
+A autenticidade do documento pode ser conferida no endereço https://sei.rr.gov.br/autenticar informando o código verificador 11146083 e o código CRC F7053B33.
 
 15101.005975/2023.68 11170632v2
 
-Le[ OtdiÊér[ CASA CIVIL/DATL/LEG[$1.&T]VO g] 170632 SEl15101.005975/2023.68 / Pg.2
+Lei Ordinária CASA CIVIL/DATL/LEGISLATIVO 11170632 SEI 15101.005975/2023.68 / pg. 2

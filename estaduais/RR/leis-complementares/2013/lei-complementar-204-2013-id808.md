@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 204, de 23 de janeiro de 2013
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 QSSEKBLEIfl IEBISLPTII» / RÜRflffifl 24-JHN-2813 11:28 886884 2/2
 
 LEI COMPLEMENTARN° 204 DE 23 DE JANEIRO DE2013^ "Altera dispositivos e anexos da Lei Complementar n° 142, de 29 de dezembro de 2008, alterada pela Lei Complementar Estadual n° 175, de 26 de janeiro de 201í, pela Lei Complementar Estadual n° 177, de 05 de maio de 2011, pela Lei Complementar Estadual n.° 189, de 02 de dezembro de 2011 e pela Lei Complementar Estadual n° 195, de 22 de março de 2012; e dá outras providências."

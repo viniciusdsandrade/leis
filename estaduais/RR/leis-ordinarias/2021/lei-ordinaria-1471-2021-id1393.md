@@ -13,32 +13,40 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 1.471, de 05 de maio de 2021
 
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
+
 07/05/2021 SEI/GRR - 1881686 - Lei Ordinária
 
-Estado de Roraima Amazõnia: património dos brasileiros"
+Estado de Roraima
 
-LEIN'1.471,DE 5 DE MAIO DE 2021
+"Amazônia: patrimônio dos brasileiros"
 
-Dispõe sobre a deHlniçãode data e horário de aplicação de provas de concursos públicos estaduais e dá outras providências.
+LEI N° 1.471, DE 5 DE MAIO DE 2021.
 
-O GOVERNADOR DO ESTADO DE RORAIMA, Faço saber que a Assembleia Legislativa do Estado de Roraima aprovou e eu sanciona a seguinte Lei
+Dispõe sobre a definição de data e horário de aplicação de provas de concursos públicos estaduais e dá outras providências.
 
-Art. I' A data e horário de aplicação de provas de concursospúblicos estaduaisnão poderá coincidir com a data e hora de aplicação de provas de certamespúblicos já registrados em Diário \./llvIC11.
+O GOVERNADOR DO ESTADO DE RORAIMA,
 
-1'
+Faço saber que a Assembleia Legislativa do Estado de Roraima aprovou e eu sanciono a seguinte Lei:
 
-Art. 2' O disposto no artigo anterior deverá ser observado também em casoslãe remarcação de provas de concursos públicos estaduais. ã
+**Art. 1°** A data e horário de aplicação de provas de concursos públicos estaduais não poderá coincidir com a data e hora de aplicação de provas de certames públicos já registrados em Diário Oficial.
 
-Art. 3' Não haverá prduízo aos concursos públicos estaduaiscom editaljá publicado jgin caso de posterior alteração na data e/ou horário de aplicação de provas de concursos públicos federais ou municipais.
+**Art. 2°** O disposto no artigo anterior deverá ser observado também em casos de remarcação de provas de concursos públicos estaduais.
 
-Art. 4' Esta Lei entra em vigor na data de sua publicação. ã Palácio Senador Hélio Campos/RR, 5 de maio de 2021 !u
+**Art. 3°** Não haverá prejuízo aos concursos públicos estaduais com edital já publicado em caso de posterior alteração na data e/ou horário de aplicação de provas de concursos públicos federais ou municipais.
 
-g Ê
+**Art. 4°** Esta Lei entra em vigor na data de sua publicação.
 
-(asse,'at.tra eletrõ«ica) ANTONIO DENAR]UM Govemador do Estado de Roraima
+Palácio Senador Hélio Campos/RR, 5 de maio de 2021.
 
-Antonio Denarium, Governador do Estado de Roraima 5', Xlll, "b", do Decreto N' 27.971-E/2019.
+(assinatura eletrônica) ANTONIO DENARIUM
 
-A autenticidade do documento pode ser conferida no endereço 1l!!izg;ZZ$g!:!LggxlzlZalllg1111çu informando o código veriHicador 1881686 e o código CRC AIEAB922.
+Governador do Estado de Roraima
 
-1/2 httDS ://sei. rr.aov.br/sei/controlador.php?acao=documento.imprimir.web&acao.origem=a rvore.visualiza r&id.documento=21 39591 &infrasistema .
+sei! Documento assinado eletronicamente por Antonio Denarium, Governador do Estado de Roraima, assinatura em 05/05/2021, às 20:05, conforme Art. 5°, XIII, "b", do Decreto N° 27.971-E/2019.
+
+eletrônica
+
+A autenticidade do documento pode ser conferida no endereço https://sei.rr.gov.br/autenticar informando o código verificador 1881686 e o código CRC A1EAB922.
+
+https://sei.rr.qov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=2139591&infra\_sistema...

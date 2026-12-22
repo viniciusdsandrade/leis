@@ -13,264 +13,300 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 1.848, de 24 de julho de 2023
 
-Estado de Roraima "Amazânla: património dos brasileiros"
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI Ne 1.848, DE 24 DE JULHO DE 2023
+Estado de Roraima
 
-Cria o Plano Estadual de Desenvolvimento Florestal para Agricultura Familiar e Agricultura Familiar Indígena no Estado de Roraima - PANDEFLORR e o Fundo Estadual de Desenvolvimento Florestal para Agricultura Familiar e Agricultura Familiar Indígena no Estado de fk)raima - FUNDEFLORR.
+"Amazônia: patrimônio dos brasileiros"
 
-O GOVERNADORDO ESTADO DERORAIMA: Faço saber que a AssembleiaLegislativado Estado de Roraimaaprovou e eu sanciono a seguinte Lei:
+LEI Nº 1.848, DE 24 DE JULHO DE 2023.
 
-CAPITULOI DAS NORMASFUNDAMENTAIS
+Cria o Piano Estadual de Desenvolvimento Florestal para Agricultura Familiar e Agricultura Familiar Indigena no Estado de Roraima - PANDEFLORR e o Fundo Estadual de Desenvolvimento Florestal para Agricultura Familiar e Agricultura Familiar indigena no Estado de Roraima - FUNDEFLORR
 
-Art. IQ Esta Lei estabelece os instrumentos para criação do Plano Estadual de Desenvolvimento Florestal para Agricultura Familiar e Agricultura Familiar Indígenano Estadode Roraima- PANDEFLORR. destinadoa estimularo plantiode florestas nativas e exóticas nos limites geográficos do Estado de Roraimae da legislaçãoem vigor, como alternativasocioeconómica,etnoeconâmica,nas posses, propriedades rurais e terrkóriosindígenascomo forma de conservaros remanescentes florestais nativos e garantir segurança alimentar aos agricultores familiares e agricultores familiares indígenas.
+O GOVERNADOR DO ESTADO DE RORAIMA: Faço saber que a Assembleia Legislativa do Estado de Roraima aprovou e eu sanciono a seguinte Lei:
 
-Art. 2e O PANDEFLORRterá como princípios
+#### CAPÍTULO I DAS NORMAS FUNDAMENTAIS
 
-1- a sustentabilidade socioambiental, económica, de economia solidária familiar e equidade na aplicação das políticas públicas;
+**Art. 1º** Esta Lei estabelece os instrumentos para criação do Plano Estadual de Desenvolvimento Florestal para Agricultura Familiar e Agricultura Familiar Indígena no Estado de Roraima - PANDEFLORR, destinado a estimular o plantio de florestas nativas e exóticas nos limites geográficos do Estado de Roraima e da legislação em vigor, como alternativa socioeconômica, etnoeconômica, nas posses, propriedades rurais e territórios indígenas como forma de conservar os remanescentes florestais nativos e garantir segurança alimentar aos agricultores familiares e agricultores familiares indígenas.
 
-11- a participaçãodas famílias rurais na elaboraçãoe implantaçãodas polkícas públicas estaduais de incentivo ao desenvolvimento económico florestal nas áreas de agricultura familiar;
+**Art. 2º** O PANDEFLORR terá como princípios:
 
-- o uso dos recursos naturais com responsabilidade, conhecimento científico e uso de tecnologias, visando a proteção e integridade do bioma amazânico em benefício das presentes e futuras gerações;
+1 - a sustentabilidade socioambiental, econômica, de economia solidária familiar e equidade na aplicação das políticas públicas;
 
-lv responsabilidades comuns, porém diferenciadas entre os
+Il - a participação das famílias rurais na elaboração e implantação das políticas públicas estaduais de incentivo ao desenvolvimento econômico florestal nas áreas de agricultura familiar;
 
-L©iOrdináriaCASA,C]Vi]/DÂTL/LEGISLATIVO 94634]g $E[ 3310q.8G01532/2a23.q$/ Pg.]
+III - o uso dos recursos naturais com responsabilidade, conhecimento científico e uso de tecnologias, visando a proteção e integridade do bioma amazônico em beneficio das presentes e futuras gerações;
 
-diferentes entes públicos, privados e sociedade, na medida de suas respectivas capacidades, quanto as atividades para equilíbrio ecossistêmico;
+IV - responsabilidades comuns, porém diferenciadas, entre os
 
-V - responsabilidades comuns, porém diferenciadas, entre os diferentes entes públicos e privados, na medida de suas respectivas capacidades, quanto as atividades para equilíbrioecossístêmico;
+Lei Ordinária CASA CIVIL/DATL/LEGISLATIVO 9463419 SEI 13101.0001532/2023.18/ pg. 1 diferentes entes públicos, privados e sociedade, na medida de suas respectivas capacidades, quanto as atividades para equilíbrio ecossistêmico;
+
+V - responsabilidades comuns, porém diferenciadas, entre os diferentes entes públicos e privados, na medida de suas respectivas capacidades, quanto as atividades para equilíbrio ecossistêmico;
 
 VI - precaução para evitar ou minimizar as causas das mudanças do clima e mitigar seus efeitos negativos a humanidade, aos ecossistemas naturais e urbanos;
 
-Vll - respeito aos conhecimentos tradicionais e aos direitos dos agricultores familiares e povos indbenas, bem como aos direitos humanos reconhecidos e assumidos pelo Estado brasileiro perante a Organização das Nações Unidas e demais compromissos internacionais da agenda ambiental internacional;'
+VII - respeito aos conhecimentos tradicionais e aos direitos dos agricultores familiares e povos indígenas, bem como aos direitos humanos reconhecidos e assumidos pelo Estado brasileiro perante a Organização das Nações Unidas e demais compromissos internacionais da agenda ambiental internacional;
 
-Vlll - fortalecimento da identidade e respeito à diversidade cultural. com o reconhecimento dos agricultores familiares e povos indígenas na conservação, preservação, uso sustentável, económico e recuperação dos recursos naturais, em especial a floresta amazónica;
+VIII - fortalecimento da identidade e respeito à diversidade cultural, com o reconhecimento dos agricultores familiares e povos indígenas na conservação, preservação, uso sustentável, econômico e recuperação dos recursos naturais, em especial a floresta amazônica;
 
-IX - fomento da cooperação nacional e internacional tendo por objetivoa interoperabilidade e o reconhecimento das atívidades. das ações, dos serviços, dos produtos resultantes do PANDEFLORR;
+IX - fomento da cooperação nacional e internacional, tendo por objetivo a interoperabilidade e o reconhecimento das atividades, das ações, dos serviços, dos produtos resultantes do PANDEFLORR;
 
-X - observar especialmente os princípios constitucionais esculpido na Carta Magna de 1988, em seu Art. 225. lodos têm direito ao meio ambiente ecologicamente equilibrado, $ 19 Para assegurar a efetividade desse direito, incumbe ao Poder Público; 1 - preservar e restaurar os processos ecológicos essenciaise prover o manejo ecológico das espécies e ecossistemas;
+X - observar especialmente os princípios constitucionais esculpido na Carta Magna de 1988, em seu Art. 225. Todos têm direito ao meio ambiente ecologicamente equilibrado, $ 1º Para assegurar a efetividade desse direito, incumbe ao Poder Público: 1 - preservar e restaurar os processos ecológicos essenciais e prover o manejo ecológico das espécies e ecossistemas;
 
-XI - observar a Lei Federaln Q 6.938, de 31 de agosto de 1981, tem por objetivo a preservação,melhoriae recuperaçãoda qualidadeambientalpropkia à vida, visando assegurar, no Pab, condições ao desenvolvimento socioeconómico, aos interesses da segurança nacional e à proteção da dignidade da vida humana;
+XI - observar a Lei Federal n ° 6.938, de 31 de agosto de 1981, tem por objetivo a preservação, melhoria e recuperação da qualidade ambiental propícia à vida, visando assegurar, no País, condições ao desenvolvimento socioeconômico, aos interesses da segurança nacional e à proteção da dignidade da vida humana;
 
-Xll - observar a Lei Federaln9 12.187, de 29 de dezembro de 2009, que institui a Política Nacional de Mudanças do Clima, assim como as polhicas nacionaise normas gerais que venham a regular os incentivos e pagamentos por serviços ambientais;
+XII - observar a Lei Federal nº 12.187, de 29 de dezembro de 2009, que institui a Política Nacional de Mudanças do Clima, assim como as políticas nacionais e normas gerais que venham a regular os incentivos e pagamentos por serviços ambientais;
 
-Xlll - observar a Lei ne 12.651, de 25 de maio de 2012, Código Florestal Brasileiro, que dispõe sobre a proteção da vegetação nativa; altera as Leis ng 6.938, de 31 de agosto de 1981, ne 9.393, de 19 de dezembro de 1996, e nQ 11.428, de 22 de dezembro de 2006; revoga as Leis ne 4.771, de 15 de setembro de 1965, e ng 7.754, de 14 de abril de 1989, e a MedidaProvisória ng 2.166-67, de 24 de agosto de 2001, e suas disposições legais;
+XIII - observar a Lei n° 12.651, de 25 de maio de 2012, Código Florestal Brasileiro, que dispõe sobre a proteção da vegetação nativa; altera as Leis nº 6.938, de 31 de agosto de 1981, nº 9.393, de 19 de dezembro de 1996, e n° 11.428, de 22 de dezembro de 2006; revoga as Leis nº 4.771, de 15 de setembro de 1965, e nº 7.754, de 14 de abril de 1989, e a Medida Provisória n° 2.166-67, de 24 de agosto de 2001, e suas disposições legais;
 
-L©l Ordinária CASA CIVIL/B;\TL/LEGi$LÂTlyü 94634{ 9 $EÊ13101.QO0]532/2023.18/pg,2
+Lei Ordinária CASA CIVIL/DATL/LEGISLATIVO 9463419 SEI 13101.0001532/2023.18/ pg. 2
 
-XIV - observar a Lei nQ 14.119, de 13 de janeiro de 2021, institui a PolíticaNacional de Pagamento por Serviços Ambientais; e altera as Leis ne 8.212. de 24 de julho de 1991, ne 8.629, de 25 de fevereiro de 1993. e ne 6.015. de 31 de dezembro de 1973, Art. 4e, 1- orientar a atuação do poder público, das organizações da sociedade civil e dos agentes privados em relação ao pagamento por serviços ambientais,de forma a manter, recuperar ou melhorar os serviços ecossistêmicos em todo o território nacional;
+XIV - observar a Lei n° 14.119, de 13 de janeiro de 2021, institui a Política Nacional de Pagamento por Serviços Ambientais; e altera as Leis n° 8.212, de 24 de julho de 1991, nº 8.629, de 25 de fevereiro de 1993, e nº 6.015, de 31 de dezembro de 1973, Art. 4º, I - orientar a atuação do poder público, das organizações da sociedade civil e dos agentes privados em relação ao pagamento por serviços ambientais, de forma a manter, recuperar ou melhorar os serviços ecossistêmicos em todo o território nacional;
 
-XV - cumprimento, pelos programas vinculados ao PANDEFLORR, das disposições estabelecidas na Lei Complementar ne 323, de 2 de agosto de 2022, que instituiu o Zoneamento Ecológico-Económicodo Estado de Roraima - ZEE/RR;
+XV - cumprimento, pelos programas vinculados ao PANDEFLORR, das disposições estabelecidas na Lei Complementar n° 323, de 2 de agosto de 2022, que instituiu o Zoneamento Ecológico-Econômico do Estado de Roraima - ZEE/RR;
 
-XVI - justiça, social, ambiental e equidade na repartição dos benefkios económicos e sociais oriundos dos produtos, serviços e benefkios vinculados aos programas e projetos associados a esta lei em especial ao PROGRAMARORAIMA VERDE normatizado pela PORTARIA FEMARH ne 754/2019 - PRESIDENCIA, de 24 outubro de 2019;
+XVI - justiça, social, ambiental e equidade na repartição dos benefícios econômicos e sociais oriundos dos produtos, serviços e benefícios vinculados aos programas e projetos associados a esta lei em especial ao PROGRAMA RORAIMA VERDE normatizado pela PORTARIA FEMARH nº 754/2019 - PRESIDÊNCIA, de 24 outubro de 2019;
 
-XVll - transparência, eficiência e efetividade na administração dos recursos financeiros, com participação social na formulação, gestão, monitoramento, fiscalização, avaliaçãoe revisão do sistema de seus programas e projetos.
+XVII - transparência, eficiência e efetividade na administração dos recursos financeiros, com participação social na formulação, gestão, monitoramento, fiscalização, avaliação e revisão do sistema de seus programas e projetos.
 
-Art. 3e São objetivos do PANDEFLORR
+**Art. 3º** São objetivos do PANDEFLORR:
 
 1 - favorecer a recuperação e conservação das áreas de preservação permanente e reserva legal, bem como dos remanescentes florestais nativos;
 
-11 - fomentar a formação de florestas plantadas em formas de mosaico, intermitentes e contínuas;
+Il - fomentar a formação de florestas plantadas em formas de mosaico, intermitentes e contínuas;
 
-111- promover a formação e estruturação da silvicultura e sistema agrosilvopastoril, implementando e restaurando o bioma e gerar economia local aos agricultores;
+III - promover a formação e estruturação da silvicultura e sistema agrosilvopastoril, implementando e restaurando o bioma e gerar economia local aos agricultores;
 
-IV - assegurar a produção florestal, dispor de madeira, por meio de florestamento e reflorestamento com espécies especialmente nativas, inclusive quanto a composição do bioma, seus valores e suas variadas aplicações nos diversos seto res económicos;
+IV - assegurar a produção florestal, dispor de madeira, por meio de florestamento e reflorestamento com espécies especialmente nativas, inclusive quanto a composição do bioma, seus valores e suas variadas aplicações nos diversos setores econômicos;
 
-V - promover o desenvolvimento económico sustentável da atividade florestal, por meio do estímulo à utilização racional dos recursos naturais disponíveis, em especialda floresta plantada;
+V - promover o desenvolvimento econômico sustentável da atividade florestal, por meio do estímulo à utilização racional dos recursos naturais disponíveis, em especial da floresta plantada;
 
-VI - favorecer a inserção da atividade florestal na ação produtiva rural como alternativade renda para as pequenasposses, propriedadesde até quatro módulos fiscais, nas terras indígenascom interveniênciados órgão tutelares e organizações locais quando houver;
+VI - favorecer a inserção da atividade florestal na ação produtiva rural como alternativa de renda para as pequenas posses, propriedades de até quatro módulos fiscais, nas terras indígenas com interveniência dos órgão tutelares e organizações locais quando houver;
 
-L©i Ordinãri CASA CIVIL/[)ÀTL/LEGl$L4TiV<) 94í$341g SEl131C{.0001532/2023.18/pg.3
+Lei Ordinária CASA CIVIL/DATL/LEGISLATIVO 9463419 SEI 13101.0001532/2023.18 / pg. 3
 
-Vll - desenvolver os projetos para aplicar as polhicas públicas para especialmente recuperar áreas degradadas, áreas de preservação permanente, reserva legal e reflorestar nas áreas úteis todos com fins de gerar emprego e renda familiar.
+VII - desenvolver os projetos para aplicar as políticas públicas para especialmente recuperar areas degradadas, areas de preservação permanente, reserva legal e retlorestar nas areas úteis todos com fins de gerar emprego e renda familiar.
 
-Art. 4QParaa implementação e execuçãodo PANDEFLORR, caberáa Fundação Estadual do Meio Ambiente e Recursos Hídricos - FEMARH:
+**Art. 4º** Para a implementação e execução do PANDEFLORR, caberá a Fundação Estadual do Meio Ambiente e Recursos Hídricos - FEMARH:
 
-1 - identificar e catalogar áreas, regiões e espaços geográficos que tenham passivos ambientais propkios ao reflorestamento, conservação e proteção;
+1 - identificar e catalogar áreas, regiões e espaços geográficos que tenham passivos ambientais propícios ao reflorestamento, conservação e proteção;
 
-11 - desenvolver e aplicar a gestão do plano, baseado no ESG Ambiental,Sociale Governança,visando integrar os desafios das iniciativaspúblicas privadas e parcerias de produção envolvidos na geração de valor económico;
+II - desenvolver e aplicar a gestão do plano, baseado no ESG- Ambiental, Social e Governança, visando integrar os desafios das iniciativas públicas, privadas e parcerias de produção envolvidos na geração de valor econômico;
 
-ll l manter cadastros de áreas catalogadas atualizado;
+III - manter cadastros de áreas catalogadas atualizado;
 
-lv repassar as informações geradas para o IATERR
+IV - repassar as informações geradas para o IATERR.
 
-Art. 5e Para a implementação e execução do PANDEFLORR caberá ao Instkuto de Assistência Técnica e Extensão Rural de Roraima - IATERR:
+**Art. 5º** Para a implementação e execução do PANDEFLORR, caberá ao Instituto de Assistência Técnica e Extensão Rural de Roraima - IATERR:
 
-1- elaborar e manter cadastro dos agricultores familiares interessados em participar do plano, programa e projetos, bem como fazer as adesões recuperação, enriquecimento florestal e outras modalidadesflorestais;
+1 - elaborar e manter cadastro dos agricultores familiares interessados em participar do plano, programa e projetos, bem como fazer as adesões recuperação, enriquecimento florestal e outras modalidades florestais;
 
-11- desenvolver ações de extensão rural florestal voltadas para os agricultores familiares participantes do plano - PANDEFLORR;
+li - desenvolver ações de extensão rural florestal voltadas para os agricultores familiares participantes do plano - PANDEFLORR;
 
-111- criar mecanismos que garantam meios de financiamento total ou parcial, parceria económica para vincular os projetos planejadose programados;
+II - criar mecanismos que garantam meios de financiamento total ou parcial, parceria econômica para vincular os projetos planejados e programados;
 
-IV - Incentivar a gestão integrada da PD&l, Pesquisa, Desenvolvimento e Inovação no escopo da recuperação das áreas degradadas e bioma amazõnico, por meiode parcerias com instituições técnicase de pesquisas tais comoa EMBRAPA, Universidades, Instituto Federal e FAPERR;
+IV - incentivar a gestão integrada da PD&I, Pesquisa, Desenvolvimento e Inovação no escopo da recuperação das áreas degradadas e bioma amazônico, por meio de parcerias com instituições técnicas e de pesquisas tais como a EMBRAPA, Universidades, Instituto Federal e FAPERR;
 
 V - divulgar, incentivar, publicizar e firmar a participação e engajamento das instituições públicas e privadas no PANDEFLORR.
 
-CAPITULO ll DO PLANEJAMENTO, GESTÃO E EXECUÇÃO
+#### CAPÍTULO II DO PLANEJAMENTO, GESTÃO E EXECUÇÃO
 
-Art. 6e O planejamento, a gestão e execução do PANDEFLORR, será elaborado e revisado em consonância com a PolhicaEstadual de Meio Ambiente e a Política Estadual de Desenvolvimento da Agricultura no Estado de Roraima, na forma
+**Art. 6º** O planejamento, a gestão e execução do PANDEFLORR, será elaborado e revisado em consonância com a Política Estadual de Meio Ambiente e a Política Estadual de Desenvolvimento da Agricultura no Estado de Roraima, na forma
 
-Lei C>rd]néria(=Â$À CiVi]/i)ÂTL/LEG]$LP;T]V0 94634] 9 SEE131DI.0001$32/2Q23.18/ Pg.4
+Lei Ordinária CASA CIVIL/DATL/LEGISLATIVO 9463419 SEI 13101.0001532/2023.18/ po. 4 da lei.
 
-da lei
+**Art. 7º** Para atingir seus objetivos, o Plano Estadual de Desenvolvimento Florestal para Agricultura Familiar e Agricultura Familiar Indígena no estado de Roraima - PANDEFLORR promoverá o planejamento, a programação e os projetos, compatibilizando os seguintes requisitos:
 
-Art. 7e Para atingir seus objetivos,o Plano Estadualde Desenvolvimento Florestal para Agricultura Familiar e Agricultura Familiar Indígena no Estado de Roraima - PANDEFLORRpromoverá o planejamento, a programação e os projetos, compatibilizando os seguintes requisitos:
+1 - normativos ambientais;
 
-1- normativos ambientais;
+Il - de acordo com o PNATER e PRONATER, consoante Lei 12.188/2010;
 
-11 de acordo com o PNATER e PRONATER. consoante Lei 12.188/2010 l
+III - infraestrutura e serviços;
 
-- infraestrutura e serviços
+IV - pesquisa, desenvolvimento e inovação;
 
-IV - pesquisa, desenvolvimento e inovação
+V - gestão do plano, baseado no ESG- Ambiental, Social e Governança;
 
-V - gestão do plano, baseado no ESG-Ambiental, Social e Governança;
+VI - créditos, subsídios, parceria e investimentos diversificados;
 
-VI créditos, subsídios, parceria e investimentos diversificados;
+VII - serviços ambientais PRA, PSA e PRAD;
 
-Vll - serviços ambientais PRA, PSA e PRAD
+VIII - cooperativismo, associativismo e outras formas organizacionais;
 
-Vlll cooperativismo, associativismo e outras formas organizacionais;
+IX - educação ambiental e rural;
 
-IX - educação ambiental e rural
+capacitação continuada, profissionalização, controle e desenvolvimento científico local.
 
-X - capacitação continuada. profissionalização, controle e desenvolvimentocient#ico local.
+#### CAPÍTULO III
 
-CAPITULO l l l FUNDO ESTADUAL DE DESENVOLVIMENTOFLORESTAL PARAAGRICULTURA FAMILIAR E AGRICULTURA FAMILIAR INDÍGENA NO ESTADO DE RORAIMA- FUNDEFLORR.
+FUNDO ESTADUAL DE DESENVOLVIMENTO FLORESTAL PARA AGRICULTURA FAMILIAR E AGRICULTURA FAMILIAR INDÍGENA NO ESTADO DE RORAIMAFUNDEFLORR.
 
-##### Seção l Do Fundo
+##### Seção I Do Fundo
 
-Art. 8QFica criado o Fundo Estadual de Desenvolvimento Florestal para AgriculturaFamiliare AgriculturaFamiliarIndígenano Estadode Roraima- FUNDEFLORR,vinculado à Fundação Estadual do Meio Ambiente e Recursos Hídricos - FEMARHe subordinado ao Conselho Gestor do Programa FUNDEFLORR,que fará seu gerenciamento administrativo, financeiro e contábil com aprovação de seus conselheiros.
+**Art. 8º** Fica criado o Fundo Estadual de Desenvolvimento Florestal para Agricultura Familiar e Agricultura Familiar Indígena no Estado de Roraima Art. Be Fica criado o Fundo Estadual de Desenvolvimento Florestal para FUNDEFLORR, vinculado à Fundação Estadual do Meio Ambiente e Recursos Hídricos - FEMARH e subordinado ao Conselho Gestor do Programa FUNDEFLORR, que fará seu gerenciamento administrativo, financeiro e contábil com aprovação de seus conselheiros.
 
-Art. 9e O FUNDEFLORRtem como finalidade recepcionar recursos L©i Grdlnáílã CASA CIVil/DÃTL/LEGiSLATiVo 94634} 9 SEl1310].GÜ0]532/2023.18/ Pg.5
+**Art. 9º** O FUNDEFLORR tem como finalidade recepcionar recursos
 
-para
+Lei Ordinéria CASA CIVIL/DATL/LEGISLATIVO 9463419 SEI 13101.0001532/2023.18/ pg. 5 para:
 
-1 - apoiar e manter o custeio e investimento às diversas modalidades de projetos florestais alicerçados na conservação e preservação ambiental, socioeconómica e sustentabilidade;
+1 - apoiar e manter o custeio e investimento às diversas modalidades de projetos florestais alicerçados na conservação e preservação ambiental, socioeconômica e sustentabilidade;
 
-11 - apoiar iniciativas de produção voltadas aos SAFs (Sistemas Agroflorestais) baseado no plantio de espécies (cacau, pupunha, açaí; café, dentre outras) que garantam a segurança alimentar e geração de renda às famílias;
+|| - apoiar iniciativas de produção voltadas aos SAFs (Sistemas Agroflorestais) baseado no plantio de espécies (cacau, pupunha, açaí, café, dentre outras) que garantam a segurança alimentar e geração de renda às famílias;
 
-111- apoiar e manter o custeio para os projetos que versem sobre a reposição florestal;
+III - apoiar e manter o custeio para os projetos que versem sobre a reposição florestal;
 
-IV - capacitação e profissionalização aos agentes envolvidos no plano
+IV - capacitação e profissionalização aos agentes envolvidos no plano;
 
-V - promover o custeio e investimento para a assistência técnica florestal, com base no PNATERe PRONATER,consoante Lei 12.188/2010;
+V - promover o custeio e investimento para a assistência técnica florestal, com base no PNATER e PRONATER, consoante Lei 12.188/2010;
 
 VI - apoiar o custeio de pesquisas voltadas aos resultados obtidos das variedades de plantios florestais instalados;
 
-Vll - promover a publicidade do plano desenvolvido tanto em âmbito nacionalquanto internacional.
+VII - promover a publicidade do plano desenvolvido tanto em âmbito nacional quanto internacional.
 
-**Art. 10.** São objetivos do FUNDEFLORR
+**Art. 10.** São objetivos do FUNDEFLORR:
 
-1 - assegurar ao estado de Roraima a diversidade florestal para os diversos fins e usos potenciais da floresta plantada, manejo florestal sustentável, créditode reposiçãoe uso da madeiraquandona erradicação da florestae na exploração do manejo;
+1 - assegurar ao estado de Roraima a diversidade florestal para os diversos fins e usos potenciais da floresta plantada, manejo florestal sustentável, crédito de reposição e uso da madeira quando na erradicação da floresta e na exploração do manejo;
 
-11- assegurar ao estado de Roraima por meio especial da iniciativa pública fomentar a reposição florestal de agricultores, produtores, pecuaristas e ao setor madeireiro, para o usuário que optar pela adesão pelo pagamento da taxa de Reposição Florestal;
+Il - assegurar ao estado de Roraima por meio especial da iniciativa
 
-- promover a recuperação de áreas degradadas, recomposição de áreas de preservação permanente e reserva legal;
+o ao estado pública fomentar a reposição florestal de agricultores, produtores, pecuaristas e ao setor madeireiro, para o usuário que optar pela adesão pelo pagamento da Taxa de Reposição Florestal;
 
-lv incentivar a realização de estudos científicos ambientais
+III - promover a recuperação de áreas degradadas, recomposição de áreas de preservação permanente e reserva legal;
 
-**Art. 11.** São fontes de recursosdo Fundo Estadualde Desenvolvimento Florestal para Agricultura Familiar e Agricultura Familiar Indígena no Estado de Roraima- FUNDEFLORR:
+IV - incentivar a realização de estudos científicos ambientais.
 
-dotações consignadas no orçamento do Estado e os créditos Le[ C>rd]nér]3GABA C]Vi]/DÂTL/LEGISLATIVO g4634] 9 $E! 131Q1.0001532/2023.18/ Pg. $
+**Art. 11.** São fontes de recursos do Fundo Estadual de Desenvolvimento Florestal para Agricultura Familiar e Agricultura Familiar Indígena no Estado de Roraima- FUNDEFLORR:
 
-adicionais e especiais
+1 - dotações consignadas no orçamento do Estado e os créditos
 
-11-taxa de reposição florestal;
+Lei Ordinária CASA CIVIL/DATL/LEGISLATIVO 9463419 SEI 13101.0001532/2023.18 / pg. 6 adicionais e especiais;
 
-111- operações de crédito ou financiamentos contraídos pelo Estado destinados ao Plano para a execução dos projetos florestais, silvicultura e agrosilvopastoril;
+Il - taxa de reposição florestal;
 
-IV - transferências da União
+III - operações de crédito ou financiamentos contraídos pelo Estado destinados ao Plano para a execução dos projetos florestais, silvicultura e agrosilvopastoril;
 
-V - doações e contribuições financeiras de pessoa jurídica ou fbica em favor do Fundo, de origem nacional e internacional;
+IV - transferências da União;
 
-VI rendimentos de aplicações financeiras realizadas com recursos do Fundo; e
+V - doações e contribuições financeiras de pessoa jurídica ou física em favor do Fundo, de origem nacional e internacional;
 
-Vll - amortizações, juros, retornos e qualquer renda resultante de operações realizadas com recursos do Fundo.
+VI - rendimentos de aplicações financeiras realizadas com recursos do Fundo; e
 
-**Parágrafo único.** Os recursos destinados ao FUNDEFLORR serão transferidos díretamenteao seu Conselho Gestor, indicado no art. 16 desta Lei, independentemente de autorização.
+VII - amortizações, juros, retornos e qualquer renda resultante de operações realizadas com recursos do Fundo.
 
-**Art. 12.** Os recursos do FUNDEFLORR terão a seguinte destinação
+**Parágrafo único.** Os recursos destinados ao FUNDEFLORR serão transferidos diretamente ao seu Conselho Gestor, indicado no art. 16 desta Lei, independentemente de autorização.
 
-5% (cinco por cento) para as atividades administrativas do Fundo;
+**Art. 12.** Os recursos do FUNDEFLORR terão a seguinte destinação:
 
-11 5% (cinco por cento) para ações de educação ambiental;
+1 - 5% (cinco por cento) para as atividades administrativas do Fundo;
 
-111- 10% (dez por cento) para o de desenvolvimento de pesquisas aplicadase assistência técnica florestal;
+Il - 5% (cinco por cento) para ações de educação ambiental;
 
-IV - 80% (oitenta por cento) para as atividades de florestamento. reflorestamento, recuperação de áreas degradadas, recuperação de áreas de reserva legal e áreas de preservação permanente
+III - 10% (dez por cento) para o de desenvolvimento de pesquisas aplicadas e assistência técnica florestal;
 
-**Art. 13.** Poderão ser beneficiários do PANDEFLORR e FUNDEFLORR. observados os objetivos estabelecidos no art. 3e desta Lei, pessoas fbicas desde que tenham a posse ou a propriedaderural e povos originários que habitem na terra indígena no Estado de Roraima, conforme estabelecido por critérios técnicos e referendado pelo Conselho Gestor a que se refere o art. 16 desta Lei:
+IV - 80% (oitenta por cento) para as atividades de florestamento, reflorestamento, recuperação de áreas degradadas, recuperação de áreas de reserva legal e áreas de preservação permanente.
 
-1 - agricultores familiares, agricultores familiares indígenasque estabeleçam parcerias com pessoa jurídica de direito público transformadora ou consumidora de produtos de florestas plantadas, instaladas no Estado, para realização de investimentos relacionados ou com contrato de fornecimento de L©i Ordinária CASA CIVIL/OATL/LEGISLATIVO 94834]g $EI ]3301 .GQOq532/2Q23.]8/ P9. 7
+**Art. 13.** Poderão ser beneficiários do PANDEFLORR e FUNDEFLORR, observados os objetivos estabelecidos no art. 3º desta Lei, pessoas físicas desde que tenham a posse ou a propriedade rural e povos originários que habitem na terra indígena no Estado de Roraima, conforme estabelecido por critérios técnicos e referendado pelo Conselho Gestor a que se refere o art. 16 desta Lei:
 
-madeira reflorestada e seus subprodutos com ela firmado;
+1 - agricultores familiares, agricultores familiares indígenas que estabeleçam parcerias com pessoa jurídica de direito público transformadora ou consumidora de produtos de florestas plantadas, instaladas no Estado, para realização de investimentos relacionados ou com contrato de fornecimento de
 
-11- agricultores familiares e agricultores familiares indígenas, nos termos do regulamento,permitidaa adoção de sistemasde: silviculturae agrosílvopastoril;
+Lei Ordinária CASA CIVIL/DATL/LEGISLATIVO 9463419 SEI 13101.0001532/2023.18 / pg.7 madeira reflorestada e seus subprodutos com ela firmado;
 
-111- cooperativas e associações com objetivos sociais voltados à produção agropecuária ou florestal;
+Il - agricultores familiares e agricultores familiares indígenas, nos termos do regulamento, permitida a adoção de sistemas de: silvicultura e agrosilvopastoril;
 
-IV - consumidores de matéria-prima oriunda de florestas plantadas
+III - cooperativas e associações com objetivos sociais voltados à produção agropecuária ou florestal;
 
-**Art. 14.** O regulamento do Fundo Estadual de Desenvolvimento Florestalpara Agricultura Familiare Agricultura FamiliarIndbena no Estado de Roraima - FUNDEFLORR, será proposto e aprovado pelo Conselho Gestor do Programa, que estabelecerá;
+IV - consumidores de matéria-prima oriunda de florestas plantadas.
 
-1 - normas e procedimentos operacionais padronizado para a gestão do plano e complementos relativos às condições gerais eaos requisitos descritos no
+**Art. 14.** O regulamento do Fundo Estadual de Desenvolvimento Florestal para Agricultura Familiar e Agricultura Familiar Indígena no Estado de Roraima - FUNDEFLORR, será proposto e aprovado pelo Conselho Gestor do Programa, que estabelecerá:
 
-art. 13 desta Lei;
+1 - normas e procedimentos operacionais padronizado para a gestão do plano e complementos relativos às condições gerais e aos requisitos descritos no Art. 13 desta Lei;
 
-11 - metodologia, formas e meios de implementação das ações previstas nos ans. 4e e 5e desta Lei;
+- metodologia, formas e meios de implementação das ações previstas nos arts. 4º e 5º desta Lei;
 
-ll l atribuições do Conselho Gestor do PANDEFLORR e FUNDEFLORR
+III - atribuições do Conselho Gestor do PANDEFLORR e FUNDEFLORR.
 
-**Art. 15.** O Fundo Estadual de Desenvolvimento Florestal para Agricultura Familiar e Agricultura Familiar Indbena no Estado de Roraima FUNDEFLORR, será gerido pelo Conselho Gestor do Programa FUNDEFLORR.
+**Art. 15.** O Fundo Estadual de Desenvolvimento Florestal para Agricultura Familiar e Agricultura Familiar Indígena no Estado de Roraima - FUNDEFLORR, será gerido pelo Conselho Gestor do Programa FUNDEFLORR.
 
-##### Seção ll Do Conselho Gestor
+##### Seção II Do Conselho Gestor
 
-**Art. 16.** O Conselho terá a seguinte composição
+**Art. 16.** O Conselho terá a seguinte composição:
 
-1- Casa Civil do Estado de Roraima
+1 - Casa Civil do Estado de Roraima;
 
-11 Fundação Estadual de Meio Ambiente e Recursos Hídricos FEMARH
+Il - Fundação Estadual de Meio Ambiente e Recursos Hídricos - FEMARH;
 
-l ll Instituto de Assistência técnica e Extensão Rural de Roraima IATER;
+III - Instituto de Assistência Técnica e Extensão Rural de Roraima - IATER;
 
-IV - Secretaria de Agricultura, Desenvolvimento e Inovação SEADI
+IV - Secretaria de Agricultura, Desenvolvimento e Inovação - SEADI;
 
-V - Assembleia Legislativado Estado de Roraima ALE/RR Lel Ordinária CASA CIVil/DATL/LEGi$LÂTiy<) 94634] g $g113101.0001532/2023.18/Pg.8
+V - Assembleia Legislativa do Estado de Roraima - ALE/RR;
 
-VI Agência de Fomento do Estado de Roraima S/A DESENVO LVE RORAIMA;
+Lei Ordinária CASA CIVIL/DATL/LEGISLATIVO 9463419 SEI 13101.0001532/2023.18/ pg.8
 
-Vll - Secretaria de Estado do Índio - SEl;
+VI - Agência de Fomento do Estado de Roraima S/A - DESENVOLVE RORAIMA;
 
-Vlll - Federação da Agricultura e Pecuária do Estado de Roraima - FAERR;
+VII - Secretaria de Estado do Índio - SEI;
 
-ub-uv uvu ll P lllq.4\.4VI \+-J l]\4 /'\\]] ]lu\41t.\.]]Ç] \JÇ; ]\\]] Ca]]]]C] ' l LI/'\\J '
+VIII - Federação da Agricultura e Pecuária do Estado de Roraima - FAERR;
 
-RR;
+IX - Federação dos Trabalhadores na Agricultura de Roraima - FETAG - RR;
 
 X - Universidade Estadual de Roraima - UERR;
 
 XI - Fundação de Amparo à Pesquisa do estado de Roraima - FAPERR;
 
-Xll - ServiçoBrasileiro de Apoioàs Microe Pequenas Empresas - SEBRAE;
+XII - Serviço Brasileiro de Apoio às Micro e Pequenas Empresas - SEBRAE;
 
-xlll - t=mpresa Brasileira de Pesquisa Agropecuária EMBRAPA;
+XIII - Empresa Brasileira de Pesquisa Agropecuária - EMBRAPA;
 
 XIV - Universidade Federal de Roraima - UFRR.
 
-$ 1e As entidades supracitadas deverão indicar um titu lar e um suplente como seu representante.
+**§ 1º** As entidades supracitadas deverão indicar um titular e um suplente como seu representante.
 
-$ 2e O Conselho Gestor do FUNDEFLORR será presidido pelo Presidente da Fundação Estadual de Meio Ambiente e Recursos Hídricos - FEMARH.
+**§ 2º** O Conselho Gestor do FUNDEFLORR será presidido pelo Presidente da Fundação Estadual de Meio Ambiente e Recursos Hídricos - FEMARH.
 
-$ 39 Poderãoser criadas Câmaras%ecnicas, com prazo de funcionamento consignado em Ata, para apoiar a gestão do FUNDEFLORR
+**§ 3º** Poderão ser criadas, Câmaras Técnicas, com prazo de funcionamento consignado em Ata, para apoiar a gestão do FUNDEFLORR.
 
-##### Seção lll Das Competências do Conselho Gestor
+##### Seção III Das Competências do Conselho Gestor
 
-**Art. 17.** São competências do Conselho Gestor do Fundo Estadual de DesenvolvimentoFlorestalpara Agricultura Familiare Agricultura FamiliarIndbena no Estado de Roraima- FUNDEFLORR:
+**Art. 17.** São competências do Conselho Gestor do Fundo Estadual de Desenvolvimento Florestal para Agricultura Familiar e Agricultura Familiar Indígena no Estado de Roraima- FUNDEFLORR:
 
 1 - elaborar seu Regimento Interno a ser publicado por Decreto Governamental;
 
-11- estabelecer a agenda de reuniões e torna-la pública;
+II - estabelecer a agenda de reuniões e torná-la pública;
 
-Lel C>ídinárlaCASA CllVIL/DATL/LEGISLATIVA 94634{ g SEÊ13101.OOG1532/2023.18/ Pg.9
+Lei Ordinária CASA CIVIL/DATL/LEGISLATIVO 9463419 SEI 13101.0001532/2023.18/ pg. 9
+
+!!! - fomentar processo de certificação florestal para a garantia da origem da matéria-prima de florestas plantadas;
+
+V - estabelecer mecanismos para a comercialização de créditos, derivados de florestas incentivadas pelo PANDEFLORR;
+
+V - estabelecer mecanismos para destinar recursos aos familiares rurais e indígenas;
+
+VI - analisar projetos e propostas de financiamento e decidir sobre a destinação dos recursos do Fundo, atendendo ao disposto nos arts. 2º, 3º e 9º desta Lei.
+
+##### Seção IV Das Disposições Gerais
+
+**Art. 18.** Todos os contribuintes do PANDEFLORR estarão isentos da responsabilidade da aplicabilidade dos recursos, como também pelos resultados obtidos nos projetos, subsídios e financiamentos destinados às pessoas físicas destinados pelo fundo.
+
+**Art. 19.** O Poder Executivo regulamentará esta Lei, no que for necessário à sua aplicação e cumprimento as normas vigentes.
+
+**Art. 20.** Esta Lei entra em vigor na data de sua publicação.
+
+Palácio Senador Hélio Campos/RR, 24 de julho de 2023.
+
+(assinatura eletrônica) ANTONIO DENARIUM
+
+Governador do Estado de Roraima
+
+sei. Documento assinado eletronicamente por Antonio
+
+Denarium, Governador do Estado de Roraima, em 24/07/2023, às assinatura eletronica
+
+13:04, conforme Art. 5º, XIII, "b", do Decreto Nº 27.971-E/2019.
+
+A autenticidade do documento pode ser conferida no endereço https://sei.rr.gov.br/autenticar informando o código verificador 9366625 e o código CRC D77D70F2.
+
+13101.0001532/2023.18 9463419V6
+
+Lei Ordinária CASA CIVIL/DATL/LEGISLATIVO 9463419 SEI 13101.0001532/2023.18/ pg. 10

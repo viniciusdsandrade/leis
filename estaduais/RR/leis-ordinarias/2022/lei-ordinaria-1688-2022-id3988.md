@@ -13,98 +13,106 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 1.688, de 15 de junho de 2022
 
-Estado de Roraima Amazânia: património dos brasileiros
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI Ng 1.688, DE 15 DE JUNHO DE 2022
+LEI N° 1.688, DE 15 DE JUNHO DE 2022.
 
-Incorpora à legislação tributária estadual o Convênio ICMS 178/21, que prorroga as disposições de convênios ICES que dispõem sobre benefícios fiscais.
+Incorpora à legislação tributária estadual o Convênio ICMS 178/21, que prorroga as disposições de convênios ICMS que dispõem sobre benefícios fiscais.
 
-O GOVERNADORDO ESTADODERORAIMA: Faço saber que a Assembleia Legislativa aprovou e eu sanciono a seguinte Leí:
+O GOVERNADOR DO ESTADO DE RORAIMA:
 
-Art. IQ Fica incorporado à legislação tributária estadual o Convênio ICES 178, de IQ de outubro de 2021, que prorroga, até 30 de abril de 2024, as disposições de convênios ICES que dispõem sobre benefkios fiscais, dentre os quais, os seguintes convênios de interesse do Estado de Roraima:
+Faço saber que a Assembleia Legislativa aprovou e eu sanciono a seguinte Lei:
 
-1- Convênio ICES no 24/89, de 28 de março de 1989, que isenta do ICES as operações de entrada de mercadoria importadas para a industrialização de componentes e derivados de sangue nos casos que especifica;
+**Art. 1º** Fica incorporado à legislação tributária estadual o Convênio ICMS 178, de 1º de outubro de 2021, que prorroga, até 30 de abril de 2024, as disposições de convênios ICMS que dispõem sobre benefícios fiscais, dentre os quais, os seguintes convênios de interesse do Estado de Roraima:
 
-11- Convênio ICES ne 104/89, de 24 de outubro de 1989, que autorjiãa a concessão de isenção do ICES na importação de bens destinados a ensihó, pesquisa e serviços médico hospitalares;
+1 - Convênio ICMS nº 24/89, de 28 de março de 1989, que isenta do ICMS as operações de entrada de mercadoria importadas para a industrialização de componentes e derivados de sangue nos casos que especifica;
 
-- ConvênioICESne 16/91, de 25 de junho de 1991, que autoriza o Estado de Roraima a conceder isenção do ICMSnas operações que especifica;
+II - Convênio ICMS n° 104/89, de 24 de outubro de 1989, que autoriza a concessão de isenção do ICMS na importação de bens destinados a ensino, pesquisa e serviços médico hospitalares;
 
-IV - Convênio ICMSne 38/91, de 7 de agosto de 1991, que dispõe sobre a concessão de isenção do ICMSnas aquisiçõesde equipamentos e acessórios destinadosàs instituiçõesque atendam aos portadores de deficiênciafbica auditiva, mental visual e múltipla;
+III - Convênio ICMS nº 16/91, de 25 de junho de 1991, que autoriza o Estado de Roraima a conceder isenção do ICMS nas operações que especifica;
 
-V - Convênio ICMSne 41/91, de 7 de agosto de 1991, que autoriza os Estados e o Distrito Federal a conceder isenção do ICES na importação pela APAE dos remédios que especifica;
+IV - Convênio ICMS n° 38/91, de 7 de agosto de 1991, que dispõe sobre a concessão de isenção do ICMS nas aquisições de equipamentos e acessórios destinados às instituições que atendam aos portadores de deficiência física auditiva, mental visual e múltipla;
 
-VI - Convênio ICMS n9 52/91, de 26 de setembro de 1991, que concede redução da base de cálculo nas operações com equipamentos industriais e implementos agrkolas;
+V - Convênio ICMS nº 41/91, de 7 de agosto de 1991, que autoriza os Estados e o Distrito Federal a conceder isenção do ICMS na importação pela APAE dos remédios que especifica;
 
-Vll - Convênio ICES ng 75/91, de 5 de dezembro de 1991, que dispõe f"hl«.:--êlf\ :\)';,:]. #"/\e./\ g'"-$v{: ,ÍÍ"'ÇA"'!": /f i=f"l=$e=} Ã "Í"!\?#""\ <')'76'.Q'7'''} Q.!=! '1''ÍÍ\'$ r'Çf't€1€1>4 "?j'){xi'l'Í ':Ç] f /v.{ ,3
+VI - Convênio ICMS n° 52/91, de 26 de setembro de 1991, que concede redução da base de cálculo nas operações com equipamentos industriais e implementos agrícolas;
 
-sobre concessãode redução de base de cálculo do ICES nas saídasde aeronaves peças, acessórios e outras mercadorias que especifica;
+VII - Convênio ICMS nº 75/91, de 5 de dezembro de 1991, que dispõe
 
-Vlll - Convénio ICMSne 20/92, de 3 de abril de 1992 que autoriza os Estados e o Distrito Federal a isentar do ICES a importação do exterior de reprodutores e matrizes caprinos;
+CL30101 Ana0170091 28 inee a0 1 sobre concessão de redução de base de cálculo do ICMS nas saídas de aeronaves, peças, acessórios e outras mercadorias que especifica;
 
-IX - Convênio ICES no 78/92, de 30 de julho de 1992, que autoriza os Estados e o Distrito Federala não exigir o imposto nas doações de mercadorias por contribuintes do imposto à Secretariada Educação;
+VIII - Convênio ICMS n° 20/92, de 3 de abril de 1992, que autoriza os Estados e o Distrito Federal a isentar do ICMS a importação do exterior de reprodutores e matrizes caprinas;
 
-X - Convênio ICES ne 123/92, de 25 de setembro de 1992, que autoriza os Estados e o Distrito Federala conceder isenção às operações internas e interestaduais com pós-larva de camarão;
+IX - Convênio ICMS n° 78/92, de 30 de julho de 1992, que autoriza os Estados e o Distrito Federal a não exigir o imposto nas doações de mercadorias por contribuintes do imposto à Secretaria da Educação;
 
-XI - Convênio ICES ne 82/95, de 26 de outubro de 1995, que autoriza os Estados e o DistritoFederal a concederisençãodo ICESàs doaçõesde mercadorias efetuadas ao Governo do Estado, para distribuição a pessoas necessitadas;
+X - Convênio ICMS n° 123/92, de 25 de setembro de 1992, que autoriza os Estados e o Distrito Federal a conceder isenção às operações internas e interestaduais com pós-larva de camarão;
 
-Xll - Convênio ICES ne 84/97, de 26 de setembro de 1997, que autorizaos Estadose o Distrito Federala concederisençãodo ICMSna comercialização de produtos destinados a órgãos ou entidades da administração puoiica;
+XI - Convênio ICMS nº 82/95, de 26 de outubro de 1995, que autoriza os Estados e o Distrito Federal a conceder isenção do ICMS às doações de mercadorias efetuadas ao Governo do Estado, para distribuição a pessoas necessitadas;
 
-Xlll - Convênio ICES ng 47/98, de 19 de junho de 1998 que isenta do ICES as operações que indica, relativas à Empresa Brasileira de Pesquisa Agropecuária - EMBRAPA;
+XII - Convênio ICMS nº 84/97, de 26 de setembro de 1997, que autoriza os Estados e o Distrito Federal a conceder isenção do ICMS na comercialização de produtos destinados a órgãos ou entidades da administração pública;
 
-XIV - Convênio ICES ne 57/98, de 19 de junho de 1998, que isenta do ICES as saídas de mercadorias doadas a órgãos e entidades da administração direta e indíreta para distribuição às vítimas da seca;
+XIII - Convênio ICMS nº 47/98, de 19 de junho de 1998, que isenta do ICMS as operações que indica, relativas à Empresa Brasileira de Pesquisa Agropecuária - EMBRAPA;
 
-XV - Convênio ICMSne 95/98, de 18 de setembro de 1998, que concede isenção do ICES nas importações de produtos ímunobiológicos, medicamentos e inseticidas, destinados à vacinação e combate a dengue, malária e febre amarela, realizadas pela Fundação Nacional de Saúde;
+XIV - Convênio ICMS n° 57/98, de 19 de junho de 1998, que isenta do ICMS as saídas de mercadorias doadas a órgãos e entidades da administração direta e indireta para distribuição às vítimas da seca;
 
-XVI - Convênio ICMS ne 116/98, de ll de dezembro de 1998 que concede isenção do ICMSàs operações com preservativos;
+XV - Convênio ICMS nº 95/98, de 18 de setembro de 1998, que concede isenção do ICMS nas importações de produtos imunobiológicos, medicamentos e inseticidas, destinados à vacinação e combate a dengue, malária e febre amarela, realizadas pela Fundação Nacional de Saúde;
 
-XVll - Convênio ICMSng 1/99, de 2 de março de 1999, que concede isenção do ICES às operações com equipamentos e insumos destinados à prestação de serviços de saúde;
+XVI - Convênio ICMS n° 116/98, de 11 de dezembro de 1998, que concede isenção do ICMS às operações com preservativos;
 
-XVlll - Convênio ICMS ng 96/00 de 15 de dezembrode 2000, que autoriza os Estados do Amazonas e Roraima a conceder isenção nas operações internas com pescado regional, exceto Pirarucu ?"'\i"f'i;rV: r;..:3 f''' j\ 'CÂ !""'lvÊ} ,f'Í"v\''rÊ /: Í=f'=i(=} .Ã "Í"i\ /Í"'\ e'yygqn"?'') qb!=} f)r).'i Í\4 f'Bf'\e<)4 "7/'>Í\:"'1}4
+XVII - Convênio ICMS n° 1/99, de 2 de março de 1999, que concede isenção do ICMS às operações com equipamentos e insumos destinados à prestação de serviços de saúde;
 
-XIX - Convênio ICES ne 38/01, de 6 de julho de 2001, que concede isenção do ICES às operações internas e interestaduais com automóveis de passageiros, para utilização como táxi;
+XVIII - Convênio ICMS nº 96/00, de 15 de dezembro de 2000, que autoriza os Estados do Amazonas e Roraima a conceder isenção nas operações internas com pescado regional, exceto Pirarucu;
 
-XX - Convênio ICES ne 140/01, de 19 de dezembro de 2001 que concede isenção do ICES nas operações com medicamentos;
+a5I 70101 A0e017909 90!Aa "
 
-XXI - Convênio ICMSne 87/02, de 28 de junho de 2002, que concede isenção do ICES nas operações com fármacos e medicamentos destinados a órgãos da Administração Pública Direta Federal, Estadual e Municipal;
+XIX - Convênio ICMS nº 38/01, de 6 de julho de 2001, que concede isenção do ICMS às operações internas e interestaduais com automóveis de passageiros, para utilização como táxi;
 
-XXll - Convênio ICES ne 18/03. de 4 de abril de 2003, que dispõe sobre a isenção do ICES nas operações relacionadas ao Programa de Segurança Alimentar e Nutricional;
+XX - Convênio ICMS n° 140/01, de 19 de dezembro de 2001, que concede isenção do ICMS nas operações com medicamentos;
 
-XXlll - ConvênioICES ne 62/03, de 4 de julho de 2003, que concede benefkios fiscais a operações relacionadas com o Projeto Integrado de Exploração Agropecuária e Agroindustrial do Estado de Roraima;
+XXI - Convênio ICMS nº 87/02, de 28 de junho de 2002, que concede isenção do ICMS nas operações com fármacos e medicamentos destinados a órgãos da Administração Pública Direta Federal, Estadual e Municipal;
 
-XXIV - Convênio ICES ng 79/05, de le de julho de 2005, que concede isenção do ICMS às operações destinadas aos Programas de Fortalecimentoe Modernização das Áreasde Gestão,de Planejamento e de ControleExternodos Estadose do Distrito Federal;
+XXII - Convênio ICMS n° 18/03, de 4 de abril de 2003, que dispõe sobre a isenção do ICMS nas operações relacionadas ao Programa de Segurança Alimentar e Nutricional;
 
-XXV - Convênio ICMSne 113/06, de 6 de outubro de 2006, que dispõe sobre a concessão de redução na base de cálculo do ICES devido nas saídas de biodiesel(B-100);
+XXIII - Convênio ICMS nº 62/03, de 4 de julho de 2003, que concede benefícios fiscais a operações relacionadas com o Projeto Integrado de Exploração Agropecuária e Agroindustrial do Estado de Roraima;
 
-XXVI - Convênio ICES ne 133/06, de 15 de dezembro de 2006, que autoriza os Estados e o Distrito Federal a conceder isenção do ICES na importação de máquinas, aparelhos e equipamentos industriais, bem como suas partes e peças, destinados a integrar o ativo imobilizado do Serviço Nacional de Aprendizagem Industrial - SENAI, do Serviço Nacional de Aprendizagem Comercial - SENAC, e do Serviço Nacional de Aprendizagem Rural - SENAR;
+XXIV - Convênio ICMS nº 79/05, de 1º de julho de 2005, que concede isenção do ICMS às operações destinadas aos Programas de Fortalecimento e Modernização das Áreas de Gestão, de Planejamento e de Controle Externo dos Estados e do Distrito Federal;
 
-XXVll - Convênio ICMSnQ9/07, de 30 de março de 2007, que autoriza os Estados a conceder isenção do ICES nas operações internas e interestaduais e na importação de medicamentos e equipamentos destinados a pesquisas que envolvam seres humanos, inclusive em programas de acesso expandido;
+XXV - Convênio ICMS n° 113/06, de 6 de outubro de 2006, que dispõe sobre a concessão de redução na base de cálculo do ICMS devido nas saídas de biodiesel (B-100);
 
-XXVlll - Convênio ICES ne l0/07, de 30 de março de 2007, que autoriza os Estados e o Distrito Federala conceder isençãode ICMSna importação de máquinas,equipamentos, partes e acessórios,destinadosa empresade radiodifusão;
+XXVI - Convênio ICMS nº 133/06, de 15 de dezembro de 2006, que autoriza os Estados e o Distrito Federal a conceder isenção do ICMS na importação de máquinas, aparelhos e equipamentos industriais, bem como suas partes e peças, destinados a integrar o ativo imobilizado do Serviço Nacional de Aprendizagem Industrial - SENAI, do Serviço Nacional de Aprendizagem Comercial - SENAC, e do Serviço Nacional de Aprendizagem Rural - SENAR;
 
-XXIX - Convênio ICMSng 23/07, de 30 de março de 2007, que isenta o ICES na saída de reagente para diagnóstico da doença de chagas destinada a órgão f"'\rf lf\ : i .:} f"'''Ãe.Â !'"'"!v!} /Í"\ã."l"! /ê !=/"'.i<=Ê ,âl"'ivi'""! g1'1'7ãn'7''} {1::1=} '1q-if"\4 !"\f\HKe>4 "?j'llÍxi'}4 qg / ../«:. 'ê
+XXVII - Convênio ICMS nº 9/07, de 30 de março de 2007, que autoriza os Estados a conceder isenção do ICMS nas operações internas e interestaduais e na importação de medicamentos e equipamentos destinados a pesquisas que envolvam seres humanos, inclusive em programas de acesso expandido;
 
-ou entidade da administração pública direta, suas autarquias e fundações
+XXVIII - Convênio ICMS n° 10/07, de 30 de março de 2007, que autoriza os Estados e o Distrito Federal a conceder isenção de ICMS na importação de máquinas, equipamentos, partes e acessórios, destinados a empresa de radiodifusão;
 
-XXX - Convénio ICMSna 73/10, de 3 de maio de 2010, que concede isenção do ICES nas operações com medicamento destinado ao tratamento dos portadores de GripeA (HINI);
+XXIX - Convênio ICMS nº 23/07, de 30 de março de 2007, que isenta o ICMS na saída de reagente para diagnóstico da doença de chagas destinada a órgão
 
-XXXI- ConvênioICESng 138/10.de 24 de setembrode 2010 que autoriza os Estados de Pernambuco e Roraima a conceder isenção do ICES nas saídas internas de geladeirasno âmbito do Programa de EficiênciaEnergética;
+I ai Perinário PARA PIDATIA ERIC ATIVA 5976979 SEI 29:01 A06017:9091 20 1 n0 ou entidade da administração pública direta, suas autarquias e fundações;
 
-XXXll- ConvênioICESne 38/12,de 30 de marçode 2012,que concede isenção do ICMSnas saídas de vekulos destinados a pessoas portadoras de deficiência fbica, visual, mental ou autista;
+XXX - Convênio ICMS nº 73/10, de 3 de maio de 2010, que concede isenção do ICMS nas operações com medicamento destinado ao tratamento dos portadores de Gripe A (H1N1);
 
-XXXlll - Convênio ICES nQ56/12, de 22 de junho de 2012. que dispõe sobre a instituiçãode crédito presumidoem substituiçãoaos estornos de débitos decorrentes das prestações de serviços de telecomunicações;
+XXXI - Convênio ICMS n° 138/10, de 24 de setembro de 2010, que autoriza os Estados de Pernambuco e Roraima a conceder isenção do ICMS nas saídas internas de geladeiras no âmbito do Programa de Eficiência Energética;
 
-XXXIV- ConvênioICES ne 73/16, de 8 de julho de 2016, que autoriza as unidadesfederadas que mencionaa concederemredução de base de cálculo do ICES nas operações internas com querosene de aviação- QAV e gasolinade aviação
+XXXII - Convênio ICMS nº 38/12, de 30 de março de 2012, que concede isenção do ICMS nas saídas de veículos destinados a pessoas portadoras de deficiência física, visual, mental ou autista;
 
-XXXV - Convênio ICMS ng 63/20, de 30 de julho de 2020, que autoriza as unidades federadas que menciona a conceder isenção do ICES incidente nas operações e correspondentes prestações de serviço de transporte realizadas no âmbito das medidas de prevenção ao contágio e de enfrentamento à pandemia causada pelo novo agente do coronavírus (SARS-CoV-2).
+XXXIII - Convênio ICMS nº 56/12, de 22 de junho de 2012, que dispõe sobre a instituição de crédito presumido em substituição aos estornos de débitos decorrentes das prestações de serviços de telecomunicações;
 
-Art. 2e Esta lei entra em vigor na data de sua publicação, produzindo efeitos a partir de le de janeiro de 2022
+XXXIV - Convênio ICMS nº 73/16, de 8 de julho de 2016, que autoriza as unidades federadas que menciona a concederem redução de base de cálculo do ICMS nas operações internas com querosene de aviação - QAV e gasolina de aviação - GAV;
 
-Palácio Senador Hélio Campos/RR, 15 de junho de 2022
+XXXV - Convênio ICMS nº 63/20, de 30 de julho de 2020, que autoriza as unidades federadas que menciona a conceder isenção do ICMS incidente nas operações e correspondentes prestações de serviço de transporte realizadas no âmbito das medidas de prevenção ao contágio e de enfrentamento à pandemia causada pelo novo agente do coronavírus (SARS-CoV-2).
 
-(assinatura eletrânica) ANTONIO DENARIUM Governador do Estado de Roraima
+**Art. 2º** Esta lei entra em vigor na data de sua publicação, produzindo efeitos a partir de 1º de janeiro de 2022.
 
-Documento assinado eletronicamente por Antonio Denarium, Governador do Estado de Roraima, em 15/06/2022, às 12:47, conforme Art. 5Q, Xlll, ''b'', do Decreto NO27.971-E/2019.
+Palácio Senador Hélio Campos/RR, 15 de junho de 2022.
 
-W A autenticidadedo documento pode ser conferida no endereço informando o código verificador 5224658 e o código CRCCC2E5B53.
+(assinatura eletrônica) ANTONIO DENARIUM
 
-r'"%r-flôr\ 3-;.:1 Í'"'/\<=ã #""ivii/Í"\:Í\"i"í /i í=r':Ê<=} í& T'fv'í""ç e'1)7anT'} } 'l''}«Í 14 ílí\CÍii1 "7/''11í'''')4 ''Rg / :...,.. ;4
+Governador do Estado de Roraima
+
+sei! Documento assinado eletronicamente por Antonio assinatura Denarium, Governador do Estado de Roraima, em 15/06/2022, às eletronica
+
+12:47, conforme Art. 5º, XIII, "b", do Decreto N° 27.971-E/2019.
+
+A autenticidade do documento pode ser conferida no endereço https://sei.rr.gov.br/autenticar informando o código verificador 5224658 e o código CRC CC2E5B53.
+
+C210201 26047:0006 2010a 2

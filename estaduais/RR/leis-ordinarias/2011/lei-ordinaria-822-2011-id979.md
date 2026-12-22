@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 822, de 03 de novembro de 2011
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 LEI N° 822 DE 3 DE NOVEMBRO DE 2011.
 
 "Altera o Anexo IV da Lei n° 773, de 4 de maio de 2010, que dispõe sobre a Instituição do Centro de Tecnologia de Informação Fazendária-CETIF."

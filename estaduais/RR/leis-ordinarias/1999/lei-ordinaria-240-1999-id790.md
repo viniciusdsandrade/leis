@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 240, de 06 de dezembro de 1999
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 REPUBLICAÇÃO DA LEI N° 240, DE 06 DE DEZEMBRO DE 1999, PUBLICADA NO DIÁRIO OFICIAL DO ESTADO DE RORAIMA N° 234, DE 21 DE DEZEMBRO DE 1999, PARA RETIFICAÇÃO DOS ARTIGOS 2o E 3o E DOS
 
 ANEXOS IEE

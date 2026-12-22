@@ -13,52 +13,90 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.135, de 08 de março de 2025
 
-Estado de Roraima "Amazõnia: património dos brasileiros"
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI Ng 2.135, DE 8 DE MARÇO DE 2025.
+Estado de Roraima
 
-Institui o Programa Ouvidoria da Educação e dá outras
+"Amazônia: patrimônio dos brasileiros"
 
-O GOVERNADOR DO ESTADO DERORAIMA: Faço saber que a Assembleia Legislativa aprova U e eu sanciona a seguinte Lei
+LEI Nº 2.135, DE 8 DE MARÇO DE 2025.
 
-Art. IQ Fica instituído o Programa Ouvidoria da Educaçêiono estado de Roraima, no âmbito da Secretaria de Estado da Educação e Desporto (SEED/RR)
+Institui o Programa Ouvidoria da Educação e dá outras providências.
 
-Art. 2e A Ouvidoria da Educação tem como objetivos:
+O GOVERNADOR DO ESTADO DE RORAIMA:
 
-1 - a melhoria dos serviços prestados pelo poder públICO estadual n.a área da educação;
+Faço saber que a Assembleia Legislativa aprovou e eu sanciono a seguinte Lei:
 
-11- a correçã0 de erros omissoes, desvios ou abusoli praticados na Rede Est adualde Ensino;
+**Art. 1º** Fica instituído o Programa Ouvidoria da Educação no estado de Roraima, no âmbito da Secretaria de Estado da Educação e Desporto (SEED/RR).
 
-- a apuração de fitos de improbidade e de ílkitos administrativos;
+**Art. 2º** A Ouvidoria da Educação tem como objetivos:
 
-IV - a prevenção e a correção de atou e procedimentos incompatiüeis com os p rincípios estabelecidos em Lei;
+1 - a melhoria dos serviços prestados pelo poder público estadual na área da educação;
+
+II - a correção de erros, omissões, desvios ou abusos praticados na Rede Estadual de Ensino;
+
+III - a apuração de atos de improbidade e de ilícitos administrativos;
+
+IV - a prevenção e a correção de atos e procedimentos incompatíveis com os princípios estabelecidos em Lei;
 
 V - proteção dos direitos dos educandos;
 
-VI - fortalecer os canais de abertura e diálogo com a se-piedadecivil; e
+VI - fortalecer os canais de abertura e diálogo com a sociedade civil; e
 
-Vll - apoiar os prof;issionais da educação para o desenvolvimento autónomo das suas atividades.
+VII - apoiar os profissionais da educação para o desenvolvimento autônomo das suas atividades.
 
-Art. 3PA Ouvidoria da Educação tem como função:
+**Art. 3º** A Ouvidoria da Educação tem como função:
 
-1- receber sugestõescom vistas ao aperfeiçoamentodo Sistemade Ensino Estadual;
+1 - receber sugestões com vistas ao aperfeiçoamento do Sistema de Ensino Estadual;
 
-Laí Ordinária CA$4. CIVIL/D;\TL/LEGISLATIVO ] g5961301 SEI ]3101.000a4]6/2C125.43/ P€1.l
+Lei Ordinária CASA CIVIL DATL/LEGISLATIVO 16596800 SEI 13101.0000416/2025.43/ pg. 1
 
-gK ASSEMBLEIA i.EGiSI,ATAVA DO ESTADO DE RORAibaA iÍli;iÍI Roraima
+Il - receber denúncias de abusos e maus-tratos nas Unidades Estaduais de Ensino;
 
-CONSIDERANDO que o veto parcial apostoà Lei n. 2.135, de 08 de março de 2025, foi rejeitado na sessãoordinária de 15 de abril de 2025, PUBLIQUEM-SE os dis.positivos vetados, conforme art. 43, $ 8', da Constituição Estadual de Roraima.
+!! - receber reclamações ou denúncias de assédios, abusos de autoridade ou de poder sobre os profissionais da educação no desenvolvimento de suas atividades.
 
-LEI N. 2.135,DE 08 DE MARÇO DE 2025
+**Art. 4º** A Ouvidoria da Educação receberá as sugestões, os relatos e as denúncias por meio de cartas, via internet, por telefone e/ou presencialmente em um ou mais locais a serem indicados pelo poder público estadual.
 
-Partes vetadas da Lei n. 2.135, de 08 de março de 2025, que Instiitui o Programa Ouvidoria da Educação e dá outras
+**Art. 5º** A Ouvidoria da Educação deverá encaminhar as sugestões e denúncias às autoridades competentes para que os problemas apontados sejam sanados o mais breve possível.
 
-O PRESIDENTEDA ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA, nos termos do $ 8' do art. 43 da Constituição Estadual, promulga:
+**Art. 6º** VETADO.
 
-Art. I' O artigo 6', da Lei n. 2.135, de 08 de março de 2025, passa a vigorar com a seguinte redação:
+**Art. 7º** Esta Lei entra em vigor na data de sua publicação.
 
-Art. 6' A regulamentação desta Lei Hlcará a cargo do Poder Executivo estadual em conjunto com o Conselho Estadual de Educação de Roraima, no quí3couber.
+Palácio Senador Hélio Campos/RR, 8 de março de 2025.
 
-Palácio Antânio Augusto Martins, 211de abril de 2025
+(assinatura eletrônica) ANTONIO DENARIUM
 
-Praça do Centro Cívico, 202 Centro CEP 69301-380 Boa Vista Roraima -- Brasil. Fine (9.5) 4009-5500/5501 ALE-RR na intemet: httpsl//gl:F:lçg:b!!.
+Governador do Estado de Roraima
+
+sei! Documento assinado eletronicamente por Antonio assinatura Denarium, Governador do Estado de Roraima, em 08/03/2025, às eletrônica
+
+00:50, conforme Art. 5º, XIII, "b", do Decreto Nº 27.971-E/2019.
+
+A autenticidade do documento pode ser conferida no endereço https://sei.rr.gov.br/autenticar informando o código verificador 16558432 e o código CRC 90F48A09.
+
+13101.0000416/2025.43 16596800V2
+
+Lei Ordinária CASA CIVIL/DATL/LEGISLATIVO 16596800 SEI 13101.0000416/2025.43 pg.2
+
+LEGISLATIVA ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA [=7l Roraima
+
+CONSIDERANDO que o veto parcial aposto à Lei n. 2.135, de 08 de março de 2025, foi rejeitado na sessão ordinária de 15 de abril de 2025, PUBLIQUEM-SE os dispositivos vetados, conforme art. 43, § 8º, da Constituição Estadual de Roraima.
+
+LEI N. 2.135, DE 08 DE MARÇO DE 2025
+
+Partes vetadas da Lei n. 2.135, de 08 de narço de 2025, que Institui o Program Duvidoria da Educação e dá outras providências.
+
+O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA, nos termos do § 8º do art. 43 da Constituição Estadual, promulga:
+
+**Art. 1°** O artigo 6°, da Lei n. 2.135, de 08 de março de 2025, passa a vigorar com a seguinte redação:
+
+**Art. 6º** A regulamentação desta Lei ficará a cargo do Poder Executivo estadual em conjunto com o Conselho Estadual de Educação de Roraima, no que couber.
+
+Palácio Antônio Augusto Martins, 28 de abril de 2025.
+
+A SOLDADO SAMPAIO
+
+Presidente da Assembleia Legislativa do Estado de Roraima
+
+Praça do Centro Cívico, 202 - Centro - CEP 69301-380 - Boa Vista - Roraima - Brasil. Fone (95) 4009-5500/5501. ALE-RR na internet: https://al.rr.leg.br/

@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 13, de 10 de dezembro de 1991
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 GOVEHMO DO ESTADO DE RORAIMA a§Sr??v \*?Rr ^Wòjm VMA
 
 LEI N2 013 DE 10 DE DEZEMBRoOÔeO ÍSffef DCZ9I H Çtt \*\*$
@@ -27,7 +29,7 @@ nômica Federal - CEF com a in terveniência do Estado de Ro raima na qualidade 
 
 O GOVERNADOR DO ESTADO DE RORAIMA, faz saber que a As sembléia Legislativa do Estado aprovou e eu sanciono a seguinte Lei:
 
-**Art. 12** - Fica autorizada a Companhia de Águas e Esgo tos de Roraima - CAER, empresa de economia mista do Estado de Ro raima, a realizar operação de financiamento com a Caixa Eôonômi ca Federal - CEF, com a interveniência do Estado de Roraima na quaiidade de Garantidor, até o valor de Cr$ 700.000.000,00 ( SE TECENTOS MILHÕES DE CRUZEIROS), a preços de setembro do éorren te exercício, atualizados monetariamente com base em Índices es tabelecidos pelo Governo Federal e destinados à complementaçao das obras de ampliação e melhoria do sistema de Abastecimento D' água de Boa Vista.
+**Art. 1º** - Fica autorizada a Companhia de Águas e Esgo tos de Roraima - CAER, empresa de economia mista do Estado de Ro raima, a realizar operação de financiamento com a Caixa Eôonômi ca Federal - CEF, com a interveniência do Estado de Roraima na quaiidade de Garantidor, até o valor de Cr$ 700.000.000,00 ( SE TECENTOS MILHÕES DE CRUZEIROS), a preços de setembro do éorren te exercício, atualizados monetariamente com base em Índices es tabelecidos pelo Governo Federal e destinados à complementaçao das obras de ampliação e melhoria do sistema de Abastecimento D' água de Boa Vista.
 
 **Art. 22** - Para garantir o principal e os acessórios Estado de Roraima utilizará parcelas do Fundo de Participação dos Estados - F.P.E., durante o prazo de vigência do Contrato de financiamento autorizado por esta Lei.
 

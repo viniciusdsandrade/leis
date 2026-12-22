@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 622, de 20 de dezembro de 2007
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 /
 
 LEIN° 622 DE 20 DE DEZEMBRO DE2007. et "Dispõe sobre a extinção, transformação e criação de Cargos em Comissão e Funções de S Assistência Intermediária para a Estrutura zs Organizacional da Secretaria de Estado da ^ Educação, Cultura e Desportos - SECD, e dá § outras providências." ^ gs 0 GOVERNADOR DO ESTADO DE RORAIMA, Faço saber que a Assembléia Legislativa aprovou e eu sanciono a seguinte Lei:

@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 334, de 10 de abril de 2023
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 Estado de Roraima "Amazânia: património dos brasileiros"
 
 LEI COMPLEMENTAR Ne 334, DE 10 DE ABRIL DE 2023

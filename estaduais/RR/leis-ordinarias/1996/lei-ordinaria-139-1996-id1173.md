@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 139, de 22 de julho de 1996
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 ESTADO DE RORAIMA ASSEM2L. LESÍSf.ATIVA
 
 GOVERNO DO ESTADO DE RoAÔmÍ^ -^ 96 22 I 4

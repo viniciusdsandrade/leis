@@ -13,18 +13,26 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 74, de 16 de setembro de 2025
 
-@$I$ãgI ASSEMBI.EIA LEGISLATIVA DO ESTADO DE RORAIMA ÍÍE\*IÍI !=111Ima
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-DECRETOLEGISLATIVON.74/2025
+ASSENBLENA LEGISLATIVA DORSTADO DE RORAIMA E Roraima
 
-Concedea comendaOrgulho de Roraima a Rafaela parques Salva, atleta olímpica da modalidade Boxe do estado de Roraima.
+DECRETO LEGISLATIVO N. 74/2025
 
-A ASSEMBLEIALEGISLATIVA DO ESTADODE RORAIMA fãz saberqueo Plenário aprovou e eu, presidente da Assembleia Legislativa, promulgo o se;guintedecreto legislativo: Art. I' Fica concedida a comenda Orgulho de Roraima, criada pela Re:soluçãon. lO, de 08 de abril de 2009, a RafaelaMarquêsSilva, atleta olímpica da modalií:ladoboxe, do estado de Roraima.
+Concede a comenda Orgulho de Roraima a Rafaela Marques Silva, atleta olímpica da modalidade Boxe do estado de Roraima.
 
-Art. 2' A Mesa Diretora adotará as providências necessáriasà realizztção de sessão especial para entrega da comenda constante do presente instrumento nomlativo.
+A ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA faz saber que o Plenário aprovou e eu, presidente da Assembleia Legislativa, promulgo o seguinte decreto legislativo:
 
-Art. 3' Este decreto legislativo entra em vigor na data de sua publicação.
+**Art. 1°** Fica concedida a comenda Orgulho de Roraima, criada pela Resolução n. 10, de 08 de abril de 2009, a Rafaela Marques Silva, atleta olímpica da modalidade boxe, do estado de Roraima.
 
-Palácio Antânio Augusto Martins, 16 de sete:mbro de 2025
+**Art. 2°** A Mesa Diretora adotará as providências necessárias à realização de sessão especial para entrega da comenda constante do presente instrumento normativo.
 
-Praça do Centro Cívico, 202 -- Centro - CEP 69301 -380 -- Boa Vista Roraíma -- Brasil. Fine(95) 4009-5500/5501 ALE-RR na intemet: httos://al.rr.leg.:bd.
+**Art. 3º** Este decreto legislativo entra em vigor na data de sua publicação.
+
+Palácio Antônio Augusto Martins, 16 de setembro de 2025.
+
+Deputado Estadual SOLDADO SAMPAIO
+
+Presidente da Asse ibleia Legislativa do Estado de Roraima
+
+Praça do Centro Cívico, 202 - Centro - CEP 69301-380 - Boa Vista - Roraima - Brasil. Fone (95) 4009-5500/5501. ALE-RR na internet: https://al.rr.leg.br/

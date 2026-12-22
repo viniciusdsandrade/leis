@@ -14,6 +14,8 @@ baixado_em: 2026-10-20
 ---
 # Decreto Legislativo nº 75, de 04 de julho de 2023
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 > Texto extraído da camada textual do PDF oficial; pode conter erros de reconhecimento. Confira o original indicado no cabeçalho.
 
 il])gaigK ASSEMBI.ZiA l.EGISLAnVA DO ESTADO DE RORAiMA Hiiii 131)ra ma

@@ -13,30 +13,36 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.120, de 27 de fevereiro de 2025
 
-27/02/2025.18:31 SEI/GRR - 16510140 - Lei Ordinária
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Estado de Roraima 'Alnazõnia: património dos brasileiros"
+27/02/2025, 18:31 SEI/GRR - 16510140 - Lei Ordinária
 
-LEI N' 2.120,DE 27 DE FEVEREIRO DE 2025
+Estado de Roraima
 
-Institui no Calendário Oficial do Estado de Rorairna o Mês Agosto Indígena
+"Amazônia: patrimônio dos brasileiros"
 
-O GOVERNADOR DO ESTADO DE RORAIMA Faço saber que a Assembleia Legislativa aprovou e eu sanciono a seguinte Lei
+LEI N° 2.120, DE 27 DE FEVEREIRO DE 2025.
 
-Art. I' Fica incluído no Calendário Oficial do Estado de Roraima o MlêsAgosto Indígena.
+Institui no Calendário Oficial do Estado de Roraima o Mês Agosto Indígena.
 
-Art. 2' Esta Lei entra em vigor na data de suapublicação
+O GOVERNADOR DO ESTADO DE RORAIMA:
 
-\'
+Faço saber que a Assembleia Legislativa aprovou e eu sanciono a seguinte Lei:
 
-Palácio Senador Hélio Campos/RR, 27 de fevereiro de 2025. 'q
+**Art. 1º** Fica incluído no Calendário Oficial do Estado de Roraima o Mês Agosto Indígena.
 
-(assinatura eletrõnica) ANTONIO DENA]UUM Governador do Estado de Roraima
+**Art. 2°** Esta Lei entra em vigor na data de sua publicação.
 
-Documentoassinadoeletronicamente por Antonio Denarium, Governador do Estado de Roraima, em 27/02/2025, às 11:06, confonne Art. 5', Xlll, "b", do Decret:oN' 27.971-E/2019
+Palácio Senador Hélio Campos/RR, 27 de fevereiro de 2025.
 
-A autenticidade do documento pode ser conferida no 2
+(assinatura eletrônica) ANTONIO DENARIUM
 
-endereço77]i66 ge){:brZaille1111cali infonnando o código verificador l(i405583 e o códiéb
+Governador do Estado de Roraima
 
-!3101.0000323/2025.19 !6510140\2
+sei! Documento assinado eletronicamente por Antonio Denarium, Governador do Estado de issinatura Roraima, em 27/02/2025, às 11:06, conforme Art. 5°, XIII, "b", do Decreto N° 27.971-E/2019. eletrónicz
+
+A autenticidade do documento pode ser conferida no endereço https:/lsei.rr, gov br/autenticar informando o código verificador 16405583 e o código CRC 63377F66.
+
+13101.0000323/2025.19 16510140v2
+
+https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore visualizar&id documentn=181?9A)Alinfra sictan

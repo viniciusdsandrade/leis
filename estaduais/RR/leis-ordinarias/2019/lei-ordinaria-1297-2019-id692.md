@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 1.297, de 17 de janeiro de 2019
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 LEI N° DE DE JANEIRO DE 2019.
 
 Dispõe sobre o quadro de pessoal e o Plano de Cargos, Carreiras e Remuneração do Tribunal de Contas do Estado de Roraima e dá outras providências.

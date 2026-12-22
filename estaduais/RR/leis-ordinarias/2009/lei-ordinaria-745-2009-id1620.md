@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 745, de 04 de novembro de 2009
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 AS
 
 LEI N° 745, DE 04 DE NOVEMBRO DE 2009.

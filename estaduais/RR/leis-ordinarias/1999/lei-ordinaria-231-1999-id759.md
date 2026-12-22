@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 231, de 12 de julho de 1999
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 LEIN0 231 de 12 de julho de 1999.
 
 "Dispõe sobre o hasteamento dos Pavilhões Nacional, Estadual e Municipal e execução dos Hinos da Pátria, da Bandeira, do Estado e do Município nos Estabelecimentos que compõem o Sistema Estadual de Ensino e dá outras providência."

@@ -13,32 +13,40 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 316, de 17 de maio de 2022
 
-Estado de Roraima Amazânia: património dos brasileiros
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI COMPLEMENTARNe 316, DE 17 DE MAIO DE 2022
+Estado de Roraima
 
-Inclui o Inciso X ao artigo 99, e cria o $3Qdo art. 99, ambos da Lei Comp[ementar ne].64/2010.
+"Amazônia: patrimônio dos brasileiros"
 
-O GOVERNADOR DO ESTADO DERORAIMA Faço saber que a Assembleia Legislativa aprovou e eu sanciono a seguinte Lei Complementar:
+LEI COMPLEMENTAR Nº 316, DE 17 DE MAIO DE 2022.
 
-Art. le Fica incluído o inciso X ao artigo 99 da Lei Complementar ne 164/2010, que passará a vigorar com a seguinte redução:
+Inclui o Inciso X ao artigo 99, e cria o §3° do art. 99, ambos da Lei Complementar nº 164/2010.
 
-X - licençacompensação por acervo processual
+O GOVERNADOR DO ESTADO DE RORAIMA:
 
-Art. 2e Fica criado o $ 39 do artigo 99 da Lei Complementar :hg 164/2010, que passará a vigorar com a seguinte redação: lg
+Faço saber que a Assembleia Legislativa aprovou e eu sanciono a seguinte Lei Complementar:
 
-$ 3QA forma de compensaçãoprevista no incisoX do art. 99 será regulamentada pelo Conselho Superior da Defensoria Pública do Estado de Roraima.
+**Art. 1º** Fica incluído o inciso X ao artigo 99 da Lei Complementar n° 164/2010, que passará a vigorar com a seguinte redação:
 
-Palácio Senador Hélio Campos, 17 de maio de 2022 2
+X- licença compensação por acervo processual.
 
-..J
+**Art. 2º** Fica criado o $ 3º do artigo 99 da Lei Complementar g° 164/2010, que passará a vigorar com a seguinte redação:
 
-(assinatura eletrânica} ANTONIO DENARIUM Governador do Estado de Roraima
+**§ 3º** A forma de compensação prevista no inciso X do art. 99 será regulamentada • pelo Conselho • Superior da Defensoria Pública do Estado de Roraima.
 
-Documento assinado eletronicamente por Antonio Denarium, Governador do Estado de Roraima, em 17/05/2022, às 20:04, conforme Art. 5o, Xlll, ''b'', do Decreto Ne 27.971-E/2019.
+Palácio Senador Hélio Campos, 17 de maio de 2022.
 
-A autenticidadedo documento pode ser conferida no
+(assinatura eletrônica) ANTONIO DENARIUM
 
-W endereço informando o código verificador 4958927 e o código CRC95CD0553.
+Governador do Estado de Roraima
 
-13101.0002041/2022.11 4985639v2
+sei! Documento assinado eletronicamente por Antonio
+
+Denarium, Governador do Estado de Roraima, em 17/05/2022, às assinatura eletrônica 20:04, conforme Art. 5º, XIII, "'", do Decreto Nº 27.971-E/2019.
+
+A autenticidade do documento pode ser conferida no endereço https://sei.rr.gov.br/autenticar informando o código 2 verificador 4958927 e o código CRC 95CD0553.
+
+13101.0002041/2022.11 4985639V2
+
+Lai Cornomant PACA CINATI ESCLATIVA 1085AZO

@@ -13,30 +13,38 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 38, de 25 de junho de 2026
 
-lau#'i \i
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-@ 9K ASSEMBLEIALEGiSLATivA DO ESTADOnE RORAiMA 18iliãi Eoraima
+ASSEMBIIA LECISLATIVA DO ESTADO DE RORAIMA III Roraima
 
-DECRETOLEGISLATIVON.038/2026
+DECRETO LEGISLATIVO N. 038/2026
 
 Concede a Comenda Orgulho de Roraima que especifica, e dá outras providências.
 
-A ASSEMBLEIALEGISLATIVA DO ESTADODE RORAIMA fàz saberqueo Plenário aprovou e eu, presidente da Assembleia Legislativa, promulgo o se.guintedecreto legislativo: Art. ]' Fica concedida a Comenda Orgulho de Roraima, nos termos da Resolução Legislativan.' 010, de 7 de abril de 2009, às seguintespessoas,em recorJlecimentoaos relevantes serviços prestados à comunidade roraimense no âmbito do trato de pessoascom altashabilidades:
+A ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA faz saber que o Plenário aprovou e eu, presidente da Assembleia Legislativa, promulgo o seguinte decreto legislativo:
 
-l - lsaura Mana Lobato Lima Fontanella; 11- Jane Lúcia Chacon de Meio;
+**Art. 1°** Fica concedida a Comenda Orgulho de Roraima, nos termos da Resolução Legislativa n.° 010, de 7 de abril de 2009, às seguintes pessoas, em reconhecimento aos relevantes serviços prestados à comunidade roraimense no âmbito do trato de pessoas com altas habilidades:
 
-111- Mana DeuséliaMarinho Monteiro;
+I - Isaura Maria Lobato Lima Fontanella;
+
+II - Jane Lúcia Chacon de Melo;
+
+II - Maria Deusélia Marinho Monteiro;
 
 IV - Michele Coelho Carvalho;
 
-V - Verá Helena Nogueira Carvalhêdo;
+V - Vera Helena Nogueira Carvalhêdo;
 
-VI - Wilton Barbosados Santos;e VTI - Yasnara Silveira de Madeiros
+VI - Wilton Barbosa dos Santos; e
 
-Art. 2' A Mesa Diretora adotará as providências necessáriasà realização de Sessão Especial para entrega da comenda constante do presente instrumento normativo.
+VII - Yasnara Silveira de Medeiros.
 
-Art. 3' Este decreto legislativo entra em vigor na data de sua publicaçÊío.
+**Art. 2°** A Mesa Diretora adotará as providências necessárias à realização de Sessão Especial para entrega da comenda constante do presente instrumento normativo.
 
-Palácio Antânio Augusto Martins, 25 de .junho de 2026
+**Art. 3°** Este decreto legislativo entra em vigor na data de sua publicação.
 
-Praçado Centro Cívico, 202 Centro CEP 69301-380 Boa Vista-- Roraima Brasil. Fone (95) 4009-5500/5501 ALE-RR na internet: https://al.rr.leg:bd.
+Palácio Antônio Augusto Martins, 25 de junho de 2026.
+
+Deputado Estadual JORGE EVERTON 1 exercício da Assembleia Legislativa do Estado de Roraima Presidente em ex
+
+Praça do Centro Cívico, 202 - Centro - CEP 69301-380 - Boa Vista - Roraima - Brasil. Fone (95) 4009-5500/5501. ALE-RR na internet: https://al.rr.leg.br/.

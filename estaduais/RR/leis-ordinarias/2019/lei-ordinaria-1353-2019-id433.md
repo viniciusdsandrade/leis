@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 1.353, de 18 de novembro de 2019
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 Ü GOVERNO DE ROR,\l&l/\ Amazõnia: Património dos Brasileiros
 
 LEI N'\.Bebi)C )R. DE NOVEMBRO DE 2019

@@ -13,106 +13,134 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.127, de 07 de março de 2025
 
-Estado de Roraima "Amazõnia: património dos brasileiros"
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI Ne 2.127, DE 7 DE MARÇO DE 2025
+Estado de Roraima
 
-Institui a Política Estadual de Apoio làs Associações que Prestam Assistência às Pessoas com Deficiência no estado de Roraima.
+"Amazônia: patrimônio dos brasileiros"
 
-O GOVERNADORDO ESTADO DERORAIMA:
+LEI Nº 2.127, DE 7 DE MARÇO DE 2025.
 
-seguinteLei: Faço saber que a Assembleia Legislativa aprovou e eu sanciono a
+Institui a Política Estadual de Apoio às Associações que Prestam Assistência às Pessoas com Deficiência no estado de Roraima.
 
-Prestam as :le Fica instituída a PolíticaEstadual de Apoio às As;sociações que esta Lei ciic.idds pessoas com Deficiênciano estado de Roraima,nos termos
+O GOVERNADOR DO ESTADO DE RORAIMA:
 
-' ' Art.3QSãodiretrizesdapolítícaEstadualdeAnOIO àsâr.- :.. .... t''restam Assistência às Pessoas com Deficiência: ' -- ' ''' --' u-' naa-'---açucb que
+Faço saber que a Assembleia Legislativa aprovou e eu sanciono a seguinte Lei:
 
-1 - desenvolvimento de ações que tenham o objetivo cle fomentar e aperfeiçoar os serviços prestados pelas entidades de que trata esta Lei;
+**Art. 1º** Fica instituída a Política Estadual de Apoio às Associações que Prestam Assistência às Pessoas com Deficiência no estado de Roraima, nos termos desta Lei.
 
-11.- engajamento e incentivo para a promoção de ni3rceri --'-. cíiipresds prlvaaas e associações de que trata esta Lei; ' I'''' ----'-ao clluC
+**Art. 2º** A Política Estadual de Apoio às Associações que prestam assistência às Pessoas com Deficiência consiste no conjunto de diretrizes e regras voltadas para entidades sem fins lucrativos que desenvolvam atividades e ações destinadas a assegurar e promover o exercício dos direitos e das liberdades fundamentais das pessoas com deficiência, visando a sua inclusão social e cidadania.
 
-111- implementação de medidas de fortalecimento das clntidades sem fins lucrativos que prestam assistênciaàs pessoas com deficiência;
+**Art. 3º** São diretrizes da Política Estadual de Apoio às Associações que Prestam Assistência às Pessoas com Deficiência:
 
-a sustentabilidade das aizaçaode açõeque rmanentesLque visem o desenvolvimento e
+1 - desenvolvimento de ações que tenham o objetivo de fomentar e aperfeiçoar os serviços prestados pelas entidades de que trata esta Lei;
 
-deficiência. V - valorização dos trabalhos assistenciais voltados às pessoas com
+Il - engajamento e incentivo para a promoção de parcerias entre empresas privadas e associações de que trata esta Lei;
 
-Lel Ordinária CASA Clyll/[)ATL/LEG]SL.AT]VQ ] 65i33986 SE113101.0C00370/202$ 62 ./ PÇI.l
+III - implementação de medidas de fortalecimento das entidades sem fins lucrativos que prestam assistência às pessoas com deficiência;
 
-Vl-VETADO
+IV - viabilização de ações permanentes que visem o desenvolvimento e a sustentabilidade das associações de que trata esta Lei;
 
-Art. 4e A PolíticaEstadual terá os seguintes objetivos voltados para as associações de que trata esta Lel:
+V - valorização dos trabalhos assistenciais voltados às pessoas com deficiência;
 
-1- estimular ações governamentais para o fortalecimento de parcerias público-privadas;
+Lei Ordinária CASA CIVIL/DATL/LEGISLATIVO 16583986 SEI 13101.0000370/2025.62/pg. 1
 
-11 VETADO
+VI - VETADO.
 
-111- apoiar e incentivar ações de formação e qualif;ícaçãode pessoal paraprestaçãodos serviços assistenciais oferecidos; ' '
+**Art. 4º** A Política Estadual terá os seguintes objetivos voltados para as associações de que trata esta Lei:
 
-IV-VETADO
+1 - estimular ações governamentais para o fortalecimento de parcerias público-privadas;
 
-. V - promover ações de incentivo ao trabalho voluntário nas associaçõesl ajudando a preencher lacunas de pessoal e a expandir a capacidade de prestação de serviços assistenciais às pessoas com deficiência; '
+II - VETADO;
 
-Vl-VETADO
+III - apoiar e incentivar ações de formação e qualificação de pessoal para prestação dos serviços assistenciais oferecidos;
 
-Vll-VETADO
+IV - VETADO;
 
-Vlll - apoiar a realização de parcerias com organizações internacionais aetomentoparaacaptaçãoderecursos; ' ' '' " '----- -
+V - promover ações de incentivo ao trabalho voluntário nas associações, ajudando a preencher lacunas de pessoal e a expandir a capacidade de prestação de serviços assistenciais às pessoas com deficiência;
 
-IX-VETADO;e
+VI - VETADO;
 
-de recursos financeiros olver ações junto à iniciativa privada para estimular a doação
+VII - VETADO;
 
-Art. 5e Esta Lei entra em vigor na data de sua publicação
+VIII - apoiar a realização de parcerias com organizações internacionais de fomento para a captação de recursos;
 
-PalácioSenador HélioCampos/RR, 7 de março de 2025
+IX - VETADO; e
 
-íassinatura eletrõnica) ANTONIO DENARIUM Governador do Estado de Roraima
+X - desenvolver ações junto à iniciativa privada para estimular a doação de recursos financeiros.
 
-Documento assinado eletronicamente por Antonio Denarium, Governador do Estado de Roraima, em 07/C)3/2025 as 16:48, conforme Art. 5e, Xlll, ''b", do Decreto Ne 27.971-E/201g.
+**Art. 5º** Esta Lei entra em vigor na data de sua publicação
 
-Lei Ordinária CASA CIVIL/DATL/LEGISI.ATIVC) '16583986 $EÍ 13101 .0000370/2025.62 /' Pg, 2
+Palácio Senador Hélio Campos/RR, 7 de março de 2025.
 
-A autenticidade do documento pode ser conferida no endereç.o informando o código veríficador 16476655 e o código CRC 480IFC78. '
+(assinatura eletrônica) ANTONIO DENARIUM
+
+Governador do Estado de Roraima
+
+sei! Documento assinado eletronicamente por Antonio
+
+Denarium, Governador do Estado de Roraima, em 07/03/2025, às 16:48, conforme Art. 5º, XIII, "b", do Decreto N° 27.971-E/2019.
+
+017310
+
+Lei Ordinária CASA CIVIL/DATL/LEGISLATIVO 16583986 SEI 13101.0000370/2025.62 / pg.2
+
+A autenticidade do documento pode ser conferida no endereço https://sei.rr.gov.br/autenticar informando o código verificador 16476655 e o código CRC 4801FC78.
 
 13101.0000370/2025.62 16583986v2
 
-Lel Ordináriei CASA CIVIL/DATL/LEGISLATIVO l B583986 $E1 13101.0000370/2C2Í5.62/ PÇ].3
+Lei Ordinária CASA CIVIL/DATL/LEGISLATIVO 16583986 SEI 13101.0000370/2025.62 / pg. 3 . "
 
-gK ASSEMBI.EiA i,EGiSLATivA DO ESTADO DE ROitAiMA lill:il Roraima
+ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA a Roraima Assembleia legislativa
 
-CONSIDERANDO que o veto parcial apostoà Lei n. 2.127, de 07 de março de 2025, foi rejeitado na sessãoordinária de 15 de abril de 2025, PUBLIQUEM-SE os dislpositivos votados, conforme art. 43, $ 8', da Constituição Estadual de Roraima.
+CONSIDERANDO que o veto parcial aposto à Lei n. 2.127, de 07 de março de 2025, foi rejeitado na sessão ordinária de 15 de abril de 2025, PUBLIQUEM-SE os dispositivos vetados, conforme art. 43, § 8°, da Constituição Estadual de Roraima.
 
 LEI N. 2.127, DE 07 DE MARÇO DE 2025
 
-Partes vetadas da Lei n. 2.127, de 07 de março de 2025, que Institui a Política Estadual de Apoio às ;associações que prestam assistênciaàs pessoascom deficiência no estado de Roi'alma.
+Partes vetadas da Lei n. 2.127, de 07 de março de 2025, que Institui a Política Estadual de Apoio às Associações que prestam assistência às pessoas com deficiência no estado de Roraima.
 
-O PRESIDENTEDA ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA, nos termos do $ 8' do art. 43 da Constituição Estadual, promulga:
+O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA, nos termos do § 8° do art. 43 da Constituição Estadual, promulga:
 
-Art. I' O inciso VI do artigo 3' da Lei n. 2.127, de 07 de março de 2025, passam a vigorar com a seguinte redação:
+**Art. 1°** O inciso VI do artigo 3º da Lei n. 2.127, de 07 de março de 2025, passam a vigorar com a seguinte redação:
 
-Art. 3' [. ..]
+**Art. 3°** (...]
 
 VI - financiamento de programas sociais e serviços prestados pelas entidades de que trata esta Lei.
 
-Art. 2' Os incisos ll, IV, VI, Vll e IX do artigo 4' da Lei n. 2.127, de 07 de março de 2025, passam a vigorar com a seguinte vedação:
+**Art. 2°** Os incisos II, IV, VI, VII e IX do artigo 4° da Lei n. 2.127, de 07 de março de 2025, passam a vigorar com a seguinte redação:
 
-Art. 4' [. . .]
+**Art. 4º** [...]
 
-11 - oferecer assistência técnica e treinamento vis;ando fortalecer a capacidade das associações em áreas como govemança, gestão e captação de recursos, dentre outras;
+L.]
 
-IV - criar instrumentos fiscais e creditícios para implementação, ampliação e suporte das associaçõesque prestztmassistênciaàs pessoas com deHlciência;
+II - oferecer assistência técnica e treinamento visando fortalecer a capacidade das associações em áreas como governança, gestão e captação de recursos, dentre outras;
+
+[...]
+
+IV - criar instrumentos fiscais e creditícios para implementação, ampliação e suporte das associações que prestam assistência às pessoas com deficiência;
+
+L.]
 
 VI - oferecer rede intersetorial de apoio às atividades assistenciais desenvolvidas;
 
-Praça do Centro Cí\ico, 202 Centro CEP69301-380 BoaVista Roraima Brasil. Fine (95) 4009-5500/5501 ALE-RR na intemet: httDs://al.rr.leg.br/.
+Praça do Centro Civico, 202 - Centro - CEP 69301-380 - Boa Vista - Roraima - Brasil. Fone (95) 4009-5500/5501. ALE-RR na internet: https://al.rr.leg.br/.
 
-gK ASSEMBI,UiA LEGiSI,ATavA oo ESTADO Dm ROitAiMA lillil Roraima
+.
 
-Vll - consignar, na legislação orçamentária, rec:ursos financeiros para custeio de programas, proüetos e obras voltadas para os objetivos previstos nesta Lei; e
+ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA [FIl Roraima
 
-IX - desenvolver ações de apoio jurídico para :regularização das entidades a fim de que se tomem aptas a receber rí3cuFSOS públicos.
+[...]
 
-Palácio Antânio Augusto Martins, 28; de abril de 2025
+VII - consignar, na legislação orçamentária, recursos financeiros para custeio de programas, projetos e obras voltadas para os objetivos previstos nesta Lei; e
 
-Praça do Centro Cívico, 202 Centro CEP 69301-380 Boa Vista Roraima--Brasil. Fone (9:5) 4009-5500/5501 ALE-RR na intemet: httos://al.rr.leg.br/.
+[.]
+
+IX - desenvolver ações de apoio jurídico para regularização das entidades a fim de que se tornem aptas a receber recursos públicos.
+
+Palácio Antônio Augusto Martins, 28 de abril de 2025.
+
+Deputado Estada fi SOLDADO SAMPAIO
+
+ia Legislativa do Estado de Roraima
+
+Praça do Centro Cívico, 202 - Centro - CEP 69301-380 - Boa Vista - Roraima - Brasil. Fone (95) 4009-5500/5501. ALE-RR na internet: https://al.rr.leg.br/.

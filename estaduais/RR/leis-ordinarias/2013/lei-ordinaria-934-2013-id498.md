@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 934, de 13 de novembro de 2013
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 ?:-::-,=in LEüIMB / RGRAIKfl 13-ííOU-2©í3 12:42 683211 i/2
 
 ESTADO DE RORAIMA "Amazônia: Patrimônio dos Brasileiros"

@@ -13,24 +13,22 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 73, de 12 de julho de 1994
 
-mveiino iki estado iji- hohaima
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI N2 073 DE 12 DE JULHO DE 1994
+COVEINO DO ESTADO DE RORAIMA
 
-'DECLARA DE UTILIDADE PÚBLICA, NOS TERMOS DAS LEIS ESTADUAIS NSS 031
+LEI Nº 073 DE 12 DE JULHO DE 1994.
 
-DE 28/12/92 K 050 DE 12/31/93, A SOCIEDADE CIVIL CENTRO DE TRADI
-
-ÇÕES GAÚCHAS NOVA QUERENCIA".
+"DECLARA DE UTILIDADE PÚBLICA, NOS TERMOS DAS LEIS ESTADUAIS NºS 031 DE 28/12/92 F. 050 DE 12/11/93, A SOCIEDADE CIVIL CENTRO DE TRADIÇÕES GAÚCHAS NOVA QUERÊNCIA".
 
 O GOVERNADOR DO ESTADO DE RORAIMA, faço saber que a Assembléia Legislativa aprovou e eu sanciono a seguinte LEI:
 
-**Art. 12** - Fica declarada de Utilidade Publica, para os fins previstos em lei, a Sociedade Civil Centro de Tradições Gaúchas Nova Querencia, com sede na cidade de Boa Vistá-RR.
+**Art. 1º** - Fica declarada de Utilidade Pública, para os fins previstos em • lei, a Sociedade Civil Centro de Tradições Gaúchas Nova Querência, com sede na cidade de Boa Vista-RR.
 
-**Art. 22** - Esta lei entra em vigor na data de sua pu blicação,
+**Art. 2º** - Esta lei entra em vigor na data de sua pu blicação.
 
-**Art. 32** - Revogam-se as disposições em contrário
+**Art. 3º** - Revogam-se as disposições em contrário.
 
-Palácio Senador Hélio Campos-RR, 12 de julho de 1994
+Palácio Senador Hélio Campos-RR, 12 de julho de 1994.
 
-OTTOMAR DE
+OTTOMAR DE SOUSA PINTO

@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 961, de 28 de janeiro de 2014
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 ftSSEffllilfl LE6ISLATIUD / mm 29-JAN-2014 18:33 6881481/2
 
 "Amazônia: Patrimônio dos Brasileiros"

@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 202, de 09 de junho de 1998
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 LEI N° 202/98 de 09 de junho de 1998.
 
 "Institui o Fundo Estadual de Aval, fixa diretrizes para o Plano de Desenvolvimento Rural e dá outras providências."

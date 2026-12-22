@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 1.018, de 10 de novembro de 2015
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA triZiNtlia: 1••,:ôni() (105 brasileiros' DE RORAIMA
 
 Lei n° 1.018, de 10 de novembro de 2015

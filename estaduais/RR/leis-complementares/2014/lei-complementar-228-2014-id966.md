@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 228, de 03 de dezembro de 2014
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 SBSLEffl L-DSISLflTZUR / RKRINR 8MEZ-2014 IU2? 802280 1/2
 
 LEI COMPLEMENTAR N° 228 DE 3 DE DEZEMBRO DE 2014.

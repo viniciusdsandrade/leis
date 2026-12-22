@@ -13,16 +13,26 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 64, de 29 de outubro de 2024
 
-® ;qlBgagK ASSEMnl.EiA i.XGisi.ATAVA DO ESTADO DE RORAUl\lLA @ll$ =wluu
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-DECRETOLEGISLAT]VON.064/2024
+ASSEMBLEIA ILEGISLATIVA ASSEMBLEIA LECISLATIVA DO ESTADO DE RORAIMA [/] Roraima
 
-Declara de utilidade públlica a Associação dos Artistas Independentes de Roraima -- ASSAI-RR.
+DECRETO LEGISLATIVO N. 064/2024
 
-A ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIM.A. faz saber que o Plenário aprovou e eu, presidenteda Assembleia Legislativa, promulgo o seguinte Decreto Legislativo: Art. I' Fica declarada de utilidade pública, nos temposda Lei Estaí=iualn. 050, de 12 de novembro de 1993 e sua alteração, a Associação dos Artistas Independentesde Roraima -- ASSAI-RR, inscrita no CNPJn. 53.784.917/0001-90, associaçãoprivada setafins lucrativos.
+Declara de utilidade pública a Associação dos Artistas Independentes de Roraima - ASSAI-RR.
 
-**Parágrafo único.** A Associação a que se refere o caput deste artigo são assegurados os direitos, vantagens e obrigações da legislação vigente.
+A ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA faz saber que o Plenário aprovou e eu, presidente da Assembleia Legislativa, promulgo o seguinte Decreto Legislativo:
 
-Art. 2' Este decreto legislativo entre em vigor na data de sua public.ação
+**Art. 1°** Fica declarada de utilidade pública, nos termos da Lei Estadual n. 050, de 12 de novembro de 1993 e sua alteração, a Associação dos Artistas Independentes de Roraima - ASSAI-RR, inscrita no CNPJ n. 53.784.917/0001-90, associação privada sern fins lucrativos.
 
-Palácio Antânio Augusto Martins, 29 de outubro de 2024
+**Parágrafo único.** À Associação a que se refere o caput deste artigo são assegurados os direitos, vantagens e obrigações da legislação vigente.
+
+**Art. 2°** Este decreto legislativo entre em vigor na data de sua publicação.
+
+Palácio Antônio Augusto Martins, 29 de outubro de 2024.
+
+Deputado Estaduat SOLDADO SAMPAIO
+
+Presidente da Assemblota Legislativa do Estado de Roraima
+
+Praça do Centro Cívico, 202 - Centro - CEP 69301-380 - Boa Vista - Roraima - Brasil. Fone (95) 4009-5500/5501. ALE-RR na internet: https://al.rr.leg.br/

@@ -13,6 +13,8 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 33, de 10 de junho de 2025
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 @ l$8?p% ASSEMBLEIA LEGisLATIvA DO ESTADO nE RORAiMA lil:il=wiuu
 
 DECjtETOLEGISLATIVON.033/2025

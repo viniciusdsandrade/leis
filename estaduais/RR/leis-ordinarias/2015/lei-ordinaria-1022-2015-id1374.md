@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 1.022, de 16 de dezembro de 2015
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 ESTADO DE RORAIMA "Amazônia: Patrimônio dos firasáWros0
 
 LEIN° 1.022 DE 16 DE DEZEMBRO DE 2015.

@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 823, de 11 de novembro de 2011
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 GOVERNO DE RORAIMA "Amazônia: Patrimônio dos Brasileiros"
 
 LEIN0 823 DE 11 DE NOVEMBRO DE 2011.

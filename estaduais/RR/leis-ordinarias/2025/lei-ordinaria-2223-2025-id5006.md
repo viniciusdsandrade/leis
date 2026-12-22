@@ -13,46 +13,66 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.223, de 30 de junho de 2025
 
-@ ASSEMBLEIA LEGISLATIVA DO ESTADO nE RORAIMA 1111;lil Poralma
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI N. 2.223,DE 30 DE JUNHO DE 2025
+LEI N. 2.223, DE 30 DE JUNHO DE 2025
 
-Dispõesobre a proteçãoe defesados animais, a regulamentação e controle da reprodução de cães e gatos em situação de vulnerabilidade, no âmbit-üdo estado de Roraima.
+Dispõe sobre a proteção e defesa dos animais, a regulamentação e controle da reprodução de cães e gatos em situação de vulnerabilidade, no âmbito do estado de Roraima.
 
-O Presidenteda ASSEMBLEIA LEGISLATIVA DO ESTADO l)E RORAIMA promulga, nos termos do $ 8' do art. 43 da Constituição Estadual a seguinte lei, resultante de veto rdeitado pelo parlamento estadual:
+O Presidente da ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA promulga, nos termos do § 8° do art. 43 da Constituição Estadual a seguinte lei, resultante de veto rejeitado pelo parlamento estadual:
 
-Art. I' Fica instituído no âmbito do estado de Roraima a adoção de medid;assanitárias e de
+**Art. 1°** Fica instituído no âmbito do estado de Roraima a adoção de medidas sanitárias e de proteção que objetivam o controle reprodutivo de cães e gatos na forma regulamentada por esta Lei.
 
-proteçãoque objetivam o controle reprodutivo de cães e gatos na forma regulamentadapor esta Lei.
+**Art. 2°** As medidas sanitárias e de proteção serão realizadas através da:
 
-Art. 2' As medidas sanitárias e de proteção serãorealizadas atravésda: 1 - identiÊlcaçãoe registro do animal; 11- esterilização cirúrgica; 111- adoção de campanhas educacionais para a conscientização pública í=lârealização das atividades dos incisos anteriores.
+1 - identificação e registro do animal;
 
-Art. 3' E vedada a eliminação da vida de cães e gatos por órgãos públicos, ilncluindo órgão de controle de zoonoses, por canis situados no estado de Roraima ou por hospitais e clínicas veterinárias, excetuado o caso de recomendação de eutanásia, desde que elaborada em consonância com a regulamentação instituída pelo Conselho Federal de Medlicina Veterinária.
+II - esterilização cirúrgica;
 
-Art. 4' Os animais abandonadosou em situaçãode vulnerabilidadeserãorecolhidospelo órgão público competenteou entidade privada protetora de animais, esterilizadospor campanhas realizadas pelo poder público e disponibilizados para adoção . $ 1' A adoção a que se refere o caput deste artigo só será deferida em favclr de pessoa maior de 18 anos, desde que não tenha sido condenada por um dos crimes tipiülcados nos artigos 29 a 32 da Lei n. 9.605, de 12 de fevereiro de 1998, ou tenha inquérito policial instaurado em seu desfavor, pela prática de um dos crimes tipiülcados nos artigos citados neste parágrafo. $ 2' O recolhimento dos animais descritos no caput deste artigo observará os procedimentos protéticos de manejo, transporte e averiguação da existência de tutor ou cuidador. Arf. 5' O cão comunitário será esterilizado e registrado por campanhas reztlizadas pelo poder
+III - adoção de campanhas educacionais para a conscientização pública da realização das atividades dos incisos anteriores.
 
-único. Entende-sepor cão comunitário aquele que estabelececora uma determinada laços de dependência e manutenção, não possuindo tutor único e de6lnido.
+**Art. 3°** É vedada a eliminação da vida de cães e gatos por órgãos públicos, incluindo órgão de controle de zoonoses, por canis situados no estado de Roraima ou por hospitais e clínicas veterinárias, excetuado o caso de recomendação de eutanásia, desde que elaborada em consonância com a regulamentação instituída pelo Conselho Federal de Medicina Veterinária.
 
-Art. 6' Para efetivação desta Lei, o Poder Público viabilizará as seguintes nnedidas: a -- Brasil. Fone(95) 4009-5500/5501 ALE-RR na intemet: !!Bp$;#a!:a::!çg:blZ.
+**Art. 4°** Os animais abandonados ou em situação de vulnerabilidade serão recolhidos pelo órgão público competente ou entidade privada protetora de animais, esterilizados por campanhas realizadas pelo poder público e disponibilizados para adoção.
 
-@ 9K ASSEMBI,EIAl,EGisLATivA DOESTADOnz RORAiMA IÍl-='iÍI Roraima
+**§ 1°** A adoção a que se refere o caput deste artigo só será deferida em favor de pessoa maior de 18 anos, desde que não tenha sido condenada por um dos crimes tipificados nos artigos 29 a 32 da Lei n. 9.605, de 12 de fevereiro de 1998, ou tenha inquérito policial instaurado em seu desfavor, pela prática de um dos crimes tipificados nos artigos citados neste parágrafo.
 
-1 - destinação,por órgão público competente, de meios tecnológicos para divulgação dos animais disponibilizados para adição, bem como local para a sua manute:nçãoe exibição, devendo ser aberto à visitação pública, onde os animais serão separadoscon:6omiecritério de compleição física, de idade e de temperamento; 11- os animais não adotadospassarãoa ser de responsabilidadedo estado de Roraima, em local adequado,incluindo, sefor o caso,tratamentorecomendadopor médico-veterinário; 111- campanhas que conscientizem o público da necessidade de esterilizaçião, de vacinação periódica e de que o abandono, pelo padecimento infligido ao animal, configura, em tese, prática de crime ambiental, tipiüicado na Lei n. 9.605, de 1998, assim como a prática de maus-tratos que signiHlca toda e qualquer ação voltada contra os animais que implica em crueldade, especialmenteausência de alimentação mínima necessária,excesso de peso de carga, tortura, uso de animais feridos, submissãoa experiências pseudocientíÊlcas ou exp'eriênciadolorosa ou cruel em animal vivo, ainda que para ülns didáticos ou cientí6lcos,(quandoexistirem recursos alternativos;
+**§ 2°** 0 recolhimento dos animais descritos no caput deste artigo observará os procedimentos protéticos de manejo, transporte e averiguação da existência de tutor ou cuidador.
 
-IV - orientação técnica aos adotantes e ao público em geral para os princípios da tutela responsávelde animais, visando atender às suas necessidadesfísicas, psicológicas e ambientais;
+**Art. 5°** O cão comunitário será esterilizado e registrado por campanhas realizadas pelo poder público.
 
-V - solicitar e acompanhar as ações dos órgãos da Administração, Direta ou Indireta, que têm incidência no desenvolvimento dos programas de proteção e defesados animais;
+**Parágrafo único.** Entende-se por cão comunitário aquele que estabelece com uma determinada comunidade laços de dependência e manutenção, não possuindo tutor único e definido.
 
-VI - propor alterações na legislação vigente para a criação, transport's, manutenção e comercialização,visando aprimorar e garantir maior efetividade no re.speitoao direito legítimo e legal dos animais, evitando-se a crueldade aos mesmos e resguardandosuas características próprias;
+**Art. 6°** Para efetivação desta Lei, o Poder Público viabilizará as seguintes medidas:
 
-Vll - solicitar açõesque visem, no âmbito do estado,junto à sociedadecivil, a defesa e a proteção dos animais.
+Praça do Centro Cívico, 202 - Centro - CEP 69301-380 - Boa Vista - Roraima - Brasil. Fone (95) 4009-5500/5501. ALE-RR na internet: https://al.rr.leg.br/.
 
-Art. 7' Esta Lei poderá ser regulamentada.
+ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA all Roraima Assembleia Legislativa
 
-Art. 8' Esta Lei entra em vigor na data de sua publicação.
+1 - destinação, por órgão público competente, de meios tecnológicos para divulgação dos animais disponibilizados para adoção, bem como local para a sua manutenção e exibição, devendo ser aberto à visitação pública, onde os animais serão separados conforme critério de compleição física, de idade e de temperamento;
 
-Art. 9' Revogam-se as disposições da Lei estadual n. 1.165, de 16 de janeirc. de 2017.
+II - os animais não adotados passarão a ser de responsabilidade do estado de Roraima, em local adequado, incluindo, se for o caso, tratamento recomendado por médico-veterinário;
 
-Palácio Antânio Augusto Mastins, 30 de junho de 2025
+III - campanhas que conscientizem o público da necessidade de esterilização, de vacinação periódica e de que o abandono, pelo padecimento infligido ao animal, configura, em tese, prática de crime ambiental, tipificado na Lei n. 9.605, de 1998, assim como a prática de maus-tratos que significa toda e qualquer ação voltada contra os animais que implica em crueldade, especialmente ausência de alimentação mínima necessária, excesso de peso de carga, tortura, uso de animais feridos, submissão a experiências pseudocientíficas ou experiência dolorosa ou cruel em animal vivo, ainda que para fins didáticos ou científicos, quando existirem recursos alternativos;
 
-raima Brasil. Fine (95) 4009-5500/5501 ALE-RR na intemet: !!!!ps;/Za!:!)::lsg:blZ.
+IV - orientação técnica aos adotantes e ao público em geral para os princípios da tutela. responsável de animais, visando atender às suas necessidades físicas, psicológicas e ambientais;
+
+V - solicitar e acompanhar as ações dos órgãos da Administração, Direta ou Indireta, que têm incidência no desenvolvimento dos programas de proteção e defesa dos animais;
+
+VI - propor alterações na legislação vigente para a criação, transporte, manutenção e comercialização, visando aprimorar e garantir maior efetividade no respeito ao direito legítimo e legal dos animais, evitando-se a crueldade aos mesmos e resguardando suas características próprias;
+
+VII - solicitar ações que visem, no âmbito do estado, junto à sociedade civil, a defesa e a proteção dos animais.
+
+**Art. 7°** Esta Lei poderá ser regulamentada.
+
+**Art. 8º** Esta Lei entra em vigor na data de sua publicação.
+
+**Art. 9°** Revogam-se as disposições da Lei estadual n. 1.165, de 16 de janeiro de 2017.
+
+Palácio Antônio Augusto Martins, 30 de junho de 2025.
+
+Deputado Estadual SOLDADO SAMPAIO
+
+Presidente da Assem Neia Legislativa do Estado de Roraima
+
+Praça do Centro Cívico, 202 — Centro - CEP 69301-380 - Boa Vista - Roraima - Brasil. Fone (95) 4009-5500/5501. ALE-RR na internet: https://al.rr.leg.br/

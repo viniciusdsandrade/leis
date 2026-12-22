@@ -13,76 +13,78 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 1.756, de 27 de dezembro de 2022
 
-Estado de Roraima "Amazõnia: património dos brasileiros"
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI Ng 1.756, DE 27 DE DEZEMBRO DE 2022
+Estado de Roraima
 
-Estabelece a Política Estadual de Estímulo ao Empreendedorismo no âmbito do Estado de Roraima e dá outras providências.
+"Amazônia: patrimônio dos brasileiros"
 
-O GOVERNADOR DO ESTADO DERORAIMA: Façosaber que a AssembleiaLegislativaprovoue eu sancionoa seguinte Lel:
+LEI Nº 1.756, DE 27 DE DEZEMBRO DE 2022.
 
-Art. le Fica instituídaa PolíticaEstadualde Estímuloao Empreendedorismo no âmbito do Estado de Roraima.
+Estabelece a Política Estadual de Estimulo Empreendedorismo no âmbito do Estado de Roraima e dá outras providências.
 
-**Parágrafo único.** A PolíticaEstadual de Estímulo ao Empreendedorismo obedecerá aos princípios e objetivos estabelecidos nesta Lei.
+O GOVERNADOR DO ESTADO DE RORAIMA: Faço saber que a Assembleia Legislativa aprovou e eu sanciono a seguinte Lei:
 
-Art. 2e São prIncÍpIos da Política Estadual de Estímulo ao Empreendedorismo:
+**Art. 1º** Fica instituída a Política Estadual de Estímulo ao Empreendedorismo no âmbito do Estado de Roraima.
 
-a cultura empreendedora entre crianças e jovens
+**Parágrafo único.** A Política Estadual de Estímulo ao Empreendedorismo obedecerá aos princípios e objetivos estabelecidos nesta Lei.
 
-11 a elevação do intelecto do jovem empreendedor
+**Art. 2º** São princípios da Política Estadual de Estímulo ao Empreendedorismo:
 
-111- a capacitação e a formação do jovem empreendedor com a
+1 - a cultura empreendedora entre crianças e jovens;
 
-difusão do conhecimento tecnológico e das inovações científicas;
+Il - a elevação do intelecto do jovem empreendedor;
 
-IV - o desenvolvimento sustentável
+III - a capacitação e a formação do jovem empreendedor com a difusão do conhecimento tecnológico e das inovações científicas;
 
-V - a cooperação entre os mais diversos setores da sociedadecivil organizada, o ente estadual e as empresas privadas, com o fito de estimular as iniciativas de empreendedorismo;
+IV - o desenvolvimento sustentável;
 
-VI - o respeito às diversidades locais
+V-a cooperação entre os mais diversos setores da sociedade civil organizada, o ente estadual e as empresas privadas, com o fito de estimular as iniciativas de empreendedorismo;
 
-Vll - inclusão social
+Vi - o respeito às diversidades locais;
 
-'\
+VII - inclusão social;
 
-Vlll - igualdade de gêneros
+VIII - igualdade de gêneros.
 
-Art. 3e A Política Estadual de Estímulo ao Empreendedorismo visa dar ao jovem o protagonismo estratégico com os seguintes objetivos:
+**Art. 3º** A Política Estadual de Estímulo ao Empreendedorismo visa dar ao jovem o protagonismo estratégico com os seguintes objetivos:
 
 1 - elevar o jovem líder empreendedor, sensibilizando-o quanto às oportunidades de negócio e de mercado;
 
-11- incentivar a criação de projetos produtivos e que agreguem valor a produtos e serviços;
+Il - incentivar a criação de projetos produtivos e que agreguem valor a produtos e serviços;
 
-- disseminar a cultura empreendedora
+III - disseminar a cultura empreendedora;
 
-lv estimular a criação de empresa e o fomento da atívidade negocial;
+I - estimular a criação de empresa e o fomento da atividade negocial;
 
-V aproximar o campo científico e de tecnologias das atividadesde mercado
+V - aproximar o campo científico e de tecnologias das atividades de mercado;
 
-VI - potencializar as ideias de negócio
+VI - potencializar as ideias de negócio.
 
-**Art. 4o** A educação empreendedora terá como papel fomentar a qualificaçãotécnica, evitar a evasão escolar, lecionar sobre as regras de mercado, noções de economia. planejamento empresarial, gestão financeira, sustentabilidade ambientale fundamentos técnicos, por meio de três eixos básicos:
+**Art. 4º** A educação empreendedora terá como papel fomentar a qualificação técnica, evitar a evasão escolar, lecionar sobre as regras de mercado, noções de economia, planejamento empresarial, gestão financeira, sustentabilidade ambiental e fundamentos técnicos, por meio de três eixos básicos:
 
-1- educação empreendedora
+1 - educação empreendedora;
 
-11- capacitação técnica
+Il - capacitação técnica;
 
-lll difusão da tecnologia nos campos cientEico e de pesquisa
+III - difusão da tecnologia nos campos científico e de pesquisa.
 
-Art.5eVETADO
+**Art. 5º** VETADO
 
-Art 6e O Poder Executivo reguiamentará a presente Lei no que couber
+**Art. 6º** O Poder Executivo regulamentará a presente Lei no que couber.
 
-Palácio Senador Hélio Campos/RR, 27 de dezembro de 2022
+Palácio Senador Hélio Campos/RR, 27 de dezembro de 2022.
 
-tassinatura eletrõnica) ANTONIO DENARIUM Governador do Estado de Roraima
+(assinatura eletrônica) ANTONIO DENARIUM
 
-Documento assinado eletronicamente por Antonio Denarium, Governador do Estado de Roraima, em 27/12/2022,às 12:35 11 Êê f@ lw conforme Art. 5e, Xlll, ''b'', do Decreto Ne 27.971-E/2019.
+Governador do Estado de Roraima sei! Documento assinado eletronicamente por Antonio Denarium,
 
-A autenticidade do documento pode ser conferida no endereço
+Governador do Estado de Roraima, em 27/12/2022, às 12:35, assinatura eletronica
 
-W httos:#seLrr,gov.br/autenticar informando o código verificador 7158311 e o código CRC9AFE5ECC.
+conforme Art. 5º, XIII, "b", do Decreto N° 27.971-E/2019.
 
-13101.000429 8/2022.08 7277733v3
+A autenticidade do documento pode ser conferida no endereço https://sei.rr.gov.br/autenticar informando o código verificador 7158311 e o código CRC 9AFE5ECC.
 
-?""'!rf#;fB.:lr«; :x Í" !\ <= Ã f''"Í\./'l { /r''! :Ü"!"ê Í! }=f'".:!e: 1 â ':'"Í\ /j'"+} "?'y'7??''1'a Q -'$Í14 f\f\Í1;4 '}(}n/')Í\qq Íla
+13101.0004298/2022.08 7277733v3
+
+C/ 12101 A004902/09902: "

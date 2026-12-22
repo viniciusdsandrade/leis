@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 770, de 07 de abril de 2010
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 LEIN° 7^7-Q< DE 7 DE ABRIL DE 2010.
 
 institui o Programa Estadual de Tratamento e s Reciclagem de Óleos e Gorduras de Origem s Vegetal 't>' ou Animal e de uso culinário." gf

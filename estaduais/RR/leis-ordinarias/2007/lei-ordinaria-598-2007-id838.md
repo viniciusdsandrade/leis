@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 598, de 30 de maio de 2007
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 LEI N° 598 DE 11 DE JUNHO DE 2007
 
 "Institui o Regime de Dedicação Exclusiva e os Regimes de 20 e 40 horas semanais para os profissionais médicos da Rede de Saúde Pública do Estado de Roraima, regulamenta o plantão médico, altera o Anexo I, Tabelas I e II, e o Anexo II, Tabela I, da Lei n° 392, de 14 de agosto de 2003, e dá outras providências."

@@ -13,70 +13,83 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.077, de 16 de dezembro de 2024
 
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
+
 16/12/24, 19:10 SEI/GRR - 15658281 - Lei Ordinária
 
-Estado de Roraima 'Arttctzõnia: património dos brasileiros"
+Estado de Roraima
 
-LEI N' 2.077, DE 16 DE DEZEMBRO DE 2024
+"Amazônia: patrimônio dos brasileiros"
 
-Dispõe sobre equiparaçãotemporária de crianças e adolescentesvítimas de queimaduras de 2' ou 3' grau à pessoa com deficiência e dá outras providências.
+LEI N° 2.077, DE 16 DE DEZEMBRO DE 2024.
 
-O GOVERNADOR DO ESTADO DE RORAIMA
+Dispõe sobre equiparação temporária de crianças e adolescentes vítimas de queimaduras de 2º ou 3º grau à pessoa com deficiência e dá outras
 
-Faço saber que a Assembleia Legislativa aprovou e eu satlciono a s-sguinteLei
+O GOVERNADOR DO ESTADO DE RORAIMA:
 
-Art. I' Fica equiparado de coima temporária as crianças e adolescentes vítimas de queimaduras de 2' ou 3' grau à pessoa colll deülciência.
+Faço saber que a Assembleia Legislativa aprovou e eu sanciono a seguinte Lei:
 
-**Parágrafo único.** Será considerado criança ou adolescentenos mesmos ternos e critérios adotados pelo Estatuto da Criança e Adolescente (ECA).
+**Art. 1º** Fica equiparado de forma temporária as crianças e adolescentes vítimas de queimaduras de 2º ou 3º grau à pessoa com deficiência.
 
-1:-., AH. 2' A víthna sequelada comprovará sua condição através de análise biopsicossocia], levando em considemção:tiproHissional e interdisciplinar, de acordo com art. 2', $1', da Lei 13 146/2015,
+**Parágrafo único.** Será considerado criança ou adolescente nos mesmos termos e critérios adotados pelo Estatuto da Criança e Adolescente (ECA).
 
-1 - os impedimentos nas ftlnções e nas estruturas do corpo;
+**Art. 2°** A vítima sequelada comprovará sua condição através de análise biopsicossocial, realizada por equipe multiprofissional e interdisciplinar, de acordo com art. 2°, §1°, da Lei 13.146/2015, levando em consideração:
 
-11- os fatores socioainbientais, psicológicos e pessoais;
+I - os impedimentos nas funções e nas estruturas do corpo;
 
-lli - a limitação no desempenho de atividades; e
+II - os fatores socioambientais, psicológicos e pessoais;
 
-IV - a restrição de participação
+III - a limitação no desempenho de atividades; e
 
-:lEH$ Brn «.'"nm:..=u=n:.anime:l:BS meios necessáríoArt. 3s O estado de Rominla deverá assegurar através de seus órgãos competentes todos os objetivando a inte©al recuperação da vítima ao ç reaounaçao física, estética, psíquica e educacional,
+IV - a restrição de participação.
 
-Art.4'VETADO
+**Parágrafo único.** A condição de pessoa com deficiência concedido às vítimas sequeladas por queimaduras perdurará até nova análise nos termos do a ° desta art. le, 2° desta rificada verificada recuperação total a vítima de queimaduras deixará de ser equiparada à pessoa com deficiência, para fins desta lei, de imediato.
 
-Art. 5' Esta lei entra eJnvigor na data de sua publicação
+**Art. 3º** O estado de Roraima deverá assegurar através de seus órgãos competentes todos os meios necessários e disponíveis para a recuperação e reabilitação fisica, estética, psíquica e educacional, objetivando a integral recuperação da vítima.
 
-Palácio Senador Hélio Campos/RR, 16 de dezembro de 2024
+**Art. 4°** VETADO.
 
-(ctssinatura eletrõlaica)
+**Art. 5º** Esta lei entra em vigor na data de sua publicação.
 
-https://sei.rr.gov.br/sei/controlador.php?acao=documento.imprimir.web&a cao.origem=a rvore. visualiza r&iddocu men to:=17211593&infrasistem .
+Palácio Senador Hélio Campos/RR, 16 de dezembro de 2024.
 
-16/12/24,19:10 SEI/GRR - 15658281 - Lei Ordinária
+(assinatura eletrônica)
 
-ANTONIO DENA]UUM Governador do Estado dc Roraima
+https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=17211593&infra\_sistem... 1/2
 
-Documento assinadoeletronicamentepor Antonio Denarium, Govenüador do Estado de Roraima, em 16/12/2024, às 10: 19, conforme Art. 5', Xlll, "b'', do De:creio N' 27.971-E/2019
+| 16/12/24, 19:10 | SEI/GRR - 15658281 - Lei Ordinária |
+|---|---|
+|  | ANTONIO DENARIUM |
+|  | Governador do Estado de Roraima |
+| sei! | Documento assinado eletronicamente por Antonio Denarium, Governador do Estado de |
+| assinatura | Roraima, em 16/12/2024, às 10:19, conforme Art. 5°, XIII, "b", do Decreto N° 27.971-E/2019. |
 
-A autenticidade do documento pode ser conferida no endereço!iUi29;ZZ$Ê!:lega)::brZaiile1111çar infomlando o código verificado-r15588119e o código
+eletrônica
+
+A autenticidade do documento pode ser conferida no endereço https://sei.rı.gov.br/autenticar informando o código verificador 15588119 e o código CRC A9725B13.
 
 13101.0002984/2024.06 15658281v3
 
-https://sei.rr.gov.br/sei/controlador.php?acao=documento.imprimi r:web&acao.origem=a rvore.visualiza r&iddocumento::1 7211593&ínfrasistem . 2/2
+https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento:=17211593&infra\_sistem.. 212
 
-yXI ASSEMBI,nAi,EGiSI,Aviva DOESTADODEROjiAiMA IÍlii'iil Roraima
+ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA ||-] Roraima
 
-CONSIDERANDO que o veto parcial aposto à Lei n. 2.077, de 16 de dezembro de 2024. foi rejeitado na sessãoordinária de I' de abril de 2025, PUBLIQUEM-SE os dis;positivos vetados, conforme art. 43, $ 8', da Constituição Estadual de Roraima.
+CONSIDERANDO que o veto parcial aposto à Lei n. 2.077, de 16 de dezembro de 2024, foi rejeitado na sessão ordinária de 1° de abril de 2025, PUBLIQUEM-SE os dispositivos vetados, conforme art. 43, § 8°, da Constituição Estadual de Roraima.
 
 LEI N. 2.077, DE 16 DE DEZEMBRO DE 2024
 
-Partes vetadas da Lei n. 2.077, de 16 de dezembro de 2024, que dispõe sobre equiparação temporária de crianças e adolescentes vítimas de quieimadurasde 2' ou 3' grau à pessoacom deficiênciae dá outras providências.
+Partes vetadas da Lei n. 2.077, de 16 de dezembro de 2024, que dispõe sobre equiparação temporária de crianças e adolescentes vítimas de queimaduras de 2° ou 3º grau à pessoa com deficiência e dá outras providências.
 
-O PRESIDENTEDA ASSEMBLEIALEGISLATIVA DO ESTADODE RORAIMA, nos termos do $ 8' do art. 43 da Constituição Estadual, promulga:
+O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA, nos termos do § 8° do art. 43 da Constituição Estadual, promulga:
 
-Art. I' O artigo 4' da Lei n. 2.077, de 16 de dezembrode 2024, passa.a vigorar com a seguinte redação:
+**Art. 1°** O artigo 4º da Lei n. 2.077, de 16 de dezembro de 2024, passa a vigorar com a seguinte redação:
 
-Art. 4' As despesasdecorrentes da execução desta lei correrão por conta das dotações orçamentárias próprias, suplementadas se necessário.
+**Art. 4°** As despesas decorrentes da execução desta lei correrão por conta das dotações orçamentárias próprias, suplementadas se necessário.
 
-Palácio Antânio Augusto Martins, 111de abril de 2025
+Palácio Antônio Augusto Martins, 11 de abril de 2025.
 
-Praça do Centro Cívico, 202 Centro - CEP 69301-380 Boa Vista -- Roraima Brasil. Fone(95) 4009-5500/5501 ,4LE-RR na intcmet: htttl$://al.rr.leg.br/.
+Deputado Esta tat SOLDADO SAMPAIO
+
+Presidente da Assembleia Legislativa do Estado de Roraima
+
+Praça do Centro Cívico, 202 - Centro - CEP 69301-380 - Boa Vista - Roraima - Brasil. Fone (95) 4009-5500/5501. ALE-RR na internet: https://al.rr.leg.br/.

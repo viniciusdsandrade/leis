@@ -13,34 +13,42 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.010, de 16 de julho de 2024
 
-16/07/2024,21:11 SEI/GRR - 13663684 - Lei Ordinária
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Estado de Roraima 'Atl,tazõFlia:patritnõtlio dos brasileiros" LEIN'2.010,DE16DEJULHO DE2024
+16/07/2024, 21:11 SEI/GRR - 13663684 - Lei Ordinária
+
+Estado de Roraima
+
+"Amazônia: patrimônio dos brasileiros"
+
+LEI N° 2.010, DE 16 DE JULHO DE 2024.
 
 Institui o Dia Estadual da Marcha da Família Contra as Drogas no Estado de Roraima e dá outras providências.
 
-O GOVERNADOR DO ESTADO DE ROjtAIMA
+O GOVERNADOR DO ESTADO DE RORAIMA:
 
-Faço saber que a Assembleia Legislativa aprovou e eu sanciono a seguinte Lei
+Faço saber que a Assembleia Legislativa aprovou e eu sanciono a seguinte Lei:
 
-Art. I' Fica instituído o Dia Estadualda Marcha da Família Contra as l)rogas, no âmbito do Estado de Roraima, a scr solenizado uma vez por ano, todo dia 20 do mês de fevereiro:,no Dia Nacional de Combate às Drogas e o Alcoolisnno.
+**Art. 1º** Fica instituído o Dia Estadual da Marcha da Família Contra as Drogas, no âmbito do Estado de Roraima, a ser solenizado uma vez por ano, todo dia 20 do mês de fevereiro, no Dia Nacional de Combate às Drogas e o Alcoolismo.
 
-Art. 2' A data passa a integrar o Calendário Oficial de Eventos do Estado de Roraima
+**Art. 2º** A data passa a integrar o Calendário Oficial de Eventos do Estado de Roraima.
 
-Art. 3' Os responsáveispelo evento serão organizaçõesnão governamentaisem parcerias com igrejas, órgãos da iniciativa privada e demais entidades que exerçam serviços comunitários nesta causa.
+**Art. 3º** Os responsáveis pelo evento serão organizações não governamentais em parcerias com igrejas, órgãos da iniciativa privada e demais entidades que exerçam serviços comunitários nesta causa.
 
-Art. 4' As despesasdecorrentes da execução desta Lei correrão por conta das dotações orçamentárias próprias, suplementadas se necessário.
+**Art. 4°** As despesas decorrentes da execução desta Lei correrão por conta das dotações orçamentárias próprias, suplementadas se necessário.
 
-Art. 5' Esta Lei entra em vigor na data de sua publicação
+**Art. 5º** Esta Lei entra em vigor na data de sua publicação.
 
-Palácio Senador Hélio Campos/RR, 16 de julho de 2024
+Palácio Senador Hélio Campos/RR, 16 de julho de 2024.
 
-(assinatura eteti.ântca} ANTONIODENARIUNI Governador do Estado de Roraima
+(assinatura eletrônica) ANTONIO DENARIUM
 
-Documentoassinadoeletronicamente por Antonio Denarium, Governador do Estadode Roraima, em 16/07/2024, às 20:24, confonne Art. 5', Xlll, ''b'', do Decreto N' 27.971-E/2019
+Governador do Estado de Roraima
 
-A autenticidade do documento pode ser conferida no endereço ]lUps:#se!:íLgax:bdalllg1111gal:informando o código veriücador 13ii04161 e o código CRC3716F2FB.
+sei! 8 Documento assinado eletronicamente por Antonio Denarium, Governador do Estado de assinatura Roraima, em 16/07/2024, às 20:24, conforme Art. 5°, XIII, "'", do Decreto N° 27.971-E/2019. -letrônic
+
+A autenticidade do documento pode ser conferida no endereço https://sei.rr.gov.br/autenticar informando o código verificador 13604161 e o código CRC 3716F2FB.
 
 13101.0001606/2024.05 13663684v4
 
-https://sei.rr.gov.br/sei/controlador. php?acao=documento.imprimir:web&acao.orígem=arvore.visualizar&id.documento=15055437&infrasistem 1/1
+https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=15055437&infra\_sistem... 1/1

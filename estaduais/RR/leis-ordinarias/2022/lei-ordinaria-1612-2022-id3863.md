@@ -13,36 +13,48 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 1.612, de 06 de janeiro de 2022
 
-Estado de Roraima Amazânia: património dos brasileiros
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI NQ 1.612, DE 06 DEJANEIRO DE 2022
+Estado de Roraima
 
-Regulamenta o Art. 37, incisoXI, da Constituição da Repúblicae o Art. 20-D da Constituição Estadual no tocante aos subsídios dos cargos dos membros da Procuradoria- Geral da Assembleia Legislativa.
+"Amazônia: patrimônio dos brasileiros"
 
-O GOVERNADOR DO ESTADO DERORAIMA, Faço saber que a Assembleia Legislativa aprovou e eu sanciono a seguinte Lei:
+LEI Nº 1.612, DE 06 DE JANEIRO DE 2022
 
-Art. le O cargo da carreira de Procurador da Assembleia Legislativa do Estado de Roraimapassa a ser remunerado por subsídio, nos termos desta Lei.
+Regulamenta o Art. 37, inciso XI, da Constituição da República e o Art. 20-D da Constituição Estadual no tocante aos subsídios dos cargos dos membros da Procuradoria-Geral da Assembleia Legislativa.
 
-$l9 O subsídioda categoriaespecialdo cargo da carreirade Procurador da AssembleiaLegislativacorresponde a R$ 35.462,22 (trinta e cinco r6il quatrocentos e sessenta e dois reais e vinte e dois centavos), sendo as categorjâs intermediária e inicialescalonadas sob a diferença de dez por cento. '
+O GOVERNADOR DO ESTADO DE RORAIMA, Faço saber que a Assembleia Legislativa aprovou e eu sanciono a seguinte Lei:
 
-$2e O subsídio fixado neste artigo é concedido integralmente por intermédio da presente Lei e seus valores deverão ser atualizadosconforme estabelece a Constituição Federal.
+**Art. 1º** O cargo da carreira de Procurador da Assembleia Legislativa do Estado de Roraima passa a ser remunerado por subsídio, nos termos desta Lei.
 
-'= $3e O posicionamento do Procurador na respectiva categoria obedece ao que estabelece o art. 26 e seguintes da Resolução Legislativa ne 013/2017
+$1° O subsídio da categoria especial do cargo da carreira de Procurador da Assembleia Legislativa corresponde a R$ 35.462,22 (trinta e cinco mil, quatrocentos e sessenta e dois reais e vinte e dois centavos), sendo as categorias intermediária e inicial escalonadas sob a diferença de dez por cento.
 
-$4e A implementação financeira do disposto nesta Lei dar-se-á no mês dejaneiro de 2022.
+**§2°** O subsídio fixado neste artigo é concedido integralmente por intermédio da presente Lei e seus valores deverão ser atualizados conforme estabelece a Constituição Federal.
 
-Art. 2e As despesas decorrentes da aplicação desta Lei correrão à conta das dotações orçamentárias da Assembleia Legislativa do Estado de Roraima
+132 O posicionamento do procurador na respectiva categoria beatle ao que estabelece o art. 26 e seguintes da Resolução Legislativa nº 013/2017.
 
-Art. 3Q Esta Lei entra em vigor na data de sua publicação, revogadas asdisposiçõesemcontrário. ' ' ' ''
+**§4°** A implementação financeira do disposto nesta Lei dar-se-á no mês de janeiro de 2022.
 
-Palácio Senador Hélio Campos/RR, 06 de janeiro de 2022
+**Art. 2º** As despesas decorrentes da aplicação desta Lei correrão à conta das dotações orçamentárias da Assembleia Legislativa do Estado de Roraima.
 
-Í"'''g\ 4= Ã /"'"$'t.fi{ ;g"n$A,"l"! /Ê Ü=f"=1(=: /\ "Í"i\j'f''Í ':iUÍ\,?':1"?;3 (:g.:.::.'} "I p) '{ i""l '.: 'l}<:}
+**Art. 3º** Esta Lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
 
-l.assinatura eletrânica) ANTONIO DENARIUM Governador do Estado de Roraima
+Palácio Senador Hélio Campos/RR, 06 de janeiro de 2022.
 
-Documento assinado eletronicamente por Antonio ege g::Üaji&,@ Denarium, Governador do Estado de Roraima, em 06/01/2022 as 18:49, conforme Art. 5Q,Xlll, ''b'', do Decreto Ne 27.971-E/201g.
+LeONoro PACA PIDATICO ATRIC 20627 CA/40101000nd1000092020 1
 
-W A autenticidadedo documento pode ser conferida no endereço informando o código verificador 3798942 e o código CRC B33AocAB. B 13101.000001 9/2022.29 3807378v3
+(assinatura eletrônica) ANTONIO DENARIUM
 
-U j\ g''~í\ /'! Ê 'i"'i t. jlí"''} ':! gi3 Í'} "7 ;':}"? g:! .: {:l!'lf) 'l:'} ')
+Governador do Estado de Roraima
+
+seil Documento assinado eletronicamente por Antonio
+
+Denarium, Governador do Estado de Roraima, em 06/01/2022, às assinatura eletronica
+
+18:49, conforme Art. 5º, XIII, "b", do Decreto N° 27.971-E/2019.
+
+A autenticidade do documento pode ser conferida no endereço https://sei.rr.gov.br/autenticar informando o código verificador 3798942 e o código CRC ВЗЗАОСАВ.
+
+13101.0000019/2022.29 3807378V3
+
+ladro CACA OMIUDATITECEIATINENZEZO

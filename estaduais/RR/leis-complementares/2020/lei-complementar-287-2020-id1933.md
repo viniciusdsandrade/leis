@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 287, de 07 de janeiro de 2020
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 Amazõnía: Património dos Brasileiros
 
 LEI COMPLEMENTAR ZqÀ DE n;X DE JANEIRO DE 2020

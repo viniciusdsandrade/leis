@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 1.041, de 06 de maio de 2016
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 ESTADO DE RORAIMA "AmàMÕfiiâ! Patrimônio dos Brasileiros"
 
 LEI N° 1041 DE 06 DE MAIO DE 2016.

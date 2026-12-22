@@ -13,98 +13,122 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 64, de 12 de agosto de 2025
 
-@ gK ASSEMBLEIA LEGiSLATivA DO ESTADODE RORAiMA R--'U E12ra ma
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-DECRETOLEGISLATIVON.064/2025
+Assembleia Legislativa
 
-Concedea Comenda Orgulho de Roraima às pessoasque indica, e dá outras providências.
+DECRETO LEGISLATIVO N. 064/2025
 
-A ASSEMBLEIALEGISLATIVA DO ESTADODE RORAIMA faz saberqueo Plenário aprovou e eu, presidente da Assembleia Legislativa, promulgo o seguinte Decreto Legislativo :
+Concede a Comenda Orgulho de Roraima às pessoas que indica, e dá outras providências.
 
-Art. I' Fica concedida a comenda Orgulho de Roraima, criada pela R.esoluçãon. lO, de 08 de abril de 2009, aos senhores:
+A ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA faz saber que o Plenário aprovou e eu, presidente da Assembleia Legislativa, promulgo o seguinte Decreto Legislativo:
 
-1 - Adm.' Andreia Neres Ferreira; 11- Adm. Antõnio Felismino Nascimento; 111- Adm. Antonio JoséLeite de Albuquerque;
+**Art. 1º** Fica concedida a comenda Orgulho de Roraima, criada pela Resolução n. 10, de 08 de abril de 2009, aos senhores:
+
+1 - Adm." Andreia Neres Ferreira;
+
+II - Adm. Antônio Felismino Nascimento;
+
+III - Adm. Antonio José Leite de Albuquerque;
 
 IV - Adm. Antonio Pinheiro Gonçalves;
 
-V - Adm.' Brena Laje Vasques Linhares;
+V - Adm." Brena Lage Vasques Linhares;
 
 VI - Adm. Bruno Campos Furman;
 
-Vll - Adm.' Carlece Carvalho Duarte;
+VII - Adm.ª Carlece Carvalho Duarte;
 
-Vlll - Adm. Carlos Augusto Matos de Carvalho;
+VIII - Adm. Carlos Augusto Matos de Carvalho;
 
-IX - Adm. Calos Eduardo Leite Varela;
+IX - Adm. Carlos Eduardo Leite Varela;
 
 X - Adm. Cezar Carlos Soto Riva;
 
-XI - Adm. Charles Barbosa Mandes;
+XI - Adm. Charles Barbosa Mendes;
 
-Xll - Adm. Clemente Leopardo Vasconcelos Braz;
+XII - Adm. Clemente Leonardo Vasconcelos Braz;
 
-Xlll - Adm.' Consuelo de Oliveira Nobreza;
+XIII - Adm.ª Consuelo de Oliveira Nobrega;
 
-XIV - Adm.' Darbilene Rufino do Vale;
+XIV - Adm.ª Darbilene Rufino do Vale;
 
 XV - Adm. Eduardo Barbosa Merlim;
 
 XVI - Adm. Emerson Clayton Arantes;
 
-XVll - Adm. Francisco José Brito Bezerra;
+XVII - Adm. Francisco José Brito Bezerra;
 
-XVlll - Adm. Francisco Rogério Cristino;
+XVIII - Adm. Francisco Rogério Cristino;
 
-XIX - Adm.' Georgia Patrícia da Silva Ferko;
+XIX - Adm.ª Georgia Patricia da Silva Ferko;
 
-XX - Adm.' Glória Mana Souto Maior Costa Lama;
+XX - Adm.ª Glória Maria Souto Maior Costa Lima;
 
-XXI - Adm. Haroldo Alvos Campos;
+XXI - Adm. Haroldo Alves Campos;
 
-XXll - Adm. Hector Enrique Sayán Mordes; XXlll - Adm.' Jaqueline Salva da Rosa;
+XXII - Adm. Hector Enrique Sayán Morales;
 
-XXIV - Adm.' Keity Missu Rodrigues Eda;
+XXIII - Adm.ª Jaqueline Silva da Rosa;
 
-XXV - Adm.' Kelly Sindeaux de Magalhães;
+XXIV - Adm. Keity Missu Rodrigues Eda;
 
-Praça do Centro Cívico, 202 Centro CEP 69301-380 Boa Vista Roraima Brasil. Fone(95) 4009-5500/5501 ALE-RR na intemet: https://al.n.lcg.br/.
+XXV - Adm.ª Kelly Sindeaux de Magalhães;
 
-gK- ASSEMBLEIA LEGiSLATivA DO ESTADO nE RORAiMA @\*i\*'M EI)raima
+Praça do Centro Cívico, 202 - Centro - CEP 69301-380 - Boa Vista - Roraima - Brasil. Fone (95) 4009-5500/5501. ALE-RR na internet: https://al.r.leg.br/
+
+ASSEMELEIA LEGISLATIVA DO ESTADO DE RORAIMA - Roraima Assembleia Legislativa
 
 XXVI - Adm. Leonardo José Macedo;
 
-XXVll - Adm.' Luanda Moura Cavalcante; XXVlll - Adm. Luas Cláudio de Jesus Salva;
+XXVII - Adm." Luanda Moura Cavalcante;
 
-XXIX - Adm.' Mana Lúcia de Lucena;
+›XVIII - Adm. Luis Cláudio de Jesus Silva;
 
-XXX - Adm.' Mana Neusa de Lama Pereira;
+XXIX - Adm." Maria Lúcia de Lucena;
 
-XXXI - Adm.' Maysa Ruiz de Lama;
+XXX - Adm.ª Maria Neusa de Lima Pereira;
 
-XXXll - Adm. Neudes Carvalho da Silva; XXXlll - Adm. Nirval Bruto de Queiroz;
+XXXI - Adm. Maysa Ruiz de Lima;
 
-XXXIV - Adm.' Noelea da Salva Sousa;
+XXXII - Adm. Neudes Carvalho da Silva;
 
-XXXV - Adm. Raimundo Aparecido Pereira da Salva; XXXVI - Adm.' Renata Costa Ferreiro Albuquerque;
+XXXIII - Adm. Nirval Brito de Queiroz;
 
-XXXVll - Adm.' Rõnia de Oliveira Vieira Barker; XXXVlll - Adm. Saturnino Mordes Feneira; XXXIX - Adm. Sileno Caetano Ramos;
+XXXIV - Adm." Noelea da Silva Sousa;
 
-XL - Adm. Vilton Juarez Garça Lama;
+XXXV - Adm. Raimundo Aparecido Pereira da Silva;
+
+XXXVI - Adm. Renata Costa Ferreira Albuquerque;
+
+XXXVII - Adm." Rônia de Oliveira Vieira Barker;
+
+XXXVIII - Adm. Saturnino Moraes Ferreira;
+
+XXXIX - Adm. Sileno Caetano Ramos;
+
+XL - Adm. Vilton Juarez Garça Lima;
 
 XLI - Adm. Wilter de Araújo Cavalcante;
 
-XLll - Adm. Angelo Zacariasda ConcepçãoAraújo; XLlll - Adm.' Rossana Cristine Thome B. Almeida;
+XLII - Adm. Angelo Zacarias da Conceição Araújo;
 
-XLIV - Adm.' Aline Pereira Leal;
+XLIII - Adm.\* Rossana Cristine Thome B. Almeida;
+
+XLIV - Adm." Aline Pereira Leal;
 
 XLV - Linoberg Barbosa de Almeida;
 
-XLVI - Tecn. Jose Geraldo Ticianeli; XLVll - Danilo de Limo Dedonno
+XLVI - Tecn. Jose Geraldo Ticianeli;
 
-Art. 2' A Mesa Diretora adotará as providências necessáriasà realização de sessão especial para entrega da comenda constante do presente instrumento normativo.
+XLVII - Danilo de Lima Dedonno.
 
-Art. 3' Este decreto legislativo entra em vigor na data de sua publicaç:ío
+**Art. 2°** A Mesa Diretora adotará as providências necessárias à realização de sessão especial para entrega da comenda constante do presente instrumento normativo.
 
-Palácio Antânio Augusto Martins, 12 de etgostode 2025
+**Art. 3°** Este decreto legislativo entra em vigor na data de sua publicação.
 
-Praça do Centro Cívico, 202 Centro - CEP 69301-380 Boa Vista Roraima Brasil. Pane(95) 4009-5500/5501 ALE-RR na internet: !!Ü12$1//al.rr.leg.br/.
+Palácio Antônio Augusto Martins, 12 de agosto de 2025.
+
+Deputado Esta da I SOLDADO SAMPAIO ela Legislativa do Estado de Roraima
+
+Praça do Centro Cívico, 202 - Centro - CEP 69301-380 - Boa Vista - Roraima - Brasil. Fone (95) 4009-5500/5501. ALE-RR na internet: https://al.rr.leg.br/.

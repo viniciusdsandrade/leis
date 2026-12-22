@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 176, de 08 de julho de 1997
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 gSTADO DE RORAIMA A53£' •- •• - '-£G':; LAT{VA 000505 JW« 1ü EV'101 S-/.OTOCÜLO íaÉltAL GABINETE DO GOVERNADOR
 
 LEIN0 176 de 08 de julho de 1997.

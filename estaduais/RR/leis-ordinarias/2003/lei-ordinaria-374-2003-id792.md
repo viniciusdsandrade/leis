@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 374, de 28 de maio de 2003
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 /\*
 
 "AMAZÔNIA: PATRIMÔNIO DOS BRASILEIROS" f§ I

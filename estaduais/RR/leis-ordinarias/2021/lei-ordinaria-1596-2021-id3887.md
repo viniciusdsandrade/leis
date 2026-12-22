@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 1.596, de 27 de dezembro de 2021
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 Roraima Assembleia Legislativa 0 P(tdc:rdo P(wo
 
 LEI N' 1.596,DE 27DE DEZEMBRODE 2021

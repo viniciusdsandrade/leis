@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 132, de 08 de abril de 2008
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 REPUBLICAÇÃO DA LEI COMPLEMENTAR N° 132 DE 8DE ABRIL DE 2008, POR | INCORREÇÕES EM SUA ORIGEM. i
 
 Altera os Anexos m, IV e V da Lei g Complementar n° 055, de 31 de dezembro de ^ 2001, que dispõe sobre a Lei Orgânica da Polícia « Civil do Estado de Roraima, alterada pela Lei S Complementar n° 94, de22 defevereiro de2006, S e das outras providências. ^

@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 1.451, de 18 de janeiro de 2021
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 SUPERINTENDÊNCIA LEGISLATIVA DIRETORIA DE ASSISTÊNCIA AO PLENÁRIO
 
 LEI N' 1451 DE 018/01/2021

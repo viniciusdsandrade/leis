@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Delegada nº 6, de 16 de janeiro de 2003
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 LEI DELEGADA N° 06 DE 16 DE JANEIRO DE 2003.
 
 Dispõe sobre a regulamentação da Junta Comercial do Estado de Roraima — JUCERR, e dá outras providências.
@@ -137,7 +139,7 @@ IV - Órgãos Representativos
 
 Mi. 6° Ficam criados os cargos em comissão e as funções de confiança da JUCERR, de acordo com anexo I, integrante desta Lei.
 
-**Art. 70** 0 ingresso no quadro efetivo da JUCERR dar-se-á mediante concurso público de provas e títulos.
+**Art. 7º** 0 ingresso no quadro efetivo da JUCERR dar-se-á mediante concurso público de provas e títulos.
 
 **Art. 8°** Poderão ser postos à disposição da JUCERR, para prestação de serviços até a aprovação de quadro de pessoal permanente, servidores públicos da administração direta, indiréta e fundacional do Estado.
 

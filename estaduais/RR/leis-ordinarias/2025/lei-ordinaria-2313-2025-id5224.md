@@ -13,30 +13,42 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.313, de 31 de dezembro de 2025
 
-Estado de RoraÍma 'Amazõnfa: património dos brasíteircls" },XiN' .33!a ,nE3LoKnEZEiwnnonx20zs.
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Altera artigos da Lei n' 323, de 3 1 de dezemtlro de 200 1, acrescenta dispositivos e dá outrasprovidências.
+Estado de Roraima "Amazônia: patrimônio dos brasileiros"
 
-O (;OVERDÍADOR DO ESTADO DE R.ORAliWA: Faça saber que a Assembleia Legislativa aprovou e cu sanciona â seguinte Lei:
+LEIN° 2313 ,DE 31 DE DEZEMBRO DE 2025.
 
-An l ' O art. 2', da Lei n' 323, de 3 1 de dezembro de 200] , âça acrescido do incisa llX, nos termos seguintes Ç&Â p+ qO f "!
+Altera artigos da Lei n° 323, de 31 de dezembro de 2001, acrescenta dispositivos e dá outras providências.
 
-IX - garantir a execução de serviços prioritários, jú em execução, necessáriasao desenvaivinlertta eçonâmico, social e allbiental da Estado de Romíma, nas áreasde asse!;têncía técnica e extensão rural, regularização fundiâia c ambiental. « (NR)
+O GOVERNADOR DO ESTADO DE RORAIMA:
 
-Art. 2' O an. 3', da Lei n' 323, de 2Q0] , passa a vigorar com a seguinte vedação
+Faço saber que a Assembleia Legislativa aprovou e eu sanciono a seguinte Lei:
 
-'.Aa. s' f...} $ 2' A contratação de pessoal, no caso dos incisos IV. V, VI, Vil, VIVI e IX poderá ser efetivada à vista de notória capacidade técnica au cientifica do prollssíonal, mediante málise de cz/rricziZnm
+**Art. 1°** O art. 2°, da Lei n° 323, de 31 de dezembro de 2001, fica acrescido do inciso IX, nos termos seguintes:
 
-[ .]
+"Ar. 2° [.]
 
-$ 6' O recrutamento do pessoal a ser cona'atado para atender ao disposto no incisa TX. do art. 2a. quando realímdo no &nbita da Administração Indireta. além dos critérlios e condições descritos nesta Lei, obserx ará aos estabelecidos pelo Presidente da respectiva Autarquia au Fundação. " (NR} An. 3' O aít. 4', da Lei n' 323, de 2001, pula a vigorar com a seguinte vedação: "Art. 4' As contratações de que trata o BRigO2' serão deitas por tenlpQ dei:erminada, observadas o$ sega ates Pr zos: [. .]
+IX - garantir a execução de serviços prioritários, já em execução, necessárias ao desenvolvimento econômico, social e ambiental do Estado de Roraima, nas áreas de assistência técnica e extensão rural, regularização fundiária e ambiental. " (NR)
 
-líl - noscaos dos incisosIV, V, vl, V11,Vlll c IX, por atévirlte e quatromeses. j }' O prazo previsto no incisa 111desteartigo poderá ser proa'ogada, itmâ única vez, par igual período. ' '' '
+**Art. 2°** O art. 3º, da Lei n° 323, de 2001, passa a vigorar com a seguinte redação:
 
-$ 2' }lavenda prorrogaçõn além do prazo n)ázima permitido para a cantmtação, estas serão consideradas como sucessivas. " (NR)
+"Art. 3° L..]
 
-An. 4' Esta }ei entra em vigor na data de sua publicação.
+**§ 2°** A contratação de pessoal, no caso dos incisos IV, V, VI, VII, VIII e IX poderá ser efetivada à vista de notória capacidade técnica ou científica do profissional, mediante análise de curriculum vitae.
 
-Palácio Senador Hélio Campos/RR, 3.L de dezembro de 2Q25
+**§ 6°** O recrutamento do pessoal a ser contratado para atender ao disposto no inciso IX, do art. 2°, quando realizado no âmbito da Administração Indireta, além dos critérios e condições descritos nesta Lei, observará aos estabelecidos pelo Presidente da respectiva Autarquia ou Fundação. " (NR)
 
-ANTONIO DENARJÜM Govemador do Estado de Roraima
+**Art. 3°** O art. 4°, da Lei n° 323, de 2001, passa a vigorar com a seguinte redação:
+
+"Art. 4º As contratações de que trata o artigo 2° serão feitas por tempo determinado, observados os seguintes prazos:
+
+I!I - nos casos dos incisos IV, V, VI, VII, VIII e IX, por até vinte e quatro meses. $ 1° O prazo previsto no inciso Ill deste artigo poderá ser prorrogado, uma única vez, por igual período.
+
+**§ 2º** Havendo prorrogações além do prazo máximo permitido para a contratação, estas serão consideradas como sucessivas. " (NR)
+
+**Art. 4º** Esta lei entra em vigor na data de sua publicação.
+
+Palácio Senador Hélio Campos/RR, 31 de dezembro de 2025.
+
+(assinatura eletrônica) ANTONIO DENARIUM Governador do Estado de Roraima

@@ -13,20 +13,26 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 115, de 04 de novembro de 2025
 
-ASSXMBI.EIA i.EGiSLATiVA DO ESTADO DX RORAiMA 18:ãl 159?$8$K =U==ü.=
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-DECRETOLEGISLATIVON.115/2025
+ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA ||-] Roraima
 
-Declara de utilidade pública a Câmara de ComércioBrasil - Guíana.
+DECRETO LEGISLATIVO N.115/2025
 
-A ASSEMBLEIALEGISLATIVA DO ESTADODE RORAIMA faz saberqueo Plenário aprovou e eu, presidenteda Assembleia Legislativa, promulgo o !;eguinte decreto legislativo:
+Declara de utilidade pública a Câmara de Comércio Brasil - Guiana.
 
-Art. I' Fica declarada de utilidade pública, nos termos da Lei Estadual n. 050, de 12 de novembro de 1993, e sua alteração, a Câmara de Comércio Brasil - Gulana, inscrita no CNPJ n. 04.545.820/0001-10.
+A ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA faz saber que o Plenário aprovou e eu, presidente da Assembleia Legislativa, promulgo o seguinte decreto legislativo:
 
-Parágrafoúnico. A Câmarade Comércio Brasil - Guiana,a que sç:refere o cípu/ deste artigo, são asseguradosos direitos e vantagens da legislação vigente.
+**Art. 1°** Fica declarada de utilidade pública, nos termos da Lei Estadual n. 050, de 12 de novembro de 1993, e sua alteração, a Câmara de Comércio Brasil - Guiana, inscrita no CNPJ n. 04.545.820/0001-10.
 
-Art. 2' Este decreto legislativo entra em vigor na data de sua publicaçlão.
+**Parágrafo único.** À Câmara de Comércio Brasil - Guiana, a que se refere o caput deste artigo, são assegurados os direitos e vantagens da legislação vigente.
 
-Palácio Antânio Augusto Martins, 04 de novembro de 2025
+**Art. 2°** Este decreto legislativo entra em vigor na data de sua publicação.
 
-Praça do Centro Cívico, 202 -- Centro -- CEP 69301-380 - Boa Vista - Roraima -- Brasil. Fome (95) 4009-5500/5501 ALE-RR na intemet: 111112$;#ê!:!!,leg.br/.
+Palácio Antônio Augusto Martins, 04 de novembro de 2025.
+
+stadual SOLDADO SAMPAIO
+
+Presidente da Assem dela Legislativa do Estado de Roraima
+
+Praça do Centro Cívico, 202 - Centro - CEP 69301-380 - Boa Vista - Roraima - Brasil. Fone (95) 4009-5500/5501. ALE-RR na internet: https://al.rr.leg.br/

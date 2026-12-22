@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 1.808, de 11 de abril de 2023
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 Estado de Roraima Amazânia: patrimânío dos brasileiros"
 
 LEI Ne 1.808, DE ll DEABRIL DE 2023

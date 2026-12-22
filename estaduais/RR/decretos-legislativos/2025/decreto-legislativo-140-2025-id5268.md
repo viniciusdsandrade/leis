@@ -13,24 +13,32 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 140, de 22 de dezembro de 2025
 
-!Çs#p'7 ê.
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-gXI ASSEMni,EiA i.EGiSI,ATavA no ESTADOnE RORAiMA gl:ÊI ww1lu':
+Roraima
 
-DECRETOLEGTSLAT{VON.140/2025
+ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA
 
-Declara de utilidade pública o Instituto ]3uriti.
+DECRETO LEGISLATIVO N. 140/2025
 
-A ASSEMBLEIA LEGISLATIVA DO ESTAI)O DE RORAllWA fàz saberqueo Plenário aprovou e eu, presidenteda Assembleia Legislativa, promulgo o seguinte decreto legislativo:
+Declara de utilidade pública o Instituto Buriti.
 
-Art. ]' Fica declarado de uti]idade pública, nos termos da Lei Estadu8l]n. 050, de 12 de novembro de 1993 e sua alteração, o Instituto Buriti, associaçãosem l:ins lucrativos, inscritano CNPJn. 05.059.527/0001 -05.
+A ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA faz saber que o Plenário aprovou e eu, presidente da Assembleia Legislativa, promulgo o seguinte decreto legislativo:
 
-**Parágrafo único.** A entidade a que se refere o ca/2uf deste artigo, são asseguradosos direitos e vantagensda legislação vigente.
+**Art. 1°** Fica declarado de utilidade pública, nos termos da Lei Estadual n. 050, de 12 de novembro de 1993 e sua alteração, o Instituto Buriti, associação sem fins lucrativos, inscrita no CNPJ n. 05.059.527/0001-05.
 
-Art. 2' Este decreto legislativo entre em vigor na data de sua publicaçÊío
+**Parágrafo único.** À entidade a que se refere o caput deste artigo, são assegurados os direitos e vantagens da legislação vigente.
 
-Palácio Antânio Augusto Martins, 22 dezembro de 2025
+**Art. 2°** Este decreto legislativo entre em vigor na data de sua publicação.
 
-FRANCISCO[)OS Assinado de forma digital porFRANCISCODOS SANTOS SANTOS SAMPA10:6837 1 7 SAMPAi0:õ83717õ4200 Dados: 2026.02.06 17:21:08 64200 .0400 Deputado Estadual SOLDADO SAMPAIO Presidente da Assembleia Legislativa do Estado de Roraima
+Palácio Antônio Augusto Martins, 22 dezembro de 2025.
 
-Praça do Centro Cívico, 202 Celltro CEP 69301-380 -- Boa Vista -- Roraima -- Brasil. Pane (95) z1009-5500/5501 ALE-RR na intemet: bltp$1//41:i-r.leg.br/.
+FRANCISCO DOS Assinado de forma digital or FRANCISCO DO
+
+SANTOS SANTOS SAMPAIO:683717 •SAMPAIO:68371764200 Dados: 2026.02.06 17:21:08
+
+64200 Deputado Estadual SOLDADO SAMPAIO
+
+Presidente da Assembleia Legislativa do Estado de Roraima
+
+Praça do Centro Cívico, 202 - Centro - CEP 69301-380 - Boa Vista - Roraima - Brasil. Fone (95) 4009-5500/5501. ALE-RR na internet: https://al.rr.leg.br/.

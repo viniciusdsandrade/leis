@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 693, de 31 de dezembro de 2008
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 LEIN°693 DE 31 DEDEZEMBRO DE 2008.
 
 "Cria o Centro de Geotecnologia, Cartografia e s Planejamento Territorial - CGPTERR, como g Unidade Administrativa Desconcentrada da | Secretaria de Estado do Planejamento e s Desenvolvimento - SEPLAN, e dá outras g providências." cg

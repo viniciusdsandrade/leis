@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 795, de 30 de dezembro de 2010
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 LEI N° 795 DE 30 DE DEZEMBRO DE 2010.
 
 "Reajusta os valores constantes no item 3, do

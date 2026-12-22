@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Emenda à Constituição nº 35, de 02 de abril de 2014
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 ASSEMBLÉIA LEGISLATIVA DO ESTADO DE RORAIMA ASSEMBLEIA LEGISLATIVA 00 ESIACê r:E: "Amazónia: Patrimônio dos Brasileiros A Força do Povo
 
 EMENDA CONSTITUCIONAL N° 035, DE 02 DE ABRIL DE 2014.

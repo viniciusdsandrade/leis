@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 131, de 08 de abril de 2008
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 REPUBLICAÇÃO DALEI COMPLEMENTAR N" 131 DE 8 DEABRIL DE2008, POR INCORREÇÕES EMSUA ORIGEM. S ss
 
 ^Dispõe sobre o regime de subsídio dos Delegados g de Polícia e dá outras providências." ^ Sá

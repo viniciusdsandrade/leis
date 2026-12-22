@@ -13,36 +13,42 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.133, de 08 de março de 2025
 
-Estado de Roraima "Amazõnia: património dos brasileiros"
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI Ne 2.133, DE 8 DE MARÇO DE 2025
+LEI N° 2.133, DE 8 DE MARÇO DE 2025.
 
-Permite à pessoa com transtorno do Espectro Autista lb ingresso e permanência em qualquer local portando utensílios de uso pessoal e alimentos para consurDO propno.
+Permite à pessoa com Transtorno do Espectro Autista o ingresso e permanência em qualquer local portando utensílios de uso pessoal e alimentos para consumo próprio.
 
-O GOVERNADOR DO ESTADO DERORAIMA: Faço saber que a Assembleia Legislativa aprovou e eu sanciono á seguinte Lei:
+O GOVERNADOR DO ESTADO DE RORAIMA:
 
-Art. IQ Fica autorizado, no âmbito do estado de Roraima. o livre ingresso e a permanência em qualquer ]oca], público ou privado, (]a pessoa coam Transtorno do Espectro Autista portando:
+Faço saber que a Assembleia Legislativa aprovou e eu sanciono a seguinte Lei:
 
-1- alimentos para consumo próprio;
+**Art. 1º** Fica autorizado, no âmbito do estado de Roraima, o livre ingresso e a permanência em qualquer local, público ou privado, da pessoa com Transtorno do Espectro Autista portando:
 
-11- utensílios e objetos de uso pessoal
+1 - alimentos para consumo próprio;
 
-**Parágrafo único.** Considera-se discriminação por recusa de adaptação razoávela violaçãodo previsto neste artigo, nos termos do $ 1Qdo art. 4e da Lei n. 13.146, de 6 de julho de 2015, Estatuto da Pessoa com Deficiência, punível conforme a legislação vigente
+Il - utensílios e objetos de uso pessoal.
 
-Art. 2e Esta lei entra em vigor na data de sua publicação
+**Parágrafo único.** Considera-se discriminação por recusa de adaptação razoável a violação do previsto neste artigo, nos termos do § 1º do art. 4º da Lei n. 13.146, de 6 de julho de 2015, Estatuto da Pessoa com Deficiência, punível conforme a legislação vigente.
 
-Palácio Senador Hélio Campos/RR, 8 de março de 2025
+**Art. 2º** Esta lei entra em vigor na data de sua publicação.
 
-(assinatura eletrõníca) ANTONIO DENARIUM Governador do Estado de Roraima
+Palácio Senador Hélio Campos/RR, 8 de março de 2025.
 
-caia .. l Documento assinado eletronicamente por Antonio ;[:[:=:ã C!] ] Denarium, Governador do Estado de Roraima, em 08/'03/2025, às .l.!"õ"i" l 00:50, conforme Art. 5e, Xlll, ''b'', do Decreto NQ27.971-E/2019.
+(assinatura eletrônica) ANTONIO DENARIUM
 
-Ç A autenticidade do documento pode ser conferida no
+Governador do Estado de Roraima
 
-L©}Ordlr ária C;Â$Ã C;lvÍL/D/\TL/LEGISLA'alVO { 6595753 SE1 13101.C1000410/2C2$.71)/ fJg. l
+sei. Documento assinado eletronicamente por Antonio assinatura Denarium, Governador do Estado de Roraima, em 08/03/2025, às eletrónica
 
-endereçohttDs!//sei:rrnov.br/autenticar informando o cód go verificador 16495442 e o código CRC8964A8A9.
+00:50, conforme Art, 5º, XIII, "b", do Decreto Nº 27.971-E/2019.
+
+\*\* A autenticidade do documento pode ser conferida no
+
+Lei Ordinária CASA CIVIL/DATL/LEGISLATIVO 16595763 SEI 13101.0000410/2025.76/ pg. 1
+
+; endereço https://sei.rr.gov.br/autenticar informando o código verificador 16495442 e o código CRC 8964A8A9.
 
 13101.0000410/2025.76 16595753v2
 
-Lei Clrdinária CASA CIVil/DÂTL/LEGl$LÃTly0 38393753 SE1 13101.0CQ0410/2Ci25.7Õ/ Pg. 2
+Lei Ordinária CASA CIVIL/DATL/LEGISLATIVO 16595753 SEI 13101.0000410/2025.761 pg. 2

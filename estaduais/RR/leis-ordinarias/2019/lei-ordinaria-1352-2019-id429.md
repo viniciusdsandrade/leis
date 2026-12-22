@@ -13,24 +13,40 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 1.352, de 18 de novembro de 2019
 
-GOVBliNO 1)E liOltAIBIA Amüzõnia: Patfimânio dos 8nsileiros
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI N'\=abtDE.\3 DE NOVEMBRO DE 2o19
+LEI N° 1352DE 18 DE NOVEMBRO DE 2019
 
-Institui a Semana Estadual de Combate à IVlortalidadeMaterna no Estado dc ltoniima c dá outras providências.
+Institui a Semana Estadual de Combate à Mortalidade Materna no Estado de Roraima e dá outras providências.
 
-O GOVEJ{NADOR Do ESTADO DE RORATNTA, l;aço saber quc a Assembleia Legislativa do Estado de Rozaima aprovou e eu sanciona il seguinteLei:
+O GOVERNADOR DO ESTADO DE RORAIMA,
 
-Art. I' Fica instituída a Semana Estadual de Combate à Moüajidade Matemetno Estado de Roraim% a ser balizada anualmente,na última semanado mês de maio
+Faço saber que a Assembleia Legislativa do Estado de Roraima aprovou e eu sanciono
 
-Art. 2' A instituição desta semana tem flor olÜetivo conscientizar a populaçãog3 promover um amplo debate sobre o tema, envolvendo o Poder Público c a Sociedade Civil. $
+a seguinte Lei:
 
-a
+**Art. 1º** Fica instituída a Semana Estadual de Combate à Mortalidade Materna no
 
-Art. 3' o PoderExecutivopoderádesenvolver atividades deapoiono sentidodelgr publicidade c promover a importância da semana proposta.
+Estado de Roraima, a ser realizada anualmente, na última semana do mês de maio.
 
-Art. 4' Esta Lei entra em vigor na data de sua publicação g ã B Palácio Senador Hélio Campos/RR,\B de novembro de 2019. g ê
+**Art. 2º** A instituição desta semana tem por objetivo conscientizar a população?»
 
-ANTONIO DENARIUBI Govemadoi- do Estado de Roraima
+promover um amplo debate sobre o tema, envolvendo o Poder Público e a Sociedade Civil.
 
-Palácio Senador Hélio Campos PTWn do Centro Cí\icü s/n' - CEP: 69.30 1-380 -Boü Vista.RR - BMsi E.mail:cabine e @gabgov.n.8ov.br rodei'Fm:(9S} 21217930/212J7932
+**Art. 3°** O Poder Executivo poderá desenvolver atividades de apoio no sentido de dir
+
+publicidade e promover a importância da semana proposta.
+
+**Art. 4°** Esta Lei entra em vigor na data de sua publicação.
+
+Palácio Senador Hélio Campos/RR, 18 de novembro de 2019.
+
+ANTONIO DENARIUM
+
+Governador do Estado de Roraima
+
+Palácio Senador Hélio Campos
+
+Praça do Centro Civico s/n° - CEP: 69.301-380 -Boa Vista-RR - Brasil
+
+E-mail.:gabinere @-gabgov.rr.gov.br Fone/Fax: (95) 21217930/ 21217932

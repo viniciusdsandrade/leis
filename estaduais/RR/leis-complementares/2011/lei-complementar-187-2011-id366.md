@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 187, de 25 de outubro de 2011
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 GOVERNO DE RORAIMA "Amazônia: Patrimônio dos Brasileiros"
 
 LEI COMPLEMENTAR N° 187 DE 25 DE OUTUBRO DE 2011.

@@ -13,26 +13,36 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 81, de 16 de setembro de 2025
 
-@ i$1ilblK ASSEMBLEn LEGiSLAnvA oo ESTADO De RORAiMA H:!i ==1lina
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-DECRETOLEGISLATIVON.081/2025
+ASSEMBLEIA LECISLATIVA DO ESTADO DE RORAIMA II Roraima
 
-Concedea comenda Orgulho de Roraima às pessoasque indica, e dá outras providências.
+DECRETO LEGISLATIVO N. 081/2025
 
-A ASSEMBLEIALEGISLATIVA DO ESTADODE RORAIMA íàz saberqueo Plenário aprovou e eu, presidente da Assembleia Legislativa, promulgo o se.guintedecreto legislativo:
+Concede a comenda Orgulho de Roraima às pessoas que indica, e dá outras providências.
 
-Art. I' Fica concedida a comenda Orgulho de Roraima, criada pela Re:soluçãon. lO, de 08 de abril de 2009, aos senhores indicados, que contribuíram de maneira significativa para o fortalecimentoe desenvolvimentodo esporteno município de Alto Alegre e no estadode Roraima: 1- Clemildo Teixeira Pereira (Totí); 11- Antânio de Souza Damasceno (Damaceno); 111- Sadrak Nascimento da Cunha;
+A ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA faz saber que o Plenário aprovou e eu, presidente da Assembleia Legislativa, promulgo o seguinte decreto legislativo:
 
-IV - Alberlando Salva da Encamação;
+**Art. 1º** Fica concedida a comenda Orgulho de Roraima, criada pela Resolução n. 10, de 08 de abril de 2009, aos senhores indicados, que contribuíram de maneira significativa para o fortalecimento e desenvolvimento do esporte no município de Alto Alegre e no estado de Roraima:
 
-V - Max de Freitas de Limo;
+I - Clemildo Teixeira Pereira (Totí);
 
-VI - Manoel Roberval de Souza Ribeiro
+II - Antônio de Souza Damasceno (Damaceno);
 
-Art. 2' A Mesa Diretora adotará as providências necessáriasà realiz8uçãode sessão especial para entrega da comenda constante do presente instrumento nomlativo.
+III - Sadrak Nascimento da Cunha;
 
-Art. 3' Este decreto legislativo entra em vigor na data de suapublicação.
+IV - Alberlando Silva da Encarnação;
 
-Palácio Antânio Augusto Martins, 16 de setelrnbrode 2025
+V - Max de Freitas de Lima;
 
-Praçado Centro Cívico, 202 Centro CEP 69301-380 Boa Vista--Roraima Brasil. Fone(95) 40t)9-5500/5501 ALE-RR na intemet: httos://al.rr.lea.br/.
+VI - Manoel Roberval de Souza Ribeiro.
+
+**Art. 2°** A Mesa Diretora adotará as providências necessárias à realização de sessão especial para entrega da comenda constante do presente instrumento normativo.
+
+**Art. 3°** Este decreto legislativo entra em vigor na data de sua publicação.
+
+Palácio Antônio Augusto Martins, 16 de setembro de 2025.
+
+Deputado stadual SOLDADO SAMPAIO embleia Legislativa do Estado de Roraima
+
+Praça do Centro Cívico, 202 - Centro - CEP 69301-380 - Boa Vista - Roraima - Brasil. Fone (95) 4009-5500/5501. ALE-RR na internet: https://al.rr.leg.br/

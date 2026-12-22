@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Emenda à Constituição nº 89, de 24 de outubro de 2023
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 @g ASSEMBLEIA LEGisLATivA DO ESTADO DE RORAIMA !3ppiiiniiiil+.. : e==i:e:rna liliil @ Opor»rdoP'P
 
 E MENDA À CONSTITUIÇÃO N. 089, DE 24 DE OUTUBRO DE 2023

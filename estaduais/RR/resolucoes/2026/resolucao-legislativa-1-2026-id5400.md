@@ -13,6 +13,8 @@ baixado_em: 2026-10-15
 ---
 # Resolução Legislativa nº 1, de 23 de junho de 2026
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 $$@ ASSEMBLEIA LEGISLATIVA DO ESTADODE RORAIMA M RESOLUÇÃO LEGISLATIVA N' OO1/2026
 
 Dispõe sobre a fase preparattória das contratações destinadas à locação de imóveis não residenciais no â.mbito da Assembleia Legislativa do E;atado de Roraima -- ALE/RR, regulamenta os procedimentos de planejamento, prospecçãodo mercadoimobiliário e instrução processual, estabelecediretrizes para avaliação técnica e econârnica e dá outras providências.

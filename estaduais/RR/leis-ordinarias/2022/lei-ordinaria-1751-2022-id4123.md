@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 1.751, de 14 de dezembro de 2022
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAlhIA 'Ani azõn ia : Pau'in} õilio dos Biasileii os'
 
 @

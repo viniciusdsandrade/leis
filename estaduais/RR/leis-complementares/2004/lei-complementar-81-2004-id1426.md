@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 81, de 10 de novembro de 2004
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 D 0-0 ■ 0/0 3/05
 
 LEI COMPLEMENTAR N° 81 DE 10 DE NOVEMBRO DE 2004.

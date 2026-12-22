@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 422, de 11 de março de 2004
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 LEI N° 422 DE 11 DE MARÇO DE 2004
 
 Dispõe sobre o plantão de assistência funeral nas unidades hospitalares da rede pública estadual de saúde e dá outras providências.

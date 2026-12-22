@@ -21,7 +21,7 @@ LEI Nº 1.783, DE 16 DE JANEIRO DE 2023. Institui, no âmbito do estado de Rorai
 
 O GOVERNADOR DO ESTADO DE RORAIMA, Faço saber que a Assembleia Legislativa do Estado de Roraima aprovou e eu sanciono a seguinte Lei:
 
-**Art. 19** Esta lei institui a Política de Educação Digital nas Escolas - Cidadania Digital e tem como objetivo criar um ambiente virtual saudável, bem como promover ações de alfabetização digital que incentivem o uso consciente da Internet e das redes sociais.
+**Art. 1º** Esta lei institui a Política de Educação Digital nas Escolas - Cidadania Digital e tem como objetivo criar um ambiente virtual saudável, bem como promover ações de alfabetização digital que incentivem o uso consciente da Internet e das redes sociais.
 
 **Parágrafo único.** Entende-se como cidadania digital o comportamento adequado, responsável e saudável relacionado ao uso da tecnologia, incluindo alfabetização digital, ética e segurança.
 

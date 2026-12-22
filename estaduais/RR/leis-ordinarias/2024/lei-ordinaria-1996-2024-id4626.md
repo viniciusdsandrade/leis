@@ -13,28 +13,36 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 1.996, de 01 de julho de 2024
 
-Estado de Roraima Amazónia: património dos brasileiros"
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI N9 1.996, DE lg DE JULHO DE 2024
+Estado de Roraima
 
-[nc[uí no Ca]endário Oficial do Esta(]o de Rora]ma o Dia Estadual da Ordem DeMolay.
+"Amazônia: patrimônio dos brasileiros"
 
-O GOVERNADORDO ESTADO DERORAIMA: Faço saber que a Assembleia Legislativa aprovou e eu sanciono a seguinte Lei;
+LEI Nº 1.996, DE 1º DE JULHO DE 2024.
 
-Art. le Fica incluído no Calendário Oficial do Estado cle Roraima o Dia Estadual da Ordem DeMolay,a ser comemorado, anualmente, no dia 18 de março.
+Inclui no Calendário Oficial do Estado de Roraima o Dia Estadual da Ordem DeMolay.
 
-**Parágrafo único.** O Dia Estadual da Ordem DeMolay tem por objetivo reconhecer e homenagear esta instituição que atua no serviço -Je liderança dos Jovensde 12 a 21 anos em Roraima, realizando um trabalho tão nobire e importante.
+O GOVERNADOR DO ESTADO DE RORAIMA:
 
-Art. 2Q Esta Lei entra em vigor na data de sua publicam:ão
+Faço saber que a Assembleia Legislativa aprovou e eu sanciono a seguinte Lei:
 
-PalácioSenador HélioCampos/RR, IQ de julho de 2024.
+**Art. 1º** Fica incluído no Calendário Oficial do Estado de Roraima o Dia Estadual da Ordem DeMolay, a ser comemorado, anualmente, no dia 18 de março.
 
-(assinatura eletrâníca) ANTONIO DENARIUM Governador do Estado de Roraima
+**Parágrafo único.** O Dia Estadual da Ordem DeMolay tem por objetivo reconhecer e homenagear esta instituição que atua no serviço de liderança dos jovens de 12 a 21 anos em Roraima, realizando um trabalho tão nobre e importante.
 
-Documento assinado eletronicamente por Antonio Denarium, Governador do Estado de Roraima, em 01/07/2024 as 20:28, conforme Art. 5e, Xlll, ''b'', do Decreto Ng 27.971-E/2019.
+**Art. 2º** Esta Lei entra em vigor na data de sua publicação.
 
-W A autenticidade do documento pode ser conferida no endereço informando o código verificador 13353840 e o código CRC6B261E83.
+Palácio Senador Hélio Campos/RR, 1º de julho de 2024.
+
+(assinatura eletrônica) ANTONIO DENARIUM
+
+Governador do Estado de Roraima
+
+Documento assinado eletronicamente por Antonio sei. 8 Denarium, Governador do Estado de Roraima, em 01/07/2024, às assinatura eletronica 20:28, conforme Art. 5º, XIII, "b", do Decreto N° 27.971-E/2019.
+
+A autenticidade do documento pode ser conferida no endereço https://sei.rr.gov.br/autenticar informando o código verificador 13353840 e o código CRC 6B261E83.
 
 13101.0001465/2024.12 13478094v2
 
-Lel Or(}lnêrla CASA C;lVÍL/DÀTL/LEGISLATIVO 113478094 SE1]3101.{)0D]46$/'2024.12/Pg
+Lei Ordinária CASA CIVIL/DATL/LEGISLATIVO 13478094 SEI 13101.0001465/2024.12/pg. 1

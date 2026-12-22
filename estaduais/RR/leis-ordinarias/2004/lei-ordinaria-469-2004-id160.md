@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 469, de 25 de novembro de 2004
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 LEI N°469 DE 25 DE NOVEMBRO DE 2004.
 
 "Dispõe sobre inclusão de ações em programas constantes do Plano Plurianual - PPA para quadriênio 2004-2007."

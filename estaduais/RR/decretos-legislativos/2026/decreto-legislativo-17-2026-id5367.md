@@ -13,26 +13,34 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 17, de 19 de maio de 2026
 
-ASSEMBLEIA LEGISLATIVA DO ESTADODE RORAIMA II:18 EOraIIY18
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-DECRETO LEGISLATIVON.017/2026
+ASSEMBLEIA LECISLATIVA DO ESTADO NORMA I Roraima Roraima
 
-Concedea ComendaOrgulho de Roraima às pessoas que indica e dá outras providências.
+DECRETO LEGISLATIVO N. 017/2026
 
-A ASSEMIBLEIA LEGISLATIVA DO ESTADO DE RORAIMÁ. faz saberqueo Plenário aprovou e eu, presidenteda Assembleia Legislativa, promulgo o seguinte Decreto Legislativo :
+Concede a Comenda Orgulho de Roraima às pessoas que indica e dá outras providências.
 
-Art. I' Fica concedida a Comenda Orgulho de Roraima aos militará:s integrantes do Primeiro Batalhão da Polícia Militar do Estado de Roraima, pelo servi-;o prestado, na ocorrência do dia 22 de setembrode 2025, na qual não pouparam esforços para salvamento de uma criança indefesa:
+A ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA faz saber que o Plenário aprovou e eu, presidente da Assembleia Legislativa, promulgo o seguinte Decreto Legislativo:
 
-1 - SalvaFerreira (3' sargento);
+**Art. 1°** Fica concedida a Comenda Orgulho de Roraima aos militares integrantes do Primeiro Batalhão da Polícia Militar do Estado de Roraima, pelo serviço prestado, na ocorrência do dia 22 de setembro de 2025, na qual não pouparam esforços para salvamento de uma criança indefesa:
 
-IT - Luiz Callos (soldado); e
+1 - Silva Ferreira (3° sargento);
 
-111- José lury (soldado).
+II - Luiz Carlos (soldado); e
 
-Art. 2' A Mesa Diretora adotaiá as providências necessáriasà realização de Sessão Especial para entrega da comenda constante do presente instrumento normativo.
+III - José lury (soldado).
 
-Art. 3' Este Decreto Legislativo entra em vigor na data de sua publicação.
+**Art. 2°** A Mesa Diretora adotará as providências necessárias à realização de Sessão Especial para entrega da comenda constante do presente instrumento normativo.
 
-Palácio Antânio Augusto Martins, 19 (11e maio de 2026
+**Art. 3°** Este Decreto Legislativo entra em vigor na data de sua publicação.
 
-Praçado Centro Cívico, 202 --Centro CEP 69301-380 Boa Vista Roraima Brasil. Fone(95) 4009-5500/5501 ALE-RRna internet:https]//@l:!] : lçp:b!/
+Palácio Antônio Augusto Martins, 19 de maio de 2026.
+
+~
+
+Depylado Estadual JORGE EVERTON
+
+Presidente em Exeyeicio da Assembleia Legislativa do Estado de Roraima
+
+Praça do Centro Cívico, 202 - Centro - CEP 69301-380 - Boa Vista - Roraima - Brasil. Fone (95) 4009-5500/5501. ALE-RR na internet: https://al.m.leg.br/

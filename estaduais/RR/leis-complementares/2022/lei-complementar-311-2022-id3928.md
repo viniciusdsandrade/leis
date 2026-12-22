@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 311, de 14 de março de 2022
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 Estado de Roraima 'A n'lazõtllct: patrirl'lõilio dos brasileiros"
 
 LEI COMPLEMENTAR N" 311,DE 14 DE MARÇO DE 2022

@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 447, de 14 de junho de 2004
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 GOVERNO DE RORAIMA "AMAZÔNIA! PATRIMÔNIO DOS BRASILEIROS"
 
 LEI N° 447 DE 14 DE JUNHO DE 2004.

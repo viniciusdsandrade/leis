@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 361, de 24 de outubro de 2025
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 Estado de Roraima 'Amazõnia: património dos brasileiros"
 
 LEI COMPLEMENTAR N' 361, DE 24 DE OUTUBRO DE 2025

@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 589, de 24 de abril de 2007
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 CAVE RNO DE ROR.ALMA Amazõnia: Patrimõrtio dos Brasileiros
 
 LEI NO 5 8 9 DE 24 DE ABRIL DE 2007

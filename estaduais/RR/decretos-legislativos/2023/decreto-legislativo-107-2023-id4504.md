@@ -14,6 +14,8 @@ baixado_em: 2026-10-20
 ---
 # Decreto Legislativo nº 107, de 12 de dezembro de 2023
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 > Texto extraído da camada textual do PDF oficial; pode conter erros de reconhecimento. Confira o original indicado no cabeçalho.
 
 IEB?pã$!x' a ASSEMBLEIA LEGISLATIVA DO ESTADO 0E RORAiMA lil:ini il1l:nE

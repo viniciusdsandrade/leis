@@ -13,18 +13,26 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 108, de 21 de outubro de 2025
 
-@ yK ASSEMBI.EiA LEGiSLATivA no ESTADO DE RORAIMA 11:8i Eoraima
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-DECRETOLEG[SLAT[VON.]08/2025
+ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA E Roraima
 
-Concede a comenda Orgulho de Roraima à pessoa que indica, e dá outrgls providências.
+DECRETO LEGISLATIVO N. 108/2025
 
-A ASSEMBLEIALEGISLATIVA DO ESTADODE RORAIM,A.faz saberqueo Plenário aprovou e eu, presidente da Assembleia Legislativa, promulgo o :;eguinte decreto legislativo:
+Concede a comenda Orgulho de Roraima à pessoa que indica, e dá outras providências.
 
-Art. I' Fica concedida a comenda Orgulho de Roraima, criada pela l(esolução n. lO, de 08 de abril de 2009, ao delegado da Polícia Civil do Estado de Roraima Ferrando Bruno de Souza, pela dedicação ao próximo, à prontssão, ao serviço público e atuação no estado, tornando símbolo e referência para a sociedade. Art. 2' A Mesa Diretora adotará as providências necessárias à reagi;:ação de Sessão Especial para entrega da comenda constante do presente instrumento nomaativo.
+A ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA faz saber que o Plenário aprovou e eu, presidente da Assembleia Legislativa, promulgo o seguinte decreto legislativo:
 
-Art. 3' Este decreto legislativo entra em vigor na data de sua publicaçâ.o.
+**Art. 1º** Fica concedida a comenda Orgulho de Roraima, criada pela Resolução n. 10, de 08 de abril de 2009, ao delegado da Polícia Civil do Estado de Roraima Fernando Bruno de Souza, pela dedicação ao próximo, à profissão, ao serviço público e atuação no estado, tornando símbolo e referência para a sociedade.
 
-Palácio Antânio Augusto Martins, 21 de c.utubro de 2025
+**Art. 2º** A Mesa Diretora adotará as providências necessárias à realização de Sessão Especial para entrega da comenda constante do presente instrumento normativo.
 
-Praça do Centro Cívico, 202 -- Centro -- CEP 69301-380 -- Boa Vista -- Roraima -- Brasil. Fine (95) 4009-5500/5501 ALE-RR na intemet: 1]U]BtZ/al.n'.leg.br/
+**Art. 3°** Este decreto legislativo entra em vigor na data de sua publicação.
+
+Palácio Antônio Augusto Martins, 21 de outubro de 2025.
+
+Deputado Estatual SOLDADO SAMPAIO dual SOLDADO SAMPAIO
+
+Presidente da Asse bleia Legislativa do Estado de Roraima
+
+Praça do Centro Cívico, 202 — Centro - CEP 69301-380 - Boa Vista - Roraima - Brasil. Fone (95) 4009-5500/5501. ALE-RR na internet: https://al.rr.leg.br/

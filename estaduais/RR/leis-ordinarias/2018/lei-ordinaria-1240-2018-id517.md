@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 1.240, de 22 de janeiro de 2018
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 LEI N° 1240 DE 22 DE JANEIRO DE 2018.
 
 Cria o Fundo de Modernização, Manutenção e Desenvolvimento da Polícia Civil do Estado de Roraima — FUNDESPOL - RR e dá outras providências.

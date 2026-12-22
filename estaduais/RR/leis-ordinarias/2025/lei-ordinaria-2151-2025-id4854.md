@@ -13,126 +13,138 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.151, de 13 de março de 2025
 
-Estado de Roraima Amazõnia: património dos brasileiros
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI N9 2.151, DE 13 DE MARÇODE2025
+Estado de Roraima
 
-Dispõe .sobre a instituição da Cantpanha Permanente Informativae de Conscientizaçãosobr:! o Riscode Doenças e Agravos Relacionados à Intoxicação loor Agrotóxicos e dá outras providências.
+"Amazônia: patrimônio dos brasileiros"
 
-O GOVERNADOR DO ESTADO DERORAIMA:
+LEI Nº 2.151, DE 13 DE MARÇO DE 2025.
 
-seguinte Lei: Faço saber que a Assembleia Legislativa aprovou e eu sanciono
+Dispõe sobre a instituição da Campanha Permanente Informativa e de Conscientização sobre o Risco de Doenças e Agravos Relacionados à intoxicação por Agrotóxicos e dá outras providências.
 
-:ll :='z:;:li ..';a.J:::=Ü.:::i=&l:;=:g.UR
+O GOVERNADOR DO ESTADO DE RORAIMA:
 
-Art. 2e Para os fins desta lei. considera-se
+Faço saber que a Assembleia Legislativa aprovou e eu sanciono seguinte Lei:
 
-representar um dano significativo para os seresthumanos; que repre.sente ou possa
+**Art. 1º** Fica instituída no estado de Roraima a Campanha Permanente para Informação e Conscientização sobre o Risco de Doenças e Agravos Relacionados à Intoxicação Exógena decorrente da Exposição a Agrotóxicos.
 
-!:=?â:!::. 5illlilggl'lHllii;lll '=ã="s:=::J!!!'::;
+**Art. 2º** Para os fins desta lei, considera-se:
 
-IV - Intoxicação exógena: aparecimento de sinais prejudiciais aos seres humanos ou animais, devido ao contato ci].m e sintomas químicas; e substâncias
+1 - Agrotóxicos: todo produto químico sintético usado para matar insetos, larvas, fungos e carrapatos, sob a justificativa de controlar as doenças provocadas por esses vetores e de regular o crescimento da vegetação, no ambiente rural, urbano e doméstico e utilizado em ações de saúde pública;
 
-=.!Ü ZI $BIã=g:làXW';:":J:";m::E ""..~:"" . Art.3eAcampanha permanente dequetratao art ] ç!dap+-
+II - Doenças: enfermidade ou estado clínico que represente ou possa representar um dano significativo para os seres humanos;
 
-i-:- -., aesenvolvlaa mediante a promoção de eventos, tais como: '.-Bica 1 1 eíd
+III - Agravos: qualquer dano à integridade física ou mental do indivíduo, provocado por circunstâncias nocivas, tais como acidentes, intoxicações por substâncias químicas, abuso de drogas ou outros;
 
-1- reuniões
+IV - Intoxicação exógena: aparecimento de sinais e sintomas prejudiciais aos seres humanos ou animais, devido ao contato com substâncias químicas; e
 
-11- palestras
+V - População exposta ao agrotóxico: população que tem contato direto ou indireto com o produto, seja devido ao uso ou ao meio ambiente contaminado, tais como solo, ar, água, alimentos, roupas, etc.
 
-- treinamenj:os e capacitações; e
+**Art. 3º** A campanha permanente de que trata o art. 1º desta lei será desenvolvida mediante a promoção de eventos, tais como:
 
-lv produção de materialinformativo de divulgação
+1 - reuniões;
 
-$ 1g Os maj:eriais produzidos deverão apresentar dentre ou'trás informações esclarecimentos sobre:
+Il - palestras;
 
-da sua utilizaçã« a definição dos produtos, sua apresentação bem como o objetivo
+III - treinamentos e capacitações; e
 
-11- as formas de exposição aos produtos
+IV - produção de material informativo de divulgação.
 
-espécies
+**§ 1º** Os materiais produzidos deverão apresentar dentre outras informações, esclarecimentos sobre:
 
-- os riscos decorrentes da exposição aos produtos, para todas as
+1 - a definição dos produtos, sua apresentação bem como o objetivo da sua utilização;
 
-adotadas em caso de sulj4a de ntoxicação; e xicação e quais medidas devem ser
+Il - as formas de exposição aos produtos;
 
-V recebimento de . os orgilios ou entidades responsáveis pela fiscalização ou aos agentes nocivos denúncias k)u comunicações relevantes acerca' ola expos çao
+III - os riscos decorrentes da exposição aos produtos, para todas as espécies;
 
-$ 2e As infornbações de que trata o $ I' do caput deste artigo devem ser expostas em linguagem simples e acessível. de forma a permitir a ampla compreensão dos seus conteúdos.
+IV - os principais sintomas da intoxicação e quais medidas devem ser adotadas em caso de suspeita de intoxicação; e
 
-Art.4eVETADO
+V - os órgãos ou entidades responsáveis pela fiscalização ou recebimento de denúncias ou comunicações relevantes acerca da exposição aos agentes nocivos.
 
-l-VETADO
+**§ 2º** As informações de que trata o § 1° do caput deste artigo devem ser expostas em linguagem simples e acessível, de forma a permitir a ampla compreensão dos seus conteúdos.
 
-11 VETADO
+**Art. 4º** VETADO
 
-ll l VETADO
+1 - VETADO
 
-IV-VETADO
+II - VETADO
+
+II - VETADO
+
+IV - VETADO
 
 **Parágrafo único.** VETADO
 
-Art. 5e A cajnpanha de que trata esta lei deverá :ser baseada em
+**Art. 5º** A campanha de que trata esta lei deverá ser baseada em informações colhidas em inquérito epidemiológico, o qual levará em consideração tempo, lugar e população específica.
 
-tempoaÍoes eolopulsçeo elnquerito epidemiológico, o qual levará -am consideração
+**Parágrafo único.** A pesquisa de que trata o caput deste artigo poderá ser utilizada para direcionar as políticas públicas voltadas para o tema.
 
-**Parágrafo único.** A pesquisa de que trata o caput de';te artigo modera ser utlllzaaa para direcionar as políticas Públicasvoltadas para o temi3i' =- F'v-'u-a
+**Art. 6º** Fica instituído o mês de dezembro como o Mês da Conscientização sobre Doenças e Agravos Relacionados à Intoxicação por Agrotóxicos.
 
-Art. 6e Fica instituído o mês de dezembro como o Mês da Conscientização sobre Doenças e Agravos Relacionados à Intoxicação por Agrotóxicos .
+**Parágrafo único.** O dia 3 de dezembro, considerado o Dia Internacional sobre a Conscientização do uso de Agrotóxicos, passará a constar no Calendário Oficial estadual como o Dia da Proteção da Saúde da População Exposta a Agrotóxicos.
 
-H:$:1F$H::l:lJI li$THp$' i $i
+**Art. 7º** VETADO
 
-Art.7gVETADO
+**Art. 8º** Esta lei entra em vigor na data de sua publicação.
 
-Art. 8e Esta lei entra em vigor na data de sua publicaçã-o
+Palácio Senador Hélio Campos/RR, 13 de março de 2025.
 
-Palácio Senador Hélio Campos/RR, 13 de março de 2025
+(assinatura eletrônica) ANTONIO DENARIUM
 
-(assinatura eletrõnica) ANTONIO DENARIUM Governador do Estado de Roraima
+Governador do Estado de Roraima
 
-@ BBHj$$!::1i:B$UI Ente as
+sei! Documento assinado eletronicamente por Antonio
 
-W A autenticidadedo documento pode ser conferida noo cedi.go
+Denarium, Governador do Estado de Roraima, em 13/03/2025, às assinatura eletrônica 20:19, conforme Art. 5º, XIII, "b", do Decreto N° 27.971-E/2019.
 
-13101.000047 9/2025.08 16671042v2
+A autenticidade do documento pode ser conferida no endereço https://sei.rr.gov.br/autenticar informando o código verificador 16646928 e o código CRC 4E5D0D06.
 
-@ .k
+13101.0000479/2025.08 16671042v2
 
-@8$1l. ASSEMBLEIAi.EGisLATivA DO ESTADODE RORAil\aA lil11il Roraima
+ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA ESTADO RORAIMA II Roraima Assembleia Roraima Legislativa
 
-CONSIDERANDO que o veto parcial aposto à Lei n. 2.151, de 13 de março de 2025, foi rejeitado na sessão ordinária de 23 de abril de 2025, PUBLIQUEM-SIE os dispositivos votados, confomie art. 43, $ 8', da Constituição Estadual de Roraima.
+CONSIDERANDO que o veto parcial aposto à Lei n. 2.151, de 13 de março de 2025, foi rejeitado na sessão ordinária de 23 de abril de 2025, PUBLIQUEM-SE os dispositivos vetados, conforme art. 43, § 8º, da Constituição Estadual de Roraima.
 
-LEI N. 2.151,DE 13 DE MARÇO DE 2025
+LEI N. 2.151, DE 13 DE MARÇO DE 2025
 
-Partes da Lei n. 2.151, de 13 de março de 2025, que dispõe sobre a instituição da Campanha Permanente llnformativa e de Conscientização sobre o ]tisco de Doenças e Agravos Relacionados àlIntoxicação por Agrotóxicos e dá outras providências.
+Partes da Lei n. 2.151, de 13 de março de 2025, que dispõe sobre a instituição da Campanha Permanente Informativa e de Conscientização sobre o Risco de Doenças e Agravos Relacionados à Intoxicação por Agrotóxicos e dá outras providências.
 
-O PRESIDENTEDA ASSEMBLEIALEGISLATIVA DO ESTADODE RORAIMA, nos termos do $ 8' do art. 43 da Constituição Estadual, promulga:
+O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA, nos termos do § 8° do art. 43 da Constituição Estadual, promulga:
 
-Art. I' O artigo 4' e artigo 7' da Lei n. 2.151, de 13 de março de 2025, passam a vigorar com a seguinte redução:
+**Art. 1º** O artigo 4º e artigo 7° da Lei n. 2.151, de 13 de março de 2025, passam a vigorar com a seguinte redação:
 
-Art. 4' A Campanha Permanente para Informação e Conscientização sobre o Risco de Doenças e Agravos Relaciona-aios à Intoxicação Exógena decorrente da exposição a agrotóxicos tem como público-alvo toda a população do estado de Roraima e deve ser desenvolvida e promovida pelos seguintes órgãos, nos limites de suas competências:
+**Art. 4°** A Campanha Permanente para Informação e Conscientização sobre o Risco de Doenças e Agravos Relacionados à Intoxicação Exógena decorrente da exposição a agrotóxicos tem como público-alvo toda a população do estado de Roraima e deve ser desenvolvida e promovida pelos seguintes órgãos, nos limites de suas competências:
 
-1 - Secretaria de Estado de Saúde Pública (Sesau) e demais instituições de saúde pública estadual;
+I - Secretaria de Estado de Saúde Pública (Sesau) e demais instituições de saúde pública estadual;
 
-11- Secretaria de Estado de Educação (Seed) e demais instituições de ensino darede pública estadual;
+II - Secretaria de Estado de Educação (Seed) e demais instituições de ensino da rede pública estadual;
 
-111- Secretaria de Estado de Desenvolvimento Agrolpecuário (Seadi);
+III - Secretaria de Estado de Desenvolvimento Agropecuário (Seadi);
 
 IV - Secretaria de Comunicação do Estado de Roraima (Secom).
 
 **Parágrafo único.** Compete à Secretaria de Estado de Saúde Pública (Sesau) dar início às medidas necessárias à promoção da campanha de que trata esta lei, articulando-se com os demais agentes.
 
-Art. 7' As despesasdecorrentes da aplicação deslEalei correrão por conta da dotação orçamentária prevista nos OrçannentosFiscal e da Seguridade Social, observados os limites im.postos pela Lei
+[...]
 
-Praça do Centro Cívico, 202 Centro CEP 69301-380-- Boa Vista -- Roraima-- Brasil. Fone(çl5)4009-5500/5501 ALE-RR na internet: httos://a].rr.]ea.br/.
+**Art. 7º** As despesas decorrentes da aplicação desta lei correrão por conta da dotação orçamentária prevista nos Orçamentos Fiscal e da Seguridade Social, observados os limites impostos pela Lei
 
-ASSEMBI.EiA LEGisLATivA DO ESTADO DE ROR.ml\IA IÍl:il Roraim.a
+Praça do Centro Cívico, 202 - Centro - CEP 69301-380 - Boa Vista - Roraima - Brasil. Fone (95) 4009-5500/5501. ALE-RR na internet: https://al.rr.leg.br/ -
 
-Complementar n. 101. de 4 de maio de 2000 e a capacidade orçamentária do estado
+ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA Mil Roraima
 
-Palácio Antõnio Augusto Martins, 0i5 de maio de 2025 FRANCiSCO :ÊBE.lil;gUiE"''ll:l.=': DOS SANTOS 11=8:1BBU: : ! SAUPAi0:6837j:j? ágil: :::: Razão: Eu éou o autor deste documento {;Qçalilaç4qi 1764200 Data:i2Q25:0S.16 09:37:31 -04'00'
+Complementar n. 101, de 4 de maio de 2000 e a capacidade orçamentária do estado.
 
-Deputado Estadual SOLDADO SAMPAIO Presidente da Assembleia Legislativa do Estado de Roraima
+Palácio Antônio Augusto Martins, 05 de maio de 2025. FRANCISCO DOS SANTOS CPF A3, OU=Secretaria da Receita Federal do
 
-Praça do Centro Cívico, 202 Centro -- CEP 6930 1-380 -- Boa Vista Roraima -- Brasil. Fone (95) 4009-5500/550 1 ALE-RR na internet: httos://al.rr.lea.br/.
+Brasil - RFB, OU=Presencial, OU= , CN=FRANCISCO DOS
+
+SAMPAIO:6837 Ra2ao:Eu Eu sov aulor Beste dal
+
+Razão: Eu sou o autor deste documento
+
+1764200 Data: 2025.05.16 09-37:31-0400 Deputado Estadual SOLDADO SAMPAIO Presidente da Assembleia Legislativa do Estado de Roraima
+
+Praça do Centro Cívico, 202 — Centro - CEP 69301-380 - Boa Vista - Roraima - Brasil. Fone (95) 4009-5500/5501. ALE-RR na internet: https://al.rr.leg.br/

@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Emenda à Constituição nº 4, de 02 de julho de 1996
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 hslaiIo de Roraima laíãlal
 
 EMENDA À CONSTITUIÇÃO DO ESTADO N° 04/96

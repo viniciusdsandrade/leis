@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 1.850, de 27 de julho de 2023
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 Estado de Ro raima Amazânia: património dos brasileiros
 
 LEI N9 1.850, DE 27 DE JULHO DE 2023
@@ -67,7 +69,7 @@ SJijeitosà orientação normativa, à supervisão técnica e à f;iscalização
 
 CAPnULO M DA ESTRUTURAORGANIZACIONALBÁSICA
 
-Art. 5Q A estrutura organizacional básica da Secretaria de Estado de Licitação e Contratação - SELCé a seguinte:
+Art. 5º A estrutura organizacional básica da Secretaria de Estado de Licitação e Contratação - SELCé a seguinte:
 
 1- NÍVel de Administração Superior
 

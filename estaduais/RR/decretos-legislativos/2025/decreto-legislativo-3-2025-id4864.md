@@ -13,20 +13,26 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 3, de 11 de março de 2025
 
-@ gX ASSEMBLEIALEGiSLATivA oo ESTADOnE RORAiMA lil;iii !==e1lma
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-DECRETOLEGISLATIVON.003/2025
+ASEMBLEIA ANCEST ATIVA DO ESTADO DE RORAIMA |- Roraima
 
-Concede a Comenda Orgulhc} de Roraima à pessoaque indica e dá outras lprovidências.
+DECRETO LEGISLATIVO N.003/2025
 
-A ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIM.A.faz saberque o Plenário aprovou e eu, presidente da Assembleia Legislativa, promulgo o !;eguinte decreto legislativo:
+Concede a Comenda Orgulho de Roraima à pessoa que indica e dá outras providências.
 
-Art. I' Fica concedida a Comenda Orgu]ho de Roraima, criada pe]a ]Z.esoluçãon. lO, de 08 de abril de 2009, ao senhorDalaiqueLuduvik da CostaGomes,p'elasuperaçãoe dedicação, em particular, à segurançapública.
+A ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA faz saber que o Plenário aprovou e eu, presidente da Assembleia Legislativa, promulgo o seguinte decreto legislativo:
 
-Art. 2' A Mesa Diretora adotará as providências necessárias à reali::ação de Sessão Especial para entrega da comenda constante do presente instrumento nomiativo.
+**Art. 1°** Fica concedida a Comenda Orgulho de Roraima, criada pela Resolução n. 10, de 08 de abril de 2009, ao senhor Dalaique Luduvik da Costa Gomes, pela superação e dedicação, em particular, à segurança pública.
 
-Art. 3' Este decreto legislativo entra em vigor na data de sua publicam;ão.
+**Art. 2º** A Mesa Diretora adotará as providências necessárias à realização de Sessão Especial para entrega da comenda constante do presente instrumento normativo.
 
-Palácio Antânio Augusto Martins, 11 de março de 2025
+**Art. 3°** Este decreto legislativo entra em vigor na data de sua publicação.
 
-Praça do Centro Cívico, 202 -- Centro CEP 69301-380 Boa Vista Roraima -- Brasil. Fone (95) 41009-5500/5501 ALE-RR na intemet: httDs://al.rr.kg:br/.
+Palácio Antônio Augusto Martins, 11 de março de 2025.
+
+SOLDADO SAMPAIO
+
+Presidente da Assemblele Legislativa do Estado de Roraima
+
+Praça do Centro Cívico, 202 - Centro - CEP 69301-380 - Boa Vista - Roraima - Brasil. Fone (95) 4009-5500/5501. ALE-RR na internet: https://al.rr.leg.br/.

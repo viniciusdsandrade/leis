@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 1.691, de 21 de junho de 2022
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 Estado de Roraima Amazânia: património dos brasileiros
 
 LEI N9 1.691, DE 21 DEJUNHO DE 2022
@@ -45,7 +47,7 @@ Art. 6e São elegíveisà celebração de acordo direto os precatórios com valo
 
 **Parágrafo único.** Não havendo credores com créditos que alcancem os valores reservados na forma do art. le, findo o exercício financeiro, o valor será transferido para conta judicial utilizada para pagamento da ordem cronológica.
 
-Art. 7Q O pagamento por acordo direto, com redução aplicável! não afasta dispensa da obrigação de retenção das contribuições previdenciáriase assistenciais devidas;do depósitode parcelado Fundode Garantiado tempo de Serviço (F(;TS)em conta vinculada à disposiçãodo credor; da retenção do imposto de renda e de outras retenções que, por força da legislaçãofederal ou estadual, exigem pagamento.
+Art. 7º O pagamento por acordo direto, com redução aplicável! não afasta dispensa da obrigação de retenção das contribuições previdenciáriase assistenciais devidas;do depósitode parcelado Fundode Garantiado tempo de Serviço (F(;TS)em conta vinculada à disposiçãodo credor; da retenção do imposto de renda e de outras retenções que, por força da legislaçãofederal ou estadual, exigem pagamento.
 
 Art. 8QA Procuradoria-Geral do Estadode Roraimae o Tribunalde Justiça do Estado de Roraima poderão editar normas complementares naquilo que for necessário para fiel cumprimento desta lei.
 

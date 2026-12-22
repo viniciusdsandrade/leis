@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 65, de 09 de março de 1994
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 Estado d» Boralma
 
 mmm .IJJ.U.LI. Assembléia Legislativa
@@ -23,13 +25,13 @@ LEI NÔ 065/94 DE 09 DE MARÇO DE 1994
 
 Autoriza o Poder Executivo a doar, sem Ônus o imóvel que especifica.
 
-Art. 1Q - Fica o Governo do Estado autorizado a doar, sem ônus, a viúva e aos filhos do advogado Paulo Coelho Pereira, o imóvel residencial de propriedade do Estado de Roraima , que os mesmos ocupam, situado à Rua Cel. Pinto nQ 381, centro - Boa Vista-Roraima, matriculado no Registro Imobiliário da Comarca de Boa Vista sob o nQ 1.646 de 4/9/78 livro 2~F, folhas 146.
+Art. 1º - Fica o Governo do Estado autorizado a doar, sem ônus, a viúva e aos filhos do advogado Paulo Coelho Pereira, o imóvel residencial de propriedade do Estado de Roraima , que os mesmos ocupam, situado à Rua Cel. Pinto nQ 381, centro - Boa Vista-Roraima, matriculado no Registro Imobiliário da Comarca de Boa Vista sob o nQ 1.646 de 4/9/78 livro 2~F, folhas 146.
 
 Parágrafo Único - 0 imóvel fica gravado com cláusula de usufruto exclusivamente, para a família, até que os filhos de Paulo Coelho Pereira, atinjam a maioridade.
 
-Art. 2Q - Esta Lei entrará em vigor na data de sua publicação.
+Art. 2º - Esta Lei entrará em vigor na data de sua publicação.
 
-Art. 3Q - Revogam-se as disposições em contrário.
+Art. 3º - Revogam-se as disposições em contrário.
 
 Palácio Antônio Martins, em 9 de março de 1994.
 

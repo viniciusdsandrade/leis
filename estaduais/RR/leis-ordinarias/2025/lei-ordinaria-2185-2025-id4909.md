@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.185, de 28 de abril de 2025
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 @ ASSEMBLEIA LEGISLATIVA DO ESTADODE ROltAINIA n LEIN.2.185,DE28DE ABRIL DE2025
 
 institui o RR Conecta Central de Atendimento ao Cidadão.

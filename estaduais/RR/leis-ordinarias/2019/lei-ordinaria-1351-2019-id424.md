@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 1.351, de 14 de novembro de 2019
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 ® (H)VTRNO DE RORAlhIA Amaz6nia: Patrimóniodes B sífefms
 
 l,EI N' 1.351,1)E14 DE NOVEB[BRO DE 2019

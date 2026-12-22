@@ -13,100 +13,108 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 1.654, de 10 de março de 2022
 
-l/C)3/2022 09:26 SEI/GRR- 4332002 - Lel Ordinária
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Estado de Raraíma "Atlt unia: patrimâltio dos brasileiros"
+. 11/03/2022 09:28 SEI/GRR - 4332002 - Lei Ordinária
 
-LZI m-g k5U, Dr à a E MARÇO nE ZOZZ
+Estado de Roraima
 
-Regulamenta o alt. 79 do Regimento htemo da Assembleia Legislativa do Eslado de Roraima, que dispõe sobre a Consultoria Técnico-Legislativa, e o ieglme jurídico da carreirade Collsultor Legislativodo Quadra de Pessoaldo Poder Legislativo do Estado de Roraima e dá outras providências.
+"Amazônia: patrimônio dos brasileiros"
 
-O GOVERNEI)OR DO ESTADO DE RORAlh'lIA: Faço saber que a .AssembleiaLegislativa aprovou e eu sanciona a seguinte Lei
+LEIN 1654, DE 1O DE MARÇO DE 2022.
 
-C.àPÍTULOI DAS DISPOSIÇÕES PÍllÜlâ/l=IN \RES
+regulamenta o art. 79 do Regimento interno da Assembleia Legislativa do Estado le Roraima, que dispõe sobre a Consultoria Técnico-Legislativa, e 0 regime jurídico da carreira de Consultor Legislativo do Quadro de Pessoal do Poder Legislativo do Estado de Roraima e dá outras providências.
 
-Art. I' Esta Lei dispõe,na faria do artigo 79 do RegimentoInterno da AssembleiaLegislativa do Estado de Roraima, sobre a consultoria técnico-legislativa e o regime jurídico da carreira de Consultor Legislativo
+O GOVERNADOR DO ESTADO DE RORAIMA:
 
-Art. 2' A orgmização do cargo eíetivo é orientada segundo a qualificaçã.o profissional exigida para o desenvolvimentodas atividadesülns,bem como a exigênciade nível de conhecimento,experiênciae responsabilidade para as funções, em razão da complexidade dos níveis de decisão e suas consequenctas. ;:::
+Faço saber que a Assembleia Legislativa aprovou e eu sanciono a seguinte Lei:
 
-/\.[t. 3' Aplica-se ao cargo de Consultor Legislativo, no que couber, as nomlas previstas nasal.eis Esta.duaisn.' 1.160, de 29 de dezembro de 2016, e suas posterioresalterações,assim como todos os direitos adquiridos anteriores à publicação desta Lei, e as alterações referentes à revisão geral amua!,reajustes, gratificações, at.ll:ilios e adtctanais
+CAPITULO I DAS DISPOSIÇÕES PRELIMINARES
 
-CAPÍTULOll DASATRIBUIÇÕES
+**Art. 1º** Esta Lei dispõe, na forma do artigo 79 do Regimento Interno da Assembleia Legislativa do Estado de Roraima, sobre 2 consultoria técnico-legislativa e o regime jurídico da carreira de Consultor Legislativo.
 
-An. 4' São atribuições dos integrantes da Carreira de Consultor Legislativo
+**Art. 2º** A organização do cargo efetivo é orientada segundo a qualificação profissional exigida para o desenvolvimento das atividades fins, bem como a exigência de nível de conhecimento, experiência e responsabilidade para as funções, em razão da complexidade dos níveis de decisão e suas consequências.
 
-1 - elaborar proposições crll geral, emendas,relatórios e parecereslegislativos, estudos, teXtoSe pesqtlisas ;
+**Art. 3º** Aplica-se ao cargo de Consultor Legislativo, no que couber, as normas previstas nas Leis Estaduais n.° 1.160, de 29 de dezembro de 2016, e suas posteriores alterações, assim como todos os direitos adquiridos anteriores à publicação desta Lei, e as alterações referentes à revisão geral anual, reajustes, gratificações, auxilios e adicionais.
 
-11- secretariar as Comissões Pem)agentes, Especiais e Temporárias;
+CAPITULO II DAS ATRIBUIÇÕES
 
-111 assessoraros deputados, os gabinetes, as lideranças de partido, os blocos partidários c as unidades da Assembleia Legislativa nos aspectosde mérito, técnica legislativa e outros pertinentes à sua área de atHaçao; e
+**Art. 4°** São atribuições dos integrantes da Carreira de Consultor Legislativo:
 
-] ]1 8id;âde associadas ao ambiente
+1 - elaborar proposições em geral, emendas, relatórios e pareceres legislativos, estudos, textos e pesquisas;
 
-IV - executar outras tarefas de mesma n t!!EÊa:$:1 -1i organizacional.
+II - secretariar as Comissões Permanentes, Especiais e Temporárias;
 
-1/3 https://sei .rr.gov.br/sei/controlado r.php?acho;documento.iK-primar.WCb&ãç=a.üHgarn=aP/afe.visualiz3r&id.docnmeri10 t:#B552üH&infra.sistema .
+III - assessorar os deputados, os gabinetes, as lideranças de partido, os blocos partidários e as unidades da Assembleia Legislativa nos aspectos de mérito, técnica legislativa e outros pertinentes à sua área de atuação; e
 
-{l.r03/'202209:28 SE!/GRR - 4332002 - Leí Ordinária
+IV - executar outras tarefas de mesma natureza e nível de complexidade associadas ao ambiente organizacional.
 
-,h-t. 5:' C} ingresso na Curüiaa dw'-se-áno cargo efetivó de Consultor Legislativo, na classe Inicial, mediante prévia aprovação em concurso público de provas ou provas e títulos.
+CAPITULO HE
 
-$ 1' E requisito para o provimento o diploma devidamente registrada de curso de graduação de nível superior, ein qualquer área de fonnação, fornecido por instimição de ensino superior reconhecidapelo hlinistério da Educação
+DO INGRESSO NA CARREIRA
 
-$ 2' O concursopúblico para provimento dos cargos efetivos da Carreira de Consultor Legislativo poderá ser leaiizado por áreasde especialização ou orientação, conforme dispuser o edital da certame.
+https://sei.r.gov.br/sei/controlador.php?acao=documento\_imprimir\_websecan, origem=arvore\_visualizaraid\_documento 4855204&infra\_sistema... 1/3 11/03/2022 09:26 SEI/GRR - 4332002 - Lei Ordinária
 
-$ 3' A distúbuição dos cargos de Consultar Legislativo ein áreasde atnação poderá ser feita nos editais que regerão os concursos para provimento dos cargos vagtJS,podendo inclusive exigir titulação específica paraáreade amação.
+**Art. 5º** O ingresso na Carreira dar-se-á no cargo efetivo de Consultor Legislativo, na classe inicial, mediante prévia aprovação em concurso público de provas ou provas e títulos.
 
-C.'\PITULOIV DOS DIREITOS,VANT.AGENSE DESENVOLVIMENTOFUNCIONAL
+**§ 1°** É requisito para o provimento o diploma devidamente registrado de curso de graduação de nivel superior, em qualquer área de formação, fornecido por instituição de ensino superior reconhecida pelo Ministério da Educação.
 
-Art. 6' A remuneração do Cargo de Consultor Legislativo será constituída de vencimento básico, gratificações, auxílios e adicionais.
+**§ 2°** O concurso público para provimento dos cargos efetivos da Carreira de Consultor Legislativo poderá ser realizado por áreas de especialização ou orientação, conforme dispuser o edital do certame.
 
-Parági'afbúnico, O vencimento inicial do cargo de Consultor Legislativo correspondeao da Classe B, Padrão 11,do Anexo VI, da Lei Estadual n' 1.160, de 29 de dezembro de 2016, e suas posteriores alterações, considerando a tabela de vencimentos e progressões com as demais alterações referentes à revisão geral anual, reajustes,gratiHlçações,auxílios e adicionais.
+**§ 3º** A distribuição dos cargos de Consultor Legislativo em áreas de atuação poderá ser feita nos editais que regerão os concursos para provimento dos cargos vagos, podendo inclusive exigir titulação especifica para área de atuação.
 
-Art. 7' A progressãofilnciolla] na carreii-aobservaráa ]-abelado Anexo VI, da Lei Estadual n' 1.160, de 29 de dezembro de 2016, considerando o ingresso na Classe B, Padrão 11, e suas posteriores alterações.
+#### CAPÍTULO IV DOS DIREITOS, VANTAGENS E DESENVOLVIMENTO FUNCIONAL
 
-An. 8' Os atuais servidores ocupantesdas Cargos de Consultor Legislativo, conforme Lei n' 1.613, de 06 de janeiro de 2022, serãoreenquadradosna Tabela de Vencimentos do Anexo VI, da Lei Estadual n' 1. 160. de 29 de dezembro de 2016 e suas posteriores alterações, confonne Q disposto a seguir:
+**Art. 6º** A remuneração do Cargo de Consultor Legislativo será constituída de vencimento básico, gratificações, auxílios e adicionais.
 
-1 - servidor na Classe A, Padrão 1, será reenquaclrado na Classe B, Padrão ll;
+**Parágrafo único.** O vencimento inicial do cargo de Consultor Legislativo corresponde ao da Classe B, Padrão II, do Anexo VI, da Lei Estadual 1° 1.160, de 29 de dezembro de 2016, e suas posteriores alterações, considerando a tabela de vencimentos e progressões com as demais alterações referentes à revisão geral anual, reajustes, gratificações, auxílios e adicionais.
 
-11 servidor na Classe A, Padrão 11,será reenquadrado na Classe B, Padrão lll;
+**Art. 7º** A progressão funcional na carreira observará a Tabela do Anexo VI, da Lei Estadual n° 1.160, de 29 de dezembro de 2016, considerando o ingresso na Classe B, Padrão II, e suas posteriores alterações.
 
-111- servidor na Classe A, Padrão 111,será reenquadrado na Classe B, Padrão IVi
+**Art. 8º** Os atuais servidores ocupantes dos Cargos de Consultor Legislativo, conforme Lei 11° 1.613, de 06 de janeiro de 2022, serão reenquadrados na Tabela de Vencimentos do Anexo VI, da Lei Estadual n° 1.160, de 29 de dezembro de 2016 e suas posteriores alterações, conforme o disposto a seguir:
 
-IV - servidor na Classe A, PadrãoIV, será reenquadradona ClasseB, Padrão V;
+1 - servidor na Classe A, Padrão I, será reenquadrado na Classe B, Padrão II;
 
-V servidor na Classe A, Padrão V, será reenquadrado na Classe C, Padrão l
+Il - servidor na Classe A, Padrão II, será reenquadrado na Classe B, Padrão III;
 
-VI - servidor na Classe B, Padrão 1, será reenquadrado na Classe C, Padrão ll;
+III - servidor na Classe A, Padrão III, será reenquadrado na Classe B, Padrão IV;
 
-Vll - servidor na Classe B, Padrão 11,seta reenquadrado na Classe C, Padrão lll;
+IV - servidor na Classe A, Padrão IV, será reenquadrado na Classe B, Padrão V;
 
-'Vlll - servidor na Classe B, Padrão 111,será reenquadrado na Classe C, Padrão I'V';
+V - servidor na Classe A, Padrão V, será reenquadrado na Classe C, Padrão I;
 
-IX - servidor na Classe B, Padrão IV e posteriores, será reenquadrado na Classe C, Padrão V
+VI - servidor na Classe B, Padrão I, será reenquadrado na Classe C, Padrão II;
 
-Parágrafo etêtivo exercício na cargo '6ssão e
+VII - servidor na Classe B, Padrão II, será reenquadrado na Classe C, Padrão III;
 
-https:/'/sei.rr.gov br-'sei/controlador.php?acho:documento.Imprimir:- e9&acan.oüg meawore.visualizar&id.documunlo:;485ã2ü$&lnfrasistema .:/ 2/3
+VIII - servidor na Classe B, Padrão III, será reenquadrado na Classe C, Padrão IV;
 
-:i1/{)3/2022 c}9:26 Self/GRR - 4332002 - Lei Ordinária
+IX - servidor na Classe B, Padrão IV, e posteriores, será reenquadrado na Classe C, Padrão V.
 
-!)rclmoção{ãmcionaiexpressosna Lei. 1.160,de 29 de dezembrode 2016, respciíadíJS os direitos adquiridos arlterioresa publicação destaLei.
+**Parágrafo único.** No reenquadramento será considerado o temperde serxiço-no cargo, dias de efetivo exercício no cargo ocupado pelo servidor e a qualificação, senz prejuizades fatetas par progressão e
 
-An. 9' A Superintendência de Gestão de Pessoas deverá realizar o reenquüdrnme::tÉa dos servidores ocupantes dos cargos de Consultor Legislativo, de acordo com o que dispõe o artigo aH. 8' desta Lei. observ'andosempre os direitos adquiridos dos ocupantesdos cargos providos e as suasprogressõespara Grito de progressão ftlncional por tempo de serviço e de qualificação.
+https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_webßacao\_ongem-arvore\_visualizar&id\_documento=4856208&infra\_sistema... 2/3 • 11/03/2022 09:26 SEI/GRR - 4332002 - Lei Ordinária
 
-CAPITULOV DASDISPOSIÇOESFINAIS
+promoção funcional expressos na Lei. 1.160, de 29 de dezembro de 2016, respeitados os direitos adquiridos anteriores a publicação desta Lei.
 
-An. lO. /X.oanexo 1, da Lei Estadual n' 1.160, de 29 de dezembro de 2016, õcam acrescidas4 (vagas) do cargc}de Consultor Legislativo.
+**Art. 9°** A Superintendência de Gestão de Pessoas deverá realizar o reenquadramento dos servidores ocupantes dos cargos de Consultor Legislativo, de acordo com o que dispõe o artigo art. 8° desta Lei, observando sempre os direitos adquiridos dos ocupantes dos cargos providos e as suas progressões para efeito de progressão funcional por tempo de serviço e de qualificação.
 
-Art. il. As despesasdecorrentes da aplicação desta Lei, comerão à conta das dotações orçamentárias próprias do Paper Legislativo.
+#### CAPÍTULO V DAS DISPOSIÇÕES FINAIS
 
-Art. ] 2. Esta Lei entoaem vigor na data de sua publicação
+**Art. 10.** Ao anexo I, da Lei Estadual n° 1.160, de 29 de dezembro de 2016, ficam acrescidas 4 (vagas) do cargo de Consultor Legislativo.
 
-Palácio Senador Flélio Campos/RR,4.O do março de 2022 .,,.:.,:.::«-wHmm"-M-."'n. ..ÜPúaliPi#:PKr-"
+**Art. 11.** As despesas decorrentes da aplicação desta Lei, correrão à conta das dotações orçamentárias próprias do Poder Legislativo.
 
-i«.,« :
+**Art. 12.** Esta Lei entra em vigor na data de sua publicação.
 
-(.assinatura ejetlõnica]. ''- ,/ ANTONÍQBENARIUTW\ ,.,'' Governador da Estado de Rorainla 4332002v5 !3101.0000$31/2022.54
+Palácio Senador Hélio Campos/RR.10 de março de 2022.
 
-3/3 https://sei.rr.yçlv.íris'Bi'confrala4n!.FFlp?acao=documento.imprimir.vi'ebãõms'.origem Nora.visualizar&iddocumanto=4iB552[l8ãinfíü.sistema.
+(assinatura eletrônica) ANTONIO DENARIUM S
+
+Governador do Estado de Roraima
+
+13101.0000831/2022.34 4332002v5
+
+3/3
+
+https://sei.rr.gov.briszitcontoladps.php?acao=documento\_imprimit\_web&acao\_origem-arvom\_visualizar&id\_documento=4855208&infra\_sistema.

@@ -13,20 +13,26 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 1.803, de 31 de março de 2023
 
-ASSEMBLEIA i,EGiSI.ATAVA DO ESTADO nE RORAiMA li'''il !"'""..lma
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI N. 1.803,DE 31 DE MARÇO DE 2023
+ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA 11l Roraima Assembleia Legislativa
 
-Dispõesobre a isençãona emissãoda segunda via da Carteira de Identidade às pessoas cadastradas no registro de doadores de sangue no estado de Roraima.
+LEI N. 1.803, DE 31 DE MARÇO DE 2023
 
-O Presidente da ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA promulga, nos termos do $ 8' do art. 43 da Constituição Estadual a seguinte lei, resultante de prometo vetado pelo Governador do Estado de Roraima e rdeitado pelo parlamento estadual:
+Dispõe sobre a isenção na emissão da segunda via da Carteira de Identidade às pessoas cadastradas no registro de doadores de sangue no estado de Roraima.
 
-Art. I' Fica assegurada aos doadores de sangue, no estado de Roraima, a isenção do pagamento de taxa de emissão de segunda via do documento de identificação - Carteira de Identidade.
+O Presidente da ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA promulga, nos termos do § 8° do art. 43 da Constituição Estadual a seguinte lei, resultante de projeto vetado pelo Governador do Estado de Roraima e rejeitado pelo parlamento estadual:
 
-Art. 2' Para efeitos desta lei, a condição de doador de sangue se comprovará através de documento expedido pelo banco de sangueou hemocentro, com validade de cento e vinte dias após a última doação.
+**Art. 1°** Fica assegurada aos doadores de sangue, no estado de Roraima, a isenção do pagamento de taxa de emissão de segunda via do documento de identificação - Carteira de Identidade.
 
-**Parágrafo único.** Considera-se, para enquadramento ao benefício previsto por esta lei, somente a doação de sangue promovida a órgão oHlcial de saúde ou à entidade credenciada pela União, pelo Estado ou pelo Município.
+**Art. 2°** Para efeitos desta lei, a condição de doador de sangue se comprovará através de documento expedido pelo banco de sangue ou hemocentro, com validade de cento e vinte dias após a última doação.
 
-Palácio Antânio Augusto Mastins, 3 1 de março de 2023
+**Parágrafo único.** Considera-se, para enquadramento ao benefício previsto por esta lei, somente a doação de sangue promovida a órgão oficial de saúde ou à entidade credenciada pela União, pelo Estado ou pelo Município.
 
-Praçado Centro Cívico, 202 Centro - CEP 6930 1-380 -- Boa Vista Roraima Brasil. Fome(95) 4009-5500/5501 ALE-RR na internet: liltbãi//al.Et!;lêa;bíy
+Palácio Antônio Augusto Martins, 31 de março de 2023.
+
+Deputado Estadual SOLDADO SAMPAIO
+
+residente da Assembleia Legislativa do Estado de Roraima
+
+Praça do Centro Cívico, 202 - Centro - CEP 69301-380 - Boa Vista - Roraima - Brasil. Fone (95) 4009-5500/5501. ALE-RR na internet: https://al.tF.leg.brl

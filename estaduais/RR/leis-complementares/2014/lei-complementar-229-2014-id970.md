@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 229, de 09 de dezembro de 2014
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 .9-.1\_Z 2t14 16M A02292 1/2
 
 ESTADO DE RORAIMA "Amazônia: Patrimônio Brasileiros"

@@ -13,54 +13,62 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.003, de 02 de julho de 2024
 
-02/07/2024,23:11 SEI/GRR - 13496866 - Lei Ordinária
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Estado de Roraima 'Amazõnia: património dos brasileiros"
+02/07/2024.23:11 SEI/GRR - 13496866 - Lei Ordinária
 
-LEIN'2.003,DE2DEJULHODE2024
+Estado de Roraima
+
+"Amazônia: patrimônio dos brasileiros"
+
+LEI N° 2.003, DE 2 DE JULHO DE 2024.
 
 Institui a Campanha de Prevenção e Combate ao Assédio Sexual nas Escolas, Universidades e Faculdades das Redes de Ensino Público e Privado no Estado de Roraima.
 
-O GOVERNADOR DO ESTADO DE ROjiAIMA:
+O GOVERNADOR DO ESTADO DE RORAIMA: Faço saber que a Assembleia Legislativa aprovou e eu sanciono a seguinte Lei:
 
-Faço saber que a Assembleia Legislativa aprovou e eu sanciono a seguinte Lei:
+**Art. 1º** Fica instituída a Campanha de Prevenção e Combate ao Assédio Sexual nas Escolas, Universidades e Faculdades das Redes de Ensino Público e Privado no Estado de Roraima.
 
-Art. I' Fica instituída a Campanhade Prevenção e Combate ao iLssédio Sexual nas Escolas, Universidades e Faculdades das Redes de Ensino Público e Privado no Estado de Roraima.
+**Parágrafo único.** Para fins dessa Lei, entende-se por assédio sexual aquele descrito no artigo 216-A do Decreto-Lei n° 2.848 de 7 de dezembro de 1940.
 
-**Parágrafo único.** Para ülns dessaLei, entende-se por assédio sexual aquele descrito no l artigo 216-Ado Decreto-Lei n' 2.848 de 7 de dezembro de 1940.
+**Art. 2°** Constituem objetivos da campanha referida no caput do art. 1°:
 
-Art. 2' Constituem objetivos da campanhareferida no capuzdo art. I':
+I - prevenir e combater a prática do assédio sexual nos estabelecimentos de ensino;
 
-1 - prevenir e combater a prática do assédio sexual nos estabelecimentos de ensino;
+II - capacitar docentes e equipes pedagógicas para a implementação das ações de discussão, prevenção, orientação e solução do problema;
 
-11 - capacitar docentes e equipes pedagógicaspara a implementação das ações de prevunção,orientação e solução do problema; discussão,
+III - incentivar a denúncia das condutas tipificadas;
 
-111- incentivar a denúncia das condutas tipiõlcadas;
+IV - instituir práticas de condutas e orientação de pais, familiares e responsáveis diante da identificação das vítimas e agressores; e
 
-IV - instituir práticas de condutas e orientação de pais ) familiares e responsáveis diante da identiâlcação das vítimas e agressores; e
+V - disseminar informações sobre o fenômeno do assédio, de modo a permitir a identificação e conscientização do problema e forma de preveni-lo e combatê-lo.
 
-V - disseminar informações sobre o fenómeno do assédio) de 0 modo a pemtitir e a nti identiülcação ec onscientização do problema e forma de preveni-lo e combatê-lo.
+**Art. 3º** São ações da Campanha de Prevenção e Combate ao Assédio Sexual nos Estabelecimentos de Ensino:
 
-Art. 3' São ações da Campanha de Prevenção e Combate ao .â.ssédio e Sexual nos Estabelecimentosde Ensino:
+I - disseminação de boas práticas para prevenção ao assédio no ambiente escolar;
 
-1 - disseminação de boas práticas para prevenção ao assédio no ambieJne C escolar
+II - informações sobre as legislações relativas ao assédio sexual; e
 
-11- infomiações sobre as legislações relativas ao assédio sexual; e
+III - realização de debates acerca do tema com os pais e familiares dos alunos.
 
-111- realização de debates acerca do tema com os pais e familiares doi; alunos
+**Art. 4º** Esta Lei entra em vigor na data de sua publicação.
 
-Art. 4' Esta Lei entra em vigor na data de sua publicação. r/sei niroiaaor pfa ocu n imprimir https://sei.rr.gov.br/sei/controlador.php?acao=documento ei.rr.gov eDãaca origem=arvore rima web&acao riae 0 vlsualizar&id l 36&infra distem suaiizarüi documento=lzf8751 U r 1/2
+https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=14875136&infra\_sistem... 1/2 02/07/2024, 23:11 SEI/GRR - 13496866 - Lei Ordinária
 
-02/07/2024.23;11 SEI/GRR - 13496866 - Lei Ordinária
+Palácio Senador Hélio Campos/RR, 2 de julho de 2024.
 
-Palácio Senador Hélio Campos/RR, 2 de julho de 2024
+(assinatura eletrônica) ANTONIO DENARIUM
 
-(assinatura eletrânica) ANTONIO DENARIUM Governador do Estado de Roraima
+Governador do Estado de Roraima
 
-Documento assinadoeletronicamentepor Antonio Denarium, Governadlor do Estado de Roraima, em 02/07/2024, às 22:08, confomle Art. 5', Xlll, "b", do Decreto N' 27.971- E/2019
+sei! Documento assinado eletronicamente por Antonio Denarium, Governador do Estado de
 
-A autenticidade do documento pode ser conferida no endereço!il11zs;ZZssj::!Lgex:blZa12191111car infomiando o código veriâicador1.3462043e o código CRC 44098193.
+Roraima, em 02/07/2024, às 22:08, conforme Art. 5º, XIII, "b", do Decreto N° 27.971- assinatur Jetrônic E/2019.
+
+A autenticidade do documento pode ser conferida no endereço https://sei.r.gov.br/autenticar informando o código verificador 13462043 e o código CRC 44098193.
+
+62130
 
 13101.0001492/2024.95 13496866v2
 
-https://sei.rr.gov.br/sei/controlador.ph p?acao=documento.imprimir:web&acao.origem=arvore.visualizar&iddocumento=1418751 36&infrasístem . 2/2
+https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=14875136&infra\_sistem.. 2/2

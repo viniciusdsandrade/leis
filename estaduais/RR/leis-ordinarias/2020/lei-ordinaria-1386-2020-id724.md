@@ -13,194 +13,194 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 1.386, de 23 de abril de 2020
 
-23/04/2020 SEI/GRR - 01 29307 - Lei Ordinária
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Estado de Roraima .Amazõnia: património dos brasileiros
+Estado de Roraima
 
-LEI N' 1.386 DE 23 DE ABRIL DE 2020
+"Amazônia: patrimônio dos brasileiros"
 
-Dispõe sobre a criação do Programa Estadual de Transferência de Renda, denominadoPrograma Renda Cidadã de Roraima -- PRCRR.
+LEI N° 1.386 DE 23 DE ABRIL DE 2020.
 
-O GOVERNADOR DO ESTADO DE RORAIMA
+Dispõe sobre a criação do Programa Estadual de Transferência de Renda, denominado Programa Renda Cidadã de Roraima - PRCRR.
 
-Faço saber que a Assembleia Legislativa do Estado de Roraima aprovou e eu sanciona a seguinte Lei
+O GOVERNADOR DO ESTADO DE RORAIMA:
 
-Art. I' Fica criado, no âmbito do Estado de Roraima, o Programa Estadual de Transferência de Renda denominado Programa Renda Cidadã de Roraima -- PRCRR, que benef#:ia famílias em situação de extrema pobreza e que não recebam nenhum outro tipo de benefício social. k
+Faço saber que a Assembleia Legislativa do Estado de Roraima aprovou e eu sanciono a seguinte Lei:
 
-$ 1' A transferência de renda tem como objetivo o enÊentamento e alívio imediato&a extrema pobreza, sendo esta condicionada ao cumprimento de contrapartidassociais que reforceí® o acesso a direitos sociais básicos, principalmente na área da segurança alimentar, com impacto imediatcl#a saúde e assistência social. ü
+**Art. 1º** Fica criado, no âmbito do Estado de Roraima, o Programa Estadual de Transferência de Renda denominado Programa Renda Cidadã de Roraima - PRCRR, que benefigia famílias em situação de extrema pobreza e que não recebam nenhum outro tipo de benefício social.
 
-3 2' O pagamentodo beneficio é provisório, de modo a disponibilizara assistência necessária para a família se reestruNrar e superar a situação de insegurança alimentar, além de viabilizar a inserção de seus membros no mercado de trabaho. ;l ã $ 3' A coordenação do Programa Estadual de Transíérência de Renda será da Secretgia de Estado do Trabalho e Bem-Estar Social SETRABES, e o gerenciamento do Programa Renda CidBiã de Roraima será da Comissão Gestora instituída nos termos do art. 9' desta Lei. g
+**§ 1°** A transferência de renda tem como objetivo o enfrentamento e alívio imediato la extrema pobreza, sendo esta condicionada ao cumprimento de contrapartidas sociais que reforcengo acesso a direitos sociais básicos, principalmente na área da segurança alimentar, com impacto imediatona saúde e assistência social.
 
-Art. 2' Para üns do disposto nesta Lei, considera-se
+**§ 2°** O pagamento do benefício é provisório, de modo a disponibilizar a assistências necessária para a família se reestruturar e superar a situação de insegurança alimentar, além de viabilizar a inserção de seus membros no mercado de trabalho.
 
-1 - família: a unidade nuclear, eventualmente ampliada por outros indivíduos que com ela possuam laços de parentesco ou de afinidade, que forme um grupo doméstico, vivendo sob o mesmo teta e que se mantém pela contribuição de seus membros;
+de Estado do Trabalho e Bem-Estar Social - SETRABES, e o gerenciamento do Programa Renda Cidadã de Roraima será da Comissão Gestora instituída nos termos do art. 9° desta Lei.
 
-[l - nutriz: a mãe que esteja amamentado o filho com até 6 (seis) meses de idade, para o qual o leite matcmo sqa o principal alimento;
+**Art. 2°** Para fins do disposto nesta Lei, considera-se:
 
-ITI - renda familiar mensal: é a soma dos rendimentos brutos auferidos mensalmente pela
+I - família: a unidade nuclear, eventualmente ampliada por outros indivíduos que com ela possuam laços de parentesco ou de afinidade, que forme um grupo doméstico, vivendo sob o mesmo teto e que se mantém pela contribuição de seus membros;
 
-23/04/2020 SEI/GRR - 0129307 - Loi Ordinária
+II - nutriz: a mãe que esteja amamentado o filho com até 6 (seis) meses de idade, para o qual o leite materno seja o principal alimento;
 
-IV - renda familiar .pe/"capita: é a renda calculada dividindo-se o total da renda familiar pelo número de moradores de uma residência
+III - renda familiar mensal: é a soma dos rendimentos brutos auferidos mensalmente pela totalidade dos membros da família;
 
-Art. 3' O beneficio Hlnanceiro do programa dará assistência às famílias que se encontrem em simação de extrema pobreza conforme os seguintes critérios
+IV - renda familiar per capita: é a renda calculada dividindo-se o total da renda familiar pelo número de moradores de uma residência.
 
-l são critérios obrigatórios para ser beneficiário do programa
+**Art. 3°** O benefício financeiro do programa dará assistência às famílias que se encontrem em situação de extrema pobreza conforme os seguintes critérios:
 
-a) pertencer à família em situação de extrema pobreza, com renda familiar per cáfila de até R$ 89,00(oitenta e nove reais), confonne a linha de extrema pobreza deílnida pelo Governo Federal;
+I - são critérios obrigatórios para ser beneficiário do programa:
 
-b) não participar, o beneÊlciário ou qualquer outro membro da família, de outro programa de transferência de renda no âmbito federal, estadual ou municipal
+a) pertencer à família em situação de extrema pobreza, com renda familiar per capita de até R$ 89,00 (oitenta e nove reais), conforme a linha de extrema pobreza definida pelo Governo Federal;
 
-c) paúicipar dos cursos de capacitação ofertados pela SETRABES, por Secretarias Municipais de Assistência Social ou por instituições parceiras;
+b) não participar, o beneficiário ou qualquer outro membro da família, de outro programa de transferência de renda no âmbito federal, estadual ou municipal.
 
-d) possuir cadastro junto ao Cadastro único dos Programas Sociais do Govemo Federal CadÚnico
+c) participar dos cursos de capacitação ofertados pela SETRABES, por Secretarias Municipais de Assistência Social ou por instituições parceiras;
 
-11 - além dos critérios obrigatórios elencados no inciso anterior, o beneficiário deverá atender, cumulativamente, outros critérios definidos cm decreto do Chefe do Poder Executivo Estadual
+d) possuir cadastro junto ao Cadastro Único dos Programas Sociais do Governo Federal - CadÚnico.
 
-**Parágrafo único.** O Governador do Estado poderá, por meio do ato de que trata o art. 4', reajustar o limite da renda familiarper cáfila referido na alínea "a" do inciso 1, a âlm de adequa-lo à linha anual de extrema pobreza deülnida pelo Govemo Federal. \
+II - além dos critérios obrigatórios elencados no inciso anterior, o beneficiário deverá atender, cumulativamente, outros critérios definidos em decreto do Chefe do Poder Executivo Estadual.
 
-Art. 4' Fica a cargodo Chefe do PodemExecutivi3Estadual,por meio de decreto,em observância ao disposto nos artigos 16 e 17 da Lei Complementar n' 101, de 4 de maio de 2000 -- Lei de Responsabilidade Fiscal
+**Parágrafo único.** O Governador do Estado poderá, por meio do ato de que trata o art. 4°, reajustar o limite da renda familiar per capita referido na alínea "a" do inciso I, a fim de adequá-lo à linha anual de extrema pobreza definida pelo Governo Federal.
 
-1 - fixar e reajustar o valor mensal do beneâcio
+**Art. 4°** Fica a cargo do Chefe do Poder Executivo Estadual, por meio de decreto, em observância ao disposto nos artigos 16 e 17 da Lei Complementar n° 101, de 4 de maio de 2000 - Lei de Responsabilidade Fiscal:
 
-11 dispor sobre as etapas do programa
+I - fixar e reajustar o valor mensal do benefício;
 
-111- controlar e limitar a quantidade de beneficiários
+II - dispor sobre as etapas do programa;
 
-IV - definir critérios de desempatepara solucionar eventual impasse entre as vagas disponíveis e a demanda pelo programa
+III - controlar e limitar a quantidade de beneficiários;
 
-Art. 5' A inclusão das famílias no Programa Estadual de Transferência de Renda dar-se- á a partir da consulta ao Cadastro Único dos Programas Sociais do Governo Federal (CadtJnico), de avnlh,cão social das condições dos reciuerentesrealizada pela ecluipesocial, por meio de relatório social ou
+IV - definir critérios de desempate para solucionar eventual impasse entre as vagas disponíveis e a demanda pelo programa.
 
-23/04/2020 SEI/GRR - 0129307 - Lei Ordinária
+**Art. 5º** A inclusão das famílias no Programa Estadual de Transferência de Renda dar-seá a partir da consulta ao Cadastro Unico dos Programas Sociais do Governo Federal (CadÚnico), de avaliação social das condicões dos requerentes realizada pela equipe social, por meio de relatório social ou
 
-! I' Cada família receberáum único pagamentomensal, sendo vedadaa acumulaçãode beneücios recebidos por outros membros da mesma unidade familiar
+**§ 1°** Cada família receberá um único pagamento mensal, sendo vedada a acumulação de benefícios recebidos por outros membros da mesma unidade familiar.
 
-» 2' O benefício será pago mensalmente por meio de cartão esÕecíülcodo Programa Renda Cidadã de Roraima.
+**§ 2º** O benefício será pago mensalmente por meio de cartão específico do Programa Renda Cidadã de Roraima.
 
-$ 3' Cada família cadastrado poderá permanecer no programa até o recebimento de 12 (doze) pagamentos, podendo ser prorrogado, no máximo, por mais 24 (vinte e quatro) pagamentos, totalizando 36(trinta e seis) pagamentos mensais
+**§ 3°** Cada família cadastrada poderá permanecer no programa até o recebimento de 12 (doze) pagamentos, podendo ser prorrogado, no máximo, por mais 24 (vinte e quatro) pagamentos, totalizando 36 (trinta e seis) pagamentos mensais.
 
-$ 4' A prorrogação de que trata o $ 3' depende de pedido expresso do beneficiário e somente ocorrerá'após os 12 (doze) primeiros pagamentos e, ainda, sujeição do interessado a um novo processo administrativo de avaliação social.
+**§ 4º** A prorrogação de que trata o § 3º depende de pedido expresso do beneficiário e somente ocorrerá após os 12 (doze) primeiros pagamentos e, ainda, sujeição do interessado a um novo processo administrativo de avaliação social.
 
-Art. 6' No ato da inscrição, serão solicitadas de todos os membros da família: cumulativamente, as cópias dos seguintes documentos
+**Art. 6°** No ato da inscrição, serão solicitadas de todos os membros da família, cumulativamente, as cópias dos seguintes documentos:
 
-1 - RG ou documento oâcial com foto
+I - RG ou documento oficial com foto;
 
-11- certidão de nascimento, no caso de crianças e adolescentesmenores de 16 (dezasseis) anos
+II - certidão de nascimento, no caso de crianças e adolescentes menores de 16 (dezesseis) anos;
 
-111- CPF +
+III - CPF;
 
-IV - comprovante de endereço com data de vencimento dos últimos três meses
+IV - comprovante de endereço com data de vencimento dos últimos três meses;
 
-V - carteira de vacinação atualizada de todos os membros da família
+V - carteira de vacinação atualizada de todos os membros da família;
 
-VI - declaração escolar de matrícula, no caso de crianças e adolescentes
+VI - declaração escolar de matrícula, no caso de crianças e adolescentes;
 
-Vll - declaração de frequência escolar, superior a 75%, das crianças e adolescentes matriculados
+VII - declaração de frequência escolar, superior a 75%, das crianças e adolescentes matriculados;
 
-Vlll comprovante de acompanhamento médico à gestante por meio de cartãoda gestante e caderneta do pré-natal, quando necessário; e
+VIII - comprovante de acompanhamento médico à gestante, por meio de cartão da gestante e caderneta do pré-natal, quando necessário; e
 
-sela
+IX - declaração de que não participa de outro programa de transferência de renda, seja municipal, estadual ou federal, ficando esta sujeita à análise técnica.
 
-IX - declaração de que não participa de outro programa de transferência de renda: municipal, estadual ou federal, Hlcandoesta sujeita à análise técnica
+**§ 1º** O acompanhamento e o monitoramento das famílias dar-se-ão por meio de visita domiciliar realizada por equipes sociais formadas por técnicos da SETRABES ou das Secretarias tižn noranar nam hada am ralathrin tánmi.
 
-9i domiciliar realizada :,'m"m!: m:=i";T$$T$8qXXÇ W
+**§ 2°** Nos casos em que a família não atender a todos os critérios previstos no art. 3°, profissional emitirá parecer circunstanciado sobre o ocorrido, devendo a família ser encaminhada a outro programa socioassistencial municipal, estadual ou federal, se cabível.
 
-SEI/GRR - 0129307 - Lei Ordinária 23/04/2020
+**§ 3º** Fica definido o critério de cotas para famílias oriundas de outros estados da federação no percentual de 10% (dez por cento) das beneficiárias do Programa Renda Cidadã de Roraima - PRCRR.
 
-IH Saiu SI F: :::J: mlj=;': :::::;:=:u: $ 3' Fica deülnidoo critério de cotas para famílias oriundas de outros estadosda federação no percentual de 10% (dez por cento) das beneficiárias do programa Renda Cidadã de Roraima - PRCRR.
+**Art. 7º** No ato de assinatura do Termo de Adesão e Compromisso, o beneficiário declarará ciência de que durante a sua participação no programa deverá cumprir todos os requisitos e obrigações desta LeI.
 
-':.:,,,;.:;..:,â:''.:: ==i: ::=i:n;.::.H:.::=ni :mFenà ::=:=': obrigações desta Lei.
+**§ 1°** O descumprimento dos requisitos e obrigações desta Lei sujeitará inicialmente o beneficiário à advertência por escrito, com prazo de 10 (dez) dias para sanar as irregularidades apontadas.
 
--«.'.:\*:.;,.~!.:;.:l=::=:::=. :=;:U''F::ã.;,'l:F; ::l: :á;1.3:1Sh:l:::=1;: '
+**§ 2º** Não cessando as irregularidades apontadas na advertência por escrito, ocorrerá, sucessivamente, o bloqueio, a suspensão e, por fim, o desligamento da participação do beneficiário no programa, observados os prazos legais de cada efeito, nos termos do art. 8°, § 2°.
 
-: m:sljliH : lg :llilÇÜ :;i=:;m'ü =:.?:1=:.Ê:=,=.=,=b:='= ::::::=,:KnH:l:RBIHE:l ária no programa.
+**§ 3°** Constatada a reincidência nas situações previstas nos incisos I a IV, do art. 8°, dentro do período de 3 (três) meses, a contar da advertência por escrito, ocorrerá o imediato cancelamento do benefício, com o consequente desligamento da participação do beneficiário no programa.
 
-m:=: 1 1Hil$ UãRg iHil;Em:«: 9
+**Art. 8°** As famílias atendidas pelo Programa Renda Cidadã de Roraima permanecerão mensalmente com o saldo do cartão liberado, salvo na ocorrência das seguintes situações que acarretarão, sucessivamente, em advertência por escrito, bloqueio, suspensão e cancelamento do benefício:
 
-1 - comprovação de fraude
+I - comprovação de fraude;
 
-11- prestação deliberada de informações incorretas
+II - prestação deliberada de informações incorretas;
 
-111 ausência de atualização das informações cadastrais, quando solicitado; e
+III - ausência de atualização das informações cadastrais, quando solicitado; e
 
-IV - descumprimentodo dispostonos artigos3' e 5', $ 1
+IV - descumprimento do disposto nos artigos 3° e 5°, § 1°.
 
-$ 1' São situações que geram o cancelamento imediato do benefício
+**§ 1°** São situações que geram o cancelamento imediato do benefício:
 
-1 - deslizamento por ato voluntário do beneÊtciário
+I - desligamento por ato voluntário do beneficiário;
 
-11- determinação judicial
+II - determinação judicial;
 
-TTT. reçebimenta de 36 (trinta e seis) pagamentos mensais do programam
+TIT - recebimento de 36 (trinta e seis) pagamentos mensais do programa;
 
-SEI/GRR - 01 29307 - Lei Ordinária 23/04/2020
+IV - não utilização dos recursos no período de 3 (três) meses consecutivos; ou
 
-IV - não utilização dos recursos no período de 3(três) meses consecutivosl ou
+V - a reincidência prevista no § 3° do art. 7°.
 
-V - a reincidênciaprevistano $ 3' do art. 7'
+**§ 2°** Os efeitos dos descumprimentos são:
 
-$ 2' Os efeitos dos descumprimentos são
+I - advertência por escrito: a família é comunicada de que incorreu em alguma irregularidade, tendo 10 (dez) dias para sanar as pendências;
 
-incorreu em alguma 1 - advertência por escrito a família é comunicada de que irregularidade, tendo lO (dez) dias para sanar as pendências;
+II - bloqueio: após o prazo da advertência por escrito, não sanada a irregularidade apontada, o benefício fica bloqueado por 10 (dez) dias, podendo ser utilizado no mês seguinte junto com a nova parcela, desde que sanado o descumprimento;
 
-,-«:.'., .'«.\*l::: E='G.,.::.:::.=. Tn:.#.===ã.=1=T::.'=.i;::::.:::'H==': nova parcela, desde que sanado o descumprimento;
+III - suspensão: transcorrido o prazo do bloqueio, sem que tenha sido sanada a irregularidade, o benefício fica suspenso por 10 (dez) dias e, caso sanada a pendência, o beneficiário voltará a fazer uso somente dos valores depositados posteriormente à resolução do motivo que deu origem à suspensão;
 
-n:F]: 111:11]i lâ$UIBIUi à suspensão;
+IV - cancelamento: transcorrido o prazo da suspensão sem que a irregularidade tenha sido solucionada, o beneficiário deixa de participar do programa.
 
-IV cancelamento: transcorrido o prazo da suspensão sem que a irregularidade tenha sido solucionada, o beneficiário deixa de participar do programa
+**§ 3°** Sanada a ocorrência da irregularidade que gerou a advertência ou bloqueio, a liberação do saldo ocorrerá automaticamente.
 
-a $ 3' Sanada a ocorrência da inegulandade que gerou a advertência ou bloqueio liberação do saldo ocorrerá automaticamente
+**§ 4º** Quando o descumprimento ocorrer por motivos que caibam justificativas, c beneficiário poderá interpor recurso perante a Comissão Gestora, com a finalidade de reverter o efeito aplicado.
 
-'.-.'.:; :.-...:;l:.H::.:;:::=:':=:::=:.g=:,.==T=:=:u l=:H:"a:. : v: ini ã :iH : esse período. ãll H:?ml gH ::l n=:;=.sd;âB$H' composição: ecutadas no programa, com a seguin
+**§ 5º** O recurso terá prazo de 40 (quarenta) dias para ser apresentado à Comissão Gestora a contar do recebimento da advertência por escrito e, caso o recurso seja recebido, conhecido e provido, ‹ efeito do descumprimento será anulado e o beneficiário poderá receber o beneficio financeiro referente esse período.
 
-l Representantesda sociedade civil
+**Art. 9°** Para gerenciar o Programa Renda Cidadã de Roraima, será instituída un Comissão Gestora, de formação paritária, entre o Poder Público e a sociedade civil, com a finalidade ( propor, acompanhar, aprovar, avaliar e fiscalizar as ações executadas no programa, com a seguin composição:
 
-a) um do Conselho Estadual de Assistência Social
+I - Representantes da sociedade civil:
 
-b) um do Conselho Estadual dos Direitos da Criança e do Adolescentes
+a) um do Conselho Estadual de Assistência Social;
 
-it.. E .H,.a] ,]nç 'Direitos da Pessoa Portadora de DeÊlciêncial
+b) um do Conselho Estadual dos Direitos da Criança e do Adolescente;
 
-23/04/2020 SEI/GRR - 0129307 - Loi Ordinária
+-a1ha Eetadnal dos Direitos da Pessoa Portadora de Deficiência;
 
-d) um do Conselho Estadual dos Direitos do Idoso; c
+d) um do Conselho Estadual dos Direitos do Idoso; e
 
-e) um do Conselho Estadual de Segurança Alimentar
+e) um do Conselho Estadual de Segurança Alimentar.
 
-11- Representantes dos Poderes Executivo e Legislativo Estadua: S
+II - Representantes dos Poderes Executivo e Legislativo Estaduais:
 
-a) um da Secretariade Estado do Trabalho e Bem-Estar Social;
+a) um da Secretaria de Estado do Trabalho e Bem-Estar Social;
 
 b) um da Secretaria de Estado da Educação e Desportos;
 
-c) um da Secretmiade Estado da Saúdes
+c) um da Secretaria de Estado da Saúde;
 
 d) um da Secretaria de Estado do Planejamento e Desenvolvimento; e
 
-e) um do Poder Legislativo Estadual
+e) um do Poder Legislativo Estadual.
 
-entantesdo e » I' Os membros da Comissão Gestora repres ntantes Poder ir) Público i serão indicados IC] pela s secretarias ou órgãos a que estalam vinculados de oficio
+**§ 1°** Os membros da Comissão Gestora representantes do Poder Público serão indicados de ofício pelas secretarias ou órgãos a que estejam vinculados.
 
-a W 2' Os membros da Comissão Gestora repr esentantes nTânte da oc] sociedade civil deverão ser indicados de oficio pelos respectivos cansehos
+**§ 2º** Os membros da Comissão Gestora representantes da sociedade civil deverão ser indicados de ofício pelos respectivos conselhos.
 
-Art. lO. Os procedimentos operaci anais omissa na] da Comissão s[01 do programa serão Gestora instituídos por meio de portaria da SETRABES
+**Art. 10.** Os procedimentos operacionais da Comissão Gestora do programa serie instituídos por meio de portaria da SETRABES.
 
-Art. ll. Os casos omissos desta Lei serão supridos pela SETRABES
+**Art. 11.** Os casos omissos desta Lei serão supridos pela SETRABES.
 
-**Art. 12.** As despesas do programa ocorrerão por conta das dotações orçamentárias rias do Estado, podendo ser complementadas. próprias
+**Art. 12.** As despesas do programa ocorrerão por conta das dotações orçamentárias próprias do Estado, podendo ser complementadas.
 
-vogando-se as disposições n
-
-**Art. 13.** Esta Lei entra em vigor na data de sua publicação, re em contrário.
+**Art. 13.** Esta Lei entra em vigor na data de sua publicação, revogando-se as disposições em contrário.
 
 Palácio Senador Hélio Campos/RR, 23 de abril de 2020.
 
-ANTONIO DENARIUM Governador do Estado de Roraima
+ANTONIO DENARIUM
 
-Governador do Estado de Roraima, n''lU?E'Hi::l'L q:''::i:=:'i T'if:T='?.P'::H=li:to N' 27.971-E/2019
+Governador do Estado de Roraima
 
-23/04/2020 SEI/GRR - 0129307 - Lei Ordinária
+Sei A Documento assinado eletronicamente por Antonio Denarium, Governador de Estado de Roraima,
 
-aferida no endereçohUrzg;#$sj:ugexlzdu e o código CRC F011937E.
+MInAis da 10.1 conforma Art ço XII "" do Decreto N° 27.971-E/2019.
 
-13101.002055/2020. 10 0129307vl
+A autenticidade do documento pode ser conferida no endereço https://sei.r.gov.br/autenticar informando o código verificador 0129307 e o código CRC F011937E.
+
+13101.002055/2020.10 0129307v11

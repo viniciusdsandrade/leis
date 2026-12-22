@@ -13,82 +13,88 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.001, de 02 de julho de 2024
 
-02/07/2024.23:09 SEI/GRR - 13496857 - Lei Ordinária
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Estado de Roraima 'Amazânia: património dos brasileiros"
+Estado de Roraima
 
-LEIN'2.001,DE2DEJULHODE2024
+"Amazônia: patrimônio dos brasileiros"
 
-Dispõe sobre direüizespara ações de Incentivo à InclusãoDigital e Tecnológicaem Áreas Rurais, visando promover a erradicaçãodo analfabetismodigital, no âmbito do estadode Roi:alma.
+LEI N° 2.001, DE 2 DE JULHO DE 2024.
 
-O GOVEjINADOR DO ESTADO DE ROliAIMA Faço saber que a Assembleia Legislativa aprovou e eu sanciono a seguinte Lei
+Dispõe sobre diretrizes para ações de Incentivo à Inclusão Digital e Tecnológica em Áreas Rurais, visando promover a erradicação do analfabetismo digital, no âmbito do estado de Roraima
 
-Art. I' Ficam instituídas as diretrizes para açõesde Incentivo à Inclusão Digital e Tecnológica em Áreas Rurais, visando promover a erradicaçãodo analfabetismodi.gital, no âmbito do estado de Roraima.
+O GOVERNADOR DO ESTADO DE RORAIMA:
 
-$ 1' As ações de que trata esta Lei se destinam a cidadãos que moram em áreas rurais do estado de Roraima.
+Faço saber que a Assembleia Legislativa aprovou e eu sanciono a seguinte Lei:
 
-g 2' Para efeito dessaLei, entende-sepor analfabetismo tecnológico a incapacidade em entender o mundo digital e usufruir da tecnologia modema, principalmente com relação ao domínio dos conteúdos da infomlática como planilhas, intemet, editor de texto, desenho de páginas na web.
+**Art. 1º** Ficam instituídas as diretrizes para ações de Incentivo à Inclusão Digital e Tecnológica em Áreas Rurais, visando promover a erradicação do analfabetismo digital, no âmbito do estado de Roraima.
 
-Art. 2' Serão diretrizes para as ações de que trata esta Lei
+**§ 1°** As ações de que trata esta Lei se destinam a cidadãos que moram em áreas rurais do estado de Roraima.
+
+**§ 2º** Para efeito dessa Lei, entende-se por analfabetismo tecnológico a incapacidade em entender o mundo digital e usufruir da tecnologia moderna, principalmente com relação ao domínio dos conteúdos da informática como planilhas, internet, editor de texto, desenho de páginas na web.
+
+**Art. 2°** Serão diretrizes para as ações de que trata esta Lei:
 
 1 - promover o acesso gratuito, a capacitação, a formação profissional e o aperfeiçoamento para o uso da tecnologia da informação;
 
-11 fomentar ações de fabricação digital e o engajamento do cidadão em tomo da inovação;
+II - fomentar ações de fabricação digital e o engajamento do cidadão em torno da inovação;
 
-111- permitir o acesso à informação através da tecnologia, essencial para o pleno desenvolvimento da cidadania;
+III - permitir o acesso à informação através da tecnologia, essencial para o pleno desenvolvimento da cidadania;
 
-IV - promover ações de inclusão social e digital àqueles que se encontram à margem da inovação tecnológica e em áreascom o maior índice de vulnerabilidade social;
+IV - promover ações de inclusão social e digital àqueles que se encontram à margem da inovação tecnológica e em áreas com o maior índice de vulnerabilidade social;
 
-V - integrar o meio rural aosrecursosda infomxática,de modo a ter acessoà tecnologia do mundo digital, incluindo conhecimentossobre rede social, uso de conteúdosde internet, edição de textos e demais recursos digitais aülns;
+V - integrar o meio rural aos recursos da informática, de modo a ter acesso à tecnologia do mundo digital, incluindo conhecimentos sobre rede social, uso de conteúdos de internet, edição de textos e demais recursos digitais afins;
 
-VI promover o aprendizadosobre desenvolvimento de aplicativos;
+VI - promover o aprendizado sobre desenvolvimento de aplicativos;
 
-https://sei.rr.gov.br/sei/controlador.php?acao=documento.imp rimir.web&acao.origem=arvore.visualizar&iddocumento=1 4875127&infrasistem 1/3
+https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=14875127&infra\_sistem... 1/3
 
-r/zvzq,zo.u= SEI/GRR 3 5 13496857 Lei Ordinária n
+VII - priorizar o uso consciente da tecnologia para o desenvolvimento pessoal e profissional;
 
-con sciente da tecnologia para o des proütssional;
+VIII - promover o acesso a programas com foco no mercado de trabalho, na educação, na economia, na produção, na saúde, na cultura, no esporte e no lazer;
 
-Vlll 0 promover 0 ess a r o acesso programas 0 com foco C trabalho) naeducação,na no mercado de a economia, na produção, na saúde,na cultura, no exportee no lazer;
+IX - ensejar o uso da tecnologia digital com segurança para fins benéficos;
 
-IX - ensejar o uso da tecnologia digital com segurança para fins benéõcos;
+X - incentivar a construção e manutenção de uma sociedade ativa, culta e empreendedora.
 
-X - incentivara construção e manutenção de uma sociedade atiça,cultae ree e empreendedora
+**Art. 3º** São ações para efetivar o Incentivo à Inclusão Digital e Tecnológica em Áreas Rurais:
 
-Art. 3' São açõespara efetivar o Incentivo à Inclusão Digital
+I - disponibilizar cursos de capacitação em tecnologias digitais;
 
-1 - disponibilizar cursos de capacitação em tecnologias digitais;
+II - disponibilizar atendimento por meio eletrônico, integrando as informações dos diversos programas estaduais de fomento à Inclusão Digital e Tecnológica.
 
-11 - disponibilizar atendimento por meio eletrõnico, integrando as infomiações dos diversos programas estaduais de fomento à Inclusão Digital e Tecnológica.
+**Art. 4°** São objetivos das ações a que se refere esta Lei:
 
-Art. 4' São objetivos das ações a que se refere esta Lei:
+I - reduzir a desigualdade digital;
 
-1- reduzir a desigualdadedigital;
+II - combater o analfabetismo tecnológico;
 
-11- combater o analfabetismo tecnológico;
+III - beneficiar a propriedade rural com informações que agreguem conhecimento em tecnologias modernas com vistas a alcançar eficiência;
 
-111- beneficiar a propriedaderural com infomiações que agreguemconhecimento em tecnologias modemas com vistas a alcançar eficiência;
+IV - promover mudanças de hábito a fim de mudar o comportamento na área rural;
 
-IV - promover mudanças de hábito a Êlmde mudar o comportamento na árearural;
-
-V - criar oportunidades para a população que reside na área rural, cora vistas a ter acesso a novastecnologias;
+V - criar oportunidades para a população que reside na área rural, com vistas a ter acesso a novas tecnologias;
 
 VI - aumentar a empregabilidade do cidadão de áreas rurais.
 
-Art. 5' Esta Lei entra em vigor na data de sua publicação
+**Art. 5º** Esta Lei entra em vigor na data de sua publicação.
 
-Palácio Senador Hélio Campos/RR, 2 de julho de 2024
+Palácio Senador Hélio Campos/RR, 2 de julho de 2024.
 
-(msinaturaetetrânica) ANTONIO DENARIUM Governadordo Estadode Roraima
+(assinatura eletrônica) ANTONIO DENARIUM
 
-Documento assinado eletronicamente por Antonio Denarium, Governadlor do Estado de Roraima, em 02/07/2024, às 22:08, conforme Art. 5', Xlll, "b", do Decreto N' 27.971- E/2019
+Governador do Estado de Roraima
 
-2/3 https://sei.rr.gov.br/sei/controlador.php?acao=documento.imprimir:.web&acao.origem=arvore.visualizar&iddocumento=1 +875127&infrasistem
+sei Documento assinado eletronicamente por Antonio Denarium, Governador do Estado de
 
-02/07/2024,23:09 SEI/GRR - 13496857 - Lei Ordinária
+5/2019:a, em 02/07/2024, às 22:08, conforme Ar. 5°, XIII, "b", do Decreto N° 27.971- letrônic
 
-A autenticidade do documento pode ser conferida no endereço !!!!n$;#sÊ!:z:geX:blZal31en!!Êainformando o código veriõicador 13453322 e o código CRCCA9E389C.
+https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=11875127&infra\_sistem... 2/3 02107/2024, 23:09 SEI/GRR - 13496857 - Lei Ordinária
+
+A autenticidade do documento pode ser conferida no endereço https://sei.rr.gov.br/autenticar informando o código verificador 13453322 e o código CRC CA9E389C.
 
 13101.0001490/2024.04 13496857v2
 
-3/3 https://sei.rr.gov. br/sei/controlador.php?acao:documento.imprimir.web&acao.origem=a rvo re.visualizar&iddocumento=1 48751 27&infrasistem .
+3/3
+
+https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=14875127&infra\_sistem...

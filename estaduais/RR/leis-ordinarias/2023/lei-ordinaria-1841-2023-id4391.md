@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 1.841, de 11 de julho de 2023
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 @gã$! ASSEMBLEIA LEGISLATIVA no ESTADO DE RORAIMA ÍI'''iit !=!i:ulrna
 
 LEIN'1.841,Della)EJULHO DE2023

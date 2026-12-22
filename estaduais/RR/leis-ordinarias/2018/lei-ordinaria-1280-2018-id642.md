@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 1.280, de 07 de agosto de 2018
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 ASSEMBLEIA LEGISLATIVA DO \_ESTADO DE RORAIMA ".-kniazõnia: Património dos Brasileiros- fr)
 
 LEI N° 1.280 DE 7 DE AGOSTO DE 2018.

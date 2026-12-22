@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 195, de 22 de março de 2012
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 -\—^>~2L\*..
 
 "Amazônia: Patrimônio dos Brasileiros"

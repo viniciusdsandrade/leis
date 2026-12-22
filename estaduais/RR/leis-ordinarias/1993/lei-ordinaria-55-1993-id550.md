@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 55, de 09 de dezembro de 1993
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 C L: A h /i ". '
 
 ESTADO DF RORA^/IA
@@ -25,9 +27,9 @@ CONSTITUO,- C^N^eÍho) ESTA^âL DE CULTURA DE RORAIMA E DÁ |OUTRAS PROVIDENCIAS
 
 O GOVERNADOR DO ESTADO DE RORAIMA, faço saber que a Assemblé ia Legislativa aprovou e eu sanciono a seguinte LEI: j
 
-**Art. 12** - O Conselho Estadual de Cultura (CEÇ), criado pela Constituição do Estado de Roraima no seu art. 161, é um órgão colegiado de deliberação coletiva vinculado a Secretaria Estadual da Educação, Cultura e Desporto, sendo órgão superior de assessoramento à mesma, de âmbito CONSULTIVO, NORMATIVO, FISCALIZÁDOR e DELIBE RATIVO na orientação das atividades culturais do Estado.
+**Art. 1º** - O Conselho Estadual de Cultura (CEÇ), criado pela Constituição do Estado de Roraima no seu art. 161, é um órgão colegiado de deliberação coletiva vinculado a Secretaria Estadual da Educação, Cultura e Desporto, sendo órgão superior de assessoramento à mesma, de âmbito CONSULTIVO, NORMATIVO, FISCALIZÁDOR e DELIBE RATIVO na orientação das atividades culturais do Estado.
 
-**Art. 22** - Ao Conselho Estadual de Cultura de Roraima |básica mente compete, na observância do que dispõe os artigos 157 ei 158 da Constituição Estadual de Roraima:
+**Art. 2º** - Ao Conselho Estadual de Cultura de Roraima |básica mente compete, na observância do que dispõe os artigos 157 ei 158 da Constituição Estadual de Roraima:
 
 I - aprovar o Plano Estadual de Cultura e o Calendário Cultural;
 
@@ -63,7 +65,7 @@ XVIII - enviar para homologação do Secretário Estadual da Educação, Cultura
 
 XIX - exercer outras atividades correlatas.
 
-**Art. 32** - O Conselho Estadual de Cultura (CEC) de Roraima com põe-se de onze (11) membros, sendo nove (09) efetivos e dois (02) suplentes, nomeados pelo Governador do Estado para um mandato de dois (02) anos, com a participação do Poder Público, e, majoritária mente, por representantes, da sociedade civil cultural, devendo no Conselho ficar devidamente representadas as ARTES, LETRAS e CIÊN CIAS, por pessoas residentes no Estado há mais de cinco (05) anos,
+**Art. 3º** - O Conselho Estadual de Cultura (CEC) de Roraima com põe-se de onze (11) membros, sendo nove (09) efetivos e dois (02) suplentes, nomeados pelo Governador do Estado para um mandato de dois (02) anos, com a participação do Poder Público, e, majoritária mente, por representantes, da sociedade civil cultural, devendo no Conselho ficar devidamente representadas as ARTES, LETRAS e CIÊN CIAS, por pessoas residentes no Estado há mais de cinco (05) anos,
 
 **§ 12** - Os membros do CEC serão representantes das seguin tes áreas:
 

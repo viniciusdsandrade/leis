@@ -13,24 +13,32 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.395, de 01 de julho de 2026
 
-Estado de Roraima .Atllazõllia: patriinânio dos brasil,oiros LEIN'2.395,DEI'DEJULHO DE2026
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
+
+LEI N° 2.395, DE 1° DE JULHO DE 2026.
 
 Dispõe sobre a notificação compulsória de casos de insegurança alimentar grave.
 
-O GOVERNADOR DO ESTADO DE RORAIMA Faço saber que a Assembleia Legislativa aprovou e eu sanciono a seguinte Lei
+O GOVERNADOR DO ESTADO DE RORAIMA:
 
-4.rt. I' Fica estabelecidaa obrigatoriedade dos estabelecimentospúblicos de saúde do estado de Roraima de notiÊlcarem à Secretaria de Estado da Justiça e da Cidadania - Sduc, sobre os casos de indivíduos atendidos ein deconência de insegurançaalimentar grave
+Faço saber que a Assembleia Legislativa aprovou e eu sanciono a seguinte Lei:
 
-Art 2' As notificações integrarão um banco de dados mantido pela Sejuc, para o mapeamento e ídentiHicação de áreas e populações em situação de vulnerabilidade alimentar no estado fortalecendo as ações, estratégias e programas, otimízando a assistência a essesindivíduos
+**Art. 1º** Fica estabelecida a obrigatoriedade dos estabelecimentos públicos de saúde do estado de Roraima de notificarem à Secretaria de Estado da Justiça e da Cidadania - Sejuc, sobre os casos de indivíduos atendidos em decorrência de insegurança alimentar grave.
 
-Art. 3' Esta lei entra em vigor na data de sua publicação
+**Art. 2º** As notificações integrarão um banco de dados mantido pela Sejuc, para o mapeamento e identificação de áreas e populações em situação de vulnerabilidade alimentar no estado, fortalecendo as ações, estratégias e programas, otimizando a assistência a esses indivíduos.
 
-Palácio SenadorHélio Campos/RR, I' dejulho de 2026
+**Art. 3º** Esta lei entra em vigor na data de sua publicação.
 
-(assinattt,a eletrõ«ica) FRANCISCODOSSANTOSSAN'lpAIO Govemador do Estado de Roraima - Interino
+Palácio Senador Hélio Campos/RR, 1° de julho de 2026.
 
-Documento assinadoeletronicamente por Francisco dos Santos Sampaio, (liovernador do Estado de Roraima, em 01/07/2026, às 17:54, conforme Art. 5'. IXIII. ''b". do Decreto N' 27.971-E/2019
+(assinatura eletrônica)
 
-A autenticidade do documento pode ser conferida no endereço !!Ut29;ZZ$g!:u:ga)í:l2rZal1liç!!!!çar informando o código verificador 23093917 e o código CRCA057C94C
+FRANCISCO DOS SANTOS SAMPAIO Governador do Estado de Roraima - Interino
+
+Documento assinado eletronicamente por Francisco dos Santos Sampaio, Governador do sei!
+
+Estado de Roraima, em 01/07/2026, às 17:54, conforme Art. 5°, XIII, "b", do Decreto N° assinatura eletrónica 27.971-E/2019.
+
+A autenticidade do documento pode ser conferida no endereço https://sei.r.gov.br/autenticar informando o código verificador 23093917 e o código CRC A057C94C.
 
 13101.0001766/2026.16 23127072v2

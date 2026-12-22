@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 1.379, de 04 de fevereiro de 2020
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 ASSEMBI,ETA LE(:tTSLATTVA r)o ESTAI)O DE R(')RATMA - ttiizõnia : Piltrinlõnio dos Bntsileil'os' ,ASSEMBLEIA LEGtSLATl\pA DE ROGAI MA
 
 LEI N' 1.379, DE 4 DE FEVEREIRO DE 2020

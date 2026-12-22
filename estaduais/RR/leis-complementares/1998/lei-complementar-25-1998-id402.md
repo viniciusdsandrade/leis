@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 25, de 21 de maio de 1998
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 LEI COMPLEMENTAR N° 025 DE 21 DE MAIO DE 1998
 
 "Disciplina a decretação de Estado de Calamidade Pública e dá outras providências."

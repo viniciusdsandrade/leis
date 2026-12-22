@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 10, de 11 de setembro de 1991
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 GOVERNO DO ESTADO DE RORAIMA
 
 LEI N2 10 DE 11 DE SETEMBRO DE 1991
@@ -23,7 +25,7 @@ Dispõe sobre critérios de distribuição <.'.!'. do produto da arrecadação d
 
 Assembléia Legislativa do Estado aprovou, e eu sanciono a seguinte LEI,
 
-**Art. 12** - As parcelas de receita pertencentes aos
+**Art. 1º** - As parcelas de receita pertencentes aos
 
 Municípios, relativo a circulação de mercadorias e sobre presjtação de serviços de transporte interestadual e intermunicipal e de comunica ção, serão creditados, conforme os seguintes critérios:
 
@@ -31,14 +33,14 @@ Municípios, relativo a circulação de mercadorias e sobre presjtação de serv
 
 II - Um quarto será creditado equitativamente aos Muni cipios.
 
-**Art. 22** - Os coeficientes de credito do ICMS aos
+**Art. 2º** - Os coeficientes de credito do ICMS aos
 
 Municípios serão calculados pela Secretaria de Estado da Fazenda nas formas da Lei Complementar n2 63, de 11 de janeiro de 1990 e das dis posições desta lei.
 
-**Art. 32** - Esta Lei entrará em vigor na data de sua
+**Art. 3º** - Esta Lei entrará em vigor na data de sua
 
 publicação.
 
-**Art. 42** - Revogarfi-se as disposições em contrário. Boa Vista-RR, 11 de setembro de 199/1, J1022 Ano da Repúbjj^ea e—J^5 Ano da Instalação do Estado.
+**Art. 4º** - Revogarfi-se as disposições em contrário. Boa Vista-RR, 11 de setembro de 199/1, J1022 Ano da Repúbjj^ea e—J^5 Ano da Instalação do Estado.
 
 OTTOMAR DE SOUSA/PINTO Governador do Estado

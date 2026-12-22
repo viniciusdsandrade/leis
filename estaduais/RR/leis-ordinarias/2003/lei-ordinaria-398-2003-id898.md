@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 398, de 02 de outubro de 2003
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 GOVERNO DE RORAIMA fg "AMAZÔNIA: PATRIMÔNIO DOS BRASILEIROS" j|
 
 LEI N° 398 DE 02 DE OUTUBRO DE 2003. | at

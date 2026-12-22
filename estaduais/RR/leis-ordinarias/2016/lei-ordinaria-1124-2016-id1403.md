@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 1.124, de 17 de novembro de 2016
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 u1
 
 \*1
@@ -31,7 +33,7 @@ Parágrafo Ünico.O Decreto de Abertura de Crédito Suplementar de que o Art. 1�
 
 Art. 2°Os recursos necessários à execução do disposto no art. 1° decorrerão de recursos provenientes de Superávit Financeiro apurado no Balanço Patrimonial do Exercício de 2015 valor de R$ 4.000.000,00 (quatro milhões de reais), , no nos termos do inciso 1, Art. 43 da Lei 4.320/64.
 
-**Art. 30** Esta Lei entra em vigor na data de sua Publ icação.
+**Art. 3º** Esta Lei entra em vigor na data de sua Publ icação.
 
 Palácio Senador Hélio Campos, 17 de de 2016.
 

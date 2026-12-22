@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 552, de 30 de junho de 2006
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 sl"C\rv0\_ 3 61 -oo. oç. 0<c
 
 GOVERNO DE RORAIMA "Amazônia: Patrimônio dos Brasileiros"

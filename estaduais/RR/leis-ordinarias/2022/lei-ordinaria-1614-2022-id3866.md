@@ -13,26 +13,24 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 1.614, de 12 de janeiro de 2022
 
-Estado de Roraima 'Amazânia: património dos brasileiros"
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI N'f . c/Í, DE /-8 DE JANEIRO DE 2022
+LEI N°/. 614, DE /2 DE JANEIRO DE 2022.
 
-Declara o Festejo do Quarto de Bode, do Município de Amajari, como pahmõnio culmra{ imaterial do Estado de Roraíma.
+Declara o Festejo do Quarto de Bode, do Município de Amajari, como patrimônio cultural imaterial do Estado de Roraima.
 
-O GÜVGliN.#\üOR DO ESTADO DE RORAIMA, Faço saber que a Assembleia Legislativa aprovou e eu sanciona a seguinte Lei:
+O GOVERNADOR DO ESTADO DE RORAIMA,
 
-patrimónioculhr''\rt le.Fi doEstadodeRoraüna.o de Bode, do Município de Amajari, declaradocomo
+Faço saber que a Assembleia Legislativa aprovou e eu sanciono a seguinte Lei:
 
-Aít. 2' Esta Lei entra em vigor na data de sua publicação.
+**Art. 1º** Fica o Festejo do Quarto de Bode, do Município de Amajari, declarado como patrimônio cultural imaterial do Estado de Roraima.
 
-t-Q Palácio SenadorHélio Campos/RR,/ -e......4q.iêgglD..de 2022.
+**Art. 2º** Esta Lei entra em vigor na data de sua publicação.
 
-L '-J.
+Palácio Senador Hélio Campos/RR, 12 de janeiro de 2022.
 
-l
+(assinatura eletrônica)" ANTONIO DENARTUM /
 
-/ rxAlx \.rl IXt/ J/AL]] .fX]\.] i.J]Y] Governador do Estado de Rorai ma
+Governador do Estado de Roraima
 
-H !3101.0004981/2021.56 38qB440v3 il$ n
-
-g
+13101.0004981/2021.56 580614003

@@ -13,20 +13,32 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 1.835, de 07 de junho de 2023
 
-ASSEMni.EIA LEGiSLATivA DOESTADO DERORAiMAlã.lllil !::=e= Ilha
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEIN'1.835,DE07DEJUNHODE2023
+LEI N° 1.835, DE 07 DE JUNHO DE 2023
 
-Concede desconto de 10% (dez por cento) ao imposto sobre Propriedade de Veículos Automotores -- IPVA quando recolhido em cota única, acrescenta o $ 3o ao art. 103 da Lei n' 59, de 28 de dezembro 1993, que dispõe sobre o Sistema Tributário Estadual e dá outras providências.
+Concede desconto de 10% (dez por cento) ao imposto sobre Propriedade de Veículos Automotores - IPVA quando recolhido em cota única, acrescenta o § 3º ao art. 103 da Lei n° 59, de 28 de dezembro 1993, que dispõe sobre o Sistema Tributário Estadual e dá outras providências.
 
-Façosaberque a ASSEMIBLEIA LEGISLATIVA DO ESTADO DE RORAIM.A aprovou, o Governador do Estado de Roraima, nos ternos do $ 4' do art. 43 da Constituição Estadual sancionou, e eu, Soldado Sampaio, Presidente da Assembleia Legislativa, promulgo a seguinte lei:
+Faço saber que a ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA aprovou, o Governador do Estado de Roraima, nos termos do § 4º do art. 43 da Constituição Estadual sancionou, e eu, Soldado Sampaio, Presidente da Assembleia Legislativa, promulgo a seguinte lei:
 
-Art. I' O art. 103 da Lei n' 59, de 28 de dezembrode 1993,passaa viger acrescido do seguinte $ 3':
+**Art. 1º** O art. 103 da Lei n° 59, de 28 de dezembro de 1993, passa a viger
 
-An. 103.[...] [. $ 3' Quando recolhido em cota única, o valor do imposto será reduzido em até 10% (dez por cento), conforme definido eln regulamento. (AC)
+acrescido do seguinte § 3°:
 
-Art. 2' Esta Lei entra em vigor na data de sua publicação, produzindo efeitos a partirde I'dejaneiro de 2024
+**Art. 103.** L...]
 
-Palácio Antânio Augusto Martins, 07 de junho de 2023
+**§ 3°** Quando recolhido em cota única, o valor do imposto será reduzido em até 10% (dez por cento), conforme definido em regulamento. (AC)
 
-Praça do Centro Cívico, 202 -- Centro Fone (95) 3623- 1395 -- Telefax (95) 3224-7777 -- CEP 69309-380 Boa Vista Roraima Brasíl -- ALE na Internet: wlyw:a!:r!.Jsg:br
+**Art. 2°** Esta Lei entra em vigor na data de sua publicação, produzindo efeitos a
+
+partir de 1° de janeiro de 2024.
+
+Palácio Antônio Augusto Martins, 07 de junho de 2023.
+
+Deputado Estadual ST DADO SAMPAIO
+
+Presidente da Assembleia y zislativa do Estado de Roraima /
+
+Praça do Centro Cívico, 202 - Centro - Fone (95) 3623-1395 - Telefax (95) 3224-7777 - CEP 69309-380
+
+Boa Vista - Roraima - Brasil - ALE na Internet: www.al.rr.leg.br

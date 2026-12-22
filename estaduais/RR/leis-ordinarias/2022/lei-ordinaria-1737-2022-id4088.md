@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 1.737, de 24 de novembro de 2022
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 Estado de Roraima Amazõnia: património dos brasileiros
 
 LEI Ng 1.737, DE 24 DE NOVEMBRODE 2022

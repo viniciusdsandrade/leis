@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 1.133, de 06 de dezembro de 2016
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 Amazônia: Património dos Brasileiros”
 
 LEI N° 1133 DE 6 DE DEZEMBRO DE 2016
@@ -31,7 +33,7 @@ Lei e na legislação vigente.
 
 **Art. 2°** Os recursos necessários à execução do disposto no Art. 1° decorrerão de recursos provenientes de Superávit Financeiro apurado no Balanço Patrimonial do Exercício de 2015, no valor de R$ 141.339,08 (cento e quarenta e um mil, trezentos e trinta e nove reais e oito centavos), nos termos do inciso 1, Art. 43 da Lei 4.320/64.
 
-**Art. 30** Esta Lei entra em vigor na data de sua Publicação.
+**Art. 3º** Esta Lei entra em vigor na data de sua Publicação.
 
 Palácio Senador Hélio
 

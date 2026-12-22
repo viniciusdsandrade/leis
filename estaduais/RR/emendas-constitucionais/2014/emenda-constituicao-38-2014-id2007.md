@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Emenda à Constituição nº 38, de 25 de novembro de 2014
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA "Amazônia: Património dos Brasileiro, ♦SEEMBLEIA LEGISLATIVA A forçado P;vo
 
 EMENDA CONSTITUCIONAL N° 038, DE 25 DE NOVEMBRO DE 2014.

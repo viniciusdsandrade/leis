@@ -13,28 +13,30 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 1.335, de 13 de setembro de 2019
 
-ASSEM]3LEIA LE(}lSLATIVA 1)(:) ESTÁ\l)(:) 1)E RoRJ\IMA :Luiizõnia : F'iitiim6nio dos Bi:tsileiros'
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI N' 1.335, DE 13 DE SETEMBRO DE 2019
+LEI N° 1.335, DE 13 DE SETEMBRO DE 2019
 
-Dispõe sobre a prioridade no atendimento a crianças e adolescentesvítimas de abusosfísicos. bem como a conselheiros tutelares e comissários das varas da infância e juventude, em todas as unidades da Polícia Civil do Estado de Roraima e dá outras providências.
+Dispõe sobre a prioridade no atendimento a crianças e adolescentes vítimas de abusos físicos, bem como a conselheiros tutelares e comissários das varas da infância e juventude, em todas as unidades da Polícia Civil do Estado de Roraima e dá outras providências.
 
-O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA promulga
+O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA promulga:
 
-Art. I' Por meio desta lei, âca assegurado,em todas as unidadesintegrantesda Polícia Civil do Estado de Roraima, atendimento prioritário a crianças e adolescentesvítimas de abuso físico e a conselheiros tutelares e comissários de proteção da Vara da Infância e da Juventude no exercício de suas funções.
+**Art. 1°** Por meio desta lei, fica assegurado, em todas as unidades integrantes da Polícia Civil do Estado de Roraima, atendimento prioritário a crianças e adolescentes vítimas de abuso físico e a conselheiros tutelares e comissários de proteção da Vara da Infância e da Juventude no exercício de suas funções.
 
-Art. 2' Sempre que possível, crianças e adolescentesvítimas de violência devem aguardar o atendimento em local reservado nas unidades integrantes da Polícia Civil
+**Art. 2°** Sempre que possível, crianças e adolescentes vítimas de violência devem aguardar o atendimento em local reservado nas unidades integrantes da Polícia Civil.
 
-ParógraÁo único. A autoridadepolicial responsáveldeve tomar as medidas apropriadaspara evitar qualquer tipo de atentadoà dignidade, à imagem ou à identidade de criança ou adolescente em situação de vulnerabilidade
+**Parágrafo único.** A autoridade policial responsável deve tomar as medidas apropriadas para evitar qualquer tipo de atentado à dignidade, à imagem ou à identidade de criança ou adolescente em situação de vulnerabilidade.
 
-Art. 3' As unidades integrantesda Polícia Civil do Estado de Roraima devem afixar. em local visível ao público, o inteiro teor desta Lei juntamente com o telefone da Ouvidoria da Polícia Civil
+**Art. 3°** As unidades integrantes da Polícia Civil do Estado de Roraima devem afixar, em local visível ao público, o inteiro teor desta Lei juntamente com o telefone da Ouvidoria da Polícia Civil.
 
-Art. 4' As despesas decorrentes da execução desta Lei correrão por conta do poder Executivo.
+**Art. 4°** As despesas decorrentes da execução desta Lei correrão por conta do poder Executivo.
 
-Art. 5' Esta Lei entra em vigor na data de sua publicação.
+**Art. 5°** Esta Lei entra em vigor na data de sua publicação.
 
-Palácio Antânio setembro de 2019
+Palácio Antônio Augusto Martins, 13 de setembro de 2019.
 
-Presidente
+Deputado Estadual JALSER RENIER
 
-Praçado Centro Cívico. 202 Centro--cone (95) 3623-1395 Telefax:(95) 3623-3623 CEP: 69.301-380 - Boa Vista Roraima -- Brasil -- ALE-RR n. intemet: )Õ!\ZS!:a!,!i!::Zey:b.
+presidente da Assembleia legislativa o Eirado de Roraima
+
+Praça do Centro Cívico, 202 - Centro - Fone (95) 3623-1395 - Telefax: (95) 3623-3623 CEP: 69.301-380 - Boa Vista - Roraima - Brasil - ALE-RR na internet: www.al.rr.gov.br

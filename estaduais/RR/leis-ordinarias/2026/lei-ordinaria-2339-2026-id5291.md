@@ -13,52 +13,70 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.339, de 04 de março de 2026
 
-Estado de Roraima 'Ántazõnia: património dos brasileiros''
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI N' 2.339,DE 4 DE MARÇO DE 2026
+LEI N° 2.339, DE 4 DE MARÇO DE 2026.
 
-Dispõe sobre o controle populacional e o manejo sustentáveldo &qvali europeu (Sus scrofa) e seus híbridos, no estado de R.oraima. 2
+Dispõe sobre o controle populacional e o manejo sustentável do favalieuropeu (Sus scrofa) e seus híbridos, no estado de Roraima.
 
-g
+O GOVERNADOR DO ESTADO DE RORAIMA:
 
-O GOVERNADOR DO ESTADO DE RORAIMA: h Faço saber que a Assembleia Legislativa aprovou e eu sanciono a seguinte Lei: i'{ $
+Faço saber que a Assembleia Legislativa aprovou e eu sanciono a seguinte Lei:
 
-Art. I' Fica instituído, no estadode Roraima,o programade controllepopulacional'ê de .anexosustentáveldo javali-europeu (Sus scrofa) e seushíbridos, com o objetivo de prevenir impactos ambientais, sociais, económicos e sanitários deconentes da proliferação dessa espécie invasora.
+**Art. 1°** Fica instituído, no estado de Roraima, o programa de controle populacional e de - manejo sustentável do javali-europeu (Sus scrofa) e seus híbridos, com o objetivo de prevenir impactos ambientais, sociais, econômicos e sanitários decorrentes da proliferação dessa espécie invasora.
 
-à
+**Art. 2°** O programa terá como diretrizes:
 
-Art. 2' O programa terá como diretrizes: S 1..r}
+I - proteção da biodiversidade nativa e dos ecossistemas;
 
-1 - proteção da biodiversidade nativa e dos ecossistemas; @
+II - prevenção de danos à agricultura, pecuária e propriedades rurais;
 
-11- prevenção de danos à agricultura, pecuária e propriedades rurais; dJ
+III - mitigação de riscos à saúde pública e à segurança sanitária;
 
-111- mitigação de riscos à saúdepública e à segurançasanitária;
+IV - promoção de métodos de manejo compatíveis com a legislação ambiental vigente;
 
-IV - promoção de métodos de mando compatíveis com a legislação ambiental vigente;
+V - integração com políticas públicas de meio ambiente, agricultura, segurança pública e saúde.
 
-V - integração com políticas públicas de meio ambiente, agricultura, segurançapública e saúde
+**Art. 3°** Fica autorizado, no âmbito do estado de Roraima, o controle populacional e o manejo sustentável do javali-europeu (Sus scrofa) e de seus híbridos existentes em vida livre no meio tunbiente.
 
-Art. 3' Fica autorizado,no âmbito do estado de Roraima, o contrc-lepopulacional e o '"ando sustentável do javali-europeu (Sus scrofa) e de seus híbridos existentes em vida livre no meio .iD t)] elite .
+**§ 1º** Para os fins desta lei, entende-se por controle populacional e manejo sustentável a perseguição, o abate ou a captura seguida de eliminação desses animais, observadas as normas técnicas e ambientais aplicáveis.
 
-$ 1' Para os fins desta lei, entende-se por controle populacional e mando sustentável a perseguição, o abate ou a captura seguida de eliminação dessesanimais, observadas as normas técnicas e ambientais aplicáveis. g 2' O controle populacional e o mando sustentável somentepoderlío ser realizados em propriedades rurais ou áreasprivadas mediante autorização expressa do proprietário, arrÉlndatárioou legítimo possuidor do imóvel.
+**§ 2°** O controle populacional e o manejo sustentável somente poderão ser realizados em propriedades rurais ou áreas privadas mediante autorização expressa do proprietário, arrendatário ou legítimo possuidor do imóvel.
 
-Art. 4' O controle populacional do javali-europeu (Sus scrofa) e de seus híbridos poderá ser realizado por meio de: 1 - caça autorizada; 11- utilização de armadilhas adequadas; 111- outros métodos previamente aprovados pelo órgão competente. $ 1' O controle populacional e o manejo sustentável deverão ser executadosde forma a minimizar os impactos ambientais,resguardara fauna nativa, prevenir efeitos nocivos à saúdepública e mitigar prejuízos económicos decorrentes da presença e da proliferação do javali-europeu e de seus híbridos.
+**Art. 4º** O controle populacional do javali-europeu (Sus scrofa) e de seus híbridos poderá ser realizado por meio de:
 
-iH==1: =iT.HH::lBllE; ;llH $ :ail $ 1 H:H:U Uli $ 1' O decreto de que trata o caput disporá sobre as normas, c:ritérios sanitários e procedimentos aplicáveis ao abate e ao consumo da cama dos animais abrangidos por esta lei $ 2' O decreto referido no caput disciplinará o transporte dos animais abatidos, bem como o transporte de animais vivos, quando admitido exclusivamente para fins de pesquisa cientllâlca.
+1 - caça autorizada;
 
-$ 3' As matérias previstas nos $$ 1' e 2' deverão observar os princípios da nroterão ambiental, da saúde pública e do mando sustentável da espécie. ' ' '' '- '''''''"
+Il - utilização de armadilhas adequadas;
 
-Art. 6' As disposiçõesdesta lei não se aplicam nem incluem espéciessilvestres,cu'''"'l proteção e manejo permanecem regidos pela legislação ambiental vigente. ' ' ' '" '''
+III - outros métodos previamente aprovados pelo órgão competente.
 
-Art. 7' Esta lei entra em vigor na data de sua publicação
+**§ 1º** O controle populacional e o manejo sustentável deverão ser executados de forma a minimizar os impactos ambientais, resguardar a fauna nativa, prevenir efeitos nocivos à saúde pública e mitigar prejuízos econômicos decorrentes da presença e da proliferação do javali-europeu e de seus híbridos.
 
-Palácio Senador Hélio Campos/RR, 4 de março de 2026
+**§ 2º** É vedada a utilização de substâncias químicas, venenos, tóxicos ou quaisquer métodos de controle que possam afetar, direta ou indiretamente, a fauna silvestre, o meio ambiente ou a saúde humana, devendo as ações previstas nesta lei observar exclusivamente técnicas seletivas e autorizadas pelo órgão ambiental competente.
 
-(assinatura eletrõltica) ANTONIO DENA]UUM Governador do Estado de Roraima
+**Art. 5º** O plano estratégico para o controle populacional e o manejo sustentável do javalieuropeu (Sus scrofa) e de seus híbridos, abrangendo todas as suas variedades, graus de cruzamento e formas de manifestação fenotípica, será instituído por decreto do Poder Executivo, com vistas à padronização das ações de monitoramento, prevenção e mitigação de impactos.
 
-Documentoassinadoeletronicamentepor Antonio Denarium, Governador' do Estado de Roraima, em 04/03/2026, às 16:40, conforme Art. 5', Xlll, ''b'', do Decreto N' 27.971-E/2019
+**§ 1°** O decreto de que trata o caput disporá sobre as normas, critérios sanitários e procedimentos aplicáveis ao abate e ao consumo da carne dos animais abrangidos por esta lei.
 
-A autenticidade do documento pode ser conferida no endereço!!Ui)S:ZZSeLn:go)í:lbdalile111;!ca. informando o código vedHicador 21380277 e o código CRCA8A7309D.
+**§ 2º** O decreto referido no caput disciplinará o transporte dos animais abatidos, bem como o transporte de animais vivos, quando admitido exclusivamente para fins de pesquisa científica.
 
-13101.0000355/2026.03 21403321v3
+**§ 3º** As matérias previstas nos §§ 1° e 2º deverão observar os princípios da proteção ambiental, da saúde pública e do manejo sustentável da espécie.
+
+**Art. 6º** As disposições desta lei não se aplicam nem incluem espécies silvestres, cu7 proteção e manejo permanecem regidos pela legislação ambiental vigente.
+
+**Art. 7°** Esta lei entra em vigor na data de sua publicação.
+
+Palácio Senador Hélio Campos/RR, 4 de março de 2026.
+
+(assinatura eletrônica) ANTONIO DENARIUM
+
+Governador do Estado de Roraima
+
+sei! 8 Documento assinado eletronicamente por Antonio Denarium, Governador do Estado de assinatura Roraima, em 04/03/2026, às 16:40, conforme Art. 5°, XIII, "b", do Decreto N° 27.971-E/2019. eletrónica
+
+A autenticidade do documento pode ser conferida no endereço https://sei.rr.gov.br/autenticar informando o código verificador 21380277 e o código CRC A8A 7309D.
+
+21403321v3
+
+13101.0000355/2026.03

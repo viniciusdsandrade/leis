@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 1.314, de 05 de junho de 2019
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 GOVERNO DE RORAIMA Amazõnia: Património dos Brasileiros
 
 LEI N' 1.314DE 5 DE .JUNHO DE 2019

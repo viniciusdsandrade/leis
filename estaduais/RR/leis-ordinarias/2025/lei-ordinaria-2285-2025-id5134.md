@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.285, de 17 de novembro de 2025
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 @ gK ASSErvlnLEIA i.EGiSLATivA no ESTADO nE ROiuiMA ÍÍI.M. ::=i:Ee;ma
 
 LEI N' 2.285, DE 17 DE NOVEMBRO DE 2025

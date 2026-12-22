@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.267, de 22 de outubro de 2025
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 ® 't ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA Roraima Ass mbleíaLegislativa
 
 LEI N. 2.267, DE 22 DE OUTUBRO DE 2025

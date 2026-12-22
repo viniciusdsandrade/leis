@@ -13,42 +13,52 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.075, de 16 de dezembro de 2024
 
-16/12/24,19:09 SEI/GRR - 15654756 - Lei Ordinária
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Estado de Roraima 'Atnazânia: património dos brasileiros"
+SEI/GRR - 15654756 - Lei Ordinária
 
-LEI N' 2.075,1)E 16DE DEZEMBRO DE 2024
+,16/12124, 19:09
 
-Dispõe sobre afixação de cartazes en] cartórios. de Regístro de Imóveis iníbrmando sobre a gratuidade contida no ait. 290«A da Lei Federal n' 6.015. de 3 1 de dezembro de 1973.
+Estado de Roraima
 
-O GOVERNADOR DO ESTADO DE RORAIMA
+"Amazônia: patrimônio dos brasileiros"
 
-Faço saber que a Assembleia Legislativa aprovou e eu sanciono a sega:anteLei
+LEI N° 2.075, DE 16 DE DEZEMBRO DE 2024.
 
-Art. I' Ficam os cartórios de Registro de Imóveis do estadode Roraima obrigados a aãxar, em local de fácil visualização, cartazes informando aos usuários acercada isençãodo recolhimento de custas e de emolumentos contidos no art. 290-A da Lei Federal n' 6.015, de 3 1 de dezembro de 19i3.
+Dispõe sobre afixação de cartazes em cartórios de Registro de Imóveis informando sobre a gratuidade contida no art. 290.A da Lei Federal n° 6.015, de 31 de dezembro de 1973.
 
-Art. 2' Os cartazes deverão ser aHlxadoseln local de fácil visual.zação, medindo, no lnlnimo, 297x420mm (folha. A3): com.escrita legível, contendo a seguinte informação: "Verifique se seu imóvel enquadra-se como habitação de interesse social e/ou nos descontos previstos nos artigos 290 e 290.A da Lei Federal n' 6.015/73 (Lei de Registros Públicos), cujo anexo e tabela de custas e emolumentos encontram-se à disposição neste cartório"
+O GOVERNADOR DO ESTADO DE RORAIMA:
 
-Art. 3' O descumprimento desta Lei acarretará
+Faço saber que a Assembleia Legislativa aprovou e eu sanciono a seguinte Lei:
 
-impronogável de 30 (trinta) dias; om notificação dos responsáveispela regularização no prazo máximo e
+**Art. 1°** Ficam os cartórios de Registro de Imóveis do estado de Roraima obrigados a afixar, em local de fácil visualização, cartazes informando aos usuários acerca da isenção do recolhimento de custas e de emolumentos contidos no art. 290-A da Lei Federal n° 6.015, de 31 de dezembro de 1973.
 
-IB::suüE E 8$Hâ SÜ :un:8.== artigo. 111- en] caso de leincidência, pagamentoem dobro da multa prevista no inciso ll deste
+**Art. 2º** Os cartazes deverão ser afixados em local de fácil visualização, medindo, no mínimo, 297x420mm (folha A3), com escrita legível, contendo a seguinte informação: "Verifique se seu imóvel enquadra-se como habitação de interesse social e/ou nos descontos previstos nos artigos 290 € 290-A da Lei Federal n° 6.015/73 (Lei de Registros Públicos), cujo anexo e tabela de custas e emolumentos encontram-se à disposição neste cartório".
 
-Art. 4' Esta Lei entra em vigor 60 (sessenta) dia após a data de sua publilcação.
+**Art. 3°** O descumprimento desta Lei acarretará:
 
-Palácio Senador Hélio Campos/RR, 16 de dezembro de 2024
+1 - advertência com notificação dos responsáveis pela regularização no prazo máximo e improrrogável de 30 (trinta) dias;
 
-jcissirtattlra eletrónica) ANTONIO DENARIUM Governadordo Estadode Roraima
+II - em caso de descumprimento ou da não regularização dentro do prazo estipulado no inciso I deste artigo, multa no valor correspondente a R$ 7.500,00 (sete mil e quinhentos reais), sem prejuízo da aplicação das sanções de natureza civil, penal ou outras definidas em legislação específica;
 
-Documento assinado eletronicamente por Antonio Denai'ium, Governador do Estado de Roraima, em 16/12/2024, às 10:19, confomle Art. 5', Xlll, "b", do Decreto .N' 27.971-E/201g.
+III - em caso de reincidência, pagamento em dobro da multa prevista no inciso II deste artigo.
 
-https://sei. rr. gov. br/sei/controlador. php?acao=docume nto.imprimir.web&a cao.origem=a rvore.visualiza r&iddocu mento=1 7207832&infrasistem . 1/2
+**Art. 4º** Esta Lei entra em vigor 60 (sessenta) dia após a data de sua publicação.
 
-16/12/24,19:09 SEI/GRR- 15654756- Lei Ordinária
+Palácio Senador Hélio Campos/RR, 16 de dezembro de 2024.
 
-A autenticidade do documento pode ser conferida no endereço 1lEEZs:ZZsg!:!Lgex:bdaulcn!!çn informando o código verificador 15S84626 e o código CRC C86D9789.
+(assinatura eletrônica) ANTONIO DENARIUM
+
+Governador do Estado de Roraima
+
+sei! Documento assinado eletronicamente por Antonio Denarium, Governador do Estado de assinatura Roraima, em 16/12/2024, às 10:19, conforme Art. 5°, XIII, "b", do Decreto N° 27.971-E/2019. eletrónica
+
+https://sei.rr.goy.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=17207832&infra\_sistem... 1/2 16/12/24, 19:09 SEI/GRR - 15654756 - Lei Ordinária
+
+2H0
+
+: A autenticidade do documento pode ser conferida no endereço https://sei.rr.gov.br/autenticar informando o código verificador 15584626 e o código CRC C86D9789.
 
 13101.0002981/2024.64 15654756v2
 
-https ://sei. rr. gov.br/sei/controlado r.php?acao=docu mento.i mp rimi r-web&acao.o rigem=a rvore.visualiza r&iddocu men to= 17207832&infras iate m . 2/2
+https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=17207832&infra\_sistem... 2/2

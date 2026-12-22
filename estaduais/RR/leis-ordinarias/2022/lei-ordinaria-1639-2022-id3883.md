@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 1.639, de 24 de janeiro de 2022
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 Estado de Roraima "Amazânia: património dos brasileiros"
 
 LEI Ne 1.639, DE 24 DE JANEIRO DE 2022
@@ -29,7 +31,7 @@ $ 3e A coordenação do Programa Estadual de transferência de Renda será da Se
 
 al @
 
-Art. 5Q [...]
+Art. 5º [...]
 
 $ 2e O benefícioserá pago mensalmentepor meio de cartão específico do Programa Cesta da Família.(NR)
 

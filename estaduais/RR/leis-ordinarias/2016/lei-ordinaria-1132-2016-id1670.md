@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 1.132, de 06 de dezembro de 2016
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 “Amazõnia: Patrimônio dos Brasileiros”
 
 LEI N° 1132 DE 6 DE DEZEMBRO DE 2016.
@@ -29,7 +31,7 @@ Art. 1’ Fica o Poder Executivo autorizado a abrir ao Orçamento Fiscal do Esta
 
 **Art. 2°** Os recursos necessários à execução do disposto no Art. 1° decorrerão de recursos provenientes de Excesso de Arrecadação da Fonte 100 - Recursos Ordinários - RO, no valor de R513.468.374,00 (treze milhões, quatrocentos e sessenta e oito mil e trezentos e setenta e quatro reais), conforme Anexos 1 e II, desta Lei, nos termos do inciso 11 do Art. 43 da Lei 4.320/64.
 
-**Art. 30** Esta Lei entra em vigor na data dc sua publicação.
+**Art. 3º** Esta Lei entra em vigor na data dc sua publicação.
 
 Palácio Senador Hélio Campos, 6 de dezembro de 2016.
 

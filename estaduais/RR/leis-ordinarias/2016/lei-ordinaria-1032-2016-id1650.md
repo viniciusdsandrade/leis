@@ -13,1118 +13,1980 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 1.032, de 08 de janeiro de 2016
 
-Amazâniâ: PatFiMõttiÓdós Br üeiros
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI N' 1032DE 08 DE JANEIRO DE 2016
+LEI N° 1032 DE 08 DE JANEIRO DE 2016
 
-Dispõe sobre o Plano de Cargos, Carreiras e Remunerações-- PCCR dos Servidores PúblicosEfetivosdo Quadro Geral do Poder Executivo do Estado de Roraima, e adota outras providências.
+Dispõe sobre o Plano de Cargos, Carreiras e Remunerações- PCCR dos Servidores Públicos Efetivos do Quadro Geral do Poder Executivo do Estado de Roraima, e adota outras providências.
 
-A GOVERNADORA DO ESTADO DE RORAIMA Faço saber que a Assembleia Legislativa aprovou e eu sanciono a seguinte Lei
+A GOVERNADORA DO ESTADO DE RORAIMA Faço saber que a Assembleia Legislativa aprovou e eu sanciono a seguinte Lei:
 
-CAPÍTULO l DAS DISPOSIÇÕES PRELIMINARES Art. I' Esta Lei dispõe sobre o Plano de Cargos, Carreiras e Remunerações- PCCR dos Servidores Públicos Efetivos do Quadro Geral do Poder Executivo do Estado de Roraima.
+#### CAPÍTULO I DAS DISPOSIÇÕES PRELIMINARES
 
-**Parágrafo único.** O Regime Jurídico dos Servidores de que trata o capz{/deste artigo é o instituído pela Lei Complementar n' 053, de 31 de dezembro de 2001.
+**Art. 1°** Esta Lei dispõe sobre o Plano de Cargos, Carreiras e Remunerações - PCCR dos Servidores Públicos Efetivos do Quadro Geral do Poder Executivo do Estado de Roraima.
 
-SEÇAOI Dos objetivos e princípios
+**Parágrafo único.** O Regime Jurídico dos Servidores de que trata o caput deste artigo é o instituído pela Lei Complementar n° 053, de 31 de dezembro de 2001.
 
-Art. 2' São objetivos e princípios do PCCR: 1 - proporcionar o desenvolvimento profissional do servidor na carreira, com base na igualdade de oportunidades, no mérito funcional, na qualificação profissional e no esforço pessoal; 11- instituir perspectivas de mobilidade dos servidores na respectiva série de classes e referências, mediante progressão horizontal e vertical; 111- motivar o servidor à prestação de serviços públicos de excelência mediantRo reconhecimento com valorização profissional e remuneratória condizente com os resultagjgs
+##### SEÇÃO I Dos objetivos e princípios
 
-alcançados,.e
+**Art. 2°** São objetivos e princípios do PCCR:
 
-lv - possibilitar o desenvolvimento profissional do servidor; mediante processosjãe qualificação profissional, estimulando-o a assumir os desafios na prática de suas atribuições;
+I - proporcionar o desenvolvimento profissional do servidor na carreira, com base na igualdade de oportunidades, no mérito funcional, na qualificação profissional e no esforço pessoal;
 
-Praça do Centro Cívico s/no- CEP: 69.301-380 -Boa Vista-RR Brasi E-mail.:gabinete@gabgov.rr.gov.br cone/Fax:(95)21217930/21217932 Dcnnyson.Athan - 22/01/2016 12:39:35
+II - instituir perspectivas de mobilidade dos servidores na respectiva série de classes e referências, mediante progressão horizontal e vertical;
 
-ESTADO DE RORA]MA Amazõni8: PatHmõnio doü Brüsileitos"
+III - motivar o servidor à prestação de serviços públicos de excelência mediante o reconhecimento com valorização profissional e remuneratória condizente com os resultados alcançados;
 
-V - organizar o escalonamento dos cargos tendo em vista a complexidade das
+IV - possibilitar o desenvolvimento profissional do servidor, mediante processos de qualificação profissional, estimulando-o a assumir os desafios na prática de suas atribuições;
 
-atribuições, os graus de responsabilidadee de experiências profissionais requeridos e demais condições e requisitos específicos, exigíveis para o desempenhodas respectivas atribuições;
+Palácio Senador Hélio Campo
 
-VI - instituir um sistema de retribuição reunindo cargos em grupos específicos, de acordo com o nível de escolaridade c o grau de complexidade das suas atribuições, por intermédio de escalas de vencimentos, compostas de classes e referências
+Praça do Centro Cívico s/n° - CEP: 69.301-380 -Boa Vista-RR - Bras
 
-SEÇAO ll Dos conceitos
+Fone/Fax: (95) 21217930/ 21217932
 
-Art. 3' Para os fins da implantaçãoe implementaçãodo PCCR, considera-se 1 - Cargo Público: conjunto de atribuições e responsabilidades acometidas a um servidor que tem como característicasessenciaisa sua criação por lei, denominaçãoprópria e pagamento pelos cofres do Estado; 11- Cargo etttExtinção: o cargo de provimentoeÍetivopertellcetltea utttusérie de classes e referências; 111- Quadro Geral de Pessoal: sistematizaçãodos recursos humanos do Poder Executivodo Estado de Roraima,observadoso cargo e a escolaridade exigidapara o correspondente exercício;
+- RORAIMA - Dennyson.Athan - 22/01/2016 12:39:35
 
-IV - Vencimento Básico: retribuição pecuniária, criada por lei, devida ao servidor público pelo efctivo exercício do cargo em jornada de trabalhode 40h (quarenta horas) semanais: em conformidade com a Tabela Financeira;
+V - organizar o escalonamento dos cargos tendo em vista a complexidade das atribuições, os graus de responsabilidade e de experiências profissionais requeridos e demais condições e requisitos específicos, exigíveis para o desempenho das respectivas atribuições;
 
-V - Série de Classes: escalonamento dentro da estrutura de carreira que agrupa
+VI - instituir um sistema de retribuição reunindo cargos em grupos específicos, de acordo com o nível de escolaridade e o grau de complexidade das suas atribuições, por intermédio de escalas de vencimentos, compostas de classes e referências.
 
-cargos do mesmo grau de atribuições, responsabilidadese qualificação profissional, identificado pelas letras A, B, C, D e EI
+##### SEÇÃO II Dos conceitos
 
-VI - Referência: posição distinta na faixa de vencimento básico para a jornada de trabalho de 40h (quarenta horas) semanais dentro de cada classe, identificada por algarismos de l a 7, correspondenle ao posicionamento horizontal em conformidade com a Tabela Financeira;
+**Art. 3°** Para os fins da implantação e implementação do PCCR, considera-se:
 
-Vll - Sistema de Avaliação de Desempenho - SAD: o sistema geral de gestão de
+I - Cargo Público: conjunto de atribuições e responsabilidades acometidas a um servidor que tem como características essenciais a sua criação por lei, denominação própria e pagamento pelos cofres do Estado;
 
-pessoas do Quadro Geral de Pessoal do Poder Executivo, com a finalidade de gerir e analisar os resultadosaferidos nas avaliações dos servidores efetivos, no exercício de suas funções, segundo parâmetros estabelecidos em lei;
+II - Cargo em Extinção: o cargo de provimento efetivo pertencente a uma série de classes e referências;
 
-hK
+III - Quadro Geral de Pessoal: sistematização dos recursos humanos do Poder Executivo do Estado de Roraima, observados o cargo e a escolaridade exigida para o correspondente exercício;
 
-Brasil Praça do Centro Cívico s/n"- CEP: 69.301-380-Boa Vista-RR GOVERNO E-mail.:gabinete@gabgov.rr.gov.br ooPOV0 Fone/Fax:(95) 21217930/21217932 Dennyson.Athan - 22/01/201612:39:35
+IV - Vencimento Básico: retribuição pecuniária, criada por lei, devida ao servidor público pelo efetivo exercício do cargo em jornada de trabalho de 40h (quarenta horas) semanais, em conformidade com a Tabela Financeira;
 
-i'AM8zÕRiâ! Pa#riíttê õ dOS BràSilÕif'OS
+V - Série de Classes: escalonamento dentro da estrutura de carreira que agrupa cargos do mesmo grau de atribuições, responsabilidades e qualificação profissional, identificado pelas letras A, B, C, D e E;
 
-Vlll - Subsistema de Avaliação Especial de Desempenho - SAED: sistema descentralizadode aplicação e de implementação da Avaliação Especial de Desempenho -- AED do servidor efetivo em estágio probatório para aquisição de estabilidade, segundo parâmetros estabelecidos em lei;
+VI - Referência: posição distinta na faixa de vencimento básico para a jornada de trabalho de 40h (quarenta horas) semanais dentro de cada classe, identificada por algarismos de 1 a 7, correspondente ao posicionamento horizontal em conformidade com a Tabela Financeira;
 
-IX - Subsistema de Avaliação Periódica de Desempenho - SAPD: sistema descentralizado de aplicação e implementação da Avaliação Periódica de Desempenho -- APD destinadaa avaliar o desempenhodo servidor efetivo estável no exercício de suas funções, de modo a habilita-lo à aquisição da mobilidade funcional, progressão horizontal e vertical;
+VII - Sistema de Avaliação de Desempenho - SAD: o sistema geral de gestão de pessoas do Quadro Geral de Pessoal do Poder Executivo, com a finalidade de gerir e analisar os resultados aferidos nas avaliações dos servidores efetivos, no exercício de suas funções, segundo parâmetros estabelecidos em lei;
+
+Palácio Senador Hélio Campos
+
+Praça do Centro Cívico s/n° - CEP: 69.301-380 -Boa Vista-RR - Brasil
+
+E-mail.:gabinete@gabgov.rr.gov.br Fone/Fax: (95) 21217930 / 21217932
+
+- RORAIMA - Dennvson.Athan - 22/01/2016 12:39:35
+
+VIII - Subsistema de Avaliação Especial de Desempenho - SAED: sistema descentralizado de aplicação e de implementação da Avaliação Especial de Desempenho - AED do servidor efetivo em estágio probatório para aquisição de estabilidade, segundo parâmetros estabelecidos em lei;
+
+IX - Subsistema de Avaliação Periódica de Desempenho - SAPD: sistema descentralizado de aplicação e implementação da Avaliação Periódica de Desempenho - APD destinada a avaliar o desempenho do servidor efetivo estável no exercício de suas funções, de modo a habilitá-lo à aquisição da mobilidade funcional, progressão horizontal e vertical;
 
 X - Progressão Horizontal: é a passagem do servidor efetivo estável para a referência seguinte, por tempo e avaliação periódica de desempenho;
 
-XI - Progressão Vertical: é a passagem do servidor efetivo estável para a referência inicial da classe seguinte da correspondente série de classes, por tempo e mediante habilitação em
+XI - Progressão Vertical: é a passagem do servidor efetivo estável para a referência inicial da classe seguinte da correspondente série de classes, por tempo e mediante habilitação em procedimento de avaliação periódica de desempenho.
 
-procedimento de avaliação periódica de desempenho.
+**Art. 4º** Os cargos que integram o Quadro Geral de Pessoal do Poder Executivo do Estado de Roraima estão organizados em conformidade com os anexos I, II e III desta Lei.
 
-Art. 4' Os cargos que integram o Quadro Geral de Pessoal do Poder Executivo do Estado de Roraima estão organizados em conformidade com os anexos 1, 11e 111desta Lei. $l' O ingresso nos cargos que integram o Quadro Geral de Pessoal do Poder Executivo do Estado de Roraima dar-se-á sempre na classe e referênciainiciais AI, respectivamente. $2' As denominações,os quantitativose os vencimentosbásicos dos cargos de provimento efetivo são os constantes dos Anexos l e 111desta Lei. $3' A descrição das atividades, os requisitos de escolaridade dos cargos de
+**§1°** O ingresso nos cargos que integram o Quadro Geral de Pessoal do Poder Executivo do Estado de Roraima dar-se-á sempre na classe e referência iniciais A1, respectivamente.
 
-provimento efetivo e as atribuições são os constantesno anexo ll desta Lei.
+**§2°** As denominações, os quantitativos e os vencimentos básicos dos cargos de provimento efetivo são os constantes dos Anexos I e III desta Lei.
 
-Art. 5a O enquadramento dos servidoresda Lei no 392/2003no novo Plano de Cargos, Carreiras e Remunerações PCCR dos Servidores Públicos Efetivos do Quadro Geral do Poder Executivo dar-se-á por ato homologatóriodo Chefe do Poder Executivo do Estado de Roraima, no prazo de 90 (noventa) dias, prorrogávelpor igual período, a contar da data da publicação desta Lei. $l' O Executivo Estadual constituirá Comissão de Enquadramento deste PCCR, e observará os seguintes critérios
+**§3°** A descrição das atividades, os requisitos de escolaridade dos cargos de provimento efetivo e as atribuições são os constantes no anexo II desta Lei.
 
-hã
+**Art. 5º** O enquadramento dos servidores da Lei n° 392/2003 no novo Plano de Cargos, Carreiras e Remunerações - PCCR dos Servidores Públicos Efetivos do Quadro Geral do Poder Executivo dar-se-á por ato homologatório do Chefe do Poder Executivo do Estado de Roraima, no prazo de 90 (noventa) dias, prorrogável por igual período, a contar da data da publicação desta Lei.
 
-Praça do Centro Cívico s/no- CEP: 69.301-380 -Boa Vista-RR Brasi E-mail.:gabinetc@gabgov.rr.gov.br Fine/Fax:(95) 21217930/ 21217932 Dennyson.Athan - 22/01/20 16 12;39:35
+**§1°** O Executivo Estadual constituirá Comissão de Enquadramento deste PCCR, e observará os seguintes critérios: se
 
-Amaz6niü: Património dos Brasileiros"
+Palácio Senador Hélio Campos
 
-1 -- 0 enquadramentoda nova referência salarial dos cargos identificadosno capa// deste artigo obedecerá ao tempo de serviço prestado como servidor do quadro efetivo, observando-se os direitos adquiridos quanto às progressões; 11-- o enquadramento de que trata o capta/deste artigo será efetivado mediante ato do titular da Secretaria de Gestão Estratégica e Administração; 111 A participação de 03(três) membros do Sindicato dos Trabalhadores Civis Efetivosdo PoderExecutivodo Estadode Roraima- SINTRAIMA/RR. $2' Homologado o enquadramento,poderá o servidor recorrer do alo administrativo em até 90 (noventa) dias
+Praça do Centro Cívico s/n° - CEP: 69.301-380 - Boa Vista-RR - Brasil
 
-SEÇAO lll Da organização dos cargos e da jornada de trabalho
+E-mail.:gabinete @gabgov.rr.gov.br Fone/Fax: (95) 21217930 / 21217932
 
-Art. 6' Os cargos que integram o PCCR no Quadro Geral de Pessoal do Poder Executivo do Estado de Roraima estão organizados assim 1 -- Cargos de Nível básico em Extinção: Auxiliar de Serviços Gerais, Cozinheiro, Garçom, Merendeiro, Motorista, Operador de Máquinas, Operador de Usina de Asfalto e Pista; 11-- Cargos de Nível Fundamental: Artífice, Auxiliar Administrativo, Operador de Rádio, Piloto Prático de Navegação; 111-- Cargos de Nível Médio: Agente de ComunicaçãoSocial, Agente Sócio- Geriátrico, Agente Sócio-Instrutor, Agente Sócio-Orientador, Almoxarife, Artesão, Assistente Administrativo, Desenhista, Programador de Microcomputador, Técnico em Contabilidade, Técnico em Infraestrutura de Tecnologia de Informação, Técnico em Secretariado e Técnico em Turismo;
+- RORAIMA - Dennvson. Athan - 22/01/2016 12:39:35
 
-IV -- Cargos de Nível Superior: Administrador,Administradorde Banco de Dados, Administrador de Rede de Dados, Analista em Comunicação Social, Analista de Recursos Humanos, Analista de Sistemas, Analista de Suporte, Analista Educacional, Analista Técnico Administrativo, Analista Técnico em Turismo, Antropólogo, Bibliotecário, Contador, Desenvolvedor de Software, Físico, Historiador, Implementador de Software, Matemático, Revisor, Secretário-Executivo, Secretário-Executivo Bilíngue, Sociólogo.
+I - O enquadramento da nova referência salarial dos cargos identificados no caput deste artigo obedecerá ao tempo de serviço prestado como servidor do quadro efetivo, observando-se os direitos adquiridos quanto às progressões;
 
-Praça do Centro Cívico s/no- CEP: 69.301 -380 -Boa Vista-RR -- Bus CaVERNa E-mail.:gabinete@gabgov.rr.gov.br Papava Fone/Fax:(95) 21217930/ 21217932 Dcnnyson.Athan - 22/01/2016 12:39:35
+II - o enquadramento de que trata o caput deste artigo será efetivado mediante ato do titular da Secretaria de Gestão Estratégica e Administração;
 
-IÀitüzâniü: PütFtrttõóíõdos Bfã oleiros
+III - A participação de 03 (três) membros do Sindicato dos Trabalhadores Civis Efetivos do Poder Executivo do Estado de Roraima - SINTRAIMA/RR.
 
-Art. 7' A jornada de trabalho dos titulares dos cargos que compõem o Quadro Geral de Pessoal será de 40 (quarenta) horas semanais, sendo 8 (oito) horas diárias ou mediante horário corrido de 6(seis) horas diárias; ou ainda 1 - organizada em regime de plantões; 11- reduzida para o mínimo de 20(vinte) horas semanais.
+**§2°** Homologado o enquadramento, poderá o servidor recorrer do ato administrativo em até 90 (noventa) dias.
+
+##### SEÇÃO III Da organização dos cargos e da jornada de trabalho
+
+**Art. 6°** Os cargos que integram o PCCR no Quadro Geral de Pessoal do Poder Executivo do Estado de Roraima estão organizados assim:
+
+I - Cargos de Nível básico em Extinção: Auxiliar de Serviços Gerais, Cozinheiro, Garçom, Merendeiro, Motorista, Operador de Máquinas, Operador de Usina de Asfalto e Pista;
+
+II - Cargos de Nível Fundamental: Artífice, Auxiliar Administrativo, Operador de Rádio, Piloto Prático de Navegação;
+
+III - Cargos de Nível Médio: Agente de Comunicação Social, Agente Sócio- Geriátrico, Agente Sócio-Instrutor, Agente Sócio-Orientador, Almoxarife, Artesão, Assistente Administrativo, Desenhista, Programador de Microcomputador, Técnico em Contabilidade, Técnico em Infraestrutura de Tecnologia de Informação, Técnico em Secretariado e Técnico em Turismo;
+
+IV - Cargos de Nível Superior: Administrador, Administrador de Banco de Dados, Administrador de Rede de Dados, Analista em Comunicação Social, Analista de Recursos Humanos, Analista de Sistemas, Analista de Suporte, Analista Educacional, Analista Técnico Administrativo, Analista Técnico em Turismo, Antropólogo, Bibliotecário, Contador, Desenvolvedor de Software, Físico, Historiador, Implementador de Software, Matemático, Revisor, Secretário-Executivo, Secretário-Executivo Bilíngue, Sociólogo.
+
+Palácio Senador Hélio Campos
+
+Praça do Centro Cívico s/n° - CEP: 69.301-380 -Boa Vista-RR - Brasil VER E-mail.:gabinete @gabgov.rr.gov.br DOi Fone/Fax: (95) 21217930 / 21217932 -PORA.
+
+Dennyson. Athan - 22/01/2016 12:39:35
+
+0 30
+
+ESTADO DE RORAIMA "Amazônia: Patrimônio dos Brasileiros"
+
+**Art. 7°** A jornada de trabalho dos titulares dos cargos que compõem o Quadro Geral de Pessoal será de 40 (quarenta) horas semanais, sendo 8 (oito) horas diárias ou mediante horário corrido de 6 (seis) horas diárias; ou ainda:
+
+I - organizada em regime de plantões;
+
+II - reduzida para o mínimo de 20 (vinte) horas semanais.
 
 **Parágrafo único.** O vencimento básico dos profissionais de que trata este artigo é proporcional à jornada de trabalho.
 
-Art. 8' O servidor poderá ser cedido para ter exercício em outro órgão ou entidade dos Poderes da União, dos Estados, do Distrito Federal e dos Municípios, nas seguintes hipóteses: 1-- para exercício de cargo em comissão ou função de confiança; 11-- em casos previstos em leis específicas. $l' Na hipótesedo incisa 1, sendo a cessão para órgãos ou entidadesda União, dos Estados, do Distrito Federal ou dos Municípios, o ânus da remuneração será do órgão ou entidade cessionana
+**Art. 8º** O servidor poderá ser cedido para ter exercício em outro órgão ou entidade dos Poderes da União, dos Estados, do Distrito Federal e dos Municípios, nas seguintes hipóteses:
 
-$2' O servidor em estágio probatório poderá exercer quaisquer cargos de provimento em comissão ou função de confiança na Administração Direta do Governo do Estado de Roraima, sem prquízo do estágio probatório; mas somente poderá ser cedido a outro órgão ou entidade se para ocupar cargos de natureza especial e cargos de provimento em comissão; e o desempenho nessa função ou cargo deve ser considerado para fins de estágio $3' A cessão far-se-á mediante decreto publicado no Diário Oficial do Estado de Roraima, estabelecendo-seo prazo, o cargo comissionadoou a função de confiança que será exercida e as condições do afastamento. $4' (}z7uoQ
+I - para exercício de cargo em comissão ou função de confiança;
 
-Art. 9' O quantitativo dos cargos em extinção, que reúnem os cargos de nível básico à medida que vagarem, volta para o quadro geral conforme requisitos de escolaridade e atribuição assegurados aos seus ocupantes remanescentesos mesmos direitos e vantagens assegurados inclusive promoção, a todos os servidores. P
+Il - em casos previstos em leis específicas.
 
-Praça do Centro Cívico s/n' - CEP: 69.301-380 -Boa Vista-RR -- Brasil E-mail.:gabinete(@gabgov.rr.gov.br Fine/Fax:(95) 21217930/21217932 Dennyson.Athan - 22/01/2016 12;39:35
+**§1°** Na hipótese do inciso 1, sendo a cessão para órgãos ou entidades da União, dos Estados, do Distrito Federal ou dos Municípios, o ônus da remuneração será do órgão ou entidade cessionária.
 
-Amõz6niâ: P8trim6nio dos Bmsileitos
+**§2°** O servidor em estágio probatório poderá exercer quaisquer cargos de provimento em comissão ou função de confiança na Administração Direta do Governo do Estado de Roraima, sem prejuízo do estágio probatório; mas somente poderá ser cedido a outro órgão ou entidade se para ocupar cargos de natureza especial e cargos de provimento em comissão; e o desempenho nessa função ou cargo deve ser considerado para fins de estágio.
 
-**Parágrafo único.** O quantitativo das vagas dos cargosefetivosextintosserá automaticamentedestinado aos cargos do Quadro Geral de Pessoal do Poder Executivo à medida que ocorrer a vacância, conforme interesse da Administração.
+**§3°** A cessão far-se-á mediante decreto publicado no Diário Oficial do Estado de Roraima, estabelecendo-se o prazo, o cargo comissionado ou a função de confiança que será exercida e as condições do afastamento.
 
-CAPITULO ll DO QUADRO GERAL DE PESSOAL DO PODER EXECUTIVO
+**§4°** (VETADO)
 
-**Art. 10.** A investidura nos cargos do Quadro Geral de Pessoal do Poder Executivo do Estado de Roraima dar-se-á na classe e referência iniciais, mediante concurso público de provas ou de provas e títulos, conforme dispuser o edital correspondente, observadas as disposições desta Lei e da Lei Complementar n' 053, de 31 de dezembro de 2001
+**Art. 9°** O quantitativo dos cargos em extinção, que reúnem os cargos de nível básico, à medida que vagarem, volta para o quadro geral conforme requisitos de escolaridade e atribuição, assegurados aos seus ocupantes remanescentes os mesmos direitos e vantagens assegurados, inclusive promoção, a todos os servidores.
 
-**Parágrafo único.** Cumpre à Secretariade Estado da Gestão Estratégicae Administração adotar as medidas cabíveis para a realização dos concursos públicos que se fizerem necessários ao provimento dos cargos efetivos de que trata esta Lei.
+Palácio Senador Hélio Campo
 
-Art. ll. Os requisitos necessários para a investidura e as atribuições genéricas dos cargos são os que constam do anexo ll desta Lei.
+raça do Centro Cívico s/n° - CEP: 69.301-380 - Boa Vista-RR - Bras
 
-**Art. 12.** Esta Lei institui as Atribuições Genéricas dos Cargos do Quadro Geral de Pessoal do Poder Executivo do Estado de Roraima, conforme anexo ll
+Fone/Fax: (95) 21217930/ 21217932
+
+- RORAIMA -
+
+Dennyson.Athan - 22/01/2016 12:39:35
+
+**Parágrafo único.** O quantitativo das vagas dos cargos efetivos extintos será automaticamente destinado aos cargos do Quadro Geral de Pessoal do Poder Executivo à medida que ocorrer a vacância, conforme interesse da Administração.
+
+#### CAPÍTULO II DO QUADRO GERAL DE PESSOAL DO PODER EXECUTIVO
+
+**Art. 10.** A investidura nos cargos do Quadro Geral de Pessoal do Poder Executivo do Estado de Roraima dar-se-á na classe e referência iniciais, mediante concurso público de provas ou de provas e títulos, conforme dispuser o edital correspondente, observadas as disposições desta Lei e da Lei Complementar n° 053, de 31 de dezembro de 2001.
+
+**Parágrafo único.** Cumpre à Secretaria de Estado da Gestão Estratégica e Administração adotar as medidas cabíveis para a realização dos concursos públicos que se fizerem necessários ao provimento dos cargos efetivos de que trata esta Lei.
+
+**Art. 11.** Os requisitos necessários para a investidura e as atribuições genéricas dos cargos são os que constam do anexo II desta Lei.
+
+**Art. 12.** Esta Lei institui as Atribuições Genéricas dos Cargos do Quadro Geral de Pessoal do Poder Executivo do Estado de Roraima, conforme anexo II.
 
 **Parágrafo único.** As atribuições específicas serão regulamentadas posteriormente por meio de Decreto.
 
-CAPITULO lll DO SISTEMA DE AVALIAÇÃO DE DESEMPENHO - SAD SEÇAOI Disposições gerais
+#### CAPÍTULO III DO SISTEMA DE AVALIAÇÃO DE DESEMPENHO - SAD
 
-**Art. 13.** E instituído o Sistema de Avaliação de Desempenho - SAD, integrado pelo Subsistema de Avaliação Especial de Desempenho - SAED e pelo Subsistema de Avaliação Periódica de Desempenho - SAPD, gerenciado e operacionalizado pela Secretaria de Estado da Gestão Estratégica e Administração. $l' O servidor efetivo ocupantede cargo do Quadro Geral de Pessoal, quando nomeadopara cargo de provimentoem comissão,será avaliado no desempenhodas
+##### SEÇÃO I Disposições gerais
 
-h«
+**Art. 13.** É instituído o Sistema de Avaliação de Desempenho - SAD, integrado pelo Subsistema de Avaliação Especial de Desempenho - SAED e pelo Subsistema de Avaliação Periódica de Desempenho - SAPD, gerenciado e operacionalizado pela Secretaria de Estado da Gestão Estratégica e Administração.
 
-Praça do Centro Cívico s/n' - CEP: 69.301-380-Boa Vista-RR -- Brasil GOVERNO E-mail.:gabinete@gabgov.rr.gov.br DO Fone/Fax:(95) 21217930/21217932 Dcnnvson.Athan - 22/01/2016 12:39:35
+**§1°** O servidor efetivo ocupante de cargo do Quadro Geral de Pessoal, quando nomeado para cargo de provimento em comissão, será avaliado no desempenho das correspondentes atribuições.
 
-ÀMa26ttiâ Pa&t'ittt6ttfõ dos Bf&süeirõs:
+Palácio Senador Hélio Campos
 
-$2' O servidor efetivo, quando cedido à Administração Direta do Governo do Estado exerwndo atribuições para ocupar cargos de natureza especial e cargos de provimento em comissão continuará sendo avaliado, mesmo em período de estágioprobatório.
+Praça do Centro Cívico s/n° - CEP: 69.301-380 - Boa Vista-RR - Brasil POI Fone/Fax: (95) 21217930 / 21217932 - RORAIMA -
+
+Dennyson. Athan - 22/01/2016 12:39:35
+
+**§2°** O servidor efetivo, quando cedido à Administração Direta do Governo do Estado, exercendo atribuições para ocupar cargos de natureza especial e cargos de provimento em comissão, continuará sendo avaliado, mesmo em período de estágio probatório.
 
 **Art. 14.** São elementos de constituição do SAD:
 
-1 - a interaçãoentre servidor, chefes medianoe imediato, e comissão especial designadapara avaliação; 11- a avaliação:
+I - a interação entre servidor, chefes mediato e imediato, e comissão especial designada para avaliação;
+
+II - a avaliação:
 
 a) individual do servidor;
 
-b) especial de desempenhoa cada seis meses; e
+b) especial de desempenho a cada seis meses; e
 
-c) periódica de desempenho a cada doze meses 111- reconhecimento das características específicas de cada tarefa desempenhada
+c) periódica de desempenho a cada doze meses.
 
-**Art. 15.** São objetivos do SAD, alcançados por meio do SAED e do SAPD 1 -- mensurar os graus de eficiência e eficácia da estrutura organizacional do Poder Executivo, no desempenho de suas competências e na prestação de serviços públicos; 11- identificar os fatores que tenham ascendência sobre a qualidade do desempenho das atribuições dos cargos; 111 - vincular a mobilidade funcional e a estabilidade do servidor ao resultado apurado nas avaliações respectivas;
+III - reconhecimento das características específicas de cada tarefa desempenhada.
 
-IV- prestar informações necessárias quanto à: 1) permanência do servidor no serviço público;
+**Art. 15.** São objetivos do SAD, alcançados por meio do SAED e do SAPD:
+
+1 - mensurar os graus de eficiência e eficácia da estrutura organizacional do Poder Executivo, no desempenho de suas competências e na prestação de serviços públicos;
+
+II - identificar os fatores que tenham ascendência sobre a qualidade do desempenho das atribuições dos cargos;
+
+III - vincular a mobilidade funcional e a estabilidade do servidor ao resultado apurado nas avaliações respectivas;
+
+IV- prestar informações necessárias quanto à:
+
+a) permanência do servidor no serviço público;
 
 b) estabilidade e mobilidade funcional;
 
-c) implementação de açõesde aperfeiçoamento, atualização e capacitação dos servidores
+c) implementação de ações de aperfeiçoamento, atualização e capacitação dos servidores.
 
-SEÇAO ll Do Subsistema de Avaliação Especial de Desempenho -- SAED
+##### SEÇÃO II Do Subsistema de Avaliação Especial de Desempenho - SAED
 
-**Art. 16.** O Subsistema de AvaliaçãoEspecialde Desempenho - SAED será operacionalizado por comissão instituída para essa finalidade e nele serão avaliados os aspectos funcionais de atuação do servidor: 1- assiduidade; 11- disciplina;
+**Art. 16.** O Subsistema de Avaliação Especial de Desempenho - SAED será operacionalizado por comissão instituída para essa finalidade e nele serão avaliados os aspectos funcionais de atuação do servidor:
 
-h« Palácio Senador Hélio Campos Praça do Centro Cívico s/no- CEP: 69.301-380 -Boa Vista-RR -- Bus E-mail.:gabinete@gabgov.rr.gov.br Pane/Fax:(95) 21217930/21217932 Dennyson.Athan - 22/01/20 16 12:39;35
+I - assiduidade;
 
-Amüz6niã: PatHmâniodos 8rãsileitos
+II - disciplina;
 
-111- responsabilidade
+Palácio Senador Hélio Campo
+
+raça do Centro Cívico s/n° - CEP: 69.301-380 - Boa Vista-RR - Bra GOVERNO DO POVO Fonc/Fax: (95) 21217930/ 21217932 - RORAIMA -
+
+Dennyson.Athan - 22/01/2016 12:39:35
+
+II - responsabilidade;
 
 IV - eficiência;
 
-V - capacidadede iniciativa
+V - capacidade de iniciativa;
 
 VI - produtividade;
 
-Vll - eficácia
+VII - eficácia.
 
-**Art. 17.** As avaliações dar-se-ão em etapas autónomas entre si e ocorrerão a cada seis meses, até o fim do estágio probatório. $ 1' Os resultados serão apurados em pontos. $ 2' O servidor que obtiver média inferior a 50%o(cinquentapor cento) dos pontos em três avaliações consecutivas será considerado reprovado. $ 3' Reprovado em conformidade com o parágrafo anterior, o servidor será submetido a procedimento administrativo, do qual, após ser-lhe garantida a ampla defesa, sendo confirmada a reprovação, decorrerá a sua exoneração.
+**Art. 17.** As avaliações dar-se-ão em etapas autônomas entre si e ocorrerão a cada seis meses, até o fim do estágio probatório.
 
-SEÇAO lll Do Subsistemade Avaliação Periódica de Desempenho-- SAPD
+**§ 1°** Os resultados serão apurados em pontos.
 
-**Art. 18.** O Subsistema de Avaliação Periódica de Desempenho - SAPD obedecerá à periodicidade de 12(doze) meses, iniciando-se em I' de abril de cada exercício e encerrando-se em 31 de março do exercício seguinte.
+**§ 2°** O servidor que obtiver média inferior a 50% (cinquenta por cento) dos pontos em três avaliações consecutivas será considerado reprovado.
 
-**Parágrafo único.** Os dados da avaliação periódica de desempenho serão apurados em pontos,entre I' de abril e 30 de junho de cada exercício,e noticiadosao servidor, em documento de caráter sigiloso.
+**§ 3°** Reprovado em conformidade com o parágrafo anterior, o servidor será submetido a procedimento administrativo, do qual, após ser-lhe garantida a ampla defesa, sendo confirmada a reprovação, decorrerá a sua exoneração.
 
-**Art. 19.** O Subsistema de Avaliação Periódica de Desempenho - SAPD será operacionalizado por comissão instituída para essa finalidade e nele serão avaliados os aspectos funcionais de atuação do servidor: 1- iniciativa; 11- comportamento ético; 111- equilíbrio emocional;
+##### SEÇÃO III Do Subsistema de Avaliação Periódica de Desempenho - SAPD
 
-**Art. 20.** São instrumentos da Avaliação Periódica de Desempenho - APD
+**Art. 18.** O Subsistema de Avaliação Periódica de Desempenho - SAPD obedecerá à periodicidade de 12 (doze) meses, iniciando-se em 1º de abril de cada exercício e encerrando-se em 31 de março do exercício seguinte.
 
-Praça do Centro Cívico s/no- CEP: 69.30 1-380 -Boa Vista-RR - Brasil E-mail.:gabincte@gabgov.rr.gov.br Fine/Fax:(95) 21217930/21217932 Dennyson.Athan- 22/01/201612:39:35
+**Parágrafo único.** Os dados da avaliação periódica de desempenho serão apurados em pontos, entre 1º de abril e 30 de junho de cada exercício, e noticiados ao servidor, em documento de caráter sigiloso.
 
-ÜAmâzâniâ:Pàfúh8itió dos Brüs+kiros'
+**Art. 19.** O Subsistema de Avaliação Periódica de Desempenho - SAPD será operacionalizado por comissão instituída para essa finalidade e nele serão avaliados os aspectos funcionais de atuação do servidor:
 
-1 -- o Acompanhamento de Desempenho: caracterizado pela troca de informações entre a chefia e o servidor, visando apontar problemas de execução dos projetos e atividades ou ausência de meios que estejam interferindo na obtenção dos resultados, identificando, ainda, ações corretivas a serem adotadas;
+I - iniciativa; se
 
-11 a Avaliação de Desempenho Individual; caracterizada pela atribuição dos pontos aos fatores preestabelecidos;
+II - comportamento ético;
 
-111-- o Plano de Aperfeiçoamento do Servidor: caracterizadopelas recomendações relativas ao atendimento das necessidades de melhoria de desempenho e do desenvolvimento profissional do servidor.
+III - equilíbrio emocional;
 
-#### CAPÍTULO IV DO DESENVOLVIMENTO FUNCIONAL SEÇAOI Disposições gerais
+**Art. 20.** São instrumentos da Avaliação Periódica de Desempenho - APD:
 
-**Art. 21.** O desenvolvimento funcional do servidor efetivo estável, titular de cargo que integra o Quadro Geral, tem por objetivo: 1 - incentivar a melhoria do desempenho do servidor ao executar as atribuições do cargo; 11- oferecer perspectivas de melhoria salarial e de qualidade de vida; 111- incentivar a qualificação profissional e o aprimoramento das técnicas e formas de exercício das atribuições dos cargos
+Palácio Senador Hélio Campos
+
+Praça do Centro Cívico s/n° - CEP: 69.301-380 -Boa Vista-RR - Brasil
+
+E-mail.:gabinete @gabgov.rr.gov.br
+
+OVER POV Fone/Fax: (95) 21217930 / 21217932 - RORAIMA - Dennyson. Athan - 22/01/2016 12:39:35
+
+I - o Acompanhamento de Desempenho: caracterizado pela troca de informações entre a chefia e o servidor, visando apontar problemas de execução dos projetos e atividades ou ausência de meios que estejam interferindo na obtenção dos resultados, identificando, ainda, ações corretivas a serem adotadas;
+
+II - a Avaliação de Desempenho Individual: caracterizada pela atribuição dos pontos aos fatores preestabelecidos;
+
+III - o Plano de Aperfeiçoamento do Servidor: caracterizado pelas recomendações relativas ao atendimento das necessidades de melhoria de desempenho e do desenvolvimento profissional do servidor.
+
+#### CAPÍTULO IV DO DESENVOLVIMENTO FUNCIONAL
+
+##### SEÇÃO I Disposições gerais
+
+**Art. 21.** O desenvolvimento funcional do servidor efetivo estável, titular de cargo que integra o Quadro Geral, tem por objetivo:
+
+I - incentivar a melhoria do desempenho do servidor ao executar as atribuições do cargo;
+
+II - oferecer perspectivas de melhoria salarial e de qualidade de vida;
+
+III - incentivar a qualificação profissional e o aprimoramento das técnicas e formas de exercício das atribuições dos cargos.
 
 **Art. 22.** O desenvolvimento funcional dar-se-á por Progressão Horizontal e por Progressão Vertical.
 
 **Art. 23.** A Progressão Horizontal e a Progressão Vertical geram efeitos financeiros para o servidor, a partir do cumprimento dos requisitos legais, respeitando o direito adquirido, tendo a publicação do ato administrativo que a conceder apenas efeito homologatório.
 
-**Art. 24.** Suspendem o interstício necessário para a progressão funcional 1 - as licenças para
+**Art. 24.** Suspendem o interstício necessário para a progressão funcional:
+
+I - as licenças para: se
 
 a) acompanhar cônjuge ou companheiro;
 
-hK Palácio Senador Hélio Campos Praçado Centro Cívico s/no- CEP: 69.301-380 -Boa Vista-RR -- Brasil E-mail.:gabinete@gabgov.rr.gov.br Fone/Fax:(95) 21217930/21217932 Dennyson.Athan - 22/01/2016 12:39:35
+Palácio Senador Hélio Campos
 
-ESTADO DE RORA]MA Amazõn$ã: Põtrimõnio dós Brasileiros
+raça do Centro Cívico s/n® - CEP: 69.301-380 -Boa Vista-RR - Brasil
+
+Fone/Fax: (95) 21217930 / 21217932
+
+- RORAIMA - 22/01/2016 12:30:35
 
 b) tratar de interesses particulares;
 
-11-- afastamento para desempenho de mandado eletivo federal, estadual, municipal ou do Distrito Federal;
+II - afastamento para desempenho de mandado eletivo federal, estadual, municipal ou do Distrito Federal;
 
-lll -- licença para o desempenho de mandado classista;
+III - licença para o desempenho de mandado classista;
 
-IV licença para tratamentode saúde superior a 24(vinte e quatro) meses cumulativos ao longo do tempo de serviço público prestado ao Estado;
+IV - licença para tratamento de saúde superior a 24 (vinte e quatro) meses cumulativos ao longo do tempo de serviço público prestado ao Estado;
 
-V -- licença para tratamentode saúde de pessoas da família do servidor;
+V - licença para tratamento de saúde de pessoas da família do servidor;
 
-VI - licença para atividade política.
+VI - licença para atividade política. $1° O exercício de cargos de provimento em comissão no Poder Executivo não interrompe a contagem para fins do interstício necessário para a mobilidade funcional.
 
-$l' O exercício de cargos de provimento em comissão no Poder Executivo não interrompe a contagem para fins do interstício necessário para a mobilidade funcional
+**§2°** O estágio probatório não impede a contagem de tempo para o efetivo exercício dos servidores.
 
-$2' O estágio probatório não impede a contagem de tempo para o efetivo exercício dos servidores.
+##### SEÇÃO II Da progressão horizontal
 
-SEÇAO ll Da progressão horizontal
+**Art. 25.** A primeira progressão horizontal dar-se-á após a publicação da estabilidade e as demais, a cada 02 (dois) anos de efetivo exercício na referência em que se encontrar, mediante habilitação em procedimento de avaliação periódica de desempenho.
 
-**Art. 25.** A primeira progressãohorizontaldar-se-á após a publicaçãoda estabilidade e as demais, a cada 02(dois) anos de efetivo exercício na referência em que se encontrar, mediante habilitação em procedimento de avaliação periódica de desempenho.
+**Parágrafo único.** A progressão de que se trata este artigo corresponde a 3% (três por cento) do vencimento efetivo.
 
-**Parágrafo único.** A progressão de que se trata este artigo corresponde a 3%o(três por cento) do vencimento efetivo.
+**Art. 26.** São critérios, cumulativos, verificados em Avaliação Periódica de Desempenho para concessão da progressão horizontal ao servidor efetivo estável:
 
-**Art. 26.** São critérios, cumulativos, verificados em Avaliação Periódica de Desempenho para concessão da progressão horizontal ao servidor efetivo estável l ter completado 02 (dois) anos de efetivo exercício na referência em que se
+I - ter completado 02 (dois) anos de efetivo exercício na referência em que se encontrar;
 
-11 obter média aritméticaigual ou superior a 70%(setenta por cento) dos pontos possíveis em todos os procedimentos de Avaliação Periódica de Desempenho, do respectivo período aquisitivo;
+II - obter média aritmética igual ou superior a 70% (setenta por cento) dos pontos possíveis em todos os procedimentos de Avaliação Periódica de Desempenho, do respectivo período aquisitivo;
 
-111-- estarem efetivo exercício das atribuições do cargo, ressalvadas as situações previstas no artigo 95, da Lei Complementar Estadual n' 053/2001, consideradascomo efetivo exercício, observado o disposto no artigo19 da presente Lei.
+III - estarem efetivo exercício das atribuições do cargo, ressalvadas as situações previstas no artigo 95, da Lei Complementar Estadual n° 053/2001, consideradas como efetivo exercício, observado o disposto no artigo19 da presente Lei. se
 
-h« GOVERNO Praça do Centro
+Palácio Senador Hélio Campos
 
-Cívico s/no - CEP: 69.301 -380 -Boa Vista-RR E-mail.:gabinete@gabgov.rr.gov.br -- Bus
+Praça do Centro Cívico s/n° - CEP: 69.301-380 -Boa Vista-RR - Brasil VERI POV Fone/Fax: (95) 21217930 / 21217932 - RORAIMA - Dennyson.Athan - 22/01/2016 12:39:35
 
-Fone/Fax:(95) 21217930/ 21217932 l)ennyson.Athan- 22/01/2016 12:39:35
+IV - não ter mais do que 10 (dez) faltas injustificadas nos 24 (vinte e quatro) últimos meses imediatamente anteriores à data da homologação do respectivo resultado da APD;
 
-ESTADO DE RORAJMA 'Amazâaiâ: Pairimânio dos BFâdlêifos'i
+V - não ter sofrido punição disciplinar nos 24 (vinte e quatro) últimos meses imediatamente anteriores à data da homologação do respectivo resultado da APD;
 
-IV não ter mais do que lO(dez) faltas injustificadas nos 24(vinte e quatro) últimos meses imediatamente anteriores à data da homologação do respectivo resultado da APD; V não [er sofrido punição discip]inar nos 24(vinte e quatro) últimos meses imediatamente anteriores à data da homologação do respectivo resultado da APD;
+VI - não ter sido destituído ou exonerado de cargo de provimento em comissão ou de função de confiança por motivo disciplinarmos 24 (vinte e quatro) últimos meses imediatamente anteriores à data da homologação do respectivo resultado da APD.
 
-VI não ter sido destituído ou exonerado de cargo de provimento em comissão ou de função de confiança por motivo disciplinarmos 24(vinte e quatro) últimos meses imediatamente anteriores à data da homologação do respectivo resultado da APD.
+##### SEÇÃO III Da progressão vertical
 
-SEÇAO lll Da progressão vertical
+**Art. 27.** A progressão vertical será concedida ao servidor efetivo estável, mediante os critérios verificados nesta Lei, atendendo, cumulativamente, às seguintes exigências:
 
-**Art. 27.** A progressão vertical será concedida ao servidor efetivo estável, mediante os critérios verificados nesta Lei, atendendo, cumulativamente, às seguintes exigências: l ter completado, pelo menos, 05(cinco) anos de efetivo exercício na clãsse em que
+1 - ter completado, pelo menos, 05 (cinco) anos de efetivo exercício na classe em que se encontra;
 
-11 obter média aritmética igual ou superior a 70%ü(setenta por cento) dos pontos possíveis em todos os procedimentos de Avaliação Periódica de Desempenho;
+II - obter média aritmética igual ou superior a 70% (setenta por cento) dos pontos possíveis em todos os procedimentos de Avaliação Periódica de Desempenho;
 
-111-- estarem efetivo exercício das atribuições do cargo, ressalvadas as situações previstas no artigo 95, da Lei Complementar n' 053/2001, consideradas como efetivo exercício. observado o disposto no artigo 19 da presente Lei.
+III - estarem efetivo exercício das atribuições do cargo, ressalvadas as situações previstas no artigo 95, da Lei Complementar n° 053/2001, consideradas como efetivo exercício, observado o disposto no artigo 19 da presente Lei.
 
-IV não ter mais do que 05 (cinco) faltas injustificadas nos últimos 05 (cinco) anos imediatamente anteriores à data da homologação do respectivo resultado da APD; V não ter sofrido punição disciplinar nos últimos 05(cinco) anos imediatamente anteriores à data da homologação do respectivo resultado da APD;
+IV - não ter mais do que 05 (cinco) faltas injustificadas nos últimos 05 (cinco) anos imediatamente anteriores à data da homologação do respectivo resultado da APD;
 
-VI -- não ter sido destituído ou exonerado de cargo de provimento em comissão ou de função de confiança, por motivo disciplinar, nos 60 (sessenta) últimos meses imediatamente anteriores à data da homologação do respectivo resultado da APD.
+V - não ter sofrido punição disciplinar nos últimos 05 (cinco) anos imediatamente anteriores à data da homologação do respectivo resultado da APD;
 
-**Parágrafo único.** A progressão de que trata este artigo deverá ter seu enquadramento sempre na primeira posição da letra subsequente. /"\ /.l:2'
+VI - não ter sido destituído ou exonerado de cargo de provimento em comissão ou de função de confiança, por motivo disciplinar, nos 60 (sessenta) últimos meses imediatamente anteriores à data da homologação do respectivo resultado da APD.
 
-SEÇAO IV Da qualificação profissional
+**Parágrafo único.** A progressão de que trata este artigo deverá ter seu enquadramento sempre na primeira posição da letra subsequente. se
 
-Praça do Centro Cívico s/no- CEP: 69.301-380 -Boa Vista-RR -- Brasil E-mail.:gabinete@gabgov.rr.gov.br Fone/Fax:(95)21217930/21217932 Dcnnyson.Athan - 22/01/2016 12:39:35
+##### SEÇÃO IV Da qualificação profissional
 
-"Amõzõnfâ: Pâb'imõnío dos êrüsileii"os
+Palácio Senador Hélio Campos
 
-**Art. 28.** A Secretaria de Estado de Gestão Estratégica e Administração desenvolverá cursos e programas de qualificação, capacitação e formação, geral e específica, para os servidores efetivos integrantes do Quadro Geral de Pessoal do Estado, e será responsável pela organização, planelamento,promoção e controle dos cursos então ofertados, buscando parcerias e convênios, se necessário, de acordo com as prioridades e necessidades, vinculando a sua realização periódica a um melhor funcionamento do serviço público.
+Praça do Centro Civico s/n° - CEP: 69.301-380 - Boa Vista-RR - Brasil GOVERNO Do POVO Fonc/Fax: (95) 21217930/ 21217932 - RORAIMA -
+
+Bennyson. Athan . 22-01.2016 12-39:35
+
+**Art. 28.** A Secretaria de Estado de Gestão Estratégica e Administração desenvolverá cursos e programas de qualificação, capacitação e formação, geral e específica, para os servidores efetivos integrantes do Quadro Geral de Pessoal do Estado, e será responsável pela organização, planejamento, promoção e controle dos cursos então ofertados, buscando parcerias e convênios, se necessário, de acordo com as prioridades e necessidades, vinculando a sua realização periódica a um melhor funcionamento do serviço público.
 
 **Art. 29.** A qualificação do servidor público visa o aprimoramento deste nas funções e ocorrerá por meio de participação em cursos de qualificação, capacitação e formação, geral e específica, aperfeiçoamento, graduação, especialização, mestrado ou doutorado, observadas as atribuições de cada cargo.
 
 SECÃO V Do adicional de qualificação
 
-**Art. 30.** É instituídoo Adicional de Qualificação AQ destinadoaos servidores estáveis regidos por esta Lei, em razão dos conhecimentos adicionais adquiridos, comprovados por meio de títulos, diplomas ou certificados de cursos de graduação ou pós-graduação, em sentido amplo ou estrito, reconhecidos pelo Ministério da Educação, ressalvados os títulos obtidos junto às Instituiçõesdos Países Membro do MERCOSUL os quais serão legalizadospara ingresso no território nacional.
+**Art. 30.** É instituído o Adicional de Qualificação - AQ destinado aos servidores estáveis regidos por esta Lei, em razão dos conhecimentos adicionais adquiridos, comprovados por meio de títulos, diplomas ou certificados de cursos de graduação ou pós-graduação, em sentido amplo ou estrito, reconhecidos pelo Ministério da Educação, ressalvados os títulos obtidos junto às Instituições dos Países Membro do MERCOSUL, os quais serão legalizados para ingresso no território nacional.
 
-l (rETH00y $3a A instituição do Adicional de Qualificação AQ dependerá de disponibilidade de recursos orçamentários, e será efetuada por meio de Decreto do Chefe do Executivo.
+1 - (VETADO)
 
-**Art. 31.** O Adicional de Qualificação -- AQ incidirá sobre vencimento efetivo do servidor, como retribuição pela participação com aproveitamento em curso de graduação e pós-graduação, /a/o sen.sz/ou .ç/r/c/o sen.sz/,observados os seguintes percentuais e limites:
+**§3°** A instituição do Adicional de Qualificação - AQ dependerá de disponibilidade de recursos orçamentários, e será efetuada por meio de Decreto do Chefe do Executivo.
 
-1 5qa (cinco por cento) ao servidor que concluir curso de graduação, na modalidade tecnólogo superior, comprovado por meio de diploma devidamente reconhecido pelo Ministério da Educaçãoe Cultura; R\ ,,(3;P'
+**Art. 31.** O Adicional de Qualificação - AQ incidirá sobre vencimento efetivo do servidor, como retribuição pela participação com aproveitamento em curso de graduação e pós-graduação, lato sensu ou stricto sensu, observados os seguintes percentuais e limites:
 
-Praça do Centro Cívico s/no- CEP: 69.301-380 -Boa Vista-RR Brasil E-mail.:gabincte@gabgov.rr.gov.br Fone/Fax:(95) 21217930/ 21217932 Dennyson.Athan - 22/01/2016 12:39:35
+I - 5% (cinco por cento) ao servidor que concluir curso de graduação, na modalidade tecnólogo superior, comprovado por meio de diploma devidamente reconhecido pelo Ministério da Educação e Cultura;
 
-Amâzâniâ: Pütt'ii»ânió d6s Brasileiros
+Palácio Senador Hélio Campos
 
-lt logo (dez por cento) ao servidor que concluir curso de graduação, na modalidade bacharelado/licenciatura,comprovado por meio de diploma devidamente reconhecido pela Ministério da Educação e Cultura;
+| AiX | Praça do Centro Cívico s/n° - CEP: 69.301-380 -Boa Vista-RR - Brasil |
+|---|---|
+|  | E-mail.:gabinete@gabgov.rr.gov.br |
+| GOVERNO |  |
+| DO POVO | Fone/Fax: (95) 21217930/21217932 |
+| - RORAIMA - | nnvson.Athan - 22/01/2016 17-30- |
 
-111 15%(quinze por cento) ao servidor que concluir, com aproveitamento, curso de pós-graduaçãoem sentido amplo, com carga horária mínima de 360 (trezentos e sessenta) horas aula, comprovado por meio de certificado devidamente reconhecido pelo Ministério da Educação e Cultura;
+II - 10% (dez por cento) ao servidor que concluir curso de graduação, na modalidade bacharelado/licenciatura, comprovado por meio de diploma devidamente reconhecido pelo Ministério da Educação e Cultura;
 
-IV 209o(vinte por cento)ao servidorque concluir,com aproveitamento, pós graduação em nível de mestrado, comprovado por meio de título ou certificado devidamente reconhecido pelo Ministério da Educação e Cultura;
+III - 15% (quinze por cento) ao servidor que concluir, com aproveitamento, curso de pós-graduação em sentido amplo, com carga horária mínima de 360 (trezentos e sessenta) horas-aula, comprovado por meio de certificado devidamente reconhecido pelo Ministério da Educação e Cultura;
 
-V - 25qo (vinte e cinco por cento) ao servidor que concluir, com aproveilamento: pós-graduaçãoem nível de doutorado, comprovado por meio de título ou certificado devidamente reconhecido pelo Ministério da Educação e Cultura
+IV - 20% (vinte por cento) ao servidor que concluir, com aproveitamento, pós-graduação em nível de mestrado, comprovado por meio de título ou certificado devidamente reconhecido pelo Ministério da Educação e Cultura;
 
-$lo Em nenhuma hipótese o servidor perceberá, cumulativamente, mais de um dentre os adicionais previstos neste artigo.
+V - 25% (vinte e cinco por cento) ao servidor que concluir, com aproveitamento, pós-graduação em nível de doutorado, comprovado por meio de título ou certificado devidamente reconhecido pelo Ministério da Educação e Cultura.
 
-$2' SÓ será contado como título para efeito do Adicional de Qualificação -- AQ a que se refere este artigo, o diploma ou certificado de conclusão de curso de graduação, pós-graduação, mestrado ou doutorado emitido por instituição credenciada e reconhecida pelo Ministério da Educação e Cultura
+**§1°** Em nenhuma hipótese o servidor perceberá, cumulativamente, mais de um dentre os adicionais previstos neste artigo.
 
-$3' O Adicional de Qualificação - AQ será requerido pelo servidor, no setor de Recursos Humanos do órgão no qual esteja lotado, com apresentaçãode diploma, certificado ou
+**§2°** Só será contado como título para efeito do Adicional de Qualificação - AQ a que se refere este artigo, o diploma ou certificado de conclusão de curso de graduação, pós-graduação, mestrado ou doutorado emitido por instituição credenciada e reconhecida pelo Ministério da Educação e Cultura.
 
-título reconhecido pelo Ministério da Educação e Cultura $4oA documentaçãoapresentadapelo servidor no setor de Recursos Humanos será encaminhadapara a Coordenadoria Geral de Recursos Humanos da Secretaria de Estado da Gestão
+**§3°** O Adicional de Qualificação - AQ será requerido pelo servidor, no setor de Recursos Humanos do órgão no qual esteja lotado, com apresentação de diploma, certificado ou
 
-Estratégica e Administração- CGRH/SEGAD, a qual terá o prazo de 90 (noventa) dias para análise do processo e publicação da Portaria $5'(}'E7H00y
+título reconhecido pelo Ministério da Educação e Cultura.
 
-#### CAPÍTULO VI DA REMUNEjiAÇÃO E VANTAGENS
+**§4°** A documentação apresentada pelo servidor no setor de Recursos Humanos será encaminhada para a Coordenadoria Geral de Recursos Humanos da Secretaria de Estado da Gestão Estratégica e Administração- CGRH/SEGAD, a qual terá o prazo de 90 (noventa) dias para análise do processo e publicação da Portaria.
 
-**Art. 32.** A remuneraçãodos titularesde cargos do Quadro Geral, bem como os proventos, pensões ou outra espécie remuneratória percebida, cumulativamente ou não, incluídas as
+**§5°** (VETADO)
 
-Praça do Centro Cívico s/n' - CEP: 69.301-380-Boa Vista-RR -- Brasi E-mail.:gabinete@gabgov.rr.gov.br cone/Fax:(95) 21217930/ 21217932 Dennyson.Athan - 22/01/2016 12:39:35
+#### CAPÍTULO VI
 
-EST:liDODE RORAIMA "Amaz6nia: Pütrlmõniü dos 8t'asitüins
+DA REMUNERAÇÃO E VANTAGENS R
 
-vantagens pessoais ou de qualquer outra natureza, não poderão exceder o subsídio mensal, em espécie, do Governador do Estado.
+**Art. 32.** A remuneração dos titulares de cargos do Quadro Geral, bem como os proventos, pensões ou outra espécie remuneratória percebida, cumulativamente ou não, incluídas as
 
-**Parágrafo único.** No mínimo 20% dos cargos Comissionados serão exercidos exclusivamente por servidores ocupantes de cargos efetivos e por aqueles declarados estáveis, bem
+Palácio Senador Hélio Campos
 
-como os cargos comissionados, em igual percentual, os quais se destinam apenas às atribuições de direção, chefia e assessoramento,a serem regulamentadospor meio de Decreto do Chefe da Executivo.
+Praça do Centro Cívico s/n® - CEP: 69.301-380 - Boa Vista-RR - Brasil GOVERNO DO POVO Fone/Fax: (95) 21217930 / 21217932 - RORAIMA - bennyson Alhan . 2001/2016 12.30:35
 
-SEÇÃOI Adicional de interiorização
+"Amazönia: Patrimônio dos Brasileiros" vantagens pessoais ou de qualquer outra natureza, não poderão exceder o subsídio mensal, em espécie, do Governador do Estado.
+
+**Parágrafo único.** No mínimo 20% dos cargos Comissionados serão exercidos exclusivamente por servidores ocupantes de cargos efetivos e por aqueles declarados estáveis, bem como os cargos comissionados, em igual percentual, os quais se destinam apenas às atribuições de direção, chefia e assessoramento, a serem regulamentados por meio de Decreto do Chefe do Executivo.
+
+##### SEÇÃO I Adicional de interiorização
 
 **Art. 33.** O servidor efetivo que exerce suas funções, a interesse da Administração Pública, em municípios do interior do Estado de Roraima, fará jus a uma verba indenizatória mensal de interiorização, conforme os seguintes percentuais:
 
-1 10% (dez por cento) incidente sobre o vencimento básico, para os servidores que exercem suas funções nos municípios localizados até 100 km de distância do município de Boa Vista;
+I - 10% (dez por cento) incidente sobre o vencimento básico, para os servidores que exercem suas funções nos municípios localizados até 100 km de distância do município de Boa Vista;
 
-11 15qü(quinze por cento) incidente sobre o vencimento básico, para os servidores que exercem suas funções nos municípios localizados entre 101 km e 200 km de distância do município de Boa Vista; e
+II - 15% (quinze por cento) incidente sobre o vencimento básico, para os servidores que exercem suas funções nos municípios localizados entre 101 km e 200 km de distância do município de Boa Vista; e
 
-111 20 %a(vinte por cento) incidente sobre o vencimento básico, para os servidores que exercem suas funções nos municípios localizados a mais de 200 km de distância do município de Boa Vista
+III - 20 % (vinte por cento) incidente sobre o vencimento básico, para os servidores que exercem suas funções nos municípios localizados a mais de 200 km de distância do município de Boa Vista.
 
-$l' No caso de criação de novos municípios, o servidor efetivo fará ./zzsà verba indenizatória de interiorização no percentual do município do qual o novo se originou. $2' Os efeitos pecuniários do Adicional de Interiorização cessarão quando o servidor for removido para a capital do Estado.
+**§1°** No caso de criação de novos municípios, o servidor efetivo fará jus à verba indenizatória de interiorização no percentual do município do qual o novo se originou.
 
-SEçÃo n Ajuda de custo
+**§2°** Os efeitos pecuniários do Adicional de Interiorização cessarão quando o servidor for removido para a capital do Estado.
 
-**Art. 34.** A ajuda de custo se destinaa compensaras despesasde instalaçãodo servidor que, no interesse do serviço, passar a ter exercício em nova sede, com mudança de
+##### SEÇÃO II Ajuda de custo
 
-Praça do Centro Cívico s/no- CEP: 69.30 1-380 -Boa Vista-RR Brasil E-mail.:gabinete@gabgov.rr.gov.br Fine/Fax:(95) 21217930/21217932 Dennyson.Athan - 22/01/201612:39:35
+**Art. 34.** A ajuda de custo se destina a compensar as despesas de instalação do servidor que, no interesse do serviço, passar a ter exercício em nova sede, com mudança de
 
-Ama:zunia: P8tHm&niódõs Brasileiros"
+Palácio Senador Hélio Campos
 
-domicílio, com permanênciade, no mínimo,12(doze) meses, vedado o duplo pagamentode indenização a qualquer tempo no caso de o(a) cônjuge ou companheiro(a), que detenha também a condição de servidor, vier a ter exercício na mesma sede.
+Praça do Centro Cívico s/n° - CEP: 69.301-380 - Boa Vista-RR - Brasil GOVERNO DO POVO Fone/Fax: (95) 21217930 / 21217932 - RORAIMA - Dennyson.Athan - 22/01/2016 12:39:35
 
-$lo A ajuda de custo será calculada sobre a remuneração do servidor, conforme se dispuser em regulamento, não podendo exceder a importância correspondente a 03 (três) meses. $2' Caso o servidor retorne para a sede de sua lotação de origem, no interesse da administração, também fará./u.ç ao recebimento do benefício.
+domicílio, com permanência de, no mínimo, 12(doze) meses, vedado o duplo pagamento de indenização a qualquer tempo no caso de o(a) cônjuge ou companheiro(a), que detenha também a condição de servidor, vier a ter exercício na mesma sede.
 
-SEÇAO lll Auxílio Pré-escolar
+**§1°** A ajuda de custo será calculada sobre a remuneração do servidor, conforme se dispuser em regulamento, não podendo exceder a importância correspondente a 03 (três) meses.
 
-**Art. 35.** rl'Z7UZ)Oy l (rEZH00y n rr;zzuooy m (rETHDoy
+**§2°** Caso o servidor retorne para a sede de sua lotação de origem, no interesse da administração, também fará jus ao recebimento do benefício.
 
-#### CAPÍTULO Vll DA IMPLEMENTAÇÃO DO PLANO DE CARGOS E SALÁRIOS
+##### SEÇÃO III Auxílio Pré-escolar
 
-**Art. 36.** A implementaçãoe a gestãodo Plano de Cargos, Carreiras e Remunerações PCCR de que trataestaLei compete à Secretaria de Estadoda GestãoEstratégica e Administração, cabendo-lhe:
+**Art. 35.** (VETADO)
 
-1 -- fixar as diretrizes operacionais e implementar os programas, sistemas e subsistemas de que trata esta Lei, incluindo o detalhamento dos procedimentos da Avaliação Especial de Desempenho e da Avaliação Periódica de Desempenho; 11-- manter atualizadas as especificações dos cargos;
+I - (VETADO)
 
-111-- detalhar, com base no quadro quantitativo de pessoal, o planejamento e a gestão de pessoas, incluindo a alocação e lotação dos recursos humanos, a progressão e a movimentação de pessoal
+II - (VETADO)
 
-IV -- promover a lotação regular e sistemáticados servidores nos diversos órgãos e unidades da Administração Direta do Poder Executivo; q :7
+III - (VETADO)
 
-Praça do Centro Cívico s/no- CEP: 69.301-380 -Boa Vista-RR Brasal E-mail.:gabínete@gabgov.rr.gov.br Fine/Fax:(95) 21217930/ 21217932 Dennyson.Athan - 22/01/201612:39:35
+#### CAPÍTULO VII DA IMPLEMENTAÇÃO DO PLANO DE CARGOS E SALÁRIOS
 
-Am zõníâ: Põtrímânío do 8rasiléit'os
+**Art. 36.** A implementação e a gestão do Plano de Cargos, Carreiras e Remunerações - PCCR de que trata esta Lei compete à Secretaria de Estado da Gestão Estratégica e Administração, cabendo-lhe:
 
-V -- adotar as seguintes diretrizes gerenciais:
+I - fixar as diretrizes operacionais e implementar os programas, sistemas e subsistemas de que trata esta Lei, incluindo o detalhamento dos procedimentos da Avaliação Especial de Desempenho e da Avaliação Periódica de Desempenho;
 
-a) implementaçãoe operacionalização de um CttdastroCentral de Recursos Humanos abrangendo todo o Poder Executivo;
+II - manter atualizadas as especificações dos cargos;
+
+III - detalhar, com base no quadro quantitativo de pessoal, o planejamento e a gestão de pessoas, incluindo a alocação e lotação dos recursos humanos, a progressão e a movimentação de pessoal;
+
+IV - promover a lotação regular e sistemática dos servidores nos diversos órgãos e unidades da Administração Direta do Poder Executivo;
+
+Palácio Senador Hélio Campos
+
+Praça do Centro Cívico s/n° - CEP: 69.301-380 -Boa Vista-RR - Brasil
+
+E-mail.:gabinete @gabgov.rr.gov.br
+
+OVERN
+
+Fone/Fax: (95) 21217930 21217932
+
+- RORAIMA - mason Athan 22/01/2016 17-30.
+
+Leer
+
+ESTADO DE RORAIMA
+
+"Amazônia: Patrimônio dos Brasileiros"
+
+V - adotar as seguintes diretrizes gerenciais:
+
+a) implementação e operacionalização de um Cadastro Central de Recursos Humanos abrangendo todo o Poder Executivo;
 
 b) estudo das propostas de criação, transformação e extinção de cargos e funções de qualquer natureza; e
 
 c) promoção dos direitos, vantagens e deveres dos servidores, bem como sua auditoria e controle.
 
-#### CAPÍTULO Vlll DAS DISPOSIÇÕES FINAIS
+#### CAPÍTULO VIII DAS DISPOSIÇÕES FINAIS
 
-**Art. 37.** Ficam asseguradosaos servidores efetivos atuais e em cargos em extinção os direitos previstos na Lei Do 392/2003, em especial os referentes à progressão horizontal e verticaldevidos até a data da publicação desta Lei.
+**Art. 37.** Ficam assegurados aos servidores efetivos atuais e em cargos em extinção os direitos previstos na Lei n° 392/2003, em especial os referentes à progressão horizontal e verticaldevidos até a data da publicação desta Lei.
 
-**Art. 38.** Os Grupos Ocupacionaisque integramo QuadroGeral de Pessoaldo Poder Executivo do Estado de Roraima são:
+**Art. 38.** Os Grupos Ocupacionais que integram o Quadro Geral de Pessoal do Poder Executivo do Estado de Roraima são:
 
-l Administraçãoe PlanejamentoAPL; 11--Administraçãoe PlanejamentoEscolar --APE; 111-- Copa, Alimentação e Merenda-- CAM;
+1- Administração e Planejamento - APL;
 
-IV --Infraestrutura-- INF;
+II - Administração e Planejamento Escolar - APE;
 
-V -- Saúde e Bem-Estar Social -- SBE; e
+III - Copa, Alimentação e Merenda - CAM;
 
-Vl-- Técnico Profissional-- TCP.
+IV - Infraestrutura-INF;
+
+V - Saúde e Bem-Estar Social - SBE; e
+
+VI- Técnico Profissional - TCP.
 
 **Art. 39.** Os servidores efetivos membros de Conselhos e Comissões terão direito à adequação do horário de trabalho para cumprimento da jornada, sendo considerada de efetivo exercíciopara os servidores ativos e os de cargos em extinção.
 
-**Art. 40.** O servidor efetivo do Quadro Geral do Estado, quando designadopara o exercício de cargo comissionado, perceberá o vencimento do cargo efetivo acrescido de 80% do Z)--- valor do cargo comissionado. /CD oX
+**Art. 40.** O servidor efetivo do Quadro Geral do Estado, quando designado para o exercício de cargo comissionado, perceberá o vencimento do cargo efetivo acrescido de 80% do A- 100%
 
-Praça do Centro Cívico s/Qo- CEP: 69.301-380 -Boa Vista-RR Brasil E-mail.:gabincte@gabgov.rr.gov.br cone/Fax:(95) 21217930/ 21217932 Dennyson.Athan - 22/01/20 16 12:39:35
+valor do cargo comissionado.
 
-Amaz6nia:P tímõttio d6s Br siteiros
+Palácio Senador Hélio Campo
 
-**Art. 41.** Os efeitos financeiros do enquadramento dos servidores nesta Lei dar-se-á em 03 (três) parcelas escalonadas por 03 (três) anos, na seguinte forma 1 1/3(um terço), a partir de I' de janeiro de 2016; 11 1/3(um terço), a partir de I' de janeiro de 2017, e 111 1/3 (um terço), a partir de I' de janeiro de 2018.
+raça do Centro Cívico s/n° - CEP: 69.301-380 - Boa Vista-RR - Bras GOVERNO Do POVO Fone/Fax: (95) 21217930 / 21217932 - RORAIMA -
 
-**Parágrafo único.** Incidirão sobre todas as Tabelas Financeiras do escalonamentoos reajustes anuais ocorrentes na data base da categoria
+Dennyson. Alhan - 2001/2016 12:30-35
 
-**Art. 42.** São anexos desta Lei [ Anexo 1: Quadro Gera] de Pessoa] do Poder Executivo do Estado de Roraima assim organizado:
+**Art. 41.** Os efeitos financeiros do enquadramento dos servidores nesta Lei dar-se-á em 03 (três) parcelas escalonadas por 03 (três) anos, na seguinte forma:
 
-a) Tabela l cargos de nível superior, com as respectivas classes, referência inicial e final, grupo ocupacional, quantitativo de vagas e de vagas ocupadas;
+1 - 1/3 (um terço), a partir de 1º de janeiro de 2016;
 
-b) Tabela ll cargos de nível médio, com as respectivas classes, referência inicial e final, grupos ocupacionais, quantitativo de vagas e de vagas ocupadas;
+II - 1/3 (um terço), a partir de 1º de janeiro de 2017, e
 
-c) Tabela 11] cargos de nível básico, com as respectivas classes, referência inicial e final, grupos ocupacionais e quantitativos de vagas e de vagas ocupadas, inclusive se cargo isolado; e
+III - 1/3 (um terço), a partir de 1º de janeiro de 2018.
 
-d) Tabela IV cargos de nível básico em extinção, com as respectivas classes, referência inicial e final, grupos ocupacionaise quantitativosde vagas e de vagas ocupadas, inclusive se cargo isolado.
+**Parágrafo único.** Incidirão sobre todas as Tabelas Financeiras do escalonamento os reajustes anuais ocorrentes na data base da categoria.
 
-11-- Anexo 11:requisitos necessários para a investidura e atribuições genéricas dos cargos do Quadro Geral de Pessoal do Poder Executivo
+**Art. 42.** São anexos desta Lei:
 
-a) Tabela l cargos de nível superior CNS;
+I - Anexo I: Quadro Geral de Pessoal do Poder Executivo do Estado de Roraima, assim organizado:
 
-b) Tabela ll cargos de nível médio CNM;
+a) Tabela 1 - cargos de nível superior, com as respectivas classes, referência inicial e final, grupo ocupacional, quantitativo de vagas e de vagas ocupadas;
 
-c) Tabela 111 cargos de nível básico CNB; e
+b) Tabela II - cargos de nível médio, com as respectivas classes, referência inicial e final, grupos ocupacionais, quantitativo de vagas e de vagas ocupadas;
 
-d) Tabela IV cargos em extinção CET 111-- Anexo 111:Tabela Financeira, composta pelos Vencimentos Básicos dos Cargos do Quadro Geral de Pessoal, para jornada de trabalho de 40h(quarentahoras) semanais, conforme a seguinte divisão:
+c) Tabela III- cargos de nível básico, com as respectivas classes, referência inicial e final, grupos ocupacionais e quantitativos de vagas e de vagas ocupadas, inclusive se cargo isolado; e
 
-a) tabela Financeira Nível Superior l-A;
+d) Tabela IV - cargos de nível básico em extinção, com as respectivas classes, referência inicial e final, grupos ocupacionais e quantitativos de vagas e de vagas ocupadas, inclusive se cargo isolado.
 
-h# Praça do Centro
+II - Anexo II: requisitos necessários para a investidura e atribuições genéricas dos cargos do Quadro Geral de Pessoal do Poder Executivo:
 
-Cívico s/Ro - CEP: 69.30 1-380 -Boa Vista-RR E-mail.:gabinete@gabgov.rr.gov.br Fone/Fax:(95) 212]7930/ 21217932 -- Brasa
+a) Tabela I - cargos de nível superior - CNS;
+
+b) Tabela II - cargos de nível médio - CNM;
+
+c) Tabela III - cargos de nível básico - CNB; e
+
+d) Tabela IV - cargos em extinção - CET.
+
+III - Anexo III: Tabela Financeira, composta pelos Vencimentos Básicos dos Cargos do Quadro Geral de Pessoal, para jornada de trabalho de 40h(quarenta horas) semanais, conforme a seguinte divisão:
+
+| a) Tabela Financeira Nível Superior I-A; | se |
+|---|---|
+| Palácio Senador Hélio Campos |  |
+| A Praça do Centro Cívico s/n° - CEP: 69.301-380 -Boa Vista-RR - Brasil |  |
+| GOVERNO E-mail.:gabinete @gabgov.rr.gov.br |  |
+| DO POVO Fone/Fax: (95) 21217930 / 21217932 |  |
+
+- RORAIMA -
+
+Dennyson. Athan - 22/01/2016 12:39:35
+
+b) Tabela Financeira Nível Médio II-A;
+
+c) Tabela Financeira Nível Médio II-B;
+
+d) Tabela Financeira Nível Médio II-C;
+
+e) Tabela Financeira Nível Básico III-A;
+
+f) Tabela financeira Nível Básico III-B;
+
+g) Tabela Financeira Nível Básico em Extinção III-C;
+
+h) Tabela Financeira Nível Básico em Extinção III-D;
+
+i) Tabela Financeira Nível Básico em Extinção III-E;
+
+IV - Tabela Financeira de Escalonamento dos Vencimentos conforme a seguinte divisão:
+
+a) Tabela Financeira de Escalonamento Nível Superior I-A;
+
+b) Tabela Financeira de Escalonamento Nível Médio II-A;
+
+c) Tabela Financeira de Escalonamento Nível Médio II-B;
+
+d) Tabela Financeira de Escalonamento Nível Médio II-C;
+
+e) Tabela Financeira de Escalonamento Nível Básico III-A;
+
+1) Tabela Financeira de Escalonamento Nível Básico III-B;
+
+g) Tabela Financeira de Escalonamento Nível Básico em Extinção III-C;
+
+h) Tabela Financeira de Escalonamento Nível Básico em Extinção III-D; e
+
+i) Tabela Financeira de Escalonamento Nível Básico em Extinção III-E.
+
+**Art. 43.** Ficam revogadas as disposições em contrário da Lei Estadual n° 392, de 14 de agosto de 2003 e da Lei n° 068, de 18 de abril de 1994, os artigos 6º-A ao 10 da Lei n° 908, de 3 de junho de 2013 e a Lei n° 909, de 3 de junho de 2013, no que se refere aos cargos dispostos nesta Lei.
+
+Parágrafo único.Fica ressalvado o direito aos ocupantes dos cargos efetivos de Arquiteto, Engenheiro, Geógrafo, Geólogo, Médico Veterinário e Zootecnista, conforme alteração dada pela Lei nº631, de 28 de dezembro de 2007; aos dos cargos de Eletrotécnico, Topógrafo,Economistas, Estatísticos e Técnicos em: Edificação, Eletrônica, Agrimensura, Estrada, Mecânica, Laboratório de Solo, Refrigeração, Segurança de Trabalho e Telecomunicações, de acordo com a alteração da Lei n° 961, de 28 de janeiro de 2014, e,ainda, aos Médicos,o disposto na Lei Estadual n° 392/2003.
+
+Palácio Senador Hélio Campos
+
+Praça do Centro Cívico s/n° - CEP: 69.301-380 -Boa Vista-RR - Brasil
+
+E-mail.:gabinete @gabgov.rr.gov.br
+
+VER DOI Fone/Fax: (95) 21217930 / 21217932 - RORAIMA - Dennyson. Athan - 22/01/2016 12:39:35
+
+**Art. 44.** As despesas decorrentes da aplicação desta Lei correrão à conta de dotação
+
+orçamentária própria do Poder Executivo.
+
+**Art. 45.** Esta Lei entra em vigor a partir de 1º de janeiro de 2016.
+
+Palácio Senador Hélio Campos, 08 de janeiro de 2016.
+
+tampe
+
+SUELY CAMPOS
+
+Governadora do Fado de Roraima
+
+Palácio Senador Hélio Campos
+
+Praça do Centro Cívico s/n° - CEP: 69.301-380 -Boa Vista-RR - Brasil E-mail.:gabinete @gabgov.rr.gov.br
+
+VER DOT Fone/Fax: (95) 21217930/21217932 - RORAIMA - bennyson Allan - 22/01/2016 12:39:35
+
+ANEXO I DA LEI N° 1032/2016
+
+QUANTITATIVO DE VAGAS DO QUADRO GERAL DE PESSOAL
+
+DO PODER EXECUTIVO DO ESTADO DE RORAIMA
+
+TABELA I
+
+CARGOS DE NÍVEL SUPERIOR - CLASSE - REFERÊNCIA INICIAL E FINAL
+
+GRUPO OCUPACIONAL - QUANTITATIVO DE VAGAS
+
+|  |  | REF. | REF. |  |  | QUANT. |
+|---|---|---|---|---|---|---|
+| CARGO | CLASSE |  |  | INICIAL FINAL G.O. QUANT |  | OCUP. |
+|  | A | 1 | 7 |  |  |  |
+|  | B | 1 | 7 |  |  |  |
+| Administrador |  | 1 |  | APL | 70 | 63 |
+|  | D | 1 |  |  |  |  |
+|  | E | 1 |  |  |  |  |
+|  | A | 1 |  |  |  |  |
+|  | B | 1 |  |  |  |  |
+| Administrador de Banco de Dados | C | 1 | 7 | TCP | 3 | 00 |
+|  | D | 1 |  |  |  |  |
+|  | E | 1 |  |  |  |  |
+|  | A | 1 | 7 |  |  |  |
+|  |  | 1 |  |  |  |  |
+| Administrador de Rede de Dados | C | 1 | 7 | TCP | 3 | 00 |
+|  | D | 1 | 7 |  |  |  |
+|  | E |  |  |  |  |  |
+|  |  | н ч |  |  |  |  |
+|  | A |  |  |  |  |  |
+|  | B | 1 |  |  |  |  |
+|  |  |  |  | APL |  |  |
+| Analista de Comunicação Social | C | 1 |  | TCP | 35 | 14 |
+|  | D |  | 7 |  |  |  |
+|  | E |  | 7 |  |  |  |
+|  | A |  |  |  |  |  |
+|  | B |  |  |  |  |  |
+| Analista de Recursos Humanos | C | 1 | 7 | APL | 27 | 22 |
+|  | D | 1 |  |  |  |  |
+|  | E | 1 | 7 |  |  |  |
+|  | A | 1 | 7 |  |  |  |
+|  | B | 1 |  |  |  |  |
+| Analista de Sistemas | C | 1 | 7 | TCP |  | 11 |
+|  | D | 1 |  |  |  |  |
+|  | E | 1 | 7 |  |  |  |
+|  | A |  |  |  |  |  |
+| Analista de Suporte |  | 1 | 7 | TCP | 12 | 00 |
+
+1 7
+
+Palácio Senador Hélio Campos
+
+Praça do Centro Cívico s/n° - CEP: 69.301-380 - Boa Vista-RR - Brasil OVERN • POV Fone/Fax: (95) 21217930 / 21217932 - RORAMA - Dennyson. Athan - 22/01/2016 12:39:35
+
+|  |  | REF. | REF. |  |  | QUANT. |
+|---|---|---|---|---|---|---|
+| CARGO | CLASSE |  |  | G.O. QUANT |  |  |
+|  |  | INICIAL FINAL |  |  |  | OCUP. |
+|  | D | 1 | 7 |  |  |  |
+|  | E | 9 | 7 |  |  |  |
+|  | A | 1 |  |  |  |  |
+|  | B | 1 | 7 |  |  |  |
+|  |  |  |  | APL |  |  |
+| Analista Educacional | C | 1 | 7 | TCP | 201 | 71 |
+|  | D | 1 | 7 |  |  |  |
+|  | E | 1 | 7 |  |  |  |
+|  | A | 1 |  |  |  |  |
+|  | B | 1 | 7 |  |  |  |
+| Analista Técnico Administrativo | C | 1 |  | APL | 14 | 12 |
+|  | D | 1 | 7 |  |  |  |
+|  | E | 1 |  |  |  |  |
+|  | A | 1 |  |  |  |  |
+|  | B | 1 |  |  |  |  |
+| Analista Técnico de Turismo | C |  |  | TCP | 07 | 05 |
+|  | D | 1 |  |  |  |  |
+|  | E | 1 |  |  |  |  |
+|  | A | 1 |  |  |  |  |
+|  | B |  |  |  |  |  |
+|  |  |  |  | APL |  |  |
+| Antropólogo | C | 1 |  | TCP | 07 | 03 |
+|  | D |  | 7 |  |  |  |
+|  | E | 1 | 7 |  |  |  |
+|  | A |  |  |  |  |  |
+|  | B |  |  |  |  |  |
+| Bibliotecário | C |  |  | TCP | 07 | 01 |
+|  | D | 1 |  |  |  |  |
+|  | E |  |  |  |  |  |
+|  | A | 1 |  |  |  |  |
+|  |  | 1 |  |  |  |  |
+|  |  |  |  | APL |  |  |
+| Contador | C | 1 |  | TCP | 60 | 32 |
+|  | D | 1 | 7 |  |  |  |
+|  | E | 1 |  |  |  |  |
+|  | A | 1 | 7 |  |  |  |
+|  | B | 1 | 7 |  |  |  |
+| Desenvolvedor de Software |  | 1 |  | TCP | 12 | 00 |
+|  | D | 1 | 7 |  |  |  |
+|  | E | 1 |  |  |  |  |
+|  | A | 1 |  |  |  |  |
+| Físico |  | 1 | 7 | TCP | 03 |  |
+|  | C | 1 | 7 |  |  |  |
+|  | Palácio Senador Hélio Campos |  |  |  |  |  |
+| ArIl |  |  |  | Praça do Centro Cívico s/n° - CEP: 69.301-380 -Boa Vista-RR - Brasil |  |  |
+| 00 POVO | Fone/Fax: (95) 21217930/21217932 |  |  |  |  |  |
+| - RORAIMA - | Dennysan.Athan - 22801/2016 12:39:35 |  |  |  |  |  |
+
+| CARGO | CLASSE | REF. | REF. | G.O. QUANT QUANT. |  |  |
+|---|---|---|---|---|---|---|
+|  |  | INICIAL FINAL |  |  |  | OCUP. |
+|  | D | 1 | 7 |  |  |  |
+|  | E | 1 | 7 |  |  |  |
+|  | A | 1 | 7 |  |  |  |
+|  | B | 1 | 7 |  |  |  |
+| Historiador | C | 1 | 7 | TCP | 04 | 01 |
+|  |  |  |  | APL |  |  |
+|  | D |  | 7 |  |  |  |
+|  | E | 1 | 7 |  |  |  |
+|  | A | 1 |  |  |  |  |
+|  |  | 1 | 7 |  |  |  |
+| Implementador de Software | C |  | 7 | TCP | 10 | 00 |
+|  | D |  | 7 |  |  |  |
+|  | E | 1 | 7 |  |  |  |
+|  | A | 1 |  |  |  |  |
+|  | B |  | 7 |  |  |  |
+| Matemático |  | 1 |  | APL | 07 |  |
+|  |  |  |  | TCP |  |  |
+|  |  | 1 | 7 |  |  |  |
+|  | E | 1 |  |  |  |  |
+|  |  | 1 |  |  |  |  |
+|  | B | 1 |  |  |  |  |
+| Pedagogo |  | 1 |  | APL | 07 |  |
+|  |  |  |  | TCP |  |  |
+|  |  | 1 | 7 |  |  |  |
+|  |  | 1 |  |  |  |  |
+|  | A | 1 |  |  |  |  |
+|  | B |  |  |  |  |  |
+| Revisor | C |  |  | APL | 07 | 04 |
+|  |  |  |  | TCP |  |  |
+|  | D |  |  |  |  |  |
+|  | E |  |  |  |  |  |
+|  | A | 1 |  |  |  |  |
+|  | B | 1 |  |  |  |  |
+| Secretário Executivo | C | 1 |  | APL | 40 |  |
+|  |  |  |  | TCP |  |  |
+|  | D |  | 7 |  |  |  |
+|  | E | 1 |  |  |  |  |
+|  | A | 1 | 7 |  |  |  |
+|  |  | 1 | 7 |  |  |  |
+| Secretário-Executivo Bilíngue | C | 1 | 7 | APL | 40 | 00 |
+|  |  |  |  | TCP |  |  |
+|  | D | 1 | 7 |  |  |  |
+|  | E | 1 |  |  |  |  |
+|  | A | 1 | 7 |  |  |  |
+|  |  |  |  | APL |  |  |
+| Sociólogo |  | 1 | 7 |  | 07 | 04 |
+|  |  |  |  | TCP |  |  |
+|  | C | 1 | 7 |  |  |  |
+
+Palácio Senador Hélio Campos
+
+raça do Centro Cívico s/n° - CEP: 69.301-380 - Boa Vista-RR - Bras GOVERNC Do POVO Fone/Fax: (95) 21217930 / 21217932 - RORAIMA -
 
 Dennyson.Athan - 22/01/2016 12:39:35
 
-Am8z8nfâ: Pàtrfmõ io dó$ Br8sile ms
+| REF. | REF. | QUANT. |
+|---|---|---|
+| CARGO CLASSE |  | G.O. QUANT |
+|  | INICIAL FINAL | OCUP. |
+| D 1 | 7 |  |
+| E 1 | 7 |  |
+| TOTAL |  | 426 153 |
+
+TABELA II
+
+CARGOS DE NÍVEL MÉDIO - CLASSE - REFERÊNCIA INICIAL E FINAL
+
+GRUPO OCUPACIONAL - QUANTITATIVO DE VAGAS
+
+|  |  | REF. | REF. |  |  | QUANT. |
+|---|---|---|---|---|---|---|
+| CARGO |  |  |  | CLASSE INICIAL FINAL G.O. QUANT. |  | OCUP. |
+|  | A | 1 | 9 |  |  |  |
+|  | B | 1 | 9 |  |  |  |
+| Agente de Comunicação Social | C | 1 | 9 | APL | 25 | 12 |
+|  | D | 1 |  |  |  |  |
+|  | E | 1 |  |  |  |  |
+|  | A | 1 |  |  |  |  |
+|  | B | 1 | 9 |  |  |  |
+| Agente Sócio-Geriátrico | C | 1 | 9 | SBE | 86 | 08 |
+|  | D | 1 |  |  |  |  |
+|  | E | 1 |  |  |  |  |
+|  | A | 1 |  |  |  |  |
+|  |  | 1 |  |  |  |  |
+| Agente Sócio-Instrutor | C | 1 |  | SBE | 218 | 106 |
+|  | D | 1 |  |  |  |  |
+|  | E | 1 |  |  |  |  |
+|  | A | 1 | 9 |  |  |  |
+|  |  | 1 |  |  |  |  |
+| Agente Sócio-Orientador | C | 1 | 9 | SBE | 400 | 114 |
+|  | D | 1 |  |  |  |  |
+|  | E | 1 |  |  |  |  |
+|  | A | 1 |  |  |  |  |
+|  | B | 1 |  |  |  |  |
+| Almoxarife | C | 1 |  | APL | 32 | 28 |
+|  | A | 1 |  |  |  |  |
+|  | B | 1 |  |  |  |  |
+| Artesão | C | 1 |  | APL | 06 | 04 |
+|  | D | 1 | 9 |  |  |  |
+|  | E | 1 | 9 |  |  |  |
+
+Palácio Senador Hélio Campos
+
+Praça do Centro Cívico s/n° - CEP: 69.301-380 -Boa Vista-RR - Brasil VERI POV Fone Fax: (95) 21217930 / 21217932 - RORAIMA - Dennyson.Athan - 22/01/2016 12:39:35
+
+|  |  | REF. | REF. |  |  | QUANT. |
+|---|---|---|---|---|---|---|
+| CARGO | CLASSE |  |  | G.O. QUANT. |  |  |
+|  |  |  | INICIAL FINAL |  |  | OCUP. |
+|  | A | 1 | 9 |  |  |  |
+|  | B | 1 | 9 |  |  |  |
+| Assistente Administrativo |  |  | 9 | APL | 1.348 | 806 |
+|  | D | 1 |  |  |  |  |
+|  | E |  |  |  |  |  |
+|  | A | 1 |  |  |  |  |
+|  | B | 1 |  |  |  |  |
+| Desenhista |  | 1 |  | APL | 07 | 03 |
+|  | D | 1 | 9 |  |  |  |
+|  | E | 1 |  |  |  |  |
+|  | A | 1 |  |  |  |  |
+|  |  |  | 000 |  |  |  |
+|  | B | 1 |  |  |  |  |
+| Programador de Microcomputador | C | 1 | 9 | APL | 42 | 08 |
+|  | D | 1 | 9 |  |  |  |
+|  | E | 1 | 9 |  |  |  |
+|  | A | 1 | 9 |  |  |  |
+|  | B | 1 | 9 |  |  |  |
+| Secretário de Escola | C | 1 | 9 | APE | 80 | 62 |
+|  | D | 1 | 9 |  |  |  |
+|  | E | 1 | 9 |  |  |  |
+|  | A | 1 | 9 |  |  |  |
+|  | B | 1 |  |  |  |  |
+| Técnico em Contabilidade | C | 1 | 9 | APL | 42 | 22 |
+|  | D | 1 |  |  |  |  |
+|  | E | 1 | 9 |  |  |  |
+|  | A | 1 |  |  |  |  |
+|  | B |  | 9 |  |  |  |
+| Técnico em Infraestrutura de |  |  |  |  |  |  |
+|  |  | 1 | 9 | TCP | 05 | 0 |
+| Tecnologia de Informação |  |  |  |  |  |  |
+|  | D | 1 | 9 |  |  |  |
+|  | E | 1 | 9 |  |  |  |
+|  | A | 1 | 9 |  |  |  |
+|  | B | 1 |  |  |  |  |
+| Técnico em Secretariado | C | 1 |  | INF | 30 | 23 |
+|  | D | 1 |  |  |  |  |
+|  | E | 1 | 9 |  |  |  |
+|  | A | 1 |  |  |  |  |
+|  | B | 1 |  |  |  |  |
+| Técnico em Turismo | C | 1 | 9 | APL | 40 | 09 |
+|  | D | 1 | 9 |  |  |  |
+|  | E | 1 | 9 |  |  |  |
+
+Palácio Senador Hélio Campos
+
+Praça do Centro Cívico s/n° - CEP: 69.301-380 -Boa Vista-RR - Brasil VER
 
-b) Tabela Financeira Nível Médio ll-A;
+Fone/Fax: (95) 21217930 / 21217932
 
-c) Tabela Financeira Nível Médio ll-B;
+- RORAIMA - Dennyson.Athan - 22/01/2016 12:39:35|
 
-d) Tabela Financeira Nível Médio ll-C;
+| REF. | REF. | QUANT. |
+|---|---|---|
+| CARGO CLASSE |  | G.O. QUANT. |
+|  | INICIAL FINAL | OCUP. |
+| TOTAL |  | 2.361 1.205 |
 
-e) Tabela Financeira Nível Básico lll-A
+TABELA III
 
-f) Tabela financeira Nível Básico lll-B;
+CARGOS DE NÍVEL BÁSICO - CLASSES - REFERÊNCIA INICIAL E FINAL
 
-g) Tabela Financeira Nível Básico em Extinção lll-C;
+GRUPO OCUPACIONAL - QUANTITATIVO DE VAGAS
 
-h) Tabela Financeira Nível Básico em Extinção lll-D;
+|  | REF. REF. |  |  | QUANT. |
+|---|---|---|---|---|
+| CARGO | CLASSE |  | G.O. QUANT. |  |
+|  | INICIAL FINAL |  |  | OCUP. |
+|  | A 1 9 |  |  |  |
+|  | B |  |  |  |
+| Artífice | 9 | INF | 210 | 82 |
 
-i) Tabela Financeira Nível Básico em Extinção lll-E;
+D E 1 1
 
-IV - Tabela Financeira de Escalonamento dos Vencimentos conforme a seguinte divisão
+Artesão 1 INF UA 1 1 9 ш < 1 9 1 9
 
-a) Tabela Financeira de Escalonamento Nível Superior l-A;
+| Operador de Rádio | 1 | 9 | INF | 15 | 04 |
+|---|---|---|---|---|---|
+|  | U A |  |  |  |  |
+|  | 1 | 9 |  |  |  |
+|  | 1 | 9 |  |  |  |
+|  | A 1 | 9 |  |  |  |
+|  | B | 9 |  |  |  |
+| Piloto Prático de Navegação | C |  | INF | 02 | 02 |
+|  | 1 |  |  |  |  |
+|  | E 1 | 9 |  |  |  |
+| TOTAL |  |  |  | 227 | 88 |
 
-b) Tabela Financeira de Escalonamento Nível Médio ll-A;
+Palácio Senador Hélio Campos
 
-c) Tabela Financeira de Escalonamento Nível Médio ll-B;
+Praça do Centro Cívico s/n° - CEP: 69.301-380 - Boa Vista-RR - Brasil VERI pOV Fone/Fax: (95) 21217930 / 21217932 - RORAIMA - Dennyson.Athan - 22/01/2015 12:39:35
 
-d) Tabela Financeim de Escalonamento Nível Médio ll-C;
+TABELA IV
 
-e) Tabela Financeira de Escalonamento Nível Básico lll-A
+CARGOS EM EXTINÇÃO - CLASSE- REFERÊNCIA INICIAL E FINAL
 
-f) Tabela Financeira de Escalonamento Nível Básico lll-B;
+GRUPO OCUPACIONAL - QUANTITATIVO DE VAGAS
 
-g) Tabela Financeira de Escalonamento Nível Básico em Extinção lll-C
+| CARGO | CLASSE | REF. | REF. | G.O. | QUANT. QUANT. |
+|---|---|---|---|---|---|
+|  | ÚNICA INICIAL FINAL |  |  |  | OCUP. |
+|  |  | 1 | 9 |  |  |
+|  |  | 1 |  | APL |  |
+| Auxiliar Administrativo |  |  |  | INF | 428 145 |
+|  | D | 1 |  | CAM |  |
+|  |  | 1 |  |  |  |
+|  |  | 1 |  |  |  |
 
-h) Tabela Financeira de Escalonamento Nível Básico em Extinção lll-D e
+APL 0 0
 
-i) Tabela Financeira de Escalonamento Nível Básico em Extinção lll-E
+Auxiliar de Serviços Gerais SBE 1.217 986 INF
 
-**Art. 43.** Ficam revogadas as disposições em contrário da Lei Estadual n' 392, de 14 de agosto de 2003 e da Lei n' 068, de 18 de abril de 1994, os artigos 6o-A ao 10 da Lei n' 908, de 3 de junho de 2013 e a Lei n' 909, de 3 de junho de 2013, no que se refere aos cargos dispostos nesta Lei
+9 9
 
-Parágrafo único.Fica ressalvadoo direito aos ocupantesdos cargos efetivosde Arquiteto, Engenheiro, Geógraílo, Geólogo, Médico Veterinário e Zootecnista, conforme alteração dada pela Lei n'631, de 28 de dezembro de 2007; aos dos cargos de Eletrotécnico, Topógrafo,Economistas, Estatísticos e Técnicos em: Edificação, Eletrânica, Agrimensura, Estrada, Mecânica, Laboratório de Solo, Refrigeração, Segurança de Trabalho e Telecomunicações, de acordo com a alteração da Lei n' 961, de 28 de janeiro de 2014, e,ainda, aos Médicos,o disposto na
+Cozinheiro 1 9 CAM 103 88 1 9 1 9 1 9 1
 
-Lei EstadualDo392/2003. (-. ,,=7'
+Garçom 9 CAM 16 08 H H- 9
 
-Z /
+1 9
 
-h« Palácio Senador Hélio Campos Praçado Centro Cívico s/no- CEP: 69.301-380 -Boa Vista-RR - Brasa E-mail.:gabinete@gabgov.rr.gov.br Fine/Fax:(95) 21217930/21217932 l)e y Acha rí)1/2(] 12:39:35
+Merendeiro 1 CAM 387 315
 
-:AmâzâNâ: PütHm6nió dós Brâ oleiros
+1 9 1 9
 
-**Art. 44.** As despesas decorrentes da aplicação desta Lei correrão à conta de dotação orçamentária própria do Poder Executivo
+Motorista 1 INF 257 150 D E 1
 
-**Art. 45.** Esta Lei entra em vigor a partir de lo de janeiro de 2016
+| Operador de Máquinas | INF | 10 | 08 |
+|---|---|---|---|
+| D | 9 |  |  |
+| A | 9 |  |  |
+| B |  |  |  |
+| Operador de Usina de Asfalto e Pista | INF | 04 | 03 |
+| D | 9 |  |  |
+| E | 1 9 |  |  |
+| TOTAL |  | 2.382 | 1.703 |
 
-Palácio Senador Hélio Cama 08 de íéi;82ie 2016
+Palácio Senador Hélio Campos
 
-P,bV r A MPn; Governadora do Estado de/Roraima
+Praça do Centro Cívico s/n" - CEP: 69.301-380 - Boa Vista-RR - Brasil VERI E-mail.:gabinete@gabgov.rr.gov.br POV Fone/Fax: (95) 21217930 / 21217932 - RORAIMA -
 
-Praça do Centro Cívico s/n" - CEP: 69.301-380 -Boa Vista-RR Brasil E-mail.:gabinete@gabgov.rr.gov.br Fone/Fax:(95)21217930/21217932 Dennvson.Athan - 22/0 1/2016 12:39;35
+Dennyson. Athan - 22/01/2016 12:39:35
 
-@ ESl:ADO DE RORAIMA Amazõniõ: Património dõ$ Brüsi fins
-
-ANEXO l DA LEI N' 1032/2016 QUANTITATIVO DE VAGAS DO QUADRO GERAL DE PESSOAL DO PODER EXECUTIVO DO ESTADO DE RORAIMA
-
-TABELA l CARGOS DE NÍVEL SUPERIOR - CLASSE - REFERENCIA INICIAL E FINAL GRUPO OCUPACIONAL - QUANTITATIVO DE VAGAS REF. REF. QUANT. CARGO CLASSE G.O. QUANT INIC]AL FINAL ocUP. A l 7 B 7
-
-Administrador C 7 APL 7() $3 D l 7
-
-E l 7
-
-A 7
-
-13 l 7
-
-Administrador de Banco de Dados C l 7 TCP 3 [)o 1) l 7
-
-E l 7
-
-A 7
-
-13 l 7
-
-Administrador dc Rede de Dados C l 7 TCP 3 oo D l 7
-
-E 7
-
-A l 7
-
-B l 7
-
-Analista de Comunicação Socia] C l 7 35 14 D l 7
-
-E l 7
-
-A l 7
-
-B 7
-
-Analista de Recursos Humanos C l 7 APL 27 22 1) l 7
-
-E 7
-
-A l 7
-
-B 7
-
-Analista de Sistemas C l 7 TCP 46 11
-
-D 7
-
-E l 7
-
-A 7
-
-Analista de Suporte B l 7 TCP 12 ()0 C 7
-
-P Praça do Centro Cívico s/no- CEP: 69.30 1-380 -Boa Vista-RR - Bt LI
-
-GOVERNO E-mail.:gabincte@gabgov.rr.gov.br DO Fone/Fax:(95) 21217930/21217932 Dennyson.Athan - 22/01/2016 12:39:35
-
-@ \
-
-ESTADO DE RORAll\tA :Atntâõniõ! Pâtt'ihânió dó8 Brâsilõirõs
-
-REF. REF. QUANT. CARGO CLASSE G.O. QUANT INICIAL FINAL ocUP. D ] 7
-
-E 9 7
-
-A l 7
-
-13 ] 7
-
-Analista Educacional C 7 2o1 71
-
-D 7
-
-E l 7
-
-A l 7 B l 7
-
-Analista Técnico Administrativo C l 7 APL 14 12 1) 7
-
-E l 7
-
-A l 7
-
-B ] 7
-
-Analista Técnico de Turismo C l 7 TCP 07 [)5 D l 7
-
-E l 7
-
-A 7
-
-B 7
-
-Antropólogo C 7 [)7 03 1) l 7
-
-E l 7
-
-A 7
-
-B ] 7 Bibliotecário C 7 TCP 07 c)l D 7
-
-E 7 A l 7
-
-B 7
-
-Contador C l 7 6() 32 D 7
-
-E 7
-
-A l 7
-
-B l 7
-
-Desenvolvedor de Software C l 7 TCP 12 oo 1) l 7
-
-E l 7
-
-A 7
-
-Físico C
-
-TCP [)3 Z
-
-Praça do Centro Cívico s/n' - CEP: 69.301-380 -Boa Vista-RR Brasil E-mail.:gabinete(@gabgov.rr.gov.br cone/Fax:(95) 2 1217930/21217932 Dennyson.Athan - 22/01/2016 12:39:35
-
-b
-
-@
-
-Amaz6niü: PütHmõnio doü 8rõs lei»s
-
-CARGO REF. REF. G.O. QUANT. CLASSE QUANT INICIAL FINAL D l 7
-
-E l 7
-
-A l 7 B l 7 TCP Historiador C 7 04 01 APL D l 7 E l 7 A l 7 B l 7 Implementador de Software C l 7 TCP 10 00 D l 7 E l 7 A l 7
-
-B l 7 Matemático C APL l 7 07 ()2 TCP D l 7 E l 7 l 7 l 7 APL Pedagogo l 7 07 07 TCP l 7 l 7 A l 7 l 7 Revisor C l APL 7 07 04 TCP D l 7 l 7
-
-A l 7 B l 7 Secretário Executivo C l APL 7 40 16 TCP D l 7 E l 7 A l 7 B l 7 C l APL Secretário-Executivo Bilíngue 7 40 00 TCP D l 7 E l 7 A l 7 Sociólogo B l 7 APL 07 04 TCP C l 7
-
-h« GOVERNO ooPOV0
-
-Praçado Centro Cívico s/n' - CEP: 69.301-380 -Boa Vista-RR -- Brasa E-mail.:gabincte@gabgov.rr.gov.br Fine/Fax:(95) 2 1217930/21217932 Dcnnyson.Athan - 22/01/2016 12:39:35
-
-@
-
-ÀM3z6iftià;Pütdmõnió d6s Bfõsiieirõs
-
-REF. REF. QUAnT. CARGO CLASSE G.O. QUANT INICIAL FINAL ocUP. 1) l 7
-
-E 7
-
-TOTAL 426 ]53
-
-TABELA ll CARGOS DE NÍVEL MEDIO - CLASSE - REFERENCIA INICIAL E FINAL
-
-GRUPO OCUPACIONAL QUANTITATIVO DE VAGAS REF. REF. QUANT. CARGO CLASSE G.O. QUANT. INICIAL FINAL ocUP. A l 9
-
-B 9
-
-Agente de Comunicação Social C l 9 APL 25 12 1) l 9
-
-E 9
-
-A 9
-
-B 9
-
-Agente Sócio-Geriátrico C l 9 SBE 86 [)8 D l 9
-
-E l 9
-
-A l 9
-
-B l 9
-
-Agente Sócio-Instrutor C l 9 SBE 2]8 1o6 D l 9
-
-E 9
-
-A 9
-
-B l 9
-
-Agente Sócio-Orientador C ] 9 SBE 4oo 1]4 D l 9
-
-E 9
-
-A l 9
-
-B ] 9 Almoxariflc C l 9 APL 32 28 D l 9
-
-E l 9
-
-A 9
-
-B ] 9
-
-Artesão C ] 9 APL ()6 [)4 D l 9
-
-E l 9
-
-Praça do Centro Cívico s/no - CEP: 69.301 -380 -Boa Vista-RR -- Brasa E-mail.:gabinete(@gabgov.rr.gov.br Fone/Fax:(95) 2 1217930/ 21217932 Dennvson.Athan- 22/01/201612:39:35
-
-@
-
-Amazâriiü: Pütrimõniodóü Brâsileir08 REF. REF. CARGO CLASSE G.O. QUANT. QUANT. INICIAL FINAL ocUP. A 9
-
-B l 9
-
-Assistente Administrativo C l 9 APL 1.348 8o6 D l 9
-
-E l 9
-
-A 9
-
-B 9 Desenhista C 9 APL 07 ()3 D 9
-
-E l 9
-
-A l 9
-
-B l 9
-
-Programador de Microcomputador C l 9 APL 42 [)8 D l 9 E 9 A 9
-
-B l 9 Secretário de Escola C l 9 APE 8() 62 D 9
-
-E l 9
-
-A l 9
-
-B l 9 Técnico em Contabilidade C l 9 APL 42 22 1) l 9
-
-E l 9 A l 9
-
-B l 9 Técnico em Infraestrutura de C ] 9 TCP ()5 [) Tecnologia dc Informação 1) l 9
-
-E l 9 A ] 9 B l 9 Técnico em Secretariado C l 9 INF 30 23 D l 9 E l 9 A l 9 B l 9 Técnico em Turismo C l 9 APL 40 [)9 D 9 E l 9
-
-Praça do Centro Cívico s/n' - CEP: 69.301-380-Boa Vista-RR Brasil GOVERNO E-mail.:gabinete(ê)gabgov.rr.gov.br ooPOV0 Fine/Fax:(95) 21217930/21217932 RARA MA - Dennyson.Athan - 22/01/2016 12:39:35
-
-ESTADO DE RORA]MA Amazõnià: Patüttt6niodós Brüsile#os
-
-TABELA lll CARGOS DE NiVKL BÁSICO - CLASSES - REFERÊNCIA INICIAL E FINAL GRUPO OCUPACIONAL QUANTITATIVO DE VAGAS REF. REF. CARGO CI.ASSE G.O. QUANT. QUANT. INICIAL FINAL ocUP. A B Artífice C INF 1 210 82 [) E A l 9
-
-B 9 Artesão C 1 1 9 [NF D 1 1 9 E 1 1 9 A B Operador dc Rádio C l 15 04 D E l A l ] Bll PilotoPráticodeNavegação l C l ] [NF 02 [)2 D l l E] 9 TOTAL 227 88
-
-Praça do Centro Cívico s/n" - CEP: 69.30 1-380 -Boa Vista-RR -- Brasil E-mail.:gabinctc@gabgov.rr.gov.br Fone/Fax:(95) 21217930/21217932 Dennvson.Athan - 22/01/2016 12:39:35
-
-t
-
-@
-
-:Amaz6nia: Pütrimànío dos 8r08iteiüos TABELA IV CARGOS EM EXTINÇÃO CLASSE-REFERÊNCIA INICIAL E FINAL GRUPO OCUPACIONAL QUANTITATIVO DE VAGAS CLASSE REF. REF. CARGO G.O. ÚNICA INICIAL FINAL QUANT. (:CUP A l 9 l 9 APL Auxiliar Administrativo l 9 INF 428 145 a l 9 CAM E l 9 A 9 9 APL Auxiliar de Serviços Gerais 9 SBE 1 1.217 986 D l 9 INF E 9 A l 9
-
-Cozinheiro CAM 103 88 D l E l 9 A 9
-
-Garçom 9 CAM l 16 08
-
-l 9
-
-Merendeiro CAM 387 315
-
-l ] l 9
-
-Motorista INF l 257 150
-
-E 9 A l 9 l 9 Operador de Máquinas INF IO 08
-
-E l 9 A 9 B 9
-
-Operador de Usína de Asfalto e Pista C l 9 INF l 04 03 D 9 E 9 TOTAL 2.382 i703
-
-Praça do Centro Cívico s/n" - CEP: 69.301-380 -Boa Vista-RR -- Brasil E-mail.:gabincte@gabgov.rr.gov.br Fone/Fax:(95) 21217930/21217932 Dennvson.Athan- 22/01/201612:39:35
-
-aAttt326ttiàt Pari'$M6tti6 dõ Bt&8itõirõs"
-
-ANEXO ll DA LEI N.' 1032/2016
+ANEXO II DA LEI N.° 1032/2016
 
 REQUISITOS DE INVESTIDURA E ATRIBUIÇÕES GENÉRICAS DOS CARGOS DO QUADRO GERAL DE PESSOAL
 
-TABELA 1 - CARGOS DE NÍVEL SUPERIOR (CNS)
+TABELA I - CARGOS DE NÍVEL SUPERIOR (CNS)
 
-CARGO ADMINISTRADOR CLASSE/REF AI NÍVEL CNS REQUISITOS PARA INGRESSO ESCOLARIDADE Educação Superior, com registro profissional CURSO Curso de Administração Pública ou Administração de Empresas. ESPECIFICO ATRIBUlçOES GENERICAS Planejamcnto, execução, acompanhamento e controle de atividadcs administrativas, respeitadas a formação e legislação profissional c os regulamentosdo Serviço
+| CARGO | ADMINISTRADOR | CLASSE/REF | A-1 |
+|---|---|---|---|
+|  |  | NÍVEL | CNS |
+|  | REQUISITOS PARA INGRESSO |  |  |
+|  | ESCOLARIDADE Educação Superior, com registro profissional. |  |  |
+| CURSO | Curso de Administração Pública ou Administração de Empresas. |  |  |
 
-CARGO AD&lINISTRADOR DE BANCO DE DADOS CLASSE/REF A-l NÍVEL, CNS KKQuiSiTOS PARA INGRESSO ESCOLARIDADE l Educação Superior CURSO Possuir diploma dc nível superior em Análise de Sistemas, Engenharia de Software ESPECIFICO Ciência da Computação ou Processamento de Dada)s, expedido por escolas oficiais ou privadas rcçonhecidas pelo MEC ATRIBUIÇOES GENERICAS Planejar, modelar, desenvolver, imp]antar estruturas de banco de dados no ambiente opcraçiona] administrar e integrar os bancos de dados, monitorar, controlar e manter as bases de dados dos sistemas otimizandoseu desempenho; dar suporte c manutenção às bases de dados implementando as melhorias requeridas; garantir o armazenamento, o acesso, a consistência, a integridade, a disponibilidade e a segurança das informações que são utilizadas pelos usuários dos sistemas de informação; produzir a documentação referente à estrutura física e lógica dos bancos dc dados e sua integração com demais bases; acompanhar a implantação de softwares, dando suporte aos Dcscn\ olvedores c Implementadores de Softwares na utilização das tecnologias e ferramentas do banco dc dados disponíveis c propor políticas de segurança de acesso às bases dc dados dos sistemas
+ESPECÍFICO
 
-CARGO ADMINISTRADOR DE REDES DE DADOS CLASSE/REF AI NÍVEL CNS REQUISITOS PARA INGRESSO ESCOLARIDADE Educação Superior CURSO Possuir diploma de nível superior em Análise dc Sistemas, Engenharia de Software, ESPECIFICO Ciência da CampuLação ou Processamento dc Dados, expedido por cscolas oficiais ou privadas reconhecidas pelo MEC A'l'RIBUIÇOES GENERICAS Administrar a estruturabásica da Rede, topologias,protocolos e serviços cm redes associaçlgsaos
+ATRIBUIÇÕES GENÉRICAS
 
-Praça do Centro Cívico s/n" - CEP: 69.301-380 -Boa Vista-RR -- Bi E-mail.:gabinete(@gabgov.rr.gov.br Fine/Fax:(95) 21217930/21217932 Dennvson.Athan - 22/01/2016 12;39:35
+Planejamento, execução, acompanhamento e controle de atividades administrativas, respeitadas a formação e legislação profissional e os regulamentos do Serviço.
 
-;Amazõnia: Pütrfmõtiio dos Brâsi+eitos
+| CARGO | ADMINISTRADOR DE BANCO DE DADOS CLASSE/REF | A-1 |
+|---|---|---|
+|  | NÍVEL | CNS |
+|  | REQUISITOS PARA INGRESSO |  |
+|  | ESCOLARIDADE Educação Superior. |  |
+| CURSO | Possuir diploma de nível superior em Análise de Sistemas, Engenharia de Software, |  |
+| ESPECÍFICO | Ciência da Computação ou Processamento de Dados, expedido por escolas oficiais |  |
 
-diversos níveis do modelo de referência, bem como dos recursos computacionais relacionados direta ou indiretamente; controlar os recursos de rede disponibilizados aas usuários dos sistemas dc informação fazendária; garantir a integridade dos dados dos usuários propondo e gerenciando as políticas de segurança da Rede; produzir a documentação referente à estrutura einterconeçtividadc das redes; rnonitorar e controlar a otimização do desempenho dos sistemas, implementando melhorias físicas e lógicas na rede de dados, bem como propondo ampliações; desenvolver e manter os sistemas de segurança necessários
+ou privadas reconhecidas pelo MEC.
 
-CARGO ANALISTADE COMUNICAÇÃOSOCIAL CLASSE /REF AI NÍVEL CNS REQUISITOS PARA INGRESSO ESCOLARIDADE Educação Superior, com rcgistro profissiona] ou equiva]ência ]ega] CIJRSO l Comunicação Social com habilitaçãocm Jornalismo ou Propaganda,Relações ESPECIFICO l Públicas ou Publicidade ATRIBUIÇOES GENERICAS Planejamcnto, execução, acompanhamentoe controle das atividades da Administração, na área de comunicação social, respeitadasa formação, a legislação profissional e os regulamentosdo Serviço
+ATRIBUIÇÕES GENÉRICAS
 
-CAR(;o ANALISTA DE RECURSOS HUMANOS CLASSE /REF A-] NÍVEL CNS REQUISITOS PARA INGRESSO ESCOLARIDADE Educação Supera(lr CURSO Todas as áreas ESPECIFICO ATRIBUIÇOES GENERICAS Planejamento, execução, acompanhamento c controle dc atividades administrativas voltadas à gestão dc recursos humanos, respeitadas a formação, a legislação profissional c os regulamentosdo Serviço
+Planejar, modelar, desenvolver, implantar estruturas de banco de dados no ambiente operacional; administrar e integrar os bancos de dados, monitorar, controlar e manter as bases de dados dos sistemas, otimizandoseu desempenho; dar suporte e manutenção às bases de dados implementando as melhorias requeridas; garantir o armazenamento, o acesso, a consistência, a integridade, a disponibilidade e a segurança das informações que são utilizadas pelos usuários dos sistemas de informação; produzir a documentação referente à estrutura física e lógica dos bancos de dados e sua integração com demais bases; acompanhar a implantação de softwares, dando suporte aos Desenvolvedores e Implementadores de Softwares na utilização das tecnologias e ferramentas do banco de dados disponíveis e propor políticas de segurança de acesso às bases de dados dos sistemas.
 
-CAR(;o ANALISTA DE SISTEMAS CLASSE/REF AI NÍVEL. CNS KEQUiSiTOS PARA INGRESSO ESCOLARIDADE Educação Superior CURSO Área dc Informática ESPECIFICO ATRIBUlçOES GENERICAS Planejamento,execução, acompanhamentoe controle dc atividadcs administrativas, na área de informática, respeitadasa formação, a legislação profissional e os regulamentosdo Serviço
+| CARGO | ADMINISTRADOR DE REDES DE DADOS | CLASSE/REF | A-1 |
+|---|---|---|---|
+|  |  | NÍVEL | CNS |
+|  | REQUISITOS PARA INGRESSO |  |  |
+|  | ESCOLARIDADE Educação Superior. |  |  |
+| CURSO | Possuir diploma de nível superior em Análise de Sistemas, Engenharia de Software, |  |  |
+| ESPECÍFICO | Ciência da Computação ou Processamento de Dados, expedido por escolas oficiais |  |  |
 
-CARGO ANALISTA DE SUPORTE CLASSE/REF A-] NÍVEL CNS KEQUiSiTOS PARA INGRESSO ESCOLARIDADE Educação Superior CURSO Área de Informática
+ou privadas reconhecidas pelo MEC.
 
-Praça do Centro Cívico s/n' - CEP: 69.301-380 -Boa Vista-RR Bus E-mail.:gabinete(@lgabgov.rr.gov.br Pane/Fax:(95) 2 1217930/21217932 l)ennvson.Athan- 22/01/201612:39:35
+ATRIBUIÇÕES GENÉRICAS
 
-Amaz6aiâ: Pütt'iltt6ni:o dós Bl"àsikiros
+Administrar a estrutura básica da Rede, topologias, protocolos e serviços em redes associados aos
 
-ESPECIFICO ATRIBUIÇÕES GENERICAS Planeamento, execução, acompanhamentoe controle de atividades administrativas,na área dc informática, respeitadas a formação, a legislação profissional e os regulamentosdo Serviço
+Palácio Senador Hélio Campos
 
-CARGO ANALISTA EDUCACIONAL CLASSE/REF AI NÍVEL I CNS KKQuiSiTOS PARA INGRESSO ESCOLARIDADE Educação Superior. CIJRSo Todas as áreas dc formação em Educação ESPECIFICO ATKinuiçOES GENERICAS Plane.lamento,execução, acompanhamento e controle de atividades administrativas voltadas à Educação, respeitadasa formação, a legislação profissional e os regulamentosdo Serviço
+Praça do Centro Cívico s/n° - CEP: 69.301-380 - Boa Vista-RR - Brasil
 
-CARGO ANALISTA TÉCNICO ADRlINISTliATIVO CLASSE /REF A-l NÍVEL l CNS REQUISITOS PARA INGRESSO ESCOLARIDADE Educação Superior. CURSO Todas as áreas. ESPECIFICO ATRIBUIÇÕES GENÉRICAS Planejamento, execução, acompanhamento e controle das atividades da Administração, na área técnica administrativa, voltadas à ciência, à extensão, à produção e ao desenvolvimento, respeitadas a formação e [egislaçãoprofissional c os regu]amcntos do Serviço CARGO ANALISTA TÉCNICO DE TURISNIO CLASSE/REF AI NÍVEL lCNS REQUISITOS PARA INGRESSO ESCOLARIDADE Educação Superior CURSO Turismo ESPECIFICO ATRIBUIÇÕES GENÉRICAS Planejammto, execução, acompanhamento e controle de atividades administrativas, na área de Turismo, respeitadas a formação e legislação profissional e os regulamentosdo Serviço
+E-mail.:gabinete @gabgov.rr.gov.br
 
-CARGO ANTROPÓLOGO CLASSE/REF AI NÍVEL lCNS REQUISITOS PARA INGRESSO ESCOLARIDADE Educação Superior CIJRSO Antropologia ESPECIFICO
+GOVERNO DO POVO Fone/Fax: (95) 21217930 / 21217932 - RORAIMA -
 
-ESTADO DE RORl\IMA Amâz6niü: PütífMõtiiüdoü Brãsileins
+Dennyson. Athan - 22/01/2016 12:39:35
 
-Planejamento, execução, acompanhamento e controle das ativida Antropologia, voltada à ciência, à extensão, à produção e ao desenvolvimento, respeitada a formação e a legislação profissional c os regulamentos do Serviço
+diversos níveis do modelo de referência, bem como dos recursos computacionais relacionados direta ou indiretamente; controlar os recursos de rede disponibilizados aos usuários dos sistemas de informação fazendária; garantir a integridade dos dados dos usuários propondo e gerenciando as políticas de segurança da Rede; produzir a documentação referente à estrutura einterconectividade das redes; monitorar e controlar a otimização do desempenho dos sistemas, implementando melhorias físicas e lógicas na rede de dados, bem como propondo ampliações; desenvolver e manter os sistemas de segurança necessários.
 
-CARGO niauoTKC.4KiogWgg@ggjjj@gl l C],ASSE/REF l A-] NÍVEL CNS nEQuisiTos PARA INGRESSO ESCOLARIDADE Educação Superior, com registro profissional CURSO Biblioteconomia ESPECIFICO ATRIBUIÇÕES GENÉRICAS Planejamento, execução, acompanhamento e éóhi;o área de biblioteconomia, respeitadas a formação e legislação profissional e os regulamentosdo Serviço
+| CARGO | ANALISTA DE COMUNICAÇÃO SOCIAL CLASSE /REF |
+|---|---|
+|  | NÍVEL CNS |
+|  | REQUISITOS PARA INGRESSO |
+|  | ESCOLARIDADE Educação Superior, com registro profissional ou equivalência legal. |
+| CURSO | Comunicação Social com habilitação em Jornalismo ou Propaganda, Relações |
+| ESPECÍFICO | Públicas ou Publicidade. |
+|  | ATRIBUIÇÕES GENÉRICAS |
 
-CARGO CONTADOR Wg $1g@; ::8111111 CI.ASSE /RÉIS I Ã.I NÍVEL, rNS REQUISITOS PARA INGRESSO ESCOLARIDADE Educação Superior, com rcgistro profissional CURSO Ciências Contábeis. ESPECIFICO ATRIBUIÇÕES GENÉRICAS Planejamento, execução, acompanhamento e controle de atiili comabilidade pública, planejamenta e controle interno, respeitadasa formação, a ]egis]ação profissional e os regulamentos do Serviço
+Planejamento, execução, acompanhamento e controle das atividades da Administração, na área de comunicação social, respeitadas a formação, a legislação profissional e os regulamentos do Serviço.
 
-CARGO DESENVOLVEDOR DE SOFTWAKE@ê@iCI.ASSE ãÉi?rT Ã.l NÍVEL C:NS REQUISITOS PARA INGRESSO ESCOLARIDADE Educação Superior CURSO Possuir diploma de nível superior em Análise de Sistemas, Engenhar a de ESPECIFICO Software, Ciência da Computação ou Processamento de Dados expedido por escolas oficiais ou privadas reconhecidas pclo MEC ATRIBUIÇÕES GENÉRICAS Analisar, projelar, desenvolver, implanLar, documentar e m modelos de conceito c de implementação para os softwares, realizando o mapeamento e desenho de processos de software dentro do amt)iente operacional; definir e criar algoritmos lógicos, codificando testando e preparando a documentação dos programas c dar suporte às atividades de gerenciamenlo dns projetos de análise e desenvolvimento de softwares
+| CARGO | ANALISTA DE RECURSOS HUMANOS | CLASSE /REF | A-1 |
+|---|---|---|---|
+|  |  | NÍVEL | CNS |
+|  | REQUISITOS PARA INGRESSO |  |  |
+|  | ESCOLARIDADE Educação Superior. |  |  |
+| CURSO | Todas as áreas. |  |  |
 
-CARGO FiSICO@êggg $ gg\*@ig$ 1CLASSE /REr l A-] IVEI. CNS REQUISITOS PARA INGRESSO ESCOLARIDADE Educação Superior
+ESPECÍFICO
 
-Praçado Centro Cívico s/n" - CEP: 69.301-380-Boa Vista-RR Brasa E-mail.:gabinetc@gabgov.rr.gov.br Pane/Fax:(95) 21217930/21217932 Dennyson.Athan - 22/01/2016 12:39:35
+ATRIBUIÇÕES GENÉRICAS
 
-:Âmâz6niá! Pdrih&tto dos Brasileiros
+Planejamento, execução, acompanhamento e controle de atividades administrativas voltadas à gestão de recursos humanos, respeitadas a formação, a legislação profissional e os regulamentos do Serviço.
 
-CIJRSO l Bacharel em Física ESPECIFICO ATRIBUIÇÕES GENÉRICAS Planejamento, execução, acompanhamento e controle das atividades da Administração, na área de Física, voltadas à ciência, à extensão, à produção c ao desenvolvimento, respeitadas a formação c legislação profissional e os regulamentosdo Serviço
+| CARGO | ANALISTA DE SISTEMAS | CLASSE/REF A-1 |
+|---|---|---|
+|  |  | NÍVEL CNS |
 
-CARGO HISTORIADOR W 11g$11gl$g$ãw glCLASSE /REF A-l NÍVEL CNS nEQuisITos PARA INGREsso ESCOLARIDADE Educação Superior. CURSO Bacharel em História ESPECIFICO ATRIBUlçOES GENERICAS Planejamento, execução, acompanhamentoe controle das atividades da Administração, na área de História, voltadas à ciência, à extensão, à produção e ao desenvolvimento,respeitadasa formação c legislação profissional c os regulamentos do Serviço
+REQUISITOS PARA INGRESSO
 
-CARGO IMPLEMENTADOR DE SOFTWAREIII $ 1CLASSE/REF I A-I NÍVEL CNS KEQUiSiTOS PARA INGRESSO ESCOLARIDADE Educação Superior CURSO Análise dc Sistemas, Engenharia dc Software, Ciência da Computação ou ESPECIFICO Processamento de Dados expedido por escolas oficiais ou privadas reconhecidas pelo MEC ATRIBUIÇÕES GENÉRICAS Elaborar o mapeamento e desenho de processos de software desenvolvidos; elaborar. definir e (fiar algoritmos lógicos, codificar, compilar, testar e documentar os programas; acompanhar e analisar a implementação de programas e documentar os softwarcs desenvolvidos e instalados
+ESCOLARIDADE Educação Superior.
 
-CARGO $tATXMAnCo©gi©g [[ggg$ã$ 1CLASSE /nEF ] A-] NÍVEL l CNS KEQUISiTOS PARA INGRESSO ESCOLARIDADE Educação Superior CURSO Bacharel em Matemática ESPECIFICO AI'RIBUIÇOES GENERICAS Planejamento, execução, acompanhamentoe controle das atividades da Administração, na área de Matemática, voltadas à ciência, à extensão, à produção e ao desenvolvimento, respeitadas a formação e legislação profissional e os regulamentosdo Serviço
+CURSO Área de Informática.
 
-CARGO PEDAGOGO CLASSE/REF l A l NÍVEL NS
+ESPECÍFICO
 
-Praça do Centro Cívico s/no- CEP: 69.301-380 -Boa Vista-RR Brasil E-mail.:gabinetc@gabgov.rr.gov.br Fine/Fax:(95) 21217930/ 21217932 Dennyson.Athan - 22/01/2016 12:39:35
+ATRIBUIÇÕES GENÉRICAS
 
-Amãzõnfã: PâtHmõnio do Bnüileins
+Planejamento, execução, acompanhamento e controle de atividades administrativas, na área de informática, respeitadas a formação, a legislação profissional e os regulamentos do Serviço.
 
-REQUISITOS PARA INGRESSO CURSO Pedagogia ESPECIFICO ATRIBUlçOES Todas as áreas de atuação/ graduação/ especialização GENERICAS Planejamento, execução, acompanhamento e controle dc atividades administrativas voltadas à Educação, Saúde e Bem Estar, respeitadas a formação, a legislação profissional e os regulamentosdo Serviço.
+| CARGO | ANALISTA DE SUPORTE | CLASSE/REF | A-1 |
+|---|---|---|---|
+|  |  | NÍVEL | CNS |
 
-CARGO SECRETARIO EXECUTIVO gãl i$$8 CLASSE/REF AI NÍVEL CNS KKQuiSiTOS PARA INGRESSO ESCOLARIDADE Educação Superior CURSO l Secretariado Executivo ESPECIFICO ATRIBUlçOES GENERICAS Planejamento, execução, acompanhamentoe controle das atividadcs da Administração voltadas ao secretariado,redação e revisão de textos, controle de agendas c arquivos, respeitando a formação, a [egislação profissional e os regu]amentosdo serviço
+REQUISITOS PARA INGRESSO
 
-CARGO SECRETARIO ExrcuTlvo-sILiNcux g lCLASSE /REF l A-l NÍVEL CNS KEQUISiTOS PARA INGRESSO ESCOLARIDADE Educação Superior CURSO Secretariado ESPECIFICO ATRIBUIÇÕES GENÉRICAS Planejamento, execução, acompanhamento e controle das atividades da Administração voltadas ao secretariado,ao controle de agendas e arquivos, redação e revisão de textos cm português, tradução e interpretaçãode textos e conversação, respeitandoa formação, a legislação profissional e os regulamentos do Serviço
+ESCOLARIDADE Educação Superior CURSO Área de Informática
 
-CARGO SOCiOLOCOã$1 $ g899$:"gã{ ICLASSE/RE]' l A-] NÍVEL l CNS REQUISITOS PARA INGRESSO ESCOLARIDADE Educação Superior. CURSO Ciências Sociais au Sociologia ESPECIFICO ATRIBUIÇOES GENERICAS Planejamcnto, execução, acompanhamento e controle das atividadcs da Administração voltadas à ciência à extensão, à saúde e ao bem-estar social na área da sociologia, respeitando a formação c legislação rofissional e os regulamentosdo Serviço
+Palácio Senador Hélio Campos
 
-hK CaVERNa
+Praça do Centro Cívico s/n° - CEP: 69.301-380 - Boa Vista-RR - Brasil
 
-Praça do Centro Cívico s/no - CEP: 69.301 -380 -Boa Vista-RR E-mail.:gabinete@gabgov.rr.gov.br Bus DO Fine/Fax:(95) 21217930/ 21217932 Dennyson.Athan - 22/01/2016 12:39:35
+E-mail.:gabinete@gabgov.rr.gov.br
 
-Amaxânià: Pütl$mõniódós Br8sit irás TABELA ll
+OVERN
 
-CARGOS DE NÍVEL MÉDIO (CNM)
+Fone/Fax: (95) 21217930 / 21217932
 
-CARGO AGENTE DE COMUNICAÇÃO SOCIAL CLASSE /REF A-] NÍVEL CNM KEQUiSiTOS PARA INGRESSO ESCOLARIDADE Ensino Médio cclmplelo CIJRSO ESPECIFICO ATRIBUlçOES GENERICAS Executar ou auxiliar a execução dc tarefas relacionadas com as atividadcs meio e as atividades-fim do órgão de lotação, para as quais sejam necessárias a elaboração e a operação dc equipamentos fotográficos, mecânicos ou eletrânicos, locução e operação dc áudio, utilizando-se de instrumentos e software próprios, respeitados as normas técnicas e os regulamentos do Serviço
+- RORAIMA -
 
-CARGO AGENTE SOCIO-GXRIATRIC0 gig\* g l CLASSE/REF l A-l NÍVEL CNM KEQUiSiTOS PARA INGRESSO ESCOLARIDADE Ensino Médio completo CURSO Auxiliar dc enfermagem ESPECIFICO ATRIBUlçOES GENERICAS Executarou auxiliara execuçãode tarefase trabalhosrelacionados com as atividades-meio e as atividades-fim do órgão dc lotação, entre elas a atenção aos idosos, respeitando a formação c os regulamentos do Serviço
+Dennyson. Athan - 22/01/2016 12:39:35
 
-CARGO AGENTE SOCIO-INSTKUTOKg©êgg ã lCLASSE /REF l A-l NÍVEL CNM KKQuiSiTOS PARA INGRESSO ESCOLARIDADE Ensino Médio completo CURSO ESPECIFICO ATR]BUlçOES GENERICAS Executar ou auxiliar a execução de tarefas e trabalhos relacionados com as atividades-meio e as atividades-fim do órgão de lotação, entre elas a instrução em especial, respeitando a formação c os regulamentosdo Serviço
+ESPECÍFICO
 
-CARGO AGENTE SOCIO-OKiKNTADOK CLASSE /REF [ A-] NÍVEL. CNM REQUISITOS PARA INGRESSO ESCOLARIDADE Ensino Média completo CURSO 7
+ATRIBUIÇÕES GENÉRICAS
 
-« kã Palácio Senador Hélio Campos )
+Planejamento, execução, acompanhamento e controle de atividades administrativas, na área de informática, respeitadas a formação, a legislação profissional e os regulamentos do Serviço.
 
-Praça do Centro Cívico s/no - CEP: 69.301 -380 -Boa Vista-RR -- Bus GOVERNO E-mail.:gabinete@gabgov.rr.gov.br ooPOVO Fone/Fax:(95) 21217930/ 21217932 Dennvson.Athan - 22/01/2016 12:39:35
+| CARGO | ANALISTA EDUCACIONAL | CLASSE/REF | A-1 |
+|---|---|---|---|
+|  |  | NÍVEL | CNS |
+|  | REQUISITOS PARA INGRESSO |  |  |
+|  | ESCOLARIDADE Educação Superior. |  |  |
+| CURSO | Todas as áreas de formação em Educação. |  |  |
 
-Amazõniâ: PàtHmõniodoü Brüs feias ESPECIFICO ATRIBUlçOES GENERICAS Executar ou auxiliar a execução de tarefas e trabalhos relacionados com as atividades meio e atividadn lim do órgão de lotação, entre elas a atenção socioeducacional, respeitando a formação e os regulamentos do serviço
+ESPECÍFICO
 
-CARGO ALMOXARIFE@ $giWlllü glgil CLASSE /REF l A-l NÍVEL CNM nEQuisiTOS PARA INGRESSO ESCOLARIDADE Ensino Médio completo CURSO Curso Prol'issionalizante na arca de Almoxarifado ESPECIFICO ATRIBUlçOES GENÉRICAS Execução c controle do armazenamento e da csLocagem de maLenais, do acompanhamento de dados para reposição, c demais atividades próprias, respeitandoos regulamentosdo Serviço
+ATRIBUIÇÕES GENÉRICAS
 
-CARGO AKTrsAo$8@:gg@g.g$ $ 1ci.ASSE mEr l A-] NÍVEL CNM REQUISITOS PARA INGRESSO ESCOLARIDADE Ensino Médio completo CURSO ESPECIFICO ATRIBUIÇÕES GENÉRICAS
+Planejamento, execução, acompanhamento e controle de atividades administrativas voltadas à Educação, respeitadas a formação, a legislação profissional e os regulamentos do Serviço.
 
-CARGO ASS[STENTE ADMIN[STRAT[VOgg Wg ] CLASSE /REF ] A.] NÍVEL CNM REQUISITOS PARA INGRESSO ESCOLARIDADE Ensino Médio completo CURSO Informática Básica ESPECIFICO ATRIBUIÇÕES GENÉRICAS Executar ou auxiliar a execução de tarefas relacionadas com as atividades-meio e atividades fim do órgão de lotação, incluídas as atividadcs que exijam cílnhecimento básico de informática, respeitando os regulamentosdo Serviço
+| CARGO | ANALISTA TÉCNICO ADMINISTRATIVO CLASSE /REF | A-1 |
+|---|---|---|
+|  | NÍVEL | CNS |
+|  | REQUISITOS PARA INGRESSO |  |
+|  | ESCOLARIDADE Educação Superior. |  |
+| CURSO | Todas as áreas. |  |
 
-CARGO DESENH[STA! gE RÊ]]« ]CLASSE/REF ] A] NÍVEL CNM KEQuiSITOS PARA INGRESSO ESCOLARIDADE Ensino Médio completo CURSO Técnico ou Profissionalizanteem Desenho ESPECIFICO ATRIBUlçOES GENERICAS \) /
+ESPECÍFICO
 
-h« CaVERNa
+ATRIBUIÇÕES GENÉRICAS
 
-Praçado Centro Cívico s/n' - CEP: 69.301-380-Boa Vista-RR E-mail.:gabinete@gabgov.rr.gov.br Brasil
+Planejamento, execução, acompanhamento e controle das atividades da Administração, na área técnica administrativa, voltadas à ciência, à extensão, à produção e ao desenvolvimento, respeitadas a formação e legislação profissional e os regulamentos do Serviço.
 
-DO Fine/Fax:(95) 21217930/ 21217932 DennJ'son.Athan- 22/01/201(] 12:39:35
+| CARGO | ANALISTA TÉCNICO DE TURISMO | CLASSE/REF | A-1 |
+|---|---|---|---|
+|  |  | NÍVEL | CNS |
+|  | REQUISITOS PARA INGRESSO |  |  |
+|  | ESCOLARIDADE Educação Superior |  |  |
+| CURSO | Turismo |  |  |
 
-ÀMaz6Rià: P ttímõüió d6$ Bfãsit6riF6s
+ESPECÍFICO
 
-Executar ou auxiliar a execução de tarefas e trabalhos relacionados com as atividades-meio e atividades-fim do órgão de lotação, para as quais sejam necessárias a elaboração c a interpretaçãode desenhos e pinturas, utilizando-se de instrumentos e software próprios, respeitando as normas técnicas e os regulamentos do Serviço
+ATRIBUIÇÕES GENÉRICAS
 
-CARGO PROGRAMADOR DE CLASSE /REF A] MICROCOMPUTADOR NÍVEL CNM REQUISITOS PARA INGRESSO ESCOLARIDADE Ensino Médio completo CURSO Curso Técnico ou Profissionalizante em Programação ESPECIFICO ATRIBUIÇOES GENERICAS Executarou auxiliara execuçãode tarefasc trabalhosrelacionados com as atividades-meio e as atividades-fimdo órgão de lotação, nas áreas de Informática e Computação, incluídas as atividades de desenvolvimentode programas, digitação, identificaçãode falhas nns sistemas, de verificação das condições de operação dos computadores, respeitandoas normas técnicas e os regulamentosdo Serviço
+Planejamento, execução, acompanhamento e controle de atividades administrativas, na área de Turismo, respeitadas a formação e legislação profissional e os regulamentos do Serviço.
 
-CARGO SECRETÁRIO DE ESCOLA CLASSE /REF A-] NÍVEL CNM KEQUiSiTOS PARA INGRESSO ESCOLARIDADE Ensino Médio completo CURSO Técnico em Secretariado e registro profissional ESPECIFICO ATRIBUlçOES GENERICAS Executarou auxiliara execuçãodc tarefase trabalhosrelacionados com as atívidades meio e as atividades-fim do órgão de lotação, incluídas as atividades que exijam digitação, respeitando a formação e os regulamentos do Serviço
+| CARGO | ANTROPÓLOGO | CLASSE/REF | A-1 |
+|---|---|---|---|
+|  |  | NÍVEL | CNS |
+|  | REQUISITOS PARA INGRESSO |  |  |
+| ESCOLARIDADE Educação Superior |  |  |  |
+| CURSO | Antropologia |  |  |
 
-CARGO TÉCNICO EM CONTABILIDADE CLASSE /REF AI NÍVEL CNM KEQUiSiTOS PARA INGRESSO ESCOLARIDADE Ensino Médio completo CIJRSo Técnico em Contabilidade ESPECIFICO ATRIBUlçOES GENERICAS Executar ou auxiliar o planejamcnto, execução, acompanhamentoe controle de atívidades administrativas voltadas às finanças, contabilidade pública, planejamentoe controle interno, respeitando a formação, legislação profissional c os regulamentos do Serviço
+ESPECÍFICO
 
-» CARGO TECNICO EM INFRAESTRUTURA DE CLASSE /REF TECNOLOGIA DE INFORMAÇÃO NÍVEL CNM
+ATRIBUIÇÕES GENÉRICAS
 
-Praça do Centro Cívico s/no- CEP: 69.301-380 -Boa Vista-RR Brasi] E-mail.:gabinctc@gabgov.rr.gov.br cone/Fax:(95) 21217930/21217932 Dennyson.Athan - 22/01/2016 12:39:35
+Palácio Senador Hélio Campos
 
-:Amâz6niâ: Património dos Brasileiróü
+Praça do Centro Cívico s/n° - CEP: 69.301-380 -Boa Vista-RR - Brasil
 
-REQUISITOS PARA INGRESSO ESCOLARIDADE Ensino Médio completo CURSO Técnico de Informática ou de Programação cleComputadores, expedido por ESPECIFICO Escolas Oficiais ou privadas legalmentereconhecidas ATRIBUlçOES GENERICAS Instalar, configurar e dar manutençãocorretiva e preventiva em microcomputadores,rede, periféricos, bem como solicitar conserto, revisão ou manutençãoespecializada dos bens de informática; instalar configurar, e dar suporte técnico aos softwarcs básicos e drivcrs instalados nos microcomputadores Realizar a avaliação, teste e manutençãodc hardware, software, linhas e serviços de transmissão de dados, instalação de redes ou de pontos de acesso remoto às mesmas e/ou a equipamentosdc tele- processamcnto; dar suporte a usuários no tocante a infraestrutura para instalação c manutenção de redes de computadores; acompanhar serviços externos complementares de manutenção, indicando o problema, acompanhando os reparos; auxiliando na implementação de melhorias físicas na rede de dados
+E-mail.:gabinete @gabgov.rr.gov.br Fone/Fax: (95) 21217930 / 21217932
 
-CARGO TECNICO E$TSECRETARIA»O CLASSE /REF l A-l NÍVEL CNM KEQUISiTOS PARA INGRESSO ESCOLARIDADE Ensino Médio completo CURSO Técnico em Secretariado ESPECIFICO ATRIBUIÇOES GENERICAS Acompanhamento e controle das atividades da Administração em nível de técnico em secretarado relação de textos, controle de agendas e arquivos, respeitando a formação, a legislação profissional e os regulamentosdo serviço.
+- RORAIMA - Jennvson. Athan - 22/01/2016 12:39:3:
 
-CARGO TÉCNICO EM T'URISM08$ $ gg: :$ 1CLASSE /REF l AI NÍVEL CNM RKQUiSiTOS PARA INGRESSO ESCOLARIDADE Ensino Médio completo CURSO Técnico ou profissianalízante em Turismo. ESPECIFICO ATRIBUlçOES GENERICAS Execução e acompanhamentodas atividades-meioc atividades-fim, na área de Turismo, respeitandoa formação e legislação profissional e os regulamentosdo serviço
+Planejamento, execução, acompanhamento e controle das atividades da Administração, na área de Antropologia, voltada à ciência, à extensão, à produção e ao desenvolvimento, respeitada a formação e a legislação profissional e os regulamentos do Serviço.
 
-Praça do Centro Cívico s/no- CEP: 69.301-380 -Boa Vista-RR Brasil E-mail.:gabinete@gabgov.rr.gov.br Fine/Fax:(95) 21217930/21217932 Dennyson.Athan- 22/01/2016 12:39:35
+| CARGO | BIBLIOTECÁRIO | CLASSE/REF | A-1 |
+|---|---|---|---|
+|  |  | NÍVEL | CNS |
+|  | REQUISITOS PARA INGRESSO |  |  |
+|  | ESCOLARIDADE Educação Superior, com registro profissional. |  |  |
+| CURSO | Biblioteconomia |  |  |
 
-Âmaz6ttiõ: Patrirttâõib dõs Brõsilõiros
+ESPECÍFICO
 
-TABELA lll
+ATRIBUIÇÕES GENÉRICAS
 
-CARGOS DE NÍVEL BÁSICO (CNB)
+Planejamento, execução, acompanhamento e controle de atividades da Administração, na área de biblioteconomia, respeitadas a formação e legislação profissional e os regulamentos do Serviço.
 
-CARGO ARTÍFICE CLASSE /REF AI NÍVEL CNB REQUISITOS PARA INGRESSO ESCOLARIDADE AlfabcLizado CURSO ESPECIFICO ATRIBUlçOES GENERICAS Executar ou auxiliar a execução de tarefas e trabalhos re]acionados com as atividades-meio e atividadcs fim do órgão de lotação, nas áreas de manutençãoe reforma predial, instalação de redes clétriças c hidráulicas, de máquinas, equipamentos, aparelhos, respeitando as normas técnicas e os regulamentos do Serviço
+| CARGO | CONTADOR | CLASSE/REF | A-1 |
+|---|---|---|---|
+|  |  | NÍVEL | CNS |
+|  | REQUISITOS PARA INGRESSO |  |  |
+|  | ESCOLARIDADE Educação Superior, com registro profissional. |  |  |
+| CURSO | Ciências Contábeis. |  |  |
 
-CARGO OPERADOR DE RADIO CLASSE /REF AI NÍVEL CNB nKQuisiTos PARA INGRESSO ESCOLARIDADE Alrabetizado CURSO Curso Técnico ou Profissionalizante em Operação dc Rádio ESPECIFICO ATRIBUlçOES GENERICAS Operar equipamentosde rádio e comunicação, respeitandoas normas técnicas e os regulamentosdo Serviço.
+ESPECÍFICO
 
-CAR(;o PILOTO PKATiCO DE NAVEGAÇÃO CLASSE /REF A-l NÍVEL CNB KEQUiSiTOS PARA INGRESSO ESCOLARIDADE Alfabetizado CURSO Habilitação exigida nos lermos da legislação própria ESPECIFICO ATRIBUIÇÕES GENÉRICAS Condução de embarcação e equipamentos dc navegação, respeitando a legislação, as normas técnicas e os regulamentosdo Serviço
+ATRIBUIÇÕES GENÉRICAS
 
-Praça do Centro Cívico s/no - CEP: 69.30 1-380 -Boa Visa .RR -- Brasi E-mail.:gabinete(@gabgov.rr.gov.br Fonc/Fax:(95) 21217930/21217932 Dennvson.Athan - 22/01/2016 12:39:35
+Planejamento, execução, acompanhamento e controle de atividades administrativas voltadas às finanças, contabilidade pública, planejamento e controle interno, respeitadas a formação, a legislação profissional e os regulamentos do Serviço.
 
-L
+| CARGO | DESENVOLVEDOR DE SOFTWARE | CLASSE /REF | A-1 |
+|---|---|---|---|
+|  |  | NÍVEL | CNS |
+|  | REQUISITOS PARA INGRESSO |  |  |
+|  | ESCOLARIDADE Educação Superior. |  |  |
+| CURSO | Possuir diploma de nível superior em Análise de Sistemas, Engenharia de |  |  |
+| ESPECÍFICO | Sofiware, Ciência da Computação ou Processamento de Dados expedido por |  |  |
 
-@
+escolas oficiais ou privadas reconhecidas pelo MEC.
 
-Amõz6niâ: Pâtdmàníõ dos Brâsifeilos TABELA IV
+ATRIBUIÇÕES GENÉRICAS
 
-CARGOS EM EXTINÇÃO (CET) CARGO l $gÊ©gAUXn,iAK AnmiNisTiiATivo$gggg l CLASSE /REr A-] NÍVEL CNB REQuiSiTOS PARA INGRESSO ESCOLARl])ADE l Ensino Fundamental Completo CURSO ESPECIFICO A'l'RIBUIÇOES GENERICAS Auxiliar a execução de tarefas relacionadas com as atividadcs-meio e as atividades-fim do órgão de lotação, respeitando os regulamentos do Serviço
+Analisar, projetar, desenvolver, implantar, documentar e manter os sistemas de informação; elaborar os modelos de conceito e de implementação para os softwares, realizando o mapeamento e desenho de processos de software dentro do ambiente operacional; definir e criar algoritmos lógicos, codificando, estando e preparando a documentação dos programas e dar suporte às atividades de gerenciamento dos projetos de análise e desenvolvimento de softwares.
 
-CARGO COZINHEIRO CLASSE /REF AI NÍVEL CET ESCOLARIDADE Alfabetizado CURSO ESPECIFICO ATRIBUIÇOES GENERICAS Atividade culinária de acordo com as normas de higiene e do Serviço.
+| CARGO | FÍSICO | CLASSE /REF | A-1 |
+|---|---|---|---|
+|  |  | NÍVEL | CNS |
 
-CARGO GARÇOM CLASSErREF l A l NÍVEL CET ESCOLARIDADE Alfabetizado CURSO ESPECIFICO ATRIBUIÇÕES GENÉRICAS Serviços de hotelaria em conformidade com as normas técnicas c os regulamentosdo Serviço
+REQUISITOS PARA INGRESSO
 
-CARGO MERENDEIRO CLASSE /REF AI NÍVEL CET ESCOLARIDADE Alfabetizado CURSO ESPECIFICO ATRIBUlçOES GENERICAS Atividadc culinária voltada para a merenda escolar, dc acordo com as normas dc higiene e do regulamentodo Serviço
+ESCOLARIDADE Educação Superior.
 
-CAR(;0 MOTORISTA CLASSE /REF AI NÍVEL CET ESCOLARIDADE AJfabetizado. CURSO Carteira Nacional de Habilitação Nível Profissional
+Palácio Senador Hélio Campos
 
-Praça do Centro Cívico s/no - CEP: 69.30 1 -380 -Boa Vista-RR Brasil GOVERNO E-mail.:gabinete@gabgov.rr.gov.br ooPOV0 RARA Fine/Fax:(95) 21217930/21217932 Dennyson.Athan - 22/01/2016 12:39:35
+Praça do Centro Cívico s/n° - CEP: 69.301-380 -Boa Vista-RR - Brasil GOVERNO E-mail.:gabinete @@gabgov.rr.gov.br DO POVO Fone/Fax: (95) 21217930 / 21217932 - RORAIMA
 
-Àmõzõnià; Pütr$mõt\iódõ Btüsileirõs
+Dennyson. Athan - 22/01/2016 12-39:35
 
-ESPECIFICO ATRIBUlçOES GENERICAS Condução dc veículos automotoras dc acordo com a legislação, normas técnicas e os regulamentos d Serviço
+CURSO Bacharel em Física.
 
-CARGO OPERADOR DE MAQUINAS CLASSE /REF AI NÍVEL CET ESCOLARIDADE Alfabetizado CURSO ESPECIFICO ATRIBUlçOES GENERICAS Operação de máquinas e equipamentos rodoviários, respeitadas as normas técnicas c os regulamento do Serviço
+ESPECÍFICO
 
-CARGO OPERADOR DE URINA DE ASFALTO E LASSE /REF A-] PISTA NÍVEL CET ESCOLARIDADE fabetizadn CURSO ESPECIFICO ATRIBUIÇOES GENERICAS Operação de máquinas e equipamentos rodoviários de usinagcm de asfalto, respeitando as norma [écnicas e os regu]amcntos do Serviço
+ATRIBUIÇÕES GENÉRICAS
 
-XK
+Planejamento, execução, acompanhamento e controle das atividades da Administração, na área de Física, voltadas à ciência, à extensão, à produção e ao desenvolvimento, respeitadas a formação e legislação profissional e os regulamentos do Serviço.
 
-Praça do Centro Cívico s/n' - CEP: 69.301-380-Boa Vista-RR Brasil GOVERNO E-mail.:gabinete@gabgov.rr.gov.br ooPOVO Fine/Fax:(95) 21217930/21217932 Dennyson.Athan- 22/01/20 16 12:39:35
+| CARGO | HISTORIADOR | CLASSE/REF | A-1 |
+|---|---|---|---|
+|  |  | NÍVEL | CNS |
 
-'Amaz6niâ: PâtHmõnio dos Brãüiteinos
+REQUISITOS PARA INGRESSO
 
-SUPERIOR
+ESCOLARIDADE Educação Superior.
 
-i ''Êã$ > 0 g 8 > >
+CURSO Bacharel em História.
 
-0 H = n > 2> H0 =
+ESPECÍFICO
 
-{€ Z H U H > > B 'g \o = Z H g 'g 0 =: < Z -; -L o
+ATRIBUIÇÕES GENÉRICAS
 
-gg' U 0
+Planejamento, execução, acompanhamento e controle das atividades da Administração, na área de História, voltadas à ciência, à extensão, à produção e ao desenvolvimento, respeitadas a formação e legislação profissional e os regulamentos do Serviço.
 
-» 0 <
+| CARGO | IMPLEMENTADOR DE SOFTWARE | CLASSE /REF | A-1 |
+|---|---|---|---|
+|  |  | NÍVEL | CNS |
+|  | REQUISITOS PARA INGRESSO |  |  |
+|  | ESCOLARIDADE Educação Superior. |  |  |
+| CURSO | Análise de Sistemas, Engenharia de Software, Ciência da Computação ou |  |  |
+| ESPECÍFICO | Processamento de Dados expedido por escolas oficiais ou privadas reconhecidas |  |  |
 
-H 0 H H W = > b
+pelo MEC.
 
-;
+ATRIBUIÇÕES GENÉRICAS
 
-Ê $
+Elaborar o mapeamento e desenho de processos de software desenvolvidos; elaborar, definir e criar algoritmos lógicos, codificar, compilar, testar e documentar os programas; acompanhar e analisar a implementação de programas e documentar os softwares desenvolvidos e instalados.
 
-q
+| CARGO | MATEMÁTICO | CLASSE /REF | A-1 |
+|---|---|---|---|
+|  |  | NÍVEL | CNS |
+|  | REQUISITOS PARA INGRESSO |  |  |
+| ESCOLARIDADE Educação Superior. |  |  |  |
+| CURSO | Bacharel em Matemática. |  |  |
 
-{5
+ESPECÍFICO
 
-ã
+ATRIBUIÇÕES GENÉRICAS
 
-®
+Planejamento, execução, acompanhamento e controle das atividades da Administração, na área de Matemática, voltadas à ciência, à extensão, à produção e ao desenvolvimento, respeitadas a formação e legislação profissional e os regulamentos do Serviço.
 
-=. q -0 = 0=
+| CARGO | PEDAGOGO | CLASSE/REF | A-1 |
+|---|---|---|---|
+|  |  | NÍVEL | CNS |
 
-F '
+Palácio Senador Hélio Campos
 
-<
+Praça do Centro Cívico s/n° - CEP: 69.301-380 -Boa Vista-RR - Brasil
 
-» P H
+E-mail.:gabinete@gabgov.rr.gov.br
 
-ESTADO DE RORA]MA
+VER
 
-'E
+Fone/Fax: (95) 21217930 / 21217932
 
-ã B
+-PORAMA -
 
-<
+Dennyson. Athan - 22/01/2016 12:39:35
 
-H H H g
+REQUISITOS PARA INGRESSO
 
--Amâz6dü: Pâtriftt6nió dõs Bf'ãsitóitos
+CURSO Pedagogia.
 
-SlrPER10R
+ESPECÍFICO ATRIBUIÇÕES Todas as áreas de atuação / graduação / especialização.
 
-> W F >
+GENÉRICAS Planejamento, execução, acompanhamento e controle de atividades administrativas voltadas à Educação, Saúde e Bem Estar, respeitadas a formação, a legislação profissional e os regulamentos do Serviço.
 
-> Z $
+| CARGO | SECRETÁRIO EXECUTIVO | CLASSE /REF | A-1 |
+|---|---|---|---|
+|  |  | NÍVEL | CNS |
+|  | REQUISITOS PARA INGRESSO |  |  |
+|  | ESCOLARIDADE Educação Superior |  |  |
+| CURSO | Secretariado Executivo |  |  |
 
-Ó H ? »
+ESPECÍFICO
 
->
+ATRIBUIÇÕES GENÉRICAS
 
-> U Z H = n H > H H U 0 n > < 0U 2> F gP >
+Planejamento, execução, acompanhamento e controle das atividades da Administração voltadas ao secretariado, redação e revisão de textos, controle de agendas e arquivos, respeitando a formação, a legislação profissional e os regulamentos do serviço.
 
--0 = 0= ZZ ; <
+| CARGO | SECRETÁRIO EXECUTIVO-BILÍNGUE | CLASSE/REF | A-1 |
+|---|---|---|---|
+|  |  | NÍVEL | CNS |
+|  | REQUISITOS PARA INGRESSO |  |  |
+|  | ESCOLARIDADE Educação Superior |  |  |
+| CURSO | Secretariado. |  |  |
 
-8 à' Z < <0 F o\ à U n H C = H P e H >
+ESPECÍFICO
 
-'Amõz6niü: Pütrfmõnío dos Brãsileiró8
+ATRIBUIÇÕES GENÉRICAS
 
-SI Pl;Rios
+Planejamento, execução, acompanhamento e controle das atividades da Administração voltadas ao secretariado, ao controle de agendas e arquivos, redação e revisão de textos em português, tradução e interpretação de textos e conversação, respeitando a formação, a legislação profissional e os regulamentos do Serviço.
 
-> W F > Z > Ê 2 Õ H i := H = Q = > H g'ã H n n > r
+| CARGO | SOCIÓLOGO | CLASSE /REF | A-1 |
+|---|---|---|---|
+|  |  | NÍVEL | CNS |
+|  | REQUISITOS PARA INGRESSO |  |  |
+| ESCOLARIDADE Educação Superior. |  |  |  |
+| CURSO | Ciências Sociais ou Sociologia |  |  |
 
-Z -.] q9 > = á0 Z < < H H r H e W ! 'TH P =
+ESPECÍFICO
 
-B » + yl : '-J
+ATRIBUIÇÕES GENÉRICAS
 
-=\
+Planejamento, execução, acompanhamento e controle das atividades da Administração voltadas à ciência, à extensão, à saúde e ao bem-estar social na área da sociologia, respeitando a formação e legislação profissional e os regulamentos do Serviço.
 
--]
+Palácio Senador Hélio Campo
 
-'Amazõnia;- Pau'ifttõttió dós Bt"âsiléiros
+Praça do Centro Cívico s/n° - CEP: 69.301-380 - Boa Vista-RR - Bras
 
-€
+Fone/Fax: (95) 21217930/ 21217932
 
-P
+- RORAMA -
 
-S. N e. .z =' 0
+Dennyson. Athan - 22/01/2016 12:39:35
 
--o E
+TABELA II
 
-<
+CARGOS DE NIVEL MÉDIO (CNM)
 
-H H H B
+| CARGO | AGENTE DE COMUNICAÇÃO SOCIAL | CLASSE /REF | A-1 |
+|---|---|---|---|
+|  |  | NÍVEL | CNM |
+|  | REQUISITOS PARA INGRESSO |  |  |
+| ESCOLARIDADE | Ensino Médio completo. |  |  |
 
-g
+CURSO ESPECÍFICO
 
-<
+ATRIBUIÇÕES GENÉRICAS
 
-Ê N H W
+Executar ou auxiliar a execução de tarefas relacionadas com as atividades-meio e as atividades-fim do órgão de lotação, para as quais sejam necessárias a elaboração e a operação de equipamentos fotográficos, mecânicos ou eletrônicos, locução e operação de áudio, utilizando-se de instrumentos e software próprios, respeitados as normas técnicas e os regulamentos do Serviço.
 
-'Amõz6niã: Pãtdmõnio dós Bn8ileiüoü
+| CARGO | AGENTE SÓCIO-GERIÁTRICO | CLASSE/REF | A-1 |
+|---|---|---|---|
+|  |  | NÍVEL | CNM |
+|  | REQUISITOS PARA INGRESSO |  |  |
+| ESCOLARIDADE | Ensino Médio completo. |  |  |
+| CURSO | Auxiliar de enfermagem. |  |  |
 
-\ll=1)1o
+ESPECÍFICO
 
-ZZZ
+ATRIBUIÇÕES GENÉRICAS
 
-'u
+Executar ou auxiliar a execução de tarefas e trabalhos relacionados com as atividades-meio e as atividades-fim do órgão de lotação, entre elas a atenção aos idosos, respeitando a formação e os regulamentos do Serviço.
 
-B
+| CARGO | AGENTE SÓCIO-INSTRUTOR | CLASSE/REF | A-1 |
+|---|---|---|---|
+|  |  | NÍVEL | CNM |
+|  | REQUISITOS PARA INGRESSO |  |  |
+| ESCOLARIDADE | / Ensino Médio completo |  |  |
 
-Õ H = H > a e. $ g' Ó' ='
+CURSO ESPECÍFICO
 
-'9 g
+ATRIBUIÇÕES GENÉRICAS
 
-'0 = 0=
+Executar ou auxiliar a execução de tarefas e trabalhos relacionados com as atividades-meio e as atividades-fim do órgão de lotação, entre elas a instrução em especial, respeitando a formação e os regulamentos do Serviço.
 
-t-) ''i <
+| CARGO | AGENTE SÓCIO-ORIENTADOR | CLASSE/REF | A-1 |
+|---|---|---|---|
+|  |  | NÍVEL | CNM |
+|  | REQUISITOS PARA INGRESSO |  |  |
+| ESCOLARIDADE | Ensino Médio completo. |  |  |
 
-H P W
+CURSO
 
-Q
+Palácio Senador Hélio Campos
 
-« H H H
+Praça do Centro Cívico s/n° - CEP: 69.301-380 - Boa Vista-RR - Brasil
 
-g Q g ? Q
+E-mail.:gabinete @gabgov.rr.gov.br
 
-$ ?
+OVERN
 
-<
+Fone/Fax: (95) 21217930/21217932
 
-=
+- RORAIMA - enver Alan - 22/01/2016 17:30-3
 
-=
+ESPECÍFICO
 
-W
+ATRIBUIÇÕES GENÉRICAS
 
-B
+Executar ou auxiliar a execução de tarefas e trabalhos relacionados com as atividades-meio e atividades-fim do órgão de lotação, entre elas a atenção socioeducacional, respeitando a formação e os regulamentos do serviço.
 
-B Õ $: P
+| CARGO | ALMOXARIFE | CLASSE/REF | A-1 |
+|---|---|---|---|
+|  |  | NÍVEL | CNM |
+|  | REQUISITOS PARA INGRESSO |  |  |
+| ESCOLARIDADE | Ensino Médio completo |  |  |
+| CURSO | Curso Profissionalizante na área de Almoxarifado |  |  |
 
-$ :-
+ESPECÍFICO
 
--0 = Q =:
+ATRIBUIÇÕES GENÉRICAS
 
-H H
+Execução e controle do armazenamento e da estocagem de materiais, do acompanhamento de dados para reposição, e demais atividades próprias, respeitando os regulamentos do Serviço.
 
-'a
+| CARGO | ARTESÃO | CLASSE /REF | A-1 |
+|---|---|---|---|
+|  |  | NÍVEL | CNM |
+|  | REQUISITOS PARA INGRESSO |  |  |
+| ESCOLARIDADE | Ensino Médio completo. |  |  |
 
-Pn a' H R
+CURSO ESPECÍFICO
 
-g
+ATRIBUIÇÕES GENÉRICAS
 
-©
+| CARGO | ASSISTENTE ADMINISTRATIVO | CLASSE/REF | A-1 |
+|---|---|---|---|
+|  |  | NÍVEL | CNM |
+|  | REQUISITOS PARA INGRESSO |  |  |
+| ESCOLARIDADE | Ensino Médio completo. |  |  |
+| CURSO | Informática Básica |  |  |
 
-€
+ESPECÍFICO
 
-<
+ATRIBUIÇÕES GENÉRICAS
 
-H H =
+Executar ou auxiliar a execução de tarefas relacionadas com as atividades-meio e atividades-fim do órgão de lotação, incluídas as atividades que exijam conhecimento básico de informática, respeitando os regulamentos do Serviço.
 
-g
+| CARGO | DESENHISTA | CLASSE/REF | A-1 |
+|---|---|---|---|
+|  |  | NÍVEL | CNM |
 
-?
+REQUISITOS PARA INGRESSO
 
-B .' r
+ESCOLARIDADE Eric airo igualizante em Desenho CURSO ESPECÍFICO
 
-<
+ATRIBUIÇÕES GENÉRICAS
 
-H »
+Palácio Senador Hélio Campos
 
-Amaz6niü: Pàtrimõníodõs Btâüi eiras
+Praça do Centro Cívico s/n° - CEP: 69.301-380 - Boa Vista-RR - Brasil GOVERNC
 
-Q B
+Fone/Fax: (95) 21217930 / 21217932
 
-.E ã g' a
+- RORAIMA - 22/01/2016 12:39:35
 
-8 'ã --' o
+Executar ou auxiliar a execução de tarefas e trabalhos relacionados com as atividades-meio e atividades-fim do órgão de lotação, para as quais sejam necessárias a elaboração e a interpretação de desenhos e pinturas, utilizando-se de instrumentos e software próprios, respeitando as normas técnicas e os regulamentos do Serviço.
 
-g g' <
+| CARGO | PROGRAMADOR DE | CLASSE/REF | A-1 |
+|---|---|---|---|
+|  | MICROCOMPUTADOR |  |  |
+|  |  | NÍVEL | CNM |
+|  | REQUISITOS PARA INGRESSO |  |  |
+| ESCOLARIDADE | Ensino Médio completo |  |  |
+| CURSO | Curso Técnico ou Profissionalizante em Programação |  |  |
 
-à H W E
+ESPECÍFICO
+
+ATRIBUIÇÕES GENÉRICAS
+
+Executar ou auxiliar a execução de tarefas e trabalhos relacionados com as atividades-meio e as atividades-fim do órgão de lotação, nas áreas de Informática e Computação, incluídas as atividades de desenvolvimento de programas, digitação, identificação de falhas nos sistemas, de verificação das condições de operação dos computadores, respeitando as normas técnicas e os regulamentos do Serviço.
+
+| CARGO | SECRETÁRIO DE ESCOLA | CLASSE /REF | A-1 |
+|---|---|---|---|
+|  |  | NÍVEL | CNM |
+|  | REQUISITOS PARA INGRESSO |  |  |
+| ESCOLARIDADE | Ensino Médio completo. |  |  |
+| CURSO | Técnico em Secretariado e registro profissional. |  |  |
+
+ESPECÍFICO
+
+ATRIBUIÇÕES GENÉRICAS
+
+Executar ou auxiliar a execução de tarefas e trabalhos relacionados com as atividades-meio e as atividades-fim do órgão de lotação, incluídas as atividades que exijam digitação, respeitando a formação e os regulamentos do Serviço.
+
+| CARGO | TÉCNICO EM CONTABILIDADE | CLASSE/REF | A-1 |
+|---|---|---|---|
+|  |  | NÍVEL | CNM |
+|  | REQUISITOS PARA INGRESSO |  |  |
+| ESCOLARIDADE | Ensino Médio completo |  |  |
+| CURSO | Técnico em Contabilidade |  |  |
+
+ESPECÍFICO
+
+ATRIBUIÇÕES GENÉRICAS
+
+Executar ou auxiliar o planejamento, execução, acompanhamento e controle de atividades administrativas voltadas às finanças, contabilidade pública, planejamento e controle interno, respeitando a formação, legislação profissional e os regulamentos do Serviço.
+
+| CARGO | TÉCNICO EM INFRAESTRUTURA DE | CLASSE /REF | A-1 |
+|---|---|---|---|
+|  | TECNOLOGIA DE INFORMAÇÃO |  |  |
+|  |  | NÍVEL | flam |
+|  | Palácio Senador Hélio Campos |  |  |
+|  | Praça do Centro Cívico s/n° - CEP: 69.301-380 - Boa Vista-RR - Brasil |  |  |
+|  | E-mail.:gabinete @gabgov.rr.gov.br |  |  |
+| OVERN |  |  |  |
+| o POV | Fone/Fax: (95) 21217930 / 21217932 |  |  |
+| - RORAIMA - | Dennyson. Athan - 22/01/2016 12:39:35 |  |  |
+
+REQUISITOS PARA INGRESSO
+
+| ESCOLARIDADE | Ensino Médio completo |
+|---|---|
+| CURSO | Técnico de Informática ou de Programação de Computadores, expedido por |
+| ESPECÍFICO | Escolas Oficiais ou privadas legalmente reconhecidas |
+
+ATRIBUIÇÕES GENÉRICAS
+
+Instalar, configurar e dar manutenção corretiva e preventiva em microcomputadores, rede, periféricos, bem como solicitar conserto, revisão ou manutenção especializada dos bens de informática; instalar, configurar, e dar suporte técnico aos softwares básicos e drivers instalados nos microcomputadores. Realizar a avaliação, teste e manutenção de hardware, software, linhas e serviços de transmissão de dados, instalação de redes ou de pontos de acesso remoto às mesmas e/ou a equipamentos de teleprocessamento; dar suporte a usuários no tocante a infraestrutura para instalação e manutenção de redes e computadores; acompanhar serviços externos complementares de manutenção, indicando o problema acompanhando os reparos; auxiliando na implementação de melhorias físicas na rede de dado
+
+| CARGO | TÉCNICO EM SECRETARIADO | CLASSE /REF | A-1 |
+|---|---|---|---|
+|  |  | NÍVEL | CNM |
+|  | REQUISITOS PARA INGRESSO |  |  |
+| ESCOLARIDADE | / Ensino Médio completo |  |  |
+| CURSO | Técnico em Secretariado |  |  |
+
+ESPECÍFICO
+
+ATRIBUIÇÕES GENÉRICAS
+
+Acompanhamento e controle das atividades da Administração em nível de técnico em secretariado, redação de textos, controle de agendas e arquivos, respeitando a formação, a legislação profissional e os regulamentos do serviço.
+
+| CARGO | TÉCNICO EM TURISMO | CLASSE /REF | A-1 |
+|---|---|---|---|
+|  |  | NÍVEL | CNM |
+|  | REQUISITOS PARA INGRESSO |  |  |
+| ESCOLARIDADE | Ensino Médio completo |  |  |
+| CURSO | Técnico ou profissionalizante em Turismo. |  |  |
+
+ESPECÍFICO
+
+ATRIBUIÇÕES GENÉRICAS
+
+Execução e acompanhamento das atividades-meio e atividades-fim, na área de Turismo, respeitando a formação e legislação profissional e os regulamentos do serviço.
+
+8
+
+lácio Senador Hélio Camp
+
+GOVERN • pove onc/Fax: (95) 21217930 / 2121793 - RORAIMA - 2201/2016 12-39:35
+
+TABELA III
+
+CARGOS DE NIVEL BÁSICO (CNB)
+
+| CARGO | ARTÍFICE | CLASSE /REF | A-1 |
+|---|---|---|---|
+|  |  | NÍVEL | CNB |
+|  | REQUISITOS PARA INGRESSO |  |  |
+| ESCOLARIDADE | Alfabetizado. |  |  |
+
+CURSO ESPECÍFICO
+
+ATRIBUIÇÕES GENÉRICAS
+
+Executar ou auxiliar a execução de tarefas e trabalhos relacionados com as atividades-meio e atividades-fim do órgão de lotação, nas áreas de manutenção e reforma predial, instalação de redes elétricas e hidráulicas, de máquinas, equipamentos, aparelhos, respeitando as normas técnicas e os regulamentos do Serviço.
+
+| CARGO | OPERADOR DE RÁDIO | CLASSE/REF | A-1 |
+|---|---|---|---|
+|  |  | NÍVEL | CNB |
+|  | REQUISITOS PARA INGRESSO |  |  |
+| ESCOLARIDADE | Alfabetizado. |  |  |
+| CURSO | Curso Técnico ou Profissionalizante em Operação de Rádio. |  |  |
+
+ESPECÍFICO
+
+ATRIBUIÇÕES GENÉRICAS
+
+Operar equipamentos de rádio e comunicação, respeitando as normas técnicas e os regulamentos do Serviço.
+
+| CARGO | PILOTO PRÁTICO DE NAVEGAÇÃO | CLASSE /REF |
+|---|---|---|
+|  |  | NÍVEL CNB |
+|  | REQUISITOS PARA INGRESSO |  |
+| ESCOLARIDADE | Alfabetizado. |  |
+| CURSO | Habilitação exigida nos termos da legislação própria. |  |
+
+ESPECÍFICO
+
+ATRIBUIÇÕES GENÉRICAS
+
+Condução de embarcação e equipamentos de navegação, respeitando a legislação, as normas técnicas e os regulamentos do Serviço.
+
+Je
+
+Palácio Senador Hélio Campos
+
+Praça do Centro Cívico s/n® - CEP: 69.301-380 -Boa Vista-RR - Brasil
+
+-mail.:gabinete@gabgov.rr.gov.
+
+OVERN BOU Fone/Fax: (95) 21217930 / 212179 RORAIMA - Dennyson. Athan - 22/01/2016 12:39:35
+
+TABELA IV
+
+CARGOS EM EXTINÇÃO (CET)
+
+| CARGO | AUXILIAR ADMINISTRATIVO | CLASSE /REF | A-1 |
+|---|---|---|---|
+|  |  | NÍVEL | CNB |
+|  | REQUISITOS PARA INGRESSO |  |  |
+| ESCOLARIDADE | Ensino Fundamental Completo. |  |  |
+
+CURSO ESPECÍFICO
+
+ATRIBUIÇÕES GENÉRICAS
+
+Auxiliar a execução de tarefas relacionadas com as atividades-meio e as atividades-fim do órgão de lotação, respeitando os regulamentos do Serviço.
+
+| CARGO | COZINHEIRO | CLASSE /REF | A-1 |
+|---|---|---|---|
+|  |  | NIVEL | CET |
+| ESCOLARIDADE | Alfabetizado |  |  |
+
+CURSO ESPECÍFICO
+
+ATRIBUIÇÕES GENÉRICAS
+
+Atividade culinária de acordo com as normas de higiene e do Serviço.
+
+| CARGO | GARÇOM | CLASSE/REF | A-1 |
+|---|---|---|---|
+|  |  | NÍVEL | CET |
+| ESCOLARIDADE | Alfabetizado. |  |  |
+
+CURSO ESPECÍFICO
+
+ATRIBUIÇÕES GENÉRICAS
+
+Serviços de hotelaria em conformidade com as normas técnicas e os regulamentos do Serviço.
+
+| CARGO | MERENDEIRO | / CLASSE /REF/ A-1 |
+|---|---|---|
+|  |  | NÍVEL CET |
+| ESCOLARIDADE | Alfabetizado. |  |
+
+CURSO ESPECÍFICO
+
+ATRIBUIÇÕES GENÉRICAS
+
+Atividade culinária voltada para a merenda escolar, de acordo com as normas de higiene e do regulamento do Serviço.
+
+| CARGO | MOTORISTA | CLASSE/REF | A-1 |
+|---|---|---|---|
+|  |  | NÍVEL | CET |
+| ESCOLARIDADE Alfabetizado. |  |  |  |
+| CURSO | Carteira Nacional de Habilitação - Nível Profissional. |  |  |
+|  | Palácio Senador Hélio Campos |  |  |
+|  | Praça do Centro Cívico s/n° - CEP: 69.301-380 - Boa Vista-RR - Brasil |  |  |
+| VERI | E-mail.:gabinete@gabgov.rr.gov.br |  |  |
+| DO POVO | Fone/Fax: (95) 21217930 / 21217932 |  |  |
+
+- RORAIMA -
+
+Dennyson. Athan - 22/01/2016 12:39:35
+
+ESPECÍFICO
+
+ATRIBUIÇÕES GENÉRICAS
+
+Condução de veículos automotores de acordo com a legislação, normas técnicas e os regulamentos do Serviço.
+
+| CARGO | OPERADOR DE MÁQUINAS | CLASSE/REF | A-1 |
+|---|---|---|---|
+|  |  | NÍVEL | CET |
+
+ESCOLARIDADE Alfabetizado
+
+CURSO ESPECÍFICO
+
+ATRIBUIÇÕES GENÉRICAS
+
+Operação de máquinas e equipamentos rodoviários, respeitadas as normas técnicas e os regulamentos do Serviço.
+
+| CARGO | OPERADOR DE USINA DE ASFALTO E | CLASSE/REF | A-1 |
+|---|---|---|---|
+|  | PISTA |  |  |
+|  |  | NÍVEL | CET |
+
+ESCOLARIDADE Alfabetizado.
+
+CURSO ESPECÍFICO
+
+ATRIBUIÇÕES GENÉRICAS
+
+Operação de máquinas e equipamentos rodoviários de usinagem de asfalto, respeitando as normas técnicas e os regulamentos do Servico.
+
+8
+
+Palácio Senador Hélio Campos
+
+Praça do Centro Cívico s/n® - CEP: 69.301-380 -Boa Vista-RR - Brasil
+
+E-mail.:gabinete (@gabgov.rr.gov.br Fone/Fax: (95) 21217930 / 21217932
+
+• RORAIMA - Dennyson. Athan - 22/01/2016 12:39:35
+
+| MÉDIO | NÍVEL |  |  | SUPERIOR |  | NIVEL |  |
+|---|---|---|---|---|---|---|---|
+| ARTESÃO ASSISTENTE ADMINISTRATIVO ALMOXARIFE | CARGOS |  | SOCIÓLOGO SECRETÁRIO EXECUTIVO BILÍNGUE SECRETÁRIO EXECUTIVO REVISOR MATEMÁTICO IMPLEMENTADOR DE SOFTWARE HISTORIADOR FISICO DESENVOLVEDOR DE SOFTWARE CONTADOR BIBLIOTECARIO ANTROPÓLOGO ANALISTA TÉCNICO DE TURISMO ANALISTA TÉCNICO ADMINISTRATIVO ANALISTA EDUCACIONAL ANALISTA DE SUPORTE ANALISTA DE SISTEMAS ANALISTA DE RECURSOS HUMANOS ANALISTA DE COMUNICAÇÃO SOCIAL ADMINISTRADOR DE REDES DE DADOS ADMINISTRADOR DE BANCO DE DADOS ADMINISTRADOR CARGOS |  |  |  |  |
+| CLASSE |  |  |  |  |  | CLASSE |  |
+| 4.891,22 3.977,01 3.233,67 2.629,27 2.137,84 | TABELA FINANCEIRA NÍVEL MÉDIO II-A | 10.384,24 | 8.443,34 | 6.865,21 | 5.582,04 | 4.538,71 | TABELA FINANCEIRANÍVEL SUPERIOR I-A ANEXO III DA LEI N.° 1032/2016 |
+| 5.037,96 4.096,32 3.330,69 2.708,15 2.201,98 |  | 10.695,77 | 8.696,64 | 7.071,16 | 5.749,50 | 4.674,87 |  |
+| 5.189,10 4.219,21 3.430,61 2.789,40 2.268,03 |  | 11.016,64 | 8.957,54 | 7.283,30 | 5.921,99 | 4.815,12 |  |
+| 5.344,77 4.345,79 3.533,52 2.873,08 2,336,08 | REFERÊNCIA | 11.347,14 | 9.226,26 | 7.501,80 | 6.099,65 | 4.959,57 | REFERÊNCIA |
+| 5.505,11 4.476,16 3.639,53 2.959,27 2.406,16 |  | 11.687,55 | 9.503,05 | 7.726,85 | 6.282,64 | 5.108,36 |  |
+| 5.670,27 4.610,45 3.748,72 3.048,05 2.478,34 |  | 12.038,18 | 9.788,14 | 7.958,66 | 6.471,12 | 5.261,61 |  |
+| 5.840,38 4.748,76 3.861,18 3.139,49 2.552,69 |  | 12.399,33 | 10.081,79 | 8.197,42 | 6.665,25 | 5.419,46 |  |
+
+"Amazônia: Patrimônio das Brasileiros"
+
+| BÁSICO | NÍVEL | MÉDIO | NÍVEL | MÉDIO | NÍVEL |
+|---|---|---|---|---|---|
+| 3.390,41 OPERADOR DE RÁDIO | 1.438,71 CARGOS | AGENTE SÓCIO-ORIENTADOR AGENTE SÓCIO-INSTRUTOR AGENTE SÓCIO-GERIÁTRICO 2.658,14 CARGOS |  | TÉCNICO EM TURISMO TÉCNICO EM SECRETARIADO TÉCNICO EM CONTABILIDADE SECRETÁRIO DE ESCOLA PROGRAMADOR DE MICROCOMPUTADOR DESENHISTA AGENTE DE COMUNICAÇÃO SOCIAL | CARGOS |
+|  | CLASSE |  | CLASSE |  | > CLASSE |
+| 3.291,66 2.676,42 2.176,18 1.769,43 | TABELA FINANCEIRA NÍVEL BÁSICO III-A | 6.081,63 4.944,92 4.020,68 3.269,18 | TABELA FINANCEIRA NÍVEL MÉDIO II-C | 5.508,30 4.478,75 3.641,64 2.960,98 2.407,55 TABELA FINANCEIRA NÍVEL MEDIO REFERENCI |  |
+| 2.756,72 2.241,46 1.822,51 1.481,87 |  | 6.264,08 5.093,27 4.141,30 3.367,25 2.737,88 |  | 5.673,55 4.613,11 3.750,88 3.049,81 2.479,78 |  |
+| 3.492,13 2.839,42 2.308,71 1.877,19 1.526,33 |  | 6.452,00 5.246,07 4.265,53 3.468,27 2.820,02 |  | 5.843,76 4.751,51 3.863,41 3.141,31 2.554,17 |  |
+| 2.924,60 1.933,51 1.572,12 |  | 3.572,32 2.904,62 |  | 6.019,07 3.979,31 3.235,55 2.630,79 |  |
+| 3.596,89 2.377,97 | REFERÊNCIA | 6.645,56 5.403,45 4.393,50 | REFERÊNCIA | 4.894,05 |  |
+| 3,704,80 3.012,34 2.449,31 1.991,51 1.619,28 |  | 6.844,93 5.565,55 4.525,31 3.679,49 2.991,76 |  | 6.199,64 5.040,88 4.098,69 3.332.,61 2.709,72 |  |
+| 3.815,94 3.102,71 2.522,79 2.051,26 1.667,86 |  | 7.050,28 4.661,06 3.789,87 3.081,51 |  | 6.385,63 5.192,10 3.432,59 2.791,01 |  |
+|  |  | 5.732,52 |  | 4.21,65 |  |
+| 3.195,79 1.717,89 |  | 7.261,79 5.904,50 4.800,90 3.903,57 3.173,96 |  | 6.577,20 5.347,86 4.348,30 3.535,57 2.874,74 |  |
+| 3.930,42 2.598,47 2.112,79 |  |  |  |  |  |
+
+"Amazônia: Patrimênio des Brasileiros"
+
+| BÁSICO | NÍVEL | BÁSICO | NÍVEL |  | NÍVEL |
+|---|---|---|---|---|---|
+| GARÇOM |  | MERENDEIRO COZINHEIRO |  | ARTIFICE |  |
+| AUXILIAR ADMINISTRATIVO |  | AUXILIAR DE SERVIÇOS GERAIS |  | PILOTO PRÁTICO DE NAVEGAÇÃO |  |
+|  | CARGOS |  | CARGOS | CARGOS |  |
+|  | CLASSE |  | CLASSE | CLASSE |  |
+| 3.291,66 2.676,42 2.176,18 1.769,43 1.438,71 | TABELA FINANCEIRA NÍVEL BÁSICO EM EXTINÇÃO III-D | 2.754,30 2.239,50 1.820,92 1.480,57 1.203,84 | TABELA FINANCEIRA NÍVEL BÁSICO EM EXTINÇÃO III-C | 3.706,95 3.014,09 2.450,73 1.992,67 1.620,22 | TABELA FINANCEIRA NÍVEL BÁSICO III-B |
+| 3.390,41 2.756,72 2.241,46 1.822,51 1.481,87 |  | 2.836,93 2.306,68 1.875,54 1.524,99 1.239,96 |  | 3.818,15 3.104,51 2.524,25 2.052,45 1.668,83 |  |
+| 3.492,13 2.839,42 2.308,71 1.877,19 1.526,33 |  | 2.922,04 2.375,88 1.931,81 1.570,74 1.277,15 |  | 3.932,70 3.197,64 2.599,98 2.114,02 1.718,89 |  |
+| 3.596,89 1.572,12 |  | 3.009,70 1.989,76 1.617,86 1.315,47 |  | 4.050,68 3.293,57 2.677,98 2.177,44 |  |
+| 2.924,60 2.377,97 1.933,51 | REFERÊNCIA | 2.447,16 | REFERÊNCIA | 1.770,46 | REFERÊNCIA |
+| 3.704,80 3.012,34 2.449,31 1.991,51 1.619,28 |  | 3.099,99 2.520,57 2.049,46 1.666,40 1.354,93 |  | 4.172,20 3.392,38 2.758,32 2.242,76 1.823,57 |  |
+| 3.102,71 1.667,86 |  | 3.192,99 2.110,94 1.716,39 1.395,58 |  | 4.297,37 2.841,07 2.310,05 |  |
+| 3.815,94 2.522,79 2.051,26 |  | 2.596,19 |  | 3.494,15 1.878,28 |  |
+| 2.598,47 2.112,79 |  |  |  | 4.426,29 3.598,98 |  |
+| 3.930,42 3.195,79 1.717,89 |  | 3.288,78 2.674,08 2.174,27 1.767,88 1437.15 |  | 2.926,30 2.379,35 1.934,63 |  |
+
+M
+
+ESTADO DE RORAIMA
+
+"Amazônia: Patrimônio dos Brasileiros"
+
+|  |  | SUPERIOR |  |  | NÍVEL | BÁSICO | NÍVEL |
+|---|---|---|---|---|---|---|---|
+|  |  |  |  | ADMINISTRADOR |  |  |  |
+|  |  | SOCIOLOGO SECRETÁRIO EXECUTIVO BILINGUE REVISOR MATEMÁTICO IMPLEMENTADOR DE SOFTWARE HISTORIADOR FISICO DESENVOLVEDOR DE SOFTWARE CONTADOR BIBLIOTECARIO ANTROPÓLOGO ANALISTA TÉCNICO DE TURISMO ANALISTA EDUCACIONAL ANALISTA DE SUPORTE ANALISTA DE SISTEMAS ANALISTA DE RECURSOS HUMANOS ANALISTA DE COMUNICAÇÃO SOCIAL ADMINISTRADOR DE REDES DE DADOS |  |  |  | OPERADOR DE MÁQUINAS MOTORISTA |  |
+| SECRETÁRIO EXECUTIVO |  |  |  |  |  |  |  |
+|  |  | ANALISTA TÉCNICO ADMINISTRATIVO |  | ADMINISTRADOR DE BANCO DE DADOS | CARGOS | OPERADOR DE USINA DE ASFALTO E PISTA | CARGOS |
+|  |  |  |  |  | CLASSE |  | CLASSE |
+| 8.430,05 | 6.854,40 | 5.573,26 | 4.531,57 | 3.684,58 | ANEXO IV DA LEI N.° 1032/2016 | 2.928,80 2.381,38 |  |
+|  |  |  |  |  | TABELA FINANCEIRA DE ESCALONAMENTO NÍVEL SUPERIOR I-A - 2016 |  |  |
+| 8.682,95 | 7.060,04 | 5.740,46 | 4.667,52 | 3.795,12 | REFERÊNCIA | 4.430,07 3.602,05 | 1.936,28 TABELA FINANCEIRA NÍVEL BÁSICO EM EXTIN REFERENCI |
+|  |  |  |  |  |  | 4.562,97 3.710,11 3.016,66 2.452,82 1.994,37 |  |
+| 8.943,44 | 7.271,84 | 5.912,67 | 4.807,54 | 3.908,97 |  | 4.699,86 3.821,42 3.107,16 2.526,41 2.054,20 |  |
+| 9.211,75 | 7.489,99 | 6.090,05 | 4.951,77 | 4.026,24 |  | 4,840,86 3.936,06 3.200,38 2.602,20 2.115,83 |  |
+| 9.488,10 | 7.714,69 | 6.272,75 | 5.100,32 | 4.147,03 |  | 4.986,08 4.054,14 3.296,39 2.680,26 2.179,30 |  |
+| 9.772,74 | 7.946,13 | 6.460,93 | 5.253,33 | 4.271,44 |  | 5.135,66 4.175,76 3.395,28 2.760,67 2.244,68 |  |
+| 10.065,92 |  |  |  |  |  | 5.289,73 3.497,14 2.843,49 2.312,02 |  |
+|  | 8.184,52 | 6.654,76 | 5.410,93 | 4.399,58 |  | 4.301,04 |  |
+
+|  | SUPERIOR | NIVEL |  |  | SUPERIOR |  |  | NÍVEL |
+|---|---|---|---|---|---|---|---|---|
+|  | ANALISTA TÉCNICO ADMINISTRATIVO ANALISTA EDUCACIONAL ANALISTA DE SUPORTE ANALISTA DE SISTEMAS ANALISTA DE RECURSOS HUMANOS ANALISTA DE COMUNICAÇÃO SOCIAL ADMINISTRADOR DE REDES DE DADOS ADMINISTRADOR DE BANCO DE DADOS ADMINISTRADOR CLASSE |  | SOCIÓLOGO SECRETÁRIO EXECUTIVO BILÍNGUE SECRETÁRIO EXECUTIVO REVISOR MATEMATICO IMPLEMENTADOR DE SOFTWARE HISTORIADOR FÍSICO DESENVOLVEDOR DE SOFTWARE CONTADOR BIBLIOTECARIO ANTROPOLOGO ANALISTA TÉCNICO DE TURISMO ANALISTA TÉCNICO ADMINISTRATIVO ANALISTA EDUCACIONAL ANALISTA DE SUPORTE ANALISTA DE SISTEMAS ANALISTA DE RECURSOS HUMANOS ANALISTA DE COMUNICAÇÃO SOCIAL |  |  |  | ADMINISTRADOR | CLASSE |
+|  |  | CARGOS |  |  |  |  | ADMINISTRADOR DE BANCO DE DADOS | CARGOS |
+| 5.582,04 | 4.538,71 | TABELA FINANCEIRA DE ESCALONAMENTO NÍVEL SUPERIOR I-A- 2018 | 9.407,16 | 7.648,88 | 6.219,24 | 5.056,81 | 4.111,65 | TABELA FINANCEIRA DE ESCALONAMENTO NÍVEL SUPERIOR I-A- 2017 |
+| 5.749,50 | 4.674,87 |  | 9.689,37 | 7.878,35 | 6.405,82 | 5.208,52 | 4.235,00 |  |
+| 5.921,99 | 4.815,12 | REFERÊNCIA | 9.980,05 | 8.114,70 | 6.597,99 | 5.364,77 | 4.362,05 |  |
+| 6.099,65 | 4.959,57 |  | 10.279,46 | 8.358,14 | 6.795,93 | 5.525,71 | 4.492,91 | REFERÊNCIA |
+| 6.282,64 | 5.108,36 | UI | 10.587,84 | 8.608,88 | 6.999,81 | 5.691,49 | 4.627,70 |  |
+| 6.471,12 | 5.261,61 |  |  | 8.867,15 | 7.209,80 | 5.862,23 | 4.766,53 |  |
+|  |  |  | 10.905,47 11.232,64 |  |  |  |  |  |
+| 6.665,25 | 5.419,46 |  |  | 9.133,16 | 7.426,10 | 6.038,10 | 4.909,53 |  |
+
+| MÉDIO NÍVEL |  | MÉDIO NÍVEL |  |  |  |
+|---|---|---|---|---|---|
+| ARTESÃO ASSISTENTE ADMINISTRATIVO ALMOXARIFE |  | ARTESÃO ASSISTENTE ADMINISTRATIVO ALMOXARIFE |  | SOCIÓLOGO SECRETÁRIO EXECUTIVO REVISOR MATEMÁTICO IMPLEMENTADOR DE SOFTWARE HISTORIADOR FISICO DESENVOLVEDOR DE SOFTWARE CONTADOR BIBLIOTECARIO ANTROPÓLOGO ANALISTA TECNICO DE TURISMO |  |
+|  |  |  | SECRETÁRIO EXECUTIVO BILÍNGUE |  |  |
+| CARGOS |  | CARGOS |  |  |  |
+|  | CLASSE | CLASSE |  |  |  |
+|  |  | TABELA FINANCEIRA DE ESCALONAMENTO NÍVEL MÉDIO II-A - 2016 |  |  |  |
+| 4.091,18 3.326,50 2.704,75 2.199,21 1.788,16 | TABELA FINANCEIRA DE ESCALONAMENTO NÍVEL MÉDIO II-A - 2017 | 3.291,12 2.675,98 2.175,81 1.769,14 1.438,47 | 10.384,24 | 8.443,34 | 6.865,21 |
+| 4.213,92 3.426,30 2.785,90 2.265,19 1.841,80 |  | 3.389,85 2.756,26 2.241,09 1.822,21 1.481,62 | 10.695,77 | 8.696,64 | 7.071,16 |
+| 4.340,33 3.529,09 2.869,47 2.333,14 1.897,06 |  | 3.491,54 2.838,94 2.308.32 1.876,88 1.526,07 | 11.016,64 | 8.957,54 | 7.283,30 |
+| 4.470,54 3.634,96 2.955,56 2.403,14 1.953,97 REFERÊNCIA |  | 3.596,29 2.924,11 2.377,57 1.933,18 1.571,86 REFERÊNCIA | 11.347,14 | 9.226,26 | 7.501,80 |
+|  |  | 1.991,18 | 11.687,55 | 9.503,05 | 7.726,85 |
+| 4.604,66 3.744,01 3.044,22 2.475,23 2.012,59 |  | 3.704,18 3.011,84 2.448,90 1.619,01 |  |  |  |
+|  |  | 3.102,19 2.522,37 2.050,91 | 12.038,18 | 9.788,14 | 7.958,66 |
+| 4.742,80 3.856,33 3.135,55 2.549,49 2.072,97 |  | 3.815,30 1.667,58 |  |  |  |
+| 4.885,08 3.972,02 2.625,97 2.135,16 |  | 3.929,76 3.195,26 2.598.04 2.112,44 1.717,61 | 12.399,33 | 10.081,79 | 8.197,42 |
+
+3.229,62
+
+| SECRETÁRIO DE ESCOLA TECNICO EM SECRETARIADO TÉCNICO EM TURISMO TÉCNICO EM CONTABILIDADE PROGRAMADOR DE MICROCOMPUTADOR DESENHISTA AGENTE DE COMUNICAÇÃO SOCIAL CARGOS |  | SECRETÁRIO DE ESCOLA TÉCNICO EM SECRETARIADO TECNICO EM TURISMO TÉCNICO EM CONTABILIDADE PROGRAMADOR DE MICROCOMPUTADOR DESENHISTA 1.668,56 CARGOS | 4.891,22 ARTESÃO ASSISTENTE ADMINISTRATIVO ALMOXARIFE | CARGOS |
+|---|---|---|---|---|
+| 4.745,53 3.858,55 3.137,36 2.550,96 2.074,16 NÍVEL | 3.932,07 . | AGENTE DE COMUNICAÇÃO SOCIAL. NÍVEL | 4.096,32 | NÍVEL |
+| 4.607,31 3.746,17 3.045,98 2.476,66 2.013,75 CLASSE TABELA FINANCEIRA DE ESCALONAMENTO NÍVEL MÉDIO II-B - 2017 |  | 3.706,35 3.013,60 2.450,33 1.992,35 1.619,96 CLASSE TABELA FINANCEIRA DE ESCALONAMENTO NÍVEL MÉDIO II-B - 2016 | - 3.977,01 3.233,67 2.629,27 2.137,84 CLASSE TABELA FINANCEIRA DE ESCALONAMENTO NÍVEL MÉDIO II-A - 2018 |  |
+|  | 3.817,54 3.104,01 2.523,84 2.052,12 |  | 5.037,96 3.330,69 2.708,15 2.201,98 |  |
+| 4.887,90 3.974,31 3.231,48 2.627,49 2.136,39 |  | 3.197,13 2.599,56 2.113,68 1.718,62 + | 5.189,10 4.219,21 3.430,61 2.789,40 2.268,03 REFERÊNCIA |  |
+| 5.034,54 4.093,54 3.328,42 2.706,31 2.20,485 | 4.050,03 3.293,05 2.677,55 2.177,09 1.770,17 |  | 5.344,77 3.533,52 2.873,08 2.336,08 |  |
+| REFERÊNCIA |  | REFERÊNCIA | 4.345,79 |  |
+| 5.185,57 4.216,35 3.428,27 2.787,50 2255,41) | 4.171,53 3.391,84 2.757,87 2.242,40 |  | 5.505,11 4.476,16 3.639,53 2.959,27 |  |
+|  |  | 1.823,28 |  | 2.406,16 |
+| 5.341,14 4.342,84 3.531,12 2.871,13 2,334,49 | 4.296,68 3.493,59 | 2.309,68 1.877,98 | 5.670,27 4.610,45 3.748,72 |  |
+|  | 2.840,61 |  |  | 3.048,05 2.478,34 |
+| 5.501,37 4.473,12 3.637,06 2.957,26 2.404,52 | 4.425,58 3.598,40 2.925,83 2.378,97 1.934,32 |  | 5.840,38 4.748,76 3.861,18 3.139,49 2.552,69 |  |
+
+| MÉDIO | NÍVEL | MÉDIO | NÍVEL | MÉDIO | NÍVEL |
+|---|---|---|---|---|---|
+| AGENTE SÓCIO-ORIENTADOR AGENTE SÓCIO-INSTRUTOR AGENTE SÓCIO-GERIÁTRICO CARGOS |  | AGENTE SÓCIO-ORIENTADOR AGENTE SÓCIO-INSTRUTOR AGENTE SÓCIO-GERIÁTRICO CARGOS |  | SECRETARIO DE ESCOLA TÉCNICO EM SECRETARIADO TECNICO EM TURISMO TECNICO EM CONTABILIDADE PROGRAMADOR DE MICROCOMPUTADOR DESENHISTA AGENTE DE COMUNICAÇÃO SOCIAL | CARGOS |
+|  | CLASSE |  | CLASSE |  | CLASSE |
+| 5.086,84 4.136,07 3.363,00 2.734,43 2.223,34 |  | 4.092,05 3.327,21 2.705,33 2.199,68 1.788,54 - | TABELA FINANCEIRA DE ESCALONAMENTO NÍVEL MÉDIO II-C - 2016 | 5.508,30 4.478,75 3.641,64 2.960,98 2.407,55 | TABELA FINANCEIRA DE ESCALONAMENTO NÍVEL MÉDIO II-B - 2018 |
+|  | TABELA FINANCEIRA DE ESCALONAMENTO NÍVEL MÉDIO II-C - 2017 |  |  |  |  |
+| 4.260,15 3.463,89 2.816,46 2.290,04 |  | 3.427,03 2.786,49 2.265,67 | N | 3.750,88 3.049,81 |  |
+| 5.239,45 |  | 4.214,81 1.842,20 |  | 5.673,55 4.613,11 |  |
+| 3.567,81 2.358,74 |  | 3.529,84 2.870,08 |  | 3.141,31 |  |
+| 5.396,63 4.387,95 2.900,95 |  | 4.341,26 2.333,64 1.897,46 |  | 5.843,76 4.751,51 3.863,41 |  |
+|  | REFERÊNCIA | 3.635,73 | REFERÊNCIA |  | REFERÊNCIA |
+| 5.558,53 4.519,59 3.674,84 2.987,98 2.429,50 |  | 4.471,49 3.744,81 2.956,18 2.403,65 1.954,39 |  | 6.019,07 4.894,05 3.979,31 3.235,55 2.630,79 |  |
+| 2.502,39 |  |  |  |  |  |
+| 5.725,28 4.655,18 3.785,09 3.077,62 |  | 4.605,64 3.044,87 2.475,76 2.013,02 |  | 6.199,64 5.040,88 4.098,69 3.332,61 2.709,72 |  |
+| 5.897,04 4.794,84 3.898,64 3.169,95 2.577,46 |  | 4.743,81 3.857,15 3.136.22 2.550,03 2.073,41 |  | 6.385,63 5.192,10 4.221,65 3.432,59 2.791,01 |  |
+| 6.073,95 4.938,68 4.015,60 3.265,05 2.654,78 |  | 4.886,12 3.972,86 3.230,30 2.626,53 2.135,61 |  | 6.577,20 5.347,86 4.348,30 3.535,57 2.874,74 |  |
+
+| BÁSICO | NÍVEL | BÁSICO |  | NÍVEL |  | MÉDIO | NÍVEL |
+|---|---|---|---|---|---|---|---|
+| OPERADOR DE RÁDIO |  |  | OPERADOR DE RÁDIO |  |  | AGENTE SÓCIO-ORIENTADOR AGENTE SÓCIO-INSTRUTOR AGENTE SÓCIO-GERIÁTRICO |  |
+|  | CARGOS |  |  | CARGOS |  |  | CARGOS |
+|  | CLASSE |  |  | CLASSE |  |  | CLASSE |
+| 2.753,25 2.238,64 1.820,22 1.480,01 1.203,38 | TABELA FINANCEIRA DE ESCALONAMENTO NÍVEL BÁSICOIII-A - 2017 | 2.214,83 1.967,85 | 1.057,81 | TABELA FINANCEIRA DE ESCALONAMENTO NÍVEL BÁSICOIII-A - 2016 | 4.944,92 | 3.269,18 | TABELA FINANCEIRA DE ESCALONAMENTO NÍVEL MÉDIO II-C - 2018 |
+| 2.305,80 1.874,83 1.524,41 |  |  |  |  |  |  |  |
+| 2.835,84 1.239,48 |  | 2.281,27 |  |  |  | 5.093,27 4,141,30 3.367,25 2.737,88 |  |
+| 2.920,92 2.374,97 1.931,07 1.570,14 1.276,67 |  | 2.349,71 1.910,53 |  |  | 6.452,00 5.246,07 4.265,53 3.468,27 |  |  |
+| 3.008,55 1.617,24 1.314,97 |  |  |  |  | 4.303,50 |  |  |
+| 2.446,22 1.989,00 | REFERÊNCIA | 2.420,20 | 1.300,98 | REFERÊNCIA | 6.645,56 5.403,45 3.572,32 |  | REFERÊNCIA |
+| 3.098,80 2.519,61 2.048,67 1.665,76 1.354,41 |  | 2.492,81 2.026,88 1.648,04 1.340,01 1.089,55 |  |  |  | 3.679,49 |  |
+| 3.191,77 2.595,20 2.110,13 1.715,73 1.395,05 |  | 2.087,69 1.697,48 1.380,21 1.122,24 |  |  | 7.050,28 4.661.06 |  |  |
+|  |  | 2.567,59 |  |  | 5.732,52 |  |  |
+| 3.287,52 2.673,05 2.173,44 1.767,20 1.436,90 |  | 2.644,62 2.150,32 1.748,41 1.421,61 1.155,90 |  |  |  | 5.904,50 4.800,90 3.903,57 3.173,96 |  |
+
+| BÁSICO | NIVEL | BÁSICO | NÍVEL | OPERADOR DE RÁDIO | NÍVEL |
+|---|---|---|---|---|---|
+| ARTIFICE |  | ARTIFICE |  |  |  |
+|  |  | PILOTO PRÁTICO DE NAVEGAÇÃO |  |  |  |
+| PILOTO PRÁTICO DE NAVEGAÇÃO |  |  |  |  |  |
+|  | CARGOS |  | CARGOS |  | CARGOS |
+|  | CLASSE |  | CLASSE |  | CLASSE |
+| 3.100,60 2.521,07 2.049,86 1.666,73 1.355,20 TABELA FINANCEIRA DE ESCALONAMENTO NÍVEL BASICORE - 2017 |  | 2.514,84 2.044,80 1.662,61 1.351,85 1.099,18 - | TABELA FINANCEIRA DE ESCALONAMENTO NÍVEL BÁSICO-B - 2016 | 3.291,66 2.676,42 2.176,18 1.769,43 1.438,71 | TABELA FINANCEIRA DE ESCALONAMENTO NÍVEL BÁSICOIII-A - 2018 |
+| 3.193,62 2.596,70 2.111,36 1.716,73 1.395,86 |  | 2.590,29 2.106,14 1.712,49 1.392,41 1.132,16 |  | 3.390,41 2.756,72 2.241,46 | 1.481,87 |
+| 2.674,60 2.174,70 1.768,23 1.437,73 |  | 2.668,00 2.169,33 1.763,86 1.434,18 1.166,12 |  | 3.492,13 2.839,42 2.308,71 1.877,19 1.526,33 |  |
+| 2.754,84 2.239,94 1.821,28 1.480,86 |  | 2.748,04 2.234,41 1.816,78 1.477,21 1.201,10 | REFERÊNCIA |  | 3.596,89 2.924,60 2.377,97 1.933,51 1.572,12 REFERÊNCIA |
+| 3.489,75 2.837,49 2.307,14 1.875,91 1.525,29 |  | 2.830,48 2.301,44 1.871,28 1.521,52 1.237,14 |  |  | 1.619,28 |
+| 3.594,44 2.922,61 2.376,35 1.932,19 1.571,05 |  | 2.915,39 1.927,42 1.567,17 1.274,25 |  | 3.815,94 3.102,71 2.522,79 | 1.667,86 |
+|  |  | 2.370,48 |  |  |  |
+| 3.702,28 3.010,29 2.447,64 1.990,16 1.618,18 |  | 3.002,86 2.441,60 1.985,24 1.614,18 1.312,48 |  | 3.930,42 3.195,79 2.598,47 2.112,79 1.717,89 |  |
+
+"Amazônia, Patrimônio dos Brasileiros"
+
+| BÁSICO | NÍVEL | BÁSICO | NÍVEL | BÁSICO | NÍVEL |
+|---|---|---|---|---|---|
+| MERENDEIRO COZINHEIRO |  | MERENDEIRO COZINHEIRO |  | ARTIFICE |  |
+| AUXILIAR DE SERVIÇOS GERAIS |  | AUXILIAR DE SERVIÇOS GERAIS |  | PILOTO PRÁTICO DE NAVEGAÇÃO |  |
+|  | CARGOS |  | CARGOS |  | CARGOS |
+|  | CLASSE |  | CLASSE |  | CLASSE |
+| 2.436,46 1.981,06 1.610,79 1.309,72 1.064,92 |  | 2.118,62 1.722,63 1.400,66 1,138,86 926,00 | TABELA FINANCEIRA DE ESCALONAMENTO NÍVEL BÁSICO EM EXTINÇÃOIII-C - 2016 | 3.706,95 3.014,09 2.450,73 1.992,67 1.620,22 TABELA FINANCEIRA DE RSCALONAMENTO NIVEL BASICO B-2018 |  |
+|  | TABELA FINANCEIRA DE ESCALONAMENTO NÍVEL BÁSICOIII-C - 2017 |  |  |  |  |
+| 2.509,55 2.040,50 1.659,11 1.349,01 1.096,87 |  | 2.182,18 1.774,31 1.442,68 1.173,03 |  | 3.818,15 3.104,51 2.524,25 2.052,45 1.668,83 |  |
+| 2.584,84 2.101,71 1.708,88 1.389,48 1.129,77 |  | 2.247,65 1.827,54 1.485,96 1.208,22 982,39 |  | 3.932,70 3.197,64 2.599,98 2.114,02 1.718,89 |  |
+| 2.662,39 2.164,76 1.760,15 1.431,16 | REFERÊNCIA | 2.315,07 1.882,37 1.530,54 1.244,47 1.011,87 | REFERÊNCIA | 3.293,57 2.677,98 2.177,44 1.770,46 |  |
+|  | 1.163.67 | 953,78 |  | 4.172,20 3.392,38 2.758,32 2.242,76 1.823,57 |  |
+| 2.742,26 2.229,71 1.812,96 1.474,10 1.198,58 |  | 2.384,53 1.938,84 1.576,45 1.281,80 1.042,22 |  |  |  |
+| 2.824,52 2.296,60 1.867,34 1.518,32 1.234,53 |  | 2.456,06 1.997,00 1.623,75 1.320,25 1.073,49 |  | 4.297,37 3.494,15 2.841,07 2.310,05 1.878,28 |  |
+| 2.909,26 2.365,50 1.923,36 1.563,87 1.271,57 |  | 2.529,74 2.056,91 1.672,46 1.359,86 1.105,09 |  | 4.426,29 3.598,98 2.926,30 2.379,35 1.934,63 |  |
+
+| BÁSICO | NÍVEL | BÁSICO | NÍVEL | BÁSICO | NİVEL |
+|---|---|---|---|---|---|
+| GARÇOM |  | GARÇOM |  | MERENDEIRO COZINHEIRO |  |
+| AUXILIAR ADMINISTRATIVO |  | AUXILIAR ADMINISTRATIVO |  |  |  |
+|  |  |  |  | AUXILIAR DE SERVIÇOS GERAIS |  |
+|  | CARGOS |  | CARGOS |  | CARGOS |
+|  | CLASSE |  | CLASSE |  | > CLASSE |
+| 2.753,25 2.238,64 1.820,22 1.480,01 1.203,38 |  | 2.214,83 1.800,86 1.464,26 1.190,58 968,05 |  | 2.754,30 | 1.203,84 - |
+|  | TABELA FINANCEIRA DE ESCALONAMENTO NÍVEL BÁSICOEM EXTINÇÃOIII-D - 2017 |  |  |  | TABELA FINANCEIRA DA ESCALONAMENTO NIVEL BASICONIC 201S |
+|  |  |  | TABELA FINANCEIRA DE ESCALONAMENTO NÍVEL BÁSICO EM EXTINÇÃOIII-D - 2016 |  |  |
+| 2.305,80 |  | 2.281,27 1.854,88 1.508,19 1.226,30 997,09 |  | 2.836,93 2.306,68 1.875,54 1.524,99 1.239,96 N |  |
+| 2.920,92 2.374,97 1.931,07 1.570,14 1.276,67 |  | 2.349,71 1.910,53 1.553,44 1.263,09 1.027,00 |  | 2.922,04 2.375,88 1.931,81 1.570,74 1.277,15 |  |
+| 3.008,55 2.446,22 1.989,00 1.617,24 1.314,97 |  | 2.420,20 1.967,85 1.600,04 1.300,98 1.057,81 | REFERÊNCIA | 3.009,70 2.447,16 1.989,76 1.617,86 1.315,47 |  |
+|  | REFERÊNCIA |  |  |  |  |
+| 3.098,80 2.519,61 2.048,67 1.665,76 |  | 2.492,81 2.026,88 1.648,04 1.340,01 1.089,55 |  | 3.099,99 2.520,57 2.049,46 1.666,40 1.354,93 |  |
+| 2.595,20 1.715,73 |  | 2.567,59 2.087,69 1.697,48 1.380,21 1.122,24 |  | 3.192,99 2.596,19 2.110,94 1.716,39 1.395,58 |  |
+| 3.287,52 2.673,05 2.173,44 1.767,20 |  | 2.644,62 2.150,32 1.748,41 1.421,61 1.155,90 |  | 3.288,78 2.674,08 2.174,27 1.767,88 1.437,45 |  |
+
+| BÁSICO | NÍVEL | BÁSICO | NÍVEL |  | NÍVEL |
+|---|---|---|---|---|---|
+| MOTORISTA |  | MOTORISTA |  | GARÇOM |  |
+| OPERADOR DE USINA DE ASFALTO E PISTA OPERADOR DE MÁQUINAS | CARGOS | OPERADOR DE USINA DE ASFALTO E PISTA OPERADOR DE MAQUINAS | CARGOS | AUXILIAR ADMINISTRATIVO | CARGOS |
+|  | CLASSE |  | CLASSE |  | CLASSE |
+| 3.705,46 3.012,88 2.113,17 | TABELA FINANCEIRA DE ESCALONAMENTO NÍVEL BÁSICO EM EXTINÇÃOIII-E - 2017 | 2.980,85 2.423,70 1.970,69 1.602,35 1.302,86 | TABELA FINANCEIRA DE BSCALONAMENTO NIVEL BASICO EM EXTINGCOII-E-2016 | 3.291,66 2.676,42 2.176,18 1.769,43 1.438,71 | TABELA FINANCEIRA DE ESCALONAMENTO NÍVEL BÁSICOEM EXTINÇÃOIII-D - 2018 |
+| 3.816,62 3.103,26 2.523,24 2.051,62 |  | 3.070,27 2.496,41 2.029,81 1.650,42 1.341,95 |  | 3.390,41 2.756,72 2.241,46 1.822,51 1.481,87 |  |
+| 3.931,12 3.196,36 2.598,93 |  | 3.162,38 2.571,31 2.090,71 1.699,94 |  | 3.492,13 2.839,42 2.308,71 1.526,33 |  |
+|  | 1.718,20 |  | 1.382,20 | 1.877,19 |  |
+| 3.292,25 2.676,90 | 1.769,75 | 3.257,25 2.648,45 2.153,43 1.750,93 1.423,67 |  | 3.596,89 2.377,97 1.933,51 |  |
+|  | REFERÊNCIA |  |  |  | 2.924,60 2.449,31 1.572,12 REFERÊNCIA |
+|  | 1.32,31 | 3.354,97 2.727,90 2.218,03 1.803,46 1.466,38 |  | 3.704,80 3.012,34 1.991,51 1.51928 |  |
+| 4.295,64 3.492,75 2.839,93 |  | 3.455,62 2.809,74 2.284,57 1.857,57 1.510,37 |  | 3.815,94 3.102,71 2.522,79 2.051,26 1.667,86 |  |
+|  |  | 3.559,29 2.894,03 2.353,11 1.913,29 1.555,68 |  | 3.930,42 3.195,79 2.598,47 2.112,79 1.717,89 |  |
+
+BÁSICO NÍVEL MOTORISTA OPERADOR DE MAQUINAS OPERADOR DE USINA DE ASFALTO E: PISTA CARGOS
+
+CLASSE
+
+4.430,07 3.602,05 2.928,80 2.381,38 1.936,28 TABELA FINANCEIRA DE ESCALONAMENTO NÍVEL BÁSICOEM EXTINÇÃOIII-E - 2018
+
+4.562,97 3.710,11 3.016,66 2.452,82 1.994,37 4.699,86 3.821,42 3.107,16 2.526,41 2.054,20 4.840,86 3.936,06 3.200,38 2.602,20 2.115,83 REFERÊNCIA 4.986,08 4.054,14 3.296,39 2.680,26 2.17,300 5.135,66 4.175,76 3.395,28 2.760,67 2.244,68 5.289,73 4.301,04 3.497,14 2.843,49 2.312,02

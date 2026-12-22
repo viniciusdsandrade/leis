@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 40, de 25 de maio de 1993
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 GOVEilMO DO ESTADO DE RORAIMA
 
 LEI NO 040 DE 25 DE MAIO DE 1993.
@@ -21,7 +23,7 @@ AUTORIZA O PODER EXECUTIVO A DOAR A ESCO LA AGROTÉCNICA DE RORAIMA A UNIVERSIDA
 
 O GOVERNADOR DO ESTADO DE RORAIMA, faço saber que a Assembléia Legislativa do Estado aprovou e eu sanciono a seguinte Lei;
 
-Art. 1Q - Fica autorizada a doação da Escola Agrotéc nica de Roraima à Universidade Federal de Roraima - UPRR.
+Art. 1º - Fica autorizada a doação da Escola Agrotéc nica de Roraima à Universidade Federal de Roraima - UPRR.
 
 Parágrafo Onico - A doação prevista neste artigo com preende as instalações físicas, móveis, equipamentos e acervo técnico da Escola Agrotécnica de Roraima, bem como a área física que integra o atual patrimônio da mesma.
 

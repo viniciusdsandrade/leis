@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 1.090, de 02 de agosto de 2016
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 LEIN° I.09O DE 2 DE ACOSTO DE 2016.
 
 Autoriza o Poder Executivo a abrir ao Orçamento Fiscal do Estado, em favor da Universidade Estadual de Roraima, Crédito Suplementar no valor global de RS 110.410,02 (cento e dez mil, quatrocentos e dez reais e dois centavos), para os fins que especifica.

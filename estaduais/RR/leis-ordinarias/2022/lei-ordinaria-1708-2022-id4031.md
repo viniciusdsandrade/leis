@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 1.708, de 21 de julho de 2022
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 Roraima Assembleia Legislativa O Poderdo Povo
 
 LEIN'1.708,DE21DE.JULHO DE2022

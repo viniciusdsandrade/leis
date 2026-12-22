@@ -13,6 +13,8 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 122, de 18 de novembro de 2025
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 @ 91 ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA Í11'
 
 :""'.... Ima

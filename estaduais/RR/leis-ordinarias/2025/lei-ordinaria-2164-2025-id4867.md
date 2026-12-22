@@ -13,26 +13,48 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.164, de 24 de abril de 2025
 
-Estado de Roraima Amazânia: património dos brasileiros
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI Ne 2.164, DE 24 DE ABRIL DE 2025
+Estado de Roraima
 
-Estabelece aos hospitais e matclrnídades das redes públicase privadasde saúdedo estadode Roraima obrigatoriedade de orientar e fornecer treinamento e capacitação aos pais e responsáveissobre a manobra de Heimlich (manobra de desengasgo) e prevenção de morte súbita de recém-nascidos durante o acompanhamento de pós-natal.
+"Amazônia: patrimônio dos brasileiros"
 
-O GOVERNADOR DO ESTADO DERORAIMA: Faço saber que a Assembleia Legislativa aprovou e eu sanclono a seguinte Lei:
+LEI Nº 2.164, DE 24 DE ABRIL DE 2025.
 
-Art. lg O pós-natal das gestantes assessoradas nia rede de saúde pública e privada deverá conter, dentre os seus procedimentos, a realização dé orientação e treinamento aos pais e responsáveis sobre a manobra de Heimliclh (manobra de desengasgo) e prevenção de morte súbita de recém-nascidos.
+Estabelece aos hospitais e maternidades das redes públicas e privadas de saúde do estado de Roraima a obrigatoriedade de orientar e fornecer treinamento e capacitação aos pais e responsáveis sobre a manobra de Heimlich (manobra de desengasgo) e prevenção de morte súbita de recém-nascidos durante o acompanhamento de pós-natal.
 
-$ 1e Deverão participar da orientação e treinamento os pais ou responsáveis legais do bebê
+O GOVERNADOR DO ESTADO DE RORAIMA:
 
-$ 2e Poderá ter reforço sobre a orientação e [reinamento nas consultas de acompanhamento do recém-nascido.
+Faço saber que a Assembleia Legislativa aprovou e eu sanciono a seguinte Lei:
 
-Art. 2g A ministração do procedimento deveráser feita pdr profissionais da saúde, com qualificação conteúdo e carga horária mínima definida.
+**Art. 1º** O pós-natal das gestantes assessoradas na rede de saúde pública e privada deverá conter, dentre os seus procedimentos, a realização de orientação e treinamento aos pais e responsáveis sobre a manobra de Heimlich (manobra de desengasgo) e prevenção de morte súbita de recém-nascidos.
 
-Art. 3e Deve ser afixada, em local visível para o l)úblico em geral, cartaz com a informação sobre a realização de orientação e treinamento da manobra de Heimlich (manobra de desengasgo) e prevenção de morte s.úbta de recém-nascidos durante o pós-natal em todas as unidades de saúde pút:laicae privada do estado
+**§ 1º** Deverão participar da orientação e treinamento os pais ou responsáveis legais do bebê.
 
-Art. 4e O Poder Executivo regulamentará esta Lei no clue couber
+**§ 2º** Poderá ter reforço sobre a orientação e treinamento nas consultas de acompanhamento do recém-nascido.
 
-Art. 5e Esta Lei entra em vigor na data de sua publica(lão
+**Art. 2º** A ministração do procedimento deverá ser feita por profissionais da saúde, com qualificação, conteúdo e carga horária mínima definida.
 
-PalácioSenador Hélio Campos/RR, 24 de abril de 2025
+**Art. 3º** Deve ser afixada, em local visível para o público em geral, cartaz com a informação sobre a realização de orientação e treinamento da manobra de Heimlich (manobra de desengasgo) e prevenção de morte súbita de recém-nascidos durante o pós-natal em todas as unidades de saúde pública e privada do estado.
+
+**Art. 4º** O Poder Executivo regulamentará esta Lei no que couber.
+
+**Art. 5º** Esta Lei entra em vigor na data de sua publicação.
+
+Palácio Senador Hélio Campos/RR, 24 de abril de 2025.
+
+Lei Ordinária PARA CAAUNATHIOOLANNA 177500AT CA 1211000082009 0801
+
+(assinatura eletrônica) ANTONIO DENARIUM
+
+Governador do Estado de Roraima
+
+sei. 8 Documento assinado eletronicamente por Antonio assinatura Denarium, Governador do Estado de Roraima, em 24/04/2025, às eletronica
+
+19:44, conforme Art. 5º, XIII, "b", do Decreto Nº 27.971-E/2019.
+
+A autenticidade do documento pode ser conferida no endereço https://sei.rr.gov.br/autenticar informando o código verificador 17125867 e o código CRC D9F5BFCB.
+
+13101.0000983/2025.08 17250961V2
+
+}=: paulistir amparat

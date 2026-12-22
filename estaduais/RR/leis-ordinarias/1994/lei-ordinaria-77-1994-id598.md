@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 77, de 29 de agosto de 1994
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 Estado de Roraima
 
 Assembléia Legislativa
@@ -23,7 +25,7 @@ O PRESIDENTE DA ASSEMBLÉIA LEGISLATIVA DO ESTADO DE RORAIMA, DEPUTADO AÍRTON A
 
 "Dispõe sobre normas para Emissão de Receitas Médicas"
 
-Art. 1Q - As receitas médicas expedidas no âmbito do Estado, serão obrigatoriamente emitidas nas seguintes formas:
+Art. 1º - As receitas médicas expedidas no âmbito do Estado, serão obrigatoriamente emitidas nas seguintes formas:
 
 I - impressos por equipamentos de Processamentos de Dados;
 
@@ -31,7 +33,7 @@ II - datilografadas; e/ou
 
 III - manuscritas em letra de forma.
 
-**Art. 22** - A fiscalização ao cumprimento desta Lei, é de competência dos seguintes órgãos.
+**Art. 2º** - A fiscalização ao cumprimento desta Lei, é de competência dos seguintes órgãos.
 
 a) Secretaria Estadual de Saúde;
 
@@ -39,9 +41,9 @@ b) Comissão Permanente de Saúde e Educação da Assembléia Legislativa do Est
 
 Parágrafo Único - 0 disposto no caput deste artigo é facultado aos Conselhos Regional e Estadual de Medicina e Farmácia.
 
-**Art. 39** - Esta lei entra em vigor na data de sua publicação.
+**Art. 3º** - Esta lei entra em vigor na data de sua publicação.
 
-**Art. 49** - Revogam-se as disposições em contrário.
+**Art. 4º** - Revogam-se as disposições em contrário.
 
 Palácio Antônio Martins, em 29 de agosto de 199429 de agosto de 1994.
 

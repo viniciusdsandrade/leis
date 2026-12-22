@@ -13,32 +13,34 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.171, de 24 de abril de 2025
 
-:5 MBLEIA LEGISLATIVA DO ESTADO DE RORAIMA ÍÍI::D g !$FIBP !.:iiplilil\ optem' do»
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEIN.2.171,DE24DE ABRIL DE2025
+LEI N. 2.171, DE 24 DE ABRIL DE 2025
 
-Institui a realização dloexame Teste do Olhinho, para detecçãode câncer nos olhos de recém-nascíidos, e dá outras providências.
+Institui a realização do exame Teste do Olhinho, para detecção de câncer nos olhos de recém-nascidos, e dá outras providências.
 
-O presidente da ASSEMBLEIALEGlsLATlyA DO ESTAD(]pDE ROjtAIMA promulga, nos termos do $ 8' do art. 43 da Constituição Estadual, a seguinte lei, resultante de prometovetado pelo governador do estado de Roraima e veto rejeitadc- pelo parlamento estadual:
+O presidente da ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA promulga, nos termos do § 8º do art. 43 da Constituição Estadual, a seguinte lei, resultante de projeto vetado pelo governador do estado de Roraima e veto rejeitado pelo parlamento estadual:
 
-Art. I' Será realizado o exame Teste do Olhinho para detecçãode câncer nos olhos em recém-nascidos, nas maternidades e hospitais públicos e privados do estado de Roraima. visando a detecção da neoplasia denominada retinoblastoma
+**Art. 1º** Será realizado o exame Teste do Olhinho para detecção de câncer nos olhos em recém-nascidos, nas maternidades e hospitais públicos e privados do estado de Roraima, visando a detecção da neoplasia denominada retinoblastoma.
 
-**Parágrafo único.** O Teste do Olhinho, a que alude o caput deste artigo, de:veráser realizado nas primeiras 72 (setenta e duas) horas após o nascimento
+**Parágrafo único.** O Teste do Olhinho, a que alude o caput deste artigo, deverá ser realizado nas primeiras 72 (setenta e duas) horas após o nascimento.
 
-Art. 2' O exame para detecção do retinoblastoma deverá ser realizado uma rez ao ano em crianças na faixa etária de zero a três anos de idade.
+**Art. 2°** O exame para detecção do retinoblastoma deverá ser realizado uma vez ao ano em crianças na faixa etária de zero a três anos de idade.
 
-Art. 3' Caso sda apontada alteração que indique a presença do retinoblastoma, os pais devem ser avisados e a criança encaminhada para o devido tratamento
+**Art. 3°** Caso seja apontada alteração que indique a presença do retinoblastoma, os pais devem ser avisados e a criança encaminhada para o devido tratamento.
 
-Art. 4' O estado, através da Secretaria de Estado de Saúde, divulgartí qual a unidade responsável pelo exame mais específico e pelo respectivo tratamento
+**Art. 4°** O estado, através da Secretaria de Estado de Saúde, divulgará qual a unidade responsável pelo exame mais específico e pelo respectivo tratamento.
 
-Art. 5' A Secretaria de Estado de Saúde poderá firmar convênios com entidades públicas e particulares a Hlmde dar maior alcance ao cumprimento desta Lei
+**Art. 5º** A Secretaria de Estado de Saúde poderá firmar convênios com entidades públicas e particulares a fim de dar maior alcance ao cumprimento desta Lei.
 
-Art. 6' As despesasdecorrentes da execução desta Lei correrão à conta de dotações orçamentártas próprias
+**Art. 6°** As despesas decorrentes da execução desta Lei correrão à conta de dotações orçamentárias próprias.
 
-Art. 7' Esta Lei entra em vigor após 90 (noventa) dias de sua publicação.
+**Art. 7°** Esta Lei entra em vigor após 90 (noventa) dias de sua publicação.
 
-Palácio Antânio Augusto Mastins, 24. de abril de 2025
+Palácio Antônio Augusto Martins, 24 de abril de 2025.
 
-Praçado Centrocívico, 202 i'ãÕÕ;-5500/550
+Deputado Est ual SOLDADO SAMPAIO
 
-.\LE-RRnaintemet:!!Bp$;#8j:rr.leg.br/. ' '
+Presidente da Asse Mela Legislativa do Estado de Roraima
+
+Praça do Centro Cívico, 202 - Centro - CEP 69301-380 - Boa Vista - Roraima - Brasil. Fone (95) 4009-5500/5501. ALE-RR na internet: https://al.rr.leg.br/.

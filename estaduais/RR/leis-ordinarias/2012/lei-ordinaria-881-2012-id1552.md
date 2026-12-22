@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 881, de 21 de dezembro de 2012
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 fSLEIfl LEGISLfiTIUfl / RÜRAIffi 21-DEZ-2B12 13:19 091061 1/3
 
 LEIN° 8 81 DE 21 DE DEZEMBRO DE 2012

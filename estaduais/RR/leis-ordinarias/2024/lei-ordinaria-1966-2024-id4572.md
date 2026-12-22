@@ -13,24 +13,34 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 1.966, de 15 de abril de 2024
 
-@ qllãhu ASSEMBI.EÍA i.Ecisi.AVIVA DO ESTADO nx RORAIMA H:iinana:a LEIN.1.966,DE15DE ABRIL DE2024
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
+
+LEI N. 1.966, DE 15 DE ABRIL DE 2024
 
 Dispõe sobre a equiparação do lúpus eritematoso sistêmico às deficiências físicas e intelectuais para os efeitos jurídicos e dá outras providências.
 
-O Presidente da ASSEMBLEIA LEGISLATIVA DO ESTADO DE ROjtAIMA promulga, nos tempos do $ 8' do art. 43 da Constituição Estadual a seguinte lei, resultante de prometo vetado pelo Govemador do Estado de Roraima e rejeitado pelo parlamento estadual: Art. I' Fica equiparado o lúpus eritematoso sistêmico -- LES às deâciências físicas e intelectuais para os efeitos jurídicos em todo o Estado de Roraima.
+O Presidente da ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA promulga, nos termos do § 8º do art. 43 da Constituição Estadual a seguinte lei, resultante de projeto vetado pelo Governador do Estado de Roraima e rejeitado pelo parlamento estadual:
 
-$l' Às pessoasportadorasda doençade que trata o caput desteartigo ülcamassegurados os mesmos direitos e garantias dos benefícios sociais das pessoascom deficiência ílísica ou intelectual previstos na Constituição Federal.
+**Art. 1º** Fica equiparado o lúpus eritematoso sistêmico - LES às deficiências físicas e intelectuais para os efeitos jurídicos em todo o Estado de Roraima.
 
-$2' Fica assegurado, também, o atendimento prioritário às pessoas portadoras de lúpus eritematoso sistêmico pelos estabelecimentospúblicos e privados sediados no Estado de Roraima, bem como Bica assegurado às mesmas o direito ao uso de vagas de estacionamentos reservadas às pessoas com necessidades especiais. $ $3' Para efeitos desta lei, consideram-se estabelecimentosas agências bancárias, casas lotéricas, educandários, hospitais, clínicas, postos de saúde, farmácias, padarias, supermercados, hipermercados, atacadistas, postos de combustível, bem como todo e qualquer estabelecimento que ofereça atendimento ao público.
+**§1°** Às pessoas portadoras da doença de que trata o caput deste artigo ficam assegurados os mesmos direitos e garantias dos benefícios sociais das pessoas com deficiência física ou intelectual previstos na Constituição Federal.
 
-Art. 2' Para fazer jus ao atendimento prioritário, a pessoa portadora do lúpus eritematoso sistêmico deverá estar munida de documento Hlmaadopor profissional médico que ateste a sua condição.
+**§2°** Fica assegurado, também, o atendimento prioritário às pessoas portadoras de lúpus eritematoso sistêmico pelos estabelecimentos públicos e privados sediados no Estado de Roraima, bem como fica assegurado às mesmas o direito ao uso de vagas de estacionamentos reservadas às pessoas com necessidades especiais.
 
-Art. 3' Os estabelecimentos indicados no $ 3' do art. I' deverão promover a ampla divulgação do conteúdo desta lei em suasdependências.
+**§3°** Para efeitos desta lei, consideram-se estabelecimentos as agências bancárias, casas lotéricas, educandários, hospitais, clínicas, postos de saúde, farmácias, padarias, supermercados, hipermercados, atacadistas, postos de combustível, bem como todo e qualquer estabelecimento que ofereça atendimento ao público.
 
-Art. 4' As despesasresultantes da aplicação desta lei correrão à conta de dotações previstas no orçamento vigente.
+**Art. 2°** Para fazer jus ao atendimento prioritário, a pessoa portadora do lúpus eritematoso sistêmico deverá estar munida de documento firmado por profissional médico que ateste a sua condição.
 
-Art. 5' Esta lei entra em vigor na data de sua publicação
+**Art. 3º** Os estabelecimentos indicados no § 3º do art. 1º deverão promover a ampla divulgação do conteúdo desta lei em suas dependências.
 
-Palácio Antânio Augusto Marfins, 15 de abril de 2024
+**Art. 4°** As despesas resultantes da aplicação desta lei correrão à conta de dotações previstas no orçamento vigente.
 
-Praçado CentroCívico, 202-- Centro-- CEP 69301-380 BoaVista -- Roraima-- Brasil. Fone(95) 4009-5500/5501 ALE-RR na intemet: httosl//al.rr.lez.br/.
+**Art. 5°** Esta lei entra em vigor na data de sua publicação.
+
+Palácio Antônio Augusto Martins, 15 de abril de 2024.
+
+Deputado Estadual SOLDADO SAMPAIO
+
+Presidente da Assembleia egislativa do Estado de Roraima
+
+Praça do Centro Cívico, 202 - Centro - CEP 69301-380 - Boa Vista - Roraima - Brasil. Fone (95) 4009-5500/5501. ALE-RR na internet: https://al.rr.leg.br/.

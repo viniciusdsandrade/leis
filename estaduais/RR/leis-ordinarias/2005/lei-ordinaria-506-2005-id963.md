@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 506, de 28 de outubro de 2005
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 LEI N° 506 DE 28 DE OUTUBRO DE 2005.
 
 "Dispõe sobre a criação do Programa g de Estágio Remunerado para Estudantes do 3 Ensino Médio e dáoutras providências." §

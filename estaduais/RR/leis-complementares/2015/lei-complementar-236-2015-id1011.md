@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 236, de 11 de fevereiro de 2015
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 LEI COMPLEMENTAR N° 236 DE li DE fevereiro DE 2015
 
 "Altera e acresce dispositivos à Lei Complementar n° 164, que reorganiza a Defensoria Pública do Estado de Roraima e estabelece a competência e a estrutura dos seus órgãos, a organização e o estatuto da respectiva carreira."

@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 268, de 12 de junho de 2018
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 LEI COMPLEMENTAR N° 268 DE 12 DE JUNHO DE 2018.
 
 Dispõe sobre requisitos e critérios diferenciados para concessão de aposentadoria especial da Carreira da Polícia Civil do Estado de Roraima, aposentadoria por invalidez permanente e pensão por morte, de que trata o Art. 40, § 4°, inciso II, da Constituição Federal e Art. 27, §70, inciso II, da Constituição Estadual.

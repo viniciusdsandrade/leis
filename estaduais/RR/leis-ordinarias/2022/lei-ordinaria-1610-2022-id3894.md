@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 1.610, de 04 de janeiro de 2022
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 Roraima Assembleia Legislativa a Pnd r do Ptwt>
 
 LEI N' 1.610, DE 04 DE JANEIRO DE 2022

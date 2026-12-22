@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 340, de 06 de dezembro de 2023
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 Estado de Roraima "Amazânia: património dos brasileiros"
 
 LEI COMPLEMENTAR Ne 340, DE 6 DE DEZEMBRO DE 2023.

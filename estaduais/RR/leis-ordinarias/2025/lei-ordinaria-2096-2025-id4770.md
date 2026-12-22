@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.096, de 03 de janeiro de 2025
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 Estado de Roraima "Amazõnia: património dos brasileiros"
 
 LEI Ne 2.096, DE 3 DE JANEIRO DE 2025
@@ -27,7 +29,7 @@ Art. l9 Ficao Poder Executivo, com base nos fundamentos, objetívos e instrument
 
 Parágrafoúnico. Para os efeitos desta lei, entende-sepor regularização fundiária o conjunto de medidas técnicas, jurídicas, urbanística:s, ambientais e sociais, que visem à regularização de ocupações em imóveis urbanos cle domínio do estado de Roraima, mediante outorga de instrumentos de titulação ac-s ocupantes, de modo a garantir o direito social à moradia, o pleno desenvolviment:o das funções sociais da propriedade urbana e o direho ao meio ambienl:e ecologicamente equilibrado.
 
-Art 2Q Respeitadas as diretrizes gerais da política urbana estabeleciola pelas leis federais a Poética Estadual de Regularização Fundiária Urbana observará:
+Art 2º Respeitadas as diretrizes gerais da política urbana estabeleciola pelas leis federais a Poética Estadual de Regularização Fundiária Urbana observará:
 
 1- a ampliação do acesso à terra urbanizada para a população de bai):a renda, com prioridade de permanênciana área ocupada, assegurando o nível adequado de habitabilidade e a melhoria das condições de sustentabilidade urbanística, social e ambiental;
 

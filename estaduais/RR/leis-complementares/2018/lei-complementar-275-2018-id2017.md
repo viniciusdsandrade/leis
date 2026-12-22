@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 275, de 18 de dezembro de 2018
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 ASSEMBLEIA LEGISLATIVA DO ESTADO D RORAIMA "Amazônia: Patrimônio dos Brasileiros" ASSEMBI ria LEGISLATiv,,
 
 LEI COMPLEMENTAR N° 275, DE 18 DE DEZEMBRO DE 2018

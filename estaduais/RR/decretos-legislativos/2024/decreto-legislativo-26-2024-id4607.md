@@ -14,6 +14,8 @@ baixado_em: 2026-10-20
 ---
 # Decreto Legislativo nº 26, de 14 de maio de 2024
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 > Texto extraído da camada textual do PDF oficial; pode conter erros de reconhecimento. Confira o original indicado no cabeçalho.
 
 @ l$1 ASSEMBLEIA i.EGísLATivA no ESTADO DE RORAitwA li;ãi j3ora ri'ia

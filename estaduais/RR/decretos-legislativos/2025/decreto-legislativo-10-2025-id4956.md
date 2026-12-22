@@ -13,24 +13,28 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 10, de 08 de abril de 2025
 
-i @ $
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-gI ASSEA'IBI.EIA LEGISLATIVA DO ESTADO DE RORAIM.A HIIII EWIUE
+ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA
 
-DECRETOLEGISLATIVON.OI0/2025
+DECRETO LEGISLATIVO N. 010/2025
 
-Concedea ComendaOrdem do Mérito Legislativo de Roraima na categoria Grande Mérito à ExcelentíssimaSenhora Soda Guajajara,Ministra de Estadodos Povos Indígenas, e dá outra:s providências.
+Concede a Comenda Ordem do Mérito Legislativo de Roraima na categoria Grande Mérito à Excelentíssima Senhora Sonia Guajajara, Ministra de Estado dos Povos Indígenas, e dá outras providências.
 
-A ASSEMBLEIA LEGISLATIVA DO ESTADODE RORAIM.f\ faz saberqueo Plenário aprovou e eu, presidenteda Assembleia Legislativa, promulgo o seguinte Decreto Legislativo:
+A ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA faz saber que o Plenário aprovou e eu, presidente da Assembleia Legislativa, promulgo o seguinte Decreto
 
-Art. I' Fica concedida a Comenda Ordem do Mérito Legislativo, na categoria Grande Mérito, à Excelentíssima Senhora Soda Bone de cousa Salva Santos Soda Guajajara, Ministra de Estado dos Povos !ndígenas, pelas relevantes contribuições na defesa dos direitos dos povos indígenas, seus territórios e causassocioambientais no estado de Roraima, desde o início de sua gestãoà frente do Ministério dos Povos Indígenas.
+Legislativo:
 
-Art. 2' A Mesa Diretora adotará as providências necessáriasà reallização da Sessão Especial de entrega da comenda constante no presente instrumento normativ-o.
+**Art. 1°** Fica concedida a Comenda Ordem do Mérito Legislativo, na categoria Grande Mérito, à Excelentíssima Senhora Sonia Bone de Sousa Silva Santos - Sonia Guajajara, Ministra de Estado dos Povos Indígenas, pelas relevantes contribuições na defesa dos direitos dos povos indígenas, seus territórios e causas socioambientais no estado de Roraima, desde o início de sua gestão à frente do Ministério dos Povos Indígenas.
 
-Art. 3' Este decreto legislativo entra em vigor na data de sua publicação.
+**Art. 2°** A Mesa Diretora adotará as providências necessárias à realização da Sessão Especial de entrega da comenda constante no presente instrumento normativo.
 
-Palácio Antõnio Augusto Martins, Oê!de abril de 2025
+**Art. 3º** Este decreto legislativo entra em vigor na data de sua publicação.
 
-Praça do Centro Cívico, 202 Centro-- CEP 69301-380-- BoaVista -- Roraima-- Brasil. Fine (95) 4009-5500/550
+Palácio Antônio Augusto Martins, 08 de abril de 2025.
 
-ALE-RR na internet: https://al .rr.leg.br/.
+Deputado Estadual SOLDADO SAMPAIO
+
+Presidente da Asse ibleia Legislativa do Estado de Roraima
+
+Praça do Centro Cívico, 202 - Centro - CEP 69301-380 - Boa Vista - Roraima - Brasil. Fone (95) 4009-5500/5501. ALE-RR na internet: https://al.rr.leg.br/.

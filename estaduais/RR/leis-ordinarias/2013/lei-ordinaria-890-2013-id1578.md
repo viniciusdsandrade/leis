@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 890, de 23 de janeiro de 2013
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 •..".
 
 ^ &K fiSSEISLEIfi l£6ISUffI«^\*^^jH 23-JRN-2013 16:38 880875 2/3

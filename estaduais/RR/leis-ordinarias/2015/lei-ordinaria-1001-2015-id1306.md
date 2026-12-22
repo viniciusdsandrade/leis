@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 1.001, de 20 de julho de 2015
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 i&:?.3L£IA J$:SJü^qÍfflfyJ& 28-JU.-2815 13:35 081806 2/2 \
 
 GOVERNO DE RORAIMA "Amazônia: Patrimônio dos Brasileiros"

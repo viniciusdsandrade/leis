@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Emenda à Constituição nº 54, de 25 de maio de 2017
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 ASSEMBLEIA LEGISLATIVA IX / ESTADO DE RORAIMA "Amazônia. Patriolómo dos Brasileiros f)
 
 EMENDA À CONSTITUIÇÃO N° 054 DE 2017

@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 75, de 12 de julho de 1994
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 y r\
 
 GOVERNO DO ESTADO DE
@@ -57,9 +59,9 @@ e) empresas que oportunizem a geração e ampliação do nível de emprego de m�
 
 **Art. 39** - Os Incentivos Extrafiscais compreendem o apoio gerencial, tecnológico e mercadológico, mediante convênios a serem celebrados com órgãos oficiais da área, bem como a concessão de financiamento através de linhas de crédito subsidiadas, voltadas aos estabelecimentos de micro, pequeno e médio portes, dos setores agropecuários, agroindustrial, industrual e comercial de prestação de serviços.
 
-Art. 4Q - Os Incentivos de que trata esta Lei visam a expansão, diversificação, modernização e consolidação sócio-econômica do Estado de Roraima, com ênfase no desenvolvimento da agroindústria, indústria e sua interiorização.
+Art. 4º - Os Incentivos de que trata esta Lei visam a expansão, diversificação, modernização e consolidação sócio-econômica do Estado de Roraima, com ênfase no desenvolvimento da agroindústria, indústria e sua interiorização.
 
-Art. 5Q - O Poder Legislativo, no exercício de suas funções, exercerá a fiscalização desta Lei e provocará a ação do Poder Executivo em relação a sua não observância, na forma da Constituição Estadual.
+Art. 5º - O Poder Legislativo, no exercício de suas funções, exercerá a fiscalização desta Lei e provocará a ação do Poder Executivo em relação a sua não observância, na forma da Constituição Estadual.
 
 #### CAPÍTULO II
 
@@ -67,13 +69,13 @@ DOS INCENTIVOS FISCAIS
 
 ##### SEÇÃO I
 
-**Art. 69** - As empresas industriais, agroindustriais, agropecuárias e cooperativas de produção em funcionamento, as em instalação e as que venham a se instalar, poderão gozar dos incentivos fiscais de que trata o artigo 2Q, na forma disposta nesta Lei. /7J 1Q - A concessão dos incentivos caberá unicamente às empresas consideradas de fundamental interesse ao desenvolvimento do Estado de Roraima. I. § 2Q - Uma mesma empresa não poderá ter incentivada uma linha de produção que inclua simultaneamente a fabricação de bens intermediários e bens finais.
+**Art. 6º** - As empresas industriais, agroindustriais, agropecuárias e cooperativas de produção em funcionamento, as em instalação e as que venham a se instalar, poderão gozar dos incentivos fiscais de que trata o artigo 2Q, na forma disposta nesta Lei. /7J 1Q - A concessão dos incentivos caberá unicamente às empresas consideradas de fundamental interesse ao desenvolvimento do Estado de Roraima. I. § 2Q - Uma mesma empresa não poderá ter incentivada uma linha de produção que inclua simultaneamente a fabricação de bens intermediários e bens finais.
 
 ^
 
 - 02 -
 
-**Art. 79** - Consideram-se de fundamental interesse ao desenvolvimento econômico do Estado de Roraima, para efeito do que dispõe esta Lei, as empresas que satisfaçam pelo menos 3 (três) das seguintes condições:
+**Art. 7º** - Consideram-se de fundamental interesse ao desenvolvimento econômico do Estado de Roraima, para efeito do que dispõe esta Lei, as empresas que satisfaçam pelo menos 3 (três) das seguintes condições:
 
 a) concorram para a integração e consolidação do parque industrial do Estado de Roraima;
 
@@ -91,7 +93,7 @@ g) contribuam para o aumento da produção agropecuária do Estado; e
 
 h) contribuam com a geração de novos empregos.
 
-**Art. 89** - A empresa interessada requererá os incentivos ao Governo de Roraima através da Secretaria de Estado de Planejamento, Indústria e Comércio, devidamente fundamentada em projeto técnico-econômico ou até mesmo em Carta-Proposta, cujo modelo deve ser simplificado, e que demonstre a viabilidade do empreendimento e seu enquadramento nesta Lei.
+**Art. 8º** - A empresa interessada requererá os incentivos ao Governo de Roraima através da Secretaria de Estado de Planejamento, Indústria e Comércio, devidamente fundamentada em projeto técnico-econômico ou até mesmo em Carta-Proposta, cujo modelo deve ser simplificado, e que demonstre a viabilidade do empreendimento e seu enquadramento nesta Lei.
 
 **Art. 99** - A concessão do Incentivo Fiscal efetivar-se-á através de
 

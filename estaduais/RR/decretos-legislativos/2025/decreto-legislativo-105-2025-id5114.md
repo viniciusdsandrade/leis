@@ -13,20 +13,28 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 105, de 21 de outubro de 2025
 
-@ IE6hH ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA H:II ===1IIa
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-DECRETOLEGISLATIVO N.105/2025
+ASEMELKIA LEIS ATIVA DORSTADO DE ROMANA FEI Roraima Roraima Assembleia Legislativa
 
-Concede a comenda História Viva de Roraima à Base Aérea de Boa Vista - BABV edá outras providências.
+DECRETO LEGISLATIVO N. 105/2025
 
-A ASSEMBLEIALEGISLATIVA DO ESTADODE RORAIMA üiz saberqueo Plenário aprovou e eu, presidenteda Assembleia Legislativa, promulgo o segluintedecreto legislativo:
+Concede a comenda História Viva de Roraima à Base Aérea de Boa Vista - BABY e dá outras providências
 
-Art. I' Fica concedidaa comendaHistória Viva de Roraima, instituída pelo Decreto Legislativo n. 009, de 23 de novembro de 1999, à Base Aérea de Boa Vista BABV, pelos relevantes serviços prestados ao estado de Roraima ao longo de seus 41 anos de existência, em especial pelo papel ftlndamental na integração, defesa e desellvolvimento da região amazónica.
+A ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA faz saber que o Plenário aprovou e eu, presidente da Assembleia Legislativa, promulgo o seguinte decreto legislativo:
 
-Art. 2' A Mesa Diretora adotará as providências necessáriasà realizaçlãode Sessão Especial para entrega da comenda constante do presente instrumento normativo.
+**Art. 1°** Fica concedida a comenda História Viva de Roraima, instituída pelo Decreto
 
-Art. 3' Este decreto legislativo entra em vigor na data de sua publicação.
+Legislativo n. 009, de 23 de novembro de 1999, à Base Aérea de Boa Vista - BABV, pelos relevantes serviços prestados ao estado de Roraima ao longo de seus 41 anos de existência, em especial pelo papel fundamental na integração, defesa e desenvolvimento da região amazônica.
 
-Palácio Antânio Augusto Mastins, 21 de outubro de 2025
+**Art. 2°** A Mesa Diretora adotará as providências necessárias à realização de Sessão Especial para entrega da comenda constante do presente instrumento normativo.
 
-Praça do Centro Cívico, 202 Centro CEP 69301-380 Boa Vista Roraima Brasil. Fine(95) 4009-5500/5501 ALE-RR na internet: httos://al.rr.lea.br/
+**Art. 3º** Este decreto legislativo entra em vigor na data de sua publicação.
+
+Palácio Antônio Augusto Martins, 21 de outubro de 2025.
+
+Deputado Est dual SOLDADO SAMPAIO
+
+Presidente da Assembleia Legislativa do Estado de Roraima
+
+Praça do Centro Civico, 202 - Centro - CEP 69301-380 - Boa Vista - Roraima - Brasil. Fone (95) 4009-5500/5501. ALE-RR na internet: https://al.m.leg.br/.

@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.244, de 27 de agosto de 2025
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 @ili$ig ASSEMBLEIA LEGiSLATivA DO ESTADO OE RORAIMA IÍI.:a'lM !::=i:u!:uu
 
 LEI N' 2.244, DE 27 DE AGOSTO DE 2025

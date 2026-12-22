@@ -13,26 +13,50 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 1.410, de 03 de junho de 2020
 
-ASSEh/ÍBT.,ETAT,EGTST..ATAVAT)o ESTAR)O T)E RORATMA Lnazõnia : Pub'imõnio dos Bi'asi
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI N 1.410, DE 3 DE JUNHO DE 2020
+ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA
 
-Autoriza o Poder Executivo a criar um portal o/z///le e via telefone de comunicação entre profissionais da saúde mental e pessoas que sofrem com crise de ansiedade, pânico, depressãoe semelhantesdevido à quarentena preventiva,em razão da COVID-19, e dá outras providências.
+"Amazônia: Patrimônio dos Brasileiros"\* RORAIMA
 
-O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA p rom ulga :
+LEIN° 1.410, DE 3 DE JUNHO DE 2020
 
-Art. lo Fica autorizado o Poder Executivo a criar um portal de comunicação on///?ee via telefone entre psicólogos e pessoas com transtorno de ansiedade, pânico, depressão e semelhantes.
+Autoriza o Poder Executivo a criar um portal online e via telefone de comunicação entre profissionais da saúde mental e pessoas que sofrem com crise de ansiedade, pânico, depressão e semelhantes devido à quarentena preventiva, em razão da COVID-19, e dá outras providências.
 
-Art. 2' O portal deverá funcionar 24 (vinte e quatro) horas por dia, atendendoos indivíduos: 1 - em crise, que sofram dos transtornos descritos no art. I' desta Lei; 11- que se acharem inseguros e na necessidade de conversar com um profissional ou não profissional voluntário
+O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA promulga:
 
-Art. 3' Os profissionais da Saúde Mental poderão se cadastrar no portal $ 1' Entende-se por profissionais da Saúde Mental: 1- Psicólogosl 11- Psiquiatras 111- Neurologistas e outros.
+**Art. 1º** Fica autorizado o Poder Executivo a criar um portal de comunicação online e via telefone entre psicólogos e pessoas com transtorno de ansiedade, pânico, depressão e semelhantes.
 
-$ 2' Os profissionais descritos acima trabalharão de forma voluntária, sem qualquer encargo trabalhista ao Estado
+**Art. 2°** O portal deverá funcionar 24 (vinte e quatro) horas por dia, atendendo os indivíduos:
 
-Art. 4' Poderão ser cadastrados no portal voluntários não profissionais em Saúde Mental Parógrc{/h ú/?fco. Os nãos profissionais poderão conversar com o intuito de tranquilizar o indivíduo atendido
+1 - em crise, que sofram dos transtornos descritos no art. 1° desta Lei;
 
-Art. 5' Fica a encargo do Poder Executivo do Estado de Roraima estabelecer as demais diretrizes do portal
+II - que se acharem inseguros e na necessidade de conversar com um profissional ou não profissional voluntário.
 
-Art. 6' Esta Lei entra em vigor na data de sua publicação
+**Art. 3°** Os profissionais da Saúde Mental poderão se cadastrar no portal.
 
-Praça do CoentroCívico, 202 Centro -- Fonc (95) 3623-1395 Telefax: (95) 3623-3623 EP: 69.301-380 - 13oaVist Roraima -- Brasil -- ALE-RR n: internet: www.al.rr.gov.br
+**§ 1°** Entende-se por profissionais da Saúde Mental:
+
+1 - Psicólogos;
+
+Il - Psiquiatras;
+
+III - Neurologistas e outros.
+
+**§ 2°** Os profissionais descritos acima trabalharão de forma voluntária, sem qualquer encargo trabalhista ao Estado.
+
+**Art. 4°** Poderão ser cadastrados no portal voluntários não profissionais em Saúde Mental.
+
+**Parágrafo único.** Os nãos profissionais poderão conversar com o intuito de tranquilizar o indivíduo atendido.
+
+**Art. 5°** Fica a encargo do Poder Executivo do Estado de Roraima estabelecer as demais diretrizes do portal.
+
+**Art. 6°** Esta Lei entra em vigor na data de sua publicação.
+
+Palácio Antônjo Augusto Martins, 3 de junho de 2020.
+
+Deputado Estadual JALSER
+
+Presidente da Assembleia Legislativa do Estado de Roraima
+
+Praça do Centro Cívico, 202 - Centro - Fone (95) 3623-1395 - Telefax: (95) 3623-3623 CEP: 69.301-380 - Boa Vista - Roraima - Brasil - ALE-RR na internet: www.al.rr.gov.br

@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 1.248, de 07 de fevereiro de 2018
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 LEI N° 1248 DE 07 DE FEVEREIRO DE 2018.
 
 Altera e acresce dispositivos normativos à Lei n° 718, de 6 de julho de 2009, visando à absorção de manifestação e expressão do Movimento Religioso Cristão como patrimônio cultural do Estado de Roraima e dá outras providências.

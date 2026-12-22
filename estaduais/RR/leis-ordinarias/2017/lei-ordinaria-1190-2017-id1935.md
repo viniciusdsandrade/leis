@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 1.190, de 20 de junho de 2017
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 GOVERNO DE ROliAIMA 'Amazõnia: Pata mania dos Brasileiros
 
 LEI N.' 1190 DE 20 DE JUNHO DE 2017

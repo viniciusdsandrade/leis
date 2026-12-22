@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 977, de 04 de agosto de 2014
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 oisurriun / R d1Dm 05-013-2114 11:24 901551 3/3
 
 LEI N° 977 DE 4 DE AGOSTO DE 2014.

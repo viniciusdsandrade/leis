@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 20, de 03 de novembro de 1992
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 ISTADO .DE PORAfiVIA
 
 \* iíí í \ i »>^«WWWín4fc\* GERAL
@@ -23,7 +25,7 @@ proíbe a prática do tab&gista em locais fechados e dá ou trás providências.
 
 O GOVERNADOR DO ESTADO DE RORAIMA, faz saber que a As sembléia Legislativa do Estado aprovou e eu sanciono a seguinte Lei:
 
-**Art. 12** - Fica proibida a prática do tabagista em
+**Art. 1º** - Fica proibida a prática do tabagista em
 
 quaisquer locais fechados e de uso público, onde for obrigató rio o trânsito ou permanência de pessoas, especialmente:
 
@@ -45,7 +47,7 @@ bliotecas, salas de exposições de qualquer natureza e nosj espa ços onde se r
 
 VIII - nos locais por natureza vulneráveis a incên dios, nos depósitos de explosivos e inflamáveis, nos postos dis tribuidores de combustíveis, nas garagens, estabelecimentos ou empresas que acondicionem, armazenem ou transportem material de fácil combustão.
 
-**Art. 22** - Nos locais e meios de transportes abran gidos por esta Lei deverão ser afixados, com ampla visibilidade e de forma legível e de fácil identificação pelo público, avi sos indicativos da proibição: !
+**Art. 2º** - Nos locais e meios de transportes abran gidos por esta Lei deverão ser afixados, com ampla visibilidade e de forma legível e de fácil identificação pelo público, avi sos indicativos da proibição: !
 
 I - "PROIBIDO FUMAR";
 
@@ -53,7 +55,7 @@ II - o sinal internacional de proibido fumar;
 
 Parágrafo Único - A construção e funcionamento das salas para os fumantes, dependerão das normas técnicas e da au torização concedida pelo órgão de Vigilância Sanitária Estadual
 
-**Art. 32** - Fica atribuída a Vigilância Sanitária Es tadual a competência de:
+**Art. 3º** - Fica atribuída a Vigilância Sanitária Es tadual a competência de:
 
 I - fiscalizar e controlar as proibições con tidas nesta Lei e respectivos regulamentos;
 

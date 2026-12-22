@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 1.584, de 13 de dezembro de 2021
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 Estado de Roraima Amazânia: patrimânío dos brasileiros
 
 LEI N9 1.584, DE 13 DE DEZEMBRO DE 2021

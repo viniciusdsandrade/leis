@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 125, de 04 de setembro de 2007
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 LEICOMPLEMENTARN® 125 DE 04 DE SETEMBRO DE 2007.
 
 <J9

@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 1.330, de 31 de julho de 2019
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 ASSEM]3LEIA LE(}lSLATIVA 1)(,)EST,AI)(1)DE R(.)RAIMA \niazõnia: Patriniõilio Lli:ts 13i;isi
 
 LEI N' 1.330, DE 31 DE JULHO DE 2019

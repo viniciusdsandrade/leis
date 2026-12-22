@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 1.375, de 03 de fevereiro de 2020
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 GOVERNO DE RORAIMA Amazõnia: Património dos Brasileiros
 
 LEI N' \l;Nb DE d3 DE FEVEREIRO DE 2020

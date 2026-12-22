@@ -13,48 +13,52 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 1.652, de 22 de fevereiro de 2022
 
-Estado de Roraima "Amazõnia: património dos brasileiros"
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI Ne 1.652, DE 22 DE FEVEREIRO DE 2022
+Estado de Roraima "Amazônia: patrimônio dos brasileiros"
 
-Altera a Lei ne 1.644, de 25 de janeiro de 2022, que dispõe sobre a estrutura administrativa e funcional do Instituto de Pesose Medidasdo Estadode Roraima- IPEM/RR, extingue e cria cargos comissionados e dá outras providências.
+LEI Nº 1.652, DE 22 DE FEVEREIRO DE 2022.
 
-O GOVERNADOR DO ESTADO DERORAIMA: Faço saber que a Assembleia Legislativa aprovou e eu sanciono a seguinte Lei:
+Altera a Lei n° 1.644, de 25 de janeiro de 2022, que dispõe sobre a estrutura administrativa e funcional do Instituto de Pesos e Medidas do Estado de Roraima - IPEM/RR, extingue e cria cargos comissionados e dá outras providências.
 
-Art. le A Lei ne 1.644, de 25 de janeiro de 2022, passaa vigorar com as seguintes alterações:
+O GOVERNADOR DO ESTADO DE RORAIMA:
 
-Art. la Ficamextintos 8 (oito) cargos de Chefede Divisão. CDS-l; o cargo de Assessor Especial, CNES-111;2 (dois) cargos de Assessor técnico, CDl-l; o cargo de Assessor de Comunicação, CNES-111; 2 (dois) cargos de Secretário de Gabinete, FAl-1;2 (dois) cargos de Secretário de Diretor, FAl-ll;e 7 (sete) cargos de Secretáriode Divisão,FAl-lll,da estrutura do Instituto de Pesos e Medidas do Estado de Roraima - IPEM.constantes no Anexo Unico da Lei ne 536, de 24 de março de 2006. (NR)
+Faço saber que a Assembleia Legislativa aprovou e eu sanciono a seguinte Lei:
 
-Art. 2Q [...]
+**Art. 1º** A Lei nº 1.644, de 25 de janeiro de 2022, passa a vigorar com as seguintes alterações:
 
-$ 1QEm atenção aos valores vigentes para a administração diretado PoderExecutivo do Estadode Roraima, as remunerações dos cargos integrantes da estrutura administrativa do Instituto de Pesos e Medidas do Estado de Roraima - IPEM passarão a ser de:
+**Art. 1º** Ficam extintos 8 (oito) cargos de Chefe de Divisão, CDS-I; o cargo de Assessor Especial, CNES-|||; 2 (dois cargos de Assessor Técnico, CDI-l; o cargo de Assessor de Comunicação, CNES-III; 2 (dois) cargos de Secretário de Gabinete, FAI-I; 2 (dois) cargos de Secretário de Diretor, FAI-Il; e 7 (sete) cargos de Secretário de Divisão, FAI-II, da estrutura do Instituto de Pesos e Medidas do Estado de Roraima - IPEM, constantes no Anexo Unico da Lei nº 536, de 24 de março de 2006. (NR)
 
-1 - R$ 5.209,03 (cinco mil, duzentos e nove reais e três centavos) para o código CNES-ll;(AC)
+**Art. 2°** [...]
 
-11- R$4.180,25 (quatro mil, cento e oitenta reais e vinte e cinco centavos) para o código CNES-lll;(AC)
+**§ 1º** Em atenção aos valores vigentes para a administração direta do Poder Executivo do Estado de Roraima, remunerações dos cargos integrantes da estrutura administrativa do Instituto de Pesos e Medidas do Estado de Roraima - IPEM passarão a ser de:
 
-- R$ 3.255,65 (três mil, duzentos e cinquenta e cinco reais e sessenta e cinco centavos) para o código CÃES-lV; IAC)
+1 - R$ 5.209,03 (cinco mil, duzentos e nove reais e três centavos) para o código CNES-II; (AC)
 
-IV - R$ 2.090,14 (dois mil e noventa reais e quatorze centavos) para o código CDS-ll;(AC)
+II - R$ 4.180,25 (quatro mil, cento e oitenta reais e vinte e cinco centavos) para o código CNES-III; (AC)
 
-V - R$ 1.393,42 (mil, trezentos e noventa e três reais e quarenta e dois centavos) para o código CDl-l;(AC)
+III - R$ 3.255,65 (três mil, duzentos e cinquenta e cinco reais e sessenta e cinco centavos) para o código CNES-IV;
 
-$ 2e Parao cargo de Membroda CPL,será adotadoo Código CNES-lVpara fins de remuneração.(AC)
+N - R$ 2.090,14 (dois mil e noventa reais e quatorze centavos) para o código CDS-II; (AC)
 
-Art. 3e ao Art. 8e [...]
+V - R$ 1.393,42 (mil, trezentos e noventa e três reais e quarenta e dois centavos) para o código CDI-I; (AC) . "
 
-Art. 2QEsta lei entra em vigor na data de sua publicação
+**§ 2º** Para o cargo de Membro da CPL, será adotado o Código CNES-IV para fins de remuneração. (AC)
 
-Palácio Senador Hélio Campos/RR, 22 de fevereiro de 2022
+**Art. 3º** ao Art. 8° |...]
 
-(assinatura eletrânica'l ANTONIO DENARIUM Governador do Estado de Roraima
+**Art. 2º** Esta lei entra em vigor na data de sua publicação.
 
-Documento assinado eletronicamente por Antonio nssiüaliinl B Denarium, Governador do Estado de Roraima, em 22/02/2022, às 21:09, conforme Art. 5e, Xlll, ''b'', do Decreto Ne 27.971-E/2019.
+Palácio Senador Hélio Campos/RR, 22 de fevereiro de 2022.
 
-1=1-= :ai== B-l'= r=l
+(assinatura eletrônica) ANTONIO DENARIUM
 
-W W A autenticidadedo documento pode ser conferida no endereço httDs:#seLrr.gov.br/autenticar informando o código ® verificador 4197444 e o código CRC B332FA4D.
+Governador do Estado de Roraima
 
-13101.000025 3/2022.56 4210067v2
+sei! a Documento assinado eletronicamente por Antonio
 
-e=F\ {"''$\./g! fÍ"'lA."l"Í j'i ;=r':=: : ãi "Í"ivf" !f\H'7 { . il í\f\Í'tÍ\ '}
+Denarium, Governador do Estado de Roraima, em 22/02/2022, às 21:09, conforme Art. 5º, XIII, "b", do Decreto Nº 27.971-E/2019.
+
+A autenticidade do documento pode ser conferida no endereço https://sei.rr.gov.br/autenticar informando o código -98 verificador 4197444 e o código CRC B332FA4D.
+
+13101.0000253/2022.56 4210067v2

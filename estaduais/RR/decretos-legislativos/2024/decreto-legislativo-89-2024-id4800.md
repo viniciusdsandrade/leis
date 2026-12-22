@@ -13,24 +13,28 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 89, de 26 de dezembro de 2024
 
-@ ASSEMBI.ZIA i.EGISI.ALVA no ESTADO OE RORAiMA llllilw=11u l$$1$8yK
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-DECRETOLEGISLATIVON.089/2024
+ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA Il Roraima
 
-Declara de utilidade pública o Sindicato dos Trabalhadores em Mototáxi, Motoboy, e Mlotofrete do Estado de Roraima SINDIMOTO/RR.
+DECRETO LEGISLATIVO N. 089/2024
 
-A ASSEMBLEIALEGISLATIVA DO ESTADODE RORAIMA faz saberqueo Plenário aprovou e eu, presidente da Assembleia Legislativa, promulgo o segiüinteDecreto Legislativo :
+Declara de utilidade pública o Sindicato dos Trabalhadores em Mototáxi, Motoboy, e Motofrete do Estado de Roraima SINDIMOTO/RR.
 
-Art. I' Fica declaradade utilidade pública, nos termos da Lei Estadualn. 050, de 12 de novembro de 1993, e sua alteração, o Sindicato dos Trabalhadores em Mototáxi, Motoboy, c Motofrete do Estado de Roraima -- SINDIMOTO/RR, inscrita no CNPJ n. 11.;!52.113/0001- 09, sem fins lucrativos
+A ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA faz saber que o Plenário aprovou e eu, presidente da Assembleia Legislativa, promulgo o seguinte Decreto Legislativo:
 
-Parágrafoúnico. A entidade a que se refere o caput desteartigo são asseguradosos direitos e vantagens da legislação vigente.
+**Art. 1°** Fica declarada de utilidade pública, nos termos da Lei Estadual n. 050, de 12 de novembro de 1993, e sua alteração, o Sindicato dos Trabalhadores em Mototáxi, Motoboy, e Motofrete do Estado de Roraima - SINDIMOTO/RR, inscrita no CNPJ n. 11.252.113/0001- 09, sem fins lucrativos.
 
-Art. 2' Este decreto legislativo entre em vigor na data de suapublicação.
+**Parágrafo único.** À entidade a que se refere o caput deste artigo são assegurados os direitos e vantagens da legislação vigente.
 
-Palácio Antânio Augusto Martins, 26 de dezembro de 2024
+**Art. 2°** Este decreto legislativo entre em vigor na data de sua publicação.
 
-FRANCISCO DOS 1:Assinado de forma SANTOS Àdigítal por FRANCISCO SAMPAI0:6837176420 DOSSANTOS 0 , SAMPAI0:68371764200
+Palácio Antônio Augusto Martins, 26 de dezembro de 2024.
 
-Deputado Estadual SOLDADO SAMPAIO Presidenteda Assembleia Legislativa do Estado de Roraima
+FRANCISCO DOS Assinado de forma SANTOS digital por FRANCISCO SAMPAI 683717647 SUSANES, SAMPAIO 68371764200
 
-Praça do Centro Cívico, 202 Centro - CEP 6930 1-380 -- Boa Vista -- Roraima -- Brasil. Fine (95) 4t)09-5500/5501 ALE-RR na intemet: 1lW)sWa].rr.]ea:bd.
+Deputado Estadual SOLDADO SAMPAIO
+
+Presidente da Assembleia Legislativa do Estado de Roraima
+
+Praça do Centro Civico, 202 - Centro - CEP 69301-380 - Boa Vista - Roraima - Brasil. Fone (95) 4009-5500/5501. ALE-RR na internet: https://al.rr.leg.br/.

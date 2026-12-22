@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 747, de 13 de novembro de 2009
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 LEI N° 747 DE 13 DE NOVEMBRO DE 2009.
 
 "Autoriza o Poder Executivo à contratai operação de crédito interna, junto ao Banco d§ Brasil S/A, no âmbito do Programi Emergencial de Financiamento aos Estados e ag Distrito Federal - PEF n/BNDES, e a oferecei garantias". £ m

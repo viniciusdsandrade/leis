@@ -13,20 +13,24 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 1.564, de 24 de novembro de 2021
 
-Roraima Assembleia Legislativa a Poderdo novo
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI N' 1.564,DE 24 DE NOVEMBRO DE 2021
+LEI N° 1.564, DE 24 DE NOVEMBRO DE 2021
 
-Determina a afixação, em estabelecimentos de saúde, de cartazes com a relação dos direitos da criança e do adolescente hospitalizados e dá outras providências.
+Determina a afixação, em estabelecimentos de saúde, de cartazes •com a relação dos direitos da criança e do adolescente hospitalizados e dá outras providências.
 
-A ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA promulga
+A ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA promulga:
 
-Art. I' Os estabelecimentos hospitalares públicos e privados que ofereçam atendimento pediátrico deverãoafixar, em local visível e de fácil acessoaos usuários,cartazinfomlativo contendo a lista dos direitos da criança e do adolescentehospitalizados, bem como o endereço e meios de contato do Conselho Tutelar da respectiva circunscrição.
+**Art. 1º** Os estabelecimentos hospitalares públicos e privados que ofereçam atendimento pediátrico deverão afixar, em local visível e de fácil acesso aos usuários, cartaz informativo contendo a lista dos direitos da criança e do adolescente hospitalizados, bem como o endereço e meios de contato do Conselho Tutelar da respectiva circunscrição.
 
-Art. 2' O não cumprimento do disposto nesta lei sujeitará o estabelecimento ao pagamento de multa no valor de um a dois salários-mínimosvigentes; se o estabelecimentohospitalarfor reincidente, a multa será aplicada em dobro.
+**Art. 2°** O não cumprimento do disposto nesta lei sujeitará o estabelecimento ao pagamento de multa no valor de um a dois salários-mínimos vigentes; se o estabelecimento hospitalar for reincidente, a multa será aplicada em dobro.
 
-Art. 3' Esta lei entra em vigor na data de sua publicação
+**Art. 3°** Esta lei entra em vigor na data de sua publicação.
 
-Palácio Antânio Martins, 24 de novembro de 2021
+Palácio Antônio Martins, 24 de novembro de 2021.
 
-Praçado Centro Cívico, 202 Centro -- CEP 69301-380 Boa Vista -- Roraima Brasil. Fone (95) 4009-5500/5501 ALE-RR na intemet: httDs://al.rr.leg.br/.
+Deputado Estadual Deputado EUNO DADO SAMPAIO
+
+Presidente da Assembleia Legislativa do Estado de Roraima
+
+Praça do Centro Cívico, 202 - Centro - CEP 69301-380 - Boa Vista - Roraima - Brasil. Fone (95) 4009-5500/5501. ALE-RR na internet: https://al.rr.leg.br/.

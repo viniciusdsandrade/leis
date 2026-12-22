@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 236, de 23 de outubro de 1999
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 Estada de Roraima Oficial ;|! i i fiiii»;. I H , uni f i )!•• •lltll ili•;»-.." - - — ' —
 
 H-1'iilMJ-HMJjm S Mio Ribtiro Campos • Governador do Estado Palácio Senador Hélio Canços

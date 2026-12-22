@@ -13,22 +13,30 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 18, de 29 de abril de 2025
 
-@ QHlilPgK ASSCMBLnA LEGISLATIVA no ESTADO DE nOnmMA H:ii!=1lma
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-DECRETOLEGISLATIVON.018/2025
+ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA MEI Roraima
 
-Concede a Comenda Orgulho de Roraima à Companhia Nacional d3 Abastecimento (Conab) e ao Serviço Social do Comércio em Roraima (Sesc-RR), e dá outras providências.
+DECRETO LEGISLATIVO N. 018/2025
 
-A ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIA/IA faz saberqueo Plenário aprovou e eu, presidente da Assembleia Legislativa, promulgo o seguinte decreto legislativo: Art. I' Fica concedida a Comenda Orgulho de Roraima, criada pela Resolução n. 10, de 08 de abril de 2009, às instituiçõesabaixo, pelosrelevantesserviçosr)restadostanto em favor do abastecimento alimentar; comercialização; armazenagem; gELrantiade preços mínimos; garantia de estoques reguladores; quanto na atuação nas áreas da educação, saúde, lazer, cultura e assistênciasocial, respectivamente, no estadode Roraima:
+Concede a Comenda Orgulho de Roraima à Companhia Nacional de Abastecimento (Conab) e ao Serviço Social do Comércio em Roraima (Sesc-RR), e dá outras providências.
 
-1 - Companhia Nacional de Abastecimento (Conab) ;
+A ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA faz saber que o Plenário aprovou e eu, presidente da Assembleia Legislativa, promulgo o seguinte decreto legislativo:
 
-11- Serviço Social do Comércio em Roraima (Sesc-RR)
+**Art. 1°** Fica concedida a Comenda Orgulho de Roraima, criada pela Resolução n. 10, de 08 de abril de 2009, às instituições abaixo, pelos relevantes serviços prestados tanto em favor do abastecimento alimentar; comercialização; armazenagem; garantia de preços mínimos; garantia de estoques reguladores; quanto na atuação nas áreas da educação, saúde, lazer, cultura e assistência social, respectivamente, no estado de Roraima:
 
-Art. 2' A Mesa Diretora adotará as providências necessárias à reetlização de Sessão Especial para entrega da comenda constante do presente instrumento nomtalLivo.
+1 - Companhia Nacional de Abastecimento (Conab);
 
-Art. 3' Este decreto legislativo entra em vigor na data de sua publicação.
+II - Serviço Social do Comércio em Roraima (Sesc-RR).
 
-Palácio Antânio Augusto Martins, 2'9 de abril de 2025
+**Art. 2°** A Mesa Diretora adotará as providências necessárias à realização de Sessão Especial para entrega da comenda constante do presente instrumento normativo.
 
-Praça do Centro Cívico, 202 -- Centro - CEP 69301-380 Boa Vista Roraima Brasil. Pane (95) 4009-5500/5501 ALE-RR na internet: httos://al.rr.lea.br/.
+**Art. 3º** Este decreto legislativo entra em vigor na data de sua publicação.
+
+Palácio Antônio Augusto Martins, 29 de abril de 2025.
+
+Deputado Esta SOLDADO SAMPAIO
+
+Presidente da Assen ¡cia Legislativa do Estado de Roraima
+
+Praça do Centro Cívico, 202 - Centro - CEP 69301-380 - Boa Vista - Roraima - Brasil. Fone (95) 4009-5500/5501. ALE-RR na internet: https://al.rr.leg.br/

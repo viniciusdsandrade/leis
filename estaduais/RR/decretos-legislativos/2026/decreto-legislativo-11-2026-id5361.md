@@ -13,30 +13,38 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 11, de 19 de maio de 2026
 
-@ @l®gl ASSEMBLEIALEGiSLATivA DO ESTADOnE RORAiMA ll:'iM 13oralm.i=
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-DECRETO LEGISLATIVON.O11/2026
+ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA 1Д Roaima Assembleia Legislativa
 
-Concede a Comenda Orgulho. de Roraima a membros da Advocacia-Geral da l.Jnião, do Poder Judiciário e do Ministério Público, em reconhecimento ao relev2tnte trabalho prestado ao estado de Roraim;a.
+DECRETO LEGISLATIVO N. 011/2026
 
-A ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMÁ. faz saberqueo Plenário aprovou e eu, presidenteda Assembleia Legislativa, promulgo o seguinte Decreto Legislativo:
+Concede a Comenda Orgulho de Roraima a membros da Advocacia-Geral da União, do Poder Judiciário e do Ministério Público, em reconhecimento ao relevante trabalho prestado ao estado de Roraima.
 
-Art. I' Fica concedida a Comenda Orgulho de Roraima aos seguintes membros do Poder Judiciário, do Ministério Público e da Advocacia-Geral da União em reconhecimento aos relevantes serviços prestados à justiça e à sociedade roraimense:
+A ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA faz saber que o Plenário aprovou e eu, presidente da Assembleia Legislativa, promulgo o seguinte Decreto Legislativo:
 
-1- Cayo Cezar Dutra;
+**Art. 1°** Fica concedida a Comenda Orgulho de Roraima aos seguintes membros do Poder Judiciário, do Ministério Público e da Advocacia-Geral da União em reconhecimento aos relevantes serviços prestados à justiça e à sociedade roraimense:
 
-11- Lucimara Cainpaner; 111- Hevandro Cerutti;
+1 - Cayo Cezar Dutra;
 
-IV - lgor Naves Belchior da Costa;
+II - Lucimara Campaner;
 
-V - Valmir Costa da Silvo Filho; e
+III - Hevandro Cerutti;
 
-VI - Eduardo Alvares de Carvalho
+IV - Igor Naves Belchior da Costa;
 
-Art. 2' A Mesa Diretora adotará as providências necessárias à reali:cação de Sessão Especial para entrega da comenda constante do presente instrumento normativo.
+V - Valmir Costa da Silva Filho; e
 
-Art. 3' Este Decreto Legislativo entra em vigor na data de sua publicação.
+VI - Eduardo Álvares de Carvalho.
 
-Palácio Antõnio Augusto Martins, 19 dlemaio de 2026
+**Art. 2°** A Mesa Diretora adotará as providências necessárias à realização de Sessão Especial para entrega da comenda constante do presente instrumento normativo.
 
-Praçado Centro Cívico, 202 -- Centro CEP 69301-380 -- Boa Vista Roraima Brasil. Fine (95) 4009-5500/5501 ALE-RR na internet: }lttDs://al.n.leg.br/.
+**Art. 3º** Este Decreto Legislativo entra em vigor na data de sua publicação.
+
+Palácio Antônio Augusto Martins, 19 de maio de 2026.
+
+Deputado stadual JORGE EVERTON
+
+Presidente em Exercício da Assombleia Legislativa do Estado de Roraima
+
+Praça do Centro Cívico, 202 — Centro - CEP 69301-380 - Boa Vista - Roraima - Brasil. Fone (95) 4009-5500/5501. ALE-RR na internet: https://al.mr.leg.br/

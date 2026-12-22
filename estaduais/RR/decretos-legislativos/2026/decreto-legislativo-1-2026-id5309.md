@@ -13,20 +13,24 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 1, de 03 de março de 2026
 
-@ gt ASSEMBLEIA LEGiSI.Alva DO ESTADO DE RORAiMA @:18 !!1lu
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-DECRETOLEGISLATIVON.OO1/2026
+ASSEMBLEIA LEGISI.ATIVA DO ESTADO DE RORAIMA /-I Roraima
 
-Declara de utilidade pública a Câmara de Dirigentes e Lojistas -- CD]L Boa Vista, Roraima.
+DECRETO LEGISLATIVO N. 001/2026
 
-A ASSEMBLEIA LEGISLATIVA DO ESTADODE RORAIMA faz saberqueo Plenário aprovou e eu, presidenteda Assembleia Legislativa, promulgo o seg;uintedecreto legislativo:
+Declara de utilidade pública a Câmara de Dirigentes e Lojistas - CDIL Boa Vista,
 
-Art. I' Fica declarada de utilidade pública, nos termos da Lei Estadual n. 050. de 12 de novembro de ]993, a Câmara de Dirigentes e Lojistas de Boa Vista -- CE}L Boa Vista, associaçãosem fins lucrativos, inscrita no CNPJ n. 07.444.059/0001-18.
+A ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA faz saber que o Plenário aprovou e eu, presidente da Assembleia Legislativa, promulgo o seguinte decreto legislativo:
 
-**Parágrafo único.** A entidade a que se refere o caput deste decreto legislativo são asseguradosos direitos, obrigações e vantagens da legislação vigente.
+**Art. 1°** Fica declarada de utilidade pública, nos termos da Lei Estadual n. 050, de 12 de novembro de 1993, a Câmara de Dirigentes e Lojistas de Boa Vista - CDL Boa Vista, associação sem fins lucrativos, inscrita no CNPJ n. 07.444.059/0001-18.
 
-Art. 2' Este decreto legislativo entra em vigor na data de sua publicação.
+**Parágrafo único.** À entidade a que se refere o caput deste decreto legislativo são assegurados os direitos, obrigações e vantagens da legislação vigente.
 
-Palácio Antânio Augusto Marfins, 03 de ]narço de 2026
+**Art. 2°** Este decreto legislativo entra em vigor na data de sua publicação.
 
-Praça do Centro Cívico, 202 Centro- CEP69301-380 BoaVista Roraima Brasil. Fine(95) 4009-5500/5501 ALE-RR na intemet: httlls://al.rr.leg.br/.
+Palácio Antônio Augusto Martins, 03 de março de 2026.
+
+Deputado tadual SOLDADO SAMPAIO Presidente da Assem cia Legislativa do Estado de Roraima
+
+Praça do Centro Cívico, 202 - Centro - CEP 69301-380 - Boa Vista - Roraima - Brasil. Fone (95) 4009-5500/5501. ALE-RR na internet: https://al.rr.leg.br/

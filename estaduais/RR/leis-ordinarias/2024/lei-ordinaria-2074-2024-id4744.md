@@ -13,56 +13,64 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.074, de 16 de dezembro de 2024
 
-SEI/GRR - 15654637 - Lei Ordinária 16/12/24,19:09
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Estado de Roraima 'Ámazõrtia: património dos brasileiros "
+Estado de Roraima
 
-LEI N' 2.074, DE 16 DE DEZEMBRO DE 2024 Cria :t Política Estadual de Segurança em l-loslpitais da Rede Pública ({o Estado de Roraiina e dá outras providências.
+"Amazônia: patrimônio dos brasileiros"
 
-O GOVERNADOR DO ESTADO DE RORAIMA: Faço saber que a Assembleia Legislativa aprovou e eu sanciono a seguinte Lei
+LEI N° 2.074, DE 16 DE DEZEMBRO DE 2024.
 
-Art. I' Fica criada a Política Estadual de Segurançaem Hospitai!; da Rede Pública do estadode Roraima.
+Cria a Política Estadual de Segurança em Hospitais da Rede Pública do Estado de Roraima e dá outras providências.
 
-Públicos do
+O GOVERNADOR DO ESTADO DE RORAIMA:
 
-**Parágrafo único.** Para gins desta Lei entende-se por Segumnça em Hospitais estado de Roraima a garantia de ambiente isento de ameaças a profissionais da saúde, s;ervidorese população que utiliza o serviço público de saúde, sustentadopor um conjunto de medidas adotad:aspelo Poder Público, em suastrês esferas,com vistas à consüução da paz e da ordem social no interior e nas imediações de suas respectivas unidades de saúde.
+Faço saber que a Assembleia Legislativa aprovou e eu sanciono a seguinte Lei:
 
-Art. 2' São diretrizes da Política Estadual de Segurançaem Hospitais da Rede Pública do estadode Roraima:
+**Art. 1º** Fica criada a Política Estadual de Segurança em Hospitais da Rede Pública do estado de Roraima.
 
-1 - a prevenção e o combate a situações de insegurança e violência;
+**Parágrafo único.** Para fins desta Lei entende-se por Segurança em Hospitais Públicos do estado de Roraima a garantia de ambiente isento de ameaças a profissionais da saúde, servidores e população que utiliza o serviço público de saúde, sustentado por um conjunto de medidas adotadas pelo Poder Público, em suas três esferas, com vistas à construção da paz e da ordem social no interior e nas imediações de suas respectivas unidades de saúde.
 
-11- o estabelecimento de prioridades de intervenção e de parcerias -aom órgãos públicos e da iniciativa privada com responsabilidadeou interesse no telha;
+**Art. 2°** São diretrizes da Política Estadual de Segurança em Hospitais da Rede Pública do estado de Roraima:
 
-111- o acompanhamento e a avaliaçãoda eficáciadasmedidasa(cotadas em matériade segurança;
+I - a prevenção e o combate a situações de insegurança e violência;
 
-IV - a concepção de instrumentos, procedimentos e rotinas que contribuam para a resolução de problemas de segurança identificados nas unidades hospitalares públicas do estado {:leRoraima;
+II - o estabelecimento de prioridades de intervenção e de parcerias com órgãos públicos e da iniciativa privada com responsabilidade ou interesse no tema;
 
-V - a participação da comunidade de profissionais de saúde nas deHlniçõesdas políticas e açõeslocais de segurançanos centros de saúde;
+III - o acompanhamento e a avaliação da eficácia das medidas adotadas em matéria de segurança;
 
-VI - o d.esenvolvimentode programas específicos de fonnação na área de Segtuança em Hospitais da Rede Pública do estado de Roraima, voltadas para os gestores, proHlssion;aisda saúde, servidores da área administrativa e o público em geral;
+IV - a concepção de instrumentos, procedimentos e rotinas que contribuam para a resolução de problemas de segurança identificados nas unidades hospitalares públicas do estado de Roraima;
 
-Vll - o planqainento e a execução simulada de reações a emergências que possam ocorrer nas unidades de saúde, identificando as possíveis situações de risco a integüdade físilca dos profissionais de saúde, do público e do próprio paciente;
+V - a participação da comunidade de profissionais de saúde nas definições das políticas e ações locais de segurança nos centros de saúde;
 
-1/2 https ://sei.rr.gov. br/sei/controlador. php?acao:d ocume nto.imprimir.web&a cao.erige m=arvore.visualiza r&iddocu mentci= 17207697&i nfrasistem .
+VI - o desenvolvimento de programas específicos de formação na área de Segurança em Hospitais da Rede Pública do estado de Roraima, voltadas para os gestores, profissionais da saúde, servidores da área administrativa e o público em geral;
 
-16/12/24. 19:09 111. o acompanhamento de experiencias e de mLdoos =e programas cl ações de segurança em hospitais em execução em outros entes da Federação e no exterior;
+VII - o planejamento e a execução simulada de reações a emergências que possam ocorrer nas unidades de saúde, identificando as possíveis situações de risco a integridade fisica dos profissionais de saúde, do público e do próprio paciente;
+
+https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=17207697&infra\_sistem... 1/2
+
+VIII - o acompanhamento de experiências e de modelos de programas e ações de segurança em hospitais em execução em outros entes da Federação e no exterior;
 
 IX - intensificação dos serviços de clínicos oferecidos nas unidades hospitalares do estado de Roraima;
 
-X - adequaçãodos espaçoscircunvizinhos às unidades hospitalares, de modo a não causar insegurançanos seus interiores, com a participação de órgãos públicos e de instituições da iniciativa privada em parcerias criadas para esse 6im.
+X - adequação dos espaços circunvizinhos às unidades hospitalares, de modo a não causar insegurança nos seus interiores, com a participação de órgãos públicos e de instituições da iniciativa privada em parcerias criadas para esse fim.
 
-Art. 4' O Poder Executivo poderá regulamentaresta Lei, no que couber.
+**Art. 3º** A Política Estadual de Segurança em Hospitais da Rede Pública do estado de Roraima deverá ser executada de maneira integrada e articulada pelos gestores das unidades hospitalares e de segurança, em colaboração com os demais órgãos do Poder Público, a comunidade médica e a iniciativa privada, com vistas a reduzir riscos no interior das unidades hospitalares e em suas áreas circunvizinhas.
 
-Art. 5' Esta Lei entra em vigor na data de sua publicação
+**Art. 4°** O Poder Executivo poderá regulamentar esta Lei, no que couber.
 
-Palácio Senador Hélio Campos/RR, 16 de dezembro de 2024
+**Art. 5º** Esta Lei entra em vigor na data de sua publicação.
 
-(assinatura eletrânica) ANTONIO DENA]UUM Governador do Estado de Roraima
+Palácio Senador Hélio Campos/RR, 16 de dezembro de 2024.
 
-Documento assinadoeletronicamentepor Antonio Denarium, Governador do Estado de Roraima, em 16/12/2024, às 10:19, conforme Art. 5', Xlll, "b'', do Decreto N' 27.971-E/2019
+(assinatura eletrônica) ANTONIO DENARIUM
 
-A autenticidade do documento pode ser conferida no endereço !Üils:Zljsel:n90X:blZaillc!!!!cu informando o código veriHicador 1:5619286 e o código CRC9587B8AC.
+Governador do Estado de Roraima
+
+sei! Documento assinado eletronicamente por Antonio Denarium, Governador do Estado de assinatura eletrônica Roraima, em 16/12/2024, às 10:19, conforme Art. 5º, XIII, "'", do Decreto N° 27.971-E/2019.
+
+A autenticidade do documento pode ser conferida no endereço https://sei.rr.gov.br/autenticar informando o código verificador 15619286 e o código CRC 9587B8AC.
 
 13101.0002979/2024.95 15654637v2
 
-https://sei. rr.gov.br/sei/controlador.php?acao=documento.imprimi r.web&acao.origem=a wo re.visualizar&iddocumento::1 7207697&infra.sistem . 2/2
+https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=17207697&intra\_sistem.... 2/2

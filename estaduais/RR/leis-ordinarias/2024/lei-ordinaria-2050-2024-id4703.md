@@ -13,44 +13,52 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.050, de 16 de setembro de 2024
 
-16/09/2024.20:19 SEI/GRR - 14478599 - Lei Ordinária
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Estado de Roraima 'Antazõttia:patritnõnio dos brasileiros"
+Estado de Roraima
 
-LEI N' 2.050, DE 16 DE SETEMBRO DE 2024
+"Amazônia: patrimônio dos brasileiros"
 
-Altera a Lei n' 418, de 15 de janeiro de 2004, que regula o processo administrativo no âmbito da Administração Pública do Estado de Roraima.
+LEI N° 2.050, DE 16 DE SETEMBRO DE 2024.
 
-O GOVERNADOR DO ESTADO DE ROjiAIMA
+Altera a Lei n° 418, de 15 de janeiro de 2004, que regula o processo administrativo no âmbito da Administração Pública do Estado de Roraima.
 
-Faço saber que a Assembleia Legislativa aprovou e eu sanciono a seguinte Lei
+O GOVERNADOR DO ESTADO DE RORAIMA:
 
-Art. I' A Lei n' 418, de 15 de janeiro de 2004, passa a vigorar acrescida do seguinte artigo
+Faço saber que a Assembleia Legislativa aprovou e eu sanciono a seguinte Lei:
 
-"Art. 69-A. Terão prioridade na tramitação, cln qualquer órgão ou instância, os procedimentos administrativos em -:luefigure como parte ou interessado:
+**Art. 1º** A Lei n° 418, de 15 de janeiro de 2004, passa a vigorar acrescida do seguinte artigo:
 
-1- pessoacom idade igual ou superior a 60 (sessenta)anos; 11- pessoa com deficiência;
+"Art. 69-A. Terão prioridade na tramitação, em qualquer órgão ou instância, os procedimentos administrativos em que figure como parte ou interessado:
 
-Tll - pessoa com transtorno do espectro autistas
+1 - pessoa com idade igual ou superior a 60 (sessenta) anos;
 
-IV - pessoa com tuberculose aviva, doença rara, esclerose múltipla, neoplasia maligna, hanseníase,paralisia irreversível e incapacitante, cardiopatia grave, doença de Parkinson, espondiloartrose anquilosante, nefropatia grave, hepatopatia grave, estados avan.;ados da doença de Paget (osteíte deformante), contaminação por radiação, síndrome de imunodeflciênciaadquirida, ou outra doença grave, com base em conclusãoda medicina especializada,mesmo bluea doença tenha sido contraídaapóso início do processo $ 1' A pessoainteressadana obtençãodo benefíciio,juntando prova de sua condição, deverá requerê-lo à autoridade administrativa competente, que detemainará as providências a serem cumpridas.
+II - pessoa com deficiência;
 
-$ 2' Deferida a prioridade, os autos receberão identificação própria que evidencia o regime de tramitação prioritária." (NR )
+III - pessoa com transtorno do espectro autista;
 
-Art. 2' Esta Lei entra em vigor na data de sua publicação
+V - pessoa com tuberculose ativa, doença rara, esclerose múltipla neoplasia maligna, hanseníase, paralisia irreversível e incapacitante cardiopatia grave, doença de Parkinson, espondiloartrose anquilosante, refropatia grave, hepatopatia grave, estados avançados da doença de Paget osteite deformante), contaminação por radiação, síndrome d imunodeficiência adquirida, ou outra doença grave, com base em conclusão da medicina especializada, mesmo que a doença tenha sido
 
-Palácio SenadorHélio Campos/RR, 16 de setembro de 2024
+**§ 1º** A pessoa interessada na obtenção do benefício, juntando prova de sua condição, deverá requerê-lo à autoridade administrativa competente, que determinará as providências a serem cumpridas.
 
-(assinatura eLetrâuica) ANTONIO DENA]UUM Governador do Estado de Roraima
+**§ 2º** Deferida a prioridade, os autos receberão identificação própria que evidencie o regime de tramitação prioritária." (NR)
 
-assinadoeletronicamentepor Antonio Denarium, Governador do Estado de em 16/09/2024, às 19:56, conforme Art. 5', XTTI, "b", do Decrel:o N' 27.971- E/2019
+**Art. 2º** Esta Lei entra em vigor na data de sua publicação.
 
-https://sei. rr.gov.br/se i/controlador. php?acao=docu mento.i mprimir: web&acao.origem=a rvore.visualiza r&id.documentos 151)37925&ínfrasiste m. 1/2
+Palácio Senador Hélio Campos/RR, 16 de setembro de 2024.
 
-16/09/2024,20:19 SEI/GRR - 14478599 - Lei Ordinária
+(assinatura eletrônica) ANTONIO DENARIÚM
 
-A autenticidade do documento pode ser conferida no endereço!!gpE;ZZ$Êj:liLge)í:bliZalilç!!!!sz informando o código veriHicador14405942 e o código CRCB82B5]E3. '
+Governador do Estado de Roraima
+
+sei! Documento assinado eletronicamente por Antonio Denarium, Governador do Estado de
+
+Roraima, em 16/09/2024, às 19:56, conforme Art. 5º, XIII, "b", do Decreto N° 27.971- assinatura eletronica E/2019.
+
+https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=15937925&infra\_sistem... 1/2
+
+A autenticidade do documento pode ser conferida no endereço https://sei.rr.gov.br/autenticar informando o código verificador 14405942 e o código CRC B82B51E3.
 
 13101.0002203/2024.75 14478599v2
 
-https ://seí. rr.g ov.br/se i/con trolador. php?acao=docu mento.imprimir: web&acao.origem=a rvore.visual izar&id.documen to= 15É)37925&infras êstem . 2/2
+https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=15937925&infra\_sistem... 2/2

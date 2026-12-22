@@ -14,6 +14,8 @@ baixado_em: 2026-10-20
 ---
 # Decreto Legislativo nº 1, de 05 de março de 2024
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 > Texto extraído da camada textual do PDF oficial; pode conter erros de reconhecimento. Confira o original indicado no cabeçalho.
 
 @@ igX ASSEMBI.EiA LEGISLATIVA DO ESTADO 0E RORAiMA lili'ÍÍI !==:E$1a

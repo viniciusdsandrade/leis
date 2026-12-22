@@ -13,26 +13,32 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 137, de 18 de dezembro de 2025
 
-W ylB8ãK ASSEMBLEIALEGisLATIvA no ESTADOox RORAIMA ll.=$i l: le.«
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-DECRETOLEGl$LATTVON.}37/2025
+ASSEMBIRIA LRCISLATIVA DO ESTADO DE RORA fF-I Roraima Assembleia Legislativa
 
-Concede a comenda Orgulho de Roraima à senhora Raeli Peneira Dias.
+DECRETO LEGISLATIVO N. 137/2025
 
-A ASSEMBLEIA LEGISLATIVA i)O ESTADO DE RORAllWA faz saberqueo Plenário aprovou e eu, presidente da Assembleia Legislativa, promulgo o seguinte Decreto Legislativo :
+Concede a comenda Orgulho de Roraima à senhora Raeli Pereira Dias.
 
-Art. ]' Fica concedida a comenda Orgulho de Roraima, criada pela Resolução n. lO, de 08 dc abril dc 2009, à senhoraRaeli PeneiraDias.
+A ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA faz saber que o Plenário aprovou e eu, presidente da Assembleia Legislativa, promulgo o seguinte Decreto Legislativo:
 
-Art. 2' A Mesa Diretora adotará as providências necessáriasà realização de Sessão para entrega da comenda constante do presenteinstrumento normativo.
+**Art. 1°** Fica concedida a comenda Orgulho de Roraima, criada pela Resolução n. 10, de 08 de abril de 2009, à senhora Racli Pereira Dias.
 
-Art. 3' Este decreto legislativo entra em vigor na data de sua publicação.
+**Art. 2°** A Mesa Diretora adotará as providências necessárias à realização de Sessão para entrega da Mesa
 
-Palácio Antõnio Augusto Martins, 18 de dezembro de 2025
+comenda constante do presente instrumento normativo.
 
-FRANCISCO DOS AssinClo de forma cngtal por SANTOS SAMPAi0:õ8371764200
+**Art. 3º** Este decreto legislativo entra em vigor na data de sua publicação.
 
-SAM PAIO:6837 1 764200 tllldos: 202õ.02.05 1ó:17:3g
+Palácio Antônio Augusto Martins, 18 de dezembro de 2025.
 
-Deputado Estadual SOLDADO SAMPAIO Presidenteda Assembleia Legislativa do Estado de Roraima
+Assinado de forma digital por
 
-Praça do Centro Cívico, 202 Centro CEP 69301-380 Boa Vista -- Roraima Brasil. Fine (95) 4009-5500/5501 ALE-RR na intemet: httDs://al u:Jsa:l21Z
+FRANCISCO DOS FRANCISCO DOS SANTOS
+
+SANTOS SAMPAIO 683717642CC SAMPAIO:68371764200 Dados: 20260205 16:17:39 Deputado Estadual SOLDADO SAMPAIO
+
+Presidente da Assembleia Legislativa do Estado de Roraima
+
+Praça do Centro Cívico, 202 - Centro - CEP 69301-380 - Boa Vista - Roraima - Brasil. Fone (95) 4009-5500/5501. ALE-RR na internet: https://al.rr.leg.br/

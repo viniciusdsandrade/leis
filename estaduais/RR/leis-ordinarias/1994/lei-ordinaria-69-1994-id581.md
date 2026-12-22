@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 69, de 03 de junho de 1994
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 ., -T^
 
 LEI N2 069 DE 03 DE JUNHO DE 1994.
@@ -49,7 +51,7 @@ O GOVERNADOR DO ESTADO DE RORAIMA, faço saber que -a • ív i •;••;• A
 
 **Art. 10** -
 
-Art. 2Q - . -ar-
+Art. 2º - . -ar-
 
 **Parágrafo único** ^'-Estendem-se os mesmos benefícios j\* contidos no Art. 20, aos proprietários de transporte coletivo da re^. de escolar do Estado de Roraima, sê ?\*"
 

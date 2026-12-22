@@ -13,38 +13,50 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 1.587, de 23 de dezembro de 2021
 
-23/12/202j,22:30 SEI/GRR - 37 18697 - Lei Ordinária
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Estado de Roraima 'Altlaz.anta: patrittiânio dos brasiteitos"
+23/12/2021,22:30 SEI/GRR - 3718697 - Lei Ordinária
 
-LE[ N" ].587, DE 23 DE DEZEMBRO DE 2021
+Estado de Roraima
 
-Pl-orbefannácias e drogarias de exigir o CPF do consumidor, no ato da compra, sem informar de torna adequada e clara sobre a concessão de descontos no estado e dá outras providências.
+"Amazônia: patrimônio dos brasileiros"
 
-O GOVERNADOR DO ESTADO DE RORAIMA, Faço saber que a Assembleia Legislativa do Estado de Roraima aprovou e eu sanciona a seguinte Lei
+LEI N° 1.587, DE 23 DE DEZEMBRO DE 2021.
 
-Art. I' As fannácias e drogarias ficam proibidas de exigir o Cadastro de PessoasFísicas -- CPF do consumidor, no ato da compra, sem informar de ronda adequadac clara sobre a abertura de cadastro ou registro de dadospessoais e de consumo, que condiciona a concessãode determinadaspromoções.
+Proíbe farmácias e drogarias de exigir o CPF do consumidor, no ato da compra, sem informar de forma adequada e clara sobre a concessão de descontos no estado e dá outras providências.
 
-**Parágrafo único.** A violação do disposto no caput deste artigo sujeita o comerciante ou o estabelecimentocomercial ao pagamento de multa no valor de 200 (duzentas) Unidades Fiscais do Estado de Roraima UFERR, dobrada em caso de reincidência. -:::-
+O GOVERNADOR DO ESTADO DE RORAIMA,
 
-Art. 2' Nas farmácias e drogarias deverão ser aÊlxadosavisos contendo o texto ''PROIBIDA A EXTGENCTA DO CPF NO ATO DA COMPRAQUE CONDICIONA CONCESSÃO DE DETERMINADAS PROMOÇÕES", em tamanho de f'ácil leitura e em local de passageme fácil visuar#ação.
+Faço saber que a Assembleia Legislativa do Estado de Roraima aprovou e eu sanciono a seguinte Lei:
 
-Art. 3' Caberá ao Poder Executivo, por meio de decreto, editar normas complementaÊiespara a execução da presente lei.
+**Art. 1º** As farmácias e drogarias ficam proibidas de exigir o Cadastro de Pessoas Físicas - CPF do consumidor, no ato da compra, sem informar de forma adequada e clara sobre a abertura de cadastro ou registro de dados pessoais e de consumo, que condiciona a concessão de determinadas promoções.
 
-Art. 4' Esta lei entra eln vigor na data de sua publicação
+**Parágrafo único.** A violação do disposto no caput deste artigo sujeita o comerciante ou o estabelecimento comercial ao pagamento de multa no valor de 200 (duzentas) Unidades Fiscais do Estado de Roraima - UFERR, dobrada em caso de reincidência.
 
-Palácio Senador Hélio Campos/RR, 23 de dezembro de 2021
+**Art. 2º** Nas farmácias e drogarias deverão ser afixados avisos contendo o texto "PROIBIDA A EXIGÊNCIA DO CPF NO ATO DA COMPRA QUE CONDICIONA A CONCESSÃO DE DETERMINADAS PROMOÇÕES", em tamanho de fácil leitura e em local de passagem e fácil visualização.
 
-tassinatul'a eletrânica) ANTONIO DENARIUM Governador do Estado dc Roraima
+**Art. 3º** Caberá ao Poder Executivo, por meio de decreto, editar normas complementares para a execução da presente lei.
 
-Documentoassinadoeletrollicamentepor Antonio Denarium, Governador do Estado de Roraima, em 23/12/2021, às 22:20, conforme Art. 5', Xlll, "b", do Decreto N' 27.97 1-E/2019
+**Art. 4º** Esta lei entra em vigor na data de sua publicação.
 
-https://sei .rr.gov.br/sei/controlador.php'?acao=documento.imprimir.web&acao.origein=arvore.visual izar&iddocumento=4 171296&infrasisteina= 100000100&infi 1/
+Palácio Senador Hélio Campos/RR, 23 de dezembro de 2021.
 
-23/12/202 1, 22:30 SET/GRR- 37 18697 - Lei Ordinária
+(assinatura eletrônica) ANTONIO DENARIUM
 
-A autenticidade do documento pode ser conferida no endereço!!K12$;Zlj$Ê!:rLgov.br/autenticar informando o código verificados 3697740 e o código CRC C61928D6.
+Governador do Estado de Roraima
+
+sei! Documento assinado eletronicamente por Antonio Denarium, Governador do Estado de
+
+Roraima, em 23/12/2021, às 22:20, conforme Art. 5º, XIII, "b", do Decreto N° 27.971-E/2019.
+
+https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=4171296&infra\_sistema=100000100&infr..
+
+23/12/2021, 22:30 SEI/GRR - 3718697 - Lei Ordinária
+
+FERO A autenticidade do documento pode ser conferida no
+
+endereço https://sei.rr.gov.br/autenticar informando o código verificador 3697740 e o código CRC C61928D6.
 
 13101.0004828/2021.29 3718697v2
 
-https://sei.rr.gov.br/sei/controlador.php'?acao=documento.imprimir.web&acao.origem=arvore.visua]izar&.iddocumento=4 17 ] 296&infrasistema= 100000100&infi 2/.
+https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=4171296&infra\_sistema=100000100&infi... 2/

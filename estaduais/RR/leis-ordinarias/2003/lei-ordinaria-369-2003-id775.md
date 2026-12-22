@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 369, de 28 de janeiro de 2003
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 LEI N° 369 DE 28 DE JANEIRO DE 2003
 
 "Dispõe sobre a implantação de programa de prevenção e atendimento à gravidez na adolescência e dá outras providências."

@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 1.247, de 02 de fevereiro de 2018
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 LEI N" Vil DE C2 DE FEVEREIRO DE 2018.
 
 Cria a Coordenação Geral de Sindicância e Processo Administrativo Disciplinar — CGPAD, no âmbito da Administração Direta do Poder Executivo, e dá outras providências.

@@ -13,36 +13,46 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 336, de 10 de julho de 2023
 
-Estado de Roraima "Amazânia: património dos brasileiros"
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI COMPLEMENTAR Ne 336, DE 10 DE JULHO DE 2023.
+Estado de Roraima
 
-Altera a Lei Complementar ng 259, de 24 de julho de 2017 que institui o Plano de Cargos, Carreira e FRemuneração dos Agentes Penitenciários do Estado de Roraima, regulamenta o ingresso na carreira e dá outras providências.
+"Amazônia: patrimônio dos brasileiros"
 
-O GOVERNADORDO ESTADO DERORAIMA, Faço saber que a AssembleiaLegislativado Estado de Roraima aprovou e eu sanciono a seguinte Lei:
+LEI COMPLEMENTAR Nº 336, DE 10 DE JULHO DE 2023.
 
-Art. IQ A Lei Complementar ne 259, de 24 de julho de 2017, passa a vigorar com as seguintes alterações:
+Altera a Lei Complementar nº 259, de 24 de julho de 2017, que institui o Plano de Cargos, Carreira e Remuneração dos Agentes Penitenciários do Estado de Roraima, regulamenta o ingresso na carreira e dá outras providências.
 
-AÜ. 47[...]
+O GOVERNADOR DO ESTADO DE RORAIMA,
 
-111- 25% (vinte e cinco por cento) para o Agente Penitenciário/PolicialPenal que exerça suas funções em Unidades Prisionais localizadas nos municípios que se encontram a mais de 200 km do município de Boa Vista. (NR)
+Faço saber que a Assembleia Legislativa do Estado de Roraima aprovou e eu sanciono a seguinte Lei:
 
-AR. 48[...]
+**Art. 1º** A Lei Complementar nº 259, de 24 de julho de 2017, passa a vigorar com as seguintes alterações:
 
-$ 8g O pagamento da hora correspondente à Indenização do Serviço Voluntário será no percentual de 0,69% jsessenta e nove centésimos por cento) aplicadosobre a Classe "A', Referência "l", da tabela de subsídios do Agente Penitenciário/Policial Penal do Estado de Roraima. INK)
+**Art. 47** (...] I...]
 
-Art. 2QRevogam-se as disposições em contrário
+III - 25% (vinte e cinco por cento) para o Agente Penitenciário/Policial Penal que exerça suas funções em Unidades Prisionais localizadas nos municípios que se encontram a mais de 200 km do município de Boa Vista.
 
-Art 3e Esta Lei Complementar entra em vigor na data de sua publicação
+**Art. 48** [...] [.I $ 8º O pagamento da hora correspondente à Indenização
 
-PalácioSenador Hélio Campos/RR, 10 de julho de 2023
+(sessenta e nove centésimos por cento) aplicado sobre a Classe "A". Referência "1". Agente Penitenciário/Policial Penal do Estado de Roraima. (NR)
 
-(assinatura eletrânica) ANTONIO DENARIUM Governador do Estado de Roraíma ópio!'ner} r CASA CIVIL/DATL/LEGISLATIVO 1)291 Q83 $g! {310] .0{)ÜÜ687/2023.68 / Pg. ":
+**Art. 2º** Revogam-se as disposições em contrário.
 
-e&iê ... l Documento assinado eletronicamente por Antonio :!:l:=:i!CDl Denarium, Governador do Estado de Roraima, em l0/07/2023, às el'l'ãMw i11:02, conforme Art. 5a, Xlll, "b'', do Decreto Na 27.971-E/201g.
+**Art. 3º** Esta Lei Complementar entra em vigor na data de sua publicação.
 
-W A autenticidade do documento pode ser conferida no endereço informando o código verificador 9059966 e o código CRC F4BACCll.
+Palácio Senador Hélio Campos/RR, 10 de julho de 2023.
+
+(assinatura eletrônica) ANTONIO DENARIUM
+
+Governador do Estado de Roraima
+
+Lei Complementar CASA CIVIL/DATL/LEGISLATIVO 9291083 SEI 13101.0000667/2023.66/ po. 1 sei. 8 Documento assinado eletronicamente por Antonio assinatura Denarium, Governador do Estado de Roraima, em 10/07/2023, às eletrônica
+
+11:02, conforme Art. 5º, XIII, "b", do Decreto N° 27.971-E/2019.
+
+A autenticidade do documento pode ser conferida no endereço https://sei.rr.gov.br/autenticar informando o código verificador 9059966 e o código CRC F4BACC11.
 
 13101.0000667/2023.66 9291083v2
 
-Lel Conlplemontar C;QSÃCIVIL/DATL/LEGISLATIVO 92930$ % SElj31Ü1.0QOG887/2Ü23,68/Pg.2
+Lei Complementar CASA CIVIL/DATL/LEGISLATIVO 9291083 SEI 13101.0000667/2023.66 / pg. 2

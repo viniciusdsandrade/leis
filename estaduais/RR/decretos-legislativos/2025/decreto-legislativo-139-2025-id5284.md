@@ -13,22 +13,34 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 139, de 22 de dezembro de 2025
 
-© \[[$i$1EgK ASSEMBLEIA LEGISLATIVA nO ESTADO UE RORAiMA 11.]3:==ln.=
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-DECRETOLEGISLATIVO N.139/2025
+ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA Mil Roraima
 
-Declara de utilidade pública a .z\ssociação de Bandas e Fanfarras de Rara,inópolis A.B.F.R.
+DECRETO LEGISLATIVO N. 139/2025
 
-A ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAllWA faz saberque o Plenário aprovou e eu, presidente da Assembleia Legislativa, promulgo o seguinte decreto legislativo:
+Declara de utilidade pública a Associação de Bandas e Fanfarras de Rorainópolis - A.B.F.R.
 
-Art. I' Fica declarada de utilidade pública, nos termos da Lei Estadual n. 050, de 12 de novembro de 1993 e sua alteração, Associação de Bandas e Fanfarras de Ro:rainópolis A.B.F.R, inscrita no CNPJ sob o n. 45.290.859/0001-10.
+A ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA faz saber que o Plenário aprovou e eu, presidente da Assembleia Legislativa, promulgo o seguinte decreto legislativo:
 
-**Parágrafo único.** A entidade a que se refere o captar deste artigo são assegurados os direitos e vantagens da legislação vigente.
+**Art. 1°** Fica declarada de utilidade pública, nos termos da Lei Estadual n. 050, de 12 de novembro de 1993 e sua alteração, Associação de Bandas e Fanfarras de Rorainópolis - A.B.F.R, inscrita no CNPJ sob o n. 45.290.859/0001-10.
 
-Art. 2' Este decreto legislativo entoaem vigor na data de sua publicação.
+**Parágrafo único.** À entidade a que se refere o caput deste artigo são assegurados os direitos e vantagens da legislação vigente.
 
-Art. 3' Revogain-se as disposições em contrário.
+**Art. 2°** Este decreto legislativo entra em vigor na data de sua publicação.
 
-Palácio Antânio Augusto Marfins, 22 dezembro de 2025 FRANCISCO DOS Assinadode forma digital por SANTOS FRANCISCO OOSSANTOS SAMPAIO:68371 764200 SAM PAIO:6837 1 7642 D;dos: 2026.02.05 16:18;48 00-04'00' Deputado Estadual SOLA)ADO SAMPAIO Presidente da Assembleia Legislativa do Estado de Roraima
+**Art. 3°** Revogam-se as disposições em contrário.
 
-Praça do Centro Cívico, 202 Centro -- CEP 69301-380 Boa Vista -- Roraima Brasil. Fine (95) 4009-5500/5501 ALE-RR na intemet: !!Qps://al.n.!eu.br/
+Palácio Antônio Augusto Martins, 22 dezembro de 2025.
+
+FRANCISCO DOS Assinado de forma digital por FRANCISCO DOS SANTOS
+
+SANTOS SAMPAIO:68371764200
+
+SAMPAIO:683717642 Dados: 2026.02.05 16:18:48 00 -04'00'
+
+Deputado Estadual SOLDADO SAMPAIO
+
+Presidente da Assembleia Legislativa do Estado de Roraima
+
+Praça do Centro Cívico, 202 - Centro - CEP 69301-380 - Boa Vista - Roraima - Brasil. Fone (95) 4009-5500/5501. ALE-RR na internet: https://al.rr.leg.br/.

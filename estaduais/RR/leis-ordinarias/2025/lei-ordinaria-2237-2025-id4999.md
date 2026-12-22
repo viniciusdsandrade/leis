@@ -13,26 +13,42 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.237, de 16 de julho de 2025
 
-Estado de Ro raima Amazõnia: património dos brasileiros"
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI N9 2.237, DE 16 DE JULHO DE 2025
+Estado de Roraima
 
-Dispõe sobre a obrigatoriedade de divulgação dos valores originais e promocionais de produtos comercializados de fo rma direta ao consumidor.
+"Amazônia: patrimônio dos brasileiros"
 
-O GOVERNADOR DO ESTADO DERORAIMA: Faço saber que a Assembleia Legislativa aprovou e eu sanciono a seguinte Lei:
+LEI Nº 2.237, DE 16 DE JULHO DE 2025.
 
-Art. le O estabelecimento comercial, que comercialize produtos de forma direta, ao anunciar descontos ou promoções, ficará obrigado .adivulgar o valor originaldo produtodos últimostrinta dias e o valor promocional, para que o desconto seja percebido de forma clara e precisa pelo consumidor $ 1QO descumprimentodesta Lei acarretará a imposiçãode sanções administrativas previstas na Lei Federal n9 8.078, de ll de setembro de 1990. $ 2e A aplicaçãode penalidadesdispostas nesse artigo, deve observar a capacidadefinanceira do estabelecimento e a proporcionalidade da infração.
+Dispõe sobre a obrigatoriedade de divulgação dos valores originais e promocionais de produtos comercializados de forma direta ao consumidor.
 
-Art. 2Q O produto com seu preço original não poderá ser divulgado como integrante de promoção, desconto ou liquidação.
+O GOVERNADOR DO ESTADO DE RORAIMA:
 
-Art. 3Q Esta Lei entra em vigor na data de sua publicaç.ão
+Faço saber que a Assembleia Legislativa aprovou e eu sanciono a seguinte Lei:
 
-Palácio Senador Hélio Campos/RR, 16 de julho de 2025
+**Art. 1º** O estabelecimento comercial, que comercialize produtos de forma direta, ao anunciar descontos ou promoções, ficará obrigado a divulgar o valor original do produto dos últimos trinta dias e o valor promocional, para que o desconto seja percebido de forma clara e precisa pelo consumidor.
 
-(assinatura eletrõnica) ANTONIO DENARIUM Governador do Estado de Roraima
+**§ 1º** O descumprimento desta Lei acarretará a imposição de sanções administrativas previstas na Lei Federal n° 8.078, de 11 de setembro de 1990.
 
-M Documento assinado eletronicamente por Antonio Denaríum, Governador do Estado de Roraima, em 1(}/07/2025 13:48, conforme Art. 5Q, Xlll, "b'', do Decreto NQ 27.971-EI/2019. as
+**§ 2º** A aplicação de penalidades dispostas nesse artigo, deve observar a capacidade financeira do estabelecimento e a proporcionalidade da infração.
 
-A autenticidadedo documento pode ser conferida no endereço informando o código verificador 18329134 e o código CRC CFB51242.
+**Art. 2º** O produto com seu preço original não poderá ser divulgado como integrante de promoção, desconto ou liquidação.
 
-13101.0001851/2025.95 18382474v2
+**Art. 3º** Esta Lei entra em vigor na data de sua publicação.
+
+Palácio Senador Hélio Campos/RR, 16 de julho de 2025.
+
+(assinatura eletrônica) ANTONIO DENARIUM
+
+Governador do Estado de Roraima
+
+sei! B Documento assinado eletronicamente por Antonio
+
+Denarium, Governador do Estado de Roraima, em 16/07/2025, às assinatura eletrônica
+
+13:48, conforme Art. 5º, XIII, "b", do Decreto N° 27.971-E/2019.
+
+1 a Orinara PARA CIVINATINEAISLATNIN 17: 46830103960610904 08 A autenticidade do documento pode ser conferida no endereço https://sei.rr.gov.br/autenticar informando o código verificador 18329134 e o código CRC CFB51242.
+
+13101.0001851/2025.95 18382474V2

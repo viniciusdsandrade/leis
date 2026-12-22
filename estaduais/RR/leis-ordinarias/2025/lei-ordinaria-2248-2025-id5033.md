@@ -13,26 +13,40 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.248, de 05 de setembro de 2025
 
-Estado de Roraima "Amazõnia: património dos brasileiros
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI Ne 2.248, DE 5 DE SETEMBRO DE 2025
+Estado de Roraima
 
-Dispõe sobre a Revisão Geral Anual, no Exercício de 2025. para as remunerações, salários. suba;ídios, proventos e pensões dos servidores, civis e militares, ativos. inativos e pensionistas da administração direta, autárquica e fundacionaldo PoderExecutivodo estado de Roraima.e dá outras providências.
+"Amazônia: patrimônio dos brasileiros"
 
-O GOVERNADOR DO ESTADO DERORAIMA: Faço saber que a Assembleia Legislativa aprovou e -eu sanciono.:.::a seguinte Lei:
+LEI Nº 2.248, DE 5 DE SETEMBRO DE 2025.
 
-Art. IQ Emcumprimento ao art. 37, incisoX, da C:onstkuição da República, e do art. 20-C, da Constituição do Estado, fica concedida a Revisão Ger'al Anual, para o Exerckio de 2025, no percentual de 5% (cinco por cena:o),sendo este percentual dividido em 4 vezes de 1,25% (um vírgula vinte e cinco por cento), aplicávelàs remunerações, salários, subsídios, proventos e pensões -dos servidores civis e militares,ativos e inativos e pensionistas,no âmbito da adminiistraçãodireta, autárquica e fundacional do Poder Executivo do estado de Roraima.
+Dispõe sobre a Revisão Geral Anual, no Exercício de 2025, para as remunerações, salários, subsídios, proventos pensões dos servidores, civis e militares, ativos, inativos e pensionistas da administração direta, autárquica e fundacional do Poder Executivo do estado de Roraima, e dá outras providências.
 
-**Parágrafo único.** O disposto no capot deste artigo c-empreende :os servidores públicos ocupantes de cargos efetivos, comissionados e de função de confiança.
+O GOVERNADOR DO ESTADO DE RORAIMA:
 
-Art. 2Q As despesas resultantes da aplicação desta Lei correrão à conta das dotações próprias das unidades orçamentárias, consignadas no Orçamento do Poder Executivo, da administração pública estadual direEae indireta.
+Faço saber que a Assembleia Legislativa aprovou e eu sanciono seguinte Lei:
 
-Art. 3e Esta Lei entra em vigor na data de sua publicaçélio com efeitos a partir de le de setembro de 2025.
+**Art. 1º** Em cumprimento ao art. 37, inciso X, da Constituição da República, e do art. 20-C, da Constituição do Estado, fica concedida a Revisão Geral Anual, para o Exercício de 2025, no percentual de 5% (cinco por cento), sendo este percentual dividido em 4 vezes de 1,25% (um vírgula vinte e cinco por cento), aplicável às remunerações, salários, subsídios, proventos e pensões dos servidores civis e militares, ativos e inativos e pensionistas, no âmbito da administração direta, autárquica e fundacional do Poder Executivo do estado de Roraima.
 
-Palácio Senador Hélio Campos/RR, 5 de setembro de 20215
+**Parágrafo único.** O disposto no caput deste artigo compreende os servidores públicos ocupantes de cargos efetivos, comissionados e de função de confiança.
 
-(assinatura eletrânica) ANTONIO DENARIUM Governador do Estado de Roraima
+**Art. 2º** As despesas resultantes da aplicação desta Lei correrão à conta das dotações próprias das unidades orçamentárias, consignadas no Orçamento do Poder Executivo, da administração pública estadual direta e indireta.
 
-Documento assinado eletronicamente por Antonio Denarium, Governador do Estado de Roraima, em 05/09/2025 as 16:42, conforme Art. 5e, Xlll, ''b'', do Decreto Ne 27.971-E/2019.
+**Art. 3º** Esta Lei entra em vigor na data de sua publicação, com efeitos a partir de 1º de setembro de 2025.
 
-@ A autenticidadedo documento pode ser conferida no endereço informando o códiçjo verificador 19108720 e o código CRC 70A3FE7B. H 13101.000236 4/2025.40 19139777v2
+Palácio Senador Hélio Campos/RR, 5 de setembro de 2025.
+
+(assinatura eletrônica) ANTONIO DENARIUM
+
+Governador do Estado de Roraima
+
+Documento assinado eletronicamente por Antonio sei.
+
+Denarium, Governador do Estado de Roraima, em 05/09/2025, às assinatura letrônica
+
+16:42, conforme Art. 5º, XIII, "b", do Decreto Nº 27.971-E/2019.
+
+A autenticidade do documento pode ser conferida no endereço https://sei.rr.gov.br/autenticar informando o código verificador 19108720 e o código CRC 70A3FE7B.
+
+13101.0002364/2025.40 19139777V2

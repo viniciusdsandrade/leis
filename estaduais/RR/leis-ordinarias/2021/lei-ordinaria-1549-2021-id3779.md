@@ -13,34 +13,44 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 1.549, de 22 de novembro de 2021
 
-Estado de Roraima "Amazânia: patrímânio dos brasileiros'
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI N9 1.549, DE 22 DE NOVEMBRO DE 2021
+Estado de Roraima
 
-Dispõe sobre a criação da semana estadual de conscientizaçãosobre alergia alimentar e dá outras providências.
+"Amazônia: patrimônio dos brasileiros"
 
-O GOVERNADOR DO ESTADO DERORAIMA: Faço saber que a AssembleiaLegislativado Estado de Roraima aprovou e eu sanciono a seguinte Lei:
+LEI Nº 1.549, DE 22 DE NOVEMBRO DE 2021
 
-Art. le Fica instituída, no âmbito do Estado de Roraima. a Semana Estadual de Conscíentização sobre Alergia Alimentar, a ser comemorada, anualmente. na terceira semana do mês de maio.
+Dispõe sobre a criação da semana estadual de conscientização sobre alergia alimentar e dá outras providências.
 
-c-
+O GOVERNADOR DO ESTADO DE RORAIMA:
 
-**Parágrafo único.** A Semana Estadual de Conscientização sobre Alergia Alimentar compreenderá a realização de seminários, ciclos, palestras e eventos relativos ao tema, visando a identificação de alergia alimentar, sua prevenção,Eo tratamento médico adequado e demais ações educativas.
+Faço saber que a Assembleia Legislativa do Estado de Roraima aprovou e eu sanciono a seguinte Lei:
 
-Art. 2QAo Poder Executivo caberá a regulamentação desta Lei
+**Art. 1º** Fica instituída, no âmbito do Estado de Roraima, a Semana Estadual de Conscientização sobre Alergia Alimentar, a ser comemorada, anualmente, na terceira semana do mês de maio.
 
-Art. 3P Esta Lei entra em vigor na data de sua publicação
+**Parágrafo único.** A Semana Estadual de Conscientização sobre Alergia Alimentar compreenderá a realização de seminários, ciclos, palestras e eventos relativos ao tema, visando a identificação de alergia alimentar, sua prevenção, o tratamento médico adequado e demais ações educativas.
 
-PalácioSenador HélioCampos, 22 de novembro de 2021
+**Art. 2º** Ao Poder Executivo caberá a regulamentação desta Lei.
 
-(assinatura eletrânica) ANTONIO DENARIUM Governador do Estado de Roraima
+**Art. 3º** Esta Lei entra em vigor na data de sua publicação.
 
-Documento assinado eletronicamente por Antonio Denarium, Governador do Estado de Roraima, em 22/11/2021, às 11:09. conforme Art. 5Q.XIII. ''b'', do Decreto Ne 27.971-E/2019.
+Palácio Senador Hélio Campos, 22 de novembro de 2021.
 
-A autenticidadedo documento pode ser conferida no endereço httos://sei.rr.gov.br/autenticar informando o código ?'1 çl= /R f"\ }\ /{ í ;í"') /\ "Í"Í\ /{"3 '11,4 'ZG'./} Í=/1 {.R
+(assinatura eletrônica) ANTONIO DENARIUM
 
-verificador 3397640 e o código CRC 6474ED4C
+Governador do Estado de Roraima
+
+sei. Documento assinado eletronicamente por Antonio
+
+Denarium, Governador do Estado de Roraima, em 22/11/2021, às assinatura eletronica
+
+11:09, conforme Art. 5º, XIII, "b", do Decreto N° 27.971-E/2019.
+
+A autenticidade do documento pode ser conferida no endereço https://sei.rr.gov.br/autenticar informando o código
+
+TOI ATAIO GARAARA
+
+elli verificador 3397640 e o código CRC 6474ED4C.
 
 13101.0004225/2021.27 3436484v2
-
-r'"\f/q;n.-\i«;.:} f"'.i\ e=Ã f''' Ív!{ ;Í"'iÂ"i'! Í! Í=f'=$(=! êx"Í":v#"''t ':,4 '1a,.'}

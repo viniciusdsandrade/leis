@@ -13,30 +13,40 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.021, de 24 de julho de 2024
 
-Estado de Ro raima Amazõnia: património dos brasileiros"
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI Ne 2.021, DE 24 DE JULHO DE 2024
+Estado de Roraima
 
-Dispõesobre a criação do Selo da EmpresaAmiga da Agricultura Familiar,destinado a empresas do setor público e privado que utilizem produtos da iigricultura familiar na preparação dos alimentos comercializados e dá outras providências no estado de Roraima.
+"Amazônia: patrimônio dos brasileiros"
 
-O GOVERNADORDO ESTADODERORAIMA: Faço saber que a AssembleiaLegislativaaprovou e eu sanciono a seguinte Lei:
+LEI Nº 2.021, DE 24 DE JULHO DE 2024.
 
-Art. le Ficacriado,no âmbitodo estadode Rorêiima, o Selode Empresa Amiga da Agricultura Familiar,destinado às empresas púl3licase privadas presentes no território roraimense, que comercializem ou utilizem na preparação dos alimentos produtos da agricultura familiar
+Dispõe sobre a criação do Selo da Empresa Amiga da Agricultura Familiar, destinado a empresas do setor público e privado que utilizem produtos da agricultura familiar na preparação dos alimentos comercializados e dá outras providências no estado de Roraima.
 
-$ 1Q Para ser contemplada com referido selo, a empresa além de utilizar e comercializar, deve divulgar que faz uso dos produtos da agricultura familiar
+O GOVERNADOR DO ESTADO DE RORAIMA:
 
-$ 2ç!Parao disposto nesta Lei, considera-seproduto vegetale animal proveniente da agricultura familiar aquele produzido pelas agricultores, empreendedores familiarese pescadores referidosno art. 3e da Lei Federalne 11.326, de 24 dejulho de 2006.
+Faço saber que a Assembleia Legislativa aprovou e eu sanciono a seguinte Lei:
 
-Art. 2e Esta Lei entra em vigor na data de sua publicação
+**Art. 1º** Fica criado, no âmbito do estado de Roraima, o Selo de Empresa Amiga da Agricultura Familiar, destinado às empresas públicas e privadas presentes no território roraimense, que comercializem ou utilizem na preparação dos alimentos produtos da agricultura familiar.
 
-Palácio Senador Hélio Campos/RR, 24 de julho de 2024
+**§ 1º** Para ser contemplada com referido selo, a empresa além de utilizar e comercializar, deve divulgar que faz uso dos produtos da agricultura familiar.
 
-(assinatura eletrânica) ANTONIO DENARIUM Governador do Estado de Roraima
+**§ 2º** Para o disposto nesta Lei, considera-se produto vegetal e animal proveniente da agricultura familiar aquele produzido pelos agricultores, empreendedores familiares e pescadores referidos no art. 3º da Lei Federal n° 11.326, de 24 de julho de 2006.
 
-Documento assinado eletronicamentepor Antonio Denarium, Governador do Estado de Roraima, em 2'+/07/2024,às 16:31, conforme Art. 5e, Xlll, ''b'', do Decreto Ne 27.971-E:/2019.
+**Art. 2º** Esta Lei entra em vigor na data de sua publicação.
 
-A autenticidadedo documento pode ser conferida no
+Palácio Senador Hélio Campos/RR, 24 de julho de 2024.
 
-W endereço informando o código verificador 13679802 e o código CRCAA5AA2EF.
+(assinatura eletrônica) ANTONIO DENARIUM
 
-13101.000171 4/2024.70 13768615v2
+Governador do Estado de Roraima
+
+sei! Documento assinado eletronicamente por Antonio
+
+Denarium, Governador do Estado de Roraima, em 24/07/2024, às assinatura eletrônlea
+
+16:31, conforme Art. 5º, XIII, "b", do Decreto Nº 27.971-E/2019.
+
+A autenticidade do documento pode ser conferida no endereço https://sei.rr.gov.br/autenticar informando o código verificador 13679802 e o código CRC AA5AA2EF.
+
+13101.0001714/2024.70 13768615v2

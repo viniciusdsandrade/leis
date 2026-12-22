@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 1.163, de 04 de janeiro de 2017
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 •4-J:;—2317 11:4 rie3976 14
 
 GOVERNO DE RORAIMA “Amazônia: Patrimônio dos Brasileiros”

@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 1.642, de 25 de janeiro de 2022
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 -- O P«ler do Po\ro
 
 LEI N' 1.642,DE 25 DE JANEIRO DE 2022

@@ -13,50 +13,62 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 68, de 12 de novembro de 2024
 
-@l$$ilX- ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAlmA lllii ==ulma
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-DECRETOLEGISLATIVON.068/2024
+ASSEMBLEIA REGIS ATIVA DO ESTADO DE RORAI 1= E Roraima Roraima
 
-Concedea Comenda Orgulho de Roraima às pessoas que indica e dá outras providências.
+DECRETO LEGISLATIVO N. 068/2024
 
-A ASSEMBLEIA LEGISLATIVA DO ESTADO DE ROliAIMA faz saberque o Plenário aprovou e eu, presidenteda Assembleia Legislativa, promulgo o seguinte decreto legislativo:
+Concede a Comenda Orgulho de Roraima às pessoas que indica e dá outras providências.
 
-Art. I' Fica concedida a Comenda Orgulho de Roraima, criada pela Resolução n' 10, de 08 de abril de 2009, pelos relevantes serviços prestados à cultura popular roraimense, aos seguintes integrantes da expressão artística Hip Hop: 1 - Francisco Alvos dos Santos; 11- Francicarlos Souza de Moraes; 111- Samuel José PerfazMarbal;
+A ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA faz saber que o Plenário aprovou e eu, presidente da Assembleia Legislativa, promulgo o seguinte decreto legislativo:
 
-IV- Dayana Soares Arado Pães;
+**Art. 1º** Fica concedida a Comenda Orgulho de Roraima, criada pela Resolução n° 10, de 08 de abril de 2009, pelos relevantes serviços prestados à cultura popular roraimense, aos seguintes integrantes da expressão artística Hip Hop:
 
-V- Jeferson Barrou;
+I - Francisco Alves dos Santos;
 
-VI - Suelen Borgas da Salva- B-Gira Suh;
+Il - Francicarlos Souza de Moraes;
 
-Vll - Rafaela Pinheiro Souza; V[[[ - Gabrie] White Aragão dos Santos;
+IIl - Samuel José Perez Marbal;
 
-IX- Ricardo Rodrigues de Aguçar;
+IV- Dayana Soares Araújo Paes;
 
-X - Solon Helton Borges de Lama;
+V- Jeferson Barros;
 
-XI - Eduardo Carlos Lama de Queiroz;
+VI - Suelen Borges da Silva- B-Girl Suh;
 
-Xll - Valdilennon Joaquim Índio Limo Braga;
+VII - Rafaela Pinheiro Souza;
 
-Xlll - Guilherme Gabriel Cruz Guerra;
+VIII - Gabriel White Aragão dos Santos;
 
-XIV - Geovane da Salva Sousa;
+IX- Ricardo Rodrigues de Aguiar;
 
-XV - Nacélio Morais de Fiança;
+X - Solon Helton Borges de Lima;
 
-XVI - Haroldo Fernandes da Salva;
+XI - Eduardo Carlos Lima de Queiroz;
 
-XVll - Jefferson lgo Madeiros Dias; XVlll - Dava Henrique de cousa Vargas; e
+XII - Valdilennon Joaquim Índio Lima Braga;
+
+XIII - Guilherme Gabriel Cruz Guerra;
+
+XIV - Geovane da Silva Sousa;
+
+XV - Nacélio Morais de França;
+
+XVI - Haroldo Fernandes da Silva;
+
+XVII - Jefferson Igo Medeiros Dias;
+
+XVIII - Davi Henrique de Sousa Vargas; e
 
 XIX - Thiago Pereira Souza de Jesus.
 
-Art. 2' A Mesa Diretora adotaráas providências necessáriasà realizaçãodleSessãoEspecial para entrega da comenda constante do presente instrumento normativo.
+**Art. 2°** A Mesa Diretora adotará as providências necessárias à realização de Sessão Especial para entrega da comenda constante do presente instrumento normativo.
 
-Art. 3' Este decreto legislativo entra em vigor na data de sua publicação.
+**Art. 3°** Este decreto legislativo entra em vigor na data de sua publicação.
 
-Palácio Antânio Augusto Martins, 12 de novembro de 2024
+Palácio Antônio Augusto Martins, 12 de novembro de 2024.
 
-SOLDADO SAMPAIO Legislativa do Estado de Roraima
+Deputado Estadual SOLDADO SAMPAIO Presidente da Assembleia Legislativa do Estado de Roraima
 
-Praça do Centro Cívico, 202 Centro CEP 69301-380 Boa Vista Roraima Brasil. Fine(95) 4009-5500/5501 ALE-RR na intemet: httos://al.rr.lee.br/.
+Praça do Centro Cívico, 202 - Centro - CEP 69301-380 - Boa Vista - Roraima - Brasil. Fone (95) 4009-5500/5501. ALE-RR na internet: https://al.rr.leg.br/

@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 614, de 22 de outubro de 2007
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 GOVERNO DE RORAIMA "Amazônra: Patrimônio dos Brasileiras"
 
 LEI N° 614 DE 22 DE OUTUBRO DE 2007

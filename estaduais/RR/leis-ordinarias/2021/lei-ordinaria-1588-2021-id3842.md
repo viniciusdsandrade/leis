@@ -13,32 +13,34 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 1.588, de 23 de dezembro de 2021
 
-23/12/2021,22:31 SEI/GRR - 37 18698 - Lei Ordinária
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Estado de Roraima 'Atnazât'lla: patritllõnio dos brasileiros"
+23/12/2021, 22:31 SEI/GRR - 3718698 - Lei Ordinária
 
-LEI N' 1.588,DE 23 DE DEZEMBRO DE 2021
+Estado de Roraima
 
-Inclui no Calendário OHtcial do Estado o "Dia Estadual de Observação de Aves", a ser comemorado, anualmente. no dia 25 de abril
+"Amazônia: patrimônio dos brasileiros"
 
-O GOVERNADOR DO ESTADO DE RORAIMA, Faço saberque a Assembleia Legislativa do Estado de Roraima aprovou e eu sanciono a cpniiintn T p; uve ÇI Rü l bv ub/ l
+LEIN° 1.588, DE 23 DE DEZEMBRO DE 2021.
 
-Art. I' Fica incluído, no Ca]endárioOficia] do Estado,o Dia Estadualde Observaçãode Aves, a ser comemorado, anualmente, no dia 25 de abril.
+Inclui no Calendário Oficial do Estado o "Dia Estadual de Observação de Aves", a ser comemorado, anualmente, no dia 25 de abril
 
-Art. 2' Esta lei entra em vigor na data de sua publicação =3'
+O GOVERNADOR DO ESTADO DE RORAIMA, Faço saber que a Assembleia Legislativa do Estado de Roraima aprovou e eu sanciono a seguinte Lei:
 
-Palácio Senador Hélio Campos/RR, 23 de dezembro de 202 1 l:"-l
+**Art. 1º** Fica incluído, no Calendário Oficial do Estado, o Dia Estadual de Observação de Aves, a ser comemorado, anualmente, no dia 25 de abril. S
 
-l.iJ F (assinatLU'a eletlõllica) !h
+**Art. 2º** Esta lei entra em vigor na data de sua publicação.
 
-ANTONIO DENARIUM Governadordo Estadode Roraima
+Palácio Senador Hélio Campos/RR, 23 de dezembro de 2021.
 
-ÊÊ .... @?Êg.
+(assinatura eletrônica) ANTONIO DENARIUM
 
-Documentoassinadoeletronicamentepor Antonio Denarium, Governador do Estado diã Roraima, em 23/] 2/202] , às 22:20, conforme Art. 5', X]]], "b", do Decreto N' 27.97] -E/i9919
+Governador do Estado de Roraima
 
-A autenticidade do documento pode ser conferida no endereço!!Up8;Z1lsÊ!:rege)c:b!:Z;lL!!g!!!!cala informando o código verificados 3697692 e o código CRC95F88C7A. '
+sei 8 Documento assinado eletronicamente por Antonio Denarium. Governador do Estado de assinatura Roraima, em 23/12/2021, às 22:20, conforme Art. 5°, XIII, ''", do Decreto N° 27.971-E/2@19. eletrônica
 
-13]01.0004827/2021.84 3718698v2
+A autenticidade do documento pode ser conferida no endereço https://sei.r.gov.br/autenticar informando o código verificador 3697692 e o código CRC 95F88C7A
 
-https://sei .rr.gov.bt/sei/controlador.php'?acao=documento.imprimir.web&acao.origenl=arvore.visual izar&iddocumento=4 ] 7 1297&infrasistenla= 100000 100&infr . 1/
+13101.0004827/2021.84 3718698v2
+
+https://sei.rr.gov.br/sei/controlador.php? acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=4171297&infra\_sistema=100000100&infr... 1/

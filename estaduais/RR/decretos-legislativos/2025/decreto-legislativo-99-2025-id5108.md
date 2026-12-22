@@ -13,44 +13,58 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 99, de 21 de outubro de 2025
 
-@ yX ASSEMBLEIALEGiSLATivA DOESTADOnE RORAiMA M#'iÍI Eoraime
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-DECRETOLEGISLATIVON.099/2025
+ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA Roraima Assembleia Legislativ
 
-Concede a Comenda Orgulho l=le Roraima a Adriano Kozlowski Valerio, Bismark Basco Lou, Cristiano de Aguçar Caliü, Daniely de Souza Santos, Danillo E.sdras Salva Lendengue, Danilo Lopes de Limo, Douglas Cylas de Almeida Santos, Eduardo Pereira de Lama, Hudson Trajano, lsmael Wismailey Pereira de cousa, Leonardo Felipe Mano, Rodrigo Veloso Barros, Tornas Marçano Gonçalves de Moura, Valdenilson Soares de Abreu, Vanessade Madeiros Sauza,Windson Lira Batista.
+DECRETO LEGISLATIVO N. 099/2025
 
-A ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA fa;= saber que o Plenário aprovou e eu, presidente da Assemb]eia Legislativa, promu]go o seguinte decre:to]egislativo: Art. I' Fica concedidaa comendaOrgulho de Roraima, criada pela Resoluçãon. 10, de 08 de abril de 2009, às pessoasabaixo listadas: 1- Adriano Kozlowski Valerão; 11- Bismark Borco Lou; 111- Cristiano de Aguçar Caiu;
+Concede a Comenda Orgulho de Roraima a Adriano Kozlowski Valerio, Bismark Bosco Lou, Cristiano de Aguiar Calu, Daniely de Souza Santos, Danillo Esdras Silva Lendengue, Danilo Lopes de Lima, Douglas Cylas de Almeida Santos, Eduardo Pereira de Lima, Hudson Trajano, Ismael Wismailey Pereira de Sousa, Leonardo Felipe Mano, Rodrigo Veloso Barros, Tomas Mariano Gonçalves de Moura, Valdenilson Soares de Abreu, Vanessa de Medeiros Souza, Windson Lira Batista.
+
+A ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA faz saber que o Plenário aprovou e eu, presidente da Assembleia Legislativa, promulgo o seguinte decreto legislativo:
+
+**Art. 1°** Fica concedida a comenda Orgulho de Roraima, criada pela Resolução n. 10, de 08 de abril de 2009, às pessoas abaixo listadas:
+
+1 - Adriano Kozlowski Valerio;
+
+Il - Bismark Bosco Lou;
+
+III - Cristiano de Aguiar Calu;
 
 IV - Daniely de Souza Santos;
 
-V - Danillo Esdras Sirva Lendengue;
+V - Danillo Esdras Silva Lendengue;
 
-VI - Danilo Lopes de Lama;
+VI - Danilo Lopes de Lima;
 
-Vll - Douglas Cylas dc Almeida Santos;
+VII - Douglas Cylas de Almeida Santos;
 
-Vlll - Eduardo Pereira de Lama;
+VIII - Eduardo Pereira de Lima;
 
 IX - Hudson Trajano;
 
-X - lsmael Wismailey Pereira de Sousa;
+X - Ismael Wismailey Pereira de Sousa;
 
 XI - Leonardo Felipe Mano;
 
-Xll - Rodrigo Veloso Barcos;
+XII - Rodrigo Veloso Barros;
 
-Xlll - Tomas Marçano Gonçalves de Moura;
+XIII - Tomas Mariano Gonçalves de Moura;
 
-XIV - Valdenilson Soares de Abriu;
+XIV - Valdenilson Soares de Abreu;
 
-XV - Vanessa de Medciros Souza;
+XV - Vanessa de Medeiros Souza;
 
 XVI - Windson Lira Batista.
 
-Art. 2' A Mesa Diretora adotará as providências necessáriasà rea]ização de :;essãoespecia] para entrega da comenda constante do presente instrumento normativo.
+**Art. 2°** A Mesa Diretora adotará as providências necessárias à realização de sessão especial para entrega da comenda constante do presente instrumento normativo.
 
-Art. 3' Este decreto legislativo entra em vigor na data de sua publicação
+**Art. 3°** Este decreto legislativo entra em vigor na data de sua publicação.
 
-Palácio Antõnio Augusto Martíns, 21 de outubro de 2025 \
+Palácio Antônio Augusto Martins, 21 de outubro de 2025.
 
-Praça do Centro Cívico, 202 Centro CEP 69301-380 -- Boa Vista -- Roraima Brasil. Fone (95) 4009-5500/5501 ALE-RR na intcmet: https://al.rr:lea.br/.
+Estadual SOLDADO SAMPAIO Deputado Esta
+
+Presidente da Agembleia Legislativa do Estado de Roraima
+
+Praça do Centro Cívico, 202 - Centro - CEP 69301-380 - Boa Vista - Roraima - Brasil. Fone (95) 4009-5500/5501. ALE-RR na internet: https://al.rr.leg.br/.

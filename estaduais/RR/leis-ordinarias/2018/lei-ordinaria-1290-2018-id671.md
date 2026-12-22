@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 1.290, de 28 de novembro de 2018
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 ASSEMBLEIA LEGISLATIVA IX) ESTADO DE RORAIMA -Amazónia Património dox Brasileiros" ASSEMBLEIA LEGISLATIVA DE BORA MA
 
 LEI N° 1.290 DE 28 DE NOVEMBRO DE 2018.

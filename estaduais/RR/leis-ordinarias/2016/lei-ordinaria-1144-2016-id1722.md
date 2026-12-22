@@ -13,65 +13,90 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 1.144, de 27 de dezembro de 2016
 
-ESTADO DE RORAIMA “Amazônia: Patrimônio dos Brasileiros”
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
 LEI N° 1144 DE 27 DE DEZEMBRO DE 2016
 
-Autoriza o Poder Executivo a abrir ao Orçamento Fiscal do Estado, em favor do Polícia Militar do Estado de Roraima, Crédito Suplementar no valor global de RS 1.700.000,00 (um milhão e setecentos mil reais), para reforço de dotações constante da Lei Orçamentária vigente.
+Autoriza o Poder Executivo a abrir ao Orçamento Fiscal do Estado, em favor do Policia Militar do Estado de Roraima, Crédito Suplementar no valor global de RS 1.700.000,00 (um milhão e setecentos mil reais), para reforço de dotações constante da Lei Orçamentária vigente.
 
-A GOVERNADORA DO ESTADO DE RORAIMA Faço saber que a Assembleia Legislativa aprova e eu sanciono a seguinte Lei:
+A GOVERNADORA DO ESTADO DE RORAIMA
 
-**Art. 1°** Fica o Poder Executivo autorizado a abrir ao Orçamento Fiscal do Estado (Lei no 1031, de 21 de janeiro de 2016), em favor do Polícia Militar do Estado de Roraima, Crédito Suplementar no valor globaL de R$ 1.700.000,00 (um miLhão e setecentos mil reais), para reforço de dotações constantes da Lei Orçamentária vigente, tendo por objeto o atendimento da programação constante do Mexo 1 desta Lei.
+Faço saber que a Assembleia Legislativa aprova e eu sanciono a seguinte Lei:
+
+**Art. 1º** Fica o Poder Executivo autorizado a abrir ao Orçamento Fiscal do Estado (Lei
+
+n° 1031, de 21 de janeiro de 2016), em favor do Polícia Militar do Estado de Roraima, Crédito Suplementar no valor global de R$ 1.700.000,00 (um milhão e setecentos mil reais), para reforço de dotações constantes da Lei Orçamentária vigente, lendo por objeto o atendimento da programação constante do Anexo 1 desta Lei.
 
 **Parágrafo único.** O Decreto de Abertura de Crédito Suplementar de que trata o Art. 1° estabelecerá o detalhamento até o nível de natureza de despesa, observadas as disposições contidas nesta Lei e na legislação vigente.
 
-**Art. 2°** Os recursos necessários à execução do disposto no Art. 1° decorrerão de recursos provenientes de Excesso de Arrecadação da Fonte 100 - Recursos Ordinários - RO, no valor de R$ 1.700.000,00 (um milhão e setecentos mil reais), conforme Anexo 11 desta Lei, nos termos do inciso 11 do Art. 43 da Lei 4.320/64.
+**Art. 2º** Os recursos necessários à execução do disposto no Art. 1º decorrerão de
+
+recursos provenientes de Excesso de Arrecadação da Fonte 100 - Recursos Ordinários - RO, no valor de R$ 1.700.000,00 (um milhão e setecentos mil reais), conforme Anexo II desta Lei, nos termos do inciso II do Art. 43 da Lei 4.320/64.
 
 **Art. 3°** Esta Lei entra em vigor na data de sua publicação.
 
 Palácio Senador Hélio Campos, 27 de dezembro de 2016.
 
-e-.
+0su/o9
 
-Palácio Senador Hëlio Campos 13
+SUELY CAMPOS
 
-Praça do Centro Cívico s/n”- (‘EI’: 59.301-380 -Bc’ visia-RR Rrasil E-mail.:gabinele @gahgov.rr.gov$w -J
+Governadora do Estado de Roraima
 
-Fone/Fax: (95) 21217930 / 2121732
+Palácio Senador Hélio Campos
 
-[Assemb.b 1 egislativo do Eztcdo de Roraima Protocolo em 2$ /Jfl ) As {T%hs 7fl mm (1
+Praça do Centro Cívico s/n" - CEP: 69.301-380 -Bo: Vista-RR - Brasil
 
-,\
+E-mail.:gabinete @gabgov.rr.gov.br Fone Fax: (95) 21217930/ 21217932 Assembléia legislativo do Estado de Roraima / Protocolo em 28/12/16 4s 17hs. 20 mi Rain da
 
-ESTADO DE RORAIMA “Amazônia: Patrimônio dos Brasileiros”
+8801
 
-ANEXO!
+ESTADO DE RORAIMA
+
+"Amazônia: Patrimônio dos Brasileiros"
+
+## ANEXO I
 
 19 SECRETARIA DE ESTADO DA SEGURANÇA PÚBLICA 19103 POLÍCIA MILITAR DO ESTADO DE RORAIMA
 
-FONTE: 100- RECURSOS ORDINÁRIOS - RO RS 1,00
+FONTE: 100 - RECURSOS ORDINÁRIOS - RO R$ 1,00
 
-ANEXO 1 CRÉDITO SUPLEMENTAR PROGRAMA DE TRABALHO - (SUPLEMENTAÇÃO)
-
-CÕDIGO ESPECIFICAÇÃO FTE PROJETO ATIVIDADE TOTAL
-
-SEGURANÇA PÚBLICA -
-
-1.700.000,00 1.700.000,00 POLICIAMENTO -
-
-1.700.000,00 1.700.000,00 SEGURANÇA E DEFESA DO CIDADÃO -
-
-1.700.000,00 1.700.000,00
+| ANEXO 1 |  | CRÉDITO SUPLEMENTAR |  |
+|---|---|---|---|
+|  | PROGRAMA DE TRABALHO - (SUPLEMENTAÇÃO) |  |  |
+| CÓDIGO | ESPECIFICAÇÃO | FTE PROJETO ATIVIDADE | TOTAL |
+|  | SEGURANÇA PÚBLICA |  |  |
+|  |  | - 1.700.000,00 | /1.700.000,00 |
+|  | POLICIAMENTO |  |  |
+|  |  | 1.700.000,00 1.700.000,00 |  |
+|  | SEGURANÇA E DEFESA DO CIDADÃO |  |  |
+|  |  | 1.700.000,00 | 1.700.000,00 |
 
 PROMOVER A DEFESA DO CIDADÃO, APRIMORANDO A CAPACIDADE GERENCIAL E OPERACIONAL DOS ÓRGÃOS DE SEGURANÇA PÚBLICA.
 
-REFORMA DE OUARTÉIS E CASAS DE APOIO DA 06.161.037.2369 PMRR DESPESAS CORRENTES 100 . 1.700.000,00 1.700.000,00 339039- OUTROS SERVIÇOS DE TERCEIROS PESSOA JURÍDICA 100 - 1.700.000,00 1.700.000,00 TOTAL 1.700.000,00 1.700.000,00
+06.181.037.2369 REFORMA DE QUARTÉIS E CASAS DE APOIO DA
 
-Palácio Senador [léu0 Campos Praça do Centro Cívico s/n’ CEI’: 69.31)1 -380 -Boa Visia-RR - — Brasil E-maiI.:gabineie gahgov.rr.gov.hr Fone/Fax: (95) 21217930 / 21217932
+PMRRR
 
-rsedorntEstaéi3 1 egislativo do de Roraima Protocolu em fl /1k? 1k As 7n mm Lef.1 c
+| DESPESAS CORRENTES | 100 |  |  |
+|---|---|---|---|
+|  |  | 1.700.000,00 | 1.700.000,00 |
+| 339039 - OUTROS SERVIÇOS DE |  |  |  |
+| / TERCEIROS - PESSOA JURÍDICA | 100 | 1.700.000,00 | 1.700.000,00 |
+|  | TOTAL |  |  |
+|  | - | 1.700.000,00 | /1.700.000,00 |
 
-ESTADO DE RORAIMA “Amazónia: Patrimônio dos Brasileiros”
+Palácio Senador Hélio Campos
+
+Praça do Centro Cívico s/n" - CEP: 69.301-380 - Boa Vista-RR - Brasil
+
+E-mail.:gabinete @gabgov.rr.gov.br Fonc/Fax: (95) 21217930 / 21217932 Assembléia legislativo do Estado de Roraima 1 Protocolo em 28/12/16 As 17hs. 20mi
+
+88 02
+
+ESTADO DE RORAIMA
+
+"Amazônía: Patrimônio dos Brasileiros"
 
 ## ANEXO II
 
@@ -79,12 +104,17 @@ ESTADO DE RORAIMA “Amazónia: Patrimônio dos Brasileiros”
 
 19102 CORPO DE BOMBEIROS MILITAR DO ESTADO DE RORAIMA
 
-CÓDIGO ESPECIFICAÇÃO VALOR (liS 1,00)
+| CÓDIGO | ESPECIFICAÇÃO | VALOR (R$ 1,00) |
+|---|---|---|
+| 1000.00.00 | Receitas Correntes | 1.700.000,00 |
+| 1100.00.00 | Receitas Tributárias | 1.700.000,00 |
+| 1110.00.00 | Impostos | 1.700.000,00 |
+|  | Total | 1.700.000,00 |
 
-1000.00.00 Receitas Correntes 1.700.000,00 1 100.00.00 Receitas Tributárias 1.700.000,00 1110.00.00 Impostos 1.700.000,00 Total 1.700.000,00
+Palácio Senador Hélio Campos
 
-Palácio Senador Héliu Campos Praça do Centro Cívico s/n”- CEI’: 69.301-380 -Boa Visla-RR Brasil E-mail.:gabinctc gahgov.rr.gov.br Fone/Fax: (95)21217930) 21217932
+Praça do Centro Cívico s/n" - CEP: 69.301-380 -Boa Vista-RR - Brasil
 
-[JéjaLeslativo do Estado de Roraima em 21.JIu/4 1 iAs .j3js. \_Injnin
+E-mail.:gabinete @gabgov.rr.gov.br Fone/Fax: (95) 21217930 / 21217932 Assembléia Legislativo do Estado de Roraima Protocolo em: 24/12/ 16
 
-J9 03/D3
+88 03/03

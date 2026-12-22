@@ -13,34 +13,42 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 89, de 29 de setembro de 2005
 
-.D0 isO C /0
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
+
+DO =0 184
+
+29/09/05
 
 GOVERNO DE RORAIMA
 
-11:17 29/@9/20@5 r300979 ASSEMBLEIR LEGISUMUR/RORRIN "AMAZONIA: PATRIMONIO DOS BRASILEIROS"
+"AMAZÔNIA: PATRIMÔNIO DOS BRASILEIROS"
 
 LEI COMPLEMENTAR N° 89 DE 29 DE SETEMBRO DE 2005.
 
-"Regulamenta o artigo 37, inciso XI, da Constituicao Federal, bem como o artigo 61-A, da Lei Complementar Estadual n° 003, de 07 de janeiro de 1994".
+"Regulamenta o artigo 37, inciso XI, da Constituição Federal, bem como o artigo 61-A, da Lei Complementar Estadual n° 003, de 07 de janeiro de 1994".
 
-O GOVERNADOR DO ESTADO DE RORAIMA: Faco saber que a Assembleia Legislativa aprovou e eu sanciono a seguinte Lei Complementar:
+O GOVERNADOR DO ESTADO DE RORAIMA: Faço saber que a Assembléia Legislativa aprovou e eu sanciono a seguinte Lei Complementar:
 
-**Art. 1°** O subsidio mensal dos Procuradores de Justica, a partir de 1° de janeiro de 2005, sera de R$ 19.403,75 (dezenove mil, quatrocentos e tres reais e setenta e cinco centavos), atendido o disposto no § 4° do art. 39 da Constituicao Federal.
+**Art. 1°** O subsídio mensal dos Procuradores de Justiça, a partir de 1° de janeiro de 2005, será de R$ 19.403,75 (dezenove mil, quatrocentos e três reais e setenta e cinco centavos), atendido o disposto no § 4° do art. 39 da Constituição Federal.
 
-Paragrafo Unico. Nao serao computadas, para efeito dos limites remuneratorios fixados, as parcelas de carater indenizatorio, inclusive as referentes aos percentuais estabelecidos em lei para o exercicio temporario de Procuradoria-Geral de Justica, Corregedoria-Geral do Ministerio Publico e Secretaria-Geral, que desempenharao tais atribuicOes sem prejuizo das suas funcOes ministeriais.
+Parágrafo Único. Não serão computadas, para efeito dos limites remuneratórios fixados, as parcelas de caráter indenizatório, inclusive as referentes aos percentuais estabelecidos em lei para o exercício temporário de Procuradoria-Geral de Justiça, Corregedoria-Geral do Ministério Público e Secretaria-Geral, que desempenharão tais atribuições sem prejuízo das suas funções ministeriais.
 
-**Art. 2°** A partir de 1° de janeiro de 2006, o subsidio mensal dos Procuradores de Justica sera de R$ 22.111,25 (vinte e dois mil, cento e onze reais e vinte e cinco centavos).
+**Art. 2°** A partir de 1º de janeiro de 2006, o subsídio mensal dos Procuradores de Justiça será de R$ 22.111,25 (vinte e dois mil, cento e onze reais e vinte e cinco centavos).
 
-**Art. 3°** As despesas decorrentes da aplicacao desta Lei correr'ao a conta das dotacOes orcamentarias consignadas ao Ministerio Publico de Roraima.
+**Art. 3°** As despesas decorrentes da aplicação desta Lei correrão à conta das dotações orçamentárias consignadas ao Ministério Público de Roraima
 
-**Art. 4°** A implementacao do disposto nesta Lei observara o artigo 169 da Constituicao Federal e as normas pertinentes da Lei Complementar 101, de 04 de maio de 2000.
+**Art. 4°** A implementação do disposto nesta Lei observará o artigo 169 da Constituição Federal e as normas pertinentes da Lei Complementar 101, de 04 de maio de
 
-**Art. 5°** Esta Lei entra em vigor na data de sua publicacao.
+**Art. 5°** Esta Lei entra em vigor na data de sua publicação.
 
-**Art. 6°** Revogam-se as disposicOes em contrario.
+**Art. 6°** Revogam-se as disposições em contrário.
 
-Palacio Senador Helio Campos/RR, 29 de Setembro de 2005.
+Palácio Senador Hélio Campos/RR, 29 de Setembro de 2005.
 
-OTTOMAR DE SOUSA NTO Governador do Estado de oraima
+OTTOMAR DE SOUSA PINTO
 
-Palacio Senador Helio Campos Praca do Centro Civico s/n° - CEP: 69.301-380 - Boa Vista-RR — Brasil PABX: 0\*\*(95) 623-1410 • Fax: 0\*\*(95) 623-2344/623-9945 28/9/2005 - 16:05:39
+Governador do Estado de Roraima
+
+Palácio Senador Hélio Campos Praça do Centro Cívico s/n° • CEP: 69.301-380 • Boa Vista-RR - Brasil RORAIMA PABX: 0\*\*(95) 623-1410 • Fax: 0\*\*(95) 623-2344/623-9945
+
+28/9/2005 - 16:05:39 GOVERNO SOLITÁRIO

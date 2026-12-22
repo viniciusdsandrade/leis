@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 587, de 09 de abril de 2007
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 LEIN°587DE09 DE ABRIL DE 2007. S "Dispõe sobre a revisão anual da § remuneração e vencimentos dos §j Presidentes, Diretor-Presidente, Reitor, s Vice-Presidentes, Vice-Reitor e Diretores = das Autarquias, Fundações, Sociedades de g Economia Mista e Institutos do Estado de - Roraima e dá outras providências." f| C5l
 
 0 GOVERNADOR DO ESTADO DE RORAIMA: | Faço saber que a Assembléia Legislativa aprovou e eu sanciono a seguinte Lei: S CSi

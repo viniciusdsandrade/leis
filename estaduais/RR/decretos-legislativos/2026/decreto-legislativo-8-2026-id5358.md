@@ -13,20 +13,26 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 8, de 19 de maio de 2026
 
-;1183$g% ASSEMBLEIA LEGiSLATivA no ESTADO nE RORAiMA
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-DECRETOLEGISLATIVON.008/2026
+ASSEMBLEIA LECISLATIVA DO ESTADO DE RORAIMA I Roraima
+
+DECRETO LEGISLATIVO N. 008/2026
 
 Concede a Comenda Orgulho de Roraima ao senhor Onésimo de Souza Cruz Netto.
 
-A ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA. faz saberqueo Plenário aprovou e eu, presidenteda Assembleia Legislativa, protnulgo o seguinte Decreto Legislativo:
+A ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA faz saber que o Plenário aprovou e eu, presidente da Assembleia Legislativa, promulgo o seguinte Decreto Legislativo:
 
-Art. I' Fica concedida a Comenda Orgulho de Roraima para Onésimo de Souza Cruz Netto.
+**Art. 1°** Fica concedida a Comenda Orgulho de Roraima para Onésimo de Souza Cruz Netto.
 
-Art. 2' A Mesa Diretora adotará as providências necessárias à reagi:cação de Sessão Especial para entrega da comenda constante do presente instrumento nomiativo.
+**Art. 2°** A Mesa Diretora adotará as providências necessárias à realização de Sessão Especial para entrega da comenda constante do presente instrumento normativo.
 
-Art. 3' Este Decreto Legislativo entra em vigor na data de sua publicação.
+**Art. 3°** Este Decreto Legislativo entra em vigor na data de sua publicação.
 
-Palácio Antânio Augusto Martins, 19 dlemaio de 2026
+Palácio Antônio Augusto Martins, 19 de maio de 2026.
 
-Praça do Centro Cívico, 202 Centro CEP69301-380 BoaVista Roraima Brasil. Fone(95) 4009-5500/5501 ALE-RR na internet: httl)s://al.n'.lee.bi'/.
+to Pradual ORCE EVERTON
+
+stadual JORGE EVERTON la Assembleia Legislativa do Estado de Koraıma
+
+Praça do Centro Cívico, 202 - Centro - CEP 69301-380 - Boa Vista - Roraima - Brasil. Fone (95) 4009-5500/5501. ALE-RR na internet: https://al.rr.leg.br/.

@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 764, de 28 de janeiro de 2010
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 LEI N° 764 DE 28 DE JANEIRO DE 2010.
 
 "Altera dispositivos da Lei n° 737, de 18 de agosto de 2009, que dispõe sobre o Plano de Cargos, Carreiras e Remunerações dos Servidores Públicos do Quadro de Pessoal do Instituto de Terras e Colonização de Roraima - ITERAIMA, e dá outras providências." CSJ

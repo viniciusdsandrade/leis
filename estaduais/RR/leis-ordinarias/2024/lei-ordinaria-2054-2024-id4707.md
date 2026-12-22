@@ -13,34 +13,40 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.054, de 16 de setembro de 2024
 
-16/09/2024,20:14 SEI/GRR - 14478612 - Lei Ordinária
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Estado de Roraima 'Anlazõtlia: património dos brasileiros"
+16/09/2024, 20:14 SEI/GRR - 14478612 - Lei Ordinária
 
-LEI N' 2.054, DE 16 DE SETEMBRO DE 2024
+Estado de Roraima
 
-Dispõe sobre a prioridade nas investigações para apuração de crimes de abuso, violência e/ou exploração sexual que tenham como vítimas crianças e/ou adolescentes no âmbito do estado de Roraima.
+"Amazônia: patrimônio dos brasileiros"
 
-O GOVERNADOR DO ESTADO DE ROjtAIMA Faço saber que a Assembleia Legislativa aprovou e eu sanciono a seguinte Lei
+LEI N° 2.054, DE 16 DE SETEMBRO DE 2024.
 
-Art. I' Fica garantida a prioridade nos trâmites de procedimentos investigatórios que visem à apuração.e responsabilizaçãode crimes de abuso,violência e/ou exploraçãosexual, inclusive na modalidade tentada: que tenham como vítimas crianças e/ou adolescentesno âmbito do estado de Roraima. .A.dolesceno'se CAdisposições da Lei n' 8.069, de 13 de julho de 1990 -- Estatuto da Criança' e"do
+Dispõe sobre a prioridade nas investigações para apuração de crimes de abuso, violência e/ou exploração sexual que tenham como vítimas crianças e/ou adolescentes no âmbito do estado de Roraima
 
-$ 1' Os procedimentos investigatórios instaurados devem ser identificados através de etiqueta na capa dos autos que fazem referência aos termos "Prioridade -- Vítima Crianç:aou Adolescente".
+O GOVERNADOR DO ESTADO DE RORAIMA: Faço saber que a Assembleia Legislativa aprovou e eu sanciono a seguinte Lei:
 
-$ 2' As comunicações íntemas e externas referentes aos procedimentos invcstiaâtórios serão tdentlticadas com os tempos "Prioridade -- Vítima Criança ou Adolescente". '' ''''' ''
+**Art. 1º** Fica garantida a prioridade nos trâmites de procedimentos investigatórios que visem à apuração e responsabilização de crimes de abuso, violência e/ou exploração sexual, inclusive na modalidade tentada, que tenham como vítimas crianças e/ou adolescentes no âmbito do estado de Roraima, observando-se as disposições da Lei n° 8.069, de 13 de julho de 1990 - Estatuto da Criança e do Adolescente (ECA).
 
-Art. 2' Esta lei entrará em vigor na data dc sua publicação
+**§ 1º** Os procedimentos investigatórios instaurados devem ser identificados através de etiqueta na capa dos autos que fazem referência aos termos "Prioridade - Vítima Criança ou Adolescente".
 
-Palácio SenadorHélio Campos/RR, 16 de setembro de 2024
+**§ 2°** As comunicações internas e externas referentes aos procedimentos investigatórios serão identificadas com os termos "Prioridade - Vítima Criança ou Adolescente".
 
-(assinatura eles'âltica) ANTONIO DENARIUM Governador do Estado de Roraima
+**Art. 2°** Esta lei entrará em vigor na data de sua publicação.
 
-:o assinadoeletronicamentepor Antonio Denarium, Governador do Estado de em 16/09/2024, às 19:56, confomaeArt. 5', Xlll, "b", do Decreto N' 27.971-
+Palácio Senador Hélio Campos/RR, 16 de setembro de 2024.
 
-A autenticidade do documento pode ser conferida no
+(assinatura eletrônica) ANTONIO DENARIUM
 
-endereço 2E230 gQ)!:bEZal119n!!çaE informando o código veriâcador 14405759 e o código
+Governador do Estado de Roraima
+
+Documento assinado eletronicamente por Antonio Denarium, Governador do Estado de seil &
+
+Roraima, em 16/09/2024, às 19:56, conforme Art. 5°, XIII, "b", do Decreto N° 27.971- assinatura eletrónicz E/2019.
+
+A autenticidade do documento pode ser conferida no ¿ endereço https://sei.rr.gov.br/autenticar informando o código verificador 14405759 e o código CRC 5B52E230.
 
 13101.0002202/2024.21 14478612v2
 
-https://sei. rr.g ov.br/sei/controlador.php?acao=docu mento.i mprimirl..web&acao.origem =a rvo re.visualiza r&id.documentos 15937939&i nfrasístem . 1/1
+https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=15937939&infra\_sistem... 1/1

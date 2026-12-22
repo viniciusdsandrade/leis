@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 746, de 13 de novembro de 2009
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 LEI N° 746 DE 13 DE NOVEMBRO DE 2009.
 
 "Autoriza o Poder Executivo a contratar operação de crédito interna, junto ao Banco do Brasil S/A, no âmbito do Programa Emergencial de Financiamento aos Estados e ao Distrito Federal - PEF/BNDES, e a oferecer garantias".

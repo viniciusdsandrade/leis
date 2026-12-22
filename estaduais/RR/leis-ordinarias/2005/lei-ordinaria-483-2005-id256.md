@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 483, de 28 de março de 2005
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 ASSEMBLÉIA LEGISLATIVA DO ESTADO DE RORAIMA " A m a z ô n i a : Patrimônio dos Brasileiros"
 
 LEI N° 483, DE 28 DE MARÇO DE 2005

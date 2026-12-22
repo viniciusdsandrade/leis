@@ -13,36 +13,58 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 1.858, de 11 de setembro de 2023
 
-@ qIhH ASSEMBI.EH LEGISLATIVA DO ESTADO DE RORAIMA H:II==U;=!=
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI N' 1.858,DE ll DE SETEMBRO DE 2023
+SSEMBLI EGISLATA ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA (1] Roraima
 
-Torna obrigatória a instalação de sistema de monitoramento eletrânico no perímetro externo e interno das instituições de ensino infantil, no âmbito do estado de Roraima e dá outras providências.
+LEI N° 1.858, DE 11 DE SETEMBRO DE 2023
 
-O Presidente da ASSEMBLEIA LEGISLATIVA DO ESTADODE RORAIMA promulga, nos termos do $ 8' do art. 43 da Constituição Estadual a seguinte lei, resultante de prometovetado pelo Governador do Estado de Roraima e rejeitado pelo parlamento estadual: Art. I' As instituições de ensino infantil da rede privada, deverão instalar sistema de monitoramento eletrânico em todas as áreas de circulação das crianças. $l' Serápermitido, por intemlédio de requerimento,o acessodos pais ou responsáveis a visualização das imagens gravadas, para esclarecimentos de situações que possam ter violado a integridade física e psicológica da criança.
+Torna obrigatória a instalação de sistema de monitoramento eletrônico no perímetro externo e interno das instituições de ensino infantil, no âmbito do estado de Roraima e dá outras providências.
 
-$2' O requerimento que trata o $1' deste artigo poderá ser solicitado pelos pais ou responsáveis a qualquer momento, observando, contudo, o prazo de amlazenamento disposto no art. 2', ocasiãoem que a instituiçãode ensinoapresentará, no prazo máximo de 2(dois) dias úteis, as imagens gravadas. $3' O monitoramento eletrõnico será realizado nos espaços comuns de salas de aulas, biblioteca, parques e demais espaços de uso comum. $4' E proibido o monitoramento eletrânico em banheiros de uso individual ou coleti vo
+O Presidente da ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA promulga, nos termos do § 8º do art. 43 da Constituição Estadual a seguinte lei, resultante de projeto vetado pelo Governador do Estado de Roraima e rejeitado pelo parlamento estadual:
 
-$5' As instituições de ensino infantil deverão instalar placas informando a existência de câmaras de monitoramento eletrânico.
+**Art. 1º** As instituições de ensino infantil da rede privada, deverão instalar sistema de monitoramento eletrônico em todas as áreas de circulação das crianças.
 
-Art. 2' As imagens deverão ser arquivadas por um período máximo de 90 dias.
+**§1°** Será permitido, por intermédio de requerimento, o acesso dos pais ou responsáveis a visualização das imagens gravadas, para esclarecimentos de situações que possam ter violado a integridade física e psicológica da criança.
 
-Art. 3' As instituições de ensino privadas compreendem, a educação infantil, de cri onças da faixa etária de 0 (zero) até 05 (cinco) anos de idade, sendo: 1 - creches;
+**§2°** O requerimento que trata o §1° deste artigo poderá ser solicitado pelos pais ou responsáveis a qualquer momento, observando, contudo, o prazo de armazenamento disposto no art. 2° , ocasião em que a instituição de ensino apresentará, no prazo máximo de 2 (dois) dias úteis, as imagens gravadas.
 
-11 - pré-escolas; 111- hotéis infantis;
+**§3°** 0 monitoramento eletrônico será realizado nos espaços comuns de salas de aulas, biblioteca, parques e demais espaços de uso comum.
 
-IV - recriações.
+**§4°** É proibido o monitoramento eletrônico em banheiros de uso individual ou coleti- Vo.
 
-**Art. 4o** Os monitores e professores das instituições de ensino, prevista no art. 2', deverão possuir aptidão psicotécnica atestadapor profissional habilitado e estar devidamente capacitado para a função. $l' O Exame psicológico de que trata o capta/do art. 4', deveráser realizadono ato da admissão do funcionário, devendo ser repetido anualmente, contados da sua admissão.
+**§5°** As instituições de ensino infantil deverão instalar placas informando a existência de câmeras de monitoramento eletrônico.
 
-Palácio Antõnio Marfins Praça do Centro Cívico, 202 - CEP: 69.301-380 - Boa Vista - Roraima - Brasil Site: https://al.rr.leg.br
+**Art. 2º** As imagens deverão ser arquivadas por um período máximo de 90 dias.
 
-@y ASSEMBLEIA LEGisLATIvA no ESTADO DE RORAiMA IÍllllil e!!pIlHa $2' A bicha dos monitores e/ou professores, e demais profissionais que tenham contato direto com os alunos deveráconter o laudo do examepsicológico e poderá ser consultada por pais e responsáveispelos alunos sempre que solicitado a direção da instituição de ensino
+**Art. 3º** As instituições de ensino privadas compreendem, a educação infantil, de crianças da faixa etária de 0 (zero) até 05 (cinco) anos de idade, sendo:
 
-**Art. 5o** As instituições de ensino infantil prevista no art. 3', 1 e ll desta lei, deverão disponibilizar agente de portaria, devidamente capacitado por cursos proüissionalizantes, sendo obrigatório a comprovação da formação para exercer a função.
+I - creches;
 
-Art. 6' Esta lei entra em vigor na data de sua publicação.
+Il - pré-escolas;
 
-Palácio Antânio Marfins, 11 de setembro de 2023
+III - hotéis infantis;
 
-Palácio Antõnio Martins - Praça do Centro Cívico, 202 - CEP: 69.301-380 - Boa Vista - Roraima - Brasil Site: https://al.rr.leg.br
+IV - recreações.
+
+**Art. 4º** Os monitores e professores das instituições de ensino, prevista no art. 2°, deverão possuir aptidão psicotécnica atestada por profissional habilitado e estar devidamente capacitado para a função.
+
+**§1°** O Exame psicológico de que trata o caput do art. 4°, deverá ser realizado no ato da admissão do funcionário, devendo ser repetido anualmente, contados da sua admissão.
+
+Palácio Antônio Martins - Praça do Centro Cívico, 202 - CEP: 69.301-380 - Boa Vista - Roraima - Brasil-Site: https://al.rr.leg.br
+
+EGISLATIV ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA ASSEMBLRIA LEGISLATIVA DO (1-1l ESTADO DE Roraima Roraima Assemblela Legislativ - o matas do too
+
+**§2°** A ficha dos monitores e/ou professores, e demais profissionais que tenham contato direto com os alunos deverá conter o laudo do exame psicológico e poderá ser consultada por pais e responsáveis pelos alunos sempre que solicitado a direção da instituição de ensino.
+
+**Art. 5º** As instituições de ensino infantil prevista no art. 3°, I e II desta lei, deverão disponibilizar agente de portaria, devidamente capacitado por cursos profissionalizantes, sendo obrigatório a comprovação da formação para exercer a função.
+
+**Art. 6º** Esta lei entra em vigor na data de sua publicação.
+
+Palácio Antônio Martins, 11 de setembro de 2023.
+
+Deputado Estadual SOLDADO SAMPAIO
+
+Presidente da Assembleia L dislativa do Estado de Roraima
+
+Palácio Antônio Martins - Praça do Centro Cívico, 202 - CEP: 69.301-380 - Boa Vista - Roraima - Brasil - Site: https://al.rr.leg.br

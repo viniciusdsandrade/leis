@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 102, de 08 de novembro de 1995
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 ' •• II i'v »uiu« • x l\*vl ..< l.-.i 'j<.«" Li I K.^f«|M /.rP-OM : Panífonic Ffír: SVSTEH PHOUE NO. : ! j M»«. \*4 |lta\*if\*irft? GOVERNO DO ESTADO DE RORAIMA /; LEI N° 102 ,DE 08 DE novembro DE 1995.
 
 "Dispõe sobre normas de e^mu^lpeçOo Metal • tjkjt oiKrw providência»". | . ^

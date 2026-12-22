@@ -13,30 +13,38 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 20, de 06 de maio de 2025
 
-@ gK ASSEMBLEIA i.EGiSI.ATAVA DO ESTADO DE RORAiMA lillii e==:lma
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-DECRETOLEGISLATIVON.020/2025
+ASSUMILLA LEGISLATIVA DO ESTADO DE RORAIMA MA Roraima
 
-Concede a comenda Orgulho de Roraima ao sargento Cleilson Medeiros de Sampaio, soldado Wagnei Pantoja Pereira, soldado rigor Henrique de Sousâu Bento e soldado John Kleython de Oliveira Fato.
+DECRETO LEGISLATIVO N. 020/2025
 
-A ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIB/IA faz saberqueo Plenário aprovou e eu, presidenteda Assembleia Legislativa, promulgo o seguinte decreto legislativo: Art. I' Fica concedida a comenda Orgulho de Roraima, criada pel;i Resolução n. lO, de 08 de abril de 2009, aos Policiais Militares do estado de Roraima:
+Concede a comenda Orgulho de Roraima ao sargento Cleilson Medeiros de Sampaio, soldado Wagnei Pantoja Pereira, soldado Higor Henrique de Sousa Bento e soldado John Kleython de Oliveira Fati.
 
-1 - Sargento Cleilson Madeiros de Sampaio;
+A ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA faz saber que o Plenário aprovou e eu, presidente da Assembleia Legislativa, promulgo o seguinte decreto legislativo:
 
-11- Soldado Wagnei Pantoja Peneira;
+**Art. 1°** Fica concedida a comenda Orgulho de Roraima, criada pela Resolução n. 10, de 08 de abril de 2009, aos Policiais Militares do estado de Roraima:
 
-111- Soldado Higor Henrique de SousaBento;
+1 - Sargento Cleilson Medeiros de Sampaio;
 
-IV - Soldado John Kleython de Oliveira Fato.
+II - Soldado Wagnei Pantoja Pereira;
 
-Art. 2' A Mesa Diretora adotará as providências necessáriasà realização de Sessão Especial para entrega da comenda constante do presente instrumento normativo.
+III - Soldado Higor Henrique de Sousa Bento;
 
-Art. 3' Este decreto legislativo entra em vigor na data de sua publicação.
+IV - Soldado John Kleython de Oliveira Fati.
 
-Palácio Antânio Augusto Martins, 06 de maio de 2025 FRANCISCO DOS' : "MISIEã! :XEw""""'"ss""": SANTOS ;>; 11il$ãXl! :::\::a : :% ; SAMPA10:68371 76420;:;sH=u::f.==i::u,"""""':" 0 Varsl
+**Art. 2°** A Mesa Diretora adotará as providências necessárias à realização de Sessão Especial para entrega da comenda constante do presente instrumento normativo.
 
-DeputadoEstadualSOLDADO SAMPAIO Presidente da Assembleia Legislativa do Estado de Roraima
+**Art. 3°** Este decreto legislativo entra em vigor na data de sua publicação.
 
-Praça do Centro Cívico, 202 Centro- CEP 69301-380-- BoaVista -- Roraima-- Brasil. Fome(1)5)4009-5500/550
+Palácio Antônio Augusto Martins, 06 de maio de 2025.
 
-ALE-RR na internet: bBpsi//al: !E:lça:bEr.
+FRANCISCO DOS SAMPAIO A 784200 FRANGISCO DOS SANTOS SANTOS
+
+SAMPA 837176420 DE
+
+Deputado Estadual SOLDADO SAMPAIO
+
+Presidente da Assembleia Legislativa do Estado de Roraima
+
+Praça do Centro Cívico, 202 - Centro - CEP 69301-380 - Boa Vista - Roraima - Brasil. Fone (95) 4009-5500/5501. ALE-RR na internet: https://al.rr.leg.br/

@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 15-A, de 24 de agosto de 1992
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 Á
 
 «•'ESTADO DE RORAIMA n mtmm .U-LU. Assembléia Legislativa • «(Mtuji.wM aOm
@@ -25,9 +27,9 @@ art. 43 da Constituição do Estado, c/c o § 82 do art. 254 do Regimento Intern
 
 "Dispõe Sobre a Composição, Organização do Conselho Estadual de Saúde -CES/RR e dá outras providências".
 
-Art. 1Q - Fica criado, no âmbito do Sistema único de Saúde do Estado de Roraima, o Conselho Estadual de Saúde - CES-RR, previsto no artigo 15 § 29 da Lei N9 8.142, de 28 de dezembro de 1990.
+Art. 1º - Fica criado, no âmbito do Sistema único de Saúde do Estado de Roraima, o Conselho Estadual de Saúde - CES-RR, previsto no artigo 15 § 29 da Lei N9 8.142, de 28 de dezembro de 1990.
 
-**Art. 29** - Ao Conselho Estadual de Saúde - CES-RR, integrante da estrutura básica da secretaria de Saúde, compete: j
+**Art. 2º** - Ao Conselho Estadual de Saúde - CES-RR, integrante da estrutura básica da secretaria de Saúde, compete: j
 
 I - estabelecer estratégias e mecanismos de coordenação e gestão do Sistema único de Saúde -SUS-RR, articulando-se cbm os demais órgãos colegiados em nível Nacional, Estadual e Municipal;
 

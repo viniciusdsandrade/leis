@@ -13,246 +13,385 @@ baixado_em: 2026-10-15
 ---
 # Resolução Legislativa nº 2, de 08 de abril de 2025
 
-@ '1 ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA Roraima Assembleia Legislativa
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-RESOLUÇÃO LEGISLATIVA N. 002/2025
+ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA Mail Roraima o poder de.
 
-Altera a Resolução n. 015/2024, que dispõe sobre ai estrutura administrativa da Assembleia Legislativa do Elstado de Roraima e dáu outras providências.
+RESOLUÇÃO LEGISLATIVA N. 002/2025.
 
-A ASSEMBLEIA LEGISLATIVA DE ROjiAIMA faz saber que o Plenário aprovou e eu, presidenteda Assembleia Legislativa, promulgo a seguinte Resolução Legislativa: Art. I' A Resolução Legislativa n. 15, de 18 de dezembro de 2024, pa:;saa vigorar acrescida da seguinte redação: "Seção Xll Do Centro de Apoio à Agricultura Familiar de Roraima CAAF-jiR
+Altera a Resolução n. 015/2024, que dispõe sobre a estrutura administrativa da Assembleia Legislativa do Roraima e d2 outras providências.
 
-**Art. 246-B.** Cria, no âmbito da Assembleia Le:gislativa do Estado de Roraima, o Centro de Apoio à Agricultura Familiar de Roraima -- CAAF-RR, voltado especialme:ntepara o fomento de políticas públicas, com os seguintes obletivos: 1 - implementar ações relativas às atividades ou serviços de interesse coletivo no âmbito da agricultura familiair, facilitando a assistência técnica com vistas à produção a.gropecuária, levando em consideração a preservação e conserva.çãodo meio ambiente;
+A ASSEMBLEIA LEGISLATIVA DE RORAIMA faz saber que o Plenário aprovou e eu, presidente da Assembleia Legislativa, promulgo a seguinte Resolução Legislativa:
 
-11 - intermediar programas de pesquisa a.gropecuária, compreendendo a disponibilização de tecnologias relacionadas aos diferentes sistemas de produção agropecuária; 111- promover o uso de tecnologias;
+**Art. 1°** A Resolução Legislativa n. 15, de 18 de dezembro de 2024, passa a vigorar acrescida da seguinte redação:
+
+"Seção XII
+
+Do Centro de Apoio à Agricultura Familiar de Roraima - CAAF-RR
+
+**Art. 246-B.** Cria, no âmbito da Assembleia Legislativa do Estado de Roraima, o Centro de Apoio à Agricultura Familiar de Roraima - CAAF-RR, voltado especialmente para o fomento de políticas públicas, com os seguintes objetivos:
+
+I - implementar ações relativas às atividades ou serviços de interesse coletivo no âmbito da agricultura familiar, facilitando a assistência técnica com vistas à produção agropecuária, levando em consideração a preservação e conservação de meio
+
+II - intermediar programas de pesquisa agropecuária, compreendendo a disponibilização de tecnologias relacionadas aos diferentes sistemas de produção agropecuária;
+
+III - promover o uso de tecnologias;
 
 IV - estimular o processo educativo, com ensinamentos em tecnologias de produção agropecuária, do uso do crédito rural, armazenamento, comercialização e atividades relacionadas com a organização de pequenos produtores e melhoria de qualidade de vida da população rural;
 
-V - fomentar programas de comercialização, mando florestal, motomecanização, agroindustrialização, sementes e mudas, visando o desenvolvimento da produção agropecuária; VI impulsionar práticas agrícolas sustentáveis,combate ao desmatamento ilegal e recuperação de áreas degradadas, com apoio técnico e orientações sobre legislação ambiental;
+V - fomentar programas de comercialização, manejo florestal, motomecanização, agroindustrialização, sementes e mudas, visando o desenvolvimento da produção agropecuária;
 
-Vll - fornecer suporte técnico para auxiliar os agricultores na regularização de suas terras e na obtenção de licenças ambientais;
+VI - impulsionar práticas agrícolas sustentáveis, combate ao desmatamento ilegal e recuperação de áreas degradadas, com apoio técnico e orientações sobre legislação ambiental;
 
-Praça do Centro Cívico N9 202 - Bairro - Centro - Pane(951 3623 -- 1395 -Telefax:(95) 3623-3623 CEP:69.300-000 -- BoaVista - Roraima-- Brasil-- ALE-RRna internet: www:aLrrilav:bE
+VII - fornecer suporte técnico para auxiliar os agricultores na regularização de suas terras e na obtenção de licenças ambientais;
 
-@ ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA Roraima Assemb:eiaLegislativa
+Praça do Centro Cívico N° 202 - Bairro - Centro - Fone (95) 3623 - 1395 - Telefax: (95) 3623-3623
 
-Vlll - apoiar a criação e o fortalecimento de a:;sociaçõese cooperativas de agricultores familiares;
+CEP: 69.300-000 - Boa Vista - Roraima - Brasil-ALE-RR na internet: www.al.rr.gov.br ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA Mail Roraima Assembleia Legislativa
 
-IX - realizar estudos, levantamentose diagnósticos sobre a situação da agricultura familiar no estado,subsidiando políticas públicas mais e6lcazes;
+VIII - apoiar a criação e o fortalecimento de associações e cooperativas de agricultores familiares;
 
-$l' O Centro poderá fimtar parcerias, conveniar ou firmar Termo de Cooperação Técnica com órgãos públicos, instituições privadas e organizações da sociedade civil para atender às necessidades.
+IX - realizar estudos, levantamentos e diagnósticos sobre a situação da agricultura familiar no estado, subsidiando políticas públicas mais eficazes;
 
-$2' O Centro poderá contar com apoio técnico de universidades, cooperativas de crédito, associações empresariais e demais entidades especializadas no setor, para orientação sobre a elaboração de projetos de Hlnanciamentoe a documentação necessária. $3' O Centro funcionará tanto na capital como no interior, em espaço físico destinado pela Assembleia Legislativa do Estado de Roraima.
+**§1°** O Centro poderá firmar parcerias, conveniar ou firmar Termo de Cooperação Técnica com órgãos públicos, instituições privadas e organizações da sociedade civil para atender às necessidades.
 
-$4' O Centro de Apoio à Agricultura Familiar de Roraima-- CAAF-RR, ficará subordinado à Comissão de Agricultura, Pecuária, Pesca, Aquicultura e Política Rural. $5' A estrutura administrativa deste Centro será re.gulamentada por meio de ato da Mesa Diretora.
+**§2°** O Centro poderá contar com apoio técnico de universidades, cooperativas de crédito, associações empresariais e demais entidades especializadas no setor, para orientação sobre a elaboração de projetos de financiamento e a documentação necessária.
 
-**Art. 246-C.** O CAAF-jiR poderá desenvolver suas atividades por meio dos seguintesrecursos: 1 - cursos e oficinas sobre técnicas de cultivo, manejo de animais, agroecologia, produção orgânica, beneHlciamentode produtos e gestão de negócios rurais; 11 - palestras e seminários sobre temas relevantes como legislação ambiental, acessoa crédito, comercialização e novas tecnologias para o campo; 111 - visitas técnicas às propriedades para auxiliar agricultores no planejamento e execuçãode suasatividades;
+**§3°** O Centro funcionará tanto na capital como no interior, em espaço físico destinado pela Assembleia Legislativa do Estado de Roraima.
 
-IV - orientação sobre o uso de tecnologias adequadas,mando de pragas e doenças, e conservação do solo e da água;
+**§4°** O Centro de Apoio à Agricultura Familiar de Roraima - CAAF-RR, ficará subordinado à Comissão de Agricultura, Pecuária, Pesca, Aquicultura e Política Rural.
 
-V - criação de feiras e mercados para a vend;a direta dos produtos da agricultura familiar;
+**§5°** A estrutura administrativa deste Centro será regulamentada por meio de ato da Mesa Diretora.
 
-VI - orientações sobre legislação ambiental e p:rogramasde conservação;
+**Art. 246-C.** O CAAF-RR poderá desenvolver suas atividades por meio dos seguintes recursos:
 
-Vll - apoio à pesquisa e desenvolvimento de nov:astécnicas e produtos para a agricultura familiar; Vlll - criação de um portal on-linfa e de outros canais de comunicação para divulgar informações sobre programas, proJetos e eventos de interesse dos agricultores;
+1 - cursos e oficinas sobre técnicas de cultivo, manejo de animais, agroecologia, produção orgânica, beneficiamento de produtos e gestão de negócios rurais;
 
-Praça do Centro Cívico NP 202 - Bairro - Centro - Fone(95) 3623 - 1395 -Telefax:(95) 3623-3623 CEP: 69.300-000 - Boa Vista - Roralma - Brasil - ALE-RR na internet: www:a!:rl:ílev:b!
+II - palestras e seminários sobre temas relevantes como legislação ambiental, acesso a crédito, comercialização e novas tecnologias para o campo;
 
-ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA Roraima '1 Assembleia Legislativa
+III - visitas técnicas às propriedades para auxiliar os agricultores no planejamento e execução de suas atividades;
 
-IX - produção de materiais informativos, comc, cartilhas e vídeos, sobre temas relevantes para a agricultuJ:afamiliar." (NR)
+IV - orientação sobre o uso de tecnologias adequadas, manejo de pragas e doenças, e conservação do solo e da água;
 
-Art. 2' O Anexo IV da ResoluçãoLegislativan. 15, de 2024, pas:;aa vigorar acrescido do Anexo Unico desta resolução.
+V - criação de feiras e mercados para a venda direta dos produtos da agricultura familiar;
 
-Art. 3' Esta resolução legislativa entra em vigor na data de sua publicaçã.o.
+VI - orientações sobre legislação ambiental e programas de conservação;
 
-Palácio Antânio Martins. 08 de abril de 2025 FRANCISCO ÊI?IgHlgU;Hgã.. OOS SANTOSlg:i IFil$ZIEg SAmPAi0:683Ejã:EJTj$$jgEH' 71764200iq:1=1% #i,..":""'-«' Deputado SOLDADO SAMPAIO Presidente da Assembleia Legislativa do Estado de Roraima.
+VII - apoio à pesquisa e desenvolvimento de novas técnicas e produtos para a agricultura familiar;
 
-Praça do Centro Cívico N9 202 Bairro-Centro-Fone(95) 3623 1395 -Telefax:(95)3623-3623
+VIII - criação de um portal on-line e de outros canais de comunicação para divulgar informações sobre programas, projetos e eventos de interesse dos agricultores;
 
-@ ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA Roraima Assembleia Legislativa
+Praça do Centro Cívico Nº 202 - Bairro - Centro - Fone (95) 3623 - 1395 - Telefax: (95) 3623-3623
 
-ANEXOÜNICO
+ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA Mall Roraima
 
-Vencimento Quantidade de Código Cargo R$ vagas CAAF Presidente
+IX - produção de materiais informativos, como cartilhas r vídeos, sobre temas relevantes para a agricultura familiar.' (NR)
 
-CAAF-] Diretor Executivo lO.ooo.oo
+**Art. 2°** O Anexo IV da Resolução Legislativa n. 15, de 2024, passa a vigorar acrescido do Anexo Único desta resolução.
 
-CAAF-ll Coordenador Geral 8.000.00
+**Art. 3°** Esta resolução legislativa entra em vigor na data de sua publicação.
 
-CAAF-lll Assessor Especializado 8.000.00 25
+Palacio Antônio Martins, 08 de abril de 2025.
 
-CAAF-lV Diretor Administrativo 7.000.00
+OU=11825802000157, CN=FRANCISCO
 
-CAAF-V AssessorTécnico Especial 6.000.00
+SAMPAIO:683 DOS SANTOS SAMPA 0.68371764200 71764200 RoliFF Race Vendo: 2020Ao Deputado SOLDADO SAMPAIO Presidente da Assembleia Legislativa do Estado de Roraima.
 
-CAAF-VI Assessorde Diretoria 5.000.00 10
+Praça do Centro Cívico N° 202 - Bairro - Centro - Fone (95) 3623 - 1395 - Telefax: (95) 3623-3623
 
-CAAF-Vll AssessorTécnico 4.500.00 20
+ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA (l Roraima Assembleia Legislativa
 
-CAAF-Vlll AssessorAdministrativo l 4.000.00 10
+ANEXO ÚNICO
 
-CAAF-lX Assessor Administrativo ll 3.000.00 10
+TABELA DE VENCIMENTOS -
 
-CAAF-X Assistente Operacional 2.300.00 10
+CENTRO DE APOIO A AGRICULTURA FAMILIAR DE RORAIMA - CAAF-RR
 
-CAAF-X] Assistente Técnico 1.800.00 10
+| Código | Cargo | Vencimento Quantidade de |  |
+|---|---|---|---|
+|  |  | R$ | vagas |
+| CAAF | Presidente | - |  |
+| CAAF-I | Diretor Executivo | 10.000,00 | 1 |
+| CAAF-II | Coordenador Geral | 8.000,00 | 1 |
+| CAAF-III | Assessor Especializado | 8.000,00 | 25 |
+| CAAF-IV | Diretor Administrativo | 7.000,00 | 1 |
+| CAAF-V | Assessor Técnico Especial | 6.000,00 | 5 |
+| CAAF-VI | Assessor de Diretoria | 5.000,00 | 10 |
+| CAAF-VII | Assessor Técnico | 4.500,00 | 20 |
+| CAAF-VIII | Assessor Administrativo I | 4.000,00 | 10 |
+| CAAF-IX | Assessor Administrativo II | 3.000,00 | 10 |
+| CAAF-X | Assistente Operacional | 2.300,00 | 10 |
+| CAAF-XI | Assistente Técnico | 1.800,00 | 10 |
+| CAAF-XII | Assistente Administrativo | 1.550,00 | 15 |
+|  | TOTAL DE VAGAS |  | 118 |
 
-CAAF-X]] Assistente Administrativo 1.550.00 15
+Praça do Centro Cívico Nº 202 - Bairro - Centro - Fone (95) 3623 - 1395 - Telefax: (95) 3623-3623
 
-Praça do Centro Cívico NQ202 - Bairro - Centro - Fone(95) 3623 --].395 -Telefax:(95) 3623-3623 CEP:69.300-000 -- BoaVista -- Roraima-- Brasil-- ALE-RRna internet: www:a!:rl:i:ev:bE
+|  |  | ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA | F Roraima |
+|---|---|---|---|
+|  |  |  | Assembleia Legislativa |
+|  |  |  | - D Poderda |
+|  | TABELA DE VENCIMENTOS - |  |  |
+|  |  | PROGRAMA DO BEM-ESTAR ANIMAL |  |
+| Código | Cargo | Vencimento | Quantidade de |
+|  |  | R$ | vagas |
+| PBEA Presidente |  | - | - |
+| PBEA-I | Diretor Executivo | 10.000,00 |  |
+| PBEA-II | Coordenador Geral | 8.000,00 | 1 |
+| PBEA-III | Assessor Especializado | 8.000,00 | 25 |
+| PBEA-IV | Diretor Administrativo | 7.000,00 | 1 |
+| PBEA-V | Assessor Técnico Especial | 6.000,00 | 5 |
+| PBEA-VI | Assessor de Diretoria | 5.000,00 | 10 |
+| PBEA-VII | Assessor Técnico | 4.500,00 | 20 |
+| PBEA-VIII | Assessor Administrativo I | 4.000,00 | 10 |
+| PBEA-IX | Assessor Administrativo II | 3.000,00 | 10 |
+| PBEA-X | Assistente Operacional | 2.300,00 | 10 |
+| PBEA-XI | Assistente Técnico | 1.800,00 | 10 |
+| PBEA-XII | Assistente Administrativo | 1.550,00 | 15 |
+|  | TOTAL DE VAGAS |  | 118 |
 
-ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA R
+Praça do Centro Cívico N° 202 - Bairro - Centro - Fone (95) 3623 - 1395 - Telefax: (95) 3623-3623
 
-Vencimento Quantidade de Código cargo R$ vagas PBEA Presidente
+ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA Mail Roraima
 
-PBEA-] Diretor Executivo lO.ooo,oo
+DAS DESCRIÇÕES DOS CARGOS
 
-PBEA-ll Coordenador Geral 8.000,00
+CENTRO DE APOIO À AGRICULTURA FAMILIAR DE RORAIMA - CAAF-RR
 
-PBEA-lll Assessor Especializado 8.000,00 25
+PRESIDENTE DO CENTRO DE APOIO À AGRICULTURA FAMILIAR DE RORAIMA CÓDIGO: CAAF ATRIBUIÇÕES:
 
-PBEA-lV Diretor Administrativo 7.000,00
+I - Representar o Centro de Apoio á Agricultura Familiar de Roraima junto à Mesa Diretora e entidades externas;
 
-PBEA-V Assessor Técnico Especial 6.000,00 5
+Il - Cumprir e fazer cumprir as determinações estabelecidas na legislação em vigor;
 
-PBEA-VI Assessor de Diretoria 5.000,00 10
+III - Exercer cargo de natureza não remunerada, ocupado por um deputado estadual.
 
-PBEA-Vll Assessor Técnico 4.500,00 20
+DIRETOR EXECUTIVO CÓDIGO: CAAF-I ATRIBUIÇÕES:
 
-PBEA-Vlll Assessor Administrativo l 4.000,00 10
+1 - Auxiliar o presidente do Centro de Apoio á Agricultura Familiar de Roraima junto à Mesa Diretora e entidades externas;
 
-PBEA-lX Assessor Administrativo ll 3.000,00 10
+II - Definir e acompanhar metas para o Centro de Apoio á Agricultura Familiar de Roraima em assuntos relacionados à agricultura familiar local, à educação e à capacitação da população e analisar os resultados das metas estabelecidas;
 
-PBEA-X Assistente Operacional 2.300,00 10
-
-PBEA-XI Assistente Técnico 1.800,00 10
-
-PBEA-Xli Assistente Administrativo 1.550,00 15
-
-Praça do Centro Cívico Ng 202 - Bairro - Centro - Fone(951 3623 -- 1395 -Telefax:(95) 3623-3623 CEP: 69.300-000 - Boa Vista - Roraima -- Brasil - ALE-RR na internet: ]8í]8(]&:ê!:rr:Êiov.br
-
-@ ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA n DASDESCRIÇÕESDOSCARGOS
-
-CENTRO DE APOIO À AG]UCULTURA FAMILIAR DE RORA]MA CAAF-RR
-
-PRESIDENTE DO CENTRO DE APOIO À AGRICULTUjiA FAMILIAl{ DE RORAIMA CODIGO:CAAF A TnTRTTTrí)F q.
-
-1 - Representaro Centro de Apoio á Agricultura Familiar de Roraima .junto à Mesa Diretora e entidades externas; 11- Cumprir e fazer cumprir as determinações estabelecidas na legislação em vigor; 111- Exercer cargo de natureza não remunerada, ocupado por um deputadlo estadual.
-
-DIRETOREXECUTIVO CODIGO:CAAF-l ATRIBUIÇOES: 1- Auxiliar o presidente do Centro de Apoio á Agricultura Familiar de Roraima junto à Mesa Diretora e entidades externas: 11- Definir e acompanhar metas para o Centro de Apoio á Agricultura Familiar de Roraima em assuntos relacionados à agricultura familiar local, à educação e :} capacitação da população e analisar os resultados das metas estabelecidas; 111- Substituir a chefia nas suas ausências e impedimentos;
+III - Substituir a chefia nas suas ausências e impedimentos;
 
 IV - Executar outras atividades compatíveis com o desempenho do cargo.
 
-COORDENADORGEjiAL CODIGO:CAAF-ll ATRIBUIÇOES: 1 - Dar apoio administrativo e coordenaro relacionamentosocial e administrativo do Centro de Apoio á Agricultura Familiar de Roraima;
+COORDENADOR GERAL CÓDIGO: CAAF-II ATRIBUIÇÕES:
 
-ll - Oferecer assistência direta e imediata ao presidente do Centro na execução de suas atribuições e compromissos oficiais; ITI - Organizar as visitas oficiais do presidente em suas reuniões e entre-/estascom os órgãos de divulgação;
+1 - Dar apoio administrativo e coordenar o relacionamento social e administrativo do Centro de Apoio á Agricultura Familiar de Roraima;
 
-IV - Solicitar e acompanhar a divulgação de atos e fatos administrativos clo Centro;
+II - Oferecer assistência direta e imediata ao presidente do Centro na execução de suas atribuições e compromissos oficiais;
+
+Ill - Organizar as visitas oficiais do presidente em suas reuniões e entrevistas com os órgãos de divulgação;
+
+IV - Solicitar e acompanhar a divulgação de atos e fatos administrativos do Centro;
 
 V - Atualizar e arquivar os documentos de interesse do Centro.
 
-ASSESSORTECNICOESPECI.ALIZADO CODIGO:CAAF-lll A Tn TRTTTrf)F q.
+ASSESSOR TÉCNICO ESPECIALIZADO CÓDIGO: CAAF-III ATRIBUIÇÕES:
 
-1 - Auxiliar o Diretor Executivo ; 11- Elaborar, planejar e acompanhar atividades relativas à sua área de competência; 111- Exercer outras atividades compatíveis com sua posição e as determinampelo parlamentar presidente do centro.
+1 - Auxiliar o Diretor Executivo ;
 
-DljiETOR ADMINISTRATIVO CODIGO:CAAF-lV A TnTRTTTrf)F q.
+II - Elaborar, planejar e acompanhar atividades relativas à sua área de competência;
 
-Auxiliar o diretor executivo na execuçãodas atividades do Centro;
+III - Exercer outras atividades compatíveis com sua posição e as determinas pelo parlamentar presidente do centro.
 
-Praça do Centro Cívico N9 202 Bairro - Centro - Fone(951 3623 - 1395 -Telefax:(95) 3623-3623 CEP: 69.300-000 -- Boa Vista - Roraima -- Brasil - ALE-RR na internet: www:aLrri:ev:br
+DIRETOR ADMINISTRATIVO CÓDIGO: CAAF-IV ATRIBUIÇÕES:
 
-@ ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA Roraima Assembleia Legislativa
+1 - Auxiliar o diretor executivo na execução das atividades do Centro;
 
-11- Planear a implementação de recursos institucionais e comunitários (]ue permitam a execução dos programas presentes na estrutura do Centro de Apoio á Agricu.atura Familiar de Roraima; 111- Substituir a chefia imediata, quando necessário;
+Praça do Centro Cívico Nº 202 - Bairro - Centro - Fone (95) 3623 - 1395 - Telefax: (95) 3623-3623
+
+ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA Assembleia Legislativa
+
+Il - Planejar a implementação de recursos institucionais e comunitários que permitam a execução dos programas presentes na estrutura do Centro de Apoio á Agricultura Familiar de Roraima;
+
+III - Substituir a chefia imediata, quando necessário;
 
 VI - Executar outras atividades compatíveis com o desempenho do cargo.
 
-ASSESSORTECNICOESPECIAL CODIGO:CAAF-V ATRIBUIÇÕES: 1 - Exercer função consultiva, auxiliando no planejamentode projetos;e atividades que serão executados,desenvolvidos; 11- Assistir diretamente o chefe imediato, no desempenhode suas atribuições e, especialmente, realizar estudos e contatos que por eles soam determinados em assuntos orientados às suas competências.
+ASSESSOR TÉCNICO ESPECIAL CÓDIGO: CAAF- V ATRIBUIÇÕES:
 
-ASSESSORDEDljiETORIA CODIGO:CAAF-VI A TnTRTTTfí)F q.
+1 - Exercer função consultiva, auxiliando no planejamento de projetos e atividades que serão executados, desenvolvidos;
 
-1 - Assessorar o diretor do respectivo setor nos temas relacionados ;à atuação da diretoria; 11 - Exercer outras atividades correlatas
+Il - Assistir diretamente o chefe imediato, no desempenho de suas atribuições e, especialmente, realizar estudos e contatos que por eles sejam determinados em assuntos orientados às suas competências.
 
-ASSISTENTETECNICO CODIGO:CAAF-Vll ATRIBUIÇOES: l Auxiliar na execução das atividades desenvolvidas no âmbito do Cen.trodo Apoio á Agricultura Familiar de Roraima 11-- Executar todas as atividades que Ihe vierem a ser atribuídas.
+ASSESSOR DE DIRETORIA CÓDIGO: CAAF-VI ATRIBUIÇÕES:
 
-ASSESSORADMINISTRATIVO l CODIGO:CA.AF-Vlll A TnTRTTTrí)F q.
+1 - Assessorar o diretor do respectivo setor nos temas relacionados à atuação da diretoria;
 
-l - Organização, coordenação das atividades, recursos e materiais do Centro de Apoio à Agricultura Familiar de Roraima; 11- Controle, monitoramento e avaliação das atividades dos colaboradorels, bem como realização de relatórios para executar as estratégias necessáriasao bom funcionamento do setor detrabalho. 111- Auxiliar nas atividades operacionais e ações do Centro.
+Il - Exercer outras atividades correlatas.
 
-ASSESSORADMINISTjiATIVO ll CODIGO:CAAF-lX A TnTRTTTrílF q.
+ASSISTENTE TÉCNICO CÓDIGO: CAAF-VII ATRIBUIÇÕES:
 
-1- Assessorar na análise da regularidade das atividades desenvolvidas pí:lo Centro de Apoio à Agricultura Familiar de Roraima;
+1 - Auxiliar na execução das atividades desenvolvidas no âmbito do Centro do Apoio á Agricultura Familiar de Roraima
 
-ll - Incentivar o uso e a criação de novas tecnologias, bem com estimular a busca por soluções inovadoraspara os desafios económicose fortalecimento da agricultura familiar local 111- Executar outras atividades compatíveis com o desempenho do cargo.
+II - Executar todas as atividades que lhe vierem a ser atribuídas.
 
-ASSISTENTEOPEliACIONAL CODIGO:CAAF-X Praça do Centro Cívico Ng 202 - Bairro - Centro - Fine(951 3623 -- 1395 -Telefax:(951 3623-3623 CEP:69.300-000 - BoaVista - Roraima- Brasil- ALE-RRna internet: www:a!:rr:llav:br
+ASSESSOR ADMINISTRATIVO I CODIGO: CAAF-VIII ATRIBUIÇÕES:
 
-ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA n ATRIBlllrnb'.q. 1 - Auxiliar na elaboração de relatórios e outros documentos; 1] - Prestar suporte às demandas do setor; 111- Auxiliar nas atividades operacionais e ações do Centro.
+1 - Organização, coordenação das atividades, recursos e materiais do Centro de Apoio à Agricultura Familiar de Roraima;
 
-ASSISTENTETÉCNICO CODIGO:CAAF-XI ATRIBUIÇÕES: 1 - Prestar apoio de médio grau de complexidade à execução dos Projetcs executados pelo Centro, conforme necessidade; 11- Atuar em auxílio a outros profissionais, oferecendo maior segurança e experiência nas atividades a serem executadas; 111- Elaborar relatórios internos acerca dos Projetos executados de acordo com as necessidades.
+II - Controle, monitoramento e avaliação das atividades dos colaboradores, bem como realização de relatórios para executar as estratégias necessárias ao bom funcionamento do setor de trabalho.
 
-ASSISTENTEADMINISTRATIVO CODIGO:CAAF-Xll A TnTRTTTfí)F q.
+III - Auxiliar nas atividades operacionais e ações do Centro.
 
-1 - Recebere enviarcorrespondências e documentos relativosà suaáreade competência: 11 - Assessorar na manutenção dos arquivos para manter cadastro de informações atualizadas; 111- Assessorar nas atividades operacionais administrativas. ]V - Executar outras atividades compatíveis com o desempenho.
+ASSESSOR ADMINISTRATIVO П CÓDIGO: CAAF-IX ATRIBUIÇÕES:
 
-PROGRAMA DO BEM-ESTAR ANIMAL
+1 - Assessorar na análise da regularidade das atividades desenvolvidas pelo Centro de Apoio à Agricultura Familiar de Roraima;
 
-PRESIDENTE DO PROGRAMA DO BEM-ESTAR ANIMAL CÓDIGO:PBEA ATRIBUIÇOES: 1 - Representaro Programado Bem-EstarAnimal junto à Mesa Diretora e entidades extemas; 11- Cumprir e fazer cumprir as determinações estabelecidas na legislação em vigor; 111- Exercer cargo de natureza não remunerada, ocupado por um deputado estadual.
+II - Incentivar o uso e a criação de novas tecnologias, bem com estimular a busca por soluções inovadoras para os desafios econômicos e fortalecimento da agricultura familiar local;
 
-DIRETOREXECUTIVO CODIGO:PBEA-l A TnTRTTTfí)F q.
+III - Executar outras atividades compatíveis com o desempenho do cargo.
 
-1- Auxiliar o presidentedo Programa do Bem-EstarAnimal junto à Mesa Diretora e entidades extemas; ]l - Definir e acompanhar metas para o Programa do Bem-Estar Animal em assuntos relacionados à causa animal, à educação e à capacitação da população e analisar os resultados das metas estabelecidas; 111- Substituir a chefia nas suas ausências e impedimentos;
+ASSISTENTE OPERACIONAL CÓDIGO: CAAF-X
 
-IV - Executar outras atividades compatíveis com o desempenho do cargo
+Praça do Centro Cívico Nº 202 - Bairro - Centro - Fone (95) 3623 - 1395 - Telefax: (95) 3623-3623
 
-COORDENADORGEliAL CODIGO:PBEA-ll ATRIBUIÇOES: 1 - Dar apoio administrativo e coordenar o relacionamentosocial e administrativo do Programa do Bem-Estar Animal;
+ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA all Roraima Assembleia Legislativi
 
-Praça do Centro Cívico N9 202 - Bairro - Centro - Fine(951 3623 - 1395 -Telefax:(95) 3623-3623 CEP: 69.300-000 - Boa Vista - Roraima - Brasil - ALE-RR na Internet: WUlw:a!:rc:É:ev::b!
+ATRIBUIÇÕES:
 
-@ ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA M
+1 - Auxiliar na elaboração de relatórios e outros documentos;
 
-ll - Oferecer assistência direta e imediata ao presidente do Centro na execução de suasatribuições e compromissos oficiais;
+I1 - Prestar suporte às demandas do setor;
 
-lll - Organizar as visitas oficiais do presidente em suas reuniões e entre'pistas com os órgãos de divulgação;
+III - Auxiliar nas atividades operacionais e ações do Centro.
 
-IV - Solicitar e acompanhar a divulgação de atou e fatos administrativos i=loCentro;
+ASSISTENTE TECNICO CÓDIGO: CAAF-XI ATRIBUIÇÕES:
 
-V - Atualizar e arquivar os documentosde interessedo Centro.
+1 - Prestar apoio de médio grau de complexidade à execução dos Projetos executados pelo Centro, conforme necessidade;
 
-ASSESSORTÉCNICOESPECIALIZADO CODIGO:PBEA-lll ATRIBUIÇOES: 1- Auxiliar o Diretor Executivo; 11- Elaborar, planear e acompanhar atividades relativas à sua área de cojnpetência; 111- Exercer outras atividades compatíveis com sua posição e as determinampelo parlamentar presidente do centro.
+II - Atuar em auxílio a outros profissionais, oferecendo maior segurança e experiência nas atividades a serem executadas;
 
-DIRETOR ADMINISTRATIVO CODIGO:PBEA-lV ATRIBUIÇOES: 1 - Auxiliar o diretor executivo na execução das atividades do Programa; 11- Planejar a implementação de recursos institucionais e comunitários (]ue permitam a execução dos programas presentes na estrutura do Programa do Bem-Estar Animal; 111- Substituir a chefia imediata, quando necessário;
+III - Elaborar relatórios internos acerca dos Projetos executados de acordo com as necessidades.
 
-VI - Executar outras atividades compatíveis com o desempenhodo cargo.
+ASSISTENTE ADMINISTRATIVO CÓDIGO: CAAF-XII ATRIBUIÇÕES:
 
-ASSESSORTECNICOESPECIAL CODIGO:PBEA-V A TnTRTTTrf)F q.
+1 - Receber e enviar correspondências e documentos relativos à sua área de competência:
 
-1 - Exercer função consultiva, auxiliando no planeamento de projetos!e atividades que serão executados, desenvolvidos; 11- Assistir diretamente o chefe imediato, no desempenhode suas atribuições e, especialmente, realizar estudos e contatos que por eles soam determinados em assuntos orientados às suas competências.
+II - Assessorar na manutenção dos arquivos para manter cadastro de informações atualizadas;
 
-ASSESSOR DE DlliETO]UA CODIGO:PBEA-VI A TnTRTTTrí)F q.
-
-1 - Assessorar o diretor do respectivo setor nos temas relacionados ;i atuação da diretoria; 11- Exercer outras atividades correlatas.
-
-ASSISTENTETECNICO CODIGO:PBEA-Vll ATnTRTTTrf)F.q. 1 -- Auxiliar na execução das atividades desenvolvidas no âmbito do Programa do Bem-Estar Animal. 11-- Executar todas as atividades que Ihe vierem a ser atribuídas.
-
-ASSESSORADMINISTjiATIVO l CODIGO:PBEA-Vlll A TR TRI TTrí)F q.
-
-l - Organização, coordenação das atividades, recursos e materiais do Programa do Bem-Estar Animal;
-
-Praça do Centro Cívico Ne 202 - Bairro - Centro - Fine(951 3623 - 1395 -Telefax:(95) 3623-3623 CEP:69.300-000 -- Boa Vista - Roraima -- Brasil - ALE-RRna internet: www:a!:rr:Éiev:b!
-
-},H \: ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA H 11- Controle, monitoramento e avaliação das atividades dos colaborador-3s,bem como realização de relatórios para executar as estratégias necessáriasao bom funcilonamento do setor de trabalho. 111- Auxiliar nas atividades operacionais e ações do Centro.
-
-ASSESSOR ADMINISTRATIVO ll CODIGO:PBEA-lX ATRIBUIÇOES: 1- Assessorar na análise da regularidade das atividades desenvolvidas pelo Programa do Bem-Estar Animal;
-
-ll - Incentivar o uso e a criação de novas tecnologias, bem com estimulêlr a busca por soluções inovadoras para os desafios económicos e fortalecimento da causa animal: 111- Executar outras atividades compatíveis com o desempenhodo cargo.
-
-ASSISTENTEOPEliACIONAL CODIGO:PBEA-X ATRIBUIÇÕES: 1- Auxiliar na elaboraçãode relatórios e outros documentos; 11- Prestar suporte às demandas do setor; 111- Auxiliar nas atividades operacionais e ações do Centro.
-
-ASSISTENTETÉCNICO CODIGO:PBEA-XI ATRIBUIÇÕES: 1 - Prestar apoio de médio grau de complexidade à execução dos Projetc-sexecutados pelo Centro, conforme necessidade; 11- Atuar em auxílio a outros profissionais, oferecendo maior segurança e experiência nas atividades a serem executadas: 111- Elaborar relatórios internos acerca dos Projetos executados de acordo com as necessidades.
-
-ASSISTENTE ADMINISTliATIVO CODIGO:PBEA-Xll ATRIBUIÇOES: 1 - Recebere enviar correspondências e documentosrelativos à sua área de competência: 11 - Assessorar na manutenção dos arquivos para manter cadastro de informações atualizadas; 111- Assessorar nas atividades operacionais administrativas.
+III - Assessorar nas atividades operacionais administrativas.
 
 IV - Executar outras atividades compatíveis com o desempenho.
 
-Praça do Centro Cívico N9 202 - Bairro - Centro - Fone(951 3623 -- 1395 -Telefax:(95) 3623-3623 CEP:69.300-000 - BoaVista - Roraima- Brasil- ALE-RRna internet: www:a!:rr:pov:br
+PROGRAMA DO BEM-ESTAR ANIMAL
+
+PRESIDENTE DO PROGRAMA DO BEM-ESTAR ANIMAL CÓDIGO: PBEA ATRIBUIÇÕES:
+
+I - Representar o Programa do Bem-Estar Animal junto à Mesa Diretora e entidades externas;
+
+I! - Cumprir e fazer cumprir as determinações estabelecidas na legislação em vigor;
+
+III - Exercer cargo de natureza não remunerada, ocupado por um deputado estadual
+
+DIRETOR EXECUTIVO CÓDIGO: PBEA-I ATRIBUIÇÕES:
+
+1 - Auxiliar o presidente do Programa do Bem-Estar Animal junto à Mesa Diretora e entidades externas;
+
+I! - Definir e acompanhar metas para o Programa do Bem-Estar Animal em assuntos relacionados à causa animal, à educação e à capacitação da população e analisar os resultados das metas estabelecidas;
+
+III - Substituir a chefia nas suas ausências e impedimentos;
+
+IV - Executar outras atividades compatíveis com o desempenho do cargo.
+
+COORDENADOR GERAL CÓDIGO: PBEA-II ATRIBUIÇÕES:
+
+I - Dar apoio administrativo e coordenar o relacionamento social e administrativo do Programa do Bem-Estar Animal;
+
+Praça do Centro Cívico N° 202 - Bairro - Centro - Fone (95) 3623 - 1395 - Telefax: (95) 3623-3623
+
+ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA Assembleia Legislativa
+
+II - Oferecer assistência direta e imediata ao presidente do Centro na execução de suas atribuições e compromissos oficiais;
+
+II - Organizar as visitas oficiais do presidente em suas reuniões e entrevistas com os órgãos de divulgação;
+
+IV - Solicitar e acompanhar a divulgação de atos e fatos administrativos do Centro;
+
+V - Atualizar e arquivar os documentos de interesse do Centro.
+
+ASSESSOR TÉCNICO ESPECIALIZADO CÓDIGO: PBEA-II ATRIBUIÇÕES:
+
+I - Auxiliar o Diretor Executivo;
+
+II - Elaborar, planejar e acompanhar atividades relativas à sua área de competência;
+
+II - Exercer outras atividades compatíveis com sua posição e as determinas pelo parlamentar presidente do centro.
+
+DIRETOR ADMINISTRATIVO CÓDIGO: PBEA-IV ATRIBUIÇÕES:
+
+1 - Auxiliar o diretor executivo na execução das atividades do Programa;
+
+II - Planejar a implementação de recursos institucionais e comunitários que permitam a execução dos programas presentes na estrutura do Programa do Bem-Estar Animal;
+
+III - Substituir a chefia imediata, quando necessário;
+
+VI - Executar outras atividades compatíveis com o desempenho do cargo.
+
+ASSESSOR TÉCNICO ESPECIAL CÓDIGO: PBEA- V ATRIBUIÇÕES:
+
+1 - Exercer função consultiva, auxiliando no planejamento de projetos e atividades que serão executados, desenvolvidos;
+
+Il - Assistir diretamente o chefe imediato, no desempenho de suas atribuições e, especialmente, realizar estudos e contatos que por eles sejam determinados em assuntos orientados às suas competências.
+
+ASSESSOR DE DIRETORIA CÓDIGO: PBEA-VI ATRIBUIÇÕES:
+
+I - Assessorar o diretor do respectivo setor nos temas relacionados à atuação da diretoria;
+
+II - Exercer outras atividades correlatas.
+
+ASSISTENTE TÉCNICO CÓDIGO:PBEA-VII ATRIBUIÇÕES:
+
+1 - Auxiliar na execução das atividades desenvolvidas no âmbito do Programa do Bem-Estar Animal.
+
+II - Executar todas as atividades que lhe vierem a ser atribuídas.
+
+ASSESSOR ADMINISTRATIVO I CÓDIGO: PBEA-VIII ATRIBUIÇÕES:
+
+1 - Organização, coordenação das atividades, recursos e materiais do Programa do Bem-Estar Animal;
+
+Praça do Centro Cívico Nº 202 - Bairro - Centro - Fone (95) 3623 - 1395 - Telefax: (95) 3623-3623
+
+ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA Mil Roraima
+
+Il - Controle, monitoramento e avaliação das atividades dos colaboradores, bem como realização de relatórios para executar as estratégias necessárias ao bom funcionamento do setor de trabalho.
+
+III - Auxiliar nas atividades operacionais e ações do Centro.
+
+ASSESSOR ADMINISTRATIVO II CÓDIGO: PBEA-IX ATRIBUIÇÕES:
+
+1 - Assessorar na análise da regularidade das atividades desenvolvidas pelo Programa do Bem-Estar Animal;
+
+II - Incentivar o uso e a criação de novas tecnologias, bem com estimular a busca por soluções inovadoras para os desafios econômicos e fortalecimento da causa animal
+
+III - Executar outras atividades compatíveis com o desempenho do cargo.
+
+ASSISTENTE OPERACIONAL CODIGO: PBEA-X ATRIBUIÇÕES:
+
+1 - Auxiliar na elaboração de relatórios e outros documentos;
+
+II - Prestar suporte às demandas do setor;
+
+III - Auxiliar nas atividades operacionais e ações do Centro.
+
+ASSISTENTE TÉCNICO CODIGO: PBEA-XI ATRIBUIÇÕES:
+
+1 - Prestar apoio de médio grau de complexidade à execução dos Projetos executados pelo Centro, conforme necessidade;
+
+!! - Atuar em auxílio a outros profissionais, oferecendo maior segurança e experiência nas atividades a serem executadas;
+
+II - Elaborar relatórios internos acerca dos Projetos executados de acordo com as necessidades.
+
+ASSISTENTE ADMINISTRATIVO CODIGO: PBEA-XII ATRIBUIÇÕES:
+
+1 - Receber e enviar correspondências e documentos relativos à sua área de competência:
+
+II - Assessorar na manutenção dos arquivos para manter cadastro de informações atualizadas;
+
+III - Assessorar nas atividades operacionais administrativas.
+
+IV - Executar outras atividades compatíveis com o desempenho.
+
+Praça do Centro Cívico N° 202 - Bairro - Centro - Fone (95) 3623 - 1395 - Telefax: (95) 3623-3623

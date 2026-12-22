@@ -13,46 +13,46 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 1.615, de 12 de janeiro de 2022
 
-Estado de Roraima Amazõnia: património dos brasileiros
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI Ne 1.615, DE 12 JANEIRO DE 2022
+Estado de Roraima
 
-Dispõe sobre a utilização do símbolo Internacional de acessibilidade e dá outras providências.
+"Amazônia: patrimônio dos brasileiros"
 
-O GOVERNADOR DO ESTADO DE RORAIMA: Faço saber que a Assembleia Legislativa aprovou e eu sanciono a seguinte Lei:
+LEI Nº 1.615, DE 12 JANEIRO DE 2022
 
-Art. le Esta lei institui, no âmbito do Estado de Roraima,a utilização do novo símbolo internacional de acessibilidade. '''
+Dispõe sobre a utilização do símbolo internacional de acessibilidade e dá outras providências.
+
+O GOVERNADOR DO ESTADO DE RORAIMA:
+
+Faço saber que a Assembleia Legislativa aprovou e eu sanciono a seguinte Lei:
+
+**Art. 1º** Esta lei institui, no âmbito do Estado de Roraima, a utilização do novo símbolo internacional de acessibilidade.
 
 **Parágrafo único.** A utilização do símbolo internacional de acessibilidade se dará na forma do anexo desta lei.
 
-Art. 2e É obrigatóriaa colocaçãodo símbolointernacionalde acessibilidade, de forma visível, em todos os locais que possibilitem acesso, &
+**Art. 2º** E obrigatória a colocação do símbolo internacional de acessibilidade, de forma visível, em todos os locais que possibilitem acesso, circulação e utilização por pessoas com deficiência, bem como em todos os serviços que forem postos à disposição delas ou que possibilitem o uso.
 
-circulação e utilização.por pesso.ascom deficiência, bem como em todos os servços queforem postos à disposição delas ou que possibilitem o uso. '' '' -- ' '
+Parágrafo único, A utilização do símbolo internacional de acessibilidade se dará de maneira conjunta ao símbolo internacional de acesso enquanto for utilizado em nível nacional.
 
-**Parágrafo único.** A utilização do símbolo internacional de acessibilidade .e:dará de maneira.conjunta ao símbolo internacionalde acesso utilizado em nível nacional. enquanto for '' ' ' '
+**Art. 3º** Só é permitida a colocação do símbolo internacional de acessibilidade na identificação de locais e serviços cujo uso seja comprovadamente adequado às pessoas com deficiência.
 
-Art. 3e SÓ é permitida a colocação do símbolo internacional de acessibilidade na identificação de locais e serviços cujo uso seja comprovadamente &
+**Art. 4º** O Poder Executivo regulamentará a presente Lei no que couber.
 
-adequado às pessoas com deficiência.
+**Art. 5º** Esta lei entra em vigor na data de sua publicação.
 
-couber Art. 4e O PoderExecutivoregulamentará a presenteLei no que
+Palácio Senador Hélio Campos/RR, 12 de janeiro de 2022.
 
-Art. 5Q Esta lei entra em vigor na data de sua publicação
+(assinatura eletrônica) ANTONIO DENARIUM
 
-PalácioSenador Hélio Campos/RR,12 de janeiro de 2022
+Governador do Estado de Roraima
 
-(assinatura eletrónica} ANTONIO DENARIUM Governador do Estado de Roraima
-
-## ANEXOS
+## ANEXO 1
 
 NOVO SÍMBOLO INTERNACIONAL DE ACESSIBILIDADE
 
-r
+Documento assinado eletronicamente por Antonio \* sei! B Denarium, Governador do Estado de Roraima, em 12/01/2022, às assinatura eletrónica 20:38, conforme Art. 5º, XIII, "b", do Decreto N° 27.971-E/2019.
 
-Documento assinado eletronicamente por Antonio aÊ8$:1'&n::}('.i; Denarium, Governador do Estado de Roraima, em 12/01/2022 as 20:38, conforme Art. 5e, Xlll, "b", do Decreto Ne 27.971-E/2019.
+A autenticidade do documento pode ser conferida no endereço https://sei.rr.gov.br/autenticar informando o código verificador 3814424 e o código CRC 71709CFD.
 
-W A autenticidadedo documentopodeser conferidano endereç.o informando o código verificador 3814424 e o código CRC71709CFD.
-
-13101.000498 7/2021.23 '
-
-3849655v2
+13101.0004987/2021.23 3849655v2

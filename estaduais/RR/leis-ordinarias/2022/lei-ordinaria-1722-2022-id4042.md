@@ -13,32 +13,38 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 1.722, de 02 de agosto de 2022
 
-Roraima Assembleia Legislativa 0 Padu do Pow
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEIN'1.722,DE2DEAGOSTO DE2022
+LEI N° 1.722, DE 2 DE AGOSTO DE 2022
 
 Determina que as empresas de grande porte ofereçam palestras sobre violência doméstica e dá outras providências.
 
-A ASSEMBLEIA LEGISLATIVA DO ESTADO DE ROjiAIMA promulga
+A ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA promulga:
 
-Art. I' As empresasde grande porte que possuam em seus quadros 60% (sessentapor cento) ou mais de funcionários do sexo masculino mIGamobrigadas a oferecer a eles, anualmente, palestras sobre o tema violência doméstica.
+**Art. 1°** As empresas de grande porte que possuam em seus quadros 60% (sessenta por cento) ou mais de funcionários do sexo masculino ficam obrigadas a oferecer a eles, anualmente, palestras sobre o tema violência doméstica.
 
-**Parágrafo único.** Para fins desta lei, considera-seempresa de grande porte aquela cqo número de funcionáriossda superiora 100 (cem).
+**Parágrafo único.** Para fins desta lei, considera-se empresa de grande porte aquela cujo número de funcionários seja superior a 100 (cem).
 
-Art. 2' As palestras serão oferecidas de forma que envolvam todos os funcionários do sexo masculino da empresa.
+**Art. 2°** As palestras serão oferecidas de forma que envolvam todos os funcionários do sexo masculino da empresa.
 
-Art. 3' A inobservância do disposto na presente lei implicará
+**Art. 3°** A inobservância do disposto na presente lei implicará:
 
-1 - notificação, estabelecendoprazo de 30 (trinta) dias para atendimento à determinação fixada nesta lei; e
+1 - notificação, estabelecendo prazo de 30 (trinta) dias para atendimento à determinação fixada nesta lei; e
 
-11- aplicação de multa no valor de 20 UFERRs (vinte Unidades Fiscais do Estado de Roraima) a cada nova notificação.
+Il - aplicação de multa no valor de 20 UFERRs (vinte Unidades Fiscais do Estado de Roraima) a cada nova notificação.
 
-Art. 4' As despesasdecorrentesda execuçãodesta lei correrão por conta das próprias empresas
+**Art. 4°** As despesas decorrentes da execução desta lei correrão por conta das próprias empresas.
 
-Art. 5' Para fins do cumprimento do disposto nesta lei, as empresas poderão firmar convênio com universidadespúblicas e organizaçõesda sociedadecivil com notória atuaçãona defesa dos direitos da mulher
+**Art. 5º** Para fins do cumprimento do disposto nesta lei, as empresas poderão firmar convênio com universidades públicas e organizações da sociedade civil com notória atuação na defesa dos direitos da mulher.
 
-Art. 6' Esta lei entra em vigor na data de suapublicação
+**Art. 6°** Esta lei entra em vigor na data de sua publicação.
 
-Palácio Antõnio Augusto Marfins, 2 de agosto de 2022
+Palácio Antônio Augusto Martins, 2 de agosto de 2022.
 
-Praça do Centro Cívico, 202 -- Centro CEP 69301-380 Boa Vista -- Roraima Brasil. Fone (95) 4009-5500/5501 ALE-RR na intemet: httos://aj:g:jçg:blí.
+A DADO SAMPAIO
+
+Deputado Estadual SC
+
+Presidente da Assembleia legislativa do Estado de Roraima
+
+Praça do Centro Cívico, 202 - Centro - CEP 69301-380 - Boa Vista - Roraima - Brasil. Fone (95) 4009-5500/5501. ALE-RR na internet: https://al.rr.leg.br/.

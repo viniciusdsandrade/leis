@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 279, de 17 de julho de 2019
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 GOVERNO DE ROGAI ÇIA Amazóní8: Pat insóniados Brasileiros
 
 LEI CoNIPLE.NIENTARN' 279DE 17DE JULHO 1)E2019

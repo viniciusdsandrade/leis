@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 536, de 24 de março de 2006
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 0.0 lol
 
 LEI N° 5 3 6 DE 2 4 DE MARÇO DE 2006.

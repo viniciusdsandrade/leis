@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 277, de 22 de janeiro de 2019
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 ASSIM-BLELq l.E('+TSLATlvA 1)(.)EST,4r)o 1)E R(.)R.l\IMA \iilazfpliin: P;itUlilÕlii0 dOS [il'dsi
 
 LEI COMPLEMENTAR N' 277, DE 22 1)E JANEIRO DE 2019

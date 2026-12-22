@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 972, de 23 de maio de 2014
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 RTtUfl / RüffllM 2WW-MÍ4 63:53 688932 1/2
 
 ESTADO DE RORAIMA "Amazônia: Patrimônio dos Brasileiros"

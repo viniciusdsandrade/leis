@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 944, de 30 de dezembro de 2013
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 RSSEKBLEIH LESISLflTU» /JflRfilffl 82-JfiH-2914 16:28 009087 1/2
 
 LEI N° 944 DE 30 DE DEZEMBRO DE 2013.

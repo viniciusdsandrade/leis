@@ -13,22 +13,26 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 898, de 01 de fevereiro de 2013
 
-LKISlflllIffl / RffifllKR ei-FEV-2B131S45 660131 2/2
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-GOVERNO DE RORAIMA "Amazônia: Patrimônio dos Brasileiros\*
+SEXELEIA LEGISLATIVA / RORAIKA 81-FEL-28131545 880131 22
 
-LEI N° 898 DE Io DE FEVEREIRO DE 2013.
+GOVERNO DE RORAIMA
+
+"Amazônia: Patrimônio dos Brasileiros"
+
+LEI N° 898 DE 1° DE FEVEREIRO DE 2013.
 
 "Revoga a Lei n° 885, de 8 de janeiro de 2013."
 
-O GOVERNADOR DO ESTADO DE RORAIMA: Faço saber que a Assembléia Legislativa aprovoue eu sanciono a seguinte Lei:
+O GOVERNADOR DO ESTADO DE RORAIMA: Faço saber que a Assembleia Legislativa aprovou e eu sanciono a seguinte Lei:
 
-Art. Io Fica revogada a Lei n° 885, de 8 de janeiro de 2013, que "Dispõe sobre o cumprimento de obrigações contraídas no âmbito da Administração Pública Direta e Indireta, e dá outras providências".
+**Art. 1°** Fica revogada a Lei n° 885, de 8 de janeiro de 2013, que "Dispõe sobre o cumprimento de obrigações contraídas no âmbito da Administração Pública Direta e Indireta, e dá outras providências".
 
-**Art. 2o** Esta Lei entra em vigor na data de sua publicação.
+**Art. 2º** Esta Lei entra em vigor na data de sua publicação.
 
-Palácio Senador Hélio Campos/RR, Io de fevereiro de 2013.
+Palácio Senador Hélio Campos/RR, 1° de fevereiro de 2013.
 
-JOSÉ DE/ANCHEETA JÚNIOR Governador do Estado deRoraima
+JOSÉ DE ANCHIETA JUNIOR Governador do Estado de Roraima
 
-Palácio Senador Hélio Campos Praça do Centro Cívico s/n° • CEP: 69.301-380 • Boa vlsta-RR - Brasil Fone/Fax: 0"(95) 2121-7926/2121-7930 DATL/Casa Civil-datl.casacivil.rr@bol.com.br
+Palácio Senador Hélio Campos Praça do Centro Cívico s/no . CEP: 69.301-380 • Boa Vista-RR - Brasil Fone/Fax: 0 (95) 2121-7926/2121-7930 DATL/Casa Civil - datl.casacivil.rr@bol.com.br

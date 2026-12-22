@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 45, de 23 de agosto de 1993
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 vXx
 
 rUDÜ NA SESSÃO DO " DlA„.(23L(Oâ^1A? A.V DO ESTADO DE RORAIMA í ü tf
@@ -23,7 +25,7 @@ LEI NO 045 DE 23 DE AGOSTO DE
 
 O GOVERNADOR DO ESTADO DE RORAIMA, faço saber que a Assem bléia Legislativa do Estado aprovou e eu sanciono a seguinte LEI:
 
-Art. 1Q - Os ocupantes dos cargos de Defensor Público Geral, Diretor Geral do Departamento de Estradas e Rodagens e do ITERAIMA do Governo do Estado de Roraima, terão sua remuneração equiparada à de Se cretário de Estado.
+Art. 1º - Os ocupantes dos cargos de Defensor Público Geral, Diretor Geral do Departamento de Estradas e Rodagens e do ITERAIMA do Governo do Estado de Roraima, terão sua remuneração equiparada à de Se cretário de Estado.
 
 A^t. 20 - Esta LEI entra em vigor na data de sua publicação, revogadas as disposições em contrário.
 

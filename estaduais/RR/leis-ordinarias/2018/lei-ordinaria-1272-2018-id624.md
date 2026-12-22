@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 1.272, de 11 de julho de 2018
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 ESTADO DE RORAIMA "Amazônia: Patrimônio dos Brasileiros"
 
 LEI N° 1272 DE 11 DE JULHO DE 2018

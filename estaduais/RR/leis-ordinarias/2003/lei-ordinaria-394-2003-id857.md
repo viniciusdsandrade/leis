@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 394, de 09 de setembro de 2003
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 LE I N° 394, de 09 de setembro de 2003.
 
 Altera a Lei Delegada n\* 19, de 13 de fevereiro de 2003.

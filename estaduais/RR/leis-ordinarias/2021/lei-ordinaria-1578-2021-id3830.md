@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 1.578, de 13 de dezembro de 2021
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 Estado de Roraima "Amazânia: património dos brasileiros
 
 LEI Ng 1.578, DE 13 DE DEZEMBRO DE 2021
@@ -61,7 +63,7 @@ Art. 4e Aos integrantes do quadro do magistério selecionados para o exercício 
 
 **Parágrafo único.** Os profissionais do quadro do Magistério da Educação Básica, no exerckio da docência, terão a jornada de trabalho de 26(vinte e seis) horas de atividades docente/regência em sala de aula e as demais destinadas às atividades de planejamento e outras atividades multidisciplinares, que deverão ser desenvolvidas integralmente no interior das unidades escolares juntamente com os alunos
 
-Art. 5Q Nas EscolasEstaduaisde Ensino Médio em tempo Integral serão operacionalizadasas matrizes curriculares diferenciadas,descritas no inciso IV do art. 3Qdesta lei, e o processode ensinoe de aprendizagem promoveráa integração da Base Nacional Comum Curricular, da parte diversificada e Itinerário Formativo estabelecidos pelo Currkulo Básico do Ensino Médio e sua articulação com ações curriculares, na forma prevista na proposta pedagógica da unidade escolar.
+Art. 5º Nas EscolasEstaduaisde Ensino Médio em tempo Integral serão operacionalizadasas matrizes curriculares diferenciadas,descritas no inciso IV do art. 3Qdesta lei, e o processode ensinoe de aprendizagem promoveráa integração da Base Nacional Comum Curricular, da parte diversificada e Itinerário Formativo estabelecidos pelo Currkulo Básico do Ensino Médio e sua articulação com ações curriculares, na forma prevista na proposta pedagógica da unidade escolar.
 
 $ 1o As Escolas Estaduais de Ensino Médio em tempo Integral, em atendimento aos alunos matriculados,funcionarão de segunda a sexta-feira, em turno único de nove horas diárias, com oferta de refeição e lanches aos estudantes.
 

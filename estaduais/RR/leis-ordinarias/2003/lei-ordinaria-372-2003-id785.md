@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 372, de 16 de maio de 2003
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 -AMAZÔNIA: PATRIMÔNIO DOS BRASILEIROS"
 
 LEI N.e 372 DE 16 DE MAIO DE 2003. i Cria o Instituto de Pesos e Medidas do Estado de Roraima. IPEM/RR, e dá outras providências.

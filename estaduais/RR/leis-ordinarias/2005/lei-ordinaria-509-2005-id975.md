@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 509, de 14 de dezembro de 2005
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 'AMAZÔNIA: PATRIMÔNIO DOS BRASILEIROS"
 
 LEIN0 509 DE 14 DE DEZEMBRO DE 2005. s Ü o\* \*•\*

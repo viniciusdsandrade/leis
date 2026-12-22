@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Emenda à Constituição nº 56, de 30 de agosto de 2017
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 ASSEM I IA I .1-:( ilS I AI I VA I )I ) Al ) I 1mazAllea Pato enlimmo dos Ria:filenos IRAIMA ♦r ASSFMBI LIA LFGIìLAUIMA DE RORA1144
 
 EMENDA À CONSTITUIÇÃO N" 056/2017.

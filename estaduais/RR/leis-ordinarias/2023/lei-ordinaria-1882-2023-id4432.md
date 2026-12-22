@@ -13,76 +13,82 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 1.882, de 07 de novembro de 2023
 
-Estado de Roraima "Amazõnia: património dos brasileiros"
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI Ng 1.882, DE 7 DE NOVEMBRO DE 2023
+Estado de Roraima
 
-Insere no cronograma oficial dos Jogos Escolares e Universitários do Estado de Roraima a modalidade de jogos eletrânicos e dá outras providências.
+"Amazônia: patrimônio dos brasileiros"
 
-O GOVERNADORDO ESTADO DERORAIMA: Faço saber que a Assembleia Legislativa aprovou e eu sanciono a seguinte Lei:
+LEI Nº 1.882, DE 7 DE NOVEMBRO DE 2023.
 
-Art. IP Fica inserida no cronograma of:icial dos Jogos Escolares e Universitários de Roraima a modalidade de jogos eletrânicos
+Insere no cronograma oficial dos Jogos Escolares Universitários do Estado de Roraima a modalidade de jogos eletrônicos e dá outras providências.
 
-Art. 2g Os praticantes de esportes eletrânicos passam a receberlà nomenclatura de atleta.
+O GOVERNADOR DO ESTADO DE RORAIMA: Faço saber que a Assembleia Legislativa aprovou e eu sanciono a seguinte Lei:
 
-Art. 3e É livre a atividade esportiva eletrânica no Estado de Roraima, visando torna-la acessívela todos os interessados, de modo que possa promover o desenvolvimento intelectual, cultural, esportivo e contemporâneo, levando., juntamente com outras influênciasdas tecnologias de Informação e Comunicaçãoi; TIC, à formação cultural, propiciando a socialização, diversão e aprendizagem dé crianças, adolescentes e adultos.
+**Art. 1º** Fica inserida no cronograma oficial dos Jogos Escolares e Universitários de Roraima a modalidade de jogos eletrônicos.
 
-Art. 4e Os jogos eletrânicos têm por objetivos
+**Art. 2º** Os praticantes de esportes eletrônicos passam a receber a nomenclatura de atleta.
 
-fomentar a prática dos E-sports com fins educativos e competitivos;
+**Art. 3º** E livre a atividade esportiva eletrônica no Estado de Roraima, visando torná-la acessível a todos os interessados, de modo que possa promover o desenvolvimento intelectual, cultural, esportivo e contemporâneo, juntamente com outras influências das tecnologias de Informação e Comunicação
 
-11 trazer entretenimento ligado à prática social de apoio aos que mais prec usam
+TIC, à formação cultural, propiciando a socialização, diversão e aprendizagem de crianças, adolescentes e adultos.
 
-111 - promover o espírito de comunidade, estimulando a prática competitiva e a integração íntrainstitucional e interinstitucional;
+**Art. 4º** Os jogos eletrônicos têm por objetivos:
 
-IV - contribuir para o desenvolvimento integral do atleta como ser social, autónomo, democrático e participante, estimulando o pleno exercício da cidadania pela prática esportiva;
+1 - fomentar a prática dos E-sports com fins educativos e competitivos;
 
-V integrar os estudantes da rede pública e privada de ensino
+II - trazer entretenimento ligado à prática social de apoio aos que mais precisam;
 
-Lei Ordinária CASA CIVIL/DATL/LEGISLATIVO) 10680906 SEI 131o1.00o3175/2023.22 / Pg. {
+III - promover o espírito de comunidade, estimulando a prática competitiva e a integração intrainstitucional e interinstitucional;
 
-possibilitando o intercâmbio socíodesportivo entre os participantes.
+IV - contribuir para o desenvolvimento integral do atleta como ser social, autônomo, democrático e participante, estimulando o pleno exercício da cidadania pela prática esportiva;
 
-Art. 5g terão direito à participação nos Jogos Escolares de Roraima - JERsalunos da Educação Básica do Ensino Regular, Educação dejovens e Adultos e alunos com deficiência das escolas conveniadas devidamente matriculados nas Instituições de Ensino da Rede Públicae Privada do Estado de Roraima.
+V - integrar os estudantes da rede pública e privada de ensino,
 
-Art. 6e Poderãoparticipardo JERsEletrânicosos jogadores com a idade mínima da classificação indicativa de cada jogo.
+Lei Ordinária CASA CIVIL/DATL/LEGISLATIVO 10680906 SEI 13101.0003175/2023.22/ pg. 1 possibilitando o intercâmbio sociodesportivo entre os participantes.
 
-Art. 7g Nas modalidades de jogos eletrânicos nos Jogos Escolares e Universitários de Roraima, serão proibidos jogos de cunho violento.
+**Art. 5º** Terão direito à participação nos Jogos Escolares de Roraima - JERs alunos da Educação Básica do Ensino Regular, Educação de Jovens e Adultos e alunos com deficiência das escolas conveniadas devidamente matriculados nas Instituições de Ensino da Rede Pública e Privada do Estado de Roraima.
 
-Art. 8g As seguintes condutas estão proibidas aos participantesdo JERs Eletrânicos:
+**Art. 6º** Poderão participar do JERs Eletrônicos os jogadores com a idade mínima da classificação indicativa de cada jogo.
 
-1- uso de hacking ou programas de t erceiros
+**Art. 7º** Nas modalidades de jogos eletrônicos nos Jogos Escolares e Universitários de Roraima, serão proibidos jogos de cunho violento.
 
-11-profanação e discurso de ódio;
+**Art. 8º** As seguintes condutas estão proibidas aos participantes do JERs Eletrônicos:
 
-- comportamento desmotivado e insultos;
+1 - uso de hacking ou programas de terceiros;
+
+II - profanação e discurso de ódio;
+
+III - comportamento desmotivado e insultos;
 
 IV - comportamento abusivo;
 
 V - assédio moral ou sexual;
 
-VI - discurso ou posicionamento político
+VI - discurso ou posicionamento político;
 
-Vll - discriminação e difamação;
+VII - discriminação e difamação;
 
-Vlll - recusa de cumprimento de instruções da organização;
+VIII - recusa de cumprimento de instruções da organização;
 
 IX - combinação de resultados, como oferecer, concordar, conspirar ou tentar influenciar o resultado de um jogo ou partida através de qualquer meio proibido pela lei ou pelas regras do jogo.
 
-Art. 9e Esta Lei entra em vigor na data de sua publicação.
+**Art. 9º** Esta Lei entra em vigor na data de sua publicação.
 
-PalácioSenador HélioCampos/RR, 7 de novembro de 2023
+Palácio Senador Hélio Campos/RR, 7 de novembro de 2023.
 
-(assinatura eletrânica) ANTONIO DENARIUM Governador do Estado de Roraima
+(assinatura eletrônica) ANTONIO DENARIUM
 
-Íir'mil ..l Documento assinado eletronicamente por Antonio
+Governador do Estado de Roraima
 
-Lei Ordinária CASA CIVIL/DÂTL/LEGl$LÂTiyO 10680906 $EÍ 131{i1.00{)3175/2023.22 / Pg 2
+I cail a Documento assinado eletronicamente por Antonio
 
-Denarium, Governador do Estado de Roraima, em 07/11/2023 as 21:22, conforme Art. 5e, Xlll, "b'', do Decreto Ng 27.971-E/2019.
+Lei Ordinária CASA CIVIL/DATL/LEGISLATIVO 10680906 SEI 13101.0003175/2023.22 / pg. 2
 
-A autenticidade do documento pode ser conferida no
+Denarium, Governador do Estado de Roraima, em 07/11/2023, às 21:22, conforme Art. 5º, XIII, "b", do Decreto Nº 27.971-E/2019.
+
+A autenticidade do documento pode ser conferida no endereço https://sei.rr.gov.br/autenticar informando o código verificador 10645162 e o código CRC 979810A3.
 
 13101.0003175/2023.22 10680906v2
 
-Lel Qrdinárla CAS,q CIVIL/DATL/LE(;iSLATIVO 106{30906 SEI 131o1.0003175/2023.22/ Pg. 3
+Lei Ordinária CASA CIVIL/DATL/LEGISLATIVO 10680906 SEI 13101.0003175/2023.22 / pg. 3

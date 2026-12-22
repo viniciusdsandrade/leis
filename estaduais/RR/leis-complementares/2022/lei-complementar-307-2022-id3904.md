@@ -13,18 +13,26 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 307, de 25 de janeiro de 2022
 
-M Roraima Assembleia Legislativa o pc)dt?r do P{)vc)
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
 LEI COMPLEMENTAR N. 307, DE 25 DE JANEIRO DE 2022
 
-Altera a Lei Complementar n' 104, de 9 de julho de 2006, que cria e regulamenta a concessãode Gratificação de Risco de Vida -- GRV aos ocupantesdo cargo de Agente Socio-Orientador e dá outras providências.
+Altera a Lei Complementar n° 104, de 9 de julho de 2006, que cria e regulamenta a concessão de Gratificação de Risco de Vida - GRV aos ocupantes do cargo de Agente Socio-Orientador e dá outras providências.
 
 A ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA promulga:
 
-Art. I' A Lei Complementar n' 104, de 9 de julho de 2006, passa a vigorar com a seguinte alteração: Art. I' Fica instituídaa Grati6tcação de Risco de Vida (GRV) aos ocupantes dos cargos de Agente Socio-Orientador e Agente Socio- Instrutor lotados na Secretaria do Trabalho e Bem-Estar Social - SETRABES, exercendosuas funções em contato direto com menores infratores, denominados socioeducandos, exclusivamente no Centro Socioeducativo - CSE.(NR)
+**Art. 1º** A Lei Complementar n° 104, de 9 de julho de 2006, passa a vigorar com a seguinte alteração:
 
-**Parágrafo único.** A Gratificação de Risco de Vida (GRV) estende-se aos professores lotados na Secretaria do Trabalho e Bem-Estar Social SETRABES, em pleno exercício de suas atividades laborais em contado direto com os socioeducandos. (AC)
+**Art. 1º** Fica instituída a Gratificação de Risco de Vida (GRV) aos ocupantes dos cargos de Agente Socio-Orientador e Agente Socio- Instrutor lotados na Secretaria do Trabalho e Bem-Estar social - SETRABES, exercendo suas funções em contato direto com menores infratores, denominados socioeducandos, exclusivamente no Centro Socioeducativo - CSE. (NR)
 
-Art. 2' Esta lei complementar entra em vigor em I' de janeiro de 2022.
+Paragrafo único. A Gratificação de Risco de Vida (GRV) estende-se aos professores lotados na Secretaria do Trabalho e Bem-Estar Social - SETRABES, em pleno exercício de suas atividades laborais em contato direto com os socioeducandos. (AC)
 
-Palácio Antânio Augusto Martins, 25 de janeiro de 2022
+**Art. 2º** Esta lei complementar entra em vigor em 1º de janeiro de 2022.
+
+Palácio Antônio Augusto Martins, 25 de janeiro de 2022.
+
+Deputado Estadual MARCELO CABRAL
+
+1º Vice-Presidente da Assembleia Legislativa do Estado de Roraima
+
+Praça do Centro Cívico, 202 - Centro - CEP 69301-380 - Boa Vista - Roraima - Brasil. Fone (95) 4009-5500/5501. ALE-RR na internet: https://al.rr.leg.br/.

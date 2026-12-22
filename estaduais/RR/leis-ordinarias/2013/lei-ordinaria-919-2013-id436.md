@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 919, de 29 de julho de 2013
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 IIN 38-JUL-2013 1149 001850 2/2
 
 ESTADO DE ItORAIPAA l'Amazdnia: Pabranio dos Brasileiros"

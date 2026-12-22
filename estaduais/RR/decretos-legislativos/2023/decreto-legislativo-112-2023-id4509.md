@@ -14,52 +14,84 @@ baixado_em: 2026-10-20
 ---
 # Decreto Legislativo nº 112, de 13 de dezembro de 2023
 
-> Texto extraído da camada textual do PDF oficial; pode conter erros de reconhecimento. Confira o original indicado no cabeçalho.
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-1588PagK ® ASSEMBI.EiA LEGISI.ATAVA no ESTADO nz RORAIMA ll:ÊI wlu
+1 Roraima
 
-DECRETOLEGISLATIVO N.112/2023
+ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA Assembleia Legislativ
+
+DECRETO LEGISLATIVO N. 112/2023
 
 Concede a comenda Orgulho de Roraima às pessoas que indica e dá outras providências.
 
-A ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA faz saber que o Plenário aprovou e eu, Presidente da Assembleia Legislativa, promulgo o seguinte Decreto Legislativo: Art. I' Fica concedida a comenda Orgulho de Roraima, nos termos da Resolução n.010, de 08 de abril de 2009, aos agraciados abaixo relacionados que desenvolvem um trabalho fundamental e de grande importância no combate ao tráfico de drogas em nossa C apital:
+A ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA faz saber que o Plenário aprovou e eu, Presidente da Assembleia Legislativa, promulgo o seguinte Decreto Legislativo:
+
+**Art. 1º** Fica concedida a comenda Orgulho de Roraima, nos termos da Resolução n.010, de 08 de abril de 2009, aos agraciados abaixo relacionados que desenvolvem um trabalho fundamental e de grande importância no combate ao tráfico de drogas em nossa Capital:
 
 1 - Eduardo Wayner Santos Brasileiro - delegado-geral;
 
-11 - Darlinda de Moura Santos Viana - delegada-geral adjunta; 111 - Herbert de Amorim Cardoso -diretor do Denarc;
+II - Darlinda de Moura Santos Viana - delegada-geral adjunta;
 
-IV - Francilene Lama Hoffmann de Vergas -- delegada; V - Marcus Antânio de Parva Albano Júnior -- delegado; VI - Sandra Lima Leal - escrivã de Polícia Civil; Vll - Patrício Costa Rodrigues - agente de Polícia Civil;
+III - Herbert de Amorim Cardoso -diretor do Denarc;
 
-Vlll - Francival Lima da Costa - agente de Polícia Civil;
+IV - Francilene Lima Hoffmann de Vargas - delegada;
 
-IX - Jean Alessandro Sirva de Andrade - agente de Polícia Civil;
+V - Marcus Antônio de Paiva Albano Júnior - delegado;
 
-X - Marmelo Henrique de Araújo Sobral - agente de Polícia Civil; XI - Lidemar Felizardo de Sousa - escrivão de Polícia Civil; Xll - Antânio Carlúcio Coelho - agente de Polícia Civil;
+VI - Sandra Lima Leal - escrivã de Polícia Civil;
 
-Xlll - Pedro Delmiro do Monte - agente de Polícia Civil;
+VII - Patrício Costa Rodrigues - agente de Polícia Civil;
 
-XIV - Francisco Denis Almeida Limo - agente de Polícia Civil;
+VIII - Francival Lima da Costa - agente de Polícia Civil;
 
-XV - Eudenis Alvos Coimbrã - agente de Polícia Civil;
+IX - Jean Alessandro Silva de Andrade - agente de Polícia Civil;
 
-XVI - Romildo Bruto Costa Rocha - agente de Polícia Civil;
+X - Marcelo Henrique de Araújo Sobral - agente de Polícia Civil;
 
-XVll - Elisangela Castro Jesus - escrivã de Polícia;
+XI - Lidemar Felizardo de Sousa - escrivão de Polícia Civil;
 
-XVlll - Jorge Gomos de Lama - agente de Polícia Civil;
+XII - Antônio Carlúcio Coelho - agente de Polícia Civil;
 
-XIX - José Deusivan Damasceno Rodrigues - agente carcerário de Polícia; XX - Ronadson Raposo da Salva - agente de Polícia Civil; XXI - Amauri de Oliveira Carvalho - escrivão de Polícia;
+XIII - Pedro Delmiro do Monte - agente de Polícia Civil;
 
-ALE-RR na internet: !!!!es;dêLE:lez:br/. l]8?fagK ASSEMBI,ELA i,EGisi.ATavA no ESTADO DE RORAIMA ll:ãl wlu
+XIV - Francisco Denis Almeida Lima - agente de Polícia Civil;
 
-XXll - Carlos Alberto Bicudo - agente de Polícia Civil;
+XV - Eudenis Alves Coimbra - agente de Polícia Civil;
 
-XXlll - Joilson Max de Arado Alves - agente carcerário de Polícia; XXIV - Damas Otávio da Silva - agente de Polícia Civil; e XXV - Maraya Yana Ribeiro de Matos - agente de Polícia Civil.
+XVI - Romildo Brito Costa Rocha - agente de Polícia Civil;
 
-Art. 2' A Mesa Diretora adotará as providências necessárias à realização de Sessão para entrega da comenda constante do presente instrumento normativo
+XVII - Elisangela Castro Jesus - escrivã de Polícia;
 
-Art. 3' Este Decreto Legislativo entra em vigor na data de sua publicação.
+XVIII - Jorge Gomes de Lima - agente de Polícia Civil;
 
-Palácio Antõnio Augusto Martins, 13 de dezembro de 2023
+XIX - José Deusivan Damasceno Rodrigues - agente carcerário de Polícia;
 
-ALE-RR na intemet: https://al.rr.lea.blZ.
+XX - Ronadson Raposo da Silva - agente de Polícia Civil;
+
+XXI - Amauri de Oliveira Carvalho - escrivão de Polícia;
+
+Praça do Centro Cívico, 202 - Centro - CEP 69301-380 - Boa Vista - Roraima - Brasil. Fone (95) 4009-5500/5501. ALE-RR na internet: https://al.rr.leg.br/.
+
+ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA (II] Roraima
+
+XXII - Carlos Alberto Bicudo - agente de Polícia Civil;
+
+XXIII - Joilson Max de Araújo Alves - agente carcerário de Polícia;
+
+XXIV - Dimas Otávio da Silva - agente de Polícia Civil; e
+
+XXV - Maraya Yana Ribeiro de Matos - agente de Polícia Civil.
+
+**Art. 2°** A Mesa Diretora adotará as providências necessárias à realização de Sessão para entrega da comenda constante do presente instrumento normativo.
+
+**Art. 3°** Este Decreto Legislativo entra em vigor na data de sua publicação.
+
+Palácio Antônio Augusto Martins, 13 de dezembro de 2023.
+
+- SOLDADO SAMPAIO
+
+Deputado Estadual
+
+Presidente da Assemb gislativa do Estado de Roraima
+
+Praça do Centro Cívico, 202 - Centro - CEP 69301-380 - Boa Vista - Roraima - Brasil. Fone (95) 4009-5500/5501. ALE-RR na internet: https://al.rr.leg.br/

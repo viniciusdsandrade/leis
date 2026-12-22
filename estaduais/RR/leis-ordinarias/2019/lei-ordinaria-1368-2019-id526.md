@@ -13,20 +13,38 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 1.368, de 24 de dezembro de 2019
 
-GOVERNO DE RORAIMA Amazõnia: Patrimóniodos Brasileiras'
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEiN' \3\.3. DE ' q DEDEZEMBRODE2019 Institui o Dia Estadual de Aniversário da Federação Bandeirantes do Brasil no calendário oficial do estado de Roraima.
+GOVERNO DE RORAIMA
 
-O GOVERNADOR DO ESTADO DE RORAIMA, Faço saber que a Assembleia Legislativa aprovou e eu sanciono a seguinte Lei
+"Amazônia: Patrimônio dos Brasileiros"
 
-Art. I' Fica instituído o Dia Estadual de Aniversário da Federação Bandeirantes do Brasil no calendário de eventos oâciais do estado de Roraima, a ser comemorado anualmente no dia 13 de agosto q -.Ú
+LEIN° 1368 DE 24 DE DEZEMBRO DE 2019.
 
-Art. 2' Esta Lei entra em vigor na data de sua publicação. ('q
+Institui o Dia Estadual de Aniversário da Federação Bandeirantes do Brasil no calendário oficial do estado de Roraima.
 
-k
+O GOVERNADOR DO ESTADO DE RORAIMA,
 
-Palácio Senador Hélio Campos, ZX de dezembro de 2019. T g g
+Faço saber que a Assembleia Legislativa aprovou e eu sanciono a seguinte Lei:
 
-Govemador do Estado de Roraiml
+**Art. 1°** Fica instituído o Dia Estadual de Aniversário da Federação Bandeirantes do
 
-Palácio Senador Hélio Campos Praça do Centro Cívico s/n' - CEP: 69.301-380-Boa Vista-RR Brasíl E-mail. :governado r@governadoría. rr.gov.br Fone/Fax:(95) 21217930/ 21217932
+Brasil no calendário de eventos oficiais do estado de Roraima, a ser comemorado anualmente no dia
+
+13 de agosto.
+
+**Art. 2°** Esta Lei entra em vigor na data de sua publicação.
+
+Palácio Senador Hélio Campos, 2:4 de dezembro de 2019.
+
+ANTONIO DENARIUM
+
+Governador do Estado de Roraima
+
+Palácio Senador Hélio Campos
+
+Praça do Centro Cívico s/n° - CEP: 69.301-380 -Boa Vista-RR - Brasil
+
+E-mail.:governador@governadoria.rr.gov.br
+
+Fone/Fax: (95) 21217930 / 21217932

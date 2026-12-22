@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 716, de 26 de maio de 2009
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 GOVERNO DE RORAIMA "Amazônia: Patrimônio dos Brasileiros" LEINC 716 DE 26 DE MAIO DE 2009.
 
 "Dispõe sobre o reajuste dos vencimentos e proventos dos servidores públicos do 13 Tribunal de Contas do Estado e dá outras CE

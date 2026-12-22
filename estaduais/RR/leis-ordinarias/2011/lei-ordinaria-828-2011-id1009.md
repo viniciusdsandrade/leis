@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 828, de 24 de novembro de 2011
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 GOVERNO DE RORA]MA Amazõnia: Património dos Brasileiros
 
 .LEt 828 DE 24 DE NOVEMBRO DE 201}

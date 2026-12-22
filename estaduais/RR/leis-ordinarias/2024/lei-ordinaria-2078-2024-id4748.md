@@ -13,50 +13,62 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.078, de 16 de dezembro de 2024
 
-SEI/GRR - 15659217 - Lei Ordinária 16/12/24,19:10
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Estado de Roraima 'Atnazânia: património dos brasileiros"
+SEI/GRR - 15659217 - Lei Ordinária
 
-LEI N' 2.078, DE 16 DE DEZEMBRO DE 2024
+16/12124, 19:10
 
-Assegura às crianças e aos adolescentes que, comFrovadamenle, por ideia de laudo médico ou pericial, tenham sido vítimas de abuso,violência ou exploração sexual a prioridade no atendimento psic:oiógico na !ede pública de
+Estado de Roraima
 
-O GOVERNADOR DO ESTADO DE RORAIMA: Faço saber que a Assembleia Legislativa aprovou e eu sanciono a seguinte Lei
+'Amazônia: patrimônio dos brasileiros"
 
-Art. I' Fica asseguradaàs crianças e aos adolescentes que, comprovadamente, tenha131sido vítimas de abuso,violência ou exploraçãosexual a prioridade no atendimentopsico1(5gicoem toda a rede pública de saúde do estado de Roraima.
+LEI N° 2.078, DE 16 DE DEZEMBRO DE 2024.
 
-Parágrafoúnico. A comprovaçãodo abusoou da exploraçãosexual de que trata o caput deve ser feita através de laudo médico ou laudo pericial.
+Assegura às crianças e aos adolescentes que, comprovadamente, por meio de laudo médico ou pericial, tenham sido vítimas de abuso, violência ol exploração sexual a prioridade no atendimento psicológico na rede pública de saúde do estado de Roraima.
 
-Ad.2''VETADO
+O GOVERNADOR DO ESTADO DE RORAIMA: Faço saber que a Assembleia Legislativa aprovou e eu sanciono a seguinte Lei:
 
-Art. 3' Esta lei entrará em vigor na data de suapublicação
+**Art. 1º** Fica assegurada às crianças e aos adolescentes que, comprovadamente, tenham sido vítimas de abuso, violência ou exploração sexual a prioridade no atendimento psicológico em toda a rede pública de saúde do estado de Roraima.
 
-Palácio Senador Hélio Campos/RR, 16 de dezembro de 2024
+**Parágrafo único.** A comprovação do abuso ou da exploração sexual de que trata o caput deve ser feita através de laudo médico ou laudo pericial.
 
-(assinatura eletrânicct) ANTONIO DENARIUM Governador do Estado de Roraima
+**Art. 2°** VETADO.
 
-Documento assinado eletronicamente por Antonio Denarium, Governador do Estado de Roraima, em 16/12/2024, às 10:19, confomle Art. 5', Xlll, "b", do DecrelEoN' 27.971-E/2019
+**Art. 3º** Esta lei entrará em vigor na data de sua publicação.
 
-A autenticidade do documento pode ser conferida no endereço !ÜiZâ;ZZsg!:rcsex:!zdalllg1111gu informando o código verificados 1:5588436e o código CRC9AAA39A6.
+Palácio Senador Hélio Campos/RR, 16 de dezembro de 2024.
 
-!3101.0002985/2024.42 !5659217v2
+(assinatura eletrônica) ANTONIO DENARIUM
 
-1/1 https://sei. rr.gov.br/se i/controlado r.php?acao=d ocumenta.i mprimir.web&acao.erige m=a rvore.vis ualiza r&iddocu men to=1 72 12597&infra.riste m .
+Governador do Estado de Roraima
 
-@#l$igXI ASSEMBLEIA i.EGlsi,ATavA DO ESTADO DE aORAihaA lil:'11 Roraima
+sei! Porain, as 6 2024 109, por mt At. 9 Xii, o trado 0 237d 2019. assinatura eletrónica
 
-CONSIDERANDO que o veto parcial aposto à Lei n. 2.078, de 16 de dezetnbro de 2024, foi rejeitado na sessãoordinária de I' de abril de 2025, PUBLIQUEM-SE os dispositivos votados, conforme art. 43, $ 8', da Constituição Estadual de Roraima.
+A autenticidade do documento pode ser conferida no endereço https://sei.rr.gov.br/autenticar informando o código verificador 15588436 e o código CRC 9AAA39A6.
+
+13101.0002985/2024.42 15659217v2
+
+https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=17212597&infra\_sistem... 1/1
+
+ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA (fil Roraima
+
+CONSIDERANDO que o veto parcial aposto à Lei n. 2.078, de 16 de dezembro de 2024, foi rejeitado na sessão ordinária de 1° de abril de 2025, PUBLIQUEM-SE os dispositivos vetados, conforme art. 43, § 8°, da Constituição Estadual de Roraima.
 
 LEI N. 2.078, DE 16 DE DEZEMBRO DE 2024
 
-Partesvetadasda Lei n. 2.078,de 16 de dezembro de 2024, que assegura às crianças e aos adolescentes que, comprovadamente, por meio de laudo médico ou pericial, tenham sido vítimas de abuso, violência ou exploraçãosexual a prioridade no atendimento psicológico na rede pública de
+Partes vetadas da Lei n. 2.078, de 16 de dezembro de 2024, que assegura às crianças e aos adolescentes que, comprovadamente, por meio de laudo médico ou pericial, tenham sido vítimas de abuso, violência ou exploração sexual a prioridade atendimento psicológico na rede pública de saúde do estado de Roraima.
 
-O PRESIDENTEDA ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA, nos termos do $ 8' do art. 43 da Constituição Estadual, promulga:
+O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA, nos termos do § 8° do art. 43 da Constituição Estadual, promulga:
 
-Art. I' O artigo2' daLei n 2.078, de 16 de dezembrode 2024, passaa vigorar com a seguinte redação:
+**Art. 1°** O artigo 2º da Lei n. 2.078, de 16 de dezembro de 2024, passa a vigorar com a seguinte redação:
 
-Art. 2' O Poder Executivo poderá regulamentar a presente lei, estabelecendo todos os aspectosnecessáriospara a sua efetiva aplicação.
+**Art. 2°** O Poder Executivo poderá regulamentar a presente lei, estabelecendo todos os aspectos necessários para a sua efetiva aplicação.
 
-Pa[ácio Antânio Augusto Martins, ] ] de abria de 2025
+Palácio Antônio Augusto Martins, 11 de abril de 2025.
 
-Praça do Centro Cívico, 202 Centro CEP 69301-380 -- Boa Vista -- Roraima Brasíl. Fone(95) 4009-5500/5501 ALE-RR na intemet: httDs://al.rr.!ea.br/.
+SOLDADO SAMPAIO
+
+Presidente da Assem cia Legislativa do Estado de Roraima
+
+Praça do Centro Cívico, 202 - Centro - CEP 69301-380 - Boa Vista - Roraima - Brasil. Fone (95) 4009-5500/5501. ALE-RR na internet: https://al.rr.leg.br/

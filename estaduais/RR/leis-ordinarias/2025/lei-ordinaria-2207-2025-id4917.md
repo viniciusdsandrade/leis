@@ -13,52 +13,68 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.207, de 13 de maio de 2025
 
-13/05/25,18:51 SEI/GRR - 17475841 - Lei Ordinária
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Estado de Roraima 'Amazónia: património dos brasileiros"
+13/05/25, 18:51 SEI/GRR - 17475841 - Lei Ordinária
 
-LEI N' 2.207,DE 13DE MAIO DE 2025 Institui a Semana dos Povos Indígenas no estado de Roraima
+Estado de Roraima
 
-0 G0'\rEjiNADOR DO ESTADODE RORAIMA Faço saber que a Assembleia Legislativa aprovou e eu sanciona a seguinte Lei
+"Amazônia: patrimônio dos brasileiros"
 
-AJt. I' Fica instituídano estadode Roraimaa Semana dos Povos Indígenas, a ser comemorada, anualmente, na semana do dia 19 de abril.
+LEI N° 2.207, DE 13 DE MAIO DE 2025.
 
-Ad.2''VETADO
+Institui a Semana dos Povos Indígenas no estado de Roraima.
 
-Art. 3' Do conjunto de manifestaçõesculturais e artísticas deverão participar as escolas da rede estadualde ensino, bem como a rádio e a televisão educativa com divulgação e cobertura dos eventose apresentaçãode documentários.
+O GOVERNADOR DO ESTADO DE RORAIMA:
 
-Ad.4'VET.ADO
+Faço saber que a Assembleia Legislativa aprovou e eu sanciono a seguinte Lei:
 
-Art. 5' O Poder Executivo regulamentará esta lei
+**Art. 1º** Fica instituída no estado de Roraima a Semana dos Povos Indígenas, a ser comemorada, anualmente, na semana do dia 19 de abril.
 
-Art. 6' Esta lei entrará em vigor na data de sua publicação
+**Art. 2°** VETADO
 
-Palácio Senador Hélio Campos/RR, 13 de maio de 2025
+**Art. 3º** Do conjunto de manifestações culturais e artísticas deverão participar as escolas da rede estadual de ensino, bem como a rádio e a televisão educativa com divulgação e cobertura dos eventos e apresentação de documentários.
 
-(msinatura eteü'única) ANTONIO DENARIUM Governadordo Estadode Roraima
+**Art. 4°** VETADO
 
-Documento assinadoeletronicamentepor Antonio Denarium, Governador do Estado de Roraima, em 13/05/2025,às 18:21, confomie Art. 5', Xlll, "b", do DecretoN' 27.971-E/2019
+**Art. 5°** O Poder Executivo regulamentará esta lei.
 
-A autenticidade do documento pode ser conferida no endereço b!!ilg;ZZ$g!:a:ga)c:l21ZalJl9x311sel infomiando o código veriHicador 174=52573e o código CRC 74BF8235. '
+**Art. 6°** Esta lei entrará em vigor na data de sua publicação.
+
+Palácio Senador Hélio Campos/RR, 13 de maio de 2025.
+
+(assinatura eletrônica) ANTONIO DENARIUM
+
+Governador do Estado de Roraima
+
+sei! a Documento assinado eletronicamente por Antonio Denarium, Governador do Estado de assinatura Roraima, em 13/05/2025, às 18:21, conforme Art. 5°, XIII, "b", do Decreto N° 27.971-E/2019. eletrónica
+
+A autenticidade do documento pode ser conferida no endereço https://sei.rr.gov.br/autenticar informando o código verificador 17452573 e o código CRC 74BF8235.
 
 13101.0001162/2025.81 17475841v2
 
-https://sei.rr.gov.br/sei/controlador.php?acao:documento.imprimir..web&acao.arigem=arvore.visualizar&iddocumento=191 82360&infta distem. 1/1
+https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=19182360&infra\_sistem... 1/1
 
-@ l$1hU ASSEMBLEIA LECiSLAnVA no ESTADO OE ROaAiMA lilllilnomlma CONSIDERANDO que o veto parcial aposto à Lei n. 2.207, de 13 de maio de 2025, foi rdeitado na sessãoordinária de 10 de junho de 2025, PUBLIQUEM-SE,os dispositivos votados, conforme art. 43, $ 8', da Constituição Estadual de Roraima.
+ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA Izl Roraima Assembleia Legislativa •a socaria
+
+CONSIDERANDO que o veto parcial aposto à Lei n. 2.207, de 13 de maio de 2025, foi rejeitado na sessão ordinária de 10 de junho de 2025, PUBLIQUEM-SE os dispositivos vetados, conforme art. 43, § 8°, da Constituição Estadual de Roraima.
 
 LEI N. 2.207, DE 13 DE MAIO DE 2025
 
-Partes vetadas da Lei n. ;1.207,de 13 de maio de 2025, que institui a Semanados Povos Indígenas no estado de Roraima.
+Partes vetadas da Lei n. 2.207, de 13 de maio de 2025, que institui a Semana dos Povos Indígenas no estado de Roraima.
 
-O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA DO ESTADO ])E RORAIMA, nos termos do $ 8' do art. 43 da Constituição Estadual, promulga:
+O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA, nos termos do § 8º do art. 43 da Constituição Estadual, promulga:
 
-Art. I' Os artigos2' e 4' da Lei n. 2.207, de 13 de maio de 2025, passama vigorar com a seguinte redação:
+**Art. 1°** Os artigos 2° e 4º da Lei n. 2.207, de 13 de maio de 2025, passam a vigorar com a seguinte redação:
 
-Art. 2' A Secretaria de Cultura e Turismo - Secult, na semana do dia 19 de abril, promoverá a divulgação da cultura dos povos indígenas que habitam e habitaram o Brasil, difundindo entre outros aspectos, suas origens; conflitos; efeitos sofridos pela colonização e ocupaçãodas suasterrasl; seus mártires; contribuição na formação e desenvolvimento de nosso país:;situação atual dos povos e seus descendentes, através de programação a ser elaborada por representantesdos povos indígenas do país e por especialistas:do governo. .]
+**Art. 2º** A Secretaria de Cultura e Turismo - Secult, na semana do dia 19 de abril, promoverá a divulgação da cultura dos povos indígenas que habitam e habitaram o Brasil, difundindo entre outros aspectos, suas origens; conflitos; efeitos sofridos pela colonização e ocupação das suas terras; seus mártires; contribuição na formação e desenvolvimento de nosso país; situação atual dos povos e seus descendentes, através de programação a ser elaborada por representantes dos povos indígenas do país e por especialistas do governo. [...]
 
-Art. 4' As despesasdecorrentes da aplicação desta Lei con'farãoà conta de dotações próprias consignadas no Orçamento, suplementadas, se necessário, nos termos da legislação em vigor.
+**Art. 4º** As despesas decorrentes da aplicação desta Lei correrão à conta de dotações próprias consignadas no Orçamento, suplementadas, se necessário, nos termos da legislação em vigor.
 
-Palácio Antânio Augusto Martins, 30 de junho de 2025
+Palácio Antônio Augusto Martins, 30 de junho de 2025.
 
-Boa Vista Roraima -- Brasíl. Fone (ç)5) 4009-5500/5501 ALE-RR na intemet: b!!p$;#aLu:!gg.blZ.
+Deputado Estadual dual SOLDADO SAMPAIO
+
+Presidente da Assembleia Legislativa do Estado de Roraima
+
+Praça do Centro Cívico, 202 - Centro - CEP 69301-380 - Boa Vista - Roraima - Brasil. Fone (95) 4009-5500/5501. ALE-RR na internet: https://al.rr.leg.br/.

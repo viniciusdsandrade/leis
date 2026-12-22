@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 143, de 06 de agosto de 1996
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 <^J O^0o. C1 £ /^6
 
 nnr^iiii ii iii t u ii

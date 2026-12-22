@@ -13,26 +13,28 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.333, de 02 de março de 2026
 
-Estado de Roraima 'Àinazõnia: património dos brasileiros" LE[ N' 2.333, D]C2 DE MARÇO DE 2026
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Institui o Dia do Técnico Judiciário no âmbito do estado de Roraima
+LEI N° 2.333, DE 2 DE MARÇO DE 2026.
 
-r''-
+Institui o Dia do Técnico Judiciário no âmbito do estado de Roraima.
 
-O GOVERNADOR DO ESTADO DE RORAIMA: Faço saber que a Assembleia Legislativa aprovou e eu sanciono a segui:nteLei
+O GOVERNADOR DO ESTADO DE RORAIMA:
 
-Art. I' Fica instituído o dia do Técnico Judiciário, no âmbito do estadode Roraiina, ater comemorado, anualmente, no dia 7 de março, como forma de reconhecer e valorizar o triãbalho exercido $êla categoria.
+Faço saber que a Assembleia Legislativa aprovou e eu sanciono a seguinte Lei:
 
-Art. 2' Esta lei entra em vigor na data de sua publicação. W
+**Art. 1°** Fica instituído o dia do Técnico Judiciário, no âmbito do estado de Roraima, afser comemorado, anualmente, no dia 7 de março, como forma de reconhecer e valorizar o trabalho exercido pela categoria.
 
-Palácio Senador Hélio Campos/RR, 2 de ]narço de 2026. J
+**Art. 2°** Esta lei entra em vigor na data de sua publicação.
 
-g !:=
+Palácio Senador Hélio Campos/RR, 2 de março de 2026.
 
-(assinatura eletrõnica) ANTONIO DENARIUM Govemador do Estado de Roraima
+(assinatura eletrônica) ANTONIO DENARIUM
 
-Documentoassinadoeletronicamente por Antonio Denarium, Governadoirdo Estado de Roraima, em 02/03/2026, às 20:52, confomie Art. 5', Xlll, "b", do Decreto N' 27.971-E/2019
+Governador do Estado de Roraima
 
-A autenticidade do documento pode ser conferida no endereçojlU12S;ZZSe!:n-:go)!:bdail!€1111ça. informando o código veriâlcador 21123871 e o código CRC 5833E619.
+sei! 8 Documento assinado eletronicamente por Antonio Denarium, Governador do Estado de assinatura Roraima, em 02/03/2026, às 20:52, conforme Art. 5º, XIII, "b", do Decreto N° 27.971-E/2019. eletrónica
 
-!3101.0000298/2026.54 21352910v2
+A autenticidade do documento pode ser conferida no endereço https://sei.rr.gov.br/autenticar informando o código verificador 21123871 e O código CRC 5833E619.
+
+13101.0000298/2026.54 21352910v2

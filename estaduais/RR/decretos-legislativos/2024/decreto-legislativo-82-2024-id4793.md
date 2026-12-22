@@ -13,22 +13,28 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 82, de 18 de dezembro de 2024
 
-@ Ç$ MBLEIA LEGISLATIVA DO ESTADO DE RORAIMA Ê=;D!$gêg@
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-DECjtETOLEGISLATIVON.082/2024
+ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA Asembleia Leitei
 
-Declara de utilidade pública a Associaçãode Pescadores Artesanais e Aquicultores do Estado de Roraima.
+DECRETO LEGISLATIVO N. 082/2024
 
-A ASSEMBLEIA LEGISLATIVA DO ESTADO DE ROjiAIMA êtz saber que o Plenário aprovou e eu, presidente da Assembleia Legislativa, promulgo o seê;uintedecreto legislativo:
+Declara de utilidade pública a Associação de Pescadores Artesanais e Aquicultores do Estado de Roraima.
 
-Art. I' Fica declarada de utilidade pública, nos termos da Lei Estadual n. 050, de 12 de novembro de 1993, e sua alteração, a Associação de PescadoresArtesanais e Aquicultores do Estadode Roraima,inscritano CNPJn. 07.383.916/0001-17, associação ])rivadae sem finslucrativos.
+A ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA faz saber que o Plenário aprovou e eu, presidente da Assembleia Legislativa, promulgo o seguinte decreto legislativo:
 
-**Parágrafo único.** A entidade a que se refere o caput deste artigo são asseguradosos direitos e vantagens da legislação vigente.
+**Art. 1°** Fica declarada de utilidade pública, nos termos da Lei Estadual n. 050, de 12 de novembro de 1993, e sua alteração, a Associação de Pescadores Artesanais e Aquicultores do Estado de Roraima, inscrita no CNPJ n. 07.383.916/0001-17, associação privada e sem fins lucrativos.
 
-Art. 2' Este decreto legislativo entre em vigor na data de sua publicação
+**Parágrafo único.** A entidade a que se refere o caput deste artigo são assegurados os direitos e vantagens da legislação vigente.
 
-Palácio Antânio Augusto Martins, 18 de dezembro de 2024
+**Art. 2°** Este decreto legislativo entre em vigor na data de sua publicação.
 
-FRANCISCO DOS l Assinado de forma SANTOS Àdigital por FRANCISCO SAMPAI0:68371 764 DOS SANTOS 200 :/: SAMPAI0:68371764200 Deputado Estadual SOLDADO SAMPAIO Presidenteda Assembleia Legislativa do Estado de Roraima
+Palácio Antônio Augusto Martins, 18 de dezembro de 2024.
 
-Praçado Centro Cívico, 202 -- Centro -- CEP 69301-380 Boa Vista-- Roraima -- Brasil. Fine (95) 4009-5500/5501 ALE-RR na internet: https://al.rr.leg,br/.
+FRANCISCO DOS Assinado de forma SANTOS digital por FRANCISCO SAMPAIO 68371764 DOS SANTOS SAMPAIO 68371754200
+
+Deputado Estadual SOLDADO SAMPAIO
+
+Presidente da Assembleia Legislativa do Estado de Roraima
+
+Praça do Centro Cívico, 202 - Centro - CEP 69301-380 - Boa Vista - Roraima - Brasil. Fone (95) 4009-5500/5501. ALE-RR na internet: https://al.rr.leg.br/

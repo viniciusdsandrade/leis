@@ -13,34 +13,68 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.303, de 31 de dezembro de 2025
 
-3Q/12f2G2$,]g:'t$ $EÊ/GRR - 2C851 898 - Lo{Ordinária
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Estado de Roraima "Ámazõnia:património caosbrasileiros"
+• 30/12/2025, 19:16 SEI/GRR - 20651898 - Lei Ordinária
 
-LEI m'33 aS , OE3x nE DOZE»IRRA ox 202s. Altera Q Ã,ilesa íí da l.ei n' 622. d 2õ de d$zêHb dc 2987, düTabeia ãe Vedemen c$ d$ Cargos em Conlksãü, específicos da Swrerarlõ de Estado da Educação e Desperte - SEED. que ocupam hnçào gratiÊlcada nas Escolas da Rede Pública Estadual de Ensino
+Estado de Roraima "Amazônia: patrimônio dos brasileiros"
 
-O GOVERNADOR DO ESTADO DE RORAIMA Faço saber que a Assemblc;a Legislativa aprovou e eu sanciona a seguinte Lei
+LEI N° 2303, DE 31 DE DEZEMBRO DE 2025.
 
-Art. I' O Anexo i! da Lei n' 622, de 20 de dezembro de 2007, passa a vigorar conforme Anexa único desta L©{.
+Altera o Anexo II da Lei n° 622, de 20 de dezembro de 2007, da Tabela de Vencimentos dos Cargos em Comissão, específicos da Secretaria de Estado da Educação e Desporto - SEED. que ocupam função gratificada nas Escolas da Rede Pública Estadual de Ensino.
 
-Art. 2' Acrescenta os aíts.5'- A ao 5'- C na Lei n. 622,de 20 dedezembro de 2007,quepassará a vigoiw' com a seguinte relação:
+O GOVERNADOR DO ESTADO DE RORAIMA:
 
-Aít. 5'-A Os praâssionais da educação designados pam o exercício das funções dc ges(or de unidade escolar,gestor de centra de CM{ROproãissiona!,coordenador pedagógico e demais cargos conejatos de natweza técnica-pedagógicadevaão paRiçipu, anualmente,dc cursos de cüpacitação ou apeMeiçoamentoQa área de Gestão Escola e Práticas Pedagógicas. cromo\tidos ou Teçotecidos pela Süçretada de Estada da Educação e Dcspano ' Seed. cam condição para Q exeKíciõ c & p nnanência na cargo. Aa. 5'-B A conclusão, com aprovçitatn o saíisíbtõrio, dos cursos de que trãu o artigo anterior çonsti írá requisita obrigatóHopara pemlanênc:iado sewidor nas íiinções mencionadas,observadosos critérios e prazos estabelecidos; peia Smreiaria de Estadada Educação c Desporto - Seed. An. 5'-C Campçte à Secretaria de Estada da Educação e Desporto ' SEED: { - planear. organizei e promover. anualmente, cursos de -;apacitação e aperfeiça3mçnta voltados aos gestores escolares, coordenadora pedagó!;ecose demais p:anssionais Gane aias;
+Faço saber que a Assembleia Legislativa aprovou e eu sanciono a seguinte Lei:
 
-11- acompünllare avaliar os resultados das fümiações, 'ficando à melhoria d gestão educacional e das práticas pedagógicas; 111- de$nir critérios de ceüiülcação, avaliação e aproveitamento dos participantes;
+**Art. 1°** O Anexo II da Lei n° 622, de 20 de dezembro de 2007, passa a vigorar conforme Anexo Único desta Lei.
 
-IV - regulamenta. mediante ato ptóptio, conteúdos.cargíushorárias e alüdalÊdades des íarmações previstas nesta Lei." (NR)
+**Art. 2º** Acrescenta os arts. 5°- A ao 5°- C na Lei n. 622, de 20 de dezembro de 2007, que passará a vigorar com a seguinte redação:
 
-Art. 3' Esta Lei entra em vigor na daü de $ua publicação
+"Ar. 5º.A Os profissionais da educação designados para o exercício das funções de gestor de unidade escolar, gestor de centro de ensino profissional, coordenador pedagógico e demais cargos correlatos de natireza técnico-pedagógica deverão participar, anualmente, de cursos
 
-Governador da Estada de Roraima
+promovidos ou reconhecidos peia Secretaria de Estado da Educação e Desporto - Secd. como condição para o exercício e a permanência no cargo.
 
-ANEXOúNICO
+**Art. 5°-B** A conclusão, com aproveitamento satisfatório, dos cursos de que trata o artigo anterior constituirá requisito obrigatório para permanência do servidor nas funções mencionadas, observados os critérios e prazos estabelecidos pela Secretaria de Estado da Educação e Desporto - Seed. Ar. 5°-C Compete à Secretaria de Estado da Educação e Desporto - SEED:
 
-NÍVEL/liEFEtiÊNCIA DE \<AG.ét$ COM A PROPOSTA
+1 - planejar, organizar e promover, anualmente, cursos de capacitação e aperfeiçoament
 
-CNEED! Auditor de Controle da Reãc de bnsmo
+obrados os pessores essores, coordomadore pedagogios e demeis profissioneis
 
-CNE€91X .......L........:)t.=:u 1/2 fj. &., /P ''\: /. "-Aia A nt,n?n..aó= üci tmpntn imnrii'ruir web&aGüo oriqem=awote.üsuallz &id.daclm\Rntop22392763&infra.s#sicm.
+I - acompanhar e avaliar os resultados das formações, visando à melhoria da gestão educacional e das práticas pedagógicas
 
-3C1;12f2Q2$\* 19=]8 $EI/GRR - 2Q$$18$8 « Lei Ordinária
+III - definir critérios de certificação, avaliação e aproveitamento dos participantes;
+
+IV - regulamentar, mediante ato próprio, conteúdos, cargas horárias e modalidades das formações previstas nesta Lei." (NR)
+
+**Art. 3°** Esta Lei entra em vigor na data de sua publicação.
+
+Palácio Senador Hélio CampoeRR, 31 de dezembro-de 202-
+
+(assinatura eletrónica) ANTONIO DENARIUM
+
+Governador do Estado de Roraima
+
+ANEXO ÚNICO
+
+|  |  | TOTAL | VALOR MENSAL |
+|---|---|---|---|
+| NÍVEL/ REFERÊNCIA | CARGO |  | DE VAGAS COM A PROPOSTA |
+| CNEED 1 | Gerente de Informação Educacional |  | R$ 5.599,48 |
+| CNEED I | Auditor de Controle da Rede de Ensino |  | R$ 5.599,48 |
+| CNEED 1 | Gestor de Centro de Educação Profissional |  | R$ 5.599,48 |
+| CNEED I | Gestor de Escola de Grande Porte | 36 | R$ 5,599,48 |
+| CNEED II | Gerente de Centro de Educação Profissional |  | R$ 4.479,59 |
+|  | trimailmentenador ehn aran= demento imorimir webdacao origem=arvore_visuallzardio_documanto-22592763&infra_sistem... |  | 1/2 |
+
+| 30/12/2025, 19:16 | SEI/GRR - 20651898 - Lei Ordinária |  |  |
+|---|---|---|---|
+| CNEED II | Gestor de Escola de Médio Porte | 106 | R$ 4.479,59 |
+| CNEED III | Gestor de Escola de Pequeno Porte | 101 | R$ 3.359,70 |
+| CNEED III | Coordenador Pedagógico | 284 | R$ 3.359,70 |
+| CNEED III | Gerente de Escrituração Escolar - Escola de Grande Porte | 33 | R$ 3.359,70 |
+| CNEED IV | Gerente de Escrituração Escolar - Escola de Médio Porte | 98 | R$ 2.687,75 |
+| CNEED IV | Inspetor de Controle da Rede de Ensino | 4 | R$ 2.687,75 |
+| CNEED V | Gerente de Escrituração Escolar - Escola de Pequeno Porte | 53 | R$ 2.396,57 |
+| CNEED V | Gestor de Centro de Atendimento à Educação Especial | 6 | R$289637 |
+| 17101.028118/2025.23 |  |  | 20 51898v3 |

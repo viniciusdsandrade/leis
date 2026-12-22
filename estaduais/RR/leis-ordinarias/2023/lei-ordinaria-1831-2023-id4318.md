@@ -13,22 +13,28 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 1.831, de 07 de junho de 2023
 
-ASSEMBI.EiA LEGiSLATivA DOESTADO DZRORAiMAn .:iÍI nora rna
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEIN'1.831,DE07DEJUNllO DE2023
+LEI N° 1.831, DE 07 DE JUNHO DE 2023
 
-Altera a Lei N' 1.186de 30 de Maio de 2017, que Institui a Política Estadual de Proteção dos ])ireitos da Pessoa com Transtorno do Espectro Autista (TEA), para incluir como permanenteo caráter do laudo que diagnostiqueo Transtorno do Espectro Autista.
+Altera a Lei N° 1.186 de 30 de Maio de 2017, que Institui a Política Estadual de Proteção dos Direitos da Pessoa com Transtorno do Espectro Autista (TEA), para incluir como permanente o caráter do laudo que diagnostique o Transtorno do Espectro Autista.
 
-Façosaberquea ASSEMBLEIA LEG]SLAT]VA DO ESTAI)O DE RORAIMA aprovou, o Governador do Estado de Roraima, nos termos do $ 4' do art. 43 da Constituição Estadual sancionou, e eu, Soldado Sampaio, Presidente da Assembleia Legislativa, promulgo a seguinte lei :
+Faço saber que a ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA aprovou, o Governador do Estado de Roraima, nos termos do § 4° do art. 43 da Constituição Estadual sancionou, e eu, Soldado Sampaio, Presidente da Assembleia Legislativa, promulgo a seguinte lei:
 
-Art. I' O art. I' da Lei n' 1.186, de 30 de maio de 2017, passaa vigorar acrescidodo seguinte $ 3':
+**Art. 1°** O art. 1º da Lei n° 1.186, de 30 de maio de 2017, passa a vigorar acrescido do seguinte § 3:
 
-AN.I'
+Art. 1°.....
 
-$ 3' O Laudo Médico Pericial que atestao Transtomo do Espectro Autista - TEA terá prazo de validade indeterminado.(AC)
+**§ 3º** O Laudo Médico Pericial que atesta o Transtorno do Espectro Autista - TEA terá prazo de validade indeterminado. (AC)
 
-Art. 2' Esta Lei entra em vigor na data de sua publicação
+**Art. 2°** Esta Lei entra em vigor na data de sua publicação.
 
-Palácio Antânio Augusto Mastins, 07 de junho de 2023
+Palácio Antônio Augusto Martins, 07 de junho de 2023.
 
-Praça do Centro Cívico, 202 Centro -- Fone (95) 3623-1 395 -- Telefax (95) 3224-7777 CEP 69309-380 Boa Vista -- Roraima -- Brasil -- ALE na Intemet: Www:a!:n.:!gz,l2r
+Deputado Estadual SOLDADO SAMPAIO
+
+Presidente da Assembleia L dislativa do Estado de Roraima
+
+Praça do Centro Cívico, 202 - Centro - Fone (95) 3623-1395 - Telefax (95) 3224-7777 - CEP 69309-380
+
+Boa Vista - Roraima - Brasil - ALE na Internet: www.al.rr.leg.br

@@ -13,28 +13,44 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 1.556, de 23 de novembro de 2021
 
-Roraíma Assembleia Legislativa O Pode r do Pwo
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI N' 1.556,DE 23 DE NOVEMBRO DE 2021 Dispõe sobre o direito de toda mulher à investigação, ao exame genético que detecta a trombofilia e ao respectivotratamento,quando da prescriçãode reposiçãohormonal,na rede pública de saúdedo Estado de Roraima, e dá outras providências.
++1ll
 
-A ASSEMBLEIA LEGISLATlyA DO ESTADO DE RORAIMA promulga
+Roraima Assembleia Legislativa
 
-Art. I' Toda mulher usuária da redede saúdepública do Estadode Roraima terá direito à investigação, ao exame que detecta a trombofllia e ao respectivo tratamento, nas seguintes situações: 1 - como condição para a primeira prescrição do uso de medicamentos anticoncepcionais; 11- no início do pré-natal;
+•O foder do Peru
 
-111- como condição para a primeira prescrição do uso de reposição hormonal.
+LEI N° 1.556, DE 23 DE NOVEMBRO DE 2021
 
-**Parágrafo único.** A investigação deverá começar na primeira consulta com o obstetra ou ginecologista e deverápermitir ao profissional conhecero histórico familiar da paciente, particularmente, investigação em relação a parentes de primeiro grau com trombose ou gravidez com complicações e outros fatores hereditários.
+Dispõe sobre o direito de toda mulher à investigação, ao exame genético que detecta a trombofilia e ao respectivo tratamento, quando da prescrição de reposição hormonal, na rede pública de saúde do Estado de Roraima, e dá outras providências.
 
-Art. 2' Para fins desta lei, a trombofilia se caracteriza por promover alterações na coagulação sanguínea que resultam em um maior risco para trombose e se divide em dois grupos: adquirida e hereditária.
+A ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA promulga:
 
-Art. 3' O poder público estadualdeverá informar a toda mulher abrangidapela presentelei, atendida pelo SUS, de fonna clara, precisa e objetiva, a respeito dos riscos e do tratamento necessário.
+**Art. 1°** Toda mulher usuária da rede de saúde pública do Estado de Roraima terá direito à investigação, ao exame que detecta a trombofilia e ao respectivo tratamento, nas seguintes situações:
 
-Art. 4' As despesasdecorrentes da execução desta lei correrão por conta das dotações orçamentárias próprias, suplementadas se necessário.
+1 - como condição para a primeira prescrição do uso de medicamentos anticoncepcionais;
 
-Art. 5' O Poder Executivo poderá regulamentar esta lei no que couber.
+II - no início do pré-natal;
 
-Art. 6' Esta lei entra em vigor na data de sua publicação.
+III - como condição para a primeira prescrição do uso de reposição hormonal.
 
-Palácio Antõnio Martins, 23 de novembro de 2021
+**Parágrafo único.** A investigação deverá começar na primeira consulta com o obstetra ou ginecologista e deverá permitir ao profissional conhecer o histórico familiar da paciente, particularmente, investigação em relação a parentes de primeiro grau com trombose ou gravidez com complicações e outros fatores hereditários.
 
-Praçado Centro Cívico, 202 Centro CEP 69301-380 Boa Vista Roraima-- Brasil. Pane (95) 4009-5500/5501 ALE-RR na intemet: !!!!p$;//31:rr:!9a:l2d
+**Art. 2°** Para fins desta lei, a trombofilia se caracteriza por promover alterações na coagulação sanguínea que resultam em um maior risco para trombose e se divide em dois grupos: adquirida e hereditária.
+
+**Art. 3º** O poder público estadual deverá informar a toda mulher abrangida pela presente lei, atendida pelo SUS, de forma clara, precisa e objetiva, a respeito dos riscos e do tratamento necessário.
+
+**Art. 4º** As despesas decorrentes da execução desta lei correrão por conta das dotações orçamentárias próprias, suplementadas se necessário.
+
+**Art. 5º** O Poder Executivo poderá regulamentar esta lei no que couber.
+
+**Art. 6°** Esta lei entra em vigor na data de sua publicação.
+
+Palácio Antônio Martins, 23 de novembro de 2021.
+
+Deputado Estadyz SOLDADO SAMPAIO
+
+Presidente da Assemblola Legislativa do Estado de Roraima
+
+Praça do Centro Cívico, 202 - Centro - CEP 69301-380 - Boa Vista - Roraima - Brasil. Fone (95) 4009-5500/5501. ALE-RR na internet: https://al.rr.leg.br/.

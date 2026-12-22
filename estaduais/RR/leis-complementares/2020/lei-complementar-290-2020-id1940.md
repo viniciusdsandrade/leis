@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 290, de 19 de março de 2020
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 19/03/2020 SEI/GRR - 0090339 - Lei Complementar
 
 =:( :É,Fl:: Estado de Roraima 'Amazâitia: património dos brasileiros"

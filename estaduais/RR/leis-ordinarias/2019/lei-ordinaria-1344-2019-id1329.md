@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 1.344, de 11 de outubro de 2019
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 LEI N' 1.344DE // DE OUTUBRO DE 2019
 
 Dispõe sobre a revisão dos vencimentose proventos dos servidores públicos ativos e inativos da Assembleia Legislativa do Estado de Roraima.

@@ -13,18 +13,22 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 1.712, de 21 de julho de 2022
 
-Roraima Assembleia Legislativa O Pc>der do Pago
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEIN'1.712,DE2]DEJULHO DE2022
+LEI N° 1.712, DE 21 DE JULHO DE 2022
 
-Institui o dia 21 de setembrocomoo Dia da Conscientização sobre o Capacitismo no estado de Roraima e dá outras providências.
+Institui o dia 21 de setembro como o Dia da Conscientização sobre o Capacitismo no estado de Roraima e dá outras providências.
 
-A ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA promulga
+A ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA promulga:
 
-Art. I' Esta lei institui o Dia Estadual de Conscientização sobre o Capacitismo, a ser celebrado anualmente no dia 21 de setembro.
+**Art. 1°** Esta lei institui o Dia Estadual de Conscientização sobre o Capacitismo, a ser celebrado anualmente no dia 21 de setembro.
 
-Art. 2' Esta lei entra em vigor na data de sua publicação
+**Art. 2°** Esta lei entra em vigor na data de sua publicação.
 
-Palácio Antânio Martins, 21 de julho de 2022
+Palácio Antônio Martins, 21 de julho de 2022.
 
-Praça do Centro Cívico, 202 Centro -- CEP 69301-380 Boa Vista Roraima -- Brasil. Fine (95) 4009-5500/5501 ALE-RR na intemet: httos://al.rr.leg.br/.
+Deputado Estadual St Deputado Estadual SOLDADO SAMPAIO
+
+Presidente da Assembleia Legislativa do Estado de Roraima
+
+Praça do Centro Cívico, 202 - Centro - CEP 69301-380 - Boa Vista - Roraima - Brasil. Fone (95) 4009-5500/5501. ALE-RR na internet: https://al.rr.leg.br/.

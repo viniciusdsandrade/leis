@@ -13,48 +13,60 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 1.950, de 08 de março de 2024
 
-Estado de Roraima Amazânia: património dos brasileiros"
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI N9 1.950, DE 8 DE MARÇO DE 2024
+Estado de Roraima
+
+"Amazônia: patrimônio dos brasileiros"
+
+LEI Nº 1.950, DE 8 DE MARÇO DE 2024.
 
 Regulamenta a oferta de serviços do tipo couvert artístico no Estado de Roraima e dá outras providências.
 
-O GOVERNADORDO ESTADODERORAIMA: Faço saber que a Assembleia Legislativa aprovou e eu sanciono a seguinte Lei:
+O GOVERNADOR DO ESTADO DE RORAIMA:
 
-Art. le No âmbito do Estado de Roraima, os estabelecimentos comerciais do tipo restaurantes, lanchonetes, bares e seus congêneres que oferecem serviços de couvert artístico deverão fixar, em local de visível acesso ao consumidor, a descrição clara do preço pago a mais pelo serviço.
+Faço saber que a Assembleia Legislativa aprovou e eu sanciono a seguinte Lei:
 
-$ 1e Paraos fins desta Lei, entende-secomo couvert artbtico a taxa pré-estabelecidaque o cliente paga pelas apresentaçõesartbticas, ao vivo, de qualquer natureza.
+**Art. 1º** No âmbito do Estado de Roraima, os estabelecimentos comerciais do tipo restaurantes, lanchonetes, bares e seus congêneres que oferecem serviços de couvert artístico deverão fixar, em local de visível acesso ao consumidor, a descrição clara do preço pago a mais pelo serviço.
 
-$ 2a O aviso colocado pelo estabelecimentodeverá ter as dimensões mínimas de 50 (cinquenta) centímetros de altura e 40 (quarenta) centímetros de largura.
+**§ 1°** Para os fins desta Lei, entende-se como couvert artístico a taxa pré-estabelecida que o cliente paga pelas apresentações artísticas, ao vivo, de qualquer natureza.
 
-$ 3g Em caso de não cumprimento dessa comunicação prévia. 0 consumidor não será obrigado a efetuar o pagamento pelo serviço.
+**§ 2º** O aviso colocado pelo estabelecimento deverá ter as dimensões mínimas de 50 (cinquenta) centímetros de altura e 40 (quarenta) centímetros de largura.
 
-Art. 2e É vedada a cobrança do serviço de couvert artbtico pelos estabelecimentosmencionados no artigo anterior, quando o consumidor estiver em área reservada ou em local onde não possa usufruir integralmente do serviço, incluindo-se a proibição da cobrança pelo fornecimento de música ambiente gravada ou por meio de equipamentos audiovisuais, assim como a transmissão de jogos de futebol, shows e outras atrações artbticas por sistemas de projeção.
+**§ 3°** Em caso de não cumprimento dessa comunicação prévia, o consumidor não será obrigado a efetuar o pagamento pelo serviço.
 
-**Parágrafo único.** O serviço prestado em desconformidadecom o previsto no caput deste artigo não gerará qualquer obrigação de pagamento.
+**Art. 2º** É vedada a cobrança do serviço de couvert artístico pelos estabelecimentos mencionados no artigo anterior, quando o consumidor estiver em área reservada ou em local onde não possa usufruir integralmente do serviço, incluindo-se a proibição da cobrança pelo fornecimento de música ambiente gravada ou por meio de equipamentos audiovisuais, assim como a transmissão de jogos de futebol, shows e outras atrações artísticas por sistemas de projeção.
 
-Art. 3Q É vedada a cobrança de couvert artbtico quando calculado em c ima do valor total da conta.
+**Parágrafo único.** O serviço prestado em desconformidade com o previsto no caput deste artigo não gerará qualquer obrigação de pagamento.
 
-**Art. 4o** O estabelecimento comercialdeverá firmar contrato escrito com o músico ou banda, estabelecendo as obrigações e direitos de ambas as partes, podendo o serviço de estrutura e sonorização ser acordado à parte.
+**Art. 3º** E vedada a cobrança de couvert artístico quando calculado em cima do valor total da conta.
 
-Art. 5e O valor arrecadadodo couvert artbtico durante a apresentação deverá ser repassado integralmente ao artista ou grupo, salvo se já estiver firmado valores nos termos do caput do art. 4e
+loi Minérie PAGA CAMATECCI ATIVO 1000011A 2 9 11 00270004 12 ce d
 
-Art. 6e Ao profissional músico ou responsável por ele indicado fica facultado o acompanhamento e fiscalização da portaria, devendo o estabelecimento, sempre que solicitado, comprovar, mediante documentos, como notas fiscais, registros de entrada, entre outros.
+**Art. 4º** O estabelecimento comercial deverá firmar contrato escrito com o músico ou banda, estabelecendo as obrigações e direitos de ambas as partes, podendo o serviço de estrutura e sonorização ser acordado à parte.
 
-Art. 7P Fica estabelecidaa meia entrada para o couvert artístico nos termos da legislação vigente
+**Art. 5º** O valor arrecadado do couvert artístico durante a apresentação deverá ser repassado integralmente ao artista ou grupo, salvo se ja estiver firmado valores nos termos do caput do art. 4°.
 
-Art. 8g Os órgãos competentes deverão fiscalizar o cumprimento desta Lei, podendo realizar vistorias e aplicar as penalidadescabíVeis.
+**Art. 6º** Ao profissional músico ou responsável por ele indicado fica facultado o acompanhamento e fiscalização da portaria, devendo o estabelecimento, sempre que solicitado, comprovar, mediante documentos, como notas fiscais, registros de entrada, entre outros.
 
-Art. 9e Esta Lei entrará em vigor após decorridos 30 (trinta) dias de sua publicação.
+**Art. 7º** Fica estabelecida a meia entrada para o couvert artístico, nos termos da legislação vigente.
 
-PalácioSenador Hélio Campos/RR, 8 de março de 2024
+**Art. 8º** Os órgãos competentes deverão fiscalizar o cumprimento desta Lei, podendo realizar vistorias e aplicar as penalidades cabíveis.
 
-(assinatura eletrânlca) ANTONIO DENARIUM Governador do Estado de Roraima
+**Art. 9º** Esta Lei entrará em vigor após decorridos 30 (trinta) dias de sua publicação.
 
-€m Documento assinado eletronicamente por Antonio Denarium, Governador do Estado de Roraima, em 08/03/2024,às 16:48, conforme Art. 5e, Xlll, ''b'', do Decreto Ne 27.971-E/2019.
+Palácio Senador Hélio Campos/RR, 8 de março de 2024.
 
-A autenticidadedo documento pode ser conferida no
+(assinatura eletrônica) ANTONIO DENARIUM
 
-W endereço informando o código verificador 11872754 e o código CRC2618D577
+Governador do Estado de Roraima
 
-13101.0000375/2024.12 12002].14v2
+Documento assinado eletronicamente por Antonio sei! a
+
+Denarium, Governador do Estado de Roraima, em 08/03/2024, as assinatura eletrônica 16:48, conforme Art. 5°, XIII, "b", do Decreto N° 27.971-E/2019.
+
+A autenticidade do documento pode ser conferida no endereço https://sei.rr.gov.br/autenticar informando o código verificador 11872754 e o código CRC 2618D577.
+
+13101.0000375/2024.12 12002114v2
+
+lai Minória PACA PALMATA FOISI ATIVO 12002144 CEI 12101 0000275/9021 126e3

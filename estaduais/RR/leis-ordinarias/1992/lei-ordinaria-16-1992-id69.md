@@ -13,17 +13,19 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 16, de 25 de junho de 1992
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 LEI m 16 DE 25 DE JUNHO DE 1992
 
 INSTITUI O FUNDO ESTADUAL DE SAÜDE DA OUTRAS PROVIDÊNCIAS1.
 
 O GOVERNADOR DO ESTADO DE RORAIMA/ FAÇO SABER QUE A Assembléia Legislativa do Estado aprovou e eu sanciono a segjinte LEI:
 
-**Art. 12** - Fica instituído o Fundo Estadual de Saúde - FUNDES/ composto de recursos destinados ao Setor de Saúde do! Estado de roraima/ visando a promoção de ações médicas/ sanitárias/ epidemiológi cas/ hospitalares e de apoio às ações de saúde/ bem como fiscalização às agressões ao meio ambiente/ em articulação com as esferas federal e municipal/ desenvolvidas ou coordenadas pela secretaria estadual de
+**Art. 1º** - Fica instituído o Fundo Estadual de Saúde - FUNDES/ composto de recursos destinados ao Setor de Saúde do! Estado de roraima/ visando a promoção de ações médicas/ sanitárias/ epidemiológi cas/ hospitalares e de apoio às ações de saúde/ bem como fiscalização às agressões ao meio ambiente/ em articulação com as esferas federal e municipal/ desenvolvidas ou coordenadas pela secretaria estadual de
 
-**Art. 22** - Constituem-se receitas do Fundo Estadual de Saúde - FUNDES as transferencias feitas pelo Governo Federal a conta do orçamento da seguridade social/ as dotações próprias do estado de Roraima consignadas no orçamento Estadual\* doações ou quaisquer outras formas de ingresso/ inclusive operações de crédito contratadas para ESTE FIM.
+**Art. 2º** - Constituem-se receitas do Fundo Estadual de Saúde - FUNDES as transferencias feitas pelo Governo Federal a conta do orçamento da seguridade social/ as dotações próprias do estado de Roraima consignadas no orçamento Estadual\* doações ou quaisquer outras formas de ingresso/ inclusive operações de crédito contratadas para ESTE FIM.
 
-**Art. 32** - (VETADO)
+**Art. 3º** - (VETADO)
 
 **Art. 42** - Os recursos do Fundo Estadual de Sàude serão APLICADOS INTEGRALMENTE NO SETOR DE SAÚDE DO ESTADO/ VEDADAS SUAS APL1 CAÇÕES PARA OUTROS FINS.
 

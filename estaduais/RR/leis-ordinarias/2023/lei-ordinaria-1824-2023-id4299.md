@@ -13,60 +13,94 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 1.824, de 28 de abril de 2023
 
-Estado de Roraima :'Amazõnia: patrimânjo dos brasileiros"
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI Ne 1.824, DE 28 DE ABRIL DE 2023.
+Estado de Roraima "Amazônia: patrimônio dos brasileiros"
 
-Altera a ILeine 1.626. de 14 de janeiro êle 2ó22, que "Cria. no Quadro de Pessoal do Estado de fk)raiva. o Plano de Cargosje Salários da Carreira dé Plânejamentoe Orçamento, fixa os seus vencimentos e dá outras providênj:ias"
+LEI Nº 1.824, DE 28 DE ABRIL DE 2023.
 
-O GOVERNADORDO ESTADO DERORAIMA: Faço saber que a AssembleiaLegislativaaprovou e Pu Sancionoa seguinte Lei:
+Altera a Lei n° 1.626, de 14 de janeiro de 2022, que "Cria, no Quadro de Pessoal do Estado de Roraima, o Plano de Cargos e Salários da Carreira ent Planejam outras
 
-Art. lg O art. 7e da Lei ng l.b26, de 14 de janeiro de 2022, passa a viger acrescido do seguinte $ 4e e $ 5e;
+Orçamento, fixa os seus vencimentos e dá providências".
 
-Art. 7Q [.1.]
+O GOVERNADOR DO ESTADO DE RORAIMA:
 
-$ 4e Parei fins de concessão do adicional de qualificação. serão consideradosos cursos de doutorado, mestrado. pós-graduação lato sensu ou graduação concluídos antes ou após p data da posse. (AC) 5 5Q Urna vez deferido, o adicional de qualificação será devido zlo servidor a partir da data do requerimento, independente da data da concessão ou da publicação. (AC)
+Faço saber que a Assembleia Legislativa aprovou e eu sanciono a seguinte Lei:
 
-Art. 2e O art. 9e da Lei nQ l.f26, de 14 de janeiro de 2022, passa a viger com a seguinte redução:
+**Art. 1º** O art. 7º da Lei nº 1.626, de 14 de janeiro de 2022, passa a viger acrescido do seguinte § 4º e $ 59:
 
-Art. 9Q [..1.]
+Art. 79[...]
 
-**Parágrafo único.** O disposto no caput deste artigo não se aplica quando o servidor for nomeado para ocupar os seguintes cargos, seja no órgão de lotação inicial, seja mediante cessão a outro órgão ou entidades [ ...]
+**§ 4º** Para fins de concessão do adicional de qualificação, serão considerados os cursos de doutorado, mestrado, pós-graduação lato sensu ou graduação concluídos antes ou após à data da posse. (AC)
 
-a) cargcjs de Administração Superior ou de Gerência Superiora na Administração Direta, ou equivalentes na Administração Indireta;(N R)
+**§ 5º** Uma vez deferido, o adicional de qualificação será devido ao servidor a partir da data do requerimento, independente da data da concessão ou da publicação. (AC)
 
-**Art. 39** O art. 10 da Lei nQ l.f26, de 14 de janeiro de 2022, passa a viger com a seguinte redação:
+**Art. 2º** O art. 9º da Lei nº 1.626, de 14 de janeiro de 2022, passa a viger com a seguinte redação:
 
-**Art. 10.** h movimentação dos servidores da Carreira de Planejamentoe Orçamentoocorrerápor ato do Chefedo Poder Executivo nas seguintes modalidades, respeitado o dlnária G.À$,A .$VÊL/DÂTL/Lt !i$1/\Tive a44 $E} q6301.ÜÜ(
+**Art. 9°** 1]
+
+**Parágrafo único.** O disposto no caput deste artigo não se aplica quando o servidor for nomeado para ocupar os seguintes cargos, seja no órgão de lotação inicial, seja mediante cessão a outro órgão ou entidade:
+
+1- [...)
+
+a) cargos de Administração Superior ou de Gerência Superior na Administração Direta, ou equivalentes na Administração Indireta; (NR)
+
+**Art. 3º** O art. 10 da Lei n° 1.626, de 14 de janeiro de 2022, passa a viger com a seguinte redação:
+
+**Art. 10.** A movimentação dos servidores da Carreira de Planejamento e Orçamento ocorrerá por ato do Chefe do • Poder Executivo nas seguintes modalidades, respeitado o
+
+Lei Ordinária CASA CIVIL/DATL/LEGISLATIVO 8445577 SE: 16101.000267/2023.01/ pg. 1
 
 período de estágio probatório: (NR)
 
-Art. 4e Em decorrência da revisão geral anual concedida pela Lei n9 1.651, de 22 de fevereiro de 2022, ficam atjualizados,sem aumento de despesa, os valores constantes do Anexo ll da Lei ng l1.626. de 14 de janeiro dé 2022, que passama viger conformeo Anexoünico desata Lei.
+**Art. 4º** Em decorrência da revisão geral anual concedida pela Lei n° 1.651, de 22 de fevereiro de 2022, ficam atualizados, sem aumento de despesa, os valores constantes do Anexo II da Lei n° 1.626, de 14 de janeiro de 2022, que passam a viger conforme o Anexo Único desta Lei.
 
-Art. 5e Revogam-se
+**Art. 5º** Revogam-se:
 
-o art. 8g da Lei nQ1.626, dcl 14 de janeiro de 2022
+1 - o art. 8º da Lei n° 1.626, de 14 de janeiro de 2022;
 
-o parágrafo único do art. lil da Lei n9 1.626, de ih dê janeiro de 2022
+Il - o parágrafo único do art. 11 da Lei n° 1.626, de 14 de janeiro de 2022.
 
-Art. 6e Esta Lei entra em vigorana data de sua publicação)
+**Art. 6º** Esta Lei entra em vigor na data de sua publicação.
 
-Palácio Senador Hélio CamposlIRR,28 de abril de 2023
+Palácio Senador Hélio Campos/RR, 28 de abril de 2023.
 
-l.assinatura ebtrõnica) ANTONIO DENARIUM Governador do Estzjdo de Roraima
+(assinatura eletrônica) ANTONIO DENARIUM
 
-ANEXO UNICO TABELA DE VENCI MENTOS CARGO: ANALISTA DE PLANEJAMENTO E ORÇAMENTO
+Governador do Estado de Roraima
 
-CLASSE PADRÃO VENCIMENTO M 1 14.027.60 ESPECIAL lll 13.233.59 11 12.484.51 11.777,84 M 11.111,18 C lll l0.482,24 11 9.888.91 9.329.16 M 8.801.09 lll 8.302.92 B 11 7.832.94 7.389.57 M 6.971.29 l ll 6.576.69 A 11 6.204.42 5.853.23
+ANEXO ÚNICO
 
-l Documento assinado eletronicamenj:e por Antonio Denarium, Governador
+TABELA DE VENCIMENTOS
 
-lári;3 CASA CIVIL/DATL/LEGisLATIvO 84 4ss7 .01 / Pg.2
+CARGO: ANALISTA DE PLANEJAMENTO E ORÇAMENTO
 
-do Estado de Roraima, em 28/04/2023 às 19:47, conforme Art. 5e, Xlll, "b" do Decreto NQ27.971-E/2019.
+| CLASSE | PADRÃO | VENCIMENTO |
+|---|---|---|
+|  |  | 14.027,60 |
+| ESPECIAL | !II | 13.233,59 |
+|  |  | 12.484,51 |
+|  | 1 | 11.777,84 |
+|  | N | 11.111,18 |
 
-@ A autenticidade do documento podo ser conferida no endereço informando o código verificador 8445577 e o códigoCRCFF7BB501.
+III 10.482,24
+
+C 9.888,91 9.329,16 8.801,09
+
+!II 8.302,92 7.832,94 7.389,57 6.971,29
+
+Ill 6.576,69
+
+A 6.204,42 5.853,23
+
+fenil « Documento assinado eletronicamente por Antonio Denarium, Governador
+
+Lei Ordinária CASA CIVIL/DATL/LEGISLATIVO 8445577 SEI 16101.000267/2023.01/ po. 2 PEi d | do Estado de Roraima, em 28/04/2023, às 19:47, conforme Art. 5º, XIII, "'",
+
+do Decreto N° 27.971-E/2019.
+
+A autenticidade do documento pode ser conferida no endereço https://sei.rr.gov.br/autenticar informando o código verificador 8445577 e o código CRC FF7BB501.
 
 16101.000267/2023.01 8445577v10
 
-Ordinária c;ASA Civil/i.)ATL/LEGisLATivo {s44ks7z SEi]6]ü].00ü2S7/2023,0] fog, 3
+Lei Ordinária CASA CIVIL/DATL/LEGISLATIVO 8445577 SEI 16101.000267/2023.01 / pg. 3

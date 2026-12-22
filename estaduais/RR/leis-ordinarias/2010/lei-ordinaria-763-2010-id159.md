@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 763, de 19 de janeiro de 2010
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 LEIN° 763 DE 19 DE JANEIRO DE 2010.
 
 "Institui o programa "Cidadão Sem Fome"^ como incentivo à emissão de documentou fiscais, e dá outras providências". 1 •— «SC

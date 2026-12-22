@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 155, de 30 de dezembro de 2009
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 •
 
 LEI COMPLEMENTAR N° 155 DE 30 DE Dezembro DE 2009.

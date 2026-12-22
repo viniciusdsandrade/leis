@@ -13,36 +13,42 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 314, de 01 de abril de 2022
 
-Estado de Roraima "Amazânia: património dos brasileiros''
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI COMPLEMENTAR Ne 314, DE l9 DE ABRIL DE 2022
+Estado de Roraima "Amazônia: patrimônio dos brasileiros"
 
-Altera a Lei Complementarne 259, de 24 de julho de 2017, que "Institui o Plano de Cargos, Carreira e Remuneração dos Agentes Penitenciários do Estado de Fbraima, regulamenta o ingresso na carreira e dá outras providências.
+LEI COMPLEMENTAR Nº 314, DE 1º DE ABRIL DE 2022.
 
-O GOVERNADOR DO ESTADO DERORAIMA Faço saber que a Assembleia Legislativa aprovou e eu sanciono a seguinte Lei Complementar:
+Altera a Lei Complementar n° 259, de 24 de julho de 2017, que "Institui o Plano de Cargos, Carreira e Remuneração dos Agentes Penitenciários do Estado de Roraima, regulamenta o ingresso na carreira e dá outras providências.
 
-Art. le O art. 2a -A da LeiComplementarne 259, de 24 de julho de 2017, passa a vigorar com a seguinte redução:
+O GOVERNADOR DO ESTADO DE RORAIMA:
 
-Art. 2Q-A.A Carreira prevista no artigo IQ é composta de 800 (oitocentos) cargos de Agente Penitenciário;:: de provimento efetivo, estruturada na forma constante: do
+Faço saber que a Assembleia Legislativa aprovou e eu sanciono a seguinte Lei Complementar:
 
-Anexo Único desta Lei. (NR)
+**Art. 1º** O art. 2º -A da Lei Complementar n° 259, de 24 de julho de 2017, passa a vigorar com a seguinte redação:
 
-Art. 2e Acresce o artigo 16-A à Lei Complementarn' 259, de 24;:de julho de 2017, com a seguinte redução:
+**Art. 2º-A.** A Carreira prevista no artigo 1º é composta de 800 (oitocentos) cargos de Agente Penitenciário,. de provimento efetivo, estruturada na forma constante: ac
 
-**Art. 16-A.** Ficaautorizada a convocaçãopara o curso de formação profissional, de até 05 (cinco) vezes o númeFQde cargos em vacância. (AC)
+Anexo Unico desta Lei. (NR)
 
-Art. 3QEsta Leientra em vigor na data de sua publicação
+**Art. 2º** Acresce o artigo 16-A à Lei Complementar n° 259, de 24 de julho de 2017, com a seguinte redação:
 
-Palácio Senador Hélio Campos, le de abril de 2022
+**Art. 16-A.** Fica autorizada a convocação para o curso de formação profissional, de até 05 (cinco) vezes o número de cargos em vacância. (AC)
 
-l.assinatura eietrõnica) ANTONIO DENARIUM Governador do Estado de Roraima
+**Art. 3º** Esta Lei entra em vigor na data de sua publicação.
 
-Documento assinado eletronicamente por Antonio Denarium, Governador do Estado de Roraima, em 01/04/2022, às 23:04, conforme Art. 5e, Xlll, ''b'', do Decreto Ne27.971-E/2019.
+Palácio Senador Hélio Campos, 1º de abril de 2022.
 
-r 'T"il:/f"""! .'! Í ap=&$ , <11:i= : «'1.}É.i'i Í"t4 {'%#"'i":?'}
+(assinatura eletrônica) ANTONIO DENARIUM Governador do Estado de Roraima
 
-A autenticidadedo documento pode ser conferida no
+Documento assinado eletronicamente por Antonio sei!
 
-© endereço httos://sei.rr.gov.br/autenticar informando o código verificador 4559048 e o código CRC 3CFE7563.
+Denarium, Governador do Estado de Roraima, em 01/04/2022, às 23:04, conforme Art. 5º, XIII, "b", do Decreto N° 27.971-E/2019.
 
-26101.003226/2022.31 4565561v4
+E A autenticidade do documento pode ser conferida no endereço https://sei.rr.gov.br/autenticar informando o código verificador 4559048 e o código CRC 3CFE7563.
+
+4565561v4
+
+26101.003226/2022.31
+
+CAntaria 00024 raP

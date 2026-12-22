@@ -13,36 +13,42 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.204, de 09 de maio de 2025
 
-12/05/25,16:41 SEI/GRR - 1742261 5 - Lei Ordinária
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Estado de Roraima 'Atnazõnia: patrilnõnio dos brasileiros"
+12/05/25, 16:41 SEI/GRR - 17422615 - Lei Ordinária
 
-LEI N' 2.204,DE 9 DE MAIO DE 2025
+Estado de Roraima
 
-Aprova a prorrogação do prazo de duração das Secretarias dc Estado Extraordinárias que especifica.
+"Amazônia: patrimônio dos brasileiros"
 
-O GOVERNADOR DO ESTADO DE RORAIMA
+LEI N° 2.204, DE 9 DE MAIO DE 2025.
 
-Faço saber que a Assembleia Legislativa aprovou e eu sanciono a seg=uinteLei
+Aprova a prorrogação do prazo de duração das Secretarias de Estado Extraordinárias que especifica.
 
-Art. I' Fica aprovada a prorrogação do prazo de duração da Secretaria de Estado Extraordinária de Atração de Investimentos -- SEEAI, prevista nos tenros do $ 1', do art. 2', da Lei n' 499, de 19 de julho de 2005, e regulamentada por força dos Decreto n' 33.863-E do dia 14 de fevereiro de 2023.
+O GOVERNADOR DO ESTADO DE RORAIMA:
 
-Art. 2' Fica aprovada a prorrogação do prazo de duração da Secretaria de Estado Extraordináriade DesenvolvimentoHumanoe Social-- SEEDHS,previstanos terno-sdo $1' do art. 2', da
+Faço saber que a Assembleia Legislativa aprovou e eu sanciono a seguinte Lei:
 
-Lei n' 499, de 19 de julho de 2005, e regulamentadas, por força dos Decreton' 33.864-E do dia 14 de fevereiro de 2023.
+**Art. 1°** Fica aprovada a prorrogação do prazo de duração da Secretaria de Estado Extraordinária de Atração de Investimentos - SEEAI, prevista nos termos do § 1°, do art. 2°, da Lei n° 499, de 19 de julho de 2005, e regulamentada por força dos Decreto n° 33.863-E do dia 14 de fevereiro de 2023.
 
-Art. 3' A pronogação de que trata esta Lei, terá duração de l (um) alba,contado a partir do tennoHinaldeduraçãodareferidaSecretaria. ' ~ ' '
+**Art. 2°** Fica aprovada a prorrogação do prazo de duração da Secretaria de Estado Extraordinária de Desenvolvimento Humano e Social - SEEDHS, prevista nos termos do §1° do art. 2°, da Lei n° 499, de 19 de julho de 2005, e regulamentadas, por força dos Decreto n° 33.864-E do dia 14 de fevereiro de 2023.
 
-Art. 4' O Secretário de Estado deverá prestar contas de sua atuação perante a Assembleia Legislativa, seinestralmente,e sempreque solicitado por esta Casa, com a apresentaçãode relatório das atividades realizadas, resultados alcançados e a utilização dos recursos públicos disponllveis, se houver.
+**Art. 3º** A prorrogação de que trata esta Lei, terá duração de 1 (um) ano, contado a partir do termo final de duração da referida Secretaria.
 
-Art. 5' Esta Lei entra em vigor na data de sua publicação, com efeit:os retroativos a ]13de fevereiro de 2025.
+**Art. 4°** O Secretário de Estado deverá prestar contas de sua atuação perante a Assembleia Legislativa, semestralmente, e sempre que solicitado por esta Casa, com a apresentação de relatório das atividades realizadas, resultados alcançados e a utilização dos recursos públicos disponíveis, se houver. 2
 
-Palácio Senador Hélio Campos/]ZR, 9 de maio de 2025
+**Art. 5º** Esta Lei entra em vigor na data de sua publicação, com efeitos retroativos a 13 de fevereiro de 2025.
 
-(assittatura eletrõnica) ANTONIO DENARIUM Govemador do Estado de Roraima
+Palácio Senador Hélio Campos/RR, 9 de maio de 2025.
 
-Documentoassinadoeletronicamente por Antonio Denarium, Governador do Estado de Roraima, em 09/05/2025, às 12:27, confomle Art. 5', Xlll, "b", do Decreto N' 27.971-E/2019
+(assinatura eletrônica) ANTONIO DENARIUM
 
-A autenticidade do documento pode scr conferida no endereçollltps:ZZscl:n.gesl,!zela!!Ecll1lcal: infonnando o código veriHicador 1'7367458e o código CRC594DC56A. '
+Governador do Estado de Roraima
+
+sei! Documento assinado eletronicamente por Antonio Denarium, Governador do Estado de assinatura Roraima, em 09/05/2025, às 12:27, conforme Art. 5°, XIII, "b", do Decreto N° 27.971-E/2019. eletronica
+
+A autenticidade do documento pode ser conferida no endereço https://sei.rr.gov.br/autenticar informando o código verificador 17367458 e o código 9 CRC 594DC56A.
 
 13101.0000321/2024.49 17422615v3
+
+https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao origem=arvore visualizar&id documento=1912507fRinfra sistom 1/1

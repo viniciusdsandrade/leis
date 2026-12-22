@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 1.125, de 17 de novembro de 2016
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 ri ,naónio: Património dos Brasileiros•
 
 LEI N° 1125 DE 17 DE NOVEMBRO DE 2016
@@ -23,7 +25,7 @@ Crédito Suplementar no valor global de RS 1.700.000,00 (um milhão e setecentos
 
 A GOVERNADORA DO ESTADO DE RORAIMA Faço saber que a Assembleia Legislativa aprovou e eu sanciono a seguinte Lei:
 
-**Art. 10** Fica o Poder Executivo autorizado a abrir ao Orçamento Fiscal do Estado (Lei no i 031, de 21 de janeiro de 2016), em favor do Fundo Especial do Poder Judiciário do Estado de Roraima FUNDEJURR, Crédito Suplementar no valor global de RiS 1.700.000,00 (um milhão e
+**Art. 1º** Fica o Poder Executivo autorizado a abrir ao Orçamento Fiscal do Estado (Lei no i 031, de 21 de janeiro de 2016), em favor do Fundo Especial do Poder Judiciário do Estado de Roraima FUNDEJURR, Crédito Suplementar no valor global de RiS 1.700.000,00 (um milhão e
 
 setecentos mil reais), pan reforço de dotações constante da Lei Orçamentária vigente, tendo por objeto o atendimento da programação constante do Anexo 1 desta Lei.
 
@@ -33,7 +35,7 @@ setecentos mil reais), pan reforço de dotações constante da Lei Orçamentári
 
 no valor de R$ 1.700.000,00 (um milhão e setecentos mil reais),conforme Anexo II, desta Lei, nos termos do inciso II do Art. 43 da Lei 4.320/64.
 
-**Art. 30** Esta Lei entra em vigor na data de sua publicação.
+**Art. 3º** Esta Lei entra em vigor na data de sua publicação.
 
 Palácio Senador Hélio Campos, 17 de novembro de 2016.
 

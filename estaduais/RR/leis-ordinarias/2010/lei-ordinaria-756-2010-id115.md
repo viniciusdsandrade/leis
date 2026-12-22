@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 756, de 08 de janeiro de 2010
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 "Amazônia: Patrimôniodos Brasileiros"
 
 LEIN756 DE 8 DE JANEIRO DE 2010. «Altera alei n° 633, de 07 de janeiro de 2008, que g dispõe sobre o Plano Plurianual - PPA para | quadriênio 2008 - 2011". S

@@ -13,70 +13,96 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.378, de 25 de abril de 2026
 
-27/04/2026. 20:18 SEI/GRR - 22174972 - Lei Ordinária
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Estado de Roraima 'Alna=õnia: patritnõtlio dos brasileiros" LEIN"2.378,DE25DEABRILDE2026 Institui no âmbito do estado de Roraima, o Programa Papo Roto c Consciente nas escolas da Rede Pública Estadual de Ensino, e d;áoutras ptovidênciag:;
+Estado de Roraima
 
-OGOVERNADORDOESTADODERORAINIA Faço saber que a Assembleia Legislativa aprovou c eu sanciono a seguinte Lei:
+"Amazônia: patrimônio dos brasileiros"
 
-Art. I' Fica instihiído,no âmbito do estadode Roraima,o Proa.rama PapoRoto e Consciente,com a finalidade de promovemespaçosde diálogo, reflexão e conscientizaçãoentre alunos, professores, familiares e comunidade escolar, abordando temas relacionados ao respeito, à convivência pacífica e à prevenção de comportamentos de risco.
+LEI N° 2.378, DE 25 DE ABRIL DE 2026.
 
-Art. 2' O Programa Papo Roto e Consciente tem colmo objetivos: 1 - incentivar o diálogo aberto e respeitoso entre alunos, professores e c-omunidade escolar; 11 - prevenir situações de Z)z///y//zg, intolerância, violência e indisciplina;
+Institui no âmbito do estado de Roraima, o Programa Papo Reto e Consciente nas escolas da Rede Pública Estadual de Ensino, e dá outras providências:;
 
-111 - informar sobre os riscos do contato precoce com drogas e do uso excessivo das redes sociais;
+O GOVERNADOR DO ESTADO DE RORAIMA:
 
-IV- fortalecer o papel da escola colho ambiente de acolhimento, respeito e cidadania;
+Faço saber que a Assembleia Legislativa aprovou e eu sanciono a seguinte Lei:
 
-V - apoiar pais e professores na formação de jovens éticos, conscientes e comprometidos com o bem comum. ' '
+**Art. 1º** Fica instituído, no âmbito do estado de Roraima, o Programa Papo Reto e Consciente, com a finalidade de promover espaços de diálogo, reflexão e conscientização entre alunos, professores, familiares e comunidade escolar, abordando temas relacionados ao respeito, à convivência pacífica e à prevenção de comportamentos de risco.
 
-Art. 3' O Programa será desenvolvido por meio de: 1 - palestras e rodas de conversa conduzidas de fonna acessível e dinâmica;
+**Art. 2º** O Programa Papo Reto e Consciente tem como objetivos:
 
-11- atividades interativas, incluindo dinâmicas em grupo, dramatizações e debates; ,.. ....' . 111- campanhas de conscientização, colmo cartazes, murais e conteúdos digitais elaborados pelos próprios alunos; " "''' - '
+1 - incentivar o diálogo aberto e respeitoso entre alunos, professores e comunidade escolar;
 
-a. IV - envolvimento da comunidade escolar, com participação nasatividades. ' \* ' de pais, \* '' professores '''''''' e gestores
+II - prevenir situações de bullying, intolerância, violência e indisciplina;
 
-da Rede Pública Estadu'i bemico-nvo do Programa compreenderáalunos do ensino ftJndamental e médio defm dos emregulamento. ' vu-"u p'u'çssuies, equipe escolar,pais e responsáveis,confbime critérios
+III - informar sobre os riscos do contato precoce com drogas e do uso excessivo das redes sociais;
 
-HMnãiâlUãiE':ühH 11TilliFH; ãll
+IV- fortalecer o papel da escola como ambiente de acolhimento, respeito e cidadania;
 
-Art.6'VETADO
+V - apoiar pais e professores na formação de jovens éticos, conscientes e comprometidos com o bem comum.
 
-27/04/2026.20:18 SEI/GRR 22174972 Lei Ordinária
+**Art. 3°** O Programa será desenvolvido por meio de:
 
-Art.7'VETADO
+1 - palestras e rodas de conversa conduzidas de forma acessível e dinâmica;
 
-Art. 8' Esta Lei entra em vigor na data de sua publicação
+II - atividades interativas, incluindo dinâmicas em grupo, dramatizações e debates;
 
-Palácio Senador Hélio Catnpos/RR, 25 de abril de 2026
+III - campanhas de conscientização, como cartazes, murais e conteúdos digitais elaborados pelos próprios alunos;
 
-(assitlatttta etetrõnica) EDILSON DAMIÃO LIÇA Governadordo Estadode Roraima
+IV - envolvimento da comunidade escolar, com participação de pais, professores e gestores nas atividades.
 
-Documento assinadoeletronicamente por Edilson Damião Lama, Governador do Estado de Roraima, em 25/04/2026, às 18:45, conforme Art. 5', Xlll, ''b", do Decreto N' 27.971-E/2019
+**Art. 4°** O público-alvo do Programa compreenderá alunos do ensino fundamental e médio da Rede Pública Estadual, bem como professores, equipe escolar, pais e responsáveis, conforme critérios definidos em regulamento.
 
-A autenticidade do documento pode ser conferida no endereço !!U129;ZZsg!:ultlaBC:b!.1lalils1111ca. informando o código verificados 22038560 e o código CRC 7661ED57
+**Art. 5º** A execução do Programa Papo Reto e Consciente ficará a cargo da Secretaria de Estado da Educação, que poderá se articular com outras Secretarias Estaduais competentes sempre que os temas tratados demandarem ações conjuntas de prevenção, apoio psicológico, orientação social ou outras providências necessárias.
+
+**Art. 6º** VETADO.
+
+https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=24246315&infra sistem... 1/2
+
+**Art. 7°** VETADO.
+
+**Art. 8°** Esta Lei entra em vigor na data de sua publicação.
+
+Palácio Senador Hélio Campos/RR, 25 de abril de 2026.
+
+(assinatura eletrônica)
+
+EDILSON DAMIÃO LIMA
+
+Governador do Estado de Roraima
+
+sei! Documento assinado eletronicamente por Edilson Damião Lima, Governador do Estado de assinatura eletrónica Roraima, em 25/04/2026, às 18:45, conforme Art. 5°, XIII, "'", do Decreto N° 27.971-E/2019.
+
+A autenticidade do documento pode ser conferida no endereço https://sei.r. gov.br/autenticar informando o código verificador 22038560 e o código CRC 7661ED57
 
 13101.0000995/2026.13 22174972v3
 
-]B#$©gK ASSEMBI.EIA LEGisLAtivA DO ESTADO DE RORAIMA lã:'lM =:==i:el==u
+https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao oridem=arvore visualizardid dnrumontn=2121621EDinfra
 
-CONSIDERANDO que o veto parcial aposto à Lei n. 2.378, de 25 de abril de 20Z16,foi rejeitado na sessãoordinária de 9 dejunho de 2023, PUBLIQUEM-SE os dispositivos vetados, conforme
+ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA il Roraima Assembleia Legislativa O PAS 189 FONO
 
-art. 43, $ 8', da Constituição Estadual de Roraima.
+CONSIDERANDO que o veto parcial aposto à Lei n. 2.378, de 25 de abril de 2026, foi rejeitado na sessão ordinária de 9 de junho de 2023, PUBLIQUEM-SE os dispositivos vetados, conforme
 
-LE[ N. 2.378,DE 25 DE ABRIL DE 2026
+Art. 43, § 8°, da Constituição Estadual de Roraima.
 
-Partesveladas da Lei n. 2.378,de 25 de abril de 2026, que institui no âmbit.) do estadode Roraima, o Programa Papo Rel:o e Consciente nas escolasda rede pública estaldualde ensino, e dá outras providências.
+LEI N. 2.378, DE 25 DE ABRIL DE 2026
 
-O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA DO ESTADO DE RiC)RAIMA,nos termos do $ 8' do art. 43 da Constituição Estadual, promulga:
+Partes vetadas da Lei n. 2.378, de 25 de abril de 2026, que institui no âmbito do estado de Roraima, o Programa Papo Reto e Consciente nas escolas da rede pública estadual de ensino, e da outras providências.
 
-Art. ]' O artigo 6' da Lei n. 2.378, de 25 de abril de 2026, passaa vigorar com a seguinte redação:
+O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA, nos termos do § 8° do art. 43 da Constituição Estadual, promulga:
 
-Art. 6' As despesas decorrentes da execução desta lei correrão à conta de dotações orçamentárias próprias, suplementadas se necessário.
+**Art. 1°** O artigo 6º da Lei n. 2.378, de 25 de abril de 2026, passa a vigorar com a seguinte redação:
 
-Art. 2' O artigo 7' Lei n. 2.378, de 25 de abril de 2026, passaa vigorar com a seguinte redação:
+**Art. 6°** As despesas decorrentes da execução desta lei correrão à conta de dotações orçamentárias próprias, suplementadas se necessário.
 
-Ar«t. 7' O Poder Executivo regulamentará a presente lei
+**Art. 2º** O artigo 7° Lei n. 2.378, de 25 de abril de 2026, passa a vigorar com a seguinte redação:
 
-Palácio Antânio Augusto Martins, 26 de junho de 2026
+**Art. 7°** O Poder Executivo regulamentará a presente lei.
 
-Praça do Censo Cívico. 202 - Centro - CEP 69301-380 -- Boa Vista -- Roraima Brasil. Fine(95) '+009-5500/5501 ALE-RR na intemet: !!Bpg;#ê!:!!:!Êg:J2d.
+Palácio Antônio Augusto Martins, 26 de junho de 2026.
+
+Deputado Estadual JORGE EVERTON
+
+Presidente em exercício da Assembleia Legislativa do Estado de Roraima
+
+Praça do Centro Cívico, 202 - Centro - CEP 69301-380 - Boa Vista - Roraima - Brasil. Fone (95) 4009-5500/5501. ALE-RR na internet: https://al.rr.leg.br/.

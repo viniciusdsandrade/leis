@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.168, de 24 de abril de 2025
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 Estado de Ro raima "Amazânia: património dos brasileiros
 
 LEI N9 2.168, DE 24 DE ABRIL DE 2025

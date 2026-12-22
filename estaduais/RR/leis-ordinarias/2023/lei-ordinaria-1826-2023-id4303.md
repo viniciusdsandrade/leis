@@ -13,132 +13,153 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 1.826, de 12 de maio de 2023
 
-Estado de Roraima Amazânia: património dos brasileiros
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI N9 1.826, DE 12 DE MAIO DE 2023
+LEI N° 1.826, DE 12 DE MAIO DE 2023.
 
-Dispõe sobre a Criação da Secretaria de Estado de Governo Digital - SEGOD,e dá outras providências.
+Dispõe sobre a Criação da Secretaria de Estado de Governo Digital - SEGOD, e dá outras providências.
 
-O GOVERNADOR DO ESTADO DERORAIMA: Faço saber que a Assembleia Legislativa aprovou e eu sanciono a seguinte Lei:
+O GOVERNADOR DO ESTADO DE RORAIMA:
 
-Art. ].e Fica criada a Secretaria de Estado de Governo Digital - SEGOD, órgão integrante da estrutura organizacionaldo Poder Executivo do Estado de Roraima.
+Faço saber que a Assembleia Legislativa aprovou e eu sanciono a seguinte Lei:
 
-Art. 2QA Secretaria de Estado de Governo Digital - SEGODtem por finalidade a governança de tecnologia de Informação e Comunicação do Poder Executivo do Estado de Roraima, competindo-lhe:
+**Art. 1º** Fica criada a Secretaria de Estado de Governo Digital - SEGOD, órgão integrante da estrutura organizacional do Poder Executivo do Estado de Roraima.
 
-1 - definir polhicas, planejar, coordenar, supervisionar e orientar normativamente as atividadesde gestão dos recursos de tecnologia da informação e comunicação;
+**Art. 2º** A Secretaria de Estado de Governo Digital - SEGOD tem por finalidade a governança de Tecnologia de Informação e Comunicação do Poder Executivo do Estado de Roraima, competindo-lhe:
 
-11- definir as atividades relacionadas à políticade governançade tecnologia da informação e comunicação;
+1 - definir políticas, planejar, coordenar, supervisionar e orientar normativamente as atividades de gestão dos recursos de tecnologia da informação e comunicação;
 
-- planejar, coordenar e controlar as atividades relacionadas à gestão da tecnologia da informação e comunicação em âmbito estadual;
+II - definir as atividades relacionadas à política de governança de tecnologia da informação e comunicação;
 
-IV - coordenar a elaboração, o acompanhamento e a revisão dos instrumentos de planejamentode tecnologia da informação e comunicação no âmbito do Poder Executivo;
+!!! - planejar, coordenar e controlar as atividades relacionadas à gestão da tecnologia da informação e comunicação em âmbito estadual;
 
-V - ofertar soluções e serviçosde tecnologia da informação e comunicação em âmbito estadual;
+IV - coordenar a elaboração, o acompanhamento e a revisão dos instrumentos de planejamento de tecnologia da informação e comunicação no âmbito do Poder Executivo;
 
-VI - definir a Politica de Segurança da Informação e Comunicações PoSICno âmbito do Poder Executivo;
+V - ofertar soluções e serviços de tecnologia da informação e comunicação em âmbito estadual;
 
-Vll coordenar a elaboração e as revisões do Plano de Segurança da
+VI - definir a Política de Segurança da Informação e Comunicações - PoSIC no âmbito do Poder Executivo;
 
-Informação, em conjunto com outros órgãos, instituições e entidades
+VIl - coordenar a elaboração e as revisões do Plano de Segurança da
 
-Vlll realizar a gestão de riscos no âmbito do Poder Executivo
+SEI 12:01 A000ne0i0003 11ina1 Informação, em conjunto com outros órgãos, instituições e entidades;
+
+VIIi - realizar a gestão de riscos no âmbito do Poder Executivo;
 
 IX - orientar e apoiar as ações de gestão de tecnologia da informação e comunicação dos órgãos, instituições e entidades do Poder Executivo Estadual;
 
-X - propor ao órgão central do controle interno do Poder Executivo diretrizes, metodologias, mecanismos e procedimentos voltados para o incremento da transparência institucional, em articulação com a SEPLANe a REFAZ,com vistas à prevenção da malversação dos recursos públicos;
+X - propor ao órgão central do controle interno do Poder Executivo diretrizes, metodologias, mecanismos e procedimentos voltados para o incremento da transparência institucional, em articulação com a SEPLAN e a SEFAZ, com vistas à prevenção da malversação dos recursos públicos;
 
 XI - reestruturar e integrar as diversas bases e sistemas corporativos de dados no âmbito do Poder Executivo;
 
-Xll - desenvolver soluções voltadas à desburocratização e simplificação de processos e rotinas administrativas;
+XII - desenvolver soluções voltadas à desburocratização e simplificação de processos e rotinas administrativas;
 
-Xlll coordenar o processo de digitalizaçãodos serviços públicos
+XIII - coordenar o processo de digitalização dos serviços públicos;
 
-XIV - controlar e gerir a aplicação da polhica de tecnologia da informação e a prestação de serviços especializadosde informática realizados por terceiros; e
+XIV - controlar e gerir a aplicação da política de tecnologia da informação e a prestação de serviços especializados de informática realizados por terceiros; e
 
-XV - promover o desenvolvimentotecnológico, o estudo, a formação, o aperfeiçoamento e a seleção de pessoas, mediante concurso público, da área de tecnologia da informação.
+XV - promover o desenvolvimento tecnológico, o estudo, a formação, o aperfeiçoamento e a seleção de pessoas, mediante concurso público, da área de tecnologia da informação.
 
-Art. 3Q A Secretaria de Estado de Governo Digital - SEGOD será compostapor 01 (uma)SecretariaAdjunta,05 (cinco)Coordenações-Gerais e 01 (uma) Unidade Gestora de Atividade Meio.
+**Art. 3º** A Secretaria de Estado de Governo Digital - SEGOD será composta por 01 (uma) Secretaria Adjunta, 05 (cinco) Coordenações-Gerais e 01 (uma) Unidade Gestora de Atividade Meio.
 
-$ 1Q Das coordenações dispostas nocaput, uma desempenhará obrigatoriamente a função de Unidade Gestora de Atividade Meio.
+**§ 1º** Das coordenações dispostas no caput, uma desempenhará obrigatoriamente a função de Unidade Gestora de Atividade Meio.
 
-$ 2e Ato do Chefe do Poder Executivo disporá sobre o detalhamento da estrutura e sobre o RegimentoInterno da Secretariade Estado de Governo Digital - SEGOD,observado o disposto nesta lei.
+**§ 2º** Ato do Chefe do Poder Executivo disporá sobre o detalhamento da estrutura e sobre o Regimento Interno da Secretaria de Estado de Governo Digital - SEGOD, observado o disposto nesta lei.
 
-**Art. 4o** Ficam criados os cargos de provimento em comissão constantes do Anexo Único desta Lei, que comporão o quadro de pessoal da Secretaria de Estado de Governo Digital - SEGOD,cujas atribuições estão definidas na legislaçãovigente.
+**Art. 4º** Ficam criados os cargos de provimento em comissão constantes do Anexo Único desta Lei, que comporão o quadro de pessoal da Secretaria de Estado de Governo Digital - SEGOD, cujas atribuições estão definidas na legislação vigente.
 
-Art. 5e Constituem receitas da Secretaria de Estado de Governo Digital SEGOD
+**Art. 5º** Constituem receitas da Secretaria de Estado de Governo Digital - SEGOD:
 
-1 - recursos provenientesde dotações orçamentáriasque Ihe forem consignadas no orçamento do Poder Executivo, seus créditos adkionais. transferências e repasses que Ihe forem conferidos; '' ''' ----'
+00l19121 0000060990g 111a.
 
-H:ll'!: Íl;' & b.'::::;= !'TaE=~!'1 i :':S;.ã:l'XE::â; E
+1 - recursos provenientes de dotações orçamentárias que lhe forem consignadas no orçamento do Poder Executivo, seus créditos adicionais, transferências e repasses que lhe forem conferidos;
 
-contratos e ahl.lsterecersosprovenjntes de chamadas públicas, convênios, acordos, nacionais e internacionas; L.uríi urgaos ou entes ae direito público ou privado,
+Il - recursos provenientes de doações, legados, subvenções e contribuições de pessoas físicas e jurídicas de direito público ou privado, nacionais e internacionais;
 
-,..:--.- .. IV - recursos provenientes de transferência da União e dos Municípios mediante convênios, contratos, acordos de cooperação ou ' nstrumentos congeneres;
+Ill - recursos provenientes de chamadas públicas, convênios, acordos, contratos e ajustes celebrados com órgãos ou entes de direito público ou privado, nacionais e internacionais;
 
-V - recursos provenientes da prestação de assistênciatécnica. taxa de elaboração de projetos e outros serviços de qualquer natureza prestados a entidades públicasou particulares, conforme previsto em Lei;
+IV - recursos provenientes de transferência da União e dos Municípios mediante convênios, contratos, acordos de cooperação ou instrumentos congêneres;
 
-VI - receitas provenientes de emolumentos administrativos taxas venda de publicações de material técnico, de dados e informações;
+V - recursos provenientes da prestação de assistência técnica, taxa de elaboração de projetos e outros serviços de qualquer natureza prestados a entidades públicas ou particulares, conforme previsto em Lei;
 
-Vll - receitas eventuais
+VI - receitas provenientes de emolumentos administrativos, taxas, venda de publicações de material técnico, de dados e informações;
 
-seguintesalterações-A Lei ne 499, de 19 de julho de 2005 passa a vigorar com as
+VII - receitas eventuais.
 
-AÜ.]][...] [1- [ .. .]
+**Art. 6º** A Lei n° 499, de 19 de julho de 2005 passa a vigorar com as seguintes alterações:
 
-p) Secretaria de Estado de Governo Digital - SEGOD(AC) ] 'mu LO iv DAS ÁREAS DE COMPE'RNCIA DAS SECRETARIAS DE ESTADO CAPA'W LO l
+**Art. 11** [...] ||- [..] I..]
 
-DAS SECRETARnS DE ESTADO SEÇAOXV Da Secretaria de Estado de Governo Digital - SEGOD(AC)
+p) Secretaria de Estado de Governo Digital - SEGOD (AC) [...] TITULO IV DAS ÁREAS DE COMPETÊNCIA DAS SECRETARIAS DE ESTADO
 
-ÍH]ÊER! ll il:H Hgli de Roraima,competindo-lhe:(AC) 1 - definir políticas, planejar, coordenar, supervisionar e orientar normativamente as atividades de gestão dos recursos de tecnologia da informação e comunicação;(AC) 11 - definir as atividades relacionadas à política de governança de tecnologia da informação e
+#### CAPÍTULO I
 
-comunicação;(AC) 111- planejar, coordenar e controlar as atividades relacionadas à gestão da tecnologia da infnrm nr-3 n n
+DAS SECRETARIAS DE ESTADO
 
-comunicação em âmbito estadual;(AC)
+##### SEÇÃO XV Da Secretaria de Estado de Governo Digital - SEGOD (AC)
 
-IV - coordenar a elaboração, o acompanhamento e a revisão dos instrumentos de planejamento de tecnologia da informação e comunicação no âmbito do Poder Executivo ;(AC )
+**Art. 39-C** A Secretaria de Estado de Governo Digital - SEGOD tem por finalidade, a governança de Tecnologia de Informação e Comunicação do Poder Executivo do Estado de Roraima, competindo-lhe: (AC) 1 - definir políticas, planejar, coordenar, supervisionar e orientar normativamente as atividades de gestão dos recursos de tecnologia da informação e comunicação;(AC)
+
+Il - definir as atividades relacionadas à política de governança de tecnologia informação e comunicação; (AC)
+
+III - planejar, coordenar e controlar as atividades relacionadas à gestão da tecnologia da informação e comunicação em âmbito estadual;(AC) N - coordenar a elaboração, o acompanhamento e a revisão dos instrumentos de planejamento de tecnologia da informação e comunicação no âmbito do Poder Executivo; (AC)
 
 V - ofertar soluções e serviços de tecnologia da informação e comunicação em âmbito estadual;(AC)
 
-VI - definir a Política de Segurança da Informação e Comunicações PoSIC no âmbito do Poder Executivo;(AC)
+VI - definir a Política de Segurança da Informação e Comunicações - PoSIC no âmbito do Poder Executivo;(AC)
 
-Vll - coordenar a elaboração e as revisões do Plano de Segurança da Informação, em conjunto com outros órgãos, instituições e entidades;(AC)
+VII - coordenar a elaboração e as revisões do Plano de Segurança da Informação, em conjunto com outros órgãos, instituições e entidades:(AC)
 
-Vlll - realizar a gestão de riscos no âmbito do Poder Executivo;(AC)
+VIII - realizar a gestão de riscos no âmbito do Poder Executivo;(AC)
 
-IX - orientar e apoiar as ações de gestão de tecnologia da informação e comunicação dos órgãos, instituições e entidades do Poder Executivo Estadual;(AC)
+X - orientar e apoiar as ações de gestão de tecnologia da informação e comunicação dos órgãos, instituições e entidades do Poder Executivo Estadual;(AC)
 
-X - propor ao órgão central do controle interno do Poder Executivo diretrizes, metodologias, mecanismos e procedimentosvoltados para o incrementoda transparência institucional, em articulação com a SEP[.ANe a REFAZ, com vistas à prevenção da malversação dos recursos públicos;(AC)
+X - propor ao órgão central do controle interno do Poder Executivo metodologias, mecanismos e procedimentos incremento transparência institucional, em articulação com a SEPLAN € a SEFAZ, com vistas à prevenção da malversação dos recursos públicos; (AC)
 
-XI - reestruturar e integrar as diversas bases e sistemas corporativos de dados no âmbito do PoderExecutivo;(AC)
+XI - reestruturar e integrar as diversas bases e sistemas corporativos de dados no âmbito do Poder Executivo;(AC)
 
-Xll - desenvolver soluções voltadas à desburocratização e simplificação de processos e rotinas administrativas;(AC)
+XII - desenvolver soluções voltadas à desburocratização e simplificação de processos e rotinas administrativas;(AC)
 
-Xlll - coordenar o processo de digitalização dos serviços públicos;(AC)
+XIII - coordenar o processo de digitalização dos serviços públicos;(AC)
 
-XIV- controlar e gerir a aplicaçãoda política de tecnologia da informaçãoe a prestaçãode serviçosespecializadosde informática realizados por terceiros; e(AC)
+XIV - controlar e gerir a aplicação da política de tecnologia da informação e a prestação de serviços especializados de informática realizados por terceiros; e(AC)
 
-XV - promover o desenvolvimento tecnológico, o estudo, a formação, o aperfeiçoamento e a seleção de pessoas, mediante concurso público, da área de tecnologia da info rm ação .(AC)
+V - promover o desenvolvimento tecnológico, o estudo, a formação, o aperfeiçoamento e a seleção de pessoas mediante concurso público, da área de tecnologia da
 
-Art. 7e As despesas decorrentes desta Lei correrão à conta das dotações orçamentárias do Poder Executivo.
+**Art. 7º** As despesas decorrentes desta Lei correrão à conta das dotações orçamentárias do Poder Executivo.
 
-**Parágrafo único.** Fica o Poder Executivo autorizado, mediante decreto, a transpor, remanejar, transferir ou utilizar, total ou parcialmente, as dotações orçamentárias aprovadasna Lei Orçamentária ou em créditosadicionais, em decorrência da criação da Secretaria de que trata esta Lei, inclusive mediante a criação ou a alteração de unidades ou ações orçamentárias ou de seus atributos l
+**Parágrafo único.** Fica o Poder Executivo autorizado, mediante decreto, a transpor, remanejar, transferir ou utilizar, total ou parcialmente, as dotações orçamentárias aprovadas na Lei Orçamentária ou em créditos adicionais, em decorrência da criação da Secretaria de que trata esta Lei, inclusive mediante a criação ou a alteração de unidades ou ações orçamentárias ou de seus atributos,
 
-tkulos, descritores, metas e objetivos,observadasas disposiçõese os limitesda Lei Orçamentária Anual.
+títulos, descritores, metas e objetivos, observadas as disposições e os limites da Lei Orçamentária Anual.
 
-Art. 8QEsta Lei entra em vigor na data de sua publicação
+**Art. 8º** Esta Lei entra em vigor na data de sua publicação.
 
-Palácio Senador Hélio Campos/RR, 12 de maio de 2023
+Palácio Senador Hélio Campos/RR, 12 de maio de 2023.
 
-l.assinatura eletrónica'l ANTONIO DENARIUM Governador do Estado de Roraima
+l ai Grinário PACA AIVILMATIECICI ATIVA QR47901
 
-CARGOS COMISSIONADOS DA SECRETARIA DE ESTADO DE GOVERNO DIGITAL-SEGOD
+(assinatura eletrônica) ANTONIO DENARIUM
 
-VALOR l TOTAL SECRETARIO .B$ ;1:]7S,OO R$ 23.175,00 SECRETARIO AnJUNTO R$ 16.222,00 COORDENADOR-GERAL R$ 38.667,35
+Governador do Estado de Roraima
 
-13 B$ 3.êililjÍjt k4 4õ.979,0i CDS -1 GERENTE DE NÚCLEO 3 R$ 2.891,02 R$ 8.673,06 CNE 1-1 ASSISTENTE EXECUTMO 5 R$ 2.275,78 lt R$ 11.378,90 CDI -1 ASSESSORTECNICO
+CARGOS COMISSIONADOS DA SECRETARIA DE ESTADO DE GOVERNO DIGITAL - SEGOD
 
-M Documento assinado eletronicamente por Antonio Denarium. Governador do Estado de Roraima, em 12/05/2023, às 12:09, conforme Art. 5e, Xlll, ''b'', do Decreto Ne 27.971-E/2019.
+| CÓDIGO | CARGO | QUANTIDADE | VALOR | TOTAL |
+|---|---|---|---|---|
+| SUBSIDIO | SECRETÁRIO | 1 | R$ 23.175,00 | R$ 23.175,00 |
+| SUBSIDIO | SECRETÁRIO ADJUNTO | 1 | R$ 16.222,00 | R$ 16.222,00 |
+| CNETS-I | COORDENADOR-GERAL | 5 | R$ 7.733,47 | R$ 38.667,35 |
+| CNES-I | GERENTE DE PROJETOS I | 26 | R$ 6.629,93 | R$ 172.222,18 |
+| CNES-II | GESTOR DE ATMIDADE MEIO | 1 | R$ 5.782,02 | R$ 5.782,02 |
+| CNES-N | CHEFE DE GABINETE | 1 | R$ 3.613,77 | R$ 3.613,77 |
+| CNES-N | ASSESSOR ESPECIAL | 13 | 5.013,7 | R$ 46.979,01 |
+| CDS-I | GERENTE DE NÚCLEO | 3 | R$ 2.891,02 | R$ 8.673,06 |
+| CNEH | ASSISTENTE EXECUTVO | 5 | R$ 2.275,78 | R$ 11.378,90 |
+| CDH | ASSESSOR TÉCNICO | 6 | R$ 1.546,70 | R$ 9.280,20 |
 
-W A autenticidadedo documento pode ser conferida no endereço informando o código verificador 8616130 e o código CRC ECCAE4BA.
+sei! 8 Documento assinado eletronicamente por Antonio assinatura Denarium, Governador do Estado de Roraima, em 12/05/2023, às eletrónica 12:09, conforme Art. 5º, XIII, '"b", do Decreto N° 27.971-E/2019.
 
-13101.0000050/2023.41 866729].v2
+A autenticidade do documento pode ser conferida no endereço https://sei.rr.gov.br/autenticar informando o código verificador 8616130 e o código CRC ECCAE4BA.
+
+13101.0000050/2023.41 8667291V2
+
+CE| 13101 A000050 0030 11 1na a

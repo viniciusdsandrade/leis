@@ -13,57 +13,69 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.301, de 29 de dezembro de 2025
 
-29/12/2025.21:22 SEI/GRR - 20688547 - Lei Ordinária
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Estado de Roraima 'Amazõnia: património dos brasileiros"
+Estado de Roraima
 
-LEI N' 2.301,DE 29 DE DEZEMBRO DE 2025
+"Amazônia: patrimônio dos brasileiros"
 
-Dispõe sobre a criação do Instituto de Desporto, Juventude e Lazer do Estada de Roraima- IDJuv no âmbito da EstruturaOrganizacional do Poder Executivo Estadual, e dá outras providências.
+LEI N° 2.301, DE 29 DE DEZEMBRO DE 2025.
+
+Dispõe sobre a criação do Instituto de Desporto, Juventude e Lazer do Estado de Roraima - IDJuv no âmbito da Estrutura Organizacional do Poder Executivo Estadual, e dá outras providências.
 
 O GOVERNADOR DO ESTADO DE RORAIMA:
 
-Faço saber que a Assembleia Legislativa aprovou e eu sanciono a seguinte Lei
+Faço saber que a Assembleia Legislativa aprovou e eu sanciono a seguinte Lei:
 
-CAPITULOU DA NATUREZA, DA FnqALiDADE E Dos OBJETivos
+#### CAPÍTULO I DA NATUREZA, DA FINALIDADE E DOS OBJETIVOS
 
-##### Seção l Da Natureza
+##### Seção I Da Natureza
 
-Art. I' Fica criado no âmbito da Estrutura Organizacional do Poder Executivo Estadual. o Instituto de Desporto, Juventude e Lazer do Estado de Roraima -- IDJuv; entidade autárquica com personalidadeJurídica de Direito Público, dotada de autonomia administrativa e Êmanceira,com sede e foro nesta capital ejurisdição em todo o estadode Roraima, com prazo de duração indeterminado.
+**Art. 1°** Fica criado no âmbito da Estrutura Organizacional do Poder Executivo Estadual, o Instituto de Desporto, Juventude e Lazer do Estado de Roraima - IDJuv; entidade autárquica com personalidade jurídica de Direito Público, dotada de autonomia administrativa e financeira, com sede e foro nesta capital e jurisdição em todo o estado de Roraima, com prazo de duração indeterminado.
 
-**Parágrafo único.** O IDJuv está vinculado à Secretaria de Estado da Educação e Dcsnorto SEED, responsável pelas políticas públicas de educação do estado de Roraitna. ' ' ''
+**Parágrafo único.** O IDJuv está vinculado à Secretaria de Estado da Educação e Desporto - SEED, responsável pelas políticas públicas de educação do estado de Roraima.
 
-Da Finalidade
+##### Seção II Da Finalidade
 
-a-.-...... .. Art 2' O IDJuv tem por ânalidade promover, coordenar e executar f)olíticas públicas de desporto, lazer e Juventude no Estado?visando ao 'desenvolvimento social, educacional, tecnológico e cultural do público-alvo, aquandoem conjunto com a população e suasorganizações."'' '"--, '-
+**Art. 2°** O IDJuv tem por finalidade promover, coordenar e executar políticas públicas de desporto, lazer e Juventude no Estado, visando ao desenvolvimento social, educacional, tecnológico e cultural do público-alvo, atuando em conjunto com a população e suas organizações.
 
-':- -. '-.L:.. ' . , Parágrafo único. É também ãnalidade precípua do IDJuv, a implementação ea gestão no âmbito da AdministraçãoPública Estadua],do ProgramaEstadua]de Incentivo ao Eanortc ProEsporte, instituído pela Lei n' 1.859, de 1 8 de setembro de 2023. '""' ' - -' ''l'v- '-.'
+**Parágrafo único.** E também finalidade precípua do IDJuv, a implementação e a gestão no âmbito da Administração Pública Estadual, do Programa Estadual de Incentivo ao Esporte - ProEsporte, instituído pela Lei n° 1.859, de 18 de setembro de 2023.
 
-##### Seção lll Dos Objetivos
+##### Seção III Dos Objetivos
 
-Art. 3' O IDJuv tem por objetivos:
+**Art. 3°** O IDJuv tem por objetivos:
 
-i::: à ::HÇ H Hã$ ::;=.:Tn==':\: 11- promover o desporto comunitário; 111- desenvolver a promoção de atividade física e lazer;
+1 - planejar, coordenar e executar programas de desporto, lazer e juventude, visando à difusão de conhecimentos e a melhoria das condições de vida no âmbito do Desporto, da Juventude e do Lazer, de acordo com as políticas e ações dos Governos Federal e Estadual;
 
-IV - fomentar o esporte e a tecnologia através dos jogos eletrânicos;
+II - promover o desporto comunitário;
 
-V - executar a educação e desporto estudantil, compreendendo o exporte educacional e o esporte de base;
+III - desenvolver a promoção de atividade física e lazer;
 
-VI - promover e gerir o exporte de alto rendimento e apoiar as OrganizaçõesEsportivas;
+IV - fomentar o esporte e a tecnologia através dos jogos eletrônicos;
 
-29/1 2/20.25,21 :22 SEI/GRR - 20688547 - Lei Ordinária
+V - executar a educação e desporto estudantil, compreendendo o esporte educacional e o esporte de base;
 
-Vll - atuar na gestão inclusive e qualidade de vida, promovendo o exporte,o lazer, a saúde e ainclusão social atravésdo desenvolvimento doparadesporto; ' ' VTll - desenvolver programas, proletos e políticas voltados à Juventude;
+VI - promover e gerir o esporte de alto rendimento e apoiar as Organizações Esportivas;
 
-IX - adotar indicadores que sirvam para apresentar e medir os serviços oferecidos aos seus beneHtciários; e
+https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao oriaem=arvore visualizar&id documont=226220528 infor mintam a ir 29/12/20,25, 21:22 SEI/GRR - 20688547 - Lei Ordinária
 
-X - apoiar o associativismo e cooperativismo no âmbito de suasfinalidades.
+VII - atuar na gestão inclusiva e qualidade de vida, promovendo o esporte, o lazer, a saúde e a inclusão social através do desenvolvimento do paradesporto;
 
-CAPÍTULOll DA ESTRUTURA ORGANIZACIONAL BÁSICA
+VIII - desenvolver programas, projetos e políticas voltados à Juventude;
 
-Art. 4' O IDJuv tem a seguinte estrutura organizacional básica: 1- Nível de Administração Superior:
+IX - adotar indicadores que sirvam para apresentar e medir os serviços oferecidos aos seus beneficiários; e
 
-a) Presidência. 11- Nível de Assessoramento:
+X-apoiar o associativismo e cooperativismo no âmbito de suas finalidades.
+
+#### CAPÍTULO II DA ESTRUTURA ORGANIZACIONAL BÁSICA
+
+**Art. 4°** O IDJuv tem a seguinte estrutura organizacional básica:
+
+1 - Nível de Administração Superior:
+
+a) Presidência.
+
+II - Nível de Assessoramento:
 
 a) Chefia de Gabinete;
 
@@ -75,114 +87,160 @@ d) Controle Interno;
 
 e) Comissão de Contratação; e
 
-f) Assessoria de Comunicação (ASCOM) 111- Nível de Execução Instrumental:
+t) Assessoria de Comunicação (ASCOM)
 
-3. 1. Diretoria Administrativa e Financeira (DIRAF) :
+III - Nível de Execução Instrumental:
 
-a) Divisão de Contabilidade, Orçamento e Finanças (DiCOF): l .Núcleo de Programação Orçamentária (NuPrO); 2.Núcleo de Finanças (NuFI); e 3.Núcleo de Contabilidade (NuCont) :
+3.1. Diretoria Administrativa e Financeira (DIRAF):
 
-b) Divisão Administrativa e Gestão Patrimonial (DiAGP): l .Núcleo de Documentação, Protocolo e Arquivo (NuDoc); 2.Núcleo de Património e Logística (NuPat); e 3.Núcleo Administrativo de Contratos e Convénios (NuAC):
+a) Divisão de Contabilidade, Orçamento e Finanças (DiCOF):
 
-c) Divisão de Recursos Humanos (DRH): l .Núcleo de Pessoal (NuP); e
+1.Núcleo de Programação Orçamentária (NuPrO); 2.Núcleo de Finanças (NuFi); e 3.Núcleo de Contabilidade (NuCont):
 
-2.Núcleo de Folha de Pagamento(NuF).
+b) Divisão Administrativa e Gestão Patrimonial (DiAGP):
 
-d) Divisão de Tecnologia da informação (DiTI): l .Núcleo de Suporte Técnico (NuST); e
+1.Núcleo de Documentação, Protocolo e Arquivo (NuDoc); 2.Núcleo de Patrimônio e Logística (NuPat); e 3.Núcleo Administrativo de Contratos e Convênios (NuAC):
 
-2.Núcleo de Programação(NuProg).
+c) Divisão de Recursos Humanos (DRH):
 
-IV - Nível de Execução Programática -- Diretorias Finalísticas: 4. 1. Diretoria de Esporte (DiEsp):
+1.Núcleo de Pessoal (NuP); e 2.Núcleo de Folha de Pagamento (NuF).
 
-a) Divisão de Gestão de Esporte e Lazer (DiGEL); l .Núcleo de Desporto Comunitário (NuDeC);
+d) Divisão de Tecnologia da Informação (DiTI):
 
-2.Núcleo de Promoção de Atividade Física e Lazer (NuPAF); e
+1.Núcleo de Suporte Técnico (NuST); e 2.Núcleo de Programação (NuProg)
 
-29/12/2025,21:22 SEI/GRR - 20688547 - Lei Ordinária
+IV - Nível de Execução Programática - Diretorias Finalísticas:
 
-b) Divisão de Exporte de Alto Rendimento (Dirá): l .Núcleo de Esporte de Alto Rendimento (NuRE);
+4.1. Diretoria de Esporte (DiEsp):
 
-2.Núcleo de Gestão e Apoio as OrganizaçõesEsportivas (NuG/\O).
+a) Divisão de Gestão de Esporte e Lazer (DiGEL);
 
-c) Divisão de Educação e Desporto Estudantil (DiEDE); l .Núcleo de Exporte Educacional (NuED; e 2.Núcleo de Esporte de Base (NuBase).
+1.Núcleo de Desporto Comunitário (NuDeC); 2.Núcleo de Promoção de Atividade Física e Lazer (NuPAF); e https://sei.rr.gov.br/sei/controlador.php?acao=documento imprimir web&acao oridem=arvore visualizarlid dorumantn=226220528 infra mintam
 
-d) Divisão de Gestão Inclusiva e Qualidade de Vida (DiGI) l .Núcleo de Exporte, Inclusão Social e Saúde(Nulnc); e 2.Núcleo de Paradesporto(NuPar) . 4.2. Diretoria da Juventude (DiJuv):
+b) Divisão de Esporte de Alto Rendimento (DiRE):
 
-a) Divisão de Programase Projetos (DiPP): l .Núcleo de Ações Temáticas de Políticas da Juventude (NAT); e 2.Centro de Referência da Juventude (CRJuv);
+1.Núcleo de Esporte de Alto Rendimento (NuRE); 2.Núcleo de Gestão e Apoio as Organizações Esportivas (NuGAO).
 
-b) Divisão deArticulação de Políticas Transversais(DAPT). l.Núcleo de RelaçõesInstitucionais e Articulação Regional de Políticas de Juventude (NuREL); e
+c) Divisão de Educação e Desporto Estudantil (DiEDE);
 
-2.Núcleo de Políticas de Direitos da Juventude (NuPol) Parágrafoúnico. O funcionamento,as atribuições e as responsabil:idades das unidades administrativas e dos dirigentes serão estabelecidospor decreto a ser expedido pelo Chefe do Poder Executivo Estadual
+1.Núcleo de Esporte Educacional (NuED; e 2.Núcleo de Esporte de Base (NuBase).
 
-CAPÍTULOlll DA RECEITA E DO PATRIMÓNIO
+d) Divisão de Gestão Inclusiva e Qualidade de Vida (DiGI).
 
-SeçãoT Da Receita A:rt. 5' Constituem receitas do IDJuv:
+1.Núcleo de Esporte, Inclusão Social e Saúde (NuInc); e 2.Núcleo de Paradesporto (NuPar).
 
-1 - dotações orçamentárias que Ihe forem consignadas no orçamento -do Poder Executivo. seuscréditos adicionais, transferências e repassesque Ihe forem conferidos;
+4.2. Diretoria da Juventude (DiJuv):
 
-11 - recursos provenientes de doações, legados, subvenções e contribuições de pessoas físicas ejurídicas de direito público ou privado, nacionais e intemacionais; 111- recursos provenientes de convênios, acordos, contratos e ajustes celebrados com órgãos ou entesde direito público ou privado, nacionais e internacionais;
+a) Divisão de Programas e Projetos (DiPP):
 
-IV - recursos provenientes de transferências da União dos sia Estados e dos Municípios l mediante convênios, contratos ou acordos de cooperação;
+1 .Núcleo de Ações Temáticas de Políticas da Juventude (NAT); e 2.Centro de Referência da Juventude (CRJuv);
 
-V - receitas provenientes de emolumentos administrativos, venda de Publicações, imaterial técnico, de dados e informações, relacionados às suas áreas de atuação; e
+b) Divisão de Articulação de Políticas Transversais (DAPT).
 
-recursos provenientes do Fundo de Manutenção e Desenvolvitmento da Educação Básica e de Valorizaçãodos Profissionaisda Educação(FUNDEB) para o desenvolvimentodo desporto escolar.
+.Nucleo de Relações Institucionais e Articulação Regional de Políticas de Juventude (NuREL); e
 
-Do Património
+2.Núcleo de Políticas de Direitos da Juventude (NuPol).
 
-Art. 6' Constituem Património do IDJuv:
+**Parágrafo único.** O funcionamento, as atribuições e as responsabilidades das unidades administrativas e dos dirigentes serão estabelecidos por decreto a ser expedido pelo Chefe do Poder Executivo Estadual.
 
-1 - bens, direitos e valores que a qualquer título Ihe sejam adjudicados Olütransferidos;
+#### CAPÍTULO III DA RECEITA E DO PATRIMÔNIO
 
-29/12/2025. 21:22 SEI/GRR - 20688547 - Lei Ordinária
+Seção 1 Da Receita
 
-11- bens patrimoniais, em uso ou não, da Administração Pública Estadual, Direta ou Indireta, que Ihe sejam transferidos; '
+**Art. 5°** Constituem receitas do IDJuv:
 
-111- bens e direitos do ora extinto ]nstituto de Desenvolvimento do ])esparto - IDR, bem mo, todos aqueles,inclusive as praçasesportivase de lazer de património público da Administração Pública Estadual, que na data da publicação desta lei, estavam sob a gestão do IDR; e
+I - dotações orçamentárias que lhe forem consignadas no orçamento do Poder Executivo, seus créditos adicionais, transferências e repasses que lhe forem conferidos;
+
+II - recursos provenientes de doações, legados, subvenções e contribuições de pessoas fisicas e jurídicas de direito público ou privado, nacionais e internacionais;
+
+III - recursos provenientes de convênios, acordos, contratos e ajustes celebrados com órgãos ou entes de direito público ou privado, nacionais e internacionais;
+
+IV - recursos provenientes de transferências da União, dos Estados e dos Municípios mediante convênios, contratos ou acordos de cooperação;
+
+V - receitas provenientes de emolumentos administrativos, venda de publicações, material técnico, de dados e informações, relacionados às suas áreas de atuação; e
+
+VI - recursos provenientes do Fundo de Manutenção e Desenvolvimento da Educação Básica e de Valorização dos Profissionais da Educação (FUNDEB) para o desenvolvimento do desporto escolar.
+
+##### Seção II Do Patrimônio
+
+**Art. 6°** Constituem Patrimônio do IDJuv:
+
+1 - bens, direitos e valores que a qualquer título lhe sejam adjudicados ou transferidos;
+
+https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao origem=arvore visualizar&id documentn=22633053linfra sistam 2/5
+
+II - bens patrimoniais, em uso ou não, da Administração Pública Estadual, Direta ou Indireta, que lhe sejam transferidos;
+
+III - bens e direitos do ora extinto Instituto de Desenvolvimento do Desporto - IDR, bem como, todos aqueles, inclusive as praças esportivas e de lazer de patrimônio público da Administração Pública Estadual, que na data da publicação desta lei, estavam sob a gestão do IDR; e
 
 IV - o que vier a ser constituído na forma legal.
 
-CAPÍTULOIV DOPESSOAL
+#### CAPÍTULO IV DO PESSOAL
 
-Art. 7' O quadro de pessoaldo IDJuv Hlcaconstituído de cargos de provimento efetivo e em comissão
+**Art. 7°** O quadro de pessoal do IDJuv fica constituído de cargos de provimento efetivo e em comissão.
 
-$l' Aos servidores ocupantesdos cargos efetivos, a investidura dar-se-ámediante concurso público de provas e títulos. Aos ocupantes dos cargos em comissão, serão preenchidos, no mínimo de 30% (trinta por cento), por servidores do quadro de provimento efetivo do IDJuv.
+**§1°** Aos servidores ocupantes dos cargos efetivos, a investidura dar-se-á mediante concurso publico de provas e titulos. Aos ocupantes dos cargos em comissão, serão preenchidos, no mínimo de 30% (trinta por cento), por servidores do quadro de provimento efetivo do IDJuv.
 
-$2' O quadro de pessoal do IDJuv será regido pela Lei Complementar n' 53/2001, que dispõe sobre o Regime Jurídico dos Servidores Públicos e Civis do Estado de Roraima. $3' A investidura nos cargos efetivos e em comissão far-se-á por ato do Diretor Presidente, exceção ao Diretor Presidente, que são nomeados por ato do Chefe do Poder Executivo.
+**§2°** O quadro de pessoal do IDJuv será regido pela Lei Complementar n° 53/2001, que dispõe sobre o Regime Jurídico dos Servidores Públicos e Civis do Estado de Roraima.
 
-Art. 8' Ficam criados os cargos em comissão na estrutura do IDJuv, cujo quantitativo e remuneração são os constantes do Anexo 1, parte integrante desta lei.
+$3° A investidura nos cargos efetivos e em comissão far-se-á por ato do Diretor Presidente, exceção ao Diretor Presidente, que são nomeados por ato do Chefe do Poder Executivo.
 
-Art. 9' O Poder Executivo enviará à Assembleia Legislativa Prometo de Lei criando o quadro de pessoal efetivo e o Plano de Cargos Carreiras e Remuneração do IDJuv.
+**Art. 8º** Ficam criados os cargos em comissão na estrutura do IDJuv, cujo quantitativo e remuneração são os constantes do Anexo I, parte integrante desta lei.
 
-CAPITULOV DAS DiSPOsiçõES FnqAis E DAS DiSPOsiçõES TRANSITÓRIAS
+**Art. 9** O Poder Executivo enviará à Assembleia Legislativa Projeto de Lei criando o quadro de pessoal efetivo e o Plano de Cargos Carreiras e Remuneração do IDJuv.
 
-Seçãol Das DisposiçõesFinais
+#### CAPÍTULO V DAS DISPOSIÇÕES FINAIS E DAS DISPOSIÇÕES TRANSITÓRIAS
 
-**Art. 10.** Poderão ser colocados à disposição do IDJuv, para pre:stação de serviços, servidores públicos da Administração Direta, Autárquica e Fundacional do estado,para c}seu funcionamento, até a implantação do quadro permanente de pessoal
+##### Seção I Das Disposições Finais
 
-Das Disposições Transitórias
+**Art. 10.** Poderão ser colocados à disposição do IDJuv, para prestação de serviços, servidores públicos da Administração Direta, Autárquica e Fundacional do estado, para o seu funcionamento, até a implantação do quadro permanente de pessoal.
 
-**Art. 11.** Fica extinto o Instituto de Desenvolvimentodo Desporto - IDR da Estrutura Organizacional da Secretaria de Estado da Educação e Desporto -- SEED.
+##### Seção II Das Disposições Transitórias
+
+**Art. 11.** Fica extinto o Instituto de Desenvolvimento do Desporto - IDR da Estrutura Organizacional da Secretaria de Estado da Educação e Desporto - SEED.
 
 **Parágrafo único.** Ficam extintos também os cargos em comissão do extinto IDR.
 
-**Art. 12.** O Poder Executivo irá expedir os demais atou constitutivos regulamentares para execução da presente lei.
+**Art. 12.** O Poder Executivo irá expedir os demais atos constitutivos regulamentares para execução da presente lei.
 
-**Art. 13.** Esta lei entra em vigor na data de sua publicação
+**Art. 13.** Esta lei entra em vigor na data de sua publicação.
 
-Palácio Senador Hélio Campos/RR, 29 de dezembro de 2025
+Palácio Senador Hélio Campos/RR, 29 de dezembro de 2025.
 
-29/12/2025, 21:22 SEI/GRR - 20688547 - Lei Ordinária
+https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id documento=22633053&infra sistem... 4/5
 
-(assittatuta eLetrõl'fica) ANTONIO DENARIUM Governador do Estado de Roraima
+(assinatura eletrônica) ANTONIO DENARIUM
 
-Documento assinadoeletronicamente por Antonio Denarium, Governâdüir do Estado de Roraima, em 29/12/2025, às 21:13, conforme Art. 5', Xlll, ''b", do Decreto N' 27.971-E/2019
+Governador do Estado de Roraima
 
-W A autenticidade do documento pode ser conferida no endereçol!!i11z8:ZZsçj:uga){:l2rZaiile!!!!car informando o código veriüicador 20i$52139e o código
+sei! Documento assinado eletronicamente por Antonio Denarium, Governador do Estado de assinatura Roraima, em 29/12/2025, às 21:13, conforme Art. 5°, XIII, "b", do Decreto N° 27.971-E/2019. eletrônica
 
-ANEXOI
+A autenticidade do documento pode ser conferida no endereço https://sei.r.gov.br/autenticar informando o código verificador 20652139 e o código CRC B7F3A82D.
 
-i CODIGO l ' v '' -u \.'Lxw/ l Rq 9q 91i nn l pq oa Oll nn
+## ANEXO I
 
-r CNETs-i ASSESSORIA.rURIDICA l Rq R OR717 l Pq Q0Q717 CNETS-l 2 Pq R qR7 17 CNES-ll Rq K 710 q7 CNES-ll R« 6 71q 37 Pq Ã 710 27 CNES-ll Rq 6 7]Q 27 Pq K 710 27 CNES-lll Rq < qQ9 )Q CNES-lll pq < 2ai lo CNES-lll In CNES-lll 6 Rq < qQO oa
+IDJUV - IDJUVR QUADRO DE CARGOS COMISSIONADOS E REMUNERAÇÃO
 
-CNES-lV 3 R$ 4.199.6] R$ 12.598.83 CONTRA:lApÃO CDS-l SECRETARIADAPliESIDENCIA 2 Pq q qqQÁQ CDS-l 22 Rq q 35Q KQ Qqla all le CDS-ll SECRETARIADEDIRETORIA CDS-ll TOTAIS 13101.0003252/2025.14 20688547v3
+| CÓDIGO | CARGOS |  |  | QUANT. VALOR (R$)/ TOTAL (R$) |
+|---|---|---|---|---|
+|  | SUBSIDIO PRESIDENTE | 1 |  | R$ 29.211,00 R$ 29.211,00 |
+|  | SUBSÍDIO DIRETOR |  |  | R$ 24.829,00 R$ 74.487,00 |
+| CNETS-I | ASSESSORIA JURIDICA |  | R$ 8.987,17 | R$ 8.987,17 |
+| CNETS-I | ASSESSOR ESPECIAL |  | R$ 8.987,17 | R$ 17.974,34 |
+| CNES-II | AGENTE DE CONTRATAÇÃO |  | R$ 6.719,37 | R$ 6.719,37 |
+| CNES-II | CHEFE DE CONTROLE INTERNO |  | R$ 6.719,37 | R$ 6.719,37 |
+| CNES-II | ASSESSORIA DE COMUNICAÇÃO |  | R$ 6.719,37 | R$ 6.719,37 |
+| CNES-III | CHEFE DE GABINETE |  | R$ 5.392,29 | R$ 5.392,29 |
+| CNES-III | PREGOEIRO |  | R$ 5.392,29 | R$ S.392,29 |
+| CNES-III | CHEFE DE DIVISÃO | 10 | R$ 5.392,29 | R$ 53.922,90 |
+| CNES-III | ASSISTENTE TECNICO | 6 | R$ 5.392,29 | R$ 32.353,74 |
+|  | MEMBRO DA COMISSAO DE |  |  |  |
+| CNES-IV | CONTRATAÇÃO | 3 | R$ 4.199,61 | R$ 12.598,83 |
+| CDS-I | SECRETÁRIA DA PRESIDENCIA | 2 | R$ 3.359,69 | R$ 6.719.,38 |
+| CDS-I | CHEFE DE NUCLEO | 22 | R$ 3.359,69 | R$ 73.913,18 |
+| CDS-II | SECRETARIA DE DIRETORIA | 3 | R$ 2.696,16 | R$ 8.088,48 |
+| CDS-II | CHEFE DE UNIDADE LOCAL | 40 |  | R$ 2.696,16 R$ 107.846,40 |
+| TOTAIS |  | 98 |  | R$ 457.045,11 |
+| 13101.0003252/2025.14 |  |  |  | 20688547v3 |
+
+https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao origem=arvore visualizar&id dorumantn=22622053Pinfon

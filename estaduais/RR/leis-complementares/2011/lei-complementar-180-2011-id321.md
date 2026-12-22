@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 180, de 07 de julho de 2011
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 LEI COMPLEMENTAR N° 180 DE 7 DE JULHO DE 2011.
 
 "Altera dispositivos da Lei Complementar n° 166, de 16 de julho de 2010, que instituiu a Carreira e o Cargo de Agente Penitenciário da Secretaria de Estado da Justiça e da Cidadania do Estado de Roraima."

@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 336, de 13 de junho de 2002
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 "AMAZÔNIA: PATRIMÔNIO DOS BRASILEIROS"
 
 LEIN° 336 de 13 de Junho de 2002.

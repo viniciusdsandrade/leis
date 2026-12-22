@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 6, de 24 de junho de 1994
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 •
 
 LEI COMPLEMENTAR NP O6 DE 24 DE j unho DE 1994.
@@ -21,7 +23,7 @@ LEI COMPLEMENTAR NP O6 DE 24 DE j unho DE 1994.
 
 O GOVERNADOR DO ESTADO DE RORAIMA, faço saber que a Assembléia Legislativa aprovou e eu sanciono a seguinte Lei:
 
-Art. 1Q - Ao Tribunal de Contas do Estado de Roraima, órgão auxiliar do Poder Legislativo, de controle externo, nos termos das Constituições Federal e Estadual e na forma estabelecida nesta lei,compete:
+Art. 1º - Ao Tribunal de Contas do Estado de Roraima, órgão auxiliar do Poder Legislativo, de controle externo, nos termos das Constituições Federal e Estadual e na forma estabelecida nesta lei,compete:
 
 I - Julgar as contas:
 
@@ -97,7 +99,7 @@ II - fundamentação com que o Conselheiro Relator a- nalisará as questões de 
 
 III - dispositivo com que o Conselheiro Relator de cidirá sobre o mérito do processo.
 
-**Art. 22** - Para desempenho de sua competência o Tribunal receberá, em cada exercício, o rol de responsáveis e suas alterações, e outros documentos ou informações que considerar necessários, na forma estabelecida no Regimento Interno.
+**Art. 2º** - Para desempenho de sua competência o Tribunal receberá, em cada exercício, o rol de responsáveis e suas alterações, e outros documentos ou informações que considerar necessários, na forma estabelecida no Regimento Interno.
 
 **Parágrafo único** - O Tribunal poderá solicitar aos
 
@@ -107,9 +109,9 @@ CAPITULO II
 
 JURISDICAO
 
-**Art. 32** - O Tribunal de Contas do Estado, com sede no Município de Boa Vista, tem ju isdição própria e privativa em todo território estadual, so re as pessoas e matérias sujeitas à sua competência.
+**Art. 3º** - O Tribunal de Contas do Estado, com sede no Município de Boa Vista, tem ju isdição própria e privativa em todo território estadual, so re as pessoas e matérias sujeitas à sua competência.
 
-**Art. 42** - A jurisdiç do Tribunal abrange:
+**Art. 4º** - A jurisdiç do Tribunal abrange:
 
 - 04 -
 
@@ -161,9 +163,9 @@ JULGAMENTO DAS CONTAS
 
 TOMADA E PRESTAÇÃO DE CONTAS
 
-**Art. 52** - Estão sujeitas à Tomada de Contas, as Pes soas indicadas no art. 42 desta L-i, ressalvado o disposto no inciso XXXV do Art. 52 da Const tu ão Federal.
+**Art. 5º** - Estão sujeitas à Tomada de Contas, as Pes soas indicadas no art. 42 desta L-i, ressalvado o disposto no inciso XXXV do Art. 52 da Const tu ão Federal.
 
-**Art. 62** - As cont s administradores e responsá-
+**Art. 6º** - As cont s administradores e responsá-
 
 veis, a que se refere o Art. 42 esta Lei, serão anualmente sub
 
@@ -173,13 +175,13 @@ metidas a julgamento do Tribunal, sob forma de tomada ou presta ção de contas,
 
 **Parágrafo único** - Nas Tomadas ou Prestações de Contas, a que alude este artigo, devem ser incluídos todos os recursos orçamentários e extra-orçamentários, geridos ou não pela unidade ou entidade.
 
-**Art. 72** - As Tomadas e Prestações de Contas, das en tidades e pessoas relacionadas na alínea "a", inciso I do art. 12 desta Lei, deverão estar disponíveis para julgamento no Tribunal até o dia 31 (trinta e um) de agosto de cada ano civil.
+**Art. 7º** - As Tomadas e Prestações de Contas, das en tidades e pessoas relacionadas na alínea "a", inciso I do art. 12 desta Lei, deverão estar disponíveis para julgamento no Tribunal até o dia 31 (trinta e um) de agosto de cada ano civil.
 
 **§ 12** - O descumprimento do prazo estabelecido neste artigo, sem justificativa aceita pelo Plenário, importará a aplicação de multa ao responsável pelo atraso, na forma do art. 63 desta Lei.
 
 **§ 22** - O Tribunal poderá, a qualquer tempo, sem prejuízo do prazo consignado neste artigo, proceder a Tomada de Contas ou Tomada de Contas Especial das pessoas mencionadas na alínea "b", inciso I do art. 12 desta Lei, sempre que tomar conhecimento de irregularidades de que resulte dano ao Erário.
 
-**Art. 82** - Diante da omissão no dever de prestar contas, da não comprovação da aplicação dos recursos repassados pe la União, pelo Estado ou Município, na forma prevista nos incisos II, III e V do art. 42 desta Lei, da ocorrencia de desfal- que ou desvio de dinheiro, bens públicos ou, ainda, da prática de qualquer ato ilegal, ilegítimo ou antieconOmico, de que resulte dano ao Erário, a autoridade administrativa competente, sob pena de responsabilidade solidária, deverá imediatamente adotar providencias objetivando a instauração de Tomada de Con tas Especial para apuração dos fatos, identificação dos reponsá veis e quantificação do dano.
+**Art. 8º** - Diante da omissão no dever de prestar contas, da não comprovação da aplicação dos recursos repassados pe la União, pelo Estado ou Município, na forma prevista nos incisos II, III e V do art. 42 desta Lei, da ocorrencia de desfal- que ou desvio de dinheiro, bens públicos ou, ainda, da prática de qualquer ato ilegal, ilegítimo ou antieconOmico, de que resulte dano ao Erário, a autoridade administrativa competente, sob pena de responsabilidade solidária, deverá imediatamente adotar providencias objetivando a instauração de Tomada de Con tas Especial para apuração dos fatos, identificação dos reponsá veis e quantificação do dano.
 
 **§ 12** - Não ate dido o disposto no caput deste artigo, o Tribunal determinará a in tauração da Tomada de Contas Es pecial, fixando prazo para cump mento dessa decisão.
 
@@ -191,7 +193,7 @@ put deste artigo e seu § 12, será, desde logo, encaminhada ao Tribunal para ju
 
 **§ 32** - Se o dano for de valor inferior à quantia re ferida no parágrafo anterior, a Tomada de Contas Especial será anexada ao processo da respectiva tomada ou prestação de contas anual do administrador ou ordenador de despesas, para julgamento em conjunto.
 
-**Art. 92** - Integrarão a Tomada ou Prestação de Contas, inclusive a Tomada de Contas Especial, das pessoas relacionadas no art. 62, dentre outros elementos estabelecidos no Regimento Interno, os seguintes:
+**Art. 9º** - Integrarão a Tomada ou Prestação de Contas, inclusive a Tomada de Contas Especial, das pessoas relacionadas no art. 62, dentre outros elementos estabelecidos no Regimento Interno, os seguintes:
 
 I - relatório da gestão;
 

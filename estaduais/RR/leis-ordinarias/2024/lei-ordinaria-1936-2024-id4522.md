@@ -13,108 +13,116 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 1.936, de 29 de fevereiro de 2024
 
-Estado de Roraima "Amazânia: património dos brasileiros"
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI Ne 1.936, DE 29 DE FEVEREIRODE 2024
+Estado de Roraima
 
-Institui a Política Estadual de Promoção da Educação Socioemocíonal.
+"Amazônia: patrimônio dos brasileiros"
 
-O GOVERNADORDO ESTADO DERORAIMA: Faço saber que a AssembleiaLegislativaaprovou e eu sanciono a seguinte Lei:
+LEI Nº 1.936, DE 29 DE FEVEREIRO DE 2024.
 
-Art. le Esta Leí institui a Política Estadual de Promoção da Educação Socioemocional.
+Institui a Política Estadual de Promoção da Educação Socioemocional.
 
-**Parágrafo único.** Para fins do disposto nesta Lei, entende-se por educação socioemocional o processo através do qual os alunos aprendem, dentro do currkulo escolar, a refletir e efetivamenteaplicar conhecimentos,atitudes e competências necessárias para o seu desenvolvimento pleno como cidadão.
+O GOVERNADOR DO ESTADO DE RORAIMA: Faço saber que a Assembleia Legislativa aprovou e eu sanciono a seguinte Lei:
 
-Art. 2e São princípios da Política Estadual de Educação Socioemocional
+**Art. 1º** Esta Lei institui a Política Estadual de Promoção da Educação Socioemocional.
 
-príorizaçao do desenvo lvimento pleno das competências soc ioemoc lonais;
+**Parágrafo único.** Para fins do disposto nesta Lei, entende-se por educação socioemocional o processo através do qual os alunos aprendem, dentro do currículo escolar, a refletir e efetivamente aplicar conhecimentos, atitudes e competências necessárias para o seu desenvolvimento pleno como cidadão.
 
-11- valorização da consciência social, empatia e capacidade de se colocar no lugar do outro;
+**Art. 2º** São princípios da Política Estadual de Educação Socioemocional:
 
-111- valorização da vida
+1 - priorização do desenvolvimento pleno das competências socioemocionais;
 
-lv reconhecimento das habilidades sociais e da experiência extra escolar;
+#| - valorização da consciência social, empatia e capacidade de se colocar no lugar do outro;
 
-garantia do direito à formação continuada na educação socioemocional;
+III - valorização da vida;
 
-VI compromisso com a redução da evasão escolar
+IV - reconhecimento das habilidades sociais e da experiência extra escolar;
 
-Vll - liberdade de aprender, ensinar, pesquisar e divulgar a cultura, o pensamento, a arte e o saber;
+V - garantia do direito à formação continuada na educação socioemocional;
 
-Lei Ordinária CASA CIVIL/DATL/LEGISLATIVO 1189346$ $El]3]01.0CÜ0291/2G24.71 / Pg.l
+VI - compromisso com a redução da evasão escolar;
 
-Vlll - pluralismo de ideias e de concepções pedagógicas;
+VII - liberdade de aprender, ensinar, pesquisar e divulgar a cultura, o pensamento, a arte e o saber;
+
+Lei Ordinária CASA CIVIL/DATL/LEGISLATIVO 11893465 SEI 13101.0000291/2024.71/ pg. 1
+
+VIII - pluralismo de ideias e de concepções pedagógicas;
 
 IX - gestão democrática do ensino;
 
 X - vinculação entre a educação escolar, o trabalho e as práticas sociais;
 
-XI - construção de um relacionamentode respeito mútuo, tolerância e cooperação entre discente, docente e núcleo familiar; e
+XI - construção de um relacionamento de respeito mútuo, tolerância e cooperação entre discente, docente e núcleo familiar; e
 
-Xll - respeito à intimidade, à diversidade racial, étnica, crença e valores familiares .
+XII - respeito à intimidade, à diversidade racial, étnica, crença e valores familiares.
 
-Art. 3g São diretrizes da Polkica Estadual de Educação Socioemocional:
+**Art. 3º** São diretrizes da Política Estadual de Educação Socioemocional:
 
-1- a proteção dos direitos da criança e do adolescenteno âmbito da família e da sociedade;
+1 - a proteção dos direitos da criança e do adolescente no âmbito da família e da sociedade;
 
-11- a adoção de uma atitude receptiva e acolhedora no atendimento da criança e do adolescente;
+Il - a adoção de uma atitude receptiva e acolhedora no atendimento da criança e do adolescente;
 
-111- o desenvolvimento de ações voltadas ao fortalecimento das capacidades emocionais;
+III - o desenvolvimento de ações voltadas ao fortalecimento das capacidades emocionais;
 
-IV - a capackação e formação continuada dos profissionais da rede de ensino do Estado de Roraima para atuar de forma eficiente no desenvolvimento das competências socioemocionais;
+IV - a capacitação e formação continuada dos profissionais da rede de ensino do Estado de Roraima para atuar de forma eficiente no desenvolvimento das competências socioemocionais;
 
 V - a promoção de campanhas sistemáticas de promoção da educação socioemocional;
 
 VI - a capacitação de equipe interdisciplinar para atendimento educacional;
 
-Vll - o fortalecimento dos programas de atenção psicopedagógica;
+VII - o fortalecimento dos programas de atenção psicopedagógica;
 
-Vlll - o fortalecimento das competências familiaresem relaçãoà educação socioeemocional da criança e do adolescente no espaço de convivência familiar e comunitária; e
+VIII - o fortalecimento das competências familiares em relação à educação socioeemocional da criança e do adolescente no espaço de convivência familiar e comunitária; e
 
 IX - o conhecimento da realidade social domiciliar das crianças e adolescentes, por meio da assistência multidisciplinar promovida pelo Estado.
 
-Art. 4g Esta Polkica tem por objetivo promover o pleno desenvolvimento das competências socioemocíonais da população acadêmica da
+**Art. 4º** Esta Política tem por objetivo promover o pleno desenvolvimento das competências socioemocionais da população acadêmica da
 
-Lel Ordinária CASA CIVil/DATE/LEGiSLATivo 118913465 $E1 1310].0000291/202'}.71/ P9. 2
+Lei Ordinária CASA CIVIL/DATL/LEGISLATIVO 11893465 SEI 13101.0000291/2024.71/ pg.2 rede de ensino do Estado de Roraima.
 
-rede de ensino do Estado de Roraima
+**Art. 5º** Esta Política tem por objetivos específicos:
 
-Art. 5e Esta Polkicatem por objetivos específicos
+I - promover o autoconhecimento de forma a possibilitar que o indivíduo seja capaz de reconhecer as próprias emoções, os próprios pensamentos e valores, especialmente:
 
-1 - promover o autoconhecimento de forma a possibilitar que o indivíduoseja capaz de reconhecer as próprias emoções, os próprios pensamentos e valores, especialmente:
-
-a) autopercepção
+a) autopercepção;
 
 b) identificação das emoções;
 
 c) reconhecimento dos pontos fortes;
 
-d) resolução de problemas
+d) resolução de problemas;
 
 e) avaliação de resultados;
 
-f) reflexão
+f) reflexão;
 
-g)tolerância; e
+g) tolerância; e
 
-h) cidadania
+h) cidadania.
 
-Art. 6e Ficaa critério de cada unidade escolar adotar a referida política no seu projeto pedagógico.
+**Art. 6º** Fica a critério de cada unidade escolar adotar a referida política no seu projeto pedagógico.
 
-Art. 7g Esta Lei define o mínimo de especificações e funcionalidades da Política, de forma que o Poder Executivo regulamentará a presente lei e estabelecerá os critérios para sua implementação e cumprimento.
+**Art. 7º** Esta Lei define o mínimo de especificações e funcionalidades da Política, de forma que o Poder Executivo regulamentará a presente lei e estabelecerá os critérios para sua implementação e cumprimento.
 
-Art. 8g Esta Lei entra em vigor na data de sua publicação
+**Art. 8º** Esta Lei entra em vigor na data de sua publicação.
 
-Palácio Senador Hélio Campos/RR, 29 de fevereiro de 2024
+Palácio Senador Hélio Campos/RR, 29 de fevereiro de 2024.
 
-(assinatura eletrânica) ANTONIO DENARIUM Governador do Estado de Roraima
+(assinatura eletrônica) ANTONIO DENARIUM
 
-Documento assinado eletronicamente por Antonio Denarium, Governador do Estado de Roraima, em 29/02/2024,às 20:24, conforme Art. 5e, Xlll, ''b", do Decreto Ne 27.971-E/201g.
+Governador do Estado de Roraima
 
-Lei Ordlnárli} CASA CIVIL/DATL/LEGlsLATlyC> 118934$5 SEi]310].a00029]/2024.71 /Pg. 3
+sei! Documento assinado eletronicamente por Antonio
 
-A autenticidade do documento pode ser conferida no endereço informando o código verifícador 11763811 e o código CRCA2A30948.
+Denarium, Governador do Estado de Roraima, em 29/02/2024, às 20:24, conforme Art. 5º, XIII, "b", do Decreto Nº 27.971-E/2019.
+
+Lei Ordinária CASA CIVIL/DATL/LEGISLATIVO 11893465 SEI 13101.0000291/2024.71/ pg. 3
+
+ELA autenticidade do documento pode ser conferida no
+
+endereço https://sei.rr.gov.br/autenticar informando o código verificador 11763811 e o código CRC A2A30948.
 
 13101.0000291/2024.71 11893465v2
 
-Lei Ordirláría CASA CIVIL/í.)ATL/LEGl$LATlyO 11893465 SEi13]0j.QQOü291/2024.71 /Pg.4
+Lei Ordinária CASA CIVIL/DATL/LEGISLATIVO 11893465 SEI 13101.0000291/2024.71/ pg. 4

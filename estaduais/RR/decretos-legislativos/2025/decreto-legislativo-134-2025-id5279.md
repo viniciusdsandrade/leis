@@ -13,24 +13,26 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 134, de 18 de dezembro de 2025
 
-© @& ASSEMBLEIA LEGisLATivA DO ESTADO DE RORAiMA 8i:gl 13oralma
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-DECRETO LEG[SLATIVQ N.134/2025
+ASSEMBIEIA ECISLATIVA DO ESTADO DE RORAIMA ET Roraima Assembleia Legislativa
 
-Declara de utilidade pública o instituto Moeu Norte.
+DECRETO LEGISLATIVO N. 134/2025
 
-A ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIB'iA fa2:saberqueo Plenário aprovou e eu, presidente da Assembleia Legislativa, promulgo o segu.antedecreto IP cri el nt;xfn
+Declara de utilidade pública o Instituto Meu Norte.
 
-Art. ]' Fica declarado de utilidade pública, nos termos da Lei Estadua] n. 050, de ]2 de novembro de t993 e sua alteração, o Instituto Meu Norte, inscrito no CNPJ sob o n. 44.339.576/0001 -53, entidade privada e sem fins lucrativos.
+A ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA faz saber que o Plenário aprovou e eu, presidente da Assembleia Legislativa, promulgo o seguinte decreto legislativo:
 
-**Parágrafo único.** Ao Instituto Meu Norte, a que se refere o caput deste artigo, são asseguradosos direitos e vantagens da legislação vigente.
+**Art. 1°** Fica declarado de utilidade pública, nos termos da Lei Estadual n. 050, de 12 de novembro de 1993 e sua alteração, o Instituto Meu Norte, inscrito no CNPJ sob o n. 44.339.576/0001-53, entidade privada e sem fins lucrativos.
 
-Art. 2' Este decreto legislativo entra em vigor na data de sua publicação.
+**Parágrafo único.** Ao Instituto Meu Norte, a que se refere o caput deste artigo, são assegurados os direitos e vantagens da legislação vigente.
 
-Palácio Antânio Augusto Marfins, 18 de dezembrode 2025 FRANCISCO DOS AssinClode firma dig tal por SANTOS SAMPA10:õ8371764200
+**Art. 2°** Este decreto legislativo entra em vigor na data de sua publicação.
 
-SAMPAI0:68371 764200 Oados:2026.02.05 16:15:53
+Palácio Antônio Augusto Martins, 18 de dezembro de 202: FRANCISCO DOS FRANCISCO DOS SANTO SANTOS SAMPAIO:68371764200 SAMPAIO:683711764200 Dados: 2026.02.05 161553
 
-Deputado Estadual SOLDADO SAMPAIO Presidente da Assembleia Legislativa do Estado de Roraima
+Deputado Estadual SOLDADO SAMPAIO
 
-Praçado Centro Cívico, 202 -- Centro CEP 69301-380 Boa Vista -- Roraima Brasil. Pane (95) 4009-5500/5501 ALE-RR na internet: h!;p$t//g!:g:lçg:bli
+Presidente da Assembleia Legislativa do Estado de Roraima
+
+Praça do Centro Cívico, 202 - Centro - CEP 69301-380 - Boa Vista - Roraima - Brasil. Fone (95) 4009-5500/5501. ALE-RR na internet: https://al.rr.leg.br/.

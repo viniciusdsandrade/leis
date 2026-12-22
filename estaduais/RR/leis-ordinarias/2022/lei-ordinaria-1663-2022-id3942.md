@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 1.663, de 01 de abril de 2022
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 Estado de Ro raima "Amazânia: património dos brasileiros"
 
 LEI Ng 1.663, DE l9 DE ABRIL DE 2022

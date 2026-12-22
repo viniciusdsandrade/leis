@@ -13,16 +13,26 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 77, de 16 de setembro de 2025
 
-@ gK ASSEMBI.EIA LEGisi.Alva oo ESTADO DE RORAiMA ltlile!:1luu
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-DECRETOLEGISLATIVON.077/2025
+ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA Assembleia Legis
 
-Concede a comenda Ordenei do Mérito Legislativo, na categoria Grande Mérito, ao presidente da igreja evangélica Assembleia de Deus em Roraima, pastor l;mamar Pessoa Ramalho, e dá outras providências.
+DECRETO LEGISLATIVO N. 077/2025
 
-A ASSEMBLEIA LEGISLATIVA DO ESTADODE RORAIMA õiz saberqueo Plenário aprovou e eu, presidenteda Assembleia Legislativa, promulgo o seg;uinteDecreto Legislativo: Art. I' Fica concedida a comenda Ordem do Mérito Legislativo, na categoria Grande Mérito, ao presidente da igreja evangélica Assembleia de Deus em Roraima, Pastor lsamar PessoaRamalho,nos termosdo Decreto Legislativo n. 05, de 14 de junho de 2006 e sua alteração. Art. 2' A Mesa Diretora adotará as providências necessárias à realização da sessão especial de entrega da comenda constante no presente instrumento normativo.
+Concede a comenda Ordem do Mérito Legislativo, na categoria Grande Mérito, ao presidente da igreja evangélica Assembleia de Deus em Roraima, pastor Isamar Pessoa • Ramalho, e dá outras providências.
 
-Art. 3' Este decreto legislativo entra em vigor na data de sua publicação.
+A ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA faz saber que o Plenário aprovou e eu, presidente da Assembleia Legislativa, promulgo o seguinte Decreto Legislativo:
 
-Palácio Antânio Augusto Martins, 16 de setembro de 2025
+**Art. 1°** Fica concedida a comenda Ordem do Mérito Legislativo, na categoria Grande Mérito, ao presidente da igreja evangélica Assembleia de Deus em Roraima, Pastor Isamar Pessoa Ramalho, nos termos do Decreto Legislativo n. 05, de 14 de junho de 2006 e sua alteração.
 
-Praça do Centro Cívico, 202 -- Centro -- CEP 69301-380 -- Boa Vista -- Roraima Brasil. Fone (95) 4Q09-5500/5501 ALE-RR na intemet: httos://al.n.leg.br/.
+**Art. 2°** A Mesa Diretora adotará as providências necessárias à realização da sessão especial de entrega da comenda constante no presente instrumento normativo.
+
+**Art. 3º** Este decreto legislativo entra em vigor na data de sua publicação.
+
+Palácio Antônio Augusto Martins, 16 de setembro de 2025.
+
+Deputado Esta Deputado EStaT SOLDADO SAMPAIO
+
+. Presidente da Asse -leia Legislativa do Estado de Roraima
+
+Praça do Centro Cívico, 202 - Centro - CEP 69301-380 - Boa Vista - Roraima - Brasil. Fone (95) 4009-5500/5501. ALE-RR na internet: https://al.rr.leg.br/.

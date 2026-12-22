@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 67, de 05 de abril de 1994
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 •«.. «y. os DE »m iJSSSíEJSS Seccénfrlo
 
 f2: Sk AUTORIZA O PODER EXECUTIVO A REFI $''?! r: nl NANCIAR A DÍVIDA MOBILIÁRIA DO ES C: : ^ ^y TADO E OS SALDOS DEVEDORES DE OPE % Oj RAÇÕES DE CREDITO INTERNO DE RES- Si? Q PONSABILIDADE DA ADMINISTRAÇÃO Dl ^"S RETA E- INDIRETA DO ESTADO JUNTO A TC ÓRGÃOS E ENTIDADES CONTROLADOS Dl (S&1 c» ('£ RETA OU INDIRETAMENTE PELA UNIÃO, ° LU E DÁ OUTRAS PROVIDÊNCIAS. O

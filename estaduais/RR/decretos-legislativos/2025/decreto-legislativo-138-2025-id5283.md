@@ -13,6 +13,8 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 138, de 18 de dezembro de 2025
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 @ :5i$2@% ASSEWS].EIA i.EGÍSLAT]VA DO ES'FADO DE RORAÍMA g,]g :==lU=
 
 DECRETO LEG[SLATTVO N. ]38/2025

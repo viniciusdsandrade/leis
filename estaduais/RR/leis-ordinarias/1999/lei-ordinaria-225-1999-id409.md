@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 225, de 30 de junho de 1999
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 OOC 7 3 1 jii w 02 s 4 5o
 
 LEIN- 225 de 30 de junho de 1999.

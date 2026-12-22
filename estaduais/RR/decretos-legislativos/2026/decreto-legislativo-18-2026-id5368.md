@@ -13,20 +13,28 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 18, de 19 de maio de 2026
 
-© 118@S% ASSEmmi,EiA LEGiSLATivA DO ESTADO DE RORAIMA @ll$1 zulu.=
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-DECRETOLEGISLATIVON.018/2026
+ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA Roraima
 
-Declara de utilidade pública O Grupo Folclórico Coração de Estudante no Estado de Roraima.
+DECRETO LEGISLATIVO N. 018/2026
 
-A ASSEMBLEIA LEGISLATIVA DO ESTADODE ROjiAIMA faz saberqueo Plenário aprovou e eu, presidente da Assembleia Legislativa, promulgo o seguinte Decreto legislativo:
+Declara de utilidade pública 0 Grupo Folclórico Coração de Estudante no Estado de Roraima.
 
-Art. I' Fica declarada de utilidade pública, nos termos da Lei Estadual n. 050, de 12 de novembro de 1993, O Grupo Folclórico Coração de Estudante,associaçÊío privada, sem fins lucrativos, inscrita no CNPJ n. 13.597.730/0001-63.
+A ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA faz saber que o Plenário aprovou e eu, presidente da Assembleia Legislativa, promulgo o seguinte Decreto legislativo:
 
-Art. 2' A entidade a que se refere o art. I' deste Decreto Legislativo aplicam-se os direitos, vantagens e obrigações constantes da legislação vigente.
+**Art. 1°** Fica declarada de utilidade pública, nos termos da Lei Estadual n. 050, de 12 de novembro de 1993, O Grupo Folclórico Coração de Estudante, associação privada, sem fins lucrativos, inscrita no CNPJ n. 13.597.730/0001-63.
 
-Art. 3' Este Decreto Legislativo entra em vigor na data de sua publicação
+**Art. 2º** À entidade a que se refere o art. 1º deste Decreto Legislativo aplicam-se os direitos, vantagens e obrigações constantes da legislação vigente.
 
-Palácio Antânio Augusto Marfins, 19 de maio de 2026
+**Art. 3º** Este Decreto Legislativo entra em vigor na data de sua publicação.
 
-Praça do Centro Cívico, 202 Centro -- CEP 69301-380 Boa Vista Roraima Brasil. Fone (95) 4009-5500/5501 ALE-RR na internet: ilttDs://al.n'.leg.bi/
+Palácio Antônio Augusto Martins, 19 de maio de 2026.
+
+Dep Estadual JORGE EVERTON
+
+Presidente em Exerci da Assembleia Legislativa do Estado de Roraima
+
+()
+
+Praça do Centro Cívico, 202 - Centro - CEP 69301-380 - Boa Vista - Roraima - Brasil. Fone (95) 4009-5500/5501. ALE-RR na internet: https://al.n.leg.br/

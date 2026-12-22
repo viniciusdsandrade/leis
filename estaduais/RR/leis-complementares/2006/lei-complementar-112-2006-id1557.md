@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 112, de 03 de outubro de 2006
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 Va.^v O 'v:\3 ; í^ ^
 
 "Amazônia: Patrimônio dos Brasileiros"

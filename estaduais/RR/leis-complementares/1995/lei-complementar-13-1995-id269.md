@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 13, de 14 de dezembro de 1995
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 C.1
 
 LEI COMPLEMENTAR N° 013 /95 Boa Vista - RR,14 de dezembro de 1995.

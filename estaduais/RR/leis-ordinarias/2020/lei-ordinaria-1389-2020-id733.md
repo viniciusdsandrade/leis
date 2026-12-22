@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 1.389, de 07 de maio de 2020
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 Estado de Roraima Án azõtlia: pafr{ lábio dos brasileiros
 
 LEI N' 1.389 DE 7 DE MAIO DE 2020

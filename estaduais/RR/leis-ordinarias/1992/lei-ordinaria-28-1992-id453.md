@@ -13,15 +13,17 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 28, de 23 de dezembro de 1992
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 LEI N2 28 DE 23 DE DEZEMBRO DE 1992
 
 "CRIA A GRATIFICAÇÃO DE ESTI NULO À PRODUTIVIDADE - GEP, PARA O FISCO ESTADUAL E DÁ OUTRAS PROVIDÊNCIAS".
 
 O GOVERNADOR DO ESTADO DE RORAIMA, faço saber que a Assembléia Legislativa do Estado aprovou e eu sanciono a (seguinte Lei:
 
-**Art. 12** - Fica instituída, para os servidores perten centes ao quadro de pessoal do extinto Território Federal de RoraJ. ma, ocupantes do cargo de Agente Fiscal, no exercício das ativida des de fiscalização na Secretaria de Estado da Fazenda, a Gratificação de Estímulo à Produtividade - GEP, retroativa a outubro de 1992, pelo atingimento de metas de desempenho e eficácia, ijios ter mos e condições fixadas nesta Lei e no seu regulamento, até a apro vação de norma disciplinadora da carreira, no âmbito do Governo do Estado de Roraima. ;
+**Art. 1º** - Fica instituída, para os servidores perten centes ao quadro de pessoal do extinto Território Federal de RoraJ. ma, ocupantes do cargo de Agente Fiscal, no exercício das ativida des de fiscalização na Secretaria de Estado da Fazenda, a Gratificação de Estímulo à Produtividade - GEP, retroativa a outubro de 1992, pelo atingimento de metas de desempenho e eficácia, ijios ter mos e condições fixadas nesta Lei e no seu regulamento, até a apro vação de norma disciplinadora da carreira, no âmbito do Governo do Estado de Roraima. ;
 
-**Art. 22** - Farão jus à percepção da GEP os Agentes Fis cais quando:
+**Art. 2º** - Farão jus à percepção da GEP os Agentes Fis cais quando:
 
 I - no exercício de suas atividades específicas;
 

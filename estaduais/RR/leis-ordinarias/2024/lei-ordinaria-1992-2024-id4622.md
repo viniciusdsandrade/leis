@@ -13,40 +13,50 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 1.992, de 01 de julho de 2024
 
-Estado de Roraima "Amazõnia: património dos brasileiros"
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI Ng 1.992, DE le DE JULHO DE 2024
+Estado de Roraima
 
-Institui a Semana Estadual da Acessibilidade no Estado de Roraima .
+"Amazônia: patrimônio dos brasileiros"
 
-O GOVERNADORDO ESTADO DERORAIMA:
+LEI Nº 1.992, DE 1º DE JULHO DE 2024.
 
-seguinteLei: Faço saber que a AssembleiaLegislativaaprovou e eu sanciono a
+Institui a Semana Estadual da Acessibilidade no Estado de Roraima.
 
-~.:"w'=:=bH,l: IB-8Bi:::lEÊâw
+O GOVERNADOR DO ESTADO DE RORAIMA:
 
-Art. 2Q A semana a que se refere o art. le, fica inclui:la no Calnndá.-in C)facialde Eventos do Estado de Roraima. ' '''' "''--"- -,"-'.---'a--'
+Faço saber que a Assembleia Legislativa aprovou e eu sanciono a seguinte Lei:
 
-Art. 3e São objetivos da Semana Estadual da Acessibilidade
+**Art. 1º** Fica instituída, no âmbito do estado de Roraima, a Semana Estadual da Acessibilidade, a ser realizada, anualmente, na terceira semana do mês de maio, em alusão ao Dia Mundial da Conscientização sobre Acessibilidade.
 
-1- sensibilizar as pessoas sobre as dificuldades vix/idas nelas nêSSns'' com deficiência e mobilidade reduzida; '' ' '' '--- '"'''- F'u-'-'-'ua
+**Art. 2º** A semana a que se refere o art. 1º, fica incluída no Calendário Oficial de Eventos do Estado de Roraima.
 
-11- promover a divulgação de conhecimento sobre ace!;sibilidade;
+**Art. 3º** São objetivos da Semana Estadual da Acessibilidade:
 
-sociedade inclusiva e solidária.uma ação proativa em direção à cone;trução de uma
+1 - sensibilizar as pessoas sobre as dificuldades vividas pelas pessoas com deficiência e mobilidade reduzida;
 
-Art. 4e Esta Lei entra em vigor na data de sua publicaçêio
+II - promover a divulgação de conhecimento sobre acessibilidade;
 
-PalácioSenador HélioCampos/RR, le de julho de 2024
+III - estimular uma ação proativa em direção à construção de uma sociedade inclusiva e solidária.
 
-(assinatura eletrõníca) ANTONIO DENARIUM Governador do Estado de Roraima
+**Art. 4º** Esta Lei entra em vigor na data de sua publicação.
 
-Documento assinado eletronicamente por Antonio Denarium, Governador do Estado de Roraima, em 01/'07/2024,às 20:17, conforme Art. 5e, Xlll, "b'', do Decreto Ne 27.971-E/20lg. Leí Ordinária CASA r.IVIL/[)ATL/[-F(31$1..AT]vo ] 3a77993 $E1 13101.GOC1463/2024.23/ PÇã
+Palácio Senador Hélio Campos/RR, 1º de julho de 2024.
 
-H
+(assinatura eletrônica) ANTONIO DENARIUM
 
-@ H A autenticidade do documento pode ser mnf:erma no código
+Governador do Estado de Roraima
+
+sei! Documento assinado eletronicamente por Antonio
+
+Denarium, Governador do Estado de Roraima, em 01/07/2024, às assinatura eletrônica
+
+20:17, conforme Art. 5º, XIII, "b", do Decreto N° 27.971-E/2019.
+
+Lei Ordinária CASA CIVIL/DATL/LEGISLATIVO 13477995 SEI 13101.0001463/2024.23 / pq. 1
+
+A autenticidade do documento pode ser conferida no endereço https://sei.rr.gov.br/autenticar informando o código f verificador 13371552 e o código CRC 92CCA8F6.
 
 13101.0001463/2024.23 13477995v3
 
-Leí Ordinária CASA CIVIL/DATL/LE(31$LAI'l\./O $E! }3101.0D01463/202{.23
+Lei Ordinária CASA CIVIL/DATL/LEGISLATIVO 13477995 SEI 13101.0001463/2024.23 pg.2

@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 1.184, de 18 de maio de 2017
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 !■ nir StVi;!,;31 411`SIZIY.1j7,..; GOVERNO DE RORAIMA -"?.\\*:4 ti 04~
 
 LEI N ° 1.184 DE 18 DE MAIO DE 2017

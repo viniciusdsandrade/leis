@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 1.703, de 14 de julho de 2022
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 LEIN'1.703,DE14DEJULHODE2022
 
 Dispõe sobre a afixação de cartazes informativos sobre a obrigatoriedade de comunicação às autoridades competentes de casos de estupro e assédio sexual, conforme especifica.

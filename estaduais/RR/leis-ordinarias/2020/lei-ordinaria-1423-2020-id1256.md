@@ -13,30 +13,43 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 1.423, de 29 de julho de 2020
 
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
+
 30/07/2020 SEI/GRR - 0414516 - Lei Ordinária
 
-Estado de Roraima 'Amazâtüa: patrimõ)aio dos brasileiros"
+Estado de Roraima
 
-LEIN' /'423DE 29 DEJULHODE2020
+"Amazônia: patrimônio dos brasileiros"
 
-Dispõesobre alteração da Lei n' 1.371,de 15 de janeiro de 2020,que estima a Receita e Fixa a Despesa do Estado para o Exercício de 2020, com a redação dada pela Lei n' 1.420, de 7 de julho de 2020 .
+LEIN° / •423 DE 29 DE JULHO DE 2020
 
-O GOVERNADOR DO ESTADO DE RORAIMA, Faço saber que a Assembleia Legislativa aprovou e eu sanciono a seguinte Lei
+Dispõe sobre alteração da Lei n° 1.371, de 15 de janeiro de 2020, que estima a Receita e Fixa a Despesa do Estado para o Exercício de 2020, com a redação dada pela Lei n° 1.420, de 7 de julho de 2020.
 
-Art. I' Fica alterada a Lei n' 1.371, de 15 de janeiro de 2020, mediante alterações na codificação de ações da Unidade Orçamentária 19.604 - Fundo Estadual de Segurança Pública - FESP/RR , constante do Ane;; 1,da Lei n' 1.420, de 7 dejulho de 2020, conforme deta]hamento abaixo: ]=]
+O GOVERNADOR DO ESTADO DE RORAIMA,
 
-CÓDIGOESPECIFICAÇÃO 06.i 8i.037.2485 ENFRENTAMENTOA CRiMnqALiDADE VIOLENTA 06.128.037.2486 VALORIZAÇÃO DOS PROFISSIONAISDE SEGURANÇA PÚBLICA
+Faço saber que a Assembleia Legislativa aprovou e eu sanciono a seguinte Lei:
 
-Art. 2' Esta Lei entra em vigor na data de sua publicação. 8 B '\
+**Art. 1°** Fica alterada a Lei n° 1.371, de 15 de janeiro de 2020, mediante alterações na codificação de ações da Unidade Orçamentária 19.604 - Fundo Estadual de Segurança Pública - FESP/RR, constante do Anexo 1, da Lei n° 1.420, de 7 de julho de 2020, conforme detalhamento abaixo:
 
-Palácio Senador Hélio Campos/RR, 2g dejulho de 2020.
+| CÓDIGO | ESPECIFICAÇÃO |
+|---|---|
+| 06.181.037.2485 | ENFRENTAMENTO A CRIMINALIDADE VIOLENTA |
+| 06.128.037.2486 | VALORIZAÇÃO DOS PROFISSIONAIS DE SEGURANÇA PÚBLICA |
 
-ã (assinatura etetrâllical ANTONIO DENARIUB{ Govemador do Estado de Roraima
+**Art. 2°** Esta Lei entra em vigor na data de sua publicação.
 
-Documentoassinadoeletronicamentepor Antonio Denaríum, Governador do Estado de Roraima. em 29/07/2020, às 20:41 , conforme Art. 5', Xlll, "b", do Decreto N' 27.971-E/2019.
+Palácio Senador Hélio Campos/RR, 2 9 de julho de 2020.
 
-A autenticidade do documento pode ser conferida no endereço bUiZ8;Z/êg!.ugex,bl:Zalllç11ú ,r infonnando o código verificador 04145 16 e o código CRC 637932FE.
+(assinatura eletrônica) ANTONIO DENARIUM
 
-16101 .000384/2020.14 04 145 16v3
+Governador do Estado de Roraima
 
-hups ://sei. rr.gov. b r/se i/controlado r.ph p?acao=docu mento.imprimir.web&aca o.origem =a rvo re.visu al iza r&id.docu mento=482879&infra.siste ma : 1/1
+sei! Documento assinado eletronicamente por Antonio Denarium, Governador do Estado de Roraima, em assinatura 29/07/2020, às 20:41, conforme Art. 5°, XIII, "b", do Decreto N° 27.971-E/2019.
+
+eletrônica
+
+A autenticidade do documento pode ser conferida no endereço https://sci.r.gov.br/autenticar informando o código verificador 0414516 e o código CRC 637932FE.
+
+16101.000384/2020.14 0414516v3
+
+https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=482879&infra\_sistema=... 1/1

@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 975, de 11 de junho de 2014
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 IR LEGISLPTIÜA / RÜRAIHfl ll-JUW-2814 16:51 081258 1/2
 
 ESTADO DE RORAIMA "Amazônia: Patrimônio dos Brasileiros'

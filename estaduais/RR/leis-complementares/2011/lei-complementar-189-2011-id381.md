@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 189, de 02 de dezembro de 2011
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 LEI COMPLEMENTAR Ni' 189 DE 2 DE DEZEMBRO DE 2011 .
 
 "Altera dispositivos da Lei Complementar n° 142, de 29 de dezembro de 2008, alterada pela Lei Complementar Estadual n° 175, de 26 de janeiro de 2011 e pela Lei Complementar n" 177, de 05 de maio de 2011, e dá outras providências."

@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 581, de 16 de janeiro de 2007
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 "Amazônia: Patrimônio dos Brasileiros "
 
 LEIN^8:bE 16 DE JANEIRO DE 2007. "Dispõe sobre o Plano de Cargos, Carreiras e Remunerações da Universidade Estadual de Roraima - UERR, e dá outras providências." S

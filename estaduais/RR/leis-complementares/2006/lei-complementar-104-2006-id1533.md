@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 104, de 09 de junho de 2006
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 y^loic lob
 
 GOVERNO DE RORAIMA "Amazônia: Patrimônio dos BrasHeiros"

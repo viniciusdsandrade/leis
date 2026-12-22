@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 43, de 13 de julho de 1993
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 DE JULHO
 
 DISPÕE SOBRE A REORGANIZAÇÃO DA COORDENA DORIA DE COMUNICAÇÃO SOCIAL, ALTERA ARTI GOS E INCISOS DA LEI NO 001 DE 26/01/91, E DÃ OUTRAS PROVIDENCIAS.
@@ -25,7 +27,7 @@ O GOVERNADOR DO ESTADO DE RORAIMA, faço saber guel a Assembleia Legislativa do 
 
 acrescido da alínea "b", no seu inciso I:
 
-Artigo 9Q .... J. • • • •
+Artigo 9º .... J. • • • •
 
 Si) • •••
 

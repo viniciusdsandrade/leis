@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.387, de 26 de junho de 2026
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 591#$i2K. ASSEMBLEIA LEGiSLATivA DO ESTAOO DE RORAiMA IR1181 Roraima
 
 LEI N' 2.387,DE 26 DE JUNHO DE 2026

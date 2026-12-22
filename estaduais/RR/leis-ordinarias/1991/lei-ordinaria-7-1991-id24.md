@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 7, de 15 de agosto de 1991
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 PTT.TV" —-"V r.
 
 LEI N2 007 DE 15 DE AGOSTO DE 1991, ir r. í i<
@@ -139,7 +141,7 @@ Secretárlo"
 
 Art. 8S - A Comarca de Boa Vista terá duas varas, sen do uma cível e outra criminal.
 
-**Art. 92** - Aos Juizes da Vara cível compete, ressalva dos os casos de competência específica:
+**Art. 9º** - Aos Juizes da Vara cível compete, ressalva dos os casos de competência específica:
 
 I - Processar, julgar e executar as ações contenciosas ou administrativas, de natureza civil ou comercial, bem como seus respectivos incidentes;
 

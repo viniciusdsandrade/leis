@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 78, de 06 de outubro de 2004
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 DO--7 154 0- 1\olo9
 
 LEI COMPLEMENTAR N° 78 DE 6 DE OUTUBRO DE 2004.

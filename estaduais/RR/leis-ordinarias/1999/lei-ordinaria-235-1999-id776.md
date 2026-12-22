@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 235, de 18 de outubro de 1999
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 GABINETE DO GOVERNADOR \_. ; ;j ^í> '
 
 LEIN2 235 de 18 de outubro de 1999

@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 64, de 24 de fevereiro de 2003
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 GOVERNO DE RORAIMA "AMAZoNIA: PATRIM8N10 DOS BRASILEIROS"
 
 LEI COMPLEMENTAR N° 064 de 24 de Fevereiro de 2003.

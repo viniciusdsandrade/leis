@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 127, de 04 de dezembro de 2007
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 LEI COMPLEMENTARN° 127 DE 04 DE DEZEMBRO DE 2007.
 
 Altera dispositivos da Lei Complementar n° 008, de 30 de dezembro de 1994, que dispõe sobre a Carreira do Fisco Estadual, alterada pelas Leis Complementares 026/98, 028/99, 033/99, 036/00, 040/01 e 102/06, e dá outras providências/\*

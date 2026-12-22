@@ -13,96 +13,114 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.119, de 27 de fevereiro de 2025
 
-27/02/2025, 18:30 SEI/GRR - 16509611 - Lei Ordinária
-
-Estado de Roraima 'Amazõttia: património dos brasileiros"
-
-LEI N' 2.119,DE 27 DE FEVEREIRO DE 2025 Estabelece objetivos e diretrizes para a Rede de ;LEençãoà Saúde Materna e Infantil no estado de Roraima, e dá ousas providênc;ias.
-
-O GOVERNADOR DO ESTADO DE RORAIMA Faço saber que a Assembleia Legislativa aprovou e eu sanciono a seguinte Lei
-
-Art. I' Na Rede de Atenção à SaúdeMatema e Infantil no estadodo Roraima, serão observadosos objetivos e as diretrizes estabelecidosnesta lei, com vistas à promoção-de um atendimento integral, equitativo e humanizado à saúde de gestantes, puérperas, recém-nascidos e crianças
-
-Art. 2' São objetivos das medidas de atenção à saúde materna e i:nfantil no estadedo Roraima:
-
-1 - contribuir para a organização e fortalecimento da Rede de Atençâlo à Saúde Mate. Infantil, promovendo um atendimento regionalizado, coordenado e contínuo;
-
-11 - incentivar a investigaçãoe monitoramentodos óbitos matcrttlose infantis, como instrumento de gestãopara a melhoria da qualidade da assistênciaprestada;
-
-111- estimular a mobilização social e a participação atavade comum:cidadesfamíliíg na promoçãoda saúdematernae infantil, por meio de atividadespresenciais,campanhaseducativasg de divulgação em redes sociais; e
-
-IV - garantir o cuidado integral à saúde da gestante, desde o pré-natal até o pós-parto, 'éom atenção especial ao atendimento das mulheres en] situação de vulnerabilidade social.
-
-AJt. 3' As medidas de atençãoà saúdematema e infantil obedecerãoà:sseguintesdiretrizes
-
-l-VET.ADO
-
-11- vigilância dos óbitos matemos e infantis
-
-a) notificação compulsória de todos os óbitos matemos e infanta: através do Sistema Nacional de Agravos de Notificação (SINAN) ;
-
-b) investigaçãorigorosa de todos os óbitos maternos e infantis com o objetivo de identificar falhas na rede de atenção e propor soluções imediatas;
-
-c) monitoramento contínuo das taxas de mortalidade materna e l.lafantil, utilizando os indicadores como ferramenta para a readequação das políticas públicas.
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
 27/02/2025, 18:30 SEI/GRR - 16509611 - Lei Ordinária
 
-Aít. 4' O estado de Roraima garantirá, sem geração de custos adiclionais, a execução dos exames de triagem neonatal, em especial o teste do pezinho ampliado, e assegurará(lue os resultados sejam entreguespor meio de documentos físicos, digitais ou platafomias acessíveisvia intemet.
+Estado de Roraima
 
-Art. 5' As unidades hospitalares, maternidades e demais estabellecimentosde saúde localizados no estado deverão garantir a imunização de todos os recém-nascidos, pr-a:tnaturosou a termo, e assegurara continuidade do calendário vacinal nas Unidades Básicas de Saúde e Centros de Referência de Imunobiológicos Especiais.
+"Amazônia: patrimônio dos brasileiros"
 
-Art. 6' As diretrizes desta Lei devem ser implementadas em consonêlnciacom as nomias do Sistema único de Saúde (SUS), não gerando novos custos para o estado, e as açõeslprevistas deverão ser integradas aos programas já existentes na rede pública de saúde.
+LEI N° 2.119, DE 27 DE FEVEREIRO DE 2025.
 
-Art. 7' Esta Lei entra em vigor na data de suapublicação
+Estabelece objetivos e diretrizes para a Rede de Atenção à Saúde Materna e Infantil no estado de Roraima, e dá outras providências.
 
-Palácio Senador Hélio Campos/RR, 27 de fevereiro de 2025
+O GOVERNADOR DO ESTADO DE RORAIMA: Faço saber que a Assembleia Legislativa aprovou e eu sanciono a seguinte Lei:
 
-(assinatut'a eletrânica) ANTONIO DENARIUM Governador do Estado de Roraima
+**Art. 1º** Na Rede de Atenção à Saúde Materna e Infantil no estado do Roraima, serão observados os objetivos e as diretrizes estabelecidos nesta lei, com vistas à promoção de um atendimento integral, equitativo e humanizado à saúde de gestantes, puérperas, recém-nascidos e crianças. S
 
-Documentoassinadoeletronicamentepor Antonio Denarium, Governador do Estado de Roraima, em 27/02/2025, às 11:06, conforme Art. 5', Xlll, "b", do Decreto N' 27.971-E/2019.
+**Art. 2º** São objetivos das medidas de atenção à saúde materna e infantil no estado do Roraima:
 
-AautenticidadedodocumentoPodeserconferidano . .. . . --''-' ç.,:.. endereçob!!ps;ZZssi:ni:ge3C:!21Za13tenti(nr informando o código venhcador lloioõivo e o comigo CRCIE5FDB43.
+I - contribuir para a organização e fortalecimento da Rede de Atenção à Saúde Materna e Infantil, promovendo um atendimento regionalizado, coordenado e contínuo;
 
-16509611v2 13101.0000318/2025.14
+II - incentivar a investigação e monitoramento dos óbitos materrios e infantis, como instrumento de gestão para a melhoria da qualidade da assistência prestada;
 
-2/2 ht+ne-//cnirr nnv hr/sní/controlador.ohD?acao=documento.imprimir.web&acao.origem=arvore.visualizar&iddocumento:1 8139046&infra sistem.
+III - estimular a mobilização social e a participação ativa de comunidades e famílias na promoção da saúde materna e infantil, por meio de atividades presenciais, campanhas educativas elde divulgação em redes sociais; e
 
-@ 18iã$1% ASSEMBI.EIA LUGisi.A'alVA DO ESTADO OE RORAnaA lil:ilnoralma CONSIDERANDO que o veto parcial aposto à Lei n. 2.119, de 27 de fevereiro de 2025, foi rdeitado na sessãoordinária de 15 de abril de 2025, PUBLIQUEM-SE os dis;positivos votados, confomle art. 43, $ 8', da Constituição Estadual de Roraima.
+IV - garantir o cuidado integral à saúde da gestante, desde o pré-natal até o pós-parto, 'com atenção especial ao atendimento das mulheres em situação de vulnerabilidade social.
 
-LEI N. 2.119,DE 27 DE FEVEREIRO DE 2025
+**Art. 3º** As medidas de atenção à saúde materna e infantil obedecerão às seguintes diretrizes:
 
-Partesvetadasda Lei n. 2.119,de 27 de fevereiro de 2025, que estalbelece objetivos e diretrizes para a Rede de Atenção à Saúde Materna e Infantil no estado de Roraima, e dá outras providências.
+1 - VETADO.
 
-O PRESIDENTEDA ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA, nos temposdo $ 8' do art. 43 da Constituição Estadual, promulga:
+II - vigilância dos óbitos maternos e infantis:
 
-Art. I' O inciso 1, do 3', da Lei n 2.1 19, de 27 de fevereiro de 2025, passa a vigorar com a seguinte redação:
+a) notificação compulsória de todos os óbitos maternos e infantis através do Sistema Nacional de Agravos de Notificação (SINAN);
 
-Art. 3' [. . .] 1 - organizaçãoda Rede de Atenção à Saúde Matema e Iníàntil:
+b) investigação rigorosa de todos os óbitos maternos e infantis, com o objetivo de identificar falhas na rede de atenção e propor soluções imediatas;
 
-a) garantiade unidadesde inferênciapara o atendimento de gestantes e crianças em condições de alto risco em todas as regiões de saúde do estado;
+c) monitoramento contínuo das taxas de mortalidade materna e infantil, utilizando os indicadores como ferramenta para a readequação das políticas públicas.
 
-b) garantia de acesso rápido e eficiente a serviços de diagnóstico especializado, incluindo o exame ecofetal p;araa detecção de cardiopatias congênitas;
+httns://sei.rr.aov.br/sei/controlador.oho?acao=documento imprimir web&acao oriaem=arvore visualizar&id documentn=181.3904flinfra sistom 1/7 27/02/2025, 18:30 SEI/GRR - 16509611 - Lei Ordinária
 
-c) fortalecimento dos bancos de leite humano e ampliação dos postos de coleta de leite matemo em todas as regiões;
+**Art. 4°** O estado de Roraima garantirá, sem geração de custos adicionais, a execução dos exames de triagem neonatal, em especial o teste do pezinho ampliado, e assegurará que os resultados sejam entregues por meio de documentos físicos, digitais ou plataformas acessíveis via internet.
 
-d) mapeamento constante das unidades hospitalaresque realizam partos de risco habitual e de alto risco, l:para assegurar a adequada organização dos fluxos assistenciais;
+**Art. 5º** As unidades hospitalares, maternidades e demais estabelecimentos de saúde localizados no estado deverão garantir a imunização de todos os recém-nascidos, prematuros ou a termo, e assegurar a continuidade do calendário vacinal nas Unidades Básicas de Saúde e Centros de Referência de Imunobiológicos Especiais.
 
-e) garantia de acesso a uni-=iadesde terapia intensiva neonatal em matemidades de referência, para atendimento- especializado a recém-nascidos de alto risco;
+**Art. 6°** As diretrizes desta Lei devem ser implementadas em consonância com as normas do Sistema Único de Saúde (SUS), não gerando novos custos para o estado, e as ações previstas deverão ser integradas aos programas já existentes na rede pública de saúde.
 
-f) implementação de um sistema infomiatizado de acompanhamento
+**Art. 7°** Esta Lei entra em vigor na data de sua publicação.
 
-Praçado Centro Cínico, 202 -- Centro CEP 69301-380 -- Boa Vista -- Roraima Brasil. Fine (9.5)4009-5500/5501 ALE-RR na intemet: https://al.rr.lee.br/.
+Palácio Senador Hélio Campos/RR, 27 de fevereiro de 2025.
 
-llilãiwu ASSEMBI.EiALeGiSLA'nvA oo ESTADODEROnAnÁA lil:il namlma
+(assinatura eletrônica) ANTONIO DENARIUM
 
-individualizado de Restantes de alto risco, com dados integrados entre: as unidades de saúde;
+Governador do Estado de Roraima
 
-g) garantia da realização de todos os exames de triagem neonatal, inclulindo o teste do pezinho ampliado;
+sei! 8 Documento assinado eletronicamente por Antonio Denarium, Governador do Estado de assnaru a Roraima, em 27/02/2025, às 11:06, conforme Art. 5°, XIII, "b", do Decreto N° 27.971-E/2019. eletrónica
 
-h) implementação de medidas educativas nas matemidades e unidades de saúde para capacitar pais e responsáveis em primeiros socorros, especialmenteno caso de engasgamento ou asülxia de recém-nascidos;
+A autenticidade do documento pode ser conferida no endereço https://sei.rr.gov.br/autenticar informando o código verificador 16368196 e o código CRC 1E5FDB43.
 
-i) garantia de acesso a sf:rviços de saúde mental, para diagnóstico e tratamento de transtornos psíquicos associados ao puerpério. ]
+13101.0000318/2025.14 16509611v2
 
-Palácio Antõnio Augusto Martins, 211de abril de 2025
+2/2
 
-Praça do Centro Cívico, 202 Centro -- CEP 69301-380 Boa Vista Roraíma Brasíl. Fone(9:;) 4009-5500/5501 ALE-RR na intemet: httos://al.rr.lea.br/.
+htne licei rr anv hr/sei/controlador.pho? acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=18139046&infra\_sistem...
+
+ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA //-] Roraima
+
+CONSIDERANDO que o veto parcial aposto à Lei n. 2.119, de 27 de fevereiro de 2025, foi rejeitado na sessão ordinária de 15 de abril de 2025, PUBLIQUEM-SE os dispositivos vetados, conforme art. 43, § 8°, da Constituição Estadual de Roraima.
+
+LEI N. 2.119, DE 27 DE FEVEREIRO DE 2025
+
+Partes vetadas da Lei n. 2.119, de 27 de fevereiro de 2025, que estabelece objetivos e diretrizes para a Rede de Atenção à Saúde Materna e Infantil no estado de Roraima, e dá outras providências.
+
+O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA, nos termos do § 8° do art. 43 da Constituição Estadual, promulga:
+
+**Art. 1°** O inciso I, do 3°, da Lei n. 2.119, de 27 de fevereiro de 2025, passa a vigorar com a seguinte redação:
+
+**Art. 3º** [...] 1 - organização da Rede de Atenção à Saúde Materna e Infantil:
+
+a) garantia de unidades de referência para o atendimento de gestantes e crianças em condições de alto risco em todas as regiões de saúde do estado;
+
+b) garantia de acesso rápido e eficiente a serviços de diagnóstico especializado, incluindo o exame ecofetal para a detecção de cardiopatias congênitas;
+
+c) fortalecimento dos bancos de leite humano e ampliação dos postos de coleta de leite materno em todas as regiões;
+
+d) mapeamento constante das unidades hospitalares que realizam partos de risco habitual e de alto risco, para assegurar a adequada organização dos fluxos assistenciais;
+
+e) garantia de acesso a unidades de terapia intensiva neonatal em maternidades de referência, para atendimento especializado a recém-nascidos de alto risco;
+
+| 4 | f) implementação de um | sistema |
+|---|---|---|
+|  | informatizado de | acompanhamento |
+
+Praça do Centro Cívico, 202 - Centro - CEP 69301-380 - Boa Vista - Roraima - Brasil. Fone (95) 4009-5500/5501. ALE-RR na internet: https://al.rr.leg.br/.
+
+ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA - Roraima Assembleia Legislativa
+
+individualizado de gestantes de alto risco, com dados integrados entre as unidades de saúde;
+
+g) garantia da realização de todos os exames de triagem neonatal, incluindo o teste do pezinho ampliado;
+
+h) implementação de medidas educativas nas maternidades e unidades de saúde para capacitar pais e responsáveis em primeiros socorros, especialmente no caso de engasgamento ou asfixia de recém-nascidos;
+
+i) garantia de acesso a serviços de saúde mental, para diagnóstico e tratamento de transtornos psíquicos associados ao puerpério.
+
+Palácio Antônio Augusto Martins, 28 de abril de 2025.
+
+Deputado FAT SOLDADO SAMPAIO
+
+Presidente da Assen ela Legislativa do Estado de Roraima
+
+Praça do Centro Cívico, 202 - Centro - CEP 69301-380 - Boa Vista - Roraima - Brasil. Fone (95) 4009-5500/5501. ALE-RR na internet: https://al.rr.leg.br/.

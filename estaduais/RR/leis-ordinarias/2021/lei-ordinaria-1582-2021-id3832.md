@@ -13,64 +13,82 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 1.582, de 13 de dezembro de 2021
 
-Estado de Roraima "Amazânia: património dos brasileiros"
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI Ne 1.582 , DE 13 DE DEZEMBRO DE 2021
+Estado de Roraima
 
-Institui a PolíticaEstadual de Incentivo à Prática de Esportes na Terceira Idade e dá outras providências.
+"Amazônia: patrimônio dos brasileiros"
 
-O GOVERNADORDO ESTADO DERORAIMA, Faço saber que a Assembleia Legislativa aprovou e eu sanciono a seguinte Lei:
+LEI Nº 1.582 , DE 13 DE DEZEMBRO DE 2021.
 
-Art. le Fica instituída a Política Estadual de Incentivo à Prática de Esportes na terceira Idade, cujo objetivo é desenvolver ações, programas e atividadesvoltadaspara o bem-estare a melhoriada qualidadede vida dos idosos residentes no estado de Roraima, em consonância com as diretrizes da Política Nacionaldo Idoso, nos termos do art. 4P da Lei FederalnQ8.842, de 4 de janeiro dê 1994,e com os ditamesda Lei Federalng l0.741, de lo de outubro'de 2003 (Estatutodo Idoso), e da Leí FederalnQ11.438, de 29 de dezembrode 2006 (Lã ele
+Institui a Política Estadual de Incentivo à Prática de Esportes na Terceira Idade e dá outras providências.
 
-**Art. 29** Considera-se idosa, para os efeitos desta lei, toda pessoa coM idade igual ou superior a 60(sessenta) anos de idade. á
+O GOVERNADOR DO ESTADO DE RORAIMA,
 
-Art. 3P Constituem diretrizes da Política Estadual de Incentivo à Prática de Esportes na Terceira Idade: g
+Faço saber que a Assembleia Legislativa aprovou e eu sanciono a seguinte Lei:
 
-1 - incentivar e criar políticas, programas e projetos de esporte ê atividades físicasque promovama melhoriada qualidadede vida do idoso iã estimulem sua participação na comunidade; g g
+**Art. 1º** Fica instituída a Política Estadual de Incentivo à Prática de Esportes na Terceira Idade, cujo objetivo é desenvolver ações, programas e atividades voltadas para o bem-estar e a melhoria da qualidade de vida dos idosos residentes no estado de Roraima, em consonância com as diretrizes da Política Nacional do Idoso, nos termos do art. 4º da Lei Federal nº 8.842, de 4 de janeiro de 1994, e com os ditames da Lei Federal n° 10.741, de 1º de outubro de 2003 (Estatuto do Idoso), e da Lei Federal n° 11.438, de 29 de dezembro de 2006 (Lei Pelé).
 
-11- apoiar a realização de eventos esportivos, tais como olimpíadas da terceira idade, envolvendotodas as regiões do estado, em parceria com as prefeituras municipais e entidades da sociedade civil organizada;
+**Art. 2º** Considera-se idosa, para os efeitos desta lei, toda pessoa com idade igual ou superior a 60 (sessenta) anos de idade.
 
-- fomentar parcerias e convênios com prefeituras e faculdades de educação fbica.
+**Art. 3º** Constituem diretrizes da Política Estadual de Incentivo à Prática de Esportes na Terceira Idade:
+
+atividades físicas estimulem sua participação na comunidade;
+
+II - apoiar a realização de eventos esportivos, tais como olimpíadas da terceira idade, envolvendo todas as regiões do estado, em parceria com as prefeituras municipais e entidades da sociedade civil organizada;
+
+III - fomentar parcerias e convênios com prefeituras e faculdades de educação física.
 
 **Parágrafo único.** Poderão as entidades e organizações representativas da pessoa idosa legalmente constituídas apresentar propostas e projetos, bem como organizar e promover os eventos esportivos.
 
-Lei Ordinária CASA CIVIL/DATL/LEGISI.ATiv0 362871 Ü $Ei13101.0004585/2021.29/ P9.l
+Lei ordinária CASA CIVIL/DATL/LEGISLATIVO 3628710 SEI 13101.0004585:2021.291 pg. 1 - .
 
-Art. 4Q (VETADO)
+**Art. 4°** (VETADO).
 
-Art. 5e O Poder Executivo regulamentará a presente lei no que couber
+**Art. 5º** O Poder Executivo regulamentará a presente lei no que couber..
 
-Art. 6e Esta lei entra em vigor na data de sua publicação
+**Art. 6º** Esta lei entra em vigor na data de sua publicação.
 
-PalácioSenador Hélio Campos, 13 de dezembro de 2021
+Palácio Senador Hélio Campos, 13 de dezembro de 2021.
 
-(assinatura eletrõnica) ANTONIO DENARIUM Governador do Estado de Roraíma
+(assinatura eletrônica) ANTONIO DENARIUM
 
-gÊI #: Documento assinado eletronicamente por Antonio IWlllü Denarium, Governador do Estado de Roraima, em 13/12/2021 as 23:40, conforme Art. 5g, Xlll, "b'', do Decreto Ne 27.971-E/2019.
+Governador do Estado de Roraima
 
-® B A autenticidade do documento pode ser conferida no endereç.o verificador 3628401
+sei! Documento assinado eletronicamente por Antonio
 
-13101.000458 5/2021.29 informando o código e o código CRC ID39D07E. '
+Denarium, Governador do Estado de Roraima, em 13/12/2021, às 23:40, conforme Art. 5º, XIII, "b", do Decreto Nº 27.971-E/2019.
 
-3628710v2
+A autenticidade do documento pode ser conferida no endereço https://sei.rr.gov.br/autenticar informando o código verificador 3628401 e o código CRC 1D39D07E.
 
-Leí Ordiné1la CASA CIVil/DATL/LEGISLA'ríyC =1628710 $EI 1310'i.0004.585/2Q21.2Ç)/ P9 2
+13101.0004585/2021.29 3628710v2
 
-Roraima Assembleia Legislativa r\ldardoPovo
+Lei Ordinária CASA CIVIL/DATL/LEGISLATIVO 3628710 SEI 13101.0004585/2021.29/ pg. 2
 
-CONSIDERANDO que o veto parcial aposto à Lei n. 1.582, de 13 de dezembro de 2021, foi rdeitado na sessão ordinária de 8 de março de 2022, PUBLIQUEM-SE os dispositivos votados, conforme art. 43, $ 8', da Constituição Estadual de Roraima.
+Roraima Assembleia Legislativa
 
-LEI N. 1.582,DE 13 DE DEZEMBRO DE 2021
+= C. Poder do Font
 
-Partes vetadas da Lei n. ].582, de 13 de dezembrode 2021, que institui a Política Estadual de Incentivo à Prática de Esportes na Terceira Idade e dá outras providências.
+CONSIDERANDO que o veto parcial aposto à Lei n. 1.582, de 13 de dezembro de 2021, foi rejeitado na sessão ordinária de 8 de março de 2022, PUBLIQUEM-SE os dispositivos vetados, conforme art. 43, § 8°, da Constituição Estadual de Roraima.
 
-A ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA promulga
+LEI N. 1.582, DE 13 DE DEZEMBRO DE 2021
 
-Art. I' O artigo 4' da Lei n. 1.582, de 13 de dezembrode 2021, passaa vigorar com a seguinte redação:
+Partes vetadas da Lei n. 1.582, de 13 de dezembro de 2021, que institui a Política Estadual de Incentivo à Prática de Esportes na Terceira Idade e dá outras providências.
 
-Art. 4' Para a execução da Política Estadual de Incentivo à Prática de Esportes na Terceira Idade, as entidades e organizações representativas das pessoas idosas legalmente constituídas, que atendam à pessoa idosa, poderão receber recursos da Secretaria de Estado da Educação e Desporto (SEED), com a garantia de recursos da pasta em rubrica específica, observando-se a legislação vigente. $ 1' Os recursos de que trata o caput serão destinados, pnontariamente, parao incentivoà realização de eventose à recuperação de espaços flísicos. $ 2' As parcerias poderão ser realizadas diretamente entre as entidades da sociedade civil organizada e o Estado, bem como mediante interveniência dos Municípios onde estão estabelecidas.
+A ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA promulga:
 
-Palácio Antânio Augusto Martins, 8 de março de 2022
+**Art. 1°** O artigo 4° da Lei n. 1.582, de 13 de dezembro de 2021, passa a vigorar com a seguinte redação:
 
-Praça do Centro Cívico, 202 ALE-RR na internet: !!UDs://a].rr.]$g: br/.
+**Art. 4°** Para a execução da Política Estadual de Incentivo à Prática de na Terceira Idade, as entidades e organizações representativas das pessoas idosas legalmente constituídas, que atendam à pessoa idosa, poderão receber recursos da Secretaria de Estado da Educação e Desporto (SEED), com a garantia de recursos da pasta em rubrica específica, observando-se a legislação vigente.
+
+**§ 1°** Os recursos de que trata o caput serão destinados, prioritariamente, para o incentivo à realização de eventos e à recuperação de espaços físicos.
+
+**§ 2º** As parcerias poderão ser realizadas diretamente entre as entidades da sociedade civil organizada e o Estado, bem como mediante interveniência dos Municípios onde estão estabelecidas.
+
+Palácio Antônio Augusto Martins, 8 de março de 2022.
+
+Deputado Estadual S DADO SAMPAIO
+
+Presidente da Assembleia y legislativa do Estado de Roraima
+
+Praça do Centro Cívico, 202 - Centro - CEP 69301-380 - Boa Vista - Roraima - Brasil. Fone (95) 4009-5500/5501. ALE-RR na internet: https://al.rr.leg.br/

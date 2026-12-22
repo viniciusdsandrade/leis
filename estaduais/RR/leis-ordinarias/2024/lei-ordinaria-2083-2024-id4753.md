@@ -13,36 +13,42 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.083, de 16 de dezembro de 2024
 
-16/12/24,19:13 SEI/GRR - 15661507 - Lei Ordinária
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Estado de Roraima 'Antclzânia: patrimõttio dos brasileiros"
+16/12/24, 19:13 SEI/GRR - 15661507 - Lei Ordinária
 
-LEI N' 2.083, DE 16 DE DEZEMBRO DE 2024
+Estado de Roraima
 
-Altera a toponímia do município de São Luiz, no estado de Roraima, para São Luiz doAnauá.
+"Amazônia: patrimônio dos brasileiros"
 
-OGOVERNADORDOESTADODERORAINIA Faço saber que a Assembleia Legislativa aprovou e eu sanciona a seguinte Lei
+LEI N° 2.083, DE 16 DE DEZEMBRO DE 2024.
 
-Art. I' Fica alteradaa toponímia do município de São Luiz, no estadode Roraima, para São Luiz do Anauá.
+Altera a toponímia do município de São Luiz, no estado de Roraima, para São Luiz do Anauá.
 
-Art. 2' Esta alteração é realizada nos termos do art. 17-B da Constituição do Estado de raima, incluído pela Emenda à Constituição n' 88, de 10 de outubro de 202:3, após a realização de pjeb.iscito com a população diretamente interessada, confot-lne consulta realizada pelo Tribunal Regional Eleitoral no dia 06 de outubro de 2024. ' '
+O GOVERNADOR DO ESTADO DE RORAIMA:
 
-Art. 3' A alteração do nome do município de São Luiz para São Luiz do Anauá deverá ser implementada em todos os órgãos oficiais e documentos públicos no prazo de até 18(i (cento e oitenta) dias, a partirdapublicaçãodestalei. ' ' ~ ' '"'-' -'"'
+Faço saber que a Assembleia Legislativa aprovou e eu sanciono a seguinte Lei:
 
-. Parágrafo único. A alteração prevista no caput desde artigo aplica-;seapenas a documentos :ublicos cuja emissão tenha ocorrido após a pub]icação desta ]ei, não havendo nc:cessidadede alteração, retiÊicação ou reemissão de documentos antigos, emitidos antes de sua vigência. '''"-'--'
+**Art. 1°** Fica alterada a toponímia do município de São Luiz, no estado de Roraima, para São Luiz do Anauá.
 
-Art. 4' Esta lei entra em vigor na data de sua publicação
+**Art. 2º** Esta alteração é realizada nos termos do art. 17-B da Constituição do Estado de Roraima, incluído pela Emenda à Constituição n° 88, de 10 de outubro de 2023, após a realização de plebiscito com a população diretamente interessada, conforme consulta realizada pelo Tribunal Regional Eleitoral no dia 06 de outubro de 2024.
 
-Palácio Senador Hélio Campos/RR, 16 de dezembro de 2024
+**Art. 3º** A alteração do nome do município de São Luiz para São Luiz do Anauá deverá ser implementada em todos os órgãos oficiais e documentos públicos no prazo de até 180 (cento e oitenta) dias, a partir da publicação desta lei.
 
-(assinatura eletrânicci) ANTONIO DENARIUM Governador do Estado de Rorainaa
+**Parágrafo único.** A alteração prevista no caput desde artigo aplica-se apenas a documentos públicos cuja emissão tenha ocorrido após a publicação desta lei, não havendo necessidade de alteração, retificação ou reemissão de documentos antigos, emitidos antes de sua vigência.
 
-assinado eletronicamente por Antonio Denarium, Governador do Estado de eln 16/12/2024, às 10:21, confomle Art. 5', Xlll, "b", do Decreto NO27.971-E/2019
+**Art. 4°** Esta lei entra em vigor na data de sua publicação.
 
-A autenticidade do documento pode ser conferida no
+Palácio Senador Hélio Campos/RR, 16 de dezembro de 2024.
 
-endereço3AB89C gQ)I'brZai1liÊli!!sar informando o código verificador 15460375 e o código
+(assinatura eletrônica) ANTONIO DENARIUM
 
-!5661507v2
+Governador do Estado de Roraima
 
-hups://sei. rr. gov. br/sei/controlado r. php?acao=d ocumento.i mprimír.web&a cao.origem=a rvore.visualiza r&iddocumen to= 172 15024&infrasistem . 1/1
+sei! Documento assinado eletronicamente por Antonio Denarium, Governador do Estado de assinatura Roraima, em 16/12/2024, às 10:21, conforme Art. 5°, XIII, "b", do Decreto N° 27.971-E/2019. eletrônica
+
+A autenticidade do documento pode ser conferida no endereço https://sei.rr.gov.br/autenticar informando o código verificador 15460375 e o código CRC BC3AB89C.
+
+13101.0002998/2024.11 1566150772
+
+https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=17215024&infra\_sistem... 1/1

@@ -13,26 +13,38 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.226, de 02 de julho de 2025
 
-Estado de Roraima Amazânia: património dos brasileiros
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI NQ 2.226, DE 2 DE JULHO DE 2025
+Estado de Roraima
 
-Institui o Dia Estadual do Pescador e da Pescadora
+"Amazônia: patrimônio dos brasileiros"
 
-O GOVERNADOR DO ESTADO DERORAIMA: Faço saber que a Assembleia Legislativa aprovou e eu sanciono a seguinte Lei:
+LEI Nº 2.226, DE 2 DE JULHO DE 2025.
 
-Art. l9 Ficainstituído Diado Pescador e da Pe:scadora. a ser comemorado anualmente em 29 de junho, como forma de reconhecer e valorizar a importância da ativídade pesqueira dos pescadores e pescadoras, p-araa economia. cultura e sustentabilidade ambiental.
+Institui o Dia Estadual do Pescador e da Pescadora.
+
+O GOVERNADOR DO ESTADO DE RORAIMA:
+
+Faço saber que a Assembleia Legislativa aprovou e eu sanciono a seguinte Lei:
+
+**Art. 1º** Fica instituído o Dia do Pescador e da Pescadora, a ser comemorado anualmente em 29 de junho, como forma de reconhecer e valorizar a importância da atividade pesqueira dos pescadores e pescadoras, para a economia, cultura e sustentabilidade ambiental.
 
 **Parágrafo único.** O Dia do Pescador e da Pescadora passa a integrar o Calendário Oficial de Eventos do Estado de Roraima.
 
-Art. 2e Esta Lei entra em vigor na data de sua publicaçêio
+**Art. 2º** Esta Lei entra em vigor na data de sua publicação.
 
-PalácioSenador Hélio Campos/RR, 2 de julho de 2025
+Palácio Senador Hélio Campos/RR, 2 de julho de 2025.
 
-(assinatura eletrânica) ANTONIO DENARIUM Governador do Estado de Roraima
+(assinatura eletrônica) ANTONIO DENARIUM
 
-Documento assinado eletronicamente por Antonio Denarium, Governador do Estado de Roraima, em 02/07/2025,às 17:49. conforme Art. 5g. Xlll, ''b'', do Decreto Ne 27.971-E/201g.
+Governador do Estado de Roraima
 
-© A autenticidadedo documento pode ser conferida no endereço informando o código verlficador 18090581 e o código CRC613AD4BE.
+sei. Documento assinado eletronicamente por Antonio
+
+Denarium, Governador do Estado de Roraima, em 02/07/2025, às assinatura eletronica
+
+17:49, conforme Art. 5º, XIII, "b", do Decreto N° 27.971-E/2019.
+
+A autenticidade do documento pode ser conferida no endereço https://sei.rr.gov.br/autenticar informando o código verificador 18090581 e o código CRC 613AD4BE.
 
 13101.0001699/2025.41 18194835v2

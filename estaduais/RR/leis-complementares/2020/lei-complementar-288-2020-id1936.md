@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 288, de 04 de março de 2020
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 GOVERNO DE RORAIMA "AWazõnia: Património dos Brasileiros"
 
 LEI COMPLEMENTAR-N' 2 t8 DE .oq$nE DE 2020

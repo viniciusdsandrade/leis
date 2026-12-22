@@ -13,66 +13,76 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 29, de 30 de maio de 2025
 
-@ igK ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAiMA ll.ii'18 :=ii=:el:.atw
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-DECliETOLEGl$LATIVON.029/2025
+ASSEMBLEIA LECISLATIVA DO ESTADO DE KAKAN E Roraima
 
-Concedea Comenda Orgulho de Roraima às pessoas queindica.
+DECRETO LEGISLATIVO N. 029/2025
 
-A ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIM.zl faz saberque o Plenário aprovou e eu, presidenteda Assembleia Legislativa, promulga o seguinte decreto legislativo: Art. 1" Fica concedida a Comenda orgulho de Roraima às oessoas abaixo relacionadas, que atuaram ou atuam na imprensa roraimense, como forma de reconhecimento à contribuição desses profissionais para a sociedade e o estado de Roraima:
+Concede a Comenda Orgulho de Roraima às pessoas que indica.
 
-1 - Atbnso Valter Parente Pinto (in memorial);
+A ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA faz saber que o Plenário aprovou e eu, presidente da Assembleia Legislativa, promulgo o seguinte decreto legislativo:
 
-11- Airlene de Medeiros Carvalho; 111- Ainilcar Sérgio Teixeira Soares Júnior;
+**Art. 1°** Fica concedida a Comenda Orgulho de Roraima às pessoas abaixo relacionadas, que atuaram ou atuam na imprensa roraimense, como forma de reconhecimento à contribuição desses profissionais para a sociedade e o estado de Roraima:
 
-IV - Bemardo da Sirva;
+1 - Afonso Valter Parente Pinto (In memoriam);
 
-V - Carlos Alberto Alvos;
+Il - Airlene de Medeiros Carvalho;
 
-VI - Damião Marquei de Lama;
+III - Amilcar Sérgio Teixeira Soares Júnior;
 
-Vll - Dennefer Costa Sirva Honorato;
+IV - Bernardo da Silva;
 
-Vlll - Francisco Arado Peneira;
+V - Carlos Alberto Alves;
 
-IX - Francisco Espiridião Chagas;
+VI - Damião Marques de Lima;
 
-X - José Aroldo Pinheiro;
+VII - Dennefer Costa Silva Honorato;
+
+VIII - Francisco Araújo Pereira;
+
+IX - Francisco Espiridião Chagas; \* - José Aroldo Pinheiro;
 
 XI - José Eduardo de Figueiredo;
 
-Xll - José Mana Gomes Cameiro; Xll] - José Ribamar da Rocha;
+XII - José Maria Gomes Carneiro;
 
-XIV - Josué Alvos de Araújo;
+XIII - José Ribamar da Rocha;
+
+XIV - Josué Alves de Araújo;
 
 XV - Lindonaldo Francisco dos Santos;
 
-XVI - Mana Eudiene Martins;
+XVI - Maria Eudiene Martins;
 
-XVll - Mana Luciene Sampaío Barbosa Madeiros;
+XVII - Maria Luciene Sampaio Barbosa Medeiros;
 
-XVlll - Neuraci de Lama Soares;
+XVIII - Neuraci de Lima Soares;
 
 XIX - Paulo Geovany Cândido Bezerra;
 
-XX - Raimundo Novato Figueredo Sousa;
+XX - Raimundo Nonato Figueredo Sousa;
 
 XXI - Sandra Michelli Andrade Carreiro;
 
-XXll - Wilson Fernando Barbosa de Meio;
+XXII - Wilson Fernando Barbosa de Melo;
 
-XXlll - Raimundo Weber Araújo Negreiros Júniorl
+XXIII - Raimundo Weber Araújo Negreiros Júnior;
 
-69301-3f90 Boa Vista Rolaima Brasil. Fonc (95) 4009-5500/550 1 na internet: htips://a!.rr.]e.g:l2U
+Praça do Centro Civico, 202 - Centro - CEP 69301-380 - Boa Vista - Roraima - Brasil. Fone (95) 4009-5500/5501.
 
-@ $K ASSEMBLEIA LEGISLATIVA OO ESTADO DE RORAINTA ÍÊI:I$ ="'''1g.,.a
+ASSEMBLETA LEGISLATIYA DO ESTADO DE RORAIMA fI Roraima Assembleia Legislativ
 
-XXIV - Guiomar da SalvaAraújo
+XXIV - Guiomar da Silva Araújo.
 
-Art. 2' A Mesa Diretora adotará as providências necessáriasà realização de Sessão Especial para entrega da comenda constante do presente instrumento normati-/o.
+**Art. 2°** A Mesa Diretora adotará as providências necessárias à realização de Sessão Especial para entrega da comenda constante do presente instrumento normativo.
 
-Art. 3' Este decreto legislativo entra em vigor na data de sua publicaçião.
+**Art. 3°** Este decreto legislativo entra em vigor na data de sua publicação.
 
-Palácio Antânio Augusto Martins, 30 cle maio de 2025
+Palácio Antônio Augusto Martins, 30 de maio de 2025.
 
-Praça do Centro Cívico. 202 Centro - CEP 6930] -380 Boa Vista -- Roraima Brasil. Fine(95) 4009-5500/5501 ALE-RR na internet: llttDs://al.n'.ieg.br/.
+Deputado EstAtual SOLDADO SAMPAIO
+
+Presidente da Asse ableia Legislativa do Estado de Roraima
+
+Praça do Centro Cívico, 202 — Centro - CEP 69301-380 - Boa Vista - Roraima - Brasil. Fone (95) 4009-5500/5501.

@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 162, de 18 de maio de 2010
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 GOVERNO RORAIMA "Amazônia: Patrimônio dos Brasileiros"
 
 LEI COMPLEMENTAR N° 162 DE 18 DE MAIO DE 2010.

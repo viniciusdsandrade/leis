@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 914, de 21 de junho de 2013
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 fiSSEHBLEIA L£6I&^jfip3Sp 24-JUN-2813 69:51 891436 2/3
 
 GOVERNO DE RORAIMA "Amazônia: Patrimônio dos Brasileiros"

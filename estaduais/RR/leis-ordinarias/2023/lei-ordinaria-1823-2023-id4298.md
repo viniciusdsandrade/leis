@@ -13,106 +13,112 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 1.823, de 28 de abril de 2023
 
-Estado de Roraima "Amazânia: patrimõnilo dos brasileiros"
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI Ne 1.823, DE 28 DE ABRIL DE 2023
+Estado de Roraima
 
-Institui, ho âmbito do Estado de lk)rêimb, o Programa Estadual de Habitação Aqui lem MorarjMelhor e a Política Estadual de Assistência técnica em Habitação de Interesse Social, e jdá outras providências.
+"Amazônia: patrimônio dos brasileiros"
 
-O GOVERNADORDO ESTADO DERORAIMA: Faço saber que a Assembleia Legislativa aprovou e bu ganciono a seguinte Lei:
+LEI Nº 1.823, DE 28 DE ABRIL DE 2023.
 
-Art. le Fica instituto, no âmbito do Estado de Roraimb, o Programa Estadual de Habitação "Aqui lem Morar Melhor", com o objetivo de atender as demandas sociais na área habitacional el promover a melhoria subs:tantiva da
+Institui, no âmbito do Estado de Roraima, o Programa Estadual de Habitação Aqui Tem Morar Melhor e a Política Estadual de Assistência Técnica em Habitação de Interesse Social, e dá outras providências.
 
-integradas e articuladas com outras polhicassetoriais.
+O GOVERNADOR DO ESTADO DE RORAIMA:
 
-Art. 2e O Programa Estadual de Habitação ''Aqui lem Morar Melhor" atenderá famílias cuja renda não exceda a ÍO (dez) salários mhimosl mensais. com priorízação ao público com renda mensal de áté 3 (três) salários míhimós.
+Faço saber que a Assembleia Legislativa aprovou e eu sanciono a seguinte Lei:
 
-Art. 3a O Programa Estaduailde Habitação "Aqui lem Morar Melhor" constitui-se especialmente pelas seguintes ações:
+**Art. 1º** Fica instituído, no âmbito do Estado de Roraima, o Programa Estadual de Habitação "Aqui Tem Morar Melhor", com o objetivo de atender as demandas sociais na área habitacional e promover a melhoria substantiva da qualidade de vida da população roraimense, mediante desenvolvimento de ações integradas e articuladas com outras políticas setoriais.
 
-1 - construção, aquisição. reforma, ampliação, recuperação. locação social e arrendamento de unidades ha?itacionais isoladas ou de conjuntos habitacionais em áreas urbanas e rurais;
+**Art. 2º** O Programa Estadual de Habitação "Aqui Tem Morar Melhor" atenderá famílias cuja renda não exceda a 10 (dez) salários mínimos mensais, com priorização ao público com renda mensal de até 3 (três) salários mínimos.
 
-11 - obras de infraestrutura e implantação de equipamentos comun etários associadasà melhoriadas condiçõesde habitabilidadena área rural e urbana;
+**Art. 3º** O Programa Estadual de Habitação "Aqui Tem Morar Melhor" constitui-se especialmente pelas seguintes ações:
 
-l ll aquisiçãode terrenos destinados à construção de moradias
+1 - construção, aquisição, reforma, ampliação, recuperação, locação social e arrendamento de unidades habitacionais isoladas ou de conjuntos habitacionais em áreas urbanas e rurais;
 
-lv - produção de lotes urbanizildos para fins habitacionais
+Il - obras de infraestrutura e implantação de equipamentos comunitários, associadas à melhoria das condições de habitabilidade na área rural e urbana;
 
-V - urbanização, produção de equipamentos comunitários regularização fundiária e urbaníbtíca;
+Ili - aquisição de terrenos destinados à construção de moradias;
 
-Ináfia GÂ$;\ CIVIL/DATL/Leal '4]a SE! laSOq.00S2ü1/20Zd.OS /o
+IV - produção de lotes urbanizados para fins habitacionais;
 
-VI moradias aquisição de materiais p?ra construção, reforma P ampliação de
+V - urbanização, produção de equipamentos comunitários, regularização fundiária e urbanística;
 
-vll - pesquisas, estudos, diagnósticos e etaboraçãd de planos e projetos habitacionais;
+Lei Ordinária CASA CIVIL/DATL/LEGISLATIVO 8477418 SE: 18501.003201/2022.05/ pg. 1
 
-Vlll - assistência técnicaa órgãose entidadesdo poderpúblicoe sociedade civil, nos assuntos afetos à área habitacional;
+VI - aquisição de materiais para construção, reforma e ampliação de moradias;
 
-lx - assistênciatécnica púbticá e gratuita para o projet& e é:onstrução de habitação deinteresse social;
+VIl - pesquisas, estudos, diagnósticos e elaboração de planos e projetos habitacionais;
 
-X - seleção pública de empresas do ramo da constrbçaó civil para implantação de empreendimento habitacional.
+VIII - assistência técnica a órgãos e entidades do poder público e sociedade civil, nos assuntos afetos à área habitacional;
 
-**Parágrafo único.** O Poder Executivo do Estado de R&rajrhapoderá aprovar e promover outras ações, no âmbito do Programa Estadual de Habitação "Aqui]em Morar Melhor",que se destinemlaoatendimentode demandasna área habitacional.
+IX - assistência técnica pública e gratuita para o projeto e construção de habitação de interesse social;
 
-Art. 4e Fica instituída por meio do Programa "Aqui lem Morar Melhor" a Políl:icaEstadual de Assistência Técnica em Habitação de Interesse s(icial.
+X - seleção pública de empresas do ramo da construção civil para implantação de empreendimento habitacional.
 
-$ 1Q A Política referida no Laput assegura o direita) das famílias roraimenses de baixa renda à assistência técjnica pública e gratuita para o projeto e a construção de habitação de interesse social.
+**Parágrafo único.** O Poder Executivo do Estado de Roraima poderá aprovar e promover outras ações, no âmbito do Programa Estadual de Habitação "Aqui Tem Morar Melhor", que se destinem ao atendimento de demandas na área habitacional.
 
-$ 2e O direito à assistênciatécnica, previsto no parágrafo anterior abrange todos os trabalhos de projeto, acompanhamento e execução da obra a cargo dos profissionais das áreas de jarquitetura, urbanismo je engenharia necessários para a educação, reforma, ampliaçãoou regularizaçãofundiária da habitação.
+**Art. 4º** Fica instituída por meio do Programa "Aqui Tem Morar Melhor", a Política Estadual de Assistência Técnica em Habitação de Interesse Social.
 
-$ 39 O Poder Executivo do Estado de Roraima na implementação da PolíticaEstadual de Assistência técnica em Habitação de Interesse Social observará as diretrizes estabelecidaspela Lei Federaln.q 11.888, de 24 de dezembro de 2008.
+**§ 1º** A Política referida no caput assegura o direito das famílias roraimenses de baixa renda à assistência técnica pública e gratuita para o projeto e a construção de habitação de interesse social.
 
-$ 4Q Serão destinados recursos do Fundo Estadual de Habitação de Interesse Social - FEHIS,criado pela Lei n.g b29, de 28 de dezembro de 2007, para implementação da Política Estadual de Assistência técnica em Habitação de Interesse ocia
+$ 2º O direito à assistência técnica, previsto no parágrafo anterior abrange todos os trabalhos de projeto, acompanhamento e execução da obra a cargo dos profissionais das áreas de arquitetura, urbanismo e engenharia necessários para a edificação, reforma, ampliação ou regularização fundiária da habitação.
 
-Art. 5QO PoderExecutivo bo Estadode Roraima, por meioda Companhia de Desenvolvimento de Roraimã - CODESAIMA.será responsável pelo desenvolvimento e execução do Programa "Aqui lem Morar Melhor", com autorização para formalização de parcerias. convênios, acordos e outros instrumentos congêneres com entidades e órgãos da administração do: Estado de
+**§ 3º** O Poder Executivo do Estado de Roraima na implementação da Política Estadual de Assistência Técnica em Habitação de Interesse Social observará as diretrizes estabelecidas pela Lei Federal n.° 11.888, de 24 de dezembro de 2008.
 
-.ei Ordinária CP.$A CIVIL/[)/\TL/LEGi$LAfivo íi47h'418 $EI 18501 .0ü ã
+**§ 4º** Serão destinados recursos do Fundo Estadual de Habitação de Interesse Social - FEHIS, criado pela Lei n.º 629, de 28 de dezembro de 2007, para implementação da Política Estadual de Assistência Técnica em Habitação de Interesse Social.
 
-Roraima, dos Municípios ou da União
+**Art. 5º** O Poder Executivo do Estado de Roraima, por meio da Companhia de Desenvolvimento de Roraima - CODESAIMA, será responsável pelo desenvolvimento e execução do Programa "Aqui Tem Morar Melhor", com autorização para formalização de parcerias, convênios, acordos e outros instrumentos congêneres com entidades e órgãos da administração do Estado de
 
-Art. 6Q O Programa "Aqui lem Morar Melhor" assegurará a disponibilidadede unidades para atender pessoas com deficiênciae éoÚ mobilidade reduzida, idosos e mulheres chefes dé família, observadas ás élisposiçoes estabelecidas na legislação.
+Lei Ordinária CASA CIVIL/DATL/LEGISLATIVO 8477418 SEI 18501.003201/2024.05 / pg. 2 Roraima, dos Municípios ou da União.
 
-$ 19 A disponibilidade de unidades poderá ser aumentladá de acordo com a demanda.
+**Art. 6º** O Programa "Aqui Tem Morar Melhor" assegurará a disponibilidade de unidades para atender pessoas com deficiência e com mobilidade reduzida, idosos e mulheres chefes de família, observadas as disposições estabelecidas na legislação.
 
-$ 29 Serão destinadas 20% (vinte por cento)das moradias as mulheres chefes de família, bem como 5% as pessoas kom deficiência.
+**§ 1º** A disponibilidade de unidades poderá ser aumentada de acordo com a demanda.
 
-Art. 7e Os imóveisproduzidosno âmbitodo Progrzlma "Aquilem Morar Melhor" deverão dispor obrigatoriamerjte de soluções de esgotou infraestrutura e abastecimento de água e energia elétríca.
+**§ 2º** Serão destinadas 20% (vinte por cento)das moradias às mulheres chefes de família, bem como 5% as pessoas com deficiência.
 
-**Parágrafo único.** Respeitadas a disponibilidade orlçamentária e financeira, serão instalados equipamentosIhidráuticos de consumo 'económico e dispositivos para armazenamento e reúso d4 água, bem como será incentivado o uso defontes renováveis de energia.
+**Art. 7º** Os imóveis produzidos no âmbito do Programa "Aqui Tem Morar Melhor" deverão dispor obrigatoriamente de soluções de esgoto, infraestrutura e abastecimento de água e energia elétrica.
 
-Art. 8Q É de responsabítidadé da CODESAIMA, a comercialização, a alienação e a locação de unidades habitacjionais no âmbito do ''Aqui lem Morar Melhor", sem prejuko da atuação de outras entidades do setor público ou privado que possam otimizar a prática desses atos, rja forma do regulamento.
+**Parágrafo único.** Respeitadas a disponibilidade orçamentária e financeira, serão instalados equipamentos hidráulicos de consumo econômico e dispositivos para armazenamento e reúso de água, bem como será incentivado o uso de fontes renováveis de energia.
 
-Art. 9QObservada a disponibiljcladeorçamentária e financeira, o Poder Executivo do Estado de Roraima, através do I'AquiTem Morar Melhor", poderá:
+**Art. 8º** É de responsabilidade da CODESAIMA, a comercialização, a alienação e a locação de unidades habitacionais no âmbito do "Aqui Tem Morar Melhor", sem prejuízo da atuação de outras entidades do setor público ou privado que possam otimizar a prática desses atos, na forma do regulamento.
 
-1 - conceder subsídio financeirjo ao beneficiário para fino habitacionais até o limite definido em decreto do Chefe do Poder Executivo, respeitadas as disposições da Lei Orçamentária Anual - LOb, da Lei de Diretrizes Olçalnentárias - LDO e do Plano Plurianual - PPA ou mediante suplementação orçamehtária, quando for o caso;
+**Art. 9º** Observada a disponibilidade orçamentária e financeira, o Poder Executivo do Estado de Roraima, através do "Aqui Tem Morar Melhor", poderá:
 
-11- viabilizar a realização de serviços de infraestrutura qÚe reduzam os custos de produção das casas e os valores a serem pagos jpeías famílias beneficiadas;
+1 - conceder subsídio financeiro ao beneficiário para fins habitacionais até o limite definido em decreto do Chefe do Poder Executivo, respeitadas as disposições da Lei Orçamentária Anual - LOA, da Lei de Diretrizes Orçamentárias - LDO e do Plano Plurianual - PPA ou mediante suplementação orçamentária, quando for o caso;
 
-111- viabilizar a compra ou o tjnanciamento para aquisição de áreas e unidades habitacionais;
+II - viabilizar a realização de serviços de infraestrutura que reduzam os custos de produção das casas e os valores a serem pagos pelas famílias beneficiadas;
 
-lv caucionar os financiamenj:os do agente financeiro, quando for o caso;
+III - viabilizar a compra ou o financiamento para aquisição de áreas e unidades habitacionais;
 
-V oferecer garantias para captação de recursos priv?dos e outras .eiO! la CASA CIVIL/DATL/LEGisLATivoabre'41B SE] 18so] .ooszo G
+IV - caucionar os financiamentos do agente financeiro, quando for o caso;
 
-linhas de financiamentos existentes
+V - oferecer garantias para captação de recursos privados e outras
 
-Art. lO. Os incentivos, apoios, subsídios,subvenções i que se refere esta Lei poderão ser cumulativos com outros subsídios concedidos clu ;lgsoclados a recursos onerosos, inclusive os do Fundo cje Garantia do tempo de Serj#iço - FGTS, bem como a linhas de crédito de outrjas fontes, no âmbito Idejjprogramas habitacionais do Governo Federal, Estadual ou Municipal, nas condkõés por eles estabelecidas. l I' n' '
+Lei Ordinária CASA CIVIL/DATL/LEGISLATIVO 8477418 SEI 18501.003201/2022.05 / pg. 3 linhas de financiamentos existentes.
 
-novos programas, ações e modalidadesde sistemas construtivos. ihctusive em regime de mutirão e autogestão, tendo por objetivo atender às demandas habitacionais do Estado, mediante regulamento 'próprio, dotaêlo da devida publicidade, podendo se valer de parcerlab com o setor público. com os entes federados, com o setor privado, governos e instituições internaci6ndis,além 'de entidades da sociedade civil organizada que promovam a produção dé hêlbkaçõesde interesse social.
+**Art. 10.** Os incentivos, apoios, subsídios, subvenções a que se refere esta Lei poderão ser cumulativos com outros subsídios concedidos ou associados a recursos onerosos, inclusive os do Fundo de Garantia do Tempo de Serviço - FGTS, bem como a linhas de crédito de outras fontes, no âmbito de programas habitacionais do Governo Federal, Estadual ou Municipal, nas condições por eles estabelecidas.
 
-**Art. 12.** Os projetos e açõeb em andamento, voltados b moradia, iniciados no âmbito de programas anteriores, passarão a integrar o "Aqui lem Morar Melhor" que absorverá todas as obrigações previamente firmadas e inerentes aos m es mos .
+**Art. 11.** Caberá à CODESAIMA, diante da necessidade, desenvolver novos programas, ações e modalidades de sistemas construtivos, inclusive em regime de mutirão e autogestão, tendo por objetivo atender às demandas habitacionais do Estado, mediante regulamento próprio, dotado da devida publicidade, podendo se valer de parcerias com o setor público, com os entes federados, com o setor privado, governos e instituições internacionais, além de entidades da sociedade civil organizada que promovam a produção de habitações de interesse social.
 
-**Art. 13.** Esta Lei será reguíamqntada mediante Decreto
+**Art. 12.** Os projetos e ações em andamento, voltados à moradia, iniciados no âmbito de programas anteriores, passarão a integrar o "Aqui Tem Morar Melhor" que absorverá todas as obrigações previamente firmadas e inerentes aos mesmos.
 
-**Art. 14.** Esta Lei entra em vigor na data de sua publicação
+**Art. 13.** Esta Lei será regulamentada mediante Decreto.
 
-Palácio Senador Hélio Camposllf\R, 28 de abril de 2023
+**Art. 14.** Esta Lei entra em vigor na data de sua publicação.
 
-tassinatura elQtrânica) ANTONIO DENARIUM raima
+Palácio Senador Hélio Campos/RR, 28 de abril de 2023.
 
-Documento assinado eletronicamente por Antonio Denarium. Governador do Estado de Roraima, em 28/04lr2023, às 19:47, conformeArt. 5e. XIII."b'' lê 8ÊBg=t$ 1ieKã do Decreto NQ 27.971-E/2019.
+(assinatura eletrônica) ANTONIO DENARIUM
 
-® A autenticidade do documento podejser conferida no endereço l código CRCACD5A479. iníorrvjando o código verificador i1l477418 eo
+Governador do Estado de Roraima
+
+sei. Documento assinado eletronicamente por Antonio Denarium, Governador
+
+do Estado de Roraima, em 28/04/2023, às 19:47, conforme Art. 5°, XIII, "b", assinatura eletronica do Decreto Nº 27.971-E/2019.
+
+A autenticidade do documento pode ser conferida no endereço https://sei.rr.gov.br/autenticar informando o código verificador 8477418 e 0 código CRC ACD5A479.
 
 18501.003201/2022.05 8477418v3
 
-ei Ordinária CASA CIVIL/DATL/LEGisLATIvO 847k4 o03zo1/202q.os/pg,4
+Lei Ordinária CASA CIVIL/DATL/LEGISLATIVO 8477418 SEI 18501.003201/2022.05 / pg.4

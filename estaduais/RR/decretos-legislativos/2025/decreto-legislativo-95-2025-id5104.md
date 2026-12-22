@@ -13,24 +13,32 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 95, de 07 de outubro de 2025
 
-@ 9K ASSEMBLEIA LEGISLATIVA no ESTADO OE RORAiMA ll:ãl Boraima
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-DECjiETOLEGISLATIVON.095/2025
+ASEMBLEIA LEISLATIVA DO ESTADO DE RORAIMA I ROraima
 
-Concede a comenda Orgullho de Roraima aos vereadores do estado de Roraima.
+DECRETO LEGISLATIVO N. 095/2025
 
-A ASSEMBLEIA LEGISLATIVA 1)0 ESTADODE RORAIM.4L faz saberqueo Plenário aprovou e eu, presidenteda Assembleia Legislativa, promulgo o seguinte decreto legislativo:
+Concede a comenda Orgulho de Roraima aos vereadores do estado de Roraima.
 
-Art. I' Fica concedida a comenda Orgulho de Roraima, criada pela IResoluçãon. lO, de 08 de abril de 2009, aos senhores vereadores dos seguintes municípios:
+A ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA faz saber que o Plenário aprovou e eu, presidente da Assembleia Legislativa, promulgo o seguinte decreto legislativo:
 
-1 - Câmara Municipal de Alto Alegre: vereador Ademar Meio Cavalcante Filho;
+**Art. 1°** Fica concedida a comenda Orgulho de Roraima, criada pela Resolução n. 10,
 
-11 - Câmara Municipal de Bonâm: vereador Jaime da Silvo Gomos;
+de 08 de abril de 2009, aos senhores vereadores dos seguintes municípios:
 
-111- Câmara Municipal de Rorainópolis: vereador Leocádio Franc;iscoCoelho do Nascimento;
+1 - Câmara Municipal de Alto Alegre: vereador Ademar Melo Cavalcante Filho;
 
-IV - Câm ara Municipal de São Luiz do Anauá r vereadora Elda Coelho Xaviet
+II - Câmara Municipal de Bonfim: vereador Jaime da Silva Gomes;
 
-Palácio Antõnio Augusto Mastins, 07 de outubro de 2025
+III - Câmara Municipal de Rorainópolis: vereador Leocádio Francisco Coelho do Nascimento;
 
-Praça do Centro Cívico, 202 Centro CEP 69301-380 Boa Vista Roraima--Brasil. Fone(95) 4009-5500/5501 ALE-RR na intemet: httos://al.rr.leg:br/.
+IV - Câmara Municipal de São Luiz do Anauá: vereadora Elda Coelho Xavier.
+
+Palácio Antônio Augusto Martins, 07 de outubro de 2025.
+
+Deputado Esta dual SOLDADO SAMPAIO
+
+Presidente da Asse bleia Legislativa do Estado de Roraima
+
+Praça do Centro Cívico, 202 - Centro - CEP 69301-380 - Boa Vista - Roraima - Brasil. Fone (95) 4009-5500/5501. ALE-RR na internet: https://al.rr.leg.br/.

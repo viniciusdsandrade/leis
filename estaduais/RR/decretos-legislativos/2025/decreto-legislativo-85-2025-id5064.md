@@ -13,80 +13,90 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 85, de 30 de setembro de 2025
 
-@@ #$$gK ASSEMBLEIA LEGiSLATivAno ESTADO nE RORAiMAIÍllll$ :i: l!!a
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-DECRETOLEGISLATIVON.085/2025
+ASSEMBLEIA LEGISLATIVA DO ESTADO DE HORAMA 2] E Roraima Roraima
+
+DECRETO LEGISLATIVO N. 085/2025
 
 Concede a comenda Orgulho de Roraima aos profissionais da Odontologia que obtiveram destaque no estado de Roraima, em alusão ao Dia do Dentista, e dá outras providências.
 
-A ASSEMBLEIALEGISLATIVA DO ESTADODE RORAIMA faz saberqueo Plenário aprovou e eu, presidenteda Assembleia Legislativa, promulgo o sleguintedecreto legislativo:
+LA ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA faz saber que o Plenário aprovou e eu, presidente da Assembleia Legislativa, promulgo o seguinte decreto legislativo:
 
-Art. I' Fica concedida a comenda Orgulho de Roraima, criada pela Res;oluçãon. 10, de 08 de abril de 2009, aos profissionais da odontologia que tenham se destacadopelo exercício de suas funções, pela dedicação à saúde pública, à pesquisa, ao ensino e à valorização da odontologia em nosso estado, em alusão ao Dia do Dentista, aos seguintesprofissionais: 1 - Airton Luiz do Nascimento Moura -- Coordenador de Saúde Bucal da Secretaria Municipal de Saúde de Boa Vista; ]l - Alvará Luís Calegari -- l ' Presidente do CRO-RR;
+**Art. 1°** Fica concedida a comenda Orgulho de Roraima, criada pela Resolução n. 10, de 08 de abril de 2009, aos profissionais da odontologia que tenham se destacado pelo exercício de suas funções, pela dedicação à saúde pública, à pesquisa, ao ensino e à valorização da odontologia em nosso estado, em alusão ao Dia do Dentista, aos seguintes profissionais:
 
-111- Andreia Obvio Salva Responsável Técnica de Saúde Bucal Indígena do Dsei- Yanomami;
+1 - Airton Luiz do Nascimento Moura — Coordenador de Saúde Bucal da Secretaria Municipal de Saúde de Boa Vista;
 
-IV - Carlos Eduardo Aleixo Prado Cirurgião-dentista;
+II - Álvaro Luís Calegari - 1° Presidente do CRO-RR;
 
-V - Daniela Favalli Jaccomo -- Presidente do CRO-RR da I' gestão cc-mposta somente
+III - Andreia Olivio Silva - Responsável Técnica de Saúde Bucal Indígena do Dsei- Yanomami;
 
-VI - Deidra Lissandra de Almeida Campos -- Secretária do CRO-FR da 1" gestão composta somente por mulheres;
+IV - Carlos Eduardo Aleixo Prado - Cirurgião-dentista;
 
-V[[ - Diandra de A]meida Campos -- Conselheira Sup]ente da ]' l:estão composta
+V - Daniela Favalli Jaccomo - Presidente do CRO-RR da 1ª gestão composta somente por mulheres;
 
-Vlll - Doroti Campara Barragan -- Cirurgia-dentista;
+VI - Deidra Lissandra de Almeida Campos - Secretária do CRO-RR da 1ª gestão composta somente por mulheres;
 
-IX - Femanda Christina Marcolino Mandes -- Presidente da Comissão de Tomadas de
+VII - Diandra de Almeida Campos - Conselheira Suplente da 1ª gestão composta somente por mulheres;
 
-Contas da I' gestão composta somente por mulheres;
+VIII - Doroti Campara Barragan - Cirurgia-dentista:
 
-X - Firmino Bezerra de Alentar I' Técnico em Prótese Dentária inscrita no CRO-RR;
+IX - Fernanda Christina Marcolino Mendes - Presidente da Comissão de Tomadas de Contas da 1ª gestão composta somente por mulheres;
 
-XI - Francimar Lobo de Matos -- Coordenador do Dsei Leste;
+X- Firmino Bezerra de Alencar - 1º Técnico em Prótese Dentária inscrito no CRO-RR;
 
-Xll - Francivaldo de Almeida Pereira -- Cirurgião-dentista;
+XI - Francimar Lobo de Matos - Coordenador do Dsei Leste;
 
-Xlll - Gustavo Meio Femandes-- Chefe da Seçãode Odontologia do Grupo de Saúdeda BaseAérea de Boa Vista;
+XII - Francivaldo de Almeida Pereira - Cirurgião-dentista;
 
-XIV - Inancy RayanneSalva Presidenteda Comissão de Ética da I' gestão composta
+XIII - Gustavo Melo Fernandes - Chefe da Seção de Odontologia do Grupo de Saúde da Base Aérea de Boa Vista;
 
-Praça do Centro Cívico, 202 Centro CEP 69301-380 Boa Vista--Roraima Brasil. Fone(95) 4009-5500/5501 ALE-RR na íntemet: httos://al.rr.leg.br/
+XIV - Inancy Rayanne Silva - Presidente da Comissão de Ética da 1ª gestão composta
 
-$l#$agXASSEMBLEIA LEGiSLATivA oo ESTADO nE RORAiMA Irei«IM jloraima
+somente por mulheres;
 
-XV - Janynnie Matos de Frestas Técnica em SaúdeBucal, palestrantevoluntária sobre prevençãodo parto prematuro;
+Praça do Centro Cívico, 202 - Centro - CEP 69301-380 - Boa Vista - Roraima - Brasil. Fone (95) 4009-5500/5501.
 
-XVI - Jogo Batista Soaresdo Rêgo- Cirurgião-dentista; XVll - Josélia Barbosa do Nascimento -- Auxiliar e Técnica em Saúde Bucal e
+ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA (1 Roraima Assembleia Legislative
 
-Coordenadora da Comissão de Técnicos e Auxiliares de Odontologia;
+XV - Janynnie Matos de Freitas - Técnica em Saúde Bucal, palestrante voluntária sobre prevenção do parto prematuro;
 
-XVlll - Kerolaynne Magalhães Paz Gerente do Núcleo de Ações f'rogramáticasde Saúde Bucal;
+XVI - João Batista Soares do Rêgo - Cirurgião-dentista;
 
-XIX r - Luas Edt,tardo Lopes Albuquerque Presidente do CRO-RR por 3 m andatos e a
+XVII - Josélia Barbosa do Nascimento - Auxiliar e Técnica em Saúde Bucal e Coordenadora da Comissão de Técnicos e Auxiliares de Odontologia;
 
-em presário no Estado;
+XVIII - Kerolaynne Magalhães Paz - Gerente do Núcleo de Ações Programáticas de Saúde Bucal;
 
-XX - Mana Livoni Bezerra de Oliveira de Olivares -- I' mulher presidente do CRO-RR e Coordenadora de Saúde Bucal do Município de Boa Vista;
+XIX - Luís Eduardo Lopes Albuquerque - Presidente do CRO-RR por 3 mandatos e empresário no Estado;
 
-XXI - Pablo Rocha Guedelha -- Cirurgião-dentista;
+XX - Maria Livoni Bezerra de Oliveira de Olivares - 1ª mulher presidente do CRO-RR e Coordenadora de Saúde Bucal do Município de Boa Vista;
 
-XXll - Priscilla Lama de Souza Cabrera -- Representante da Seção d-s Odontologia e Conselheira Suplente na I' gestão do CRO-RR composta somente por mulheres;
+XXI - Pablo Rocha Guedelha - Cirurgião-dentista;
 
-XXlll - Rejany Malta de Azevedo -- Conselheira suplente da I' gestão composta somente
+XXII - Priscilla Lima de Souza Cabrera - Representante da Seção de Odontologia e Conselheira Suplente na 1ª gestão do CRO-RR composta somente por mulheres;
 
-XXIV - Roberta Leontina Xisto Acioly -- Cirurgia-dentista;
+XXIII - Rejany Mara de Azevedo - Conselheira suplente da 1ª gestão composta somente por mulheres;
 
-XXV - Rodrigo da Franca Acioly Cirurgião-dentista;
+XXIV - Roberta Leontina Xisto Acioly - Cirurgiã-dentista;
 
-XXV] - Tayna Siqueira de Souza Cruz -- Tesoureira do CRO-RR da I' gestão composta
+XXV - Rodrigo da Franca Acioly - Cirurgião-dentista;
 
-XXVll - Waldecy Joe da Costa Salva I' Cirurgia-dentista inscrita no CRO-RR; XXVll] - Walter Rocha Di Giovanni Cirurgião-dentista;
+XXVI - Tayna Siqueira de Souza Cruz - Tesoureira do CRO-RR da 1ª gestão composta somente por mulheres;
 
-XXIX - Yamile Mana Lago Salomão Cirurgia-dentista
+XXVII - Waldecy Joe da Costa Silva - 1ª Cirurgia-dentista inscrita no CRO-RR;
 
-Art. 2' A Mesa Diretora adotará as providências necessárias à reali::ação de sessão especial para entrega da comenda constante do presenteinstrumento normativo.
+XXVIII - Walter Rocha Di Giovanni - Cirurgião-dentista;
 
-Art. 3' Este decreto legislativo entra em vigor na data de sua publicação.
+XXIX - Yamile Maria Lago Salomão - Cirurgiã-dentista.
 
-Palácio Antânio Augusto Marfins, 30 de sel:embrode 2025
+**Art. 2º** A Mesa Diretora adotará as providências necessárias à realização de sessão especial para entrega da comenda constante do presente instrumento normativo.
 
-Praça do Centro Cívico, 202 Centro -- CEP 69301-380 -- Boa Vista Roraima -- Brasil. Fine (95) '+009-5500/5501 ALE-RR na internet: httos://al:n. lgg:bÜ.
+**Art. 3º** Este decreto legislativo entra em vigor na data de sua publicação.
+
+Palácio Antônio Augusto Martins, 30 de setembro de 2025.
+
+eputado estadual SOLDADO SAMPAI
+
+residente da A pembleia Legislativa do Estado de Roraima
+
+Praça do Centro Civico, 202 - Centro - CEP 69301-380 - Boa Vista - Roraima - Brasil. Fone (95) 4009-5500/5501.

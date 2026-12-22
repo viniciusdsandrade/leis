@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Delegada nº 18, de 13 de fevereiro de 2003
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 GOVERNO DE RORAIMA AN1,17 NIA PA I R iNIONV ) DOS BR-1511 E IROS-
 
 LEI DELEGADA N' 18 DE 13 DE FEVEREIRO DE 2003. g

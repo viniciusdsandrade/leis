@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 97, de 09 de março de 2006
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 D O J U , / Jlo
 
 LEI COMPLEMENTAR N° 097 dE 09 0e MARÇO DE 2006.

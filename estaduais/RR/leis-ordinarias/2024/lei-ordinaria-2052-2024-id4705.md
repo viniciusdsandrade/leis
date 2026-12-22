@@ -13,50 +13,52 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.052, de 16 de setembro de 2024
 
-16/09/2024.20:13 SEI/GRR - 14478607 - Lei Ordinária
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Estado de Roraima 'Amazõrtia: patrilnârlio dos brasileiros"
+16/09/2024, 20:13 SEI/GRR - 14478607 - Lei Ordinária
 
-LEI N' 2.052, DE 16 DE SETEMBRO DE 2024
+Estado de Roraima
 
-Assegura o atendimento prioritário a crianças e adolescentes acompanhadosde conselheiros tutelares em todos os estabelecimentosde saúde do estado de Roraima.
+"Amazônia: patrimônio dos brasileiros"
 
-O GOVERNADOR DO ESTADO DE ROjiAIMA Faço saber que a Assembleia Legislativa aprovou e eu sanciono a seguinte Lei
+LEI N° 2.052, DE 16 DE SETEMBRO DE 2024.
 
-Art. I' Assegura o atendimento preferencial a crianças e adolescentesencaminhadas do Conselho Tutelar ou acompanhados de pelo menos 01 (um) conselheiro tutelar no exercício de suas fiinções em todos os estabelecimentosde saúde do estado de Roraima
+Assegura o atendimento prioritário a crianças e adolescentes acompanhados de conselheiros tutelares em todos os estabelecimentos d saúde do estado de Roraim
 
-$ 1' O atendimento preferencial que trata o caput deve ser digno, rcslJuardadaa nrotenão àimagem eidentidadedacriançaedoadolescente.' ' ' ' ''' '"-- -'''-'''"
+O GOVERNADOR DO ESTADO DE RORAIMA: Faço saber que a Assembleia Legislativa aprovou e eu sanciono a seguinte Lei:
 
-. 2' Considera:se criança, .para os efeitos desta lei, a pessoa até 12 (doze) anos de idade incompletos, e adolescenteaquelaentre 12 (doze) e 18 (dezoito) anos de idade, confom)e estabelecidono
+**Art. 1°** Assegura o atendimento preferencial a crianças e adolescentes encaminhadas do Conselho Tutelar ou acompanhados de pelo menos 01 (um) conselheiro tutelar no exercício de suas funções em todos os estabelecimentos de saúde do estado de Roraima
 
-art. 2" da Lei n' 8.069, de 13 dejulho de 1990 - Estatuto da Criança e do Adolescente. ' ''' ''' '''
+**§ 1°** 0 atendimento preferencial que trata o caput deve ser digno, resguardada a proteção à imagem e identidade da criança e do adolescente.
 
-$ 3' Consideram-se órgãos da rede de saúde do estado dc Roraima ara ülns desta lei
+**§ 2°** Considera-se criança, para os efeitos desta lei, a pessoa até 12 (doze) anos de idade incompletos, e adolescente aquela entre 12 (doze) e 18 (dezoito) anos de idade, conforme estabelecido no Art. 2° da Lei n° 8.069, de 13 de julho de 1990 - Estatuto da Criança e do Adolescente.
 
-1 - Unidades básicas de saúde;
+**§ 3°** Consideram-se órgãos da rede de saúde do estado de Roraima ara fins desta lei:
 
-11- Hospitais de urgência e emergência;
+I - Unidades básicas de saúde;
 
-111- Centros de referência de assistênciasocial
+II - Hospitais de urgência e emergência;
 
-lililF:i:=«GÚH=nÜ'=lhl:TXHHll =:::.n:iáà: 111 ill=f:\;'=aü/:J':!: :n:
+III - Centros de referência de assistência social.
 
-Art. 4' Esta lei entra em vigor na data de sua publicação
+**Art. 2º** O Conselheiro que iniciar o acompanhamento da criança ou adolescente preferencialmente permanecerá nessa função até o término do atendimento, respeitando as orientações do profissional de saúde relativos ao ambiente de trabalho e ao tipo de atendimento que o menor poderá precisar.
 
-Palácio SenadorHélio Campos/RR, 16 de setembro de 2024
+**Art. 3º** As unidades que compõem as redes de saúde pública do estado de Roraima deverão afixar, em local visível ao público, o inteiro teor desta lei acompanhada do telefone e demais meios de contato dos Conselhos Tutelares do estado de Roraima.
 
-https://sei.rr.gov.br/sei/controlador.php?acao=documento.imprimir: web&acao.origem=arvore. visualizar&id.documento=15937934&infra sistem. 1/2
+**Art. 4º** Esta lei entra em vigor na data de sua publicação.
 
-16/0g/2024.20:13 SEI/GRR- 14478607 - Lei Ordinária
+Palácio Senador Hélio Campos/RR, 16 de setembro de 2024.
 
-(assinatura etetrõtttca) ANTONIO DENARIUM Govemador do Estado de Roraima
+https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=15937934&infra\_sistem... 1/2 16/09/2024. 20:13 SEI/GRR - 14478607 - Lei Ordinária
 
-Documento assinado eletronicamente por Antonio Denarium, Governador do Estado de Roraima, eln ] 6/09/2024, às 19:56, confonne Art. 5', Xlll, "b", do Dccr-etoN' 27.971- E/2019
+(assinatura eletrônica) ANTONIO DENARIUM
 
-A autenticidade do documento pode ser conferida no
+Governador do Estado de Roraima
 
-endereço 4D9 B4 ga){:!2EZa]ilçl311çaE informando o código veriHicador ][4441092 e o código
+Documento assinado eletronicamente por Antonio Denarium, Governador do Estado de sei! a Roraima, em 16/09/2024, às 19:56, conforme Art. 5°, XIII, "b", do Decreto N° 27.971- assinatura eletrônica E/2019.
+
+A autenticidade do documento pode ser conferida no endereço https://sei.rr.gov.br/autenticar informando o código verificador 14441092 e o código 2 CRC 86E4D9B4.
 
 13101.0002212/2024.66 14478607v2
 
-https://sei. rr.gov.br/sei/controlador.php?acao=documento.imprimir:web&acao.origem=awore.visualiza r&id.documento=15937934&infrasistem . 2/2
+https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=15937934&infra\_sistem. 2/2

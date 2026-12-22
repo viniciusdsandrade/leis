@@ -13,26 +13,26 @@ baixado_em: 2026-10-15
 ---
 # Resolução Legislativa nº 9, de 03 de julho de 2024
 
-@ $l ASSEMBI.EIA i.EGiSLATivA DO ESTADO oz ROR.UMA }ã$....---çEoraima '- "' ll:$1 RESOLUÇÃO LEGISLATIVA N. 009/2024
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Aprova a apresentação de Proposta de
+ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA Mal Roraima Assembleia Legislativa
 
-Emenda à Constituição Fe-Eleral,a fim de alterar os artigos 22 e 24 cla Constituição Federal, para descentralizar competências legislativas em favor dos estados e do Distrito Federal.
+RESOLUÇÃO LEGISLATIVA N. 009/2024
 
-A ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA faz saberque o Plenário aprovou e eu, presidente da Assembleia Legislativa, promulgo a seguinte Resolução Legislativa:
+Aprova a apresentação de Proposta de Emenda à Constituição Federal, a fim de alterar os artigos 22 e 24 da Constituição Federal, para descentralizar competência legislativas em favor dos estados e do Distrito Federal.
 
-Art. I' Fica aprovada a apresentaçãoda Proposta de Emenda à Constituição Federal constante do
+LA ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA faz saber que o Plenário aprovou e eu, presidente da Assembleia Legislativa, promulgo a seguinte Resolução Legislativa:
 
-anexoúnico destaresolução,a fim de alterar os artigos 22 e 24 da Constituiçlio Federal,para descentralizar competências legislativas em favor dos estados e do Distrito Federal, nos termos e para os fins do disposto no inciso 111,do artigo 60, da Constituição Federal.
+**Art. 1°** Fica aprovada a apresentação da Proposta de Emenda à Constituição Federal constante do anexo único desta resolução, a fim de alterar os artigos 22 e 24 da Constituição Federal, para descentralizar competências legislativas em favor dos estados e do Distrito Federal, nos termos e para os fins do disposto no inciso III, do artigo 60, da Constituição Federal.
 
-Art. 2' Esta resolução entra em vigor na data de sua publicação
+**Art. 2°** Esta resolução entra em vigor na data de sua publicação.
 
-FRANCISCO DOS A'ii :3ãgiál;RsXntânio Marfins, 03 dlejulho de 2024. SAMPAI0:6837 { SAMPAE0:68371 764200
+SANTOSCO DOS ha alaro Antônio Martins, 03 de julho de 2024. SAMPAIO:68371 SAMPAIO:68371764200 764200
 
-764200 IT:!2:g02.'-..S Deputado Estadual SOLDADO SAMPAIO
+Deputado Estadual SOLDADO SAMPAIO
 
 Presidente da Assembleia Legislativa do Estado de Roraima
 
-Praçado Centro Cívico n9 202 - Centro -CEP 69.309-380
+Praça do Centro Cívico n° 202 - Centro -CEP 69.309-380
 
-Boa Vista - Roraima - Brasil - ALE na Internet: ucww:a!:rr:Jea:br
+Boa Vista - Roraima - Brasil - ALE na Internet: www.al.rr.leg.br

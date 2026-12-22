@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 781, de 07 de julho de 2010
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 GOVERNO DE RORAIMA "Amazônia: Patrimônio dos Brasileiros" g
 
 LEI N°781 DE 7 DE JULHO DE 2010. | g "Dispõe sobre a fiscalização dos abrigos de idosos j= cm funcionamento no Estado de Roraima c da g —j

@@ -13,48 +13,60 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.376, de 08 de abril de 2026
 
-Estado de Roraima 'Amazõtlia: património dos brasileiros" LE[ N' 2.376, DE 08 DE AB]UL DE 2026
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Assegura o acesso desburocratizado à água parzt pequenas proprjqdades rurais e para áreasrurais não atendidaspor sistemapúblico de abastecimento e estabelece regras de segui'ança .jurídica e humonização admillistrativa na outorga de direitos de uso de recursos hídricos no âmbito do estado de Roraima.
+LEI N° 2.376, DE 08 DE ABRIL DE 2026.
 
-O GOVERNADOR DO ESTADO DE RORAllVIA
+Assegura o acesso desburocratizado à água para pequenas propriedades rurais e para áreas rurais não atendidas por sistema público de abastecimento e estabelece regras de segurança jurídica e harmonização administrativa na outorga de direitos de uso de recursos hídricos no âmbito do estado de Roraima.
 
-Faço saber que a Assembleia Legislativa aprovou e eu sanciono a segu.ante Lei
+O GOVERNADOR DO ESTADO DE RORAIMA:
 
-Art. I' Esta Lei dispõe sobre a aplicação da Política de Recursos Híd.ricos no âmbito' do estadode Roraima,com fundamentona competência suplementar previstano art. 24, inciso VI, da Constituição Federal, observadasas normas gerais estabelecidaspela legislação federal.
+Faço saber que a Assembleia Legislativa aprovou e eu sanciono a seguinte Lei:
 
-Art. 2' No âmbito do estado de Roraima, bica dispensada de outorga estadual de direito de uso de recursos hídricos a extração de água subterrânea destinada ao consumo anal ou colmo insulto de processoprodutivo,quando: 1 - realizada eln pequena propriedade rural, inclusive por meio de poço artesiano ou não, pelo agricultor familiar ou empreendedor familiar rural, nos termos da Lei Federal B'o11.326, de 24 de julho de 2006;
+**Art. 1°** Esta Lei dispõe sobre a aplicação da Política de Recursos Hídricos no âmbito do estado de Roraima, com fundamento na competência suplementar prevista no art. 24, inciso VI, da Constituição Federal, observadas as normas gerais estabelecidas pela legislação federal.
 
-11- realizada em propriedade rural não atendida por sistema público de abastecimento de água, para atendimento das necessidadesbásicas da atividade rural e do consumo humano.
+**Art. 2°** No âmbito do estado de Roraima, fica dispensada de outorga estadual de direito de uso de recursos hídricos a extração de água subterrânea destinada ao consumo final ou como insumo de processo produtivo, quando:
 
-$ 1' A dispensaprevistanesteartigo não exime o usuário do dever dleobservarnormas ambientais,sanitáriase de segurança,inclusive quantoà proteçãodo aquífero e à prevençãode danos ambientais.
+I - realizada em pequena propriedade rural, inclusive por meio de poço artesiano ou não, pelo agricultor familiar ou empreendedor familiar rural, nos termos da Lei Federal n° 11.326, de 24 de julho de 2006;
 
-$ 2' O órgão estadual competente poderá exige cadastro simpliâcadlo ou comunicação prévia, exclusivamente para fins de controle, monitoramento e gestão dos recursos hídricos, vedada a exigência de procedimento oneroso ou complexo.
+II - realizada em propriedade rural não atendida por sistema público de abastecimento de água, para atendimento das necessidades básicas da atividade rural e do consumo humano.
 
-Art. 3' Enquanto não editado regulamento estadual especíülcosc-bre a matéria, as atividades abrangidas pelas dispensas previstas nesta Lei permanecerão de livre exercício, respeitada a legislação ambiental vigente.
+**§ 1°** A dispensa prevista neste artigo não exime o usuário do dever de observar normas ambientais, sanitárias e de segurança, inclusive quanto à proteção do aquífero e à prevenção de danos ambientais.
 
-Art. 4' Nos casosein que a outorgade direito de uso de recursoshídricos tenha sido regularmente concedida por órgão estadual competente, qualquer manifestação superverúentede outro ente federativo ou órgão administrativo que detenhacompetência sobre a matéria deverá: 1 - consultar previamente o órgão estadual outorgante, solicitando infomlações e esclarecimentos;
+**§ 2°** O órgão estadual competente poderá exigir cadastro simplificado ou comunicação prévia, exclusivamente para fins de controle, monitoramento e gestão dos recursos hídricos, vedada a exigência de procedimento oneroso ou complexo.
 
-11 - garantir ao interessado o exercício do contraditório e da ampla defesa, assegurando- Ihe prazo razoável para manifestação;
+**Art. 3º** Enquanto não editado regulamento estadual específico sobre a matéria, as atividades abrangidas pelas dispensas previstas nesta Lei permanecerão de livre exercício, respeitada a legislação ambiental vigente.
 
-111- somente adotar medidas administrativas ou judiciais restritivas após o cumprimento das etapasprevistas nos incisos anteriores.
+**Art. 4°** Nos casos em que a outorga de direito de uso de recursos hídricos tenha sido regularmente concedida por órgão estadual competente, qualquer manifestação superveniente de outro ente federativo ou órgão administrativo que detenha competência sobre a matéria deverá:
 
-$ 1' O disposto neste artigo aplica-se às hipóteses de competência comum, concorrente ou suplementar entre os entes federativos.
+1 - consultar previamente o órgão estadual outorgante, solicitando informações e esclarecimentos;
 
-$ 2' E vedada a anulação, suspensão ou restrição de outorga regularmente concedida pelo estadode Roraima sem a observância do devido processo legal.
+II - garantir ao interessado o exercício do contraditório e da ampla defesa, assegurando-lhe prazo razoável para manifestação;
 
-Art. 5' Somente serão passíveis de cobrança pelo uso de recursos hídricos, no âmbito estadual, os usos sujeitos à outorga, pemlanecendo isentas as hipóteses de dispensa previstas nesta Lei.
+III - somente adotar medidas administrativas ou judiciais restritivas após o cumprimento das etapas previstas nos incisos anteriores.
 
-Art. 6' Não se aplica qualquer sançãoadministrativa prevista na legislação estadualde recursos hídricos às hipóteses de uso de água abrangidas pelas dispensas estabelecidas nesta Lei, desde que respeitadas as normas ambientais e de segurêlnça.
+**§ 1°** O disposto neste artigo aplica-se às hipóteses de competência comum, concorrente ou suplementar entre os entes federativos.
 
-Art. 7' Esta Lei entra em vigor na data de suz,publicação
+**§2°** É vedada a anulação, suspensão ou restrição de outorga regularmente concedida pelo estado de Roraima sem a observância do devido processo legal.
 
-Palácio SenadorHélio Campos/RR, 08 de abril de 2026
+**Art. 5º** Somente serão passíveis de cobrança pelo uso de recursos hídricos, no âmbito estadual, os usos sujeitos à outorga, permanecendo isentas as hipóteses de dispensa previstas nesta Lei.
 
-(assina'tira eletrâtüca) EDILSON DAMIAO LIMO Governador do Estado de Roraima
+**Art. 6°** Não se aplica qualquer sanção administrativa prevista na legislação estadual de recursos hídricos às hipóteses de uso de água abrangidas pelas dispensas estabelecidas nesta Lei, desde que respeitadas as normas ambientais e de segurança.
 
-Documento assinadoeletronicamente por Edilso;n Damião Lama, Governador do Estado de Roraima, em 08/04/2026, às 18:32, conforme Art. 5', Xlll, ''b", do Decreto N' 27.971- E/2019
+**Art. 7º** Esta Lei entra em vigor na data de sua publicação.
 
-A autenticidade do documento pode ser conferida no endereço]lUiZs;ZZsÊi:u:ga)(:bl1la111el1liicw infomiando o código veri6icador 21901563 e o código CRC 53113E33.
+Palácio Senador Hélio Campos/RR, 08 de abril de 2026.
+
+(assinatura eletrônica)
+
+EDILSON DAMIÃO LIMA
+
+Governador do Estado de Roraima
+
+sei! Documento assinado eletronicamente por Edilson Damião Lima, Governador do Estado de
+
+Roraima, em 08/04/2026, às 18:32, conforme Art. 5°, XIII, "b", do Decreto N° 27.971- assinatura eletrónica E/2019.
+
+A autenticidade do documento pode ser conferida no endereço https://sei.r.gov.br/autenticar informando o código verificador 21901563 e o código CRC 53113E33.
 
 13101.0000711/2026.81 21937114v2

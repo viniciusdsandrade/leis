@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 16, de 19 de abril de 1996
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 o MELHORANDO
 
 GOVERNO DE RORAIMA 0O45 • ■9• 3 9 35

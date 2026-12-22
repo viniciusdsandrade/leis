@@ -13,30 +13,42 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 1.667, de 18 de abril de 2022
 
-Estado de Roraima Amazânia: património dos brasileiros'
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI Ne 1.667, DE 18 DE ABRIL DE 2022 no
+LEI N° 1.667, DE 18 DE ABRIL DE 2022.
 
-RmHT. : .s=:;:z:.v sg:::;::.=lg. ::F';' '
+Denomina o Complexo Esportivo do Novo Paraíso, no município de Caracaraí-RR e dá outras providências.
 
-O GOVERNADORDO ESTADO DERORAIMA, Faço saber que a Assembleia Legislativa aprovou e eu sanciono a seguinte Lei:
+O GOVERNADOR DO ESTADO DE RORAIMA,
 
-::!\ süúB::::lH===1.ZUdlF\* l [
+Faço saber que a Assembleia Legislativa aprovou e eu sanciono a seguinte Lei:
 
-Art. 3QEsta lei entra em vigor na data de sua publicação.
+**Art. 1º** O Complexo Esportivo do Novo Paraíso, situado na Vila Novo Paraíso, no entroncamento das rodovias BR-174 e BR- 432, município de Caracaraí, passa a ser denominado "Complexo Esportivo Sérgio Alves de Souza".
 
-Art 4p O Poder Executivo poderá regulamentar a presente Lei no que couber
+**Art. 2º** A Secretaria de Infraestrutura do Estado de Roraima, por ocasião da conclusão das obras de construção do Complexo Esportivo do Novo Paraíso, deverá promover a identificação mediante afixação de placa na qual conste a denominação atribuída à obra e a identificação desta Lei.
 
-PalácioSenador HélioCampos, 18 de abril de 2022. ã E :u:
+**Art. 3º** Esta lei entra em vigor na data de sua publicação.
 
-tassinatura eietrânica). ANTONIO DENARIUM Governador do Estado de Roraima
+**Art. 4º** O Poder Executivo poderá regulamentar a presente Lei no que couber.
 
-MW XÜ)1: =« )3N4 9 }:.X # >m3$H
+Palácio Senador Hélio Campos, 18 de abril de 2022.
 
-eie tÕn;i{,a: BFEH êlli:#$X Esv:tgí::#",;; . PI »P WmW W»a
+(assinatura eletrônica) ANTONIO DENARIUM
 
-H A autenticidade do documento pode ser c.onferida no endereço rmandoo código $EÍ13'101 aOO1141/2022 12/Pg '$ LEIO rdináEia(CASACIVIL/DATL/LEG=l$LATIV0 470394(
+Governador do Estado de Roraima
 
-lãÍ$êã#:i verificador 4637407 e o código CRC 4D7F3BD7 4703945v2 ilãiÕI.ooott4t/2022.i2
+Documento assinado eletronicamente por Antonio sei.
 
-$Ei1310].0001141/2022.12/pg.2 .ei Ordinária CASA CIVil/DATL/LEGISLATIVO 4703945
+Denarium, Governador do Estado de Roraima, em 18/04/2022, às assinatura eletrônica 19:46, conforme Art. 5º, XIII, "b", do Decreto N° 27.971-E/2019.
+
+A autenticidade do documento pode ser conferida no endereço https://sei.rr.gov.br/autenticar informando o código
+
+Lei Ordinária CASA CIVIL/DATL/LEGISLATIVO 4703945 SEI 13101 0001141/2022.12/ pg. 1 be verificador 4637407 e o código CRC 4D7F3BD7.
+
+4703945v2
+
+13101.0001141/2022.12
+
+SEI 13101.0001141/2022.12/ pg. 2
+
+Lei Ordinária CASA CIVIL/DA TL/LEGISLATIVO 4703945

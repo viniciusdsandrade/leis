@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 901, de 06 de maio de 2013
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 SDSLElfi LEGISlítTIUfi / RGRfilNí) BWÍII-2B13 18:84 08891\* 2/3
 
 GOVERNO DE RORAIMA "Amazônia: Patrimônio dos Brasileiros"

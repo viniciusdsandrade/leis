@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Emenda à Constituição nº 11, de 19 de dezembro de 2001
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 •. // ASSEMBLÉIA LEGISLATIVA DO ESTADO DE RORAIMA " A m a z ô n i a : Patrimônio dos Brasileiros"
 
 EMENDA CONSTITUCIONAL N"0I I DE 19 DE DEZEMBRO DE 2001

@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 59, de 09 de outubro de 2002
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 LEI COMPLEMENTAR 059 DE 09 DE OUTUBRO DE 2002.
 
 "Altera as redacoes do que dispoem os artigos 56, 59 e 74 e seus parigrafos da Lei Complementar n° 052, de 28 de dezembro de 2001".

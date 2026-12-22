@@ -13,38 +13,40 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 1.767, de 30 de dezembro de 2022
 
-Estado de Roraima "Amazânia: património dos brasileiros"
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI N9 1.767, DE 30 DE DEZEMBRO DE 2022
+LEI N° 1.767, DE 30 DE DEZEMBRO DE 2022.
 
-Altera a Lei nQ59, de 28 de dezembrode 1993,que 'Dispõe sobre o Sistema Tributário Estadual e dá outras providências
+Altera a Lei n° 59, de 28 de dezembro de 1993, que "Dispõe sobre o Sistema Tributário Estadual e dá outras providências".
 
-O GOVERNADORDO ESTADO DERORAIMA: Faço saber que a AssembleiaLegislativaaprovou e eu sanciono a seguinte Lei:
+O GOVERNADOR DO ESTADO DE RORAIMA:
 
-Art. le O art. 32 da Lei ne 59, de 28 de dezembrode 1993 passa a, viger com a seguinte redação:
+Faço saber que a Assembleia Legislativa aprovou e eu sanciono a seguinte Lei:
 
-AÜ. 32. [...] [ - [...]
+**Art. 1º** O art. 32 da Lei n° 59, de 28 de dezembro de 1993, passa a viger com a seguinte redação:
 
-d) 20% (vinte por cento) para as demais mercadorias e serviços; (NR)
+**Art. 32.** [...] 1- [..] I..]
 
-:1:
+d) 20% (vinte por cento) para as demais mercadorias e serviços; (NR) [.]
 
-Art. 2g Revogam-seos itens 4 e 5 da alínea"c" do incisol do art. 32 da Lei ng 59, de 28 de dezembro de 1993. ;;l
+**Art. 2º** Revogam-se os itens 4 e 5 da alínea "c" do inciso | do art. 32 da Lei n° 59, de 28 de dezembro de 1993.
 
-Art 3Q Esta Lei entrará em vigor 90 (noventa) dias após a sua publicação
+**Art. 3º** Esta Lei entrará em vigor 90 (noventa) dias após a sua publicação.
 
-PalácioSenador HélioCampos/RR, 30 de dezembro de 2022
+Palácio Senador Hélio Campos/RR, 30 de dezembro de 2022.
 
-(assinatura eletrânica\ ANTONIO DENARIUM Governador do Estado de Roraima
+(assinatura eletrônica) ANTONIO DENARIUM
 
-=#"
+Governador do Estado de Roraima
 
-©&$ã a.,,. l Documento assinado eletronicamente por Antonio Denarium, ;g:=lã CBl Governador do Estado de Roraima, em 30/12/2022, às 11:20. eleva"i'. Hconforme Art. 5Q,Xlll, "b'', do Decreto Na 27.971-E/201g.
+sei! Documento assinado eletronicamente por Antonio Denarium, assinatura Governador do Estado de Roraima, em 30/12/2022, às 11:20, eletrônica
 
-l Ordlnái'íaCASA CIVIL/DÃTL/LEGiSLATivO 73q2] é}2 SE! 16101.0o17Ç}5/2o22,99/ Pg. l
+conforme Art. 5º, XIII, "b", do Decreto Nº 27.971-E/2019.
 
-W A autenticidade do documento pode ser conferida no endereço informando o código verificador 7293548 e o código CRC B7A35FF5.
+Lei Ordinária CASA CIVIL/DAT\_/LEGISLATIVO 7312182 SEI 16101.001795/2022.99 / pg. 1
 
-16101.001795 /2022.99 7312182v3
+A autenticidade do documento pode ser conferida no endereço https://sei.rr.gov.br/autenticar informando o código verificador 7293548 e o código CRC B7A35FF5.
 
-Lel Or(iiílária CASA CIVIL/OÀTL/LEG{SLAT]y<.) 73q2] é}2 SE1 18101.0{)1795/2o22.99/ Pg. 2
+16101.001795/2022.99 7312182v3
+
+Lei Ordinária CASA CIVIL/DATL/LEGISLATIVO 7312182 SEI 16101.001795/2022.99 / pg. 2

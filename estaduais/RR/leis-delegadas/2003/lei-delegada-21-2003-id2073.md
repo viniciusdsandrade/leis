@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Delegada nº 21, de 13 de fevereiro de 2003
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 ot,781.13.9rd-- ";,r&I isT
 
 GOVERNO DE RORAIMA 11•1,\ iO IPH:Th sSll. t I

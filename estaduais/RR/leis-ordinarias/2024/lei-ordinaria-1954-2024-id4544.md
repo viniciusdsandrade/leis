@@ -13,66 +13,74 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 1.954, de 11 de março de 2024
 
-@ 9K ASSEMBLEIA i.EGISI.ATAVA DO ESTADO DE RORAIMA IÍ!:l@ Roraima
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI N. 1.954,DE ll DE MARÇO DE 2024
+ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA a Roraima Assembleia Legislativ 7 Pagar cinto
 
-Institui a Política Estadual de Tratamento das Pessoas Vítimas de Queimaduras e dá outras proa'idências.
+LEI N. 1.954, DE 11 DE MARÇO DE 2024
 
-O Presidenteda ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA promulga, nos termosdo $8' do art. 43 da ConstituiçãoEstaduala seguintelei, resultantede projeto vetado pelo Govemador do Estado de Roraima e rejeitado pelo parlamento estadual:
+Institui a Política Estadual de Tratamento das Pessoas Vítimas de Queimaduras e dá outras providências.
 
-Art. I' Fica instituída, no âmbito do estado de Roraima, a Política Estadual de Tratamento das PessoasVítimas de Queimaduras, com objetivo de garantir reabilitação física, estética e psicológica.
+O Presidente da ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA promulga, nos termos do §8° do art. 43 da Constituição Estadual a seguinte lei, resultante de projeto vetado pelo Governador do Estado de Roraima e rejeitado pelo parlamento estadual:
+
+**Art. 1°** Fica instituída, no âmbito do estado de Roraima, a Política Estadual de Tratamento das Pessoas Vítimas de Queimaduras, com objetivo de garantir reabilitação física, estética e psicológica.
 
 **Parágrafo único.** Para fins desta Lei, considera-se pessoa com sequela grave em queimadura aquela que tenha sofrido isolada ou conjuntamente:
 
-1-- Perda total de membro ou órgão;
+1 - Perda total de membro ou órgão;
 
-11-- Perda integral de função de membro ou órgão;
+II - Perda integral de função de membro ou órgão;
 
-111-- Redução de função de membro ou órgão igual ou superior a 30% (trinta por cento);
+III - Redução de função de membro ou órgão igual ou superior a 30% (trinta por cento);
 
-IV -- Cicatrizes patológicas conhecidas como queloide e/ou hipertróHlcas que causem danos funcionais e/ou estéticos da face que resultem em desâlguramento;
+IV - Cicatrizes patológicas conhecidas como queloide e/ou hipertróficas que causem danos funcionais e/ou estéticos da face que resultem em desfiguramento;
 
-V -- Traumatismo ou danos psicológicos
+V - Traumatismo ou danos psicológicos.
 
-Art. 2' As sequelasgraves advindas de queimaduras são afecções cujo estigma, deformação mutilação, deÊlciência,bem como especialidade e gravidade, exigem tratamento prioritário.
+**Art. 2°** As sequelas graves advindas de queimaduras são afecções cujo estigma, deformação, mutilação, deficiência, bem como especialidade e gravidade, exigem tratamento prioritário.
 
-Art. 3' E assegurado à pessoa com sequela grave em queimadura tratamento cirúrgico integral e o fomecimento gratuito de órtese, prótese ou outros equipamentos necessáriase/ou úteis à melhoria clínica ou cirúrgica enquantoperdure a necessidade
+**Art. 3º** E assegurado à pessoa com sequela grave em queimadura tratamento cirúrgico integral e o fornecimento gratuito de órtese, prótese ou outros equipamentos necessárias e/ou úteis à melhoria clínica ou cirúrgica enquanto perdure a necessidade.
 
-Art. 4' Para promover a total inserção social da pessoa cone sequelas graves advindas de queimaduras, deverá ser asseguradoo direito a receberem assistência integral por intermédio da reabilitação física, estética, psicológica, educacional e profissional, com atendimento multidisciplinar com cirurgião plástico, psicólogo, psiquiatra, terapeuta ocupacional e demais proâlssionais, nos tem)os desta Lei e do seu regulamento.
+**Art. 4º** Para promover a total inserção social da pessoa com sequelas graves advindas de queimaduras, deverá ser assegurado o direito a receberem assistência integral por intermédio da reabilitação física, estética, psicológica, educacional e profissional, com atendimento multidisciplinar com cirurgião plástico, psicólogo, psiquiatra, terapeuta ocupacional e demais profissionais, nos termos desta Lei e do seu regulamento.
 
-Art. 5' O Estado,por meio de seusórgãoscompetentes,do SistemaUnião de Saúde-- SUSe da rede conveniada, sempre que possível, desenvolverá ações e programas de tratamento e reabilitação das pessoasvítimas de queimaduras, com ênfase na prioridade de atendimento da rede de serviços e cuidados assistenciais destinados a este fím, na perspectiva de possibilitar seuretorno ao convívio social e profissional.
+**Art. 5º** O Estado, por meio de seus órgãos competentes, do Sistema Único de Saúde - SUS e da rede conveniada, sempre que possível, desenvolverá ações e programas de tratamento e reabilitação das pessoas vítimas de queimaduras, com ênfase na prioridade de atendimento da rede de serviços e cuidados assistenciais destinados a este fim, na perspectiva de possibilitar seu retorno ao convívio social e profissional.
 
-/! I' A assistência deverá ser prestada, preferencialmente, na rede de serviços e cuidados destinados a esteülm, na perspectiva de possibilitaro retornoao convíviosociale profissional. Praçado Centro Cívico, 202 Centro CEP 69301-380 -- Boa Vista -- Roraima Brasil. Fone (95) 4009-5500/5501 ALE-RR na intemet: https://al.rr.leg.br/.
+/§ 1° A assistência deverá ser prestada, preferencialmente, na rede de serviços e cuidados destinados a este fim, na perspectiva de possibilitar o retorno ao convívio social e profissional.
 
-@ #% ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA Roraima AssembleiaLegislativa
+Praça do Centro Cívico, 202 - Centro - CEP 69301-380 - Boa Vista - Roraima - Brasil. Fone (95) 4009-5500/5501. ALE-RR na internet: https://al.rr.leg.br/.
 
-$ 2' A Política Estadual de Tratamento das PessoasVítimas de Queimaduras seguirá, tanto quanto adequadas,as diretrizes intemacionais da Organização Mundial da Saúde e das Políticas Nacional e Estadual de Saúde.
+ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA |/-] Roraima
 
-$ 3' Para implementação da política pública instituída por esta lei, são medidas a serem adotadas, na forma do regulamento, as seguintes:
+**§ 2º** A Política Estadual de Tratamento das Pessoas Vítimas de Queimaduras seguirá, tanto quanto adequadas, as diretrizes internacionais da Organização Mundial da Saúde e das Políticas Nacional e Estadual de Saúde.
 
-1 -- promoção da conscientização dos aspectospreventivos das queimaduras e divulgação dos primeiros socorros;
+**§ 3º** Para implementação da política pública instituída por esta lei, são medidas a serem adotadas, na forma do regulamento, as seguintes:
 
-11-- encorajamento da educaçãoem todas as categoriasprofissionais envolvidas no tratamento e prevenção das queimaduras;
+1 - promoção da conscientização dos aspectos preventivos das queimaduras e divulgação dos primeiros socorros;
 
-111-- promoção da realização de congressos,exposições, feiras e amostraspara aprimoramento e conhecimento do tratamento de queimaduras;
+II - encorajamento da educação em todas as categorias profissionais envolvidas no tratamento e prevenção das queimaduras;
 
-IV solidarizar com as vítimas de acidentes envolvendo queimaduras,a ocasião é uma oportunidade para enfatizar a prevenção;
+III - promoção da realização de congressos, exposições, feiras e amostras para aprimoramento e conhecimento do tratamento de queimaduras;
 
-V -- prevenir a acidentes, apoiar e reabilitar pessoas sobreviventes às queimaduras;
+IV - solidarizar com as vítimas de acidentes envolvendo queimaduras, a ocasião é uma oportunidade para enfatizar a prevenção;
 
-VI educar proHlssionaisde diversas áreas de atuação, capacitando-os para o devido tratamento de pacientes;
+V - prevenir a acidentes, apoiar e reabilitar pessoas sobreviventes às queimaduras;
 
-Vll -- alertar a sociedade civil por meio de campanhas educativas e desenvolver continuamente pesquisasem prol da melhoria e aprimoramento do tratamento de sequelas.
+VI - educar profissionais de diversas áreas de atuação, capacitando-os para o devido tratamento de pacientes;
 
-Art. 6' As sequelas graves advindas de queimaduras receberão tratamento prioritário, na forma do regulamento.
+VII - alertar a sociedade civil por meio de campanhas educativas e desenvolver continuamente pesquisas em prol da melhoria e aprimoramento do tratamento de sequelas.
 
-Art. 7' O Estado poderá adotar, no âmbito da Política Estadual de Tratamento das Pessoas Vítimas de Queimaduras, sistema de informações de base articulado com o sistema de informação de saúde do SUS.
+**Art. 6°** As sequelas graves advindas de queimaduras receberão tratamento prioritário, na forma do regulamento.
 
-Art. 8' Esta lei poderá ser regulamentada,no que couber, por ato do Chefe do Poder Executivo Estadual.
+**Art. 7°** O Estado poderá adotar, no âmbito da Política Estadual de Tratamento das Pessoas Vítimas de Queimaduras, sistema de informações de base articulado com o sistema de informação de saúde do SUS.
 
-Art. 9' Esta lei entra em vigor na data de sua publicação.
+**Art. 8º** Esta lei poderá ser regulamentada, no que couber, por ato do Chefe do Poder Executivo Estadual.
 
-Palácio Antõnio Augusto Martins, 11 de março de 2024
+**Art. 9°** Esta lei entra em vigor na data de sua publicação.
 
-Praça do Centro Cívico, 202 Centro CEP 69301-380--Boa Vista Roraima Brasil. Fone(95) 4009-5500/5501 ALE-RR na intemet: hUos://al.tv.leg.br/.
+Palácio Antônio Augusto Martins, 11 de março de 2024.
+
+Deputado Estadual BOLDADO SAMPAIO
+
+Presidente da Assembleia legislativa do Estado de Roraima
+
+Praça do Centro Cívico, 202 - Centro - CEP 69301-380 - Boa Vista - Roraima - Brasil. Fone (95) 4009-5500/5501. ALE-RR na internet: https://al.rr.leg.br/

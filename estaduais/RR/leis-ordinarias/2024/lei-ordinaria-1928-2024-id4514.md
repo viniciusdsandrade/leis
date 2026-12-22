@@ -13,212 +13,222 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 1.928, de 28 de fevereiro de 2024
 
-g/02/2024,10:45 SEI/GRR - 11874664 - Lei Ordinária
-
-Estado de Roraima 'Alnazõttia: património dos brasileiros"
-
-LEI N' 1.928,DE 28 DE FEVEREIRO DE 2024 Institui o Estatuto do Portador de Diabetes,no âmbito do Estadode Roraima c dá outras providências.
-
-O GOVERNADOR DO ESTADO DE RORAIMA
-
-Faço saber que a Assembleia Legislativa aprovou e eu sanciono a seguinte Lei
-
-CAPITULOI DIRETRIZESGERAIS
-
-Art.I' Esta Lei institui o Estatuto do Portador de Diabetes, destinado a reunir e estabelecer as normas de proteção aos direitos das pessoas com diabetes e a estabelecer deveres inerentes ao paciente assistido pelo Poder Público, como medida de conesponsabilidade com seu tratamento.
-
-Art. 2' Para os efeitos desta Lei, considera-se pessoa com diabetes aquela que tenha o regular diagnóstico, nos termos de relatório elaborado por médico devidamenteinscrito no conselho profissional, acompanhadopelos latidos, exames e diagnósticos complementaresnecessáriospara a corneta caracterização da doença.
-
-Art. 3' Este Estatuto se baseia no direito ftlndamental à saúde e visa proporcionar melhor qualidade de vida às pessoasdiabéticas.
-
-CAPITULOll DOSPRINCÍplOS
-
-Art. 4.' São princípios essenciais deste Estatuto
-
-1 - respeito à dignidade da pessoa humana, à igualdade, à não discriminação e à autonomia individual;
-
-11- acesso universal e equânime ao tratamento adequado;
-
-111-diagnóstico precoce;
-
-IV - estímulo à prevenção;
-
-V - informação clara e conHíável sobre a doença e o seu tratamento;
-
-VT - transparência das informações dos órgãos e das entidades em seus processos,prazos e fluxos;
-
-https://sei.rr.gov.br/sei/controlador.php?acao:documento.imprimir: web&acao.orígem=arvore.visualizar&id.documento=1311 8953&infra istem. 1/5
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
 29/02/2024, 10:45 SEI/GRR - 11874664 - Lei Ordinária
 
-VTI - oferecimento de tratamento sistêmico referenciado em acordo com diretrizes preestabelecidas por órgãos públicos competentes;
+Estado de Roraima
 
-Vlll - estímulo à conscientização, à educação e ao apoio familiar;
+"Amazônia: patrimônio dos brasileiros"
+
+LEI N° 1.928, DE 28 DE FEVEREIRO DE 2024.
+
+Institui o Estatuto do Portador de Diabetes, no âmbito do Estado de Roraima, e dá outras providências.
+
+O GOVERNADOR DO ESTADO DE RORAIMA:
+
+Faço saber que a Assembleia Legislativa aprovou e eu sanciono a seguinte Lei:
+
+#### CAPÍTULO I DIRETRIZES GERAIS
+
+**Art. 1°** Esta Lei institui o Estatuto do Portador de Diabetes, destinado a reunir e estabelecer as normas de proteção aos direitos das pessoas com diabetes e a estabelecer deveres inerentes ao paciente assistido pelo Poder Público, como medida de corresponsabilidade com seu tratamento.
+
+**Art. 2º** Para os efeitos desta Lei, considera-se pessoa com diabetes aquela que tenha o regular diagnostico, nos termos de relatório elaborado por médico devidamente inscrito no conselho profissional, acompanhado pelos laudos, exames e diagnósticos complementares necessários para a correta caracterização da doença.
+
+**Art. 3°** Este Estatuto se baseia no direito fundamental à saúde e visa proporcionar melhor qualidade de vida às pessoas diabéticas.
+
+#### CAPÍTULO II DOS PRINCÍPIOS
+
+**Art. 4.°** São princípios essenciais deste Estatuto:
+
+I - respeito à dignidade da pessoa humana, à igualdade, à não discriminação e à autonomia individual;
+
+II - acesso universal e equânime ao tratamento adequado;
+
+III - diagnóstico precoce;
+
+IV - estímulo à prevenção;
+
+V - informação clara e confiável sobre a doença e o seu tratamento;
+
+VI - transparência das informações dos órgãos e das entidades em seus processos, prazos e fluxos;
+
+https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=13118953&infra\_sistem.. 1/5 29/02/2024, 10:45 SEI/GRR - 11874664 - Lei Ordinária
+
+VII - oferecimento de tratamento sistêmico referenciado em acordo com diretrizes preestabelecidas por órgãos públicos competentes;
+
+VIII - estímulo à conscientização, à educação e ao apoio familiar;
 
 IX - ampliação da rede de atendimento de forma regionalizada e de sua infraestrutura;
 
 X - sustentabilidade dos tratamentos; e
 
-XI - humanização da atenção ao paciente e à sua família
+XI - humanização da atenção ao paciente e à sua família.
 
-CAPITULOlll DOS DIREITOS FUNDAMENTAIS
+#### CAPÍTULO III DOS DIREITOS FUNDAMENTAIS
 
-Art. 5' São direitos fundamentais do paciente caiu diabete
+**Art. 5º** São direitos fundamentais do paciente com diabete:
 
-1 - obtenção de diagnóstico precoce;
+I - obtenção de diagnóstico precoce;
 
-11- acesso a tratamento universal, equânime, adequado e menos nocivo;
+II - acesso a tratamento universal, equânime, adequado e menos nocivo;
 
-ITT- obtenção de informações claras, completas, compreensíveis e precisas sobre sua saúde, diagnósticos, exames solicitados e tratamentos indicados;
+III - obtenção de informações claras, completas, compreensíveis e precisas sobre sua saúde, diagnósticos, exames solicitados e tratamentos indicados;
 
-IV - assistênciasocial;
+IV - assistência social;
 
-V - preservação do sigilo de toda e qualquer informação relativa à sua saúdes
+V - preservação do sigilo de toda e qualquer informação relativa à sua saúde;
 
-VI - acesso a prontuário médico ou hospitalar, atestados, laudos, resultados de exames c biópsias, podendo solicitar cópia integral deles;
+VI - acesso a prontuário médico ou hospitalar, atestados, laudos, resultados de exames e biópsias, podendo solicitar cópia integral deles;
 
-Vll - recebimento de receitas com o nome genérico dos medicamentos prescritos;
+VII - recebimento de receitas com o nome genérico dos medicamentos prescritos;
 
-Vlll - prioridade no atendimentodosusuários portadoresde diabetes,no caso da realização de exames médicos em jejum total, nas unidades prestadoras de serviços de saúde das redes pública, estadual e privada conveniada ao Sistema único de Saúde - SUS;
+VIII - prioridade no atendimento dos usuários portadores de diabetes, no caso da realização de exames médicos em jejum total, nas unidades prestadoras de serviços de saúde das redes pública, estadual e privada conveniada ao Sistema Unico de Saúde - SUS;
 
-lx tratamento e acompanhamento do paciente diagnosticado com diabetes tipo 1, 11 ou gestacional;
+IX - tratamento e acompanhamento do paciente diagnosticado com diabetes tipo I, II ou gestacional;
 
-X - prioridade de atenção odontológica nas unidades públicas de saúde no que conceme à promoção, prevenção e recuperação da saúde bucal, desde que estalam realizando o controle de suas glicémias;
+X - prioridade de atenção odontológica nas unidades públicas de saúde no que concerne à promoção, prevenção e recuperação da saúde bucal, desde que estejam realizando o controle de suas glicemias;
 
-XT - permissão de ingresso e permanência nos locais públicos ou privados de uso coletivo postando insulina, insumos, aparelhos de monitoração de glicémia, pequenasporções de alimentos e bebidas não alcoólicas necessárias à proteção de sua saúde;
+XI - permissão de ingresso e permanência nos locais públicos ou privados de uso coletivo portando insulina, insumos, aparelhos de monitoração de glicemia, pequenas porções de alimentos e bebidas não alcoólicas necessárias à proteção de sua saúde;
 
-https ://sei. rr.gov. br/sei/contro lador. ph p?acao:docu men to.imprimi r:.web&acao.orígem=a rvore.visual iza r& id.documentos 13 ll 8953&infra.distem . 2/5
+https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=13118953&infra\_sistem.. 2/5 29/02/2024, 10:45 SEI/GRR - 11874664 - Lei Ordinária
 
-29/02/2024, 10:45 SEI/GRR- 11874664 - Lei Ordinária
+XIl - provimento de alimentação escolar adequada aos alunos que comprovarem a necessidade de atenção nutricional individualizada em virtude medias de seu estado ou condição de saúde, com cardápio especial elaborado com base nas recomendações médicas e nutricionais;
 
-XTI - provimento de alimentação escolar adequadaaos alunos que comprovarem a necessidade de atenção nutricional individualizada em virtude de seu estado ou condição de saúde, com cardápio especial elaborado com base nas recomendações médicas e nutricionais;
+XIII - gratuidade ou descontos significativos na compra de medicamentos para diabetes contemplados no Programa de Farmácia Popular do Brasil do Ministério da Saúde ou equivalente, nos estabelecimentos e drogarias em que houver a designação "Aqui tem Farmácia Popular" ou na rede própria;
 
-Xlll - gratuidade ou descontos signiHlcativosna compra de medicamentospara diabetes contemp[ados no Programade FarmáciaPopu]ardo Brasi] do Ministério da Saúdeou equivalente, nos estabelecimentose drogarias em que houver a designação''Aqui tem Famlácia Popular" ou na rede própria;
+XIV - direito à presença de acompanhante durante os períodos de atendimento e de internação, devendo o órgão de saúde proporcionar as condições adequadas para a sua permanência em tempo integral, obedecidos os critérios da legislação vigente;
 
-XIV - direito à presença de acompanhante durante os períodos de atendimento e dc intimação, devendo o órgão de saúde proporcionar as condições adequadaspara a sua penllanência em tempo integral, obedecidosos critérios da legislação vigente;
+XV - direito a ter local específico e bem identificado em mercados, supermercados, hipermercados e estabelecimentos similares que comercializem produtos destinados a pessoas com diabetes, para acomodação de produtos para diabéticos;
 
-XV - direito a ter local especíHlco e bem identificado em mercados, supemaercados, hipennercados e estabelecimentossimilares que comercializam produtos destinados a pessoascom diabetes, para acomodaçãode produtos para diabéticos;
+XVI - direito à Carteira de Informação do Paciente Diabético onde constará detalhes de sua patologia, medicações utilizadas e recomendações para o tratamento de urgência e emergência;
 
-XVI - direito à Carteira de Infomlação do PacienteDiabético onde constarádetalhesde sua patologia, dedicações utilizadas e recomendaçõespara o tratamento de urgência e emergência;
+XVII - VETADO.
 
-XVll-VETADO
+XVIII - direito ao acompanhamento psicológico e intervenção psicoterápica individual;
 
-XVTll - direito ao acompanhamento psicológico e intervenção psicoterápica individual;
+XIX - atendimento prioritário para diabético com complexas feridas na rede de saúde estadual;
 
-Xlx atendimento prioritário para diabético com complexas feridas na rede de saúde estadual;
+XX - VETADO.
 
-XX-VETADO
+XXI - emissão de Carteira de Identificação do Diabético, contendo nome e os dados que identifiquem corretamente a doença e seu grau;
 
-XXI - emissão de Carteira de Identificação do Diabético, contendo nome e os dados que identiülquem corretamente a doença e scu grau;
+XXII - inclusão na Relação Estadual de Medicamentos Essenciais (RESME) de medicamentos e tratamentos mais modernos aprovados pela ANVISA;
 
-XXll - inclusão na Relação Estadual de Medicamentos Essenciais (RESME) dc medicamentos e tratamentosmaismodernosaprovadospelaANVISA;
+XXIII - VETADO.
 
-XXlll-VETADO
+XXIV - disponibilidade de profissionais em estabelecimentos de ensino da rede pública e privada aptos a identificar e agir em casos de hipoglicemia ou hiperglicemia em crianças e adolescentes.
 
-XXIV - disponibilidade de profissionais em estabelecimentosde ensino da rede pública e privada aptos a identiülcar e agir en] casos de hipoglicenlia ou hiperglicemia em crianças e adolescentes.
+**Parágrafo único.** As prioridades previstas nos incisos VIII e X devem ser compatibilizadas com a dos idosos, deficientes, gestantes e demais previstos em lei.
 
-**Parágrafo único.** As prioridades previstas nos incisos Vlll e X devem ser compatibilizadas caiu a dos idosos, deficientes, gestantes e demais previstos em lei.
+**Art. 6°** O direito à saúde do portador de diabetes será assegurado mediante a efetivação de políticas sociais públicas, de modo a construir seu bem-estar físico, psíquico, emocional e social, no sentido da construção, preservação ou recuperação de sua saúde.
 
-Art. 6' O direito à saúde do portador de diabetes será asseguradomediante a efetivação de políticas sociais públicas, de modo a construir scu bem-estarfísico, psíquico, emocional e social, no sentido da construção, preservação ou recuperação de sua saúde.
+**Parágrafo único.** Entende-se por atendimento integral aquele realizado nos diversos níveis de hierarquia e de complexidade, bem como nas diversas especialidades médicas, de acordo com as necessidades de saúde das pessoas com diabetes, incluindo a assistência médica e de medicamentos, psicológica, nutricional, odontológica, ajudas técnicas, oficinas terapêuticas e atendimentos especializados.
 
-**Parágrafo único.** Entende-se por atendimento integral aquele realizado nos diversos níveis de hierarquia e de complexidade,bem como nas diversasespecialidades médicas,de acordo com as necessidades de saúde das pessoas com diabetes, incluindo a assistência médica e de medicamentos. psicológica, nutricional, odontológica, ajudas técnicas, oülcinas terapêuticas e atendimentos especializados.
+https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=13118953&infra\_sistem... 3/5 : 29/02/2024, 10:45 SEI/GRR - 11874664 - Lei Ordinária
 
-https://sei.rr.gov.br/sei/controlador.php?acao=documenta.imprimir.web&acao.origem=arvore.visualízar&iddocumento=13118953&infra sistem. 3/5
+#### CAPÍTULO IV DOS DEVERES
 
-29/02/2024,10:45 SEI/GRR - ll 874664 - Leí Ordinária
+**Art. 7°** É dever da família, da sociedade e do Poder Público assegurar à pessoa com diabetes a plena efetivação dos direitos referentes à vida, à saúde, à alimentação, à assistência social e jurídica, à convivência familiar, à habilitação e à reabilitação.
 
-CAPITULOIV DOS DEVERES
+**Art. 8º** Nenhuma pessoa portadora de diabetes será objeto de negligência, discriminação, tratamento desumano ou degradante, punida na forma da lei qualquer ação ou omissão aos seus direitos.
 
-Art. 7' É dever da família, da sociedade e do Poder Público assegurar à pessoa com diabetes a plena efetivação dos direitos referentes à vida, à saúde,à alimentação, à assistência social e jurídica, à convivência familiar, à habilitação e à reabilitação.
-
-Art. 8' Nenhuma pessoa portadora de diabetes será objcto de negligência, discriminação, tratamento desumanoou degradante,punida na forma da lei qualquer ação ou omissão aos seus direitos.
-
-Art. 9' E dever de todos comunicar à autoridade competente qualquer forma de ameaça ou violação dos direitos da pessoacom diabetes.
+**Art. 9°** É dever de todos comunicar à autoridade competente qualquer forma de ameaça ou violação dos direitos da pessoa com diabetes.
 
 **Art. 10.** A atenção à saúde do portador de diabetes será prestada com base nos princípios e diretrizes previstos na Constituição Federal e demais legislações vigentes.
 
-AÜ.ll.VETADO
+**Art. 11.** VETADO.
 
-**Art. 12.** A assistência social à pessoa com diabete será prestada de forma articulada e com basenos princípios e diretrizes previstos na Lei Orgânica da Assistência Social, de forma articulada com as demais políticas sociais, observadas as demais normas pertinentes.
+**Art. 12.** A assistência social à pessoa com diabete será prestada de forma articulada e com base nos princípios e diretrizes previstos na Lei Orgânica da Assistência Social, de forma articulada com as demais políticas sociais, observadas as demais normas pertinentes.
 
-**Art. 13.** O acolhimento da pessoa com diabete em situação de risco social, por adultos ou núcleo familiar, caracteriza a dependência económica para os efeitos legais.
+**Art. 13.** O acolhimento da pessoa com diabete em situação de risco social, por adultos ou núcleo familiar, caracteriza a dependência econômica para os efeitos legais.
 
-**Parágrafo único.** Fica o Poder Público autorizado a estimular, por meio de assistência jurídica, incentivos Hlscaise subsídios, o acolhimento de pessoa com diabetes dispensado em situação de risco
+**Parágrafo único.** Fica o Poder Público autorizado a estimular, por meio de assistência jurídica, incentivos fiscais e subsídios, o acolhimento de pessoa com diabetes dispensado em situação de
 
-**Art. 14.** Ao portador de diabetes deverá ser concedido, pelo médico assistenteou pelo hospital, mediante requerimento do interessado ou de scu representante,feito cm duas vias, os dados de scu prontuário médico ou hospitalar, atestados,laudos, resultadosde exames laboratoriais, dentre outros, que servirão para instruir todos os pedidos e, com isso, fazer valer seus direitos.
+**Art. 14.** Ao portador de diabetes deverá ser concedido, pelo médico assistente ou pelo hospital, mediante requerimento do interessado ou de seu representante, feito em duas vias, os dados de seu prontuário médico ou hospitalar, atestados, laudos, resultados de exames laboratoriais, dentre outros, que servirão para instruir todos os pedidos e, com isso, fazer valer seus direitos.
 
-**Art. 15.** E obrigatório o atendimento integral à saúde da pessoa com diabetes por intemtédio do SUS.
+**Art. 15.** É obrigatório o atendimento integral à saúde da pessoa com diabetes por intermédio do SUS.
 
 **Art. 16.** Na interpretação deste Estatuto, levar-se-á em conta o princípio da dignidade da pessoa humana, os fins sociais a que ela se destina e as exigências do bem comum.
 
-An. 17. Os direitos e garantias previstos nesta Lei não excluem os já estabelecidosem outraslegislações.
+**Art. 17.** Os direitos e garantias previstos nesta Lei não excluem os já estabelecidos em outras legislações.
 
-**Art. 18.** Esta Lei entra em vigor na data de sua publicação
+**Art. 18.** Esta Lei entra em vigor na data de sua publicação.
 
-Palácio SenadorHélio Campos/RR, 28 de fevereiro de 2024
+Palácio Senador Hélio Campos/RR, 28 de fevereiro de 2024.
 
-(assinattlra eletrõltica) ANTONIODENARIUAT https://sei.rr.gov.br/sei/controlador.php?acao:documento.imprimir: web&acao.origem=arvore.visualizar&id.documento=1311 8953&infra istem. 4/5
+(assinatura eletrônica) ANTONIO DENARIUM
 
-29/02/2024.10:45 SEI/GRR - 11874664 - Lei Ordinária
+https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=13118953&infra\_sistem... 4/5
 
-Govemador do Estado de Roraima
+| 29702/2024, 10:45 | SE-GRR• 11874804 - Lei Ordinária |
+|---|---|
+|  | Governador do Estado de Roraima |
+| sei! | Documento assinado eletronicamente por Antonio Denarium, Governador do Estado de |
+| assinatura | Roraima, em 28/02/2024, às 20:21, conforme Art. 5°, XIII, "b", do Decreto N° 27.971-E/2019. |
 
-Documento assinado eletronicamente por Antonío Denarium, Governador do Estado de Roraima, em 28/02/2024, às 20:21, conforme Art. 5', Xlll, "b", do Decreto N' 27.971-E/2019
+eletrônica
 
-A autenticidade do documento pode scr conferida no endereço!!Ütls:ZZ$gj:ugo)c,l21ZalllÊ!!!!çu informando o código veriHicador11801625 e o código CRC65BEB591.
+A autenticidade do documento pode ser conferida no endereço https://sei.rr.gov.br/autenticar informando o código verificador 11801625 e o código 2 CRC 65BEB591.
 
 13101.0000274/2024.33 11874664v3
 
-https://sei.rr.gov.br/sei/controlador.php?acao:documento.imprimir.web&acao.origem=arvore.visualizar&iddocumento=1311 8953&infra sistem. 5/5
+https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=13118953&infra\_sistem... 5/5
 
 Roraima Assembleia Legislativa
 
-CONSIDERANDO que o veto parcial aposto à Lei n. 1.928, de 28 de fevereiro de 2024. foi rejeitado na sessãoordinária de 9 de abril de 2024, PUBLIQUEM-SE os dispositivos votados, conforme art. 43, $ 8', da Constituição Estadual de Roraima.
+- O poder do pava
 
-LEI N. 1.928,DE 28 DE FEVEREIRO DE 2024
+CONSIDERANDO que o veto parcial aposto à Lei n. 1.928, de 28 de fevereiro de 2024, foi rejeitado na sessão ordinária de 9 de abril de 2024, PUBLIQUEM-SE os dispositivos vetados, conforme art. 43, § 8°, da Constituição Estadual de Roraima.
 
-Partes vetadas da Lei n. 1.928, de 28 de fevereiro de 2024, que institui o Estatuto do Portador de Diabetes,no âmbito do Estado de Roraima, e dá outras providências.
+LEI N. 1.928, DE 28 DE FEVEREIRO DE 2024
 
-O PRESIDENTEDA ASSEMBLEIALEGISLATIVA DO ESTADODE ROliAIMA. nos termos do $ 8' do art. 43 da Constituição Estadual, promulga:
+Partes vetadas da Lei n. 1.928, de 28 de fevereiro de 2024, que institui o Estatuto do Portador de Diabetes, no âmbito do Estado de Roraima, e dá outras providências.
 
-Art. I' Os incisos XVll, XX e XXlll do artigo 5' e artigo ll da Lei n. 1.928,de 28 de fevereiro de 2024, passam a vigorar com as seguintes redações:
+O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA, nos termos do § 8º do art. 43 da Constituição Estadual, promulga:
 
-Art. 5' [...]
+**Art. 1°** Os incisos XVII, XX e XXIII do artigo 5º e artigo 11. da Lei n. 1.928, de 28 de fevereiro de 2024, passam a vigorar com as seguintes redações:
 
-XVll - direito ao serviço de podologia, com finalidade exclusivamente terapêuticana rede assistencial;
+**Art. 5°** [..]
 
-XX - criação de banco de dados estadual e cadastro de diabéticos com acessoremoto e com a proteção de dados sigilosos, na forma definida na Lei Geral de Proteção de Dados;
+XVII - direito ao serviço de podologia, com finalidade exclusivamente terapêutica na rede assistencial;
 
-XXlll - assegurar a manutenção contínua e a ampliação de quadro médico especializado com endocrinologista, bariátrico, dermatologista, ortopedista, oRalmologista retinólogo e, ainda, de nutricionistas e enfermagemespecializada;e
+L.]
 
-Art. ll. Incumbe ao Poder Público Estadual desenvolver políticas públicas de saúdeespecíficasvoltadas para as pessoascom diabetes, que incluam, entre outras, as seguintes ações: 1 - promoção de ações e campanhas preventivas da doença;
+XX - criação de banco de dados estadual e cadastro de diabéticos com acesso remoto e com a proteção de dados sigilosos, na forma definida na Lei Geral de Proteção de Dados; [.]
 
-11- garantia do acessouniversal, igualitário e gratuito aos serviços de saúde públicos;
+XXIII - assegurar a manutenção contínua e a ampliação de quadro médico especializado com endocrinologista, bariátrico, dermatologista, ortopedista, oftalmologista retinólogo e, ainda, de nutricionistas e enfermagem especializada; e L.]
 
-111- estabelecimento de nomlas técnicas e padrões de conduta a serem observados pelos serviços públicos e privados de saúde no atendimento da pessoa com diabetes;
+**Art. 11.** Incumbe ao Poder Público Estadual desenvolver políticas públicas de saúde específicas voltadas para as pessoas com diabetes, que incluam, entre outras, as seguintes ações:
 
-IV - criação de uma rede de serviços de saúde regionalizada e hierarquizada em níveis de complexidade crescente, voltada ao
+1 - promoção de ações e campanhas preventivas da doença;
 
-Praçado Centro Cívico, 202 Centro CEP 69301-380 Boa Vista Roraima-- Brasil. Fone(95) 4009-5500/5501 ALE-RRna íntemet:1lEps;ZZal :rr.len.br/
+II - garantia do acesso universal, igualitário e gratuito aos serviços de saúde públicos;
 
-Roraima Assembleia Legislativa Pa]
+III - estabelecimento de normas técnicas e padrões de conduta a serem observados pelos serviços públicos e privados de saúde no atendimento da pessoa com diabetes;
 
-especializadosno tratamento, habilitação e reabilitação;
+IV - criação de uma rede de serviços de saúde regionalizada e hierarquizada em níveis de complexidade crescente, voltada ao atendimento da pessoa portadora de diabetes, incluindo serviços Praça do Centro Cívico, 202 - Centro - CEP 69301-380 - Boa Vista - Roraima - Brasil. Fone (95) 4009-5500/5501. ALE-RR na internet: https://al.rr.leg.br/.
 
-V - disseminação de práticas e estratégias de atendimento e de reabilitação baseadasna comunidade, a partir da atuação privilegiada dos agentescomunitários de saúdee das equipes de saúdeda família;
+Roraima Assembleia Legisiativa o Forder do dos
 
-VI - fomento à realização de estudos epidemiológicos e clínicos, com periodicidade e abrangência adequadas, de modo a produzir infonnações sobre a ocorrência da doença;
+especializados no tratamento, habilitação e reabilitação;
 
-Vll - estímulo ao desenvolvimento científico e tecnológico que promova avanços na cura, prevenção,tratamento e atendimento das pessoas portadoras de diabetes;
+V - disseminação de práticas e estratégias de atendimento e de reabilitação baseadas na comunidade, a partir da atuação privilegiada dos agentes comunitários de saúde e das equipes de saúde da família;
 
-Vlll - promoção de processos contínuos de capacitação dos proHlssionais que amuam no sistemapúblico de saúde,em todasas áreas, para o atendimento da pessoa com diabetes;
+VI - fomento à realização de estudos epidemiológicos e clínicos, com periodicidade e abrangência adequadas, de modo a produzir informações sobre a ocorrência da doença;
 
-IX - capacitaçãoe orientação de cuidadores familiares de pessoascom diabetes;
+VII - estímulo ao desenvolvimento científico e tecnológico que promova avanços na cura, prevenção, tratamento e atendimento das pessoas portadoras de diabetes;
 
-X - fomecimento de medicamentos comprovadamente eficazes. órteses, próteses e demais recursos necessários ao tratamento. habilitação e reabilitação da pessoa portadora de diabete previstos na
+VIII - promoção de processos contínuos de capacitação dos profissionais que atuam no sistema público de saúde, em todas as áreas, para o atendimento da pessoa com diabetes;
 
-**Parágrafo único.** As palmilhas ortopédicas são consideradas órteses
+IX - capacitação e orientação de cuidadores familiares de pessoas com diabetes;
 
-diabéticos, assim como as próteses de membros inferiores, em caso de amputação.
+X - fornecimento de medicamentos comprovadamente eficazes, órteses, próteses e demais recursos necessários ao tratamento, habilitação e reabilitação da pessoa portadora de diabete previstos na tabela do SUS.
 
-Palácio Antânio Augusto Marfins, 15 de abril de 2024
+**Parágrafo único.** As palmilhas ortopédicas são consideradas órteses plantares, que podem ser indicadas em determinados casos de pés diabéticos, assim como as próteses de membros inferiores, em caso de amputação.
+
+Palácio Antônio Augusto Martins, 15 de abril de 2024.
+
+Deputado Estadnal SOLDADO SAMPAIO Presidente da Assembl da Legislativa do Estado de Roraima
+
+Praça do Centro Cívico, 202 - Centro - CEP 69301-380 - Boa Vista - Roraima - Brasil. Fone (95) 4009-5500/5501. ALE-RR na internet: https://al.rr.leg.br/.

@@ -14,6 +14,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 491, de 28 de março de 2005
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 " A m a z ô n i a : Patrimônio dos Brasileiros"
 
 Altera a Lei-Ddcgada n° 017, de 14 de fevereiro de 2003, que dispõe sobre a reestruturação do Gabinete Militar do Governo do Estado Roraima e dá outras providências.

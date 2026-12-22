@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 161, de 05 de maio de 2010
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 GOVERNO DE RORAIMA "Amazónia: Patrimônio dos Brasileiros"
 
 LEI COMPLEMENTAR N" 161 DE 5 DE MAIO DE 2010.

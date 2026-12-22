@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 165, de 03 de abril de 1997
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 GABINETE DO GOVERNADOR fl.Oü iNA SESSÃO DO ! DIAjQ\_£^.íLj9JL!? LEIN° 165 de 03 de Abril de 1997.
 
 "Dispõe sobre a denominação do Hospital Público Estadual, localizado em Mucajaí".

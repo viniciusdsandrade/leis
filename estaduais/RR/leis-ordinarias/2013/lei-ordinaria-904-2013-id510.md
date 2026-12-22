@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 904, de 23 de maio de 2013
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 iBUTUBl / RGRflffifl 23481-2813 18:37 801212 W
 
 LEIN0 904 DE 23 DE MAIO DE2013.

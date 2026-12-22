@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 163, de 02 de janeiro de 1997
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 # í ^r-LiD O " 'íHSSAO. S8TAJO 0£ RORAMM
 
 A$SEK6i.. i.S6.fSLATIVft r 000033 M^iiu, GAtílNETE DO GOVERNADOR 3 PHOTOCOLO G£fiAL LEIN0 163 de 02 de Janeiro de 1997.

@@ -13,32 +13,44 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.192, de 06 de maio de 2025
 
-C)6/05/25, 1g:18 SEI/GRR - 17357073 - Lei Ordinária
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Estado de Roraima 'Árttazõlaia: patrttnõttio dos brasileiros"
+06/05/25, 19:18 SEI/GRR - 17357073 - Lei Ordinária
 
-LEI N' 2.192,DE 6 DE MAIO DE 2025 Revoga a Lei n' 1.187, de 20 de junho de 2017, que dispõe sobre parcelamento de Tributos Estaduais, e altera a Lei n' 059, de 28 de dezembro de 1993.
+Estado de Roraima
 
-O GOVERNADOR DO ESTADO DE ROjtAIMA Faço saber que a Assembleia Legislativa aprovou e eu sanciono a seguinte Lei
+"Amazônia: patrimônio dos brasileiros"
 
-Art. I' A Lei n' 059, de 28 de dezembro de 1993, passa a vigorar com as seguintes alterações
+LEIN" 2.192, DE 6 DE MAIO DE 2025.
 
-**Art. 82.** [...]
+Revoga a Lei n° 1.187, de 20 de junho de 2017, que dispõe sobre parcelamento de Tributos Estaduais, e altera a Lei n° 059, de 28 de dezembro de 1993.
 
-$ 3' A concessãodo parcelamento não gera direito adquirido e será revtigada de oficio, implicando o vencimento imediato do saldo remanescenteda divida parcelada, correspondente ao valor total origina]rnente parce]ado deduzidos os pagajllentosjá efetuados, e a sua consequenteinscrição em Dívida .Ativa, quando o beneficiário: 1 - não satisHzzerou deixar de satisfazer as condições,ou deixar de cumprir os requisitos para a concessão do parcelamento; ou TI - não realizar o recolhimento de qualquer pare:elaem atraso por período superior a 60 (sessenta) dias." (NR)
+O GOVERNADOR DO ESTADO DE RORAIMA:
 
-Art. 2' Fica revogada a Lei n' 1.187, de 20 de junho de 2017
+Faço saber que a Assembleia Legislativa aprovou e eu sanciono a seguinte Lei:
 
-Art. 3' Esta Lei entra em vigor na data de sua publicação
+**Art. 1º** A Lei n° 059, de 28 de dezembro de 1993, passa a vigorar com as seguintes alterações:
 
-Palácio SenadorHélio Campos/RR, 6 de maio de 2025
+"Art. 82. [...] I.]
 
-(assütatu« etett'única) ANTONIO DENARIUM Govemador do Estado de Roraima
+**§ 3º** A concessão do parcelamento não gera direito adquirido e será revogada de ofício, implicando o vencimento imediato do saldo remanescente da divida parcelada, correspondente ao valor total originalmente parcelado deduzidos os pagamentos já efetuados, e a sua consequente inscrição em Dívida Ativa quando o beneficiário:
 
-Documento assinado eletronicainente por Antonio Denarium, Governador do Estado de Roraima, ein 06/05/2025, às 11: 12, conforme Art. 5', Xlll, "b", do Decreto N' 27.971-E/2019
+I - não satisfizer ou deixar de satisfazer as condições, ou deixar de cumprir os requisitos para a concessão do parcelamento; ou I1 - não realizar o recolhimento de qualquer parcela em atraso por período superior a 60 (sessenta) dias." (NR)
 
-A autenticidadedo documentopode serconferidano endereço1lg12$:ZljsS!:!Cgav:bl:Za111el3lilçar infonnando o código verificador 17073897Go código CRC77BIC815.
+**Art. 2°** Fica revogada a Lei n° 1.187, de 20 de junho de 2017.
+
+**Art. 3°** Esta Lei entra em vigor na data de sua publicação.
+
+Palácio Senador Hélio Campos/RR, 6 de maio de 2025.
+
+(assinatura eletrônica) ANTONIO DENARIUM
+
+Governador do Estado de Roraima
+
+sei! Documento assinado eletronicamente por Antonio Denarium, Governador do Estado de assinatura eletrónica Roraima, em 06/05/2025, às 11:12, conforme Art. 5º, XIII, "b", do Decreto N° 27.971-E/2019.
+
+A autenticidade do documento pode ser conferida no endereço https://sei.rr.gov.br/autenticar informando o código verificador 17073897 e o código CRC 77B1C815.
 
 22101.014216/2024.32 17357073v3
 
-https://sei.rr.gov.b r/sei/controlador.php?acao=documento.i mprimír.web&aca o.origem=a rvore. visualiza r&id.documento=1 !a054532&ínfrasistem . 1/1
+https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=19054532&infra\_sistem... 1/1

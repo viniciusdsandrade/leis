@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 1.889, de 06 de dezembro de 2023
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 Estado de Roraima "Amazânia: património dos brasileiros"
 
 LEI N9 1.889, DE 6 DE DEZEMBRO DE 2023
@@ -29,11 +31,11 @@ Art. 2QO Anexo Único da Lei nQ1.497, de 9 de agosto de 2021, passa a vigorar co
 
 Art.3eVETADO
 
-Art.4Q VETADO
+Art.4º VETADO
 
-Art.5Q VETADO
+Art.5º VETADO
 
-Art.6Q VETADO
+Art.6º VETADO
 
 Art.7g VETADO
 

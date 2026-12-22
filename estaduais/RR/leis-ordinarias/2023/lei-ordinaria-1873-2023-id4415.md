@@ -13,28 +13,32 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 1.873, de 03 de outubro de 2023
 
-g ASSEMni.EiA i.EGisLATivA no ESTADO DE RORAIMA IÍI.iii !==EE&rna
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI N' 1.873,DE 03 DE OUTUBRO DE 2023
+LEI N° 1.873, DE 03 DE OUTUBRO DE 2023
 
-Altera a Lei n. 1.514,de 6 de outubro de 2021, que assegura às mulheres o direito de seremacompanhadas por pessoade sua confiança durante a realização de exames ginecológícose dá outras providências.
+Altera a Lei n. 1.514, de 6 de outubro de 2021, que assegura às mulheres o direito de serem acompanhadas por pessoa de sua confiança durante a realização de exames ginecológicos e dá outras providências.
 
-Façosaberque a ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA aprovou, o Governador do Estado de Roraima, nos termos do $ 4' do art. 43 da Constituição Estadual sancionou, e eu, Soldado Sampaio, Presidente da Assembleia Legislativa, promulgo a seguintelei:
+Faço saber que a ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA aprovou, o Governador do Estado de Roraima, nos termos do § 4º do art. 43 da Constituição Estadual sancionou, e eu, Soldado Sampaio, Presidente da Assembleia Legislativa, promulgo a seguinte lei:
 
-Art. I' O art. I' da Lei n. 1.514, de 6 de outubro de 2021, passa a viger com a seguinte vedação:
+**Art. 1°** O art. 1º da Lei n. 1.514, de 6 de outubro de 2021, passa a viger com a seguinte redação:
 
-Art. I' Fica assegurado às mulheres o direito de serem acompanhadas por uma pessoa de sua livre escolha nas consultas e exames em geral nos estabelecimentospúblicos e privados de saúdeno Estado de Roraima. (NR)
+**Art. 1°** Fica assegurado às mulheres o direito de serem acompanhadas por uma pessoa de sua livre escolha nas consultas e exames em geral nos estabelecimentos públicos e privados de saúde no Estado de Roraima. (NR)
 
-**Parágrafo único.** O acompanhamento de que trata o caput deste artigo é obrigatório nos casos em que for necessária a vedação. (NR)
+**Parágrafo único.** O acompanhamento de que trata o caput deste artigo é obrigatório nos casos em que for necessária a sedação. (NR)
 
-Art. 2' A Lei n. 1.5 14, de 6 de outubro de 2021, passa a vigor acrescida do art. 2'- A
+**Art. 2º** A Lei n. 1.514, de 6 de outubro de 2021, passa a viger acrescida do art. 2°- A:
 
-Art. 2'-A Os estabelecimentos de saúde, no âmbito do Estado do Roraima,deverãoafixar cartazou painel digital (display eletrânico), de forma visível e de fácil acesso,para infomiar o direito a que se refere esta Lei. (AC)
+**Art. 2°-A** Os estabelecimentos de saúde, no âmbito do Estado do Roraima, deverão afixar cartaz ou painel digital (display eletrônico), de forma visível e de fácil acesso, para informar o direito a que se refere esta Lei. (AC)
 
-Art. 3' Esta lei entra em vigor na data de sua publicação
+**Art. 3°** Esta lei entra em vigor na data de sua publicação.
 
-Palácio Antõnio Augusto Martins, 03 de outubro de 2023
+Palácio Antônio Augusto Martins, 03 de outubro de 2023.
 
-Praça do Centro Cívico, 202 Centro -- cone (95) 3623-1 395 -- Telefax (95) 3224-7777 CEP 69309-380 Boa Vista - Roraima - Brasil ALE na Internet: )y)yW:a!:!:.:!sa:b.
+Deputado Estadual SOLDADO SAMPAI
 
-«
+residente da Assembleia Legis ativa do Estado de Roraima
+
+Praça do Centro Cívico, 202 - Centro - Fone (95) 3623-1395 - Telefax (95) 3224-7777 - CEP 69309-380
+
+Boa Vista - Roraima - Brasil - ALE na Internet: www.al.rr.leg.br

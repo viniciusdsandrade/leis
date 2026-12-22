@@ -13,32 +13,42 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.011, de 16 de julho de 2024
 
-16/07/2024,21:12 SEI/GRR - 13663687 - Lei Ordinária
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Estado de Roraima 'Atltazõttia: património dos brasileiros" LEIN"2.011,DE16DEJULHO DE2024
+16/07/2024, 21:12 SEI/GRR - 13663687 - Lei Ordinária
 
-Dispõe sobre a prioridade no atendimento às pessoasportadoras de Diabetes Mellitus nos Estabelecimentos de Saúde de Roraima.
+Estado de Roraima
 
-O GOVERNADOR DO ESTADO DE ROjIAIMA Faço saber que a Assembleia Legislativa aprovou e eu sanciono a seguinte Lei
+"Amazônia: patrimônio dos brasileiros"
 
-Art. I' A pessoa portadora de diabetes inellitus será dispensado atendimento prioritário em filas para a realização de exames de diagnóstico que necessitem de jejum prévio, nos hospitais, laboratórios de coleta de sangue,clínicas públicas e privadas, postos de saúde e outros estabelecimentosde saúde do Estado de Roraima.
+LEI N° 2.011, DE 16 DE JULHO DE 2024.
 
-**Parágrafo único.** O atendimento preferencial de que trata o capuz será realizado em conformidade com o atendimento preferencial de idosos, restantes e pessoascom deâlciência e com a classiülcação de risco para atendimento aos pacientes, especialmente nos casos de urgência e emergência.
+Dispõe sobre a prioridade no atendimento às pessoas portadoras de Diabetes Mellitus nos Estabelecimentos de Saúde de Roraima.
 
-Art. 2' Para fazer jus ao atendimento preferencial, a pessoa com diabetes deverá informar essacondição ao estabelecimento no ato do agendamentodos exames, devendo compro'/á-la no momento do atendimento, mediante apresentação de laudo médico, documento médico equival-anteou exame que comprove a patologia.
+O GOVERNADOR DO ESTADO DE RORAIMA:
 
-Art. 3' Incumbe aos estabelecimentosde saúde identiülcar o corlsumidor no ato do atendimento inicial.
+Faço saber que a Assembleia Legislativa aprovou e eu sanciono a seguinte Lei:
 
-Art. 4' Esta Lei entra em vigor após sua publicação
+**Art. 1°** À pessoa portadora de diabetes mellitus será dispensado atendimento prioritário em filas para a realização de exames de diagnóstico que necessitem de jejum prévio, nos hospitais, laboratórios de coleta de sangue, clínicas públicas e privadas, postos de saúde e outros estabelecimentos de saúde do Estado de Roraima.
 
-Palácio Senador Hélio Campos/RR, 16 dejulho de 2024
+**Parágrafo único.** O atendimento preferencial de que trata o caput será realizado em conformidade com o atendimento preferencial de idosos, gestantes e pessoas com deficiência e com a classificação de risco para atendimento aos pacientes, especialmente nos casos de urgência e emergência.
 
-(assinatura eletlâllica} ANTONIO DENARIUM Govemadordo Estadode Roraima
+**Art. 2°** Para fazer jus ao atendimento preferencial, a pessoa com diabetes deverá informar essa condição ao estabelecimento no ato do agendamento dos exames, devendo comprová-la no momento do atendimento, mediante apresentação de laudo médico, documento médico equivalente ou exame que comprove a patologia.
 
-Documento assinado eletronicamente por Antonio Denarium, Governador do Estado de Roraima, ein 16/07/2024, às 20:24, conforme Art. 5', XITI, ''b", do Decreto N' 27.971-E/2019
+**Art. 3°** Incumbe aos estabelecimentos de saúde identificar o consumidor no ato do atendimento inicial.
 
-A autenticidade do documento pode ser conferida no endereço !!Ut2s;ZZSg!:rCgQv:b!.Zat!!e!!!!çar informando o código veriüicador 1 3i524075 e o código CRC 3733BC67.
+**Art. 4º** Esta Lei entra em vigor após sua publicação.
+
+Palácio Senador Hélio Campos/RR, 16 de julho de 2024.
+
+(assinatura eletrônica) ANTONIO DENARIUM
+
+Governador do Estado de Roraima
+
+sei! 8 Documento assinado eletronicamente por Antonio Denarium, Governador do Estado de assinatura Roraima, em 16/07/2024, às 20:24, conforme Art. 5°, XIII, "b", do Decreto N° 27.971-E/2019. eletrónica
+
+A autenticidade do documento pode ser conferida no endereço https://sei.rr.gov.br/autenticar informando o código verificador 13624075 e o código CRC 3733BC67.
 
 13101.0001607/2024.41 13663687v4
 
-https://sei.rr.gov.br/sei/controlador. php?acao=documento.imprímir: web&acao.origem=arvore.visualizar&id.documentos 15;055440&infrasistem. 1/1
+https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=15055440&infra\_sistem... 1/1

@@ -13,6 +13,8 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 78, de 16 de setembro de 2025
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 ® ($ii?$ilgxi ASSEMBI.EIA i.EGISI.ALVA DO ESTADO DE RORAIMA lll©=!::1luu
 
 DECRETOLEGISLATIVON.78/2025

@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 4, de 17 de junho de 1991
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 \*=>-
 
 %r
@@ -23,9 +25,9 @@ Dispõe sobre a ratificação do Decreto Governamental N2 95 de 27 de feverei ro
 
 O GOVERNADOR EM EXERCÍCIO DO ESTADO DE RORAIMA, faz saber que a Assembléia Legislativa aprovou, e eu sanciono a seguinte LEI:
 
-**Art. 12** - Fica ratificado o Decreto ns 95, de 27 de fevereiro de 1989, autorizando o Governo de Roraima a contratar financiamento com recursos do PRODÜRB/PROBASE, no valor que especifica, junto à Caixa Econômica Federal, destinado às obras de infra-estrutu ra urbana e equipamentos comunitários, nas cidades de Boa Vista e Caracaraí.
+**Art. 1º** - Fica ratificado o Decreto ns 95, de 27 de fevereiro de 1989, autorizando o Governo de Roraima a contratar financiamento com recursos do PRODÜRB/PROBASE, no valor que especifica, junto à Caixa Econômica Federal, destinado às obras de infra-estrutu ra urbana e equipamentos comunitários, nas cidades de Boa Vista e Caracaraí.
 
-**Art. 22** - Esta Lei entra em vigor na data de sua PU
+**Art. 2º** - Esta Lei entra em vigor na data de sua PU
 
 blicação, ficando revogadas quaisquer disposições em contrário.
 

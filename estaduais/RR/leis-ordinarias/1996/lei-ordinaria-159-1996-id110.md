@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 159, de 25 de novembro de 1996
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 RO RAÍkíA (•ST,' -> "; \* • .ATIVA
 
 -3 A 7° o(-, <\_3 -J. -' 002022 O o

@@ -13,20 +13,28 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 62, de 29 de outubro de 2024
 
-@ 9K ASSEMBLEIA LEGiSLATivA DO ESTADO DE RORAiMA Üllãl j2oraima
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-DECRETOLEGISLATIVON.062/2024
+ASSEMBLEIA LECISLATIVA DO ESTADO DE HORAMA | Roraima
 
-Concede a Comenda Hlistória Viva de Roraima, ao 6' Batalhão de Engenharia de Construção - 6' BEC, e dá outras providências.
+DECRETO LEGISLATIVO N. 062/2024
 
-A ASSEMBLEIA LEGISLATIVA DO ESTADO DE Roja.ALMA faz saberque o Plenário aprovou e eu, presidente da Assembleia Legislativa, promulgo o seguinte decreto legislativo:
+Concede a Comenda História Viva de Roraima, ao 6° Batalhão de Engenharia le Construção - 6° BEC. e dá outras
 
-Art. I' Fica concedida a Comenda História Viva de Roraima, instituída pelo Decreto Legislativo n' 009, de 23 de novembro de 1999, ao 6' Batalhão de Engenharia de Construção - 6' BEC, pelos relevantes serviços prestados no estado de Roraima, :m especial pela construção da BR-174, que interliga o estado do Amazonas ao estado cle Roraima até a fronteira com a Venezuela,bem como por ocasião do lançamentodo projeto BR-174 Caminhode Roraima.
+A ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA faz saber que o Plenário aprovou e eu, presidente da Assembleia Legislativa, promulgo o seguinte decreto legislativo:
 
-Art. 2' A Mesa Diretora adotará as providências necessáriaspara a realização de SessãoEspecial para entrega da comenda constantedo presenteinstrumento nomlativo.
+**Art. 1º** Fica concedida a Comenda História Viva de Roraima, instituída pelo Decreto Legislativo n° 009, de 23 de novembro de 1999, ao 6º Batalhão de Engenharia de Construção - 6º BEC, pelos relevantes serviços prestados no estado de Roraima, em especial pela construção da BR-174, que interliga o estado do Amazonas ao estado de Roraima até a fronteira com a Venezuela, bem como por ocasião do lançamento do projeto BR-174 — Caminho de Roraima.
 
-Art. 3' Este decreto legislativo entra em vigor na data de suapublicaçlão.
+**Art. 2°** A Mesa Diretora adotará as providências necessárias para a realização de Sessão Especial para entrega da comenda constante do presente instrumento normativo.
 
-Palácio Antânio Augusto Marfins, 29 de outubro de 2024
+**Art. 3º** Este decreto legislativo entra em vigor na data de sua publicação.
 
-Praçado CentroCívico, 202 -- Centro.4LE.RR na intemet:llEPg a-- BrasilJ;one (95) 4009-5500/550 ]
+Palácio Antônio Augusto Martins, 29 de outubro de 2024.
+
+ual SOLDADO SAMPAIO
+
+Deputado Esta SOLDADO SAMPAIO
+
+Presidente da Assembleia Legislativa do Estado de Roraima
+
+Praça do Centro Cívico, 202 - Centro - CEP 69301-380 - Boa Vista - Roraima - Brasil. Fone (95) 4009-5500/5501. ALE-RR na internet: https://al.rr.leg.br/

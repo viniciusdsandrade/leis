@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Delegada nº 4, de 16 de janeiro de 2003
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 LEI DELEGADA N' 04 DE 16 DE JANEIRO DE 2003.
 
 Dispõe sobre a regulamentação da Fundacdo Estadual do Meio Ambiente, Ciência e Tecnologia de Rorainui — FEMACT, e dd outras providências.

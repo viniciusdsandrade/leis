@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 1.094, de 02 de agosto de 2016
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 LEIN° 1.094 DE 2 DE ACOSTO DE 2016
 
 Autoriza o Poder Executivo a abrir ao Orçamento Fiscal do Estado, em favor da Casa Civil, Crédito Suplementar no valor global de RS 1.685.616,34 (um milhão, seiscentos e oitenta e cinco mil, seiscentos e dezesseis reais e trinta e quatro centavos), para os fins que especifica.

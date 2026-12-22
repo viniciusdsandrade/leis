@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 29, de 23 de dezembro de 1992
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 GOVERNO DO ESTADO DE RORAIMA
 
 LEI N2 Q29 DE 23 DE DEZEMBRO DE 1992
@@ -21,11 +23,11 @@ LEI N2 Q29 DE 23 DE DEZEMBRO DE 1992
 
 O GOVERNADOR DO ESTADO DE RORAIMA, faço saber que a Assembléia Legislativa do Estado aprovou e eu sanciono a seguin te Lei:
 
-**Art. 12** - Fica o Poder Executivo autorizado abrir créditos suplementares à Lei Orçamentária Anual do Estado de Ro raima (Lei n2 014, de 31.12.91) até o limite de Cr$.. 45.600.000.000,00 (QUARENTA E CINCO BILHÕES, SEISCENTOS MILHÕES DE CRUZEIROS) para atender a programação constante do ANEXO I nos valores ali indicados.
+**Art. 1º** - Fica o Poder Executivo autorizado abrir créditos suplementares à Lei Orçamentária Anual do Estado de Ro raima (Lei n2 014, de 31.12.91) até o limite de Cr$.. 45.600.000.000,00 (QUARENTA E CINCO BILHÕES, SEISCENTOS MILHÕES DE CRUZEIROS) para atender a programação constante do ANEXO I nos valores ali indicados.
 
-**Art. 22** - os recursos necessários ao atendimento dos créditos autorizados nos artigos anteriores correrão à conta do previsto no Art. 43, II e III da Lei n2 4.320, de 17.03i64.
+**Art. 2º** - os recursos necessários ao atendimento dos créditos autorizados nos artigos anteriores correrão à conta do previsto no Art. 43, II e III da Lei n2 4.320, de 17.03i64.
 
-**Art. 32** - Esta Lei entra em vigor na data de sua pu blicação.
+**Art. 3º** - Esta Lei entra em vigor na data de sua pu blicação.
 
 Palácio Senador Hélio Campos,23 de dezembro de 1992.
 

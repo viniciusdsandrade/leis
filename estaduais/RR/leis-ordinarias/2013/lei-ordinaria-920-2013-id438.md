@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 920, de 30 de julho de 2013
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 31-111-2813 ItP38 001863 1/2
 
 "Amazónia: Património dos Brasileiros"

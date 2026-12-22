@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 1.050, de 19 de maio de 2016
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 LEIN" 1050 DE 19 DE MAI0 DE 2016.
 
 "Altera dispositivos da Lei n° 693, de 31 de dezembro de 2008, que criou o Centro de Geotecnologia, Cartografia e Planejamento Territorial - CGPTERR, como Unidade Administrativa Desconcentrada da Secretaria de Estado do Planejamento e Desenvolvimento - SEPLAN, e dá outras providências".

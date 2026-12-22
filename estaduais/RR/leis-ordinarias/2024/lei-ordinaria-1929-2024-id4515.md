@@ -13,48 +13,52 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 1.929, de 28 de fevereiro de 2024
 
-29/02/2024,10:46 SEI/GRR- 11874919 - Lei Ordinária
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Estado de Roraima 'A)I'tazõnia: patrimâllio dos bt'asiLeiros"
+29102/2024, 10:46 SEI/GRR - 11874919 - Lei Ordinária
 
-LEI N' 1.929,DE 28 DE FEVEREIRO DE 2024 Dispõe sobre a validade do laudo médico que atestao Diabetes Mellitus tipo 1(0MI).
+Estado de Roraima
 
-O GOVEjiNADOR DO EST:ADODE RORAIMA Faço saber que a Assembleia Legislativa aprovou e eu sanciono a seguinte Lei
+"Amazônia: patrimônio dos brasileiros"
 
-Art. I' O laudomédicoqueatestao Diabetes Mellitustipo l (DMI) terá validade por tempo indeterminado no âmbito do Estado de Roraima.
+LEI N° 1.929, DE 28 DE FEVEREIRO DE 2024.
 
-Art. 2' Para os Hino dispostos no art. I', a pessoa com Diabetes Mellitus tipo l (DMI) poderá utilizar o laudo de que trata esta Lei sempreque for preciso, sem a obrigatoriedade de retornar ao profissional de saúde para emitir novo laudo ou revalidação do anterior.
+Dispõe sobre a validade do laudo médico que atesta o Diabetes Mellitus tipo 1 (DM1).
 
-Art. 3' O laudo médico de que trata esta Lei será fornecido por proülssionaldevidamente credenciado na rede de saúde pública ou privada, observadas as condições para sua emissão, em conformidade com a legislação pertinente.
+O GOVERNADOR DO ESTADO DE RORAIMA: Faço saber que a Assembleia Legislativa aprovou e eu sanciono a seguinte Lei:
 
-Art. 4' O laudo será válido sem excluir os demaisrequisitos e benefíciospara Htnsde comprovação para a obtenção de:
+**Art. 1º** O laudo médico que atesta o Diabetes Mellitus tipo 1 (DM1) terá validade por tempo indeterminado no âmbito do Estado de Roraima.
 
-1 - benefícios estaduais;
+**Art. 2º** Para os fins dispostos no art. 1°, a pessoa com Diabetes Mellitus tipo 1 (DM1) poderá utilizar o laudo de que trata esta Lei sempre que for preciso, sem a obrigatoriedade de retornar ao profissional de saúde para emitir novo laudo ou revalidação do anterior.
 
-11- aposentadoriapor incapacidade ou invalidez junto ao órgão previdenciário; e
+**Art. 3°** O laudo médico de que trata esta Lei será fornecido por profissional devidamente credenciado na rede de saúde pública ou privada, observadas as condições para sua emissão, em conformidade com a legislação pertinente.
 
-111- tratamento médico de caráter contínuo
+**Art. 4º** O laudo será válido sem excluir os demais requisitos e beneficios para fins de comprovação para a obtenção de:
 
-Art. 5' O laudo poderá ser apresentadoàs autoridadescompetentespor meio de cópia simples, desde que acompanhadade seu original, observado o disposto na Lei Federal 13.726, de 8 de outubro de 2018.
+1 - beneficios estaduais;
 
-Art. 6' O paciente deverá apresentar,juntamente ao laudo, documento oficial de identiHlcaçãooriginal cola foto, podendo ser aceito, para tais fins, documentos oficiais eletrânicos, como o e-
+II - aposentadoria por incapacidade ou invalidez junto ao órgão previdenciário; e
 
-título expedido pelo Tribunal Superior Eleitoral - TSE, Carteira Nacional de Habilitação (e-CNH) e carteiras expedidaspelos conselhos profissionais.
+II - tratamento médico de caráter contínuo.
 
-Art. 7' Esta Lei entra em vigor na data de sua publicação
+**Art. 5º** O laudo poderá ser apresentado às autoridades competentes por meio de cópia simples, desde que acompanhada de seu original, observado o disposto na Lei Federal 13.726, de 8 de outubro de 2018.
 
-Palácio Senador Hélio Campos/RR, 28 de fevereiro de 2024
+**Art. 6°** O paciente deverá apresentar, juntamente ao laudo, documento oficial de identificação original com foto, podendo ser aceito, para tais fins, documentos oficiais eletrônicos, como o etítulo expedido pelo Tribunal Superior Eleitoral - TSE, Carteira Nacional de Habilitação (e-CNH) e carteiras expedidas pelos conselhos profissionais.
 
-(assinatura eletrõtlica} ANTONIO DENARTUM
+**Art. 7°** Esta Lei entra em vigor na data de sua publicação.
 
-https://sei.rr.gov.br/sei/controlador. php?acao:documento.imprimir: web&acao.origem=a rvore.visualiza r&id.documento=13 ll 9228&infra.s istem . 1/2
+Palácio Senador Hélio Campos/RR, 28 de fevereiro de 2024.
 
-29/02/2024,10:46 SEI/GRR - 11874919 - Lei Ordinária Govemador do Estado de Roraima
+(assinatura eletrónica) ANTONIO DENARIUM
 
-Documentoassinadoeletronicamente por Antonio Denarium, Governador do Estadode Roraíma, em 28/02/2024, às 20:21, conforme Art. 5', X]]], "b", do Decreto N' 27.971-E/20] 9
+https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=13119228&infra\_sistem.. 1/2 29/02/2024, 10:46 SEI/GRR - 11874919 - Lei Ordinária
 
-A autenticidade do documento pode ser conferida no endereço!!Ut2S;ZZ$g!:u:ge)í:btZalilg!!11çat informando o código veriHlcador11820925e o código CRC9BFB4F32.
+Governador do Estado de Roraima
+
+sei. a Documento assinado eletronicamente por Antonio Denarium, Governador do Estado de assinatura Roraima, em 28/02/2024, às 20:21, conforme Art. 5°, XIII, "b", do Decreto N° 27.971-E/2019. eletrónica
+
+A autenticidade do documento pode ser conferida no endereço https://sei.rr.gov.br/autenticar informando o código verificador 11820925 e o código 2 CRC 9BFB4F32.
 
 13101.0000276/2024.22 11874919v2
 
-https://sei. rr.gov. br/sei/controlador. ph p?acao:docu mento.imprimir: web&acao.origem=arvore.visual iza r&iddocu mentor 13 ll 9228&infra.distem . 2/2
+https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=13119228&infra\_sistem.. 2/2

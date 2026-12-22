@@ -13,24 +13,44 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 233, de 17 de setembro de 1999
 
-«--t-
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI N" 233 de 17 de setembrode 1999. 'Altera dispositivos da Lei n° 214, de 27 de agosto de 1998 e dá outras providencias."
+LEI N" 233 de 17 de setembrode 1999.
 
-O GOVERNADOR DO ESTADO DF Roraima r aprovou eeu sanciono aseguinte Le" RORA,MA> fac° saber que aAssembléia Legislativa
+"Altera dispositivos da Lei n° 214, de 27 de agosto de 1998 e dá outras providências."
 
-Art. 1" Os dispositivos abaixo indicados da l P; n° oia a„ \*,-r a . com as seguintes redações: a'Cad°S' da Le' n 2I4' de 27 d\* ««0\*0> de, 1998, passam avigorar 'Art. l" Paraura/o único. O credito fiscal de que trata este art.go será calculado sobre o valor obtido mediante a conversão da moeda estrangeira, constante do documento de importação, a taxa de câmbio do dia do efetivo desembaraço aduaneiro, acrescido de todas as despesas agregadas, seguros, fretes, juros e impostos federais, se for Cl í.ílRO o caso
+O GOVERNADOR DO ESTADO DE RORAIMA, faço saber que a Assembléia Legislativa aprovou e eu sanciono a seguinte Lei:
 
-**Art. 2** Nas operações internas com produtos ou bens importados na forma desta Lei, quando promovidos pelo estabelecimento importador, aplicar-se-á, na exigência do . ICMS, aalíquota de 12% (doze por cento). t^' regime3\Eni de Substituição de produtos u tratand°Tributária, calcular-se-á ou bens osuJeitos ICMS aona operação subseqüente à de importação, aplicando-se a alíquota interna vigente para aquele produto ou bem, sobre o vaor da operação de que decorrer a saída do estabelecimento importador, acrescido do percentual de SírSaíClaÍd° Rc8u,an™to, valor do ICMS da operaçãoCmnormal deduzindo-se do importador. /} o Pnca Praça doGròZ0rh ?\*\*£ do, Cemro.Cívico dC R°?,,a'Pa,ácio -Ccnlro Scnador -Boa Vista -Roraima -Brasil Campos HélioCEP: 69 101-970 Tcls, (095) 62.1 166.1/623 1979/«tf 1410 -Fax: (095)621 2440
+**Art. 1°** Os dispositivos abaixo indicados, da Lei n° 214, de 27 de agosto de 1998, passam a vigorar com as seguintes redações:
 
-Art. 4"
+"Art. 1°
 
-§ 1" O imposto de que trata o "capitt" deste artigo, bem como o retido por Substituição Tributária, quando for o caso, será recolhido até o 20° (vigésimo) dia do mês subseqüente ao da saída dos produtos ou bens do estabelecimento importador."
+**Parágrafo único.** O crédito fiscal de que trata este artigo será calculado sobre o valor obtido mediante a conversão da moeda estrangeira, constante do documento de importação, a taxa de câmbio do dia do efetivo lesembaraço aduaneiro, acrescido de todas as despesa agregadas, seguros, fretes, juros e impostos federais, se to o caso.
 
-Art. 2" Esta Lei entra em vigor na data de sua publicação, revogando-se as disposições em contrário.
+**Art. 2º** Nas operações internas com produtos ou bens importados na forma desta Lei, quando promovidos pelo estabelecimento importador, aplicar-se-á, na exigência do . ICMS, a aliquota de 12% (doze por cento).
+
+**Art. 3º** Em se tratando de produtos ou bens sujeitos ao regime de Substituição Tributária, calcular-se-á o ICMS na operação subsequente à de importação, aplicando-se a aliquota interna vigente para aquele produto ou bem, sobre • valor da operação de que decorrer a saída do estabelecimento importador, acrescido do percentual de agregação, estabelecido em Regulamento, deduzindo-se o valor do ICMS da operação normal do importador.
+
+Goreno do Estado de Roraima - Palácio Senador Hélio Campos Praça do Centro Civico - Centro - Boa Vista - Roraima - Brasil CEP: 69.301-970
+
+Tels.: (095) 6231663/623 1979/623 1410- Fax: (095) 623 2440
+
+GABINETE DO GOVERNADOR
+
+Art. 4º
+
+§ 1" O imposto de que trata o "caput" deste artigo, bel como o retido por Substituição Tributária, quando for caso, será recolhido até o 20º (vigésimo) dia do mês subseqüente ao da saída produtos ou bens do estabelecimento importador."
+
+Ar. 2" Esta Lei entra em vigor na data de sua publicação, revogando-se as disposições em contrário.
 
 Palácio Senador Hélio Campos - RR, 17 de setembro de 1999.
 
-( NEUDO RIBE&Q CA3ÚEQS. Governador do/l.v do/Estado de Roraima
+.NEUDO RIBEÍRO CAMPOS Governador do Estado dé Roraima
 
-Governo do Estado de Roraima - Palácio Senador Hélio Campos Praça do Centro Cívico - Centro - Boa Visla - Roraima - Brasil CEP: 69.301-970 Tcls.: (095) 623 1663 / 623 1979 /623 1410 - Fax: (095) 623 2440
+•
+
+Goreno do Estado de Roraima - Palácio Sciador Hélio Campos
+
+Praça do Centro Cívico - Centro - Boa Vista - Roraima - Brasil CEP: 69.301-970
+
+Tels: (095) 623 1663/623 1979/623 1410- Fax: (095) 6232140

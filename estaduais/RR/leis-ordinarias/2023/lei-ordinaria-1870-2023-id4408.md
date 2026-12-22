@@ -13,44 +13,56 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 1.870, de 02 de outubro de 2023
 
-Estado de Roraima "Amazânia: património dos brasileiros"
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI Ne 1.870, DE 2 DE OUTUBRO DE 2023
+Estado de Roraima
 
-Institui no Calendário Oficial do Estado de fk)raima o Dia Estadual do Mototaxista e Motofretista.
+"Amazônia: patrimônio dos brasileiros"
 
-O GOVERNADORDO ESTADO DERORAIMA: Faço saber que a AssembleiaLegislativado Estado de Roraima aprovou e eu sanciono a seguinte Lei;
+LEI Nº 1.870, DE 2 DE OUTUBRO DE 2023.
 
-Art. le Fica instituído o Dia Estadual do Mototaxista e Motofretísta. a ser comemorado, anualmente, no dia 14 de Dezembro.
+Institui no Calendário Oficial do Estado de Roraima o Dia Estadual do Mototaxista e Motofretista.
 
-Art. 2e O Dia Estadual do profissional de mototáxi(motoboy e mototaxista) tem como objetivo:
+O GOVERNADOR DO ESTADO DE RORAIMA:
 
-1 - incentivar a promoção de campanhas e atívidades voluntárias associativas que contribuam para reduzir os acidentes de trânsito envolvendo motoboys e mototaxístas em função das caracterbticas próprias do exerciêio profissional;
+Faço saber que a Assembleia Legislativa do Estado de Roraima aprovou e eu sanciono a seguinte Lei:
 
-11- discutir polhicas públicas para tornar mais acessüeis os preços dos equipamentos de segurança para os profissionais habilitados, tais como capacetes, coletes, cotoveleiras, joelheiras e caneleiras, bem como outros itens que contribuam para mitigar os danos de acidentes frequentes envolvendo mototáxis;
+**Art. 1º** Fica instituído o Dia Estadual do Mototaxista e Motofretista, a ser comemorado, anualmente, no dia 14 de Dezembro.
 
-111- alertar os profissionais do segmento para a importância da manutenção dos vekulos e o uso de todos os equipamentos de segurança;
+**Art. 2º** O Dia Estadual do profissional de mototáxi (motoboy e mototaxista) tem como objetivo:
+
+1 - incentivar a promoção de campanhas e atividades voluntárias associativas que contribuam para reduzir os acidentes de trânsito envolvendo motoboys e mototaxistas em função das características próprias do exercício profissional;
+
+Il - discutir políticas públicas para tornar mais acessíveis os preços dos equipamentos de segurança para os profissionais habilitados, tais como capacetes, coletes, cotoveleiras, joelheiras e caneleiras, bem como outros itens que contribuam para mitigar os danos de acidentes frequentes envolvendo mototáxis;
+
+- alertar os profissionais do segmento para a importância da manutenção dos veículos e o uso de todos os equipamentos de segurança;
 
 IV - instruir a sociedade, os motofretistas, mototaxistas e os motoristas em geral de que para tornar o trânsito harmonioso deve haver cooperação e respeito entre todos;
 
-V homenagear e reconhecer o valoroso serviço prestado pelos mototaxistas;
+V - homenagear e reconhecer o valoroso serviço prestado pelos mototaxistas;
 
-VI conscientizar os motoristas sobre a fragilidade dos mototáxis no trânsito;
+VI - conscientizar os motoristas sobre a fragilidade dos mototáxis no trânsito;
 
-L©iQrdlnáfia CASA Civil/DATL/LEGISLATIVO $0293407 SE113q01.0002817/2a23.76/ Pg.l
+Lei Ordinária CASA CIVIL/DATL/LEGISLATIVO 10293407 SEI 13101.0002817/2023.76/ pg. 1
 
-Vll promover a conscientízaçãodos profissionais sobre seus direitos e deveres
+VII - promover a conscientização dos profissionais sobre seus direitos e deveres.
 
-Art. 3e Esta Lei entra em vigor na data de sua publicação
+**Art. 3º** Esta Lei entra em vigor na data de sua publicação.
 
-PalácioSenador Hélio Campos/RR,2 de outubro de 2023
+Palácio Senador Hélio Campos/RR, 2 de outubro de 2023.
 
-(assinatura eletrânica) ANTONIO DENARIUM Governador do Estado de Roraima
+(assinatura eletrônica) ANTONIO DENARIUM
 
-©&i$ .. 1Documento assinado eletronicamente por Antonio aK:[! :G] ] Denarium, Governador do Estado de Roraima, em 02/10/2023. às 'l'"õti'; l 18:49, conforme Art. 5e, Xlll, "b", do Decreto Ne 27.971-E/201g.
+Governador do Estado de Roraima
 
-© A autenticidade do documento pode ser conferida no endereço informando o código verificador 10106557 e o código CRC F3E49E2B.
+sei! Documento assinado eletronicamente por Antonio
+
+Denarium, Governador do Estado de Roraima, em 02/10/2023, às assinatur eletrónica
+
+18:49, conforme Art. 5º, XIII, "b", do Decreto Nº 27.971-E/2019.
+
+A autenticidade do documento pode ser conferida no endereço https://sei.rr.gov.br/autenticar informando o código verificador 10106557 e o código CRC F3E49E2B.
 
 13101.0002817/2023.76 10293407v2
 
-Lei Ordinária CASA CIVIL/DÂTULEGi$LÀTlvc> 1029134(}7 SEi13101.0002817/2023.76/pg.2
+Lei Ordinária CASA CIVIL/DATL/LEGISLATIVO 10293407 SEI 13101.0002817/2023.76 / pg. 2

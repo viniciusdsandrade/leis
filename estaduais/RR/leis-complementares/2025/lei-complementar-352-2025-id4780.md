@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 352, de 23 de janeiro de 2025
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 Estado de Roraima "Amazõnia: património dos brasileiros
 
 LEI COMPLEMENTAR Ne 352, DE 23 DE JANEIRO DE 2025
@@ -91,9 +93,9 @@ Vlll - requisitar aos órgãos e entidades do Estado informações para subsidia
 
 **Parágrafo único.** São excluídas da competência da CCM-PGE/RR as controvérsias que demandem autorização do Poder Legislativo.
 
-Art. 8Q As partes deverão ser assistidas por advogado ou defensor público, ressalvados os casos previstos na Lei federal ne 12.153, de 22 de dezembro de 2009.
+Art. 8º As partes deverão ser assistidas por advogado ou defensor público, ressalvados os casos previstos na Lei federal ne 12.153, de 22 de dezembro de 2009.
 
-**Art. 99** A instauração de procedimento administrativo para a resolução de conflitos no âmbito da Administração Pública suspende a prescrição, nos termos do art. 17, parágrafo único, e art. 34, ambos da Lei federal nQ 13.140, de 26 de junho de 2015
+**Art. 9º** A instauração de procedimento administrativo para a resolução de conflitos no âmbito da Administração Pública suspende a prescrição, nos termos do art. 17, parágrafo único, e art. 34, ambos da Lei federal nQ 13.140, de 26 de junho de 2015
 
 **Art. 10.** A validadee a eficáciada composiçãorealizadano âmbito CCM-PGE/RR serão reguladas na forma da lei processual civil.
 

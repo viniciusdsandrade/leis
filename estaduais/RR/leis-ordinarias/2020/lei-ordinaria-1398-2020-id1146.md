@@ -13,44 +13,62 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 1.398, de 07 de maio de 2020
 
-Estado de Roraima Antazõnia: património dos btasiteiros
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI N' 1.398DE 7 DE MAIO DE 2020
+LEI N° 1.398 DE 7 DE MAIO DE 2020.
 
-Determina a proibição de venda dos produtos de higiene e alimentícios,na forma que menciona,em razão da situaçãode calamidade decorrente da epidemia do coronavírus (COVTD-19).
+"Determina a proibição de venda dos produtos de higiene e alimentícios, na forma que menciona, em razão da situação de calamidade decorrente da epidemia do coronavírus (COVID-19)."
 
-O GOVERNADOR DO ESTADO DE RORAIMA, Faço saber que a Assembleia Legislativado Estado de Roraima aprovou e eu sanciono a seguinte Lei
+O GOVERNADOR DO ESTADO DE RORAIMA,
 
-Art. I' Fica proibido, no âmbito do estado de Roraima, a comercialização ao cliente Hlnal dos produtos considerados emergençiais no combate à epidemia de COVID-19 (coronavírus) na forma desta Lei, em quantidades superiores a 4 unidades por pessoa.
+Faço saber que a Assembleia Legislativado Estado de Roraima aprovou e eu sanciono a seguinte Lei:
 
-Art. 2' Para efeitos desta Lei. consideram-se produtos emergenciais no combate à epidemia de COVID-19 (coronavírus) o seguinte » I' Produtos de higiene
+**Art. 1°** Fica proibido, no âmbito do estado de Roraima, a comercialização ao cliente final dos produtos considerados emergenciais no combate à epidemia de COVID-19 (coronavírus) na forma desta Lei, em quantidades superiores a 4 unidades por pessoa.
 
-l - lcool em gel IT - máscaras descartáveis
+**Art. 2°** Para efeitos desta Lei, consideram-se produtos emergenciais no combate à epidemia de COVID-19 (coronavírus) o seguinte:
 
-- papelhigiênico:
+**§ 1°** Produtos de higiene:
+
+1 - lcool em gel;
+
+II - máscaras descartáveis;
+
+III - papel higiênico;
 
 IV - sacos de lixo; e
 
-V - papeltoalha g 2' Produtos alimentícios 1- alimentos não perecíveis 11- enlatados; e 111- carnes em geral
+V - papel toalha
 
-Art. 3' Esta Lei não se aplica às pessoasjurídicas que tenham como objeto social a comercialização dos produtos acima mencionados.
+**§ 2°** Produtos alimentícios:
 
-Art. 4' Para efeitosdesta Lei considera-se unidade todo aquele produto.vendi.do.ÊH.jya ' =.r. i~lELCiA LE GiSL,cü'lV'A DE RORAiMA menor embalagem indivisível. $UOE R lNTE NDÊNCIA LEGISLATIVA PROTC)COLO LEGISLATIVO jKe cedido em: n+-/.É)5' /i2çagZ.i l à:.:&.:.e. h':
+1 - alimentos não perecíveis;
 
-**Parágrafo único.** Quando a medição do produto for feita pelo seu peso, considerar-se-á unidade a unidade de peso relativa a 0 1(um) quilograma
+II - enlatados; e
 
-Art. 5' O não cumprimento do disposto nesta Lei acanetará sanção administrativae cível pelos Órgãos de fiscalização.
+III - carnes em geral.
 
-Art. 6' Esta Lei terá o prazo de vigência em consonância com o período de aplicação de medidas e restrição de deslocamento decorrentes do novo coronavírus, estabelecidas pelo Govemo do Estado de Roraima.
+**Art. 3°** Esta Lei não se aplica às pessoas jurídicas que tenham como objeto social a comercialização dos produtos acima mencionados.
 
-Art. 7' Esta lei entrará em vigor na data da sua publicação
+**Art. 4°** Para efeitos desta Lei, considera-se unidade todo aquele produto AVA DE RORAIMA menor embalagem indivisível. SUPERINTENDÊNCIA LEGISLATIVA PROTOCOLO LEGISLATIVO Recebido em: 07/05/2020.
 
-Palácio Senador Hélio Campos, 7 de maio de 2020
+**Parágrafo único.** Quando a medição do produto for feita pelo seu peso, considerar-se-á unidade a unidade de peso relativa a 01 (um) quilograma.
 
-(assinatura eletrânica) ANTONIO DENARIUb{ Govemador do Estado de Roraima
+**Art. 5°** O não cumprimento do disposto nesta Lei acarretará sanção administrativa e cível pelos órgãos de fiscalização.
 
-Documentoassinadoeletronicamentepor Antonio Denarium, Governador do Estado de Roraima: em 07/05/2020, às 18:45, confomle Art. 5', Xlll, "b", do Decreto N' 27.971-E/2019
+**Art. 6°** Esta Lei terá o prazo de vigência em consonância com o período de aplicação de medidas e restrição de deslocamento decorrentes do novo coronavírus, estabelecidas pelo Governo do Estado de Roraima.
 
-A autenticidade do documento pode ser conferida no endereço bÜIZ8;ZZ$g!.U:gQX:blZÉli!!Ên!!su informandocódigoveriÊlcador 0158406 e o códigoCRC 35FAAACC
+**Art. 7°** Esta lei entrará em vigor na data da sua publicação.
 
-13101.002251/2020.94 01 58406v7
+Palácio Senador Hélio Campos, 7 de maio de 2020.
+
+(assinatura eletrônica) ANTONIO DENARIUM
+
+Governador do Estado de Roraima
+
+| sei! | Documento assinado eletronicamente por Antonio Denarium, Governador do Estado de Roraima, |
+|---|---|
+| assinatura | em 07/05/2020, às 18:45, conforme Art. 5°, XIII, "b", do Decreto N° 27.971-E/2019. |
+| eletrónica |  |
+|  | A autenticidade do documento pode ser conferida no endereço https://sei.r.gov.br/autenticar |
+| estA | informando o código verificador 0158406 e o código CRC 35FAAACC. |
+| 13101.002251/2020.94 | 0158406v7 |

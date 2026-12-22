@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 1.030, de 21 de janeiro de 2016
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 LEI N° 1030 DE 21 DE JANEIRO DE 2016.
 
 "Altera e acrescenta dispositivos na Lei n° 892, de 25 de janeiro de 2013, que dispõe sobre o Plano de Cargos, Carreiras e Remunerações dos Servidores da Educação Básica do Estado de Roraima (PCCREB), e dá outras providências."

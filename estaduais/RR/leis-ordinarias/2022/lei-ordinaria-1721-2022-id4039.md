@@ -13,40 +13,52 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 1.721, de 01 de agosto de 2022
 
-Estado de Roraima "Amazânía: património dos brasileiros"
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI N9 1.721, DE IQ DE AGOSTO DE 2022
+-
 
-Estabelece prioridade de atendimento, nas Delegadas da Polícia Civil do Estado de Roraima, às mulheres vítimas de violência.
+Estado de Roraima
 
-O GOVERNADORDO ESTADO DERORAIMA, Faço saber que a Assembleia Legislativa aprovou e eu sanciono a seguinte Lei:
+"Amazônia: patrimônio dos brasileiros"
 
-Art. le As mulheres vítimas de violência terão preferência no atendimento oferecido pelas Delegadas de Polkia Civil do Estado de Roraima.
+LEI Nº 1.721, DE 1º DE AGOSTO DE 2022.
 
-Parágrafoúnico. A prioridade prevista no caput deve ser compatibilizada, em igualdade de condições, com as demais preferências legais, em especialcom a de crianças e adolescentes,pessoas com deficiênciae idosos; e deve observar o grau de urgência de atendimento de outras vítimas de crimes mais graves
+Estabelece prioridade de atendimento, nas Delegacias da Polícia Civil do Estado de Roraima, às mulheres vítimas de violência.
 
-Art. 2g As Delegadas de Polkia aüxarão cartazes informativos com a divulgação da preferência instituía por esta lei.
+O GOVERNADOR DO ESTADO DE RORAIMA,
 
-$ 1a Os cartazes serão afixados em local de fácil visualização, com o tamanho padrão mínimo de 29,7 cm (vinte e nove centímetros e sete milímetros) de altura por 42,0 cm (quarentae dois centímetros)de largura (folha A3), com caracteres em negrito, contendo a seguinte informação: "CONFORMELEI NO1.721, AS MULHERES VITIMAS DE VIOLENCIA POSSUEM PRIORIDADE PARA O ATENDIMENTO NAS DELEGACIAS DE POLICIA."
+Faço saber que a Assembleia Legislativa aprovou e eu sanciono a seguinte Lei:
 
-$ 2g A critério do estabelecimento, os cartazes podem ser substituídos por tecnologias, médiasdigitais ou audíveis,desde que assegurado, nos dispositivos utilizados para consulta, exibição ou audição, o mesmo teor do informativo.
+**Art. 1º** As mulheres vítimas de violência terão preferência no atendimento oferecido pelas Delegacias de Polícia Civil do Estado de Roraima.
 
-Art. 3e O descumprimento dos dispositivos desta lei pelas instituições públicas ensejará a responsabilização administrativa de seus dirigentes, em conformidade com a legislação aplicável.
+Paragrafo único. A prioridade prevista no caput deve ser compatibilizada, em igualdade de condições, com as demais preferências legais, em especial com a de crianças e adolescentes, pessoas com deficiência e idosos; e deve observar o grau de urgência de atendimento de outras vítimas de crimes mais graves.
 
-Art. 4e Caberá ao Poder Executivo regulamentar a presente lei em Líli Oi'd]r ár] C.4$Â CIVIL/D,Q"í'L/LEG]$LÃ]'lVO $7$2ü=}8 SE[ 13q{)'} .O{)02945/2022.39 / Pq. ]
+**Art. 2º** As Delegacias de Polícia afixarão cartazes informativos com a divulgação da preferência instituída por esta lei.
 
-todos os aspectos necessários para a sua efetiva aplicação
+**§ 1º** Os cartazes serão afixados em local de fácil visualização, com o tamanho padrão mínimo de 29,7 cm (vinte e nove centímetros e sete milímetros) de altura por 42,0 cm (quarenta e dois centímetros) de largura (folha A3), com caracteres em negrito, contendo a seguinte informação: "CONFORME LEI Nº 1.721, AS MULHERES VÍTIMAS DE VIOLÊNCIA POSSUEM PRIORIDADE PARA O ATENDIMENTO NAS DELEGACIAS DE POLÍCIA."
 
-Art. 5e Esta lei entra em vigor na data de sua publicação
+**§ 2º** A critério do estabelecimento, os cartazes podem ser substituídos por tecnologias, mídias digitais ou audíveis, desde que assegurado, nos dispositivos utilizados para consulta, exibição ou audição, o mesmo teor do informativo.
 
-Palácio Senador Hélio Campos/RR. IQ de agosto de 2022
+**Art. 3º** O descumprimento dos dispositivos desta lei pelas instituições públicas ensejará a responsabilização administrativa de seus dirigentes, em conformidade com a legislação aplicável.
 
-(assinatura eletrõnica'l ANTONIO DENARIUM Governador do Estado de Roraima
+**Art. 4º** Caberá ao Poder Executivo regulamentar a presente lei em
 
-Documento assinado eletronicamente por Antonio Denarium, Governador do Estado de Roraima, em O1/08/2022, às 19:52, conforme Art. 5e, Xlll, ''b'', do Decreto Ne 27.971-E/2019.
+Lei Ordinária CASA CIVIL/DATL/LEGISLATIVO 5752038 SEI 13101.0002945/2022.39 / pg. 1 : todos os aspectos necessários para a sua efetiva aplicação.
 
-H W A autenticidade do documento pode ser conferida no endereço informando o código verificador 5739383 e o código CRCCF83936B.
+**Art. 5º** Esta lei entra em vigor na data de sua publicação.
+
+Palácio Senador Hélio Campos/RR, 1º de agosto de 2022.
+
+(assinatura eletrônica) ANTONIO DENARIUM
+
+Governador do Estado de Roraima
+
+sei! Documento assinado eletronicamente por Antonio
+
+Denarium, Governador do Estado de Roraima, em 01/08/2022, às assinatura eletrănica 19:52, conforme Art. 5º, XIII, "b", do Decreto Nº 27.971-E/2019.
+
+A autenticidade do documento pode ser conferida no endereço https://sei.rr.gov.br/autenticar informando o código verificador 5739383 e o código CRC CF83936B.
 
 13101.0002945/2022.39 5752038v4
 
-L<JIOfdlrléílej CASA CIVIL/DATL/LEGiSL;QTIV0 57$20:}8 $E1 13q0'i .(}{)Q2945/2022,39 / Pg. 2
+Lei Ordinária CASA CIVIL/DATL/LEGISLATIVO 5752038 SEI 13101.0002945/2022.39 / pg. 2

@@ -13,20 +13,26 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 31, de 09 de junho de 2026
 
-® ASSEmBI.EiA LEGiSI,ATAVA no ESTADO DE RORAiMA liilÊI::!iu.
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-DECRETOLEGISLATIVON.031/2026
+ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA (|-] Roraima
 
-Declara de utilidade pública a Associação dos Mandiocultores do Estado de Roraima Amerr, e dá outras providências.
+DECRETO LEGISLATIVO N. 031/2026
 
-A ASSEMBLEIA LEGISLATIVA DO ESTADODE RORAIMIAÊiz saberqueo Plenário aprovou e eu, presidenteda Assembleia Legislativa, promulgo o seguinte decreto legislativo:
+Declara de utilidade pública a Associação dos Mandiocultores do Estado de Roraima - Amerr, e dá outras providências.
 
-Art. I' Fica declarada de utilidade pública, nos temposda Lei Estadual n. 050, de 12 de novembro de 1993, a Associaçãodos Mandiocultoresdo estadode Roraima -- Amerr, associaçãosem fins lucrativos, inscrita no CNPJ n. 61.236.423/0001-08.
+A ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA faz saber que o Plenário aprovou e eu, presidente da Assembleia Legislativa, promulgo o seguinte decreto legislativo:
 
-**Parágrafo único.** À entidade a que se refere o caput deste decreto llegislativo são assegurados os direitos, obrigações e vantagens da legislação vigente.
+**Art. 1°** Fica declarada de utilidade pública, nos termos da Lei Estadual n. 050, de 12 de novembro de 1993, a Associação dos Mandiocultores do estado de Roraima - Amerr, associação sem fins lucrativos, inscrita no CNPJ n. 61.236.423/0001-08.
 
-Art. 2' Este decreto legislativo entra em vigor na data de sua publicação.
+**Parágrafo único.** À entidade a que se refere o caput deste decreto legislativo são assegurados os direitos, obrigações e vantagens da legislação vigente.
 
-Palácio Antânio Augusto Marfins, 09 de junho de 2026
+**Art. 2°** Este decreto legislativo entra em vigor na data de sua publicação.
 
-Praça do Centro Cívico, 202 Centro CEP 69301-380 Boa Vista Roraima Brasil. Fone(95) 4i)09-5500/5501 ALE-RR na internet: httos://al.rr.le2.br/
+Palácio Antônio Augusto Martins, 09 de junho de 2026.
+
+tadual JORGE EVERTON
+
+Presidente em Exercício Assembleia Legislativa do Estado de Roraima
+
+Praça do Centro Cívico, 202 - Centro - CEP 69301-380 - Boa Vista - Roraima - Brasil. Fone (95) 4009-5500/5501. ALE-RR na internet: https://al.rr.leg.br/.

@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 1.186, de 30 de maio de 2017
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 LEI N° 1.186 DE 30 DE MAIO DE 2017.
 
 "Institui a Política Estadual de Proteção dos Direitos dal Pessoa com Transtorno do Espectro Autista (TEA)."

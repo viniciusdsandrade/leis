@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 1.598, de 27 de dezembro de 2021
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 Roraima Assembleia Legislativa O Ptüc r do Da3vo
 
 LEI N' 1.598,DE 27 DE DEZEMBRO DE 2021

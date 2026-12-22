@@ -13,24 +13,30 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 1.399, de 07 de maio de 2020
 
-Estado de Roraima ..4mazânia:património dos brasileiros
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI N' 1.399DE 7 DE MAIO DE 2020
+LEI N° 1.399 DE 7 DE MAIO DE 2020.
 
-Autoriza o Poder Executivo a proibir o corte dos serviços de energia elétrica e água, no estado de Roraima, durante o período de 180 (cento e oitenta) dias, em virtude da pandemia da COVID-19."
+"Autoriza o Poder Executivo a proibir o corte dos serviços de energia elétrica e água, no estado de Roraima, durante o período de 180 (cento e oitenta) dias, em virtude da pandemia da COVID-19."
 
-O GOVERNADOR DO ESTADO DE RORAll\tA Faço saber que a Assembleia Legislativa do Estado de Roraima aprovoue eu sanciona a seguinte Lei
+O GOVERNADOR DO ESTADO DE RORAIMA,
 
-Art. I' Fica o Poder Executivo autorizado a proibir o corte no fornecimento de energia elétrica e água, no estado de Roraima, pelo prazo de 180(cento e oitenta) dias, devido a pandemia da COVID-19
+Faço saber que a Assembleia Legislativa do Estado de Roraima aprovou e eu sanciono a seguinte Lei:
 
-Art. 2' O Poder Executivo regulamentará esta Lei no que for cabível
+**Art. 1°** Fica o Poder Executivo autorizado a proibir o corte no fornecimento de energia elétrica e água, no estado de Roraima, pelo prazo de 180 (cento e oitenta) dias, devido a pandemia da COVID-19.
 
-Art. 3' Esta lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário
+**Art. 2°** O Poder Executivo regulamentará esta Lei no que for cabível.
 
-Palácio Senador Hélio Campos, 7 de maio de 2020
+**Art. 3°** Esta lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário.
 
-(assinar ra e/errófzfca) ANTONIO DENARIUM Governador do Estado de Roraima »JMÜ
+Palácio Senador Hélio Campos, 7 de maio de 2020.
 
-Documentoassinadoeletronicamente por Antonio Denarium, Governador do Estado de Roraima: eÉetrõni(a em 07/05/2020, às 18:46, confomle Art. 5', Xlll, "b", do Decreto N' 27.971-E/2019
+(assinatura eletrônica) ANTONIO DENARIUM
 
-A autenticidade do documento pode ser conferida no endereço 1l!!pg;ZZ$sj:a:ge)(,bdallt$n!!cz RORAIMA LEGISLATIVA ''S=?:T7:il:Õi16tÊÕ iS LATiVO Recebido em: g2=Z./.êP.Í' /Z 2i2
+Governador do Estado de Roraima
+
+sei! Documento assinado eletronicamente por Antonio Denarium, Governador do Estado de Roraima, assinatura em 07/05/2020, às 18:46, conforme Art. 5°, XIII, "b", do Decreto N° 27.971-E/2019.
+
+eletrônica
+
+A autenticidade do documento pode ser conferida no endereço https://sei.rr.gov.br/autenticar informando o código verificador 0158404 e o código CRC FA4C5322. ESSEMBLEIA LEGISLATIVA DE RORAIMA SUPERINTENDÊNCIA LEGISLATIVA PROTOCOLO LEGISLATIVO Recebido em: 07 105 12020

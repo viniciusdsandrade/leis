@@ -13,22 +13,30 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.278, de 13 de novembro de 2025
 
-Estado de Roraima 'Alnazõtüa: património dos brasileiros"
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI N' 2.278,DE 13DE NOVEMBRO DE 2025 Inclui no Calendário06icial do Estadode Rorztimao Dia Estadualda Mulher Indígena, a ser comemorado no dia 05 de s.etenlbro.
+LEI N° 2.278, DE 13 DE NOVEMBRO DE 2025.
 
-O GOVERNADOR DO ESTADO DE RORAIMA Faço saber que a Assembleia Legislativa aprovou e eu sanciono a seguinte Lei
+Inclui no Calendário Oficial do Estado de Roraima o Dia Estadual da Mulher Indígena, a ser comemorado no dia 05 de setembro.
 
-Art. I' Fica incluído no CalendárioOÊícialdo Estado de Roraima o Dia Estadualda Mulher Indígena, a ser celebrado no dia 05 de setembro.
+O GOVERNADOR DO ESTADO DE RORAIMA:
 
-Art. 2' Esta Lei entra em vigor na data de sua publicação
+Faço saber que a Assembleia Legislativa aprovou e eu sanciono a seguinte Lei:
 
-Palácio Senador Hélio Campos/RR, 13 de novembro de 2025
+**Art. 1º** Fica incluído no Calendário Oficial do Estado de Roraima o Dia Estadual da Mulher Indígena, a ser celebrado no dia 05 de setembro.
 
-(assinatura etetrâttica) ANTONIO DENARIUM Governador do Estado de Roraima
+**Art. 2°** Esta Lei entra em vigor na data de sua publicação.
 
-Documentoassinadoeletronicainentepor Antonio Denarium, Governador do Estado del Roraima, em 13/11/2025, às 10:54, confomle Art. 5', Xlll, ''b'', do Decrel:oN' 27.971- E/2019
+Palácio Senador Hélio Campos/RR, 13 de novembro de 2025.
 
-A autenticidade do documento pode ser conferida no endereçollU]2s;Z1lgei.u:ges::bdalJlg11tlcu informando o código verificador 11)885151e o código CRC4BCF1606.
+(assinatura eletrônica) ANTONIO DENARIUM
 
-!3101.0002976/2025.32 20102832v3
+Governador do Estado de Roraima
+
+sei! Documento assinado eletronicamente por Antonio Denarium, Governador do Estado de
+
+Roraima, em 13/11/2025, às 10:54, conforme Art. 5º, XIII, "'", do Decreto N° 27.971- 1 assinatura eletrônica E/2019.
+
+A autenticidade do documento pode ser conferida no endereço https://sei.rr.gov.br/autenticar informando o código verificador 19885151 e o código 2 CRC 4BCF1606.
+
+13101.0002976/2025.32 20102832v3

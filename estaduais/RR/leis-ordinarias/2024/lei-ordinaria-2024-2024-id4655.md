@@ -13,30 +13,36 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.024, de 01 de agosto de 2024
 
-01/08/2024,19:38 SEI/GRR - 13879083 - Lei Ordinária
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Estado de Roraima 'Alnazâtlia: patritnâltio dos blaslleiros"
+01/08/2024, 19:38 SEI/GRR - 13879083 - Lei Ordinária
 
-LEI N' 2.024,DE I' DE AGOSTO DE 2024
+Estado de Roraima
 
-Institui, no âmbito do estado de Roraima, o i)ia Estadual da Educação Legislativa.
+"Amazônia: patrimônio dos brasileiros"
 
-O GOVEjiNADOR DO ESTADO DE RORAl&IA Faço saber que a Assembleia Legislativa aprovou e eu sanciono a seguinte Lei
+LEI N° 2.024, DE 1º DE AGOSTO DE 2024.
 
-Art. I' Fica instituído, no âmbito do estado de Roraima, o Dia llstadual da Educação Legislativa a ser comemorado, anualmente, dia 15 de maio.
+Institui, no âmbito do estado de Roraima, o Dia Estadual da Educação Legislativa.
 
-Art. 2' O Dia Estadual da Educação Legislativa entrará no Calendário Oficial de eventos do estado de Roraima.
+O GOVERNADOR DO ESTADO DE RORAIMA: Faço saber que a Assembleia Legislativa aprovou e eu sanciono a seguinte Lei:
 
-Art. 3' Esta ]ei entra em vigor na data de sua publicação
+**Art. 1º** Fica instituído, no âmbito do estado de Roraima, o Dia Estadual da Educação Legislativa a ser comemorado, anualmente, dia 15 de maio.
 
-Palácio Senador Hélio Campos/RR, I' de agosto de 2024
+**Art. 2°** O Dia Estadual da Educação Legislativa entrará no Calendário Oficial de eventos do estado de Roraima.
 
-(ass natal'a eietrõllica) ANTONIODENARIUM Govemador do Estado de Roraima
+**Art. 3º** Esta lei entra em vigor na data de sua publicação.
 
-Documentoassinadoeletronicamente por Antonio Denarium, Governador do Estado de Roraíma, em 01/08/2024, às 12:37, conforme Aít. 5', Xlll, ''b", do Decreto N' 27.971-E/2019
+Palácio Senador Hélio Campos/RR, 1° de agosto de 2024.
 
-A autenticidade do documento pode ser conferida no endereço ]lU12s:Zljsg!:n:gev:bdaillçli!!çal infomiando o código veriHicador 113781354e o código CRCADE5598C.
+(assinatura eletrônica) ANTONIO DENARIUM
+
+Governador do Estado de Roraima
+
+sei! Documento assinado eletronicamente por Antonio Denarium, Governador do Estado de ssinatur Roraima, em 01/08/2024, às 12:37, conforme Art. 5°, XIII, "b", do Decreto N° 27.971-E/2019. letronic
+
+A autenticidade do documento pode ser conferida no endereço https://sei.r.gov.br/autenticar informando o código verificador 13781354 e o código CRC ADE5598C.
 
 13101.0001809/2024.93 13879083v4
 
-https://sei.rr.gov.br/sei/controlador.php?acao=documento.imprimir web&acao.origem=arvore.visualizar&id.documento=15288848&infrasistem. 1/1
+https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=15288848&infra\_sistem... 1/1

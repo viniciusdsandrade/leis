@@ -13,20 +13,26 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 25, de 14 de maio de 2025
 
-@ gX ASSEMBI.EiA LEGiSLATivA DO ESTADO nE RORAiMA Hlit ERraima
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-DECRETOLEGISLATIVON.025/2025
+ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA I Roraima
 
-Concede a Comenda ]:história Viva de Roraima, ao Navio-Patrulha Fluvial -- NPaFLU Roraima, da Nlarinha do Brasil, e dá outras providências.
+DECRETO LEGISLATIVO N. 025/2025
 
-A ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIB'IA faz saberqueo Plenário aprovou e eu, presidenteda Assembleia Legislativa, promulga o seguinte decreto legislativo:
+Concede a Comenda História Viva de Roraima, ao Navio-Patrulha Fluvial - NPaFLU Roraima, da Marinha do Brasil, e dá outras providências.
 
-Art. I' Fica concedida a Comenda História Viva de Roraima, instl.tuída pelo Decreto Legislativo n. 009, de 23 de novembro de 1999, ao Navio-Patrulha l?luvial -- NpaFLU Roraima, da Marinha do Brasil, pelos 50 anos de relevantesserviçosprestadosdurantea navegação nos rios da bacia amazónica, com especial destaque no Rio Branco, até a cidade de Caracaraí, no período da cheia.
+A ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA faz saber que o Plenário aprovou e eu, presidente da Assembleia Legislativa, promulgo o seguinte decreto legislativo:
 
-Art. 2' A Mesa Diretora adotará as providências necessáriaspara a realização de SessãoEspecial para entrega da comenda constante do presente instrumento nomiativo.
+**Art. 1°** Fica concedida a Comenda História Viva de Roraima, instituída pelo Decreto Legislativo n. 009, de 23 de novembro de 1999, ao Navio-Patrulha Fluvial - NpaFLU Roraima, da Marinha do Brasil, pelos 50 anos de relevantes serviços prestados durante a navegação nos rios da bacia amazônica, com especial destaque no Rio Branco, até a cidade de Caracaraí, no período da cheia.
 
-Art. 3' Este decreto legislativo entra em vigor na data de sua publicação.
+**Art. 2°** A Mesa Diretora adotará as providências necessárias para a realização de Sessão Especial para entrega da comenda constante do presente instrumento normativo.
 
-Palácio Antânio Augusto Martins, 1-4de maio de 2025
+**Art. 3°** Este decreto legislativo entra em vigor na data de sua publicação.
 
-Praça do Centro Cívico, 202 -- Centro - CEP 69301-380 Boa Vista Roraima -- Brasil. Fome(1)5)4009-5500/5501 ALE-RR na internet: httos://al.rr.lee.br/.
+Palácio Antônio Augusto Martins, 14 de maio de 2025.
+
+Deputado adual SOLDADO SAMPAIO
+
+Presidente se As mblcia I egislativa de Pistado de Roraima mbleia Legislatıva do Estado de Roraima
+
+Praça do Centro Cívico, 202 - Centro - CEP 69301-380 - Boa Vista - Roraima - Brasil. Fone (95) 4009-5500/5501. ALE-RR na internet: https://al.rr.leg.br/.

@@ -13,11 +13,13 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 9, de 30 de dezembro de 1994
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 IA! NV 099 DE 30 DE DEZEMBRO DE 1994.
 
 "ALTERA ìk LE1 COMPLEMENTAR N0 002 DE 22 DE SETEMBRO DE 1993 - NUE INSTITUIU O CÔNICO DE ORGANIZAÇAO JUDICIÁRIA NO ESTADO DE RORAIMA E DA OUTRAS movIunm - CIAS".
 
-Art. 1Q - Os dinpos I s a seguir, de Lei Complementar Estadual nO 002, de 22 de selem 3, quc instituiu o Caadi go de Organização judiciaria de x:l..d,z de Poraima, passam a vige rar colo a seguinte redaçao, "Art.. 27 - "I - Cs:sar2a Vista, que conv os Municípios de Sors Msysj ] sgre;
+Art. 1º - Os dinpos I s a seguir, de Lei Complementar Estadual nO 002, de 22 de selem 3, quc instituiu o Caadi go de Organização judiciaria de x:l..d,z de Poraima, passam a vige rar colo a seguinte redaçao, "Art.. 27 - "I - Cs:sar2a Vista, que conv os Municípios de Sors Msysj ] sgre;
 
 IV - ( irm, que :) I. reende os Mn niclpios d :,om o res4 ?clivo cargo de c Direito." "Art. 31 - 2c: Boa VisCca funcionarão Cies (IO) juizes de D .it., com jor,h;dif-ao e sennpetan- cia definidas nonle titulares das seguis tes Varas: - 1.•
 
@@ -103,7 +105,7 @@ os de de Direito, nau Comarcas do Cara São Lviz de Anailá e Bonfim, de primei:
 
 Parágrafo Único -- VETABla.
 
-**Art. 29** - Revogam-se o inciso IV do art. 112 e os parágrafos lo e 20 do art. 113, todos da Lei 002 de 22 de setembro de 1993.
+**Art. 2º** - Revogam-se o inciso IV do art. 112 e os parágrafos lo e 20 do art. 113, todos da Lei 002 de 22 de setembro de 1993.
 
 **Art. 39** - Esta Lei. enhrara em vigor na data da sua publicação.
 

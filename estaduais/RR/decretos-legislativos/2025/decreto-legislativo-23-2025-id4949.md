@@ -13,20 +13,26 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 23, de 13 de maio de 2025
 
-@ l$ilnn ASSEMBLEIA LEGISLATIVA DO ESTADO OE RORAiMA ll:ii Eara111a
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-DECRETOLEGISLATIVON.023/2025
+ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA M-l Roraima • O Portas do.
 
-Concedea Comenda Orgullho de Roraima à pessoaque indica e dá outras providências.
+DECRETO LEGISLATIVO N. 023/2025
 
-A ASSEMBLEIA LEGISLATIVA DO ESTADODE ROliAlh'IA faz saberqueo Plenário aprovou e eu, presidente da Assembleia Legislativa, promulgo .o seguinte decreto legislativo:
+Concede a Comenda Orgulho de Roraima à pessoa que indica e dá outras providências.
 
-Art. I' Fica concedida a Comenda Orgulho de Roraima, criada pela Resolução n. lO, de 08 de abril de 2009, ao superintendente da Polícia Rodoviária,Macelo Aguçarda Silva, pela sua dedicação ao próximo, à pronlssão, ao serviço público e pela atulaçãono estado de Roraima na Polícia Rodoviária Federal -- PRF, tornando-se símbolo e referencial para a sociedade.
+A ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA faz saber que o Plenário aprovou e eu, presidente da Assembleia Legislativa, promulgo o seguinte decreto legislativo:
 
-Art. 2' A Mesa Diretora adotará as providências necessáriasà realização de Sessão Especial para entrega da comenda constante do presente instrumento normativo.
+**Art. 1°** Fica concedida a Comenda Orgulho de Roraima, criada pela Resolução n. 10, de 08 de abril de 2009, ao superintendente da Polícia Rodoviária, Marcelo Aguiar da Silva, pela sua dedicação ao próximo, à profissão, ao serviço público e pela atuação no estado de Roraima na Polícia Rodoviária Federal - PRF, tornando-se símbolo e referencial para a sociedade.
 
-Art. 3' Este decreto legislativo entra em vigor na data de sua publicação.
+**Art. 2°** A Mesa Diretora adotará as providências necessárias à realização de Sessão Especial para entrega da comenda constante do presente instrumento normativo.
 
-Palácio Antânio Augusto Marfins, 113de maio de 2025
+**Art. 3°** Este decreto legislativo entra em vigor na data de sua publicação.
 
-Praça do Centro Cívico, 202 Centro CEP 69301-380 Boa Vista Roraima Brasil. Forte(ç)5)4009-5500/5501 ALE-RR na intemet: httns://al.rr.lea.br/.
+Palácio Antônio Augusto Martins, 13 de maio de 2025.
+
+Deputado Estada:SOLDADO SAMPATO
+
+Presidente da Assembleia Legislativa do Estado de Roraima
+
+Praça do Centro Cívico, 202 - Centro - CEP 69301-380 - Boa Vista - Roraima - Brasil. Fone (95) 4009-5500/5501. ALE-RR na internet: https://al.rr.leg.br/.

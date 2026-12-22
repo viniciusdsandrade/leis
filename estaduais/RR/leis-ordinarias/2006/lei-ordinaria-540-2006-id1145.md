@@ -13,76 +13,136 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 540, de 30 de março de 2006
 
-3i o$. 06
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-"Amazônia: Patrimônio dos Brasileiros "
+D.O 306
 
-LEI N° 5 4 0 DE 30 DE MARÇO DE 2006.
+i 31.03.06
 
-"Corrige em 7% (sete por cento) os valores constantes dos Anexos I, II, III, IV, V, e VI, todos da Lei Estadual n° 153/96, de Io de outubro de 1996, que dispõem sobre os vencimentos dos servidores do Ministério Público do Estado de Roraima." cc
+GOVERNO DE RORAIMA
 
-os
+"Amazônia: Patrimônio dos Brasileiros"
 
-O GOVERNADOR DO ESTADO DE RORAIMA: cr»
+LEI N° 540 DE 30 DE MARÇODE 2006.
 
-C5& Faço saber que AssembléiaLegislativa aprovou e eu sanciono a seguinte Lei: cs» CSi CO cs» CO
+"Corrige em 7% (sete por cento) os valores constantes dos Anexos I, II, III, IV, V, e VI, todos da Lei Estadual n° 153/96, de 1º de outubro de 1996, que dispõem sobre os vencimentos dos servidores do Ministério Público do Estado de Roraima."
 
-Art. Io O Anexo I da Lei Estadual n° 153, de Io de outubro de 1996, passa a
+O GOVERNADOR DO ESTADO DE RORAIMA: Faço saber que Assembléia Legislativa aprovou e eu sanciono a seguinte Lei:
 
-çàsim
+**Art. 1°** O Anexo I da Lei Estadual n° 153, de 1° de outubro de 1996, passa a vigorar com a seguinte redação:
 
-MP/NS-1 assessor jurtoico 10 3.210.00 32100.00 MP/NS-1 MÉDICO 3210,00 3210,00 MP/NS-1 ADMINISTRADOR 3210,00 9.630,00 MP/NS-1 ANALISTA DE SISTEMAS 3210.00 3210.001 MP/NS-1 ASSISTENTE SOCIAL 3210.00 6.420.0C MP/NS-1 BffiUOTEOONOMISTA 3210,00 3210,00 MP/NS-1 CONTADOR 3210.00 6.420,00 MP/NS-1 ECONOMISTA 3210,00 3210,00 MP/NS-1 PSICÓLOGO 3210,00 6.420,00 SBMB i|
+| CODIGO | CARGO |  | QUANT. VUNCIMENTO | SUB |
+|---|---|---|---|---|
+|  |  |  | INICIAL | TOTAL |
+| MP/NS-1 | ASSESSOR JURÍDICO | 10 | 3.210,00 | 32.100,00 |
+| MP/NS-1 | MEDICO |  | 3.210.00 | 3.210,00 |
+| MP/NS-1 | ADMINISTRADOR | 3 | 3.210,00 | 2.630,00 |
+| MP/NS-1 | ANALISTA DE SISTEMAS |  | 3.210,00 | 3.210,00 |
+| MP/NS-1 | ASSISTENTE SOCIAL |  | 3.210.00 | 6.420.00 |
+| MP/NS-1 | BIBUOTECONOMISTA |  | 3.210,00 | 3.210,00 |
+| MP/NS-1 | CONTADOR |  | 3.210,00 | 6.420,00 |
+| MP/NS-1 | ECONOMISTA |  | 3.210,00 | 3.210,00 |
+| MP/NS-1 | PSICÓLOGO |  | 3.210,00 | 6.420,00 |
+|  |  |  |  | CACAS |
 
-**Art. 2o** O Anexo II da Lei Estadual n° 153, de Io de outubro de 1996, passa a
+**Art. 2º** O Anexo II da Lei Estadual n° 153, de 1° de outubro de 1996, passa a vigorar com a seguinte redação:
 
-MP/NM-1 PROGRAMADOR PE COMPUTADOR 1.605.00 1.605.00 MP/NM-1 TÉCNICO EM CONTABILIDADE 1.605,00 3210.00 MP/NM-1 OFICIAL DE DILIGENCIA 10 1.605.00 16.050.00 MP/NM-2 OPERADOR DE COMPUTADOR 1391.00 2.782.00 MP/NM-2 DIGTADOR 1391.00 8346,00 MP/NM-2 ASSISTENTE ADMINISTRATIVO 30 1391.00 41.730.00
+| CÓDICO | CARGO |  | QUANTO VENCIMENTO | SUB |
+|---|---|---|---|---|
+|  |  |  | INICIAL | TOTAL |
+|  | MP/NM-1 PROGRAMADOR DE COMPUTADOR |  | 1.605,00 | 1.605,00 |
+| MP/NM-1 | TÉCNICO EM CONTABILIDADE |  | 1.605,00 | 3.210,00 |
+| MP/NM-1 | OFICIAL DE DILIGÊNCIA | 10 | 1.605.00 | 16.050.00 |
+| MP/NM-2 | OPERADOR DE COMPUTADOR |  | 1.391,00 | 2.782,00 |
+| MP/NM-2 | DIGITADOR | 6 | 1.391,00 | 8.346,00 |
+| MP/NM-2 | ASSISTENTE ADMINISTRATIVO |  | 1.391.00 | 41.730.00 |
+| MP/NM-2 | ATENDENTE (Telefonista/Recepcionista) |  | 1.391.00 | 8.346.00 |
 
-**Art. 3o** O Anexo III da Lei Estadual n° 153, de Io de outubro de 1996, passa a
+DIONAL
 
-X
+**Art. 3º** O Anexo III da Lei Estadual n° 153, de 1° de outubro de 1996, passa a vigorar com a seguinte redação:
 
-V Praça do Centro Cívico s/n° • CEP: 69.301-380 • Boa Vista-RR - Brasil
+| CÓDIGO | CARGO |  | QUANT. VENCIMENTO. | SUB |
+|---|---|---|---|---|
+|  |  |  | INIGIAL |  |
+| MP/NB-1 | AUXILIAR DE MANUTENÇÃO | 3 | 856,00 | 2.568,00 |
+| MP/NB-2 | MOTORISTA | 10 | 642,00 | 6.420,00 |
+| MP/NB-2 | AUXILIAR DE LIMPEZA E COPA | 30 | 642,00 | 19.260.00 |
 
-aovfwo toucAmo
+Palácio Senador Hélio Campos Praça do Centro Cívico s/n° • CEP: 69.301-380 • Boa Vista-RR - Brasil RORAIMA PABX: 0\* (95) 623-1410 - Fax: 0\*\*(95) 623-2344/623-99 GOVERNO SOLIDARIO •
 
-Art 4o O Anexo IV da Lei Estadual n° 153, de Io de outubro de 1996, passa a
+GOVERNO DE RORAIMA
 
-1 a I IV V VI VH VB <X X XI XIJ X» XIV XV MP7NS-1 3210,00 3.370,50 3.539,03 3.715,98 3.901,78 4.096,87 4.301,71 4516,80 4.742,64 4.979,77 5228,76 5.490,20 5.764,71 6.052,95 6.355,60
+"Amazônia: Patrimônio dos Brasileiros"
 
-MNM-1 1.605,00 1.685,25 1.769,51 1.857,99 1.950,89 2.048,43 2.150,85 2258,39 2.371,31 2.489,88 2.614,37 2.745,09 2.882,34 3.026,46 3.177,78
+**Art. 4º** O Anexo IV da Lei Estadual n° 153, de 1° de outubro de 1996, passa a vigorar com a seguinte redação:
 
-IflMK 1.391,00 1.460,55 1.533,58 1.610,26 1.690,77 1.775,31 1.864,06 1.957,28 2.055,14 2.157,90 2265,80 £379,09 2.498,04 1622,94 2.754,09
+CARGO
 
-wim 856,00 898.8C 943,74 990,93 1.040,48 1.092,50 1.147,13 1204,49 1264,71 1.327,95 1.394,35 1.464,07 1.537,27 1.614,13 1.694,84
+| # | V | XI | XH | XIV | XV |
+|---|---|---|---|---|---|
+| MPNS-1 |  |  |  |  | 3210,00 3370,50 3.539.03 3.715,98/ 3.901,78/ 4.096,87 4.301,71 4.516,80 : 4.742,64 4.979,77 5228,76 5.490,20 5764,71 6.052,95 6.355,60 |
 
-VMM 642,00 674,10 707,81 743,20 780,36 819,38 860,35 903,37 948,54 995,97 1.045,77 1.098,06 1.152,96 1210,61 1271,14
+1.605,00 1.685,25 1.769,51 : 1.857,99 1.950,89, 2048,43 2.150,85 2258,39 2.371,31| 2.489,88 2614,37 2.745,09 : 2882,34| 3.026,46, 3.177,78,
 
-m
+MPNM2 1.39,00 1.460,55 1.533,58 1.61026 1.690,77 1.775,31 1.864,08) 1.95728 2055,14 2157,90 2265,802,379,09 2.498,04 262294| 2754,09,
 
-Art 5o O Anexo V da Lei Estadual n° 153, de Io de outubro de 1996, passa a
+MPINB-1 856,00 898,80 943,74 990,93 1.040,48 1.092,504 1.147,13 1.204,49 1.264,71 1.327,95 1.394,35 1.464,07 1.537,27 1.614,13 1.694,84
 
-MP/DAS-1 DIRETOR GERAL 5.885,00 5.885,00 MP/DAS-2 DJRETORDE DEPARTAMENTO 5.350,00 21.400,00 MP/DAS-3 ASSESSOR JURÍDICO 22 5.029,00 110.638,00 MP/DAS-4 SECRETÁRIO DOCONTROLE INTERNO 4.280,00 4.280,00 MP/DAS-4 PRESIDENTEDA CPL 4.280.00 4.280.00 MP/DAS-4 PERITO CONTÁBIL 4.280,00 8.56OO0 MP/DAS-5 ASSESSOR DECOMUNICAÇÃO SOCIAL 3.531,00 3.531.00Í MP/CCA-1 CHEFEDEGABÍNETEDOPROCURADCK-GERALDE 3.745,00 3.745,00 JUSTIÇA MP/CCA-2 CHEFEDE DIVISÃO 3.531.00 17.655.00 MP/OCA>3 CHEFE DE GABINETE DO SECRETARIO-C€RAL 3.424.00 3.424.00 MP/CCA-3 CHEFE DE GABINETE DO CORI<EGEDOR-GERAL 3.424,00 3.424,00 MP/CCA-3 CHEFE DE GABINETE DE COORDENADORIA 3.424,001 10.272,00 MP/CCA-4 SECRETARIO DOPROCURADOR-GERAL DEJUSTIÇA 3.103,00 3.103,00
+APNB-2 642,00 674,10 707,81 743,20 780,36 819,38 860,35 803,37 948,54 985,97 1.045,77 1.098,06 1.152,96 1.210,61 1271,14
 
-MP/CCA-5 CHEFEDESECAO 2889,001 11.556,00 MP/CCA-5 TÉCNICOADMINISTRATIVO 15 2889,00 MP/CCA-6 AUXILIAR ADMINISTRATIVO 25 1.605.00 MP/CCA-7 MOTORISTA/AGENTE DE SEGURANÇA 1.391,001 MP/CCA-8 VIGILANTE 1.284,00
+**Art. 5º** O Anexo V da Lei Estadual n° 153, de 1° de outubro de 1996, passa a vigorar com a seguinte redação:
 
-Praça do Centro Cívico s/n° • CEP: 69.301-380 • Boa Vista-RR - Brasil
+| CODIGO | CARGO |  | QUANT: VENCIMENTO | SUB |
+|---|---|---|---|---|
+|  |  |  | INICIAL | TOTAL |
+|  | MP/DAS-1 DIRETOR GERAL |  | 5.885,00 | 5.885,00 |
+|  | MP/DAS2 DIRETOR DE DEPARTAMENTO |  | 5.350,00 | 21.400,00 |
+| MP/DAS-3 | ASSESSOR JURÍDICO | 22 | 5.029,00 | 110.638,00 |
+|  | MP/DAS-4 SECRETÁRIO DO CONTROLE INTERNO |  | 4.280,00 | 4.280,00 |
+|  | MP/DAS-4 PRESIDENTE DA CPL |  | 4.280,00 | 4.280,00 |
+|  | MP/DAS-4 PERITO CONTABIL |  | 4,280,00 | 8.560,00 |
+|  | MP/DAS-5 ASSESSOR DE COMUNICAÇÃO SOCIAL | 1 | 3.531,00 | 3.531,00 |
+|  | MP/OCA-1 CHEFE DE GABINETE DO PROCURADOR-GERAL DE |  | 3.745,00 | 3.745,00 |
+|  | JUSTICA |  |  |  |
+|  | MP/OCA-2 CHEFE DE DIVISÃO |  | 3.531,00 | 17.655.00 |
+| MP/CCA-3 | CHEFE DE GABINETE DO SECRETÁRIO-GERAL |  | 3,424,00 | 3.424,00 |
+| MP/OCA-3 | CHEFE DE GABINETE DO CORREGEDOR-GERAL |  | 3.424.00 | 3.424,00 |
+| MP/OCA-3 | CHEFE DE GABINETE DE COORDENADORIA |  | 3.424,00 | 10.272,00 |
+|  | MP/OCA4 SECRETÁRIO DO PROCURADOR-GERAL DE JUSTIÇA |  | 3.103,00 | 3.103,00 |
+|  | IMP/OCA-S CHEFE DE SEÇÃO |  | 2889,00 | 11.556,00 |
+| MP/CCA-5 | TÉCNICO ADMINISTRATIVO | 15 | 2,889,00 | 43,335,00 |
+|  | MP/CCA-6 AUXILIAR ADMINISTRATIVO | 25 | 1.605.00 | A0.125.00 |
+|  | MP/OCA-7 MOTORISTA/AGENTE DE SEGURANCA |  | 1.391,00 | 9.737,00 |
+|  | MP/CCA-8 VIGILANTE |  | 1.284,00 | 7704,00 |
+| TOTAL |  |  |  | 3126SA |
 
-OOVIXKO SOLIO\*«IO
+Palácio Senador Hélio Campos Praça do Centro Cívico s/n° • CEP: 69.301-380 • Boa Vista-RR - Brasil RORAIMA PABX: 0\*\*(95) 623-1410 • Fax: 0\*\*(95) 623-2344/623-99 GOVERNO SOLIDA NO
 
-Art 6o O Anexo VI da Lei Estadual n° 153, de Io de outubro de 1996, passa a
+GOVERNO DE RORAIMA
 
-— vEacMEiyfõ? ÍNÍCÍÍAL ~ ' ÜH MP/NS-1 3.210,0C MP/NM-1 1.605,00 MP/NM-2 1.391,00 MP/NB-1 856,00 MP/NB-2 642,00
+"Amazônia: Patrimônio dos Brasileiros"
 
-Art T As despesas resultantes da execução desta Lei ocorrerão à conta dos recursos orçamentários do Ministério Público do Estado de Roraima;
+**Art. 6°** O Anexo VI da Lei Estadual n° 153, de 1° de outubro de 1996, passa a vigorar com a seguinte redação:
 
-**Art. 8o** Os efeitos financeiros desta Lei retroagirão a Io de janeiro de 2006.
+| CÓDIGO | VENCIMENTO INICIAL |
+|---|---|
+| MP/NS-1 | 3.210,00 |
+| IMP/NM-1 | 1.605,00 |
+| MP/NM-2 | 1.391,00 |
+| MP/NB-1 | 856,00 |
+| MP/NB-2 | 642,00 |
 
-Art 9o Esta Lei entra em vigor na data de sua publicação.
+**Art. 7°** As despesas resultantes da execução desta Lei ocorrerão à conta dos recursos orçamentários do Ministério Público do Estado de Roraima;
+
+**Art. 8°** Os efeitos financeiros desta Lei retroagirão a 1° de janeiro de 2006.
+
+**Art. 9°** Esta Lei entra em vigor na data de sua publicação.
 
 **Art. 10.** Revogam-se as disposições em contrário.
 
 Palácio Senador Hélio Campos/RR, 30 de MARÇO de 2006.
 
-OTTOMAR DE SOUSA PINTf Governador do Estado de Roraima
+Governador do Estado de Roraima
 
-±,^S'-'jA Palácio Senador Hélio Campos '\*- -« Praçado Centro CÍVÍC0 s/n°" CEP: 69.301-380 • Boa Vista-RR - Brasil üJgmU^ PABX: 0"(95) 623-1410 •Fax: 0"(95) 623-2344/623-99 aovimo souoAmo
+Palácio Senador Hélio Campos Praça do Centro Cívico s/n° • CEP: 69.301-380 • Boa Vista-RR - Brasil RORAIMA PABX: 0\*\*(95) 623-1410 • Fax: 0\* (95) 623-2344/623-99

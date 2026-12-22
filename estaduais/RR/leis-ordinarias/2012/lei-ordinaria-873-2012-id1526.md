@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 873, de 12 de dezembro de 2012
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 SLhTIW I RORfllflfl 13-DEZ-2B12 68:55 891819 2/3
 
 LEI N° 873 DE 12 DE DEZEMBRO DE2012.

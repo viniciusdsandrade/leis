@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 94, de 22 de fevereiro de 2006
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 2 2 loi job
 
 LEI COMPLEMENTAR N" 9 4 dE 2 2 qe FEVEREIRO DE 2006.

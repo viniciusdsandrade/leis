@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 717, de 02 de junho de 2009
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 GOVERNO DE RORAIMA % "Amazônia: Patrimônio dos Brasileiros" 3 LEIN° 717 DE 2 DE JUNHO DE 2009. § SS
 
 "Revoga, altera e acresce dispositivos à g

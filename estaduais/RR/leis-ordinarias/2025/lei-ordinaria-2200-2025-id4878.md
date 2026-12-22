@@ -13,34 +13,40 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.200, de 07 de maio de 2025
 
-07/05/25,15:00 SEI/GRR - 17386006 - Leí Ordinária
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Estado de Roraima 'Amazõttia: patrimânLo dos brasileiros"
+07/05/25, 15:00 SEI/GRR - 17386006 - Lei Ordinária
 
-LEI N' 2.200,DE 7 DE MAIO DE 2025
+Estado de Roraima
 
-Dispõe sobre a Revisão Geral Anual dos vens:imentose proventos dos servidores púb[icos da Defensoria Púb[ica do Esta(]o de Roraima, e dá outras providências.
+"Amazônia: patrimônio dos brasileiros"
 
-O GOVERNADOR DO ESTADO DE ROjiAIMA
+LEI N° 2.200, DE 7 DE MAIO DE 2025.
 
-Faço saber que a Assembleia Legislativa aprovou e eu sanciono a seguinte Lei
+Dispõe sobre a Revisão Geral Anual dos vencimentos e proventos dos servidores públicos da Defensoria Pública do Estado de Roraima, e dá outras providências.
 
-Art. I' Fica concedida a Revisão Anual de 4,83% (quatro inteil'os e oitenta e três centésimos por cento) incidentes sobre as remlulerações, proventos e pensões dos servidores ativos, inativos e pensionistas da Defensoria Pública do Estado de Roraima, a partir de I' de janeiro de 2Ci25,em cumprimento ao disposto no art. 26, da Lei n' 853, de 27 de junho de 2012, do art. 20-C da Constituição Estadual e artigo) 37, inciso X, da Constituição Federal.
+O GOVERNADOR DO ESTADO DE RORAIMA:
 
-Art. 2' As despesas decorrentes da aplicação desta Lei correrão à conta dos recursos orçamentários consignados à Defensoria Pública do Estado de Roraima, observados os limites e as nomlas dã
+Faço saber que a Assembleia Legislativa aprovou e eu sanciono a seguinte Lei:
 
-Lei Complementar Federal n' 101, de 04 de inato de 2000.
+**Art. 1º** Fica concedida a Revisão Anual de 4,83% (quatro inteiros e oitenta e três centésimos por cento) incidentes sobre as remunerações, proventos e pensões dos servidores ativos, inativos e pensionistas da Defensoria Pública do Estado de Roraima, a partir de 1° de janeiro de 2025, em cumprimento ao disposto no art. 26, da Lei n° 853, de 27 de junho de 2012, do art. 20-C da Constituição Estadual e artigo 37, inciso X, da Constituição Federal.
 
-Art. 3' Esta Lei entra em vigor na data de sua publicação, com efeitos.financeiros a contar de I' dcjaneiro de 2025.
+**Art. 2°** As despesas decorrentes da aplicação desta Lei correrão à conta dos recursos orçamentários consignados à Defensoria Pública do Estado de Roraima, observados os limites e as normas da Lei Complementar Federal n° 101, de 04 de maio de 2000.
 
-Palácio SenadorHélio Campos/RR, 7 de maio de 2025
+**Art. 3°** Esta Lei entra em vigor na data de sua publicação, com efeitos financeiros a contar de 1º de janeiro de 2025.
 
-(assittatura eletlânica) ANTONIO DENARIUM Govemadordo Estadode Roraima
+Palácio Senador Hélio Campos/RR, 7 de maio de 2025.
 
-Documento assinado eletronicamente por Antonio Denarium, Governador do Estado de Roraima, em 07/05/2025, às 14:26, conforme Art. 5', Xlll, "b", do Decreto N' 27.971-E/2019
+(assinatura eletrônica) ANTONIO DENARIUM
 
-A autenticidade do documento pode ser conferida no endereço !!Üi2s;ZZsg!:rr:ga)í:blZa111e1111ça. infonnando o código veriücador 17:)67382 e o código CRC E821BE32.
+Governador do Estado de Roraima
 
-L3101.0001324/2025.81 17386006v2
+sei. Documento assinado eletronicamente por Antonio Denarium, Governador do Estado de assinatura
 
-https://sei.rr.gov.br/sei/controlador. php?acao=docu mento.i mprimir-web&acao.origem=arvore.visual iza r&id.documentos 19085544&infra. distem . 1/1
+Roraima, em 07/05/2025, às 14:26, conforme Art. 5°, XIII, "b", do Decreto N° 27.971-E/2019. eletrônica
+
+A autenticidade do documento pode ser conferida no endereço https://sei.r. gov.br/autenticar informando o código verificador 17367382 e o código CRC E821BE32.
+
+13101.0001324/2025.81 17386006v2
+
+https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=19085544&infra\_sistem... 1/1

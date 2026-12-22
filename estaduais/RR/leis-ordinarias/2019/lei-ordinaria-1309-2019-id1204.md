@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 1.309, de 15 de abril de 2019
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 ASSEM13L]JIA LE(ilSLATIVA [)(:) ESTADO 1)E R(:)R./\-IMA Patrinl6nio dos E3rasileiios
 
 LEI N' 1.309, DE 15 DE ABRIL DE 2019

@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 981, de 10 de novembro de 2014
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 "Reajusta em 4,5% (quatro vírgula cinco por cento) os valores constantes dos anexos I a VII da Lei n° 153, de 01 de outubro de 1996, e suas alterações, que dispõe sobre os vencimentos dos servidores do Ministério Público do Estado de Roraima."
 
 O GOVERNADOR DO ESTADO DE RORAIMA: Faço saber que a Assembléia Legislativa aprovou e eu sanciono a seguinte Lei: S

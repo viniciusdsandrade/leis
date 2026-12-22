@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Emenda à Constituição nº 15, de 19 de setembro de 2003
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 ASSEMBLÉIA LEGISLATÍVA DO ESTADO DE RORAIMA "Amazônia: Patrimônio tios Brasileiros"
 
 EMENDA CONSTITUCIONAL N° 015 DE 19 DE SETEMBRO DE 2003

@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 2, de 30 de setembro de 1993
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 SADO DE P± MIMA ,(\*) n' o ofg 3 ASSEMOÀ . -J, •A LAMA oommommommin e n135 n4 07 t 8 5J
 
 Ifelik ESTRELA PRO-1000:ff CEPAL
@@ -63,7 +65,7 @@ TITULO I
 
 DAS DISPOSICOESPRELIMINARES
 
-**Art. 10** - Esta Lei dispõe sobre a estrutura, a orça°, a divisão e o funcionamento do Poder Judiciário do Estado mima.
+**Art. 1º** - Esta Lei dispõe sobre a estrutura, a orça°, a divisão e o funcionamento do Poder Judiciário do Estado mima.
 
 **Art. 20** - São órgãos do Poder Judiciãrio:
 
@@ -2157,7 +2159,7 @@ CAPITULO II
 
 DISPOSIÇÕES TRANSITORIAS
 
-**Art. 10** - Nas dependencias dos Tribunais e Fóruns haverá sempre uma salta destinada a Ordem dos Advogados do Brasil e ao Ministério Público.
+**Art. 1º** - Nas dependencias dos Tribunais e Fóruns haverá sempre uma salta destinada a Ordem dos Advogados do Brasil e ao Ministério Público.
 
 **Art. 20** - Nos atos solenes da Justiça e nas audiencias é obrigatório o uso de vestes talares, conforme modelo aprovado e confeccionado às expensas do Tribunal de Justiça para os Magistrados e servidores.
 

@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 738, de 10 de setembro de 2009
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 LEIN° 738 DE 10 DE SETEMBRO DE 2009.
 
 "Dispõe sobre a Política Fundiária Rural do 1 Estado de Roraima, revoga a Lei n° 197, de 8 de s abril de 1998, e dá outras providências." § iS

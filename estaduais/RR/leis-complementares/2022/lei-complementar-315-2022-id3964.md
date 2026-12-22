@@ -13,28 +13,40 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 315, de 17 de maio de 2022
 
-Estado de Ro raíma Amazânia: património dos brasileiros"
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI COMPLEMENTARNe 315, DE 17 DE MAIO DE 2022
+Estado de Roraima
 
-Dispõesobre a criaçãoda licençacompensaçãopor acervo processual.
+"Amazônia: patrimônio dos brasileiros"
 
-O GOVERNADOR DO ESTADO DERORAIMA Façosaber que a AssembleiaLegislativaprovoue eu sancionoa seguinte Lei Complementar:
+LEI COMPLEMENTAR Nº 315, DE 17 DE MAIO DE 2022.
 
-Art. le Ficaincluídoo inciso Xll ao artigo 74 da Lei Complementarne 003/94, que passará a vigorar com a seguinte redução:
+Dispõe sobre a criação da licença compensação por acervo processual.
 
-Xll - licença compensação por acervo processual
+O GOVERNADOR DO ESTADO DE RORAIMA:
 
-Art. 2Q Ficacriado o artigo 84-B na Lei Complementar ne 003/94, que passará a vigorar com a seguinte redução:
+Faço saber que a Assembleia Legislativa aprovou e eu sanciono a seguinte Lei Complementar:
 
-**Art. 84-B** - a forma de compensaçãoprevista no incis$1Xll do art. 74 será regulamentada pelo Colégioljãde Procuradores de Justiça. ià
+**Art. 1º** Fica incluído o inciso XII ao artigo 74 da Lei Complementar nº 003/94, que passará a vigorar com a seguinte redação:
 
-PalácioSenador HélioCampos, 17 de maio de 2022
+XII - licença compensação por acervo processual.
 
-(assinatura eletrõnica) ANTONIO DENARIUM Governador do Estado de Roraima
+**Art. 2º** Fica criado o artigo 84-B na Lei Complementar nº 003/94, que passará a vigorar com a seguinte redação:
 
-Documento assinado eletronicamente por Antonio Denarium, Governador do Estado de Roraima, em 17/05/2022,às 20:04, conforme Art. 5Q, Xlll, ''b'', do Decreto Na 27.971-E/2019.
+**Art. 84-B** - a forma de compensação prevista no inciso XII 74 regulamentada Procuradores de Justiça.
 
-W A autenticidadedo documento pode ser conferida no endereço informando o código verificador 4958763 e o código CRC 61E53A7E.
+Palácio Senador Hélio Campos, 17 de maio de 2022.
 
-13101.0002040/2022.69 4985492v2 i""'''"'.fv\l\!f:xl't'\ :i \i-.,)r Í"' /\ <= zh f""'$v$} /1"''$Ã"Í"i/} i--l/n-i<=! ,à'"'g"$v©t .4 11)©Q.4{1\'} 'Qi=} q 'âq Í\'i f\Í)Í\"'>Í\.4Í)/'lf'\'l''? G€1} ; r'v-.. 'i
+(assinatura eletrônica) ANTONIO DENARIUM
+
+Governador do Estado de Roraima
+
+sei! Documento assinado eletronicamente por Antonio
+
+Denarium, Governador do Estado de Roraima, em 17/05/2022, às assinatura eletrônica 20:04, conforme Art. 5º, XIII, "b", do Decreto Nº 27.971-E/2019.
+
+A autenticidade do documento pode ser conferida no endereço https://sei.rr.gov.br/autenticar informando o código ¿ verificador 4958763 e o código CRC 61E53A7E.
+
+13101.0002040/2022.69 4985492v2
+
+Iramnomanda PARA CMDATA ERIC ATIVO 4096400 ¢ 104 7 0

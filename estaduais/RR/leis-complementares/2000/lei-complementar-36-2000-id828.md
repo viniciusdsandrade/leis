@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 36, de 30 de março de 2000
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 GOVERNO DE RORAIMA — - "AMAZÔNIA: PATRIMÔNIO DOS BRASILEIROS" JG r 33 rr, 11 A5, -Do C (off // o Psfr20 O
 
 LEI COMPLEMENTAR N" 036 de 30 de março de 2000

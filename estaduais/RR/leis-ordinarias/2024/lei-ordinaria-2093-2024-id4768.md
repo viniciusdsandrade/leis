@@ -13,38 +13,46 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.093, de 27 de dezembro de 2024
 
-27/12/24,15:15 SEI/GRR - 15777446 - Lei C)rdinária
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Estado de Roraima 'Amazónia: património dos brasileiros''
+. 27/12124, 15:15 SEI/GRR - 15777446 - Lei Ordinária
 
-LEI N' 2.093 DE 27 DE DEZEMBRO DE 2024
+Estado de Roraima
 
-Incorporaà legislaçãotributáriaestadualo ConvênioICMS n' 143,de 6 de dezembro de 2024, e altera a Lei n' 2.012, de 1(1de julho de 2024.
+"Amazônia: patrimônio dos brasileiros"
 
-O GOVERNADOR DO ESTADODE ROjiAIMA Faço saberque a Assembleia Legislativa aprovou e eu sanciona a seguinte Lei
+LEI N° 2.093 DE 27 DE DEZEMBRO DE 2024.
 
-Art. I' Fica incorporado à legislação tributária estadual o Convênio ICMS n' 143, de 6 de dezembro de 2024, que prorroga e altera as disposições do Convênio ICMS n' 1, de :! de março de 1999, que '"l concede isenção do ICMS às operações com equipamentos e insumos destinados à prestação de serviços de a saúde
+Incorpora à legislação tributária estadual o Convênio ICMS n° 143, de 6 de dezembro de 2024, e altera a Lei n° 2.012, de 16 de julho de 2024.
 
-Art. 2' Fica alterado o caput do art. I' da Lei n' 2.012, de 16 de julho de 2024, que dispõe sobre a redução da base de cálculo do ICMS nas operações de importação realizadas por remessas postais ou expressas,nos termos do Convênio ICMS n' 81, de 22 de junho de 2023, e dá outras pr-evidências,que passa a vigorar com a seguinte redação:
+O GOVERNADOR DO ESTADO DE RORAIMA:
 
-Art. I' Fica reduzida a base de cálculo do Imposto sobre Operaçõesrelativas à Circulação de Mercadorias e sobre Prestaçõesde Serviços de Transporte Interestadual e Intemlunicipal e de Comunicaç:ão -- ICMS nas operações de importações realizadas por remessas postais c-u expressas, de forma que a carga tributária seja equivalente a 20% (vin:e por cento), nesta inclusos eventuais adicionais previstos em legislação estadual, independentementeda classificação tributária do produto importado.
+Faço saber que a Assembleia Legislativa aprovou e eu sanciono a seguinte Lei:
 
-Art. 3' Esta Lei entra em vigor na data de sua publicação, produzindo efeitos '') 1 - a partir de 3 1 de dezembro de 2024, em relação ao art. I'; e
+**Art. 1°** Fica incorporado à legislação tributária estadual o Convênio ICMS n° 143, de 6 de dezembro de 2024, que prorroga e altera as disposições do Convênio ICMS n° 1, de 2 de março de 1999, que 7 concede isenção do ICMS às operações com equipamentos e insumos destinados à prestação de serviços de saúde.
 
-11- a partir de I' de abril de 2025, em relação ao art. 2'
+**Art. 2°** Fica alterado o caput do art. 1° da Lei n° 2.012, de 16 de julho de 2024, que dispõe sobre a redução da base de cálculo do ICMS nas operações de importação realizadas por remessas postais ou expressas, nos termos do Convênio ICMS n° 81, de 22 de junho de 2023, e dá outras providências, que passa a vigorar com a seguinte redação:
 
-Palácio SenadorHélio Campos-liR, 27 de dezembro de 2024
+**Art. 1°** Fica reduzida a base de cálculo do Imposto sobre Operações relativas à Circulação de Mercadorias e sobre Prestações de Serviços de Transporte Interestadual e Intermunicipal e de Comunicação - ICMS nas operações de importações realizadas por remessas postais ou expressas, de forma que a carga tributária seja equivalente a 20% (vinte por cento), nesta inclusos eventuais adicionais previstos em legislação estadual, independentemente da classificação tributária do produto importado.
 
-(assinatura eletrõnica) ANTONIO DENARIUM Governador do Estado de Roraima
+**Art. 3º** Esta Lei entra em vigor na data de sua publicação, produzindo efeitos:
 
-Documento assinado eletronicamente por Antonio Denarium, Governador do Estado de Roraima, em 27/12/2024, às 10:44, conforme Art. 5', XTll, "b", do Dea eto N' 27.971-E/2019
+I - a partir de 31 de dezembro de 2024, em relação ao art. 1°; e
 
-https://seí.rr.gov.br/sei/controlador.php?acao=documento.imprimir:web&acao.origem=arvore.visualízar&iddocumento=17339551 &ínfra distem. 1/2
+II - a partir de 1º de abril de 2025, em relação ao art. 2°.
 
-27/12/24,15:15 SEI/GRR - 15777446 - Lei Ordinária
+Palácio Senador Hélio Campos-RR, 27 de dezembro de 2024.
 
-A autenticidade do documento pode ser conferida no endereço !Üp$;Z1l$ç!:uKe)::btZa111allilsui infomtando o código veriHiçado:r 115734822e o código CRC6ED4AB61.
+(assinatura eletrônica) ANTONIO DENARIUM
+
+Governador do Estado de Roraima
+
+seil a Documento assinado eletronicamente por Antonio Denarium, Governador do Estado de assinatura Roraima, em 27/12/2024, às 10:44, conforme Art. 5°, XIII, "b", do Decreto N° 27.971-E/2019. eletrónica
+
+https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=17339551&infra\_sistem... 1/2 27/12124, 15:15 SEI/GRR - 15777446 - Lei Ordinária
+
+A autenticidade do documento pode ser conferida no endereço https://sei.n.gov.br/autenticar informando o código verificador 15734822 e o código 2 CRC 6ED4AB61.
 
 22101.015636/2024.36 15777446v2
 
-https://sei.rr.gov.br/sei/controlador.php?acao=documento.imprimirl..web&acao.origem=arvore.visualizar&id.documento=1 7339551 &infra distem. 2/2
+https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=17339551&infra\_sistem... 2/2

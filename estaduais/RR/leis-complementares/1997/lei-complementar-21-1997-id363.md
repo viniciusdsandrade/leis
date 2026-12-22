@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 21, de 30 de junho de 1997
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 ; DO NA SESSÃO O DIA 04- I °•47 /
 
 LEI COMPLEMENTAR N° 021 de 30 de junho de 1997.

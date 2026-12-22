@@ -13,28 +13,34 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 1.798, de 23 de janeiro de 2023
 
-ASSEMBLEIA LEGISLAHVA DO ESTADO DE RORAIMA "Amazõnia: Patrhiânio dos Bmsileiros"
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-a
+LEI N° 1.798, DE 23 DE JANEIRO DE 2023
 
-LEI N' 1.798,DE 23 DE JANEIRO DE 2023
+Dispõe sobre o incentivo, através de informativos nos salões de cabeleireiros, dos programas de doação de cabelos para pacientes em tratamento de câncer.
 
-Dispõe sobre o incentivo, através de informativos nos salõesde cabeleireiros, dos programas de doação de cabelos para pacientes em tratamento de cancer.
+Faço saber que a ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA aprovou, o Governador do Estado de Roraima, nos termos do § 4º do art. 43 da Constituição Estadual sancionou, e eu, Soldado Sampaio, Presidente da Assembleia Legislativa, nos termos do § : 8º do mesmo artigo, promulgo a seguinte lei complementar:
 
-Faço saber que a ASSEMBLEIA LEG]SLAT]VA DO ESTAI)O DE RORAIMA aprovou, o Governador do Estado de Roraima, nos termos do g 4' do art. 43 da Constituição Estadual sancionou, e eu, Soldado Sampaio, Presidente da Assembleia Legislativa,nos termos do $ 8' do mesmoartigo, promulgoa seguintelei complementar: Art. I' Deverão ser afixados informativos e incentivados pelos salões de cabeleireiros situados no estado de Roraima sobre os programas de doação de cabelo para pacientes em tratamento de câncer.
+**Art. 1º** Deverão ser afixados informativos e incentivados pelos salões de cabeleireiros situados no estado de Roraima sobre os programas de doação de cabelo para pacientes em tratamento de câncer.
 
-Art. 2' O materialdoadoseráencaminhadoa entidadesrepresentativas para fins de produção de perucas para pacientes com alopecia em' virtude de 'tratamentos oncológicos.
+**Art. 2º** O material doado será encaminhado a entidades representativas para fins de produção de perucas para pacientes com alopecia em virtude de tratamentos oncológicos.
 
-**Parágrafo único.** As peças produzidas por essas instituições serão distribuídas para pacientes previamente cadastrados e, especialmente, que se encontrem em vulnerabilidade social, vedada qualquer utilização comercial.
+Parágrafo único, peças as produzidas por essas instituições serão distribuídas para pacientes previamente especialmente, que se encontrem vulnerabilidade social, vedada qualquer utilização comercial.
 
-Art. 3' A presente lei, além de sensibilizar as pessoas a doarein cabelo, visa a dar ampla publicidade ao trabalho das entidades, facilitando a doação nos salões de eieza
+**Art. 3º** A presente lei, além de sensibilizar as pessoas a doarem cabelo, visa a dar ampla publicidade ao trabalho das entidades, facilitando a doação nos salões de beleza.
 
-Art. 4' Os estabelecimentoscomerciais participantes poderão receber um selo que informe sua adesão ao programa.
+**Art. 4°** Os estabelecimentos comerciais participantes poderão receber um selo que informe sua adesão ao programa.
 
-Art. 5' O estabelecimento comercial que efetuar o maior volume de doações para esta õnalidade poderá receber um certiÊlcado de reconhecimento no final do ano.
+**Art. 5°** O estabelecimento comercial que efetuar o maior volume de doações para esta finalidade poderá receber um certificado de reconhecimento no final do ano.
 
-Art. 6' Esta lei entrará em vigor na data de sua publicação
+**Art. 6°** Esta lei entrará em vigor na data de sua publicação.
 
-PalácioAntõnio Augusto Martins, 23 dejaneiro de 2023
+Palácio Antônio Augusto Martins, 23 de janeiro de 2023.
 
-Praçado CentroCívico, 202 -- Centra Fine (95) 3623-1395-- Telefax (95) 3224-7777 CEP 69309-380 Boa Vista Roraima Brasil ALE na Intemet: www.al.rr.leg.br
+Deputado Fistadual SOLDADO SAMPAIO
+
+pesadono de semico e firo do fisio de Rosina
+
+Praça do Centro Cívico, 202 - Centro - Fone (95) 3623-1395 - Telefax (95) 3224-7777 - CEP 69309-380
+
+Boa Vista - Roraima - Brasil - ALE na Internet: www.al.rr.leg.br

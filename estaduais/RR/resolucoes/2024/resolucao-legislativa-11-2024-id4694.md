@@ -13,62 +13,90 @@ baixado_em: 2026-10-15
 ---
 # Resolução Legislativa nº 11, de 27 de agosto de 2024
 
-$3183PÜilK ASSEMBI.XiA LEGISLATIVA DO ESTADO DE RORAÍMA IÊ:iã j3oraima
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-RESOLUÇÃO LEGISLATIVA N. O11/2024
+ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA zil Roraima Assembleia Legislativa
 
-Dispõe sobre a criação, no âmbito da Assembleia Legislativa dle Roraima, do programa Escuta direcionado aos adolescentes e jovens, e dá outras providências.
+RESOLUÇÃO LEGISLATIVA N.011/2024
 
-A ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA., faz saberque o Plenário aprovou e eu, Presidente da Assembleia Legislativa, promulgo a se:guinteResolução Legislativa:
+Dispõe sobre a criação, no âmbito da Assembleia Legislativa de Roraima, do programa Escuta direcionado aos adolescentes e jovens, e dá outras providências.
 
-Art. I' Fica instituído no âmbito da Assembleia Legislativa de Roraima, o programa Escuta, direcionado aos adolescentese jovens, que compreende atividades l/usandoaprimorar valores, habilidades e méritos, com estímulo à participação em temas como inovação empreendedorismo, conscientização política e desenvolvimento pessoal
+A ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA, faz saber que o Plenário aprovou e eu, Presidente da Assembleia Legislativa, promulgo a seguinte Resolução Legislativa:
 
-Art. 2' O programa Escuta direcionado aos adolescentese jovens, !;erá desenvolvido por meio da Superintendência de Programas Especiais, a partir da realizaçÊiode eventos nos municípios do estado, com os temas centrais: 1 - inovação e empreendedorismo; 11- conscientização política; 111- desenvolvimento pessoal.
+**Art. 1º** Fica instituído no âmbito da Assembleia Legislativa de Roraima, o programa Escuta, direcionado aos adolescentes e jovens, que compreende atividades visando aprimorar valores, habilidades e méritos, com estímulo à participação em temas como inovação, empreendedorismo, conscientização política e desenvolvimento pessoal.
 
-Art. 3' Na execução do programa Escuta, também será oportunizado aos adolescentes e jovens, o acesso a serviços, palestras e capacitações envolvendo os seguint-:s subtemas: 1 - depressão entre jovens; 11 - autoconhecimento; 111- inteligência e gestão pessoal;
+**Art. 2°** O programa Escuta direcionado aos adolescentes e jovens, será desenvolvido por meio da Superintendência de Programas Especiais, a partir da realização de eventos nos municípios do estado, com os temas centrais:
 
-IV- intemet e redes sociais;
+I - inovação e empreendedorismo;
+
+II - conscientização política;
+
+III - desenvolvimento pessoal.
+
+**Art. 3°** Na execução do programa Escuta, também será oportunizado aos adolescentes e jovens, o acesso a serviços, palestras e capacitações envolvendo os seguintes subtemas:
+
+1 - depressão entre jovens;
+
+II - autoconhecimento;
+
+III - inteligência e gestão pessoal;
+
+IV - internet e redes sociais;
 
 V - educação e teste vocacional;
 
 VI - ética e cidadania;
 
-Vll - fomlação política
+VII - formação política.
 
-Art. 4' O programa Escuta da Alerr objetiva proporcionar aos adolescentes e jovens: 1 - maior participação em questões de interesse comum, especialmente aquelas que impactam diretamente seu desenvolvimento pessoal e proülssional. 11- capacitação para enfrentar os desafios contemporâneos, fornecendo infomlações e ferramentas essenciais para seu crescimento e adaptação ao futuro. 111- aprendizado com foco no aperfeiçoamento de uma pessoa consciente e atuante, capaz de promover atitudes éticas, ter responsabilidade social, obter conscientização política bem como agir preventivamente ao não envolvimento com fitos delituosos
+**Art. 4°** O programa Escuta da Alem objetiva proporcionar aos adolescentes e jovens:
 
-Art. 5' O programa também incluirá:
+I - maior participação em questões de interesse comum, especialmente aquelas que impactam diretamente seu desenvolvimento pessoal e profissional.
 
-Praçado Centro Cívico ng 202 -- Centro -CEP 69.309-380
+II - capacitação para enfrentar os desafios contemporâneos, fornecendo informações e ferramentas essenciais para seu crescimento e adaptação ao futuro.
 
-BoaVista -- Roraima-- Brasil-- ALEna Internet: www.al:rr:leg:bt
+III - aprendizado com foco no aperfeiçoamento de uma pessoa consciente e atuante, capaz de promover atitudes éticas, ter responsabilidade social, obter conscientização política, bem como agir preventivamente ao não envolvimento com atos delituosos.
 
-@W á
+**Art. 5°** O programa também incluirá:
 
-ASSEMBLEIA LEGISLATIVA DO ESTADO DE RO]IAIMA
+Praça do Centro Cívico n° 202 - Centro -CEP 69.309-380
 
-1 - mentorias: estabelecimento de um programa de inentoria em que j ovens possam ser m Roraima As el tbieiaLi4ist3t»a
+LEGIRLATNA
 
-orientados por proHlssionais experientes em suas áreas de interesse. 11- rede de apoio: criação de uma rede de apoio em que os jovens possam se conectar e trocar experiências,promovendo um sensode comunidade. 111- avaliação contínua: implementação de um sistema de avaliaçlão contínua para monitorar o progresso dos participantes e adaptar as atividades confomle necessário.
+ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA il Roraima
 
-Art. 6' O programa Escuta deverá assegurar a inclusão de jovens de diferentes etnias, gêneros, orientações sexuais e com deficiência, garantindo que suas vozes e necessidades soam ouvidas e atendidas.
+I - mentorias: estabelecimento de um programa de mentoria em que jovens possam ser orientados por profissionais experientes em suas áreas de interesse.
 
-Art. 7' Será criado um Comité Consultivo formado por jovens representantes, educadores e especialistas, com a finalidade de: 1 - contribuir para a elaboração do conteúdo das atividades. 11- avaliar a eÊlcácia do programa e propor melhorias. 111- facilitar a comunicação entre a Assembleia Legislativa e os jove:ns do estado.
+II - rede de apoio: criação de uma rede de apoio em que os jovens possam se conectar e trocar experiências, promovendo um senso de comunidade.
 
-Art. 8' O programa poderá estabelecerparcerias com escolas e instlltuições de ensino para integrar suas atividades ao currículo escolar, permitindo que os jovens tenham acessoa essasoportunidades como parte de sua fomlação.
+III - avaliação contínua: implementação de um sistema de avaliação contínua para monitorar o progresso dos participantes e adaptar as atividades conforme necessário.
 
-Art. 9' O programa incentivará o uso de tecnologias digitais para a realização de atividades, como webinars e platafomlas online, permitindo o acessoa um número maior de jovens, especialmente aqueles em áreas remotas.
+**Art. 6°** O programa Escuta deverá assegurar a inclusão de jovens de diferentes etnias, gêneros, orientações sexuais e com deficiência, garantindo que suas vozes e necessidades sejam ouvidas e atendidas.
 
-**Art. 10.** Serão promovidas campanhas de conscientização sobre a importância da participação juvenil na política e na sociedade, utilizando médias sociais e: outros canais de comunicação.
+**Art. 7º** Será criado um Comitê Consultivo formado por jovens representantes, educadores e especialistas, com a finalidade de:
 
-**Art. 11.** 0 Poder Legislativo Estadual, em razão de eventual necessidadevisando um melhor resultado na execução dos trabalhos do programa Escuta, poderá ülrmar convênios ou parceria com órgãos públicos ou entidades da iniciativa privada.
+I - contribuir para a elaboração do conteúdo das atividades.
 
-**Art. 12.** Os casos omissos serão resolvidos por ato da Mesa Direto:ra da Alerr, que é autorizada a editar aros, caso necessário, para tomar eülcaz a presente resolu(;ão.
+II - avaliar a eficácia do programa e propor melhorias.
 
-**Art. 13.** As despesasresultantes da ap'ligação desta resolução legislativa correrão à conta das dotações consignadas no orçamento da Assembleia Legislativa do Estado de Roraima
+III - facilitar a comunicação entre a Assembleia Legislativa e os jovens do estado.
 
-**Art. 14.** Esta resolução legislativa entra em vigor na data de sua publlicação
+**Art. 8°** O programa poderá estabelecer parcerias com escolas e instituições de ensino para integrar suas atividades ao currículo escolar, permitindo que os jovens tenham acesso a essas oportunidades como parte de sua formação.
 
-f'alácio Antõnio Marfins, 27 de agosto de 2024
+**Art. 9°** O programa incentivará o uso de tecnologias digitais para a realização de atividades, como webinars e plataformas online, permitindo o acesso a um número maior de jovens, especialmente aqueles em áreas remotas.
 
-Praça do Centro Cívico ng 202 - Centro - Fone {95) 4009-5602 -- CEP69.309-3810 BoaVista -- Roraima-- Brasil-- ALEna Internet: www.al.rr.leg.br
+**Art. 10.** Serão promovidas campanhas de conscientização sobre a importância da participação juvenil na política e na sociedade, utilizando mídias sociais e outros canais de comunicação.
+
+**Art. 11.** O Poder Legislativo Estadual, em razão de eventual necessidade visando um melhor resultado na execução dos trabalhos do programa Escuta, poderá firmar convênios ou parceria com órgãos públicos ou entidades da iniciativa privada.
+
+**Art. 12.** Os casos omissos serão resolvidos por ato da Mesa Diretora da Alerr, que é autorizada a editar atos, caso necessário, para tornar eficaz a presente resolução.
+
+**Art. 13.** As despesas resultantes da aplicação desta resolução legislativa correrão à conta das dotações consignadas no orçamento da Assembleia Legislativa do Estado de Roraima.
+
+**Art. 14.** Esta resolução legislativa entra em vigor na data de sua publicação.
+
+Palácio Antônio Martins, 27 de agosto de 2024.
+
+Deputado Estatal SOLDADO SAMPAIO Presidente da Assemblei Legislativa do Estado de Roraima
+
+Praça do Centro Cívico n° 202 - Centro - Fone (95) 4009-5602 - CEP 69.309-380

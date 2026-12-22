@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 22, de 23 de janeiro de 1998
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 REPUBLICAÇÃO DA LEI COMPLEMENTAR N°022/98, EM VIRTUDE DE IMPRECISÃO NA PUBLICAÇÃO ANTERIOR.
 
 "Altera a Lei Complementar n° 002, de 22.09.93, que instituiu o Código de Organização Judiciária do Estado de Roraima, e dá outras providências."

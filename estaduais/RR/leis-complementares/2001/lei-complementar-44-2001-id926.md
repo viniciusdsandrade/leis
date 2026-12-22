@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 44, de 18 de outubro de 2001
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA "Amazonia: Patrimonio dos Brasileiros"
 
 LEI COMPLEMENTAR N° 044 DE 18 DE OUTUBRO DE 2001

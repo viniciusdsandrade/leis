@@ -13,6 +13,8 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 12, de 15 de abril de 2025
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 @ yK ASSEMBLEIA i.EGisi.Alva DO ESTADO DE nORAiMA jji:iil=:=!alma
 
 DECRETOLEGISLATIVO N.012/2025

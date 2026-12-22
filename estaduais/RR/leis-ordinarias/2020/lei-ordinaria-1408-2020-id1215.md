@@ -13,26 +13,34 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 1.408, de 03 de junho de 2020
 
-ASSEM13] .EIA l.EGIST-ATAVA Do ESTADO [)F RORATM:A üuazõnia: Patrinlõni{) tios Brasil DE RORAllqA
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI N' 1.408, DE 3 DE JUNHO DE 2020
+LEI N° 1.408, DE 3 DE JUNHO DE 2020
 
 Fica o Poder Executivo autorizado a instituir o aluguel social e definir critérios para sua concessão a mulheres vítimas de violência doméstica.
 
-O PRESIDENTEDA ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA prom t,ilga
+O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA promulga:
 
-Art. I' Fica o Poder Executivo autorizado a instituir o aluguel social como um instrumentoda política pública estadualde assistência social, com a finalidade de resguardar provisoriamente o direito à moradia de mulheres vítimas de violência doméstica em extrema situação de \ ulnerabilidade.
+**Art. 1°** Fica o Poder Executivo autorizado a instituir o aluguel social como um instrumento da política pública estadual de assistência social, com a finalidade de resguardar provisoriamente o direito à moradia de mulheres vítimas de violência doméstica em extrema situação de vulnerabilidade.
 
-Art. 2' O auxí]io de que trata o art. ]' será concedido às mulheres que se enquadremnos seguintes critérios
+**Art. 2°** O auxílio de que trata o art. 1º será concedido às mulheres que se enquadrem nos seguintes critérios:
 
-1- mulher atendida por medida protetiva prevista na Lei Federal n' 11.340, de 7 de agosto de 2006 -- Lei Mana da Penha; 11- mulher que for obrigada pelas circunstâncias a abandonar o lar em razão de reiteradas ações de violência que venham a tornar insuportável a vida em comum e que esteja colocando em risco a vida da mulher; e
+I - mulher atendida por medida protetiva prevista na Lei Federal n° 11.340, de 7 de agosto de 2006 - Lei Maria da Penha;
 
-111- que comprovem hipossuficiência económica para fazerjus ao beneficio.
+II - mulher que for obrigada pelas circunstâncias a abandonar o lar em razão de reiteradas ações de violência que venham a tornar insuportável a vida em comum e que esteja colocando em risco a vida da mulher; e
 
-Art. 3' O benefício de que trata o ccWU/do artigo ]' terá valor correspondenteà metadedo salário mínimo vigente e será concedido por 12(dizes) meses, prorrogável por água! período
+III - que comprovem hipossuficiência econômica para fazer jus ao benefício.
 
-Art. 4' As despesas resultantes da aplicação da presente Lei correrão à conta dos recursos provenientesdo Fundo Estadual de Assistência Social, ficando o Poder Executivo autorizado a abrir créditos suplementares.
+**Art. 3°** O benefício de que trata o caput do artigo 1º terá valor correspondente à metade do salário mínimo vigente e será concedido por 12 (dozes) meses, prorrogável por igual período.
 
-Art. 5' Esta Lei entra em vigor na data da sua publicação
+**Art. 4°** As despesas resultantes da aplicação da presente Lei correrão à conta dos recursos provenientes do Fundo Estadual de Assistência Social, ficando o Poder Executivo autorizado a abrir créditos suplementares.
 
-Praçado Centro Cívico, 202 -- Centro -- Fome(95) 3623-1395 -- Telefax: (95) 3623-3623 CI IP: 69.301-380 - 13oaVista -- Roraima - Brasil - ALE-RR na internet: www.al.rr.aov.br
+**Art. 5°** Esta Lei entra em vigor na data da sua publicação.
+
+Palácio Antônio Augusto Martins, 3 de junho de 2020.
+
+Deputado Estadual JAUSER RENTER
+
+Presidente da Assembleia Legislativa do Estado de Roraima
+
+Praça do Centro Cívico, 202 - Centro - Fone (95) 3623-1395 - Telefax: (95) 3623-3623 CEP: 69.301-380 - Boa Vista - Roraima - Brasil - ALE-RR na internet: www.al.rr.gov.br

@@ -13,20 +13,28 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 19, de 09 de junho de 2026
 
-ASSEMBLEIA LEGISLATIVA DO ESTADODE RORAIM Roraima «M AssembleiaLegislatin F9d«
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-DECRETOLEGISLATIVON.19/2026
+Roraima
+
+ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA Assembleia Legislativa
+
+DECRETO LEGISLATIVO N. 19/2026
 
 Concede a Comenda Orgulho de Roraima ao senhor Natanael Vieira.
 
-A ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA faz saberque o Plenário aprovou e eu, presidente da Assembleia Legislativa, promulgo o seguinte decreto legislativo
+A ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA faz saber que o Plenário aprovou e eu, presidente da Assembleia Legislativa, promulgo o seguinte decreto legislativo:
 
-Art. I' Fica concedida a Comenda Orgulho de Roraima ao Senhor Natanael Vieira nos termos da Resolução Legislativa n' 010, de 08 de abril de 2009.
+**Art. 1º** Fica concedida a Comenda Orgulho de Roraima ao Senhor Natanael Vieira, nos termos da Resolução Legislativa n° 010, de 08 de abril de 2009.
 
-Art. 2' A Mesa Diretora adotará as providências necessáriasà realização de Sessão Especial para entrega da comenda constante do presente instrumento normativo
+**Art. 2°** A Mesa Diretora adotará as providências necessárias à realização de Sessão Especial para entrega da comenda constante do presente instrumento normativo.
 
-Art. 3' Este Decreto Legislativo entra em vigor na data de sua publicação
+**Art. 3°** Este Decreto Legislativo entra em vigor na data de sua publicação.
 
-Palácio Antânio Augusto Martins, 09 de:junho de 2026
+Palácio Antônio Augusto Martins, 09 de junho de 2026.
 
-Praça do Centro Cívico, 202 Centro- CEP 69301-380 -- 13oaVista -- Roraima Brasil. Fonc(95) 4.009-5500/5501 ALE-RR na intcmet: httDs://al.rr.lee.br/.
+d& Estadual JORGE EVERTON|
+
+Presidente em da Assembleia Legislativa do Estado de Roraima
+
+Praça do Centro Cívico, 202 - Centro - CEP 69301-380 - Boa Vista - Roraima - Brasil. Fone (95) 4009-5500/5501. ALE-RR na internet: https://al.rr.leg.br/.

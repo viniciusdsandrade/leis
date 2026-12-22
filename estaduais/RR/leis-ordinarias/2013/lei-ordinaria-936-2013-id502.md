@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 936, de 03 de dezembro de 2013
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 ':?: lltlA LE6iaM/ mm 84-DEZ-2813 12:23 983456 1/2
 
 LEIN0 936 DE 3 DE DEZEMBRO DE 2013.

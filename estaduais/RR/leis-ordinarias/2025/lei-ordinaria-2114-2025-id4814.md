@@ -13,30 +13,42 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.114, de 24 de fevereiro de 2025
 
-Estado de Roraima "Amazânia: património dos brasileiros"
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI Ne 2.114, DE 24 DE FEVEREIRODE 2025
+Estado de Roraima
 
-Institui o Día Estadual do Tuxaua no estado de Roraima
+"Amazônia: patrimônio dos brasileiros"
 
-O GOVERNADORDO ESTADO DERORAIMA: Faço saber que a Assembleia Legislativaaprovou e eu sanciono a seguinte Lei:
+LEI Nº 2.114, DE 24 DE FEVEREIRO DE 2025.
 
-Art. la Fica instituído o Dia Estadual do Tuxaua. a ser comemorado anualmente no dia 09 de fevereiro, em todo o território do estado de f\oraima.
+Institui o Dia Estadual do Tuxaua no estado de Roraima.
 
-Art. 2g O Dia Estadual do Tuxaua passa a integrar o C.alendárioOficial de Eventos do estado de Roraíma.
+O GOVERNADOR DO ESTADO DE RORAIMA:
 
-Art. 3e Será promovida e apoiada atividades educativas, culturais e comemorativas para marcar o Dia Estadual do Tuxaua, com o objetivo de valorizar a liderança tradicional indígenae sua importância para a preservação das culturas e das comunidades indígenas no estado de Roraima.
+Faço saber que a Assembleia Legislativa aprovou e eu sanciono a seguinte Lei:
 
-Art. 4P Esta lei entra em vigor na data de sua publicação
+**Art. 1º** Fica instituído o Dia Estadual do Tuxaua, a ser comemorado anualmente no dia 09 de fevereiro, em todo o território do estado de Roraima.
 
-Palácio Senador Hélio Campos/RR, 24 de fevereiro de 2C)25
+**Art. 2º** O Dia Estadual do Tuxaua passa a integrar o Calendário Oficial de Eventos do estado de Roraima.
 
-(assinatura eletrânica) ANTONIO DENARIUM Governador do Estado de Roraima
+**Art. 3º** Será promovida e apoiada atividades educativas, culturais e comemorativas para marcar o Dia Estadual do Tuxaua, com o objetivo de valorizar a liderança tradicional indígena e sua importância para a preservação das culturas e das comunidades indígenas no estado de Roraima.
 
-Documento assinado eletronicamente por Antonio Denarium, Governador do Estado de Roraima, em 24/02/2025,às 20:17, conforme Art. 59, Xlll, "b", do Decreto Ne 27.971-E/2019.
+**Art. 4º** Esta lei entra em vigor na data de sua publicação.
 
-W A autenticidade do documento pode ser conferida no endereç.o informando o códiçjo verificador 16411635 e o código CRC E0882551. '
+Palácio Senador Hélio Campos/RR, 24 de fevereiro de 2025.
 
-13101.000032 9/2025.96 16459636v2
+(assinatura eletrônica) ANTONIO DENARIUM
 
-Lei Ordinária CASA CIVIL/DATL/LEGl$LATlyO 1645963$ $El]3101.Q000329/2025.96/pg.l
+Governador do Estado de Roraima
+
+sei. Documento assinado eletronicamente por Antonio
+
+Denarium, Governador do Estado de Roraima, em 24/02/2025, às assinatura eletronica
+
+20:17, conforme Art. 5º, XIII, "b", do Decreto Nº 27.971-E/2019.
+
+A autenticidade do documento pode ser conferida no endereço https://sei.rr.gov.br/autenticar informando o código verificador 16411635 e o código CRC E0882551.
+
+13101.0000329/2025.96 16459636v2
+
+Lei Ordinária CASA CIVIL/DATL/LEGISLATIVO 16459636 SEI 13101.0000329/2025.98 / pg. 1

@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 1.496, de 09 de agosto de 2021
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 09/08/2021 SEI/GRR - 2617927 - Lei Ordinária
 
 ASSEM8LEtA LllGl$LAI'l\« OE RORAiMA SUPERINTENDE FJCI.ALEGISLATIVA PROTOCOLOLEGISLATIVO Recebido ©ru ].i.Q&J.2,0..Zf Estado de Roraima ';Da-;;s"""' 'Alnazõl'tia: patrintõytio dos brasileiros" qn WHwinzi4'z+pqau»+pRsnqp4wip+mm»in nqr w pw çpBHvpr» n 4i P e n B eeünHbõllpÜõàí -p pnAà4nbba

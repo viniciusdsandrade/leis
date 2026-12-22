@@ -13,38 +13,46 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 52, de 13 de agosto de 2024
 
-@ gK ASSEmBI.EiA LEGiSI,ATAVA DO ESTADO nE RORAiMA 18:ii j3oraima
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-DECRETOLEGISLATIVON.052/2024
+ASSEMBIEMA LECISLATIVYA DO ESTADO DE RORAMA E Roraima
+
+DECRETO LEGISLATIVO N. 052/2024
 
 Concede a Comenda Orgulho de Roraima às pessoas elencadas em homenagem ao Dia do Nutricionista.
 
-A ASSEMBLEIALEGISLATIVA DO ESTADODE RORAIMA faz saberqueo Plenário aprovou e eu, Presidenteda Assembleia Legislativa, promulgo cpseguinte decreto legislativo: Art. I' Fica concedida a Comenda Orgulho de Roraima, aos proHisslonaisda nutrição listados a seguir:
+A ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA faz saber que o Plenário aprovou e eu, Presidente da Assembleia Legislativa, promulgo o seguinte decreto legislativo:
 
-1 - Tanta da Silvo Nascimento;
+**Art. 1°** Fica concedida a Comenda Orgulho de Roraima, aos profissionais da nutrição, listados a seguir:
 
-ll - lgor da Costa Velar de Araújo;
+I - Talita da Silva Nascimento;
 
-111- Yasmin de Almeida Pirex;
+II - Igor da Costa Vilar de Araújo;
+
+III - Yasmin de Almeida Pires;
 
 IV - Emanuelle Corrêa Leal;
 
-V - Ana Cláudia Morais Alexandre;
+V - Ana Cláudia Moraes Alexandre;
 
-VI - Flávia Fernandez Marquei Rodrigues;
+VI - Flávia Fernandez Marques Rodrigues;
 
-Vll - Deuzirlene LamaJansenBerardinelli;
+VII - Deuzirlene Lima Jansen Berardinelli;
 
-Vlll - Katianne Parente Mirando Hirschle;
+VIII - Katianne Parente Miranda Hirschle;
 
-IX - Luz Marina Wanderley de Melão, e
+IX - Luz Marina Wanderley de Mello, e
 
 X - Gabrielle de Souza Rocha.
 
-Art. 2' A Mesa Diretora adotará as providências necessáriasparEIa realização de SessãoEspecial para entrega da comenda constante do presente instrumento ]lormativo.
+**Art. 2°** A Mesa Diretora adotará as providências necessárias para a realização de Sessão Especial para entrega da comenda constante do presente instrumento normativo.
 
-Art. 3' Este decreto legislativo entra em vigor na data de sua publicaç:ão
+**Art. 3°** Este decreto legislativo entra em vigor na data de sua publicação.
 
-Palácio Antânio Augusto Martins, 13 de agosto de 2024
+Palácio Antônio Augusto Martins, 13 de agosto de 2024.
 
-Praçado CentroCívico,202 ;;i;:5500/5501
+Deputado Estacial SOLDADO SAMPAIO
+
+Presidente da Assembleia Legislativa do Estado de Roraima
+
+Praça do Centro Cívico, 202 - Centro - CEP 69301-380 - Boa Vista - Roraima - Brasil. Fone (95) 4009-5500/5501. ALE-RR na internet: https://al.rr.leg.br/

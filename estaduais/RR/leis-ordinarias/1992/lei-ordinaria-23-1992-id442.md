@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 23, de 21 de dezembro de 1992
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 GOVERNO DO ESTADO DE nORAIMA
 
 LEI NS 023 DE 21 DE DEZEMBRO DE 1992
@@ -47,7 +49,7 @@ b) - a arrecadação estimada de multas pelo Estado;
 
 c) - as transferências estimadas, provenientes do Fundo de Participação dos Estados - FPE.
 
-**Art. 32** - Os recursos do FUNDER serão aplicados com a interveniência do Banco do Estado de Roraima S/A, assegurados no mínimo 50% (cinqüenta) por cento dos recursos totais para o finan ciamento das atividades e investimentos industriais, agroindustriais agropecuários e turísticos de micro, pequenas empresas e de agentes autônomos, mediante incentivo financeiro, nas seguintes modalidades:
+**Art. 3º** - Os recursos do FUNDER serão aplicados com a interveniência do Banco do Estado de Roraima S/A, assegurados no mínimo 50% (cinqüenta) por cento dos recursos totais para o finan ciamento das atividades e investimentos industriais, agroindustriais agropecuários e turísticos de micro, pequenas empresas e de agentes autônomos, mediante incentivo financeiro, nas seguintes modalidades:
 
 I - redução de encargos decorrentes de emprésti - mos para investimentos fixos, concedidos por outros fundos e li nhas de créditos administrados pelo Banco do Estado de Roraima S/A;
 
@@ -65,7 +67,7 @@ xas, e comissão de permanência.
 
 **§ 42** - a empresa tomadora de recursos do FUNDER que atrasar, por mais de 6 (seis) meses, o recolhimento do ICMS, ou que infringir as leis fiscais e tributárias municipais, estaduais ou fe derais poderá, automaticamente, os benefícios assegurados por esta Lei, sem prejuízo das sanções legais cabíveis.
 
-**Art. 42** - a análise de viabilidade do projeto que se abilitar a receber recursos do FUNDER e a definição do incentivo
+**Art. 4º** - a análise de viabilidade do projeto que se abilitar a receber recursos do FUNDER e a definição do incentivo
 
 financeiro a ser concedido competem ao Grupo de Estudos e Análi se Técnica - GEAT, órgão integrante da Secretaria Executiva do FUNDER.
 

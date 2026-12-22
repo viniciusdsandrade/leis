@@ -13,48 +13,60 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 1.346, de 04 de novembro de 2019
 
-GOV l;ltNO DE ROGAI NIl\ Amazõrtfa:Patdmõnio dos Bmsiteims
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-i,EI N" \.3qK DE aq DE NOVEla'IBRODE201P.
+"Amazônia: Património dos Brasileiros"
 
-Institui, no âmbito do Estado de Roraima, o Dia Estadual de Combate ao Feminicídio, a Semana Estadual dc Combate ao Feminicídio e dá outras providências.
+LEIN" 1.346 DE 04 DE NOVEMBRO DE 2019.
 
-O GOVERNADOR DO ESTADO DE RORJ\IMA, baço saber que a Assembleia Legislativa do Estado de Roraima aprovou e eu sanciona a seguinteLei
+Institui, no âmbito do Estado de Roraima, o Dia Estadual de Combate ao Feminicídio, a Semana Estadual de Combate Feminicídio e dá outras providências.
 
-Art. I' Ficam instituídos, no âmbito do Estado de Rorahna, o Dia Estadual de CoMbaQ ao Feininicídio e a Semana Estadual de Combate ao I''eminicídio, a serem çomeinorados anualmenjê
+O GOVERNADOR DO ESTADO DE RORAIMA, Faço saber que a Assembleia Legislativa do Estado de Roraima aprovou e eu sanciono a seguinte Lei:
 
-no dia 9 de março. g
+**Art. 1°** Ficam instituídos, no âmbito do Estado de Roraima, o Dia Estadual de Combate ao Feminicídio e a Semana Estadual de Combate ao Feminicídio, a serem comemorados anualmente no dia 9 de março.
 
-Parágrafo único- A data escolhidapara o Dia Estadual de Combate ao Feininiçíd@ refere-scao ditaem quc fai sancionadaa Lei do Feminicídio. $ Z
+**Parágrafo único.** A data escolhida para o Dia Estadual de Combate ao Feminicidig refere-se ao dia em que foi sancionada a Lei do Feminicídio.
 
-Art. 2" A daU tem como oUetivo scnsibilizur e conscientizaí a sociedade sobre a violência sofrida pelas mulheres, que ]nuitas das vezes leva à malte violenta (feminiçídic}), divulgar os serviços e os mecanismoslegais dc proteção à mulher em situação de violência e as faenas c$ denúncia.$
+**Art. 2°** A data tem como objetivo sensibilizar e conscientizar a socidade sobre a violência sofrida pelas mulheres, que muitas das vezes leva à morte violenta (feminicídio), divulgar os serviços e os mecanismos legais de proteção à mulher em situação de violência e as formas 4
 
-**Parágrafo único.** Para dar transparência c visibilidadeà sociedadecom respeitoâ situação íática do Estado, deverão os órgãos de Segwança Pública do Estado, em relêrida data divulgar dados de violência contra a mulher rcgistrados no Estado.
+**Parágrafo único.** Para dar transparência e visibilidade a sociedade com respeito situação fática do Estado, deverão os Orgãos de Segurança Pública do Estado, em referida date divulgar dados de violência contra a mulher registrados no Estado.
 
-/\rt. 3' Na semana que compreende a data a que se refêrc o art. I' desta Lei, serão
+**Art. 3°** Na semana que compreende a data a que se refere o art. 1º desta Lei, serão realizadas ações de mobilização, palestras, panfletagens, eventos e debates, visando a discutir o feminicídio como maior violação dos direitos humanos contra mulheres.
 
-realizadas ações de mobilização, palestras, punfletagens, eventos c debates, visando a discutir o feininicídio como maior violação dos direitos humanos contra mulheres.
+**Art. 4°** O Organismo Estadual de Políticas para Mulheres ficará responsável pela realização das atividades previstas no artigo anterior, devendo fazê-las de forma articulada com os Organismos Municipais de Políticas para Mulheres, podendo firmar Parcerias-e Convênios com
 
-Art. 4' 0 0rgmismo Estadual dc Políticas para Mulheres lIGará nsponsáve.l pela realizaçãodas atividades prevista no artigo interior, devendoíàzê-las dc fomla articuladacom os Orgutismos Municipais de Po[íticas para ["]u]heres,podendo firma:,]::E!!bsa Convêiyos çom
+Palácio Senador Hélio Campos
 
-Palácio Senador llélio Campo: \
+Praça do Centro Civico s/o" - CEP: 69.301-380 -Boa Vista-RR - Brasil
 
-Prtlçüdo CentroCl\ ico ü'n'- CEP: 69.301-38D -BoaVisa.RR - Bmsi] E-mail.:gabinctc @gübgov.rr.gov-br FonnFax; (95) 21217930/ 212] 7932
+E-mail.:gabincto@ygabgov.r.gov.br Fonc/Fax: (95) 21217930 / 21217932
 
-CO\TERNO DE ltO RAINHA Amazõ»i : Patdmàntodos Bnstteiros
+"Amazônia: Patrimônio dos Brasileiros"
 
-Instituições Governamentais e Não Gov'emamenlais, Empnsas Públicas e Püvadas, Movimentos Sociais, Conselhos de Direitos e Conselhos de Classe
+Instituições Governamentais e Não Governamentais, Empresas Públicas e Privadas, Movimentos
 
-Art. 5" O Dia Estadualde Combate ao b'cminicídioe a SemanaEstadualde Combate ao Fcminicídio, serão incluídos no Calendário Oficial de Eventos do Estado de Raraima.
+Sociais, Conselhos de Direitos e Conselhos de Classe.
 
-Art. 6' As despesas deçorKntes da aplicação dessa Lci correrão à conta dc dotações
+**Art. 5º** O Dia Estadual de Combate ao Feminicídio e a Semana Estadual de Combate
 
-próprias, suplementadas, se necessário, devendo os orçamentos alturas destinarem recursos paria seu fiel cumprimento
+ao Feminicidio, serão incluídos no Calendário Oficial de Eventos do Estado de Roraima.
 
-Art. 7' Esta Lei entoaejn vigor na data de sua publicação
+**Art. 6°** As despesas decorrentes da aplicação dessa Lei correrão à conta de dotações
 
-Palácio Senador Hélio Campos, çsx\ de novembro de 2019
+próprias, suplementadas, se necessário, devendo os orçamentos futuros destinarem recursos para seu
 
-ANTONIO DENARltWt Govemadordo Estadode Roraima
+fiel cumprimento.
 
-Palácio Senador Hélio CH aipos I'raça dQ Ccni\} Cívico s.'n' - CEP: 69.30 1-380-Boa Vista-llR BHüsil E.mdl-:gtibinçte @Babgov-rr.gov.br Fonõ'Fax:(95) 21217930/2]217932
+**Art. 7º** Esta Lei entra em vigor na data de sua publicação.
+
+Palácio Senador Hélio Campos, o de novembro de 2019.
+
+ANTONIO DENARIUM
+
+Governador do Estado de Roraima
+
+Palácio Senador Hélio Campos
+
+Praça do Centro Civico sin° - CEP: 69.301-380 -Boa Vista-RR - Brasil
+
+i-mail. gabinete @@gabgov.rr.gov.b Fone/Fax: (95) 21217930/ 2121793

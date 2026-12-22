@@ -13,50 +13,62 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.002, de 02 de julho de 2024
 
-Estado de Roraima 'Amazâttia: património dos brasileiros"
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI N' 2.002, DE 2 DE JULllO DE 2024
+02/07/2024, 23:11 SEI/GRR - 13496864 - Lei Ordinária
 
-Cria o Selo de responsabilidadesocial EmpresaSemAssédio, que objetivo estimular boas práticas empresariais para coibia e prevenir casos de assédio c importunação sexual.
+Estado de Roraima
 
-O GOVERNADOR DO ESTADO DE ROjiAIMA Faço saber que a Assembleia Legislativa aprovou e eu sanciono a seguinte Lei
+"Amazônia: patrimônio dos brasileiros"
 
-Art. I' Fica instituído o Selo de ResponsabilidadeSocial denonainadoEmpresa Sem Assédio, que poderá ser concedido às entidades sociais, empresas,entidades governamentaise outras instituições que atuarem em parceria com o Estado, visando promover boas práticas no ambiente de trabalho para o fomento da segurançalaboral coibindo e prevenindo casosde as!;édioe importunação sexual X
+LEI N° 2.002, DE 2 DE JULHO DE 2024.
 
-**Parágrafo único.** VET.ADO
+Cria o Selo de responsabilidade social Empresa Sem Assédio, que objetiva estimular boas práticas empresariais para coibir e prevenir casos de assédio e importunação sexual
 
-Art. 2' Para os üms desta Lei, considera-se prática de assédio e impcprtunaçãosexual
+O GOVERNADOR DO ESTADO DE RORAIMA:
 
-l as condutas tipiHtcadas nos artigos 215, 215-A e 216 do Decreto Lei n' 2.848/1940 (Código Penal);
+Faço saber que a Assembleia Legislativa aprovou e eu sanciono a seguinte Lei:
 
-11- condutastipificadase vedadaspelo Ministério do Trabalhoe Previdênciae seus respectivos Conselhos e órgãos Colegiados bem como pela sua Comissão Tripartite Paritária Pemianente (CTPP)
+**Art. 1º** Fica instituído o Selo de Responsabilidade Social denominado Empresa Sem Assédio, que poderá ser concedido às entidades sociais, empresas, entidades governamentais e outras instituições que atuarem em parceria com o Estado, visando promover boas práticas no ambiente de trabalho para o fomento da segurança laboral coibindo e prevenindo casos de assédio e importunação sexual.
 
-Art. 3' Para receber o selo serão consideradas relevantes às ações de
+**Parágrafo único.** VETADO.
 
-1 - coordenaçãoe elaboraçãode Código de Ética e Conduta ou ;aâm, para que sejam incluídas regras de conduta a respeito do assédio sexual e importunação sexual na.snormas intimas da empresa, com ampla divulgação do seu conteúdo aos empregados e às empregadas;
+**Art. 2°** Para os fins desta Lei, considera-se prática de assédio e importunação sexual:
 
-11 - fixação de procedimentos para recebimento e acompanhamentode denúncias, para apuração dos fatos e, quando for o caso, para aplicação de sanções administrativas aos responsáveis diretos e indiretos pelos fitos de assédiosexual e importunação sexual;
+I - as condutas tipificadas nos artigos 215, 215-A e 216 do Decreto Lei n° 2.848/1940 (Código Penal);
 
-111- desenvolvimento ou apoio ao desenvolvimento de ações de ca.pacitação e fomaação em metodologias aplicáveis de orientação e de sensibilização dos empregados e das empregadasde todos os níveis hierárquicos da empresa, fomentando o debate sobre o assédio sexual e importunação sexual.
+II - condutas tipificadas e vedadas pelo Ministério do Trabalho e Previdência e seus respectivos Conselhos e Orgãos Colegiados bem como pela sua Comissão Tripartite Paritária Permanente (CTPP).
 
-https://sei.rr.gov.br/sei/controlador.php?acao=documento.imprimiLweb&acao.origem=a rvore.visualizar&iddocumento::148751 34&i nfrasistem . 1/2
+**Art. 3°** Para receber o selo serão consideradas relevantes às ações de:
 
-**Parágrafo único.** As empresasque se habilitam para o recebimento do selo de que trata esta lei deverão prestar contas semestralmente quanto ao atendimento dos requisitos p:revistos.
+I - coordenação e elaboração de Código de Ética e Conduta ou afim, para que sejam incluídas regras de conduta a respeito do assédio sexual e importunação sexual nas normas internas da empresa, com ampla divulgação do seu conteúdo aos empregados e às empregadas;
 
-An.4'VETADO
+II - fixação de procedimentos para recebimento e acompanhamento de denúncias, para apuração dos fatos e, quando for o caso, para aplicação de sanções administrativas aos responsáveis diretos e indiretos pelos atos de assédio sexual e importunação sexual;
 
-Art. 5' As pessoasjurídicas quevierem a descumprir ou não pemianeceremcom a prática das ações destacadasno artigo 3' perderão mediante processo administrativo o selo.
+III - desenvolvimento ou apoio ao desenvolvimento de ações de capacitação e formação em metodologias aplicáveis de orientação e de sensibilização dos empregados e das empregadas de todos os níveis hierárquicos da empresa, fomentando o debate sobre o assédio sexual e importunação sexual.
 
-Art. 6' Esta Lei entra em vigor na data de suapublicação oficial
+https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=14875134&infra\_sistem. 1/2 - 02/07/2024, 23:11 SEI/GRR - 13496864 - Lei Ordinária
 
-Palácio Senador Hélio Campos/RR, 2 de julho de 2024
+**Parágrafo único.** As empresas que se habilitem para o recebimento do selo de que trata esta lei deverão prestar contas semestralmente quanto ao atendimento dos requisitos previstos.
 
-(assinatura eletr6nica) ANTONIO DENARIUM Govemador do Estado de Roraima
+**Art. 4°** VETADO.
 
-Documento assinado eletronicamente por Antonio Denarium, Governador do Estado de Roraima, em 02/07/2024, às 22:08, confomie Art. 5', Xlll, "b", do Deck-etoN' 27.971- E/2019
+**Art. 5º** As pessoas jurídicas que vierem a descumprir ou não permanecerem com a prática das ações destacadas no artigo 3º perderão mediante processo administrativo o selo.
 
-A autenticidade do documento pode ser conferida no endereço1lglps;#sej:u:gev:bda1119n!!ÊU informando o código veriâicador 13452519 e o código CRC9B6BD613.
+**Art. 6°** Esta Lei entra em vigor na data de sua publicação oficial.
+
+Palácio Senador Hélio Campos/RR, 2 de julho de 2024.
+
+(assinatura eletrônica) ANTONIO DENARIUM
+
+Governador do Estado de Roraima
+
+sei! 8 Documento assinado eletronicamente por Antonio Denarium, Governador do Estado de
+
+Roraima, em 02/07/2024, às 22:08, conforme Art. 5°, XIII, "b", do Decreto N° 27.971- assinatura eletrónica E/2019.
+
+A autenticidade do documento pode ser conferida no endereço https://sei.rr. gov.br/autenticar informando o código verificador 13452519 e O código CRC 9B6BD613.
 
 13101.0001491/2024.41 13496864v2
 
-https://sei.rr.gov.br/sei/controlador.php?acao=documento.imprimia web&acao.origem=arvore.visualizar&id.documento::148751 34&infrasistem . 2/2
+https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=14875134&infra\_sistem... 2/2

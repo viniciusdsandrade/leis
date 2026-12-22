@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 1.198, de 24 de julho de 2017
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 LEI N° 1198DE 24 JULHO DE 2017.
 
 Dispõe sobre as Diretrizes Orçamentárias para o exercício de 2018, e dá outras providências.

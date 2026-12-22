@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 130, de 31 de maio de 1996
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 ESTADO OE RORAíàíA ASSEM8L. LEGÍSLATIVA \*. - JL\*.
 
 000534 uni .96.5\*14 GOVERNO DO ESTADO DE RORAIMA PROTOCOLO <S£f?AL.

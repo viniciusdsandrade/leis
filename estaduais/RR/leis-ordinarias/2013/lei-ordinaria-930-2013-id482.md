@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 930, de 29 de outubro de 2013
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 ASSEMBLÉIA LEGISLATIVA DO ESTADO DL RORAIMA •'Ama/unia: Patrimônio dos liraxileiroü • IP A For (a do Povo
 
 LEI N° 930, DE 29 DE OUTUBRO DE 2013.

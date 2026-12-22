@@ -13,26 +13,28 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 1.715, de 22 de julho de 2022
 
-a
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Roraima Assembleia Legislativa O Poderdo Povo
+Roraima Assembleia Legislativa
 
-LEI N' 1.715,DE 22 DE JULHO DE 2022
+- O poder do povo
+
+LEIN" 1.715, DE 22 DE JULHO DE 2022
 
 Institui a Semana Estadual de Conscientização sobre a Violência contra a Mulher nas escolas públicas do Estado de Roraima e dá outras providências.
 
-A ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA promulga
+A ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA promulga:
 
-Art. I' Fica instituída a SemanaEstadual de Conscientização sobre a Violência contra a Mulher nas escolas públicas do Estado de Roraima, a realizar-se, anualmente, na primeira semanade setembro.
+**Art. 1º** Fica instituída a Semana Estadual de Conscientização sobre a Violência contra a Mulher nas escolas públicas do Estado de Roraima, a realizar-se, anualmente, na primeira semana de setembro.
 
-Art. 2' A SemanaEstadualde Conscientizaçãosobre a Violência contra a Mulher passaa integrar o Calendário OHlcial de Datas e Eventos do Estado de Roraima.
+**Art. 2°** A Semana Estadual de Conscientização sobre a Violência contra a Mulher passa a integrar o Calendário Oficial de Datas e Eventos do Estado de Roraima.
 
-Art. 3' No período a que se refere o capa//,a Secretaria de Estado da Educação, em conjunto com as associaçõesde combate à violência contra a mulher, promoverá palestras, seminários, fóruns, works/zops, entre outros eventos, com o intuito de infom)ar a sociedade e a comunidade escolar a respeito da necessidadede prevenir, alertar e infomlar sobre toda sorte de violência contra a mulher.
+**Art. 3º** No período a que se refere o caput, a Secretaria de Estado da Educação, em conjunto com as associações de combate à violência contra a mulher, promoverá palestras, seminários, fóruns, workshops, entre outros eventos, com o intuito de informar a sociedade e a comunidade escolar a respeito da necessidade de prevenir, alertar e informar sobre toda sorte de violência contra a mulher.
 
-Art. 4' Para o efetivo cumprimento do disposto no artigo 3', a Secretaria de Estado da Educação poderá buscar parcerias com outras secretarias de governo, bem como com universidades e associações multidisciplinares envolvidas com o tema.
+**Art. 4º** Para o efetivo cumprimento do disposto no artigo 3°, a Secretaria de Estado da Educação poderá buscar parcerias com outras secretarias de governo, bem como com universidades e associações multidisciplinares envolvidas com o tema.
 
-Art. 5' Esta lei entra em vigor na data de suapublicação
+**Art. 5º** Esta lei entra em vigor na data de sua publicação.
 
-Palácio Antõnio Martins, 22 de julho de 2022
+Palácio Antônio Martins, 22 de julho de 2022.
 
-Praçado Centro Cívico, 202 Centro CEP69301-380 BoaVista Roraima Brasil. cone(95) 4009-5500/5501 ALE-RR na internet: httos://al.rr.lee.br/.
+Praça do Centro Cívico, 202 - Centro - CEP 69301-380 - Boa Vista - Roraima - Brasil. Fone (95) 4009-5500/5501. ALE-RR na internet: https://al.rr.leg.br/.

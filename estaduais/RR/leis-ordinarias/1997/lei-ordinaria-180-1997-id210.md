@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 180, de 25 de setembro de 1997
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 LEI N" 180 de 25 de setembro de 1997.
 
 "Autoriza o Poder Executivo a transformar o Banco do Estado de Roraima S/A - BANER, em Agência de Fomento do Estado de Roraima S/A - AFERR, e dá outras providências."

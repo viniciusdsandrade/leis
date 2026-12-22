@@ -14,20 +14,28 @@ baixado_em: 2026-10-20
 ---
 # Decreto Legislativo nº 65, de 22 de maio de 2023
 
-> Texto extraído da camada textual do PDF oficial; pode conter erros de reconhecimento. Confira o original indicado no cabeçalho.
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-.@ ãn ASSEMBLEIA LEGISLATIVA DO ESTADO DE ROjiAIMA H
+Roraima
 
-DECRETOLEGISLATIVON'065/2023 Ass
+ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA Assemblela Legislativa - o soda do Pon
 
-Dispõe sobre a indicação do nomii''jiãt'a ocupar o cargo de Conselheiro do Tribunal de Contas do Estado de de Roraima -- TCE/RR.
+DECRETO LEGISLATIVO N° 065/2023
 
-A ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA faz saber que o Plenário aprovou e eu, Presidente da Assembleia Legislativa, promulgo o seguinte Decreto Legislativo:
+Ass.
 
-Art. I' Fica escolhida a Senhora Simone Soares de Souza para o cargo de Conselheira do Tribunal de Contas do Estado de Roraima -- TCERR, nos termos do incisa ll do $2' do art. 46 da Constituição Estadual e dos ans. 268 a 272 do Regimento Interno desta Casa, em decorrência da aposentadoria do Senhor Conselheiro Henrique ManDeI Femandes Machado, confomie comunicado do Tribunal de Contas do Estado de Roraima por meio do Ofício n' 44/2023/GAPRE/PLENO-TCERR, lido em Sessão Ordinária da Assembleia Legislativa no dia 04 de abrilde 2023.
+Dispõe sobre a indicação do nome para ocupar o cargo de Conselheiro do Tribunal de Contas do Estado de Roraima . - TCE/RR.
 
-Art. 2' Este Decreto Legislativo entra em vigor na data de sua publicação
+= ' A ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA faz saber que o Plenário aprovou e eu, Presidente da Assembleia Legislativa, promulgo o seguinte Decreto Legislativo:
 
-Palácio Antânio Augusto Martins, 22 de maio de 2023
+**Art. 1°** Fica escolhida a Senhora Simone Soares de Souza para o cargo de Conselheira do Tribunal de Contas do Estado de Roraima - TCERR, nos termos do inciso II do §2° do art. 46 da Constituição Estadual e dos arts. 268 a 272 do Regimento Interno desta Casa, em decorrência da aposentadoria do Senhor Conselheiro Henrique Manoel Fernandes Machado, conforme comunicado do Tribunal de Contas do Estado de Roraima por meio do Ofício n° 44/2023/GAPRE/PLENO-TCERR, lido em Sessão Ordinária da Assembleia Legislativa no dia 04 de abril de 2023.
 
-Praça do Centro Cívico, 202Centro - CEP 69301-380 -- Boa Vista -- RoraimaBrasil. Fone(95) 4009-5500/5501 ALE-RR na intemet: httns://al.rr.lea.br/.
+**Art. 2°** Este Decreto Legislativo entra em vigor na data de sua publicação.
+
+Palácio Antônio Augusto Martins, 22 de maio de 2023.
+
+Deputado Estadual SOLDADO SAMPAIO
+
+Presidente da Assembleia Legislativa do Estado de Roraima
+
+Praça do Centro Cívico, 202 - Centro - CEP 69301-380 - Boa Vista - Roraima - Brasil. Fone (95) 4009-5500/5501. ALE-RR na internet: https://al.rr.leg.br/.

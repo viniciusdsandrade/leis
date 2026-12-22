@@ -13,42 +13,52 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 28, de 30 de maio de 2025
 
-@ qK ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAiMA gl':iÊ l:i) lma
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-DECRETOLEGISLATIVON.028/2025
+ASSEMELIA LEGISLATIYA DO ESTADO DE RORAM Roraima Roraima
+
+DECRETO LEGISLATIVO N. 028/2025
 
 Concede a Comenda História Viva de Roraima às pessoas que indica e dá outras providências.
 
-A ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMIA faz saberqueo Plenário aprovou e eu, presidente da Assembleia Legislativa, promulgo c} seguinte decreto legislativo: Art. I' Fica concedida a Comenda História Viva de Roraima, instituída pelo Decreto Legislativo n. 009, de 23 de novembro de 1999, às pessoasabaixo relacionadas, que atuaram ou atuam na imprensa roraimense, como forma de reconhecimento pela role unte contribuição dessespro6lssionais para a sociedade e o estado de Roraima:
+A ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA faz saber que o Plenário aprovou e eu, presidente da Assembleia Legislativa, promulgo o seguinte decreto legislativo:
 
-1 - Alfredo de Paula Maia;
+**Art. 1º** Fica concedida a Comenda História Viva de Roraima, instituída pelo Decreto Legislativo n. 009, de 23 de novembro de 1999, às pessoas abaixo relacionadas, que atuaram ou atuam na imprensa roraimense, como forma de reconhecimento pela relevante contribuição desses profissionais para a sociedade e o estado de Roraima:
 
-11- Benjamin Barbosa Monteiro;
+I - Alfredo de Paula Maia;
 
-111- Cyneida Menezes Correia;
+II - Benjamin Barbosa Monteiro;
 
-IV - Evandilson Alvos de Oliveira
+III - Cyneida Menezes Correia;
+
+IV - Evandilson Alves de Oliveira;
 
 V - Getúlio Alberto de Souza Cruz;
 
-VI - Joaquim Vigente de Arado Neto "Neto Arado"; Vll Manoel Ferrando SobresEstrella "Fumando Estrella"; Vll] - Paulo Thadeu Flanco das Neves;
+VI - Joaquim Vicente de Araújo Neto "Neto Araújo";
 
-IX - Platão Arantes Teixeira
+VII - Manoel Fernando Soares Estrella "Fernando Estrella";
 
-X - Plínio Vigente da Salva;
+VIII - Paulo Thadeu Franco das Neves;
 
-XI - Sebastião Carlos Cortez;
+IX - Platão Arantes Teixeira;
 
-Xll - Shirley Fátima Rodrigues;
+X - Plínio Vicente da Silva;
 
-Xlll - Taylor Nunes Pereira;
+XI - Sebastião Carlos Cortez;,
 
-XIV - Waldenildo Moitinho Bentos
+XII - Shirley Fátima Rodrigues;
 
-Art. 2' A Mesa Diretola adotará as providências necessáriasà realização de Sessão Especial pala entrega da comenda constantedo presenteinstrumento normativo.
+XIII - Taylor Nunes Pereira;
 
-Art. 3' Este decreto legislativo entra em vigor na data de sua publicêtção.
+XIV - Waldenildo Moitinho Bentes.
 
-Palácio Antânio Augusto Martins, 31)de maio de 2025
+**Art. 2°** A Mesa Diretora adotará as providências necessárias à realização de Sessão Especial para entrega da comenda constante do presente instrumento normativo.
 
-Deputado SAMPAIO Presidente da Legislativa do Estado de Roraima Praçado CentroCívico.202 Centro 69301-380 Boa Vista Roraima Brasil. Fine(ç)5) 4009-5500/5501 na internet: llPp$;/êaL+.{,!çg:bd.
+**Art. 3°** Este decreto legislativo entra em vigor na data de sua publicação.
+
+Palácio Antônio Augusto Martins, 30 de maio de 2025.
+
+Deputado Estas cal SOLDADO SAMPAIO
+
+Presidente da Assen MAgia Legislativa do Estado de Roraima Praça do Centro Cívico, 202 - Centro - CH P 69301-380 - Boa Vista - Roraima - Brasil. Fone (95) 4009-5500/5501. ALE-RR na internet: hitps://al.rr.lcg.brl.

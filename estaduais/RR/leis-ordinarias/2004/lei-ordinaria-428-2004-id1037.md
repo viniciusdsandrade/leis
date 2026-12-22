@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 428, de 12 de abril de 2004
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 LEIN0 428 DE 12 DE abril DE 2004.
 
 Dispõe sobre o acesso às informações relativas às receitas do Fundo de Manutenção e Desenvolvimento do Ensino Fundamental e de Valorização ^ do Magistério - FUNDEF e dá outras 33

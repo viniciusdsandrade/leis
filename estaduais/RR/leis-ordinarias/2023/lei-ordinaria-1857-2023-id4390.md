@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 1.857, de 28 de agosto de 2023
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 ASSEMBLEIA LEGiSLATivA DO ESTADO nE RORAiMA IÍllllil =:!=ee$rna
 
 LET N' 1.857,DE 28 DE AGOSTO DE 2023

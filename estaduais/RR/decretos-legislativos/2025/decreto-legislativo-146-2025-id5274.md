@@ -13,22 +13,30 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 146, de 22 de dezembro de 2025
 
-@ q118?@aggBI ASSEmsi.EiA i.EGiSLAnvA no ESTADOnE RORAIMA l$1BIPoralu=
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-DECRETO LEGISLATIVO N. í46/2025
+Mi Roraima
 
-Concede a comenda Ordem do Mérito Legislativo, na categoria M.tirita Especial, ao poeta, escritor, compositor, cronista e teólogo Antânio t3arbosa da Silvo (Antânio Poeta), e dá outras providênci.as.
+ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA
 
-A ASSEMBLEIA LEGISLATIVA DO ESTADODE Roja.\IMIA faz saberqueo Plenário aprovou e eu, presidente da Assembleia Legislativa, promulgo o s-eguintedecreto legislativo:
+DECRETO LEGISLATIVO N. 146/2025
 
-Art. I' Fica concedidaa comendaOrdem do Mérito Legislativo de Roraima, na categoria Mérito Especial, nos termos do Decreto Legislativo n. 019, de 25 de agosto de 2009, ao poeta e escritor Antõnio garbosa da Silvo -- imortal fundador da Academia Roraimense de Letras, pelo relevante histórico de serviços prestados à evangelização e à cultu:ra roraimense.
+Concede a comenda Ordem do Mérito Legislativo, na categoria Mérito Especial, ao poeta, escritor, compositor, cronista e teólogo Antônio Barbosa da Silva (Antônio Poeta), e dá outras providências.
 
-Art. 2' A Mesa Diretora adotará as providências necessáriaspara a realização de SessãoEspecial para entrega da comenda constante no presente instrumento nomlativo.
+A ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA faz saber que o Plenário aprovou e eu, presidente da Assembleia Legislativa, promulgo o seguinte decreto legislativo:
 
-Art. 3' Este decreto legislativo entra em vigor na data de sua publicação.
+**Art. 1º** Fica concedida a comenda Ordem do Mérito Legislativo de Roraima, na categoria Mérito Especial, nos termos do Decreto Legislativo n. 019, de 25 de agosto de 2009, ao poeta e escritor Antônio Barbosa da Silva - imortal fundador da Academia Roraimense de Letras, pelo relevante histórico de serviços prestados à evangelização e à cultura roraimense.
 
-Palácio Antõnio Augusto Martins, 22 de de2=embro de 2025 FRANCISCO[)OS Assinadode forma digital por
+**Art. 2°** A Mesa Diretora adotará as providências necessárias para a realização de Sessão Especial para entrega da comenda constante no presente instrumento normativo.
 
-SANTOSl::EX:??f,;"~r:s SAM PAIO:6837 1 764200 Dados: 2026.02.06 17:24:08 -04'00
+**Art. 3°** Este decreto legislativo entra em vigor na data de sua publicação.
 
-DeputadoEstadualPOLI)ADO SAMPAIO Presidente da Assembleia Legislativa do Estado de Roraima
+Palácio Antônio Augusto Martins, 22 de dezembro de 2025.
+
+FRANCISCO DOS Assinado de forma digital por FRANCISCO DOS SANTOS
+
+SANTOS SAMPAIO:68371764200 SAMPAIO:68371764200 Dados: 2026.02.06 17:24:08 -04'00'
+
+Deputado Estadual SOLDADO SAMPAIO
+
+Presidente da Assembleia Legislativa do Estado de Roraima

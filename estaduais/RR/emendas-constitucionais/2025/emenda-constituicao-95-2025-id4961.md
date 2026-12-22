@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Emenda à Constituição nº 95, de 10 de junho de 2025
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 9K ASSEMBLEIA i.EGisLATivA no ESTADO DE RORAiMA liliil E #.=iúü111PnlllllRll; !:==E91nla o %d« de p»
 
 EMENDA À CONSTITUIÇÃO N. 095, DE 10 DE JUNHO Dl: 2025

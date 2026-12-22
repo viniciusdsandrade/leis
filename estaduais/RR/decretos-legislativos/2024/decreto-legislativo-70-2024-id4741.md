@@ -13,22 +13,26 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 70, de 12 de novembro de 2024
 
-@ 9K ASSEMBLEIA LEGiSLATivA DO ESTADO nE RORAiMA ltlêl :==ul!:a
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-DECRETOLEGISLATIVON.70/2024
+ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA I Roraim Assembleia Legislati
 
-Concede a comenda Orgulho de Roraima ao Instituto das Irmãs Missionárigls da Consolata, e dá outras providências.
+DECRETO LEGISLATIVO N. 70/2024
 
-A ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIM.al. faz saberque o Plenário aprovou e eu, presidenteda Assembleia Legislativa, promulgo o seguinte decreto lcaislativn
+Concede a comenda Orgulho de Roraima ao Instituto das Irmãs Missionárias da Consolata, e dá outras providências.
 
-Art. I' Fica concedida a Comenda Orgulho de Roraima, criada pela Resolução n. lO, de 08 de abril de 2009, ao Instituto das Irmãs Missionárias da Consolata, pelos relevantes serviços sociais e religiosos prestados, desde a chegada a Roraima em 1949.
+A ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA faz saber que o Plenário aprovou e eu, presidente da Assembleia Legislativa, promulgo o seguinte decreto legislativo:
 
-Art. 2' A Mesa Diretora adotará as providências necessáriasà realllzaçãode sessão para entrega da comenda constante no presente instrumento nonnativo.
+**Art. 1°** Fica concedida a Comenda Orgulho de Roraima, criada pela Resolução n. 10, de 08 de abril de 2009, ao Instituto das Irmãs Missionárias da Consolata, pelos relevantes serviços sociais e religiosos prestados, desde a chegada a Roraima em 1949.
 
-Art. 3' Este decreto legislativo entra em vigor na data de sua publicação.
+**Art. 2°** A Mesa Diretora adotará as providências necessárias à realização de sessão para entrega da comenda constante no presente instrumento normativo.
 
-Palácio Antõnio Augusto Mastins, 12 de novembro de 2024
+**Art. 3°** Este decreto legislativo entra em vigor na data de sua publicação.
 
-Praça do Centro Cívico, 202 Centro- CEP 69301-380-- Boa Vista -- Roraima Brasil. Fone(95.)4009-5500/550
+Palácio Antônio Augusto Martins, 12 de novembro de 2024.
 
-ALE-RR na intemet: !!Uos://al.n.lea.br/.
+Deputado Estadual SOLDADO SAMPAIO
+
+residente da Assembleia Legislativa do Estado de Roraima
+
+Praça do Centro Cívico, 202 - Centro - CEP 69301-380 - Boa Vista - Roraima - Brasil. Fone (95) 4009-5500/5501. ALE-RR na internet: https://al.rr.leg.br/

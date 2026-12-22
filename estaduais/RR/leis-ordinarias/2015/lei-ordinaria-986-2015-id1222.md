@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 986, de 22 de janeiro de 2015
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 ASSEMBLÉIA LEGISLATIVA DO ESTADO DE RORAIMA "Amazônia: Pulrimônio dos Brasileiros 8 1-^\*^ • [StATIV\*
 
 LEI N° 986, DE 22 DE JANEIRO DE 2015.

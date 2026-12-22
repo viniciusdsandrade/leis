@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 198, de 29 de abril de 1998
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 GABINETE DO GOVERNADOR
 
 LEI N° 198 de 29 de ABRIL de 1998.

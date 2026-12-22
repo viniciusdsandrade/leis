@@ -13,18 +13,46 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.370, de 01 de abril de 2026
 
-Estado de Roraima "Amazâni.a: património dos brasa.tenros" LE[ Ne 2.370, DE ].9 DE ABRIL DE 2026
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Altera disposi.tivos do Decretone 1.836, de 04 de dezembro de 1989, recepci.onado com força de lei. nos termos do art. 14 do Ato das Disposi.ções Consta.tua.onai.s Transitórias da Constituição Federal
+Estado de Roraima
 
-O GOVERNADOR DO ESTADO DE RORAIMA Faço saber que a AssembleiaLega-stativa aprovou e eu sancionoa seguinte Lei
+"Amazônia: patrimônio dos brasileiros"
 
-Art le 0 caDut do art 5e do Decreto nQ ]. 836, de 04 de dezembro de 1989, recepcionado com força de lei em razão do dj.sposto no a rt do Ato das Disposições Con:stituci.orais
+LEI Nº 2.370, DE 1º DE ABRIL DE 2026.
 
-Transitórias da Constituição Fede ral., passa a vzg-Dra r com a seguinte redução "Art. 5e 0 1i.mi.te quantitativo de antigui.dade a que se refere o art. 28 da Lei n.e 6.752, de 17 de dezembrode 1979, para se estabelecer os ofi.dai.s estaduais, por ordem de anta.guidade, que concorrerão à consta.tui.ção dos Quadros de Acesso, será equi.valente ao efetivo total habilitado, nas datas previ.stas no $ 3Q deste artigo, dentre os postos de tenente-Coronel, Major e Capitão." (NR)
+Altera dispositivos do Decreto nº 1.836, de 04 de dezembro de 1989, recepcionado com força de Art. 14
 
-Art. 2e As alterações ao Decreto nQ l 83€i, de 04 de dezembro de 1989, por meio desta Lei, nao se apli.cam ao Quadro Especial de Oficiais QEO PM/BM, cuJO critério e requisitos para promoção, estão previstos no art 71-A da Lei Complementar nQ 194, de 13 fevereiro de 2012 Estatuto dos Mito.teres estaduais de Roraima
+Disposições Constitucionais Transitórias da Constituição Federal.
 
-Art. 3e Fica expressamenterevogadoo $ 1Q do art 5e do Decreto n9 ]..836, de 04 de dezembro de 1989
+O GOVERNADOR DO ESTADO DE RORAIMA:
 
-Art. 4e Esta Lei entra em vi.gor na data de sua publ.i.cação,produzindo seus efeitos a contar de 20 de fevereiro de á. v é. \J B
+Faço •saber que a Assembleia Legislativa aprovou e eu sanciono a seguinte Lei:
+
+**Art. 1º** O caput do art. 5º do Decreto nº 1.836, de 04 de dezembro de 1989, recepcionado com força de lei em razão do disposto no art. 14 do Ato das Disposições Constitucionais Transitórias da Constituição Federal, passa a vigorar com a seguinte redação:
+
+"Art, 5º O limite quantitativo de antiguidade que serede 197 28 da Lei n.8 6.752, de 17 de dezembro de 1979, para se estabelecer os oficiais estaduais, por ordem de antiguidade, que concorrerão à constituição dos Quadros de será equivalente ao efetivo total
+
+habilitado habilitado, nas datas previstas no 32 deste artigo, dentre os postos de Tenente-Coronel, Major e Capitão. " (NR)
+
+**Art. 2º** As alterações ao Decreto n° 1.836, de 04 de dezembro de 1989, por meio desta lei, não se aplicam ao Quadro Especial de Oficiais - QEO PM/BM, cujo critério e requisitos para promoção, estão previstos no art. 71-A da Lei Complementar n° 194, de 13 fevereiro de 2012 - Estatuto dos Militares estaduais de Roraima.
+
+**Art. 3º** Fica expressamente revogado o § 1º do art. 5º do Decreto nº 1.836, de 04 de dezembro de 1989.
+
+**Art. 4º** Esta Lei entra em vigor na data de sua publicação, produzindo seus efeitos a contar de 20 de fevereiro de 2026.
+
+Palácio Senador Hélio Campos/RR, 1º de abril de 2026.
+
+(assinatura eletrônica)
+
+EDILSON DAMIÃO LIMA
+
+Governador do Estado de Roraima
+
+Documento assinado eletronicamente por Edilson Damião sei! Lima, Governador do Estado de Roraima, em 01/04/2026, às assinatura eletrónica 22:53, conforme Art. 5º, XIII, "b" , do Decreto N° 27.971-
+
+E/2019.
+
+A autenticidade do documento pode ser conferida no endereço https://sei.rr.gov.br/autenticar informando o código verificador 21863405 e o código CRC 34F60ACB.
+
+13101.0000976/2026.89 21864178v2

@@ -13,32 +13,42 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 84, de 08 de março de 2005
 
-0,o 0\--15 A/03/0C ,;. ro# " ,04\_\_\_, tt ",7--"L vuhmi4 L...Q
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-GOVERNO DE RORAIMA "Amazonia: Patrimonio dos Brasileiros"
+D. 0=0 045
 
-?9,:20 @9/03/20@5 @N2c. 1PSSDI8LEIRLEHSLUIVA/RORRIN
+19/03/05
 
-LEI COMPLEMENTAR N° 84 DE 0 8 DE MARc0 DE 2005.
+GOVERNO DE RORAIMA
 
-"Altera a Lei Complementar Estadual n° 043, de 30 de agosto de 2001, para incluir paragrafo unico e incisos ao artigo 3°, ampliando, assim, os meios de arrecadacAo propria da FESUR."
+"Amazônia: Património dos Brasileiros"|
 
-O GOVERNADOR DO ESTADO DE RORAIMA Faco saber que a Assembleia Legislativa aprovou e eu sanciono a seguinte Lei Complementar:
+LEI COMPLEMENTAR N° 84 DE 08 DE MARÇO DE 2005.
 
-**Art. 1°** Fica acrescido ao artigo 3°, da Lei Complementar Estadual n° 043, de 30 de agosto de 2001, o paragrafo Unico e incisos com a seguinte redacao:
+"Altera a Lei Complementar Estadual n° 043, de 30 de agosto de 2001, para incluir
 
-"Paragrafo anico. Constituem recursos financeiros da FESUR:
+parágrafo único e incisos ao artigo 3°, ampliando, assim, os meios de arrecadação própria da FESUR."
 
-I- dotacao, sob forma global, que lhe for anualmente consignada na Lei Orcamentaria Anual do Estado de Roraima; taxas de servicos pablicos oferecidos, de qualquer natureza; doacoes, subvencoes e incentivos que lhe venham a ser destinados ou concedidos por quaisquer entidades pablicas ou privadas; e
+O GOVERNADOR DO ESTADO DE RORAIMA Faço saber que a Assembléia Legislativa aprovou e eu sanciono a seguinte Lei & Complementar:
+
+**Art. 1°** Fica acrescido ao artigo 3°, da Lei Complementar Estadual n° 043, de 30 de agosto de 2001, o parágrafo único e incisos com a seguinte redação:
+
+"Parágrafo único. Constituem recursos financeiros da FESUR:
+
+I- dotação, sob forma global, que lhe for anualmente consignada na Lei Orçamentária Anual do Estado de Roraima;
+
+II- taxas de serviços públicos oferecidos, de qualquer natureza;
+
+III- doações, subvenções e incentivos que lhe venham a ser destinados ou concedidos por quaisquer entidades públicas ou privadas; e
 
 IV- outras receitas a serem definidas pelo seu Estatuto.
 
-**Art. 2°** Esta Lei entra em vigor na data de sua publicacao.
+**Art. 2°** Esta Lei entra em vigor na data de sua publicação.
 
-**Art. 3°** Revogam-se as disposicOes em contrario.
+**Art. 3°** Revogam-se as disposições em contrário.
 
-Palacio Senador Helio Campos/RR, 08 de Marco de 2005.
+Palácio Senador Hélio Campos/RR, 08 de Março de 2005.
 
-OTTOMAR DE SOUSA INTO Governador do Estado de oraima
+OTTOMAR DE SOUSA PINTO Governador do Estado de Roraima
 
-Palacio Senador Helio Campos Praca do Centro Civico s/n° • CEP: 69.301-380 • Boa Vista-RR — Brasil PABX: 0\*\*(95) 623-1410 • Fax: 0\*\*(95) 623-2344/623-9945
+Palácio Senador Hélio Campos Praça do Centro Cívico s/n° • CEP: 69.301-380 • Boa Vista-RR - Brasil RORAIMA PABX: 0\*\*(95) 623-1410 - Fax: 0\*\*(95) 623-2344/623-9945

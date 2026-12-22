@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 814, de 07 de julho de 2011
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 t)Hi)fl0ü/tJiiiiiJisiS3i Bi3ia«3Siiii 6^8808 VtiViâm LVM
 
 LEI N° 814 DE 7 DE JULHO DE 2011.

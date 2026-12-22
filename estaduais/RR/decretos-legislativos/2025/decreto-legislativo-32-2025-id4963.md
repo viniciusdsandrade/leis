@@ -13,22 +13,30 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 32, de 10 de junho de 2025
 
-@ yK ASSEMBLEIA LEGISLATIVA DO ESTADO DE R0]iAIMA !tj!!$?39$
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-DECRETOLEGISLATIVON.032/2025
+ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA IRonima
 
-Concede a Comenda Ordem do Mérito Legislativo, na categoria Glrande Mérito, a Samir de Araújo Xaud.
+DECRETO LEGISLATIVO N. 032/2025
 
-A ASSEMBLEIA LEGISLATIVA DO ESTADODE RORAIM.4.faz saberqueo Plenário aprovou e eu, presidenteda Assembleia Legislativa, promulgo o seguinte Decreto Legislativo:
+Concede a Comenda Ordem do Mérito Legislativo, na categoria Grande Mérito, a Samir de Araújo Xaud.
 
-Art. I' Fica concedida a Comenda Ordem do Mérito Legislativo, na categoria Grande
+A ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA faz saber que o Plenário aprovou e eu, presidente da Assembleia Legislativa, promulgo o seguinte Decreto Legislativo:
 
-Mérito, nos termos do Decreto Legislativo n. 005, de 14 de junho de 2006, a Sumir de Araújo Xaud.
+**Art. 1°** Fica concedida a Comenda Ordem do Mérito Legislativo, na categoria Grande
 
-Art. 2' A Mesa Diretora adotará as providências necessárias à reallização da Sessão
+Mérito, nos termos do Decreto Legislativo n. 005, de 14 de junho de 2006, a Samir de Araújo Xaud.
 
-Especial de entrega da comenda constanteno presenteinstrumento nomlativo.
+**Art. 2°** A Mesa Diretora adotará as providências necessárias à realização da Sessão
 
-Art. 3' Este decreto legislativo entra em vigor na data de sua publicação.
+Especial de entrega da comenda constante no presente instrumento normativo.
 
-Palácio Antânio Augusto Martins, 10 de junho de 2025
+**Art. 3º** Este decreto legislativo entra em vigor na data de sua publicação.
+
+Palácio Antônio Augusto Martins, 10 de junho de 2025.
+
+Aual SOLDADO SAMPAIO
+
+Deputado Est dual SOLDADO SAMPAIO
+
+Presidente da Asse Presidente da Arcoleia Legislativa do Estado de Roraima

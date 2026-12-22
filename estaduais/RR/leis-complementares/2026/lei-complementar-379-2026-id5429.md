@@ -13,32 +13,52 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 379, de 24 de setembro de 2026
 
-Estado de Roraima "Amazõni.a: património dos brasileiros
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI COMPLEMENTAR N9 379, DE 24 DE SETEMBRODE 2026
+Estado de Roraima
 
-Altera a alínea "p" do inca.sel do art. 35 da Lei. Complementar Estadual n. 1221. de 9 de manei.ro de 2014 -- Códi.go de Organi.zação Judo-ciári.a do Estado de Rorai.ma (Cojerr)
+"Amazônia: patrimônio dos brasileiros"
 
-O GOVERNADOR DO ESTADO DE RORAIMA Faço saber que a Assembleia Legislativa aprovou e eu sanciono a seguinte Lei
+LEI COMPLEMENTAR Nº 379, DE 24 DE SETEMBRO DE 2026.
 
-Art. le A Lei Complementar n. 221, de 9 de janeiro de 2014, passa a vi.gorar com a seguinte redução "Art 35. [ ...]
+Altera a alínea "p" do inciso I do art.
 
-l - [ ...] [ ...]
+|  | Complementar Estadual | n. 221, de |
+|---|---|---|
+| janeiro | 2014 | Organização |
 
-p) Vara das Garantias. Plantio J udi.cial e Audi.ências de Custódi.a; (NR)
+Judiciária do Estado de Roraima (Cojerr).
 
-Art. 2e Esta lei complementar entra emvigor na data de sua publicação
+O GOVERNADOR DO ESTADO DE RORAIMA:
 
-Patáci.o Senador Hélio Campos/RR 24 de setembro de 2026
+Faço saber que a Assembleia Legislativa aprovou e eu sanciono a seguinte Lei:
 
-(assinatura etetrânica) FRANCISCO DOS SANTOS SAMPAIO Governador do Estado de Roraima - Interino
+**Art. 1º** A Lei Complementar n. 221, de 9 de janeiro de 2014, passa a vigorar com a seguinte redação:
 
----""-:;-- "'!Documento assinado eletronicamente por Francisco dos $©:!ã #;l\gSantos Sampaio, Governador do Estado de Roraima, em :?:;Hi\=L«ul24/09/2026, às 11:09, conformeArt. 5e, Xllll, ''ly', do
+"Art. 35. [...]
 
-Decreto N9 27.971-E/2019
+I - [...] [...)
 
-E:18:Ê:)iA autenticidade do documentopode ser confere.dano
+p) Vara das Garantias, Plantão Judicial e Audiências de Custódia; (NR) [...]"
 
-endereço informandoo código verificador 24309835 e o código CRC 04B6131A9
+**Art. 2º** Esta lei complementar entra em vigor na data de sua publicação.
+
+Palácio Senador Hélio Campos/RR, 24 de setembro de 2026.
+
+(assinatura eletrônica)
+
+FRANCISCO DOS SANTOS SAMPAIO
+
+Governador do Estado de Roraima - Interino
+
+Documento assinado eletronicamente por Francisco dos sei. Santos Sampaio, Governador do Estado de Roraima, assinatura eletrônica 24/09/2026, às 11:09, conforme Art. 5°, XIII, "b", do
+
+Decreto N° 27.971-E/2019.
+
+autenticidade do documento pode ser conferida no
+
+Hi endereço https://sei.rr.gov.br/autenticar informando o
+
+código verificador 24309835 e o código CRC 04B631A9.
 
 13101.0002827/2026.54 24363015v2

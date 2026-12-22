@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 217, de 30 de dezembro de 1998
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 LEIN0 217 de 30 de Dezembro de 1998.
 
 'Dispõe sobre a Estrutura Organizacional, o Quadro de Pessoal e o Plano de Cargos e Salários do Tribunal de Contas do Estado de Roraima e dá outras providências."

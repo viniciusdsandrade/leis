@@ -13,28 +13,44 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 1.580, de 13 de dezembro de 2021
 
-Estado de Roraima "Amazânia: património dos brasileiros"
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI Ng 1.580, DE 13 DE DEZEMBRO DE 2021
+Estado de Roraima
 
-Inclui. no Calendário Oficial do Estado de Roraima. o Dia Estadual de Combate à Gordofobia
+"Amazônia: patrimônio dos brasileiros"
 
-O GOVERNADORDO ESTADO DERORAIMA: Faço saber que a Assembleia Legislativa aprovou e eu sanciono a seguinte Lei:
+LEI Nº 1.580, DE 13 DE DEZEMBRO DE 2021
 
-Art. le Fica incluído, no Calendário Oficial do Estado de Roraima. o Dia Estadual de Combate à Gordofobia, a ser realizado anualmente em 10 de setembro. :
+Inclui, no Calendário Oficial do Estado de Roraima, o Dia Estadual de Combate à Gordofobia.
 
-$ 1QPara os fins do disposto neste artigo, considera-se gordofobia o preconceito, a repulsa ou a discriminação social, política e económica praticadãl contra pessoas acima do peso.
+O GOVERNADOR DO ESTADO DE RORAIMA:
 
-$ 2e O Dia Estadual de Combate à Gordofobia será uma data para pro:mover a conscientização, o debate e soluções para o problema. que, apesar de antigo, começou a ter maior visibilidade com o avanço da internet' e das médias sociais
+Faço saber que a Assembleia Legislativa aprovou e eu sanciono a seguinte Lei:
 
-=='
+**Art. 1º** Fica incluído, no Calendário Oficial do Estado de Roraima, o Dia Estadual de Combate à Gordofobia, a ser realizado anualmente em 10 de setembro. S
 
-$ 3e A promoção da conscientização e do debate sobre o tema se dará por meio de ações como palestras, seminários, conferências e audiências pública$g distribuiç.ãode material informativo, produção de conteúdo para a internet e míd ajg sociais etc., em um esforço articulado dos diversos órgãos do poder público, a fim de que a mensagem chegue ao maior número de pessoas possível.
+3 1º Para os fins do disposto neste artigo, considera-se gordofobia o preconceito, a repulsa ou a discriminação social, política e econômica praticada contra pessoas acima do peso.
 
-Art. 2QEsta lei entra em vigor na data de sua publicação
+**§ 2º** O Dia Estadual de Combate à Gordofobia será uma data para promover a conscientização, o debate e soluções para o problema, que, apesar de antigo, começou a ter maior visibilidade com o avanço da internet e das mídias sociais.
 
-Palácio Senador Hélio Campos, de 13 dezembro de 2021
+$38 A promoção da conscientização e do debate sobre a tema se dara por meio de ações como palestras, seminários, conferências e audiências públicaș; distribuição de material informativo, produção de conteúdo para a internet e mídias sociais etc., em um esforço articulado dos diversos órgãos do poder público, a fim de que a mensagem chegue ao maior número de pessoas possível.
 
-(assinatura eletrõnica) ANTONIO DENARIUM Governador do Estado de Roraima
+**Art. 2º** Esta lei entra em vigor na data de sua publicação.
 
-:f'a:i .; l Documento assinado eletronicamente por Antonio l.ei Oídinálía C,qSÂ CIVIL./D/xTL/LEIGi$1.-ÀTlv0 362869C) $EI 1310T .0G04584/202 '1 84 .; Pg
+Palácio Senador Hélio Campos, de 13 dezembro de 2021.
+
+(assinatura eletrônica) ANTONIO DENARIUM
+
+Governador do Estado de Roraima
+
+→ Documento assinado eletronicamente por Antonio
+
+Lei Ordinária CASA CIVIL/DATL/LEGISLATIVO 3628690 SEI 13101.0004584/2021.84/ pg. 1 2C d| Denarium, Governador do Estado de Roraima, em 13/12/2021, às
+
+23:40, conforme Art. 5º, XIII, "b", do Decreto Nº 27.971-E/2019.
+
+A autenticidade do documento pode ser conferida no endereço https://sei.rr.gov.br/autenticar informando o código verificador 3616971 e o código CRC 317DBF79.
+
+13101.0004584/2021.84 3628690v3
+
+-ei Ordinária CASA CIVIL/DATL/LEGISLATIVO 3628690 SEI 13101.00 4684/2021.64 / po. 2

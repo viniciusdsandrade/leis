@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 210, de 22 de julho de 1998
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 LEI N° 210 de 22 de Julho de 1998.
 
 "Dispõe sobre as diretrizes para a elaboração da Lei Orçamentária para o exercício de 1999 e dá outras providências."

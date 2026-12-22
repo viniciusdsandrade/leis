@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 231, de 30 de dezembro de 2014
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 ^Yl -: r -: :: bhumbíS 38:53 39998' 1 2
 
 GOVERNO DE RORAIMA "Amazônia: Patrimônio dos Brasileiros"

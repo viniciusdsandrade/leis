@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 942, de 30 de dezembro de 2013
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 ASSEfêLEIA LEGISLflTIUR } 62-JfiH-28i4 18:26 080005 1/2
 
 'Amazônia: Patrimônio dos Brasileiros"

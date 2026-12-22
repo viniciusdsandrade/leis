@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 1.258, de 07 de março de 2018
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 71h
 
 CONSIDERANDO o expediente Ofício n°. 035/2018/S.L/PRES., oriundo da Assembleia Legislativas do Estado de Roraima, que informa a derrubada do veto aposto. Republique-se a seguinte lei.

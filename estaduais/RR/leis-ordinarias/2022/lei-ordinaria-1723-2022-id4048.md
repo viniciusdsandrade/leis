@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 1.723, de 02 de agosto de 2022
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 a R oraima Assembleia Legislativa OPoderdo Pow
 
 LEIN'1.723,DE2DEAGOSTODE2022

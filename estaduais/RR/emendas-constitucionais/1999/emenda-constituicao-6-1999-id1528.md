@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Emenda à Constituição nº 6, de 08 de junho de 1999
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 r \ • > ASSEMBLÉIA LEGISLATIVA DO ESTADO DE RORAIMA
 
 EMENDA CONSTITUCIONAL N- 006 DE 08 DE JUNHO DE 1999

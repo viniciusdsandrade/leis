@@ -13,32 +13,36 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 1.472, de 06 de maio de 2021
 
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
+
 06/05/2021 SEI/GRR - 1914017 - Lei Ordinária
 
-Estado de Roraima Atnazõnia: patrünõtlio dos brasileiros"
+Estado de Roraima
 
-LEI N' 1.472,DE 6 DE MAIO DE 2021
+"Amazônia: patrimônio dos brasileiros"
 
-Institui, no Estado de Roraima, o Dia do Auditor de Controle Extemo. a ser celebrado anualmente no dia 27 de abril, e dá outras providências
+LEI N° 1.472, DE 6 DE MAIO DE 2021.
 
-O GOVERNADOR DO ESTADO DE RORAIMA, Faço saber que a Assembleia Legislativa do Estado de Roraima aprovou e eu sanciono a seguinte Lei
+Institui, no Estado de Roraima, o Dia do Auditor de Controle Externo, a ser celebrado anualmente no dia 27 de abril, e dá outras providências.
 
-Art. I' Fica instituídoo Dia do Auditor de ControleExtemo,no âmbitoestadualde Roraima,a ser comemorado, anualmente, no dia 27 de abril.
+O GOVERNADOR DO ESTADO DE RORAIMA,
 
-Art. 2' Esta Lei entra em vigor na data de sua publicação
+Faço saber que a Assembleia Legislativa do Estado de Roraima aprovou e eu sanciono a seguinte Lei:
 
-Palácio SenadorHélio Campos/RR, 6 de maio de 2021 F rl' 'q
+**Art. 1°** Fica instituído o Dia do Auditor de Controle Externo, no âmbito estadual de Roraima, a se somemorado, anualmente, no dia 27 de abril
 
-(assinatw'a eletrõnica) l.'+l
+**Art. 2°** Esta Lei entra em vigor na data de sua publicação.
 
-ANTONIO DENARIUM Govemadordo Estadode Roraima
+Palácio Senador Hélio Campos/RR, 6 de maio de 2021.
 
-Documento assinado eletronicalnente por Antonio Denarium, Governador do Estado de Roraima, em 06/05/202j&às 14:52, conforme Art. 5', Xlll, "b", do Decreto N' 27.971-E/2019. =
+(assinatura eletrônica) ANTONIO DENARIUM
 
-A autenticidade do documento pode ser conferida no endereço bEIZâ;ZZgS!:lLgQX:bdai!!g!!!jSat informando o código verifícador 1914017e o código CRC 350C6CD9.
+Governador do Estado de Roraima
 
-13101.0001624/2021.36 19í4b17v2
+sei! Jocumento assinado eletronicamente por Antonio Denarium, Governador do Estado de Roraima, cm 06/05/2021, as assinatura 14:52, conforme Art, 5°, XIII, "b", do Decreto N° 27.971-E/2019 eletrônica
 
-Ê g
+A autenticidade do documento pode ser conferida no endereço https://sei.rt.gov.br/autenticar informando o código verificador 1914017 e o código CRC 350C6CD9.
 
-1/1 httos://sei.rr.aov.br/sei/controlador.php?acao=documento.i mprimir.web&acao.origem=a rvore.visualizar&id.documento=2175802&infrasistema .
+13101.0001624/2021.36
+
+https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=2175802&infra\_sistema...

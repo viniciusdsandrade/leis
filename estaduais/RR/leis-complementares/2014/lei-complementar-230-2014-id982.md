@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 230, de 18 de dezembro de 2014
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 ITIUfl / RDRMNR 18-02-2814 16:52 092378 1/2
 
 "Amazônia: Patrimônio dos Brasileiros"

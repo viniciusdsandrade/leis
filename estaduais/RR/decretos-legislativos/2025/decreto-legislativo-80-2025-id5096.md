@@ -13,26 +13,38 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 80, de 16 de setembro de 2025
 
-igK ASSEMBLEIA LEGiSLATivA no ESTADO DE RORAiMA ll.{'M !==!elmo
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-DECRETOLEGISLATIVON.080/2025
+ASSEMBLEIA LECISLATIVA DO ESTADO DE RORAIMA ME Roraima
 
-Concedea comendaOrgulho de Roraima às pessoas que indica, e dá outras providências.
+DECRETO LEGISLATIVO N. 080/2025
 
-A ASSEMBLEIA LEGISLATIVA DO ESTADO DE ROlIAIMA íàz saberque o Plenário aprovou e eu, presidente da Assembleia Legislativa, promulgo o seÊ:uinteDecreto Legislativo: Art. I' Fica concedida a comenda Orgulho de Roraima, criada pela Re:soluçãon. lO, de 08 de abril de 2009, pelos relevantes serviços prestados ao estado de Roraim;a, no exercício da profissão de administrador, às pessoas abaixo listadas 1 - Carlos Henrique Santos; 11- Fabrício Martins Rodrigues; ITI - Fernanda Gouvea Luiz;
+Concede a comenda Orgulho de Roraima às pessoas que indica, e dá outras providências.
 
-IV - Jacquelaine Alvos Machado;
+A ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA faz saber que o Plenário aprovou e eu, presidente da Assembleia Legislativa, promulgo o seguinte Decreto Legislativo:
 
-V - Marmelo de Magalhães Nunes;
+**Art. 1°** Fica concedida a comenda Orgulho de Roraima, criada pela Resolução n. 10, de 08 de abril de 2009, pelos relevantes serviços prestados ao estado de Roraima, no exercício da profissão de administrador, às pessoas abaixo listadas:
 
-VI - Mana de Carvalho Rufino;
+1 - Carlos Henrique Santos;
 
-Vll - Rosiane de Fátima Almeida Rodrigues
+II - Fabrício Martins Rodrigues;
 
-Art. 2' A Mesa Diretora adotará as providências necessáriasà realização de sessão especial para entrega da comenda constante do presente instrumento normativo.
+III - Fernanda Gouvea Luiz;
 
-Art. 3' Este decreto legislativo entra em vigor na data de sua publicaçêío.
+IV - Jacquelaine Alves Machado;
 
-Palácio Antõnio Augusto Martins, 16 de setembro de 2025
+V - Marcelo de Magalhães Nunes;
 
-Praça do Centro Cívico, 20i Centro CEP 69301-380 Boa Vista Roraima Brasil. Fone(95) '}009-5500/5501 ALE-RR na internet: !1l;B)s://al.rr.lça:bd.
+VI - Marta de Carvalho Rufino;
+
+VII - Rosiane de Fátima Almeida Rodrigues.
+
+**Art. 2º** A Mesa Diretora adotará as providências necessárias à realização de sessão especial para entrega da comenda constante do presente instrumento normativo.
+
+**Art. 3º** Este decreto legislativo entra em vigor na data de sua publicação.
+
+Palácio Antônio Augusto Martins, 16 de setembro de 2025.
+
+dual SOLDADO SAMPAIO leia Legislativa do Estado de Roraima
+
+Praça do Centro Cívico, 202 - Centro - CEP 69301-380 - Boa Vista - Roraima - Brasil. Fone (95) 4009-5500/5501. ALE-RR na internet: https://al.rr.leg.br/

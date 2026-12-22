@@ -13,6 +13,8 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 41, de 25 de junho de 2026
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 igK ASSEMBLEIA LEGiSLATivA DO ESTADO DE RORAiMA l$-i'lM jloraim.i=
 
 DECRETOLEGISLATIVO N.041/2026

@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 1.012, de 10 de setembro de 2015
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 £3 C53MÍ ' 8BD« U-5EHK5 M 9S24Q2 2/2
 
 LEI N° 1.012 DE 10 DE SETEMBRO DE2015.

@@ -13,23 +13,33 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 6, de 28 de abril de 2026
 
-ASSEMBLEIALEGiSLATivA DO ESTADOnE RORAiMA MI :li jloraim.a g i:,..,çiHHnW Q"m4'm
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-DECRETOLEGISLATIVON.006/2026
+Assembleia Legislative — O Pratos da Passis
 
-Concede a comenda Orgulho de Roraima a lideranças indígenas e per:tonalidades de destaque em reconhecimentoà sua contribuição para a valorização, promoção e defesa dos povos indígenas e da igualdade étnico-racialno estadode IRoraima,e dá outras providências.
+DECRETO LEGISLATIVO N. 006/2026
 
-A ASSEMBLEIALEGISLATIVA DO ESTADODE RORAIMA faz saberqueo Plenário aprovou e eu, presidente da Assembleia Legislativa, promulga o s;eguintedecreto legislativo: Art. I' Fica concedida a comem-tda Orgulho de Roraima, criada pela li-evolução n. 10, de 08 de abril de 2009, às liderançasindígenase personalidadesabaixo rí3lacionadas,em reconhecimento aos relevantes serviços prestados à promoção dos direitos dos povos indígenas, à preservaçãocultul'al, ao fortalecimento comunitário e à valorização da igualdade étnico-racial no estado de Roraima, em alusão ao Mês de Conscientização da Igualdade Etnico-Racial, instituído pela Lei Ordinária n. 2.216, de 24 dejunho de 2025:
+Concede a comenda Orgulho de Roraima a lideranças indígenas e personalidades de destaque em reconhecimento à sua contribuição para a valorização, promoção e defesa dos povos indígenas e da igualdade étnico-racial no estado de Roraima, e dá outras providências.
 
-1 - Adnelson Jati Batista; 11- Francisco Mauro de Aguiar do Nascimento; 111- Geolmir Melquior Messias;
+A ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA faz saber que o Plenário aprovou e eu, presidente da Assembleia Legislativa, promulgo o seguinte decreto legislativo:
+
+**Art. 1º** Fica concedida a comenda Orgulho de Roraima, criada pela Resolução n. 10, de 08 de abril de 2009, às lideranças indígenas e personalidades abaixo relacionadas, em reconhecimento aos relevantes serviços prestados à promoção dos direitos dos povos indígenas, à preservação cultural, ao fortalecimento comunitário e à valorização da igualdade étnico-racial no estado de Roraima, em alusão ao Mês de Conscientização da Igualdade Étnico-Racial, instituído pela Lei Ordinária n. 2.216, de 24 de junho de 2025:
+
+1 - Adnelson Jati Batista;
+
+II - Francisco Mauro de Aguiar do Nascimento;
+
+III - Geolmir Melquior Messias;
 
 IV - Gerard Berger Souza Pimentel;
 
 V - Giovana Cruz Mandulão;
 
-VI - JaneAlice Manduca Moleira;
+VI - Jane Alice Manduca Moreira;
 
-Vll - Joênia Batista de Carvalho; Vlll - José Mano Martins da Salva;
+VII - Joênia Batista de Carvalho;
+
+VIII - José Mario Martins da Silva;
 
 IX - Juvino Luiz Alba;
 
@@ -37,36 +47,44 @@ X - Leonardo de Sousa Francelino;
 
 XI - Leoneide Pinho;
 
-Xll - Lindomar Simões de Oliveira Júllior;
+XII - Lindomar Simões de Oliveira Júnior;
 
-Xlll - MaréWapichana
+XIII - Mari Wapichana;
 
-XIV - Max Queiroz Salva;
+XIV - Max Queiroz Silva;
 
 XV - Nádia Kelly Ambrósio dos Santos:
 
-XVI - Neilson CavalcanteMoura;
+XVI - Neilson Cavalcante Moura;
 
-XVll - Neudo Joaquinl Marques; XVlll - Palon Magalhães Pereira;
+XVII - Neudo Joaquim Marques;
 
-XIX - Paula da Silvo Gomos; Praçado Centro Cívico, 202 Centro CEP 69301-380 Boa Vista Roraima Brasil. Fone(95) '{009-5500/5501 ALE-RR na internet: httDs://al.]i .lea:b}/
+XVIII - Palon Magalhães Pereira;
 
-@ I$©gK ASSEMBLEIA LEGISLATIVA DO ESTADODE RORAIMA HI[I@I :I:==UI==E
+XIX - Paula da Silva Gomes; Praça do Centro Cívico, 202 - Centro - CEP 69301-380 - Boa Vista - Roraima - Brasil. Fone (95) 4009-5500/5501. ALE-RR na internet: https://al.rr.leg.br/
 
-XX - Romeson Viriato Braça;
+Assemblaia Legislativa - O Pocio tão Frio
 
-XXI - Terêncío Manduca;
+XX - Romeson Viriato Braga;
 
-XXll - Valdez Xirixana; XXlll - Vilma Rufino de Souza;
+XXI - Terêncio Manduca;
+
+XXII - Valdez Xirixana;
+
+XXIII - Vilma Rufino de Souza;
 
 XXIV - Karynna Stael Makuxi;
 
-XXV - Anisio Pedrosa Linfa.
+XXV - Anisio Pedrosa Lima.
 
-Art. 2' A Mesa Diretora adotará as providências necessáriasà reali;:ação de Sessão Especial para entrega da comenda constante do presente instrumento nol'mativo.
+**Art. 2°** A Mesa Diretora adotará as providências necessárias à realização de Sessão Especial para entrega da comenda constante do presente instrumento normativo.
 
-Art. 3' Este decreto legislativo entra em vigor na data de sua publicam;ão.
+**Art. 3°** Este decreto legislativo entra em vigor na data de sua publicação.
 
-Palácio Antõnio Augusto Marfins, 28 de abril de 2026
+Palácio Antônio Augusto Martins, 28 de abril de 2026.
 
-Praça do Centro Cívico, 202 Centro CEP 69301-380 BoaVísta Roraima Brasil. Fone(95) '}009-5500/5501 ALE-RR na internet: htlDs://al.n'.leg.br/.
+Deputado Estadual JORGE EVERTON
+
+Presidente em exercício da Assembleia Legislativa do Estado de Roraima
+
+Praça do Centro Cívico, 202 - Centro - CEP 69301-380 - Boa Vista - Roraima - Brasil. Fone (95) 4009-5500/5501. ALE-RR na internet: https://al.rr.leg.br/.

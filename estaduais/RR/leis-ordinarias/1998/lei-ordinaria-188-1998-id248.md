@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 188, de 13 de janeiro de 1998
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 LEIN0 188 de 13 de janeiro de 1998.
 
 "Altera dispositivos da Lei n° 59/93, que instituiu o Sistema Tributário Estadual e dá outras providências."

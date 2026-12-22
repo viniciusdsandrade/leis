@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 59, de 28 de dezembro de 1993
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 U^ «M-- tvy- t
 
 t \ »
@@ -153,7 +155,7 @@ V - energia elétrica como mercadoria.
 
 DA NAO-INCIDÊNCIA
 
-Art. 7Q - o imposto não incide sobre operação: ;
+Art. 7º - o imposto não incide sobre operação: ;
 
 I - que destine ao exterior produtos industrializados, excluídos os semi-elaborados definidos em Lei Complementar Federal, assim entendido como semi-elaborado o produto industrializado de qualquer origem, inacabado, que necessite, para a utilização que lhe é própria de nova industrialização.
 

@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 1.084, de 02 de agosto de 2016
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 LEIN° 1-004 DE 2 DE AGOSTO DE 2016.
 
 Autoriza o Poder Executivo a abrir ao Orçamento Fiscal do Estado, em favor da Secretaria de Estado da Fazenda, Crédito Suplementar no valor global de RS 3.475.512,43 (três milhões, quatrocentos e setenta e cinco mil, quinhentos e doze reais e quarenta e três centavos), para reforço de dotações constantes da Lei Orçamentária vigente.

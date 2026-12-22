@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 309, de 19 de dezembro de 2001
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 REPUBLICAÇÃO DA LEI N° 309, DE 19 DE DEZEMBRO DE 2001, PUBLICADA NO | DIÁRIO OFICIAL DO ESTADO N° 237, DE 19 DE DEZEMBRO DE 2001, POR "
 
 "Dispõe sobre o desligamento do Estado de || Roraima, suas Autarquias e Fundações do g Programa de Formação do Patrimônio do ^ Servidor-PASEP." £

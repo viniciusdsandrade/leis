@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 675, de 07 de julho de 2008
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 LEIN°675 DE 7 DE JULHO DE 2008.
 
 "Dispõe sobre alteração de Programas constantes no Plano Plurianual - PPA, para o quadriênio 2008-2011."

@@ -13,92 +13,142 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 1.134, de 13 de dezembro de 2016
 
-ESTADODERORAll\4A "Amazânia: Património dos Brasileiros"
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEINO 1..!34 DE 13 DE DEZEFiBRO DE 2016
+LEI N° 1.134 DE 13 DE DEZEMBRO DE 2016.
 
-Autor'iza o Poder Executivo a abrir ao OrçamentoFiscal do Estado,em favor da Seca'etáriade Estado da Educação e Desporto - SEED, Crédito Suplementar, no valor global de R$4.542.482,40(quatro milhões, quinhentos e quarenta e dois mil, quatrocentos e oitenta e dois reais e qual'ente centavos), para reforço de dotações constante da Lei Orçamentária vigente.
+Autoriza o Poder Executivo a abrir ao Orçamento Fiscal do Estado, em favor da Secretaria de Estado da Educação e Desporto - SEED, Crédito Suplementar, no valor global de R$4.542.482,40(quatro milhões, quinhentos e quarenta e dois mil, quatrocentos e oitenta e dois reais e quarenta centavos), para reforço de dotações constante da Lei Orçamentária vigente.
 
-A GOVERNADOliA DO ESTADO DE RORAIMA Faço saberquc a Assembleia Legislativa aprovou c eu sancionoa seguinte Lei
+A GOVERNADORA DO ESTADO DE RORAIMA
 
-Art. I' Fica o Poder Executivo autorizado a abrir tto Orçamento Fiscal do Estado(Lei n' 1031, cle 21 dc .janeiro cle 2016), em favor da Secretaria dc Estado da Educação c Desporto - SEED, Crédito Suplementar, no valor global clc R$ 4.542.482,40 (quatro milhões, quinhentos e quarenta e dois mil, quatrocentos c oitenta c dois reais c quarenta centavos), para reforço de dotações constante da Lei Orçamcntália vigente, Lendopor objeto o alendimcnto da programaçãoconstantedo Anexo l destaLei.
+Faço saber que a Assembleia Legislativa aprovou e eu sanciono a seguinte Lei:
 
-**Parágrafo único.** O Decreto de Abertura de Crédito Suplementardc quc trata o Art. lo estabeleceráo detalhamentoaté o nível de naturezadc clcspesa,observadasas disposições contidas nesta Lei c nalcgislação vigcnle
+**Art. 1º** Fica o Poder Executivo autorizado a abrir ao Orçamento Fiscal do Estado (Lei n° 1031,
 
-Art. 2' Os recursos necessários à execução do disposto no Art. I' decorrcrão dc recursos
+de 21 de janeiro de 2016), em favor da Secretaria de Estado da Educação e Desporto - SEED, Crédito Suplementar, no valor global de R$ 4.542.482,40 (quatro milhões, quinhentos e quarenta e dois mil, quatrocentos e oitenta e dois reais e quarenta centavos), para reforço de dotações constante da Lei Orçamentária vigente, tendo por objeto o atendimento da programação constante do Anexo I desta Lei.
 
-provenientes dc Excesso de Arrecadação da Fonte 101 - Cota-ParLe do Fundo de Participação dos Estados e do Distrito Federal - FPE, no valor dc R$ 4.542.482,40 (quatro milhões, quinhentos e quarenta e dois mi}, quatrocentos c oitenta c dois reais c quarenta centavos), conforme Anexo 11,desta Lei, nos termos do inciso 11 do Art. 43 da Lei Ro 4.320/64.
+**Parágrafo único.** O Decreto de Abertura de Crédito Suplementar de que trata o Art. 1° estabelecerá o detalhamento até o nível de natureza de despesa, observadas as disposições contidas nesta Lei e na legislação vigente.
 
-Art. 3' Esta Lci entra em vigor na data dc sua publicação
+**Art. 2°** Os recursos necessários à execução do disposto no Art. 1º decorrerão de recursos
 
-Palácio Senador Hélio Campos, 13 de de ;T !,! fii51 'o de 2016
+provenientes de Excesso de Arrecadação da Fonte 101 - Cota-Parte do Fundo de Participação dos Estados e do Distrito Federal - FPE, no valor de R$ 4.542.482,40 (quatro milhões, quinhentos e quarenta e dois mil, quatrocentos e oitenta e dois reais e quarenta centavos), conforme Anexo II, desta Lei, nos termos do inciso Il do Art. 43 da Lei n° 4.320/64.
 
-Govcrnadora do EsLadddc Roraima
+**Art. 3º** Esta Lei entra em vigor na data de sua publicação.
 
-Palácio Senador lléiio Campos $
+Palácio Senador Hélio Campos, 13 de dezembro de 2016.
 
-\ Pntça clo Centro Cívico s/n" - CE}); 69.301-380 -Boa Vista-RR -- Brasil GOVERNO E-inaii.:gabincte@gabgov.rr.gov.br -- ROR#slMA -- Fome/Fax:(95) 212i 7930/ 21217932
+SUELY CAMPOS
 
-ESTÁ\DO DE RORAIMA "Amazõnia: Património dos Brasileiros"
+Governadora do Estado de Roraima
 
-ANEXOI
+Palácio Senador Hélio Campos
 
-17SF=CRl:VARIA »l; l:SOADOD \ EDtjCAÇÃO l.: l)l:SI'OR'l'O 17101SECRETARIA l)E ESTAI)O DA EI)UCAÇÃO E l)ESPOliTO FONTE: ]O] - COTA-PARTE ])O FUNDO ])E ]'AliT]C]!)AçÃO ])OS ESTADOS E DO DISTRITO Fl:l)ORAI, - l;Pl; RS l,Oo
+Praça do Centro Cívico s/n° - CEP: 69.301-380 - Boa Vista-RR - Brasil
 
-CIZEDI'j'O ESPECI/\l. l)ROGRAMA l)E TR/\BALllO - (StJPI Ei\'ll:NTAÇÃO)
+E-mail.:gabinete @gabgov.r.gov.br
 
-CóDiGO ESPECIFICAÇÃO PTE l PROJET0 l AI'l'Vii)Ai)}i: l TOT'AL
+POL
 
-EDUCAÇÃO 2.739.959,.19 2.739.959,19
+Fone/Fax: (95) 21217930 / 21217932
 
-ENSINOFUNDAMENTAL 2.739.959,19 2.739.959,'19
+- RORAMA -
 
-DESENVOLVIMENTO DA EI)UCAÇÃO 13ÁSiCA 2.739.959,'19 2.739.959,19 [)ES[.!NVOLV]]!R !! ];Oii']'At.]]C]11{ O ]:NSINO COM COND]ÇÕES DE QUAL.]])AD]:: NOS DIVERSOS N]V]i]S ]: N401)AL]])ODES.
+## ANEXO I
 
-i2.3ó].080.2]94 =g111lrKNCIAAO EDUCANDO ro OA UOUCAçÂO BÁsicA
+17 SECRETARIA DE ESTADO DA EDUCAÇÃO E DESPORTO
 
-DESPESOSCORRENTES 101 2.739.959.19 2.739.959,19 339030 NIATERIAL DE CONSUMO 101 2.739.959,'19 2.739.959,19
+17101 SECRETARIA DE ESTADO DA EDUCAÇÃO E DESPORTO FONTE: 101 - COTA-PARTE DO FUNDO DE PARTICIPAÇÃO DOS ESTADOS E DO DISTRITO FEDERAL - FPE R$ 1,00
 
-EDUCAÇÃO 1.578.587,67 1.578.587,67
+CRÉDITO ESPECIAL
+
+PROGRAMA DE TRABALHO - (SUPLEMENTAÇÃO)
+
+| CÓDIGO | ESPECIFICAÇÃO | FTE PROJETO ATIVIDADE | TOTAL |
+|---|---|---|---|
+| EDUCAÇÃO |  |  |  |
+|  |  | 2.739.959,19 | 2.739.959,19 |
+
+ENSINO FUNDAMENTAL 2.739.959,19 2.739.959,19
+
+DESENVOLVIMENTO DA EDUCAÇÃO BÁSICA - 2.739.959,19 2.739.959,19
+
+ESENVOLVER E FORTALECER O ENSINO COM CONDIÇÕES D UALIDADE NOS DIVERSOS NÍVEIS E MODALIDADE
+
+12.361.080.2194 MANUTENÇÃO E FORTALECIMENTO DA EDUCAÇÃO BÁSICA E
+
+ASSISTÊNCIA AO EDUCANDO
+
+| DESPESAS CORRENTES | 101 |
+|---|---|
+|  | 2.739.959,19 2.739.959,19 |
+| 339030 - MATERIAL DE CONSUMO | 101 |
+|  | 2.739.959,19 2739.959,19 |
+| EDUCAÇÃO |  |
+|  | - 1.578.587,67 1.578.587,67 |
 
 ENSINO MÉDIO 1.578.587,67 1.578.587,67
 
-DESENVOLVIMt:NI'o DA EDUCAÇÃOBÁSICA 1.578.587,67 1.578.587,67 DESENVOLVEIZ 11FOliTAl-llClil{ O liNS[NO COM Cona)içõi:S DI QUAL,IDADE NOS D[Vl:liSOS N]'VE]S E N]ODALIDADES
+DESENVOLVIMENTO DA EDUCAÇÃO BÁSICA 1.578.587,67 1.578.587,67
 
-12.362.080.2202 MANUI'ENÇÃO E FORTALECIMENTO DO ENSINO h411l)IO
+DESENVOLVER E FORTALECER O ENSINO COM CONDIÇÕES DE QUALIDADE NOS DIVERSOS NÍVEIS E MODALIDADES.
 
-DESPESASCORRENTES 101 1.578.587,67 }.578.587,67 339030- MA'n:REAL DE CONSUMO 101 ].578.587,67 1.578.587,67
+12.362.080.2202 MANUTENÇÃO E FORTALECIMENTO DO ENSINO MÉDIO
 
-EDUCAÇÃO 223.935,54 223.935.54
+| DESPESAS CORRENTES | 101 | 1.578.587,67 | 1.578.587,67 |
+|---|---|---|---|
+| 339030 - MATERIAL DE CONSUMO | 101 | 1.578.587,67 1.578.587,67 |  |
+| EDUCAÇÃO |  |  |  |
+|  |  | 223.935,54 | 223.935,54 |
+| EDUCAÇÃO DE JOVENS E ADULTOS |  |  |  |
+|  |  | 223.935,54 | 223.935,54 |
+| DESENVOLVIMENTO DA EDUCAÇÃO BÁSICA |  |  |  |
+|  | - | 223.935,54 | 223.935,54 |
 
-}ZDUCAÇAODEJOVENSEAt)ULTOS 223.935,54 223.935,54
+DESENVOLVER E FORTALECER O ENSINO COM CONDIÇÕES DI QUALIDADE NOS DIVERSOS NÍVEIS E MODALIDADES
 
-DESENVOLVibll:N'l'O DA EI)UCAÇÃO BÁSICA 223.935.54 223.935.54 DESENVOI.VER E FoRTALECEE{ O ENSINO COM CONDIÇÕES DE QUALiOAOi! NOS DIVERSOS NÍVEIS E NIODAI.IDAS)ES.
+12.366.080.2203 MANUTENÇÃO E FORTALECIMENTO DA EDUCAÇÃO DE JOVENS E
 
-12.366.080.2203 N-MANUTENÇÃO E FORTALEClh'lEN'l'O DA F:i)UCAÇÃO DE JOVl:NS E
+Palácio Senador Hélio Campos
 
-PaE:ido Senador' Hélio Campos Praçado Centro Cívico s/n'' - CE1': 69.301 -380 -Boa Vi Brasa E-tnail.:gal)incte(@gabgov.rr.gov.br cone/Fax: r95) 212] 7930/ 21217932
+Praça do Centro Cívico s/n° - CEP: 69.301-380 -Boa Vista-RR - Brasil GOVERNO E-mail. gabinete @gabgov.rr.gov.br o povo
 
-@ ESTADO DE RORAIMA Amazõnia: Património dos Brasileiros
+Fone/Fax: (95) 21217930 / 21217932
 
-ANEXOll
+- RORAIMA -
 
-!7 SECRETARIA DE ESTADO DA EDUCAÇÃO E DESPORTO
+ADULTOS
 
-17101SECRETARIA DE ESTADO DA EDUCAÇÃO E DESPORTO
+| DESPESAS CORRENTES | 101 | 223.935,54 | 223.935,54 |
+|---|---|---|---|
+| 339030 - MATERIAL DE CONSUMO | 101 | 223.935,54 | 223.935,54 |
+| TOTAL |  | 4.542.482,40 | 4.542.482,40 |
 
-ANEXOll QUADRODERECEITA
+## ANEXO II
 
-FONTE: 101- COTA-PARTE DO FUNI)O l)E PARTICIPAÇÃO DOS ESTADOSE DO l)ISTRITO FEDERAL-FPE
+17 SECRETARIA DE ESTADO DA EDUCAÇÃO E DESPORTO
 
-CÓDIGO ESPECIFICAÇÃO VALOR (R$1,00)
+17101 SECRETARIA DE ESTADO DA EDUCAÇÃO E DESPORTO
 
-Transferência Correntes 4.542.482.40 1700.00.00
+## ANEXO 1I
 
-Transferência da União 4.542.482.40 1721.00.00
+QUADRO DE RECEITA
 
-172].01.00 l)articípação na Receita da União 4.542.482.40 Cota-Parte do Fundo de Participação dos E»'atados e do Dista'ito 172].01.0} Federal 4.542.482.40
+FONTE: 101 - COTA-PARTE DO FUNDO DE PARTICIPAÇÃO DOS ESTADOS E DO DISTRITO FEDERAL - FPE
 
-Total 4.542.482.40
+| CÓDIGO | ESPECIFICAÇÃO | VALOR (R$ 1,00) |
+|---|---|---|
+|  | Transferência Correntes | 4.542.482,40 |
+| 1700.00.00 |  |  |
+| 1721.00.00 Transferência da União |  | 4.542.482,40 |
+| 1721.01.00 Participação na Receita da União |  | 4.542.482,40 |
+|  | Cota-Parte do Fundo de Participação dos Estados e do Distrito |  |
+| 1721.01.01 Federal |  | 4.542.482,40 |
+|  |  | Total 4.542.482,40 |
 
-Palácio Será(!or l-hélio Campos I'raça do Centro (:ívico s/n" - CEP: 69.301-380 -Boa Vista-Rl{ Brasil E-mail.:gabinete(@gat)gov.rr.gov.bí cone/Fax:(95) 2]2] 7930/ 2t21 7932
+Palácio Senador Hélio Campos
+
+Praça do Centro Cívico s/n° - CEP: 69.301-380 -Boa Vista-RR - Brasil
+
+E-mail.:gabinete @gabgov.rr.gov.br Fone/Fax: (95) 21217930 / 21217932
+
+w KORAMA .

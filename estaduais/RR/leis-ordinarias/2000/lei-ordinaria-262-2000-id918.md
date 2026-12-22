@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 262, de 23 de junho de 2000
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 " A m a z ô n i a : P a t r i m ô n i o dos Brasileiros"
 
 LEI N£ 262 DE 23 DE JUNHO DE 2000

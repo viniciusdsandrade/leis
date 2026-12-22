@@ -13,38 +13,46 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.242, de 25 de agosto de 2025
 
-25/08/2025. 14:48 SEI/GRR - 18953045 - Lei Ordinária
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Estado de Roraima 'Át12azõnia:património dos brasileiros"
+Estado de Roraima "Amazônia: patrimônio dos brasileiros"
 
-LEI N' 2.242, DE 25 DE AGOSTO DE 2025
+LEI N° 2.242, DE 25 DE AGOSTO DE 2025.
 
-Altera ementa e capuz do art. I', acrescendo parágrafos e capa// do art. 2' da
+Altera ementa e caput do art. I°, acrescendo parágrafos e caput do art. 2° da Lei n° 161, de 30 de dezembro de 1996 e dá outras providências.
 
-Lei n' 161, de 30 de dezembro de 1996 e dá outras providências.
+O GOVERNADOR DO ESTADO DE RORAIMA:
 
-OGOVERNADORDOESTADODERORAIMA Faço saber que a Assembleia Legislativa aprovou e eu sanciono a seguinte Lei
+Faço saber que a Assembleia Legislativa aprovou e eu sanciono a seguinte Lei:
 
-Art. I' A ementa da Lei n' 161, de 30 de dezembro de 1996, passa a viÊ;orarcom a seguinte redução:
+**Art. 1°** A ementa da Lei n° 161, de 30 de dezembro de 1996, passa a vigorar com a seguinte redação:
 
-'Dispõe sobre a cessão gratuita de passagensno sistema intemlunicipa] rodoviário regular de passageirosaos profissionais de segurançapl;lblica, desde que estala em deslocamento ao serviço ou dele;retomando". (NR)
+"Dispõe sobre a cessão gratuita de passagens no sistema intermunicipal rodoviário regular de passageiros aos profissionais de segurança pública desde que esteja em deslocamento ao serviço ou dele retornando". (NR):
 
-Art. 2' O capta/ do art. I' da Lei n' 161, de 30 de dezembro de 1996, passa a vigorar com a seguinte redação e acrescido dos seguintes parágrafos: "Art. I' As empresas concessionárias ou pemüssionlárias do sistema estadual do üansporte coletivo intemaunlcipal, cadastradasjunto ao órgão competente, cederão gratuita e obrigatoriamente por horário, duas passage;$ aos profissionais de segurança pública, quando d-o deslocamento ijliesses servidores da capital a seuspostos de serviços e desti3sao Comando Gevâl. $ 1' Sãoprofissionais de segurançapública do captardeste artigo aqudls que exercem cargo nos órgãos discriminados no art. 170 da Constituição Estadual e desde que devidamente identificados e estqam em serviço.
+**Art. 2º** O caput do art. 1° da Lei n° 161, de 30 de dezembro de 1996, passa a vigorar com a seguinte redação e acrescido dos seguintes parágrafos:
 
-g 2' O acesso gratuito aa serviço de transporte co]etivo intermunicipa] rodoviário regular de passageirosüca limitado a cota máxima de 02 (dois) profissionais de segurançapública, podendoa referida cota ser aumentada,de acordo com a disponibilidade de assentosexistentespróximo ao horário de embarque." (NR)
+"Art. 1° As empresas concessionárias ou permissionárias do sisterna estadual do transporte coletivo intermunicipal, cadastradas junto ao orgão competente cederão gratuita e obrigatoriamente por horário, duas passagens aos profissionais de segurança pública, quando do deslocamento desses servidores da capital a seus postos de serviços e destes ao Comando Geral.
 
-Art. 3' O capta/ do art. 2' da Lei n' 161, de 30 de dezembro de 1996, lpassaa vigorar com a seguinte redação: "Alt. 2' Para usufruir do beneficio constantedesta Lei, o profissional de segurançapública deverá apresentarao motorista ou funcionário responsável Carteira de Identidade Funcional, fornecida pelo seu respectivo órgão". (NR)
+**§ 1°** São profissionais de segurança pública do caput deste artigo aqueles que exercem cargo nos órgãos discriminados no art. 170 da Constituição Estadual e desde que devidamente identificados e estejam em serviço.
 
-Art. 4' EstaLei entraem vigor apósa suapublicação
+**§ 2°** O acesso gratuito ao serviço de transporte coletivo intermunicipal rodoviário regular de passageiros fica limitado a cota máxima de 02 (dois profissionais de segurança pública, podendo a referida cota ser aumentada, d acordo com a disponibilidade de assentos existentes próximo ao horário de
 
-Palácio Senador Hélio Campos/RR, 25 de agosto de 2025
+**Art. 3°** O caput do art. 2° da Lei n° 161, de 30 de dezembro de 1996, passa a vigorar com a seguinte redação:
 
-(assinatura eletrõnica) ANTONIO DENA]UUM Governador do Estado de Roraima
+"Art. 2º Para usufruir do benefício constante desta Lei, o profissional de segurança pública deverá apresentar ao motorista ou funcionário responsável Carteira de Identidade Funcional, fornecida pelo seu respectivo órgão". (NR)
 
-25/08/2025,14:48 SEI/GRR - 18953045 - Lei Ordinária
+**Art. 4º** Esta Lei entra em vigor após a sua publicação.
 
-Documento assinadoeletronicamente por Antonio Denarium, Governador do Estado de Roraima, em 25/08/2025, às 14:41, conforme Art. 5', Xlll, ''b'', do Decreto N' 27.971-E/2019
+Palácio Senador Hélio Campos/RR, 25 de agosto de 2025.
 
-A autenticidade do documento pode ser conferida no endereço!!UIZS:ZzjSg!:rr:ge)cJ2iZalllel311cêr infomtando o código veriHicador 18855884 e o código CRC96EDE467.
+(assinatura eletrônica) ANTONIO DENARIUM Governador do Estado de Roraima
+
+https://sei.rr.aov.br/sei/controlador.nho ?acan=documento imprimir wahlaran ninemaaruara vicializarlid Analimanta-307200670 infra mintom sei! 8 Documento assinado eletronicamente por Antonio Denarium, Governador do Estado de
+
+Roraima, em 25/08/2025, às 14:41, conforme Art. 5°, XIII, "b", do Decreto N° 27.971-E/2019.
+
+A autenticidade do documento pode ser conferida no endereço https://sei.r.gov.br/autenticar informando o código verificador 18855884 e o código CRC 96EDE467.
 
 13101.0002176/2025.11 18953045v2
+
+https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=20768967&infra\_sistem.. 2/2

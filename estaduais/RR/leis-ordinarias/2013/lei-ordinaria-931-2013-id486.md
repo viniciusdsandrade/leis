@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 931, de 11 de novembro de 2013
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 &
 
 i ESTADO DE RORAIMA í5 "Amazônia: Patrimônio dos Brasileiros" 1 O

@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 203, de 23 de janeiro de 2013
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 IR LEGISLATIVO / RORRItifl 2HAN-2813 11:26 000033 2/2
 
 GOVERNO DE RORAIMA "Amazônia: Patrimônio dos Brasileiros"

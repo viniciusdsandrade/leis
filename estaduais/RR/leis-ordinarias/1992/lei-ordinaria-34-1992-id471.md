@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 34, de 30 de dezembro de 1992
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 v\ v
 
 LEI NO 034 DE 30 DE DEZEMBRO DE 1992
@@ -29,7 +31,7 @@ Art. 1© - Os casos de tortura e tratamento desumano, verificados era presídios
 
 Ari:. 2e - A omissão ou prestação de informação falsa por qualquer servidor ou pessoas detentoras de cargos demissíveis "ad nutum", lotados em presídios e cadeias, implicará na ; imediata suspensão de suas funções até a conclusão dos trabalhos da comissão de que dispõe esta LEI.
 
-**Art. 30** - Concluídos os trabalhos da Comissão, os in fratores citados por prática de tratamento desumano, serão automati camente afastados até a conclusão do Inquérito Administrativo.
+**Art. 3º** - Concluídos os trabalhos da Comissão, os in fratores citados por prática de tratamento desumano, serão automati camente afastados até a conclusão do Inquérito Administrativo.
 
 X
 
@@ -37,9 +39,9 @@ X
 
 Parágrafo Onico - Após a conclusão do Inquérito Admi nistrativo, os infratores por prática de tratamentos desumanos, não poderão exercer cargos públicos e/ou função de confiança, no âmbito das esferas estaduais e municipais por prazo não inferior a 5(cinco) anos.
 
-**Art. 40** - Esta LEI entrará em vigor na data de sua pu blicação.
+**Art. 4º** - Esta LEI entrará em vigor na data de sua pu blicação.
 
-**Art. 50** - Revoga-se as disposições em contrário.
+**Art. 5º** - Revoga-se as disposições em contrário.
 
 Palácio Senador Hélio Campos, 30. de Dezembro de 1992
 

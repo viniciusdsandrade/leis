@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 75, de 19 de julho de 2004
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 \_s5/0";, 101
 
 GOVERNO DE RORAIMA "AMAZONIA: PATRIMONIO DOS BRASILEIROS"

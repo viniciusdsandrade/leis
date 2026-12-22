@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 1.194, de 10 de julho de 2017
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 LEI N ° 1194 DE 10 DE JULHO DE 2017
 
 Altera a Lei n° 317, de 31 de dezembro de 2001, que "Dispõe sobre a criação da Secretaria de Estado da Justiça e Cidadania e dá outras providências", e cria na sua estrutura a Coordenadoria Estadual de Defesa do Consumidor — PROCON/RR, assim como regulamenta o Conselho Estadual de Defesa do Consumidor — CONDECON/RR.

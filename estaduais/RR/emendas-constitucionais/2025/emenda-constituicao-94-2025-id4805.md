@@ -13,24 +13,40 @@ baixado_em: 2026-10-13
 ---
 # Emenda à Constituição nº 94, de 18 de dezembro de 2024
 
-©g ASSEMBLEIA LEGiSLAnvA no ESTADO DE RORAiMA Hlil11p:=H9:rna
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-EMENDA À CONSTITUIÇÃO N. 094, DE 18 DE DEZEMBRO Dj12024
+ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA ASSEISA FIA LICASATIVA DO ESTADO DE Roraima Roraima Assembleia Legislativa - O pastor do pm.
 
-Acrescentao $ 1l ao artigo 27 da Constituição do Estado de Roraima.
+EMENDA À CONSTITUIÇÃO N. 094, DE 18 DE DEZEMBRO DE 2024
 
-A MESA DIRETOjtA DA ASSEMBLEIALEGISLATIVA DO :ESTADODE ROjiA]MA, nos termos do $ 3' do art. 39 da Constituição Estadual,promulga a seguinte
+Acrescenta o § 11 ao artigo 27 da Constituição do Estado de Roraima.
+
+A MESA DIRETORA DA ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA, nos termos do § 3° do art. 39 da Constituição Estadual, promulga a seguinte
 
 Emenda ao Texto Constitucional:
 
-Art. I' Fica acrescentadoo $11 ao artigo 27 da Constituição do Estado de Roraima, com a seguinte redação:
+**Art. 1°** Fica acrescentado o §11 ao artigo 27 da Constituição do Estado de Roraima, com a seguinte redação:
 
-ccA..+ ''"7 r l
+"Art. 27.[...])
 
-$ll. Os proventos e pensões dos agentes públicos vitalícios inativos serão pagos na mesma data em que o:; membros em atividade recebem seus subsídios,figurando em folha de pagamento expedida pelo respectivo Poder ou órgão autónomo, realizada, neste caso, a devida compensação financeira mensal junto ao Instituto de Previdência do Estado de Roralima. (NR)
+**§11.** Os proventos e pensões dos agentes públicos vitalícios inativos serão pagos na mesma data em que os membros em atividade recebem seus subsídios, figurando em folha de pagamento expedida pelo respectivo Poder ou órgão autônomo, realizada, neste caso, a devida compensação financeira mensal junto ao Instituto de Previdência do Estado de Roraima. (NR)
 
-Art. 2' Esta Emenda Constitucional entra em vigor na data de sua publi-;ação
+**Art. 2°** Esta Emenda Constitucional entra em vigor na data de sua publicação.
 
-Palácio Antânio Augusto Martins, 18 de deze:moro de 2024
+Palácio Antônio Augusto Martins, 18 de dezembro de 2024.
 
-Praça do Centro Cívico, 202 Centro -- Fine (95) 3623-1395 Telefax (95) 3224-7777 -- CEP 69309-380 Boa Vista -- Roraima -- Brasil -- ALE na Intemet: 3vlvw,a!:!.!.:!ea:b.
+Deputado Estado SOLDADO SAMPAIO
+
+Presidente da Assemana Legislativa do Estado de Roraima
+
+Deputado Estadual JORGE EVERTON
+
+1° Secretário da Assembleia Legislativa do Estado de Roraima
+
+Deputada Estadual AUR EL INA MEDEIROS
+
+2ª Secretária da Assembleia Legislativa do Estado de Roraima
+
+Praça do Centro Cívico, 202 - Centro - Fone (95) 3623-1395 - Telefax (95) 3224-7777 - CEP 69309-380
+
+Boa Vista - Roraima - Brasil - ALE na Internet: www.al.rr.leg.br

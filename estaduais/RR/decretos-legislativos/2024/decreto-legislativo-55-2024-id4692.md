@@ -13,24 +13,34 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 55, de 27 de agosto de 2024
 
-@ l$1 ASSEMBLEIA LEGiSLATivA DO ESTADO DE RORAiMA $:1$ j!:raima
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-DECRETOLEGISLATIVON.55/2024
+ASEMBLEIA LEGISLATIA DORSENO MORAM O Berama
 
-Concedea comenda Orgulho de Roraima às pessoas que indica e dá outras providências.
+DECRETO LEGISLATIVO N. 55/2024
 
-A ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIM.A.faz saberque o Plenário aprovou e eu, Presidente da Assembleia Legislativa, pt'omulgo o seguinte Decreto Legislativo :
+Concede a comenda Orgulho de Roraima às pessoas que indica e dá outras providências.
 
-Art. I' Fica concedida a comenda Orgulho de Roraima, criada pela Resolução n. lO, de 08 de abril de 2009, aos Senhores:
+A ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA faz saber que o Plenário aprovou e eu, Presidente da Assembleia Legislativa, promulgo o seguinte Decreto Legislativo:
 
-1 - Helton Dhiony de Oliveira Santos; 11- Rafael Coelho Viana; 111- Gabriel Peixoto Cordeiro; e
+**Art. 1°** Fica concedida a comenda Orgulho de Roraima, criada pela Resolução n. 10, de 08 de abril de 2009, aos Senhores:
 
-IV - lvo Olivetan Pereira Souza
+1 - Helton Dhiony de Oliveira Santos;
 
-Art. 2' A Mesa Diretora adotará as providências necessáriasà realização de sessão para entrega da comenda constante do presente instrumento normativo.
+Il - Rafael Coelho Viana;
 
-Art. 3' Este decreto legislativo entra em vigor na data de sua publicaçlão.
+III - Gabriel Peixoto Cordeiro; e
 
-Palácio Antânio Augusto Mastins, 27 de agosto de 2024
+IV - Ivo Olivetan Pereira Souza.
 
-Praçado Centro Cívico, 202 -- Centro CEP 69301-380 Boa Vista Roraima Brasit. Fone(95) 4009-5500/5501 ALE-RR na intemet: !!EpS;#a!:!!: !çz:br/.
+**Art. 2°** A Mesa Diretora adotará as providências necessárias à realização de sessão para entrega da comenda constante do presente instrumento normativo.
+
+**Art. 3º** Este decreto legislativo entra em vigor na data de sua publicação.
+
+Palácio Antônio Augusto Martins, 27 de agosto de 2024.
+
+Deputado Este a SOLDADO SAMPAIO
+
+Presidente da Asse leia Legislativa do Estado de Roraima
+
+Praça do Centro Cívico, 202 - Centro - CEP 69301-380 - Boa Vista - Roraima - Brasil. Fone (95) 4009-5500/5501. ALE-RR na internet: https://al.rr.leg.br/.

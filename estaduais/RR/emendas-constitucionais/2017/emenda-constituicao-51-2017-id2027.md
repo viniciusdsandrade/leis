@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Emenda à Constituição nº 51, de 16 de maio de 2017
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 ASSEMBLEIA LEGISLATIVA Do ESTADO DE RORAIMA -Amazônia: Patrimônio dos BrasileI f OS- ASSEMBLEIA LEGISLATIVA
 
 EMENDA CONSTITUCIONAL N° 051/2017.

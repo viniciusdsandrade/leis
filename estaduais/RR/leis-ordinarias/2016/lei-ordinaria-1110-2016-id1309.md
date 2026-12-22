@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 1.110, de 24 de outubro de 2016
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA JP "Amazônia: Patrimônio dos Brasileiros" ASSEMBLEIA LEGISLATIVA DE \*DRAINA
 
 LEI N° 1.110 DE 24 de outubro de 2016

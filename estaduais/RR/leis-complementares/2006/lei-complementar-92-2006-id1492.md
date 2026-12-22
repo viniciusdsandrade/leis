@@ -13,96 +13,114 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 92, de 13 de janeiro de 2006
 
--
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-`.2:35 2N3/2?,06 2H1242 RSSENSLEIR LESISUITIVR/RORPl ifi "Amazonia: Patrimonio dos Brasileiros"
+GOVERNO DE RORAIMA "Amazônia: Patrimônio dos Brasileiros"
 
-ERRATA No Diario Oficial do Estado de Roraima 255, de 16 de janeiro de 2006, referente a Lei 517, de 13 de janeiro de 2006.
+ERRATA
 
-ONDE SE LE:
+No Diário Oficial do Estado de Roraima n° 255, de 16 de janeiro de 2006,
+
+referente à Lei n° 517, de 13 de janeiro de 2006.
+
+ONDE SE LÊ:
 
 LEI N° 517 DE 13 DE JANEIRO DE 2006.
+
+"Altera os artigos 31, 41, 42 e 42-B da Lei Complementar n° 002, de 22 de setembro de 1993, e dá outras providências".
+
+O GOVERNO DO ESTADO DE RORAIMA:
+
+Faço saber que a Assembléia Legislativa aprovou e eu sanciono a seguinte Lei:
 
 LEIA-SE:
 
 LEI COMPLEMENTAR N° 92 DE 13 DE JANEIRO DE 2006.
 
-Faco saber que a Assembleia Legislativa aprovou e eu sanciono a seguinte Lei Complementar:
+"Altera os artigos 31, 41, 42 e 42-B da ei Complementar n° 002, de 22 d setembro 1993, e dá outras providências".
 
-Palacio Senador Helio Camp s/RIZ, 14 de marco de 2006.
+O GOVERNO DO ESTADO DE RORAIMA:
 
-OTTOMAR DE SOUSA PIN 0 Governador do Estado de Ro ma
+Faço saber que a Assembléia Legislativa aprovou e eu sanciono a seguinte Lei Complementar:
 
-"Amazonia: Patrinionio dos Brasileiros"
+Palácio Senador Hélio Campos/RR, 14 de março de 2006.
 
-JANE I RO DE 2006.
+OTTONA DE SOISA PITO
 
-:2:?94. 3/01/2W 00@e 27PSSENBIEIR IESISIATIUMORPIMR
+|  |  | = DO A OR |  |  |
+|---|---|---|---|---|
+|  |  |  | GOVERNO DE RORAIMA |  |
+|  |  |  | "Amazônia: Patrimônio dos Brasileiros" |  |
+| LEI N° 517 | DE 13 | DE | JANEIRO | DE 2006. |
 
-LEI N° 517 DE 1 3 DE
+"Altera os artigos 31, 41, 42 e 42-B da Lei Complementar n° 002, de 22 de setembro de 1993, e dá outras providências".
 
-**Art. 1°** Os dispositivos a seguir elencados, da Lei Complementar n° 002, de 22 de setembro de 1993, que instituiu o Codigo de Organizacao Judiciaria do Estado de Roraima, passam a vigorar com a seguinte redacao:
+O GOVERNO DO ESTADO DE RORAIMA: Faço saber que a Assembléia Legislativa aprovou e eu sanciono a seguinte Lei:
 
-**Art. 331.** Na Comarca de Boa Vista funcionarao 20 (vinte) Juizes de Direito, titulares, com jurisdicao nas seguintes Varas:
+**Art. 1°** Os dispositivos a seguir elencados, da Lei Complementar n° 002, de 22 de S setembro de 1993, que instituiu o Código de Organização Judiciária do Estado de Roraima, passam a vigorar com a seguinte redação:
+
+**Art. 331.** Na Comarca de Boa Vista funcionarão 20 (vinte) Juízes de Direito, titulares, com jurisdição nas seguintes Varas:
 
 I a VI - Omissis;
 
-VII - 2a Vara Criminal - toxicos, habeas-corpus, crimes contra os costumes, crimes contra crianca, adolescente e idoso;
+VII - 2ª Vara Criminal - tóxicos, habeas-corpus, crimes contra os costumes, crimes contra criança, adolescente e idoso;
 
-VIII - omissis;
+VIII - omissis:
 
-IX - 48, 58 e 68 Varas Criminais - competencia generica; X a XII - Omissis;
+IX - 4ª, 5ª e 6" Varas Criminais - competência genérica; X a XII - Omissis;
 
-XIII - Vara da Justica. Itinerante;
+XIII - Vara da Justiça Itinerante;
 
 XIV - Omissis;
 
 §§ 1° a 3° Omissis.
 
-**Art. 41.** Ao Juiz de Direito da 2a Vara Criminal compete processar e julgar:
+**Art. 41.** Ao Juiz de Direito da 2ª Vara Criminal compete processar e julgar:
 
-I- os feitos relativos ao trafico
+I - os feitos relativos ao tráfico ilícito;
 
-II - os crimes contra os costumes;
+Il - os crimes contra os costumes;
 
-III - os crimes praticados contra a crianca e o adolescente;
+III - os crimes praticados contra a criança e o adolescente;
 
 IV - os crimes praticados contra o idoso; e
 
 V - os pedidos de habeas-corpus.
 
-**Art. 42.** Aos es da 4a, 5a e 68 Varas Criminais compete processar e julgar todos os demais feitos s nao compreendidos na competencia especial da la, 2a e 38 Varas Criminais.
+**Art. 42.** Aos Juizes da 4\*, 5ª e 6° Varas Criminais compete processar e julgar todos os demais feitos ofiminais não compreendidos na competência especial da 1", 2ª e 3ª Varas Criminais.
 
-**Art. 42-B.** uiz de Direito da Vara Itinerante compete:
+**Art. 42-B.** Ao/Juiz de Direito da Vara Itinerante compete:
 
-"Amazonia: Patrimanio dos Brasileiros"
+L0 DE NON
 
-I - conciliar e homologar acordos nas causas civeis que envolvam as seguintes materias:
+GOVERNO DE RORAIMA "Amazônia: Patrimônio dos Brasileiros"
 
-a) de competencia dos Juizados Especiais;
+I - conciliar e homologar acordos nas causas cíveis que envolvam as seguintes matérias:
 
-b) separacao judicial, conversao de separac'a'o judicial em divarcio, divOrcio direto e dissolucao de sociedade de fato;
+a) de competência dos Juizados Especiais;
 
-c) reconhecimento de uniao esthel como entidade familiar (art. 226 da Constituicao Federal);
+b) separação judicial, conversão de separação judicial em divórcio, divórcio direto e dissolução de sociedade de fato;
+
+c) reconhecimento de união estável como entidade familiar (art. 226 da Constituição Federal);
 
 d) restabelecimento de sociedade conjugal;
 
-e) reconhecimento de patemidade,
+e) reconhecimento de paternidade;
 
-f) alimentos, posse e guarda de filhos menores, ressalvada a competencia do Juizado da Infancia e Juventude;
+f) alimentos, posse e guarda de filhos menores, ressalvada a competência do Juizado da Infância e Juventude;
 
-II - revisar e executar seus acordos.
+Il - revisar e executar seus acordos.
 
-**§ 1°** Somente as pessoas consideradas pobres, na forma da Lei 1.060/50, poderao ser partes nos processos de competencia da Vara da Justica Itinerante.
+**§ 1°** Somente as pessoas consideradas pobres, na forma da Lei 1.060/50, poderão ser partes nos processos de competência da Vara da Justiça Itinerante.
 
-**§ 2°** O exercicio do direito de acao na Vara de Justica Itinerante e facultativo aos interessados.
+**§ 2º** O exercício do direito de ação na Vara de Justiça Itinerante é facultativo aos interessados.
 
-**§ 3°** O Tribunal de Justica, mediante resolucao, podera vincular a Vara da Justica Itinerante a execuc,ao de programas de acesso ao Judiciario.
+**§ 3°** 0 Tribunal de Justiça, mediante resolução, poderá vincular à Vara da Justiça Itinerante a execução de programas de acesso ao Judiciário.
 
-**Art. 2°** Esta Lei Complementar entra em vigor na data de sua publicacao.
+**Art. 2º** Esta Lei Complementar entra em vigor na data de sua publicação.
 
-**Art. 3°** Revogam-se as disposicOes em contrario, em especial os artigos 31, XIII, e 42-B da Lei Complementar Estadual n° 002/93.
+**Art. 3º** Revogam-se as disposições em contrário, em especial os artigos 31, XIII, e 42-B da Lei Complementar Estadual n° 002/93.
 
-Palacio Senador Helio Campos/RR, 1 3 de Janeiro de 2006.
+Palácio Senador Hélio Campos/RR, : 13 de Janeiro de 2006.
 
-OTTOMAR DE SO SA PINTO Govemador do Est o de Roraima
+OTTOMAR DE SOUSA PINTO

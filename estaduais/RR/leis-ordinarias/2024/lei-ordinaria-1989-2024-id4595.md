@@ -13,26 +13,36 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 1.989, de 20 de maio de 2024
 
-Estado de Roraima "Amazânia: património dos brasileiros"
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI Ne 1.989, DE 20 DE MAIO DE 2024
+Estado de Roraima
 
-Institui, no Calendário Oficial de Eventos do Estado de lk)raima. o Dia da Policial Militar Feminina. a ser comemorado anualmente, no dia 24 de abril.
+"Amazônia: patrimônio dos brasileiros"
 
-O GOVERNADORDO ESTADO DERORAIMA: Faço saber que a Assembleia Legislativa aprovou e eu sanciono a seguinte Lei:
+LEI Nº 1.989, DE 20 DE MAIO DE 2024.
 
-Art. lg Fica instituído no CalendárioOficial de Eventos do Estado de Roraima, o Dia da Policial Militar Feminina, a ser comemorado, anualmente, no dia 24 de abril
+Institui, no Calendário Oficial de Eventos do Estado de Roraima, o Dia da Policial Militar Feminina, a ser comemorado anualmente, no dia 24 de abril.
 
-Art. 2e Esta Lei entra em vigor na data de sua publicaçãc.
+O GOVERNADOR DO ESTADO DE RORAIMA:
 
-Palácio Senador Hélio Campos/RR, 20 de maio de 2024
+Faço saber que a Assembleia Legislativa aprovou e eu sanciono a seguinte Lei:
 
-(assinatura eletrânica) ANTONIO DENARIUM Governador do Estado de Roraima
+**Art. 1º** Fica instituído no Calendário Oficial de Eventos do Estado de Roraima, o Dia da Policial Militar Feminina, a ser comemorado, anualmente, no dia 24 de abril.
 
-Documento assinado eletronicamente por Antonio Denarium, Governador do Estado de Roraima, em 20/05/2024, às I0:17, conforme Art. 59, Xlll, ''b", do Decreto NP 27.971-E/21019.
+**Art. 2º** Esta Lei entra em vigor na data de sua publicação.
 
-W A autenticidade do documento pode ser conferida no endereço informando o código verificador 12858220 e o código CRC 28664B66.
+Palácio Senador Hélio Campos/RR, 20 de maio de 2024.
+
+(assinatura eletrônica) ANTONIO DENARIUM
+
+Governador do Estado de Roraima
+
+Documento assinado eletronicamente por Antonio sei!
+
+Denarium, Governador do Estado de Roraima, em 20/05/2024, às eletrônica 10:17, conforme Art. 5º, XIII, "b", do Decreto Nº 27.971-E/2019.
+
+A autenticidade do documento pode ser conferida no endereço https://sei.rr.gov.br/autenticar informando o código verificador 12858220 e o código CRC 28664B66.
 
 13101.0001054/2024.27 12916767v2
 
-Lel Ordinária C;\3Â CIVil/DÂTL/LEGISLATIVO ] 29] 6787 $EÊ]390] .Oüülü$4/2Q;i4.27/ Pg. $
+Lei Ordinária CASA CIVIL/DATL/LEGISLATIVO 12916767 SEI 13101.0001054/2024.27 / pg. 1

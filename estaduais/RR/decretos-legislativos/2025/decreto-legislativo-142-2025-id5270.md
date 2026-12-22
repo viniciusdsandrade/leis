@@ -13,6 +13,8 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 142, de 22 de dezembro de 2025
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 iEliãtigK ASSEMBLEIA LEGisLATivADOESTADO nERORAIMA ll:jt Raia ma
 
 REPUBLICAÇÃOPORERRONIATERIAL

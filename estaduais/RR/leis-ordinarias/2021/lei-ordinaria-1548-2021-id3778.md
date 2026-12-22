@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 1.548, de 22 de novembro de 2021
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 \
 
 Estado de Roraima Amazânia: património dos brasileiros
@@ -33,7 +35,7 @@ Art. 2e O Seloé um reconhecimento gratuitoe não implicaráno pagamento de qual
 
 **Parágrafo único.** O objetivo exclusivo da obtenção do selo é valorizaÉe incentivar a doação de sangue e reabastecimento do estoque de bolsas de sangCie no Centro de Hemoterapia e Hematologia de Roraima. g :d B
 
-Art. 3Q Para a aquisição do selo. as instituições educacionais de ensino superior devem se comprometer em organizar campanhas de doação de sangue anual ou semestralmente, em parceria com o Centro de Hemoterapia e Hematologia de Roraima.
+Art. 3º Para a aquisição do selo. as instituições educacionais de ensino superior devem se comprometer em organizar campanhas de doação de sangue anual ou semestralmente, em parceria com o Centro de Hemoterapia e Hematologia de Roraima.
 
 Art.4QVETADO
 

@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 1.289, de 22 de novembro de 2018
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 ASSEMBLEIA LEGISLATIVA IX) ESTAIX) DE RORAIMA - Amazónia • Património dos Brasileiros"' V ASSFMRI FIA LEGISI ATN/A DE RORAIMA
 
 LEI N° 1.289 DE 22 DE NOVEMBRO DE 2018.

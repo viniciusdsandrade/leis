@@ -13,6 +13,8 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 42, de 03 de julho de 2024
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 $$62@% ASSEMBLEIA LEGISLATIVA DO ESTADO DE R0]tA:IMA
 
 DECRETOLEGISLATIVON.042/2024

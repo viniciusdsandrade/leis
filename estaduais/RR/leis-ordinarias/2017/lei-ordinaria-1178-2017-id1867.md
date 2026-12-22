@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 1.178, de 28 de abril de 2017
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 LEI N° 1.178 DE 21 DE ABRIL DE 2017.
 
 Dispõe sobre a redução de base de cálculo do ICMS nas operações internas com querosene de aviação - QAV nos termos do Convênio CONFAZ ICMS n° 73, de 8 de julho de 2016.

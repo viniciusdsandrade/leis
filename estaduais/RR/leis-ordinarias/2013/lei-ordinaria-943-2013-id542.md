@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 943, de 30 de dezembro de 2013
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 flSSEfBLEIfl LEGISLAI!'\* / RORfiKS B2-JM14 10:27 09000b W
 
 'Amazônia: Patrimônio dos Brasileiros'

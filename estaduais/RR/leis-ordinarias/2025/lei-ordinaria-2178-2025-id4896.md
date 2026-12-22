@@ -13,20 +13,30 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.178, de 24 de abril de 2025
 
-@ yt ASSEMBLEIAi.EGiSI.ATavA no ESTADOnE RORAiMA IÍl:il Roraima
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEIN.2.178,DE24DE ABRIL DE2025
+LEI N. 2.178, DE 24 DE ABRIL DE 2025
 
-Dispõe sobre a prioridaiEle à pessoacom deficiênciano Sistemade Regulaçãoe Consultas de Exames - l;isreg, no estado de Roraima.
+Dispõe sobre a prioridade à pessoa com deficiência no Sistema de Regulação e Consultas de Exames - Sisreg, no estado de Roraima.
 
-O presidenteda ASSEMBLEIA LEGISLATlyA DO ESTADCI DE RORAIMA promulga, nos termos do $ 8' do art. 43 da Constituição Estadual, a seguinl:elei, resultante de prometovetado pelo governador do estado de Roraima e veto rejeitado pelo parlamento estadual:
+O presidente da ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA promulga, nos termos do § 8º do art. 43 da Constituição Estadual, a seguinte lei, resultante de projeto vetado pelo governador do estado de Roraima e veto rejeitado pelo parlamento estadual:
 
-Art. I' Fica garantida, no estado de Roraima, uma plataforma de atendia:mento exclusivo à pessoa com deficiência no Sistema de Regulação de Consultas e Exames, Sisreg-RR. g I' Considera-se pessoa com deficiência aquela descrita na Lei Federal n. 12.764/2012 e Lei Federaln.13.146/2015. $ 2' Será tratado como prioridade, para efeito desta lei, todo e qualquer encelminhamento, com solicitação de consultas e/ou exames, destinados à pessoa com deHlciência. $ 3' A solicitação mencionada no parágrafo anterior deverá conter a identificação da pessoa com deficiência,que será realizadamediantelaudo médico ou através de outra forma de identificação legal.
+**Art. 1°** Fica garantida, no estado de Roraima, uma plataforma de atendimento exclusivo à pessoa com deficiência no Sistema de Regulação de Consultas e Exames, Sisreg-RR.
 
-Art. 2' Esta Lei entra em vigor na data de sua publicação.
+**§ 1°** Considera-se pessoa com deficiência aquela descrita na Lei Federal n. 12.764/2012 e Lei Federal n. 13.146/2015.
 
-Palácio Antânio Augusto Mastins, 2'+ de abril de 2025
+**§ 2°** Será tratado como prioridade, para efeito desta lei, todo e qualquer encaminhamento, com solicitação de consultas e/ou exames, destinados à pessoa com deficiência.
 
-Praça do Centro Cívico, 202 Centro CEP 69301-380 Boa Vista -- Roraima Brasil.Forte(9:5)4009-5500/550
+**§ 3°** A solicitação mencionada no parágrafo anterior deverá conter a identificação da pessoa com deficiência, que será realizada mediante laudo médico ou através de outra forma de identificação legal.
 
-,\LE-RR na intemet: hUps://al.rr.lea.br/.
+**Art. 2°** Esta Lei entra em vigor na data de sua publicação.
+
+Palácio Antônio Augusto Martins, 24 de abril de 2025.
+
+Deputado Estral SOLDADO SAMPAIO
+
+Ableia Legislativa do Estado de Roraima
+
+Presidente da Arc bleia Legislativa do Estado de Roraima
+
+Praça do Centro Cívico, 202 - Centro - CEP 69301-380 - Boa Vista - Roraima - Brasil. Fone (95) 4009-5500/5501. ALE-RR na internet: https://al.rr.leg.br/.

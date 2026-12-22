@@ -13,46 +13,76 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.146, de 13 de março de 2025
 
-Estado de Roraima "Amazõnia: património dos brasileiros"
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI N9 2.146, DE 13 DE MARÇO DE 2025.
+Estado de Roraima
 
-nstitui a Semana da Cultura Cristã no Calendário Oficial do
+"Amazônia: patrimônio dos brasileiros"
 
-O GOVERNADOR DO ESTADO DERORAIMA:
+LEI Nº 2.146, DE 13 DE MARÇO DE 2025.
 
-seguinte Lei: Faço saber que a Assembleia Legislativa aprovou e eu sanciono a
+Institui a Semana da Cultura Cristã no Calendário Oficial do Estado de Roraima.
 
-::l:::'..:HER.P:g :,;.;U=.':.S!!:S..EHi!;;:'Lm .# Oficial de Eventos 2Q A SemanaRorCuaura Cristã passa a fazer par:l:edo Calendáão
+O GOVERNADOR DO ESTADO DE RORAIMA:
 
-Art. 3e A Semana a que se refere esta leítem por objetivo fomentar na comunidade cristã do estado de Roraima suas manifestações artkticiis e culturais. l:l
+Faço saber que a Assembleia Legislativa aprovou e eu sanciono a seguinte Lei: S
 
-**Parágrafo único.** Entende-se por manifestações artbticas e cukuraisí
+**Art. 1º** Fica instituída a Semana da Cultura Cristã no estado de Roraima, a ser realizada, anualmente, no período correspondente ao sábado pré- Carnaval e a Quarta-Feira de Cinzas. 13
 
-adoração; l ' apresentação de coral e músicos com arranjos de hinos de louvor e
+**Art. 2º** A Semana da Cultura Cristã passa a fazer parte do Calendário Oficial de Eventos do Estado de Roraima.
 
-bíblicos; ll - apresentação de peças de teatro e demais encen.açõesde temas
+**Art. 3º** A Semana a que se refere esta lei tem por objetivo fomentar na comunidade crista do estado de Roraima suas manifestações artísticas e culturais.
 
-. 111 - gincanas desportivas e intelectuais visando ài jn+"nn.--,.-q membros da igreja com a comunidade; ' '''' '----'-'-' ''' "-'cy-abas uc
+**Parágrafo único.** Entende-se por manifestações artísticas e culturais: ;
 
-IV - demais congraçamentos que não contranonham com nc n,'in,-ú...:.. e normas constitucionais sob pena da leí. ' '' '''''''----- ''''"''' VJ P ---'--f.'-ub
+1 - apresentação de coral e músicos com arranjos de hinos de louvor e adoração;
 
-"romo''ão -- - 4e Cabe às igrejas ou órgão representativo a organização, ;l;:.'i;i'" ' ' '-'''-;ç;' 'as at:"'-ad's qu' en"Mam a semana . qu.'se .el;ãÜ
+Il - apresentação de peças de teatro e demais encenações de temas bíblicos;
 
-@ l$iãbyK ASSEMBLEIA i.EGTSUATivA oo ESTAOO DE ROjtAllaA liliilnaralma CONSIDERANDO que o veto parcial aposto à Lei n. 2.146, de 13 de mlarçode 2025, foi rejeitado na sessão ordinária de 23 de abril de 2025, PUBLIQUEM-SE os di!;positivos vetados, conforme art. 43, $ 8', da Constituição Estadual de Roraima.
+II - gincanas desportivas e intelectuais visando à integração de membros da igreja com a comunidade;
+
+IV - demais congraçamentos que não contraponham com os princípios e normas constitucionais sob pena da lei.
+
+**Art. 4º** Cabe às igrejas ou órgão representativo a organização, promoção e programação das atividades que envolvam a semana a que se refere esta lei.
+
+**Art. 5º** VETADO.
+
+**Art. 6º** O Poder Executivo regulamentará esta lei no que couber.
+
+**Art. 7º** Esta lei entra em vigor na data de sua publicação
+
+Palácio Senador Hélio Campos/RR, 13 de março de 2025.
+
+(assinatura eletrônica) ANTONIO DENARIUM
+
+Governador do Estado de Roraima
+
+sei! Documento assinado eletronicamente por Antonio
+
+Denarium, Governador do Estado de Roraima, em 13/03/2025, às assinatura eletrónica 20:19, conforme Art. 5°, XIII, "b", do Decreto Nº 27.971-E/2019.
+
+A autenticidade do documento pode ser conferida no endereço https://sei.rr.gov.br/autenticar informando o código verificador 16647971 e o código CRC 33251480.
+
+13101.0000460/2025.53 16670984V2
+
+ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA FIl Roraima
+
+CONSIDERANDO que o veto parcial aposto à Lei n. 2.146, de 13 de março de 2025, foi rejeitado na sessão ordinária de 23 de abril de 2025, PUBLIQUEM-SE os dispositivos vetados, conforme art. 43, § 8°, da Constituição Estadual de Roraima.
 
 LEI N. 2.146, DE 13 DE MARÇO DE 2025
 
-Partes vetadas da Lei n. 2.146, de 13 de março de 2025, que instilEuia Semana da Cultura Cristã no CalendárioOficial do Estado de Roraima.
+Partes vetadas da Lei n. 2.146, de 13 de março de 2025, que institui a Semana da Cultura Cristã no Calendário Oficial do Estado de Roraima.
 
-O PRESIDENTEDA ASSEMBLEIALEGISLATIVA DO ESTADODE ROjiAIMA, nos termos do $ 8' do art. 43 da Constituição Estadual, promulga:
+O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA, nos termos do § 8° do art. 43 da Constituição Estadual, promulga:
 
-Art. I' O artigo 5' da Lei n. 2.146, de 13 de março de 2025, passa a vigor'ar com a seguinte redução:
+**Art. 1°** O artigo 5º da Lei n. 2.146, de 13 de março de 2025, passa a vigorar com a seguinte redação:
 
-Art. 5' As despesasdecorrentes da execução desta Lei correrão por conta de dotações orçamentárias próprias, suplementadas se necessário.
+**Art. 5º** As despesas decorrentes da execução desta Lei correrão por conta de dotações orçamentárias próprias, suplementadas se necessário.
 
-Palácio Antânio Augusto Martins, 0(5de maio de 2025 FRANCISCODOS SANTOS %:: 8il$gãgig=::UT:iB=-.-n SAM PAIO:68371 76429119;;ã="'
+Palácio Antônio Augusto Martins, 06 de maio de 2025. FRANCISCO DOS SANTOS SAMPAIO:583717642202
 
-Deputado Estadual SOLDADO SAMPATO Presidente da Assembleia Legislativa do Estado de Roraim.a
+Deputado Estadual SOLDADO SAMPAIO
 
-Praça do Centro Cívico, 202 -- Centro - CEP 69301-380 -- Boa Vista -- Roraima -- Brasil. Fine (ç)5) 4009-5500/5501 ALE-RR na internet: httos://al.rr. lea.br/.
+Presidente da Assembleia Legislativa do Estado de Roraima .
+
+Praça do Centro Cívico, 202 - Centro - CEP 69301-380 - Boa Vista - Roraima - Brasil. Fone (95) 4009-5500/5501. ALE-RR na internet: https://al.rr.leg.br/

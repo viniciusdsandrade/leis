@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 137, de 23 de junho de 2008
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 GOVERNO DE RORAIMA cfc's Brasifefroz;:'
 
 LEI COMPLEMENTAR N°13 7 DE 23 DE JUNHO DE 2008.

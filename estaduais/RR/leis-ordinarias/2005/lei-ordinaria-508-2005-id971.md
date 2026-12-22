@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 508, de 02 de dezembro de 2005
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 LEI N° 508 DE 02 DE DEZEMBRO DE 2005.
 
 "Dispõe sobre o Quadro de Pessoal e o 5 Plano de Carreira e de Cargos e | Salários dos Servidores da Defensoria § Pública do Estado de Roraima.\*\* ^

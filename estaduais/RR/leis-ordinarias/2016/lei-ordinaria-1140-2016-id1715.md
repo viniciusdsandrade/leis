@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 1.140, de 22 de dezembro de 2016
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 ;-:-1h ?:23 :::Q 1t2
 
 ESTADO DE RORAIMA uAmazãnia: Património dos Brasileiros”

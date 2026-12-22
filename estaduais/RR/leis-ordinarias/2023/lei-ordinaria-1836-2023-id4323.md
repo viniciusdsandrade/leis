@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 1.836, de 07 de junho de 2023
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 ASSEMBLEIA LEGISLAnvA no ESTADO nE RORAiMA lã.i:ii !::=!alma
 
 LEIA'1.836,DE07DEJUNHODE2023

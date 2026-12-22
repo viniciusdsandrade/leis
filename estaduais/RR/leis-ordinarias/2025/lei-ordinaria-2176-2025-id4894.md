@@ -13,26 +13,30 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.176, de 24 de abril de 2025
 
-a $
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-gK ASSEMBLEIAi,EGiSI,ATavAno ESTADOnE RORAiMA lil:i'iil Roraima
+ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA all |-1 Roraima Assembleia Legislativa
 
-LEIN.2.176,DE24DE ABRIL DE2025
+LEIN. 2.176, DE 24 DE ABRIL DE 2025
 
-Dispõe sobre a concessãode gratuidade de acesso nos estádios, ginásios esportivos e parques aquáticos do estado de Roraima às. pessoascom síndrome de Down e seu acompanhante.
+Dispõe sobre a concessão de gratuidade nos estádios, ginásios
 
-O presidenteda ASSEMBLEIA LEGISLATIVA DO ESTADOSDE Roja.ALMA promulga, nos termos do $ 8' do art. 43 da Constituição Estadual, a seguinte lei, resultante de prometovetado pelo Govemador do Estado de Roraima e veto rdeitado pelo parlamento estadual:
+esportivos e parques aquáticos do estado de Roraima às pessoas com síndrome de Down e seu acompanhante.
 
-Art. I' Fica asseguradaa isenção de taxas para ingresso em estádios, ginétsiosde esportes e parques aquáticos no âmbito do estado de Roraima às pessoasdiagnostico.:iascom síndrome de Down e seu respectivo acompanhante.
+O presidente da ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA promulga, nos termos do § 8º do art. 43 da Constituição Estadual, a seguinte lei, resultante de projeto vetado pelo Governador do Estado de Roraima e veto rejeitado pelo parlamento estadual:
 
-**Parágrafo único.** Para a fruição deste benefício, será necessário apresentar documento oficial que comprove o diagnóstico de síndrome de Down, bem como documento cleidentificação do acompanhante.
+**Art. 1º** Fica assegurada a isenção de taxas para ingresso em estádios, ginásios de esportes e parques aquáticos no âmbito do estado de Roraima às pessoas diagnosticadas com síndrome de Down e seu respectivo acompanhante.
 
-Art. 2' As administrações dos estádios, ginásios esportivos e parques aquáticos deverão proceder com o credenciamento e a emissão de passesespeciais para os beneficiários desta Lei
+**Parágrafo único.** Para a fruição deste benefício, será necessário apresentar documento oficial que comprove o diagnóstico de síndrome de Down, bem como documento de identificação do acompanhante.
 
-**Parágrafo único.** O processo de credenciamento e emissão de passesespeciais deverá incluir a apresentação de documentação comprobatóriado diagnósticode síndromede Down e a identiHlcação do acompanhante, além de outros documentos que a administração julgar necessários para a verificação da elegibilidade ao benefício, desde que não :;qam inviáveis de consecução.
+**Art. 2º** As administrações dos estádios, ginásios esportivos e parques aquáticos deverão proceder com o credenciamento e a emissão de passes especiais para os beneficiários desta Lei.
 
-Art. 3' Esta Lei entra em vigor na data de sua publicação.
+**Parágrafo único.** O processo de credenciamento e emissão de passes especiais deverá incluir a apresentação de documentação comprobatória do diagnóstico de síndrome de Down e a identificação do acompanhante, além de outros documentos que a administração julgar necessários para a verificação da elegibilidade ao benefício, desde que não sejam inviáveis de consecução.
 
-Palácio Antânio Augusto Martins, 2z} de abril de 2025
+**Art. 3°** Esta Lei entra em vigor na data de sua publicação.
 
-Praça do Centro Cívico, 202 Centro CEP 69301-380 -- Boa Vista -- Roraima Brasil. Fone(95i) 4009-5500/5501 ALE-RR na intemet: bttDs://a].rr.]eg:b!/.
+Palácio Antônio Augusto Martins, 24 de abril de 2025.
+
+Deputado Estadual SOLDADO SAMPAIO bleia Legislativa do Estado de Roraima.
+
+Praça do Centro Cívico, 202 - Centro - CEP 69301-380 - Boa Vista - Roraima - Brasil. Fone (95) 4009-5500/5501. ALE-RR na internet: https://al.rr.leg.br/.

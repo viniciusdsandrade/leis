@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 613, de 09 de outubro de 2007
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 nos termos do § 4odo art. 43 da Constituição Estadual, promulga a seguinte Lei:
 
 Art. Io Fica instituído, no âmbito do Estado de Roraima, o Dia do Mestiço, a ser

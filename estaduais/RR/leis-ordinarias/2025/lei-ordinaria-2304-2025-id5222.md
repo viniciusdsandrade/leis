@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.304, de 31 de dezembro de 2025
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 3@t2/Ê825.]9:17 $Ef/GRR - 20$5a979 - Lei Qrdloê
 
 88tado d Kafajma

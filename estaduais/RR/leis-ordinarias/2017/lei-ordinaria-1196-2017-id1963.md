@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 1.196, de 12 de julho de 2017
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 ESTADO DE RORAIMA "Amazónia: Patrimõnio dos Brasileiros"
 
 LEI N" I 2 6 DE IR, DE JULHO DIFt 2017.

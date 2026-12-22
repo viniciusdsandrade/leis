@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 600, de 18 de junho de 2007
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 LEIN°600 DE 18 DE JUNHO DE 2007.
 
 "Autoriza o Executivo a abrir ao Orçamento Fiscal do Estado, em favor do Fundo de Manutenção e Desenvolvimento da Educação Básica e de Valorização dos Profissionais da Educação, crédito especial no valor global de RS 170.000.270,00 (cento e setenta milhões e duzentos e setenta reais), para os fins que especifica".

@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 910, de 03 de junho de 2013
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 :SLflTIV« / R09URH KrJW-2813 18:49 091300 1/3
 
 LEI N° 910 DE 3 DE JUNHO DE 2013.

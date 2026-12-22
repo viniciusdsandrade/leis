@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 1.888, de 06 de dezembro de 2023
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 Estado de Roraima "Amazânia: património dos brasileiros"
 
 LEI N9 1.888, DE 6 DE DEZEMBRO DE 2023
@@ -27,7 +29,7 @@ Art. 2e Para fins de aplicação desta Lei, considera-se portador de Lúpus Erí
 
 Parágrafoúnico. O atestado mencionadono caput deverá conter o seu prazo de validadee não poderá exceder a 3 (três) meses, podendo, entretanto, ser revalidado quantas vezes for necessário durante a apresentação de exames pelo paciente
 
-**Art. 39** Esta Lei poderá ser regulamentadapelo Poder Executivo para garantir a sua execução.
+**Art. 3º** Esta Lei poderá ser regulamentadapelo Poder Executivo para garantir a sua execução.
 
 Art. 4e Esta Lei entra em vigor na data de sua publicação
 

@@ -13,56 +13,68 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.039, de 02 de setembro de 2024
 
-Estado de Ro raima "Amazânia: património dos brasileiros"
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LE l N9 2.039, DE 2 DE SETEMBRO DE 2024.
+Estado de Roraima
 
-Institui a Política Estadual de Apoio e Incent lvo à mulher no exporte e dá outras providências.
+"Amazônia: patrimônio dos brasileiros"
 
-O GOVERNADORDO ESTADO DERORAIMA: Faço saber que a Assembleia Legislativa aprovoU e €:u sanciona a seguinte Lei:
+LEI Nº 2.039, DE 2 DE SETEMBRO DE 2024.
 
-Art. IQ Fica instituída. no âmbito do estado de Roraima. a Política Estadual de Apoio e Incentivo à mulher no exporte
+Institui a Política Estadual de Apoio e Incentivo à mulher no esporte e dá outras providências.
 
-Art. 2e São objetivos principais desta Política:
+O GOVERNADOR DO ESTADO DE RORAIMA:
 
-1 - fomentar e criar condições para o acesso igualil:árioà prática es portiva por meninas, adolescentes, mulheres adultas, idosas, e mulheres com deficiências;
+Faço saber que a Assembleia Legislativa aprovou e eu sanciono a seguinte Lei:
 
-11- valorização da diversidade no exporte, combatendc. o estereót iPO rl c3 rl c3in csI' rn B
+**Art. 1º** Fica instituída, no âmbito do estado de Roraima, a Política Estadual de Apoio e Incentivo à mulher no esporte.
 
-- incentivo à profissionalização das mulheres no esporte;
+**Art. 2º** São objetivos principais desta Política:
 
-IV - ampliação do acesso às mulheres aos cargos. de liderança esportiva
+1 - fomentar e criar condições para o acesso igualitário à prática esportiva por meninas, adolescentes, mulheres adultas, idosas, e mulheres com deficiências;
 
-Art. 3g As ações da Políticade Apoio e Incentivo à mulher no esporte incluem:
+II - valorização da diversidade no esporte, combatendo o estereótipo de gênero;
 
-1- oferta de capacitação continuada às mulheres atletas;
+III - incentivo à profissionalização das mulheres no esporte;
 
-11- ampliação da representatividade feminina nos carçlos técnicos e diretivos do exporte estadual e nacional e entre as equipes de arbitragc:m;
+IV - ampliação do acesso às mulheres aos cargos de liderança esportiva.
 
-111- promoção de ações de prevenção e combate à violência contra mulheres e meninas atletas;
+**Art. 3º** As ações da Política de Apoio e Incentivo à mulher no esporte incluem:
 
-IV - realização de campanha permanente de enfrentamclnto ao assédio e a violência sexual contra mulheres que frequentam os eventos esportivos no estado
+1 - oferta de capacitação continuada às mulheres atletas;
 
-V - plane]amento de um sistemade infraestrutura(desportiva que permita o acesso igualitário à prática desportiva;
+I1 - ampliação da representatividade feminina nos cargos técnicos e diretivos do esporte estadual e nacional e entre as equipes de arbitragem;
 
-VI - vedaçãode qualquer tipo de discriminaçãode gên-erono que diz respeito aos valores das premiações relativas às competições desporl:ivas realizadas no estado.
+III - promoção de ações de prevenção e combate à violência contra mulheres e meninas atletas;
 
-Art. 4g Para alcançar os objetivos desta política, poderão ocorrer parcerias entre órgãos governamentais, instituições privadas, entidades financeiras, organizações da sociedade civil, com a administração dos estádios, clubes, entidades de prática e administração do desporto e entidades representativas; das diversas categorias de agentes desportivos, com o intuito de:
+Lei Ordinária CASA CIVIL/DATL/LEGISLATIVO 14297927 SEI 13101.0002088/2024.39 / pg. 1
+
+IV - realização de campanha permanente de enfrentamento ao assédio e a violência sexual contra mulheres que frequentam os eventos esportivos no estado;
+
+V - planejamento de um sistema de infraestrutura desportiva que permita o acesso igualitário à prática desportiva;
+
+VI - vedação de qualquer tipo de discriminação de gênero no que diz respeito aos valores das premiações relativas às competições desportivas realizadas no estado.
+
+**Art. 4º** Para alcançar os objetivos desta política, poderão ocorrer parcerias entre órgãos governamentais, instituições privadas, entidades financeiras, organizações da sociedade civil, com a administração dos estádios, clubes, entidades de prática e administração do desporto e entidades representativas das diversas categorias de agentes desportivos, com o intuito de:
 
 1 - promover o desenvolvimento de políticas públicas específicas de enfrentamento à violência perpetrada contra as mulheres no desporto, quaisquer que sejam os motivos;
 
-11- computar as desigualdadesde gênero no desporto para efeitos de possibilitar estatbtícas que permitam planejar e desenvolver políticas públicas reparatórias de injustiças;
+Il - computar as desigualdades de gênero no desporto para efeitos de possibilitar estatísticas que permitam planejar e desenvolver políticas públicas reparatórias de injustiças;
 
-111- realizar campanhas de prevenção e atuação em face de situações de discriminação, abusos, assédios e perseguições por razões de gênero no interior dos clubes, entidades, ligas e comitês esportivos.
+III - realizar campanhas de prevenção e atuação em face de situações de discriminação, abusos, assédios e perseguições por razões de gênero no interior dos clubes, entidades, ligas e comitês esportivos.
 
-Art. 5e Esta Lei entra em vigor na data de sua publicação
+**Art. 5º** Esta Lei entra em vigor na data de sua publicação.
 
-PalácioSenador HélioCampos/RR,2 de setembro de 202:4
+Palácio Senador Hélio Campos/RR, 2 de setembro de 2024.
 
-(assinatura eletrânica) ANTONIO DENARIUM Governador do Estado de Roraima
+(assinatura eletrônica) ANTONIO DENARIUM
 
-Documento assinado eletronicamente por Antonio iígl ü Denarium, Governador do Estado de Roraima, em 02/C)9/2024, às 23:16, conforme Art. 5e, Xlll, ''b'', do Decreto N9 27.971-E/2019.
+Governador do Estado de Roraima
 
-8 A autenticidade do documento pode ser conferida no endereço informando o código verificador 14160252 e o código CRC 684F4926.
+sei! Documento assinado eletronicamente por Antonio assinatura Denarium, Governador do Estado de Roraima, em 02/09/2024, às eletronica
 
-L©l Ordinária CASA CIVil/DATE./LEGISI.ÀTIVQ 14297927 $E1]3]0g.00020$8/2D24.39 2
+23:16, conforme Art. 5º, XIII, "b", do Decreto Nº 27.971-E/2019.
+
+A autenticidade do documento pode ser conferida no endereço https://sei.rr.gov.br/autenticar informando o código verificador 14160252 e o código CRC 684F4926.
+
+Lei Ordinária CASA CIVIL/DATL/LEGISLATIVO 14297927 SEI 13101.0002088/2024.39/ / 0g. 2

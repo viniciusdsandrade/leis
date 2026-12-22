@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 1.755, de 14 de dezembro de 2022
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 ASSEMBLEIA LEGISLATIVA DO ESTADO DE ROR.MMA "Amazõnia: Patiünânio dos Bmsileü'os'
 
 LEI N' 1.755,DE 14 DE DEZEMBRO DE 2022

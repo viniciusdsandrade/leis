@@ -13,42 +13,54 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 1.993, de 01 de julho de 2024
 
-Estado de Roraima "Amazânía: património dos brasileiros
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI N9 1.993, DE le DE JULHO DE 2024
+Estado de Roraima
 
-Dispõe sobre a obrigatoriedadeda divulgação de campanhas contra assédio ou importunação sexual contra mulheres (campanha Não é Não) erra shows e festas que sejam realizadase/ou que tenham patrocínio do Governo do Estado de Roraima.
+"Amazônia: patrimônio dos brasileiros"
 
-O GOVERNADOR DO ESTADO DERORAIMA: Faço saber que a Assembleia Legislativa aprovou e eu sanciono a seguinte Lei:
+LEI Nº 1.993, DE 1º DE JULHO DE 2024.
 
-Art. le Fica instituída obrigatoriedade da divulgação de campanhas contra assédio ou importunação sexual contra mulheres em shows, festas ou eventos que sejam realizados ou que tenham patrocínio do Governo do Estado de Roraima.
+Dispõe sobre a obrigatoriedade da divulgação de campanhas contra assédio ou importunação sexual contra mulheres (campanha Não é Não) em shows e festas que sejam realizadas e/ou que tenham patrocínio do Governo do Estado de Roraima.
 
-Art. 2e A campanha "Não é Não" poderá ser feita atra\rés de
+O GOVERNADOR DO ESTADO DE RORAIMA:
 
-1 - inserção da campanha "Não é Não' no materizil de divulgação impresso do evento (panfletos, cartazes ou outdoors);
+Faço saber que a Assembleia Legislativa aprovou e eu sanciono a seguinte Lei:
 
-11- inserção da campanha "Não é Não" no material de i:divulgaçãodigital do evento (redes sociais, sites e demais vekulos da internet);
+**Art. 1º** Fica instituída obrigatoriedade da divulgação de campanhas contra assédio ou importunação sexual contra mulheres em shows, festas ou eventos que sejam realizados ou que tenham patrocínio do Governo do Estado de Roraima.
 
-ll l divulgação da campanha "Não é Não na locução clo evento; e
+**Art. 2º** A campanha "Não é Não" poderá ser feita através de:
 
-IV - presença dos (órgãoscompetentes durante o evento para receber denúncias de importunação sexual.
+1 - inserção da campanha "Não é Não" no material de divulgação impresso do evento (panfletos, cartazes ou outdoors);
 
-Art. 3e Os custos para realização da campanha deverãioestar incluídos dentro do valor de patrocíniodo Governodo Estado para o evclnto,não sendo necessáriaa contratação de novos gastos.
+Il - inserção da campanha "Não é Não" no material de divulgação digital do evento (redes sociais, sites e demais veículos da internet);
 
-Art. 4e Revogam-se as disposições em contrário
+III - divulgação da campanha "Não é Não" na locução do evento; e
 
-Art. 5Q Esta Lei entra em vigor na data de sua publicação
+IV - presença dos órgãos competentes durante o evento para receber denúncias de importunação sexual.
 
-©i Ordinária C/K$Â C;lVIL/DATL/LEGISLATIVO ] 13478Q41 $EI ]3]01 ,Qa0346]/3:024,34/ Pg. l
+**Art. 3º** Os custos para realização da campanha deverão estar incluídos dentro do valor de patrocínio do Governo do Estado para o evento, não sendo necessária a contratação de novos gastos.
 
-Palácio Senador Hélio Campos/RR, le dejulho de 2024
+**Art. 4º** Revogam-se as disposições em contrário.
 
-(assinatura eletrânica) ANTONIO DENARI UM Governador do Estado de Roraima
+**Art. 5º** Esta Lei entra em vigor na data de sua publicação.
 
-Documento assinado eletronicamente por Antonio Denarium, Governador do Estado de Roraima, em 0]./07/2024, às 20:17, conforme Art. 5e, Xlll, ''b'', do Decreto NO27.971-E/2019.
+Lei Ordinária CASA CIVIL/DATL/LEGISLATIVO 13478042 SEI 13101.0001461/2024.34/ pg. 1
 
-® A autenticidade do documento pode ser conferida no endereço httDs://sei.rr.gov.br/autenticar informando o código verificador 13398154 e o código CRC7D547428.
+Palácio Senador Hélio Campos/RR, 1º de julho de 2024.
 
-13101.000146 1/2024.34 13478042v2
+(assinatura eletrônica) ANTONIO DENARIUM
 
-L©l urdir orla CA$.q CIVil/BP.TL/LEGISLATIVA 113478042 SEÊ]3]03 .000]461/;}024,34/ Pg. 2
+Governador do Estado de Roraima
+
+Documento assinado eletronicamente por Antonio sei.
+
+Denarium, Governador do Estado de Roraima, em 01/07/2024, às assinatura eletronica
+
+20:17, conforme Art. 5º, XIII, "b", do Decreto Nº 27.971-E/2019.
+
+A autenticidade do documento pode ser conferida no endereço https://sei.rr.gov.br/autenticar informando o código verificador 13398154 e o código CRC 7D547428.
+
+13101.0001461/2024.34 13478042v2
+
+Lei Ordinária CASA CIVIL DATL/LEGISLATIVO 13478042 SEI 13101.0001461/2024.34/ pg.2

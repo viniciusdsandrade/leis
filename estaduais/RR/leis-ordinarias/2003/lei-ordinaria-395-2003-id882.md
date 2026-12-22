@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 395, de 09 de setembro de 2003
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 LEI N° 395, de 09 de setembro de 2003.
 
 Altera dispositivos da Lei n° 115, de 21 de § dezembro de 1995, que autoriza o Poder B Executivo a criar a Casa do Estudante " Universitário em Boa Vista. g>

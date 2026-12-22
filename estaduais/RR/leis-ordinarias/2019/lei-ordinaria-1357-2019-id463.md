@@ -13,686 +13,858 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 1.357, de 26 de novembro de 2019
 
-CO\TERNO 1)E RaRAlbIA 'Bmazõnfp: Patrlmõn/o dos Brasileiros
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-l,EI N' 'L.a'S.'X OIC l2Jb DE N'0VEMBR0 DE 2019.
+LEIN' 1.357 DE 2J6 DE NOVEMBRO DE 2019.
 
-Institui o Sisternft dc Segurança I'úblic:t e l)efesa Social do Estttclo de ltoniinl:t (SISPDS), a Polítictl Estadual dc Segtu'ançn Pública e Defesa Social (PESA't)S) e o CflnsclhoEstadual dc Segurança Pública e Delluit Social do Estado de Rni'afina (CONSES])DS) e dá outt'ns providências.
+Institui o Sistema de Segurança Pública e Defesa Social do Estado de Roraima (SISPDS), a Política Estadual de Segurança Pública e Defesa Social (PESPDS) e o Conselho Estadual de Segurança Pública e Defesa Social do Estado de Roraima (CONSESPDS) e dá outras providências.
 
-0 GOVERNAD01t DO ESTADO D1{ 1{0Rz\lh'IA, Faço saber quc a Assembleia Legislativa do Estado dc Roraima apto\'ou e eu sanciona 8 seguinte Lei: q g
+O GOVERNADOR DO ESTADO DE RORAIMA.
 
-#### CAPÍTULO l E DISPOSIÇÕES GERAIS
+Faço saber que a Assembleia Legislativa do Estado de Roraima aprovou e eu sanciono a seguinte Lei:
 
-Art. I' Esta Lei estabeleceo Sistetnade SeguriinçaPública e [)essa Social da [:sta(]o dc Roraima(SISPDS), a PolíticaEstadualde SegurançaPúblicae Defesa facial(PESEI)S) e o Conselho Estadual de Segurança Pública c Defesit Social do Estado de Romima(CONSESPDS), ctlia finalidade é a prescwação dü oi'heinpública e a incolumidade tias pessoas c do património, par illeB da atuação çonHunta,coordenada, sistêmica e integrada dos Órgãos de segurança pública e delêg social do Estado, dos Municípios e da União. ã ê
+#### CAPÍTULO I DISPOSIÇÕES GERAIS
 
-Art. 2' A Segurança Pública é dever do Estado e responsabilidade de tactos: compreendendoa União, este Estado Federadocom seus Municípios, no âmbito das competênciasc atribuições legais de cada um
+**Art. 1°** Esta Lei estabelece o Sistema de Segurança Pública e Defesa Social do Estado
 
-CAPÍTUI,O ll DO SISTEh'IADE SEGURANÇA PÚBLICA E DEFESA SOCIAL DO t.MIAI ]iOltAlX[A .....=::::;
+de Roraima (SISPDS), a Política Estadual de Segurança Pública e Defesa Social (PESPDS) e o
 
-Pül:!eío Scnüdoi' Hélio Campos i)raça do Ccnrlo Cívico sín' - CEP: 69.]01-]80 -Bois Vista-ltl{ -- Brttsi E.mail:Bnbinetc @gabgov.rr.gov.br [TonefFax: (95)2]217930/21217932
+Conselho Estadual de Segurança Pública e Defesa Social do Estado de Roraima (CONSESPDS), cuja finalidade é a preservação da ordem pública e a incolumidade das pessoas e do patrimônio, por meE
 
-CAVE RNO DE RORAl&IA Amazõnia: Património das Brasileíms
+da atuação conjunta, coordenada, sistêmica e integrada dos Órgãos de scgurança pública e delese social do Estado, dos Municípios e da União.
 
-Art. 3' O Sistema de Segurança Púbjíca e Defesa Social do Estado de Roraimn (SISPDS/RR), dirigido pelo Secretário de Estado da Segurança Pública, cÜa l\nulidade é a deilnição e o estabelecimento de políticas, diKtrizes e estratégias das atividadcs na área de segurança pública, destinadasà presewação e manltençao da lidem pública, perícia oficial dc itatureza criminal identificação humana civil e criminal, prevenção e combate a incêndios e a situações de pânico, além de busca, resgate e salvamento de pessoas c bens. !j' O Sistema de ScgttrançitPública e Defesa Social do Estado de Rorüina colnpivende
+**Art. 2º** A Segurança Pública é dever do Estado e responsabilidade de todos, compreendendo a União, este Estado Federado com seus Municípios, no âmbito das competências c atribuições legais de cada um.
 
-1- a PolíciaCivil; 11- a PolíciaMilitar ITT- o Corpo de Bombeiros NÍílitu';
+#### CAPÍTULO II DO SISTEMA DE SEGURANÇA PÚBLICA E DEFESA SOCIAL DO ESTADO DE RORAIMA
 
-IV - a AdministraçãoPenitenciária
+Palácio Senador Hélio Campos
 
-V - a Delêsa Civil; e
+Praça do Centro Cívico s/n° - CEP: 69.301-380 -Bon Vista-RR - Brasil
 
-VI - o Departamento Estadual dc Trânsito $2' A Secretariade Estado da SegurançaPúblicaseráo Órgão Central do SISPDS/RR ü quem compctc à promoção cooperativa, sistêmiça e harmónica dos Órgãos integrantesdo sistema, proporcionando sua conjugação, integração e eficiência, de modo orientado, coordenado e controlado a 6m de viabilizar a consecução das suas Huialidadcs institucionais.
+E-mail.:gabinete @gabgov.r.gov.br Fone/Fax: (95) 21217930 / 21217932
 
-$ 3' A organização c o funcionamento do SISPDSrRR serãoestabelecidos no seu Regimento, a ser elaborado pelo Seçretálio de Estado da Segurança J'ública e homologado pnr ato do Chefe do Poder Executivo do Estado
+"Amazónia: Patrimônio dos Brasileiros"
 
-Art. 4' A integraçãoe &coordenaçãodos Órgãos integraltcs do SISPDS/ltR dai ão dos limites das respectivas competências, por meio de: 1- operações çom planoualneilto e execução integj-idos;
+**Art. 3°** O Sistema de Segurança Pública e Defesa Social do Estado de Roraima (SISPDS/RR), dirigido pelo Secretário de Estado da Segurança Pública, cuja finalidade é a definição e o estabelecimento de políticas, diretrizes e estratégias das atividades na área de segurança pública, destinadas à preservação e manutenção da ordem pública, perícia oficial de natureza criminal, identificação humana civil e criminal, prevenção e combate a incêndios e a situações de pânico, além de busca, resgate e salvamento de pessoas e bens.
 
-11 - estratégias cojnuns para amação na prevenção e no controle qualificado de infrações penais;
+**§1°** O Sistema de Segurança Pública e Defesa Social do Estado de Roraima, compreende:
 
-111- aceitação múüla de registro dc ocorrência policial;
+I - a Polícia Civil;
 
-IV - con)partijhamento de in6omlações, inclusive com o Sistema Bra!!jlÊJKa de Inteligência(Sisbín);
+II - a Polícia Militar;
 
-V - intercâmbio de conhecimentos técnicos e cientííi
+III - o Corpo de Bombeiros Militar;
 
-Palácio Será(lor llélio Campos I'raça {]o Centro Cí\ ico s.fno- C]:P: 69.30]-380 -Boa Viga-RR -- Bmsil E-in:ti].:gabinctc .@gallgov.rr.gov.br Fode/F'ax:(9S}21217930/212]7932
+IV - a Administração Penitenciária;
 
-@ GO\FORNO 1)E ROltAlh'IA Amazõnia; Patóm6nio das Brasileiros
+V - a Defesa Civil; e
 
-VI - integração das infbmtações c dos dados de segurança públictt
+VI - o Departamento Estadual de Trânsito.
 
-$ 1' As operações integnadm, combinada, plmtqadas e desencadeadas ejn e(luipc poderãoscr ostensivas,invcstigativas,de intcligênçiel ou mistas,de fiscalizaçãoe conhr caju a participação de órgãos integrantes do SISPDS/RR e, nos limites de suas competências, caril outros Oragos dos Sistenms Federal, Estadual, Distriül ou Municipal, nãa neccssariainente \:inculaclos
+**§2°** A Secretaria de Estado da Segurança Pública será o Órgão Central do SISPDS/RR, a quem compete à promoção cooperativa, sistêmica e harmônica dos Órgãos integrantes do sistema, proporcionando sua conjugação, integração e eficiência, de modo orientado, coordenado e controlado a fim de viabilizar a consecução das suas finalidades institucionais.
 
-cliretamcnteaos Órgãos dc Segurança Pública c Defesa Social, especialmenteq\bandose tratar de enlNntamento a organizações criminosas.
+$ 3ª A organização e o funcionamento do SISPDS/RR serão estabelecidos no seu Regimento, a ser elaborado pelo Secretário de Estado da Segurança Pública e homologado por ato do Chefe do Poder Executivo do Estado.
 
-$ 2' O intercâmbio de conhecimentos técnicos e cicntítiços para qualillcttção dos pi'ofissionais de seglurançapública e defesa social dar-se-á, entre outras Êorjnas, pela rcciprclçidade nEI abertura de vagas nos ç\mos de espcciajiznção, apeúeíçoamento e estudos estratégicos; I'cspcitad:as as peculiaridades e o regime jurídico de cada instihliçãa, e observada, sempre cine possível, a mutilz çunicular nacional
+**Art. 4°** A integração e a coordenação dos Órgãos integrantes do SISPDS/RR dar-se-ão nos limites das respectivas competências, por meio de:
 
-CJ\TÍTULO nl DA POLÍTICA ESTADUAL DE SEGUI\NÇA PÚBLICA E DEFESA SOCA.\l (PESPOS/RR)
+1 - operações com planejamento e execução integrados;
 
-Seção T Do Conceito
+II - estratégias comuns para atuação na prevenção e no controle qualificado de infrações penais;
 
-Art. 5' Ao Estado competeestabelecera Política Estadual dc Segurtuiça Pública e Defesa Social(PESPDS/RR), seus princípios, diretrizes, objetivos, estratégias, meias e in$trunleiltos, observadaa Política Nacional de Segwança Pública e Dcíêsa Social, especialmentepara análise e enfKntamento dos riscos à harmonia da convivência social
+III - aceitação mútua de registro de ocorrência policial;
 
-acção ll l)os Princípios
+IV - compartilhamento de informações, inclusive com o Sistema Brasileiro de Inteligência (Sisbin);
 
-Art. 6' São Princípios da Política Estadual de Segurança Pública e Defesa Social
+V - intercâmbio de conhecimentos técnicos e científicos;
 
-P8l:ócioSenador Hélio Campos Pn[çü do Ccnno Cívico s.ín' - CEP: 69.]o1-380 -Bota Vista.RR E-mail.:gahineu @gübgov.n.gov-br Pane/l;ox: (9S)21217930/21217932
+Palácio Senador Hélio Campos
 
-GOVERNO 1)E [tORAIMA Amazõnia: PatHmõniodos Bmsileims
+Praça do Centro Cívico s/n° - CEP: 69.301-380 - Boa Vista-RR — Brasil
 
-1-respeito ao ordenamento jurídico, aos dígitos e garantias individuais e colete\os;
+E-mail.:gabincte @gabgov.rr.gov.br Fone/Fax: (95) 21217930 / 21217932
 
-11-valorização, proteção e ]eçonhecimcnto dos profissionais de segurançapública [ll- garantia dos direto$ htmtanos c proteçao dos direitos fundamentais
+VI - integração das informações e dos dados de segurança pública.
 
-IV- eficiência na prevenção e no cona-oledas in6mçõespenais;
+**§ 1°** As operações integradas, combinadas, planejadas e desencadeadas em equipe poderão ser ostensivas, investigativas, de inteligência ou mistas, de fiscalização e contar com a participação de órgãos integrantes do SISPDS/RR e, nos limites de suas competências, com outros Órgãos dos Sistemas Federal, Estadual, Distrital ou Municipal, não necessariamente vinculados diretamente aos Órgãos de Segurança Pública e Defesa Social, especialmente quando se tratar de enfrentamento a organizações criminosas.
 
-V- eficiência na repressão c na apuração das in#ações penais;
+**§ 2°** O intercâmbio de conhecimentos técnicos e científicos para qualificação dos profissionais de segurança pública e defesa social dar-se-á, entre outras formas, pela reciprocidade na abertura de vagas nos cursos de especialização, aperfeiçoamento e estudos estratégicos: respeitadas as peculiaridades e o regime jurídico de cada instituição, e observada, sempre que possível, a matriz curricular nacional.
 
-Vl- eGjciência na prevenção e na redução de riscos em situações dc emergência c desastres que a6etama vida, o património e o meio ambiente
+#### CAPÍTULO II DA POLÍTICA ESTADUAL DE SEGURANÇA PÚBLICA E DEFESA SOCIAL (PESPDS/RR)
 
-Vll- participação e controlo social;
+##### Seção I Do Conceito
 
-Vlll- resolução pacíãca dos conflitos;
+**Art. 5°** Ao Estado compete estabelecer a Politica Estadual de Segurança Pública e Defesa Social (PESPDS/RR), seus principios, diretrizes, objetivos, estratégias, meios e instrumentos, observada a Política Nacional de Segurança Pública e Defesa Social, especialmente para análise e enfrentamento dos riscos à harmonia da convivência social.
 
-IX- uso comedido e proporcional da íbrça;
+##### Seção II Dos Princípios
 
-X- proteção da vida, do patiimânio c do nleío ambiente;
+**Art. 6°** São Princípios da Política Estadual de Segurança Pública e Defesa Social:
 
-Xl- publicidade das infonnações não siBilosas
+Palácio Senador Hélio Campos
 
-Xll- promoção da produção de conllecimento sobre scgumnçtt pública;
+Praça do Centro Civico s/n° - CEP: 69.301-380 - Boa Vista-RR <Ncast
 
-Xlll-otimização dos rccursosjulmanos, materiais e financeiros dus instituições de Segurança Pública de forma isonõinícü e cquânilne
+E-mail. gabinete @gabgov.rr.gov.br Fone/Fax: (95) 21217930/ 21217932
 
-XIV simplicidade, iníbrmalidade, economia proccdimental e Celeridade no serviço prestado à sociedade
+I- respeito ao ordenamento jurídico, aos direitos e garantias individuais e coletivos;
 
-XV- relação hamlõnica e çolaborativa entreos Podcms
+II- valorização, proteção e reconhecimento dos profissionais de segurança pública;
 
-XVl- transparência, responsabilização e prestação de contas
+Ill- garantia dos diretos humanos e proteção dos direitos fundamentais;
 
-##### Seção lll Das l)iretrizcs
+IV- eficiência na prevenção e no controle das infrações penais;
 
-Art. 7" São diretrizes da Política Estadual de Segurança Pública e Defesa Social r - atendimento imediato ao cidadão
+V- eficiência na repressão e na apuração das infrações penais;
 
-lr - planqamcnto estlatégieo e sistémico;
+VI- eficiência na prevenção e na redução de riscos em situações de emergência e desastres que afetam a vida, o patrimônio e o meio ambiente;
 
-111- fartalecinlento das anõesde prevençãoe resolução pacíllca dos conflitos;
+VII- participação e controle social;
 
-IV - afiação integrada do Estado c de seus Municípios com a União e com os cleLliaiS Entes Fedemdos;
+VIII- resolução pacífica dos conflitos;
 
-V - coordenação, cooperação colaboraçãodos órgãos e Institüções de Segurança pública nas fases de planeyamento, execução, nlonitommento e avaliação das anões, rcspeitanclo-se
+IX - uso comedido e proporcional da força;
 
-E-mail.;gttbinctc i@gabgov.rr.gu\.br Fonc'Fax: (95) 21217930/ 21217932
+X- proteção da vida, do patrimônio e do meio ambiente;
 
-GOVERNO DE Rali/\ln'IA Amozõnia: Património das Brasileiras
+XI- publicidade das informações não sigilosas;
 
-as rcspectivu atribuições legais e promovendo-se a racionalização de meios çoin base nas meljlores píátícas;
+XII- promoção da produção de conhecimento sobre scgurança pública:
 
-VI - fonnação c capacitaçãocontinuadae qualificada dos prollssionais de segui'onça pública, em consonância çom a maMz curricular profissional;
+XIII-otimização dos recursos humanos, materiais e financeiros das Instituições de Segurança Pública de forma isonômica e equânime;
 
-Vll- fbitaleçimento das Instituições de Segurança Pública por moo de investiincnto e do desenvolvimento de prqictos estruturantes e dc inovaçeío tecnológica;
+XIV - simplicidade, informalidade, economia procedimental e celeridade no serviço prestado à sociedade;
 
-Vlll - sistelnatízação c compnrtijhnmento das inlbnnações dc segurançit J)ública, prisionais e sobre di'abas;
+XV- relação harmônica e colaborativa entre os Poderes;
 
-IX - atuação çoin base em pesquisas, esttjdosc diagnósticos cm arcas de interesse cla seguinnçapública;
+XVI- transparência, responsabilização e prestação de contas.
 
-X- atendijnento prioritário, qualíliçado e humanizado às pessoas ejn situação dc vulnerabilidade;
+##### Seção III Das Diretrizes
 
-Xl- padlonízação dc cstrulur©, de capacitação, de tecnologia c de equipatnentosclc interesso da segurança pública;
+**Art. 7°** São diretrizes da Política Estadual de Segurança Pública e Defesa Social:
 
-Xll- ênfase nns ações de policiamentodc proximidade, çom foco na resolução dc problemas;
+I - atendimento imediato ao cidadão;
 
-Xlll - modernização do $istejna e da legislação acompanhandoas alterações nos campossociale económico;
+II - planejamento estratégico e sistêmico;
 
-XIV- participação social nas questões de segurança pública;
+III - fortalecimento das ações de prevenção e resolução pacífica dos conflitos;
 
-XV- integração entre os Poderes Executivo, [,egis]ativo c Judiciário no aprimoramento e aplicação da legislação penal;
+IV - atuação integrada do Estado e de seus Municípios com a União e con os demais Entes Federados;
 
-XVI - colaboração do Poder Judiciário, Ministério Público e Defensoria Púbjiça na elaboração de eshatégias c metas para alcançar os obÍetivos desta Política Estadual; XVl1- comento de políticas públicas voltadas à reinserção social dos egrcssos clo sistema prisional c socioeduçativo;
+V - coordenação, cooperação e colaboração dos Órgãos e Instituições de Segurança pública nas fases de planejamento, execução, monitoramento e avaliação das ações, respeitando-se
 
-XVlll- incentivo ao desenvolvimento de programas e proUetoscom foco na pi'emoção da culturade paz, na segurançacomunitáriae na integraçãodas políticasde segurançacom as políticas sociais existentes cm outros órgãos e entidades não pertencentesao sistema cje scgtuança pública e defesa social;
+Palácio Senador Hélio Campos
 
-XIX - distribuição dos efetivos de acordo com ci'itérios técnica
+Praça do Centro Cívico s/n° - CEP: 69.301-380-Boa Vista-R- Brasil E-mail.:gabinete @/gabgoy.rr.gov.br Fonc/Fax: (95) 21217930 / 21217932
 
-ltglÁcioSen:lllorHélio Campos agado Cçnt[o Cívico sf'n'- CEP; 69.301.]80 -11oaVislti-RR - Bmsi E-mail.;gabinete @Bnbgov.rr.gov.br Pane/[ax: (95) 2]2[7930 / 21217932
+3000
 
-GOVERNO 1)E ltORAI)IA Amazõnia: PatHmõniodos Basileiras
+as respectivas atribuições legais e promovendo-se a racionalização de meios com base nas melhores práticas;
 
-XX - deontologia policial e dc bombeiros militacs comuns, respeitmido-sc o$ regimes jurídicos e suas respwtivas peculiaridades;
+VI - formação e capacitação continuada e qualificada dos profissionais de segurança pública, em consonância com a matriz curricular profissional;
 
-XXI - unidade de registro de ocos'rênciü;
+VII- fortalecimento das Instituições de Segurança Pública por meio de investimento e do desenvolvimento de projetos estruturantes e de inovação tecnológica;
 
-XXll - uso de sistema integra<lode informações e dados cletrâniços;
+VIII - sistematização e compartilhamento das informações de segurança pública, prisionais e sobre drogas;
 
-XXlll - incentivo à designação tJe servidores da carreira para os cargos dc chefia: levando ein consideração a graduação, a capaçitação, o mérito c a experiência da scn odor na tILividade policial espccíâca;
+IX - atuação com base em pesquisas, estudos e diagnósticos em árcas de interesse da segurança pública;
 
-XXIV - celebraçãode temia de pmccria e protocolos com agências de \ igilância privada, respeitada a lei de licitações;
+X- atendimento prioritário, qualificado e humanizado às pessoas em situação de vulnerabilidade:
 
-XXV - conüibuição na melhoria contínua dos indicadores sociais, momtenLetios relacionados ao Índice de Vulnerabilidade Social(IVS) e Índice de Desenvolvimento Ftumano(IDI l);
+XI- padronização do estruturas, de capacitação, de tecnologia e de equipamentos de interesse da segurança pública;
 
-XXVI - Kpressãa, qualijlcadamente, a criminalidade violenta tendo pal- esco])o a redução sistemática do índice de Crimilulidade Viotei Ca(ICV);
+XII- ênfase nas ações de policiamento de proximidade, com foco na resolução de problemas;
 
-XXVll - repressão quitjificada a delitos transnacionais e tmnsfronLeiriços em pemianenteintegraçãoçom as instituiçõesdc segurançapública da União e dos Entes Federados túetos; XXVTTI i'iCejiLiV a sistêmica colete e inserção dc l)crnls ntl Rede promoção c incentivo Integradadc Perfis Genéticos,Odontológicoe Multibiométrico
+XIII - modernização do sistema e da legislação acompanhando as alterações nos campos social e econômico;
 
-XXIX -implementação de ações de repressão clualiíicada à corrupção e a criniinalídade orgntizada;
+XIV - participação social nas questões de segurança pública;
 
-Pública xxXI regu[amentaçãointerna c funcional das Unidades Orgunízaoianais clu compõe os Órgãos de Segurança Pública;
+XV- integração entre os Poderes Executivo, Legislativo e Judiciário no aprimoramento e aplicação da legislação penal;
 
-XXXll - implantação e fortalecimento de açõcs preventivas, rtpi'cssivas e detêsa social ein áreas isoladas.
+XVI - colaboração do Poder Judiciário, Ministério Público e Defensoria Pública na elaboração de estratégias e metas para alcançar os objetivos desta Política Estadual;
 
-XXXlll - preparação de integrantes das forças dc segurança pública e deÉêsa social para a inatividade, bem como seu aproveítmncnto;
+XVII- fomento de políticas públicas voltadas à reinserção social dos egressos do sistema prisional e socioeducativo:
 
-XXXIV - programa de acompanhamento e tratamento psicossocial c dc saítde de integrantes das forças de segurança e defesa social;
+XVIII- incentivo ao desenvolvimento de programas e projetos com foco na promoção da cultura de paz, na segurança comunitária e na integração das políticas de segurança com as políticas sociais existentes em outros órgãos e entidades não pertencentes ao sistema de segurança pública e defesa social;
 
-Palácio Senador llélio Ca mpos I'raça do Centra Ci\ icn s/no- CEP; 69.301-380-Boa Vi$tD-ltl<- Bntsi E-mail.;gtibinctc @gabgov.rr.8ov.bi Foilc Fax: (9$) 21217930/ 21217932
+XIX - distribuição dos efetivos de acordo com critérios técnicos:
 
-@ GOVERNO DE ltOltA IRIA Amüzõnia: Patrimóniodas Brasileiros
+Palácio Senador Hélio Campos
 
-XXXV - promoção c incentivo à pesquisa c elaboi'tição de altos estudos na respectiva áKa de competência institucional;
+Praça do Centro Cívico s/n® - CEP: 69.301-380 -Boa Vista-RR - Brasil
 
-XXXVI - celebração de acoi'dos de cooperação técnica c.om o Poder .ludiçiário, Ministério Pública e Defensoria Pública com o objetivo de desenvolver feri'amcntastecnológicas c conhecimento pam o compartilhamento dc informações entre as instinlições.
+E-mail. gabincte @-gabgov.rr.gov.br Fone/Fax: (95) 21217930 / 21217932
 
-##### Seção IV Dos ObjetiN,os
+"Amazônia: Património dos Brasileiros"
 
-An. 8' São Objetivos da Política Estadual dc Segurança Pública c Defesa Social 1- fomentar a intcgmção de lições estratégicas e operacionais, cm at;viclades dê iilteligêncía e em gerenciamcnto de crises, incidentes c socorro nü área de scgurançíl pítblíca; 11- apoiar as ações de manutenção da ordem pública e da incolumídade das pcssom: do património, do meio ambiente, de bens e dii'Citas; 111- incentivar medidas pua a modeíniznção de equipatncntos, da investigaçêía,da perícia e para a padronização de tecnologia dos Órgãos e das Instituições de Segui-onça Pública; rV - estimular e apoia a realização de ações de prevenção à violência e à criminalidade;
+XX - deontologia policial e de bombeiros militares comuns, respeitando-se os regimes jurídicos e suas respectivas peculiaridades;
 
-V - promover a participação social nos Conselhos dc Segurança Pítblica;
+XXI - unidade de registro de ocorrência;
 
-VI - estimular a pioduçãa e a publicação de estudos dc diagnósticos para a fomlulação e avaliaçãode políticaspúblicas;
+XXII - uso de sistema integrado de informações e dados eletrônicos;
 
-Vll - promover a interoperabilidadedos sistemas de segurançapública c de.Casasocial;
+XXIII - incentivo à designação de servidores da carreira para os cargos de chefia, levando em consideração a graduação, a capacitação, o mérito e a experiência do servidor na atividade policial especifica;
 
-Vlll - estimular o intercâmbio de iníbrmações de Inteligência dc Segurança Pública com instituições estrangeiras congéneres;
+XXIV - celebração de termo de parceria e protocolos com agências de vigilância privada, respeitada a lei de licitações;
 
-IX - integrar e compartilhar informações dc segurança pública, prisionais e sobro
+XXV - contribuição na melhoria contínua dos indicadores sociais, mormente aos relacionados ao Índice de Vulnerabilidade Social (IVS) c Índice de Desenvolvimento Humano (IDH);
 
-X estimulara padronizaçãoda formação da capacitação e da qualificação dos profissionaisde segurançapública;
+XXVI - repressão, qualificadamente, a criminalidade violenta tendo por escopo a redução sistemática do Índice de Criminalidade Violenta (ICV);
 
-XI - fomentar o aperl'eíç.oainento da aplicação e do ctlmprimento d-
+XXVII - repressão qualificada a delitos transnacionais e transfronteiriços em permanente integração com as instituições de segurança pública da União e dos Entes Federados afetos;
 
-de diKito e de penas altemativas para os sistemas penitenciário e socioeducativ(
+XXVIII - promoção e incentivo a sistêmica coleta e inserção de perfis na Rede Integrada de Perfis Genéticos, Odontológico e Multibiométrico;
 
-Xll - i-acionalizai'e humanizaros sistemaspenitenciárioe socioc
+XXIX - implementação de ações de repressão qualificada à corrupção e a criminalidade organizada;
 
-PHliicio Senador llêlio Cainl)os I'raça do Centro Cívico s.'n' - CEP: 69.30] -380 -Boa Vista.Rl{ -- lirNsil E-iilüil.;gabinete{@gnhBov.i'r.gov.br Fode/Fnx: (9S} 21217930/2121 7932
+XXX - fortalecimento das ações de correição no âmbito das Instituições de Segurança Pública;
 
-GO\'EliNO Dt RORAINIA Amazõnia: Patrimóniodos Bnsileiros
+XXXI - regulamentação interna e funcional das Unidades Organizacionais que compõe os Órgãos de Segurança Pública;
 
-Xlll - famcntar o aperfeíçoanento dos regimesde cumprimentode pena I'cstriti\'ade liberdade em rclaçãa à gravidade dos crimes cometidos;
+XXXII - implantação e fortalecimento de ações preventivas, repressivas e defesa social em áreas isoladas.
 
-XIV - lamenta' estudos, pesquisas e publicações sobre ü política de enltentujnento às
+XXXIII - preparação de integrantes das forças de segurança pública e defesa social para a inatividade, bem como seu aproveitamento;
 
-drogas e de redução dc danes relac.ionados aos seus usuários e aos grupos sociais com os quais convivem
+XXXIV - programa de acompanhamento e tratamento psicossocial e de saúde de integrantes das forças de segurança e defesa social;
 
-XV - Êomcntar anões pelnianentes pam o combate ao ci'ime orgaiiizüdo e à cai'j'opção; XVI - estabelecer mecanismos de inonitoramcnto e de avaliação das rações implementadas;
+Palácio Senador Hélio Campos
 
-XVll - promovem' uma relação çolaboratixraentre os Órgãos de Segurança Pública, Poder Judiciário, Ministério Público e demais Órgãos c Instituições de quaisquer Poderes da União ou entes federados pula 8 construção das estratégias e o desenvolvimento düs açõcs neêessáriüs ao alcance das metas estabelecidas;
+Praça do Centro Civico s/n° - CEP: 69.301-380 -Boa Vista-RR - Brasil
 
-XVlll - estimular a concessão dc medidas protetivas em favor de pessoas cm situa 1(1
+E-mail.:gabinete @gabgov.rr.gov.br Fonc/Fax: (95) 21217930 / 21217932 G
 
-de vulnerabilidade
+"Amazônia: Património dos Brasileiros"
 
-XIX - estimular a criação de mecanismos de proteção aos agentes públicos que compõem o Sistema Estadual de Segtuunça Pública c Defesa Social e de seus 1%uniliares;
+XXXV - promoção e incentivo à pesquisa e elaboração de altos estudos na respectiva área de competência institucional;
 
-XX - estimulare incentivara elaboração,a execuçãoe o monitoramentodc açães de valorização profissional, de saúde, de qtlalidadede vida e de segurança dos ])roíissioilais que compõem o Sistema Estadual de Segurança Pública e Defesa Social e seus íàmiliai'es
+XXXVI - celebração de acordos de cooperação técnica com o Poder Judiciário, Ministério Público e Defensoria Pública com o objetivo de desenvolver ferramentas tecnológicas c conhecimento para o compartilhamento de informações entre as instituições.
 
-XXI - priorizar polítícm de dedução da letalidade violenta;
+##### Seção IV Dos Objetivos
 
-XXll - fortalecer os mecanismos de investigação de crimes lledionclose dcjtomicídios
+**Art. 8°** São Objetivos da Política Estadual de Segurança Pública e Defesa Social:
 
-XXlll - fortalecer a$ ações de fiscalização de ai'mas dc fogo e munições;
+1 - fomentar a integração de ações estratégicas e operacionais, em atividades de inteligência e em gerenciamento de crises, incidentes e socorro na área de segurança pública;
 
-XXIV - Fortalecer as ações de prevenção c repressão aos Crimes cibei'nétiços.
+Il - apoiar as ações de manutenção da ordem pública e da incolumidade das pessoas, do patrimônio, do meio ambiente, de bens e direitos;
 
-XXV - contribuir nü melhora dos indicadores sociais;
+III - incentivar medidas para a modernização de equipamentos, da investigação, da perícia e para a padronização de tecnologia dos Órgãos e das Instituições de Segurança Pública;
 
-XXVI - instituir e fotíatecer unidadcs especializadas na repressão quüliücada a dejitus
+IV - estimular e apoiar a realização de ações de prevenção à violência c à criminalidade;
 
-transnacionais e tmnsãonteiriços ejn peimancnte integração com as Forças Federais de Segurança;
+V - promover a participação social nos Conselhos de Segurança Pública:
 
-XXVll -- promover a sistémica colete e inserção dc perfis ]la Rede Integrada (te Pel'fls Genéticos,Odontológíçoe Multibiométríço; XXVTTI - instihir e prover unidades especializadas nas ações cle lepiessU jil à corrupção e a criminalidade organizada; ,.....!:lEen:
+VI - estimular a produção e a publicação de estudos de diagnósticos para a formulação e avaliação de políticas públicas;
 
-Palácio Seniidor Hélio Campos PmçüdoCcntmCívicos'no- CEP: 69.301-380-11oaVista-RR-- Bmsi E-mail :gabíneEe@gabgov.rr.gov.br FQncl:ax:(95)21217930/ 21217932
+VII - promover a interoperabilidade dos sistemas de segurança pública e defesa social;
 
-üEb:f?.4
+VIII - estimular o intercâmbio de informações de Inteligência de Segurança Pública com instituições estrangeiras congêneres;
 
-@ CAVE.ltNO DB RORAIAIA Amazânia: Patrimõnía dos Brasileiras
+IX - integrar e compartilhar informações de segurança pública, prisionais e sobre drogas;
 
-XXIX - lbrtaleceras anõesde çorreíçãono âmbitodas Instituiçõesde S
+X - estimular a padronização da formação, da capacitação e da qualificação dos profissionais de segurança pública;
 
-xxx promover a regulamentação funcional interna das Unidades Organizam.iunais quecompõeos Orgãos de SegurançaPública; )(XXI - implantação e fortalecimento (te açõcs preventivas, repressivas e defesa social nasmodalidadesfluvial e aerotranspoltada; c
+XI - fomentar o aperfeiçoamento da aplicação e do cumprimento de medidas restritivas de direito e de penas alternativas para os sistemas penitenciário e socioeducativo;
 
-XXXll - garantir o etbtix-odos Órgãos do Sistema de Segurança Pública e DEfEsa Social do Estado de Roraima em patmiarcs nunca inferiores a 90%(no\ anta por cento) das vagas suadas nas respectivas leis orgânicas.
+XII - racionalizar e humanizar os sistemas penitenciário e socioeducative;
 
-**Parágrafo único.** Os oqetivos estabelecidos dirccionarão a lbllllulação elos Plana)s Estaduais de Segurança Pública e Defesa Social, documentos que estabelcccrão as está'atégiüs,as metas, os indicadores e as ações pua o alcance desses objetivos
+Palácio Senador Hélio Campos
+
+Praça do Centro Cívico s/n° - CEP: 69.301-380 -Boa Vista-RR - Brasil
+
+E-mail.:gabincte @@gabgov.rr.gov.br Fone/Fax: (95) 21217930 / 21217932
+
+XIII - fomentar o aperfeiçoamento dos regimes de cumprimento de pena restritiva de liberdade em relação à gravidade dos crimes cometidos;
+
+XIV - fomentar estudos, pesquisas e publicações sobre a política de enfrentamento às drogas e de redução de danos relacionados aos seus usuários e aos grupos sociais com os quais convivem;
+
+XV - fomentar ações permanentes para o combate ao crime organizado e à corrupção;
+
+XVI - estabelecer mecanismos de monitoramento e de avaliação das ações implementadas;
+
+XVII - promover uma relação colaborativa entre os Órgãos de Segurança Pública, Poder Judiciário, Ministério Público e demais Órgãos e Instituições de quaisquer Poderes da União ou entes federados para a construção das estratégias e o desenvolvimento das ações necessárias ao alcance das metas estabelecidas;
+
+XVIII - estimular a concessão de medidas protetivas em favor de pessoas em situação de vulnerabilidade;
+
+XIX - estimular a criação de mecanismos de proteção aos agentes públicos que compõem o Sistema Estadual de Segurança Pública e Defesa Social e de scus familiares;
+
+XX - estimular e incentivar a elaboração, a execução e o monitoramento de ações de valorização profissional, de saúde, de qualidade de vida e de segurança dos profissionais que compõem o Sistema Estadual de Segurança Pública e Defesa Social e seus familiares;
+
+XXI - priorizar políticas de redução da letalidade violenta;
+
+XXII - fortalecer os mecanismos de investigação de crimes hediondos e de homicidios;
+
+XXIII - fortalecer as ações de fiscalização de armas de fogo e munições;
+
+XXIV - fortalecer as ações de prevenção e repressão aos crimes cibernéticos;
+
+XXV - contribuir na melhora dos indicadores sociais;
+
+XXVI - instituir e fortalecer unidades especializadas na repressão qualificada a delitos transnacionais e transfronteiriços em permanente integração com as Forças Federais de Segurança;
+
+XXVII - promover a sistêmica coleta e inserção de perfis na Rede Integrada de Perfis Genéticos, Odontológico e Multibiométrico;
+
+XXVIII - instituir e prover unidades especializadas nas ações de repressão qualificada à corrupção e a criminalidade organizada:
+
+Palácio Senador Hélio Campos
+
+Praça do Centro Civico s/n° - CEP: 69.301-380 -Boa Vista-RR - Brasil
+
+E-mail.:gabinete @gabgov.rr.gov.br Fonc/Fax: (95) 21217930/21217932
+
+"Amazônia: Património dos Brasileiros"
+
+XXIX - fortalecer as ações de correição no âmbito das Instituições de Segurança Pública;
+
+XXX - promover a regulamentação funcional interna das Unidades Organizacionais que compõe os Órgãos de Segurança Pública:
+
+XXXI - implantação e fortalecimento de ações preventivas, repressivas e defesa social nas modalidades fluvial e aerotransportada; e
+
+XXXII - garantir o efetivo dos Órgãos do Sistema de Segurança Pública e Defesa Social do Estado de Roraima em patamares nunca inferiores a 90% (noventa por cento) das vagas fixadas nas respectivas leis orgânicas.
+
+**Parágrafo único.** Os objetivos estabelecidos direcionarão a formulação dos Planos Estaduais de Segurança Pública e Defesa Social, documentos que estabelecerão as estratégias, as metas, os indicadores e as ações para o alcance desses objetivos.
 
 ##### Seção V Das Estratégias
 
-Art. 9' São Estratégias da Política Estadual de Segurança Pública e Defesa Social do Estadodc Romima: 1- integração, participação e cooperação fedcratival 11- interoperabilidade dos Sistemas de Segurança Pública e DeJ'esa Social llJ - moclemízaçãoda gestão das Instituições dc Segurança Públim;
+**Art. 9º** São Estratégias da Política Estadual de Segurança Pública e Defesa Social do Estado de Roraima:
 
-IV - valorização e proteção dos pi'oGissíonaisde Segtu-alça Pública;
+1 - integração, participação e cooperação federativa;
 
-V - diagnósticos dos problemas a serem enfrentados mcdimüe estatística e análise dus indicadores de segurança pública c defesa social;
+II - interoperabilidade dos Sistemas de Segurança Pública e Defesa Social;
 
-VI - monitoramento diário dos indicadores de segurança pública e defesa socia]
+III - modernização da gestão das Instituições de Segurança Pública;
 
-Vll - avaliação contínua das metas e dos resultados;
+IV - valorização e proteção dos profissionais de Segurança Pública;
 
-Vlll - rmlizaçãa das ações por meia de planqjamcntoe estudostécnicos, visando garantir a sua operabilidade e sustentabilidade contínuas;
+V - diagnósticos dos problemas a serem enfrentados mediante estatística e análise dos indicadores de segurança pública e defesa social;
 
-IX - garantia da regularidade orçamentária para a execução de ])lados e pro8t segurançapública;e
+VI - monitoramento diário dos indicadores de segurança pública e defesa social;
 
-Palácio Senador llélio Campos Prüçüdo Centro Ct\ ico s/no- CEP: 69.30] -380-Boa Vista-Rl{ -- Brtb E-mní].:gabinete -@BnbBov.rr.gav.br Fonc/Fu:(9S} 21217930/21217932
+VII - avaliação contínua das metas e dos resultados;
 
-@ GOVERNO DE RORAl$tA Ampzõnie: Patrimóniodos Braslloiros
+VIII - realização das ações por meio de planejamento e estudos técnicos, visando garantir a sua operabilidade e sustentabilidade contínuas;
 
-X - & permanente adição de ferramentas e soluções tecnológicas na cxecuçãa dü$ missões institucionais
+IX - garantia da regularidade orçamentária para a execução de planos e programas de segurança pública; e
 
-acção VI Dos :Meios c Instrumentos
+Palácio Senador Hélio Campos
 
-Art. lO. Os meios e instrumentosda Política F,stadmlde Segurança P(lbliGÜe Delbsti Socialsão
+Praça do Centro Cívico s/n" - CEP: 69.301-380 -Boa Vista-RR - Brasil
 
-[- os ])canos Decenaís de Segurança Pública e De]'esa Soçia]; [T- os P]anos Quadrienaisde SegurançaPúb]ica c Defesa Socia], çonteinporãncoao respectivoPlanoPlurianual; 111- o Sistema Estadual dc Inforntaçõese de Gestão de Scgur lça Pública e Defesa Social, vinculado ao Sistejna Nacional, que inclui
+E-mail. gabinete @gabgov.rr.gov.br Fanc/Fax: (95) 21217930/ 21217932
 
-a) o Sistema Estadual de Acompanhamentoe Avaliação das Políticas de Segurança Públicae Defesa Social:
+X - a permanente adoção de ferramentas e soluções tecnológicas na execução das missões institucionais.
 
-b) o Sistema Estadual de Tnfomlaçõesde Segurança Pública, Prisionais: de MateHa} Genético,de Digitais e de Drogas; ç) o Sistema Estadual de Estatística de Segurança Pública;
+##### Seção VI Dos Meios e Instrumentos
 
-d) o Sistema Estadual integradode Educação e Valorização Proãssional
+**Art. 10.** Os meios e instrumentos da Política Estadual de Segurança Pública e Defesa Social são:
 
-e) a Rede Estadual de Altos Estudos em Segurança Pública;
+I - os Planos Decenais de Segurança Pública e Defesa Social;
 
-f) o Programa Estadual dc Qualidade de Vida para Profissionais de Segurança Pübtic.al
+II - os Planos Quadrienais de Segurança Pública e Defesa Social, contemporânco ao respectivo Plano Plurianual;
 
-IV - o Sistejna Estadualde Inteligênciade SegurançaPública
+III - o Sistema Estadual de Informações e de Gestão de Segurança Pública e Defesa Social, vinculado ao Sistema Nacional, que inclui:
 
-V - o Plano Estadual de Enâcntamentode l-romiçídiosdc Jovens;
+a) o Sistema Estadual de Acompanhamento e Avaliação das Políticas de Segurança Pública e Defesa Social;
 
-VI - os mecanismosformados por órgãos de prevençãoe çolltrole de aros ilícitos çontnl a Administração Pública e referentes à ocultação ou dissimulação de bens, direitos e \-alot'es;
+b) o Sistema Estadual de Informações de Segurança Pública, Prisionais, de Material Genético, de Digitais e de Drogas;
 
-Vll - o Conselho Estadualde SegurançaPública e Delbsa Social;
+c) o Sistema Estadual de Estatística de Segurança Pública;
 
-Vlll - os âtndos de ânanciamentoda SegurançaPública e Defesa Social, asseguradasa$ transferênciasobrigatórias de recursos Fundo-a-Fundo
+d) o Sistema Estadual Integrado de Educação e Valorização Profissional;
+
+c) a Rede Estadual de Altos Estudos em Segurança Pública;
+
+f) o Programa Estadual de Qualidade de Vida para Profissionais de Segurança Pública;
+
+IV - o Sistema Estadual de Inteligência de Segurança Pública;
+
+V - o Plano Estadual de Enfrentamento de Homicídios de Jovens;
+
+VI - os mecanismos formados por Órgãos de prevenção e controle de atos ilícitos contra a Administração Pública e referentes à ocultação ou dissimulação de bens, direitos e valores:
+
+VII - o Conselho Estadual de Segurança Pública e Defesa Social;
+
+VIII - os fundos de financiamento da Segurança Pública e Defesa Social, asseguradas as transferências obrigatórias de recursos Fundo-a-Fundo.
 
 CAPITULO V
 
-Palácio ScnndQI' l hélio Caüipos I'raça do Centra Cívico s'n' - CEP: 69.301-380-BDtlVista-RR -- Br©i mail.:gabinete©gabgov.n.gov-br Fon fFtlx;(95) 21217930/ 21217932
+DOS PLANOS DE SEGURANÇA PÚBLICA E DEFESA SOCTAL
 
-GOVERNO DE l{oltA [BtA Amazõnia: Património dos eras leiras
+Palácio Senador Hélio Campos
 
-acção l Do Conceito
+Praça do Centro Civico s/n® - CEP: 69.301-380 -Boa Vista-RR - Brasil E-mail.:gabinete @gabgov.rr.gov.br Fone/Fax: (95) 21217930 / 21217932
 
-An. 11. 0 Estado de Roraima instituir Planos Estaduais de SegnjrançaPública € Defesa Social, destinados a propor ações e pmUetose a aiticnlar políticas públicas da áreíl caju a União,demaisEntesFederadose Municípios.
+3000
 
-**Art. 12.** Os Planos Estaduais de Segurança Pública c Del'esa Social [cin por finalidade: 1 - propor ações estratégicasde prevençãoà criminalidadee à violência; 11- propor metas de redução díl çriininalidade e dü violência
+Seção 1 Do Conceito
 
-111- promover a ineljtora da qualidade da gestão das pcllíticaspúbjíças da arca tle SegurançaPública c Del'esa Social;
+**Art. 11.** O Estado de Roraima instituirá Planos Estaduais de Segurança Pública e Defesa Social, destinados a propor ações e projetos e a articular políticas públicas da área com a União, demais Entes Federados e Municípios.
 
-IV - assegurar a pl'odução do conhecimento sobre diagnóstico, a definição de indicadores e de metas, c a avaliação dos resultados das políticas públicas de segtn'onçapública c aelesa socio
+**Art. 12.** Os Planos Estaduais de Segurança Pública e Defesa Social tem por finalidade:
 
-gt' Os Planoscontemplarão periodicidade de lO(dez) anos, a contarde sua publicação, e 4(quaüo) anos, concomitante a \ agência do respectivo plano plurianual. $2' Os Planos Estadutiisde SegurançaPública e Delêsa Social saião instituídospor ato do Chefe do Poder Executivo do Estado
+I - propor ações estratégicas de prevenção à criminalidade e à violência;
 
-Senão ll l)a Elaboração dos Planos
+II - propor metas de redução da criminalidade e da violência;
 
-**Art. 13.** O Estado de Romima, por inteinlédio da SecreUria de Estado da Segtu-tutça Pública, elabora'á os indicadores, as ações estratégicas, as metas, as prioridades e as fai-nausdc Huianciamentoe gestão das Políticas de Segurança Pítbliça e Defesa Social
+II - promover a melhora da qualidade da gestão das políticas públicas da área de Segurança Pública e Defesa Social;
 
-**Parágrafo único.** Os demais Órgãos iutegi'antesdo Sistema de Segurança Pública c Defesa facial do Estada auxilíarão a elaboração dos planos no âmbito de suas competências
+TV - assegurar a produção do conhecimento sobre diagnóstico, a definição de indicadores e de metas, e a avaliação dos resultados das políticas públicas de segurança pública e defesa social.
 
-PalliciQ Senador llélio Campos Pr:lçHdoCentraCí\iço s'll' - Cjlp: 69.J01-38D-BoaVista-RR-- BrNsil E.nlaíl.:gabinete .@gnbgov.rr.gov.br ['Qne/Fiu;(95} 21217930/2121 7932
+**§1°** Os Planos contemplarão periodicidade de 10 (dez) anos, a contar de sua publicação, e 4 (quatro) anos, concomitante a vigência do respectivo plano plurianual.
 
-GOVERNO DE RORAI hIA Amaz6nia: Patrimóniodas Brasileiros
+**§2°** Os Planos Estaduais de Segurança Pública e Defesa Social serão instituídos por ato do Chefe do Poder Executivo do Estado.
 
-**Art. 14.** Os indicadoras, as açõe$ estratégicas, as nlctas, as prioridades c as 6om a$ de ílnançiamento e gestão du políticas de Segurança Pública e Delêsa Social dex'Grãoestar contidos nos Planos Estaduais de Segurança Pública c Defesa Social.
+##### Seção II Da Elaboração dos Planos
 
-1- fomentar a harmonização e o trabalho conjunto dos integrantes clo Sistema Estadual de Segurança Pública e Defesa Social;
+**Art. 13.** O Estado de Roraima, por intermédio da Secretaria de Estado da Segurança Pública, elaborará os indicadores, as ações estratégicas, as metas, as prioridades e as formas de financiamento e gestão das Políticas de Segurança Pública e Defesa Social.
 
-11 - garantir o planqantento e a execução de políticas de segurança pública e (defesa
+**Parágrafo único.** Os demais Órgãos integrantes do Sistema de Segurança Pública c Defesa Social do Estado auxiliarão a elaboração dos planos no âmbito de suas competências institucionais.
 
-social, proponionmdo sua sustentabilidade
+Palácio Senador Hélio Campos
 
-[[[ - adorar estmtégías de articu]ação entre Orgãos ]'úb]icos e Entidades Pri\.adas Nacionais e hlternacionais, quc mantenham mútuo intei'esse,a fim de implantar parcerias ])ala a execução de políticas de segurança pública e defesa social
+Praça do Centro Civico s/o\* - CEP: 69.301-380 -Boa Visa-RR - Brasil
 
-[V - rea]izar a iiltegmçãode programas, ações, atívídades e prdctos dos órgãos c Entidades Públicas e Privadas nas áreas de saúde, planeamento familiar, educação, tl'abaljio: assistênciasocial, previdência social, cultura, desporto c lazer, visando à prevenção da criminalidade e à prevenção de desastres
+E-mail. gabinete@gabgov.rr.gov.br Fone/Fax: (95) 21217930/ 21217932
 
-V - viabilizar ampla participação social na fonnulação,itnplcinentação e eivaliação clãs políticas de segurança pública e defesit social, por meio do Conselho dc Segurança Pública e Defesa Social:
+**Art. 14.** Os indicadores, as ações estratégicas, as metas, as prioridades e as formas de financiamento e gestão das políticas de Segurança Pública e Defesa Social deverão estar contidos nos Planos Estaduais de Segurança Pública e Defesa Social.
 
-VI - desenvolver programas, ações, atividadcs e prdetos articulados çuJn os estabelecimentosde ensino, cola a sociedadee caiu a família para a prevençãoda critninalidadee a prevenção de desastres;
+**Art. 15.** Deverão ser observadas as seguintes diretrizes na elaboração e na execução dos planos:
 
-Vll - incentivar a inclusão das disciplinas de prevenção da violência e de prevenção de desastresnos conteúdos curriculares dos diversos níveis de ensino;
+I - fomentar a harmonização e o trabalho conjunto dos integrantes do Sistenia Estadual de Segurança Pública e Defesa Social;
 
-Vlll - ampliar as alternativasde inserção económica e social dos egiessos do sistcnla prisional, promovendo programas que príorizcm a inelhoría de sua escolarização e a qualificação profissional;
+II - garantir o planejamento e a execução de políticas de segurança pública e defesa social, proporcionando sua sustentabilidade;
 
-IX - garantir a e6etividadedos programas,açõe$,atividadese prqetos d:E ie segurança pública e defesa social
+Ill - adotar estratégias de articulação entre Órgãos Públicos e Entidades Privadas, Nacionais e Internacionais, que mantenham mútuo interesse, a fim de implantar parcerias para a execução de políticas de segurança pública e defesa social;
 
-PHláçio Senndal' Hélio Caninos PraçadoCeiitmCi\ icu s'n' - CEP: 69.301-J80 -BunVista.RR - llrasi E-mail.:ganir\ete @gübgov.rr.gov.br F'one/];m:(9S) 21217930/2]21 7932
+IV - realizar a integração de programas, ações, atividades e projetos dos Órgãos e Entidades Públicas e Privadas nas áreas de saúde, planejamento familiar, educação, trabalho, assistência social, previdência social, cultura, desporto e lazer, visando à prevenção da criminalidade e à prevenção de desastres;
 
-@ GOVERNO DE rOR.Aln'IA Amazõnta: Patdmõnia dos Brasileiras
+V - viabilizar ampla participação social na formulação, implementação e avaliação das políticas de segurança pública e defesa social, por meio do Conselho de Segurança Pública e Defesa Social;
 
-X - promover o inonitoramento e a avaliação das políticas dc segurança pública e defesasocial
+VI - desenvolver programas, ações, atividades e projetos articulados com os estabelecimentos de ensino, com a sociedade e com a família para a prevenção da criminalidade e a prevenção de desastres;
 
-XI - fomentar a criação de grupos de estudos fomlados por agentes públicos dü$ órgãos integrantes do Sistema Único de Segurança Pública- SIJSP, professor'es e pesquisadores, para
+VII - incentivar a inclusão das disciplinas de prevenção da violência e de prevenção de desastres nos conteúdos curriculares dos diversos níveis de ensino;
 
-produção de conhecimento e reflexão sobre o 6cnâineno da criminalídttde, çom o apoio e a coordenação dos Órgãos Públicos de cada Unidade da Federação;
+VIII - ampliar as alternativas de inserção econômica e social dos egressos do sistema prisional, promovendo programas que priorizem a melhoria de sua escolarização e a qualificação profissional;
 
-Xll - fomentar esüidos de planejamento urbano para club medidas de pi'evenção cla çiüninalidade fiam parte do Plano Diretor das Cidades, de ronda a estimular, eRRe outras aç.ê)e.s,o reforço na iluminação pública e a verificação de pessoas e dc famílias em situação de risco social c criminal
+IX - garantir a efetividade dos programas, ações, atividades e projetos das politicas de segurança pública e defesa social;
 
-**Art. 16.** São i'esponsáx-eis pela execuçãodos Planos todos os Orgãos iiltcgmntesclo Sistema de Segurança Pública e Defesa Social do Estado no âmbito de suas coinpctênéias institucionais em conjunto com a Secretária Estadual da Segurança Pública
+Palácio Senador Hélio Campos
 
-acção lll Da AI'Dilação dos Planos
+Praça do Centro Civico s/o® - CEP: 69.301-380 -Boa Vista-RR - Brasil
 
-**Art. 17.** Os Planos Estaduaisde SegurançaPítblica e Defesa Social serão avaliados mntalmcntepela Secretaria de EsUdo da Segurança Pública, tendo como olÜctivo veríííçat. o cumprimento e propor recomendações aos gestores e operadores que executam as ])ojítiças de seguinnça.
+E-mnail.:gabinete@gabgov.rr.gov.br Fone/Fax: (95) 21217930/ 21217932
 
-**Art. 18.** Os Planos Estaduais de Segurança Pública c Delêstt Social poderão ser reavaliados, no decorrer de sua execução, pela Secretaria de Estado da Segurança P(tbjica, tendo c.omo objetivo ampliar sua abrangência ou rcfomtulm estratégiase metas, mediante diagnósticos de acompanhamento c monitormnento, a flm de melhorar o grau de eficiência e efêtividade
+"Amazônia: Património dos Brasileiros"
 
-**Art. 19.** Os resultados cla avaliação dos Planos serão utilizados pai'a 1- planelm as metas e eleger as prioridades para execução e
+X - promover o monitoramento e a avaliação das políticas de segurança pública e defesa social;
 
-PalácioSenildor HélioCampos I'mça do Centro Cívico s/n' - CEP: 69.]0 1-380 -Baa Visttt-RR - lirasi E-mtlil.;gabinete éÊgabgov.rr.gov.br FondFax: (95) 2]21 7930/21217932
+XI - fomentar a criação de grupos de estudos formados por agentes públicos dos Órgãos integrantes do Sistema Único de Segurança Pública- SUSP, professores e pesquisadores, para produção de conhecimento e reflexão sobre o fenômeno da criminalidade, com o apoio e a coordenação dos Orgãos Públicos de cada Unidade da Federação;
 
-GO\TERNO DE ROlhA l NIA Amüzõn a: Patrimõn o dos Brasa giras
+XII - fomentar estudos de planejamento urbano para que medidas de prevenção da criminalidade façam parte do Plano Diretor das Cidades, de forma a estimular, entre outras ações, o reforço na iluminação pública e a verificação de pessoas e de famílias em situação de risco social e criminal.
 
-[l - reestntturãr ou amp]íar os programa de prevenção c controle;
+**Art. 16.** São responsáveis pela execução dos Planos todos os Órgãos integrantes do Sistema de Segurança Pública e Defesa Social do Estado no âmbito de suas competências institucionais em conjunto com a Secretária Estadual da Segurança Pública.
 
-111- adequaros objetiv'ose a naturezados programas,ações e prcjctos;
+##### Seção III Da Avaliação dos Planos
 
-IV - celebrar instrumentos de coopcmção com vistas à correrão de pi'oblemas constatadosna avaliação;
+**Art. 17.** Os Planos Estaduais de Segurança Pública e Defesa Social serão avaliados anualmente pela Secretaria de Estado da Segurança Pública, tendo como objetivo verificar o cumprimento e propor recomendações aos gestores e operadores que executam as políticas de segurança.
 
-V - aumentaro finmloiamcnto para fortalecer o sistema de segurança pública e defesa
+**Art. 18.** Os Planos Estaduais de Segurança Pública e Defesa Social poderão ser reavaliados, no decorrer de sua execução, pela Secretaria de Estado da Segurança Pública, tendo como objetivo ampliar sua abrangência ou reformular estratégias e metas, mediante diagnósticos de acompanhamento e monitoramento, a fim de melhorar o grau de eficiência e efetividade.
 
-VI - melhorar, ampliar ou deHnir a capacitação dos profissionais clesegurança pública Panígrafo único. O relatório da avaliação deverá ser encatninhadoao Conselho Estadualde SegurançaPública e Defesa Social
+**Art. 19.** Os resultados da avaliação dos Planos serão utilizados para:
 
-**Art. 20.** As autoridades:o$ gestores,as Entidades e os órgãos cn\.Dividasçom a segurança pública e defesa social têm o dever de colaborar com o processo dc a\ afiação, facilitando o acesso às suas instalações, à docunlcntação e a todos os elementos necessários ao seu eíbti\ o cumprimento.
+1 - planejar as metas e eleger as prioridades para execução e financiamento
 
-##### Seção IV Das ]Vlctasdos Planos
+Palácio Senador Hélio Campos
 
-**Art. 21.** As metas deverão ser fixadas, anualmente,pela SecJetal'iade EsHdo da SegurançaPública, com vistas à prevenção, à repressão das infmções penais c adininisuati\as à prevenção de desastres.
+Praça do Centro Civico s/n\* - CEP: 69.301-380 -Boa Vista-RR - Brasil
 
-**Art. 22.** A aferição anual das ]netas deverá observar os seguintes parâluetj'os: 1- avaliação das ativid8desde políciajudiciária e periciais, que saião aferidas, dentre outros Calores, pela apuração de infrações penais, pejos úldiçes dc elucidação dos delitos, \ eilâçados
+E-maiL:gabincte @gabgov.rr.gov.br Fone/Fax: (95) 21217930/21217932
 
-a partir dos registros de ocordnciw policiais, pela identificação c prisão dos {lutorcs dos crimes, pelo cumprimento de mandados de prisão c pelos critérios técnicos períciais, observados os laudos peHcíaís e o resultado na produção qualillc.ada das provas relevantes à investigação e à instrução criminal, pelas diligências realizadas, pelas ativiclades cartorárias dc suporte e pela cogglusãl).-lk. nquéritos policiais, redução dos índices de demanda npriinída
+II - reestruturar ou ampliar os programas de prevenção e controle;
 
-Palácio Senador llélio Campos ['raça do Centro Cívico s/no- CEP: 69.30] -380.Boa aipo-RR - Bmsil 1:-ntnil.:gabinete GBgabgov.i'r.gos .bl Fon fFüx;(95) 2]2[7930 /212]7932
+III - adequar os objetivos e a natureza dos programas, ações e projetos; TV - celebrar instrumentos de coopcração com vistas à correção de problemas constatados na avaliação;
 
-CO\f l(RNO 1)E RORAlhIA Amazõnia: Patdmõnio dos Brastleins
+V - aumentar o financiamento para fortalecer o sistema de segurança pública e defesa social;
 
-11- avaliação das atividades de polícia ostensiva e de pmsewação da ordem ptlbliça. quc serão aferidas, dentre outros fatores, pela maior ou menor incidência de infrações penais e adminístmtivaspor área considerada: pelo número de abordagens dc pessoas c veículos: pela quantidadedc operações ostensíxas, pela quantidade de ambasde fogo c entojpeçentes aprccndiclos em ações decorrentes do policiamento ostensivo, pela alimentação dos bancos dc dados dos Sistemas Estaduais em vigor, pela redução dos índices dc demanda rtpi'imita;
+VI - melhorar, ampliar ou definir a capacitação dos profissionais de segurança pública.
 
-ITI - avaliação dus atividades do Copo de 13ombeirosMilitar c l)e6esa Civil. que serão afcridas, dentre ouros fàtores, pelas anões de prevenção, preparação para atender as emergências e deswtres, índices de tempo de resposta aos desastres e de ieçuperação dos locais atingidos, pelas ações de ãscalização, redução dos íltdiçes de demanda reprimida, dentre outros;
+**Parágrafo único.** O relatório da avaliação deverá ser encaminhado ao Conselho Estadual de Segurança Pública e Defesa Social.
 
-IV - avaliação da eficiência da Adminístlução Penitenciária: que serão ttferidas, dcnti'c outros fatores, pela relação existente entre o número clepresos e a quantidade de vilgas ofertados, pela adução dos índices dc prática de iilíhções disciplinares dos ilüernos, redução dos índices de reinçidênçia criminal, aumento dos índices dc insei'ção de egressos no mei'Gado dc trabalho,])elas ações de fiscalização das atividades de internos do regime semiaberto c aberto, pela rc(tufão elos índices de fuga e evasão, pelo aumento dos índices de recapnu'a de it)rugidos e evadidos. pela alimentação dos Bancos de Dados dos Sistemas Estaduais em vigor
+**Art. 20.** As autoridades, os gestores, as Entidades e os Órgãos envolvidos com a segurança pública e defesa social têm o dever de colaborar com o processo de avaliação, facilitando o acesso às suas instalações, à documentação e a todos os elementos necessários ao seu efetivo cumprimento.
 
-V - avaliação da eficiência do Sistema Estadual de Trânsito, que serão aferidas, dentre outros fatons, pela redução dos índices de acidentes, pelas açóes de fiscalização de trânsito e tráfego, ati\iídadesde prevenção e de educação para o trânsito, pela alimentação dos Bancos de Dados dos SistemasEstaduais em vigor, dentre outros.
+##### Seção IV Das Metas dos Planos
 
-**Parágrafo único.** E meta comum a lados os órgãos do Sistema de Segurança c Defesa Social do Estado de Roraima equilibrar a distribuição da corpo eGetiva, privilegiando, objetivamente, a atividade-fim, com escapo de cumprir, príoritaj'lamente,a missão institucionalque conceme o atendimento imediato à sociedade rordmense
+**Art. 21.** As metas deverão ser fixadas, anualmente, pela Secretaria de Estado da Segurança Pública, com vistas à prevenção, à repressão das infrações penais e administrativas à prevenção de desastres.
 
-**Art. 23.** As metas de redução da criminalidade e da violência e da excelência na arca de SegurançaPública c Defesa Social deverão estar contidas nos Planos Estadmis, observadas as getas eventualmentefixadas no âmbito do Plano Nacional
+**Art. 22.** A aferição anual das metas deverá observar os seguintes parâmetros:
 
-Palácio Senador llélio CHrnpos Pinçado Centro Cl\ ico s'nü- CEP: 69.301.380.Bo& Vista-]\R -- BrtHi] E mail.:gabinete {@gobgav.rr.gov.br fode/]rüK:(9S) 212]7930/2]21 7932
+I - avaliação das atividades de polícia judiciária e periciais, que serão aferidas, dentre outros fatores, pela apuração de infrações penais, pelos índices de elucidação dos delitos, verificados a partir dos registros de ocorrências policiais, pela identificação e prisão dos autores dos crimes, pelo cumprimento de mandados de prisão e pelos critérios técnicos periciais, observados os laudos periciais e o resultado na produção qualificada das provas relevantes à investigação e à instrução criminal, pelas diligências realizadas, pelas atividades cartorárias de suporte e pela conclusão de inquéritos policiais, redução dos indices de demanda reprimida;
 
-@ GOVERNO DE RoR/\LAIA Amazõnia: Património das Brasiloiras
+Palácio Senador Hélio Campos
 
-**Art. 24.** Anualmente, por ocasião da avaliação, será elaborado relatórít}contendo as recomendações aos gestores e operadores que ex©GULttm as políticas de segurança.
+Praça do Centro Cívico s/\* - CEP: 69.301-380 -Boa Vista-RR — Brasil
 
-CAI)ÍTULO I'\r DO STSTE)IA ESTADUAL DE ACOh'lPANHAA{ENTO E AVALIAÇÃO DA PoLiTiCA ESTADUAL UE SE(;iJRANÇA PÚBLICA E DEFESA SOCIAL
+E-mail.:gabinete @gabgov.rr.gov.br Fone/Fux: (95) 21217930 / 21217932
 
-##### Seção l l)o Conceito
+"Amazónia: Patrimônio dos Brasileiros"
 
-**Art. 25.** E instiülido o Sistema Estadual de Acompanhamento e Avaliação das Políticasde Segurança Pública e Defesa Social, com os seguintesobictivos 1 - contribuir para organizaçãoc integraçãodos membros do SE.SPI)S, dos prüjeTos das políticas de segurançapública e defesa social e dos nspeçtivas diagnósticos,planos de ação, resultadose avaliações; 11- asseguraro conhecimentosobre os programa, ações e atividades e promover a molham da qualidade da gestão dos programas, anões, atividadcs c proUetosde segui'anca pública e defesa social;
+II - avaliação das atividades de polícia ostensiva e de preservação da ordem pública. que serão aferidas, dentre outros fatores, pela maior ou menor incidência de infrações penais e administrativas por área considerada, pelo número de abordagens de pessoas e veículos, pela quantidade de operações ostensivas, pela quantidade de armas de fogo e entorpecentes apreendidos em ações decorrentes do policiamento ostensivo, pela alimentação dos bancos de dados dos Sistemas Estaduais em vigor, pela redução dos índices de demanda reprimida;
 
-111- gwantir que as políticas de segurança ])ública c defesa social abranjam, no mínimo, o adequado diagnóstico, a gestão e os resultados das políticas e dos programas de prevenção c de controle da violência, com o objetivo de verificar
+III - avaliação das atividades do Corpo de Bombeiros Militar e Defesa Civil, que serão aferidas, dentre outros fatores, pelas ações de prevenção, preparação para atender as emergências e desastres, índices de tempo de resposta aos desastres e de recuperação dos locais atingidos, pelas ações de fiscalização, redução dos índices de demanda reprimida, dentre outros:
 
-a) a compatibilidade da forma de processamento do planejamento orçamental-ioe de sua execução com as necessidades do respectivo Sistema de Segurança Pública e De lesa Social;
+IV - avaliação da eficiência da Administração Penitenciária, que serão aferidas, dentro outros fatores, pela relação existente entre o número de presos e a quantidade de vagas ofertadas, pola redução dos índices de prática de infrações disciplinares dos internos, redução dos indices de reincidência criminal, aumento dos índices de inserção de egressos no mercado de trabalho, pelas ações de fiscalização das atividades de internos do regime semiaberto e aberto, pela redução dos índices de fuga e evasão, pelo aumento dos índices de recaptura de foragidos e evadidos, pela alimentação dos Bancos de Dados dos Sistemas Estaduais em vigor;
 
-b) a eficácia da utilização dos recursos públicos; ç) a manutenção do fluxo financeiro, vismldo sustentabilidadee equilíbrio cconõrnico e Hlnanceirodos programas c proÜetos ctasegurança pública e defesa social;
+V - avaliação da eficiência do Sistema Estadual de Trânsito, que serão aferidas, dentre outros fatores, pela redução dos índices de acidentes, pelas ações de fiscalização de trânsito e tráfego. atividades de prevenção e de educação para o trânsito, pela alimentação dos Bancos de Dados dos Sistemas Estaduais em vigor, dentre outros.
 
-d) a implementação dos demais compromissos assumidos por ocasião da celebração dos instmmentos julídícos relativos à efêtivação das políticas de segurança pública e defesa.!g
+**Parágrafo único.** É meta comum a todos os Órgãos do Sistema de Segurança e Defesa Social do Estado de Roraima equilibrar a distribuição do corpo efetivo, privilegiando, objetivamente, a atividade-fim, com escopo de cumprir, prioritariamente, a missão institucional que concerne o atendimento imediato à sociedade roraimense.
 
-e) a articulaçãointegl'ante do SESPDS/RR
+**Art. 23.** As metas de redução da criminalidade e da violência e da excelência na área de Segurança Pública e Defesa Social deverão estar contidas nos Planos Estaduais, observadas as metas eventualmente fixadas no âmbito do Plano Nacional.
 
-Palácio Senatlur llélio Camllos Praça do Centro Cí\ ico sÍn' - CEP: 69.3D1 -380 -Bon Vista-RR- BTHsi] bmaíl.:gübinctc @gitbgov.rr.Rov.bi' Fure.Tm:(95)2t2]7930/21217932
+Palácio Senador Hélio Campos
 
-GOVERNO DE RORAINIA Amüzõrtia; PatHmõnio dos Bnsiteiras
+Praça do Centro Cívico s/n° - CEP: 69.301-380 -Boa Vista-RR - Brasi]
 
-**Art. 26.** Compete à Seca'etáriade Flstadoda Segurança I'úbliça promover a a\ dilação dos oUetivos e das menu dos Planos Estaduais de Segurança Pública e Defesa Social instituindo comissão pemutente composü, no mínimo, por 03(três) membros, de conheciincnto notório na área
+E-mail.:gabinete @gabgov.rr.gov.br Fone/Fax: (95) 21217930/21217932
 
-de seguiunçapública e defesa social, a scr regulamentadopor ato do Chefe do Poder Executivo do Estado.
+**Art. 24.** Anualmente, por ocasião da avaliação, será elaborado relatório contendo as recomendações aos gestores e operadores que executam as políticas de segurança.
 
-CAPIT[JLO \l DO CONTROLE E DA TRANSPARÊNCIA
+#### CAPÍTULO IV DO SISTEMA ESTADUAL DE ACOMPANHAMENTO E AVALIAÇÃO DA POLÍTICA ESTADUAL DE SEGURANÇA PÚBLICA E DEFESA SOCIAL
 
-##### Seção l Do Controle Tntcrno
+##### Seção I Do Conceito
 
-An. 27. À$ unidades corrccionais, dotadas de autonomia no exercício de suijs atribuições, caberá o gerençiamento, análise e decisão de processos e procedimentos de apuração de !esponsabilidade funcional, por meio de sindicância e/ou processo administrativo disciplinar.
+**Art. 25.** É instituído o Sistema Estadual de Acompanhamento e Avaliação das Políticas de Segurança Pública e Defesa Social, com os seguintes objetivos:
 
-Senão IT
+1 - contribuir para organização e integração dos membros do SESPDS, dos projetos das políticas de segurança pública e defesa social e dos respectivos diagnósticos, planos de ação, resultados e avaliações;
 
-Do Acoinpanhamcntoda Aüvidade Policial
+II - assegurar o conhecimento sobre os programas, ações e atividades e promover a melhora da qualidade da gestão dos programas, ações, atividades e projetos de segurança pública e defesa social;
 
-**Art. 28.** Compete à Duvidaria da Secretaria de Estado da Segurança Pública receber e tratar sobre as representações: elogios e s\igestões de qualquer cidadão subi'c as anões e atividadcs
+III - garantir que as políticas de segurança pública e defesa social abranjam, no mínimo, o adequado diagnóstico, a gestão e os resultados das políticas e dos programas de prevenção e de controle da violência, com o objetivo de verificar:
 
-dos proâssionais e membros das Forças de Segurança do Estado, devendo encaminha-los ao Órgão com atribuição pua as providência legais e a resposta ao requerente.
+a) a compatibilidade da forma de processamento do planejamento orçamentário e de sua execução com as necessidades do respectivo Sistema de Segurança Pública e Defesa Social:
 
-acção lll Da Transparência e da Integração dos l)aços c Infonnaçócs
+b) a eficácia da utilização dos recursos públicos;
 
-AH. 29. Fica instituído o Sistema Estadual de Informações de Segurança Púb:íca Prisionais, de Material Genético, de Digitais e de Drogas, com a finalidade de armazl11
+c) a manutenção do fluxo financeiro, visando sustentabilidade e equilíbrio econômico e financeiro dos programas e projetos da segurança pública e defesa social;
 
-l)8lúcio SenHdol' Hélio Campos Peça dQ gentio Cjviçü s. n' - CEP: 69.301-380 -Büu Vista-RR - Brasa E-mail.:gübínctc @gabgov.rr.gov.br FcnQ'Fax: {9S) 21217930/ 21217932
+d) a implementação dos demais compromissos assumidos por ocasião da celebração dos instrumentos jurídicos relativos à efetivação das políticas de segurança pública e defesa social:
 
-COVA:.RNO DE ROR41MA Amazõnia; Patrimóniodos Bnsileíras
+e) a articulação integrante do SESPDS/RR das políticas.
 
-integraros dados e iníbrmaçõcs com o Sistema Nacional, com vistas à formulação, implementação exeçuçãa, transparência, acompanhamento e avaliação das seguintes políticas públicas: 1 - segurança pública e defesa social;
+Palácio Senador Hélio Campos
 
-[[ - sistema prisional e execução penal; llT - cnfrentamen(o ao tráfico de armas e drogas ilícitas;
+Praça do Centro Cívico s/o\* - CEP: 69.301-380 -Boa Vista-RR - Brasil
 
-IV - banco dc dados de perfil genética,odonLológiçoe niultibion]ét]içu
+E-mail. gabinete @gabgov.rr.gov.br Fone/Fax: (95) 21217930/ 21217932
 
-**Art. 30.** O Sistejtla Estadual de Infoi'mações de Segurança I'ública, Prisionais, do Material Genético, de Digitais Odontologia, de Multibiomcti'ia c dc Drogas tem por objctiva: 1 - proceder à colete, análise, aLualização, sistematização, integração c interpretação dos dados e informações das politicas pública de que trata o artigo anterior; 11- promover a integração das redes c sistemas de dados e infomlações soba'esegtzt'alça pública e defesa social, sistema prisional e execução penal, e cnfrentamentoao tráãco de aj-mase drogas ilícitas;
+**Art. 26.** Compete à Secretaria de Estado da Segurança Pública promover a avaliação dos objetivos e das metas dos Planos Estaduais de Segurança Pública e Defesa Social instituindo comissão permanente composta, no mínimo, por 03 (três) membros, de conhecimento notório na área de segurança pública e defesa social, a ser regulamentado por ato do Chefe do Poder Executivo do Estado.
 
-111- disponibilizar estudos, estatísticas, indicadores c outras informações pat'aauxiliar
+#### CAPÍTULO VI DO CONTROLE E DA TRANSPARÊNCIA
 
-na fomiulação, implementação, execução, acompanjlamento e avaliação das políticas public.as de tIMe trata esta Lei;
+##### Seção I Do Controle Interno
 
-IV - garantir a interoperabilidade do sistema dc dados e informações Parágrafo único. O Sistema Estadual adotEirá os padrões de integridade, disponibilidade, confidencialidade, conlíabilidade, transparência e tempestividacledos sistemas Intórmatizâdosoficiais
+**Art. 27.** Às unidades correcionais, dotadas de autonomia no exercício de suas atribuições, caberá o gerenciamento, análise e decisão de processos e procedimentos de apuração de responsabilidade funcional, por meio de sindicância e/ou processo administrativo disciplinar.
 
-**Art. 31.** Fica instituído o Sistema Estadua] de Estatística de Segurança Pública (SEESP), formado pelas Subsistemas de Estatística da Polícia Civil, da Políçitt Milita' e do Coiro de BombeirosMilitar.
+##### Seção II Do Acompanhamento da Atividade Policial
 
-**Parágrafo único.** O SEESP tcmpor objetoa integraçãode dadosfornecidospela Instituições de Segurança Pública e demais Orgãos c Entidades da Administração PúbliçaEiiQ(flui e deoutrasUnidadesda Federação
+**Art. 28.** Compete à Ouvidoria da Secretaria de Estado da Segurança Pública receber e tratar sobre as representações, elogios e sugestões de qualquer cidadão sobre as ações e atividades dos profissionais e membros das Forças de Segurança do Estado, devendo encaminhá-los ao Órgão com atribuição para as providências legais e a resposta ao requerente.
 
-Pajácia Senador llêlio Carne)us Praça üo Ccnlm Ci\ icn s ne. ClilJ: 69.301-380 -Boa Vista.RR - 13rmi E-mail.:gabinete @gabgov.rr.gov.br Fode/Fux: {95)21217930/212179J2 [8
+##### Seção III Da Transparência e da Integração dos Dados e Informações
 
-CAVE.ltNO Dt RORAI)IA Amazõnia; Patrimõilia dos Brasíldms
+**Art. 29.** Fica instituído o Sistema Estadual de Informações de Segurança Pública, Prisionais, de Material Genético, de Digitais e de Drogas, com a finalidade de armazenar, tentar
 
-#### CAPÍTULO Vll DA CAPACI'l'AÇÃ0 E VALORIZAÇÃO DO PROFISS10NJ\lDE SE(}tjRANÇA PUBLICA
+Palácio Senador Hélio Campos
 
-##### Seção l Do Sistema Estadual Integrado de Educação c Valorização I't'ofissional
+Praça do Centro Civico s/n° - CEP: 69.301-380 -Boa Vista-RR - Brasil
 
-**Art. 32.** 1iica instituído o Sistema Estadml Integi-adode Educação c Valorízaç:ío Profissional, integrado uo Sistema Nacional, çom as seguintes finalidades: 1 - planear, pactuar, implementar, integar, coordenar e supewisíonai' as atividtKles dc educação geKncial, técnica e operacional da área dc segurança pública no Estado;
+i-mail..gabinete @gabeov.rr.gov.b Fone/Fax: (95) 21217930 21217932
 
-11- identificar e propor novas metodologias e técnicas de educação voltadas ao aprimoramento das atividades de segurança pública; 111- apoia e promover educaçãoqualííiçad% continuada e integrada;
+integrar os dados e informações com o Sistema Nacional, com vistas à formulação, implementação, execução, transparência, acompanhamento e avaliação das seguintes políticas públicas:
 
-IV - identificar e propor mecanismos de valorização profissional
+1 - segurança pública e defesa social;
 
-**Parágrafo único.** O SEIEVAP é constituído, entre outros, ])elos seguintes programas 1- Matriz CurricularEstadual; 11 - Rede Estadual de Altos Estudos ejn Segurança Pública e Defesa Sacia] (REAESPDS) HI Rede Visual de Educação em Segurança Pública e Defesa Socia] do Estado (]e Roraima (Rede }#na);
+Il - sistema prisional e execução penal;
 
-IV - Programa Estadual de Qualidade de Vida para os proãssionais da segurança pública c defesa social
+III - enfrentamento ao tráfico de armas e drogas ilícitas; TV - banco de dados de perfil genético, odontológico e multibiométrico.
 
-**Art. 33.** A Matriz Cuaicular EsUdual constitui-sede referencialteórico, metodológico e avaliativopam as ações de educaçãodos profissionais de segurançapública c de ksa social, a scr observada nas atividades formação, aperüeíçoamento,llabilitação, atualização, capacitação c especialização na área dc segurança pública c defesa social, nas modalidades presencial e a distância: respeitados o regünejurídico e as peculiaridades de cada instituição.
+**Art. 30.** O Sistema Estadual de Informações de Segurança Pública, Prisionais, de Material Genético, de Digitais Odontologia, de Multibiometria e de Drogas tem por objetivo:
 
-$ 1' A matriz ctuicular é pautadanos dinitos humanos,nos princípios.d e nas teorias que enfocam o processo de construção do conhecimento. ZÓ==;==e!=
+1 - proceder à coleta, análise, atualização, sistematização, integração e interpretação dos dados e informações das políticas públicas de que trata o artigo anterior;
 
-Palácio Senndol' llélio Caínt)us traçado Centra Cíx-íco gn' - CEP: 69.301-380 -Bo:l Visa.Rl{ lirnsil E-inoíl.:gabinete @gübgov.rr.gov.br Fonc.rFax:(95) 212]7930/2]217932
+II - promover a integração das redes e sistemas de dados e informações sobre segurança pública e defesa social, sistema prisional e execução penal, e enfrentamento ao tráfico de armas e drogas ilícitas;
 
-© CO\rERN'ODE RORA[MA Amazõnia: Patrimóniodos Brasileiras
+III - disponibilizar estudos, estatísticas, indicadores e outras informações para auxiliar na formulação, implementação, execução, acompanhamento e avaliação das políticas públicas de que trata esta Lei;
 
-$ 2' Os programas de educação deverão estar em consonância com os pi'incípios du matrizcurricularnacional.
+IV - garantir a interoperabilidade do sistema de dados e informações.
 
-Ad. 34. A R]JAESPDS, integradapor instituições de ensino superior, obset'fiadasas normas de licitação e contratos, tem como objetivo
+**Parágrafo único.** O Sistema Estadual adotará os padrões de integridade, disponibilidade, confidencialidade, confiabilidade, transparência e tempestividade dos sistemas informatizados oficiais.
 
-1 - promover cursos de grüduaçãa,extensãoe pós-graduaçãoem seoau'anca pública c defesa sncfn]
+**Art. 31.** Fica instituído o Sistema Estadual de Estatística de Segurança Pública (SEESP), formado pelos Subsistemas de Estatística da Polícia Civil, da Polícia Militar e do Corpo de Bombeiros Militar.
 
-11- fomentar a integração entre a$ ações dos profissionais, en] confoímidêidecom as políticas nacionais de seguuuiça pública e defesa social; [ll - promover a compreensãodo fenómenoda violência
+**Parágrafo único.** O SEESP tem por objeto a integração de dados fornecidos pelas Instituições de Segurança Pública e demais Órgãos e Entidades da Administração Pública Estadual e de outras Unidades da Federação.
 
-IV - difundir a cidadania, os direitos hulnilnos e a educação ])aja elpaz:
+Palácio Senador Hélio Campos
 
-V - articulam'o çoiülecimento ])Fatiga dos profissionais de segurança pública e defesa social com os conjleçimentos académicos;
+Praça do Centro Civico s/n° - CEP: 69.301-380 -Boa Vista-RR - Brasil
 
-VI - diltuldir e reforçar a cansei'raçãode cultura de segurança public.üe defesa social õmdada nos paradigmas da contemporaneidade, da inteligência, da informação e do exercício dc atribuições estratégicas, técnicas e científicas;
+E-mail.:gabinete @gabgov.rr.gov.br Fone/Fax: (95) 21217930 / 21217932
 
-Vll - incentivar produção técnico-científica quc contribua para as atívidades desenvolvida pelos Órgãos de segurança pública e delbsa social
+"Amazónia: Patrimônio dos Brasileiros"
 
-**Art. 35.** A Rede }/ü'fuaé escola \riitualdestinadaaos proâíssionaisde segurança pública e defesa social c tem como olÜetivo viabilizar o acesso aos processos de tt])rendizagcin:
+#### CAPÍTULO VII DA CAPACITAÇÃO E VALORIZAÇÃO DO PROFISSIONAL DE SEGURANÇA PÚBLICA
 
-independentementedas limitações geográficas e sociais existentes,com o propósito de democratizar ü educação em segurança pública e defesa social
+Seção 1 Do Sistema Estadual Integrado de Educação e Valorização Profissional
 
-Parágrttfo único. Poderásel celebradoconvéniocom a RedeNacionalde Educação à Distância em Segurança Pública(EaD/SENASP) e com a Rede de Ensino a Distância de InglilliiçÕes Públicas de Ensino do Estado de Romima.
+**Art. 32.** Fica instituído o Sistema Estadual Integrado de Educação e Valorização Profissional, integrado ao Sistema Nacional, com as seguintes finalidades:
 
-Palácio Senador Hélio Campos Peça do Ccnüo Cívico s/no- CEP: 69.301-]80 Boa Vjsltl-RJt - Bms E-mail:gabinete @Babgüv.n.gov-br Pane/Fax: (95) 2]21 7930/ 21217932
+I - planejar, pactuar, implementar, integrar, coordenar e supervisionar as atividades de educação gerencial, técnica e operacional da área de segurança pública no Estado;
 
-GOVERNO 1)E RORAlh']..\ Amazõnta: PatHmõt)ic} das B sileiros
+II - identificar e propor novas metodologias e técnicas de educação voltadas ao aprimoramento das atividades de segurança pública;
 
-acção ll Dil Valorização do Profissional
+III - apoiar e promover educação qualificada, continuada e integrada;
 
-**Art. 36.** Fica criado o Progi'amaEstadualde Qualidadcde Vi(ta(Pró-Vida) pm'aos Pro6ssionaisda Seguança Pública e Defesa Social do Estado de Roraima, integradoao ])rugrama nacional, çom o abÚeLívode elaborar, impleinenlar, promover, apoia, monitorílr e avaliar us programas de atenção psicossocial, de saúde e segurança do trabalha, por meio dos
+IV - identificar e propor mecanismos de valorização profissional,
 
-l -NúcleoGcstordeQualidadede Vida, Saúdee SegurançanoTrabatjlo(NGQVSST), que Ihe compete a integração, a coordenação, o acompanhamento, a supervisão e a proposição dc diretrizcs das políticas do Programa (te Qualidade de Vida, no âmbito do Estado; 11- Núcleo Institucional dc Qualidade de Vida, Saúde e Segulaitça no Ti-abajho (NiQVSST), que Ihe compete açompanllar, supervisionar, consolidar, fiscajízai' e propor' ações refemntes à execução das políticas de qualidade cle vida, bem-estar, saúdo, seguiíulça do trabalho e
+**Parágrafo único.** O SEIEVAP é constituído, entre outros, pelos seguintes programas:
 
-x-ajotiZaçãodos profissionais, no âmbito das Instituições de Scgwança Pública; 111 - Centros Integrados de Atenção Biopsicossoçial(CI/\B), que Ihc co11)pote desenvolver o acompanhamentobiopsicossoçial, no âmbito das Instituições de Segurar)ça Pública c DefesaSocial;
+I - Matriz Curricular Estadual;
 
-IV - Centros Integradosde Reabilitação e lieadaptação(CIRR), que Ihc compete a reabilitação física e reinserção gradatix:a dos profissionais de segurança pública, no âmbito das Ihstítuiçõcsde Segurança Pública
+II - Rede Estadual de Altos Estudos em Segurança Pública e Defesa Social (REAESPDS);
 
-gl' Os Centros dex-farãoforncwr dados de esntdos, pesquisas e levantamcntos pilha ob a fim de auxilia-los, análise e avaliação da realidade dos profissionais, pot' meio dos i'espectixn$ NiQVSST a ser objeto de avaliação pelo NGQVSST. g2' Poderá ser celebrado convénio ou parcerias com instituições públicas de ensino pwa elaboração de prulctos, estudos e pesquisas.
+III - Rede Virtual de Educação em Segurança Pública e Defesa Social do Estado de Roraima (Rede Virtua);
 
-$3" O programa que trata o captardeste artigo será objeto de regulamcntaçãopor ato do Chelê do Poder Executivo do Estado.
+IV - Programa Estadual de Qualidade de Vida para os profissionais da segurança pública e defesa social.
 
-Palácio Senador ilêlío Campos I'mça do Ccntm Cívico s.'n' - CE1 : 69.]01-380 -Éoa Vista-RR -- Bmsí E-mail-:güinete @gabgov.rr,gov.br Pane'Fax: (95)21217930/ 21217932
+**Art. 33.** A Matriz Curricular Estadual constitui-se de referencial teórico, metodológico e avaliativo para as ações de educação dos profissionais de segurança pública e defesa social, a ser observada nas atividades formação, aperfeiçoamento, habilitação, atualização, capacitação e especialização na área de segurança pública e defesa social, nas modalidades presencial e a distância, respeitados o regime jurídico e as peculiaridades de cada instituição.
 
-GOVERNO DE RARA IB'lA Amozõnio: Patrimõtliodas Brasileiros
+**§ 1°** A matriz curricular é pautada nos direitos humanos, nos princípios da andragogia e nas teorias que enfocam o processo de construção do conhecimento.
 
-##### Seção lll Da Proteção do Profissional
+Palácio Senador Hélio Campos
 
-**Art. 37.** Fica autorizada a criação do Programa Habitacional deslínado tios Profissiomis de Segurança Pública e Defesa Social
+Praça do Centro Civico s/o\* - CEP: 69.301-380 - Boa Vista-RR - Brasil
 
-**Art. 38.** Fica autorizada &criação clo Programa de Assistência Jurídica, destinado ito pioíissionais de Segurança Pública e Delbsa Social, no exercício ou em decorrência de suas funções
+E-mail.:gabinete @gabgov.rr.gov.br Fonc/Fax: (95) 21217930/21217932
 
-CAPITULO Vlll DO CONSELHO ESTADIJAL DE SEGURANÇA P(JBLTCA E DEFESA SOCIAL DO ESTADO DE RORATN[A
+**§ 2º** Os programas de educação deverão estar em consonância com os princípios da matriz curricular nacional.
 
-Seçiío l Do conceito
+**Art. 34.** A REAESPDS, integrada por instituições de ensino superior, observadas as normas de licitação e contratos, tem como objetivo:
 
-**Art. 39.** Figa instituído o Conselho Estadual de Segurança Pública e Defesa Social do Estado de Roraima(CONESPDS/RR), Órgão colegiada de natureza cojasultiva e deliberativa, q\ie integra a estrutura básica da Secretaria de Estado da Segurança Pública, tem por ünalidadc o exercício cla competência consultiva, sugestiva e de acompanhilmento social das atividades de segui'onça pública e defesa social, com a finalidade de contribuir e apoiar o Sistema de Seguranç.a Pública e Defesa Social do Estado de Roraima(SISPDS/RR) ]la brmulação, implantnçãa, monitoramcnto e avaliação da política pública na área de segurança c defesa social
+I - promover cursos de graduação, extensão e pós-graduação em segurança pública e defesa social;
 
-**Parágrafo único.** A fitnção deliberativa está limitada às decisões adoradas no âmbito do colegiado, respeitadas as instâncias decisórias e ns nomlas de organização da Administração Pública
+II - fomentar a integração entre as ações dos profissionais, em conformidade com as políticas nacionais de segurança pública e defesa social;
 
-**Art. 40.** O Conselho de SegurançaPública e Defesa Social tem por atribuiçãoo acompanhajnentodos órgãos e Instituições que compõe o Sistema de Segurança Púj!!!çiLi:-l)oü8Q
+III - promover a compreensão do fenômeno da violência;
 
-lpütácioSenador llêlíoç8nipos Pinça do Censo Cívico s/n' - CEP; 69.301-380-Boa Visltt-RR - Brasa E.mail.:gabinete@gúBov-n'.Bov.br Pane/tax: (95) 2]21 7930 / 212] 7932
+IV - difundir a cidadania, os direitos humanos e a educação para a paz;
 
-GO\TERNO DE RORAll\lA Amazàrtia: Património dos Bmsiteiros
+V - articular o conhecimento prático dos profissionais de segurança pública e defesa social com os conhecimentos acadêmicos;
 
-Social do Estado de Roraíma, deÊnaidosem lei, e poderão rcc omendar pi'ovidêncius legais às âutol'idades competentes.
+VI - difundir e reforçar a construção de cultura de segurança pública e defesa social fundada nos paradigmas da contemporancidade, da inteligência, da informação e do exercício de atribuições estratégicas, técnicas e científicas;
 
-**Parágrafo único.** O acomnanhameni=n P de quc trata o caplir deste antigo considerará,
+VII - incentivar produção técnico-científica que contribua para as atividades desenvolvidas pelos Órgãos de segurança pública e defesa social.
 
-entre outros, os seguintes aspectos:
+**Art. 35.** A Rede Virtua é escola virtual destinada aos profissionais de segurança pública e defesa social e tem como objetivo viabilizar o acesso aos processos de aprendizagem, independentemente das limitações geográficas e sociais existentes, com o propósito de democratizar a educação em segurança pública e defesa social.
 
-1- as condições de Uubaljao,a \ alorizaçgo e o respeito pela inlegmdadc físictt e mo!'al dos seus integrantes;
+**Parágrafo único.** Poderá ser celebrado convênio com a Rede Nacional de Educação à Distância em Segurança Pública (EaD/SENASP) e com a Rede de Ensino a Distância de Instituições Públicas de Ensino do Estado de Roraima.
 
-11- o atingimento das metas dc excelência no âmbito düs respectivas competências, visando à prevenção e à repressão dw iní nções penais e administrativas e à prevenção dos desilstres,
+Palácio Senador Hélio Campos
 
-e utijiznrá indicadores públicos que demonstrem de fomta oUctiva os resultados pretendidos; 111- o resultado célere nla apul'ação das denúncias em tramitação nas respect l\'tls Dirige conegedorias lv o grau de conâiabílidade e açeitabilidade do órgão pela população por elc atendida
+Praça do Centro Cívico s/n° - CEP: 69.301-380 -Boa Vista-RR - Brasil
 
-##### Seção ll Da competência
+E-mail. gabincce@gabgov.r.gov.br Fone/Fax: (95) 21217930 / 21217932
 
-**Art. 41.** Competeao CONESPDS/RR: 1 - propor direüizcs para as políticas dc segurança pública e delêsa social: com vistels à prevenção e à repressão da violência e da criminalidade, atenuandopara princípios, dirctrize$: objetivos, estratégias,meios e instrumentosdesta Política Estadual de Segurança Pública e Defesa Social e dos Planos Estaduais das abas de segurança])ública e dc defesa social; 11 - propor políticas integradase programas pertinentesàs missões, fünçlõese ativídades de segurança pública e defesa social, zclando pe]a çompatibi]idade entro o Plano Nacional e os Planos Estaduais das aras dc segui'ailçapública e de defesa facial; ITI - assessorar o Secretário dü Scgtumlçit Pública na lbnnulação da política e diretrizcs relativas à manutenção da ordem e segurança pública do Estado, bem çonlo inonitorar o desempenho dosOtgãosdo SISPDS/RR;
+##### Seção II Da Valorização do Profissional
 
-IV - lamentar a atulaçãQcoordenada e integrada do SISPDS/RR com outros Orgãos ou Entidades Federais, de outros Entes Federatix-ose de lvfunicípios envolvidos cam zis açõcs de prevenção, controle e combate à violência e criminajiclade;
+**Art. 36.** Fica criado o Programa Estadual de Qualidade de Vida (Pró-Vida) para os Profissionais da Segurança Pública e Defesa Social do Estado de Roraima, integrado ao programa nacional, com o objetivo de elaborar, implementar, promover, apoiar, monitorar e avaliar os programas de atenção psicossocial, de saúde e segurança do trabalho, por meio dos:
 
-Palácio gera(lor llélio Campos Praçado Centro Cívico s/no- CEP: 69.301-380-Bon Vigia-RR -- Brmil E.n)üíl.:gabinete#êgabgov.rr.gov.br anel'Füx;(95> 212] 7930/2]21 7932
+1 - Núcleo Gestor de Qualidade de Vida, Saúde e Segurança no Trabalho (NGQVSST), que lhe compete a integração, a coordenação, o acompanhamento, a supervisão e a proposição de diretrizes das políticas do Programa de Qualidade de Vida, no âmbito do Estado;
 
-GOVERNO Dt RORAIMA Amaz6nia: Patrimóniodos Brasileiras
+II - Núcleo Institucional de Qualidade de Vida, Saúde e Segurança no Trabalho (NIQVSST), que lhe compete acompanhar, supervisionar, consolidar, fiscalizar e propor ações referentes à execução das políticas de qualidade de vida, bem-estar, saúde, segurança do trabalho e valorização dos profissionais, no âmbito das Instituições de Segurança Pública;
 
-V - acompanha a execução do planeamento estratégico do SISPDS/RR, zeluldo pela adequaçãodos seus oUetivos, ações cstratéglctis,meta, prioridades. indicadorese formas de financiamento e gestão das políticas nele eshbelecidos;
+III - Centros Integrados de Atenção Biopsicossocial (CIAB), que lhe compete desenvolver o acompanhamento biopsicossocial, no âmbito das Instituições de Segurança Pública c Defesa Social;
 
-VI - acompanhar as condições clc trabalho, a valorização e o respeito pela integridade físicae modaldosprofissionaisintegrantesdosórgãosdo SISPDS/RR; Vl1 - comentar a cHação de modelos de acompanhamento e avajiüção do dcsempenjlo dos Órgãos integrantesdo SISPDS.fRR, altrindo a sua eficiência, integração, o grau cleçonüabilidadc e aceiubílidade do Órgão pela população por ele atendida;
+IV - Centros Integrados de Reabilitação e Readaptação (CIRR). que lhe compete a reabilitação física e reinserção gradativa dos profissionais de segurança pública, no âmbito das Instituições de Segurança Pública.
 
-Vll! - identificar demandas e sugerir prior'idades estrittégicas pai'a ações integradas dc segurança pública e defesa social, fomentando a realização de esütdos sobre assuntos cla área de competência ou de intei'esse da segurança pública que Ihe forem cometidos pelo titula da Pasta, bem colmosugerir a utilização de novas técnicas de atuação policial
+**§1°** Os Centros deverão fornecer dados de estudos, pesquisas e levantamentos para os a fim de auxiliá-los, análise e avaliação da realidade dos profissionais, por meio dos respectivos NIQVSST a ser objeto de avaliação pelo NGQVSST.
 
-!X - analisar, por iniciativa própria ou cm colaboraçãocom outros ai'mãos,questões rejaçionadas às açõcs de segurança pública e delêsa social, bcm corno zelar pelo ['csultado célere na apuraçãodas denúncias em tramitação nas corregedorías;
+**§2°** Poderá ser celebrado convênio ou parcerias com instituições públicas de ensino para elaboração de projetos, estudos e pesquisas.
 
-X - estimular o estabelecimentode Rede Estadual e Nacional para intercâmbio dc in6omtações,experiências e bow práticas dc gestão, que alimente o sistema de planeamento, enl nível nacional e regional;
+§3" O programa que trata o caput deste artigo será objeto de regulamentação por ato do Chefe do Poder Executivo do Estado.
 
-XI - tblnentara articulaçãoentreos Órgãos que integram o SISPDS,/RR e a sociedade
+Palácio Senador Helio Campos
 
-Senão lll Da composição
+Praça do Centro Civico s/n° - CEP: 69.301-380 -Boa Vista-RR - Brasil
 
-**Art. 42.** O Conselho Estadual de SegurançaPública e Defesa Soçíat terá a seguinte composição
+E-mail.:gabinere t@gabgov.rr.gov.br Fone/Fax: (95) 21217930/ 21217932
 
-1- o Secretária de Estado de Justiça e da Segurança Púbjim, que o I'residirá 11- o Comandante-Geral da Polícia Militar; ITI- o Comandante-Geral do Corpo de Bombeii'os
+##### Seção III Da Proteção do Profissional
+
+**Art. 37.** Fica autorizada a criação do Programa Habitacional destinado aos Profissionais de Segurança Pública e Defesa Social.
+
+**Art. 38.** Fica autorizada a criação do Programa de Assistência Jurídica, destinado aos profissionais de Segurança Pública e Defesa Social, no exercício ou em decorrência de suas funções.
+
+CAPITULO VIII DO CONSELHO ESTADUAL DE SEGURANÇA PÚBLICA E DEFESA SOCIAL DO ESTADO DE RORAIMA
+
+##### Seção I Do conceito
+
+**Art. 39.** Fica instituido o Conselho Estadual de Segurança Pública e Defesa Social do Estado de Roraima (CONESPDS/RR), Órgão colegiado de natureza consultiva e deliberativa, que integra a estrutura básica da Secretaria de Estado da Segurança Pública, tem por finalidade o exercicio da competência consultiva, sugestiva e de acompanhamento social das atividades de segurança pública e defesa social, com a finalidade de contribuir e apoiar o Sistema de Segurança Pública e Defesa Social do Estado de Roraima (SISPDS/RR) na formulação, implantação, monitoramento e avaliação da política pública na área de segurança e defesa social.
+
+**Parágrafo único.** A função deliberativa está limitada às decisões adotadas no âmbito do colegiado, respeitadas as instâncias decisórias e as normas de organização da Administração Pública.
+
+**Art. 40.** O Conselho de Segurança Pública e Defesa Social tem por atribuição o acompanhamento dos Órgãos e Instituições que compõe o Sistema de Segurança Pública e Defesa
+
+Palácio Senador Hélio Campos
+
+Praça do Centro Civico s/n° - CEP: 69.301-380 -Boa Vista-RR - Brasil
+
+E-mail.:gabinete @gahgov.rr.gov.br Fone/Fax: (95) 21217930/ 21217932
+
+Social do Estado de Roraima, definidos em lei, e poderão recomendar providências legais às autoridades competentes.
+
+**Parágrafo único.** O acompanhamento de que trata o caput deste artigo considerará, entre outros, os seguintes aspectos:
+
+I - as condições de trabalho, a valorização e o respeito pela integridade física e moral dos seus integrantes;
+
+II - o atingimento das metas de excelência no âmbito das respectivas competências, visando à prevenção e à repressão das infrações penais e administrativas e à prevenção dos desastres. e utilizará indicadores públicos que demonstrem de forma objetiva os resultados pretendidos;
+
+IIl - o resultado célere na apuração das denúncias em tramitação nas respectivas corregedorias:
+
+TV - o grau de confiabilidade e aceitabilidade do órgão pela população por ele atendida.
+
+##### Seção II Da competência
+
+**Art. 41.** Compete ao CONESPDS/RR:
+
+1 - propor diretrizes para as políticas de segurança pública e defesa social, com vistas prevénção e à repressão da violência e da criminalidade, atentando para princípios, diretrizes, objetivos, estratégias, meios e instrumentos desta Política Estadual de Segurança Pública e Defesa Social e dos Planos Estaduais das áreas de segurança pública e de defesa social;
+
+II - propor políticas integradas e programas pertinentes às missões, funções atividades de segurança pública e defesa social, zelando pela compatibilidade entre o Plano Nacional e os Planos Estaduais das áreas de segurança pública e de defesa social;
+
+III - assessorar o Secretário da Segurança Pública na formulação da política e diretrizes relativas à manutenção da ordem e segurança pública do Estado, bem como monitorar o desempenho dos Órgãos do SISPDS/RR;
+
+IV - fomentar a atuação coordenada e integrada do SISPDS/RR com outros Órgãos ou Entidades Federais, de outros Entes Federativos e de Municipios envolvidos com as ações de prevenção, controle e combate à violência e criminalidade;
+
+Palácio Senador Hélio Campos
+
+Praça do Centro Civico s/n° - CEP: 69.301-380 -Boa Vista-RR - Brasil
+
+E-mail.:gabinete@gabgov.rr.gov.br Fone/Fax: (95) 21217930/ 21217932
+
+"Amazônia: Património dos Brasileiros"
+
+V - acompanhar a execução do planejamento estratégico do SISPDS/RR, zelando pela adequação dos seus objetivos, ações estratégicas, metas, prioridades, indicadores e formas de financiamento e gestão das políticas nele estabelecidos;
+
+VI - acompanhar as condições de trabalho, a valorização e o respeito pela integridade fisica e moral dos profissionais integrantes dos órgãos do SISPDS/RR:
+
+VII - fomentar a criação de modelos de acompanhamento e avaliação do desempenho dos Órgãos integrantes do SISPDS/RR, alerindo a sua eficiência, integração, o grau de confiabilidade e aceitabilidade do Órgão pela população por ele atendida;
+
+VIII - identificar demandas e sugerir prioridades estratégicas para ações integradas de segurança pública e defesa social, fomentando a realização de estudos sobre assuntos da área de competência ou de interesse da segurança pública que lhe forem cometidos pelo titular da Pasta, bem como sugerir a utilização de novas técnicas de atuação policial;
+
+IX - analisar, por iniciativa própria ou em colaboração com outros Órgãos, questões relacionadas às ações de segurança pública e defesa social, bem como zelar pelo resultado célere na apuração das denúncias em tramitação nas corregedorias;
+
+X - estimular o estabelecimento de Rede Estadual e Nacional para intercâmbio de informações, experiências e boas práticas de gestão, que alimento o sistema de planejamento, em nível nacional e regional;
+
+XI - fomentar a articulação entre os Órgãos que integram o SISPDS/RR e a sociedade civil.
+
+##### Seção III Da composição
+
+**Art. 42.** O Conselho Estadual de Segurança Pública e Defesa Social terá a seguinte composição:
+
+I - o Secretário de Estado de Justiça e da Segurança Pública, que o Presidirá;
+
+II - o Comandante-Geral da Polícia Militar;
+
+III - o Comandante-Geral do Corpo de Bombeiros Militar;
 
 IV - o Delegado-Geral da Polícia Civil;
 
-PalácioSenador llélioC:lmpos Pinçado Ccntru Cívico s/n3- CEP; 69.30 1-380 -boa Vjstn-RR -- Blasi E-innil-:g:tbincce @gabgov.rr.guv.br Foda/Fax:(95) 21217930/ 2121793Z
+Palácio Senador Hélio Campos
 
-© CO\TERNO 1)1CltOltAlh'IA Amazõnia; Património das B liteiras
+Praça do Centro Cívico s/n° - CEP: 69.301-380 -Boa Vista-RR - Brasil
 
-V - 01(um) representmtc do Sistema Penitenciário do Estado
+E-maiL.:gabincte @cabgov.r.gov.br Fonc/Fax: (95) 21217930 / 21217932
 
-VI - 01(um) representante do Departamento de Trânsito do E.soado Vl1 - 01(um) representantedas Guardas Municipais; Vl11 - 01(um) representante do Tübunal de Justiça do Estado;
+V - 01 (um) representante do Sistema Penitenciário do Estado;
 
-IX - 01(um) representantedo )ministérioPúblico do Estado;
+VI - 01 (um) representante do Departamento de Trânsito do Estado;
 
-X - 0 1(um) representanteda Dcfênsoria Pública do Estado;
+VII - 01 (um) representante das Guardas Municipais;
 
-XI - 01(um) representante (h Ordem dos Advogados do Brasil Seccionar Roraiina; Xl1 - 01(um) representantede Entidade e/ou Organização da sociedade civi] organizada, regularmente constinlída segundo a legislação civil vigente, cuja í alidadc esteja voltada para a execução e eãciência de po]ític.w (]e segurança pública e detêsa social;
+VIII - 01 (um) representante do Tribunal de Justiça do Estado; TX - 01 (um) representante do Ministério Público do Estado;
 
-Xl11 - 01(um) i'epresentantc indicado por entidade shtdical, com registro no órgão público cajnpetente, representativa de prü tlssionais da segurança pública de cada órgão ou Instituição integrantedo Sistema dc Segurança Púbjiça e Defesa Social do EsLado de Roraima; gi' Os representantes de Entidades e Organizações e Categorias, re6erídos nos incisos XTI e )<lll serão escolhidos por meio de processo aberto a enLídades da sociedade civil organizada çÜa ânalidadc cstçla relac.íonada çom políticas de segurança pública e entidades de profissionais de segnmnçapública que manííêstelnintcrcssc em ])a íçípar do CONESP, conGomteconvocação pública e critérios objetivos deãnidos pelo Colegiada na sua primcirü rcur)ião deliberativa $2' O mandato eletivo dos representantes rel'eridos no parágrafo anterior terá a (tuiação dé 02(dois) aios, permitida apcitas umü recondução ou rccleição. g3' As pessoas indicadas ou eleitas piora integrar o CONESP deverão ter poder de decisão dentro de suas respectivas estruturas orgânicas e 01(um) suplente, que substituir'á o titula' em suas ausêncím e iinpedimentosjegais $4' A ftlnção de consetjleirodo CONESI' é de nele\anciã pública, não remunerada, coú gu'antiadc dispensado trabalhoduranteo períododas reuniões,qualificaçõese anõescspccíücm do Colegiada, sem qualquer prejuízo para o membro do Conselho gS' A indicação do I'eprcscntantedo incisa XI deverá recair sobre profissional militante em área diversa à criminal.
+X - 01 (um) representante da Defensoria Pública do Estado;
 
-**Art. 43.** Os integi'antesdo Conselho Estadual de Segurança Pública e Defesa Social serão nomeados por ato do Chefe do Poder Executivo do Estado
+XI - 01 (um) representante da Ordem dos Advogados do Brasil Seccional Roraima:
 
-Palácio Sç n:idos Hólia Campas Praça do Ceiitm Cí\ íco sn'- CEPA 69.301-38(1 }oa Vislü-RR - Brasil E.inaíl-:gabinete @gabgov.n.go\'.br FondFtK: (95) 2]21 7930 / 212] 7932
+XII - 01 (um) representante de Entidade e/ou Organização da sociedade civil organizada, regularmente constituída segundo a legislação civil vigente, cuja finalidade esteja voltada para a execução e eficiência de políticas de segurança pública e defesa social;
 
-GOVERNO DE ROlhAiMA Amazõnia: Património da$ Brasileiras
+XIII - 01 (um) representante indicado por entidade sindical, com registro no órgão público competente, representativa de profissionais da segurança pública de cada órgão ou Instituição integrante do Sistema de Segurança Pública e Defesa Social do Estado de Roraima;
 
-SeçãtP IV
+**§1°** Os representantes de Entidades e Organizações e Categorias, referidos nos incisos XII e XIII serão escolhidos por meio de processo aberto a entidades da sociedade civil organizada cuja finalidade esteja relacionada com políticas de segurança pública e entidades de profissionais de segurança pública que manifestem interesse em participar do CONESP, conforme convocação pública e critérios objetivos definidos pelo Colegiado na sua primeira reunião deliberativa.
 
-Do funcionamento
+**§2°** O mandato eletivo dos representantes referidos no parágrafo anterior terá a duração de 02 (dois) anos, permitida apenas uma recondução ou recleição,
 
-**Art. 44.** O Conselho Estadual de Seg\lança Pública e Dcfêsa Social se i'cunirá periodicamente, em carátcr ordinário e, em caráter extluaNinário, sempre (]ue convocado ])or sctt Presidente.
+**§3°** As pessoas indicadas ou eleitas para integrar o CONESP deverão ter poder de decisão dentro de suas respectivas estruturas orgânicas e 01 (um) suplente, que substituirá o titular em suas ausências e impedimentos legais.
 
-$l' As reuniões ordinárias c extraordináriasdo Conselho serão rcalizttclasçom Q presença da maioria simples de seus mpresentaües, podendo ocorrer na foi'ma presencial ou remota. $2' Todos os membros do Conselho terão direito a Voto nas reuniões deliberativas
+**§4°** A função de conselheiro do CONESP é de relevância pública, não remunerada, com garantia de dispensa do trabalho durante o período das reuniões, qualificações e ações específicas do Colegiado, sem qualquer prejuízo para o membro do Conselho.
 
-$3' As deliberações do Conselho seda tomadas pela maioria simples. g4' O Presidente do Conselhoterá direitoa voto de qualidade,bcmconlt}n prerrogativa de deliberar eln casos de extrema urgência, ad r Herendilmdo Plenário, subjnetendo o geu atou ratiâcação deste, na reunião subsequente $5' O CONESP poderá convidar representantes de outros Orgãos e F.nLidades
+§5" A indicação do representante do inciso XI deverá recair sobre profissional militante em área diversa à criminal.
 
-Públicos ou Privados, para paHícípar de suas reuniões, porém estes não terão direito a Voto
+**Art. 43.** Os integrantes do Conselho Estadual de Segurança Pública e Defesa Social serão nomeados por ato do Chefe do Poder Executivo do Estado.
 
-**Art. 45.** O CONESP contarácom flua Secretaria Executiva, Unidade de Apoio Administrativo e Técnico ao Plenário, caju a finalidade de apoiar, instrumentalizar e acon:banhar o desenvolvimentodas suas deliberações.
+Palácio Senador Hélio Campos
 
-**Parágrafo único.** A função de Secretas'iaExecutiva deverá ser exercida por Unidade de Políticas de Segurança Pública c Defesa Social da Secretaria de Estado da Segurança Púbjic
+Praça do Centro Civico s/n° - CEP: 69.301-380 -Boa Vista-RR - Brasil
 
-nri. qu. u \.,onseuiouslaauai ae õegmrançai'ubhca e l)etósa Social de\'cráclabaiai-e aprovar o seu Regimento, âxando suas narinas de organização e filnçíonaincnto, bem como suas eventuaisalterações, cabendo ao Chefe do Poder Executivo do Estado promover a sua hoiTlologação atravésde ato püprio
+E-mail.:gahinete @gabgov.r.gov.br Fone/Fax: (95) 21217930 / 21217932
 
-**Parágrafo único.** Enquanto não foi' aprovado o Regimento do Conselho, as regras pi'ovisórim de sua organização e fiincionamento serão dellnidas pelo Secretária.ílG-eg+tldQda SegurançaPública
+"Amazônia: Património dos Brasileiros"
 
-Palácio Senador llélio Campos Praça do Centra Cívico s/ne. Clip: 69.301-380.boa Vista-liR -- Brusi E-mail.:gabinete @gab8ov.rr.gov.bi Fcilc/Fax:(95) 21217930/21217932
+##### Seção IV Do funcionamento
 
-GOVERNO [)E ltOltAlhlA Ama=õnia: Patdmõnlodas Brasileiros
+**Art. 44.** O Conselho Estadual de Segurança Pública e Defesa Social se reunirá periodicamente, em caráter ordinário e, em caráter extraordinário, sempre que convocado por seu Presidente.
 
-CAPll'ULO IX DAS DISPOSIÇÕES )'ANAIS
+**§1°** As reuniões ordinárias e extraordinárias do Conselho serão realizadas com a presença da maioria simples de seus representantes, podendo ocorrer na forma presencial ou remota.
 
-**Art. 47.** As leis e regulamentos disciplinares que versam sabre direitos c deveres dos
+§2" Todos os membros do Conselho terão direito a voto nas reuniões deliberativas.
 
-proülssionaisde segurança pública devem ser adequadasà Constituição Federal, no prazo dc 2 (dois) anos.
+**§3°** As deliberações do Conselho serão tomadas pela maioria simples.
 
-**Art. 48.** A cada lO(dez) anos, deverá ser realizada Confêrênçia para debütü] dinüizes c os oqetivos dos Planos Estaduais.
+**§4°** O Presidente do Conselho terá direito a voto de qualidade, bem como a prerrogativa de deliberar em casos de extrema urgência, ad referendum do Plenário, submetendo o seu ato à ratificação deste, na reunião subsequente.
 
-AH. 49. O Estado dc Romima, por intemiédio da Sccoetariade Estado da Segurança Pública, dcvcrá elaborar anualmente relatório a $er encaminhado à IJnião, contendo nções e prqctos que nqtlerem auxílio âlnanc$íropara sua implementação
+**§5°** O CONESP poderá convidar representantes de outros Orgãos e Entidades, Públicos ou Privados, para participar de suas reuniões, porém estes não terão direito a voto.
 
-**Art. 50.** As dotações orçamentárias contemplação a$ despesas decorrentes desta Lei, devendosw suplementadas, casonecessário
+**Art. 45.** O CONESP contará com uma Secretaria Executiva, Unidade de Apoio Administrativo e Técnico ao Plenário, com a finalidade de apoiar, instrumentalizar e acompanhar o desenvolvimento das suas deliberações.
 
-**Art. 51.** O Poder Executivo promoverá os alas normativos indispensáveis à aplicação desta Lei
+**Parágrafo único.** A função de Secretaria Executiva deverá ser exercida por Unidade de Políticas de Segurança Pública e Defesa Social da Secretaria de Estado da Segurança Pública.
 
-**Art. 52.** Esta Lei entraem vigor na data de sua publicação,revogadasas disposições em wnüário.
+**Art. 46.** O Conselho Estadual de Segurança Pública e Defesa Social deverá claborar e aprovar o seu Regimento, fixando suas normas de organização e funcionamento, bem como suas eventuais alterações, cabendo ao Chefe do Poder Executivo do Estado promover a sua homologação através de ato próprio.
 
-Palácio Senador Hélio Campos, â ç de novembro de 2019
+**Parágrafo único.** Enquanto não for aprovado o Regimento do Conselho, as regras provisórias de sua organização e funcionamento serão definidas pelo Secretário de-Estado da Segurança Pública.
 
-ANTONIo DENARIUM Govemadoi do Estado de Roraima
+Palácio Senador Hélio Campos
 
-Pnl:leio Senador llÉlio Campos ['raça do Centro Cívico s.fn' . CE]': 69.3(J1-]80 -Büd Visttt-RR - Bmsi E-mail.:gobínçte eêgnõgov-rr.gov.br oiieÍFüx;(9S) 21217930/212] 7932
+Praça do Centro Civico s/n° - CEP: 69.301-380 -Boa Vista-RR - Brasil
+
+E-mail.:gabinete @gabgov.tr.gov.br Fonc/Fax: (95) 21217930/ 21217932
+
+#### CAPÍTULO IX DAS DISPOSIÇÕES FINAIS
+
+**Art. 47.** As leis e regulamentos disciplinares que versam sobre direitos e deveres dos profissionais de segurança pública devem ser adequadas à Constituição Federal, no prazo de 2 (dois) anos.
+
+**Art. 48.** A cada 10 (dez) anos, deverá ser realizada Conferência para debater as diretrizes e os objetivos dos Planos Estaduais.
+
+**Art. 49.** O Estado de Roraima, por intermédio da Secretaria de Estado da Segurança Pública, deverá elaborar anualmente relatório a ser encaminhado à União, contendo ações e projetos que requerem auxílio financeiro para sua implementação.
+
+**Art. 50.** As dotações orçamentárias contemplarão as despesas decorrentes desta Lei, devendo ser suplementadas, caso necessário.
+
+**Art. 51.** O Poder Executivo promoverá os atos normativos indispensáveis à aplicação desta Lei.
+
+**Art. 52.** Esta Lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
+
+Palácio Senador Hélio Campos, 2, b de novembro de 2019.
+
+ANTONIO DENARIUM
+
+Governador do Estado de Roraima
+
+Palácio Senador Hélio Campos
+
+Praça do Centro Civico s/n° - CEP: 69.301-380 -Boa Vista-RR - Brasil
+
+i-mail.:gabinete @gabgov.rr.gov.b Fone/Fax: (95) 21217930 21217932

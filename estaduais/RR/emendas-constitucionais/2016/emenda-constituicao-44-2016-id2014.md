@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Emenda à Constituição nº 44, de 29 de fevereiro de 2016
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 . Ir
 
 ASSEMI3LELA LEGISLATIVA DO ESTADO DE ROR.AIMA -Amazónia: Património dosi3rasileir,s• .• PORAIMA

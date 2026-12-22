@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 265, de 07 de fevereiro de 2018
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 LEI COMPLEMENTAR N° 265 DE 07 DE FEVEREIRO DE 2018.
 
 Altera e acresce dispositivos a Lei Complementar n° 052, de 28 de dezembro de 2001, criando a Subcoordenadoria Estadual de Proteção e Defesa Civil e Cargos em Comissão na Coordenadoria Estadual de Proteção Civil do Corpo de Bombeiros Militar de Roraima e dá outras providências.

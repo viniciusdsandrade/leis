@@ -13,26 +13,38 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 1.904, de 22 de dezembro de 2023
 
-LEI Ne 1.904, DE 22 DE DEZEMBRODE 2023
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Incorpora à legislação tributária estadual o Convênio ICMS RQ15, de 31 de março de 2023, celebrado no âmbito do Conselho Nacional de Política Fazendária - CONFAZ
+LEI N° 1.904, DE 22 DE DEZEMBRO DE 2023.
 
-O GOVERNADOR DO ESTADO DERORAIMA: Faço saber que a Assembleia Legislativa aprovou e eu sanciono a seguinte Lei:
+Incorpora à legislação tributária estadual o Convênio ICMS nº 15, de 31 de março de 2023, celebrado no âmbito do Conselho Nacional de Política Fazendária - CONFAZ.
 
-Art. lg Fica incorporado à legislação tributária estadual o Convênio ICMSng 15, de 31 de março de 2023, que dispõe sobre o regime de tributação monofásica do ICMS a ser aplicado nas operações com gasolina e etanol anidro combustível,nos termos da Lei ComplementarnQ192, de ll de março de 2022, e estabelece procedimentos para o controle, apuração, repasse e dedução do imposto.
+O GOVERNADOR DO ESTADO DE RORAIMA:
 
-Art. 2e Fica o Poder Executivo autorizado a edkar normas complementares que se fizerem necessárias para a fiel execução das disposições previstas no Convênio ICMS ne 15/23 e suas alterações posteriores.
+Faço saber que a Assembleia Legislativa aprovou e eu sanciono a seguinte Lei:
 
-Art. 3e Esta Lei entra em vigor na data de sua publicaçãono Diário Oficialdo Estado, produzindo efeitos a partir de le de junho de 2023 e enquanto vigorarem as disposições da Lei Complementar nQ 192/22 e do Convênio ICMS nP ].5/23 e suas alterações posteriores.
+**Art. 1º** Fica incorporado à legislação tributária estadual o Convênio ICMS n° 15, de 31 de março de 2023, que dispõe sobre o regime de tributação monofásica do ICMS a ser aplicado nas operações com gasolina e etanol anidro combustível, nos termos da Lei Complementar nº 192, de 11 de março de 2022, e estabelece procedimentos para o controle, apuração, repasse e dedução do imposto.
 
-Palácio Senador Hélio Campos/RR, 22 de dezembro de 2023
+**Art. 2º** Fica o Poder Executivo autorizado a editar normas complementares que se fizerem necessárias para a fiel execução das disposições previstas no Convênio ICMS nº 15/23 e suas alterações posteriores.
 
-(assinatura eletrõnica) ANTONIO DENARIUM Governador do Estado de Roraima
+**Art. 3º** Esta Lei entra em vigor na data de sua publicação no Diário Oficial do Estado, produzindo efeitos a partir de 1º de junho de 2023 e enquanto vigorarem as disposições da Lei Complementar n° 192/22 e do Convênio ICMS nº 15/23 e suas alterações posteriores.
 
-M Documento assinado eletronicamente por Antonio Denarium, Governador do Estado de Roraima, em 22/12/2023, às 08:10, conforme Art. 5e, XIII. "b'', do Decreto Ne 27.971-E/2019.
+Palácio Senador Hélio Campos/RR, 22 de dezembro de 2023.
 
-A autenticidade do documento pode ser conferida no rd[nári3 CASA C;iVi]/D;qTL/LEG]SLqT]V<) ] 1204$?2 $EÊ2210],004569/2023.43/Pg,]
+(assinatura eletrônica) ANTONIO DENARIUM
 
-endereço httos://sei:rr.gov:br/alitelltiçai.. informando o código verificador 11145873 e o código CRCC24BF3DB.
+Governador do Estado de Roraima
 
-L©i Qrdinãr[a CASA CIVIL/DATL/LEGISLA'faVO 1] 204572 SE122101.004589/2023.43/pg. 2
+sei! Documento assinado eletronicamente por Antonio
+
+Denarium, Governador do Estado de Roraima, em 22/12/2023, às assinatura eletrónica 08:10, conforme Art. 5º, XIII, "b", do Decreto Nº 27.971-E/2019.
+
+A autenticidade do documento pode ser conferida no
+
+Lei Ordinária CASA CIVIL/DATL/LEGISLATIVO 11204572 SEI 22101.004569/2023.43/ pg. 1
+
+endereço https://sei.rr.gov.br/autenticar informando o código verificador 11145873 e o código CRC C24BF3DB.
+
+22101.004569/2023.43 11204572v3
+
+Lei Ordinária CASA CIVIL/DATL/LEGISLATIVO 11204572 SEI 22101.004569/2023.43 / pg. 2

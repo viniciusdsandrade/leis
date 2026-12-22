@@ -13,24 +13,46 @@ baixado_em: 2026-10-13
 ---
 # Emenda à Constituição nº 92, de 23 de abril de 2024
 
-@ l$ ASSEMBLEIA LEGisLATivA DO ESTADO DE RORAIMA IÍl:@l !::=i:erma
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-EMENDA À CONSTITU[ÇÃO N. 092, DE 23 DE ABRIL D]C2024
+ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA - Roraima
 
-Altera o incisoXXXlll e acrescenta o $3' ao art. 33 da Constituição do Estado de Roraima.
+EMENDA À CONSTITUIÇÃO N. 092, DE 23 DE ABRIL DE 2024
 
-A MESA DIRETORA DA ASSEMBLEIALEGISLATIVA DO ESTADODE RORAIMA, nos termos do $ 3' do art. 39 da Constituição Estadual, promulga a seguinte
+Altera o inciso XXXIII e acrescenta o §3° ao Art. 33 da Constituição do Estado de
 
-Emenda ao Texto Constitucional :
+A MESA DIRETORA DA ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA, nos termos do § 3º do art. 39 da Constituição Estadual, promulga a seguinte
 
-Art. I' Altera o inciso XXXlll e acrescentao $3' ao art 33 da Constituição do Estado de Roraima, que passa a vigorar com a seguinte redução:
+Emenda ao Texto Constitucional:
 
-**Art. 33.** [...] XXXlll - A Mesa Diretora da Assembleia Legislativa, mediante requerimento de Deputado ou Comissão, poderá encaminhar pedidos escritos de informação a Secretários de Estado ou a cluaisquertitulares de órgãos diretamente subordinados ao Govemador, importando em crime de responsabilidade a recusa, ou o não atendimento, no prazo de trinta dias, bem como a prestaçãode informações falsas. (NR)
+**Art. 1º** Altera o inciso XXXIII e acrescenta o §3° ao art. 33 da Constituição do Estado de Roraima, que passa a vigorar com a seguinte redação:
 
-$3' O pedido de informação previsto no inciso XXXlll deste artigo prescindira de deliberação em Plenário. (AC)
+**Art. 33.** [...]
 
-Art. 2' Esta Emenda Constitucional entra em vigor na data de sua publicação.
+XXXIII - A Mesa Diretora da Assembleia Legislativa, mediante requerimento de Deputado ou Comissão, poderá encaminhar pedidos escritos de informação a Secretários de Estado ou a quaisquer titulares de órgãos diretamente subordinados ao Governador, importando em crime de responsabilidade a recusa, ou o não atendimento, no prazo de trinta dias, bem como a prestação de informações falsas. (NK)
 
-Palácio Antânio Augusto Mastins, 23 de abril de 2024
+**§3°** O pedido de informação previsto no inciso XXXIII deste artigo prescindirá de deliberação em Plenário. (AC)
 
-Praça do Centro Cívico, 202 Centro -- Fone (95) 3623-1395 Telefax (95) 3224-7777 CEP 69309-380 Boa Vista Roraima Brasil ALE na Intemet: wuw:31:n:lsg::br
+**Art. 2°** Esta Emenda Constitucional entra em vigor na data de sua publicação.
+
+Palácio Antônio Augusto Martins, 23 de abril de 2024.
+
+SOLDADO SAMPAIO
+
+Deputado Estadual
+
+Presidente da Assembicia Legislativa do Estado de Roraima
+
+."
+
+Deputado Estadual JORGE EVERTON
+
+1° Secretário da Assembleia Legislativa do Estado de Roraima
+
+Deputada Estadual AUR MNAMEDEIROS
+
+2ª Secretária da Assembleia Legislativa do Estado de Roraima
+
+Praça do Centro Cívico, 202 - Centro - Fone (95) 3623-1395 - Telefax (95) 3224-3777 CEP 69309-380
+
+Boa Vista - Roraima - Brasil - ALE na Internet: www.al.rr.leg.br

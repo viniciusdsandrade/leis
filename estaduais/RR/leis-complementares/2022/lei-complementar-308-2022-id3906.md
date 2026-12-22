@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 308, de 25 de janeiro de 2022
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 O Poder do Povo
 
 LEI COMPLEMENTAR N' 308, DE 25 DE JANEIRO DE 2022

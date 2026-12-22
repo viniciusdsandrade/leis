@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 1.011, de 08 de setembro de 2015
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 1 LEGISI.V1Tv..1 1)0 ESTA1)() 1)E RORAIMA ...\nianNwa: DE RORAIMA
 
 LEI N" 1011, DE 08 DE SETEMBRO DE 2015.

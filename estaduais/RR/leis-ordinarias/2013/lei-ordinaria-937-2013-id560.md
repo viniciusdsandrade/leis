@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 937, de 10 de dezembro de 2013
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 ESTA»O »E !{oliÀ}MA "Âmazõnia: Patãmõnia das Bmsiteiros"
 
 LE! N' 937 DE 10 DE DEZEMBRO DE 2013

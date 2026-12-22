@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 219, de 09 de dezembro de 2013
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 LEI COMPLEMENTAR N° 219 DE 9 DE DEZEMBRO DE 2013.
 
 Altera a Lei Complementar n° 194, de 13 de fevereiro de 2012, a Lei n° 346, de 27 de setembro de 2002 e acrescenta na Lei Complementar n° 052, de 28 de dezembro de 2001 as alíneas "a" e "b" ao inciso 111 do art. 56, e dá outras providências.

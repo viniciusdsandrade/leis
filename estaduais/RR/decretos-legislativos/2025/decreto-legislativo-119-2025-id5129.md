@@ -13,62 +13,70 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 119, de 18 de novembro de 2025
 
-ASSEMBLEIA LEGISLATIVA no ESTADO nE RORA[MA Íil#81 =:=e.lma
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-DECRETOLEGISLATIVON.119/2025
+ASSEMBLEIA LECISLATIVA DO ESTADO DE RORAMA FIT 7] Roraima
 
-Concede a comenda Orgulho de Roraima aos profissionais de saúde que específica e dá outras providências.
+DECRETO LEGISLATIVO N. 119/2025
 
-A ASSEMBLEIA LEGISLATIVA DO ESTADO DE Rola.ALMA faz saberqueo Plenário aprovou e eu, presidenteda Assembleia Legislativa, promulgo o seguinte decreto legislativo:
+Concede a comenda Orgulho de Roraima aos profissionais de saúde que especifica e dá outras providências.
 
-ATÉ. ]' Fica concedida a comenda Orgulho de Roraima, criada pela Res:oiuçãon. lO, de.08 de abril de 2009, aos seguintesprofissionaisde saúde,em reconh'3cimento aos relevantesserviços prestados à comunidade roraimense no campo da cirurgia e d.amedicina: 1- Bruno de Lama Rodrigues;
+A ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA faz saber que o Plenário aprovou e eu, presidente da Assembleia Legislativa, promulgo o seguinte decreto legislativo:
 
-11- Cristiano do Couto Mourão;
+**Art. 1º** Fica concedida a comenda Orgulho de Roraima, criada pela Resolução n. 10, de 08 de abril de 2009, aos seguintes profissionais de saúde, em reconhecimento aos relevantes serviços prestados à comunidade roraimense no campo da cirurgia e da medicina:
 
-111- Everton Dias Júnior;
+1 - Bruno de Lima Rodrigues;
 
-IV - Gustavo Sobres Silvo Pereira;
+Il - Cristiano do Couto Mourão;
+
+III - Everton Dias Júnior;
+
+IV - Gustavo Soares Silva Pereira;
 
 V - Hamilton Brasil Ribeiro;
 
-VI - Jessica Ziiberman Macret;
+VI - Jessica Zilberman Macret;
 
-Vll - João Paulo Venâncio de Carvalho;
+VII - João Paulo Venâncio de Carvalho;
 
-Vlll - José Julgo do Rego Monteiro Filho;
+VIII - José Julio do Rego Monteiro Filho;
 
-IX - Karma Scalabrin Longo;
+IX - Karina Scalabrin Longo;
 
 X - Marcos Reis;
 
 XI - Maurice Yuossef Francis;
 
-Xll - Maurício Camapanelli Costas;
+XII - Maurício Camapanelli Costas;
 
-Xlll - Renato Miranda;
+XIII - Renato Miranda;
 
 XIV - Valéria Vieira da Silva Coutinho;
 
-XV - Paulo Vector Viegas Freire;
+XV - Paulo Victor Viegas Freire;
 
-XVI - Kleber Lemos RenalJunior;
+XVI - Kleber Lemos Reial Junior;
 
-XVll - Tamam Renerys de Assis Pinheiro;
+XVII - Tamam Renerys de Assis Pinheiro;
 
-XVlll - Amaldo Javier Hemández Pérez;
+XVIII - Arnaldo Javier Hernández Pérez:;
 
-XIX - Eder Ribeiro;
+XIX - Éder Ribeiro;
 
-XX - Liana Katherine de La Rosa.
+XX - Liana Katherine de La Rosa
 
-Praçado Centro Cívico, 202 --Centro - CEP 69301-380 Boa Vista Roraima Brasi}. Fine (95) 4009-5500/550]. AI ,E-RR ]la internet: https://al.rr.leg.br/'
+Praça do Centro Civico, 202 - Centro - CEP 69301-380 - Boa Vista - Roraima - Brasil. Fone (95) 4009-5500/5501. ALE-RR na internet: https://al.rr.leg.br/
 
-a @laãgXI ASSEMBLEIA LEGISLATIVA DO ESTADO nE RORAiMA li1?81 !"".:.lm.a
+ASSEMBLEIA LEGISIATIYA DO ESTADO DE RORAIA E Roraima Roraima
 
-Art. 2' A Mesa Diretora tomará as providências necessáriaspara a realização da Sessãode entrega das comendas constantes do presente instrumento normativo.
+**Art. 2°** A Mesa Diretora tomará as providências necessárias para a realização da Sessão de entrega das comendas constantes do presente instrumento normativo.
 
-Art. 3' Este decreto legislativo entra em vigor na data de sua publicação.
+**Art. 3°** Este decreto legislativo entra em vigor na data de sua publicação.
 
-Palácio Antânio Augusto Martins, 18 de novembro de 2025
+Palácio Antônio Augusto Martins, 18 de novembro de 2025.
 
-Praça do Centro Cívico, 202 Centro -- CEP 69301-380 -- Boa Vista Roraima Brasil. Fone (95) 4009-5500/5501 ALE-RR na internet: https://al.rr.lea.br/.
+Deputado Estatal SOLDADO SAMPAIO
+
+Presidente da Assembleia Legislativa do Estado de Roraima
+
+Praça do Centro Cívico, 202 - Centro - CEP 69301-380 - Boa Vista - Roraima - Brasil. Fone (95) 4009-5500/5501. ALE-RR na internet: https://al.rr.leg.br/.

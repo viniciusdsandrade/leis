@@ -13,32 +13,42 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.280, de 13 de novembro de 2025
 
-Estado de Roraima 'AmazõTtia: patrimõrtio dos brasileiros"
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI N' 2.280, DE 13 DE NOVEMBRO DE 2025
+LEI N° 2.280, DE 13 DE NOVEMBRO DE 2025.
 
-Institui, no âmbito do estado de Roraima, a Política Estadual de Moradia Assistida para Pessoascaiu Transtorno do Espectro Autista - TEA.
+Institui, no âmbito do estado de Roraima, a Política Estadual de Moradia Assistida para Pessoas com Transtorno do Espectro Autista - TEA.
 
-O GOVERNADOR DO ESTADO DE RORAIMA Faço saber que a Assembleia Legislativa aprovou e eu sanciono a seguinte Lei
+O GOVERNADOR DO ESTADO DE RORAIMA:
 
-Art. I' Fica instituída, no âmbito do estadode Roraima, a Política E:;tadualde Moradia Assistida para Pessoascom Transtomo do Espectro Autista - TEA, com o objetivo de promover a inclusão, o belo-estar e a sua integração social.
+Faço saber que a Assembleia Legislativa aprovou e eu sanciono a seguinte Lei:
 
-Art. 2' São objetivos desta Lei:
+**Art. 1°** Fica instituída, no âmbito do estado de Roraima, a Política Estadual de Moradia Assistida para Pessoas com Transtorno do Espectro Autista - TEA, com o objetivo de promover a inclusão, o bem-estar e a sua integração social.
 
-1 - oferecer acolhimento e apoio a adultos com TEA para o desenvolvimentoda autonomia e da independência nas atividades da vida diária, quando em situação de vuln.erabilidade social; 11 - proporcionar uln ambiente inclusivo, com suporte adequado às necessidades educacionais e terapêuticas dos beneficiários; 111- fomentar a criação de residências assistidas,centros de convivência e moradias inclusivas para pessoascom TEA que estejam em situação de vulnerabilidade social ou i;em apoio familiar.
+**Art. 2°** São objetivos desta Lei:
 
-AH.3'VET.ADO
+I - oferecer acolhimento e apoio a adultos com TEA para o desenvolvimento da autonomia e da independência nas atividades da vida diária, quando em situação de vulnerabilidade social;
 
-Ad.4'VET.ADO
+Il - proporcionar um ambiente inclusivo, com suporte adequado às necessidades educacionais e terapêuticas dos beneficiários;
 
-Art. 5' Esta Lei entra em vigor na data de sua publicação
+IIl - fomentar a criação de residências assistidas, centros de convivência e moradias inclusivas para pessoas com TEA que estejam em situação de vulnerabilidade social ou sem apoio familiar.
 
-Palácio Senador Hélio Campos/RR, 13 de novembro de 2025
+**Art. 3°** VETADO.
 
-(assinatura etetrõltica) ANTONIO DENARIUM Governador do Estado de Roraima
+**Art. 4°** VETADO.
 
-Documento assinadoeletronicamente por Antonio Denarium, Governador do Estado de Roraima, em 13/11/2025,às 11:02, conformeArt. 5', Xlll, "b", do DecretoN' 27.971- E/2019
+**Art. 5º** Esta Lei entra em vigor na data de sua publicação.
 
-A autenticidade do documento pode ser conferida no endereço!!Ulls;zj1l$g!:E:gQy:j2dêllllÊ1111g@. informando o código verifícador 19919504 e o código CRC E90EE57C.
+Palácio Senador Hélio Campos/RR, 13 de novembro de 2025.
+
+(assinatura eletrônica) ANTONIO DENARIUM
+
+Governador do Estado de Roraima
+
+sei! 8 Documento assinado eletronicamente por Antonio Denarium, Governador do Estado de
+
+Roraima, em 13/11/2025, às 11:02, conforme Art. 5°, XIII, "b", do Decreto N° 27.971- assinatura eletrônica E/2019.
+
+A autenticidade do documento pode ser conferida no endereço https://sei.rr.gov.br/autenticar informando o código verificador 19919504 e o código 9 CRC E90EE57C.
 
 13101.0002982/2025.90 20104329v3

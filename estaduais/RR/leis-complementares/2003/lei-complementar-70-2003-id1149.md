@@ -13,62 +13,62 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 70, de 22 de outubro de 2003
 
-"Amazonia: Pat•imonio dos Brasileiros"
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
 LEI COMPLEMENTAR N° 070 DE 22 DE OUTUBRO DE 2003
 
-Dispoe sobre Programa de Formacao de Recursos Humanos para o Estado de Roraima e da outras providencias.
+Dispõe sobre Programa de Formação de Recursos Humanos para o Estado de Roraima e dá outras providências.
 
-O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA, no uso de suas atribuiceies legais, faz saber que o Plenario aprovou e eu, Deputado Mecias de Jesus, nos termos do § 4° do art. 43 da Constituicao Estadual promulgo a seguinte Lei Complementar:
+O PRESIDENTE DA ASSEMBLÉIA LEGISLATIVA, no uso de suas atribuições legais, faz saber que o Plenário aprovou e eu, Deputado Mecias de Jesus, nos termos do § 4° do art. 43 da Constituição Estadual promulgo a seguinte Lei Complementar:
 
-Art. Esta Lei Complementar institui o Programa de Formacao de Recursos Humanos do Estado de Roraima, nos termos do paragrafo unico do artigo 151 da Constituicao do Estado.
+**Art. 1°** Esta Lei Complementar institui o Programa de Formação de Recursos Humanos do Estado de Roraima, nos termos do parágrafo único do artigo 151 da Constituição do Estado.
 
 **Art. 2°** O Programa de Recursos Humanos a que se refere o artigo 1° tem como objetivos:
 
-I — preparar o corpo profissional que o Estado de Roraima necessita em nivel de pos graduacao "strictu sensu'';
+I - preparar o corpo profissional que o Estado de Roraima necessita em nível de pós graduação "strictu sensu";
 
-II — especializar Servidores Estaduais em areas de conhecimento especificos, considerando-se os programas governamentais;
+Il - especializar Servidores Estaduais em áreas de conhecimento específicos, considerando-se os programas governamentais;
 
-III — formar a massa pensante do Estado, capacitada para o planejamento, orientacao e execucao das atividades fins da Administracao PUblica; e
+III - formar a massa pensante do Estado, capacitada para o planejamento, orientação e execução das atividades fins da Administração Pública; e
 
-IV — dotar as carreiras tipicas do Estado de Roraima de profissionais bem qualificados em diferentes areas de conhecimento.
+IV - dotar as carreiras típicas do Estado de Roraima de profissionais bem qualificados em diferentes áreas de conhecimento.
 
-**Art. 3°** Para consecucao dos objetivos da presente Lei Complementar, imperioso torna-se que os Poderes Estaduais, o Ministerio PUblico, o Tribunal de Contas do Estado e a Administracao Indireta indiquem servidores cuja formacao em determinadas areas de conhecimento seja necessaria para a Instituicao ou Orgao.
+**Art. 3°** Para consecução dos objetivos da presente Lei Complementar, imperioso torna-se que os Poderes Estaduais, o Ministério Público, o Tribunal de Contas do Estado e a Administração Indireta indiquem servidores cuja formação em determinadas áreas de conhecimento seja necessária para a Instituição ou Orgão.
 
-**Art. 4°** Anualmente, sera definido por Decreto do Poder Executivo o numero de vagas a serem liberadas na sua totalidade e a destinacao para cada Poder ou Orgao Pablico. Paragrafo unico. Destinando-se a vaga e nao sendo a mesma preenchida pelo Poder ou Orgao em tempo habil, o Poder Executivo podera preenche-la.
+**Art. 4°** Anualmente, será definido por Decreto do Poder Executivo o número de vagas a serem liberadas na sua totalidade e a destinação para cada Poder ou Orgão Público.
 
-**Art. 5°** O Programa constante da presente Lei Complementar exige dos candidatos postulantes ao curso dedicacao as atividades vinculadas com o Poder PUblico e, ainda, um projeto de trabalho a ser apresentado ao final do curso na area de conhecimento para a qual esta sendo selecionado.
+**Parágrafo único.** Destinando-se a vaga e não sendo a mesma preenchida pelo Poder ou Órgão em tempo hábil, o Poder Executivo poderá preenchê-la
 
-**Art. 6°** Os candidatos selecionados, que devem ser obrigatoriamente vinculados ao Poder PUblico Estadual, apos insercao definitiva na instituicao de ensino que ministrara as aulas, ficarao dispensados de suas atividades de trabalho, percebendo, no entanto, seus vencimentos, para fazer face as despesas por periodo deterntinado arconclusao.
+**Art. 5°** O Programa constante da presente Lei Complementar exige dos candidatos postulantes ao curso dedicação às atividades vinculadas com o Poder Público e, ainda, um projeto de trabalho a ser apresentado ao final do curso na área de conhecimento para a qual está sendo selecionado.
 
-Palacio Antonio Martins - Praca do Centro Civico, 202 - PABX: (95) 621-4000 Telefax: (95) 623-1420
+**Art. 6°** Os candidatos selecionados, que devem ser obrigatoriamente vinculados ao Poder Público Estadual, após inserção definitiva na instituição de ensino que ministrará as aulas, ficarão dispensados de suas atividades de trabalho, percebendo, no entanto, seus vencimentos, para fazer face às despesas por período determinado à conclusão.
 
-ALE-RR na internet: www.al.mgov.br
+ASSEMBLÉIA LEGISLATIVA DO ESTADO DE RORAIMA
 
-"Amazonia: Patrimonio dos Brasileiros"
+"Amazônia: Patrimônio dos Brasileiros"
 
-**Art. 7°** Ao encerrar os estudos, o servidor voltara ao cargo que ocupava, nao podendo afastar-se antes de cumprir igual periodo de trabalho no Estado.
+**Art. 7°** Ao encerrar os estudos, o servidor voltará ao cargo que ocupava, não podendo afastar-se antes de cumprir igual período de trabalho no Estado.
 
-**Art. 8°** Aqueles que nao desejarem permanecer nos quadros do Estado ressarcirao os cofres publicos com um valor equivalente aos seus vencimentos, de acordo com a totalidade do tempo em que estiveram frequentando os cursos.
+**Art. 8°** Aqueles que não desejarem permanecer nos quadros do Estado ressarcirão os cofres públicos com um valor equivalente aos seus vencimentos, de acordo com a totalidade do tempo em que estiveram frequentando os cursos.
 
-**Art. 9°** O afastamento do Servidor selecionado ocorrera por autorizacao do chefe do Poder ou Orgao a que pertence, em cujo instrumento constara o periodo de ausencia, bem como, o de permanencia nos quadros do Estado, apOs a conclusao dos estudos.
+**Art. 9°** O afastamento do Servidor selecionado ocorrerá por autorização do chefe do Poder ou Orgão a que pertence, em cujo instrumento constará o período de ausência, bem como, o de permanência nos quadros do Estado, após a conclusão dos estudos.
 
-**Art. 10.** O Poder Executivo regulamentara a presente Lei Complementar em ate 60 (sessenta) dias, apOs a sua publicacao, indicando o numero inicial de vagas a serem oferecidas e a distribuicao por Secretarias e outros Orgaos.
+**Art. 10.** O Poder Executivo regulamentará a presente Lei Complementar em até 60 (sessenta) dias, após a sua publicação, indicando o número inicial de vagas a serem oferecidas e a distribuição por Secretarias e outros Orgãos.
 
-**Art. 11.** O regulamento indicara os casos de prorrogacao ou suspensao dos prazos a serem cumpridos pelos servidores em estudo.
+**Art. 11.** O regulamento indicará os casos de prorrogação ou suspensão dos prazos a serem cumpridos pelos servidores em estudo.
 
-**Art. 12.** As vagas destinadas aos Poderes Legislativo e Judiciario, ao Ministerio Publico e Tribunal de Contas do Estado ou as Entidades da Administracao Indireta serao preenchidas por servidores selecionados nas areas de conhecimento definidas pelo Orgao ou Poder.
+**Art. 12.** As vagas destinadas aos Poderes Legislativo e Judiciário, ao Ministério Publico e Tribunal de Contas do Estado ou às Entidades da Administração Indireta serão preenchidas por servidores selecionados nas áreas de conhecimento definidas pelo Orgão ou Poder.
 
-**Art. 13.** As despesas decorrentes da aplicacao da presente Lei Complementar correrao a conta do orcamento anual de cada Entidade ou Poder da Administracao Nblica Direta ou Indireta.
+**Art. 13.** As despesas decorrentes da aplicação da presente Lei Complementar correrão à conta do orçamento anual de cada Entidade ou Poder da Administração Pública Direta ou Indireta.
 
-**Art. 14.** Esta Lei Complementar entra em vigor na data de sua publicacao.
+**Art. 14.** Esta Lei Complementar entra em vigor na data de sua publicação.
 
-**Art. 15.** Revogam-se as disposicoes em contrario.
+**Art. 15.** Revogam-se as disposições em contrário.
 
-Palacio Antonio Martins, 22 de outubro de 2003.
+Palácio Antônio Martins, 22 de outubro de 2003.
 
-}kit jv Dep. MECIAS DE JESUS Presidente
+JuubeS
 
-Palacio Antonio Martins Praca do Centro Civico, 202 - PABX: (95) 621-4000 - Telefax: (95) 623-1420
+Dep. MECIAS DE JESUS
 
-ALE-RR na internet: www.al.rr.gov.br
+Presidente

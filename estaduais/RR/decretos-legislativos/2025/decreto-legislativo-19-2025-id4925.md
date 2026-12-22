@@ -13,22 +13,34 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 19, de 06 de maio de 2025
 
-@ 91 ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIAIA @:8 B$FID$
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-DECjiETOLEGISLATIVON.019/2025
+ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA Roraima
 
-Declara de utilidade l:pública o Instituto Conviva.
+DECRETO LEGISLATIVO N. 019/2025
 
-A ASSEMBLEIA LEGISLATIVA DO ESTADODE ROjIAIMIA faz saberqueo Plenário aprovou e eu, presidente da Assembleia Legislativa, promulga -o seguinte decreto legislativo:
+Declara de utilidade pública o Instituto Conviva.
 
-Art. I' Fica declarada de utilidade pública, nos tempos da legislação estadual vigente, o Instituto Conviva, associaçãoprivada, sem Hlns lucrativos, inscrita no CNPJ n. 41.887.104/0001-47.
+A ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA faz saber que o Plenário aprovou e eu, presidente da Assembleia Legislativa, promulgo o seguinte decreto legislativo:
 
-**Parágrafo único.** À entidade a que se refere o art. I' deste decreto legislativo são assegurados os direitos, obrigações e vantagens da legislação vigente.
+**Art. 1°** Fica declarada de utilidade pública, nos termos da legislação estadual vigente, o Instituto Conviva, associação privada, sem fins lucrativos, inscrita no CNPJ n. 41.887.104/0001-47.
 
-Art. 2' Este decreto legislativo entra em vigor na data de sua publicação.
+**Parágrafo único.** À entidade a que se refere o art. 1º deste decreto legislativo são assegurados os direitos, obrigações e vantagens da legislação vigente.
 
-Palácio Antânio Augusto Mastins, 06 de maio de 2025
+**Art. 2°** Este decreto legislativo entra em vigor na data de sua publicação.
 
-FRANCiSCO :lmglmW :lg'.ll=.=': DOS SANTOS: IBID% S B : : SAMPAi0:6837 IB:Zãã319% :: 1764200@w8>1ã::.Tma:?: . Deputado Estadual SOLDADO SAMPAIO Presidente da Assembleia Legislativa do Estado de Roraima
+Palácio Antônio Augusto Martins, 06 de maio de 2025. ssinado digitalmente por FRANCISCO DO
 
-Praça do Centro Cívico, 202 Centro CEP 69301-380 -- Boa Vista -- Roraima -- Brasil. Fine (1)5)4009-5500/5501 ALE-RR na internet: httns://a].rr.]ea.br/.
+FRANCISCO ANTOS SAMPAIO:683717642( eracon rro. Vu-eM DRANUU,, UU-ArO t
+
+DOS SANTOS row wo-secretana da necons roderal c 11825802000157, CN=FRANCISCO DOS
+
+SAMPAIO:6837 SALA E APA 085716-200 Razãa: Eu sou o autor deste documento
+
+1764200 вів: 2025.05.16 09:44:50-04 oxil PDF Reader Versão: 2024.-
+
+Deputado Estadual SOLDADO SAMPAIO
+
+Presidente da Assembleia Legislativa do Estado de Roraima
+
+Praça do Centro Cívico, 202 - Centro - CEP 69301-380 - Boa Vista - Roraima - Brasil. Fone (95) 4009-5500/5501. ALE-RR na internet: https://al.rr.leg.br/

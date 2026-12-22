@@ -13,26 +13,40 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 1.856, de 21 de agosto de 2023
 
-Estado de Roraima "Amazõnia: património dos brasileiros"
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI N9 1.856, DE 21 DE AGOSTO DE 2023
+Estado de Roraima
+
+"Amazônia: patrimônio dos brasileiros"
+
+LEI Nº 1.856, DE 21 DE AGOSTO DE 2023.
 
 Institui o dia Estadual da Alfabetização no Estado de Roraima e dá outras providências.
 
-O GOVERNADORDO ESTADO DERORAIMA: Faço saber que a AssembleiaLegislativado Estado de Roraima aprovou e eu sanciono a seguinte Lei:
+O GOVERNADOR DO ESTADO DE RORAIMA:
 
-Art. IP Fica instituído o dia Estadual da Alfabetização, a ser comemorado anualmente, no dia 14 de novembro no Estado de Roraima.
+Faço saber que a Assembleia Legislativa do Estado de Roraima aprovou e eu sanciono a seguinte Lei:
 
-**Art. 29** Esta Lei entra em vigor na data de sua publicação
+**Art. 1º** Fica instituído o dia Estadual da Alfabetização, a ser comemorado anualmente, no dia 14 de novembro no Estado de Roraima.
 
-PalácioSenador HélioCampos/RR,21 de agosto de 2023
+**Art. 2º** Esta Lei entra em vigor na data de sua publicação.
 
-(assinatura eletrõnica) ANTONIO DENARIUM Governador do Estado de Roraima
+Palácio Senador Hélio Campos/RR, 21 de agosto de 2023.
 
-Documento assinado eletronicamente por Antonio Denarium, Governador do Estado de Roraima, em 21/08/2023,às 11;29, conforme Art. 5e, Xlll, "b'', do Decreto Ne 27.971-E/2019.
+(assinatura eletrônica) ANTONIO DENARIUM
 
-W A autenticidade do documento pode ser conferida no endereço informando o código verificador 9714247 e o código CRC 288A5106.
+Governador do Estado de Roraima
+
+sei. Documento assinado eletronicamente por Antonio
+
+Denarium, Governador do Estado de Roraima, em 21/08/2023, às assinatura eletrónica
+
+11:29, conforme Art. 5º, XIII, "b", do Decreto N° 27.971-E/2019.
+
+: A autenticidade do documento pode ser conferida no
+
+endereço https://sei.rr.gov.br/autenticar informando o código verificador 9714247 e o código CRC 288A5106.
 
 13101.0002392/2023.03 9785775v3
 
-Lel Qrdinãrla C.4SA CIVIL/DATL/LEGí$LATlyQ 97$$7?$ SEi13101.0Q02392/2023.03/Pg,l
+Lei Ordinária CASA CIVIL/DATL/LEGISLATIVO 9785775 SEI 13101.0002392/2023.03/ pg. 1

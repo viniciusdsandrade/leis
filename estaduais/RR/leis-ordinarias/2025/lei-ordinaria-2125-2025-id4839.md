@@ -13,58 +13,68 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.125, de 07 de março de 2025
 
-Estado de Roraima "Amazõnia: património dos brasileiros"
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI Ne 2.125, DE 7 DE MARÇO DE 2025
+Estado de Roraima
 
-Institui a Polhica Estadual de Incentivo ao Esporte nas Escolas, com a realização de cama:-eonatos esportivos intercolegiais de diversas categorias ao longo do ano letivo. e dá outras providências.
+"Amazônia: patrimônio dos brasileiros"
 
-O GOVERNADORDO ESTADO DERORAIMA: Faço saber que a Assembleia Legislativa aprovou e eu sanciono a seguinte Lei:
+LEI Nº 2.125, DE 7 DE MARÇO DE 2025.
 
-Art. le Fica instituída a Política Estadual de Incentivo {ao Esporte naél Escolas Estaduais de Roraima, com o objetivo de promover a prática de atividade$ fbicas e esportivas, bem como a integração entre os alunos das escolas estaduais;i podendo ser convidadas instituições particulares, por meio de campeonato$1 intercolegiaisa serem realizadosdurante o ano letivo.
+Institui a Política Estadual de Incentivo ao Esporte nas Escolas, com a realização de campeonatos esportivos intercolegiais de diversas categorias ao longo do ano letivo, e dá outras providências.
 
-Art. 2e A Política Estadual de Incentivo ao Esporte nas Escolas Estaduais de Roraima visa fomentar a prática de modalidades esportivas nas seguintes categorias;
+O GOVERNADOR DO ESTADO DE RORAIMA:
 
-esportes coletivos (futebol, futsal, básquete, vólei, helndebol)
+Faço saber que a Assembleia Legislativa aprovou e eu sanciono a seguinte Lei:
 
-11 esportes individuais (atletismo, natação, xadrez, jud(5, ginástica)
+**Art. 1º** Fica instituída a Política Estadual de Incentivo ao Esporte nas Escolas Estaduais de Roraima, com o objetivo de promover a prática de atividades físicas e esportivas, bem como a integração entre os alunos das escolas estaduals.; podendo ser convidadas instituições particulares, por meio de campeonatos intercolegiais a serem realizados durante o ano letivo.
 
-111 - outras modalidades esportivas que possam sclr incorporadas conforme avaliação da comunidade escolar.
+**Art. 2º** A Política Estadual de Incentivo ao Esporte nas Escolas Estaduais de Roraima visa fomentar a prática de modalidades esportivas nas seguintes categorias:
 
-Art. 3g Os campeonatos esportivos intercolegiaisserão promovidos de forma a garantir a inclusão de todas as escolas no Estado-, com etapas classiflcatórias em nível regional e estadual, obedecendo às categorizàsetárias e aos níveis de ensino.
+1 - esportes coletivos (futebol, futsal, basquete, vôlei, handebol);
 
-Art. 4e São objetivos espec#icos da Política
+Il - esportes individuais (atletismo, natação, xadrez, judô, ginástica);
 
-incentivar a prática regular de atividades fbicas nas etscolas;
+Ill - outras modalidades esportivas que possam ser incorporadas conforme avaliação da comunidade escolar.
 
-11 promover a socialização e a integração entre os alunos das
+**Art. 3º** Os campeonatos esportivos intercolegiais serão promovidos de forma a garantir a inclusão de todas as escolas no Estado, com etapas classificatórias em nível regional e estadual, obedecendo às categorias etárias e aos níveis de ensino.
 
-Lel Ordinária CASA CIVIL/OÂTL/LEGISLATIVO ] 8$8385$ $E$1310q.000G368/2(>2$.Q2/Pg
+**Art. 4º** São objetivos específicos da Política:
 
-diversas regiões do Estado
+1 - incentivar a prática regular de atividades físicas nas escolas;
 
-111- prevenir o uso de drogas e o envolvimento dos; jovens com a criminalidade;
+Il - promover a socialização e a integração entre os alunos das
 
-IV - contribuir para a melhoriada qualidadede vida dos estudantes, prevenindo doenças associadas ao sedentarismo;
+Lei Ordinária CASA CIVIL/DATL/LEGISLATIVO 16583865 SEI 13101.0000366/2025.02 / pq. 1 diversas regiões do Estado;
 
-V identificar, promover e valorizar talentos esportivos nas escolas
+III - prevenir o uso de drogas e o envolvimento dos jovens com a criminalidade;
 
-VI - promover o desenvolvimento de valores como disciplina, cooperação, respeito e trabalho em equipe.
+IV - contribuir para a melhoria da qualidade de vida dos estudantes, prevenindo doenças associadas ao sedentarismo;
 
-Art. 5QO Poder Executivo, por meio de suas secretarias competentes, poderá regulamentar as ações e medidas necessárias para impleruientar a PolÊíca Estadual de Incentivo ao Exporte nas Escolas, respeitados os limites orçamentários e administrativos vigentes.
+V - identificar, promover e valorizar talentos esportivos nas escolas;
 
-Art. 6e A implementação desta Polhica poderá ser realizada em cooperação com entidades públicas e privadas, que venham a apoar a promoção dos campeonatosesportivos intercolegiaise a disponibilizaçãode espi3çose materiais esportivos.
+Vi - promover o desenvolvimento de valores como disciplina, cooperação, respeito e trabalho em equipe.
 
-Art. 7QEsta Lei entra em vigor na data de sua publicação
+**Art. 5º** O Poder Executivo, por meio de suas secretarias competentes, poderá regulamentar as ações e medidas necessárias para implementar a Política Estadual de Incentivo ao Esporte nas Escolas, respeitados os limites orçamentários e administrativos vigentes.
 
-PalácioSenador HélioCampos/RR, 7 de março de 2025
+**Art. 6º** A implementação desta Política poderá ser realizada em cooperação com entidades publicas e privadas, que venham a apoiar a promoção dos campeonatos esportivos intercolegiais e a disponibilização de espaços e materiais esportivos.
 
-(assinatura eletrânica) ANTONIO DENARIUM Governador do Estado de Roraima
+**Art. 7º** Esta Lei entra em vigor na data de sua publicação.
 
-Documento assinado eletronicamente por Antonio i#gi! Denarium, Governador do Estado de Roraima, em 07Jr03/2025, às 16:48, conforme Art. 5e, Xlll, ''b'', do Decreto Ne 27.971-E/2019.
+Palácio Senador Hélio Campos/RR, 7 de março de 2025.
 
-W A autenticidade do documento pode ser conferida no endereço informando o código verificador 16430809 e o código CRC ADEC99AF.
+(assinatura eletrônica) ANTONIO DENARIUM
+
+Governador do Estado de Roraima
+
+sei! Documento assinado eletronicamente por Antonio
+
+Denarium, Governador do Estado de Roraima, em 07/03/2025, às assinatura eletronica
+
+16:48, conforme Art. 5º, XIII, "b", do Decreto Nº 27.971-E/2019.
+
+A autenticidade do documento pode ser conferida no endereço https://sei.rr.gov.br/autenticar informando o código verificador 16430809 e o código CRC ADEC99AF.
 
 13101.0000366/2025.02 16583865v2
 
-Lei Ordinária CASA CIVIL/DÃTL/{.EGl$1.qTIVQ 36$8i388$ SE1 13101.0000366/2Cl25.02/ Pg. 2
+Lei Ordinária CASA CIVIL/DATL/LEGISLATIVO 16583865 SEI 13101.0000366/2025.02 pg.2

@@ -13,26 +13,42 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 146, de 30 de agosto de 1996
 
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
+
 LEI N° 146 DE 30 DE AGOSTO DE 1996
 
 "Dispõe sobre a permissão de uso de Película de Proteção Solar em veículos no Estado e dá outras providências".
 
-O PRESIDENTE DA ASSEMBLÉIA LEGISLATIVA DO ESTADO DE RORAIMA, faz saber que o Plenário aprovou e ele nos termos do §8o do Art. 43 da Constituição Estadual, promulga aseguinte Lei:
+O PRESIDENTE DA ASSEMBLÉIA LEGISLATIVA DO ESTADO DE RORAIMA, faz saber que o Plenário aprovou e ele nos termos do § 8º do Art. 43 da Constituição Estadual, promulga a seguinte Lei:
 
-Art Io. Fica permitido a utilização de Película ou Protetor Solar nos veículos em geralno Estado de Roraima.
+**Art. 1°.** Fica permitido a utilização de Película ou Protetor Solar nos veículos em geral no Estado de Roraima.
 
-I - nos pára-brisas numa faixa de no máximo 15cm de largura no fundo superior do vidro, desde que o conjunto vidro-película apresente transmissão luminosa mínima e não obstrua o campo de visão do condutor, conforme giza o Art. Io da Resolução CONTRAN n° 764/92;
+1 - nos pára-brisas numa faixa de no máximo 15cm de largura no fundo superior do vidro, desde que o conjunto vidro-película apresente transmissão luminosa mínima e não obstrua o campo de visão do condutor, conforme giza o Art. 1° da Resolução CONTRAN n° 764/92;
 
-II -oíndice de luminosidade nas janelas laterais dianteiras não poderá ter transmissão luminosa inferior mínima de 70% nos termos do Art. Io inciso II da Resolução CONTRAN; m- nas janelas laterais traseiras evidros traseiros, desde que oconjunto vidro-película apresente transmissão luminosa mínima de 50%, consoante esculpe o Art. 1°, mciso m da Resolução CONTRAN. § Io - Considerando que os vidros de segurança não podem ter bolhas ter vácuo ser leitosos, zonas sujas, ou coloridas ou outras propriedades que possam prejudicar a sua transparência e qualidade. lum- §2° ' Eque a PeIícuIa de segurança não deva permitir transmissão >.«/ Art' ?/ °,mdice de transparência da película, não deverá ser superior a 45 /o para vidros de pára-brisa e 40% para vidros laterais e traseiros.
+II - o índice de luminosidade nas janelas laterais dianteiras não poderá ter transmissão luminosa inferior mínima de 70% nos termos do Art. 1°, inciso II da Resolução CONTRAN;
 
-**Art. 3o.** OPoder Executivo regulamentará esta lei no prazo de 90 dias anos sua publicação. ' F
+III - nas janelas laterais traseiras e vidros traseiros, desde que o conjunto vidro-película apresente transmissão luminosa mínima de 50%, consoante esculpe o Art. 1°, inciso III da Resolução CONTRAN.
 
-**Art. 4o.** Esta Lei entrará em vigor na data de sua publiícac
+**§ 1°** - Considerando que os vidros de segurança não podem ter bolhas, ter vácuo, ser leitosos, zonas sujas, ou coloridas ou outras propriedades que possam prejudicar a sua transparência e qualidade.
 
-IIIII7IIII Palácio Antônio Martins - Praça do Centro Cívico, 202 - PABX (095) 62§-1516 - Telefax (095) 623-142 muniu CEP 69.301-380 - Boa Vista - Roraima - Br
+**§ 2º** - E que a Película de segurança não deva permitir transmissão luminosa.
 
-**Art. 5o.** Revogam-se as disposições em contrário.
+**Art. 2°.** O índice de transparência da película, não deverá ser superior a 45% para vidros de pára-brisa e 40% para vidros laterais e traseiros.
 
-Palácio Antônio Martins, 30 de-ágosto de 1996.
+**Art. 3°.** O Poder Executivo regulamentará esta lei no prazo de 90 dias após sua publicação.
 
-IIIII7IIII Palácio Antônio Martins - Praça do Centro Cívico, 202 - PABX (095) 623-1516 - Telefax (095) 623-1420 iiiiiiiiii CEP 69.301-380 - BoaVista - Roraima - Brasil
+**Art. 4°.** Esta Lei entrará em vigor na data de sua publicação.
+
+Palácio Antonio Martins - Praça do Centro Cívico, 202 - PABX (095) 623-1516 - Telefax (095) 623-1420 BARA CEP 69.301-380 Boa Vista Roraima Brasil
+
+ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA
+
+**Art. 5°.** Revogam-se as disposições en contrário.
+
+Palácio Antonio Martins, 30 de-agosto de 1996.
+
+Almir Morais Sa
+
+| BRAI Palácio Antonio Martins - Praça do Centro Cívico, 202 - PABX (095) 623-1516 - Telefax (095) 623-1420 |  |  |  |
+|---|---|---|---|
+| CEP 69.301-380 | Boa Vista | Roraima | Brasil |

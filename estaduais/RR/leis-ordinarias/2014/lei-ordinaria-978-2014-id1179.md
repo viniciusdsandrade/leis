@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 978, de 08 de agosto de 2014
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 mm,mm •mmnamuan
 
 "Amazônia: Patrimônio dos Brasileiros"

@@ -13,24 +13,38 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 1.766, de 29 de dezembro de 2022
 
-Estado de Roraima "Amazânia: património dos brasileiros"
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI Ne 1.766, DE 29 DE DEZEMBRO DE 2022
+Estado de Roraima
 
-Revoga dispositivo da Lei Estadual nQ 317, de 31 de dezembro de 2001.
+"Amazônia: patrimônio dos brasileiros"
 
-O GOVERNADOR DO ESTADO DERORAIMA: Faço saber que a Assembleia Legislativaaprovou e eu sanciono a seguinte Lei:
+LEI Nº 1.766, DE 29 DE DEZEMBRO DE 2022.
 
-Art. IQ Fica revogado a alínea "d", do inciso 1, do art. 4Q, da Lei ne 317;i de 31 de dezembro de 2001, que dispõe acerca da criação da Secretaria de EstadÓj da Justiça e da Cidadania e dá outras providências.
+Revoga dispositivo da Lei Estadual nº 317, de 31 de dezembro de 2001.
 
-Art. 2e Esta Lei entra em vigor na data de sua publicação
+O GOVERNADOR DO ESTADO DE RORAIMA:
 
-PalácioSenador HélioCampos/RR, 29 de dezembro de 2022
+Faço saber que a Assembleia Legislativa aprovou e eu sanciono a seguinte Lei:
 
-(assinatura eletrânica'l ANTONIO DENARIUM Governador do Estado de Roraima
+**Art. 1º** Fica revogado a alínea "d", do inciso 1, do art. 4º, da Lei nº 317, de 31 de dezembro de 2001, que dispõe acerca da criação da Secretaria de Estado. da Justiça e da Cidadania e dá outras providências.
 
-Ê :xiã ,.. l Documento assinado eletronicamente por Antonio Denarium, B;:E;l118] 1Governador do Estado de Roraima, em 29/12/2022,às 11:39. B .Ê.kõ'j'« iconforme Art. 5P, Xlll, ''b'', do Decreto Ne 27.971-E/2019.
+**Art. 2º** Esta Lei entra em vigor na data de sua publicação.
 
-@ A autenticidade do documento pode ser conferida no endereço informando o código verificador 7294369 e ocódigo CRC 879060DB.
+Palácio Senador Hélio Campos/RR, 29 de dezembro de 2022.
 
-Lel Ordinária CASA CIVIL/DATL/LEGISLÃ]'lv0 7309793 SE1 23101 ,(}o4$}77/2{)22,87/ Pg. l
+(assinatura eletrônica) ANTONIO DENARIUM
+
+Governador do Estado de Roraima
+
+sei! Documento assinado eletronicamente por Antonio Denarium,
+
+Governador do Estado de Roraima, em 29/12/2022, às 11:39, assinatura eletrănica
+
+conforme Art. 5°, XIII, "b", do Decreto Nº 27.971-E/2019.
+
+A autenticidade do documento pode ser conferida no endereço E https://sei.rr.gov.br/autenticar informando o código verificador 7294369 e o código CRC 879060DB.
+
+23101.004977/2022.87 7309793v3
+
+Lei Ordinária CASA CIVIL/DATL/LEGISLATIVO 7309793 SEI 23101.004977/2022.87 / pg. 1

@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 26, de 03 de julho de 1998
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 LEI COMPLEMENTAR N° 026 de 03 de julho de 1998.
 
 "Altera dispositivos da Lei Complementar n° 008 de 30.12.94, que dispõe sobre a Organização da Carreira do Fisco Estadual, Grupo Tributação, Arrecadação e Fiscalização — TAF, conforme disposto na Lei Complementar n° 004/94 e Lei n° 068/94, e dá outras providências."

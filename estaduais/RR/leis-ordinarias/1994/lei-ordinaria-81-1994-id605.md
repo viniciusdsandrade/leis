@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 81, de 04 de novembro de 1994
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 ESTADO ,DE .^4|yiA x;^ <"• r, f <- <; 7 „' V v v '.V . I WN 94 C7 | " 0'
 
 COVERXO DO ESTADO DE RORAlMpfX) {":C/GÜLO GERAL

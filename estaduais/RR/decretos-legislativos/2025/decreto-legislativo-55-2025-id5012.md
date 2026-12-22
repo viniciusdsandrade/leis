@@ -13,15 +13,23 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 55, de 05 de agosto de 2025
 
-@ 9K ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAiMA R«õ'H E!!alma
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-DECRETOLEGISLATIVON.055/2025
+ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA MEI Roraima
 
-Concede a Comenda Orgulho de Roraima às Instituições e Organizações (l:atólicas que indica,e dá outras providências«
+DECRETO LEGISLATIVO N. 055/2025
 
-A ASSEMBLEIALEGISLATIVA DO ESTADODE RORAIMA faz saberqueo Plenário aprovou e eu, presidenteda Assembleia Legislativa, promulgo o selguintedecreto legislativo:
+Concede a Comenda Orgulho de Roraima às Instituições e Organizações Católicas que indica, e dá outras providências.
 
-Art. I' Fica concedida a Comenda Orgulho de Roraima, criada pela Re:soluçãon. lO, de 08 de abril de 2009, as organizações católicasabaixo,pelos relevantesserviçosde assistência religiosa e social, prestados no estado de Roraima: 1 - Pastoral Diocesana Familiar; 11- Pastoral Diocesana Indigenista; 111- Pastoral Diocesana da Criança;
+A ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA faz saber que o Plenário aprovou e eu, presidente da Assembleia Legislativa, promulgo o seguinte decreto legislativo:
+
+**Art. 1°** Fica concedida a Comenda Orgulho de Roraima, criada pela Resolução n. 10, de 08 de abril de 2009, as organizações católicas abaixo, pelos relevantes serviços de assistência religiosa e social, prestados no estado de Roraima:
+
+1 - Pastoral Diocesana Familiar;
+
+II - Pastoral Diocesana Indigenista;
+
+III - Pastoral Diocesana da Criança;
 
 IV - Pastoral Diocesana da Juventude;
 
@@ -29,9 +37,9 @@ V - Cáritas Diocesana;
 
 VI - Apostolado da oração;
 
-Vll - Conferência dos Religiosos do Brasil regional Roraima;
+VII - Conferência dos Religiosos do Brasil regional Roraima;
 
-Vlll - Instituto Missões da Consolata (padres missionários da Consolata);
+VIII - Instituto Missões da Consolata (padres missionários da Consolata);
 
 IX - Asemir - Articulação dos Serviços Eclesiais aos Migrantes e Refugiados;
 
@@ -39,14 +47,18 @@ X - Padres Fidei Donum;
 
 XI - Fazenda da Esperança;
 
-Xll - Colégio Claretiano;
+XII - Colégio Claretiano;
 
-Xlll - Rádio FM 107,9 Monte Roraima.
+XIII - Rádio FM 107,9 Monte Roraima.
 
-Art. 2' A Mesa Diretora adotaráas providências necessáriasà realização de Sessão Especial para entrega da comenda constante do presente instrumento normativo.
+**Art. 2°** A Mesa Diretora adotará as providências necessárias à realização de Sessão Especial para entrega da comenda constante do presente instrumento normativo.
 
-Art. 3' Este decreto legislativo entra em vigor na data de sua publicação
+**Art. 3°** Este decreto legislativo entra em vigor na data de sua publicação.
 
-Palácio Antânio Augusto Martins, 05 de agosto de 2025
+Palácio Antônio Augusto Martins, 05 de agosto de 2025.
 
-Praçado Centro Cívico, 202 Centro CEP 69301-380 Boa Vista -- Rorairna - Brasi]. Fone (95) 4(]09-5500/5501 ALE-RR na intemet:! psgêl:n: !çz:bt/.
+Deputado Estadual SOLDADO SAMPAIO
+
+Presidente da Asse bleia Legislativa do Estado de Roraima
+
+Praça do Centro Cívico, 202 - Centro - CEP 69301-380 - Boa Vista - Roraima - Brasil. Fone (95) 4009-5500/5501. ALE-RR na internet: https://al.rr.leg.br/

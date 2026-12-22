@@ -13,18 +13,26 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 65, de 06 de novembro de 2024
 
-@ @ gK ASSEMBLEIA i.EGiSI,ATavA DO ESTADO DE RORAÍMA l$iiã:i cora ma
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-DECRETOLEGISLATIVON.065/2024
+ASSEMBLEIA HEGISLATIYA ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAMA FI] Roraima Roraima
 
-Concedea Comenda Orgulho de Roraima ao Conselho Regional de Engenharia e Agronomia de Roraima ((l=REAntR) e dá outras providências.
+DECRETO LEGISLATIVO N. 065/2024
 
-Plenário -- ou e eu. "-- LEGISLATIVA DO l!:ATADO DE ROjiAIMIA íàz saberque o legislativo ç çu, riçsiuçnLe aa Assembleia Legislativa, promulgo o. seguinte decreto
+Concede a Comenda Orgulho de Roraima ao Conselho Regional de Engenharia Agronomia de Roraima (CREA/RR) e d outras providências
 
-Art. 2' A Mesa Diretora adotará as providências necessáriasà realização de sessão para entrega da comenda constante do presente instrumento nomlativo.
+A ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA faz saber que o Plenário aprovou e eu, Presidente da Assembleia Legislativa, promulgo o seguinte decreto legislativo:
 
-Art. 3' Este decreto legislativo entra em vigor na data de sua publicação.
+**Art. 1º** Fica concedida a Comenda Orgulho de Roraima, criada pela Resolução n. 10, de 08 de abril de 2009, ao Conselho Regional de Engenharia e Agronomia (CREA/RR) pelos relevantes serviços prestados à sociedade roraimense na regulamentação e fiscalização profissional.
 
-Palácio Antânio Augusto Martins, 06 de novembro de 2024
+**Art. 2°** A Mesa Diretora adotará as providências necessárias à realização de sessão para entrega da comenda constante do presente instrumento normativo.
 
-'";i;;=;
+**Art. 3°** Este decreto legislativo entra em vigor na data de sua publicação.
+
+Palácio Antônio Augusto Martins, 06 de novembro de 2024.
+
+Deputado Estaquat SOLDADO SAMPAIO
+
+Presidente da Assen pela Legislativa do Estado de Roraima
+
+Praça do Centro Cívico, 202 - Centro - CEP 69301-380 - Boa Vista - Roraima - Brasil. Fone (95) 4009-5500/5501. ALE-RR na internet: https://al.rr.leg.br/

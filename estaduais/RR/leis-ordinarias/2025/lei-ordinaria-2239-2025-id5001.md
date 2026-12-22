@@ -13,42 +13,72 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.239, de 16 de julho de 2025
 
-Estado de Roraima Amazânia: património dos brasileiros
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI Ne 2.239, DE 16 DE JULHO DE 2025
+Estado de Roraima
 
-Institui o Plano Estadual de Combate à Pedofilia. estabelecendo diretrizes para prevenir e combater crimes contra crianças e adolescentes.
+"Amazônia: patrimônio dos brasileiros"
 
-O GOVERNADOR DO ESTADO DERORAIMA: Faço saber que a Assembleia Legislativa aprovou e eu sanciono a seguinte Lei:
+LEI Nº 2.239, DE 16 DE JULHO DE 2025.
 
-Art. le Institui o Plano Estadual de Prevençéão, Combate e Conscientização à Pedofiliae Violência Contra Crianças e Adolescent.es no âmbito do estado de Roraima.
+Institui o Plano Estadual de Combate à Pedofilia, estabelecendo diretrizes para prevenir e combater crimes contra crianças e adolescentes.
 
-**Art. 29** São objetivos da Poética Pública de Combate à Pedofilia e à Violência Contra Crianças e Adolescentes: 1 - integrar organizações não governamentais e órgãos da administração pública, visando o combate à pedofilia e a violência c:ontra crianças e adolescentes; 11- incentivar medidas educacionais de combate à pedofilia e a violência contra crianças e adolescentes; 111- estabelecer mecanismos que estimulem as atividzides de combate à pedofilia e a violência contra crianças e adolescentes; [V - prestar assistência aos Conselhos Tutelares, Cona;elhos Municipais de Defesa a Criança e ao Adolescente e outros que venham a existir e que tenham o mesmo objetivo, facilitando a comunicação entre programas, ações e instrumentos;
+O GOVERNADOR DO ESTADO DE RORAIMA:
 
-V - apoiar tecnicamentee operacionalmenteo combate à pedofiliae a violênciacontra crianças e adolescentesno estado de Roraima; VI estimular a inclusão de palestras e meios de informação nas escolas
+Faço saber que a Assembleia Legislativa aprovou e eu sanciono a seguinte Lei:
 
-Vll - criar mecanismospara a qualücaçãoe manutençãode profissionais voltados para o combate à violência sexual de crianças; e adolescentes; e
+**Art. 1º** Institui o Plano Estadual de Prevenção, Combate e Conscientização à Pedofilia e Violência Contra Crianças e Adolescentes, no âmbito do estado de Roraima.
 
-Vlll - atuar conjuntamente com órgãos de segurança pública de todas as esferas de poder, na cooperação de informações preventivas e esquematização do perfil da vhima e do pedófilo. '
+**Art. 2º** São objetivos da Política Pública de Combate à Pedofilia e à Violência Contra Crianças e Adolescentes:
 
-Art. 3g O Plano Estadual de Combate à Pedofila abrangerá as seguintes diretrizes: 1 - desenvolvimento de campanhas educativas e informativas em escolas, comunidades, meios de comunicação e internet, para conscientizar a sociedade sobre os riscos da pedofilia e os mecanismos de denúnciêi; 11- realizaçãode cursos de capacitaçãopara prof;issionaisda área de saúde, educação, assistência social e segurança pública, visando à identif:icação precoce de situações de abuso e exploração sexual infantil; 111- garantia de atendimento psicossocial e jurídicc} especializado e gratuito para crianças e adolescentes vítimas de pedofilia e seus familiares;
+• - integrar organizações não governamentais e órgãos da administração pública, visando o combate à pedofilia e a violência contra crianças e adolescentes;
 
-IV - aperfeiçoamento dos meios de denúncia estaducllpara denúncias anónimas de casos de pedofilia, garantindo o sigilo e cantil:ienciâlidãde das informações;
+Il - incentivar medidas educacionais de combate à pedofilia e a violência contra crianças e adolescentes;
+
+III - estabelecer mecanismos que estimulem as atividades de combate à pedofilia e a violência contra crianças e adolescentes;
+
+IV - prestar assistência aos Conselhos Tutelares, Conselhos Municipais de Defesa a Criança e ao Adolescente e outros que venham a existir e que tenham o mesmo objetivo, facilitando a comunicação entre programas, ações e instrumentos;
+
+V - apoiar tecnicamente e operacionalmente o combate à pedofilia e a violência contra crianças e adolescentes no estado de Roraima;
+
+VI - estimular a inclusão de palestras e meios de informação nas escolas;
+
+VII - criar mecanismos para a qualificação e manutenção de profissionais voltados para o combate à violência sexual de crianças e adolescentes;
+
+VIII - atuar conjuntamente com órgãos de segurança pública de todas as esferas de poder, na cooperação de informações preventivas e esquematização do perfil da vítima e do pedófilo.
+
+Tai Ordinário PAS CIVINAT FOI ST0/0 10280002
+
+**Art. 3º** O Plano Estadual de Combate à Pedofilia abrangerá as seguintes diretrizes:
+
+1 - desenvolvimento de campanhas educativas e informativas em escolas, comunidades, meios de comunicação e internet, para conscientizar a sociedade sobre os riscos da pedofilia e os mecanismos de denúncia;
+
+II - realização de cursos de capacitação para profissionais da área de saúde, educação, assistência social e segurança pública, visando à identificação precoce de situações de abuso e exploração sexual infantil;
+
+III - garantia de atendimento psicossocial e jurídico especializado e gratuito para crianças e adolescentes vítimas de pedofilia e seus familiares;
+
+IV - aperfeiçoamento dos meios de denúncia estadual para denúncias anônimas de casos de pedofilia, garantindo o sigilo e confidencialidade das informações;
 
 V - criação de procedimentos ágeis de investigação e julgamento dos crimes de pedofilia, assegurando o respeito aos direitos da criança e do adolescente.
 
-**Art. 4o** Incumbe preferencialmente à Sejuc - Secretaria de Estado de Justiça e Cidadania,em parceria com os órgãos de segurança pública, saúde, educação e outras instituições relevantes, ou outro órgão público indicado pelo Poder Executivo para realizar, de maneira regional, ações integradas voltaolas ao combate e prevenção da pedofilia.
+**Art. 4º** Incumbe preferencialmente à Sejuc - Secretaria de Estado de Justiça e Cidadania, em parceria com os órgãos de segurança pública, saúde, educação e outras instituições relevantes, ou outro órgão público indicado pelo Poder Executivo para realizar, de maneira regional, ações integradas voltadas ao combate e prevenção da pedofilia.
 
-**Art. 5o** As despesas decorrentes da execução desta Lei correrão por conta de dotações orçamentárias próprias.
+**Art. 5º** As despesas decorrentes da execução desta Lei correrão por conta de dotações orçamentárias próprias.
 
-Art. 6e Esta Lei entra em vigor na data de sua publicação
+**Art. 6º** Esta Lei entra em vigor na data de sua publicação.
 
-Palácio Senador Hélio Campos/RR, 16 de julho de 2025
+Palácio Senador Hélio Campos/RR, 16 de julho de 2025.
 
-(assinatura eletrõnica) ANTONIO DENARIUM Governador do Estado de Roraima
+(assinatura eletrônica) ANTONIO DENARIUM
 
-Documento assinado eletronicamente por Antonio Denarium, Governador do Estado de Roraima, em lí3/07/2025, às 13:48, conforme Art. 5e, Xlll, ''b'', do Decreto Ne 27.971-E:/2019.
+Governador do Estado de Roraima
 
-W A autenticidadedo documento pode ser conferida no endereço informando o có(ligo verificador 18331159 e o código CRC 305928A5.
+sei! Documento assinado eletronicamente por Antonio assinatura Denarium, Governador do Estado de Roraima, em 16/07/2025, às eletrônica
 
-13101.000187 4/2025.08 18382623v2
+13:48, conforme Art. 5º, XIII, "b", do Decreto N° 27.971-E/2019.
+
+A autenticidade do documento pode ser conferida no endereço https://sei.rr.gov.br/autenticar informando o código verificador 18331159 e o código CRC 305928A5.
+
+13101.0001874/2025.08 18382623V2
+
+1 121: oi Arinário 10n000 PACA PIVINNATI E C| ATIVO 18229099 C6l12501 0004074493C 60--

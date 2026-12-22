@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 319, de 31 de dezembro de 2001
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 LEI N° 319 de 31 de Dezembro de 2001.
 
 "Fixa o efetivo do Corpo de Bombeiros Militar do Estado de Roraima - CBMRR, e dá outras providências".

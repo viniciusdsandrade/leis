@@ -13,34 +13,44 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 50, de 25 de junho de 2025
 
-@ yX ASSEMBLEIA i.EGiSI.ATavA DO ESTADO DE RORAiMA H=iii j31:raima
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-DECRETOLEGISLATIVON.050/2025
+ASSEMBLEIA LEGISLATIVA DORSTADO DE RORAMA E Roraima Roraima
 
-Concede a Comenda Orgullho de Roraima às pessoas que indica e dá outras providências.
+DECRETO LEGISLATIVO N. 050/2025
 
-A ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAll\lIA faz saberqueo Plenário aprovou e eu, presidente da Assembleia Legislativa, promulgo -o seguinte decreto legislativo:
+Concede a Comenda Orgulho de Roraima às pessoas que indica e dá outras providências.
 
-Art. I' Fica concedida a Comenda Orgulho de Roraima aos policia.is militares abaixo indicados, pelos relevantes serviços prestados na coordenação e execução do PrometoSocial Polícia Militar Miram, na sededo município de Mucajaí-liR:
+LA ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA faz saber que o Plenário aprovou e eu, presidente da Assembleia Legislativa, promulgo o seguinte decreto legislativo:
 
-1 - Jogo Paulo Salva Dantes Capitão PM;
+**Art. 1°** Fica concedida a Comenda Orgulho de Roraima aos policiais militares abaixo indicados, pelos relevantes serviços prestados na coordenação e execução do Projeto Social Polícia Militar Mirim, na sede do município de Mucajaí-RR:
 
-11- Lucilene Oliveira SoaresCarpanini -- Capita PM; 111- Beatriz Gama Gonzalez -- I' Tenente PM;
+I - João Paulo Silva Dantas - Capitão PM;
 
-IV - Neurivan Barbosa de Aquino I' Tenente PM;
+II - Lucilene Oliveira Soares Carpanini - Capitã PM;
 
-V - Jonas Batista Ribeiro Pereiro -- Subtenente PM;
+III - Beatriz Gama Gonzalez - 1° Tenente PM;
 
-VI - Felipe Lins Batista 2' Sargento PM; Vll - Danilo Barroso de Araújo Soldado PM; Vlll - Flávia Cristina Pinto dos Santos -- Soldado PM;
+IV - Neurivan Barbosa de Aquino - 1° Tenente PM;
 
-IX - Kaio Leonardo Almeida Arauto -- Soldado PM; e
+V - Jonas Batista Ribeiro Pereiro - Subtenente PM;
 
-X - Raylan de Souza Silvo -- Soldado PM.
+VI - Felipe Lins Batista - 2° Sargento PM;
 
-Art. 2' A Mesa Diretora adotará as providências necessáriasà realização de Sessão Especial para entrega da comenda constante do presente instrumento normativo.
+VII - Danilo Barroso de Araújo - Soldado PM;
 
-Art. 3' Este decreto legislativo entra em vigor na data de suapublicação.
+VIII - Flávia Cristina Pinto dos Santos - Soldado PM;
 
-Palácio Antõnio Augusto Martins, 25 de junho de 2025
+IX - Kaio Leonardo Almeida Araujo - Soldado PM; e
 
-Praça do Centro Cívico, 202 Centro CEP 69301-380 Boa Vista Roraima -- Brasil. Fine (ç)5) 4009-5500/5501 ALE-RR na intemet: httDs://al.rr.leg.br/.
+X - Raylan de Souza Silva - Soldado PM.
+
+**Art. 2º** A Mesa Diretora adotará as providências necessárias à realização de Sessão Especial para entrega da comenda constante do presente instrumento normativo.
+
+**Art. 3º** Este decreto legislativo entra em vigor na data de sua publicação.
+
+Palácio Antônio Augusto Martins, 25 de junho de 2025.
+
+Deputado EstadA SOT.DADO SAMPAIO
+
+Praça do Centro Cívico, 202 - Centro - CEP 69301-380 - Boa Vista - Roraima - Brasil. Fone (95) 4009-5500/5501. ALE-RR na internet: https://al.rr.leg.br/.

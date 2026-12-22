@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 58, de 17 de julho de 2002
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 "AMAZONIA: PATRIMONIO DOS BRASILEIROS» REPUBLICACAO DA LEI COMPLEMENTAR N° 058 DE 17 DE JULHO DE 2002, PUBLICADO NO DIARIO OFICIAL DO ESTADO N° 134, DE 17 JULHO DE 2002, POR INCORRECOES.
 
 Da nova redacao aos arts. 6°, 15, 17, 18, 23, 26, 33 e Pa.;2 34 da Lei Complementar n° 018, de 05 de julho de 1996.

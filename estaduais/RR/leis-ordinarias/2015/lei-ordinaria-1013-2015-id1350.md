@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 1.013, de 10 de setembro de 2015
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 .... .... ... Ry r.7,Iífi ..-?r-23:5 .9:45 092403 2/2
 
 LEI N° 1.013 DE 10 DE SETEMBRO DE2015.

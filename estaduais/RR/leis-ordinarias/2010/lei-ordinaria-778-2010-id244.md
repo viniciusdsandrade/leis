@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 778, de 17 de junho de 2010
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 LEIN° 778 DE 17 DE JUNHO DE 2010.
 
 ''Dispõe sobre alteração de Programas s constantes no Plano Plurianual - PPA « 2008-2011". | qç fcr»

@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 765, de 28 de janeiro de 2010
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 LEIN° 765 DE 28 DE JANEIRO DE2010. C53 esí>
 
 CS3 CO cr» "Institui Auxílio Transporte aos Membros do Tribunal de Contas do Estado de Roraima".

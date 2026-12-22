@@ -13,20 +13,26 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 1.749, de 14 de dezembro de 2022
 
-ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA ;Amazânia: Patrüliânio das Bmsileiros'
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-a
-
-LEI N' 1.749,DE 14 DE DEZEMBRO DE 2022
+LEI N° 1.749, DE 14 DE DEZEMBRO DE 2022
 
 Dispõe sobre a obrigatoriedade da comunicação de nascimentos sem identificação de paternidade à Defensoria Pública.
 
-Façosaberquea ASSEMBLEIA LEGISLATIVA DO ESTADO DE Roja.ALMA aprovou,o Governador do Estado de Roraima, nos termos do $ 4' do art. 43 da Constituição Estadual, sancionou, e eu, Soldado Sampaio, Presidente da Assembleia Legislativa, nos termos do $ 8' do mesmo artigo, promulgo a seguinte lei:
+Faço saber que a ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA aprovou, o Governador do Estado de Roraima, nos termos do § 4° do art. 43 da Constituição Estadual, sancionou, e eu, Soldado Sampaio, Presidente da Assembleia Legislativa, nos termos do § 8° do mesmo artigo, promulgo a seguinte lei:
 
-Art. I' Os oíliciais de registro civil das pessoasnaturais do Estado ficam obrigados a remeter, mensalmente, ao núcleo da Defensoria Pública e Ministério Público existente em sua circunscrição relação, por escrito, dos registros de nascimento lavrados em seus cartórios em que não conste a identificação de patemidade. $ 1' A relação deve conter todos os dados informados no ato do registro de nascimento, inclusive o endereço da mãe do recém-nascido, seu número de telefone, caso o possua, o nome e o endereço do suposto pai, se este tiver sido indicado pela genitora na ocasião da lavratura do registro. $ 2' Será informado, na lavratura de tais registros, que a genitora tem o direito de indicação do supostopai, na fomla do dispostono art. 2' da Lei Federaln. 8.560, de 29 de dezembrode 1992, e que a paternidadepoderá ser reconhecidacoercitivamentepor meio de Ação de Investigação de Patemidade, a qual, em caso de hipossuHiciênciaeconómica, poderá ser proposta pela Defensoria Pública, assegurandoa concessãodos benefícios dajustiça gratuita.
+**Art. 1º** Os oficiais de registro civil das pessoas naturais do Estado ficam obrigados a remeter, mensalmente, ao núcleo da Defensoria Pública e Ministério Público existente em sua circunscrição relação, por escrito, dos registros de nascimento lavrados em seus cartórios em que não conste a identificação de paternidade.
 
-Art. 2' Esta lei entra em vigor na data de sua publicação.
+**§ 1º** A relação deve conter todos os dados informados no ato do registro de nascimento, inclusive o endereço da mãe do recém-nascido, seu número de telefone, caso o possua, o nome e o endereço do suposto pai, se este tiver sido indicado pela genitora na ocasião da lavratura do registro.
 
-Palácio Antânio Marfins, 14 de dezembro de 2022
+**§ 2°** Será informado, na lavratura de tais registros, que a genitora tem o direito de indicação do suposto pai, na forma do disposto no art. 2° da Lei Federal n. 8.560, de 29 de dezembro de 1992, e que a paternidade poderá ser reconhecida coercitivamente por meio de Ação de Investigação de Paternidade, a qual, em caso de hipossuficiência econômica, poderá ser proposta pela Defensoria Pública, assegurando a concessão dos benefícios da justiça gratuita.
 
-Praçado CentroCívico, 202-- Centro CEP 69301-380-- Boa Vista -- Roraima Brasil. Fone(95) 4009-5500/5501 ALE-RR na internet: httos://al.rr.leq.bt/.
+**Art. 2°** Esta lei entra em vigor na data de sua publicação.
+
+Palácio Antônio Martins, 14 de dezembro de 2022.
+
+SOLDADO SAMPAIO
+
+Presidente da Assembleia Aegislativa do Estado de Roraima
+
+Praça do Centro Cívico, 202 - Centro - CEP 69301-380 - Boa Vista - Roraima - Brasil. Fone (95) 4009-5500/5501. ALE-RR na internet: https://al.rr.leg.br/.

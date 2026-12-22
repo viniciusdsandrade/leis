@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 880, de 14 de dezembro de 2012
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 ::•:: •tt^jMffltà'' mm w-kz-mb16:13 001035 2/3
 
 "Amazônia: Patrimônio dos Brasileiros'

@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 120, de 30 de maio de 2007
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 LEI COMPLEMENTAR N°12O DE 30 DE MAIO DE 2007
 
 '^Altera os dispositivos da Lei Complementar n° 091, de 10 de novembro de 2005, que dispõe sobre a criação da Universidade Estadual de LJ-I CO tí? Roraima - UERR, e regula as CSZi

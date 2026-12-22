@@ -13,28 +13,38 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 1.909, de 27 de dezembro de 2023
 
-27/12/2023,13:32 SEI/GRR - 11236378 - Lei Ordinária
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Estado de Roraima 'An,tazõnia: património dos brasileiros"
+27/12/2023, 13:32 SEI/GRR - 11236378 - Lei Ordinária
 
-LEI N' 1.909, DE 27 DE DEZEMBRO DE 2023
+Estado de Roraima
 
-Altera a Lei n' 1.666, de 8 de abril de 2022, que dispõe sobre a extinção da Companhia Energética de Roraima -- CERR.
+"Amazônia: patrimônio dos brasileiros"
 
-O GOVEliNADOR DO ESTADO DE RORAIMA Faço saber que a Assembleia Legislativa aprovou e eu sanciono a seguinte Lei
+LEI N° 1.909, DE 27 DE DEZEMBRO DE 2023.
 
-Art. I' O art. 2' da Lei n' 1.666, de 8 de abril de 2022, passaa vigorar com a seguinte redação
+Altera a Lei n° 1.666, de 8 de abril de 2022, que dispõe sobre a extinção da Companhia Energética de Roraima - CERR.
 
-Art. 2' O processo de extinção da Companhia Energética de Roraima -- CERR iniciar-se-á com a sua liquidação e vigorará até 31 de dezembro de 2024. (NR)
+O GOVERNADOR DO ESTADO DE RORAIMA:
 
-Art. 2' Esta Lei entra em vigor na data de sua publicação, com efeitos retroativos a I' de novembro de 2023.
+Faço saber que a Assembleia Legislativa aprovou e eu sanciono a seguinte Lei:
 
-Palácio Senador Hélio Campos/RR, 27 de dezembro de 2023
+**Art. 1°** O art. 2º da Lei n° 1.666, de 8 de abril de 2022, passa a vigorar com a seguinte redação:
 
-Üassinatura eletrânicaÕ ANTONIO DENARIUM Govemador do Estado de Roraima
+**Art. 2°** O processo de extinção da Companhia Energética de Roraima - CERR iniciar-se-á com a sua liquidação e vigorará até 31 de dezembro de 2024. (NR)
 
-Documento assinadoeletronicamente por Antonio Denarium, Governador do Estado de Roraima, em 27/12/2023, às 12:43, confomle Art. 5', Xlll, "b", do Decreto N' 27.971-E/2019
+**Art. 2º** Esta Lei entra em vigor na data de sua publicação, com efeitos retroativos a 1° de novembro de 2023.
 
-A autenticidade do documento pode ser conferida no endereço1lUlz$;ZZ$S!:rego)!:bdaillçl11jcar informando o código veriHlcador ll 005513 e o código CRCB18F7F47.
+Palácio Senador Hélio Campos/RR, 27 de dezembro de 2023.
+
+(assinatura eletrônica) ANTONIO DENARIUM
+
+Governador do Estado de Roraima
+
+sei. Documento assinado eletronicamente por Antonio Denarium, Governador do Estado de assinatura Roraima, em 27/12/2023, às 12:43, conforme Art. 5º, XIII, "'", do Decreto N° 27.971-E/2019. eletrônica
+
+A autenticidade do documento pode ser conferida no endereço https://sei.rr.gov.br/autenticar informando o código verificador 11005513 e o código CRC B18F7F47.
 
 13101.0003325/2023.06 11236378v3
+
+https://soi.rr.gov.br/selicontrolador.php?acac=documento\_Imprimir\_web&acao\_origem=arvore\_visualizardic\_documento=1241/415 intra siste... 1/1

@@ -13,140 +13,186 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.276, de 13 de novembro de 2025
 
-Estado de Roraima 'Átncizõtlia: patrimâtlio dos brasileiros"
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI N' 2.276,DE 13DE NOVEMBRO DE 2025
+LEI N° 2.276, DE 13 DE NOVEMBRO DE 2025.
 
-Institui no estado de Roraima o Estatuto da Pesa.oacona Obesidade, e dá outrasprovidências.
+Institui no estado de Roraima o Estatuto da Pessoa com Obesidade, e dá outras providências.
 
-O GOVERNADORDOESTADODE RORAIMA: Faço saber que a Assembleia Legislativa aprovou e eu sanciono a seguinte Lei
+O GOVERNADOR DO ESTADO DE RORAIMA:
 
-CAPITULOI DASDISPOSIÇÕESGERAIS
+Faço saber que a Assembleia Legislativa aprovou e eu sanciono a seguinte Lei:
 
-,.... - , Art. I' Fica instituído, no âmbito do estado de Roraima, o Estatuto da Pessoa com Obesidade,destinado à promoção da inclusão, dos direitos, da nrotecão à saúde tratamento mH . 'J ' assistência social e inserção no mercado de trabalho. ' '' '''' ' "---, -u'u--v"'-' "u"'Íuauv,
+#### CAPÍTULO I DAS DISPOSIÇÕES GERAIS
 
-:E: àÊ$1Êlg:lEÜÜRE Çl:i pessoa com obes dado seu direito à v.' 1. r público, da sociedade, da família e da comunidade, assegurarà trabalho, cidadania, liberdade e dignidade. uae, anmentaçao adequada, educação,cultura, esporte, laser,
+**Art. 1º** Fica instituído, no âmbito do estado de Roraima, o Estatuto da Pessoa com Obesidade, destinado à promoção da inclusão, dos direitos, da proteção à saúde, tratamento adequado, assistência social e inserção no mercado de trabalho.
 
-nrccooceito viojênci a 4' Nenhuma pessoa com obesidade será objeto de negligênc;ia, discriminação, atentado aos seus direitos. uc ou opressão, Hcando assegurada a punição, na fomna de lei, de todo
+**Art. 2º** As pessoas com obesidade gozam de todos os direitos fundamentais inerentes à pessoa humana, sem prejuízo da proteção integral de que trata esta lei, sendo-lhes asseguradas, por lei ou outros meios, todas as oportunidades e facilidades para preservação de sua saúde fisica e mental e seu aperfeiçoamento pessoal, intelectual, espiritual e social.
 
-. Parágrafo único. É dever de todos evitar a ameaçaou violação aos direitos da nCSSOâcom Obesidade,ficando estabelecido ser uma doença e não apenas uma questão de estética -- r""-- vv--
+**Art. 3°** É dever do poder público, da sociedade, da família e da comunidade, assegurar à pessoa com obesidade seu direito à vida, saúde, alimentação adequada, educação, cultura, esporte, lazer, trabalho, cidadania, liberdade e dignidade.
 
-CAPI'l'ULOll DO DIREITO À LIBERDADE, AO RESPEITOE À DIGNIDADE
+**Art. 4º** Nenhuma pessoa com obesidade será objeto de negligência, discriminação, preconceito, violência, crueldade ou opressão, ficando assegurada a punição, na forma de lei, de todo atentado aos seus direitos.
 
-]iberdade o respeito e a ';-nidad,do.Poder Público e da sociedade assegurar à pessoa com obesidade a sociais, garantidos na leglslauuauç' como pessoaHumana e sugeito de direitos civis, políticos, individuais e
+**Parágrafo único.** É dever de todos evitar a ameaça ou violação aos direitos da pessoa com obesidade, ficando estabelecido ser uma doença e não apenas uma questão de estética.
 
-$ 1' O direito à liberdade compreende, entre outros, os seguintes aspect.os:
+#### CAPÍTULO II DO DIREITO À LIBERDADE, AO RESPEITO E À DIGNIDADE
 
-ressalvadasas restrições legde;de ir e vir, de pemtanecer nos logradouros públicos e espetçoscomunitários, 11- opinião e expressão; 111 - crença e culto religioso;
+**Art. 5º** É dever do Poder Público e da sociedade assegurar à pessoa com obesidade a liberdade, o respeito e a dignidade, como pessoa humana e sujeito de direitos civis, políticos, individuais e sociais, garantidos na legislação.
 
-IV - prática de esportcs e de lazer adequadosàs suas condições físicas, resguardadaa sua integridade;
+§ 1°0 direito à liberdade compreende, entre outros, os seguintes aspectos:
+
+I - faculdade de ir e vir, de permanecer nos logradouros públicos e espaços comunitários, ressalvadas as restrições legais;
+
+Il - opinião e expressão;
+
+III - crença e culto religioso;
+
+IV - prática de esportes e de lazer adequados às suas condições fisicas, resguardada a sua integridade;
 
 V - participação na vida familiar e comunitária;
 
-VI - participação na vida política, na fomaa da lei. g 2' O direito à dignidadeconsistena inviolabilidade da integridadefísica, psíquicae moral, abrangendo a preservação da imagem, da identidade, da autonomia, de valores e crenças.
+VI - participação na vida política, na forma da lei.
 
-CAPÍTULOlll DO ACESSO UNIVERSAL E IGUALITÁRIO À SAÚDE
+**§ 2°** O direito à dignidade consiste na inviolabilidade da integridade física, psíquica e moral, abrangendo a preservação da imagem, da identidade, da autonomia, de valores e crenças.
 
-Art. 6' Fica assegurada atençãointegral à pessoacom obesidade,por intermédiodo Sistema Unico de Saúde - SUS, garantindo-lhe o acessouniversal e igualitário, em conjunto articulado e contínuo das ações e serviços para a prevenção, promoção, proteção e recuperação da saúde, incluindo atenção especial às doenças que afetam comumente as pessoas com obesidade.
+#### CAPÍTULO III DO ACESSO UNIVERSAL E IGUALITÁRIO À SAÚDE
 
-**Parágrafo único.** Os consultórios, clínicas, ambulatórios e hospitais .garantirão acessibilidade e prioridade de atendimento às pessoas com obesidade que tenham mobilidade reduzida.
+**Art. 6º** Fica assegurada a atenção integral à pessoa com obesidade, por intermédio do Sistema Único de Saúde - SUS, garantindo-lhe o acesso universal e igualitário, em conjunto articulado e contínuo das ações e serviços para a prevenção, promoção, proteção e recuperação da saúde, incluindo atenção especial às doenças que afetam comumente as pessoas com obesidade.
 
-CAPITULOIV DAEDUCAÇÃO,ESPORTEELAZER
+**Parágrafo único.** Os consultórios, clínicas, ambulatórios e hospitais garantirão acessibilidade e prioridade de atendimento às pessoas com obesidade que tenham mobilidade reduzida.
 
-Art. 7' As pessoas com obesidade têm direito à educação, esporte e lazer, acesso a espetáculos, produtos e serviços que respeitem sua condição.
+#### CAPÍTULO IV DA EDUCAÇÃO, ESPORTE E LAZER
+
+**Art. 7º** As pessoas com obesidade têm direito à educação, esporte e lazer, acesso a espetáculos, produtos e serviços que respeitem sua condição.
 
 **Parágrafo único.** Será instituído programa escolar de ensino que abrangerá todos os alunos, em especial aqueles com sobrepeso e obesidade, visando promover ações educativas voltadas à nutrição e segurança.
 
-CAPITULOV DOSASSENTOSESPECIAIS
+#### CAPÍTULO V DOS ASSENTOS ESPECIAIS
 
-Art. 8' Fica assegurado, no transporte intemlunicipal de passageiros, o direito a assentos com dimensão,resistência e conforto compatíveis em áreas identificadas visualmente.
+**Art. 8º** Fica assegurado, no transporte intermunicipal de passageiros, o direito a assentos com dimensão, resistência e conforto compatíveis em áreas identificadas visualmente.
 
-**Parágrafo único.** Ficam assegurados os assentos dispostos no caput deste artigo, também em escolaspúblicas e privadas, casasde show, cinema, teatro, bares e restaurantes,praças de alimentação, faculdades e demais instituições de ensino técnico e superior.
+**Parágrafo único.** Ficam assegurados os assentos dispostos no caput deste artigo, também em escolas públicas e privadas, casas de show, cinema, teatro, bares e restaurantes, praças de alimentação, faculdades e demais instituições de ensino técnico e superior.
 
-Art. 9' Fica assegurado à pessoa com obesidade a entrada altemativa em transporte intermunicipal de passageiros, sem necessidade de submeter-se à matracaou roleta. Parágrafoúnico. Fica vetada a cobrançade duas passagenspara a pessoaobesaem qualquer tipo de modal que desempenha atividade de transporte intemtunicipal de passageiros.
+**Art. 9°** Fica assegurado à pessoa com obesidade a entrada alternativa em transporte intermunicipal de passageiros, sem necessidade de submeter-se à catraca ou roleta.
 
-CAPITULOVI DA PROFISSIONALIZAÇÃO E DO TRABALHO
+**Parágrafo único.** Fica vetada a cobrança de duas passagens para a pessoa obesa em qualquer tipo de modal que desempenha atividade de transporte intermunicipal de passageiros.
 
-**Art. 10.** É vedada a prática de qualquer ato discriminatório para efeito de acessoou manutenção de relação de trabalho por motivo de obesidade.
+#### CAPÍTULO VI DA PROFISSIONALIZAÇÃO E DO TRABALHO
+
+**Art. 10.** É vedada a prática de qualquer ato discriminatório para efeito de acesso ou manutenção de relação de trabalho por motivo de obesidade.
 
 **Parágrafo único.** Salvo os casos em que a natureza do cargo exigir, é vedada a previsão de restrições por motivo de obesidade para a participação de candidato em concurso público.
 
-**Art. 11.** Serão criados, estimulados e comentados programas de:
+**Art. 11.** Serão criados, estimulados e fomentados programas de:
 
-1 - profissionalização especializada para a pessoa com obesidade, aproveitando seus potenciais e habilidades para atividades regulares e remuneradas;
+I - profissionalização especializada para a pessoa com obesidade, aproveitando seus potenciais e habilidades para atividades regulares e remuneradas;
 
-11- estímulo às empresasprivadas para admissão de pessoacom obesidade; llT - ações educativas e de promoção à saúdeno trabalho.
+II - estímulo às empresas privadas para admissão de pessoa com obesidade;
 
-CAPÍTULOVlr DA ASSISTÊNCIAE GARANTIA DE DIREITOS
+III - ações educativas e de promoção à saúde no trabalho.
 
-**Art. 12.** Os serviços, programas, proJetose os beneHlciospúblicos de assistência social à pesa(lacom obesidadee sua família têm como objetivo a garantia da .segurança,da habilitação e da reabilitação,do desenvolvimentoe manutençãoda autonomiae da convivênciafamiliar e comunitária. para a promoção do acessoa direitos e da plena participação social.
+#### CAPÍTULO VII DA ASSISTÊNCIA E GARANTIA DE DIREITOS
 
-... $ 1' A assistência social à pessoacom obesidade, nos termos do capuzdeste artigo, deve envolver um conjunto articulado de serviços no âmbito da Proteção Social Básica e -daProteção Social Especi.al,ofertados pelo Sistema tJnico de Assistência Social, para a garantia de direitos fundamentais no enfrentamento de situações de vulnerabilidade e de risco g2'VETADO
+**Art. 12.** Os serviços, programas, projetos e os benefícios públicos de assistência social à pessoa com obesidade e sua família têm como objetivo a garantia da segurança, da habilitação e da reabilitação, do desenvolvimento e manutenção da autonomia e da convivência familiar e comunitária, para a promoção do acesso a direitos e da plena participação social.
 
-Art 13 viva nn
+**§ 1º** A assistência social à pessoa com obesidade, nos termos do caput deste artigo, deve envolver um conjunto articulado de serviços no âmbito da Proteção Social Básica e da Proteção Social Especial, ofertados pelo Sistema Unico de Assistência Social, para a garantia de direitos fundamentais no enfrentamento de situações de vulnerabilidade e de risco.
 
-**Art. 14.** Os bares, restaurantes e lanchonetes, estabelecidos no estado de Roraima. deverão colocar em seu cardápio o valor aproximado das calorias presentesnos alimentos comercializados. de forma visível e compreensível ao consumidor. ' "'"''' ''''''''''''---
+**§ 2°** VETADO.
 
-públicas e privadas do estado de Roraima. a comercialização de alimentos ultraproces-gadosnas escolas
+**Art. 13.** VETADO.
 
-**Parágrafo único.** Entendem-se como alimentos ultraprocessados, os seg:uintesitens 1- biscoitos recheados; 11- bolachas doces e salgadas;
+**Art. 14.** Os bares, restaurantes e lanchonetes, estabelecidos no estado de Roraima, deverão colocar em seu cardápio o valor aproximado das calorias presentes nos alimentos comercializados, de forma visível e compreensível ao consumidor.
 
-llT - sorvetes industrializados;
+**Art. 15.** Fica proibida a comercialização de alimentos ultraprocessados nas escolas públicas e privadas do estado de Roraima.
+
+**Parágrafo único.** Entendem-se como alimentos ultraprocessados, os seguintes itens:
+
+I - biscoitos recheados;
+
+II - bolachas doces e salgadas;
+
+Ill - sorvetes industrializados;
 
 IV - balas e guloseimas;
 
-V - cereais açucarados e banal de cereais industrializadas;
+V - cereais açucarados e barras de cereais industrializadas;
 
 VI - bolos;
 
-Vll - sopas industrializadas;
+VII - sopas industrializadas;
 
-Vlll - refrescos, refrigerantes e bebidas tipo néctar;
+VIII - refrescos, refrigerantes e bebidas tipo néctar;
 
 IX - iogurtes e bebidas lácteas, adoçadas e aromatizadas;
 
 X - embutidos;
 
-XI - produtos panificados
+XI - produtos panificados.
 
-CAPÍTULOVlll DAS MEDIDAS ESPECÍFICAS DE PROTEÇÃO
+#### CAPÍTULO VIII DAS MEDIDAS ESPECÍFICAS DE PROTEÇÃO
 
-**Art. 16.** As medidas de proteção à pessoa com obesidadeprevistas nesta lei poderão ser aplicadas, isolada ou cumulativamente, e levarão em conta a preservação da saúde, da qualidade de vida, os ülns sociais a que se destinam e o fortalecimento dos vínculos familiares e comunitários.
+**Art. 16.** As medidas de proteção à pessoa com obesidade previstas nesta lei poderão ser aplicadas, isolada ou cumulativamente, e levarão em conta a preservação da saúde, da qualidade de vida, os fins sociais a que se destinam e o fortalecimento dos vínculos familiares e comunitários.
 
-CApÍTULOIX DO TRATAMENTO E PROMOÇÃO Ã SAÚDE
+#### CAPÍTULO IX DO TRATAMENTO E PROMOÇÃO À SAÚDE
 
-**Art. 17.** As unidades de saúde do estado de Roraima que desenvolvam programas de prevenção, tratamento e combate à obesidade observarão os seguintes princípios: 1 - manutenção de grupos de apoio; 11- atendimento regular para tratamentos de longo prazo; 111- promoção da saúde através de novos hábitos alimentares;
+**Art. 17.** As unidades de saúde do estado de Roraima que desenvolvam programas de prevenção, tratamento e combate à obesidade observarão os seguintes princípios:
+
+I - manutenção de grupos de apoio;
+
+II - atendimento regular para tratamentos de longo prazo;
+
+III - promoção da saúde através de novos hábitos alimentares;
 
 IV - observância das terapias de saúde em conjunto com atividades físicas adequadas.
 
-CAPITULOX DA INCLUSÃO, ACESSIBILIDADE E SANÇÕES PREVISTAS
+#### CAPÍTULO X DA INCLUSÃO, ACESSIBILIDADE E SANÇÕES PREVISTAS
 
-**Art. 18.** Os hospitais públicos e privados e as unidades de atendimento emergencial ficam obrigados a disponibilizar: 1 - rampas de acesso; 11- avental de tamanho próprio para pessoa com obesidade; 111- balança especial;
+**Art. 18.** Os hospitais públicos e privados e as unidades de atendimento emergencial ficam obrigados a disponibilizar:
+
+I - rampas de acesso;
+
+II - avental de tamanho próprio para pessoa com obesidade;
+
+III - balança especial;
 
 IV - cadeiras de rodas específicas e reforçadas;
 
 V - macas próprias para transporte de pacientes obesos;
 
-VI - material de acesso venoso profundo especial para obesos
+VI - material de acesso venoso profundo especial para obesos;
 
-Vll - esHlgmomanâmetro especial para obesos.
+VII - esfigmomanômetro especial para obesos.
 
 **Parágrafo único.** O disposto neste artigo aplicar-se-á aos laboratórios que utilizem, em sua rotina diária, os equipamentos elencados.
 
-**Art. 19.** O descumprimento da presente lei acanetará: 1 - notiHlcaçãoexpedida por órgão competente para adequaçãoem 45 (quarenta e cinco) dias; 11- multa de até 1.000 UFERR (unidade fiscal de Roraima)
+**Art. 19.** O descumprimento da presente lei acarretará:
 
-CAPITULOXI DAS DISPOSIÇÕESFINAIS
+I - notificação expedida por órgão competente para adequação em 45 (quarenta e cinco) dias;
 
-**Art. 20.** As medidas de proteção à pessoa com obesidade são aplicáveis sempre que os direitos reconhecidos nesta lei forem ameaçadosou violados: 1- por ação ou omissão da sociedade ou do Estado; 11- por falta, omissão ou abuso da família, curador ou entidade de atendimento; 111- em razão de sua condição pessoal.
+II - multa de até 1.000 UFERR (unidade fiscal de Roraima)
 
-**Art. 21** . Esta Lei entra em vigor na data de sua publicação
+#### CAPÍTULO XI DAS DISPOSIÇÕES FINAIS
 
-Palácio Senador Hélio Campos/RR, 13 de novembro de 2025
+**Art. 20.** As medidas de proteção à pessoa com obesidade são aplicáveis sempre que os direitos reconhecidos nesta lei forem ameaçados ou violados:
 
-(üssinatu«a eletrânica) ANTONIO DENARIUM Governador do Estado de Roraima
+1 - por ação ou omissão da sociedade ou do Estado;
 
-Documento assinadoeletronicamente por Antonío Denarium, Governador do Estado de Roraíma, em 13/11/2025,às 10:54,conformeArt. 5', XllT, "b", do Decrei:oN' 27.971- E/2019
+II - por falta, omissão ou abuso da família, curador ou entidade de atendimento;
 
-A autenticidade do documento pode ser conferida no endereço1[U[[s;Zlj$Ê!:iLgQSc:!211zja!!!Ê!!!!çê]] informando o código verií]cador ] 1)880143 e o código CRC52182763. '
+III - em razão de sua condição pessoal.
+
+**Art. 21.** Esta Lei entra em vigor na data de sua publicação.
+
+Palácio Senador Hélio Campos/RR, 13 de novembro de 2025.
+
+(assinatura eletrônica) ANTONIO DENARIUM
+
+Governador do Estado de Roraima
+
+sei! 8 Documento assinado eletronicamente por Antonio Denarium, Governador do Estado de
+
+Roraima, em 13/11/2025, às 10:54, conforme Art. 5°, XIII, "b", do Decreto N° 27.971- assinatura eletrônica E/2019.
+
+A autenticidade do documento pode ser conferida no endereço https://sei.r.gov.br/autenticar informando o código verificador 19880143 e o código 2 CRC 52182763.
 
 13101.0002974/2025.43 20101492v3

@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 202, de 23 de janeiro de 2013
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 RSSB8LE1R LEfilSLfiTIUa / R08MHR 2WAH-2813 11:26 680882 2/2
 
 GOVERNO DE RORAIMA

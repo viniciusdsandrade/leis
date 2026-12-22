@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 199, de 21 de maio de 1998
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 LEI N° 199 DE 21 DE MAIO DE 1998
 
 "Proíbe aos Titulares de Secretarias de

@@ -13,32 +13,50 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.123, de 07 de março de 2025
 
-Estado de Roraima "Amazânia: património dos brasileiros"
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI Ne 2.123, DE 7 DE MARÇO DE 2025
+Estado de Roraima
 
-Dispõe sobre a inclusão da informação sobre a condição de portador de diabetes nos documento:s pessoais emitidos no estado de Roraima.
+"Amazônia: patrimônio dos brasileiros"
 
-O GOVERNADORDO ESTADO DERORAIMA: Faço saber que a Assembleia Legislativa aprovou e eu sanciono a seguinte Lei:
+LEI Nº 2.123, DE 7 DE MARÇO DE 2025.
 
-Art. lo Esta Lei dispõe sobre a opção de inclusão da inl:ormação sobro a condição de portador de diabetes nos documentos pessoais emitidos no estado dê Roraima.
+Dispõe sobre a inclusão da informação sobre a condição de portador de diabetes nos documentos pessoais emitidos no estado de Roraima.
 
-Art. 2e Fica determinado que os documentos pessoiais emitidos nQ Estado deverão conter impresso no campo observações, mediante solicitação d.6 titular, informação sobre a condição de portador de diabetes.
+O GOVERNADOR DO ESTADO DE RORAIMA: Faço saber que a Assembleia Legislativa aprovou e eu sanciono a seguinte Lei:
 
-$ 1e Os documentos pessoais abrangidos por esta Lei s;ão
+**Art. 1º** Esta Lei dispõe sobre a opção de inclusão da informação sobre a condição de portador de diabetes nos documentos pessoais emitidos no estado de Roraima.
 
-1- documento de identidade do tipo RG, emitido pela sl:sP - Secretaria de Estado e Segurança Públicade Roraima; iig
+**Art. 2º** Fica determinado que os documentos pessoais emitidos no Estado deverão conter impresso no campo observações, mediante solicitação do titular, informação sobre a condição de portador de diabetes.
 
-11- documento emitido pelo Departamento de Trânsito Estadual para autorização de condução de vekulo; e
+**§ 1º** Os documentos pessoais abrangidos por esta Lei são:
 
-- carteiras de identificação profissional
+1 - documento de identidade do tipo RG, emitido pela SESP - Secretaria de Estado e Segurança Pública de Roraima;
 
-$ 2P Para a inclusão da informação, o portador de cJiabetes deverá apresentar laudo/atestado médico que comprove sua condição.
+II - documento emitido pelo Departamento de Trânsito Estadual para autorização de condução de veículo; e
 
-**Art. 39** Esta Lei entra em vigor noventadias após a data de sua publicação
+III - carteiras de identificação profissional.
 
-PalácioSenador HélioCampos/RR, 7 de março de 2025
+**§ 2º** Para a inclusão da informação, o portador de diabetes deverá apresentar laudo/atestado médico que comprove sua condição.
 
-(assinatura eletrânica)
+**Art. 3º** Esta Lei entra em vigor noventa dias após a data de sua publicação.
 
-Lai C>r({lnãflaC:A$Â CIVl{./O/\T{./LEGl$i.ÂTIVO 18$3372 $E1 13101 .ÜDt)0362;:2(}2$.15/ PÇI
+Palácio Senador Hélio Campos/RR, 7 de março de 2025.
+
+(assinatura eletrônica)
+
+Lei Ordinaria CASA CIVIL/DATL LEGISLATIVO 16583725 SEI 13101.0000362/2025.16/ pg. 1
+
+ANTONIO DENARIUM
+
+Governador do Estado de Roraima
+
+sei! Documento assinado eletronicamente por Antonio
+
+Denarium, Governador do Estado de Roraima, em 07/03/2025, às assinatura eletrónica 16:35, conforme Art. 5º, XIII, "b", do Decreto Nº 27.971-E/2019.
+
+A autenticidade do documento pode ser conferida no endereço https://sei.rr.gov.br/autenticar informando o código 2 verificador 16560605 e o código CRC E334D636.
+
+13101.0000362/2025.16 16583725v2
+
+Lei Ordinária CASA CIVIL/DATL/LEGISLATIVO 16583725 SEI 13101.0000362/2025.16 pg.2

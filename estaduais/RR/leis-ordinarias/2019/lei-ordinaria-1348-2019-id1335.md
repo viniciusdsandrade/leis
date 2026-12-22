@@ -13,34 +13,50 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 1.348, de 08 de novembro de 2019
 
-ASSE .:N,IJ]LEIA T.E(ilH rvA [)o ESTAI )(.} L)E R{)RAiMA U Hra81lCil- LEGly AílVn DE RORA10qA
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Lt:t N" 1.348,Dt} 8 [)E NOVENAtiRO DE 2019
+ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA
 
-l)impõe sobre a inclusão dc dados na Carteira de Identidade emitida pelo Estado de Roraima e dá outras providências.
+"Amazônia: Patrimônio dos Braaiciros" ASSEMDLEW LECISI ATIVA DE RORAIMA
 
-0 PRESll)};NTE DA ASSEMBLEIA Ll:(;lSLATIVA Do ESTADO Dt; 1{0RJ\UNIA promulga
+LEIN" 1.348, DE 8 DE NOVEMBRO DE 2019
 
-Art. 1" 0 órgão est'adualresponsável pela emissão dil Cédula de Identidade liça obrigado :t lcjuir, desde qtle o intcrcssndo solicite e apresente o respectivo documento coinpi'obatóriu, o tipo sõnguineo, a disÍ>osiçãode doar órgãos ein çilso de morte c condições pai'ticularcs de saúde cuja divulgação possilçonrrlbuir par'allrcscrx'arit saúde ou alé incsmo salvar a vida do tituku
+Dispõe sobre a inclusão de dados na Carteira de Identidade emitida pelo Estado de Roraima e dá outras providências.
 
-\rt. 2' Qualquer cidadão poderá re(querer à autoridade public'a responsável pela emissão da Cédula de Idcntiditde o registra, no respectivo docurticnlo pessoal de identificação, clo númei'o e, .sc for o casa. da data dc vnliditde dos seguintes documentos 1- CarteiroNitçionitlde l [al)i]itação - CNH 11- Título dc Eleitor
+O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA promulga:
 
-111- Cartão de identidade do Contribuinte do ]n\posto dc atenda
+**Art. 1º** O órgão estadual responsável pela emissão da Cédula de Identidade fica obrigado a incluir, desde que o interessado solicite e apresente o respectivo documento comprobatório, o tipo sanguineo, a disposição de doar órgãos em caso de morte e condições particulares de saúde cuja divulgação possa contribuir para preservar a saúde ou até mesmo salvar a vida do titular.
 
-IV - Idcntidiide l;uncional ou Carteinl l:unciünal
+**Art. 2°** Qualquer cidadão poderá requerer à autoridade pública responsável pela emissão da Cédula de Identidade o registro, no respectivo documento pessoal de identificação, do número e, se for o caso, da data de validade dos seguintes documentos:
 
-V - Certificado Militar - CAM VJ - de tbrrna resumida: & comarca: o cartório, o livra. a Folha número do registro de nsctrnento:
+1 - Carteira Nacional de Habilitação - CNH;
 
-Vll - Número de Identificação Sacia NIS Vr[[ - Programa de ]ntegr'anão Sociü] -- ]'jS
+I1 - Titulo de Eleitor;
 
-[X - Progrimla de Formação do ]'itlrimânio do Ser\ idos - PESEI'; e
+III - Cartão de Identidade do Contribuinte do Imposto de Renda:
 
-X - Carteira de Trabalho e Previtlênciu Social -- CTPS Art, 3' Q órgão dç (lue trata o art.]' deve liinter,em local visível c de láçil acesso ao pública, cópia da l)rcscnte Lei.
+IV - Identidade Funcional ou Carleira Funcional;
 
-Art. 4" Esta Lei entrae vigor na datit de sua publicação
+V - Certificado Militar - CAM;
 
-8 de novembro clc 20 19
+VI - de forma resumida, a comarca, o cartório, o livro, a folha e o número do registro de nascimento:
 
-Dcputadc] Presidenteda Assem
+VII - Número de Identificação Social - NIS;
 
-Praça do Cer)uo Cívico. ?0 CeDEra -- Forte (95) 36123-]395 -- Tejefiu(95) 3f)23-3623 CEP: 69.300.00t} -- l}oa Visa RQruima - Brasil -- ALE-RR na internet: wwlv.al.rr.gu\ .br
+VIII - Programa de Integração Social - PIS:
+
+IX - Programa de Formação do Patrimônio do Servidor - PASEP; e
+
+X - Carteira de Trabalho e Previdência Social - CTPS.
+
+**Art. 3º** O órgão de que trata o art. 1° deve manter, em local visível e de fácil acesso ao público, cópia da presente Lei.
+
+**Art. 4°** Esta Lei entra em vigor na data de sua publicação.
+
+Palácio Antônio Augusto Martins, 8 de novembro de 2019.
+
+Deputado Estadual\*
+
+Presidente da Assembleia Legislava do Estado de Roraima
+
+Praça do Centro Civico, 202 - Centro - Fone (95) 3623-1395 - Telefax (95) 3623-3623 CEP: 69.300-000 - Boa Vista - Roraima Brasil - ALE-RR na internet: www.al.rr.gov.br

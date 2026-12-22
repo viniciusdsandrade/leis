@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 450, de 12 de julho de 2004
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 "AMAZÔNIAt PATRIMÔNIO DOS BRASILEIROS"
 
 LEI N° 450 DE 12 DE JULHO DE 2004.

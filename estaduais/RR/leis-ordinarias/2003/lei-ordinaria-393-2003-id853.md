@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 393, de 28 de agosto de 2003
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 o£ ^ lÀ.---^
 
 GOVERNO DE RORAIMA "AMAZÔNIA: PATRIMÔNIO DOS BRASIIEIROS"

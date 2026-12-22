@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 142, de 29 de dezembro de 2008
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 PP"
 
 LEI COMPLEMENTAR N° 14 2 DE 2 9 DE DEZEMBRO DE 2008.

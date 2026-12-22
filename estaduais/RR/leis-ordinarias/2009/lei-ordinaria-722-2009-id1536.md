@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 722, de 06 de julho de 2009
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 LEI N° 722 DE 6 DE JULHO DE 2009.
 
 "Dispõe sobre a criação dos cargos em comissão § Secretaria de Estado do Índio - SEI, para Direção & Centro de Artesanato Indígena Ko'Go Damiana - Unida® Administrativa Desconcentrada, e dá outras providências^

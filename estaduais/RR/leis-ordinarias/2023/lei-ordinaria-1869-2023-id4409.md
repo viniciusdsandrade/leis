@@ -13,32 +13,48 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 1.869, de 02 de outubro de 2023
 
-Estado de Roraima "Amazânia: património dos brasileiros
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI N9 1.869, DE 2 DE OUTUBRO DE 2023
+Estado de Roraima
 
-Acrescenta alínea "d" ao inciso IV do art. 132 da Lei nç 59. de 28 de dezembro de 1993, que dispõe sobre o Sistema Tributário Estadual e dá outras providências.
+"Amazônia: patrimônio dos brasileiros"
 
-O GOVERNADORDO ESTADO DERORAIMA: Faço saber que a Assembleia Legislativa do Estado de Roraima aprovou e eu sanciono a seguinte Lei:
+LEI Nº 1.869, DE 2 DE OUTUBRO DE 2023.
 
-Art. IQ O inciso IV do art. 132 da Lei ne 59. de 28 de dezembrode 1993, passa a viger acrescido da seguinte alínea "d":
+Acrescenta alínea "d" ao inciso IV do art. 132 da Lei n° 59, de 28 de dezembro de 1993, que dispõe sobre o Sistema Tributário Estadual e dá outras providências.
 
-AÜ. 132. [...]
+O GOVERNADOR DO ESTADO DE RORAIMA:
 
-[v - [...]
+Faço saber que a Assembleia Legislativa do Estado de Roraima aprovou e eu sanciono a seguinte Lei:
 
-d) os solicitantes de certidões, declarações ou quaisquer outros documentos ou serviços necessáriosà transferência de domínio, a título gratuito, de imóveis rurais ou urbanos pertencentes ao Estadode Roraima, no âmbitode procedimentos de regularização fundiária. (AC)
+**Art. 1º** O inciso IV do art. 132 da Lei nº 59, de 28 de dezembro de 1993, passa a viger acrescido da seguinte alínea "d":
 
-Art. 2e Esta Lei entra em vigor na data de sua publicação
+**Art. 132.** I...]
 
-Palácio Senador Hélio Campos/RR, 2 de outubro de 2023
+N - [.] [...]
 
-(assinatura eletrânica) ANTONIO DENARIUM Governador do Estado de Roraima
+d) os solicitantes de certidões, declarações ou quaisquer utros documentos ou servicos necessários à transferência de domínio, a título gratuito, de imóveis rurais ou urbanos
 
-M Documento assinado eletronicamente por Antonio Denarium, Governador do Estado de Roraima, em 02/10/2023 as 18:49, conforme Art. 5e, Xlll, "b'', do Decreto NQ27.971-E/2019.
+procedimentos de regularização fundiária. (AC) 1...]
 
-:W-iã$ils:: A autenticidade do documento pode ser conferida no
+**Art. 2º** Esta Lei entra em vigor na data de sua publicação.
 
-Lei Ordinária CASA (:lVIL/DÂTL/LE(31SLÂTIV<)]02934õ4 SEt13]01.Q002818/2G23.11 /Pg.l
+Palácio Senador Hélio Campos/RR, 2 de outubro de 2023.
 
-Lei Ordinária CASA Civil/DATL/LEGISLATIVO 3ü2934(}4 SE113101.0002818/2G23.11 / Pg.2
+(assinatura eletrônica) ANTONIO DENARIUM
+
+Governador do Estado de Roraima
+
+sei! Documento assinado eletronicamente por Antonio
+
+Denarium, Governador do Estado de Roraima, em 02/10/2023, às 5sinatur eletronic 18:49, conforme Art. 5º, XIII, "b", do Decreto Nº 27.971-E/2019.
+
+A autenticidade do documento pode ser conferida no
+
+Lei Ordinária CASA CIVIL/DATL/LEGISLATIVO 10293404 SEI 13101.0002818/2023.11/ pg. 1
+
+endereço https://sei.rr.gov.br/autenticar informando o código verificador 10233689 e o código CRC 7F52A1F8.
+
+13101.0002818/2023.11 10293404v2
+
+Lei Ordinária CASA CIVIL/DATL/LEGISLATIVO 10293404 SEI 13101.0002818/2023.11/ pg. 2

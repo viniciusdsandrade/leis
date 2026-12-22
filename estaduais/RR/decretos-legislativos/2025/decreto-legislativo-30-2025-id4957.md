@@ -13,37 +13,43 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 30, de 06 de junho de 2025
 
-@ @ yX ASSEMBI.EiA i.EGisLATlvA DO ESTADO DE RORAÍMA @':'lÍI j31raíma
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-DECRETOLEGISLATIVO N.030/2025
+ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA I Roraima
 
-Concede a Comenda Orgulho de Roraima às pessoas queindica.
+DECRETO LEGISLATIVO N. 030/2025
 
-A ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIM.A faz saberque o Plenário aprovou e eu, presidente da Assembleia Legislativa, promulgo o seguinte decreto legislativo:
+Concede a Comenda Orgulho de Roraima às pessoas que indica.
 
-Art. I' Fica concedida a Comenda Orgulho de Roraima aos socorristas do Serviço de Atendimento Móvel de Urgência -- Samu abaixo indicados que, pela sua dedicaçãoao próximo, à procissão,ao serviço público e atuação no estado de Roraima, se tomaram símbolo preferencial para a população:
+A ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA faz saber que o Plenário aprovou e eu, presidente da Assembleia Legislativa, promulgo o seguinte decreto legislativo:
 
-1 - Aléx Junior Augusto Duarte; 11- Amanda Paresde Oliveira; 111- Andréa Ferreiro Soares Fernandes;
+**Art. 1°** Fica concedida a Comenda Orgulho de Roraima aos socorristas do Serviço de Atendimento Móvel de Urgência - Samu abaixo indicados que, pela sua dedicação ao próximo, à profissão, ao serviço público e atuação no estado de Roraima, se tornaram símbolo e referencial para a população:
+
+I - Alex Junior Augusto Duarte;
+
+II - Amanda Pires de Oliveira;
+
+III - Andréa Ferreira Soares Fernandes;
 
 IV - Betânia Savia Magalhães Pereira;
 
-V - Edson SoaremPinto;
+V - Edson Soares Pinto;
 
-VI - Eliane Patrício da Salva;
+VI - Eliane Patrício da Silva;
 
-Vll - Elimaira Laís Vieira de Souza;
+VII - Elimaira Laís Vieira de Souza;
 
-Vlll - Gerlivane Alvos de Frestas Sousa;
+VIII - Gerlivane Alves de Freitas Sousa;
 
-IX - Hilda da Salva Leal;
+IX - Hilda da Silva Leal;
 
 X - Jefferson Barros de Souza;
 
-XI - Jefferson Martins de Lama;
+XI - Jefferson Martins de Lima;
 
-Xll - Leandro Carvalho Marquês;
+XII - Leandro Carvalho Marques;
 
-Xll - Leopoldo Hullson Pereira Feitosa;
+XII - Leopoldo Hullson Pereira Feitosa;
 
 XIV - Lidavania Souza dos Santos;
 
@@ -51,52 +57,62 @@ XV - Lindomar Pereira Amaral;
 
 XVI - Luciano José Coutinho;
 
-XVll - Lucivaldo Oliveira Barroso; XVlll - Luiz de Carvalho Marques;
+XVII - Lucivaldo Oliveira Barroso;
 
-XIX - Marinete Gomos Barreto;
+XVIII - Luiz de Carvalho Marques;
+
+XIX - Marinete Gomes Barreto;
 
 XX - Marivalda Lopes do Nascimento;
 
-XXI - Noemi dos SantosMarinho Negreiros;
+XXI - Noemi dos Santos Marinho Negreiros;
 
-XXll - Oswaldo Alexandre Campos de Carvalho; XXlll - Raimundo Soter da Salva Filho;
+XXII - Oswaldo Alexandre Campos de Carvalho;
 
-XXIV - Raíza Arado Souza Santos;
+XXIII - Raimundo Soter da Silva Filho;
 
-XXV - Rogar Malacarne CalefHi;
+XXIV - Raíza Araújo Souza Santos;
 
-XXVI - Rubião Antunes Pinto; Praçado Centro Cívico, 202 Centro - CEP 69301-380 Boa Vista Roraima -- Brasíl. cone (95) 4009-5500/5501 ALE-RR na internet: https:.//al.rr: lea:br/.
+XXV - Roger Malacarne Caleffi;
 
-@ 9K ASSEMBLEIALEGiSLATivA DO ESTADOnE RORAiMA lil:"ii !i:=:alma 115......--e -'"'
+XXVI - Rubião Antunes Pinto; Praça do Centro Cívico, 202 - Centro - CEP 69301-380 - Boa Vista - Roraima - Brasil. Fone (95) 4009-5500/5501. ALE-RR na internet: https://al.rr.leg.br/.
 
-XXVll - Sheyla Batista dos Santos; XXVlll - Shirley Limo da Salva;
+ASSEMBLIA LEGISLATIVA DO ESTADO DE RORAIMA FI Roraima
 
-XXIX - Tacimar da Silvo Pereira;
+XXVII - Sheyla Batista dos Santos;
+
+XXVIII - Shirley Lima da Silva;
+
+XXIX - Tacimar da Silva Pereira;
 
 XXX - Wilhames Ribeiro Soares;
 
-XXXI - Wilton da Silvo Bispo;
+XXXI - Wilton da Silva Bispo;
 
-XXXll - Anderson Teixeira Silva;
+XXXII - Anderson Teixeira Silva;
 
-XXXlll - Claudineia Furin Blank;
+XXXIII - Claudineia Furin Blank;
 
-XXXIV - Daniel Femandesde SouzaFilho;
+XXXIV - Daniel Fernandes de Souza Filho;
 
-XXXV - Dardo SantosCarvalho;
+XXXV - Darcio Santos Carvalho;
 
 XXXVI - Elivaldo da Silva Sobrinho;
 
-XXXVll - Jerrison Martins Rios;
+XXXVII - Jerrison Martins Rios;
 
-XXXVlll - JoséCardosFerreira;
+XXXVIII - José Carlos Ferreira;
 
-XXXIX - Nilton Franciscode Sousa.
+XXXIX - Nilton Francisco de Sousa.
 
-Art. 2' A Mesa Diretora adotará as providências necessáriasà realização de Sessão Especial para entrega da comenda constante do presente instrumento nomiativo.
+**Art. 2°** A Mesa Diretora adotará as providências necessárias à realização de Sessão Especial para entrega da comenda constante do presente instrumento normativo.
 
-Art. 3' Este decreto legislativo entra em vigor na data de suapublicaçiio.
+**Art. 3°** Este decreto legislativo entra em vigor na data de sua publicação.
 
-Palácio Antânio Augusto Martins, 06 d-ejunho de 2025
+Palácio Antônio Augusto Martins, 06 de junho de 2025.
 
-'";;;i;;=i
+Deputado Estalk Tal SOLDADO SAMPAIO
+
+Presidente da Asse lela Legislativa do Estado de Roraima
+
+Praça do Centro Cívico, 202 - Centro - CEP 69301-380 - Boa Vista - Roraima - Brasil. Fone (95) 4009-5500/5501. ALE-RR na internet: https://al.rr.leg.br/

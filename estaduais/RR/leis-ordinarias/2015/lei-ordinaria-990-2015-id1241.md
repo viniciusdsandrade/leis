@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 990, de 27 de abril de 2015
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 ASSEN1BLEIA LLGISL.1T1VA DO ESTADO DE RORA[MA Nold/ów: Pdtrimomo do, tirzi:illetriits
 
 I' r < a cloYvvo

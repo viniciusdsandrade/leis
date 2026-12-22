@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 844, de 18 de janeiro de 2012
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 LEIN0 844 DE 18 DE JANEIRO DE 2012. g Cl o •= B
 
 "Autoriza o Poder Executivo do Estado de Roraima a | conceder os serviços de remoção, depósito e guarda de | veículos, sucatas e similares envolvidos em infração de Ê trânsito, ilícitos penais e acidentes de trânsito com | vítimas, de competência do Estado, e dá outras | providências." \* a cs

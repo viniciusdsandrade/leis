@@ -13,50 +13,62 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 1.150, de 27 de dezembro de 2016
 
-ESTADO DE RORAIMA “Amazónia: Patrimônio dos Brasiteiros”
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
 LEI N.° 1150 DE 27 DEZEMBRO DE 2016.
 
-“Altera a redação da Lei n° 215, de 11 de setembro de 1998 que dispõe sobre o incentivo fiscal para os Empreendimentos Agropecuários participantes do Projeto Integrado de Exploração Agropeeuária e Agroindustrial do Estado de Roraima e dá outras providências”.
+"Altera a redação da Lei n" 215, de 11 de setembro de 1998 que dispõe sobre o incentivo fiscal para os Empreendimentos Agropecuários participantes do Projeto Integrado de Exploração Agropecuária e Agroindustrial do Estado de Roraima e dá outras providências".
 
-A GOVERNADORA DO ESTADO DE RORAIMA, Faço saber que a Assembleia Legislativa aprovou e eu sanciono a seguinte Lei:
+A GOVERNADORA DO ESTADO DE RORAIMA,
 
-**Art. 1°** O Art. 1°, da Lei n° 215, de 11 de setembro de 1998, passa a vigorar com a seguinte redação:
+Faço saber que a Assembleia Legislativa aprovou e eu sanciono a seguinte Lei:
 
-“Ar!.]” Os produtores vinculados à cooperativas e associações agropecuárias localizadas no Estado, bei;z como os participantes do Projeto Integrado de Exploração Agropecuária e Agro industrial do Estado de Roraima, a ser executado pela Frente de Desenvolvimento Rural ficarão isentos dos tributos de conpetência deste Estado, até o término do exercício de 2050. (AR,)
+**Art. 1°** O Art, 1°, da Lei n° 215, de 11 de setembro de 1998, passa a vigorar com a seguinte redação:
 
-**Parágrafo único.** Somente fiircio jus às isenções dos tributos, as Cooperativas e Associações que estiverem no gozo dos direitos jurídicos, até a publicação da presente Lei. (NR)
+"Art.J° Os produtores vinculados à cooperativas e associações agropecuárias localizadas no Estado, bem como os participantes do Projeto
 
-**Art. 2°** O Art. 8°, da Lei n°215, de li de setembro de 1998, passa a ser acrescido dos
+Integrado de Exploração Agropecuária e Agroindustrial do Estado de
 
-§1°, 2° e 3°. com as seguintes redações:
+Roraima, a ser executado pela Frente de Desenvolvimento Rural ficarão isentos dos tributos de competência deste Estado, até o término do exercício de 2050. (NR)
 
-“An. 8° Fica concedido o direito a crédito fiscal presumido do ICMS nas aquLvições de produtos agrícolas em estado natural coi;i isenção amparada nos termos desta lei pelo Projeto Integrado de Exploração Agropecuária e Agroindustrial do Estacto de Roraima, adquiridas pelas indústrias de beneficiamento, nas operações internas. (NR,)
+**Parágrafo único.** Somente farão jus às isenções dos tributos, as
 
-Palácio Senador Hélio Campos Praça do Centro cívico siaL CEI’: 69.301-380 -Boa vista-RR — Brasil E-mail.:gahinete ;gahgov.n.gov.br Fonc/Fax: (95) 21217930 / 21217932
+Cooperativas e Associações que estiverem no gozo dos direitos jurídicos, até a publicação da presente Lei." (NR)
 
-Assembléia Legislativo do EctcJo de Roraima Protocolo cn &? ULI /‘ 41— lis. y mm
+**Art. 2°** O Arl, 8º, da Lei n° 215, de 11 de setembro de 1998, passa a ser acrescido dos $$§1°, 2º e 3º, com as seguintes redações:
 
-ESTADO DE RORAIMA “Amazõnia: Patrimônio dos Brasileiros”
+"Arr. 8" Fica concedido o direito a crédito fiscal presumido do ICMS nas aquisições de produtos agrícolas em estado natural com isenção amparada
 
-**§ 1°** O direito de concessão de crédito presumido de que trata o capur será igual ao valor cio imposto que seria devido na origem se não houvesse a isenção. (ÁC)
+nos termos desta lei pelo Projeto Integrado de Exploração Agropecuária e
 
-**§ 2°** Aplica—se o crédito presumido somente na aquisição de produtos agrícolas em estudo natural e que sejam destinadas exclusivamente à industrialização de bene/iciamento e posterior comercialização no estado de Roraima. (AC)
+Agroindustrial do Estado de Roraima, adquiridas pelas indústrias de
 
-**§ 3°** Além das hipóteses prevLvtas no Art. 21 da Lei Coniplementar n°87, de 13 de setembro de 1996, será exigido o estorno do crédito presumido nas saidas interestaduais com os produtos resultantes da industrialização, ressalvados os cavos em que a legislação cio imposto não exigir a anulação do crédito.” (A Q
+beneficiamento, nas operações internas. (NR)
+
+Palácio Senador Hélio Campos
+
+Praça do Centro Cívico s/n" - CEP: 69.301-380 - Boa Vista-RR - Brasil Fom Fax: 05) 3131930/ 21217932 Assembléia Legislativo do Estado de Roraima Protocolo eni 38/12/16 As 17 hs. 22 min L Rainda P8 01
+
+ESTADO DE RORAIMA "Amazônia: Património dos Brasileiros"
+
+§ 1°O direito de concessão de crédito presumido de que trata o caput será igual do valor do imposto que seria devido na origem se não houvesse a isenção. (AC)
+
+**§ 2°** Aplica-se o crédito presumido somente na aquisição de produtos agrícolas em estado natural e que sejam destinadas exclusivamente à industrialização de beneficiamento e posterior comercialização no estado de Roraima. (AC)
+
+**§ 3°** Além das hipóteses previstas no Arr. 21 da Lei Complementar n" 87, de 13 de setembro de 1996, será exigido o estorno do crédito presumido nas saídas interestaduais com os produtos resultantes da industrialização, ressalvados os casos em que a legislação do imposto não exigir a amulação do crédito. " (AC)
 
 **Art. 3°** O Poder Executivo regulamentará as disposições desta Lei no prazo de 30 (trinta) dias, contados de sua publicação.
 
-**Art. 4°** Revogam-se as disposições em contrário.
+**Art. 4º** Revogam-se as disposições em contrário.
 
-**Art. 5°** Esta Lei entra em vigor na data de sua publicação.
+**Art. 5º** Esta Lei entra em vigor na data de sua publicação.
 
 Palácio Senador Hélio Campos, 27 de dezembro de 2016.
 
-Governadora do Estado Roraima
+JOELY CAMPI Governadora do Estado de Roraima
 
-Palãcio Senador Hélio Campos Praça do Centro Cívico sin’ CEP: 69.301-380 -Boa vista-aR - Brasil E-mail.:gabinete gabgov.rr.govhr Fone/Fax: (‘J5 21217930 / 21217932
+Palácio Senador Hélio Campos
 
-- Assembléia Legislativo do Estado de Roraima Protúcolo cm 2fc ilzi/h 172- hs. 7i mm i\_ p’s’
+Praça do Centro Civico s/n" - CEP: 69.301-380 - Boa Vista-RR - Brasil E-mail.:gabinete @gabgov.r.gov.br Fone/Fax: (95) 21217930 / 21217932 Assembléia Legislativo do Estado de Roraima | Protocolo en. 28 / 121/6 As 17 hs. 22 min - Rainda
 
-fl- z/
+P& 02/02

@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Emenda à Constituição nº 58, de 22 de novembro de 2017
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 •
 
 ASSENTI31 FIA LEGISLATIVA I ) Am.i/orad l'airini;m10 dos Itlasile110,. IR()RAIMA f) ASSLMBLEIA

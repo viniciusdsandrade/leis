@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 131, de 31 de maio de 1996
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 ESTADO DE RORAIMA ASSEMBL. IEGÍ3LATIVA f£&< J> 000535 k& 96 31 s 4 oi GOVERNO DO ESTADO DE RORAIMA ~-~v--niA rtraAI mOi uCOLO GERAL
 
 LEIN0 131/96 de 31 de maio de 1996.

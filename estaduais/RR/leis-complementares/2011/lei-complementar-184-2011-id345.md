@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 184, de 24 de agosto de 2011
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 GOVERNO DF, RORAIMA
 
 LEI COMPLEMENTAR N° 184 DE 24 DE AGOSTO DE 2011.

@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 1.754, de 14 de dezembro de 2022
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 á ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA ;Anlazõnia: Patrünânio dos Bmsileiios'
 
 LEI N' 1.754,DE 14 DE DEZEMBRO DE 2022

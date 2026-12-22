@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 780, de 01 de julho de 2010
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 ASSEMBLÉIA LEGISLATIVA 1)0 ESTADO DE RORAIMA "AmMônlaj Patrimônio dos Brasileira ÍÊ jssembléia ^ ^ oo estado de roraima A Força do Povo
 
 LEI N" 780, DE 1" DE JULHO DE 2010.

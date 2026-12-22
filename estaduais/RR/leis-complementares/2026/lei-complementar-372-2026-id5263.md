@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 372, de 28 de janeiro de 2026
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 Estado de Roraima "Amazõni.a: patrimâni.o dos brasitei.ros"
 
 LEI COMPLEMENTAR Ng 372, DE 28 DE JANEIRO DE 2026

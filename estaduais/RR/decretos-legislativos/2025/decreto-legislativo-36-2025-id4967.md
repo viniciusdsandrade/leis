@@ -13,20 +13,26 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 36, de 10 de junho de 2025
 
-@ I$$ãF8yI ASSEMBI,EIA I.EGISI,ALVA DO ESTADO DE ROjtAIMA H:II!:!!
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-DECRETOLEGISLATIVON.036/2025
+ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA FI] Roraima
+
+DECRETO LEGISLATIVO N. 036/2025
 
 Declara de utilidade pública a associação denominada Movimento Cultural Ocara Dabacuri.
 
-A ASSEMBLEIA LEGISLATIVA DO ESTADODE RORAIMJ\ faz saberqueo Plenário aprovou e eu, presidenteda Assembleia Legislativa, promulgo o seguinte decreto legislativo: +
+A ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA faz saber que o Plenário aprovou e eu, presidente da Assembleia Legislativa, promulgo o seguinte decreto legislativo:
 
-Art. I' Fica declarada de utilidade pública, nos temposda Lei Estadual n. 050, de 12 de novembro de 1993, e sua alteração, a Associação denominada Movimento Cultural Ocara Dabacuri Ocara, associaçãoprivada, sem fins lucrativos, inscrita no CNPJ n. 04.360.952/0001-77.
+**Art. 1°** Fica declarada de utilidade pública, nos termos da Lei Estadual n. 050, de 12 de novembro de 1993, e sua alteração, a Associação denominada Movimento Cultural Ocara Dabacuri - Ocara, associação privada, sem fins lucrativos, inscrita no CNPJ n. 04.360.952/0001-77.
 
-**Parágrafo único.** Ao Movimento Cultural Ocara Dabacuü, a que se refere o capa/r deste artigo, são assegurados os direitos e vantagens da legislação vigente.
+**Parágrafo único.** Ao Movimento Cultural Ocara Dabacuri, a que se refere o caput deste artigo, são assegurados os direitos e vantagens da legislação vigente.
 
-Art. 2' Este decreto legislativo entra em vigor na data de sua publicação.
+**Art. 2°** Este decreto legislativo entra em vigor na data de sua publicação.
 
-Palácio Antânio Augusto Martins, l C}de junho de 2025
+Palácio Antônio Augusto Martins, 10 de junho de 2025.
 
-Praça do Centro Cívico, 202 Centro CEP 69301-380 -- Boa Vista Roraima Brasil. Fone(95;l 4009-5500/5501 ALE-RR na intemet: !!!!DS;dêLE:l$g:br/.
+Deputado Esta ual SOLDADO SAMPAIO
+
+Presidente da Assembloja Legislativa do Estado de Roraima
+
+Praça do Centro Cívico, 202 - Centro - CEP 69301-380 - Boa Vista - Roraima - Brasil. Fone (95) 4009-5500/5501. ALE-RR na internet: https://al.rr.leg.br/.

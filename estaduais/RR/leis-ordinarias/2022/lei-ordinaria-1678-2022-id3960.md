@@ -13,40 +13,52 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 1.678, de 12 de maio de 2022
 
-12/05/2022,2]:58 SEI/GRR - 4936 107 - Leí Ordinária
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Estado de Roraima 'Atnazânia : patrimâtlio dos brasil,eixos"
+12/05/2022, 21:58 SEI/GRR - 4936107 - Lei Ordinária
 
-LEI N' 1678,DE 12 DE MAIO DE 2022
+Estado de Roraima
 
-Detemlina que a realização de exames médico-periciais de natureza criminal em mulheres seja feita por médicos legistas do sexo feminino e dá outras providências.
+"Amazônia: patrimônio dos brasileiros"
 
-O GOVERNADOR DO ESTADO DE RORAIMA Faço saber que a Assembleia Legislativa aprovou e eu sanciona a seguinte Lei
+LEI N° 1678, DE 12 DE MAIO DE 2022.
 
-Art. I' A realizaçãoem mulheres de examesmédico-periciais de naturezacriminal, tais colmo cxaine de lesão corporal e exame sexológico, será feita por médicos legistas também do sexo feminino, desde que isso não prejudique as investigações.
+Determina que a realização de exames médico-periciais de natureza criminal em mulheres seja feita por médicos legistas do sexo feminino e dá outras providências.
 
-$l' O disposto no capta/ aplica-se também a mulheres da comunidade LGBT, como: transsexuais e travestis.
+O GOVERNADOR DO ESTADO DE RORAIMA:
 
-$2' As autoridades policiais das dclegacias especializadas em delitos contra mulheres, crianças, adolescentes,idosos e outros grupos vulneráveis poderão solicitar que vítimas mulheres sejam, atendidas por médicos legistas do sexo feminino sempre que entenderem que o atendimento poÊ profissional do sexo masculino pode causar à pessoa ofendida elevado constrangimento.
+Faço saber que a Assembleia Legislativa aprovou e eu sanciono a seguinte Lei:
 
-li3' Nos casos em que não houver médicas legistas disponíveis o exame médico-periciat poderá ser feito por pronlssional do sexo masculino, podendo uma funcionária do estabelecimento acompanhar toda a avaliação das mulheres feita pelo homem, a flm de garantir a elas maior tranquilidade.
+**Art. 1°** A realização em mulheres de exames médico-periciais de natureza criminal, tais como exame de lesão corporal e exame sexológico, será feita por médicos legistas também do sexo feminino, desde que isso não prejudique as investigações.
 
-Art. 2' As mulheres vítimas de estupro deverão ser encaminhadas pela Autoridade Policial, pelo Ministério Público ou pela Defensoria Pública ao serviço público de saúdepara atendimento psicológico, e aos serviços de a.ssistênciasocial, que adotarão as medidas necessárias à sua recuperação.
+**§ 1º** O disposto no caput aplica-se também a mulheres da comunidade LGBT, coma transsexuais e travestis.
 
-Art. 3' O Poder Executivo poderá regulamentar a presente Lei
+**§2°** As autoridades policiais das delegacias especializadas em delitos contra mulheres, crianças, adolescentes, idosos e outros grupos vulneráveis poderão solicitar que vítimas mulheres sejam atendidas por médicos legistas do sexo feminino sempre que entenderem que o atendimento por profissional do sexo masculino pode causar à pessoa ofendida elevado constrangimento.
 
-Art. 4' Esta Lei entra em vigor na data de sua publicação
+**§3°** Nos casos em que não houver médicas legistas disponíveis o exame médico-pericial poderá ser feito por profissional do sexo masculino, podendo uma funcionária do estabelecimento acompanhar toda a avaliação das mulheres feita pelo homem, a fim de garantir a elas maior tranquilidade.
 
-Palácio SenadorHélio Campos/RR, 12 de maio de 2022
+**Art. 2º** As mulheres vítimas de estupro deverão ser encaminhadas pela Autoridade Policial, pelo Ministério Público ou pela Defensoria Pública ao serviço público de saúde para atendimento psicológico, e aos serviços de assistência social, que adotarão as medidas necessárias à sua recuperação.
 
-Lassinatura etetrâlLica] ANTONIODENARIUNI Governador do Estado de Roraima
+**Art. 3°** O Poder Executivo poderá regulamentar a presente Lei.
 
-Documento assinadoeletronicamente por Antonio Denarium, Governador do Estado de Roraima, em 12/05/2022, às 16:26, conforme Art. 5', Xlll, "b", do Decreto N' 27.971- https://sei .rr.gov.br/sei/controlador.php?acao=documento.imprimir.web&acao.origem=arvore.visualizar&iddocumento=552236 1&infrasistema= 100000 100 . . . 1/2
+**Art. 4°** Esta Lei entra em vigor na data de sua publicação.
 
-12/05/2022,21:58 SE[/GRR - 4936]07 - Lei Ordinária
+Palácio Senador Hélio Campos/RR, 12 de maio de 2022.
 
-A autenticidade do documento pode ser conferida no endereço !!U12siZZs$j:ugQv:br/al41gl1lilçêE informando o código verificador 4851877 e o código CRC 8D16B483.
+(assinatura eletrônica) ANTONIO DENARIUM
 
-13101.0001588/2022.91 4936]07v2
+Governador do Estado de Roraima
 
-https://sei.rr.gov.br/sei/controlador.php?acao=documento.imprimir.web&acao.origem=arvore.visual izar&iddocumento=552236 1&infrasistema=100000100. 2/2
+Documento assinado eletronicamente por Antonio Denarium, Governador do Estado de Roraima, em 12/05/2022, às 16:26, conforme Art. 5º, XIII, "b", do Decreto N° 27.971-
+
+https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=5522361&infra\_sistema=100000100.. 1/2 12/05/2022,21:58 SEI/GRR - 4936107 - Lei Ordinária
+
+E/2019.
+
+sei! & assinatura eletrônica
+
+A autenticidade do documento pode ser conferida no endereço https://sei.rr.gov.br/autenticar informando o código verificador 4851877 e o código CRC 8D16B483.
+
+13101.0001588/2022.91 4936107v2
+
+https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=5522361&infra\_sistema=100000100... 2/2

@@ -13,20 +13,26 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 73, de 19 de novembro de 2024
 
-@ 9K ASSEMBI.EiA i,EGiSI.ATAVA DO ESTADO DE RORAiMA i1:81 WIU
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-DECRETOLEGISLATIVON.073/2024
+ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA 11 Roraima
 
-Declara de utilidade pública a Associaçãodos Estudantesde Roraima - ASSOER.
+DECRETO LEGISLATIVO N. 073/2024
 
-A ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIM.â.faz saberque o Plenário aprovou e eu, Presidente da Assembleia Legislativa, promulgo o seguinte Decreto Legislativo:
+Declara de utilidade pública a Associação dos Estudantes de Roraima - ASSOER.
 
-Art. I' Fica declarada de utilidade pública, nos termos da Lei Estadual n. 050, de 12 de novembro de 1993, e sua alteração, a Associação dos Estudantes de Roraima -- ASSOER, inscrita no CNPJ 03.724.509/0001-75, associaçãosem ülns lucrativos.
+A ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA faz saber que o Plenário aprovou e eu, Presidente da Assembleia Legislativa, promulgo o seguinte Decreto Legislativo:
 
-**Parágrafo único.** À Associação dos Estudantes de Roraima AE;SOER, a que se refere o caput desteartigo, sãoasseguradosos direitos e vantagensda legislação vigente.
+**Art. 1°** Fica declarada de utilidade pública, nos termos da Lei Estadual n. 050, de 12 de novembro de 1993, e sua alteração, a Associação dos Estudantes de Roraima - ASSOER, inscrita no CNPJ 03.724.509/0001-75, associação sem fins lucrativos.
 
-Art. 2' Este decreto legislativo entra em vigor na data de sua publicação.
+**Parágrafo único.** A Associação dos Estudantes de Roraima - ASSOER, a que se refere o caput deste artigo, são assegurados os direitos e vantagens da legislação vigente.
 
-Palácio Antânio Augusto Martins, 19 de inoveinbro de 2024
+**Art. 2°** Este decreto legislativo entra em vigor na data de sua publicação.
 
-Praça do Centro Cívico, 202 Centro CEP 69301-380 Boa Vista Roraima Brasil. Fone(95) 4009-5500/5501 .\LE-RR na internet: ]!Ups://al.rr.lea.br/.
+Palácio Antônio Augusto Martins, 19 de novembro de 2024.
+
+Deputado Vistadual SOLDADO SAMPAIO
+
+Presidente da Asser leia Legislativa do Estado de Roraima
+
+Praça do Centro Cívico, 202 - Centro - CEP 69301-380 - Boa Vista - Roraima - Brasil. Fone (95) 4009-5500/5501. ALE-RR na internet: https://al.rr.leg.br/

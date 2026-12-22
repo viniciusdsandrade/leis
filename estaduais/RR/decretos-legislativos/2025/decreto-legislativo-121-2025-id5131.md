@@ -13,30 +13,38 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 121, de 18 de novembro de 2025
 
-9K ASSEMBLEIA LEGiSLATivA DO ESTADO DE RORt4iMA l$gí 1l l11)raima
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-DECRETOLEGISLATIVON.121/2025
+ASSRMBLENA LECISLATIVA DO ESTADO USTADO DE RORAIMA RORAIM E Roraima Roraima Assembleia Legislativa
 
-Concede a comenda Orgulho de IRoraima aos cidadãos de Rorainópolis que :indica, e dá outras providências.
+DECRETO LEGISLATIVO N. 121/2025
 
-A ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA faz saberqueo Plenário aprovou e eu, presidenteda Assembleia Legislativa, promulga o seguinte decreto legislativo:
+Concede a comenda Orgulho de Roraima aos cidadãos de Rorainópolis que indica, e dá outras providências.
 
-Art. I' Fica concedida a comenda Orgulho de Roraima, criada pela Resolução n. 10, de 08 de abril de 2009, aos moradores e pioneiros abaixo indicados, em reconhecimento aos relevantes serviços e contribuições prestados em prol do desenvolvimento político e social do município de Rorainópolis e do estado de Roraima, honrada que é destinada, e:specialmente, aos homens e mulheres do campo e da cidade, moradores do município, que com seu trabalho e dedicação, têm contribuídosigniÊlcativamente parao crescimento e fortalecimento da comunidade: 1 - Francisco Oliveira Parente Professor Betinho
+A ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA faz saber que o Plenário aprovou e eu, presidente da Assembleia Legislativa, promulgo o seguinte decreto legislativo:
 
-ll-Juliana Szafka;
+**Art. 1°** Fica concedida a comenda Orgulho de Roraima, criada pela Resolução n. 10, de 08 de abril de 2009, aos moradores e pioneiros abaixo indicados, em reconhecimento aos relevantes serviços e contribuições prestados em prol do desenvolvimento político e social do município de Rorainópolis e do estado de Roraima, honraria que é destinada, especialmente, aos homens e mulheres do campo e da cidade, moradores do município, que com seu trabalho e dedicação, têm contribuído significativamente para o crescimento e fortalecimento da comunidade:
 
-111- Miguel Reinaldo da Silvo Junior Professor Junior;
+1 - Francisco Oliveira Parente - Professor Betinho;
 
-IV - Edivaldo Chaves Silva VIC.l l; V Mana Ruth Cela Barbosa Vasconcelos de Azevedo Professora Ruth
+II - Juliana Szafka;
 
-VI - Raimundo SousaCosta ProfessorFilho
+III - Miguel Reinaldo da Silva Junior - Professor Junior;
 
-Art. 2' A Mesa Diretora adotará as providências necessárias à realização de Sessão para entrega da comenda constante do presente instrumento nomaativo.
+IV - Edivaldo Chaves Silva - VIC.11;
 
-Art. 3' Este decreto legislativo entra em vigor na data de sua publicação.
+V - Maria Ruth Celi Barbosa Vasconcelos de Azevedo - Professora Ruth:
 
-Palácio Antânio Augusto Martins, 18 de novembro de 2025
+VI - Raimundo Sousa Costa - Professor Filho.
 
-/
+**Art. 2°** A Mesa Diretora adotará as providências necessárias à realização de Sessão para entrega da comenda constante do presente instrumento normativo.
 
-Praça do Centro Cívico, 202 Centro CEP 69301-380 Boa Vista Roraima Brasil. Fine(95) 4009-5500/550} ALE-RR na intemet: httDs://al.rr.!eg.br/.
+**Art. 3º** Este decreto legislativo entra em vigor na data de sua publicação.
+
+Palácio Antônio Augusto Martins, 18 de novembro de 2025.
+
+Deputado Est Deputado Este al SOLDADO SAMPAIO
+
+Presidente da Assen pleia Legislativa do Estado de Roraima
+
+Praça do Centro Cívico, 202 - Centro - CEP 69301-380 - Boa Vista - Roraima - Brasil. Fone (95) 4009-5500/5501. ALE-RR na internet: https://al.rr.leg.br/.

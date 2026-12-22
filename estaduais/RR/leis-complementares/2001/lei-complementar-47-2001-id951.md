@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 47, de 31 de outubro de 2001
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 LEI COMPLEMENTAR N° 47 de 31 de Outubro de 2001.
 
 "Da nova redacao aos arts. 44, 45, 46 e 48 da Lei Complementar n° 002 de 22 de setembro de 1993, e acrescenta-lhe os artigos 45-A, 45-B, 45-C, 45-D, 45-E, 45-F e 45-G."

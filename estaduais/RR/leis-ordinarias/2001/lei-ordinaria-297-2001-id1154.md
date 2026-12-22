@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 297, de 11 de setembro de 2001
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 &
 
 GOVERNO DE RORAIMA = "AMAZÔNIA: PATRIMÔNIO DOS BRASILEIROS\* 3

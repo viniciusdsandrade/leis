@@ -13,28 +13,38 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.013, de 16 de julho de 2024
 
-16/07/2024,21:13 SEI/GRR - 13663696 - Lei Ordinária
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Estado de Roraima 'All,tazõttia: patritnõnio dos brasileiros''
+16/07/2024, 21:13 SEI/GRR - 13663696 - Lei Ordinária
 
-LEI N' 2.013,DE 16DE JULHO DE 2024 Dispõe sobre o sigilo de infonllações de servidoras públicas atendidas com medidas protetivas de que trata a Lei Federal n' 11.340, de 7 de agosto de 2006, nos Portais de Transparência do Estado de Roraima.
+Estado de Roraima
 
-O GOVERNADOR DO ESTADODE ROliAIMA Faço saber que a Assembleia Legislativa aprovou e eu sanciona a seguinte Lei
+"Amazônia: patrimônio dos brasileiros"
 
-Art. I' Nos Portaisde Transparência de todos os Poderes,Orgãose Entidadesda Administração Pública Direta e Indireta do Estado de Roraima, alga resguardado o sigilo de informações quanto ao local de lotação dc servidoras públicas que estejam sob o alcance de medidas protetivas determinadas pelo Poder Judiciário, nos terJnos da Lei Federal n' 11.340, de 7 de agosto de 2006.
+LEIN° 2.013, DE 16 DE JULHO DE 2024.
 
-**Parágrafo único.** As informações obrigatórias divulgadas nos portais de que trata o ca/7tzf deste artigo deverão ser excluídas mediante requerimento da servidora, acompanhado da respectiva decisão judicial e dirigido ao departamentode gestão de pessoasde seu órgão ou entidade de lotalção.
+Dispõe sobre o sigilo de informações de servidoras públicas atendidas com medidas protetivas de que trata a Lei Federal n° 11.340, de 7 de agosto de 2006, nos Portais de Transparência do Estado de Roraima.
 
-Art. 2' Esta Lei entra em vigor na data de suapublicação
+O GOVERNADOR DO ESTADO DE RORAIMA:
 
-Palácio Senador Hé[io Campos/RR, ] 6 de ju]ho de 2024
+Faço saber que a Assembleia Legislativa aprovou e eu sanciono a seguinte Lei:
 
-(assinatura etetr6ltica) ANTONIO DENARIUM Govemadol' do Estado de Roraima
+**Art. 1º** Nos Portais de Transparência de todos os Poderes, Órgãos e Entidades da Administração Pública Direta e Indireta do Estado de Roraima, fica resguardado o sigilo de informações quanto ao local de lotação de servidoras públicas que estejam sob o alcance de medidas protetivas determinadas pelo Poder Judiciário, nos termos da Lei Federal n° 11.340, de 7 de agosto de 2006.
 
-Documento assinadoeletronicamente por Antonio Denarium, Governada r do Estado de Roraima, em 16/07/2024, às 20:24, confomaeArt. 5', X]]], ''b", do Decreto N' 27.971-E/20] 9
+**Parágrafo único.** As informações obrigatórias divulgadas nos portais de que trata o caput deste artigo deverão ser excluídas mediante requerimento da servidora, acompanhado da respectiva decisão judicial e dirigido ao departamento de gestão de pessoas de seu órgão ou entidade de lotação.
 
-A autenticidade do documento pode ser conferida no endereço !iLlt28;ZZ$s!:u:gQ)c:büal41ç1111çali infonnando o código veriHlcador 13S45676 e o código CRC 08250DF8.
+**Art. 2º** Esta Lei entra em vigor na data de sua publicação.
 
-13101.0001608/2024.96 13663696v3
+Palácio Senador Hélio Campos/RR, 16 de julho de 2024.
 
-https://sei.rr.gov.br/sei/controlador. php?acao=documento.imprimirl..web&acao.origem=arvore.visualiza r&id.documento=1e;055449&infrasistem 1/1
+(assinatura eletrônica) ANTONIO DENARIUM
+
+Governador do Estado de Roraima
+
+sei! a Documento assinado eletronicamente por Antonio Denarium, Governador do Estado de assinatur Roraima, em 16/07/2024, às 20:24, conforme Art. 5º, XIII, "b", do Decreto N° 27.971-E/2019.
+
+A autenticidade do documento pode ser conferida no endereço https://sei.rr.gov.br/autenticar informando o código verificador 13545676 e o código CRC 08250DF8.
+
+13101.0001608/2024.96 1366369673
+
+https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=15055449&infra\_sistem... 1/1

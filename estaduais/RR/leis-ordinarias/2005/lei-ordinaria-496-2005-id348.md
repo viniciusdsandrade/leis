@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 496, de 13 de junho de 2005
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 LEIN0 496 DE 13 DE JUNHO DE 2005.
 
 "Institui o Fundo de Modernização e Desenvolvimento Fazendário-FUNSEFAZ, e dá outras providências."

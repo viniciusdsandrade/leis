@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 351, de 29 de outubro de 2002
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 LEI N° 351 DE 29 DE 0T7TDPR0 DE 2002.
 
 "Autoriza o Poder Executivo a desafetar e alienar a título gratuito o imóvel urbano que menciona, para os fins que especifica, e dá CM»

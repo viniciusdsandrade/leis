@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 80, de 12 de setembro de 1994
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 •v:^-1'.;?-ji. ,-,;•;•:
 
 LEI N2 080 DE 12 DE SETEMBRO DE 1994.
@@ -25,9 +27,9 @@ O GOVERNADOR DO ESTADO DE RORAIMA, faço saber que a Assembléia Legislativa do 
 
 #### CAPÍTULO I DAS DIRETRIZES GERAIS DA ELABORAÇÃO ORÇAMENTARIA
 
-**Art. 12** - Ficam estabelecidas, para a elaboração dos Orçamentos do Estado, relativos ao exercício de 1995, as diretrizes gerais de que trata esta Lei, observadas as normas da Lei n& 4.320. de 17 de março de 1964.
+**Art. 1º** - Ficam estabelecidas, para a elaboração dos Orçamentos do Estado, relativos ao exercício de 1995, as diretrizes gerais de que trata esta Lei, observadas as normas da Lei n& 4.320. de 17 de março de 1964.
 
-**Art. 22** - A Lei Orçamentária anual compreenderá:
+**Art. 2º** - A Lei Orçamentária anual compreenderá:
 
 I - o orçamento fiscal;
 

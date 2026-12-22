@@ -13,24 +13,28 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.061, de 03 de outubro de 2024
 
-@y ASSEMBLEIA LEGISLATIVA DO ESTA00 DE RORAiMA lilii$i: l:iuue::
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI N' 2.061,DE 03 DE OUTUBRO DE 2024
+LEI N° 2.061, DE 03 DE OUTUBRO DE 2024
 
-Dispõe sobre a integração das instituições de ensino aos órgãos públicosno estadode Roraima e dá outras providências.
+Dispõe sobre a integração das instituições de ensino aos órgãos públicos no estado de Roraima e dá outras providências.
 
-Faço saber que a ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAlIMIA aprovou, o Governador do Estado de Roraima, nos termos do $ 4' do art. 43 da Constituição Estadual sancionou, e eu, Soldado Sampaio, Presidente da Assembleia Legislativa, promulgo a seguinte lei
+Faço saber que a ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA aprovou, o Governador do Estado de Roraima, nos termos do § 4º do art. 43 da Constituição Estadual sancionou, e eu, Soldado Sampaio, Presidente da Assembleia Legislativa, promulgo a seguinte lei:
 
-Art. I' Fica estabelecido que todos os órgãos dos poderes Executivo, Legislativo, Judiciário e demais órgãos autónomos e essenciais à justiça (Tribunalis de Contas, Defensoria e Ministério Público) do estado de Roraima deverão receber os alunos das escolas públicas e particulares em suas unidades, visando proporcionar uma aprendizagem prática e vivencial sobre suas atribuições e atividades.
+**Art. 1º** Fica estabelecido que todos os órgãos dos poderes Executivo, Legislativo, Judiciário e demais órgãos autônomos e essenciais à justiça (Tribunais de Contas, Defensoria e Ministério Público) do estado de Roraima deverão receber os alunos das escolas públicas e particulares em suas unidades, visando proporcionar uma aprendizagem prática e vivencial sobre suas atribuições e atividades.
 
-Art. 2' As visitas dos alunos às unidades dos órgãos públicos têm por objetivo aprimorar a aprendizagem vivencial, permitindo que os estudantes compreendam de :forma direta os papéis, funções, responsabilidadese tarefas desempenhadaspor cada órgão no atendimento às diversas demandas da sociedade.
+**Art. 2º** As visitas dos alunos às unidades dos órgãos públicos têm por objetivo aprimorar a aprendizagem vivencial, permitindo que os estudantes compreendam de forma direta os papéis, funções, responsabilidades e tarefas desempenhadas por cada órgão no atendimento às diversas demandas da sociedade.
 
-**Parágrafo único.** As visitas referidas no caput deste artigo poderão sel' realizadas de forma itinerante,tanto nas unidadesescolareslocalizadasna capital quantonas localizadas no interior do estado.
+**Parágrafo único.** As visitas referidas no caput deste artigo poderão ser realizadas de forma itinerante, tanto nas unidades escolares localizadas na capital quanto nas localizadas no interior do estado.
 
-Art. 3' O Poder Executivo do estadode Roraimaâca responsávelpor regulamentara presente Lei no que couber.
+**Art. 3º** O Poder Executivo do estado de Roraima fica responsável por regulamentar a presente Lei no que couber.
 
-Art. 4' Esta Lei entra em vigor na data de sua publicação.
+**Art. 4°** Esta Lei entra em vigor na data de sua publicação.
 
-Palácio Antânio Martins, 03 de outubro de 2024
+Palácio Antônio Martins, 03 de outubro de 2024.
 
-Palácio Antõnio Marfins - Praça do Centro Cívico. 202 - CEP: 69.301-380 - Boa Vista - Roraima - Brasil - Site: https://al.rr.teg.br
+eputado EstaduaL SOLDADO SAMPAIO
+
+residente da Assembleia Legislativa do Estado de Roraima
+
+Palácio Antônio Martins - Praça do Centro Cívico, 202 - CEP: 69.301-380 - Boa Vista - Roraima - Brasil - Site: https://al.rr.leg.br

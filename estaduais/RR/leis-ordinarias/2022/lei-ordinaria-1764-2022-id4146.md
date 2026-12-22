@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 1.764, de 28 de dezembro de 2022
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 SEI/GRR - 7297871- Lei Ordinária https://sei.rr.gov.br/sei/controlador.php?acao=documento imprimir.w
 
 Estado de Roraima 'Atllazânia: pcitrimâtlio dos brasileiros"

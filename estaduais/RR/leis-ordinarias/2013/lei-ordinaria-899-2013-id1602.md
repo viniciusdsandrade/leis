@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 899, de 26 de março de 2013
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 ASSEMULLIA LLCÍISLATIVA DO ESTADO DL RORAIMA ".\!iu/«m:;i l'.ilii::ii>iihiiU>> Ui.i?ik-!i>^
 
 A Força do Povo

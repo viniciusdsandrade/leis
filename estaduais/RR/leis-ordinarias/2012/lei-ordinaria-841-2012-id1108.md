@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 841, de 18 de janeiro de 2012
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 LEIN° 841 DE 18 DE JANEIRO DE 2012.
 
 "Dispõe sobre a inspeção sanitária industrial dos produtos de origem animal, no Estado do 1 Roraima, e dá outras providências".

@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 1.127, de 28 de novembro de 2016
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 LEI N° 1127 DE 28 DE NOVEMBRO DE 2016.
 
 Autoriza o Poder Executivo a abrir ao Orçamento Fiscal do Estado, em favor da Secretaria de Estado de .Iusliça e Cidadania, Crédito Suplementar, no valor global de RS345816,41(trezentos e quarenta e cinco mil, oitocentos e dezesseis reais e quarenta e um centavos), para reforço de dotações constantes da Lei Orçamentária vigente.

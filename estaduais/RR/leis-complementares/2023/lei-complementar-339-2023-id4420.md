@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 339, de 19 de outubro de 2023
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 Estado de Roraima "Amazõnia: património dos brasileiros"
 
 REPUBLIQUE-SE, por erro material, a Lei Complementar ne 339, de 19 de outubro de 2023, tornando sem efeito a publicaçãoconstante no Diário Oficialdo Estado de Roraimang 4.544, do dia 19 de outubro de 2023.

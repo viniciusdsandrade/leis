@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 38, de 17 de outubro de 2000
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 LEI COMPLEMENTAR N° 038 DE 17 DE OUTUBRO DE 2000
 
 "Dispõe sobre a criação de Microrregiões Produtoras, nos termos do § 3" do Art. 25 da Constituição Federal e Art. 14, inciso II da Constituição Estadual, e dá outras providências."

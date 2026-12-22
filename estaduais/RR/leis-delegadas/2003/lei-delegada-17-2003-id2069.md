@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Delegada nº 17, de 16 de janeiro de 2003
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 iNi.\ PAI IMO( imo DÜS BRAMI HM is
 
 LEI 1)ELEGA13A N 17 DE 1-3 D E FEVEREIRO DE 2 0 113. Dispõe sobre a reestruturação do Gabinete Militar do Governo do Estado de Roraima, e dá outras providências.

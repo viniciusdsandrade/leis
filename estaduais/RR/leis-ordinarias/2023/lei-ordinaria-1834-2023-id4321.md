@@ -13,22 +13,34 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 1.834, de 07 de junho de 2023
 
-ASSEMBI.EIA LEGiSI.ATAVA DO ESTADO DE RORAIMA liiiiiit !=!!elrna
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEIN'1.834,DE07DEJUNHODE2023
+ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA (1] Roraima Assemblaia Legislativ - o poder do par
 
-[nstitui no Estado de ]ioraima, o dia estadualda Mulher na Política, e dá outras providências.
+LEI N° 1.834, DE 07 DE JUNHO DE 2023
 
-Faço saber que a ASSEMBLEIA LEG]SLAT]VA DO ESTADO ])E RORAIMA aprovou, o Governador do Estado de Roraima, nos termos do $ 4' do art. 43 da Constituição Estadual sancionou, e eu, Soldado Sampaio, Presidente da Assembleia Legislativa, promulgo a seguinte lei:
+Institui no Estado de Roraima, o dia estadual da Mulher na Política, e dá outras providências.
 
-Art. I' Fica instituído no Estadode Roraima,o Dia Estadualda Mulher na Política,a sercomemorado anualmente no dia 29 de setembro, a âm de incentivar a participação da mulher na atividade política.
+Faço saber que a ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA aprovou, o Governador do Estado de Roraima, nos termos do § 4° do art. 43 da Constituição Estadual sancionou, e eu, Soldado Sampaio, Presidente da Assembleia Legislativa, promulgo a seguinte lei:
 
-**Parágrafo único.** A data ora instituída passaráa integrar o Calendário Oficial de Datas e Eventos do Estado de Roraima.
+**Art. 1º** Fica instituído no Estado de Roraima, o Dia Estadual da Mulher na Política, a ser comemorado anualmente no dia 29 de setembro, a fim de incentivar a participação da mulher na atividade política.
 
-Art. 2' O Dia Estadual da Mulher na Política tem como objetivos: 1 - conscientizar a sociedade sobre a importância da participação feminina na atividade política, incentivando, principalmente, as mulheres ao alistamento eleitoral; e 11 - orientar a população feminina sobre os meios de participação na atividade política, bem como os procedimentos para nlliação em partidos políticos com os quais tenham aülnidadeideológica, motivando-a também a concorrer em cargos eletivos.
+**Parágrafo único.** A data ora instituída passará a integrar o Calendário Oficial de Datas e Eventos do Estado de Roraima.
 
-Art. 3' Esta Lei entra em vigor na data de sua publicação.
+**Art. 2º** O Dia Estadual da Mulher na Política tem como objetivos:
 
-Palácio Antânio Augusto Martins, 07 de junho de 2023
+I - conscientizar a sociedade sobre a importância da participação feminina na atividade política, incentivando, principalmente, as mulheres ao alistamento eleitoral; e
 
-Praça do Centro Cívico, 202 Centro -- Fone (95) 3623- 1395 -- Telefax (95) 3224-7777 CEP 69309-380 Boa Vista Roraima -- Brasi] -- ALE na Intemet: )coZO!:a!:!!.:lgz:br
+II - orientar a população feminina sobre os meios de participação na atividade política, bem como os procedimentos para filiação em partidos políticos com os quais tenham afinidade ideológica, motivando-a também a concorrer em cargos eletivos.
+
+**Art. 3°** Esta Lei entra em vigor na data de sua publicação.
+
+Palácio Antônio Augusto Martins, 07 de junho de 2023.
+
+Deputado Estadual SO-DADO SAMPAIO
+
+Presidente da Assembleia koe ativa do Estado de Roraima
+
+Praça do Centro Cívico, 202 - Centro - Fone (95) 3623-1395 - Telefax (95) 3224-7777 - CEP 69309-380
+
+Boa Vista - Roraima - Brasil - ALE na Internet: www.al.rr.leg.br

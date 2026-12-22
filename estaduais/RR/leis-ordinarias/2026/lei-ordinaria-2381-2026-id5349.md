@@ -13,28 +13,38 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.381, de 13 de maio de 2026
 
-Estado de Roraima 'Atnazõnia: patrimõrtio dos brclsileitos"
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI N' 2.381,DE 13 DE MAIO DE 2026
+LEI N° 2.381, DE 13 DE MAIO DE 2026.
 
-Alteia a redução da Lei n.' 983, de 26 de novembro .:le2014, que dispõe sobre a criação do Fundo Estadual de Cultura FUNCIILTURA instrumento dc Hlnanciamentodas políticas públictts de cultura de Rorainla. de naUreztl contábil especial e dá outras providências.
+Altera a redação da Lei n.° 983, de 26 de novembro de 2014, que dispõe sobre a criação do Fundo Estadual de Cultura - FUNCULTURA instrumento de financiamento das políticas públicas de cultura de Roraima, de natureza contábil especial e dá outras providências.
 
-O GOVERNADOR DO ESTADO DE RORAIMA Faço saber que a Assembleia Legislativa aprovou e eu sanciona a seguinte Lei
+O GOVERNADOR DO ESTADO DE RORAIMA:
 
-AÜ. I' O capot do art. 8' da Lei n' 983, de 26 de novembro de 2014, passaa vigorar conaa seguinte redação: "Art. 8' O FUNCUL;l'URA financiará proUetosculturais apresentados! !poi pessoasfísicas, por grupos ou coletivos culhnais, pç:ssoas jurídicas de direita público e de direito privado, com ou sem fins lucrativos, por meio de seléção púbiicit." (NR)
+Faço saber que a Assembleia Legislativa aprovou e eu sanciono a seguinte Lei:
 
-Art. 2' Fica acrescentado ao ait. 8' da Lei n' 983, de 2014, o $ 5' com a seguinte redação 'Ad.S'F...l
+**Art. 1°** O caput do art. 8º da Lei n° 983, de 26 de novembro de 2014, passa a vigorar com a seguinte redação:
 
-$ 5' O financiamento de ploletos culturais apresentados por g'tipos ou coletivos culturais ficará condicionado à indicação de seu representante,nos teimas estabelecidos em ]egulanlento." (NR)
+"Art. 8º O FUNCULTURA financiará projetos culturais apresentados por pessoas fisicas, por grupos ou coletivos culturais, pessoas jurídicas de direito público e de direito privado, com ou sem fins lucrativos, por meio de seleção pública." (NR)
 
-Art. 3' Esta Lei entra em vigor na data de sua publicação
+**Art. 2º** Fica acrescentado ao art. 8º da Lei n° 983, de 2014, o § 5° com a seguinte redação: 2
 
-Palácio Senador Hélio Campos/RR, 13 de maio de 2026
+"Art. 8° [...]
 
-(assinatura elett'única) FRANCISCO DOS SANTOS SAMPAIO Governador do Estado de Roraima - Interino
+**§ 5º** O financiamento de projetos culturais apresentados por grupos ou coletivos culturais ficará condicionado à indicação de seu representante, nos termos estabelecidos em regulamento." (NR)
 
-Documento assinadoeletrollicainei-Ltepor Francisco dos Santos Sampaio, iGovernador do Estado de Roraima, em 13/05/2026, às 19:43, conforme Aa. 5', Xlll, ''b", do Decreto N' 27.97 } -E/20 } 9
+**Art. 3º** Esta Lei entra em vigor na data de sua publicação
 
-A autenticidade do documento pode ser conferida no endereçojiUpsiZZsÊ!:u:go)í,l21:Zalllg111icat informando o código veri6icador 22304086 e o código CRC 8D0898B8.
+Palácio Senador Hélio Campos/RR, 13 de maio de 2026.
+
+(assinatura eletrônica)
+
+FRANCISCO DOS SANTOS SAMPAIO Governador do Estado de Roraima - Interino
+
+sei. Documento assinado eletronicamente por Francisco dos Santos Sampaio, Governador do
+
+Estado de Roraima, em 13/05/2026, às 19:43, conforme Art. 5°, XIII, "b", do Decreto N° a naura eletrônica 27.971-E/2019.
+
+A autenticidade do documento pode ser conferida no endereço https://sei.u.gov.br/autenticar informando o código verificador 22304086 e o código CRC 8D0898B8.
 
 13101.0001154/2026.15 22438756v2

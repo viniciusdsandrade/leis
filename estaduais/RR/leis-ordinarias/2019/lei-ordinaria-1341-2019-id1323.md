@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 1.341, de 25 de setembro de 2019
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 ASSEMBLEIA LEGISLATIVA L)o ESTAI)o DE l<o[iAIÀ4A .'buazõitia : Patrhnõnio dos [+iasi]eiios' ASSEMBLEIA LEGISLATIVA DE RORAIMA
 
 LEI N' 1.341, DE 25 DE SETEMBRO DE 2019

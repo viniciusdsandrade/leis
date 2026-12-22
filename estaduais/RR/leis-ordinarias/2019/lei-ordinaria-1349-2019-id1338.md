@@ -13,60 +13,70 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 1.349, de 08 de novembro de 2019
 
-ASSIEM]3LE:lA l-ll:(:llSLATIV,a. 1)(1) ESTÁ)(1) 1)E IRoRAl:MJs,. :Li lnzâilia : Patrintõniü {l.-)s IBrasileii'cts' ./X$SEtq 13LEIA Ll:Gal$LAT&H. DE ROR,NMA
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI N" 1.349,1)E 8 DE NOVEMBliO DE 2019
+LEI N° 1.349, DE 8 DE NOVEMBRO DE 2019
 
-Cria o programaBancode Empregosem prol da juventude,no âmbitoestadode Roraima, na forma que indica.
+Cria o programa Banco de Empregos em prol da juventude, no âmbito estado de Roraima, na forma que indica.
 
 O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA promulga:
 
-Art. I" l:ica criado o programaBanco de Empregospara a .Juventude.tbmentandoa inserção e escolarização clejovens no mercado de trabalho, capacitando-os e incorporando-os nas mais diversas áreas laborais, além de estimular o desenvolvimento económico e fol'talecel-
+**Art. 1º** Fica criado o programa Banco de Empregos para a Juventude, fomentando a inserção e escolarização de jovens no mercado de trabalho, capacitando-os e incorporando-os nas mais diversas áreas laborais, além de estimular o desenvolvimento econômico e fortalecer a participação da sociedade no processo de formulação de políticas e ações de geração de trabalho e renda.
 
-a participação da sociedade no processo de formulação de políticas e ações de geração de trabalho e renda.
+**Parágrafo único.** O programa Banco de Empregos contará com estrutura, gestão e finalidades estabelecidas nesta Lei, com prazo de duração indeterminado.
 
-I'arágrafo único. O programa Banco de Empregos contará com estrutura, gestão e llnalidades estabelecidas nesta Lei, com prazo de duração indeterminado.
+**Art. 2°** O Programa criado por esta Lei ficará vinculado administrativamente à Secretaria Estadual de Trabalho e Bem-Estar Social, ou outra que vier a substituí-la, que centre a atribuição de fomento à geração de emprego e renda.
 
-Ai't. 2" O Programacriado poi esta Lei licalá vinculadoadministrativamente à Secretaria Estadual de Trabalho e Bem-Estar Social, ou outra que vier a substituí-la, que centre a atribuição de fomento à geração de emprego e renda.
+**Art. 3°** São finalidades precípuas do programa de Empregos para a Juventude:
 
-Art. 3" São finalidades precípuas do programa de Empregos para a .juventude: 1 - a qualil:icação dos estudantes do Ensino Médio, correspondentes entre o I' (primeiro), 2' (segundo) e 3' (terceiro) i\nopara o mercadode trabalhoe inclusão social; 11- a prospecção de postos de trabalhos formais para desempregados ou subempregados ou piepará-los para o mercado dc trabalho e ocupações alternativas geradoras de renda; 111- possibilitar a preservação dos empregos em momentos de retração da atividade economiza;
+1 - a qualificação dos estudantes do Ensino Médio, correspondentes entre o 1° (primeiro), 2° (segundo) e 3° (terceiro) ano para o mercado de trabalho e inclusão social;
 
-IV- estimular a produtividade clo trabalho por meio do aumento da duração do vínculo empregatício; e
+Il - a prospecção de postos de trabalhos formais para desempregados ou subempregados ou prepará-los para o mercado de trabalho e ocupações alternativas geradoras de renda;
 
-V - incrementar a participação da sociedade no processo de formulação de políticas e anões de geração de trabalho e de renda no estado de Roraima
+III - possibilitar a preservação dos empregos em momentos de retração da atividade econômica;
 
-I'faça do Centro Cívico, 202 Centro - CE!) 6930 1-380 - Boa Vista -- [toraima Brasil. Pane(95) 4009-5500.'550 1 ALE-RR ila internet: httns://al.lr.le=.bl
+IV- estimular a produtividade do trabalho por meio do aumento da duração do vínculo empregatício; e
 
-ASSE:[ [L)T.F-]].A T.F](;]S]...\']'']VA ])o ]:STAR)( ) ])11:11 ( )1E{,A.Tl\.IA \.ii)ü t\t)i;t: l:'iiti'ii)) :lnit} (lcts f r;lsileii'i« /\S51:F.ll }l [.'],A E:<=tSI .A'l'l\lü\ DE RORAltqA
+V - incrementar a participação da sociedade no processo de formulação de políticas e ações de geração de trabalho e de renda no estado de Roraima.
 
-Art. 4" O Poder Executivo Estadual instituirá incentivos llscais às pessoas jurídicas que aciescentarena em seu quadro de empregados os iniciantes de ativiclacleno mercado de
+"Amazônia Património dos Brasileiros" ASSEMBLEIA LEGISLATIVA DE RORAIMA
 
-trabalho, oportunizanclo a .jovens e adultos o acesso ao primeiro emprego, beBI como nos seguintes casos
+**Art. 4°** O Poder Executivo Estadual instituirá incentivos fiscais às pessoas jurídicas que acrescentarem em seu quadro de empregados os iniciantes de atividade no mercado de trabalho, oportunizando a jovens e adultos o acesso ao primeiro emprego, bem como nos seguintes casos:
 
-1 - iniciativas cle incentivo llscal :t projetos de geração de emprego e renda; 11 - estimular pl-ogramascle apoio à gestão e ao desenvolvimento tJe cooperativas de trabalho, incubadoias tecnológicase pio.latosde economia solidária; 111- desenx.'olvimentode projeto de qualiílcação e requalillct\çãoprofissional de jovens;
+1 - iniciativas de incentivo fiscal a projetos de geração de emprego e renda;
 
-IV - desen\olver parcerias com órgãos oficiais c empreendedorespri\actos para projetos de incul)adorasde micro e pequenasempresas;
+Il - estimular programas de apoio à gestão e ao desenvolvimento de cooperativas de trabalho, incubadoras tecnológicas e projetos de economia solidária;
 
-V - incentivar as empresas estabelecidas no Estado a otêrecerel-nvagas para estágios e propiciaram contratos de primeiro eillprego; e
+III - desenvolvimento de projeto de qualificação e requalificação profissional de jovens;
 
-VI - implantar, nas áreas públicas de assistência social, o trabalho solidário, inserindo os .jovens profissionais nos pioglamas otici:tis e conveniados cle apoio a creches, asilos, associações de moradores, adolescentes e jovens, habitação e de portadores de necessidades especiais
+IV - desenvolver parcerias com órgãos oficiais e empreendedores privados para projetos de incubadoras de micro e pequenas empresas;
 
-Art. 5" Os cmpregaclores club aderirem tto piogratna instituído por esta Lei deverão reservar, no mínimo, 2% (dois por cento) das vagas de trabalho ao primeiro emprego. ] - caso a aplicação do percentual de que trata este artigo resulteem número fracionado: este deverá ser elevado até o prinlelro nt.lnlerointeiro subsequente; e
+V - incentivar as empresas estabelecidas no Estado a oferecerem vagas para estágios e propiciarem contratos de primeiro emprego; e
 
-11 - a percentagem cle que trata o c'c//2zr/ deste artigo deve ser garantida pelo período mínimo cle 3 (três) anos, a partir da data do início da concessão do benefício e/ou incentivo concedido.
+VI - implantar, nas áreas públicas de assistência social, o trabalho solidário, inserindo os jovens profissionais nos programas oficiais e conveniados de apoio a creches, asilos, associações de moradores, adolescentes e jovens, habitação e de portadores de necessidades especiais.
 
-Pí//(íg/'í{/o z,}/?/c-o. Em caso de descumprinlento do incisa ]] do art. 5', acanetará penalidade de devolução de ]00% (cem por cento) do incentivo fiscal já concedido à pessoa .jurídica, de modo que esta não mais poderá participar do programa instituído por esta Lei
+**Art. 5°** Os empregadores que aderirem ao programa instituido por esta Lei deverão reservar, no mínimo, 2% (dois por cento) das vagas de trabalho ao primeiro emprego.
 
-Art. 6" Os projetos e ações voltados ao cumprimento desta Lei serão amplamente divulgados, de lonala a propiciar a etetiva participação da sociedade civil.
+1 - caso a aplicação do percentual de que trata este artigo resulte em número fracionado. este deverá ser elevado até o primeiro número inteiro subsequente; e
 
-Art. 7" O Poder Executivo regulamentaráa presenteLei. no que couber, no prazo máximo de 90 (noventa) dias, contados da data de sua publicação, podendo firmar parcerias
+Il - a percentagem de que trata o caput deste artigo deve ser garantida pelo período mínimo de 3 (três) anos, a partir da data do início da concessão do benefício e/ou incentivo concedido.
 
-Praça do Cenlio Cívico, 202 Centro - CEP 69301-380 Boa Vista - Roraima - Brasil. Pane (95) 4009-5500/5501 A L E- R R lia internet : b!!JZâ;Zl!!L:11::!gg:lld
+**Parágrafo único.** Em caso de descumprimento do inciso II do art. 5°, acarretará penalidade de devolução de 100% (cem por cento) do incentivo fiscal já concedido à pessoa jurídica, de modo que esta não mais poderá participar do programa instituído por esta Lei.
 
-A.SS]:.:M 13],1iiIA J ,J'.( +]S!-A']']VA. L)( ) ]JS']'.zU])( ) 1:)]:: R( )ltAIMé\ '\t)t;'tZi3lli;t : Pi'il fil)IÓilit.l} (11:)S !3t'aSi lc'it'i:! rl com entidades p(iblicas e privacltts.oll.jetivancloa consecução dos objetivos previstos neste diploma legal
+**Art. 6°** Os projetos e ações voltados ao cumprimento desta Lei serão amplamente divulgados, de forma a propiciar a efetiva participação da sociedade civil.
 
-Palácio Antõnio AuMI/Marfins. 08 de novembro de 20 19.
+**Art. 7°** O Poder Executivo regulamentará a presente Lei, no que couber, no prazo máximo de 90 (noventa) dias, contados da data de sua publicação, podendo firmar parcerias
 
-PresiclenLe da Estado cle Roraima
+Praça do Centro Cívico, 202 - Centro - CEP 69301-380 - Boa Vista - Roraima - Brasil. Fone (95) 4009-5500/5501. ALE-RR na internet: https://al.mr.leg.br/.
 
-Praça do (:'ctlfro Cívico. 202 Centro - (:EP 69301-380 . Bati \.'isto - Roraiilla 13rasil. Fode(95) 4009-5500/550 1 AI,E-R R rla internet: l!!1]2â;Z/{N.n.leí!.l)d
+"Amazónia Património dos Brasileiros" ASSEMBLEIA LEGISLATIVA DE RORAIMA
+
+com entidades públicas e privadas. objetivando a consecução dos objetivos previstos neste
+
+diploma legal.
+
+Palácio Antônio Augusto Martins, 08 de novembro de 2019.
+
+Deputado Estadual Jalser Reme
+
+Presidente da Assembleia L gislativa do Estado de Roraima

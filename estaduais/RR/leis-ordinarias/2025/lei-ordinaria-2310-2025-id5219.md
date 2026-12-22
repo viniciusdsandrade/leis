@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.310, de 31 de dezembro de 2025
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 3Ü/12/2D2$,1g:27 $&l/GRR - 20$52993 - Lei Ordinária
 
 Estado de Roraima tj ! ta8nia: património dos brasileiros" LEIN':3'b\0 ,DÉ ]Ü. DE &2 n ÂO DE 2825

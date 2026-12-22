@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 829, de 01 de dezembro de 2011
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 \ A ASSEMBLÉIA LEGISLAI IVA DO ESTADO DE RORAIMA •'Aui.t/òii-.i. P.iihmúnii\* dos I)kimIl'Íh>.>
 
 A Força do Povo

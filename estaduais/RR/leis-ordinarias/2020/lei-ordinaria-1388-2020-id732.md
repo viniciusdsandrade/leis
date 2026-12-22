@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 1.388, de 22 de abril de 2020
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 ASSEh/{BT,FTA LEAIS'LATTVA D(') ESTADO T)E RORATMA À.nti\zunia:l)atrimânio tios Brasileiros: .EGISLAH\iA DE RORAl1l4A e#aXI Pqyf Õl-FiP» l $PRl
 
 LEI N' 1.388, DE 22 DE ABRIL DE 2020

@@ -13,38 +13,44 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 144, de 22 de dezembro de 2025
 
-\
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-@Wêx ASSEMBI.EiA LEGISLATIVA DO ESTADO nE RORAiN'iA IÍt:181. =i=!alma
+ASSEMBLEIA LEGIA ATIVA DORSEADO DE ROLA MEDI Roraima Assembleia Legislativa
 
-DECRETOLEGl$LATIVON.144/2025
+DECRETO LEGISLATIVO N. 144/2025
 
-Concede a comenda Orgulho de Roraima à pessoaque indica e dá outras providências.
+Concede a comenda Orgulho de Roraima à pessoa que indica e dá outras providências.
 
-A ASSEMBLEIALEGISLATIVA 1)0 ESTADODE RORAIMA I'azsaberqueo Plenário aprovou e eu, presidenteda Assembleia Legislativa, promulga o seguinte decreto legislativo:
+A ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA faz saber que o Plenário aprovou e eu, presidente da Assembleia Legislativa, promulgo o seguinte decreto legislativo:
 
-Art. I' Fica concedida a comenda Orgulho de Roraima, pelos relevantes serviços prestados ao estadode Rorainla, nos temposda Resolução Legislativa n. 010, de 07 de abril de 2UU9, ã:
+**Art. 1°** Fica concedida a comenda Orgulho de Roraima, pelos relevantes serviços prestados ao estado de Roraima, nos termos da Resolução Legislativa n. 010, de 07 de abril de 2009, a:
 
 1 - Ercy Farias Thomé Neta;
 
-11- Luciana Cabus Arcoverde;
+II - Luciana Cabus Arcoverde;
 
-ill - lvonilde da SalvaNascimento 'Bob do Caroebe 99 .
+III - Ivonilde da Silva Nascimento - "Bob do Caroebe";
 
-IV - Sérgio Pillon Guena;
+IV - Sérgio Pillon Guerra;
 
 V - Maclison Leandro Carvalho das Chagas;
 
 VI - Audry Torres dos Santos;
 
-Vll - Elisângela Moreira Cirino; VTTT- Kaylane Silvo Greco.
+VII - Elisângela Moreira Cirino;
 
-Art. 2' A Mesa Diretora adotará as providências necessáriasà realização da Sessão Especial de entrega da comenda constanteno presenteinstrumento nomiativo.
+VIII - Kaylane Silva Greco.
 
-Art. 3' Este decreto legislativo entra em vigor na data de suapublicação.
+**Art. 2°** A Mesa Diretora adotará as providências necessárias à realização da Sessão Especial de entrega da comenda constante no presente instrumento normativo.
 
-Palácio Antânio Augusto Martins, 22 de dezembro de 2025 FRANCISCO DOS :=:!;lde forma di9rtal por SANTOS SAUPAIO:óa3n7m200 SAM PAIO:68371 764200 0'caos:2026.02.06 17:23:11
+**Art. 3º** Este decreto legislativo entra em vigor na data de sua publicação.
 
-Deputado Estadual SOLDADO SAMPAIO Presidente da Assembleia Legislativa do Estado de Roraima
+Palácio Antônio Augusto Martins, 22 de dezembro de 2025.
 
-Praça do Centro Cívico, 202 Censo CEP 69301-380 Boa Vista--Roraima Brasil. Forte(95) 4009-5500/5501 ALE-RR na internet: httDs://al.rr.leg.br/
+FRANCISCO DOS Assinado de forma digital po FRANCISCO DOS SANTOS
+
+SANTOS SAMPAIO:68371764200 SAMPAIO:68371764200 Dados: -04C0 20260206 17:2311 Deputado Estadual SOLDADO SAMPAIO
+
+Presidente da Assembleia Legislativa do Estado de Roraima
+
+Praça do Centro Cívico, 202 - Centro - CEP 69301-380 - Boa Vista - Roraima - Brasil. Fone (95) 4009-5500/5501. ALE-RR na internet: https://al.rr.leg.br/.

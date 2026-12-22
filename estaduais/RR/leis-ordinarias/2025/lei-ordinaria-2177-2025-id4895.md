@@ -13,32 +13,36 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.177, de 24 de abril de 2025
 
-@ l$1ãnu ASSEmni.EiA LEGiSI.ATAVA DO ESTADO DE RORAÍMA liljlnoralma
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
 LEI N. 2.177, DE 24 DE ABRIL DE 2025
 
-Cria o Programa Pequeino Roraimense, que visa a implantaçêio de Sistema Biométrico de Identificação de Recém- Nascidos.
+Cria o Programa Pequeno Roraimense, que visa a implantação de Sistema Biométrico de Identificação de Recém Nascidos.
 
-O presidenteda ASSEMBLEIA LEGISLATlyA DO ESTADO.DE RORAIM.A promulga, nos termos do $ 8' do art. 43 da Constituição Estadual, a seguinte lei, resultante de prometo vetado pelo govemador do estado de Roraima e veto rdeitado. pelo parlamento estadual:
+O presidente da ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA promulga, nos termos do § 8º do art. 43 da Constituição Estadual, a seguinte lei, resultante de projeto vetado pelo governador do estado de Roraima e veto rejeitado pelo parlamento estadual:
 
-Art. I' Fica criado o ProgramaPequenoRoraimense,que visa a implantaçãode Sistema Biométrico de Identificação dos Recém-Nascidosno estado de Roraima.
+**Art. 1º** Fica criado o Programa Pequeno Roraimense, que visa a implantação de Sistema Biométrico de Identificação dos Recém-Nascidos no estado de Roraima.
 
-Art. 2' O Sistema de IdentiHlcaçãoBiométrico dos Recém-Nascidos consis;tena implantação de um banco de dados civil vinculando à impressão digital do recém-nascido ao de sua mãe.
+**Art. 2°** O Sistema de Identificação Biométrico dos Recém-Nascidos consiste na implantação de um banco de dados civil vinculando à impressão digital do recém-nascido ao de sua mãe.
 
-**Parágrafo único.** Na regulamentação do Sistema Biométrico, levará em consideração o porte do estabelecimentode saúdee o volume de panos mensal.
+**Parágrafo único.** Na regulamentação do Sistema Biométrico, levará em consideração o porte do estabelecimento de saúde e o volume de partos mensal.
 
-Art. 3' As impressões digitais serão colhidas após o nascimento por leitor biométrico eletrânico.
+**Art. 3º** As impressões digitais serão colhidas após o nascimento por leitor biométrico eletrônico.
 
 **Parágrafo único.** As identificações da mãe e do recém-nascido deverão ser certificadas antes da alta hospitalar.
 
-Art. 4' São recursos para implementação desse programa, além de outros:
+**Art. 4°** São recursos para implementação desse programa, além de outros:
 
-1 - o Fundo Estadual para Criança e Adolescente, criado pela Lei Estadual n. 224, de 30 de junho de 1999;
+I - o Fundo Estadual para Criança e Adolescente, criado pela Lei Estadual n. 224, de 30 de junho de 1999;
 
-11- o Fundo Estadual de SegurançaPública, criado pela Lei Estadual n. 1.:355,de 25 de novembro de 2019.
+II - o Fundo Estadual de Segurança Pública, criado pela Lei Estadual n. 1.355, de 25 de novembro de 2019.
 
-Art. 5' Esta Lei entra em vigor no prazo de 180 (cento e oitenta) dias, a pairtir da data de sua publicação.
+**Art. 5º** Esta Lei entra em vigor no prazo de 180 (cento e oitenta) dias, a partir da data de sua publicação.
 
-Palácio Antânio Augusto Martins, 24. de abril de 2025
+Palácio Antônio Augusto Martins, 24 de abril de 2025.
 
-Praça do Centro Cívico, 202 Centro-- CEP69301-380 BoaVista Roraima Brasil. Fone(95) 4009-5500/5501 .4LE-RR na internet: httDs://al.rr.leg:br/.
+LeTal SOLDADO SAMPAIO
+
+Presidente da Azer pleia Legislativa do Listado de Roraima
+
+Praça do Centro Cívico, 202 - Centro - CEP 69301-380 - Boa Vista - Roraima - Brasil. Fone (95) 4009-5500/5501. ALE-RR na internet: https://al.rr.leg.br/.

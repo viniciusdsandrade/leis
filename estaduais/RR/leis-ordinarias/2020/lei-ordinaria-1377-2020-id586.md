@@ -13,28 +13,26 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 1.377, de 03 de fevereiro de 2020
 
-.t;r.xl €. $
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-GOVERNO DE RORAIMA "Amazõnia: Património dos Brasileiras
+GOVERNO DE RORAIMA "Amazônia: Patrimônio dos Brasileiros"
 
-LEI N' /. 3?} DE .3 i)E /:evEKerK'o :#:
+LEINº 1•377 DE 3 DE FEVEREIRO DE 2020.
 
-{.
+Declara o Festejo de Bonfim, do Município de Bonfim, patrimônio cultural imaterial do Estado de Roraima.
 
-DE 2020
+O GOVERNADOR DO ESTADO DE RORAIMA,
 
-Declara o Festejo de Bonfím, do Município de Bonüim, património cultural imaterial do Estado de Roraima.
+Faço saber que a Assembleia Legislativa aprovou e eu sanciono a seguinte Lei:
 
-O GOVERNADOR DO ESTADO DE ROjtAIMA, Faço saber que a Assembleia Legislativa aprovou e eu sanciona a seguinteLei
+**Art. 1º** Fica o Festejo de Bonfim, do Município de Bonfim, declarado patrimônio cultural e imaterial do Estado de Roraima.
 
-Art. I' Fica o Festejo de Boníim, do Município de Bonnm, declarado patrinlânio cultural e imaterial do Estado de Roraima. q
+**Art. 2º** Esta Lei entra em vigor na data de sua publicação.
 
-Art. 2' Esta Lei entra em vigor na data de sua publicação. .[1
+Palácio Senador Hélio Campos, 3 de fevereiro de 2020.
 
-D i''-.l
+ANTONIO DENARIUM Governador do Estado de Roraima
 
-Palácio Senador Hélio Campos, ..3 de fere.,1 fo de 2020 g Ê
+Palácio Senador Hélio Campos
 
-Governador do Estado de Roraima
-
-Palácio Senador Hélio Campos Praça do Centro Cívico s/no- CEP: 69.301-380 -Boa Vista-RR Brasil E-mail.:gabinete@gabgov.rr.gov.br Forte/Fax:(95)21217930/ 21217932
+Praça do Centro Cívico s/n° - CEP: 69.301-380 -Boa Vista-RR - Brasil E-mail.gabinete @gabgov.rr.gov.br Fone/Fax: (95) 21217930 / 21217932

@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 499, de 19 de julho de 2005
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 LEI N° 499 DE 19 DE JULHO DE 2005. § V\*
 
 "Dispõe sobre a Reorganização Administrativa do Estado de Roraima e dá outras providências."

@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 1.903, de 22 de dezembro de 2023
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 Estado de Raraima "Amazânia: património dos brasileiros"
 
 LEI Ne 1.903, DE 22 DE DEZEMBRO DE 2023

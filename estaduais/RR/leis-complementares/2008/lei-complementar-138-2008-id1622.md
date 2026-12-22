@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 138, de 26 de junho de 2008
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 GOVERNO DE RORAIMA 5 "Amazônia: Patrimônio dos Brasileiros" S §
 
 LEI COMPLEMENTARN° 138 DE 26 DE JUNHO DE 2008. ss

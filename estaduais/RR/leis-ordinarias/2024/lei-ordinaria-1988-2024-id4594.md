@@ -13,34 +13,44 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 1.988, de 20 de maio de 2024
 
-Estado de Roraima "Amazânia: património dos brasileiros"
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI N9 1.988, DE 20 DE MAIO DE 2024
+Estado de Roraima
+
+"Amazônia: patrimônio dos brasileiros"
+
+LEI Nº 1.988, DE 20 DE MAIO DE 2024.
 
 Dispõe sobre o Dia Estadual da Jovem Advocacia no Estado de Roraima e dá outras providências.
 
-O GOVERNADORDO ESTADO DERORAIMA: Faço saber que a Assembleia Legislativa aprovou e eu sanciono a seguinte Lei:
+O GOVERNADOR DO ESTADO DE RORAIMA:
 
-Art. IQ Fica instituído o Dia Estadual da Jovem Advocacia, a ser comemorado, anualmente, no dia 16 de maio.
+Faço saber que a Assembleia Legislativa aprovou e eu sanciono a seguinte Lei:
 
-$ 1g Para efeito desta Lei, considera-se Jovem Advogado(a) aquele(a) que tenha até 5 (cinco) anos de inscrição nos quadros da Ordem dos Advogados do Brasil (OAB).
+**Art. 1º** Fica instituído o Dia Estadual da Jovem Advocacia, a ser comemorado, anualmente, no dia 16 de maio.
 
-$ 29 0 Dia Estadual da Jovem Advocacia passa a integrar o Calendário Oficial de Eventos do Estado de Roraima.
+**§ 1º** Para efeito desta Lei, considera-se Jovem Advogado(a) aquele(a) que tenha até 5 (cinco) anos de inscrição nos quadros da Ordem dos Advogados do Brasil (OAB).
 
-Art. 2e Poderá o Poder Executivo firmar parcerias corri a Sociedade Civil, em especial a Ordem dos Advogados do Brasil - Seccional Roraima para realizaçãode eventos com o objetivo de valorizar a Jovem Advocacia Roraimense.
+**§ 2º** O Dia Estadual da Jovem Advocacia passa a integrar o Calendário Oficial de Eventos do Estado de Roraima.
 
-Art. 3e Esta Lei entra em vigor na data de sua publicação
+**Art. 2º** Poderá o Poder Executivo firmar parcerias com a Sociedade Civil, em especial a Ordem dos Advogados do Brasil - Seccional Roraima para realização de eventos com o objetivo de valorizar a Jovem Advocacia Roraimense.
 
-Palácio Senador Hélio Campos/RR, 20 de maio de 2024
+**Art. 3º** Esta Lei entra em vigor na data de sua publicação.
 
-(assinatura eletrânica) ANTONIO DENARIUM Governador do Estado de Roraima
+Palácio Senador Hélio Campos/RR, 20 de maio de 2024.
 
-Documento assinado eletronicamente por Antonio Denarium, Governador do Estado de Roraima, em 20/05/2024,às 10:17. conforme Art. 5Q, Xlll, "b'', do Decreto Ne 27.971-E/2101g.
+(assinatura eletrônica) ANTONIO DENARIUM
 
-A autenticidade do documento pode ser conferida no endereço httDS://sei.rr.aov.br7autenticar informando o código
+Governador do Estado de Roraima
 
-Lel Ordlnãr$aCASA CIVIL/DÃTL/LEGiSLÃTIV<) ] 2ü] 8635 $E} q3]01 .0Q0]9$$/2Ü;:4.7] / Pg. ]
+Documento assinado eletronicamente por Antonio sei.
 
-ÊÊêêã#! verifícador 12851640 e o código CRC 9DA52036 13101.0001055/2024.71 12916615v2
+Denarium, Governador do Estado de Roraima, em 20/05/2024, às assinatura eletrônica 10:17, conforme Art. 5º, XIII, "b", do Decreto N° 27.971-E/2019.
 
-Le[ Ord[nãri(3À$A C[V[í./DATL/LEGi$LÂT]V'<) 129Q66]S $E! q3]0].OQO]O$$/2õ;:4.71/P9.2
+A autenticidade do documento pode ser conferida no endereço https://sei.rr.gov.br/autenticar informando o código
+
+Lei Ordinária CASA CIVIL/DATL/LEGISLATIVO 12916615 SEI 13101.0001055/2024.71/pg. 1 Me li verificador 12851640 e o código CRC 9DA52036.
+
+13101.0001055/2024.71 12916615v2
+
+Lei Ordinária CASA CIVIL/DATL/LEGISLATIVO 12916615 SEI 13101.0001055/2024.71/ pg. 2

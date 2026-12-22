@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 1.276, de 13 de julho de 2018
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 LEI N° 1276 DE 13 DE JULHO C)E 2018
 
 Garante aos alunos das instituições públicas e privadas de ensino do Estado de Roraima o acesso à água potável e filtrada e dá outras providências.

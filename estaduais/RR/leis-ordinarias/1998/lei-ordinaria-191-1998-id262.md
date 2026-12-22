@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 191, de 04 de março de 1998
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 LEI N° 191 de 04 de Março de 1998.
 
 'Dispõe sobre as políticas agrícola e agrária do Estado e dá outras providências."

@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 1.358, de 29 de novembro de 2019
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 GOVERNO DE RORAIMA ‘Amazônia: Patrimônio dos Brasileiros”
 
 LEIN° .,% DE 29 DE tJO’IEM’BRO DE2019.

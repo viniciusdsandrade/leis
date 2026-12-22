@@ -13,56 +13,72 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 56, de 17 de julho de 2002
 
-@9:5C 31/87/2002 NO575 gSSENBLEIR LE6ISIRTIUM4RAI51
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
 LEI COMPLEMENTAR N° 056 de 17 de julho de 2002.
 
-"Altera dispositivos da Lei Complementar n° 002, de 22 de setembro de 1993, que alterou a Lei Complementar n° 039, de 15 de maio de 2001, e da outras providencias."
+"Altera dispositivos da Lei Complementar n° 002, de 22 de setembro de 1993, que alterou a Lei Complementar n° 039, de 15 de maio de 2001, e da outras providências."
 
-• O GOVERNADOR DO ESTADO DE RORAIMA, faco saber que a Assembleia Legislativa aprovou e eu sanciono a seguinte Lei:
+O GOVERNADOR DO ESTADO DE RORAIMA, faço saber que a Assembléia Legislativa aprovou e eu sanciono a seguinte Lei:
 
-**Art. 1°** Os dispositivos a seguir elencados da Lei Complementar n° 039, de 15 de maio de 2001, que alterou a Lei Complementar n° 002 de 22 de setembro de 1993, passam a vigorar com a seguinte redacao:
+**Art. 1°** Os dispositivos a seguir elencados da Lei Complementar n° 039, de 15 de maio de 2001, que alterou a Lei Complementar n° 002 de 22 de setembro de 1993, passam a vigorar com a seguinte redação:
 
-**Art. 27.** O Estado de Roraima, para administracao da justica, divide-se em Comarcas e Termos Judiciais, que sao os seguintes:
+**Art. 27.** O Estado de Roraima, para administração da justiça, divide-se em Comarcas e Termos Judiciais, que são os seguintes:
 
-II a VII — OMISSIS;
+I - (VETADO )
 
-VIII — ( 'VETADO )
+II a VII - OMISSIS;
 
-• Art.31. OMISSIS
+VIII - ( VETADO )
 
-I—OMISSIS.
+**Art. 31.** OMISSIS
 
-III a XII -0MISSIS
+I-OMISSIS
 
-XIV — ( VETADO )
+II - ( VETADO )
 
-**Art.112.** OMISSIS
+Ill a XII - OMISSIS
 
-Palocio Senador Helio Campos - Praca do Centro Civico - Centro - Boa Vista Roraima - Brasil - CEP 69.301-380
+III - ( VETADO )
 
-ran...11j41/ ldrv - 22/7/2002 16:43:43
+XIV - ( VETADO )
+
+**Art. 112.** OMISSIS
+
+GABINETE DO GOVERNADOR Palácio Senador Hélio Campos - Praça do Centro Cívico - Centro - Boa Vista - Roraima - Brasil - CEP 69.301-3 GOVERNO DE RORAIMA Is.: (095) 623-1663/ 623-1979/ 623-1410 - Fax: (095) 623-24
+
+Idr - 22/7/2002 16:43:43
+
+GOVERNO DE RORAIMA
+
+"AMAZÔNIA: PATRIMÔNIO DOS BRASILEIROS"
 
 **§1°** a 3° OMISSIS
 
-**§ 3°** O Juiz que, atendendo a necessidade ou conveniencia dos servicos forenses, exercer cumulativamente sua funcao judicante com a de outra Vara Judicial ou Comarca percebera gratificacao de 10% (dez por cento) sobre seus vencimentos, proporcionalmente ao numero de dias acumulados.
+**§ 3°** O Juiz que, atendendo a necessidade ou conveniência dos serviços forenses, exercer cumulativamente sua função judicante com a de outra Vara Judicial ou Comarca perceberá gratificação de 10% (dez por cento) sobre seus vencimentos, proporcionalmente ao número de dias acumulados.
 
-**§ 4°** Percebera a mesma gratificacao prevista no paragrafo anterior o Juiz Auxiliar da Presidencia e o da Corregedoria Geral de Justica, bem como os integrantes da Turma Recursal dos Juizados Especiais, que desempenharao tais atribuicOes sem prejuizo das suas funcOes judicantes.
+**§ 4°** Perceberá a mesma gratificação prevista no parágrafo anterior o Juiz Auxiliar da Presidência e o da Corregedoria Geral de Justiça, bem como os integrantes da Turma Recursal dos Juizados Especiais, que desempenharão tais atribuições sem prejuízo das suas funções judicantes.
 
 Art. 257.
 
-Paragrafo unico. O M I S S I S".
+I - ( VETADO )
 
-**Art. 2°** As despesas decorrentes da aplicacao da presente Lei correrao a conta das dotacOes orcamentarias do Poder Judiciario, suplementadas, se necessario. (AC)
+II - ( VETADO )
 
-**Art. 3°** Esta Lei Complementar entra em vigor na data de sua publicacao.
+III - ( VETADO )
 
-**Art. 4°** Revogam-se as disposicOes em contrario.
+**Parágrafo único.** O MISSIS".
 
-Palacio Senador Helio Campos - RR, 17 de Julho de 2002.
+**Art. 2°** As despesas decorrentes da aplicação da presente Lei correrão à conta da lotações orçamentárias do Poder Judiciário, suplementadas, se necessário. (AC
 
-FRANCISCO FLAM PORTELA Governador do Est o de Roraima
+**Art. 3º** Esta Lei Complementar entra em vigor na data de sua publicação.
 
-Pal6cio Senador Helio Campos - Praca do Centro Civico - Centro - Boa Vista - Roraima Brasil - CEP 69.301-380
+**Art. 4°** Revogam-se as disposições em contrário.
 
-reds Idrv - 22/7/2002 16:43:43
+Palácio Senador Hélio Campos - RR, 17 de Julho de 2002.
+
+FRANCISCO FLAMARION PORTELA
+
+Governador do Estado de Roraima
+
+GABINETE DO GOVERNADOR Palácio Senador Hélio Campos - Praça do Centro Cívico - Centro - Boa Vista - Roraima - Brasil - CEP 69.301-380 GOVERNO DE RORAIMA Tels.: (095) 623-1663/ 623-1979/ 623-1410 - Fax: (095) 623-2410 Agora tese ravens cuidar da exé 22/7/2002 16:43:43

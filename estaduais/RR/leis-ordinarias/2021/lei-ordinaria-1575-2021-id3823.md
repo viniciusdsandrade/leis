@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 1.575, de 03 de dezembro de 2021
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 Estado de Ro raima Amazõnia: património dos brasileiros'
 
 LEI Ne 1.575, DE 03 DE DEZEMBRO DE 2021
@@ -31,7 +33,7 @@ Art. 2e A Secretaria de Estado das Cidades, Desenvolvimento Urbano e Gestão de 
 
 CAPhULO ll DOS N&EIS DE ATUAÇÃO DA ESTRUTURABÁSICA
 
-Art. 3Q A estrutura organizacional da Secretaria de Estado das Cidades, Desenvolvimento Urbano e Gestão de Convênios - SECIDADES. compreende:
+Art. 3º A estrutura organizacional da Secretaria de Estado das Cidades, Desenvolvimento Urbano e Gestão de Convênios - SECIDADES. compreende:
 
 1- nívelde Direção Superior. representado pelo Secretário de Estado, com funções relativas à liderança e articulação institucional ampla do setor de atividades centralizadas pela Secretaria, inclusive a representação e as relações entre secretarias governamentais e municipais;
 
@@ -109,7 +111,7 @@ d) Núcleo de Informática. (NR)
 
 Art. 5QCompeteao Departamento de Desenvolvimento Urbanoe Regional, coordenar e acompanhar a elaboração de projetos envolvendo planejamento,estruturação, acessibilidadee mobilidade Urbana, interligando os órgãos e entidades do Executivo com os Municípios.(NR)
 
-Art. 6Q Compete ao Departamento de Gestão de Programas Socioeconómicos planejar, organizar. dirigir, coordenar, executar, controlar e avaliar as ações setoriais a cargo dos Municípiosatendidos pela SECIDADES,acompanhar e monítorar as resultados das ações sociais desenvolvidaspelo Executivo. (NR)
+Art. 6º Compete ao Departamento de Gestão de Programas Socioeconómicos planejar, organizar. dirigir, coordenar, executar, controlar e avaliar as ações setoriais a cargo dos Municípiosatendidos pela SECIDADES,acompanhar e monítorar as resultados das ações sociais desenvolvidaspelo Executivo. (NR)
 
 Art. 7e Compete ao Departamento de Apoioa Captação de Recursos identificar, selecionar, planejar, realizar ações. cumprir cronogramas, coordenar, supervisionar e avaliar projetos e ações para promover investimentos, bem como captar recursos com a f:inalidade de promover investimentos habitacionais de interesse social e infraestrutura nos Municípios. (NR)
 

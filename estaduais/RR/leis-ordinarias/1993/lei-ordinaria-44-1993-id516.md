@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 44, de 13 de julho de 1993
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 LEI NO 044 DE 13 DE JULHO DE 1993
 
 AUTORIZA O PODER EXECUTIVO A ABRIR CRÉDITO ESPECIAL ATÉ O LIMITE DE CR\* 2.603.680.000,00 (DOIS BILHÕES, SEISCENTOS E TRÊS MILHÕES E SEISCEN TOS E OITENTA MIL CRUZEIROS) E DÂ OUTRAS PROVIDÊNCIAS.
@@ -23,9 +25,9 @@ Art. IO - Fica o Poder Executivo autorizado a abrir Crédí to Especial à Lei O
 
 **Art. 20** - Os recursos necessários ao atendimento do crédi to autorizado no artigo anterior decorrerão da anulação parcial da dota ção indicada no anexo II, de conformidade com o previsto no art. 43, in ciso III, da Lei no 4.320, de 17.03.64.
 
-Art. 3Q - Esta Lei entrará em vigor na data de sua publicação.
+Art. 3º - Esta Lei entrará em vigor na data de sua publicação.
 
-Art. 4Q - Revogam-se as disposições em contrário
+Art. 4º - Revogam-se as disposições em contrário
 
 Palácio Senador Hélio Campos-RR, 13 de julho de 1993,
 

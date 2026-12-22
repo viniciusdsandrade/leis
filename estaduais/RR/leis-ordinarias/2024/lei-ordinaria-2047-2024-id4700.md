@@ -13,28 +13,36 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.047, de 04 de setembro de 2024
 
-g ASSEMBLEIA LEGiSLATivA no ESTADO DE RORAiMA lilv;lBI e:=i:ellna
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI N' 2.047,DE 04 DE SETEMBRO DE 2024
+LEI N° 2.047, DE 04 DE SETEMBRO DE 2024
 
 Dispõe sobre o fornecimento de uniformes escolares no âmbito das escolas da rede pública estadual de ensino no estado de Roraima.
 
-Faço saber que a ASSEMBLEIA LEGISLATIVA DO ESTADO l)E RORAIMIA aprovou, o Govemadordo Estadode Roraima,nos termosdo $ 4' do art. 43 da ConstituiçãoEstadual sancionou, e eu, Soldado Sampaio, Presidente da Assembleia Legislativa, promulgo a seguinte Lei
+Faço saber que a ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA aprovou,
 
-Art. I' Fica autorizado ao Poder Executivo, por meio da Secretaria de Educaç;ão,fomecer pelo menos 2 (dois) unifomles completos aos estudantes das escolas públicas da rede estadualde ensino.
+o Governador do Estado de Roraima, nos termos do § 4° do art. 43 da Constituição Estadual sancionou, e eu, Soldado Sampaio, Presidente da Assembleia Legislativa, promulgo a seguinte Lei:
 
-Art. 2' Os unifomtes escolaresfomecidos pelo governo do estado de Roraima deverão ser compostos, no mínimo, pelas seguintespeças: 1 - camiseta com o logotipo da escola; 11- calça, saia ou bemauda,conforme o gênero do aluno;
+**Art. 1°** Fica autorizado ao Poder Executivo, por meio da Secretaria de Educação, fornecer pelo menos 2 (dois) uniformes completos aos estudantes das escolas públicas da rede estadual de ensino.
 
-lll-tênis ou sapatos na corpreta.
+**Art. 2°** Os uniformes escolares fornecidos pelo governo do estado de Roraima deverão ser compostos, no mínimo, pelas seguintes peças:
 
-Art. 3' O número de unifomtes fomecidos aos alunos deverá ser suficiente para que possam utiliza-los durante todo o ano letivo.
+1 - camiseta com o logotipo da escola;
 
-Art. 4' O Poder Executivo estadual Hlcaráresponsável por estabelecer os critérios -eprazos para a distribuição dos uniformes escolares, garantindo que os alunos matriculados na rede pública de ensino soam atendidos antes do início do ano letivo.
+II - calça, saia ou bermuda, conforme o gênero do aluno;
 
-Art. 5' As despesas deconentes desta Lei correrão por conta de dotações consignadas no Orçamento da Secretaria de Educação do Estado de Roraima, o qual será supl-3mentado,se necessário.
+III - tênis ou sapatos na cor preta.
 
-Art. 6' Esta Lei entra em vigor após decorridos 60 (sessenta)dias da sua publicação oficial.
+**Art. 3°** O número de uniformes fornecidos aos alunos deverá ser suficiente para que possam utilizá-los durante todo o ano letivo.
 
-Palácio Antânio Martins, 04 de setembro de 2024
+**Art. 4°** O Poder Executivo estadual ficará responsável por estabelecer os critérios e prazos para a distribuição dos uniformes escolares, garantindo que os alunos matriculados na rede pública de ensino sejam atendidos antes do início do ano letivo.
 
-Palácio Antõnio Martins Praça do Centro Cívico, 202 - CEP: 69.301-380 - Boa Vista - Roraima Brasil Site: https:/I'al.rr.leg.br
+**Art. 5º** As despesas decorrentes desta Lei correrão por conta de dotações consignadas no Orçamento da Secretaria de Educação do Estado de Roraima, o qual será suplementado, se necessário.
+
+**Art. 6°** Esta Lei entra em vigor após decorridos 60 (sessenta) dias da sua publicação oficial.
+
+Palácio Antônio Martins, 04 de setembro de 2024.
+
+Deputado Estad dal SOLDADO SAMPAIO a Legislativa do Estado de Roraima
+
+Palácio Antônio Martins - Praça do Centro Cívico, 202 - CEP: 69.301-380 - Boa Vista - Roraima - Brasil - Site: https://al.rr.leg.br

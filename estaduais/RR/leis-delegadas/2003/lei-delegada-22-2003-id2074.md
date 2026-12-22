@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Delegada nº 22, de 13 de fevereiro de 2003
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 LEI DELEGADA N° 22 DE 13 DE FEVEREIRQ DE 2003.
 
 Altera o Art. 3° da Lei Delegada n° 08, de 16 de Janeiro de 2003, que trata da reestruturação da Secretaria de Estado de Obras e Serviços Públicos e da outras providências.

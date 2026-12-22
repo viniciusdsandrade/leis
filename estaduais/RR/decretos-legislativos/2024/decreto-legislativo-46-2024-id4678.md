@@ -13,20 +13,26 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 46, de 03 de julho de 2024
 
-b
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-@ 9K ASSEMBLEIA i.EGiSLATlvA DO ESTADO nE RORAiMA liil8i j:oraima
+ASSE MERA LUCIA IVA DO ESTADO DE RORAIMA MEI Reaima
 
-DECRETOLEGISLATIVON.46/2024
+DECRETO LEGISLATIVO N. 46/2024
 
 Concede a Comenda Orgulho de Roraima ao policial militar Lindomar Ferreira Sobrinho.
 
-A ASSEMBLEIA LEG[SLATI'//\ ])O ESTAI)O ])E ROjtAIMIA faz saber que o Plenário aprovou e eu, presidenteda Assembleia Legislativa, promulgo c. seguinte decreto legislativo: Art. I' Fica concedida a Comenda Orgulho de Roraima, criada pelam Resolução n' 10, de 08 de abril de 2009, ao policial militar Lindomar Ferreira Sobrinho
+A ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA faz saber que o Plenário aprovou e eu, presidente da Assembleia Legislativa, promulgo o seguinte decreto legislativo:
 
-Art. 2' A Mesa Diretora adotará as providências necessáriaspara a realização de sessãopara entrega da comenda constante do presente instrumento normativo.
+**Art. 1º** Fica concedida a Comenda Orgulho de Roraima, criada pela Resolução n° 10, de 08 de abril de 2009, ao policial militar Lindomar Ferreira Sobrinho.
 
-Art. 3' Este decreto legislativo entra em vigor na data de sua public;ação.
+**Art. 2°** A Mesa Diretora adotará as providências necessárias para a realização de sessão para entrega da comenda constante do presente instrumento normativo.
 
-Palácio Antânio Augusto Marfins, 03 de julho de 2024
+**Art. 3º** Este decreto legislativo entra em vigor na data de sua publicação.
 
-Praçado Centro Cívico, 202 Centro CEP 69301-380 Boa Vista Roraima Brasil. Fine(95) 4009-5500/5501 ALE-RR na internet: hUos://al.rr. ieg.br/.
+Palácio Antônio Augusto Martins, 03 de julho de 2024.
+
+Deputado Estalat SOLDADO SAMPAIO
+
+Presidente da Assemi leia Legislativa do Estado de Roraima
+
+Praça do Centro Cívico, 202 - Centro - CEP 69301-380 - Boa Vista - Roraima - Brasil. Fone (95) 4009-5500/5501. ALE-RR na internet: https://al.rr.leg.br/

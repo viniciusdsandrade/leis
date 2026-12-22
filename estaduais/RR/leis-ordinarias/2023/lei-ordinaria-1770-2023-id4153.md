@@ -13,38 +13,52 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 1.770, de 05 de janeiro de 2023
 
-)L'r tl\. Uldç:, r«Ç'. .. . ' 'P ., ê\.) SEI/GRR- 7362356- Lei Ordinária https://sei.rr.gov.br/sei/controlador.php?deão-documento.imprimir.w.
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Estado de Roraima 'Attlazõtüa: patrimõttio dos brasileiros''
+PL 4I2=2 Turi.
 
-LEIA'1.770,DE5DEJANEIRODE2023
+SEI/GRR - 7362356 - Lei Ordinária https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_w..
 
-Dispõe sobre as obrigações que especifica e dá outras providências
+Estado de Roraima
 
-O GOVEjiNADOR DO ESTADO DE RORAIMA
+"Amazônia: patrimônio dos brasileiros"
 
-Faço saber que a Assembleia Legislativa aprovou e eu sanciono a seguinte Lei
+LEI N° 1.770, DE 5 DE JANEIRO DE 2023.
 
-Art. I' O Estado de Roraima assumirá as obrigações de consumo de energia elétrica dã Companhia de Aguas e Esgotos dc Roraima - CAER, que foram objeto de demandasjudiciais, com trânsito em julgado e inscritas elr] precatório, até 3 1 dc dezembro de 2022. =ã
+Dispõe sobre as obrigações que especifica e dá outras providências.
 
-Art. 2' O pagamento dos precatórios deverá observar a ordem cronológica e o regime especial garantido ao Estado de Roraima, conforme os procedimentosconstitucionais a serem conduzidos pelo Tribunal de Justiça do Estadode Roraima.
+O GOVERNADOR DO ESTADO DE RORAIMA:
 
-Art. 3' A CAER Ricaimpedida, até a quitação integral das obrigações previstas no art. tE: desta lei, a receber subvenções do Estado de Roraima à conta do Tesouro Estadual, salvo aportes de capitíjjl para investimento eln obras para universalização do saneamentoprevista na Lei Federal n' 14.026/20.
+Faço saber que a Assembleia Legislativa aprovou e eu sanciono a seguinte Lei:
 
-Art. 4' EstaLei entraem vigor na datade suapublicação
+**Art. 1º** O Estado de Roraima assumirá as obrigações de consumo de energia elétrica «a
 
-Palácio Senador Hélio Campos/]iR, 5 de janeiro de 2023
+Companhia de Águas e Esgotos de Roraima - CAER, que foram objeto de demandas judiciais, com trânsito. em julgado e inscritas em precatório, até 31 de dezembro de 2022.
 
-(assinaturaeletrõnica) ANTONIO DENARIUM Governador do Estado de Roraima
+**Art. 2°** O pagamento dos precatórios deverá observar a ordem cronológica e o regime
 
-Documentoassinadoeletronicamcntepor Antonio Denarium, Governador do Estado de Roraima, em 05/0 1/2023, às 20:53, confon-ne Art. 5', Xlll, "b", do Decreto N' 27.971- E/2019
+especial garantido ao Estado de Roraima, conforme os procedimentos constitucionais a serem conduzidos pelo Tribunal de Justiça do Estado de Roraima.
 
-l of2 l0/01/2023 11:16
+**Art. 3º** A CAER fica impedida, até a quitação integral das obrigações previstas no art. l°
 
-SEI/GRR - 7362356 - Lei Ordinária https://sei.rr.gov.br/sei/controlador.php?acao-documento.imprimir.w
+desta lei, a receber subvenções do Estado de Roraima à conta do Tesouro Estadual, salvo aportes de capital: para investimento em obras para universalização do saneamento prevista na Lei Federal n° 14.026/20.
 
-A autenticidade do documento pode ser conferida no endereço bH]2$;ZZ$Ê!:U,gg1::!2r/autent car informando o código verificador 7293643 e o código CRC 7] 5BE860.
+**Art. 4°** Esta Lei entra em vigor na data de sua publicação.
+
+Palácio Senador Hélio Campos/RR, 5 de janeiro de 2023.
+
+(assinatura eletrônica) ANTONIO DENARIUM
+
+Governador do Estado de Roraima
+
+Documento assinado eletronicamente por Antonio Denarium, Governador do Estado de
+
+seil a Roraima, em 05/01/2023, às 20:53, conforme Art. 5°, XIII, "'", do Decreto N° 27.971- assinatura eletrónica E/2019.
+
+10f2 10/01/2023 11:16 SEI/GRR - 7362356 - Lei Ordinária https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_w...
+
+A autenticidade do documento pode ser conferida no endereço https://sei.r.gov.br/autenticar informando o código verificador 7293643 e o código CRC 715BE860.
 
 13101.0004303/2022.74 7362356v3
 
-2 of2 l0/01/2023 11:16
+2 of2 10/01/2023 11:16

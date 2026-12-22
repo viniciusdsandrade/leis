@@ -13,70 +13,84 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.348, de 05 de março de 2026
 
-Estado de Roraima 'Amazâlaia: patrürlâtllo dos brasileiros"
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI N' 2.348,DE 5 DE MARÇO DE 2026
+LEI N° 2.348, DE 5 DE MARÇO DE 2026.
 
-Institui a Política de Promoção da Agenda 2030 para o Desenvolvimento Sustentável no Estado de Roraima e dá outras previ-dências.
+Institui a Política de Promoção da Agenda 2030 para o Desenvolvimento Sustentável no Estado de Roraima e dá outras providências.
 
-OGOVERNADORDOESTADODERORAIMA: Faço saber que a Assembleia Legislativa aprovou e eu sanciono a seguinte Lei
+O GOVERNADOR DO ESTADO DE RORAIMA:
 
-Art. I' Fica instituída a Política de Promoção da Agenda 2030 para o Desenvolvimento Sustentávelno estado de Rotaima, com a H]na]idadede imp]ementar os Objetivos (]e Desenvolvimento Sustentável (ODS) estabelecidospela Organização dasNações Unidas (ONU). 't
+Faço saber que a Assembleia Legislativa aprovou e eu sanciono a seguinte Lei:
+
+**Art. 1º** Fica instituída a Política de Promoção da Agenda 2030 para o Desenvolvimento Sustentável no estado de Roraima, com a finalidade de implementar os Objetivos de Desenvolvimento Sustentável (ODS) estabelecidos pela Organização das Nações Unidas (ONU).
 
 **Parágrafo único.** O poder público estadual e municipal deverá considerar, na formulação de políticas, planos e programas, os princípios, objetivos e metas da Agenda 2030 para o Desenvolvimento Sustentável.
 
-Art. 2' São objetivos da Política de Promoção da Agenda 2030 para o Desenvolviniénto Sustentável no estado de Roraima:
+**Art. 2°** São objetivos da Política de Promoção da Agenda 2030 para o Desenvolvimento Sustentável no estado de Roraima:
 
-1 - reconhecer o papel estratégico do planeamento integrado nas políticas públicas ambientais, sociais, urbanas,económicas, culturais e de saúde;
+I - reconhecer o papel estratégico do planejamento integrado nas políticas públicas ambientais, sociais, urbanas, econômicas, culturais e de saúde;
 
-11- integrar os Objetivos de Desenvolvimento Sustentável (ODS) aos planos, programas e políticas públicas do estado; 111- implementar a Agenda 2030 nas entidadesdo poder público estadual;
+II - integrar os Objetivos de Desenvolvimento Sustentável (ODS) aos planos, programas e políticas públicas do estado;
 
-IV - fomentar a participação dos diversos atores sociais e políticos na implementação idos ODS;
+III - implementar a Agenda 2030 nas entidades do poder público estadual;
 
-V - garantir a transparência,publicidade e participação social em todas as fases do processo de implementação dos ODS;
+IV - fomentar a participação dos diversos atores sociais e políticos na implementação dos ODS;
 
-VI - cadastrar,monitoras e avaliar os indicadores e metas da Agenda 2030;
+V - garantir a transparência, publicidade e participação social em todas as fases do processo de implementação dos ODS;
 
-Vll - apoiar e incentivar iniciativas da sociedade civil alinhadas aos OD S;
+VI - cadastrar, monitorar e avaliar os indicadores e metas da Agenda 2030;
 
-Vlll - promover articulaçãoentre os setorespúblico, privado e sociedadecivil para disseminação e execução da Agenda 2030
+VII - apoiar e incentivar iniciativas da sociedade civil alinhadas aos ODS;
 
-Art. 3' Compete ao Poder Público Estadual, em articulação com os muulicípios de Roraima: 1 - elaborar planos de ação e deHlnir estratégias para a execução dos ODS; 11- propor instrumentos normativos e operacionais para a implementaçÊíoda Agenda 2030; 111- acompanhar e monitorar os indicadores dos ODS, publicando relatórios periódicos de avaliação;
+VIII - promover articulação entre os setores público, privado e sociedade civil para disseminação e execução da Agenda 2030.
 
-IV - produzir subsídios para discussões sobre o desenvolvimento sustentável em fóruns locais, estaduais,nacionais e intemacionais;
+**Art. 3°** Compete ao Poder Público Estadual, em articulação com os municípios de Roraima:
 
-V - identificar, sistematizar e divulgar boas práticas e iniciativas voltadas ao cumprimento dos 0DS;
+I - elaborar planos de ação e definir estratégias para a execução dos ODS;
 
-VI - promover a cooperação entre os entes federativos e entre órgãos e entidades estaduais e munictpats;
+II - propor instrumentos normativos e operacionais para a implementação da Agenda 2030;
 
-Vll - assegurar a participação popular em todas as etapas do processo
+III - acompanhar e monitorar os indicadores dos ODS, publicando relatórios periódicos de avaliação;
 
-Art. 4' O Poder Público estadual poderá promover, em parceria com -osmunicípios, ações de educaçãopara a sustentabilidade,com foco nos Objetivos de DesenvolvimentoSustentávelda Agenda
+IV - produzir subsídios para discussões sobre o desenvolvimento sustentável em fóruns locais, estaduais, nacionais e internacionais;
 
-$l' As açõesreferidas no captardeverão contemplar, prioritariamente, a rede pública de ensino, por meio da inclusão de conteúdos e atividades voltadas à conscientização ambiental, cidadania, justiça social e desenvolvimento sustentável.
+V - identificar, sistematizar e divulgar boas práticas e iniciativas voltadas ao cumprimento dos ODS;
 
-$2' Serão incentivadas atividades interdisciplinares, proJetos pedalgógicos e fomiaçào continuada para professores, em articulação com os órgãos de educação.
+VI - promover a cooperação entre os entes federativos e entre órgãos e entidades estaduais e municipais;
 
-Art. 5' A aprovação do documento-base da Política de Promoção da .Agenda 2030 para o Desenvolvimento Sustentável será precedida da realização de audiências públicas. $l' O edital de convocação será publicado com, no mínimo, 30 (trinta) dias de antecedência, no Diário Oficial do estado, em jamais de grande circulação e em meios di.vitais. $2' A proposta de implementação da política deverá estar disponível para consulta pública durante o período que antecede as audiências.
+VII - assegurar a participação popular em todas as etapas do processo.
 
-$3' A realização das audiênciaspúblicas não exime o Poder Público de garantir a participação social contínua no processo de elaboração e execução da política
+**Art. 4°** O Poder Público estadual poderá promover, em parceria com os municípios, ações de educação para a sustentabilidade, com foco nos Objetivos de Desenvolvimento Sustentável da Agenda 2030.
 
-$4' Serão realizadas, no mínimo, uma audiência pública por região do estado de Roraima e uma consulta online com ampla divulgação.
+**§ 1º** As ações referidas no caput deverão contemplar, prioritariamente, a rede pública de ensino, por meio da inclusão de conteúdos e atividades voltadas à conscientização ambiental, cidadania, justiça social e desenvolvimento sustentável.
 
-Art. 6' O Poder Público Estadual e os municípios deverão publicar, anualmente, relatório de acompanhamento da implementação da Política.
+**§ 2º** Serão incentivadas atividades interdisciplinares, projetos pedagógicos e formação continuada para professores, em articulação com os órgãos de educação.
 
-**Parágrafo único.** O relatório deverá conter dados sobre o desempenho dos indicadores dos C)DS e as ações planeadas para promover melhorias contínuas.
+**Art. 5º** A aprovação do documento-base da Política de Promoção da Agenda 2030 para o Desenvolvimento Sustentável será precedida da realização de audiências públicas.
 
-Art. 7' As açõe.snecessáriasà impleialentaçãoda Política de Promoçãoda Agenda 2030 para o Desenvolvimento Sustentável poderão ser incluídas nos instrumentos de planejamento orçamentário do estado de Roraima, especialmenteno Plano Plurianual (PPA), na Lei de Diretrizes Orçamentárias (LDO) e na Lei Orçamentária Anual(LOA). ' "~
+**§1°** O edital de convocação será publicado com, no mínimo, 30 (trinta) dias de antecedência, no Diário Oficial do estado, em jornais de grande circulação e em meios digitais.
 
-Art. 8' Esta lei entra em vigor na data de sua publicação
+**§2°** A proposta de implementação da política deverá estar disponível para consulta pública durante o período que antecede as audiências.
 
-Palácio Senador Hélio Campos/RR, 5 de março de 2026
+**§3°** A realização das audiências públicas não exime o Poder Público de garantir a participação social contínua no processo de elaboração e execução da política.
 
-(assinatura elettâttica) ANTONIO DENARIUM Governador do Estado de Roraima
+84° Serão realizadas, no mínimo, uma audiência pública por região do estado de Roraima e uma consulta online com ampla divulgação.
 
-assinadoeletronicamentepor Antonio Denarium, Governador' do Estado de em 05/03/2026, às 16:41, conforme Art. 5', Xlll, "b", do Decreto N' 27.971-E/2019
+**Art. 6º** O Poder Público Estadual e os municípios deverão publicar, anualmente, relatório de acompanhamento da implementação da Política.
 
-A autenticidade do documento pode ser conferida no endereço]3Üt2s:ZZse!.:rege)í:bda141g!!!!sat infomaando o código veriüicador 21424502 e o código CRCB935DDD9.
+**Parágrafo único.** O relatório deverá conter dados sobre o desempenho dos indicadores dos ODS e as ações planejadas para promover melhorias contínuas.
+
+**Art. 7º** As ações necessárias à implementação da Política de Promoção da Agenda 2030 para o Desenvolvimento Sustentável poderão ser incluídas nos instrumentos de planejamento orçamentário do estado de Roraima, especialmente no Plano Plurianual (PPA), na Lei de Diretrizes Orçamentárias (LDO) e na Lei Orçamentária Anual (LOA).
+
+**Art. 8º** Esta lei entra em vigor na data de sua publicação.
+
+Palácio Senador Hélio Campos/RR, 5 de março de 2026.
+
+(assinatura eletrônica) ANTONIO DENARIUM
+
+Governador do Estado de Roraima
+
+sei! Documento assinado eletronicamente por Antonio Denarium, Governador do Estado de assinatura Roraima, em 05/03/2026, às 16:41, conforme Art. 5°, XIII, "b", do Decreto N° 27.971-E/2019. eletrônica A autenticidade do documento pode ser conferida no endereço https://sei.rr.gov.br/autenticar informando o código verificador 21424502 e o código CRC B935DDD9.
 
 13101.0000373/2026.87 21426916v3

@@ -13,60 +13,86 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 1.191, de 06 de julho de 2017
 
-ESTADO DE &ORAIMA "Àmüz6nia: Património dü$ Brasileiros"
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-CONSIDERANI)O o expedienteoriundo da Assembleia Legislativa do Estado de Roraiina, sob o n' Ofício n' C)82/2017/S.L/PRÓS., que informa a derrubadaparcial do veto apostoa referida Lei. Rcpubliquc-se.
+ESTADO DE RORAIMA
 
-HEIN"1.19íDE06DEJULlqO »E2017 "Dá nova re(caçãoaa AI't. 2", capot c $ 1'; revoga seus$$ 2' e 3' da Lei n" 1024,de 12 de janeiro de 2Q}6"
+"Amazônia: Patrimônio dos Brasileiros"
 
-A GaVE&NADORA Da ESTADO DE RORA}MA
+CONSIDERANDO o expediente oriundo da Assembleia Legislativa do Estado de Roraima, sob o n° Ofício n° 082/2017/S.L/PRES., que informa a derrubada parcial do veto aposto a referida Lei. Republique-se.
 
-Faço saber (]uc a Asscnlblcia Legislativa aprovou c eu sanciona 2] seguinte Lei
+LEI N° 1.191 DE 06 DE JULHO DE 2017.
 
-Art. I' O $ 2' cloArt. I', da Lei n' 1.024, dc 12 dc janciio dc 2016, passaa vigorar com a seguinte icclação:
+"Dá nova redação ao Art. 2°, caput e § 1°; revoga seus §§ 2° e 3º da Lei n° 1024, de 12 de janeiro de 2016".
 
-$ 2" Uma ve: quitado illtegi'atnietlte ott purcelcldo o (tébilo. e:cceto os hoilolários advocülícios devidos, u Pt'oc\tradoria Geral clo Estado de Rorainta, pot' sez{Departcmietlto de Pi'atesta Extt'ajudicial. Jol'llecet'á ao devedor,pot' meto de cat'ta de atulêtlcia, autor'ilação para o ievantcullulto do protesto, que son ente poderá se} e.Íetivado após o pagümetlto pelo levedol dos enlolutilelltos. taxas e dcmuis ctespesas ptevisfas en\ lei, doidas uo Tubeliotluto cle Protesto de Títtllos e Docwnetuos. (NR}
+A GOVERNADORA DO ESTADO DE RORAIMA:
 
-Art. 2' O Art. 2', capaz/e $ 1', da Lei n' 1024, de 12 de janeiro de 2016, passa a ter a seguinte redução:
+Faço saber que a Assembleia Legislativa aprovou e eu sanciono a seguinte Lei:
 
-A}'l. 2' Na cobt'clttçacie cp'éditosdo Estado cte Rorainla, de sitas Atitat'quias e Fundações Pt'tblicas, .f\ca Q Ptocil}.a(tolice-Geral do Estctdo de Rotaintc! autorizada a não Qui=at :xec'rações Jlscais re/eretuesücis débitos ti'ibiltcirios e }lão-ti'ibutários.e a desisli}lhas !xecuções fiscais fá ajuf:idas. cluando o paio clo c} éclffo iltsci'ilo elt?Dívida ,{tiva ÍnF iÜ-al nli inÍ( i'iflr n 4n /nnriiPnf.l) l f liindpc Fiçf'..;r HA F«,.,l,- ,.l. p..'n:n-n l rrron /Nlnl ' 'E!"' )u in.feriu a 40(qualetlía) Ullidades Fiscais do Estado de Rotainlcl - UFERR.(NR) \; }' l Pclla Ptls de anel'içar do linTite estabelecido no capot .desteut'ligo, deveráser'levam(W:ni =onst(ieluÇLtoc) \Paiol t)itgirtal cio débito ncl clat({ cla insctlçao enl Dívida Alixla. t'esultclllip;.cla somcl{(bl'iaclo valor' pitticipc1l e respecti\los enccu'goslegais. hein coillo o vala' da Unibide Fiscal do Estado cle Roi'alma-- UFERR vigente na data de inscrição elll Dí\ ida .Atina.(Nl$1 g
+**Art. 1°** O § 2º do Art. 1°, da Lei n° 1.024, de 12 de janeiro de 2016, passa a vigorar com a seguinte
 
-Art. 3' Ficam revogadosos $$ 2' e 3' do Art. 2" da Lei n' 1024, dc 12 clejaneiro dc 2016. $
+redação:
 
-**Parágrafo único.** Em face da revogação prevista no capzr/ deste Artigo, o $ 4' do Ar[. 2' da L(Ün' 1024 de 12 de .janeiro dc 2016, mantida sua redução origina!, passa a scr o $ 2o. Ü T B
+**§ 2°** Uma vez quitado integralmente ou parcelado o débito, exceto os honorários advocatícios devidos, a Procuradoria Geral do Estado de Roraima, por seu Departamento de Protesto Extrajudicial, fornecerá ao devedor; por meio de carta de anuência, autorizaçã para o levantamento do protesto, que somente poderá ser efetivado após o pagamento pelo devedor dos emolumentos, taxas e demais despesas previstas em lei, devidas ao Tabelionato de Protesto de Títulos e Documentos. (NR)
 
-At't. 4'. Esta lei entra cill vigor na data dc sun ])ublic;tção. # g c«l
+**Art. 2°** O Art. 2º, caput e § 1°, da Lei n° 1024, de 12 de janeiro de 2016, passa a ter a
 
-=
+seguinte redação:
 
-1lal:teia $en!!dor Hélio C:lnlpos I'raça do Centro Cívico s/n" - CEI': 69.301-38C)-Bo:} Vista-RR -- Biasil E-mail.:gabirtete@gabgov.rr.gov.br l Fode/F'ax:(95) 2 12] 7930/ 2121 7932
+Ar. 2º Na cobrança de créditos do Estado de Roraima, de suas Autarquias e Fundações Públicas, fica a Procuradoria-Geral do Estado de Roraima autorizada a não ajuizar execuções fiscais referentes aos débitos tributários e não-tributários, desistir execuções fiscais já ajuizadas, quando o valor do crédito inscrito em Dívida Ativa for igual ou inferior a 40 (quarenta) Unidades Fiscais do Estado de Roraima - UFERR. (NR) $ 1° Para fins de aferição do limite estabelecido no capul deste artigo, deverá ser levado em consideração o valor original do débito na data da inscrição em Divida Ativa, resultantesda somatória do valor principal e respectivos encargos legais, bem como o valor da Unidade Fiscal do Estado de Roraima - UFERR vigente na data de inscrição em Divida Ativa. (N$
 
-:7..'
+**Art. 3º** Ficam revogados os §$ 2º e 3º do Art. 2º da Lei n° 1024, de 12 de janeiro de 2016.
 
-GOVERNO DERORAIMA "Amazõnia: F'atrimõnio dos Brasileiros"
+**Parágrafo único.** Em face da revogação prevista no caput deste Artigo, o § 4° do Art. 2° da Ldin°
 
-LEI N' 1.191DE 6 DE JULHO DE 2017
+1024, de 12 de janeiro de 2016, mantida sua redação original, passa a ser o § 2º.
 
-Dá nova vedação ao Art. 2', capuz e $ 1"; revoga seus g$ 2' e 3' da Lei n' 1024, de 12 de .janeiro de 2Q16.
+**Art. 4°.** Esta lei entra em vigor na data de sua publicação.
 
-A GOVERNADORA DO ESTADO DE ]tORAIMA
+Palácio Senador Hélio Campos, 06 de julho de 2017.
 
-Faço sabei que a Assembleia Legislativa aprovou e eu sanciono a seguinte Lei
+TELY CAMPO
 
-Art.I'.(VETADO)
+Governadora do Estado de Roraima
 
-Art. 2' O Art. 2', captare l$ ]', da Lei n' 1024, de 12 de janeiro de 2016, passaa ter a seguinte redação Alt. 2' Na cobrataça de cléclitos do Estado de Roraiilta, de sitas Autatquius e Futadações Pllblicas, fica a Ptocttradolia-Gera! do Estado de Rol'alma autor'iluda a não dali al execuções $scais referetxtes tios débitostiibutãrios e meio-tributários. e u desislil clãs e=tecuções fiscais jú qi[i tidas, quu]]do o valor do c]'édito inscrito ett] Divida Ati'paJor igual ot{ iltfêiiol [l 40(qucuetltcl) Ulüdades Fiscais do Estado de Roi'alma -- UFERR.(NR) $ ]" Pat'a.nuasde aferição do li]t]ile estabelecidono capuzdeste antigo, elevei'ásei' levado cn] colasideração o vtltor original do débito ria dutci da luso'ição eito Dí\lida Atava. I'esullante da sontatót ia do vcilol' principal e respectivos ericai'gox legais. bem conto o vcilol' da Unidade Fiscal do Estado de Rot'aitna-- UFERR Tigelita na data de inscrição eni Di'pide Ath,a. (!wlB}
+Palácio Senador Hélio Campos
 
-Art. 3' Ficam revogados os $$ 2' e 3' do Art. 2' da Lei n' ] 024, de ] 2 dcjaneiro de 20116.
+Praça do Centro Cívico s/n° - CEP: 69.301-380 - Boa Vista-RR - Brasil E-mail.:gabinete @gabgov.rr.gov.br
 
-Parágraf'o único. Em face da revogaçãoprevista no capz{/desteArtigo, o $ 4' do ArÊj2' da Lei Do1024, de 12 de janeiro de 2016, mantida sua redação ot'iginal, passa a ser o $ 2o.
+Fone/Fax: (95) 21217930 / 21217932 FicO briza
 
-Art. 4'. Esta lei entra enl vigor na data de sua publicação.
+GOVERNO DE RORAIMA "Amazônia: Patrimônio dos Brasileiros"
 
-$ Pa[ácio Senador[-]é]io Campos, 6 de ju]ho de 20 ] 7. N
+LEI N° 1.191 DE 6 DE JULHO DE 2017.
 
-( / i"T'+ -.J
+Dá nova redação ao Art. 2°, caput e § 1°; revoga seus §$ 2º e 3° da Lei n° 1024, de 12 de janeiro de 2016.
 
-.-::,,,( S SUELY CAMPOS Governadora do Estada de Rorainla
+A GOVERNADORA DO ESTADO DE RORAIMA:
 
-Pal:leio Senador Hélio Campos I'!taçado Centro Cívico s/no- CE!); 69.30 1-380 -Boa Vista-RR Blasil E-ilaail.:ga!)inclc Üi)gabgov.rr.gov.br Pane/Fila:(95) 21217930 r212: 7932
+Faço saber que a Assembleia Legislativa aprovou e eu sanciono a seguinte Lei:
+
+**Art. 1°.** (VETADO)
+
+**Art. 2º** O Art. 2°, caput e § 1°, da Lei n° 1024, de 12 de janeiro de 2016, passa a ter a
+
+seguinte redação:
+
+**Art. 2º** Na cobrança de créditos do Estado de Roraima, de suas Autarquias e Fundações Públicas, fica a Procuradoria-Geral do Estado de Roraima autorizada a não ajuizar execuções fiscais referentes aos débitos tributários e não-tributários, e a desistir das execuções fiscais já ajuizadas, quando o valor do crédito inscrito em Dívida Ativa for igual ou inferior a 40 (quarenta) Unidades Fiscais do Estado de Roraima - UFERR. (NR)
+
+**§ 1°** Para fins de aferição do limite estabelecido no caput deste artigo, deverá ser levado em consideração o valor original do débito na data da inscrição em Dívida Ativa, resultante da somatória do valor principal e respectivos encargos legais, bem como o valor da Unidade Fiscal do Estado de Roraima - UFERR vigente na data de inscrição em Divida Ativa. (NR)
+
+**Art. 3º** Ficam revogados os §§ 2º e 3º do Art. 2º da Lei n° 1024, de 12 de janeiro de 2016.
+
+**Parágrafo único.** Em face da revogação prevista no caput deste Artigo, o § 4° do Art 2°
+
+da Lei n° 1024, de 12 de janeiro de 2016, mantida sua redação original, passa a ser o § 2º.
+
+**Art. 4°.** Esta lei entra em vigor na data de sua publicação.
+
+Palácio Senador Hélio Campos, 6 de julho de 2017.
+
+SUELY CAMPOS Governadora do Estado de Roraima
+
+Palácio Senador Hélio Campos
+
+Praça do Centro Cívico s/n° - CEP: 69.301-380 -Boa Vista-RR - Brasil E-mail.:gabinete@gabgov.rr.gov.br Fone/Fax: (95) 21217930/ 21217932 1: 36

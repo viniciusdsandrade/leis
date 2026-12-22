@@ -13,34 +13,34 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 40, de 28 de junho de 2001
 
-.. .
-
-GOVERNO DE RORAIMA "AMAZONIA: PATRIMOSIO DOS BRASILEIROS"
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
 LEI COMPLEMENTAR N° 040 DE 28 DE Junho DE 2001.
 
-"Altera dispositivos de Lei Complementar n° 008, de 30 de dezembro de 1994, e da outras providencias."
+"Altera dispositivos de Lei Complementar n° 008, de 30 de dezembro de 1994, e dá outras providências."
 
-O GOVERNADOR DO ESTADO DE RORAIMA, no uso de suas atribuicOes legais, faco saber que a Assembleia Legislativa aprovou e eu sanciono a seguinte Lei:
+O GOVERNADOR DO ESTADO DE RORAIMA, no uso de suas atribuições legais, faço saber que a Assembléia Legislativa aprovou e eu sanciono a seguinte Lei:
 
-**Art. 1°** Sao introduzidos tres paragrafos ao artigo 35 da Lei Complementar n° 008, de 30 de dezembro de 1994, com as seguintes redacOes:
+**Art. 1º** São introduzidos três parágrafos ao artigo 35 da Lei Complementar n° 008, de 30 de dezembro de 1994, com as seguintes redações:
 
-"Art. 35.
+"Art. 35 "
 
-"§ 11. O piso a que se refere o § 1° somente sera assegurado durante o periodo em que o servidor estiver devidamente designado para o exercicio de atividades de fiscalizacao e/ou arrecadacao."
+"§ 11. O piso a que se refere o § 1° somente será assegurado durante o período em que o servidor estiver devidamente designado para o exercício de atividades de fiscalização e/ou arrecadação."
 
-"§ 12. Em relacao aos Tecnicos de Tributos Estaduais, a media mensal a que se refere o § 9° correspondera a 50% (cinquenta por cento) do limite ali indicado."
+"§ 12. Em relação aos Técnicos de Tributos Estaduais, a média mensal a que se refere o § 9° corresponderá a 50% (cinqüenta por cento) do limite ali indicado."
 
-"§ 13. Observados os limites fixados nos §§ 9° e 12, existindo saldo de pontos, estes receberao o tratamento estabelecido no § 2° deste artigo."
+"§ 13. Observados os limites fixados nos §§ 9° e 12, existindo saldo de pontos, estes receberão o tratamento estabelecido no § 2° deste artigo."
 
-**Art. 2°** Fica revogado o inciso III do art. 7° da Lei Complementar n° 008, de 30 de dezembro de 1994.
+**Art. 2º** Fica revogado o inciso III do art. 7° da Lei Complementar n° 008, de 30 de dezembro de 1994.
 
-**Art. 3°** Esta Lei Complementar entra em vigor na data de sua publicacao.
+**Art. 3°** Esta Lei Complementar entra em vigor na data de sua publicação.
 
-**Art. 4°** Revogam-se as disposicoes em contrario.
+**Art. 4°** Revogam-se as disposições em contrário.
 
-Palacio Senador Helio Campos — ho de 2001.
+Palácio Senador Hélio Campos - BR, 28 de Junho de 2001.
 
-ado de Roraima
+NEUDO RIBEIRO CAMPOS
 
-GABINETE DO GOVERNADOR GOVERNO Palacio Senador Helio Campos - Praca do Centro Civico - Centro - Boa Vista - Roraima - Brasil - CEP 69.301-380 DE RORAIMA Tels.: (095) 623-1663/ 623-1979/ 623-1410 Fax: (095) 623-2410
+Coremator alistado de Roraima
+
+xii\* GABINETE DO GOVERNADOR GOVERNO Palácio Senador Hélio Campos - Praça do Centro Cívico - Centro - Boa Vista - Roraima - Brasil - CEP 69.301-380 DE RORAIMA Tels.: (095) 623-1663/ 623-1979/ 623-1410 - Fax: (095) 623-2410 O Fetivo é aque

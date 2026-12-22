@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 1.171, de 10 de abril de 2017
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 LEI N.° 1171 DE 10 DE ABRIL DE 2017.
 
 Dispõe sobre a criação do Corpo Voluntário de Policiais e Bombeiros Militares Inativos - CVPBMI e dá outras providências.

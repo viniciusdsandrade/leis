@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 1.080, de 02 de agosto de 2016
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 LEIN° l.ono DE 2 DE AGC-rro DE 2016.
 
 Autoriza o Poder Executivo a abrir ao Orçamento Fiscal do Estado, em favor da Secretaria de Estado da Infraestrutura, Crédito Suplementar no valor global de RS 855.642,91 (oitocentos e cinqüenta e cinco mil, seiscentos e quarenta e dois reais e noventa e um centavos), para reforço de dotações constantes da Lei Orçamentária vigente.

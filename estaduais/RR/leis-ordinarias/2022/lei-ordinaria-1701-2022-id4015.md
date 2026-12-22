@@ -13,30 +13,32 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 1.701, de 05 de julho de 2022
 
-Estado de Roraima 'Ánlazârtia: patrilbâttio dos brasileiros"
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI N' 1.701, DE 5 DE JULHO DE 2022
+LEI N° 1.701, DE 5 DE JULHO DE 2022.
 
 Dispõe sobre a proibição aos órgãos ambientais de fiscalização e à Polícia Militar do Estado de Roraima de destruir e inutilizar bens particulares apreendidos nas operações/fiscalizações ambientais no estado e dá outras providências.
 
-O GOVEjiNADOR DO ESTADO DE ROjtAIMA Faço saber que a Assembleia Legislativa aprovou e eu sanciona a seguinte Lei
+O GOVERNADOR DO ESTADO DE RORAIMA:
 
-Art. I' Fica terminantemente proibido aos órgãos ambientais de fiscalização, Polícia Mijltar do Estadodc Roraimae da Companhiaindependentedo PoliciamentoAmbiental - CAPA,a destruiçãoe inutilização de bens particulares apreendidos nas operações/fiscalizações ambientais no estado.
+Faço saber que a Assembleia Legislativa aprovou e eu sanciono a seguinte Lei:
 
-**Parágrafo único.** Aos bens apreendidos na prática de infrações ambientais serão dad(4 a destinaçãoque prevê o art. 25, $ 5', da Lei Federal 9.605/1998 e/ou no disposto do art. 105 do De(i+êto Federal 6.514/2008.
+**Art. 1°** Fica terminantemente proibido aos órgãos ambientais de fiscalização, Polícia Militar do Estado de Roraima e da Companhia Independente do Policiamento Ambiental - CIPA, a destruição e inutilização de bens particulares apreendidos nas operações/fiscalizações ambientais no estado.
 
-Art. 2' Fica também proibido aos órgãos de fiscalização do Estado acompanhar órgãos federais em ações de destruição e inutilização/inviabilização de bens particulares apreendidos em operações e fiscalizações ambientais no âmbito do estado de Roraima. 3:'
+**Parágrafo único.** Aos bens apreendidos na prática de infrações ambientais serão dados a destinação que prevê o art. 25, § 5°, da Lei Federal 9.605/1998 e/ou no disposto do art. 105 do Deoreto Federal 6.514/2008.
 
-:i
+**Art. 2°** Fica também proibido aos órgãos de fiscalização do Estado acompanhar órgãos federais em ações de destruição e inutilização/inviabilização de bens particulares apreendidos em operações e fiscalizações ambientais no âmbito do estado de Roraima.
 
-Art. 3' Esta lei entra em vigor na data de sua publicação. J
+**Art. 3°** Esta lei entra em vigor na data de sua publicação.
 
-Palácio SenadorHélio Campos, 5 de julho de 2022
+Palácio Senador Hélio Campos, 5 de julho de 2022.
 
-(assinatura eletrânica) ANTONIO DENARIUM Governador do Estado de Roraima
+(assinatura eletrônica) ANTONIO DENARIUM
 
-Documentoassinadoeletronicainentepor Antonio Denarium, Governador do Estado de Roraima, em 05/07/2022, às 11:23, confonne Art. 5', Xlll, "b'', do Decreto N' 27.971-E/2019
+Governador do Estado de Roraima
 
-A autenticidade do documento pode ser conferida no endereço !!!ti2$;ZZsÊ!:u:gQy:blyal!!gl1lilGal infomaando o código veriHicador 5405938 e o código CRC 059E364C.
+sei! Documento assinado eletronicamente por Antonio Denarium, Governador do Estado de assinatura Roraima, em 05/07/2022, às 11:23, conforme Art. 5°, XIII, "b", do Decreto N° 27.971-E/2019. eletrónica
+
+A autenticidade do documento pode ser conferida no endereço https://sei.m.gov.br/autenticar informando o código verificador 5405938 e o código CRC 059E364C
 
 13101.0002715/2022.70 5436456v2

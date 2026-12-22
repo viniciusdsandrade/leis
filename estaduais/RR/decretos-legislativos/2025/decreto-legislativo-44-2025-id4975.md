@@ -13,20 +13,28 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 44, de 17 de junho de 2025
 
-@ 18111PIlgI ASSEMBI.EIA LEGISI,ALVA DO ESTADO DE RORAIM.A ÜI;II==::1IIU
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-DECRETOLEGISLATIVON.044/2025
+assembleia Legislativ
 
-Declara de utilidade públ:ica a Central de Organizações Rurais e Indígenas do Município de Canta-- RR.
+ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA O Puta de AI
 
-A ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIM.zb.íàz saberque o Plenário aprovou e eu, presidenteda Assembleia Legislativa, promulgo o seguinte decreto legislativo:
+DECRETO LEGISLATIVO N. 044/2025
 
-Art. I' Fica declarada de utilidade pública, nos termos da Lei Estadual n. 050, de 12 de novembro de 1993, e sua alteração, a Central de OrganizaçõesRural:; e Indígenas do Município de Canta-RR,associaçãoprivada, sem Htnslucrativos, inscrita no CNPJ n. 54.968.222/0001-21.
+Declara de utilidade pública a Central de Organizações Rurais e Indígenas do Município de Cantá - RR.
 
-**Parágrafo único.** A Central de Organizações Rurais e Indígenas .=ioMunicípio de Canta-RR, a que se refere o caput deste artigo, são asseguradosos direitos e vantagensda legislação vigente.
+A ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA faz saber que o Plenário aprovou e eu, presidente da Assembleia Legislativa, promulgo o seguinte decreto legislativo:
 
-Art. 2' Este decreto legislativo entra em vigor na data de sua publicetção
+**Art. 1°** Fica declarada de utilidade pública, nos termos da Lei Estadual n. 050, de 12 de novembro de 1993, e sua alteração, a Central de Organizações Rurais e Indígenas do Município de Cantá-RR, associação privada, sem fins lucrativos, inscrita no CNPJ n. 54.968.222/0001-21.
 
-Palácio Antânio Augusto Martins, 17 de junho de 2025
+**Parágrafo único.** A Central de Organizações Rurais e Indígenas do Município de Cantá-RR, a que se refere o caput deste artigo, são assegurados os direitos e vantagens da legislação vigente.
 
-Praçado CentroCívico, 202-- Centro-- CEP 69301-380-- ALE-RR na internet: !!!!ps:#a!:n.:!ea:br/.
+**Art. 2º** Este decreto legislativo entra em vigor na data de sua publicação.
+
+Palácio Antônio Augusto Martins, 17 de junho de 2025.
+
+Deputado Estatal SOLDADO SAMPAIO
+
+Presidente da Assembiei / egislativa do Estado de Roraima
+
+Praça do Centro Cívico, 202 - Centro - CEP 69301-380 - Boa Vista - Roraima - Brasil. Fone (95) 4009-5500/5501. ALE-RR na internet: https://al.rr.leg.br/.

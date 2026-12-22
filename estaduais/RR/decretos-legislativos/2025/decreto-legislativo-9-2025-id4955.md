@@ -13,18 +13,30 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 9, de 08 de abril de 2025
 
-@ gK ASSEMBLEIA LEGiSLATivA DO ESTADO DE RORAiMA 8;iÍI j!:raima
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-DECRETOLEGISLATIVON.009/2025
+ASSEMBLETA LEGISLATIVA DO ESTADO DE RORAIMA \*|) Roraima
 
-Concedea Comenda Orgulh-ode Roraima às pessoasque indica e dá outras providências.
+DECRETO LEGISLATIVO N. 009/2025
 
-A ASSEMBLEIA LEGISLATIVA DO ESTADO DE Roja.AIM.A faz saberqueo Plenário aprovou e eu, presidente da Assembleia Legislativa, promulgo o seguinte decreto legislativo: Art. I' Fica concedida a Comenda Orgulho de Roraima, criada pela Resolução n. lO, de 08 de abril de 2009, às pessoas abaixo relacionadas, pelos relevantes servllços prestados em favor do movimentonacional dos Objetivos de DesenvolvimentoSustenltável -- ODS no estadode Roraima: 1 - Lavito Person Motta Bacarissa; 11- Sandra Mana Leocádio de Menezes
+Concede a Comenda Orgulho de Roraima às pessoas que indica e dá outras providências.
 
-Art. 2' A Mesa Diretora adotará as providências necessáriasà realização de Sessão Especial para entrega da comenda constante do presente instrumento normativo.
+A ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA faz saber que o Plenário aprovou e eu, presidente da Assembleia Legislativa, promulgo o seguinte decreto legislativo:
 
-Art. 3' Este decreto legislativo entra em vigor na data de sua public;ação.
+**Art. 1°** Fica concedida a Comenda Orgulho de Roraima, criada pela Resolução n. 10, de 08 de abril de 2009, às pessoas abaixo relacionadas, pelos relevantes serviços prestados em favor do movimento nacional dos Objetivos de Desenvolvimento Sustentável - ODS no estado de Roraima:
 
-Palácio Antânio Augusto Martins, 08 cle março de 2025
+1 - Lavito Person Motta Bacarissa;
 
-Praçado Centro Cívico, 202 Centro -- CEP 69301-380 Boa Vista Roraima Brasil. Fone (915)4009-5500/5501 ALE-RR na intemet: httos://al.rr.leg.br/.
+II - Sandra Maria Leocádio de Menezes.
+
+**Art. 2°** A Mesa Diretora adotará as providências necessárias à realização de Sessão Especial para entrega da comenda constante do presente instrumento normativo.
+
+**Art. 3°** Este decreto legislativo entra em vigor na data de sua publicação.
+
+Palácio Antônio Augusto Martins, 08 de março de 2025.
+
+Deputado EsSa T SOLDADO SAMPATO
+
+Presidente da Assem eia Legislativa do Estado de Roraima
+
+Praça do Centro Cívico, 202 - Centro - CEP 69301-380 - Boa Vista - Roraima - Brasil. Fone (95) 4009-5500/5501. ALE-RR na internet: https://al.rr.leg.br/

@@ -13,17 +13,23 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 1.981, de 06 de maio de 2024
 
-9K ASSEMBLEIA i.EGISLATlvA DO ESTADO DE ROR.DUMA l$.;18 j3oraima
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI N. 1.981,DE 06 DE MAIO DE 2024
+LEI N. 1.981, DE 06 DE MAIO DE 2024
 
-Dispõe sobre a inclusão de produtos da agricultura familiar de Floraima de origem animal com serviço de inspeçãosanitária e hortifrutis, na alimentação escolar da rede estadual de educaçãoe Programa de Aquisição de Alimentação do Governo de Roraima, e dá outras providências.
+Dispõe sobre a inclusão de produtos da agricultura familiar de Roraima de origem animal com serviço de inspeção sanitária e hortifrutis, na alimentação escolar da rede estadual de educação e Programa de Aquisição de Alimentação do Governo de Roraima, e dá outras providências.
 
-O Presidente da ASSEMBLEIA LEGISLATIVA DO ESTADODE RORJtIMA promulga,nos termos do $ 8' do art. 43 da Constituição Estadual a seguinte lei, resultante d': prometovetado pelo Governador do Estado de Roraima e rdeitado pelo parlamento estadual:
+O Presidente da ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA promulga, nos termos do § 8 do art. 43 da Constituição Estadual a seguinte lei, resultante de projeto vetado pelo Governador do Estado de Roraima e rejeitado pelo parlamento estadual
 
-Art. I' Fica o Executivo Estadualde Roraima autorizadoa incluir na dieta da alimentaçãoescolar da rede estadual de ensino e Programa de Aquisição de Alimentação do Governo de Roraima produtos da agricultura familiar de origem animal com o serviço de inspeção sanitária e hortiÊutis, como forma de incentivo e apoio à agricultura familiar.
+**Art. 1º** Fica o Executivo Estadual de Roraima autorizado a incluir na dieta da alimentação escolar da rede estadual de ensino e Programa de Aquisição de Alimentação do Governo de Roraima produtos da agricultura familiar de origem animal com o serviço de inspeção sanitária e hortifrutis, como forma de incentivo e apoio à agricultura familiar.
 
-$ 1' Entende-sepor produtosde origem animal da agricultura familiar todos aquelesderivadosde animais, a saber: 1- carne bovina 11- carne de aves; 111- carne suína;
+**§ 1°** Entende-se por produtos de origem animal da agricultura familiar todos aqueles derivados de animais, a saber:
+
+I - carne bovina;
+
+Il - carne de aves;
+
+III - carne suína;
 
 IV - pescado;
 
@@ -31,21 +37,23 @@ V - ovos;
 
 VI - leite;
 
-Vll - queijo;
+VII - queijo;
 
-Vlll - iogurte;
+VIII - iogurte;
 
-IX - docede leite;
+IX - doce de leite;
 
 X - mel de abelha; e
 
-XI - outros produtos de origem animal não mencionados,excito embutidos e produtos com conservantes.
+XI - outros produtos de origem animal não mencionados, exceto embutidos e produtos com conservantes.
 
-$ 2' Entendepor produtosde hortifrutis da agricultura familiar todos.aquelesde:rivadosde vegetais,a saber a
+**§ 2°** Entende por produtos de hortifrutis da agricultura familiar todos aqueles derivados de vegetais, a saber:
 
-1 - grãos;
+I - grãos;
 
-ll - legumes; 111- hortaliças;
+1l - legumes;
+
+III - hortaliças;
 
 IV - frutas in natura;
 
@@ -53,32 +61,42 @@ V - polpa de frutas;
 
 VI - tubérculos;
 
-Vll - condimentos; e
+VII - condimentos; e
 
-111- outros produtos de origem vegetal não mencionados,excito enlatadose produtos com conservantes.
+VIII - outros produtos de origem vegetal não mencionados, exceto enlatados e produtos com conservantes.
 
-$ 3' A aquisição govemamental dos produtos de origem animal e vegetal produzidos pela agricultura familiar de Roraima deverá ser regularizado por credenciamento, chamamento público ou edital Praça do Centro Cívico, 202 Centro - CEP 69301-380 Boa Vista Roraima -- Brasil. Fine (95) 4009-5500/5501. ALE-RR na intemet: httos://a].rr.]ee.br/
+$ 3° A aquisição governamental dos produtos de origem animal e vegetal produzidos pela agricultura familiar de Roraima deverá ser regularizado por credenciamento, chamamento público ou edital
 
-@l ASSEMBI.EiA LECísi.ATavA no ESTADO nE RORAiMA l@ll@l j3oraima especial emitido pela unidade orçamentária competente do Governo de Roraima.
+Praça do Centro Civico, 202 - Centro - CEP 69301-380 - Boa Vista - Roraima - Brasil. Fone: (95) 4009-5500/5501. ALE-RR na internet: https://al.rr.leg.br/
 
-$ 4' O fornecimento deverá ser, obrigatoriamente,por intermédio de organizaçõesrurais de agricultores familiares (associação ou cooperativa), legalmente constituída e classificada no âmbito da legislação vigente, com o Cadastro Nacional da Agricultura Familiar-CAF/Pessoa Jurídica e Inscrição para Emissão de Nota Fiscal. '
+ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA all Roraima Assembicía Legislativa
 
-$ 5' Os produtos de origem animal e vegetal deverãoser de produçãoprópria da organizaçãorural de agricultor familiar (associação.ou cooperativa)?de no mínimo 80% (oitentapor cento) da produção ofertada, comprovada pelo serviço de Assistência Técnica e Extensão Rural oficial - ATER. '
+especial emitido pela unidade orçamentária competente do Governo de Roraima.
 
-g 6' Os 20% (vinte por cento) restantepoderá ser adquirido de terceiros para completar o (s) contmto(s)l sendo que o monitoramento desta ação comercial poderá ser acompanlhadopelo serviço de ATERoâícial.
+**§ 4°** O fornecimento deverá ser, obrigatoriamente, por intermédio de organizações rurais de agricultores familiares (associação ou cooperativa), legalmente constituída e classificada no âmbito da legislação vigente, com o Cadastro Nacional da Agricultura Familiar-CAF/Pessoa. Jurídica e Inscrição para Emissão de Nota Fiscal.
 
-Art. 2' A organização rural (associaçãoou cooperativa) poderá, no mesmo credenciamento ou chamamento público, atender o fornecimento de produtos de origem animal e de hortifrutis (hortaliças, legumes, frutas, tubérculos, condimentos e outros).
+**§ 5°** Os produtos de origem animal e vegetal deverão ser de produção própria da organização rural de agricultor familiar (associação ou cooperativa), de no mínimo 80% (oitenta por cento) da produção ofertada, comprovada pelo serviço de Assistência Técnica e Extensão Rural oficial - ATER.
 
-Art. 3' Fica assegurado,no mínimo, 35% (trinta e cinco por cento), do percentualestabelecidono art. 14 da Lei Federal n. 11.947, de 16 de junho de 2009 (Lei do PNAE), que soam compradosprodutos de origem animal da agricultura familiar de Roraima.
+**§ 6°** Os 20% (vinte por cento) restante poderá ser adquirido de terceiros para completar o (s) contrato(s), sendo que o monitoramento desta ação comercial poderá ser acompanhado pelo serviço de ATER oficial.
 
-$ 1' As cotações de preços dos produtos da agricultura, nos termos desta Lei, deverão respeitar as especificidades dos custos de produção local, evitando-se incluir cotaçõesde produtos industrializados de grandes corporações produzidos fora do Estado de Roraima
+**Art. 2°** A organização rural (associação ou cooperativa) poderá, no mesmo credenciamento ou chamamento público, atender o fornecimento de produtos de origem animal e de hortifrutis (hortaliças, legumes, frutas, tubérculos, condimentos e outros).
 
-g 2' As medidas de valorização de produtos de origem animal e vegetal da agricultura familiar de Roraima contribuem economicamente para expansãoe diversificação da produção da agropecuária dos municípios, através da compra governamental de gêneros alimentícios. $ 3' O compromisso do Executivo Estadual na aquisição da produção da agricultura familiar estimula a criação de postos de trabalho, geraçãode renda, sucessãofamiliar da unidade produtiva familiar, visandoa promoçãode melhoriasna qualidadede vida e inclusãosocioeconómica no âmbitoda agricultura familiar.
+**Art. 3°** Fica assegurado, no mínimo, 35% (trinta e cinco por cento), do percentual estabelecido no art. 14 da Lei Federal n. 11.947, de 16 de junho de 2009 (Lei do PNAE), que sejam comprados produtos de origem animal da agricultura familiar de Roraima.
 
-Art. 4' O Executivo Estadual tem o prazo máximo de 30 (trinta dias) para regulamentar a presenteLei
+**§ 1º** As cotações de preços dos produtos da agricultura, nos termos desta Lei, deverão respeitar as especificidades dos custos de produção local, evitando-se incluir cotações de produtos industrializados de grandes corporações produzidos fora do Estado de Roraima.
 
-Art. 5' Esta Lei entra em vigor da data de sua publicação, revogadas as disposiçõe:; em contrário.
+**§ 2º** As medidas de valorização de produtos de origem animal e vegetal da agricultura familiar de Roraima contribuem economicamente para expansão e diversificação da produção da agropecuária dos municípios, através da compra governamental de gêneros alimentícios.
 
-Palácio Ant6nio Augusto Martins, 06 de maio de 2024
+**§ 3°** 0 compromisso do Executivo Estadual na aquisição da produção da agricultura familiar estimula a criação de postos de trabalho, geração de renda, sucessão familiar da unidade produtiva familiar, visando a promoção de melhorias na qualidade de vida e inclusão socioeconômica no âmbito da agricultura familiar.
 
-Praça do Centro Cívico, 202 -- Centro - CEP 69301-380 Boa Vista -- Roraima -- Brasil. cone (çb5)4009-5500/5501 ALE-RR na intemet: halos://al.rr.lea.br/.
+**Art. 4°** O Executivo Estadual tem o prazo máximo de 30 (trinta dias) para regulamentar a presente Lei.
+
+**Art. 5º** Esta Lei entra em vigor da data de sua publicação, revogadas as disposições em contrário.
+
+Palácio Antônio Augusto Martins, 06 de maio de 2024.
+
+AI SOLDADO SAMPAIO
+
+Presidente da Assemb ia Legislativa do Estado de Roraima
+
+Praça do Centro Cívico, 202 - Centro - CEP 69301-380 - Boa Vista - Roraima - Brasil. Fone (95) 4009-5500/5501. ALE-RR na internet: https://al.rr.leg.br/.

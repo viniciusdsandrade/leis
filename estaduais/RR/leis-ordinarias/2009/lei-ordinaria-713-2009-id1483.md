@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 713, de 05 de maio de 2009
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 GOVERNO DE RORAIMA "Amazônia: Patrimônio dos Brasileiros"
 
 LEI N° 713 DE 5 DE MAIO DE 2009 «? ia CE
@@ -33,7 +35,7 @@ Art T [...]
 
 **§1°** O Conselho de Administração da RADIORAIMA, no prazo máximo de 180 (cento e oitenta) dias, a contar da publicação dos atos constitutivos da empresa no Diário Oficial do Estado de Roraima, aprovará seu Plano de Cargos, Carreira e Salários, e autorizará a realização do IoConcurso Público para provimento de cargos. (NR)
 
-**Art. 10.** [...]
+**Art. 1º.** [...]
 
 **Parágrafo único.** Fica o Poder Executivo autorizado a abrir ao Orçamento Fiscal do Estado, em favor da RADIORAIMA, crédito especial no valor de R$ 500.000,00 (quinhentos mil reais), destinados a custear as despesas com serviços, instalações e equipamentos necessários ao seu pleno funcionamento." (NR)
 

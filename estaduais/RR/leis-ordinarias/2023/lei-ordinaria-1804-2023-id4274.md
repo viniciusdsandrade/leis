@@ -13,72 +13,153 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 1.804, de 10 de abril de 2023
 
-Estado de Roraima "Amazânia: património dos brasileiros"
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI Ne 1.804, DE 10 DE ABRIL DE 2023
+Estado de Roraima
 
-Dispõe sobre a revisão dos vencimentos.e. proventos. dos servidores públicos, ativos e inativos do Ministério Público de Contas do Estado de Roraima.
+"Amazônia: patrimônio dos brasileiros"
 
-O GOVERNADORDO ESTADO DERORAIMA: Faço saber que a Assembleia Legislativa aprovou e eu sanciono a seguinte Lei:
+LEI Nº 1.804, DE 10 DE ABRIL DE 2023.
 
-Art. IQ Em cumprimento ao artigo 37, inciso X, da Constituição
+Dispõe sobre a revisão dos vencimentos e proventos dos servidores públicos, ativos e inativos do Ministério Público de Contas do Estado de Roraima.
 
-de 2023
+O GOVERNADOR DO ESTADO DE RORAIMA:
 
-Art. 2g Os anexos B, C e D, da Lei estadual ng 925, de 13 de setembro de 2013 e suas alterações,passama vigorar com os quantitativose valoresque integram os Anexos 1,11e 111 desta presente lei.
+Faço saber que a Assembleia Legislativa aprovou e eu sanciono a seguinte Lei:
 
-Art. 3e As despesas decorrentes da execução desta Lei correrão à conta de dotações orçamentárias próprias do Ministério Público de Contas do Estado de Roraima.
+**Art. 1º** Em cumprimento ao artigo 37, inciso X, da Constituição Federal, fica concedida a revisão geral de 5,79% (cinco virgula setenta e nove por cento) aos vencimentos dos cargos efetivos, dos cargos em comissão e das funções de confiança do quadro de pessoal do Ministério Público de Contas do Estado de Roraima referente ao exercício de 2022, com efeito financeiro a partir de 19 de janeiro de 2023.
 
-Art. 4P Esta Lei entra em vigor na dada de sua publicaçãoe seus efeitos financeiros retroagirão a IQ de janeiro de 2023.
+**Art. 2º** Os anexos B, C e D, da Lei estadual nº 925, de 13 de setembro de 2013 e suas alterações, passam a vigorar com os quantitativos e valores que integram os Anexos I, II e Ill desta presente lei.
 
-Palácio Senador Hélio Campos/RR, 10 de abril de 2023
+**Art. 3º** As despesas decorrentes da execução desta Lei correrão à conta de dotações orçamentárias próprias do Ministério Público de Contas do Estado de Roraima.
 
-(assinatura eletrânica) ANTONIO DENARIUM Governador do Estado de Roraima
+**Art. 4º** Esta Lei entra em vigor na dada de sua publicação e seus efeitos financeiros retroagirão a 1º de janeiro de 2023.
 
-ANEXOI (Altera as tabelas do Anexo B da Lei nQ925/2013)
+Palácio Senador Hélio Campos/RR, 10 de abril de 2023.
+
+(assinatura eletrônica) ANTONIO DENARIUM
+
+Governador do Estado de Roraima
+
+## ANEXO 1
+
+(Altera as tabelas do Anexo B da Lei nº 925/2013)
 
 CARGOS DE PROVIMENTO EFETIVO NÍVEL SUPERIOR, NÍVEL MÉDIO TABELA
 
-Lei Ordinárln CASA CIVil/E)/\TL/LE(31SLA'riV0 83152?D $Eêq3$O].90Ü]OQ4/2Ü23.98/ Pg,]
+Lei Ordinária CASA CIVIL/DATL/LEGISLATIVO 8315270 SEI 13101.0001094/2023.98/ pg. 1
 
-DEVENCIMENTOS
+DE VENCIMENTOS
 
-CODIGO/CARGO CLASSE QUANTIDADE VENCIMENTO (R$) AIM/MPC A - R$ 14.892,33 5 R$ 74.461,67 B - R$ 18.912,29 R 94.561.45
+| CÓDIGO/CARGO | CLASSE |  | QUANTIDADE VENCIMENTO (R$) |
+|---|---|---|---|
+| AIM/MPC | A - R$ 14.892,33 | 5 | R$ 74.461,67 |
+|  | B - R$ 18.912,29 |  | R$ 94.561,45 |
+|  | C - R$ 24.137,42 |  | R$ 120.687,08 |
+|  | D - R$ 25.344,27 |  | R$ 126.721,34 |
+| AA/MPC | A - R$ 7.409,14 | 5 | R$ 37.045,70 |
+|  | B - R$ 10.122,96 |  | R$ 50.614,80 |
+|  | C - R$ 12.068,70 |  | R$ 60.343,52 |
+|  | D - R$ 12.672,14 |  | R$ 63.360,70 |
+| TM/MPC | A - R$ 5.186,40 | 10 | R$ 51.863,97 |
+|  | B - R$ 6.915,66 |  | R$ 69.156,62 |
+|  | C - R$ 8.448,09 |  | R$ 84.480,93 |
+|  | D - R$ 8.870,49 |  | R$ 88.704,92 |
+| OM/MPC | A - R$ 5.186,40 | 2 | R$ 51.863,97 |
+|  | B - R$ 6.915,66 |  | R$ 69.156,62 |
+|  | C - R$ 8.448,09 |  | R$ 84.480,93 |
+|  | D - R$ 8.870,49 |  | R$ 88.704,92 |
 
-C - R$ 24.137,42 R$ 120.687,08 D - R$ 25.344,27 R$ 126.721,34 AWMPC A-R 7.409.14 5 R$37.045,70 B - R$ 10.122,96 R 50.614.80
+## ANEXO II
 
-C - R$ 12.068,70 R$60.343,52 D - R$ 12.672.14 R$63.360,70 TM/MPC A - R$ 5.186,40 10 R$51.863,97 B - R$ 6.915,66 R$ 69.156,62
+(Altera a tabela do Anexo D da Lei nº 925/2013)
 
-C- R$ 8.448,09 R$84.480,93 D - R$ 8.870.49 R 88.704.92 OM/MPC A - R$ 5.186,40 2 R 51.863.97 B - R$ 6.915,66 R$ 69.156.62
+TABELA DE FUNÇÕES GRATIFICADAS
 
-C - R$ 8.448,09 R 84.480.93 D - R$ 8.870,49 R 88.704.92
+| CÓDIGO/CARGO | CARGO | VENCIMENTO (R$) QUANT. |
+|---|---|---|
+| FG-l | Presidente da Comissão de Licitação | R$ 1.630,01 |
+|  |  | 1 |
+| FG-II | Coordenador de Operações | R$ 1.630,01 |
+|  | TOTAL | R$ 6.520,05 4 |
 
-ANEXOll (Altera a tabela do Anexo D da Leí nQ925/2013)
+## ANEXO III
 
-TABELA DEFUNÇOES GRATIFICADAS
-
-CODIGO/CARGO CARGO VENCIMENTO (R$) QUANT. FG-l Presidente da Comissão de Licitação R$ 1.630,01 l FG-ll Coordenador de Ooeracões R$ 1.630,01 3 TOTAL R 6.520.05 4
-
-ANEXOlll (Altera as tabelas do Anexo C da Lei n9 925/2013)
+(Altera as tabelas do Anexo C da Lei nº 925/2013)
 
 CARGOS COMISSIONADOS DE DIREÇÃO, CHEFIA E ASSESSORAMENTO
 
-CODIGO CARGO QUANT. VENCIMENTO TOTAL MPC/DAS- DIRETORGERAL l R$
+| CODIGO | CARGO |  | QUANT. VENCIMENTO | TOTAL |
+|---|---|---|---|---|
+| MPC/DAS- | DIRETOR GERAL | 1 | R$ 14.893,45 | R$ |
+| 4 |  |  |  | 14.893,45 |
+| MPC/DAS- | CHEFE DE GABINETE DO |  |  | R$ |
+| 4 | PROCURADOR-GERAL | 1 | R$ 14.893,45 | 14.893,45 |
+|  | MPC/DAS- ASSESSOR TÉCNICO DE PROCURADOR | 15 | R$ 12.907,64 | R$ |
+| 3 |  |  |  | 193.614,60 |
+| MPC/DAS- |  |  |  | R$ |
+|  | CONSULTOR JURÍDICO |  | R$ 12.907,64 |  |
+| 3 |  |  |  | 12.907,64 |
+| MPC/DAS- | CONTROLADOR INTERNO | 1 | R$ 12.907,64 | R$ |
+| 3 |  |  |  | 12.907,64 |
+| MPC/DAS-1 | ACEEEGAN DADI AMENTAD |  | Int 12 anz c1 | R$ |
+|  | Lei Ordinária CASA CIVIL/DATL/LEGISLATIVO 8315270 |  | SEI 13101.0001094/2023.98 / pg. 2 |  |
 
-R$ 14.893,45 14.893,45 MPC/DAS- CHEFE DE GABINETE DO R$ PROCURADOR-GERAL l R$ 14.893,45 4 14.893.45 MPC/DAS- ASSESSORTECNICO DEPROCURADOR 15 R$ R$ 12.907,64 3 193.614,60 MPC/DAS- R$ CONSULTOR JURÍDICO l R$ 12.907,64 3 12.907,64 MPC/DAS- CO NTRO LADOR INTERNO l R$ 3 R$ 12.907,64 12.907,64 MPC/DAS- R$
+| 3 |  |  |  | 12.907,64 |
+|---|---|---|---|---|
+| MPC/DAS- | ASSESSOR DE SEGURANÇA | 1 | R$ 12.907,64 | R$ |
+| 3 | INSTITUCIONAL |  |  | 12.907,64 |
+|  |  |  |  | R$ |
+|  | MPC/DAS- ASSESSOR DE COMUNICAÇÃO SOCIAL | 1 | R$ 12.907,64 | 12.907,64 |
+| 3 |  |  |  |  |
+| MPC/DAS- | ASSESSOR ESPECIAL | 18 | R$ 12.907,64 | R$ |
+| 3 |  |  |  | 232.337,52 |
+| MPC/DAS- | DIRETOR DE PLANEJAMENTO | 1 | R$ 12.907,64 | R$ |
+| 3 | INSTITUCIONAL |  |  | 12.907,64 |
+|  | MPC/DAS- CHEFE DE GABINETE DE PROCURADOR | 4 | R$ 12.907,64 | R$ |
+|  |  |  |  | 51.630,56 |
+|  | MPC/DAS- ASSESSOR ESPECIAL DE ENGENHARIA | 2 | R$ 12.907,64 | R$ |
+| 3 |  |  |  | 25.815,28 |
+| MPC/DAS- | ASSESSOR ESPECIAL DA ÁREA DA | 2 | R$ 12.907,64 | R$ |
+| 3 | SAÚDE |  |  | 25.815,28 |
+| MPC/DAS- | CHEFE DE GABINETE DE | 1 | R$ 12.907,64 | R$ |
+| 3 | CORREGEDORIA |  |  | 12.907,64 |
+| MPC/DAS- | CHEFE DE GABINETE DE OUVIDORIA | 1 | R$ 12.907,64 | R$ |
+| 3 |  |  |  | 12.907.64 |
+|  |  |  |  | R$ |
+| MPC/DAS- | DIRETOR DE DEPARTAMENTO | 5 | R$ 9.928,97 | 49.644,85 |
+| 2 |  |  |  |  |
+| MPC/DAS- | DIRETOR DE DEPARTAMENTO | 1 | R$ 9.928,97 | R$ |
+| 2 | PROCESSUAL |  |  | 9.928,97 |
+| MPC/DAS- | GERENTE DE CONTABILIDADE | 1 | R$ 6.075,50 | R$ |
+| 1 |  |  |  | 6.075,50 |
+| MPC/DAS- | CHEFE DE CERIMONIAL | 1 | R$ 6.075,50 | R$ |
+|  |  |  |  | 6.075,50 |
+|  | MPC/DAS- ASSESSOR DE ACOMPANHAMENTO DE | 1 | R$ 6.075,50 | R$ |
+| 1 | DECISÃO |  |  | 6.075,50 |
+| MPC/DAS- | PREGOEIRO | 1 | R$ 6.075,50 | R$ |
+| 1 |  |  |  | 6.075,50 |
+| MPC/CCA- | ASSESSOR DE TECNOLOGIA DA | 1 | R$ 4.964,48 | R$ |
+| 4 | INFORMAÇÃO |  |  | 4.964,48 |
+| MPC/CCA- | ASSESSOR ADMINISTRATIVO N | 17 | R$ 4.964,48 | R$ |
+| 4 |  |  |  | 84.396,16 |
+| MPC/CCA- | ASSESSOR ADMINISTRATIVO III | 12 | R$ 2.978,69 | R$ |
+|  |  |  |  | 35.744,28 |
+| MPC/CCA- | ASSESSOR ADMINISTRATIVO II | 10 | R$ 1.932,46 | R$ |
+| 2 |  |  |  | 19.324,60 |
+| MPC/CCA- | ASSESSOR ADMINISTRATVO I | 10 | R$ 1.588,64 | R$ |
+| 1 |  |  |  | 15.886,40 |
+|  |  |  |  | R$ |
+|  | TOTAL GERAL | 111 | - | 906.453,00 |
 
-L©[ürdinãr[a GABA C[Vi[/DATL/LEG[SLAT[VC} $3] $27ü SEi13101.0091ÜÜ4/2Ü23.98/F9,2
+Documento assinado eletronicamente por Antonio Denarium, Governador sei!
 
-MPC/DAS- ASSESSOR DE SEGURANÇA l R$ 12.907,64 3 INSTnUCIONAL 12.907.64 MPC/DAS- ASSESSORDECOMUNICAÇÃO SOCIAL l R$ 12.907,64 12.907,64
+do Estado de Roraima, em 10/04/2023, às 18:01, conforme Art. 5º, XIII, "b", assinatura eletrônica do Decreto Nº 27.971-E/2019.
 
-MPC/DAS- ASSESSORESPECnl 18 R$ 12.907,64 3 232.337,52 DiRErOR DE PLANEAMENTO Kb MPC/DAS- l R$ 12.907,64 3 INSTnUCIONAL 12.907.64 MPC/DAS- 4 R$ 12.907,64 CHEFE DEGABINETE DEPROCURADOR 51.630.56
+A autenticidade do documento pode ser conferida no endereço https://sei.rr.gov.br/autenticar informando o código verificador 8315270 e o código CRC 91712734.
 
-MPC/DAS- ASSESSOR ESPECnl DE ENGENHARn 2 R$ 12.907,64 3 25.815,28 MPC/DAS- ASSESSOR ESPECIALDA ÁREA DA 2 R$ 12.907,64 3 SAUDE 25.815,28 CHEFEDE GABINETEDE K> MPC/DAS- l R$ 12.907,64 3 CORREGEDORn 12.907,64 MPC/DAS- CHEFE DE GABINETE DE OUVIDORIA l R$ 12.907,64
+8315270v3
 
-12.907,64 K MPC/DAS- DIRETOR DE DEPARTAMENTO 5 R$ 9.928,97 2 49.644,85 MPC/DAS- DIRETOR DE DEPARTAMENTO l R$ 9.928,97 2 PROCESSUAL 9.928,97 MPC/DAS- Kb GERENTE DE CONTABILIDADE l R$6.075,50 6.075,50 l MPC/DAS- CHEFEDE CERIMONIAL l R$ 6.075,50 l 6.075,50 MPC/DAS- ASSESSOR DEACOMPANHAMENTODE l R$ 6.075,50 l DECISÃO 6.075.50 MPC/DAS- PREGOEIRO l R$ 6.075,50 l 6.075.50 MPC/CCA- ASSESSORDETECNOLOGnDA l R$ 4.964,48 K$ 4 INFORMACAO 4.964,48 MPC/CCA- K$ ASSESSORADMINISTRATMOM 17 R$ 4.964,48 4 84.396,16 MPC/CCA- ASSESSORADMINISTRATIVOlll 12 R$ 2.978,69 3 35.744.28 MPC/CCA- ASSESSORADMINISTRATIVOll 10 R$ 1.932,46 2 19.324,60 MPC/CCA- ASSESSOR ADMINISTRATMO l 10 R$ 1.588,64 l 15.886.40 RÇ TOTALGERAL 111 906.453.00
+13101.0001094/2023.98 1
 
-Documento assinado eletronicamente por Antonio Denarium, Governador iÍ9l! do Estado de Roraima. em l0/04/2023, às 18:01, conforme Art. 59, Xlll,"b do Decreto Ne27.971-E/2019.
-
-W A autenticidade do documento pode ser conferida no endereço httos://sei.rr.qov, bda11te!)11çar informando o código verificador 8315270 e o código CRC 91712734. b..l h-E= -q B - %-rB /- l BHV
-
-L©i C>rdlnária CÂ$g: CIVIL/ÜÂTL/LEGl$LÂTIVC1 831 $27Q $E$ ]3{ü] .OQC]094/2023.98/ Pg, 3
+Lei Ordinária CASA CIVIL/DATL/LEGISLATIVO 8315270 SEI 13101.0001094/2023.98/ pg. 3

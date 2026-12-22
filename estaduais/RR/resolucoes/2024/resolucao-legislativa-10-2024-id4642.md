@@ -13,124 +13,128 @@ baixado_em: 2026-10-15
 ---
 # Resolução Legislativa nº 10, de 03 de julho de 2024
 
-® igK ASSEMBLEIA LEGISI,ATAVA no ESTADO DE RORAiM:A @:BI jloraima
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-RESOLUÇÃO LEGISLATIVA N. OI0/2024
+ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA - Roraima
 
-Concede a Comenda História Viva de Roraíma às pessoasque indica e dá outras providências.
+RESOLUÇÃO LEGISLATIVA N. 010/2024
 
-A ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA, faz saberque o Plenário aprovou e eu, presidente da Assembleia Legislativa, promulgo a seguinte Resolução Legislativa:
+Concede a Comenda História Viva de Roraima às pessoas que indica e dá outras providências.
 
-Art. I' Fica concedida a Comenda História Viva de Roraima às pessoas e Ê mílias que mdica:
+A ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA, faz saber que o Plenário aprovou e eu, presidente da Assembleia Legislativa, promulgo a seguinte Resolução Legislativa:
 
-1 - Família de Alípio Freira de Lama e Cardos Augusto Vasconcelos Lama;
+**Art. 1°** Fica concedida a Comenda História Viva de Roraima às pessoas e famílias que indica:
 
-11- Alrisete Frota Arauto de Albuquerque;
+1 - Família de Alípio Freire de Lima e Carlos Augusto Vasconcelos Lima;
 
-111- Antânio da SalvaAraújo;
+II - Alrisete Frota Araujo de Albuquerque;
 
-IV - Antõnio Jogo Venzel e Terezinha de Jesus Picão Venzel;
+III - Antônio da Silva Araújo;
 
-V - Família de Antânio Luitgards Moura;
+IV - Antônio João Venzel e Terezinha de Jesus Picão Venzel;
 
-VI - Família de Armando Gomos;
+V - Família de Antônio Luitgards Moura;
 
-Vll - Família de Augusto Barras de Araújo
+VI - Família de Armando Gomes;
 
-Vlll - Família de Azamor Fernando Mora;
+VII - Família de Augusto Barros de Araújo;
 
-IX - Celio Macedo da Fonseca;
+VIII - Família de Azamor Fernando Mora;
 
-X - Clodir de Matos Filgueiras;
+IX - Celio Macedo da Fonseca; \* - Clodir de Matos Filgueiras;
 
-XI - Edimar PereiraLimo;
+XI - Edimar Pereira Lima;
 
-XIT - Erasmo Sabino de Oliveira;
+XII - Erasmo Sabino de Oliveira;
 
-Xlll - Família de Ernest Paul Hardy e Juanita Melville Hardy;
+XIII - Família de Ernest Paul Hardy e Juanita Melville Hardy;
 
-XIV - Família de Euzébio Peneira Maia;
+XIV - Família de Euzébio Pereira Maia;
 
-XV - Família de Francisco Lira da Silvo;
+XV - Família de Francisco Lira da Silva;
 
-XVI - Getúlio Alberto de SouzaCruz;
+XVI - Getúlio Alberto de Souza Cruz;
 
-XVTI - lamaCruz Paracat;
+XVII - lima Cruz Paracat;
 
-Praça do Centro Cívico n9 202 - Centro -CEP 69.309-380
+Praça do Centro Cívico n° 202 - Centro -CEP 69.309-380
 
-Boa Vista -- Roraima -- Brasil -- ALE na Internet: ylww:al:rr:leg:br
+Boa Vista - Roraima-Brasil-ALE na Internet: www.al.rr.leg.br
 
-@
+ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA 121] Roraima Assembleia Legislativa
 
-@ '.#'Ü
+XVIII - João Pereira Barbosa;
 
-$% ASSEMBLEIA LEGISLATIVA DO ESTADO DE ROR.AIM[A m XVlll - João Pereira Barbosa;
+XIX - José Alves de Lima;
 
-XIX - JoséAlves de Limo;
-
-XX - Família de José Antonio Paresde Sousa;
+XX - Família de José Antonio Pires de Sousa;
 
 XXI - Família de José Coelho de Souza;
 
-XXll - Família de José Faustíno da Salva;
+XXII - Família de José Faustino da Silva;
 
-XXlll - José Hamilton Batista;
+XXIII - José Hamilton Batista;
 
-XXIV - José Nicodemus de Goês;
+XXIV - José Nicodemus de Goes;
 
-XXV - Juvenil Bernarda Coutinho
+XXV - Juvenal Bernardo Coutinho;
 
-XXVI - Manoel Nonato e Klinger Nonato Freira de Souza;
+XXVI - Manoel Nonato e Klinger Nonato Freire de Souza;
 
-XXVll - Família de Luiz Albuquerque Filho;
+XXVII - Família de Luiz Albuquerque Filho;
 
-XXVlll - Luiz Moyses Sguario e Salva;
+XXVIII - Luiz Moyses Sguario e Silva;
 
-XXIX - Luiz lsrael da Salva e Verá Moleira lsrael;
+XXIX - Luiz Israel da Silva e Vera Moreira Israel;
 
 XXX - Família de Manoel Rodrigues Bezerra;
 
-XXXI - Família de Mana lvanir Lama de Lama e Jonas Oliveira Lama;
+XXXI - Família de Maria Ivanir Lima de Lima e Jonas Oliveira Lima;
 
-XXXll - Mano Jose de Souza Ribeiro;
+XXXII - Mario Jose de Souza Ribeiro;
 
-XXXlll - Família de Moises Lama da Salva;
+XXXIII - Família de Moises Lima da Silva;
 
 XXXIV - Família de Phellipe Daou;
 
-XXXV - Família de Said Somou Salomão;
+XXXV - Família de Said Samou Salomão;
 
 XXXVI - Família de Samuel Oliveira Coutinho;
 
-XXXVll - FamíliadeTatsuroDoi e Moyo Doi;
+XXXVII - Família de Tatsuro Doi e Moyo Doi;
 
-XXXVlll - Família de Teófllo Rebouças;
+XXXVIII - Família de Teófilo Rebouças;
 
 XXXIX - Ubirajara Riz Rodrigues;
 
-XL - Valmir Machado Portela e Mana Célia Queiroz Portela;
+XL - Valmir Machado Portela e Maria Célia Queiroz Portela;
 
 XLI - Vitorino Perin;
 
-XLll - Waldisio Moreira e Luzia SalvaMoreira;
+XLII - Waldisio Moreira e Lucia Silva Moreira;
 
-XLllT - Família de Walter Bastas de Meio; e
+XLIII - Família de Walter Bastos de Melo; e
 
-Praça do Centro Cívico ng 202 - Centro - Fone(95) 4009-5602 -- CEP69.309-380 Boa Vista -- Roraima -- Brasil - ALE na Internet: www:gl:rr:lgg:bt
+Praça do Centro Cívico n° 202 - Centro - Fone (95) 4009-5602 - CEP 69.309-380
 
-@ g@K ASSEMBLEIA LEGISLATIVA DO ESTADO DE R0]iAIW[A M Roraima Assembleia Legislatiw
+-
 
-XLIV - Família de Zenzabro Tsukuda e ChiztJko Tsukuda.
+ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA 1] raima Assembleia Legislativa - Dade do som
 
-Art. 2' A Mesa Diretora adotará as providências necessárias à realizaç:ão da entrega da comen da constante do presente instrumento normativo aos homenageados.
+XLIV - Família de Zenzabro Tsukuda e Chizuko Tsukuda.
 
-Art. 3' Esta resolução legislativa entra em vigor na data de sua publ lcaçao
+**Art. 2°** A Mesa Diretora adotará as providências necessárias à realização da entrega da comenda constante do presente instrumento normativo aos homenageados.
 
-FRANCISCO DOSE l Assinadode forma digital
+**Art. 3º** Esta resolução legislativa entra em vigor na data de sua publicação.
 
-SANTOS : !El#HW#(NRiânio Martins, 03 de julho de 2024 SAMPAI0:68371 7 S$MPAE0:68371 764200 Dados:2024.07.15 64200 17:45;44-04'00'
+FRANCISCO DOS ! Assinado de forma digital SANTOS SANta ARtônio Martins, 03 de julho de 2024. SAMPAIO:683717 SAMPAIO:68371764200
 
-Deputado Estadual SOLDADO SAMPAIO Presidenteda Assembleia Legislativa do Estado de Ror; ima
+Dados: 2024.07.15
 
-Praçado Centro Cívico n9 202 -- Centro - Fone(95) 4009-5602 - CEP69.309-380 Boa Vista -- Roraima - Brasil - ALE na Internet: www.al.rr:leg:bt
+64200
+
+Deputado Estadual SOLDADO SAMPAIO
+
+Presidente da Assembleia Legislativa do Estado de Roraima
+
+Praça do Centro Cívico nº 202 - Centro - Fone (95) 4009-5602 - CEP 69.309-380

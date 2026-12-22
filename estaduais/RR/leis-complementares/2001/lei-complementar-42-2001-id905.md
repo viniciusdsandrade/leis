@@ -13,52 +13,73 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 42, de 16 de julho de 2001
 
-... . ••••,.
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-•••••••
+ELEI COMPLEMENTAR N° 42 DE 16 DE JULHO DE 2001.
 
-;Z:LEI COMPLEMENTAR N° 42 DE 16 DE JULHO DE 2001. 1.11.1
+"Cria Gratificação de Produtividade no âmbito do Poder e Judiciário, acrescentando o parágrafo segundo ao Art. 26 da Lei Complementar n° 018 de 05 de julho de 1996."
 
-CC •=1 14, 11.3 Lit i=e Ur,
-
-"C ria Gratificacao de Produtividade no ambito do Poder A Judiciario, acrescentando o paragrafo segundo ao Art.
-
-7›
-
-CEZ)
+O GOVERNADOR DO ESTADO DE RORAIMA, faço saber que a Assembléia Legislativa seg
 
 **Art. 1°** O artigo 26 da Lei Complementar n° 018 de 05 de julho de 1996, passa a vigorar acrescido
 
+do seguinte parágrafo:
+
+"Art. 26.
+
 **§ 1°** OMISSIS.
 
-**§ 2°** O Presidente do Tribunal de Justica, ouvido o Tribunal Pleno, podera conceder Gratificacao
+**§ 2°** O Presidente do Tribunal de Justiça, ouvido o Tribunal Pleno, poderá conceder Gratificação
 
-**Art. 2°** Esta Lei entra em vigor na data de sua publicacao.
+de Produtividade até o limite de 30% (trinta por cento) da remuneração do servidor.
 
-**Art. 3°** Revogam-se as disposicOes em contrario.
+**Art. 2°** Esta Lei entra em vigor na data de sua publicação.
 
-Palacio Senador Helio Campos - RR, JULHO de 2001.
+**Art. 3°** Revogam-se as disposições em contrário.
 
-Governador do stado d • Roraima
+Palácio Senador Hélio Campos - RR, 16 de JULHO de 2001.
 
-GOVERNO Palocio Senador Helio Campos - Praca do Centro Civico - Centro - Boa Vista - Roraima - Brasil - CEP 69.301-380 DE RORAIMA Tels.: (095) 623-1663/ 623-1979/ 623-1410 - Fax: (095) 623-2410 O aq«, Ldry — 04.07.01
+NEUDO RIBEIRO CAMPOS
+
+Governador do Estado de Roraima
+
+xiii GABINETE DO GOVERNADOR
+
+| GOVERNO | Palácio Senador Hélio Campos - Praça do Centro Civico - Centro - Boa Vista - Roraima - Brasil - CEP 69.301-380 |
+|---|---|
+| DE RORAIMA | Tels.: (095) 623-1663/ 623-1979/ 623-1410 - Fax: (095) 623-2410 |
+| O litera 6 aque | Ldrv - 04.07.01 |
 
 LEI COMPLEMENTAR N° 42 DE 16 DE JULHO DE 2001.
 
-"Cria Gratificacao de Produtividade no ambito do Poder Judiciario, acrescentando o paragrafo segundo ao Art.
+"Cria Gratificação de Produtividade no âmbito do Poder Judiciário, acrescentando o parágrafo segundo ao Art. 26 da Lei Complementar n° 018 de 05 de julho de 1996."
+
+O GOVERNADOR DO ESTADO DE RORAIMA, faço saber que a Assembléia Legislativa
+
+aprovou e eu sanciono a seguinte Lei:
 
 **Art. 1°** O artigo 26 da Lei Complementar n° 018 de 05 de julho de 1996, passa a vigorar acrescido
 
+do seguinte parágrafo:
+
+"Art. 26
+
 **§ 1°** OMISSIS.
 
-**§ 2°** O Presidente do Tribunal de Justica, ouvido o Tribunal Pleno, podera conceder Gratificacao
+**§ 2°** O Presidente do Tribunal de Justiça, ouvido o Tribunal Pleno, poderá conceder Gratificação
 
-**Art. 2°** Esta Lei entra em vigor na data de sua publicacao.
+de Produtividade até o limite de 30% (trinta por cento) da remuneração do servidor.
 
-**Art. 3°** Revogam-se as disposicaes em contrario.
+**Art. 2º** Esta Lei entra em vigor na data de sua publicação.
 
-Palacio Senador Helio Campos - JULHO de 2001.
+**Art. 3º** Revogam-se as disposições em contrário.
 
-Governador ado Roraima PUBLIcADO NO D1ARIO OHC1AL. 0 0 0 0 cle---2--7:-/127.1 XTIC"4" GOVERNO
+Palácio Senador Hélio Campos - RR ~16 de JULHO de 2001.
 
-Ralacio Senador Helio Campos - Praca do Centro Civico - Centro - Boa Vista - Roraima - Brasil - CEP 69.301-380 DE RORAlliViA Tels.: (095) 623-1663/ 623-1979/ 623-1410 — Fax: (095) 623-2410 t!. alect Ldrv - 04.07.01
+NEUDO RIBEIRO CA Governador do Estado de Roraima N10 No 27/ 07/0 27/ 07/01
+
+| XAX* | GABINETE DO GOVERNADOR |
+|---|---|
+| GOVERNO | Palácio Senador Hélio Campos - Praça do Centro Cívico - Centro - Boa Vista - Roraima - Brasil - CEP 69.301-38 |
+| DE RORAIMA | els.: (095) 623-1663/ 623-1979/ 623-1410 - Fax: (095) 623-2410 |
+| O Rituro é aqui | Ldrv - 04.07.01 |

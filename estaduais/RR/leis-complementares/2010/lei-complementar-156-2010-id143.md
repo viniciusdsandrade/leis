@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 156, de 14 de janeiro de 2010
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 15431f29113 NBBS3 ASSINBLE11 LEIISINTINI/1111111
 
 LEI COMPLEMENTAR N° 156 DE 14 DE JANEIRO DE2010.

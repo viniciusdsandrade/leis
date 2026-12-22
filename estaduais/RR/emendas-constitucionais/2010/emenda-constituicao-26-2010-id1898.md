@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Emenda à Constituição nº 26, de 26 de setembro de 2010
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 ASSEMBLÉIA LEGISLATIVA DO ESTADO DE RORAIMA ASSEMBLÉIA LEGISLATIVA 3 3 ':" " -1- .1 ':'- < d t A: v a '"Am.i/ònia: Patrimônio dos llmsilciros A Força do Povo
 
 EMENDA CONSTITUCIONAL N° 026, DE 15 DE SETEMBRO DE 2010.

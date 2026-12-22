@@ -13,30 +13,36 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 1.679, de 12 de maio de 2022
 
-2/05/2022,21:59 SEI/GRR - 4936200 - Lei Ordinária
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Estado de Roraima 'Antazânia: paüimânio dos brasileiros"
+12/05/2022,21:59 SEIGRA -435700 - Lei Ordinária
 
-LET N' 1679, DE 12 DE MAIO DE 2022
+Estado de Roraima
 
-Institui o dia 6 dc dezembrocomo o Dia de MobilizaçãoEstadualdos Homens pelo Fim da Violência Contra as Mulheres.
+"Amazônia: patrimônio dos brasileiros"
 
-O GOVERNADOR DO ESTADO DE RORAIMA, Faço saber que a Assembleia Legislativa aprovou e eu sanciona a seguinte Lei
+LEI N° 1679, DE 12 DE MAIO DE 2022.
 
-Art. I' Institui o dia 6 de dezembro como o Dia de Mobilização Estadual dos Homei# pelo Fim da Violência Contra as Mulheres no Estado de Roraima. ]
+Institui o dia 6 de dezembro como o Dia de Mobilização Estadual dos Homens pelo Fim da Violência Contra as Mulheres.
 
-Ü
+O GOVERNADOR DO ESTADO DE RORAIMA, Faço saber que a Assembleia Legislativa aprovou e eu sanciono a seguinte Lei:
 
-Art. 2' EstaLei entra emvigor nadatade suapublicação. E
+**Art. 1°** Instimi o dia 6 de dezembro como o Disde Mobilizacão Estadual dos Homens pelo Fim da Violência Contra as Mulheres no Estado de Roraima.
 
-Palácio SenadorHélio Campos/RR, 12 de maio de 2022
+**Art. 2º** Esta Lei entra em vigor na data de sua publicação.
 
-(assinatura etetrõnica] ANTON10 DENi\RIUM Governador do Estado de Roraima
+Palácio Senador Hélio Campos/RR, 12 de maio de 2022.
 
-Documento assinadoeletronicamente por Antonio Denarium, Governador do Estado de F Roraima, em 12/05/2022, às 16:26, conforme Art. 5', Xlll, "b" , do Decreto N' 27.971- E/2019
+(assinatura eletrônica) ANTONIO DENARIUM
 
-A autenticidade do documento pode ser conferida no endereço!!Ui29;ZZSÊ!:rCgex:!2rZalilÊ1111cal informando o código vcrificador 4778648 e o código CRC 230C8349.
+Governador do Estado de Roraima
+
+sei! Documento assinado eletronicamente por Antonio Denarium, Governador do Estado de
+
+8 Roraima, em 12/05/2022, às 16:26, conforme Art. 5°, XIII, "'", do Decreto N° 27.971- assinatura eletrónica E/2019.
+
+5° A autenticidade do documento pode ser conferida no endereço https://sei.r.gov.br/autenticar informando o código verificador 4778648 e o código B. CRC 230C3349.
 
 13101.0001586/2022.01 4936200v2
 
-https://sei.rr.gov.br/sei/controlador.php?acao=documento.imprimir.web&acao.origem=arvore.visual ízar&iddocumento=5522462 &infrasistema=100000100. 1/1
+https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=5522462&infra\_sistema=100000100..

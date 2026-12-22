@@ -13,32 +13,44 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 1.635, de 18 de janeiro de 2022
 
-Estado de Roraima "Amazânía: património dos brasileiros"
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-CONSIDERANDOo teor do OFICIO Ne 43/2022 SL/ALERR, republique-se por erro material, a Lei ne 1.635, de 18 de janeiro de 2022
+:
 
-LEI N9 1.635, DE 18 DE JANEIRO DE 2022
+Estado de Roraima
 
-Altera a Lei ne 862, de 18 de julho de 2012, que dispõe sobre os procedimentos a serem adotados, no âmbito da Procuradoria Geral do Estado, em relação a acordo e transação judicial, fixa o valor para efeito de Requisiçãode PequenoValor - RPV,na forma prevista nos $$ 3e e 4a do artigo 100 da ConstituiçãoFederalde 1988 e dá outras providencias.
+"Amazônia: patrimônio dos brasileiros"
 
-O GOVERNADORDO ESTADO DERORAIMA Faço saber que a Assembleia Legislativa aprovou e eu sanciono â seguinte lei:
+CONSIDERANDO o teor do OFICIO N° 43/2022 - SL/ALERR, republique-se por erro material, a Lei nº 1.635, de 18 de janeiro de 2022.
 
-Art. le O art. 3Q da Lei nQ 862 de 18 dejulho de 2012 passa a vigora.( com a seguinte redação:
+LEI Nº 1.635, DE 18 DE JANEIRO DE 2022.
 
-Art. 3e Consideram-se obrigações de pequeno valor, pata efeito dos $$ 39 e 4e do art. 100 da Constituição da Repúblicade 1988, os débitos decorrentes de sentenÊá judicial transitada em julgado de valor igual ou inferiofia 17(dezessete) salários-mínimos, por beneficiário.(NR)
+Altera a Lei n° 862, de 18 de julho de 2012, que dispõe sobre os procedimentos a serem adotados, no âmbito da Procuradoria Geral do Estado, em relação a acordo transação judicial, fixa o valor para efeito de Requisição d Pequeno Valor - RPV, na forma prevista nos 55 3º e 4º do rigo 100 da Constituição Federal de 1988 e da outra
 
-Art. 2e Esta leíentra em vigor na data de sua publicação
+O GOVERNADOR DO ESTADO DE RORAIMA
 
-PalácioSenador HélioCampos, 18 de janeiro de 2022
+Faço saber que a Assembleia Legislativa aprovou e eu sanciono a seguinte lei:
 
-(assinatura eletrânica) ANTONIO DENARIUM Governador do Estado de Roraima
+**Art. 1º** O art. 3º da Leinº 862, de 18 de julho de 2012, passa a vigorar com a seguinte redação:
 
-Documento assinado eletronicamente por Antonio Denarium, Governador do Estadode Roraima,em 15/06/2022,às 12:47. conformeArt. 5Q.XIII."b : $ !:?'&tgga do Decreto NP27.971-E/2019.
+**Art. 3º** Consideram-se obrigações de pequeno valor, para efeito dos §§ 3° e 4º do art. 100 da Constituição da República de 1988, os débitos decorrentes de sentenca judicial transitada em julgado de valor igual ou inferioria 17 (dezessete) salários-mínimos, por beneficiário. (NR)
 
-1.sl Ordlnéíl CAB.q CIVIL/DÃTL/LEGl$1.ÂTIVG 4404260 $El18101.G00908/2Q20.77/ o{j
+**Art. 2º** Esta lei entra em vigor na data de sua publicação.
 
-W A autenticidade do documento pode ser conferida no endereço informando o código verificador 4404260 e o código CRC 7AEB3145. '
+Palácio Senador Hélio Campos, 18 de janeiro de 2022.
+
+(assinatura eletrônica) ANTONIO DENARIUM
+
+Governador do Estado de Roraima
+
+sei! a Documento assinado eletronicamente por Antonio Denarium, Governador
+
+do Estado de Roraima, em 15/06/2022, às 12:47, conforme Art. 5º, XIII, "'", do Decreto Nº 27.971-E/2019.
+
+Lei Ordinária CASA CIVIL/DATL/LEGISLATIVO 4404260 SEI 16101.000908/2020.77/ pg. 1
+
+A autenticidade do documento pode ser conferida no endereço https://sei.rr.gov.br/autenticar informando o código verificador 4404260 e o código CRC 7AEB3145.
 
 16101.000908/2020.77 4404260v3
 
-1..elOrdlnáila C,Q$À CiVli./DÀTL/[.gGi$1/\T]vQ 44(}4;180 $EI 18qO].OO{.)908/202: P$}. 2
+Lei Ordinária CASA CIVIL/DATL/LEGISLATIVO 4404260 SEI 16101.000908/2020.77 4 pg. 2

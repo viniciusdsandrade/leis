@@ -13,32 +13,40 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.385, de 25 de maio de 2026
 
-ASSEMBLEIA LEGISLATIVA DO ESTADODE RORAIMA RllP=H.8 113liPi#Beiiil+ an'a"'K-Rw
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI N ' 2.385, DE 25 DE MANO DE 2026
+LEI N° 2.385, DE 25 DE MAIO DE 2026
 
-Disp6e sabre a prioridade de atendimento is pessoas com diabetes nos 6-rgfios p6blicos, estabelecimentoscomerciais; e instituit6es ninanceiras, e df outs'as provid6ncias.
+Dispõe sobre a prioridade de atendimento às pessoas com diabetes nos órgãos públicos, estabelecimentos comerciais e instituições financeiras, e dá outras providências.
 
-O Presidente da ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA pronlulga, nos termos do $ 8' do art. 43 da Constituigao Estadual a seguinte Lei, resultante de veto rqjeitado pelo parlamento estadual
+O Presidente da ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA promulga, nos termos do § 8° do art. 43 da Constituição Estadual a seguinte Lei, resultante de veto rejeitado pelo parlamento estadual:
 
-Art. I ' Fifa asseguradaa prioridade de atendimento is pessoascom diabetes nos 6rgfios pablicos estabelecimentos comerciais e instituig6es financeiras no estado de Roraima.
+**Art. 1°** Fica assegurada a prioridade de atendimento às pessoas com diabetes nos órgãos públicos, estabelecimentos comerciais e instituições financeiras no estado de Roraima.
 
-$ 1' A prioridade discriminada no kaput dente artigo coma)atibiliza-se cone a dos idosos: pessoas com deflci6ncia e gestantes.
+**§ 1º** A prioridade discriminada no caput deste artigo compatibiliza-se com a dos idosos, pessoas com deficiência e gestantes.
 
-$ 2' O atendimento prioritario deverf ser realizado mediante discriininagao de postos, caixas, guich6s, linhas ou atendentes especfficos para essefim
+**§ 2°** O atendimento prioritário deverá ser realizado mediante discriminação de postos, caixas, guichês, linhas ou atendentes específicos para esse fim.
 
-$ 3' A identificagao do local para atendimento prioritario conterf informal:io da prioridade podendosercaracterizadapor ineio do circulo azul
+**§ 3º** A identificação do local para atendimento prioritário conterá informação da prioridade podendo ser caracterizada por meio do círculo azul
 
-Art. 2' Para valer-se da prioridade descrita no art. I ', a pessoa com .diabetesdeverf apresentardocumento m6dico ou similar que comprove a patologia
+**Art. 2°** Para valer-se da prioridade descrita no art. 1°, a pessoa com diabetes deverá apresentar documento médico ou similar que comprove a patologia.
 
-Art. 3' O descLunprimentodo disposto no art. I ' sujeitara o infrator is seguintes penalidades:
+**Art. 3°** O descumprimento do disposto no art. 1º sujeitará o infrator às seguintes penalidades:
 
-l-advert6ncia ou 11- multa Paragrafo Qnico. A pena de mt,tataserf aplicada quando verificada a reincid6ncia, consistindo no pagamentode multa no valor de 200 (duzentas)a 600 (seiscentas)UFERR - Unidade Fiscal do Estado de Roraima, considerados o porte do estabelecimento, as circunstfncias da infrag:io e o nQmero de reincid&ncias.
+1 - advertência ou;
 
-Art. 4' A inulta de que trata o paragrafoQnicodo artigo 3', serf revertida para o Procon estadual
+Il - multa.
 
-Art. 5" EstaLe ltra em vigor na data de sua publicagfio
+**Parágrafo único.** A pena de multa será aplicada quando verificada a reincidência, consistindo no pagamento de multa no valor de 200 (duzentas) a 600 (seiscentas) UFERR - Unidade Fiscal do Estado de Roraima, considerados o porte do estabelecimento, as circunstâncias da infração e o número de reincidências.
 
-Palfcio Antonio Martins, 25 de maio de 2026
+**Art. 4°** A multa de que trata o parágrafo único do artigo 3°, será revertida para o Procon estadual.
 
-.EstaduaIJORGEEVERTON Presidenteem .da\AssembleiaLeuislativa do Estado de Rolaima
+**Art. 5°** Esta Lei entra em vigor na data de sua publicação.
+
+Palácio Antônio Martins, 25 de maio de 2026.
+
+Depus do Estadual JORGE EVERTON
+
+Presidente em exercício da Assembleia Legislativa do Estado de Roraima
+
+Palácio Antônio Martins - Praça do Centro Cívico, 202 - CEP: 69.301-380 - Boa Vista - Roraima - Brasil - Site: https://al.rr.leg.br

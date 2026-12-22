@@ -13,30 +13,44 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 1.956, de 13 de março de 2024
 
-Estado de Roraima "Amazânia: património dos brasileiros
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI N9 1.956, DE 13 DE MARÇO DE 2024
+Estado de Roraima
 
-Institui isenção do Imposto de transmissão Causa Mortase Doação - I'TCMD,nas situações e condições previstas no âmbito do programa federal Minha Casa, Minha Vida.
+"Amazônia: patrimônio dos brasileiros"
 
-O GOVERNADORDO ESTADODERORAIMA: Faço saber que a Assembleia Legislativa aprovou e eu sanciono a seguinte Lei:
+LEI Nº 1.956, DE 13 DE MARÇO DE 2024.
 
-Art. IQ Esta Lei estabelece, na hipótese que especifica, isenção do pagamento do Imposto de transmissão Causa Mortis e Doação - ITCMD,como condição à participação do Estado de Roraimano programa federal Minha Casa, MinhaVida, conforme previsto na Lei FederalnQ14.620, de 13 de julho de 2023.
+Institui isenção do Imposto de Transmissão Causa Mortis e Doação - ICMD, nas situações e condições previstas no âmbito do programa federal Minha Casa, Minha Vida.
 
-Art. 2e Ficam isentas do ]mposto de transmissão Causa Mortas e Doação as operações que:
+O GOVERNADOR DO ESTADO DE RORAIMA:
 
-1 - tenham como fato gerador a transferência das unidades habitacionais ofertados aos beneficiários do programa Minha Casa. Minha Vida;
+Faço saber que a Assembleia Legislativa aprovou e eu sanciono a seguinte Lei:
 
-11- decorram da aplicaçãodos recursos provenientesdas fontes de recursosa que se referemos incisosl a IV do caput do art. 6e da Lei Federalng 14.620, de 13 dejulho de 2023.
+**Art. 1º** Esta Lei estabelece, na hipótese que especifica, isenção do pagamento do Imposto de Transmissão Causa Mortis e Doação - ITCMD, como condição à participação do Estado de Roraima no programa federal Minha Casa, Minha Vida, conforme previsto na Lei Federal nº 14.620, de 13 de julho de 2023.
 
-Art. 3P Esta Lei entra em vigor na data de sua publicação
+**Art. 2º** Ficam isentas do Imposto de Transmissão Causa Mortis e Doação as operações que:
 
-Palácio Senador Hélio Campos/RR, 13 de março de 2024
+1 - tenham como fato gerador a transferência das unidades habitacionais ofertadas aos beneficiários do programa Minha Casa, Minha Vida;
 
-(assinatura eletrónica\ ANTONIO DENARIUM Governador do Estado de Roraima
+II - decorram da aplicação dos recursos provenientes das fontes de recursos a que se referem os incisos I a IV do caput do art. 6º da Lei Federal n° 14.620, de 13 de julho de 2023.
 
-Documento assinado eletronicamente por Antonio ãigi! Denarium, Governador do Estado de Roraima, em 13/03/2024, às 11:47, conforme Art. 5e, Xlll, ''b'', do Decreto Na 27.971-E/2019.
+**Art. 3º** Esta Lei entra em vigor na data de sua publicação.
 
-A autenticidadedo documento pode ser conferida no endereço httos:usei.rr.aov.br/autenticar informando o código verificador 11987937 e o código CRC6FE89CB5.
+Palácio Senador Hélio Campos/RR, 13 de março de 2024.
 
-18501.003972/2023.75 12056348v2
+(assinatura eletrônica) ANTONIO DENARIUM
+
+Governador do Estado de Roraima
+
+Documento assinado eletronicamente por Antonio sei!
+
+Denarium, Governador do Estado de Roraima, em 13/03/2024, às assinatura eletrônica 11:47, conforme Art. 5º, XIII, "b", do Decreto N° 27.971-E/2019.
+
+Mainia PROA PRATICRO ATUA 10000310 00: 10806 302079 9092 76 ma
+
+A autenticidade do documento pode ser conferida no endereço https://sei.rr.gov.br/autenticar informando o código verificador 11987937 e o código CRC 6FE89CB5.
+
+18501.003972/2023.75 12056348V2
+
+00l 10401 000079090 750 9

@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 151, de 05 de setembro de 1996
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 y& \*""-\*•>\*
 
 LEI N° 151 DE 05 DE SETEMBRO DE 1996

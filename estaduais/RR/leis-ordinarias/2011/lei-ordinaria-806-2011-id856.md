@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 806, de 18 de maio de 2011
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 LEIN° 806 DE i8 DE MAIO DE 2011
 
 "Dispõe sobre a criação da Ouvidoria do Ministério Público do Estado de Roraima, prevista no § 5o do art. 130-A, da Constituição da República, e dá providências correlatas." m

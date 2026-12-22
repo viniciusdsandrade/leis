@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 1.970, de 15 de abril de 2024
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 @ i$1ãnn ASSEMBLEIA Lxcisi.ATiçA DO ESTADO DE RORAIMA lil:lil noralma
 
 LEIN.1.970,DE15DEABRIL DE2024

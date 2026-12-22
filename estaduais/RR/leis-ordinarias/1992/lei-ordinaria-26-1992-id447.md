@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 26, de 23 de dezembro de 1992
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 £
 
 GOVERNO IH) ESTADO DE IIODAIMA
@@ -29,13 +31,13 @@ O GOVERNADOR DO ESTADO DE RORAIMA, faço saber que a As sembléia Legislativa do
 
 #### CAPÍTULO I DO TRATAMENTO DIFERENCIADO
 
-**Art. 12** - É assegurado à microempresa tratamento diferen ciado e favorecido nos campos administrativo, tributário, credi, tício e de desenvolvimento empresarial, nos termos desta Lei,sem prejuízo dos demais benefícios que a ela venham a ser concedidos pela legislação federal.
+**Art. 1º** - É assegurado à microempresa tratamento diferen ciado e favorecido nos campos administrativo, tributário, credi, tício e de desenvolvimento empresarial, nos termos desta Lei,sem prejuízo dos demais benefícios que a ela venham a ser concedidos pela legislação federal.
 
 Parágrafo Único - A pequena empresa é também assegurado o tratamento diferenciado e favorecido previsto neste artigo,com exceção dos benefícios tributários instituídos por esta Lei.
 
 #### CAPÍTULO II DA DEFINIÇÃO DE MICRO E PEQUENA EMPRESA
 
-**Art. 22** - Considera-se microempresa, para os fins desta Lei, a firma individual ou a sociedade por quotas de responsabi lidade limitada que satisfaça, cumulativamente, as seguintes con diçoes:
+**Art. 2º** - Considera-se microempresa, para os fins desta Lei, a firma individual ou a sociedade por quotas de responsabi lidade limitada que satisfaça, cumulativamente, as seguintes con diçoes:
 
 I - inscreva-se como microempresa no Cadastro de
 
@@ -53,13 +55,13 @@ II - tenha receita bruta anual que não exceda ao valor nominal de 300 (trezenta
 
 **§ 52** - No primeiro ano de atividade, o limite dos valo res de receitas definidos no inciso II do caput deste artigo será obtido proporcionalmente ao número de meses decorridos entre o mês de constituição da empresa e o dia 31 de dezembro do mesmo ano.
 
-**Art. 32** - Considera-se pequena empresa, para os fins desta ei, a firma individual ou a sociedade por quotas de responsabili ade limitada que tenha receita bruta anual que não exceda ao ya
+**Art. 3º** - Considera-se pequena empresa, para os fins desta ei, a firma individual ou a sociedade por quotas de responsabili ade limitada que tenha receita bruta anual que não exceda ao ya
 
 lor nominal de 1000 (mil) UFERRs, tomando-se por referência a con versão da receita bruta mensal em cruzeiros pelo valor da UFERR do mês de referência e totalizando-se tais valores para os 12 (doze ) i
 
 meses que compreendem o ano base.
 
-**Art. 42** - Não se inclui no regime desta Lei a empresa:
+**Art. 4º** - Não se inclui no regime desta Lei a empresa:
 
 I - constituída sob a forma de sociedade por ações;
 
@@ -81,19 +83,19 @@ VII - que tenha por objeto a prestação de serviços de transportes.
 
 **§ 32** - Consideram-se interligadas duas ou mais empresas, pa ra os fins desta Lei, quando um ou mais sócios de uma, ou o cônjuge de sócio ou de titular, ou filho menor do titular, detiver parcelas do capital da outra.
 
-**Art. 52** - Deixará de ser considerada microempresa, para os fins estabelecidos nesta Lei, a firma individual ou a sociedade por quotas de responsabilidade limitada que, após registrada na Fazenda estadual como microempresa, realizar receita bruta anual superior ao limite fixado no art. 22 desta Lei, por 02 (dois) anos consecuti vos ou por 3 (três) anos intercalados.
+**Art. 5º** - Deixará de ser considerada microempresa, para os fins estabelecidos nesta Lei, a firma individual ou a sociedade por quotas de responsabilidade limitada que, após registrada na Fazenda estadual como microempresa, realizar receita bruta anual superior ao limite fixado no art. 22 desta Lei, por 02 (dois) anos consecuti vos ou por 3 (três) anos intercalados.
 
 **§ 12** - Também perderá os benefícios concedidos por esta Lei a microempresa que deixar de apresentar, mensalmente, à Fazenda Es. tadual, relação das notas fiscais de aquisição de bens e serviços junto a outras empresas, equivalente a percentual de sua receita bruta mensal a ser definido pelo Poder Executivo.
 
 **§ 22** - Ocorrendo as hipóteses previstas neste artigo, o im posto será apurado e devido somente com respeito às operações que forem realizadas após ultrapassado o limite fixado no art. 22.
 
-**Art. 62** - Na hipótese de a empresa passar ao regime normal de apuração e pagamento do Imposto, fica assegurado o direito da recuperação do crédito, em relação às mercadorias anteriormente tri butadas, existentes em estoque, e cujas saídas devam ocorrer com o débito integral do imposto.
+**Art. 6º** - Na hipótese de a empresa passar ao regime normal de apuração e pagamento do Imposto, fica assegurado o direito da recuperação do crédito, em relação às mercadorias anteriormente tri butadas, existentes em estoque, e cujas saídas devam ocorrer com o débito integral do imposto.
 
 Parágrafo Único - Na impossibilidade ou dificuldade de de\_ terminação do crédito real, o contribuinte poderá aplicar 15% (quin ze por cento) sobre o valor das mercadorias tributadas, apurado a partir das aquisições.
 
 #### CAPÍTULO IV DO REGISTRO ESPECIAL
 
-**Art. 72** - Para a inscrição como microempresa, no Cadastro de Contribuintes da Fazenda Estadual, será observado procedimento es pecial simplificado, na forma a ser definida em ato do Secretário da Fazenda.
+**Art. 7º** - Para a inscrição como microempresa, no Cadastro de Contribuintes da Fazenda Estadual, será observado procedimento es pecial simplificado, na forma a ser definida em ato do Secretário da Fazenda.
 
 **§ 12** - Tratando-se de empresa já constituída, a inscrição será feita junto à repartição de seu domicílio fiscal, mediante a entrega de formulário próprio no qual constará:
 
@@ -111,11 +113,11 @@ IV - outras informações de interesse da Fazenda Estadual.
 
 **§ 42** - 0 Poder Executivo, mediante decreto,regulamentara a forma de registro, cadastramento e enquadramento da microempresa ob jetivando a simplificação operacional do processo.
 
-**Art. 82** - Feita a inscrição e, independentemente de altera ção dos atos constitutivos, a microempresa adotará, em seguinda a Razão Social, a expressão "Microempresa" ou,abreviáaâmente,,ME,,•
+**Art. 8º** - Feita a inscrição e, independentemente de altera ção dos atos constitutivos, a microempresa adotará, em seguinda a Razão Social, a expressão "Microempresa" ou,abreviáaâmente,,ME,,•
 
 #### CAPÍTULO V DO REGIME TRIBUTÁRIO E FISCAL
 
-**Art. 92** - As microempresas definidas no art. 22 desta Lei ficam isentas:
+**Art. 9º** - As microempresas definidas no art. 22 desta Lei ficam isentas:
 
 I - do imposto sobre Operações Relativas à Circula
 

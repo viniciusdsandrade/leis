@@ -13,20 +13,32 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 22, de 09 de junho de 2026
 
-ASSEMBLEIA LEGISLATIVA DO ESTADODE RORAIMA
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-DECRETOLEGISLATIVON.22/2026
+Roraima
 
-Concede a Comenda Orgulho de Roraima às pessoasque indica, e dá outras;providências.
+ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA Assembleia Legislativa
 
-A ASSEMBLEIA LEGISLATIVA DO ESTADODE RORAIMA faz saberqueo Plenário aprovou e eu, presidente da Assembleia Legislativa, promulgo o s;eguintedecreto legislativo
+DECRETO LEGISLATIVO N. 22/2026
 
-Art. I' Fica concedida a Comenda Orgulho de Roraima, nos termc>sda Resolução Legis[ativa n' ]O, de 8 de abri] de 2009, aos seguintes profissionais da fonoaudiologia, que se destacaram pela dedicação e competência na promoção da saúde da comi,tnicação humana 1 - Jerse James Araújo Pinheiro Júnior; e 11- Ramona da Costa Pinto.
+Concede a Comenda Orgulho de Roraima às pessoas que indica, e dá outras providências.
 
-Art. 2' A Mesa Diretora adotará as providências necessáriasà reagi;:açãode Sessão Especial para entrega da comenda constante do presenteinstrumento normativo.
+A ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA faz saber que o Plenário aprovou e eu, presidente da Assembleia Legislativa, promulgo o seguinte decreto legislativo:
 
-Art. 3' Este Decreto Legislativo entra em vigor na data de sua publicação.
+**Art. 1°** Fica concedida a Comenda Orgulho de Roraima, nos termos da Resolução Legislativa n° 10, de 8 de abril de 2009, aos seguintes profissionais da fonoaudiologia, que se destacaram pela dedicação e competência na promoção da saúde da comunicação humana:
 
-Palácio Antânio Augusto Martins, 09 de junho de 2026
+I - Jerse James Araújo Pinheiro Júnior; e
 
-Praça do Centro Cívico, 202 -- Centro -- CEP 6930 1-380 -- Boa Vista -- Roraima -- 13rasil.cone (95) 4009-5500/5501 ALE-RR na internet: https://al.rr.lea.br/
+II - Ramona da Costa Pinto.
+
+**Art. 2º** A Mesa Diretora adotará as providências necessárias à realização de Sessão Especial para entrega da comenda constante do presente instrumento normativo.
+
+**Art. 3°** Este Decreto Legislativo entra em vigor na data de sua publicação.
+
+Palácio Antônio Augusto Martins, 09 de junho de 2026.
+
+Deputa Estadual JORGE EVERTON
+
+Presidente em Exere Assembleia Legislativa do Estado de Roraima
+
+Praça do Centro Cívico, 202 - Centro - CEP 69301-380 - Boa Vista - Roraima - Brasil. Fone (95) 4009-5500/5501. ALE-RR na internet: https://al.rr.leg.br/.

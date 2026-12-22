@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.369, de 01 de abril de 2026
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 Estado de Roraima "Amazâni.a: patri.mini.o dos brasa.tei.ros'
 
 LEI N9 2.369, DEle DE ABRIL DE 2026

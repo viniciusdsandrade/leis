@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 37, de 19 de maio de 2000
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 j.saembleia Len ar3 o . .3 Estado de Roraima Proteerd +ri" em 22 'c -9- I (.... À /2 riso
 
 J
@@ -187,9 +189,9 @@ XV — designar Defensor Público do Estado para o exercício de suas atribuiç�
 
 XVI — autorizar membro da Defensoria Pública ou servidor a afastar-se do Estado por prazo determinado e a serviço do Órgão.
 
-**Art. 89.** O Defensor Público-Geral do Estado será substituído em suas faltas, licenças, férias e impedimentos pelo Subdefensor Público-Geral do Estado, nomeado pelo Governador do Estado, dentre os integrantes de categoria especial da carreira, na forma desta Lei Complementar.
+**Art. 8º.** O Defensor Público-Geral do Estado será substituído em suas faltas, licenças, férias e impedimentos pelo Subdefensor Público-Geral do Estado, nomeado pelo Governador do Estado, dentre os integrantes de categoria especial da carreira, na forma desta Lei Complementar.
 
-**Art. 99.** Ao Subdefensor Público-Geral do Estado, além das atribuições previstas no Art. 7" desta Lei Complementar, compete:
+**Art. 9º.** Ao Subdefensor Público-Geral do Estado, além das atribuições previstas no Art. 7" desta Lei Complementar, compete:
 
 I — auxiliar o Defensor Público-Geral do Estado nos assuntos de interesse da instituição;
 

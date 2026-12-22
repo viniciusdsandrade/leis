@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Emenda à Constituição nº 18, de 03 de janeiro de 2007
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 ASSEMBLÉIA LEGISLATIVA DO ESTADO DE RORAIMA "Amazônia: Patrimônio dos Brasileiros" Assnwtti» uccut-nv\* do ESTADO DE RORAIMA
 
 EMENDA CONSTITUCIONAL N" 018, DE 03 DE JANEIRO DE 2007.

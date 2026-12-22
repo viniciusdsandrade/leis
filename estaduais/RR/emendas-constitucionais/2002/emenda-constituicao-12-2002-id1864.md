@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Emenda à Constituição nº 12, de 13 de agosto de 2002
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 | ASSEMBLÉIA LEGISLATIVA DO ESTADO DE RORAIMA «," "Amazônia: Patrimônio dos Brasileiros'
 
 EMENDA CONSTITUCIONAL N° 012 DE 13 DE AGOSTO DE 2002

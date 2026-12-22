@@ -13,24 +13,34 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.216, de 24 de junho de 2025
 
-Estado de Roraima "Amazânia: património dos brasileiros"
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI Ne 2.216, DE 24 DE JUNHO DE 2025
+Estado de Roraima
 
-Institui. no Calendário Oficial de Eventos do estado de Roraima, o Mês de Conscientização da Igualdade Étnico- Racial.
+"Amazônia: patrimônio dos brasileiros"
 
-O GOVERNADOR DO ESTADO DERORAIMA: Faço saber que a Assembleia Legislativa aprovou e eu sanciono a seguinte Lei:
+LEI Nº 2.216, DE 24 DE JUNHO DE 2025.
 
-Art. le Fica instituído no CalendárioOficial de Eventos do estado de Roraima, o Mês de Conscientização da Igualdade Étnico-Racial, a ser comemorado, anualmente, em todo mês de abril.
+Institui, no Calendário Oficial de Eventos do estado de Roraima, o Mês de Conscientização da Igualdade Étnico-Racial.
 
-Art. 2e Esta Lei entra em vigor na data de sua publicação
+O GOVERNADOR DO ESTADO DE RORAIMA:
 
-Palácio Senador Hélio Campos/RR, 24 de junho de 2025
+Faço saber que a Assembleia Legislativa aprovou e eu sanciono a seguinte Lei:
 
-(assinatura eletrânica) ANTONIO DENARIUM Governador do Estado de Roraima
+**Art. 1º** Fica instituído no Calendário Oficial de Eventos do estado de Roraima, o Mês de Conscientização da Igualdade Étnico-Racial, a ser comemorado, anualmente, em todo mês de abril.
 
-Documento assinadoeletronicamentepor Antonio Denarium, Governador do Estado de Roraima, em 24/06/2025 as 11:15, conforme Art. 5g, Xlll, "b'', do Decreto NQ 27.971-E:/2019.
+**Art. 2º** Esta Lei entra em vigor na data de sua publicação.
 
-W A autenticidade do documento pode ser conferida no endereço informando o có(ligo verificador 17835525 e o código CRC382FCA57
+Palácio Senador Hélio Campos/RR, 24 de junho de 2025.
 
-13101.000162 4/2025.60 18065328v3
+(assinatura eletrônica) ANTONIO DENARIUM
+
+Governador do Estado de Roraima
+
+seil Documento assinado eletronicamente por Antonio assinatura Denarium, Governador do Estado de Roraima, em 24/06/2025, às eletfonica
+
+11:15, conforme Art. 5º, XIII, "'", do Decreto Nº 27.971-E/2019.
+
+A autenticidade do documento pode ser conferida no endereço https://sei.rr.gov.br/autenticar informando o código verificador 17835525 e o código CRC 382FCA57.
+
+13101.0001624/2025.60 18065328v3

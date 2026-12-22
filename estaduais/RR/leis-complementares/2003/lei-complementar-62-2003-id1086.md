@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 62, de 14 de janeiro de 2003
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 LEI COMPLEMENTAR N° 062 DE 14 DE Janeiro DE 2003.
 
 cs ,.!se Dispoe sobre o Codigo Sanitario do Estado de r -' CS:. Roraima e da outras providencias. I

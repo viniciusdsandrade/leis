@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 266, de 02 de agosto de 2000
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 LET N" 266 de 02 de agosto de 2000. B
 
 B B :e: 'Altera os Ans. 2', 5" e 6' da Lei n' 227 de 28 .à. -?' de julho de 1999,que instituio Programa H Bolsa de Qualificação para a promoção do S trabalho urgente e dá outras providências."

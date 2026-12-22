@@ -13,36 +13,38 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 1.553, de 23 de novembro de 2021
 
-n
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-R oraima Assembleia Legislativa Q Pode l do Polvo
-
-LEI N' 1.553, DE 23 DE NOVEMBRO DE 202]
+LEI N° 1.553, DE 23 DE NOVEMBRO DE 2021
 
 Estabelece cotas para mulheres vítimas de violência doméstica nos programas de Habitação de Interesse Social, no âmbito do Estado de Roraima.
 
-A ASSEMBLEIA LEG]SLATlyA DO ESTADO DE ROjtAIMA promulga
+A ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA promulga:
 
-Art. I' Fica estabelecidacota de, no mínimo, 5% (cinco por cento) para mulheresem situaçãode violência doméstica, como critério de prioridade para reserva de unidades de moradia de interesse social nos programas de habitação de interesse social instituídos pelo Estado de Roraima.
+**Art. 1º** Fica estabelecida cota de, no mínimo, 5% (cinco por cento) para mulheres em situação de violência doméstica, como critério de prioridade para reserva de unidades de moradia de interesse social nos programas de habitação de interesse social instituídos pelo Estado de Roraima.
 
-g I' Para os efeitos desta lei, conHlguraviolência doméstica e familiar qualquer ação ou omissão baseadano gênero que Ihe cause lesão, sofrimento físico, sexual ou psicologico e dano moral ou patrimonial, e as formas de violência doméstica previstas na Lei Federal 11.343/06 e correlata.
+**§ 1º** Para os efeitos desta lei, configura violência doméstica e familiar qualquer ação ou omissão baseada no gênero que lhe cause lesão, sofrimento físico, sexual ou psicológico e dano moral ou patrimonial, e as formas de violência doméstica previstas na Lei Federal 11.343/06 e correlata.
 
-$ 2' A cota de prioridade determinada no capuz deste artigo restringe-se às mulheres em situação de violência domésticaque ainda não soam titulares de direito de propriedadede imóvel.
+**§ 2º** A cota de prioridade determinada no caput deste artigo restringe-se às mulheres em situação de violência doméstica que ainda não sejam titulares de direito de propriedade de imóvel.
 
-Art. 2' A comprovação da condição estabelecida no art. I' desta lei far-se-á mediante
+**Art. 2°** A comprovação da condição estabelecida no art. 1º desta lei far-se-á mediante:
 
-1 - a apresentaçãodo competente boletim de ocorrência, expedido pelo distrito policial;
+I - a apresentação do competente boletim de ocorrência, expedido pelo distrito policial;
 
-11- havendo ação penal instaurada em face do agressor, deverá ser apresentada a competente certidão, cjnitida pelo PoderJudiciário;
+II - havendo ação penal instaurada em face do agressor, deverá ser apresentada a competente certidão, emitida pelo Poder Judiciário;
 
-111- relatório elaborado por assistentesocial;
+III - relatório elaborado por assistente social;
 
 IV- comprovação de tramitação do inquérito policial instaurado ou certidão de tramitação de ação penal instaurada.
 
-Art. 3' O órgão competenteno atendimento às mulheres em situação de violência doméstica fará o encaminhamento ao órgão competente em realizar o cadastro habitacional ou para atualização do mesmo.
+**Art. 3°** O órgão competente no atendimento às mulheres em situação de violência doméstica fará o encaminhamento ao órgão competente em realizar o cadastro habitacional ou para atualização do mesmo.
 
-Art. 4' Esta lei entra el-n vigor na data de sua publicação
+**Art. 4°** Esta lei entra em vigor na data de sua publicação.
 
-Palácio Antânio Martins, 23 de novembro de 2021
+Palácio Antônio Martins, 23 de novembro de 2021.
 
-Praçado Centro Cívico, 202 Centro CEP 69301-380 BoaVista Roraima Brasil. Fine(95) 4009-5500/5501 ALE-RR na internet: hüps://al.n.leg:bd.
+Deputado Estadual CADOADO SAMPAIO
+
+Presidente da Assembleia V gislativa do Estado de Roraima
+
+Praça do Centro Cívico, 202 - Centro - CEP 69301-380 - Boa Vista - Roraima - Brasil. Fone (95) 4009-5500/5501. ALE-RR na internet: https://al.rr.leg.br/.

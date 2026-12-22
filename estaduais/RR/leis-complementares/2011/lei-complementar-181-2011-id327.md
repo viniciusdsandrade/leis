@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 181, de 08 de julho de 2011
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 LEI COMPLEMENTAR N° 181 DE 8 DE JULHO DE 2011
 
 "Altera os dispositivos das Leis Complementares n° 030, de 30/6/1999 e n° 079, de 10/10/2004, sobre a estrutura organizacional do Instituto de Previdência do Estado de Roraima — IPER, e dá outras providências."

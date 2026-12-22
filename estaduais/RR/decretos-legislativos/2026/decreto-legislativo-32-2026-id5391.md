@@ -13,68 +13,80 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 32, de 09 de junho de 2026
 
-qi#@aggK ASSEMBLEIALEGiSLATivA no ESTADODERORAiMA Bii'lÜ jloraim:a
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-DECRETOLEGISLATIVON.32/2026
+ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA a Roraima Assembleia Legislativ
 
-Concedea Comenda Orgulho de Roraima às pessoasque indica, e dá outras providências.
+DECRETO LEGISLATIVO N. 32/2026
 
-A ASSEMBLEIALEGISLATIVA DO ESTADODE RORAIMA faz saberqueo Plenário aprovou e eu, presidenteda Assembleia Legislativa, promulgo o se:guinteDecreto Legislativo :
+Concede a Comenda Orgulho de Roraima às pessoas que indica, e dá outras providências.
 
-Art. I' Fica concedida a Comenda Orgulho de Roraima, nos termos da Resolução Legislativan' 10, de 8 de abril de 2009, aos policiais militares abaixoindicados,em reconhecimento aos relevantes serviços e contribuições prestados ein prole da segurança pública e do desenvolvimento social do estado de Roraima, honrada destinada especialmente aos homens e mulheres que, com seu trabalho, disciplina e dedicação,tÉimcontribuído signiHlcativamentepara a preservação da ordem pública e o fortalecimento da Polícia Militar do Estado de Roraima:
+A ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA faz saber que o Plenário aprovou e eu, presidente da Assembleia Legislativa, promulgo o seguinte Decreto Legislativo:
 
-1- BrandineiFernandesMeio - SD PM; 11- Magno Landim deAlencar Neto - 3' SARGENTO PM; 111- EdvanSantosLima - 3' SARGENTOPM;
+**Art. 1°** Fica concedida a Comenda Orgulho de Roraima, nos termos da Resolução Legislativa n° 10, de 8 de abril de 2009, aos policiais militares abaixo indicados, em reconhecimento aos relevantes serviços e contribuições prestados em prol da segurança pública e do desenvolvimento social do estado de Roraima, honraria destinada especialmente aos homens e mulheres que, com seu trabalho, disciplina e dedicação, têm contribuído significativamente para a preservação da ordem pública e o fortalecimento da Polícia Militar do Estado de Roraima:
 
-IV - José Lúcio Canto Teixeira - I' TENENTE PM;
+1 - Brandinei Fernandes Melo - SD PM;
 
-V - Vitor Afonso HonoratoCarvalho- 3' SARGENTOPM;
+II - Magno Landim de Alencar Neto - 3° SARGENTO PM;
 
-VI - Nalysson Dantas de Madeiros - AL SGT QEP PM;
+III - Edvan Santos Lima - 3° SARGENTO PM;
 
-Vll - RaizaMaab de Brito Marquês- SD PM;
+IV - José Lúcio Canto Teixeira - 1° TENENTE PM;
 
-Vlll - RogérioSaraivaCosta- 2' TEN QCO PM;
+V - Vitor Afonso Honorato Carvalho - 3° SARGENTO PM;
 
-IX - Rejane Castro Silva - 2' TEN QCO PM;
+VI - Nalysson Dantas de Medeiros - AL SGT QEP PM;
 
-X - Nelson Luiz Camiãode Oliveira - TEN CEL QOC PM;
+VII - Raiza Maab de Brito Marques - SD PM;
 
-XI - Levy Gomos da Costa - CAP QCO PM;
+VIII - Rogério Saraiva Costa - 2° TEN QCO PM;
 
-Xll - Natália Gisela de Assunção- CB QEP PM; XITI - Klai'isso Roanna Carvalho de Aquino Craveira - 2' SGT PM;
+IX - Rejane Castro Silva - 2° TEN QCO PM;
 
-XIV - Talyson Silveira Rocha- 2' SGT QEP PM;
+X - Nelson Luiz Camilo de Oliveira - TEN CEL QOC PM;
 
-XV - lgo Mayko Evangelista de Lama - CEL QOC PM;
+XI - Levy Gomes da Costa - CAP QCO PM;
 
-XVI - Mana Neilane Maia da Silvo - 2' SGT QPC PM;
+XII - Natália Gisela de Assunção - CB QEP PM;
 
-XVll - JoelsonVieiraAmorim- 3' SGTPM;
+XIII - Klarisse Roanna Carvalho de Aquino Craveira - 2° SGT PM;
 
-XVlll - Adriana Marinho de Souza- 2' SGT QPC PM; XTX - Antânio Jefferson Pereira dos Santos Araújo - 3' SGT PM;
+XIV - Talyson Silveira Rocha - 2° SGT QEP PM;
 
-XX - Edíelson Mordes Silva - 2' SGT PM; Praçado Centro Cívico. 202 Centro CEP 69301-380 -- Boa Vista Roraima Brasil. Fone (95) 4009-5500/5501 ALE-RR na internet: httns://al.rr.lee.blZ
+XV - Igo Mayko Evangelista de Lima - CEL QOC PM;
 
-igK ASSEMBLEIA LEGISLATIVA DO ESTADO nE RORAiMA IÍI«i,'lM ! !ma
+XVI - Maria Neilane Maia da Silva - 2° SGT QPC PM;
 
-XXI - Camila irrites Ferreira- CABO QEP PM;
+XVII - Joelson Vieira Amorim - 3° SGT PM;
 
-XXll - HansMuller BezerraSalva- SD PM;
+XVIII - Adriana Marinho de Souza - 2° SGT QPC PM;
 
-XXlll - Rafael Luiz Rodrigues de Souza - 3' SGT PM;
+XIX - Antônio Jefferson Pereira dos Santos Araújo - 3° SGT PM;
 
-XIV - Wanderson Kleber Salva de Meio - Major PM;
+XX - Edielson Moraes Silva - 2° SGT PM;
 
-XV - Dionnatan dos SantosCosta - I' TEN QCO PM;
+ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA |+1 Assembleia Legislativ
 
-XVI - Elielson LopesGames- 2' TEN QCO PM; e
+XXI - Camila Orrites Ferreira - CABO QEP PM;
 
-XVll - Vinicius PortelaCameiro- 2' SGT QPC.
+XXII - Hans Muller Bezerra Silva - SD PM;
 
-Art. 2' A Mesa Diretora adotará as providências necessárias à reali2=açãode Sessão Especial para entrega da comenda constante do presente instrumento normativo.
+XXIII - Rafael Luiz Rodrigues de Souza - 3° SGT PM;
 
-Art. 3' Este decreto legislativo entra em vigor na data de sua publicação.
+XIV - Wanderson Kleber Silva de Melo - Major PM;
 
-Palácio Antânio Augusto Martins, 09 de:junho de 2026
+XV - Dionnatan dos Santos Costa - 1° TEN QCO PM;
 
-Praçado Centro Cívico, 202-- Centro CEP 69301-380 Boa Vista Roraima-- Brasil. Fonc (95) 4009-5500/5501 ALE-RR na íntemet: https://al.rr.leg.br/.
+XVI - Elielson Lopes Gomes - 2° TEN QCO PM; e
+
+XVII - Vinicius Portela Carneiro - 2° SGT QPC.
+
+**Art. 2°** A Mesa Diretora adotará as providências necessárias à realização de Sessão Especial para entrega da comenda constante do presente instrumento normativo.
+
+**Art. 3°** Este decreto legislativo entra em vigor na data de sua publicação.
+
+Palácio Antônio Augusto Martins, 09 de junho de 2026.
+
+Depar estadual TORGE EVERTON
+
+Presidente em exercicio da Assembleia Legislativa do Estado de Roraima

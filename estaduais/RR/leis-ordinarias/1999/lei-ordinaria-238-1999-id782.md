@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 238, de 21 de outubro de 1999
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 :sr - . I i V »A
 
 GABINETE DO GOVERNADOR 15 20 DP 99 2» £ 10 50

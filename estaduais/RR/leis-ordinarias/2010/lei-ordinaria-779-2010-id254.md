@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 779, de 17 de junho de 2010
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 GOVERNO I)E RORAIMA "Amazônia: Patrimônio dos Brasileiros"
 
 LEI N° 779 DE 17 DE JUNHO DE 2010.

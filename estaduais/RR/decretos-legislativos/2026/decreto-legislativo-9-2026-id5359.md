@@ -13,38 +13,44 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 9, de 19 de maio de 2026
 
-yK ASSEMBLEIA LEGISLATIVA DO ESTADO OE RORAiMA ll.ii'lM !-'"''''liu'i=
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-DECRETO LEGISLATIVO N.09/2026
+ASEMBLEIA LECISLATIVA DO ESTADO DE RORAMA I Roraima
 
-Concede a comenda Orgulho de Roraima às pessoasque indica e dá outras providências.
+DECRETO LEGISLATIVO N. 09/2026
 
-A ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIM7b. faz saber que o Plenário aprovou e eu, presidenteda Assembleia Legislativa, promulga o :;eguinte Decreto Legislat ivo :
+Concede a comenda Orgulho de Roraima às pessoas que indica e dá outras providências.
 
-Art. I' Fica concedida a comenda Orgulho de Roraima, nos termos da Resolução Legislativa n' 010, de 7 de abril de 2009, a:
+A ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA faz saber que o Plenário aprovou e eu, presidente da Assembleia Legislativa, promulgo o seguinte Decreto Legislativo:
 
-1 - Luiza Carmen Brasil (Petita Brasil);
+**Art. 1°** Fica concedida a comenda Orgulho de Roraima, nos termos da Resolução Legislativa n° 010, de 7 de abril de 2009, a:
 
-11- Mana de JesusVasconcelos da Silva;
+I - Luiza Carmen Brasil (Petita Brasil);
 
-111- Mana Edna Menezes Pereira (/n Me/ 20ria/n);
+II - Maria de Jesus Vasconcelos da Silva;
 
-IV - Virginia Mordes da Silva;
+III - Maria Edna Menezes Pereira (In Memoriam);
 
-V - Arlinda de Alentar Menezes da Seiva Cameíro (/n ÀZe/norianz);
+IV - Virginia Moraes da Silva;
+
+V - Arlinda de Alencar Menezes da Silva Carneiro (In Memoriam);
 
 VI - Delta do Carmo Gouvêa Coêlho;
 
-Vll - Mana Dasdores Brasil (/n À4e/no/"íam);
+VII - Maria Dasdores Brasil (In Memoriam);
 
-VTIT - Mana do Carmo Meio (/n Menor/a/z?);
+VIII - Maria do Carmo Melo (In Memoriam);
 
-IX - lzontina Batalha Maduro (/n À4e/7?Orla/77).
+IX - Izontina Batalha Maduro (In Memoriam).
 
-Art. 2' A Mesa Diretora adotará as providências necessáriasà real:izaçãode Sessão Especial para entrega da comenda constante do presente instrumento normativo.
+**Art. 2°** A Mesa Diretora adotará as providências necessárias à realização de Sessão Especial para entrega da comenda constante do presente instrumento normativo.
 
-Art. 3' Este Decreto Legislativo entra em vigor na data de sua publicação
+**Art. 3º** Este Decreto Legislativo entra em vigor na data de sua publicação.
 
-Palácio Antânio Augusto Marfins, 19 de maio de 2026
+Palácio Antônio Augusto Martins, 19 de maio de 2026.
 
-Praça do Centro Cívico, 202 Centro -- CEP 69301-380 -- Boa Vista -- Roraima Brasil. Fone (95) 4009-5500/5501 ALE-RR na intemet: httDs://al.rr.leg,br/.
+Deputa tadual JORGE EVERTON
+
+Presidente em Exercício Assembleia Legislativa do Estado de Roraima
+
+Praça do Centro Cívico, 202 - Centro - CEP 69301-380 - Boa Vista - Roraima - Brasil. Fone (95) 4009-5500/5501. ALE-RR na internet: https://al.rr.leg.br/.

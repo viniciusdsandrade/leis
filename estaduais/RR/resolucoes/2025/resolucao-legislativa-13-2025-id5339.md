@@ -13,6 +13,8 @@ baixado_em: 2026-10-15
 ---
 # Resolução Legislativa nº 13, de 22 de dezembro de 2025
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA M !iESOLUÇÃQ LEGISLATIVA N. Oi3/2025. .J.q
 
 ti\*.« \* K"''"f;',:.ohi$95 'u de dezembro de 2024; biíiâ(/o Programa de Apoio e Incentiti !ào Exporte no âmbito da Assembleia Legislativa (!o Estado de Roraima; institui a 'Comenda emérito Esportivo Roraimense e dá outras providências.

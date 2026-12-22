@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 1.173, de 22 de maio de 2017
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 ASSE:N/1111.11.1A 1\_1:.(;ISI AH VA IX ) E:STA1X )1)1i 12.( )1tAINIA " Vml¢Jnin Pati Inlómo tIoN P ASSEMBI DA LIGISLA1N/A DE PORÁ"
 
 LEI N° 1.173, DE 22 DE MAIO DE 2017.

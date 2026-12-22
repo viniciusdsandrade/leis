@@ -13,54 +13,64 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.292, de 09 de dezembro de 2025
 
-09/12/2025.22:21 SEI/GRR- 20448230 - Lei Ordinária
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Estado de Roraima 'Amazõnia: património dos brasileiros"
+Estado de Roraima
 
-LEI N' 2.292, DE 9 DE DEZEMBRO DE 2025
+"Amazônia: patrimônio dos brasileiros"
+
+LEI N° 2.292, DE 9 DE DEZEMBRO DE 2025.
 
 Dispõe sobre a Política Estadual de Proteção a Crianças contra Brincadeiras Nocivas e Desafios Perigosos nos Ambientes Virtuais, e dá outras providências.
 
-O GOVERNADOR DO ESTADO DE RORAIMA Faço saber que a Assembleia Legislativa aprovou e eu sanciona a seguinte Lei
+O GOVERNADOR DO ESTADO DE RORAIMA:
 
-A:rt. I' Fica instituída a Política Estadual de Proteção a Crianças contra Brincadeiras Nocivas e Desafios Perigosos nos Ambientes Virtuais, que visa prevenir, identificar e combater práticas que coloquem em risco a integridade física e mental de crianças e adolescentesno âmbito do estado de Roraima.
+Faço saber que a Assembleia Legislativa aprovou e eu sanciono a seguinte Lei:
 
-Art. 2' E dever do Estado estabelecere incentivar as políticas, planos, programas e serviços que atendamàs especialidadese necessidadesda sociedade,sobretudo quanto à efetivação do direito à proteção de crianças e adolescentes.
+**Art. 1°** Fica instituída a Política Estadual de Proteção a Crianças contra Brincadeiras Nocivas e Desafios Perigosos nos Ambientes Virtuais, que visa prevenir, identificar e combater práticas que coloquem em risco a integridade física e mental de crianças e adolescentes no âmbito do estado de Roraima.
 
-Art. 3' Para os efeitos desta lei, considera-se 1 - brincadeiras nocivas atividades lúdicas que possam causar dano à integridade física ou psicológica de crianças e adolescentes;
+**Art. 2°** É dever do Estado estabelecer e incentivar as políticas, planos, programas e serviços que atendam às especialidades e necessidades da sociedade, sobretudo quanto à efetivação do direito à proteção de crianças e adolescentes.
 
-11 - desafios perigosos: incitações, jogos ou atividades, geralmente promovidos em ambientesvirtuais, que não só estimulamcomportamentos de risco e autoagressivos, mas também contribuemcom a realizaçãode açõesarriscadasou prqudiciais à saúdefísica e mental de criançase adolescentes.
+**Art. 3º** Para os efeitos desta lei, considera-se:
 
-Art. 4' São objetivos da Política Estadual de Proteção a Crianças contra Brincadeiras Nocivas e DesaülosPerigosos nos Ambientes Virtuais: 1- apoiar e articular as iniciativas existentesnas diversasáreas de atuaçlãogovernamental para o fortalecimento da rede de proteção à criança, assim como propor aprimoramentosbaseadosem evidências, capazes de contribuir com o combate das práticas nocivas em ambientes virtuai:s; 11- propor estratégias integradas que possam tomar mais efetivos os meios de denúncias e alertas sobre conteúdos de vídeos e desaâlos perigosos na intemet, para que estes soam rapidamente bloqueados e excluídos;
+I - brincadeiras nocivas: atividades lúdicas que possam causar dano à integridade física ou psicológica de crianças e adolescentes;
 
-111- promover programas e ações em elaboração ou implementados pelo Poder Público, visando à adoção de medidas, inclusive legislativas, que possibilitem o aprimoramento dcls meios de defesa Já existentes;
+II - desafios perigosos: incitações, jogos ou atividades, geralmente promovidos em ambientes virtuais, que não só estimulam comportamentos de risco e autoagressivos, mas também contribuem com a realização de ações arriscadas ou prejudiciais à saúde fisica e mental de crianças e adolescentes.
+
+**Art. 4º** São objetivos da Política Estadual de Proteção a Crianças contra Brincadeiras Nocivas e Desafios Perigosos nos Ambientes Virtuais:
+
+I - apoiar e articular as iniciativas existentes nas diversas áreas de atuação governamental para o fortalecimento da rede de proteção à criança, assim como propor aprimoramentos baseados em evidências, capazes de contribuir com o combate das práticas nocivas em ambientes virtuais;
+
+II - propor estratégias integradas que possam tornar mais efetivos os meios de denúncias e alertas sobre conteúdos de vídeos e desafios perigosos na internet, para que estes sejam rapidamente bloqueados e excluídos;
+
+III - promover programas e ações em elaboração ou implementados pelo Poder Público, visando à adoção de medidas, inclusive legislativas, que possibilitem o aprimoramento dos meios de defesa já existentes;
 
 IV - facilitar a articulação entre o poder público e a sociedade civil em prol das ações e campanhas educativas sobre os riscos de brincadeiras nocivas e desafios perigosos;
 
-V - incluir temas relacionados à segurança digital no cubículo escolar;
+V - incluir temas relacionados à segurança digital no currículo escolar;
 
-VI - incentivar o treinamentode professorese educadorespara identiõlcar sinais de envolvimento de crianças e adolescentes em práticas perigosas.
+VI - incentivar o treinamento de professores e educadores para identificar sinais de envolvimento de crianças e adolescentes em práticas perigosas.
 
-https ://sei. rr. gov. br/sei/co ntrolado r.ph p?acao:documento.i mprimíl web&acao.origem=a rvo re.visualizar&idd ocumento=2237{5699&i nfras êstem . 1/2
+https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=22375699&infra\_sistem. 1/2
 
-09/12/2025. 22:21 SEI/GRR- 20448230 - Lei Ordinária
+**Art. 5º** Os provedores de serviços de internet e plataformas digitais deverão cooperar com as autoridades estaduais através da identificação e remoção de conteúdos que promovam brincadeiras nocivas e desafios perigosos.
 
-Art. 5' Os provedores de serviços de internet e platafomias digitais deverão cooperar com as autoridades estaduais através da identiHlcação e remoção de conteúdos que promovam bt:incadeiras nocivas e desaüiosperigosos.
+**Art. 6º** O estado de Roraima poderá disponibilizar um canal de denúncia, acessível por telefone e internet, para relatos de casos de brincadeiras nocivas e desafios perigosos, garantindo o anonimato dos denunciantes.
 
-Art. 6' O estado de Roraima poderá disponibilizar um canal de denúncia, acessívelpor telefone e intemet, para relatos de casos de brincadeiras nocivas e desafios perigosos, garantindo o anonimato dos denunciantes.
+**Art. 7°** As instituições de ensino privadas deverão estabelecer canais de comunicação seguros para que estudantes possam relatar, de forma anônima, casos ou suspeitas de envolvimento em práticas perigosas.
 
-Art. 7' As instituições de ensino privadas deverão estabelecercanais;de comunicação seguros para que estudantes possam relatar, de forma anónima, casos ou suspeitas de envolvimento em práticas perigosas.
+**Art. 8°** Esta lei entra em vigor na data de sua publicação.
 
-Art. 8' Esta lei entra em vigor na data de suapublicação
+Palácio Senador Hélio Campos/RR, 9 de dezembro de 2025.
 
-Palácio Senador Hélio Campos/RR, 9 de dezembro de 2025
+(assinatura eletrônica) ANTONIO DENARIUM
 
-(a'sinat«a eletrânica) ANTONIODENARIUAI Governador do Estado de Roraima
+Governador do Estado de Roraima
 
-Documento assinado eletronicamente por Antonio Denarium, Governador iio Estado de Roraima, em 09/12/2025, às 21 :33, conforme Art. 5', Xlll, "b", do Decreto b1' 27.971-E/2019
+sei. B Documento assinado eletronicamente por Antonio Denarium, Governador do Estado de assinalura Roraima, em 09/12/2025, às 21:33, conforme Art. 5º, XIII, "'", do Decreto N° 27.971-E/2019. eletrónkca
 
-A autenticidade do documento pode ser conferida no endereço !11ili29=#$Ê!:U:gQ)!:brZalllg!!!!çz infomaando o código veriâicador 2030i$066 e o código CRC160B9F15. '
+A autenticidade do documento pode ser conferida no endereço https://sei.rr.gov.br/autenticar informando o código verificador 20306066 e o código CRC 160B9F15.
 
 13101.0003206/2025.15 20448230v2
 
-https://sei.rr.gov.br/seí/controlador.php?acao:documento.imprimir-web&acao.origem=arvore.visualizar&iddocumento=22375699&infra sistem. 2/2
+https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=22375699&infra\_sistem.. 2/2

@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 893, de 25 de janeiro de 2013
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 ESEHBLEIR LESISUinW l RORflIHR 28-JÍW-2813 18:13 090939 1/3
 
 LEIN0 8 93 DE 25 DE JANEIRO DE 2013.

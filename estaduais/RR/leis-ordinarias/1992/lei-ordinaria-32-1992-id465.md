@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 32, de 31 de dezembro de 1992
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 4-'. ESTADO ,C€ RORXíMA
 
 \*5"í<\*"\* C\* "\* r P7
@@ -29,9 +31,9 @@ m ma para o exercício ceiro de 1993". finan
 
 O GOVERNADOR DO ESTADO DE RORAIMA, faço saber gue a Assem bléia Legislativa do Estado aprovou e eu sanciono a seguinte Lei:
 
-**Art. 12** - Esta Lei estima a receita e fixa a despesa do Esta do de Roraima para o exercício de 1993, compreendendo os orçamentos fiscal, da seguridade social e o de investimento das empresas em que o Estado, direta ou indiretamente, detém a maioria do Capital Social com direito a voto.
+**Art. 1º** - Esta Lei estima a receita e fixa a despesa do Esta do de Roraima para o exercício de 1993, compreendendo os orçamentos fiscal, da seguridade social e o de investimento das empresas em que o Estado, direta ou indiretamente, detém a maioria do Capital Social com direito a voto.
 
-**Art. 22** - A Receita Total, decorrente da arrecadação de tri butos, rendas e outras receitas correntes e de capital, na forma da legislação vigente, é estimada em Cr$ 3.655.744.000.000,00 (TRÊS TRI LHÕES, SEISCENTOS E CINQÜENTA E CINCO BILHÕES, SETECENTOS E QUARENTA E QUATRO MILHÕES DE CRUZEIROS) e apresenta o seguinte desdobramento:
+**Art. 2º** - A Receita Total, decorrente da arrecadação de tri butos, rendas e outras receitas correntes e de capital, na forma da legislação vigente, é estimada em Cr$ 3.655.744.000.000,00 (TRÊS TRI LHÕES, SEISCENTOS E CINQÜENTA E CINCO BILHÕES, SETECENTOS E QUARENTA E QUATRO MILHÕES DE CRUZEIROS) e apresenta o seguinte desdobramento:
 
 Em Cr$ 1.000,00
 
@@ -61,7 +63,7 @@ Em Cr$ 1.000,00
 
 - Transferências de Capital 1.342.068.545
 
-**Art. 32** - a Despesa Total, no mesmo valor da Receita Total, é fixada em Cr$ 3.655.744.000.000,00 (Três Trilhões, seiscentos e cinqüenta e cinco Bilhões, Setecentos e quarenta e quatro Milhões de Cruzeiros).
+**Art. 3º** - a Despesa Total, no mesmo valor da Receita Total, é fixada em Cr$ 3.655.744.000.000,00 (Três Trilhões, seiscentos e cinqüenta e cinco Bilhões, Setecentos e quarenta e quatro Milhões de Cruzeiros).
 
 I - no orçamento fiscal, em Cr$
 
@@ -77,7 +79,7 @@ seis Milhões e Setecentos Mil Cruzeiros).
 
 **Parágrafo único** - Integra a presente Lei o orçamento de Investimento das empresas estatais, com despesa fixada em Cr$ 229.965.000.000,00 (Duzentos e vinte e nove Bilhões, Novecen tos e sessenta e cinco Milhões de Cruzeiros).
 
-**Art. 42** - A Despesa Fixada a conta de recursos de todas as fontes, observará a programação constante dos Anexos II e III eapresenta por órgão ou empresa, a seguinte distribuição:
+**Art. 4º** - A Despesa Fixada a conta de recursos de todas as fontes, observará a programação constante dos Anexos II e III eapresenta por órgão ou empresa, a seguinte distribuição:
 
 ORÇAMENTO FISCAL/SEGURIDADE
 

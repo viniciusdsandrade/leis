@@ -13,34 +13,46 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.268, de 22 de outubro de 2025
 
-@ 'K ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA M
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
 LEI N. 2.268, DE 22 DE OUTUBRO DE 2025
 
-Institui a obrigatoriedade da prestaçãode Orientação sobre Primeiros Socorros nas escolasda rede pública de ensino estadual de Roraima.
+Institui a obrigatoriedade da prestação de Orientação sobre Primeiros Socorros nas escolas da rede pública de ensino estadual de Roraima.
 
-O Presidenteda ASSEMIBLEIA LEGISLATIVA DO ESTADO DE RORAIMA promulga,nos termos do $ 8' do art. 43 da Constituição Estadual a seguinte Lei, resultante de prometovetado pelo Govemadordo Estadode Roraima e veto rdeitado pelo parlamento estadual:
+O Presidente da ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA promulga, nos ermos do § 8º do art. 43 da Constituição Estadual a seguinte Lei, resultante de projeto vetado pelo Governador do Estado de Roraima e veto rejeitado pelo parlamento estadual
 
-Art. I' Fica instituída a obrigatoriedade da prestação de Orientação sobre Primeiros :;ocorros nas escolas da rede pública de ensino estadual de Roraima.
+**Art. 1°** Fica instituída a obrigatoriedade da prestação de Orientação sobre Primeiros Socorros nas escolas da rede pública de ensino estadual de Roraima.
 
-Art. 2' As aulas extracurriculares de Orientação sobre Primeiros Socorros deverão ocorrer duas vezes por mês, tendo como objetivo promover açõeseducativas de primeiros socorros para os alunos do ensino fundamental e médio do estado de Roraima, com o intuito de capacií:aros alunos para os primeiros cuidados em situações de urgência/emergência.
+**Art. 2º** As aulas extracurriculares de Orientação sobre Primeiros Socorros deverão ocorrer duas vezes por mês, tendo como objetivo promover ações educativas de primeiros socorros para os alunos do ensino fundamental e médio do estado de Roraima, como intuito de capacitar os alunos para os primeiros cuidados em situações de urgência/emergência.
 
-Art. 3' A prestação da aula de Orientação sobre Primeiros Socorros nas escolas de fi.oraima tem como objetivos e diretrízes: 1 - promover a Orientação sobre Primeiros Socorros para crianças, adolescentese jovens; 11 - informar e sensibilizar a comunidade escolar quanto à importância de noções de primeiros socorros; 111- promover a formação continuada dos profissionais e gestoresda área da educam?ão, visando prepara-los para atuarem em situação de emergência nas escolas;
+**Art. 3º** A prestação da aula de Orientação sobre Primeiros Socorros nas escolas de Roraima tem como objetivos e diretrizes:
 
-IV - promover a escola como espaço para a veiculação de informações cientificamente comprovadas e de esclarecimentos sobre informações incorretas no que se refere ao tema pnmelros socorros;
+1 - promover a Orientação sobre Primeiros Socorros para crianças, adolescentes e jovens;
 
-V - difundir informações e produzir esclarecimentos sobre o tema, prevenindo compoirtamentosde C rISco;
+II - informar e sensibilizar a comunidade escolar quanto à importância de noções de primeiros socorros;
 
-VI - construir protocolos intersetoriais de atendimento a casos de emergências110ambiente escolar.
+III - promover a formação continuada dos profissionais e gestores da área da educação, visando prepará-los para atuarem em situação de emergência nas escolas;
 
-Art. 4' Ficará a critério do governo do estadode Roraima, a modificaçãoda referida Lel para maximização ou melhor execução da prestaçãodo ensino de primeiros socorros aos alunos da rede pública de ensino estadual.
+IV - promover a escola como espaço para a veiculação de informações cientificamente comprovadas e de esclarecimentos sobre informações incorretas no que se refere ao tema primeiros socorros;
 
-Art. 5' As despesasdecorrentes para execução desta Lei correrão por conta clãs dotações orçamentárias próprias ou suplementares se necessário.
+V - difundir informações e produzir esclarecimentos sobre o tema, prevenindo comportamentos de risco;
 
-Art. 6' Esta Lei entraráem vigor a partir de 120(centoe vinte) dias, apósa datade sua publicação.
+VI - construir protocolos intersetoriais de atendimento a casos de emergências no ambiente escolar.
 
-PalácioAntânio Augusto Martins, 22 de outubro de 2025 A«içado de forma digital par FRANCISCO DOS I'É;IhCISCOOOSSANTOS SANTOS SA\4PAiO:ó83n7õ4200 SAFVIPAIO:68371 764200 D:cl=: 2025.1 1.11 09:34:10
+**Art. 4°** Ficará a critério do governo do estado de Roraima, a modificação da referida Lei para maximização ou melhor execução da prestação do ensino de primeiros socorros aos alunos da rede pública de ensino estadual.
 
-Deputado Estadual SOLDADO SAMPAIO Presidente da Assembleia Legislativa do Estado de Roraima
+**Art. 5º** As despesas decorrentes para execução desta Lei correrão por conta das dotações orçamentárias próprias ou suplementares se necessário.
 
-Praça do Centro Cívico, 202 -- Centro -- CEP 6930 1-380 Boa Vista -- Roraima -- Brasil. Pane (95) 4009-5500/5501 ALE-RR na internet: htlDs://al:!r.Igg,bd
+**Art. 6°** Esta Lei entrará em vigor a partir de 120 (cento e vinte) dias, após a data de sua publicação.
+
+Palácio Antônio Augusto Martins, 22 de outubro de 2025. Assinado de forma digital por
+
+FRANCISCO DOS FRANCISCO DOS SANTOS SANTOS SAMPAIO:68371764200 SAMPAIO:68371764200 Dados: 2025.11.11 09:34:70
+
+-04'00'
+
+Deputado Estadual SOLDADO SAMPAIO
+
+Presidente da Assembleia Legislativa do Estado de Roraima
+
+Praça do Centro Cívico, 202 - Centro - CEP 69301-380 - Boa Vista - Roraima - Brasil. Fone (95) 4009-5500/5501. ALE-RR na internet: https://al.rr.leg.br/

@@ -13,38 +13,52 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 1.380, de 19 de março de 2020
 
-Estado de Roraima 'Alnazóltia: pau'intõ+lio dos brasileiros"
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI ORDINÁRIA N' 1.380DE 19DE MARÇO DE 2020
+Estado de Roraima
 
-Altera a gestãodo Fundo de Compensaçãodos Atos Gratuitos Praticados pelos Notários e Registradores e de Complementação da Receita ]\mínimadas Serventias Deficitárias -- FECOM e dá outras providências
+"Amazônia: patrimônio dos brasileiros"
 
-O GOVERNADOR DO ESTADO DE RORAIMA
+LEI ORDINÁRIA N° 1.380 DE 19 DE MARÇO DE 2020.
 
-Faço saberque a AssembleiaLegislativaprovoue eu sancionoa seguinteLei Ordinária:
+Altera a gestão do Fundo de Compensação dos Atos Gratuitos Praticados pelos Notários e Registradores e de Complementação da Receita Mínima das Serventias Deficitárias - FECOM e dá outras providências.
 
-h'l
+O GOVERNADOR DO ESTADO DE RORAIMA:
 
-Art. ]" O inciso ]]] do parágrafoprimeiro do artigo 36 da Lei n' ].]57, de 29jje dezembro de 20 16, passa a vigorar comi a seguinte redução: ç$ t'«-
+Faço saber que a Assembleia Legislativa aprovou e eu sanciono a seguinte Lei Ordinária:
 
-Ai't. 36. [...] B g I'[ .& ]
+**Art. 1º** O inuiso Il de parigario primeira di artigo 36 da Loi 1° 1.157, de 2924
 
-l .]
+dezembro de 2016, passa a vigorar com a seguinte redação:
 
-lÍ1 - 5% (cillco pol cento) sobre o valor do emolumentopara o Fundo de Compensação dos Atou Gratuitos Praticados pelos Notários c Reglstradores c dc Completnentação da Receita Mínima das Servçgtias Deficitárias FECOM, a ser gerido pela Corregedoria-Geral de Justlêa de Roraima.Q !v - [...]
+**Art. 36.** L.]
 
-Art. 2" O artigo 49 da Lei n' ] . ] 57 de 29 de dezembro de 20 16, passa a vigorar co seguinte redação: Art. 'lq. A anecadação e os devidos repasses das parcelas de compensação dos fitos gratuitos c dc cojnplementação da receita mínima das serventias dc:flcitáiias, prevista no incisa 111do $ 1' do art. 36 desta Lei, serão geridos e fiscalizados t)clo Tribunal de Justiça do Estado de Roraima por meio da l-espccti'çaCoi íegedorla - Geral de Justiça $ 1' A Corregedoria-Geral de Justiça dc Roraima poderá requisitar suporte técnico dos sctores administrativosdo Tribunal de Justiça de Roraima responsáveis pela administração e aiTecadaçãode fundos.
+1-L]
 
-Art. 3' O Poder Judiciário do Estado de Roraima poderá editar os atos necessários à operacionalização e organização administrativ pelos Notários e Registradores e de Conlple FECOM.
+II - [.]
 
-https://sei.rr.gov.br/sei/controlador.php?acao=docurriento. ':nprlm
+III - 5% (cinco por cento) sobre o valor do emolumento para o Fundo de Compensação dos Atos Gratuitos Praticados pelos Notários e Registradores e de Complementação da Receita Mínima das Serventias Deficitárias - FECOM, a ser gerido pela Corregedoria-Geral de Justiça de Roraima.
 
-Art. 4' Revogam-se os parágrafos 2' e 3' do artigo 49 da referida lei
+**Art. 2°** O artigo 49 da Lei n° 1.157, de 29 de dezembro de 2016, passa a vigorar com a seguinte redação:
 
-Art. 5' Esta Lei entra eln vigor na data de sua publicação.
+**Art. 49.** A arrecadação e os devidos repasses das parcelas de compensação dos atos gratuitos e de complementação da receita mínima das serventias deficitárias, prevista no inciso III do § 1º do art. 36 desta Lei, serão geridos e fiscalizados pelo Tribunal de Justiça do Estado de Roraima por meio da respectiva Corregedoria - Geral de Justiça
 
-Pa[ácio Senador Hélio Campos - RR, ]
+**§ 1°** A Corregedoria-Geral de Justiça de Roraima poderá requisitar suporte técnico dos setores administrativos do Tribunal de Justiça de Roraima responsáveis pela administração e arrecadação de fundos.
 
-13101.001886/2020 .74 0090396v7
+**Art. 3º** O Poder Judiciário do Estado de Roraima poderá editar os atos necessários à operacionalização e organização administrativa do Fundo de Compensação dos Atos Gratuitos Praticados pelos Notários e Registradores e de Complementação da Receita Mínima das Serventias Deficitárias FECOM.
 
-https://sei.rr.gov.br/sei/controlador. php?acao:documento .imprimir.web&acao.origem=awore.visualizar&lddocumento=1 08165&infrasistema: 2/2
+https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=108165&infra\_sistema=./
+
+**Art. 4°** Revogam-se os parágrafos 2° e 3° do artigo 49 da referida lei.
+
+**Art. 5º** Esta Lei entra em vigor na data de sua publicação.
+
+Palácio Senador Hélio Campos - RR, 19 de março de 202Q
+
+fesstnatura eletronica) ANTONIO DENARIUM
+
+Governador do Estado de Roraima
+
+13101.001886/2020.74 00903967
+
+https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=108165&infra\_sistema=... 2/2

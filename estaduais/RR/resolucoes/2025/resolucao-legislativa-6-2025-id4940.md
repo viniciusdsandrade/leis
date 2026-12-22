@@ -13,16 +13,34 @@ baixado_em: 2026-10-15
 ---
 # Resolução Legislativa nº 6, de 13 de maio de 2025
 
-@ ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA Roraima Assembleia Legislativa
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-RESOLUÇÃO LEGISLATIVA N. 006/2025
+ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA Mail Roraima Assembleia Legislati
 
-Altera a Resolução Legislativa n. 002/2019, que dispije sobre a jornada de trabalho, o registro de frequência, o sistema de ponto eletrânico de banco cle horas dos servidores da Assembleia Legislativa do ]l:stado de Roraima e d:í outras providências.
+RESOLUÇÃO LEGISLATIVA N. 006/2025.
 
-A ASSEMBLEIA LEGISLATIVA DE RORAIMA faz saber que o Plenário aprovou e eu, presidente da Assembleia Legislativa, promulgo a seguinte resolução legislativa: Art. I' Alterar os incisos 1, 11e 111,do art. 15, da Resolução Legislativa n. 002/2019, que passam a vigorar com a seguinte redação: ''AH. 15 [...] 1 - aos servidores ocupantes de cargos de superintendente-geral, superintendentes, superintendente adjunto de Planejamento e Orçamento, superintendenteadjunto de Compras, diretores executivos, diretores administrativos. diretor de apoio técnico especial, controlador-ger.al,diretor de controle interno, diretor legislativo, chefe da (l:asaMilitar, subchefe da Casa Militar, chefe de Gabinete da Presidência, assessorespecial da Presidência, assessortécnico especializado da Presidência, assessor de Gabinete da Presidência, assessor especializado da Superintendência Geral, cootrdenador do Idam, coordenador de Gestão de Pessoas;coordenador de Pesquisa, ]novação, Desenvo]vimento e ]nüaestrutura Tecnológica, coordenador-geral; 11 - aos servidoresocupantesdos cargos/'funções de procurador-geral, procurador-geral adjunto, procurador administrativo, procurador legislativo, proi3urador da Contenciosa, assessorespecial de Procuradoria. 111- aos servidores ocupantes dos cargos de chefe de Gabinete Parlamentar, coordenador regional de Gabinete Parlamentar e assessoramento em Gabinete Parlamentar." (NR)
+Altera a Resolução Legislativa n. 002/2019, que dispõe sobre a jornada de trabalho, o registro de frequência, o sistema de ponto eletrônico de banco de horas dos servidores da Assembleia Legislativa do Estado de Roraima dá outras providências.
 
-Art 2' Esta resolução legislativa entra em vigor na data de sua publicaçêio.
+A ASSEMBLEIA LEGISLATIVA DE RORAIMA faz saber que o Plenário aprovou e eu, presidente da Assembleia Legislativa, promulgo a seguinte resolução legislativa:
 
-CO :!iEl$1gBg=HioMartins, 13 de maio de 2025 DOS SANTOSFIII:I::IIIm E IE SA M PAIO :68381i81:EllHlgEli5' 71764200 $q:):?h:,Ti=:El:l. Deputado SOLDADO SAMPAIO Presidente da Assembleia Legislativa do Estado de Roraima.
+**Art. 1º** Alterar os incisos I, II e III, do art. 15, da Resolução Legislativa n. 002/2019, que passam a vigorar com a seguinte redação:
 
-Praça do Centro Cívico Ng 202 - Bairro - Centro Fine(95) 3623 -- 1395 -Telefax:(95) 3623-3623 CEP: 69.300-000 -- Boa Vista -- Roraima -- Brasil -- ALE-RR na Internet: www:a!:ru:ev:br
+"Art. 15 [...J
+
+I - aos servidores ocupantes de cargos de superintendente-geral, superintendentes, superintendente adjunto de Planejamento e Orçamento, superintendente adjunto de Compras, diretores executivos, diretores administrativos, diretor de apoio técnico especial, controlador-geral, diretor de controle interno, diretor legislativo, chefe da Casa Militar, subchefe da Casa Militar, chefe de Gabinete da Presidência, assessor especial da Presidência, assessor técnico especializado da Presidência, assessor de Gabinete da Presidência, assessor especializado da Superintendência Geral, coordenador do Idam, coordenador de Gestão de Pessoas; coordenador de Pesquisa, Inovação, Desenvolvimento e Infraestrutura Tecnológica, coordenador-geral;
+
+II - aos servidores ocupantes dos cargos/funções de procurador-geral, procurador-geral adjunto, procurador administrativo, procurador legislativo, procurador da Contenciosa, assessor especial de Procuradoria.
+
+III - aos servidores ocupantes dos cargos de chefe de Gabinete Parlamentar, coordenador regional de Gabinete Parlamentar e assessoramento em Gabinete Parlamentar." (NR)
+
+**Art. 2º** Esta resolução legislativa entra em vigor na data de sua publicação.
+
+Palácio Antônio Martins, 13 de maio de 2025. FRANCISCO NO Gen, 0нС BA DOS SANTOS® SAMPAIO: 683DOS SANTOS SAMPA 71764200
+
+Deputado SOLDADO SAMPAIO
+
+Presidente da Assembleia Legislativa do Estado de Roraima.
+
+Praça do Centro Cívico N° 202 - Bairro - Centro - Fone (95) 3623 - 1395 - Telefax: (95) 3623-3623
+
+CEP: 69.300-000 - Boa Vista - Roraima - Brasil - ALE-RR na internet: www.al.rr.gov.br

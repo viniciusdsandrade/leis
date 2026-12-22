@@ -13,78 +13,86 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 26, de 27 de maio de 2025
 
-@ Qlili=U ASSEMBLnA LECiSLAnvA DO ESTADO OE RORAiMA jjjiiil ===:jltia
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-DECRETO LEGISLATIVON.026/2025
+ASSEMBLEA LICISLATIVA DO RSTADO DE RORAIMA I Roraima
 
-Concede a Comenda Orgulho de Roraima às pessoas queindica.
+DECRETO LEGISLATIVO N. 026/2025
 
-A ASSEMBLEIALEGISLATIVA DO ESTADODE RORAIMA faz saberqueo Plenário aprovou e eu, presidenteda Assembleia Legislativa, promulga o seguinte decreto legislativo:
+Concede a Comenda Orgulho de Roraima às pessoas que indica.
 
-Art. I' Fica concedida a Comenda Orgulho de Roraima às pessoas abaixo relacionadas, que atearam ou atuam na imprensa roraimense, como forma d3 reconhecimento à contribuição dessesproHlssionaispara a sociedadee ao estadode Roraima:
+A ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA faz saber que o Plenário aprovou e eu, presidente da Assembleia Legislativa, promulgo o seguinte decreto legislativo:
 
-1 - Carvílio Leão ParesFilho; Tl- Consuelo Duarte de Oliveira; 111-Mana de Fátima Oliveira;
+**Art. 1º** Fica concedida a Comenda Orgulho de Roraima às pessoas abaixo relacionadas, que atuaram ou atuam na imprensa roraimense, como forma de reconhecimento à contribuição desses profissionais para a sociedade e ao estado de Roraima:
 
-IV - Ferrando Antonio Quintelía Ribeiro;
+I - Carvílio Leão Pires Filho;
 
-V - Feutman de Limo Gondim "Feutmann Gondim"(in memoriam);
+II- Consuelo Duarte de Oliveira;
+
+III- Maria de Fátima Oliveira;
+
+IV - Fernando Antonio Quintella Ribeiro;
+
+V - Feutman de Lima Gondim "Feutmann Gondim" (in memoriam);
 
 VI - Francisco Galvão Soares;
 
-Vll - Jesséda Silva Souza;
+VII - Jessé da Silva Souza;
 
-Vlll - José Raimundo Rodrigues "JR";
+VIII - José Raimundo Rodrigues "JR";
 
 IX - José Romano dos Anjos Neto;
 
-X - Geraldo Julgo Torreias;
+X - Geraldo Julio Torreias;
 
-XI - Humberto Constantino de Andrade e Salva (in memoriam);
+XI - Humberto Constantino de Andrade e Silva (in memoriam);
 
-Xll - Laucides Início de Oliveira "Mestre Lau" (in memoriam);
+XII - Laucides Inácio de Oliveira "Mestre Lau" (in memoriam);
 
-Xlll - Lidiane da Silva Bezerra da Fonseca;
+XIII - Lidiane da Silva Bezerra da Fonseca;
 
-XIV - Marmelo Marquês Pereira;
+XIV - Marcelo Marques Pereira;
 
-XV - Luiz Valério da Salva;
+XV - Luiz Valério da Silva;
 
-XVI - Mana Dantas Nóbrega;
+XVI - Maria Dantas Nóbrega;
 
-XVll - Marilena Barbosa de Frestas;
+XVII - Marilena Barbosa de Freitas;
 
-XVlll - Márcia Meio Seixas "Márcia Seixas" (in memoriam);
+XVIII - Márcia Melo Seixas "Márcia Seixas" (in memoriam);
 
 XIX - Enirley da Costa Pereira "Nei Costa" (in memoriam);
 
-XX - Péricles Verçosa Penuci;
+XX - Péricles Verçosa Perruci;
 
-XXI - Expedito Araújo Perânico "Perõnico Expedito";
+XXI - Expedito Araújo Perônico "Perônico Expedito";
 
-XXll - Rui Oliveira Figueiredo; XXlll - Rita de Cássia Lira;
+XXII - Rui Oliveira Figueiredo;
 
-Praça do Centro Cívico, 202 Centro - CEP 69301-380 Boa Vista Roraima -- Brasil. Fone (95) 4009-5500/5501 ALE-RR na internet: httos://al.rr.leg.bt/.
+XXIII - Rita de Cássia Lira; Praça do Centro Cívico, 202 - Centro - CEP 69301-380 - Boa Vista - Roraima - Brasil. Fone (95) 4009-5500/5501.
 
-agi% ASSEMBI.EiA LEGiSI,AVIVA no ESTADO nE RORAiMA Êi'iiljloraima
+ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA ABSEMABLENA LECISEATIYA DO ESTADO DE Roraima Roraima Assembleia Legislativa
 
-XXIV - Suely Ruiz da Salva;
+XXIV - Suely Ruiz da Silva;
 
-XXV - Sebasttiana Brazão de Limo "Tiana Brazão";
+XXV - Sebastiana Brazão de Lima "Tiana Brazão";
 
 XXVI - Waldir Paixão Rodrigues;
 
-XXVll - Wirismar Soares Ramos;
+XXVII - Wirismar Soares Ramos;
 
-XXVlll - DanaMárciaCândidoVieira;
+XXVIII - Dina Márcia Cândido Vieira;
 
 XXIX - Simeão Campanha Wanderley Neto;
 
-XXX - Antânio de Sousa Araújo "Antânio Sousa".
+XXX - Antônio de Sousa Araújo "Antônio Sousa".
 
-Art. 2' A Mesa Diretora adotará as providências necessáriasà realização de Sessão Especial para entrega da comenda constante do presente instrumento nomlativo.
+**Art. 2°** A Mesa Diretora adotará as providências necessárias à realização de Sessão Especial para entrega da comenda constante do presente instrumento normativo.
 
-Art. 3' Este decreto legislativo entra em vigor na data de sua publicaçlão.
+**Art. 3º** Este decreto legislativo entra em vigor na data de sua publicação.
 
-Palácio Antânio Augusto Martins, 27 de maio de 2025
+Palácio Antônio Augusto Martins, 27 de maio de 2025.
 
-Praça do Centro Cívico, 202 Centro - CEP 69301-380 Boa Vista Roraima - Brasi]. Fome (ç)5) 4009-5500/5501 ALE-RR na intemet: !!!çpg;#ê!:u:!çg:lzlZ.
+Deputado Estadual SOLDADO SAMPAIO bleia Legislativa do Estado de Roraima
+
+Praça do Centro Cívico, 202 - Centro - CEP 69301-380 — Boa Vista - Roraima - Brasil. Fone (95) 4009-5500/5501.

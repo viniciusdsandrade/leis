@@ -27,7 +27,7 @@ O GOVERNADOR DO ESTADO DE RORAIMA: Faço saber que a Assembleia Legislativa apro
 
 **Art. 3°** Nesse dia, as entidades representativas da categoria profissional promoverão eventos que permitam a divulgação dos direitos dos trabalhadores domésticos.
 
-**Art. 49** Esta lei entra em vigor na data de sua publicação. Palácio Senador Hélio Campos/RR, 16 de janeiro de 2023. (assinatura eletrônica) ANTONIO DENARIUM Governador do Estado de Roraima Documento assinado eletronicamente por Antonio sei! Denarium, Governador do Estado de Roraima, em 16/01/2023, às assinatura 14:49, conforme Art. 59, XIII, b®, do Decreto N° 27.971-E/2019. eletrônica A autenticidade do documento pode ser conferida no endereço https://sei.rr.gov.br/autenticar informando o código verificador 7403665 e o código CRC 8DAE35E4. SEI 13101.0000037/2023.91 / pg. 1
+**Art. 4º** Esta lei entra em vigor na data de sua publicação. Palácio Senador Hélio Campos/RR, 16 de janeiro de 2023. (assinatura eletrônica) ANTONIO DENARIUM Governador do Estado de Roraima Documento assinado eletronicamente por Antonio sei! Denarium, Governador do Estado de Roraima, em 16/01/2023, às assinatura 14:49, conforme Art. 59, XIII, b®, do Decreto N° 27.971-E/2019. eletrônica A autenticidade do documento pode ser conferida no endereço https://sei.rr.gov.br/autenticar informando o código verificador 7403665 e o código CRC 8DAE35E4. SEI 13101.0000037/2023.91 / pg. 1
 
 Lei Ordinária CASA CIVIL/DATL/LEGISLATIVO 7438436
 

@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 100, de 17 de outubro de 1995
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 LEIN° 100 DE 17 DE OUTUBRO DE 1995
 
 "Cria o Município de Rorainópolis e dá outrasprovidências"

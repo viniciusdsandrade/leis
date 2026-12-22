@@ -13,114 +13,272 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 1.980, de 25 de abril de 2024
 
-Estado de Roraima 'Amazânia: patri ltõltio dos brasileiros"
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LZiN'lq'&),nK zs DEABRILDE2024 Altera dispositivos da Lei n' 153,de I' de outubro de 1996; dispõe sobrea reestruturação do Quadro de Pessoal, do Plano de Carreira e de Cargos dos Servidores do Ministério Público do Estado de Roraima; Altera os dispositivos da Lei n' 977/2014 e dá outras providências.
+Estado de Roraima
 
-O GOVERNADOR DO ESl:/\DO DE RORAll\IA Faço saber que a Assembleia Legislativa aprovou e eu sanciono a seguinte Lei
+"Amazônia: patrimônio dos brasileiros"
 
-Aít. I' Altera o art. 10, da Lei n' 977 de 04 de agostode 2014, que passaa vigorar com a seguinteredação:
+LEIN° 1.980, DE 25 DE ABRIL DE 2024.
 
-**Art. 10.** Fica criada a Gratificação de Atividade de Risco (GAR), destinada aos servidoresdo cargo de Motorista,código MP/NB-l, Oficial de Diligência, código MP/ NM-l, Oficial de Promotoria do Interior, código MP/NM-l, Chefe de Segurança e Transporte de Gabinete, código MIP/CCA-5 e Auxiliar de Manutenção -- Código MP/NB-l. $ 1' O valor da gratificação será correspondente a 40% (quarenta por conta) do vencimento base do cargo do servidor, sendo vedado o recebimento da gratificação de produtividade. $ 2' A GAR não será incorporada ao vencimento, remuneraçãoou provenTO do servidor.
+Altera dispositivos da Lei n° 153, de 1º de outubro de 1996; dispõe sobre a reestruturação do Quadro de Pessoal, do Plano de Carreira e de Cargos dos Servidores do Ministério Público do Estado de Roraima; Altera os dispositivos da Lei n° 977/2014 e dá outras providências
 
-Art. 2' Aumenta o número de cargos em comissão do Quadro de Servidores Comissionados do Ministério Público do Estado de Roraima, acrescendo 12 (doze) cargos de Assessor Jurídico de Promotoria (MP/l)AS-4), conforme anexo.
+O GOVERNADOR DO ESTADO DE RORAIMA:
 
-Art. 3' Altera os incisos111e XIV do art 22, da Lei 153, de I' de outubro de 1996, que passa a vigorar com a seguinte redução:
+Faço saber que a Assembleia Legislativa aprovou e eu sanciono a seguinte Lei:
 
-A]'t. 22 [...] 111-- Chefe de Gabinete da PmcumdaríB.6eiul de Justiça -- Código DAS-3 ;
+**Art. 1º** Altera o art. 10, da Lei n° 977 de 04 de agosto de 2014, que passa a vigorar com a seguinte redação:
 
-XIV -- Chef'e de Gabinete Adjunto do Procurador-Geral de Justiça -- Código DAS-5.
+**Art. 10.** Fica criada a Gratificação de Atividade de Risco (GAR), destinada aos servidores do cargo de Motorista, código MP/NB-1, Oficial de Diligência, código MP/ NM-1, Oficial de Promotoria do Interior, código MP/NM-1, Chefe de Segurança e Transporte de Gabinete, código MP/CCA-5 e Auxiliar de Manutenção - Código MP/NB-1.
 
-Art. 4' Altera o art 23-A da Lei 153, de I' de outubi-o de 1996, que passa a vigorar com a seguinte redação:
+**§ 1°** O valor da gratificação será correspondente a 40% (quarenta por cento) do vencimento base do cargo do servidor, sendo vedado o recebimento da gratificação de produtividade.
 
-**Art. 23-A** Es&befew íwessa no períododc 20 (vinte de de=çinhfa)a 06 (seis) de janeiro de cada ano no âmbito do Ministério Público Estadual.
+**§ 2°** A GAR não será incorporada ao vencimento, remuneração ou provento do servidor.
 
-Art.5'Em an. ] ] da Lei n' 991, de 06 concedida a revisão anual
+**Art. 2º** Aumenta o número de cargos em comissão do Quadro de Servidores Comissionados do Ministério Público do Estado de Roraima, acrescendo 12 (doze) cargos de Assessor Jurídico de Promotoria (MP/DAS-4), conforme anexo.
 
-vencimentos e proventos dos servidorespúblicos, ativos e inativos, do Ministério Público do Estado de Roraima, a partir de I' dejaneiro de 2024.
+**Art. 3º** Altera os incisos III e XIV do art. 22, da Lei 153, de 1° de outubro de 1996, que passa a vigorar com a seguinte redação:
 
-Art. 6' Os anexos ] a Vll, da Lei n' 153, de I' de outubro de 1996 e suas alterações passama vigorar com os quantitativos e valores que integram os Anexos l a Vll da presenteLei.
+**Art. 22** [...]
 
-Art. 7' As despesas resultantes da execução desta Lei correrão à conta dos recursos orçamentáriosdo Ministério Público do Estado de Roraima, fixados anualmente,conforme Legislação pertinente.
+III - Chefe de Gabinete da Procuradoria-Geral de Justiça - Código DAS-3;
 
-Art. 8' Esta Lei entra em vigor na data de sua publicação, exceto com relação aos ans. 5 e 6', os quais terão seus efeitos financeiros a partir de I' de janeiro de 2024.
+XIV - Chefe de Gabinete Adjunto do Procurador-Geral de Justiça - Código DAS-S.
 
-Art. 9' Revogam-se as disposições em contrário
+**Art. 4º** Altera o art. 23-A da Lei 153, de 1° de outubro de 1996, que passa a vigorar com a seguinte redação:
 
-Palácio Senador Hélio Campos/RR, de abrilde 2024
+Alt. 23-A Estabelece recesso no período de 20 (vinte de dezembro) a 06 (seis) de janeiro de cada ano no âmbito do Ministério Público Estadual.
 
-(assiltatura e]etl'ânica] ANTONIODENARltjXI Governador do Estado de Roraima
+**Art. 5º** Em cumprimento ao art. 37, inciso X, da Constituição Federal e ao disposto no Art. 11 da Lei n° 991, de 06 de maio de 2015, que alterou a Lei n° 153, de 1° de outubro de 1996 fica concedida a revisão anual de 4,62% (quatro inteiros e sessenta e dois centésimes por cento vencimentos e proventos dos servidores públicos, ativos e inativos, do Ministério Público do Estado de Roraima, a partir de 1° de janeiro de 2024.
 
-## Anexo l
+**Art. 6º** Os anexos I a VII, da Lei n° 153, de 1° de outubro de 1996 e suas alterações, passam a vigorar com os quantitativos e valores que integram os Anexos I a VII da presente Lei.
 
-CARGOS DE NÍVEL SUPERIOR DE PROVIMENTO EFETIVO \KGAS DE CARGO EM F x'vTNÍ''Ã n 0CIIPADA S
+**Art. 7º** As despesas resultantes da execução desta Lei correrão à conta dos recursos orçamentários do Ministério Público do Estado de Roraima, fixados anualmente, conforme Legislação pertinente.
 
-VENCIM.ENTE CODIGO CARGO QUANT. TOTAL INICIAL MP,NS-l ADMllüS'l'R.ODOR l l0.245.82 l0.245.82 MP/NS-l ANALISTADEBANCODEDADOS 2 l0.245.82 20.491.64 MP/NS-l ANALISTADE SISTEMAS L l0.245.82 l0.245.82 MP,NS-] ANALTSTAJURIDTCO ! l0.245.82 l0.245.82 MP,NS-l ASSISTENTESOCIAL l l0.245.82 l0.245.82 MP/NS-] CONTADOR 5 l0.245.82 51.229,10 MP/NS-l PSICÓLOGO l l0.245,82 l0.245,82 TOTAL 12 122.949.84
+**Art. 8º** Esta Lei entra em vigor na data de sua publicação, exceto com relação aos arts. 5° e 6°, os quais terão seus efeitos financeiros a partir de 1° de janeiro de 2024.
 
-## Anexo ll
+**Art. 9°** Revogam-se as disposições em contrário.
 
-CARGOSDE NÍVEL MÉDIO, TÉCNICO E ADNrlT\11$m:l::lVO DE PROVIMENTO EFETIVO - SAGAS DE CARGO EM EXTINÇÃO OCUPADAS
+Palácio Senador Hélio Campos/RR, de abril de 2024.
 
-fIT T A NT VENCIMENTO TOTAL COMIGO CARGO INICIAL b4P/NM-l ASSISTENTEADMINISTRATIVO 45 5.123.00 230.535.00 MP/NM-l OFTCTALDEDILIGENCTA 7 5.123.00 35.861.00 0HCii4L DE PROããaTOR]A DO 3 $W?yJM-l INTERIOR 5.123.00 15.369,00
+(assinatura eletrônica) ANTONIO DENARIUM
 
-N4P/NM-l TÉCNICO EM INFORMÁTICA 9 5.123.00 46.107.00 ATENDENTE MP/NM-l (TELEFONISTA./R{ECEPCIONISTA) 1! 5.123.00 56.353.00 - Em extinção TOTAL 75 384.225,00
+Governador do Estado de Roraima
 
-## Anexo lll
+## Anexo I
+
+CARGOS DE NÍVEL SUPERIOR DE PROVIMENTO EFETIVO - VAGAS DE CARGO EM EXTINÇÃO OCUPADAS
+
+| CÓDIGO | CARGO | QUANT. VENCIMENTO | TOTAL |
+|---|---|---|---|
+|  |  | INICIAL |  |
+| MP/NS-1 ADMINISTRADOR |  | 1 10.245,82 10.245,82 |  |
+| MP/NS-1 ANALISTA DE BANCO DE DADOS |  | 2 10.245,82 20.491,64 |  |
+| MP/NS-1 ANALISTA DE SISTEMAS |  | 10.245,82 10.245,82 |  |
+| MP/NS-1 ANALISTA JURIDICO |  | 1 10.245,82 10.245,82 |  |
+| MP/NS-1 ASSISTENTE SOCIAL |  | 1 10.245,82 10.245,82 |  |
+| MP/NS-1 CONTADOR |  | 10.245,82 51.229,10 |  |
+| MP/NS-1 PSICOLOGO |  | 1 10.245,82 10.245,82 |  |
+| TOTAL |  | 12 | 122.949,84 |
+
+## Anexo II
+
+CARGOS DE NÍVEL MÉDIO, TÉCNICO E ADMINISTRATIVO DE PROVIMENTO EFETIVO - VAGAS
+
+DE CARGO EM EXTINÇÃO OCUPADAS
+
+| CÓDIGO | CARGO | QUANT. VENCIMENTO TOTAL |
+|---|---|---|
+|  |  | INICIAL |
+| MP/NM-1 ASSISTENTE ADMINISTRATIVO |  | 45 5.123,00 230.535,00 |
+| MP/NM-1 OFICIAL DE DILIGENCIA |  | 7 5.123,00 35.861,00 |
+| MP/NM-1 OFICIAL DE PROMOTORIA DO |  | 3 5.123,00 15.369,00 |
+| INTERIOR |  |  |
+| MP/NM-1 TECNICO EM INFORMATICA |  | 9 5.123,00 46.107,00 |
+|  | ATENDENTE |  |
+| MP/NM-1 (TELEFONISTA/RECEPCIONISTA) |  | 11 5.123,00 56.353,00 |
+|  | - Em extinção |  |
+| TOTAL |  | 75 384.225,00 |
+
+## Anexo I
 
 CARGOS DE NÍVEL BÁSICO (AUXILIAR) DE PROVIMENTO EFETIVO
 
-COB}GO l\W/NB- l A CARGO oTT A NT "lJNIT''l ,.«-
-
-]\'P/NB-l 20 2 934 n3 MP/NB-l Au:RH. 25 2.934.03 TOTAL
+| CÓDIGO | CARGO | QUANT. VENCIMENTO | TOTAL |
+|---|---|---|---|
+|  |  | INICIAL |  |
+| MP/NB-1 AUXILIAR DE MANUTENÇÃO - Em extinção |  | 2.934,03 26.406,27 |  |
+| MP/NB-1 MOTORISTA |  | 20 2.934,03 58.680,60 |  |
+| MP/NB-1 AUXILIAR DE LIMPEZA E COPA - Em extinção |  | 2.934,03 73.350,75 |  |
+| TOTAL |  | 54 | [158.437,62 |
 
 ## Anexo IV
 
-PROGRESSÃO FUNCIONAL - CONFOjtA{E REDUÇÃO DADA PELO $2' DO ART. 5' DA LEI 1.609/2022
+PROGRESSÃO FUNCIONAL - CONFORME REDAÇÃO DADA PELO §2° DO ART. 5° DA LEI 1.609/2022
 
-Vencimento(R$) Cód. MP/NS-] Cód. NiP/NM-] ã Cód. SiP/NB-] Cargo Cargo Cargo Assistente Administrativo, OÊcial de A\lxiliar de Administrador. Analista de Nível Banco de Dados, Analista de Diligência, Oficial de Promotoria do Manutenção - Em Interior,Técnico em Informática. extinção, Motorista, Sistemas. Analista Jurídico. Atendente Assistente Social. Contador. Auxiliar de Limpeza Psicólogo. (Telefonista/Recepcionista)-- Em e Copa - Em extinção. extinção l l0.245,82 5.123.00 2.934.03 11 11.270,4Ü 5.635.30 3.227.43 111 12.397,44 6.198.83 3.550.17 TV 13.637,18 6.818.7] 3.905.19 V 15.000.90 7.500.58 4.295.7] VI 16.500,99 8.250.64 4.725.28 vll 18.151,09 9.075.70 5.197.8] vlll 19.966,20 9.983.27 5.717.59 lx 21.962.82 l0.981.60 6.289.35 X 24.159,10 12.079.76 6.918.29 XI 26.575.0] L3.287.74 7.610.12 XTÍ 29.232,51 14.616.51 8.371.13 Xlll 32.155.76 16.078.16 9.208.24 Xlv 35.371,34 17.685.98 lO.129.06 xv 38.908.47 19.454.58 11.141.97
+Vencimento (R$)
+
+|  | Cód. MP/NS-1 | Cód. MP/NM-1 | Cód. MP/NB-1 |
+|---|---|---|---|
+|  | Cargo | Cargo | Cargo |
+|  |  | Assistente Administrativo, Oficial de | Auxiliar de |
+|  | Administrador, Analista de |  |  |
+|  | Nível Banco de Dados, Analista de Diligência, Oficial de Promotoria do |  | Manutenção - Em |
+|  | Sistemas, Analista Jurídico, Interior, Técnico em Informática, |  | extinção, Motorista, |
+|  | Assistente Social, Contador, Atendente |  | Auxiliar de Limpeza |
+| Psicólogo. |  | (Telefonista/Recepcionista) - Em | e Copa - Em |
+|  | extinção. | extinção. |  |
+| I | 10.245,82 | 5.123,00 | 2.934,03 |
+| II | 11.270,40 | 5.635,30 | 3.227,43 |
+| III | 12.397,44 | 6.198,83 | 3.550,17 |
+| IV | 13.637,18 | 6.818,71 | 3.905,19 |
+|  | 15.000,90 | 7.500,58 | 4.295,71 |
+| VI | 16.500,99 | 8.250,64 | 4.725,28 |
+| VII | 18.151,09 | 9.075,70 | 5.197,81 |
+| VIll | 19.966,20 | 9.983,27 | 5.717,59 |
+| IX | 21.962,82 | 10.981,60 | 6.289,35 |
+| X | 24.159,10 | 12.079,76 | 6.918,29 |
+| XI | 26.575,01 | 13.287,74 | 7.610,12 |
+| XII | 29.232,51 | 14.616,51 | 8.371,13 |
+| XIII | 32.155,76 | 16.078,16 | 9.208,24 |
+| XIV | 35.371,34 | 17.685,98 | 10.129,06 |
+| XV | 38.908,47 | 19.454,58 | 11.141,97 |
 
 ## Anexo V
 
-C./LRGOSCOMISS10NADOS DE DIREÇÃ0, COORDENAÇÃO, CHEFIA E ASSESSORA)TENTO
+CARGOS COMISSIONADOS DE DIREÇÃO, COORDENAÇÃO, CHEFIA E ASSESSORAMENTO
 
-CODIGO CARGO VENCIMENTO TOT:í\l QUANT. INICIAL MP/DAS-l DIRETORGEitAL l 26.693.27 26.693.27 MP/DAS-2 DiRETOR DE D.ÊÍIAmLW&!ENTE 4 23.727.36 94.909.44 DJ:kETÜR DE Â$StjlqTÜS MP/DAS-2 JURTDICOSDAPROCURADORIA- l 23.727.36 23.727,36 GERALDEJUSTlçA MP/DAS-3 ASSESSORDE SEGURANÇA l 16.051.83 16.051,83 INSTITUCIONAL MP/DAS-3 ASSESSORJURÍDICO 41 16.051.83 658.125.03
+| CÓDIGO | CARGO | QUANT. VENCIMENTO | TOTAL |
+|---|---|---|---|
+|  |  | INICIAL |  |
+| MP/DAS-1 DIRETOR GERAL |  | 26.693,27 | 26.693,27 |
+| MP/DAS-2 DIRETOR DE DEPARTAMENTO |  | 23.727,36 | 94.909,44 |
+|  | DIRETOR DE ASSUNTOS |  |  |
+| MP/DAS-2 JURÍDICOS DA PROCURADORIA- |  | 1 23.727,36 | 23.727,36 |
+|  | GERAL DE JUSTIÇA |  |  |
+|  | ASSESSOR DE SEGURANÇA |  |  |
+| MP/DAS-3 INSTITUCIONAL |  | 16.051,83 | 16.051,83 |
+| MP/DAS-3 ASSESSOR JURIDICO |  | 41 16.051,83/ 658.125,03 |  |
 
-CHEFE DE GABINETE DO MP/DAS-3 PROCIJ.RADAR-GERALDE l 16.051.83 16.051,83 n TqTTr A
+CHEFE DE GABINETE DO
 
-COO.RDENADORDONÜCLEODE MP/DAS-3 SAUDE ÜCt:iE\ C[GNjisú E l 16.051.83 16.051.83 PREVENÇÃO COORDENADORDE MP/DAS-3 ] 16.05i.83 16.051.83 ARQUITETURA E ENGENH/iR.[A C:OORmEN;ê©ÚRDE ASSESSO]UA MP/DAS-3 l 16.051.83 16.051.83 CONTA\BIL CÜORDEN.ODORDE l 16.051.83 MP/DAS-3 16.051,83 COM(JNICAÇAOSOCIAL COORDENADORDECONTRQLE MP/DAS-3 l 16.051,83 16\*051.83 INTERNO COORDENADORDEESTATISTICA MP/DAS-3 l 16.051,83 16.051.83 E GESTÃO ESTRIUEGICA COORDENADORADJt;NTODO MP/DAS4 NÜCLEODESAUDE l 13.661.08 13.661,D8 OCUPACTaNALEPREVENÇAO MP/DAS-4 ASSESSORCONTABIL 2 13.661,08 27.322.16 ASSESSORDECONTROLE 13.661.08 MP/DAS-4 l 13.661.08 INTERNO ASSESSORDEARQUITETURAE l 13.661.08 MP/DAS-4 13.661,08 URNA:EqSMO MP/DAS-4 ASSESSORDEENGENliAR]ACIVIL l 13.661.08 13.661.08 ASSESSORJURIDICODE MP/DAS-4 52 L3.661.08 710.376,16 PROMOTORIA CHEFEDEGABINETEADJUNTO MP/DAS-5 DOPROCURADOR-GERALDE l 11.953,52 11.953.52 JUSTIÇA CHEFEDEG.ABINETEDO MP/DAS-5 ! 11.953.52 11.953,52 COr:REGEDOR-GER,\l CHEFE DE GAB]NETE DO 11.953.52 MP/DAS-5 11.953,52 SECRETiàR{0 GER:#ql MP/CCA-! CHEFEDESECRETARIA 3 11.270.42 33.81}.26 MP/CCA-l CHEFE DE CERIMONIAL l 11.270,42 11.270,42 MP/CCA-l CHEFEDEDTVTSÃO 9 11.270,42 101.433,78 CHEFEDE GAB]NETEDE 32.787.12 MP/CCA-2 3 l0.929,04 C00RDENJ\DARIA MP/CCA-3 CHEFEDESEÇAO 26 9.221.26 239.752.76 MP/CCA-3 ASSESSORTÉCNICO 22 9.221.26 202.867.72 MP/CCA-4 ASSESSORADMINISTRATIVO 25 5.122,93 128.073.25 CHEFE DE SEGURANÇA E 4.439.82Anexo MP/CCA-5 TRANSPOIUE DE GABINETE 10 44.398,20 vll TOTAL 215 2.554.467.45
+| MP/DAS-3 PROCURADOR-GERAL DE | 1 | 16.051,83 | 16.051,83 |
+|---|---|---|---|
+| JUSTIÇA |  |  |  |
+| COORDENADOR DO NÚCLEO DE |  |  |  |
+| MP/DAS-3 SAUDE OCUPACIONAL E | 1 | 16.051,83 | 16.051,83 |
+| PREVENÇÃO |  |  |  |
+| COORDENADOR DE |  |  |  |
+| MP/DAS-3 | 1 | 16.051,83 | 16.051,83 |
+| ARQUITETURA E ENGENHARIA |  |  |  |
+| COORDENADOR DE ASSESSORIA |  |  |  |
+| MP/DAS-3 CONTÁBIL | 1 | 16.051,83 | 16.051,83 |
+| MP/DAS-3 COORDENADOR DE | 1 | 16.051,83 | 16.051,83 |
+| COMUNICAÇÃO SOCIAL |  |  |  |
+| COORDENADOR DE CONTROLE |  |  |  |
+| MP/DAS-3 | 1 | 16.051,83 | 16.051,83 |
+| INTERNO |  |  |  |
+| MP/DAS-3 COORDENADOR DE ESTATÍSTICA | 1 | 16.051,83 | 16.051,83 |
+| E GESTÃO ESTRATEGICA |  |  |  |
+| COORDENADOR ADJUNTO DO |  |  |  |
+| MP/DAS-4 NÚCLEO DE SAÚDE | 1 | 13.661,08 | 13.661,08 |
+| OCUPACIONAL E PREVENÇÃO |  |  |  |
+| MP/DAS-4 ASSESSOR CONTABIL | 2 | 13.661,08 | 27.322,16 |
+| MP/DAS-4 ASSESSOR DE CONTROLE | 1 | 13.661,08 | 13.661,08 |
+| INTERNO |  |  |  |
+| MP/DAS-4 ASSESSOR DE ARQUITETURA E | 1 | 13.661,08 | 13.661,08 |
+| URBANISMO |  |  |  |
+| MP/DAS-4 ASSESSOR DE ENGENHARIA CIVIL | 1 |  | 13.661,08 13.661,08 |
+| MP/DAS-4 ASSESSOR JURIDICO DE | 52 |  | 13.661,08 710.376,16 |
+| PROMOTORIA |  |  |  |
+| CHEFE DE GABINETE ADJUNTO |  |  |  |
+| MP/DAS-5 DO PROCURADOR-GERAL DE | 1 |  | 11.953,52 11.953,52 |
+| JUSTIÇA |  |  |  |
+| MP/DAS-5 CHEFE DE GABINETE DO | 1 | 11.953,52 | 11.953,52 |
+| CORREGEDOR-GERAL |  |  |  |
+| MP/DAS-5 CHEFE DE GABINETE DO | 1 | 11.953,52 | 11.953,52 |
+| SECRETÁRIO-GERAL |  |  |  |
+| MP/CCA-1 CHEFE DE SECRETARIA | 3 | 11.270,42 | 33.811,26 |
+| MP/CCA-1 CHEFE DE CERIMONIAL | 1 | 11.270,42 | 11.270,42 |
+| MP/CCA-1 CHEFE DE DIVISÃO | 9 | 11.270,42 | 101.433,78 |
+| CHEFE DE GABINETE DE |  |  |  |
+| MP/CCA-2 | 3 | 10.929,04 | 32.787,12 |
+| COORDENADORIA |  |  |  |
+| MP/CCA-3 CHEFE DE SEÇÃO | 26 |  | 9.221,26 239.752,76 |
+| MP/CCA-3 ASSESSOR TECNICO | 22 |  | 9.221,26 202.867,72 |
+| MP/CCA-4 ASSESSOR ADMINISTRATIVO | 25 | 5.122,93 | 128.073,25 |
+| MP/CCA-5 CHEFE DE SEGURANÇA E |  | 4.439,82 А пехо | 44.398,20 |
+| TRANSPORTE DE GABINETE |  | VII |  |
+| TOTAL | 215 |  | 2.554.467,45 |
 
 ## Anexo VI
 
 TABELA DE VENCIMENTO INICIAL DOS CARGOS DE PROVIMENTO EFETIVO
 
-CÓDIGOiX/ENCl$ÍETilTQINICIAL MP/NS l0.245,82 MP/NM 5.123.00
+CÓDIGO VENCIMENTO INICIAL MP/NS 10.245,82 MP/NM 5.123,00
 
-## Anexo Vll
+## Anexo VII
 
-CARGOS DE PKOVntENTO E]UTIVO DE Ni'ÇUt StWERIOR E NÍ'\EL MÉDIO
+CARGOS DE PROVIMENTO EFETIVO DE NÍVEL SUPERIOR E NÍVEL MÉDIO
 
-VTNCIBIENTO COD}GO CARGO QUANT. TOTAL INIClz\l ]\NALISTA DO MINISTÉRIO PÚBLICO MP/NS 31 l0.245,82 317.620.42 ESTADUALDE RORATMA TECNICODO MINISTEmO PUBLICO MP/NM 80 5.123.00 409.840.00 ESTADUALDE RORAIMA TOTAL 111 727.460,42
+| CÓDIGO | CARGO | QUANT. | VENCIMENTO | TOTAL |
+|---|---|---|---|---|
+|  |  |  | INICIAL |  |
+|  | ANALISTA DO MINISTÉRIO PÚBLICO |  |  |  |
+| MP/NS | ESTADUAL DE RORAIMA |  | 10.245,82 | 317.620,42 |
+|  | TECNICO DO MINISTÉRIO PÚBLICO |  |  |  |
+| MP/NM ESTADUAL DE RORAIMA |  | 80 | 5.123,00 | 409.840,00 |
+| TOTAL |  | 111 |  | 727.460,42 |
 
-Anexo Vll}
+## Anexo VIII
 
-ANEXO REVOGADO POR FORÇA DA LEI 1.609,DE 03 DE JANEIRO DE 2022.
+ANEXO REVOGADO POR FORÇA DA LEI 1.609, DE 03 DE JANEIRO DE 2022.
 
-Anexo }X
+## Anexo IX
 
-CARGOS DE NÍVEL SUPERIOR DE PROVIMIENTO EFETIVO -- VAGAS EXTINTAS PELA LEI 1.609,DE Q3DE JANEIRO DE 2022.
+CARGOS DE NÍVEL SUPERIOR DE PROVIMENTO EFETIVO - VAGAS EXTINTAS PELA LEI 1.609, DE 03 DE JANEIRO DE 2022.
 
 ## Anexo X
 
-C.ARGOSDE NÍVEL &IÉD]O, TÉCNICO E ADMHq]STRAT]VO DE PROVIMENTO EFETIVO - VAGAS EXTINTAS PELA LET 1.609,DE 03 DE JANEIRO DE 2022.
+CARGOS DE NÍVEL MÉDIO, TÉCNICO E ADMINISTRATIVO DE PROVIMENTO EFETIVO - VAGAS
+
+EXTINTAS PELA LEI 1.609, DE 03 DE JANEIRO DE 2022.
 
 ## Anexo XI
 
-PROGRESSÃO FUNCIONAL - CONFORME REDAÇÃO DADA PELO ART. 6' DA LEI 1.609/2022
+PROGRESSÃO FUNCIONAL - CONFORME REDAÇÃO DADA PELO ART. 6° DA LEI 1.609/2022
 
-Vencimento (RS) Cód. MP/NS Cód. M?/NM Cargo Cargo Analista do Ministério Público Estadual Técnico do Ministério Público Estadualde de Roraima Roraima l l0.245.82 5.123.00 l0.553.19 5.276.69 111 l0.869.79 5.434,99 lv L1.195,88 5.598,04 V 11.531.76 5.765,98 VI 11.877,71 5.938.9Õ Vll 12.234,04 6.117,13 12.601.06 6.300.64 [x 12.979,09 6.489.66 X 13.368,46 6.684,35 XI 13.769,51 6.884,88 Xl] 14.182,60 7.091.43 Xlll Í4.608.08 7.304,17 Xlv 15.046,32 7.523.30 xv 15.497.71 7.749,00
+Vencimento (R$)
 
-## Anexo Xll
+|  | Cód. MP/NS | Cód. MP/NM |
+|---|---|---|
+| Nível | Cargo | Cargo |
+|  | Analista do Ministério Público Estadual Técnico do Ministério Público Estadual de |  |
+|  | de Roraima | Roraima |
+| I | 10.245,82 | 5.123,00 |
+|  | 10.553,19 | 5.276,69 |
+|  | 10.869,79 | 5.434,99 |
+|  | 11.195,88 | 5.598,04 |
+|  | 11.531,76 | 5.765,98 |
+|  | 11.877,71 | 5.938,96 |
+|  | 12.234.04 | 6.117,13 |
+|  | 12.601,06 | 6.300,64 |
+|  | 12.979,09 | 6.489,66 |
+|  | 13.368,46 | 6.684,35 |
+|  | 13.769,51 | 6.884,88 |
+|  | 14.182,60 | 7.091,43 |
+|  | 14.608,08 | 7.304,17 |
+|  | 15.046,32 | 7.523,30 |
+|  | 15.497,71 | 7.749,00 |
+
+## Anexo XII
 
 QUADRO DE FUNÇÕES DE CONFIANÇA DO MPRR
 
-CÓDiGO]QUANT. v=f\LOR SUBTOTAL D,@.FC.ll 5 7.388,65t 36.943,25 MP.FC.TTT 5 5.910,88 29.554,40
+CÓDIGO | QUANT. | VALOR | SUBTOTAL MP.FC.II 7.388,65 36.943,25 MP.FC.III 15.910,88) 29.554,40
+
+| [MP.FC.IVT | 20 | 14.433,19 88.663,80 |  |
+|---|---|---|---|
+| IMP.FC.V] | 20 | 12.955,48 | 59.109,60 |
+| TOTAL 1 | 50 |  | 214.271,05 |
+| 13101.0001008/2024.28 |  |  | 12611569v4 |

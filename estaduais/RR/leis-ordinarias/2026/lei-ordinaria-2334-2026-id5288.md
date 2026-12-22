@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.334, de 02 de março de 2026
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 Estado de Roraima 'Atmazõnia:patrimõYtio dos brasileiros" '..Ú
 
 LEI IN' 2.334,DE 2 DE MARÇO DE 2026. = H C

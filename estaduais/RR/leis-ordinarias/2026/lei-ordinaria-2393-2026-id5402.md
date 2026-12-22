@@ -13,48 +13,52 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.393, de 01 de julho de 2026
 
-Estado de Roraima Alltazõllia: patrimâllio dos blctsiteiros
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI N' 2.393,DE I' DE JULHO DE 2026
+LEI N° 2.393, DE 1° DE JULHO DE 2026.
 
-Dispõe sobre o incentivo à pi ica de corridas de rua e dá outras providências
+Dispõe sobre o incentivo à prática de corridas de rua e dá outras providências.
 
-O GOVERNADORDO ESTADODE RORAIMA: Faço saber que a Assembleia Legislativa aprovou e eu sanciono a seguinte Lei
+O GOVERNADOR DO ESTADO DE RORAIMA:
 
-Art l Disoõe sobre o ncentivoà prática ( de corridasde rua no âjnbitn dn F.stadnde 1' S
+Faço saber que a Assembleia Legislativa aprovou e eu sanciono a seguinte Lei:
 
-Roraima queterá porobjetivos
+**Art. 1º** Dispõe sobre o incentivo à prática de corridas de rua, no âmbito do Estado de Roraima, que terá por objetivos:
 
-1 - divulgar a prática da corrida de rua profissional e não profissional; 11- prover estrutura adequada, de modo a garantir a segurança dos praticantes de corrida de rua
+I - divulgar a prática da corrida de rua profissional e não profissional;
 
-ITT- apoiar entidades de prática desportiva pro-Rssional e não prontssional que se dediquem à prática de corridas de rua;
+Il - prover estrutura adequada, de modo a garantir a segurança dos praticantes de corrida de rua;
 
-IV - fomentar parcerias entre a administração pública estadual e empresaspúblicas ou privadas autarquias, fundações públicas ou privadas, entidades religiosas e instituições filantrópicas, com vistas a:
+III - apoiar entidades de prática desportiva profissional e não profissional que se dediquem à prática de corridas de rua;
 
-a) promover as corridas de I'ua corno modalidade esportiva;
+IV - fomentar parcerias entre a administração pública estadual e empresas públicas ou privadas, autarquias, fundações públicas ou privadas, entidades religiosas e instituições filantrópicas, com vistas a:
 
-b) mapear as den)andasdos setorcs envolvidos em corridas de rua
+a) promover as corridas de rua como modalidade esportiva;
 
-c) implementar mecanismosde incentivo à prática de corridas de iua
+b) mapear as demandas dos setores envolvidos em corridas de rua;
 
-Art. 2' As ações de que trata o art. I' serão executadas eln observância às diretrizes da legislação aplicada a espécie.
+c) implementar mecanismos de incentivo à prática de corridas de rua.
 
-Art. 3' O Poder Executivo regulamentará esta lei, no que couber, revogadas as disposições em contrário
+**Art. 2°** As ações de que trata o art. 1° serão executadas em observância às diretrizes da legislação aplicada a espécie.
 
-AÚ.4'VETADO
+**Art. 3°** O Poder Executivo regulamentará esta lei, no que couber, revogadas as disposições em contrário.
 
-Art. 5' As despesascom a execuçãodesta lei correrão à conta das dotaçõesorçamentárias próprias, podendo ser suplementadas, se necessário.
+**Art. 4°** VETADO.
 
-Art. 6' Esta lei entra em vigor na data de sua publicação
+**Art. 5º** As despesas com a execução desta lei correrão à conta das dotações orçamentárias próprias, podendo ser suplementadas, se necessário.
 
-Palácio Senador Hélio Campos/RR, I' de julho de 2026
+**Art. 6°** Esta lei entra em vigor na data de sua publicação.
 
-(assinatui'a eietrõtlica)
+Palácio Senador Hélio Campos/RR, 1° de julho de 2026.
 
-FRANCTSCODOS SANTOS SAMPAIO Govemadordo Estadode Roraima - Interino
+(assinatura eletrônica)
 
-Documentoassinadoeletronicaincntepor Francisco dos Santos Sampaio, Governador do Estado de Roraima, em 01/07/2026, às 17:54, conforme Art. 5'. XIII. ''b". do Decreto N' 27 .971-E/2019.
+FRANCISCO DOS SANTOS SAMPAIO Governador do Estado de Roraima - Interino
 
-A autenticidade do documento pode scr conferida no endct-cço!iEPS;uSEi.ELge)(J21(;!!!!Ê111içz infnmlando a código veriülcador23094423e o código CRCAF8F0916. '
+sei® Documento assinado eletronicamente por Francisco dos Santos Sampaio, Governador do
+
+Estado de Roraima, em 01/07/2026, às 17:54, conforme Art. 5°, XIII, "b", do Decreto N° assinatura eletrônica 27.971-E/2019.
+
+A autenticidade do documento pode ser conferida no endereço https://sei.rr.gov.br/autenticar informando o código verificador 23094423 e o código CRC AF8F0916.
 
 13101.0001749/2026.71 23126992v2

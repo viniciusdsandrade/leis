@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 687, de 17 de outubro de 2008
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 LEIN° 687 DE 17 DE OUTUBRO DE 2008.
 
 "Dispõe sobre a cartilha dos Direitos do paciente."

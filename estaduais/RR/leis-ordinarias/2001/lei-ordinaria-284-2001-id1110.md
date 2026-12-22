@@ -13,108 +13,156 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 284, de 10 de abril de 2001
 
-s
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-GOVERNO DERORAIMA •AMAZÔNIA: PATRIMÔNIO DOS BRASILEIROS' DE 2001
-
-LEI N.° 284 DE 10 DE abril 3
+LEI N.° 284 DE 10 DE abril DE 2001
 
 "Institui o Sistema de Controle Interno do Poder Executivo Estadual, e da outras providências".
 
-OGOVERNADOR DO ESTADO DE RORAIMA, no uso de suas atribuições legais, faço saber que a Assembléia Legislativa aprovou e eu sanciono a seguinte Lei:
+O GOVERNADOR DO ESTADO DE RORAIMA, no uso de suas atribuições legais, faço saber que a Assembléia Legislativa aprovou e eu sanciono a seguinte Lei:
 
-#### CAPÍTULO I DO SISTEMA DE CONTROLE INTERNO
+DO SISTEMA CAPÍTULO DE CONTROLE INTERNO
 
-Seção I Das Disposições Preliminares Ait Io O Sistema de Controle Interno de que trata o art. 74 da Constituição Federal eoart. 49 da Constituição Estadual, será instituído eorganizado de forma sistêmica eregulado nos termos da presente Lei. Parágrafo Única OSistema de Controle Interno do Poder Executivo de que trata este artigo compreende as atividades de auditoria, fiscalização avahaçaode oestão bem como o acompanhamento da execução orçamentaria, financeira, SmonL ad^strativa econtábil, ou qualquer ato que resulte em rece£ e: despesa para oPoder Público Estadual, sob orientação técnica enormativa do orgao central do Sistema de Controle Interno do Poder Executivo edemais sistemas no que couber.
+Seção 1 as Disposições Preliminares
 
-CAPÍTULO n DA CRIAÇÃO ECOMPOSIÇÃO DO SISTEMA DE CONTROLEINTERNO DO PODER EXECUTIVO
+**Art. 1°** O Sistema de Controle Interno de que trata o art. 74 da Constituição Federal e o art. 49 da Constituição Estadual, será instituído e organizado le forma sistêmica e regulado nos termos da presente Lei
 
-##### Seção II Da Criação e Composição
+Parágrafo Único. O Sistema de Controle Interno do Poder Executivo de que trata este artigo compreende as atividades de auditoria, fiscalização, avaliação de
 
-GAHNEIE DO GOVERNADOR
+para o Poder Público Estadual, sob orientação técnica e normativa do órgão central do
 
-DE RORAIMA 69.301 -380 Ote» i »^ Tels . (095) 623-l 663/ 623-1979/ 623-1410 - Fax: (095) 623-2410 Ldrv/JMC -29.03.01 -18:42
+#### CAPÍTULO II DA CRIAÇÃO E COMPOSIÇÃO DO SISTEMA
 
-w .1
+DE CONTROLE INTERNO DO PODER
 
-amiaso» 3a gmssvoo •20PI5JI2AÍ18 aOQ OIMÒMI5iTA'i rAIMOSA.VA
+EXECUTIVO
 
-•'"•V :.-L\* Oí;v..-;íí{ :..-'.;y:fi!o'» ...
+Da Criação do Imposição
 
-;\ :ri'"í ;;' :í'!;..;• ,,' •..;i(.r>i:i:j •'t i. • • 11; -.1 : /
+Xiii GABINETE DO GOVERNADOR GOVERNO Palácio 69.301-380 Senador Hélio Campos - Praça do Centro Civico - Centro - 80a Vista - Roraima - Brasil - CEP \* RORAIM 2 fatickor в оры Teis: (095) 623-1663/ 623-19791 623-1410-Fox: (095) 623-2410
 
-.íííi:.' '•;';,:
+.. anf"
 
-/;'
+AVIAÑO EQ CHRAVOO • 208EZA8 20 OÖMA :AIOSAA
 
-"ttrtr oMüavo^ AtAí ASOU 30
+hil": :t.i"::
 
-GOVERNO DE RORAIMA "AMAZÔNIA: PATRIMÔNIO DOS BRASILEIROS"
+.: :: EXKO O ACAN
 
-Art 2o Fica criado o Sistema de Controle Interno do Poder Executivo, organizado e integrado da seguinte forma.
+:::.?
 
-I - a Auditoria - Geral do Estado, como órgão central do Sistema de Controle Interno do Poder Executivo, responsável pela execução centralizada das atividades de auditoria, fiscalização e avaliação de gestão;
+shos3
+
+i •.
+
+".e: dessi es
+
+.!: sa eg d oceN ea proe ."
+
+.!...: MaRCheer
+
+COCR CHER 1000g00rgrei:g "!
+
+.fi:.
+
+i"!!."
+
+UnSEVOA MAIAROR 3O -son.cin d
+
+GOVERNO DE RORAIMA
+
+"AMAZÔNIA: PATRIMÔNIO DOS BRASILEIROS"
+
+**Art. 2º** Fica criado o Sistema de Controle Interno do Poder Executivo, organizado e integrado da seguinte forma.
+
+1 - a Auditoria - Geral do Estado, como órgão central do Sistema de Controle Interno do Poder Executivo, responsável pela execução centralizada das atividades de auditoria, fiscalização e avaliação de gestão;
 
 II - os órgãos centrais e setoriais dos Sistemas de Planejamento e Coordenação, Administração Geral e Finanças;
 
 III - as Auditorias Internas ou unidades assemelhadas das empresas públicas e sociedades de economia mista, autarquias e fundações públicas.
 
-CAPÍTULO ffl DAS FINALroADES DO SISTEMA DE CONTROLE INTERNO
+CAPÍTULO MI
 
-Art 3o O Sistema de Controle Interno do Poder Executivo, instituído pela presente Lei, sem prejuízo das competências constitucionais e legais de outros Poderes, bem como de órgão da administração pública do Estado, tem como principais finalidades:
+DAS FINALIDADES DO SISTEMA DE CONTROLE INTERNO
+
+**Art. 3º** O Sistema de Controle Interno do Poder Executivo, instituído pela presente Lei, sem prejuízo das competências constitucionais e legais de outros Poderes, bem como de órgão da administração pública do Estado, tem como principais finalidades:
 
 I - avaliar o cumprimento das metas previstas no Plano Plurianual, a execução dos programas de governo e dos orçamentos do Estado;
 
-II - comprovar a legalidade e avaliar os resultados da gestão orçamentária, financeira e patrimonial nos órgãos e entidades daAdministração Pública Estadual bem como daaplicação de recursos públicos por entidades dedireito privado; HI - exercer o controle das operações de crédito, avais e garantias, bem como dos direitos e haveres do Estado;
+II - comprovar a legalidade e avaliar os resultados da gestão orçamentária, financeira e patrimonial nos órgãos e entidades da Administração Pública Estadual, bem como da aplicação de recursos públicos por entidades de direito privado;
+
+III - exercer o controle das operações de crédito, avais e garantias, bem como dos direitos e haveres do Estado;
 
 IV - exercer a fiscalização contábil, financeira, orçamentária, operacional e patrimonial do Estado e das entidades da administração direta e indireta;
 
 V - apoiar o controle externo no exercício de sua missão institucional;
 
-Parágrafo Único. Os exames, fiscalizações e avaliações, realizados por meio de auditorias, de que trata este artigo, obedecerão aos princípios da legalidade, legitimidade, economicidade, moralidade, impessoalidade, razoabilidade, eficiência e eficáciana aplicação de subvenções e renúncias de receita.
+Parágrafo Único. Os exames, fiscalizações e avaliações, realizados por meio de auditorias, de que trata este artigo, obedecerão aos princípios da legalidade, legitimidade, economicidade, moralidade, impessoalidade, razoabilidade, eficiência e eficácia na aplicação de subvenções e renúncias de receita
 
-Art 4o O responsável pelo órgão central do Controle Interno do Poder Executivo, ao tomar conhecimento de qualquer irregularidade, dela dará ciência ao gestor máximo do órgão, devendo este adotar medidas cabíveis para sua correção. § IoEsgotadas todas as normas de soluções por parte da Auditoria - Geral junto aos órgãos fiscalizados, o responsável pelo órgão central do Sistema de Controle Interno do Poder Executivo dará ciência ao Governador, ao Tribunal de Contas do Estado e à Assembléia Legislativa, sob pena de responsabilidade solidária. ÀAÀA GAHNETE DO GOVERNADOR GOVERNO Palácio Senador Hélio Campos - Praça do Centro Cívico - Ceríro - Boa Vista - Roraima - Brasa- CEP DE RORAIMA 69.301-380 0/UB~o-e^«. Te|s . (095)623-1663/623-1979/623-1410-Fax: (095)623-2410 Ldrv/JMC-29.03.01 -18:42
+**Art. 4°** O responsável pelo órgão central do Controle Interno do Poder Executivo, ao tomar conhecimento de qualquer irregularidade, dela dará ciência ao gestor máximo do órgão, devendo este adotar medidas cabíveis para sua correção.
 
-GOVERNO DE RORAIMA "AMAZÔNIA; PATRIMÔNIO DOS BRASILEIROS" S2o Os dirigentes de órgãos, diretores, chefes de divisão echefes de
+**§ 1°** Esgotadas todas as normas de soluções por parte da Auditoria - Geral junto aos órgãos fiscalizados, o responsável pelo órgão central do Sistema de Controle Interno do Poder Executivo dará ciência ao Governador, ao Tribunal de Contas do Estado e à Assembléia Legislativa, sob pena de responsabilidade solidária.
 
-seção e qualquer responsável por bens, dinheiro e valores púbHcos, tomando XcimeVde qualquer irregularidade ou ilegalidade, dela dará ciência ao orgao central do Sistema de Controle Interno, sob pena de responsabilidade «ohdvia. 8 V Verificadas, em auditoria ou análise de prestação de contas, irregularidades ou ilegalidades que não tenham sido comunicadas t»ipertwain«Bdtoao S central do Sistema de Controle Interno, provada aomissão, as pessoas indicadas «ll-^^S^S^Sk político, associação ou sindicato é parte legitima pari na forma da lei, denunciar irregularidades ou ilegalidades perante o Tribunalde Contas do Estado.
+xiii GABINETE DO GOVERNADOR GOVERNO Palácio Senador Hério Campos - Praça do Certo Civico - Certo - Boa Vista - Roraima - 8ras] - CE E RORAIM
 
-CAPÍTULO rv DAS DISPOSIÇÕES FINAIS
+Tels.: (095) 623-1663/ 623-1879/623-1410-Fax: (095) 623-2410
 
-Art 5" Nenhum processo, documento ou informação poderá ser soneeada aos servidores do Sistema de Controle Interno do Poder Executivo Estadual, n^rdSúções inerentes as atividades de registros contábets, de audttona, fiscaiizaçaoeavaüaçtode^^ ^ ^ ^
+GOVERNO DE RORAIMA
 
-de responsabilidade administrativa, civil epenal. pnvoiver assuntos de
+"AMAZÔNIA: PATRIMÔNIO DOS BRASILEIROS"
 
-ÜS imponente, sob pena de responsabilidade admnustrauva, cm. epenal.
+**§ 2°** Os dirigentes de órgãos, diretores, chefes de divisão e chefes de seção e qualquer responsável por bens, dinheiro e valores conhecimento de qualquer irregularidade ou ilegalidade, dela dará ciência ao órgão central do Sistema de Controle Interno, sob pena de responsabilidade solidária.
 
-Art. 6" Ficam criadas, na estrutura organizacional, dos órgãos da
+**§ 3°** Verificadas, em auditoria ou análise de prestação de contas, irregularidades ou ilegalidades que não tenham sido comunicadas tempestivamente ao orgao central do Sistema de Controle Interno, provada a omissão, as pessoas indicadas no § 1º ficarão sujeitas às sanções previstas em lei.
 
-dos órgãos ouentidades a que pertencerem.
+**§ 4°** Qualquer cidadão, partido político, associação ou sindicato é parte legitima para, na forma da lei, denunciar irregularidades ou ilegalidades perante o Tribunal de Contas do Estado.
 
-Parágrafo Único. As unidades setoriais de Controle Interno de que
+#### CAPÍTULO IV DAS DISPOSIÇÕES FINAIS
 
-do Sistema deControle Interno do Poder Executivo.
+**Art. 5°** Nenhum processo, documento ou informação poderá ser sonegada aos servidores do Sistema de Controle Interno do Poder Executivo Estadual, no exercício das atribuições inerentes às atividades de registros contábeis, de auditoria, fiscalização e avaliação de gestão.
 
-££££££ S°rS°623-1663/623-1979/623-1410-Fax:(095)623-2410 Ldrv/JMC -29.03.01 -18:42
+**§ 1°** O agente público que, por ação ou omissão, causar embaraço constrangimento ou obstáculo à atuação do Sistema de Controle Interno do Poder Executivo Estadual, no desempenho de suas funções institucionais, ficará sujeito à pena de responsabilidade administrativa, civil e penal.
 
-«•»»
+**§ 2°** Quando a documentação ou informação envolver assuntos de caráter sigiloso, deverá ser conduzida de forma a preservar o seu conteúdo, mediante procedimento especial, de acordo com o que estabelecer o regulamento próprio.
 
-GOVERNO DE RORAIMA "AMAZÔNIA: PATRIMÔNIO DOS BRASILEIROS" Art TAs unidades setoriais de Controle Interno de que trata oArt 6o serão estruturadas de acordo com anatureza ecomplexidade das atividades exercidas pdos órçãos eentidades, ficando seus gestores autorizados atomar as providencias necessárias àcriação ou adequação das referidas unidades às estruturas existentes.
+**§ 3º** O servidor deverá guardar sigilo sobre dados e informações pertinentes aos assuntos a que tiver acesso em decorrência do exercício de suas funções, utilizando-os, exclusivamente, para a elaboração de pareceres e relatórios destinados à autoridade componente, sob pena de responsabilidade administrativa, civil e penal.
 
-Art 8o Esta Lei entra em vigor na data de sua publicação.
+**Art. 6°** Ficam criadas, na estrutura organizacional, dos órgãos da
 
-Art 7. Revogam-se as disposições em contrário.
+autárquica e fundacional do Poder Executivo Estadual, as unidades denominadas de Controle Interno, subordinadas diretamente ao gestor máximo dos órgãos ou entidades a que pertencerem.
 
-de 2001. Palácio Senador Hélio
+Parágrafo Único. As unidades setoriais de Controle Interno de que trata este artigo, sem prejuízo da subordinação administrativa e financeira ao órgão ou entidade a que pertencerem, subordinar-se-ão técnica e normativamente ao órgão central do Sistema de Controle Interno do Poder Executivo.
 
-stado de Roraima
+tili GABINETE DO GOVERNADOR GOVERNO Patácio Senador Héllo Campos - Praça do Centro Civico - Centro - Boa Vista - Roraima - Brasil - CEP
 
-GOVERNO SS5^ÍSSh3?Sto -P^a do Centro Cfvlco -Centro -Boa Vista -Roraima -Brasil -CEP DE RORAIMA 69.301-380 „„„ TelS.: (095) 623-1663/ 623-1979/ 623-1410 - Fax: (095) 623-2410 Ldiv/JMC -29.03.01 -18:42
+69.301-380 Tels: (095) 623-1663/ 623-1979/623-1410-Fax: (095) 623-2410
 
-4?"» .\*
+GOVERNO DE RORAIMA
 
-^ií^íiíl
+"AMAZÔNIA: PATRIMÔNIO DOS BRASILEIROS"
 
-AMIA80J1 30 OM513VOO •£0^i3, 2A?5 ÔCQ ClilÒMljt:A<; :AV,OWV,
+**Art. 7º** As unidades setoriais de Controle Interno de que trata o Art. 6° serão estruturadas de acordo com a natureza e complexidade das atividades exercidas pelos órgãos e entidades, ficando seus gestores autorizados a tomar às providências necessárias à criação ou adequação das referidas unidades às estruturas existentes.
 
->; i-l Vv.»<• -T.'•:-,:!YOíj -::<vii-'i::0'': ;<:]
+**Art. 8°** Esta Lei entra em vigor na data de sua publicação.
+
+**Art. 7.** Revogam-se as disposições em contrário.
+
+Palácio Senador Hélio Campos, 10 de abril de 2001.
+
+NEUDO RIBEIRO CAMPO
+
+Governador do Estado de Roraima
+
+tili GABINETE DO GOVERNADOR GOVERNO Paláclo Senador Hélio Campos - Praça do Centro CiVico - Centro - Boa Vista - Roraima - Brasil - CEP DE RORAIAN 69.301-380 О Расиско в стори
+
+Tels: (095) 623-1663/ 623-19791 623-1410-Fax: (095) 623-2410
+
+42X.
+
+АМІЛЯОЯ IU ОНЯЗОЗ
+
+"COMBE RASE EOO CINOMIDIAS AMONANA :: ...:
+
+2244
+
+.... CASINOS

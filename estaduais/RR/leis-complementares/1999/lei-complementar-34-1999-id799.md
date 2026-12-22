@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 34, de 07 de dezembro de 1999
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 1.E1 CONIPLEMENTAR N° 034 de 07 de dezembro.de 1999.
 
 "Altera dispositivos da Lei Complementar n° 003/94, de 07 de janeiro de 1994, que dispõe sobre a Lei Orgânica do Ministério Público do Estado de Roraima e dá outras providências."

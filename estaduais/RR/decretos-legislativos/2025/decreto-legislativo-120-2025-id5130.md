@@ -13,20 +13,26 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 120, de 18 de novembro de 2025
 
-@ gI ASSEMBI,EIA LEGISI.AI'IVA DO ESTADO DE ROI{AIMA Í1:8 =WInU
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-DECRETOLEGISLATIVON.120/2025
+ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA () Raima
 
-l)eclara de utilidade pública a Liga Fanáticos Norte Roraima -- LFAnorterr.
+DECRETO LEGISLATIVO N. 120/2025
 
-A ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA faz saberqueo Plenário aprovou e eu, presidenteda Assembleia Legislativa, promulgo o seguinte decreto legislativo:
+Declara de utilidade pública a Liga Fanáticos Norte Roraima - LFAnorterr.
 
-Art. I' Fica declarada de utilidade pública, nos termos da legislação estadual vigente, a Liga Fanáticos Norte Roraima -- LFAnorterr, associação priva.=la, sem ülns lucrativos, inscrita no CNPJ n. 05.218.775/0001-51.
+A ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA faz saber que o Plenário aprovou e eu, presidente da Assembleia Legislativa, promulgo o seguinte decreto legislativo:
 
-Art. 2' A entidade a que se refere o art. I' deste decreto legislativo são assegurados os direitos, obrigações e vantagens da legislação vigente.
+**Art. 1º** Fica declarada de utilidade pública, nos termos da legislação estadual vigente, a Liga Fanáticos Norte Roraima - LFAnorterr, associação privada, sem fins lucrativos, inscrita no CNPJ n. 05.218.775/0001-51.
 
-Art. 3' Este decreto legislativo entra em vigor na data de sua publicaçãc}.
+**Art. 2°** À entidade a que se refere o art. 1° deste decreto legislativo são assegurados os direitos, obrigações e vantagens da legislação vigente.
 
-Palácio Antânio Augusto Martins, 18 de novembro de 2025
+**Art. 3°** Este decreto legislativo entra em vigor na data de sua publicação.
 
-Praça do Centro Cívico, 202 Centro CEP 69301-380-- Boa Vista Roraima Brasil. cone (95) 40Cl9-5500/5501 ALE-RR na internet: https://al.rr.leg.br/.
+Palácio Antônio Augusto Martins, 18 de novembro de 2025.
+
+Deputado Esta nal SOLDADO SAMPAIO
+
+Presidente da Assembl ra Legislativa do Estado de Roraima
+
+Praça do Centro Cívico, 202 - Centro - CEP 69301-380 - Boa Vista - Roraima - Brasil. Fone (95) 4009-5500/5501. ALE-RR na internet: https://al.rr.leg.br/

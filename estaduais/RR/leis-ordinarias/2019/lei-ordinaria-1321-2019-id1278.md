@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 1.321, de 30 de julho de 2019
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 GOVERNO DE RORAIMA ;Amazõnia: Património dos Brasileiros
 
 I.EI N' Laa,LDE ?0 DE JULHO DE 2019

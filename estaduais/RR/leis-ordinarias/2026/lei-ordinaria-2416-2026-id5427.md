@@ -13,38 +13,56 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.416, de 27 de julho de 2026
 
-ASSAM Bi.EiA I.EC isi.ATiVA DOES IAnODEnORAiMA lil .:iil !::=:u 4=...a
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI N ' 2.416,DE 27 DE JULIO DE 2026
+LEI N° 2.416, DE 27 DE JULHO DE 2026
 
-Instituto ProgramaElstadualde Formagao e Apoio a Cuidadores Comunitfrios de Idosos nc} estado de Roraima.
+Institui o Programa Estadual de Formação e Apoio a Cuidadores Comunitários de Idosos no estado de Roraima.
 
-Fasosaberquea ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA aprovou o Govemador do Estado, nos termos do $ 4' do art. 43 da Constituigfio Estadual sancionou, e eu, Jorge Everton, Presidents em exercicio da Assenlbleia Legislativa, promulgo a seguinte lei:
+Faço saber que a ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA aprovou, o Governador do Estado, nos termos do § 4° do art. 43 da Constituição Estadual sancionou, e eu, Jorge Everton, Presidente em exercício da Assembleia Legislativa, promulgo a seguinte lei:
 
-Art. I ' Fifa instituido o Programa Estadual de Formagao e Apoio a Cuidadores Comunitfrios de Idosos,com o oUetivo de capacitarvoluntirios e fa'niliares para otbrecer cuidados bgsicos e acompanhamentoa pessoas idosas em situagao de depend6nciaparcialoutotal
+**Art. 1º** Fica instituído o Programa Estadual de Formação e Apoio a Cuidadores Comunitários de Idosos, com o objetivo de capacitar voluntários e familiares para oferecer cuidados básicos e acompanhamento a pessoas idosas em situação de dependência parcial ou total.
 
-Art. 2' O programa serf implementado pda Secretaria de Estado da Spade, com apoio das SecretariasMunicipals de Saade,Assist&ncia Social, instituig6es de ensino e organizag6esdasociedadecivil
+**Art. 2°** O programa será implementado pela Secretaria de Estado da Saúde, com apoio das Secretarias Municipais de Saúde, Assistência Social, instituições de ensino e organizações da sociedade civil.
 
-Art. 3' Sio diretrizesdo programa: I proillover curios gratuitos de formagao bfsica para cuidadores de idosos
+**Art. 3°** São diretrizes do programa:
 
-11- ofbrecer apoio t6cnico e psico16gico aos cuidadores cadastrados; 111- estimular a atuagiio voluntiria de cuidadores comunitdrios em areas de baixa coberturade servigos;
+I - promover cursos gratuitos de formação básica para cuidadores de idosos;
 
-IV - garantir acompanhamentomultidisciplinar aos idosos atendidospele programa; e V friar ull] cadastroestadualde cuidadorescolnunitfrios certificados
+II - oferecer apoio técnico e psicológico aos cuidadores cadastrados;
 
-Art. 4' Os cursos de f onnagao devergo abranger, no minima, os seguintes tomas 1- nog6esde primeiros socorros; 11 cuidados com a higiene, alimentag:io e mobilidade;
+III - estimular a atuação voluntária de cuidadores comunitários em áreas de baixa cobertura de serviços;
 
-111- prevengao de quedas e acidentes doln6sticos;
+IV - garantir acompanhamento multidisciplinar aos idosos atendidos pelo programa; e
 
-IV- direitos da pessoaidosa; e
+V - criar um cadastro estadual de cuidadores comunitários certificados.
 
-V - saQdemental do cuidador e da pessoacuidada.
+**Art. 4°** Os cursos de formação deverão abranger, no mínimo, os seguintes temas:
 
-Art. 5' O Poder Executive regulamentarf asta lei, definindo crit6rios de selegao, certificagao, acompanhajllento e fiscalizagao dos cuidadoresparticipantes.
+I - noções de primeiros socorros;
 
-ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA ] Roraima Asscmblcia Legfslativi
+Il - cuidados com a higiene, alimentação e mobilidade;
 
-Art. 6' As despesas decorrentes da execugEio delta lei correr5o por conga de dotagdes orgamentarias pr6prias
+II - prevenção de quedas e acidentes domésticos;
 
-Art. 7' Etta Lei extra em vigor na data de sua publicagao
+IV- direitos da pessoa idosa; e
 
-PalgcioAnt6nio AugustoMartins,27 dejulho de2026
+V - saúde mental do cuidador e da pessoa cuidada.
+
+**Art. 5º** O Poder Executivo regulamentará esta lei, definindo critérios de seleção, certificação, acompanhamento e fiscalização dos cuidadores participantes.
+
+Palácio Antônio Martins - Praça do Centro Cívico, 202 - CEP: 69.301-380 - Boa Vista - Roraima - Brasil - Site: https://al.rr.leg.br
+
+ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA Roraima Assembleia Legislativa
+
+**Art. 6°** As despesas decorrentes da execução desta lei correrão por conta de dotações orçamentárias próprias.
+
+**Art. 7°** Esta Lei entra em vigor na data de sua publicação.
+
+Palácio Antônio Augusto Martins, 27 de julho de 2026.
+
+Deputado Estadual JORGE EVERTON
+
+Presidente em exereieio da Assembleia Legislativa do Estado de Roraima
+
+Palácio Antônio Martins - Praça do Centro Civico, 202 - CEP: 69.301-380 - Boa Vista - Roraima - Brasil - Site: https://al.rr.leg.br

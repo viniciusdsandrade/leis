@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 1.167, de 16 de janeiro de 2017
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 \
 
 [.J]..] Y ]S]SJ] @ v ]J]L ]\\.rI\fX3.LT

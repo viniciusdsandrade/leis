@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 141, de 25 de julho de 1996
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 ;-ym»."gHfe ESTADO DE RORAIMA GOVERNO DO ESTADO DE RORAIM>lSSEK,DLL£GLAT,V 000793 JW-Q6 25 25 09 LEIN° 141 de 25 de Julho de 1996. PROTOCOLO GERAL
 
 LIDO NA SESSÃO DO DIA 0\±a£±193á. "Dispõe sobre a Justiça de Paz c \*5 outras providências'\*. .

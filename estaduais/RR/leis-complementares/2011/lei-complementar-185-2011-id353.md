@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 185, de 15 de setembro de 2011
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 LEI COMPLEMENTAR N° 185 DE 15 DE SETEMBRO DE 2011.
 
 "Dispõe sobre a instituição da Fundação Rio Branco de Educação, Rádio e Televisão - FUNDALEGIS, vinculada à Assembleia Legislativa do Estado de Roraima, e dá outras providências."

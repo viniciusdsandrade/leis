@@ -13,38 +13,44 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.318, de 31 de dezembro de 2025
 
-Estado de Rc>raima "Amazõnia: património dos brasiteíros"
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Lzi N«.,23.D ,nz3t nEDEZEl\4BnoDE202s
+LEI N° 2318 , DE 31 DE DEZEMBRO DE 2025.
 
-Altera e revogadispositivos da Lei n' !.1 84, de 18 de maio de 20t7 que o Criou o Funda Estadia! da Pessoacom Def'iciência- FEPEDE-R&.
+Altera e revoga dispositivos da Lei n° 1.184, de 18 de maio de 2017, que o Criou o Fundo Estadual da Pessoa com Deficiência - FEPEDE-RR.
 
-(l} GO'VIE:RN.A.DOR. D{) ESTADO DE RORAIMA: Faço saber que a Assembleia Legislativa aprovou e eu sancioilo. a seguinte Lei:
+O GOVERNADOR DO ESTADO DE RORAIMA:
 
-.4Lrt.I' Fica revogado o pwãgrafo único do art. I' da Leí n' 1.184, de ] ]gde maia de 20]7
+Faço saber que a Assembleia Legislativa aprovou e eu sanciono a seguinte Lei:
 
-Art. 2' O art. 2' da Lei n' 1 .1 84, de 201 7, passa a vigorar com a seguinl:e redução
+**Art. 1°** Fica revogado o parágrafo único do art. 1° da Lei n° 1.184, de 18 de maio de 2017.
 
-"Arl 2' O FEPEDE será gerido pelo(a) tittúar da Secreuaxpia de Estado do Trabalho e Bem-esw Sacia! - SETRABES, sob orientação e controle da Conselho Estadia! dos Direitos da Pessoa com DeÊlciência- CONDE."(NR)
+**Art. 2°** O art. 2° da Lei n° 1.184, de 2017, passa a vigorar com a seguinte redação:
 
-Art. 3' O incisa Xll, do art. 3', da Leí n' 1.184, de 20}7, passaa vigorar com a seguinte
+"Art. 2º O FEPEDE será gerido pelo(a) titular da Secretaria de Estado do Trabalho e Bem-estar Social - SETRABES, sob orientação e controle do Conselho Estadual dos Direitos da Pessoa com Deficiência- COEDE." (NR)
 
-:'Put.3' [...]
+**Art. 3º** O inciso XII, do art. 3°, da Lei n° 1.184, de 2017, passa a vigorar com a seguinte redação:
 
-Xfl - as contribuições e as doações recebidas de pessoas físicas ou jurídicas de direito privado ou públicos. "(NR)
+"Art. 3° [...] [.]
 
-Art. 4' Ficam revogados os incisos XV, XV] e XVlll, do art. 3', da Lei n' 1.184, de 2017
+XII - as contribuições e as doações recebidas de pessoas fisicas ou jurídicas de direito privado ou públicos." (NR)
 
-,Art. 5o Ficam re'ç'ogadosos incisos Vll, Vll}, ]X e X], do art. 4', da Lei n' 1.] 84, de 2ü17
+**Art. 4º** Ficam revogados os incisos XV, XVI e XVIII, do art. 3°, da Lei n° 1.184, de 2017.
 
-6' O $ }', do aH. 4': da Lei n' 1 .1 84, de 201 7, passa a vigora com a.seguinte vedação: "Art. 4' [. ..] S I' A administração financeira do FEI)EDEobsewará o disposto na Lei de Responsabilidade Fiscal, Lei de
+**Art. 5°** Ficam revogados os incisos VII, VIII, IX e XI, do art. 4°, da Lei n° 1.184, de 2017
 
-Art. 7' Fica wvaglldoo $6', do alt. 4': da Lei n' } , 184,de 2017
+**Art. 6°** O $1°, do art. 4°, da Lei n° 1.184, de 2017, passa a vigorar com a seguinte redação:
 
-Art. 8' Fica revogadoo art. 5', da Lei n' 1.184,de 2017
+"Art. 4° [...] $ 1º A administração financeira do FEPEDE observará o disposto na Lei de Responsabilidade Fiscal, Lei de Licitações e Contratos Administrativos\_bem come nas demais legislações pertinentes."-eNR
 
-Art. 9' Esta lei entra em vigor na data da sua publicação e ficam revogadas todasas disposições em contrário.
+**Art. 7º** Fica revogado o §6°, do art. 4º, da Lei n° 1.184, de 2017.
 
-Palácio Senador Hélio Campas/RR,3L de dezembro de 2025
+**Art. 8º** Fica revogado o art. 5°, da Lei n° 1.184, de 2017.
 
-(msinatu,a eles'única) - z\.NTClIN31{) Dj:NARllãIJMI } Govemador do Estado de Romima
+**Art. 9°** Esta lei entra em vigor na data da sua publicação e ficam revogadas todas as disposições em contrário.
+
+Palácio Senador Hélio Campos/RR, 3L de dezembro de 2025.
+
+(assinatura eletrônica)
+
+ANTONIO DENARIUM' / Governador do Estado de Roraima

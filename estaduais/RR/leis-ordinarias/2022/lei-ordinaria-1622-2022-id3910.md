@@ -13,22 +13,24 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 1.622, de 14 de janeiro de 2022
 
-Roraima Assembleia Legislativa O PcHer do Povo
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI N' 1.622, DE 14 DE JANEIRO DE 2022
+LEI N° 1.622, DE 14 DE JANEIRO DE 2022
 
-Fica reconhecida, no âmbito do estadode Roraima, a essencíalidade dos serviços de táxi convencional,táxi lotação, motofrete e mototaxistas.
+Fica reconhecida, no âmbito do estado de Roraima, a essencialidade dos serviços de táxi convencional, táxi lotação, motofrete e mototaxistas.
 
-A ASSEMBLEIA LEGISLATIVA DO ESTAI)O DE RORAIMA promulga:
+A ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA promulga:
 
-Art. I' Ficam reconhecidas, no âmbito do estado de Roraima, a essencialidade dos serviços de transporte nas modalidades táxi convencional, táxi lotação, motofrete e mototaxistas. assegurando-se aos trabalhadores da classe o pleno direito de exercerem seu trabalho, ainda que em tempo de..crise oriundas de moléstias contagiosas,catástrofesnaturais, situações''de calamidade pública, de emergência, de epidemia ou de pandemia.
+**Art. 1°** Ficam reconhecidas, no âmbito do estado de Roraima, a essencialidade dos serviços de transporte nas modalidades táxi convencional, táxi lotação, motofrete e mototaxistas, assegurando-se aos trabalhadores da classe o pleno direito de exercerem seu trabalho, ainda que em tempo de crise oriundas de moléstias contagiosas, catástrofes naturais, situações de calamidade pública, de emergência, de epidemia ou de pandemia.
 
-Parágrafoúnico. E vedadaa determinaçãode suspensão total do serviço de transportede passageiros realizado por táxi convencional, táxi lotação, motoâete e mototaxistas, ainda que na oconência das situações discriminadas no caput destedispositivo.
+**Parágrafo único.** É vedada a determinação de suspensão total do serviço de transporte de passageiros realizado por táxi convencional, táxi lotação, motofrete e mototaxistas, ainda que na ocorrência das situações discriminadas no caput deste dispositivo.
 
-Art. 2' Esta lei entra em vigor na data da sua publicação,revogandoas disposiçõesem contrãno.
+**Art. 2°** Esta lei entra em vigor na data da sua publicação, revogando as disposições em contrário.
 
-Palácio Antânio Mastins, 14 de janeiro de 2022
+Palácio Antônio Martins, 14 de janeiro de 2022.
 
-l ' Vice-Pnsidente da Assemblei=iil!:lilláêÊ stndo de Roraima
+Deputado Estadual MARCEL
 
-Praçado Centro Cívico, 202 Centro - CEP 69301-380 Boa Vista -- Roraima -- Brasil. Fone (95) 4009-5500/5501 ALE-RR na intemet: bEw;//a].rr.leg.br/.
+1° Vice-Presidente da Assembleia Legislatura do estado de Roraima
+
+Praça do Centro Cívico, 202 - Centro - CEP 69301-380 - Boa Vista - Roraima - Brasil. Fone (95) 4009-5500/5501. ALE-RR na internet: https://al.rr.leg.br/

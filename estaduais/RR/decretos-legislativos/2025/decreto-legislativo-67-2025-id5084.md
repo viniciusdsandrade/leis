@@ -13,30 +13,38 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 67, de 20 de agosto de 2025
 
-@ l$111WU ASSEMBLEU LEGiSLATivA no EsTADo nE RORArmA Hiiit =Hlna
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-DECRETOLEGISLATIVON.067/2025
+ASSEMBLEIA LEGISLATIVA DO ESTADO DE ROBAMA E Roraima Roraima
+
+DECRETO LEGISLATIVO N. 067/2025
 
 Concede homenagem às pessoas que indica, pela relevante contribuição ao Município de Normandia.
 
-A ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA Êlz saberque o Plenário aprovou e eu, Presidenteda Assembleia Legislativa, promulgo o seguinte Decreto Legislativo :
+A ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA faz saber que o Plenário aprovou e eu, Presidente da Assembleia Legislativa, promulgo o seguinte Decreto Legislativo:
 
-Art. I' Fica concedida a comenda Orgulho de Roraima em homenagem, por meio de diploma de reconhecimento e registro desta Casa, às seguintes personalidades do município de Normandia, pelos relevantestrabalhos desenvolvidosem prol do referido município e de sua população:
+**Art. 1°** Fica concedida a comenda Orgulho de Roraima em homenagem, por meio de diploma de reconhecimento e registro desta Casa, às seguintes personalidades do município de Normandia, pelos relevantes trabalhos desenvolvidos em prol do referido município e de sua população:
 
-1 - José Brizola Raposo; 11- Ruy Menezes da Silva;
+I - José Brizola Raposo;
 
-111- Cassiano Sperandio Porto;
+II - Ruy Menezes da Silva;
 
-IV - Reinaldo Ventura Maçado;
+III - Cassiano Sperandio Porto;
 
-V - Janaína Alvos de Sousa;
+IV - Reinaldo Ventura Macedo;
 
-VI - Rosinaldo Caldas BonHim da Silvo
+V - Janaína Alves de Sousa;
 
-Art. 2' A Mesa Diretora adotará as providências necessáriasà realiza(;ão de sessão para entrega da comenda constante do presente instrumento nom:cativo.
+VI - Rosinaldo Caldas Bonfim da Silva.
 
-Art. 3' Este decreto legislativo entra em vigor na data de sua publicaçãc-.
+**Art. 2°** A Mesa Diretora adotará as providências necessárias à realização de sessão para entrega da comenda constante do presente instrumento normativo.
 
-Palácio Antânio Augusto Martins, 20 de agosto de 2025
+**Art. 3°** Este decreto legislativo entra em vigor na data de sua publicação.
 
-Praça do Centro Cívico, 202 -- Centro -- CEP 69301-380 Boa Vista Rara ma . Brasil. Fine (95) 4005i-5500/5501 ALE-RR na intemet: !!!D$;ül:rcJça:b!/.
+Palácio Antônio Augusto Martins, 20 de agosto de 2025.
+
+Deputado Estatal SOLDADO SAMPAIO
+
+Presidente da Assé bleia Legislativa do Estado de Roraima
+
+Praça do Centro Cívico, 202 - Centro - CEP 69301-380 - Boa Vista - Roraima - Brasil. Fone (95) 4009-5500/5501. ALE-RR na internet: https://al.rr.leg.br/

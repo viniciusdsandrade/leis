@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 1.238, de 22 de janeiro de 2018
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 LEI N° 1238 DE 22 DE JANEIRO DE 2018.
 
 Dispõe sobre o Plano de Cargos, Carreiras e Remunerações dos Servidores da Agência de Defesa Agropecuária do Estado de Roraima — ADERR, e dá outras providências.

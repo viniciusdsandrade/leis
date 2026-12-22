@@ -13,38 +13,48 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 1.411, de 03 de junho de 2020
 
-ASSEMF3T,ETAT,EGISLATTVA D(') ESTAR)O T)E RORATMA 4nli!=õnia: Pittrimânio dos 13rasileiros: ASSEMBLEIA EGiSL/{ri\#A DE RORAIMA
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI N' 1.411, DE 3 DE JUNHO DE 2020
+LEI N° 1.411, DE 3 DE JUNHO DE 2020
 
-l)ispõe sobre a obrigatoriedadedo uso de máscaras de proteção e outras ações, como medidas não farmacológicas para evitar a disseminação do coronavírus (COVID-1 9) no âmbito do estado de Roraima e dá outras providências.
+Dispõe sobre a obrigatoriedade do uso de máscaras de proteção e outras ações, como medidas não farmacológicas para evitar a disseminação do coronavírus (COVID-19) no âmbito do estado de Roraima e dá outras providências.
 
-O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA promulga
+O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA promulga:
 
-Art. I' E obrigatória, no Estado de Roraima, a utilização de tnáscaras de proteção por todas as pessoas que se encontrarem fora de seu domicílio enquanto perdurar o estado de calamidade pública decorrente da pandemia do novo colonavírus SARS-Cov-2. g I' As máscaras de proteção a serem utilizadas pela população em geral serão, preferencialmente, as confeccionadas em tecido, nos termos das orientações do Ministério da Saúde, na Nota Informativa n' 03/2020-CGAP/DESF/SAPS/MS, ressalvando-se as destinadas aos proílssionais que trabalham nos estabelecimentosde saúde e congêneres, que seguem regulamentaçãoespecíâca $ 2' A obrigação do uso de máscaras de proteção estende-se a todos os ambientes de uso coletivo, ainda que a céu aberto.
+**Art. 1°** É obrigatória, no Estado de Roraima, a utilização de máscaras de proteção por todas as pessoas que se encontrarem fora de seu domicílio enquanto perdurar o estado de calamidade pública decorrente da pandemia do novo coronavírus SARS-Cov-2.
 
-Art. 2' Ficam os fi)ncionários, servidores e colaboradores que prestem atendimento ao público nos órgãose nas entidadesda administração pública,no SistemasPenitenciário e Socioeducativo, nos estabelecimentosindustriais, comerciais, bancários e rodoviários. nas instituições de longa permanência para idosos e nas unidades lotéricas em funcionamento no Estado, obrigados a utilizar ein seus ambientes de trabalho, nos termos de regulamento, máscara de ploteção e outros recursos necessários à prevenção da disseminação do coronavírus causador da Covid-19, enquanto perdurar o estado de calamidade pública decorrente da pandemia do novo coronavírus, SARS-Cov-2 ParãgrqÁo único. Pala os fins do disposto nesta Lei, os órgãos, entidades e estabelecimentos a que se refere o capa//fornecerão gratuitamentemáscaras de proteção e outros recursos necessários à prevenção da disseminação do coronavírus causador da Covid-19 para seus funcionários, servidores e colaboradores.
+**§ 1º** As máscaras de proteção a serem utilizadas pela população em geral serão, preferencialmente, as confeccionadas em tecido, nos termos das orientações do Ministério da Saúde, na Nota Informativa n° 03/2020-CGAP/DESF/SAPS/MS, ressalvando-se as destinadas aos profissionais que trabalham nos estabelecimentos de saúde e congêneres, que seguem regulamentação específica;
 
-Art. 3' Os órgãos, entidades e estabelecimentos a que se refere o art. 2' disponibilizarão para os consumidores e usuários dos seus serviços recursos necessários à higienização das mãos, para prevenir a transmissão do coronavírus causador da Covid-19. Pa/'ógra/b zín/co. Os órgãos, entidades e estabelecimentos a que se refere o art. 2' adotarão outras medidas de prevenção que se Hizereln necessárias, como a organização de seus atendimentos,a fím de se evitar aglomerações.
+**§ 2°** A obrigação do uso de máscaras de proteção estende-se a todos os ambientes de uso coletivo, ainda que a céu aberto.
 
-Art. 4' O descumprimento do disposto nos artigos 1', 2' e 3' desta Lei sujeitará o infrator às sanções previstas no art. 116 da Lei Complementar n' 062, de 14 dejaneiro de 2003
+**Art. 2°** Ficam os funcionários, servidores e colaboradores que prestem atendimento ao público nos órgãos e nas entidades da administração pública, no Sistemas Penitenciário e Socioeducativo, nos estabelecimentos industriais, comerciais, bancários e rodoviários, nas instituições de longa permanência para idosos e nas unidades lotéricas em funcionamento no Estado, obrigados a utilizar em seus ambientes de trabalho, nos termos de regulamento, máscara de proteção e outros recursos necessários à prevenção da disseminação do coronavírus causador da Covid-19, enquanto perdurar o estado de calamidade pública decorrente da pandemia do novo coronavírus, SARS-Cov-2.
 
-Art. 5' O disposto nos artigos 1', 2' e 3' aplica-se também aos serviços de transporte individual e coletivo, público e privado, de passageirosno âmbito do estado de Roraima, excluídos aqueles serviços de competência federal
+**Parágrafo único.** Para os fins do disposto nesta Lei, os órgãos, entidades e estabelecimentos a que se refere o caput fornecerão gratuitamente máscaras de proteção e outros recursos necessários à prevenção da disseminação do coronavírus causador da Covid-19 para seus funcionários, servidores e colaboradores.
 
-Praça do Centro Cívico, 202 -- Centro -- Fonc (95) 3623-1395 - Telefax: (95) 3623-3623 CEP: 69.30 1-380 -- [3oa Vista -- Roraima -- Brasi] -- ALE-RR na internet: )3(}b:lb::a!:!!i:gey:br
+**Art. 3°** Os órgãos, entidades e estabelecimentos a que se refere o art. 2º disponibilizarão para os consumidores e usuários dos seus serviços recursos necessários à higienização das mãos, para prevenir a transmissão do coronavírus causador da Covid-19.
 
-ASSEMRLETA LEGTsi,ATAVA Do ESTADO r)E RuRAl:MA .Xinaz6nia : Patíinlõnio das Biasi
+**Parágrafo único.** Os órgãos, entidades e estabelecimentos a que se refere o art. 2º adotarão outras medidas de prevenção que se fizerem necessárias, como a organização de seus atendimentos, a fim de se evitar aglomerações.
 
-Pardgrq/b único. O descumprimentodo disposto no captarsujeitará o infrator às sanções previstas no art. 56 da Lei Federal n' 8.078, de 11 de setembro de 1990
+**Art. 4°** O descumprimento do disposto nos artigos 1°, 2º e 3° desta Lei sujeitará o infrator às sanções previstas no art. 116 da Lei Complementar n° 062, de 14 de janeiro de 2003.
 
-Art. 6" Compete ao PROCON, aos órgãos de vigilância sanitária estadual e municipais, à Polícia Militar e à Defesa Civil do Estado de Roraima promover a fiscalização do cumprimento do disposto nesta Lei, bem como a aplicação das punições cabíveis.
+**Art. 5°** O disposto nos artigos 1°, 2° e 3º aplica-se também aos serviços de transporte individual e coletivo, público e privado, de passageiros no âmbito do estado de Roraima, excluídos aqueles serviços de competência federal.
 
-Art. 7' Esta lei entra em vigor na data de sua publicação.
+Praça do Centro Cívico. 202 - Centro - Fone (95) 3623-1395 - Telefax: (95) 3623-3623
 
-de julülo de 2020
+ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA
 
-Deputado E;iããiiH Presidente da Assembleia
+"Amazônia: Patrimônio dos Brasileiros"\* SSEMBLEL
 
-/
+**Parágrafo único.** O descumprimento do disposto no caput sujeitará o infrator às sanções previstas no art. 56 da Lei Federal n° 8.078, de 11 de setembro de 1990.
 
-Praçado Centro Cívico, 202 Centro -- Fonc (95) 3623-1395 'elefax:(95) 3623-3623 CEP: 69.301-380 - Boa Vist Roraima-- Brasil -- ALE-RR n internet: yl\ll\ll:êj:r!:gQy:br
+**Art. 6°** Compete ao PROCON, aos órgãos de vigilância sanitária estadual e municipais, à Polícia Militar e à Defesa Civil do Estado de Roraima promover a fiscalização do cumprimento do disposto nesta Lei, bem como a aplicação das punições cabíveis.
+
+**Art. 7°** Esta lei entra em vigor na data de sua publicação.
+
+Palácio Antônio Augusto Martins, 3 de junho de 2020.
+
+Deputado Estadual JALSER RENIER
+
+Presidente da Assembleia Legislativa do Estado de Roraima
+
+Praça do Centro Civico. 202 - Centro - Fone (95) 3623-1395 - Telefax: (95) 3623-3623

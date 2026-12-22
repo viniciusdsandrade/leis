@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 1.264, de 10 de abril de 2018
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 CONSIDERANDO o expediente Oficio n°. 034/2018/S.L/PRES., oriundo da Assembleia Legislativas do Estado de Roraima, que informa a derrubada do veto total aposto. Promulgo a seguinte lei.
 
 LEI N° 1.264 DE 10 DE ABRIL DE 2018.

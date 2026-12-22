@@ -13,48 +13,64 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 60, de 22 de outubro de 2002
 
-"AMAZONIA: PATRIMoN10 DOS BRASILEIROS"
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI COMPLEMENTAR N°060 DE 2 DE OutruRPO DE 2002.
+LEI COMPLEMENTAR N°060 DE 22 DE OUTURRO DE 2002.
 
-Altera dispositivos da I.ci Complementa r n" 002, de 22 de setembro de 1993, que instituiu o Codigo de Organizacilo Judiciaria do Estado de Roraima, e da outras providencias.
+Altera dispositivos da Lei Complementar "' 002, de 22 de setembro de 1993, que instituiu o Código de Organização Judiciária do Estado de Roraima, e dá outras providências.
 
-O COVERNADOR DO ESTADO DE RORAIMA: Faco saber que a Assembleia Legislativa aprovou e eu sanciono a seguinte Lei
+O GOVERNADOR DO ESTADO DE RORAIMA: Faço saber que a Assembléia Legislativa aprovou e eu sanciono a seguinte Lei
 
-Art. 1" Os dispositivos a seguir elencados da Lei Complementar n° 002, de 22 de setembro de 1993, que instituiu o Codigo de Organizacao Judiciaria do Estado de Roraima, passam a vigorar com a seguinte redacao:
+**Art. 1°** Os dispositivos a seguir elencados da Lei Complementar n° 002, de 22 de setembro de 1993, que instituiu o Código de Organização Judiciária do Estado de Roraima, passam a vigorar com a seguinte redação:
 
-**Art. 27** O Estado de Roraima, para administraca"o da justica, divide-se em Cornarcas e Termos Judiciarios, que sao os seguintes:
+**Art. 27** O Estado de Roraima, para administração da justiça, divide-se em Comarcas e Termos Judiciários, que são os seguintes:
 
-I — Comarca de Boa Vista; (NR) II a VIl OMISS1S;
+1 - Comarca de Boa Vista; (NR)
 
-VIII -- Comarca do Canta. (AC)
+Il a VII - OMISSIS;
 
-**Art. 31** OM/SS/S: I a XII —0M/A.S'S/,S;
+VIII - Comarca do Cantá. (AC)
 
-XIII — 7a Vara Criminal - Especializada no julgamento de crimes praticados contra criancas e adolescentes; (AC)
+**Art. 31** OMISSIS:
 
-XIV — 4° Juizado Especial Civel e Criminal. (AC). §§ I° a 3° OM/SS/S.
+la XII - OMISSIS;
 
-**Art. 42-B.** Ao Juiz de Direito da 7a Vara Criminal compete julgar os crimes praticados contra crianca e adolescente, ressalvados aqueles de competencia do Tribunal do r (AC)
+XIII - 7ª Vara Criminal - Especializada no julgamento de crimes praticados contra
 
-Palacio Senador Helio Campos - Praca do Centro Civico - Centro Boa Vista - Roraima - Brasil - CEP 69 301-380 GOVERNO DE RORAIMA Tels.: (095) 623-1663/ 623-1979/ 623-1410 - Fax: (095) 623-2410 t.tt;cidr tlo t'oct, 1, 25 de outubro de 2002
+crianças e adolescentes; (AC)
 
-"\*".g.PS't4
+XIV - 4° Juizado Especial Civel e Criminal. (AC).
 
-"AMAZONIA: PATRIMONIO DOS BRASILEIROS"
+§§ 1° a 3° OMISSIS.
 
-**Art. 1** 12. 1 verba de representa0o no valor de 260°/0 (duzentos e sessenta por cento), incidente sobre o vencimento basico
+**Art. 42-B.** Ao Juiz de Direito da 7ª Vara Criminal compete julgar os crimes praticados
 
-**Art. 257.** le11-0M/SS/S; 111 16 (dezesseis) cargos de Juiz Substituto (N1Z) Paragrafo unico. U M/SS/S.
+contra criança e adolescente, ressalvados aqueles de competência do Tribunal do Júri. (AC)
 
-**Art. 2°** As despesas decorrentes da aplicacao da presente Lei correrao a conta das dotacties orcamentarias do Poder Judiciario, suplementadas, se necessario. (AC).
+GABINETE DO GOVERNADOR Palácio Senador Hélio Campos - Praça do Centro Cívico - Centro - Boa Vista - Roraima - Brasil - CEP 69.301-380 GOVERNO DE RORAIMA Tels.: (095) 623-1663/ 623-1979/ 623-1410 - Fax: (095) 623-2410
 
-**Art. 3°** Esta Lei Complementar entra em vigor na data de sua publicacao, retroagindo os efeitos linanceiros da representacao, inciso I do art. 112, a partir de 1° de julho de 2002.
+1, 25 de outubro de 2002
 
-**Art. 4°** Revogam-se as disposicOes em contrario.
+GOVERNO DE RORAIMA "AMAZÔNIA: PATRIMÔNIO DOS BRASILEIROS"
 
-Palacio Senador Campos - Rk, 22 dc outubro dc 2002.
+**Art. 112** 1 - verba de representação no valor de 260% (duzentos e sessenta por cento), incidente sobre o vencimento básico.
 
-FRANCISCO FL R1ON PORTELA Governa or do Est do de
+**Art. 257.** . lell-OMISSIS;
 
-Palecio Senador Helio Campos - Praca do Centro Civico - Centro Boa Vista - Roraima - Brasil - CEP 69.301-380 GOVERNO DE RORAIM,St. Tels.: (095) 623-1663/ 623-1979/ 623-1410 Fax: (095) 623-2410 .1; a4a rbct earn•, 3, 25 de outubro de 2002
+III - 16 (dezesseis) cargos de Juiz Substituto. (NR)
+
+**Parágrafo único.** O MISSIS.
+
+**Art. 2°** As despesas decorrentes da aplicação da presente Lei correrão à conta das dotações orçamentárias do Poder Judiciário, suplementadas, se necessário. (AC)
+
+**Art. 3º** Esta Lei Complementar entra em vigor na data de sua publicação, retroagindo os efeitos financeiros da representação, inciso 1 do art. 112, a partir de 1° de julho de 2002.
+
+**Art. 4°** Revogam-se as disposições em contrário.
+
+Palácio Senador Hélio Campos - RR, 22 de outubro de 2002.
+
+FRANCISCO FLAMARION/PORTELA
+
+Governador do Estado de Roraima
+
+GABINETE DO GOVERNADOR Palácio Senador Hélio Campos - Praça do Centro Cívico - Centro - Boa Vista - Roraima - Brasil - CEP 69.301-380 GOVERNO DE RORAIMA Tels.: (095) 623-1663/ 623-1979/ 623-1410 - Fax: (095) 623-2410 Leo rete rosare coidar de tind 3, 25 de outubro de 2002

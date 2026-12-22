@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 99, de 24 de abril de 2006
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 D O
 
 GOVERNO DE RORAIMA 'Amazônia: Patrimônio dos Brasileiros'

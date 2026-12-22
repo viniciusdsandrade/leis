@@ -13,56 +13,68 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 91, de 07 de outubro de 2025
 
-@ qK IXhlw ASSEMBLEIA LEGISLATIVA oo ESTADO DE RORAIMA ll-i'iÍI :i:i=ulma
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-DECRETOLEGISLATIVON.091/2025
+ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA 1] Poraima Assembleia Legislativa
 
-Concede a comenda Orgullho de Roraima aos servidores da Delegada Especializada no Atendimento à IWulher -- Deam e do Plantão Central Especiali:dado -- PCESP, em reconhecimento aos relevantes serviços prestados no enfrentamento à violência doméstica e familiar contra a mulher, e dá outras providlências.
+DECRETO LEGISLATIVO N. 091/2025
 
-A ASSEMBLEIA LEGISLATIVA DO ESTADODE RORAIM.4tfaz saberqueo Plenário aprovou e eu, presidente da Assembleia Legislativa, promulgo o seguinte decreto legislativo: Art. I' Fica concedida a comenda Orgulho de Roraima, criada pela Resoluçãon. 10, de 08 de abril de 2009, aos servidores da Delegada Especializada no Atendimento à Mulher -- Deam e do Plantão Central Especializado -- PCESP, em reconhecimento à atuação incansável e dedicadano combateà violência domésticae familiar contra a mulher, especialmenteno âmbito da campanhaAgosto Lilás, que visa a conscientizara mobilizar 81sociedadepela erradicação dessagrave violação de direitos humanos.
+Concede a comenda Orgulho de Roraima aos servidores da Delegacia Especializada no Atendimento à Mulher - Deam e do Plantão Central Especializado - PCESP, em reconhecimento aos relevantes serviços prestados no enfrentamento à violência doméstica e familiar contra a mulher, e dá outras providências.
 
-Art. 2' Serão agraciados(as) com a presente honrada os(as) seguinte:; servidores(as): 1 - Plantio Central Especializado -- PCESP:
+A ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA faz saber que o Plenário aprovou e eu, presidente da Assembleia Legislativa, promulgo o seguinte decreto legislativo:
 
-a) Carolina Huppes Cavalcante Braça - DPC;
+**Art. 1º** Fica concedida a comenda Orgulho de Roraima, criada pela Resolução n. 10, de 08 de abril de 2009, aos servidores da Delegacia Especializada no Atendimento à Mulher - Deam e do Plantão Central Especializado - PCESP, em reconhecimento à atuação incansável e dedicada no combate à violência doméstica e familiar contra a mulher, especialmente no âmbito da campanha Agosto Lilás, que visa a conscientizar a mobilizar a sociedade pela erradicação dessa grave violação de direitos humanos.
+
+**Art. 2°** Serão agraciados(as) com a presente honraria os(as) seguintes servidores(as):
+
+1 - Plantão Central Especializado - PCESP:
+
+a) Carolina Huppes Cavalcante Braga - DPC;
 
 b) Fernando Luiz Eiji de Lucena Imagawa - EPC;
 
 c) Rozimeire Tomazelli Barbosa - EPC;
 
-d) Leticia de Oliveira Parva- DPC;
+d) Leticia de Oliveira Paiva - DPC;
 
-e) Cada Gabriella Muniz Paulain - DPC;
+e) Carla Gabriella Muniz Paulain - DPC;
 
-f) Fabio Junior da Silvo - EPC;
+f) Fabio Junior da Silva - EPC;
 
-g) Patrícia da SalvaFerreiro - DPC;
+g) Patrícia da Silva Ferreira - DPC;
 
-h) Marcos Silvo Phillips - ACPC;
+h) Marcos Silva Phillips - ACPC;
 
-i) Edvaldo Coelho de Andrade - APC. 11- Delegada Especializada no Atendimento à Mulher -- Doam:
+i) Edvaldo Coelho de Andrade - APC.
+
+II - Delegacia Especializada no Atendimento à Mulher - Deam:
 
 a) Clarissa de Oliveira Pinheiro - DPC Titular;
 
-b) Weverton Bruto Ferreiro - APC Chefe SO;
+b) Weverton Brito Ferreira - APC Chefe SO;
 
 c) Daniel Fonseca de Albuquerque - EPC;
 
-d) Francisco Fabio Rodrigues da Salva - EPC;
+d) Francisco Fabio Rodrigues da Silva - EPC;
 
-e) Kamilla Basto Marques - DPC; Praça do Centro Cívico, 202 Centro CEP 69301-380 Boa Vista -- Roraima -- Brasil. Fine (95) 4009-5500/5501 ALE-RR na intemet: httos://al.rr.leg.br/.
+e) Kamilla Basto Marques - DPC;
 
-ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA ÍÊ:IU !""""IIn'"
+ASSEMIM KA ERGISLAIVA DO ESTADO DE RORA A Roraima Assembleia Legislativa
 
-f) Juliana Batista Barbosa de Souza - EPC;
+t) Juliana Batista Barbosa de Souza - EPC;
 
-g) Márcio André de Castro Bandeira- EPC;
+g) Márcio André de Castro Bandeira - EPC;
 
-h) Verlania Silvo de Assim- DPC;
+h) Verlania Silva de Assis - DPC;
 
-i) Alessandra Salvade Souza - EPC.
+1) Alessandra Silva de Souza - EPC.
 
-Art. 3' Este Decreto Legislativo entra em vigor na data de sua publicação
+**Art. 3°** Este Decreto Legislativo entra em vigor na data de sua publicação.
 
-Palácio Antânio Augusto Martins, 07 de outubro de 2025
+Palácio Antônio Augusto Martins, 07 de outubro de 2025.
 
-Praça do Centro Cívico, 202 Centro CEP 69301 -380 Boa Vista -- Rorainla Brasil. Fine (95) 4009-5500/5501 ALE-RR na internet: hüps://al.rr.lea:br/
+Deputado EslAual SOLDADO SAMPATO
+
+klual SOLDADO SAMPAIO
+
+Presidente da Assen bleia Legislativa do Estado de Roraima

@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 1.906, de 20 de dezembro de 2023
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 Ã.....H\:
 
 gK.ASSEMBLEIA i.EGÍSLAnvA DO ESTADO DE RORAiMA IÍlllBI !==eelina

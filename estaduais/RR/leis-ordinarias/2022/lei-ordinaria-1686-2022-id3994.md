@@ -13,56 +13,87 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 1.686, de 09 de junho de 2022
 
-Estado de Roraima "Amazânia: património dos brasileiros"
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI Ne 1.686, DE 09 DE JUNHO DE 2022
+LEI N° 1.686, DE 09 DE JUNHO DE 2022.
 
-Dispõe sobre a revisão geral anual da remuneração dos servidores públicos atlvos do tribunal de Contas do Estado de Roraima referente ao exercíciode 2021.
+Dispõe sobre a revisão geral anual da remuneração dos servidores públicos ativos do Tribunal de Contas do Estado de Roraima referente ao exercício de 2021.
 
-O GOVERNADOR DO ESTADO DERORAIMA: Faço saber que a Assembleia Legislativa aprovou e eu sanciona a seguinte Lei:
+O GOVERNADOR DO ESTADO DE RORAIMA:
 
-Art. IQ Fica autorizada a revisão geral anual dos vencimentos dos servidores públicos ativos do Tribunal cie Contas do Estado de Roraima, nos termos do art. 37, inciso X, da Constituição Federal, do art. 20-C da Constituição do Estado de Roraimae da Lei Estadual1.297/2019,no percentualde l0,06%, referenteao exerckio de 2021.
+Faço saber que a Assembleia Legislativa aprovou e eu sanciono a seguinte Lei:
 
-Art. 2e As despesas decorrentes da aplicação desta lei correrão à conta de dotação orçamentária do Tribunal de Contas do Estado de Roraima.
+**Art. 1º** Fica autorizada a revisão geral anual dos vencimentos dos servidores públicos ativos do Tribunal de Contas do Estado de Roraima, nos termos do art. 37, inciso X, da Constituição Federal, do art. 20-C da Constituição do Estado de Roraima e da Lei Estadual 1.297/2019, no percentual de 10,06%, referente ao exercício de 2021.
 
-**Art. 39** O Anexo F da Lei 1.297/2019, e suas alterações passam a vigorar com os quanthativos e valores (iue integram o Anexo l desta lei.
+**Art. 2º** As despesas decorrentes da aplicação desta lei correrão à conta de dotação orçamentária do Tribunal de Contas do Estado de Roraima.
 
-Art. 4QEsta lei entra em vigor na data de sua publicação. i :l
+**Art. 3º** O Anexo F da Lei 1.297/2019, e suas alterações, passam a vigorar com os quantitativos e valores que integram o Anexo I desta lei.
 
-: J
+**Art. 4º** Esta lei entra em vigor na data de sua publicação.
 
-Palácio Senador Hélio Campos/RR, 09 de junho de 2022 Ê
+Palácio Senador Hélio Campos/RR, 09 de junho de 2022.
 
-l.assinatura eletrânica) ANTONllO DENARIUM Governador do Estado de Roraima
+(assinatura eletrônica) ANTONIO DENARIUM
 
-ANEXOS (ANEXO F da Lei 1.297/:Z019 - Cargos Comissionados) CODIGO CARGO QUANTIDADE VALOR { R«) TC/DAS- CONSULTOR 4 IURIDICi) l R$ 17.550.00
+Governador do Estado de Roraima
 
-4 DIRETOR 3 ] 7.550 0n
+## ANEXO 1
 
-3 TECNICO DE 3 AUDnOR 15.050,00
+(ANEXO F da Lei 1.297/2019 - Cargos Comissionados)
 
-L©l ürdÊnãrla CASA CIVIL/n;\TL/LEGl$L;\Tive) 5247Q22 SEI ]3101 .CÜ02450./2Ü22.18/ Fg. ]
+| CÓDIGO | CARGO | QUANTIDADE | VALOR (R$) |
+|---|---|---|---|
+| TC/DAS- | CONSULTOR | 1 | R$ |
+| 4 | JURÍDICO |  | 17.550,00 |
+| TC/DAS- | DIRETOR | 3 | R$ |
+| 4 |  |  | 17.550,00 |
+|  | ASSESSOR |  |  |
+| TODAS- | TÉCNICO DE | 3 | R$ |
+|  | AUDITOR |  | 15.050,00 |
+| Lei Ordinária CASA CIVIL/DATL/LEGISLATIVO 5247022 |  | SEI 13101.0002450/2022.18/ pg. 1 |  |
 
-TC/DAS- SECRETARIODA ESCOLA DE l R$
+| TC/DAS- | CHEFE DE |  | R$ |
+|---|---|---|---|
+| 3 | GABINETE DA | 1 |  |
+|  | PRESIDÊNCIA |  | 15.050,00 |
+| TC/DAS- | SECRETÁRIO DA |  | R$ |
+| 2 | ESCOLA DE | 1 | 11.900,00 |
+|  | CONTAS |  |  |
+|  | SECRETÁRIO DE |  |  |
+| TODAS- | COMUNICAÇÃO | 1 | R$ |
+|  | SOCIAL |  | 11.900,00 |
+| TC/DAS- | SECRETÁRIO DE |  | R$ |
+|  | CONTROLE | 1 |  |
+| 2 | INTERNO |  | 11.900,00 |
+| TODAS- | ASSESSOR DE |  | R$ |
+| 1 | CONTROLE | 4 | 10.650,00 |
+|  | EXTERNO |  |  |
+| TC/DAS- | ASSESSOR DE |  | R$ |
+| 1 | TECNOLOGIA DA | 6 | 10.650,00 |
+|  | INFORMAÇÃO |  |  |
+| TC/DAS- | ASSESSOR | 26 | R$ |
+| 1 | TÉCNICO |  | 10.650,00 |
+|  | ASSESSOR |  |  |
+| TC/DAI-2 | ADMINISTRATIVO | 20 | R$ |
+|  |  |  | 5.650,00 |
+|  | ASSESSOR |  |  |
+| TC/DAI-1 | ADMINISTRATVO | 66 | R$ |
+|  |  |  | 3.150,00 |
+| TC/GAB- | ASSESSOR |  | R$ |
+| 4 | TÉCNICO DE | 21 | 15.050,00 |
+|  | CONSELHEIRO |  |  |
+| TC/GAB- | CHEFE DE | 7 | R$ |
+|  | GABINETE DE |  |  |
+|  | CONSELHEIRO |  | 10.650,00 |
+| TC/GAB- | OFICIAL DE | 21 | R$ |
+| 2 | GABINETE |  | 7.000,00 |
+| TC/GAB- | ASSISTENTE DE |  | R$ |
+| 1 | GABINETE |  | 5.000,00 |
 
-CONTAS 11.900,00 SECRETARIO DE
+sei. Documento assinado eletronicamente por Antonio assinatura Pizar controverta Sor lo estado de Rt N N27 9708/2012022, às eletrônica
 
-2 COMUNICAÇÃO l socnl 11.900,00 SECRETARIODE
+A autenticidade do documento pode ser conferida no endereço https://sei.rr.gov.br/autenticar informando o código verificador 5222256 e o código CRC 6452COCC.
 
-2 CONTROLE l INTERNO 11.900.00 TC/DAS- ASSESSORDE CONTROLE 4 R$ l l0.650,00 E)TERNO TC/DAS- ASSESSOR DE TECNOLOGA DA 6 R$ l l0.650,00 INFORMACAO TC/DAS- ASSESSOR R$ l 26 TECNICO in 65n nn
+13101.0002450/2022.18 5247022V2
 
-TC/DAl-2 ADMINISTRATMO R$
-
-11 5.650,00
-
-TC/DAl-l ADMINISTRATMO 66 R$ 3.150,00 TC/GAB- ASSESSOR TECNICO DE 21 R$ 4 15.050,00 CONSELHEIRO TC/GAB- CHEFE DE GABINETE DE 7 R$
-
-CONSELHEIRO l0.650,00 TC/GAB- OFICnl DE R$ 2 GABINETE 21 7 nnn nn TC/GAB- ASSISTENTEDE R$ l GABINETE
-
-5 nnn nn
-
-Documento assinado eletronicamente por Antonio Denarium, Governador do Estado de Roraima, em 09/06/2022 as 11:26, conforme Art. 59, Xlll, "b", do Decreto Ne 27.971-E/201g.
-
-W A autenticidade do documento pode ser conferida no endereço informando o código verricador 5222256 e o código CRC 6452cocc.
-
-Lel Ordinária CAÇA (;lvll/nATL/LEG13LÂTíy0 5247C22 $EÊ13}01 .0002450/2022.18/ Pg.2
+Lei Ordinária CASA CIVIL/DATL/LEGISLATIVO 5247022 SEI 13101.0002450/2022.18/ pg. 2

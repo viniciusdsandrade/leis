@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 757, de 13 de janeiro de 2010
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 LEIN° 757 DE 13 DE JANEIRO DE 2010.
 
 "Autoriza o Poder Executivo a contratar operação de crédito interna, com a Caixa Econômica Federal, para financiamento do empreendimento "Otimização e Ampliação do Sistema de Abastecimento de Água de Boa Vista", no valor que especifica".

@@ -13,40 +13,52 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 1.665, de 08 de abril de 2022
 
-Estado de Roraima "Amazânia: património dos brasileiros"
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI N9 1.665, DE 08 DE ABRIL DE 2022
+Estado de Roraima
 
-Autoriza o Poder Executivoa alienar mediante venda ou permuta. os imóveis que especifica.
+"Amazônia: patrimônio dos brasileiros"
 
-O GOVERNADOR DO ESTADO DERORAIMA: Faço saber que a Assembleia Legislativa aprovou e eu sanciono a seguinte Lei:
+LEI Nº 1.665, DE 08 DE ABRIL DE 2022.
 
-Art. IP Fica o Poder Executivo Estadual autorizado a alienar. mediante venda ou permuta, cumpridas as exigências do art. 17 da Lei Federal ne 8.666/93, de 21 de junho de 1993, os imóveis urbanos de propriedade do Estado de Roraima, registrados no Cartório de Registro de Imóveis de Boa Vista, conforme abaixo especificados:
+Autoriza o Poder Executivo a alienar mediante venda ou permuta, os imóveis que especifica.
 
-1 - registro matrícula n' 92348, área total: 115.846,92 m2. valor d::ê avaliação: R$ 45.500.000,00, frente com a Avenida Getúlio Vargas, medindo 304,49 metros; fundos com o Rio Branco, medindo 35,77 mais 47,39 mais 47,43 mais 56.50 mais 45,04 mais 45,63 mais 48,51 mais 147,64 metros; lado direito com o lote ne 530, medindo238,23 mais 58,73 metros e lado esquerdo com o lote 237, medindo 116,17 mais 47,86 mais 181,45 metros;
+O GOVERNADOR DO ESTADO DE RORAIMA:
 
-11 - registro matrkula ng 92349, área total: 87.286,07 m2, valor cl% avaliação: R$ 53.700.000,00, frente com a Avenida Getúlio Vargas, medindo 31.2,3i2 metros; fundos com o Rio Branco, medindo 39,95 mais 49,66 mais 72,72 mais 56,g8 mais 56,63 metros; lado direito com o lote nQ400, medindo116.17 mais 47.86 mais 181,45 metros e lado esquerdo com o lote ng 360 da Quadra ne 17, medindo 290.24 metros
+Faço saber que a Assembleia Legislativa aprovou e eu sanciono a seguinte Lei:
 
-Art. 2e A alienaçãoa que se refere o art. IQ desta lei se dará por meio de procedimentode licitaçãona modalidadede concorrênciapública,a partir das avaliações feitas nos valores de R$ 45.500.000,00 e R$ 53.700.000,00. respectivamente, realizadas pela Comissão de Avaliação Imobiliária da Secretaria de Estado da Infraestrutura do Estado de Roraima - SEINF
+**Art. 1º** Fica o Poder Executivo Estadual autorizado a alienar, mediante venda ou permuta, cumpridas as exigências do art. 17 da Lei Federal nº 8.666/93, de 21 de junho de 1993, os imóveis urbanos de propriedade do Estado de Roraima, registrados no Cartório de Registro de Imóveis de Boa Vista, conforme abaixo especificados:
 
-**Parágrafo único.** A Secretaria de Estado da Gestão Estratégica e Administração - SEGADprocederá com os trâmites legais e providências relacionadas à concessão da escritura ao adquirente
+1 - registro matrícula n° 92348, área total: 115.846,92 m?, valor de avaliação: R$ 45.500.000,00, frente com a Avenida Getúlio Vargas, medindo 304,49 metros; fundos com o Rio Branco, medindo 35,77 mais 47,39 mais 47,43 mais 56,50 mais 45,04 mais 45,63 mais 48,51 mais 147,64 metros; lado direito com o lote n° 530, medindo 238,23 mais 58,73 metros e lado esquerdo com o lote 237, medindo 116,17 mais 47,86 mais 181,45 metros;
 
-Art. 3g O valor resultante da alienaçãoserá revertido na construção a10i [í ar] CAS,q C]\:/i]...'B/à]L.:]e(;1$i J:\'rl\!0 ú6'$t)á$'1 Sf: 1 13101.ÜOno0B31:t;2022.1G / ij;}. ]
+Il - registro matrícula nº 92349, área total: 87.286,07 m?, valor de avaliação: R$ 53.700.000,00, frente com a Avenida Getúlio Vargas, medindo 312,32 metros; fundos com o Rio Branco, medindo 39,95 mais 49,66 mais 72,72 mais 56,88 mais 56,63 metros; lado direito com o lote nº 400, medindo 116,17 mais 47,86 mais 181,45 metros e lado esquerdo com o lote nº 360 da Quadra n° 17, medindo 290,24 metros.
 
-ampliaçãoe melhoriasda estrutura fbica da PolíciaCivildo Estadode Roraimae da construção do prédio da Procuradoria Geral do Estado de Roraima.
+**Art. 2º** A alienação a que se refere o art. 1º desta lei se dará por meio de procedimento de licitação na modalidade de concorrência pública, a partir das avaliações feitas nos valores de R$ 45.500.000,00 e R$ 53.700.000,00, respectivamente, realizadas pela Comissão de Avaliação Imobiliária da Secretaria de Estado da Infraestrutura do Estado de Roraima - SEINF.
 
-Art. 4e Esta lei em vigor na data de sua publicação revogada qualquer disposição em contrário.
+**Parágrafo único.** A Secretaria de Estado da Gestão Estratégica e Administração - SEGAD procederá com os trâmites legais e providências relacionadas à concessão da escritura ao adquirente.
 
-PalácioSenador HélioCampos, 08 de abril de 2022
+**Art. 3º** O valor resultante da alienação será revertido na construção,
 
-(assinatura eletrânica} ANTONIO DENARIUM Governador do Estado de Roraima
+1e Ordinama CASA CIVIL/DATULEGISLATIVO 4630451 SEI 13101.0000839/2022,11 / pg. 1 .=
 
-Documento assinado eletronicamente por Antonio Denarium, Governador do Estado de Roraima, em 08/04/2022,às 19:23, conforme Art. 5g, Xlll, ''b'', do Decreto NP27.971-E/2019.
+ampliação e melhorias da estrutura física da Polícia Civil do Estado de Roraima e da construção do prédio da Procuradoria Geral do Estado de Roraima.
 
-W 1=.11ZP.:'(iX'.a'e';F
+**Art. 4º** Esta lei em vigor na data de sua publicação, revogada qualquer disposição em contrário.
 
-13101.000083 9/2022.11 A autenticidade do documento pode ser conferida no endereço informando o código verificador 4559132 e o código CRC B013E62E.
+Palácio Senador Hélio Campos, 08 de abril de 2022.
 
-4630451v2
+(assinatura eletrônica) ANTONIO DENARIUM
 
-<l)Ê-<jl} li 'lí (.4 :[)À?']../}.r .]]SS]Â'r]V<) 83Üãj ( #l F] : . ivr+./: C]f)] r\íii]í;jJ iP(\L;i,lv/'/\.'í= ]l'].'?:"t'>'; < 4: f': !fP.; - '> x
+Governador do Estado de Roraima
+
+sei! Documento assinado eletronicamente por Antonio
+
+Denarium, Governador do Estado de Roraima, em 08/04/2022, às assinatura eletronica
+
+19:23, conforme Art. 5º, XIII, "b", do Decreto Nº 27.971-E/2019.
+
+A autenticidade do documento pode ser conferida no endereço https://sei.rr.gov.br/autenticar informando o código verificador 4559132 e o código CRC BO13E62E
+
+13101.0000839/2022.11 4630451V2
+
+Le Ordinana CARA CIVIUDATULEGISLATIVO 4630451 SF: 13101.0000039/2022.111 00.2

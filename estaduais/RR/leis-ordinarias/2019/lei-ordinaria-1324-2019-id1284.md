@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 1.324, de 31 de julho de 2019
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 Amazõnia: Património dos Brasileiros
 
 LEI N' i sz4 DE 3 ) DE JULHO DE 2019

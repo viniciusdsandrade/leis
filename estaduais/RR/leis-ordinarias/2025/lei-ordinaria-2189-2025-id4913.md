@@ -13,24 +13,36 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.189, de 28 de abril de 2025
 
-'1 ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIM[A n
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI N. 2.189,DE 28 DE ABRIL DE 2025
+ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA al Roraima Assembleia Legislativa - O radar do ma
 
-Determina a veiculação na internet de lista de pessoascondenadaspor crime de violência contra a mulher praticado no estado de Roraima.
+LEIN. 2.189, DE 28 DE ABRIL DE 2025
 
-O Presidenteda ASSEMBLEIA LEGISLATIVA DO ESTADO DE ROFIAIMA promulga, nos termos do $ 8' do art. 43 da Constituição Estadual a seguinte Lei, res;ultante de prometo vetado pelo Govemador do Estado de Roraima e veto rejeitado pelo parlamento estadual:
+Determina a veiculação na internet de lista de pessoas condenadas por crime de violência contra a mulher praticado no estado de Roraima.
 
-Art. I' O estado disponibilizará na rede mundial de computadores, intemet, o nome, a foto e demais dados processuais das pessoascondenadascriminalmente, com trânsito em julgado, por crime de violência contra a mulher ou contra sua dignidade sexual.
+O Presidente da ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA promulga, nos termos do § 8º do art. 43 da Constituição Estadual a seguinte Lei, resultante de projeto vetado pelo Governador do Estado de Roraima e veto rejeitado pelo parlamento estadual:
 
-Art. 2' A lista de pessoas condenadas por crime de violência conta'a a mulher será disponibilizada no sítio eletrõnico da Secretaria de Estado de SegurançaP(iblica, observando o seguinte: 1 - qualquer cidadão poderá ter acesso à lista, relativamente à identificação e foto dos cadastrados, desde a condenação transitada em julgado até o Him do cumprinriento da pena; 11- às Polícias Civil e Militar, membros do Ministério Público e do Poder Judiciário e demais autoridades, a critério da Secretariade Estado de SegurançaPública.
+**Art. 1°** O estado disponibilizará na rede mundial de computadores, internet, o nome, a foto e demais dados processuais das pessoas condenadas criminalmente, com trânsito em julgado, por crime de violência contra a mulher ou contra sua dignidade sexual.
 
-Art. 3' Nos termos do art. 2', 1, destaLei, a pessoaque for condenadacriminalmentepor vío[ência contra mu]her terá seu nome e foto disponível para acessoao público até o íim do cumprimentoda pena.
+**Art. 2°** A lista de pessoas condenadas por crime de violência contra a mulher será disponibilizada no sítio eletrônico da Secretaria de Estado de Segurança Pública, observando o seguinte:
 
-Art. 4' Esta Lei será regulamentada pelo Poder Executivo para sua fiel execução
+1 - qualquer cidadão poderá ter acesso à lista, relativamente à identificação e foto dos cadastrados, desde a condenação transitada em julgado até o fim do cumprimento da pena;
 
-Art. 5' Esta Lei entra em vigor na data de sua publicação
+II - às Polícias Civil e Militar, membros do Ministério Público e do Poder Judiciário e demais autoridades, a critério da Secretaria de Estado de Segurança Pública.
 
-Palácio Antânio Augusto Marfins, 21gde abril de 2025
+**Art. 3º** Nos termos do art. 2°, 1, desta Lei, a pessoa que for condenada criminalmente por violência contra mulher terá seu nome e foto disponível para acesso ao público até o fim do cumprimento da pena.
 
-Praça do Centro Cívico, 202 Centro- CEP 69301-380-- Boa Vista-- Roraima Brasil. Fone(9:5) 4009-5500/5501 ALE-RR na intemet: httpsy/al.rr.lea.br/.
+**Art. 4°** Esta Lei será regulamentada pelo Poder Executivo para sua fiel execução.
+
+**Art. 5º** Esta Lei entra em vigor na data de sua publicação.
+
+Palácio Antônio Augusto Martins, 28 de abril de 2025.
+
+AI SOLDADO SAMPAIO
+
+Deputado Est dual SOLDADO SAMPAIO
+
+Presidente da Assen Ableia Legislativa do Estado de Roraima
+
+Praça do Centro Cívico, 202 - Centro - CEP 69301-380 - Boa Vista - Roraima - Brasil. Fone (95) 4009-5500/5501. ALE-RR na internet: https://al.rr.leg.br/.

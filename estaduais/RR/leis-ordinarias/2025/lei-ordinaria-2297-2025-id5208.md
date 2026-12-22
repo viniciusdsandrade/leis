@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.297, de 26 de dezembro de 2025
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 26/12/2025,22=31 SEI/GRR - 206681 73 - Lei Ordinária
 
 Estado de Roraima A tazâllia: palrintõ}2io dos brasijei:'os

@@ -13,44 +13,64 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.069, de 11 de novembro de 2024
 
-O Pcner da P(wo
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI N. 2.069, DE ll DE NOVEMBRO DE 2024
+LEI N. 2.069, DE 11 DE NOVEMBRO DE 2024
 
-Altera e acrescentadispositivosà Lei 1.522,de 18 de outubro de 2021, que obriga a permanência de salva-vidgts em balneários. praias, lagos, lagoas, cachoeiras e rios, nas condições que estabelece.
+Altera e acrescenta dispositivos à Lei 1.522, de 18 de outubro de 2021, que obriga a permanência de salva-vidas em balneários, praias, lagos, lagoas, cachoeiras e rios, nas condições que estabelece.
 
-E H H HX il li :=z-= Art. I' Acrescentates acr lschnos 4' e 5' ao Art. 2' da Lei 1 .522, de ] 8 de outubro de 2021 , passando
+O Presidente da ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA promulga, nos termos do § 8º do art. 43 da Constituição Estadual a seguinte lei, resultante de projeto vetado pelo Governador do Estado de Roraima e rejeitado pelo parlamento estadual:
 
-"Art. 2' [...]
+**Art. 1°** Acrescenta os §§ 1°, 2°, 3°, 4º e 5º ao Art. 2º da Lei 1.522, de 18 de outubro de 2021, passando a vigorar os seguintes acréscimos:
 
-$l' Os requisitos de qualificação dos proflssionaiissalva-vidas serão estabelecidosem regulamento.
+"Art. 2° [...]
 
-$2' Os espaços privados de uso público deverão contratar profissionais salva-vidas,na proporçãode um para cadagrupo de 200 (duzentas) pessoasque âequentam a instalação aquática.
+**§1°** Os requisitos de qualificação dos profissionais salva-vidas serão estabelecidos em regulamento.
 
-E n$HEU;:.E.:T::H federado. :J: ' "' ''''
+82° Os espaços privados de uso público deverão contratar profissionais salva-vidas, na proporção de um para cada grupo de 200 duzentas) pessoas que frequentam a instalação aquática.
 
-$4' Para os efeitos de aplicação do previsto no $3', compreende-se como espaçosaquáticosde uso público, de propr:iedadeda União e dos estados,aquelesinstalados em locais que a Constituição Federal define como bens destes entes e onde ocorra a pre.vença constante de civis para atividade delazer.
+**§3°** A prestação dos serviços de salva-vidas nos espaços aquáticos de uso público, de propriedade da União ou dos estados, é de responsabilidade do Corpo de Bombeiros Militares do respectivo ente
 
-$5' A prestaçãodos serviços de salva-vidas nos espaçosaquáticosde uso público, de propriedade dos municípios, é de re:sponsabilidadedas brigadas municipais de salva-vidas,organizadasnos termos de ]ei municipalespecíflca."(NR) ' ''' '''--'-"
+**§4°** Para os efeitos de aplicação do previsto no §3°, compreende-se como espaços aquáticos de uso público, de propriedade da União e
 
-Art. 2' Acrescenta o Art. 2'-A à Lei 1.522, de 18 de outubro de 2021, passando a vigorar o seguinte
+define como bens destes entes e onde ocorra a presença constante de civis para atividade de lazer.
 
-"Art. 2'-A Os profissionais salva-vidas, quando civis, contratados pelos estabelecimentosprivados, somente poderão exercer suas filnçoes após autorização e nos tempos estabelecidos pelo órgão competente. ' '
+**§5°** A prestação dos serviços de salva-vidas nos espaços aquáticos de uso publico, de propriedade dos municípios, é de responsabilidade da brigadas municipais de salva-vidas, organizadas nos termos de le municipal específica." (NR)
 
-ml;RIS:=H=mÚX'=$.: 1 - idade mínima de dezoito anos;
+**Art. 2°** Acrescenta o Art. 2°-A à Lei 1.522, de 18 de outubro de 2021, passando a vigorar o seguinte dispositivo:
 
-Praça do Centro 4(X)9..5500/5501
+"Art. 2°-A Os profissionais salva-vidas, quando civis, contratados pelos estabelecimentos privados, somente poderão exercer suas funções após autorização e nos termos estabelecidos pelo órgão competente.
 
-n PrYIHdo Poan O Piam
+**Parágrafo único.** Para o exercício da função de salva-vidas civil, exigir-se-à habilitação específica, expedida pelo órgão competente, atendendo-se obrigatoriamente aos seguintes requisitos:
 
-11 - comprovação de idoneidade, mediante apõe!;entação de certidão negativa de antecedentes criminais;
+I - idade mínima de dezoito anos;
 
-111- comprovação de aptidão sanitária, física e mental. mediante prestação e aprovação nos respectivos exames;
+Praça do Centro Cívico, 202 - Centro - CEP 69301-380 - Boa Vista - Roraima - Brasil. Fone (95) 4009-5500:5501.
 
-]V - escolaridade mínima de ensino médio;
+- -
+
+Mall
+
+Roraima Assembleia Legislativa
+
+- O POSEI do PONO
+
+II - comprovação de idoneidade, mediante apresentação de certidão negativa de antecedentes criminais;
+
+III - comprovação de aptidão sanitária, física e mental, mediante prestação e aprovação nos respectivos exames;
+
+IV - escolaridade mínima de ensino médio;
 
 V - situação militar regularizada, em caso de sexo masculino." (NR)
 
-Art. 3' Esta lei entra em vigor na data de sua publicação
+**Art. 3°** Esta lei entra em vigor na data de sua publicação.
 
-Palácio Antânio Augusto Martins, 1 1 de novembro de 2024
+Palácio Antônio Augusto Martins, 11 de novembro de 2024.
+
+Deputado SAl SOLDADO SAMPAIO
+
+Presidente da Assembleia Legislativa do Estado de Roraima
+
+4
+
+Praça do Centro Cívico, 202 - Centro - CEP 69301-380 - Boa Vista - Roraima - Brasil. Fone (95) 4009-5500/5501.

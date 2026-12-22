@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 665, de 17 de abril de 2008
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 LEI N° 665, DE 17 DE ABRIL DE 2008.
 
 Altera o art. 20, acresce os artigos 23-A e art. 30, e altera os anexos da Lei n° 508, de 02 de dezembro de 2005, que dispõe sobre o Quadro de Pessoal e o Plano de Carreira e de Cargos e Salários dos Servidores da Defensoria Pública do Estado de Roraima.

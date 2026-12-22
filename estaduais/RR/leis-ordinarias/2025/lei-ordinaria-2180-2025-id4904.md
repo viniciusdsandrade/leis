@@ -13,32 +13,38 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.180, de 28 de abril de 2025
 
-@ $l ASSEMBLEIAi.EGisi.ATavAno ESTADODE ROliAiMA IÍl11il nora ma
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LE[ N. 2.180,DE 28 DE ABRIL DE 2025
+LEI N. 2.180, DE 28 DE ABRIL DE 2025
 
 Institui o Portal TEA no âmbito do estado de Roraima e dá outras providências.
 
-O presidente da ASSEMBLEIALEGISLATIVA DO ESTAD(]}DE ROltAIMA promulga, nos temposdo $ 8' do art. 43 da Constituição Estadual, a seguinte lei, resultante de prometovetado pelo govemador do estado de Roraima e veto rejeitado pelo parlamento estadual:
+O presidente da ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA promulga, nos termos do § 8° do art. 43 da Constituição Estadual, a seguinte lei, resultante de projeto vetado pelo governador do estado de Roraima e veto rejeitado pelo parlamento estadual:
 
-Art. I' Fica instituído o Portal TEA no âmbito do estado de Roraima, com a finalidade de promover e assegurar a efetivação dos direitos da pessoa portadora do Transtomo do Espectro Autista.
+**Art. 1º** Fica instituído o Portal TEA no âmbito do estado de Roraima, com a finalidade de promover e assegurar a efetivação dos direitos da pessoa portadora do Transtorno do Espectro Autista.
 
-Art. 2' São objetivos do Portal TEA:
+**Art. 2°** São objetivos do Portal TEA:
 
-1 - possibilitar aos familiares e pessoascom TEA a inscrição de seus dadc,sem um cadastro para que o govemo do estado de Roraima contabiliza quantossão os beneficiários das políticas públicas destinadasa estegrupo;
+1 - possibilitar aos familiares e pessoas com TEA a inscrição de seus dados em um cadastro para que o governo do estado de Roraima contabilize quantos são os beneficiários das políticas públicas destinadas a este grupo;
 
-11 - a partir dos dados coletados, embasar quantitativamentee qualitativamente o desenvolvimento de políticas públicas para atendimento das pessoascom Tl:A; 111- reunir os direitos asseguradosàs pessoascom TEA e disponibilizar as informações de maneira acessível;
+II - a partir dos dados coletados, embasar quantitativamente e qualitativamente o desenvolvimento de políticas públicas para atendimento das pessoas com TEA;
 
-IV - compilar os serviços disponibilizados pelo governo do estadode Roraima às pessoascom TEA e direcionar para os respectivos meios de inscrição, a fim de facilitar o acesso;
+III - reunir os direitos assegurados às pessoas com TEA e disponibilizar as informações de maneira acessível;
 
-V - disponibilizar canais de atendimento para a solução de dúvidas e reclamações sobre a prestação de serviços disponibilizados pelo govemo do estado de RoraiHla às pessoas com EA
+IV - compilar os serviços disponibilizados pelo governo do estado de Roraima às pessoas com TEA e direcionar para os respectivos meios de inscrição, a fim de facilitar o acesso;
 
-Art. 3' O Poder Executivo expedirá os regu]amentos necessáriospara a f].el execução desta ei
+V - disponibilizar canais de atendimento para a solução de dúvidas e reclamações sobre a prestação de serviços disponibilizados pelo governo do estado de Roraima às pessoas com TEA.
 
-Art. 4' As despesas decorrentes da execução desta lei correrão por conta das dotações orçamentárias próprias, suplementadas se necessário.
+**Art. 3°** O Poder Executivo expedirá os regulamentos necessários para a fiel execução desta lei.
 
-Art. 5' Esta lei entra em vigor na data de sua publicação.
+**Art. 4º** As despesas decorrentes da execução desta lei correrão por conta das dotações orçamentárias próprias, suplementadas se necessário.
 
-Palácio Antânio Augusto Mastins, 21gde abril de 2025
+**Art. 5°** Esta lei entra em vigor na data de sua publicação.
 
-Praça do Centro Cívico, 202 Centro CEP 69301-380 Boa Vista Roraima Brasil. Fine(95) 4009-5500/5501 ALE-RR na intemet:!H $;//al.rr.içg.br/.
+Palácio Antônio Augusto Martins, 28 de abril de 2025.
+
+Deputado Estadual SOLDADO SAMPAIO
+
+Presidente da Asser ableia Legislativa do Estado de Roraima
+
+Praça do Centro Cívico, 202 - Centro - CEP 69301-380 - Boa Vista - Roraima - Brasil. Fone (95) 4009-5500/5501. ALE-RR na internet: https://al.rr.leg.br/

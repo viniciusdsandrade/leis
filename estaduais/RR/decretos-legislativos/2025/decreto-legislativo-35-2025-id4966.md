@@ -13,20 +13,26 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 35, de 10 de junho de 2025
 
-® 188ãFãlgx ASSEMBLEIA i.EGiSI.AviVADOESTADODERORAiMA IÍ:il e:!:!!
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-DECRETOLEGISLATIVON.035/2025
+ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA Assombrio teat
+
+DECRETO LEGISLATIVO N. 035/2025
 
 Declara de utilidade pública a Associação Comunidade Portuguesa Forte São Joaquim.
 
-A ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIM.â.faz saberque o Plenário aprovou e eu, presidente da Assembleia Legislativa, promulgo o seguinte decreto legislativo:
+A ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA faz saber que o Plenário aprovou e eu, presidente da Assembleia Legislativa, promulgo o seguinte decreto legislativo:
 
-Art. I' Fica declarada de utilidade pública, nos termos da Lei Estadual n. 050, de 12 de novembro de ]993, e sua alteração, a Associação Comunidade Portuguesa Forte São Joaquim, inscrita no CNPJ n. 50.539.472/0001-95.
+**Art. 1º** Fica declarada de utilidade pública, nos termos da Lei Estadual n. 050, de 12 de novembro de 1993, e sua alteração, a Associação Comunidade Portuguesa Forte São Joaquim, inscrita no CNPJ n. 50.539.472/0001-95.
 
-**Parágrafo único.** À entidade a que se refere o capta/ deste artigo s:ío asseguradosos direitos e vantagensda legislação vigente.
+**Parágrafo único.** A entidade a que se refere o caput deste artigo são assegurados os direitos e vantagens da legislação vigente.
 
-Art. 2' Este decreto legislativo entra em vigor na data de sua publicação.
+**Art. 2°** Este decreto legislativo entra em vigor na data de sua publicação.
 
-Palácio Antânio Augusto Martins, 10 de junho de 2025
+Palácio Antônio Augusto Martins, 10 de junho de 2025.
 
-Praça do Centro Cívico, 202 Centro - CEP 69301-380 -- Boa Vista Roraima Brasil. Fine(95) 4009-5500/5501 ALE-RR na intemet: httl)s://al.rr.leg.br/.
+Deputado Estac lual SOLDADO SAMPAIO
+
+Presidente da Assembleia Legislativa do Estado de Roraima
+
+Praça do Centro Cívico, 202 - Centro - CEP 69301-380 - Boa Vista - Roraima - Brasil. Fone (95) 4009-5500/5501. ALE-RR na internet: https://al.rr.leg.br/.

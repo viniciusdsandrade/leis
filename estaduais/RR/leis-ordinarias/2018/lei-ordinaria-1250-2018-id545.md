@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 1.250, de 19 de fevereiro de 2018
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 "Amazónia Património dos Brasileiros"
 
 LEI N" 1250 DE 19 DE FEVEREIRO DE 2018.
@@ -79,7 +81,7 @@ IV — Nível de Referência: escala hierárquica que define os valores de venci
 
 #### CAPÍTULO IV DA ORGANIZAÇÃO E ESTRUTURA DO PLANO
 
-**Art. 70** Os cargos de provimento efetivo que compõem o Plano de Cargos,
+**Art. 7º** Os cargos de provimento efetivo que compõem o Plano de Cargos,
 
 Carreiras e Remuneração — PCCR instituído por esta Lei correspondem às seguintes carreiras: - Grupo Funcional I:
 

@@ -13,20 +13,26 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 60, de 08 de outubro de 2024
 
-@ If89$igK ASSEMBI.EIA i,EGiSLATlvA no ESTADO DE RORAIMA lljl !1lu
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-DECRETOLEGISLATIVON'60/2024
+ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA E Roraima
 
-Declara de Utilidade Pública a Federação Roraimense de Tênis e Beach Tênis -- FRRTBT.
+DECRETO LEGISLATIVO N° 60/2024
 
-A ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA faz saberque o Plenário aprovou e eu, presidente da Assembleia Legislativa, promulgo o seguinte decreto legislativo:
+Declara de Utilidade Pública a Federação Roraimense de Tênis e Beach Tênis - FRRTBT.
 
-Art. I' Fica declarada de Utilidade Pública, nos tempos da Lei Estadual n. 050, de 12 de novembro de 1993 e sua alteração,a FederaçãoRoraimensede Tênis e}Beach Tênis -- FRRTBT, CNPJ n' 46.252.61 8/0001-40, associação sem fins lucrativos.
+A ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA faz saber que o Plenário aprovou e eu, presidente da Assembleia Legislativa, promulgo o seguinte decreto legislativo:
 
-**Parágrafo único.** À entidade a que se refere o caput deste artigo sãc.asseguradosos direitos e vantagensda legislação vigente.
+**Art. 1°** Fica declarada de Utilidade Pública, nos termos da Lei Estadual n. 050, de 12 de novembro de 1993 e sua alteração, a Federação Roraimense de Tênis e Beach Tênis - FRRTBT, CNPJ n° 46.252.618/0001-40, associação sem fins lucrativos.
 
-Art. 2' Este decreto legislativo entre em vigor na data de sua publicação.
+**Parágrafo único.** À entidade a que se refere o caput deste artigo são assegurados os direitos e vantagens da legislação vigente.
 
-Palácio Antânio Augusto Mastins, 08 de:outubro de 2024
+**Art. 2°** Este decreto legislativo entre em vigor na data de sua publicação.
 
-Praçado Centro Cívico, 202 Centro CEP 69301-380 Boa Vista Roraima--Brasil. Pane(95) 4009-5500/5501 ALE-RR na intemet: https z//aLx.]eg:br/.
+Palácio Antônio Augusto Martins, 08 de outubro de 2024.
+
+Deputado Estadual SOLDADO SAMPAIO
+
+Presidente da Assen ela Legislativa do Estado de Roraima
+
+Praça do Centro Cívico, 202 - Centro - CEP 69301-380 - Boa Vista - Roraima - Brasil. Fone (95) 4009-5500/5501. ALE-RR na internet: https://al.rr.leg.br/

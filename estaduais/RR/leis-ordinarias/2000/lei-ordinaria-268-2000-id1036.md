@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 268, de 03 de agosto de 2000
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 " A m a z ô n i a : Patrimônio dos Brasileiros"
 
 termos do § 4o do Ait. 43 da Constituição Estadual promulgo a seguinte Lei:

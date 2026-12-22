@@ -13,52 +13,68 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 1.895, de 15 de dezembro de 2023
 
-Estado de Roraima "Amazânia: património dos brasileiros"
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI N9 1.895, DE 15 DE DEZEMBRO DE 2023
+Estado de Roraima
 
-Dispõe sobre a obrigatoriedade da assinatura física das pessoas idosas em contratos de operação de crédito. empréstimos e financiamentos, sob consignação,firmados por meio eletrânico ou telefónico.
+"Amazônia: patrimônio dos brasileiros"
 
-O GOVERNADOR DO ESTADO DERORAIMA: Faço saber que a Assembleia Legislativa aprovou e eu sanciono a seguinte Lei:
+LEI Nº 1.895, DE 15 DE DEZEMBRO DE 2023.
 
-Art. le Fica obrigada, no Estado de Roraima, a assinatura fbica daÉ pessoas idosas em contratos de operação de crédito, empréstimos e financiamentos sob consignação, firmados por meio eletrânico com instituições financeiras 'e «'' de crédito, correspondentes bancários e sociedades de arrendamento mercantil. seus representantes ou prepostos.
+Dispõe sobre a obrigatoriedade da assinatura física das pessoas idosas em contratos de operação de crédito, empréstimos e financiamentos, sob consignação, firmados por meio eletrônico ou telefônico.
 
-':-. ....'. - Parágrafoúnico. Considera-secontrato de operação de crédito, para fins desta Lei, todo e qualquer tipo de contrato, serviços ou' produtos na modalidade de consignação para desconto em aposentadorias, pensões, pecúlbs, poupanças, conta corrente, tais como empréstimos, financiamentos, arrendamentos, hipotecas, ''F' seguros, aplicações financeiras, investimentos ou qualquer outro tipo de operação quepossuanaturezadecrédito. '
+O GOVERNADOR DO ESTADO DE RORAIMA:
 
--.-..' Art. 2Q Os contratos de operação de crédito firmados por meio eletrõnico com pessoas idosas devem, obrigatoriamente,ser disponbalizadoséM
+Faço saber que a Assembleia Legislativa aprovou e eu sanciono a seguinte Lei:
 
-fbico para conhecimento das suas cláusulase conseguinteassinaturado contratante, considerado idoso por Lei própria, com apresentação de documento de identif;icação,não sendo aceita a autorização dada por gravação de voz ou outro meio de autenticação eletrânica.
+**Art. 1º** Fica obrigada, no Estado de Roraima, a assinatura física das pessoas idosas em contratos de operação de crédito, empréstimos e financiamentos sob consignação, firmados por meio eletrônico com instituições financeiras e de crédito, correspondentes bancários e sociedades de arrendamento mercantil, seus representantes ou prepostos.
 
-**Parágrafo único.** A instituição financeira e de crédito contratada deve fornecer cópia do contrato firmado ao idoso contratante, sob pena de nulidadedo compromisso.
+**Parágrafo único.** Considera-se contrato de operação de crédito, para fins desta Lei, todo e qualquer tipo de contrato, serviços ou produtos na modalidade de consignação para desconto em aposentadorias, pensões, pecúlios, poupanças, conta corrente, tais como empréstimos, financiamentos, arrendamentos, hipotecas, seguros, aplicações financeiras, investimentos ou qualquer outro tipo de operação que possua natureza de crédito.
 
-Art. 3QSemprejukoda nulidadedo contrato,a inobservância eo descumprimento às disposições desta Lei sujeitarão as instituições financeiras e de crédito às seguintes penalidades, sem prejuko de outras previstas em legislação vigente: ' '
+**Art. 2º** Os contratos de operação de crédito firmados por meio eletrônico com pessoas idosas devem, obrigatoriamente, ser disponibilizados em meio físico ou, na impossibilidade, encaminhado por e-mail, via postal ou outro meio fisico para conhecimento das suas cláusulas e conseguinte assinatura do contratante, considerado idoso por Lei própria, com apresentação de documento de identificação, não sendo aceita a autorização dada por gravação de voz ou outro meio de autenticação eletrônica.
 
-1- primeira infração: advertência
+**Parágrafo único.** A instituição financeira e de crédito contratada deve fornecer cópia do contrato firmado ao idoso contratante, sob pena de nulidade do compromisso.
 
-11- segunda infração: multa
+**Art. 3º** Sem prejuízo da nulidade do contrato, a inobservância e o descumprimento às disposições desta Lei sujeitarão as instituições financeiras e de crédito às seguintes penalidades, sem prejuízo de outras previstas em legislação vigente:
 
-Parágrafoúnico. A pena de multa será aplicadaquando verificada a reincidência da instituiçãofinanceirae de crédito,consistindono pagamentodas seguintes quantias:
+1 - primeira infração: advertência;
 
-1- multa simples no valor de 200(duzentas) UFERRs(Unidade Fiscal de Referência do Estado de Roraima);
+Il - segunda infração: multa.
 
-11- segunda infração: multa no valor de 400 (quatrocentas) UFERRs (Unidade Fiscal de Referência do Estado de Roraima);
+**Parágrafo único.** A pena de multa será aplicada quando verificada a reincidência da instituição financeira e de crédito, consistindo no pagamento das seguintes quantias:
 
-111- terceira infração: multa no valor de 600 (seiscentas) UFERRs (Unidade Fiscal de Referência do Estado de Roraima);
+1 - multa simples no valor de 200 (duzentas) UFERRs (Unidade Fiscal de Referência do Estado de Roraima);
 
-IV - a partir da quarta infração: multa no valor de 800 (oitocentas) UFERRs(UnidadeFiscalde Referênciado Estado de Roraima), por cada infração.
+Il - segunda infração: multa no valor de 400 (quatrocentas) UFERRS (Unidade Fiscal de Referência do Estado de Roraima);
 
-Art. 4e A fiscalização das relações de consumo de que tratam esta Lei será exercida pelos órgãos conveniados com a Secretaria de Defesa do Consumidor e pelos órgãos de proteção e defesa do consumidor criados pelo Estado, em suas respectivas áreas de atuação e competência, os quais serão responsáveis pelas sanções decorrentes de infrações às normas nelas contidas, medianteprocedimento administrativo, assegurados a ampla defesa e o contraditório.
+III - terceira infração: multa no valor de 600 (seiscentas) UFERRS (Unidade Fiscal de Referência do Estado de Roraima);
 
-Art. 5e A multa de que trata o parágrafo único do artigo 3e será revertido para o Fundo Estadual de Defesa dos Direitos dos Idosos de Roraima - FEDDIR.
+IV - a partir da quarta infração: multa no valor de 800 (oitocentas) UFERRS (Unidade Fiscal de Referência do Estado de Roraima), por cada infração.
 
-Art. 6e Esta Leientra em vigor após 90 (noventa) dias da data de sua publicação
+**Art. 4º** A fiscalização das relações de consumo de que tratam esta Lei será exercida pelos órgãos conveniados com a Secretaria de Defesa do Consumidor e pelos órgãos de proteção e defesa do consumidor criados pelo Estado, em suas respectivas áreas de atuação e competência, os quais serão responsáveis pelas sanções decorrentes de infrações às normas nelas contidas, mediante procedimento administrativo, assegurados a ampla defesa e o contraditório.
 
-PalácioSenador Hélio Campos/RR, 15 de dezembro de 2023
+**Art. 5º** A multa de que trata o parágrafo único do artigo 3º será revertida para o Fundo Estadual de Defesa dos Direitos dos Idosos de Roraima - FEDDIR.
 
-(assinatura eietrânica) ANTONIO DENARIUM Governador do Estado de Roraima
+**Art. 6º** Esta Lei entra em vigor após 90 (noventa) dias da data de sua publicação.
 
-Documento assinado eletronicamente por Antonio Denarium, Governador do Estado de Roraima, em 15/12/2023, às 19:49, conforme Art. 5e, Xlll, "b'', do Decreto Ng 27.971-E/2019.
+Palácio Senador Hélio Campos/RR, 15 de dezembro de 2023.
 
-A autenticidadedo documento pode ser conferida no endereço informando o código verificador 11016847 e o código CRC 6DIB248F
+(assinatura eletrônica) ANTONIO DENARIUM
+
+Governador do Estado de Roraima
+
+sei! 8 Documento assinado eletronicamente por Antonio
+
+Denarium, Governador do Estado de Roraima, em 15/12/2023, às ass/natura eletroniça
+
+19:49, conforme Art. 5º, XIII, "'", do Decreto Nº 27.971-E/2019.
+
+DETETIO
+
+00| 210/ 00025472723 9 0
+
+A autenticidade do documento pode ser conferida no , endereço https://sei.rr.gov.br/autenticar informando o código verificador 11016847 e o código CRC 6D1B248F.
 
 13101.0003552/2023.23 11133034v2
+
+CEI 12101 0002552 022 28 1e 3

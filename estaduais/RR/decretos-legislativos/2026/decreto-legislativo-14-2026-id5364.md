@@ -13,18 +13,24 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 14, de 19 de maio de 2026
 
-ASSEMBLEIALEGiSLATivA no ESTADOnE RORAiMA 11118: Roraim.a $y.,-,'-< "-'""' E
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-DECRETO LEGISLATIVON.014/2026
+ASSEMBLEIA LEGISLATIVA DO ESTADO DE HORADA ED Roraima Roraima
+
+DECRETO LEGISLATIVO N. 014/2026
 
 Concede a Comenda Orgulho de Roraima à fonoaudióloga Kettlem Cristina Celestino de Souza e dá outras providências.
 
-A ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORA]MA. faz saberque o Plenário aprovou e eu, presidenteda Assembleia Legislativa, promulgo o s.eguinteDecreto Legislativo :
+A ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA faz saber que o Plenário aprovou e eu, presidente da Assembleia Legislativa, promulgo o seguinte Decreto Legislativo:
 
-Art. I' Fica concedida a Comenda Orgulho de Roraima à fonoaudióloga Kettlem Cristina Celestino de Souza, em reconhecimento aos relevantes serviços presteudosà sociedade roraimense no âmbito da saúde, da educação e da inclusão social.
+**Art. 1º** Fica concedida a Comenda Orgulho de Roraima à fonoaudióloga Kettlem Cristina Celestino de Souza, em reconhecimento aos relevantes serviços prestados à sociedade roraimense no âmbito da saúde, da educação e da inclusão social.
 
-Art. 2' Este Decreto Legislativo entra em vigor na data de sua publicação.
+**Art. 2°** Este Decreto Legislativo entra em vigor na data de sua publicação.
 
-Palácio Antõnio Augusto Martins, 19 de Radiode 2026
+Palácio Antônio Augusto Martins, 19 de maio de 2026.
 
-Praça do Centro Cívico, 202 Centro CEP 69301-380 Boa Vista-- Roraima Brasil. Fone(95) zf009-5500/5501 ALE-RR na internet: httDs://al.n :içp:b!/
+Dente ... Estadual JORGE EVERTON
+
+Presidente em exerci dà Assembleia Legislativa do Estado de Roraima
+
+Praça do Centro Cívico, 202 - Centro - CEP 69301-380 - Boa Vista - Roraima - Brasil. Fone (95) 4009-5500/5501. ALE-RR na internet: https://al.m.leg.br/.

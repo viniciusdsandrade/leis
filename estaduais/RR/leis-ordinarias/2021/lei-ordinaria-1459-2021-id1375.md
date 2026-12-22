@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 1.459, de 29 de março de 2021
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 29/03/2021 SEI/GRR - 1584889 - Lei Ordin6ria
 
 Estado de Roraima 'Amaz6tlia: patrim6nio dos brasileiros''

@@ -13,20 +13,26 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 45, de 24 de junho de 2025
 
-@ 9K ASSEMBI.EiA i.EGISI,ATAVA DO ESTADO DE RORAiMA Hll11=WIU.=
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-DECRETOLEGISLATIVON.045/2025
+ASSEMBLEJA LEGISLATIVA ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA /il Roraima
 
-Concede o título de Cid:mão Benemérito do Estadode Roraimaao sr. Emmanuelde Oliveira Novaes.
+DECRETO LEGISLATIVO N. 045/2025
 
-A ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA faz saberque o Plenário aprovou e eu, presidente da Assembleia Legislativa, promulgo o seguinte Decreto Legislativo:
+Concede o título de Cidadão Benemérito do Estado de Roraima ao sr. Emmanuel de Oliveira Novaes.
 
-Art. I' Fica concedido o título de Cidadão Benemérito do Estado -=leRoraima, instituído pela Lei Estadual n. 061, de 13 de janeiro de 1994, ao sr. Emmanuel de Oliveira Novaes.
+A ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA faz saber que o Plenário aprovou e eu, presidente da Assembleia Legislativa, promulgo o seguinte Decreto Legislativo:
 
-Art. 2' A Mesa Diretora adotará as providências necessáriasà realização de sessãopara entrega do título constante do presente instrumento normativo.
+**Art. 1°** Fica concedido o título de Cidadão Benemérito do Estado de Roraima, instituído pela Lei Estadual n. 061, de 13 de janeiro de 1994, ao sr. Emmanuel de Oliveira Novaes.
 
-Art. 3' Este decreto legislativo entra em vigor na data de sua publl.cação
+**Art. 2°** A Mesa Diretora adotará as providências necessárias à realização de sessão para entrega do título constante do presente instrumento normativo.
 
-PalácioAntânio Augusto Martin:;, 24 dejunho de 2025
+**Art. 3º** Este decreto legislativo entra em vigor na data de sua publicação.
 
-Praça do Centro Cívico, 202 -- Centro -- CEP 69301-380 Boa Vista -- Roraima Brasil. Fine (95) 4009-5500/5501 ALE-RR na intemet: hltp$i//êl:=: lçg:b!/.
+Palácio Antônio Augusto Martins, 24 de junho de 2025
+
+Deputado Estadual SOLDADO SAMPAIO
+
+meia Legislativa do Estado de Roraima
+
+Praça do Centro Cívico, 202 — Centro - CEP 69301-380 - Boa Vista - Roraima - Brasil. Fone (95) 4009-5500/5501. ALE-RR na internet: https://al.rr.leg.br/

@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 1.308, de 10 de abril de 2019
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 Amazõnia: Patrimóniodos Brasileiras
 
 LEI N' 1.308 DE 10 DE ABRIL DE 2019

@@ -13,104 +13,136 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 1.342, de 03 de outubro de 2019
 
-,[l.Ç],E]A ] .]!(+]SI.A' IVA I')( } lISTAr){ } ])E ]{(')]tA]]b]/\ rilllçiiiiit çlp$ 13riiHileir\iH
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI NO1.342,1)E3 DE OUTUBRO l)E 2019
+LEI N° 1.342, DE 3 DE OUTUBRO DE 2019
 
-Dispõe sobre a criação e mare.io do galo tla raça multano ambito do estado de Rorairna c dá outras providências
+Dispõe sobre a criação e mancjo do galo da raça mura no âmbito do estado de Roraima e dá outras providências.
 
-O PRESll)ENTE l)A ASSE(NIBLEI/\ l,E(;tSLATI'V'A DO ESTADO l)E RORAlblA promulga
+O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA promulga:
 
-CAPITULO l nAS OilinTRizüs OA pol inCA DE PROTEÇÃO, CRIAÇÃO E MANEJO
+CAPÍTULO 1 DAS DIRETRIZES DA POLÍTICA DE PROTEÇÃO, CRIAÇÃO E MANEJO
 
-Art. I' Figa instiluidaa criação c manejodo galo mum, respeitadasas peculiüi-idades genéticase cnmponaincntais. obyetivandoo bem-estardn animal e buscandoa preservação da espécie.
+**Art. 1°** Fica instituida a criação e manejo do galo mura, respeitadas as peculiaridades genéticas e comportamentais, objetivando o bem-estar do animal e buscando a preservação da espécie.
 
-l:gElE ã ãKiH llãilãl:UH
+**Parágrafo único.** A presente Lei atende as diretrizes da Portaria n° 1.998, de 21 de novembro de 2018, do Ministro de Estado do Ministério da Agricultura, Pecuária e Abastecimento, a qual reconhece o Manual de Criação e Manejo - Mura - Galo de Combate, considerando as caracteristicas da raça mura, descrevendo procedimentos adequados para a criação e manejo destas aves.
 
-Art. 2" A criação e manga do galo mu!'a deverão atender as seguintes difctrizHs:
+**Art. 2º** A criação e mancjo do galo mura deverão atender as seguintes diretrizes:
 
-nbiü :=Ü::=u::$! i::n.i=.::":::": l\-enaría e conter, ças de proteção aos
+1 - as instalações das cocheiras/galpões deverão ser feitas de alvenaria e conter, preferencialmente, os itens abaixo, cujas especificações devem atender as políticas de proteção aos animais previstas na legislação correlata:
 
-a) BalDIas
+a) gaiolas;
 
-b) passeadores
+b) passeadores;
 
-c) ndondel
+c) redondel;
 
-d) pias;e
+d) pias; e
 
-e) armei'ios 'b Art. 3" COnStitUeJll c(luipamentos neles.safios à criação e ao manejo do gajo
+c) armários.
 
-l - lloleiros; 11- ninhos:
+**Art. 3º** Constituem equipamentos necessários à criação e ao manejo do galo mura:
 
-111- comcdouros; e
+1 - polciros;
 
-IV - bcbeclouios
+Il - ninhos;
 
-Art. 4' A reprodução do galo da raça mui'a $e dará por meia dc incubação natural ou por meia de incubação
+III - comedouros; e
 
-Art. 5' A âliinentaçãode de í aved entes tbrmc n fase dc criação, t8ntcien} termos quantitativos como
+IV - bebedouros.
 
-CAPITULO JI DA POLITICA nE PREVI:NÇÃo il MANEJO
+**Art. 4º** A reprodução do galo da raça mura se dará por meio de incubação natural ou por meio de incubação artificial.
 
-Art, 6" Para o conirtlle e prevenção das doenças üx'párias,o criador deverá
+**Art. 5º** A alimentação dessas aves se dará conforme a fase de criação, tanto em termos quantitativos como em relação à diversidade de ingredientes.
 
-PrttçadoCentro Cívico, 202 - CEP 69]01-38Q--Büa Vista - Rorüima- Brtuil. Pane{9SJ 4009-5S00'550] \LE-RR nü internet: ]!LIDE//al.rr.lcg-br
+CAPITULO II DA POLÍTICA DE PREVENÇÃO E MANEJO
 
-\SSJIMLt].E L\ .]=1<(.}.1SL/\ALVA ] )Ç) F:S']'A] )Ç )] )J-: i<o1<AI N.t.A llls [+m l]cil-l»
+**Art. 6º** Para o controle e prevenção das doenças aviárias. o criador deverá:
 
-DÉ naHAI
+Praça do Centro Civico, 202 - Centro - CEP 69301-380 - Boa Vista - Roraima - Brasil. Fone (95) 4009-5500/5501. ALE-RR na internet: https://al.r.leg.br/.
 
-1- manter as aves e suas instalações higienizadas
+ASSEMBLELA LEGISLATIVA DO ESTADO DE RORAIMA
 
-11 - isolei' os animais cottl a llnalidüdc dc impedir (lue agentes infecciosos pcnctícril no iunbiente das aves; c 111- manter o devido corei'ole das vacinas
+"Amazóma. Patrimomo dos Besileiro" DE HORAIMA
 
-Art. 7' No ttlancÜa(las aves adultas. sela necessário 1 - çxcrcícia;
+T - manter as aves e suas instalações higienizadas;
 
-11- tesa/retiradadas penas: ljT - rctiradit do excesso dc. l)roncos e l)m'belas
+Il - isolar os animais com a finalidade de impedir que agentes infecciosos penctrem no ambiente das aves, c
 
-IV - ectomia cirúi'Bica de esporas; c
+III - manter o devido controle das vacinas.
 
-V - i»uda/troca de penas Art, 8' O criador deverá inantel' nas insnlaçõcs dc seu çriatório a "farmácia de ei»ei'gência", contendo medicamentos indicados por um médico veterinário Ai't. 9' [:nl se li'atarll]o{]a distância entre escabe]ecilnentos avico]as. quando {]il çonslrctção de uill ct.iatóri( dç aves combatentes{]a raça multa, a criador devem observar o disposto 10 aú. ](] e incisos seguintes da instrução Nonnativa n" 56/2007 da Ministério da Agricu]]ura, ]'ecuária e Abasteciittento -- etAPA
+**Art. 7º** No manejo das aves adultas, será necessário:
 
-**Art. 10.** Excluem-se da obrigatoriedade da registro os estabelecimentosapícolas que possiinm até 1.000 (mil) aves, {lcsde quç a$ a\'çs, seus produtose subprodutossqiwn destinadosa comércioslocais intrainunicipais e i»ut\icípios adjaccnl.cs, conforme Instrução Nomlativa n' 56/'2007 do MAPA
+1 - exercício;
 
-CAt)ITULO [ll DA PaLIVICA DE FiSCAL]ZAÇÃO E TRANspoRT
+1l - tosa/retirada das penas;
 
-**Art. 11.** A fiscalização das çriatários certificará quc a criação das aves estará en] consonância ao disposto nesta Lei e no Manual de Criação e Mnlejo - Muí8 -- Galo de Combate
+I11 - retirada do excesso de brincos e barbelas;
 
-Art. 12.]'ara o tinnsporte dessas aves, fica estabelecida it apresentação de documentação de uma Guia de Trânsito Anima[ - GTA, pre\'istono Decreton' 5.74]/2006 ! la No caso do trajlspilrtc tias galináceos da ritça mula, cabe ao criador' providenciar a seguinte doculttenlação 1 - Atestado de Vacina cona'a as doenças de Newca //f e de Mllrel. devidamente emitida por um Enédico veterinário.
+IV - ectomia cirúrgica de esporas; c
 
-atestitdogeral sobre a saúde do animal ti'anal)orlado, também emitido por um médico veterinâric
+V - muda/troca de penas.
 
-- Gçiiadc TrânsitoAnimal- GTA 9 2' O criador elevei'ái'espertar a quantidat]ç sugçric]a pejo Manuit] de Criação e Manejo -- Mur:i -- Galo de Combate, a dual é çxlremitilente interior (illédia de l a 10 aves) quando comparada à avicujtura coincrcial
+**Art. 8º** O criador deverá manter nas instalações de seu criatório a "farmácia de emergência", contendo medicamentos indicados por um médico veterinário.
 
-$ 3' As aves deverão se] acomodam'asem caixas/maletas f)ara transpüne, cRUahigienização se configura caldo a in»oção dos excrementos c deítlais sujidades cleçorrentes da presença dos animais $ 4o No tj'âllsito de aves entre l)pises, é necessária a emissão de documento pela êtutoridade vetet'inà'ia clopais cleorigem, o qual, poi sua vez, deveráser aceitojnlo país de destino,a fluem caberáatestaras cclndiçóesç o histórico de saúde do animal, bem caído o dcndimento às exigências sanitáijas do país de destino
+**Art. 9º** Em se tratando da distância entre estabelecimentos avicolas, quando da construção de um criatório de aves combatentes da raça mura, o criador deverá observar o disposto no art, 10 e incisos seguintes da Instrução Normativa n" 56/2007 do Ministério da Agricultura, Pecuária e Abastecimento - MAPA.
 
-Praçado Ccntm Cívico. 20 C tro -- CHP 69]0] -]8í) -- Boa Vista -- Roraima - Brasil. Pune(95} 4009.5S00/5SQ \l.b:-lIR na interrlet: hups:/7al.rr.lee.br/.
+**Art. 10.** Excluem-se da obrigatoriedade do registro os estabelecimentos avícolas que possuam até 1.000 (mil) aves, desde que as aves, seus produtos e subprodutos sejam destinados a comércios locais intramunicipais e municípios adjacentes, conforme Instrução Normativa n" 56/2007 do MAPA.
 
-\SS13N[Jll EIA JJ :(lIStA'r'lVA ) ES'rAI )( } r)E Rol Al?vl...\ }';ltl'll
+#### CAPÍTULO III DA POLITICA DE FISCALIZAÇÃO E TRANSPORTE
 
-ETÇUtA114A
+**Art. 11.** A fiscalização dos criatórios certificará que a criação das aves estará em consonância ao disposto nesta Lei e no Manual de Criação e Manejo - Mura - Galo de Combate.
 
-:=::'==,;'"; ãl:;T ll=:'h::::E'i=H='.::='=::.Ê: l11:i%:=p::=":::,:=,:H:l! 1- inst'ilações lJara rec.opçãodns animais çlom balcão quc comporte as mala.s de transporte; [1 - ]oca] pala funcianainctitc} dos serviços administiâtivos e de defesa sanitária aninlaJ.
+**Art. 12.** Para o transporte dessas aves, fica estabelecida a apresentação de documentação de uma Guia de Trânsito Animal - GTA, prevista no Decreto n° 5.741/2006.
 
-111- passeadüms e/ou apaJ'Lamentoilldividuais para as aves, assim como ]ocü] Para isolamento ll anamaiscnJêrnxos;
+**§ 1°** No caso do transporte dos galináceos da raça mura, cabe ao criador providenciar a seguinte documentação:
 
-IV - pcdijúvios e rodolú\ ios CJn todos os acessos da parque;
+1 - Atestado de Vacina contra as doenças de Newcastle e de Marek, devidamente emitido por um médico veterinário;
 
-V - al)aslecii»unto de áBtla e energia elétrica
+II - atestado geral sobre a saúde do animal transportado, também emitido por um médico veterinário:
 
-VI - institlitções.sanitái'iaspala u$o do público visiullte e de serviço; e
+III - Guia de Trânsito Animal - GTA.
 
-Vll - dellósito pal'q ração
+**§ 2°** O criador deverá respeitar a quantidade sugerida pelo Manual de Criação e Manejo - Mura - Galo de Combate, a qual é extremamente inferior (média de 1 a 10 aves) quando comparada à avicultura comercial.
 
-CAPITULO IV DA.S DISPOSIÇÕES FINAIS
+**§ 3°** As aves deverão ser acomodadas em caixas/maletas para transporte, cuja higienização se configura como a remoção dos excrementos e demais sujidades decorrentes da presença dos animais.
 
-Art, 14. O criador de aves da i'aça ]llura deverá estar absolutamente empenhado em assegurar o bem-l«.tar aüs anlmajs. sendo isso impmsciildí+cl ]litra a mallutenção da própi'ia criação. -- v vv-' vo""
+$ 4º No trânsito de aves entre paises, é necessária a emissão de documento pela autoridade veterinária do pais de origem, o qual, por sua vez, deverá ser aceito pelo país de destino, a quem caberá atestar as condições e o histórico de saúde do animal, bem como o atendimento às exigências sanitárias do país de destino.
 
-**Art. 15.** Esta Lei entrará em vigor na data de sua pttblicagão.
+Praça do Centro Civico, 202 - Centro - CEP 69301-380 - Boa Vista - Roraima - Brasil. Fone (95) 4009-5500/5501. ALE-RR na internet: https://al.rr.leg.br/
 
-Palácio Ant6nio AugustQ Mitlljn 3 de Outubrode 2019
+ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA
 
-Pinça do Centro Cívico. 202 -- Centro ACEP 6q30] -38a -- n Bmsi]. Pane (95) 4009-j500. sso
+•Amazonia Patrimonin dos Brasileiros\* ASCEMUL EN LECIELATNA DE RORAIMA
+
+$ 5" Na exportação do material genético, o criatório deverá ser registrado no Ministério da Agricultura, Pecuária e Abastecimento - MAPA, que realizará a devida fiscalização quanto aos aspectos sanitários, bem como a identificação genética do que será exportado, assegurando a identidade, rastreabilidade e qualidade do produto tiral.
+
+**Art. 13.** Quando do planejamento, organização e realização de uma feira ou exposição agropecuárias dos galos e galinhas de raças combatentes, o recinto deverá ser apropriado e contar com as seguintes condições:
+
+1 - instalações para recepção dos animais com balcão que comporte as malas de transporte;
+
+Il - local para funcionamento dos serviços administrativos e de defesa sanitária animal;
+
+III - passeadores c/ou apartamento individuais para as aves, assim como local para isolamento de animais enfermos;
+
+IV - pedilúvios e rodolúvios em todos os acessos do parque;
+
+V - abastecimento de água e energia elétrica;
+
+VI - instalações sanitárias para uso do público visitante e de serviço; e
+
+VII - depósito para ração.
+
+#### CAPÍTULO IV DAS DISPOSIÇÕES FINAIS
+
+**Art. 14.** O criador de aves da raça mura deverá estar absolutamente empenhado em assegurar o bem-estar dos animais, sendo isso imprescindivel para a manutenção da própria criação.
+
+**Art. 15.** Esta Lei entrará em vigor na data de sua publicação.
+
+Palácio Antônio Augusto Martins, 3 de outubro de 2019.
+
+Deputado Estadual JA SER RENIER-
+
+Presidente da Assembleia Leg/slativa do Estado de Roraima
+
+Praça do Centro Civico, 202 - Centro - CEP 69301-380 - Boa Vista - Roraima - Brasil. Fone (95) 4009-5500/5501. ALE-RR na internet: https://al.rr.leg.br/.

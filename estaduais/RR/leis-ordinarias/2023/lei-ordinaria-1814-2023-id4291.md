@@ -13,46 +13,50 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 1.814, de 13 de abril de 2023
 
-ASSEMBLEIA LEGISLATIVA DO ESTADODE RORAIMA Mll"iil lil Roraima 1 1111 Assembleia Logislatüa
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEIN'1.814,DElIDEABRILDE2023
+ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA 1 Roraima Assembieia Leglslativa - O Rator din Paro
 
-Dispõe sobre a nulidade dii nomeação ou contratação para d$tPrminados cargos e empregos públicos de pessoa condenadapor crime fexÚal contra criança ou adolescente.
+LEI N° 1.814, DE 13 DE ABRIL DE 2023
 
-Faço saber que a ASSEMBLEIA LEG]qLAT]VA DO ESTADO ])E ]iORAIMA aprovou, o Governador do Estado de Rdraima, nos termos do $ 4l' dZ)art. 43 da Constituição Estadual sancionou, e eu, Saldado Sampaio, Presidente da Assembleia Legislativa, nos termos do $ 8' do mesmo +utigo, promulgo a seguinte +ei:
+Dispõe sobre a nulidade da nomeação ou contratação para determinados cargos e empregos públicos de pessoa condenada por crime sexual contra criança ou adolescente.
 
-Art. I' E nula a nomeação ou contratação Dará cargos ou empregos públicpli de pessoa condenada por decisão judicial transitada em julgado, desde a condenação pté lcl decurso do prazo de 12 (doze) anos após o cumprimento dh pena, por:
+Faço saber que a ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA aprovou, o Governador do Estado de Roraima, nos termos do § 4° do art. 43 da Constituição Estadual sancionou, e eu, Soldado Sampaio, Presidente da Assembleia Legislativa, nos termos do § 8º do mesmo artigo, promulgo a seguinte lei:
 
-1 - crimes sexuais contra vulnerável previsto:l nos artigos 217-A e subseqqentegdo Código Penal, tais como:
+**Art. 1º** E nula a nomeação ou contratação para cargos ou empregos públicos de pessoa condenada por decisão judicial transitada em julgado, desde a condenação até o decurso do prazo de 12 (doze) anos após o cumprimento da pena, por:
+
+I - crimes sexuais contra vulnerável previstos nos artigos 217-A e subsequentes do Código Penal, tais como:
 
 a) estupro de vulnerável;
 
-b) corrupçãode menores;
+b) corrupção de menores;
 
 c) satisfação de lascívia mediante presença de criança ou adolescente;
 
-d) favorecimentoda prostituiçãoou de outlb forma de exploraçãosexual de criançaou adolescente ou de vulnerável;
+d) favorecimento da prostituição ou de outra forma de exploração sexual de criança ou adolescente ou de vulnerável;
 
-e) divulgação de cena de estupro ou de cena de estupro de vulnerável, de cepa de sexo ou de pomografia;
+e) divulgação de cena de estupro ou de cena de estupro de vulnerável, de cena de sexo ou de pornografia;
 
-11- crimes previstos nos artigos 240 e subseqt+ntes do Estatuto da Criança ç do Adolescente, que tratam da produção, venda, distribuição, aquisição e posse de pomograâlp infantil e outras condutas relacionadas à pedofilia na intemet; l
+II - crimes previstos nos artigos 240 e subsequentes do Estatuto da Criança e do Adolescente, que tratam da produção, venda, distribuição, aquisição e posse de pornografia infantil e outras condutas relacionadas à pedofilia na internet;
 
-111- outros crimes de natureza sexual contra c4anças ou adolescentes previstas na legislação.
+III - outros crimes de natureza sexual contra crianças ou adolescentes previstos na legislação.
 
-**Parágrafo único.** Os cargos e empregos públicos mencionados no caput abrangem todos aqueles da administração pública em que se t$balha com crianças e adolescentes,bem como a lotação em unidade administrativa que lhes presta atendimento, tais como creches, escolas, abrigos, clínicas e hospitais pediátricos.
+**Parágrafo único.** Os cargos e empregos públicos mencionados no caput abrangem todos aqueles da administração pública em que se trabalha com crianças e adolescentes, bem como a lotação em unidade administrativa que lhes presta atendimento, tais como creches, escolas, abrigos, clínicas e hospitais pediátricos.
 
-Art. 2' Para cumprimento do disposto nestaLqi, o órgão competente da administração pública a certidão de antecedentescriminais. #
+**Art. 2°** Para cumprimento do disposto nesta Lei, o órgão competente da administração pública deve providenciar a certidão de antecedentes criminais.
 
-Praça do Centro Cívico, 202 -- Centro -- Fone (95) 3(l23- 1395 -- Telefax (95) 3224-7777 + CEP' 69309-380 BoaVista -- Roraima-- Brasil -- ALE na Intemet:www:a!:r!.:kg:b!
+Praça do Centro Cívico, 202 - Centro - Fone (95) 3623-1395 - Telefax (95) 3224-7777 - CEP 69309-380
 
-ASSEMBLEIA LEGISLATlvh. no ESTADO DERORAÍMA l IÜt,';ll Roraima
+ASSEMBIEIA LEGISLATIVA DO ESTADO DE RORAIMA 1l Porta
 
-**Parágrafo único.** A administração pública deva guardar sigilo dos dados a qpe obtiver acesso, adotando todas as medidas necessáriaspara resguardar a privacidade da pej;soa hue é objeto da consulta.
+**Parágrafo único.** A administração pública deve guardar sigilo dos dados a que obtiver acesso, adotando todas as medidas necessárias para resguardar a privacidade da pessoa que é objeto da consulta.
 
-Art. 3' As despesasdeconentes da execullão desta Lei correrão à c lnta Ite dotações orçamentárias próprias.
+**Art. 3°** As despesas decorrentes da execução desta lei correrão à conta de dotações orçamentárias próprias.
 
-Art. 4' Esta Lei entra em vigor 180 (bento e oitenta) dias apósla data de sua publicação. l
+**Art. 4°** Esta Lei entra em vigor 180 (cento e oitenta) dias após a data de sua publicação
 
-Palácio Antânio Augusto MaNins, 13 de abril de 2023.
+Palácio Antônio Augusto Martins, 13 de abril de 2023.
 
-Praça do Centro Cívico, 202 -- Centro Fone (95) 36E3-1395 -- Telefax (95) 3224-7777 --lCEP 69309-380 Boa Vista -- Roraima -- Brasil ALE na Intemet: www.al.n.lea.br
+Presidento da Assembleia Legislativa do Estado de Roraima
+
+Praça do Centro Cívico, 202 - Centro -- Fone (95) 3623-1395 - Telefax (95) 3224-7777 - CEP 69309-380

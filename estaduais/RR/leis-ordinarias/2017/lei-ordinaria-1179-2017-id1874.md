@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 1.179, de 11 de maio de 2017
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 ASSE:Ml=jl.,l:lA LE(.}llSI,A'l'lVA ])(1) ES'rA])(1) [)E ]<(1)1tAIMA A.iilazClitia : l)ati'iinãilio (los 13t tsileii'cl .zlbSSEN'lBLEI/t LEGISLATna\ De f:ORAlf4A
 
 LEI N" 1.179,DE ll DE MAIO DE 2017

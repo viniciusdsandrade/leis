@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 670, de 02 de junho de 2008
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 GOVERNO DE RORAIMA "Amazônia: Patrimônio dos Brasileiros" LEIN° 670 DE 2 DE JUNHO DE 2008. § "Dispõe sobre aconcessão de Abono de Incentivo J aos Profissionais Estaduais da Educação Infantil, g e dá outras providências". s
 
 O GOVERNADOR DO ESTADO DE RORAIMA: Faço saber que a Assembléia Legislativa aprovou e eusanciono a seguinte Lei:

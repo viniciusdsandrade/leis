@@ -13,32 +13,44 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 1.736, de 24 de novembro de 2022
 
-Estado de Roraima Amazânia: património dos brasileiros
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI Ne 1.736, DE 24 DE NOVEMBRO DE 2022
+Estado de Roraima
 
-Institui o dia estadual em memória das vkimas da pandemia do novo coronavírus (Covid-19) no estado de Rora ima .
+"Amazônia: patrimônio dos brasileiros"
 
-O GOVERNADORDO ESTADODERORAIMA: Faço saber que a Assembleia Legislativa aprovou e eu sanciono a seguinte Lei:
+LEI Nº 1.736, DE 24 DE NOVEMBRO DE 2022.
 
-Art. lo Fica instituído, no âmbito do estado de Roraima. o dia 9 de maio como o Dia Estadual em Memória das vítimas da pandemia do novo coronavírus (Covíd-19), a ser lembrado anualmente
+Institui o dia estadual em memória das vítimas da pandemia do novo coronavírus (Covid-19) no estado de Roraima.
+
+O GOVERNADOR DO ESTADO DE RORAIMA:
+
+Faço saber que a Assembleia Legislativa aprovou e eu sanciono a seguinte Lei:
+
+**Art. 1º** Fica instituído, no âmbito do estado de Roraima, o dia 9 de maio como o Dia Estadual em Memória das vítimas da pandemia do novo coronavírus (Covid-19), a ser lembrado anualmente.
 
 **Parágrafo único.** O dia estadual mencionado neste artigo passa a integrar o Calendário Oficial do Estado de Roraima.
 
-**Art. 2o** A Bandeira Nacional será hasteada em funeral, a meio mastro, nos termos do art. 17 da Lei n. 5.700, de lo de setembro de 1971, em memória das vítimas oficiais da Covid-19 no estado de Roraíma.
+**Art. 2º** A Bandeira Nacional será hasteada em funeral, a meio mastro, nos termos do art. 17 da Lei n. 5.700, de 1º de setembro de 1971, em memória das vitimas oficiais da Covid-19 no estado de Roraima.
 
-**Art. 3o** Esta lei entrará em vigor na data da sua publicação
+**Art. 3º** Esta lei entrará em vigor na data da sua publicação.
 
-Palácio Senador Hélio Campos/RR, 24 de novembro de 2022
+Palácio Senador Hélio Campos/RR, 24 de novembro de 2022.
 
-l.assinatura eletrânica} ANTONIO DENARIUM Governador do Estado de Roraima
+(assinatura eletrônica) ANTONIO DENARIUM
 
-Documento assinado eletronicamente por Antonio Denarium, ssJ aluf B Governador do Estado de Roraima, em 24/11/2022,às 12:48 conforme Art. 5e, Xlll, ''b'', do Decreto Ne 27.971-E/2019.
+Governador do Estado de Roraima
 
-Ê d:l; j'"\l«/«êl{,. ,-$P;.3 f"j\(=/\ f'"''Ê\./':i/Í"'}8."1"} Í! !=f':!e=1 Â "Í"'iv'f"'\ ã€1'7'}4 qT {l=Í=.} 4 =ê«$e'1'} i/\Í"bÍI'!( Ê f},f'''lÍ\'lr) ?: 4
+Documento assinado eletronicamente por Antonio Denarium, sei! a
 
-A autenticidadedo documento pode ser conferida no endereço informando o código verificador 6820034 e ocódigo CRC D00EOD96.
+Governador do Estado de Roraima, em 24/11/2022, às 12:48, assinatura eletrónica
 
-13101.0003980/2022.75 6972157v2
+conforme Art. 5º, XIII, "b", do Decreto Nº 27.971-E/2019.
 
-{'"':Í\ (=F\ Í""'i\:í! Ê ;ÍÍ'''!,â"!"} /ê ê::í":$<=1 Ã "í"!vr"l M€1'F\*ll'Í eT Í1=1 4 #] '$Í't'Ê j"\!'\Í't't<lltEên/'>Í\#1'} '7€ / r'\?l ')
+€66 1401 „02000099 6
+
+A autenticidade do documento pode ser conferida no endereço https://sei.rr.gov.br/autenticar informando o código verificador 6820034 € o código CRC DO0EOD96.
+
+13101.0003980/2022.75 6972157V2
+
+loideae PACA CMUNATIERCIATIVA C07915Z {61 901 992

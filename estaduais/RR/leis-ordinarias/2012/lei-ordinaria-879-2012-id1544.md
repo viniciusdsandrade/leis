@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 879, de 13 de dezembro de 2012
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 'Amazônia: Patrimônio dos Brasileiros'
 
 LEIN° 879 DE 13 DE DEZEMBRO DE 2012.

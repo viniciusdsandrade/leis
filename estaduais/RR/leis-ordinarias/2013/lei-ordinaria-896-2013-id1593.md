@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 896, de 01 de fevereiro de 2013
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 iSS2ft£IA LEGISLPTIUH / RDBfllKfl 81-FEU-2813 15:45 889129 2/3
 
 "Amazônia: Patrimônio dos Brasileiros"

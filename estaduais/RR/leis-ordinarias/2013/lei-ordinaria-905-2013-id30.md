@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 905, de 29 de maio de 2013
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 ÍSSD&EIÍI ÜSISATUfl 29-KflI-2913 12:38 881255 W
 
 GOVERNO DE RORAIMA "Amazônia: Patrimônio dos Brasileiros"

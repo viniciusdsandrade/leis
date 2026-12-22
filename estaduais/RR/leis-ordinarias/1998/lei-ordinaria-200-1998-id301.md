@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 200, de 27 de maio de 1998
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 LEIN0 200 de 27 de maio de 1998.
 
 "Torna obrigatório ao Governo do Estado de Roraima fornecer gratuitamente os novos medicamentos de última geração para tratamento dos doentes de AIDS e portadores do HIV, e dá outras providências."

@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 190, de 23 de janeiro de 1998
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 LEIN0 190 de 23 de janeiro de 1998.
 
 "Altera dispositivos da Lei Estadual N° 153/96, de 01/10/96, que institui o Quadro de Pessoal, o Plano de Carreiras e de Cargos e Salários dos Servidores do Ministério Público do Estado de Roraima, e dá outras providências."

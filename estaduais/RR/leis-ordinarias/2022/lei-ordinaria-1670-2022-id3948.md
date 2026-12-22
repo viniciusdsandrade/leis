@@ -13,32 +13,38 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 1.670, de 26 de abril de 2022
 
-Estado de Roraima Amazânia: património dos brasileiros"
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI Ne 1.670, DE 26 DE ABRIL DE 2022
+Estado de Roraima
 
-Dispõe sobre o reconhecimento do risco da atividade e a efetiva necessidadedo porte de armas de fogo ao atirador desportivo integrante de entidade de desporto legalmente constituída,nos termos do inciso IX do artigo 6Qda Lei Federaln. l0.826, de 2003.
+"Amazônia: patrimônio dos brasileiros"
 
-O GOVERNADOR DO ESTADO DERORAIMA, Faço saber que a Assembleia Legislativa do Estado de Roraima aprovou e eu sanciono a seguinte Lei:
+LEI Nº 1.670, DE 26 DE ABRIL DE 2022.
 
-Art. le Fica reconhecido, no estado de Roraima,o risco da atividadê:ê a efetiva necessidadedo porte de armas de fogo ao atirador desportivo integrante de entidades de desporto legalmenteconstituída, nos termos do inciso IX do artigo S' da Lei Federal n. l0.826, de 2003.
+Dispõe sobre o reconhecimento do risco da atividade e a efetiva necessidade do porte de armas de fogo ao atirador desportivo integrante de entidade de desporto legalmente constituída, nos termos do inciso IX do artigo 6º da Lei Federal n. 10.826, de 2003.
 
-Art. 2e Esta lei entra em vigor na data da sua publicação
+O GOVERNADOR DO ESTADO DE RORAIMA,
 
-Palácio Senador Hélio Campos/RR, 26 de abril de 2022 d
+Faço saber que a Assembleia Legislativa do Estado Roraima aprovou e eu sanciono a seguinte Lei:
 
-=)
+**Art. 1º** Fica reconhecido, no estado de Roraima, o risco da atividade e a efetiva necessidade do porte de armas de fogo ao atirador desportivo integrante de entidades de desporto legalmente constituída, nos termos do inciso IX do artigo 6° da Lei Federal n. 10.826, de 2003.
 
-g l.assinatura eletrânica) ANTONIO DENARIUM Governador do Estado de Roraima
+**Art. 2º** Esta lei entra em vigor na data da sua publicação.
 
-üli .:,. l Documento assinadoeletronicamentepor Antonio 1 -1:=11;.i..E : Denarium, Governador do Estado de Roraima, em 26/04/2022, às ê:.:=:e!::.......! 16:23, conforme Art. 5Q,Xlll, ''b'', do Decreto Ne 27.971-E/2019.
+Palácio Senador Hélio Campos/RR, 26 de abril de 2022.
 
-1=1:iP2'L'Jy.'- l=l
+(assinatura eletrônica) ANTONIO DENARIUM
 
-A autenticidadedo documento pode ser conferida no
+Governador do Estado de Roraima
 
-W 13101.000124 5/2022.27 endereço httDs://sei.rr.gov.br/autenticar informando o código verificador 4750695 e o código CRC 681A7969.
+el: Documento assinado eletronicamente por Antonio
 
-4765715v2
+Denarium, Governador do Estado de Roraima, em 26/04/2022, às assinatura eletrônica
 
-:= jl\ f"' }\ ?'i} ;íÍ'"i#.":"l !'j !:::.ii'':=it=i /h "!"'Í\ H'! 'i :ê~'Í Í''iq /'\f'\Í"!''} '>/;K;'>Í\'1') '11-7 / ,\rq '}
+16:23, conforme Art. 5º, XIII, "b", do Decreto Nº 27.971-E/2019.
+
+A autenticidade do documento pode ser conferida no endereço https://sei.rr.gov.br/autenticar informando o código verificador 4750695 e o código CRC 681A7969.
+
+13101.0001245/2022.27 4765715v2
+
+CAPITANES ANRA70571E C 1911000 503 2x 1

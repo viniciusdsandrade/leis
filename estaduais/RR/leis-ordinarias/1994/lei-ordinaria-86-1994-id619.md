@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 86, de 30 de dezembro de 1994
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 U
 
 5 \*•\*\*
@@ -25,11 +27,11 @@ a: Cl &.-•
 
 GOVERNADOR DO ESTADO DE RORAIMA, faço saber que a Assem bléia Legislativa do Estado aprovou e eu sanciono a seguinte Lei:
 
-Art. 1Q - Ficam criados vinte Cargos em Comissão no Quadro de pessoal do Ministério Público do Estado de Roraima, na forma do Anexp a esta Lei.
+Art. 1º - Ficam criados vinte Cargos em Comissão no Quadro de pessoal do Ministério Público do Estado de Roraima, na forma do Anexp a esta Lei.
 
-**Art. 20** - As despesas decorrentes desta Lei correrão â conta das dotações orçamentárias do Ministério Público do Estado de Roraima
+**Art. 2º** - As despesas decorrentes desta Lei correrão â conta das dotações orçamentárias do Ministério Público do Estado de Roraima
 
-**Art. 30** - Esta Lei entrará em vigor na data de sua publicação
+**Art. 3º** - Esta Lei entrará em vigor na data de sua publicação
 
 Palácio Senador Hélio Campos-RR, 30 de dezembro de 1994.
 

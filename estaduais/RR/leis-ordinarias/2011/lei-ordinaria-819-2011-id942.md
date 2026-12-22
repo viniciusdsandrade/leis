@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 819, de 09 de setembro de 2011
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 : -CÍÈÍSÍSSkSsj GOVERNO DE RORAIMA 'Amazônia: Patrimônio dos Brasileiros'
 
 LEIN° Si^ DE 0^ DE SeTÉmi8A> DE 2011.

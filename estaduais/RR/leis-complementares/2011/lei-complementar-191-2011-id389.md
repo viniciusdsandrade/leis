@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 191, de 27 de dezembro de 2011
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 U110210A/11Allli151931 013182511U 4 7
 
 LEI COMPLEMENTAR N° 191 DE 27 DE DEZEMBRO DE 2011.

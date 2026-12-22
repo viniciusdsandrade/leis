@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 749, de 20 de novembro de 2009
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 GOVERNO DE RORAIMA "Amazônia: Patrimônio dos Brasileiros"
 
 LEI N° 749 DE 20 DE NOVEMBRO DE2009. g cs s "Estabelece a obrigatoriedade da realização de | exames de identificação de catarata congênita nos | recém-nascidos." § GE

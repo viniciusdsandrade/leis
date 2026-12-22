@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 21, de 25 de novembro de 1992
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 ^?
 
 LEI NO 21 DE 25 DE NOVEMBRO DE 1992
@@ -21,9 +23,9 @@ CRIA O CONSELHO ESTADUAL DE POLÍTICA AGRÍCOLA - CEPAGRI E DÃ OUTRAS PROVI DÊ
 
 O GOVERNADOR DO ESTADO DE RORAIMA, faço saber que a As sembléia Legislativa do Estado aprovou e eu sanciono a seguinte Lei:
 
-**Art. 10** - Fica criado o Conselho Estadual de Política Agrícola do Estado de Roraima, vinculado à Secretaria de Agricultura e Abastecimento.
+**Art. 1º** - Fica criado o Conselho Estadual de Política Agrícola do Estado de Roraima, vinculado à Secretaria de Agricultura e Abastecimento.
 
-**Art. 20** - Ao Conselho Estadual de Política Agrícola do Estado de Roraima compete:
+**Art. 2º** - Ao Conselho Estadual de Política Agrícola do Estado de Roraima compete:
 
 I - estimular e promover propostas de políticas agrícolas e a realização de estudos e pesquisas, sobre problemas agropecuários e de abastecimento do Estado;
 
@@ -45,7 +47,7 @@ VIII - manter intercâmbio permanente com outras en tidades congêneres para ape
 
 IX - consultar as entidades privadas para identi ficação das necessidades setoriais.
 
-Art. 3Q-0 Conselho Estadual de Política Agrícola do Estado de Roraima será presidido pelo Secretário de Agricultura e Abastecimento e integrado pelos seguintes membros:
+Art. 3º-0 Conselho Estadual de Política Agrícola do Estado de Roraima será presidido pelo Secretário de Agricultura e Abastecimento e integrado pelos seguintes membros:
 
 a) dois representantes da Secretaria de Agricultu ra e Abastecimento;
 

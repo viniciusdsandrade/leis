@@ -13,26 +13,36 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.026, de 01 de agosto de 2024
 
-01/08/2024,19:39 SEI/GRR - 13879102 - Lei Ordinária
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Estado de Roraima 'Anlazâtlia: patrimõtlio dos bt'asiLeiros" LEIN'2.026,DEI'DESGOSTO DE2024
+01/08/2024, 19:39 SEI/GRR - 13879102 - Lei Ordinária
 
-Declara as cachoeiras, grutas, cursos de água, igarapés, nascentes e corredeiras, localizadas na serra do Tepequém, município de Amajari, coma património material, histórico e cultural do estadode Roraima
+Estado de Roraima
 
-O GOVERNADOR DO ESTADO DE RORAIMA Faço saber que a Assembleia Legislativa aprovou e eu sanciono a seguinte Lei
+"Amazônia: patrimônio dos brasileiros"
 
-Art. I' Ficam declaradas as cachoeiras, grutas, cursos de água, igarapés, nascentes, corredeiras e a vila do Tepequéin, localizadas da serra do Tepequém, município de Ama;pari, como património materia[, histórico e cu]tura] do estado de Roraima.
+LEI N° 2.026, DE 1º DE AGOSTO DE 2024.
 
-Art. 2' Esta Lei entra em vigor na data de sua publicação oficial
+Declara as cachoeiras, grutas, cursos de água, igarapés, nascentes e corredeiras, localizadas na serra do Tepequém, município de Amujari, como patrimônio material, histórico e cultural do estado de Roraima.
 
-Palácio SenadorHélio Campos/RR, I' de agosto de 2024
+O GOVERNADOR DO ESTADO DE RORAIMA:
 
-(assinatut'a eletrõ.üca) ANTONIO DENARIUM Govemador do Estado de Roraima
+Faço saber que a Assembleia Legislativa aprovou e eu sanciono a seguinte Lei:
 
-Documentoassinadoeletronicamente por Antonio Denarium, Governador do Estado de Roraima, ein 01/08/2024, às 12:37, conforme Art. 5', Xlll, "b", do Decret:oN' 27.971-E/2019
+**Art. 1º** Ficam declaradas as cachoeiras, grutas, cursos de água, igarapés, nascentes, corredeiras e a vila do Tepequém, localizadas da serra do Tepequém, município de Amajari, como patrimônio material, histórico e cultural do estado de Roraima.
 
-A autenticidade do documento pode ser conferida no endereço !!Elz8:ZZscl:u:gesl:bdalllÊ!!!!catinfomlando o código veriHicador 11}827914e o código CRCB4B12BEB.
+**Art. 2°** Esta Lei entra em vigor na data de sua publicação oficial.
+
+Palácio Senador Hélio Campos/RR, 1° de agosto de 2024.
+
+(assinatura eletrônica) ANTONIO DENARIUM
+
+Governador do Estado de Roraima
+
+seil 8 Documento assinado eletronicamente por Antonio Denarium, Governador do Estado de assinatura eletronica Roraima, em 01/08/2024, às 12:37, conforme Art. 5°, XIII, "'", do Decreto N° 27.971-E/2019:
+
+A autenticidade do documento pode ser conferida no endereço https://sei.r.gov.br/autenticar informando o código verificador 13827914 e o código CRC B4B12BEB.
 
 13101.0001806/2024.50 13879102v4
 
-https ://sei. rr.gov. br/se i/controlador. php?acao:documento.i mpri mir: web&acao.origem =a rvo re.visual iza r&id.documentos 1:5288869&infrasistem . 1/1
+https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=15288869&infra\_sistem.. 1/1

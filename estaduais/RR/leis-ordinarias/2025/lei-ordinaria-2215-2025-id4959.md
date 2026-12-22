@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.215, de 06 de junho de 2025
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 @g ASSEMBLEIA LEGiSLATivA DO ESTADO nx RORAiMA li:l:il!-"'"l=..,.a LEIN'2.215,DE06DEJUNHO DE2025
 
 Estabelece a obrigatoriedade dle instalar uma placa em obras públic:as estaduais interrompidas, indicando claramente as razões da paralisação.

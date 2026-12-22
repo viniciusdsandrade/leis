@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 8, de 30 de dezembro de 1994
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 COAM° DO ESTADO DE RORAIMA
 
 LEI COMPLEMENTAR N4 008 DE 30 DE DEZEMBRO DE 1994

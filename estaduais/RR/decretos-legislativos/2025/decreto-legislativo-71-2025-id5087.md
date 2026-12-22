@@ -13,98 +13,108 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 71, de 26 de agosto de 2025
 
-9K ASSEMBLEIA LEGISLATIVA DO ESTADODE RORAIMA KIÚIgI :==UIÇE!.
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-DECRETOLEGISLATIVON.071/2025
+SSEMBL
 
-Concede a comenda Orgulho de Roraima + às pessoas que indica e: dá outras providências.
+ASSEMBLEIA LEGISLATIVA DO ESTADO DE HORARIA E Roraima Roraima Assembleia Legislativa
 
-A ASSEMBLEIA LEGISLATIVA DO ESTADODE RORAIMA flz saberqueo Plenário aprovou e eu, presidente da Assembleia Legislativa, promulgo o seguinte decreto legislativo:
+DECRETO LEGISLATIVO N. 071/2025
 
-Art. I' Fica concedida a comenda Orgulho de Roraima, criada pela Resolução n. lO, de 08 de abril de 2009, às pessoasabaixo relacionadas, pelos relevantes serviços prestados ao estado de Roraima:
+Concede a comenda Orgulho de Roraima as pessoas que indica e dá outras providências.
 
-1 - Lulas Meio Souto Maior Nogueira
+A ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA faz saber que o Plenário aprovou e eu, presidente da Assembleia Legislativa, promulgo o seguinte decreto legislativo:
 
-11- Jhennifer BalTeto Brasil;
+**Art. 1°** Fica concedida a comenda Orgulho de Roraima, criada pela Resolução n. 10, de 08 de abril de 2009, às pessoas abaixo relacionadas, pelos relevantes serviços prestados ao estado de Roraima:
 
-111- Arthur Henrique Brandão Machado;
+I - Lucas Melo Souto Maior Nogueira;
 
-IV - Liziene Alvos Guilherme Fernandes;
+II - Jhennifer Barreto Brasil; II! - Arthur Henrique Brandão Machado;
+
+IV - Liziene Alves Guilherme Fernandes;
 
 V - Ronaldo Martins dos Santos - Lobão;
 
-VI - Lulas Vinicius Monteiro Pores;
+VI - Lucas Vinicius Monteiro Peres;
 
-Vll - Manoel Joaquim Colares -- (Cocó);
+VII - Manoel Joaquim Colares - (Coco);
 
-Vlll - Marcio André Costa Silvo Pereira;
+VIII - Marcio André Costa Silva Pereira;
 
-IX - Franciscodas ChagasOliveira de Frestas;
+IX - Francisco das Chagas Oliveira de Freitas;
 
-X - Francisco RuHinode Souza-- Chiquinho Rufino;
+X - Francisco Rufino de Souza - Chiquinho Rufino;
 
-XI - Edimilson Alvas Femandes Coronel;
+XI - Edimilson Alves Fernandes - Coronel;
 
-Xll - Edilson Pereira da Silvo -- Edilson Marques
+XII - Edilson Pereira da Silva - Edilson Marques;
 
-Xlll - Elinete de Morais Silva;
+XIII - Elinete de Morais Silva;
 
 XIV - Poliana Demétrio Costa;
 
-XV - Antõnio de SouzaAmorim -- Pastor Amorim;
+XV - Antônio de Souza Amorim - Pastor Amorim;
 
-XVI - Luciano Demétrio Gomos;
+XVI - Luciano Demétrio Gomes;
 
-XVll - José Mana Cruz Tupinambá;
+XVII - José Maria Cruz Tupinambá;
 
-XVlll - Wellington Alvos de Lima Junior;
+XVIII - Wellington Alves de Lima Junior;
 
-XIX - Aquila dos Santos Moura;
+- XIX - Aquila dos Santos Moura;
 
-X - Femanda SalvaCurvina;
+XX - Fernanda Silva Curvina;
 
-XI - Fabio Rogério Gomos Corrêa;
+XXI - Fabio Rogério Gomes Corrêa;
 
-IXll - Waleria Portela da Salva;
+XXII - Waleria Portela da Silva;
 
-Xlll - Ticianna Verás Correia;
+XXIII - Ticianna Veras Correia;
 
-Praçado Centro Cívico, 202 Centro -- CEP 69301-380 Boa Vista -- Roraíma -- Brasil. Fone (95) 4009-5500/5501 ALE-RR na internet: httosl//al:g: lçg:b!/.
+ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA a Roraima Assembleia Legislativa
 
-$@@88gl ASSEMBLEIA LEGiSLATivA no ESTADO nE RORAiMA ]i.ê]!==uli:a" XXIV - Bruno Perfaz de Sales;
+XXIV - Bruno Perez de Sales;
 
 XXV - Domingos da Costa Silva (99 anos);
 
-XXVI - Francisco Rodrigues Amorim; XXVTI - Wildson Cosmo de Sousa;
+XXVI - Francisco Rodrigues Amorim;
 
-XXVlll - Raimundo Novato Araújo Martins;
+XXVII - Wildson Cosme de Sousa;
+
+XXVIII - Raimundo Nonato Araújo Martins;
 
 XXIX - Raimundo Nonato Silva dos Santos;
 
-XXX - lvaney Lama de Sonsa;
+XXX - Ivaney Lima de Sousa;
 
-XXXI - Mana Elisa da Salva;
+XXXI - Maria Elisa da Silva;
 
-XXXll - Kauã Gonçalves Santos;
+XXXII - Kauã Gonçalves Santos;
 
-XXXlll - Antõnio da Silva Atleta máster;
+XXXIII - Antônio da Silva - Atleta máster;
 
-XXXIV - Crisângela Plácido dos Santos Kika Santos;
+XXXIV - Crisângela Plácido dos Santos - Kika Santos;
 
-XXXV - Wagner SalvaFeitosa;
+XXXV - Wagner Silva Feitosa;
 
-XXXVI - Walter Vogel; XXXVll - José Fábio Martins da Sirva Fábio Martins; XXXVlll - Katlüeen Manoella Amaral da Silva;
+XXXVI - Walter Vogel;
+
+XXXVII - José Fábio Martins da Silva - Fábio Martins;
+
+XXXVIII - Kathleen Manoella Amaral da Silva;
 
 XXXIX - Banda Elos;
 
-XL - Denis Derkian ConcepçãoSalva;
+XL - Denis Derkian Conceição Silva;
 
-XLI - Maycon Marquês da Cruz
+XLI - Maycon Marques da Cruz.
 
-Art. 2' A Mesa Diretora adotará as providências necessáriasà realiza.çãode sessão para entrega da comenda constante do presente instrumento nomiativo .
+**Art. 2°** A Mesa Diretora adotará as providências necessárias à realização de sessão para entrega da comenda constante do presente instrumento normativo.
 
-Art. 3' Este decreto !egislativo entra em vigor na data de sua publicação.
+**Art. 3°** Este decreto legislativo entra em vigor na data de sua publicação.
 
-Palácio Antânio Augusto Martins, 26 de aígosto de 2025
+Palácio Antônio Augusto Martins, 26 de agosto de 2025.
 
-Praçado Centro Cívico, 202 Centro CEP 69301-380 Boa Vista Roraima -- Brasil. Fone (95) 40o9-5500/5501 ALE-RR na intemet: httt)s://al.rr.leg.br/.
+Deputado Estat nal SOLDADO SAMPAIO
+
+Presidente da Assemt leia Legislativa do Estado de Roraima

@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Emenda à Constituição nº 29, de 20 de dezembro de 2011
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 \*X '' n ASSI:NIBLLI,\LLCilSLAri\'.\L)OL:STAl)OL)LROKAlMA f " \iii.i/im»:.i l'.ilu:;i.'ii:>'ú.'-|!i.i'i!-ii'- J \*d \*••( G b
 
 A'' A Foita do Povo 1-«ÇBSt-\*-^ .'•

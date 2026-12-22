@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Delegada nº 23, de 13 de fevereiro de 2003
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 GOVERNO DE RORAIMA GtE Vt"):\,i E \ 1 }<Nom( ) Es),, ER \Hl E IR c, •
 
 LEI DELEGADA' N° 23 DE 13 DE FEVEREIRO DE 2003.

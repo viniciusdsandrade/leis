@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 3, de 07 de janeiro de 1994
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 GOVERNO DO ESTADO DE RORAIMA
 
 LEI COMPLEMENTAR N2003/94 BOA VISTA-RR, 07 de Janeiro de 1994.
@@ -23,9 +25,9 @@ O GOVERNADOR DO ESTADO DE RORAIMA: Faço saber que a Assembléia Legislativa apr
 
 TITULO I DAS DISPOSIÇÕES GERAIS CAPITULO I DA DEFINIÇÃO, DOS PRINCÍPIOS E DAS FUNÇÕES INSTITUCIONAIS
 
-**Art. 12** - O Ministério Público e- instituição permanente, essencial ã função jurisdicional do Estado, incumbindo-lhe a defesa da ordem jurídica, do regime democrãtico e dos interesses sociais e individuais indisponíveis. Parúgrafo Unica - São princípios institucionais do Ministério Público a unidade, a indivisibilidade e a independância funcional.
+**Art. 1º** - O Ministério Público e- instituição permanente, essencial ã função jurisdicional do Estado, incumbindo-lhe a defesa da ordem jurídica, do regime democrãtico e dos interesses sociais e individuais indisponíveis. Parúgrafo Unica - São princípios institucionais do Ministério Público a unidade, a indivisibilidade e a independância funcional.
 
-**Art. 29** - O Ministério Público dispõe de autonomia funcional, administrativa e financeira, cabendo-lhe, especialmente: I - praticar atos próprios de gestão;
+**Art. 2º** - O Ministério Público dispõe de autonomia funcional, administrativa e financeira, cabendo-lhe, especialmente: I - praticar atos próprios de gestão;
 
 II - praticar atos e decidir sobre a situação funcional, administrativa e financeira do pessoal ativo e inativo, dos quadros próprios da carreira e dos serviços auxiliares;
 
@@ -57,7 +59,7 @@ XIV - adquirir bens e contratar serviços, efetuando a respectiva contabilizaç�
 
 **§ 22** - Os órgãos do Ministério Público têm asseguradas instalações privativas nos edifícios das sedes administrativas e nos Fóruns, por decorrência de suas funções.
 
-**Art. 32** - A proposta orçamentária do Ministério Público contemplará:
+**Art. 3º** - A proposta orçamentária do Ministério Público contemplará:
 
 I - as despesas de custeio administrativo e operacional, inclusive com pessoal e encargos sociais; 11 - as despesas de capital, respeitados os limites de disponibilidade de recursos; 111 - dotações para atender despesas com a. criação de cari o e funções decorrentes, estritamente, da implantação de ações derivadas diretamente de suas atribuições; e
 
@@ -65,7 +67,7 @@ IV - diretrizes, objetivos, metas, planos, programas, sistemas, quadros e priori
 
 **Parágrafo único** - Os recursos correspondentes às suas dotações orçamentjrias próprias e globais, compreendidos os créditos suplementares e especiais, ser-lhe-ão entregues até o dia vinte de cada mês, sem vinculação a qualquer tipo de despesa.
 
-**Art. 42** - A fiscalização contábil, financeira, orçamentária, operacional e patrimonial do Ministério Público, quanto à legalidade, legitimidade e economicidade, aplicação de dotações e recursos próErios e renúncia de receitas, será exercida pelo Poder Legislativo, mediante controle externo e pelo sistema de controle interno, exercido pelo Colégio de Procuradores.
+**Art. 4º** - A fiscalização contábil, financeira, orçamentária, operacional e patrimonial do Ministério Público, quanto à legalidade, legitimidade e economicidade, aplicação de dotações e recursos próErios e renúncia de receitas, será exercida pelo Poder Legislativo, mediante controle externo e pelo sistema de controle interno, exercido pelo Colégio de Procuradores.
 
 CAPITULO II
 
@@ -75,7 +77,7 @@ DA ORGANIZAÇÃO DO MINISTÉRIO PÚBLICO
 
 DOS ÓRGÃOS DE ADMINISTRAÇÃO
 
-**Art. 52** - São órgãos da Administração Superior do Ministério Público:
+**Art. 5º** - São órgãos da Administração Superior do Ministério Público:
 
 I - a Procuradoria-Geral de Justiça;
 
@@ -83,7 +85,7 @@ II - o Colégio de Procuradores de Justiça; - o Conselho Superior do Ministéri
 
 IV - a Corregedoria-Geral do Ministério Público.
 
-**Art. 62** - São também órgãos de Administração do Ministério Público:
+**Art. 6º** - São também órgãos de Administração do Ministério Público:
 
 I - as Procuradorias de Justiça; e
 
@@ -93,7 +95,7 @@ II - as Promotorias de Justiça.
 
 DOS ÓRGÃOS DE EXECUÇÃO
 
-**Art. 72** - São órgãos de execução do Ministério Público:
+**Art. 7º** - São órgãos de execução do Ministério Público:
 
 I - o Procurador-Geral de Justiça;
 
@@ -107,7 +109,7 @@ IV - os Promotores de Justiça.
 
 DOS ÓRGÃOS AUXILIARES
 
-**Art. 89** - Silo órgãos auxiliares do Ministério Público: 1 - n Secretaria-Geral; 11 - o C ntro de Apoio Operacional; 111 - a ( omissão de Concurso;
+**Art. 8º** - Silo órgãos auxiliares do Ministério Público: 1 - n Secretaria-Geral; 11 - o C ntro de Apoio Operacional; 111 - a ( omissão de Concurso;
 
 IV - o Centro de Estudos e Aperfeiçoamento Funcional;
 
@@ -123,7 +125,7 @@ DOS ÓRGÃOS DE ADMINISTRAÇÃO
 
 DA PROCURADORIA-GERAL DE JUSTIÇA
 
-**Art. 99** - A Procuradoria-Geral de Justiça, órgão executivo da administração superior do Ministério Público, tem como titular o Procurador- e Geral de Justiça, nomeado pelo Governador do Estado, dentre os Procuradores de Justiça em exercício, indicados em lista tríplice, por todos os integrantes da carreira, para mandato de dois (02) anos, permitida uma recondução, observado o mesmo procedimento.
+**Art. 9º** - A Procuradoria-Geral de Justiça, órgão executivo da administração superior do Ministério Público, tem como titular o Procurador- e Geral de Justiça, nomeado pelo Governador do Estado, dentre os Procuradores de Justiça em exercício, indicados em lista tríplice, por todos os integrantes da carreira, para mandato de dois (02) anos, permitida uma recondução, observado o mesmo procedimento.
 
 **§ 19** - A eleição para Procurador-Geral de Justiça será realizada bienalmente, na primeira quinzena do mês anterior ao do término do mandato, mediante votação secreta e trinominal por todos os membros da carreira do Ministério Público do Estado de Roraima.
 

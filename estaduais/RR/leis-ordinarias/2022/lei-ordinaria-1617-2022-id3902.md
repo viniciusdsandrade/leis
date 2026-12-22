@@ -13,24 +13,26 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 1.617, de 14 de janeiro de 2022
 
-m Roraima Assembleia Legislativa -- O Poder da Pwo
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI N' 1.617, DE 14 DE JANEIRO DE 2022
+LEI N° 1.617, DE 14 DE JANEIRO DE 2022
 
-Dispõesobre a inserçãode sistemade captação e armazenamento de água da chuva nos projetos arquitetânicos das unidades escolares estaduais.
+Dispõe sobre a inserção de sistema de captação e armazenamento de água da chuva nos projetos arquitetônicos das unidades escolares estaduais.
 
-A ASSEMBLEIA LEGISLATlyA DO ESTADO DE RORAll\IA promulga
+A ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA promulga:
 
-Art. I' Nos projetos arquitetânicos para edinlcação de novas unidades escolares estaduais, será inserido sistema de captação e armazenamentode água da chuva, para fins de economia, sustentabilidade e preservação do meio ambiente.
+**Art. 1°** Nos projetos arquitetônicos para edificação de novas unidades escolares estaduais, será inserido sistema de captação e armazenamento de água da chuva, para fins de economia, sustentabilidade e preservação do meio ambiente.
 
-Art. 2' Essa água captada poderá ou não passar por tratamento, dependendo da finalidade para qualseráreutilizada.
+**Art. 2°** Essa água captada poderá ou não passar por tratamento, dependendo da finalidade para qual será reutilizada.
 
-Art. 3' As despesas resultantes da aplicação desta lei correrão por conta de dotações orçamentárias próprias, suplementadas se necessário.
+**Art. 3°** As despesas resultantes da aplicação desta lei correrão por conta de dotações orçamentárias próprias, suplementadas se necessário.
 
-Art. 4' Esta lei entra em vigor na data de sua publicação
+**Art. 4°** Esta lei entra em vigor na data de sua publicação.
 
-Palácio Antõnio Marfins, 14 dejaneiro de 2022
+Palácio Antônio Martins, 14 de janeiro de 2022.
 
-Deputado Estadual M l ' Vice-Presidente da Assembleia :lSIÍlélàiEstadadeRomima
+Deputado Estadual MARCIO SABRAL
 
-Praça do Centro Cívico, 202 Centro -- C:EP 69301-380 . Boa Vista -- Roraima -- Brasil. cone (95) 4009-5500/5501 ALE-RR na intemet: !!!!ps;//a!:r!::!çg:blZ.
+1° Vice-Presidente da Assembleia Legislativa-do Estado de Roraima
+
+Praça do Centro Cívico, 202 - Centro - CEP 69301-380 - Boa Vista - Roraima - Brasil. Fone (95) 4009-5500/5501. ALE-RR na internet: https://al.rr.leg.br/.

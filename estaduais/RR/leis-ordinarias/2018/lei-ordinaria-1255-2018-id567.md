@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 1.255, de 19 de fevereiro de 2018
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 LEI N° 1255 DE 19 DE FEVEREIRO DE 2018.
 
 "Altera os valores dos cargos dos Grupos Ocupacionais 1, II e III descritos no Anexo I do Plano de Carreira regido pela Lei n° 537, de 24 de março de 2006 e suas alterações, e dá outras providências."

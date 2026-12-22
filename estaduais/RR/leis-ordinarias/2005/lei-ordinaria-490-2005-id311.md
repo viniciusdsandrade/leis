@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 490, de 28 de março de 2005
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 LEI N° 490, DE 28 DE MARÇO DE 2005
 
 Estabelece parâmetros para negociação de dívidas resultantes de financiamentos concedidos com recursos do Fundo de Desenvolvimento Econômico e Social do Estado de Roraima - FUNDER, e dá outras providências.

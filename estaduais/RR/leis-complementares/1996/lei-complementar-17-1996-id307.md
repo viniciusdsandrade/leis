@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 17, de 17 de junho de 1996
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 E5.17.:. ALMA („ rIIVA
 
 LEI COMPLEMENTAR N° 017/96 000707 0 ri

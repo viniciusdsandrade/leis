@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 869, de 13 de novembro de 2012
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 1 fbSBSLEIfl LEGISUmUfi / RORfilIfl 13-H0U-2812 88:54 800886 1/3
 
 GOVERNO DE RORAIMA "Amazônia: Patrimônio dos Brasileiros"

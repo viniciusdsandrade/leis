@@ -13,126 +13,134 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 49, de 19 de dezembro de 2001
 
-VIAZONIA: "A■ PATRIMONIO DOS BRASILEIROS"
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-fl/9/2c5.122813724g559181EIR LESISIVI UVRORAIN REPUBLICACAO DA LEI COMPLEMENTAR N° 049, DE 19 DE DEZEMBRO DE 2001, PUBLICADA NO DIARIO OFICIAL DO ESTADO N° 237, DE 19 DE DEZEMBRO DE 2001, POR INCORREcOES.
+REPUBLICAÇÃO DA LEI COMPLEMENTAR N° 049, DE 19 DE DEZEMBRO DE 2001, PUBLICADA NO DIÁRIO OFICIAL DO ESTADO N° 231, DE 19 DE DEZEMBRO DE 2001, POR INCORREÇÕES.
 
-"Altera dispositivos da Lei Complementar n° 043, de 30 de agosto de 2001, que "autoriza o Poder Executivo a instituir a Fundacao de Educacao Superior de Roraima", e di outras providencias."
+"Altera dispositivos da Lei Complementar n° 043, de 30 de agosto de 2001, que "autoriza o Poder Executivo a instituir a Fundação de Educação Superior de Roraima", e dá outras providências."
 
-O GOVERNADOR DO ESTADO DE RORAIMA, faco saber que a Assembleia Legislativa aprovou e eu sanciono a seguinte Lei Complementar:
+O GOVERNADOR DO ESTADO DE RORAIMA, faço saber que a Assembléia Legislativa aprovou e eu sanciono a seguinte Lei Complementar:
 
-**Art. 1°** Os dispositivos a seguir, da Lei Complementar n° 043, de 30 de agosto de 2001, passam a vigorar com as seguintes redacOes:
+**Art. 1°** Os dispositivos a seguir, da Lei Complementar n° 043, de 30 de agosto de 2001, passam a vigorar com as seguintes redações:
 
-**Art. 3°** A Fundacao tera por objetivo criar e manter o Instituto Superior de Educacao de Roraima, instituicao de ensino de natureza profissional que tem por finalidade a formacao inicial, continuada e complementar para o magisterio da educacao basica, o Instituto Superior de Seguranca e Cidadania de Roraima, que tem por finalidade formar profissionais que atuarao no campo de defesa social, e outros que venha a criar, atendendo ao interesse publico."
+**Art. 3º** A Fundação terá por objetivo criar e manter o Instituto Superior de Educação de Roraima, instituição de ensino de natureza profissional que tem or finalidade a formação inicial, continuada e complementar para o magistério la educação básica, o Instituto Superior de Segurança e Cidadania de Roraima, que tem por finalidade formar profissionais que atuarão no campo de defesa social, e outros que venha a criar, atendendo ao interesse público."
 
-**Art. 7°** A Fundacao sera administrada por um Conselho Diretor, que tera a seguinte composicao:
+**Art. 7°** A Fundação será administrada por um Conselho Diretor, que terá a seguinte composição:
 
-I - seis membros titulares e dois suplentes escolhidos, uns e outros, entre pessoas de ilibada reputacao e notoria competencia, com titulacao igual ou superior a exigida para os corpos docentes do Instituto Superior de Educacao, do Instituto Superior de Seguranca e Cidadania, e de outros que a Fundacao venha a criar, e se renovara, a cada dois anos, na sua metade.
+I - seis membros titulares e dois suplentes escolhidos, uns e outros, entre pessoas de ilibada reputação e notória competência, com titulação igual ou superior à exigida para os corpos docentes do Instituto Superior de Educação, do Instituto Superior de Segurança e Cidadania, e de outros que a Fundação venha a criar, e se renovará, a cada dois anos, na sua metade.
 
-II - os Diretores do Instituto Superior de Educacao de Roraima, do Instituto Superior de Seguranca e Cidadania de Roraima e de outros que a Fundacao venha a criar, durante o tempo em que se mantiverem nessa posicao.
+II - os Diretores do Instituto Superior de Educação de Roraima, do Instituto Superior de Segurança e Cidadania de Roraima e de outros que a Fundação venha a criar, durante o tempo em que se mantiverem nessa posição.
 
-Pal6cio Senador Helio Campos - Praca do Centro Civico - Centro - Boa Vista Roraima - Brasil - CEP 69.301-380 GOVERNO DE RORAIMA Tels.: (095) 623-1663/ 623-1979/ 623-1410 - Fax: (095) 623-2410 Mcp 30/9/2002 11:37:11
+GABINETE DO GOVERNADOR Palácio Senador Hélio Campos - Praça do Centro Cívico - Centro - Boa Vista - Roraima - Brasil - CEP 69.301-380 GOVERNO DE RORAIMA Tels.: (095) 623-1663/ 623-1979/ 623-1410 - Fax: (095) 623-2410 Lanna nda ramos cuidar de mact Mcp 30/9/2002 11:37:11 •
 
-**§ 1°** O Conselho Diretor elegera, dentre os membros de que trata o inciso I do caput deste artigo, o seu Presidente.
+GOVERNO DE RORAIMA "AMAZÔNIA: PATRIMÔNIO DOS BRASILEIROS"
 
-**§ 2°** Os Diretores dos Institutos nao poderao exercer qualquer funcao, alem de Conselheiro, no Conselho Diretor.
+**§ 1º** O Conselho Diretor elegerá, dentre os membros de que trata o inciso I do caput deste artigo, o seu Presidente.
 
-**Art. 8°** Os membros do Conselho Diretor a que se refere o inciso II do caput do artigo 7° exercerao mandato por quatro anos, podendo ser reconduzidos.
+3 2° Os Diretores dos Institutos não poderão exercer qualquer função, além de Conselheiro, no Conselho Diretor.
 
-**§ 1°** Os membros do Primeiro Conselho Diretor, todos integrantes do Instituto Superior de Educacao de Roraima, serao designados por escolha do Governador, sendo a metade para periodo de quatro anos e a outra metade para o periodo de dois anos, ocasiao em que esta ultima sera substituida por integrantes do Instituto Superior de Seguranca e Cidadania de Roraima, de modo a garantir a proporcionalidade de representacao.
+**Art. 8º** Os membros do Conselho Diretor a que se refere o inciso II do caput do artigo 7° exercerão mandato por quatro anos, podendo ser reconduzidos.
 
-**§ 2°** A partir da segunda renovacao do Conselho Diretor da Fundacao, os Institutos que venham a ser criados tambem terao direito a representacao, paritaria sempre que possivel, naquele orgao colegiado.
+**§ 1°** Os membros do Primeiro Conselho Diretor, todos integrantes do Instituto Superior de Educação de Roraima, serão designados por escolha do Governador, sendo a metade para período de quatro anos e a outra metade para o período de dois anos, ocasião em que esta ultima será substituída por integrantes do Instituto Superior de Segurança e Cidadania de Roraima, de modo a garantir a proporcionalidade de representação.
 
-**§ 3°** A renovacao do Conselho Diretor far-se-a por escolha e nomeacao do Governador, dentre os nomes de uma lista triplice apresentada, para cada vaga, pelo Conselho Diretor, a qual, por sua vez, sera extraida de uma lista sextupla, proposta pelo Conselho Pedagogico de cada Instituto.
+**§ 2°** A partir da segunda renovação do Conselho Diretor da Fundação, os Institutos que venham a ser criados também terão direito a representação, paritária sempre que possível, naquele órgão colegiado.
 
-**§ 4°** O Presidente exercera mandato por dois anos, podendo ser reconduzido.
+**§ 3º** A renovação do Conselho Diretor far-se-á por escolha e nomeação do Governador, dentre os nomes de uma lista tríplice apresentada, para cada vaga, pelo Conselho Diretor, a qual, por sua vez, será extraída de uma lista sêxtupla, proposta pelo Conselho Pedagógico de cada Instituto.
 
-**Art. 9°** Os Diretores do Instituto Superior de Educacao de Roraima, do Instituto Superior de Seguranca e Cidadania e de outros que a Fundacao venha a criar, bem como seus respectivos Vices, serao escolhidos pelo Conselho Diretor dentre os nomes lista triplice apresentada, a cada dois anos, pelos Conselhos Pedagogicos dos Institutos.
+**§ 4°** O Presidente exercerá mandato por dois anos, podendo ser reconduzido.
 
-Paragrafo anico. Os Diretores dos Institutos e seus respectivos Vices poderao ser reconduzidos.
+**Art. 9°** Os Diretores do Instituto Superior de Educação de Roraima, do Instituto Superior de Segurança e Cidadania e de outros que a Fundação venha a criar, bem como seus respectivos Vices, serão escolhidos pelo Conselho Diretor dentre os nomes lista tríplice apresentada, a cada dois anos, pelos Conselhos Pedagógicos dos Institutos.
 
-**Art. 10.** Os cursos e programas do Instituto Superior de Educacao de Roraima, do Instituto Superior de Seguranca e Cidadania, e de outros que a Fundacao venha a criar observarao, na formac'ao de seus alunos:
+**Parágrafo único.** Os Diretores dos Institutos e seus respectivos Vices poderão ser reconduzidos.
 
-Palacio Senador Helio Campos - Proca do Centro Civico - Centro - Boa Vista - Roraima - Brasil - CEP 69.301-380 GOVERNO DE RORAIMA Tels.: (095) 623-1663/ 623-1979/ 623-1410 - Fax: (095) 623-2410 rasos. roa Mcp 30/9/2002 11:37:11
+**Art. 10.** Os cursos e programas do Instituto Superior de Educação de Roraima, do Instituto Superior de Segurança e Cidadania, e de outros que a Fundação venha a criar observarão, na formação de seus alunos: По
 
-I - a articulacao entre teoria e pratica,
+GABINETE DO GOVERNADOR Palácio Senador Hélio Campos - Praça do Centro Cívico - Centro - Boa Vista - Roraima - Brasil - CEP 69.301-380 GOVERNO DE RORAIMA Tels.: (095) 623-1663/ 623-1979/ 623-1410 - Fax: (095) 623-2410 Aguna ás namis cuidar de mel Мср 30/9/2002 11:37:11
 
-II — a articulacao entre areas do conhecimento ou disciplinas;
+I - a articulação entre teoria e prática;
 
-III - o aproveitamento da formacao e experiencias anteriores em instituicOes de ensino e na pratica profissional;
+Il - a articulação entre áreas do conhecimento ou disciplinas;
 
-IV - a ampliacao dos horizontes culturais e o desenvolvimento da sensibilidade para as transformacOes do mundo contemporaneo.
+III - o aproveitamento da formação e experiências anteriores em instituições de ensino e na prática profissional;
 
-**Art. 11.** As estruturas do Instituto Superior de Educacao de Roraima, do Instituto Superior de Seguranca e Cidadania, e de outros que a Fundacao venha a criar serao organizadas e definidas em seus respectivos Regimentos Gerais, a serem elaborados pelos Conselhos Pedagogicos dos respectivos Institutos e aprovados pelo Conselho Diretor da Fundacao."
+IV - a ampliação dos horizontes culturais e o desenvolvimento da sensibilidade para as transformações do mundo contemporâneo.
 
-**Art. 2°** Revogam-se as disposicOes em contrario, especialmente o art. 12 da Lei Complementar n° 043, de 30 de agosto de 2001.
+**Art. 11.** As estruturas do Instituto Superior de Educação de Roraima, do Instituto Superior de Seguidas e Cidadania, e de outros que a Fundação venha a criar serão organizadas e Pedagógicos dos respectivos Institutos e aprovados pelo Conselho Diretor da Fundação."
 
-**Art. 3°** Esta lei entrara em vigor na data de sua publicacao.
+**Art. 2°** Revogam-se as disposições em contrário, especialmente o art. 12 da Lei Complementar n° 043, de 30 de agosto de 2001.
 
-Palacio Senador Helio Campos - RR, de de 2002.
+**Art. 3°** Esta lei entrará em vigor na data de sua publicação.
 
-FRANCISCO FLAMA ORTELA Governador do Esta o de oraima
+Palácio Senador Hélio Campos - RR, de de 2002.
 
-Palacio Senador Helio Campos - Praca do Centro Civico - Centro - Boa Vista - Roraima - Brasil - CEP 69.301-380 GOVERNO DE RORNMA Tels.: (095) 623-1663/ 623-1979/ 623-1410 - Fax: (095) 623-2410 ,sejord, rotE Mcp 30/9/2002 11:37:11
+FRANCISCO FLAMARION PORTELA
 
-LEI COMPLEMENTAR N" 049 de 19 de DE EMBRO de 2001.
+Governador do Estado de Roraima
 
-"Altera dispositivos da Lei Complementar n" 043, de 30 de agosto de 2001, que "autoriza o Poder Executivo a instituir a Fundacao de Educacao Superior de Roraima", e da outras providencias."
+GABINETE DO GOVERNADOR Palácio Senador Hélio Campos - Praça do Centro Cívico - Centro - Boa Vista - Roraima - Brasil - CEP 69.301-380 GOVERNO DE RORAIMA Tels.: (095) 623-1663/ 623-1979/ 623-1410 - Fax: (095) 623-2410 Agrina nós noutos cuidar de encé 30/9/2002 11:37:11
 
-O GOVERNADOR DO ESTADO DE RORAIMA, faco saber que a Assembleia Legislativa aprovou e eu sanciono a seguinte Lei Complementar:
+LEI COMPLEMENTAR N° 049 de 19 de DEZEMBRO de 2001.
 
-**Art. 1°** Os dispositivos a seguir, da Lei Complementar n° 043, de 30 de agosto de 2001, passam a vigorar com as seguintes redacoes:
+"Altera dispositivos da Lei Complementar "° 043, de 30 de agosto de 2001, que "autoriza o Poder Executivo a instituir a Fundação de Educação Superior de Roraima", e dá outras providências."
 
-**Art. 3°** A Fundacao tera por objetivo criar e manter o Instituto Superior de Educacao de Roraima, instituicao de ensino de natureza profissional que tem por finalidade a formacao inicial, continuada e cornplementar para o magisterio da educacao basica, o Instituto Superior de Seguranca e Cidadania de Roraima, que tem por finalidade forrnar profissionais que atuarao no campo de defesa social, e outros que venha a criar, atendendo ao interesse pUblico."
+O GOVERNADOR DO ESTADO DE RORAIMA, faço saber que a Assembléia Legislativa aprovou e eu sanciono a seguinte Lei Complementar:
 
-**Art. 7°** A Fundacao sera administrada por um Conselho Diretor, que tera a seguinte composicao:
+**Art. 1°** Os dispositivos a seguir, da Lei Complementar n° 043, de 30 de agosto de 2001, passam a vigorar com as seguintes redações:
 
-I- seis membros titulares e dois suplentes escolhidos, uns e outros, entre pessoas de ilibada reputacao e notoria competencia, com titulacao igual ou superior a exigida para os corpos docentes do Instituto Superior de Educacao, do Instituto Superior de Seguranca e Cidadania, e de outros que a Fundacao venha a criar, e se renovara, a cada dois anos, na sua metade.
+. 3° A Fundação terá por objetivo criar e manter o Instituto Superior de Educação de Roraima, instituição de ensino de natureza profissional que tem por finalidade a formação inicial, continuada e complementar para o magistério da educação básica, o Instituto Superior de Segurança e Cidadania de Roraima, que tem por finalidade formar profissionais que atuarão no campo de defesa social, e outros que venha a criar, atendendo ao interesse público."
 
-II - os Diretores do Instituto Superior de Educacao de Roraima, do Instituto Superior de Seguranca e Cidadania de Roraima e de outros que a Fundacao venha a criar, durante o tempo em que se mantiverem nessa posicao.
+**Art. 7º** A Fundação será administrada por um Conselho Diretor, que terá a seguinte composição:
 
-**§ 1°** O Conselho Diretor elegera, dentre os membros de que trata o inciso I do caput deste artigo, o seu Presidente.
+1 - seis membros titulares e dois suplentes escolhidos, uns e outros, entre pessoas de ilibada reputação e notória competência, com titulação igual ou superior à exigida para os corpos docentes do Instituto Superior de Educação, do Instituto Superior de Segurança e Cidadania, e de outros que a Fundação venha a criar, e se renovará, a cada dois anos, na sua metade.
 
-**§ 2°** Os Diretores dos Institutos nao poderao exercer qualquer funcao no Conselho Diretor.
+II - os Diretores do Instituto Superior de Educação de Roraima, do Instituto Superior de Segurança e Cidadania de Roraima e de outros que a Fundação venha a criar, durante o tempo em que se mantiverem nessa posição.
 
-**Art. 8°** Os membros do Conselho Diretor a que se refere o inciso II do capul do artigo 7° exercerao mandato por quatro anos, podendo ser reconduzidos.
+**§ 1°** O Conselho Diretor elegerá, dentre os membros de que trata o inciso I do caput deste artigo, o seu Presidente
 
-GOVERNO Pal6cio Sonodor H41io Compos - Praco do Contro Civico - Contro - Boo Vista Rorairno - Brosil - CEP 69.301-380 DE RORAIMA Tels.: (095) 623-1663/ 623-1979/ 623-1410 Fax: (095) 623-2410 0 Iii&orn, E. aqul,
+**§ 2°** Os Diretores dos Institutos não poderão exercer qualquer função no Conselho Diretor.
 
-**§ 1°** Os membros do Primeiro Conselho Diretor, todos integrantes do Instituto Superior de Educacao de Roraima, serao designados por escolha do Governador, sendo a metade para periodo de quatro anos e a outra metade para periodo de dois anos, ocasiao em que esta ultima sera substituida por integrantes do Instituto Superior de Seguranca e Cidadania de Roraima, de modo a garantir a proporcionalidade de representacao.
+**Art. 8º** Os membros do Conselho Diretor a que se refere o inciso Il do caput do artigo 7° exercerão mandato por quatro anos, podendo ser reconduzidos.
 
-**§ 2°** A partir da segunda renovacao do Conselho Diretor da Fundacao, os Institutos que venham a ser criados tambem terao direito a representacao, paritaria sempre que possivel, naquele orgao colegiado.
+xixi GABINETE DO GOVERNADOR GOVERNO Palácio Senador Hélio Campos - Praça do Centro Cívico - Centro - Boa Vista - Roraima - Brusil - CEP 69.301-380 E RORAIM Tels.: (095) 623-1663/ 623-1979/ 623-1410 -Fax (095) 623-2410 Futuro e ag
 
-**§ 3°** A renovacao do Conselho Diretor far-se-a por escolha e nomeacao do Governador, dentre os nomes de uma lista triplice apresentada, para cada vaga, pelo Conselho Diretor, a qual, por sua 1/4L. vez, sera extraida de uma lista sextupla, proposta pelo Conselho Pedagogico de cada Instituto.
+**§ 1º** Os membros do Primeiro Conselho Diretor, todos integrantes do Instituto Superior de Educação de Roraima, serão designados por escolha do Governador, sendo a metade para período de quatro anos e a outra metade para período de dois anos, ocasião em que esta ultima será substituída por integrantes do Instituto Superior de Segurança e Cidadania de Roraima, de modo a garantir a proporcionalidade de representação.
 
-**§ 4°** O Presidente exercera mandato por dois anos, podendo ser reconduzido.
+**§ 2°** A partir da segunda renovação do Conselho Diretor da Fundação, os Institutos que venham a ser criados também terão direito a representação, paritária sempre que possível, naquele órgão colegiado.
 
-**Art. 9°** Os Diretores do Instituto Superior de Educacao de Roraima, do Instituto Superior de Seguranca e Cidadania e de outros que a Fundacao venha a criar, bem como seus respectivos Vices, serao escolhidos pelo Conselho Diretor dentre os nomes de uma lista triplice apresentada, a cada dois anos, pelos Conselhos Pedagogicos dos Institutos.
+**§ 3°** A renovação do Conselho Diretor far-se-á por escolha e nomeação do Governador, dentre os nomes de uma lista tríplice apresentada, para cada vaga, pelo Conselho Diretor, a qual, por sua vez, será extraída de uma lista sêxtupla, proposta pelo Conselho Pedagógico de cada Instituto.
 
-Paragrafo unico. Os Diretores dos Institutos e seus respectivos Vices poderao ser reconduzidos.
+**§ 4°** O Presidente exercerá mandato por dois anos, podendo ser reconduzido.
 
-**Art. 10.** Os cursos e programas do Instituto Superior de Educacao de Roraima, do Instituto Superior de Seguranca e Cidadania, e de outros que a Fundacao venha a criar observarao, na formacao de seus alunos:
+**Art. 9º** Os Diretores do Instituto Superior de Educação de Roraima, do Instituto Superior de Segurança e Cidadania e de outros que a Fundação venha a criar, bem como seus respectivos Vices, serão escolhidos pelo Conselho Diretor dentre os nomes de uma lista tríplice apresentada, a cada dois anos, pelos Conselhos Pedagógicos dos Institutos.
 
-I - a articulacao entre teoria e pratica;
+**Parágrafo único.** Os Diretores dos Institutos e seus respectivos Vices poderão ser reconduzidos.
 
-11 - a articulacao entre areas do conhecimento ou disciplinas;
+**Art. 10.** Os cursos e programas do Instituto Superior de Educação de Roraima, do Instituto Superior de Segurança e Cidadania, e de outros que a Fundação venha a criar observarão, na formação de seus alunos:
 
-III - o aproveitamento da formacao e experiencias anteriores em instituicOes de ensino e na pratica prolissional;
+( / I - a articulação entre teoria e prática;
 
-IV - a ampliacao dos horizontes culturais e o desenvolvimento da sensibilidade para as transformacOes do mundo contemporaneo.
+Il - a articulação entre áreas do conhecimento ou disciplinas;
 
-**Art. 11.** As estruturas do Instituto Superior de Educacao de Roraima, do Instituto Superior de Seguranca e Cidadania, e de outros que a Fundacao venha a criar serao organizadas e delinidas em seus respectivos Regimentos Gerais, a serem elaborados pelos Conselhos Pedagogicos dos respectivos Institutos e aprovados pelo Conselho Diretor da Fundacao."
+III - o aproveitamento da formação e experiências anteriores em instituições de ensino e na prática profissional;
 
-GOVERNO Palocio Senador Helio Campos - Praca do Centro Civico - Centro - Boa Vista Roraima - Brasil - CEP 69.301-380 Df RORAIMA Tels.: (095) 623-1663/ 623-1979/ 623-1410 - Fax: (095) 623-2410 a4 ourui Idry
+IV - a ampliação dos horizontes culturais e o desenvolvimento da sensibilidade para as transformações do mundo contemporâneo.
 
-**Art. 2°** Revogam-se as disposicoes em contrario, especialmente o art. 12 da Lei Complementar n° 043, de 30 de agosto de 2001.
+**Art. 11.** As estruturas do Instituto Superior de Educação de Roraima, do Instituto Superior de Segurança e Cidadania, e de outros que a Fundação venha a criar serão organizadas e definidas em seus respectivos Regimentos Gerais, a serem elaborados pelos Conselhos Pedagógicos dos respectivos Institutos e aprovados pelo Conselho Diretor da Fundação."
 
-**Art. 3°** Esta lei entrara em vigor na data de sua publicacao.
+xixi GABINETE DO GOVERNADOR GOVERNO Palácio Senador Hélio Campos - Praça do Centro Cívico - Centro - Boa Vista - Roraima - Brasil - CEP 69.301-380 E RORAIMA Tels.: (095) 623-1663/623-1979/623-1410- Fax: (095) 623-2410 > Fraterno 6 coro
 
-Palacio Senador I lelio Campos - RR, 19 de DE Z EMBRO de 2001.
+Idrv
 
-Governador do ,stado de Roraima
+**Art. 2°** Revogam-se as disposições em contrário, especialmente o art. 12 da Lei Complementar n° 043, de 30 de agosto de 2001.
 
-GOVERNO Pakicio Senador Helio Campos - Praca do Centro Civico - Centro - Boa Vista - Roraima - Brasil - CEP 69,301-380 DE RORAIMA Tels.: (095) 623-1663/ 623-1979/ 623-1410 — Fax: (095) 623-2410
+**Art. 3°** Esta lei entrará em vigor na data de sua publicação.
+
+Palácio Senador Hélio Campos - RR, 19 de DEZEMBRO de 2001.
+
+NEUDO RIBEIRO CAM Governador do Estado de Roraima
+
+(C
+
+xix\* GABINETE DO GOVERNADOR GOVERNO Palácio Senador Hélio Campos - Praça do Centro Cívico - Centro - Boa Vista - Roraima - Brasil - CEP 69.301-38( DE RORAIMA Tels.: (095) 623-1663/ 623-1979/ 623-1410 - Fax: (095) 623-241C 2 futuro в aqta
 
 Idrv

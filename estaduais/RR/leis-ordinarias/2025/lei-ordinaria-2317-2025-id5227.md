@@ -13,38 +13,90 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.317, de 31 de dezembro de 2025
 
-30/12/2S.19:15 SEI/GRR - 2Q7a2898 - Lei Ordinária
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Estado de Roraíma ':it!!tagêhia: Jllí3/71E?ama; patrimõtüo paznazafzío dos aos brü.sile#os" ora.sllelros
+30/12/25, 19:15 SEI/GRR - 20702898 - Lei Ordinária
 
-LEI N' üZ.34-r, lJE J .L DE DEZEMBB.Q DE 2ü25. Altera os anexos 1, 11 e 111da Lei n' 1.2S2, de 19 dc fevereiro de 2018 acrescentadispositivos e dá outra providências.
+Estado de Roraima
 
-0 GOXURNj\DOR DO ESTADO DE RORAlhlA Faço saber que a Assembleia Legislativa aprclvou e eu sanciona a seêluinte l,ei
+"Amazônia: patrimônio dos brasileiros"
 
-Art. I'. Os Anexos 1, íí e 111,da Lei n' 1.252, de !9 de Fevereiro de 2018, passam a vigorar com a seguintendaçãa:
+LEIN 2317, DE 31 DE DEZEMBRO DE 2025.
 
-ÂNEXOI TABELA DE PREÇOSDOS Self:WÇQSREFEliENTESAO PROCESSODE RÊGULAN2:AÇÃO FUNDIANA RUftAL
+Altera os anexos I, Il e III da Lei n° 1.252, de 19 de fevereiro de 2018. acrescenta dispositivos e dá outras providências.
 
-ITEM nÍSCKmllNAÇÂO PREÇOíjR$)UFERRI ! Custas regulares da processo de regularização fundiária rural l UFER.Rx Módulos l UFERli. x [(S3.0,98)+ 2 Vistoria "ín loco" pararegularizaçãofilndiária viral 0,0Q3Km-H,G03Ha) l UFEN{ x [(S.0,98)'F 3 Demweaçãa/gml.mfbünéiaúeilta 0,003Km+0,0Q9}ia) l UFER]R.x [(S.0,98»' 4 Vistoria para levantamento de cláusulas resolutivas do tíüllo rufai 0.003Km-P0,Qa6Ha) 5 Emissão de Autorização de Ocupação de Imóvel Rural 5% do valor 6tna!do (V'j'Nt)4 6 omissão d$ 2' via de Autorização de Ocupação de Imóvel Ruma B.Oe; UFERK Emissãodc 2' via deTítulo Definitivo de imóvel Rural
+O GOVERNADOR DO ESTADO DE RORAIMA:
 
-ÀNEXQll T)\BELA DE PREÇOSDOS SERVIÇOSREFEIUNTE$ AO PROCESSODE REGULAM:CAÇÃOFUNDIÁRIA
+Faço saber que a Assembleia Legislativa aprovou e eu sanciono a seguinte Lei:
 
-30/12/25.19:15 $giíGRR- 207a2898- Lei Qrdináda
+**Art. 1°.** Os Anexos I, II e III, da Lei n° 1.252, de 19 de fevereiro de 2018, passam a vigorar com a seguinte redação:
 
-TABELA DE PREÇOS DOS DEheNS SE}WIÇOS PRESTADOS
+"[.]
 
-DISCRIMINAÇÃO \ALAR (R$) } Ct$enüiàmenlg:!!Wg B,5t#EliR 2 Credmcíamenta ere11avação deART- PJ LUFERR 3 Pesquisa dacumentql . ........... Q,Q5UFEltR 4 0.22Ut'El<X Coasdla formal dç.yglor de tona . .
+## ANEXO I
 
-D.}UFEKK DesarquivamentQdç Qlg!!!sç? :: ::: . $ TermoAditi\o/Retincação. : : : ::.:. 0,22UFERR 0.30UFERK 7 Certidão deInteiroTeP11 ... 8 0.2Q UFElqR Atestado de cadeia pof;sPllgg! .. ; :: ., 9 Transíamiaçêgdlplgllg!.!o de alienação nãg onerosa em onerosa 0,22 UFElIR Q.COG6UFERR/CHz Confecção ç ]leploç$!çêg q$ mapas e; d?sçnbg: :. : ,,,,.,.. 0.09UFgRR Reanálise4çpçç?!.!Éç!!Kg!............ ::. .. 1UFERR -- Unidade Fiscal do Estado de Roraima.
+TABELA DE PREÇOS DOS SERVIÇOS REFERENTES AO PROCESSO DE REGULARIZAÇÃO FUNDIÁRIA RURAL
 
-2Para üns de cálculo serão consideradas 500 ha cama um módulo fisga!.
+| ITEM | DISCRIMINAÇÃO | PREÇO (RS) UFERR' |
+|---|---|---|
+| 1 | Custas regulares do processo de regularização fundiária rural | 1 UFERR × Módulo? |
+|  |  | 1 UPERR × [(S3.0,98)+ |
+| 2 | Vistoria "in loco" para regularização fundiária rural | 0,003Km+0,003Ha) |
+|  |  | 1 UFERR × [(S.0,98)+ |
+| 3 | Demarcação/georreferenciamento | 0,003Km+0,009Ha) |
+|  |  | 1 UFERR x [(S.0,98)+ |
+| 4 | Vistoria para levantamento de cláusulas resolutivas do título rural | 0,003Km+0,006Ha) |
+| 5 | Emissão de Autorização de Ocupação de Imóvel Rural | 5% do valor final do (VTNt)* |
+|  | Emissão de 2ª via de Autorização de Ocupação de Imóvel Rural | 0,06 UFERR |
+| 7 | Emissão de 2ª via de Título Definitivo de Imóvel Rural | 0,1 UFERR |
 
-3 A sigla "S" diz respeito à quantidade de servidores que realizarão a ação." (NR)
+## ANEXO II
 
-Art. 2' A prod\lçãode eleitas da presenteLei oconeráapósdecoETidos 90 (noventa)dias da data desua publicação.
+TABELA DE PREÇOS DOS SERVIÇOS REFERENTES AO PROCESSO DE REGULARIZAÇÃO FUNDIÁRIA URBANA
 
-Art. 3'. Esta Lei enh-aem vigor na data de $ua publicação
+| ITEM | DISCRIMINAÇÃO | PREÇO (RS) UFERR' |
+|---|---|---|
+| 1 | Custas regulares do processo de regularização fundiária urbana | IUFERR |
+|  |  | 1 UFERRx (Sx0,53)+ |
+|  | Vistoria "in loco" para regularização fundiária rural | 0,003xKm+0,003xm?) |
+|  |  | 1 UFERRX[(Sx0,36)+ |
+| 3 | Vistoria para liberação de cláusulas resolutivas do título urbano | 0,003xKm+0,003xm?] |
+| 4 | Emissão de Autorização de Ocupação de Imóvel Urbano | 5% do valor final do TD* |
+|  | Emissão de 2ª via de Autorização de Ocupação de Imóvel Urbano | 0,06 UFERR |
+|  | Emissão de 2ª via de Título Definitivo de Imóvel Urbano | 0,1 UBERL |
 
-Palácio Senador
+## ANEXO III
 
-ANTONIODENA}UUBÍ Gavemadoi do Estado de Roraima
+| 30/12/25, 19:15 | SEI/GRR - 20702898 - Lei Ordinária |  |
+|---|---|---|
+|  | TABELA DE PREÇOS DOS DEMAIS SERVIÇOS PRESTADOS |  |
+| ITEM | DISCRIMINAÇAO | VALOR (RS) |
+| 1 | Credenciamento e renovação de ART profissional PF | 0,5 UFERR |
+| 2 | Credenciamento e renovação de ART - PJ | 1 UFERR |
+|  | Pesquisa documental | 0,05 UFERR |
+| 4 | Consulta formal de valor de terra | 0,22 UFERR |
+|  | Desarquivamento de processo | 0,1 UFERR |
+|  | Termo Aditivo/Retificação | 0,22 UFERR |
+| 7 | Certidão de Inteiro Teor | 0,30 UFERR |
+|  | Atestado de cadeia possessória | 0,20 UFERR |
+|  | Transformação de processo de alienação não onerosa em onerosa | 0,22 UFERR |
+| 10 | Confecção e reprodução de mapas e desenhos | 0,0006 UFERR/cm? |
+|  | Reanálise de peças técnicas | 0,09 UFERR |
+
+' UFERR - Unidade Fiscal do Estado de Roraima. 2 Para fins de cálculo serão considerados 500 ha como um módulo fiscal. 3 A sigla "S" diz respeito à quantidade de servidores que realizarão a ação." (NR)
+
+**Art. 2º** A produção de efeitos da presente Lei ocorrerá após decorridos 90 (noventa) dias da data de sua publicação.
+
+**Art. 3°.** Esta Lei entra em vigor na data de sua publicação.
+
+Palácio Senador Hélio Campos/RR 34 de dezembro de 2025.
+
+(assinatura eletrônica)
+
+ANTONIO DENARIUM
+
+Governador do Estado de Roraima
+
+18301.009286/2025.26 20702898v3
+
+https://ssisov.brisei/controlador phoPacao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=22648529@infra\_sistem.

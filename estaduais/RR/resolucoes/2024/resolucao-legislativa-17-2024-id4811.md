@@ -13,117 +13,153 @@ baixado_em: 2026-10-15
 ---
 # Resolução Legislativa nº 17, de 18 de dezembro de 2024
 
-i1l. Assembleia Legislativa do Estado de Roraima IÍI.;il E==bieia:,gi;"í«
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-RESOLUÇÃO LEGISLATIVA N' 017/2024
+Assembleia Legislativa do Estado de Roraima Assembleia Legislativ
 
-Dispõesobre a criaçãodo Instituto de Documentação, Acervo e Meünória do Poder Legislativo Roraimense -- IDEM, e dá outras providências.
+RESOLUÇÃO LEGISLATIVA N° 017/2024
 
-A ASSEMBLEIA LEGISLATIVA DE RORAIMA, faz saberque o I'lenário aprovou e eu, presidente da Assembleia Legislativa, promulgo a seguinte resolução legislativa: CAPITtJLOI DASDISPOSIÇOESGERAIS
+Dispõe sobre a criação do Instituto de Documentação, Acervo e Memória do Poder Legislativo Roraimense - IDAM, e dá outras providências.
 
-Art. I' Fica instituído o Instituto de Documentação,Acervo e Memória do Poder Legislativo Roraimense IDAM, órgão vinculado à presidência da Assembleia Legislativa do Estado de Roraima.
+A ASSEMBLEIA LEGISLATIVA DE RORAIMA, faz saber que o Plenário aprovou e eu, presidente da Assembleia Legislativa, promulgo a seguinte resolução legislativa:
 
-**Parágrafo único.** Competirá ao IDAM abrigar, reunir, preservar, geren-;iar e divulgar o acervo histórico e contemporâneo -- documental, bibliográfico, iconográfico e :rnultimeios -- do Poder Legislativo roraimense, promovendo ações voltadas à preservação da memória e cultura política da Assembleia Legislativa do Estado de Roraima e outros temas de r-3levânciapara a sociedade. CAPITULOll DOS OB.ETIVOS
+#### CAPÍTULO I DAS DISPOSIÇÕES GERAIS
 
-Art. 2' São objetivos do Instituto de Documentação,Acervo e Memória do Poder Legislativo Roraimense: 1 - resgatar e preservar a memória institucional da Assembleia Legislat:lva do Estado de Roraima; 11- promover o acessoà história e à atuaçãodo ParlamentoRorairnensee de seus parlamentares desde 199 1 até os dias atuais; 111- fomentar o sentimento de pertencimento e identidadejunto à sociedade;
+**Art. 1º** Fica instituído o Instituto de Documentação, Acervo e Memória do Poder Legislativo Roraimense - IDAM, órgão vinculado à presidência da Assembleia Legislativa do Estado de Roraima.
 
-IV - oferecer à sociedade meios de reflexão e discussão sobre a memória, história e cultura política do estado e outros temas de relevância cultural, artística e cientítRtca;
+**Parágrafo único.** Competirá ao IDAM abrigar, reunir, preservar, gerenciar e divulgar o acervo histórico e contemporâneo - documental, bibliográfico, iconográfico e multimeios - do Poder Legislativo roraimense, promovendo ações voltadas à preservação da memória e cultura
 
-V - criar a biblioteca do Poder Legislativo enquantoespaçode ages.se ao público e fonte de pesquisa para parlamentares e servidores, com a finalidade de assessorar as atividades;
+poria de Assemblicia Logistiliva do Estado it Roraina e outros temas de relevaruia para a
 
-VI - criar o Memorial e Museu do PoderLegislativo Estadual.
+#### CAPÍTULO II DOS OBJETIVOS
 
-CAPITULOlll DASATIVIDADES
+**Art. 2º** São objetivos do Instituto de Documentação, Acervo e Memória do Poder Legislativo Roraimense:
 
-Praça do Centro Cívico ng 202 - Centro -CEP 69.309-380 Boa Vista -- Roraima -- Brasil -- ALE na Internet: www:pl:ll:lpg:br
+I - resgatar e preservar a memória institucional da Assembleia Legislativa do Estado de Roraima;
 
-i$1. Assembleia Legislativa do Estado de Roraima IÍI .;il!::TIP l,g:utiv
+II - promover o acesso à história e à atuação do Parlamento Rorairense e de seus parlamentares desde 1991 até os dias atuais;
 
-Art. 3' As atividades do Instituto de Documentação,Acervo e Memória do Poder Legislativo Roraimense são pautadasem quatro eixos, cujas atribuições serão: 1 - documentaçãoe informação:
+III - fomentar o sentimento de pertencimento e identidade junto à sociedade;
 
-a) resgatara história, a atuaçãopolítica e legislativa do parlamentororaimensee dos parlamentares desde 1991 aos dias anuais;
+IV - oferecer à sociedade meios de reflexão e discussão sobre a memória, história e cultura política do estado e outros temas de relevância cultural, artística e científica;
 
-b) restaurar, conservar, identiülcar e organizar informações, documento:s,livros, objetos históricos e obras de artes relacionadas à Assemb]eia Legis]ativa do Estado de ]lloraima;
+V - criar a biblioteca do Poder Legislativo enquanto espaço de acesso ao público e fonte de pesquisa para parlamentares e servidores, com a finalidade de assessorar as atividades;
 
-c) executar o processo técnico da colação de memória, incluindo análise, indexação e organização das publicações e outros materiais;
+VI - criar o Memorial e Museu do Poder Legislativo Estadual.
 
-d) disponibilizar dados do Acervo e Mlemória do Poder Legislativo Roraimenseem fomiato impressoe digital (site institucional), acessíveispara estudantes,pe:squisadores eo público em geral;
+#### CAPÍTULO III DAS ATIVIDADES
 
-e) atualizar publicações, concepção e execução de estudos e pesquisas relativos à memória política institucional e cultural da CasaLegislativa e outros temas de relevância para a sociedade;
+Assembleia Legislativa do Estado de Roraima -il Roraima Assembleia Legislativi
 
-f) responsabiliza-sepela manutençãoe pelo ítlncionamentodo Acervo e Memória do PoderLegislativo Roraimense;
+**Art. 3º** As atividades do Instituto de Documentação, Acervo e Memória do Poder Legislativo Roraimense são pautadas em quatro eixos, cujas atribuições serão:
 
-g) promover o intercâmbio com outros centros de documentaçãoe outras instituições similares em nível estadual, nacional e internacional. 11- biblioteca:
+1 - documentação e informação:
 
-a) criar e manter uma biblioteca do Acervo e Memória do Poder Legislativo Roraimense, voltada à consulta por parlamentares, servidores, estudantes, pesquisadores e público em geral
+a) resgatar a história, a atuação política e legislativa do parlamento roraimense e dos parlamentares desde 1991 aos dias atuais;
+
+b) restaurar, conservar, identificar e organizar informações, documentos, livros, objetos históricos e obras de artes relacionadas à Assembleia Legislativa do Estado de Roraima;
+
+c) executar o processo técnico da coleção de memória, incluindo análise, indexação e organização das publicações e outros materiais;
+
+d) disponibilizar dados do Acervo e Memória do Poder Legislativo Roraimense em formato impresso e digital (site institucional), acessíveis para estudantes, pesquisadores e o público em geral;
+
+e) atualizar publicações, concepção e execução de estudos e pesquisas relativos à memória política institucional e cultural da Casa Legislativa e outros temas de relevância para a sociedade;
+
+f) responsabiliza-se pela manutenção e pelo funcionamento do Acervo e Memória do Poder Legislativo Roraimense;
+
+g) promover o intercâmbio com outros centros de documentação e outras instituições similares em nível estadual, nacional e internacional.
+
+II - biblioteca:
+
+a) criar e manter uma biblioteca do Acervo e Memória do Poder Legislativo Roraimense, voltada à consulta por parlamentares, servidores, estudantes, pesquisadores e público em geral.
 
 b) gerenciar o controle de circulação dos itens do acervo;
 
-c) garantir adequada utilização e manutenção do espaço flísico;
+c) garantir adequada utilização e manutenção do espaço físico;
 
-d) assegurarintegridade do material, fomecendo cópias de documentos e publicações;
+d) assegurar integridade do material, fornecendo cópias de documentos e publicações;
 
-e) promover o desenvolvimento do acervo bibliográÊlco em formatos inllpresso e digital; í) edição e produções de livros, revistas e anuários; produzir livros, revistas e anuários que abordam os aspectoshistóricos e do processo legislativo, além de outros temas de interesse cientíHlco, artístico e cultural da população roraimense;
+e) promover o desenvolvimento do acervo bibliográfico em formatos impresso e digital;
 
-g) visitas guiadas: Realizar visitas guiadas para estudantesdas escolaspúblicas e privadas da capital e do interior, com foco no fundamental (acima de 9 anos) e lbédio;
+f) edição e produções de livros, revistas e anuários; produzir livros, revistas e anuários que abordem os aspectos históricos e do processo legislativo, além de outros temas de interesse científico, artístico e cultural da população roraimense;
 
-h) as visitas podem ser agendadaspor meio do oílício enviado por e-mail ou entregue pessoalmente; e
+g) visitas guiadas: Realizar visitas guiadas para estudantes das escolas públicas e privadas da capital e do interior, com foco no fundamental (acima de 9 anos) e médio;
 
-i) oferecer oportunidades de aprendizado sobre as publicações e a:; exposições do Acervo e Memória do Poder Legislativo Roraimense,bem como os papéis, a rotina parlamentar, as ftlnções e a história da Assembleia Legislativa do Estado de Roraima e o trabalho desenvolvido pelos profissionais do Legislativo, Cerimonial e da Comunicação. 111- realização de eventos e exposições:
+h) as visitas podem ser agendadas por meio do ofício enviado por e-mail ou entregue pessoalmente; e
 
-Praça do Centro Cívico n9 202 -- Centro --CEP69.309-380 Boa Vista -- Roraima -- Brasil -- ALE na Internet: www.al.rr.leg.br
+i) oferecer oportunidades de aprendizado sobre as publicações e as exposições do Acervo e Memória do Poder Legislativo Roraimense, bem como os papéis, a rotina parlamentar, as funções e a história da Assembleia Legislativa do Estado de Roraima e o trabalho desenvolvido pelos profissionais do Legislativo, Cerimonial e da Comunicação.
 
-igK. Assembleia Legislativa do Estado de Roraima IÍI.iil !;....bebi,gí:,.M
+III - realização de eventos e exposições:
 
-a) promover exposições e eventos culturais voltados para os servidclrese o público externo sobre a história e a atuação da Assembleia Legislativa do Estado de Roraima, além da trajetória dos parlamentares. Ainda abordar temas de caráter científico, cultural e artístico;
+Assembleia Legislativa do Estado de Roraima Mail Roraima Assembleia Legislative
 
-b) as atividades do Acervo e Memória do Poder Legislativo Roraimense serão realizadasno Espaço Mana Luiza Vieira Campos, no prédio do Poder Legislati'ro.
+a) promover exposições e eventos culturais voltados para os servidores e o público externo sobre a história e a atuação da Assembleia Legislativa do Estado de Roraima, além da trajetória dos parlamentares. Ainda abordar temas de caráter científico, cultural e artístico;
+
+b) as atividades do Acervo e Memória do Poder Legislativo Roraimense serão realizadas no Espaço Maria Luiza Vieira Campos, no prédio do Poder Legislativo.
 
 IV - Projetos Especiais:
 
-a) os projetos serão realizados em parceria a Superintendência de Comunicação, com as câmarasmunicipais, unidades de ensino e outras instituições, por meio de parceria, com a assinatura de acordos de cooperação;
+a) os projetos serão realizados em parceria a Superintendência de Comunicação, com as câmaras municipais, unidades de ensino e outras instituições, por meio de parceria, com a assinatura de acordos de cooperação;
 
-b) o objetivo do prometoé fortalecer a preservaçãoda memória, cultura e história do Poder Legislativo e do estado, ao mesmo tempo, a democratizaçãodo acesso ao processo legislativo, contribuindo para os sentimentos de pertencimento e identidade;
+b) o objetivo do projeto é fortalecer a preservação da memória, cultura e história do Poder Legislativo e do estado, ao mesmo tempo, a democratização do acesso ao processo legislativo, contribuindo para os sentimentos de pertencimento e identidade;
 
-c) compete ao Instituto de Documentação,Acervo e Memória do Poder Legislativo roraimense os custos operacionais, logística, montagem das exposições e dix'ulgação (folder, banner e imprensa), em parceria com a Superintendência de Comunicação;
+c) compete ao Instituto de Documentação, Acervo e Memória do Poder Legislativo roraimense os custos operacionais, logística, montagem das exposições e divulgação (folder, banner e imprensa), em parceria com a Superintendência de Comunicação;
 
-d) o referido projeto configura-secomo uma oportunidadede ante:llração do Poder Legislativo, os demais poderese, principalmente,os moradoresda capital 3 do interior do estado.
+d) o referido projeto configura-se como uma oportunidade de integração do Poder Legislativo, os demais poderes e, principalmente, os moradores da capital e do interior do estado.
 
-Art. 4' O eixo Projetos Especiais contemplará os seguintes proUetos: 1 - projeto Memória Itinerante que visa levar as publicações e as exposiç)ões do Acervo e Memória do Poder Legislativo Roraimense a todas as populações dos municípios do estado; 11 - projeto Encontrocom a Cidadaniatem por objetivo viabilizar o trabalho de construção da cidadania junto à sociedade roraimense e à comunidade estudantil por meio de eventos e palestras em escolas e associações; 111- projeto Nossa História tem por objetivo levar em fomiato de expo:;ição itinerante a história de todas as legislaturasdo Poder Legislativo de Roraima, a expo:liçãodos hinos, bandeiras e brasão dos municípios roraimenses, apresentandoà sociedadeos símbolos oficiais, escolhido por meio de concurso público realizado pela Assembleia Legislativa do Estado de Roraima CAPITULOIV DAESTRUTURAORGANIZACIONAL
+**Art. 4°** O eixo Projetos Especiais contemplará os seguintes projetos:
 
-Art. 5' O Instituto será constituído por um Conselho Consultivo, uma S.uperintendência, uma Diretoria-Geral e duas Gerênciascomo parte da estrutura da Presidênci;ada Assembleia Legislativa do Estado de Roraima.
+1 - projeto Memória Itinerante que visa levar as publicações e as exposições do Acervo e Memória do Poder Legislativo Roraimense a todas as populações dos municípios do estado;
+
+Il - projeto Encontro com a Cidadania tem por objetivo viabilizar o trabalho de construção da cidadania junto à sociedade roraimense e à comunidade estudantil por meio de eventos e palestras em escolas e associações;
+
+I - projeto Nossa História tem por objetivo levar em formato de exposição itinerante a história de todas as legislaturas do Poder Legislativo de Roraima, a exposição dos hinos, bandeiras e brasão dos municípios roraimenses, apresentando à sociedade os símbolos oficiais, escolhido por meio de concurso público realizado pela Assembleia Legislativa do Estado de Roraima.
+
+#### CAPÍTULO IV
+
+DA ESTRUTURA ORGANIZACIONAL
+
+**Art. 5°** O Instituto será constituído por um Conselho Consultivo, uma Superintendência, uma Diretoria-Geral e duas Gerências como parte da estrutura da Presidência da Assembleia Legislativa do Estado de Roraima.
 
 ##### Seção l Da Presidência
 
-Art. 6' O Instituto serápresidido pelo próprio presidenteda Assembleia Legislativa do Estado de Roraima.
+**Art. 6°** O Instituto será presidido pelo próprio presidente da Assembleia Legislativa do Estado de Roraima.
 
-Art. 7' Competirá ao presidente:
+**Art. 7°** Competirá ao presidente:
 
-Praçado Centro Cívico ng 202 - Centro --CEP69.309-380 Boa Vista - Roraima - Brasil --ALE na Internet: www.al.rr.leg.br
+Assembleia Legislativa do Estado de Roraima =1l Roraima Assembleia Legislativa
 
-9X Assembleia Legislativa do Estado de Roraima ÍÍI.;il e==w :,gi:«ü'
+I - representar a instituição, tanto judicialmente como extrajudicialmente;
 
-1 - representara instituição, tanto judicialmente como extrajudicialmente; 11- cumprir e fazer cumprir as normas e regimentos internos; lIT - convocar e presidir as reuniões da diretoria;
+II - cumprir e fazer cumprir as normas e regimentos internos;
+
+III - convocar e presidir as reuniões da diretoria;
 
 IV - dirigir e supervisionar as atividades da instituição;
 
-V - definir objetivos e realizar um planeamento;
+V - definir objetivos e realizar um planejamento;
 
-VI - expedir o Regimento Intimo;
+VI - expedir o Regimento Interno;
 
-Vll - articular-se com entidades estaduais, nacionais e internacionais:. a Him de obter cooperação de qualquernatureza; Vlll - Hlrmar convênios, contratos e acordos;
+VII - articular-se com entidades estaduais, nacionais e internacionais, a fim de obter cooperação de qualquer natureza;
+
+VIII - firmar convênios, contratos e acordos;
 
 IX - convocar o Conselho Consultivo;
 
-X - garantir o bom desempenhoda instituição.
+X - garantir o bom desempenho da instituição.
 
-##### Seção ll Do Conselho Consultivo
+##### Seção II Do Conselho Consultivo
 
-Art. 8' O Conselho Consultivo, com caráter de suporte, formado por um grupo de proHlssionais que orientará a diretoria, não possuirá poderes para deliberar.
+**Art. 8º** O Conselho Consultivo, com caráter de suporte, formado por um grupo de profissionais que orientará a diretoria, não possuirá poderes para deliberar.
 
-Art. 9' O Conselho Consultivo será composto pelos seguintes membros;: 1 - Presidente;
+**Art. 9°** O Conselho Consultivo será composto pelos seguintes membros:
 
-ll - I' Secretário; 111- Superintendente-geral;
+I - Presidente;
+
+II - 1° Secretário;
+
+III - Superintendente-geral;
 
 IV - Superintendente do Instituto;
 
@@ -131,7 +167,9 @@ V - Superintendente de Comunicação;
 
 VI - Superintendente Legislativo;
 
-Vll - Superintendente de Programas Especiais; VllT - Procuradoria Jurídica;
+VII - Superintendente de Programas Especiais;
+
+VIII - Procuradoria Jurídica;
 
 IX - Academia Roraimense de Letras;
 
@@ -139,66 +177,128 @@ X - Membro do Conselho de Educação;
 
 XI - Membro do Conselho de Cultura;
 
-Xll - parcerias com os demais órgãos públicos e colaboradoresda sociedade com notório saber nas áreas a ser consultado.
+XII - parcerias com os demais órgãos públicos e colaboradores da sociedade com notório saber nas áreas a ser consultado.
 
 **Parágrafo único.** O Conselho Consultivo poderá contar com a participação de membros da Mesa Diretora.
 
-**Art. 10.** 0 Conselho Consultivo se reunirá quando for convocado pelo presidente do Instituto ou por requerimentoda maioria dos seusmembros.
+**Art. 10.** O Conselho Consultivo se reunirá quando for convocado pelo presidente do Instituto ou por requerimento da maioria dos seus membros.
 
-**Art. 11.** 0 Conselho Consultivo tem como atribuições: 1 - avaliar registros de bens culturais de natureza imaterial, histórico e cultural; 11- opinar sobre a produção pesquisas, exposições e tombamentos d-ebens culturais e históricos do Poder Legislativo; 111- debater outras questões relevantes apresentadas pelo presidente do Instituto.
+**Art. 11.** O Conselho Consultivo tem como atribuições:
 
-Praça do Centro Cívico n9 202 - Centro --CEP69.309-380 Boa Vista - Roraima - Brasil - ALE na Internet: www:a!:rlleg.b!
+I - avaliar registros de bens culturais de natureza imaterial, histórico e cultural;
 
-9K Assembleia Legislativa do Estado de Roraima IÍI.;il !==bleia:,gí:atiw
+II - opinar sobre a produção pesquisas, exposições e tombamentos de bens culturais e históricos do Poder Legislativo;
 
-##### Seção lll Da Superintendênciado Instituto
+III - debater outras questões relevantes apresentadas pelo presidente do Instituto.
 
-**Art. 12.** Competirá à Superintendência do Instituto: 1 - representar o Instituto em qualquer situação perante a administração da Assembleia Legislativa ou em outras instituições; 11- responder por todas as questõesadministrativas do Instituto; 111- planear, coordenar e orientar e supervisionar as atividades especíHu;as do Instituto;
+Assembleia Legislativa do Estado de Roraima Mail Roraima Assembleia Legislativ
 
-IV - garantir o bom desempenhoda instituição.
+##### Seção III Da Superintendência do Instituto
+
+**Art. 12.** Competirá à Superintendência do Instituto:
+
+I - representar o Instituto em qualquer situação perante a administração da Assembleia Legislativa ou em outras instituições;
+
+II - responder por todas as questões administrativas do Instituto;
+
+III - planejar, coordenar e orientar e supervisionar as atividades específicas do Instituto;
+
+IV - garantir o bom desempenho da instituição.
 
 ##### Seção IV Da Diretoria-Geral
 
-**Art. 13.** Competirá à Diretoria-Geral: 1 - responsabilizar-se por todas as questões administrativas do Instituto; 11 - realizar o planejamento, a organização e a implementação de todas as atividades afins à sua área de atuação do instituto; ITI - prestar orientação a outros profissionais em assuntosde sua área de atuação.
+**Art. 13.** Competirá à Diretoria-Geral:
 
-##### Seção V Da AssessoriaTécnica Especializada
+I - responsabilizar-se por todas as questões administrativas do Instituto;
 
-**Art. 14.** Competirá ao Assessor técnico especializado: 1 - supervisionar e avaliar a execuçãodas atividades da Superintendência Instituto; 11- planear, desenvolver e acompanhartreinamentos, palestras e eventos; e 111- realizar atividades de consultoria intima, emitir pareceres, informações e outros documentos relativos à sua competência.
+II - realizar o planejamento, a organização e a implementação de todas as atividades afins à sua área de atuação do Instituto;
 
-##### Seção VI Da Coordenação e Gerência-Geral de Documentação e Infklrmação
+III - prestar orientação a outros profissionais em assuntos de sua área de atuação.
 
-**Art. 15.** Competirá à Coordenaçãode Documentação e Infomiação: 1 - organizar a documentaçãoda instituição com foco em descarteou aprimoramento nas técnicas operacionais na transparência do fiincionamento público; 11- separar o que é memorial e de uso documental permanenteou para arquivamento; 111- otimizar espaço com a recolocação de itens e documentos.
+##### Seção V Da Assessoria Técnica Especializada
 
-**Art. 16.** Competirá à Gerência-Geral de Documentação e Informação: 1 - auxiliar na organizara documentaçãoda instituição com foco em descarteou aprimoramento nas técnicas operacionais na transparência do funcionamento público; 11- separar o que é memorial e de uso documental permanente ou para arquivamento; 111- otimizar espaço com a recolocação de itens e documentos;
+**Art. 14.** Competirá ao Assessor técnico especializado:
 
-Praça do Centro Cívico ng 202 -- Centro -CEP 69.309-380 Boa Vista -- Roraima -- Brasil - ALE na Internet: Www.al.rr.leg:bt
+I - supervisionar e avaliar a execução das atividades da Superintendência Instituto;
 
-9K. Assembleia Legislativa Estado Roraima lil.;il===ie!.l.:,ü.. do de
+II - planejar, desenvolver e acompanhar treinamentos, palestras e eventos; e
 
-IV- organizar,gerir e facilitar o acessoa informaçõesdo Instituto de diferentestipos, saber catalogar e classificar materiais, e produzir representações documentais.
+III - realizar atividades de consultoria interna, emitir pareceres, informações e outros documentos relativos à sua competência.
 
-##### Seção Vll Da Coordenaçãoe Gerência de Memória Institucional e Biblioteca
+##### Seção VI Da Coordenação e Gerência-Geral de Documentação e Informação
 
-**Art. 17.** Competirá à Coordenação de Memória Institucional e Biblioteca a preservação da históriada instituiçãoe compreenderá a organização, catalogação e arquivamento de documentos, artigos, livros, móveis e itens considerados históricos para instituir;ão
+**Art. 15.** Competirá à Coordenação de Documentação e Informação:
 
-**Art. 18.** Competirá à Gerência de Memória Institucional e Biblioteca: 1 - auxiliar no trabalho de preservação da História da instituição e isso compreenderáa organização, catalogação e arquivamento de documentos, artigos, livros, móveis e itens considerados históricos para instituição. 11- organizar,gerir e facilitar o acessoa ínfomlaçõesdo Instituto de diferentestipos, saber catalogar e classificar materiais, e produzir representaçõesdocumentzLiscomo fichas, resumos e referências bibliográficas. 111- oferecer treinamento e apoio aos usuários da biblioteca e elos serviços de informação;
+I - organizar a documentação da instituição com foco em descarte ou aprimoramento nas técnicas operacionais na transparência do funcionamento público;
 
-IV - promover a inclusão social e digital, permitindo o acessoàs tecnologiase o desenvolvimento de habilidades associadasa essastecnologias.
+II - separar o que é memorial e de uso documental permanente ou para arquivamento;
 
-CAPITULOV DTSPOSI('AO FINAL ,
+III - otimizar espaço com a recolocação de itens e documentos.
 
-**Art. 19.** Esta resolução legislativa entra em vigor na data de sua publicalção
+**Art. 16.** Competirá à Gerência-Geral de Documentação e Informação:
 
-Palácio Antânio Martins, 18 de dezembro de 2024
+1 - auxiliar na organizar a documentação da instituição com foco em descarte ou aprimoramento nas técnicas operacionais na transparência do funcionamento público;
 
-Praça do Centro Cívico ng 202 - Centro -CEP 69.309-380 Boa Vista -- Roraima - Brasíl - ALE na Internet: WWW,al:rr.leg.br
+II - separar o que é memorial e de uso documental permanente ou para arquivamento;
 
-Assembleia Legislativa do Estado de Roraima n
+III - otimizar espaço com a recolocação de itens e documentos;
 
-ANEXOÜNICO
+Praça do Centro Cívico n° 202 - Centro-CEP 69.309-380
 
-Ü
+Assembleia Legislativa do Estado de Roraima [-1l Roraima Assembleia Legislativi
 
-R oraima Assembleia Lagíslativa
+IV- organizar, gerir e facilitar o acesso a informações do Instituto de diferentes tipos, saber catalogar e classificar materiais, e produzir representações documentais.
 
-Praça do Centro Cívico ng 202 - Centro -CEP 69.309-380 Boa Vista -- Roraima -- Brasil -- ALE na Internet: WWW:gj:rr.leg.br
+##### Seção VII
+
+Da Coordenação e Gerência de Memória Institucional e Biblioteca
+
+**Art. 17.** Competirá à Coordenação de Memória Institucional e Biblioteca a preservação da história da instituição e compreenderá a organização, catalogação e arquivamento de documentos, artigos, livros, móveis e itens considerados históricos para instituição.
+
+**Art. 18.** Competirá à Gerência de Memória Institucional e Biblioteca:
+
+1 - auxiliar no trabalho de preservação da História da instituição e isso compreenderá a organização, catalogação e arquivamento de documentos, artigos, livros, móveis e itens considerados históricos para instituição.
+
+II - organizar, gerir e facilitar o acesso a informações do Instituto de diferentes tipos, saber catalogar e classificar materiais, e produzir representações documentais como fichas, resumos e referências bibliográficas.
+
+III - oferecer treinamento e apoio aos usuários da biblioteca e dos serviços de informação;
+
+IV - promover a inclusão social e digital, permitindo o acesso às tecnologias e o desenvolvimento de habilidades associadas a essas tecnologias.
+
+#### CAPÍTULO V DISPOSIÇÃO FINAL
+
+**Art. 19.** Esta resolução legislativa entra em vigor na data de sua publicação.
+
+Palácio Antônio Martins, 18 de dezembro de 2024.
+
+A SOLDADO SAMPAIO
+
+Presidente da Assembleia Legislativa do Estado de Roraima
+
+Assembleia Legislativa do Estado de Roraima Mail Roraima Assembleia Legislativi
+
+ANEXO ÚNICO
+
+(-il Roraima
+
+Assombica Legislativa - cisdardoroo
+
+PRESIDÊNCIA
+
+Conselho Consultivo
+
+Superintendência do Instituto
+
+Diretoria Geral
+
+Assessor técnico especializado
+
+| Coordenação de | Coordenação |
+|---|---|
+| Documentação e | Memória Institucional |
+| Informação | e Biblioteca |
+| Gerência-Geral | Gerência de Memória |
+| de Documentação | Institucional |
+| e Informação | e Biblioteca |
+
+Praça do Centro Cívico nº 202 - Centro -CEP 69.309-380

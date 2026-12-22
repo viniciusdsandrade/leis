@@ -13,52 +13,104 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.225, de 02 de julho de 2025
 
-Estado de Roraima 'Amazõnia: património dos brasileiros
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI Ne 2.225, DE 2 DE JULHO DE 2025
+Estado de Roraima
 
-Institui a Políticade Incentivoà Segurança dos Mototaxistas, Motoboys e Motogirls.
+"Amazônia: patrimônio dos brasileiros"
 
-O GOVERNADOR DO ESTADO DERORAIMA: Faço saber que a Assembleia Legislativa aprovou e eu sanciono a seguinte Lei:
+LEI Nº 2.225, DE 2 DE JULHO DE 2025.
 
-Art. IQ Fica Instruída a Poikica de Incentivo à 15egurança dos Mototaxistas e Motoboys. Parágrafoúnico. Para f:ins do disposto nesta lei. co ns ideram-s e mototaxistas e motoboys os profissionais que exercem as atividades regulamentadas pela Lei Federal n. 12.009, de 29 de julho de 2009.
+Institui a Política de Incentivo à Segurança dos Mototaxistas, Motoboys e Motogirls.
 
-Art. 2Q São diretrizes da Polhica de Incentivo à Segurançados Mototaxistas e Motoboys de que trata esta Lei: 1- veiculação de campanhas educativas de prevenção contra acidentes de trânsho envolvendo motociclistas; 11- desenvolvimentode programa de acompanhamentoe tratamento médico de mototaxistas e motoboys vitimas de acidentes de trabalho; 111- instituição de programas de aperfeiçoamento e capacitação de mototaxistas e motoboys;
+O GOVERNADOR DO ESTADO DE RORAIMA:
 
-IV-VETADO
+Faço saber que a Assembleia Legislativa aprovou e eu sanciono a seguinte Lei:
 
-Art. 3e Fica instituída a política de incentivo à proteção às mulheres que trabalham como motogirl, através das seguintes medidas: 1 - incentivar a denúncia de qualquer ato de discriminélção ou assédio sexual contra as motogirls; 11 - implementar ações de educação em segurança no trânsito especificamente voltadas para as motogiris, com foco em prátic:as seguras de condução e manutenção preventiva de veículos; 111- incentivar denúncia de casos de violência e assédio sexual contra as motogirls.fornecendoinformaçõesclaras sobre como e onde fazer uma denúncia;
+**Art. 1º** Fica instituída a Política de Incentivo à Segurança dos Mototaxistas e Motoboys.
 
-IV - instituir parcerias com organizações locais para oferecer apoio psicológico e jurídico às motogirls vtimas de assédio ou discriminação no trabalho;
+**Parágrafo único.** Para fins do disposto nesta lei, consideram-se mototaxistas e motoboys OS profissionais que exercem as atividades regulamentadas pela Lei Federal n. 12.009, de 29 de julho de 2009.
 
-ii$g@@% @ LEGiSI.ATiçAASSEMBLEIA DO ESTAOO OE RORAiMA llii-lli==ulua CONSIDERANDO que o veto parcial apostoà Lei n. 2.225, de 02 de julho de 2025, foi rejeitado na sessãoordinária de 16 de setembrode 2025, PUBLIQUEM-SE os dispositivos vetados,conforme art. 43. $ 8', da Constituição Estadualde Roraima.
+**Art. 2º** São diretrizes da Política de Incentivo à Segurança dos Mototaxistas e Motoboys de que trata esta Lei:
 
-LET N. 2.225,DE 02 DE JULHO l)E 2025
+1 - veiculação de campanhas educativas de prevenção contra acidentes de trânsito envolvendo motociclistas;
 
-Partes veladas da Lei n. 2.225, de 02 de julho de 2025, que institui a Política de Incentivo à Segurança dos Mototaxistas, &lotoboys e Motogirls.
+Il - desenvolvimento de programa de acompanhamento e tratamento médico de mototaxistas e motoboys vítimas de acidentes de trabalho;
 
-O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA DO ESTADO l)E RORAIMÁ-, nostermos do g 8' do art. 43 da Constituição Estadual, promulga:
+III - instituição de programas de aperfeiçoamento e capacitação de mototaxistas e motoboys;
 
-Art. I' O incisa IV, do art. 2', da Lei n. 2.225, de 02 de julho de 2025 passaa vigorar com a seguinte redação:
+IV - VETADO.
 
-Art. 2' ]...]
+**Art. 3º** Fica instituída a política de incentivo à proteção às mulheres que trabalham como motogirl, através das seguintes medidas:
 
-[. ..]
+1 - incentivar a denúncia de qualquer ato de discriminação ou assédio sexual contra as motogirls;
 
-IV - concessão de incentivos fiscais, financeiros
+Il - implementar ações de educação em segurança no trânsito especificamente voltadas para as motogirls, com foco em práticas seguras de condução e manutenção preventiva de veículos;
 
-ou linhasde crédito,a fim de pc-ssibilita: a renovação da frota das motocicletas.
+III - incentivar denúncia de casos de violência e assédio sexual contra as motogiris, fornecendo informações claras sobre como e onde fazer uma denúncia;
 
-Art. 2" O incisa V, do art. 3', da Leí n. 2.225, de 2025, passa a vigorar com a seguinte red.ação
+IV - instituir parcerias com organizações locais para oferecer apoio psicológico e jurídico às motogirls vítimas de assédio ou discriminação no trabalho;
 
-Art. 3' [...]
+. -
 
-V - garantir que as motogírls tenham acessoa equipamentos de segurança adequados, inclusive por meio de subsídios ou programas de:assistência;
+V - VETADO;
 
-Palácio Antõnio Augusto l\4artins, 22 de outtEbrode 2025 FRANCISCO [)OS : Assinado deforma digita
+VI - incentivar a criação de associações ou cooperativas de motogirls, com o objetivo de fortalecer a representação das profissionais e promover melhorias nas condições de trabalho.
 
-SANTOS :qN.OS clscooos SAM PAIO:68371 76 SAMPAI0:68371764200 Dados: 2025.1 1.1 1 09:31 :1 1 4200 .04'00'
+**Art. 4º** Esta lei entra em vigor na data de sua publicação.
 
-Deputado Estadual SOLDADO SAMPAIO Presidente da Assembleia Legislativa do Estado de Roraima
+Palácio Senador Hélio Campos/RR, 2 de julho de 2025.
 
-Praça do Centro Cívico. 202 -- Centro -- CEP 6930 1-380 -- Boa Vista -- Roraima Brasi]. Fine (95) 4009-5500/550] ALE-RR na internet: httos;//al:rr:leg:br/.
+(assinatura eletrônica) ANTONIO DENARIUM
+
+Governador do Estado de Roraima
+
+sei! Documento assinado eletronicamente por Antonio
+
+Denarium, Governador do Estado de Roraima, em 02/07/2025, às 17:49, conforme Art. 5º, XIII, "b", do Decreto Nº 27.971-E/2019.
+
+A autenticidade do documento pode ser conferida no endereço https://sei.rr.gov.br/autenticar informando o código verificador 18047888 e o código CRC A631357D.
+
+13101.0001698/2025.04 18194752v2
+
+ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA Assembleia Logislativa
+
+CONSIDERANDO que o veto parcial aposto à Lei n. 2.225, de 02 de julho de 2025, foi rejeitado na sessão ordinária de 16 de setembro de 2025, PUBLIQUEM-SE os dispositivos vetados, conforme art. 43,88°, da Constituição Estadual de Roraima.
+
+LEIN. 2.225, DE 02 DE JULHO DE 2025
+
+Partes vetadas da Lei n. 2.225, de 02 de julho de 2025, que institui a Política de Incentivo à Segurança dos Mototaxistas, Motoboys e Motogirls.
+
+O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA, nos termos do § 8º do art. 43 da Constituição Estadual, promulga:
+
+**Art. 1°** O inciso IV, do art. 2°, da Lei n. 2.225, de 02 de julho de 2025, passa a vigorar com a seguinte redação:
+
+**Art. 2°** |...]
+
+I.]
+
+IV - concessão de incentivos fiscais, financeiros ou linhas de crédito, a fim de possibilitar a renovação da frota das motocicletas.
+
+**Art. 2°** O inciso V, do art. 3º, da Lei n. 2.225, de 2025, passa a vigorar com a seguinte redação:
+
+**Art. 3°** |...]
+
+1...]
+
+V - garantir que as motogirls tenham acesso a equipamentos de segurança adequados, inclusive por meio de subsídios ou programas de assistência
+
+[...]
+
+Palácio Antônio Augusto Martins, 22 de outubro de 2025.
+
+FRANCISCO DOS
+
+FRANCISCO CO
+
+SANTOS SAMPA1O:6837176 Sado: 02511093111
+
+Deputado Estadual SOLDADO SAMPAIO
+
+Presidente da Assembleia Legislativa do Estado de Roraima
+
+Praça do Centro Cívico, 202 - Centro - CEP 69301-380 - Boa Vista - Roraima - Brasil. Fone (95) 4009-5500/5501. ALE-RR na internet: https://al.rr.leg.br/

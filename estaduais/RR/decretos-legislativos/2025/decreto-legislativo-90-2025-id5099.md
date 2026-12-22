@@ -13,18 +13,30 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 90, de 07 de outubro de 2025
 
-9X ASSEMBLEIA LEGisLATIvA no ESTADO nE RORAiMA ltll$1 e=wl:!.a
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-DECRETOLEGISLATIVON.90/2025
+ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA [- Roraima Assembleia Legislativa
 
-Concede a comenda Orgulho de Roraima às pessoasque indica e dá outras providências.
+DECRETO LEGISLATIVO N. 90/2025
 
-A ASSEMBLEIA LEGISLATIVA 1)0 ESTAI)O l)E RORAIMÁ. faz saberqueo Plenário aprovou e eu, presidente da Assembleia Legislativa, promulgo o :;eguinte decreto legislativo:
+Concede a comenda Orgulho de Roraima às pessoas que indica e dá outras providências.
 
-Art. I' Fica concedida a comenda Orgulho de Roraima, criada peça]R.evoluçãon. lO, de 08 de abril de 2009, aos policiais militares abaixo indicados 1 - 3' SGT QPC PM Thiago Magalhães de Arado; 11- 3' SGT QPC PM Wendell Marfins de Albuquerque. Art. 2' A Mesa Diretora adotará as providências necessárias à realização de sessão especial para entrega da comenda constante do presente instrumento nomlativo.
+A ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA faz saber que o Plenário aprovou e eu, presidente da Assembleia Legislativa, promulgo o seguinte decreto legislativo:
 
-Art. 3' Este decreto legislativo entra em vigor na data de sua publica(;ão.
+**Art. 1°** Fica concedida a comenda Orgulho de Roraima, criada pela Resolução n. 10, de 08 de abril de 2009, aos policiais militares abaixo indicados.
 
-Palácio Antânio Augusto Martins, 07 de outubro de 2025
+1 - 3° SGT QPC PM Thiago Magalhães de Araújo;
 
-Praçado Centro Cívico, 202 Centro -- CEP 69301-380 Boa Vista Roraima -- Brasil. Fine (95) '}009-5500/5501 ALE-RR na internet: hüps://al.rr.lea:br/.
+II - 3° SGT QPC PM Wendell Martins de Albuquerque.
+
+**Art. 2°** A Mesa Diretora adotará as providências necessárias à realização de sessão especial para entrega da comenda constante do presente instrumento normativo.
+
+**Art. 3°** Este decreto legislativo entra em vigor na data de sua publicação.
+
+Palácio Antônio Augusto Martins, 07 de outubro de 2025.
+
+Deputado Est Qual SOLDADO SAMPAIO
+
+Presidente da Assen bleia Legislativa do Estado de Roraima
+
+Praça do Centro Civico, 202 - Centro - CEP 69301-380 - Boa Vista - Roraima - Brasil. Fone (95) 4009-5500/5501. ALE-RR na internet: https://al.rr.leg.br/

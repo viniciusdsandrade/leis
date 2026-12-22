@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.122, de 27 de fevereiro de 2025
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 27/0212025, 18:32 SEI/GRR - 1651 0364 - Leí Ordinária
 
 Estado de Roraima 'Alnazõnia: pcttrimârtio dos brasileiros"

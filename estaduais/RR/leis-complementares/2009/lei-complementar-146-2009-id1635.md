@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 146, de 30 de junho de 2009
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 LEI COMPLEMENTAR N°146 DE 3 0 DE JUNHO DE 2009.
 
 "Altera a Lei Complementar n° 071, de 18 de dezembro de 2003, que institui a Lei Orgânica da Procuradoria-Geral do Estado de Roraima, nos dispositivos que menciona e dá outras providências."

@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 766, de 28 de janeiro de 2010
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 LEI N° 766 DE 28 DE JANEIRO DE 2010.
 
 "Dispõe sobre a Estrutura Organizacional, o cs» ca Quadro de Pessoal e o Plano de Cargos, Carreira fiK» cs CS) e Remuneração do Tribunal de Contas do Estado CO

@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 48, de 29 de setembro de 1993
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 LEI NQ 048 DE 29 DE SETEMBRO DE 1993,
 
 AUTORIZA O PODER EXECUTIVO A ABRIR
@@ -27,9 +29,9 @@ Art. IO - Fica o Poder Excutivo autorizado a abrir créditos suplementares ã Le
 
 **Art. 20** - Fica o Poder Executivo autorizado a abrir créditos especiais ã Lei Orçamentária Anual do Estado de Roraima (Lei nQ 032, de 31.12.92) até o limite de CR$ 2.500.000, ,00 (DOIS MILHÕES E QUINHENTOS MIL CRUZEIROS REAIS) para aten der a programação constante do Anexo II, nos valores ali indi cados .
 
-Art. 3Q - Os recursos necessários ao atendi mento dos créditos autorizados nos artigos anteriores correrão à conta do previsto no Art. 43, II e III da Lei nQ 4320, de 17.03.64.
+Art. 3º - Os recursos necessários ao atendi mento dos créditos autorizados nos artigos anteriores correrão à conta do previsto no Art. 43, II e III da Lei nQ 4320, de 17.03.64.
 
-**Art. 40** - É o Governador do Estado autorizado a abrir créditos suplementares no decorrer do exercício financei ro, até o limite de 25% (vinte e cinco por cento) da despesa fixada nesta Lei, fazendo uso dos recursos previstos no Art.43, II e III, da Lei no 4.320, de 17.03.64, a fim de promover ajus tamentos e correções.
+**Art. 4º** - É o Governador do Estado autorizado a abrir créditos suplementares no decorrer do exercício financei ro, até o limite de 25% (vinte e cinco por cento) da despesa fixada nesta Lei, fazendo uso dos recursos previstos no Art.43, II e III, da Lei no 4.320, de 17.03.64, a fim de promover ajus tamentos e correções.
 
 PARÁGRAFO ÜNICO - Não serão computados para
 
@@ -41,7 +43,7 @@ II - as despesas decorrentes de transferências de recursos aos Municípios em c
 
 III - a transposição, remanejamento ou trans ferência de recursos no âmbito de cada órgão que não impliquem em alteração do orçamento.
 
-**Art. 50** - Esta Lei entra em vigor na data de sua publicação.
+**Art. 5º** - Esta Lei entra em vigor na data de sua publicação.
 
 Palácio Senador Hélio Campos-RR, 29 de setembro de 1993.
 

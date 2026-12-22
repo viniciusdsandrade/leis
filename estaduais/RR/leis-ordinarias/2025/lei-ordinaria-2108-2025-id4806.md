@@ -13,24 +13,36 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.108, de 19 de fevereiro de 2025
 
-Estado de Roraima Amazânia: património dos brasileiros
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI NQ2.108, DE 19 DE FEVEREIRO DE 2025.
+Estado de Roraima
 
-Considera como Património Cultural Imaterial do estado de Roraíma a Paçoca de carne de sol.
+"Amazônia: patrimônio dos brasileiros"
 
-O GOVERNADOR DO ESTADO DERORAIMA: Faço saber que a Assembleia Legislativa aprovou e eu sanciona a seguinte Lei:
+LEI Nº 2.108, DE 19 DE FEVEREIRO DE 2025.
 
-Art. le Fica considerada como Património Cultural Im.aterialdo Estado de Roraima a Paçoca de carne de sol. B .Ci
+Considera como Patrimônio Cultural Imaterial do estado de Roraima a Paçoca de carne de sol.
 
-E
+O GOVERNADOR DO ESTADO DE RORAIMA:
 
-Art. 2e Esta Lei, conhecida como LeiTia Nêga, entra em vigor na data de sua publicação. ' ' g
+Faço saber que a Assembleia Legislativa aprovou e eu sanciono a seguinte Lei:
 
-Palácio Senador Hélio Campos/RR, 19 de fevereiro de ;!025
+**Art. 1º** Fica considerada como Patrimônio Cultural Imaterial do Estado de Roraima a Paçoca de carne de sol.
 
-(assinatura eletrõnica) ANTONIO DENARIUM Governador do Estado de Roraima '""-""-;-"' ' '' Documento assinado eletronicamente por Antonio Denarium, Governador do Estado de Roraima, em 11)/02/2025 as 10:34, conforme Art. 5e, Xlll, ''b'', do Decreto Ne 27.971-E:/2019.
+**Art. 2º** Esta Lei, conhecida como Lei Tia Nêga, entra em vigor na data de sua publicação.
 
-W A autenticidade do documento pode ser conferida no endereço informando o código verFicador 16213696 e o código CRCCE4A2915.
+Palácio Senador Hélio Campos/RR, 19 de fevereiro de 2025.
 
-13101.000018 2/2025.34 16383624v2
+(assinatura eletrônica) ANTONIO DENARIUM
+
+Governador do Estado de Roraima
+
+sei! Documento assinado eletronicamente por Antonio assinatura Denarium, Governador do Estado de Roraima, em 19/02/2025, às eletrônica
+
+10:34, conforme Art. 5º, XIII, "b", do Decreto Nº 27.971-E/2019.
+
+A autenticidade do documento pode ser conferida no endereço https://sei.rr.gov.br/autenticar informando o código verificador 16213696 e o código CRC CE4A2915.
+
+13101.0000182/2025.34 16383624V2
+
+1 a Aminária PARA CINATI ERIC ATIVA 1820269A

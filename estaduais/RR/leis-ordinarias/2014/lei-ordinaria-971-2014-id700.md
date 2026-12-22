@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 971, de 14 de maio de 2014
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 A Á. ASSEMBLÉIA LEGISLATIVA DO ESTADO DE RORAIMA "Amazônia: Palrimônio dos Brasileiros IP ! IA t fGIStATIW»
 
 A Força do Povo

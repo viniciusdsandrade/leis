@@ -13,26 +13,32 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 75, de 18 de dezembro de 2024
 
-@ @ gK ASSEMBI.EiA i.EGiSI.ALVA DO ESTADO DE RORAialA iliiii nora ma
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-DECRETO LEGISLATIVON.075/2024
+ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA (/| Ronima
 
-Declara de utilidade pública a Associação Atlética AcadêmicaInvictus - AMAI.
+DECRETO LEGISLATIVO N. 075/2024
 
-A ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA faz saberqueo Plenário aprovou e eu, presidenteda Assembleia Legislativa, promulgo o segluintedecreto legislativo:
+Declara de utilidade pública a Associação Atlética Acadêmica Invictus - AAAI.
 
-Art. I' Fica declarada de utilidade pública, nos termos da Lei Estadual n. 050, de 12 de novembro de 1993, e sua alteração, a Associação Atlética Acadêmica Invictus -- AAAI, inscrita no CNPJ n. 48.264.699/0001-23, associaçãosem fins lucrativos.
+A ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA faz saber que o Plenário aprovou e eu, presidente da Assembleia Legislativa, promulgo o seguinte decreto legislativo:
 
-Parágrafoúnico. À entidadea que se refere o caput desteartigo são a:;seguradosos direitos e vantagens da legislação vigente.
+**Art. 1°** Fica declarada de utilidade pública, nos termos da Lei Estadual n. 050, de 12 de novembro de 1993, e sua alteração, a Associação Atlética Acadêmica Invictus - AAAI, inscrita no CNPJ n. 48.264.699/0001-23, associação sem fins lucrativos.
 
-Art. 2' Este decreto legislativo entra em vigor na data de sua publicação.
+**Parágrafo único.** À entidade a que se refere o caput deste artigo são assegurados os direitos e vantagens da legislação vigente.
 
-Palácio Antânio Augusto Martins, 18 de dezt3mbro de 2024
+**Art. 2°** Este decreto legislativo entra em vigor na data de sua publicação.
 
-FRANCISCO DOS Assinado de forma SANTOS À digital por FRANCISCO
+Palácio Antônio Augusto Martins, 18 de dezembro de 2024.
 
-SAM PAIO:6837 1 ;;lÚl;Aio:õa371 zó420 764200 /i/; o Deputado Estadual SOLDADO SAMPAIO Presidente da Assembleia Legislativa do Estado de Roraima
+FRANCISCO DOS Assinado de form SANTOS digital por FRANCISCO
 
-Praça do Centro Cívico, 202 Centro -- CEP 69301-380 -- Boa Vista Roraima Brasil.Fine (95)40Cp9-5500/550
+OS SANTO
 
-ALE-RR na internet: httos://a].rr.]ea.br/.
+SAMPAIO:68371 S0MP8106837176420
+
+Deputado Estadual SOLDADO SAMPAIO
+
+Presidente da Assembleia Legislativa do Estado de Roraima
+
+Praça do Centro Cívico, 202 - Centro - CEP 69301-380 - Boa Vista - Roraima - Brasil. Fone (95) 4009-5500/5501. ALE-RR na internet: https://al.rr.leg.br/

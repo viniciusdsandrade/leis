@@ -21,7 +21,7 @@ LEI Nº 1.780, DE 16 DE JANEIRO DE 2023. Institui ações de enfrentamento ao fe
 
 O GOVERNADOR DO ESTADO DE RORAIMA: Faço saber que a Assembleia Legislativa aprovou e eu sanciono a seguinte Lei:
 
-**Art. 19** Fica instituído, na forma estabelecida nesta lei, Ações de Enfrentamento ao Feminicídio, voltadas à prevenção e ao combate ao feminicídio, extremo da violência contra as mulheres e meninas, nos termos da legislação nacional vigente e das normas internacionais de direitos humanos sobre a matéria, especialmente, da Lei n° 13.104, de 9 de março de 2015, da Lei n° 11.340, de 7 de agosto de 2006, e da Convenção Interamericana para Prevenir, Punir e Erradicar a Violência Contra a Mulher - Convenção de Belém do Pará.
+**Art. 1º** Fica instituído, na forma estabelecida nesta lei, Ações de Enfrentamento ao Feminicídio, voltadas à prevenção e ao combate ao feminicídio, extremo da violência contra as mulheres e meninas, nos termos da legislação nacional vigente e das normas internacionais de direitos humanos sobre a matéria, especialmente, da Lei n° 13.104, de 9 de março de 2015, da Lei n° 11.340, de 7 de agosto de 2006, e da Convenção Interamericana para Prevenir, Punir e Erradicar a Violência Contra a Mulher - Convenção de Belém do Pará.
 
 **§ 1º** O feminicídio consiste no homicídio de mulheres e meninas em situação de violência doméstica e familiar, ou por menosprezo ou discriminação por ser mulher, como em caso de crime antecedido por violência física ou sexual.
 

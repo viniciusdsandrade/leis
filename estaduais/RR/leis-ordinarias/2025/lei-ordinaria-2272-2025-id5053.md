@@ -13,30 +13,34 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.272, de 24 de outubro de 2025
 
-24/10/2025,16:36 SEI/GRR - 19847561 - Lei Ordinária
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Estado de Roraima 'Amazânia: património dos brasileiros"
+24/10/2025, 16:36 SEI/GRR - 19847561 - Lei Ordinária
 
-LEI N' 2.272, DE 24 DE OUTUBRO DE 2025
+Estado de Roraima
 
-Confere ao município de Caroebeo título de Capital Roralmenseda Festa da Banana.
+"Amazônia: patrimônio dos brasileiros"
 
-O GOVERN.ODOR DO ESTADODE RORAIMA Faço saber que a Assembleia Legislativa aprovou e eu sanciono a seguinte Lei:
+LEI N° 2.272, DE 24 DE OUTUBRO DE 2025.
 
-Art. I' Fica conferido ao município de Caroebe o título de Capital Roraimense da Festa da Banana.
+Confere ao município de Caroebe o título de Capital Roraimense da Festa da Banana.
 
-Art. 2' Esta Lei entra em vigor na data de suapublicação
+O GOVERNADOR DO ESTADO DE RORAIMA: Faço saber que a Assembleia Legislativa aprovou e eu sanciono a seguinte Lei:
 
-Palácio Senador Hélio Campos/RR, 24 de outubro de 2025
+**Art. 1°** Fica conferido ao município de Caroebe o título de Capital Roraimense da Festa da Banana.
 
-("sinatu,a etetrõnica) ANTONIO DENARIUM Governador do Estado de Roraima
+**Art. 2°** Esta Lei entra em vigor na data de sua publicação.
 
-assinadoeletronicamente por Antonio Denarium, Governador do Estado de em 24/10/2025, às 09:01, conforme Art. 5', X]]], "b", do Decreto ]q' 27.971-E/2019
+Palácio Senador Hélio Campos/RR, 24 de outubro de 2025.
 
-A autenticidade do documento pode ser conferida no
+(assinatura eletrônica) ANTONIO DENARIUM
 
-endereçoF3A15 ge)::!2rZalllen!!çarinfomtando o código verificador 19828934 e o código
+Governador do Estado de Roraima
 
-19847561v2
+sei! 8 Documento assinado eletronicamente por Antonio Denarium, Governador do Estado de assinatura Roraima, em 24/10/2025, às 09:01, conforme Art. 5°, XIII, "b", do Decreto N° 27.971-E/2019. eletrônica
 
-https://sei.rr.gov. br/sei/controlador. ph p?acao=documento.imprimir.web&acao.origem=arvore.visualizar&iddocumento=21 73 1437&infrasistem . 1/1
+: A autenticidade do documento pode ser conferida no endereço https://sei.rr.gov.br/autenticar informando o código verificador 19828934 e o código 2 CRC 368F3A15.
+
+13101.0002924/2025.66 19847561v2
+
+https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=21731437&infra\_sistem... 1/1

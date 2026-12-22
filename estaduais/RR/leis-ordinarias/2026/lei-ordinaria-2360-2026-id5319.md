@@ -13,22 +13,62 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.360, de 31 de março de 2026
 
-Estado de Roraima Amazõnia:património dos brasitei.ros"
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI Ne 2.360, DE 31 DE MARÇODE 2026
+Estado de Roraima
 
-Institui a Pol.ítica Estadual de Proteçãd: a Saúde Bucal da Pessoa com Deficiência.
+"Amazônia: patrimônio dos brasileiros"
 
-O GOVERNADORDO ESTADO DE RORAIMA: Faço saber que a Assembleia Legislativa af-rovou e êlu sanciono a seguinte Lei
+LEI Nº 2.360, DE 31 DE MARÇO DE 2026.
 
-Art. lg Fica instituída a Política Estadual de Proteçãl) à SaúdeBucal da Pessoa comDeficiênci.a
+Institui a Política Estadual de Proteção? Saúde Bucal da Pessoa com Deficiência.
 
-Art. 2e As ações de saúdepara viabilizar a política instituída no art. le desta Lei serão desenvolvidasno âmbito do Si.stemaUnico de Saúde- SUS, como apoio de espec:i-alistas, e terão como objetivos 1 - oferecer às pessoascomdeficiência tr.atamentode saúde bucal adequado às suas necessidades; 11 capacitar e especializar profissionais nessa área; lll - Inserir as ações dessa poLíti.ca na Estratégia Saúde da Famíli.a;
+O GOVERNADOR DO ESTADO DE RORAIMA:
 
-IV - absorver novas técnicas e procedimentos que possibilitem melhoria na qualidade de vida das pessoas com deficiênci.a e seus família res;
+Faço saber que a Assembleia Legislativa aprovou e sanciono a seguinte Lei: que a Assembleia Legislativa aprovou e ey
 
-V - respeitar a autonomi.a do paciente e a vontade de seus representantes legais, as particularidades específi.cas de sua condição médica e a oti.mização de seu bem-estar
+**Art. 1º** Fica instituída a Política Estadual de Proteção à Saúde Bucal da Pessoa com Deficiência.
 
-Art. 3Q Nenhum paciente será submete.do a procedi.mento violento, invasivo ou imobilizador sem prévia preparação e autorização do paciente e/ou representante Legal
+**Art. 2º** As ações de saúde para viabilizar a política instituída no art. 1º desta Lei serão desenvolvidas no âmbito do Sistema Único de Saúde - SUS, com o apoio de especialistas, e terão como objetivos:
 
-Art. 4e Nenhum estabel.ecimento de saúde ou p-roa.ssi.onal. poderá recusar o atendimento a pacientes com def=iciência em vi.rtude da sua condição
+I - oferecer às pessoas com deficiência tratamento de saúde bucal adequado às suas necessidades;
+
+II - capacitar e especializar profissionais nessa área;
+
+III - inserir as ações dessa política na Estratégia Saúde da Família;
+
+| IV | absorver novas técnicas | e procedimentos que |
+|---|---|---|
+|  | possibilitem melhoria na qualidade de vida das pessoas | com |
+
+deficiência e seus familiares;
+
+V - respeitar a autonomia do paciente e a vontade de seus representantes legais, as particularidades específicas de sua condição médica e a otimização de seu bem-estar.
+
+**Art. 3º** Nenhum paciente será submetido a procedimento violento, invasivo ou imobilizador sem prévia preparação autorização do paciente e/ou representante legal.
+
+**Art. 4º** Nenhum estabelecimento de saúde ou profissional poderá recusar o atendimento a pacientes com deficiência virtude da sua condição.
+
+**Art. 5º** Deverão ser providenciadas todas as adaptações ambientais, comportamentais materiais nos equipamentos e procedimentos odontológicos a que forem submetidos os pacientes com deficiência.
+
+**Parágrafo único.** estabelecimento público que •não contar com as adaptações referidas no caput deverá providenciar o deslocamento do paciente, gratuitamente, ao estabelecimento devidamente equipado.
+
+**Art. 6º** 0 paciente com deficiência terá direito a fila de atendimento preferencial no agendamento de consultas e procedimentos.
+
+**Art. 7º** Esta Lei entra em vigor na data de sua publicação.
+
+Palácio Senador Hélio Campos/RR, 31 de março de 2026.
+
+(assinatura eletrônica)
+
+EDILSON DAMIÃO LIMA
+
+Governador do Estado de Roraima
+
+Documento assinado eletronicamente por Edilson Damião sei! Lima, Governador do Estado de Roraima, em 31/03/2026, às assinatura eletronica 11:57, conforme Art. 5º, XIII, "b", do Decreto Nº 27.971-
+
+E/2019.
+
+A autenticidade do documento pode ser conferida no endereço https://sei.rr.gov.br/autenticar informando o Fal código verificador 21657501 e o código CRC C547AABA.
+
+13101. 0000635/2026.11 21831882V2

@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 809, de 04 de julho de 2011
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 i2 mnwmimmmmimtiM l \WW&VM
 
 Altera dispositivos das Leis n° 392, de 14 de agosto de 2003, e 598, de 11 de junho de 2007, e dá outras providências.

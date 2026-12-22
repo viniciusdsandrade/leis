@@ -13,50 +13,82 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 335, de 11 de abril de 2023
 
--/ :) } "c'.D
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Estado de Roraima "Amazânia: património dos brasileiros"
+9| 9
 
-LEI COMPLEMENTARNe 335, DE ll DE ABRIL DE 2023
+Estado de Roraima
 
-Fixa o subsídio dos Membros do Ministério Público do Estado de Roraima, de acordo com a Constituição Federal e dispositivos da Lei Complementar Estadual n' 003/94, que dispõe sobre a Lei Orgânica do Ministério Público do Estado de Roraíma.
+"Amazônia: patrimônio dos brasileiros"
 
-O GOVERNADORDOESTADO DERORAIMA Faço saber que a Assembleia Legislativa aprovou e eu sanciono a seguinte Lei Complementar:
+LEI COMPLEMENTAR N° 335, DE 11 DE ABRIL DE 2023.
 
-Art. lg Os subsídios mensais dos Membros do Ministério Público do Estadode Roraimapassama ser fixados de acordo com os valores previstosno
+Fixa o subsídio dos Membros do Ministério Público do Estado de Roraima, de acordo com a Constituição Federal dispositivos da Lei Complementar Estadual n° 003/94, que dispõe sobre a Lei Orgânica do Ministério Público do Estado de Roraima.
 
-Anexo Unico desta Lei, conforme implantaçãoescalonada prevista no mencionado
+O GOVERNADOR DO ESTADO DE RORAIMA: Faço saber que a Assembleia Legislativa aprovou e eu sanciono a seguinte Lei Complementar:
 
-## anexo
+**Art. 1º** Os subsídios mensais dos Membros do Ministério Público do Estado de Roraima passam a ser fixados de acordo com os valores previstos no Anexo Único desta Lei, conforme implantação escalonada prevista no mencionado
 
-**Art. 29** As disposições dessa Leí aplicam-se aos Membros inativos e pensionistas do Ministério Público do Estado de Roraima.
+anexo.
 
-Art. 3e As despesas decorrentes previstas nesta Lei correrão à conta das dotações orçamentárias próprias do Ministério Públicodo Estado de Roraima.
+**Art. 2º** As disposições dessa Lei aplicam-se aos Membros inativos e pensionistas do Ministério Público do Estado de Roraima.
 
-Art. 4e Esta Lei Complementarentra em vigor na data de sua publicação com efeitos financeiros a partir de IP de abril de 2023.
+**Art. 3º** As despesas decorrentes previstas nesta Lei correrão à conta das dotações orçamentárias próprias do Ministério Público do Estado de Roraima.
 
-PalácioSenador HélioCampos/RR, ll de abril de 2023
+**Art. 4º** Esta Lei Complementar entra em vigor na data de sua publicação, com efeitos financeiros a partir de 1º de abril de 2023.
 
-l.assinatura eletrõnica) ANTONIO DENARIUM Governador do Estado de Roraima
+Palácio Senador Hélio Campos/RR, 11 de abril de 2023.
 
-ANEXO UNICO
+(assinatura eletrônica) ANTONIO DENARIUM
 
-QUADno DA CARREIRA DO MiNisTÉRIo PÚBLICO ESTADUAL TABELA DE SUBSÍDIO A CONTAR DEO1/04/2023 SEGUNDAINSTÂNCIA DENOMiN:8ÇÃÕ QUANTIbÀbÉIVENCIMENTO BÁSICO
+Governador do Estado de Roraima
 
-Lel Co$1nplaí}3enÍaí C;%$ÂCIVIL/D,\TL/LEGISLATIVO 8333ü41 SEI 13101 .Oüa1079/2C)23.4Ü;' P9, l
+ANEXO ÚNICO
 
-ProcuradordeJustiça i 10 1 37.589.9g PRIMEIRAINSTÂNCIA DENOMINACAO QUANTIDADE VENCIMENTOBÁSICO Promotor de ustica 45 35.710.46 Promotor de Justiça 10 32.139.41 Substituto TOTAL 55 TABELA DE SUBSÍDIO - A CONTAR DE O1/02/2024 SEGUNDAINSTANCIA
+QUADRO DA CARREIRA DO MINISTÉRIO PÚBLICO ESTADUAL
 
-PRIMEIRAINSTANCIA DENOMINACAO QUANTIDADE VENCIMENTOBÁSICO Promotor de ustiça 45 37.731.81 Promotor de Justiça 10 33.958.63 Substituto TOTAL 55
+TABELA DE SUBSÍDIO - A CONTAR DE 01/04/2023
 
-TABELA DE SUBSÍDIO - A CONTAR DE O1/02/2025 SEGUNDAINSTANCIA
+SEGUNDA INSTÂNCIA
 
-PRIMEIRAINSTANCIA DENOMINACAO QUANTIDADE VENCIMENTO BÁSICO Promotor de ustiça 45 39.753.22 Promotor de Justiça 10 35.777.90 Substituto TOTAL 55
+\_DENOMINAÇÃO QUANTIDADE VENCIMENTO BASICO
 
-Documento assinado eletronicamente por Antonio 2 Denarium, Governador do Estado de Roraima, em 11/04/2023, às 20:19. conforme Art. 5Q.Xlll, "b'', do Decreto NQ27.971-E/2019.
+Lei Complementar CASA CIVIL/DATL/LEGISLATIVO 8333041 SEI 13101.0001079/2023.40/ pg. 1
 
-W A autenticidade do documento pode ser conferida no endereço informando o código verificador 8320166 e o código CRC B5E46B74.
+| Procurador de Justiça | 1 | 10 | 37.589,96 |
+|---|---|---|---|
+|  |  | PRIMEIRA INSTÂNCIA |  |
+| DENOMINAÇÃO |  |  | QUANTIDADE / VENCIMENTO BÁSICO |
+| Promotor de Justiça |  | 45 | 35.710,46 |
+| Promotor de Justiça |  |  |  |
+| Substituto |  | 10 | 32.139,41 |
+| TOTAL |  | 55 |  |
+| TABELA DE SUBSÍDIO - A CONTAR DE 01/02/2024 |  |  |  |
+|  |  | SEGUNDA INSTÂNCIA |  |
+| DENOMINAÇÃO |  |  | QUANTIDADE VENCIMENTO BÁSICO |
+| Procurador de justiça |  | 10 | 39.717,69 |
+| PRIMEIRA INSTÂNCIA |  |  |  |
+| DENOMINAÇÃO |  |  | QUANTIDADE VENCIMENTO BÁSICO |
+| Promotor de Justiça |  |  | 37.731,81 |
+| Promotor de Justiça |  | 10 | 33.958,63 |
+| Substituto |  |  |  |
+| TOTAL |  | 55 |  |
+| TABELA DE SUBSÍDIO - A CONTAR DE 01/02/2025 |  |  |  |
+|  |  | SEGUNDA INSTÂNCIA |  |
+| DENOMINAÇÃO |  |  | QUANTIDADE VENCIMENTO BÁSICO |
+| Procurador de Justiça |  | 10 | 41.845,49 |
+|  |  | PRIMEIRA INSTÂNCIA |  |
+| DENOMINAÇÃO |  |  | QUANTIDADE VENCIMENTO BÁSICO |
+| Promotor de justiça |  | 45 | 39.753,22 |
+| Promotor de Justiça |  |  |  |
+|  |  | 10 | 35.777,90 |
+| Substituto |  |  |  |
+| TOTAL |  | 55 |  |
+
+Documento assinado eletronicamente por Antonio seil a Denarium, Governador do Estado de Roraima, em 11/04/2023, às assinatura eletrônica 20:19, conforme Art. 5º, XIII, "'", do Decreto Nº 27.971-E/2019.
+
+A autenticidade do documento pode ser conferida no endereço https://sei.rr.gov.br/autenticar informando o código verificador 8320166 e o código CRC B5E46B74.
 
 13101.0001079/2023.40 8333041v2
 
-Lei Cop[p]eínenÍaí (]Â$À CIVIL/DÂT} ./LEGISLATIVO $1333ü4] SEÊ13101 0G01Ü79/2Ü23.40 / PG.2
+Lei Complementar CASA CIVIL/DATI/LEGISLATIVO 8333041 SEI 13101 0001079/2023.40/ po. 2

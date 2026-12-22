@@ -13,110 +13,124 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.353, de 05 de março de 2026
 
-Estado de Roraima 'Alnazâtlia: patrimâtlio dos brasileiros"
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI N' 2.353,DE 5 DE MARÇO DE 2026
+LEI N° 2.353, DE 5 DE MARÇO DE 2026.
 
-Institui a Política Estadual de Prevenção, Conscientização, Cuidados e Acompanhamento da Gravidez na Adolescência no estado de Roraima e dá outrasprovidências.
+Institui a Política Estadual de Prevenção, Conscientização, Cuidados e Acompanhamento da Gravidez na Adolescência no estado de Roraima e dá outras providências.
 
-O GOVERNADOR DO ESTADO DE RORAIMA: Faço saber que a Assai-nbleiaLegislativa aprovou e eu sanciono a segui=nteLei
+O GOVERNADOR DO ESTADO DE RORAIMA:
 
-CAPITULO l DASDISPOSIÇÕESGERAIS
+Faço saber que a Assembleia Legislativa aprovou e eu sanciono a seguinte Lei:
 
-......; ....: Art. I' Fica instituída: no âmbito do estado de Roraima, a Política Estadualde Prevellção, Conscientizaçaol Cuidados e Acompanhamento da Gravidez na Adolescência, com o olqetivo de promover ações articuladas nas áreas da saúde, educação, assistência socia], juventude e direitos ]lulnanos voltadas à prevenção e ao acompanhamento integral da gravidez na adolescência. '
+#### CAPÍTULO I DAS DISPOSIÇÕES GERAIS
 
-Art. 2' A Política Estadual observará os seguintes princípios:
+**Art. 1°** Fica instituída, no âmbito do estado de Roraima, a Política Estadual de Prevenção, Conscientização, Cuidados e Acompanhamento da Gravidez na Adolescência, com o objetivo de promover ações articuladas nas areas da saúde, educação, assistência social, juventude e direitos humanos, voltadas à prevenção e ao acompanhamento integral da gravidez na adolescência.
 
-Criança e do Adolesce proteção integral e prioritária da criança e do adolescente, nos tetlnos do Estatuto da
+**Art. 2°** A Política Estadual observará os seguintes princípios:
 
-infomaação e proteçã a promoção dos direitos sexuais e reprodutivos com enfoque na autonomia, resliêito,
+1 - a proteção integral e prioritária da criança e do adolescente, nos termos do Estatuto da Criança e do Adolescente;
 
-111- a articulação intersetorial entre políticas públicas e órgãos govemanlentais;
+II - a promoção dos direitos sexuais e reprodutivos com enfoque na autonomia, respeito, informação e proteção;
 
-adolescentesnas IVesa Ps:n:ipaçao da família, da comunidade, da sociedade civil organizada e das próprias
+III - a articulação intersetorial entre políticas públicas e órgãos governamentais;
 
-V - o combate à desinformação, aos estigmas e à exclusão social relacionados à gravidez na adolescência;e
+IV - a participação da família, da comunidade, da sociedade civil organizada e das próprias adolescentes nas ações desenvolvidas;
 
-VI - a valorização da educaçãocomo instrumento de prevenção e transfc.rmaçãosocial
+V - o combate à desinformação, aos estigmas e à exclusão social relacionados à gravidez na adolescência; e
 
-CAPÍTULOll DOSOBJETIVOS
+VI - a valorização da educação como instrumento de prevenção e transformação social.
 
-Art. 3' São objetivos da presente Política:
+#### CAPÍTULO II DOS OBJETIVOS
 
-1 - reduzir os índices de gravidez na adolescência no estado de Roraima;
+**Art. 3º** São objetivos da presente Política:
 
-faixa etária; ]l - promover a educação sexual e reprodutiva de maneira responsável, ética e adequadaà
+I - reduzir os índices de gravidez na adolescência no estado de Roraima;
 
-atenção à saúdeãsica, mental e social to humanizado e multidisciplinar às adolescentes grávidas, com
+II - promover a educação sexual e reprodutiva de maneira responsável, ética e adequada à faixa etária;
 
-IV - assegurar o acessodas adolescentesgestantese mães aos serviços públicos de saúde, educação e assistência social;
+III - garantir atendimento humanizado e multidisciplinar às adolescentes grávidas, com atenção à saúde física, mental e social;
 
-V - promover a pennanência e o retorno da adolescente à escola, co:ln apoio pedagógico, social e psicológico;
+IV - assegurar o acesso das adolescentes gestantes e mães aos serviços públicos de saúde, educação e assistência social;
 
-VI - estimular a formação de redes de apoio familiar e comunitária; e VTT - estabelecerações voltadas ao planeamento familiar e prevençã.o de reincidência de gestaçõcs não planejadas na adolescência.
+V - promover a permanência e o retorno da adolescente à escola, com apoio pedagógico, social e psicológico;
 
-CAPÍTULOlll DASDIRETR]ZESESTRATÉGICAS
+VI - estimular a formação de redes de apoio familiar e comunitária; e
 
-Art. 4' A Política seráexecutadacom basenas seguintesdiretrizes: 1 - criação e fortalecimento de programas pemlanentes de educação sexual e saúde reprodutiva nas escolas públicas estaduais;
+VII - estabelecer ações voltadas ao planejamento familiar e prevenção de reincidência de gestações não planejadas na adolescência.
 
-ll-VETADO. 111- implantação de grupos de apoio e escuta para adolescentesgrávidztse suas famílias nas unidades de saúde, escolas e centros de referência da assistência social;
+#### CAPÍTULO III DAS DIRETRIZES ESTRATÉGICAS
 
-IV - realização de campanhas educativas, com linguagem acessível e respeitosa, em veículos de comunicação e inídias digitais;
+**Art. 4°** A Política será executada com base nas seguintes diretrizes:
 
-V - promoção de rodas de conversa, oficinas e encontros comunitárias com adolescentes pais, mães,professores e lideranças locais;
+1 - criação e fortalecimento de programas permanentes de educação sexual e saúde reprodutiva nas escolas públicas estaduais;
 
-UnidadesBásicasde Saúde;lecimentodo acessoa métodoscontraceptivose ao planeamento familiar nas
+II - VETADO.
 
-Vll - fomento à pesquisa, produção de dados e avaliação sistemática sobre gravidez na adolescência no estado de Roraima, com recorte por município, gênero, etnia e condição =socloeconâmica
+III - implantação de grupos de apoio e escuta para adolescentes grávidas e suas famílias nas unidades de saúde, escolas e centros de referência da assistência social;
 
-Vlll-VETADO.
+IV - realização de campanhas educativas, com linguagem acessível e respeitosa, em veículos de comunicação e mídias digitais;
 
-IX - promoçãode açõesde incentivo à aquisiçãoe oferta, na rede ei;tadualde saúde.de racepfivos modernos e eficazes, com prioridade para adolescentesem situação de vulnerabilidade. respeitando a autonomia reprodutiva e a legislação vigente. ' '' " "'---''
+V - promoção de rodas de conversa, oficinas e encontros comunitários com adolescentes, pais, mães, professores e lideranças locais;
 
-Art. 5' Fica assegurado, no âmbito da Política Estadual instituída por esta lei, atendimento prioritário, sigilososhumanizadoe especializadoàs adolescentesvítimas de violência sexual,'incluindo estuprosabuso, exploração ou qualquer forma de violência física, psicológica ou simbólica relacionada à sexualidade.
+VI - fortalecimento do acesso a métodos contraceptivos e ao planejamento familiar nas Unidades Básicas de Saúde;
 
-. $ 1' O atendimento deverá ser prestado por equipe multipro=Rlssional, comnostâ preterencialmenteporproâssionaisdosexofeminino,eincluir:' ' ' ' ' ' ''''' 1 - encaminhamento imediato à rede de proteção e às autoridades competentes;
+VII - fomento à pesquisa, produção de dados e avaliação sistemática sobre gravidez na adolescência no estado de Roraima, com recorte por município, gênero, etnia e condição socioeconômica;
 
-11 - atendimento médico e psicológico especializado, incluilndo profilaxias e orientaçõessobre intemipção legal da gravidez, quando for o caso; ' ' ' 111- apoio jurídico e social por meio da Defensoria Pública, Crias e Corlselhos Tutelares: e
+VIII - VETADO.
 
-vítima. IV - acompanhamentocontínuo, com preservação da dignidade, identidade e privacidade da
+IX - promoção de ações de incentivo à aquisição e oferta, na rede estadual de saúde, de contraceptivos modernos e eficazes, com prioridade para adolescentes em situação de vulnerabilidade, respeitando a autonomia reprodutiva e a legislação vigente.
 
-$2'VETADO
+**Art. 5º** Fica assegurado, no âmbito da Política Estadual instituída por esta lei, atendimento prioritário, sigiloso, humanizado e especializado às adolescentes vítimas de violência sexual, incluindo estupro, abuso, exploração ou qualquer forma de violência física, psicológica ou simbólica relacionada à sexualidade.
 
-CAPÍTULOIV DA IMPLEMENTAÇÃO E GESTÃO
+**§ 1°** O atendimento deverá ser prestado por equipe multiprofissional, composta preferencialmente por profissionais do sexo feminino, e incluir:
 
-Art. 6' A coordenaçãoda Política ficará sob responsabilidadeda Sec:retarda de Estadoda Saúde, em articulação com as Secretarias de Educação e Desporto; Trabalho e Bem-Estar Social; Justiça e Cidadania; e outras que forem pertinentes.
+1 - encaminhamento imediato à rede de proteção e às autoridades competentes;
 
-Art. 7' Para a implementação da Política, poderão ser Hlrmadasparceria.se convênios com 1- Municípios;
+II - atendimento médico e psicológico especializado, incluindo profilaxias e orientações sobre interrupção legal da gravidez, quando for o caso;
 
-ll - Organizações da sociedade civil;
+III - apoio jurídico e social por meio da Defensoria Pública, Creas e Conselhos Tutelares; e
 
-lll - Instituições de ensino e pesquisa;
+IV - acompanhamento contínuo, com preservação da dignidade, identidade e privacidade da vítima.
+
+**§ 2°** VETADO.
+
+#### CAPÍTULO IV DA IMPLEMENTAÇÃO E GESTÃO
+
+**Art. 6º** A coordenação da Política ficará sob responsabilidade da Secretaria de Estado da Saúde, em articulação com as Secretarias de Educação e Desporto; Trabalho e Bem-Estar Social; Justiça e Cidadania; e outras que forem pertinentes.
+
+**Art. 7°** Para a implementação da Política, poderão ser firmadas parcerias e convênios com:
+
+I - Municípios;
+
+Il - Organizações da sociedade civil;
+
+III - Instituições de ensino e pesquisa;
 
 IV - Organismos internacionais;
 
-V - Entidades religiosas, desdeque respeitados os princípios da laicidacle do Estado
+V - Entidades religiosas, desde que respeitados os princípios da laicidade do Estado.
 
-CAPÍTULOV DO FINANCIAMENTO
+#### CAPÍTULO V DO FINANCIAMENTO
 
-An.8'VELADO
+**Art. 8°** VETADO.
 
-CAPITULOVI DASDisposições FnqAis
+#### CAPÍTULO VI DAS DISPOSIÇÕES FINAIS
 
-An.9'VETADO
+**Art. 9°** VETADO
 
-**Art. 10.** Revoga-se a Lei Ordinária n' 369, de 28 de janeiro de 2003
+**Art. 10.** Revoga-se a Lei Ordinária n° 369, de 28 de janeiro de 2003.
 
-**Art. 11.** Esta Lei entra em vigor na data de suapublicação
+**Art. 11.** Esta Lei entra em vigor na data de sua publicação.
 
-Palácio Senador Hélio Campos/RR, 5 de março de 2026
+Palácio Senador Hélio Campos/RR, 5 de março de 2026.
 
-(assinatura eletrâttica) ANTONIO DENA]UUM Governador do Estado de Roraima
+(assinatura eletrônica) ANTONIO DENARIUM
 
-assinadoeles'cinicamentepor Antonio Denarium, Governador' do Estado de eln 05/03/2026, às 21 :42, confomle Art. 5', Xlll, "b", do Decreto N' 27.971-E/2019
+Governador do Estado de Roraima
 
-A autenticidade do documento pode ser conferida no
+sei. Documento assinado eletronicamente por Antonio Denarium, Governador do Estado de assinatura eletrônica Roraima, em 05/03/2026, às 21:42, conforme Art. 5º, XIII, "b", do Decreto N° 27.971-E/2019.
 
-endereçoE7340 ge3(:l21i1lalile!!ligar infomlando o código veriHlcador21380676 e o código
+A autenticidade do documento pode ser conferida no endereço https://sei.rr.gov.br/autenticar informando o código verificador 21380676 e o código CRC F40E7340.
 
-21428412v2
+13101.0000348/2026.01 21428412v2

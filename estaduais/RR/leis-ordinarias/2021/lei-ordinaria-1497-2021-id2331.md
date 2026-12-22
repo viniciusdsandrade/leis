@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 1.497, de 09 de agosto de 2021
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 09/C8/2021 SEI/GRR - 261 8924 - Lei Ordinária
 
 Estado de Roraima 'Amazõnia: patritnânio dos brasileiros''

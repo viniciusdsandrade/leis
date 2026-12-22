@@ -13,20 +13,28 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 2, de 28 de janeiro de 2025
 
-@ 15B$8% ASSEMBI.EiA i.EGisi.ATavA no ESTADO DE RORAiMA 1111 lu
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-DECRETOLEGISLATIVO N.002/2025
+ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA /-| Rraima
 
-custa o reajuste tarifário de 8,26% aplicado pela Companhia de Águas e Esgotos de Roraima (Caem), conforme Resolução n. 005/2024, de 30 dle dezembro de 2024, por violação de princípios constitucionais e legais.
+DECRETO LEGISLATIVO N. 002/2025
 
-ni..x.: A ASSEMIBLEIA LEGISLATIVA DO ESTADO DE ROjiAIMIA fa;: saberque o Plenário aprovou e eu, presidente da Assembleia Legislativa, promulga o seguinte decreto legislativo: ' ' ' '''
+Susta o reajuste tarifário de 8,26% aplicado pela Companhia de Aguas e Esgotos de Roraima (Caer), conforme Resolução n. 005/2024, de 30 de dezembro de 2024, por violação de princípios constitucionais e legais.
 
-.;--- Art. I' Fica custado o reajuste tarifário de 8,26% aplicado pela Companhia de Águas e Esgotos de Roraima (Caer), previsto na Resolução n. 005/2024, de 30 de dezembro de 2024. por excederos limites da modicidadetarifária e ferir o princípio da dignidadeda pessoa numana.''
+A ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA faz saber que o Plenário aprovou e eu, presidente da Assembleia Legislativa, promulgo o seguinte decreto legislativo:
 
-Art. 2' Este decreto legislativo entra em vigor na data de sua publicação
+**Art. 1º** Fica sustado o reajuste tarifário de 8,26% aplicado pela Companhia de Águas e Esgotos de Roraima (Caer), previsto na Resolução n. 005/2024, de 30 de dezembro de 2024, por exceder os limites da modicidade tarifária e ferir o princípio da dignidade da pessoa humana.
 
-Palácio Antânio Augusto Marfins, 28 de janeiro de 2025
+**Art. 2°** Este decreto legislativo entra em vigor na data de sua publicação.
 
-FRANCISCO DOS 1::: Assinado de forma SANTOS ;:?:digital por FRANCISCO SAMPAI0:68371 764200 DOS SANTOS
+Palácio Antônio Augusto Martins, 28 de janeiro de 2025.
 
-Deputado EstadualSÕI.DADOgli:hiPAlo Presidente da Assembleia Legislativa do Estado de Roraima
+FRANCISCO DOS Assinado de form digital por FRANCISC
+
+SANTOS SAMPAIO:68371764200 DOS SANTOS
+
+Deputado Estaduai SOLDADO SAMPAIO
+
+Presidente da Assembleia Legislativa do Estado de Roraima
+
+Praça do Centro Cívico, 202 - Centro - CEP 69301-380 - Boa Vista - Roraima - Brasil. Fone (95) 4009-5500/5501. ALE-RR na internet: https://al.rr.leg.br/.

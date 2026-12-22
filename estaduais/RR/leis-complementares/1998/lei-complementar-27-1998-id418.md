@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 27, de 09 de setembro de 1998
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 LEI COMPLEMENTAR N° 027/98 de 09 de setembro de 1998.
 
 "Institui a Polícia Militar do Estado de Roraima, dispõe sobre sua organização básica e dá outras providências."

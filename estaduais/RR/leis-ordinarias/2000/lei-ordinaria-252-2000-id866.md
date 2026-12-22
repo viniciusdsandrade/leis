@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 252, de 16 de março de 2000
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 Ipiii^êêêJs ^1121 ^JJW^jaJSBiffiSfcC r S 0;00 1.41! npSGGí W< £g: 3\* GOVERNO DE RORAIMA "AMAZÔNIA: PATRIMÔNIODOS BRASILEIROS" ... .
 
 LEIN° 252 DE 16 DE MARÇO DE 2000.

@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 36B, de 05 de abril de 1993
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 ESTADO DE ROP?AIMA
 
 '•M0WmiB|#rOi
@@ -23,9 +25,9 @@ LEI N° 036 DE 05 DE ABRIL DE 1993.
 
 O PRESIDENTE DA ASSEMBLÉIA LEGISLATIVA DO ESTADO DE RORAIMA, DEPUTADO AÍRTON ANTÔNIO SOLIGO, faço saber que a Assembléia Legislativa do Estado de Roraima manteve, e eu, nos termos do art. 43, parágrafo 8S da Constituição Estadual, c/c o art. 254 do Regimento Interno deste Poder, promulgo a seguinte Lei.
 
-Art. 1Q - O Parque de Exposição Agropecuária de Roraima Luiz Barbosa Alves, denominar-se-á PARQUE DE EXPOSIÇÃO AGROPECUÁRIA DE RORAIMA DANDÀEZINHO.
+Art. 1º - O Parque de Exposição Agropecuária de Roraima Luiz Barbosa Alves, denominar-se-á PARQUE DE EXPOSIÇÃO AGROPECUÁRIA DE RORAIMA DANDÀEZINHO.
 
-**Art. 29** - Esta Lei entra em vigor na data de sua publicação.
+**Art. 2º** - Esta Lei entra em vigor na data de sua publicação.
 
 Art, ;o - Revogam-se as disposições em contrário.
 

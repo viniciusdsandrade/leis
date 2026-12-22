@@ -13,28 +13,34 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.163, de 11 de abril de 2025
 
-l$glhU ASSEMBLEIA LEGisLATivA DO EsTADo nE RORAÍMA iil:it Ramima
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEIN.2.163,DElIDE ABRIL DE2025
+LEI N. 2.163, DE 11 DE ABRIL DE 2025
 
-Dispõe sobre a publicaçãode informações sobre os estoques de medicamentos disponíveis nas unidades de saúde públicas do estado.
+Dispõe sobre a publicação de informações sobre os estoques de medicamentos disponíveis nas unidades de saúde públicas do estado.
 
-O Presidenteda ASSEMBLEIA LEGISLATlyA DO ESTADO DE Rola.ALMA promulga, nos termos do $ 8' do art. 43 da Constituição Estadual a seguinte lei, re!;ultante de prometo vetado pelo Govemador do Estado de Roraima e veto rqeitado pelo parlamento estadual:
+O Presidente da ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA promulga, nos termos do § 8º do art. 43 da Constituição Estadual a seguinte lei, resultante de projeto vetado pelo Governador do Estado de Roraima e veto rejeitado pelo parlamento estadual:
 
-Art. I' O govemo do estado de Roraima deverá publicar, mensalmente, inllbrmações sobre os estoques de medicamentos disponíveis na rede estadual de saúde pública.
+**Art. 1°** O governo do estado de Roraima deverá publicar, mensalmente, informações sobre os estoques de medicamentos disponíveis na rede estadual de saúde pública.
 
-Art. 2' As informações sobre o estoque de medicamentosdevem inclu:ir, no mínimo, os seguintes dados:
+**Art. 2°** As informações sobre o estoque de medicamentos devem incluir, no mínimo, os seguintes dados:
 
-1 - nome comercial e nome técnico do medicamento; 11- quantidade total de cada medicamento disponível em estuque; 111- quantidade de cadamedicamento disponível em cada unidade de saúdedo estado;
+I - nome comercial e nome técnico do medicamento;
 
-IV - data da última atualização do estoque de medicamentos em cada unl.dadode saúde do estado;
+II - quantidade total de cada medicamento disponível em estoque;
 
-V - data de validade de cada medicamento em estoque
+III - quantidade de cada medicamento disponível em cada unidade de saúde do estado;
 
-Art. 3' A publicação das informações sobre o estoque de medicamentos deve ser realizada em um formato de fácil acessoe compreensãopara a população em geral, por meio do site oficial do govemo do estado.
+IV - data da última atualização do estoque de medicamentos em cada unidade de saúde do estado;
 
-Art. 4' Esta lei entra em vigor 180 dias após sua publicação.
+V - data de validade de cada medicamento em estoque.
 
-Palácio Antânio Augusto Martins, 11[de abria de 2025
+**Art. 3°** A publicação das informações sobre o estoque de medicamentos deve ser realizada em um formato de fácil acesso e compreensão para a população em geral, por meio do site oficial do governo do estado.
 
-Praça do Centro Cívico, 202 Centro - CEP 69301-380 Boa Vista -- Roraima Brasil. Fine(9:5) 4009-5500/5501 ALE-RR na internet: llUps://al.rr.lea.br/.
+**Art. 4°** Esta lei entra em vigor 180 dias após sua publicação.
+
+Palácio Antônio Augusto Martins, 11 de abril de 2025.
+
+Presidenc dado dai emina do sato de Roraima al SOLDADO SAMPAIO oleia Legislativa do Estado de Roraima
+
+Praça do Centro Cívico, 202 - Centro - CEP 69301-380 - Boa Vista - Roraima - Brasil. Fone (95) 4009-5500/5501. ALE-RR na internet: https://al.rr.leg.br/.

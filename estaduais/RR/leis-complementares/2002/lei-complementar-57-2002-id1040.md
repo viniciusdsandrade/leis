@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 57, de 17 de julho de 2002
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 29 I7/97/2992 980550 RSSEPIELEIR 1E6151.11i1UPRORRI6R
 
 LEI COMPLEMENTAR N° 057 de 17 de Julho de 2002.

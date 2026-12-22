@@ -13,54 +13,68 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 92, de 07 de outubro de 2025
 
-@ igX ASSEMBLEIA LEGiSLATivA no ESTADO DE ROnAiMA IKiilÍI !:: wlliPa
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-DECRETOLEGISLATIVON.092/2025
+ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA Mi Roraima Assembleia Legislativ
 
-Concede a comenda Orgulho de Roraima aos fisioterapeutas -e terapeutas ocupacionais do estado de Roraima e dá outras providências.
+DECRETO LEGISLATIVO N. 092/2025
 
-A ASSEMBLEIA LEGISLATIVA DO ESTADO l)E RORAIM.al faz saberque o Plenário aprovou e eu, presidenteda Assembleia Legislativa, promulgo o seguinte decreto legislativo: Art. ]' Fica concedidaa comendaOrgulho de Roraima, criada pela Resoluçãon. 10, de 08 de abril de 2009, aos fisioterapeutas e terapeutasocupacionaisdo estadode Roraima,em reconhecimento aos relevantes serviços prestados à saúde, ao bem-estar e à qualidade de vida da população roraimense, a seguir descritos:
+Concede a comenda Orgulho de Roraima aos fisioterapeutas terapeutas ocupacionais do estado de Roraima e dá outras providências.
 
-1 - Adia Airan Souza Dos Santos Fisioterapeuta; 11- André Faria Russo-- Fisioterapeuta; 111- Ana Pautade Oliveira -- Fisioterapeuta;
+A ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA faz saber que o Plenário aprovou e eu, presidente da Assembleia Legislativa, promulgo o seguinte decreto legislativo:
 
-IV - Ande Mota de Albuquerque -- Fisioterapeuta;
+**Art. 1°** Fica concedida a comenda Orgulho de Roraima, criada pela Resolução n. 10, de 08 de abril de 2009, aos fisioterapeutas e terapeutas ocupacionais do estado de Roraima, em reconhecimento aos relevantes serviços prestados à saúde, ao bem-estar e à qualidade de vida da população roraimense, a seguir descritos:
 
-V - Daniela Palha de Souza Campos -- Fisioterapeuta;
+1 - Ádla Airan Souza Dos Santos - Fisioterapeuta;
 
-VI - Elda Silvane Machado de Frestas- Fisioterapeuta;
+II - André Faria Russo - Fisioterapeuta;
 
-Vll - Josué Fernandes Barbosa - Fisioterapeuta; Vlll - Márcia Helena Tiecker Sartor Fisioterapeuta;
+III - Ana Paula de Oliveira - Fisioterapeuta;
 
-IX - Irlley Karine Vieira Sirva Fisioterapeuta;
+IV - Anne Mota de Albuquerque - Fisioterapeuta;
 
-X - Flávia Guimarães de Araújo Salva-- Fisioterapeuta;
+V - Daniela Palha de Souza Campos - Fisioterapeuta;
 
-XI - FranciscaMana Lopes da NóbregaLoureiro -- Fisioterapeuta;
+VI - Elda Silvane Machado de Freitas - Fisioterapeuta;
 
-Xll - NaaraTeixeira FontouraGonçalves-- Fisioterapeuta;
+VI - Josué Fernandes Barbosa - Fisioterapeuta;
 
-Xlll - Thales Frederico Ribeiro Fonseca-- Fisioterapeuta;
+VIII - Márcia Helena Tiecker Sartor - Fisioterapeuta;
 
-XIV - Manoella Cada de Almeída Dias Barbosa Fisioterapeuta;
+IX - Iriley Karine Vieira Silva - Fisioterapeuta;
 
-XV - Adriana De Lourdes Xavier Souza Terapeuta Ocupacional;
+X - Flávia Guimarães de Araújo Silva - Fisioterapeuta;
 
-XVI - Gabriela Peneira Meio -- Terapeuta Ocupacional;
+XI - Francisca Marta Lopes da Nóbrega Loureiro - Fisioterapeuta;
 
-XVll - GanaClaryça Dantas Mateus de Meio -- Terapeuta ocupacional; XVlll - Irlene Diana Moreno Rodrigues -- Terapeuta Ocupacional;
+XII - Naara Teixeira Fontoura Gonçalves - Fisioterapeuta;
 
-XIX - Janine Xavier Dos Santos Terapeuta Ocupacional;
+XIII - Thales Frederico Ribeiro Fonseca - Fisioterapeuta;
 
-XX - Márcio Carlos Nascimento de Oliveira -- Terapeuta ocupacional;
+XIV - Manoella Carla de Almeida Dias Barbosa - Fisioterapeuta;
 
-XXI - Luiz FranciscoPascoalFilho -- TerapeutaOcupacional;
+XV - Adriana De Lourdes Xavier Souza - Terapeuta Ocupacional;
 
-XXll - Kézia Frias PeneiraPontas-- TerapeutaOcupacional.
+XVI - Gabriela Pereira Melo - Terapeuta Ocupacional;
 
-Art. 2' Este decreto legislativo entra em vigor na data de sua publicação
+XVII - Gina Claryça Dantas Mateus de Melo - Terapeuta ocupacional;
 
-Palácio Antânio Augusto Marfins, 07 de outubro de 2025
+XVII - Irlene Diana Moreno Rodrigues - Terapeuta Ocupacional;
 
-Deputado SOLDADO SAMPAIO Presidente da Legislativa do Estado de Rorailna
+XIX - Janine Xavier Dos Santos - Terapeuta Ocupacional;
 
-Praçado CentroCívico,202 Centro 4009-5500/5501 na internet: httDs://ál.rr.leg,br/
+XX - Márcio Carlos Nascimento de Oliveira - Terapeuta ocupacional;
+
+XXI - Luiz Francisco Pascoal Filho - Terapeuta Ocupacional;
+
+XXII - Kézia Frias Pereira Pontis - Terapeuta Ocupacional.
+
+**Art. 2°** Este decreto legislativo entra em vigor na data de sua publicação.
+
+Palácio Antônio Augusto Martins, 07 de outubro de 2025.
+
+Deputado Estadual SOLDADO SAMPAIO
+
+Presidente da As mbleia Legislativa do Estado de Roraima
+
+Praça do Centro Cívico, 202 - Centro - CEP 69301-380 - Boa Vista - Roraima - Brasil. Fone (95) 4009-5500/5501. ALE-RR na internet: https://al.rr.leg.br/.

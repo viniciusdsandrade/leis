@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 17, de 25 de junho de 1992
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 GOVEIWO DO ESTADO DE RORAIMA
 
 LEI N2 17 DE 25 DE JUNHO DE 1992

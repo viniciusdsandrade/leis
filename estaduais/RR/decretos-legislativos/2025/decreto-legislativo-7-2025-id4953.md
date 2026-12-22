@@ -13,13 +13,25 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 7, de 08 de abril de 2025
 
-@ 9X ASSEMBI.EiA LEGISI.ATAVA no ESTADO DE RORAimA Ê=iÍI 131)raima
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-DECRETO LEGISLATIVON.007/2025
+Roraima
 
-Concede a Comenda Orgullho de Roraima aos atletas do Atlético lloraima Clube, primeiros campeões roraim-entes de futebol profissional no ano de 1995,que menciona, e dá outras providências.
+ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA Assembleia Legislativa
 
-A ASSEMBLEIA LEGISLATIVA DO ESTADODE RORAIMA faz saberqueo Plenário aprovou e eu, presidente da Assembleia Legislativa, promulgo o seguinte decreto legislativo: Art. I' Fica concedida a Comenda Orgulho de Roraima, criada pela Resolução n. lO, de 08 de abril de 2009, aos primeiros atletas campeõesde futebol proHlssiollal roraimense de 1995 do Atlético Roraima Clube, como também à comissão dos profissionais dos meios de comunicação envolvidos neste campeonato, listados abaixo: 1 - Valdeci Martins dos Santos; 11- Marco Andrade do Nascimento; 111- Marcos Antânio da Costa Silvo;
+DECRETO LEGISLATIVO N. 007/2025
+
+Concede a Comenda Orgulho de Roraima aos atletas do Atlético Roraima Clube, primeiros campeões roraimenses de futebol profissional no ano de 1995, que menciona, e dá outras providências.
+
+A ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA faz saber que o Plenário aprovou e eu, presidente da Assembleia Legislativa, promulgo o seguinte decreto legislativo:
+
+**Art. 1°** Fica concedida a Comenda Orgulho de Roraima, criada pela Resolução n. 10, de 08 de abril de 2009, aos primeiros atletas campeões de futebol profissional roraimense de 1995 do Atlético Roraima Clube, como também à comissão dos profissionais dos meios de comunicação envolvidos neste campeonato, listados abaixo:
+
+I - Valdeci Martins dos Santos;
+
+II - Marco Andrade do Nascimento;
+
+III - Marcos Antônio da Costa Silva;
 
 IV - Eduardo Gener Pinheiro Campos;
 
@@ -27,29 +39,29 @@ V - José Sérgio Leitão Carvalho;
 
 VI - Brasileu Braz Roseno;
 
-Vll - José Ribamar Mereles Sobreiro;
+VII - José Ribamar Mereles Sobreiro;
 
-Vlll - Waldemar de Souza Caldas Filho;
+VIII - Waldemar de Souza Caldas Filho;
 
-IX - Adson da Sirva Vasconcelos;
+IX - Adson da Silva Vasconcelos;
 
-X - Fumando José de Souza;
+X - Fernando José de Souza;
 
 XI - Robertson de Oliveira Vieira;
 
-Xll - José Augusto Macedo Coelho;
+XII - José Augusto Macedo Coelho;
 
-Xlll - Wilem Pinheiro Campos (in memoriam);
+XIII - Wilem Pinheiro Campos (in memoriam);
 
 XIV - Francisco Trajano dos Reis;
 
 XV - Josenildo Barroso Feitoza:
 
-XVI - Francisco Sousa Bezena;
+XVI - Francisco Sousa Bezerra;
 
-XVll - Francisco Samuel Manas Garça;
+XVII - Francisco Samuel Matias Garça;
 
-XVlll - Lindomar Castilho Almeida da Silva (in memoriam);
+XVIII - Lindomar Castilho Almeida da Silva (in memoriam);
 
 XIX - Carlos Alberto Torres dos Santos (in memoriam);
 
@@ -57,20 +69,26 @@ XX - Celino Pinheiro;
 
 XXI - Abílio Otílio Bezerra Filho;
 
-XXll - Waldenildo Moitinha Bentos;
+XXII - Waldenildo Moitinho Bentes;
 
-Praça do Centro Cívico, 202 -- Centro -- CEP 69301 -380 -- Boa Vista -- Roraima -- Brasil. Fine (9:;) 4009-5500/5501 ALE-RR na intemet: httDs://al.rr.leg.br/.
+Praça do Centro Cívico, 202 - Centro - CEP 69301-380 - Boa Vista - Roraima - Brasil. Fone (95) 4009-5500/5501. ALE-RR na internet: https://al.rr.leg.br/.
 
-@ gK ASSEMBLEIA LEGiSLATivA no ESTADO DE RORAÍMA 8ii'iil jloraima
+ASSEMBLELA LECILAIVA DO RSTADO DE RORAIMA FI Roaima
 
-XXlll - Flamarion Tavares de Vasconcelos (in memoriam); XXIV - Lho das Chagas Pereira Filho;
+XXIII - Flamarion Tavares de Vasconcelos (in memoriam);
 
-XXV - Camelo Araújo de Mello.
+XXIV - Lino das Chagas Pereira Filho;
 
-Art. 2' A Mesa Diretora adotará as providências necessáriasà realização de Sessão Especial para entrega da comenda constante do presente instrumento normativo.
+XXV - Camilo Araújo de Mello.
 
-Art. 3' Este decreto legislativo entra em vigor na data de sua public;ação.
+**Art. 2°** A Mesa Diretora adotará as providências necessárias à realização de Sessão Especial para entrega da comenda constante do presente instrumento normativo.
 
-Palácio Antõnio Augusto Martins, 08 de abril de 2025
+**Art. 3°** Este decreto legislativo entra em vigor na data de sua publicação.
 
-Praça do Centro Cívico, 202 -- Centro CEP 69301-380 Boa Vista -- Roraima Brasil. Fode (951)4009-5500/5501 ALE-RR na intemet: httpsi//ql:n:lçp:b!{.
+Palácio Antônio Augusto Martins, 08 de abril de 2025.
+
+AI SOLDADO SAMPAIO
+
+Deputado Estad
+
+Praça do Centro Cívico, 202 - Centro - CEP 69301-380 - Boa Vista - Roraima - Brasil. Fone (95) 4009-5500/5501. ALE-RR na internet: https://al.rr.leg.br/

@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 691, de 29 de dezembro de 2008
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 LEIN° 691 DE 29 DE DEZEMBRO DE 2008.
 
 "Altera Dispositivos da Lei N° 141, de 25 de Julho de 1§96, § Que Disciplina A Justiça de Paz e dá Outras Providencial." S

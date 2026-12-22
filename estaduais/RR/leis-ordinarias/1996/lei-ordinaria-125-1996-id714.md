@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 125, de 09 de maio de 1996
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 ESTADO oe nommA GOVERNO DO ESTADO DE RORAIMAASSE^gL. LEOfSLATIVA
 
 00043Ô &Í96 lo J4 c^3

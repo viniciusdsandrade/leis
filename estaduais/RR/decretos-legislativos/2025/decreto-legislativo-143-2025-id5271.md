@@ -13,20 +13,34 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 143, de 22 de dezembro de 2025
 
-W @li ASSEMBLEIA i,EGISI.ATiçA. OO ESTADO OE ROitAiMA IÍiigi :!:el
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-DECRETO LEGT$LATIVO N. 143/2025
+( Roraima
 
-l)eclara de utilidade pública a Associação Recreativa Furacão, Quadrilha Furacão Caipira.
+ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA Assentiria
 
-A ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMIA fãz saberqueo Plenário aprovou e eu, presidente da Assembleia Legislativa, promulga o seguinte decreto legislativo: Art. I' Fica declarada de utilidade pública, nos termos da Lei Estadia.l n. 050, de 12 de novembro de 1993 e sua alteração, a Associação Recreativa Furacão, também conhecida como Quadrilha Furacão Caipira, associaçãosem ülns lucrativos, inscrita, no CNPJ n. 24.584.964/0001-92.
+DECRETO LEGISLATIVO N. 143/2025
 
-**Parágrafo único.** A entidade a que se refere o capzíf deste artigo, são asseguradosos direitos e vantagens da legislação vigente.
+Declara de utilidade pública a Associação Recreativa Furacão, Quadrilha Furacão Caipira.
 
-Art. 2' Este decreto legislativo entre em vigor na data de sua publicaçÊío
+A ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA faz saber que o Plenário aprovou e eu, presidente da Assembleia Legislativa, promulgo o seguinte decreto legislativo:
 
-Palácio Antõnio AugustcpMartins, 22 de:lembro de 2025
+**Art. 1°** Fica declarada de utilidade pública, nos termos da Lei Estadual n. 050, de 12 de novembro de 1993 e sua alteração, a Associação Recreativa Furacão, também conhecida como Quadrilha Furacão Caipira, associação sem fins lucrativos, inscrita no CNPJ n. 24.584.964/0001-92.
 
-FRANCISCO DOS Assinado de forma digital por SANTOS FRANCISCO DOSSANTOS ÇAMPA10:68371764200 SAM PAIO:6837 1 7642 0,das=2026.02.0617:22:42 00-04'00' Deputado Estadual SOLDAR)O SAMPATO Presidente da Assembleia Legislativa do Estado de Roraima
+**Parágrafo único.** À entidade a que se refere o caput deste artigo, são assegurados os direitos e vantagens da legislação vigente.
 
-Praça do Centro Cívico, 202 Centro CEP 69301-380 Boa Vista Roraima--Brasil. Fine(95) 4009-5500/5501 ALE-RR na intemet: httDs://al.rr.leg.br/
+**Art. 2°** Este decreto legislativo entre em vigor na data de sua publicação.
+
+Palácio Antônio Augusto Martins, 22 dezembro de 2025.
+
+FRANCISCO DOS Assinado de forma digital por FRANCISCO DOS SANTOS
+
+SANTOS SAMPAIO:68371764200
+
+SAMPAI0:683717642 0dos 20260206172242
+
+Deputado Estadual SOLDADO SAMPAIO
+
+Presidente da Assembleia Legislativa do Estado de Roraima
+
+Praça do Centro Cívico, 202 - Centro - CEP 69301-380 - Boa Vista - Roraima - Brasil. Fone (95) 4009-5500/5501. ALE-RR na internet: https://al.rr.leg.br/

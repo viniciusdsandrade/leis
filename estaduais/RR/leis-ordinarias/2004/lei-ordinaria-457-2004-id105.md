@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 457, de 19 de julho de 2004
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 LEI N° 457 DE 19 DE JULHO DE 2004.
 
 "Dispõe sobre o Plano de Cargos e Salários da Agência de Fomento do Estado de Roraima S.A. - AFERR, e dá outras providências."

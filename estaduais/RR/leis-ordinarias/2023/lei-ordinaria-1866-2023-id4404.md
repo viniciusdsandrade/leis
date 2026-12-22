@@ -13,34 +13,42 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 1.866, de 02 de outubro de 2023
 
-Estado de Roraima "Amazânia: património dos brasileiros"
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI Ne 1.866, DE 2 DE OUTUBRO DE 2023.
+LEI N° 1.866, DE 2 DE OUTUBRO DE 2023.
 
-Alteraa Lei n. 1.446,de 31 de dezembrode 2020, que Institui Programa de Recuperação de Créditos Tributários.
+Altera a Lei n. 1.446, de 31 de dezembro de 2020, que Institui Programa de Recuperação de Créditos Tributários.
 
-O GOVERNADORDO ESTADO DERORAIMA: Faço saber que a AssembleiaLegislativado Estado de Roraima aprovou e eu sanciono a seguinte Leí:
+O GOVERNADOR DO ESTADO DE RORAIMA:
 
-Art. l9 A Lei n 1446, de 31 de dezembrode 2020, passaa vigorar com as seguintes alterações:
+Faço saber que a Assembleia Legislativa do Estado de Roraima aprovou e eu sanciono a seguinte Lei:
 
-O caput do art. lg passa a vigorar com a seguinte redação
+**Art. 1º** A Lei n. 1446, de 31 de dezembro de 2020, passa a vigorar com as seguintes alterações:
 
-Art. IQ Ficainstituído Programa de FRecuperação de Créditostributárioscom a finalidadede dispensarou reduzir multas moratórias e/ou punitivas e juros relacionados ao Imposto Sobre Circulação de Mercadorias e Sobre Prestações de Serviços de transporte Interestadual e Intermunicipal e de Comunicação - ICMS, cujos fatos geradores tenham ocorrido até 31 de março de 2023, definitivamente constituídos ou não, inscritos ou não em dívida ativa, inclusive os créditos ajuizados, obsewadas as condições e limites estabelecidos nesta Lei. (NR)
+1 - O caput do art. 1º passa a vigorar com a seguinte redação:
 
-11 O art. 8g passa a vigorar com a seguinte redação
+**Art. 1º** Fica instituído o Programa de Recuperação de Créditos Tributários com a finalidade de dispensar ol reduzir multas moratórias e/ou punitivas juros relacionados ao Imposto Sobre Circulação de Mercadorias e Sobre Prestações de Serviços de Transporte Interestadual e Intermunicipal e de Comunicação - ICMS, cujos fatos geradores tenham ocorrido até 31 de março de 2023, definitivamente constituídos ou não, inscritos ou não em dívida ativa, inclusive os créditos ajuizados, observadas as condições e limites estabelecidos nesta Lei. (NR)
 
-Art. 8e O prazo para adesão ao benefício previsto nesta Lei será fixado por Decreto do Poder Executivo, não podendo exceder a 180 dias da data da instituição do benefício. (NR)
+II - O art. 8º passa a vigorar com a seguinte redação:
 
-Art. 2e Esta lei entra em vigor na data de sua publicação
+**Art. 8º** O prazo para adesão ao benefício previsto nesta Lei será fixado por Decreto do Poder Executivo, não podendo exceder a 180 dias da data da instituição do benefício. (NR)
 
-Palácio Senador Hélio Campos/RR, 2 de outubro de 2023
+**Art. 2º** Esta lei entra em vigor na data de sua publicação.
 
-(assinatura eletrõnica) ANTONIO DENARIUM Governador do Estado de Roraima
+Palácio Senador Hélio Campos/RR, 2 de outubro de 2023.
 
-€ uai ãdu a 'ê....ã Documento assinado eletronicamente por Antonio Denarium, Governador do Estado de Roraima, em 02/10/2023. às La[ Ordinár[8 CASA G]Vi]/[)ATL/LEGi$L©:Tive) ] 0293362 SEÊ22101.001475/2023.12/pg.l
+(assinatura eletrônica) ANTONIO DENARIUM
 
-l ;KiB;i;n' l 18:49, conforme Art. 59, Xlll, "b'', do Decreto Ng 27.971-E/2019
+Governador do Estado de Roraima
 
-A autenticidadedo documento pode ser conferida no endereço informando o código verificador 10097858 e o código CRC 659A8536.
+sei. Documento assinado eletronicamente por Antonio
 
-Lel <)rdlnãria CASA CIVil/DÂTL/LEGISLATIVO ] 02913382 SEt22101.001475/2023.]2/pg.2
+Denarium, Governador do Estado de Roraima, em 02/10/2023, às
+
+Lei Ordinária CASA CIVIL/DATL/LEGISLATIVO 10293362 SEI 22101.001475/2023.12/ pg. 1 I Eletrônica J 18:49, conforme Art. 5º, XIII, "b", do Decreto N° 27.971-E/2019.
+
+A autenticidade do documento pode ser conferida no endereço https://sei.rr.gov.br/autenticar informando o código verificador 10097858 e o código CRC 659A8536.
+
+22101.001475/2023.12 10293362v2
+
+Lei Ordinária CASA CIVIL/DATL/LEGISLATIVO 10293362 SEI 22101.001475/2023.12/ 1 pg.2

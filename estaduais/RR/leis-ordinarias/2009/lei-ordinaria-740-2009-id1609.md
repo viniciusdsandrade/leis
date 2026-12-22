@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 740, de 14 de setembro de 2009
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 LEIN\*-740 DE 14 DE SETEMBRO DE 2009
 
 "Autoriza o Poder Executivo Estadual a doar ao Fundo de Arrendamento Residencial - FAR, representado pela Caixa Econômica Federal, os imóveis que especifica."

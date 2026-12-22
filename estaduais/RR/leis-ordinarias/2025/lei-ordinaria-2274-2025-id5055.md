@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.274, de 24 de outubro de 2025
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 24/10/2025.16:28 SEI/GRR - 19857878 - Lei Ordinária
 
 Estado de Roraima 'Amazõnia: património dos brmileiros"

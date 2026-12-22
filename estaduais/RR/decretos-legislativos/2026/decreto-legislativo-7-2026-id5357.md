@@ -13,32 +13,40 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 7, de 19 de maio de 2026
 
-@ IW®2K ASSEMBLEIALEGisLATivA DOESTADOnE RORAiMA lli$ j:oral=..a
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-DECRETOLEGISLATIVON.007/2026
+ASSEMEUZA LECISLATIVYA DO ESTADO DE RORAIMA IT Roraima
 
-Concede a Comenda Orgulho de Roraima às pessoasque indica e dá outras providências.
+DECRETO LEGISLATIVO N. 007/2026
 
-A ASSEMBLEIALEGISLATIVA DO ESTADODE RORAIMA.faz saberqueo Plenário aprovou e eu, presidenteda Assembleia Legislativa, promulgo o seguinte Decreto Legislativo :
+Concede a Comenda Orgulho de Roraima às pessoas que indica e dá outras providências.
 
-Art. I' Fica concedida a Comenda Orgulho de Roraima, nos termos da Resolução Legislativa n' 010, de 7 de abril de 2009, a: 1 - Alfredo Romoda;
+A ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA faz saber que o Plenário aprovou e eu, presidente da Assembleia Legislativa, promulgo o seguinte Decreto Legislativo:
 
-11 - Aluir Morais Sá;
+**Art. 1º** Fica concedida a Comenda Orgulho de Roraima, nos termos da Resolução Legislativa n° 010, de 7 de abril de 2009, a:
 
-111- André Araújo Padro;
+1 - Alfredo Romoda;
 
-IV - Cleyton lgor Binsfeld
+II - Almir Moraes Sá;
 
-V - Francisco Roque Pesos da Sirva;
+II - André Araújo Padro;
+
+IV - Cleyton Igor Binsfeld
+
+V - Francisco Roque Pesos da Silva;
 
 VI - Gilberto Luiz Ferst; e
 
-Vll - Nulo Antânio Trevisan.
+VII - Nilo Antônio Trevisan.
 
-Art. 2' A Mesa Diretora adotará as providências necessárias à reali:cação de Sessão Especial para entrega da comenda constante do presente instrumento normativo.
+**Art. 2°** A Mesa Diretora adotará as providências necessárias à realização de Sessão Especial para entrega da comenda constante do presente instrumento normativo.
 
-Art. 3' Este Decreto Legislativo entra em vigor na data de sua public.ação.
+**Art. 3°** Este Decreto Legislativo entra em vigor na data de sua publicação.
 
-Palácio Antõnio Augusto Martins, 19 dlemaio de 2026
+Palácio Antônio Augusto Martins, 19 de maio de 2026.
 
-Praça do Centro Cívico, 202 Centro CEP 69301-380 BoaVista Roraíma Brasil. Fone(95) 4009-5500/5501 ALE-RR na internet: llttps://al.ri.leg.br/.
+adual TORGE EVERTON •
+
+Presidente em Exercick Assembleia Legislativa do Estado de Roraima
+
+Praça do Centro Cívico, 202 - Centro - CEP 69301-380 - Boa Vista - Roraima - Brasil. Fone (95) 4009-5500/5501. ALE-RR na internet: https://al.rr.leg.br/

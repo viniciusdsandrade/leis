@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 1.337, de 24 de setembro de 2019
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 © GOVERNO DE RORAIMA Amazõnia: Patrimóniodos Brasileiros
 
 LEI N' / .s3 + DE z4 DE SETEMBRO DE 20]9

@@ -13,36 +13,48 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.362, de 01 de abril de 2026
 
-Estado de Roraima Amazânia:património dos brasitei.ros
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI NQ 2.362, DE le DE ABRIL DE 2026
+Estado de Roraima
 
-Di.spõesobre revisão geral anual de 2026e fixa a data-base para revi.são geral anual das remunerações, salários, subsídios, proventos e pensões dos servi.dores civis; e militares. ati.vos, i.nativos e pensa.onistas da Admi.ni.stração Di.reta, Autárquica e Fundacional do PoderExecutivo do Estadode Roraima.e dá out ras p rovi.dênci.as.
+"Amazônia: patrimônio dos brasileiros"
 
-O GOVERNADOR DO ESTADO DE RORAIMA
+LEI Nº 2.362, DE 1º DE ABRIL DE 2026.
 
-Faço saber que a Assemblei.a Lega.slativa aprovou e éu sanciono a segui.nte Lei
+Dispõe sobre revisão geral anual de 2026 e fixa data-base para revisão geral anual das remunerações, salários, subsídios, proventos e pensões servidores civis militares, ativos, inativos pensionistas da Administração Direta, Autárquica e Fundacional do Poder Executivo do Estado de Roraima, e dá outras providências.
 
-Art. le Em cumprimentoao art. 37, inciso X, da Constituição da República, e do art. 20-C, da Cona;tituiçãodo Estado, fica conceda.da a Revi.sãoGeral Anual, para o IExercíciode 2026, no percentual de 6,5% (seis vírgula cinco por c-cinto), sendo este percentual aplicável às remunerações, satári.os, subsídios, proventos e pensões dos servi.dores civis e militares, ati.vosilie inativos e pensioni.star, no âmbito da Admini.stra-çãoDiretá, Autárquica e Fundacionat do Poder Executivo do Estado de Roraima $..1g 0 disposto no capot deste artigo cclmpreende i;os servi.dores públicos ocupantes de cargos efetivos, com:i.ssionados' e de função de confiança $ 2Q Além do percentual previsto no c.aput, ficam instituídas parcelas anuais de recomposição, no percen'l:uat de 2,4% (dois vírgula quatro por cento), a serem aplicadas anualmente no período de 2027 a 2030, em cada exercício, somadasà variação acumulada do índice Nacional de Preços ao Consumidor Arnpto -- IPCA, apurado.pel.o Insti.tuto Brasileiro de Geografi.ae Estatística, referente ao exercício imediatamenteanterior
+S
 
-Art. 2g As despesasresultantes da apLicaçêiodesta Lei correrão à conta das dotações próprias das Unidades Orçamentárias, consignadas no Orçamento do Poder Executivo, da Ai:lmi.nistração Públi.ca Estadual Direta e Indireta. '
+**§ 1º** O GOVERNADOR DO ESTADO DE RORAIMA:
 
-Art 3Q Fica fi.xada em le de março a data-base para a
+Faço saber que a Assembleia Legislativa aprovou e eu sanciono a seguinte Lei:
 
-revisão geral anual da remuneraçãoe dos proventos dos servidores públicos ativos, inativos e pensioni.star do Poder Executivo
+**Art. 1º** Em cumprimento ao art. 37, inciso Xi da
 
-Art. 4g Esta Lei entra em vigor na data de sua publicação, com efeitos a partir de lg de abril de 2021ii
+Constituição da República, e do art. 20-C, da Constituição do Estado, fica concedida a Revisão Geral Anual, para o Exercício de 2026, no percentual de 6,5% (seis vírgula cinco por cento), sendo este percentual aplicável às remunerações, salários, subsídios, proventos e pensões dos servidores civis e militares, ativos. e inativos e pensionistas, no âmbito da Administração Direta, Autárquica e Fundacional do Poder Executivo do Estado de Roraima.
 
-Palácio Senador Hélio Campos/RR, le de abril de 2026
+**§ 1º** 0 disposto no caput deste artigo compreende os servidores públicos ocupantes de cargos efetivos, comissionados e de função de confiança.
 
-(assinatura eLetrânica) EDILSONDAMIAOLIMA Governador do Estado de Roraima
+**§ 2°** Além do percentual previsto no caput, ficam instituídas parcelas anuais de recomposição, no percentual de 2,4% (dois vírgula quatro por cento), a serem aplicadas anualmente no período de 2027 a 2030, em cada exercício, somadas à variação acumulada do Índice Nacional de Preços ao Consumidor Amplo - IPCA, apurado pelo Instituto Brasileiro de Geografia e Estatística, referente ao exercício imediatamente anterior.
 
-Documento assinado eLetronicamente por Edilson Damião Lama, Governador do Estado de Roraima, em 01/04/2026, às 22:53, conforme Art. 5Q, Xlll, ''b'', do Decreto NP 27.971 E/2019
+**Art. 2º** As despesas resultantes da aplicação desta lei correrão à conta das dotações próprias das Unidades Orçamentárias, consignadas no Orçamento • do Poder Executivo, da Administração Pública Estadual Direta e Indireta.
 
-A autenticidade do documentopode ser conferidi3 no
+**Art. 3º** Fica fixada em 1º de março a data-base para a revisão geral anual da remuneração e dos proventos dos servidores publicos ativos, inativos e pensionistas do Poder Executivo.
 
-W endereço código
+**Art. 4º** Esta Lei entra em vigor na data de sua publicação, com efeitos a partir de 1º de abril de 2026.
 
-13101.0000782/2026.83 verificador 21862914 e o cedi.go r i.nformando CRC C061L9B88 o
+Palácio Senador Hélio Campos/RR, 1º de abril de 2026.
 
-21863934v2
+(assinatura eletrônica)
+
+EDILSON DAMIÃO LIMA
+
+Governador do Estado de Roraima
+
+Documento assinado eletronicamente por Edilson Damião sei! Lima, Governador do Estado de Roraima, em 01/04/2026, às assinatura 22:53, conforme Art. 5º, XIII, "b", do Decreto Nº 27.971- eletronica
+
+E/2019.
+
+A autenticidade do documento pode ser conferida no endereço https://sei.rr.gov.br/autenticar informando o código verificador 21862914 e o código CRC C0619B88.
+
+13101.0000782/2026.83 21863934v2

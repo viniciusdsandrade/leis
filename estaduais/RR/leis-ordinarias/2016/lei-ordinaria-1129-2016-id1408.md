@@ -13,50 +13,63 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 1.129, de 28 de novembro de 2016
 
-ESTADO DE ROR4flIA “Amazônia: Património dos Brasileiros”
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
 LEI N° 1.129 DE 28 DE NOVEMBRO DE 2016.
 
-Autoriza o Poder Executivo a abrir ao Orçamento Fiscal do Estado, em favor da Empresa Rádio e Televisão Difusora de Roraima RADIORAIMA, - Crédito Suplementar no valor global de RS32.844,08(trinta e dois mil, oitocentos e quarenta e quatro reais e oito centavos), para reforço de dotações constante da Lei Orçamentária vigente.
+Autoriza o Poder Executivo a abrir ao Orçamento Fiscal do Estado, em favor da Empresa Rádio e Televisão Difusora de Roraima RADIORAIMA, Crédito Suplementar valor global de R$32.844,08(trinta e dois mil, oitocentos e quarenta e quatro reais e oito centavos), para reforço de dotações constante da Lei Orçamentária vigente.
 
-A GOVERNADORA DO ESTADO DE RORALMA Faço saber que a Assembleia Legislativa decreta e eu sanciono a seguinte Lei:
+A GOVERNADORA DO ESTADO DE RORAIMA
 
-Ad. 1° Fica o Poder Executivo autorizado a abrir ao Orçamento Fiscal do Estado (Lei n° 1031, de 21 de janeiro de 2016), em favor da Empresa Rádio e Televisão Difusora de Roraima RADIORAIMA, Crédito Suplementar no valor global de R$ 32.844,08 (trinta e
+Faço saber que a Assembleia Legislativa decreta e eu sanciono a seguinte Lei:
 
-dois mil, oitocentos e quarenta e quatro reais e oito centavos), para reforço de dotações constante da Lei Orçamentária vigente, tendo por objeto o atendimento da programação constante do Anexo 1 desta Lei.
+**Art. 1°** Fica o Poder Executivo autorizado a abrir ao Orçamento Fiscal do Estado (Lei n" 1031, de 21 de janeiro de 2016), em favor da Empresa Rádio e Televisão Difusora de Roraima - RADIORAIMA, Crédito Suplementar no valor global de R$ 32.844,08 (trinta e dois mil, oitocentos e quarenta e quatro reais e oito centavos), para reforço de dotações constante da Lei Orçamentária vigente, tendo por objeto o atendimento da programação constante do Anexo I desta Lei.
 
-**Parágrafo único.** O Decreto de Abertura de Crédito Suplementar de que trata o
+**Parágrafo único.** O Decreto de Abertura de Crédito Suplementar de que trata o Arl. 10 estabelecerá o detalhamento até o nível de natureza de despesa, observadas as disposições contidas nesta Lei e na legislação vigente.
 
-**Art. 1°** estabelecerá o detalhamento até o nível de natureza de despesa, observadas as disposições contidas nesta Lei e na legislação vigente.
-
-**Art. 2°** Os recursos necessários à execução do disposto no Art. 1° decorrerão de recursos provenientes de Excesso de Arrecadação da Fonte 150 Recursos Próprios da —
-
-Entidade, no valor de R$ 32.844,08 (trinta e dois mil, oitocentos e quarenta e quatro reais e oito centavos), conforme Anexo II, desta Lei, nos termos do inciso II do Art. 43 da Lei 4.320/64.
+**Art. 2º** Os recursos necessários à execução do disposto no Art. 1º decorrerão de recursos provenientes de Excesso de Arrecadação da Fonte 150 - Recursos Próprios da Entidade, no valor de R$ 32.844,08 (trinta e dois mil, oitocentos e quarenta e quatro reais e oito centavos), conforme Anexo II, desta Lei, nos termos do inciso II do Art. 43 da Lei 4.320/64.
 
 **Art. 3°** Esta Lei entra em vigor na data de sua Publicação.
 
 Palácio Senador Hélio Campos, 28 de novembro de 2016.
 
-Palilcio Senador IIéIió Campos Praça do Ccntro Cívico s - (‘EP: b9.30 1-380 43oa Vista-RR — Brasil F-maiL:gahinctc gabgov.rr.gov.hr Fone’Fax: (95) 212)7931) /21217932
+SUELY CAMPOS
 
-ESTADO DE RORAIjL4 “Amazónia• Património dos Brasileiros
+Governadora do Estado de Roraima
 
-13 COVERNiliORIA DO ESTIDO DE R0RUI. 1341)1 EMPRESA RÁDIO E TEI.EVISiODIFOSOR DE RORAII - RADIORAIl
+Palácio Senador Hélio Campos
 
-FONJE: 150- RECI 11505 PRÓPRIOS D. ENIltflDE 0$ IMII (REDITO SI PI.EIENflR NENO 1(H) (‘ROlETa DE 1.11V DE DE DE 201h.
+Praça do Centro Cívico s/n" - CEP: 69.301-380 - Boa Vista-RR - Brasil
 
-PROGR%I DE TRDU 110 - (S Pl,EIENiAÇi0) flE PROJETO II) DE iGlu, ( (mIGO EsIEcl1I( CiO 32.844.08 32.843.08 1 1 ).ft 5)0 \t (II 5
+E-mail. gabinete @ gabgov.n.gov.b
 
-28-13(15 125.U()S IIlItO%I0SI(AI 0)5
+ESTADO DE RORAIMA
 
-125431)5 31843,Os INW.ICNt Ãtzi lflIt.S..S0l)I INIORNI.\fllI 5 —
+"Amazônia: Património dos Brasileiros"
 
-‘101)510V) LA nvuI(;A( SI) 1)) 15117KM \(úI 5 1)1 SI) RI 551 púli, (3) 1 1))) USAI) ))OSISI) M. 1)) 10:51)11)
+130 EMPRESA LADO E EDE S DESORA DE HORUM 1 - RADIORIN.
 
-23722)1020)8 00 R\tI0S-Ul/At .S0I).\SAt 1’)) 50) RAOKE)i0.S.St) 1 12 833(15 12 5M& III SI’) %.\S 1001)1 SI) 5 .
+FONTE: 150- - RECURSOS PRÓPRIOS OS ENTIDADE CREDITO SUPLEMENTAR HS 1.00
 
-150 li 156,00 25 256.0)) 11’)D39 .OUiRt)S SI (IV)) 051W 1111(111(1)5 II SS0\JI.RiDI( A SI) 7588.05 7588.05 310037—)))IItlOAt Óis IRIIIUIAIIIAS 1 (t)S)ItlIIbIIv.\S
+AVEXO I DO PROJETO DELEIN DE DE DE 2086.
 
-•1 (VIU, 32.844,08 32.11440K
+PROGRAVIS DE TRABALHO - (SEPLEMENTAÇÃO)
 
-Palácio Senador Hélio Campos Praça do Centro Cívico s,n°— CEP: 69.301-380 -Boa Vista-RR Brasil E-mail.:gahinete Edgabgov.rr.gov.hr Fone Fax: (951 21217930 / 21217932
+| CONGO | ESPECIFICACÃO | IFTEL PROJETO | ATIVIDADE | TOT.NI. |
+|---|---|---|---|---|
+| COMUNICAÇÕES |  |  | 33.18-41,008 | 32.941,134 |
+| TELECOMUNICACÓLS |  |  | 32844,08 | 32H40 |
+|  | BAVULGACADE DEUSÄODE INFORMAÇOES |  | 32.H4408 | 32844,08 |
+|  | NOVE RA DIVULGAÇÃO DE INI ORMACOLS DE INTERESSE PÚBIC |  |  |  |
+|  | DEUSÃO DO SISTEMA DE RADI |  |  |  |
+| 1472201320018 | PERACIONALIZACÃO DAS ACOES DE RADIEUSO |  |  |  |
+|  | DESPESAS CORRI NIE |  | 37 844, (18 | 32814,08 |
+|  | 39039- OUTROS SERVICOS DE LEREIROS PESSOA JURÍDE |  | 25256,04 | 25.256,000 |
+|  | SHAZ- OBUGAÇOES TRIBUS AMAS E CONT RISUSIV, | 1500/ | 7.544,09 | 758808 |
+|  |  | TOTAL | 32.84-,08 | 33.840,04 |
+
+Palácio Senador Hélio Campos
+
+Praça do Centro Cívico s/n" - CEP: 69.301-380 -Bou Vista-RR - Brasil
+
+E-mail.:gabinele @gabgov.r.gov.br

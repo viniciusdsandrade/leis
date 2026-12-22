@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 357, de 30 de dezembro de 2002
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 1 I •' '•'• "O DE RORAIMA >A LEGISLATIVA DES". i.JO: \_ RECEEI 0"C T.:'íAL EM: / I \_\_ '• he m,n
 
 Awlnaturu \ 'AMAZÔNIA: PATRIMÔNIO DOS BRASILEIROS"

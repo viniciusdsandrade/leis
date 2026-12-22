@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 633, de 07 de janeiro de 2008
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 k - GOVERNO DE RORAIMA S y "Amazônia: Patrimônio dos Brasileiros" S
 
 LEIN° 633 DE 7 DE JANEIRO DE 2008 g

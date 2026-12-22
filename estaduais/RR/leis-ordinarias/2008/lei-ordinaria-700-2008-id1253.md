@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 700, de 31 de dezembro de 2008
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 GOVERNO DE RORAIMA § "Amazônia: Patrimônio dos Brasileiros" S
 
 LEI N° 700 DE 31 DE DEZEMBRODE 2008. | Si

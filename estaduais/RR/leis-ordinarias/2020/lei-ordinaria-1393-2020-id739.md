@@ -13,30 +13,40 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 1.393, de 07 de maio de 2020
 
-Estado de Roraima Amazõnia: patrimõtlio dos blasiteiros
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI N' 1.393DE 7 DE MAIO DE 2020
+LEI N° 1.393 DE 7 DE MAIO DE 2020.
 
-'Autoriza o Poder Executivo a criar gratificação de 50% do salário base dos servidores da Saúde estadualque atuarem no combateà epidemia de COVIL-19 no estado de Roraima e dá outras providências.
+"Autoriza o Poder Executivo a criar gratificação de 50% do salário cais dis ste Cos da ido estada de rarem no combate à epidemia de estado Roraima outras providências."
 
-O GOVERNADOR DO ESTADO DE RORAl&IA Faço saber que a Assembleia Legislativa do Estado de Roraima aprovou e eu sanciono a seguinte Lei
+O GOVERNADOR DO ESTADO DE RORAIMA,
 
-Art. I' Fica o Govemo do Estado de Roraima autorizado a criar grau.ncação de 50% do salário base dos servidores da saúde, bem como do sistema de segurança pública estadual que atuarem no combate à epidemia do novo coronavírus -- COVID-19 e tiverem contato direto com pessoas infectadas.
+Faço saber que a Assembleia Legislativa do Estado de Roraima aprovou e eu sanciono a seguinte Lei:
 
-**Parágrafo único.** A gratificação prevista no capuz deste artigo terá duração enquanto perdurar o Decreto n' 28.635-E, de 22 de março de 2020, de autoria do Poder Executivo, que instituiu o estado de calamidade pública em Roraima.
+**Art. 1º** Fica o Governo do Estado de Roraima autorizado a criar gratificação de 50% do salário base dos servidores da saúde, bem como do sistema de segurança pública estadual que atuarem no combate à epidemia do novo coronavírus - COVID-19 e tiverem contato direto com pessoas infectadas.
 
-Art. 2' Para efeitos desta Lei, considera-se surto epidêmico a elevação brusca, temporária e significativamente acima do esperado, de uma determinada doença infecciosa, na qual os casos estão relacionados entre si, atingindo uma área geográfica delimitada ou uma população.
+**Parágrafo único.** A gratificação prevista no caput deste artigo terá duração enquanto perdurar o Decreto n° 28.635-E, de 22 de março de 2020, de autoria do Poder Executivo, que instituiu o estado de calamidade pública em Roraima.
 
-Art. 3' As despesas decorrentes da implantação desta Lei correrão por conta das dotações orçamentárias próprias, suplementadas se necessário.
+**Art. 2º** Para efeitos desta Lei, considera-se surto epidêmico a elevação brusca, desa rei,
 
-Art. 4' Esta lei entra em vigor na data de sua publicação
+temporária e significativamente acima do esperado, de uma determinada doença infecciosa, na qual os casos estão relacionados entre si, atingindo uma área geográfica delimitada ou uma população.
 
-Palácio Senador Hélio Campos, 7 de maio de 2020
+**Art. 3º** As despesas decorrentes da implantação desta Lei correrão por conta das dotações orçamentárias próprias, suplementadas se necessário.
 
-ASSEMBLEIA LEGISLATIVA DE ROF{AIMA $UPE RINS' E ND ÊNCtA LEG ISLAT IVA (assiytclílira eietrõtiica) f' PROTOCOLO LEGISLATIVO ANTONIO DENARIUM Govemador do Estado de Roraima lRecebidoem:.ÉZ2./ os'/s;2;2c) às ...ZZ.:Oc2 hrs
+**Art. 4°** Esta lei entra em vigor na data de sua publicação.
 
-Documentoassinadoeletronicamente por Antonio Denarium, Governador do Estado de Roraima en] 07/05/2020, às 18:47, conforme Art. 5', Xlll, "b", do Decreto N' 27.971-E/2019
+Palácio Senador Hélio Campos, 7 de maio de 2020.
 
-A autenticidade do documento pode ser conferida no endereço bgi29;ZZ$9j:ug informando o código veriâicador 0160676 e o código CRC DICF04DI
+ASSEMBLEIA LEGISLATIVA DE RORAIMA SUPERINTENDÊNCIA LEGISLATIVA
 
-W 0160676v5 13 101.002250/2020.40
+(assinatura eletrônica) ANTONIO DENARIUM PROTOCOLO LEGISLATIVO Recebido em: 07/0512020
+
+Governador do Estado de Roraima às 18:00hrs
+
+sei! 6D Documento assinado eletronicamente por Antonio Denarium, Governador do Estado de Roraima, assinatura em 07/05/2020, às 18:47, conforme Art. 5°, XIII, "b", do Decreto N° 27.971-E/2019.
+
+eletrônica (
+
+A autenticidade do documento pode ser conferida no endereço https://sci.r.gov.br/autenticar informando o código verificador 0160676 e o código CRC D1CF04D1.
+
+13101.002250/2020.40 01606765

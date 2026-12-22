@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 128, de 30 de maio de 1996
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 GOVERNO DO ESTADO DE RORAIMA ^ ^ pc ry^^ AS5E?.fe";r', : -'\*m
 
 LEI No 128 /96 de 30 de maio de 1996. " w' '' '" -? m % 3n T- ?6

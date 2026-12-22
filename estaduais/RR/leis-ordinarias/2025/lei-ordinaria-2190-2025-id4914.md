@@ -13,17 +13,25 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.190, de 28 de abril de 2025
 
-@'K ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIM[A n LEIN.2.]90,DE28DE ABRIL DE2025
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Autoriza o Poder Executivo a criar o Programa de Odontologiül Preventiva nas escolasestaduaisdo estadode Roraima e dá outras providências.
+LEI N. 2.190, DE 28 DE ABRIL DE 2025
 
-O Presidente da ASSEMBLEIALEGISLATlyA DO ESTADODE Roja.ALMApromulga, nos termos do $ 8' do art. 43 da ConstituiçãoEstaduala seguinteLei, resultantede prometo vetado pelo Governador do Estado de Roraima e veto rejeitado pelo parlamento estadual:
+Autoriza o Poder Executivo a criar o Programa de Odontologia Preventiva nas escolas estaduais do estado de Roraima e dá outras providências.
 
-Art. I' Fica criado o Programa de Odontologia Preventiva nas escolas estaduais do estado de Roraima - Sorriso Popa.
+O Presidente da ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA promulga, nos termos do § 8º do art. 43 da Constituição Estadual a seguinte Lei, resultante de projeto vetado pelo Governador do Estado de Roraima e veto rejeitado pelo parlamento estadual:
 
-Art. 2' As Secretarias do Estado de Saúde e de Educação implementarão o Programa Sorriso Pape -- Programa de Odontologia Preventiva nas escolas estaduaisdo estado de Roraima, que terá como público-alvo os alunos matriculados desde o I' ano do ensino fundamental até o 3' ano do ensino médio
+**Art. 1º** Fica criado o Programa de Odontologia Preventiva nas escolas estaduais do estado de Roraima - Sorriso Pope.
 
-Art. 3' As ações a serem desenvolvidas no âmbito das unidades de ensino, com frequência semestral, compreenderão: 1 - palestras, debates, distribuição de impressos educativos, exibição de filmes expc-sições práticas; 11- ensino da técnica carreta de escovaçãoe do uso regular do flo dental; 111- evidenciação da placa bacteriana;
+**Art. 2º** As Secretarias do Estado de Saúde e de Educação implementarão o Programa Sorriso Pope - Programa de Odontologia Preventiva nas escolas estaduais do estado de Roraima, que terá como público-alvo os alunos matriculados desde o 1º ano do ensino fundamental até o 3º ano do ensino médio.
+
+**Art. 3º** As ações a serem desenvolvidas no âmbito das unidades de ensino, com frequência semestral, compreenderão:
+
+1 - palestras, debates, distribuição de impressos educativos, exibição de filmes exposições práticas;
+
+II - ensino da técnica correta de escovação e do uso regular do fio dental;
+
+III - evidenciação da placa bacteriana;
 
 IV - aplicação tópica de flúor;
 
@@ -31,14 +39,22 @@ V - fornecimento de kits de higiene bucal;
 
 VI - sendo constatada necessidade de tratamento, o(a) aluno(a) será encaminhado para a Unidade Básica de Saúde para atendimento.
 
-Art. 4' Para ampliar o alcance das ações a serem desenvolvidas, poderá o govemo estabelecer: 1- parcerias com Faculdades e o Conselho Regional de Odontologia; 11- colaboração com profissionais da área, especialistas no segmento, de entidades públicas e privadas; 111- celebrar convênios com instituições públicas e/ou privadas com a finalidade de}atender aos objetivos propostos nesta Lei.
+**Art. 4°** Para ampliar o alcance das ações a serem desenvolvidas, poderá o governo estabelecer:
 
-Art. 5' As despesas decorrentes da aplicação desta Lei correrão à conta de dotaçõe!; orçamentárias próprias, consignadas no orçamento vigente.
+I - parcerias com Faculdades e o Conselho Regional de Odontologia;
 
-Art. 6' Esta Lei entra em vigor na data de sua publicação
+Il - colaboração com profissionais da área, especialistas no segmento, de entidades públicas e privadas;
 
-Palácio Antânio Augusto Martins, 28 de abril de 2025
+III - celebrar convênios com instituições públicas e/ou privadas com a finalidade de atender aos objetivos propostos nesta Lei.
 
-Deputado SOLDADO SAMPAIO Legislativa do Estado de Roraima
+**Art. 5°** As despesas decorrentes da aplicação desta Lei correrão à conta de dotações orçamentárias próprias, consignadas no orçamento vigente.
 
-Praça do Centro 4009-5500/5501 .4LE-RR na intemet: httDs://al.rr.leg.br/
+**Art. 6°** Esta Lei entra em vigor na data de sua publicação.
+
+Palácio Antônio Augusto Martins, 28 de abril de 2025.
+
+adual SOLDADO SAMPAIO
+
+Presidente embleia Legislativa do Estado de Roraima
+
+Praça do Centro Cívico, 202 - Centro - CEP 69301-380 - Boa Vista - Roraima - Brasil. Fone (95) 4009-5500/5501. ALE-RR na internet: https://al.rr.leg.br/.

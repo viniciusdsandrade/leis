@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 98, de 09 de março de 2006
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 Do-3<^\ '\_>Ví/oblob
 
 LEI COMPLEMENTAR N" 098 DE O9 DE MARÇO DE 2006.

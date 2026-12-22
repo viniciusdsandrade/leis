@@ -13,20 +13,26 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 63, de 29 de outubro de 2024
 
-@ @8ãgK ASSEMBLEIA LEGiSLATivA DO ESTADO DE RORAÍMA lEi$i :==!elmo
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-DECRETOLEGTSLATIVON.063/2024
+ASSEMELSA LEGISLATIVA DO ESTADO DE RORAIMA E Roraima
 
-Concedea Comenda Orgulho de Roraima l/z menor/am ao professe.rDr. Rafael da Silva Oliveira.
+DECRETO LEGISLATIVO N. 063/2024
 
-A ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMIA faz saberque o Plenário aprovou e eu, Presidenteda Assembleia Legislativa, promulgo o seguinte Decreto Legislativo:
+Concede a Comenda Orgulho de Roraima in memoriam ao professor Dr. Rafael da Silva Oliveira.
 
-Art. I' Fica concedida a Comenda Orgulho de Roraima, criada pela Resolução n. lO, de 08 de abril de 2009, /n memoríam,ao professordoutor Rafael da Silvo Oliveira, pelos relevantes serviços prestados, bem como o legado acadêmico que inclui Roraima e a BR-174 em diversas pesquisas com foco na organização espacial e eixos de transportes em Roraima.
+A ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA faz saber que o Plenário aprovou e eu, Presidente da Assembleia Legislativa, promulgo o seguinte Decreto Legislativo:
 
-Art. 2' A Mesa Diretora adotará as providências necessáriaspar;a a realização de SessãoEspecial para entrega da comenda constante do presente instrumento normativo.
+**Art. 1°** Fica concedida a Comenda Orgulho de Roraima, criada pela Resolução n. 10, de 08 de abril de 2009, in memoriam, ao professor doutor Rafael da Silva Oliveira, pelos relevantes serviços prestados, bem como o legado acadêmico que inclui Roraima e a BR-174 em diversas pesquisas com foco na organização espacial e eixos de transportes em Roraima.
 
-Art. 3' Este decreto legislativo entra em vigor na data de sua publica(;ão.
+**Art. 2°** A Mesa Diretora adotará as providências necessárias para a realização de Sessão Especial para entrega da comenda constante do presente instrumento normativo.
 
-Palácio Antânio Augusto Martins, 29 de outubro de 2024
+**Art. 3°** Este decreto legislativo entra em vigor na data de sua publicação.
 
-Praça do Centro Cívico, 202 -- Centro - CE-RR nO1'380 -- a -- Brasil. Fone (95) 4009-5500/5501
+Palácio Antônio Augusto Martins, 29 de outubro de 2024.
+
+Deputado Estadual SOLDADO SAMPAIO
+
+Presidente da Assembleia Legislativa do Estado de Roraima
+
+Praça do Centro Cívico, 202 - Centro - CEP 69301-380 - Boa Vista - Roraima - Brasil. Fone (95) 4009-5500/5501. ALE-RR na internet: https://al.rr.leg.br/.

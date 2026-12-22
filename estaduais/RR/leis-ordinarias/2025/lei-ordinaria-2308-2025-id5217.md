@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.308, de 31 de dezembro de 2025
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 30/1Z/Zoê5,19:z7 $Et/(3RR- 2Q6521Q6 - Lel OrdlnáNa
 
 Estada á Roraíana "Antazõnin: palriiltõúiü dog brasileiras"

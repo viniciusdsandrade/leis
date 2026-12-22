@@ -13,26 +13,42 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.368, de 01 de abril de 2026
 
-Estado de Roraima "Amazânia: património dos brasileiros" LE[ Ne 2.368, DE ].Q DE ABRIL DE 2026
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Altera a Lei ne 1.666 de 8 de abri.t de 2022. que di.spõe sobre a exti.nção da Companha.a Energéti.ca de Roraima CERR.
+Estado de Roraima
 
-O GOVERNADORDO ESTADO DE RORAIMA:
+"Amazônia: patrimônio dos brasileiros"
 
-Faço saber que a Assembleia Legislativa aprovou e eu sancione a seguinte Lei
+LEI Nº 2.368, DE 1º DE ABRIL DE 2026.
 
-Art. lg 0 artigo 2e da Lei ne 1.666 de 8 de abri.l de 2022, passa a vigorar com a seguinte redução "Art. 2e 0 processo de extinção da Companha.a Energéti.ca de Rorai.ma -- CERR iniciar-se-á coM a sua li.quidação e vi.gorará até 31 de dezembro:gde 2C)26, devendo a nomeação do líquidante, oul.. a manutenção do designado anteri.ormente, observar expressamenteo di.sposto nos $r$ 2Q e 3e do artigo ].7 da Lei. nQ 13.303/201(i, sem prejuízo dos demai.s requisi.tos previstos no mesmo di.sposi.tivo legal." (NR)
+Altera a Lei n° 1.666, de 8 de abril de 2022, dispõe sobre extinção da Companhia Energética de Roraima - CERR.
 
-Art 2e Esta Lei entra em vigor na deita de sua publicação
+O GOVERNADOR DO ESTADO DE RORAIMA:
 
-Palácio Senador Hélio Campos/RR, le de abril de 2026
+Faço saber que a Assembleia Legislativa aprovou e eu sanciono a seguinte Lei:
 
-(assinatura etetrõnica) EDILSONDAMIAOLIMA Governador do Estado de Roraima
+**Art. 1º** 0 artigo 2º da Lei nº 1.666, de 8 de abril de 2022, passa a vigorar com a seguinte redação:
 
-Documento assinado eLetronicamente por Editson Damião $ei Lama, Governador do Estado de Roraima, em 01/0z1/2026, às 22:53, conforme Art. 5e, Xllll, ''b'', do Decreto NQ 27.971 E/2019
+"Art. 2º O processo de extinção da Companhia Energética de Roraima - CERR iniciar-se-á com sua liquidação e vigorará até 31 de dezembro de 2026, devendo a nomeação do liquidante, manutenção do designado anteriormente, observar expressamente o disposto 65 2º e 3º do artigo 17 da Lei n° 13.303/2016, sem prejuízo demais requisitos previstos dispositivo legal." (NR)
 
-]ÜRFj:A autenticidade do documento pode ser conferida no
+**Art. 2º** Esta Lei entra em vigor na data de sua publicação.
 
-ende reço informando o código verificador 21863369 e o código CRC A663i3E38
+Palácio Senador Hélio Campos/RR, 1º de abril de 2026.
 
-13101.0003235/2024.98 2].864116v2
+(assinatura eletrônica)
+
+EDILSON DAMIÃO LIMA
+
+Governador do Estado de Roraima
+
+Documento assinado eletronicamente por Edilson Damião sei! Lima, Governador do Estado de Roraima, em 01/04/2026, às assinatura eletrónica 22:53, conforme Art. 5º, XIII, "b", do Decreto Nº 27.971-
+
+E/2019.
+
+A autenticidade do documento pode ser conferida no
+
+\*endereço https://sei.rr.gov.br/autenticar informando o
+
+código verificador 21863369 e o código CRC A6633E38.
+
+13101.0003235/2024.98 21864116v2

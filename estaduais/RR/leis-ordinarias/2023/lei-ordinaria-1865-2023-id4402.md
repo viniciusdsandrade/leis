@@ -13,38 +13,50 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 1.865, de 02 de outubro de 2023
 
-Estado de Roraima "Amazânia: património dos brasileiros"
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI Ne 1.865, DE 2 DE OUTUBRO DE 2023
+Estado de Roraima
 
-Institui no Estado de Roraíma a Semana de Conscientização sobre as Mudanças Climáticas.
+"Amazônia: patrimônio dos brasileiros"
 
-O GOVERNADORDO ESTADO DERORAIMA: Faço saber que a Assembleia Legislativa do Estado de Roralma aprovou e eu sanciono a seguinte Lei:
+LEI Nº 1.865, DE 2 DE OUTUBRO DE 2023.
 
-Art. IQ Fica instituída no Estado de Roraima a Semana Estadual de Conscientização sobre Mudanças Climáticas, que ocorrerá, todos os anos, na semana do dia 16 de março.
+Institui no Estado de Roraima a Semana de Conscientização sobre as Mudanças Climáticas.
 
-Art. 2e A Semana de Conscientização sobre Mudanças Climáticas deverá ser incorporada ao Calendário Oficial de Eventos do Estado de Roraima.
+• GOVERNADOR DO ESTADO DE RORAIMA: Faço saber que a Assembleia Legislativa do Estado de Roraima aprovou e eu sanciono a seguinte Lei:
 
-Art 3Q A Semana de Conscientização sobre Mudanças Climáticas tem como objetivos;
+**Art. 1º** Fica instituída no Estado de Roraima a Semana Estadual de Conscientização sobre Mudanças Climáticas, que ocorrerá, todos os anos, na semana do dia 16 de março.
 
-1 - promover a conscientização quanto às mudanças climáticas que ocorrem em todo o mundo, principalmentequanto aos impactos no Estado de Roraima;
+**Art. 2º** A Semana de Conscientização sobre Mudanças Climáticas deverá ser incorporada ao Calendário Oficial de Eventos do Estado de Roraima.
 
-11- estimular a participação da sociedade para a prática de atou que reduzam os impactos climáticos;
+**Art. 3º** A Semana de Conscientização sobre Mudanças Climáticas tem como objetivos:
 
-111- fomentar toda e qualquer ação em prol da causa ambiental principalmente da redução dos danos climáticos; e
+1 - promover a conscientização quanto às mudanças climáticas que ocorrem em todo o mundo, principalmente quanto aos impactos no Estado de Roraima;
 
-IV - promover eventos científicosvoltados, especialmente,para a comunidade estudantil, como fóruns, seminários e congressos que tratem sobre iniciativas em âmbito nacional e internacional de defesa do clima.
+Il - estimular a participação da sociedade para a prática de atos que reduzam os impactos climáticos;
 
-**Art. 49** Esta Lei entra em vigor na data de sua publicação oficial
+III - fomentar toda e qualquer ação em prol da causa ambiental, principalmente da redução dos danos climáticos; e
 
-PalácioSenador Hélio Campos/RR,2 de outubro de 2023
+IV - promover eventos científicos voltados, especialmente, para a comunidade estudantil, como fóruns, seminários e congressos que tratem sobre iniciativas em âmbito nacional e internacional de defesa do clima.
 
-Lü[ Qrd[nár[a C;qSA CIVIL/DÂTL/LEG]SLÂTiVC} ]02933$6 SE113101.ÜOQ2797/2023.33/P9.l
+**Art. 4º** Esta Lei entra em vigor na data de sua publicação oficial.
 
-(assinatura eletrõnica) ANTONIO DENARIUM Governador do Estado de Roraima
+Palácio Senador Hélio Campos/RR, 2 de outubro de 2023.
 
-Documento assinado eletronicamente por Antonio Denarium, Governador do Estado de Roraima, em 02/10/2023.às 18:49, conforme Art. 5e, Xlll, "b'', do Decreto NQ 27.971-E/2019.
+Lei Ordinária CASA CIVIL/DATL/LEGISLATIVO 10293356 SEI 13101.0002797/2023.33 / pg. 1
 
-W A autenticidade do documento pode ser conferida no endereço informando o código verificador 10100742 e o código CRC 879FODB8.
+(assinatura eletrônica) ANTONIO DENARIUM
 
-Lei Ordlnáriõ CASA CIVIL/DATL/LEGí$LÃTlyC} $a29:33$6 SEl13101.0002797/2G23.33/Pg.2
+Governador do Estado de Roraima
+
+sei! Documento assinado eletronicamente por Antonio
+
+Denarium, Governador do Estado de Roraima, em 02/10/2023, às assinatura eletrônica
+
+18:49, conforme Art. 5º, XIII, "b", do Decreto Nº 27.971-E/2019.
+
+A autenticidade do documento pode ser conferida no endereço https://sei.rr.gov.br/autenticar informando o código verificador 10100742 e o código CRC 879F0DB8.
+
+13101.0002797/2023.33 10293356v3
+
+Lei Ordinária CASA CIVIL/DATL/LEGISLATIVO 10293356 SEI 13101.0002797/2023.33 / pg. 2

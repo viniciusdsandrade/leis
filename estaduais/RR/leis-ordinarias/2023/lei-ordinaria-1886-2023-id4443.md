@@ -13,34 +13,44 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 1.886, de 06 de dezembro de 2023
 
-Estado de Roraima "Amazânia; património dos brasileiros"
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI Ne 1.886, DE 6 DE DEZEMBRO DE 2023
+Estado de Roraima
 
-Institui, no âmbito do Estado de lk)raima. o Mês Dezembro Vermelho, dedicado a ações de prevenção do HIV/AIDS.
+"Amazônia: patrimônio dos brasileiros"
 
-O GOVERNADORDOESTADO DERORAIMA: Faço saber que a Assembleia Legislativaaprovou e eu sanciono a seguinte Lei:
+LEI Nº 1.886, DE 6 DE DEZEMBRO DE 2023.
 
-Art. IQ Ficainstituído, no âmbitodo Estadode Roraima, o Mês Dezembro Vermelho, dedicado a ações de prevenção do HIV/AIDS.
+Institui, no âmbito do Estado de Roraima, o Mês Dezembro Vermelho, dedicado a ações de prevenção do HIV/AIDS.
 
-Art. 2g Poderá a Secretaria de Saúde promover ações de prevenção, a cada mês de dezembro, fazendo as referidas ações como parte do calendário anual aa pasta.
+O GOVERNADOR DO ESTADO DE RORAIMA:
 
-Art. 3Q As iniciativas provenientes do Dezembro Vermelho poderão contar com a cooperação da iniciativaprivada e/ou de entidadescivis e organizações profissionais e científicase, a crkério dos gestores da Secretaria de Saúde,poderão abordar a prevenção do HIV/AIDSe esclarecimentos e informações sobre a doença e suas formas de transmissão, detecção e tratamento, entre outros temas relevantes associados à patologia.
+Faço saber que a Assembleia Legislativa aprovou e eu sanciono a seguinte Lei:
 
-Art. 4QAs despesasdecorrentes da execução desta Lei correrão por conta de dotações orçamentárias próprias consignadas no orçamento vigente, suplementadas se necessário.
+**Art. 1º** Fica instituído, no âmbito\_do Estado de Roraima, o Mês Dezembro Vermelho, dedicado a ações de prevenção do HIV/AIDS.
 
-Art. 5QEsta Lei entra em vigor na data de sua publicação
+**Art. 2º** Poderá a Secretaria de Saúde promover ações de prevenção, a cada mês de dezembro, fazendo as referidas ações como parte do calendário anual da pasta.
 
-PalácioSenador HélioCampos/RR,6 de dezembro de 2023
+**Art. 3º** As iniciativas provenientes do Dezembro Vermelho poderão contar com a cooperação da iniciativa privada e/ou de entidades civis e organizações profissionais e científicas e, a critério dos gestores da Secretaria de Saúde, poderão abordar a prevenção do HIV/AIDS e esclarecimentos e informações sobre a doença e suas formas de transmissão, detecção e tratamento, entre outros temas relevantes associados à patologia.
 
-(assinatura eletrânica) EDILSON DAMIÂOLIMA Governador do Estado de Roraima - em Exercício
+**Art. 4º** As despesas decorrentes da execução desta Lei correrão por conta de dotações orçamentárias próprias consignadas no orçamento vigente, suplementadas se necessário.
 
-"""."=;"'"''1 Documento assinado eletronicamente por Edilson Damião $ê:li gÊ3 l Lima, Governador do Estado de Roraima em Exercício, em :ü=!!X '-'' i 06/12/2023, às 17:39, conforme Art. 5e, Xlll, "b'', do Decreto Ne 27.971
+**Art. 5º** Esta Lei entra em vigor na data de sua publicação.
 
-Lei Ordinária CP.SA CIVl!./[)ATI./LEG]SLÂT]vo ] ]o1 8052 $El13101.0Ü03468/2Q23.]8/ Pg.l
+Palácio Senador Hélio Campos/RR, 6 de dezembro de 2023.
 
-A autenticidade do documento pode ser conferida no endereç.o informando o código verificador 10910065 e o código CRCAFloc989. '
+(assinatura eletrônica) EDILSON DAMIÃO LIMA
 
-13101.0003468/2023.18 ll018052v3
+Governador do Estado de Roraima - em Exercício
 
-Lei ürdinérla C.QSACIVIL/DATL/LEGl$LATlyO 1 10180$2 SEJ1310q.0003468/2023.18/P9.2
+Documento assinado eletronicamente por Edilson Damião sei! ED Lima, Governador do Estado de Roraima em Exercício, em asslnatura 06/12/2023, às 17:39, conforme Art. 5º, XIII, "b", do Decreto Nº 27.971- aletrinira
+
+Lei Ordinária CASA CIVIL/CATU/LEGISLATIVO 11018052 SE: 13101.0003488/2023.18/ pg. 1 -
+
+ш E/2019.
+
+: A autenticidade do documento pode ser conferida no endereço https://sei.rr.gov.br/autenticar informando o código a verificador 10910065 e o código CRC AF10C989.
+
+13101.0003468/2023.18 11018052v3
+
+Lei Ordinária CASA CIVIL/DATL/LEGISLATIVO 11018052 SEI 13101.0003468/2023.18 / pg. 2

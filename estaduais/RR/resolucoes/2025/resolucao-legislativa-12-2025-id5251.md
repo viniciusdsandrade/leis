@@ -13,86 +13,98 @@ baixado_em: 2026-10-15
 ---
 # Resolução Legislativa nº 12, de 22 de dezembro de 2025
 
-H .Jg RESOLUÇÃO LEGISLATIVA N. 012/2025. L&. ,{)
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Altera o Regimento !nterno da Assembleia Legislativa do e:;fado de Roraima, para instituir a (:omissão Permanente de l)efesa das Prerrogativas Parlamentares, e dá outras providências.
+ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA \_Roraima Assembleia Legislativa obtersapat 5.24.
 
-A ASSEMIBLEIA LEGISLATIVA DE ROER-ALMAfaz saber que o Plenário aprovou e eu, presidente da Assembleia Legislativa, promulga a seguinte R.esolução Legislativa: Art. I' Acrescenta o incisaXXlll ao art. 58 do Regimento Internoda Assembleia Legislativa de Roraima, que passa a vigora com a seguinte redução:
+RESOLUÇÃO LEGISLATIVA N. 012/2025.
 
-"Art. 58 As Comissões Permanentes são:
+Ass
 
-XXlll - de Defesa das Prerrogativas Parlamentares."(NIR)
+Altera o Regimento Interno da Assembleia Legislativa do estado de Roraima, para instituir a Comissão Permanente de Defesa das Prerrogativas Parlamentares, e dá outras providências.
 
-Art. 2' Dá nova vedação ao captar do art. 60 do Regimento Intimo da Assembleia Legislativa de Roraima e acrescentao inciso XXlll ao respectivo artigo cam a seguinte redação:
+A ASSEMBLEIA LEGISLATIVA DE RORAIMA faz saber que o Plenário aprovou e eu, presidente da Assembleia Legislativa, promulgo a seguinte Resolução Legislativa:
 
-"Art. 60 As Comissões Permanentes, em razão da matéria que lhes afeta, nos termosdeste artigo, competeatuar no desempenho de suas atribuições institucionais assim definidas:
+**Art. 1º** Acrescenta o inciso XXIII ao art. 58 do Regimento Interno da Assembleia Legislativa de Roraima, que passa a vigorar com a seguinte redação:
 
-XXlll de Defesa das Prerrogativas Parlamentares
+"Art. 58 As Comissões Permanentes são: [.]
 
-a) defender as prerrogativas institucionais da A:ssembleia Legislativa, de seus órgãos e integrantes, sempre que ameaçadas ou prqudicadas, de fomla a promover o pleno exe:rcícioda íltmção constitucional representativa, diante de ofensas injustas decorrentesde fitos públicos ou privados;
+XXIII - de Defesa das Prerrogativas Parlamentares."(NR)
 
-b) defender o livre exercício do mandato parlamentar e suas prelTogativasconstitucionais, legais e regimentais;
+**Art. 59.** Dá nova redação ao caput do art. 60 do Regimento Interno da Assembleia Legislativa de Roraima e acrescenta o inciso XXIII ao respectivo artigo com a seguinte redação:
 
-ç) assegurar a liberdade de atuação dos membros do Poder Legislativo Estadual com ênfase na garantia das prerrogativas dos parlamentares perante outros Poderes e C)rgãos Públicos, bem como no âmbito da Assembleia Legislativa;
+"Art. 60 Às Comissões Permanentes, em razão da matéria que lhes afeta, nos termos deste artigo, compete atuar no desempenho de suas atribuições institucionais assim definidas:
 
-Praça do Centro Cívico Ne 202 - Bairro - Centro - Fine (95) 3623 -- 1395 - Telefax: (95) 3623-3623 CEP: 69.300-000 -- Boa Vista -- Roíaima - Brasil - ALE-RR na internet: }0cww:a!:r!:ggv:br
+L.]
 
-.,2'3
+XXIII - de Defesa das Prerrogativas Parlamentares:
 
-d) dispor sobreaçõespreventivaspara evitar que os dilreitoÇ«do /,,t /
+a) defender as prerrogativas institucionais da Assembleia Legislativa, de seus órgãos e integrantes, sempre que ameaçadas ou prejudicadas, de forma a promover o pleno exercício da função constitucional representativa, diante de ofensas injustas decorrentes de atos públicos ou privados;
 
-parlamentar e o livre e pleno exercício do manàql3"'' representativo sejam violados por quem quer que seja; \:l$11ü .
+b) defender o livre exercício do mandato parlamentar e suas prerrogativas constitucionais, legais e regimentais;
 
-e) representarà Mesa Diretora para que determine que a Procuradoria-Geral desta Casa atue judicial ou extrajudicíalmente na defesa das prerrogativas institucionais da Assembleia Legislativa, de seus órgãos e integrantes, quando 1,,iolados ou ameaçados os direitosinstitucionaisou o pleno exercício do mandato;
+c) assegurar a liberdade de atuação dos membros do Poder Legislativo Estadual com ênfase na garantia das prerrogativas dos parlamentares perante outros Poderes e Orgãos Públicos, bem como no âmbito da Assembleia Legislativa;
 
-f) fazer-se presentee acompanharas diligências em todos os casos em que membro da Assembleia Legislativa for .abordado por autoridades policiais, preso, detido, revistado ou tiver contra si executado mandado de busca e apreensão,independentemente do local em que a busca seja realizada;
+• Praça do Centro Cívico N° 202 - Bairro - Centro - Fone (95) 3623 - 1395 - Telefax: (95) 3623-3623
 
-g) comunicar imediatamente à Mesa Diretora e à Corr-3gedoria- Geral casos de abuso de autoridade praticados por agentes públicos contra as preiTogativas institucionais e o livn: e pleno exercício do mandato parlamentar e a dignidade da pessoa humana; e
+ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA Roraima , Assembleia Legislativa - O Pexior dia Püri Fis. 25
 
-h) apresentar,à Mesa Diretora, proposições legislativ;3spara a defesa dos direitos institucionais da Assembleia Legislativa, seus órgãos e membros e das prerrogativas do mandata parlamentar."(NR)
+d) dispor sobre ações preventivas para evitar que os direitos do parlamentar e o livre e pleno exercício do mandato Ass representativo sejam violados por quem quer que seja;
 
-Art. 3' Acrescenta o art. 60-A ao Regimento Interno da Assembleia Legislativa
+e) representar à Mesa Diretora para que determine que a Procuradoria-Geral desta Casa atue judicial ou extrajudicialmente na defesa das prerrogativas institucionais da Assembleia Legislativa, de seus órgãos e integrantes, quando violados ou ameaçados os direitos institucionais ou o pleno exercício do mandato;
 
-de Roraima, na Seção 11, Das Comissões Permanentes e sua Competência, com a seguinte redação:
+f) fazer-se presente e acompanhar as diligências em todos os casos em que membro da Assembleia Legislativa for abordado por autoridades policiais, preso, detido, revistado ou tiver contra si executado mandado de busca e apreensão, independentemente do local em que a busca seja realizada;
 
-''Art. 60-A A Comissão de Defesa das Prerrogativas Parlamentares será composta por 05 (cinco) deputados.titulares e 05 (cinco) suplentes, nomeados por ato da Mesa Diretora, no início do primeiro e do segundobiênio da legislatura,não se aplicando à sua composição a limitação prevista no parágrafo único do al't. 54 desteRegimento Interno.
+g) comunicar imediatamente à Mesa Diretora e à Corregedoria-Geral casos de abuso de autoridade praticados por agentes públicos contra as prerrogativas institucionais e o livre e pleno exercício do mandato parlamentar e a dignidade da pessoa humana; e
 
-$ 1' Em razão das atribuições específicas desta Comi:ssão,não se aplica a proporcionalidade partidária no critério de distribuição e designação das respectivas vagas parlame:ntares.
+h) apresentar, à Mesa Diretora, proposições legislativas para a defesa dos direitos institucionais da Assembleia Legislativa, seus órgãos e membros e das prerrogativas do mandato parlamentar."(NR)
 
-$ 2' O Presidente e o Vice-Presidente, da Comissão prevista no capa.//, serão eleitos, dentre os membros nomeados, pala mandato de 2 (dois) anos.
+**Art. 3°** Acrescenta o art. 60-A ao Regimento Interno da Assembleia Legislativa de Roraima, na Seção II, Das Comissões Permanentes e sua Competência, com a seguinte redação:
 
-Praça do Centro Cívico Ne 202 Bairro-Centro-Fonej95)3623 ].395 -Telefax:(95) 3623-3623
+"Art. 60-A A Comissão de Defesa das Prerrogativas Parlamentares será composta por 05 (cinco) deputados titulares e 05 (cinco) suplentes, nomeados por ato da Mesa Diretora, no início do primeiro e do segundo biênio da legislatura, não se aplicando à sua composição a limitação prevista no parágrafo único do art. 54 deste Regimento Interno.
 
-8] Raraima \ Àssernblcia Legislativa
+**§ 1º** Em razão das atribuições específicas desta Comissão, não se aplica a proporcionalidade partidária no critério de distribuição e designação das respectivas vagas parlamentares.
 
-$ 3' Cabe ao Presidente da Comissão conduzir os trabalhos,I'ãar .,4Z encaminhamento às notícias de fato que envolvam violaçã(}\dB direitos institucionais ou prerrogativas do mandato pal'lamenta;:%á,. e encaminharà Mesa Diretora e à Corregedoria-Geral as deliberações do colegiada, para as providências que se Hlzerem neGcssanas.
+**§ 2°** O Presidente e o Vice-Presidente, da Comissão prevista no caput, serão eleitos, dentre os membros nomeados, para mandato de 2 (dois) anos.
 
-$4' A Comissão reunir-se-á em caráter ordinário e em caso de urgencta.
+Praça do Centro Cívico N° 202 - Bairro - Centro - Fone (95) 3623 - 1395 - Telefax: (95) 3623-3623
 
-l$5' Considera-se de caráter de urgência a prática de ato contra as prerrogativas constitucionais parlamentares dos deputados estaduais,no decorrer da legislatura, que impeça ou ameaceo livre e pleno exercício do mandato representativo."(NRI)
+ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA Roraima 1 Assernbleia Legislativa O Pacer da Pos FIS. 26
 
-'') AÜ. 4' Acrescenta o art. 60-B ao Regimento Interno da Assembleia Legislativa de Rorailna, na Seção 11, Das Comissões Pennanentes e sua Competência, com a seguinte vedação:
+**§ 3°** Cabe ao Presidente da Comissão conduzir os trabalhos, dar encaminhamento às notícias de fato que envolvam violação de Aind direitos institucionais ou prerrogativas do mandato parlamentar acu e encaminhar à Mesa Diretora e à Corregedoria-Geral as deliberações do colegiado, para as providências que se fizerem necessárias.
 
-'Art. 60-B A Comissão de Defesa das Prerrogativas Parlamentares atuará em regime de plantio fazendo-se presente e acompanhandoas diligências em todos os casos em que membro da Assembleia Legislativa for abordado por autoridades policiais, preso, detido, revistado ou tiver contra si e,xecutado mandado de busca e apreensão, independente do ]oca] em que a busca seja realizada.
+**§4°** A Comissão reunir-se-á em caráter ordinário e em caso de urgência.
 
-**Parágrafo único.** Para as diligências da Comissão previstas no capz//, será requisitado o acompanhamento do Proctlrador da Assembleia Legislativa que estiver de plantio na data do ocorrido, o qual deverácomparecerao local da dilllgênciae
+**§5°** Considera-se de caráter de urgência a prática de ato contra as prerrogativas constitucionais parlamentares dos deputados estaduais, no decorrer da legislatura, que impeça ou ameace o livre e pleno exercício do mandato representativo."(NR)
 
-prestar todo o assessoramento jurídico necessário aos membros da Comissão."(NR)
+**Art. 4°** Acrescenta o art. 60-B ao Regimento Interno da Assembleia Legislativa de Roraima, na Seção II, Das Comissões Permanentes e sua Competência, com a seguinte redação:
 
-Art. 5' Dá nova redução aos $$ 1' e 4' do art. 272 do Regimento Interno da A:;sembleía Legislativa de Roraima com as seguintes reduções:
+"Art. 60-B A Comissão de Defesa das Prerrogativas Parlamentares atuará em regime de plantão fazendo-se presente e acompanhando as diligências em todos os casos em que membro da Assembleia Legislativa for abordado por autoridades policiais, preso, detido, revistado ou tiver contra si executado mandado de busca e apreensão, independente do local em que a busca seja realizada.
 
-'Art. 272 [...]
+**Parágrafo único.** Para as diligências da Comissão previstas no caput, será requisitado o acompanhamento do Procurador da Assembleia Legislativa que estiver de plantão na data do ocorrido, o qual deverá comparecer ao local da diligência e prestar todo o assessoramento jurídico necessário aos membros da Comissão."(NR)
 
-$l' Da discussãoe da votaçãodo parecerna Comissãode Finanças, Orçamento, Fiscalização e Controle, poderão participar, integrando a comissão,com direito a voz e voto, dois membros de cada uma das Comissões Permanentes,observado, tanto quanto possível,o princípio da proporcionalidadedas Bancadas ou Blocos Parlamentares, que serão por eles representados.
+**Art. 5°** Dá nova redação aos §§ 1° e 4º do art. 272 do Regimento Interno da Assembleia Legislativa de Roraima com as seguintes redações:
 
-Praça do Centro Cívica NP 202 - Bairro - Centro - Fine (95) 3623 -- 1395 - Telefax: (95) 36213-3623 CEP:69.30C)-000-- BaaVista -- Roraíma-- Brasil-- ALE-RRna internet: v/ww.al.rr.aov.bt
+"Art. 272 |...]
 
-ASSEMBLEIA LEGISLATIVAo ESTADO oz ROR.4iM,4 Í@lll@l Roraima
+**§1°** Da discussão e da votação do parecer na Comissão de Finanças, Orçamento, Fiscalização e Controle, poderão participar, integrando a comissão, com direito a voz e voto, dois membros de cada uma das Comissões Permanentes, observado, tanto quanto possível, o princípio da proporcionalidade das Bancadas ou Blocos Parlamentares, que serão por eles representados.
 
-$4' Vencido o prazo estabelecido no parágrafo anteriiÚ,flõ..;2.. presidente da Comissão Mista de Orçamento, Fiscalização Financeira, Tributação e Controle, proferirá em 02 (dois) ha$. despacho de recebimento das emendas, que serão nunaeradai':lgli publicadas, e dará publicidade, em separado, às que, por inconstitucionais, ilegais ou antirregimentais, deixar de receber." (NR)
+[...]
 
-Art. 6' Esta resolução entra em vigor na data de sua publicação
+¡ Praça do Centro Cívico Nº 202 - Bairro - Centro - Fone (95) 3623 - 1395 - Telefax: (95) 3623-3623
 
-Palácio Antânio Martíns, 22 de dezembro de 2025
+ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA (-] Roraima Assernbleia Legislativa
 
-Praça da Centro Cívico Ng 202 - Bairro - Centro Fine(95) 3623 1395 -Telefax:(95) 36213-3623
+84° Vencido o prazo estabelecido no parágrafo anterior, 6: presidente da Comissão Mista de Orçamento, Fiscalização Financeira, Tributação e Controle, proferirá em 02 (dois) dias, despacho de recebimento das emendas, que serão numeradas eu publicadas, e dará publicidade, inconstitucionais, ilegais ou antirregimentais, deixar de receber." (NR)
+
+**Art. 6°** Esta resolução entra em vigor na data de sua publicação.
+
+Palácio Antônio Martins, 22 de dezembro de 2025.
+
+Deputado TOLDADO SAMPAIO
+
+Presidente da Assemblria Legislativa do Estado de Roraima.
+
+Praça do Centro Cívico N° 202 - Bairro - Centro • Fone (95) 3623 - 1395 - Telefax: (95) 3623-3623
+
+CED• 6C 30N.0ON - Boa Vista - Roraima - Brasil - ALE-RR na internet: www.al.rr.gov.br

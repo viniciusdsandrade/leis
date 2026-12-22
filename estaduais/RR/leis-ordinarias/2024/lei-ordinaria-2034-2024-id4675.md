@@ -13,32 +13,38 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.034, de 07 de agosto de 2024
 
-g ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAiMA IÍl:: iÍI El>rajSni2
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI N' 2.034, DE 07 DE AGOSTO DE 2024
+LEI N° 2.034, DE 07 DE AGOSTO DE 2024
 
-Assegura aos recém-nascidos,nas unidades integrantes do sistema de saúde do estado de Roraima, o direito ao teste para diagnóstico de fissura labiopalatina, ainda na sala de parto,e dá outras providências.
+Assegura aos recém-nascidos, nas unidades integrantes do sistema de saúde do estado de Roraima, o direito ao teste para diagnóstico de fissura labiopalatina, ainda na sala de parto, e dá outras providências.
 
-Faço saber que a ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIM.él aprovou, o Governador do Estado de Roraima, nos tempos do $ 4' do art. 43 da Constituir?ão Estadual sancionou, e eu, Soldado Sampaio, Presidente da Assembleia Legislativa, promulg;o a seguinte lei
+Faço saber que a ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA aprovou, o Governador do Estado de Roraima, nos termos do § 4° do art. 43 da Constituição Estadual sancionou, e eu, Soldado Sampaio, Presidente da Assembleia Legislativa, promulgo a seguinte lei:
 
-Art. I' E assegurado aos recém-nascidos nas unidades integrantes do sistema de saúde do estado de Roraima, públicas ou privadas, o direito à realização de teste para diagn(1)suco de más fomlações congênitas de ülssura labiopalatina, seja no pré-natal, sqa logo após o nascimento na sala de paro. . .. . . $ 1' Os profissionais de saúde devem informar à gestante e aos acompanhanteso resultado do teste de que trata o caput, além da importância do teste de fissura labiopalatina, orientando-os sobre o atendimento disponibilizado por órgãos públicos e outras entidades que poderão auxilia-los no tratamento.
+**Art. 1°** É assegurado aos recém-nascidos nas unidades integrantes do sistema de saúde do - estado de Roraima, públicas ou privadas, o direito à realização de teste para diagnóstico de más formações congênitas de fissura labiopalatina, seja no pré-natal, seja logo após o nascimento na sala de parto.
 
-$ 2' Os casos identificados devem ser encaminhados para acompanhamentose procedimentos cirúrgicos corretivos nas unidades de referência de atendimento a físsurados. $' 3' As unidades integrantes do sistema de saúdedo estado de Roraima, públicas ou privadas, devem notificar compulsoriamente à Secretaria de Estado de Saúde de Roraima, os casos de nascimento de crianças com fissura labiopalatina. . .. .
+**§ 1°** Os profissionais de saúde devem informar à gestante e aos acompanhantes o resultado do teste de que trata o caput, além da importância do teste de fissura labiopalatina, orientando-os sobre o atendimento disponibilizado por órgãos públicos e outras entidades que poderão auxiliá-los no tratamento.
 
-Art. 2' O teste de fissura labiopalatal deverá ser realizado nos primeiros minutos de vida do bebê, juntamente com os demais examesjá contemplados pelo Programa Nacional de Triagem Neonatal - PNTN, dentro da estruturajá existente no âmbito da rede de saúdepública e privada
+**§ 2º** Os casos identificados devem ser encaminhados para acompanhamentos e procedimentos cirúrgicos corretivos nas unidades de referência de atendimento a fissurados.
 
-em suas dependências. . . , ta Lei acarretará as cominaçoes
+**§ 3°** As unidades integrantes do sistema de saúde do estado de Roraima, públicas ou privadas, devem notificar compulsoriamente à Secretaria de Estado de Saúde de Roraima, os casos de nascimento de crianças com fissura labiopalatina.
 
-**Parágrafo único.** O descumprimento das disposições des previstas no"Artigo 229, da Lei Federal n' 8.069, de 1990 - Estatuto da Criança e do Adobes(ante.
+**Art. 2º** O teste de fissura labiopalatal deverá ser realizado nos primeiros minutos de vida do bebê, juntamente com os demais exames já contemplados pelo Programa Nacional de Triagem Neonatal - PNTN, dentro da estrutura já existente no âmbito da rede de saúde pública e privada de Roraima.
 
-02 - CEP: 69.301-380 - Boa Vista - Roraima - Brasil - Site: https://al.rr.teg.br
+**Art. 3º** Os hospitais e maternidades de Roraima, quer da rede pública, quer da rede privada, devem realizar o teste de fissura labiopalatal e, de acordo com os testes de triagem neonatal, assegurados pelo Artigo 10, inciso III, da Lei Federal n. 8.069, de 13 de julho de 1990 - Estatuto da Criança e do Adolescente, na modalidade ampliada, em todas as crianças nascidas em suas dependências.
 
-@ MB. ASSEMBLEIA LEGISLATIVA DO ESTADODE RORAIMA [ MRoraima Assembleia Legislativ/a
+**Parágrafo único.** O descumprimento das disposições desta Lei acarretará as cominações previstas no Artigo 229, da Lei Federal n° 8.069, de 1990 - Estatuto da Criança e do Adolescente.
 
-Art. 4' A Secretaria de Estado de Saúde de Roraima, pelos meios necessários,ccmunicará às unidades e instituições hospitalares integrantes do sistema de saúde do Estado, públicas e privadas, a existência desta Lei, apresentandoo rol de entidades de referên-;ia a serem informadas.
+Palácio António Martins - Praça do Centro Cívico, 202 - CEP: 69.301-380 - Boa Vista - Roraima - Brasil - Site: https://al.rr.leg.br
 
-Art. 5' Esta Lei entra em vigor na data de sua publicação.
+ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA Mil Roraima Assemblela Legislativa
 
-Palácio Antânio Martins, 07 de agosto de 2024
+**Art. 4°** A Secretaria de Estado de Saúde de Roraima, pelos meios necessários, comunicará às unidades e instituições hospitalares integrantes do sistema de saúde do Estado, públicas e privadas, a existência desta Lei, apresentando o rol de entidades de referência a serem informadas.
 
-Palácio Antõnio Martins Praça do Centro Cívico. 202 - CEP: 69.301-380 - Boa Vista - Roraima - Brasil Site: https://al.rr.leg.br
+**Art. 5°** Esta Lei entra em vigor na data de sua publicação.
+
+Palácio Antônio Martins, 07 de agosto de 2024.
+
+i SOLDADO SAMPAIO
+
+Palácio Antônio Martins - Praça do Centro Civico, 202 - CEP: 69.301-380 89.301-380 - Boa Vista - Roraima - Brasil - Site: https://al.rr.leg.br

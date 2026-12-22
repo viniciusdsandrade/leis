@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 160, de 25 de novembro de 1996
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 rcv-:- ••• 1=5 Dl": AiMÁ. r,S.: ,.\_ i .;of.- '..'•'. MVA
 
 002023 ^-96 2b \*\* GABINETE DO GOVERNADOR

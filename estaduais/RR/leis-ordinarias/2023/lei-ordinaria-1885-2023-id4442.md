@@ -13,42 +13,52 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 1.885, de 06 de dezembro de 2023
 
-Estado de Roraima "Amazânia: património dos brasileiros"
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI Ne 1.885, DE 6 DE DEZEMBRO DE 2023
+Estado de Roraima
 
-Institui a Campanha de Conscientização e Preservação dos lgarapés Urbanos de Roraimae dá outras providências.
+"Amazônia: patrimônio dos brasileiros"
 
-O GOVERNADOR DO ESTADO DERORAIMA: Faço saber que a Assembleia Legislativa aprovou e eu sanclono a seguinte Lei:
+LEI Nº 1.885, DE 6 DE DEZEMBRO DE 2023.
 
-Art. IQ Fica instituída a Campanha de Conscientização e Preservação dos lgarapés Urbanos do Estado de Roraima.
+Institui a Campanha de Conscientização e Preservação dos Igarapés Urbanos de Roraima e dá outras providências.
 
-**Parágrafo único.** Essa campanha será denominada de S.O.S. lgarapés de Roraima
+O GOVERNADOR DO ESTADO DE RORAIMA:
 
-Art. 2e O objetivo da campanha é conscientizar a população dos riscos da poluição dos igarapés urbanos, promover a limpeza e manter a preservação dos mesmos durante o ano.
+Faço saber que a Assembleia Legislativa aprovou e eu sanciono a seguinte Lei:
 
-Art. 3QA realizaçãoda campanhaterá duração de uma semana,com duas edições ao ano, culminando com a última semana de cada mês da realização.
+**Art. 1º** Fica instituída a Campanha de Conscientização e Preservação dos Igarapés Urbanos do Estado de Roraima.
 
-Art. 4e Serão realizadas,durante a campanha, palestras, seminários, distribuição de material, audiências públicas, atividades nas escolas estaduais, ações sociais, inclusive inserindo as famílias e a comunidade para atingir o objetivo da campanha.
+**Parágrafo único.** Essa campanha será denominada de S.O.S. Igarapés de Roraima.
 
-**Art. 59** Escolas, instituições públicas e entidades não governamentais poderão desenvolver programações, como a realização de palestras e atividades práticas e abordagem lúdicas de incentivo à preservação dos igarapés das áreas urbanas dos Municípios de Roraima.
+**Art. 2º** O objetivo da campanha é conscientizar a população dos riscos da poluição dos igarapés urbanos, promover a limpeza e manter a preservação dos mesmos durante o ano.
 
-Art. 6e Com no mhimo l (um) mês de antecedência da realização da campanha,será formada uma comissão coordenadora do evento, composta por membros da sociedade e instituições afins, para elaborar um regulamento especificando o local, data, parcerias e os eventos que serão realizados durante a campanha.
+**Art. 3º** A realização da campanha terá duração de uma semana, com duas edições ao ano, culminando com a última semana de cada mês da realização.
 
-Lü[ Cird[néf[ãCASA CIVIL/DATL/L8G[$LÃT[VC}110] 8037 $El13]0].0C03466/2023.11 / Pg.l
+**Art. 4º** Serão realizadas, durante a campanha, palestras, seminários, distribuição de material, audiências públicas, atividades nas escolas estaduais, ações sociais, inclusive inserindo as famílias e a : comunidade para atingir o objetivo da campanha.
 
-\
+**Art. 5º** Escolas, instituições públicas e entidades não governamentais poderão desenvolver programações, como a realização de palestras e atividades práticas e abordagem lúdicas de incentivo à preservação dos igarapés das áreas urbanas dos Municípios de Roraima.
 
-**Art. 79** Esta Lei entra em vigor na data de sua publicação
+**Art. 6º** Com no mínimo 1 (um) mês de antecedência da realização da campanha, será formada uma comissão coordenadora do evento, composta por membros da sociedade e instituições afins, para elaborar um regulamento especificando o local, data, parcerias e os eventos que serão realizados durante a campanha.
 
-PalácioSenador HélioCampos/RR,6 de dezembro de 2023
+Lei Ordinária CASA CIVIL/DATL/LEGISLATIVO 11018017 SEI 13101.0003466/2023.11/ pg. 1
 
-(assinatura eletrânica) EDILSON DAMIAOLIMA Governador do Estado de Roraima - em Exerctio
+**Art. 7º** Esta Lei entra em vigor na data de sua publicação.
 
-Documento assinado eletronicamente por Edilson Damião Lima, Governador do Estado de Roraima em Exerciêio.em 06/12/2023, às 17:39, conforme Art. 5e, Xlll, "b". do Decreto Ne 27.971 E/2019
+Palácio Senador Hélio Campos/RR, 6 de dezembro de 2023.
 
-W A autenticidade do documento pode ser conferida no endereço informando o código verificador 10913334 e o código CRC 26C69].IF.
+(assinatura eletrônica) EDILSON DAMIÃO LIMA
 
-13101.0003466/2023.11 1].018017v2
+Governador do Estado de Roraima - em Exercício
 
-Lül Ordlnãfln CASA CIVIL/DÂTL/LEGIShqTIVÜ ] q0] 80]7 ]310].0003466/2023.11 / Pg.2
+Documento assinado eletronicamente por Edilson Damião sei! e Lima, Governador do Estado de Roraima em Exercício, em assinatura 06/12/2023, às 17:39, conforme Art. 5º, XIII, "'b", do Decreto N° 27.971- eletronica
+
+E/2019.
+
+$: A autenticidade do documento pode ser conferida no
+
+endereço https://sei.rr.gov.br/autenticar informando o código verificador 10913334 e o código CRC 26C6911F.
+
+13101.0003466/2023.11 11018017v2
+
+Lei Ordinária CASA CIVIL/DATL/LEGISLATIVO 11018017 SEI 13101.0003466/2023.11/pg.2

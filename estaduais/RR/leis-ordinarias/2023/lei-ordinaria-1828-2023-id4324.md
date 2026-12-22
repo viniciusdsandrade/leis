@@ -13,32 +13,44 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 1.828, de 24 de maio de 2023
 
-ASSEMBI.EiA LEGÍSI.ATAVA DO ESTADO nE RORAiMA IÍliiiil::::=i:ell'i'ta
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LE[ N' 1.828,DE 24 DE MAIO DE 2023
+ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA [1l Roraima Assemblela Legislativa - o poder da por
 
-Institui no âmbito do Estado de Roraima o mês Abril Laranja, dedicado à campanha de prevenção da crueldade contra os animais, e dá outras providências.
+LEI N° 1.828, DE 24 DE MAIO DE 2023
 
-Faço saber que a ASSEMBLEIA LEG]SLAT]VA ])O ESTAI)O DE RORAIMA aprovou, o Governador do Estado de Roraima, nos termos do $ 4' do art. 43 da Constituição Estadual sancionou, e eu, Soldado Sampaio, Presidente da Assembleia Legislativa, nos termos do $ 8' do mesmo artigo, promulgo a seguinte lei:
+Institui no âmbito do Estado de Roraima • mês Abril Laranja, dedicado à campanha de prevenção da crueldade contra os animais, dá outras providências.
 
-Art. I' Fica instituído no âmbito do Estado de Roraima o mês "Abril Laranja", dedicadoà campanha de prevenção da crueldade contra os animais.
+Faço saber que a ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA aprovou, o Governador do Estado de Roraima, nos termos do § 4° do art. 43 da Constituição Estadual sancionou, e eu, Soldado Sampaio, Presidente da Assembleia Legislativa, nos termos do § 8º do mesmo artigo, promulgo a seguinte lei:
 
-Art. 2' O "Abril Laranja" passa a integrar o Calendário Oficial de Datas e Eventos do Estado de Roraima a ser comemorado anualmente no mês de abril de cada ano.
+**Art. 1º** Fica instituído no âmbito do Estado de Roraima o mês "Abril Laranja", dedicado à campanha de prevenção da crueldade contra os animais.
 
-Art. 3' Nas ediâcações públicas estaduais, sempre que possível, será procedida a iluminação na cor laranja e a aplicação do símbolo da campanha ou sinalização alusivos ao tema, durante todo o mês de abril.
+**Art. 2°** O "Abril Laranja" passa a integrar o Calendário Oficial de Datas e Eventos do Estado de Roraima a ser comemorado anualmente no mês de abril de cada ano.
 
-Art. 4' No mês do "Abril Laanja" poderão ser desenvolvidas ações, com os seguintes objetivos: l alertar e promover debatessobre o tema;
+**Art. 3º** Nas edificações públicas estaduais, sempre que possível, será procedida a iluminação na cor laranja e a aplicação do símbolo da campanha ou sinalização alusivos ao tema, durante todo o mês de abril.
 
-11 -- estabelecer diretrizes para o desenvolvimento de ações integradas, envolvendo a população, órgãos públicos, instituições públicas e privadas;
+**Art. 4º** No mês do "Abril Laranja" poderão ser desenvolvidas ações, com os seguintes objetivos:
 
-111-- estimular, sob o ponto de vista social e educacional, a concretização de ações,programas e prqetos na área. lv veiculação de campanhasde mídia;
+I - alertar e promover debates sobre o tema;
 
-V - realização de eventos
+Il - estabelecer diretrizes para o desenvolvimento de ações integradas, envolvendo a população, órgãos públicos, instituições públicas e privadas;
 
-Art. 5' O Poder Executivo regulamentará a presente Lei
+III - estimular, sob o ponto de vista social e educacional, a concretização de ações, programas e projetos na área.
 
-Art. 6' Esta lei entra em vigor na data de sua publicação
+IV - veiculação de campanhas de mídia;
 
-Palácio Antânio Augusto Mastins, 24 de maio de 2023
+V - realização de eventos.
 
-Praça do Centro Cívico, 202 -- Centro -- Fone (95) 3623-1395 -- Telefax (95) 3224-7777 CEP 69309-380 BoaVista -- Roraima-- Brasil -- ALE na Intemet:)vww:al:u:lsz:br
+**Art. 5°** O Poder Executivo regulamentará a presente Lei.
+
+**Art. 6°** Esta lei entra em vigor na data de sua publicação.
+
+Palácio Antônio Augusto Martins, 24 de maio de 2023.
+
+Deputado Estadual SOLDADO SAMPAIO
+
+Presidente da Assembleia 1 co islativa do Estado de Roraima
+
+Praça do Centro Cívico, 202 - Centro - Fone (95) 3623-1395 - Telefax (95) 3224-7777 - CEP 69309-380
+
+Boa Vista - Roraima - Brasil - ALE na Internet: www.al.rr.leg.br

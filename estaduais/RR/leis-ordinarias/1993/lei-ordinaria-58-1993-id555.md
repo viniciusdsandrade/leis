@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 58, de 23 de dezembro de 1993
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 GOVERNO DO ESTADO DE RORAIMA
 
 LEI N2 058 DE 23 DE DEZEMBRO DE 1993.
@@ -27,7 +29,7 @@ f'j
 
 O GOVERNADOR DO ESTADO DE RORAIMA, faço saber que a Assem bléia Legislativa do Estado aprovou e eu sanciono a seguinte LEI:
 
-**Art. 12** - Fica o Poder Executivo autorizado a abrir crédi tos suplementares a Lei Orçamentária Anual do Estado de Roraima (Lei ns 032, de 31.12.92) até o limite de Cr$ 249.000.000,00 (DU ÍST-,-- ZENTOS E QUARENTA E NOVE MILHÕES DE CRUZEIROS REAIS)para atender a programação constante do ANEXO I, nos valores ali indicados.
+**Art. 1º** - Fica o Poder Executivo autorizado a abrir crédi tos suplementares a Lei Orçamentária Anual do Estado de Roraima (Lei ns 032, de 31.12.92) até o limite de Cr$ 249.000.000,00 (DU ÍST-,-- ZENTOS E QUARENTA E NOVE MILHÕES DE CRUZEIROS REAIS)para atender a programação constante do ANEXO I, nos valores ali indicados.
 
 **Art. 22** - Os recursos necessários ao atendimento dos cré ditos autorizados no artigo anterior correrão à conta do previs. to no Art. 43, II e III da Lei n2 4.320, de 17.03.64. w Í01- Art. 32 - Fica o Poder Executivo autorizado a realizar re 3~; ; manejamentos de dotações de um órgão para outro, no âmbito deste Poder, até o limite de 40% (Quarenta por Cento) do valor ora au torizado.
 

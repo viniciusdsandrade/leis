@@ -13,26 +13,36 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.261, de 14 de outubro de 2025
 
-Estado de Roraima "Amazânia: património dos brasileiros"
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI Ne 2.261, DE 14 DE OUTUBRO DE 2025
+Estado de Roraima
 
-Considera como Património Cultural Imaterial do estado de Fk)raima, o Festival do Beiju, da comunidade indígena Tabalascada, no município do Canta-RR.
+"Amazônia: patrimônio dos brasileiros"
 
-O GOVERNADORDO ESTADO DERORAIMA: Faço saber que a AssembleiaLegislativaaprovou e el,l sanciono a seguinte Lei:
+LEI Nº 2.261, DE 14 DE OUTUBRO DE 2025.
 
-Art. le Fica considerado como Património Cultural Imaterial do estado de Roraima, o Festival do Beiju, da comunidade indígena labalascada, localizada na região Serra da Lua, no município do Canta - Roraima.
+Considera como Patrimônio Cultural Imaterial do estado de Roraima, o Festival do Beiju, da comunidade indígena Tabalascada, no município do Cantá-RR.
 
-Art. 2e Esta Lei entra em vigor na data de sua publicação
+O GOVERNADOR DO ESTADO DE RORAIMA:
 
-PalácioSenador HélioCampos/RR,14 de outubro de 2025
+Faço saber que a Assembleia Legislativa aprovou e eu sanciono a seguinte Lei:
 
-(assinatura eletrânica) ANTONIO DENARIUM Governador do Estado de Roraima
+**Art. 1º** Fica considerado como Patrimônio Cultural Imaterial do estado de Roraima, o Festival do Beiju, da comunidade indígena Tabalascada, localizada na região Serra da Lua, no município do Cantá - Roraima.
 
-Documento assinado eletronicamente por Antonio Denarium, Governador do Estado de Roraima, em 14/10/2025 as 16:44, conforme Art. 5e, Xlll, "b", do Decreto N9 27.971-E/2019.
+**Art. 2º** Esta Lei entra em vigor na data de sua publicação.
 
-© A autenticidade do documento pode ser conferida no endereço informando o código verifícador 19594300 e o código CRC00C94BOA.
+Palácio Senador Hélio Campos/RR, 14 de outubro de 2025.
 
-13101.000266 3/2025.84 19703901v2
+(assinatura eletrônica) ANTONIO DENARIUM
 
-Lei ordinária CASA CIVIL/ÜATL/LEGISLA.TívO 19703901 SEI 13101.C10C}2663/2025.i34 / p9. l
+Governador do Estado de Roraima
+
+il Documento assinado eletronicamente por Antonio assinatura Denarium, Governador do Estado de Roraima, em 14/10/2025, às eletrônica
+
+16:44, conforme Art. 5º, XIII, "b", do Decreto Nº 27.971-E/2019.
+
+A autenticidade do documento pode ser conferida no endereço https://sei.rr.gov.br/autenticar informando o código verificador 19594300 e o código CRC O0C94BOA.
+
+13101.0002663/2025.84 19703901v2
+
+Lei Ordinária CASA CIVIL/DATL/LEGISLATIVO 19703901 SEI 13101.0002063/2025.34/ pg. 1

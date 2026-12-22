@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 1.291, de 29 de novembro de 2018
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 ASS11\1131,FIA 1 NGISLATIVA 1)( ESTADO DE RORAIMA Ir) \111:1Z,..111:. 1':1111111Ó1114. tios 14.raslicaloN
 
 LEI N° 1.291 DE 29 DE NOVEMBRO DE 2018.

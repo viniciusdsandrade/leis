@@ -13,146 +13,399 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 1.648, de 22 de fevereiro de 2022
 
-Estado de Roraima "Amazânia: património dos brasileiros"
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI Ne 1.648, DE 22 DE FEVEREIRO DE 2022
+Estado de Roraima
 
-Autoriza o Poder Executivoa abrir ao Orçamento Fiscaldo Estado, em favor do Instituto de Educação de Roraima - IERR,Crédito Especial por Anulação no valor global de R$ lO.186.116,21(dez milhões,cento e oitenta e seis mil, cento e dezesseisreais e vinte e um centavos), para os fins que especifica.
+"Amazônia: patrimônio dos brasileiros"
 
-O GOVERNADORDO ESTADO DERORAIMA, Faço saber que a Assembleia Legislativa decreta e eu sanciono a seguinte Lei:
+LEI Nº 1.648, DE 22 DE FEVEREIRO DE 2022.
 
-Art. le Ficao Poder Executivo autorizado a abrir ao Orçamento Fiscal do Estado (Lei ne 1.625, de 14 de janeiro de 2022), em favor do Instituto de Educaçãode Roraima- IERR,CréditoEspecialpor Anulaçãono valor globalde R$ lO.186.116,21 (dez milhões, cento e oitenta e seis míl, cento e dezesseis reais e vinte e um centavos), conforme detalhamentoconstante do anexo l desta Lei.
+Autoriza o Poder Executivo a abrir ao Orçamento Fiscal do Estado, em favor do Instituto de Educação de Roraima - IERR, Crédito Especial por Anulação no valor global de R$ 10.186.116,21 (dez milhões, cento e oitenta e seis mil, cento e dezesseis reais e vinte e um centavos), para os fins que especifica.
 
-Art. 2P A presente abertura de crédito especial tem por finalidade atender ao disposto na Lei Complementar ne 306, de 18 de janeiro de 2022
+O GOVERNADOR DO ESTADO DE RORAIMA,
 
-Art. 3Q Os recursos necessários à execução do disposto no artigo anterior decorrerão da abertura de Crédito Especialpor Anulação, dentro do Instituto de Educação de Roraima - IERR, no valor global de R$ 10.186.116,21 (dez milhões, cento e oitenta e seis mil, cento e dezesseis reais e vinte e um centavos), constantes do Anexo 11desta lei.
+Faço saber que a Assembleia Legislativa decreta e eu sanciono a seguinte Lei:
 
-Art. 4e Esta lei entra em vigor na data de sua Publicação
+**Art. 1º** Fica o Poder Executivo autorizado a abrir ao Orçamento Fiscal do Estado (Lei n° 1.625, de 14 de janeiro de 2022), em favor do Instituto de Educação de Roraima - IERR, Crédito Especial por Anulação no valor global de R$ 10.186.116,21 (dez milhões, cento e oitenta e seis mil, cento e dezesseis reais e vinte e um centavos), conforme detalhamento constante do anexo I desta Lei.
 
-Palácio Senador Hélio Campos 22 de fevereiro de 2022
+**Art. 2º** A presente abertura de crédito especial tem por finalidade :: atender ao disposto na Lei Complementar nº 306, de 18 de janeiro de 2022.
 
-l.assinatura eletrõnica} ANTONIO DENARIUM Governador do Estado de Roraima
+**Art. 3º** Os recursos necessários à execução do disposto no artigo anterior decorrerão da abertura de Crédito Especial por Anulação, dentro do Instituto de Educação de Roraima - IERR, no valor global de R$ 10.186.116,21 (dez milhões, cento e oitenta e seis mil, cento e dezesseis reais e vinte e um centavos), constantes do Anexo II desta lei.
 
-ANEXOI 17 SECRETARIA DE ESTADO DA EDUCAÇÃO E DESPORTO - SEED 17301 INSITUTO DE EDUCAÇÃO DE RORAIMA - IERR
+**Art. 4º** Esta lei entra em vigor na data de sua Publicação.
 
-i=1= F3:?""'1\ (::; j'l: "i" Ê\ !'f"\ ,'i l {lHn,,'l ..'iÍ. ! i 4 g: «} Í\'} j'\i"\Í'\'>'llG/':'lÍ\'l'}
+Palácio Senador Hélio Campos, 22 de fevereiro de 2022.
 
-FONTE:lOO- RECURSOS ODRINARIOS
+(assinatura eletrônica) ANTONIO DENARIUM
 
-FONTE: 101 - COTA PARTE DO FUNDO DE PARTICIPAÇÃO DOS ESTADOS E DO DISTRITO FEDERAL - FPE
+Governador do Estado de Roraima
 
-CREDITO
+## ANEXO I
 
-ANEXOI ES PECIAL PROGRAMA DE TRABALHO - (SUPLEMENTAÇAO) CODIGO ESPECIFICACAO FTE PROIETO ATIVIDADE TOTAL
+7 SECRETARIA DE ESTADO DA EDUCAÇAO E DESPORTO - SEED
 
-EDUCACAO 32.500.00 32.500.00 ENSINO SUPERIOR 32.500.00 32.500.00 QUALIFICAÇÃODE PROFISSIONAIS PARAA 32.500.00 32.500.00 EDUCACAO
+7301 INSITUTO DE EDUCACAO DE RORAIMA - IERI
 
-HABILnAR E CAPACnAR OS PROFISSIONAISDA ÁREA DE EDUCAÇÃOPARA O APERFEIÇOAMENTO DO ENSINO PUBLICO
+CL4610 CAMODA 0908 nee 1
 
-HABll [T'ATAOE 12.364.029.2394 CAPACnAÇAO DE PROFISSIONAISDO IERR DESPESASCORRENTE 32.500.00 100 0,00 32.500.00 -ESTADO 3390.36 N 3.500.00 3.500.00 3390.39 N 9.000.00 9.000.00 3390.40 N 19.000.00 19.000.00 3390.92 N l.ooo.oo l.ooo.oo
+FONTE: 100 - RECURSOS ODRINÁRIOS
 
-EDUCAÇÃO 2.087.000.00 2.087.000.00 ENSINOSUPERIOR 2.087.000.00 2.087.000.00 DESENVOLVIMENTO DA EDUCAÇÃO 2.087.000.00 2.087.000.00 SUPERIOR
+FONTE: 101 - COTA PARTE DO FUNDO DE PARTICIPAÇÃO DOS ESTADOS E DO
 
-PROPORCIONARA FORMAÇÃO ACADEMICAEM N IVEL SU PERIOR.
+DISTRITO FEDERAL - FPE
 
-ATIVIDADEDE EXTENSÃO. 12.364.067.2396 GRADUAÇÃOEPOS- GRADUACAO
+CRÉDITO
 
-DES PESAS CORRENTE 100 -ESTADO 0,00 1.040.000.00 1.040.000,00 3390.30 EP l.ooo.ooo.oo l.ooo.ooo.oo 3390.36 N 3.000.00 3.000.00 3390.39 N 37.000,00 37.000.00
+ANEXO I ESPECIAL
 
-FORTALECIMENTOE MANUTENÇÃODOS 12.364.067.2402 CENTROSMULJIMIDnS PARAAEDUCAÇAO A DISTANCn DES PEÇAS CORRENTE-ESTADO 100 0,00 1.047.000.00 1.047.000.00 3390.39 N 31.000.00 31.000,00 3390.40 N l.ooo.ooo.oo l.ooo.ooo.oo 3390.91 N 15.000.00 15.000.00 3390.92 N l.ooo.oo l.ooo.oo
+PROGRAMA DE TRABALHO - (SUPLEMENTAÇÃO)
 
-EDUCAÇÃO 8.066.616.21 8.066.616.21 ADM INI IqTRATAn GERAL 8.066.616.21 8.066.616.21 APOIO 8.066.616.21 ADMINISTRATMO 8.066.616.21 PROVER OS ORGAOS DO ESTADODOS MEIOS ADM INISTRATMOS PARAA IMPLEMENTAÇÃO E G ESTÃO DE SEUS PROGRAMAS FINALISTICOS.
+| CÓDIGO | ESPECIFICAÇÃO | FTE PROJETO | ATIVIDADE | TOTAL |
+|---|---|---|---|---|
+|  | EDUCAÇÃO |  | 32.500,00 | 32.500,00 |
+|  | ENSINO SUPERIOR |  | 32.500,00 | 32.500,00 |
+|  | QUALIFICAÇÃO DE |  |  |  |
+|  | PROFISSIONAIS PARA A | - | 32.500,00 | 32.500,00 |
+|  | EDUCAÇÃO |  |  |  |
 
-MANUTENÇÃO E 12.122.010.4173 CONSERVAÇÃO DE 916.210.00 916.210.00 BENSIMOVEIS DOIERR
+HABILITAR E CAPACITAR OS PROFISSIONAIS DA AREA DE EDUCAÇÃO PARA O APERFEIÇOAMENTO DO ENSINO PÚBLICO
 
-DES PEÇAS 100 0,00 666.210.00 666.210.00 CORRENTE- ESTADO 3390.30 N 52..000.00 52.000.00 3390.36 N l.ooo.oo l.ooo.oo 3390.37 N l.ooo.oo l.ooo.oo 3390.39 N 609.010,00 609.010.00 3390.47 N 1.200.00 1.200.00 3390.92 N l.ooo.oo l.ooo,oo 3390.93 N l.ooo.oo l.ooo.oo DES PESAS CORRENTE- 101 0,00 200.000.00 200.000.00 PACARAIMA 3390.39 EP 200.000.00 200.000.00
+HABILITAÇÃO E CAPACITAÇÃO DE 12.364.029.2394
 
-DESPESAMDE CAPnAL-ESTADO 100 0,00 50.000.00 50.000.00 4490.52 N 50.000.00 50.000.00
+PROFISSIONAIS DO
 
-f' /\ q /\ f" 'i i:=:!''=. :<=! É: "!"'!\ /'!'' Í=.: } q Ê 'l Í«: '3 Í\ !"l{) .f-i ''}
+IERR DESPESAS CORRENTE
 
-MANUTENÇÃO DE 12.122.010.4273 SERVIÇOS DE 443.970.00 TRANSPORTES DO 443.970.00 IERR
-
-DESPESAS CORRENTE 100 0,00 203.970.00 203.970.00 -ESTADO 3390.30 N 158.000.00 158.000.00 3390.39 N 44.970.00 44.970.00 3390.92 N l.ooo.oo l.ooo.oo DESPESAMDE CAPnAL-ESTADO 100 0,00 240.000.00 240.000.00 4490.52 N 240.000.00 240.000.00
-
-MANUTENÇÃODE 12.122.010.4373 SERVIÇOS 514.396,58 514.396,58 ADMINISTRATMOS GERAIS DO IERR
-
-DES PEÇAS 100 0,00 465.408.58 465.408.58 CORRENTE-ESTADO 3390.08 N 5.000.00 5.000.00 3390.14 N 50.000.00 50.000.00 3390.30 N 179.000.00 179.000.00 3390.33 N 37.000.00 37.000.00 3390.39 N 148.700.00 148.700.00 3390.47 N 35.708.58 35.708.58 3390.92 N lO.ooo,oo lO.ooo.oo
-
-DESPESAMDE 100 0,00 48.988.00 48.988.00 CAPnAL-ESTADO 4490.52 N 48.988.00 48.988.00
-
-ADMINISTRAÇÃODE 12.122.010.4473 RECURSOSHUMANOS 5.812.842.63 5.812.842.63 DOIERR
-
-DES PESAM CORRENTE-ESTADO 100 0.00 5.812.842.63 5.812.842.63 3190.04 N 345.674,00 345.674.00 3190.11 N 4.722.476,00 4.722.476.00 3190.13 N 406.838.68 406.838.68 3190.16 N 289.853.95 289.853.95 3190.92 N 12.000.00 12.000.00 3190.94 N 30.000.00 30.000,00 3190.96 N 6.000,00 6.000.00
-
-12.122.010.4573 AÇOES DE 379.197,00 379.197.00 INFORMÁTICA DOIERR
-
-DESPESASCORRENTE 100 0,00 140.000.00 140.000.00 -ESTADO 3390.30 N 80.000,00 80.000,00 3390.40 N 60.000.00 60.000.00 ?""'t3«/.i {"":Ã q \ /! Í' .: f'= ! <= 1 ,f\ "!"'i\ "3 ,'{ ': {: Í\ q i''\ Í'\Ílq 'jG }í\&') ''} n
-
-DESPESAS DE CAPnAL 100 0,00 239.197.00 239.197.00 -ESTADO 4490.52 N 239.197.00 239.197,00
-
-TOTAL lO.186.116.21 lO.186.116.21
-
-## ANEXO ll
-
-SECRETARIA DE ESTADO DA EDUCAÇÃO E DESPORTO SEED 17202 FUNDAÇÃO UNIVERSIDADE VIRTUAL DE RORAIMA UNIVIRR FONTE:lOO-RECURSOS ORDINÁRIOS FONTE: IOI COTA PARTE DO FUNDO DE PARTICIPAÇÃO DOS ESTADOS E DO DISTRITO FEDERAL - FPE
-
-ANEXOll CREDITO ESPECIAL PROGRAMA DETRABALHO - (ANULAÇÃO) CODIGO ESPECIFICAÇÃO FTE PRO ETO ATIVIDADE TOTAL
-
-EDUCACAO 32.500.00 32.500.00 ENSINO SUPERIOR 32.500,00 32.500,00 QUALIFICAÇÃODE PROFISSIONAIF 32.500.00 32.500.00 PARAA EDUCAÇÃO
-
-HABILnAR E CAPACnAROS PROFISSIONAISDA ÁREA DE EDUCAÇÃO PARA O APERFEIÇOAMENTO DO ENSINO PUBLICO
-
-HABILnAÇAO E 12.364.029.2394 PROFISSIONAISDE CAPACnAÇAO DA UNMIRR DES PEÇAS CORRENTE- 100 0,00 32.500.00 32.500.00 ESTADO 3390.36 N 3.500.00 3.500.00 3390.39 N 9.000.00 9.000,00 3390.40 N 19.000.00 19.000,00 3390.92 N l.ooo.oo l.ooo,oo EDUCAÇÃO 2.087.000,00 2.087.000.00 ENSINOSUPERIOR 2.087.000,00 2.087.000.00 DESENVOLVIMENTO DAEDUCACAO 2.087.000.00 2.087.000.00
-
-f'"' /t e=.fi {"'''-:\ :i:i .::'f":}j:\."T' fi ! í''.n.ie={ ..fli: 'l"'i%bfí""\: ,:';l'} gl>Gq g'\Ílí't'l} ''lq;'l>í\ 'y} a
+| 100 | 0,00 | 32.500,00 | 32.500,00 |
+|---|---|---|---|
+| - ESTADO |  |  |  |
+| 3390.36 N |  | 3.500,00 | 3.500,00 |
+| 3390.39 N |  | 9.000,00 | 9.000,00 |
+| 3390.40 N |  | 19.000,00 | 19.000,00 |
+| 3390.92 N |  | 1.000,00 | 1.000,00 |
+| EDUCAÇÃO | - | 2.087.000,00 |  |
+|  |  |  | 2.087.000,00 |
+| ENSINO SUPERIOR | - | 2.087.000,00 |  |
+|  |  |  | 2.087.000,00 |
+| DESENVOLVIMENTO |  |  |  |
+| DA EDUCAÇÃO | - | 2.087.000,00 | 2.087.000,00 |
 
 SUPERIOR
 
-PROPORCIONAR A FORMAÇÃO ACADEMICA EM N IVEL SUPERIOR.
+PROPORCIONAR A FORMAÇÃO ACADÊMICA EM NIVEL SUPERIOR.
 
-ATMIDADEDE E>aENSAO. 12.364.067.2396 r'. R anl IAT'An r: PnÇ-C RAnl IATAn DESPESAS CORRENTE- 100 0,00 1.040.000.00 1.040.000.00 ESTADO 3390.30 EP l.ooo.ooo.oo l.ooo.ooo.oo 3390.36 N 3.000,00 3.000.00 3390.39 N 37.000.00 37.000.00
+ATIVIDADE DE EXTENSÃO, 12.364.067.2396
 
-FORTALECIMENTO E MANUTENÇÃO DOS CENTROS 12.364.067.2402 MULTIM IDAS PARA AEDUCAÇAO A DESTANCA DES PESAM CORRENTE- 100 0,00 1.047.000.00 1.047.000.00 ESTADO 3390.39 N 31.000.00 31.000.00 3390.40 N l.ooo.ooo,oo l.ooo.ooo,oo 3390.91 N 15.000.00 15.000.00 3390.92 N l.ooo.oo l.ooo,oo EDUCACAO 8.066.616,21 8.066.616,21 ADMINISTRAÇÃO 8.066.616.21 8.066.616.21 GERAL APOIO ADMINISTRATMO 8.066.616.21 8.066.616.21 PROVEROS ORGAOS DO ESTADO DOS MEIOS ADMINISTRATIVOS PARAA IMPI EMEl\ITA('AO E GESTÃO DE SEUS PROGRAMAS FINALISTICOS
+GRADUAÇÃO E PÓS-
 
-HÁbIl ITFNIfAn F 12.122.010.4154 CONSERVAÇÃO DE 916.210.00 916.210.00 BENSIMOVEIS DA UNMIRR
+GRADUAÇÃO
 
-DES PESAM CORRENTE- 100 0,00 666.210.00 666.210.00 ESTADO
+CE1A104 000025000201 ina 9 DESPESAS CORRENTE
 
-f" /\ e: f' <).gB,'i ?" ií' '} '} '} }
+| - ESTADO | 100 | 0,00 | 1.040.000,00 | 1.040.000,00 |
+|---|---|---|---|---|
+| 3390.30 | EP |  | 1.000.000,00 | 1.000.000,00 |
+| 3390.36 | N |  | 3.000,00 | 3.000,00 |
+| 3390.39 | N |  | 37.000,00 | 37.000,00 |
 
-3390.36 N l.ooo,oo l.ooo,oo 3390.37 N l.ooo,oo l.ooo.oo 3390.39 N 609.010.00 609.010.00 3390.47 N 1.200.00 1.200.00 3390.92 N l.ooo.oo l.ooo.oo 3390.93 N l.ooo.oo l.ooo.oo DES PEÇAS CORRENTE- 101 0,00 200.000.00 200.000.00 PACARAIMA 3390.39 EP 200.000.00 200.000.00
+FORTALECIMENTO E MANUTENÇAO DOS 12.364.067.2402 CENTROS MULTIMIDIAS PARA A EDUCAÇÃO À
 
-DESPESASDE CAPnAL-ESTADO 100 0,00 50.000.00 50.000.00 4490.52 N 50.000,00 50.000.00
+DISTANCIA
 
-MANUTENÇÃODE q F Dvirrlç nF 12.122.010.4254 ./ L. l \ V l\:P \./ -./ bf L=
+DESPESAS
 
-TRANSPORTESDA 443.970.00 443.970.00 UNMIRR
+| CORRENTE - ESTADO | 100 | 0,00 | 1.047.000,00 | 1.047.000,00 |
+|---|---|---|---|---|
+| 3390.39 | N |  | 31.000,00 | 31.000,00 |
+| 3390.40 | N |  | 1.000.000,00 | 1.000.000,00 |
+| 3390.91 | N |  | 15.000,00 | 15.000,00 |
+| 3390.92 | N |  | 1.000,00 | 1.000,00 |
+| EDUCAÇÃO |  | - | 8.066.616,21 8.066.616,21 |  |
+| ADMINISTRAÇAO |  |  |  |  |
+|  |  | - | 8.066.616,21 |  |
+| GERAL |  |  |  | 8.066.616,21 |
+| APOIO |  |  |  |  |
+| ADMINISTRATVO |  | - | 8.066.616,21 8.066.616,21 |  |
 
-DES PEÇAS CORRENTE- 100 0,00 203.970.00 203.970.00 ESTADO 3390.30 N 158.000.00 158.000.00 3390.39 N 44.970.00 44.970.00 3390.92 N l.ooo.oo l.ooo.oo DESPESASDE 100 0,00 240.000.00 240.000.00 CAPnAL-ESTADO 4490.52 N 240.000.00 240.000.00
+PROVER OS ÓRGÃOS DO ESTADO DOS
 
-MANUTENÇÃO DE 12.122.010.4354 SERVIÇOS ADMINISTRATIVOS 514.396.58 514.396.58 GERAIS DA UNMIRR
+MEIOS ADMINISTRATVOS
 
-DESPESAS CORRENTE- 100 0,00 465.408.58 465.408.58 ESTADO 3390.08 N 5.000.00 5.000.00 3390.14 N 50.000.00 50.000.00 3390.30 N 179.000.00 179.000.00 3390.33 N 37.000.00 37.000.00 3390.39 N 148.700,00 148.700.00 3390.47 N 35.708.58 35.708,58 3390.92 N lO.ooo.oo lO.ooo.oo DESPEÇASDE 100 CAPnAL-ESTADO 0,00 48.988.00 48.988,00 4490.52 N 48.988.00 48.988.00
+PARA A IMPLEMENTAÇÃO E GESTAO DE SEUS PROGRAMAS FINALISTICOS.
 
-ADMINISTRAÇÃO DE 12.122.010.4454 RECURSOS HUMANOS DA 5.812.842.63 5.812.842.63 UNMIRR
+MANUTENÇÃO E
 
-f"'i?-/gli"s'';!';.:.} f'" ;\ <= Ã í'"''il fi: ;'Í"",! \*:i "t"ã :í: {.
+| 12.122.010.4173 | CONSERVAÇÃO DE | - | 916.210,00 | 916.210,00 |
+|---|---|---|---|---|
+|  | BENS IMÓVEIS DO IERR |  |  |  |
+|  | DESPESAS |  |  |  |
+|  | CORRENTE - ESTADO 100 | 0,00 | 666.210,00 | 666.210,00 |
+|  | 3390.30 N |  | 52.000,00 | 52.000,00 |
+|  | 3390.36 N |  | 1.000,00 | 1.000,00 |
+|  | 3390.37 N |  | 1.000,00 | 1.000,00 |
+|  | 3390.39 N |  | 609.010,00 | 609.010,00 |
+|  | 3390.47 N |  | 1.200,00 | 1.200,00 |
+|  | 3390.92 N |  | 1.000,00 | 1.000,00 |
+|  | 3390.93 N |  | 1.000,00 | 1.000,00 |
+|  | DESPESAS |  |  |  |
+|  | CORRENTE - 101 | 0,00 | 200.000,00 | 200.000,00 |
+|  | PACARAIMA |  |  |  |
+|  | 3390.39 EP |  | 200.000,00 | 200.000,00 |
+|  | DESPESAS DE |  |  |  |
+|  | CAPITAL - ESTADO 100 | 0,00 | 50.000,00 | 50.000,00 |
+|  | 4490.52 N |  | 50.000,00 | 50.000,00 |
 
-DESPESAS CORRENTE- 100 0,00 5.812.842.63 5.812.842.63 ESTADO 3190.04 N 345 674 nn ?4R 67d nn 3190.11 N 4 722 a76 nn d 7)9 d7R nn 3190.13 N 406.838 6R 4n6 R?R 6R 3190.16 N 289.853.q5 2Rq R5? q5 3190.92 N 12 nnn nn 19 nnn nn 3190.94 N 3n.onn nn 3190.96 N 6.000.00
+MANUTENÇAO DE
 
-AÇOES DE 12.122.010.4554 INFORMÁTICA DA 379.197,00 379.197.00 UNMIRR
+| 12.122.010.4273 | SERVIÇOS DE | - | 443.970,00 | 443.970,00 |
+|---|---|---|---|---|
+|  | TRANSPORTES DO |  |  |  |
+|  | IERR |  |  |  |
+|  | DESPESAS CORRENTE |  |  |  |
+|  |  | 100 0,00 | 203.970,00 | 203.970,00 |
+|  | - ESTADO |  |  |  |
+|  | 3390.30 | N | 158.000,00 | 158.000,00 |
+|  | 3390.39 | N | 44.970,00 | 44.970,00 |
+|  | 3390.92 | N | 1.000,00 | 1.000,00 |
+|  | DESPESAS DE |  |  |  |
+|  | CAPITAL - ESTADO | 100 0,00 | 240.000,00 | 240.000,00 |
+|  | 4490.52 | N | 240.000,00 | 240.000,00 |
+|  | MANUTENÇAO DE |  |  |  |
+|  | SERVIÇOS |  |  |  |
+| 12.122.010.4373 | ADMINISTRATIVOS | - | 514.396,58 | 514.396,58 |
+|  | GERAIS DO ERR |  |  |  |
+|  | DESPESAS |  |  |  |
+|  | 100 | 0,00 | 465.408,58 | 465.408,58 |
+|  | CORRENTE - ESTADO |  |  |  |
+|  | 3390.08 |  | 5.000,00 | 5.000,00 |
+|  | 3390.14 |  | 50.000,00 | 50.000,00 |
+|  | 3390.30 | N | 179.000,00 | 179.000,00 |
+|  | 3390.33 | N | 37.000,00 | 37.000,00 |
+|  | 3390.39 | N | 148.700,00 | 148.700,00 |
+|  | 3390.47 | N | 35.708,58 | 35.708,58 |
+|  | 3390.92 | N | 10.000,00 | 10.000,00 |
+|  | DESPESAS DE |  |  |  |
+|  | CAPITAL - ESTADO 100 | 0,00 | 48.988,00 | 48.988,00 |
+|  | 4490.52 | N | 48.988,00 | 48.988,00 |
+|  | ADMINISTRAÇAO DE |  |  |  |
+| 12.122.010.4473 RECURSOS HUMANOS |  | - | 5.812.842,63 | 5.812.842,63 |
+|  | DO IERR |  |  |  |
+|  | DESPESAS |  |  |  |
+|  | CORRENTE - ESTADO 100 | 0,00 | 5.812.842,63 | 5.812.842,63 |
+|  | 3190.04 | N | 345.674,00 | 345.674,00 |
+|  | 3190.11 | N | 4.722.476,00 | 4.722.476,00 |
+|  | 3190.13 | N | 406.838,68 | 406.838,68 |
+|  | 3190.16 | N | 289.853,95 | 289.853,95 |
+|  | 3190.92 | N | 12.000,00 | 12.000,00 |
+|  | 3190.94 | N | 30.000,00 | 30.000,00 |
+|  | 3190.96 | N | 6.000,00 | 6.000,00 |
+|  | AÇÕES DE |  |  |  |
+| 12.122.010.4573 INFORMATICA DO IERR |  |  | 379.197,00 | 379.197,00 |
+|  | DESPESAS CORRENTE |  |  |  |
+|  | - ESTADO 100 | 0,00 | 140.000,00 | 140.000,00 |
+|  | 3390.30 | N | 80.000,00 | 80.000,00 |
+|  | 3390.40 | N | 60.000,00 | 60.000,00 |
 
-DESPESAS CORRENTE- 100 0,00 140.000.00 140.000.00 ESTADO 3390.30 N 80.000.0n 3390.40 N 60.000.00
+4614501 00000
 
-DESPESASDE CAPnAL-ESTADO 100 0,00 239.197.00 239.197.00 4490.52 N 23g ]q7 nn 2Rq lq7 nn
+DESPESAS DE CAPITAL
 
-TOTAL [O.186.] 1 6.21 l n l R6 ll 6 91
+| 100 | 0,00 | 239.197,00 | 239.197,00 |
+|---|---|---|---|
+| - ESTADO |  |  |  |
+| 4490.52 N |  | 239.197,00 | 239.197,00 |
+| TOTAL | - |  | 10.186.116,21 /10.186.116,21 |
 
-Documento assinado eletronicamente por Antonio Denarium, Governador do Estado de Roraima, em 22/02/2022 as 13:23, conforme Art. 5g, Xlll, ''b'', do Decreto Ne 27.971-E/2019.
+## ANEXO II
 
-W A autenticidade do documento pode ser conferida no endereço informando o código verificador 4172054 e o código CRC CIA08D2B. '
+SECRETARIA DE ESTADO DA EDUCAÇÃO E DESPORTO - SEED 17202 FUNDAÇÃO UNIVERSIDADE VIRTUAL DE RORAIMA - UNIVIRR
+
+FONTE: 100 - RECURSOS ORDINÁRIOS
+
+FONTE: 101 - COTA PARTE DO FUNDO DE PARTICIPAÇÃO DOS ESTADOS E DO
+
+DISTRITO FEDERAL - FPE
+
+CRÉDITO
+
+ANEXO II ESPECIAL
+
+PROGRAMA DE TRABALHO -
+
+(ANULAÇAO)
+
+| CÓDIGO | ESPECIFICAÇÃO | FTE | PROJETO | ATIVIDADE | TOTAL |
+|---|---|---|---|---|---|
+|  | EDUCAÇAO |  |  | 32.500,00 | 32.500,00 |
+|  | ENSINO SUPERIOR |  |  | 32.500,00 | 32.500,00 |
+|  | QUALIFICAÇÃO DE |  |  |  |  |
+|  | PROFISSIONAIS |  |  | 32.500,00 | 32.500,00 |
+|  | PARA A EDUCAÇÃO |  |  |  |  |
+
+HABILITAR E CAPACITAR OS PROFISSIONAIS DA
+
+AREA DE EDUCAÇÃO PARA O APERFEIÇOAMENTO
+
+DO ENSINO PÚBLICO
+
+HABILITAÇAO E CAPACITAÇÃO DE 12.364.029.2394
+
+PROFISSIONAIS DA
+
+UNVIRR DESPESAS
+
+| CORRENTE - | 100 | 0,00 | 32.500,00 | 32.500,00 |
+|---|---|---|---|---|
+| ESTADO |  |  |  |  |
+| 3390.36 | N |  | 3.500,00 | 3.500,00 |
+| 3390.39 | N |  | 9.000,00 | 9.000,00 |
+| 3390.40 | N |  | 19.000,00 | 19.000,00 |
+| 3390.92 | N |  | 1.000,00 | 1.000,00 |
+| EDUCAÇAO |  |  | 2.087.000,00 | 2.087.000,00 |
+| ENSINO SUPERIOR |  |  | 2.087.000,00 | 2.087.000,00 |
+| DESENVOLVIMENTO |  |  |  |  |
+| DA EDUCAÇÃO |  | - | 2.087.000,00 | 2.087.000,00 |
+
+alleie engame ating
+
+SUPERIOR
+
+PROPORCIONAR A FORMAÇÃO ACADÉMICA EM NÍVEL SUPERIOR.
+
+ATIVIDADE DE
+
+| 12.364.067.2396 EXTENSÃO, |  |  |  |  |
+|---|---|---|---|---|
+| GRADUAÇÃO E |  |  |  |  |
+| PÓS-GRADUAÇÃO |  |  |  |  |
+| DESPESAS |  |  |  |  |
+| CORRENTE - | 100 | 0,00 | 1.040.000,00 | 1.040.000,00 |
+| ESTADO |  |  |  |  |
+| 3390.30 | EP |  | 1.000.000,00 | 1.000.000,00 |
+| 3390.36 | N |  | 3.000,00 | 3.000,00 |
+| 3390.39 | N |  | 37.000,00 | 37.000,00 |
+
+FORTALECIMENTO E MANUTENÇÃO DOS CENTROS 12.364.067.2402 MULTIMIDIAS PARA A EDUCAÇÃO A DISTÂNCIA DESPESAS
+
+| CORRENTE - | 100 | 0,00 | 1.047.000,00 | 1.047.000,00 |
+|---|---|---|---|---|
+| ESTADO |  |  |  |  |
+| 3390.39 | N |  | 31.000,00 | 31.000,00 |
+| 3390.40 | N |  | 1.000.000,00 | 1.000.000,00 |
+| 3390.91 | N |  | 15.000,00 | 15.000,00 |
+| 3390.92 | N |  | 1.000,00 | 1.000,00 |
+| EDUCAÇAO |  |  | 8.066.616,21 | 8.066.616,21 |
+| ADMINISTRAÇAO |  |  |  |  |
+|  |  |  | 8.066.616,21 | 8.066.616,21 |
+| GERAL |  |  |  |  |
+| APOIO |  |  |  |  |
+| ADMINISTRATIVO |  |  | 8.066.616,21 | 8.066.616,21 |
+
+PROVER OS ÓRGÃOS DO ESTADO DOS
+
+MEIOS ADMINISTRATIVOS
+
+PARA A IMPLEMENTAÇÃO E GESTAO DE SEUS PROGRAMAS FINALISTICOS
+
+MANUTENÇÃO E CONSERVAÇÃO DE
+
+| 12.122.010.4154 BENS IMOVEIS DA |  |  | 916.210,00 | 916.210,00 |
+|---|---|---|---|---|
+| UNMIRR |  |  |  |  |
+| DESPESAS |  |  |  |  |
+| CORRENTE - | 100 | 0,00 | 666.210,00 | 666.210,00 |
+
+ESTADO
+
+PARA PACA CM TERCIATA AROSAAC
+
+| 3390.30 | N |  | 52.000,00 | 52.000,00 |
+|---|---|---|---|---|
+| 3390.36 | N |  | 1.000,00 | 1.000,00 |
+| 3390.37 | N |  | 1.000,00 | 1.000,00 |
+| 3390.39 | N |  | 609.010,00 | 609.010,00 |
+| 3390.47 | N |  | 1.200,00 | 1.200,00 |
+| 3390.92 | N |  | 1.000,00 | 1.000,00 |
+| 3390.93 | N |  | 1.000,00 | 1.000,00 |
+| DESPESAS |  |  |  |  |
+| CORRENTE - | 101 | 0,00 | 200.000,00 | 200.000,00 |
+| PACARAIMA |  |  |  |  |
+| 3390.39 | EP |  | 200.000,00 | 200.000,00 |
+| DESPESAS DE |  |  |  |  |
+| CAPITAL - ESTADO 100 |  | 0,00 | 50.000,00 | 50.000,00 |
+| 4490.52 | N |  | 50.000,00 | 50.000,00 |
+| MANUTENÇAO DE |  |  |  |  |
+| 12.122.010.4254 SERVIÇOS DE |  |  |  |  |
+| TRANSPORTES DA |  | - | 443.970,00 | 443.970,00 |
+| UNIVIRR |  |  |  |  |
+| DESPESAS |  |  |  |  |
+| CORRENTE - | 100 | 0,00 | 203.970,00 | 203.970,00 |
+| ESTADO |  |  |  |  |
+| 3390.30 | N |  | 158.000,00 | 158.000,00 |
+| 3390.39 | N |  | 44.970,00 | 44.970,00 |
+| 3390.92 | N |  | 1.000,00 | 1.000,00 |
+| DESPESAS DE |  |  |  |  |
+| CAPITAL - ESTADO | 100 | 0,00 | 240.000,00 | 240.000,00 |
+| 4490.52 | N |  | 240.000,00 | 240.000,00 |
+| MANUTENÇAO DE |  |  |  |  |
+| SERVIÇOS |  |  |  |  |
+| 12.122.010.4354 |  |  |  |  |
+| ADMINISTRATIVOS |  | - | 514.396,58 | 514.396,58 |
+| GERAIS DA UNIVIRR |  |  |  |  |
+| DESPESAS |  |  |  |  |
+| CORRENTE - | 100 | 0,00 | 465.408,58 | 465.408,58 |
+| ESTADO |  |  |  |  |
+| 3390.08 | N |  | 5.000,00 | 5.000,00 |
+| 3390.14 | N |  | 50.000,00 | 50.000,00 |
+| 3390.30 | N |  | 179.000,00 | 179.000,00 |
+| 3390.33 | N |  | 37.000,00 | 37.000,00 |
+| 3390.39 | N |  | 148.700,00 | 148.700,00 |
+| 3390.47 | N |  | 35.708,58 | 35.708,58 |
+| 3390.92 | N |  | 10.000,00 | 10.000,00 |
+| DESPESAS DE |  |  |  |  |
+| CAPITAL - ESTADO | 100 | 0,00 | 48.988,00 | 48.988,00 |
+| 4490.52 | N |  | 48.988,00 | 48.988,00 |
+| ADMINISTRAÇAO DE |  |  |  |  |
+| RECURSOS |  |  |  |  |
+| 12.122.010.4454 |  |  |  |  |
+| HUMANOS DA |  |  | 5.812.842,63 | 5.812.842,63 |
+
+UNMIRR
+
+ATAC
+
+DESPESAS
+
+| CORRENTE - | 100 | 0,00 | 5.812.842,63 | 5.812.842,63 |
+|---|---|---|---|---|
+| ESTADO |  |  |  |  |
+| 3190.04 | N |  | 345.674,00 | 345.674,00 |
+| 3190.11 | N |  | 4.722.476,00 | 4.722.476,00 |
+| 3190.13 | N |  | 406.838,68 | 406.838,68 |
+| 3190.16 | N |  | 289.853,95 | 289.853,95 |
+| 3190.92 | N |  | 12.000,00 | 12.000,00 |
+| 3190.94 | N |  | 30.000,00 | 30.000,00 |
+| 3190.96 | N |  | 6.000,00 | 6.000,00 |
+| AÇÕES DE |  |  |  |  |
+| 12.122.010.4554 INFORMATICA DA |  | - | 379.197,00 | 379.197,00 |
+| UNVIRR |  |  |  |  |
+| DESPESAS |  |  |  |  |
+| CORRENTE - | 100 | 0,00 | 140.000,00 | 140.000,00 |
+| ESTADO |  |  |  |  |
+| 3390.30 | N |  | 80.000,00 | 80.000,00 |
+| 3390.40 | N |  | 60.000,00 | 60.000,00 |
+| DESPESAS DE |  |  |  |  |
+| CAPITAL - ESTADO | 100 | 0,00 | 239.197,00 | 239.197,00 |
+| 4490.52 | N |  | 239.197,00 | 239.197,00 |
+| TOTAL |  |  | 10.186.116,21 10.186.116,21 |  |
+| sei. Documento assinado eletronicamente por Antonio |  |  |  |  |
+| assinatura |  |  | Denarium, Governador do Estado de Roraima, em 22/02/2022, às |  |
+
+eletronica
+
+13:23, conforme Art. 5º, XIII, "b", do Decreto N° 27.971-E/2019.
+
+A autenticidade do documento pode ser conferida no endereço https://sei.rr.gov.br/autenticar informando o código ¡s verificador 4172054 e o código CRC C1A08D2B.
 
 16101.000225/2022.81 4195446v2
-
-} Í:==f"= ;1;Ü=} 8. "1"i

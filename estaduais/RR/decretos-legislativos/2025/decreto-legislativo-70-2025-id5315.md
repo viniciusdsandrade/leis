@@ -13,18 +13,24 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 70, de 21 de agosto de 2025
 
-® IIIIIBgaãgI ASSEMBLEIA LEGISLATIVA DO ESTADODE RORAIM-A Í[181 !==1?:!E!:!=.
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-DECRETO LEGISLATIVO N.070/2025
+ASSESBIEIA LEGISLAYIVA DO ESTADO DE RORAMA ME Roraima
 
-Aprova nome para exercer o car,go--üe Conselheiro do Tribunal de Contasdo Estado de Roraima -- TCE/.RR.
+DECRETO LEGISLATIVO N. 070/2025
 
--'i.-'.:. A ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIM/L fàz saberqueo Plenário aprovou e eu, presidenteda Assembleia Legislativa, promulga o :nÉluunteDecreto Legislativo: ' ' ' '' ' "'''
+Aprova nome para exercer o cargo-de Conselheiro do Tribunal de Contas do Estado de Roraima - TCE/RR.
 
-Art. I' Fica aprovado o nome do senhor Antânio Medas Pereira de Jesus para ocupar o carga de Conselheirodo Tribunal de Contasdo Estado de Roraima -- TCE./RR,nos termos do art. 46, $2', 1 da Constituição Estadual. '
+A ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA faz saber que o Plenário aprovou e eu, presidente da Assembleia Legislativa, promulgo o seguinte Decreto Legislativo:
 
-Art. 2' Este decreto legislativo entra em vigor na data de sua publicação
+**Art. 1°** Fica aprovado o nome do senhor Antônio Mecias Pereira de Jesus para ocupar o cargo de Conselheiro do Tribunal de Contas do Estado de Roraima - TCE/RR, nos termos do art. 46, §2°, I da Constituição Estadual.
 
-Palácio Antânio Augusto Marfins, 2 1 de}aÊlostode 2025
+**Art. 2°** Este decreto legislativo entra em vigor na data de sua publicação.
 
-'';;:;ãi
+Palácio Antônio Augusto Martins, 21 de agosto de 2025.
+
+Deputado Esta dal SOLDADO SAMPAIO
+
+Presidente da Assen leia Legislativa do Estado de Roraima
+
+Praça do Centro Cívico, 202 - Centro - CEP 69301-380 - Boa Vista - Roraima - Brasil. Fone (95) 4009-5500/5501. ALE-RR na internet: https://al.rr.leg.br/

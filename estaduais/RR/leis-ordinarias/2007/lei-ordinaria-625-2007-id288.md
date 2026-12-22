@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 625, de 26 de dezembro de 2007
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 ASSEMBLÉIA LEGISLATIVA DO ESTADO DE RORAIMA ASSEMBLÉIA LEGISLATIVA DO "Amazônia: Patrimônio dos Brasileiros ESTADO DE RORAIMA
 
 LEI N° 625, DE 26 DE DEZEMBRO DE 2007.

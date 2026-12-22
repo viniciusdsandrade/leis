@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 195, de 23 de março de 1998
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 LEIN0 195 de 23 de Março de 1998.
 
 "Autoriza o Poder Executivo a realizar o refinanciamento e a rolagem do remanescente da dívida autorizada pela Lei Estadual n° 106/95 de 07.12.95 junto à Caixa Econômica Federal e dá outras providências."

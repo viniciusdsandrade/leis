@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 90, de 09 de novembro de 2005
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 D-(2 -0 2No Oh>/(95
 
 "Amazonia: Patrimonio dos Brasileiros"

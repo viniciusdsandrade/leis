@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.154, de 26 de março de 2025
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 9 ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA ÍÍI,;II e=:eIIUE«
 
 LEI N' 2.154,DE 26 DE MARÇO DE 2025

@@ -13,34 +13,46 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 1.896, de 15 de dezembro de 2023
 
-Estado de Roraima Amazânia: património dos brasileiros'
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI N9 1.896, DE 15 DE DEZEMBRO DE 2023
+Estado de Roraima
 
-Dispõesobre a isenção para atletas de baixa renda do pagamento de taxas de inscrição em corridas, caminhadas e provas de ciclismo realizadas em vias públicas no âmbito do Estado de Roraima.
+"Amazônia: patrimônio dos brasileiros"
 
-O GOVERNADORDO ESTADO DERORAIMA: Faço saber que a Assembleia Legislativa aprovou e eu sanciono:.:à seguinte Lei:
+LEI Nº 1.896, DE 15 DE DEZEMBRO DE 2023.
 
-Art. le Os organizadoresde eventos esportivos, tais como corridã]. caminhadas e provas de ciclismo realizadas nas vias públicas do Estado dle Roraima deverão reservar, no mínimo, 5% (cinco por cento) da cota máxima dé inscrições para atletas de baixa renda, os quais serão isentos do pagamento da taxa de inscrição.
+Dispõe sobre a isenção para atletas de baixa renda do pagamento de taxas de inscrição em corridas, caminhadas e provas de ciclismo realizadas em vias públicas no âmbito do Estado de Roraima.
 
-$ 1e Para fins desta Lei, consideram-se atletas de baixa renda aquelas que não possuem renda mensal superior a 01 (um) salário-mínimovigente, devendo estarem devidamente inscritos no Cadünico.
+O GOVERNADOR DO ESTADO DE RORAIMA:
 
-$ 2Q A forma de comprovação da insuficiência financeira paralt1lo pagamento da inscrição de que trata o parágrafo le será regulamentada pelo órgão co mpetente.
+Faço saber que a Assembleia Legislativa aprovou e eu sanciono a seguinte Lei:
 
-$ 3e A gratuidade da inscrição inclui a disponibilização de kits para atletas, quando existentes.
+**Art. 1º** Os organizadores de eventos esportivos, tais como corridas, caminhadas e provas de ciclismo realizadas nas vias públicas do Estado de Roraima deverão reservar, no mínimo, 5% (cinco por cento) da cota máxima de inscrições para atletas de baixa renda, os quais serão isentos do pagamento da taxa de inscrição.
 
-Art. 2e O atleta beneficiário da isenção que injustiflcadamente não participar da corrida, caminhada ou prova de ciclismo, somente após 90 (noventa) dias contados da realização do evento poderá solicitar nova isenção.
+**§ 1º** Para fins desta Lei, consideram-se atletas de baixa renda aqueles que não possuem renda mensal superior a 01 (um) salário-mínimo vigente, devendo estarem devidamente inscritos no CadUnico.
 
-Art. 3e A multa de infração por descumprimento desta Lei será equivalentea 4 (quatro) UFERRs,de acordo com o porte do evento desportivo, e deverá ser revertido em favor do Fundo Estadual de Saúde
+**§ 2º** A forma de comprovação da insuficiência financeira para o pagamento da inscrição de que trata o parágrafo 1º será regulamentada pelo órgão competente.
 
-Art. 4QEsta Lei entra em vigor 90 dias após sua publicação
+**§ 3º** A gratuidade da inscrição inclui a disponibilização de kits para atletas, quando existentes.
 
-Palácio Senador Hélio Campos/RR, 15 de dezembro de 2023
+**Art. 2º** O atleta beneficiário da isenção que injustificadamente não participar da corrida, caminhada ou prova de ciclismo, somente após 90 (noventa) dias contados da realização do evento poderá solicitar nova isenção.
 
-íassinatura eletrânica) ANTONIO DENARIUM Governador do Estado de Roraima
+**Art. 3º** A multa de infração por descumprimento desta Lei será equivalente a 4 (quatro) UFERRs, de acordo com o porte do evento desportivo, e deverá ser revertida em favor do Fundo Estadual de Saúde.
 
-Documento assinado eletronicamente por Antonio Denarium, Governador do Estado de Roraima, em 15/12/2023 as 19:50, conforme Art. 5Q,Xlll, ''b", do Decreto N9 27.971-E/201g.
+**Art. 4º** Esta Lei entra em vigor 90 dias após sua publicação.
 
-W A autenticidadedo documento pode ser conferida no endereço rmando o código verificador 11065537 e o código CRC B3F105A4.
+Palácio Senador Hélio Campos/RR, 15 de dezembro de 2023.
 
-13101.000355 6/2023.10 11133042v2
+(assinatura eletrônica) ANTONIO DENARIUM
+
+Governador do Estado de Roraima
+
+Documento assinado eletronicamente por Antonio sei!
+
+Denarium, Governador do Estado de Roraima, em 15/12/2023, às assinatura eletrónica 19:50, conforme Art. 5º, XIII, "b", do Decreto Nº 27.971-E/2019.
+
+A autenticidade do documento pode ser conferida no endereço https://sei.rr,gov,br/autenticar informando o código verificador 11065537 e o código CRC B3F105A4.
+
+13101.0003556/2023.10 11133042V2
+
+po que s

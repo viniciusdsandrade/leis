@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Delegada nº 20, de 13 de fevereiro de 2003
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 GOVERNO DE RORAIMA /niJ lái, Nci Ur is RR:\ si1E igGS'
 
 LEI DELEGAbA N 20 DE 13 DE FEVEREIRO DE 2003.

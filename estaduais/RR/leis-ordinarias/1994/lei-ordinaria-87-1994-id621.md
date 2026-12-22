@@ -13,21 +13,23 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 87, de 30 de dezembro de 1994
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 LEI NQ 087 DE 30 DE DEZEMBRO DE 1994
 
 Estima a receita e fixa a despesa do Estado de Roraima para o exercício financeiro de 1995.
 
 O Governador do Estado de Roraima, faço saber que Assembléia Legislativa aprovou e eu sanciono a seguinte Lei:
 
-Art. 1Q - Esta Lei estima a receita e fixa a despesa do Estado de Roraima para o exercício de 1995, compreendendo os orçamentos fiscal, da seguridade social e o de investimentos das empresas em que o Estado, direta ou indiretamente detém a maioria do Capital Social com direito a voto.
+Art. 1º - Esta Lei estima a receita e fixa a despesa do Estado de Roraima para o exercício de 1995, compreendendo os orçamentos fiscal, da seguridade social e o de investimentos das empresas em que o Estado, direta ou indiretamente detém a maioria do Capital Social com direito a voto.
 
-Art. 2Q - A receita total, decorrente da arrecadação de tributos, rendas e outras receitas correntes e de capital, na forma da legislação vigente, é estimada em R$ 291.193.626,00 (Duzentos e noventa e num milhões, cento e noventa e três mil, seiscentos e vinte e seis reais) e apresenta o seguinte desdobramento.
+Art. 2º - A receita total, decorrente da arrecadação de tributos, rendas e outras receitas correntes e de capital, na forma da legislação vigente, é estimada em R$ 291.193.626,00 (Duzentos e noventa e num milhões, cento e noventa e três mil, seiscentos e vinte e seis reais) e apresenta o seguinte desdobramento.
 
 1. RECEITA DO TESOURO 291.193.626 1.1. RECEITAS CORRENTES 290.093.658 - Receita Tributária 58.213.725 - Receita Patrimonial 454.475 - Receita Industrial 1.315 - Receita de Serviços 7.739.437 - Transferências Correntes 222.681.369 - Outras Receitas Correntes 1.003.337
 
 1.2. RECEITA DE CAPITAL 1.099.968 - Operações de Crédito 125.000 - Alienação de bens 420 - Transferência de Capital 974.548
 
-Art. 3Q - A despesa total, no mesmo valor da receita total, é fixada em R$ 291.193.626,00 (Duzentos e noventa e hum milhões, cento e noventa e três mil, seiscentos e vinte e seis reais).
+Art. 3º - A despesa total, no mesmo valor da receita total, é fixada em R$ 291.193.626,00 (Duzentos e noventa e hum milhões, cento e noventa e três mil, seiscentos e vinte e seis reais).
 
 I - No orçamento fiscal, em R$ 248.950.486,00 (Duzentos e quarenta e oito milhões, novecentos e cinqüenta mil, quatrocentos e oitenta e seis reais).
 
@@ -97,13 +99,13 @@ COMPANHIA DE ÁGUAS E ESGOTOS DE RORAIMA-CAER 1.000.000 2.940.000 3.940.000
 
 TOTAL 8.260.000 4.870.000 13.130.000
 
-Art. 5Q - As Despesas das Entidades da Administração Indireta, a serem realizadas à conta de recursos do Tesouro Estadual e de outras Fontes, serão discriminadas em seus Orçamentos próprios, aprovados em conformidade com a legislação vigente, os quais deverão apresentar a mesma forma do Orçamento Geral do Estado.
+Art. 5º - As Despesas das Entidades da Administração Indireta, a serem realizadas à conta de recursos do Tesouro Estadual e de outras Fontes, serão discriminadas em seus Orçamentos próprios, aprovados em conformidade com a legislação vigente, os quais deverão apresentar a mesma forma do Orçamento Geral do Estado.
 
-Art. 6Q - O Poder Executivo, no interesse da administração, poderá designar órgãos para movimentar dotações atribuídas às Unidades Orçamentárias.
+Art. 6º - O Poder Executivo, no interesse da administração, poderá designar órgãos para movimentar dotações atribuídas às Unidades Orçamentárias.
 
-Art. 7Q — O Poder Executivo tomará as medidas necessárias para ajustar o fluxo dos dispêndios ao fluxo dos ingressos, a fim de manter o equilíbrio orçamentário. (pP\* Art. 8Q - No curso da execução orçamentária, o Poder Executivo é autorizado a realizar Operações de Crédito, por antecipação da Receita, até o limite de 25% (vinte e cinco por cento) das receitas correntes estimadas nesta Lei, que deverão ser liquidadas até 30 (trinta) dias depois do encerramento do exercício.
+Art. 7º — O Poder Executivo tomará as medidas necessárias para ajustar o fluxo dos dispêndios ao fluxo dos ingressos, a fim de manter o equilíbrio orçamentário. (pP\* Art. 8Q - No curso da execução orçamentária, o Poder Executivo é autorizado a realizar Operações de Crédito, por antecipação da Receita, até o limite de 25% (vinte e cinco por cento) das receitas correntes estimadas nesta Lei, que deverão ser liquidadas até 30 (trinta) dias depois do encerramento do exercício.
 
-**Art. 92** - Fica o Chefe do Poder Executivo autorizado a realizar Operações de Crédito Interna e Externa e promover sua correspondente abertura de crédito, até o limite do montante das despesas de capital.
+**Art. 9º** - Fica o Chefe do Poder Executivo autorizado a realizar Operações de Crédito Interna e Externa e promover sua correspondente abertura de crédito, até o limite do montante das despesas de capital.
 
 **Art. 10** - Ao realizar de Crédito a que se refere o artigo anterior, fica o Poder Executivo autorizado a conceder garantias, media ulação de parcelas de recursos oriundos do Fundo de Part. paçao dos Estados e Distrito Federal, Imposto sobre Operações, íivas à Circulação de Mercadorias e sobre Prestação de ço de Transportes Interestaduais e Intermunicipais e de icação, ou outras fontes de Recursos do Tesouro do Estado.
 

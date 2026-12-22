@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 79, de 12 de setembro de 1994
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 •1'•- • . • V , II " • " "-W" ..í\*Sr'í fw
 
 GOVERNO DO ESTADO DE RORAIMA ' \•:

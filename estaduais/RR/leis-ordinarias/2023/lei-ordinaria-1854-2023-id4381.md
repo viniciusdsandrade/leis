@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 1.854, de 21 de agosto de 2023
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 Estado de Roraima "Amazânia: património dos brasileiros"
 
 LEI Ne 1.854, DE 21 DE AGOSTO DE 2023
@@ -23,9 +25,9 @@ O GOVERNADORDO ESTADO DERORAIMA: Faço saber que a AssembleiaLegislativado Estad
 
 Art. l9 O art. 12 da Leí ne 1.545, de 9 de novembro de 2021, passa a viger com a seguinte redução;
 
-**Art. 12.** Compete à SECUll a execução dos procedimentos necessários visando à utilização dos recursos disponibilizados por esta Lei, mediante chamada pública que estabeleça os critérios do certame para apresentação dos projetos culturais. $ 1P Compete ao GTAPa operacionalizaçãodas etapas de execução dos editais e acompanhamento da organização dos documentos relativos à prestação de contas referente à execuçãodo plano de ações e aplicação dos recursos. $ 2e As prestações de contas dos proponentes serão apreciadas previamente pelo GIAP e posteriormente encaminhadas à Controladoria-Geral do Estado - CGE,para análisee emissão de parecer quanto a sua aprovação. $ 39 Compete ao Conselho Estadual de Cultura - CEC a fiscalizaçãoda execuçãodas ações propostase o acompanhamento da entrega dos produtos previstos nos projetos. $ 4g A chamada pública a que se refere o caput deste artigo constará de edital a ser publicado anualmente pela SECULTaté o término do primeiro trimestre. (AC)
+**Art. 1º.** Compete à SECUll a execução dos procedimentos necessários visando à utilização dos recursos disponibilizados por esta Lei, mediante chamada pública que estabeleça os critérios do certame para apresentação dos projetos culturais. $ 1P Compete ao GTAPa operacionalizaçãodas etapas de execução dos editais e acompanhamento da organização dos documentos relativos à prestação de contas referente à execuçãodo plano de ações e aplicação dos recursos. $ 2e As prestações de contas dos proponentes serão apreciadas previamente pelo GIAP e posteriormente encaminhadas à Controladoria-Geral do Estado - CGE,para análisee emissão de parecer quanto a sua aprovação. $ 39 Compete ao Conselho Estadual de Cultura - CEC a fiscalizaçãoda execuçãodas ações propostase o acompanhamento da entrega dos produtos previstos nos projetos. $ 4g A chamada pública a que se refere o caput deste artigo constará de edital a ser publicado anualmente pela SECULTaté o término do primeiro trimestre. (AC)
 
-**Art. 29** Esta Lei entra em vigor na data de sua publicação
+**Art. 2º** Esta Lei entra em vigor na data de sua publicação
 
 PalácioSenador HélioCampos/RR,21 de agosto de 2023
 

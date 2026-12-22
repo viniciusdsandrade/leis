@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 418, de 15 de janeiro de 2004
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 LEI N° 418 DE 15 DE JANEIRO DE 2004.
 
 Regula o processo administrativo no âmbito da Administração Pública Estadual.

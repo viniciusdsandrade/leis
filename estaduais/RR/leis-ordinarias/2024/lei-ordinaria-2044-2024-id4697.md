@@ -13,24 +13,28 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.044, de 04 de setembro de 2024
 
-@y ASSEMBLEIA LEGISLATIVA DO ESTA00 DE RORAiMA IÍllllil. !::=i:elEnu
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI N' 2.044,DE 04 DE SETEMBRO DE 2024
+LEI N° 2.044, DE 04 DE SETEMBRO DE 2024
 
-Dispõe sobre a proibição do uso de músicas com palavras de baixo calão ou letras que estimulem a prática de crime:, apologia ao sexo ou uso de drogas nasinstituições de ensino.
+Dispõe sobre a proibição do uso de músicas com palavras de baixo calão ou letras que estimulem a prática de crime, apologia ao sexo ou uso de nas instituições de ensino.
 
-Façosaberquea ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAllWA aprovou,o Governador do Estado de Roraima, nos termos do $ 4' do art. 43 da Constituição Estadual sancionou, e eu, Soldado Sampaio, Presidente da Assembleia Legislativa, promulgo a seguinte lei
+Faço saber que a ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA aprovou, o Governador do Estado de Roraima, nos termos do § 4º do art. 43 da Constituição Estadual sancionou, e eu, Soldado Sampaio, Presidente da Assembleia Legislativa, promulgo a seguinte lei:
 
-Art. I' Fica proibido o uso, apresentaçãou reproduçãode músicascom palavrasde baixo calão ou letras que estimulem a prática de crime, apologia ao sexo ou uso de drogas nas instituições públicas de ensino do estado de Roraima.
+**Art. 1°** Fica proibido o uso, apresentação ou reprodução de músicas com palavras de baixo calão ou letras que estimulem a prática de crime, apologia ao sexo ou uso de drogas nas instituições públicas de ensino do estado de Roraima.
 
-Art. 2' O descumprimento do disposto nesta Lei sujeitará a interrupção imediata do evento.
+**Art. 2°** O descumprimento do disposto nesta Lei sujeitará a interrupção imediata do evento.
 
-Art. 3' Os responsáveispelo evento, caso sejam servidores públicos, deverão ser responsabilizados, nos tempos do Estatuto dos Servidores Púb]icos do Estado de ]toraima.
+**Art. 3°** Os responsáveis pelo evento, caso sejam servidores públicos, deverão ser responsabilizados, nos termos do Estatuto dos Servidores Públicos do Estado de Roraima.
 
-Art. 4' As despesas decorrentes da execução desta Lei correrão por conta das dotações orçamentárias próprias, suplementadas se necessário.
+**Art. 4º** As despesas decorrentes da execução desta Lei correrão por conta das dotações . orçamentárias próprias, suplementadas se necessário.
 
-Art. 5' Esta Lei entra em vigor na data de sua publicação.
+**Art. 5°** Esta Lei entra em vigor na data de sua publicação.
 
-Palácio Antõnio Martins, 04 de setembrode 2024
+Palácio Antônio Martins, 04 de setembro de 2024.
 
-Palácio Antõnio Martins - Praça do Centro Cívico, 202 - CEP: 69.301-380 - Boa Vista - Roraima - Brasil -- Site: https://al.rr.leg.br
+Deputado Estatal SOLDADO SAMPAIO
+
+Presidente da Assembla Legislativa do listado de Roraima
+
+Palácio Antônio Martins - Praça do Centro Cívico, 202 - CEP: 69.301-380 - Boa Vista - Roraima - Brasil - Site: https://al.rr.leg.br

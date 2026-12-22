@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 630, de 28 de dezembro de 2007
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 lv
 
 Sf LEIN°630 DE 28 DE DEZEMBRO DE2007. j "Estabelece parâmetros para negociação de g dívidas resultantes de operações de crédito s contratadas pelo extinto Banco do Estado de sg Roraima S/A - BANER, e dá outras C3 providências.1 Vi

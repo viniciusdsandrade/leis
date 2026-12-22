@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 129, de 14 de dezembro de 2007
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 LEI COMPLEMENTARN° 129 DE 14 DE DEZEMBRO DE2007.
 
 \*^Dispõe sobre a instituição da Fundação Riog Brancode Educação, Rádioe Televisão, vinculad^ à Assembléia Legislativa do Estado de Roraima, eè dá outras providências.'' §

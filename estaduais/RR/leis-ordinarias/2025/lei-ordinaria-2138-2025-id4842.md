@@ -13,26 +13,52 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.138, de 08 de março de 2025
 
-Estado de Roraima "Amazõnia: património dos brasileiros"
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI Ne 2.138, DE 8 DE MARÇO DE 2025
+Estado de Roraima
 
-Dispõe sobre a obrigatoriedade,no âmbito do estado de Roraima, de que seja disponibilizado espaço destinado; exclusivamente à amamentação e fraldário de recén'i: nascidos em instituições de ensino públicas e privadas dé nível superior, e dá outras providências.
+"Amazônia: patrimônio dos brasileiros"
 
-O GOVERNADOR DO ESTADO DERORAIMA: Faço saber que a Assembleia Legislativaaprovou e eu sanciono a seguinte Lei:
+LEI Nº 2.138, DE 8 DE MARÇO DE 2025.
 
-Art. le Ficaobrigatória, no âmbitodo estadode Roraima,à disponibilização de espaço destinado exclusivamente à amamentação e fraldário dé recém-nascidos, em instituições de ensino públicas e privadas de nível superior
+Dispõe sobre a obrigatoriedade, no âmbito do estado de Roraima, de que seja disponibilizado espaço destinado exclusivamente à amamentação e fraldário de recem nascidos em instituições de ensino públicas e privadas d nível superior, e dá outras providências.
 
-Art. 2e O espaço destinado deverá ser de fácil acesa;oe garantir a privacidade segurança, conforto, higiene e o bem-estar das mães e das crianças.
+O GOVERNADOR DO ESTADO DE RORAIMA:
 
-$ 1e Caberá às instituições de ensino a responsabilidade de divulgar para a sua comunidadeacadémicasobre a existênciae localizaçãodo espaçode amamentação e fraldário.
+Faço saber que a Assembleia Legislativa aprovou e eu sanciono a seguinte Lei:
 
-$ 2e A adequação das instituições de ensino superior a essa lei não poderá gerar custos ou taxas aos estudantes,tendo a mesma que custear com fundos próprios.
+**Art. 1º** Fica obrigatória, no âmbito do estado de Roraima, a disponibilização de espaço destinado exclusivamente à amamentação e fraldário de recém-nascidos, em instituições de ensino públicas e privadas de nível superior.
 
-Art. 3e As lactantes, durante o período de aula, têm o direito de usar o espaço para amamentação e fraldário.
+**Art. 2º** O espaço destinado deverá ser de fácil acesso e garantir a privacidade, segurança, conforto, higiene e o bem-estar das mães e das crianças.
 
-**Parágrafo único.** Quando houver provas avaliativas, as quais integrarão a nota dos alunos, poderão, as mães, sem prejuko ao tempo de prova deixar a sala de aula para amamentar seu filho acompanhada por um fiscal.
+**§ 1º** Caberá às instituições de ensino a responsabilidade de divulgar para a sua comunidade acadêmica sobre a existência e localização do espaço de amamentação e fraldário.
 
-Art. 4e A fiscalização, apuraçãode denúnciase autuaçãopor descumprimentodesta lei serão feitas pelos órgãos de controle corrlpetentes,sem prejuko da atuação conjunta ou independente do Ministério Público.
+**§ 2º** A adequação das instituições de ensino superior a essa lei não poderá gerar custos ou taxas aos estudantes, tendo a mesma que custear com fundos próprios.
 
-Art. 5e As instituições de ensino superior terão prazo de 180 dias a Lel Ordinária CASA CIVIL./O.QTL/LKGl$1.4TIVO18$98a94 $Ei]3$QI.Qõ00429/20:?$.32/ pu
+**Art. 3º** As lactantes, durante o período de aula, têm o direito de usar o espaço para amamentação e fraldário.
+
+**Parágrafo único.** Quando houver provas avaliativas, as quais integrarão a nota dos alunos, poderão, as mães, sem prejuízo ao tempo de prova, deixar a sala de aula para amamentar seu filho acompanhada por um fiscal.
+
+**Art. 4º** A fiscalização, apuração de denúncias e autuação por descumprimento desta lei serão feitas pelos órgãos de controle competentes, sem prejuízo da atuação conjunta ou independente do Ministério Público.
+
+**Art. 5º** As instituições de ensino superior terão prazo de 180 dias a
+
+Lei Ordinária CASA CIVIL/DATL/LEGISLATIVO 16598094 SEI 13101.0000429/2025.121 pg. 1 partir da data de publicação dessa lei para se adequar.
+
+Palácio Senador Hélio Campos/RR, 8 de março de 2025.
+
+(assinatura eletrônica) ANTONIO DENARIUM
+
+Governador do Estado de Roraima
+
+sei! Documento assinado eletronicamente por Antonio assinatura Denarium, Governador do Estado de Roraima, em 08/03/2025, às eletrônica
+
+00:50, conforme Art. 5º, XIII, "b", do Decreto Nº 27.971-E/2019.
+
+A autenticidade do documento pode ser conferida no
+
+¡ endereço https://sei.rr.gov.br/autenticar informando o código 7 verificador 16582688 e o código CRC 659D34CB.
+
+13101.0000429/2025.12 16598094v2
+
+Lei Ordinária CASA CIVIL/DATL/LEGISLATIVO 16598094 SEI 13101.0000429/2025.121 pg. 2

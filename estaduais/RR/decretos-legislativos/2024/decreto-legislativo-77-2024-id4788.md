@@ -13,26 +13,28 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 77, de 18 de dezembro de 2024
 
-@ @ 9K ASSEMBLEIA i.EGiSI.ATAVA DO ESTADO DE RORA.imA @jl:==iU:
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-DECRETOLEGISLATIVON.077/2024
+ASSEMBLEIA LRCISLATIVA DO ESTADO DE RORAIMA II Roraima
 
-Declara de utilidade pública a Associação Centro Terapêuticode Recuperaçãoe com Inserção Social da Pessoa com Dependência Química no estado de Roraima.
+DECRETO LEGISLATIVO N. 077/2024
 
-A ASSEMBLEIA LEGISLATIVA DO ESTADO DE Roja.ALMA fa,zsaberqueo Plenário aprovou e eu, presidente da Assembleia Legislativa, promulgo o seÊluintedecreto legislativo:
+Declara de utilidade pública a Associação Centro Terapêutico de Recuperação e com Inserção Social da Pessoa com Dependência Química no estado de Roraima.
 
-Art. I' Fica declarada de utilidade pública, nos termos da Lei Estadual n. 050, de 12 de novembro de 1993, e sua alteração, a Associação Centro Terapêutico de Flecuperaçãoe com Inserção Social da Pessoacom DependênciaQuímica, inscrita ]no CNPJ n. 21. 154.753/0001 -2 1, associação privada e sem fins lucrativos.
+A ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA faz saber que o Plenário aprovou e eu, presidente da Assembleia Legislativa, promulgo o seguinte decreto legislativo:
 
-**Parágrafo único.** A entidade a que se refere o capuzdeste artigo são a:sseguradosos direitos e vantagens da legislação vigente.
+**Art. 1°** Fica declarada de utilidade pública, nos termos da Lei Estadual n. 050, de 12 de novembro de 1993, e sua alteração, a Associação Centro Terapêutico de Recuperação e com Inserção Social da Pessoa com Dependência Química, inscrita no CNPJ n. 21.154.753/0001-21, associação privada e sem fins lucrativos.
 
-Art. 2' Este decreto legislativo entre em vigor na data de sua publicação.
+**Parágrafo único.** À entidade a que se refere o caput deste artigo são assegurados os direitos e vantagens da legislação vigente.
 
-Palácio Antânio Augusto Martins, 18 de dez-ombrode 2024
+**Art. 2°** Este decreto legislativo entre em vigor na data de sua publicação.
 
-FRANCISCO DOS ; Assinado de forma SANTOS ji\digital por FRANCISCO SAMPA10:68371 76 Ç)OSSANTOS a ann SAMPA10:68371764200
+Palácio Antônio Augusto Martins, 18 de dezembro de 2024.
 
-Deputado Estadual SOLDADO SAMPAIO Presidente da Assembleia Legislativa do Estado de Roraima
+FRANCISCO DOS Assinado de forma SANTOS digital por FRANCISCO SAMPAIO:6837176 DOSSANTOS 4200 SAMPAIO:68371764200
 
-Praça do Centro Cívico, 202 -- Centro -- CEP 69301-380 -- Boa Vista -- Roraima Brasíl.Fine (95)40Ci9-5500/550
+Deputado Estadual SOLDADO SAMPAIO
 
-ALE-RR na internet: httos://al.rr.lea.br/
+Presidente da Assembleia Legislativa do Estado de Roraima
+
+Praça do Centro Civico, 202 - Centro - CEP 69301-380 - Boa Vista - Roraima - Brasil. Fone (95) 4009-5500/5501. ALE-RR na internet: https://al.rr.leg.br/.

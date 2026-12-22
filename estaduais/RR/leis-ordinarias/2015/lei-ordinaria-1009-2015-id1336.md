@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 1.009, de 08 de setembro de 2015
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 •:;-?-:.:"• .".'5.'";$ / "^II^MrfwT-29:5 OT 082379 1/2
 
 GOVERNO DE RORAIMA "Amazônia: Patrimônio dos Brasileiros"

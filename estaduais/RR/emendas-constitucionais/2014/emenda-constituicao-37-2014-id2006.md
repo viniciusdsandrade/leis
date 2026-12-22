@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Emenda à Constituição nº 37, de 13 de novembro de 2014
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA "Amazónia: Patrimônio dos Brasileiros ir ASSOMILA LEOlfitATIVA A forçado Povo
 
 EMENDA CONSTITUCIONAL N° 037, DE 25 DE NOVEMBRO DE 2014.

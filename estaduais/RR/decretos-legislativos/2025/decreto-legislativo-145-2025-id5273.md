@@ -13,24 +13,32 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 145, de 22 de dezembro de 2025
 
-@ gBI ASSEMBLEIA i,EG{SLATiVA nO ESTADO nE n01i.4íaIA 8ii$ :ZULU.=
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-DECRETOLEGTSLATIVON.145/2025
+ASSEMBLBIA LECISLATIVA DO ESTADO DE RORAIMA (-1 Roraima
 
-l)eclara de utilidade pública o instituto Inclusão do Estado de Rüraima, e dá outras providências.
+DECRETO LEGISLATIVO N. 145/2025
 
-A AS$EMIBLEIALEGISLATIVA DO ESTADODE ROiiAllMA faz saberqueo Plenál'io aprovou e eu, presidenteda Assembleia Legislativa, promulgo o seguinte decreto legislativo:
+Declara de utilidade pública o Instituto Inclusão do Estado de Roraima, e dá outras providências.
 
-Art. I' Fica declarado de utilidade pública, nos termos da Lei Estadual n. 050, de 12 de novembro de 1993 e sua alteração, o Instituto Inclusão do Estado de Roraima, inscrito no CNPJ sob o n. 04.400.748/0001-32.
+A ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA faz saber que o Plenário aprovou e eu, presidente da Assembleia Legislativa, promulgo o seguinte decreto legislativo:
 
-**Parágrafo único.** Ao instituto a que se refere o capuz deste artigo são assegurados os direitos e vantagens da legislação vigente.
+**Art. 1°** Fica declarado de utilidade pública, nos termos da Lei Estadual n. 050, de 12 de novembro de 1993 e sua alteração, o Instituto Inclusão do Estado de Roraima, inscrito no CNPJ sob o n. 04.400.748/0001-32.
 
-Art. 2' Este decreto legislativo entra eln vigor na data de sua publicaç.ão.
+**Parágrafo único.** Ao instituto a que se refere o caput deste artigo são assegurados os direitos e vantagens da legislação vigente.
 
-Art. 3' Revogam-se as disposições em contrário.
+**Art. 2°** Este decreto legislativo entra em vigor na data de sua publicação.
 
-Palácio Antânio Augusto Martins, 22 d{3zembro de 2025 Assinado de forma digital por FRANCISCO DOS FRANCISCODOSSANTOS SANTOS SAMPAI0:68371 764200 SANAPAIO:68371 764200 Dacjos:202õ.02.0ó17:23:38
+**Art. 3°** Revogam-se as disposições em contrário.
 
-Deputado Estadual POLI)ADO SATMPAIO Presidente da Assembleia Legislativa do Estado de Roraima
+Palácio Antônio Augusto Martins, 22 dezembro de 2025. Assinado de forma digital por
 
-Praça do Centro Cívico, 202 Centro -- CEP 69301-380 Boa Vista -- Roraima -- Brasil. Pane (95) 4009-5500/5501 ALE-RR na intemet: btlp$1//êj:g:jçg:br/
+FRANCISCO DOS FRANCISCO DOS SANTOS SANTOS SAMPAIO 68371764200 SAMPAIO:68371764200 Dados: 2026.02.06 17:23:38
+
+-04'00'
+
+Deputado Estadual SOLDADO SAMPAIO
+
+Presidente da Assembleia Legislativa do Estado de Roraima
+
+Praça do Centro Cívico, 202 - Centro - CEP 69301-380 - Boa Vista - Roraima - Brasil. Fone (95) 4009-5500/5501. ALE-RR na internet: https://al.rr.leg.br/

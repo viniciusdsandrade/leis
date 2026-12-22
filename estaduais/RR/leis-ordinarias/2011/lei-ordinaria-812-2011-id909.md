@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 812, de 07 de julho de 2011
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 •MNMttunsim mmm mm VM>liôm 3X:68
 
 GOVERNO DE RORAIMA "Amazônia: Patrimônio dos Brasileiros"

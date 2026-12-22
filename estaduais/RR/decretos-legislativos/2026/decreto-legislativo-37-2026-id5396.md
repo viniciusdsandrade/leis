@@ -13,22 +13,28 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 37, de 25 de junho de 2026
 
-@ yK ASSEMBLEIALEGiSLATivA oo ESTADODERORAiMA lã=ÍI l11)raima
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-DECRETO LEGISLATIVON.037/2026
+EGISLATIV ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA al oraima Assembleia Legislativa
 
-Declara de utilidade pública a Associaçãoda Agricultura Familiar do Disí:rito de Santa Mana do Boiaçu-- AAFB.
+DECRETO LEGISLATIVO N. 037/2026
 
-A ASSEMBLEIALEGISLATIVA DO ESTADODE RORAIMA faz saberqueo Plenário aprovou e eu, presidenteda Assembleia Legislativa, promulgo o seguinte decreto legislativo:
+Declara de utilidade pública a Associação da Agricultura Familiar do Distrito de Santa Maria do Boiaçu - AAFB.
 
-Art. I' Fica declarada de utilidade pública, nos tem)os da Lei Estadual n.' 50, de 12 de novembrode ]993, a Associaçãoda Agricultura Familiar do Distrito de ISantaMana do Boiaçu AAFB, inscrita no CNPJ sob o n.' 51.621.023/0001-54.
+A ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA faz saber que o Plenário aprovou e eu, presidente da Assembleia Legislativa, promulgo o seguinte decreto legislativo:
 
-**Parágrafo único.** À entidade a que se refere o caput deste artigo são asseguradosos direitos e vantagensda legislação vigente.
+**Art. 1°** Fica declarada de utilidade pública, nos termos da Lei Estadual n.° 50, de 12 de novembro de 1993, a Associação da Agricultura Familiar do Distrito de Santa Maria do Boiaçu - AAFB, inscrita no CNPJ sob o n.° 51.621.023/0001-54.
 
-Art. 2' Este decreto legislativo entra em vigor na data de suapublicação.
+**Parágrafo único.** A entidade a que se refere o caput deste artigo são assegurados os direitos e vantagens da legislação vigente.
 
-Art. 3' Revogam-seas disposiçõesem contrário.
+**Art. 2º** Este decreto legislativo entra em vigor na data de sua publicação.
 
-Palácio Antânio Augusto Martins, 25 de junho de 2026
+**Art. 3°** Revogam-se as disposições em contrário.
 
-Praça do Centro Cívico, 202 Centro CEP 69301 -380 Boa Vista -- Roraima -- Brasil. Fine (95) '+009-5500/5501 ALE-RR na internet: httDs://al.rr.leg.br/.
+Palácio Antônio Augusto Martins, 25 de junho de 2026.
+
+› Estadual JORGE EVERTON
+
+Presidente em exercicio da Assembleia Legislativa do Estado de Roraima
+
+Praça do Centro Cívico, 202 - Centro - CEP 69301-380 - Boa Vista - Roraima - Brasil. Fone (95) 4009-5500/5501. ALE-RR na internet: https://al.rr.leg.br/

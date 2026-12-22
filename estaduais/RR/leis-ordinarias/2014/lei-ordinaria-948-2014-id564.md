@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 948, de 09 de janeiro de 2014
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 flSSEffiLEIfl LEGISLflTIUfl / RORAIMA 18-JflN-2914 89:57 088872 1/2
 
 "Amazônia: Patrimônio dos Brasileiros"

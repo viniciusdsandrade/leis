@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 866, de 13 de setembro de 2012
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 HSSEHBLEIfi LEBISUmUfl / RORfilt R '^ 14-SET-2812 17:29 088573 2/3 ."•"""
 
 LEI N° 866 DE 13 DE SETEMBRO DE 2012

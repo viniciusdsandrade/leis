@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 167, de 04 de agosto de 2010
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 ■ ni; ; .:,=' (,)P,APIIV A
 
 11:35 gi0B/291Ø ORGIA RUSERIEIR LESISLCITIVVRORRIBA LEPCOM zNTA1-ll H" 167 DE 4 DEAGOST) DE 201.0.

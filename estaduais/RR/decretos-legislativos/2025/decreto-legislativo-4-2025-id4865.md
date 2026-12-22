@@ -13,22 +13,28 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 4, de 11 de março de 2025
 
-@ ASSEMBI,EiA i.EGISI.ATAVA no ESTADO DE nORAIM.A. ll:gl=wluu 18q?$ãgK
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-DECRETOLEGISLATIVON.004/2025
+ssembleia Legislat
 
-Declara de utilidade públlica a Federação Roraimense de Beach Tenniis e Tênis de Praia - FRTB, no estadode Roraima.
+ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA - O Andando
 
-A ASSEMBLEIA LEGISLATIVA DO ESTADODE RORAIMil faz saberqueo Plenário aprovou e eu, presidente da Assembleia Legislativa, promulgo o seguinte decreto legislativo:
+DECRETO LEGISLATIVO N. 004/2025
 
-Art. I' Fica declarada de utilidade pública, nos termos da legislação estadual vigente, a Federaçãode Beach Tennis e Tênis de Praia FRTB no estado de Roraima, associaçãoprivada, sem fins ]ucrativos, inscrita no CNPJ n. 29.556.326/000 ].-30.
+Declara de utilidade pública a Federação Roraimense de Beach Tennis e Tênis de Praia - FRTB, no estado de Roraima.
 
-Art. 2' A entidade a que se refere o art. I' deste Decreto Legislativo são assegurados os direitos, obrigações e vantagens da legislação vigente.
+A ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA faz saber que o Plenário aprovou e eu, presidente da Assembleia Legislativa, promulgo o seguinte decreto legislativo:
 
-Art. 3' Este decreto legislativo entre em vigor na data de sua publicação.
+**Art. 1º** Fica declarada de utilidade pública, nos termos da legislação estadual vigente, a Federação de Beach Tennis e Tênis de Praia - FRTB no estado de Roraima, associação privada, sem fins lucrativos, inscrita no CNPJ n. 29.556.326/0001-30.
 
-Pa[ácio Antânio Augusto Mastins, ] ] de março de 2025
+**Art. 2°** À entidade a que se refere o art. 1° deste Decreto Legislativo são assegurados os direitos, obrigações e vantagens da legislação vigente.
 
-.ual SOLDADO SAMPAIO Legislativa do Estado de Roraima
+**Art. 3°** Este decreto legislativo entre em vigor na data de sua publicação.
 
-Praça do Centro Cívico, 202 - Centro CEP 69301-380 - Boa Vista Roraima -- Brasil. Fine (ç)5) 4009-5500/5501 ALE-RR na intemet: 1lgpsl//al.rr.leg:bd.
+Palácio Antônio Augusto Martins, 11 de março de 2025.
+
+popolado Fada SOLDADO SAMPAIO
+
+Presidente da Assem ela Legislativa do Estado de Roraima
+
+Praça do Centro Cívico, 202 - Centro - CEP 69301-380 - Boa Vista - Roraima - Brasil. Fone (95) 4009-5500/5501. ALE-RR na internet: https://al.rr.leg.br/.
