@@ -51,6 +51,23 @@ class DataDaEpigrafe(unittest.TestCase):
         arquivo = f'---\ntitulo: "Resolução nº 3116/2013"\nnumero: "3116"\ndata: 2013-06-28\n---\n# Resolução nº 3116/2013\n\n{corpo}'
         self.assertIn("\ndata: 2013-05-26\ndata_da_ficha: 2013-06-28\n", d.arquivo_corrigido(arquivo, d.data_pelo_fecho))
 
+    def test_sem_data(self):
+        lei = "LEI Nº 2.813/2026\n" + "Dispõe sobre a concessão de estágios. " * 12 + "\nProrrogar, a contar de 01 de janeiro de 2026\n"
+        fecho = "Gabinete do Prefeito de Goiana, 09 de março de 2026.\n"
+        self.assertEqual(d.data_que_falta(lei + fecho, "2813", "2026", "2026-03-12"), ("2026-03-09", "fecho"))
+        self.assertIsNone(d.data_que_falta(lei, "2813", "2026", "2026-03-12"))  # "a contar de" não é fecho
+        self.assertIsNone(d.data_que_falta(lei + fecho, "2813", "2026", None))  # só o fecho, sem a publicação para conferir
+        self.assertIsNone(d.data_que_falta(lei + fecho, "2813", "2026", "2026-03-08"))  # assinada depois de publicada
+        self.assertIsNone(d.data_que_falta(lei + fecho, "2813", "2025", "2026-03-12"))
+        self.assertIsNone(d.data_que_falta(lei + fecho + "Goiana, 10 de março de 2026\n", "2813", "2026", "2026-03-12"))
+        com = lei.replace("Nº 2.813/2026", "Nº 2.813, DE 9 DE MARÇO DE 2026")
+        self.assertEqual(d.data_que_falta(com + fecho, "2813", "2026", None), ("2026-03-09", "epígrafe"))
+        self.assertIsNone(d.data_que_falta(com + fecho.replace("09", "08"), "2813", "2026", "2026-03-12"))
+        arquivo = f'---\ntitulo: "LEI Nº 2.813/2026"\nnumero: "2813"\ndata: \nano: "2026"\ndata_publicacao: 2026-03-12\n---\n# LEI Nº 2.813/2026\n\n{lei}{fecho}'
+        novo = d.arquivo_datado(arquivo)
+        self.assertEqual(novo, arquivo.replace("data: \nano", 'data: 2026-03-09\ndata_obtida_de: "fecho"\nano'))
+        self.assertIsNone(d.arquivo_datado(novo))
+
     def test_a_data_nova_cabe_entre_as_vizinhas(self):
         serie = {111: [{"1998-01-12"}], 112: [{"1998-01-12", "1998-04-12"}], 126: [{"1998-07-30"}], 127: [{"1998-08-03", "1998-01-03"}], 128: [{"1998-09-25"}]}
         self.assertFalse(d.cabe_na_sequencia(127, "1998-08-03", "1998-01-03", serie))
