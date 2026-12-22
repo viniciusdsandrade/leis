@@ -10,6 +10,7 @@ import shutil
 import subprocess
 import sys
 import tempfile
+import time
 import threading
 import unittest
 from xml.etree import ElementTree
@@ -175,6 +176,113 @@ class Extracao(unittest.TestCase):
         reg = catalogo_site.extrair(ACERVO["federal/decretos/2026/dec-13135-2026-10-09.md"], "dec-13135-2026-10-09.md")
         self.assertEqual(reg[1], "Art. 1º Fica regulamentado o serviço de atendimento ao consumidor.")
         self.assertTrue(reg[5] & catalogo_site.INICIO_DO_TEXTO)
+
+    def resumo(self, titulo, *paragrafos):
+        reg = catalogo_site.extrair(cabecalho(titulo=titulo) + f"# {titulo}\n\n" + "\n\n".join(paragrafos) + "\n", "x.md")
+        self.assertEqual(bool(reg[5] & catalogo_site.INICIO_DO_TEXTO), bool(reg[1]))
+        return reg[1]
+
+    def test_a_ementa_que_esta_no_texto(self):
+        prefeito = "O PREFEITO MUNICIPAL DE CAMPINAS, no uso das atribuições de seu cargo, sanciona a seguinte lei:"
+        rua = "**Artigo 1º** - Fica denominada RUA ANA DE SOUZA a Rua 9 do Jardim Bassoli."
+        casos = [
+            # em caixa alta, depois do expediente; curta, leva o artigo 1º
+            (("Lei nº 15.006, de 15 de maio de 2015", "Publicação DOM 16/05/2015 p.1", "LEI Nº 15.006 DE 15 DE MAIO DE 2015", "DENOMINA VIA PÚBLICA", prefeito, rua),
+             "DENOMINA VIA PÚBLICA. Fica denominada RUA ANA DE SOUZA a Rua 9 do Jardim Bassoli."),
+            # o artigo 1º que só repete a ementa não vai junto
+            (("Portaria nº 9, de 1º de março de 2024", "Revoga a Portaria nº 5, de 2 de fevereiro de 2020.", "Art. 1º Revogar a Portaria nº 5, de 2 de fevereiro de 2020, publicada na Seção 1."),
+             "Revoga a Portaria nº 5, de 2 de fevereiro de 2020."),
+            # epígrafe, ementa e cláusula no mesmo parágrafo
+            (("Decreto nº 31425, de 4 de setembro de 2019", "DECRETO Nº 31.425 de 04 de setembro de 2019 Altera o Quadro de Detalhamento da Despesa e dá outras providências. "
+              "O PREFEITO MUNICIPAL DO SALVADOR, CAPITAL DO ESTADO DA BAHIA, no uso de suas atribuições, DECRETA:", "Art. 1º Fica alterado o quadro da Secretaria da Saúde."),
+             "Altera o Quadro de Detalhamento da Despesa e dá outras providências. Fica alterado o quadro da Secretaria da Saúde."),
+            (("Lei nº 2615", "LEI N° 2615 AUTORIZA O PREFEITO MUNICIPAL A CELEBRAR CONVÊNIO COM O GOVERNADOR DO ESTADO PARA OBRAS E DÁ OUTRAS PROVIDÊNCIAS. "
+              "MARCIO MANETTI PORTO, Prefeito Municipal de Piratini, faz saber que a Câmara aprovou:"),
+             "AUTORIZA O PREFEITO MUNICIPAL A CELEBRAR CONVÊNIO COM O GOVERNADOR DO ESTADO PARA OBRAS E DÁ OUTRAS PROVIDÊNCIAS."),
+            (("Lei Ordinária nº 1.228, de 24 de novembro de 2011", "MUNICÍPIO DE JOAQUIM TÁVORA - PR CNPJ nº 76.966.845/0001-06 Rua Miguel Dias, nº 226 Fone: (43) 3559-1122",
+              "LEI 1.228/2011 Autoriza a realização de parcelamento junto ao Instituto Nacional do Seguro Social e dá outras providências."),
+             "Autoriza a realização de parcelamento junto ao Instituto Nacional do Seguro Social e dá outras providências."),
+            # "Procedência:" e revogação antes; o número de outra norma não é epígrafe
+            (("LEI Nº 9.454, de 8 de janeiro de 1994", "Procedência: Dep. Fulano de Tal", "Natureza: PL 12/93 DO: 14.850 de 10/01/94 Fonte: ALESC/Div. Documentação",
+              "Revogada e Consolidada pela Lei nº 16.733/2015", "Alterada parcialmente pelas Leis: 11.030/99; 12.595/03", "Regulamentação Decreto: 4166-(30/03/06)", "Declara de utilidade pública.", "Fica declarado de utilidade pública o Hospital de Caridade."),
+             "Declara de utilidade pública. Fica declarado de utilidade pública o Hospital de Caridade."),
+            # epígrafe repetida, com "/2.026"; "Art. 1º." sozinho na linha
+            (("LEI Nº 2.555 DE 09 DE JANEIRO DE 2026", "LEI Nº 2.555 DE 09 DE JANEIRO DE 2026\nLEI Nº 2.555 DE 09 DE JANEIRO DE 2026\nCONCEDE REVISÃO GERAL ANUAL AOS\nSERVIDORES PÚBLICOS MUNICIPAIS DO PODER EXECUTIVO, APOSENTADOS E PENSIONISTAS."),
+             "CONCEDE REVISÃO GERAL ANUAL AOS SERVIDORES PÚBLICOS MUNICIPAIS DO PODER EXECUTIVO, APOSENTADOS E PENSIONISTAS."),
+            (("DECRETO Nº 10.021/2.026", "DECRETO Nº 10.021/2.026 DENOMINA VIA PÚBLICA", "A Mesa da Câmara Municipal, no uso de suas atribuições legais, DECRETA:", "Art. 1º.", "Passa a denominar-se Rua José Maria a Rua S."),
+             "DENOMINA VIA PÚBLICA. Passa a denominar-se Rua José Maria a Rua S."),
+            # norma citada com data no começo da ementa não é lugar e data
+            (("PORTARIA Nº 6.684, DE 27 DE JULHO DE 2022", "Altera os Anexos da Portaria STN nº 481, 18 de agosto de 2014 e revoga a Portaria STN/ME nº 5.780, de 28 de junho de 2022."),
+             "Altera os Anexos da Portaria STN nº 481, 18 de agosto de 2014 e revoga a Portaria STN/ME nº 5.780, de 28 de junho de 2022."),
+            (("Instrução Normativa nº 6, de 20 de agosto de 2018", "Altera a Instrução Normativa nº 6, de 29 de junho de 2012, do Ministério da Pesca, que trata do registro de pescador profissional."),
+             "Altera a Instrução Normativa nº 6, de 29 de junho de 2012, do Ministério da Pesca, que trata do registro de pescador profissional."),
+            (("Ato COTEPE/ICMS nº 2, de 2 de janeiro de 2026", "Altera o Ato COTEPE/ICMS n° 2, de 3 de janeiro de 2020, que divulga relação de contribuintes que operam por meio do gasoduto."),
+             "Altera o Ato COTEPE/ICMS n° 2, de 3 de janeiro de 2020, que divulga relação de contribuintes que operam por meio do gasoduto."),
+            # rótulo no meio da linha e ementa quebrada em dois parágrafos
+            (("LEI Nº 290/2010", "LEI Nº 290/2010 Autoria: Vereador Fulano EMENTA: Dispõe sobre alteração de valores na", "Lei de Diretrizes Orçamentárias do Município de Tomazina, Estado do Paraná, para o período de 2010."),
+             "Dispõe sobre alteração de valores na Lei de Diretrizes Orçamentárias do Município de Tomazina, Estado do Paraná, para o período de 2010."),
+        ]
+        for (titulo, *paragrafos), esperado in casos:
+            self.assertEqual(self.resumo(titulo, *paragrafos), esperado)
+
+    def test_sem_ementa_vale_o_que_a_norma_manda(self):
+        casos = [
+            # considerandos e preâmbulo em mais de um parágrafo
+            (("Portaria nº 1.230", "O PROCURADOR-GERAL, no uso das atribuições que lhe confere", "a Lei nº 12.846, de 1º de agosto de 2013, resolve:", "Art. 1º Prorrogar o prazo da Comissão."),
+             "Art. 1º Prorrogar o prazo da Comissão."),
+            (("Portaria nº 311", "O DIRETOR DE METROLOGIA LEGAL, no exercício da delegação de competência;", "Considerando o constante do Processo 0052600/2026;",
+              "De acordo com o Regulamento Técnico Metrológico; resolve:", "Aprovar a família de modelos ULTRAMAG de medidores de volume de água."),
+             "Aprovar a família de modelos ULTRAMAG de medidores de volume de água."),
+            (("PORTARIA nº 71", "O Procurador do Trabalho, no uso das atribuições legais que lhe são conferidas, considerando,", "com base em denúncia apresentada em face da empresa;",
+              "que a prática denunciada pode violar as disposições da Constituição;", "a necessidade de prosseguir a investigação, resolve:", "I - Instaurar INQUÉRITO CIVIL em face da empresa, a fim de apurar os fatos."),
+             "I - Instaurar INQUÉRITO CIVIL em face da empresa, a fim de apurar os fatos."),
+            # "R E S O L V E", e o que vem depois da ordem no mesmo parágrafo
+            (("Portaria nº 23", "O SECRETÁRIO DA CASA CIVIL, no uso de suas atribuições,", "R E S O L V E", "designar FULANA DE TAL para substituir o diretor.", "GABINETE DO SECRETÁRIO, em 29 de junho de 2018."),
+             "Designar FULANA DE TAL para substituir o diretor."),
+            (("Portaria nº 246426", "O Secretário de Estado, no uso de suas atribuições, resolve nomear FULANO DE TAL para o cargo de Assistente IV."), "Nomear FULANO DE TAL para o cargo de Assistente IV."),
+            (("Portaria nº 109", "O DIRETOR EXECUTIVO DE CONTRATAÇÕES, no exercício da competência estabelecida no Regulamento, aplica à empresa TAL LTDA. a penalidade de multa de R$ 100,00 por atraso.", "Fulano da Silva"),
+             "Aplica à empresa TAL LTDA. a penalidade de multa de R$ 100,00 por atraso."),
+            (("Ato COTEPE/ICMS nº 7", "PUBLICAÇÃO DOU de 31.3.99", "A Comissão Técnica Permanente do ICMS, na 96ª reunião, com base no Convênio ICMS 72/97, decide aprovar a homologação do equipamento emissor de cupom fiscal.",
+              "Brasília – DF, 25 de março de 1999"), "Aprovar a homologação do equipamento emissor de cupom fiscal."),
+            (("DELIBERAÇÃO Nº 797", "Os Membros da Comissão Nacional de Segurança Pública nos Portos, presentes na 125ª Reunião Ordinária, após apreciação do Processo, deliberaram:",
+              "a) Conceder, por cinco anos, a declaração de cumprimento do terminal.", "b) Determinar a publicação deste ato."), "A) Conceder, por cinco anos, a declaração de cumprimento do terminal."),
+            (("PORTARIA Nº 4", "O BANCO DO BRASIL torna pública a prorrogação, por mais 180 (cento e oitenta) dias, do prazo dos trabalhos da Comissão."),
+             "Torna pública a prorrogação, por mais 180 (cento e oitenta) dias, do prazo dos trabalhos da Comissão."),
+            # o objeto do processo vem antes do interessado
+            (("RESOLUÇÃO AUTORIZATIVA Nº 16.180", "Processo nº: 48500.003254/2025-31. Interessado: Companhia Jaguari de Energia. Objeto: Declarar de utilidade pública a área de terra da subestação."),
+             "Declarar de utilidade pública a área de terra da subestação. Interessado: Companhia Jaguari de Energia."),
+            # "Aprovar:" e o que se aprova; o pontilhado some
+            (("Portaria nº 17.960", "Art. 1º Aprovar:", "I - a Instrução Suplementar nº 65-001, Revisão F.", "Art. 2º Entra em vigor hoje."), "Art. 1º Aprovar: I - a Instrução Suplementar nº 65-001, Revisão F."),
+            (("Portaria nº 438", "Art. 1º A Portaria nº 5 passa a vigorar com a seguinte redação:", '"Art. 2º ........................... (NR)'),
+             'Art. 1º A Portaria nº 5 passa a vigorar com a seguinte redação: "Art. 2º … (NR)'),
+            # retificação: o que estava escrito e o que passa a valer
+            (("Ato Declaratório Executivo SRRF05 nº 2, de 30 de janeiro de 2025", "Retificação", "No art. 2º do Ato Declaratório Executivo SRRF05 Nº 2, de 30 de janeiro de 2025, publicado no DOU nº 22,",
+              "Onde se lê:", '"26/01/2026"', "Leia-se:", '"27/01/2026"'),
+             'No art. 2º do Ato Declaratório Executivo SRRF05 Nº 2, de 30 de janeiro de 2025, publicado no DOU nº 22, Onde se lê: "26/01/2026" Leia-se: "27/01/2026"'),
+            # norma inteira num bloco de texto corrido
+            (("LEI Nº 2.102, DE 14 DE JULHO DE 2009", "Página 1 da camada textual do PDF:", "```text\nLEI Nº 2.102, DE 14 DE JULHO DE 2009.\nPublicado no Diário Oficial nº 2.942\n\n\n          Reconhece como bem cultural\n"
+              "          a Festa do Rosário.\n\n     Faço saber que a Assembleia aprovou:\n\n     Art. 1º É reconhecida como bem cultural a Festa de Nossa Senhora do Rosário.\n```"),
+             "Reconhece como bem cultural a Festa do Rosário."),
+        ]
+        for (titulo, *paragrafos), esperado in casos:
+            self.assertEqual(self.resumo(titulo, *paragrafos), esperado)
+
+    def test_no_recorte_de_diario_a_ementa_ganha_do_pedaco_de_outro_ato(self):
+        self.assertEqual(self.resumo("LEI Nº 1.830", "LEI Nº 1.830 Art. 129. É proibido a qualquer aluno sair da sala.", "www.diariomunicipal.com.br/famurs",
+                                     "ALTERA A LEI 1.095/2010, QUE ESTABELECE O PLANO DE CARREIRA DOS SERVIDORES MUNICIPAIS, E DÁ OUTRAS PROVIDÊNCIAS. JONAS TIBOLA, Prefeito Municipal"),
+                         "ALTERA A LEI 1.095/2010, QUE ESTABELECE O PLANO DE CARREIRA DOS SERVIDORES MUNICIPAIS, E DÁ OUTRAS PROVIDÊNCIAS.")
+
+    def test_texto_malformado_nao_trava_a_extracao(self):
+        inicio = time.perf_counter()
+        for cauda in ("DEDISPOESOBREACRIACAODOFUNDOMUNICIPALDEHABITACAODEINTERESSESOCIALEDAOUTRASPROVIDENCIAS" * 4, "." * 9000, "A " * 4000, "Nº " * 3000, "Ana de " * 2000,
+                      "- " * 4000, "1.2/3-" * 2000, "Processo " + "1 " * 4000, "da nova " * 1500):
+            self.resumo("LEI Nº 63", "LEI Nº 63 " + cauda, cauda, "O PREFEITO " + cauda)
+        self.assertLess(time.perf_counter() - inicio, 5)
+
+    def test_melhor_sem_resumo_do_que_com_o_nome_de_quem_assinou(self):
+        for paragrafos in (("Publicado por:\nFulana de Tal",), ("Registre-se e publique-se.", "FULANO DE TAL\nPrefeito Municipal"), ("Secretaria Executiva",),
+                           ("Palácio dos Jequitibás, aos 10 de julho de 1990", "Fulano de Tal Neto")):
+            self.assertEqual(self.resumo("DECRETO Nº 27/26", "DECRETO Nº 27/26", *paragrafos), "")
 
     def test_ocr_e_municipio(self):
         reg = catalogo_site.extrair(ACERVO["municipais/SP/campinas/leis-ordinarias/2020/lei-16000-2020.md"], "lei-16000-2020.md")
@@ -417,10 +525,24 @@ class Geracao(unittest.TestCase):
         lidos, original = [], catalogo_site.extrair
         antigo = os.path.join(self.tmp, "antigo-federal.jsonl.gz")
         with gzip.open(self.cache, "rt", encoding="utf-8") as f, gzip.open(antigo, "wt", encoding="utf-8") as g:
-            g.write(f.read().replace(":f" + catalogo_site.VERSAO_FEDERAL + "\t", "\t"))
+            g.write(f.read().replace(":f" + catalogo_site.VERSAO_FEDERAL, ""))
         with patch.object(catalogo_site, "extrair", lambda texto, nome: lidos.append(nome) or original(texto, nome)):
             gerar(self.repo, os.path.join(self.tmp, "saida4"), "--cache", antigo)
         self.assertEqual(sorted(lidos), sorted(c.rsplit("/", 1)[1] for c in INCLUIDAS if c.startswith("federal/")))
+
+    def test_o_resumo_tirado_do_texto_por_versao_anterior_e_lido_de_novo_e_so_ele(self):
+        lidos, original = [], catalogo_site.extrair
+        antigo = os.path.join(self.tmp, "antigo-inicio.jsonl.gz")
+        with gzip.open(self.cache, "rt", encoding="utf-8") as f, gzip.open(antigo, "wt", encoding="utf-8") as g:
+            g.write(f.read().replace("|" + catalogo_site.VERSAO_DO_INICIO + "\t", "\t"))
+        with patch.object(catalogo_site, "extrair", lambda texto, nome: lidos.append(nome) or original(texto, nome)):
+            gerar(self.repo, os.path.join(self.tmp, "saida5"), "--cache", antigo)
+        self.assertIn("dec-13135-2026-10-09.md", lidos)
+        nome = {c: c.rsplit("/", 1)[-1] for c in INCLUIDAS if not c.startswith("jurisprudencia/")}
+        regs = {c: original(ACERVO[c], nome[c]) for c in nome}
+        self.assertEqual(sorted(lidos), sorted(nome[c] for c, r in regs.items() if r[5] & catalogo_site.INICIO_DO_TEXTO or not r[1]))
+        with gzip.open(antigo, "rt", encoding="utf-8") as f, gzip.open(self.cache, "rt", encoding="utf-8") as g:
+            self.assertEqual(f.read(), g.read())
 
     def test_a_mesma_norma_em_duas_esferas_nao_desalinha_a_leitura(self):
         repo, texto = os.path.join(self.tmp, "repetida"), ACERVO["federal/leis/l-1.md"]
