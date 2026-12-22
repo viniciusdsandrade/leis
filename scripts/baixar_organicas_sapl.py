@@ -12,6 +12,7 @@ from urllib.parse import urlsplit
 import sys
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from comum import AVISO_OCR_COLUNAS, decodificar, documento_para_md, normalizar_chave, ocr_disponivel, sem_html, yaml_str
+from leiaute_ocr import artigo_ausente
 import riscos_pdf
 import transcricao_da_camara
 from robots_txt import RedeConformeRobots
@@ -926,6 +927,9 @@ def executar(fontes, rps, modo="organicas", max_documentos=0, ano_filtro=None, s
                                 corpo = riscos_pdf.riscar(corpo, palavras) if palavras else corpo
                             if conferida.get("recorte"):
                                 corpo = recortar_entre(corpo, **conferida["recorte"])
+                                ausente = host in HOSTS_LEIAUTE and artigo_ausente(corpo, conferida.get("artigos_que_a_lei_nao_tem", ()))
+                                if ausente:  # o artigo do outro ato do anexo escondia a falta deste
+                                    raise RuntimeError(f"o art. {ausente} não aparece no texto recortado; conferir na imagem")
                             situacao = conferida.get("situacao", situacao)
                             if conferida.get("nota_do_texto"):
                                 notas_texto.append(conferida["nota_do_texto"])

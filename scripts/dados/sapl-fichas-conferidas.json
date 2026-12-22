@@ -2600,6 +2600,12 @@
    "numero": "11281",
    "observacao_numero": "Número da epígrafe, que falta na sequência das fichas; a ficha do SAPL traz 11302."
   },
+  "13777": {
+   "sha256_fonte": "1f2538d9e1a5249f5a211dfc1f880f11b164b45c3721c27e6173c8633d4413b5",
+   "artigos_que_a_lei_nao_tem": [
+    2
+   ]
+  },
   "14153": {
    "sha256_fonte": "d3b40608192b4af481283c8894ed7cfd09848e34ba999902a36540d81eda7e81",
    "data": "2008-11-07",
@@ -2641,6 +2647,12 @@
    "sha256_fonte": "92e999c9bc7e0afeacdf05b770611764eb2c23af3049099885cfd3d06168f2d4",
    "data": "2009-09-25",
    "observacao_data": "Data da epígrafe e do fecho no texto integral; a ficha do SAPL traz 21/09/2009."
+  },
+  "14595": {
+   "sha256_fonte": "c567f51e0fb2c168cef00a98a1af8cce3c5c20e798e09810a547d270d8179a2b",
+   "artigos_que_a_lei_nao_tem": [
+    6
+   ]
   },
   "15242": {
    "sha256_fonte": "3d54b4a754cfbadd70b71314b8aede59c67c405dfcbee6c2dfaa947335a91fc8",
@@ -2739,6 +2751,12 @@
    "sha256_fonte": "d05ac05406d44baa2ae05126466e98731bbdc47b799622842f1a2495b320994d",
    "retida": "o anexo é o da Lei 12.768, e não o desta"
   },
+  "16285": {
+   "sha256_fonte": "f652d51b4df1938f59b31beca59ebf5b4c4a410758e2b634d0ba2e99e1d8158b",
+   "artigos_que_a_lei_nao_tem": [
+    2
+   ]
+  },
   "16361": {
    "sha256_fonte": "31aed2e74237b343e8cf66a9e8c10deeffbbe9871f559a79f296eb925151d624",
    "data": "2014-07-10",
@@ -2777,6 +2795,24 @@
    "sha256_fonte": "702a8d38ddfabad4a19d5e3225b8f076d156c4bc1207cadbb9e0c67f7ad371ed",
    "data": "2015-01-15",
    "observacao_data": "Data da epígrafe e do fecho no texto integral; a ficha do SAPL traz 15/02/2015."
+  },
+  "16548": {
+   "sha256_fonte": "8597e72ead2ee49b50b5c333e429a3952a76b6345c0b738d01ff31b795d3a8a7",
+   "artigos_que_a_lei_nao_tem": [
+    2
+   ]
+  },
+  "16715": {
+   "sha256_fonte": "3335b54b9288fb718394f61a61f0e59fc498f12fd8ee99af217b4fb5b5e3fe7b",
+   "artigos_que_a_lei_nao_tem": [
+    2
+   ]
+  },
+  "16718": {
+   "sha256_fonte": "1d22ccb0de39153bcf95d61a8a1a107b5431d92134a84eaacf0f53b98f4f582f",
+   "artigos_que_a_lei_nao_tem": [
+    2
+   ]
   },
   "16818": {
    "sha256_fonte": "19cc9f20ba355665c8a539f4f42b92b122072ad6eef7649523597b15c0a2da44",
@@ -2847,6 +2883,12 @@
    "data": "2016-09-12",
    "observacao_data": "Data da epígrafe e do fecho no texto integral; a ficha do SAPL traz 11/09/2016."
   },
+  "17329": {
+   "sha256_fonte": "d40361d1062ee6ebc66d9ae8c709e494cb36932c86c494953e906803898eea0d",
+   "artigos_que_a_lei_nao_tem": [
+    2
+   ]
+  },
   "17399": {
    "sha256_fonte": "dcb33a27410caa9c8829975a0c5cb53230659d399152d1d7c374aa661e4692b6",
    "data": "2017-03-24",
@@ -2876,6 +2918,18 @@
    "data": "2017-06-09",
    "observacao_data": "Data da epígrafe e do fecho no texto integral; a ficha do SAPL traz 06/06/2017."
   },
+  "17481": {
+   "sha256_fonte": "2869c0a8f2158bda70090966020512aef3235839200b834f779ba16276f774f1",
+   "artigos_que_a_lei_nao_tem": [
+    4
+   ]
+  },
+  "17491": {
+   "sha256_fonte": "91f92476e2d1450c90d7065401402822a9e1c7bbec7115a88afcfbde58b40df9",
+   "artigos_que_a_lei_nao_tem": [
+    2
+   ]
+  },
   "17572": {
    "sha256_fonte": "e2a4e773dcfc0679091a3b4dfd82c0bc7f991f022b873aeb8dd18a6581338736",
    "data": "2017-09-06",
@@ -2900,10 +2954,22 @@
    "sha256_fonte": "2c2aeeba72aa3c954ba8b1ee5a10a81e51d1f20272d0e1b3ab9a58c1474aadad",
    "retida": "decreto legislativo cadastrado como lei"
   },
+  "17802": {
+   "sha256_fonte": "abcee2c1cf413c9476c2484733b1239077759a980f7729302405a1fee0cd7e94",
+   "artigos_que_a_lei_nao_tem": [
+    12
+   ]
+  },
   "17825": {
    "sha256_fonte": "ea77d7b8166de3d8a6d0ce34c7b52f432d7b5b1ca909d88e7764b66e1a747f3c",
    "data": "2018-06-11",
    "observacao_data": "Data da epígrafe e do fecho no texto integral; a ficha do SAPL traz 11/07/2018."
+  },
+  "17873": {
+   "sha256_fonte": "e838a64f54cf3c7515f2a19dc520866d9737026490223959d1342cadf3df164e",
+   "artigos_que_a_lei_nao_tem": [
+    3
+   ]
   },
   "17924": {
    "sha256_fonte": "6b967e1f865f904e6c2eb3c7607bf17803aea8c5809a51c98de9986bd328f589",
@@ -2921,6 +2987,12 @@
    "data": "2019-06-04",
    "observacao_data": "Data da epígrafe e do fecho no texto integral; a ficha do SAPL traz 04/07/2019."
   },
+  "18085": {
+   "sha256_fonte": "e5b1fa37aa0dfef6508913eabfdc5c1e04754195b9d1343b7c9ed4fe9dae0860",
+   "artigos_que_a_lei_nao_tem": [
+    5
+   ]
+  },
   "18201": {
    "sha256_fonte": "c84f68282ab7a76e98c91c69983e604e8a5440287a1f7c66717cba80b1e61ff5",
    "data": "2019-11-21",
@@ -2932,6 +3004,24 @@
     "13379"
    ],
    "observacao_numero": "Número da ficha do SAPL, que cabe na sequência das leis; a epígrafe do anexo traz 13.379, que é de outra lei."
+  },
+  "18237": {
+   "sha256_fonte": "32ba0e5b857f227faad5db554b91a7011b4d4b2e35efc809d9eef6372f6232b9",
+   "artigos_que_a_lei_nao_tem": [
+    4
+   ]
+  },
+  "18245": {
+   "sha256_fonte": "f680ead794199cc3520d1e2c7243f59837a7608c4341735f2dd0e9adcd088ffd",
+   "artigos_que_a_lei_nao_tem": [
+    9
+   ]
+  },
+  "18258": {
+   "sha256_fonte": "ebe01babd6d34d43aa29d583c93867774301f612e8458554e025b9f29a8a0df6",
+   "artigos_que_a_lei_nao_tem": [
+    2
+   ]
   },
   "18262": {
    "sha256_fonte": "a062189c2363c2a7f453c0d6a463029e43bf23408bb4295edfcee6614f973eed",
@@ -2958,15 +3048,33 @@
    "data": "2020-12-30",
    "observacao_data": "Data da epígrafe e do fecho no texto integral; a ficha do SAPL traz 31/12/2020."
   },
+  "18480": {
+   "sha256_fonte": "97ea11bf4cba8f28d49075ea6e751160bc594caf332e29e701b55fbf29decce6",
+   "artigos_que_a_lei_nao_tem": [
+    21
+   ]
+  },
   "18557": {
    "sha256_fonte": "b288663df87df98708c2c63838577a0f1a9b580a9e8490eb288f473c66ec98cd",
    "data": "2021-06-08",
    "observacao_data": "Data da epígrafe e do fecho no texto integral; a ficha do SAPL traz 06/06/2021."
   },
+  "18703": {
+   "sha256_fonte": "f7aca8eac016cfa6ef928f53a19078fb69ddd670e77d913d002ed50795477728",
+   "artigos_que_a_lei_nao_tem": [
+    3
+   ]
+  },
   "18744": {
    "sha256_fonte": "d665cedc6a230fcd58f66bc475d6b5909b6241a8026ee468fec16367e2f3546f",
    "data": "2021-08-10",
    "observacao_data": "Data da epígrafe e do fecho no texto integral; a ficha do SAPL traz 28/12/2021."
+  },
+  "18915": {
+   "sha256_fonte": "f2ab34d8d82bd7486f6c196b5732c87ae77ff0b9c372104bcb654c9ad303ba0a",
+   "artigos_que_a_lei_nao_tem": [
+    2
+   ]
   },
   "18994": {
    "sha256_fonte": "300c609667c74ac628586a516334027737a591a079ac903547d0959d6bacae54",
@@ -2975,6 +3083,12 @@
   "19147": {
    "sha256_fonte": "070b40b364bf58563144d35c726ddc4c03722a1dd3fbdd090983149d2793f393",
    "retida": "mesma lei da ficha 17970 (Lei 13.719/2019), com o número de outra"
+  },
+  "19240": {
+   "sha256_fonte": "2d93054ed05f067ecf9661867452b537bcc66ed0d628733e0835d45820097ffa",
+   "artigos_que_a_lei_nao_tem": [
+    4
+   ]
   },
   "19255": {
    "sha256_fonte": "2fccdc55fe39089f78c2ec6d7744a7d24c8a9849ba5317fa77b164c2f85b80eb",
@@ -3014,6 +3128,12 @@
    "sha256_fonte": "f1dd19bc32c94add9fcee0c168c0ad69d763ae3838b80de7081fc2896f04335d",
    "observacao_data": "Data da ficha do SAPL, que cabe na sequência das leis e na data da publicação; a epígrafe e o fecho do anexo trazem 11/11/2022."
   },
+  "19508": {
+   "sha256_fonte": "c291579ccc9777e5d125e9322ab13b02931146cdb56ce63ea49750ba41e670d3",
+   "artigos_que_a_lei_nao_tem": [
+    6
+   ]
+  },
   "19577": {
    "sha256_fonte": "30ed3cedfd1bf3ba2be4ce4e56367a3ba287b8d4a771eb82b97688ae553d16e0",
    "data": "2023-10-05",
@@ -3023,6 +3143,12 @@
    "sha256_fonte": "71ea6bd28ffe207af53fa9e69cd1783bae9b30b6efe5032dad2f6b96e093e757",
    "epigrafes_conferidas": [
     "203"
+   ]
+  },
+  "19722": {
+   "sha256_fonte": "f31618b8e517c6ec04c1837e716dd93aca7930eea1c9381a79a5ef0a37570533",
+   "artigos_que_a_lei_nao_tem": [
+    122
    ]
   },
   "19834": {
@@ -3038,6 +3164,12 @@
    "sha256_fonte": "ad9cdc6a14b7a9fe5890a1fe65b406590f90d3f69bebc69c8eb50a2876db70c2",
    "data": "2024-04-09",
    "observacao_data": "Data da epígrafe e do fecho no texto integral; a ficha do SAPL traz 10/04/2024."
+  },
+  "20621": {
+   "sha256_fonte": "89e8d204f1d39e5ad9d6ee22699e5c15f85f8425dcb3c9cb69463d2349cd5ba3",
+   "recorte": {
+    "de": "LEI N° 15.246, 29 de julho de 2024"
+   }
   },
   "21706": {
    "sha256_fonte": "d31f99889c58b34e1f259b2b3c3eab9227d5b823d1e875bd68842a1042789239",

@@ -35,6 +35,32 @@ def _caixas(linhas):
             for x, y, largura, altura, inclinacao, letra, texto in linhas or () if texto.strip() and largura > 0]
 
 
+def de_pe(pagina):
+    """A página escaneada de cabeça para baixo, com as posições viradas. O Vision lê as letras do mesmo jeito, mas nela a borda de cima da linha
+    fica embaixo da outra, e os artigos sairiam do último para o primeiro."""
+    linhas = [linha for leitor in "td" for linha in (pagina or {}).get(leitor) or () if linha[2] > linha[3] and len(linha[6]) > 5]
+    if sum(linha[5] < 0 for linha in linhas) * 2 <= len(linhas):
+        return pagina
+    return {**pagina, **{k: [[1 - x - largura, 1 - y - altura, largura, altura, *(-a for a in resto[:2]), *resto[2:]]
+                             for x, y, largura, altura, *resto in pagina[k]] for k in "tdsr" if pagina.get(k)}}
+
+
+ROTULO_DE_ARTIGO = re.compile(r"\W{0,2}Art(?:igo|\.)?\s*(\d+)", re.I)
+
+
+def em_ordem(paginas):
+    """As páginas na ordem da lei. A folha solta passada no escâner de trás para frente vira um PDF que começa pela última página: os artigos sobem
+    dentro de cada página e descem de uma para a outra, sem buraco."""
+    faixas = []
+    for pagina in paginas:
+        numeros = [int(m[1]) for m in (ROTULO_DE_ARTIGO.match(linha[6]) for linha in sorted((pagina or {}).get("t") or (), key=lambda a: a[1])) if m]
+        if numeros:
+            faixas.append((numeros[0], numeros[-1]))
+    ao_contrario = (len(faixas) > 1 and faixas[-1][0] <= 3 and all(primeiro <= ultimo for primeiro, ultimo in faixas)
+                    and all(1 <= antes[0] - depois[1] <= 3 for antes, depois in zip(faixas, faixas[1:])))
+    return paginas[::-1] if ao_contrario else paginas
+
+
 def _pedacos(caixa, dono):
     """[(x0, x1, texto, dono)] das palavras da caixa, com o lugar estimado pelo número de letras."""
     saida, passo = [], caixa.largura / max(1, len(caixa.texto))

@@ -202,10 +202,31 @@ class NoConversor(unittest.TestCase):
         with mock.patch.object(comum, "ocr_dupla", ocr), mock.patch.object(comum, "escaneado_para_md", lambda *_: faltando):
             self.assertEqual(comum.pdf_lido_da_imagem(b"%PDF", (TOPO, PE, VOCABULARIO)), faltando)
 
+    def test_pagina_de_cabeca_para_baixo(self):
+        certa = {"t": [[0.1, 0.1, 0.6, 0.02, 0, 0.02, "Art. 1º Fica criada a rua."], [0.1, 0.3, 0.5, 0.02, 0, 0.02, "Art. 2º Esta Lei entra em vigor."]],
+                 "d": None, "s": [[0.2, 0.5, 0.1, 0.01]], "r": []}
+        virada = {"t": [[1 - x - w, 1 - y - h, w, h, -i, -b, s] for x, y, w, h, i, b, s in certa["t"]], "d": None, "s": [[0.7, 0.49, 0.1, 0.01]], "r": []}
+        de_pe = dupla.de_pe(virada)
+        for linha, esperada in zip(de_pe["t"] + de_pe["s"], certa["t"] + certa["s"]):
+            for a, b in zip(linha, esperada):
+                self.assertEqual(a, b) if isinstance(a, str) else self.assertAlmostEqual(a, b)
+        self.assertIs(dupla.de_pe(certa), certa)
+        self.assertEqual(dupla.de_pe({}), {})
+
+    def test_folhas_escaneadas_de_tras_para_frente(self):
+        def pagina(*artigos):
+            return {"t": [[0.1, 0.1 * k, 0.5, 0.02, 0, 0.02, f"Art. {n}º Texto."] for k, n in enumerate(artigos, 1)]}
+
+        tres = [pagina(9, 10), pagina(4, 7, 8), pagina(1, 2, 3)]
+        self.assertEqual(dupla.em_ordem(tres), tres[::-1])
+        for certas in ([pagina(1, 2), pagina(3, 4)], [pagina(167, 2), pagina(3, 5)], [pagina(19, 49), pagina(5, 6)], [pagina(1, 2)], [{}, pagina(1)]):
+            self.assertIs(dupla.em_ordem(certas), certas)
+
     def test_artigo_que_a_lei_nao_tem(self):
         corpo = "**Art. 1º** Fica denominada.\n\n**Art. 3º** Esta Lei entra em vigor.\n"
         self.assertEqual(leiaute.artigo_ausente(corpo), 2)
         self.assertIsNone(leiaute.artigo_ausente(corpo, [2]))
+        self.assertIsNone(leiaute.artigo_ausente(corpo.replace("**Art. 3º**", "Artigo 2º Compete ao Presidente:\n\n**Art. 3º**")))
 
     def test_sem_o_vision_o_documento_fica_retido(self):
         with mock.patch.object(comum, "extrair_texto", return_value=(None, "")), mock.patch.object(comum, "ocr_dupla", return_value=None):
