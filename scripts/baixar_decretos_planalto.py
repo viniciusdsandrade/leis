@@ -38,6 +38,7 @@ from robots_txt import RedeConformeRobots  # noqa: E402
 BASE = "https://www.planalto.gov.br/ccivil_03/"
 FORA_DO_TEXTO = re.compile(r"<(script|style)\b.*?</\1\s*>|<!--.*?-->|<!\[.*?\]>", re.I | re.S)
 IMAGEM = re.compile(r"<img\b[^>]*>", re.I)
+BRASAO = re.compile(r"<img\b[^>]*\bbrastra\b[^>]*>", re.I)  # o de cada cabeçalho; a lei com partes promulgadas depois do veto tem dois
 MARCA_DE_IMAGEM = "\ue000"
 TABELA = re.compile(r"</?(?:table|thead|tbody|tfoot|tr|td|th|center)\b[^>]*>", re.I)
 RISCO = re.compile(r"</?(?:strike|del|s)(?:\s[^>]*)?>|text-decoration\s*:\s*line-through", re.I)
@@ -84,7 +85,7 @@ def preparar(pagina):
     sem parágrafo próprio."""
     pagina = FORA_DO_TEXTO.sub("", pagina)
     corpo = re.search(r"<body\b", pagina, re.I)
-    pagina = ENTIDADE.sub(lambda m: html.unescape(m[0]), IMAGEM.sub(MARCA_DE_IMAGEM, pagina[corpo.start() if corpo else 0:]))
+    pagina = ENTIDADE.sub(lambda m: html.unescape(m[0]), IMAGEM.sub(MARCA_DE_IMAGEM, BRASAO.sub("", pagina[corpo.start() if corpo else 0:])))
     pagina = re.sub(r"\s+", " ", SUBLINHADO.sub("", pagina))
     pagina = ORDINAL.sub(lambda m: {"o": "º", "a": "ª", "os": "ºs", "as": "ªs"}.get(m[1].lower(), m[1]), pagina)
     return CELULA_DE_UM_PARAGRAFO.sub(r"\1\2", pagina)
@@ -108,18 +109,18 @@ def inicio_do_bloco(pagina, ate):
     return max(pagina.rfind(b, 0, ate) for b in ("<p", "<h", "<div", "<P", "<H", "<DIV"))
 
 
-def corpo_da_pagina(pagina, numero):
-    """(texto em Markdown a partir da epígrafe, nota de revogação, número de imagens nele) da página do decreto `numero`."""
+def corpo_da_pagina(pagina, numero, especie="DECRETO"):
+    """(texto em Markdown a partir da epígrafe, nota de revogação, número de imagens nele) da página da norma `numero`."""
     pagina = preparar(pagina)
     visivel = re.sub(r"<[^>]*>", lambda m: " " * len(m[0]), pagina)  # as mesmas posições, sem as marcas
     algarismos = r"[.\s]*".join(re.sub(r"\D", "", numero))
-    epigrafe = re.search(r"DECRETO\s*N[\s.º°o]*" + algarismos + r"\b", visivel, re.I)
+    epigrafe = re.search(especie.replace(" ", r"\s+") + r"\s*N[\s.º°o]*" + algarismos + r"\b", visivel, re.I)
     if not epigrafe:
-        raise ValueError("a página não traz a epígrafe do decreto")
+        raise ValueError("a página não traz a epígrafe da norma")
     inicio = max(inicio_do_bloco(pagina, epigrafe.start()), 0)
     preambulo = PREAMBULO.search(visivel, epigrafe.end())
     if not preambulo:
-        raise ValueError("a página não traz o preâmbulo do decreto")
+        raise ValueError("a página não traz o preâmbulo da norma")
     corte = inicio_do_bloco(pagina, preambulo.start())
     corte = corte if corte > epigrafe.end() else preambulo.start()
     # a ementa e as notas ("Revogado pelo...", "Vigência", "Texto para impressão") ficam numa tabela de duas colunas, sem bordas
@@ -141,6 +142,10 @@ def corpo_da_pagina(pagina, numero):
         texto.append(linha)
     corpo = re.sub(r"\n{3,}", "\n\n", "\n".join(texto)).strip()
     return "\n\n".join(linhas) + "\n\n" + corpo + "\n", nota and " ".join(nota[1].split()).replace("pleo", "pelo"), pagina.count(MARCA_DE_IMAGEM, inicio)
+
+
+def versao_do_texto(corpo, revogacao):
+    return "original" if not ALTERACAO.search(corpo) else "compilada até a revogação" if revogacao else "compilada (texto vigente)"
 
 
 def corpo_do_anexo(bruto, tipo, arquivo, sem_risco):
@@ -186,13 +191,15 @@ def documento(d, info, pagina, url, ler_anexo=None, anexo_pendente=False, forca=
         if not anexo_pendente:
             raise ValueError("a página também não traz o anexo do decreto")
         faltam.append("o anexo não está na página da fonte")
-    versao = "original" if not ALTERACAO.search(corpo) else "compilada até a revogação" if revogacao else "compilada (texto vigente)"
     cab = ["---", f"titulo: {yaml_str(d['normaNome'].strip())}", f"tipo: {yaml_str(info['nome'])}", f"numero: {yaml_str(numero)}",
            f"data: {info['data']}", f"ementa: {yaml_str((d.get('ementa') or '').strip())}", f"revogada: {'true' if revogacao else 'null'}"]
     if forca is not None:
         cab += [f"forca_legal_fonte: {yaml_str(json.dumps(forca))}", f"fonte_metadados: {yaml_str(federal.API_NORMA.format(info['urn']))}"]
-    if revogacao:
-        cab.append(f"observacao_fonte: {yaml_str(f'{revogacao}. {SEM_O_RISCO}')}")
+    observacao = [f"{revogacao}. {SEM_O_RISCO}"] if revogacao else []
+    if d.get("data_na_fonte"):
+        observacao.append(f"A base do Senado data o decreto de {d['data_na_fonte']}, e a URN segue essa data; o Planalto traz a certa.")
+    if observacao:
+        cab.append(f"observacao_fonte: {yaml_str(' '.join(observacao))}")
     if imagens:
         cab.append("imagens_nao_transcritas: " + yaml_str(f"{imagens} {'imagem' if imagens == 1 else 'imagens'} na página da fonte, sem "
                                                           "transcrição neste arquivo"))
@@ -200,7 +207,7 @@ def documento(d, info, pagina, url, ler_anexo=None, anexo_pendente=False, forca=
         cab.append("anexos_transcritos: " + yaml_str("; ".join(transcritos)))
     if faltam:
         cab.append("anexos_nao_transcritos: " + yaml_str("; ".join(faltam)))
-    cab += [f"versao_texto: {yaml_str(versao)}", f"urn: {yaml_str(info['urn'])}", f"fonte: {yaml_str(url)}", f"id_senado: {yaml_str(d['id'])}",
+    cab += [f"versao_texto: {yaml_str(versao_do_texto(corpo, revogacao))}", f"urn: {yaml_str(info['urn'])}", f"fonte: {yaml_str(url)}", f"id_senado: {yaml_str(d['id'])}",
             f"baixado_em: {dt.date.today().isoformat()}", "---", ""]
     return "\n".join(cab) + f"# {d['normaNome'].strip()}\n\n" + corpo, imagens, faltam
 

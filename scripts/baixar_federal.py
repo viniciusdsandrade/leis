@@ -133,6 +133,21 @@ def expandir_tipos(tipos):
     return selecionados
 
 
+# Datas que o índice do Senado traz erradas: a "norma" dele e a data certa. A URN continua com a data errada, porque é por ela que
+# a API responde.
+DATAS_CORRIGIDAS = {
+    "DEC-13162-2026-12-13": "12/11/2026",  # o fecho do próprio texto, a sequência dos decretos e o Planalto
+}
+
+
+def com_a_data_certa(d):
+    certa = DATAS_CORRIGIDAS.get(d.get("norma"))
+    if not certa:
+        return d
+    return {**d, "dataassinatura": certa, "data_na_fonte": d["dataassinatura"],
+            "normaNome": d["normaNome"].replace(d["dataassinatura"], certa)}
+
+
 def carregar_indice(tipos):
     selecionados = expandir_tipos(tipos)
     itens = []
@@ -144,7 +159,7 @@ def carregar_indice(tipos):
         for d in docs if isinstance(docs, list) else [docs]:
             if d["tipo"] not in selecionados:
                 continue
-            itens.append(d)
+            itens.append(com_a_data_certa(d))
     if not itens:
         raise ValueError("seleção de tipos sem documentos no índice oficial")
     return itens
@@ -163,18 +178,19 @@ def montar(d):
     pasta, prefixo, autoridade, tipo_urn, nome = TIPOS[d["tipo"]]
     dia, mes, ano = d["dataassinatura"].split("/")
     data = f"{ano}-{mes}-{dia}"
+    data_urn = "-".join(reversed(d["data_na_fonte"].split("/"))) if d.get("data_na_fonte") else data
     # as séries "sem número" (lei e decreto não numerados) se identificam pela data mais um
     # sequencial do próprio Senado, que entra na URN como `seq-sf-N`
     if d["tipo"].endswith("-sn") or d["tipo"] == "LEI-sn":
         seq = d.get("sequencia", "0")
-        urn = f"urn:lex:br:{autoridade}:{tipo_urn}:{data};seq-sf-{seq}"
+        urn = f"urn:lex:br:{autoridade}:{tipo_urn}:{data_urn};seq-sf-{seq}"
         slug = f"{prefixo}-{data}-s{seq}"
     else:
         # medida provisória reeditada: o número oficial carrega a reedição ("1.463-2"), e é assim
         # que ela entra na URN. Antes da EC 32/2001 uma MP podia ser reeditada dezenas de vezes,
         # e cada reedição é uma norma distinta, com texto próprio.
         numero = numero_oficial(d).lower()
-        urn = f"urn:lex:br:{autoridade}:{tipo_urn}:{data};{numero}"
+        urn = f"urn:lex:br:{autoridade}:{tipo_urn}:{data_urn};{numero}"
         slug = f"{prefixo}-{numero}-{data}"
     md = os.path.join(RAIZ, pasta, ano, slug + ".md")
     fonte = os.path.join(RAIZ, "_fonte", pasta, ano, slug + ".html.gz")

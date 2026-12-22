@@ -440,6 +440,21 @@ def no_site(secoes, programa, entrada):
 
 
 @com_o_site
+class Situacao(unittest.TestCase):
+    def test_a_pagina_da_norma_segue_a_mesma_regra(self):
+        casos = [dict(revogada=None, forca_legal_fonte='["NotInForce"]'), dict(revogada=None, forca_legal_fonte="[]"),
+                 dict(revogada=False, forca_legal_fonte='["NotInForce"]'), dict(revogada=True), dict(vigente_fonte=False), {}]
+        textos = [cabecalho(titulo="Decreto nº 1", **c) + "Art. 1º" for c in casos]
+        saida = no_site(["documento"], "process.stdout.write(JSON.stringify(entrada.map(function (t) {"
+                                       " var c = lerCabecalho(t).campos; return [semVigorNoCabecalho(c), c.forca_legal_fonte"
+                                       " ? valorFicha('forca_legal_fonte', c.forca_legal_fonte) : null]; })));", textos)
+        self.assertEqual([s for s, _ in saida],
+                         [bool(catalogo_site.extrair(t, "x.md")[5] & catalogo_site.SEM_VIGOR) for t in textos])
+        self.assertEqual([s for s, _ in saida], [True, False, False, True, True, False])
+        self.assertEqual(saida[0][1], "sem vigor")
+
+
+@com_o_site
 class Citacoes(unittest.TestCase):
     """As citações que viram link na página de uma norma: os casos vieram de textos do acervo."""
 

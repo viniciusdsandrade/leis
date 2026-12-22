@@ -1403,7 +1403,9 @@
     edicao: 'Edição', orgao: 'Órgão', tribunal: 'Tribunal', uf: 'UF', municipio: 'Município', codigo_ibge: 'Código IBGE',
     urn: 'URN', versao_texto: 'Versão do texto', fonte: 'Fonte oficial', fonte_texto: 'Fonte do texto',
     atualizacao_fonte: 'Atualização na fonte', baixado_em: 'Baixado em', observacao_fonte: 'Observação da fonte',
-    anexos_transcritos: 'Anexos transcritos', anexos_nao_transcritos: 'Anexos não transcritos'
+    anexos_transcritos: 'Anexos transcritos', anexos_nao_transcritos: 'Anexos não transcritos',
+    imagens_nao_transcritas: 'Imagens não transcritas', publicacoes_posteriores: 'Publicações posteriores',
+    forca_legal_fonte: 'Situação na base do Senado'
   };
   var NAO_MOSTRAR = { titulo: 1, ementa: 1 };
   var MESES_POR_EXTENSO = ['janeiro', 'fevereiro', 'março', 'abril', 'maio', 'junho', 'julho', 'agosto', 'setembro', 'outubro', 'novembro', 'dezembro'];
@@ -1552,7 +1554,15 @@
       .filter(Boolean).map(function (x) { return String(x).trim().replace(/[.\s]+$/, ''); }).join('. ') + '.';
   }
 
+  // a mesma regra de sem_vigor() em scripts/catalogo_site.py; `revogada: false` com a base do Senado dizendo "NotInForce" é a
+  // revogação que outro ato desfez, conferida à mão
+  function semVigorNaBaseDoSenado(c) { return /NotInForce/.test(String(c.forca_legal_fonte || '')); }
+  function semVigorNoCabecalho(c) {
+    return c.revogada === true || c.vigente_fonte === false || semVigorNaBaseDoSenado(c) && c.revogada !== false;
+  }
+
   function valorFicha(chave, v) {
+    if (chave === 'forca_legal_fonte') return /NotInForce/.test(String(v)) ? 'sem vigor' : String(v);
     if (v === true) return 'sim';
     if (v === false) return 'não';
     var s = String(v);
@@ -1586,7 +1596,7 @@
     var indice = dados ? posicaoNaPasta(dados, ctx.stem) : -1;
     var marcas = indice >= 0 ? dados.docs[indice][6] : 0;
     var pendencia = dados && dados.pend && indice >= 0 ? dados.pend[indice] : null;
-    if (c.revogada === true || c.vigente_fonte === false) marcas |= SEM_VIGOR;
+    if (semVigorNoCabecalho(c)) marcas |= SEM_VIGOR;
     if (/OCR/.test(String(c.versao_texto || ''))) marcas |= OCR;
 
     var partes = ctx.caminho.split('/'), lugar = '';
@@ -1604,6 +1614,9 @@
       avisos.push(aviso('perigo', [el('strong', null, 'Sem vigor, segundo a fonte. '),
         c.situacao ? 'Situação informada: ' + semMarcas(c.situacao) + '. ' : '', 'Confira a vigência na fonte oficial antes de usar.']));
     }
+    if (c.revogada === false && semVigorNaBaseDoSenado(c) && c.observacao_fonte) {
+      avisos.push(aviso('info', [el('strong', null, 'A revogação foi desfeita. '), semMarcas(c.observacao_fonte)]));
+    }
     if (marcas & OCR) avisos.push(aviso('info', [el('strong', null, 'Texto lido por OCR. '), 'Veio de um documento escaneado e pode ter erros de reconhecimento: confira o original antes de citar.']));
     if (marcas & PENDENTE) avisos.push(aviso('', [el('strong', null, 'Pode estar incompleto. '), pendencia || 'O texto ainda não foi conferido por inteiro: pode faltar um anexo ou uma imagem.']));
 
@@ -1620,7 +1633,7 @@
     lido.ordem.forEach(function (k) {
       if (NAO_MOSTRAR[k]) return;
       var v = c[k];
-      if (v === null || v === '') return;
+      if (v === null || v === '' || v === '[]') return;  // "[]" é o que a base do Senado traz quando não informa a situação
       (CAMPOS[k] ? principais : tecnicos).push(el('div', null, el('dt', null, CAMPOS[k] || k), el('dd', null, valorFicha(k, v))));
     });
     var detalhes = el('details', { class: 'detalhes' }, el('summary', null, 'Detalhes da norma'),

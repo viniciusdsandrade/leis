@@ -33,6 +33,27 @@ URL = "https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2013/decreto/d8025.ht
 
 
 class Pagina(unittest.TestCase):
+    def test_lei_com_as_partes_vetadas_promulgadas_depois(self):
+        lei = pagina(fim='<table><tr><td><img src="../LEIS/QUADRO/Brastra.gif"></td><td>Presid&ecirc;ncia</td></tr></table><p>LEI N&ordm; 8.025, DE 6 '
+                         'DE JUNHO DE 2013</p><p>Fa&ccedil;o saber que eu promulgo as seguintes partes vetadas:</p>').replace("DECRETO N&ordm;", "LEI N&ordm;")
+        corpo, nota, imagens = planalto.corpo_da_pagina(lei, "8025", "LEI")
+        self.assertTrue(corpo.startswith("**LEI Nº 8.025, DE 6 DE JUNHO DE 2013**"), corpo[:80])
+        self.assertIn("as seguintes partes vetadas", corpo)
+        self.assertEqual((nota, imagens), (None, 0))  # o segundo brasão não é imagem do texto
+        with self.assertRaisesRegex(ValueError, "epígrafe"):
+            planalto.corpo_da_pagina(lei, "8025", "LEI COMPLEMENTAR")
+
+    def test_data_errada_no_indice(self):
+        d = planalto.federal.com_a_data_certa({**D, "norma": "DEC-13162-2026-12-13", "numero": "13162", "dataassinatura": "13/12/2026",
+                                               "normaNome": "Decreto nº 13.162 de 13/12/2026"})
+        info = planalto.federal.montar(d)
+        self.assertEqual((info["slug"], info["data"], info["urn"]),
+                         ("dec-13162-2026-11-12", "2026-11-12", "urn:lex:br:federal:decreto:2026-12-13;13162"))
+        texto, _, _ = planalto.documento(d, info, pagina().replace("8.025, DE 6 DE JUNHO DE 2013", "13.162, DE 12 DE NOVEMBRO DE 2026"), URL)
+        self.assertIn('\ntitulo: "Decreto nº 13.162 de 12/11/2026"\n', texto)
+        self.assertIn('\nobservacao_fonte: "A base do Senado data o decreto de 13/12/2026, ', texto)
+        self.assertIs(planalto.federal.com_a_data_certa(D), D)
+
     def test_endereco_segue_a_pasta_de_cada_mandato(self):
         base = planalto.BASE
         self.assertEqual(planalto.endereco("8025", 2013), base + "_ato2011-2014/2013/decreto/d8025.htm")

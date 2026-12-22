@@ -142,6 +142,28 @@ class TextoIntegral(unittest.TestCase):
                 self.assertEqual(gzip.decompress(Path(info['fonte']).read_bytes()), raw)
                 self.assertTrue(detail['elementos_visuais'] or detail['evidencia_anexo'])
 
+    def test_anexo_ausente_como_pendencia_de_integralidade(self):
+        d = {'tipo': 'DEC-n', 'numero': '1', 'dataassinatura': '01/01/2000',
+             'normaNome': 'Decreto nº 1 de 01/01/2000', 'norma': 'DEC-1-2000-01-01', 'id': 'fixture'}
+        raw = ('<p>DECRETO Nº 1, DE 1 DE JANEIRO DE 2000.</p><p>Art. 1º Fica aprovado o Regimento que com este baixa.</p>'
+               '<p>Brasília, 1 de janeiro de 2000.</p><p>PRESIDENTE</p>').encode()
+        with tempfile.TemporaryDirectory() as tmp, patch.object(f, 'RAIZ', str(Path(tmp) / 'federal')):
+            info = f.montar(d)
+            meta = type('Metadados', (dict,), {})({'encoding': {'contentUrl': 'https://example.invalid/texto', 'version': 'Original'}})
+            meta.captura = {'path': str(Path(tmp) / 'meta.gz'), 'sha256': hashlib.sha256(b'{}').hexdigest()}
+            with gzip.open(meta.captura['path'], 'wb') as g:
+                g.write(b'{}')
+            with patch.object(f, 'obter_metadados', return_value=(info['urn'], meta)), patch.object(f, 'http_get', return_value=(200, raw)):
+                self.assertEqual(f.processar(d)[0], 'sem_texto')  # sem o modo, o decreto sem o anexo continua retido
+                self.assertFalse(Path(info['md']).exists())
+                self.assertEqual(f.processar(d, anexo_pendente=True)[0], 'ok')
+            texto = Path(info['md']).read_text(encoding='utf-8')
+            self.assertIn('\nanexos_nao_transcritos: ', texto)
+            self.assertIn('Fica aprovado o Regimento', texto)
+            anotado = [json.loads(x) for x in (Path(tmp) / 'federal' / f.ANEXO_PENDENTE).read_text(encoding='utf-8').splitlines()]
+            self.assertEqual([(x['path'], x['norma']) for x in anotado], [('federal/decretos/2000/dec-1-2000-01-01.md', 'DEC-1-2000-01-01')])
+            self.assertEqual(anotado[0]['sha256_html'], hashlib.sha256(raw).hexdigest())
+
     def test_imagem_na_pagina_como_pendencia_de_integralidade(self):
         d = {'tipo': 'DEC-n', 'numero': '1', 'dataassinatura': '01/01/2000',
              'normaNome': 'Decreto nº 1 de 01/01/2000', 'norma': 'DEC-1-2000-01-01', 'id': 'fixture'}

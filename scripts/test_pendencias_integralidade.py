@@ -117,6 +117,11 @@ class RegistroTest(unittest.TestCase):
             self.assertEqual(carregar(raiz), {go1['path']: go1, go2b['path']: go2b})
             with self.assertRaisesRegex(ValueError, 'duplicada'):
                 gravar(raiz, [go1, go1], '2026-12-05')
+            vazio = raiz / fatia('estaduais/DF/x/a.md')  # o que já estava vazio fica como está
+            vazio.write_text(json.dumps({'data': '2026-12-03', 'pendentes': []}, indent=2) + '\n')
+            antes = vazio.read_bytes()
+            gravar(raiz, [go1], '2026-12-06')
+            self.assertEqual(vazio.read_bytes(), antes)
 
     def test_ler_recusa_arquivo_fora_da_formatacao(self):
         with tempfile.TemporaryDirectory() as tmp:
