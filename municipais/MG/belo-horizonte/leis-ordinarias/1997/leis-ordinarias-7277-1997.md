@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "bbb25b43530bca9febb3ae656b4f274d6a1da9e4a2b01ed080035f6ea8394c47"
 sha256_texto: "f6ddba34fc57af9566b811e3b4d27bc80d3a1b4bbd50ca1df92398b6be92049a"
 baixado_em: "2026-12-07"
-revogada: null
+situacao: "Revogada pela Lei nº 11.181, de 8/8/2019 (art. 408, V)"
+revogada: true
 ---
 
 # Lei nº 7.277, de 17 de janeiro de 1997

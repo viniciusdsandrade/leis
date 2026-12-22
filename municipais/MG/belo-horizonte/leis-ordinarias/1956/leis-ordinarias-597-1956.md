@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "ae5c6264cb7ecc659ae884bdc29ddbcc1d4bd33b5414bf4709edf1712eb09a0e"
 sha256_texto: "88700d1fe8887b08f40e739c377da8977cf8fa5745c3339419d321f5a5fc7172"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 11.520, de 16/6/2023, a partir de 15/9/2023 (anexo III, LXXVII c/c art. 2º)"
+revogada: true
 ---
 
 # Lei nº 597, de 15 de dezembro de 1956

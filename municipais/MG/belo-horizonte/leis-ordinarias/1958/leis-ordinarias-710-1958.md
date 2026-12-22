@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "e2d238bfd0798202c7aed8b35a37c63433982c2e85b9a18651b29c6369a714a1"
 sha256_texto: "b299babec11dbd3651ed8066f5e2a1285e8888ab44277035bb420b680389c4f7"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 11.520, de 16/6/2023, a partir de 15/9/2023 (anexo IV, XLVII c/c art. 2º)"
+revogada: true
 ---
 
 # Lei nº 710, de 26 de maio de 1958

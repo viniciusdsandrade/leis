@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "c8e2c5937b8bb4f7b9170417b048601798cd28453e5109a8a470a72db7776f1c"
 sha256_texto: "ac230db61e24e6e33689a5134a1883be45e638ec5d2b68890a1d3d92f199bb13"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 6.370, de 12/8/1993 (anexo I, item 485)"
+revogada: true
 ---
 
 # Lei nº 143, de 30 de junho de 1950

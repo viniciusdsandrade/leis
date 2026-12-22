@@ -13,7 +13,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "acd48b39e1a259d1f33655b1e2b6d2642a1d5c5715eba2a4196a925b55b625ff"
 sha256_texto: "d9c7470f94735fc5b8e409fef28a84be590814f9ba1ade88426fdcbcc86fc137"
 baixado_em: "2026-12-22"
-revogada: null
+situacao: "Revogado pelo Decreto n° 66, de 13/6/1950 (art. 1º)"
+revogada: true
 ---
 
 # Decreto nº 35, de 14 de maio de 1949

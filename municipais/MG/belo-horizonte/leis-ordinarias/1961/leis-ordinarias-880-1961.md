@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "9ffb0caefeefad5db9040d4c76975543d0085828b0d3fdefd8f99fec597802f7"
 sha256_texto: "e1c642ab23698daa96e1d9da95541739cd532e444c652ffd22f4eb66cfc8ef71"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 1.336, de 20/02/1967 (art. 4º)"
+revogada: true
 ---
 
 # Lei nº 880, de 12 de julho de 1961

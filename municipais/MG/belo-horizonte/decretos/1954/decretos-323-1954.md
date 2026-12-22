@@ -13,7 +13,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "8beeed140d946636b90af85bc43bce4dd255aca4c27ac83496fec1ec3f48a334"
 sha256_texto: "abc3b557d30a9ef0df1e4b93a33a2a9b4e9d0296809f197e8f8e2ee3699f22a2"
 baixado_em: "2026-12-22"
-revogada: null
+situacao: "Revogado pelo Decreto nº 1.011, de 16/10/1962 (art. 261)"
+revogada: true
 ---
 
 # Decreto nº 323, de 23 de julho de 1954

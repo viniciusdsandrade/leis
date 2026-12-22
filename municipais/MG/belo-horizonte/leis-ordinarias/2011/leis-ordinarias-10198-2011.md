@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "e668e72a9f308d45560c6029d55278ed969621f5fd569892c8f79aa2afd95179"
 sha256_texto: "616f3609abb6e8d1bd0c502844f23ea71c56182ab13ecd0851053eddb282bb59"
 baixado_em: "2026-12-07"
-revogada: null
+situacao: "Revogada pela Lei nº 11.163, de 1º/4/2019 (art. 27, VIII)"
+revogada: true
 ---
 
 # Lei nº 10.198, de 7 de junho de 2011

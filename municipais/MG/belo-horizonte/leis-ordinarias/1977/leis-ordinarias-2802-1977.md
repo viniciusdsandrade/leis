@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "3f33430120bdc3fb5de687ff31b4ad5e2837a41ee18c46e6734524b4746386e6"
 sha256_texto: "aa0770ef7754b1fcb5f98051ea33246a9a20189fcba3f69718e1cd104d07a4aa"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 11.352 de 06/04/2022 (art. 1º, CDXXI)"
+revogada: true
 ---
 
 # Lei nº 2.802, de 7 de outubro de 1977

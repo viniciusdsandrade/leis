@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "7455080e1d0bc0c16996d1808bbf09761a3d0a7bf1e612c44b9cc12fb2ca04fc"
 sha256_texto: "4dc65a13317e2b6c2dc29bf1c7fcc30a4bd55d71da1e5d2a907972fb9a58a623"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 6.370, de 12/8/1993 (anexo I, item 588)"
+revogada: true
 ---
 
 # Lei nº 249, de 10 de novembro de 1951

@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "8aeb82937de9eee05bd9c845d0020e22d304cc69695a2df37f609248903342d2"
 sha256_texto: "dceffa3ee2be2ca516cd769bfebf29f10e47b03cd1c513547f5843081addbb0b"
 baixado_em: "2026-12-08"
-revogada: null
+situacao: "Revogada pela Lei nº 11.352 de 06/04/2022 (art. 1º, CDLXXV)"
+revogada: true
 ---
 
 # Lei nº 3.138, de 26 de novembro de 1979

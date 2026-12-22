@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "7cd7317af0424f8b09fbd5c128571ab56b478667eee08ac8ecb2750403d38c4b"
 sha256_texto: "b82c11ee7199c993991aa7114cea9c31a79d68686715e63fb67bdbd4a4c15819"
 baixado_em: "2026-12-07"
-revogada: null
+situacao: "Revogada pela Lei nº 11.397, de 30/8/2022, a partir de 29/11/2022 (art. 106, LXIII)"
+revogada: true
 ---
 
 # Lei nº 7.576, de 18 de setembro de 1998

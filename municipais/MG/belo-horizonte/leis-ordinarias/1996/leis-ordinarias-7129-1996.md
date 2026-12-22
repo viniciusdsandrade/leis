@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "4f06f23c51f44c6b6c38ea30a46ef35708e04293df971d646f06a0ffa4ffddf8"
 sha256_texto: "b13bed7295ebd13e0936bb3a397ba712bc9c4e8765fff26db812edc18e7ea2f5"
 baixado_em: "2026-12-07"
-revogada: null
+situacao: "Revogada pela Lei nº 11.397, de 30/8/2022, a partir de 29/11/2022 (art. 106, LII)"
+revogada: true
 ---
 
 # Lei nº 7.129, de 19 de junho de 1996

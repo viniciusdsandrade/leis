@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "425ab27277ec2794ad0588e29c1cc71de7464cc597e43d739609037574375f09"
 sha256_texto: "dd227c8679e9f80aabbef8ec2e3d42dba26442ec82a767e5649f82eb34e0e371"
 baixado_em: "2026-12-07"
-revogada: null
+situacao: "Revogada pela Lei nº 12.119, de 26/8/2026 (art. 6º, II)"
+revogada: true
 ---
 
 # Lei nº 8.060, de 13 de julho de 2000

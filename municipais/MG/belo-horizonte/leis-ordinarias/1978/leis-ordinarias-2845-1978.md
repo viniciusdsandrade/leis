@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "a303dd86e944737bcb510b2e7d4dc58ec3507ce02a905ec8580448638bd76631"
 sha256_texto: "0f4c134357415e166497d6260c7c4b0ad4e3c7d50cff6a9e51d97962f20c697c"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 11.352 de 06/04/2022 (art. 1º, CDXXVIII)"
+revogada: true
 ---
 
 # Lei nº 2.845, de 16 de janeiro de 1978

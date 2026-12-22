@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "c4bae6eada072b708c58e8b576549b81be390761f987c65a037341f71f4f72bf"
 sha256_texto: "50ec56f03443d7357f85e723827d8c95411c31ab83eb61d3df45c981bbad8a52"
 baixado_em: "2026-12-08"
-revogada: null
+situacao: "Revogada pela Lei nº 11.520, de 16/6/2023, a partir de 15/9/2023 (anexo IV, CLXXII, c/c art. 2º)"
+revogada: true
 ---
 
 # Lei nº 3.559, de 2 de março de 1983

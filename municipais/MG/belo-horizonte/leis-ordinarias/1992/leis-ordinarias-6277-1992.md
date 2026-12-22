@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "a7593f9ceebcbc794275ce1e1aafd54722ff3d99a8f78be5b5e8d07a6f890cd4"
 sha256_texto: "28c52cb84ba1696de6d042cdcee070d3700f48889ebffd62fe3f96e48aa2d12c"
 baixado_em: "2026-12-07"
-revogada: null
+situacao: "Revogada pela Lei nº 6.523, de 26/1/1994 (art. 2º)"
+revogada: true
 ---
 
 # Lei nº 6.277, de 7 de dezembro de 1992

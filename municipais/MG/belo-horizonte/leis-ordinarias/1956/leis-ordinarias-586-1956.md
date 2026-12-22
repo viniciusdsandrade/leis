@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "8cdfda5a110c38b59ebe74e91002d32ffc9a7086e461d9e46a6e77dbf7ccfe53"
 sha256_texto: "0e14c8514a6915a00df5415f94b4a2233596c7517a18c29736b46beb5471dd39"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 11.520, de 16/6/2023, a partir de 15/9/2023 (anexo III, LXXV c/c art. 2º)"
+revogada: true
 ---
 
 # Lei nº 586, de 23 de novembro de 1956

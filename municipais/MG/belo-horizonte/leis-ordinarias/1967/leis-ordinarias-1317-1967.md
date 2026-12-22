@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "899068c8c0bbf7d04b8a4e3cd68797312c8b86b15bdcb00b4602cdf7199e4247"
 sha256_texto: "bed5cf65f71524366998f4fcebcc3d3d76fd4e83373fdb32b5edf0a7e25e90cb"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 5.913, de 21/06/1991 (art. 8º)"
+revogada: true
 ---
 
 # Lei nº 1.317, de 16 de janeiro de 1967

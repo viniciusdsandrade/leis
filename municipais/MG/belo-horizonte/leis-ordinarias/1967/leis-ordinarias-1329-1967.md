@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "b5e287b169204e680c4fbdb14a24d21842ab33605464da53a518bd46fea534a5"
 sha256_texto: "1c7c92a3df8f579d79b13c429a28cfd912ea85a785bc878c817e5f4d22d491ef"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 11.520, de 16/6/2023, a partir de 15/9/2023 (anexo III, inciso CCXXV c/c art. 2º)"
+revogada: true
 ---
 
 # Lei nº 1.329, de 13 de fevereiro de 1967

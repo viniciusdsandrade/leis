@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "7a6e8a4a8eba8b78960efa73d3d002023df8b1d8dab41134f74d2023a4462d24"
 sha256_texto: "88086505781b3a974afcb544689fb5caa81e87ba1945a412ea0695a90678738e"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 11.520, de 16/6/2023, a partir de 15/9/2023 (anexo III, CXIV c/c art. 2º)"
+revogada: true
 ---
 
 # Lei nº 733, de 28 de outubro de 1958

@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "d45884c13cddc7229e8857799393d04af96330c1b5886c462071273570a381d6"
 sha256_texto: "a7b22f73cdb286bec9178cbeed4540803aa93e41e001864e48d1cdf2a204d4bf"
 baixado_em: "2026-12-07"
-revogada: null
+situacao: "Revogada pela Lei nº 11.520, de 16/6/2023, a partir de 15/9/2023 (anexo V, XLI, c/c art. 2º)"
+revogada: true
 ---
 
 # Lei nº 8.649, de 25 de setembro de 2003

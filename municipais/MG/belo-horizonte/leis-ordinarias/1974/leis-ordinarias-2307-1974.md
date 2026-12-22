@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "68c73a84fa08ec54be6a4b9dd66856cd83aea9e3aa9ba91732df1045f9869cec"
 sha256_texto: "01b28a6ffe27e2896a25546b39eb851b5f8c80afc744f015ae99b760012de0f7"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 11.352 de 06/04/2022 (art. 1º, CCLXXIX)"
+revogada: true
 ---
 
 # Lei nº 2.307, de 29 de abril de 1974

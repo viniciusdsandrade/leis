@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "47a69dc3168343ecbaa331d86d12c089055e5c3298017f4d3f975e80ee5a5ccb"
 sha256_texto: "308a94b7aaee563e02c24f046ca7e2ee7c3d199d35eb7ccad3b16513a7cd21b4"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 11.520, de 16/6/2023, a partir de 15/9/2023 (anexo III, LXXXIII c/c art. 2º)"
+revogada: true
 ---
 
 # Lei nº 617, de 31 de maio de 1957

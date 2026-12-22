@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "40023fb115e8213b263ae366febcd9eb33028e00fbb229928fd4998ffb61ebfc"
 sha256_texto: "bd3e92334ae3cd62e3116d2eb33064eea6e3baf0f92bf4e7aede4466f33fa7f1"
 baixado_em: "2026-12-07"
-revogada: null
+situacao: "Revogada pela Lei nº 11.013, de 28/12/2016 (art. 1º)"
+revogada: true
 ---
 
 # Lei nº 6.648, de 26 de maio de 1994

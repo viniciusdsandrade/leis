@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "9496da9d10bdd7ed05d114e14a084f856a9747024060ee2e5ba62a46e1262426"
 sha256_texto: "734233de6a89394b1d0f86a024ff67dbed9490b6268a3e1b76a68311c27c9042"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 11.349, de 15 de março de 2022 (art. 6º, XV)"
+revogada: true
 ---
 
 # Lei nº 1.347, de 18 de abril de 1967

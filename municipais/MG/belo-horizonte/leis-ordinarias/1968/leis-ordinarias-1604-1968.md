@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "795d54673b1aa743ef60d2ece4d55b6e6b70de1dc4319a3ff2108e2cf74a0b46"
 sha256_texto: "39fdf87c1490a7061175e55362fc0e9e1406b0595f2f5e51cde3c96eb656d8bd"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 1.669, de 23/06/1969 (art. 4º)"
+revogada: true
 ---
 
 # Lei nº 1.604, de 18 de dezembro de 1968

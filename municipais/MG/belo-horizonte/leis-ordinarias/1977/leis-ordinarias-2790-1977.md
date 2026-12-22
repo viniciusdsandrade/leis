@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "c5156bd28fb92d8644e5195d2989b79cb9cd5c8aa28b46b93eaf9746691d6aaa"
 sha256_texto: "24c7298bbbe1415abe8c3dda6fdf3760d03571a342c5cb9e78adfb7c0edda08f"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 11.352 de 06/04/2022 (art. 1º, CDXVIII)"
+revogada: true
 ---
 
 # Lei nº 2.790, de 22 de setembro de 1977

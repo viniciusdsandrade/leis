@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "2e6efdb03c146ddf7375bce51a71a4001a63ddb80a473bd9a2efc55574254288"
 sha256_texto: "c8d6cbd546ec842a4929a1c84aadb057c14ca79444f581d01a1b73d34599f2e5"
 baixado_em: "2026-12-07"
-revogada: null
+situacao: "Revogada pela Lei nº 11.352, de 6/4/2022 (art. 1º, MDLXX)"
+revogada: true
 ---
 
 # Lei nº 9.261, de 10 de outubro de 2006

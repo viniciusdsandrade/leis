@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "0fc40e3184a8a7a07e78880c6ad44c68ff9681df8a6c79bb5a43f26eeba8392d"
 sha256_texto: "88aca8f3b0a606fc49e2a2b0516d5aae39f66db3073e890347bebce8a62bfd8c"
 baixado_em: "2026-12-07"
-revogada: null
+situacao: "Revogada pela Lei nº 12.016, de 21/5/2026, a partir de 19/8/2026 (art. 1º com vigência no art. 4º)"
+revogada: true
 ---
 
 # Lei nº 7.171, de 24 de setembro de 1996

@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "37bf66bdad93d5d08db76cc6cc475c8dbac5ce4aa3945030936e88ddacbe49ea"
 sha256_texto: "b5ea506c8516c0043b883223f6c90d7c3f8e1112376e5d6f562b168f43819935"
 baixado_em: "2026-12-07"
-revogada: null
+situacao: "Revogada pela Lei nº 5.980, de 14/10/1991 (art. 33)"
+revogada: true
 ---
 
 # Lei nº 5.840, de 11 de janeiro de 1991

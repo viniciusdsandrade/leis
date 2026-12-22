@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "0bf72bef331d3f82f0ca1380ba637fdd906d87a0b0bc54a0798e4c3ac742ab39"
 sha256_texto: "ea50f23c10a064789352a5ea77c7ff3aa4dfe5e11f966f354561e39db2366f73"
 baixado_em: "2026-12-07"
-revogada: null
+situacao: "Revogada pela Lei nº 11.397, de 30/8/2022, a partir de 29/11/2022 (art. 106, XCV)"
+revogada: true
 ---
 
 # Lei nº 8.455, de 25 de novembro de 2002

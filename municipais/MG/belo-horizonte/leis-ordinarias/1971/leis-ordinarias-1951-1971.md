@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "098b033efd598e32bd04a80777704cd6b317d69cfd3ee9b46ffc5d15208601c8"
 sha256_texto: "55c146d4424603929c6ef6c44fd7e944ad765799c63f3207594b0b84b2598688"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 11.520, de 16/6/2023, a partir de 15/9/2023 (anexo III, CCXCVI c/c art. 2º)"
+revogada: true
 ---
 
 # Lei nº 1.951, de 31 de maio de 1971

@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "53e18d55ed44dd132f56f0a1f44da1bb6547eab89dd7338247da5ea896fd5e86"
 sha256_texto: "324fec4b05b63b5f50ba01d224b84385207124f24ce9e3f9eb73550cc2828cd5"
 baixado_em: "2026-12-08"
-revogada: null
+situacao: "Revogada pela Lei nº 11.520, de 16/6/2023, a partir de 15/9/2023 (anexo II, LI c/c art. 2º)"
+revogada: true
 ---
 
 # Lei nº 3.151, de 26 de dezembro de 1979

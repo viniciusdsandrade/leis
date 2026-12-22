@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "beed757a74cc1865d24b4e25d6a0290d8b47fc995c3d74a84137974bfdcadd2b"
 sha256_texto: "c151fd92389ec2e4d62428a7f9c8ba61674414e10612670dc49008532e0658f6"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 11.520, de 16/6/2023, a partir de 15/9/2023 (anexo III, XVIII c/c art. 2º)"
+revogada: true
 ---
 
 # Lei nº 368, de 16 de dezembro de 1953

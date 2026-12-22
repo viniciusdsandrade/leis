@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "fe7cb18e7c6495156c30f772fe0fa12ac1eeed54202391090b8e0fbdaeb842d9"
 sha256_texto: "91f2cbde7deef578a571d236e6c91018e0121d02fe916abf5936131a7a2d5887"
 baixado_em: "2026-12-08"
-revogada: null
+situacao: "Revogada pela Lei nº 11.397, de 30/8/2022, a partir de 29/11/2022 (art. 106, XX)"
+revogada: true
 ---
 
 # Lei nº 3.774, de 28 de maio de 1984

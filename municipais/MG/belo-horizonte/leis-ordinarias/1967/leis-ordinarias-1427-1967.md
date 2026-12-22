@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "75797422d2b1fa535ef697061c764020a7705a5dc5ca3ca94f3bf88b95abb604"
 sha256_texto: "bd89e68fcf1202319f70f17157b3321d3a7347abc7882c23a2b039808f0a063a"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Resolução nº 1.480, de 1º/10/1993 (§ 1º do art. 10)"
+revogada: true
 ---
 
 # Lei nº 1.427, de 4 de dezembro de 1967

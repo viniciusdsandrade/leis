@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "b85da7fa16422a3f5c16451a47ea6e77d3b053c489dfe22f670adee77eb51de3"
 sha256_texto: "451b4444d6f1ae3a5538d82da46921cac0c13e723751f16a2296ec1d13665764"
 baixado_em: "2026-12-07"
-revogada: null
+situacao: "Revogada pela Lei nº 11.520, de 16/6/2023, a partir de 15/9/2023 (anexo V, XXXVI, c/c art. 2º)"
+revogada: true
 ---
 
 # Lei nº 7.191, de 11 de outubro de 1996

@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "45512417e6457aac0bddeb70c2c4fb7f8aabe3d6fce5fa3dd08b70affa772eac"
 sha256_texto: "5e6a56eeebffcc3680bb3df8e4ecb408a5daa4536e4ab004921684452a40a3ad"
 baixado_em: "2026-12-07"
-revogada: null
+situacao: "Revogada pela Lei nº 11.352, de 6/4/2022 (art. 1º, CMIII)"
+revogada: true
 ---
 
 # Lei nº 4.994, de 18 de janeiro de 1988

@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "452bc765a06eb653b4e2526c6812946791b036b7b6fead0c97cbb1de96123a8d"
 sha256_texto: "b3db216550cc6b470010228dd9fc39eb085ba0b52f95103cdb41799f1da43ace"
 baixado_em: "2026-12-07"
-revogada: null
+situacao: "Revogada pela Lei nº 11.397, de 30/8/2022, a partir de 29/11/2022 (art. 106, CIX)"
+revogada: true
 ---
 
 # Lei nº 8.721, de 22 de dezembro de 2003

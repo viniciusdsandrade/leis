@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "28b01b69c4319388a2f3e55c2cc64ec69ccd524fdac5e3cc5923a8754b06de11"
 sha256_texto: "ec923fe5820cfab8c19161b49396e49e0d6cfa251ea25dc0ffd51a243f63ab3a"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 11.520, de 16/6/2023, a partir de 15/9/2023 (anexo III, CL c/c art. 2º)"
+revogada: true
 ---
 
 # Lei nº 948, de 28 de novembro de 1962

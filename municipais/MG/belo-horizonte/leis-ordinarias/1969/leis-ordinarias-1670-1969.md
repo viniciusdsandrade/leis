@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "550e7a9f1ed0e247dcd5f6adb495af800cc42df36bf21da9cce5336115c40769"
 sha256_texto: "721dcbc9c13cd9709a68ff293a2cfcfedaf3875913c72ef67d916369c1f1308d"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 4.906, de 08/12/1987 (art. 23)"
+revogada: true
 ---
 
 # Lei nº 1.670, de 23 de junho de 1969

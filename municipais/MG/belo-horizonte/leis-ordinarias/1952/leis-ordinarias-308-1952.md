@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "71b6fa6f37fff98234656ddd8e8e1ae8f8093eb18d46b3dae017be52aef1a78a"
 sha256_texto: "5cb882ee90ee8d2b9021a80d37c53849a1327260e927613f068828da658549b9"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 6.370, de 12/8/1993 (anexo I, item 645)"
+revogada: true
 ---
 
 # Lei nº 308, de 25 de novembro de 1952

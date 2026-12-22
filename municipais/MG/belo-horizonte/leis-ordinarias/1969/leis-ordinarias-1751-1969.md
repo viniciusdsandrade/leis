@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "da357199f93b0f5a802fc60860054c77c23e9922ba94660f4340c2df68fbfa3f"
 sha256_texto: "965e2f8ec5ffc2869728ad2ed83cfa6934f3f225e76e1892e1bfcae582e9c547"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 11.520, de 16/6/2023, a partir de 15/9/2023 (anexo II, XXX c/c art. 2º)"
+revogada: true
 ---
 
 # Lei nº 1.751, de 29 de dezembro de 1969

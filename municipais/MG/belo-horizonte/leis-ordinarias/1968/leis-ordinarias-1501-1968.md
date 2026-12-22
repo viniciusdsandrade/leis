@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "c107e3ef68713d08f671561cdec8222eca06f71ab7ca1cd8ff3edc122e6a0fd0"
 sha256_texto: "7f7a43d988d6436fcefc4ecc6318053368fa33b4ba35bd9d2dc06a729f1eca2b"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 11.520, de 16/6/2023, a partir de 15/9/2023 (anexo III, CCXLIII c/c art. 2º)"
+revogada: true
 ---
 
 # Lei nº 1.501, de 8 de julho de 1968

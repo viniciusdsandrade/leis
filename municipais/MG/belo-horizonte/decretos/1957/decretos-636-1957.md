@@ -13,7 +13,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "39f2af26a9190184efb5226703f7c0b39dfc08a9643b94531bafbbe0bab246f8"
 sha256_texto: "b4a2fc26d6310743fecb00ddfd532ada2a0b3067bad6a41a8874c587e30c58d2"
 baixado_em: "2026-12-22"
-revogada: null
+situacao: "Revogado pela Lei nº 6.938, de 16/8/1995 (art. 8º)"
+revogada: true
 ---
 
 # Decreto nº 636, de 23 de dezembro de 1957

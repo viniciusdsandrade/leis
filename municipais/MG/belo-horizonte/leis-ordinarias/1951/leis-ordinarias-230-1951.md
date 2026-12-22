@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "b84e934e5cb81b49a8cfdff60b63903d6b45a7f3c45f427b6bf8edcfe3c10949"
 sha256_texto: "6d06edd6805504044d0881923b3d3d3e887fbcfcf8141aae6bc79373ec3a1fe8"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 6.370, de 12/8/1993 (anexo I, item 569)"
+revogada: true
 ---
 
 # Lei nº 230, de 31 de agosto de 1951

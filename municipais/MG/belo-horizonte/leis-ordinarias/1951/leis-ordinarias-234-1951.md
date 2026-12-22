@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "710fd24225dadf16efec7595eeb1b11ab3062224590bd957aa7e5b1bf97f2edc"
 sha256_texto: "c1954f313460cff20916ac4dcb6870c4a9ea099675c46452abd7d915a6598dc7"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 6.370, de 12/8/1993 (anexo I, item 573)"
+revogada: true
 ---
 
 # Lei nº 234, de 22 de setembro de 1951

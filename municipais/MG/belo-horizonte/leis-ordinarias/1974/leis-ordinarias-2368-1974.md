@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "a19840c6f9982f4579385d180c571a0a15a0fc6292c3c09f2e23ed7d132e7d5b"
 sha256_texto: "896c1f2679de9e999db1be11917513f2fa721f4b6f7a94318291eb2236df2c67"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 11.352 de 06/04/2022 (art. 1º, CCCI)"
+revogada: true
 ---
 
 # Lei nº 2.368, de 15 de outubro de 1974

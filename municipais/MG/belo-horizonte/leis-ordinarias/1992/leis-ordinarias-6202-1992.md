@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "083c6720332e02a7e7984e2f338142a58f1119f21a256eb3d8246f3e21137127"
 sha256_texto: "42ebd46a126bfc5b7946d6586048cb5d37f55f54ecd1097c1d62a2d5d068e0f8"
 baixado_em: "2026-12-07"
-revogada: null
+situacao: "Revogada pela Lei nº 6.916, de 1º/8/1995 (art. 40, VII)"
+revogada: true
 ---
 
 # Lei nº 6.202, de 21 de julho de 1992

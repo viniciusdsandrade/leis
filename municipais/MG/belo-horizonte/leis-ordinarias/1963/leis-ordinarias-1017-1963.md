@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "d47a245ee14298f0c8a0c54c88cb0edce3e75bba467868722cd1c8f55d90ff17"
 sha256_texto: "83719230a30b1feb28272d3616257ab20397bc7283d38f63c756e2f2e45d688e"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 11.520, de 16/6/2023, a partir de 15/9/2023 (anexo III, CLVI c/c art. 2º)"
+revogada: true
 ---
 
 # Lei nº 1.017, de 15 de março de 1963

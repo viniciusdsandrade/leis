@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "7f638d8498897e1e8adcf2ddf19cfe2a7509e1d48167a13f8c0ea8c40193bd99"
 sha256_texto: "baff0cc754d7e13e05e9eb2e8ce8d3fdb6fd71b0d391b4a3ed115a4691ae5e96"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 6.370, de 12/8/1993 (anexo I, item 583)"
+revogada: true
 ---
 
 # Lei nº 244, de 27 de outubro de 1951

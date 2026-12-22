@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "62b7956337ba6520bb6cf431c2bfd5635e2a93f9f7bc2fa9755062610211b2b5"
 sha256_texto: "9ef6aeb10ce3877ba192edb9224a9ce4797137850eea05a724ffb8eaaba75970"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 11.520, de 16/6/2023, a partir de 15/9/2023 (anexo IV, LIV c/c art. 2º)"
+revogada: true
 ---
 
 # Lei nº 744, de 5 de dezembro de 1958

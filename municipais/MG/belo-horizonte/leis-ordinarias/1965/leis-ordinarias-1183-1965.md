@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "99b35936e26be2bfcfdc189e97879b0e668f4c7bde2c495f37601dcb353c13f3"
 sha256_texto: "620588910687e75986849a60af837cf3414c5bda8b6d23bf4df1954acc93c2fd"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 11.352, de 6/4/2022 (art. 1º, XXXV)"
+revogada: true
 ---
 
 # Lei nº 1.183, de 16 de junho de 1965

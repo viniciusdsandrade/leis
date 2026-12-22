@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "2c63fc18b6d79852919063b293c4b1fbe66a850a107cec8596a9a5671ac6cd86"
 sha256_texto: "78291438533e7bb833dd0de77eac9ee3b70c2b69bc90b3d346cd174356ec31e2"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 6.370, de 12/8/1993 (anexo I, item 484)"
+revogada: true
 ---
 
 # Lei nº 141, de 30 de junho de 1950

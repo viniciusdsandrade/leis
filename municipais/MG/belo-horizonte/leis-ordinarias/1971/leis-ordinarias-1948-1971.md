@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "ad7c4384ca0f65412c828739ff6845b2611d301e1904b9997fe7f70fac606a4d"
 sha256_texto: "ea4eb626a55e85a21364c78de4e3a53ce29ed0bdd40c4d0382ce740aedacef22"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 11.520, de 16/6/2023, a partir de 15/9/2023 (anexo III, CCXCV c/c art. 2º)"
+revogada: true
 ---
 
 # Lei nº 1.948, de 12 de maio de 1971

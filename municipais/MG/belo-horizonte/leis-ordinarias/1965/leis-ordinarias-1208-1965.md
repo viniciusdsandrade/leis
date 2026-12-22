@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "ae23572efebf86d94faebaa41328fb8aee650a1134b4a32dfed04c0b5454a439"
 sha256_texto: "c140350f09cec1cd99896658c6c7d19806e8aa559fac01bfb757ad25fac87cbc"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 11.352, de 6/4/2022 (art. 1º, XXXVIII)"
+revogada: true
 ---
 
 # Lei nº 1.208, de 25 de novembro de 1965

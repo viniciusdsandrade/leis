@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "98a70d974e45423980e8957837dd0cf3c2a39091b91ea34dbdfdff6df2c524fe"
 sha256_texto: "ccaf380642198e8418ef5f12e456e7999707151b8e6595a86f505e47a17f35cb"
 baixado_em: "2026-12-07"
-revogada: null
+situacao: "Revogado pela Lei nº 11.219, de 12/2/2020 (art. 4º)"
+revogada: true
 ---
 
 # Lei nº 9.537, de 26 de março de 2008

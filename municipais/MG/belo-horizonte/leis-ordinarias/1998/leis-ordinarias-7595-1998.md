@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "d524f096dc567ff41140fcf366810620213178091fcddfc4146daef5caed392e"
 sha256_texto: "c86982d616fd603028c096d8c858860b8c70cacb9ddbb067ac43f75ca2c820b8"
 baixado_em: "2026-12-07"
-revogada: null
+situacao: "Revogada pela Lei nº 12.016, de 21/5/2026, a partir de 19/8/2026 (art. 1º com vigência no art. 4º)"
+revogada: true
 ---
 
 # Lei nº 7.595, de 6 de novembro de 1998

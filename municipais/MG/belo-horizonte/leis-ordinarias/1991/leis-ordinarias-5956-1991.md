@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "721536c6305e116958eeef3bc5b95dfc6dc4febde8b86f44bfeab9824075bd86"
 sha256_texto: "c0f38eef8fecf8dc7ec9754d6c253966da2a43db131b24c4352db9c090b8bfe6"
 baixado_em: "2026-12-07"
-revogada: null
+situacao: "Revogada pela Lei nº 7.131, de 24/6/1996 (art. 25, XX)"
+revogada: true
 ---
 
 # Lei nº 5.956, de 2 de setembro de 1991

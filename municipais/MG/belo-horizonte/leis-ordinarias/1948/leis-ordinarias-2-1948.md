@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "fff670f4fff1298d3e056dd8355501f25e6a6722a0fb56d86ef3d615a563488d"
 sha256_texto: "8fb0a718024a261b96010599ed2800eaa2728699e326027e92c264e5cf89b130"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 6.370, de 12/8/1993 (anexo I, item 360)"
+revogada: true
 ---
 
 # Lei nº 2, de 5 de janeiro de 1948

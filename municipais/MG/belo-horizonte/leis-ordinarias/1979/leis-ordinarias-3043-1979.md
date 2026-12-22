@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "ee161b7d1bd2aee338e278ab0106e8c4710283e5c5b11708ea4a3614b5b79d07"
 sha256_texto: "acd8f57d400c8e2c145664622543b450b96b4a8c44e505cc6e94d7754bf2681f"
 baixado_em: "2026-12-08"
-revogada: null
+situacao: "Revogada pela Lei nº 11.352 de 06/04/2022 (art. 1º, CDLVIII)"
+revogada: true
 ---
 
 # Lei nº 3.043, de 16 de março de 1979

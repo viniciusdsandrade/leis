@@ -17,6 +17,53 @@ from cmbh_sil import (ANEXOS_PLANO_DIRETOR, EMENDAS, anos_candidatos, binario_of
 FICHA = """<div id="resultadoPesquisa_normasInterno"><h2>Lei - 11181/2019</h2><span id='novaUrl' style='display:none'>https://www.cmbh.mg.gov.br/atividade-legislativa/pesquisar-legislacao/lei/11181/2019</span><div class="col-xs-12"><p><strong>Documentos da norma: </strong><ol id='documentos-norma'><li><span>lei11181-atual.doc</span><a href="https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f7693d91e4901941d35b6360152" class="btn btn-success btn-fila btn-anexo"></a></li><li><span>lei11181 - Anexo I - Mapa.pdf</span><a href="https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=abc123" class="btn"></a></li></ol></p><li style='list-style:none'><strong>Responsável pela Promulgação/Publicação: </strong>Prefeito</li><ul><li><strong>Data da promulgação: </strong>08/08/2019</li><li><strong>Data da publicação: </strong>09/08/2019</li></ul><p><strong>Ementa:</strong> Aprova o Plano Diretor do Município de Belo Horizonte e dá outras providências.</p></div>"""
 
 
+class SituacaoDaNota(unittest.TestCase):
+    def situacao(self, nota, hoje="2026-12-01"):
+        return cmbh_sil.situacao_da_nota("**LEI Nº 7.166, DE 27 DE AGOSTO DE 1996**\n\n" + nota + "\n\n**Art. 1º** Fica.", hoje)
+
+    def test_revogada(self):
+        self.assertEqual(self.situacao("***REVOGADA PELA LEI Nº 11.181, DE 8/8/2019 (ART. 408, IV)***"),
+                         "Revogada pela Lei nº 11.181, de 8/8/2019 (art. 408, IV)")
+        self.assertEqual(self.situacao("***DECRETO REVOGADO PELO DECRETO Nº 18.370, DE 7/7/2023 (ART. 71, X)***"),
+                         "Revogado pelo Decreto nº 18.370, de 7/7/2023 (art. 71, X)")
+        self.assertEqual(self.situacao("***TORNADO SEM EFEITO PELO DECRETO Nº 16.217, DE 26/1/2016 (ART. 3º)***"),
+                         "Tornado sem efeito pelo Decreto nº 16.217, de 26/1/2016 (art. 3º)")
+
+    def test_nota_junto_da_epigrafe_e_da_ementa(self):
+        corpo = ("LEI Nº 9.083, DE 25 DE ABRIL DE 2005 Republicada em 17/05/2005 REVOGADA PELA LEI Nº 11.397, DE 30/8/2022, A PARTIR DE 29/11/2022 "
+                 "(Art.106, CXXXI) Declara Belo Horizonte a Capital da Peteca.")
+        self.assertEqual(cmbh_sil.situacao_da_nota(corpo, "2026-12-01"),
+                         "Revogada pela Lei nº 11.397, de 30/8/2022, a partir de 29/11/2022 (art.106, CXXXI)")
+
+    def test_com_ressalva_e_parcial(self):
+        nota = "***LEI REVOGADA PELA LEI Nº 11.065, DE 1º/8/2017, EXCETO O ART. 109; E OS ANEXOS III E IV (ART. 179, IX)***"
+        self.assertEqual(self.situacao(nota), "Parcialmente revogada pela Lei nº 11.065, de 1º/8/2017, exceto o art. 109; e os anexos III e IV (art. 179, IX)")
+        self.assertEqual(cmbh_sil.cabecalho_de_vigencia(nota, "2026-12-01")[-1], "revogada: null")
+
+    def test_data_que_ainda_nao_chegou(self):
+        nota = "***REVOGADA PELA LEI Nº 12.016, DE 21/5/2026, A PARTIR DE 19/8/2026 (Art. 3º)***"
+        self.assertIsNone(self.situacao(nota, "2026-08-18"))
+        self.assertIsNotNone(self.situacao(nota, "2026-08-19"))
+
+    def test_repristinada_voltou_a_valer(self):
+        nota = "***Revogado pelo Decreto nº 18.096, de 20/9/2022 (Art. 69)***\n\n***Repristinado pelo Decreto nº 18.238, de 18/01/2023 (Art. 2º)***"
+        self.assertEqual(self.situacao(nota), "Repristinado pelo Decreto nº 18.238, de 18/01/2023 (art. 2º)")
+
+    def test_revogacao_por_lei_declarada_inconstitucional(self):
+        nota = ("***REVOGADA PELA LEI Nº 6.725, DE 29/08/1994 (INCISO XLIV DO ART. 66)***\n\n"
+                "*Lei nº 6.725/1994 declarada inconstitucional pelo Tribunal de Justiça de Minas Gerais (ADI nº 1.0000.00.041895-4)*")
+        self.assertEqual(self.situacao(nota), "Revogação pela Lei nº 6.725, de 29/08/1994 (inciso XLIV do art. 66), ato declarado inconstitucional pelo "
+                         "Tribunal de Justiça de Minas Gerais (ADI nº 1.0000.00.041895-4)")
+        self.assertEqual(cmbh_sil.cabecalho_de_vigencia(nota, "2026-12-01")[-1], "revogada: null")
+        self.assertEqual(self.situacao(nota + "\n\n***REVOGADA PELA LEI Nº 7.000, DE 1/2/1995 (ART. 2º)***"),
+                         "Revogada pela Lei nº 7.000, de 1/2/1995 (art. 2º)")
+
+    def test_o_que_nao_e_a_nota(self):
+        for texto in ("*Lei nº 6.725/1994 declarada inconstitucional pelo Tribunal de Justiça*", "**Revoga a Lei nº 5, de 1948.**",
+                      "Considerando que foi revogado pelo Decreto nº 4.649,", "**Art. 1º** (Revogado pela Lei nº 9.000)"):
+            self.assertIsNone(self.situacao(texto), texto)
+
+
 class CmbhSil(unittest.TestCase):
     def test_parse_ficha_e_anexos(self):
         d = parse_pesquisa(FICHA)

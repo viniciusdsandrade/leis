@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "281757de0b2aaac1f5330da91abe3357e55b82d81d89fc1b545b1c03341b8cbe"
 sha256_texto: "67859fd7e11d84f37e2e83fb98cea7b37e10b13243f7889f7879282c5f9d3966"
 baixado_em: "2026-12-08"
-revogada: null
+situacao: "Revogada pela Lei nº 11.397, de 30/8/2022, a partir de 29/11/2022 (art. 106, XXIX)"
+revogada: true
 ---
 
 # Lei nº 4.418, de 23 de abril de 1986

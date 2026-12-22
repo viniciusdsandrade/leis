@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "af60e6d45dfe214fee29f148946a65da647d1079938a71afccd99ba95653f654"
 sha256_texto: "bc81ce385016a85746560ad54815431e91cdf392a5585b3b449d366939fd3783"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 1.453, de 6/2/1968 (art. 1º)"
+revogada: true
 ---
 
 # Lei nº 132, de 24 de abril de 1950

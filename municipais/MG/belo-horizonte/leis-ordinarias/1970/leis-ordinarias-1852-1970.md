@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "74112cf2f9f9e24be83bf348a4bce81fa10784fa7dba335edb255160d0cdf897"
 sha256_texto: "c5b39e1a907f92c813eeb7ccbf3037c3259e5a8375e8a9acbf85dc21a8b685de"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 1.976, de 29/07/1971 (art. 5º)"
+revogada: true
 ---
 
 # Lei nº 1.852, de 26 de agosto de 1970

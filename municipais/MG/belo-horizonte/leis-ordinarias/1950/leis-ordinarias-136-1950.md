@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "199d614176d7ef2bfdabf224d067b956f6e875d8bfd9c0e1c963170aab0a644b"
 sha256_texto: "d6a127c80cd71f39318d5b0db8ba338a540793938098bff7ef5e68881035713b"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 6.370, de 12/8/1993 (anexo I, item 479)"
+revogada: true
 ---
 
 # Lei nº 136, de 29 de abril de 1950

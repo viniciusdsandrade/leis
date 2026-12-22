@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "c885a9d582b8cc12812ef1f3b4d7e6d6dfa49dc5f89f3367f5c224456eb371fe"
 sha256_texto: "becf3688d5a708ee70b1babe05aa56ebf8934b52cbaf1011a2b2b76e88ae8128"
 baixado_em: "2026-12-08"
-revogada: null
+situacao: "Revogada pela Lei nº 11.352 de 06/04/2022 (art. 1º, DXLII)"
+revogada: true
 ---
 
 # Lei nº 3.434, de 16 de abril de 1982

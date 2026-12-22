@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "347b23aea25ffc45e0b5f10c65f201a0978565e71b6df5df784c8768a43e19c4"
 sha256_texto: "64e24033ca6c0d56cc5af573aec5ed94bb1218e419d1a244eeaf3702c5175c81"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 11.520, de 16/6/2023, a partir de 15/9/2023 (anexo II, XLII c/c art. 2º)"
+revogada: true
 ---
 
 # Lei nº 2.159, de 8 de janeiro de 1973

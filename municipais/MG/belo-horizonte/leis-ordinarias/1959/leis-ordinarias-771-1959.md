@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "3270ff39fbdce496a1bbea2c2ce824129e6678868d162a2b1598032c65507271"
 sha256_texto: "bb27cb63411a97ed2bb21833dff4ceff0216acf263851ca85fc2947cd5c9c3c1"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 11.520, de 16/6/2023, a partir de 15/9/2023 (anexo III, CXXV c/c art. 2º)"
+revogada: true
 ---
 
 # Lei nº 771, de 18 de março de 1959

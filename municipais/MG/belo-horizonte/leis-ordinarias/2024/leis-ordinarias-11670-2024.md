@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "b00805bcea5a951c782e6a0466654cc29f22a9d9176f4dbad0cc3e49bc04ac4e"
 sha256_texto: "39d6b65bf7a86ac214f66acbeea2181faa7f11ff83409e3314d8636228e8cc95"
 baixado_em: "2026-10-28"
-revogada: null
+situacao: "Revogada pela Lei nº 11.965, de 20/1/2026 (art. 3º)"
+revogada: true
 ---
 
 # Lei nº 11.670, de 13 de março de 2024

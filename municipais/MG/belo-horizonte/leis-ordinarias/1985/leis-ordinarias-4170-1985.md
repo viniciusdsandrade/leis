@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "3cc0f7db7d87310058d28a5620f596e4425fb1bcaf4582fc7079b6ae4d5bf47a"
 sha256_texto: "1b363983e764120ea381bfd783ae5f6525dcab5209b9bb1abdcea92201f487b2"
 baixado_em: "2026-12-08"
-revogada: null
+situacao: "Revogada pela Lei nº 11.352, de 6/4/2022 (art. 1º, DCCIII)"
+revogada: true
 ---
 
 # Lei nº 4.170, de 25 de julho de 1985

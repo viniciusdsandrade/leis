@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "7eda737faada83358b6e26c700c266375080a10c9a42c0b692b95fa85cd300d9"
 sha256_texto: "a158067310cbf288acd13be0f92c001853a80c1357c645b047a8358c62372bf2"
 baixado_em: "2026-12-08"
-revogada: null
+situacao: "Revogada pela Lei nº 11.520, de 16/6/2023, a partir de 15/9/2023 (anexo III, CCCXLIII c/c art. 2º)"
+revogada: true
 ---
 
 # Lei nº 3.432, de 14 de abril de 1982

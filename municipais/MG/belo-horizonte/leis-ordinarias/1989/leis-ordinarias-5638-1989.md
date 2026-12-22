@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "9e95f6636dad25b381b21d6cfdc887a4c842af5a45bf2dc5bb5947af0cc4f86a"
 sha256_texto: "d78fb4fb24024c4e5afc437aa57773c7e11d9c3cf3dd51f5bdf5444a89d3effb"
 baixado_em: "2026-12-07"
-revogada: null
+situacao: "Revogada pela Lei nº 6.352, de 15/7/1993 (art. 93, V)"
+revogada: true
 ---
 
 # Lei nº 5.638, de 18 de dezembro de 1989

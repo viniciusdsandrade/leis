@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "222cda9e505e008f26d206739c460a3b1e1f9959e14fd754d73069c255d5945a"
 sha256_texto: "3ac0e073c16e2cc358235216725f339c2cc2d4f4e58248ca2120c54401f88274"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 11.520, de 16/6/2023, a partir de 15/9/2023 (anexo III, CCLXIII c/c art. 2º)"
+revogada: true
 ---
 
 # Lei nº 1.623, de 12 de março de 1969

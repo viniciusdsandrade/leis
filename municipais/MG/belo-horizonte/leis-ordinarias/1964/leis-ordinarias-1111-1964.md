@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "e32425955f8d94a7b7dbe7f68913a034a3903c8709fe592f13c18bac6b563dfb"
 sha256_texto: "822469c0ac4cdf07b1728246713ed3f3c29c457475768b87de140a247c7d6a39"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 11.413, de 23/9/2022, a partir de 22/12/2022 (art. 9º, V c/c art. 11)"
+revogada: true
 ---
 
 # Lei nº 1.111, de 2 de julho de 1964

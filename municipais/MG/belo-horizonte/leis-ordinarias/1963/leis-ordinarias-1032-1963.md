@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "977bb4a44352d500d3bceac67b8db37a4b7caecca79a0608a0e06a3470a61cd9"
 sha256_texto: "92ee46064568b214e667cbe8362833162fd2ea70d03b33d93d08826816043e83"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 8.616, de 14/07/2003 (inciso VII do art. 333)"
+revogada: true
 ---
 
 # Lei nº 1.032, de 5 de agosto de 1963

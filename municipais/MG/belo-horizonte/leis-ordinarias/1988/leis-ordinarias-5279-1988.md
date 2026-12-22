@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "41423c29df947264909775ec4dc00470d7fb1e0659db261f33d738a089ae53a2"
 sha256_texto: "2d02ec782544b8fcbb3f9b611ba61e766d42bd17ba27e76d8e0e7ead4dc33495"
 baixado_em: "2026-12-07"
-revogada: null
+situacao: "Revogada pela Lei nº 11.327, de 23/11/2021 (art.13, I)"
+revogada: true
 ---
 
 # Lei nº 5.279, de 26 de setembro de 1988

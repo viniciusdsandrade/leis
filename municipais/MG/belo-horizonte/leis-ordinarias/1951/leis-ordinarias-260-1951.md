@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "038e93773ae9ae81e8ebdc39fa540f26603237352c6a9cfeb306d9cff8b02467"
 sha256_texto: "2199f6695fa59371a3cda6f2dd7711a16da7db2550205ee3096e2e714a5c5738"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 6.370, de 12/8/1993 (anexo I, item 598)"
+revogada: true
 ---
 
 # Lei nº 260, de 20 de dezembro de 1951

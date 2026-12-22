@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "855c3b67c85fbcabf8b3a129cd0794cabbb3b2cb308ae3e4d8ebef0d4df2cd36"
 sha256_texto: "f9f7b014435a15b59625ebe9e564a33386eabf847144f6b7ef7fcada801af12d"
 baixado_em: "2026-12-08"
-revogada: null
+situacao: "Revogada pela Lei nº 11.520, de 16/6/2023, a partir de 15/9/2023 (anexo IV, CLIX, c/c art. 2º)"
+revogada: true
 ---
 
 # Lei nº 3.127, de 8 de novembro de 1979

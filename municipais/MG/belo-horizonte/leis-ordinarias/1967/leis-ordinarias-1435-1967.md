@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "1c2f4c1477e3ee6bd4e245ecc2893fc3635eef929ca0c60ce7ab2ca758c15085"
 sha256_texto: "120fa8d38b4f224c453238b2f69b134d5ab60e14ee0a436ab3458ca37a15f27e"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 11.397, de 30/8/2022, a partir de 29/11/2022 (art. 106,VII)"
+revogada: true
 ---
 
 # Lei nº 1.435, de 13 de dezembro de 1967

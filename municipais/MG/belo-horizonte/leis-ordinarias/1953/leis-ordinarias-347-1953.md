@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "747837608b35ad6c2972767a12d3bf51b608c13d422b65d5c360bd01fde13aee"
 sha256_texto: "c1b5e0ffe32ab7458b207f6033ca2c925bf5f9d2eba72a0bec1a2b3689d3ae99"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 8.616, de 14/07/2003 (inciso II do art. 333)"
+revogada: true
 ---
 
 # Lei nº 347, de 1 de outubro de 1953

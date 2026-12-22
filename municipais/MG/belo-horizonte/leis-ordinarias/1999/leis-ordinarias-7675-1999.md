@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "ade79b0e83f4af7a5676a87537ca191d505be8f535e1a055e99f357492476ff9"
 sha256_texto: "23141879f8b3f3b1eaf2115e0756a4523e846100765e9651a42bee643ccd8c42"
 baixado_em: "2026-12-07"
-revogada: null
+situacao: "Revogada pela Lei nº 7.897, de 30/11/1999 (art. 2º)"
+revogada: true
 ---
 
 # Lei nº 7.675, de 20 de abril de 1999

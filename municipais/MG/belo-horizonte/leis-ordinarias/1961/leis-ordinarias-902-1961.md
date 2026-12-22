@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "6b8e83c7ada5d7509b8c57f2a89e09ef36c1fd01e28049fbb24f0b4af14c7661"
 sha256_texto: "c27fa64c1aab39be68b6bacedae7cef0bffd609f857d406f531b407355ce2ae2"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 11.520, de 16/6/2023, a partir de 15/9/2023 (anexo IV, LXIX c/c art. 2º)"
+revogada: true
 ---
 
 # Lei nº 902, de 14 de dezembro de 1961

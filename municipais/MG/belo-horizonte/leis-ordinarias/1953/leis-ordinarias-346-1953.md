@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "2cb43cd49a53d5a497e44234e436cc4864303a3a3fd52ddead3f82c833921df7"
 sha256_texto: "e5c4ec02232707843bb6f61dd258c0ee6d4ec0a8a09c83afef769557d24908e7"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 11.520, de 16/6/2023, a partir de 15/9/2023 (anexo III, VIII c/c art. 2º)"
+revogada: true
 ---
 
 # Lei nº 346, de 25 de setembro de 1953

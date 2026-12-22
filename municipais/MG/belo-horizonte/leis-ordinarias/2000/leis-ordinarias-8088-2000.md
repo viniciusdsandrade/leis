@@ -15,7 +15,8 @@ sha256_texto: "5d8d49ff810914a28002ffb384612f675053a8f4d34db548cefc620aa04cad4a"
 baixado_em: "2026-12-07"
 data_no_cadastro: "2000-07-18"
 observacao_data: "Data da epígrafe do texto, que cabe na sequência dos números; a ficha do SIL traz outra."
-revogada: null
+situacao: "Revogada pela Lei nº 8.616, de 14/7/2003 (art. 333, XCVII)"
+revogada: true
 ---
 
 # Lei nº 8.088, de 26 de setembro de 2000

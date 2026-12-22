@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "4082ff2ffe2c89c6ad911a3e404a45566830e40b5e49d410e98231516ea468ac"
 sha256_texto: "fdd43ee602823fa223b723ab27f9b3875c5767735aa0ba4ae001ec412d1b4876"
 baixado_em: "2026-12-07"
-revogada: null
+situacao: "Revogada pela Lei nº 11.352, de 6/4/2022 (art. 1º, MCD)"
+revogada: true
 ---
 
 # Lei nº 8.473, de 31 de dezembro de 2002

@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "8ea0ade990382c338077d6d4bc76debc534018119cb7b489f318b5fc13008fe0"
 sha256_texto: "2a594d3acf1394f5cf6a687c741376ec5cb92f4d7fc11657b78d35f406e9a63d"
 baixado_em: "2026-12-08"
-revogada: null
+situacao: "Revogada pela Lei nº 11.352, de 6/4/2022 (art. 1º, DCLV)"
+revogada: true
 ---
 
 # Lei nº 3.893, de 26 de outubro de 1984

@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "8dd83d2bb2f4de722120b5e2d926ce49dd51b301520f99db91ffad56adb82f2e"
 sha256_texto: "0b21bdfc8871edaa77ca14ddac81f683713acdb4d18f0612168fac8289f85b02"
 baixado_em: "2026-12-07"
-revogada: null
+situacao: "Revogada pela Lei nº 11.520, de 16/6/2023, a partir de 15/9/2023 (anexo V, XXI, c/c art. 2º)"
+revogada: true
 ---
 
 # Lei nº 4.806, de 23 de setembro de 1987

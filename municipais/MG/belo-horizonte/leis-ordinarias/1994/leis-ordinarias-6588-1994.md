@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "367541d4defefe922946db37219ddcb0b73defb9d39f7533a26cbc1eac1c3b0f"
 sha256_texto: "72e5b25a522a580862fabc8ac40713bdea5693c3f47fb1a15ba44705d4b6bc85"
 baixado_em: "2026-12-07"
-revogada: null
+situacao: "Revogada pela Lei nº 11.520, de 16/6/2023, a partir de 15/9/2023 (anexo IV, CCLXIV c/c art. 2º)"
+revogada: true
 ---
 
 # Lei nº 6.588, de 30 de março de 1994

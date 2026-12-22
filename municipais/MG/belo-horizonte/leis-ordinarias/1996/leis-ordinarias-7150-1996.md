@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "4e33c2f4c0dbb02608c14e7b86d27057cfd4f9893dee4f40ee2f921454cb5ca2"
 sha256_texto: "194e92c73291c71d978e24efed7f2390cb8adaa3e54e799948b6550116a1080b"
 baixado_em: "2026-12-07"
-revogada: null
+situacao: "Revogada pela Lei nº 11.697, de 4/6/2024 (art. 2º)"
+revogada: true
 ---
 
 # Lei nº 7.150, de 17 de julho de 1996

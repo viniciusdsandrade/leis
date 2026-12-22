@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "b4e5e1b56f1f3407c1cb500aafbb42ffcd13a4e34178c857e744b141e59a0026"
 sha256_texto: "3fa0e5b23d517d879b51370c8e23997bd1e981be1bf4f132305bd314cdccad6c"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 1.200, de 27/08/1965 (art. 1º)"
+revogada: true
 ---
 
 # Lei nº 1.133, de 28 de agosto de 1964

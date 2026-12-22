@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "2794b76a5b3216743bc893e9e250ddbe55ac20a2bc206210fc9df0d86541f192"
 sha256_texto: "9ab24780f351cabf44d9a4e29247c5f86de03b77c9b212a4e41fc7ba7148501d"
 baixado_em: "2026-12-07"
-revogada: null
+situacao: "Revogada pela Lei nº 11.397, de 30/8/2022, a partir de 29/11/2022 (art. 106, XXXV)"
+revogada: true
 ---
 
 # Lei nº 5.069, de 13 de abril de 1988

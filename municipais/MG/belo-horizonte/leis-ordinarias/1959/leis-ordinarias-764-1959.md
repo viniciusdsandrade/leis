@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "0292bf851deb85dd1e5774eaa729fecbc590b0c053b3639ed07ac6b81225625d"
 sha256_texto: "d95341066133cf3f57cd6569d6846bf3d36395d019905b3d0000ff8a5d2ab790"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 11.352, de 6/4/2022 (art. 1º, III)"
+revogada: true
 ---
 
 # Lei nº 764, de 30 de janeiro de 1959

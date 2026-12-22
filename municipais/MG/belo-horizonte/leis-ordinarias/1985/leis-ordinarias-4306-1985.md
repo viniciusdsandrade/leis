@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "547656d03258afcccaae898b6812196589cb88575875a28d811dd3c8de8e4fbb"
 sha256_texto: "c13f5d78f8ee113ef125d6794cbaecf90f0ed566a67f6f3cc4d2fede214cc148"
 baixado_em: "2026-12-08"
-revogada: null
+situacao: "Revogada pela Lei nº 11.520, de 16/6/2023, a partir de 15/9/2023 (anexo IV, CXCIIII, c/c art. 2º)"
+revogada: true
 ---
 
 # Lei nº 4.306, de 27 de dezembro de 1985

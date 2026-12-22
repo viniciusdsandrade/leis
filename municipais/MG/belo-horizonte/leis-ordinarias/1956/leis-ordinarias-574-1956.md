@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "a19c3629df03446126be3e2ca4a5dc7b12eee994d645633c2a0cd875f5bcecc9"
 sha256_texto: "b0e1882d853c7fdb6797616a7de61bc3104a25e8bdac3ffabbe619ac934b85b1"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 11.520, de 16/6/2023, a partir de 15/9/2023 (anexo III, LXXI c/c art. 2º)"
+revogada: true
 ---
 
 # Lei nº 574, de 1 de outubro de 1956

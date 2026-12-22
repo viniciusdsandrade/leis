@@ -16,7 +16,8 @@ sha256_texto: "cd753658f7a97609a52cdb4f0e265ad6184e31f4cd75845afb4a6c6be44c3688"
 baixado_em: "2026-12-07"
 data_no_cadastro: "1993-07-04"
 observacao_data: "Data da epígrafe do texto, que cabe na sequência dos números; a ficha do SIL traz outra."
-revogada: null
+situacao: "Revogada pela Lei nº 11.520, de 16/6/2023, a partir de 15/9/2023 (anexo IV, CCLXIX c/c art. 2º)"
+revogada: true
 ---
 
 # Lei nº 6.674, de 4 de julho de 1994

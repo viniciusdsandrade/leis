@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "0bfe6f2c197a97493c656bae228d4412be9886e71339e4dacef6ad6b135665a3"
 sha256_texto: "c31879f9fa8ad09903986de1b752eebd9ecc6c070e7dfe3309ebe8047a8a79a4"
 baixado_em: "2026-12-07"
-revogada: null
+situacao: "Revogada pela Lei nº 11.318, de 20/10/2021 (art. 7°, I)"
+revogada: true
 ---
 
 # Lei nº 6.387, de 30 de agosto de 1993

@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "9af39dbeaa65039bda7b6a844232e3dadc75445647aaba37f6763f483795282f"
 sha256_texto: "39137548bfbb939d2153aea4015c56bc723d5b3985928284ea875f09b9854a94"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Resolução nº 1.480, de 1º/10/1993 (§ 1º do art. 10)"
+revogada: true
 ---
 
 # Lei nº 979, de 7 de janeiro de 1963

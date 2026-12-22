@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "64e014e1b3348ffdbe49ab6760ccbfea7503f9e7589945fa2c678bc365cbf156"
 sha256_texto: "139252717227e1bdb56afdf7aa2d574b306f8b2868e9d6f7f20cd2d277336f6e"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 6.370, de 12/8/1993 (anexo I, item 624)"
+revogada: true
 ---
 
 # Lei nº 287, de 3 de julho de 1952

@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "bc8ed53ca1bf407b3f4433217559d304fdfd0cd6a811c13e4cf2abef40386e7a"
 sha256_texto: "b31d08c0d73add8dd0ac50dab20a2c1498ef8c752a811f75c817c9598411d142"
 baixado_em: "2026-12-07"
-revogada: null
+situacao: "Revogada pela Lei nº 11.352, de 6/4/2022 (art. 1º, CMXVI)"
+revogada: true
 ---
 
 # Lei nº 5.071, de 19 de abril de 1988

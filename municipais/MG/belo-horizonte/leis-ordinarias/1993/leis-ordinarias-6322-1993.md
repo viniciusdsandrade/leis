@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "1dfcdcc09ba4787c73b72e9dfbb563c59133f3a364c2e54e2b2585598f763fc7"
 sha256_texto: "555612f3f540fcd82ac35ff8410e03d2949dad31b89974ff4690fee5f5b737ef"
 baixado_em: "2026-12-07"
-revogada: null
+situacao: "Revogada pela Lei nº 11.352, de 6/4/2022 (art. 1º, MCCXII)"
+revogada: true
 ---
 
 # Lei nº 6.322, de 12 de janeiro de 1993

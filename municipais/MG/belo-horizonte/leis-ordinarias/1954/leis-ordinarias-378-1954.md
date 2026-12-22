@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "f2e397dad4b06847fbc6c84869354216c1181834428180e29cc18911e3b83004"
 sha256_texto: "f21ba91ddd95015a0f2e30c3b4764a9910760088f284de9b77698365e67a3ea2"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 11.349, de 15 de março de 2022 (art. 6º, V)"
+revogada: true
 ---
 
 # Lei nº 378, de 30 de março de 1954

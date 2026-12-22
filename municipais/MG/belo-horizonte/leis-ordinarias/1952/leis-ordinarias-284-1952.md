@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "0530f928adff0755586187ba018f1f4ac32d9de133b0c4b1442b58f781ee9687"
 sha256_texto: "ad1b76e5383bcdcb8f334e567bc9a09ed0dd87dac7415d670821d29d3c8219e0"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 6.370, de 12/8/1993 (anexo I, item 621)"
+revogada: true
 ---
 
 # Lei nº 284, de 27 de junho de 1952

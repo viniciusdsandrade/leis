@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "7e6caa2e1b81a232eb8b9b3a684f7f454c27d70365fed261d6ca7c776543a0c4"
 sha256_texto: "c47dcc8f7975d067a19c9e3dee9448117d5eca579d04cc11bab9eee23e2bd25d"
 baixado_em: "2026-12-08"
-revogada: null
+situacao: "Revogada pela Lei nº 11.352 de 06/04/2022 (art. 1º, CDLIV)"
+revogada: true
 ---
 
 # Lei nº 3.011, de 13 de dezembro de 1978

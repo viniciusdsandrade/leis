@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "14739d6043b82ed73c0c81f2bf0923ec4da3b5dceffb71bd48b90d054bd9e54c"
 sha256_texto: "a1899e17a2750557a0678e3a4b5c8f92c06515ce12570175e99a63425c135d39"
 baixado_em: "2026-12-07"
-revogada: null
+situacao: "Revogada pela Lei nº 10.863, de 23/10/2015 (art. 6º)"
+revogada: true
 ---
 
 # Lei nº 10.285, de 14 de outubro de 2011

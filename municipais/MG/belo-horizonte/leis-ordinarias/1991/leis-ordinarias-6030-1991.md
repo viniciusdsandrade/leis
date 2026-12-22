@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "dd67e7edc8c32b7bdd4ca211f6006e7086c60989c21e151483d01f3d73593fd1"
 sha256_texto: "696a86314ffa17565a5e4577c06ea2c653f321fcc56a821635caf12ec3383a18"
 baixado_em: "2026-12-07"
-revogada: null
+situacao: "Revogada pela Lei nº 6.503, de 5/1/1994 (art. 3º)"
+revogada: true
 ---
 
 # Lei nº 6.030, de 2 de dezembro de 1991

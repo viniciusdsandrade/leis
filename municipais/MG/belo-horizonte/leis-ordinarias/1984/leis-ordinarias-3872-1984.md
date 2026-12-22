@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "5421d3f6ee774b1618a6a7b5dfdd4f53f55dbf8e50c75a3e2c8576b232ca1f0a"
 sha256_texto: "a36c8f14cca958f9a9f75a025c1715a6713efb3924c56678a4040a2fa6f849f4"
 baixado_em: "2026-12-08"
-revogada: null
+situacao: "Revogada pela Lei nº 11.352, de 6/4/2022 (art. 1º, DCL)"
+revogada: true
 ---
 
 # Lei nº 3.872, de 24 de setembro de 1984

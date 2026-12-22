@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "f548772d80fdf2a24c972d1af49d1ccbb916b086bb826493a4353e6316bd5ae0"
 sha256_texto: "bde44dcf7616fb316b370485975e26ce4cefdc6448feeece47bc8852a438b18c"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 11.520, de 16/6/2023, a partir de 15/9/2023 (anexo III, LXXX c/c art. 2º)"
+revogada: true
 ---
 
 # Lei nº 604, de 9 de março de 1957

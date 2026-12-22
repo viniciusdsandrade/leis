@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "6ea43bb8b9dcd21bbbed73c97cdd634d70f9bca82d7cb10f21ae6da897467f83"
 sha256_texto: "66115b0a2ab60e446f409baa6161bce3a09215debddf445fcef316b100ba2795"
 baixado_em: "2026-12-08"
-revogada: null
+situacao: "Revogada pela Lei nº 11.520, de 16/6/2023, a partir de 15/9/2023 (anexo V, XII, c/c art. 2º)"
+revogada: true
 ---
 
 # Lei nº 3.801, de 6 de julho de 1984

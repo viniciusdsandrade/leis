@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "4eac47985824227e11a3d7750b37e141afc1c5d714e4acfd17a27e999f083e51"
 sha256_texto: "3e46a1e3292ab7488bc0f405bd8c0643dded34779678f1d89aea56f74904a48b"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 9.341, de 5/3/1953 (art. 25, II)"
+revogada: true
 ---
 
 # Lei nº 327, de 5 de março de 1953

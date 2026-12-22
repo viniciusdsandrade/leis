@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "b6d5e7d3f86931cada76b23cf41011bbb8276596aa1f6b4d1bd9bf11d3a4a300"
 sha256_texto: "941c7cabf18675731f03a5d80eb4cfd5e9e7ff7fa71972a04f3f644c12508031"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 11.352 de 06/04/2022 (art. 1º, CCCXXI)"
+revogada: true
 ---
 
 # Lei nº 2.431, de 7 de fevereiro de 1975

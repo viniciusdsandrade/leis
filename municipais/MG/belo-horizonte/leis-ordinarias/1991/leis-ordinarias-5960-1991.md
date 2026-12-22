@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "3a99bbe22098db8be4be33d7760e6ad310c46503007bd4bcea405132cc3d3aa7"
 sha256_texto: "f4cbf232ece9985884573c7181821dec8c36ef382f8bb7c0f23ca8b561b91996"
 baixado_em: "2026-12-07"
-revogada: null
+situacao: "Revogada pela Lei nº 7.738, de 28/5/1999 (art. 4º, II)"
+revogada: true
 ---
 
 # Lei nº 5.960, de 9 de setembro de 1991

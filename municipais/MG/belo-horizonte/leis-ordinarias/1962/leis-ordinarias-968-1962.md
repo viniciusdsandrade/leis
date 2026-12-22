@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "21f55c02644a02fb4bd57b298cbfae4a6fa8e1b6197a21e6fcfb723521c06288"
 sha256_texto: "f8ab5860f122ea66ca7e6b7c9e7c64adccd357709659d64a7518bb355fb5a6ac"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 8.616, de 14/07/2003 (inciso VI do art. 333)"
+revogada: true
 ---
 
 # Lei nº 968, de 18 de dezembro de 1962

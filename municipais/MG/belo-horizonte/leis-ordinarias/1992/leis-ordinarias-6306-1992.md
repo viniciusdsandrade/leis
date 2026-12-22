@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "44c9912a0af38b9dfddd3b69ebd73cf0a55432ca160d73285c2375aa28953d07"
 sha256_texto: "cd2655f4d7c0ee344636501cd96b5fcdc6585d19bab0b3e2db4503dbd50c5cd2"
 baixado_em: "2026-12-07"
-revogada: null
+situacao: "Revogada pela Lei nº 6.927, de 3/8/1995 (art. 9º)"
+revogada: true
 ---
 
 # Lei nº 6.306, de 30 de dezembro de 1992

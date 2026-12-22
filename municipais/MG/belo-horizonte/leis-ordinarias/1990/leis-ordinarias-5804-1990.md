@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "898b9606d682d94a548d09d24a6b70b4ed5ba5c1ea176772d1d40b76de703c9d"
 sha256_texto: "c76c7866b3562b55694e97f321b21847f7f7ff7a9469e9ec9605968271c6d47a"
 baixado_em: "2026-12-07"
-revogada: null
+situacao: "Revogada pela Lei nº 11.352, de 6/4/2022 (art. 1º, MLXXIV)"
+revogada: true
 ---
 
 # Lei nº 5.804, de 24 de outubro de 1990

@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "35703e4031e78e3f74827c090a12ade3d6b5fcaef852eb68a503def213cb1dbe"
 sha256_texto: "05602cdcfc32dc580d562a36470429545c2360c0e1494480889157c44dcaa734"
 baixado_em: "2026-12-07"
-revogada: null
+situacao: "Revogada pela Lei nº 11.352, de 6/4/2022 (art. 1º, MCCCXLVI)"
+revogada: true
 ---
 
 # Lei nº 8.220, de 24 de setembro de 2001

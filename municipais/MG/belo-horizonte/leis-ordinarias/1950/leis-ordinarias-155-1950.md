@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "17b886f059a5f76f7e9a1ae60f548eb1b586152561270cf1ce9783aae96d0fd4"
 sha256_texto: "1b6e30e10bbea40354ee728ac5410bba399a178c59ecd732befd3248ba133e04"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 6.370, de 12/8/1993 (anexo I, item 496)"
+revogada: true
 ---
 
 # Lei nº 155, de 17 de julho de 1950

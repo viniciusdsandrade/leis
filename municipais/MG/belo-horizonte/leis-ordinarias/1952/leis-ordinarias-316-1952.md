@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "c1baecff2d8351f8ec44b0a2d5e57db922546d1a80da24c3aa9633338725a08a"
 sha256_texto: "c2cda7a13d8e1ddb23fa7a5fbf758c76aad46cb8bd0b00349d86c4bf56edc573"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 6.370, de 12/8/1993 (anexo I, item 653)"
+revogada: true
 ---
 
 # Lei nº 316, de 13 de dezembro de 1952

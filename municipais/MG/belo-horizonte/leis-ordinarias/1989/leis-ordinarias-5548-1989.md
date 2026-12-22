@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "18ffb04c3c70b7f86db2e3a7f18e4acdd6fa8c44aceef0a2f343ea251dfb7547"
 sha256_texto: "6cab116f1cad8f096145b75eabb1fa10bfcf27a58b3fb3bb04085b126dcef8d3"
 baixado_em: "2026-12-07"
-revogada: null
+situacao: "Revogada pela Lei nº 8.806, de 6/4/2004 (art. 9º)"
+revogada: true
 ---
 
 # Lei nº 5.548, de 13 de janeiro de 1989

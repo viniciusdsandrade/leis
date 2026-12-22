@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "97301ed37e913fb6fb5f9738a972032629405c2b9cfe2324b1ac26646e59a1b4"
 sha256_texto: "38b71df083c6a330e039c09e348ae5912b5f1a5539bfe9eefe7808d735f12dd7"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 11.520, de 16/6/2023, a partir de 15/9/2023 (anexo III, CCL c/c art. 2º)"
+revogada: true
 ---
 
 # Lei nº 1.545, de 3 de outubro de 1968

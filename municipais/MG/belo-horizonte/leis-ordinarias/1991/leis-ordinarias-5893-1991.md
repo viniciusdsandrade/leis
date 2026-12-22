@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "d283d59224045b2370ccb77f06b79edc87505e1309c622130e7c1441ef2700f0"
 sha256_texto: "06ada365fde9bebfdb584efa72724e527afe2c1c3528d0bb32acd8f25650c91f"
 baixado_em: "2026-12-07"
-revogada: null
+situacao: "Revogada pela Lei nº 9.725, de 15/7/2009 (art. 93, X)"
+revogada: true
 ---
 
 # Lei nº 5.893, de 7 de maio de 1991

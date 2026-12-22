@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "b981a2e156e45cf5af4687b937571956b523d74168adc7a352fac4bc8b4522fe"
 sha256_texto: "a10481bbd4a3f1bac97f5863d5a6c7458fc5e8f7e021ceea5f9efad4179af9e6"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 11.349, de 15 de março de 2022 (art. 6º, I)"
+revogada: true
 ---
 
 # Lei nº 324, de 2 de fevereiro de 1953

@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "dd5143994c39b718c621731b15b3bfc2d095a5fb1117e14fee557851d6d31d77"
 sha256_texto: "fa5bb24a04058ce29788965ac505f6d2b290fcfc152de1ba07c244ad14eb2975"
 baixado_em: "2026-12-07"
-revogada: null
+situacao: "Revogada pela Lei nº 11.520, de 16/6/2023, a partir de 15/9/2023 (anexo I, IV c/c art. 2º)"
+revogada: true
 ---
 
 # Lei nº 7.903, de 9 de dezembro de 1999

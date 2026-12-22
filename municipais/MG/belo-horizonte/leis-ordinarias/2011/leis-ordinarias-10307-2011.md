@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "f1fdbac9ca9c9b0459a12f0ce7a2157eb65c33ebc6ee50c040844e99d45263fa"
 sha256_texto: "572db145d56a01e1464b1e5be0b473bd24c7a720d57a6924acc57972c4c96d54"
 baixado_em: "2026-12-07"
-revogada: null
+situacao: "Revogada pela Lei nº 11.163, de 1º/4/2019 (art. 27, IX)"
+revogada: true
 ---
 
 # Lei nº 10.307, de 9 de novembro de 2011

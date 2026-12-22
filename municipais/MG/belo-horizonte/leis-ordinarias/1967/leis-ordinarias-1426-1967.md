@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "ad016f758a1048dde0d3442cdc17fc629ee74b060dffeaa9e1d2721be5360cde"
 sha256_texto: "e2e16f50770a9e6aa762847f13c77507861adfd6fd9797c0c5bdaef6ac5718d7"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Resolução nº 1.480, de 1º/10/1993 (§ 1º do art. 10)"
+revogada: true
 ---
 
 # Lei nº 1.426, de 4 de dezembro de 1967

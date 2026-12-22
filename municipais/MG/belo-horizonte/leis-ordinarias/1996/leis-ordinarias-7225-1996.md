@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "95c30c6df1fa61a8ca68ab0527824d2e5d2f51197459ccbf41f4258a30678fd7"
 sha256_texto: "a0da467715b64e97c4911c88ae289bed0883bf402853b36167f8b70f86c168ef"
 baixado_em: "2026-12-07"
-revogada: null
+situacao: "Revogada pela Lei nº 9.725, de 15/7/2009 (art. 93, XVIII)"
+revogada: true
 ---
 
 # Lei nº 7.225, de 20 de dezembro de 1996

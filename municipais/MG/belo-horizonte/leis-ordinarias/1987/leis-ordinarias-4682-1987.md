@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "170b445648f0acabe993079366bd9b8d5608a0939a199811e8c48318d4cc69ee"
 sha256_texto: "14b1213524879b53866cc29ecacf218d847d549a8c15a61cee3d95f13fc44421"
 baixado_em: "2026-12-07"
-revogada: null
+situacao: "Revogada pela Lei nº 11.352, de 6/4/2022 (art. 1º, DCCCXV)"
+revogada: true
 ---
 
 # Lei nº 4.682, de 1 de abril de 1987

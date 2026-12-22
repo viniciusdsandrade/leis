@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "ae2c7c11f51d438ade9441092a424b1072c37b7ba718e570a81325234f76160a"
 sha256_texto: "0ff7ab1d07c8de7d611c70e57731013e5934ffd7f5c280efa086b21299c5ddef"
 baixado_em: "2026-12-07"
-revogada: null
+situacao: "Revogada pela Lei nº 11.352, de 6/4/2022 (art. 1º, MCXX)"
+revogada: true
 ---
 
 # Lei nº 5.997, de 14 de novembro de 1991

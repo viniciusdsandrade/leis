@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "ca17b1347287db4650b67974a547112bd66c683ac3f8c87865e27398a1a54d81"
 sha256_texto: "bd9b81d7134c410efc46d3d3529b0c46a632e6de968969864ae1568120c187cb"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Resolução nº 1.480, de 1º/10/1993 (§ 1º do art. 10)"
+revogada: true
 ---
 
 # Lei nº 1.718, de 29 de setembro de 1969

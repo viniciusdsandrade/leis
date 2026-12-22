@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "6ad28f1608ca3a115d4cafca38e5af7d5dfe281b032d9c00381783b35faf1252"
 sha256_texto: "3982810ac187477a6f4669414909989654c00ed395ed8ef91f46f8f0d74e2048"
 baixado_em: "2026-12-08"
-revogada: null
+situacao: "Revogada pela Lei nº 11.352, de 6/4/2022 (art. 1º, DCXXXVII)"
+revogada: true
 ---
 
 # Lei nº 3.821, de 27 de julho de 1984

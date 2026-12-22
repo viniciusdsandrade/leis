@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "7fb0d22aafcd466a8051be73dbd1a2b3ffdd911fe830abe6b42afaf7bbfa7588"
 sha256_texto: "e62b01a01808bd5e0920e9583884ac3e8bfc2cf60c685259224ee0d9e0602b53"
 baixado_em: "2026-12-07"
-revogada: null
+situacao: "Revogada pela Lei nº 7.131, de 24/6/1996 (art. 25, XVIII)"
+revogada: true
 ---
 
 # Lei nº 5.707, de 20 de abril de 1990

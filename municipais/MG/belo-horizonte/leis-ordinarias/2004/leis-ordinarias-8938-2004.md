@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "712f2eb55aaf65b303de76e0d32e297e006e8160a8b2413652145e98675310f4"
 sha256_texto: "87c715ef86c1a57d1672a4f7421aeb8cd5ee029f814e6d006766b3ea278021b2"
 baixado_em: "2026-12-07"
-revogada: null
+situacao: "Revogada pela Lei nº 11.016, de 30/12/2016 (art. 6º, §2º)"
+revogada: true
 ---
 
 # Lei nº 8.938, de 3 de agosto de 2004

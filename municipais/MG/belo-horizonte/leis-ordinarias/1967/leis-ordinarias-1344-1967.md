@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "0940cbdbd697ca349d49fb4ac63c5a441b79aabf8039f81392e895a922489edc"
 sha256_texto: "f4856249adc8de0f340cc4fb626996fbe41e8ce83a244f20e4a2a66d0cc31d16"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Resolução nº 1.480, de 1º/10/1993 (§ 1º do art. 10)"
+revogada: true
 ---
 
 # Lei nº 1.344, de 30 de março de 1967

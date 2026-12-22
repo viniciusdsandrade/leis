@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "81b4b03d33ee1676452c27ce1c1d2e5d71dd953301a81c500a82ae823157816a"
 sha256_texto: "f6e731744f40e11a8ca3d136a736cbc320d7ce6a5e8a4a609beedd67baef6368"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 11.352, de 6/4/2022 (art. 1º, XCVII)"
+revogada: true
 ---
 
 # Lei nº 1.610, de 24 de janeiro de 1969

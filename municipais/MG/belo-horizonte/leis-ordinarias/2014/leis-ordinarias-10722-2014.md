@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "ba1b7551febaf2a19ab96531b07abb225a99449a69ccbb9d1412d85f74f6a299"
 sha256_texto: "c01022df3df62e65922dfb834eadbe366cb27924baafa60af65f6eb85ec18e7f"
 baixado_em: "2026-12-07"
-revogada: null
+situacao: "Revogada pela Lei nº 11.520, de 16/6/2023, a partir de 15/9/2023 (anexo III, CCCXCVII c/c art. 2º)"
+revogada: true
 ---
 
 # Lei nº 10.722, de 28 de janeiro de 2014

@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "b4c6522cfa045b4a0773296c7c2fd796adfb130867f2c8fb2d0426ed7cb04231"
 sha256_texto: "575aab192a8ec1f461f27a6afcf85eb4fd39bbde8b7ea46edcf3b02b71896bd9"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Resolução nº 1.480, de 1º/10/1993 (§ 1º do art. 10)"
+revogada: true
 ---
 
 # Lei nº 1.646, de 30 de abril de 1969

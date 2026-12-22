@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "1b96084896f4fd249cdeffbc1a1ae16b1a3fb12491dd2f5bd905a3b952954b37"
 sha256_texto: "3a13f2f1086ef103a10958ce25c5584ebd6e679e44498178345de07a43e370b6"
 baixado_em: "2026-12-08"
-revogada: null
+situacao: "Revogada pela Lei nº 11.397, de 30/8/2022, a partir de 29/11/2022 (art. 106, XXXI)"
+revogada: true
 ---
 
 # Lei nº 4.454, de 7 de maio de 1986

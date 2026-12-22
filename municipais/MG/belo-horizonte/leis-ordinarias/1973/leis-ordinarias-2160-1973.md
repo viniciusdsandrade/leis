@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "cfad59b7acf66d65c5f1e1fb976c9381c176306594da61d366907477a99102e3"
 sha256_texto: "befa3ca33759170b629c739124c501094943ea9b869d82b6d5856adb479d7130"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 11.352, de 6/4/2022 (art. 1º, CCXLVI)"
+revogada: true
 ---
 
 # Lei nº 2.160, de 8 de janeiro de 1973

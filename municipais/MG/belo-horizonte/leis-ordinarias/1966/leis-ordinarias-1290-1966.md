@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "22d5084943860d5b0258f0c47ee08d3b6d62516f0f179ed90838d7074ff13a5f"
 sha256_texto: "bd7db0f1de6054d613da14da9a8b46d26590a6feaa575ccf1eac315138c8cd4e"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Resolução nº 1.480, de 1º/10/1993 (§ 1º do art. 10)"
+revogada: true
 ---
 
 # Lei nº 1.290, de 5 de dezembro de 1966

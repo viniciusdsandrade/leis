@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "42ade8489a0300486a387895ab8c7d1f91dd94110ff2f385fce637c9f49a84bd"
 sha256_texto: "efbe9a9b98bab9e4b2deb05337f7699116f2f077c92c2bfd788eab31db44e3d2"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 6.370, de 12/8/1993 (anexo I, item 567)"
+revogada: true
 ---
 
 # Lei nº 228, de 28 de agosto de 1951

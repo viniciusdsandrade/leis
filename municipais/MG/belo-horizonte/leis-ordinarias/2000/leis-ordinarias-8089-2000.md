@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "1f5bc1695ae96b4dc9eedc9a4d30912364baf4f09cc0121ce1dd690a5c9d3a9e"
 sha256_texto: "7f053eab2a7979b65081270c282132516ac2681176a736ebe264905a0e778936"
 baixado_em: "2026-12-07"
-revogada: null
+situacao: "Revogada pela Lei nº 11.465, de 24/3/2023 (art. 1º)"
+revogada: true
 ---
 
 # Lei nº 8.089, de 26 de setembro de 2000

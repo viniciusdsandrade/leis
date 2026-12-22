@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "381721371f8696868729106771e09aa6ba1d16abd6254decafe73e9f4b90cfed"
 sha256_texto: "f3755f97f5ef1f26864fbb8ca0ba7c8fe611440afe93e6481ebbf033ff59c832"
 baixado_em: "2026-12-07"
-revogada: null
+situacao: "Revogada pela Lei nº 6.882, de 30/6/1995 (art. 30, XLVII)"
+revogada: true
 ---
 
 # Lei nº 6.237, de 17 de agosto de 1992

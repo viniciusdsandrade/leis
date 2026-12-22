@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "aa81571a73d46b211b74fa852fbeadb00bd71335620a22d10e8e5e5e135bc6c7"
 sha256_texto: "14d8728bef730b2da3a98e0f2ec6e5337a1648bb96a42bc40f03d9ba7b752476"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 6.370, de 12/8/1993 (anexo I, item 553)"
+revogada: true
 ---
 
 # Lei nº 214, de 20 de julho de 1951

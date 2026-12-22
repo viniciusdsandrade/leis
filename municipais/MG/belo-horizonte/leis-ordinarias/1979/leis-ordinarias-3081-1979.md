@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "1b9ca46cee53f73b22506bc870486c9c5d5f49325806ff73e9b48be950ad7fd9"
 sha256_texto: "780d7b2e8aa65a587618536fd1f777cdf30c8057f637f48497921d28b0fc3668"
 baixado_em: "2026-12-08"
-revogada: null
+situacao: "Revogada pela Lei nº 11.520, de 16/6/2023, a partir de 15/9/2023 (anexo IV, CLVI, c/c art. 2º)"
+revogada: true
 ---
 
 # Lei nº 3.081, de 16 de julho de 1979

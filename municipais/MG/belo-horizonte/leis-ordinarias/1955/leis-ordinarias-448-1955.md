@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "e83dd0d237db633eb4920617de99ce06cc3d3494ed0a94327bb81e0d49367aef"
 sha256_texto: "b76d5f9c109fb7884e0586c857a3d570a263e840bc6bf8efd401707fac688812"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 11.520, de 16/6/2023, a partir de 15/9/2023 (anexo II, III c/c art. 2º)"
+revogada: true
 ---
 
 # Lei nº 448, de 28 de janeiro de 1955

@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "8e823b8a484d52f6615549d62868e198dc0cffe25239e1d4ad92d7a03f34e038"
 sha256_texto: "046581b1052e98911461ef46b56eb72639cdfd9683526adc5dc19447ad7e9b16"
 baixado_em: "2026-12-07"
-revogada: null
+situacao: "Revogada pela Lei nº 7.954, de 8/3/2000 (art.6º, II)"
+revogada: true
 ---
 
 # Lei nº 7.174, de 10 de outubro de 1996

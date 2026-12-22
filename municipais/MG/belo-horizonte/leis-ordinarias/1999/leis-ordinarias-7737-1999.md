@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "d721f02238f2ee3c4d02d36e54afc2dce6611320df3336c4e2cef3d41fd5ad85"
 sha256_texto: "6e8068a742b6f6cdd73a15908725661de4b14513ef27415db7dbbe4f481c7902"
 baixado_em: "2026-12-07"
-revogada: null
+situacao: "Revogada pela Lei nº 11.413, de 23/9/2022, a partir de 22/12/2022 (art. 9º, XX c/c art. 11)"
+revogada: true
 ---
 
 # Lei nº 7.737, de 27 de maio de 1999

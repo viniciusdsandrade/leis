@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "42b54b08b2eea9e24345bf243d6a3a032d22764f59ebfad1d12d4257ee559c74"
 sha256_texto: "37fc7098349789d4d4ccece55e787ca832848acaa1d956c8b278235f83787b0b"
 baixado_em: "2026-12-07"
-revogada: null
+situacao: "Revogada pela Lei nº 8.616, de 14/7/2003 (art. 333, CII)"
+revogada: true
 ---
 
 # Lei nº 8.347, de 24 de abril de 2002

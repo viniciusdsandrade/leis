@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "8f5707e44c805f9f5199a6617d8e4a70435110de5c24aac67962e0d7ae04a705"
 sha256_texto: "f516f5c839ec48e748e992c04cfb7d7bf5eb9323ee6258b6a4f29bac8c4e22d1"
 baixado_em: "2026-12-08"
-revogada: null
+situacao: "Revogada pela Lei nº 11.352 de 06/04/2022 (art. 1º, DXIV)"
+revogada: true
 ---
 
 # Lei nº 3.329, de 25 de maio de 1981

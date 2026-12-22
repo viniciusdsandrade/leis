@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "688f2d45473fcbfb32f304656f88bf5f211a4231d2a57593937b4ec8f9d9ef99"
 sha256_texto: "b47db1773ca63f7fd40ab134b3ae5efdf6672687bfa89bc44258d98ac9334323"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 11.352 de 06/04/2022 (art. 1º, CCCXLIV)"
+revogada: true
 ---
 
 # Lei nº 2.532, de 10 de novembro de 1975

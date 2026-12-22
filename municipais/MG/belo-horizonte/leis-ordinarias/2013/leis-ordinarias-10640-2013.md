@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "42205acef8e26fa656e1030825914ea848536d1d9670ec3cdc1319c1996d5787"
 sha256_texto: "01a9a3239dee70b6626c0459727d0fcd987228018382e5c226f09f4945470ad3"
 baixado_em: "2026-12-07"
-revogada: null
+situacao: "Revogada pela Lei nº 10.936, de 22/6/2016 (art. 41)"
+revogada: true
 ---
 
 # Lei nº 10.640, de 17 de julho de 2013

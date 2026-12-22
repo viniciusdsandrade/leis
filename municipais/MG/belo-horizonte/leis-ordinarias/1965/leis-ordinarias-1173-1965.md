@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "c61dd5f8cb194181392562ac435107084d878fc181810a18f2fad5f8b6babdbd"
 sha256_texto: "f3071214820845a9c4658a0e244b826e6cf4c37e7625caaad172a69c9588ce71"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Resolução nº 1.480, de 1º/10/1993 (§ 1º do art. 10)"
+revogada: true
 ---
 
 # Lei nº 1.173, de 8 de fevereiro de 1965

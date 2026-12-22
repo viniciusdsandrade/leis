@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "d8f467626ccc55b3d72eae935f0b069919643a4e79c400b9d1ed4e5200b1e417"
 sha256_texto: "9f2c78fbdbb095aa01a305c59a43f3b49f8cb71313f17be95c58e06e6b82d7bc"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 11.397, de 30/8/2022, a partir de 29/11/2022 (art. 106,VI)"
+revogada: true
 ---
 
 # Lei nº 1.327, de 8 de fevereiro de 1967

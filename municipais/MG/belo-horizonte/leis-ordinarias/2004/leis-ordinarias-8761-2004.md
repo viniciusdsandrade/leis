@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "075e8525ebb0c285be9721b534ac7050fad815057861a4e2c0ca28a3b9464d9d"
 sha256_texto: "788a54a52bdc11d53bc4fcce05ffd734cf08f37256fe92eb5bde89640193c3ed"
 baixado_em: "2026-12-07"
-revogada: null
+situacao: "Revogada pela Lei nº 9.725, de 15/7/2009 (art. 93, XXIV)"
+revogada: true
 ---
 
 # Lei nº 8.761, de 16 de janeiro de 2004

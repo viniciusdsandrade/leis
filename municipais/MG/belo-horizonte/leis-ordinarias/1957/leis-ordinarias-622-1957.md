@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "d87b1afc291b0487d6ca3827728d006ae91f3a096cf71e812e38f42c7db4318e"
 sha256_texto: "2ec2e4884b5e66154fb939c43f851dc747571c58b462569aaf6475196b556b45"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 11.520, de 16/6/2023, a partir de 15/9/2023 (anexo IV, XXXIX c/c art. 2º)"
+revogada: true
 ---
 
 # Lei nº 622, de 28 de junho de 1957

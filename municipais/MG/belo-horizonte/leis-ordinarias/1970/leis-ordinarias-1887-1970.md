@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "9b3deec823d8cc9c307d284c030920497c8798c36b91940af948ba92642cb805"
 sha256_texto: "df2df57338b73b3a3721b4b79a886f64d72cd6c822195a425be9298b40e849d4"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 11.352, de 6/4/2022 (art. 1º, CLIX)"
+revogada: true
 ---
 
 # Lei nº 1.887, de 4 de novembro de 1970

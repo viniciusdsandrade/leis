@@ -13,7 +13,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "d983fddb5ecb38f0428f0bb0661567006fad070ff1ccf4ef4a2610f24ba9d845"
 sha256_texto: "e566110369ee13390407d6e03e85b2066feb75a62f62480b437ea14b6d00d261"
 baixado_em: "2026-12-22"
-revogada: null
+situacao: "Revogado pela Lei nº 7.157, de 16/8/1996 (art. 2º)"
+revogada: true
 ---
 
 # Decreto nº 9, de 5 de abril de 1948

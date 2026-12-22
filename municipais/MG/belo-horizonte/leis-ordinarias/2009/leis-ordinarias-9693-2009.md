@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "05b7a1f8dbd787b728aa8beebb77a7ffeb9e733da29ffac323014c4199d62bba"
 sha256_texto: "584890edfd1fbba6735b7ffb670279e6ae91a76803305bdfba01135b7e529bab"
 baixado_em: "2026-12-07"
-revogada: null
+situacao: "Revogada pela Lei nº 10.361, de 28/12/2011 (art. 2º)"
+revogada: true
 ---
 
 # Lei nº 9.693, de 12 de maio de 2009

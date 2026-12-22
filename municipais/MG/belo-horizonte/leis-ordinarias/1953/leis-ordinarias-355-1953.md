@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "77d7120153227f9be44d0aae16fd130ac6d848045fabc7c19078040b865a4d8b"
 sha256_texto: "3e2b52d7c7c8b978834d26ebff8134bc4024c45dd89e7f0a655235e9dfc21d8d"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 11.520, de 16/6/2023, a partir de 15/9/2023 (anexo III, XI c/c art. 2º)"
+revogada: true
 ---
 
 # Lei nº 355, de 1 de dezembro de 1953

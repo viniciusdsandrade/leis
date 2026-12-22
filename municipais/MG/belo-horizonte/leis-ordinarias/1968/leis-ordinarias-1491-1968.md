@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "f71d0dd8cb6e92f6f226cc4de6266fb227793c789255f1d3406c2ae38edb5d52"
 sha256_texto: "6db332b5a037d7135da77456f218427b8b2374233864963ac5d05453f7d20d8b"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 5.913, de 21/06/1991 (art. 8º)"
+revogada: true
 ---
 
 # Lei nº 1.491, de 10 de maio de 1968

@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "35862494d9fe067416badceeff8f48f5885ae7df9bb8077b958179fbacd3006b"
 sha256_texto: "c4b8111ca8fa5ed2b0ec6e10b17ace496fe436c75fe539b9b88bb77d51d91a2d"
 baixado_em: "2026-12-07"
-revogada: null
+situacao: "Revogada pela Lei nº 11.520, de 16/6/2023, a partir de 15/9/2023 (anexo III, CCCLXXI c/c art. 2º)"
+revogada: true
 ---
 
 # Lei nº 7.776, de 22 de julho de 1999

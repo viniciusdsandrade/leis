@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "ab89e6d842daa72441ec00a311f20e64a22e20e82857f38c671da3c48fa5e90d"
 sha256_texto: "21dcc494b55b76c535171fa0ee04dfbffcd716a067f09c68adc84647e35dce78"
 baixado_em: "2026-12-07"
-revogada: null
+situacao: "Revogada pela Lei nº 11.352, de 6/4/2022 (art. 1º, MCMVI)"
+revogada: true
 ---
 
 # Lei nº 10.540, de 4 de outubro de 2012

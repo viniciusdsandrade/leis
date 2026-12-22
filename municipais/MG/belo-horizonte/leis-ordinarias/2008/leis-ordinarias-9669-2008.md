@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "a56c9ca84b12af4f4ebcfedb7a16145dbf428fea11cfe87fdadf718f89c10977"
 sha256_texto: "d29c047809e8f69267a0def798bf14ba0de08a4762a032b318e57d585d222a3a"
 baixado_em: "2026-12-07"
-revogada: null
+situacao: "Revogada pela Lei nº 11.520, de 16/6/2023, a partir de 15/9/2023 (anexo III, CCCLXXXIV c/c art. 2º)"
+revogada: true
 ---
 
 # Lei nº 9.669, de 30 de dezembro de 2008

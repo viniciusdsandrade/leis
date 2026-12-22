@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "d6a6ca7e3ec3c104617b32e5c23e64d8a36b9ce372a42f3b2b89e8ca1bb72b46"
 sha256_texto: "601396af90516f2eb2c09325ea7f0525edb3f416acf597361ab308552b0a8d12"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 11.352, de 6/4/2022 (art. 1º, XXXVII)"
+revogada: true
 ---
 
 # Lei nº 1.206, de 26 de outubro de 1965

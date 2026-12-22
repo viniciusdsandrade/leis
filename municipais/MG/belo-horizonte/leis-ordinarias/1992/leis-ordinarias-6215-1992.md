@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "4a3af6009ee86dbcf2c27f56d24487e5253912e5e5e73cd04bae82ed41654c8b"
 sha256_texto: "4ebd4966aed157015482afafaf01017df5442930ce63cd467bf552d3b22aae5f"
 baixado_em: "2026-12-07"
-revogada: null
+situacao: "Revogada pela Lei nº 11.352, de 6/4/2022 (art. 1º, MCXCIII)"
+revogada: true
 ---
 
 # Lei nº 6.215, de 5 de agosto de 1992

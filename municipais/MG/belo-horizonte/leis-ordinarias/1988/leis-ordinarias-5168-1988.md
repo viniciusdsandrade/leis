@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "368da53e7c8232e5af6d6320838451431c3da01ea3787f9c6ab6837c649c2002"
 sha256_texto: "8af5411fc3ac7c7eae57f5a58e57a48f3cd5b976dfe6bee72207567b60ccb814"
 baixado_em: "2026-12-07"
-revogada: null
+situacao: "Revogada pela Lei nº 11.520, de 16/6/2023, a partir de 15/9/2023 (anexo IV, CCXVII c/c art. 2º)"
+revogada: true
 ---
 
 # Lei nº 5.168, de 12 de julho de 1988

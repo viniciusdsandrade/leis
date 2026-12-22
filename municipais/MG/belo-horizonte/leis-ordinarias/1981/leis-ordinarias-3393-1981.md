@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "60649ccc6bd505b017b8776a8501b39904dcaba12b7be4d25b5ca8d9f4735281"
 sha256_texto: "5236f52717dc2fe21b6a8798d039a3895a25a93ae62fd506fb82117cf1524244"
 baixado_em: "2026-12-08"
-revogada: null
+situacao: "Revogada pela Lei nº 11.520, de 16/6/2023, a partir de 15/9/2023 (anexo IV, CLXVIII, c/c art. 2º)"
+revogada: true
 ---
 
 # Lei nº 3.393, de 23 de novembro de 1981

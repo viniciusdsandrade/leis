@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "61ebdd4828a7c3620ed806a69295c6f611737fa462aceb9a148932ccf877e76c"
 sha256_texto: "fae2e19b9bd58b2febbd473bef37ff09fe39a6548dfce8d76322b0066b14610c"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 11.352, de 6/4/2022 (art. 1º, XXIV)"
+revogada: true
 ---
 
 # Lei nº 999, de 29 de janeiro de 1963

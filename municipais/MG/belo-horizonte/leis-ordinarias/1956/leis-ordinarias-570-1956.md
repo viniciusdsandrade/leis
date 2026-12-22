@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "65fb129ed46497bf9aaeee0465601bbd0198330cf9d7b5beed9e8d2549fb41cf"
 sha256_texto: "433bf0d000a60bfa65ac57a92f9f1cfc250753b4ee7ac2d8471644c5ef682a06"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 11.520, de 16/6/2023, a partir de 15/9/2023 (anexo III, LXX c/c art. 2º)"
+revogada: true
 ---
 
 # Lei nº 570, de 12 de setembro de 1956

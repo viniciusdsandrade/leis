@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "611e2899c262dbf9971608f938b9055848dbcc3a5a77e539a8095bf2464b2968"
 sha256_texto: "a6302b453d1bd72d3b35fdc4d56278f242c1eab54cf11d0c3992b5daca9940c4"
 baixado_em: "2026-12-07"
-revogada: null
+situacao: "Revogada pela Lei nº 11.352, de 6/4/2022 (art. 1º, MDCLXIV)"
+revogada: true
 ---
 
 # Lei nº 9.548, de 3 de abril de 2008

@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "3d7cfb1ace704a3c88ec7877ba26139b3e93a9c81b320520f7c62b8ca06ded7f"
 sha256_texto: "37dd3736efabdd376f743122c3f13fcb772246b49b5c3d8d361fc0936dad52d0"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 11.520, de 16/6/2023, a partir de 15/9/2023 (anexo IV, CI, c/c art. 2º)"
+revogada: true
 ---
 
 # Lei nº 1.306, de 28 de dezembro de 1966

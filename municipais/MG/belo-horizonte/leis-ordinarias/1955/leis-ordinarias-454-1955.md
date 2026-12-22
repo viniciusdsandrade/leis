@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "2036f144f53053ec3f61a984bdd17d8245c5a5be1effe7e9d25141b9dbe013dc"
 sha256_texto: "d1ef0553851c7ca0898c7c5480e6cd669139cc9185aaf3b702804538fc2e3b7c"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 11.349, de 15 de março de 2022 (art. 6º, IX)"
+revogada: true
 ---
 
 # Lei nº 454, de 29 de janeiro de 1955

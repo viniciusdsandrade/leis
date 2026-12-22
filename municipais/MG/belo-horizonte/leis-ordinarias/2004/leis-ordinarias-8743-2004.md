@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "beccbd1ef3cbb6afa7c13aeb9223250ae795eba625c33c51d8f1ee20aca987e4"
 sha256_texto: "7bd9945267d118b7756c899b279243228e1aaa9f5cd9e71edbba080f269c29a1"
 baixado_em: "2026-12-07"
-revogada: null
+situacao: "Revogada pela Lei nº 11.352, de 6/4/2022 (art. 1º, MCDLI)"
+revogada: true
 ---
 
 # Lei nº 8.743, de 8 de janeiro de 2004

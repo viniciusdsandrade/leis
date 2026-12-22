@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "25d3645d197a566d6bdea70869396e7b262433e55c4d3e0d402eb7661823d175"
 sha256_texto: "ef6591b6c9bf911e95ff8bd237ef65fd29ee7b1d7098657acb509a0c484c9610"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 11.352 de 06/04/2022 (art. 1º, CCCLIII)"
+revogada: true
 ---
 
 # Lei nº 2.573, de 23 de março de 1976

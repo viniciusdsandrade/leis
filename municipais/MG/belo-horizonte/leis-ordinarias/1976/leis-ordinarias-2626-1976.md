@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "da4ab91a32e9649390d4fa24896098e130b52bc518aab277a97bb2698b5662b4"
 sha256_texto: "bc21d25562b292aec63bcef394812602a06340b667deb71b58e796e0e7ef5ef6"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 11.352 de 06/04/2022 (art. 1º, CCCLXXII)"
+revogada: true
 ---
 
 # Lei nº 2.626, de 19 de julho de 1976

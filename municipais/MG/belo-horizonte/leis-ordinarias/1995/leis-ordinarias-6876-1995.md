@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "6d5a4ae6549ea1c42621dbf83e92747e3e4c2f97160bccb53c543e66066306fc"
 sha256_texto: "dd236a0a02d7f8606f8dbf721d92054cf641139f99a7376e061fedee5e5bc560"
 baixado_em: "2026-12-07"
-revogada: null
+situacao: "Revogada pela Lei nº 11.397, de 30/8/2022, a partir de 29/11/2022 (art. 106, XLVI)"
+revogada: true
 ---
 
 # Lei nº 6.876, de 13 de junho de 1995

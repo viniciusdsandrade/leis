@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "ed8b47f2f251030e16b522dda921c5644db6ed0011ca1c585059ef57b32878e9"
 sha256_texto: "74a3a4da6da1c066aed1afbb770aed47bd5d4e0f36ffaebba96e8757fdf74f57"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 11.520, de 16/6/2023, a partir de 15/9/2023 (anexo III, LXXIX c/c art. 2º)"
+revogada: true
 ---
 
 # Lei nº 601, de 31 de dezembro de 1956

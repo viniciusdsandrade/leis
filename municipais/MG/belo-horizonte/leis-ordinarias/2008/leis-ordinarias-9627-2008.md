@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "65d9ec372de86eb1ca4d8ba8f94ded4912e98d8568a30018a6bf7c5d7b35273e"
 sha256_texto: "66c3b462d3c68d385c54335342c5a73ffc6d396bd8948f6ab9539f276d53333a"
 baixado_em: "2026-12-07"
-revogada: null
+situacao: "Revogada pela Lei nº 10.590, de 28/12/2012 (art. 7º)"
+revogada: true
 ---
 
 # Lei nº 9.627, de 9 de outubro de 2008

@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "72f035b0fa0522723de40b82478f6f6758ce62d9bdc983e149639243404c38ac"
 sha256_texto: "f00ebfb3f3370d5b813f4f8aedda8437564d1132969cb851b3bac8ff92dece4d"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 11.520, de 16/6/2023, a partir de 15/9/2023 (anexo III, CVIII c/c art. 2º)"
+revogada: true
 ---
 
 # Lei nº 691, de 11 de janeiro de 1958

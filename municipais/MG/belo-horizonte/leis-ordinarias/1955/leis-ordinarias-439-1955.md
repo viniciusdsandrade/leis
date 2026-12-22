@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "b82ddfd290e1c07ab9d99f153283a588da20222644c4a714e286060c08899816"
 sha256_texto: "a86326f772e567927693adc206e0d38bf07eecb0db04e0b01c7ebcbf736784bc"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 11.352, de 6/4/2022 (art. 1º, I)"
+revogada: true
 ---
 
 # Lei nº 439, de 22 de janeiro de 1955

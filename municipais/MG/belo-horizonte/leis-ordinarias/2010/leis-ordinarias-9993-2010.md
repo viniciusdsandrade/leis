@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "3eef9189db4001716cbd2b7627474c2e2d41bc357d45a18823f4d22f53abddbf"
 sha256_texto: "3eed38e5749859390e10cfe0d15828e7745b9cf09e5314de5b1da99a23950b20"
 baixado_em: "2026-12-07"
-revogada: null
+situacao: "Revogada pela Lei nº 11.352, de 6/4/2022 (art. 1º, MDCCXC)"
+revogada: true
 ---
 
 # Lei nº 9.993, de 24 de novembro de 2010

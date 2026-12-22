@@ -13,7 +13,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "3f6f1a7cc7a48c5eb7286d4e6b55fa161fe58944bbdc500a5924eeece8b0afa0"
 sha256_texto: "a270ca6ff8efda7289297463e5c4a6f1d2965035ad419cc0a2e9eb4c30894c75"
 baixado_em: "2026-12-22"
-revogada: null
+situacao: "Revogado pelo Decreto nº 949, de 29/12/1961 (art. 2º)"
+revogada: true
 ---
 
 # Decreto nº 903, de 28 de julho de 1961

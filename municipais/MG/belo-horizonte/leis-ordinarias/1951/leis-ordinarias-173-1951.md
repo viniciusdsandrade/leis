@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "ed992fe619b4cd7a9168b2847088d9b64eaf57652544cb48a5b608f42ea83730"
 sha256_texto: "a04e5c45019a542a2f5ce6df0a322e6b4d6a13917282f9b72b2ac5cd042f2fcd"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 6.370, de 12/8/1993 (anexo I, item 514)"
+revogada: true
 ---
 
 # Lei nº 173, de 1 de janeiro de 1951

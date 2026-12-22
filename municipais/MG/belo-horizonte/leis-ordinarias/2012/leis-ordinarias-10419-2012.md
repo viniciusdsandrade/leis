@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "94ac32bf34791510b65a6f41fe8c0b811a21e58fcaeca405d26944abb90d23e2"
 sha256_texto: "ef0ce3dd8d9d6415d61188352304d57ef73e2385a2cea7a9f66a3668c221ad82"
 baixado_em: "2026-12-07"
-revogada: null
+situacao: "Revogada pela Lei nº 11.520, de 16/6/2023, a partir de 15/9/2023 (anexo I, XXXI c/c art. 2º)"
+revogada: true
 ---
 
 # Lei nº 10.419, de 12 de março de 2012

@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "f2e1b1b98717b0b5159e2d554f68130b13080f60a2186854cf81636c273a028b"
 sha256_texto: "78e5c9ab05e28f1cff1ae999832c9967949f170b68a3d8ba3fe443745880fa35"
 baixado_em: "2026-12-08"
-revogada: null
+situacao: "Revogada pela Lei nº 11.352, de 6/4/2022 (art. 1º, DLXIX)"
+revogada: true
 ---
 
 # Lei nº 3.529, de 5 de janeiro de 1983

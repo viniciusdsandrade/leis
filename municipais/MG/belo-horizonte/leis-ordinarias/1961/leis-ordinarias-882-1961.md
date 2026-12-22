@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "65d5aa92c68ee8e71a89cea72cf45b976b2b7dde79975fa9fe34fd8c132b1de7"
 sha256_texto: "5c359a72003dca185e3c1804f2f86fc8920022f0972af5ee893c0de094df7fce"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 1.388, de 28/07/1967 (art. 3º)"
+revogada: true
 ---
 
 # Lei nº 882, de 20 de julho de 1961

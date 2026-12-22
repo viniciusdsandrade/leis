@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "a1e459f89764078b9258dc13363ff63d57c8b3737e392c3b8749c6a0486368b2"
 sha256_texto: "ad5f70ac77da8eb8a4414944f3a10501134ffc73ceaf2ac734a038755d369f5a"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Resolução nº 1.480, de 1º/10/1993 (§ 1º do art. 10)"
+revogada: true
 ---
 
 # Lei nº 1.187, de 23 de julho de 1965

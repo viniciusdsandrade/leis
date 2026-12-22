@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "0cb78f54b8aab03a57a0f041756d05b3371f3b30662da06459c5c935bd0cf676"
 sha256_texto: "62bb4bfd88a3577af27c5a22d6b978ea9864569daef943a22160cabd5bc77943"
 baixado_em: "2026-12-07"
-revogada: null
+situacao: "Revogada pela Lei nº 6.882, de 30/6/1995 (art. 30, XLIX)"
+revogada: true
 ---
 
 # Lei nº 6.438, de 8 de novembro de 1993

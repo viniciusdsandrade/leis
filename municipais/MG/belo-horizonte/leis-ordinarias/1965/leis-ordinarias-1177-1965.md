@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "1d801834ab9fdad6f434d30390fcf59004875472b54ba71510bcc09196bbc7fa"
 sha256_texto: "c7726431a20ceb9e5d3406036cef401a1398cdad76f228f01028b34f8716b161"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 11.352, de 6/4/2022 (art. 1º, XXXIV)"
+revogada: true
 ---
 
 # Lei nº 1.177, de 4 de maio de 1965

@@ -15,7 +15,8 @@ sha256_texto: "0081a2ed0923e96108040c665d3c76a8a20787773d431d3851274265f7f3f3f2"
 baixado_em: "2026-12-07"
 data_no_cadastro: "1996-12-14"
 observacao_data: "Data da epígrafe e do fecho do texto; a ficha do SIL traz a da promulgação posterior de partes vetadas."
-revogada: null
+situacao: "Revogada pela Lei nº 8.616, de 14/7/2003 (art. 333, LXXIV)"
+revogada: true
 ---
 
 # Lei nº 7.204, de 6 de novembro de 1996

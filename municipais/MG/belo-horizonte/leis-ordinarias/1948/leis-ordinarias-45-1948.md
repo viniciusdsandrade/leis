@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "e22f9b8c1f90babf03514b0fe5688966b63568f6792f5f2c26b8019a68630146"
 sha256_texto: "7967eb2c94d0fb58a5d04027fe1bec6549fcb820d64f5c2ed43f85d0f5d0ca44"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 7.225, de 20/12/1996 (art.10)"
+revogada: true
 ---
 
 # Lei nº 45, de 18 de setembro de 1948

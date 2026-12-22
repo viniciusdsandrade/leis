@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "46953c122ec593bafb8ef4300e891ddffbb20c7b4080eaa51b0dce375ac2b2df"
 sha256_texto: "9fd2bd4e3cfc221c5475a8b01870bdafee165b7834d4262c8f56798cad38ae76"
 baixado_em: "2026-12-07"
-revogada: null
+situacao: "Revogada pela Lei nº 11.352, de 6/4/2022 (art. 1º, MCDXLV)"
+revogada: true
 ---
 
 # Lei nº 8.703, de 26 de novembro de 2003

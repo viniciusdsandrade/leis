@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "95834861cca373d9babde31bb063f2193da8892281ea97e2fd1071a57902e399"
 sha256_texto: "ddbcf8d1104971509259595ce56905dbbe084f460352cc88b580ff88e8d82ef4"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 6.370, de 12/8/1993 (anexo I, item 414)"
+revogada: true
 ---
 
 # Lei nº 62, de 14 de dezembro de 1948

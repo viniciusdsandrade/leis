@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "9fb3d0817b6a18bd10da94f1673f82047a74a504ef02967b09deb45a7a896a11"
 sha256_texto: "08d7bf4dfb38aaabf41ca2768699ef06e47cd8bc9c20d1098cafed0284c594ff"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Resolução nº 1.480, de 1º/10/1993 (§ 1º do art. 10)"
+revogada: true
 ---
 
 # Lei nº 1.800, de 15 de abril de 1970

@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "0a7f516b8cd5101ba544859339e3d87ae10a97b1207e5a80decd06e782f7c0d0"
 sha256_texto: "3b45f8d93dab4c6b853719a2ca09e8c36c1c602bf4e0bd2ec81bf0b77b631a32"
 baixado_em: "2026-12-07"
-revogada: null
+situacao: "Revogada pela Lei nº 8.467, de 30/12/2002 (art. 5º)"
+revogada: true
 ---
 
 # Lei nº 8.400, de 27 de junho de 2002

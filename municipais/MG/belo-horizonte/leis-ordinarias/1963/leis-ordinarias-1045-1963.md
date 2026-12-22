@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "bcc1241ea7b76cd6ce2f2d9f21542c9bbc981fee6488a8d29afab14f7cceb12e"
 sha256_texto: "46e8417b7269ce64dbbc76d5f81d23d149eaa9e83870d60094ce826be93ca297"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 11.352, de 6/4/2022 (art. 1º, XXV)"
+revogada: true
 ---
 
 # Lei nº 1.045, de 29 de outubro de 1963

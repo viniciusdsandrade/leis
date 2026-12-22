@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "effb35a658df19859046eadff2ff3198d6f3bbb4a47b29ea56a9ec1ff1281a6f"
 sha256_texto: "f5581b4d02de6f30168b773f45110004bfab05b150860d7f10f226f87d7950a9"
 baixado_em: "2026-12-07"
-revogada: null
+situacao: "Revogada pela Lei nº 6.644, de 26/5/1994 (art. 2º)"
+revogada: true
 ---
 
 # Lei nº 6.421, de 28 de outubro de 1993

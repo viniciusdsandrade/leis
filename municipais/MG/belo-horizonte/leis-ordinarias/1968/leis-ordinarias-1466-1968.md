@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "da2e0a3de29a248ac4b6c2fca001285c7bcc2f2c444bf260e26c29655a7e36ba"
 sha256_texto: "a3d3626c7871c626df519d2d0be579950254cb1db550644dff734b7be519c27e"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 11.520, de 16/6/2023, a partir de 15/9/2023 (anexo IV, CIX, c/c art. 2º)"
+revogada: true
 ---
 
 # Lei nº 1.466, de 3 de abril de 1968

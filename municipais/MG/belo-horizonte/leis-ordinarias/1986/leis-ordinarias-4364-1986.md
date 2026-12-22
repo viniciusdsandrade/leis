@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "3d28b6ab917e29be173129340466c280098ed2b7af4d4b8d377a3a66598c1379"
 sha256_texto: "555f4b12102fb49b794b0d64728d6632fdf34a69c82b387b50aa842274336940"
 baixado_em: "2026-12-08"
-revogada: null
+situacao: "Revogada pela Lei nº 11.352, de 6/4/2022 (art. 1º, DCCLVI)"
+revogada: true
 ---
 
 # Lei nº 4.364, de 24 de março de 1986

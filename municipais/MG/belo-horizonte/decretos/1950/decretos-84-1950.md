@@ -13,7 +13,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "223d2523434f5a970ee5997774e57d82b218a573a5090786a33dd82e68e941a5"
 sha256_texto: "db842bb953ca6bc2f228e93f9c7f74839f8d02131bb7bafa94b7f367ff4ac7c4"
 baixado_em: "2026-12-22"
-revogada: null
+situacao: "Revogado pela Lei nº 6.882, de 30/6/1995 (art. 30, I)"
+revogada: true
 ---
 
 # Decreto nº 84, de 19 de dezembro de 1950

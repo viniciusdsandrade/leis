@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "d2d271c2b8d31a64b6bb84f3ed4ea2e1f0604b5a62880e838228983c5a933cfe"
 sha256_texto: "16b7a6b466a85506642fb13120ea3478fdd93c50499853691e8c96de9d5468d2"
 baixado_em: "2026-12-08"
-revogada: null
+situacao: "Revogada pela Lei nº 11.352, de 6/4/2022 (art. 1º, DCXLVI)"
+revogada: true
 ---
 
 # Lei nº 3.839, de 14 de agosto de 1984

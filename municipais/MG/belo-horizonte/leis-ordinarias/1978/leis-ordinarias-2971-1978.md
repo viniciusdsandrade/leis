@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "8844336ac29165b3711934199bfa7185ca37f98db3e0ed50ca0cd42b2f574104"
 sha256_texto: "d4231e1092337da9f62df2dfa947cf4e680703accfe4f7ffab3cf5fc56754e1f"
 baixado_em: "2026-12-08"
-revogada: null
+situacao: "Revogada pela Lei nº 11.352 de 06/04/2022 (art. 1º, CDXLV)"
+revogada: true
 ---
 
 # Lei nº 2.971, de 7 de agosto de 1978

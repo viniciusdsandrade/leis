@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "2f4e4c4c996d2bc48df51ddc0527dfd455e008fae5af1ea5186c66dd3e2db3ed"
 sha256_texto: "322bcee196a759c6b4706830c1b0ec956eda1f1994e14e75d1314669aa39bf16"
 baixado_em: "2026-12-07"
-revogada: null
+situacao: "Revogada pela Lei nº 11.318, de 20/10/2021 (art. 7°, III)"
+revogada: true
 ---
 
 # Lei nº 10.059, de 28 de dezembro de 2010

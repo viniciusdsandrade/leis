@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "cadef656594cd6ee9e655886c14f63e84a8a3e05025ec83461838186f1848b1a"
 sha256_texto: "0586cf1f1d3d44d23b0ce9f1802d4604696b7c624b4b5ea4587f0f5483f3a2cc"
 baixado_em: "2026-12-07"
-revogada: null
+situacao: "Revogada pela Lei nº 6.812, de 29/12/1994 (art. 12)"
+revogada: true
 ---
 
 # Lei nº 5.642, de 29 de dezembro de 1989

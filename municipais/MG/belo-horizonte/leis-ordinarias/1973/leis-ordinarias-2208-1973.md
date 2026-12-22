@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "305a5b65cca650dea968bd1d814897b892f94f573763aeaaef02a7c0f5f38207"
 sha256_texto: "822fd43fbc7ca59ab2d5b04facfb7dee183bbbc34d7cad6b5a2fe811129ca216"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 11.352, de 6/4/2022 (art. 1º, CCLIV)"
+revogada: true
 ---
 
 # Lei nº 2.208, de 18 de julho de 1973

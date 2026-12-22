@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "41b9f977a68b21d6f381f1deeda1b8c87ffe28f1eb1b4172ee67c8c0e873985f"
 sha256_texto: "0038f1d9c970a9e653beb4ac6bb31fa7f9e312210b0675246efedc1882daf525"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 11.520, de 16/6/2023, a partir de 15/9/2023 (anexo III, XLIII c/c art. 2º)"
+revogada: true
 ---
 
 # Lei nº 467, de 29 de janeiro de 1955

@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "f1ae45b38279ac08cd9268764e17cc0cba05f30d0c6c207ee1acb603863b99b3"
 sha256_texto: "0890eb0a5c658ea35d3fb430d7b395405c3553bf4ddf855f48e6754a868876a0"
 baixado_em: "2026-12-07"
-revogada: null
+situacao: "Revogada pela Lei nº 11.520, de 16/6/2023, a partir de 15/9/2023 (anexo I, XXVI c/c art. 2º)"
+revogada: true
 ---
 
 # Lei nº 10.178, de 13 de maio de 2011

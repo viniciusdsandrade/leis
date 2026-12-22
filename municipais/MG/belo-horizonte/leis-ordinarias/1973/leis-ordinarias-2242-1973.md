@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "2474dc3bc08297cea5b1c8de7acb1fd8a4c23e80e94aeb7d8b5f997c7d223778"
 sha256_texto: "45dd9324de21d974c6f3d87573caee1bbc7d0bde48a3a95ad0a29598ff1247ae"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 11.520, de 16/6/2023, a partir de 15/9/2023 (anexo IV, CXL, c/c art. 2º)"
+revogada: true
 ---
 
 # Lei nº 2.242, de 9 de novembro de 1973

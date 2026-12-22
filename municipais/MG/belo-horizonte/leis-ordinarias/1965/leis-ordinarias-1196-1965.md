@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "bd0f9e5f4cadfad29884d4d2fb280d441aafed909929c1cb2e50f061e03c87a7"
 sha256_texto: "78928486f795d0477b51b9903ed50ff8cc0133b879a22889c85e46894e63f44a"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 1.263, de 02/08/1966 (art. 3º)"
+revogada: true
 ---
 
 # Lei nº 1.196, de 27 de agosto de 1965

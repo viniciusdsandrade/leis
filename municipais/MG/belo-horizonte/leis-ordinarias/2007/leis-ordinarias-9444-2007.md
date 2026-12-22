@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "7ab279f86149cba3854cdc9f3d36107421221ebc6411599bd7da69bb3f3d2ddd"
 sha256_texto: "88233c64d4fc194ca9e1d85a533ae407f538f51fae6542ba9292528dbcdd82f7"
 baixado_em: "2026-12-07"
-revogada: null
+situacao: "Revogada pela Lei nº 11.352, de 6/4/2022 (art. 1º, MDCXXXVII)"
+revogada: true
 ---
 
 # Lei nº 9.444, de 18 de outubro de 2007

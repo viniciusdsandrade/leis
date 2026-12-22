@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "dc0dff05ef047c374caf0448e951731a8b7b12d40b218c14cb81c87fa02965f7"
 sha256_texto: "cf4cfbce6d9fb0bbfc667f8c5d6670104601a02bf90586a38304c8d4b4c0e2f2"
 baixado_em: "2026-12-08"
-revogada: null
+situacao: "Revogada pela Lei nº 11.352, de 6/4/2022 (art. 1º, DCXCIV)"
+revogada: true
 ---
 
 # Lei nº 4.111, de 12 de junho de 1985

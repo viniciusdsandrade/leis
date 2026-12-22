@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "98cd4c9ed22533658ef1b66dda75242cc38e42cfcbe1cda01b9b5fa6584bc562"
 sha256_texto: "4e9f408630adf9e774d131511829e36a1caa38f72604cccaf716edc1ad90342d"
 baixado_em: "2026-12-07"
-revogada: null
+situacao: "Revogada pela Lei nº 8.616, de 14/7/2003 (art. 333, XLVI)"
+revogada: true
 ---
 
 # Lei nº 6.007, de 22 de novembro de 1991

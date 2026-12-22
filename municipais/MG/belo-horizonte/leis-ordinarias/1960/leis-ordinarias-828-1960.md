@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "a0388a4e2b02e83b6abd2da99af8275d9555c6d3c91aca0f34f6133bae7aae0d"
 sha256_texto: "e435f0fe58ff1bf373b52df1bc56cb0a6c54a77dff5ee17b5525495993879539"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 11.520, de 16/6/2023, a partir de 15/9/2023 (anexo III, CXXXIV c/c art. 2º)"
+revogada: true
 ---
 
 # Lei nº 828, de 4 de junho de 1960

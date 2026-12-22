@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "639dfe822ba4cfc921b2af6d5c1cd28fe5e67d106ce807243e36f9950dcd4315"
 sha256_texto: "47426a128b46307737d19858252638394c3ea8d0395469cc3299bac0abf7e0cd"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 11.520, de 16/6/2023, a partir de 15/9/2023 (anexo IV, CXI, c/c art. 2º)"
+revogada: true
 ---
 
 # Lei nº 1.579, de 18 de novembro de 1968

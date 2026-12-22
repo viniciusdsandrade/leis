@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "12a3787dc73983500ce1c8d064723e280dc738e906bc7d9804bfdf3f6da14598"
 sha256_texto: "44788c3b63fe3cd2afa4d8d747f53126e79e08746c8c3cc0f101ee72eaf026bc"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 6.370, de 12/8/1993 (anexo I, item 570)"
+revogada: true
 ---
 
 # Lei nº 231, de 31 de agosto de 1951

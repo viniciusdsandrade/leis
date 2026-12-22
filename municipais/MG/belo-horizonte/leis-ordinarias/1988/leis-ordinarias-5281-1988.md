@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "35e079ade5fc27884dd321f866f160d5cec88e2018ec9375af6405c8d79d2b10"
 sha256_texto: "1198f05c3a8bd113887586570aa777eb5f1a39c8d932bd5309d3cab875def13a"
 baixado_em: "2026-12-07"
-revogada: null
+situacao: "Revogada pela Lei nº 11.520, de 16/6/2023, a partir de 15/9/2023 (anexo IV, CCXXI c/c art. 2º)"
+revogada: true
 ---
 
 # Lei nº 5.281, de 30 de setembro de 1988

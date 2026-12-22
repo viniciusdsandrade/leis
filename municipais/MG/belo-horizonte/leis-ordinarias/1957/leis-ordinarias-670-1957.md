@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "360b025a4898edee7546862e36e2dd4ca67e577c364511fb3faf42b4d4ff087d"
 sha256_texto: "5a25cd53620a55c905b0e5447cdcd1ca47a3eb16a6a2ce30381253de7aace3da"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 12.016, de 21/5/2026, a partir de 19/8/2026 (art. 3º com vigência no art. 4º)"
+revogada: true
 ---
 
 # Lei nº 670, de 6 de dezembro de 1957

@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "cb1ba7cab1cd27d749f545114b7311a0b4f6c1f31862384da1b6bf75bc22007e"
 sha256_texto: "67cfa4c1cb8ff2db5bc9987a444e4a8472733257ff197f51f513cbcd12f7d864"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 11.520, de 16/6/2023, a partir de 15/9/2023 (anexo III, CI c/c art. 2º)"
+revogada: true
 ---
 
 # Lei nº 678, de 23 de dezembro de 1957

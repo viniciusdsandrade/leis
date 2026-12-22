@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "cd231eac4053f5eafa667e575ef2f6ba503026bdca23769fec0fe9814e290eeb"
 sha256_texto: "843346c85d93ac0223406f3046e4c7fb43549e4b5a36bb5aa033f066caa2355f"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 11.520, de 16/6/2023, a partir de 15/9/2023 (anexo III, CXXVII c/c art. 2º)"
+revogada: true
 ---
 
 # Lei nº 795, de 31 de outubro de 1959

@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "74959145ffd6713b3ac6b54bdaf43a3ddc4125189ac7e119f6024d78f4e60523"
 sha256_texto: "286de55b03e07c0af10633f5bb11f26f667c8a00ec16bd7945c27922006ecca0"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 11.352 de 06/04/2022 (art. 1º, CCCLXXVII)"
+revogada: true
 ---
 
 # Lei nº 2.643, de 10 de agosto de 1976

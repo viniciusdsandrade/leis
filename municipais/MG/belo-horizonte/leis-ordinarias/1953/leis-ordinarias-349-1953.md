@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "806c11fead06d04c5a25ed12f024fd9db85db8802c4582e0b97784e9598844d0"
 sha256_texto: "e3bbf55ce89ca0c6d6f8c133255cbc86573fb27792f7c9b8123d04ef1db3ac42"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 11.520, de 16/6/2023, a partir de 15/9/2023 (anexo III, IX c/c art. 2º)"
+revogada: true
 ---
 
 # Lei nº 349, de 31 de outubro de 1953

@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "a3d9ff49562e8e2d72c35788d18e92461b0dfc9bd90d23c26d077f922354e383"
 sha256_texto: "bf9170d53a37f4bc37a97bb1ac06b6e156995ad17a8246d28f718676ac6af357"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 5.913, de 21/06/1991 (art. 8º)"
+revogada: true
 ---
 
 # Lei nº 1.536, de 24 de setembro de 1968

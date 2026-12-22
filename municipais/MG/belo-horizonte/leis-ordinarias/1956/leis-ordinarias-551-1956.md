@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "745f0d720dc6a0f69e91a7d28a90636ee13d3be3cddbc801e5a36fdbdfbc619b"
 sha256_texto: "32ae035ee98dd596cfc3f5eb1870135aad95c5a308c5a52fd4fe5691ae64252c"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 11.520, de 16/6/2023, a partir de 15/9/2023 (anexo III, LXIV c/c art. 2º)"
+revogada: true
 ---
 
 # Lei nº 551, de 27 de julho de 1956

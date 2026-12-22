@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "116a225990a31dc3e9604123eaf180d1925da7ceff83cd7aeb70ecaa28a1a028"
 sha256_texto: "43cafb2b334df2d635eaab762b9873586093e2a9e2bc50f0677bd91e896ea113"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 11.352 de 06/04/2022 (art. 1º, CCCXV)"
+revogada: true
 ---
 
 # Lei nº 2.418, de 8 de janeiro de 1975

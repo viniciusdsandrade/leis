@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "eff2acb983c999f2b9632a8fd04d925d7a2cf852c84941b2c66ffd00b82dc0a5"
 sha256_texto: "59863292e060825104ea696171065504c7d8f70fa22a83e55ad0992cd6648141"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Resolução nº 1.480, de 1º/10/1993 (§ 1º do art. 10)"
+revogada: true
 ---
 
 # Lei nº 1.063, de 10 de dezembro de 1963

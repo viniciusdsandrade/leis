@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "07f72e46ae7d4b5d40acc2898068e94e97d2575663c6640ee02f274bea5a7a6a"
 sha256_texto: "575c7061b436974bc21aca41c094261389f0fa3db2977c982ee1fcf7861e210a"
 baixado_em: "2026-12-07"
-revogada: null
+situacao: "Revogada pela Lei nº 11.520, de 16/6/2023, a partir de 15/9/2023 (anexo IV, CCLIX c/c art. 2º)"
+revogada: true
 ---
 
 # Lei nº 6.329, de 19 de fevereiro de 1993

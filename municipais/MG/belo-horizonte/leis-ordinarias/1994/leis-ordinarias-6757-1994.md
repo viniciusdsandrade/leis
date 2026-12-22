@@ -16,7 +16,8 @@ sha256_texto: "fc1d933557eca13f88edb9993eec9a42aea41a70abad03d04562835815a4abb6"
 baixado_em: "2026-12-07"
 data_na_epigrafe_da_fonte: "1994-11-27"
 observacao_data: "Data do fecho do texto e da ficha do SIL; a epígrafe traz 27 de novembro de 1994."
-revogada: null
+situacao: "Revogada pela Lei nº 11.520, de 16/6/2023, a partir de 15/9/2023 (anexo IV, CCLXXVIII c/c art. 2º)"
+revogada: true
 ---
 
 # Lei nº 6.757, de 24 de novembro de 1994

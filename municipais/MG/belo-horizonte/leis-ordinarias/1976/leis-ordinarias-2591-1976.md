@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "0be69f59db58d70275a51182b3b8ece2970c63472bbf475b5a035fa56c9f58e9"
 sha256_texto: "90cdfbc3abcc5f2164bcdfeadf3b9f1060bda48cce57a26074f89b56b399f0fe"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 11.352 de 06/04/2022 (art. 1º, CCCLVII)"
+revogada: true
 ---
 
 # Lei nº 2.591, de 18 de maio de 1976

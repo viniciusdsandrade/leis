@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "4aa6c2d78afde51a82da68d50abc620502e256db8114eeb6116dc325a34dc9d2"
 sha256_texto: "e29e6d8b2d059f8600505d87fdf4a54f81d28331064254757567a39222fe7d6c"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 11.520, de 16/6/2023, a partir de 15/9/2023 (anexo III, CXXXI c/c art. 2º)"
+revogada: true
 ---
 
 # Lei nº 801, de 13 de novembro de 1959

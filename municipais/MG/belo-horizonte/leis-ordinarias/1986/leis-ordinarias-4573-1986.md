@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "5176d01703617170cffadd70ed4e8a5118326448c94961b6a79a8fa65d8c92c1"
 sha256_texto: "de08af2ca2ffd3871b314f1f0986449cc2bb44d8a5ebcca7433387b021d5595c"
 baixado_em: "2026-12-07"
-revogada: null
+situacao: "Revogada pela Lei nº 11.352, de 6/4/2022 (art. 1º, DCCXCVIII)"
+revogada: true
 ---
 
 # Lei nº 4.573, de 15 de outubro de 1986

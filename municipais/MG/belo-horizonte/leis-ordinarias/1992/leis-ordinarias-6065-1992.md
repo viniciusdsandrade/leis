@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "fbcdce36392bdd449f42d1347408ba796481d83ff55de613a8f7615ef34d45df"
 sha256_texto: "9d7b261a1b7d41d342a814ef18706ef5e27d00f1a96cf35b10767ccd42cc68ee"
 baixado_em: "2026-12-07"
-revogada: null
+situacao: "Revogada pela Lei nº 11.293, de 13 de maio de 2021 (art. 12, I)"
+revogada: true
 ---
 
 # Lei nº 6.065, de 9 de janeiro de 1992

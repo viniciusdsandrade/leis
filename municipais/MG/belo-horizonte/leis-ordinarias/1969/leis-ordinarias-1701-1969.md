@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "b77f6b9041ea28cb28b93a64d930168728b8803a720afd1e45bdc8aa20fb4e39"
 sha256_texto: "f775792173192c7d091b734dd8ffc2e20c9169da9cb0c00b86eaa64fd7ecd0fd"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Resolução nº 1.480, de 1º/10/1993 (§ 1º do art. 10)"
+revogada: true
 ---
 
 # Lei nº 1.701, de 7 de julho de 1969

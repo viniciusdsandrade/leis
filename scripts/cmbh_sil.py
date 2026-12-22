@@ -1354,9 +1354,75 @@ def materializar_numeradas(especie, ano_min=2024, ano_max=2026, teto=500, teto_d
     return ritmo
 
 
+# A Câmara anota no alto do texto a norma que perdeu o vigor inteira: "REVOGADA PELA LEI Nº 11.181, DE 8/8/2019 (ART. 408, IV)". Às vezes a nota
+# vem na mesma linha da epígrafe e da ementa.
+NOTA_DE_REVOGACAO = re.compile(
+    r"(?:(?:LEI|DECRETO|RESOLUÇÃO) )?(?P<ato>REVOGAD[AO]|TORNAD[AO] SEM EFEITO),?(?: A PARTIR DE [\dº°/]+,?)? [PD]EL[AO]S? (?:LEI|LES|DECRETO|RESOLU)", re.I)
+INICIO_DO_TEXTO = re.compile(r"(?:art(?:igo)?\b|§|cap[ií]tulo\b|t[ií]tulo [IVX]|considerando)", re.I)
+EM_MINUSCULAS = {"LEI": "Lei", "LEIS": "Leis", "LESI": "Leis", "DECRETO": "Decreto", "DECRETOS": "Decretos", "RESOLUÇÃO": "Resolução", "DELO": "pelo",
+                 "COMPLEMENTAR": "Complementar"}
+
+
+def _nota_em_frase(nota):
+    """"REVOGADA PELA LEI Nº 11.181, DE 8/8/2019 (ART. 408, IV)" -> "Revogada pela Lei nº 11.181, de 8/8/2019 (art. 408, IV)"."""
+    def palavra(m):
+        p = m.group()
+        if p.upper() in EM_MINUSCULAS:
+            return EM_MINUSCULAS[p.upper()]
+        return p if re.fullmatch(r"[IVXLCDM]+(?:-[A-Z])?", p) and p != "C" else p.lower()
+    frase = re.sub(r"[^\W\d_ºª]+(?:-[A-Z]\b)?", palavra, nota)
+    frase = re.sub(r"^(?:Lei|Decreto|Resolução) (?=revogad)", "", frase)
+    return frase[:1].upper() + frase[1:]
+
+
+def situacao_da_nota(corpo, hoje):
+    """A situação que a nota da Câmara no alto do texto dá à norma, ou None. A revogação com ressalva ("EXCETO O ART. 109") é parcial, e a que
+    só vale "A PARTIR DE" uma data depois de `hoje` (AAAA-MM-DD) ainda não vale. A norma repristinada voltou a valer, e a revogação feita por
+    lei "declarada inconstitucional", como anota a Câmara, não tira o vigor: as duas ficam ditas, sem começar por "Revogada"."""
+    notas, derrubadas = [], {}
+    for bloco in corpo.split("\n\n")[:10]:
+        linha = re.sub(r"\s+", " ", re.sub(r"[*_#~\\]+", "", bloco)).strip(" -–")
+        if INICIO_DO_TEXTO.match(linha):
+            break
+        if re.match(r"repristinad[ao] pel", linha, re.I):
+            return _nota_em_frase(linha.rstrip(" .,;"))
+        lei = re.match(r"(?:lei|decreto) n\S* ?([\d.]+)\S* (declarad[ao] inconstitucional.*)", linha, re.I)
+        if lei:
+            derrubadas[lei[1].replace(".", "")] = lei[2].rstrip(" .,;")
+            continue
+        nota = NOTA_DE_REVOGACAO.match(linha)
+        if not nota and re.match(r"(?:LEI|DECRETO) N", linha):
+            nota = re.search(r"\bREVOGAD[AO] PEL[AO]S? (?:LEI|DECRETO|RESOLU)", linha)
+        if not nota:
+            continue
+        frase = linha[nota.start():]
+        fecho = re.match(r"[^()]*\([^()]*\)(?: E [^()]*\([^()]*\))?", frase, re.I)
+        frase = (fecho.group() if fecho else frase).rstrip(" .,;")
+        desde = re.search(r"A PARTIR DE (\d{1,2})[º°]?/(\d{1,2})[º°]?/(\d{2,4})", frase, re.I)
+        if desde:
+            dia, mes, ano = desde.groups()
+            if f"{int(ano) + (2000 if len(ano) == 2 else 0)}-{int(mes):02d}-{int(dia):02d}" > hoje:
+                continue
+        notas.append(_nota_em_frase(frase))
+    valem = [n for n in notas if not any(numero in derrubadas for numero in re.findall(r"\d+", n.split("(")[0].replace(".", ""))[:1])]
+    if not valem:
+        if not notas:
+            return None
+        numero = re.search(r"\d[\d.]*", notas[0]).group().rstrip(".").replace(".", "")
+        return re.sub(r"^Revogad[ao]", "Revogação", notas[0]) + ", ato " + re.sub(r"^declarad[ao]", "declarado", derrubadas[numero])
+    frase = valem[0]
+    return re.sub(r"^Revogad", "Parcialmente revogad", frase) if re.search(r"\b(?:exceto|salvo|ressalvad)", frase) else frase
+
+
+def cabecalho_de_vigencia(corpo, hoje):
+    situacao = situacao_da_nota(corpo, hoje)
+    return (["situacao: " + yaml_str(situacao)] if situacao else []) + [
+        "revogada: true" if situacao and situacao.startswith("Revogad") else "revogada: null"]
+
+
 def gravar_md(destino, meta, corpo):
     texto = "\n".join(["---"] + [k + ": " + yaml_str(v) for k, v in meta.items()]
-                      + ["revogada: null", "---", "", "# " + meta["titulo"], "", corpo, ""])
+                      + cabecalho_de_vigencia(corpo, meta["baixado_em"]) + ["---", "", "# " + meta["titulo"], "", corpo, ""])
     destino.parent.mkdir(parents=True, exist_ok=True)
     with destino.open("x") as f:
         f.write(texto)

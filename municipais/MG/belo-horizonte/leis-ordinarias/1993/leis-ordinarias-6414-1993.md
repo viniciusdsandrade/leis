@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "489e5c6709563790b72b277b4771c225726a401f9c3f9f8a8adfd1c3338dfd92"
 sha256_texto: "a9c2512dee707b19c17276ec9790e09c7da7d77dc8157e9ae31b45a8b2d4c80e"
 baixado_em: "2026-12-07"
-revogada: null
+situacao: "Revogada pela Lei nº 11.352, de 6/4/2022 (art. 1º, MCCXXXVII)"
+revogada: true
 ---
 
 # Lei nº 6.414, de 26 de outubro de 1993

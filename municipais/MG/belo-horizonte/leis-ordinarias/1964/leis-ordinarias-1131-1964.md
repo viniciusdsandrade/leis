@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "63348816e4f6feea6c5d83b6d2ff42b92d1753ad2097f6d5803b8e71742ddca3"
 sha256_texto: "89603258bbb8368da503ebea23b77be83717ceefa629f1b99b101735ff946466"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 11.352, de 6/4/2022 (art. 1º, XXX)"
+revogada: true
 ---
 
 # Lei nº 1.131, de 28 de agosto de 1964

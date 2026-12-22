@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "dfbca8f5e9b63cbbaaa9135e80b0f725a2cb3e503dc4f816bc3cb6bfdc696963"
 sha256_texto: "686a0eab6dcb039530563a4ec7da76ee5126f2493a2222a2cb882e5f1b7c1500"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 11.352, de 6/4/2022 (art. 1º, IX)"
+revogada: true
 ---
 
 # Lei nº 896, de 27 de outubro de 1961

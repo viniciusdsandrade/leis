@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "d3fa62281951a786214558fb8ba864acdce6781cbf8232c8754d6496e8191567"
 sha256_texto: "47089404efbe8f1bcbc27cb74ed4befa77dc1d87a9698fb40b49630152ec64d4"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 11.520, de 16/6/2023, a partir de 15/9/2023 (anexo IV, X c/c art. 2º)"
+revogada: true
 ---
 
 # Lei nº 395, de 19 de agosto de 1954

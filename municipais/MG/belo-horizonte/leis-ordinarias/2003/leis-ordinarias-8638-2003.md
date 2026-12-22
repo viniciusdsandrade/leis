@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "5ad05acbe1c79f10e40ca94eca4b83a2cc7f0b50d465b1a3969dd92fe24517d1"
 sha256_texto: "298323620305aa35223c11d1d4aa9a6f92c18e515781d2acc55806e207f2d99b"
 baixado_em: "2026-12-07"
-revogada: null
+situacao: "Revogada pela Lei nº 11.397, de 30/8/2022, a partir de 29/11/2022 (art. 106, CIII)"
+revogada: true
 ---
 
 # Lei nº 8.638, de 12 de setembro de 2003

@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "cf1ebf8f0c0f67d33fb82386b1d05116348f22d6fb6bbbdb9d1b9c5f46a65693"
 sha256_texto: "eefdd621468ffa806682540dbb58fbd87cfa912bb78688af3d6aa6587491d05e"
 baixado_em: "2026-12-07"
-revogada: null
+situacao: "Revogada pela Lei nº 6.352, de 15/7/1993 (art. 93, II)"
+revogada: true
 ---
 
 # Lei nº 5.555, de 30 de março de 1989

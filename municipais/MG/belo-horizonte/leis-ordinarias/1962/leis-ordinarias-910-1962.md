@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "d75f17f89cd51e3a4329c8a25fb13434db0683435ac94140c6f882f1712b20eb"
 sha256_texto: "503671ad09af7c0a21ec7f490522f6eb425420f9b9f54a2298bc4883b22d9073"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Resolução nº 1.480, de 1º/10/1993 (§ 1º do art. 10)"
+revogada: true
 ---
 
 # Lei nº 910, de 2 de fevereiro de 1962

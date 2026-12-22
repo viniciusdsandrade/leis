@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "b6448439e7445ec883283071c431ee99c7634237522df549ea9ea80d4bbbbb23"
 sha256_texto: "7baece2ccb868f216c93eb02af4b4390176672e8e11ac4a0138a8bf5b3cf8fb7"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 11.520, de 16/6/2023, a partir de 15/9/2023 (anexo IV, XC c/c art. 2º)"
+revogada: true
 ---
 
 # Lei nº 1.136, de 11 de setembro de 1964

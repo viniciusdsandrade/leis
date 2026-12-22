@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "7761708d53f83c8f89f7c13f5b05dddbdc7ce7e54d7b4ce4388f946aabd8b93d"
 sha256_texto: "14c5f72164b0461f3025725fded300db8a1cbedb5537bcc8a685c8f6161c2607"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 6.370, de 12/8/1993 (anexo I, item 426)"
+revogada: true
 ---
 
 # Lei nº 75, de 18 de março de 1949

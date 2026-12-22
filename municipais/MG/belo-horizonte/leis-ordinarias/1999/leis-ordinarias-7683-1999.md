@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "6f68b6113784faaeda013de1824d9ff649408e98f6f04cb9e5066abd415ce9e5"
 sha256_texto: "8f0564831faba6d36b8283befaf653dfd6c0f121c78c5057910e03f70e818d93"
 baixado_em: "2026-12-07"
-revogada: null
+situacao: "Revogada pela Lei nº 7.842, de 18/10/1999 (art. 2º)"
+revogada: true
 ---
 
 # Lei nº 7.683, de 20 de abril de 1999

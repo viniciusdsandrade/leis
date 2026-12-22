@@ -15,7 +15,8 @@ sha256_texto: "860fe8709dbf64cfe37ce70e377ea38cf040201889b0446f5d2923c34874d733"
 baixado_em: "2026-12-07"
 data_no_cadastro: "1995-04-10"
 observacao_data: "Data da epígrafe e do fecho do texto, que cabe na sequência dos números; a ficha do SIL traz outra."
-revogada: null
+situacao: "Revogada pela Lei nº 8.616, de 14/7/2003 (art. 333, LVIII)"
+revogada: true
 ---
 
 # Lei nº 6.837, de 21 de fevereiro de 1995

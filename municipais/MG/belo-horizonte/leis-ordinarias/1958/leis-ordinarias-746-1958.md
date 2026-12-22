@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "38e2b8a8e57812f5666d8279881b88a919930d7653395c0b3921d87e0abf7fab"
 sha256_texto: "95aa5689693ee3e0b9b73112f4e89fb7ed58b986da0c8905885b013134da6e69"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 11.520, de 16/6/2023, a partir de 15/9/2023 (anexo III, CXVIII c/c art. 2º)"
+revogada: true
 ---
 
 # Lei nº 746, de 9 de dezembro de 1958

@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "c83285240eac07484c6880e0e36c27bb394147ac5850d574b01f41fcce80e3cf"
 sha256_texto: "899b4a6f50e7cb03f7cef296225050ddfb018e6642d10fe0556ea1c1b449d34b"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 11.520, de 16/6/2023, a partir de 15/9/2023 (anexo III, CCLXXXVIII c/c art. 2º)"
+revogada: true
 ---
 
 # Lei nº 1.889, de 5 de novembro de 1970

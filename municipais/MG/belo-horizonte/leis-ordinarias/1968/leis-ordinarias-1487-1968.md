@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "07bfccaccd309aa68455e37e16c748a358d48cf6b2f871ac0c154b93986146a6"
 sha256_texto: "444cc05afa3adf67f45441a2c8b22def7497a78c316acea3a9fa9641db7a350c"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 11.520, de 16/6/2023, a partir de 15/9/2023 (anexo IV, CX, c/c art. 2º)"
+revogada: true
 ---
 
 # Lei nº 1.487, de 7 de maio de 1968

@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "a9bb0f22d2adf663dbcc3ac22656b06c56e720f676e16b0eb59adf1d628b3052"
 sha256_texto: "bda8f329f8e1ebd866d2a98c9f70b50e70a5216ebf2415116241e34f7d4c8f6a"
 baixado_em: "2026-12-07"
-revogada: null
+situacao: "Revogada pela Lei nº 11.154, de 9/1/2019 (art. 29)"
+revogada: true
 ---
 
 # Lei nº 10.497, de 26 de junho de 2012

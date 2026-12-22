@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "5add8f40db5424e10fc8802eb00891a80296084d68a5bbc993649b31a7545e65"
 sha256_texto: "533352234a051a03a7830b24f61037288b0b00c7cff5296421ecf06f3de35667"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Resolução nº 1.480, de 1º/10/1993 (§ 1º do art. 10)"
+revogada: true
 ---
 
 # Lei nº 1.639, de 15 de abril de 1969

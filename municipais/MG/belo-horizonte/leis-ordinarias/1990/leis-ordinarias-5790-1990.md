@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "c7fbea60ad3cb8d0f156156cd3ea339b81ee9e42733683aaad46106318ad72aa"
 sha256_texto: "8ece5cb5bf10e0579a5c334ca22066e35e30627a4cf4e14cd8e2e4fcd1c5fc7d"
 baixado_em: "2026-12-07"
-revogada: null
+situacao: "Revogada pela Lei nº 11.352, de 6/4/2022 (art. 1º, MLXV)"
+revogada: true
 ---
 
 # Lei nº 5.790, de 20 de setembro de 1990

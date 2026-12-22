@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "b4c79be6964e0ed07075d0c203aad315e48f534cea6ee19b35a6d1347739bb77"
 sha256_texto: "2f3434c10028e622bcd782e9f6898ca433c3a99d62afd37c0bc6dc8fbc03a31a"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 11.520, de 16/6/2023, a partir de 15/9/2023 (anexo III, CCXX c/c art. 2º)"
+revogada: true
 ---
 
 # Lei nº 1.312, de 4 de janeiro de 1967

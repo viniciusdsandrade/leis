@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "30c31d3b8e879a045f7ff14f50a2e78bf458def049db8dfb1401c7c9698baac9"
 sha256_texto: "522d2324ff6a8f7282ab61ccb0175fcc403cb5bba0d8681fa6487d0301ab4065"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 6.290, de 23/12/1992 (art. 25, I)"
+revogada: true
 ---
 
 # Lei nº 2.220, de 27 de agosto de 1973

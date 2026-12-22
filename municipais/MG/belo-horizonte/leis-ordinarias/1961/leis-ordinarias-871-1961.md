@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "834160b079730864f2680d59b9275bc1d50fc04ef0138716949bcf45c4ece62f"
 sha256_texto: "426ecf57351f0ac55ba08c8ffe106960dd889ef4f1fd65257a5e9a824e3fb328"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 11.520, de 16/6/2023, a partir de 15/9/2023 (anexo III, CXLIII c/c art. 2º)"
+revogada: true
 ---
 
 # Lei nº 871, de 4 de maio de 1961

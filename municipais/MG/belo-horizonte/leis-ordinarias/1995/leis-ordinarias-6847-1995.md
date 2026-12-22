@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "a8cdcceb4563fe56335d5d18ed5c3964221526ac9a5fc80a1c66984e306bca7c"
 sha256_texto: "8bf0203cc7cd00b57fe4b2809f7f9e778330494ed3dd28e6b9427dab9d010ea3"
 baixado_em: "2026-12-07"
-revogada: null
+situacao: "Revogada pela Lei nº 11.520, de 16/6/2023, a partir de 15/9/2023 (anexo IV, CCLXXXIV c/c art. 2º)"
+revogada: true
 ---
 
 # Lei nº 6.847, de 13 de março de 1995

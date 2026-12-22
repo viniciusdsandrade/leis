@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "eaeab309909fc38d25ac5a75de075586c57f24284b1cbecf0da40113420b6b22"
 sha256_texto: "78f8cd1e4deccf8d9c348f03dc3a2fc4f50d8e886c33c186f309f415fd461ac9"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 11.520, de 16/6/2023, a partir de 15/9/2023 (anexo III, CXXVIII c/c art. 2º)"
+revogada: true
 ---
 
 # Lei nº 796, de 31 de outubro de 1959

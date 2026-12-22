@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "a05a4587b98e6dfed288f17d476483bde9023d924998037042a294332c4b0b52"
 sha256_texto: "3df2e245c7ddacf0897a9654c4f26aefab62042adae2206e883569b7970dc719"
 baixado_em: "2026-12-07"
-revogada: null
+situacao: "Revogada pela Lei nº 6.882, de 30/6/1995 (art. 30, XLIII)"
+revogada: true
 ---
 
 # Lei nº 5.874, de 25 de março de 1991

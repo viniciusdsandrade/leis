@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "3e8fbf5bfbd116b43e26eff283879304655b65abc479dbdb35714bd94860c1b0"
 sha256_texto: "ee0bd7a9d2bed28ab2252c4bdf74881cf4ed71db0e20432bf504e3b4b1f7e7f4"
 baixado_em: "2026-12-08"
-revogada: null
+situacao: "Revogada pela Lei nº 11.352 de 06/04/2022 (art. 1º, DIX)"
+revogada: true
 ---
 
 # Lei nº 3.307, de 16 de fevereiro de 1981

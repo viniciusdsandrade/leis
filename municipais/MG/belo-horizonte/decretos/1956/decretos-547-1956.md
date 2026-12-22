@@ -13,7 +13,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "07e5575a71dc6593f0f1f2e483dfed43071f259f29d0770b5c4fe40001fe5e96"
 sha256_texto: "9770cf99ec0b5d3a23aad5ec9db96f9b82e66638e4ee77f7e50dbcf1f8635270"
 baixado_em: "2026-12-22"
-revogada: null
+situacao: "Revogado pelo Decreto n° 742, de 18/12/1958 (art. 2º)"
+revogada: true
 ---
 
 # Decreto nº 547, de 26 de dezembro de 1956

@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "20ca87b4b88c5f5ee4c01b883a4b198b5151bc2b24665ef5d32611c16ceebb77"
 sha256_texto: "00f52cdb3eaa7a08302d11a0707eb64a88aa392ff09c42c616e8a558fcf0b5e8"
 baixado_em: "2026-12-07"
-revogada: null
+situacao: "Revogada pela Lei nº 9.691, de 19/1/2009 (art. 61, XV)"
+revogada: true
 ---
 
 # Lei nº 9.077, de 18 de janeiro de 2005

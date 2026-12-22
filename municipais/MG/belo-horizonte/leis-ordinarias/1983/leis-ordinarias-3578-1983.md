@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "4a121269e5205ffd3a1ae4b74a9999ae39136c88352b7d4b478ea6e81cf51af3"
 sha256_texto: "28a9c77490677fccef126af8ebe083c5b6fb6681faba05ee3310d3fa398be8e4"
 baixado_em: "2026-12-08"
-revogada: null
+situacao: "Revogada pela Lei nº 12.016, de 21/5/2026, a partir de 19/8/2026 (art. 3º com vigência no art. 4º)"
+revogada: true
 ---
 
 # Lei nº 3.578, de 25 de julho de 1983

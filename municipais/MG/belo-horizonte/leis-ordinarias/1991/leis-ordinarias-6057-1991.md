@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "b1fc7973c68b6c3f7ad771a78ad2c55291b12ef4db81eaa208aca6c3cb62814c"
 sha256_texto: "788c6cf89e151988e7af2844b7e542be18d655a1ed3ec458230a47b161fbf501"
 baixado_em: "2026-12-07"
-revogada: null
+situacao: "Revogada pela Lei nº 11.352, de 6/4/2022 (art. 1º, MCXXX)"
+revogada: true
 ---
 
 # Lei nº 6.057, de 30 de dezembro de 1991

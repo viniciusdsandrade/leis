@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "66f048eb167f3270c85036f93224420c9666b7643dcd23f549935d6bc3f73f59"
 sha256_texto: "fd1dee589e3a8a40ab0b811c18fc583f9bca33c8d076717c5ddaff5e39c9d529"
 baixado_em: "2026-12-07"
-revogada: null
+situacao: "Revogada pela Lei nº 11.352, de 6/4/2022 (art. 1º, MXCI)"
+revogada: true
 ---
 
 # Lei nº 5.887, de 22 de abril de 1991

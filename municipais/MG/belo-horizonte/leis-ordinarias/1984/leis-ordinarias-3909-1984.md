@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "153d2142578ded0647f078738d489c35d3d8d2fc4ce8abd1efddf8fad25525a0"
 sha256_texto: "57d6bec06ffb741db11dc5b0f9d1cf01007e6070681cb28e85fb5c9b8b499d3e"
 baixado_em: "2026-12-08"
-revogada: null
+situacao: "Revogada pela Lei nº 11.520, de 16/6/2023, a partir de 15/9/2023 (anexo II, LIX c/c art. 2º)"
+revogada: true
 ---
 
 # Lei nº 3.909, de 7 de dezembro de 1984

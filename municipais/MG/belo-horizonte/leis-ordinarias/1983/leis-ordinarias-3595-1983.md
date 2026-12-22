@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "1645bb188c12d2ecd2e6f2594340066b3d75987534c23cb8f74daf5bc8fa852c"
 sha256_texto: "ddb7103529d4273d3d526170dfc170890a37031d699dcdd9031b97814c113dfe"
 baixado_em: "2026-12-08"
-revogada: null
+situacao: "Revogada pela Lei nº 11.520, de 16/6/2023, a partir de 15/9/2023 (anexo IV, CLXXV, c/c art. 2º)"
+revogada: true
 ---
 
 # Lei nº 3.595, de 16 de setembro de 1983

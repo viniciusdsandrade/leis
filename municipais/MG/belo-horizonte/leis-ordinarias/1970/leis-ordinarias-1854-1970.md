@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "fbdb232911e428c285e527fe47b409b8332b75324ba795bd5944abd200ad93f0"
 sha256_texto: "263796c4f83103d5e099de7be8e5cf60cfb13319596a1a7acafec1d60c17ce96"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 11.352, de 6/4/2022 (art. 1º, CLIII)"
+revogada: true
 ---
 
 # Lei nº 1.854, de 28 de agosto de 1970

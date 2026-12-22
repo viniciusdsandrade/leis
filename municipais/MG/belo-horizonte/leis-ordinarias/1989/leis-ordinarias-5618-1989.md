@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "614e84744d654bbcfff0c72068719f0bac921c2d83aa53fdf7a38f4ef93bb2cb"
 sha256_texto: "a80d6f25dab8dceee3021a0633d42b56977333d95ebc743f20725162a2215c70"
 baixado_em: "2026-12-07"
-revogada: null
+situacao: "Revogada pela Lei nº 11.520, de 16/6/2023, a partir de 15/9/2023 (anexo III, CCCLIX c/c art. 2º)"
+revogada: true
 ---
 
 # Lei nº 5.618, de 20 de outubro de 1989

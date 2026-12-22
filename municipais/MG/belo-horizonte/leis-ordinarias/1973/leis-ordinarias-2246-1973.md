@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "d321ee88ab318a23a431fcfacdea3fd1e98781f7f5aa7ed5c0ae77c203f133d8"
 sha256_texto: "75d40000ec6bda607193f3eba95f28cbe170c2e00d0591445cc9a9e5fbce1998"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 11.520, de 16/6/2023, a partir de 15/9/2023 (anexo II, XLV c/c art. 2º)"
+revogada: true
 ---
 
 # Lei nº 2.246, de 19 de novembro de 1973

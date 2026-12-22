@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "958276e8c20577450096b4ef7596f4cf1049979383a219a1d078439ba1b45add"
 sha256_texto: "6bb9fd984e94d6124e348385c7a7d3e4c5fb5bbe176b694e39504b05b4393759"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 6.370, de 12/8/1993 (anexo I, item 577)"
+revogada: true
 ---
 
 # Lei nº 238, de 15 de outubro de 1951

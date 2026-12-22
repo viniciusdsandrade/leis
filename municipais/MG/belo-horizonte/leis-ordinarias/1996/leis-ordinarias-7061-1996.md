@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "f18115ef3b52e41da701079741fb1e5c041716728e54b2123007045399aaf31a"
 sha256_texto: "b0e4caae6f1e8fe46c409d826fc0263c89db912a4528027b4a6139da44890a8f"
 baixado_em: "2026-12-07"
-revogada: null
+situacao: "Revogada pela Lei nº 11.397, de 30/8/2022, a partir de 29/11/2022 (art. 106, XLIX)"
+revogada: true
 ---
 
 # Lei nº 7.061, de 29 de março de 1996

@@ -16,7 +16,8 @@ baixado_em: "2026-12-07"
 imagens_nao_transcritas: "1 imagem no .doc da fonte, sem transcrição neste arquivo e com a marca [imagem não transcrita] no lugar: a tabela de limites de ruído por zona e horário"
 data_no_cadastro: "2007-04-26"
 observacao_data: "Data da epígrafe e do fecho do texto, que cabe na sequência dos números; a ficha do SIL traz outra."
-revogada: null
+situacao: "Revogada pela Lei nº 9.505, de 23/1/2008 (art. 25)"
+revogada: true
 ---
 
 # Lei nº 9.341, de 22 de fevereiro de 2007

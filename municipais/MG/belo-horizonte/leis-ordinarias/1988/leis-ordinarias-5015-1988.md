@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "f43364f8947cfff067651a9f6d0c0efd8b6745b6168476327f85954df5dcac49"
 sha256_texto: "86794329765415da271687fa4b79d1a38fa76dbf32b152dbd21f4c68da149c10"
 baixado_em: "2026-12-07"
-revogada: null
+situacao: "Revogada pela Lei nº 7.131, de 24/6/1996 (art. 25, IX)"
+revogada: true
 ---
 
 # Lei nº 5.015, de 3 de março de 1988

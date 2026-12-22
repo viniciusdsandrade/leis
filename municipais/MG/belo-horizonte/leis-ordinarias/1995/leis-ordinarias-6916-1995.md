@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "87f9cc3cbe6542c7b20212d1e7645074b2a244415fa5c708bbf8e793511cc264"
 sha256_texto: "701be3d70697beddc26603d25ff2e8ebb2bf827c7950cbd89af4b65670a054a7"
 baixado_em: "2026-12-07"
-revogada: null
+situacao: "Revogada pela Lei nº 9.691, de 19/1/2009 (art. 61, IV)"
+revogada: true
 ---
 
 # Lei nº 6.916, de 1 de agosto de 1995

@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "3f58dfc15719b87be996587c6a35b9efb381a6dde3bd1eeb08c621a994c51c3b"
 sha256_texto: "af4133567118bd5388f0529015cc372dd672fb67c4d9fdc145ae1fc1c5907216"
 baixado_em: "2026-12-08"
-revogada: null
+situacao: "Revogada pela Lei nº 11.520, de 16/6/2023, a partir de 15/9/2023 (anexo IV, CLXXXIII, c/c art. 2º)"
+revogada: true
 ---
 
 # Lei nº 3.923, de 21 de dezembro de 1984

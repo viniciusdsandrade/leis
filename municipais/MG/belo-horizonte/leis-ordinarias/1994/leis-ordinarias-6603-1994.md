@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "7c8a60bd73906023f4036a6807e3cf9adfc96a47995df572bff82e5c06a71766"
 sha256_texto: "a0d52e95a29fe3df720f28fa59215bc659964c28c2bd29c1a52e4e269089c854"
 baixado_em: "2026-12-07"
-revogada: null
+situacao: "Revogada pela Lei nº 11.352, de 6/4/2022 (art. 1º, MCCLXXXV)"
+revogada: true
 ---
 
 # Lei nº 6.603, de 18 de abril de 1994

@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "8b53c17a8087e6e195d2efd860655266013d077708aba3b2b32498fbf6da7f8d"
 sha256_texto: "3a427b1b24d97a04abf316eef7b31c1ddfc0ed5bed80fc7907d951cf91c5a3fa"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 11.520, de 16/6/2023, a partir de 15/9/2023 (anexo IV, XCIV c/c art. 2º)"
+revogada: true
 ---
 
 # Lei nº 1.216, de 31 de dezembro de 1965

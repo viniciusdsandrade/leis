@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "07dad10639619ccd754570b09978b9dded69d071246d2a72047ff63cbb91e883"
 sha256_texto: "0ce54d9dfeef441b05e820a05f1e823d8d3f3eac520645de75daf01c436e1a1a"
 baixado_em: "2026-12-07"
-revogada: null
+situacao: "Revogada pela Lei nº 11.397, de 30/8/2022, a partir de 29/11/2022 (art. 106, L)"
+revogada: true
 ---
 
 # Lei nº 7.075, de 12 de abril de 1996

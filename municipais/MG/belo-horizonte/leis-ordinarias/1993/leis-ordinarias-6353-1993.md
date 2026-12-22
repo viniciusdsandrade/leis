@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "0e641e963022d2748a195bfbd5eeb6be169095a5b3d85e9b3ea5e81b7cb21978"
 sha256_texto: "1877468c0f1309183c9d6af57ecf6ac5e0bc6e0fd8cab90f37e1345424ecb616"
 baixado_em: "2026-12-07"
-revogada: null
+situacao: "Revogada pela Lei nº 11.352, de 6/4/2022 (art. 1º, MCCXX)"
+revogada: true
 ---
 
 # Lei nº 6.353, de 20 de julho de 1993

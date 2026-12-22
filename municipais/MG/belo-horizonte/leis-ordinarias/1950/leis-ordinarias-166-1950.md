@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "fff86f49c6ee33dd098f7dd4baf5f2a4c4180212e51bb705eb46c8072b3b0c54"
 sha256_texto: "61826dc538be94b29cda30fc7862cf1639f77cfd1c75b0339c2e444757d4605d"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 6.370, de 12/8/1993 (anexo I, item 507)"
+revogada: true
 ---
 
 # Lei nº 166, de 30 de novembro de 1950

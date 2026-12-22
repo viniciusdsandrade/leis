@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "1c13c375f4f1d84e4a7d0a252131ed2aaaf15cf7d33fd3e8ed1e637cae4015c5"
 sha256_texto: "076697e36093c70978d08a98f792d6de0de41f30843449872f2b042803071a58"
 baixado_em: "2026-12-07"
-revogada: null
+situacao: "Revogada pela Lei nº 11.352, de 6/4/2022 (art. 1º, MCCCII)"
+revogada: true
 ---
 
 # Lei nº 6.640, de 25 de maio de 1994

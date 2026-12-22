@@ -15,7 +15,8 @@ sha256_texto: "2986140f6af775d01f5cccd2901b7233222cc84bd64ea522db2b9265420fac48"
 baixado_em: "2026-12-09"
 data_no_cadastro: "1964-09-18"
 observacao_data: "Data da epígrafe e do fecho do texto, que cabe na sequência dos números; a ficha do SIL traz outra."
-revogada: null
+situacao: "Revogada pela Lei nº 11.520, de 16/6/2023, a partir de 15/9/2023 (anexo IV, LXXXVI c/c art. 2º)"
+revogada: true
 ---
 
 # Lei nº 1.072, de 2 de janeiro de 1964

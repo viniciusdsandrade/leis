@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "82c9bfef624bc888389291871b23083a877a6e820e6dc3c506ffaebcc318488e"
 sha256_texto: "377e0f30e26cd4301d9dce380fe27a55eaf2cd899fb2ba041a501adc15bb9f5d"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 11.520, de 16/6/2023, a partir de 15/9/2023 (anexo IV, LXVIII c/c art. 2º)"
+revogada: true
 ---
 
 # Lei nº 900, de 14 de dezembro de 1961

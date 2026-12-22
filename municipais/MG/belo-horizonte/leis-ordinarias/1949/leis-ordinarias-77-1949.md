@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "656d36a3a95abf362fe735e26e83fbd92149a82c61098034658a17b94f31473b"
 sha256_texto: "272ac139abdb14def2ee702663999462bbde076da54498f470486e606a07bf87"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 6.370, de 12/8/1993 (anexo I, item 428)"
+revogada: true
 ---
 
 # Lei nº 77, de 24 de março de 1949

@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "475ccb3aae89c4b0decb831bfa89f751348e1ea721d2a606f24bc6b78ba85bee"
 sha256_texto: "1832fa4657d65fc63c173c144750daad16c7968cdc482c5c53f16f1b43eaaf53"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 6.370, de 12/8/1993 (anexo I, item 453)"
+revogada: true
 ---
 
 # Lei nº 107, de 28 de setembro de 1949

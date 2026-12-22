@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "88f34ecbc9c92594be3ba720d485cfc4924b3c17be00b7108c5761a0b0a7aae2"
 sha256_texto: "37faf6facb675dba8f5a023a182bfe4f97508ede622bf5e6789c8cfc570b15ab"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 9.725, de 15/07/2009 (inciso III, art. 93)"
+revogada: true
 ---
 
 # Lei nº 735, de 3 de novembro de 1958

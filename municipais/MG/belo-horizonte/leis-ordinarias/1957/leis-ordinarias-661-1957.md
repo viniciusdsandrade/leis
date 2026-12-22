@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "80667e20395dcff49054c8f17ce255432370e841d389ec7e3417ade13323ef3a"
 sha256_texto: "dd2fc32b1be5d4240435ecee4890a50a0873fc42219ca93d4048a5b2398e211e"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 9.725, de 15/07/2009 (inciso II, art. 93)"
+revogada: true
 ---
 
 # Lei nº 661, de 26 de novembro de 1957

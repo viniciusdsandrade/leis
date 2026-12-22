@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "e815c1bb70e298c11975a21d191e6e2834668b913153f19db901dc22fe6bde03"
 sha256_texto: "e32d95f92d46844000a7c30a1b9452802877833540ff139ac15d7820f2be6b3b"
 baixado_em: "2026-12-07"
-revogada: null
+situacao: "Revogada pela Lei nº 11.397, de 30/8/2022, a partir de 29/11/2022 (art. 106, LXXXIII)"
+revogada: true
 ---
 
 # Lei nº 8.265, de 7 de dezembro de 2001

@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "a382492354124a2ade3a0595170c021ef19704daf0eb2a7a0fe4fc9050aa5b6d"
 sha256_texto: "8b389f6ebc7a3ceae7d141b122df04f7044ae3ebaef01f54ab01ade162ddbc16"
 baixado_em: "2026-12-07"
-revogada: null
+situacao: "Revogada pela Lei nº 11.352, de 6/4/2022 (art. 1º, CMII)"
+revogada: true
 ---
 
 # Lei nº 4.993, de 18 de janeiro de 1988

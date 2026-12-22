@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "190d6a9b98fe85119a31759a1629a1c43db4f467b256fc45b24025cc6f9aa0c6"
 sha256_texto: "7cdaac30b60fada78e1880fd8a7422dec5f2c2daddc5f4f5b990a9e74dc15b0a"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 11.352 de 06/04/2022 (art. 1º, CCCLXXVI)"
+revogada: true
 ---
 
 # Lei nº 2.642, de 10 de agosto de 1976

@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "e87b18644b2a3b825f689450e965f00838e6249fe3b978214b43a8b7487f3c76"
 sha256_texto: "574ad03cb7d353ffcc841caff8a0b89d141bf29ac1191c0e90a4d7fbbcc10953"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Resolução nº 1.480, de 1º/10/1993 (§ 1º do art. 10)"
+revogada: true
 ---
 
 # Lei nº 858, de 25 de janeiro de 1961

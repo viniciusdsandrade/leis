@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "88a37e78b8b71129085c406b50a53b8c29370006283bf0a33768e74c4e91bd6b"
 sha256_texto: "845f804f49469b5282069a3c133911e5f22347eda632388aaca066d47b39f9f9"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 11.520, de 16/6/2023, a partir de 15/9/2023 (anexo III, CLXXXIX c/c art. 2º)"
+revogada: true
 ---
 
 # Lei nº 1.150, de 10 de novembro de 1964

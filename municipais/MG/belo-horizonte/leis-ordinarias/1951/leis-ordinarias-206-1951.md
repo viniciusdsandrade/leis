@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "1a42776f0fe99d7e423ad5f4fc0320985decd3ad445917e7e93c44b9c847b148"
 sha256_texto: "7008bee84055233032321f96c931c7bde4a7348f708f1e3c0f88fb74382248d5"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 6.370, de 12/8/1993 (anexo I, item 546)"
+revogada: true
 ---
 
 # Lei nº 206, de 29 de maio de 1951

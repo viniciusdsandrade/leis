@@ -15,7 +15,8 @@ sha256_texto: "0390ee70cc9fbabf81e977c86e00ccb24082eed185b9c0ca675dbba64288d9e3"
 baixado_em: "2026-12-09"
 data_no_cadastro: "1974-02-12"
 observacao_data: "Data da epígrafe e do fecho do texto, que cabe na sequência dos números; a ficha do SIL traz outra."
-revogada: null
+situacao: "Revogada pela Lei nº 11.520, de 16/6/2023, a partir de 15/9/2023 (anexo III, inciso CCCXIII c/c art. 2º)"
+revogada: true
 ---
 
 # Lei nº 2.171, de 12 de fevereiro de 1973

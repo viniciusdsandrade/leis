@@ -15,7 +15,8 @@ sha256_texto: "4df2b8bfd3ed85be7ebfb74657ed20d378b2705869fef2936964ab776f0e8031"
 baixado_em: "2026-12-07"
 data_no_cadastro: "2004-04-05"
 observacao_data: "Data da epígrafe do texto, que cabe na sequência dos números; a ficha do SIL traz a da promulgação posterior de partes vetadas."
-revogada: null
+situacao: "Revogada pela Lei nº 11.520, de 16/6/2023, a partir de 15/9/2023 (anexo I, XI c/c art. 2º)"
+revogada: true
 ---
 
 # Lei nº 8.767, de 19 de janeiro de 2004

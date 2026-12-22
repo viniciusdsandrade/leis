@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "a1dd7a0dec04bd40bf90d2c2f72369723d49f59f9b1941bd86b1ebc5dd58c7ee"
 sha256_texto: "0becec457bcdc98c9ad1957f405b079fb6dde2d1eef8286052b1f1f612a9d7c5"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 11.352, de 6/4/2022 (art. 1º, XLII)"
+revogada: true
 ---
 
 # Lei nº 1.243, de 9 de maio de 1966

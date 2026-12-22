@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "f8cc0bfc61fe05cf15ebac5e8f633aec42d54f27aa5510c00ff9bca58d592cd6"
 sha256_texto: "fe9fe7d1cdd1cf3a0a7f2db18fb71c82347a4feefd7ceb32df89bcdeed55558b"
 baixado_em: "2026-12-07"
-revogada: null
+situacao: "Revogada pela Lei nº 11.520, de 16/6/2023, a partir de 15/9/2023 (anexo IV, CCX c/c art. 2º)"
+revogada: true
 ---
 
 # Lei nº 4.916, de 17 de dezembro de 1987

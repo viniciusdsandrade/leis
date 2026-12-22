@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "44927fb58618ea2415df070a012e70e3151582794b6837284854223faed9f2fb"
 sha256_texto: "17414ce32ca5bb2b41a549ed91bdeb68ce89f641db49515f8e9fa34fd81a2b6e"
 baixado_em: "2026-12-07"
-revogada: null
+situacao: "Revogada pela Lei nº 11.352, de 6/4/2022 (art. 1º, CMXXVII)"
+revogada: true
 ---
 
 # Lei nº 5.127, de 26 de maio de 1988

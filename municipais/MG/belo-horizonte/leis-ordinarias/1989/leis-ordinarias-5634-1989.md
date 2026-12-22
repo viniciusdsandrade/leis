@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "7ebfabab203ef067ac19d65a497022dff820eafa9fa37971cbc250b9e8d9f5dc"
 sha256_texto: "697da31defed550298b4d2b4099a87af53ab3963afaf8c3d5371da3c036cdf99"
 baixado_em: "2026-12-07"
-revogada: null
+situacao: "Revogada pela Lei nº 11.352, de 6/4/2022 (art. 1º, MIX)"
+revogada: true
 ---
 
 # Lei nº 5.634, de 14 de dezembro de 1989

@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "c94555c83d269be6cc23b54be6b1d970c33a9ef979fdc6a4802be86818006cc9"
 sha256_texto: "d0febe1635a7fd59c72fb7ac30c8ba7552b991e62aa9aa5a98be426784a97c28"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 11.520, de 16/6/2023, a partir de 15/9/2023 (anexo IV, XXXI c/c art. 2º)"
+revogada: true
 ---
 
 # Lei nº 547, de 25 de julho de 1956

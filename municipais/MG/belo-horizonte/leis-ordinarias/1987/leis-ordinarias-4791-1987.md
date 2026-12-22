@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "126f43428c337595ec4614c261d6a694b0f0bb5d1b595cc90c5e24fcf13673a1"
 sha256_texto: "7caaa1c6ace2d7bba46e0b7d6fdd3721050302d521aae5d8ed349c633932a181"
 baixado_em: "2026-12-07"
-revogada: null
+situacao: "Revogada pela Lei nº 11.352, de 6/4/2022 (art. 1º, DCCCXLVI)"
+revogada: true
 ---
 
 # Lei nº 4.791, de 9 de setembro de 1987

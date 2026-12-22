@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "6355f93be4e378cc6bb615a6fc621642a053cdc636f195f2d0e1835fb1fbad0e"
 sha256_texto: "9bdf748cb858721b579a3ce9354e734f6d8dbdd5b2a37fa32026ae63113487b3"
 baixado_em: "2026-12-07"
-revogada: null
+situacao: "Revogada pela Lei nº 11.352, de 6/4/2022 (art. 1º, DCCCLXIV)"
+revogada: true
 ---
 
 # Lei nº 4.834, de 7 de outubro de 1987

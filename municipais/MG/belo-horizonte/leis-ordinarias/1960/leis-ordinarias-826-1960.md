@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "90be332b87989c650b2276dca17f3693bba6ff206e3a7541432b26aee8a0fce8"
 sha256_texto: "ed631793634408e32731140dc16f82736d77aa484f43a145300ee224ec59d9c5"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 11.520, de 16/6/2023, a partir de 15/9/2023 (anexo III, CXXXIII c/c art. 2º)"
+revogada: true
 ---
 
 # Lei nº 826, de 30 de maio de 1960

@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "d395e4aaab780bb5b0baf24542e941dcd8f411140ea3b9beba9206f2f56d24ef"
 sha256_texto: "87dee77e29bda8573da3d2d55123fb28541e2c28ba9a822854fce95aef4278d8"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 11.352, de 6/4/2022 (art. 1º, CCXXV)"
+revogada: true
 ---
 
 # Lei nº 2.107, de 19 de julho de 1972

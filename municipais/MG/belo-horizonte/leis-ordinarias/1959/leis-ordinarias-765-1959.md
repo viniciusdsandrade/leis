@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "f947176360877ba72b152d695859ba83225b7ac45927c553d68d3f36d7f1d765"
 sha256_texto: "69db1407d9e30747afa76eabfb3a9543322d13115e8a35afb8787c53421e39ac"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 11.520, de 16/6/2023, a partir de 15/9/2023 (anexo III, CXXIII c/c art. 2º)"
+revogada: true
 ---
 
 # Lei nº 765, de 30 de janeiro de 1959

@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "dcbfda8722ec28eec2b93d50d6619d9d060461334d001f6a3c32718be67c1425"
 sha256_texto: "67a17f4a12218bf0715afc121d062157e1f87234d882576cb1e929c4702de9e8"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 11.349, de 15 de março de 2022 (art. 6º, VI)"
+revogada: true
 ---
 
 # Lei nº 380, de 10 de abril de 1954

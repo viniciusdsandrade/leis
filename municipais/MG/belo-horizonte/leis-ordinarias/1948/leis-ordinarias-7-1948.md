@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "cbcbc859906b5b1cf79b7a6d0d66cf984eecb86516e142e7c2ebec370f3bce34"
 sha256_texto: "89572cf75daa2f502d18e1b00661b572139b83ced31d51dad0bccb3e66b4b99a"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 6.370, de 12/8/1993 (anexo I, item 363)"
+revogada: true
 ---
 
 # Lei nº 7, de 17 de fevereiro de 1948

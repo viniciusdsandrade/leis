@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "46eea209219d221286757390d0cf37f6887e76106844e7ac978079b5ef7af8e9"
 sha256_texto: "7d7bfa2833f9e64ec877dae4b4174aa2197745bcadffe5656602870b6bd76257"
 baixado_em: "2026-12-07"
-revogada: null
+situacao: "Revogada pela Lei nº 11.397, de 30/8/2022, a partir de 29/11/2022 (art. 106, CXII)"
+revogada: true
 ---
 
 # Lei nº 8.774, de 15 de março de 2004

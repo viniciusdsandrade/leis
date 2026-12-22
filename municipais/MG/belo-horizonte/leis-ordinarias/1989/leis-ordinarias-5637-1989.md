@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "83559eaa0cb7f41f2f043fd6a74b0889f2ed7a18735617b274539d2976af8fde"
 sha256_texto: "f8d3d38b506c90ddd31cfc7b1d72933a05ed4f2ee2ee3f97ddbeb62cb200f62b"
 baixado_em: "2026-12-07"
-revogada: null
+situacao: "Revogada pela Lei nº 11.520, de 16/6/2023, a partir de 15/9/2023 (anexo III, CCCLX c/c art. 2º)"
+revogada: true
 ---
 
 # Lei nº 5.637, de 15 de dezembro de 1989

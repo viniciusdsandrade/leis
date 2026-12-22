@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "54b62d2ea12c930b80bbb9bcacffcf525cea02019218b34c2f238ffb21a1573c"
 sha256_texto: "1db39f7915191b941b69831b2e0baa2b0926f21545fce2a7d3b8ed93a6dac131"
 baixado_em: "2026-12-07"
-revogada: null
+situacao: "Revogada pela Lei nº 12.016, de 21/5/2026, a partir de 19/8/2026 (art. 3º com vigência no art. 4º)"
+revogada: true
 ---
 
 # Lei nº 6.826, de 10 de janeiro de 1995

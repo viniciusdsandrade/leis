@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "bcfa50c963b1b92e25d9f15a2d30a21e217e985e04920ccf00cb32c476661e62"
 sha256_texto: "6aa4d6e1555f14d2b708ef90f1f7380533eaf3d39b4fe31c6b22f95670f4e96f"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 11.520, de 16/6/2023, a partir de 15/9/2023 (anexo IV, LXXI c/c art. 2º)"
+revogada: true
 ---
 
 # Lei nº 928, de 21 de agosto de 1962

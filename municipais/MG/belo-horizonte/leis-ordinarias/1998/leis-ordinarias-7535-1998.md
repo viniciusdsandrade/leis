@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "1ff0a1409dc45611efc9da55b89bdf79d08f3d7de9f1eba43a030986cdffa750"
 sha256_texto: "8570d4049d636df0aa6a2829256d3636a4a1fdd9bb7ff78b4bf4e0887770a704"
 baixado_em: "2026-12-07"
-revogada: null
+situacao: "Revogada pela Lei nº 11.520, de 16/6/2023, a partir de 15/9/2023 (anexo V, XXXVII, c/c art. 2º)"
+revogada: true
 ---
 
 # Lei nº 7.535, de 18 de junho de 1998

@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "eedd2aa921d55615b265782a5d484dd0b6adf19b42bc16ac870c839d108d5de6"
 sha256_texto: "b1a505aeff5742cb37e0f193573016f66414fe13662b3795e085395f170350d1"
 baixado_em: "2026-12-07"
-revogada: null
+situacao: "Revogada pela Lei nº 9.725, de 15/7/2009 (art. 93, XII)"
+revogada: true
 ---
 
 # Lei nº 6.190, de 22 de junho de 1992

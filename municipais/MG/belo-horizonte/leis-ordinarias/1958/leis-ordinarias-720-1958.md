@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "83135916381995d33d7c05ad2efe6f41593399cb861558f3bff1276d02067fd0"
 sha256_texto: "a1808772e62790ef04e8430a9dcc146d0b8b5e957dd9f3426048f0b9bed64c81"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 11.520, de 16/6/2023, a partir de 15/9/2023 (anexo IV, XLIX c/c art. 2º)"
+revogada: true
 ---
 
 # Lei nº 720, de 11 de junho de 1958

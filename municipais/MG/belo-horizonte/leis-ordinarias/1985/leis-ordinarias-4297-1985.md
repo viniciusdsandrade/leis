@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "ae94b5fa7a3f5aaf77a8b595d3084f25a580df22d0a92ae6da57d9ea1c8cac7e"
 sha256_texto: "b339950ab15098710b58dad5092b83fb9ca7f9c9fbe4912ec4f31ea82a140c43"
 baixado_em: "2026-12-08"
-revogada: null
+situacao: "Revogada pela Lei nº 11.520, de 16/6/2023, a partir de 15/9/2023 (anexo II, LX c/c art. 2º)"
+revogada: true
 ---
 
 # Lei nº 4.297, de 26 de dezembro de 1985

@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "136c2f105b592f0d59fb6703f2fe47146f3d92ce97a1e359a98c918dc013f799"
 sha256_texto: "d67d6363e08b77e54668fc09a7400c2d22ebcbb7c41e6f83efee7778a21145a8"
 baixado_em: "2026-12-07"
-revogada: null
+situacao: "Revogada pela Lei nº 6.352, de 15/7/1993 (art. 93, XIV)"
+revogada: true
 ---
 
 # Lei nº 5.911, de 18 de junho de 1991

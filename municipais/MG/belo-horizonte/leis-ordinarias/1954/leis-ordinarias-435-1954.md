@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "f89d31530c7401d25f8e2589c773e1a43af039f551c578d7f0bf0b8515fc9185"
 sha256_texto: "be3f5f9450b7699ac6d8fbb98ad7a35b7b087a0c16acb8d4f0343254b3bf56c1"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 11.520, de 16/6/2023, a partir de 15/9/2023 (anexo III, XXXIX c/c art. 2º)"
+revogada: true
 ---
 
 # Lei nº 435, de 30 de dezembro de 1954

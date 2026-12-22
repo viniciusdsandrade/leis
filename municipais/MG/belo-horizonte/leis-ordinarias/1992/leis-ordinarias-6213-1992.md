@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "90adda0eb495f6bbbcd8e81e04dcff18739d27ec378309cf44369d57ff53e007"
 sha256_texto: "5e3fbbe531e498197c0480c7bf5d902a7e1f6bcc9d42547975a38bd2e7ff09f8"
 baixado_em: "2026-12-07"
-revogada: null
+situacao: "Revogada pela Lei nº 11.520, de 16/6/2023, a partir de 15/9/2023 (anexo IV, CCXLVII c/c art. 2º)"
+revogada: true
 ---
 
 # Lei nº 6.213, de 4 de agosto de 1992

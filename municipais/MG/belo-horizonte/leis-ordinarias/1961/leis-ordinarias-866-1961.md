@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "2c722fa77e2f8a3519228d6eb91ee3d4edf581c275db159985a16d8fb34196a6"
 sha256_texto: "a6dfe7ee481a2306c1e85d2ef1921accea1601b523cf33b58599e96bc65f729c"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 11.520, de 16/6/2023, a partir de 15/9/2023 (anexo III, CXLI c/c art. 2º)"
+revogada: true
 ---
 
 # Lei nº 866, de 24 de março de 1961

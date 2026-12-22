@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "9d62baa0c0c77309e6a2a0853fdd2f33f96641251fb8baede5e42b23606b7c08"
 sha256_texto: "0c4dea74ee0ea7f2857ad2e97ebc7946ef409be2cd99ba54deece49cfd190a74"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Resolução nº 1.480, de 1º/10/1993 (§ 1º do art. 10)"
+revogada: true
 ---
 
 # Lei nº 839, de 1 de outubro de 1960

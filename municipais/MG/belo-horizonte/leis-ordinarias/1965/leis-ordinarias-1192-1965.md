@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "176f5a2d5e350fe16a5c1bd272c2d4a8d6d109d03767d9ddb7265340034f9df0"
 sha256_texto: "de43384c4e41df6f74c8d9a95bf6604c7dfe7ada922611a7eb280340404c953c"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 7.909, de 13 de dezembro de 1999 (art. 1º)"
+revogada: true
 ---
 
 # Lei nº 1.192, de 9 de agosto de 1965

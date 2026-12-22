@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "667658fbf05653c31123645a7974a032644e2c40cca7b5ce3210fb848a50995e"
 sha256_texto: "8db5ab8711dbcda744c0e986ffb4f186685bb21c6e4fa8c29f3adfc0eb88ec69"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 6.370, de 12/8/1993 (anexo I, item 402)"
+revogada: true
 ---
 
 # Lei nº 50, de 12 de outubro de 1948

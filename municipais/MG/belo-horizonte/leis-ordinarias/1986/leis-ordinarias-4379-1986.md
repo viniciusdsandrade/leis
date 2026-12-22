@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "e6d4717716c5e75e67ca17b3f19d6afd6cd8e9450995e528aa051c874327b013"
 sha256_texto: "e438894c001b550f1ed71c0239e8798837d853afe6469e901ecc8682901c6271"
 baixado_em: "2026-12-08"
-revogada: null
+situacao: "Revogada pela Lei nº 11.352, de 6/4/2022 (art. 1º, DCCLX)"
+revogada: true
 ---
 
 # Lei nº 4.379, de 25 de março de 1986

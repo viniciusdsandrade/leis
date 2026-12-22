@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "479539b3a2918be29b3226a6397808633a6e693e42a8f5e4a552ca24142455c4"
 sha256_texto: "ec7db4e341358156f0f430650155132c07475b241c54edfecf577a2fbcfe16e8"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 6.882, de 30/06/1995 (inciso X do art. 30º)"
+revogada: true
 ---
 
 # Lei nº 1.775, de 6 de março de 1970

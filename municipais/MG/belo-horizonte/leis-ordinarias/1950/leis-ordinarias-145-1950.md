@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "f6602b2bf5cabf513c78feb4252ced49f62582be55e2a3f1525ab6b74b63c6f5"
 sha256_texto: "5f7090ae28171d8800f2217e9de5a0ed9e0c5223a3394abc29f7a9be0d5dc156"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 6.370, de 12/8/1993 (anexo I, item 487)"
+revogada: true
 ---
 
 # Lei nº 145, de 30 de junho de 1950

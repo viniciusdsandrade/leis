@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "5b36ac8e2b93feeb3131d602488a2bf99a2e0fcffa21378dc842c95e45fc5207"
 sha256_texto: "f74cc4c5e33a94910ffc54db1bb6dd90cc99789bf7f73cbde4a05cd7a6a29ef8"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 11.349, de 15 de março de 2022 (art. 6º, XIV)"
+revogada: true
 ---
 
 # Lei nº 1.028, de 9 de julho de 1963

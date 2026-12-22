@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "251cbbf7104f5bc3ce284e22eb4a625d9cd50e13b0334825c002a5b90b61a2ca"
 sha256_texto: "bbc44502555ddfb3eae29779e2c556dcdca6ef3e9ea79ec691e1e5c496863941"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 11.520, de 16/6/2023, a partir de 15/9/2023 (anexo III, CLXXVI c/c art. 2º)"
+revogada: true
 ---
 
 # Lei nº 1.076, de 21 de janeiro de 1964

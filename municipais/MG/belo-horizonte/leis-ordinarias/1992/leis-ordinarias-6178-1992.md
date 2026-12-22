@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "a0f42fb74003449c6f0cc030c0a0d7789bbcbb451d90b008952907711731e4b1"
 sha256_texto: "a98ef559e75310de8d93121be05482721918d644b14d55520a28b64a08e24e6f"
 baixado_em: "2026-12-07"
-revogada: null
+situacao: "Revogada pela Lei nº 6.352, de 15/7/1993 (art. 93, XX)"
+revogada: true
 ---
 
 # Lei nº 6.178, de 11 de junho de 1992

@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "09e6b0275327996d555a121b41ff0f6771ada97d68ac678267299f065b09f448"
 sha256_texto: "7b240d7e271391bd325c848072028939946b430f1c963c52c590b436730c63ca"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 11.352, de 6/4/2022 (art. 1º, CLXIV)"
+revogada: true
 ---
 
 # Lei nº 1.909, de 15 de dezembro de 1970

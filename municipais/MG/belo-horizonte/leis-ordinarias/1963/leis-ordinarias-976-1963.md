@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "90053c6da1798b9c30e7d892f1356340a216759df3f0214ae5e145d5b1dc8b02"
 sha256_texto: "8f6f2cbd72f6a2b10da25bce8e3760557547b40f604b1403dd7b53ecdf7320c0"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 11.352, de 6/4/2022 (art. 1º, XX)"
+revogada: true
 ---
 
 # Lei nº 976, de 7 de janeiro de 1963

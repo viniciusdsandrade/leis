@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "70791fc2bd69287a42fbd90b0683d617a1d26d8a92ebf514612647497de0b1bb"
 sha256_texto: "d42f592845cdbcca4b0dc60e2dfd8a908d4817347828d102ac7c069292152048"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 6.370, de 12/8/1993 (anexo I, item 622)"
+revogada: true
 ---
 
 # Lei nº 285, de 1 de julho de 1952

@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "7d87e8a8b31445665f00fd1e3a57fc43da69d595b3fa5f8df27c42510d69b5c0"
 sha256_texto: "fc59d93675035ab7d436c295a915248ac541a81fd5ff0137138df9d145175c30"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 11.520, de 16/6/2023, a partir de 15/9/2023 (anexo II, IX c/c art. 2º)"
+revogada: true
 ---
 
 # Lei nº 646, de 12 de outubro de 1957

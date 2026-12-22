@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "c65d8fc6a6a4489e134fe45b693ac36aebd59718a953014ae216d6524cf507b1"
 sha256_texto: "4419c4fe72041cae3904d7a09e6c6123bcb3e8e2e61124ad4160de6459332012"
 baixado_em: "2026-12-07"
-revogada: null
+situacao: "Revogada pela Lei nº 7.166, de 2/5/2006 (art. 117, V)"
+revogada: true
 ---
 
 # Lei nº 4.704, de 8 de maio de 1987

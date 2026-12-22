@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "11dd8df857e13cfe8a3671fce0e089f9226d0fb6f9d2a0316453b83ff23e9828"
 sha256_texto: "d1473e2053bf31c8d2e65c874f665493b67b9474238b3adbf0223bec5efc947d"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Resolução nº 1.480, de 1º/10/1993 (§ 1º do art. 10)"
+revogada: true
 ---
 
 # Lei nº 840, de 8 de outubro de 1960

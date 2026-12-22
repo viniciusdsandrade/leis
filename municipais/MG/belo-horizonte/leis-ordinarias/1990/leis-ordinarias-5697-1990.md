@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "eed0a166da7b72342031ae3c4d014dd380dbd7f6317c4f42ebcfe6d620f186c0"
 sha256_texto: "0961f677a482b953652938e9cd26185560ee5c0e495287d5d78b15963f1b8a85"
 baixado_em: "2026-12-07"
-revogada: null
+situacao: "Revogada pelas Leis nºs 7.646, de 22/2/2009 (art. 10) e 6.854, de 12/4/1995 (art. 11, VI)"
+revogada: true
 ---
 
 # Lei nº 5.697, de 26 de março de 1990

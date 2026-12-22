@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "939b20374d1929eab20a6fdf0a062cca0241605023313fa877fb43f1a84ac94e"
 sha256_texto: "ad17bf2a8f24f15047b3ab78cc800f3908223555f9e50dafc2f995aa35e21ac2"
 baixado_em: "2026-12-07"
-revogada: null
+situacao: "Revogada pela Lei nº 6.858, de 2/5/1996 (art. 14)"
+revogada: true
 ---
 
 # Lei nº 6.513, de 20 de janeiro de 1994

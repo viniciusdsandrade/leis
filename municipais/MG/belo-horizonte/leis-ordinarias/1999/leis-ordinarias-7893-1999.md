@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "d2a7a45556ba3c3764e64d1f77a9fa160cf4671c0461bdb1b50ecac89f8c7067"
 sha256_texto: "1693957dc3724a64fa3502c75e95357584687106b3817c1a5f4dbf68641f59d9"
 baixado_em: "2026-12-07"
-revogada: null
+situacao: "Revogada pela Lei nº 9.691, de 19/1/2009 (art. 61, X)"
+revogada: true
 ---
 
 # Lei nº 7.893, de 30 de novembro de 1999

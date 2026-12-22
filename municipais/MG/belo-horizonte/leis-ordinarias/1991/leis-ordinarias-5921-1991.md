@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "ee910189c0d5d5a4bb9f7891def75e33db8ae4c1cfbb9ccfd7e146fdd41b8452"
 sha256_texto: "5844476a89677812443c8afaf25f408211bdc192ef92fc708b77a0aee4e05166"
 baixado_em: "2026-12-07"
-revogada: null
+situacao: "Revogada pela Lei nº 11.397, de 30/8/2022, a partir de 29/11/2022 (art. 106, XXXIX)"
+revogada: true
 ---
 
 # Lei nº 5.921, de 26 de junho de 1991

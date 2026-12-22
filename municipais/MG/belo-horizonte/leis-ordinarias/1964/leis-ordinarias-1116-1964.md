@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "1bfeadab2359005835dcc9679f2edb3cb9df4f7364032926736ad876408d535d"
 sha256_texto: "9aaaf049d8d327198285c45a5ba255010c2aa255745160ca08a24352c140c19b"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 12.016, de 21/5/2026, a partir de 19/8/2026 (art. 2º com vigência no art. 4º)"
+revogada: true
 ---
 
 # Lei nº 1.116, de 2 de julho de 1964

@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "45fced2ecc28973f34c555dc2fda80a3a135fb9c683a343bc25506c90c448988"
 sha256_texto: "3993e5d06f2ab5156b34bd0974f610a47fd08e4999068788e196f02c2e91f10e"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 11.520, de 16/6/2023, a partir de 15/9/2023 (anexo III, CXXXV c/c art. 2º)"
+revogada: true
 ---
 
 # Lei nº 841, de 19 de outubro de 1960

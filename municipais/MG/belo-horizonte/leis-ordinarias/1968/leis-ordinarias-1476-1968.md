@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "22054453250d49e27e42e02ba258d6dba2802cae8c31116821be10dbd6b84c84"
 sha256_texto: "df89839357ef457b54e95e3cb32d53d037bc3ec85d1a1d7cf78d0a6d539e78e2"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 12.016, de 21/5/2026, a partir de 19/8/2026 (art. 3º com vigência no art. 4º)"
+revogada: true
 ---
 
 # Lei nº 1.476, de 10 de abril de 1968

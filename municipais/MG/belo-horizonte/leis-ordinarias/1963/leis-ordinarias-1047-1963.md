@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "e2643e56b9b88d195bd05e76dc32162b7187b90b8832e508906134fa53c5cdf9"
 sha256_texto: "d1a24b1af6cca518dc86eb7fd19b00f46a4b8872723e301502de4a1185498ff0"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Resolução nº 1.480, de 1º/10/1993 (§ 1º do art. 10)"
+revogada: true
 ---
 
 # Lei nº 1.047, de 29 de outubro de 1963

@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "062471768c9da0b6b69e11690e1794e173ffb9eae26cb6e56581ecd7c8530e8b"
 sha256_texto: "a3f4eebb0bd46ef71b622a61d44e4b774c1aa1272818cfca1163b00b876b63c8"
 baixado_em: "2026-12-07"
-revogada: null
+situacao: "Revogada pela Lei nº 11.520, de 16/6/2023, a partir de 15/9/2023 (anexo IV, CCXXVIII c/c art. 2º)"
+revogada: true
 ---
 
 # Lei nº 5.775, de 3 de agosto de 1990

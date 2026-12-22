@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "6207049da116ecad388f9ec7dc79d979e2ae08d2a90ebad6003e54f82589dd82"
 sha256_texto: "f292bc34ddc8060591daee161836c2229013eaea6f53be235bab44cc14996dfe"
 baixado_em: "2026-12-07"
-revogada: null
+situacao: "Revogada pela Lei nº 10.364, de 29/12/2011 (art. 7º )"
+revogada: true
 ---
 
 # Lei nº 6.173, de 28 de maio de 1992

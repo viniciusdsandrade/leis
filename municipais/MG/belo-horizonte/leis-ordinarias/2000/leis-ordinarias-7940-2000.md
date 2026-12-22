@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "ccda218ac87ad05b95440ac7f8bc03917a2e3df2d00f243f7d78b0635daf9456"
 sha256_texto: "4954254271938696effedd04dd4413ae4ec6ee751cec20fd40812177451af998"
 baixado_em: "2026-12-07"
-revogada: null
+situacao: "Revogada pela Lei nº 11.397, de 30/8/2022, a partir de 29/11/2022 (art. 106, LXXIV)"
+revogada: true
 ---
 
 # Lei nº 7.940, de 21 de janeiro de 2000

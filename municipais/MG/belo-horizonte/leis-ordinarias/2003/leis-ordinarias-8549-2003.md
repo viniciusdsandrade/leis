@@ -15,7 +15,8 @@ sha256_texto: "614ea59808a18a86dc68db5f7a642524599fb97fc0b73041ad82f3e8457d22e9"
 baixado_em: "2026-12-07"
 data_no_cadastro: "2002-05-07"
 observacao_data: "Data da epígrafe e do fecho do texto, que cabe na sequência dos números; a ficha do SIL traz outra."
-revogada: null
+situacao: "Revogada pela Lei nº 11.397, de 30/8/2022, a partir de 29/11/2022 (art. 106, XCVII)"
+revogada: true
 ---
 
 # Lei nº 8.549, de 7 de maio de 2003

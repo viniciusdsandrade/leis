@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "1de8ead8324f612b7c993a5ae9a53e5399ce272be4ffeb8d13390e767c29046d"
 sha256_texto: "e459c4985ea1be78cbb02c792b08199756d3c2a36eb481b070568c3883d62ed6"
 baixado_em: "2026-12-07"
-revogada: null
+situacao: "Revogada pela Lei nº 11.520, de 16/6/2023, a partir de 15/9/2023 (anexo III, CCCLIV c/c art. 2º)"
+revogada: true
 ---
 
 # Lei nº 4.797, de 22 de setembro de 1987

@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "ad2763b2d6f02a1ff2ff323333cdf53f6f3e77b4bd0ab95570779680a9abd278"
 sha256_texto: "564d6480d4f5841570aadbfa6f629c58fc3833e4ec6c9409ec0709c8eb399ef8"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 11.520, de 16/6/2023, a partir de 15/9/2023 (anexo IV, CXXXIII, c/c art. 2º)"
+revogada: true
 ---
 
 # Lei nº 2.130, de 20 de setembro de 1972

@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "7d23e1393c3033f5789cebf16521e2372a489f579862cadab7daa4f45fa8a7cf"
 sha256_texto: "e7e3c67974c92911e74c55c93db7cca561eb2497bc9eb54b1c84de5c999b349c"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 11.520, de 16/6/2023, a partir de 15/9/2023 (anexo III, LXXXIV c/c art. 2º)"
+revogada: true
 ---
 
 # Lei nº 618, de 2 de junho de 1957

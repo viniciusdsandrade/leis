@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "09888ac284c4ea88ccaf00d3bf13f39df96cae2881185a18eb0f08404fdbab68"
 sha256_texto: "121068b4af52ce4c3d141a152c5333215bab02c6fe2a3b1a4405ea993161ff18"
 baixado_em: "2026-12-07"
-revogada: null
+situacao: "Revogada pela Lei nº 11.352, de 6/4/2022 (art. 1º, MDX)"
+revogada: true
 ---
 
 # Lei nº 8.996, de 24 de dezembro de 2004

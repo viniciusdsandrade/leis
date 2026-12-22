@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "7f439d51c43bcd7b92c2bf5be5d279365e118eebad5e5ca05a417267a63363b0"
 sha256_texto: "b97936afff5e85034b31995535c76aaaa9ec3851d9023552009047fa94cfb87a"
 baixado_em: "2026-12-07"
-revogada: null
+situacao: "Revogada pela Lei nº 11.352, de 6/4/2022 (art. 1º, MLXXI)"
+revogada: true
 ---
 
 # Lei nº 5.801, de 17 de outubro de 1990

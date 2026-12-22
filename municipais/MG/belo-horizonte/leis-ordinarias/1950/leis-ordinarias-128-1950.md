@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "1a573bcb70b7868c76c0c853024647bd426a66b59d38a97c4a55d680272d9d75"
 sha256_texto: "4b2096c05fae086c666dd7cb4512039b8500313a59a920d248f8e9495aa50350"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 6.370, de 12/8/1993 (anexo I, item 471)"
+revogada: true
 ---
 
 # Lei nº 128, de 4 de março de 1950

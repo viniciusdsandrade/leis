@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "4ca8a3f5b72c596321eb66bcb5ea99b1b9a17dc5f8f6bc8a54f4b8d50da90ae8"
 sha256_texto: "733d4703a6af9e0b08c56837844f981d7ce8f4c8b582b53ae9e23d841c904ada"
 baixado_em: "2026-12-08"
-revogada: null
+situacao: "Revogada pela Lei nº 11.520, de 16/6/2023, a partir de 15/9/2023 (anexo IV, CLXXXI, c/c art. 2º)"
+revogada: true
 ---
 
 # Lei nº 3.818, de 24 de julho de 1984

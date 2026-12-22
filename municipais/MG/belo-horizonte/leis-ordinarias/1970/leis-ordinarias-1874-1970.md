@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "8a08928247b3b8f2cc52c6ab8148b2d797213b8f853946072d57ab04ac01e8b6"
 sha256_texto: "8a65b2a2f5d81a2ba68229f78750286ccadf4d109fef4a50c7c749a3788bfdce"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 11.520, de 16/6/2023, a partir de 15/9/2023 (anexo IV, CXXIII, c/c art. 2º)"
+revogada: true
 ---
 
 # Lei nº 1.874, de 2 de outubro de 1970

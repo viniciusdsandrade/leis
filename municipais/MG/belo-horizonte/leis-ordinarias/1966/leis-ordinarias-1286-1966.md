@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "51976db0c772d32eb1aba850c21b37757fde8e09f7bd45ec8a4a8870b8c2ec5d"
 sha256_texto: "0dcb6eb6c5a232874679034811b223a69836b16553b6e66842bb51f5d8e4ea85"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 11.352, de 6/4/2022 (art. 1º, LI)"
+revogada: true
 ---
 
 # Lei nº 1.286, de 1 de dezembro de 1966

@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "22acc789cd5979eae05564a1ba20f0959bcbbdd0d39c499ce41f945e7e68e7ac"
 sha256_texto: "7842c0dd5d1ee94a8c4a4ee93c6e4cf0cad0645e38a53cfbc2da72a53e4ca7b0"
 baixado_em: "2026-12-07"
-revogada: null
+situacao: "Revogada pela Lei nº 11.520, de 16/6/2023, a partir de 15/9/2023 (anexo IV, CCLXXI c/c art. 2º)"
+revogada: true
 ---
 
 # Lei nº 6.677, de 4 de julho de 1994

@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "cf75b847bf7b75efc12711a6acfe9e02cc1cba98ca02c92d9d358243dd0ee15e"
 sha256_texto: "cdff6344394cf50e1173d6597be177dc80ddc32a5168f2d6a647f8be2981d597"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 11.520, de 16/6/2023, a partir de 15/9/2023 (anexo III, XXII c/c art. 2º)"
+revogada: true
 ---
 
 # Lei nº 383, de 30 de abril de 1954

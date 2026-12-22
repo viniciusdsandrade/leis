@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "56238df2504e98633333c8d463ba06de220ec26ff605ffc6affc3a865e207698"
 sha256_texto: "c29c0db10507cd87df85f55fe872371995c7b44fa93e35ae99fa0ac744ff5543"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 3.192, de 29/04/1980 (art. 1º)"
+revogada: true
 ---
 
 # Lei nº 1.810, de 8 de maio de 1970

@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "a1654ef9c6af96a4e1fdaa4e4f3e6cdf18164b98d8ab291f2cda495187cefbf1"
 sha256_texto: "94fba475b52b8726c842d89bd03071e1b148160fe13777fc980d46cccc4df19c"
 baixado_em: "2026-12-08"
-revogada: null
+situacao: "Revogada pela Lei nº 11.520, de 16/6/2023, a partir de 15/9/2023 (anexo V, X, c/c art. 2º)"
+revogada: true
 ---
 
 # Lei nº 3.093, de 27 de julho de 1979

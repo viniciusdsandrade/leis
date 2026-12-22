@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "3c866b0f7cd2eed24b3907697b14e0e35ab4306ddcaf1440ff2f2a3ad5094f86"
 sha256_texto: "93708ac04e33d8c0d75003c4d179b315ef058b01f58422608317be28beeb2986"
 baixado_em: "2026-12-07"
-revogada: null
+situacao: "Revogada pela Lei nº 11.181, de 8/8/2019 (art. 408, IV)"
+revogada: true
 ---
 
 # Lei nº 7.166, de 27 de agosto de 1996

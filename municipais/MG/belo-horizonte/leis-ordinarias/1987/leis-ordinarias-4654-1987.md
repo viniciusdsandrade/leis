@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "187de19fd405f844ea97f7bce8d87df7cf44c733538a0c247a4baf30e997db5c"
 sha256_texto: "4b6134ece2dde0f5d0b09d6328672bfeea2746729a20f95c2944fa31118bb127"
 baixado_em: "2026-12-07"
-revogada: null
+situacao: "Revogada pela Lei nº 11.352, de 6/4/2022 (art. 1º, DCCCXI)"
+revogada: true
 ---
 
 # Lei nº 4.654, de 25 de fevereiro de 1987

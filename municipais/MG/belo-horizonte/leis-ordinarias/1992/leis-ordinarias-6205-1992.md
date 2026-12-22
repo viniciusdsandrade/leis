@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "00e0fa2b014bc27a1d912eedd2dd94c11c28f557ef11bedd354f85213c0dd0cd"
 sha256_texto: "222f1be8ca57f1d2a2b7052e497646a454a1d8c9b3eeeadd84ba40a85dd55b8d"
 baixado_em: "2026-12-07"
-revogada: null
+situacao: "Revogada pela Lei nº 6.939, de 16/8/1995 (art. 18)"
+revogada: true
 ---
 
 # Lei nº 6.205, de 22 de julho de 1992

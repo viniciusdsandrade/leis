@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "232f877e4d89814629db243508a01de480f8a3e9afe206299f5c35d678b3e25e"
 sha256_texto: "b34f5366d7ce0a76dcc6f8467c41c717ad422e72ae51a57ce6facf3410550af9"
 baixado_em: "2026-12-08"
-revogada: null
+situacao: "Revogada pela Lei nº 11.352, de 6/4/2022 (art. 1º, DLXXXII)"
+revogada: true
 ---
 
 # Lei nº 3.584, de 26 de julho de 1983

@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "46f53eeb6ac78de41ae68ec391c519164c950789a811bdd6e7ddcc0b3d4613f1"
 sha256_texto: "a802998a237250d7fc52a9224ed0da66db01b059859aa13cbfd361ae8dd0fe2e"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 11.352, de 6/4/2022 (art. 1º, XL)"
+revogada: true
 ---
 
 # Lei nº 1.221, de 31 de dezembro de 1965

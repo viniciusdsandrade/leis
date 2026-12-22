@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "e2fd8ae0d535ad375d970d10802335e302fdb8a8e4a76a9323bedf180b8ce160"
 sha256_texto: "4d9cd9df96f0301563e825001c6f4b657d95d4804cca048b776a34430cf16bd3"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 6.370, de 12/8/1993 (anexo I, item 635)"
+revogada: true
 ---
 
 # Lei nº 298, de 26 de agosto de 1952

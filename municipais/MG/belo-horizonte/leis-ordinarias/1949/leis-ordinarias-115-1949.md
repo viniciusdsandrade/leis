@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "b2cea6663d25375a505e1bf941749c7d4bf540784e11ceff7d795b95bbd7a2f9"
 sha256_texto: "6c19bda9112b4368b4e7bc663751ac091b90fb2161b4f684f34b4362981a3b38"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 6.370, de 12/8/1993 (anexo I, item 459)"
+revogada: true
 ---
 
 # Lei nº 115, de 22 de novembro de 1949

@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "135423bd8803cca4ab55425f5f9ee6220a5cdad7ea13dfef78dc756b3ddae252"
 sha256_texto: "f3c2c1debcccb010bfc81224d103ab7e1d511233b32d08de53457e1f08b1a53c"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 116, de 22/11/1949 (art. 15)"
+revogada: true
 ---
 
 # Lei nº 81, de 31 de março de 1949

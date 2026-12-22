@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "fe61908c5c0f3cce7c954706217be12133200517baaacb6dac8c6098c8ed2328"
 sha256_texto: "3b4330551dd11641739d31593d788e231969eb5e37ae1d49a89c07278ad661c9"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 11.520, de 16/6/2023, a partir de 15/9/2023 (anexo III, XXXVI c/c art. 2º)"
+revogada: true
 ---
 
 # Lei nº 423, de 22 de dezembro de 1954

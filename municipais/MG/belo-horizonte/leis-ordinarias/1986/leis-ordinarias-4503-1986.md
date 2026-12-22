@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "5c05d70224e3ab4d2576d40409bca9cfe754b4b88eb9e58a1801f5a0652d1fe5"
 sha256_texto: "e906ee40b7f408190b87379d9891aed7b55533404dc918319acf9237fdaa4872"
 baixado_em: "2026-12-07"
-revogada: null
+situacao: "Revogada pela Lei nº 11.352, de 6/4/2022 (art. 1º, DCCLXXX)"
+revogada: true
 ---
 
 # Lei nº 4.503, de 20 de junho de 1986

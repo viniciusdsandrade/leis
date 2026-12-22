@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "3b6fa468be4b6f4d96cbe8794d7047535f19fe016a12217c2efc633c3572a404"
 sha256_texto: "13667571cc3b753f5ee943981ce2bff333a97871324ea0e5170ce478ab109fb6"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 6.370, de 12/8/1993 (anexo I, item 578)"
+revogada: true
 ---
 
 # Lei nº 239, de 15 de outubro de 1951

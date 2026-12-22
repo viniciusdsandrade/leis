@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "0ff353204f9ffad650fa249def09bd23a611fbee13cf0985472e36b302f94bef"
 sha256_texto: "d0455f2b33687a8a8a536035a5c59e8e8684aafc22910620fb666803df68821f"
 baixado_em: "2026-12-07"
-revogada: null
+situacao: "Revogada pela Lei nº 11.520, de 16/6/2023, a partir de 15/9/2023 (anexo IV, CCXXX c/c art. 2º)"
+revogada: true
 ---
 
 # Lei nº 5.837, de 28 de dezembro de 1990

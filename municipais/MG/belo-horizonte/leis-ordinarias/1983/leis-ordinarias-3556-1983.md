@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "bc8f149e44730a3bf81e3e4336b5f25e7e82b498040a692d22e221ebc1bfea71"
 sha256_texto: "f5d5633cee3028d3029a2065190de5a9f826622b981c825ee6dd3669917c6d9f"
 baixado_em: "2026-12-08"
-revogada: null
+situacao: "Revogada pela Lei nº 12.016, de 21/5/2026, a partir de 19/8/2026 (art. 2º com vigência no art. 4º)"
+revogada: true
 ---
 
 # Lei nº 3.556, de 1 de março de 1983

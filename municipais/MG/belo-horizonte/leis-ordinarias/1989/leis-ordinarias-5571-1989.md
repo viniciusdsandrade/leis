@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "f15c1728baf151d239520bf77bc099fe40e26e342947365b9118c56734110f4a"
 sha256_texto: "98e5a55e4d2fd712715dea55b2622cd4993c47d42050a802e14eedf30a66cba9"
 baixado_em: "2026-12-07"
-revogada: null
+situacao: "Revogada pela Lei nº 11.352, de 6/4/2022 (art. 1º, CMXC)"
+revogada: true
 ---
 
 # Lei nº 5.571, de 20 de julho de 1989

@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "ce9d113502208d481c3de13fb4dc00e14a085e7f5e35262b1b2c71db9261b9be"
 sha256_texto: "fefc7585426bd8350fbb7daac833ff2e83a784c69f876f0d93004a3dddf48bf0"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 11.413, de 23/9/2022, a partir de 22/12/2022 (art. 9º, X c/c art. 11)"
+revogada: true
 ---
 
 # Lei nº 1.447, de 29 de janeiro de 1968

@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "f0926cf49fa7dabf6a7a5d28206c7aff25850fe6427d8af83736017ddb9179aa"
 sha256_texto: "2a520252b400dc3948ff646009fc8b5d5291e5c4c0bc05ce136df745dedb6414"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 11.520, de 16/6/2023, a partir de 15/9/2023 (anexo III, XXXVII c/c art. 2º)"
+revogada: true
 ---
 
 # Lei nº 431, de 29 de dezembro de 1954

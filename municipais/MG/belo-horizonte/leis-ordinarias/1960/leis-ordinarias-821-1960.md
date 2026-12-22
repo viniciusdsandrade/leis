@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "0727f2aebe646e8894f1957ac491bf314276d9a098af979e59ae84a67f1ad65e"
 sha256_texto: "fd96ca9cd1cc2cda80695447cae56a72d3bc2a61898788a5c94e312d2232f022"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Resolução nº 1.480, de 1º/10/1993 (§ 1º do art. 10)"
+revogada: true
 ---
 
 # Lei nº 821, de 26 de março de 1960

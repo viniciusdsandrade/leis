@@ -16,7 +16,8 @@ sha256_texto: "08e5fc31884c47a89ac9d100a6faf6750d0a19d571a5b42cba19ad1c123d020f"
 baixado_em: "2026-12-07"
 data_no_cadastro: "2007-03-29"
 observacao_data: "Data da epígrafe e do fecho do texto; a ficha do SIL traz outra."
-revogada: null
+situacao: "Revogada pela Lei nº 11.352, de 6/4/2022 (art. 1º, MDCIII)"
+revogada: true
 ---
 
 # Lei nº 9.348, de 28 de março de 2007

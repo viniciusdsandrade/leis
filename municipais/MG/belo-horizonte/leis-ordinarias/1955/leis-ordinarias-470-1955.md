@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "9066b20de137959f421e929c436942168e037f4d5c4ffa638c0f72af5cb3e72c"
 sha256_texto: "6e58d72161fb953981734f783272c0da645d6d9c511c0c35f3900deba38876a9"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 11.520, de 16/6/2023, a partir de 15/9/2023 (anexo III, XLIV c/c art. 2º)"
+revogada: true
 ---
 
 # Lei nº 470, de 30 de março de 1955

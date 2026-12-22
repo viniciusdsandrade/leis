@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "c97670faeb18354f0456ca969f6fa0ca902d0546f2a4e9ba25b98b7bff7389f9"
 sha256_texto: "2467ee28a077aaa915ce0ad2ffbe602e984f6a617862d9dca15d4802f49eb3ea"
 baixado_em: "2026-12-07"
-revogada: null
+situacao: "Revogada pela Lei nº 11.397, de 30/8/2022, a partir de 29/11/2022 (art. 106, LXXXVI)"
+revogada: true
 ---
 
 # Lei nº 8.283, de 27 de dezembro de 2001

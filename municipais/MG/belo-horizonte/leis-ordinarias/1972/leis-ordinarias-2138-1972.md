@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "935c4cf226086adb354145f6ad27788417efedac762ec0bdcfa4daa4cfd258ff"
 sha256_texto: "ec1fc5660fb6eb16899783a2a403acbe05ba1b79c8d98f35cf1e3cc0fa22ffc0"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 11.520, de 16/6/2023, a partir de 15/9/2023 (anexo III, CCCX c/c art. 2º)"
+revogada: true
 ---
 
 # Lei nº 2.138, de 1 de novembro de 1972

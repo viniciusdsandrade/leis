@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "89a5310ba0bfa7e1251db83f2e2749174cf0a4203d5de1c340d32383df2230a6"
 sha256_texto: "57abbc0bd32926a9db6dfcbbdb990db2171e2a8f36f50fc5728578d97e1c26ca"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 6.370, de 12/8/1993 (anexo I, item 489)"
+revogada: true
 ---
 
 # Lei nº 147, de 3 de julho de 1950

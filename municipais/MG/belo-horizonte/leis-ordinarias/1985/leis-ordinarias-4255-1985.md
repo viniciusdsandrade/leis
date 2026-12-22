@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "9f7d5cc47bb96a52514894c409533903b02f77f7961b13d2c9c89c696e152304"
 sha256_texto: "3b42c66be5266c0156e8af4f209f717e36c85a6c3f55fa2bfeec4efb7717c67c"
 baixado_em: "2026-12-08"
-revogada: null
+situacao: "Revogada pela Lei nº 11.352, de 6/4/2022 (art. 1º, DCCXXVII)"
+revogada: true
 ---
 
 # Lei nº 4.255, de 5 de dezembro de 1985

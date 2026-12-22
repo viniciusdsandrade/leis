@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "4e648b3109040158ee9050191e975d7ec5448fee9b99f0c58d0e7c98f4a3a2f2"
 sha256_texto: "975d87cdf308ef924ed4a52a7a615c5f99b30ab61e6f2dc63649410f823b5c37"
 baixado_em: "2026-12-08"
-revogada: null
+situacao: "Revogada pela Lei nº 11.520, de 16/6/2023, a partir de 15/9/2023 (anexo IV, CLXVI, c/c art. 2º)"
+revogada: true
 ---
 
 # Lei nº 3.352, de 20 de agosto de 1981

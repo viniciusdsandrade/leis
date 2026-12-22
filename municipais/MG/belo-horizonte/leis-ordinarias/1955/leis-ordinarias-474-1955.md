@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "fb83847e63f77b6ba7cfb8c6b375d061812b69f410c8e098a952129d4ccde76e"
 sha256_texto: "faaf2971f6c6acc7536fafcac310b9a821452279b814c854858147924a8f7103"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 11.520, de 16/6/2023, a partir de 15/9/2023 (anexo IV, XVIII c/c art. 2º)"
+revogada: true
 ---
 
 # Lei nº 474, de 2 de maio de 1955

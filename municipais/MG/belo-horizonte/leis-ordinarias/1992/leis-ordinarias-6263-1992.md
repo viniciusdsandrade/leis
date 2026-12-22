@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "1074efd5e40ada8ca95c91d3d5c50f9e8e3a070aafe5c0c1141906775303d741"
 sha256_texto: "ded622509f77de7c22b714c4b1bcd1b42f90389d329ae41a4575d53cf4060227"
 baixado_em: "2026-12-07"
-revogada: null
+situacao: "Revogada pela Lei nº 8.502, de 6/3/2003 (art. 49)"
+revogada: true
 ---
 
 # Lei nº 6.263, de 20 de novembro de 1992

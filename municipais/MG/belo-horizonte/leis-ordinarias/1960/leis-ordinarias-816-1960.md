@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "12a5958a97ddb2b81efead8a487d1015d8ff06c53c02c1fcf874e20f73471d98"
 sha256_texto: "af2ca0bdf4a97a840d9b69872a69272e50ab301cf56dd599a722f0ea96a90c2d"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Resolução nº 1.480, de 1º/10/1993 (§ 1º do art. 10)"
+revogada: true
 ---
 
 # Lei nº 816, de 28 de janeiro de 1960

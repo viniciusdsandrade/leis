@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "39920d527e3f747cae617c0a12fa3d49181ba476d0aa8891e7fb5c633f2a8579"
 sha256_texto: "7f4b71a165a55a4ee586074898bea8d0edf51e5b0e6421ecefe2f9ac46173d4b"
 baixado_em: "2026-12-08"
-revogada: null
+situacao: "Revogada pela Lei nº 11.520, de 16/6/2023, a partir de 15/9/2023 (anexo IV, CXCVI, c/c art. 2º)"
+revogada: true
 ---
 
 # Lei nº 4.346, de 11 de março de 1986

@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "992ecf54bd89d043b0bf886df653c8230a97026388a2fd7f0371413ae7af2313"
 sha256_texto: "78f07104b766a2b685a39ff87b69a426c92f71ec2dab81737f39a80c79e85c8f"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 11.520, de 16/6/2023, a partir de 15/9/2023 (anexo III, LXXII c/c art. 2º)"
+revogada: true
 ---
 
 # Lei nº 575, de 1 de outubro de 1956

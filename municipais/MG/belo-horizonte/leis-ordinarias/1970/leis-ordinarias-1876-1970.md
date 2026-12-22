@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "2eb89cb5a45bfc93d39ac9d84465b7d1ddad2b152c0a56b2d41c3171f7f12a2c"
 sha256_texto: "4d364e02c4c780b0e47e54397b6c3e632b9797c94bf6d96e59ce7de556fab937"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 11.352, de 6/4/2022 (art. 1º, CLVIII)"
+revogada: true
 ---
 
 # Lei nº 1.876, de 2 de outubro de 1970

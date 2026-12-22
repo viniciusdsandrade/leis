@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "45264191e3b13c94d70624c9146c71f93cecb5b67ec1683a34291e3d70323403"
 sha256_texto: "6abeb825cec571a85c2fecc00aebdbafbd81cc6fe27cc24678c139339962c301"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 11.520, de 16/6/2023, a partir de 15/9/2023 (anexo IV, LXVI c/c art. 2º)"
+revogada: true
 ---
 
 # Lei nº 894, de 8 de agosto de 1961

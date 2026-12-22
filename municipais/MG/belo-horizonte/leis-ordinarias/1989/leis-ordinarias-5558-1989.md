@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "75988a01d2991a9ba1f5e543d57d823ec4856b1e3e3dae528517107ed29f378e"
 sha256_texto: "2e8cbbbe8c2bb71cbafdeef2367f7bc06ff067c1026f2b8b3c98d58d3bf15015"
 baixado_em: "2026-12-07"
-revogada: null
+situacao: "Revogada pela Resolução nº 2.024, de 23/6/1997 (art. 126, I)"
+revogada: true
 ---
 
 # Lei nº 5.558, de 10 de maio de 1989

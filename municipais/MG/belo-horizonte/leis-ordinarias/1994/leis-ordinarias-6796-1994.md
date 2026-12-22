@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "3c80a03dd629aa38a30eb958c88a7def268bc4afbfecd8c72df894c5cbfdf76d"
 sha256_texto: "8675306b3f6a306a860e804a69f8240ab250d363857fae28c420b5e64ee43329"
 baixado_em: "2026-12-07"
-revogada: null
+situacao: "Revogada pela Lei nº 7.160, de 20/8/1996 (art. 6º)"
+revogada: true
 ---
 
 # Lei nº 6.796, de 22 de dezembro de 1994

@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "7cc43fd46f190a09ad1b2d12feb28fe9c87e827c9f5b0b0c9f2b603bb26be6de"
 sha256_texto: "af9a2482dfd7f0ee5dcc3e54be72f7a02b0e6ae005d172cb5e13ddf0c7dbf599"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 6.370, de 12/8/1993 (anexo I, item 477)"
+revogada: true
 ---
 
 # Lei nº 134, de 29 de abril de 1950

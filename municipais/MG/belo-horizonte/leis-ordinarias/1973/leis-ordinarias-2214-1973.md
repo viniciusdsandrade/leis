@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "395982a230c510206932c09ce4ade4c28753a3b92884dd58d909c6b8ffd137d9"
 sha256_texto: "65cdd47d4b69deee39b0e4ccb563eff3621e250d48a48914d4dc7d39e7179f2a"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 12.016, de 21/5/2026, a partir de 19/8/2026 (art. 3º com vigência no art. 4º)"
+revogada: true
 ---
 
 # Lei nº 2.214, de 25 de julho de 1973

@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "d4ae6c5be5f3226c4ba9dcc3f7790ed5bcb2f0a81bf1d4da37d6809afc6d6faf"
 sha256_texto: "d1160b5bfa790f25b828592a09989ad5c3aa02d812100f93188e03f89d452e93"
 baixado_em: "2026-12-07"
-revogada: null
+situacao: "Revogada pela Lei nº 11.413, de 23/9/2022, a partir de 22/12/2022 (art. 9º, XXI c/c art. 11)"
+revogada: true
 ---
 
 # Lei nº 8.150, de 4 de janeiro de 2001

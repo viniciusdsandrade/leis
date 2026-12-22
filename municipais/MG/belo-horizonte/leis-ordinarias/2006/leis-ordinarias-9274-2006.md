@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "24d39771758f0d9dd1b4f9cb970bb00f36ebdf7ccf2d41e0f338d9d2e255cd3d"
 sha256_texto: "1158510a3921cc2cef13049c692634fd25ddcc9693c528be4d703fdd196ecd9e"
 baixado_em: "2026-12-07"
-revogada: null
+situacao: "Revogada pela Lei nº 11.520, de 16/6/2023, a partir de 15/9/2023 (anexo I, XV c/c art. 2º)"
+revogada: true
 ---
 
 # Lei nº 9.274, de 9 de novembro de 2006

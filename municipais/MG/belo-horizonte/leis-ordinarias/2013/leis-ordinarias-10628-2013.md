@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "2b8eaef8fda6477eea68cc14dcb305a2c184ac2dfd5fba4d6c58880533866062"
 sha256_texto: "1083d1e3722085c585016bf99a235b93e82ab2c231706f3aee5b5e16cd3e0586"
 baixado_em: "2026-12-07"
-revogada: null
+situacao: "Revogada pela Lei nº 11.181, de 8/8/2019 (art. 408, XVII)"
+revogada: true
 ---
 
 # Lei nº 10.628, de 5 de julho de 2013

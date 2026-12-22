@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "06bd1669d3964e1d70d891f62aeffab0ce36c638dc9cd1aa33b95e68a5e71c08"
 sha256_texto: "e091d08629d9ef68b171e1a60f5798ced1434dc45653019f53c711fb23558c75"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Resolução nº 1.480, de 1º/10/1993 (§ 1º do art. 10)"
+revogada: true
 ---
 
 # Lei nº 1.519, de 28 de agosto de 1968

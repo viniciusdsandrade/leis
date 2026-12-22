@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "a07f5c0a599e1eb08bddbd7931d0cd4581431a92aabe8f7f9137aa0dad54cb17"
 sha256_texto: "3a9cbd9681b100d5cc93e1842e429124f5cae90161578f4157d5f7ead52bb210"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Resolução nº 1.480, de 1º/10/1993 (§ 1º do art. 10)"
+revogada: true
 ---
 
 # Lei nº 1.777, de 6 de março de 1970

@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "15e9787df9474fa3271e77e598fb71b0ce882cdd43fb804f9440e9e2b198510d"
 sha256_texto: "1f0e39d6560d60d60a9c127548969819abe5bc85afc59eb2fbfbd1f04b4cfd3f"
 baixado_em: "2026-12-07"
-revogada: null
+situacao: "Revogada pela Lei nº 11.520, de 16/6/2023, a partir de 15/9/2023 (anexo I, II c/c art. 2º)"
+revogada: true
 ---
 
 # Lei nº 6.898, de 6 de julho de 1995

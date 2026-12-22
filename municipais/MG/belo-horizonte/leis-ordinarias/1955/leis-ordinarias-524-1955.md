@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "9599705bc8e6c0cfc6c4c966296b6dbaf5775ec768b205e4774ff4c1b7b53c58"
 sha256_texto: "c3b96fdb920b6ae89d005d1e478c0b4e21077b4eca6e95c5e9b493bcaefc3b6d"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 11.520, de 16/6/2023, a partir de 15/9/2023 (anexo III, LVIII c/c art. 2º)"
+revogada: true
 ---
 
 # Lei nº 524, de 3 de dezembro de 1955

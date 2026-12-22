@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "131b9b3fe37988a7d5534f299f066be4e5633bccc6ca2f3e9997e769fda109a8"
 sha256_texto: "020e5ea87d12b3a93eaeb8456b95d06303013b7585bdffcea2f0cb2b68e420c7"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Resolução nº 1.480, de 1º/10/1993 (§ 1º do art. 10)"
+revogada: true
 ---
 
 # Lei nº 1.631, de 2 de abril de 1969

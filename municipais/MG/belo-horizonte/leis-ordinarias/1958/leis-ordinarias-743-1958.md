@@ -15,7 +15,8 @@ sha256_texto: "79ace7fc2ad670536ba4adfca074b1f6f0d42301749bf96eef0c4c4223047804"
 baixado_em: "2026-12-09"
 data_no_cadastro: "1959-01-26"
 observacao_data: "Data da epígrafe e do fecho do texto; a ficha do SIL traz a da promulgação posterior de partes vetadas."
-revogada: null
+situacao: "Revogada pela Lei nº 11.520, de 16/6/2023, a partir de 15/9/2023 (anexo II, XI c/c art. 2º)"
+revogada: true
 ---
 
 # Lei nº 743, de 5 de dezembro de 1958

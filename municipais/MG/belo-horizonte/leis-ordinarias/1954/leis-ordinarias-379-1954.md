@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "702835be563fbe82882805cfc2b5106cdcd6be1ea62a20cc19f3163ce3c1bc26"
 sha256_texto: "4e036e6ab576b61c8b62856f8d158ad4ab7acbaa6c110fb5f7de20ada5856e97"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 11.520, de 16/6/2023, a partir de 15/9/2023 (anexo IV, VI c/c art. 2º)"
+revogada: true
 ---
 
 # Lei nº 379, de 31 de março de 1954

@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "c14cacf69e59d3d6aa226f1a5520e376c90a5f17e28caf91281ec4b5b5452d2e"
 sha256_texto: "1c1fc2260a8c013ea750798852f517a8ca4878e55b5f5ce078ee45e8460080fe"
 baixado_em: "2026-12-07"
-revogada: null
+situacao: "Revogada pela Lei nº 11.413, de 23/9/2022, a partir de 22/12/2022 (art. 9º, XXV c/c art. 11)"
+revogada: true
 ---
 
 # Lei nº 8.591, de 18 de junho de 2003

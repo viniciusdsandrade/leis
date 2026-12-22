@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "d2cc145f4870cb88dec410652629290064f8118e91f9174d7101e919a4048d7d"
 sha256_texto: "51df43a262da25c81a414817224cbb08214d2b4b8b8497733f5cd5b7ad18aeaf"
 baixado_em: "2026-12-08"
-revogada: null
+situacao: "Revogada pela Lei nº 11.352 de 06/04/2022 (art. 1º, CDXLIII)"
+revogada: true
 ---
 
 # Lei nº 2.960, de 21 de julho de 1978

@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "c4a6a34c689673483bc777114c2f22cd0404c5f80bc9346dc3fb0599945e2a39"
 sha256_texto: "628058db4db64cebece1ca958bd3258c68b67a7e591d0009156a3ce2dedd0ec0"
 baixado_em: "2026-12-07"
-revogada: null
+situacao: "Revogada pela Lei nº 6.503, de 5/1/1994 (art. 3º)"
+revogada: true
 ---
 
 # Lei nº 6.073, de 9 de janeiro de 1992

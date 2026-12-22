@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "e88c9b95972f415f4a647cb6c2bc7ef4c337d0c6b5a40cfce83385d1a1129034"
 sha256_texto: "a7ec850ff723d0f748ec2fff670554083053be5bb023fb4e375f1eeeab687ba7"
 baixado_em: "2026-12-07"
-revogada: null
+situacao: "Revogada pela Lei nº 10.379, de 9/1/2012 (art. 5º)"
+revogada: true
 ---
 
 # Lei nº 7.033, de 30 de janeiro de 1996

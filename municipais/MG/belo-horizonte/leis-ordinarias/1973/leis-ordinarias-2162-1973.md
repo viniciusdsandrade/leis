@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "36200c3e4055fee498d5fedd02af571700d5d5f35262fc428737c90090079efb"
 sha256_texto: "c6932e9b8db4fbcd90b303c5cf14e48cd65ebc3bfd3caebcbf5f5df5509eb01b"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 11.352, de 6/4/2022 (art. 1º, CCXLVIII)"
+revogada: true
 ---
 
 # Lei nº 2.162, de 9 de janeiro de 1973

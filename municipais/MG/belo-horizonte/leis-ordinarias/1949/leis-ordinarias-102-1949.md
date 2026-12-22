@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "e8cb9b7f0283e079e7607b584ecc47af16259649014e6162960dde73aed0abc6"
 sha256_texto: "abefd25c3fe7c8f1a3041467caba863fd17629b581c30fcd2d3d9254b24a02e1"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 6.370, de 12/8/1993 (anexo I, item 448)"
+revogada: true
 ---
 
 # Lei nº 102, de 5 de setembro de 1949

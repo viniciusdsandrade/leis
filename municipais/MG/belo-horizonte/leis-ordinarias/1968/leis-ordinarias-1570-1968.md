@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "6c87b9109682b84c915f00ceb445159617cdb2241eb28dfc2e7d0dcbfab9a93e"
 sha256_texto: "ef470f7ea7481e2e96a479d63037c486681f1b749ac6548eaf4f701b8b462a11"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Resolução nº 1.480, de 1º/10/1993 (§ 1º do art. 10)"
+revogada: true
 ---
 
 # Lei nº 1.570, de 29 de outubro de 1968

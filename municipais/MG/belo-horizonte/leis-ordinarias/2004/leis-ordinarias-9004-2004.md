@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "206f9717767f0d661d949e22f62eb36ad1b63f6b9ee4e0c5699721471e0fc118"
 sha256_texto: "2f497bf4b0c262ae9ae31c4ec6814f4afc7dd3e1ad1a61958a9c6bf83159fdfb"
 baixado_em: "2026-12-07"
-revogada: null
+situacao: "Revogada pela Lei nº 11.352, de 6/4/2022 (art. 1º, MDXII)"
+revogada: true
 ---
 
 # Lei nº 9.004, de 29 de dezembro de 2004

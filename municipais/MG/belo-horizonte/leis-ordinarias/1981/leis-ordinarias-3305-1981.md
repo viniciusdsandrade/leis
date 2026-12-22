@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "a5c0a9c5169402d3b049b5f55b838f48674178ec40322ffc3f9aa5551a133633"
 sha256_texto: "9362c3890f53e47d764e90f1867d0dbe48cc6de8c145fd77743ebe5260cfeb8e"
 baixado_em: "2026-12-08"
-revogada: null
+situacao: "Revogada pela Lei nº 11.352 de 06/04/2022 (art. 1º, DVII)"
+revogada: true
 ---
 
 # Lei nº 3.305, de 9 de fevereiro de 1981

@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "ee8a628b4340179d39ce50f9041032722f17a31f3858dc5d17b22b120ca891f3"
 sha256_texto: "f138abfab0d7f2c44e8627986ee05ab95736f321d10e5538e22ef350ea046eb4"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 2.036, de 14/1/1972 (art. 15)"
+revogada: true
 ---
 
 # Lei nº 17, de 20 de março de 1948

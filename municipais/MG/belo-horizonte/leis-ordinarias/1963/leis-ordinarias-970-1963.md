@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "429098232b426e42d33d963ae92c422172a824e59d428f14be9260aa68632d5f"
 sha256_texto: "f850d55b84db852638763c8a5d2cf816d33c2e9d9256cfe3663847e7cc2c9256"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 11.520, de 16/6/2023, a partir de 15/9/2023 (anexo III, CLIII c/c art. 2º)"
+revogada: true
 ---
 
 # Lei nº 970, de 5 de janeiro de 1963

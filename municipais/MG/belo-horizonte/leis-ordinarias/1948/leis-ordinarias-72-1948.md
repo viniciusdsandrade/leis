@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "4864d663fc6526dc173f3258286c2e108432ec762f082756e6dc3809a7e38299"
 sha256_texto: "9c67758b55e4c6a9e3e8c547c64a7e42b7b920a35afd85cfc757773899a62b11"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 6.370, de 12/8/1993 (anexo I, item 423)"
+revogada: true
 ---
 
 # Lei nº 72, de 28 de dezembro de 1948

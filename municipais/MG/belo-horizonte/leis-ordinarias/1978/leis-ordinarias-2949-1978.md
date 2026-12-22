@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "1137d550f8d82711e483e8728641b0dd1ce345306439a7af4d3908b48937664b"
 sha256_texto: "afa17a7ff60b78c18073a4683da075b1afb3a493cc76ff436ddfa0c43a227bcd"
 baixado_em: "2026-12-08"
-revogada: null
+situacao: "Revogada pela Lei nº 11.352 de 06/04/2022 (art. 1º, CDXL)"
+revogada: true
 ---
 
 # Lei nº 2.949, de 11 de julho de 1978

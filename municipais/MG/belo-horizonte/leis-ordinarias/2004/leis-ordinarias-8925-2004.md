@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "e93350c006ff5ca0045e3a43b7cd3efe5c4f53df12ea93808819ab1b6e40f137"
 sha256_texto: "b6f708e7493a3f13599689436247fc281492c55f818c9e72d96984f55ea22358"
 baixado_em: "2026-12-07"
-revogada: null
+situacao: "Revogada pela Lei nº 11.397, de 30/8/2022, a partir de 29/11/2022 (art. 106, CXX)"
+revogada: true
 ---
 
 # Lei nº 8.925, de 2 de agosto de 2004

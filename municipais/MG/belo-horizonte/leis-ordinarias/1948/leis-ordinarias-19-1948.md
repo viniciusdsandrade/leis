@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "ec8b32cb6a51e3513cf32fb4369c7a47e0adc33507ea00132d034e9c7f8733df"
 sha256_texto: "ef1b866acfb48b2498358f337cd0a54c42f439d6094f8dc90957df728a2808b1"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 6.370, de 12/8/1993 (anexo I, item 375)"
+revogada: true
 ---
 
 # Lei nº 19, de 5 de maio de 1948

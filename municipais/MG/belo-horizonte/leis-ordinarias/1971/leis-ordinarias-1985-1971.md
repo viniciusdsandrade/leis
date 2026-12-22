@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "dea87a16f3e5f07288fe87018c78949ab598e6633689992e94fda1678f51fe99"
 sha256_texto: "cd726579c34204b5b0e98cb4bf4c267433e14cd598b40259b284061717afbf3e"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 11.520, de 16/6/2023, a partir de 15/9/2023 (anexo IV, CXXVII, c/c art. 2º)"
+revogada: true
 ---
 
 # Lei nº 1.985, de 19 de agosto de 1971

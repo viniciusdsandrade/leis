@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "01fa12ad8e5bfd82de06384ed040992e0fdcc5cbf5ec5dbe4d2a2290c9d3b9ed"
 sha256_texto: "309324a5e9592b8cc2331441a13d6d4515a4b0fafe777d3dfcea3d1c56d89971"
 baixado_em: "2026-12-07"
-revogada: null
+situacao: "Revogada pela Lei nº 7.166, de 2/5/2006 (art. 117, VI)"
+revogada: true
 ---
 
 # Lei nº 4.850, de 19 de outubro de 1987

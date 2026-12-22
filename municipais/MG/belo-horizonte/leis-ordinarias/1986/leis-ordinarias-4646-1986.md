@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "f6207f7ac70533c249f02440684d9b0b435db161f663d1924639544e010df3aa"
 sha256_texto: "b336872c4e40320c27f60e7e2ab0d020609e5bc0aa8e2950b454ebd3bc6799f1"
 baixado_em: "2026-12-07"
-revogada: null
+situacao: "Revogada pela Lei nº 11.352, de 6/4/2022 (art. 1º, DCCCX)"
+revogada: true
 ---
 
 # Lei nº 4.646, de 19 de dezembro de 1986

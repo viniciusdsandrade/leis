@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "74080308060b6914c6cc4dd3b6b88f64e440a75a676aaddb8b9f4f70b5ec1b2c"
 sha256_texto: "37c9774a2f70d0a6ec1aceceea1044fe196df051ad5638ebd8951fbd43b46235"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 11.520, de 16/6/2023, a partir de 15/9/2023 (anexo III, CXX c/c art. 2º)"
+revogada: true
 ---
 
 # Lei nº 757, de 26 de dezembro de 1958

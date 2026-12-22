@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "a0dbb92537a79be48266dece78fb7d4a73c80a0fc6a4e23f34257f8b2d1fabc6"
 sha256_texto: "2d5bd6a6d02b9b0059dd4a49db27f26cf7fe502f4d4ab019af3591cca7bcadab"
 baixado_em: "2026-12-07"
-revogada: null
+situacao: "Revogada pela Lei nº 8.225, de 28/9/2001 (art. 1º)"
+revogada: true
 ---
 
 # Lei nº 6.734, de 20 de setembro de 1994

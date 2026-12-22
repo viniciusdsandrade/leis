@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "06994dcfdef7d4e67dad97edaf79c5d0142301aec50154ca4630a220c6b44873"
 sha256_texto: "6ac01e0035b1d770acb7629115f3929c79648f5cbf66e04ffb1dff9a2e7a0ef2"
 baixado_em: "2026-12-07"
-revogada: null
+situacao: "Revogada pela Lei nº 11.520, de 16/6/2023, a partir de 15/9/2023 (anexo I, XXI c/c art. 2º)"
+revogada: true
 ---
 
 # Lei nº 9.541, de 1 de abril de 2008

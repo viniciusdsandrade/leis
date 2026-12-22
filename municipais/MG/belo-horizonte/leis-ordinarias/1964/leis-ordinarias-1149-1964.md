@@ -15,7 +15,8 @@ sha256_texto: "ddd2cd36d219540c98690493cbad7215bb530da2661b1a495f430f8a014b17dd"
 baixado_em: "2026-12-09"
 data_no_cadastro: "1965-05-11"
 observacao_data: "Data da epígrafe e do fecho do texto; a ficha do SIL traz a da promulgação posterior de partes vetadas."
-revogada: null
+situacao: "Revogada pela Lei nº 11.520, de 16/6/2023, a partir de 15/9/2023 (anexo II, XVIII c/c art. 2º)"
+revogada: true
 ---
 
 # Lei nº 1.149, de 10 de novembro de 1964

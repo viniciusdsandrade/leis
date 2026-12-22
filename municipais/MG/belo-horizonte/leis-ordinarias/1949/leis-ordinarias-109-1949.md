@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "db19f9ef87cf4e7e57cdbcb030bb2389d9f04b01bf09f9b94a641ec29ebfa545"
 sha256_texto: "db958cea799a8f19edfe34884166d0470c4c1ec17f4982e61af65ee035bfc139"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 187, de 15/2/1951 (art. 1º)"
+revogada: true
 ---
 
 # Lei nº 109, de 19 de outubro de 1949

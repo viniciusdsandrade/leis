@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "80fab7e38ce7cc2603ac95dd4cdb9c942298cdc8bcd8113b51b15c63b89496c5"
 sha256_texto: "1462e82ccf770863262d50af244d86474ac7e893a226c8dcda4f332490616c85"
 baixado_em: "2026-12-07"
-revogada: null
+situacao: "Revogada pela Lei nº 11.413, de 23/9/2022, a partir de 22/12/2022 (art. 9º, XXIX c/c art. 11)"
+revogada: true
 ---
 
 # Lei nº 9.239, de 26 de julho de 2006

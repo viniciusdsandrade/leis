@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "97f009590ddff0eee12aac71059e7b2e425ad403f0ee9bcdd1698f9cf58d43d5"
 sha256_texto: "b921c39505405bd496f4e8ed5c4f7694a6a7bc80a73906a8a80b9fabc87abc71"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 6.370, de 12/8/1993 (anexo I, item 610)"
+revogada: true
 ---
 
 # Lei nº 272, de 14 de fevereiro de 1952

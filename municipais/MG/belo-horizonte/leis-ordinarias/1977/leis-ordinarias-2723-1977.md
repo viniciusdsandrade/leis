@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "f01367938f5aa571865099e50c5506166f48c70e514092786bfc4e0c55cbdd70"
 sha256_texto: "47f19b8f80d510a1e68b0bccafdf107211b3df84dab9b7f7bf8c1baf9be204b4"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 11.520, de 16/6/2023, a partir de 15/9/2023 (anexo IV, CL, c/c art. 2º)"
+revogada: true
 ---
 
 # Lei nº 2.723, de 29 de março de 1977

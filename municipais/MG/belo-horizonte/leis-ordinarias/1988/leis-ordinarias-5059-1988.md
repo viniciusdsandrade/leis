@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "f9b96aaa4f672178c5e5e9e067023c80148131830b13b92b96d0d996b3dcb9a9"
 sha256_texto: "ed4faba286c41e6f5d4089f39c11e33dd927d76d472bdf132c425eea6b02d8b6"
 baixado_em: "2026-12-07"
-revogada: null
+situacao: "Revogada pela Lei nº 11.352, de 6/4/2022 (art. 1º, CMXIV)"
+revogada: true
 ---
 
 # Lei nº 5.059, de 25 de março de 1988

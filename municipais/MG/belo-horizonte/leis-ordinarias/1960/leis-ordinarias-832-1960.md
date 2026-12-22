@@ -14,6 +14,7 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "1abd011b7c47101feb058b9682cb69cc67041a866892f3c5efee61c6dec451ea"
 sha256_texto: "060dfcd3c0b1b59a387ee458390911a3b11af29a55ba5b2a6fdb2764d3d89313"
 baixado_em: "2026-12-09"
+situacao: "Revogação pela Lei nº 6.725, de 29/08/1994 (inciso XXIV do art. 66), ato declarado inconstitucional pelo Tribunal de Justiça de Minas Gerais (ADI nº 1.0000.00.041895-4)"
 revogada: null
 ---
 

@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "f699ffa97da41b5f32b583d80818fbda628201b08369378665497ed60ddc58a8"
 sha256_texto: "b43acfa335ff595f525ff4457dd5db7e1167fc16b46ec19c016e517df033b0d2"
 baixado_em: "2026-12-07"
-revogada: null
+situacao: "Revogada pela Lei nº 7.636, de 12/1/1999 (art. 3º)"
+revogada: true
 ---
 
 # Lei nº 7.484, de 31 de março de 1998

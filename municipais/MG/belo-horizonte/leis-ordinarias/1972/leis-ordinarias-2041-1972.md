@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "f1747090ed4718b4ab0ceec5383cdfd3f47073681a944aa339e2dab487f1619c"
 sha256_texto: "fe0b862f3c194b8a75115870cbadb48d41adabb24a1f5f7134c59b028caf8264"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 11.520, de 16/6/2023, a partir de 15/9/2023 (anexo IV, CXXX, c/c art. 2º)"
+revogada: true
 ---
 
 # Lei nº 2.041, de 3 de março de 1972

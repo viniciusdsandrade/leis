@@ -15,7 +15,8 @@ sha256_texto: "f18e330f2814e85adf964c55c6d8fcbdb9cb403d532cde7f6d18b85070c46fea"
 baixado_em: "2026-12-07"
 data_no_cadastro: "1998-10-27"
 observacao_data: "Data da epígrafe e do fecho do texto; a ficha do SIL traz a da promulgação posterior de partes vetadas."
-revogada: null
+situacao: "Revogada pela Lei nº 11.397, de 30/8/2022, a partir de 29/11/2022 (art. 106, LXI)"
+revogada: true
 ---
 
 # Lei nº 7.566, de 1 de setembro de 1998

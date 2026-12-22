@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "1123bf8dd8c489a1fa9fa5edfbdb1a67a0e97f86395b793dacc6c4271aae9036"
 sha256_texto: "886b424824279eddc27d2422a9c97517507a8d65483a4ea6f6a07a691e1572c7"
 baixado_em: "2026-12-07"
-revogada: null
+situacao: "Revogada pela Lei nº 11.352, de 6/4/2022 (art. 1º, MCDIII)"
+revogada: true
 ---
 
 # Lei nº 8.509, de 19 de março de 2003

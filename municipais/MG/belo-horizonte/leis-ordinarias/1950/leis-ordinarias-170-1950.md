@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "dd1e68fcd70dc7d7ff59026bb9962cb2e3d7a20d952bab578370325ba1ba72f3"
 sha256_texto: "824f45f7bda82074279982522407beddbfa14ddae488518f2a849742961ba626"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 6.370, de 12/8/1993 (anexo I, item 511)"
+revogada: true
 ---
 
 # Lei nº 170, de 6 de dezembro de 1950

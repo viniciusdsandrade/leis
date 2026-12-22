@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "7aea1991167e6a7b60342f0ab8fe139af9d86db6604c51ea8930cbcf6531326b"
 sha256_texto: "d0f5e97ca6b17b372266a0158983dcee01b669432484f796fbdb8543eedb6df4"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 11.352, de 6/4/2022 (art. 1º, V)"
+revogada: true
 ---
 
 # Lei nº 865, de 2 de março de 1961

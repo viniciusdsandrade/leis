@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "3183ca11fb5a9076ed99a3950e745a55cd003c40a6bfa1d0e60e0ce05baf7276"
 sha256_texto: "dc2a60965447f7d4af48eac22fc4a22378fa858f6d060c84081c38c826a5a229"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 11.352, de 6/4/2022 (art. 1º, CCLI)"
+revogada: true
 ---
 
 # Lei nº 2.194, de 13 de junho de 1973

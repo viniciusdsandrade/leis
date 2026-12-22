@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "fa5d2a08fa4a4d24a7229b3da375157abd3d05ed563caf8c9d6e486c38356ac7"
 sha256_texto: "7aba8423ba3dcdf06b29cbf073e8451cc63e86c25e7ca4963a796e21eb082ce4"
 baixado_em: "2026-12-07"
-revogada: null
+situacao: "Revogada pela Lei nº 11.520, de 16/6/2023, a partir de 15/9/2023 (anexo V, XVI, c/c art. 2º)"
+revogada: true
 ---
 
 # Lei nº 4.608, de 28 de novembro de 1986

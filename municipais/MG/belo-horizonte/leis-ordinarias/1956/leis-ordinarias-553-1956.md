@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "c4b9debb3117ca7015327f2ebc3318876a85b14c752f25dfe0e66245cbabc02f"
 sha256_texto: "c23de1ef584d40c85d57d140ece7fa5e24d24c314aed09bfbdbc5870286dd22d"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 11.349, de 15 de março de 2022 (art. 6º, XI)"
+revogada: true
 ---
 
 # Lei nº 553, de 31 de julho de 1956

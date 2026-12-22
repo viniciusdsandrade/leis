@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "72dcfff23efc7c5f51c5f683c2b8b18302f78ee4fa733e4b4244e30599df6801"
 sha256_texto: "1c6fa1b4090550a3add7f014589d2e483b88fbee38034274013ca77fa8317dfb"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 11.352, de 6/4/2022 (art. 1º, CCLXVI)"
+revogada: true
 ---
 
 # Lei nº 2.258, de 4 de dezembro de 1973

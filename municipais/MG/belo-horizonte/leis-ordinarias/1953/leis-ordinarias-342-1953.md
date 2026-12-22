@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "ae3ed3f866c2a72b94e256be465e8bbf062deaa22f67d2064b35f883d1cb3546"
 sha256_texto: "39da5f71fa695f694b66e989aed5297a50485580d77727bb96f3147822618e99"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 11.520, de 16/6/2023, a partir de 15/9/2023 (anexo III, VII c/c art. 2º)"
+revogada: true
 ---
 
 # Lei nº 342, de 27 de agosto de 1953

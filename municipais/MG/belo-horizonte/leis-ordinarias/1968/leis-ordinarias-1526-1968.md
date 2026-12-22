@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "769fa717a630d81b3e0506810978ab660c51235d1af876b61293b8527720d542"
 sha256_texto: "e4784c2245efa92233320fb8795ff8888fb4e1548f1d086f170a12da5b8f46aa"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 11.352, de 6/4/2022 (art. 1º, LXXXIV)"
+revogada: true
 ---
 
 # Lei nº 1.526, de 5 de setembro de 1968

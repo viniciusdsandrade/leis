@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "0d1c7c040e96b8a4d0a1d03e89fcd527dc0217cbe33e6d9007527ff62659ce6d"
 sha256_texto: "274e9b32db7af0eca7a1d8305498d6ec8a56877cdf5726fc138a61d3d6783690"
 baixado_em: "2026-12-07"
-revogada: null
+situacao: "Revogada pela Lei nº 11.304, de 9/8/2021 (art. 14)"
+revogada: true
 ---
 
 # Lei nº 9.671, de 30 de dezembro de 2008

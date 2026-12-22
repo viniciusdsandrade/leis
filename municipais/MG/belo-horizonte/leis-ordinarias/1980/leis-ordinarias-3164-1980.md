@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "fa783bb6b6dd019953e5f671b4b0efdd279cb18898bec8f6858744229e06e1ad"
 sha256_texto: "7de8cf73fc794bdf67f77ed8506fcce6007171e2b3b85d8ba2eb1ef51ec81564"
 baixado_em: "2026-12-08"
-revogada: null
+situacao: "Revogada pela Lei nº 11.352 de 06/04/2022 (art. 1º, CDLXXIX)"
+revogada: true
 ---
 
 # Lei nº 3.164, de 17 de janeiro de 1980

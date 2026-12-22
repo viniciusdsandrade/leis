@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "51ce560b64e83b1ea759e85c91fd66b79acaa1fb149ac6bb82618ceed4404063"
 sha256_texto: "7aedd2f8d9c919845acebef57a1380a097fa244f1213e78a281d207115c1d96a"
 baixado_em: "2026-12-07"
-revogada: null
+situacao: "Revogada pela Lei nº 8.616, de 14/7/2003 (art. 333, XLIX)"
+revogada: true
 ---
 
 # Lei nº 6.244, de 28 de setembro de 1992

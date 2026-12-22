@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "7a33260eddc6decb6cd1601ad1d457b32666ca5a1ca2e0ff4bc4ad9017ab26c3"
 sha256_texto: "be9a46fe58ee7e3cdc9b9000c258939e4e48150f14876e7c04da139c6537dda4"
 baixado_em: "2026-12-07"
-revogada: null
+situacao: "Revogada pela Lei nº 11.065, de 1º/8/2017 (art. 179, VII)"
+revogada: true
 ---
 
 # Lei nº 8.146, de 29 de dezembro de 2000

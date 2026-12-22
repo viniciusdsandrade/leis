@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "1d901f0f3bf9e08c9db3afd8ae5cf85ccf3a9affc199f50bc058387458b18b1c"
 sha256_texto: "740d4a60c44251ca043de00fc406615381894310511feb78032e0827c0e800b1"
 baixado_em: "2026-12-07"
-revogada: null
+situacao: "Revogada pela Lei nº 11.355, de 11/4/2022 (art. 1º)"
+revogada: true
 ---
 
 # Lei nº 10.638, de 16 de julho de 2013

@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "14a7a676e23535d281cc9549e4781b8ed3d341126433ca5672227df04736fe52"
 sha256_texto: "b69a2a9c6b59a9d8c4e68d02cc136e12b82ae7c6f608967b9be765e276bb2c50"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 6.370, de 12/8/1993 (anexo I, item 581)"
+revogada: true
 ---
 
 # Lei nº 242, de 24 de outubro de 1951

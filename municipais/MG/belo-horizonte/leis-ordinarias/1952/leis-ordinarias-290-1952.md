@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "1ff681c8250dc7627617f4a7f7ccf46ad25b970845080a15120baa56cf8856c1"
 sha256_texto: "eb8dcd2a7764a395ebdbe9cb773e39062b36a47b63c50b6e78fbce41e1b2e3f3"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 6.370, de 12/8/1993 (anexo I, item 627)"
+revogada: true
 ---
 
 # Lei nº 290, de 22 de julho de 1952

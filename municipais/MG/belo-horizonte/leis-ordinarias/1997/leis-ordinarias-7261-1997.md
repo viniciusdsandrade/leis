@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "2c58c5165e2cb33bf69815158bec44c155128c8db1bb80fe2e61901ab77b6ef7"
 sha256_texto: "b94433d25163f5d939a60b53d9b2861f74be99a8a653af251235bc5cd62aa9f2"
 baixado_em: "2026-12-07"
-revogada: null
+situacao: "Revogada pela Lei nº 8.616, de 14/7/2003 (art. 333, LXXIV)"
+revogada: true
 ---
 
 # Lei nº 7.261, de 15 de janeiro de 1997

@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "511f9cd3c09a23a61948b65d6ed36896b2840338d386cffaaef89d3e6086fcb0"
 sha256_texto: "aa8dfcf2ddc1a18583573f1993bbff41caa3b55f398db67a62754192128a483c"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 11.349, de 15 de março de 2022 (art. 6º, XII)"
+revogada: true
 ---
 
 # Lei nº 643, de 1 de outubro de 1957

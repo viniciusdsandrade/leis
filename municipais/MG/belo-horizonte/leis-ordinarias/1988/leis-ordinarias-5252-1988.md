@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "2de3631a57c6e8cef276f5e9a12043ea6b71de5f275048dad7f453456f615a96"
 sha256_texto: "ddf1f7796e207290aa0a236b5c29091ecb13e7b3e1cc4b1efc8845682b2a9977"
 baixado_em: "2026-12-07"
-revogada: null
+situacao: "Revogada pela Lei nº 6.861, de 23/5/1995 (art. 9º)"
+revogada: true
 ---
 
 # Lei nº 5.252, de 15 de setembro de 1988

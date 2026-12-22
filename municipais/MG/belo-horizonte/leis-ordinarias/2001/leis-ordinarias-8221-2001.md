@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "01378170bcdd3605b32af3612989db6c595fdf556d50b9db5da31a22aef64aef"
 sha256_texto: "4cd8af1fb3033137a46e4f42b9fba1e81ee7d315ebcff1181f5b0dda7912da4d"
 baixado_em: "2026-12-07"
-revogada: null
+situacao: "Revogada pela Lei nº 11.397, de 30/8/2022, a partir de 29/11/2022 (art. 106, LXXXI)"
+revogada: true
 ---
 
 # Lei nº 8.221, de 26 de setembro de 2001

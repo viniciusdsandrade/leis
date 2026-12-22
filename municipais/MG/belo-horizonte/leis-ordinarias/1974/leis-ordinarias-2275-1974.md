@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "0889b3be31daad630e07c5647550036a5bb8a35f647879db48ef88893b54c2af"
 sha256_texto: "967e82e741d81178582c2e97f255c320729ded8773b6eb8523b757d27ee096dc"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 3.226, de 17/7/1980 (art. 1º)"
+revogada: true
 ---
 
 # Lei nº 2.275, de 10 de janeiro de 1974

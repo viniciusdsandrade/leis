@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "2b128485bd4640c60ddeb7dfa91b341d34b9a3f5c54c3863f36f9b1a0f38652a"
 sha256_texto: "35cccff1fb0ad9113602edaa8d34dd70e8032db87403c1cc69de9ced580869ba"
 baixado_em: "2026-12-08"
-revogada: null
+situacao: "Revogada pela Lei nº 11.520, de 16/6/2023, a partir de 15/9/2023 (anexo IV, CLXII, c/c art. 2º)"
+revogada: true
 ---
 
 # Lei nº 3.253, de 22 de outubro de 1980

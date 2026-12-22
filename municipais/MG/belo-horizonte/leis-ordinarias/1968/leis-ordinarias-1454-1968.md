@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "475b2386dd4ab372398b148b7fed3e407306802b87976239ff0d353966066e39"
 sha256_texto: "b14ab6e1a04616d8f6befda37bf8854444b9573bb1ddc71b99fdb688f5c2e48a"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 11.352, de 6/4/2022 (art. 1º, LXXIV)"
+revogada: true
 ---
 
 # Lei nº 1.454, de 7 de fevereiro de 1968

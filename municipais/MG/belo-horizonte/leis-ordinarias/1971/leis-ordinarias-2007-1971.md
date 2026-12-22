@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "63d7bbdf093fa62cf056d666869832db2bfaefb7315434dcae29b43c56b9e968"
 sha256_texto: "4edcdf36585638c78808d632ecab67fc38c0b8c9ffe453a850f73e85377ba6ed"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 11.352, de 6/4/2022 (art. 1º, CLXXXVII)"
+revogada: true
 ---
 
 # Lei nº 2.007, de 12 de novembro de 1971

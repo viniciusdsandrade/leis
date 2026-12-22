@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "10e4853b4659ba456da765e2057612f15e7e2cdb9b70af96c9af8fad3c392121"
 sha256_texto: "28eb150a3c40e236705d99e9e0d2209f27901fcbbb224d822749f7e1ac4f79b8"
 baixado_em: "2026-12-07"
-revogada: null
+situacao: "Revogada pela Lei nº 11.352, de 6/4/2022 (art. 1º, CMLXXXIII)"
+revogada: true
 ---
 
 # Lei nº 5.545, de 13 de janeiro de 1989

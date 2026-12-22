@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "e0cc7e4a78e11f4bea5aa8245d49a5f0f234b238718c747adc4cc877415c8129"
 sha256_texto: "55e0cc4e7dabc3c25ef477827ee2799145b84b33dc1b178b7c6e6f9c177cfb92"
 baixado_em: "2026-12-08"
-revogada: null
+situacao: "Revogada pela Lei nº 11.352 de 06/04/2022 (art. 1º, CDLXXI)"
+revogada: true
 ---
 
 # Lei nº 3.101, de 21 de setembro de 1979

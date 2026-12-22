@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "6478b62430fffebc01c23f4767fe0b07bdda0019d656e4381d51f37fcbbda5b0"
 sha256_texto: "20039805fb5c2db0b30a257495e7dffd701d6b9473b5d3c12f7fb43c70e6d682"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Resolução 18, de 26/11/1954 (art. 5º)"
+revogada: true
 ---
 
 # Lei nº 4, de 5 de janeiro de 1948

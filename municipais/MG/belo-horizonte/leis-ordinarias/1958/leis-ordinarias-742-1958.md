@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "521d55105e51cb43e3568f8046cdaa3132d226c7cf190a65f70f39caee7f3d4a"
 sha256_texto: "8de4c27895586bd3e3ab7571854f623e22f45877be09c518ae7e9ea234ad567a"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 11.520, de 16/6/2023, a partir de 15/9/2023 (anexo III, CXVII c/c art. 2º)"
+revogada: true
 ---
 
 # Lei nº 742, de 3 de dezembro de 1958

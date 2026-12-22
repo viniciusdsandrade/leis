@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "509c349c384196b118c8519b663770034bc42dff0070b343a9e9d38382c1bc9a"
 sha256_texto: "7cf741f643ee39f31efe8dcbc2e6c16185f55469cf69d3a8b310c938783c8166"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 6.370, de 12/8/1993 (anexo I, item 557)"
+revogada: true
 ---
 
 # Lei nº 218, de 23 de julho de 1951

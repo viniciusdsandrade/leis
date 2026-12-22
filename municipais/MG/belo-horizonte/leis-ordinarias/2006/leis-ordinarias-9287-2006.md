@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "8b2c06d348d247fd20ab846f92cb993de58520f3a904dc0857bf2070b29cd74f"
 sha256_texto: "86512b568fd51af2bcdb1143bb64874956280279822a5685cdba179466873666"
 baixado_em: "2026-12-07"
-revogada: null
+situacao: "Revogada pela Lei nº 11.520, de 16/6/2023, a partir de 15/9/2023 (anexo III, CCCLXXX c/c art. 2º)"
+revogada: true
 ---
 
 # Lei nº 9.287, de 13 de dezembro de 2006

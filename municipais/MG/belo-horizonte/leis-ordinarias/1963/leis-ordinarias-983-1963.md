@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "e2a60ae653ce6e8fac42bbd7d6f478f15e48c50ed38a76558fc322c3b389083e"
 sha256_texto: "00511943e03b731cacfe823244df3d976c226d9afb9a2893ebde85020a61682f"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 11.352, de 6/4/2022 (art. 1º, XXI)"
+revogada: true
 ---
 
 # Lei nº 983, de 28 de janeiro de 1963

@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "f276c9758dfd0e1aa67c0106ccbda0c36521d21fffba3a0c2a41749bb49a2274"
 sha256_texto: "70de8e8c48ee3fdff5fe9f1838c6f63d3a51668a020420579d19e7706e9c2a05"
 baixado_em: "2026-12-07"
-revogada: null
+situacao: "Revogada pela Lei nº 9.544, de 1º/4/2008 (art. 5º)"
+revogada: true
 ---
 
 # Lei nº 6.518, de 25 de janeiro de 1994

@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "608bfc8c969ab333776070af9fe463866c44ed8e0db99b24abf9fd2862a5372b"
 sha256_texto: "9421d7170f6447f2407c08a436d2bea910388b3b222271d043f9592c2f4a30f9"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 11.520, de 16/6/2023, a partir de 15/9/2023 (anexo III, CCLIX c/c art. 2º)"
+revogada: true
 ---
 
 # Lei nº 1.563, de 25 de outubro de 1968

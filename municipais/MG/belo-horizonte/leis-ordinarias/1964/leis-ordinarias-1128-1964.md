@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "d84c8ff0bfbb03711a7ea9c02d676214165937a5a9da505084337c3c818646cd"
 sha256_texto: "ba93c1bdaa035b4f5c9167028983ef17eb3e14a24a7df813d0e7301fcf440283"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Resolução nº 1.480, de 1º/10/1993 (§ 1º do art. 10)"
+revogada: true
 ---
 
 # Lei nº 1.128, de 29 de julho de 1964

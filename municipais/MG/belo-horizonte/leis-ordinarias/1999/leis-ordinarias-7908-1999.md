@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "32a54aef82a12ca3a0cb89b4ad58cd90503a3ac4c9bfb5c1a6cb2732ebe8ddd5"
 sha256_texto: "1d522d5f81b2e4b6b421245f27cd068912acfcc591dc2c25722b46effd89e8a1"
 baixado_em: "2026-12-07"
-revogada: null
+situacao: "Revogada pela Lei nº 8.616, de 14/7/2003 (art.333, XCI)"
+revogada: true
 ---
 
 # Lei nº 7.908, de 13 de dezembro de 1999

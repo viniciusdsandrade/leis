@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "406b2037641c26af4558f91630a65bb8d7695cbee8d5f20b19431af45372467b"
 sha256_texto: "9b299683e7f12bdf264e19b1613f3014d0d94958e8b512245272257c35110e41"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Resolução nº 1.480, de 1º/10/1993 (§ 1º do art. 10)"
+revogada: true
 ---
 
 # Lei nº 1.596, de 18 de dezembro de 1968

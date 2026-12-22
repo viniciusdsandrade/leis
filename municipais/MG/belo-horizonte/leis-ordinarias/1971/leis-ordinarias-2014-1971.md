@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "b1ba968a5c1889c930b53d2f42098b6e252dbf55a690c6bf9947bcbddb81ed10"
 sha256_texto: "07dbef6f322cd2b0c72162a0cade9271418d8c1b53b6d770d3c972c1fb13d79f"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 11.520, de 16/6/2023, a partir de 15/9/2023 (anexo III, CCCII c/c art. 2º)"
+revogada: true
 ---
 
 # Lei nº 2.014, de 24 de novembro de 1971

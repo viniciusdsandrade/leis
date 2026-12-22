@@ -15,7 +15,8 @@ sha256_texto: "a1a20aafd918f74fe4ebb9549804cd5af67181fcd22346642543e36bb4e57d7f"
 baixado_em: "2026-12-07"
 data_no_cadastro: "1996-04-02"
 observacao_data: "Data da epígrafe do texto, que cabe na sequência dos números; a ficha do SIL traz outra."
-revogada: null
+situacao: "Revogada pela Lei nº 7.213, de 13/12/1996 (art. 1º)"
+revogada: true
 ---
 
 # Lei nº 7.118, de 3 de junho de 1996

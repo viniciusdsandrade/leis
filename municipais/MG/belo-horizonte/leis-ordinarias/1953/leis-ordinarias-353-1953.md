@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "f18c5da1a0d3ec4638e983c740ccdb79dd57b3620d00cc0a60d07bc941e57b71"
 sha256_texto: "790735715adf8db9afc884d04e7445e84a334a98c273af5331071c0b2613493c"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 11.914, de 30/10/2025 (art. 123, I, combinado com vigência no art. 124)"
+revogada: true
 ---
 
 # Lei nº 353, de 12 de novembro de 1953

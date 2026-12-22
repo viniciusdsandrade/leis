@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "f78e9c18a081529373e556d49dd21c15aeb32d15b4bcf61c70a8131966c12645"
 sha256_texto: "79f03b910f8899dc617f1018a7ca4fe8f45503818cc7e1b8de5b1569bcb838a3"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 8.616, de 14/07/2003 (inciso V do art. 333)"
+revogada: true
 ---
 
 # Lei nº 938, de 17 de setembro de 1962

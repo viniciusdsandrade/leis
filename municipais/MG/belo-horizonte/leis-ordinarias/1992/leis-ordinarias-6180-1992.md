@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "6b7b5a4a8991276a29761dfef44263f93267c72dd4a1174a215483aa96c4e157"
 sha256_texto: "d31006b2685fe34171ef482280a89acef82bc63e71409cdff91c6355c018b0e4"
 baixado_em: "2026-12-07"
-revogada: null
+situacao: "Revogada pela Lei nº 11.352, de 6/4/2022 (art. 1º, MCLXXVIII)"
+revogada: true
 ---
 
 # Lei nº 6.180, de 11 de junho de 1992

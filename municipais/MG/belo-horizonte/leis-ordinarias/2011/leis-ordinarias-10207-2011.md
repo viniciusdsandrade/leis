@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "d9336b1a001cc37c7ce0ac23ebebf5c675ea17f79dd01181414feee4d51f8ed8"
 sha256_texto: "5aab22ce1f7a278299110018e86beb392b2d986a2d41b0c7731c1d92f6154798"
 baixado_em: "2026-12-07"
-revogada: null
+situacao: "Revogada pela Lei nº 11.397, de 30/8/2022, a partir de 29/11/2022 (art. 106, CLXXX)"
+revogada: true
 ---
 
 # Lei nº 10.207, de 17 de junho de 2011

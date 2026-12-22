@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "ee5cfc9c3efca9435e1a30589c3699a4fa7dc5ee14f9e47fa33a2444652218c5"
 sha256_texto: "ff53c8ae12e06bb77e1b479994f96e6d67db17198e1c0169fff9b390dcdb61de"
 baixado_em: "2026-12-07"
-revogada: null
+situacao: "Revogada pela Lei nº 9.341, de 22/2/2007 (art. 25, IV)"
+revogada: true
 ---
 
 # Lei nº 8.204, de 25 de julho de 2001

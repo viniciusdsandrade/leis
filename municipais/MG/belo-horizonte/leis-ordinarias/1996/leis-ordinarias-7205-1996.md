@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "8b553f9ddfad71d1fda6b20b3b6c4e5583c585f4f2b55fbdc20efa2f616c3805"
 sha256_texto: "2e30ef986471585df1d8517267c418683dc300e62f0442864c2729fadb5002f9"
 baixado_em: "2026-12-07"
-revogada: null
+situacao: "Revogada pela Lei nº 9.725, de 15/7/2009 (art. 93, XVII)"
+revogada: true
 ---
 
 # Lei nº 7.205, de 18 de novembro de 1996

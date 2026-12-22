@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "019fff374da3f10a3d5980832f56e829ed8580f22a0d1621c70d747caaac29de"
 sha256_texto: "31a5ba7483c4af1fe9c927d45965d7b63abb22fdabe1099c99a70c2e2afb0449"
 baixado_em: "2026-12-07"
-revogada: null
+situacao: "Revogada pela Lei nº 11.352, de 6/4/2022 (art. 1º, MCCCXLIX)"
+revogada: true
 ---
 
 # Lei nº 8.232, de 11 de outubro de 2001

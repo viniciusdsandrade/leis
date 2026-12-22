@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "cf617ab0115c269cc86ea6499cc6ab695a4073f2bf47bbdafa3024577a88dbd6"
 sha256_texto: "09816638a5e8bb621755c790cefefad527dcc903a32739103155c38bca722abb"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 11.349, de 15 de março de 2022 (art. 6º, X)"
+revogada: true
 ---
 
 # Lei nº 505, de 28 de outubro de 1955

@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "247efb48696388f87dfc54a49d1ead7a8cb9483c86c6a6d18564fcefc194be0f"
 sha256_texto: "ea52cfef12a17a2e667df6f195228498b5cbbff3223de2afe9f737b9be9b8279"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 11.520, de 16/6/2023, a partir de 15/9/2023 (anexo III, CCLX c/c art. 2º)"
+revogada: true
 ---
 
 # Lei nº 1.607, de 19 de dezembro de 1968

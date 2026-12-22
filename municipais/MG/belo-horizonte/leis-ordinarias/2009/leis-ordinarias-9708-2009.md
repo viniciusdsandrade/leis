@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "64b1a5b6a7e3648d27ce98db97b4ef007ba3caf26d868d3a7c6a06dbbbe125e8"
 sha256_texto: "57e54ea1bb0dc048f7dd6ac827c94cf79b6cf9d5a8f4f50e107754520c2bdb7b"
 baixado_em: "2026-12-07"
-revogada: null
+situacao: "Revogada pela Lei nº 12.016, de 21/5/2026, a partir de 19/8/2026 (art. 3º com vigência no art. 4º)"
+revogada: true
 ---
 
 # Lei nº 9.708, de 17 de junho de 2009

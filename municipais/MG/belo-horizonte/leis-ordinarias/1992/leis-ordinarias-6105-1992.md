@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "34eeba75e799e453f3c688424ed99a15dac614de2e2e387f15b40ba45b6615d3"
 sha256_texto: "da85d6137c278c374d11a4f7f265b796dd90f986c8e614893a003b9cda3bafa3"
 baixado_em: "2026-12-07"
-revogada: null
+situacao: "Revogada pela Lei nº 6.352, de 15/7/1993 (art. 93, XVIII)"
+revogada: true
 ---
 
 # Lei nº 6.105, de 18 de fevereiro de 1992

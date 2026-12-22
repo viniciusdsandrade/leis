@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "a31e4d8151e0339a9dd198bc7a853ae05d3b24b6c7f5fb081532101da03f6b99"
 sha256_texto: "b2a6082287484c395a3a0c020b308b024884142b8dcbab43be79d83a5202f3b4"
 baixado_em: "2026-12-07"
-revogada: null
+situacao: "Revogada pela Lei nº 11.352, de 6/4/2022 (art. 1º, MCDI)"
+revogada: true
 ---
 
 # Lei nº 8.495, de 21 de fevereiro de 2003

@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "a5fa704c64acaedc99e671f758f028c5c1e32979caf609ad71b52e1cc4a99233"
 sha256_texto: "42ddb69e63a98b753745705dbe565ba4132285306737ecb65655110491c22a9d"
 baixado_em: "2026-12-07"
-revogada: null
+situacao: "Revogada pela Lei nº 11.065, de 1º/8/2017 (art. 179, X)"
+revogada: true
 ---
 
 # Lei nº 9.155, de 12 de janeiro de 2006

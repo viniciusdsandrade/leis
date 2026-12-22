@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "a194dd94e5aa847692c8b47b1493a9b59dcffeb9616cea5519b563dff2c29b17"
 sha256_texto: "11b03a8916c4fe5d4ba07347df27fe0c135065038c4e8363e4efb8f20f378681"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 2.700, de 28/12/1976 (art. 15)"
+revogada: true
 ---
 
 # Lei nº 1.802, de 5 de maio de 1970

@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "a6063eb4adcbd1ab0791d8e58332ccd6a6ee170b16611423fd7cfde70bac33c9"
 sha256_texto: "15c1978c53c845eb93f9905fdaf803216a0242051918b68722b4ce4910b81633"
 baixado_em: "2026-12-08"
-revogada: null
+situacao: "Revogada pela Lei nº 11.352 de 06/04/2022 (art. 1º, CDLXXXV)"
+revogada: true
 ---
 
 # Lei nº 3.188, de 23 de abril de 1980

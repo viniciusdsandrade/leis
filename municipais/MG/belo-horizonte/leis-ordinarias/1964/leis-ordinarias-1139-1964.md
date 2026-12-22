@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "b0f87e92897892dd3cfae3df7db28c8c1ed9f962bb585220079be1545fdf3cac"
 sha256_texto: "bf3e6acc38338642e2667b27226674816c96fc53483b8ac83c0fdb9b3c0345b0"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 11.352, de 6/4/2022 (art. 1º, XXXII)"
+revogada: true
 ---
 
 # Lei nº 1.139, de 25 de setembro de 1964

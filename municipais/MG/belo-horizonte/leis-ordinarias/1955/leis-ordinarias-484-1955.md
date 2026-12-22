@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "fce332364008faddc4ac7b9fe5de9ce5dea7cb1c507aa883a7b59ef007f824c1"
 sha256_texto: "475eca4c4439cae95c58eaf3a80e16ce15234499ef916b02a07a29583ed26b8d"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 11.352, de 6/4/2022 (art. 1º, II)"
+revogada: true
 ---
 
 # Lei nº 484, de 4 de julho de 1955

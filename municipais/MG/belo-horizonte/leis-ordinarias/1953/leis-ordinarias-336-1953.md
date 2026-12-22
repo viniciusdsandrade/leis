@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "7a098a3094ed96d56604f68f7bd8923725039b1f8627f52de2531c7cca3ff925"
 sha256_texto: "8c2bc90f6e8d6b6f08e892d6807c0e52e23171edcb84545643bbcf49bdf5e999"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 11.349, de 15 de março de 2022 (art. 6º, II)"
+revogada: true
 ---
 
 # Lei nº 336, de 7 de julho de 1953

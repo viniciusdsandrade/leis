@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "8ae57a51aaa7e91098f0caeeef33ee01a51726af37ccd89e2e70efb9f38ae637"
 sha256_texto: "6ae6fbcf94578971f350d3cfde8cfd13b8596c96974a720e745b2887105cdc63"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 11.349, de 15 de março de 2022 (art. 6º, VII)"
+revogada: true
 ---
 
 # Lei nº 393, de 23 de julho de 1954

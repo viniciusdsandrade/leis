@@ -16,7 +16,8 @@ sha256_texto: "ea5e984886edcc33a6d899afef0f881f5883e95dd2cbc97aa85774fed1ffccef"
 baixado_em: "2026-12-09"
 data_no_cadastro: "1962-09-08"
 observacao_data: "Data da epígrafe e do fecho do texto; a ficha do SIL traz outra."
-revogada: null
+situacao: "Revogada pela Resolução nº 1.480, de 1º/10/1993 (§ 1º do art. 10)"
+revogada: true
 ---
 
 # Lei nº 930, de 5 de setembro de 1962

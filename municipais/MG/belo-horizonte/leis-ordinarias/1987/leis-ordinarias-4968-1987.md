@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "406f27ce64ba44d1e35357b27c405c639c269ad1f789afd8025eeaba8b3aae1b"
 sha256_texto: "1487e056e2a534f8b66b54768056f34a1692ffdf7afc5717ae423ddda4183dc4"
 baixado_em: "2026-12-07"
-revogada: null
+situacao: "Revogada pela Lei nº 11.520, de 16/6/2023, a partir de 15/9/2023 (anexo V, XXIV, c/c art. 2º)"
+revogada: true
 ---
 
 # Lei nº 4.968, de 30 de dezembro de 1987

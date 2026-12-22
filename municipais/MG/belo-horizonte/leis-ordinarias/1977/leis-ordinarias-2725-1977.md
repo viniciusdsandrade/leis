@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "ce8ffa7b181b466f099c6029d0712656b5487b637d3233ae1ea5d6ef080d5017"
 sha256_texto: "ca5e8baae73cbe29856cf5cd1664adc4a649acc85909d6cc6c36b112a0cf136b"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 11.520, de 16/6/2023, a partir de 15/9/2023 (anexo III, inciso CCCXXXIII c/c art. 2º)"
+revogada: true
 ---
 
 # Lei nº 2.725, de 13 de abril de 1977

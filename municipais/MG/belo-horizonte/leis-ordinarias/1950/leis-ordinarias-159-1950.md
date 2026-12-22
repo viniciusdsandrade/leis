@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "6921747220274076bc99bf54d5d984b868d3ec05ade932d32f7bbc3727da08dc"
 sha256_texto: "a1974e0114bf8f0a5928665eb1495fe12fbeffccbc05c0bb3957ec99852ac5d8"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 6.370, de 12/8/1993 (anexo I, item 500)"
+revogada: true
 ---
 
 # Lei nº 159, de 17 de julho de 1950

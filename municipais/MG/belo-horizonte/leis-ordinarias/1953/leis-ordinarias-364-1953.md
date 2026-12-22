@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "9eb1d8113b46bd8d3be54852c0758d92bf93e75cd6cb41f61294a73d46afec53"
 sha256_texto: "4ad0ce185faa0b3beeccb33a5c1860f084529a70a8d47519d9bbb0c8eb6e620a"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 11.520, de 16/6/2023, a partir de 15/9/2023 (anexo III, XVI c/c art. 2º)"
+revogada: true
 ---
 
 # Lei nº 364, de 15 de dezembro de 1953

@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "7000062988b57e42b6119445dc018cf0466faba750cfd2207f5fc757aa7caf8b"
 sha256_texto: "5288071cbaeb2f3401b100bfc3e45a7560956f89e567df33fa7d719e51a870eb"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 11.520, de 16/6/2023, a partir de 15/9/2023 (anexo III, CCI c/c art. 2º)"
+revogada: true
 ---
 
 # Lei nº 1.230, de 5 de janeiro de 1966

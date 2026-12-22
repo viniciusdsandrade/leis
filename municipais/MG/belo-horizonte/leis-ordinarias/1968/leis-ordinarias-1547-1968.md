@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "77f6ba7a4b3cd9e71c498ec29dba9bb9ca1a8c8ffcfc7efa661f6110bfc1dda9"
 sha256_texto: "ba74576622412100a2a9aa5a3cea34d83b4764bbb053218de04c3502ee6f8c62"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 11.520, de 16/6/2023, a partir de 15/9/2023 (anexo III, CCLII c/c art. 2º)"
+revogada: true
 ---
 
 # Lei nº 1.547, de 3 de outubro de 1968

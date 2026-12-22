@@ -16,7 +16,8 @@ baixado_em: "2026-12-07"
 imagens_nao_transcritas: "4 imagens no .doc da fonte, sem transcrição neste arquivo e com a marca [imagem não transcrita] no lugar: as tabelas de vencimentos dos anexos, escaneadas"
 data_no_cadastro: "2000-06-10"
 observacao_data: "Data da epígrafe e do fecho do texto; a ficha do SIL traz a da promulgação posterior de partes vetadas."
-revogada: null
+situacao: "Revogada pela Lei nº 11.520, de 16/6/2023, a partir de 15/9/2023 (anexo IV, CCCIII, c/c art. 2º)"
+revogada: true
 ---
 
 # Lei nº 7.979, de 18 de abril de 2000

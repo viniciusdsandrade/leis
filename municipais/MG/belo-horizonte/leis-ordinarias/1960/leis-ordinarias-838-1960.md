@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "5288e192f826b247837ac60a1102f4526f52fdfbe4cdfcd8f0fa9302545b1f44"
 sha256_texto: "045f89922d1bf9fb97ed7747658a28610bb7f44ac3813b8f515fac784d2cd5cb"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Resolução nº 1.480, de 1º/10/1993 (§ 1º do art. 10)"
+revogada: true
 ---
 
 # Lei nº 838, de 9 de setembro de 1960

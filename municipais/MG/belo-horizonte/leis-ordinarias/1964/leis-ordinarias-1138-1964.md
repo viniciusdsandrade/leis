@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "f66d7502728d86246d6634c2e821980f69eeebbc67f33c08d3e9d8786676939c"
 sha256_texto: "c2b0a09195ed1947fc122772576f626a7e33485ce42ffc713e3687a1262b4c8c"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Resolução nº 1.480, de 1º/10/1993 (§ 1º do art. 10)"
+revogada: true
 ---
 
 # Lei nº 1.138, de 25 de setembro de 1964

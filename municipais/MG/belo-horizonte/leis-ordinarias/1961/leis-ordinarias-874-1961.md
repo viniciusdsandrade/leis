@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "2a8d3dd2015e75f9f33a96096b6425065ad64ae816228db6dcbcfc8d0887cbc9"
 sha256_texto: "80f93c24aabf590d3117434c3dd60f73db9cb79724ace95c2b27d4bf752effac"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 11.520, de 16/6/2023, a partir de 15/9/2023 (anexo IV, LXIV c/c art. 2º)"
+revogada: true
 ---
 
 # Lei nº 874, de 5 de julho de 1961

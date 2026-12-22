@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "d8586929da3d5f309a352d2d35a7e8118214ebea5e7bad7e756ec965fc9899db"
 sha256_texto: "113f3abcb3528513f5b1f04ab1366e0c0c429bf2b8d22073691ccab8c10aedb6"
 baixado_em: "2026-12-07"
-revogada: null
+situacao: "Revogada pela Lei nº 11.520, de 16/6/2023, a partir de 15/9/2023 (anexo IV, CCI c/c art. 2º)"
+revogada: true
 ---
 
 # Lei nº 4.693, de 10 de abril de 1987

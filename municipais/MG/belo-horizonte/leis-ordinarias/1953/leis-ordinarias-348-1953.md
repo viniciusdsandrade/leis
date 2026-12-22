@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "969a5ee1f0d6c759f1121ba580e7f6af8f04066b36e3dc30d9111fe1457fd204"
 sha256_texto: "b274f16c1345ef77a58e194d11695e55569f6cd5433339c7cd08495a23474f37"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 11.349, de 15 de março de 2022 (art. 6º, III)"
+revogada: true
 ---
 
 # Lei nº 348, de 1 de outubro de 1953

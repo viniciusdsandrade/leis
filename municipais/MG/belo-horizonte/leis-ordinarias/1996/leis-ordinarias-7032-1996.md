@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "7ea0d14f015588f499240cb8e65f3b9701226dfd03bd7780cb7a2c3103c06549"
 sha256_texto: "7b3e51d393e5db46b854e30f6e0c42e84eaad0690c4de29963c0fad28a45e4bf"
 baixado_em: "2026-12-07"
-revogada: null
+situacao: "Revogada pela Lei nº 11.520, de 16/6/2023, a partir de 15/9/2023 (anexo V, XXXIV, c/c art. 2º)"
+revogada: true
 ---
 
 # Lei nº 7.032, de 30 de janeiro de 1996

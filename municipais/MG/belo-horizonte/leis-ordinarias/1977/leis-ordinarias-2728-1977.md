@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "04739a49ce238b0dcd075e5f1765c5c4886a636f64adca59f0b2fb6e16e62125"
 sha256_texto: "5b60599fcb262a86935aa1375438bf56ac6d5eabc74f69638c7d8c6e689b1d63"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 11.520, de 16/6/2023, a partir de 15/9/2023 (anexo III, inciso CCCXXXIV c/c art. 2º)"
+revogada: true
 ---
 
 # Lei nº 2.728, de 5 de maio de 1977

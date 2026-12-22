@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "4b663cec6e171cf5265d0fef16b29dbf9466318e3ad1d6e0422e22ea9639ca04"
 sha256_texto: "c6a750d112575a97d4d375ba026601b728828a97fb322e6aad17aee792328b97"
 baixado_em: "2026-12-07"
-revogada: null
+situacao: "Revogada pela Lei nº 9.319, de 9/1/2007 (art. 237)"
+revogada: true
 ---
 
 # Lei nº 8.486, de 20 de janeiro de 2003

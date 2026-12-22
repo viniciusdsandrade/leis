@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "0bc2995334db22672370dd1b26ce227406fc67f6d80634c34496a7ff8b75fb85"
 sha256_texto: "6904ddcf1725c5a77bc4a5e6e7c754b185f3f785503b78fa6dc17febb312acb6"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 2.214, de 25/07/1973 (art. 1º)"
+revogada: true
 ---
 
 # Lei nº 1.849, de 26 de agosto de 1970

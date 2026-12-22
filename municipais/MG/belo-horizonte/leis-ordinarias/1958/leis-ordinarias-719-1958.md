@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "62f7f0a41a3b81576b8c9fb824cfd43f067b2cb9cdfb945700acd9c4a39506a3"
 sha256_texto: "d66c3b877ccea7ede35dad7e099c91fc1f21dc84a6b9fd49ecb7a9a089bdb51d"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 11.413, de 23/9/2022, a partir de 22/12/2022 (art. 9º, II c/c art. 11)"
+revogada: true
 ---
 
 # Lei nº 719, de 11 de junho de 1958

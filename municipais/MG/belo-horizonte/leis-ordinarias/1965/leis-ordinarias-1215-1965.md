@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "5e71313d8f7f41a543783df7fdfff526246742ff5c07c58153d6a57d29b42907"
 sha256_texto: "1ec5c63c404d0608aa1663961b664421c0b856e43301f0e1d78640e6dd6b2293"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Resolução nº 1.480, de 1º/10/1993 (§ 1º do art. 10)"
+revogada: true
 ---
 
 # Lei nº 1.215, de 31 de dezembro de 1965

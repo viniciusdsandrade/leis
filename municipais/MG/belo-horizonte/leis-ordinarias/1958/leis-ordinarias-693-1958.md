@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "84f675bac8b4dc4d3bc50b327f02ba9208ec7ce3847e092fc0a0d200615cbe7e"
 sha256_texto: "2c49fdce550cec854056f27352cff6906c2dcea80bf5c0412d7cd9f323d49c3f"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 11.520, de 16/6/2023, a partir de 15/9/2023 (anexo III, CIX c/c art. 2º)"
+revogada: true
 ---
 
 # Lei nº 693, de 25 de janeiro de 1958

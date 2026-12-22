@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "185af6398463cc15bbf1241d396f44dabe826ac82e87b772f99b61870ff90a9d"
 sha256_texto: "1128058e16131e7e252a3d1a5459c613e49e54174edbdb0026fe99559e4bf9db"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 11.520, de 16/6/2023, a partir de 15/9/2023 (anexo II, XLIX c/c art. 2º)"
+revogada: true
 ---
 
 # Lei nº 2.420, de 8 de janeiro de 1975

@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "5013453c4aa0a14dff570b979df5d42ddebbfbd36365a231496bd68078e45ce6"
 sha256_texto: "845d8e67d3977a06d1deb7ece9494f808c313efbd0c265bedd0d1fc4de32bcc1"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 11.352 de 06/04/2022 (art. 1º, CCCXLIX)"
+revogada: true
 ---
 
 # Lei nº 2.562, de 18 de fevereiro de 1976

@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "d8f7a7609f5a487b842cf45bb5d8aaec8589112ec01cbded560129613ed63f90"
 sha256_texto: "6491f532768bba854a5af320aeaa8cd949cbba51b7bbf5f05163609c1b0568c0"
 baixado_em: "2026-12-07"
-revogada: null
+situacao: "Revogada pela Lei nº 11.352, de 6/4/2022 (art. 1º, MXVI)"
+revogada: true
 ---
 
 # Lei nº 5.664, de 2 de fevereiro de 1990

@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "8e96e90694decc07eb9ac8fcda3288c5848d6791f6d3f26b5a1af7c392c0131c"
 sha256_texto: "a15a5522f86a196e983704894e21202c08ebec178847c21dc1e5366c6314333f"
 baixado_em: "2026-12-08"
-revogada: null
+situacao: "Revogada pela Lei nº 11.520, de 16/6/2023, a partir de 15/9/2023 (anexo II, LVII c/c art. 2º)"
+revogada: true
 ---
 
 # Lei nº 3.869, de 14 de setembro de 1984

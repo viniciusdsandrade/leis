@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "23d86b481e6757fefa58270a0e032182fb29cb0f65cb021b0765e4478f5a83e2"
 sha256_texto: "e862db32f5788b806af4ff12ef828cc058c0cdf5c932559be9872a47729b05a4"
 baixado_em: "2026-12-07"
-revogada: null
+situacao: "Revogada pela Lei nº 11.397, de 30/8/2022, a partir de 29/11/2022 (art. 106, LXXVI)"
+revogada: true
 ---
 
 # Lei nº 8.066, de 25 de agosto de 2000

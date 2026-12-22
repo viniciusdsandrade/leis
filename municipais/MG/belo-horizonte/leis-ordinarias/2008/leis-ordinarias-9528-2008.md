@@ -15,7 +15,8 @@ sha256_texto: "dee8166655e8465875d55ff3d60020e3f3098775e20adb34c5fd8b2b09b97a89"
 baixado_em: "2026-12-07"
 data_no_cadastro: "2008-04-01"
 observacao_data: "Data da epígrafe e do fecho do texto; a ficha do SIL traz a da promulgação posterior de partes vetadas."
-revogada: null
+situacao: "Revogada pela Lei nº 11.520, de 16/6/2023, a partir de 15/9/2023 (anexo V, XLIV, c/c art. 2º)"
+revogada: true
 ---
 
 # Lei nº 9.528, de 31 de janeiro de 2008

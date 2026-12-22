@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "cb47d62f020737c422357b1c18a0d8460cd9d4f08fcb341628e8ea146ab206bc"
 sha256_texto: "9b6e5e90d487e3c0b9d3fd0182b877a9a503e76dbf9af788428ea0e1367d2356"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 2.928, de 1º/06/1978 (art. 6º)"
+revogada: true
 ---
 
 # Lei nº 1.694, de 2 de julho de 1969

@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "db5e830582ccf588511b0d886e50780662fece156a9c1c0103d2a79d69030315"
 sha256_texto: "065f7c77613b41d14e61482dea4b862467c2b501be14f6ff0478e525bb47a330"
 baixado_em: "2026-12-07"
-revogada: null
+situacao: "Revogada pela Lei nº 11.397, de 30/8/2022, a partir de 29/11/2022 (art. 106, LV)"
+revogada: true
 ---
 
 # Lei nº 7.316, de 7 de julho de 1997

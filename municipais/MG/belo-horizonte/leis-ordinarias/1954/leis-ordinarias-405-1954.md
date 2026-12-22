@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "07cd865cb7a1fd0aa7cb71537c9ed16e025a45a496295a4ab646b5353fc92d2d"
 sha256_texto: "66b5ec665aa47dca54be24c43c112525f449b981ed6c69384ac226df1ac6c53b"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 11.520, de 16/6/2023, a partir de 15/9/2023 (anexo III, XXIX c/c art. 2º)"
+revogada: true
 ---
 
 # Lei nº 405, de 13 de outubro de 1954

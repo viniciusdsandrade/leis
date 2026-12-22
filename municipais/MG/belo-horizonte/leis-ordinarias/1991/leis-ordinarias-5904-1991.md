@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "1afa50cfff99e2b46869abab973de82b280509ff99b2f4534587f241358e9ebf"
 sha256_texto: "ff627c32713739eadc850f2036bb3ca612970b428d60801cddfbbbaa0a9cebe0"
 baixado_em: "2026-12-07"
-revogada: null
+situacao: "Revogada pela Lei nº 11.065, de 1º/8/2017 (art. 179, III)"
+revogada: true
 ---
 
 # Lei nº 5.904, de 5 de junho de 1991

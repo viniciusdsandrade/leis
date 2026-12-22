@@ -16,7 +16,8 @@ sha256_texto: "ed0a3bc7930fb4fcdbef35fb8c0f7c8a68091186b55a53ece1fe8b1097c940d3"
 baixado_em: "2026-12-09"
 data_no_cadastro: "1965-11-26"
 observacao_data: "Data da epígrafe e do fecho do texto; a ficha do SIL traz outra."
-revogada: null
+situacao: "Revogada pela Lei nº 11.520, de 16/6/2023, a partir de 15/9/2023 (anexo III, XCIV c/c art. 2º)"
+revogada: true
 ---
 
 # Lei nº 660, de 26 de novembro de 1957

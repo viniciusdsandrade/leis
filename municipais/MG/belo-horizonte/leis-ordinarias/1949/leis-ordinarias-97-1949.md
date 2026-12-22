@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "9ecb4971a8e1ede62c4c64092139268a11cbdfb6e6ff9d6cc3fbc2acfb0175af"
 sha256_texto: "49894fa7968b3f9b96e258904b9badff2775bf991916982a80ec9dd040bb3e3b"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 199, de 27/4/1951 (art. 1º)"
+revogada: true
 ---
 
 # Lei nº 97, de 31 de agosto de 1949

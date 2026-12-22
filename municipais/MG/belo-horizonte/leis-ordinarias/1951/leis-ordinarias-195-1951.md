@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "d6e13bb4f4b424105675b8dfce4944e7c5d21e7078d6f4d30db4cf5dd69351f0"
 sha256_texto: "64341198cf491ad8ec9c170ffde008ead3cc0a78a70d0b76a7b4da41cef4dced"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 6.370, de 12/8/1993 (anexo I, item 535)"
+revogada: true
 ---
 
 # Lei nº 195, de 13 de abril de 1951

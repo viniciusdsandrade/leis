@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "a8b38fa3b4839b4f79a90cfcc32f9238a7244df0a0e32ff9890c44d9a3ffaa16"
 sha256_texto: "ea70da5ed1168b63f132ff3e0bdc29564f85171138c0134f777da27ff21a1f14"
 baixado_em: "2026-12-08"
-revogada: null
+situacao: "Revogada pela Lei nº 11.352, de 6/4/2022 (art. 1º, DLXXV)"
+revogada: true
 ---
 
 # Lei nº 3.558, de 1 de março de 1983

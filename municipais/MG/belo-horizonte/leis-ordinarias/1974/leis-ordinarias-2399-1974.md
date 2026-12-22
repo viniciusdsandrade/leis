@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "10b79f2fada594bfe4f8b6736a1ab08221fc14688a52b217eebf58db5db4d086"
 sha256_texto: "33cad1263e75fc3246246eaa7a56bf8dd308fd6c300610d078456915f48b0fea"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 11.352 de 06/04/2022 (art. 1º, CCCIX)"
+revogada: true
 ---
 
 # Lei nº 2.399, de 26 de dezembro de 1974

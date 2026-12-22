@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "45f1e58c59b370f14822121f1a3ee25f47df0e9d59518ab4f41afaf19803d10f"
 sha256_texto: "6352cdf9fa4765e295124da4ee651681ef92dd90e6b1198b2e884550c7566840"
 baixado_em: "2026-12-07"
-revogada: null
+situacao: "Revogada pela Lei nº 6.161, de 18/5/1992 (art. 8º)"
+revogada: true
 ---
 
 # Lei nº 5.850, de 23 de janeiro de 1991

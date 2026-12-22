@@ -15,7 +15,8 @@ sha256_texto: "9e9102a039ae35de9aa8862616fde299d8e838eb7c37dc6c70ce04f5d07862ce"
 baixado_em: "2026-12-07"
 data_no_cadastro: "1992-03-12"
 observacao_data: "Data da epígrafe e do fecho do texto; a ficha do SIL traz a da promulgação posterior de partes vetadas."
-revogada: null
+situacao: "Revogada pela Lei nº 6.837, de 21/2/1995 (art. 40, VIII)"
+revogada: true
 ---
 
 # Lei nº 6.104, de 20 de janeiro de 1992

@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "17e0504d97e7edc71f45ffebc78202ed318bddc2b73f0088d3b9588795c16371"
 sha256_texto: "fe8c39a3f3820ba99c7282b404ea1f4b81c1e1c636127bcc4620ae2883871a5b"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 11.520, de 16/6/2023, a partir de 15/9/2023 (anexo III, CCXCIII c/c art. 2º)"
+revogada: true
 ---
 
 # Lei nº 1.919, de 24 de dezembro de 1970

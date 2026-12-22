@@ -16,7 +16,8 @@ sha256_texto: "0adf8e7a040b61e99dc576ed017ef60175a8b48b9495d0c8c7842b32d69bdc7b"
 baixado_em: "2026-12-07"
 data_no_cadastro: "1998-05-29"
 observacao_data: "Data da epígrafe do texto, que cabe na sequência dos números; a ficha do SIL traz outra."
-revogada: null
+situacao: "Revogada pela Lei nº 7.954, de 8/3/2000 (art.6º, I)"
+revogada: true
 ---
 
 # Lei nº 7.542, de 29 de junho de 1998

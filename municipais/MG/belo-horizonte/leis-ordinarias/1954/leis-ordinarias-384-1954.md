@@ -15,7 +15,8 @@ sha256_texto: "4cd129b10e82471b6a038e6a9e449220e7bb9059958ec6592b2d97e3894a931d"
 baixado_em: "2026-12-09"
 data_no_cadastro: "1954-08-21"
 observacao_data: "Data da epígrafe e do fecho do texto; a ficha do SIL traz a da promulgação posterior de partes vetadas."
-revogada: null
+situacao: "Revogada pela Lei nº 11.520, de 16/6/2023, a partir de 15/9/2023 (anexo IV, VIII c/c art. 2º)"
+revogada: true
 ---
 
 # Lei nº 384, de 30 de abril de 1954

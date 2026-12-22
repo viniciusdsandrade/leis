@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "854800cb50328ae3eba19f745fb027322b8663325134071af9498f031f08e792"
 sha256_texto: "2eb3a53a3b430d7f7303be3d8d33b4987dad2fbfde0cc74c59d17c756b76586b"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 354, de 26/11/1953 (art. 4º)"
+revogada: true
 ---
 
 # Lei nº 180, de 26 de janeiro de 1951

@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "85da1ed9092dc9d495e1cf8d7dac05428e6c50211ce77bbe7e80bba34c278fb1"
 sha256_texto: "3c164a6427020b026f9793c10b1987cc71c685f7a39b799307fea22f1feaa7fb"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 6.370, de 12/8/1993 (anexo I, item 608)"
+revogada: true
 ---
 
 # Lei nº 270, de 2 de fevereiro de 1952

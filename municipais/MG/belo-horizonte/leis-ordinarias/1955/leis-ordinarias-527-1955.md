@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "085421d435782d2b8e840fca13d3b58453c190c5d97673e96b09ba48facac020"
 sha256_texto: "d2159773394d44e6b5ce0f4e0ac0d383e3ff06c98a937b19a8cbe225596dc455"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 11.520, de 16/6/2023, a partir de 15/9/2023 (anexo IV, XXVI c/c art. 2º)"
+revogada: true
 ---
 
 # Lei nº 527, de 7 de dezembro de 1955

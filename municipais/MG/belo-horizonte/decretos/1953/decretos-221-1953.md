@@ -13,7 +13,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "f40e76f6c46d740b25117492a45be06710c4964290d7e7776c0eafa23d9d648b"
 sha256_texto: "e7900926c6017e6c3ba39caf3c0034a64fcb81d49cd005e90500748dbc377a9c"
 baixado_em: "2026-12-22"
-revogada: null
+situacao: "Revogado pelo Decreto n° 238, de 1°/7/1953 (art. 2º)"
+revogada: true
 ---
 
 # Decreto nº 221, de 1 de abril de 1953

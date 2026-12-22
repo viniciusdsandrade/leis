@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "7a6b7699a6d4e2c90b6a50e15652bb32cb9780e5fe6a518e00ca6bf146ffd0fa"
 sha256_texto: "4e4dece5fd1cee6a3d0e1e331a881b2a4f5106681b26cc02bfdbce7090f9ef90"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 6.882, de 30/06/1995 (inciso VII, art. 30)"
+revogada: true
 ---
 
 # Lei nº 1.367, de 16 de junho de 1967

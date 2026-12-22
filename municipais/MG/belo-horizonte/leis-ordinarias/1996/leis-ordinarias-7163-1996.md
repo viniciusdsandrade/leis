@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "342854354bc3a6cdc121ab5720cd09b85119949ece1255ad676cc1fc40b34b26"
 sha256_texto: "a2749b05d9908350135a253508c6a0a82f491abae5f3a29120e92bcf4de50d35"
 baixado_em: "2026-12-07"
-revogada: null
+situacao: "Revogada pela Lei nº 11.520, de 16/6/2023, a partir de 15/9/2023 (anexo III, CCCLXVI c/c art. 2º)"
+revogada: true
 ---
 
 # Lei nº 7.163, de 21 de agosto de 1996

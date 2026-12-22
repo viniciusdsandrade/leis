@@ -13,7 +13,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "f7590970b1753d74fa24db2744dd2c4689ed7dbba204f4f702f17ce93369a640"
 sha256_texto: "ee27a9d4d6c45154d2bcd32c6cc4632dbbd197619b645a2846d15e504813632a"
 baixado_em: "2026-12-22"
-revogada: null
+situacao: "Revogado pelo Decreto n° 280, de 2/12/1953 (art. 3º)"
+revogada: true
 ---
 
 # Decreto nº 204, de 13 de dezembro de 1952

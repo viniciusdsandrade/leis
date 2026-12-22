@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "5f263ce972fec6da7d8336bbf28f967f94f70e863b1e08413b0d9014a13d6733"
 sha256_texto: "bce50b65ce14ba13b668e811055d4a90dfcbd46bfddb70563d92d0addf146142"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 6.370, de 12/8/1993 (anexo I, item 541)"
+revogada: true
 ---
 
 # Lei nº 201, de 28 de abril de 1951

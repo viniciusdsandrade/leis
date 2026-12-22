@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "f27916fe48e11e5894b92ef01107931be6ae6d6f8f77c151e2843187042e16b4"
 sha256_texto: "80d7018fd082b2143a62c2d3e4c5330f3ebcac69a7b5294aeb70231ddfce4d8e"
 baixado_em: "2026-12-08"
-revogada: null
+situacao: "Revogada pela Lei nº 11.520, de 16/6/2023, a partir de 15/9/2023 (anexo IV, CLXVII, c/c art. 2º)"
+revogada: true
 ---
 
 # Lei nº 3.366, de 21 de setembro de 1981

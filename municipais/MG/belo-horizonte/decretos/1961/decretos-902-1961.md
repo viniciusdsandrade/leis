@@ -13,7 +13,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "fcd20030906a5dde716e551cbe0041d2e0d8629efdf22c44df1ca110eff654ee"
 sha256_texto: "b99c1ed6b4b1a487f247f8ee9e6640d719bf0a81b151807f334993dd5399fd13"
 baixado_em: "2026-12-22"
-revogada: null
+situacao: "Revogado pelo Decreto nº 950, de 29/12/1961 (art. 2º)"
+revogada: true
 ---
 
 # Decreto nº 902, de 28 de julho de 1961

@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "efa5ff0a569e1cdf0074f16dd66ac727cd24c337cd7d11126d25d000780a3f3a"
 sha256_texto: "36d3e7307478ff6ca8ef921424254e2749fb43fd4b6eef545287fcad0f4f5eaa"
 baixado_em: "2026-12-07"
-revogada: null
+situacao: "Revogada pela Lei nº 11.520, de 16/6/2023, a partir de 15/9/2023 (anexo V, XXXV, c/c art. 2º)"
+revogada: true
 ---
 
 # Lei nº 7.151, de 17 de julho de 1996

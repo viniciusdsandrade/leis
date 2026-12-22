@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "d64ffdc92e4cacf398ad15b8b27b8142aff361c7b8122cf6f5f131785259328b"
 sha256_texto: "0a6e112b7cf2aa33b57ce7f85d211789d943bd7fb35ba1fcda2aa8a11d1b1474"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 11.520, de 16/6/2023, a partir de 15/9/2023 (anexo IV, CXXV, c/c art. 2º)"
+revogada: true
 ---
 
 # Lei nº 1.906, de 11 de dezembro de 1970

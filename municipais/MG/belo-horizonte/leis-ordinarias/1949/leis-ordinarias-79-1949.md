@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "ce5e6be4de38abd884d5fb0de1709c3f1a0f0e4eb2656ecc0c2fa5f51dc884f9"
 sha256_texto: "75e776fbc5fcf1dd668df92b12597f9ec877dd25d2386264327ff2d23f1cc24a"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 6.370, de 12/8/1993 (anexo I, item 430)"
+revogada: true
 ---
 
 # Lei nº 79, de 31 de março de 1949

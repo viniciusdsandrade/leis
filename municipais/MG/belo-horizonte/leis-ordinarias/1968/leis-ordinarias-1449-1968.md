@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "4f5e5f60a3b3434c671e36f71e9a462e7744c30b4016400958008703896cc718"
 sha256_texto: "e1f6b1d2ce663d11933b9b4daceb0cb8e731f1f30e66d0853878b006267d41b9"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 1.517, de 28/08/1968 (art. 3º)"
+revogada: true
 ---
 
 # Lei nº 1.449, de 1 de fevereiro de 1968

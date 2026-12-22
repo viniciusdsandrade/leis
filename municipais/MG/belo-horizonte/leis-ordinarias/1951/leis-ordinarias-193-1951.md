@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "07964e877aad3f3279f277d2b2c13816db8da7f134a4ff0344e46a72dc3e0e4e"
 sha256_texto: "42c96fda43e675acf08855331f0c65399710b5848224209b988ed91cebd8f655"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 6.370, de 12/8/1993 (anexo I, item 533)"
+revogada: true
 ---
 
 # Lei nº 193, de 11 de abril de 1951

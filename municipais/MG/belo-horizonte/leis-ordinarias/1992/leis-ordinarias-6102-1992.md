@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "a933e8fc394b3a1d64778376e9e7cb7e2d07264e566a6a10a55a09433181c38e"
 sha256_texto: "cf0c85f4f9838ba8bd766b136857f997d7c967f013e68973211a821a51403103"
 baixado_em: "2026-12-07"
-revogada: null
+situacao: "Revogada pela Lei nº 11.352, de 6/4/2022 (art. 1º, MCXXXVIII)"
+revogada: true
 ---
 
 # Lei nº 6.102, de 17 de janeiro de 1992

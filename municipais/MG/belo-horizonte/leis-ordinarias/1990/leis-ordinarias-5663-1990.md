@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "9c852894b33fa1851808d3e758bb65899c5f8326a8b9fee0a5523d11d1375876"
 sha256_texto: "3fd7f64bd7a30a68268170dccbd35bf1ae74281ea466ba682580e8d0024e5aea"
 baixado_em: "2026-12-07"
-revogada: null
+situacao: "Revogada pela Lei nº 7.166, de 2/5/2006 (art. 117, XVI)"
+revogada: true
 ---
 
 # Lei nº 5.663, de 2 de fevereiro de 1990

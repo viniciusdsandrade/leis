@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "f9411d0728f4bc265e6706be3b179b3daed6a81569c630202fd78a54fcb15d2c"
 sha256_texto: "9234f924112e1237b8a2e4e2c47bd9e2a3c2aa39e3f4c0fe497c1d730513c743"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Resolução nº 1.480, de 1º/10/1993 (§ 1º do art. 10)"
+revogada: true
 ---
 
 # Lei nº 1.866, de 21 de setembro de 1970

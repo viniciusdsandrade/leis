@@ -15,7 +15,8 @@ sha256_texto: "2e5323c06b1c5b461c61fa090c350a007410a329338b1413c54c515adf3a21b4"
 baixado_em: "2026-12-07"
 data_no_cadastro: "1995-04-10"
 observacao_data: "Data da epígrafe e do fecho do texto; a ficha do SIL traz a da promulgação posterior de partes vetadas."
-revogada: null
+situacao: "Revogada pela Lei nº 11.175, de 25/6/2019 (art. 15, I)"
+revogada: true
 ---
 
 # Lei nº 6.833, de 16 de fevereiro de 1995

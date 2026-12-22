@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "ce2f6de038744bd57c4f2b2c29a4e1ad5bf1ceffc709014b1951a56ef9c29173"
 sha256_texto: "e6d0a58d96a4f09dfa131541ecb8b1bbbf32a23edf8e64d2642ef84695e6f5cb"
 baixado_em: "2026-12-07"
-revogada: null
+situacao: "Revogada pela Lei nº 11.352, de 6/4/2022 (art. 1º, CMLXXVI)"
+revogada: true
 ---
 
 # Lei nº 5.457, de 9 de dezembro de 1988

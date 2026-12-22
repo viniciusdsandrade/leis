@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "50c7d22eda1d77e87c47f9f6af67c85590ac4af42c6f860f4021b20462d33c17"
 sha256_texto: "931e01c388260d1d3242ba6b509810b517c5195e86e94845795ef11c3e6d48f8"
 baixado_em: "2026-12-07"
-revogada: null
+situacao: "Revogada pela Lei nº 11.203, de 29/11/2019 (art. 1º)"
+revogada: true
 ---
 
 # Lei nº 8.753, de 12 de janeiro de 2004

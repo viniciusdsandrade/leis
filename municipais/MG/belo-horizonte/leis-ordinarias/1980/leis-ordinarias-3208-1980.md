@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "e39a88ffcd44024865448ca19ac1a1f96003c69e201823e24c541f91cd34bded"
 sha256_texto: "1dd84ade6d216781c96a8f905cbf1d2dc4dca5b953727a57cf9f8248cadb3781"
 baixado_em: "2026-12-08"
-revogada: null
+situacao: "Revogada pela Lei nº 11.352 de 06/04/2022 (art. 1º, CDXC)"
+revogada: true
 ---
 
 # Lei nº 3.208, de 12 de junho de 1980

@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "dbdaafe992e3ab4e63a309bf024b05a5e51f5d0eec3f2a1fda71c409ced5f4b3"
 sha256_texto: "cebdbdce106ffa9d3ebfbe5aae867d8f4b1e09c0b08bc533554a5bce2d67d49b"
 baixado_em: "2026-12-07"
-revogada: null
+situacao: "Revogada pela Lei nº 8.616, de 14/7/2003 (art. 333, LVII)"
+revogada: true
 ---
 
 # Lei nº 6.823, de 6 de janeiro de 1995

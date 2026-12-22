@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "f2573ca14da8b2e2d847cfc25bb6bdba2cec9f77cbaef737c2c7ddca7169822a"
 sha256_texto: "8aa479dce8485e1311f71e7036801e0be6c5b514fb166c38b5dd10a1926bc52b"
 baixado_em: "2026-12-07"
-revogada: null
+situacao: "Revogada pela Lei nº 11.352, de 6/4/2022 (art. 1º, MDLXXVIII)"
+revogada: true
 ---
 
 # Lei nº 9.283, de 7 de dezembro de 2006

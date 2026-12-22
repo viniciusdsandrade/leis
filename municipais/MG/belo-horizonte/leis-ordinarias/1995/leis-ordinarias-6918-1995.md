@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "14abe0ed87281d9b8c8a20cdd03cbb3d6944aec0b364fbbcb5c0c5109cd6349a"
 sha256_texto: "0cd328af00f89db4633f40572a53e947093010c86e3eae0071b0d2d35c307759"
 baixado_em: "2026-12-07"
-revogada: null
+situacao: "Revogada pela Lei nº 12.016, de 21/5/2026, a partir de 19/8/2026 (art. 3º com vigência no art. 4º)"
+revogada: true
 ---
 
 # Lei nº 6.918, de 1 de agosto de 1995

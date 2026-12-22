@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "74435b73857b9608b877718026d3bb9d6841756714112dd25238fd992813cf49"
 sha256_texto: "4fbd7936056b507dc840298febc0e64a2f75d725ed98c5542e2b44f495e2490d"
 baixado_em: "2026-12-07"
-revogada: null
+situacao: "Revogada pela Lei nº 11.520, de 16/6/2023, a partir de 15/9/2023 (anexo IV, CCCIX, c/c art. 2º)"
+revogada: true
 ---
 
 # Lei nº 8.792, de 2 de abril de 2004

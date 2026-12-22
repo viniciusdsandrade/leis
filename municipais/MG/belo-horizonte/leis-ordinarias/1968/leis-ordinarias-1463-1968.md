@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "94defccf2e160cd6a1adf6f47abc5afceaaa5780e35e1c2c5ca5e15cbdc69a98"
 sha256_texto: "fbaeffbde0041811d378694ea5d8e5711ab00f629e223521d6709e46e1138145"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 11.352, de 6/4/2022 (art. 1º, LXXV)"
+revogada: true
 ---
 
 # Lei nº 1.463, de 29 de março de 1968

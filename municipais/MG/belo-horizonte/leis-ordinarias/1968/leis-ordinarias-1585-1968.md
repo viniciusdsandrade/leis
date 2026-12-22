@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "e7e7000e95b9e122c306de536fc67f86ac311cf488c5dc1cd9fda0cc9bcd0142"
 sha256_texto: "346021929828bccfe9cde5cd46e5148674d474861c78a00b371fe4354a85eeba"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 5.980, de 14/10/1991 (art. 33)"
+revogada: true
 ---
 
 # Lei nº 1.585, de 28 de novembro de 1968

@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "944a09cb49f6b79faaca4f7a7ccae66ff6185bd1c744b6a238cdd468e8229c1d"
 sha256_texto: "563b1b74d2ac608e57824edd702a8caf79c00e9236875057215891cfa240c74f"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 6.370, de 12/8/1993 (anexo I, item 563)"
+revogada: true
 ---
 
 # Lei nº 224, de 26 de julho de 1951

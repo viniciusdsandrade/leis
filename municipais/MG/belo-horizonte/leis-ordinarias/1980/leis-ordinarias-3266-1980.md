@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "7bc03540fc332e0b3109c4ae9ca3b9b7950ace614e93f82b8590a1ec867272fd"
 sha256_texto: "26e82c4f2ab42ee05bee5ca9f032ef300e965689f7c395725bbfa4eee8c7a861"
 baixado_em: "2026-12-08"
-revogada: null
+situacao: "Revogada pela Lei nº 11.352 de 06/04/2022 (art. 1º, CDXCVIII)"
+revogada: true
 ---
 
 # Lei nº 3.266, de 26 de novembro de 1980

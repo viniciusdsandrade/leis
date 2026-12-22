@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "4a079906674317191a599040c23764e2bbad9498ba82c10e03ff3720d8653a5b"
 sha256_texto: "3011df840cf1f84142f31da51d63492863c8f958c7ab8093d67e89c74bcc6a3c"
 baixado_em: "2026-12-07"
-revogada: null
+situacao: "Revogada pela Lei nº 11.352, de 6/4/2022 (art. 1º, DCCXCI)"
+revogada: true
 ---
 
 # Lei nº 4.531, de 17 de julho de 1986

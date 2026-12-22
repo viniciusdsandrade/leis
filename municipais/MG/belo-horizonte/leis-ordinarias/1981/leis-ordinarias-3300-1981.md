@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "64db5192dd015ceec266dbf6c1f5e3f6ea3fa32baf0c50ac723712d90221cc62"
 sha256_texto: "bc7fb25565087971bd80759501b180c20ebe674f5724e9f46a4f2a9909ab2738"
 baixado_em: "2026-12-08"
-revogada: null
+situacao: "Revogada pela Lei nº 11.352 de 06/04/2022 (art. 1º, DVI)"
+revogada: true
 ---
 
 # Lei nº 3.300, de 19 de janeiro de 1981

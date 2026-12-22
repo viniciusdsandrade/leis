@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "5111c565c1c3a7abda1645687a6f9ccb58d3302288f7c1e942520ae2a67968c5"
 sha256_texto: "0dca6e849f7e9b822e542951597e7b099c2fd87b12d2c422d3424f3fc97a2e40"
 baixado_em: "2026-12-07"
-revogada: null
+situacao: "Revogada pela Lei nº 11.175, de 25/6/2019 (art. 15, II)"
+revogada: true
 ---
 
 # Lei nº 7.125, de 12 de junho de 1996

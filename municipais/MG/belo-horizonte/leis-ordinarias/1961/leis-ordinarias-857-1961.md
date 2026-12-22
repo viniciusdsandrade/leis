@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "a45b2f2b52e78c5b344211f6bb6f96e0b8be89351f731ce168c280dffc935112"
 sha256_texto: "d435afe9bdb689d83739491e3e1b2f5e78376baa7955b4a6bf2d964689901f51"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Resolução nº 1.480, de 1º/10/1993 (§ 1º do art. 10)"
+revogada: true
 ---
 
 # Lei nº 857, de 23 de janeiro de 1961

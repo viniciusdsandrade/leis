@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "e23825b9dd85d02d6b394c5373117f7f02ff4c9323710f947fbecaf1a98c88a0"
 sha256_texto: "b8eea4cbd20df7c1028d6bb3577acc778b178b45d6d6ab9addf76c2d5c740094"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 6.370, de 12/8/1993 (anexo I, item 649)"
+revogada: true
 ---
 
 # Lei nº 312, de 29 de novembro de 1952

@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "42af8a957cb1545e85b14d326016ceaeabb8fa388b6a6d7ac7229e73419f3bd0"
 sha256_texto: "21902e1150a2cd55df6425621d995144033a62c288cb2258cd4120f0cb15c7c1"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 11.520, de 16/6/2023, a partir de 15/9/2023 (anexo III, XXXV c/c art. 2º)"
+revogada: true
 ---
 
 # Lei nº 417, de 26 de novembro de 1954

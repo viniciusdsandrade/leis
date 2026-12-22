@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "6b57257572090e1c8312802706388eaf7b3d8793ab5caf1d355350238423a840"
 sha256_texto: "3db6fe1c860dbfed38ae112b92764f1b4dc419c92680a6020cbfb1bcc7f3c029"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 6.370, de 12/8/1993 (anexo I, item 618)"
+revogada: true
 ---
 
 # Lei nº 280, de 8 de abril de 1952

@@ -15,7 +15,8 @@ sha256_texto: "69c7efd5dddb26d463cc199c506b377fac3ff2a82b6a9040dfa5f6e6d9d7b3d2"
 baixado_em: "2026-12-07"
 data_no_cadastro: "1992-05-26"
 observacao_data: "Data da epígrafe e do fecho do texto; a ficha do SIL traz a da promulgação posterior de partes vetadas."
-revogada: null
+situacao: "Revogada pela Lei nº 8.225, de 28/9/2001 (art. 1º)"
+revogada: true
 ---
 
 # Lei nº 6.141, de 16 de abril de 1992

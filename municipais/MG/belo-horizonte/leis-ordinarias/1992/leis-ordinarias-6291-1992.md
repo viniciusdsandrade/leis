@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "b6a3c8f484dcf25824b6bd33314d39fe38a3555e52927338465307bceb36df4f"
 sha256_texto: "fb9e99c668ad2c18ebe71eea340a2838ea7e4771724680c1e6d25e8d5fb38196"
 baixado_em: "2026-12-07"
-revogada: null
+situacao: "Revogada pela Lei nº 7.269, de 16/1/1997 (art. 3º)"
+revogada: true
 ---
 
 # Lei nº 6.291, de 23 de dezembro de 1992

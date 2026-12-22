@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "ca260b7273a959dad58b5eb4d63cb99ef4a696f6f54fc8f0b3dab52564d8c337"
 sha256_texto: "d4952e3d9062675d6c931ee886f6040bebf55a4f416445120e8bda135fdd757c"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 11.520, de 16/6/2023, a partir de 15/9/2023 (anexo III, CXLVIII c/c art. 2º)"
+revogada: true
 ---
 
 # Lei nº 941, de 22 de novembro de 1962

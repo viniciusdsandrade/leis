@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "e2031541cea9b3143b5c4f6bac7acbb26f5a98982d781dff62404404ddaca6df"
 sha256_texto: "af5684dc2b279c1a717758c9951e64d521b393197029f4cd923c8a6fb99cd011"
 baixado_em: "2026-12-07"
-revogada: null
+situacao: "Revogada pela Lei nº 8.616, de 14/7/2003 (art.333, LXXXVII)"
+revogada: true
 ---
 
 # Lei nº 7.745, de 9 de junho de 1999

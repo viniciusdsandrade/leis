@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "4a96fba2e17d1dcaa7c2f7a86da0c2a8405c4fc0fd359b81e4f60ae4209647f5"
 sha256_texto: "9c7180da3374f35db1bd4ac4bfb79b620ff5734f3637ffc64945eead2df17357"
 baixado_em: "2026-12-08"
-revogada: null
+situacao: "Revogada pela Lei nº 7.166, de 27/8/1996 (art. 117, III)"
+revogada: true
 ---
 
 # Lei nº 4.034, de 25 de março de 1985

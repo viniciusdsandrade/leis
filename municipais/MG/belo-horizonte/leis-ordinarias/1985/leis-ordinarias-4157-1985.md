@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "2c5b06b1283b150da8630b7c9262cfc26e083a4d11b5d7a754f04b39f647f28a"
 sha256_texto: "5df21a0a18676240120080b8589684b8eacf35e10894d7a86b3d85a0eb0660bd"
 baixado_em: "2026-12-08"
-revogada: null
+situacao: "Revogada pela Lei nº 11.397, de 30/8/2022, a partir de 29/11/2022 (art. 106, XXVI)"
+revogada: true
 ---
 
 # Lei nº 4.157, de 15 de julho de 1985

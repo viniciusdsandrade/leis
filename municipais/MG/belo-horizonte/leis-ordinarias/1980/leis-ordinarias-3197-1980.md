@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "7ddaafdba6982a17d3336056af7fb7eccc68269de5626cc3b8448fb81fd482b2"
 sha256_texto: "a3b5f892f03033497f4d38e5fa270dd29cc91f6ba8980f3ea4996beb82712e4e"
 baixado_em: "2026-12-08"
-revogada: null
+situacao: "Revogada pela Lei nº 11.352 de 06/04/2022 (art. 1º, CDLXXXVII)"
+revogada: true
 ---
 
 # Lei nº 3.197, de 20 de maio de 1980

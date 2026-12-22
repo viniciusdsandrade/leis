@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "f7ae1484803380031c6b44c237ba098a49580ecb70f58f70629730b1ed050840"
 sha256_texto: "9dc1c9bc26dea96edd8d92e22ebc690c7d3249943c910ce78e5ad7505f1492eb"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 11.520, de 16/6/2023, a partir de 15/9/2023 (anexo III, CXIII c/c art. 2º)"
+revogada: true
 ---
 
 # Lei nº 724, de 25 de junho de 1958

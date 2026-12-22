@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "7d30bffd0dba01530cd8e77031eace0d42de786ca49d07b8e7a8834f6c6c5f4f"
 sha256_texto: "4b4faff2840ed132346cf380cfc6b18289234cafcc4017a4dd9b0ad18ea7bbe1"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Resolução nº 1.480, de 1º/10/1993 (§ 1º do art. 10)"
+revogada: true
 ---
 
 # Lei nº 1.749, de 23 de dezembro de 1969

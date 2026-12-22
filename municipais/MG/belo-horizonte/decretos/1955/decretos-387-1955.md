@@ -13,7 +13,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "82eb6612e7725abe069316f5870a602baa1fd01ae08cc602873c0519d4ec881f"
 sha256_texto: "b14cda7185eac7efa6b3c8449a01443eb3c7b7649c08ec84829f5b494802cf2a"
 baixado_em: "2026-12-22"
-revogada: null
+situacao: "Revogado pela Lei nº 6.882, de 30/6/1995 (art. 30, III)"
+revogada: true
 ---
 
 # Decreto nº 387, de 30 de junho de 1955

@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "f30df029d562fc3a60760b3cd3eba39dba2f8c78febabad0f42ea2d5cb377208"
 sha256_texto: "7fdaf67c550fab310de3abaa3688187799068b11374e86b431925d856035b29f"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 6.370, de 12/8/1993 (anexo I, item 530)"
+revogada: true
 ---
 
 # Lei nº 190, de 17 de março de 1951

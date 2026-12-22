@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "31826f08ce7b928485a1a2ecc702b9adb32a15fb203fe5c1972b1670a363d547"
 sha256_texto: "e2dcd73ed6b2c8ca4e53122177d58cfbca37f4936eab5897bfd2e963c6f23346"
 baixado_em: "2026-12-07"
-revogada: null
+situacao: "Revogada pela Lei nº 11.397, de 30/8/2022, a partir de 29/11/2022 (art. 106, XXXIII)"
+revogada: true
 ---
 
 # Lei nº 4.648, de 5 de janeiro de 1987

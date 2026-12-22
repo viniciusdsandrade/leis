@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "cbf1f65f7bce6ffa283ead96f121d2191893cc07a371788027c1cccf66cd1562"
 sha256_texto: "615d07a2c430787aa002af01fd0e7810cc799dcc2913519fd2329b6109f7f05e"
 baixado_em: "2026-12-07"
-revogada: null
+situacao: "Revogada pela Lei nº 10.823, de 29/6/2015 (art. 20, II)"
+revogada: true
 ---
 
 # Lei nº 10.258, de 20 de setembro de 2011

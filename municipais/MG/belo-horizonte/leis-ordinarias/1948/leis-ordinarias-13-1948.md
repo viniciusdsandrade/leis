@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "5bd3312d91a866e3897232f2f3202a9befdfa686ca9ea2bd2dc274f54cb49763"
 sha256_texto: "a1492895ea2817ef6dee2ce76d357744ceecc980701cdc662d4c20500c8d9e66"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 6.370, de 12/8/1993 (anexo I, item 369)"
+revogada: true
 ---
 
 # Lei nº 13, de 18 de março de 1948

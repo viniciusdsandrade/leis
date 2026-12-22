@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "1bbe6d4d05813f0f643a00e1d5702630f840360b79e83b2824fc196e2127a921"
 sha256_texto: "cb0e56f8ba328e3f6d23403ec546265673d659975db0c0d8184d34eb206de96c"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 6.370, de 12/8/1993 (anexo I, item 416)"
+revogada: true
 ---
 
 # Lei nº 64, de 18 de dezembro de 1948

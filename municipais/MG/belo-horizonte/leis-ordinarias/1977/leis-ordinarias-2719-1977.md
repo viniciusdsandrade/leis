@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "dc3e2dd308f10f0ef9ca7f0499111a921e70cc4160c87e69b8170fc16f0b3ac8"
 sha256_texto: "4373e076c524e15937091ec856b5284add2b58fdae4d626b7e925df72df2437e"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 11.352 de 06/04/2022 (art. 1º, CDII)"
+revogada: true
 ---
 
 # Lei nº 2.719, de 15 de fevereiro de 1977

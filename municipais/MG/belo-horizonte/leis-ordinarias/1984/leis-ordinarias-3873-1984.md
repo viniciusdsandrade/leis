@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "4848e4ea1db6b8a5edec7df1346c8234b50e9b90722c3e23fb0f1d6c5cab19e7"
 sha256_texto: "638970d852c72d7cfcce1434c2a3130cec472f2558bb01f2b2fba0ef84e630f0"
 baixado_em: "2026-12-08"
-revogada: null
+situacao: "Revogada pela Lei nº 11.520, de 16/6/2023, a partir de 15/9/2023 (anexo III, CCCXLIX c/c art. 2º)"
+revogada: true
 ---
 
 # Lei nº 3.873, de 26 de setembro de 1984

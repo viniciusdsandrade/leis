@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "92b5c9ff3da1262d9051277552ae45a105d5b3f4d1c4787afea5b45871e784bc"
 sha256_texto: "15a659a02078ae8df129dda97eb99b2a7ec4fe06e2f87b2b788729ba07f7beaf"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 6.370, de 12/8/1993 (anexo I, item 424)"
+revogada: true
 ---
 
 # Lei nº 73, de 3 de fevereiro de 1949

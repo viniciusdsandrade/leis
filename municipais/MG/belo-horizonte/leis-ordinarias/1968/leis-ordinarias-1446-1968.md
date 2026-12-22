@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "3ac171a829c4d5d7c018194e0483fbfd3e3fd205dea7fbcd0a6b9212baf32955"
 sha256_texto: "7bf0f0992f3f793ea0a512810b5ec68323eec09dd8000e882463020a90b32b0a"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Resolução nº 1.480, de 1º/10/1993 (§ 1º do art. 10)"
+revogada: true
 ---
 
 # Lei nº 1.446, de 29 de janeiro de 1968

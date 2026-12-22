@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "cc0b53b180c3ee05fccad29a9253e3831317b341aadb0cd716323905b81fb695"
 sha256_texto: "5142daee5a14936dbcca638c16433a6a0125dee608becc08953cbfde35d6f8c6"
 baixado_em: "2026-12-07"
-revogada: null
+situacao: "Revogada pela Lei nº 11.520, de 16/6/2023, a partir de 15/9/2023 (anexo III, CCCLV c/c art. 2º)"
+revogada: true
 ---
 
 # Lei nº 4.854, de 27 de outubro de 1987

@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "7371765c6362393a60deeb7f649e2255c8887338e4dfb024dc148f72c56579c5"
 sha256_texto: "9a982d54001c9d00c4f40acc4bb50cd7e1229d36a8b8088ad7e54757df09057c"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 6.370, de 12/8/1993 (anexo I, item 625)"
+revogada: true
 ---
 
 # Lei nº 288, de 8 de julho de 1952

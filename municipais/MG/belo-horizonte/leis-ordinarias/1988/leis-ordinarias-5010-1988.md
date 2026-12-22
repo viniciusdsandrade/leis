@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "c88316a5a11be60eb55cc10324c9af4568364774c4ea586d6b72e17c9805b443"
 sha256_texto: "d2f867f1c7708eb1960fbd88d82027d06358bd8e4ea50a2e2d7b8683da703a35"
 baixado_em: "2026-12-07"
-revogada: null
+situacao: "Revogada pela Lei nº 7.166, de 2/5/2006 (art. 117, VII)"
+revogada: true
 ---
 
 # Lei nº 5.010, de 22 de fevereiro de 1988

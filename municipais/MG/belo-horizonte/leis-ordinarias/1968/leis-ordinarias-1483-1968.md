@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "5744bd1c44fdd4c0757734441aecebb3903eae000b0757bac7cea6cbe87902ad"
 sha256_texto: "05a86cad5383b2a38bba07e66593ae0a5d800ee52b998d1a65331675f02c7645"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 6.861, de 23/05/1995 (art. 9º)"
+revogada: true
 ---
 
 # Lei nº 1.483, de 7 de maio de 1968

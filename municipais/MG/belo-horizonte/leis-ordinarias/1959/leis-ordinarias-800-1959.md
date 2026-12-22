@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "5e273c605c2dc1c3f03b605ffbc6826745b0d9e5f3ae1503c7b753498b283692"
 sha256_texto: "508f9e84649c42158d61584fecb85d37b64682d802e39ed43c0fa37a5c359c64"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 11.520, de 16/6/2023, a partir de 15/9/2023 (anexo III, CXXX c/c art. 2º)"
+revogada: true
 ---
 
 # Lei nº 800, de 13 de novembro de 1959

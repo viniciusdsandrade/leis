@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "3adda455131c887a771b379c636d1f69331b9ea3433d3fe8549019c19dafcccd"
 sha256_texto: "a711292576c607ed70f22a29d2c0b93105b6dfd83f1c32a81e07981543a5a042"
 baixado_em: "2026-12-07"
-revogada: null
+situacao: "Revogada pela Lei nº 11.413, de 23/9/2022, a partir de 22/12/2022 (art. 9º, XXIII c/c art. 11)"
+revogada: true
 ---
 
 # Lei nº 8.443, de 25 de novembro de 2002

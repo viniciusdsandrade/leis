@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "eaefeb451a6a5325b5e60fc2d6e7d7e6dc462c12cea95b64ee840a511acd1eb7"
 sha256_texto: "2506e55709b1836696e4dc4d4fbedea9098334511a04b7863d19bea2edce6b4d"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 11.520, de 16/6/2023, a partir de 15/9/2023 (anexo III, V c/c art. 2º)"
+revogada: true
 ---
 
 # Lei nº 339, de 29 de julho de 1953

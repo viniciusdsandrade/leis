@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "f6ec132007c95909fd2273775c65b6356feb0b07a3daf0defe8027e4ee62aa76"
 sha256_texto: "91984d9c39ca12b27569594f1b33d3b09777400f02e6a576f90b2eb54e8a23ee"
 baixado_em: "2026-12-07"
-revogada: null
+situacao: "Revogada pela Lei nº 11.397, de 30/8/2022, a partir de 29/11/2022 (art. 106, LXXIII)"
+revogada: true
 ---
 
 # Lei nº 7.939, de 13 de janeiro de 2000

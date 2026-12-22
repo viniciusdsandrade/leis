@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "d056823e7eaa665ece8fae498b17676e8337b370fa05f9ea8fa565ad7f28c574"
 sha256_texto: "57f1d39bd5c335a71d56811c74750fc5baeb8a63ab65d39a2c6c8e7372bbbfe4"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 6.370, de 12/8/1993 (anexo I, item 556)"
+revogada: true
 ---
 
 # Lei nº 217, de 23 de julho de 1951

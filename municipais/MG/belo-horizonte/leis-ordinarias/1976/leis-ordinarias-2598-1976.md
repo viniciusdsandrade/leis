@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "298c1cd603a9978a45ef33071da06018bfac4279286d9e7e69bfe2e5077e8e87"
 sha256_texto: "3efa43883e12c4449468af795144593c140089ef32d289f67309d6b71941d3f1"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 11.352 de 06/04/2022 (art. 1º, CCCLVIII)"
+revogada: true
 ---
 
 # Lei nº 2.598, de 21 de maio de 1976

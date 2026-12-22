@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "86716a25dda4e9836c6b444277f759626e906520d4492fc3234c5e235a17d25d"
 sha256_texto: "3ffbbe0c9a9fb76db98810633b4b6a2ef438fd3c3e1a4ade647fbcfa5432a597"
 baixado_em: "2026-12-07"
-revogada: null
+situacao: "Revogada pela Lei nº 11.397, de 30/8/2022, a partir de 29/11/2022 (art. 106, XLVIII)"
+revogada: true
 ---
 
 # Lei nº 7.028, de 9 de janeiro de 1996

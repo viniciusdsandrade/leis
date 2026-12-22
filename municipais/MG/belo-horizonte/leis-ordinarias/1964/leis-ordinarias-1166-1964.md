@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "847a83ee5a8722356923132b8f2c1c6dcb79a0407d3bd0b5fe92bbc874c35c6d"
 sha256_texto: "a988e6c9f1dac684f54a6a234fba408705905e4cef3969a13a2ddb001180e63f"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 11.397, de 30/8/2022, a partir de 29/11/2022 (art. 106,V)"
+revogada: true
 ---
 
 # Lei nº 1.166, de 17 de dezembro de 1964

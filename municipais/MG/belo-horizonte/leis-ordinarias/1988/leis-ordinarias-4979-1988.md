@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "be5d9a5b3ca6a053738b553abff131bd3dad67c873d747211cf67e84367002ea"
 sha256_texto: "5f6773ea5f6c4c7aa8467d192bdc95be8162f65e33ccf7dc9eb4620b255ce66b"
 baixado_em: "2026-12-07"
-revogada: null
+situacao: "Revogada pela Lei nº 11.352, de 6/4/2022 (art. 1º, DCCCXCVIII)"
+revogada: true
 ---
 
 # Lei nº 4.979, de 11 de janeiro de 1988

@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "97f37e2d48092c30fa9db8975303a1f89a507ff5ed75ac0e2dabd86d60fba849"
 sha256_texto: "030c420ce4d6adb69e8d19d77aed783c7293a6fe2347a484c3e7369d0b329d7b"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Resolução nº 1.480, de 1º/10/1993 (§ 1º do art. 10)"
+revogada: true
 ---
 
 # Lei nº 1.214, de 15 de dezembro de 1965

@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "0983a8c496012bbc573285945c2a7adbdca1999cfa36f81077422495165b98cb"
 sha256_texto: "9e2eeaf1fb851944727bec8d844028ca07bd6d682e9512b15711c78fb0f0d25d"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 6.370, de 12/8/1993 (anexo I, item 522)"
+revogada: true
 ---
 
 # Lei nº 182, de 26 de janeiro de 1951

@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "f57897ad0a6aac04f4bb5cb716be8bf3cb0250dfc9584fcba61de12afe0371e0"
 sha256_texto: "21c2d4b0f5c33adbd73338d2d92a2c8bc1800c591b874a01c92d8bf80cc268fa"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 11.352, de 6/4/2022 (art. 1º, CCLXXV)"
+revogada: true
 ---
 
 # Lei nº 2.303, de 29 de abril de 1974

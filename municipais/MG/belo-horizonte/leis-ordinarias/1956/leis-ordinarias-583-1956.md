@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "21a3fc93a8dddb46a1a01da704e03ad605104de60e52c4a11ecf2e6e3f95d723"
 sha256_texto: "242258319e2e38b3a00cdf8967723056d6442b451e0a628e28766c2add73330f"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 11.520, de 16/6/2023, a partir de 15/9/2023 (anexo IV, XXXIV c/c art. 2º)"
+revogada: true
 ---
 
 # Lei nº 583, de 7 de novembro de 1956

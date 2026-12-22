@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "7e49abc94be6b3b34f582d4d1c3982906482b26d90c5ab02c2b7b35689fffb26"
 sha256_texto: "1ea296e9b2d578c2077527f715e3d0f234c5cf4c102624649e9b41fe2299ff19"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 6.370, de 12/8/1993 (anexo I, item 572)"
+revogada: true
 ---
 
 # Lei nº 233, de 11 de setembro de 1951

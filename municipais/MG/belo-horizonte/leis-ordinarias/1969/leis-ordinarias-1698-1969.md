@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "6bf6a272b6181f66a1fce966cef22faa5b55445fb39ff92f3367504f2181cc4f"
 sha256_texto: "da528c8916b72f38d95762e76ce0800a92d8676545ee728eed99b3b46203eb3e"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Resolução nº 1.480, de 1º/10/1993 (§ 1º do art. 10)"
+revogada: true
 ---
 
 # Lei nº 1.698, de 2 de julho de 1969

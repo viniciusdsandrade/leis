@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "2438900d59a8a7141a039ba9a8b81e68007d7ad02a88739c703dcef6be032064"
 sha256_texto: "063a238a70152fca486266fb18b207dc93ed3920545ed9f50a35752e080a22d6"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 11.520, de 16/6/2023, a partir de 15/9/2023 (anexo III, XXXVIII c/c art. 2º)"
+revogada: true
 ---
 
 # Lei nº 434, de 30 de dezembro de 1954

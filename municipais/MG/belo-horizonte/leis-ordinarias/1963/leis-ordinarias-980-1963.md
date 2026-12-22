@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "b2222a22f34f35f9530d3a7cc342f43b899470f6003b6846a7970f6e5532fd33"
 sha256_texto: "b2326122b62843e143531ff4854c60fbc5fd3b3b438852fc973ed7171e9f6345"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 11.520, de 16/6/2023, a partir de 15/9/2023 (anexo IV, LXXIX c/c art. 2º)"
+revogada: true
 ---
 
 # Lei nº 980, de 7 de janeiro de 1963

@@ -15,7 +15,8 @@ sha256_texto: "4ba5680acae8ce755065e42e1c48e28b3f5b6b9782e284ea419108ed84311522"
 baixado_em: "2026-12-09"
 data_no_cadastro: "1970-06-05"
 observacao_data: "Data da epígrafe e do fecho do texto, que cabe na sequência dos números; a ficha do SIL traz outra."
-revogada: null
+situacao: "Revogada pela Lei nº 11.352, de 6/4/2022 (art. 1º, CXLII)"
+revogada: true
 ---
 
 # Lei nº 1.804, de 5 de maio de 1970

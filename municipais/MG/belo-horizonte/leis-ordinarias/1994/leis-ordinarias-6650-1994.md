@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "7272306672fecb88567251607a76ee31f27ec5ad9f9a0fa1e09d79b4728b19da"
 sha256_texto: "3b0790c70ec10728e162df0be1be8b767ccec9ff7cdd359dd3b0fa485923d608"
 baixado_em: "2026-12-07"
-revogada: null
+situacao: "Revogada pela Lei nº 11.520, de 16/6/2023, a partir de 15/9/2023 (anexo IV, CCLXVII c/c art. 2º)"
+revogada: true
 ---
 
 # Lei nº 6.650, de 30 de maio de 1994

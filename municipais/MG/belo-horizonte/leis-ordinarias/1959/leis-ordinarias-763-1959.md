@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "ece6046183c9acfc4ea3331eaefbd3a6dff3100ab91a849c40301a49f7f3d854"
 sha256_texto: "0701b5ba3f16e13749c4921c77643baaf4994f070d5b2e77406fd676a7c11953"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 11.520, de 16/6/2023, a partir de 15/9/2023 (anexo IV, LVIII c/c art. 2º)"
+revogada: true
 ---
 
 # Lei nº 763, de 30 de janeiro de 1959

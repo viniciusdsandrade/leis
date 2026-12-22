@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "f769efcc072bef4cf9a8fde7b006479db632442bad2ef1afc3b2d312a3c8c150"
 sha256_texto: "e1320e682857c5d33ac06e7903f8f42d90071485e1c29da37c5dbfbeb65d5f55"
 baixado_em: "2026-12-07"
-revogada: null
+situacao: "Revogada pela Lei nº 8.616, de 14/7/2003 (art. 333, LI e LV)"
+revogada: true
 ---
 
 # Lei nº 6.733, de 20 de setembro de 1994

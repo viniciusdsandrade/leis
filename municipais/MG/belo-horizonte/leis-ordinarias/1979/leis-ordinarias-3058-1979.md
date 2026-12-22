@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "93c4b5fa61c2438e13280253f3347144b6bbcfc1e9af668705fb1a1fa14f144f"
 sha256_texto: "cdf4c503f8aebcdee80c9ed639c6fed52bb8e63e120cb68a6b055eaa8840451a"
 baixado_em: "2026-12-08"
-revogada: null
+situacao: "Revogada pela Lei nº 11.352 de 06/04/2022 (art. 1º, CDLX)"
+revogada: true
 ---
 
 # Lei nº 3.058, de 23 de abril de 1979

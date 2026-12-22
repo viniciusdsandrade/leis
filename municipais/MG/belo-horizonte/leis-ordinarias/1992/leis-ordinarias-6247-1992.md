@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "298d800fab13fe174cc559ead01c89b85f562ade6af07ecf387f400d5c6439e3"
 sha256_texto: "a3af58215c3999a95df4119ef8cd428df34f7e86251bd6317197fe2a230e8c1e"
 baixado_em: "2026-12-07"
-revogada: null
+situacao: "Revogada pela Lei nº 10.801, de 10/2/2015 (art. 9º)"
+revogada: true
 ---
 
 # Lei nº 6.247, de 14 de outubro de 1992

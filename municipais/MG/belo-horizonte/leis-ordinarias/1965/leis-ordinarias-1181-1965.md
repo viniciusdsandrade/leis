@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "5f070a88b9407c631590a615a67d548170617c4d5b28b841e68aeae5795dc86e"
 sha256_texto: "7e355e539d2766f944988e0cc611b376a31a80a7538e877f79a73b1ef5d4e8c9"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 11.520, de 16/6/2023, a partir de 15/9/2023 (anexo III, CXCIV c/c art. 2º)"
+revogada: true
 ---
 
 # Lei nº 1.181, de 28 de maio de 1965

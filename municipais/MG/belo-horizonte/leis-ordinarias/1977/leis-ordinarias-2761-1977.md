@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "455a188c259647ed70071ca19e3b8cd9b6ffdb90ca6e875fc82ad7ed838ff8cd"
 sha256_texto: "e7bb6e911c7fdcf08357935216875b571ef879b7b11f7c5e23eb6d17a726a35a"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 11.520, de 16/6/2023, a partir de 15/9/2023 (anexo III, inciso CCCXXXVI c/c art. 2º)"
+revogada: true
 ---
 
 # Lei nº 2.761, de 19 de julho de 1977

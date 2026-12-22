@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "3d47f06790c7a78e45b6c7ae3865a590c3bca9f75f7bfce78f4ddb4b820533f8"
 sha256_texto: "5bd11b49d4577a816662e21575b8e99e20a02c6fc446625ecc6df768574b94ba"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 11.520, de 16/6/2023, a partir de 15/9/2023 (anexo IV, XXIX c/c art. 2º)"
+revogada: true
 ---
 
 # Lei nº 540, de 5 de abril de 1956

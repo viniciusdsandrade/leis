@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "ac87f736e1959a6d00cab49dd5e5d15da6d61dcb7b08227e6bccdaf070b9793b"
 sha256_texto: "7a02e516c20d7a8ad06d84415713a1031a6050e1c44d8bfa1c097a3efd9c9ef4"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 6.759, de 28/11/1994 (art. 3º)"
+revogada: true
 ---
 
 # Lei nº 1.031, de 5 de agosto de 1963

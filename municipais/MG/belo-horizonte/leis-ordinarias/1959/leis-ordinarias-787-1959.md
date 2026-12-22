@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "29ca2361214d52dcd9f8b6f748a260d2d62972a8c7d80b774d5507e686672966"
 sha256_texto: "c40fb64b2e00b5ae210456be996c4c09e7741ae423de2a0338369b552da913e2"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 1.740, de 28/11/1969 (art. 1º)"
+revogada: true
 ---
 
 # Lei nº 787, de 3 de setembro de 1959

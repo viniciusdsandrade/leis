@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "111d2b49470dce085766ee4babe71c84d0f90225073da20f0362bdb26ebfb481"
 sha256_texto: "782401918bfba4494fc6936dc26aa55804536c41d752d9fe8554ac8f74d71533"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Resolução nº 1.480, de 1º/10/1993 (§ 1º do art. 10)"
+revogada: true
 ---
 
 # Lei nº 1.625, de 12 de março de 1969

@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "5fec365ae6b448b7c6d5379db333a8c92da93277d17be5543659e0ae2a464026"
 sha256_texto: "ada4f5d0a7c6293be8c77aedcc6ad91e62acae49498d78f25e5f54aa4ba99f5a"
 baixado_em: "2026-12-07"
-revogada: null
+situacao: "Revogada pela Lei nº 11.375, de 4/7/2022 (art. 25, II)"
+revogada: true
 ---
 
 # Lei nº 9.241, de 28 de julho de 2006

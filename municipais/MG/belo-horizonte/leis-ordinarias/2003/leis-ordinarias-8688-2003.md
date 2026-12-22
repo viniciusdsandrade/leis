@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "fb2400eacb0ba68156faaa96dee13afe7010b19c3e59711d5fc06a41b169be5a"
 sha256_texto: "62edb198d89e65bfe034e268c8edf5ffca2b3079a4d0ef31a2a03f7642a006fc"
 baixado_em: "2026-12-07"
-revogada: null
+situacao: "Revogada pela Lei nº 11.520, de 16/6/2023, a partir de 15/9/2023 (anexo I, X c/c art. 2º)"
+revogada: true
 ---
 
 # Lei nº 8.688, de 14 de novembro de 2003

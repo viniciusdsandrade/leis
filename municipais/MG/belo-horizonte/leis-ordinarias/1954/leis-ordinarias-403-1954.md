@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "5ab56b2b128fde63fed0b0162251c4467bbf9bfd905a5e4a74ee572488542a49"
 sha256_texto: "5896fd09c929abf8fd78f325c0e387fb0b6a86de2dc67d8826a1e2f2d622a3b4"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 11.520, de 16/6/2023, a partir de 15/9/2023 (anexo III, XXVIII c/c art. 2º)"
+revogada: true
 ---
 
 # Lei nº 403, de 13 de outubro de 1954

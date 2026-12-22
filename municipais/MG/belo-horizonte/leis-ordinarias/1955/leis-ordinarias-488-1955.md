@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "77b3d6041d739f61c19ac6aed980a2c67ff74c4e4107e820e2c508329085ba78"
 sha256_texto: "b157c3dfc1c4b68047a518b00f44db99700502b807b7120d8bd2c20de3517bea"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 11.520, de 16/6/2023, a partir de 15/9/2023 (anexo III, XLVI c/c art. 2º)"
+revogada: true
 ---
 
 # Lei nº 488, de 9 de julho de 1955

@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "e7e58a866b1a22cb9dd49de08757be12012c206283ac439b98c51ba529518f5c"
 sha256_texto: "f3f2cda853b62e5af0f48547d26e3cbcf607d45d58689098ad791bd9a3c8df64"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 11.520, de 16/6/2023, a partir de 15/9/2023 (anexo III, LXVI c/c art. 2º)"
+revogada: true
 ---
 
 # Lei nº 559, de 24 de agosto de 1956

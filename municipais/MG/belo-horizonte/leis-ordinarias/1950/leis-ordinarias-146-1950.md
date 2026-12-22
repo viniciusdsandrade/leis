@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "2053e1bc169811e4f1bfddbfb46de584a1677db273a25818bc803b64b81fa53e"
 sha256_texto: "bc2c7de38fca1d6d3c63c2af28ffa76bc0d68f609a8e471e48da9d754b6b5b23"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 6.370, de 12/8/1993 (anexo I, item 488)"
+revogada: true
 ---
 
 # Lei nº 146, de 1 de julho de 1950

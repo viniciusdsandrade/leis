@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "bfc269a60afd20d7176863b6e31b8f1031cbcc61b4fdcfdd1d495c833558e79d"
 sha256_texto: "5dafc78bd53ae84b64989e4d60bfa33aa49aa66d91b9a75073f286712615100d"
 baixado_em: "2026-12-08"
-revogada: null
+situacao: "Revogada pela Lei nº 11.352, de 6/4/2022 (art. 1º, DCXLIII)"
+revogada: true
 ---
 
 # Lei nº 3.833, de 3 de agosto de 1984

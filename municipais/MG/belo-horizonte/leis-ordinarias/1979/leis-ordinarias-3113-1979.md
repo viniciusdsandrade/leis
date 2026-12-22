@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "b87801f87bbc847f9a8afdd37bc1744887c65cb0aaf72ea1ea19a2d02a6b7f62"
 sha256_texto: "083322a280a1370ee66fd7b2b64b1b319d66c86bbe5b0d89fad4968299afdc51"
 baixado_em: "2026-12-08"
-revogada: null
+situacao: "Revogada pela Lei nº 11.397, de 30/8/2022, a partir de 29/11/2022 (art. 106,XII)"
+revogada: true
 ---
 
 # Lei nº 3.113, de 11 de outubro de 1979

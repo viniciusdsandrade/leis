@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "d4d74402b865e63b08d86784c5b75c4ed829f6f0557e2f8f1effdb69f6e7daa2"
 sha256_texto: "ae55400393f6d59877ad81400b05bab137f2b89c386932a9e2fd1fdde0a0d46f"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 11.352, de 6/4/2022 (art. 1º, CXI)"
+revogada: true
 ---
 
 # Lei nº 1.681, de 27 de junho de 1969

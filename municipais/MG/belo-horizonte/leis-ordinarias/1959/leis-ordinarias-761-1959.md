@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "5ce7e289b24aa8b00abb5e544150b0039c580b592e58914903b01e506ddb45a2"
 sha256_texto: "292a8bfc8e6f10f8142687907813fe5e5768764edf1d5588797cc55b322a1995"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 11.520, de 16/6/2023, a partir de 15/9/2023 (anexo IV, LVII c/c art. 2º)"
+revogada: true
 ---
 
 # Lei nº 761, de 28 de janeiro de 1959

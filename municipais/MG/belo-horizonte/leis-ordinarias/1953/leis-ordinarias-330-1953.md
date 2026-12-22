@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "1da1cfd3907a3777fe23e543dd0239145bba8f520d9d58e973c3a33828dbc0b8"
 sha256_texto: "a4782c79410ef19187829a32c024ee33670e30750831269cf2558189168b692d"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 11.520, de 16/6/2023, a partir de 15/9/2023 (anexo II, I c/c art. 2º)"
+revogada: true
 ---
 
 # Lei nº 330, de 30 de março de 1953

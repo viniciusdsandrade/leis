@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "4b8e8fa848c383ded7ae92cd13008927d88f51b1ad4013c5cbbe0e82f1ba7156"
 sha256_texto: "16989fb475fab13edc7c7726dc8c5157fa5e8786ac7310dfaa05e463d423a084"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 11.520, de 16/6/2023, a partir de 15/9/2023 (anexo III, CXXIX c/c art. 2º)"
+revogada: true
 ---
 
 # Lei nº 798, de 6 de novembro de 1959

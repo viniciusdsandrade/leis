@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "078f58670258070bde569affa5ce5dc48ff07ccb34739b5222d44184751f8681"
 sha256_texto: "9b1725b383d860d809255d3a31215b65946d90c160b19e6535755646c3a36bf7"
 baixado_em: "2026-12-07"
-revogada: null
+situacao: "Revogada pela Lei nº 11.397, de 30/8/2022, a partir de 29/11/2022 (art. 106, XXXVII)"
+revogada: true
 ---
 
 # Lei nº 5.648, de 8 de janeiro de 1990

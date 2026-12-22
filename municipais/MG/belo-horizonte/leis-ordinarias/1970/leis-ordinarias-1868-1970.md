@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "f44587575dc6b2e2e6dda53a579e7fcc059bfde3832cbe26f46f977362081432"
 sha256_texto: "d246158bbf29f8857acc4f9287ba9d11e46d68a9d820e7e7b1b37b993ef5da48"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 11.352, de 6/4/2022 (art. 1º, CLVII)"
+revogada: true
 ---
 
 # Lei nº 1.868, de 22 de setembro de 1970

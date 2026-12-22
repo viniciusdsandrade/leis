@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "90cd00924328a91c797289ed6095ccb82b9eaad590600878db0c4492351ef457"
 sha256_texto: "4262a24cb92380f19c7f09109789013e7281f2b41a2f2e1f0e5c361d08b97a8a"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Resolução nº 1.480, de 1º/10/1993 (§ 1º do art. 10)"
+revogada: true
 ---
 
 # Lei nº 929, de 11 de agosto de 1962

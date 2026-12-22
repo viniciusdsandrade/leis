@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "142fda235437f2b8287cf95bc94b2dec13b9396323fbd0e40ab8562f436ec7aa"
 sha256_texto: "3d40613289eba139a8af7ae1e41d0482b2e191aa8457697c958f6ea0897373b4"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 11.520, de 16/6/2023, a partir de 15/9/2023 (anexo III, CCXIV c/c art. 2º)"
+revogada: true
 ---
 
 # Lei nº 1.297, de 19 de dezembro de 1966

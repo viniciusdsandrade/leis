@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "96f3f87ad7610166c64d48ffa8f48d4d5d64a8e0040438043dcd37323bcd2af3"
 sha256_texto: "c7cd1adc9c178ed14d9f708df35b4e1b22b34d29ef88f1e1ff6aec17adc44458"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 8.386, de 17/06/2002 (art. 4º)"
+revogada: true
 ---
 
 # Lei nº 1.456, de 5 de março de 1968

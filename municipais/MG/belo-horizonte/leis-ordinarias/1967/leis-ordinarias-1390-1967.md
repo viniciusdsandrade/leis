@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "8d0f24addb330fc872d768b785724ef162a17119d72ad50459c6f64db8806678"
 sha256_texto: "6712df4e97b26965f7acf454f931707900db5d8696538ac141c4fa7bd8ccaa08"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 4.895, de 02/12/1987 (art. 20)"
+revogada: true
 ---
 
 # Lei nº 1.390, de 1 de agosto de 1967

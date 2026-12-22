@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "951d16aec4a8c407f6e4868ae9f59e8619d115a7985d290fe62a5de41994414f"
 sha256_texto: "19364d5e45109e35dc0d9aee5d3efeb841e909bc94fd78ebe6d218d044abf939"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 11.352, de 6/4/2022 (art. 1º, CCXXXVII)"
+revogada: true
 ---
 
 # Lei nº 2.135, de 16 de outubro de 1972

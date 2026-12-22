@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "34554fbba8f8997ad610ad1f5de3af02bbdf744a7c4414c0bab974b841a74882"
 sha256_texto: "f52cb78887613ded7e5a2e4b1d57b96415ee16defff8c629863d837062713d47"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 6.943, de 22/08/1995 (inciso III, art. 8º)"
+revogada: true
 ---
 
 # Lei nº 1.442, de 26 de dezembro de 1967

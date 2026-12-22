@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "fd12493517cd914fec0469b6dd404dca6e5aa14c49b8ab009c8b0023ccded57e"
 sha256_texto: "1b63be2ad5f68e87e801278783a29f8f26cbe91ed6f7c41abb37319647781fb2"
 baixado_em: "2026-12-07"
-revogada: null
+situacao: "Revogada pela Lei nº 11.352, de 6/4/2022 (art. 1º, MLXXIX)"
+revogada: true
 ---
 
 # Lei nº 5.819, de 23 de novembro de 1990

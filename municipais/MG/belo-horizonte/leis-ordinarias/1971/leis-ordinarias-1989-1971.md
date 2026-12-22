@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "1dcd71e0b4fb87330830396b57e4ad304b6b208ecd5b854888b68e2504d17c46"
 sha256_texto: "21aa0acf6dd1a35d578d73efc784f02e916cb0e06ecc314fa433340b17e1de56"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 11.520, de 16/6/2023, a partir de 15/9/2023 (anexo III, CCXCIX c/c art. 2º)"
+revogada: true
 ---
 
 # Lei nº 1.989, de 8 de setembro de 1971

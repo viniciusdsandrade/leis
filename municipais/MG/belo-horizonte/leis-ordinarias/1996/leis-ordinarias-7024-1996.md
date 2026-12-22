@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "523d0843bbb2555dde27920cb4f30908154be8383f178f8404ad347247a9b02d"
 sha256_texto: "9cc22c5c2895b2a5d676f534a0026d93bde6b52412c1c6ce3157a2a6824accae"
 baixado_em: "2026-12-07"
-revogada: null
+situacao: "Revogada pela Lei nº 8.502, de 6/3/2003 (art. 49)"
+revogada: true
 ---
 
 # Lei nº 7.024, de 3 de janeiro de 1996

@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "12115cd1e0c17d6ff6b32427b3da91ae7af48f87631d66c410937c4d7760f470"
 sha256_texto: "22617eb1e00b3aca69fffeb0c91acc9cfd9bdfb05c2556c3525a41a7132e8254"
 baixado_em: "2026-12-07"
-revogada: null
+situacao: "Revogada pela Lei nº 8.616, de 14/7/2003 (art. 333, LXXXII)"
+revogada: true
 ---
 
 # Lei nº 7.567, de 2 de setembro de 1998

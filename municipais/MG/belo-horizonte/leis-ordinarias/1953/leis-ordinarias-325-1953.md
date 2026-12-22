@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "67fec3216f5029a50d79a87cd320b391bc24720dd37c3be11133a2930a5265f6"
 sha256_texto: "d43f3e6f554d28b011351dae96acbe30ca95d387023ec72d5bd20400053b64a3"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 11.520, de 16/6/2023, a partir de 15/9/2023 (anexo III, I c/c art. 2º)"
+revogada: true
 ---
 
 # Lei nº 325, de 5 de março de 1953

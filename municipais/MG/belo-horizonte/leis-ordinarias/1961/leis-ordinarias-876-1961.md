@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "d8901b2995fe99ed177efc76e1d008de5e3a8abc712d828c1b8d3f6459b8df08"
 sha256_texto: "a4fb9fd3c80e1dc6cfa7faeae0fc994095204dd0327822c8b1561f08320eac23"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 11.352, de 6/4/2022 (art. 1º, VI)"
+revogada: true
 ---
 
 # Lei nº 876, de 6 de junho de 1961

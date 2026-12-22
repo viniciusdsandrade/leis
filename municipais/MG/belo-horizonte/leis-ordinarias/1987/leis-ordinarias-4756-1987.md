@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "55a854dd6507adf7051c317d19a7ee1793c1bba1c0f2288bc987b18f42e90319"
 sha256_texto: "876d262b27e497c0464fc8e576e4f0d01293b91c85b98cb9f30079b22cd81599"
 baixado_em: "2026-12-07"
-revogada: null
+situacao: "Revogada pela Lei nº 11.352, de 6/4/2022 (art. 1º, DCCCXXXVIII)"
+revogada: true
 ---
 
 # Lei nº 4.756, de 16 de julho de 1987

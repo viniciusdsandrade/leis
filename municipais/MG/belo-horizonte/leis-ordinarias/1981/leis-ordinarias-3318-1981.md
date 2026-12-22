@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "fdecc9aaa281ffeeddb7ecb455599846c063304a6ff5362518927eade4ae39f9"
 sha256_texto: "767680f07eb2951a61a348181684540032a407f494dc6679bac4e8d5479dc816"
 baixado_em: "2026-12-08"
-revogada: null
+situacao: "Revogada pela Lei nº 11.352 de 06/04/2022 (art. 1º, DXIII)"
+revogada: true
 ---
 
 # Lei nº 3.318, de 3 de abril de 1981

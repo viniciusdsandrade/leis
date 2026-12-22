@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "e976bd3279db2abe43f570022eb86151948fadd3d277c20bbe535ce1ac99cbee"
 sha256_texto: "618f9b8ec6a87142284010c4557ceaddffe517ad70e7d4a15cae0eabceaac1e6"
 baixado_em: "2026-12-07"
-revogada: null
+situacao: "Revogada pela Lei nº 11.352, de 6/4/2022 (art. 1º, CMXVII)"
+revogada: true
 ---
 
 # Lei nº 5.077, de 20 de abril de 1988

@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "73acec9307a642913a9a5b9860af092a4df005becab435e492ed3e1202a92f05"
 sha256_texto: "04fa082122fb875c20a935a36116ac3e8f1456643e055c6e86df3dd4dec23349"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 11.520, de 16/6/2023, a partir de 15/9/2023 (anexo III, CCLXXVI c/c art. 2º)"
+revogada: true
 ---
 
 # Lei nº 1.732, de 29 de outubro de 1969

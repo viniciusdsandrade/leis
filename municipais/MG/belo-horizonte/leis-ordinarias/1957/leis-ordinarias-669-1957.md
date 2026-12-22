@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "f81076ff8675a7d50f25268e47005e96d7d0fe77647a3c27f5f46993d4c1bae7"
 sha256_texto: "4508aec92977fe7f9525535aeb1fb93cd929cc44df62dfe6489d74b7acea1a91"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 11.520, de 16/6/2023, a partir de 15/9/2023 (anexo IV, XLIII c/c art. 2º)"
+revogada: true
 ---
 
 # Lei nº 669, de 3 de dezembro de 1957

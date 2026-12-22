@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "a81668608ceda02f586029d7aea399df85e5f2011d58a72e905bda14ab3e1ca9"
 sha256_texto: "683894f13c97742724ba7b606f65dd0da4c7971d563fa0c6575d07d3ab36c680"
 baixado_em: "2026-12-07"
-revogada: null
+situacao: "Revogada pela Lei nº 11.352, de 6/4/2022 (art. 1º, MCCX)"
+revogada: true
 ---
 
 # Lei nº 6.310, de 30 de dezembro de 1992

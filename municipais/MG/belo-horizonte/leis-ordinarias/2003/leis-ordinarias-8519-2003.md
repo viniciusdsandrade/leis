@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "d30ac4e98360bea805fa09ed7c3fa70368e4b635e84253accfc85a473174e720"
 sha256_texto: "2be0395ed7375c6568cf634ea44efd1874a1c8e5986ed09ac3f0777996970c4a"
 baixado_em: "2026-12-07"
-revogada: null
+situacao: "Revogada pela Lei nº 11.352, de 6/4/2022 (art. 1º, MCDV)"
+revogada: true
 ---
 
 # Lei nº 8.519, de 16 de abril de 2003

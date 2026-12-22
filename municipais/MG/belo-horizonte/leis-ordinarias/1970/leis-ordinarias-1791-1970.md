@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "5d3608c450f0ab1e81d3d6b980a9f17da24832ae0dad9138b3f4ff0ba27cb1a0"
 sha256_texto: "8cea3c61b5c5ef00ec94c2b451cdcbb23ed570a8bc2084f86b20f52ca35aa4b6"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 11.520, de 16/6/2023, a partir de 15/9/2023 (anexo III, CCLXXIX c/c art. 2º)"
+revogada: true
 ---
 
 # Lei nº 1.791, de 3 de abril de 1970

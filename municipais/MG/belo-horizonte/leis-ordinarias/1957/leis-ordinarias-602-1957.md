@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "d2ae8df154773bf9b4e0723c5c00e3923f1065299e01a4febc766189d2a25f70"
 sha256_texto: "1c16b1c35bba12d91e9217061a0cb51daec14c4c3d31ff970565ee0bf747c780"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Resolução nº 1.480, de 1º/10/1993 (§ 1º do art. 10)"
+revogada: true
 ---
 
 # Lei nº 602, de 31 de janeiro de 1957

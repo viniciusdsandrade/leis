@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "2a846d77d3f01e96f63bf19367c04a130cdb498dd14f448189466bb679c30292"
 sha256_texto: "d0fe12ecffb430be60b1466fc73688d5087cb0b25e012648d0bdeea474fb12c3"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 11.520, de 16/6/2023, a partir de 15/9/2023 (anexo IV, XXXVII c/c art. 2º)"
+revogada: true
 ---
 
 # Lei nº 590, de 27 de novembro de 1956

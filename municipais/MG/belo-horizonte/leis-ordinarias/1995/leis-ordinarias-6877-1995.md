@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "0d70f7fc3573756b6bcd01e1bab664447943af0bc15084d57147be9d2fca715c"
 sha256_texto: "eed0800108f5c0dd48e8e71d0f83ae6f6815887180b8ed607c4f3d4e2db8c90c"
 baixado_em: "2026-12-07"
-revogada: null
+situacao: "Revogada pela Lei nº 7.647, de 23/2/1999 (art. 25, I)"
+revogada: true
 ---
 
 # Lei nº 6.877, de 14 de junho de 1995

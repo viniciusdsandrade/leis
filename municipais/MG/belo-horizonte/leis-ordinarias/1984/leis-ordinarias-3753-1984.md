@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "2c8d4c0ddb5bf980528ca1257c7434ea2d289c224c5e8cb45dc2804bc6051f73"
 sha256_texto: "6e661bee1298f38162f708c3ee8f2e7ad9609316fdf532049f5e40c16953342e"
 baixado_em: "2026-12-08"
-revogada: null
+situacao: "Revogada pela Lei nº 11.520, de 16/6/2023, a partir de 15/9/2023 (anexo IV, CLXXX, c/c art. 2º)"
+revogada: true
 ---
 
 # Lei nº 3.753, de 25 de abril de 1984

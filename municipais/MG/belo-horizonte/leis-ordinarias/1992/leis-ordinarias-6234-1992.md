@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "8275791d158a8173b00073f4474573df626a23aa01f6612b77f0a2ffaf1dba4c"
 sha256_texto: "1053c363328fa63a3157186c0aa1611358b4c147b2264f281fbe930497d9a8cb"
 baixado_em: "2026-12-07"
-revogada: null
+situacao: "Revogada pela Lei nº 11.520, de 16/6/2023, a partir de 15/9/2023 (anexo IV, CCLIII c/c art. 2º)"
+revogada: true
 ---
 
 # Lei nº 6.234, de 17 de agosto de 1992

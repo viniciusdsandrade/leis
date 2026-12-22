@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "28772ff70ab5480d68b4d00f8f9b011b665a2f9b8acad6fedc0437c4b5540012"
 sha256_texto: "b41f694ea79942e6cc2c5aba78ce533d620d919df1941966d1143aed2154f859"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 11.352, de 6/4/2022 (art. 1º, LXXXIII)"
+revogada: true
 ---
 
 # Lei nº 1.507, de 18 de julho de 1968

@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "0ad453a26261a835b5441bbe5394cf11ffaa7790d324561d75d1b366cdc81f39"
 sha256_texto: "bb827ca5bcdcb97e0e8c5cd008d843598b6ab0412294a6da4a2f10e2d84fec8f"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 11.520, de 16/6/2023, a partir de 15/9/2023 (anexo III, LXXIII c/c art. 2º)"
+revogada: true
 ---
 
 # Lei nº 578, de 2 de outubro de 1956

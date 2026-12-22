@@ -15,7 +15,8 @@ sha256_texto: "f9fab2d1aedab2b2499ee0647ea7d094634147200e2e9b3798bdd0cf255b47b1"
 baixado_em: "2026-12-09"
 data_no_cadastro: "1954-02-25"
 observacao_data: "Data da epígrafe e do fecho do texto; a ficha do SIL traz a da promulgação posterior de partes vetadas."
-revogada: null
+situacao: "Revogada pela Lei nº 11.520, de 16/6/2023, a partir de 15/9/2023 (anexo IV, II c/c art. 2º)"
+revogada: true
 ---
 
 # Lei nº 333, de 23 de maio de 1953

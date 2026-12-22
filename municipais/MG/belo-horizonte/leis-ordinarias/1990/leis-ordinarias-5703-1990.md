@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "1aef6d22a23ea135b6421fdfd260b7630bca521f21c9f9a526ce2d0577b34272"
 sha256_texto: "33d51b5c1fd55be4fa00055e882a7713fb6a1c10d410e8fad2b113ed0afdbe76"
 baixado_em: "2026-12-07"
-revogada: null
+situacao: "Revogada pela Lei nº 6.352, de 15/7/1993 (art. 93, IX)"
+revogada: true
 ---
 
 # Lei nº 5.703, de 2 de abril de 1990

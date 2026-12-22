@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "f70ae67b745e0dad774eb816d6c8abd7111b13ebc9c20574d1bc2e89fbc8fdf0"
 sha256_texto: "d785e076315be2c72d0c9e40c076dc2e31f89b5166f9203ee642ea0ef8cdc2b9"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 11.520, de 16/6/2023, a partir de 15/9/2023 (anexo IV, XLV c/c art. 2º)"
+revogada: true
 ---
 
 # Lei nº 690, de 11 de janeiro de 1958

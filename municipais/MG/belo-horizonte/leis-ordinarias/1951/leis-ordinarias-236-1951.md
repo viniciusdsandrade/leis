@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "b9a306412811b24f0df76b3b27aacdbde2e38f66c9ef0e5c5e79663f995b15ff"
 sha256_texto: "20295e24f4167a692a4271540c866a3ab49dd19b01df5ef4ee352092fd440b28"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 6.370, de 12/8/1993 (anexo I, item 575)"
+revogada: true
 ---
 
 # Lei nº 236, de 11 de outubro de 1951

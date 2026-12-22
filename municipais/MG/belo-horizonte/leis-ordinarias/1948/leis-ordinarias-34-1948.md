@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "e7f4253fa6ce127f2c06fded944a86737240edd4d0304b15d80f4589437923dc"
 sha256_texto: "0f7e901da4361cf28eed7df26e01b8ea7789bcc4e2895a7e5ccef4d471d7fae9"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 6.370, de 12/8/1993 (anexo I, item 388)"
+revogada: true
 ---
 
 # Lei nº 34, de 27 de julho de 1948

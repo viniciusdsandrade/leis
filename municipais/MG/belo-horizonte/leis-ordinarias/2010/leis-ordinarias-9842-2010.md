@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "224abfdd46534fcb470ef23d148660a32ed1cf2c3e8174c92de9cafb0efc3837"
 sha256_texto: "49d3e174a123d6f80ef5d436090386c948d7b911e5c3059673d00be6aa9a981b"
 baixado_em: "2026-12-07"
-revogada: null
+situacao: "Revogada pela Lei nº 10.382, de 9/1/2012 (art. 2º)"
+revogada: true
 ---
 
 # Lei nº 9.842, de 26 de março de 2010

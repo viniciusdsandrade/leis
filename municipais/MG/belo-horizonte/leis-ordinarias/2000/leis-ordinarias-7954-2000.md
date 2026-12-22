@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "3c0abcd95aba8beeb01f1a15e9eca0f5ebb1ef3beffbd879afcbfab7fb9537c6"
 sha256_texto: "2115d4198469519f70c9741953400d1a79fd9648a186dc242c1b16c7196b4e14"
 baixado_em: "2026-12-07"
-revogada: null
+situacao: "Revogada pela Lei nº 8.616, de 14/7/2003 (art. 333, XCII)"
+revogada: true
 ---
 
 # Lei nº 7.954, de 8 de março de 2000

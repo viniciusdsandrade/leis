@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "287c5f77305ad9210f0fd039b17b220bbceb7a0980fcad530a0266987edf87e9"
 sha256_texto: "254adf1d4b7fba7b9c30a71381c11cb79c2aafe6163d1ef06353b2243528c7d1"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 11.352 de 06/04/2022 (art. 1º, CCCXXXII)"
+revogada: true
 ---
 
 # Lei nº 2.501, de 4 de agosto de 1975

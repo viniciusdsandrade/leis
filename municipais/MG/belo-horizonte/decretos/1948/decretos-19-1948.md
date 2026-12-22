@@ -13,7 +13,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "8937e3c681dd24886591798fa885d9c15894d32091603b0bb612c3aade0e1559"
 sha256_texto: "2d09537069bf8aee732beb954a40b9729ed393a6856321daef9b9120ff3fe7d0"
 baixado_em: "2026-12-22"
-revogada: null
+situacao: "Revogado pela Lei nº 7.157, de 29/8/1994 (art. 66, I)"
+revogada: true
 ---
 
 # Decreto nº 19, de 27 de outubro de 1948

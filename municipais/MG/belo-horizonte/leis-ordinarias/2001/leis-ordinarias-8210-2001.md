@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "fc2420a47b624c5f5b8b4bf9990ade7c1ddf0b72cf3d881a2d7a4af09d4a99c2"
 sha256_texto: "4d6e8db480e5220bc4853673cce5f99856d6a4f653514295f6eefe54f47701b0"
 baixado_em: "2026-12-07"
-revogada: null
+situacao: "Revogada pela Lei nº 8.616, de 14/7/2003 (art. 333, XCIX)"
+revogada: true
 ---
 
 # Lei nº 8.210, de 24 de setembro de 2001

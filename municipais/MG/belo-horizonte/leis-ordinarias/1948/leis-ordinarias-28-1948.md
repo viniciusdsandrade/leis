@@ -16,7 +16,8 @@ sha256_texto: "86afe166c0e412d875c43ded725620dd59ad58507badcde32763c3dd8180daad"
 baixado_em: "2026-12-09"
 data_no_cadastro: "1948-06-16"
 observacao_data: "Data da epígrafe e do fecho do texto; a ficha do SIL traz outra."
-revogada: null
+situacao: "Revogada pela Lei nº 6.370, de 12/8/1993 (anexo I, item 383)"
+revogada: true
 ---
 
 # Lei nº 28, de 15 de junho de 1948

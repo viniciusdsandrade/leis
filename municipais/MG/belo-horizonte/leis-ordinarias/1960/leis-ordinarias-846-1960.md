@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "9434ddddbcb8c8807776289843fb47e7f98254857f17667f68e0faf6b96d58ce"
 sha256_texto: "80c50fbddba2d66a6cbd59ab3d0eb062885f58d1453dc4641f78c97710558c69"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 11.352, de 6/4/2022 (art. 1º, IV)"
+revogada: true
 ---
 
 # Lei nº 846, de 17 de novembro de 1960

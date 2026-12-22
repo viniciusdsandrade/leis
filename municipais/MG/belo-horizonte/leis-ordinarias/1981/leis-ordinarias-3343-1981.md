@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "9a16d5dad446d69ea663641cc347d6a2fba6f731c8f2127815a0e7b34f4694d1"
 sha256_texto: "f77bf94feade39cfb47c7cc75e68aff903e19de85fba604bc57fb4664b8b7990"
 baixado_em: "2026-12-08"
-revogada: null
+situacao: "Revogada pela Lei nº 11.352 de 06/04/2022 (art. 1º, DXX)"
+revogada: true
 ---
 
 # Lei nº 3.343, de 16 de julho de 1981

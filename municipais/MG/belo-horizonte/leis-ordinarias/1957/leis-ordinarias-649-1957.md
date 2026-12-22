@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "7c1d6411268dd168dd5254df6a5f81fe5a7b22716c192a09c5e1d90f35567321"
 sha256_texto: "1f8ee4f57dce2eb1335133a5a8125dbbbbd99c5f65b01305003bd43ba86a2372"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 11.520, de 16/6/2023, a partir de 15/9/2023 (anexo III, LXXXIX c/c art. 2º)"
+revogada: true
 ---
 
 # Lei nº 649, de 14 de novembro de 1957

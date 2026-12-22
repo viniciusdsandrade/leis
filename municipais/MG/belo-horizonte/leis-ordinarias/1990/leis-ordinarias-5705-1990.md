@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "c88525d94dcbd33c13d7438ba60472fac25bf39fb58dceb3b748caee42be371a"
 sha256_texto: "60333cd6baef3db373c36daa19713ec96896791ef44a0cda694886a9252ee9cb"
 baixado_em: "2026-12-07"
-revogada: null
+situacao: "Revogada pela Lei nº 6.882, de 30/6/1995 (art. 30, XLI)"
+revogada: true
 ---
 
 # Lei nº 5.705, de 11 de abril de 1990

@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "862e0e91d947a73adc24f351259307a1a3ab6f1b939d4acb62eb2943f4ef0cfc"
 sha256_texto: "ca4b6abebdadc60ab730a5f4f2aa19c6a58f9e22db20465a67559d51285b0942"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 11.352, de 6/4/2022 (art. 1º, CXC)"
+revogada: true
 ---
 
 # Lei nº 2.013, de 24 de novembro de 1971

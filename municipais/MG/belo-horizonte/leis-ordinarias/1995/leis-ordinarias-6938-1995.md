@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "f052a52b2e10eafcf51dfdbe980701ae83af92231ac10e1712bd5402f403f366"
 sha256_texto: "d02eab2586a47685db558355af915a83e087204972820a430e05fd8c8891a54e"
 baixado_em: "2026-12-07"
-revogada: null
+situacao: "Revogada pela Lei nº 11.293, de 13 de maio de 2021 (art. 12, IV)"
+revogada: true
 ---
 
 # Lei nº 6.938, de 16 de agosto de 1995

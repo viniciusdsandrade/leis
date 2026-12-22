@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "9b472787df07f94697017148640981b1dec1237fd7307da5976df12c8f319b4f"
 sha256_texto: "240aa6c0edf7bbf0120b4f37227bfc2ec7621338f591df96008c6ae2a4c62340"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 11.520, de 16/6/2023, a partir de 15/9/2023 (anexo III, CLXVIII c/c art. 2º)"
+revogada: true
 ---
 
 # Lei nº 1.050, de 31 de outubro de 1963

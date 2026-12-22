@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "d6c5edc465edaed8c96bc95b25d23c2f15fa655e49cb7d89f5ae7ee570f276af"
 sha256_texto: "8c0980e487201dbcb4b943465209def5b38e25e148240f1c1545a26a88087176"
 baixado_em: "2026-12-07"
-revogada: null
+situacao: "Revogada pela Lei nº 11.352, de 6/4/2022 (art. 1º, CMLXXXVI)"
+revogada: true
 ---
 
 # Lei nº 5.563, de 7 de junho de 1989

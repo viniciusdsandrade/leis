@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "ffd9b9c4a7fe2aa47a790ab17dc224c65ad3a55e29c1c857c40c6426dbac8e5d"
 sha256_texto: "b7a344b4830efbeebf2b596a674e5b74d8e2dd42544d2430c7176c2f8e5728b5"
 baixado_em: "2026-12-07"
-revogada: null
+situacao: "Revogada pela Lei nº 7.166, de 2/5/2006 (art. 117, VIII)"
+revogada: true
 ---
 
 # Lei nº 5.021, de 23 de março de 1988

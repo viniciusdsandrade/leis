@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "238b09bf2454c0a8b0a33dd5dd33199e16bd66e4fccecb6cb73e74ae56334edf"
 sha256_texto: "2ab1aad7e6e96e3464d60ed4690fef39247177f6c7b57cfbfd7cd8d856e429a8"
 baixado_em: "2026-12-08"
-revogada: null
+situacao: "Revogada pela Lei nº 11.520, de 16/6/2023, a partir de 15/9/2023 (anexo IV, CLXXXIX, c/c art. 2º)"
+revogada: true
 ---
 
 # Lei nº 4.129, de 18 de junho de 1985

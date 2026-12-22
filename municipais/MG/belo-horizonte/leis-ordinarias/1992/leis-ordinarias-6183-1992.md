@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "bbb0c1676698fa8824b2899948fbdb30d672d5982289efeb66656324849ad290"
 sha256_texto: "d7bfc6aa2a6ea5c9331099838ea67226cb71ce1be00e22c91cf0659699db3b1b"
 baixado_em: "2026-12-07"
-revogada: null
+situacao: "Revogada pela Lei nº 6.978, de 16/11/1995 (art. 9º, III)"
+revogada: true
 ---
 
 # Lei nº 6.183, de 11 de junho de 1992

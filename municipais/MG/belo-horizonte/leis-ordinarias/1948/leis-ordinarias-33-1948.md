@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "28fc7ef451dc1a34f1b49f427511496b633b4e1a80475ce9b22e8399b4e76150"
 sha256_texto: "d6625e7346bb988c9ad86fb0229d2adfffce772f156d7bd10fc319a1a1288cf3"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 6.313, de 11/1/1993 (art.11, III)"
+revogada: true
 ---
 
 # Lei nº 33, de 27 de julho de 1948

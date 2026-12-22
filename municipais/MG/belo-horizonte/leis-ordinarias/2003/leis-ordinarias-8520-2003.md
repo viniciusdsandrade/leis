@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "3014f5a880ccf015908f8d671c04af5f1d11f54f247b826f7c64b53bc4cf1446"
 sha256_texto: "43b7d20263eba9ecef78f48da0fc348f5f59537cd3e34b106229b05beacfd68e"
 baixado_em: "2026-12-07"
-revogada: null
+situacao: "Revogada pela Lei nº 11.352, de 6/4/2022 (art. 1º, MCDVI)"
+revogada: true
 ---
 
 # Lei nº 8.520, de 16 de abril de 2003

@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "f8649eaef48e3f27cf9ffc767dad049859b814718240ef4497afc8e2cbd7e20c"
 sha256_texto: "479edfa013766dd645a38e9eaaf0fab3cc1ee61dfdf0f8dd5c1e0b6c6477f823"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 11.352 de 06/04/2022 (art. 1º, CCCXLIII)"
+revogada: true
 ---
 
 # Lei nº 2.524, de 27 de outubro de 1975

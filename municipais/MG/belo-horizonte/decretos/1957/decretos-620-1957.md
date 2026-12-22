@@ -13,7 +13,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "4d2e278d1aad778ef3d00cc3635d497f27ca5891caa1078b297dff887846363e"
 sha256_texto: "13464941337c962829abf10428d94cdb9ba53a83ab358be72c1827c168d27f80"
 baixado_em: "2026-12-22"
-revogada: null
+situacao: "Revogado pelo Decreto n° 686, de 19/6/1958 (art. 1º)"
+revogada: true
 ---
 
 # Decreto nº 620, de 13 de novembro de 1957

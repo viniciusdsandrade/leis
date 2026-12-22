@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "125f55b19f58620ccbe4bde2c76f036a68eacf79565dc374017170a9fcea9f58"
 sha256_texto: "6879c93fc2d6e8a13ecc7598c170d2965e992a5abd67eb3ec1aca3869239f6f9"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 11.352, de 6/4/2022 (art. 1º, CCXLVII)"
+revogada: true
 ---
 
 # Lei nº 2.161, de 9 de janeiro de 1973

@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "f5f794133f149ed2ed9cb0543651a9bbac1f4071341678deacf3f17220bf2eb0"
 sha256_texto: "9969c4273f925c1b2dbce7444d23c31e988880cba49806efeb08e1cb64ef7647"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 6.370, de 12/8/1993 (anexo I, item 617)"
+revogada: true
 ---
 
 # Lei nº 279, de 8 de abril de 1952

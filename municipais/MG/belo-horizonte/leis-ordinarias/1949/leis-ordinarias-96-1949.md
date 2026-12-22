@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "57e806d3023d42b8089b7e947dc7d4d5244755f63a69745017b8bc90bde19cd5"
 sha256_texto: "589563d9a814381718e32d7c947aa33348d3ac653421b3b1b43c574631d0b543"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 6.370, de 12/8/1993 (anexo I, item 443)"
+revogada: true
 ---
 
 # Lei nº 96, de 26 de agosto de 1949

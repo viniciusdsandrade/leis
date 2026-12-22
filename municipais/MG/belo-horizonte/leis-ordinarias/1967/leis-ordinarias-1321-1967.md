@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "9887b7e722a61a5698e604abfe4b1089b12200baf8acfb5cf0f9f73313e15df5"
 sha256_texto: "7d6b267ebd488547efb361cbabea3bbd6542d71e6922bbbf7ae7c50645033c7a"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 6.943, de 22/08/1995 (inciso II do art. 8º)"
+revogada: true
 ---
 
 # Lei nº 1.321, de 23 de janeiro de 1967

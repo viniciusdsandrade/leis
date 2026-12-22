@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "d07cd3fc9ccaba33e4bd7148251da165fc9668ff9398bc4e6c58820d66d22671"
 sha256_texto: "90dfd0051c493c90bf082c06fcf0ce4b33dc958ef140756650c2ee39206cd04a"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 11.520, de 16/6/2023, a partir de 15/9/2023 (anexo III, CLIV c/c art. 2º)"
+revogada: true
 ---
 
 # Lei nº 982, de 26 de janeiro de 1963

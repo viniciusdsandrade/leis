@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "36f90f35e9b5a37199f8d2b291bc05c8be81f4d2229214597eed160e816bf523"
 sha256_texto: "70f70db9f1931ae19cc01b884dd24ce64ef1bc50d2fccd40b51990382139367a"
 baixado_em: "2026-12-07"
-revogada: null
+situacao: "Revogada pela Lei nº 11.520, de 16/6/2023, a partir de 15/9/2023 (anexo IV, CCCIV, c/c art. 2º)"
+revogada: true
 ---
 
 # Lei nº 8.296, de 31 de dezembro de 2001

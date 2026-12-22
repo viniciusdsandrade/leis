@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "dd3e7dc4a4996f2c965cdc17f5d4a670ac13a5999a2c1eeae0b843000642dc4f"
 sha256_texto: "4b664faef0586a739d0791f68cd937c084a13ced8009188c6166cef2606f88ff"
 baixado_em: "2026-12-07"
-revogada: null
+situacao: "Revogada pela Lei nº 11.352, de 6/4/2022 (art. 1º, MCIV)"
+revogada: true
 ---
 
 # Lei nº 5.924, de 18 de julho de 1991

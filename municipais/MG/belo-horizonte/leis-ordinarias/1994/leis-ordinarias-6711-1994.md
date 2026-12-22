@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "64564a20554f4f6c78678d21ae06b90315262653216b3e2191497fe6f49539a5"
 sha256_texto: "02257f7c3988d363ef329f9716e246c0bce16ffe22a8fea42d74dc728088a8ae"
 baixado_em: "2026-12-07"
-revogada: null
+situacao: "Revogada pela Lei nº 7.738, de 28/5/1999 (art. 4º, V)"
+revogada: true
 ---
 
 # Lei nº 6.711, de 10 de agosto de 1994

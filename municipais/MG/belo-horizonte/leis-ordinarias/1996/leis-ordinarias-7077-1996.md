@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "0f0ea5f3223008af3fe3e8bce6f437044f69abaf0c1b9efc3b55bfd1ad6b3f88"
 sha256_texto: "83914ef78e6c7967ea8093bbd748e6b47388a0c0c49bc16e39fd4e2ad02ab598"
 baixado_em: "2026-12-07"
-revogada: null
+situacao: "Revogada pela Lei nº 7.654, de 24/3/1999 (art. 4º)"
+revogada: true
 ---
 
 # Lei nº 7.077, de 23 de abril de 1996

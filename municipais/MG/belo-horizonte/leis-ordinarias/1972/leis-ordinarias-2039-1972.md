@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "ece7f8f1943fc1927394a121fcad7d32452aff8c3d980013f84be894a2c10065"
 sha256_texto: "469b802a3dc73772c5298c106611ed57b348b18f84caef959e57b4d6d0713f7a"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 11.352, de 6/4/2022 (art. 1º, CCI)"
+revogada: true
 ---
 
 # Lei nº 2.039, de 11 de fevereiro de 1972

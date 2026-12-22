@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "0e0f46b475282c5d0d8d7b2c04e7be9c7001f0cf90e0046233b8cfa3d5eef5cc"
 sha256_texto: "30c5ea60058309d96899dbf5aee98381b0ab8923c5f3ab3752743301b4b89ced"
 baixado_em: "2026-12-07"
-revogada: null
+situacao: "Revogada pela Lei nº 8.616, de 14/7/2003 (art. 333, LXXIII)"
+revogada: true
 ---
 
 # Lei nº 7.193, de 15 de outubro de 1996

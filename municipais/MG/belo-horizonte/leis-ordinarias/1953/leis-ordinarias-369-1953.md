@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "94d6a826773a0418233f38a187d01b604ff53ce060bc783fdc277937588979cd"
 sha256_texto: "1a52e6cccd33114010ce9b748ed44fca1920df51ef60d1f26d6bd3eacab32411"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 11.520, de 16/6/2023, a partir de 15/9/2023 (anexo III, XIX c/c art. 2º)"
+revogada: true
 ---
 
 # Lei nº 369, de 19 de dezembro de 1953

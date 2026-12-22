@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "177280ac6beb9520345e54ca8fdccc07877757e2194c8f5d2e8a714fdc2c5710"
 sha256_texto: "b20c34d0c6243b68f21b72f1b80233c4ac5d3e5026549b5835f220dae56a8053"
 baixado_em: "2026-12-07"
-revogada: null
+situacao: "Revogada pela Lei nº 11.352, de 6/4/2022 (art. 1º, MCDLV)"
+revogada: true
 ---
 
 # Lei nº 8.750, de 9 de janeiro de 2004

@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "588668f0c43804f339cd826a961829bc98f53d4ee119cb3d680ee5fc54069435"
 sha256_texto: "c3c2dd0c3d2e07f8ae0b3e0062461ae645cde73b90d60423f74cc4d7fbc6c6e1"
 baixado_em: "2026-12-07"
-revogada: null
+situacao: "Revogada pela Lei nº 11.520, de 16/6/2023, a partir de 15/9/2023 (anexo IV, CCXXIX c/c art. 2º)"
+revogada: true
 ---
 
 # Lei nº 5.815, de 23 de novembro de 1990

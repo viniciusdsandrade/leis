@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "15e80cabf6e5b2e011cedcd311dd59cdfa9c02a973c0e9cfb3c967f0051b9722"
 sha256_texto: "58b225fa7d94a60b5c0ae92b50b84b2c4694f7d57b8adb90d91709833efc782e"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei n° 533, de 14 de dezembro de 1955 (art. 6º)"
+revogada: true
 ---
 
 # Lei nº 523, de 30 de novembro de 1955

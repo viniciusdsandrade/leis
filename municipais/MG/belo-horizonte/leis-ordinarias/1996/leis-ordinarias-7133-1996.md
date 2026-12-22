@@ -15,7 +15,8 @@ sha256_texto: "d938bf39641e8039466b2c9238daa6a95089a196c3bd5ef49288899448771e20"
 baixado_em: "2026-12-07"
 data_no_cadastro: "1996-05-15"
 observacao_data: "Data da epígrafe do texto, que cabe na sequência dos números; a ficha do SIL traz outra."
-revogada: null
+situacao: "Revogada pela Lei nº 9.691, de 19/1/2009 (art. 61, VII)"
+revogada: true
 ---
 
 # Lei nº 7.133, de 2 de julho de 1996

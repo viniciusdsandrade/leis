@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "adcb1b66925e4657a3f378b106708b92407c8d5fe6ff05a35d7565f558c9d0e8"
 sha256_texto: "f53a8535f8513f5b467d98448321e6ec5489bf501378aced5c7ab4c7b946755b"
 baixado_em: "2026-12-07"
-revogada: null
+situacao: "Revogada pela Lei nº 12.016, de 21/5/2026, a partir de 19/8/2026 (art. 1º com vigência no art. 4º)"
+revogada: true
 ---
 
 # Lei nº 7.649, de 26 de fevereiro de 1999

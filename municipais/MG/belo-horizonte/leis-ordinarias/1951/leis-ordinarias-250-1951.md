@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "f5039b460fd89c01d34e529c53dd55afd6c85988c40c21396fe318ea79242149"
 sha256_texto: "863d2645b73f5e32807014e0f1c5b1a71c1d889e04e8fb49676cbf72e7ca7d85"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 6.370, de 12/8/1993 (anexo I, item 589)"
+revogada: true
 ---
 
 # Lei nº 250, de 10 de novembro de 1951

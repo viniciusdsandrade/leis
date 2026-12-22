@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "acbfe2a49a446ff936770c628b1f154e56f955e6790d4a0fa0ee75d46b702378"
 sha256_texto: "af33d466455371e1b7b76a97350799043a4faba2f4113987e5944c6287115895"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Resolução nº 1.480, de 1º/10/1993 (§ 1º do art. 10)"
+revogada: true
 ---
 
 # Lei nº 1.279, de 3 de novembro de 1966

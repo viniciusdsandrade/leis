@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "38af96cfdce62a20e6cf69e80b46e440d6f47094a40656e8dee2b29b471e4cfd"
 sha256_texto: "4fdd2c753214744b7a5c653d89e6c71d35166abe081b52b0cd81816ba7853a7c"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 6.370, de 12/8/1993 (anexo I, item 540)"
+revogada: true
 ---
 
 # Lei nº 200, de 28 de abril de 1951

@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "d6b5653fa0a5de42c2e62dfc0029f82142d7df3f5b5e104b635c26bb7b58a1e7"
 sha256_texto: "cccb261c83839575890cfa69fd2eb6c56445971268993e7ff0c93f1203a39115"
 baixado_em: "2026-12-07"
-revogada: null
+situacao: "Revogada pela Lei nº 7.166, de 2/5/2006 (art. 117, XV)"
+revogada: true
 ---
 
 # Lei nº 5.550, de 17 de janeiro de 1989

@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "602d407475ae9e4be4765039c6145f661e1467bd8ee8612b24d4d758c94e747e"
 sha256_texto: "fd85326798529ebfee7032dd231d42073df48043e2255fbff0aa1d6180ceedf2"
 baixado_em: "2026-12-07"
-revogada: null
+situacao: "Revogada pela Lei nº 9.725, de 15/7/2009 (art. 93, IX)"
+revogada: true
 ---
 
 # Lei nº 5.716, de 4 de maio de 1990

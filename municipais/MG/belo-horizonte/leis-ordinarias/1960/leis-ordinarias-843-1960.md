@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "7258cebedf66973a0eb11e76d869e069d2471b3eb425ed9e5467eeb79109fecf"
 sha256_texto: "7d5dec875c317aa012520b41623e5ff6cbd575143e3b9efce550b1fd2fb8e740"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 11.520, de 16/6/2023, a partir de 15/9/2023 (anexo IV, LXI c/c art. 2º)"
+revogada: true
 ---
 
 # Lei nº 843, de 31 de outubro de 1960

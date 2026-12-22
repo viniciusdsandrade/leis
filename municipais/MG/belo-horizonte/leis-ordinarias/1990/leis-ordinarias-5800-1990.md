@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "b75e0b5311b8c28a723e82d15c54502b11526b4dcc5cb6bd9569eb50e487cceb"
 sha256_texto: "5333445c6380b8643efc8eebefdc142d682731cd5f23e2494c90921e42e048cb"
 baixado_em: "2026-12-07"
-revogada: null
+situacao: "Revogada pela Lei nº 11.352, de 6/4/2022 (art. 1º, MLXX)"
+revogada: true
 ---
 
 # Lei nº 5.800, de 17 de outubro de 1990

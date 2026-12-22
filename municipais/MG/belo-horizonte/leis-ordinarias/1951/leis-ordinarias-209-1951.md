@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "db5c6d5ad411a254481abbbd5a2d85b1ebaf418f3acd6b4a9b8e9c5f607c2fbf"
 sha256_texto: "ede9f3b0646f7a4ae100b0f1d41c44ca5583a7d0de15d3e3f460f371b93dbabb"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 6.370, de 12/8/1993 (anexo I, item 549)"
+revogada: true
 ---
 
 # Lei nº 209, de 30 de maio de 1951

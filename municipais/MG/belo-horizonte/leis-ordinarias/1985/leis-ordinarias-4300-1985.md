@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "094caea7afda9943addad6dba84f7718f8bec17e1369918933c366e612b6dee8"
 sha256_texto: "a14c99ad3805af49e34a4d6803d2117477b97ccf96f2cf22827ec7599dd88a0e"
 baixado_em: "2026-12-08"
-revogada: null
+situacao: "Revogada pela Lei nº 11.397, de 30/8/2022, a partir de 29/11/2022 (art. 106, XXIX)"
+revogada: true
 ---
 
 # Lei nº 4.300, de 26 de dezembro de 1985

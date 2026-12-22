@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "50a5661c48c2af7e4db07dbc1ae8a7c508e21dc41c4cc586aac2e402b1cc4d96"
 sha256_texto: "0a0ada1b35d5336a34439fbc8d20460e111d8981f6cfad04bd9c22687004b422"
 baixado_em: "2026-12-07"
-revogada: null
+situacao: "Revogada pela Lei nº 6.751, de 17/11/1994 (art. 2º)"
+revogada: true
 ---
 
 # Lei nº 6.261, de 18 de novembro de 1992

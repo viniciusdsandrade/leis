@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "d7c83204a181ac97695e4d87f19a50c918fa824a60047cc99e60c50a4b80c597"
 sha256_texto: "d32ea02dfa1eb05040d8260795b2ffebad632799710092510b8934ec4db3c9d4"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 11.352, de 6/4/2022 (art. 1º, CLXIII)"
+revogada: true
 ---
 
 # Lei nº 1.904, de 10 de dezembro de 1970

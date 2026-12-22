@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "d0d53fa80a6caebbab70d8b32fda5419dcd3481d2e5e2908482d382a7018ad2b"
 sha256_texto: "1a556383413f8abbdd7a315eb86447865b810f282ab1ddb8ac8055223cf45aa9"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 11.352 de 06/04/2022 (art. 1º, CCCXXII)"
+revogada: true
 ---
 
 # Lei nº 2.455, de 23 de abril de 1975

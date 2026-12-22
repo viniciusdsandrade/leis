@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "adcc96711f541f2e889465f18b8c61c707592ffec29faab1d02a15ca1d20198e"
 sha256_texto: "29933a0bd309d3840aee2df62bdee838a434e01dece67e47641ecfe4c2ed2f0e"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Resolução nº 1.480, de 1º/10/1993 (§ 1º do art. 10)"
+revogada: true
 ---
 
 # Lei nº 1.354, de 28 de abril de 1967

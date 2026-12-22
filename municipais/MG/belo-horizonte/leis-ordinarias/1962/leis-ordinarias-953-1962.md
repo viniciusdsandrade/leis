@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "c3bca7df648ab6955031633263b71c0d2f0f8d241f254cfce0afa103f94c63b7"
 sha256_texto: "12781b379df40103bef69bb257b2e92b6206e3fa1dd012977a48886ce071fed5"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 11.520, de 16/6/2023, a partir de 15/9/2023 (anexo III, CLI c/c art. 2º)"
+revogada: true
 ---
 
 # Lei nº 953, de 29 de novembro de 1962

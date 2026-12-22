@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "b80d532c02b75b9ebe35cb901e70cd01620094762680c630e2bf1d9fa32061f3"
 sha256_texto: "64cc44635ee0d47d139950538e7622d7c2c5c526e3071fb73066ff4fda648113"
 baixado_em: "2026-12-07"
-revogada: null
+situacao: "Revogada pela Lei nº 11.397, de 30/8/2022, a partir de 29/11/2022 (art. 106, CXCVIII)"
+revogada: true
 ---
 
 # Lei nº 10.406, de 12 de janeiro de 2012

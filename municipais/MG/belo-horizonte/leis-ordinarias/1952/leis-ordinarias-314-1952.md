@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "770ee21aca93c1556919fe24c7a93c5c5f75193d032f8ded741186938eec0daa"
 sha256_texto: "bb216bc094ffabce957e826cff4a725960e074cf297e07fd8c5540b0ee113517"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 6.370, de 12/8/1993 (anexo I, item 651)"
+revogada: true
 ---
 
 # Lei nº 314, de 6 de dezembro de 1952

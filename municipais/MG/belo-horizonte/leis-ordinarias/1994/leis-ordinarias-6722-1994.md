@@ -15,7 +15,8 @@ sha256_texto: "dab2b11597e789d1ab1a8c60df1f6ed792962f9ab92ebdd13b40b8f656b5c0a0"
 baixado_em: "2026-12-07"
 data_no_cadastro: "1994-10-27"
 observacao_data: "Data da epígrafe e do fecho do texto; a ficha do SIL traz a da promulgação posterior de partes vetadas."
-revogada: null
+situacao: "Revogada pela Lei nº 7.225, de 20/12/1996 (art. 10)"
+revogada: true
 ---
 
 # Lei nº 6.722, de 11 de agosto de 1994

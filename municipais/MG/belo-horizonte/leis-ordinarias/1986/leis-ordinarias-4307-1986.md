@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "63acc1ff7f9cdfe804db1f24fade14a6c2dda2bf77a2d47c48a508bfef682dc7"
 sha256_texto: "24683e9c36175a6391dbf5fc64a5c86e4ed5651b6b59c5c7dfe325d21e1d9959"
 baixado_em: "2026-12-08"
-revogada: null
+situacao: "Revogada pela Lei nº 11.520, de 16/6/2023, a partir de 15/9/2023 (anexo IV, CXCIV, c/c art. 2º)"
+revogada: true
 ---
 
 # Lei nº 4.307, de 6 de janeiro de 1986

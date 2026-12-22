@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "1f981da7110196e257f593820518fcab6f124b757313b2a1d7a2c1a295e273c7"
 sha256_texto: "6737925e46d0820ad6818660deed2edb0389e85263a5fe680ed8ddd3698e9d81"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 11.520, de 16/6/2023, a partir de 15/9/2023 (anexo III, CCLXXVIII c/c art. 2º)"
+revogada: true
 ---
 
 # Lei nº 1.765, de 29 de janeiro de 1970

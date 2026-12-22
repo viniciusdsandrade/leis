@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "76347a0e7536f8cb19e2f3689c064b1e5b3015a9452cd22755ae9a81cf7185b4"
 sha256_texto: "b16d4dd28279fd9f71aff12a14cc4c80ab571ca9ab237f6107ad889c52e1f401"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 6.370, de 12/8/1993 (anexo I, item 492)"
+revogada: true
 ---
 
 # Lei nº 151, de 17 de julho de 1950

@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "98bd3e72a046e593d92689c47c15a907d6831fe5258d201a662cb7d0b8a9b1d6"
 sha256_texto: "b6ce8ac7e2a67ab74669ebca4587dcfdee104d1d317084b9897f3be5d084eb34"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 6.370, de 12/8/1993 (anexo I, item 658)"
+revogada: true
 ---
 
 # Lei nº 322, de 30 de dezembro de 1952

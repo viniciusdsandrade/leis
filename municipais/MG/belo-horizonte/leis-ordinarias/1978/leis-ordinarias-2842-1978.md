@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "221c340ae9b17c53eef92782dd4773464ad433e875596e26441d4767e7f045f6"
 sha256_texto: "257552e315d9f95d027fd06f9b16917373817c2aaa04ca7b4efa4d2c673d9099"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 11.352 de 06/04/2022 (art. 1º, CDXXVI)"
+revogada: true
 ---
 
 # Lei nº 2.842, de 5 de janeiro de 1978

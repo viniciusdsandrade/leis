@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "f5bbfb21b9150308afb9a7097643da4c00ece427751a159e2246827af0d2c13f"
 sha256_texto: "30fbdc096715d824c9bb0fe770dbb59c8c4dfdf95ab77b224cfa76959fd99794"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 11.520, de 16/6/2023, a partir de 15/9/2023 (anexo III, CXLIX c/c art. 2º)"
+revogada: true
 ---
 
 # Lei nº 943, de 23 de novembro de 1962

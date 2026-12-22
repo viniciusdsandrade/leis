@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "1d5a176606953200efdbb9875ca3427925564d724d8c0a6315169a5740ec5da3"
 sha256_texto: "383d2ace24e5844dc695674680ca4ddade554e7dc4d550d7f47f07a1a77ce2be"
 baixado_em: "2026-12-07"
-revogada: null
+situacao: "Revogada pela Lei nº 11.413, de 23/9/2022, a partir de 22/12/2022 (art. 9º, XXVI c/c art. 11)"
+revogada: true
 ---
 
 # Lei nº 8.729, de 6 de janeiro de 2004

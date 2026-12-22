@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "5cdb67c613a3ccc24a5f293114d48c4b0253e26af611fd7908e914a8c5394c10"
 sha256_texto: "09c24e736490bb9b12dd18795c490813158162b635ea6e30e460966e2dff9048"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 11.352 de 06/04/2022 (art. 1º, CDXXII)"
+revogada: true
 ---
 
 # Lei nº 2.803, de 7 de outubro de 1977

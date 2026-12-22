@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "9796a235d041dba147885db6fb2b1e70dbd2b504cf4eb5608ffd5e6a1ba92236"
 sha256_texto: "9b1e2f0003074703bf03192d42c58db4d5e6fe4e1198e45bbd39f33e186f02fc"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 11.520, de 16/6/2023, a partir de 15/9/2023 (anexo III, CXLII c/c art. 2º)"
+revogada: true
 ---
 
 # Lei nº 868, de 30 de março de 1961

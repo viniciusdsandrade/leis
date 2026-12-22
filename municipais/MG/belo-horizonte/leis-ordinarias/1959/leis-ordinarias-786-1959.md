@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "768a2e303f9d62d0290e4212762734e96f0dff289b75ca765fed8dc9501c3f6a"
 sha256_texto: "8be10a1094da70208f3fc5ff033f37e59f4b817b73384b895ccf2ac58830a198"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 11.520, de 16/6/2023, a partir de 15/9/2023 (anexo IV, LX c/c art. 2º)"
+revogada: true
 ---
 
 # Lei nº 786, de 6 de agosto de 1959

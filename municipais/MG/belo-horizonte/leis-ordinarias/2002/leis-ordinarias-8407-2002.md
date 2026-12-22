@@ -15,7 +15,8 @@ sha256_fonte: "1485f7d92e008a8feb51c96d2cdbff1ccb7064a8026820b9e9503573eee3f6e1"
 sha256_texto: "b1998fc5cd62628d1c979efa6223e26dafdec2b58892e7c9ebaf555d51f7619a"
 baixado_em: "2026-12-07"
 imagens_nao_transcritas: "1 imagem no .doc da fonte, sem transcrição neste arquivo e com a marca [imagem não transcrita] no lugar: o mapa da ADE de Santa Lúcia"
-revogada: null
+situacao: "Revogada pela Lei nº 11.181, de 8/8/2019 (art. 408, VIII)"
+revogada: true
 ---
 
 # Lei nº 8.407, de 30 de julho de 2002

@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "adf13ac38eb55422f235a2f5febadcfbb28187b6990a1e0965417e20b7d71658"
 sha256_texto: "07d8d8b8e7e7b97ae95cdfc6d0ab5160edc12b4a96dacebb3912ccb13de98360"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 11.352 de 06/04/2022 (art. 1º, CDVII)"
+revogada: true
 ---
 
 # Lei nº 2.748, de 17 de junho de 1977

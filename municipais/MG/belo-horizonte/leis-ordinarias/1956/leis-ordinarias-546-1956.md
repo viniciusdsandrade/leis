@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "dce793f06faa09de00708532125d71787e121d34d890de43eeaa1c8880bda241"
 sha256_texto: "3ca8f8d3bec34f7ac53d1bc1d8eff59e1de0d02fc46de98e94a2034f01b97859"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 6.151, de 27/04/1992 (art. 8º)"
+revogada: true
 ---
 
 # Lei nº 546, de 23 de julho de 1956

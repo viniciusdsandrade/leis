@@ -16,7 +16,8 @@ sha256_texto: "0b2964d74120eacc029a17d224ccfe570c7af4d8e3a4b88585b742e1c9eb4497"
 baixado_em: "2026-12-09"
 data_no_cadastro: "1976-06-27"
 observacao_data: "Data da epígrafe e do fecho do texto; a ficha do SIL traz outra."
-revogada: null
+situacao: "Revogada pela Lei nº 11.352 de 06/04/2022 (art. 1º, CCCLX)"
+revogada: true
 ---
 
 # Lei nº 2.600, de 27 de maio de 1976

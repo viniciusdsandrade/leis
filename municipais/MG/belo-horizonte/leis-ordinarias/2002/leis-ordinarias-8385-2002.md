@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "cf140da5b12168b0c36d5e65e33db8b805fbb9766c95bdaab8330b9e1d357587"
 sha256_texto: "d8191e31e2a0c91a08e4d370c7c1d91250a4cd6579a4cae6d0b0038f6bd6c87a"
 baixado_em: "2026-12-07"
-revogada: null
+situacao: "Revogada pela Lei nº 9.691, de 19/1/2009 (art. 61, XIV)"
+revogada: true
 ---
 
 # Lei nº 8.385, de 17 de junho de 2002

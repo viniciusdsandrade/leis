@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "cfc488af47aed43f93feee95edd56169c9c5179db78355255a3b0cb07415afc0"
 sha256_texto: "ef36cd3696d5a6e2b65f84996751d70a7c2d5e448920a058209b5dd7f21141bd"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 11.520, de 16/6/2023, a partir de 15/9/2023 (anexo III, XL c/c art. 2º)"
+revogada: true
 ---
 
 # Lei nº 459, de 29 de janeiro de 1955

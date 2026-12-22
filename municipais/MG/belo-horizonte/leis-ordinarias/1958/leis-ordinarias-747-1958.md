@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "e55bd1e73c94389dace02f1c536a55b5da9f31ad86d1545703fed1abc8440d98"
 sha256_texto: "4a70da357179f47fcaf3d9e3d0aa756d9069a76b11cc0bc5d41b4fcf2fc7bff7"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 11.520, de 16/6/2023, a partir de 15/9/2023 (anexo III, CXIX c/c art. 2º)"
+revogada: true
 ---
 
 # Lei nº 747, de 9 de dezembro de 1958

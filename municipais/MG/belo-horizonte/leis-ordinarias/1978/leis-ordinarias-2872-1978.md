@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "f0e2ba8e65933d5e059bbc6ddebfb9cdace7fa6640ed1b60a58bdb1afc3e5e22"
 sha256_texto: "9fcc6c206bf6e3d981655e1325fde9b55a82e2b7c497c5f363871755a69814f1"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 11.352 de 06/04/2022 (art. 1º, CDXXIX)"
+revogada: true
 ---
 
 # Lei nº 2.872, de 9 de fevereiro de 1978

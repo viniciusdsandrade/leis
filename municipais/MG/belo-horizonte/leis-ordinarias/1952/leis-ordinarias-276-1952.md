@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "6e2b7b0d96831e7db0e76aa14f9ce7941237540024e5a4d148831a8afb3e7ed8"
 sha256_texto: "2428658e8c70f2de98013c445cc19bfdd81dc5a1ccd6c5eff3dd36055c05ccf2"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 6.370, de 12/8/1993 (anexo I, item 614)"
+revogada: true
 ---
 
 # Lei nº 276, de 25 de março de 1952

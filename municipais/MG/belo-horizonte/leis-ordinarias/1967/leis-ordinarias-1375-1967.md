@@ -16,7 +16,8 @@ sha256_texto: "cd06c6e5f541abf8c4b589fcba60aa08d2f3b9ba3589575a037558dde5ec7282"
 baixado_em: "2026-12-09"
 data_no_cadastro: "1968-07-03"
 observacao_data: "Data da epígrafe e do fecho do texto; a ficha do SIL traz outra."
-revogada: null
+situacao: "Revogada pela Lei nº 11.352, de 6/4/2022 (art. 1º, LX)"
+revogada: true
 ---
 
 # Lei nº 1.375, de 3 de julho de 1967

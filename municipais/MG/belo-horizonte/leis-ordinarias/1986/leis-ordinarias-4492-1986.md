@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "4fe48da474135586dac3b0ae29a71b0ebeeeb9f3efb837c690cbf84d6a9b1db2"
 sha256_texto: "30ba7bf81cd05fdd1fc797310954e155d1cb2c67d4b75528b7cbe60c96c99b5c"
 baixado_em: "2026-12-07"
-revogada: null
+situacao: "Revogada pela Lei nº 11.352, de 6/4/2022 (art. 1º, DCCLXXI)"
+revogada: true
 ---
 
 # Lei nº 4.492, de 9 de junho de 1986

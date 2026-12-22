@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "e399b8662f83484abc450a32ddd5c3dacdbb839ebd3b090aa017d74e7a4c4e71"
 sha256_texto: "0118780ffed725538f5fadcec20dd40465556f4c225c97468ed712e1771430a3"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Resolução nº 1.480, de 1º/10/1993 (§ 1º do art. 10)"
+revogada: true
 ---
 
 # Lei nº 819, de 4 de março de 1960

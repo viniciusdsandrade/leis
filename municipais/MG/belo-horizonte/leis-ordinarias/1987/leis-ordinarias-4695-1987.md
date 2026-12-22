@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "96c8e03f878f0f7d0574d4fd0e74018ceeef7ba4641ce2ceda4e4c0d0db18112"
 sha256_texto: "792f1a7410d62a54470a1e02cb4342d9f9504c3303f39bb045a136603afb58f8"
 baixado_em: "2026-12-07"
-revogada: null
+situacao: "Revogada pela Lei nº 8.616, de 14/7/2003 (art. 333, XXXII)"
+revogada: true
 ---
 
 # Lei nº 4.695, de 22 de abril de 1987

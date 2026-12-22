@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "9d4b8ff4f55b798a8ef0270166090dd2cd1a768185d1bcdbb26682f99b4d4fe4"
 sha256_texto: "3e13be105d58ec9b9674186882e33f04e4f268f60dcec2c050faab0f875ed9eb"
 baixado_em: "2026-12-07"
-revogada: null
+situacao: "Revogada pela Lei nº 11.520, de 16/6/2023, a partir de 15/9/2023 (anexo IV, CCIII c/c art. 2º)"
+revogada: true
 ---
 
 # Lei nº 4.782, de 1 de setembro de 1987

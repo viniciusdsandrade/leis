@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "35340d0bf0ca8490bf497d89f42cc4b53e640635189d4489cb33b830f1dd3412"
 sha256_texto: "3fe8d7ae603e0cc09e86bb0a68dd4a7a64473a7bcb4563f4a619b7d5dc06f09e"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 11.520, de 16/6/2023, a partir de 15/9/2023 (anexo III, CCXXXVII c/c art. 2º)"
+revogada: true
 ---
 
 # Lei nº 1.384, de 27 de julho de 1967

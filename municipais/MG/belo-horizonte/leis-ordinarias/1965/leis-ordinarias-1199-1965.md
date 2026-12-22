@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "88b27baabaf18d0fa8570e36e986a47f26e0012f944a4d8493b446d077044cf2"
 sha256_texto: "49218e74c93cbb11b2df9fdaa339a4853acd85a7b042e90e33e80d416d2b25b4"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 11.413, de 23/9/2022, a partir de 22/12/2022 (art. 9º,VII c/c art. 11)"
+revogada: true
 ---
 
 # Lei nº 1.199, de 27 de agosto de 1965

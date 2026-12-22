@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "854cd65d5aa66835dc92685e497edf7958ce52b34833df979d17f4a79fdc5b85"
 sha256_texto: "2ac36610c4641b9ad427215ac12342684437e659e5c743e630686c4289fe8077"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 11.520, de 16/6/2023, a partir de 15/9/2023 (anexo III, LXV c/c art. 2º)"
+revogada: true
 ---
 
 # Lei nº 556, de 9 de agosto de 1956

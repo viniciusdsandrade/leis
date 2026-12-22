@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "ebd1c1ed767d991499b54d5ec3ff633d51d0124e6883effd6ce61fedcf0655d3"
 sha256_texto: "f57b2ed6cbd6baf276f8a82db58478ef147b62b25ffa5f1f40cf5b026b4b8840"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Resolução nº 1.480, de 1º/10/1993 (§ 1º do art. 10)"
+revogada: true
 ---
 
 # Lei nº 810, de 9 de dezembro de 1959

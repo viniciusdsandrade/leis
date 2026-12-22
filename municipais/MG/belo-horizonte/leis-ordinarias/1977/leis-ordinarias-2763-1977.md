@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "f203300a7565925d5c42c9221b502ea524a5a5d00d4d88997fe02aacba921684"
 sha256_texto: "47dc4a9a9834be78e9e9d2bd07e2beb18773a89a74e48dd6586eefdc786a62c6"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 11.352 de 06/04/2022 (art. 1º, CDXII)"
+revogada: true
 ---
 
 # Lei nº 2.763, de 21 de julho de 1977

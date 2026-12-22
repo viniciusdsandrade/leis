@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "30b4e21ae11c0763e038c0983fbf3b47e828692272b6f5b93e32679418882a0c"
 sha256_texto: "b841e28905f15de0695577ca401d200b9a89bf58285a09aacca969534f2de49b"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 6.370, de 12/8/1993 (anexo I, item 559)"
+revogada: true
 ---
 
 # Lei nº 220, de 24 de julho de 1951

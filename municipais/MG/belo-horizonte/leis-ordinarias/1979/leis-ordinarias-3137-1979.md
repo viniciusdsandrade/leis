@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "9e572be4111c26f677c34952ac54f6d2a3c7bab916d751c5ca8089829c61c7cf"
 sha256_texto: "ec08f9237e8a65b89090801e997edbc5efe5f80ce49040e2ebae5ed50a534778"
 baixado_em: "2026-12-08"
-revogada: null
+situacao: "Revogada pela Lei nº 11.520, de 16/6/2023, a partir de 15/9/2023 (anexo IV, CLX, c/c art. 2º)"
+revogada: true
 ---
 
 # Lei nº 3.137, de 26 de novembro de 1979

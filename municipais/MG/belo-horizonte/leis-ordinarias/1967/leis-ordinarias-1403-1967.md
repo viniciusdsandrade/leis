@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "09a830c0aa2c9eb30399be603ec8c1e4d6feae1884bf911c2c1a5f7664f14bec"
 sha256_texto: "56a447e65e58135ca8b5ec6c783942ed3370b20fc044d422a9f79071ee574e3f"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 9.691, de 19/01/2009 (inciso I, art. 61)"
+revogada: true
 ---
 
 # Lei nº 1.403, de 27 de setembro de 1967

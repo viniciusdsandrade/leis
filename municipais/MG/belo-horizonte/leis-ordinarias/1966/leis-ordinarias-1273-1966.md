@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "4827409a0654525a2002f00ab3c27de371a5df3dd0745dbe1f08339b0b56cfe5"
 sha256_texto: "cd4054d5ca9cc5ae12af30eb2b8e98cb5f2cfafb1f577fe74eaa3bd5efa6654e"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 11.520, de 16/6/2023, a partir de 15/9/2023 (anexo III, CCIX c/c art. 2º)"
+revogada: true
 ---
 
 # Lei nº 1.273, de 5 de outubro de 1966

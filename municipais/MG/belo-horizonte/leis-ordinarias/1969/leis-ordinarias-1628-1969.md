@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "e51f451cfb42c002d690b149fd06d90bf7bb693c7ee3d34487972e58ee930525"
 sha256_texto: "18339d4a54054e400d7c3dc78b46befe87d2ad8186ddd52d0b08c8cb0c4397e2"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 11.520, de 16/6/2023, a partir de 15/9/2023 (anexo III, CCLXIV c/c art. 2º)"
+revogada: true
 ---
 
 # Lei nº 1.628, de 2 de abril de 1969

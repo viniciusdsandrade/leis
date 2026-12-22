@@ -16,7 +16,8 @@ sha256_texto: "2649510746e994ff638cd3db821514ae062a7421a3d466f6829244220c4f0e7c"
 baixado_em: "2026-12-09"
 data_no_cadastro: "1966-11-27"
 observacao_data: "Data da epígrafe e do fecho do texto; a ficha do SIL traz outra."
-revogada: null
+situacao: "Revogada pela Lei nº 8.137, de 21/12/2000 (art. 196)"
+revogada: true
 ---
 
 # Lei nº 1.301, de 27 de dezembro de 1966

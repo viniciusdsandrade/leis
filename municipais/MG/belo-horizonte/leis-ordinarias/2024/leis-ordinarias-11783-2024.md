@@ -15,7 +15,8 @@ sha256_fonte: "4630fffa4a85a7549d3bc88b5d1e3ed12adc1fad20b4db76bc204b1f72da178f"
 sha256_texto: "75bee636980b84fb2a74962914c2785fcef919c0dc5f6eebe3e107ff43eba885"
 baixado_em: "2026-10-28"
 imagens_nao_transcritas: "1 imagem no .doc da fonte, sem transcrição neste arquivo e com a marca [imagem não transcrita] no lugar: o mapa do Hipercentro e adjacências"
-revogada: null
+situacao: "Revogada pela Lei nº 12.151, de 9/10/2026 (art. 35)"
+revogada: true
 ---
 
 # Lei nº 11.783, de 6 de dezembro de 2024

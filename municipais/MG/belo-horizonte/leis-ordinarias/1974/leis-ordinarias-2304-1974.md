@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "85afae3e240389ce73316f972dd7fad8990a7b683350e345d82315a144a53fee"
 sha256_texto: "c94684cbcc42cd25dd90ed465fea52008f604ee3ae22fb336feb8443022f736f"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 11.352 de 06/04/2022 (art. 1º, CCLXXVI)"
+revogada: true
 ---
 
 # Lei nº 2.304, de 29 de abril de 1974

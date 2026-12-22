@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "e7de5d646fb018f78e1284507276291c334fe18ec6cac0706ec7b48fb6ea1226"
 sha256_texto: "f1396f5b2285384d2327ef1cf4db0029672f1b5bc2730972a4052f092dd0badd"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 6.370, de 12/8/1993 (anexo I, item 529)"
+revogada: true
 ---
 
 # Lei nº 189, de 17 de março de 1951

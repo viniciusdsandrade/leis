@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "c74730fc50be6fd0efb18361d7321859cd98dab4dc0ff6f4e969f80743992b57"
 sha256_texto: "6758fac7bd69206561a40430064536b5ea970d973b51b51ea53419ea0b213228"
 baixado_em: "2026-12-07"
-revogada: null
+situacao: "Revogada pela Lei nº 6.752, de 21/11/1994 (art. 5º)"
+revogada: true
 ---
 
 # Lei nº 6.062, de 9 de janeiro de 1992

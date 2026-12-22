@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "e189b98ef07c4eb824d1478a3b1153952493b2b305d54dfd370ed4d34d9a7a23"
 sha256_texto: "c1579fe8433717ded72235e92fbd826100403dbe6d1ced325e7a42ba4f824e56"
 baixado_em: "2026-12-08"
-revogada: null
+situacao: "Revogada pela Lei nº 11.520, de 16/6/2023, a partir de 15/9/2023 (anexo IV, CLXXXVIII, c/c art. 2º)"
+revogada: true
 ---
 
 # Lei nº 4.098, de 7 de junho de 1985

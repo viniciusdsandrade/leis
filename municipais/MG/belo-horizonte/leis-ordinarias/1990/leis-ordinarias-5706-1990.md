@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "ff06f172fc887b6446428412836c6fba4f5ef15cbbdafefac8a95e725ab51b1a"
 sha256_texto: "c3706ee2e066552d4cdf0e1a36d9f956c232eb9a29c53262ea50dda35c4b3611"
 baixado_em: "2026-12-07"
-revogada: null
+situacao: "Revogada pela Lei nº 11.352, de 6/4/2022 (art. 1º, MXXXIX)"
+revogada: true
 ---
 
 # Lei nº 5.706, de 11 de abril de 1990

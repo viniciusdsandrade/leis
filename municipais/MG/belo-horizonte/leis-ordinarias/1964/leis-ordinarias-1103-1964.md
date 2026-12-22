@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "d12019d0778b91bb8a2d53196fe914249699a7bf4ac5290b5f9533818cc06c13"
 sha256_texto: "7fcc184a46675e5ab75a54fb40921a083dc2d7546cce8ad1ccb2f0af1e13ba28"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 11.520, de 16/6/2023, a partir de 15/9/2023 (anexo IV, LXXXVIII c/c art. 2º)"
+revogada: true
 ---
 
 # Lei nº 1.103, de 5 de junho de 1964

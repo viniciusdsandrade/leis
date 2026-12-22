@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "88bcd7f4cd1a15631ff6c107eb93c25cc8599686c0fd47152fec3230ad3e5551"
 sha256_texto: "b86a748f3ce974279d6b8ad5fd8e175a3a9cd1f146112803cf074192f234c843"
 baixado_em: "2026-12-07"
-revogada: null
+situacao: "Revogada pela Lei nº 6.947, de 14/9/1995 (art. 20)"
+revogada: true
 ---
 
 # Lei nº 6.140, de 15 de abril de 1992

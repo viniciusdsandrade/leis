@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "7c9ad2b5914b7b61a9baeeab9f100b104f367215f8440375269c0467080b6e98"
 sha256_texto: "f51e8cb047a2668e63952ab48035516c0319162817c1e22159aa8515720fca13"
 baixado_em: "2026-12-08"
-revogada: null
+situacao: "Revogada pela Lei nº 11.352, de 6/4/2022 (art. 1º, DCXXVII)"
+revogada: true
 ---
 
 # Lei nº 3.761, de 30 de abril de 1984

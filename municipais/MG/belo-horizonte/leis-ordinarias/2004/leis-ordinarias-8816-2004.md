@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "5d4de5b01ba6ee22c626828ee6619435e7024ab479403ebca5bdd8d2564a65da"
 sha256_texto: "3fb1874cb7fbf04bc147573d6855a8e36dbbd5d6c59ed84662d7094ec9148de1"
 baixado_em: "2026-12-07"
-revogada: null
+situacao: "Revogada pela Lei nº 9.015, de 3/1/2011 (art. 2º)"
+revogada: true
 ---
 
 # Lei nº 8.816, de 4 de junho de 2004

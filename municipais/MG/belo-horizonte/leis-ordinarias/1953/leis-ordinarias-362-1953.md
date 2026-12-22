@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "793be6333ee639e0a29fd9631ce37b59cc27977c782714688c39507bd57b07c2"
 sha256_texto: "d1ec240eb2868358a881cc8dd4ac0a55089f22a3cc0903aac10abf98051b09d5"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 11.520, de 16/6/2023, a partir de 15/9/2023 (anexo III, XIV c/c art. 2º)"
+revogada: true
 ---
 
 # Lei nº 362, de 15 de dezembro de 1953

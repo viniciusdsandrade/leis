@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "ff21e71746645530fabf85d15d4e667fb3ebe6cb08cc0c77be1b63da75b3729d"
 sha256_texto: "14fdd7aee77929e9471c223af41c18c2d6fa44f31ac9a697fd4e7796916dbebb"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 11.352, de 6/4/2022 (art. 1º, XCVI)"
+revogada: true
 ---
 
 # Lei nº 1.600, de 18 de dezembro de 1968

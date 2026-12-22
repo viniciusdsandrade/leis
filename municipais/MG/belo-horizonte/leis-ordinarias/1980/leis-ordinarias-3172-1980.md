@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "4d7b8043999e3f542ac5fa92a043b1d93fa846f0933c645eaf29053974be926d"
 sha256_texto: "73cc214a8ac21fd5c050ac2404ecb5ab9c41ad3efdb28a463264e9c4824b9ba6"
 baixado_em: "2026-12-08"
-revogada: null
+situacao: "Revogada pela Lei nº 11.352 de 06/04/2022 (art. 1º, CDLXXX)"
+revogada: true
 ---
 
 # Lei nº 3.172, de 15 de fevereiro de 1980

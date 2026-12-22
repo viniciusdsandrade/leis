@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "4f74a7fd7acee2c18b9acd39f93847c0e3abad686026d4debc59b1bfa3851c58"
 sha256_texto: "ae2341dbf3fc3d6a0e14770c9bd2b0200772c0dc485c37aec35ad731cb44e06a"
 baixado_em: "2026-12-08"
-revogada: null
+situacao: "Revogada pela Lei nº 11.352, de 6/4/2022 (art. 1º, DLVI)"
+revogada: true
 ---
 
 # Lei nº 3.487, de 10 de setembro de 1982

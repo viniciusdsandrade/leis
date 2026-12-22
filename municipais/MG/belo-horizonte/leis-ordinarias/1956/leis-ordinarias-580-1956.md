@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "f98b8f0a753542430eae17aae4631dba65caa763d34d67a535930f6ae7d872c5"
 sha256_texto: "f0d358408e7d8ad361ea0401aac2920dad35ea56f9eb452960f8e4b3e5410a7a"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 11.520, de 16/6/2023, a partir de 15/9/2023 (anexo III, LXXIV c/c art. 2º)"
+revogada: true
 ---
 
 # Lei nº 580, de 27 de outubro de 1956

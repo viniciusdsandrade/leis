@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "2427bfa63c6026948c5262f3477d4cbfe58a88d6e00cd4569c9cbbb77839fef7"
 sha256_texto: "aab18da9a4be48a06ac6733d26e747467d6c6da2be4c7772dd7d5ae3c53157b3"
 baixado_em: "2026-12-07"
-revogada: null
+situacao: "Revogada pela Lei nº 6.858, de 2/5/1996 (art. 14)"
+revogada: true
 ---
 
 # Lei nº 6.556, de 9 de fevereiro de 1994

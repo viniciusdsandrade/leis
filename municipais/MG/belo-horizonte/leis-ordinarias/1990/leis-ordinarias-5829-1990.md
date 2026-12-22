@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "4ff8b435706e5f1f09fc11d87edb88363c520245e5c7bc639847c3484e526bc1"
 sha256_texto: "efea836178fd70816962af05887a185e7c13bc77cf610437a5ed2ebe0569dfbf"
 baixado_em: "2026-12-07"
-revogada: null
+situacao: "Revogada pela Lei nº 11.352, de 6/4/2022 (art. 1º, MLXXXII)"
+revogada: true
 ---
 
 # Lei nº 5.829, de 4 de dezembro de 1990

@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "9c61a33afd35dea269dddd7403870e7534ae5f1bf61381ed772bc985c95cda97"
 sha256_texto: "369af25e20e8e6eb7511552be1e56b3252733dbd2419cf41429aa914a3e3f5b8"
 baixado_em: "2026-12-07"
-revogada: null
+situacao: "Revogada pela Lei nº 11.520, de 16/6/2023, a partir de 15/9/2023 (anexo V, XXIII, c/c art. 2º)"
+revogada: true
 ---
 
 # Lei nº 4.851, de 20 de outubro de 1987

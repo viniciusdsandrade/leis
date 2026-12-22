@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "a68fddf0eda1e1f530097a90ee540a4419f1921946250c60aa567c6590d89679"
 sha256_texto: "4c7481668af495753f2fccbb1f8ac295c65454e9772e80faca5f9dd2b6f08a28"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 6.370, de 12/8/1993 (anexo I, item 657)"
+revogada: true
 ---
 
 # Lei nº 321, de 30 de dezembro de 1952

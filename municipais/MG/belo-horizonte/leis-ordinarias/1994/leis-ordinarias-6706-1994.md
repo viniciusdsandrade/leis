@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "8a59e62baf8ac65bb8d279af35fc88ece23883354a466b94ab3b9d2a33c34ed5"
 sha256_texto: "e505e7367b249a9483b9b05a8e0ae32f3371747a34e71204dd9af0837de55365"
 baixado_em: "2026-12-07"
-revogada: null
+situacao: "Revogada pela Lei nº 7.165, de 27/8/1996 (art. 87)"
+revogada: true
 ---
 
 # Lei nº 6.706, de 5 de agosto de 1994

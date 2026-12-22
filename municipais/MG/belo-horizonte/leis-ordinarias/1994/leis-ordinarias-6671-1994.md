@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "2f56ec244a7a4286d569867877b5e0eca3ad1a86cea88a477575ce7e88795b34"
 sha256_texto: "15713c74ddb00e43b48b5e240ffa5cc771aa1315c2a4b5d891e4e3b9d70c2fcb"
 baixado_em: "2026-12-07"
-revogada: null
+situacao: "Revogada pela Lei nº 11.352, de 6/4/2022 (art. 1º, MCCCX)"
+revogada: true
 ---
 
 # Lei nº 6.671, de 29 de junho de 1994

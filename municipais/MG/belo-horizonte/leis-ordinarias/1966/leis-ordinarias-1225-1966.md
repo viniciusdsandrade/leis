@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "e63bdb88bb3431ea2f36aaf24842dd7ce40d12cb8260be050356f18184b2fc13"
 sha256_texto: "bc88096e7815888cd0db99e44f92d3ae728b978bcd7a823e763d0588919d0145"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 11.520, de 16/6/2023, a partir de 15/9/2023 (anexo IV, XCV c/c art. 2º)"
+revogada: true
 ---
 
 # Lei nº 1.225, de 3 de janeiro de 1966

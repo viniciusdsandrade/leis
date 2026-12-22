@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "14c89a6e76d3fadf19bb92a2194951b45dc7755d188ce549d50ed7971d39902c"
 sha256_texto: "5c00826ccb539a22b8a0aada043e354941a07fd5aa79f3416cd218fe5329cb23"
 baixado_em: "2026-12-07"
-revogada: null
+situacao: "Revogada pela Lei nº 11.352, de 6/4/2022 (art. 1º, MCCXXX)"
+revogada: true
 ---
 
 # Lei nº 6.399, de 4 de outubro de 1993

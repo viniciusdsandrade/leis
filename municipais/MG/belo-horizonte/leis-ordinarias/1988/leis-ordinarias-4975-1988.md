@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "f56356b639c0dbac176787e10bc8bc21e1de8ca25fa6c819b465a9bf34c9bfa3"
 sha256_texto: "6d6214ab2960c1254961bfdacb119e0b73ce463bd4c3899fc73e3e65c1b237d2"
 baixado_em: "2026-12-07"
-revogada: null
+situacao: "Revogada pela Lei nº 11.352, de 6/4/2022 (art. 1º, DCCCXCVI)"
+revogada: true
 ---
 
 # Lei nº 4.975, de 8 de janeiro de 1988

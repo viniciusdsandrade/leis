@@ -14,7 +14,8 @@ fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/downloa
 sha256_fonte: "885a5443ebcd498626247f82b98644d122a0e4fa679cdba1dcde35af653849bc"
 sha256_texto: "c4cfb78444145fe1e86efb852c349506ab8c3c7cb27483fd2689edc60c3d65bd"
 baixado_em: "2026-12-09"
-revogada: null
+situacao: "Revogada pela Lei nº 6.643, de 26/05/1994 (art. 3º)"
+revogada: true
 ---
 
 # Lei nº 1.514, de 19 de agosto de 1968
