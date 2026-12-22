@@ -797,7 +797,8 @@ def baixar(rede, url, destino, timeout=180, anexo=False):
         return destino.read_bytes()
     st, bruto, _ = rede.get(url, tentativas=2, timeout=timeout)
     if st != 200 or not binario_oficial(bruto, anexo):
-        raise ValueError(f"fonte indisponível ou não é {'imagem, ' if anexo else ''}PDF/DOC/XLS oficial: HTTP {st} {url}")
+        raise ValueError(f"fonte indisponível ou não é {'imagem, ' if anexo else ''}PDF/DOC/XLS oficial: HTTP {st}, "
+                         f"{len(bruto)} bytes que começam por {bruto[:12]!r} {url}")
     destino.parent.mkdir(parents=True, exist_ok=True)
     with destino.open("xb") as f:
         f.write(bruto)
@@ -1007,6 +1008,34 @@ def numeros_que_falharam(falhas_path):
     return sorted(((n, ano) for n, ano in falhas.items() if n not in prontas), reverse=True)
 
 
+def repassar_anexos(rede, especie, pasta_fonte, falhas_path):
+    """Pede de novo o anexo que falhou de norma já gravada e o acrescenta ao manifesto dela. Devolve quantos vieram."""
+    vieram = 0
+    pendentes = {(int(r["numero"]), r["arquivo_sil"]): r for r in map(json.loads, falhas_path.read_text(encoding="utf-8").splitlines())
+                 if r["status"] == "anexo"} if falhas_path.exists() else {}
+    for (n, nome), r in pendentes.items():
+        for caminho in pasta_fonte.glob(f"{especie['categoria']}-{n}-*.manifesto.json"):
+            manifesto = json.loads(caminho.read_text(encoding="utf-8"))
+            if any(a["nome"] == nome for a in manifesto["anexos"]):
+                continue
+            url = r["motivo"].split()[-1]
+            arq = pasta_fonte / cache_anexo(nome, manifesto["slug"], n)
+            try:
+                binario = baixar(rede, url, arq, timeout=300, anexo=True)
+            except Exception as e:
+                registrar_falha(falhas_path, {**r, "motivo": str(e), "quando": dt.datetime.now().isoformat()})
+                print("anexo ainda indisponível", n, nome, e, flush=True)
+                continue
+            manifesto["anexos"].append({
+                "nome": nome, "sil_id_doc_da_norma": url.split("=")[-1], "fonte_texto": url,
+                "arquivo_fonte": str(arq.relative_to(RAIZ)), "sha256_fonte": hashlib.sha256(binario).hexdigest(),
+                "bytes": len(binario)})
+            caminho.write_text(json.dumps(manifesto, ensure_ascii=False, indent=2), encoding="utf-8")
+            print("anexo recuperado", n, nome, flush=True)
+            vieram += 1
+    return vieram
+
+
 def anos_candidatos(ano_corrente, ano_min, ano_max):
     ordem = []
     for d in (0, -1, 1, -2, 2):
@@ -1081,7 +1110,8 @@ def materializar_numeradas(especie, ano_min=2024, ano_max=2026, teto=500, teto_d
     `ano_min`, que só serve quando a retomada cai no começo da janela). O ritmo vai para `_ritmo-<ano_min>-<ano_max>.json`:
     o `_ritmo.json`, sem a janela no nome, é o da primeira coleta, de 2024 a 2026.
 
-    `so_falhas` repassa só as normas do `_falhas.jsonl` que continuam sem manifesto, cada uma pelo ano em que falhou."""
+    `so_falhas` repassa só as normas do `_falhas.jsonl` que continuam sem manifesto, cada uma pelo ano em que falhou, e os
+    anexos que faltaram às que têm."""
     if teto > teto_duro:
         teto = teto_duro
     ibge_path, municipio, uf, slug = ibge_bh()
@@ -1094,6 +1124,7 @@ def materializar_numeradas(especie, ano_min=2024, ano_max=2026, teto=500, teto_d
 
     fila = None
     if so_falhas:
+        print("anexos recuperados:", repassar_anexos(rede, especie, pasta_fonte, falhas_path), flush=True)
         fila = numeros_que_falharam(falhas_path)
         print("falhas a repassar:", len(fila), flush=True)
         if not fila:
@@ -1418,7 +1449,7 @@ def main(argv=None):
     ap.add_argument("--ano-inicio", type=int,
                     help="ano da norma do --inicio, onde ela é procurada primeiro (padrão: o primeiro ano de --anos)")
     ap.add_argument("--falhas", action="store_true",
-                    help="repassa só as normas do _falhas.jsonl que continuam sem manifesto")
+                    help="repassa só as normas e os anexos do _falhas.jsonl que continuam faltando")
     ap.add_argument("--so-mapear", action="store_true")
     a = ap.parse_args(argv)
     if a.modo == "emendas":
