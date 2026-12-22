@@ -78,6 +78,7 @@ ARTIGO_NA_BASE = r"Art\. ?(\d+(?:\.\d{3})*)[º°]?(?:-([A-Z]{1,2}))?"
 
 VERSAO_CACHE = "catalogo-site 1"
 VERSAO_JULGADO = "2"        # de assunto_do_julgado(): mudando, só os julgados são lidos de novo, e não o acervo
+VERSAO_DO_INICIO = "2"     # de inicio_do_texto(): mudando, só as normas sem ementa no cabeçalho são lidas de novo
 VERSAO_FEDERAL = "2"        # do que só vale para as normas federais (forca_legal_fonte): mudando, só elas são lidas de novo
 VERSAO_TERMOS = 2           # regras de termos() e formato do índice; o site confere antes de buscar
 LIMITE_CABECALHO = 16384    # bytes lidos do começo de cada norma
@@ -177,9 +178,6 @@ BLOCO_SEM_TEXTO = re.compile(r"<(style|script|head)\b.*?</\1\s*>", re.S | re.I)
 ETIQUETA = re.compile(r"<[^>]*>")
 MARCA_MD = re.compile(r"\\(?=[\\`*_{}\[\]()#+\-.!|~<>])|[*_~`]+|!?\[([^\]]*)\]\([^)]*\)")
 ENTIDADE = re.compile(r"&(nbsp|amp|lt|gt|quot|#\d+|#x[0-9a-fA-F]+);")
-PREAMBULO = re.compile(
-    r"(?i)^(?:o|a)\s+(?:prefeit|president|governador|vice|secret[áa]ri|c[âa]mara|assembl|mesa|ministr|diretor)"
-    r"|no uso d[ae]s? (?:suas )?atribui|fa[çc]o saber|decreta\s*:|promulgo|resolve\s*:|sanciono")
 REVOGADA = re.compile(r"^(?:revogad|cancelad|anulad|caducad|extint|declarad[ao] (?:a )?inconstitucional|sem efeito|tornad[ao] sem efeito)")
 
 # Jurisprudência. Na ação com mais de uma decisão, vale a ementa da primeira desta ordem (a de app.js).
@@ -249,30 +247,260 @@ def chave(s):
     return " ".join(SEPARADOR.split(DIACRITICOS.sub("", unicodedata.normalize("NFD", s.lower())))).strip()
 
 
-def inicio_do_texto(corpo, titulo):
-    """O primeiro parágrafo que diz do que a norma trata, para quem não tem ementa no cabeçalho.
+# --- o assunto de quem não tem ementa no cabeçalho ----------------------------------------------------
 
-    Pula o título, a epígrafe e o preâmbulo (em caixa alta ou com as fórmulas de praxe), os avisos
-    em citação, as tabelas e os blocos de código. Devolve "" quando nada serve.
-    """
-    corpo = BLOCO_SEM_TEXTO.sub("\n", corpo)
-    corpo = re.sub(r"```.*?(?:```|$)", "\n", corpo, flags=re.S)
+# Com que palavra começa uma ementa. Em caixa alta, só o parágrafo que começa por uma delas serve de resumo:
+# os outros são nomes, órgãos e tabelas.
+COMECOS_DE_EMENTA = frozenset("""
+abona abre acrescenta adapta adiciona adita admite adota agrega altera amplia anula aplica aposenta aprova arquiva assegura
+atribui atualiza aumenta autoriza cancela cede celebra classifica complementa compoe concede conforme considera consolida
+constitui convalida converte convoca cria credencia declara decreta define delega delimita denomina desafeta desapropria
+designa desincorpora desmembra destina destitui determina dilata disciplina dispensa dispoe divulga doa edita efetiva eleva
+encampa equipara especifica estabelece estatui estende estima exclui exonera extingue faculta fica ficam fixa habilita
+homologa implanta impoe inclui incorpora insere institui integra introduz isenta libera majora mantem modifica movimenta
+muda nomeia normatiza obriga oficializa orca organiza outorga padroniza passa permite permuta poe preve proibe promove
+prorroga ratifica readapta reabre reajusta realoca recepciona reclassifica reconduz reconhece recria redefine redenomina
+reduz reedita reestrutura referenda reformula regula regulamenta regulariza reintegra relota remaneja remite renova
+reorganiza reserva restabelece restaura restringe retifica reverte revigora revisa revoga simplifica subdelega substitui
+subvenciona sujeita suplementa suprime suspende tomba torna transfere transforma transpoe trata unifica uniformiza valida
+veda vincula abertura adocao alteracao ampliacao autorizacao concessao criacao declaracao denominacao desafetacao doacao
+fixacao inclusao instituicao isencao modificacao obrigatoriedade prorrogacao reajuste regulamentacao revogacao titulo
+""".split())
+DA_NOME = re.compile(r"\W*D[ÁáAa] (?i:o nome|denomina|nova|outra|reda|aos?\b|às?\b|a\b)")   # "DÁ DENOMINAÇÃO", com ou sem o acento
+MES = r"(?:janeiro|fevereiro|mar[çc]o|abril|maio|junho|julho|agosto|setembro|outubro|novembro|dezembro)"
+NUMERO_DA_NORMA = re.compile(   # "Nº 5", e "LEI 5/2020" no começo
+    r"(?i)(?:\bn\s*[.º°ºªo]*\s*\.?\s*|^\W*(?:lei|decreto|resolu[çc][ãa]o|portaria|emenda|ato)(?:\s+[^\W\d]+){0,4}\s+)(\d[\d.]*)")
+ESPECIE = re.compile(r"(?i)\b(?:lei|decreto|resolu|portaria|emenda|ato|instru|delibera|provimento|conv[êe]nio|protocolo|circular|consolida)")
+OUTRA_NORMA = re.compile(   # "Altera a Lei [nº 5]", "do Decreto [nº 5]": o número não é o da própria norma
+    r"(?i)\b(?:altera|revoga|que|para|d[ao]s?|[ao]|ao|à|pel[oa]|n[oa])\s+(?:(?:presente|referid[oa]|mesm[oa]|citad[oa])\s+)?"
+    r"(?:lei|decreto|resolu|portaria|emenda|ato|instru)[^\W\d]*(?:\s+[^\s\d]+){0,4}\s*$")
+RESTO_DA_EPIGRAFE = re.compile(  # "/2022", ", de 23 de dezembro de 2022", "(republicada por incorreção)", "- LEI N.567"
+    r"(?i)^(?:\s*[/-]\s*(?:\d{2,4}|\d\.\d{3}|[a-z])\b)?(?:\s*[-–/]?\s*[A-ZÀ-Ü]{2,}(?:[/-][A-ZÀ-Ü]{2,})*[/-]?(?=\s*,?\s*de\s+\d))?"
+    r"(?:[\s,.–-]*(?:datad[oa]\s+)?(?:de\s*){0,2}\d{1,2}\s*[º°ªo]?\s*(?:de|/|\.|-)\s*(?:" + MES + r"|\w{3}|\d{1,2})\s*(?:de|/|\.|-)?\s*\d[\d.]{1,5}\d)?"
+    r"(?:[\s.,:;–-]*(?:\((?:revogad|vide|regulamentad|alterad|republicad|retificad|projeto|origem|autoria|iniciativa|d\.?\s?o)[^)]{0,160}\)"
+    r"|(?:republicad|retificad)[^.)]{0,60}?incorre[çc][ãa]o))?"
+    r"(?:[\s.,:;–-]*lei\s+n[.º°]*\s*\d[\d./]*(?=\s+(?-i:[A-ZÀ-Ü][a-zà-ü])))?[\s.,:;)–-]*")
+REPUBLICADA = re.compile(r"(?i)^\W*(?:republicad|retificad)[oa]s?(?:\s+por\s+(?:incorre[çc][ãa]o|[a-z]+))?\W*")
+ROTULO_DA_EMENTA = re.compile(r"(?i)\b(?:s[úu]mula|ementa|assunto)\s*[:.–-]\s*(?=\S.{14})")
+LUGAR_E_DATA = re.compile(r"(?i)^\W*[^\W\d](?:[^\W\d]|[' ]){2,40}(?:\s*[-–/]\s*[A-Z]{2})?\s*,\s*(?:em\s+|aos\s+)?\d{1,2}\s*[º°]?\s*de\s+" + MES + r"\s+de\s+[\d.]{4,5}\W*")
+NOME = r"[A-ZÀ-Ü](?:\.|[\wÀ-ü'’]+)"
+QUEM = (r"(?:PREFEIT|Prefeit|C[ÂAÃ]MARA|C[âa]mara|PRESIDENT|President|GOVERNADOR|Governador|VICE|Vice|MESA|Mesa|ASSEMBL|Assembl|POVO|Povo"
+        r"|CHEFE|SECRET|Secret|MINISTR|Ministr|DIRETOR|Diretor|SUPERINT|Superint)")
+CLAUSULA = re.compile(  # onde a ementa acaba e começa quem fez a norma, no mesmo parágrafo
+    r"(?<=[\w.;:!?\"”’')»])[\s–-]+(?:(?:[OA]|[OA]\([AO]\)|Eu|EU)(?:,|\s)\s*(?:[A-ZÀ-Ü][\wÀ-ü.ªº()-]*,?\s+){0,9}?" + QUEM +
+    r"|" + NOME + r"\s+(?:(?:d[aeo]s?|D[AEO]S?|e|E|" + NOME + r")\s+){0,7}?" + NOME +
+    r"\s*,\s*(?:PREFEIT|Prefeit|PRESIDENTE\s+D|Presidente\s+d|GOVERNADOR|Governador|VICE-|Vice-)"
+    r"|(?i:fa[çc]o\s+saber|faz\s+saber))")
+FORMULA = re.compile(  # o que faz de um parágrafo o preâmbulo, e não a ementa
+    r"(?i)\b(?:no\s+uso|no\s+exerc[íi]cio|usando\s+d|em\s+pleno\s+exerc|no\s+desempenho|na\s+qualidade|em\s+uso|tendo\s+em\s+vista|considerando"
+    r"|com\s+(?:base|fulcro|fundamento|amparo)|mediante\s+atribui|atendendo|de\s+acordo\s+com|em\s+conformidade|nos\s+termos|fa[çc]o\s+saber"
+    r"|faz(?:em)?\s+saber|decret[ao]|resolve|sancion|promulg|aprov(?:ou|a)\s+e|neste\s+ato|torna\s+p[úu]blic|delibera|faz\s+publicar)")
+AUTORIDADE = re.compile(
+    r"^\W*(?:(?:[OoAa][Ss]?|[OA]\([AO]\))\s+(?:[A-ZÀ-Ü][\wÀ-ü()-]*|[Pp]refeit|[Pp]resident|[Gg]overnador|[Ss]ecret|[Dd]iretor|[Cc][âa]mara|[Mm]esa"
+    r"|[Cc]onselho|[Ss]uperint|[Cc]hefe|[Mm]inistr|[Cc]oorden|[Gg]erent|[Cc]omiss)|(?:Eu|EU|N[óo]s|N[ÓO]S)\b,?\s"
+    r"|[A-ZÀ-Ü][^.;:]{3,140}?,\s*(?:[Pp]refeit|PREFEIT|[Pp]resident|PRESIDENT|[Gg]overnador|GOVERNADOR|[Ss]ecret[áa]ri|SECRET[ÁA]RI|[Vv]ice-))")
+NO_USO = re.compile(r"(?i)^[^.;:]{3,300}?\b(?:no\s+uso|no\s+exerc[íi]cio|usando)\s+d[aeo]s?\s+(?:suas\s+)?(?:atribui|compet|prerrog|poder|faculdade|delega)")
+MOTIVO = re.compile(
+    r"(?i)^\W*(?:(?:e\s+)?considerando|tendo\s+em\s+vista|de\s+acordo\s+com|em\s+conformidade|em\s+cumprimento|nos\s+termos"
+    r"|com\s+(?:base|fulcro|fundamento)|atendendo|no\s+uso|usando\s+d|na\s+forma)")
+ORDEM = (r"(?:resolve(?:m|u|ram)?|decreta(?:m|ram)?|decid(?:e|em|iu|iram)|determin(?:a|am|ou|aram)|deliber(?:a|am|ou|aram)|promulgam?|sanciona|faz\s+publicar)"
+         r"(?:\s+[oa]\s+seguinte\s+[\w -]{3,40}?)?")
+DEPOIS_DA_ORDEM = re.compile(  # "resolve: ...", "resolve nomear...", "decide pela..."
+    r"(?is)\b(?:" + ORDEM + r"\s*(?:[:,]|\s-|\s(?=art))[\s:,.–-]*|(?:resolve[mu]?|decidem?)\s*(?=[a-zà-ü]{2,}[aei]r\b)|(?:decide[m]?|deliber[aou])\s+(?=(?:pel|por)))(.{25,})$")
+FIM_DO_PREAMBULO = re.compile(r"(?i)\b" + ORDEM + r"\W*$")
+EXPEDIENTE = re.compile(  # a publicação, a tramitação, o papel timbrado, o fecho: linhas que não dizem do que a norma trata
+    r"""(?ix)^\W*(?:
+      (?:proced[êe]ncia|natureza|fonte|notas?)\s*[:–-].{0,400}$
+    | (?:origem|autor(?:ia|es)?|iniciativa|c[óo]digo\ identificador|data|protocol(?:o|ado)|proc(?:esso)?|publica[çc][ãa]o|publicado\ por
+        |assinado\ digitalmente\ por|vers[ãa]o)\s*(?::|n?[º°.]\s*\d|\d).{0,140}$
+    | (?:\d+\W{0,3})?(?:processo|interessad[oa]s?|delibera[çc][ãa]o)\s*:.{0,140}$
+    | (?:lei\ )?(?:re)?publi(?:cad[oa]|que-se|ca[çc][ãa]o\ (?:n[oa]\ )?d(?:\.?o|i[áa]rio))
+    | retifica[çc][ãa]o\ no\ d(?:\.?o|i[áa]rio).{0,60}$ | (?:em|aos?)\ \d{1,2}\s*[º°]?\ de\ \w+\ de\ [\d.]{4,5}\W*$ | registr(?:ad[oa]|e-se)\b
+    | (?:(?:revogad|retificad|convalidad|consolidad|prorrogad|regulamentad|alterad)[oa]s?(?:\ e\ )?)+\b
+        (?:\W*$|\W+(?:pel[oa]s?|por|em|n[oa]|at[ée]|parcial\w*|tacit\w*|conforme|ver|vide)\b.{0,240}$)
+    | regulamenta[çc][ãa]o\W+(?:lei|decreto)\b.{0,80}$ | ver\ retifica[çc][ãa]o\b.{0,60}$
+    | \(?complementar\ [àa]\ publicad.{0,200}$ | ratifica[çc][ãa]o\ nacional | d\.?\ ?o\.?\ ?[emu]?\.?\s*(?:n?[º°.]|\d|de\b) | d\.?a\.?\s*(?:n?[º°.]|\d)
+    | (?:https?:|www\.) | \(?(?:origem\ do\ )?projeto\ de\ (?:lei|resolu|decreto|emenda) | ver\ (?:lei|decreto|lc|adi)\b | adi\b | vide\b.{0,240}$
+    | p[áa]g(?:ina)?\W{0,2}\s*\d | clique\ para | [oe]ste?\ texto | o\ texto\ d | \(?texto\ compl?(?:ilado|eto) | documento\b | anexo\b | icp\ n | (?:\d+ª\ )?promotoria\ de
+    | (?:estado|munic[íi]pio|prefeitura|c[âa]mara|assembl[ée]ia|pa[çc]o|pal[áa]cio|gabinete|secretaria|minist[ée]rio|departamento|diretoria
+        |superintend[êe]ncia|di[áa]rio\ oficial|poder\ (?:executivo|legislativo)|atos?\ d[oe])\b[^.;]{0,110}\.?$
+    | (?:estado|munic[íi]pio|prefeitura|c[âa]mara)\b.{0,400}\b(?:cep|cnpj|c\.n\.p\.j|fones?|telefones?|fax)\b.{0,200}$
+    | (?:gabinete|pal[áa]cio|pa[çc]o|prefeitura|c[âa]mara|sala\ das|munic[íi]pio|secretaria)\b[^.;]{0,140}?,\s*(?:em|aos?)?\s*\d{1,2}\s*[º°]?\s*(?:de|/)
+    | (?:prefeit[oa]|president[ea]|governador[a]?|secret[áa]ri[oa]|diretor[a]?|ministr[oa]|superintendente|gerente|chefe)\b[^.;:]{0,70}$
+    )""")
+PROCESSO = re.compile(   # "Processo nº 48500.1/2025-11. Interessado: Fulano. Objeto: Declarar de utilidade pública..."
+    r"(?is)^\W*processos?\s*(?:n[º°os.]*)?\s*:?\s*[\d./ e,-]{8,}\W*(?P<quem>(?:interessad|fiscalizad)[oa]s?\b.*?)?"
+    r"\s*(?:objeto(?:\s+e\s+fundamento\s+lega[li])?\s*:\s*(?P<objeto>.*))?$")
+SO_NOMES = re.compile(r"^\W*(?:(?:" + NOME + r"|d[aeo]s?|D[AEO]S?|e|E|em|n[ao])(?:\s+|[-/.,]\s*|\W*$)){1,12}$")   # assinatura, órgão, título de quadro
+UM_ARTIGO = re.compile(r"(?i)^\W*(?:art(?:igo|\.)?\s*(?:\d|[úu]nico)|§|par[áa]grafo\s+[úu]nico|[ivx]+\s*[-–])")
+ARTIGO_1 = re.compile(r"(?i)^\W*art(?:igo|\.)?\s*(?:1\s*[.º°o]*|[úu]nico)[\s.:–-]+(?=\S)")
+SO_O_NUMERO = re.compile(r"(?i)^\W*art(?:igo|\.)?\s*(?:1\s*[.º°o]*|[úu]nico)\W*$")
+FICA = re.compile(r"(?i)^\W*(?=ficam?\s)")   # o artigo 1º de quem não numera o único que tem
+OUTRO_ARTIGO_1 = re.compile(r"(?<=[.:;])\s+(?:Art(?:igo|\.)?|ART(?:IGO|\.)?)\s*1\s*[º°o.]")
+ONDE_SE_LE = re.compile(r"(?i)\bonde\s+se\s+l[êe]\b|\bleia-se\b")
+NO_ATO = re.compile(r"(?i)^\W*n[oa]s?\s")   # "No Ato nº 5, publicado no DOU...": é a retificação do próprio ato, e não a epígrafe dele
+LETRAS_SOLTAS = re.compile(r"\b(?:[A-ZÀ-Ü] ){4,}[A-ZÀ-Ü]\b")   # "R E S O L V E"
+PONTILHADO = re.compile(r"(?:\s*\.){4,}")
+FIM_DE_FRASE = re.compile(r"[.;:!?]\W{0,8}$")
+LIGA = re.compile(r"(?i)(?:,|\b(?:d[aeo]s?|n[ao]s?|e|a|o|as|os|à|ao|aos|em|com|para|por|que|n[º°o]\.?|lei|decreto|artigo|art\.))$")
+RECORTE = re.compile(r"diariomunicipal\.(?:com|org)|(?m:^Publicado por:)")   # diário coletivo: colunas e atos vizinhos misturados
+EMENTA_CURTA = 100      # abaixo disto ("DENOMINA VIA PÚBLICA") o artigo 1º pode ir junto: é ele que traz os nomes
+PARAGRAFOS_LIDOS = 24
+
+
+def comeca_como_ementa(t):
+    palavras = chave(t[:60]).split()
+    return bool(palavras) and (palavras[0] in COMECOS_DE_EMENTA or palavras[0] == "da" and bool(DA_NOME.match(t)))
+
+
+def sem_epigrafe(t, numero):
+    """`t` sem "LEI Nº 123, DE 4 DE MAIO DE 2020" no começo, quando o número é o do título."""
+    for m in NUMERO_DA_NORMA.finditer(t[:220]):
+        if m[1].replace(".", "").lstrip("0") == numero:
+            antes = t[:m.start(1)]
+            if not ESPECIE.search(antes) or OUTRA_NORMA.search(antes) and not ESPECIE.match(antes.lstrip(" \"“'(*-–")):
+                break
+            return REPUBLICADA.sub("", t[m.end() + RESTO_DA_EPIGRAFE.match(t[m.end():]).end():])
+    return t
+
+
+def sem_clausula(t):
+    """`t` até onde começa quem fez a norma ("... e dá outras providências. O PREFEITO MUNICIPAL, no uso...") ou o artigo 1º."""
+    for m in CLAUSULA.finditer(t, 12):
+        antes, resto = t[:m.start()], t[m.end():m.end() + 260]
+        # "AUTORIZA O PREFEITO MUNICIPAL A..." não é o começo da cláusula: sem o ponto antes, é preciso o "no uso", o "faço saber"...
+        if antes[-1] in ".;:!?\"”’')»" or re.match(r"(?i)\W*fa[çcz]", m[0]) or FORMULA.search(resto) and not (maiusculo(antes) and maiusculo(resto[:40])):
+            t = antes.rstrip(" ,;–-")
+            break
+    m = OUTRO_ARTIGO_1.search(t, 30)
+    return t[:m.start()] if m else t
+
+
+def acrescenta(ementa, artigo):
+    """O artigo 1º diz algo que a ementa curta não diz? "Revogar a Portaria 5, publicada em..." não, depois de "Revoga a Portaria 5"."""
+    raizes = {w[:5] for w in chave(ementa).split() if len(w) > 3}
+    if len(raizes) <= 4 and not re.search(r"\d", ementa):   # "Concede título de cidadão honorário": falta dizer a quem
+        return True
+    return len(raizes & {w[:5] for w in chave(artigo).split()}) < 0.7 * len(raizes)
+
+
+def verbo_no_preambulo(t):
+    """O fim de "O Diretor, no uso da competência..., aplica à empresa Tal a penalidade...", em que tudo é um parágrafo só."""
+    m = re.search(r"(?i)\btornam?\s+p[úu]blic[oa]s?\s(?=.{25})", t)
+    if m:
+        return t[m.start():]
+    for m in re.finditer(r"[,;]\s+([^\W\d_]{4,})\s(?=.{40})", t):
+        if chave(m[1]) in COMECOS_DE_EMENTA:
+            return t[m.start(1):]
+    return ""
+
+
+def assunto_do_texto(corpo, titulo):
     tit = chave(titulo or "")
+    m = NUMERO_DA_NORMA.search(titulo or "")
+    numero = m and m[1].replace(".", "").lstrip("0")
+    recorte = bool(RECORTE.search(corpo))
+    achado = reserva = motivo = interessado = ""
     vistos = 0
+    continua = preambulo = False   # o parágrafo anterior ficou aberto: a ementa, ou o preâmbulo
+    motivos = False                # já houve preâmbulo, e a ordem ("resolve:") ainda não veio
+    numero_do_artigo = ""          # "Art. 1º" sozinho num parágrafo, e o texto dele no seguinte
     for paragrafo in re.split(r"\n\s*\n|<br\s*/?>|</p>|</div>", corpo):
         bruto = paragrafo.strip()
         if not bruto or bruto[0] in "#>|":
+            continua = preambulo = False
             continue
         vistos += 1
-        if vistos > 15:
+        if vistos > PARAGRAFOS_LIDOS:
             break
-        t = texto_simples(bruto)
-        if len(t) < 15 or maiusculo(t) or PREAMBULO.search(t[:160]):
+        t = LETRAS_SOLTAS.sub(lambda m: m[0].replace(" ", ""), texto_simples(bruto))
+        if SO_O_NUMERO.match(t):
+            numero_do_artigo, continua = "Art. 1º ", False
             continue
-        if tit and chave(t).startswith(tit[:40]):
+        t, numero_do_artigo = numero_do_artigo + t, ""
+        if continua:   # a ementa que a fonte quebrou em mais de um parágrafo, ou o que vem depois de "Aprovar:"
+            continua = False
+            if t and bruto[0] != "<" and (achado[-1] == ":" or t[0].islower() or LIGA.search(achado) or ONDE_SE_LE.match(t)) and not AUTORIDADE.match(t):
+                achado += " " + t
+                continua = len(achado) < (250 if achado[-1] == ":" else 0 if FIM_DE_FRASE.search(achado) else LIMITE_INDICE)
+                continue
+        if achado and (len(achado) >= EMENTA_CURTA or UM_ARTIGO.match(achado)):
+            break
+
+        # a epígrafe, os rótulos, o lugar e a data, o número do processo
+        for _vez in range(3 if numero and not NO_ATO.match(t) else 0):   # há quem repita a epígrafe
+            t, antes = sem_epigrafe(t, numero), t
+            if t == antes:
+                break
+        m = ROTULO_DA_EMENTA.search(t[:300])
+        t = LUGAR_E_DATA.sub("", t[m.end():] if m else t)
+        m = PROCESSO.match(t)
+        if m and (m["quem"] or m["objeto"]):
+            interessado, t = m["quem"] or "", m["objeto"] or ""
+        artigo = UM_ARTIGO.match(t)
+        ementa = not artigo and comeca_como_ementa(t) and not EXPEDIENTE.match(t)
+        if sum(x.isalpha() for x in t[:400]) < (8 if artigo else 12) or tit and chave(t).startswith(tit[:40]):
+            if FIM_DO_PREAMBULO.search(t):   # "RESOLVE" sozinho na linha
+                preambulo = motivos = False
             continue
-        return t[:LIMITE_INDICE]
-    return ""
+
+        # o expediente e o preâmbulo, de que só serve o que vem depois de "resolve:"
+        if not artigo and not ementa:
+            if EXPEDIENTE.match(t) or len(t) < 120 and SO_NOMES.match(t):
+                vistos -= 1   # há convênio com trinta linhas de "Prorrogado, até..., pelo..."
+                continue
+            quem = AUTORIDADE.match(t) and FORMULA.search(t[:1500]) or NO_USO.match(t)
+            if quem or preambulo or motivos and t[0].islower() or FIM_DO_PREAMBULO.search(t) or MOTIVO.match(t):
+                m = DEPOIS_DA_ORDEM.search(t)
+                motivos = not m and not FIM_DO_PREAMBULO.search(t)
+                if not m:
+                    preambulo = motivos and not FIM_DE_FRASE.search(t)
+                    motivo = motivo or (verbo_no_preambulo(t) if quem else "" if preambulo or not MOTIVO.match(t) else t)
+                    continue
+                t = m[1].strip()
+                artigo, ementa = UM_ARTIGO.match(t), comeca_como_ementa(t)
+                if not artigo and not ementa and FIM_DO_PREAMBULO.search(t):   # "faz publicar o seguinte: A Assembleia decreta:"
+                    preambulo = False
+                    continue
+            if not artigo and not ementa and maiusculo(t) and not ONDE_SE_LE.search(t):
+                continue
+        preambulo = False
+        primeiro = ARTIGO_1.match(t) or achado and FICA.match(t)
+        if achado:   # é ementa curta: só falta o artigo 1º
+            if primeiro:
+                caput = sem_clausula(t[primeiro.end():])
+                if acrescenta(achado, caput):
+                    achado += ("" if FIM_DE_FRASE.search(achado) else ".") + " " + caput
+                break
+            continue
+        t = sem_clausula(t)
+        if len(t) < 12:
+            continue
+        if recorte and not ementa and not primeiro:   # pode ser pedaço de outro ato: só vale se não aparecer coisa melhor
+            reserva = reserva or t
+            continue
+        achado = t
+        continua = not FIM_DE_FRASE.search(achado) or achado[-1] == ":" and len(achado) < 250
+    achado = achado or reserva or motivo
+    if interessado:
+        achado = (achado + ("" if not achado or FIM_DE_FRASE.search(achado) else ".") + " " + interessado).strip()
+    achado = PONTILHADO.sub(" …", achado)
+    return (achado[:1].upper() + achado[1:])[:LIMITE_INDICE]
+
+
+def inicio_do_texto(corpo, titulo):
+    """Do que a norma trata, tirado do começo do texto, para quem não tem ementa no cabeçalho.
+
+    Procura a ementa, em caixa alta ou não, e fica com ela sem a epígrafe, o rótulo e a cláusula de quem fez a
+    norma. Sem ementa, vale o artigo 1º, ou o que vem depois de "resolve:". Pula o preâmbulo, os considerandos, as
+    linhas de expediente ("Procedência:", "Publicado no DOE"), as assinaturas, as citações, as tabelas e os blocos de
+    código. Devolve "" quando nada serve: melhor sem resumo do que com o nome de quem assinou.
+    """
+    corpo = BLOCO_SEM_TEXTO.sub("\n", corpo)
+    achado = assunto_do_texto(re.sub(r"```.*?(?:```|$)", "\n", corpo, flags=re.S), titulo)
+    if not achado and "```" in corpo:   # há fonte em que a norma toda está num bloco de texto corrido
+        achado = assunto_do_texto(re.sub(r"```\w*", "\n\n", corpo), titulo)
+    return achado
 
 
 def assunto_do_julgado(corpo):
@@ -663,6 +891,12 @@ def chave_do_cache(pasta, blob):
     return f"{blob}:f{VERSAO_FEDERAL}" if pasta.startswith("federal/") else blob
 
 
+def chave_no_arquivo(chave, reg):
+    """A chave no arquivo do cache: a do registro que depende de inicio_do_texto() leva a versão dele."""
+    julgado = chave.endswith(":" + VERSAO_JULGADO)
+    return f"{chave}|{VERSAO_DO_INICIO}" if not julgado and (reg[5] & INICIO_DO_TEXTO or not reg[1]) else chave
+
+
 def carregar_cache(arquivo):
     cache = {}
     if not arquivo or not os.path.exists(arquivo):
@@ -673,8 +907,10 @@ def carregar_cache(arquivo):
                 print("cache de outra versão: ignorado", file=sys.stderr)
                 return {}
             for linha in f:
-                blob, _, reg = linha.rstrip("\n").partition("\t")
-                cache[blob] = json.loads(reg)
+                guardada, _, reg = linha.rstrip("\n").partition("\t")
+                reg, chave = json.loads(reg), guardada.partition("|")[0]
+                if chave_no_arquivo(chave, reg) == guardada:
+                    cache[chave] = reg
     except (OSError, EOFError, ValueError) as e:  # corrompido: lê tudo de novo
         print(f"cache ilegível ({e}): ignorado", file=sys.stderr)
         return {}
@@ -685,8 +921,8 @@ def gravar_cache(arquivo, registros):
     tmp = arquivo + ".tmp"
     with gzip.open(tmp, "wt", encoding="utf-8", compresslevel=6) as f:
         f.write(VERSAO_CACHE + "\n")
-        for blob in sorted(registros):
-            f.write(blob + "\t" + json.dumps(registros[blob], ensure_ascii=False, separators=(",", ":")) + "\n")
+        for chave in sorted(registros):
+            f.write(chave_no_arquivo(chave, registros[chave]) + "\t" + json.dumps(registros[chave], ensure_ascii=False, separators=(",", ":")) + "\n")
     os.replace(tmp, arquivo)
 
 
