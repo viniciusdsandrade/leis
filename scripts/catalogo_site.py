@@ -21,10 +21,12 @@ Saída, dentro de --saida (com --estatico, os arquivos do site vão junto):
     novidades.xml                    feed Atom das normas federais mais recentes (só com --estatico)
     dados/<versão>/arvore.json       árvore de pastas, com contagens e intervalos de ids
     dados/<versão>/datas.json        ano e vigência de cada norma, em sequências na ordem dos ids
-    dados/<versão>/p/<pasta>.json    normas da pasta (`p/_raiz.json` para a Constituição)
-    dados/<versão>/r/<pasta>.json    relações das normas da pasta com as outras (só na pasta federal)
-    dados/<versão>/b/<prefixo>.json  índice invertido dos termos com o mesmo prefixo
-    dados/<versão>/t/<termo>.json    lista de um termo frequente
+    dados/<versão>/p/<pasta>.json.gz    normas da pasta (`p/_raiz.json.gz` para a Constituição)
+    dados/<versão>/r/<pasta>.json.gz    relações das normas da pasta com as outras (só na pasta federal)
+    dados/<versão>/b/<prefixo>.json.gz  índice invertido dos termos com o mesmo prefixo
+    dados/<versão>/t/<termo>.json.gz    lista de um termo frequente
+
+O que há em p/, r/, b/ e t/ sai em gzip: são 550 MB abertos e 115 MB assim, e o GitHub Pages aceita 1 GB por site.
 
 Ids: as pastas em pré-ordem, ordenadas pelos componentes do caminho, e, dentro de cada pasta, os
 arquivos em ordem de nome. Assim cada subárvore é um intervalo contíguo de ids, o que dá ao
@@ -624,7 +626,7 @@ def ler_relacoes(repo, itens, normas):
 
 
 def relacoes_da_pasta(pasta, stems, sofre, faz, normas):
-    """O arquivo r/<pasta>.json: {"n": [[caminho, título, data], ...], "r": {arquivo: [o que sofre, o que faz, quantas são ao todo]}}, em que
+    """O arquivo r/<pasta>.json.gz: {"n": [[caminho, título, data], ...], "r": {arquivo: [o que sofre, o que faz, quantas são ao todo]}}, em que
     cada relação é [posição em "n", {letra: dispositivos}], da mais recente para a mais antiga. None sem relação nenhuma."""
     outras, lugar, r = [], {}, {}
 
@@ -715,13 +717,15 @@ def chave_pasta(pasta):
 
 
 def arquivo_pasta(pasta, tipo="p"):
-    return tipo + "/" + (pasta or "_raiz") + ".json"
+    return tipo + "/" + (pasta or "_raiz") + ".json.gz"
 
 
 def gravar_json(caminho, dados):
+    """Grava em gzip se o nome termina em .gz; sem a hora no cabeçalho, para o mesmo conteúdo dar sempre os mesmos bytes."""
     os.makedirs(os.path.dirname(caminho), exist_ok=True)
-    with open(caminho, "w", encoding="utf-8") as f:
-        json.dump(dados, f, ensure_ascii=False, separators=(",", ":"))
+    bruto = json.dumps(dados, ensure_ascii=False, separators=(",", ":")).encode("utf-8")
+    with open(caminho, "wb") as f:
+        f.write(gzip.compress(bruto, 9, mtime=0) if caminho.endswith(".gz") else bruto)
 
 
 def sequencias(valores):
@@ -923,7 +927,7 @@ def gerar(args):
                 com_relacoes.add(pasta)
                 contagem["com_relacoes"] += len(dados["r"])
 
-    # árvore: nó = {n: nome, r: rótulo, t: total, i: primeiro id, q: normas da própria pasta, x: 1 se há r/<pasta>.json, s: filhos}
+    # árvore: nó = {n: nome, r: rótulo, t: total, i: primeiro id, q: normas da própria pasta, x: 1 se há r/<pasta>.json.gz, s: filhos}
     rotulo_municipio = {k: c.most_common(1)[0][0] for k, c in municipios.items()}
     raiz = {"n": "", "t": 0, "i": 0, "s": []}
     nos = {(): raiz}
@@ -958,23 +962,21 @@ def gerar(args):
 
     # índice invertido: termos agrupados por prefixo; listas grandes em arquivo próprio
     # no balde, cada termo leva a lista de ids em deltas ou, se ela for grande, o número de ids e a
-    # lista em t/<termo>.json
+    # lista em t/<termo>.json.gz
     baldes = collections.defaultdict(dict)
     proprios = tamanho_indice = 0
-    os.makedirs(os.path.join(base, "t"), exist_ok=True)
     for termo in sorted(postings):
         lista = deltas(postings[termo])
         texto = json.dumps(lista, separators=(",", ":"))
         tamanho_indice += len(texto)
         if len(texto) > LIMITE_BALDE:
             proprios += 1
-            with open(os.path.join(base, "t", termo + ".json"), "w", encoding="utf-8") as f:
-                f.write(texto)
+            gravar_json(os.path.join(base, "t", termo + ".json.gz"), lista)
             baldes[termo[:PREFIXO]][termo] = len(lista)
         else:
             baldes[termo[:PREFIXO]][termo] = lista
     for prefixo, termos_balde in baldes.items():
-        gravar_json(os.path.join(base, "b", prefixo + ".json"), termos_balde)
+        gravar_json(os.path.join(base, "b", prefixo + ".json.gz"), termos_balde)
 
     frequentes = sorted(postings, key=lambda t: -len(postings[t]))[:40]
     recentes = normas_recentes(docs_federais, data_commit[:10])

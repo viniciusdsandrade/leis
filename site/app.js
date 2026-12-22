@@ -1,8 +1,8 @@
 /* Consulta ao acervo de legislação: navegação, busca e leitura, sem servidor.
  *
  * Os dados vêm de scripts/catalogo_site.py: dados/atual.json aponta a versão publicada e
- * dados/<versão>/ traz estado.json, arvore.json, p/<pasta>.json (normas de cada pasta) e o índice
- * de busca, b/<prefixo>.json e t/<termo>.json. O texto de cada norma é lido do
+ * dados/<versão>/ traz estado.json, arvore.json, p/<pasta>.json.gz (normas de cada pasta) e o índice
+ * de busca, b/<prefixo>.json.gz e t/<termo>.json.gz. O texto de cada norma é lido do
  * raw.githubusercontent.com, no commit do catálogo, e renderizado com o markdown-it (vendor/).
  *
  * Rotas, no hash: #/ · #/p/<pasta>[?filtro=…&ordem=…] · #/d/<arquivo.md>[?art=N ou ?sec=<id>] ·
@@ -119,6 +119,28 @@
       rotuloLink, icone('externo'), el('span', { class: 'visualmente-oculto' }, ' (abre em outra aba)'));
   }
 
+  // As listas das pastas, as relações e o índice da busca vêm em gzip: abertos, ocupariam mais da metade do 1 GB que o GitHub Pages aceita por site.
+  // Quem decide são os dois primeiros bytes, porque há servidor que já as entrega abertas (Content-Encoding).
+  function descompactar(r) {
+    return r.arrayBuffer().then(function (b) {
+      var bytes = new Uint8Array(b);
+      if (bytes[0] !== 0x1f || bytes[1] !== 0x8b) return b;
+      if ('DecompressionStream' in window) return new Response(new Blob([b]).stream().pipeThrough(new DecompressionStream('gzip'))).arrayBuffer();
+      return carregarInflar().then(function () { return window.inflar(bytes); });
+    }).then(function (b) { return JSON.parse(new TextDecoder().decode(b)); });
+  }
+
+  var pInflar = null;
+
+  function carregarInflar() {
+    if (!pInflar) {
+      pInflar = new Promise(function (pronto, falhou) {
+        document.head.appendChild(el('script', { src: 'inflar.js', onload: pronto, onerror: function () { pInflar = null; falhou(new Error('inflar.js não carregou')); } }));
+      });
+    }
+    return pInflar;
+  }
+
   function obterJSON(url, semCache) {
     if (!semCache && memoria.has(url)) {
       var guardada = memoria.get(url);
@@ -128,7 +150,7 @@
     }
     var p = fetch(url, semCache ? { cache: 'no-store' } : undefined).then(function (r) {
       if (!r.ok) { var e = new Error('HTTP ' + r.status + ' em ' + url); e.status = r.status; throw e; }
-      return r.json();
+      return /\.gz$/.test(url) ? descompactar(r) : r.json();
     });
     if (!semCache) {
       memoria.set(url, p);
@@ -181,9 +203,9 @@
     return 'https://github.com/' + estado.repo + '/' + (tipo || 'blob') + '/' + estado.commit + '/' + codificar(caminho);
   }
 
-  function arquivoPasta(pasta) { return base + 'p/' + (pasta ? codificar(pasta) : '_raiz') + '.json'; }
+  function arquivoPasta(pasta) { return base + 'p/' + (pasta ? codificar(pasta) : '_raiz') + '.json.gz'; }
 
-  function arquivoRelacoes(pasta) { return base + 'r/' + codificar(pasta) + '.json'; }
+  function arquivoRelacoes(pasta) { return base + 'r/' + codificar(pasta) + '.json.gz'; }
 
   function rotulo(no) { return no.r || no.n || 'Acervo'; }
 
@@ -2053,7 +2075,7 @@
 
   // ---------------------------------------------------------------- relações
 
-  // O que liga a norma às outras, segundo a base do Senado. r/<pasta>.json vem de relacoes_da_pasta(), em scripts/catalogo_site.py:
+  // O que liga a norma às outras, segundo a base do Senado. r/<pasta>.json.gz vem de relacoes_da_pasta(), em scripts/catalogo_site.py:
   // {n: [[caminho, título, data]], r: {arquivo: [o que a norma sofre, o que ela faz, [quantas são]]}}, e cada relação é
   // [posição em n, {letra: dispositivos}], da mais recente para a mais antiga.
   // "" nos dispositivos é a norma inteira; "?" é a revogação que a base dá sem dispositivo a uma norma que ela mesma mantém em vigor
@@ -3756,7 +3778,7 @@
   // sem nenhuma palavra com o prefixo, o balde não existe (404) e a busca segue vazia; se o 404 veio
   // de uma publicação nova, talvezVersaoNova recarrega a página
   function balde(prefixo) {
-    return obterJSON(base + 'b/' + encodeURIComponent(prefixo) + '.json').catch(function (e) {
+    return obterJSON(base + 'b/' + encodeURIComponent(prefixo) + '.json.gz').catch(function (e) {
       if (e.status !== 404) throw e;
       talvezVersaoNova(e);
       return {};
@@ -3772,7 +3794,7 @@
   function idsDoTermo(termo, dadosBalde) {
     var v = dadosBalde[termo];
     if (v == null) return Promise.resolve(new Int32Array(0));
-    if (typeof v === 'number') return obterJSON(base + 't/' + encodeURIComponent(termo) + '.json').then(somarDeltas);
+    if (typeof v === 'number') return obterJSON(base + 't/' + encodeURIComponent(termo) + '.json.gz').then(somarDeltas);
     return Promise.resolve(somarDeltas(v));
   }
 

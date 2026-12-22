@@ -1,6 +1,8 @@
 """Regressões do gerador do site de consulta (catalogo_site.py)."""
+import base64
 import gzip
 import hashlib
+import io
 import json
 import os
 import re
@@ -137,7 +139,8 @@ def catalogo_site_args(repo, saida, *extra):
 
 
 def ler_json(*partes):
-    with open(os.path.join(*partes), encoding="utf-8") as f:
+    caminho = os.path.join(*partes)
+    with (gzip.open if caminho.endswith(".gz") else open)(caminho, "rt", encoding="utf-8") as f:
         return json.load(f)
 
 
@@ -276,10 +279,10 @@ class Geracao(unittest.TestCase):
         return self.no(pasta)["i"] + [d[0] for d in docs].index(nome[:-3])
 
     def lista(self, termo):
-        balde = ler_json(self.base, "b", termo[:catalogo_site.PREFIXO] + ".json")
+        balde = ler_json(self.base, "b", termo[:catalogo_site.PREFIXO] + ".json.gz")
         valor = balde[termo]
         if isinstance(valor, int):
-            valor = ler_json(self.base, "t", termo + ".json")
+            valor = ler_json(self.base, "t", termo + ".json.gz")
         soma, saida = 0, {}
         for d in valor:
             soma += d
@@ -319,17 +322,17 @@ class Geracao(unittest.TestCase):
     def test_pastas_de_trabalho_ocultas_e_soltas_ficam_fora(self):
         self.assertNotIn("_trabalho", [f["n"] for f in self.no("federal")["s"]])
         self.assertNotIn(".oculto", [f["n"] for f in self.no("federal/leis-ordinarias")["s"]])
-        raiz = ler_json(self.base, "p", "_raiz.json")["docs"]
+        raiz = ler_json(self.base, "p", "_raiz.json.gz")["docs"]
         self.assertEqual([d[0] for d in raiz], ["constituicao"])
 
     def test_rotulos_e_caminho_com_caractere_especial(self):
         self.assertEqual(self.no("estaduais/DF")["r"], "Distrito Federal")
         self.assertEqual(self.no("municipais/SP/campinas")["r"], "Campinas")
-        docs = ler_json(self.base, "p", "estaduais", "DF", "portarias", "2020.json")["docs"]
+        docs = ler_json(self.base, "p", "estaduais", "DF", "portarias", "2020.json.gz")["docs"]
         self.assertEqual(docs[0][0], "port-N° 322-2020-09-16")
 
     def test_lista_da_pasta_com_marcas_e_pendencia(self):
-        dados = ler_json(self.base, "p", "federal", "leis-ordinarias", "1990.json")
+        dados = ler_json(self.base, "p", "federal", "leis-ordinarias", "1990.json.gz")
         self.assertEqual([d[0] for d in dados["docs"]], ["lei-8078-1990-09-11", "lei-8079-1990-09-13"])
         lei = dados["docs"][1]
         self.assertEqual(dados["tipos"][lei[5]], "Lei Ordinária")
@@ -337,7 +340,7 @@ class Geracao(unittest.TestCase):
         self.assertEqual(dados["pend"], {"1": "falta o anexo I"})
 
     def test_relacoes_da_pasta(self):
-        leis = ler_json(self.base, "r", "federal", "leis-ordinarias", "1990.json")
+        leis = ler_json(self.base, "r", "federal", "leis-ordinarias", "1990.json.gz")
         decreto, cdc, altera = ("decretos/2026/dec-13135-2026-10-09", "leis-ordinarias/1990/lei-8078-1990-09-11", "leis-ordinarias/1990/lei-8079-1990-09-13")
 
         def lado(lista):
@@ -352,7 +355,7 @@ class Geracao(unittest.TestCase):
         self.assertIn([decreto, "Decreto nº 13.135 de 09/10/2026", "2026-10-09"], leis["n"])
         # a árvore diz onde há relações, para o site não pedir o que não existe
         self.assertEqual((self.no("federal/leis-ordinarias/1990").get("x"), self.no("federal/decretos/2026").get("x"), self.no("federal/leis").get("x")), (1, 1, None))
-        self.assertFalse(os.path.exists(os.path.join(self.base, "r", "federal", "leis.json")))
+        self.assertFalse(os.path.exists(os.path.join(self.base, "r", "federal", "leis.json.gz")))
 
     def test_lista_de_relacoes_tem_limite_e_diz_quantas_sao(self):
         normas = {"d/r": ("Decreto R", "1991-02-15", False), **{"d/%d" % i: ("Decreto %d" % i, "19%02d-01-01" % i, True) for i in range(10, 50)}}
@@ -397,7 +400,7 @@ class Geracao(unittest.TestCase):
             self.assertEqual(f.readline().strip(), catalogo_site.VERSAO_CACHE)
 
     def test_a_ementa_do_acordao_entra_mesmo_depois_do_limite_de_leitura(self):
-        docs = ler_json(self.base, "p", "jurisprudencia", "stf", "controle-concentrado.json")["docs"]
+        docs = ler_json(self.base, "p", "jurisprudencia", "stf", "controle-concentrado.json.gz")["docs"]
         self.assertEqual([d[2] for d in docs], ["Amianto."])
         self.assertIn(self.id_de("jurisprudencia/stf/controle-concentrado/adi-1.md"), self.lista("amianto"))
 
@@ -685,7 +688,7 @@ class RedacaoAntiga(unittest.TestCase):
 class Citacoes(unittest.TestCase):
     """As citações que viram link na página de uma norma: os casos vieram de textos do acervo."""
 
-    # pasta -> normas (arquivo, título, resumo, data, número), como em p/<pasta>.json
+    # pasta -> normas (arquivo, título, resumo, data, número), como em p/<pasta>.json.gz
     CATALOGO = {
         "federal/leis-ordinarias/1949": [["lei-605", "Lei nº 605", "", "1949-01-05", "605", 0, 0]],
         "federal/leis-ordinarias/1964": [["lei-4380", "Lei nº 4.380", "", "1964-08-21", "4380", 0, 0]],
@@ -1046,6 +1049,24 @@ class ParidadeComOSite(unittest.TestCase):
     def test_versao_dos_termos_e_a_mesma(self):
         with open(APP_JS, encoding="utf-8") as f:
             self.assertIn("var VERSAO_TERMOS = %d;" % catalogo_site.VERSAO_TERMOS, f.read())
+
+
+@com_o_site
+class Inflar(unittest.TestCase):
+    def test_abre_o_mesmo_que_o_gzip(self):
+        """site/inflar.js, para os navegadores sem DecompressionStream: blocos sem compressão, de códigos fixos e de códigos próprios."""
+        repetido = json.dumps(["Lei nº %d, de 11 de setembro de 1990" % (n * n) for n in range(4000)], ensure_ascii=False).encode()
+        casos = [b"", b"a", b"ab" * 40, "ação".encode(), bytes(range(256)) * 300, hashlib.sha256(b"x").digest() * 3, repetido]
+        pacotes = [gzip.compress(c, nivel) for c in casos for nivel in (0, 1, 9)]
+        com_nome = io.BytesIO()
+        with gzip.GzipFile("nome.json", "wb", fileobj=com_nome) as f:  # o cabeçalho que o comando gzip escreve
+            f.write(repetido)
+        pacotes.append(com_nome.getvalue())
+        codigo = ("global.window = {}; require(process.argv[1]); var e = JSON.parse(require('fs').readFileSync(0, 'utf8'));"
+                  "process.stdout.write(JSON.stringify(e.map(function (x) { return Buffer.from(window.inflar(new Uint8Array(Buffer.from(x, 'base64')))).toString('base64'); })));")
+        saida = subprocess.run(["node", "-e", codigo, os.path.join(os.path.dirname(APP_JS), "inflar.js")], input=json.dumps([base64.b64encode(p).decode() for p in pacotes]).encode(),
+                               stdout=subprocess.PIPE, check=True).stdout
+        self.assertEqual([base64.b64decode(x) for x in json.loads(saida)], [c for c in casos for _nivel in range(3)] + [repetido])
 
 
 if __name__ == "__main__":
