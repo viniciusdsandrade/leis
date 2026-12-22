@@ -80,7 +80,8 @@ class Pagina(unittest.TestCase):
     def test_decreto_revogado_perde_o_risco_e_ganha_a_nota(self):
         for escrita, nota in (("Revogado pelo Decreto n&ordm; 11.585, de 2023", "Revogado pelo Decreto nº 11.585, de 2023"),
                               ("(Revogado pelo Decreto n&ordm; 4.693, de 8.5.2003)", "Revogado pelo Decreto nº 4.693, de 8.5.2003"),
-                              ("Revogado pleo Decreto n&ordm; 10.473/2020", "Revogado pelo Decreto nº 10.473/2020")):
+                              ("Revogado pleo Decreto n&ordm; 10.473/2020", "Revogado pelo Decreto nº 10.473/2020"),
+                              ("Revogado pelo Decreto de 25 de abril de 1991 Texto para impress&atilde;o", "Revogado pelo Decreto de 25 de abril de 1991")):
             corpo, achada, _ = planalto.corpo_da_pagina(pagina(f"<p>{escrita}</p>", "<strike>Fica alterado o Decreto.</strike>"), "8.025")
             self.assertEqual(achada, nota)
             self.assertNotIn("~~", corpo)

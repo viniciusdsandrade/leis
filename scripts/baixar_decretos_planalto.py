@@ -38,7 +38,7 @@ from robots_txt import RedeConformeRobots  # noqa: E402
 BASE = "https://www.planalto.gov.br/ccivil_03/"
 FORA_DO_TEXTO = re.compile(r"<(script|style)\b.*?</\1\s*>|<!--.*?-->|<!\[.*?\]>", re.I | re.S)
 IMAGEM = re.compile(r"<img\b[^>]*>", re.I)
-BRASAO = re.compile(r"<img\b[^>]*\bbrastra\b[^>]*>", re.I)  # o de cada cabeçalho; a lei com partes promulgadas depois do veto tem dois
+BRASAO = re.compile(r"<img\b[^>]*(?:\bbras(?:tra|ao)\b|Bras[ãa]o\s+das\s+Armas)[^>]*>", re.I)  # o de cada cabeçalho; a lei com partes promulgadas depois do veto tem dois
 MARCA_DE_IMAGEM = "\ue000"
 TABELA = re.compile(r"</?(?:table|thead|tbody|tfoot|tr|td|th|center)\b[^>]*>", re.I)
 RISCO = re.compile(r"</?(?:strike|del|s)(?:\s[^>]*)?>|text-decoration\s*:\s*line-through", re.I)
@@ -52,9 +52,11 @@ BORDA_DE_CELULA = re.compile(r"\s*(</?(?:table|thead|tbody|tfoot|tr|td|th)\b[^>]
 PREAMBULO = re.compile(r"\b(?:[OA]\s+(?:VICE-?\s*)?PRESIDENT[EA]\b|[OA]\s+Presidente\s+da\s+Rep|DECRETA\b|Art(?:igo)?\s*\.?\s*1\s*[º°o.]?(?!\w))")
 ARQUIVO_DE_ANEXO = re.compile(r"<a\b[^>]*?\bhref\s*=\s*[\"']?\s*(?:\./)?(anexos?/[^\"'>#]+)\.(html?|docx?|rtf|pdf)\b", re.I)
 NAVEGACAO = re.compile(r"(?:Vig[êe]ncia|Download\s+(?:para|d[eo]s?)\s+anexos?(?:\s+em\s+(?:word|pdf))?|(?:Vide\s+)?Texto\s+(?:compilado|atualizado"
-                       r"|(?:(?:para|de)\s+)?impress[ãa]o)|N[ãa]o\s+remover|Up|Down)\b[\W_]*|[\W_]+", re.I)
+                       r"|(?:(?:para|de)\s+)?impress[ãa]o)|N[ãa]o\s+remover|Up|Down|Mensagem\s+de\s+veto(?:\s+(?:total|parcial))?|Regulament(?:o|a[çc][ãa]o)"
+                       r"|(?:Promulga[çc][ãa]o\s+(?:d[ae]s?\s+)?)?partes?\s+(?:vetadas?|mantidas?(?:\s+pelo\s+Congresso\s+Nacional)?)|Produ[çc][ãa]o\s+de\s+efeitos?)"
+                       r"\b[\W_]*|[\W_]+", re.I)
 # "Revogado pelo Decreto nº 9.670, de 2019", "nº 4.693, de 8.5.2003", "nº 10.473/2020" e, num deles, "pleo"
-REVOGACAO = re.compile(r"\(?\s*(Revogad[oa]\s+p(?:el[oa]|leo)\s+[^()]*?(?:,\s*de\s+(?:[^()]*?[\s.])??|/)\d{4})\s*\)?(?=\W|$)", re.I)
+REVOGACAO = re.compile(r"(?<!Parte)(?<!Parte )\(?\s*(Revogad[oa]\s+p(?:el[oa]|leo)\s+(?:Decreto,?\s+de\s+\d{1,2}[º°o]?\s+de\s+[^\W\d]+\s+de\s+|[^()]*?(?:,\s*de\s+(?:[^()]*?[\s.])??|/))\d{4})\s*\)?(?=\W|$)", re.I)
 ALTERACAO = re.compile(r"\((?:Reda[çc][ãa]o\s+dada|Inclu[ií]d[oa]|Revogad[oa]|Acrescid[oa]|Renumerad[oa])\s+pel[oa]\b", re.I)
 SEM_O_RISCO = "O Planalto risca o texto inteiro do decreto revogado; aqui ele está sem o risco."
 

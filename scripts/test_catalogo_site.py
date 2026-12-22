@@ -3,6 +3,7 @@ import gzip
 import hashlib
 import json
 import os
+import re
 import shutil
 import subprocess
 import sys
@@ -90,6 +91,14 @@ ACERVO = {
     "scripts/dados/pendencias-integralidade-publicadas/2026/lote.json": json.dumps({
         "data": "2026-12-01", "criterio": "teste",
         "pendentes": [{"path": "federal/leis-ordinarias/1990/lei-8079-1990-09-13.md", "motivo": "falta o anexo I"}]}),
+    # o que uma norma fez com as outras; a última não está no acervo
+    "federal/_relacoes/leis-ordinarias/1990.jsonl": "".join(json.dumps(r) + "\n" for r in (
+        {"norma": "leis-ordinarias/1990/lei-8079-1990-09-13", "altera": {"leis-ordinarias/1990/lei-8078-1990-09-11": ["Art. 6, caput, Inciso 3", "§ 1º do Art. 7º"]},
+         "revoga": {"leis-ordinarias/1990/lei-8078-1990-09-11": []}, "regulamenta": {"leis-ordinarias/1950/lei-1-1950-01-01": []}},
+        {"norma": "leis-ordinarias/1950/lei-1-1950-01-01", "altera": {"leis-ordinarias/1990/lei-8078-1990-09-11": []}})),
+    "federal/_relacoes/decretos/2020.jsonl": json.dumps(
+        {"norma": "decretos/2026/dec-13135-2026-10-09", "regulamenta": {"leis-ordinarias/1990/lei-8078-1990-09-11": []},
+         "revoga": {"leis-ordinarias/1990/lei-8079-1990-09-13": ["", "Art. 2"]}, "assuntos": ["Consumidor"]}) + "\n",
 }
 INCLUIDAS = [c for c in ACERVO if c.endswith(".md") and not c.startswith(("federal/_", "README")) and "/." not in c]
 
@@ -292,6 +301,33 @@ class Geracao(unittest.TestCase):
         self.assertEqual(lei[6], catalogo_site.SEM_VIGOR | catalogo_site.PENDENTE)
         self.assertEqual(dados["pend"], {"1": "falta o anexo I"})
 
+    def test_relacoes_da_pasta(self):
+        leis = ler_json(self.base, "r", "federal", "leis-ordinarias", "1990.json")
+        decreto, cdc, altera = ("decretos/2026/dec-13135-2026-10-09", "leis-ordinarias/1990/lei-8078-1990-09-11", "leis-ordinarias/1990/lei-8079-1990-09-13")
+
+        def lado(lista):
+            return [(leis["n"][i][0], atos) for i, atos in lista]
+        sofre, faz, quantas = leis["r"]["lei-8078-1990-09-11"]
+        # da mais recente para a mais antiga; a revogação sem dispositivo de uma lei em vigor não é a da lei inteira
+        self.assertEqual(lado(sofre), [(decreto, {"g": ""}), (altera, {"a": "art. 6º, III; art. 7º, § 1º", "r": "?"})])
+        self.assertEqual((faz, quantas), ([], [2, 0]))
+        sofre, faz, quantas = leis["r"]["lei-8079-1990-09-13"]
+        self.assertEqual(lado(sofre), [(decreto, {"r": ""})])  # está sem vigor: foi revogada inteira
+        self.assertEqual((lado(faz), quantas), ([(cdc, {"a": "art. 6º, III; art. 7º, § 1º", "r": "?"})], [1, 1]))
+        self.assertIn([decreto, "Decreto nº 13.135 de 09/10/2026", "2026-10-09"], leis["n"])
+        # a árvore diz onde há relações, para o site não pedir o que não existe
+        self.assertEqual((self.no("federal/leis-ordinarias/1990").get("x"), self.no("federal/decretos/2026").get("x"), self.no("federal/leis").get("x")), (1, 1, None))
+        self.assertFalse(os.path.exists(os.path.join(self.base, "r", "federal", "leis.json")))
+
+    def test_lista_de_relacoes_tem_limite_e_diz_quantas_sao(self):
+        normas = {"d/r": ("Decreto R", "1991-02-15", False), **{"d/%d" % i: ("Decreto %d" % i, "19%02d-01-01" % i, True) for i in range(10, 50)}}
+        faz = {"d/r": {"d/%d" % i: {"r": ""} for i in range(10, 50)}}
+        with patch.object(catalogo_site, "LIMITE_RELACOES", 3):
+            dados = catalogo_site.relacoes_da_pasta("federal/d", ["r", "x"], {}, faz, normas)
+        self.assertEqual(dados, {"n": [["d/%d" % i, "Decreto %d" % i, "19%d-01-01" % i] for i in (49, 48, 47)],
+                                 "r": {"r": [[], [[0, {"r": ""}], [1, {"r": ""}], [2, {"r": ""}]], [0, 40]]}})
+        self.assertIsNone(catalogo_site.relacoes_da_pasta("federal/d", ["x"], {}, faz, normas))
+
     def test_indice_marca_quem_identifica_a_norma(self):
         cdc = self.id_de("federal/leis-ordinarias/1990/lei-8078-1990-09-11.md")
         altera = self.id_de("federal/leis-ordinarias/1990/lei-8079-1990-09-13.md")
@@ -311,10 +347,9 @@ class Geracao(unittest.TestCase):
         saida2 = os.path.join(self.tmp, "saida2")
         with patch.object(catalogo_site, "ler_blobs", espiao):
             gerar(self.repo, saida2, "--cache", self.cache)
-        pendencias = subprocess.run(["git", "-C", self.repo, "rev-parse",
-                                     "HEAD:scripts/dados/pendencias-integralidade-publicadas/2026/lote.json"],
-                                    check=True, stdout=subprocess.PIPE).stdout.decode().strip()
-        self.assertEqual(pedidos, [pendencias])
+        dados = subprocess.run(["git", "-C", self.repo, "rev-parse"] + ["HEAD:" + c for c in ACERVO if c.endswith((".json", ".jsonl"))],
+                               check=True, stdout=subprocess.PIPE).stdout.decode().split()
+        self.assertEqual(sorted(pedidos), sorted(dados))  # só o registro de pendências e as relações, e nenhuma norma
         base2 = os.path.join(saida2, "dados", self.commit[:12])
         for raiz, _dirs, arquivos in os.walk(self.base):
             for nome in arquivos:
@@ -465,6 +500,148 @@ class Situacao(unittest.TestCase):
                          [bool(catalogo_site.extrair(t, "x.md")[5] & catalogo_site.SEM_VIGOR) for t in textos])
         self.assertEqual([s for s, _ in saida], [True, False, False, True, True, False])
         self.assertEqual(saida[0][1], "sem vigor")
+
+
+@com_o_site
+class RelacoesNaPagina(unittest.TestCase):
+    def rodar(self, programa, entrada=None):
+        saida = no_site(["relações"], "process.stdout.write(JSON.stringify((function () { %s })()));" % programa, entrada)
+        return json.loads(json.dumps(saida).replace("\\u00a0", " "))
+
+    def test_dispositivos_por_extenso(self):
+        for texto, novos, esperado in (
+                ("art. 5º", False, "o art. 5º"), ("art. 29, § 5º; art. 11, III; art. 29, § 6º", False, "os arts. 11 (III) e 29 (§ 5º; § 6º)"),
+                ("; ".join("art. %s" % n for n in ("1º", "2º", "2º-A", "3º", "4º", "9º")), False, "os arts. 1º a 4º e 9º"),
+                ("art. 30, § 1º; art. 30, § 1º, caput; art. 30, § 1º, II", False, "o art. 30 (§ 1º)"),  # a parte inteira dispensa o que há nela
+                ("art. 73-A, caput; art. 73-A, § 1º; art. 8º, § 2º, caput", True, "os arts. 8º (§ 2º) e 73-A"),  # no que é novo, o caput é o todo
+                ("art. 73-A, caput; art. 73-A, § 1º", False, "o art. 73-A (caput; § 1º)"),
+                ("Ementa; Anexo V; art. 1.042, § 1º, II, a", False, "o art. 1.042 (§ 1º, II, a), a ementa e o Anexo V"),
+                ("; ".join("art. %d, I" % n for n in range(10, 40)), False, "os arts. " + ", ".join("%d (I)" % n for n in range(10, 22)) + " e outros"),
+                ("; ".join("art. 5º, %d" % n for n in range(1, 9)), False, "o art. 5º (1; 2; 3; 4; 5; 6 e outros)")):
+            with self.subTest(texto):
+                self.assertEqual(self.rodar("return dispositivosPorExtenso(entrada[0], entrada[1]);", [texto, novos]), esperado)
+
+    def test_o_que_uma_norma_fez_com_a_outra(self):
+        for atos, titulo, ativa, passiva in (
+                ({"a": "art. 5º", "c": "art. 5º-A; art. 6º, II"}, "Lei nº 1", "alterou o art. 5º; acrescentou os arts. 5º-A e 6º (II)", "teve alterado o art. 5º; teve acrescentados os arts. 5º-A e 6º (II)"),
+                ({"a": "", "c": "art. 5º-A"}, "Lei nº 1", "acrescentou o art. 5º-A", "teve acrescentado o art. 5º-A"),
+                ({"a": "Ementa"}, "Lei nº 1", "alterou a ementa", "teve alterada a ementa"), ({"a": "Anexo I; Anexo II"}, "Lei nº 1", "alterou o Anexo I e o Anexo II", "teve alterados o Anexo I e o Anexo II"),
+                ({"r": "; ".join("art. 5º, %d" % n for n in range(1, 9))}, "Lei nº 1", "revogou o art. 5º (1; 2; 3; 4; 5; 6 e outros)", "teve revogado o art. 5º (1; 2; 3; 4; 5; 6 e outros)"),
+                ({"c": "Capítulo V-A"}, "Lei nº 1", "acrescentou o Capítulo V-A", "teve acrescentado o Capítulo V-A"), ({"c": "Seção II do Capítulo V"}, "Lei nº 1", "acrescentou a Seção II do Capítulo V", "teve acrescentada a Seção II do Capítulo V"),
+                ({"a": ""}, "Decreto nº 1", "alterou", "foi alterado"), ({"r": ""}, "Lei nº 1", "revogou por inteiro", "foi revogada por inteiro"),
+                ({"r": "?"}, "Decreto nº 1", "consta como revogador, mas esta norma segue em vigor", "consta como revogado, mas segue em vigor")):
+            with self.subTest(atos):
+                self.assertEqual(self.rodar("return [descreverAtos(entrada[0], false, entrada[1]), descreverAtos(entrada[0], true, entrada[1])];", [atos, titulo]), [ativa, passiva])
+
+    def test_quem_tirou_a_norma_de_vigor(self):
+        def n(titulo, data, **atos):
+            return {"titulo": titulo, "data": data, "atos": atos}
+        lei, mp1, mp2 = n("Lei nº 10.183", "2001-02-12", r=""), n("Medida Provisória nº 2.090-18", "2001-01-25", r=""), n("Medida Provisória nº 1.921", "1999-09-30", r="")
+        depois = n("Decreto s/nº", "2010-01-01", r="")
+        for sofre, esperado in (([depois, lei, mp1, mp2], "Lei nº 10.183"), ([mp1, mp2], "Medida Provisória nº 2.090-18"), ([n("Lei nº 9", "2020-01-01", r="art. 1º")], None)):
+            with self.subTest(esperado):
+                self.assertEqual(self.rodar("var q = quemRevogou({ sofre: entrada }); return q && q.titulo;", sofre), esperado)
+        # as medidas provisórias seguidas com o mesmo efeito ficam numa linha só
+        self.assertEqual(self.rodar("return juntarEdicoes(entrada).map(function (l) { return [l.norma.titulo, l.outras.length]; });", [lei, mp1, mp2]),
+                         [["Lei nº 10.183", 0], ["Medida Provisória nº 2.090-18", 1]])
+
+    def test_quem_revogou_segundo_o_planalto(self):
+        frase = "Revogado pela Lei nº 11.101, de 2005"
+        for revogada, observacao, esperado in ((True, frase + ". O Planalto risca o texto inteiro.", frase + ". "), (True, "Revogado pelo Decreto nº 1.234, de 1º.5.1994. X", "Revogado pelo Decreto nº 1.234, de 1º.5.1994. "),
+                                               (None, frase + ". X", None), (True, "Ficou sem efeito", None), (True, None, None)):
+            with self.subTest(observacao):
+                self.assertEqual(self.rodar("return revogadaPor(entrada);", {"revogada": revogada, "observacao_fonte": observacao}), esperado)
+
+    def test_medida_provisoria_convertida_em_lei(self):
+        lei = {"titulo": "Lei nº 14.042", "data": "2020-08-19"}
+        dados = {"n": [["l/lei", lei["titulo"], lei["data"]]], "r": {"mp": [[[0, {"v": ""}]], [], [1, 0]], "x": [[[0, {"a": ""}]], [], [1, 0]]}}
+        programa = "return ['mp', 'x'].map(function (s) { var r = lerRelacoes(entrada, s); return [mudancasDaNorma(r).length, comAto(r.sofre, 'v').map(function (n) { return n.titulo; })]; });"
+        self.assertEqual(self.rodar(programa, dados), [[0, ["Lei nº 14.042"]], [1, []]])  # a conversão não é uma mudança que falte no texto
+
+    def test_mudancas_que_o_texto_nao_traz(self):
+        dados = {"n": [["l/c", "Lei C", "2026-12-15"], ["l/b", "Lei B", "2020-01-01"], ["l/d", "Decreto D", "2019-01-01"], ["l/e", "Lei E", "2018-01-01"]],
+                 "r": {"x": [[[0, {"r": "art. 2º, § 1º", "c": "art. 2º-A; art. 3º, IV"}], [1, {"a": "art. 2º"}], [2, {"g": ""}], [3, {"r": ""}]], [], [4, 0]]}}
+        saida = self.rodar("var r = lerRelacoes(entrada, 'x'), nomes = function (l) { return l.map(function (x) { return x.titulo; }); };"
+                           " var porArtigo = {}; mudancasPorArtigo(mudancasDaNorma(r)).forEach(function (l, id) { porArtigo[id] = l.map(function (m) { return [m.norma.titulo, m.letra, m.partes]; }); });"
+                           " return [nomes(mudancasDaNorma(r)), nomes(mudancasDaNorma(r, '2026-10-13')), porArtigo, lerRelacoes(entrada, 'y'),"
+                           " ['original', 'publicação original', 'republicação/retificação', 'compilada (texto vigente)', null].map(semAsMudancas)];", dados)
+        # regulamentar não muda o texto, nem revogar a norma inteira; o artigo novo não ganha nota, porque não está no texto
+        self.assertEqual(saida, [["Lei C", "Lei B"], ["Lei C"], {"3": [["Lei C", "c", ["IV"]]], "2": [["Lei C", "r", ["§ 1º"]], ["Lei B", "a", []]]}, None,
+                                 [True, True, True, False, False]])
+
+
+class Dispositivo(unittest.TestCase):
+    """O dispositivo das relações, da grafia da base do Senado para a citação usual."""
+
+    def test_da_grafia_da_base_para_a_usual(self):
+        for texto, esperado in (
+                ("Art. 9", ("9", "art. 9º")), ("Art. 1030", ("1030", "art. 1.030")), ("Art. 24-B, caput", ("24-b", "art. 24-B, caput")),
+                ("Art. 11, caput, Inciso 3 ", ("11", "art. 11, III")), ("Art. 94, § 12", ("94", "art. 94, § 12")), ("Art. 143, § 2-A", ("143", "art. 143, § 2º-A")),
+                ("Art. 60, caput, Inciso 1, Alínea a", ("60", "art. 60, I, a")), ("Art. 16, Parágrafo Único", ("16", "art. 16, parágrafo único")),
+                ("Art. 92, § 2, apenas o Caput", ("92", "art. 92, § 2º, caput")), ("Art. 31, caput, Pena/Penalidade", ("31", "art. 31, pena")),
+                ("Art. 18, caput, Inciso 2, Alínea a, Item 5", ("18", "art. 18, II, a, item 5")),
+                ("Inciso IX do Caput do Art. 7º", ("7", "art. 7º, IX")), ("Alínea a do Inciso II do § 1º do Art. 1.042", ("1042", "art. 1.042, § 1º, II, a")),
+                ("Anexo 5", ("", "Anexo V")), ("Anexo 1-D", ("", "Anexo I-D")), ("Anexo 6 Art. 6, Parágrafo Único, Inciso 1", ("", "Anexo VI, art. 6º, parágrafo único, I")),
+                ("Anexo 2 , Inciso 38", ("", "Anexo II, XXXVIII")), ("Ementa", ("", "Ementa"))):
+            with self.subTest(texto):
+                self.assertEqual(catalogo_site.ler_dispositivo(texto), esperado)
+
+    def test_o_lugar_da_norma_que_criou_o_dispositivo_nao_entra(self):
+        for texto, esperado in (("§ 6º do Art. 206 na Alteração 1 no Caput do Art. 1º", ("206", "art. 206, § 6º")),
+                                ("Art. 184-A na Alteração 1 no Caput do Art. 1º", ("184-a", "art. 184-A")),
+                                ("§ 1º-B do Art. 31 da Seção IV do CAPÍTULO III na Alteração 1 no Caput do Art. 7º", ("31", "art. 31, § 1º-B")),
+                                ("Art. 26-A da Seção IV-A do CAPÍTULO II na Alteração 1 no Caput do Art. 1º", ("26-a", "art. 26-A")),
+                                ("CAPÍTULO III do TÍTULO IV na Alteração 1 no Caput do Art. 116", ("", "Capítulo III do Título IV"))):
+            with self.subTest(texto):
+                self.assertEqual(catalogo_site.ler_dispositivo(texto), esperado)
+
+
+@com_o_site
+class RedacaoAntiga(unittest.TestCase):
+    """O texto compilado traz a redação antiga riscada: só o que deu lugar a outro pode sair da tela."""
+
+    def classes(self, *linhas):
+        blocos = [[l.replace("~", ""), re.sub("~.*?~", "", l) if "~" in l else None] for l in linhas]
+        saida = no_site(["termos", "estrutura do texto"], "process.stdout.write(JSON.stringify(classesDosRiscos(entrada)));", blocos)
+        return ["".join(p[0] for p in c.split()) for c in saida]  # "rt": riscado e trocado; "r": só riscado
+
+    def test_o_que_tem_redacao_nova(self):
+        for linhas, esperado in (
+                (["~Art. 1º A.~", "~Art. 1º B. (Redação dada pela Lei nº 2, de 2001)~", "Art. 1º C. (Redação dada pela Lei nº 3, de 2002)"], ["rt", "rt", ""]),
+                # as redações antigas em bloco, antes das novas; o que estava dentro do dispositivo trocado sai com ele
+                (["~I - a;~", "~II - b.~", "I - c;", "II - d."], ["rt", "rt", "", ""]),
+                (["~Art. 5º Caput:~", "~I - a;~", "~a) b;~", "Art. 5º Novo caput."], ["rt", "rt", "rt", ""]),
+                (["~Parágrafo único. A.~", "§ 1º A.", "§ 2º B."], ["rt", "", ""]),
+                (["~Pena - multa.~", "Pena - detenção."], ["rt", ""]),
+                (["~TABELA I~", "Art. 9º X."], ["r", ""]), (["~ANEXO I~", "~Em R$~", "ANEXO I", "Em R$"], ["rt", "rt", "", ""])):
+            with self.subTest(linhas):
+                self.assertEqual(self.classes(*linhas), esperado)
+
+    def test_o_que_foi_revogado_continua_a_vista(self):
+        for linhas, esperado in (
+                (["~Art. 2º A.~ (Revogado pela Lei nº 9, de 2009)", "Art. 3º B."], ["r", ""]), (["~Art. 2º A. (Revogado pela Lei nº 9, de 2009)~", "Art. 2º-A B."], ["r", ""]),
+                (["~III - sem nota;~", "IV - b."], ["r", ""]), (["~I - a;~", "§ 2º B.", "I - c;"], ["r", "", ""]),  # o inciso I que vem depois é do § 2º
+                (["~Art. 30. A.~", "Art. 30 - O Ministério."], ["rt", ""]), (["~Art. 30. A.~", "Art. 30-A. O Ministério."], ["r", ""]),
+                (["~Art. 11A. A.~", "Art. 11-A. B."], ["rt", ""]), (["~Art. 11. A.~", "Art. 11A. B."], ["r", ""]),
+                (["~“Art. 7º A.~", "Art. 7º B."], ["r", ""]),  # o artigo citado de outra lei não é o desta
+                (["~§ 1º A~ (Revogado pela Lei nº 9.455, de 7.4.1997:"], ["r"])):
+            with self.subTest(linhas):
+                self.assertEqual(self.classes(*linhas), esperado)
+
+    def test_rotulo_do_artigo(self):
+        casos = {"Art. 5º A lei": ["5", None], "Art. 5º-A. A lei": ["5", "A"], "Art. 6ºA. As": ["6", "A"], "Art. 7ºA - As": ["7", "A"], "Art. 373A. Ressalvadas": ["373", "A"],
+                 "Art. 3°O presente": ["3", None], "Art. 1o. Fica": ["1", None], "Art. 1.040. A": ["1.040", None], "Artigo 12 - A União": ["12", None]}
+        saida = no_site(["termos", "estrutura do texto"], "process.stdout.write(JSON.stringify(entrada.map(function (t) { var m = ARTIGO.exec(t); return [m[1], m[2] || null]; })));", list(casos))
+        self.assertEqual(dict(zip(casos, saida)), casos)
+
+    def test_a_mudanca_que_caducou_e_o_risco_em_parte(self):
+        for linhas, esperado in (
+                (["~§ 4º A.~ (Revogado pela Medida Provisória nº 1.189, de 2023) Vigência encerrada", "§ 4º A."], ["rt", ""]),
+                (["~Art. 1º-C B. (Incluído pela Medida Provisória nº 1, de 2024)~ Vigência encerrada", "Art. 2º C."], ["rt", ""]),
+                (["~Art. 8º A recuperação~ de créditos. (Redação dada pela Medida Provisória nº 1, de 2025) Vigência encerrada"], ["rt"]),
+                (["Art. 24. A perda do ~pátrio poder~ poder familiar"], [""]), (["Art. 1º A lei. ~(Vide Medida Provisória nº 1, de 2025)~ Vigência encerrada"], [""])):
+            with self.subTest(linhas):
+                self.assertEqual(self.classes(*linhas), esperado)
 
 
 @com_o_site
