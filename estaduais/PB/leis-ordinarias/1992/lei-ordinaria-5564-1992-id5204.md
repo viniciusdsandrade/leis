@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.564, de 03 de fevereiro de 1992
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 Ili GOVERNO DA PARA1BA
 
 LEI N. 0 5.564 , de 03 de fevereiro de 19 92

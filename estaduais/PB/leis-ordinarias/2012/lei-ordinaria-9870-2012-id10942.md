@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 9.870, de 14 de agosto de 2012
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 Certifico par~ os d 'd l E I fO'j '" I b" eVI os fins, Que est& "fi ",cada no DOE lJ,• Nosla D,, ) . I C& 1'?t- . ..10X:;.-:-- :~~~ > f ~" - \_fL&/vt ' ." - ~Q) " - .- .•~~~?'... . ,i ~ • ,p~" '" Gerôncin E-;~:"::-'" - ---;;v;:'C'\ :-7-"7-\_ LeQí51~Cão' d'~ " ~~~: ~~ Rt2yiSlro de AIos .~ . Ivlf do G<:Jvornador • \_ " ••."i .- ....
 
 LEI N° 9.870 , DE 111 DE AGOS'l'O DE 2012 AUTORIA: PODER EXECUTIVO

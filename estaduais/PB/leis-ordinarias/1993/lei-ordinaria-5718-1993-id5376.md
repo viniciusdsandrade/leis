@@ -13,22 +13,30 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.718, de 25 de fevereiro de 1993
 
-- GOVERNO DA PARA ÍBA
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI N. 0 5.718 , de 25 de fevere iro de 19 93
+LEI N.° 5.718 , de 25 de fevereiro de 19 93
 
-Altera dispo sitivo da Lei no 5.645 , de 28 de agosto de 1992, e dá outras provid ências .
+Altera dispositivo da Lei nº 5.645, de 28 de agosto de 1992, e dá outras providências.
 
-O GOVERNADOR DO ESTAD O DA PARA ÍBA: Faço saber que o Poder Legislativo decreta e eu sancio no a seguin te Lei:
+O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 10** - O parág rafo único , do art. 10, da Lei no 5.645 , de 28 de agosto de 1992, passa a vigor ar com a seguin - te redaçã o.
+**Art. 19** - o parágrafo único, do art. 18, da Lei ne 5.645, de 28 de agosto de 1992, passa a vigorar com a seguinte redação.
 
-"Art. 10 - omiss is ••.
+"Art. 1º - omissis...
 
-Parág rafo Onico - A autori zação confe rida pela presen te Lei inclu i poder es para o Poder Execu tivo estipu lar fo~ mas de pagam ento e presta r garan tias, inclus ive vincu lação de suas receit as dentro dos limite s de compr ometim ento legal, podeg do, ainda , ratificar e/ou retificar as garan tias origin ais, bem como sub-ro gar-se nas demai s condiç ões pactua das nos contra tos referi dos no caput deste artigo ".
+Parágrafo Único - A autorização conferida pela presente Lei inclui poderes para o Poder Executivo estipular for mas de pagamento e prestar garantias, inclusive vinculação de suas receitas dentro dos limites de comprometimento legal, poden do, ainda, ratificar e/ou retificar as garantias originais, bem como sub-rogar-se nas demais condições pactuadas nos contratos referidos no caput deste artigo".
 
-**Art. 20** - Esta Lei entra em vigor na data de sua public ação, revoga das as dispo sições em contr ário.
+**Art. 2º** - Esta Lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
 
-PALÃCIO DO GOVERNO DO ESTADO DA PARA!B A, em João Pesso a, 25 de fevere iro de 1993; 1050 da Procla mação da Repúb li ca.
+PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 25 de fevereiro de 1993; 105º da Proclamação da Repúbli ca.
 
-José Soare s Nuto Secre tário das Finan ças CAE/n vs
+2s/8 RONALDO CUNHA LIMA GOVERNADOR José Soares Nuto Secretário das Finanças
+
+CAE/nvs
+
+TAL.
+
+1993 26 02
+
+DE FRADOR

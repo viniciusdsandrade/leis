@@ -13,20 +13,32 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 6.105, de 12 de setembro de 1995
 
-\* ES TA DO DA PARAÍBA
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-~~:to oe 1995
+ESTADO DA PARAÍBA
 
-LEI N" 6. 10 5 , de 12 de
+LEIN° 6.105 , de 12 de setembro de 1995
 
-ca o Reconhece de Utilidade Públi arg ari da Núcleo de Mulheres "M Ma ria Alves" e dá out ras providências.
+Reconhece de Utilidade Pública o Núcleo de Mulheres «Margarida Maria Alves" dá outras providências.
 
-DA PA RA ÍB A: O GO VE RN AD OR DO ES TA DO
+O GOVERNADOR DO ESTADO DA PARAÍBA:
 
-tivo decreta e eu sanciono a Faço saber que o Poder Legisla seguinte Lei:
+Faço saber que o Poder Legislativo decreta e eu sanciono a
 
-Utilidade Pública o Núcleo de Ar t. 1º - Fica reconhecido de , neste arid a Ma ria Alv es" , com sede no municipio de Campina Grande Mulheres "Marg Estado. na data de sua publicação. Ar t. 2º - Est a lei entrará em vigor es em contrário. Ar t. 3º - Revogam-se as disposiçõ
+seguinte Lei:
 
-ES TA DO DA PARAÍBA, em PA LÁ CIO DO GO VE RN O DO República. , 12 de set em bro de 1995; 107" da Proclamação da João Pessoa
+**Art. 1°** - Fica reconhecido de Utilidade Pública o Núcleo de
 
-Publlc11f!1) IJifrri o Ofiici11! D;'::::;Tt. DATA f'.m,\_~ - roq / \_::!S- ···;.abi.nele Civi: do Govem.adc.1
+Mulheres "Margarida Maria Alves", com sede no município de Campina Grande, neste Estado.
+
+**Art. 2°** - Esta lei entrará em vigor na data de sua publicação.
+
+**Art. 3°** - Revogam-se as disposições em contrário.
+
+PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em
+
+João Pessoa, 12 de setembro de 1995; 107° da Proclamação da República.
+
+Publicado Diário Oficial
+
+DESTA DATA 13 09/95 H'TA.\_ Fabinele Civil do Governador

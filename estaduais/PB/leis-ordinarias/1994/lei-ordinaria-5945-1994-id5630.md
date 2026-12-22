@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.945, de 22 de junho de 1994
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 lt GOVERNO DA P ARA1BA
 
 LEI N. 0 5. 945 . de 22 de junho de 19 94 Denomina de OTÃVIO MONTEIRO FALCÃO a PB 025 que liga a BR 230 à cidade de Lucena, neste Estado e dá outras providências.

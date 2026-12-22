@@ -13,40 +13,58 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 9.898, de 05 de outubro de 2012
 
-LEIN° 9.898 ,DE o':> DE OUTUBRO DE 2012 AlITORIA: DEPUTADO ASSIS Ql 'INTANS
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Disp('.e sobre a publicidade de atos, programas, obl'as, serviços e campanhas de pessoas jurídicas do Estado da Paraíba.
+Certifico, para os desides fins, que esta
 
-O GOVERNADOR DO ESTADO DA PARAÍHA:
+LEI foi publicada no DOE, Nesta Data, 071 10 12012 Vira súciató Gerência Exacutida un fogisito de Ates e Legislação da Casa Civil do Governador
+
+ESTADO DA PARAÍBA
+
+LEI N° 9.898 , DE OS DE OUTUBRO DE 2012
+
+AUTORIA: DEPUTADO ASSIS QUINTANS
+
+Dispõe sobre a publicidade de atos, programas, obras, serviços campanhas de pessoas jurídicas do Estado da Paraíba.
+
+O GOVERNADOR DO ESTADO DA PARAÍBA:
 
 Faço saber que n Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 10** Esta Lei dispõe sobre a publicidade de atos, programas, obras, serviços e campanhas do Estado da Paraíba.
+**Art. 1°** Esta Lei dispõe sobre a publicidade de atos, programas, obras, serviços e campanhas do Estado da Paraíba.
 
-Art. 2" A publicidade de atos, programas, obras, serviços e campanhas de pessoas jundicas de direito público dcverá tcr caráter educativo, informativo ou de orientação social, observadas as seg.uintes diretrizes:
+**Art. 2º** A publicidade de atos, programas, obras, serviços e campanhas de pessoas juridicas de direito público deverá ter caráter educativo, informativo ou de orientação social, observadas as seguintes diretrizes:
 
-I - impessoalidad e; 11- prcvalência do in teresse público;
+I-impessoalidade;
 
-III - economicidnde;
+II - prevalência do interesse público;
 
-IV - moralidade ; e
+III - economicidade;
+
+IV - moralidade; e
 
 V - eficiência.
 
-AI't. 3" É vedada a publicidade, direta ou subliminar, de caráter político-partidário e autoprornocional.
+**Art. 3°** É vedada a publicidade, direta ou subliminar, de caráter político-partidário e autopromocional.
 
-]>arágl'afo único. Está compreendida na vedação do CCI/ >tIt a menção dc nomes, símbolos ou imagens c slogans, que caracterizem promoção pessoal de aF-ente público, 0t)ajização social ou pn rtido político. V( r
+**Parágrafo único.** Está compreendida na vedação do caput a menção de nomes, símbolos ou imagens e slogans, que
 
-AI-t. 4° No, casos de publicidade voltada à orientação social, as infomlações prestadas deverão ser veiculadas de forma suficientemente clara e preci sa, a fim de que o cidadão possa instruir-se acerca do exercício de SI:US direitos ou cumprimento de seus deveres.
+sarie alteramesa pescal de aponta pablo, organisto social cu partido político.
 
-AI-t. 5° Do total de recursos despendidos com despesas relativas à publicidade, na larma do art. 37,§ 1°, da Constituição, pelo menos 20% (vinte por cento) deverão ser reservados a campanhas ed ucativas.
+Durant
 
-Art\_ 6° Esta Lei entra em vigor na data de sua publicação.
+ESTADO DA PARAÍBA
 
-PALÁCIO DO GOVERNO DO ESTADO DA
+**Art. 4°** Nos casos de publicidade voltada à orientação social, as informações prestadas deverão ser veiculadas de forma suficientemente clara e precisa, a fim de que o cidadão possa instruir-se acerca do exercício de seus direitos ou cumprimento de seus deveres.
 
-d, PARAÍBA, em João Pessoa, 05 de outubro
+**Art. 5º** Do total de recursos despendidos com despesas relativas à publicidade, na forma do art. 37,8 1°, da Constituição, pelo menos 20% (vinte por cento) deverão ser reservados a campanhas educativas.
 
-P"d,m,," Rn~ Q~) , de 2012; 1240 da
+**Art. 6°** Esta Lei entra em vigor na data de sua publicação.
 
-RICARDO VlElRA COUTINHO Govrrnador
+PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 05 de outubro , de 2012; 124° da Proclamação da República.
+
+card Cati
+
+RICARDO VIEIRA COUTINHO
+
+Governador

@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 130, de 14 de maio de 2015
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 ESTADO DA PARAÍBA
 
 LEI COMPLEMENTAR N° 130 DE 1~ DE ~ A- IV DE 2015. AUTORIA: PODER JUDICIÁRIO

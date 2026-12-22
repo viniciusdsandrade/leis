@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 3.156, de 31 de março de 1964
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 GOVIitRNO OA PARAIBA
 
 LEI N.' 3.156 ,de 31 de março de 19 64

@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.134, de 26 de dezembro de 2006
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 PUBLICADO NO DIARIO OFICfAl NEST:\ OATA
 
 ~ZJ;.u./ Á i . J .t2~- EM: .. Casa C;·~il do Governador

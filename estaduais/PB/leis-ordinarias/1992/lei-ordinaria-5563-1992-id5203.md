@@ -13,35 +13,40 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.563, de 31 de janeiro de 1992
 
-GOVÊ RNO DA PARAIBA
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI N.º 5.563 , de 31 de janeir o de 1992
+LEI N.° 5.563 , de 31 de janeiro de 1992
 
-Dá nova redaçã o a Lei nQ 5.359 , de 16 de janeir o de 1991, que dispõe sobre o Conse lho Estad ual de Defes a dos Direi - tos da Crianç a e do Adole scente e dá outras provid ências .
+Dá nova redação a Lei ne 5.359, de 16 de janeiro de 1991, que dispõe sobre o conselho Estadual de Defesa dos Direitos da Criança e do Adolescente e dá outras providências.
 
-O GOVE RNAD OR DO ESTAD O DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanc10no a seguinte Lei:
+O GOVERNADOR DO ESTADO DA PARAÍBA: faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-Art. lQ - O Conse lho Estad ual de Defesa dos Direi tos da Crianç a e do Adole scente - CEDCA, se const itui, nos termo s do
+**Art. 1º** - 0 Conselho Estadual de Defesa dos Direitos
 
-art. 248 da Const ituiçã o do Estado da Paraíb a, no órgão norma tivo, delib erativ o, contro lador e fiscal izado r das ações e políti cas de atendi mento à infân cia e à adole scênc ia.
+| da Criança e do Adolescente - CEDCA, se constitui, nos termos | do |
+|---|---|
+| art. 248 da Constituição do Estado da Paraíba, no órgão normativo, |  |
+| deliberativo, controlador e fiscalizador das ações e políticas | de |
+| atendimento à infância e à adolescência. |  |
+| § 18 - Este Conselho integra o conjunto de | atribui- |
+| ções da Governadoria do Estado. |  |
+| $ 29 - 0 Chefe do Poder Executivo poderá delegar | a |
 
-lQ - Este Conse lho integr a o conju nto de § atribu i- çÕes da Gover nadori a do Estado .
+órgão executivo de sua escolha o suporte técnico-administrativo-financeiro necessário ao funcionamento do CEDCA.
 
-2Q - O Chefe do Poder Execu tivo poderá deleg ar § a órgão execu tivo de sua escolh a o supor te técnic o-adm inistr ativo- fi- nance iro neces sário ao funcio namen to do CEDCA.
+**Art. 2º** - Compete ao CEDCA:
 
-Art. 2Q - Compe te ao CEDCA:
+I - formular a política estadual de atendimento, promoção e defesa dos direitos da criança e do adolescente, de conformidade com os preceitos estabelecidos na Constituição Federal, na Carta Estadual e no Estatuto da Criança e do Adolescente;
 
-I - formu lar a políti ca estadu al de atendi mento , promoçao e defesa dos direit os da crianç a e do adole scente , de confo r- midad e com os prece itos estabe lecido s na Const ituiçã o Feder al, na Carta Estad ual e no Estatu to da Crianç a e do Adole scente ;
+II - exercer a coordenação, controle e fiscalização dessa política;
 
-II - exerc er a coorde nação , contro le e fiscal izaçã o dessa políti ca;
+CAE/nvs casina. al MALICADO NO D. OFICIAL
 
-CAE/n vs
-
-IUil..ldADO NO D. OFICIAL DESTA DATA t . Q1 í. C {/ I l'~ e.&llNP.TE CI v'II. DO GOVllllNADOI.
+DESTA DATA -0 02/1942 DANNETE CIVIL DO GOVERNADOR
 
 -2-
 
-III - acompanhar a elaboração e a execuçao da proposta orçamentária do Governo do Estado, indicando modificações necessárias à consecução da política formulada para a promoção dos Direitos da Criança e do Adolescente;
+III - acompanhar a elaboração e a execução da proposta orçamentária do Governo do Estado, indicando modificações necessárias à consecução da política formulada para a promoção dos Direitos da Criança e do Adolescente;
 
 IV - apoiar os Conselhos Municipais dos Direitos da Criança e do Adolescente, os órgãos estaduais, municipais e entidades não-governamentais para tornar efetivos os princípios, as diretrizes e os direitos estabelecidos no Estatuto da Criança e do Adolescente;
 
@@ -49,49 +54,49 @@ V - apoiar a promoção de campanhas educativas sobre os Direitos da Criança e 
 
 VI - dispor, em seu Regimento Interno, sobre o cadastro das entidades da sociedade civil e movimentos populares que tenham por objetivo a promoção, o atendimento e a defesa dos Direitos da Criança e do Adolescente;
 
-VII - gerir o fundo de que trata o artigo 60 desta Lei, fixando os critérios para sua utilização a serem aprovados através de Decretos do Chefe do Poder Executivo, bem corno, exer cer rigorosamente a fiscalização sobre a aplicação dos recursos de que trata o artigo 248 da Constituição Estadual, além de todos os outros que lhe forem destinados, observando as diretrizes estabelecidas no sobredito dispositivo constitucional;
+VII - gerir o fundo de que trata o artigo 6º desta Lei, fixando os critérios para sua utilização a serem aprovados através de Decretos do Chefe do Poder Executivo, bem como, exer cer rigorosamente a fiscalização sobre a aplicação dos recursos de que trata o artigo 248 da Constituição Estadual, além de todos os outros que lhe forem destinados, observando as diretrizes estabelecidas no sobredito dispositivo constitucional;
 
 VIII - elaborar o seu Regimento Interno, a ser aprovado pelo voto de, no mínimo, dois terços de seus membros, nele de finindo a forma de indicação de seu Presidente e o "quorum" necessário para a aprovação de suas Resoluções.
 
-IX - receber, apreciar e pronunciar-se sobre denúncias e todas as formas de negligência, omissão, excludência, exploração, violência, crueldade e opressão de que forem vítimas as crianças e os adolescentes.
+IX - receber, apreciar e pronunciar-se sobre denúncias e todas as formas de negligência, omissão, excludência, exploração, violência, crueldade e opressão de que forem vitimas as crianças e os adolescentes.
 
-**Art. 30** - O CEDCA será composto por 16 (dezesseis) membros com mandato bienal, admitindo-se a recondução, p um período subsequente.
+**Art. 3º** - O CEDCA será composto por 16 (dezesseis) membros com mandato bienal, admitindo-se a recondução, para uM período subsequente.
 
 -3-
 
-I - um represent ante do Poder Judiciário ;
+I - um representante do Poder Judiciário;
 
-II - um represent ante do Ministéri o Público;
+II - um representante do Ministério Público;
 
-III - um represent ante da Procurado ria da Defensori a Pública;
+III - um representante da Procuradoria da Defensoria Pública;
 
-IV - um represent ante da Secretari a do Trabalho e Ação Social;
+IV - um representante da Secretaria do Trabalho e Ação Social;
 
-V - um represent ante da Secretari a da Cidadania e Justiça;
+V - um representante da Secretaria da Cidadania e Justiça;
 
-VI - um represent ante da Fundação do Bem-Estar do Me nor "Alice de Almeida" - FEBEMAA;
+VI - um representante da Fundação do Bem-Estar do Me nor "Alice de Almeida" - FEBEMAA;
 
-VII - um represent ante da Secretari a da Educação e Cultura;
+VII - um representante da Secretaria da Educação e Cultura;
 
-VIII - um represent ante da Seccional da Ordem dos Advogados do Brasil;
+VIII - um representante da Seccional da Ordem dos Advogados do Brasil;
 
-IX - sete represent antes de entidades nao governamentais, que tenham por finalidade a defesa da criança e do ado-
+IX - sete representantes de entidades não governamentais, que tenham por finalidade a defesa da criança e do adolescente, e em funcionamento a pelo menos 01 (um) ano;
 
-lescente, e em funcionam ento a pelo menos 01 (um) ano;
+X - um representante indicado, pela Comissão de Defesa da Cidadania, da Criança e do Adolescente, da Assembléia Legislativa.
 
-X - um represent ante indicado, pela Comissão de Defesa da Cidadania , da Criança e do Adolescen te, da Assembléi a Legislativ a.
+S18 - VEIA DO.
 
-§ lQ - V E T A D O.
+**§ 28** - Os membros do Conselho e seus respectivos suplentes serão nomeados por ato governamental.
 
-2Q - os membros do Conselho e seus § respectivo s suplentes serão nomeados por ato govername ntal.
+**Art. 4º** - O Governador do Estado nomeará por indicação do Conselho, o seu Presidente, que também será destituído por ato do Poder Executivo.
 
-Art. 4Q - O Governado r do Estado nomeará por indicação do Conselho, o seu President e, que também será destituído por ato do Poder Executivo .
+**Art. 5º** - As funções dos membros do CEDCA não serão remunerados mas seu exercício será considerado serviço público relevante.
 
-Art. SQ - As funções dos membros do CEDCA não serão remunerad os mas seu exercício será considerad o serviço público relevante .
+**Art. 6º** - Fica instituído o Fundo Estadual da Crian ça e do Adolescente - FUNDESC - destinado a alocar recursos para investimentos na área de promoção da Criança e do Adolescente.
 
-Art. 6Q - Fica instituído o Fundo Estadual da Crian ça e do Adolescen te - FUNDESC - destinado a alocar recursos para investime ntos na área de promoção da Criança e do Adolesc e.
+-4-
 
--4- Parágrafo Onico - O Fundo de que trata este artigo será constituído das seguintes receitas:
+Parágrafo Único - O Fundo de que trata este artigo será constituído das seguintes receitas:
 
 I - doações feitas por contribuintes do Imposto de Renda, nos termos do artigo 260, da Lei Federal 8.069, de 13.07. 90, com a redação que lhe foi dada pela Lei 8.242, de 12.10.91;
 
@@ -103,56 +108,68 @@ IV - o resultado de aplicações no mercado financeiro, observada a legislação
 
 V - outros recursos que lhe forem destinados.
 
-Parágrafo Onico - O Regulamento do FUNDESC elaborado pela CEDCA e aprovado pela maioria absoluta de seus membros, será baixado por decreto do Chefe do Poder Executivo.
+Parágrafo Unico - O Regulamento do FUNDESC elaborado pela CEDCA e aprovado pela maioria absoluta de seus membros, será baixado por decreto do Chefe do Poder Executivo.
 
-Art. 7Q - O CEDCA prestará contas de sua gestão administrativo-financeira, junto ao Tribunal de Contas do Estado, na forma da legislação em vigor.
+**Art. 7º** - O CEDCA prestará contas de sua gestão administrativo-financeira, junto ao Tribunal de Contas do Estado, na forma da legislação em vigor.
 
-Art. 8Q - O Regimento Interno do CEDCA disporá sobre sua estrutura organizacional básica.
+**Art. 8º** - O Regimento Interno do CEDCA disporá sobre sua estrutura organizacional básica.
 
-Parágrafo Onico - O CEDCA poderá requisitar da Administração Estadual os servidores indispensáveis ao seu funcionamento.
+Parágrafo Único - O CEDCA poderá requisitar da Administração Estadual os servidores indispensáveis ao seu funcionamento.
 
-Art. 9Q - A instalação do CEDCA dar-se-á no prazo de 60 (sessenta) dias da publicação desta Lei.
+**Art. 9º** - A instalação do CEDCA dar-se-á no prazo de 60 (sessenta) dias da publicação desta Lei.
 
-**Art. 10** - O CEDCA aprovara o seu Regimento Interno, no prazo de 30 (trinta) dias, a partir da data de sua instalação.
+**Art. 10** - O CEDCA aprovará o seu Regimento Interno, no prazo de 30 (trinta) dias, a partir da data de sua instalação.
 
-**Art. 11** - Fica assegurado o livre acesso a órgãos governamentais, dos membros do Conselho ou de qualquer pessoa por ele devidamente credenciado, com fim de inspecionar delegacias, presidies, entidades de internação, entidades rigo e
+**Art. 11** - Fica assegurado o livre acesso a órgãos governamentais, dos membros do Conselho ou de qualquer pessoa por ele devidamente credenciado, com fim de inspecionar delegacias, presidios, entidades de internação, entidades de abrigo e
 
--5- demais estabele cimento s onde possam encontr ar-se crianças e adolescente s.
+-5-
 
-**Art. 12** - Para atender às despesas de execução da presente lei, fica aberto o crédito especia l de Cr$ 2.000.00 0,00 (dois milhões de cruzeiro s), consigna dos ao orçamen to do Gabinete Civil do Governa dor.
+demais estabelecimentos onde possam encontrar-se crianças e adolescentes.
 
-**Art. 13** - Esta Lei entra em vigor na data de sua publicação , revogada a Lei 5.359, de 16 de janeiro de 1991 e demais disposiç ões em contrár io.
+**Art. 12** - Para atender às despesas de execução da presente lei, fica aberto o crédito especial de Cr$ 2.000.000,00 (dois milhões de cruzeiros), consignados ao orçamento do Gabinete Civil do Governador.
 
-PALÃCIO DO GOVERNO DO ESTADO DA PARA!BA, em João Pe~ soa, 31 de janeiro de 1992; 104Q da Proclam ação da Repúbli ca.
+**Art. 13** - Esta Lei entra em vigor na data de sua publicação, revogada a Lei 5.359, de 16 de janeiro de 1991 e demais disposições em contrário.
 
-~ALDO GOVE :,~~ AD;:o o!\
+PALÁCIO DO GOVERNO DO ESTADO DA PARAIBA, em João Pes soa, 31 janeiro de 1992; 104º da Proclamação da República.
 
-ESTADO DA PARAIBA GABINETE DO GOVERNADOR
+GOVERNADOR
 
-V E TO P A R C I A L
+ESTADO DA PARAÍBA GABINETE DO GOVERNADOR
 
-Valho-me da faculdade que me concede o art. 86, inciso V, da Constituição Estadual para vetar o Projeto de Lei no 01/92, que dispõe sobre o Conselho de Defesa dos Direitos da Criança e do Adolescente, pelas razões a seguir expostas.
+VEIO PARCIAL
 
-A neqativa de sanção recai sobre o parágrafo lO, do art. 30, do Projeto, dispositivo que resultou de emenda a pro vada pelo Poder Legislativo, do seguinte teor:
+Valho-me da faculdade que me concede o art. 86, inciso V, da Constituição Estadual para vetar o Projeto de Lei ne 01/92, que dispõe sobre o Conselho de Defesa dos Direitos da Criança e do Adolescente, pelas razões a seguir expostas.
+
+A negativa de sanção recai sobre o parágrafo 19, do art. 39, do Projeto, dispositivo que resultou de emenda apro vada pelo poder Legislativo, do seguinte teor:
 
 "Os sete representantes previstos no inciso IX deste artigo serão escolhidos e indicados em reunião das entidades e movimentos não governamentais de defesa dos direitos da criança e do adolescente, na qual, cada entidade ou movimento terá direito a 01 (um) voto."
 
-Ao dispor que a escolha dos representantes das entidades não governamentais para integrarem o Conselho se fará obrigatoriamente em reunião em que cada uma delas terá um voto, o Projeto contraria o direito que deve ser assegurado a essas entidades de poderem escolher livremente seus representantes junto ao Colegiado.
+Ao dispor que a escolha dos representantes das entidades não governamentais para integrarem o Conselho se fará obrigatoriamente em reunião em que cada uma delas terá um voto, Projeto contraria o direito que deve ser assegurado a essas entidades de poderem escolher livremente seus representantes junto ao Colegiado.
 
 Realmente, o critério estabelecido no parágrafo vetado impede que cada entidade ou movimento escolha, no âmbito da associação, o nome de seu representante, já que a representação de tais entidades seria constituída de pessoas escolhidas numa reunião externa (espécie de assembléia) onde cada organização não governamental teria apenas um voto.
 
-ESTADO DA PARAIBA GABINETE DO GOV ERNA DOR -2- VETO PARCIAL
+ESTADO DA PARAÍBA GABINETE DO GOVERNADOR -2- VETO PARCIAL
 
-Esse proc esso perm ite a form ação de grup os com maio ria ocas iona l capa z de impo r cand idato s inac eitáv eis à facçã o mino ritár ia outo rgan do aos elei tos um mand ato sem a ne cess ária legit imid ade.
+Esse processo permite a formação de grupos
 
-Embo ra se poss a aleg ar que, na hipó tese trata r-se -ia de fato comum , inere nte às disp utas deci dida s pelo voto , tal proc esso viol a a auton omia dos órgã os não govern~ ment ais, cerce ando seu dire ito sobe rano de indi car, livre men te, um repr esen tante junto ao Cons elho, impe dindo que se alcan ce, de forma trans pare nte e legit ima, a parid ade entre os seto. res públ ico e priva do, prec oniz ada pelo art. 248, § 2Q, da Cons ti - tuiçã o Esta dual .
+com maioria ocasional capaz de impor candidatos inaceitáveis à facção minoritária outorgando aos eleitos um mandato sem a ne cessária legitimidade.
 
-Esta s as razo es que me levam a veta r o disposi tivo , acim a, refe rido e o faço com funda ment o no art. 65,p~ rágra fo lQ, da Cons titui ção do Esta do, por cons iderá -lo cont rá- rio ao inter esse públ ico.
+Embora se possa alegar que, na hipótese
 
-Rem eta-s e a Asse mblé ia Legi slati va para os fins cons tituc iona is prev istos .
+tratar-se-ia de fato comum, inerente às disputas decididas pelo voto, tal processo viola a autonomia dos órgãos não governa mentais, cerceando seu direito soberano de indicar, livremente, um representante junto ao Conselho, impedindo que se alcance, de forma transparente e legítima, a paridade entre os setores público e privado, preconizada pelo art. 248, § 29, da Consti - tuição Estadual.
 
-PALÃCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pess oa, 31 de jane iro de 19921 104Q da Proc lama ção da Rep~ blic a.
+Estas as razões que me levam a vetar o dis-
 
-~, ~~ALDO 1 CU HA LI { / Gove r ador
+positivo, acima, referido e o faço com fundamento no art. 65, pa rágrafo 19, da Constituição do Estado, por considerá-lo contrário ao interesse público.
 
-JSJ/C Q.
+Remeta-se a Assembléia Legislativa para os
+
+fins constitucionais previstos.
+
+PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em
+
+João Pessoa, 31 de janeiro de 1992; 104° da Proclamação da Repú blica.
+
+Governador
+
+JSJ/CQ.

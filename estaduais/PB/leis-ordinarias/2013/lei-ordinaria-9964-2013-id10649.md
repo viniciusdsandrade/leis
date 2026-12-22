@@ -13,24 +13,32 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 9.964, de 20 de fevereiro de 2013
 
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
+
+Certifico, para os devidos fina, que esta L. El Tol publicada no COE Nesta Da, 21 202/13 Lera Lúcisava
+
+e Legislação da Casa Cral do Cevemo.
+
 ESTADO DA PARAÍBA
 
-LEl N° 9.964 , DE 20 DE fevereiro DE 2013 AUTORIA: MESA DIRETORA DA ASSEMBLEIA LEGISLATIVA
+LEI N° 9.964 , DE DE fevereiro DE 2013
 
-neajusta os Vencimentos dos servidores ativos e inativos do Poder Legislativo, e dá outras providências.
+AUTORIA: MESA DIRETORA DA ASSEMBLEIA LEGISLATIVA
+
+Reajusta os Vencimentos dos servidores ativos e inativos do Poder Legislativo, e dá outras providências.
 
 O GOVERNADOR DO ESTADO DA PARAÍBA:
 
-Faço saber que o Poder Legislativo decreta e cu sanciono a seguinte Lei:
+Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 1°** Ficam reajustadas em 7% (sete por cento) as tabelas de vencimento constantes do Anexo V da Lei nO R.On, del6 ele agosto de 2006, cOITigida anteriormenle pelo Art. 10 da Lei nO 9.457, de 06 ele outubro de 2011, bem como a tabc la dos anexos I e 11 da Lei n" 9.1 J 9, ele 13 de maio de 2010.
+**Art. 1°** Ficam reajustadas em 7% (sete por cento) as tabelas de vencimento constantes do Anexo V da Lei n° 8.072, de 16 de agosto de 2006, corrigida anteriormente pelo Art. 1° da Lei n° 9.457, de 06 de outubro de 2011, bem como a tabela dos anexos 1 e II da Lei n° 9.119, de 13 de maio de 2010.
 
-**Art. 2°** Os efeit'Js desta Lei são retroativos a 10 ele fevereiro de 20"13 e extensivos aos apo ~ entados e pensionistas.
+**Art. 2°** Os efeitos desta Lei são retroativos a 1° de fevereiro de 2013 e extensivos aos aposentados e pensionistas.
 
-**Art. 30** Esta l.ei entra em vigor na data ela sua publicação.
+**Art. 3°** Esta Lei entra em vigor na data da sua publicação.
 
-PALÁCIO DO GOVERNO DO ESTADO DA
+PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 20 de fevereiro , de 2013; 125° da Proclamação da República.
 
-PARAÍBA, em João Pessoa, 20 de fever e iro ' ele 2013 ; 125 da Proclamação ela Rcíri)ca. \_ /' \
+icar RICARDO VIEIRA COUTINHO
 
-\ é Zfo~JL Q,.\_[J, / . ruCARDO VLEIRA cou"TINl-ÍO''-·- Goverll ador
+Governador

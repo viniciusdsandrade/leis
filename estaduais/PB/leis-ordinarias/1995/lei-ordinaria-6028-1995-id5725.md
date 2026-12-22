@@ -13,48 +13,56 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 6.028, de 24 de fevereiro de 1995
 
-GOVÊ RNO DA PARAIBA
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI N.º 6.028 , de 24 de fevere iro de 1995
+LEI N.° 6.028 , de 24 de fevereiro de 1995
 
-REAJUSTA VENCIMENTOS, SOLDOS, PROVENTOS E PENSÕES DOS SERVIDORES C! VIS E MILITARES DO PODER EXECUTIVO, E DÃ OUTRAS PROVID~NCIAS.
+REAJUSTA VENCIMENTOS, SOLDOS, PROVENTOS E PENSÕES DOS SERVIDORES CI VIS E MILITARES DO PODER EXECUTIVO, E DÁ OUTRAS PROVIDENCIAS.
 
-O GOVE RNAD OR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanctono a seguinte lei:
+O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-Art. lQ - São reaju stado s em 22,07 % (vint e e dois intei ros e sete centé simo por cento ), a parti r de lQ de janei ro de 1995, os valor es dos venci mento s dos cargo s efeti vos e comi ssion a- dos e dos soldo s dos polic iais- milit ares do Poder Exec utivo , vigen - tes em dezem bro de 1994, deduz ida deste índic e a antec ipaçã o conce - dida na forma da Lei nQ 5.971 de 25 de novem bro de 1994.
+**Art. 1º** - São reajustados em 22,07 8 (vinte e dois inteiros e sete centésimo por cento), a partir de 1º de janeiro de 1995, os valores dos vencimentos dos cargos efetivos e comissionados e dos soldos dos policiais-militares do Poder Executivo, vigentes em dezembro de 1994, deduzida deste índice a antecipação concedida na forma da Lei n° 5.971 de 25 de novembro de 1994.
 
-lQ - O reaju ste de que trata este artig o § será pago da segui nte forma :
+**§ 1°** - O reajuste de que trata este artigo será pago da seguinte forma:
 
-I - O valor integ ral, corre spond ente a 9,12 % (nove intei ros e doze centé simos por cento ), a parti r do mês de fever eiro;
+I - O valor integral, correspondente a 9,12 8
 
-II - O valor reman escen te do mês de janei ro, em duas parce las iguai s nos meses de fever eiro e março .
+(nove inteiros e doze centésimos por cento), a partir do mês fevereiro;
 
-2Q - A aplic ação do reaju ste estab eleci do nesta §
+II - O valor remanescente do mês de janeiro, em
 
-lei extin gue a parce la a que se refer e § lQ do art.lQ , da Lei 5.971 , de 25 de novem bro de 1994.
+duas parcelas iguais nos meses de fevereiro e março.
 
-CAE/ vls
+$ 28 - A aplicação do reajuste estabelecido nesta
 
-IU"JCAOO NO D. OFICIAL : DP<iTA DATA j Dm\_:!.. 5\_ . oç). . ,\_/ 1,9 '3 ~TE C'' ví.L D~; ~07:'!ltNADOI. ' ............... ~---- .... \_\_\_\_ i
+lei extingue a parcela a •que se refere § 1º do art.19, da Lei 5.971, de 25 de novembro de 1994.
 
-\* Fl.02
+CAE/v1s MELICADO NO D. OFICIAL
 
-GOVE RNO DO ESTADO DA PARAISA
+DESTA DATA des 25 02/1095 QUENETE CIVIL DO COVERNADOR,
 
-**Art. 20** - o reajus te de que trata esta lei e aplica -se aos prove ntos de apose ntado ria e reform a e pensõ es, aos demai s cargos e funçõe s do Poder Execu tivo.
+F1.02
 
-**Art. 30** - O dispo sto nesta lei estend e-se funda aos servid ores das autarq uias, órgão s de regime espec ial e ções.
+GOVERNO DO ESTADO DA PARAIBA
 
-**Art. 40** - As despe sas decor rentes desta Poder
+**Art. 2º** - O reajuste de que trata esta lei aplica-se aos proventos de aposentadoria e reforma e pensões, e aos demais cargos e funções do Poder Executivo.
 
-lei correr ao à conta de recurs os orçam entári os própr ios do Execu tivo.
+**Art. 3º** - O disposto nesta lei estende-se aos servidores das autarquias, órgãos de regime especial e funda ções.
 
-**Art. 50** - Esta lei entra em vigor na data
+**Art. 4º** - As despesas decorrentes desta
 
-de sua public ação.
+lei correrão à conta de recursos orçamentários próprios do poder Executivo.
 
-**Art. 60** - Revog am-se as dispo sições em
+**Art. 5º** - Esta lei entra em vigor na data
 
-contr ário.
+de sua publicação.
 
-PALÃCIO DO GOVERNO DO ESTADO DA PARA!BA, Re- João Pesso a, 24 de fevere iro de 1995; 1070 da Procla mação da públic a.
+**Art. 6º** - Revogam-se as disposições em
+
+contrário.
+
+PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA,
+
+João Pessoa, 24 de fevereiro de 1995; 1078 da Proclamação da República.
+
+GOVERNADOR EM EXERCICA

@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.301, de 22 de agosto de 2007
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 (. \_... ' :':'~'" pare os devidos fins, que c;s("
 
 LEi f.::i pUbiiC!íd<l no DOE, nesta Data :23 I f. \_..J..e L Ger~~ciQ EX€:cutivE de Rc:g it, ~ ro C~ Atos e t ~'<:!~"''''; :da <;~3 Civii do Ga',/ernador

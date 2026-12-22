@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 9.323, de 10 de janeiro de 2011
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 ESTADO DA PARAÍBA ASSEMBLÉIA LEGISLATIVA Casa de Epitácio Pessoa
 
 LEI N" 9.323, DE 10 DE JANELRO DE 2011 AUTORIA: DEPUTADO ROMERO RODRIGUES

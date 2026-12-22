@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 9.782, de 08 de junho de 2012
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 Certifico. para os devld06 fins, que R" !';
 
 LEI foi publicada no DOi: ". oqJ. O ~ r '§..ofJ.. Nesta Q~"" j. \_~ .. ~ ...~.,\.\_. \_\_\_\_\_ ,.,- ( " .'=-:..\...\_ À ' v I"" \_\_~ ~\_l.. ~ , ~ .•... C-\.• \_ Gerêncfa EX9cu th::i rJ e RBglt;~i'tJ ''\::: ,. . \ C!:~ ,', Legl8la~o da C9"~ Civil do Co"', nad:;,

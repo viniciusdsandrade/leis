@@ -13,74 +13,58 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 3.098, de 07 de novembro de 1963
 
-GOV JlRNO DA PARAfuA
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI N9 3.098 de 7 de novembro de 1963.
+1725 GOVERNO DA PARAÍBA
 
-Cria o munic{ pio de são José de Caiana e dá outras providências .
+LEI Nº 3.098 de 7 de novembro de 1963.
 
-o Governador do Estado da Parafba, Faço s a ber que o Poder Legislativo decreta e eu proml!
+Cria o municí
+
+pio de São José de Caiana e dá outras providências.
+
+O Governador do Estado da Paraíba, Faço saber que o Poder Legislativo decreta e eu promul
 
 go a seguinte Lei:
 
-Art . 19 - Fica criaao o município de São José de Cai -
+**Art. 1°** - Fica criado o município de São José de Cai -
 
-ana, tendo por sede a atual vila de São José , que fica elevada à categoria de
+ana, tendo por sede a atual vila de São José, que fica elevada à categoria de cidade.
 
-cidade .
+**Art. 2º** - O município de São José de Caiana fica cons\_
 
-**Art. 29** - O município de São José de Caiana fica con~
+tituido do território do distrito do mesmo nome com os limites atualmente em vigor.
 
-tituido do território do distrito do mesmo nome com os limites atualmente en
+**Art. 3º** - As eleições para Prefeito, Vice-Prefeito e
 
-vigor.
+Vereadores municpais, realizar-se-ão em data designada pelo Tribunal Regio nal Eleitoral, de conformidade com a legislação em vigor.
 
-**Art. 39** - As eleiçõ e s para Prefeito, Vice-Prefeito e
+**Parágrafo único** - Será de sete (7) o número de verea-
 
-Vereadores muni~ais, realizar-se-ão em data designada pelo Tribunal Regi~
+dores do município.
 
-nal Eleitoral, de conformidade com a legislação em vigor.
+**Art. 4°** -. É criado o Comissariado de Polícia do muni
 
-**Parágrafo único** - Será de sete (7) o núrrtero de verea-
+cípio de São José de Caiana, com os respectivos Suplentes, extinto o Subco - missariado de Polícia do Distrito de São José.
 
-dores do munic{pio .
+**Art. 5°** - É criada no município de São José de Caiana uma Coletoria Estadual de 4a. Classe com os cargos necessários ao seu funcio namento, de conformidade com a lei em vigor.
 
-**Art. 49** - . É criado o Comissariado de PolÍcia do muni
+**Art. 6°** - Para ocorrer às despesas decorrentes da pre -
 
-cípio de São José de Caiana, com os respectivos Suplentes, extinto o Subco
+sente Lei, fica o Poder Executivo autorizado a abrir um crédito especial de Cr$ 500. 000, 00 (quinhentos mil cruzeiros).
 
-missariado de Polícia do Distrito de São José.
-
-**Art. 59** - É criada no munic{pio de São José de Caiana
-
-uma Coletoria Estadual de 4a. Classe com os cargos necessários ao seu funci~
-
-namento, de conformidade com a lei em vigor.
-
-Art. 61' - Para ocorrer às despesas decorrentes da pre -
-
-sente Lei, fica o Poder Executivo autorizado a abrir um credito especial de
-
-Cr$ 500.000,00 (quinhentos mil cruzeiros).
-
-**Art. 79** - A instalação do município dar-se-á com a po~
+**Art. 7º** - A instalação do município dar-se-á com a pos
 
 se dos eleitos Prefeito, Vice-Prefeito e Vereadores.
 
-Art. 81? - Esta Lei entrará em vigor a partir da publica -
+**Art. 8º** - Esta Lei entrará em vigor a partir da publica -
 
-çao, revogadas as disposições em contrário.
+ção, revogadas as disposições em contrário.
 
-Palácio do Govêrno do Estado da ParaÍba, em João Pessoa,
+Palácio do Govêrno do Estado da Paraíba, em João Pessoa,
 
 7 de novembro de 1963; 759 da Proclamação da República.
 
-.. \_-; . r;---) '-'-// ~\_ \_. \_ . \_ \_ u • • .- . ' \
+apol [ PUBLICADO NO D. OFICIAL
 
-. ..\_ /~~~~::-:::::- - ••
-
-----r-/-/----l-'-\_==~.=----) I /7
-
-· ... . . --- ---. -- - -. ~ . -
-
-. PUGL!CADO NO D. OFICI/\ L DESTA DMA Em2L, J'11 I 1~C . Z
+DESTA DATA Em 8 JA / 172

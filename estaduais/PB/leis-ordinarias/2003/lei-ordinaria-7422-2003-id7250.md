@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 7.422, de 21 de outubro de 2003
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 PUllUCAOO DIÁRIO OFICIAL NESTA DATA
 
 !!m. 2.2. I A~ ESTADO DA PARAÍBA llAll\NElE CMLllO

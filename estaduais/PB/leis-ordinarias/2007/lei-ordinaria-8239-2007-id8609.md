@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.239, de 01 de junho de 2007
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 Certifico, para os devidos fins, que esta
 
 LEI 'foi publicada 'nO'ooe. nellte Data ~I06LQr .Q2!:~~chJ'x,ecutiva de Registro de Atos-e , "", .,I"l~o da Casa Civil do Govemador

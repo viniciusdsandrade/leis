@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 9.071, de 30 de março de 2010
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 eertlllco, pare os devidos fins, Que esta
 
 LEI foi publicada nO DOE. ~ C,' ...1 :.(/0 . ' :.. ') I, ...".;,;',. ...:a: '. -" .,. '. ~ ......-.:' ' N".la .Data" .:> i /':x. . ' C '?\ .' ~- .;. \_\_ ... ,,~\_ q í..'I · éÁ - , ~ <.:1 Ger6ncLI executiVa de Regl61ro de Atos ~ ESTADO DA PARAÍBA Legtataçlo da Casa eMI do Governaoor ASSEMBLÉIA LEGISLATIVA Casa de Epilácio Pessoa

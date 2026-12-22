@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.272, de 06 de julho de 2007
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 certlflco, para os devidos fins, qL:C csf.r-
 
 LEI foi publicada no DOE, neste Data Oi l Oi I Oi iJy,c. -.e'('!ncia:e;;ecutiva de Registro de AIC's ~ L (":'sIJC~" 1a Casa Civil do Govemado.

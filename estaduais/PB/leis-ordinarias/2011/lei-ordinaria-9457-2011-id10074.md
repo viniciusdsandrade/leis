@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 9.457, de 06 de outubro de 2011
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 Certifico, para os devidos fins, que esla
 
 LEI foi pub!icadg no DOE, Nesta Data, J2.L"L,-Í()\_ .•lJlrd:{ - . , /"" y L' , /, 0. ~"º~\_.\_ Gerêncls xecuti'l8 de Regi3tro de kto~; f!- L.egislaçAo da Casa Civil do Governador ESTADO DA PARAiBA ASSEMBLÉIA LEGISLATIVA Casa de Epitácio Pessoa

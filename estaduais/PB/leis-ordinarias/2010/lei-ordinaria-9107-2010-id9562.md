@@ -13,18 +13,28 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 9.107, de 07 de maio de 2010
 
-Cortifico, para os cJevido~ fins, qUt: esl';
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI foi publicada no DOE , neste D::lta
+Certifico, para os devidos fins, que esta
 
-~ g&.~~'0 Y.".l'f ...\_\_
+LEI foi publicada no DOE, neste Data 29105 12012 -Ara missasa.
 
-LEI N' 9.107 , DE 07 Dí!::n!ndi>~",;çUliVO d". Fwti.<~",,,, ," ~ f!arsla~~ CéJsa Cr.!Iftiti'(JI)~$I-~~rJ{)' AUTORIA:DEPUTADO CARLOS BATINGA
+LEI N° 9.107 , DE 07 overnado
 
-Denomina de Enéas Mineiro de Souza, a 7' ClRETRAN no Município de Monteiro, neste Estado.
+AUTORIA:DEPUTADO CARLOS BATINGA™
 
-o GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
+Denomina de Enéas Mineiro de Souza, a 7ª CIRETRAN no Município de Monteiro, neste Estado.
 
-Art. r Fica denominada de Enéas Mineiro de Souza, a 7" ClRETRAN no Município de Monteiro, neste Estado.
+O GOVERNADOR DO ESTADO DA PARAÍBA:
 
-**Art. 2°** Esta Lei entra em vigor na data de sua publicação. , , PALACIO DO GOVERNO DO ESTADO DA PARAIBA, em João Pessoa, 07 de maio, de 2010; 122° da Prc,c da República.
+Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
+
+**Art. 1º** Fica denominada de Enéas Mineiro de Souza, a 7ª CIRETRAN no Município de Monteiro, neste Estado.
+
+**Art. 2°** Esta Lei entra em vigor na data de sua publicação.
+
+PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 07 de maio , de 2010; 122° da Proclamação da República.
+
+JOSE TARCI MARANT
+
+Governador

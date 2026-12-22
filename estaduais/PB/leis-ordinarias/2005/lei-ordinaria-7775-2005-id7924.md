@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 7.775, de 23 de junho de 2005
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 Certifico, para os devidos fins, que esta
 
 LEI foi publibda no QOE, nesta Data VbI o I O) -~ »~- Gerência Executivo de Reg!stro de Atos o Lf'!'"1r,;~~:;::- ::·:: C::is;:\ Ci·iif do Govcmador

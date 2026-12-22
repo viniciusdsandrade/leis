@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.761, de 12 de julho de 1993
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 - GOVERNO DA P ARA1BA
 
 LEI N. 0 5.761 , de 12 de julho de 19 93
@@ -39,24 +41,24 @@ eí1- \_\_\_\_) i~ ti.~, . : :";OVEllNADOa
 
 -02-
 
-Marc os Benj amin Soar es Secr etár io da Segu ranç a Púb lica
+Marcos Benjamin Soares Secretário da Segurança Pública
 
-Seba stião Guim arães Viei ra Secr etár io da Educ ação e Cult ura
+Sebastião Guimarães Vieira Secretário da Educação e Cultura
 
-Zenó bio Tosc ano de Oliv eira Secr etár io da Infr a Estr utur a
+Zenóbio Toscano de Oliveira Secretário da Infra Estrutura
 
-Newt on Vita l Figu eired o Secr etár io da Saúd e
+Newton Vital Figueiredo Secretário da Saúde
 
-Cíce ro Luce na Filh o Secr etár io Chef e do Gab inete Civ il
+Cícero Lucena Filho Secretário Chefe do Gabinete Civil
 
-José Gome s o Gab inete Mil itar
+José Gome s o Gabinete Militar
 
 traç ão, e
 
-drig ues Catã o do Plan ejam ento
+drigues Catão do Planejamento
 
-Sôni a Mari a Germ ano de Figu eired o Sec retá ria do Trab alho e Ação Soc ial
+Sônia Maria Germano de Figueiredo Secretária do Trabalho e Ação Social
 
-Arli ndo Pere ira de Alm eida Secr etár io da Indú stria , Com ércio , Turi smo, Ciên cia e Tecn olog ia
+Arlindo Pereira de Almeida Secretário da Indústria, Comércio, Turismo, Ciência e Tecnologia
 
-Milt on Gome s Soar es Secr etár io de Con trole da Desp esa Púb lica
+Milton Gomes Soares Secretário de Controle da Despesa Pública

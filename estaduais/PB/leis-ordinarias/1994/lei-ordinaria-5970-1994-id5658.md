@@ -13,44 +13,64 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.970, de 25 de novembro de 1994
 
-ll GOVERNO DA PARAÍBA
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI N. 0 5.970 , de 25 de novembro de 19 94
+LEI N.° 5.970 , de 25 de novembro de 1994
 
 Autoriza o Poder Executivo a contratar seguro de vida em grupo para os servidores públicos e dá providências correlatas.
 
-O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanc10110 a seguinte Lei:
+O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 10** - ~ o Poder Executivo autorizado a contratar seguro de vida em grupo para os servidores públicos estaduais, incluídos e os pertencentes a autarquias, órgãos de regime especial e fundações.
+**Art. 1º** - E o Poder Executivo autorizado a contratar seguro de vida em grupo para os servidores públicos estaduais, incluídos e os pertencentes a autarquias, órgãos de regime especial e fundações.
 
-Parágrafo Onico - A cobertura contratual alcançará os servidores que ingressarem após publicação desta lei, a partir da data do exercício.
+Parágrafo Unico - A cobertura contratual alcançará os servidores que ingressarem após publicação desta lei, a partir da data do exercício.
 
-**Art. 20** - O seguro garantirá o pagamento de indenização ao segurado ou aos beneficiários, nos casos de morte, independente da causa, ou de invalidez permanente, total ou parcial, por acidente.
+**Art. 2º** - O seguro garantirá o pagamento de indenização ao segurado ou aos beneficiários, nos casos de morte, independente da causa, ou de invalidez permanente, total ou parcial, por acidente.
 
-**Art. 30** - O prêmio do seguro será pago integralmente pelo Estado, na condição de estipulante, não podendo exceder a um por cento (1%) da retribuição mensal do segurado, conforme cons tar da folha de pagamento de pessoal do Estado, observado o disposto no inciso II do art. 40.
+**Art. 3º** - O prêmio do seguro será pago integralmente pelo Estado, na condição de estipulante, não podendo exceder à um por cento (18) da retribuição mensal do segurado, conforme cons tar da folha de pagamento de pessoal do Estado, observado o disposto no inciso II do art. 48.
 
-Art. 4Q - O contrato de seguro deverá ter cláusulas que garanta os seguintes preceitos:
+**Art. 4º** - O contrato de seguro deverá ter cláusulas que garanta os seguintes preceitos:
 
-CAE/nvs
+CAE/nvs LICADO NO D. OFICIA
 
-\* GOVERNO DO ESTADO DA PARAIBA -2-
+•TA DATA -26 " 1196 SINETE CIVIL DO GOVERNADOR morena
 
-I - os servido res não perder ão a condiç ão de segurad os nas hipóte ses de afastam ento ou de licenç as, desde que conced idos sem prejuíz os de vencim entos;
+GOVERNO DO ESTADO DA PARAÍBA -2-
 
-II - no caso de morte ou invalid ez perman ente total, a import ância segurad a será 20 (vinte) vezes a retribu ição do segurad o corresp ondent e ao mês em que ocorre r o evento , nela com- preend ida todas as vantag ens pecuni árias de caráte r perman ente.
+1 - os servidores não perderão a condição
 
-III - no caso de invalid ez perman ente parcial, a import ância segurad a será a estipu lada pela SUSEP - Superi n- tendên cia de Seguro s Privad os, ou o Órgão sucedâ neo, não podend o ser superi or ao valor estipul ado no inciso anterio r;
+de segurados nas hipóteses de afastamento ou de licenças, desde que concedidos sem prejuízos de vencimentos;
 
-IV - os segurad os serão dispen sados de exame médico e de prazo de carênc ia.
+II - no caso de morte ou invalidez permanen-
 
-**Art. 50** - Serão beneficiários do seguro as pessoa s indicad as como tais na forma do Estatu to dos Servid ores Públicos Civis do Estado da Paraíb a.
+te total, a importância segurada será 20 (vinte) vezes a retribuição do segurado correspondente ao mês em que ocorrer o evento, nela compreendida todas as vantagens pecuniárias de caráter permanente.
 
-**Art. 60** - Esta Lei será regulam entada pelo Chefe do Poder Execut ivo no prazo de quinze (15) dias da sua publicação.
+III - no caso de invalidez permanente parci-
 
-**Art. 70** - Para atende r as despes as de correntes desta Lei, fica o Poder Execut ivo autoriz ado a abrir, no corrente exercí cio, crédito especi al até o valor de R$ 500.00 0,00 (qui- nhento s mil reais) .
+al, a importância segurada será a estipulada pela SUSEP - Superintendência de Seguros Privados, ou o órgão sucedâneo, não podendo ser superior ao valor estipulado no inciso anterior;
 
-Art. ao - Esta Lei entra em vigor na data de sua publica ção, revoga das as dispos ições em contrá rio.
+IV - os segurados serão dispensados de exame
 
-PALÃCIO DO GOVERNO DO ESTADO DA PARA!BA, em João Pessoa , 25 de novembro de 1994; 1060 da Proclam ação da Repúblic a.
+médico e de prazo de carência.
 
-a--\_,\_ C!CERO DE LUC GOVERN
+**Art. 5º** - Serão beneficiários do seguro as
+
+pessoas indicadas como tais na forma do Estatuto dos Servidores Públicos Civis do Estado da Paraíba.
+
+**Art. 6º** - Esta Lei será regulamentada pelo
+
+Chefe do Poder Executivo no prazo de quinze (15) dias da sua publicação.
+
+**Art. 7º** - Para atender as despesas decor-
+
+rentes desta Lei, fica o Poder Executivo autorizado a abrir, no corrente exercício, crédito especial até o valor de R$ 500.000,00 (quinhentos mil reais).
+
+**Art. 8º** - Esta Lei entra em vigor na data
+
+de sua publicação, revogadas as disposições em contrário.
+
+PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em
+
+João Pessoa, 25 de novembro de 1994; 1068 da Proclamação da República.
+
+'ICERO DE LUCENA FILH GOVERNADOR

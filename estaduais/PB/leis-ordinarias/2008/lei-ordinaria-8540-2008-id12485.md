@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.540, de 20 de maio de 2008
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 LEI N° 8 .540 • DE 20 DE MAIO DE 2008
 
 R econhece de Utilidade Pública Estadual a Associação dos Produtores Rurais de Quati, Mata Limpa e São José, localizada na cidade de Guarabira, neste Estado, e dá outras providências.

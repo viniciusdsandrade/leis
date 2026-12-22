@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 6.875, de 18 de abril de 2000
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 •- ESTADO DA PABAÍBA
 
 LEI N.º 6 .875 , DE 18 DE ABRIL DE 2000

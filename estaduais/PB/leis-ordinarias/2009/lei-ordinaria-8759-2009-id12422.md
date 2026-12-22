@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.759, de 15 de abril de 2009
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 C!:r:i~~c,:), p.~r;:; Of. oe'.'iri-:!"" h~~z. ~~" L~:\_! 1':, o:: ;'ic::J~:::: no aCE nas!€! C
 
 m' . ,,-<-• •. ~ f.1.;jfl~~--.\_.\_.\_. .. G.::(i~H.·íi· t . ..::U\: ~I d~:'! r~~~~!:;.:~ :':'~, :~, , U;S::: ".;i~·::.!:--, (; ..,;:' Z·.. r It; r.::. GO ... c;'i·,;; • ESTADO DA PARAIBA

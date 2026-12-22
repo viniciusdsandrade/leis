@@ -13,16 +13,26 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 9.300, de 29 de dezembro de 2010
 
-LEI N° 9 . 300 ,DE 29 DE DEZEMBHO DE 2010 AUTORIA:DEPUTADO JOAO GONÇALVES
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
+
+Cortes pareceraseostes, que este
+
+30% 12 12010 (Sia 2uc 23 encia Ero Lilvador :24700 8 Legislação da Casa Case panico!
+
+LEI N° 9.300 , DE 29 DE DEZEMBRO DE 2010
+
+AUTORIA: DEPUTADO JOÃO GONÇALVES
 
 Concede o Título de Cidadão Paraibano ao Empresário Churchil Cavalcante César.
 
-o GOVERNADOR DO ESTADO DA PARAÍ.RA: Faço saber que o Poder Legislativo decreta c eu sanciono a seguinte Lei:
+O GOVERNADOR DO ESTADO DA PARAÍBA:
 
-Art. 1" Fica concedido o Tílulo de Cidadão Paraibano ao Empresário Churchil Cavalcante César.
+Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
+
+**Art. 1º** Fica concedido o Título de Cidadão Paraibano ao Empresário Churchil Cavalcante César.
 
 **Art. 2°** Esta Lei entra em vigor na data de sua publicação.
 
-PALr\.CIO DO GOVERNO DO ESTADO DA PARAÍBA . em João Pcssoa. 29 de de:l.e mbro, de 2010; 122" da Proclamação da República.
+PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa,29 de dezembro, de 2010; 122° da Proclamação da República.
 
-.JOS~~INd;@í@illA~ GOY /
+Governador

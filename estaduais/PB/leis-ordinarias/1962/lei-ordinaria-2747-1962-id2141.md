@@ -13,82 +13,51 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.747, de 02 de janeiro de 1962
 
-GOV~RNO DA PARAIBA
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LI .I N. 2 .7 47, d< 2 de Janeiro de 19 62
+GOVÊRNO DA PARAIBA
 
-Cria o municlpio de Gurjao e dá outras providências.
+| LII N. 2.747, de 2 | de Janeiro | de 19 62 |
+|---|---|---|
+|  |  | Cria o município de Gurjão e |
+|  |  | dá outras providências. |
+| O Governador do Estado da Paraíba: |  |  |
+|  | Faço saber que o Poder Legislativo decreta e | eu |
 
-o Governn(lor do Estâdo di:). Pa.I·a fba: Faço saber que o Poder Legislativo decreta e eu
+sanciono a seguinte Lei:
 
-sanc i ono a seguinte Lei:
+**Art. 1º** - É criado o município de Gurjão, com sede na vila do mesmo nome, elevada à categoria de cidade.
 
-Art. l~ - É criado o mun i cípio de Gurjão, com sede , na vila do mesmo n om e, elevada a categoria de c i dade.
+**Parágrafo único** - O município de Gurjão, que ora é criado, fica constituido dos distritos de Gurjão e Santo André, com as alterações sôbre limites constantes de presente Lei, desmembrados do atual município de São João do Cariri e terá os seguintes limites: ao norte, e leste e a oeste, com os milites estabelecidos pela lei ne 1.198, de 2 de abril de 1955; ao sul, partindo da propriedade "Poço do Rancho", em dire çao à Serra da Pedra Dágua, descendo pela divisão da proprieda de Ponta de Serra de Dr. Vicente Nogueira e "José da Silva" de Sebastião Coutinho; daí em linha reta até o baldo do açude novo de João Medeiros Ramos; daí segue pela estrada que vai para Campina Grande, passando pela fazenda de Severino Medeiros, até enoontrar o Rio; daf ao norte, pelo Rio Soledade, até oa I1mi- tes da propriedade de Lupércio Correia com João Mota; seguindo ao nascente, em linha reta até encontrar o município de Campina Grande pela estrada que vai pela lagoa de Pedra.
 
-Parág rafo único - O municlpio de Gurjào , que ora
+**Art. 2º** - As eleições para Prefeito, Vice-Prefeito e Vereadores municipais realiar-ge-ão em data designada pelo Tribunal Regional Eleitoral, de conformidade com a legislação
 
-é criado, fica consti tui do doe distritos de Gurjão e Santo An-
+GOVÊRNO DA PARAÍBA - 2 -
 
-dré, com as alteraçoes sôbre limites constantes da presente
+em vigor.
 
-Lei, desmembr a dos do atual município de são João do Cariri e
+**Parágrafo único** - Será de 7 (sete) o número de Ve
 
-t erá os seguintes li mites : ao norte, a leste e a o este, c om
+readores, do município de Gurjão, ora criado.
 
-Os milites estabelecidos pela l ei n~ 1.198, de 2 de abril de
+**Art. 3º** - O município de Gurjão será instalado -
 
-1 955 ;110 sul, parti ndo da propriedade "Poço do Rancho", em dir~
+con a posse do Prefeito, Vice-Prefeito e Vereadores eleitos, de acôrdo com o Art. 18, da lei ne 321, de 8 de janeiro de 1949.
 
-çeo à Serra da Pedra Dág ue, descendo pe l a divisa0 da p r opried~
+**Art. 4º** - E criado o Comissariado de Polícia do
 
-de Ponta de Serra de Dr. Vic e nte Nogueira e "J osé da Silva" de
+município de Gurjão, com os respectivos suplentes, extinto o subcomissariado de Polícia do referido distrito.
 
-Sebastião Coutinho} daí em linha reta até o b aldo do açude n o-
+**Art. 5º** - E criada, no município de Gurjão uma Co
 
-vo de João Medeiros Ramos; daí segue pe la estrada que vai para
+letoria Estadual de 4ª classe com os cargos necessários ao seu funcionamento, de conformidade com a lei em vigor.
 
-Campina Grande, psssando pela fazenda de Severino MedeiroB,até enoontrar o Rio; daí ao norte, pelo Rio Soledads, até 08 limi-
+**Art. 6º** - Para ocorrer às despesas decorrentes da
 
-tes da propriedade de Lupérci o Correia com João Mota; seguindo
+presente Lei, fica o Poder Executivo autorizado a abrir um crédito especial até a importância de Cr$ 300.000,00 (trezentos mil cru zeiros).
 
-ao nascente, em linha r eta até encon t ra r o município de Campi-
+**Art. 7º** - Esta Lei entrará em vigor na data das
 
-na Grande . pela eetrada que vai pel a Lagce. de Pedra .
+eleições dos Prefeitos dos Municípios paraibanos, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João
 
-Ar t . 22 - As eleições p a r a }' refei to, Vice-Prefeito e Vereadores municipais realiar-se-ao em dat a d e ~ i gna da p elo
-
-~ ribunal Regi on al Eleit or a l , d e confo rmid ade com a leg i slaçao
-
-,. . - .
-
-GOV~RNO DA PARA[SA 2
-
-em vigor. Parágrafo ánico - Será de 7 (sete) o nú~ero de Ve readores, do munic í pio de Gurjão, o ra criado .
-
-**Art. 3** 2 - O município de Gurjão será instalado com a posse do Prefeito, Vice -Pr efeito e Vereadores eleitos, de acôrdo com o Art. 18, da Lei na 321 , de 8 de janeiro de 1949 .
-
-**Art. 4** 2 - ~ criado o Co missa riado de Polícia do
-
-município de Gurjão , com 09 re spect ivos suplentes , extinto o 8ub-
-
-comi ssariado de Polícia do refarido distrito.
-
-**Art. 52** - E criada, no município de Gurjão uma Co leto r ia Estadual de 4§ classe com os cargos necessários ao seu
-
-funcionamento, de conformidade com a lei em vigor.
-
-**Art. 62** - Para ocorre r às despesa s decorrentes da pre s ente Lei, fica O Pod e r Exe cu tivo autoriza do a abri r um cr~dm-
-
-to esp e cial até a importância de C~ 300 . 000 ,00 (trezento s mil c ~ zeiro n) • Art . 7 2 - Esta Lei ent r ará em vigor na data das
-
-elei ções dos Prefei tos dos Municípios paraibanos , revogada 11 as
-
-di sposiçõen em contrário.
-
-Palácio do Govêrno do E s t ado;:~ aíba, em J oão Pessoa, 2 de .Jane.ir& ile 1961; 70 2 ~ -p;;;:'lamação a Reptibl1ca.
-
-~. / .\_-~
-
-,/ ,/ ,/
-
-/ /
+Pessoa, de Janeiró de 1961; 738 de Proclamação da República.

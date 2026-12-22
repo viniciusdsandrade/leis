@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 141, de 19 de outubro de 2016
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 LEI COMPLEMENTAR N° 141 DE 19 DE OUTUBRO DE 2016. AUTORIA: PODER JUDICIÁRIO
 
 Transforma o parágrafo único do art. 9° da

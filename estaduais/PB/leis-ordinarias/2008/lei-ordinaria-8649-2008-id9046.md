@@ -13,28 +13,26 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.649, de 01 de setembro de 2008
 
-Certifico . para os devidc!i fin;;, t~c·:? 0.sto
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI foi public3dfl no DOE, nesta Oats
+Certifico, para os devidos fins, que esta
 
-aJi)~Jt;W\_ '5 ° Gerênc1:3 Exe utiva de Registro de Atos e
-
-Lf'q1slacão dei Ca:-.e Civil do Gov rmidor
+LEI foi publicada no DOE, nesta Data 02/09/08 Vera dicia Gerência Executiva de Registro de Atos e Legislação da Casa Civil do Governador
 
 ESTADO DA PARAÍBA
 
-LEI Nº 8. 6 4 9 , DE 01 OE SE TEMBRO DE 2008 1
+LEI N° 8.649 , DE 01 DE SETEMBRO DE 2008
 
 Dispõe sobre a inclusão do Festival de Coco, no município de Sousa, no Calendário de Eventos Turístico do Estado da Paraíba.
 
-O GOVERNADOR DO ESTADO DA PARAÍBA :
+O GOVERNADOR DO ESTADO DA PARAÍBA:
 
-Faço saber que o Poder Legislativo decreta e eu sanciono a segu inte Lei:
+Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 1º** Fica incluído no Calendário de Eventos Turísticos do Estado da Paraíba o Festival do Coco, realizado no município . de Sousa, neste Estado.
+**Art. 1°** Fica incluído no Calendário de Eventos Turísticos do Estado da Paraíba o Festival do Coco, realizado no município de Sousa, neste Estado.
 
-**Art. 2º** Esta Lei entra cm vigor na data de sua publicação.
+**Art. 2°** Esta Lei entra em vigor na data de sua publicação.
 
-PALÁC IO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 01 de Proclamação da Rcpública. t b J eemro? de 2008, 120° da
+PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 01 de setembro de 2008, 120° da Proclamação da República.
 
-Governador
+CÁSSIO CUNHA LIMA Governador

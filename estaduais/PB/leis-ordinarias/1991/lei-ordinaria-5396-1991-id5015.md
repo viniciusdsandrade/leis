@@ -13,54 +13,57 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.396, de 24 de abril de 1991
 
-GOVÊ RNO DA PARAIBA
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI N.º 5.396 , de 24 de abril de 19 91
+LEI N.° 5.396 , de 24 de abril de 1991
 
-Dispõe sobre a classi ficaçã o das entidade s da Admin istraçã o Indire ta do Poder Execu tivo, para efeito de remu- neraçã o dos respe ctivos cargos de direção super ior, e adota outras provi - dênci as.
+Dispõe sobre a classificação das entidades da Administração Indireta do Poder Executivo, para efeito de remuneração dos respectivos cargos de direção superior, e adota outras providências.
 
-O GOVE RNAD OR DO ESTAD O DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanc10no a seguinte Lei:
+O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-Art. lQ - A remun eração dos cargos de direçã o superior das Socied ades de Econom ia Mista , Empre sas Públic as e Socie dades por Ações integr antes da Admin istraçã o Indire ta do Poder Execu - tivo obede cerá, em relaçã o aos itens de compo sição da remun eração do cargo de Secre tário de Estado -Adju nto, símbo lo SE-2, aos índice s da Tabela de Escalo namen to Verti cal consta nte do Anexo Onico , a esta lei.
+**Art. 1º** - A remuneração dos cargos de direção superior das Sociedades de Economia Mista, Empresas Públicas e Sociedades por Ações integrantes da Administração Indireta do Poder Executivo obedecerá, em relação aos itens de composição da remuneração do cargo de Secretário de Estado-Adjunto, símbolo SE-2, aos indices da Tabela de Escalonamento Vertical constante do Anexo Único, a esta lei.
 
-Art. 2Q - Para efeito de aplica ção do dispo sto no artigo prece dente , a classi ficaçã o das entida des nele referi das será feita media nte Decre to do Chefe do Poder Execu tivo.
+**Art. 2º** - Para efeito de aplicação do disposto no artigo precedente, a classificação das entidades nele referidas será feita mediante Decreto do Chefe do Poder Executivo.
 
-Art. 3Q - Esta lei entra em vigor na data de sua publicaç ão.
+**Art. 3º** - Esta • lei entra em vigor na data de sua publicação.
 
-Art. 4Q - Revog am-se as dispo sições em contr ário.
+**Art. 4º** - Revogam-se as disposições em contrário.
 
-/nvs
+/nvs PUBLICADO NO D. OFICIAL
 
-PV!llJCADO NO D. OFICIAL
+PISTA DATA I.: 45 i!o?' Ch::::
 
--2- PALÃCIO DO GOVERNO DO ESTADO DA PAR A!BA, em Joã o Pes soa , 24 de abr il de 199 1; 103Q da Pro clam açã o da Rep úbl i- ca.
+-2-
 
-de a e Be evi des ni. traç ab ~'
+PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 24 de abril de 1991; 1038 da Proclamação da República.
 
-- ~\
+THA LIMA
 
-\
+RONALDO CUNEA
 
-ANEXO ÚNICO (art igo lQ - Lei nQ 5.39 6 /91)
+Secretário da Administração
 
-ADMINISTRAÇÃO PÚBLICA ESTADUAL S PÚBLICAS SOCIEDADES DE ECONOMIA MIS TA, EMPRESA ÃO INDIRETA E SOCIEDADES POR AÇÕES DA ADMINISTRAÇ DO PODER EXECUTIVO
+ANEXO ÚNICO (artigo 18 - Lei nº 5.396 (91)
+
+ADMINISTRAÇÃO PÚBLICA ESTADUAL
+
+SOCIEDADES DE ECONOMIA MISTA, EMPRESAS PÚBLICAS E SOCIEDADES POR AÇÕES DA ADMINISTRAÇÃO INDIRETA
+
+DO PODER EXECUTIVO
 
 CARGOS DE DIREÇÃO SUPERIOR
 
-REFE~NCIA ÍND ICE DE ESCALONAMENTO NATUREZA BÃSICA VERTICAL CATEGORIA CARGOS DE DIREÇÃO SUPERIOR JUR ÍDIC A
-
-SE 1,00 0
-
-a) Dir igen te máx imo Sod .eda de A 0,90 0
-
-b) Dir igen te de 2ª linh a de •con omi a Mí •a, Em- 0,90 0 pr• a.s PÚ- a) Dir igen te máx imo B 0,80 0 bl.s as e SQ b) Dir igen te de 2ª linh a ci.11 Qade s por Açõ es.
-
-c
-
-a) Dir igen te máx imo 0,80 0 0,70 0 i>. '
-
-b) Dir igen te de 2ª linh a
-
-.,
-
-~-
+|  |  |  | REFERENCIA | INDICE DE ESCALONAMENTO |
+|---|---|---|---|---|
+| NATUREZA | CATEGORIA | CARGOS DE DIREÇÃO SUPERIOR | BASICA | VERTICAL |
+| JURÍDICA |  |  |  |  |
+|  |  | a) Dirigente máximo | SE | 1,000 |
+| Sociedade | A | b) Dirigente de 2ª linha |  | 0,900 |
+| de Economia |  |  |  |  |
+| Mista, Em- |  |  |  |  |
+| pretas pú- |  | a) Dirigente máximo |  | 0,900 |
+| blicas e so | B | b) Dirigente de 2a linha |  | 0,800 |
+| ciedades |  |  |  |  |
+| por Ações. |  |  |  |  |
+|  |  | al Dirigente máximo |  | 0,800 |
+|  |  | b) Dirigente de 2ª linha |  | 0,700 |

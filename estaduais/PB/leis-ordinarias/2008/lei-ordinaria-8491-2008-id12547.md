@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.491, de 11 de março de 2008
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 (;ornr-icc, í='~;ra os devidos fin3. ql.:.~ !::sta
 
 \_ ~ ." LEi fo;.pubncada ~9.DOE. nesta Data . .d.~4·~\_L~ ( .' \_,\_. ~a..I.I.~ç;Q. W \_\_\_\_ Gerenr:!;:1 é::<t:C'uH:~a d ~ Rf3gi~\ro de Ato~ ~; , lr.::ji:-'!2:-:""C r;ID C3EG Civil do GovernadOí ESTADO DA P ARAIBA ' ,

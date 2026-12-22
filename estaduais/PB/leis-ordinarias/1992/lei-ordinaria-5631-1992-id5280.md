@@ -13,9 +13,9 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.631, de 17 de julho de 1992
 
-GOVÊRNO DA PARAIBA
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI N. 0 s .631 , de 17 de julho de 19 92
+LEI N.° 5.631 , de 17 de julho de 19.92
 
 Dispõe sobre as diretrizes orçamentárias para o exercício de 1993, e dá outras providências.
 
@@ -23,23 +23,31 @@ O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta 
 
 Disposições Preliminares
 
-Art. lQ - Ficam estabelecidas, nos termos desta lei, as diretrizes orçamentárias para o exercício financeiro de 1993, em cumprimento ao disposto nos artigos 166, inciso II e 169, da Constituição do Estado, compreendendo:
+**Art. 1º** - Ficam estabelecidas, nos termos desta lei, as diretrizes orçamentárias para o exercício financeiro de 1993, em cumprimento ao disposto nos artigos 166, inciso II e 169, da Constituição do Estado, compreendendo:
 
 I - as prioridades e metas da Administração Pública;
 
 II - o conteúdo e forma dos orçamentos;
 
-III - as diretrizes gerais para a elaboração dos orçamentos e suas alterações;
+III - as diretrizes gerais para a elaboração dos orça-
 
-IV - as disposições relativas às despesas com pessoal e encargos sociais.
+mentos e suas alterações;
 
-#### CAPÍTULO I Das Prioridades e Metas da Administração Pública Estadual
+IV - as disposições relativas às despesas com pessoal
 
-Art. 2Q - A Lei Orçamentária anual identificará prioridade e metas da Administração Pública Estadual, com a seguinte orientação:
+e encargos sociais.
 
-CAE/nvs
+#### CAPÍTULO I Das Prioridades e Metas da
 
-" 9 1 ICADO N O D. OFIC [''.-cT · D A T IAI A . .~G\, \_\_ \)~\_ ; ! U i. « L 0 0 G '~ OVEANAOO R
+Administração Pública Estadual
+
+**Art. 2º** - A Lei Orçamentária anual identificará prioridade e metas da Administração Pública Estadual, com a seguinte orientação:
+
+CAE/nvs RELICADO NO D. OFICIAI
+
+DEST: DATA Ba 19 07/1992 ABINETE CUJI DO GOVERNADOR
+
+roto
 
 -2-
 
@@ -57,7 +65,7 @@ b) de saúde e saneamento, com restauração da rede física e elevação dos n�
 
 c) de segurança para garantia dos direitos fundamentais do cidadão;
 
-d) de promoção social à familia, a criança e ao adolescente;
+d) de promoção social à família, à criança e ao adolescente;
 
 e) de incentivo as áreas de assentamento de trabalhadores rurais;
 
@@ -69,67 +77,89 @@ a) atividades agropecuárias;
 
 b) produção agrícola direcionada ao fortalecimento da agroindústria;
 
-c) a indústria, com ênfase a média, pequ~ na e micro, e, de modo especial para interiorização do processo;
+c) a indústria, com ênfase a média, peque na e micro, e, de modo especial para interiorização do processo;
 
-d) potencialização do uso dos recursos mi nerais;
+a) potencialização do uso dos recursos mi nerais;
 
 e) do turismo em suas diversas formas com preendendo o vetor litoral e de interiorização;
 
--3-
+- 3-
 
-IV - ações espec iais:
+IV - ações especiais:
 
-a) de reorga nizaçã o e moder nizaçã o da es- trutur a admin istrati va do Poder Públi - co Estad ual, para fins de otimiz ação dos seus serviç os;
+a) de reorganização e modernização da estrutura administrativa do Poder Público Estadual, para fins de otimização dos seus serviços;
 
-b) de recupe ração e conse rvação do meio ambie nte;
+b) de recuperação e conservação do meio
 
-c) de moder nizaçã o e amplia ção do contro - le extern o dos gastos orçam entári os.
+ambiente;
 
-Art. 3Q - Obser vadas as priori dades defini das terão no artigo anter ior, as metas progra mátic as corres ponde ntes, preced ência na alocaç ão de recurs os nos orçam entos de 1993.
+C) de modernização e ampliação do controle externo dos gastos orçamentários.
 
-#### CAPÍTULO II Do Conteú do e Forma do Orçam ento
+**Art. 3º** - Observadas as prioridades definidas
 
-Art. 4Q - A propo sta orçam entári a compo r-se-á de:
+no artigo anterior, as metas programáticas correspondentes, terão precedência na alocação de recursos nos orçamentos de 1993.
 
-I - mensag em, que conte rá expos ição circun s- tancia da da situaç ão econõ mico- financ eira e justif icaçã o da políti ca econô mica- fi- nance ira do Gover no;
+#### CAPÍTULO II Do Conteúdo e Forma
 
-II - Proje to de Lei do Orçam ento;
+do Orçamento
 
-III - tabela s expli cativa s.
+**Art. 4º** - A proposta orçamentária compor-se-á
 
-Parág rafo único - Os órgão s dos três poder es, o bem como o Minis tério Públic o e o Tribu nal de Conta s encam inharã à Secre taria do Planej ament o suas respe ctivas propo stas orçam en- tárias para fins de anális e e conso lidaçã o.
+de:
 
-Art. SQ - A Lei Orçam entári a Anual compr een- segu- derá conjun tamen te a progra mação dos orçam entos fisca l, da autar - ridade socia l refere nte aos poder es, seus fundo s, órgão s, quias inclus ive as espec iais e fundaç ões instit uídas e manti das eco- pelo Poder Públic o, as empre sas públic as e as socied ades de a nomia mista em que o Estado direta ou indire tamen te detenh a sejam maior ia do capit al socia l com direit o a voto, mesmo as que prove niente s de:
+1 - mensagem, que conterá exposição circunstanciada da situação econômico-financeira e justificação da política econômica-financeira do Governo;
+
+II - Projeto de Lei do Orçamento;
+
+III - tabelas explicativas.
+
+Parágrafo Único - Os órgãos dos três poderes,
+
+bem como o Ministério Público e o Tribunal de Contas encaminharão à Secretaria do Planejamento suas respectivas propostas orçamentárias para fins de análise e consolidação.
+
+**Art. 5º** - A Lei Orçamentária Anual compreen-
+
+derá conjuntamente a programação dos orçamentos fiscal, da seguridade social referente aos poderes, seus fundos, órgãos, autarquias inclusive as especiais e fundações instituídas e mantidas pelo Poder Público, as empresas públicas e as sociedades de economia mista em que o Estado direta ou indiretamente detenha a maioria do capital social com direito a voto, mesmo as que sejam provenientes de:
 
 -4-
 
-I - participaç ão acionária ;
+I - participação acionária;
 
 II - prestação de serviços.
 
-Art. 6Q - Na elaboraçã o dos orçamento s fiscais, da seguridad e social e de investime ntos das empresas estatais a discrimina ção da despesa se fará segundo a classifica ção funcional programát ica, expressa por categoria de programaç ao, em seu menor nível, indicando -se pelo menos para cada uma:
+**Art. 6º** - Na elaboração dos orçamentos fis-
+
+cais, da seguridade social e de investimentos das empresas estatais a discriminação da despesa se fará segundo a classificação funcional programática, expressa por categoria de programação, em seu menor nível, indicando-se pelo menos para cada uma:
 
 I - o orçamento a que pertence;
 
-II - o grupo de despesa a que se refere, com a seguinte classifica ção:
+II - o grupo de despesa a que se refere, com a seguinte classificação:
 
-a) Despesas Correntes ; Pessoal e Encargos Sociais; Juros e Encargos da Dívida; Outras Despesas Correntes ;
+a) Despesas Correntes; Pessoal e Encargos Sociais; Juros e Encargos da Dívida; Outras Despesas Correntes;
 
-b) Despesas de Capital; Investime ntos; Inversões Financeir as; Amortizaç ão da Dívida; Outras Despesas de Capital;
+b) Despesas de Capital;
 
-III - classifica ção por Função, Programas , Sub- Programas , Projetos e Atividade s;
+Investimentos; Inversões Financeiras; Amortização da Dívida; Outras Despesas de Capital;
 
-IV - modalidad e de aplicação .
+III - classificação por Função, Programas, Sub- Programas, Projetos e Atividades;
 
-§lQ - A classifica ção a que se refere o inciso II, do "caput" deste artigo, correspon de aos agrupamen tos de elementos de despesa.
+IV - modalidade • de aplicação.
 
-§2Q - Os projetos e atividade s descrever ão objetivos e metas que caracteriz em a ação pública esperada.
+$ 18 - A classificação a que se refere o in-
 
-Art. 7Q - A Lei Orçamentá ria Anual apresenta - ra demonstra tivos contendo:
+ciso II, do "caput" deste artigo, corresponde aos agrupamentos de elementos de despesa.
 
-I - a evolução da receita do tesouro, segundo as categoria s económica s;
+**§ 29** - Os projetos e atividades descreverão
 
-II - a evolução da despesa do tesouro, segundo categoria s econômica s;
+objetivos e metas que caracterizem a ação pública esperada.
+
+**Art. 7º** - A Lei Orçamentária Anual apresenta-
+
+rá demonstrativos contendo:
+
+I - a evolução da receita do tesouro, segundo as categorias econômicas;
+
+II - a evolução da despesa do tesouro, segundo categorias econômicas;
 
 -5-
 
@@ -137,190 +167,254 @@ III - a despesa do orçamento fiscal e da seguridade social, segundo poder e ór
 
 IV - a despesa por fonte de recursos;
 
-V - resumo geral da receita do tesouro, e de todas as fontes;
+V - resumo geral da receita do tesouro, e de
+
+todas as fontes;
 
 VI - legislação da receita.
 
-Art. 8Q - O Projeto de Lei Orçamentá ria Anual será apresentad o na forma e com o detalhame nto estabelec ido nesta Lei.
+**Art. 8º** - O Projeto de Lei Orçamentária Anu-
 
-#### CAPÍTULO III Das Diretrize s Gerais para os Orçamento s
+al será apresentado na forma e com o detalhamento estabelecido nesta Lei.
 
-Art. 9Q - No Projeto de Lei Orçamentá ria Anual, as receitas e despesas serão orçadas a preços de junho de 1992.
+#### CAPÍTULO III Das Diretrizes Gerais para os Orçamentos
 
-Parágrafo Onico - Os valores expressos na for ma deste artigo serão corrigido s na lei orçamentá ria pela variação prevista do índice Geral de Preços - IGP, no período compree~ dido entre os meses de julho a dezembro de 1992.
+**Art. 9º** - No Projeto de Lei Orçamentária Anu-
 
-**Art. 10** - Não poderão ser fixadas despesas sem que estejam definidas as respectiv as fontes de recursos.
+al, as receitas e despesas serão orçadas a preços de junho de 1992.
 
-**Art. 11** - A Lei Orçamentá ria observará , na e~ timativa da receita e na fixação da despesa, os efeitos econômicos decorrent es da Ação Govername ntal orientada pelos seguintes princípio s básicos:
+Parágrafo Único - Os valores expressos na for
 
-I - redução da participaç ão do Estado na economia;
+ma deste artigo serão corrigidos na lei orçamentária pela variação prevista do Indice Geral de Preços - IGP, no período compreen dido entre os meses de julho a dezembro de 1992.
 
-II - moderniza ção e racionaliz ação da Administração Pública;
+**Art. 10** - Não poderão ser fixadas despesas
 
-III - extensão, fusão ou dissoluçã o de órgãos da Administr ação Pública Estadual;
+sem que estejam definidas as respectivas fontes de recursos.
+
+**Art. 11** - A Lei Orçamentária observará, na es
+
+timativa da receita e na fixação da despesa, os efeitos econômicos decorrentes da Ação Governamental orientada pelos seguintes princípios básicos:
+
+I - redução da participação do Estado na economia;
+
+II - modernização e racionalização da Adminis-
+
+tração Pública;
+
+III - extensão, fusão ou dissolução de órgãos da Administração Pública Estadual;
 
 -6-
 
-IV - diminu ição das desigu aldade s region ais e sociai s.
+IV - diminuição das desigualdades regionais e sociais.
 
-**Art. 12** - As despes as própri as de órgãos , fun dos, autarq uias, inclusi ve as especi ais fundaçõ es institu ídas e mantid as pelo Poder Públic o, bem como pelas empres as públic as e socieda des de econom ia mista, respeit adas suas peculi aridad es legais, soment e poderã o ser program adas para investi mentos e inversões financ eiras depois de atende r integra lmente às despes as relativas aos custeie s admin istrativ os e operac ional, inclus ive pe~ soal e encargo s sociais bem como ao pagame nto de amorti zação, juros e encargo s da dívida .
+**Art. 12** - As despesas próprias de órgãos, fun
 
-**Art. 13** - Na Lei Orçam entária Anual serão des tinado s recurso s para compor a contra partida de emprés timos inteE nos e extern os, para o pagame nto de sinal, amorti zação, juros e outros encarg os, observa do o cronogr ama de desemb olso da respec - tiva operaç ão.
+dos, autarquias, inclusive as especiais fundações instituídas mantidas pelo Poder Público, bem como pelas empresas públicas e sociedades de economia mista, respeitadas suas peculiaridades legais, somente poderão ser programadas para investimentos e inversões financeiras depois de atender integralmente às despesas relativas aos custeios administrativos e operacional, inclusive pes soal e encargos sociais bem como ao pagamento de amortização, juros e encargos da dívida.
 
-Parágr afo Onico - Só serão incluíd os no Projeto de Lei Orçam entária Anual dotaçõ es relativ as às operaç ões de crédito contra tadas ou com autoriz ações conced idas até o encami - nhamen to do Projeto de Lei à Assemb léia Legisl ativa.
+**Art. 13** - Na Lei Orçamentária Anual serão des
 
-**Art. 14** - t vedada a inclusã o na Lei Orçame n- tária Anual, bem como em suas alteraç ões de recurso s para atende r despes as com:
+tinados recursos para compor a contrapartida de empréstimos inter nos e externos, para o pagamento de sinal, amortização, juros e outros encargos, observado o cronograma de desembolso da respectiva operação.
 
-I - clubes e associa ções de servido res ou quaisq uer outras entidad es congên eres, ex cetuad as creche s e escola s para o atendi - mento pré-es colar.
+Parágrafo Único - só serão incluídos no Pro-
 
-**Art. 15** - t vedada a inclusã o na Lei Orçame n- tária Anual e em suas alteraç ões, de dotação para subven ções sociais ressalv adas àquela s destina das a:
+jeto de Lei Orçamentária Anual dotações relativas às operações de crédito contratadas ou com autorizações concedidas até o encaminhamento do Projeto de Lei à Assembléia Legislativa.
 
-I - municí pios, para atendim ento de ações de educaç ão, saúde e assistê ncia social ;
+**Art. 14** - É vedada a inclusão na Lei Orçamen-
 
-II - (VETADO).
+tária Anual, bem como em suas alterações de recursos para atender despesas com:
+
+I - clubes e associações de servidores ou quaisquer outras entidades congêneres, ex cetuadas creches e escolas para o atendimento pré-escolar.
+
+**Art. 15** - E vedada a inclusão na Lei Orçamen-
+
+tária Anual e em suas alterações, de dotação para subvenções sociais ressalvadas àquelas destinadas a:
+
+I - municípios, para atendimento de ações educação, saúde e assistência social;
+
+II - (VETADO) .
 
 -7-
 
-**Art. 16** - Na Lei Orçam entária será destina do recurso s para a manute nção e desenv olvime nto do ensino de acordo com o artigo 210 da Consti tuição do Estado .
+**Art. 16** - Na Lei Orçamentária será destinado
 
-**Art. 17** - Não poderã o ser incluíd as na Lei Orçam entária e suas alteraç ões despes as à conta de investi mentos em regime de execuç ão especi al, ressalv ados:
+recursos para a manutenção e desenvolvimento do ensino de acordo com o artigo 210 da Constituição do Estado.
 
-I - casos de calamid ade públic a, na forma do artigo 170, § 3Q, da Consti tuição do Estado;
+**Art. 17** - Não poderão ser incluídas na Lei
 
-II - crédito s reaber tos de acordo com que dispõe o art. 2Q do mesmo artigo do inciso I.
+Orçamentária e suas alterações despesas à conta de investimentos em regime de execução especial, ressalvados:
 
-**Art. 18** - Nas alteraç ões de dotaçõ es consta n- tes da Lei Orçam entária relativ a as transp arênci as entre unidades, serão observ adas as seguin tes dispos ições:
+I - casos de calamidade pública, na forma do artigo 170, $ 39, da Constituição do Estado:
 
-I - as alteraç ões serão iniciad as na unidad e orçame ntária aplicad ora dos recurs os, ob- servan do-se a classif icação econõm ica da respec tiva aplicaç ão;
+II - créditos reabertos de acordo com que dispõe o art. 2º do mesmo artigo do inciso I.
 
-II - na unidad e transfe ridora , as alteraç ões serão promov idas automa ticame nte, independen do de qualqu er formal idade no mesmo sentido e valor das alteraç ões referid as no inciso I, deste artigo .
+**Art. 18** - Nas alterações de dotações constan-
 
-**Art. 19** - Na Lei Orçam entária Anual sera fixado um montan te equiva lente a até 5% (cinco por cento) das receitas dos impost os, deduzid os as transfe rência s previs tas no
+tes da Lei Orçamentária relativa as transparências entre unidades, serão observadas as seguintes disposições:
 
-art. 159, da Consti tuição Federa l, a Conta de Dotaçã o "Reserv a de Contin gência ".
+I - as alterações serão iniciadas na unidade orçamentária aplicadora dos recursos, observando-se a classificação econômica da respectiva aplicação;
 
-**Art. 20** - Na program ação de investi mentos dos órgãos da Admin istração direta , direta descen traliza da e indireta será observa do o seguin te:
+II - na unidade transferidora, as alterações serão promovidas automaticamente, independendo de qualquer formalidade no mesmo sentido e valor das alterações referidas no inciso I, deste artigo.
 
-I - projeto s em fase de execuç ão terão prioridade s sobre novos projeto s;
+**Art. 19** - Na Lei Orçamentária Anual será fi-
+
+xado um montante equivalente a até 58 (cinco por cento) das receitas dos impostos, deduzidos as transferências previstas no Art. 159, da Constituição Federal, a Conta de Dotação "Reserva de Contingência".
+
+**Art. 20** - Na programação de investimentos
+
+dos órgãos da Administração direta, direta descentralizada e indireta será observado o seguinte:
+
+I - projetos em fase de execução terão prioridades sobre novos projetos;
 
 -8-
 
-II - os novos proje tos só poder ão ser inclu í- dos desde que demo nstre sua viabi lidad e econô mica, técni ca e finan ceira previ a- mente comp rovad a e orçam ento estab eleci - do.
+II - os novos projetos só poderão ser incluídos desde que demonstre sua viabilidade econômica, técnica e financeira previamente comprovada e orçamento estabelecido.
 
-Parág rafo único - Acom panha rão os proje tos, que perm i- bem como as propo stas para sua alter ação , inform ações deste artig o. tam avali ar o cump rimen to do dispo sto no incis o II,
+Parágrafo Único - Acompanharão os projetos,
 
-#### CAPÍTULO IV Das Dispo siçõe s Relat ivas as despe sas com Pesso al e Encar gos Socia is
+bem como as propostas para sua alteração, informações que permitam avaliar o cumprimento do disposto no inciso II, deste artigo.
 
-**Art. 21** - A Secre taria do Plane jamen to estais dos Po- belec erá tetos para despe sa de Pesso al e Encar gos Socia Mini stério P~ deres Exec utivo , Legi slativ o e Judic iário , bem como paga de ja- blico e Tribu nal de Conta s, toman do como base a folha bro de 1992, neiro a junho e a previ são da folha de julho a dezem ta. pelo mesmo crité rio de avali ação do cresc imen to da recei
+#### CAPÍTULO IV Das Disposições Relativas as despesas com
 
-Parág rafo único - A despe sa com pesso al dos de Conta s, três Pode res, bem como Mini stério Públi co e Tribu nal parág rafo não poder á exced er o limit e estab eleci do no artig o 30, 1991. lo, da Lei Comp lemen tar no 11, de 11 de setem bro de
+Pessoal e Encargos Sociais
 
-**Art. 22** - As despe sas de pesso al prev istas no artig o anter ior dever ão dar cobe rtura a despe sas com:
+**Art. 21** - A Secretaria do Planejamento esta-
 
-I - impla ntaçã o dos plano s de cargo s e carreira dos servi dores , previ stos em Lei;
+belecerá tetos para despesa de Pessoal e Encargos Sociais dos POderes Executivo, Legislativo e Judiciário, bem como Ministério PÚ blico e Tribunal de Contas, tomando como base a folha paga de janeiro a junho e a previsão da folha de julho a dezembro de 1992, pelo mesmo critério de avaliação do crescimento da receita.
 
-II - preen chime nto de vagas em virtu de da rea- lizaç ão de concu rsos públi cos;
+Parágrafo Único - A despesa com pessoal dos
 
-III - progr essão funci onal prev ista em Lei;
+três poderes, bem como Ministério Público e Tribunal de Contas, não poderá exceder o limite estabelecido no artigo 39, parágrafo 19, da Lei Complementar ne 11, de 11 de setembro de 1991.
 
-IV - criaç ão de cargo ou empre go, autor izado por Lei.
+**Art. 22** - As despesas de pessoal previstas no
 
-**Art. 23** - Os Poder es Exec utivo , Legi slativ o e de Conta s, Judic iário , bem como o Mini stério Públi co e o Tribu nal imo dia farão publi car no Diári o Ofic ial do Estad o, até o vigés orçam entár ia, do mês subse quent e ao bime stre venci do, por unida de
+artigo anterior deverão dar cobertura a despesas com:
+
+I - implantação dos planos de cargos e carreira dos servidores, previstos em Lei;
+
+II - preenchimento de vagas em virtude da realização de concursos públicos;
+
+III - progressão funcional prevista em Lei;
+
+IV - criação de cargo ou emprego, autorizado por Lei.
+
+**Art. 23** - Os Poderes Executivo, Legislativo e
+
+Judiciário, bem como o Ministério Público e o Tribunal de Contas, farão publicar no Diário Oficial do Estado, até o vigésimo dia do mês subsequente ao bimestre vencido, por unidade orçamentária,
 
 -9-
 
-- demon strativ os com a remun eração do pesso al, realiz ada no bimes os, tre anter ior, eviden ciando os quant itativ os físico s, os salári pa- vencim entos, vantag ens de qualqu er espéc ie e as gratif icaçõ es gas.
+demonstrativos com a remuneração do pessoal, realizada no bimestre anterior, evidenciando os quantitativos físicos, os salários, vencimentos, vantagens de qualquer espécie e as gratificações pagas.
 
-CAPITULO V Das Dispo sições Finais
+CAPITULO V Das Disposições Finais
 
-**Art. 24** - Se o Proje to de Lei Orçam entári a sua Anual nao houve r sido sancio nado até 31 de dezem bro de 1992,a pro- progra mação poderá ser execu tada observ ando-se os seguin tes cedim entos:
+**Art. 24** - Se o Projeto de Lei Orçamentária
 
-I - os valore s da recei ta e da despe sa do Projet o de Lei, serão atuali zados pela variaç ão previ sta do Indice Geral de Preços - IGP, no períod o compr eendid o entre os meses de julho a dezem bro de 1992;
+Anual não houver sido sancionado até 31 de dezembro de 1992,a sua programação poderá ser executada observando-se os seguintes procedimentos:
 
-II - as dotaçõ es atuali zadas na forma do inciso anter ior, serão execu tadas na razão de 1/12 (um doze avos) para cada mês até a sanção do Proje to de Lei.
+I - os valores da receita e da despesa do Projeto de Lei, serão atualizados pela variação prevista do Indice Geral de Pre- ÇOs - IGP, no período compreendido entre os meses de julho a dezembro de 1992;
 
-**§ 10** - Os saldos negati vos eventu almen te apu- ar- rados em virtud e do proced imento previ sto no inciso II, deste , tigo, serão compe nsadas após a sanção da Lei Orçam entári a Anual media nte abertu ra de crédi to suplem entar, por decre to do Poder Execu tivo.
+II - as dotações atualizadas na forma do inciso anterior, serão executadas na razão de 1/12 (um doze avos) para cada mês até a sanção do Projeto de Lei.
 
-**§ 20** - As despe sas financ iadas com recurs os da- própr ios poderã o ser execu tadas até o limite da efetiv a arreca ção destas recei tas.
+$ 18 - Os saldos negativos eventualmente apu-
 
-**§30** - Duran te a execu ção, os valore s fixado s ência na Lei do Orçam ento serão atuali zados pela Unidad e de Refer Orçam entári a - URO.
+rados em virtude do procedimento previsto no inciso II, deste artigo, serão compensadas após a sanção da Lei Orçamentária Anual, mediante abertura de crédito suplementar, por decreto do Poder Executivo.
 
-**§40** - Decre to do Poder Execu tivo regula men- tará o valor nomin al da URO, bem como a sua atuali zação para o exerc ício de 1993.
+**§ 28** - As despesas financiadas com recursos
+
+próprios poderão ser executadas até o limite da efetiva arrecadação destas receitas.
+
+**§ 38** - Durante a execução, os valores fixados
+
+na Lei do Orçamento serão atualizados pela Unidade de Referência Orçamentária - URO.
+
+**§ 48** - Decreto do Poder Executivo regulamen-
+
+tará o valor nominal da URO, bem como a sua atualização para o exercício de 1993.
 
 -10-
 
-**Art. 25** - A Secret aria do Planeja mento, no prazo de 20 (vinte) dias após a publica ção da Lei Orçam entária A- nual, divulg ará por unidad e orçame ntária de cada órgão, fundo e entidad e que integra m os orçame ntos de que trata esta lei, o quadro de detalha mento da despes a, especi ficand o, para cada catego - ria de Program ação no seu menor nivel, os elemen tos de despes a e respec tivos desdob rament os.
+**Art. 25** - A Secretaria do Planejamento,
 
-Parágr afo único - O quadro de detalha mento de despes a, referen te aos Podere s Legisl ativo e Judici ário, bem como ao Minist ério Público e Tribun al de Contas sera elabora do na forma definid a no "caput" deste artigo e aprovad os por atos de seus respec tivos dirige ntes.
+prazo de 20 (vinte) dias após a publicação da Lei Orçamentária A- nual, divulgará por unidade orçamentária de cada órgão, fundo entidade que integram os orçamentos de que trata esta lei, o quadro de detalhamento da despesa, especificando, para cada • categoria de Programação no seu menor nível, os elementos de despesa e respectivos desdobramentos.
 
-**Art. 26** - O relató rio da execuç ão orçame ntá- ria a que se refere o parágr afo 3Q, do artigo 166, da Consti tuição do Estado , terá a forma e a aprese ntação discrim inada no art. 6Q, desta lei, com relação à despes a e no que couber com a forma e detalha mento da Lei Orçam entária , no que se refere à receita .
+Parágrafo Único - O quadro de detalhamento de
 
-**Art. 27** - Os recurso s corresp ondent es às dotações orçame ntárias , compre endidos os crédito s suplem entares e especi ais, destina dos aos órgãos dos Podere s Legisl ativo e Judiciário e do Minist ério Públic o, ser-lhe s-ão entregu es até o dia 20 de cada mês.
+despesa, referente aos Poderes Legislativo e Judiciário, bem como ao Ministério Público e Tribunal de Contas será elaborado na forma definida no "caput" deste artigo e aprovados por atos de seus respectivos dirigentes.
 
-Parágr afo único - Os recurso s de que trata o "caput" deste artigo será repassa do em quotas corresp ondent e a um doze-av os (1/12) das dotaçõ es orçame ntárias dos órgãos de cada Poder e do Minist ério Públic o.
+**Art. 26** - O relatório da execução orçamentá-
+
+ria a que se refere o parágrafo 39, do artigo 166, da Constituição do Estado, terá a forma e a apresentação discriminada no art. 68, desta lei, com relação à despesa e no que couber com a e detalhamento da Lei Orçamentária, no que se refere •à receita.
+
+**Art. 27** - Os recursos correspondentes às do-
+
+tações orçamentárias, compreendidos os créditos suplementares e especiais, destinados aos órgãos dos Poderes Legislativo e Judiciário e do Ministério Público, ser-lhes-ão entregues até o 20 de cada mês.
+
+Parágrafo Único - Os recursos de que trata o
+
+"caput" deste artigo será repassado em quotas correspondente a um doze-avos (1/12) das dotações orçamentárias dos órgãos de cada Poder e do Ministério Público.
 
 **Art. 28** - (VETADO).
 
-**Art. 29** - Fica criada uma Unidad e Orçame ntá- ria especi fica, denomi nada ENCARGOS JUDICIÃ RIOS, sob a superv isão do Poder Judici ário, para alocaçã o dos crédito s destina dos ao cum primen to das despes as com PRECATÓRIOS (Senten ças Judici árias) , conform e discip lina o art. 100, parágr afo 2Q da Consti tuição Federal.
+**Art. 29** - Fica criada uma Unidade Orçamentá-
 
-**Art. 30** - Esta Lei entra em vigor na data de sua publica ção.
+ria específica, denominada ENCARGOS JUDICIÁRIOS, sob a supervisão do poder Judiciário, para alocação dos créditos destinados ao cum primento das despesas com PRECATÓRIOS (Sentenças Judiciárias), conforme disciplina o art. 100, parágrafo 2º da Constituição Federal.
+
+**Art. 30** - Esta Lei entra em vigor na data de
+
+sua publicação.
 
 -11-
 
-**Art. 31** - Revo gam- se as disp osiçõ es em con-
+|  |  |  | Art. 31 - Revogam-se as disposições em con- |
+|---|---|---|---|
+| trário. |  |  |  |
+|  |  |  | PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em |
+| João Pessoa, 17 | de | julho | de 1992; 1048 da Proclamação |
 
-trári o.
+República.
 
-PALÂCIO DO GOVERNO DO ESTADO DA PARAÍBA, em
+ampe
 
-de julho de 1992 ; 104º da Procl amaç ão da João Pess oa, 17 Repú blica .
+CÍCERO LUCENA Governador, em exercício
 
-Gove rnado r,
+José Soares Nuto Secretário das Finanças
 
-José Soar es Nuto Secr etári o das Fina nças
+Arthur Cunha Lima Secretário da Administração, em exercício
 
-Arth ur Cunh a Lima Secr etári o da Adm inist ração , em exer cício
+Fernando Rodrigues Catão Secretário do Planejamento
 
-Ferna ndo Rodr igues Catã o Secr etári o do Plane jame nto
+ESTADO DA PARAIBA
 
-r \_-\_
+GABINETE DO GOVERNADOR
 
-•·li " •1·J' ·11 ' .·
+VETO PARCIAL
 
-•..\_11' "1, 1' i)1 1,. ••' ' ":•Ü<:1\' ~1 ... i''P"'~IW ~
+Valendo-me da faculdade que me concede o artigo 86, inci so V, da Constituição Estadual, veto, parcialmente, o projeto de Lei ne 43/92 que dispõe "sobre as diretrizes orçamentárias para exercício de 1993, e dá outras providências".
 
-ESTADO DA PAllAIRA GABINETE DO GOVF 11Nl\llOH
+A negativa de sanção recai sobre o inciso II, do artigo 15, do Projeto, resultante de emenda aprovada pelo Poder Legislati vo, que permite conceder subvenções sociais a "entidades privadas sem fins lucrativos desde que de natureza filantrópica ou assisten cial".
 
-VETO P A R C I A L
+E ainda, sobre o artigo 28, que também resultou de emenda ao Projeto do Executivo, mandando destinar o percentual de 2,5% da receita, "para o fomento ao ensino, à pesquisa científica e tec nológica de conformidade ao que estabelece o parágrafo 39, do art. 224, da Constituição Estadual da Paraíba".
 
-Valendo-me da faculdade que me concede o artigo 86, inci so V, da Constituição Estadual, veto, parcialmente, o Projeto de
+No que concerne ao inciso II, do art. 15, a medida não consulta o interesse público, uma vez que contempla indiscriminada mente as entidades privadas, que, mesmo "de natureza filantrópica ou assistencial" , nem sempre dispõem de uma estrutura organizacional que lhes permita aplicar corretamente as subvenções.
 
-Lei no 43/92 que dispõe "sobre as diretrizes orçamentárias para o exercício de 1993, e dá outras providências".
+E que o Estado não possui um orgão incumbido de cadastrar e acompanhar a atuação dessas associações, como ocorre com as entidades que recebem subvenções da União, que são obrigadas a se cadastrarem no Conselho Nacional de Serviço Social.
 
-A negativa de sançao recai sobre o inciso II, do artigo 15, do Projeto, resultante de emenda aprovada pelo Poder Legislati vo, que permite conceder subvenções sociais a "entidades privadas sem fins lucrativos desde que de natureza filantr6pica ou assisten cial".
+Ademais, na atual conjuntura, os parcos recursos orçamen tários com que conta o Estado mal chegam para atender às necessiq des imediatas da Administração.
 
-E ainda, sobre o artigo 28, que também resultou de emenda ao Projeto do Executivo, mandando destinar o p<ercentual de 2,5% da receita, "para o fomento ao ensino, à pesquisa cientifica e tec nol6gica de conformidade ao que estabelece o parágrafo 30, do art. 224, da Constituição Estadual da Paraíba".
+ESTADO DA PARAIBA
 
-No que concerne ao inciso II, do art. 15, a medida nao consulta o interesse público, uma vez que contempla indiscriminada mente as entidades privadas, que, mesmo "de natureza filantr6pica ou assistencial", nem sempre dispõem de uma estrutura organizacional que lhes permita aplicar corretamente as subvenções.
+GABINETE DO GOVERNADOR
 
-J;; que o Estado não possui um orgão incumbido de cadastrar e acompanhar a atuação dessas associações, como ocorre com as entidades que recebem subvenções da União, que são obrigadas a se cadastrarem no Conselho Nacional de Serviço Social.
+Já em relação ao Artigo 28, do Projeto, as razões que determinaram o veto decorrem de sua manifesta infringência à Lei 5.623, de 6 de julho corrente, que instituiu o Fundo Estadual de Ciência e Tecnologia, lei esta que, no parágrafo único, do seu artigo 4º, determina que a dotação orçamentária prevista no artigo 224, S 30, da Constituição Estadual,
 
-Ademais, na atual conjuntura, os parcos recursos orçameg tários com que conta o Estado mal chegam para atender às necessi des imediatas da Administração.
+"... será consignada de forma progressiva, nos próxi mos três anos, de acordo com os seguintes valores : 1992 - 18 (hum por cento): 1992 - 1,58 (hum e meio por cento); 1994 - 2,58 (dois e meio por cento)".
 
-'i • \ ' 1 .1 ~ .1··\ I·) ,. J·· ·.'~is:~~··. "' j '" '·'"
+Estas as razões que me levam a vetar, parcialmente, ° Projeto de Lei 43/92, e o faço, nos termos do artigo 65, parágrafo 1º, da Constituição Estadual, por considerar os dispositi vos, acima, referidos, contrários ao interesse público.
 
-loto~l..1;1111
+Remete-se a Assembléia Legislativa, para os fins cons titucionais previstos.
 
-ESTA DO DA Pl\11 1\lfll \ GAl:llNETE llO <IU Vl-H N/\I Hll\
+PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 17 de julho de 1992; 104º da Proclamação da República.
 
-Pro jeto , as raz oes que Já em rel açã o ao Art igo 28, do sua ma nif est a inf rin gên cia à Lei det erm ina ram o vet o dec orr em de de que ins titu iuo Fu ndo Est adu al 5.6 23, de 6 de jul ho cor ren te, que , no par ágr afo úni co, do seu Ciê nci a e Tec nol ogi a, lei est a o orç am ent ária pre vis ta no ar- art igo 40, det erm ina que a dot açã o Est adu al, tig o 224 , § 30, da Co nst itu içã gre ssi va, nos pró x! li ... ser á consignada de forma osproseg uin tes val ore s mos trê s ano s, de aco rdo com 2 - 1,5% (hum e mei o 199 2 - 1% (hum por cen to) ; 199 e mei o por cen to) ". por cen to) ; 199 4 - 2,5% (do is
+CÍCERO LUCENA Governador em 5.617 a $.631.
 
-vet ar, par cia lme nte , o Est as as raz ões que me lev am a nos term os do art igo 65, par a- Pro jeto de Lei 43/ 92, e o faç o, i al, por con sid era r os dis po sit gra fo 10, da Co nst itu içã o Est adu ao int ere sse púb lico . vos , aci ma , ref eri dos ,co ntr ári os iva , par a os fin s con s Rem ete- se a Ass em blé ia Le gis lat titu cio nai s pre vis tos .
-
-PARAÍBA, em Joã o Pes - PALÃCIO DO GOVERNO DO ESTADO DA cla ma ção da Rep úbl ica . soa , 17 de jul ho de 199 2; 104 0 da Pro
-
-12.:~ CÍCERO LUCENA Gov ern ado r em
-
-J, 6 / f "" ~. b .:J /
-
-f / rt4.
+14 felle

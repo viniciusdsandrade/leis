@@ -13,6 +13,8 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 214, de 09 de maio de 2006
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 ESTADO DA PARAlBA ASSEMBLÉIA LEGISLATIVA
 
 DECRETO LEGISLATIVO Nº 214, DE 09 DE MAIO DE 2006

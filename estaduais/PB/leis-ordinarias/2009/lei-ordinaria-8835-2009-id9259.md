@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.835, de 12 de junho de 2009
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 ESTADO DA PARAIBA
 
 LEI No 8 . fB5 DE 12 DE JUNHO DE 2009. AUTORIA: DEPUTADO ARNALDO MONTEIRO

@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 7.814, de 16 de setembro de 2005
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 1rnrff . - ' rco, para o& devidos fins e.. . ~ foi pubffcade ho OôE ~ D't , 'j.d, os: ' -~ '. ESTADO DA PARAÍBA Civil:=.,. Gerência Executiva de R lenislacãoda Casa . ..
 
 LEIN° 1.a14 t DE 16 DE SETEMBRO DE 2005

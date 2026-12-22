@@ -13,26 +13,30 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.963, de 24 de agosto de 1994
 
-li GOVERNO DA PARAÍBA
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI N.º 5.963 , de 24 de agosto de 1994 RECONHECE DE UTILIDADE PÚBLICA A ASSOCIAÇÃO DOS PAIS DAS CRIANÇAS PORTA DORAS DE DEFICigNC IA DO SERVIÇO DE FISIOTERA PIA INFANTIL DA UFPB, E DÃ OUTRAS PROVID~NCIAS.
+LEI N.º 5.963 , de 24 de agosto de 1994
 
-O GOVEHNADOR DO ESTADO DA PARAÍBA : Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
+RECONHECE DE UTILIDADE PÚBLICA A ASSOCIAÇÃO DOS PAIS DAS CRIANÇAS PORTA DORAS DE DEFICIENCIA DO SERVIÇO DE FISIOTERAPIA INFANTIL DA UFPB, E DA OUTRAS PROVIDENCIAS.
 
-**Art. 19** - Fica reconheci da de utilidade pública a Associação dos Pais das Crianças Portadora s de Deficiênc ia do Serviço de Fisiotera pia Infantil da UFPB, com sede e foro na cidade de João Pessoa-PB .
+O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 29** - Esta Lei entra em vigor na data de sua publicação.
+**Art. 1º** - Fica reconhecida de utilidade pública a Associação dos Pais das Crianças Portadoras de Deficiência do Serviço de Fisioterapia Infantil da UFPB, com sede e foro na cidade de João Pessoa-PB.
 
-**Art. 39** - Revogadas as disposiçõ es em contrário .
+**Art. 2º** - Esta Lei entra em vigor na data de sua риblicação.
 
-PALÃCIO DO GOVERNO DO ESTADO DA PARA!BA, em João Pes soa, 24 de agosto de 1994; 1069 da P~oclamação da República .
+**Art. 3º** - Revogadas as disposições em contrário.
 
-PUBLICADA NO D.O. de 25.08.94 REPUBLICADA POR INCORREÇÃO
+PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pes soa, 24 de agosto de 1994; 1069 da Proclamação da República.
 
-e.-:e.- C!CERO DE
+PUBLICADA NO D.O. de 25.08.9 REPUBLICADA POR INCORREÇÃO
+
+CICERO DE LUCENA FULHO GOVERNADOR
 
 CAE/mfgfc
 
-. 1
-
-~ NO D. QlllCIÃL RIWUBLICJ\DO NO D. OFICIAL DESTA DATA DEt:iTA DATA 1a\_.1.? ..... \_.Qt J lt~ Em ;Jí;f 0 IS / 1'l~ - .s. C14 DO GOVllJI ~~ OJ\Dl'/ETI' CIVIL no G:)\'f'ílN' ;
+| FICADO NO D. OFICIAL | REPUBLICADO NO D. OFICIAL |
+|---|---|
+| DESTA DATA | DESTA DATA |
+| ва 25.08 / 1994 | Em 11 08/1094 |
+| BENITE CIVIL DO GOVERNASOA | GABINETE CIVIL DO GOVTEN 1795 |

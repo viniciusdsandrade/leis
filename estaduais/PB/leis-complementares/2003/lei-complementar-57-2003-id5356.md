@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 57, de 24 de dezembro de 2003
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 PUBLICADO DIÃRIO OFfCtAt NESTA DATA
 
 Em, :JSJ /tJ< / tJ 3\_

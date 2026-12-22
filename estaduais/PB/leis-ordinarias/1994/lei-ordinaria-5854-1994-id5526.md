@@ -13,26 +13,26 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.854, de 07 de janeiro de 1994
 
-·i!r ~ ~: GOV ÊRNO DA PARA ÍBA
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI N.º 5.854 , de 07 de janei ro de 1994
+LEI N.° 5.854 , de 07 de janeiro de 1994
 
-Reco nhece de Utili dade Públ ica a Asso - ciaçã o Mate rno- Infan til de Itapo roro - ca - AMAI e dá outr as prov idên cias.
+Reconhece de Utilidade Pública a Associação Materno-Infantil de Itapororoca - AMAI e dá outras providências.
 
-O GOV ERNA DOR DO ESTA DO DA PARA ÍBA: Faço saber que o Pode r L e g is 1ativo decreta e eu sanciono a seguinte Lei:
+O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-Art. lQ - Fica recon hecid a de utili dade públ ica a As socia ção Mate rno- Infan til de Itapo roro ca, Estad o da Para íba.
+**Art. 1º** - Fica reconhecida de utilidade pública a As sociação Materno-Infantil de Itapororoca, Estado da Paraíba.
 
-Art. 2Q - Esta Lei entr ará em vigo r na data de sua publ icaçã o, revog adas as disp osiçõ es em cont rário .
+**Art. 2º** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário.
 
-PALÃCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pes soa, 07 de janei ro de 1994 ; 106Q da Procl amaç ão da Repú blica .
+PALÁCIO DO GOVERNO DO ESTADO DA PARAIBA, em João Pes soa, 07 de janeiro de 1994; 1068 da Proclamação da República.
 
-\_0\_- \*°- C!CERO DE GOVERNADOR EM ~~;Ell:
+feita CICERO DE LUCENA FILHO GOVERNADOR EM EXERCÍCIO
 
-Carlo s Marq ues Dung a Secr etári o da Just iça, Cida dania e Meio Amb iente
+Carlos Marques Dunga Secretário da Justiça, Cidadania e Meio Ambiente
 
-CAE/ nvs
+CAE/nvs
 
-. :) D. OFICIAL
+• D. OFICIAL 08 : Oy
 
-li.
+COR Thereso.

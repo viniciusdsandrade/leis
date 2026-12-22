@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 6.795, de 14 de outubro de 1999
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 , ·I!I; -
 
 . • ESTADO DA. PARAÍBA.

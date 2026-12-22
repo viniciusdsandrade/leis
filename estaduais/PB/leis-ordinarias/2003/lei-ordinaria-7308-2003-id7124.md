@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 7.308, de 10 de janeiro de 2003
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 JBUCADO OIARIO OF\CIAL DESTA DATA
 
 :m, .!lt L ()/ LtJ ~ =r--· • ESTADO DA PARAÍBA

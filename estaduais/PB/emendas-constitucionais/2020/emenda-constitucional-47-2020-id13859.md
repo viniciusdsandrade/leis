@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Emenda Constitucional nº 47, de 22 de outubro de 2020
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 ASSEMBLEIA LEGISLATIVA DO ESTADO DA PARAfBA
 
 CASA DE EPITÁCIO PESSOA GABINETE DA PRESIDÊNCIA

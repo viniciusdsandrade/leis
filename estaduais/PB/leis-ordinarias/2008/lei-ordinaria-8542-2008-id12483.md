@@ -13,28 +13,36 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.542, de 20 de maio de 2008
 
-Certific.:~. para os devldo~ 11n~, -Je e::Õié.
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI foi public3dô1 "1(~ DOE, nesld Dati;'
+Certifico, para os devidos fins. que esta
 
-tº'L- i ~);;c, !~~.~50\r \_\_\_
+LEI foi publicada no DOE, nesta Data 21/05 108
 
-LEIN° 8.542 • ESTADO DA PARAÍBA
+Gerência Executiva de Registro de Atos e
 
-,DE 20 DE G~, ~I"\r:;!a Ey.ecut;·,t~ t1(~ R8qlsr r ~ df: ,.:".1>.. :$ C L "~'1lS:açãl\ <.ia Casa Civil do (;(\verni.lda '
+|  | ESTADO DA PARAÍBA |  |  | Legislação da Casa Civil de Governador |
+|---|---|---|---|---|
+| LEI N° 8.542 | , DE 20 | DE | MAIO | DE 2008 |
+|  |  |  |  | Reconhece de Utilidade Pública Estadual |
+|  |  | Associação | do | Desenvolvimento |
 
-MAIO DE 2008 o
-
-Reconhece de Utilidade Pública Estadual a Associa ção do Desenvolvimento Comunitário de Cuité de Menino Deus, localizrlda na cidade de Araçagi, neste Estado c dá outras p.·ovidências.
+Comunitário de Cuité de Menino Deus, localizada na cidade de Araçagi, neste Estado e dá outras providências.
 
 O GOVERNADOR DO ESTADO DA PARAÍBA:
 
 Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 1°** Fica recon hecida de Utilidade Púb lica Estadual a Associação do Desenvolvimento Comunitário de Cuité de Menino Deus, localizada na cidllde de Araçagi, neste Estado .
+**Art. 1°** Fica reconhecida de Utilidade Pública
+
+Menino Deus, localizada na cidade De sociaiza do Desendl Ameagi, Costustáio de Cuitê de
 
 **Art. 2°** Esta Lei entra em vigor na data da sua publicação.
 
 **Art. 3°** Revogam-se as disposições em contrário.
 
-PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 2Cl de maio de 2008; 1200 da Proclamação da República.
+PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 20 de maio de 2008; 120° da Proclamação da República.
+
+ARTHUR CUNHA LIMA
+
+Cgvernador em Dxercício

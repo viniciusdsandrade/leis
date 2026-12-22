@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 9.401, de 12 de julho de 2011
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 LEI N° 9.401 ,DE 12 DE julho DE 2011 AUTORIA: DEPUTADO HERVÁZIO BEZERRA
 
 Institui o Programa de Reciclagem do Coco Verde no âmbito do Estado do Paraíba.

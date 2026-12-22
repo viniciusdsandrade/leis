@@ -13,18 +13,28 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.761, de 15 de abril de 2009
 
-ESTADO DA PARAlBA
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
+
+Certifico, para os devidos fins, que esta 01 120 no DOE, nesta Data ou 09
+
+Gerênal agr ya de Registro de Atos a Legisiep e de Cose Civit do Governador
+
+ESTADO DA PARAIBA
 
 LEI N° 8.761 DE 15 DE ABRIL DE 2009.
 
-Concede o Título de Cidadão Paraibano ao Dr. Gilberto Alfredo Pucca Jún ior.
+Concede o Título de Cidadão Paraibano ao Dr. Gilberto Alfredo Pucca Júnior.
 
-o GOVERNADOR DO ESTADO DA I'ARAÍBA : Faço saber que o Poder Legislativo decreta e eu sanciono a segu inte Lei:
+O GOVERNADOR DO ESTADO DA PARAÍBA:
 
-**Art. 10** f ica concedido o Título de Cidadão Paraibano ao Dr. Gilberto Alfredo Puccs Júnior.
+Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 2°** Esta Lei entra em vigor na data de sua publicação.
+**Art. 1°** Fica concedido o Titulo de Cidadão Paraibano ao Dr. Gilberto Alfredo Pucca Júnior.
 
-PALÁCIO DO GOVERNO DO ESTADO DA PARAÍ.BA, em João Pessoa, 15 de abril de 2009.; 121 n da Proclamação da República.
+**Art. 2°** Esta Lei entra em vigor na data de sua
 
-/
+publicação.
+
+PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 15 de abril de 2009.; 121ª da Proclamação da República.
+
+Governador

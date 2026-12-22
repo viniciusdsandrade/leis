@@ -13,26 +13,30 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.303, de 30 de julho de 1990
 
-GOVÊR NO DA PARAIBA
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI N. 0 5.303 , de 30 de julho de 1990
+LEI N.° 5.303 , de 30 de julho de 1990
 
-Dá nova redação ao art. 10 da Lei no 5.239, de 24.01.1 990.
+Dá nova redação ao art. 1º da Lei n° 5.239, de 24.01.1990.
 
-O GOVER NADOR DO ESTADO DA PARAÍBA: Paço saber que o Poder Legislativo decreta e eu sanc10110 a seguinte Lei:
+O GOVERNADOR DO ESTADO DA PARAÍBA: laço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 10** - O artigo lQ da Lei nQ 5.239, de 24 de janeiro de 1990, passa a ter a seguin te redação :
+**Art. 18** - O artigo 1º da Lei nº 5.239, de 24 de janeiro de 1990, passa a . ter a seguinte redação:
 
-Art. lQ - Fica o Poder Execut ivo autoriz ado a doar ao CENTRO COMUNITÃRIO DO BAIRRO DOS NOVAIS, desta Ca pital, um terreno medind o 25,00m de frente para a rua Zul mira de Novais , 32,50m de fundos , 48,BOm ao Norte e 42,00m ao Sul, onde se encontr am dois casebr es de nQs: 546 e 526.
+**Art. 1º** - Fica o Poder Executivo autorizado a
 
-Art. 2Q - A presen te lei entrar á em vigor na data da sua publica ção, revoga das as dispos ições em contrá rio.
+doar ao CENTRO COMUNITÁRIO DO BAIRRO DOS NOVAIS, desta Ca pital, um terreno medindo 25,00m de frente para a rua Zul mira de Novais, 32,50m de fundos, 48, 80m ao Norte 42,00m ao Sul, onde se encontram dois casebres de nes: 546 e 526.
 
-PALÃCIO DO GOVERNO DO ESTADO DA PARA!BA, em João Pessoa , 30 de julho de 1990; 102Q da Proclam ação da Repúbl ica.
+**Art. 2º** - A presente lei entrará em vigor na data da sua publicação, revogadas as disposições em contrário.
 
-<; ~-- • ~rn -/ - e TARC!S IO DE MIRANDA BURITY GOVERNADOR
+PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 30 de julho de 1990; 102º da Proclamação da República.
 
-Artur Gonçal ves Ribeiro Secret ário da Justiça
+TARCÍSIO DE MIRANDA BURITY GOVERNADOR
 
-/nvs
+Artur Gonçalves Ribeiro Secretário da Justiça
 
-PUIUCADO NO D. OFICIAL DEST.A. DA TA .. 31\_ /\_\_\_\_\_ \_E\_l\_J 19~ C&AllNETE CIViL DO GOVERNADOR
+/nvs MALICADO NO D. OFICIAL
+
+DESTA DATA ta 3/ 1 07/1990
+
+--nometare GABINETE CIVIL DO GOVERNADOR

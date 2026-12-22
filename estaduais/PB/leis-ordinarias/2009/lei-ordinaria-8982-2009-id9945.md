@@ -13,18 +13,26 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.982, de 11 de dezembro de 2009
 
-LEI N" B, 98? • IIE I] DE OI':Zi':MBHO I)E 2009 AFroRIA: DEPUTADO ROBRIGO SOARES
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Concede () Título de Cidadão I)araihano ao Músico Jona."i Epimnin dos Santo."! Nr'to (Escurinho).
+Certtico para os demia: .
 
-o GOVERNAI)OI{ 1)0 ESTArlO nA PAR.\II\\
+·21
 
-Ftl\'o saher que o Poder Legislativo dt'crcw l' 1.'lI "'~lilL'lil!l\) .I ,>C!-,Uillh21.ei:
+LEI N" 8.982 . DE • DE DEZEMBRO DE 2009
 
-Art. I" Fica l'oIlL,t'dido n Título dl' CicJmi;1o Paraibano ~ll) !\hísi('o .lona,.., Epifftnio d(}.~ Sunto.'i Neto (Esc\_urinho).
+AUTORIA: DEPUTADO RODRIGO SOARES
 
-ArL 2" E~ta Lei entra em vigor na data ue ... ua puhlicd\;Úíl.
+Concede o Título de Cidadão Paraibano ao Músico Jonas Epifânio dos Santos Neto (Escurinho).
 
-PALÁCIO no GOVERNO 1)0 W;~DO IlA PARAílH, L'", ./";,,, 1'"",,<1, I I 'de dC7.cmbro, de 20()~: 121" da p' d<llllj" di! RL'p,íhlili!,
+O GOVERNADOR DO ESTADO DA PARAÍBA:
 
-(),If/;) / JO~~,(f«~i(AN~: ) G( 'erllador
+Faço saber que o Poder Legislativo decreta e ca sanciono a seguinte Lei:
+
+**Art. 1º** Fica concedido o Título de Cidadão Paraibano ao Músico Jonas Epifânio dos Santos Neto (Escurinho).
+
+**Art. 2º** Esta Lei entra em vigor na data de sua publicação.
+
+PALÁCIO DO GOVERNO DO ESTADO DA PARAIBA. em João Pessoa de de dezembro, de 2009: 1210 da Proclamação da República.
+
+Governador

@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.177, de 07 de fevereiro de 2007
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 fUBLICAOO NO OIARlO OfiCIAl NESTA DATA ft1: o-e 1 0 \_t O r • c••• ctvn dor~
 
 ESTADO DA PARAÍBA

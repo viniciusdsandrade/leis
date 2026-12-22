@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 7.273, de 27 de dezembro de 2002
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 {)Ei>J\A. l!W;r:llr l. '2l .L'. // tfd\_:. ®'>aiPui;Y:' ;f\l)(l DllÍRIO OFICIAL ESTADO DA PARAÍBA NEl>TA DATA em ..l ~<;,l.E1JNfr'!21tOJ:., DE 21 DE DEZEMBRO DE 2002
 
 f Dã nova redação à Lei 5.563, de 31 de janeiro de 1992, que dispõe sobre o Conselho Estadual de Defesa dos Direitos da Criança e do Adolescente e dá outras providências.

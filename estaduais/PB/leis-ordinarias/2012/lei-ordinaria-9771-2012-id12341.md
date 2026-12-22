@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 9.771, de 08 de junho de 2012
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 LEI N° 9.771 , DE 08 DE JUNHO DE 2012 AUTORIA: DEPUTADO ANDRÉ GADELHA
 
 Torna obrigatório o fornecimento gratuito de embalagem ao consumidor, para acondicionamento de produtos comprados em supermercados, hipermercados e demais estabelecimentos comerciais no Estado da Paraíba, e dá outras providencias.

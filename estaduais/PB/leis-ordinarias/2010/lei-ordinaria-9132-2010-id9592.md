@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 9.132, de 27 de maio de 2010
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 C"wUfico pera os devldos fi!lS. q!.,e es!,',
 
 LEI fo:, íi'.!f];,;cêC,a no:.. DOE, r,eSt(, Dai"l

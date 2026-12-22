@@ -13,34 +13,36 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 9.241, de 21 de setembro de 2010
 
-Certifico, J)lInl os devidos fin s, que esla
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-LEI foi public a d a no D OE. ~'-,-L--",$ \_.L!J:2fC2 ',..,., <. ,. ~ . ..> Gerência Executiv a do Rog lstro de Atos e L a lll a la~o da Casa Civil do Covornador
+Certifico, J)lInl os devidos fins, que esla
+
+LEI foi publica d a no D OE. ~'-,-L--",$ \_.L!J:2fC2 ',..,., <. ,. ~ . ..> Gerência Executiva do Roglstro de Atos e Lalllala~o da Casa Civil do Covornador
 
 LT~ '" I N° no \_ 24 1 , DE' 21 UE se t e mb ro D E 2010 AUTORIA: DO PODER EXECUTIVO
 
-Rl'g ulamcnta a ap osentad oria dos notúrius, registradores c escrevent es qu e d eseIl vo lvem s uas a ti vidades nu Estado da Paraí ba, c d á outras províd ênci as.
+Rl'gulamcnta a aposentadoria dos notúrius, registradores c escreventes que deseIlvolvem suas atividades nu Estado da Paraíba, c dá outras provídências.
 
-o GOVERNADOR 0 0 ESTADO DA PA RAí UA: Faço saber que o Poder Legislali vo d ecr eta c cu sa nci on u a segu in te Lei:
+o GOVERNADOR 00 ESTADO DA PARAíUA: Faço saber que o Poder Legislalivo decreta c cu sancionu a seguinte Lei:
 
-Arl. 1° Os notários, regislradores e esc reVCllles, por desenvolverem uma alividade privada. serão vi nculados ao RGPS e lerão sells benefícios de aposentadoria e pensão regulados pelns normas daquele regime de Previdência.
+Arl. 1° Os notários, regislradores e escreVCllles, por desenvolverem uma alividade privada. serão vinculados ao RGPS e lerão sells benefícios de aposentadoria e pensão regulados pelns normas daquele regime de Previdência.
 
-Arl. 2° O~ not~rios. registradorc~ c escrevc:n tes que c01ltrib uíra11l IlOS reg imes delerm inados pelo arl. 30 tia Lei n" 6.402. tlc 2J ,k ,.kzcllIbro de 1991;. c pela Lei nO 8.731, de 29 de dezemb ro de 200H, serão repassados ao RGPS aprovei tandu-se lodas as conlribuições pngas ao le souro eSladual, que serão lransmil idas ao INSS por meio de compensação previdenciári a.
+Arl. 2° O~ not~rios. registradorc~ c escrevc:ntes que c01ltribuíra11l IlOS regimes delerminados pelo arl. 30 tia Lei n" 6.402. tlc 2J ,k ,.kzcllIbro de 1991 ;. c pela Lei nO 8.731, de 29 de dezembro de 200H, serão repassados ao RGPS aproveitandu-se lodas as conlribuições pngas ao lesouro eSladual, que serão lransmilidas ao INSS por meio de compensação previdenciária.
 
-§l " A mi gração a que se refe re o co{J1I1 será fei la em 90 (no\'enlO) di a, alrnvés de com issão fOl1nada Jlor 05 (c inco) pcs.ioas: OI (um) servidor da Secre lar ia de Admi nislração. Ol (um) servidor da PBPREV, Ot(um) audi lor do TCE. OI (um) servidor do Pouer Judiciário e OI (um) represenlanle (I;, classe interessada.
+§l" A migração a que se refere o co{J1I1 será feila em 90 (no\'enlO) dia, alrnvés de comissão fOl1nada Jlor 05 (cinco) pcs. ioas: OI (um) servidor da Secrelaria de Adminislração. Ol(um) servidor da PBPREV, Ot(um) audilor do TCE. OI (um) servidor do Pouer Judiciário e OI (um) represenlanle (I;, classe interessada.
 
 **§2** Nos casos em que a contribU Ição paga pelo notário . registrador nu U
 
-escreveme resu llar em va lor de apose ntadoria menor que o previsto na Le i 6.402 de 23 de dezembro de 1996, e suns allcraí'ões. fica o Poder Executivo aUlO r;zado a repassar a diferença ao órgão fcckra1. dt:: modo a asseg urar O!\ di rei tos adquiridos !tO regime anterior .
+escreveme resullar em valor de aposentadoria menor que o previsto na Lei 6.402 de 23 de dezembro de 1996, e suns allcraí'ões. fica o Poder Executivo aUlOr;zado a repassar a diferença ao órgão fcckra1. dt:: modo a assegurar O!\ direitos adquiridos !tO regime anterior.
 
-§3" Caberá à Secrelaria de f'swd ú dn Adminislração emil ir as cenidúe, comproba lórias das con lribuições real izadas peJos benelici:irios nos períodos anleriores a dala desla Lei.
+§3" Caberá à Secrelaria de f'swdú dn Adminislração emilir as cenidúe, comprobalórias das conlribuições realizadas peJos benelici:irios nos períodos anleriores a dala desla Lei.
 
-.Art. 3 0 Os llot5rios. registradores c escreventes que tenhnm se apo$cmado Oll preenchido os requis itos para aposentadoria até 16 de olllllbro de 199R. ela t" de vigência da EC nO, 20/1998 , podcrflo pcnnnnc<.:cr vincul ados ao an tigo regi m e.
+.Art. 30 Os llot5rios. registradores c escreventes que tenhnm se apo$cmado Oll preenchido os requisitos para aposentadoria até 16 de olllllbro de 199R. elat" de vigência da EC nO, 20/1998, podcrflo pcnnnnc<.:cr vinculados ao antigo regime.
 
 **Art. 4°** Esta Lei entra em vigor na data de sua publicação.
 
-Art. 5" Fic a re vogada a Lei nO. 8.73 1, de 29 de dezembro de 2008. c o ano 30 da Lei ,,°6.402. de 23 de dezembro de 19'16.
+Art. 5" Fica revogada a Lei nO . 8.73 1, de 29 de dezembro de 2008. c o ano 30 da Lei ,,°6.402. de 23 de dezembro de 19'16.
 
-PALÁCIO no GOVERNO no ESTADO DA PARAíBA. em lo;h' Pessoa. 21 ele setembro, de 2010: 122° cta Proc la'1,ção , da Rcpúblic,l,
+PALÁCIO no GOVERNO no ESTADO DA PARAíBA. em lo;h' Pessoa. 21 ele setembro, de 2010: 122° cta Procla'1,ção,da Rcpúblic,l,
 
-c..- (' . 1 , . •. , . ... J LUIZ SIL VIO RAMALHO .IÚ NIOR' Governador em exercício
+c..- (' . 1 ,. •. , . ... J LUIZ SILVIO RAMALHO .IÚNIOR' Governador em exercício

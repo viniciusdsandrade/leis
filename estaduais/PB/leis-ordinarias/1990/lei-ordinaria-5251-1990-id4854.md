@@ -13,29 +13,31 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.251, de 03 de abril de 1990
 
-GOVÊR NO DA PARAIB A
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
+GOVÊRNO DA PARAIBA
 
 LEI N.º 5.251 , de 03 de abril de 19 90
 
-Dá novos valore s aos níveis de ven cimento das Catego rias Funcio nais do Grupo Serviço s de Saúde e Assist ência SSA-10 00 , do Institu to de Previd ência do Estado da Paraíba -IPEP, e adota outras provid ências .
+Dá novos valores aos níveis de ven cimento das Categorias Funcionais do Grupo Serviços de Saúde e Assistência SSA-1000 , do Instituto de Previdência do Estado da Paraíba -IPEP, e adota outras provid ências .
 
-O GOVER NADOR DO ESTADO DA PARAÍB A: Paço saber que o Poder Legislativo decreta e eu sanc10110 a seguinte lei:
+O GOVERNADOR DO ESTADO DA PARAÍBA: Paço saber que o Poder Legislativo decreta e eu sanc10110 a seguinte lei:
 
-Art. lQ - Os níveis de vencim ento das catego rias Fug cionai s do Grupo Serviço s de Saúde e Assist ência, código SSA-10 00,do Institu to de Previd ência do Estado da Paraíba -IPEP, autarq uia vinculada à Secret aria da Admin istraçã o, passam a ter, a partir de lQ de fevere iro de 1990, os valore s consta ntes do Anexo Onico, Tabela s l a 3, a esta lei.
+Art. lQ - Os níveis de vencimento das categorias Fug cionais do Grupo Serviços de Saúde e Assistência, código SSA-1000,do Institu to de Previd ência do Estado da Paraíba -IPEP, autarq uia vinculada à Secretaria da Administração, passam a ter, a partir de lQ de fevereiro de 1990, os valores constantes do Anexo Onico, Tabelas la 3, a esta lei.
 
-Art. 2Q - Esta lei entra em vigor na data de sua publicaçã o.
+Art. 2Q - Esta lei entra em vigor na data de sua publicação.
 
-Art. 3Q - Revoga m-se as dispos ições em contrá rio.
+Art. 3Q - Revogam-se as disposições em contrário.
 
-PALÃCIO DO GOVERNO DO ESTADO DA PARA!BA, em João Pessoa , 03 de abril de 1990; l02Q da Proclam ação da Repúbl ica.
+PALÃCIO DO GOVERNO DO ESTADO DA PARA!BA, em João Pessoa, 03 de abril de 1990; l02Q da Proclamação da República.
 
 \_\_lj ç.......\_\_~ e,t..--" r l , L
 
 TARC!S IO DE MIRANDA BURITY GOVERNADOR
 
-JOVAN! PAULO NETO Secret ário da Admin istraçã o
+JOVAN! PAULO NETO Secretário da Administração
 
-FUIDCA DO NO D. OFICIAL 1 i") ~ · -:: ·.. I) .\ ·r .\ f.ill \_\_lJ t/ \_I \_ • tJ\_\_ yj 1f2. 19... G.\.i.INfl L Liv •L DO GOVERNADOR
+FUIDCADO NO D. OFICIAL 1 i")~ ·-:: ·.. I).\·r.\ f.ill \_\_lJ t/ \_I \_ • tJ\_\_ yj 1f2. 19... G.\.i.INfl L Liv •L DO GOVERNADOR
 
 ANEXO ÚNICO (Artigo 19, da Lei n9 5.251 /90)
 
@@ -47,28 +49,28 @@ SSA-1001 SSA-1002 SSA-1003 SSA-1004 SSA--1005 14.028,00 SSA-1006 SSA-1007 SSA-10
 
 t
 
-ANF.XO ÚNICO (Artiq o da Lei nQ 5.251 /90)
+ANF.XO ÚNICO (Artiqo da Lei nQ 5.251 /90)
 
-INSTIT UTO nF. PRF.VID~NCIA no ESTADO nA PARA ÍBA-IP EP GRTTPO: SF.RVICOS DR SA(JDF. E ASSIST~NCIA
+INSTITUTO nF. PRF.VID~NCIA no ESTADO nA PARAÍBA-IPEP GRTTPO: SF.RVICOS DR SA(JDF. E ASSIST~NCIA
 
-CônTG O: SSA-1 000
+CônTGO: SSA-1000
 
-Tah<'> la ?.
+Tah<'>la ?.
 
 CÓD IGO NÍVEL INICIA L DE VENCIMENTO (CR$)
 
-SSA-1 0?1 SSA-1 0/? 3.300 ,00 SSA-1 023
+SSA-10?1 SSA-1 0/? 3.300 ,00 SSA-1023
 
 t
 
-ANEXO ÚNICO (A rt ig o 19 da L ei n9 5. 25 1/ 9 o) INSTITUTO DE PREV ID~NCIA DO ES TADO DA PARAÍBA GRUPO: SERVIÇO DE - IP EP SAÚDE E ASSIST~N CIA CÓDIGO: SS A -1 00
+ANEXO ÚNICO (Art igo 19 da Lei n9 5.251/9o) INSTITUTO DE PREV ID~NCIA DO ES TADO DA PARAÍBA GRUPO: SERVIÇO DE - IP EP SAÚDE E ASSIST~N CIA CÓDIGO: SSA-100
 
-T ab el a 3
+Tabela 3
 
-C Ô D I G O NÍVEL IN IC IA L DE VENCIMENTO ( CR$ )
+C Ô D I G O NÍVEL INICIAL DE VENCIMENTO ( CR$ )
 
-SS A -1 03 1
+SSA-1031
 
-SS A -1 03 2 3. 10 0, 00 SS A -1 03 3
+SSA-1032 3.100,00 SSA-1033
 
 Jt

@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.779, de 27 de abril de 2009
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 Gerh:--:c·a E.>~ec•~~'iâ da Rc6::3'!to uc A tu~. L•>g·s:~çti ~, :.1a Ca3~ C: :il dv Gcvomuuth
 
 LEI No 8 . 779 , DE 27 DE ABRIL DE 2009

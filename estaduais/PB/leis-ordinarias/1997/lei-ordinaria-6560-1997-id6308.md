@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 6.560, de 28 de novembro de 1997
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 . ·~
 
 • ESTADO DA. PA.llA.ÍBA.

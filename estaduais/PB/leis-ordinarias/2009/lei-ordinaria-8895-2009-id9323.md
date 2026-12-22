@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.895, de 23 de setembro de 2009
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 Certifico , para os devidos finE>. Que esta
 
 LEI foi publica da no DOE nesta O" t" J.'LL I ' (~;}-JT;o. =- cí do

@@ -13,24 +13,26 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 7.734, de 18 de maio de 2005
 
-t'\JBLICAOO NO D!ARIO OFlt:IAL NESTA DATA Em,\_&11 QS. f \.fs:: 'IASINETI! CJ\111. 00 GOlll'RNAOOI'
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
+
+MUBLICADO NO DIARIO OFICIAL NESTA DATA 19. 05/05 GABINETE CIVIL DO GOVERNADOR
 
 ESTADO DA PARAÍBA
 
-LEINº 7.734 ' DE 18 DE MAIO DE2005
+LEIN° 7.734 , DE 18 DE MAIO DE 2005
 
-Concede o Titulo de Cidadão Paraibano ao Jornalista Geovaldo Vieira de Carvalho e dá outras providências.
+Concede o Título de Cidadão Paraibano ao Jornalista Geovaldo Vieira de Carvalho e dá outras providências.
 
-O GOVERNADOR 00 ESTADO DA PARAÍBA:
+O GOVERNADOR DO ESTADO DA PARAÍBA:
 
 Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 1º** Fica concedido o Título de Cidadão Paraibano ao Jornalista Geovaldo Vieira de Carvalho.
+**Art. 1°** Fica concedido o Título de Cidadão Paraibano ao Jornalista Geovaldo Vieira de Carvalho.
 
 **Art. 2°** Esta Lei entra em vigor na data de sua publicação.
 
 **Art. 3°** Revogam-se as disposições em contrário.
 
-PALÁCIO 00 GOVERNO 00 ESTADO DA PARAÍBA, em João Pessoa, ia de m";Lº Proclamação da República.
+PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 18 de maio de 2005; 117° da Proclamação da República.
 
-·\... ~lNH~LI~ Governador
+CÁSSIO CUNHA LIMA Governador

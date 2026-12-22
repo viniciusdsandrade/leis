@@ -13,20 +13,29 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 9.252, de 11 de novembro de 2010
 
-~:. ~ I ;!:;'F:;:;:l : ~ •. ~:" ~ ~ :: .' . : . ~ ':..~. - I ", !,':i:;\ :~. : . : .~~. ... :~ ". .... :.....
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI N° 9\_252 ,DE 11 DE NOVE:MIlRO DE 2010 AUTORIA: DEPUTADO BRANCO MENDES
+Certifico, para da 0empre2 40s0 Parte Daia
 
-Reconhece de Utilidade Pública a Associação Os Amigos do Encontro de Jovens com Cristo de João Pessua, localizada no Mnnicípio de Jono Pessoa, neste Estado.
+1215.2010.50
+
+|  | Gerência E •ec2: | Alos e |
+|---|---|---|
+|  | Loco:: 31203 |  |
+| LEI N° 9.252 | ,DE 11 DE NOVEMBRO | DE 2010 |
+
+AUTORIA: DEPUTADO BRANCO MENDES
+
+Reconhece de Utilidade Pública a Associação )s Amigos do Encontro de Jovens com Crist le João Pessoa, localizada no Município d João Pessoa, neste Estado.
 
 O GOVERNADOR DO ESTADO DA PARAÍBA:
 
-Faço saber qne o Poder Legislntivo decreta e cu sanciono a seguinte Lei:
+Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-A,-t. F Fica reconhecida de Utilidade Pública a Assoc iação Os Antigos do Enconu·o de Jovens com Cristo de João Pessua, localizada no Município de João Pessoa. neste Estado.
+**Art. 1°** Fica reconhecida de Utilidade Pública a Associação Os Amigos do Encontro de Jovens com Cristo de João Pessoa, localizada no Município de João Pessoa, neste Estado.
 
-**Art. 2°** Esta Lei entra cm vigor na data de sua publicação.
+**Art. 2°** Esta Lei entra em vigor na data de sua publicação.
 
-PALÁCIO DO GOVE~O DO ESTADO J).A-~ AÍBA. em J050 [>~'oo\_ u d, oov, m""" d, 'r'I"r'i,}';7'~:X- R,""lili,- .
+PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 11 de novembro de 2010, 122° da Proclamação da República
 
-.Jos~~rvfltiiN~ Gove aelor
+Governador

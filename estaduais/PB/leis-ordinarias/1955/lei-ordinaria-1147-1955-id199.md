@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 1.147, de 16 de fevereiro de 1955
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 • ~".. I ~,' , .
 
 GOV~R""O DA PARAlsA

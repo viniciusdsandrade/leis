@@ -13,28 +13,38 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 9.630, de 27 de dezembro de 2011
 
-Certifico, pata os d~vl~os nns, Que c st ~
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI foi publicada no DOE, Nosta Dala. :;;'8 I ~lP / ,:; ! \_\_ .L2-\_ ..:..LL ( I ·. ~ r' , • :0<..;10. éJ..<.\(, G\ \_ .<::,l .\_ Gerência Executiva de Registro <.lo A to s u LegislocAo do CSBa Civil do Go ... grm;!dor
+Certifico, para os devidos fins, que esta
 
-ESTADO DA PARAíBA
+LEI foi publicada no DOE, Nesta Data, 28 1 17 / 201?
 
-LEIN° 9,6 3 0 ,DE 27 DE DEZEMDRO DE 2011 AUTORIA: DEPUTADO JANDlJHY CARNEIRO
+Gerência Executiva de Registro de Alos u Legislação da Casa Civil do Governador
 
-Dispõe sobre o direito das entidades filantrópicas divulgarem seus trabalhos c comunicados através d:1S emissoras oliciais do Estado.
+ESTADO DA PARAÍBA
+
+LEI N° 9:630 , DE 27 DE DEZEMBRO DE 2011
+
+AUTORIA: DEPUTADO JANDUHY CARNEIRO
+
+Dispõe sobre o direito das entidades filantrópicas divulgarem seus trabalhos e comunicados através das emissoras oficiais do Estado.
 
 O GOVERNADOR DO ESTADO DA PARAÍBA:
 
-Faço saber que o Poder Legislativo decreta e cu sanciono a seguinte Lei:
+Faço saber que o Poder Legislativo decreta e eu
 
-**Art. 10** Fica permitida a divulgação nas emi ssoras radiofônicas pertelll.:enles ao governo do Estado da Paraíba, de campanhas de cunho educativo, editicantcs, de doação ou informação, para clltidadcs scm fin s lucrativos, scm custo para estas, no limite de 5 (cinco) minutos diários na programação de acordo com suas atividades afins.
+sanciono a seguinte Lei:
 
-Art, 2" Esta Lei entra em vigor na data de sua publicação .
+**Art. 1º** Fica permitida a divulgação nas emissoras radiofônicas pertencentes ao governo do Estado da Paraíba, de campanhas de cunho educativo, edificantes, de doação ou informação, para entidades sem fins lucrativos, sem custo para estas, no limite de 5 (cinco) minutos diários na programação de acordo com suas atividades afins.
 
-A.'L 3" Revogam-se as disposições em contrário.
+**Art. 2°** Esta Lei entra em vigor na data de sua publicação.
+
+**Art. 3°** Revogam-se as disposições em contrário.
 
 PALÁCIO DO GOVERNO DO ESTADO DA
 
-PARAÍnA , em João Pessoa, 27 de d e z e mbro , elc 2011; J 23 da Procl amayão da l~epú!~a. .
+PARAÍBA, em João Pessoa, 27 de dezembro , de 2011; 123° da Proclamação da República.
 
-( 2<-o-~ L~Q~A IUCARDO V1EIRA C()(JTINI-IO Governador
+tal tatil i RICARDO VIEIRA COUTINHO
+
+Governador

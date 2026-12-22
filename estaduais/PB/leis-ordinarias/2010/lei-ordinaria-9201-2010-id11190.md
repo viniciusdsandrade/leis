@@ -13,50 +13,56 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 9.201, de 29 de julho de 2010
 
-Cartifico, para os devid05 fins. qi.J8 t-!S!;' LE I loi f>lJblir'ada no DOE n"s'~ 1)-"8 A" (, ~:, ' L' . i ,lO rt1 ~ c{ .u . u.
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-I (A (A
+Certifico, para os devidos fins, que este LEl foi publicada no DOE, nesta Data 3./6c/1E
 
-Geréncia Executiva ti o Regislm 110 Atos ! t ;:>f;, :-, ! ? f ·~~ C• .-i;l. (;<3:;;" Civi! do Gc:.vnrrl2clo'
+Gerência Executiva de Registro de Alos r terstacáoria Casa Civil do Goverador
 
-LEI N" 9 .. 20 1 ,DE 2 9 DE JULHO DE 2010 AUTORIA: PODER EXECUTIVO
+LEI N° 9.201 ,DE 29 DE JULHO DE 2010
 
-Altera a Lei n° 6.379, de 02 de dezembro de 1996, que trata do Imposto sobl'e Operações Relativos fi Circulação de Mercadorias e sobre PI'estações de Serviços de Transporte Interestadual e Intermunicipal e de Comunicação ICMS, e dá outras provid ências.
+AUTORIA: PODER EXECUTIVO
+
+Altera a Lei n° 6.379, de 02 de dezembro de 1996, que trata do Imposto sobre Operações Relativas à Circulação de Mercadorias Transporte e sobre Prestações de Serviços de Transporte Interestadual e Intermunicipal e de • ICMS, e dá outras
 
 O GOVERNADOR DO ESTADO DA PARAÍBA:
 
-Faço saber que o Poder Leg islativo decreta e eu sa nciono a seguinte Lei:
+Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-Art. 1" Os dispositivos da Lei nO 6.379. de 02 de dezembro de 1996, a seguir enunciados, passam a vigorar com a seg uinte redação:
+**Art. 1º** Os dispositivos da Lei n° 6.379, de 02 de dezembro de 1996, a seguir enunciados, passam a vigorar com a seguinte redação:
 
-"Art. 115 ... ....................... .. ...... ...... ...... .. ..... .. ...... ..... .. ......... ..... ..
+"Art. 115.
 
-**Parágrafo único.** No caso de impugn ação parcial da ex igênc ia, a rec lamação apenas produzi rá os efeitos regulares se o co ntribuinte ou respo nsável promover o reco lhimento, à vista ou parce lada mente. da importância que reconhecer devida, até o ténnino do respectivo prazo .
+**Parágrafo único.** No caso de impugnação parcial da exigência, a reclamação apenas produzirá os efeitos regulares se o contribuinte ou responsável promover o recolhimento, à vista ou parceladamente, da importância que reconhecer devida, até o término do respectivo prazo.
 
-**Art. 120.** Findo o prazo da intimação, sem pagamento do débito ou o seu parcelamento, nem apresentação da reclamação, o funcionário responsável cenificará o não recolllimento, prov idenciará a lavratura do termo de reve lia e encaminhará os autos à autoridade preparadora, pru'a cumprimento do d isposto no arti go anterior.
+**Art. 120.** Findo o prazo da intimação, sem pagamento do débito ou o seu parcelamento, nem apresentação da reclamação, o funcionário responsável certificará o não recolhimento, providenciará a lavratura do termo de revelia e encaminhará os autos à autoridade preparadora, para cumprimento do disposto no artigo anterior.
 
-A li . 125 ..... " ...... ." ..... ........... ........ ........ ............ ............ .... ......... .
+Art. 125.
+
+am
 
 **§ 2°** Na hipótese do parágrafo anterior, o recorrente, sob pena de preclusão do recurso, deverá pagar, no prazo deste artigo, a parte não litigiosa."
 
-Art. ZO Ficam acrescentados à Lei nO 6.379, de 02 de deze mbro de 1996, os seguintes dispos itivos:
+**Art. 2°** Ficam acrescentados à Lei n° 6.379, de 02 de dezembro de 1996, os seguintes dispositivos:
 
-"Art. 31. .. .......... ..................... .................. ...................... ............ .
+"Art. 31.
 
-IX - os adqui.rentes de ficha, cartão ou assemelhados, provenientes de outra unidade da Federação, destinados à prestação onerosa de serviço de co municação, para utilização , exclusivamente, em tcrminai s de uso público e m geral.
+IX - os adquirentes de ficha, cartão ou assemelhados, provenientes de outra unidade da Federação, destinados à prestação onerosa de serviço de
 
-**Art. 32** ........................................................................................ .
+comunicação, para utilização, exclusivamente, em criminais de uso público em
 
-IX - a concessionária de serviço de comunicação estabelecida neste Estado, pelo imposto não recolhido, no todo ou em parte, em relação ao serviço prestado, na hipótese do inciso IX do art. 31 ".
+**Art. 32.** ..
 
-**Art. 3** ° Fica acrescentado o § 2° ao art. 44 da Lei n° 6.379, de 02 de dezembro de 1996, com a redação ad iante enunciada, ficando renumerada o seu atual parágrafo único para § 10
+IX - a concessionária de serviço de comunicação estabelecida neste Estado, pelo imposto não recolhido, no todo ou em parte, em relação ao serviço prestado, na hipótese do inciso IX do art. 31".
 
-**§ 2°** O disposto na alínea "b" do inciso Il do § 10 ap li ca-se, também, a outras fontes de energia."
+**Art. 3º** Fica acrescentado o § 2° ao art. 44 da Lei n° 6.379, de 02 de dezembro de 1996, com a redação adiante enunciada, ficando renumerada o seu atual parágrafo único para § 1°
 
-**Art. 4°** Ficam convalidados os procedimentos referen tes à utilização de crédito fiscal compatíveis com as alterações intJOduzidas pelo art. 3° desta Lei , adotados até a data da sua publi.eação.
+**§ 2°** O disposto na alínea "'" do inciso II do § 1º aplica-se, também, a outras fontes de energia."
 
-**Art. 5°** Esta Lei entra cm vigor na data de sua publicação.
+**Art. 4º** Ficam convalidados os procedimentos referentes à utilização de crédito fiscal compatíveis com as alterações introduzidas pelo art. 3° desta Lei, adotados até a data da sua publicação.
 
-PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA , em João Pessoa, 29 de julho , de 2010; 122° da
+**Art. 5°** Esta Lei entra em vigor na data de sua publicação.
 
-JoÇh~ ~A Go A
+PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 29 de julho , de 2010; 122° da Proclamação da República.
+
+Governador

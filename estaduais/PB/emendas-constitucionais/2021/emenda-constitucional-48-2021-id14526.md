@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Emenda Constitucional nº 48, de 09 de novembro de 2021
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 ASSEMBLEIA LEGISLATIVA 00 ESTADO DA PARAÍBA
 
 CASA DE EPÍTÁCIO PESSOA GABINETE DA PRESIDÊNCIA

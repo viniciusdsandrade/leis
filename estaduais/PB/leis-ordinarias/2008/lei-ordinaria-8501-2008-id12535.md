@@ -13,24 +13,30 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.501, de 19 de março de 2008
 
-'''::e r tificú. pa!";.:J ns de'!idns flrJ~. '"I Ir.
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-:' ~':'. &I '.t:! foi pubnr,~;.1.- 1 ) :>OE. n0S:d fl .. :!.j ,. :)0-Z:/' ~\_L, ( ;~\_:~..~..ç;z[-- ,. "';~f,~n.-:la Execut.V;i d~ R)omtrn;ia !'l.'. :.,; (> ,.. , " qt",;(1r:t'ln rl~ Casa Ci'Jit do GOVefnd,1r:r
+Certifico, para os devidos rins. → sle LEl foi publicada no DOE, nesta Dura 20103/08
 
-STADODA PARAÍBA
+Terência Executiva de Registro de Atos e 1. caislação da Casa Civil do Governador
 
-LEI N° 8 . 501 , DE ] 9 DE MARÇO DE 2008
+STADO DA PARAÍBA
 
-Recon hccc dc Utilidadc Pública Estad ual l\ Associação dos Produto.'cs dc Lcite de Gua rabira, localizada no mun icípio de GmulIbira, e dá outras providências,
+LEI N° 8.501 , DE 19 DE MARÇO DE 2008
 
-o GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei :
+Reconhece de Utilidade Pública Estadual a Associação dos Produtores de Leite de Guarabira, localizada no município de Guarabira, e dá outras providências.
 
-**Art. 10** Fica reconhecida de Utilidade Públ ica hstadual a Associação dos Produtorcs dc Leitc de Guarabira, locali zada no Mwücípio de Guarabi ra, neste Estado.
+O GOVERNADOR DO ESTADO DA PARAÍBA:
 
-Arl. 2° Esta Lei entra em vIgor na data de sua publicação.
+Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-Art. 3" Revogam-se as disposições em contrário.
+**Art. 1°** Fica reconhecida de Utilidade Pública Estadual a Associação dos Produtores de Leite de Guarabira, localizada no Município de Guarabira, neste Estado.
 
-PALÁCIO DO GOVERNO DO ESTADO DA PARArnA, em João Pessoa, 19 de março de 2008; 1200 da Proclamação ela República.
+**Art. 2°** Esta Lei entra em vigor na data de sua publicação.
 
-) -;! / CÁSSi'&ê'UN'IC\'tJMA Governador
+**Art. 3°** Revogam-se as disposições em contrário.
+
+PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 19 de março de 2008; 120° da Proclamação da República.
+
+CÁSSIO CUNHA LIMA
+
+Governador

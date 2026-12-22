@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.103, de 21 de novembro de 2006
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 f\IBbiQADO NO OIÃRIO OAC&AL MSTA DATA .~. ~jiC?.Ó ra;u ......... 71-- \* ESfADO DA PARAÍBA
 
 LEIN• 8.103 'DE 21 DE NOVEMBRO DE2006

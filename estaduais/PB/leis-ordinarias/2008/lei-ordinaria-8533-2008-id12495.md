@@ -13,22 +13,28 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.533, de 07 de maio de 2008
 
-LEI N° 8.533 • ESTADO DA PARAÍBA
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-,DE (17 DE Gerência Executiva de Registro ·~il AIos e LCGISI~~'~ ~" CaS3 Civil do GoY6nUldor
+Certifico, para os devidos fins, r: \* nota E joi publicada na DOE, nesta Dat 08 105108 - Cara dicio Só Serência Executiva de Registro de Atos e Legislaçãe de Casa Civil do Govemada
 
-MAIO DE 2008
+ESTADO DA PARAÍBA
 
-Institui o Dia Estadual da Ressuscitação Cardiopulmonar.
+| LEI N° 8.533 | , DE | 07 DE | MAIO | DE 2008 |
+|---|---|---|---|---|
+|  |  | Institui • Dia Estadual |  | da |
 
-o GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
+Ressuscitação Cardiopulmonar.
+
+O GOVERNADOR DO ESTADO DA PARAÍBA:
+
+Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
 **Art. 1°** Fica instituído o Dia Estadual da Ressuscitação Cardiopulmonar, a ser comemorado, anualmente, no dia 09 de novembro.
 
-**Art. 2°** Esta Lei entra em vtgor na data da sua publicação.
+**Art. 2°** Esta Lei entra em vigor na data da sua publicação.
 
 **Art. 3°** Revogam-se as disposições em contrário.
 
-PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 07 de m de 2008; 120° da Proclamação da República.
+PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, o7 de mata de 2008; 120° da Proclamação da República.
 
-LIMA Governador
+-CÁSSIO CUNHA LIMA Governador

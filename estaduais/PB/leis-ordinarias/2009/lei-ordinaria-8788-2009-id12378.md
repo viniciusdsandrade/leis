@@ -13,18 +13,24 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.788, de 05 de maio de 2009
 
-t... lO. : .' . I. r', .....
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
+
+Certifina a020s devidos fins, que esta 1.51 061 305/0800E, necla Data crania.
 
 ESTADO DA PARAIBA
 
-LEIN Q B.7BB DE 05 DE MAIO DE 2009.
+LEI N° 8.788 DE 05 DE MAIO DE 2009.
 
-Denomina de Domício Rodrigues de Holanda o edífício Sede da 9" Gerência Regional de Saúde do Estado da Paraíba, localizado no Município de Cajazeiras, neste Estado.
+Denomina de Domício Rodrigues de Holanda o edifício Sede da 9ª Gerência Regional de Saúde do Estado da Paraíba, localizado no Município de Cajazeiras, neste Estado.
 
-o GOVERNADOR DO ESTADO DA PARAlBA : Faço saber que o Poder Legislat ivo decreta e eu sanciono a seguinte Lei:
+O GOVERNADOR DO ESTADO DA PARAIBA:
 
-**Art. 10** Fica denom inado de Domício Rodrigues de Holanda o edificio sede da 9" Gerência Regional de Saúde do Estado da Paraíba, locali zado na cidadc de C,~azciras, neste Estado.
+Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-Art. 2" Esta Lei entra em vigor na data de sua publicação.
+**Art. 1°** Fica denominado de Domício Rodrigues de Holanda o edificio sede da 9ª Gerência Regional de Saúde do Estado da Paraíba, localizado na cidade de Cajazeiras, neste Estado.
 
-PALÁCIO DO GOVERNO DO ESTADO DAPARAffiA, em João Pessoa, 05 de maio de 2009.; 121 0 da Proclamação da Repúbl ica.
+**Art. 2°** Esta Lei entra em vigor na data de sua publicação.
+
+PALÁCIO DO GOVERNO DO ESTADO DAPARAIBA, em João Pessoa, 05 de maio de 2009.; 121° da Proclamação da República.
+
+Goyernador

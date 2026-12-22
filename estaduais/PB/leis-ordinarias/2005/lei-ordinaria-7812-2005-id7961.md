@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 7.812, de 16 de setembro de 2005
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 LEI N9 1 .a12 t • ESTADO DA PARAÍBA
 
 DE 16 DE SETEMBRO Gerên a ExecutJva de R . , lep1sla~oda Casa CMl~~v:=.f

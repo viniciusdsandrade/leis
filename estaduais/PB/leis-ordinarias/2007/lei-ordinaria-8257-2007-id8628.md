@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.257, de 25 de junho de 2007
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 r: ertlfico, para os devidos fins, QGe esm ,-EI foi publicada no DOE, nesta Data J6 06 O
 
 Gerên . Executiva de Registro de Atos t:. Leg.s1ac:'" .fel Casa Civil do Governador

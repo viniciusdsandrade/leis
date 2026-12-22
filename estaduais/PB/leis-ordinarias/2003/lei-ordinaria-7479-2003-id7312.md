@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 7.479, de 01 de dezembro de 2003
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 PUBLICADO DIÁRIO OFICIAL NESTA DATA
 
 Em,~ l J/l 1 o2> QASJNET~C!Vll fH:' (;O'il'ERNAOOfl ESTADO DA PARAÍBA

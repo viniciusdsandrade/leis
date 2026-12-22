@@ -13,28 +13,26 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.629, de 06 de julho de 1992
 
-GOVÊRN O DA PARAIBA
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI N.º 5. 629 , de 06 de julho de 19 92
+LEI N.° 5.629 , de 06 de julho de 19 92
 
-Reconhe ce de Utilidad e Pública a Associação de Amigos e Morador es do Balea- do, com sede e foro na cidade de João Pessoa, neste Estado e dá outras providência s.
+Reconhece de Utilidade Pública a Associação de Amigos e Moradores do Baleado, com sede e foro na cidade de João Pessoa, neste Estado e dá outras providências.
 
-O GOVERN ADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanc10110 a seguinte Lei:
+O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-Art. lQ - Fica reconhe cida de Utilidad e Pública a Associação de Amigos e Morador es do Baleado , com sede e foro na cidade de João Pessoa, no Estado da Paraíba.
+**Art. 1°** - Fica reconhecida de Utilidade Pública a Associação de Amigos e Moradores do Baleado, com sede e foro na cidade de João Pessoa, no Estado da Paraíba.
 
-Art. 2Q - Esta Lei entrará em vigor na data de sua publicação .
+**Art. 2º** - Esta Lei entrará em vigor na data de sua publicação.
 
-Art. 3Q - Revogam -se as disposiç ões em contrár io.
+**Art. 3º** - Revogam-se as disposições em contrário.
 
-PALÃCIO DO GOVERNO DO ESTADO DA PARA!BA, em João Pessoa, 06 de julho de 1992; 104Q da Proclama ção da Repúbli ca.
+PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 06 de julho de 1992; 1048 da Proclamação da República.
 
-GOVERNADO
+RÓNALDO CUNHA LIMI GOVERNADOR
 
-Inaldo Rocha Leitão Secretá rio da Justiça , Cidadan ia e Meio Ambient e
+Inaldo Rocha Leitão Secretário da Justiça, Cidadania e Meio Ambiente
 
-CAE/nvs
+CAE/nvs MUBLICADO NO D. OFICIAL
 
-Km UC AO O NO D. OFICIAL DESTA DATA a.\_f!\_~ 1 o~ 11 , ~ '4JI NE TE Cl v'IL DO GQ 'Ell.N / .•
-
-V
+DESTA DATA 1 08/07/19 ALBINETE CIVIL DO GOVERNADOR

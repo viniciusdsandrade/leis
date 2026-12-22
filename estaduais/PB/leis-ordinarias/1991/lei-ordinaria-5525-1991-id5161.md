@@ -13,26 +13,24 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.525, de 26 de dezembro de 1991
 
-GOVÊRN O DA PARAÍBA
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LFI N. 0 5.525 , de 26 de dezembro de 1991
+GOVÊRNO DA PARAÍBA
 
-Reconhe ce de .Utilida de Pública o Centro Assiste ncial de Riacho de Santo An tonio.
+LFI N.° 5.525 . de 26 de dezembro de 1991
 
-O GOVERN ADOR DO ESTADO DA PARAÍBA : Faço saber que o Poder L e g is 1ativo decreta e eu sanc10no a seguinte Lei:
+Reconhece de Utilidade Pública o Centro Assistencial de Riacho de Santo An tonio.
 
-**Art. 10** - Fica reconhe cida de Utilidad e Pública o Centro Assiste ncial de Riacho de Santo Antonio , com sede na Praça de Santo Antonio , Vila de Riacho de Santo Antonio deste municíp io.
+O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 20** - Esta Lei entrará em vigor na data de sua publicaç ão, revogada s as disposiç ões em contrár io.
+**Art. 1º** - Fica reconhecida de Utilidade Pública Centro Assistencial de Riacho de Santo Antonio, com sede na Praça de Santo Antonio, Vila de Riacho de Santo Antonio deste município.
 
-PALÃCIO DO GOVERNO DO ESTADO DA PARA!BA, em João Pes soa, 26 de dezembro de 1991; 1030 da Proclam ação da Repúbli ca.
+**Art. 2º** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário.
 
-Inaldo Rocha Leitão Secretá rio da Cidadan ia e Justiça
+PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pes soa, 26 de dezembro de 1991; 103º da Proclamação da República.
+
+GOVERNADOR
+
+Inaldo Rocha Leitão Secretário da Cidadania e Justiça
 
 CAE/nvs
-
-p\_r~r . . . . '\ \_.~ ~ , ' ' 1
-
-)l /~ ~/ J 1
-
-•". \_,' -.-- í '

@@ -13,7 +13,9 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.602, de 17 de junho de 1992
 
-À p-.;SLI .;AÇÀO N) DIÀ ') OFICIAL A PUBLICAÇAO NO DPL Úb 92 ~m ....JJ. . ../. ···········'·r··········~ Em i :t 1 ü G 1 "l Z. . . . . .+eL1 . . ~\_t-. r"'l\;~---- >--:ç •.-t ' l ' . -:o , ....t~t;--·· A( ;~ 1= <;;1~~ :: 1: ·,;\_ ' : ~j, ~I ';·, ..--1.,..;i...i...... OQ DA PARAISA ASSEll/IBLEIA LEGISLATIVA CASA DE EPIT ÁCfO PESSOA
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
+À p-.;SLI .;AÇÀO N) DIÀ ') OFICIAL A PUBLICAÇAO NO DPL Úb 92 ~m ....JJ. . ../. ···········'·r··········~ Em i :t 1 ü G 1 "l Z. . . . . .+eL1 . . ~\_t-. r"'l\;~---- >--:ç•.-t ' l ' . -:o , ....t~t;--·· A( ;~ 1= <;;1~~:: 1: ·,;\_ ' : ~j, ~I ';·, ..--1.,..;i...i...... OQ DA PARAISA ASSEll/IBLEIA LEGISLATIVA CASA DE EPITÁCfO PESSOA
 
 LEI Nº 5.602 de 17 de junho de 1992.
 
@@ -27,7 +29,7 @@ Art 12 - O Poder PÚblico Estadual, no âmbito de suas atribuições, penalizar�
 
 Parágrafo Único - Consi.deram-se como práticas restritivas' aos direitos da mulher, entre outras, a adoção de medidas não previstas na legislação pertinente e, especialmente:
 
-1 - exigência ou solicitação de comprovante de esteriliza- çao para admissão ou permanência no emprego;
+1 - exigência ou solicitação de comprovante de esterilizaçao para admissão ou permanência no emprego;
 
 2 - exigência ou solicitação de teste de urina ou sangue para verificação do estado de gravidez, em processos de seleção para admissão ao emprego;
 
@@ -41,32 +43,36 @@ Parágrafo Único - Consi.deram-se como práticas restritivas' aos direitos da m
 
 6 - fazer revistas intimas ao final de cada expediente.
 
-19JCAOO NO D. OFiaAL DFST .. D.-\ T t. 1-.\_lf j \_\_ # \_\_ . ,,\_
+19JCAOO NO D. OFiaAL DFST.. D.-\T t. 1-.\_lfj \_\_# \_\_ . ,,\_
 
-EST ADQ DA PARAISA ASSEí\/lBLEIA LEGISLA TIVA CASA DE EPITÁC!O PESSOA
+ESTADQ DA PARAISA ASSEí\/lBLEIA LEGISLATIVA CASA DE EPITÁC!O PESSOA
 
-**Art. 29** - Aos infr ator es dest a Lei sera o apli cada s, cumu la ' tivam ente ou não, as segu inte s pena lida des: I - adve rtên cia; II mult a; men to; III susp ensa o temp orár ia de auto riza ção de func iona IV cass ação de auto riza ção de func iona men to; perm issão ou V - susp ensã o ou cass ação de auto riza ção, ; conc essã o outo rgad as pelo Pode r PÚb lico Esta dual
+**Art. 29** - Aos infratores desta Lei serao aplicadas, cumula ' tivamente ou não, as seguintes penalidades:
 
-VI - susp ensã o temp orár ia de insc riçã o esta dual ;
+I - advertência; II multa; mento; III suspensao temporária de autorização de funciona IV cassação de autorização de funcionamento; permissão ou
 
-VII - impe dime nto de aces so a créd itos esta duai s;
+V - suspensão ou cassação de autorização, ; concessão outorgadas pelo Poder PÚblico Estadual
 
-VIII - inac essi bilid ade a cada stro s e proc edim ento s licit Ó- reta . rios real izad os pela adm inist raçã o dire ta e indi
+VI - suspensão temporária de inscrição esta dual;
 
-**§ 12** - - As pena s prev ista s nos inci sos I e IV sera o apli ca-
+VII - impedimento de acesso a créditos esta duais;
 
-das prog ress ivam ente .
+VIII- inacessibilidade a cadastros e proc edimentos licitÓreta. rios realizados pela administração direta e indi
 
-**§ 22** - A mult a prev ista no inci so II vari ará de 10 a 1.00 0 unid ade fisc al que ve- UFIR (Uni dade Fisc al de Refe rênc ia) ou outr a nha sub stitu i-la .
+**§ 12** - - As penas previstas nos incisos I e IV serao apli ca-
 
-Lei será feit a
+das progressivamente.
 
-**Art. 32** - A apur açao das infr açõe s a esta o com pete nte, assegur~ em proc edim ento próp rio, inst aura da pelo Órgã do ao acus ado ampl o dire ito de defe sa. - Qual quer cida dão pode rá com unic ar ao Órgã o comp~
+**§ 22** - A multa prevista no inciso II vari ará de 10 a 1.000 unidade fiscal que ve- UFIR (Unidade Fiscal de Referência) ou outra nha substitui-la.
 
-**Art. 42** tent e as infr açõe s à pres ente Lei. de sua pub lica -
+Lei será feita
 
-**Art. 52** - Esta Lei entr· a em vigo r na data - çao.
+**Art. 32** - A apuraçao das infrações a esta o competente, assegur~ em procedimento próprio, instaurada pelo Órgã do ao acusado amplo direito de defesa. - Qualquer cidadão poderá comunicar ao Órgã o comp~
 
-**Art. 62** - Revo gam- se as disp osiç ões em con trár io.
+**Art. 42** tente as infrações à presente Lei. de sua publica-
 
-em João • ASSEMBLÉIA LEGISLATIVA DO ESTADO DA PARAÍBA, Pess oa,1 7 de junh o de 1992 ; 12ª Leg islat urf
+**Art. 52** - Esta Lei entr·a em vigor na data - çao.
+
+**Art. 62** - Revogam-se as disposições em con trário.
+
+em João• ASSEMBLÉIA LEGISLATIVA DO ESTADO DA PARAÍBA, Pessoa,17 de junho de 1992; 12ª Legislaturf

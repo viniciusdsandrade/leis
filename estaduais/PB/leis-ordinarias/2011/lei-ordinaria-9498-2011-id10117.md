@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 9.498, de 27 de outubro de 2011
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 Certifico. para os devidos fins. quê esla
 
 LEI foi publicada no DOE, 'iCJ N"ta Data, '\_\_ .... l \_. ~. 10 1'20 .i~~\_I:...\_~." II ~' /, /r (L.>610\ .\_\_ LA 0\ '" CL. :::\_=~'a-éExecuthia de Registro de Atos 8 ESTADO DA P ARAíJJNialaçãO d. c••• C'vll do Governador

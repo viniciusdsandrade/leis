@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 9.912, de 31 de outubro de 2012
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 Certifico, para O~ dovldoa fins, quo 0"1,, .
 
 LEI foi publicada rIO DO '" Nasl ( .Dal a d..i-:lL ..i. o~?(Jf~J ~.. , J .' , ./..,- - , .~ -,V\ O. ,,7\ Gerênci a E x"o cutlva do R OI"I;stro' . 1·..'6- ··..·:·" O·' L ~I . I ," "U Mo .- ...... lt a .....,.o dn Cn~ a Ci O/fi do G.::vfJrn ~'1dor ESTADO DA PARAÍBA ASSEMBLÉIA LEGISLATIVA

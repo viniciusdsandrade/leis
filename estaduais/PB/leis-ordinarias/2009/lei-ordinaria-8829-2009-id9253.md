@@ -13,24 +13,28 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.829, de 12 de junho de 2009
 
-Certifico. pa;.J os d?•:ir',-. t· f.·1~ ,u. \_...\_. ,,1 p,-:..s,i .,:.. 1
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-,nubii""'r!~ ... ,\_t "" ~
+Certifico, para os devidos fina, que esia
 
-. ,... ,: ... -4d:f-. G , C?\_?': " .. •.:.
+LEi foi publicada no DOE, nesta Data 14106/09
 
-LEI k" .I J.l .... \_ 'l ,....., ···f:. a u.:::o ~· : ( ii~ tf:~- r.• . l , I> . ...... ... ''f.... • •• f, ~), ,-- ·~?> r
+Gerência Executiva de Registro de Alos e Lepsiação de Casa Civil do Governador
 
-Gc:ên.:tc Exo-u·· . ... Ren.stro A~ At \_,.. uV.11.Jr. L,~ c. a~o ·~ "' ·· "~ os e o • ,. C.-: l-a:>a C i\ u do Go•:emaoO!' L EI N B . 8?9 , DE l 2 DE JUNTIO DE 2009 . AlJTORIA : DEPUTADO BRANCO MENDES
+LEI N° 8.829 , DE 12 DE JUNHO DE 2009
 
-Concede o Título de Cidadão Paraibano ao Senhor Raimundo Nonato da C osta.
+AUTORIA: DEPUTADO BRANCO MENDES
 
-O GOVERNADOR DO ESTADO DA PARAÍBA :
+Concede o Título de Cidadão Paraibano ao Senhor Raimundo Nonato da Costa.
 
-Paço saber que o Poder Legislativo decreta e eu sanciono a segui nte l.ci:
+O GOVERNADOR DO ESTADO DA PARAÍBA:
 
-**Art. 1o** Fica concedido o Título de C idadão Paraib ano ao Senhor Raimundo Nona to da Costa, pelos relevantes serv iços prestados ao Estado da Pa ra íba.
+Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte l.ci:
 
-Art. r Esta Le i entra em vigor na data de sua publicação.
+**Art. 1º** Fica concedido o Título de Cidadão Paraibano ao Senhor Raimundo Nonato da Costa, pelos relevantes serviços prestados ao Estado da Paraíba.
 
-PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA. em João Pessoa, 1 2 de junh o , de 2009; 12 13 da Proclamação da República.
+**Art. 2°** Esta Lei entra em vigor na data de sua publicação.
+
+PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 12 de junho , de 2009; 121ª da Proclamação da República.
+
+Governador

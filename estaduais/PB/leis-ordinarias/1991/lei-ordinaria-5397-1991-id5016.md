@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.397, de 24 de abril de 1991
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 COVÍ':RNO DA PARAIBA
 
 LEI N.° $.397 , de 24 de abril de 1991

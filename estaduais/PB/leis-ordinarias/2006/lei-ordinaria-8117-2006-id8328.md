@@ -13,9 +13,9 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.117, de 18 de dezembro de 2006
 
-PUBLICADO NO ot.\tUO OflClAL NESTA DATA Á L EM: 1 o-' .)LtJl(L\_ caiã'Ctvil do Governador ESTADO DA PARAÍBA
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI No 8.117 ,DE 18 DE DEZEMBRO DE 2006
+LEI N° 8.117 , DE 18 DE DEZEMBRO
 
 Declara de Utilidade Pública a Organização de Assistência aos Portadores de Necessidades Especiais OAPNES - Papel Marchê e dá outras providências.
 
@@ -23,12 +23,16 @@ O GOVERNADOR DO ESTADO DA PARAÍBA:
 
 Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 1o** Fica declarada de Utilidade Pública a Organização de Assistência aos Portadores de Necessidades Especiais, OAPNES - Papel Marchê.
+**Art. 1°** Fica declarada de Utilidade Pública a Organização de Assistência aos Portadores de Necessidades Especiais, OAPNES - Papel Marchê.
 
 **Art. 2°** Esta Lei entra em vigor na data de sua publicação.
 
 **Art. 3°** Revogam-se as disposições em contrário.
 
-PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 18 de deze mbro de 2006; 118° da Proclamação da República. /~~ ( \ \_,,../; I I . \_. . . / ,. f , .. I ,: (
+PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 18 de dezembro de 2006; 118° da Proclamação da República.
 
-~~~~ - .,...,.N~ Governador
+CASSIO CUNHA LIMA
+
+Governador
+
+PUBLICADO NO DIARIO OFICIAL NESTA DATA EM 19 12,06 Casa Clvil do Governador DE 2006

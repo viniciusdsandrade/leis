@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.028, de 16 de junho de 2006
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 PUBLICADO NO DIÃRIO OFICIAb NESTA DATA
 
 E·>tJ.\_~-l---OÓ.. tas:}) !t1r.v.1.J ii.o .06\_r. Vf :$1>,w-·v.<·1J "

@@ -13,22 +13,28 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.710, de 03 de dezembro de 2008
 
-. ~ê ,, ~ .:.•--, ,,\_ : e'
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-\_ . . . >...ar ~\_ . ~ ~ . :n;$
+Certifico, para os devidos fins, que este
 
-ESTADO DA PARAíBA / LE I NU 8.7JO , DE O:J DE DE ZEMBRO D E 2008
+LEI foi publicada no DOE, neste Dara 05122100
 
-Concede Título de C idadã Paraibana à S enhor"a Rcoina b
+Gorénda Executiva de Registro de Atos n Lestação do/ Casa Civil do Govemario»
 
-Castelo de Coul'o"
+ESTADO DA PARAÍBA
 
-o GOV ERNADOR no ESTADO DA PARAíBA: Faço sabc r que 11 Pudcr I,egislati vo dec re ta e cu s:lncionu a seguint e Le i:
+LEI N° 8.710 , DE 03 DE DEZEMBRO DE 2008
 
-Ar"r. ) 0 Fi ca co ncedido Q Tít.ul o de Cid adã Para ibana ~I Senh ora Regina aSlelo de Cout o, autora cio Livro " Asse mbl é ia de Deus - Fatos Ve ríd icos so bre sua fun da<,: àn na Para íba", pelos releva ntes e notóri os serviços prestad os à Igre ja Evan gé li ca Assembl éia de Deus na Paraíba.
+Concede Título de Cidadă Paraibana à Senhora Regina Castelo de Couto.
 
-Ar"L 2" Esta Lei entra em vIgo r na data de sua pu bli cação.
+O GOVERNADOR DO ESTADO DA PARAÍBA:
 
-PA LÁC IO DO GOVbR NO DO ESTADO DA PA RA I BA, em .J oào Pcs sn<l, 0 3 de d p.zc mb r o de 2008; 120 0 da Proc lamação da Repú blica .
+Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-v---;:C:;-;A~.::::r-,-:{U N H L~ Governador
+**Art. 1º** Fica concedido o Título de Cidada Paraibana a Senhora Regina Castelo de Couto, autora do Livro "Assembléia de Deus - Fatos Verídicos sobre sua fundação na Paraíba", pelos relevantes | notórios serviços prestados à Igreja Evangélica Assembléia de Deus na Paraíba.
+
+**Art. 2°** Esta Lei entra em vigor na data de sua publicação.
+
+PALÁCIO DO GOVERNO DO ESTADO DA PARAIBA, em João Pessoa, o3 de dezembro de 2008; 120º da Proclamação da República.
+
+CASSIO CUNHA LIMA Governador

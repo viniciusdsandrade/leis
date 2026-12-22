@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.055, de 05 de julho de 2006
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 ~~~ . ... . l'·~..~~- -~. ;:..•. PUBLICADO NO DIAR\0 OAC\AL NESTA OATA d.. ·-· - -·~ ' . ......... é' I .d-1\_ EM·... .();:::"·1~1 ···· d - "}"Gov erna or C &S8 CIV o ESTADO DA PARAÍBA
 
 LEI No 8.055 ,DE 05 DE JULHO DE2006

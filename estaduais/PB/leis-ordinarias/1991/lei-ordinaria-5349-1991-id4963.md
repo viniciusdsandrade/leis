@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.349, de 09 de janeiro de 1991
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 " GOVÊ RNO DA PARAIBA
 
 LEI N.º 5.349 , de 09 de janeir o de 19 91

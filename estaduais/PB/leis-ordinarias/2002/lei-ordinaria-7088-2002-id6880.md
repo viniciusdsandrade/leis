@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 7.088, de 28 de maio de 2002
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 '~ \*~
 
 LEI N. 0 7. 088 , DE 28 DE MAIO D 2002

@@ -13,42 +13,72 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.967, de 15 de setembro de 1994
 
-ESTACO OA f'ARAiBA
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-ASSE1\1BLÉIA LEGISL ATIVA CASA DE Ef'ITÁCID PESSOA
+LEI N° 5.967 de 15 de setembro de 1994.
 
-LEI NQ 5.967 de. 15 de 4e.temblw de. 1994.
+Qualifica como Hospital de Referência, o Hospital do Município de Cubati, pertencente a FUSEP, e dá outras providências.
 
-Qualifri.= como Ho4pita.l de. Re.6eJZ.ê.n.ci.a, o Ho4pita.l do Mu.n.i.cZp.W de cuba.d, peJLt:e.nc.e.n.t:e. a. FUSEP, e. dá. ou;tJuu. plr.0- v.úlinc.úu. •
+O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA DO ESTADO DA PARAIBA,
 
-O PRESIVEWTE VA ASSEMBLfIA LEGISLATIVA VO ESTAVO lÃ PARAfBA, 6a.z 4a.beJL que. a. Af..1>e.mblúa. Le.g.ú.la.tiva. a.p!tovou e. e.u, 6ulC!Uldo na.6 PaJÜig1ta.60<1 3Q e. 7Q da. Con.6.t-U:túc;ã.o E<1.ta.dua.l, p1tomulgo a. 4e.gtún.te. Lu:
+faz saber que a Assembléia Legislativa aprovou e eu, fulcrado nos Parágrafos 39 e 7º da Constituição Estadual, promulgo a seguinte Lei:
 
-A!Lt. JQ - F~ea. quali6~ea.da coma Ho.1>p~ de. 1te.6eJLên~, o Ho4p~ do Mu~C.Zp~o de. Cuba..tZ - PB, pe.lt.te.nce.n.te. a.o 4Q niicle.o Re.g~ona.l de. Sa.iide. do E4.ta.do da. Pa..iuUba., e. <1ob a. ~e.c;ã.o da. FUSEP.
+**Art. 1º** - Fica qualificado como Hospital de referência,
 
-A!Lt. 2Q - E<1.ta. Lu e.n.tlta. e.m v>lgo1t na. da.ta. de. .1iua. pubüca.- c;a.o. A!Lt. 3Q - Re.voga.m-.6e. M fup0.6~c;õu e.m corWÚÍ!rÁ.o.
+Hospital do Município de Cubati - PB, pertencente ao 49 núcleo Regional de Saude do Estado da Paraíba, e sob a direção da FUSEP.
 
-Pa.co da. A44e.mbté.i.a. Le.g.l6.lativa. do E4.ta.do da. PaJuÜ'.ba., Joã.o Pu4oa., 15 de. 4de.mblw de. 1994.
+**Art. 2º** - Esta Lei entra em vigor na data de sua publica-
 
-P:DLIC,\DO ~70 :JIÁRIO OFICIAL DE 22 • 09 • 94 REPUBLICADO PO:'.. INCORREÇÃO
+ção.
 
-REPliDLH '; \~: .) ..
+**Art. 39** - Revogam-se as disposições em contrário.
 
-p,1}21,:\_,m·" j'; \'.1~4 1 ). ()~',.;. \_,,..,;·lL
+Paço da Assembléia Legislativa do Estado da Paraíba, em
 
-ESTACO OA PARAIS A ASSEM BLÉIA LEGIS LATIV A CASA OE EPITÁCI D PESSOA
+João Pessoa, 15 de setembro de 1994.
 
-LEI Nº- 5.967 de 15 de .6et:embli.o de 1994.
+Presidente
 
-Q.ua.U&i.= como Ho.6pltal de Re.6~ o Ho.6pltal do Mwúclpi.o de Cu.bafi, peJLte.nee.n.te. a. FUSEP• e d4 or.Wuu. plUJ-
+PIBLICADO NO DIÁRIO OFICIAL DE 22.09.94
 
-v-i..dilicitu •
+REPUBLICADO POR INCORREÇÃO REPUBLADO r28, LATA
 
-O PRESIVEWTE VA ASSEMBLEIA LEGISLATIVA 00 ESfAOO 1Ã PARArBA, 6az -0abeJt que a A.6-0emblúa. Leg.U.ea..tlva apJLovou e eu, 6ulCJtado 110.6 PMág1ta.60-0 3Q e 7Q da Col'l.6-tLtlúcão E-0:to..du.a...e, pJLomulgo a. -0egu.ú1-te Lu:
+1:754 GABIN
 
-Fica. q~6ica.do como Ho-0p,i;ta.l de 4e6e1tê11<U.a, Alr;t.. IQ - o Ho-0p.da.l do Munhup.lo de Cuba;tl - PB, pe.M:encen-te a.o 4Q núcleo Regiona.l de Saúde do E-0.tado da Pcvw:Zba, e -0ob a ~ecão da FUSEP.
+Floras
 
-Alr;t.. 2Q - E-0.ta. Lu entll.a. em vilgo4 na. data. de -0ua. pubUca.- cao. Alr;t.. 3Q - Revogam--Oe a-0 ~po-Oicõu em con:tJúi.Júo.
+ESTADO DA PARAÍBA
 
-Pa.co da A.6.6emb.lé:ia. Le.g.ú.t.a.t.i.va. do E.6,ta.do da PtVta.lba., em Joãa Pu-0oa, 20 de .6eúmbli.o de 1994.
+ASSEMBLÉIA LEGISLATIVA
 
-D 0 N O D. OFICIAL ..ucA TA DESTA DA 07 / l '.5lif\_ . . ti. I
+CASA DE EPITÁCIO PESSOA
+
+LEI N° 5.967 de 15 de setembro de 1994.
+
+Qualifica como Hospital de Referência, o Hospital do Municipio de Cubati, pertencente a FUSEP, e dá outras providências.
+
+O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA DO ESTADO IA PARAIBA,
+
+faz saber que a Assembléia Legislativa aprovou e eu, fulcrado nos Parágrafos 39 e 19 da Constituição Estadual, promulgo a seguinte Lei:
+
+**Art. 19** - Fica qualificado como Hospital de referência,
+
+Hospital do Municipio de Cubati - PB, pertencente ao 4º núcleo Regional de Saude do Estado da Paraíba, e sob a direção da FUSEP.
+
+**Art. 2º** - Esta Lei entra em vigor na data de sua publica-
+
+ção.
+
+**Art. 3º** - Revogam-se as disposições em contrário.
+
+Paço da Assembléia Legislativa do Estado da Paraiba, em
+
+João Pessoa, 20 de setembro de 1994.
+
+Presidente MALICADO NO D. OFICIAL
+
+DESTA DATA
+
+1 22'21/1994 MINETE CIVIL DO GOVERNADOR
+
+tora

@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 9.351, de 12 de abril de 2011
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 Certifico, para o. devidos lins, que esta
 
 LEI foi p~blicadí1Jno DOE, Ne.ta Dat;w-'::. , ' º-\_\_ ~t;,'..".-- d\_~\_\_r ==,/.../.,j' Oi . \.Á (~ aL."". .9....\_\_ Ger~ncra Executiva de Regis!ro de Atos o Leglslaç,ão da Casa Civil do Governador

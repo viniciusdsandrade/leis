@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.128, de 14 de fevereiro de 1989
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 ~Ji ~· GOVE:RNO DA PARAÍBA
 
 LEI N.º 5.128 ' de . 14 de fevereiro de 19 89

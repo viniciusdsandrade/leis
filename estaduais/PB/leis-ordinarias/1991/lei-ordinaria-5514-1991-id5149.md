@@ -13,26 +13,28 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.514, de 28 de novembro de 1991
 
-GOVÊRN O DA PARAIBA
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI N.º 5. 514 , de 28 de novembro de 19 91
+LEI N.° 5.514 , de 28 de novembro de 1991
 
-Reconhe ce de utilidad e pública a Associaç ão Comunit ária Educativ a dos Amigos de Chã de Areia e Ad- jacência s - ASSECAD, e dá outras providê ncias.
+Reconhece de utilidade pública Associação Comunitária Educativa dos Amigos de Chã de Areia e Adjacências - ASSECAD, e da outras
 
-O GOVERN ADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanc10no a seguinte Lei:
+O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 19** - Fica reconhe cida de utilidad e pública a Associação Comunit ária Educativ a dos Amigos de Chã de Areia e Adjacên cias - ASSECAD, com sede e foro no municíp io de Pilar, neste Estado.
+**Art. 1º** - Fica reconhecida de utilidade pública a Associação Comunitária Educativa dos Amigos de Chã de Areia e Adjacências - ASSECAD, com sede e foro no município de pilar, neste Estado.
 
-**Art. 29** - Esta Lei entra em vigor na data de sua publicação.
+**Art. 2º** - Esta Lei entra em vigor na data de sua publicação.
 
-**Art. 39** - Revogam -se as disposiç ões em contrár io.
+**Art. 3º** - Revogam-se as disposições em contrário.
 
-PALÃCIO DO GOVERNO DO ESTADO DA PARA1BA, em João Pessoa, 28 de novembro de 19911 1039 da Proclam ação da Repúbli ca.
+PALÁCIO •DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 28 de novembro de 1991; 1038 da Proclamação da República.
 
-( A~' R~ALDO CU DOR GOVE
+RONALDO CUNHA LIMA/ GOVERNÁDOR
 
-Inaldo Rocha Leitão Secretá rio da Cidadan ia e Justiça
+Inaldo Rocha Leitão Secretário da Cidadania e Justiça
 
-CAE/vls
+CAE/vIs TUBLICADO TAI
 
-'A.!.i[-;:::; i \_·.:\_ '-" \_;, '/ l:. j\_
+DEST: E → 29.
+
+CABINES Civi.

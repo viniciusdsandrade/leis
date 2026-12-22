@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 9.358, de 04 de maio de 2011
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 Certifico. para os (ie'!ldos f!f'!s, que esta
 
 LEi foi publica('k.~ no DOE, Nesl~ D:?, .!)f2Lc~2}iL\_ ~.\_\_\_ iL~].0.\_\_~~~.C~ \_\_ \_ Cl.::""i.·:,~:,,: ,"-, ',::: .. ,,'n-, fie K80ist,ú de .cltos o Ll2'v;túaçi1o (j~ Cp:;~ Cél;jl ,do GOYfJrnz:do(

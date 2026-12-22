@@ -13,22 +13,28 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.824, de 12 de junho de 2009
 
-Cort!:=;cG, paí<:l os devido:: ctn~. q~=e esta
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI foi oublic~1í.l nr r :~)E n'-·~ta O;:;m ··l:l· ...):;l'f: I • ' • li • t'
+Certifico, para os devidos fins. que esta
 
-·"'"' . • ·~,( . •. • •t. .,. ... ... ~ .... 1fJ::: f::::-"'~--· =GP.;~n .-:• ::1 Ex~cuHva dt? ·~~ca~;lro oe Ator.. e lr;~ s.()('.;}o da C.-~sa C li ·' t.~ Gnv~rnod0r
+LEI foi publicada no DOE, nesta Data 14106/09
 
-LF.I N., EL A/'1 , UF. 1 ;:> O F. .JIJNIIO DE 2009 Al iTOIUA: OEPUTAI)O DUNGA .J(JN IOR
+Gerência Executiva de Registro de Atos e Legulação da Casa Civil do Governador
+
+LEI N° 8.824 , DE 12 DE JUNHO DE 2009
+
+AUTORIA: DEPUTADO DUNGA JÚNIOR
 
 Inclui no Calendário de Eventos Turísticos da Paraíba o Projeto Balaio Cultural, o Fest Verão Boqueirão e o São João do Município de Boqueirão, neste Estado.
 
 O GOVERNADOR DO ESTADO DA PARAÍBA:
 
-Faço saber que o Poder Legislativo decreta c c u sanciono a seguinte Lei:
+Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 1o** Fica Incluído no Calendário de Eventos Turísticos da Paraíba o Projeto Balaio C ultural, o Fest Verão c o São João do Município de Boqueirão. neste Estado.
+**Art. 1º** Fica Incluído no Calendário de Eventos Turísticos da Paraíba o Projeto Balaio Cultural, o Fest Verão e o São João do Município de Boqueirão, neste Estado.
 
-Art. r Esta Lei entra em vigor na data de sua publicação.
+**Art. 2°** Esta Lei entra em vigor na data de sua publicação.
 
-PALÁCIO 00 GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, l ;:> de Junho , de 2009~ 121 11 da Proclamação da República.
+PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 12 de junho , de 2009; 121" da Proclamação da República.
+
+Governador

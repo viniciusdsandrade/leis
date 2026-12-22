@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 9.597, de 16 de dezembro de 2011
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 Certifico, para os devidos fins, que esta
 
 LEI foi publicada no DOE, Nest" D,,,,. ;!ff.L.I2..L.fl<!(! \_.~.º,\_k:.c2\.-. Z-~,\_\_ .\_ GerénCI8 [,,~'çlJtiva de Rt1gi3(i'Ü d::: .lUo:> 8 legislação da Car.a Civil do Go .... ornador

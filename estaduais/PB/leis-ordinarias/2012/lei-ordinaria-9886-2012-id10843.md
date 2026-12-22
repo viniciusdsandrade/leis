@@ -13,36 +13,32 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 9.886, de 27 de setembro de 2012
 
-Certifico, paro os de I I('~:: \i," ; ~ ",: ;. :., ~"
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI f oi putJJir; ~d;, I • •: ' , ••
+Certifico, para os de dos lins 300 205
 
-,) \ - I Na .;\/j Onlü. \_\_ ~\_ ..\_ ... . r ...,-',. ~ .- ." 1.\_ : , .
+\*0. LEI foi publicada e :
 
-I ~
-
-\_. \_\_\_ ~~.-~:-: .. \_ .~ :: .':~. ~\_.:G:... ... .... .: .', Gorb ncia E x ~ cu :l '. a ;jn R " 'J : ~ tr O tJ ..: ,".:1.: LlIui sl nç !li o lJo C:J~HI C ..... II riu G,, "·O (t1 1l Ch ·'
+Geroncia Executiva do Ragistro du Aic.1 Legisiação da Casa Civil do Governador
 
 ESTADO DA PARAÍBA
 
-LEI NU 9.005 • DE 27 DE S ETr~ M nRO J) E 20 [ 2 AUTORIA: DEPUTADO BRANCO MENDES
+LEI N° 9.886 , DE 27 DE SETEMBRO DE 2012
 
-Denolllina de In:kio Cilhriel I~ih c iro a Casa da Cida d ania (\ 0 f\'l\1lli cí pi o d e Al h andra. n es le Es lado.
+AUTORIA: DEPUTADO BRANCO MENDES
 
-o GOVERNADO H DO ESTA])O DA PARAÍBA : Faço sa h er qu P o I'ockr LCL!islalivo d ecrela e cu s:1nciono a seg uint e Lci:
+Denomina de Inácio Gabriel Ribeiro a Casa da Cidadania do Município de Alhandra, neste Estado.
 
-**Art. 10** ri ca dcno minada el e In ~c i o ( iabri c l Ribeiro a Ca ~ a da Ci dadania do lVluni c ípio de A lhandra. ncstc Es ta do.
+O GOVERNADOR DO ESTADO DA PARAÍBA:
 
-Ar L 2" Esta L,: i cntra elll \ rgo r na · daLI de su;r pub\ icação
+Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-PALÁCIO DO GOVE I{ NO DO EST:\DO DA I'AHt\ÍlIt\ , em l o~o Pessoa, Proc l:l/llaçãü da :~Ü blica . . ' r I " \\ ?7
+**Art. 1°** Fica denominada de Inácio Gabriel Ribeiro a Casa da Cidadania do Município de Alhandra, neste Estado.
 
-I de L\sete lllb r o
+**Art. 2º** Esta Lei entra em vigor na data de sua publicação
 
-\ .' . . d e }()12:
+PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 27 de setembro . de 2012: 124° da Proclamação da República.
 
-f'
+RICARDO VIEIRA COUTINHO
 
-. 124" da
-
-~ L uÃ-~ \ ,; :... / ~./. RICARDO V!Em.A COliTIJ\HO Gover nador
+Governador

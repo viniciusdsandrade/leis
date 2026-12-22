@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.505, de 24 de março de 2008
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 c.. ,dfico, para os devidos fins, que esta l ri foi publicada no DOE , nesta Data -5~~R'@ SO\' C' ,,'énci<l Executiva .~e .REl9istro de Atos e !. r -' ..••• ~ 'ia Casa Civil do Governador
 
 ESTADO DA PARAÍBA

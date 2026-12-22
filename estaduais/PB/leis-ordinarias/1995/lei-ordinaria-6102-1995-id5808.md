@@ -13,15 +13,17 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 6.102, de 12 de setembro de 1995
 
-\* ESTADO DA PAR AÍB A
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEIN " 6.10 2 , de 12 de setem bro de 1995
+ESTADO DA PARAÍBA
 
-Deno mina de ARM ÍNIO ALV ES DA SILV EIRA a Rodo via PB-359, que liga Apar ecida a Santa Cruz e dá outra s provi dênci as
+LEIN° 6.102 , de 12 de setembro de 1995
 
-O GOV ERNA DOR DO ESTA DO DA PARA ÍBA :
+Denomina de ARMÍNIO ALVES DA SILVEIRA a Rodovia PB-359, que liga Aparecida a Santa Cruz e dá outras providências
 
-Faço saber que o Poder Legislativo decreta e eu sanciono seguinte Lei: a
+O GOVERNADOR DO ESTADO DA PARAÍBA:
+
+Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
 **Art. 1°** - Fica denominada de ARMÍNIO ALVES DA SILVEIRA a Rodovia PB-359, que liga Aparecida a Santa Cruz.
 
@@ -29,8 +31,10 @@ Faço saber que o Poder Legislativo decreta e eu sanciono seguinte Lei: a
 
 **Art. 3º** - Revogam-se as disposições em contrário.
 
-PALÁ CIO DO GOV ERNO DO ESTA DO DA PARA ÍBA, João Pessoa, 12 de em setem bro de 1995; 107° da Proclamação da República.
+PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 12 de setembro de 1995; 107° da Proclamação da República.
 
-Publicado JJiin·io Ofl'"" 1 Oé~ST ,\ (),0, T ;.\
+Publicado Diário Ofreir
 
-Em, J °? ! Ctq \_<'.:\~ Gabinete Civil do Goveinnrlor
+DESTA DATA Em. 13 09 95.
+
+Gabinato Civil do Governridor

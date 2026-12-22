@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 6.582, de 26 de dezembro de 1997
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 \* ESTADO DA PA.ll.t\.ÍB.t\.
 
 LEI N.0 6. 582 , DE 26 DE DEZEMBRO DE 1997

@@ -13,24 +13,24 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.156, de 05 de janeiro de 2007
 
-PUBLICADO NO DIARIO Of1ctAL NESTA DATA EM:~\_.l.-;-; .....oJ.~.../..oL . Cii sa C1vll do Govorntjor · . ~ ""'-- ESTADO DA PARAIBA
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEIN° 8.156 ,DE 05 DE JANEIRO DE2007
+LEI N° 8.156 , DE 05 DE JANEIRO
 
-Reconhece de Utilidade Pública a Associação de Empregados em Empresas Públicas e Privadas Ativos e Inativos - ASSEPPAI.
+Reconhece de Utilidade Pública a Associação de Empregados em Empresas Públicas e Privadas Ativos e Inativos - ASSEPPAL.
 
 O GOVERNADOR DO ESTADO DA PARAÍBA:
 
 Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 1o** Fica rec~~d~~ de IUU.liJ.Uide P~tlHda tt 1
+**Art. 1°** Fica reconhecida de Utilidade Pública la Associação de Empregados em Empresas Públicas e Privadas Ativas e Inativos - ASSEPPAI, localizada na cidade de João Pessda, neste Estado.
 
-Associação de Empregados em Empresas Húblil1ule IPnviUias! !Atwosll! Inativos - ASSEPPAI, localizada na ci<ll~U~ ~b IJti~c!ll !Pdss~a lti~t~ taslliâ~.
-
-Art. 2°' Esta Lei entra em vigor na data de sua publicação.
+**Art. 2°** Esta Lei entra em vigor na data de sua publicação.
 
 **Art. 3°** Revogam-se as disposições em contrário.
 
 PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 05 de janeiro de 2007; 119° da Proclamação da República.
 
-( . . ,..,.\_.\_·HMA Governador
+CÁSSIO CUNHA LIMA Governador
+
+PUBLICADO NO DIARIO OFICIAL NESTA DATA EM.. ...D. Casa Civil do Governagne. DE 2007

@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 6.325, de 08 de julho de 1996
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 LEI Nº 6. 325 , DE 08 DE JULHO DE 1996
 
 Altera a denominação, os objetivos institucionais e a estrutura organizacional básica da Fundação Centro de Tecnologia Industrial da Paraíba - FUNCETI, e dá outras providências.

@@ -13,24 +13,32 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.862, de 21 de julho de 2009
 
-C.,:tifii,;(. , para os devidos fins, qL!l: c;; ;-~ ,-''::. !'f4 ~ . ,\. . , .' . -,<-.$ ~EI fOI~\Ibl l1-;adaOn~DO: neslft Data
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-:±t'; ~ it~:;", F,STAOO OA l'ARAloA Ge r?n r.~<1 t:. xecut,v3 de Registro de Ato~ l: AS.~": MULÉIA LU;ISLATIVA Cwra de EpittÍt.:if/ r e.uml l' ·JI';';lç,'( )d~ \."5a Cl\~ ' do Governador
+Certifico. para os devidos fins, que esta
 
-LEI N° 8.862, 1lF, 2\ IlE .IULHO IlE 2009
+LEI foi publicada no DOE, nesta Data 22107 109 Vera dicia 5o
 
-Redefine os limites do munlclplO de Cachoeira dos índios - PB e dá outras providências.
+ESTADO DA PARAÍBA ASSEMBLÉIA LEGISLATIVA Gerência Executiva de Registro de Atos e
 
-o I'RESml;:NTE EM ~:X.:RcíCIO DA ASSEMBLÉIA LEGISLATIVA 00 ESTADO DA PARAíBA, Faz saber que a Assembléia Legislativa decreta, e eu, em razão da sanção tácita. nos temlOS do § 3° c/c o 7°, do art. 65, da Constituição Estadual. Promulgo a seguinte Lci:
+Casa de Epitácio Pessoa Legislação da Casa Civil de Governader
 
-Ar!. \ 0 O Município de Cachoeira dos Índios - PB, limita-se ao leste com o Município de Cajazeiras, começando no cruzamento do riacho Cipó com a I3R 230 no ponto dc coordcnadas UTM aproximadas '924.370 KmN; e 538.940 KmE; daí segue em linha reta até o marco de divisa no ponto de coordenadas UTM aproximadas 9235.445 KmN e 540.367 KmE; daí por outro alinhamcnto reto até o marco de divisa no ponto de coordenadas UTM aproximadas 9229.558 KmN e 539.234 KmE; por outro alinhamento reto até o marco de divisa no ponto de coordenadas UTM aproximadas 9227.950 KmN e 539.000 KmE; daí por outro alinhamento reto até o marco de divisa no ponto de coordenadas UTM aproximadas 9224.510 KmN e 536.810 KmE; localizado na foz do riacho Amaro no riacho Marimbas; segue por este referido riacho a montante até o marco de divisa no ponto de coordenadas UTM aproximados 9221 .250 KmE.
+LEI N° 8.862, DE 21 DE JULHO DE 2009
 
-**Art. 2°** Fieam mantidos os limites não alterados por esta Lei.
+Redefine os limites do município de Cachoeira dos Índios - PB e dá outras providências.
 
-A.t. 3° Esta Lei entra em vigor na data de sua publicação.
+O PRESIDENTE EM EXERCÍCIO DA ASSEMBLÉIA LEGISLATIVA DO ESTADO DA PARAÍBA,
 
-**Art. 4°** Revogam-se as disposições em contrário.
+Faz saber que a Assembléia Legislativa decreta, e eu, em razão da sanção tácita, nos termos do § 3º c/c o 7°, do art. 65, da Constituição Estadual, Promulgo a seguinte Lei:
 
-Paço da Assembléia Legislativa do Estado da Paraíba, "Casa de Epi tácio p~g§oa", João Pc s a, 21 dejulho de 2009.
+**Art. 1°** O Município de Cachoeira dos Índios — PB, limita-se ao leste com o Município de Cajazeiras, começando no cruzamento do riacho Cipó com a BR 230 no ponto de coordenadas UTM aproximadas 924.370 KmN; e 538.940 KmE; daí segue em linha reta até o marco de divisa no ponto de coordenadas UTM aproximadas 9235.445 KmN e 540.367 KmE; daí por outro alinhamento reto até o marco de divisa no ponto de coordenadas UTM aproximadas 9229.558 KmN e 539.234 KmE; por outro alinhamento reto até o marco de divisa no ponto de coordenadas UTM aproximadas 9227.950 KmN e 539.000 KmE; daí por outro alinhamento reto até o marco de divisa no ponto de coordenadas UTM aproximadas 9224.510 KmN e 536.810 KmE; localizado na foz do riacho Amaro no riacho Marimbas; segue por este referido riacho a montante até o marco de divisa no ponto de coordenadas UTM aproximados 9221.250 KmE.
 
-. '~,tótb.i.OA .Presidente eõ;o !!:lI;'~icio/
+**Art. 2º** Ficam mantidos os limites não alterados por esta Lei.
+
+**Art. 3º** Esta Lei entra em vigor na data de sua publicação.
+
+**Art. 4º** Revogam-se as disposições em contrário.
+
+Paço da Assembléia Legislativa do Estado da Paraíba, "Casa de Epitácio Pessoa", João Pessoa, 21 de julho de 2009.
+
+ACANDO MARCAdo Presidente em Exercício/

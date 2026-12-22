@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.139, de 05 de janeiro de 2007
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 PUBLICADO NO DIARIO OFICIAL NESTA DATA
 
 f.\_\_\_\_ EM: ....... /ºk f \_\_ Q\_\_L\_ \_\_\_ Cua Civil do Govern~

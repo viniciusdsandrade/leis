@@ -13,62 +13,40 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.748, de 02 de janeiro de 1962
 
-LEI :\ . 2.748 de 2 Janeiro de I Y 62
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Cria o município de Baia da Traiçao e dá outras providências.
+LEI N. 2.748 de 2 de Janeiro de 19 62
 
-o Governador do Estado da Paraiba: Faço aaber que o Poder Legislativo decreta e eu
+Cria o município de Baia da Traição e dá outras providências.
 
-sanciono a seguinte Lei:
+O Governador do Estado da Paraíba:
 
-**Art. 1** 2 - t criado o munic1pio de Baia da Trai-
+Faço saber que o Poder Legislativo decreta e eu sanciono & seguinte Lei:
 
-çao. desmembrado do mun i oípio de Mamanguap". tendo por séde a vila do mesmo nome. elevada à categoria de cidade.
+**Art. 1º** - É criado o município de Baia da Tra1- ção, desmembrado do município de Mamanguape, tendo por séde a vila do mesmo nome, elevada à categoria de cidade.
 
-**Parágrafo único** - O município ora criado terá os
+**Parágrafo único** - O município ora criado terá os mesmos limites do atual distrito, constantes da vigente lei de Divisao Administrativa do Estado.
 
-mesmos limites do atual dist r ito, constantes da vigente Lei de Divisa0 Administrativa do Estado.
+**Art. 2º** - As eleições para Prefeito, Vice-Pre - feito e Vereadores realizar-se-ão em data fixada pelo Tribunal Regional Eleitoral, de acôrdo com a legislação em vigor.
 
-Art. 2Q - As eleiçoe s para Prefeito, Vioe-Pre -
+**Parágrafo único** - Será de sete (7) o número de Vereadores do município.
 
-feito e Veread ores realizar-se-ão em dat a fixada pelo Tribu-
+**Art. 3º** - Fica extinto o Sub-Comissariado de Po lícia do antigo distrito e criado o Comissariado de Polícia do Município de Bala da Iraição, com os respectivos suplentes na forma da Lei.
 
-nal Regional Eleit oral. de acôrdo com a legislação em vigor.
+**Art. 4º** - Fica pertencendo ao município ora cri ado o Cartório de Registro divil das Pessoas Naturais do extinto distrito de Baia da Traição, respeitados os direitos do atual serventuário.
 
-Parágrafo únioo - Será de sete (7) o número de
+!
 
-Vereadores do município.
+Sim : 13-1-62
 
-**Art. 3** Q - Fic H ext into o Sub-Comissariad o de P.2. 11cia do anti go dis t rito e c riad o o Comissariado de Polícia do Município de Baia da Traiçao, com OB respectivos suplen t es na f orma da Lei.
+--
 
-**Art. 4** 2 - Fica pertencendo ao município ora cri ado o Cartóri o de Regi st r o Oivil das Pessoas Na t urais do ex-
+3ic
 
-t into distrit o de Bai a da Trai çio, respeitados os direi t os
+GOVÊRNO DA PARAÍBA - 2 -
 
-do a '·. ual serventuário.
+**Art. 5º** - Para ocorrer às despesas com a execução da presente lei, fica o Poder Executivo autorizado a abrir oré dito especial até a importância de Cr$500.000,00(quinhentos mil cruzeiros).
 
-.\'""""- . '. .' .
+**Art. 6º** - A instalaçao do novo município se dará com a posse dos eleitos, Prefeito, Vice-Prefeito e Vereadores, de acôrdo com o art. 18 da Lei Estadual nº 321, de 8 de janeiro de 1949, revogadas as disposições em contrário.
 
-GOV~.RNO DA PARAfGA - 2 -
-
-**Art. 52** - Para ocorrer às despesas cem a execuçao
-
-da presen~e Lei, ~jCR o Poder Executivo autorizado a abrir cre dito especial até a importância de Cr$500,OOO,OO(quinhento B mil
-
-cruzeiros) .
-
-**Art. 6** Q - A instala çao do novo munic1pio Be dará
-
-com a posse dos eleitos, Prefeit o , Vice-Prefeito e Vereadores,
-
-de ac6rdo com o art. 18 da Lei Est a dual na 321, de 8 de janei-
-
-ro de 1949, revoga das as disp08ições em c o ntrário .
-
-Palácio do Govêrno do Estado da Paraíba, em Joã o
-
-Pessoa, 2 de , jene:1ro de 19 6 2; 73 2 da P r oclamação da Repú -
-
-b l ica.
-
-./
+Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 2 de daneiro de 1962; 73º da Proclamação da Repú - blica.

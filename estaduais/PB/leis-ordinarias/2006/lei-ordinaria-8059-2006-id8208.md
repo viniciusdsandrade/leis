@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.059, de 05 de julho de 2006
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 AQ\O Qf\C\Al pUBL\CADO NO OI . NEST A DAi A, •. Cit1-- ~ 3. . . EM'.....U.C.....\·-·\11....do Go ve r nador " Casa v ESTADO DA PARAÍBA
 
 LEI No 8.059 ,DE 05 DE JULHO DE2006

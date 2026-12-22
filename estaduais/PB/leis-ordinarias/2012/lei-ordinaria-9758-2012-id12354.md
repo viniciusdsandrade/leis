@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 9.758, de 08 de junho de 2012
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 Certifico, para os devidos fins, que es ta
 
 LEI foi publicada n o L'OE, Nesta~Ra ta. o Cf..L "Ç).Ç. ,,: •. fo::'icJ. , cJ..{; . /',.- :;:-,--"'-;' \_ !2L .L..... S~.\\_0.. ..,,;;\_<2....\_ Gerência é lu~:tlltv~) CIJ F~ , '!f)Hi T!\) f~':· ..\hlt; l ~ LegiulaçllO diJ CClza Chdl (!o OO\ltl iõl il lkr

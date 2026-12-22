@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 84, de 21 de julho de 2008
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 LEI COMPLEMENTAR Nº 84 , DE 21 DE JULHO DE 2008
 
 Cria a Comarca de Jericó, eleva à segunda entrância a Comarca de Queimadas, criando os cargos necessários, alterando dispositivos da

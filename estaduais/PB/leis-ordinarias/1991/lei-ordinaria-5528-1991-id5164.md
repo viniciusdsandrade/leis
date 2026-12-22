@@ -13,32 +13,34 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.528, de 26 de dezembro de 1991
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 ... a . .
 
-GOVÊ RNO DA PARAÍBA
+' GOVÊRNO DA PARAÍBA
 
-, de 26 de dezem bro de 19 91
+, de 26 de dezembro de 19 91
 
 LEI N.0 5. 528
 
-Recon hece de Utili dade Públi ca a So- cieda de Filat élica e Numi smáti ca de João Pesso a e dá outra s provi dênc ias.
+Reconhece de Utilidade Pública a Sociedade Filatélica e Numismática de João Pessoa e dá outras providências.
 
-O GOVE RNAD OR DO ESTA DO DA PARAÍBA: Faço saber que o Pode r L e g is 1ativo decreta e eu sanciono a seguinte Lei :
+O GOVE RNAD OR DO ESTA DO DA PARAÍBA: Faço saber que o Poder Legis1ativo decreta e eu sanciono a seguinte Lei :
 
-Art. lQ - Fica recon hecid a de Utili dade Públi ca a sede e foro Socie dade Filat élica e Numi smáti ca de João Pesso a, com na cidad e de João Pesso a, Estad o da Paraí ba.
+Art. lQ - Fica reconhecida de Utilidade Pública a sede e foro Sociedade Filatélica e Numismática de João Pessoa, com na cidade de João Pessoa, Estado da Paraíba.
 
-Parág rafo Onico - A Socie dade de que trata o Artig o ca Municipal,p~ lQ desta Lei, foi consi derad a como de Utili dade Públi la Lei nQ 4057/ 82, de 27.12 .82.
+Parágrafo Onico - A Sociedade de que trata o Artigo ca Municipal,p~ lQ desta Lei, foi considerada como de Utilidade Públi la Lei nQ 4057/82, de 27.12.82.
 
-Art. 2Q - Esta Lei entra rá em vigor na data de sua
+Art. 2Q - Esta Lei entrará em vigor na data de sua
 
-publi cação , revog adas as dispo siçõe s em contr ário.
+publicação, revogadas as disposições em contrário.
 
-PALÃCIO DO GOVERNO DO ESTADO DA PARA!BA, em João Pes soa, 26 de dezem bro de 1991; 103Q da Procl amaç ão da Repú blica .
+PALÃCIO DO GOVERNO DO ESTADO DA PARA!BA, em João Pes soa, 26 de dezembro de 1991; 103Q da Proclamação da República.
 
-Inald o Rocha Leitã o Secre tário da Cidad ania e Justi ça
+Inaldo Rocha Leitão Secretário da Cidadania e Justiça
 
-CAE/n vs
+CAE/nvs
 
-~------
+~------ '
 
-l P'?J 911 !\_:\_ . .
+l P'?J 911 !\_:\_..

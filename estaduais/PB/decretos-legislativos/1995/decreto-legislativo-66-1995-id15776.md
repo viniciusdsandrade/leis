@@ -13,12 +13,24 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 66, de 19 de outubro de 1995
 
-wé (CâiaJo da P a ra d a Assembléia Legislativa Cdaáa Jb ddpitácio Peóáoa VECRFTÕ ímSLATtVO M 66 195
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-kx&oHÁxa. & T/UbunaZ S^Janat U tJAtm l m \* lizm, caiuulta pte&4citmJji m oommldada í d t rmmm Nova & d tf& m im om&au p m v J J in - cMu\* a assembléia umsiAnvA pecreta\*
+Estado da Paraíba
 
-Aüt. IS - fica. o TiUbtwal UegÁomt HeÂZonal atualizado a ita ti- zãã. coniatta plab\*ÂC\*JãÀÂA m aowuMidada da vS/uza. Nova, UmidLpto da Santa IU- fa~?8
+Assembléia Legislativa
 
-A lt. ts - Ht& VtcuXo LagMttUà/o tn&ta. m vâ$oh. m data de At publicã.ç.ào. Alt. 38 R&vogm-it m cUipotÁçÕu m contkãfujo. -
+Casa do Epitácio Pessoa
 
-Paço da. AÁémbZãia tM§UZa£iua do E&tado da Panalba., em João Vu&oa. 19 da oatubao da 1995.
+DECRETO LEGISLATIVO N° 66/95
+
+Autoriza o Tribunal Regional Eleitoral realizar consulta plebiscitária na comunidade de Várzea Nova e determina outras providencias.
+
+A ASSEMBLEIA LEGISLATIVA DECRETA:
+
+**Art. 1º** - Fica o Tribunal Regional Eleitoral autorizado a realizar consulta plebiscitária na comunidade de Várzea Nova, Municipio de Santa Ri- TA-PB
+
+**Art. 2º** - Este Decreto Legislativo entra em vigor na data de si publicação.
+
+**Art. 3º** - Revogam-se as disposições em contrário.
+
+Paço de Assembléia Legislativa do Estado da Paraiba, em João Pessoa 19 de outubro de 1995-

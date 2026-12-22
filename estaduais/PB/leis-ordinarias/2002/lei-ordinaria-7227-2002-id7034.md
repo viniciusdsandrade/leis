@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 7.227, de 23 de dezembro de 2002
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 PUBUCi\DO DiÁi"<IO OFICIAL DESTA DATA
 
 Em, \<..- I l t- J Q,~·k ~ 41-1 ESTADO DA PARAÍBA

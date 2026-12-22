@@ -13,24 +13,24 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.003, de 12 de maio de 2006
 
-PUBLICADO NO mAl'110 OflCII'IL NES1A 01'111'1
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-M' ,~ I Q5.j .0.6.- E '~C'-I' ---d'ó-Govelllador Casa IV
-
-ESTADO DA PARAÍBA
-
-LEIN° 8.003 , DE 12 DE MAI O DE 2006
+LEI N° 8.003 , DE 12 DE MAIO
 
 Denomina de Sebastião de Paula Rego (Tião) o Distrito Industrial de Queimadas, neste Estado.
 
-o GOVERNADOR DO ESTADO DA PARAÍBA: saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
+O GOVERNADOR DO ESTADO DA PARAÍBA:
 
-**Art. 1°** Fica denom inado de Sebastião de Paula Rego (fião) o Distrito Industrial de Queimadas, neste Estado.
+saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 2°** Esta Lei entra em vigor na data de sua publicação.
+**Art. 1º** Fica denominado de Sebastião de Paula Rego (Tião) o Distrito Industrial de Queimadas, neste Estado.
 
-3° Revogam-se as dispos ições em contrário.
+**Art. 2º** Esta Lei entra em vigor na data de sua publicação.
 
-PREFEITURA MUNIClPAL DE QUEIMADAS, 12 de ma i o de 2006~ 1180 da Proclamação da República.
+3° Revogam-se as disposições em contrário.
 
-Governador
+PREFEITURA MUNICIPAL DE QUEIMADAS, 12 de maio de 2006; 118º da Proclamação da República.
+
+CÁSSIO CUNHA LIMA Governador
+
+PUBLICADO NO DIÁRIO OFICIAL. NESTA DATA EM: 13,05.000 Casa Civil do Governador DE 2006

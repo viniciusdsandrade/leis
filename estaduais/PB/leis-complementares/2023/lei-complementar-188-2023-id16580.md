@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 188, de 18 de dezembro de 2023
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 tertifico, para os devidos fins quê esta
 
 LEI COMPLEMENTAR foi publicada no TOE. NesjaData 1 9 1

@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.347, de 19 de outubro de 2007
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 :ertlfico. para os devidoz finE . ,..,. - r "
 
 LEI foi publicada no DOE. nesta Dat" :)1 I 10 I Oi w'Ô Gerênciaixecutiva de Registro de Ato~ (l Legosla<;ao da Casa Civil do Govemador

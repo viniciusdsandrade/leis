@@ -13,170 +13,254 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.238, de 24 de janeiro de 1990
 
-{;'.,/aJo Ja Parai/,a /Jssemhléia l?egis/alioa Casa de .f:pilácio Pessoa
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI N2 5.238 de 24 de janeiro de 1990
+LEI N° 5.238 de 24 de janeiro de 1990
 
-Dispõe sobre o regime previde~ ciário de titular de mandato eletivo estadual, complemen ta normas de aposentad oria, ex tingue a CAPEP e adota outras provid;,nc ias.
+Dispõe sobre o regime previden ciário de titular de mandato eletivo estadual, complementa normas de aposentadoria, ex tingue a CAPEP e adota outras providências.
 
-O President e da Assembléi a Legislati va promulga, nos termos do Art. 66 § 7e, da Constitui ção Federal e 65, § 7e da Cons tituição Estadual, a Lei ne 5.238, de 24 de janeiro de 1990.
+O Presidente da Assembléia Legislativa promulga, nos termos do Art. 66 $ 7º, da Constituição Federal e 65, $ 7º da Cons tituição Estadual, a Lei n° 5.238, de 24 de janeiro de 1990.
 
-CAPÍTULO 1 DISPOSIÇÕ ES PRELIMINARES
+#### CAPÍTULO I DISPOSIÇÕES PRELIMINARES
 
-Art. lº - Fica instituido na forma do artigo 270 da Constitui ção do Estado, o regime previdenc iário dos membros do Poder Legislati vo do Estado, nos termos da presente Lei.
+**Art. 1°** - Fica instituido na forma do artigo 270 da Constituição do Estado, o regime previdenciário dos membros do Poder Legislativo do Estado, nos termos da presente Lei.
 
-**Art. 2º** - O regime de que trata esta Lei abrange os benefÍcio s da aposentad oria, pensão e auxilio-f uneral.
+**Art. 2º** - O regime de que trata esta Lei abrange os benefícios da aposentadoria, pensão e auxílio-funeral.
 
-Parágrafo Único - Nenhum outro beneficio pode ser ins tituido sem a atribuiçã o da fonte de custeio.
+Parágrafo Único - Nenhum outro benefício pode ser ins tituido sem a atribuição da fonte de custeio.
 
-**Art. 3º** - Os benefÍcio s de que trata a presente Lei serão concedido s por Ato da Mesa da Assembléi a.
+**Art. 3°** - Os benefícios de que trata a presente Lei serão concedidos por Ato da Mesa da Assembléia.
 
-Parágrafo Único - Compete ao Instituto de Previd;,nc ia do Estado da Paraíba - IPEP - administr ar a previd;,nc ia instituid a por esta Lei, na forma estabelec ida no seu regulamen to, ocorrendo o Tesouro Estadual com os recursos compleme ntares necessári os ao res pectivo custeio.
+Parágrafo Único - Compete ao Instituto de Previdência do Estado da Paraíba - IPEP - administrar a previdência instituida por esta Lei, na forma estabelecida no seu regulamento, ocorrendo o Tesouro Estadual com os recursos complementares necessários ao res pectivo custeio.
 
-#### CAPÍTULO II DOS SEGURADOS E BENEFICIÁ RIOS
+#### CAPÍTULO II DOS SEGURADOS E BENEFICIÁRIOS
 
-Art. 4e - são segurados :
+**Art. 4º** - São segurados:
 
-1 - Obrigat~rios, os Deputados ~ Assembléi a Legislati va, independe nte do limite de idade e condição de sa~de;
+I - Obrigatórios, os Deputados à Assembléia Legislativa, independente do limite de idade e condição de saúde;
 
-II - Facultati vos, os ex- Deputados Estaduais , que
+II - Facultativos, os ex- Deputados Estaduais, que TUBLICADO NO D. OFICIAL
 
-J'VJLICADO NO D. OFICIAL DESTA DATA ,\_A1 º'\*= 11fzo CAIINETE CIVIL DO GOVUNADOI.
+DESTA DATA 1 94102/120 GABINETE CIVIL DO GOVERNADOR
 
-~ ~ tslaJo Ja Paraíba /Jssemhféia f2egisfalioa Casa de .f;pilácio Pesson - fl. 2 -
+•. 6 02 •r7e
 
-hajam contribuido para o custeio da previdência e queiram continuar a fazê-lo, nos termos desta Lei.
+Estado da Paraiba Assembléia Legislativa Casa de Epitácio Pessoa Cotado Paraiba d
 
-**Art. 52** - Consideram-se beneficiários, na condição de dependentes para efeito desta Lei: A
+- 11. 2 -
 
-1 - conjuge do sexo feminino, ou do sexo masculino, este se inválido; 11 - companheira, com pelo menos 5 (cinco) anosde vida em comum com o titular e enquanto persistir o impedimento para o matrim~nio , ou, companheiro, se inválido; 111 - filho menor de 21 (vinte hum) anos, ou de qualquer idade, se inválido;
+hajam contribuido para o custeio • da previdência e queiram continuar a fazê-lo, nos termos desta Lei.
 
-IV - filho estudante, até 24 (vinte e quatro) anos, que frequentar curso regular em estabeleciment o oficial de ensino;
+**Art. 5º** - Consideram-se beneficiários, na condição de dependentes para efeito desta Lei:
 
-V - ascendente sem rendimento pr.;prio, que vida as expensas do titular;
+1 - cônjuge do sexo feminino, ou do sexo masculino, este se inválido;
 
-VI - curatelado, por incapacidade civil definitiva; VI 1 - menor de 21(vinte e hum) anos que, mediante , autorização judicial, viva sob a guarda e sustento do titular, ou ate 24 (vinte e quatro) anos, na hip.;tese do Inciso IV até o limite de 2 (dois).
+II - companheira, com pelo menos 5 (cinco) anos de vida em comum com o titular e enquanto persistir o impedimento para o matrimônio, ou, companheiro, se inválido;
 
-**§ 12** - Para os fins deste artigo e considerado o filho de qualquer condição, o enteado e o adotivo.
+I11 - filho menor de 21 (vinte hum) anos, ou de qualquer idade, se inválido;
 
-**§ 22** - Ao pai e à mãe equiparam-se o padrasto, a madastra, os representantes legais dos incapazes e as pessoas a cuja guarda e manutenção estiverem confiados, por autorização judicial, os beneficiários.
+IV - filho estudante, até 24 (vinte e quatro) anos, que frequentar curso regular em estabelecimento oficial de ensino;
 
-**§ 32** - Quando pai e mae forem titulares de manda to e vieverm em comum, o auxÍlio-famÍli a será recebido pelo pai; se não viverem em comum, será recebido pelo que tiver os dependentes sob sua guarda;se ambos o tiverem, será concedido a um e a outro de acÔrdo com a distribuição dos dependentes.
+V - ascendente sem rendimento próprio, que vida às expensas do titular;
 
-**§ 42** - A cada dependente relacionado neste artigo corresponderá uma cota de auxÍlio-famÍli a.
+VI - curatelado, por incapacidade civil definitiva;
 
-**§ 52** - A cota do auxÍlio-famÍlia relativa ao filho inválido corresponderá ao triplo das demais.
+VIl - menor de 21 (vinte e hum) anos que, mediante autorização judicial, viva sob a guarda e sustento do titular, ou ate 24 (vinte e quatro) anos, na hipótese do Inciso IV até o limite de 2 (dois).
 
-**§ 62** - Não será dividido o auxÍI io-famÍI ia quando o dependente for contribuinte da previdência social, exercer atividade re
+**§ 1°** - Para os fins deste artigo e considerado o fi Iho de qualquer condição, o enteado e a adotivo.
 
-t1/0Jo Jo Poroibo ~ssemhléia eegislalioa Casa de .f:pilácio Pessoa - fl. 3 -
+**§ 2º** - Ao pai e à mãe equiparam-se o padrasto, a madastra, os representantes legais dos incapazes e as pessoas a cuja guarda e manutenção estiverem confiados, por autorização judicial, os beneficiários.
 
-munerada ou receber pensão ou qualquer outro rendimento com import.inci a superior ao salário-mínimo vigente no Estado.
+**§ 3º** - Quando pai e mãe forem titulares de manda to e vieverm em comum, o auxílio-família será recebido pelo pai; se não viverem em comum, será recebido pelo que tiver os dependentes sob sua guarda;se ambos o tiverem, sera concedido a um e a outro, de acôrdo com a distribuição dos dependentes.
 
-**§ 72** - A perda da condição de dependente ocorre nos mesmos casos previstos na legislação da previdência social da União e do Estado.
+**§ 4°** - A cada dependente relacionado neste artigo corresponderá uma cota de auxilio-familia.
 
-**§ 82** - O auxÍlio-famÍli a nao está sujeito a incidência de qualquer tributo ou contribuição, inclusive para a previdência estadu ai.
+**§ 5º** - A cota do auxílio-família relativa ao filho inválido corresponderá ao triplo das demais.
 
-Capítulo 111 DOS BENEFÍCIOS
+**§ 6º** - Não será dividido o auxílio-família quando o dependente for contribuinte da previdência social, exercer atividade re
+
+909,
+
+Eslado da Paraiba Assembléia Legislativa Catado
+
+Casa de Epitácio Pessoa de
+
+- fl. 3 -
+
+munerada ou receber pensão ou qualquer outro rendimento com importânci a superior ao salário-mínimo vigente no Estado.
+
+**§ 7º** - A perda da condição de dependente ocorre nos mesmos casos previstos na legislação da previdência social da União e do Estado.
+
+**§ 8º** - O auxílio-família não está sujeito à incidência de qualquer tributo ou contribuição, inclusive para a previdência estadu al.
+
+Capitulo 111 DOS BENEFÍCIOS
 
 Seção 1 Da Carência
 
-**Art. 62** - O período de carência, contado a partir da data em que o Deputado assume o exercício do mandato, consiste em um numero minimo de contribuiçÕes mensais indispensáveis para a concessão de benefício.
+**Art. 6º** - O período de carência, contado a partir da data em que o Deputado assume o exercício do mandato, consiste em um número mínimo de contribuições mensais indispensáveis para a concessão de benefício.
 
-**Art. 72** - são exigidos os seguintes períodos de carência: 1 - De 12 (doze) contribuiçÕes mensais, para a conces sao de aposentadoria por invalidez ou pensão. 11 - De 96 (noventa e seis) contribuiçÕes mensais, para a concessao de aposentadoria voluntária ..
+**Art. 7º** - São exigidos os seguintes períodos de carência:
 
-Ar!. 82 - 1ndependem de carenci a: - o auxílio-funera l. 11 a aposentadoria de segurado inválido por motivo de acidente em serviço, tuberculose ativa, lepra, alienação mental, neoplasia maligna, cegueira, paralisia irreversível, cardiopatia grave, d~ ença de Parkinson, espondiloartro se anquilosante, nefropatia grave ou e~ tado avançado de Paget (osteite deformante), bem como ,no caso de morte por qualquer causa, a pensão a seus dependentes.
+1 - De 12 (doze) contribuições mensais, para a conces são de aposentadoria por invalidez ou pensão.
 
-Parágrafo Único - Se o segurado se invalida antes de completado o período de carência sem estar enquadrado no Inciso 11, a soma de suas contribuiçÕes deve ser restituida a ele ou a seus depende!:! tes, com correção monetária e juros de 6%(seis por cento) ao ano.
+11 - De 96 (noventa e seis) contribuições mensais, para a concessão de aposentadoria voluntária.
 
-**Art. 92** - O segurado que perde essa condição e reingressa no regime
+**Art. 8°** - Independem de carência:
 
-t1lr1Jo J., Pr1roibr1 Assemb léia /2egis/a lioa Casa de ~pilácio Pessoa - fl. 4 previde nciário desta Lei fica sujeito a novos perfodo s de carênci a, salvo quanto ao benefÍc io para o qual já havia, anterior mente, preench ido todos os requisit os legais.
+1 - o auxítio-funeral.
 
-Seção 11 Da Aposen tadoria
+11 - a aposentadoria de segurado inválido por motivo de acidente em serviço, tuberculose ativa, lepra, alienação mental, neoplasia maligna, cegueira, paralisia irreversível, cardiopatia grave, do ença de Parkinson, espondiloartrose anquilosante, nefropatia grave ou es tado avançado de Paget (osteite deformante), bem como, no caso de morte por qualquer causa, a pensão a seus dependentes.
 
-Art. 10" - O segurad o tem direito a aposent adoria: - volunt& iria; 11 - por invalid ez.
+Parágrafo Único - Se o segurado se invalida antes de completado o período de carência sem estar enquadrado no Inciso Il, a soma de suas contribuições deve ser restituida a ele ou a seus dependen tes, com correção monetária e juros de 6% (seis por cento) ao ano.
 
-§ 1" - Conside ra-se invalid ez, para os fins desta Lei, a incapac idade perman ente para o exercÍc io de qualque r ativida de, compro vada por laudo da Junta Médica do Estado ou do 1nstituto de Pre- vidênci a do Estado da Paraiba (IPEP).
+**Art. 9°** - O segurado que perde essa condição e reingressa no regime räb.shy TESEM BIEN ai,
 
-§ 2" - O segurad o em gozo de aposent adoria por inva lidez deve ser submeti do a exame médico apÓs cada período de 4 (qua - Iro) anos, ou sempre que exigido pelo Órgão compete nte.
+Estado da Daraiba
 
-§ 3• - Se constata da a cessaçã o da invalid ez, perde o segurad o o direito ao benefic io, sendo-l he facultad o voltar a contrib uir com vistas a benefic io futuro.
+Assembléia Legislativa Casa de Epitácio Pessoa Setado Corais
 
-**Art. 11** - O valor da aposent adoria e proporc ional aos anos de contrib ui ção é calcula da a razão de 1/24 (hum vinte e quatro avos) por ano,não podendo , porem, ser inferior a 50% (cinque nta por cento) da remune ração definid a no artigo 18. Parágra fo Único - O valor do benefic io e reajusta do sempre que alterado o salário-de-cont ribuiçã o, respeita da a proporc iona- lidade previst a neste artigo.
+- fl. 4 -
 
-**Art. 12** - Além da hipÓtese do artigo 10, § 3", o direito à aposent adoria extingu e-se com a morte ou a renúnci a do segurad o, e suspend e-se qua!:! do de sua investid ura em novo mandat o legislat ivo estadua l ou federal .
+previdenciário desta Lei fica sujeito a novos períodos de carência, salvo quanto ao benefício para o qual já havia, anteriormente, preenchido todos os requisitos legais.
 
-Seção 111 Da Pensão -
+Seção 11 Da Aposentadoria
 
-**Art. 13** - A pensao devida aos depende ntes de que trata o artigo 5",cor- respond e ao valor integral da remune ração, se o falecime nto ocorrer no perfodo do mandato , ou dos provent os da aposent doria, aplicad as estas disposiç Ões no caso de contrib uinte facultat ivo.
+**Art. 10º** - O segurado tem direito à aposentadoria:
 
-t1/0Jo Ja Par•íb a Assem bléia f2egis /aliva Casa de .(;pilá cio Pesso a - fl .5
+1 - voluntária;
 
-Parág rafo Único - O valor da pensã o é repar tido entre os depen dente s pela forma segui nte:
+11 - por invalidez.
 
-a) metad e para o cônju ge sobre viven te ou a compan he\_!\_ ra, ou em parte s iguais para cada um, se ambos tiverem direit o ao benef icio; e metad e para divisã o entre os demai s depen dente s previs tos no Inciso 1 e no
+**§ 1°** - Considera-se invalidez, para os fins desta Lei, a incapacidade permanente para o exercício de qualquer atividade, comprovada por laudo da Junta Médica do Estado ou do Instituto de Previdência do Estado da Paraiba (IPEP).
 
-**§ 1** ~ do artigo 5~ ;
+**§ 2°** - O segurado em gozo de aposentadoria por inva lidez deve ser submetido a exame médico após cada período de 4 (qua - tro) anos, ou sempre que exigido pelo órgão competente.
 
-b) na falta de desce ndent es do segur ado, ou de de - pende ntes a eles equip arado s, o valor integr al é a tribui do ao cÔnju ge sobre viven te ou a compa nheira , na forma da prime ira parte da ai Ínea "a"; na falta desse s depen dente s ,aos menci onado s no 1nciso 1 do artigo 5~ em parte s iguais ;
+**§ 39** - Se constatada a cessação da invalidez, perde o segurado o direito ao benefício, sendo-lhe facultado voltar a contribuir com vistas a benefício futuro.
 
-c) inexis tindo qualq uer dos depen dentes menci onado s na parte final da alÍnea anteri or, o valor integr al perten ce ao pai inváli do e à mãe, em parte s iguais .
+**Art. 11** - O valor da aposentadoria é proporcional aos anos de contribui ção é calculada à razão de 1/24 (hum vinte e quatro avos) por ano, não podendo, porém, ser inferior a 50% (cinquenta por cento) da remuneração definida no artigo 18.
 
--
+Parágrafo Único - O valor do benefício é reajustado sempre que alterado o salário-de-contribuição, respeitada a proporcionalidade prevista neste artigo.
 
-**Art. 14** - A pensa o revert e: 1 - do cônju ge sobre viven te ou da compa nheira para os respec tivos desce ndent es, ou depen dente s a eles equip arado s, habil i- tados ao benef ício; e destes para aquel es, segun do a relaçã o de paren - tesco entre si existe nte ..
+**Art. 12** - Além da hipótese do artigo 10, § 3º, o direito à aposentadoria extingue-se com a morte ou a renúncia do segurado, e suspende-se quan do de sua investidura em novo mandato legislativo estadual ou federal.
 
-11 - de cada desce ndent e, ou depen dente a ele equip a- rado, para os demai s da mesma condi ção em partes iguais A ,na falta de conju ges sobre viven tes ou comp anhei ra. 111 - do pai inváli do para a mae, e recipr ocame nte. Parág rafo Único - A revers ão somen te alcan ça os de pende ntes aos quais a pensã o foi origin ariam ente atribu ída.
+Seção I11 Da Pensão
 
-**Art. 15** - A pensa o exting ue-se : - pela morte do pensi onista ; 11 pelo casam ento do pensi onista , inclus ive do sexo mascu lino; 111 - para o desce ndent e, ou pessoa a ele equip arada quand o, nao sendo inváli do, comp letar 18 (dezoi to) anos de idade , se do sexo mascu lino, ou 21 (vinte e hum) anos, se do sexo femin ino, ou, em ambos os casos , se estud ante de curso regul ar ao compl etar 24 (vinte e quatr o) anos de idade , ou no caso de conclu são ou aband ono do curso em data anteri or;
+**Art. 13** - A pensão devida aos dependentes de que trata o artigo 59, corresponde ao valor integral da remuneração, se o falecimento ocorrer no período do mandato, ou dos proventos da aposenidoria, aplicadas estas disposições no caso de contribuinte facultativo.
 
-t1l0Jo Jo Poroíb o Assem bléia /2egis /aliva Casa de tpilác io Pesso a -FI .6 -
+LEGISLA
 
-IV - para o pensio nista inv.ili do quand o cessa a inva- 1idez;
+Eslado da Paraiba
 
-V - em qualq uer caso, pela renun cia do benef iciári o civilm ente capaz . Parág rafo Único - Em caso algum pode ser estab eleci- da a pensa o em favor do benef ici.iri o cujo direit o se exting uiu, na for - ma deste artigo .
+Assembléia Regislativa Casa de Epitácio Pessoa Catado
 
-##### Seção IV Do AuxÍI io--Fu neral
+- f1.5
 
-**Art. 16** - O auxÍli o--fun eral e devid o ao execu tor dos funer ais do segur a- do e consis te na inden ização das despe sas com essa final idade , at;, o va lor da remun eração ou do prove nto da apose ntado ria em cujo gozo se a- chava o morto , ou da que lhe seria devid a na data do faleci mento . Parág rafo Único - Se o execu tor ;, depen dente do seg~ rado, o pagam ento do valor integr al do auxíli o indep ende da compr ova - ção das despe sas.
+Parágrafo Único - O valor da pensão é repartido entre os dependentes pela forma seguinte:
 
-Capítu lo V DO CUSTE IO
+al metade para o cônjuge sobrevivente ou a companhei ra, ou em partes iguais para cada um, se ambos tiverem direito ao benefício; e metade para divisão entre os demais dependentes previstos no Inciso l e no § 1º do artigo 5º;
 
-**Art. 17** - Os benefÍ cios previs tos nesta lei, sao custea dos, em parte , pelo Tesou ro do Estad o, atrav; ,s de dotaçã o orçam entári a prÓpr ia, em parte , pelas segui ntes contri buiçÕ es mensa is, incide ntes sobre o salári o de contribui ção: 1 - dos segur ados obriga tÓrios , no valor de 8% (oito por cento ); 11 - dos segur ados facult ativos , no valor de 12% (doze por cento ).
+b) na falta de descendentes do segurado, ou de de - pendentes a eles equiparados, o valor integral é a - tribuido ao cônjuge sobrevivente ou à companheira , na forma da primeira parte da alínea "a"; na falta desses dependentes, aos mencionados no Inciso l do artigo 5º em partes iguais;
 
-§ 1" - A contri buiçã o dos segur ados obrig atório s e desco ntada e retida por ocasiã o do pagam ento da remun eração dos Deputados transf erind o-se a sua totali dade ao IPEP.
+c) inexistindo qualquer dos dependentes mencionados na parte final da alínea anterior, o valor integral pertence ao pai inválido e à mãe, em partes iguais.
 
-§ 2" - A contri buiçã o dos segur ados facult ativos deve ser por ele recolh ida at;, o 10" (d;,cim o) dia ~til do mês segui nte ao ve!! cido, ao Tesou ro do Estad o em modêl o prÓpr io de acord o com instru çÕes do Secre tário das Finan ças.
+**Art. 14** - A pensão reverte:
 
-§ 3" - O atraso no recolh iment o da contri buiçã o pre - vista no Inciso 11 sujeit a o contri buinte , autom aticam ente, ao juro de mora de l i (hum por cento) ao mes. ~
+1 - do cônjuge sobrevivente ou da companheira para os respectivos descendentes, ou dependentes a eles equiparados, habilitados ao benefício; e destes para aqueles, segundo a relação de parentesco entre si existente.
 
-t1/0Jo Jo Po•oibo ;::Jssemhléia f2 egislalioa Casa de f;pilácio Pessoa - fl. 7 -
+I1 - de cada descendente, ou dependente a ele equiparado, para os demais da mesma condição em partes iguais, na falta de cônjuges sobreviventes ou companheira.
 
-**Art. 18** - Entende-se por sal.irio de contribui ção, para os fins do "caput" - do artigo anterior, a soma das importan cias pagas aos Deputado s Estadu ais à título de: - remunera çao (subsÍdio s e represen tação); 11 - auxÍI io ou indeniza ção, desde que em car.iter permanente e como parte integrant e da remunera ção mensal.
+111 - do pai inválido para a mãe, e reciprocamente.
 
-**Art. 19** - O segurado obrigatór io que, em virtude de afastame nto tempor~ rio do exercício do mandato, deixar de receber a remunera ção mensal, ~ obrigado a recolher a contribui ção prevista no artigo 17, inciso 1, com observân cia do disposto nos §§ 2~ e 3~ do mesmo artigo. Par.igraf o Único - Voltando o segurado a receber a remunera ção, mas achando-se em débito de contribui çÕes por prazo igual ou superior a 6 (seis) meses, nenhum benefício lhe pode ser concedido enquanto não saldar este débito, como os encargos legais, facultado o respectiv o parcelam ento em até 12 (doze) prestaçÕe s mensais, para desconto em folha.
+Parágrafo Único - A reversão somente alcança os de - pendentes aos quais a pensão foi originariamente atribuida.
 
-**Art. 20** - Não e permitida a antecipaç ao de contribui çÕes como forma de redução do período de carência .
+**Art. 15** - A pensão extingue-se:
 
-**Art. 21** - À cobrança das contribui çÕes previstas nesta Lei aplicam-se, no que couber, as normas sobre a arrecada ção tribut.iri a.
+1 - pela morte do pensionista;
 
-#### Capítulo VI DISPOSIÇ ÕES TRANSITÓ RIAS
+11 - pelo casamento do pensionista, inclusive do sexo
 
-**Art. 22** - Aos Deputado s da legislatu ra em curso e aos atuais segurado s da .CAPEP, à data da promulga ção desta Lei, é assegura da a contagem para efeito da aposenta doria nela prevista , do tempo de contribui ção anterior, na conformi dade da Lei n~ 4.134/80, independ entement e do rec~ lhimento de diferença s de contribui ção em relação à nova taxa em vigor.
+masculino;
 
-**Art. 23** - A execuçao da presente Lei depende de regulame nto a ser exp~ dido por Ato da Mesa da Assemblé ia Legislati va, no prazo de JO(trinta ) dias a contra de sua vigência .
+II - para o descendente, ou pessoa a ele equiparada quando, não sendo inválido, completar 18 (dezoito) anos de idade, se do sexo masculino, ou 21 (vinte e hum) anos, se do sexo feminino, ou, em ambos os casos, se estudante de curso regular ao completar 24 (vinte e quatro) anos de idade, ou no caso de conclusão ou abandono do curso em data anterior;
 
-t1/0J o Jo Poro ibo Asse mblé ia /2e9 is/al irm Cas a de f;p;l ácio Pess oa
+Eslado da Paraiba Assembléia Legislativa Parado Casa de Epilácio Pessoa
 
-fl. 8
+IV - para o pensionista inválido quando cessa a invalidez;
 
-**Art. 24** - Fica o POd er Exe cuti vo auto riza do a abr ir o créd ito esp ecia l nec essá rio à exec ução da pres ente Lei , bem como inc luir , no Orça men to do Esta do dos exe rcíc ios futu ros, dota ção prÓ pria para o mesm o fim.
+V - em qualquer caso, pela renúncia do beneficiário civilmente capaz.
 
-**Art. 25** - Fica exti nta a Caix a de Prev idên cia do Esta do da Para íba , cria da pela Lei nº 4.13 4, de 10 de jane iro de 198 0, cujo refe ren te a sua rese rva mat emá tica será aloc ada ao Õrgã o prev iden ciár io do Esta do e os outr os bens reve rter ão ao patrim~n io p~blico, man tend o-se o uso e a ocup ação atu al, desd e que sedi em, pref eren tem ente , serv iço p~blico de car áter nec essá rio e esse ncia l.
+Parágrafo Único - Em caso algum pode ser estabelecida a pensão em favor do beneficiário cujo direito se extinguiu, na for - ma deste artigo.
 
-**Art. 26** - A pres ente Lei entr a em vigo r na data de sua pub lica ção , re vog adas as disp osiç ões em con trár io, incl usiv e as da Lei nº 4.13 4/80 , inst itui dor a da Caix a de Prev idên cia do Esta do da Para íba, junt o ao IPEP , aler ada pela Lei 4.15 2/80 .
+##### Seção Iv Do Auxílio-Funeral
 
-Paço da Asse mbl éia Leg isla tiva , 07 de feve reir o de 1990 .
+**Art. 16** - O auxílio-funeral é devido ao executor dos funerais do segurado e consiste na indenização das despesas com essa finalidade, até o va lor da remuneração ou do provento da aposentadoria em cujo gozo se achava o morto, ou da que lhe seria devida na data do falecimento.
 
-(,:/(Ji j !
+Parágrafo Único - Se o executor é dependente do segu rado, o pagamento do valor integral do auxílio independe da comprova - ção das despesas.
+
+#### Capítulo V DO CUSTEIO
+
+**Art. 17** - Os benefícios previstos nesta lei, são custeados, em parte, pe- 1o Tesouro do Estado, através de dotação orçamentária própria, em parte, pelas seguintes contribuições mensais, incidentes sobre o salário de contribuição:
+
+1 - dos segurados obrigatórios, no valor de 8% (oito
+
+por cento);
+
+I1 - dos segurados facultativos, no valor de 12% (doze
+
+por cento).
+
+**§ 1°** - A contribuição dos segurados obrigatórios é descontada e retida por ocasião do pagamento da remuneração dos Deputados transferindo-se a sua totalidade ao IPEP.
+
+**§ 2º** - A contribuição dos segurados facultativos deve ser por ele recolhida até o 10° (décimo) dia útil do mês seguinte ao ven cido, ao Tesouro do Estado em modêlo próprio de acordo com instruções do Secretário das Finanças.
+
+**§ 3º** \_ O atraso no recolhimento da contribuição pre - vista no Inciso II sujeita o contribuinte, automaticamente, ao juro de mora de 1% (hum por cento) ao mês.
+
+EM BLESA LEGISLAT
+
+AS.
+
+=
+
+Eslado da Paraíba Assembléia Legislativa Estado Casa de Epitácio Dessoa
+
+fl. 7
+
+**Art. 18** - Entende-se por salário de contribuição, para os fins do "capur" do artigo anterior, a soma das importâncias pagas aos Deputados Estadu ais à título de:
+
+1 - remuneração (subsídios e representação);
+
+II - auxílio ou indenização, desde que em caráter per-
+
+manente e como parte integrante da remuneração mensal.
+
+**Art. 19** - O segurado obrigatório que, em virtude de afastamento temporá rio do exercício do mandato, deixar de receber a remuneração mensal, é obrigado a recolher a contribuição prevista no artigo 17, inciso l, com observância do disposto nos §$ 2º e 3º do mesmo artigo.
+
+Parágrafo Único - Voltando o segurado a receber a remuneração, mas achando-se em débito de contribuições por prazo igual ou superior a 6 (seis) meses, nenhum benefício lhe pode ser concedido enquanto não saldar este débito, como os encargos legais, facultado o respectivo parcelamento em até 12 (doze) prestações mensais, para desconto em folha.
+
+**Art. 20** - Não é permitida a antecipação de contribuições como forma de redução do período de carência.
+
+**Art. 21** - À cobrança das contribuições previstas nesta Lei aplicam-se, no que couber, as normas sobre a arrecadação tributária.
+
+#### Capítulo VI DISPOSIÇÕES TRANSITÓRIAS
+
+**Art. 22** - Aos Deputados da legislatura em curso e aos atuais segurados da CAPEP, à data da promulgação desta Lei, é assegurada a contagem para efeito da aposentadoria nela prevista, do tempo de contribuição anterior, na conformidade da Lei n° 4.134/80, independentemente do reco Ihimento de diferenças de contribuição em relação à nova taxa em vigor.
+
+**Art. 23** - A execução da presente Lei depende de regulamento a ser expe dido por Ato da Mesa da Assembléia Legislativa, no prazo de 30( trinta) dias a contra de sua vigência.
+
+Eslado da Daraiba Assembléia Regislativa Casa de Epitácio Pessoa
+
+f1. 8
+
+**Art. 24** - Fica o POder Executivo autorizado a abrir o crédito especial necessário à execução da presente Lei, bem cono incluir, no Orçamento do Estado dos exercícios futuros, dotação própria para o mesmo fim.
+
+**Art. 25** - Fica extinta a Caixa de Previdência do Estado da Paraíba criada pela Lei n° 4.134, de 10 de janeiro de 1980, cujo referente sua reserva matemática será alocada ao órgão previdenciário do Estado e os outros bens reverterão ao patrimônio publico, mantendo-se o uso e a ocupação atual, desde que sediem, preferentemente, serviço público de caráter necessário e essencial.
+
+**Art. 26** - A presente Lei entra em vigor na data de sua publicação, re vogadas as disposições em contrário, inclusive as da Lei no 4.134/8i instituidora da Caixa de Previdência do Estado da Paraíba, junto IPEP, alerada pela Lei 4.152/80.
+
+Paço da Assembléia Legislativa, 07 de fevereiro de 1990.
+
+PRESIDENTE
+
+Publicas, 1117
+
+oficine

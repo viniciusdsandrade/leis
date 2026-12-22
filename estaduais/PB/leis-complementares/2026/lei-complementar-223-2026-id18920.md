@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 223, de 01 de junho de 2026
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 Certifico, para os devidos fins. que esta E! COMPLEMENTAR foi publicada no o )0E, Nesta Data L/vj
 
 ( /oKjbCibv ESTADO DA PARAÍBA Gerência Executiva de Registro de Atos e Leaislscão da Casa Civil do Governado1-

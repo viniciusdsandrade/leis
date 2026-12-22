@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.179, de 07 de fevereiro de 2007
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 ftBJCADO ffO DIARJo OACW.
 
 • IIESTA DATA ~ ~ ,Q!f\_ Casa Clvtl da Governador ESTADO DA PARAÍBA 91-

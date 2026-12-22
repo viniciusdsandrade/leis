@@ -13,26 +13,40 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.865, de 16 de março de 1994
 
-.~1. F,J8LL~,t\ÇÂ<.)' N · ·- ,.\ ,\) (',·','l.\_CiAL 1(; 3 , gc1 ~---~·-········:t~:L ESTADf' OA PARA EIA.. ,e:·;-tx f, L '.1S ············ ASSEMBLEIA LEGIS ·ATlVA---· CASA OE EPITÁCIC PEBSOA
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-w M! 5.li65 de 16 de maltÇO de. 1994.
+| A FUSLICAÇÃO N |  | ID OFICIAL |
+|---|---|---|
+| Em | 03 | 94 |
 
-Aldo/ÚVI. o Podvt. Exeeu tluo 4 dDfl/L Wll t:WWID do dofflLii.o do f4tado palUL a IJn.üio dai. Ú;CO/".P,ÚWI. da Bluu.il.-Res.Lão da. Pan.alba, e dá ou..tJtal> p1UJ11~.
+ESTADO DA PARAÍBA
 
-O PRESIVENTE VA ASSEMBLEIA LEGISLATIVA VO ESTAVO VA PARATBA. 4a.z 6abl!IL qu.e. a A61.embli.i.a Le.g.ú.t.a.tl11a ap1UJ11ou. e eu. 4ul.cJr.ado "°"' P41UÍBIUl601> 31.! e. 7fl, d4 Co111..tül.u:.ção E6tadr1al, plUJmu.l.go 4 11.e.gcúnte. Le.ú
+ASSEMBLÉIA LEGISLATIVA
 
-Ali,t,, IQ - Fica o PodeJr. Execu.t.lvo au.to/IÂ.Zado a doaJL W11 t:eJVLeno da Von0U.o do E6.ta.do a. Utúã.o do6 E1>co.teÁll.01> do 81Ul6U.-Reg.lão da. Pa.it.M'ba., ~ue. já. oc.u• pa. e.111.a. MeA. hi 38 (:tlúnta. e oUo J a1101., de co1160Jun.lda.de com o TêJuno de ocupo.çã.o; co111 .a 6-i..na..Uda.de. de. ma.nte.JL o 11.e.u ca.mpo-uco.e.a..
+CASA DE EPITÁCIO PESSOA
 
-A!i,t,. 2Q - O teM.eno de que tlLa.:ta. o 1111..tlgo p1tecede.n;ce, com Wll4 ãAea de. 18,22 ha.., .tem a.11. 11.eg~e.1 co11611.onta.cõu: Ao NoJLte., com o ace.1110 r -Co1..ta. da .SO-l) u.tM.da. da. Pe.11ha./Ma.n9a.beA.lul/Pe.11ha. ; Ao Sul, com a anüga. u.tlr.o.da da. Penha./NUPPA- UFPB. Ao Lu.te., com ai> G1Lanja.1., Mãe. F.to1ta, Santo Al'ltÔMo e IUo da Cabe-to, t,o Oe+«, com a. a.iit.úia. u.tll.ada. da. Pe.nha./Sub-u.ta.cão de. Ma.nga.beA.lul.
+LEI Nº 5.565 de 16 de março de 1994.
 
-Ali,t,. 3Q - O ~ôvet de que tlLa.:ta. ut:a. Lú 11.evelLteJr.á. ar.• Patlr.imÔ· M.o do E6.tado, ca.1.0 não Mlja u.t<.lüa.do paJi.a. o 6~ incücado no 1111..tlgo H!, de.11-tM da plUJ.Zo de 01 (um) a.no, c.ontado a. plVLÜIL da. da.t:a. de. M1>i11a..tulut da. El>Cll..ltwta de. Voaçã:o ou. em c.a.1>0 de. di41.olução da. e.11.t,(.dade. be11e.6~cia.da.
+Autoriza o Poder Executivo a doax um terreno do domínio do Estado para a União das Escoteirus do Brasil-Região da Paraíba, e dã outras providências.
 
-4Q - A P11.oc.U1tadoll.ia. GeJr.a..t do E6.ta.do,. Clt/LavÚ da. Ali,t,. PMCUIUt- do~ do VomZMo, p11.omoveJr.á. a. e.ta.bo1tacão do1. a.to1> ne.cu1.~01> 4 e6e.t.lva.çõ.o da. doa.cão au.to~za.da. polL ut:a. Lú.
+O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA DO ESTADO DA PARAIBA, faz saber que a Assembleia Legislativa aprovou e eu, fulcrado nos Parágrafos 3° e 1%, da constituição Estadual, promulgo a seguinte Leis
 
--- ...
+**Art. 1º** - Fica o Poder Executivo autorizado a doar um terreno do Domínio do Estado a União dos Escoteiros do Brasil-Região da Paraíba, que já ocur pa essa área há 38 (trinta e oito) anos, de conformidade com o Têrmo de ocupação; com a finalidade de manter o seu campo-escola.
 
-l!:ST AOC OA PAR AfB A AS SEM BL ÉIA LEG ISL AT IVA CAS A OE EPIT ÁCIC PES SOA
+**Art. 2º** - O terreno de que trata o artigo precedente, com uma área de 18,22 ha., tem as seguintes confrontações: Ao Norte, com o acesso l Costa do sal) estrada da Penha/Mangabeira/Penha; Ao Sul, com a antiga estrada da Penha/NUPPAUFPE. Ao Leste, com as Granjas, Mãe Flora, Santo Antônio e Rio do Cabelo, 1o Oeste, com a antiga estrada da Penha/Sub-estação de Mangabeira.
 
-Ald. SQ - E.6:ta. Lu e.n.tli.a. em v-i.9011. na da.tA de. 4114 pubUcaçilo, 11.e.vogada..\ M clü.po4-lc;õu em con.tlr.áM.o.
+**Art. 3º** - O imóvel de que trata esta Lei reverterá ar Patrimônio do Estado, caso não seja utilizado para o fim indicado no artigo 1°, dentro do prazo de 01 (um) ano, contado a partir da data de assinatura da Escritura de Doação ou em caso de dissolução da entidade beneficiada.
 
-Paço ela. A41>embléi.a. Leg-i.4.l.aU.va. do ü.tad o ela. PMaiba., tm Joã4 PU40 a., 16 de. llll'Vl(:O de. 1994.
+**Art. 4º** - A Procuradoria Geral do Estado, através da Procuradoria do Dominio, promoverá a elaboração dos atos necessários à efetivaçõn da doação autorizada por esta Lei.
+
+1.17 03. 94
+
+ESTADO DA PARAÍBA ASSEMBLÉIA LEGISLATIVA
+
+CASA DE EPITÁCIO PESSOA
+
+**Art. 5º** - Esta Lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
+
+Paço da Assembléia Legislativa do Estado da Paraíba, em João Pessoa, 16 de março de 1994.
+
+presidente

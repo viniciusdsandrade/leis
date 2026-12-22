@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.603, de 30 de junho de 2008
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 Certifico para os clt~'.ddcs fin" í1h.! esio
 
 LEI fo1 pub:1cada 110 DOE ne~ta Uata o(~l~ I . 2Q . $" - . .- . :.U.0-~..............~ -~~---~---· Ger?.nc1a Er.ec..Jtiva e R-egistro de Atos e Leq,-;tação da Casa C1vll do Governado~

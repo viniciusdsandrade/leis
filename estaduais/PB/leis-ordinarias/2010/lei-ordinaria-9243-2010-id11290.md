@@ -13,44 +13,54 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 9.243, de 21 de setembro de 2010
 
-LEI N° 9.243 , DE 21 DE SETEMBRO DE 2010 AUTORIA: DO TRIBUNAL DE CONTAS DO ESTADO
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Dispõe sobre verbas indenizatórias no âmbito do Tribunal de Contas do Estado da Paraíbu.
+Certifico, para os devidos fins, que o9i LEl fol publicada no DOE, nesta Data 221 00 1201
+
+Gerencia Executiva de Registro 30 At05 r Legistactão da Casa Civil do Govemado
+
+LEI N° 9.243 , DE 21 DE SETEMBRO DE 2010
+
+AUTORIA: DO TRIBUNAL DE CONTAS DO ESTADO
+
+Dispõe sobre verbas indenizatórias no âmbito do Tribunal de Contas do Estado da Paraíba.
 
 O GOVERNADOR DO ESTADO DA PARAÍBA:
 
 Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 1°** Constituem verbas inden.izatórias no âmbito do Tribunal de Contas do Estado:
+**Art. 1º** Constituem verbas indenizatórias no âmbito do Tribunal de Contas do Estado:
 
-I - diárias:
+1 - diárias;
 
-II - auxílio-alimentação; 1II - auxílio-saúde.
+II - auxílio-alimentação;
 
-**Art. 2°** As verbas indeniZllt6rias niío têm li natureza de parcela remuneratória c. nos termo s da legislação em vigor, sobre elas não incidem contribuições previdenciárias, bem como imposto de rend a na fonte .
+III - auxílio-saúde.
 
-**Art. 3°** Resoluções do Tribwlal de Contas do Estado fixarão os respectivos valores das verbas indenizat6rias dispostas no ar!. 10 desta Lei, assim como os critérios e rcquisi tos para a sua concessão.
+**Art. 2°** As verbas indenizatórias não têm a natureza de parcela remuneratória e, nos termos da legislação em vigor, sobre elas não incidem contribuições previdenciárias, bem como imposto de renda na fonte.
 
-**Art. 4°** Aos Conselheiros, aos Auditores e aos Membros do Ministério Público de Contas não são devidas as verbas indenizatórias previstas nos incisos 11 e lTI do art. I ° desta Lei.
+**Art. 3º** Resoluções do Tribunal de Contas do Estado fixarão os respectivos valores das verbas indenizatórias dispostas no art. 1° desta Lei, assim como os critérios e requisitos para a sua concessão.
 
-ParlÍgrafo Ulueo A vedação imposta no caplll deste artigo não obsta a contratação de Plano de Saúde, precedida do devido procedimento li citat6rio , observado o limite do § 2 0 do Ar!. 5°.
+**Art. 4°** Aos Conselheiros, aos Auditores e aos Membros do Ministério Público de Contas não são devidas as verbas indenizatórias previstas nos incisos Il e III do Art. 1° desta Lei.
 
-Ar!. 5° As verbas indenizatórias previstas no ru1. 10 serão outorgadas aos beneficiários que preencherem os critérios c requisitos estabelecidos nas Resoluções de quc trata o art. 3°.
+**Parágrafo único** A vedação imposta no caput deste artigo não obsta a contratação de Plano de Saúde, precedida do devido procedimento licitatório, observado o limite do § 2° do Art. 5°
 
-**§1°** As despesas correspondentes às diárias, ao 'auxflio-saúde e ao auxflio- alimentação correrão à conta de dotação específica consignada no orçamento do Tribunal de Contas do Estado.
+**Art. 5°** As verbas indenizatórias previstas no art. 1° serão outorgadas aos beneficiários que preencherem os critérios e requisitos estabelecidos nas Resoluções de que trata o art. 3°.
 
-**§2°** O valor unitário mcnsal do auxfl io-saúde será, inicialmente, de até R$ 350.00 (trezentos e cinquenta reais), não podendo ultrapassar o valor mensal do Plano de
+**§1°** As despesas correspondentes às diárias, ao auxílio-saúde e ao auxílio-alimentação correrão à conta de dotação específica consignada no orçamento do Tribunal de Contas do Estado.
 
-Saude do servidor. desde ofertado por operadora devidamente regi strada junto à Agênci a ['",'io nal de Saúde Oll órgão equi valente.
+**§2°** O valor unitário mensal do auxílio-saúde será, inicialmente, de até R$ 350,00 (trezentos e cinquenta reais), não podendo ultrapassar o valor mensal do Plano de Saude do servidor, desde ofertado por operadora devidamente registrada junto à Agência Narional de Saúde ou órgão equivalente.
 
-**§3°** O auxílio-saúde ser<Í devido aos beneficiários a partir do mês de s"I,'mbro de 2010, corrend o os dispêndios daí decorrentes à conta de dotação orçamentária ri ,aela no orçamelllo do Tribuna l de Contas do Estado para o exercício em curso.
+**§3°** O auxílio-saúde será devido aos beneficiários a partir do mês de setembro de 2010, correndo os dispêndios daí decorrentes à conta de dotação orçamentária fixada no orçamento do Tribunal de Contas do Estado para o exercício em curso.
 
-ArL 6° A nualmente. o Tribunal fará constar na proposta de or,amento que ell,':lminhar ao órgão responsável pela consol idação do O rçamento Geral do Estado. d"lilçães orçamentárias em montante suficiente para cobertura das verbas indenizatórias jJ' ç':istas nesta Lei.
+**Art. 6°** Anualmente, o Tribunal fará constar na proposta de orçamento que encaminhar ao órgão responsável pela consolidação do Orçamento Geral do Estado, dotações orçamentárias em montante suficiente para cobertura das verbas indenizatórias previstas nesta Lei.
 
-ArL 7" Enquanto não editadas as Resoluções referidas no art. 3". os atos 1l"l"I nativos atualmente vigentes no âmbi to do Tribunal de Contas do Estado da Paraíha. n :1crentes ao pagamento de verbas indenizatórias. têm plena eficácia. revogando-sc as chl'osições em contrário.
+**Art. 7º** Enquanto não editadas as Resoluções referidas no art. 3º, os atos normativos atualmente vigentes no âmbito do Tribunal de Contas do Estado da Paraíba, referentes ao pagamento de verbas indenizatórias, têm plena eficácia, revogando-se as disposições em contrário.
 
-Arl. 8° Esta Lei entra em vigor na data de sua publi cação.
+**Art. 8º** Esta Lei entra em vigor na data de sua publicação.
 
-PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA. em Jo,i ü P··,soa. 2 1 cle setembro ,de 2010; 1~2 ° da Proc lamação da República.
+PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 21 de setembro , de 2010; 122º da Proclamação da República.
 
-Q(l(ZA--~'r LUIZ SÍLVIO RAMALHO JÚNIOR Governador em Exerc ício
+LUIZ SÍLVIO RAMALHO JÚNIOR
+
+Governador em Exercício

@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 6.434, de 23 de janeiro de 1997
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 LEI N.º 6.434 , DE 23 \* ESTADO DA PARAÍBA
 
 DE JANEIRO DE 1997

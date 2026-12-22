@@ -13,22 +13,28 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 7.313, de 16 de abril de 2003
 
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
+
+PUBLICADO DIÁRIO OFICIAL
+
+17, 04,03 GABINETE CIVIL DO GOVEANADOR
+
 ESTADO DA PARAÍBA
 
-LEI N.0 7 .313 , OE 16 OE ABRIL OE 2003
+LEIN.° 7.313 • DE 16 DE ABRIL DE 2003
 
-Concede o Título de Cidadõo Paraibano ao Pastor Evangélico John Philip Medcralt.
+Concede o Título de Cidadão Paraibano 0o Pastor Evangélico John Philip Medcraft.
 
 O GOVERNADOR DO ESTADO DA PARAÍBA:
 
 Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei;
 
-Arl. 1' - Fica conhecido o Tltulo de Cidadõo Paraibano ao Pastor Evangélico John Philip Medcraft.
+**Art. 1º** - Fica conhecido o Título de Cidadão Paraibano ao Pastor Evangélico John Philip Medcraft.
 
-Arl. 2" - Esta Lei entra em vigor na data de sua publicaçõo.
+**Art. 2º** - Esta Lei entra em vigor na data de sua publicação.
 
-Arl. 3' - Revogam-se as disposições em contrário.
+**Art. 3°** - Revogam-se as disposições em contrário.
 
-PALÁCIO DO GOVERNO DO ESTADO DA AÍBA. em Joõo Pessoa, 16 de abril de 2003; 114° da Proclamaçõo da Re ública.
+PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 16 de abril de 2003; 114ª da Proclamação da República
 
 Governador

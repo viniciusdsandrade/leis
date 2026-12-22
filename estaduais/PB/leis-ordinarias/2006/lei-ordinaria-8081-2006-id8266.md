@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.081, de 31 de outubro de 2006
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 PUBLIC1,00 NO OIMIO OFICIAL NESTA DATA EM: .. /.J;l...../ ....1/....te.á...\_ Casa Civil do Go~dor-
 
 ESTADO DA PARAÍBA ASSEMBLÉIA LEGISLATIVA "Casa de Epitácio Pessoa"

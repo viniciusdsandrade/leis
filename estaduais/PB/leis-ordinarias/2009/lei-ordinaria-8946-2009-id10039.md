@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.946, de 29 de outubro de 2009
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 LEI N°. 8.946 m: 29 DE OUTUBRO DE 2009 AUTORIA: DEPUTADO ROMERO RODRIGUES
 
 Dispõe sobre a Criação do Programa para }I'ormação Profissional de Pessoas Portadoras de Deficiência e dá outras providências.

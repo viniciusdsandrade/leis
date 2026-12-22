@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.805, de 11 de maio de 2009
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 CertHico, para os devidos fins, c:.,~ · ~·~
 
 LEI foi publicada no DOE. nesta L,; ~:·: JJl os tb , r ':Eczv\_ c, -r <P' CcrénCt3 Executiva de Registre ~~ ~· .. :. LN)I';Iõ.J~O da casa Civil do G úlle rr.aoot

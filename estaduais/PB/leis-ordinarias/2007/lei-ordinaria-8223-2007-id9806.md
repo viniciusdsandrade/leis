@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.223, de 16 de maio de 2007
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 Certifico, para os devidos fins, que esta W LEI foi publicada nq DOiz .. nesta Data , .At ~·~ :;,\_ - ; -- ·~.S<1 ~ r Ge~ncia Executiva de Reg~ó-~tOSe- • ESTADO DA PARAÍB;eg•slaçao da Casa Civil do Governador
 
 LEI N• 8.223 ,DE 16 DE MAIO DE2007

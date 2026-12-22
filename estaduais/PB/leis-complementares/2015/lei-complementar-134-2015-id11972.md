@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 134, de 03 de dezembro de 2015
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 Certifico, para os deVIQQS II1 I~ ~IU" vo ••
 
 LEi COMPLEMENTf>.R fOI publicada no DOE,N6S\~ Data ~ .........~ ESTADO DA PARAi 9J1 0- I· de Registr o óe AIOS e Gerencl~ E'~il!il G~ Gt'J~nadcr

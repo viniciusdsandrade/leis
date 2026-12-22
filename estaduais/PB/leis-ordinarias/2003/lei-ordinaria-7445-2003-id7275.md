@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 7.445, de 07 de novembro de 2003
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 PUBLICADO DIÁRIO OFICIAL NESTA DATA
 
 Em, O!J 1 J/ / f2~ GABINETE CIVIL OOGOVERNADOR ESTADO DA PARAÍBA

@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 7.645, de 18 de agosto de 2004
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 lltilltJCi\00 00 DIÀRIO OF!CJAl NESTA DATA Em,..;13\_1 OS' I o~ . '<ilAl!IMtrE CIVU. !1iJO 00\IERHAooR
 
 LEIN" 7.645 \* ESTADO DA PARA.ÍBA

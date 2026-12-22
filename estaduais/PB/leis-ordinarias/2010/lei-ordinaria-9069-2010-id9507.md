@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 9.069, de 30 de março de 2010
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 Certifico, para os devidos fins, qU€I e,;;ta LE
 
 FSTADO DA PARAÍBA Gerência Execuüvade Registro de Atos e • LeQI:,Iaç:lo da Casa Civi! d0 Govemado' ASSEMBLEIA LEGISLATIVA Ca..'Ul N. P.pitác:io Pessoa

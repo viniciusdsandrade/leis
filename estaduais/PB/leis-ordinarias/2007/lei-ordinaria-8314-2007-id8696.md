@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.314, de 03 de setembro de 2007
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 ,- · ·:.i.J /'. t• lA:·, para os dev1'doa - ,..•.\\_.:.·\_,, - <""I ' · . ">· f'· ..t3 L.:~ fot'ªlica{?t DOE. neste Data \* . Gerência Executiva de Registro de Atos e Legislaçao da Caaa Civil do Governador . • ESTADO DA PARAÍBA
 
 LEI N• 8.31 4 ,DE oa DE SETEMBRO DE2007

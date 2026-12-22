@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.419, de 08 de julho de 1991
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 li GOVERNO DA PARAÍBA
 
 LEI N.º 5.419 , de os de julho de 1991

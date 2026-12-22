@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 98, de 26 de abril de 2011
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 CertiHco, para os devidos fins, Que esta lf'l. ".r''''·' COj"'I""" L,\.I~~Ir' .. 1: ,. ~\l bl'ICfE::I .• h.r il";~ rol I no DOE ,
 
 ""; ";,>iLc(!LJ..JL. \_\_...... L(~.c :'; .r'- ..,. :"!:1Q.l....:4;.2l..0-\_---><.Ja...."",.\_ bül!. J ,::·i';; E:~0Guíi"a de Registro dli! Atos 13 .J.~i1'!Ji~,.!.~i~[I da Cs"a Civil do Govornador

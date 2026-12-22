@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.322, de 10 de setembro de 2007
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 Certifico, para os devidos fi~/que esta ~ LEI foi publicada no DOE, :-.\_-.v Nesta:/:?= :~~ U-J ;;·ACI l ~r-1 v;: (~ -- ~'rõ 00 Gerência Executiva de Registro de Atos e • legislação da Casa Civil do Governa dor
 
 LEI N° 8 . 322 ,DE 10 DE SE'f EMBRO DE 2007

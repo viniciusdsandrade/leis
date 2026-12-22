@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 71, de 23 de dezembro de 2005
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 PUBLICADO NO OIAFilO OFICIAL NESTA DATA ~\_!t.j\_J\_cl\_../ \_\_\_Q~ EM:, \_\_ Casa Civil do Govern~.
 
 , ESTADO DA PARAIBA

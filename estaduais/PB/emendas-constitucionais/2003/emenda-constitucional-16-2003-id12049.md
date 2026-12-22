@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Emenda Constitucional nº 16, de 10 de setembro de 2003
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 ·Jos fins que est0 Certifico, para .... e .' · ~b'i~ado no ih• DOCLl!"J1ENTO ,01 p ' o.o.E. ,-1~.':"°'a data .:)
 
 \_JJ\_t Q9~i:5S:-.--. - · ~ cutiva de Ri:gistro de At~s e EST AD~ DA PARAÍBA ~=~\~~~~ão da Casa Civil c.\o Govern"dor ASSEMBLEIA LEGISLATIVA Casa de Epitácio Pessoa

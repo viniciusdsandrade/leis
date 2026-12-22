@@ -13,22 +13,32 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 9.895, de 05 de outubro de 2012
 
-Curtifico. para os de·aos fins. Que esta
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI foi publíc?o rJQ no DOE,
+Certifico, para os devidos fins, que esta
 
-. ~'-'- , ....\_ - \.•""'..- O '1:\_\_ ....1.0 Nf'sl. Dal. • ·'10(;( - - \_.JÇ!.,~.\_J.;tçdQ".\_~~\_.\_ Gerên cia E:c eculi','3 ':'~ í~ ·) g' ft ~ rc. \~ . , A',)!; li Legislação dff Ca s,i) -::: lvH d ~) Go .... e'n ,i:J:;r
+LEI foi publicada no DOE, Nesta Data, O tu 10 12012 Lera lúcio Sá Gerência Executiva da Registro Rogistro ce Atos Alos e Legislação da Casa Civil do Governador
 
-ESTADO DA PARAíBA
+ESTADO DA PARAÍBA
 
-LEI. W 9 \_895 ,DE 05 DE OUTUDRO IH~ 2012 AUTOlUA: DEPUTADO TIÃO GOMES
+LEI N° 9.895 , DE 05 DE OUTUBRO DE 2012
 
-Denolllina de Ginásio de Esportes . F ranclsco E V9ns - t o d os '.S an t os "O Canjicão", o Ginásio de Espol'tes da KE.E.F lY1'onsenhor .João Coutinho, localizado no Município úe Areia, neste Estado.
+AUTORIA: DEPUTADO TIÃO GOMES
 
-o GOVERNA[)()R DO ESTA[)O DA PARAÍnA: Faço saber que o Poder Legislativo decreta e cu sanciono:l seguinte Lei:
+Denomina de Ginásio de Esportes Francisco Evaristo dos Santos "O Canjicão", o Ginásio de Esportes da E.E.E.F Monsenhor João Coutinho, localizado no Municipio de Areia, neste Estado.
 
-Art.l° Fica denominado de Ginásio de Esportes Francisco Evaristo dos Santos "O Can,iicão" o Ginásio de Esportes da E. E.E.F Monsenhor João Coutinho, Ic\calizado no Município de Areia, nestc Estado.
+O GOVERNADOR DO ESTADO DA PARAÍBA:
 
-**Art. 2°** Esta Lei enlra em vigor na data de sua publicação .
+Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 05 de outubro , de 2012; 124 0 da Proclamação da Re p,: ) ' ·ca. . ~ l ,~ 1 RICARDO VmmA COUTINHO Governador
+**Art. 1°** Fica denominado de Ginásio de Esportes Francisco Evaristo dos Santos "O Canjicão" o Ginásio de Esportes da E.E.E.F Monsenhor João Coutinho, localizado no Município de Areia, neste Estado.
+
+**Art. 2°** Esta Lei entra em vigor na data de sua publicação.
+
+PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 05 de outubro • de 2012; 124° da Proclamação da República.
+
+ca
+
+RICARDO VIEIRA COUTINHO
+
+Governador

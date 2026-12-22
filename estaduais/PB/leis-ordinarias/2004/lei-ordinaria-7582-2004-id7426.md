@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 7.582, de 31 de maio de 2004
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 nmiLICADO DIÁRIO OFICIAL 1uu NESTA DATA
 
 LEI Nº 7. 582 'DE 31 DE MAIO DE 2004

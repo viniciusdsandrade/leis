@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 7.951, de 22 de março de 2006
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 \* pUBLICAOO NO OIÃRIO OflCV4. NESTI\ DATA
 
 • . ~ EM: ~r~-..1 ... o.a. . .i \_ Caia CiYll do Gov~ Q..6,\_d '

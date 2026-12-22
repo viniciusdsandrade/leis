@@ -13,32 +13,34 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.550, de 14 de janeiro de 1992
 
-GOVÊ RNO DA PARAIBA
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
+GOVÊRNO DA PARAIBA
 
 LEI N.º 5.550 , de 14 de janei ro de 19 92
 
 DISPÕE SOBRE A APLICAÇÃO DE RECURSOS NO SETOR DE ENERGIA EL~TRICA E DÃ OU TRAS PROVID~NCIAS.
 
-O GOVE RNAD OR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
+O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-Art. lO - Fica o Poder Execu tivo autor izado a aplic ar, do que lhe coube r, nos servi ços de distr ibuiç ão, transm issão e produ - ção de nergi a elétr ica, impo rtânc ia nunca infer ior ao monta nte da ar recad ação do Impos to sobre Opera ções Relat ivas à Circu lação de Merca - doria s e sobre Prest ações de Servi ços de Trans porte s Inter estad ual e Inter muni cipal e de Comu nicaçã o - ICMS, incid ente sobre o forne cimen to de energ ia elétr ica.
+Art. lO - Fica o Poder Executivo autorizado a aplicar, do que lhe couber, nos serviços de distribuição, transm issão e produ - ção de nergia elétrica, importância nunca inferior ao montante da ar recadação do Imposto sobre Operações Relativas à Circu lação de Mercadorias e sobre Prestações de Serviços de Transportes Interestadual e Intermunicipal e de Comunicação - ICMS, incidente sobre o fornecimen to de energia elétrica.
 
-Parág rafo único - Do total da arrec adaçã o a que se refere este artig o, no mínim o 15% (quin ze por cento ) dever á ser aplic a- do em eletr ifica ção rural .
+**Parágrafo único** - Do total da arrecadação a que se refere este artigo, no mínimo 15% (quinze por cento) dever á ser aplicado em eletrificação rural.
 
-**Art. 20** - Serão inclu ídos no orçam ento do Estad o os proje tos por onde corre rão as despe sas relat ivas à aplic ação dos re curso s de que trata o artig o anter ior.
+**Art. 20** - Serão incluídos no orçamento do Estado os projetos por onde correrão as despesas relativas à aplic ação dos re cursos de que trata o artigo anterior.
 
-**Art. 30** - Para os proje tos nao const antes do Orçam ento do Estad o, fica o Poder Execu tivo autor izado a abrir crédi to espec ial no orçam ento do Fundo de Desen volvim ento Estad ual - FDE, em monta nte corre spond ente ao produ to da recei ta refer ida no art. lO Lei.
+**Art. 30** - Para os projetos nao constantes do Orçamento do Estado, fica o Poder Executivo autorizado a abrir crédito especial no orçamento do Fundo de Desenvolvimento Estadual - FDE, em montante corre spond ente ao produ to da recei ta refer ida no art. lO Lei.
 
 PUILJCAlJÓ NO D. OFICIAL DESTA DATA b\_~j \_ oI J ./ lf)~ QA.il:NE E Clv!L DO GOVERNADOR
 
 -2-
 
-**Art. 40** - Media nte convê nio, os recurs os de que tra ta esta Lei poderã o ser repass ados para as conce ssioná rias de energ ia elétri ca sediad as neste Estad o.
+**Art. 40** - Mediante convênio, os recursos de que tra ta esta Lei poderão ser repassados para as concessionárias de energia elétrica sediadas neste Estado.
 
-**Art. 50** - Esta Lei entra em vigor na data de sua public ação.
+**Art. 50** - Esta Lei entra em vigor na data de sua publicação.
 
-PALÃCIO DO GOVERNO DO ESTADO DA PARA!BA, em João Pesso a, 14 de janeir o de 1992; 1040 da Procla mação da Repúb
+PALÃCIO DO GOVERNO DO ESTADO DA PARA!BA, em João Pessoa, 14 de janeiro de 1992; 1040 da Proclamação da Repúb
 
-li- ca.
+lica.
 
 SECRETÃRIO DAS FINANÇAS

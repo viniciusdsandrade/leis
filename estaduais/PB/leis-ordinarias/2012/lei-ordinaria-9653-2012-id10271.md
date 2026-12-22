@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 9.653, de 05 de janeiro de 2012
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 Certifico, para os devidos fins, que esta
 
 LEI foi pUblicada no DOI", ~/ I C' II L'1 Nesta Data, -....l..2.t:... o ..... )[))A <JZ [/-L.:/~ /:<..-1CA· '\v. (7\ ",=') w\_.\_ Gerência Executiva de Registro da Atos (jt Legislação da Casa Civil do Governador ESTADO DA PARAíBA ASSEMBLÉIA LEGISLATIVA Casa de Epitácio Pessoa

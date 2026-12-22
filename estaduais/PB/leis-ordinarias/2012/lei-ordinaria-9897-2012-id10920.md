@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 9.897, de 05 de outubro de 2012
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 ',.~rtHlc(). ~arà ÓS dcv;~ Q, lin~ , ~lJe esta
 
 LEI foi pub1i\::':,d:a no DCJc, Neo' a Da'.. O }..:..LL..rz.. !.":l o/;{ - /-.~ U· ~ - \_\_\_\_ JL.k.7.\_e:... ..\_ \_... ~.0\_~0.. \_. \_\_ G~ r f: nciH E)(!I':;u ti ",":J (It~ H (~:.J:s!ro Clt . .\[(;s i.l Logi~laçü o lic, C,'?l:,::; C:v ; ~ dO G(\vornador

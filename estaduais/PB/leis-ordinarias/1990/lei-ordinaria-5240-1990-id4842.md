@@ -13,260 +13,283 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.240, de 24 de janeiro de 1990
 
-GOVÊRN O DA PARAIBA
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI N.º 5. 240 , de 24 de janeiro de 19 90
+LEI N.° 5.240 , de 24 de janeiro de 19 90
 
-Dispõe sobre a criação de cargos do Quadro de Serviços Auxilia res do Ministério Público na Secreta ria da Procu radoria Geral de Justiça, fixa-lhe s ve~ cimento , gratific ação e represen tação,e dá outras providê ncias.
+Dispõe sobre a criação de cargos do Quadro de Serviços Auxiliares do Ministério Público na Secretaria da Procu radoria Geral de Justiça, fixa-lhes ven cimento, gratificação e representação, e dá outras providências.
 
-O GOVERN ADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sJnc10110 J seguinte Lei:
+O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanciono seguinte Lei:
 
-Art. lO - Ficam criados os cargos de provime nto em comissão que integram o Quadro de Serviços Auxilia res do ministé rio Público na Secreta ria da Procura doria Geral de Justiça , respecti vos vencimentos e gratific ações na forma do Anexo I, da presente Lei. Parágraf o Onico - Os cargos de Assesso r do Colégio de Procurad ores e do Conselho Superio r do Ministé rio Público serão preenchidos por Bacharé is em Direito .
+**Art. 1º** - Ficam criados os cargos de provimento em comissão que integram o Quadro de Serviços Auxiliares do ministério Público na Secretaria da Procuradoria Geral de Justiça, respectivos vencimentos e gratificações na forma do Anexo I, da presente Lei.
 
-**Art. 20** - Ficam criados os cargos de provime nto efetivo que integram o Quadro de Serviços Auxilia res do Ministé rio Público na Procura doria Geral de Justiça, respecti vos vencime ntos, na forma do Ane xo II da presente Lei.
+Parágrafo Único - Os cargos de Assessor do Colégio de Procuradores e do Conselho Superior do Ministério Público serão preenchidos por Bacharéis em Direito.
 
-Art. 3Q - Fica atribuíd a aos ocupante s de cargo de provimento efetivo, represen tação em razão do disposto no Art. 163 da Lei Complem entar no 39, de 26.17..85 e em consonâ ncia com o disposto no Art. 15 da Lei no 4.988 de 11.12.87 , o percentu al de 70% (setenta por cento) para os Grupos Ocupaci onais PGJ-STC -300 e PGJ-STA E-400,e 100%(cem por cento) para os Grupos Ocupaci onais PGJ-SEA -500 e PGJ-SAS -600.
+**Art. 2º** - Ficam criados os cargos de provimento efetivo que integram o Quadro de Serviços Auxiliares do Ministério Público na Procuradoria Geral de Justiça, respectivos vencimentos, na forma do Ane xo II da presente Lei.
 
-**Art. 40** - Os servidor es que, ao tempo da publicaç ão da presente Lei, estivere m prestand o serviços na Secreta ria da Procura doria
+**Art. 3º** - Fica atribuída aos ocupantes de cargo de provimento efetivo, representação em razão do disposto no Art. 163 da Lei Complementar nº 39, de 26.12.85 e em consonância com o disposto no Art. 15 da Lei nº 4.988 de 11.12.87, o percentual de 708 (setenta por cento) para os Grupos Ocupacionais PGJ-STC-300 e PGJ-STAE-400, e 1008 (cem por cento) para os Grupos Ocupacionais PGJ-SEA-500 e PGJ-SAS-600.
 
-IV l!U C\ DO NO D. OFICIAL Ui'.~Ti\ DA TA
+**Art. 4º** - Os servidores que, ao tempo da publicação da presente Lei, estiverem prestando serviços na Secretaria da Procuradoria PUBLICIDO NO D. OFICIAL
 
-Fm ÂJ /\_\_\_\_ C!\_(\_\_ / 19 7-!'. '. 1 '.1, i ' F. 'j'-, :L DO Go v, 1'"1,1'\!JOR
+DESTA DATA Em 27! 01 /1940
 
 -2-
 
-Geral de Justiça poderão, no prazo de 15 (quinze)dias, a contar da viqência desta, optar pelos cargos ora criados para os quais estejam hahilitados.
+Geral de Justiça poderão, no prazo de 15 (quinze)dias, a contar da vigência desta, optar pelos cargos ora criados para os quais estejam habilitados.
 
-**Art. 50** - Ao Procurador Geral de Justiça, fica estahelecida gratificação de representação de 30% (trinta por cento) da remuneração percebida por Procurador de Justiça, Símbolo MP-4.
+**Art. 5º** - Ao Procurador Geral de Justiça, fica
 
-**Art. 60** - t fixado em NCZ$ 38,17 (trinta e oito cruzados novos e dezessete centavos), o valor da cota correspondente ao auxílio-família.
+estabelecida gratificação de representação de 308 (trinta por cento) da remuneração percebida por Procurador de Justiça, Símbolo MP-4.
 
-**Art. 70** - Fica instituído, a partir de janeiro de 1990, o reajuste trimestral para os níveis de retribuição dos Servido res ativos e inativos, do Quadro Permanente da Secretaria da Procuradoria Geral de Justiça, em percentual correspondente a 70% ( setenta por cento ) da variação acumulada do Indice de Preços ao Consumidor (IPC) apurado pela Fundação Instituto Brasileiro de Geografia e Estatística (TRGF.) ,ou outro que lhe venha substituir, verificada nos 03 (três) meses imediatamente anteriores, deduzidas as antecipações acumuladas nos termos do Art. 80, que estabelecerá, ainda, os limites des ses reaiustes.
+**Art. 6º** - É fixado em NCZ$ 38,17 (trinta e oito
 
-**Parágrafo único** - Os reajustes operar-se-ão nos meses de ianeiro, abril,julho e outubro de cada ano.
+cruzados novos e dezessete centavos), o valor da cota correspondente ao auxilio-família.
 
-**Art. 80** - Será concedido, mensalmente, antecipação dos reaiustes trimestrais, em Índice correspondente a 70% (setenta por cento) do IPC do mês imediatamente anterior.
+**Art. 7º** - Fica instituído, a partir de janeiro de
 
-**Art. 90** - Os mecanismos e processos de correção salarial aplicados em relação aos Servidores da Secretaria da Procuradoria Geral de Justica, referidos nos Arts. 70 e 80, serão no que couber, os mesmos estabelecidos pelo Poder Executivo para a remuneração dos seus servidores.
+1990, o reajuste trimestral para os níveis de retribuição dos Servido res ativos e inativos, do Quadro Permanente da Secretaria da Procuradoria Geral de Justiça, em percentual correspondente a 708 | setenta por cento ) da variação acumulada do Indice de Preços ao Consumidor (IPC) apurado pela Fundação Instituto Brasileiro de Geografia e Estatística (TRGF), ou outro que lhe venha substituir, verificada nos 03 (três) meses imediatamente anteriores, deduzidas as antecipações acumuladas nos termos do Art. 89, que estabelecerá, ainda, os limites des ses reajustes.
 
-**Art. 100** - As despesas decorrentes da aplicação de~ ta Lei correrao à conta das dotações orçamentárias próprias consignadas no Orçamento do Estado ao Ministério Público, suplementadas, se necessa rio, nos termos da legislação em vigor.
+Parágrafo Único - Os reajustes operar-se-ão nos
 
-Art. llo - A classificação dos funcionários nas classes A,R,e C, constantes do Anexo II, desta Lei, se dará conforme os critérios estabelecidos nos Decretos nos. 11.175 e 11.176, do Poder Ex~ cutivo Estadual, ambos de 27 de dezembro de 1985, publicado no D.O.E., em lo de ianeiro de 1986, combinado com as regras sobre progressao fun-
+meses de janeiro, abril, julho e outubro de cada ano.
 
--j-
+**Art. 8º** - Será concedido, mensalmente, antecipação
+
+dos reajustes trimestrais, em indice correspondente a 708 (setenta por cento) do IPC do mês imediatamente anterior.
+
+**Art. 9º** - Os mecanismos e processos de correção sa-
+
+larial aplicados em relação aos Servidores da Secretaria da Procuradoria Geral de Justica, referidos nos Arts. 78 e 8º, serão no que couber, os mesmos estabelecidos pelo Poder Executivo para a remuneração dos seus servidores.
+
+**Art. 10º** - As despesas decorrentes da aplicação des
+
+ta Lei correrão à conta das dotações orçamentárias próprias consignadas no Orcamento do Estado ao Ministério Público, suplementadas, se necessá rio, nos termos da legislação em vigor.
+
+**Art. 119** - A classificação dos funcionários nas
+
+classes A,B, e C, constantes do Anexo II, desta Lei, se dará conforme os critérios estabelecidos nos Decretos nos. 11.175 e 11.176, do Poder Exe cutivo Estadual, ambos de 27 de dezembro de 1985, publicado no D.O.E., em 1e de janeiro de 1986, combinado com as regras sobre progressão fun-
+
+- 3-
 
 cional do Estatuto dos Funcionários Públicos Civis do Estado.
 
-**Art. 120** - Esta Lei entrará em vigor a partir de 10 de ianeiro de 1990.
+**Art. 129** - Esta Lei entrará em vigor a partir de 18 de janeiro de 1990.
 
-**Art. 130** - Revogam-se as disposições em contrário.
+**Art. 139** - Revogam-se as disposições em contrário.
 
-PALÃCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, ?4 de ianeiro de 1990; 102 da Proclamação da República.
+PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 24 de janeiro de 1990; 102 da Proclamação da República.
 
-\_} ~~ífJ-------'f TARCfSIO DE MIRANDÁ.BURITY GOVERNADOR
+PARCISTO DE MIRANDA BURTA T BURITY
 
-José Morais de Souto Secretário da Justiça
+GOVERNADOR
 
-Levy Leite Secretário da Administração
+José Morais de Souto Secretário da Justica
 
-ANEXOS À QUE SE REFERE A LEI Nº
+Levy Leite Secretario da Administração
+
+ANEXOS À QUE SE REFERE A LEI N°
 
 ## ANEXO I
 
-JUST IÇA CARGOS SECRETARIA DA PROCURADORIA GERAL DE DE PROVIMENTO EM COMISSÃO. CIAL GRUPO: DIREÇÃO E ASSESSORAMENTO ESPE CÓDIGO: PGJ -DA E.
+SECRETARIA DA PROCURADORIA GERAL DE JUSTIÇA CARGOS DE PROVIMENTO EM COMISSÃO.
 
-Nº DE CATEGORIA FUNCIONAL CÓDIGO CARGOS
+GRUPO: DIREÇÃO E ASSESSORAMENTO ESPECIAL CÓDIGO: PGJ-DAE.
 
-DAE -1 01 Sec retá rio Ger al
+| CÓDIGO | N° DE | CATEGORIA FUNCIONAL |
+|---|---|---|
+|  | CARGOS |  |
+| DAE-1 | 01 | Secretário Geral |
+| DAE-2 | 01 | Secretário Administrativo |
+| DAE-2 | 01 | Secretário Financeiro |
+| DAE-2 | 01 | Secretário de Planejamento |
+| DAF+2 | 01 | Secretário de Apoio Funcional |
+| DAE-2 | 01 | Secretário da Corregedoria Geral |
+| DAE-2 | 05 | Assessor Técnico |
+| DAE-3 | 01 | Assessor do Colégio de Procuradores |
+| DAE-3 | 01 | Assessor do Conselho Superior |
 
-DAE -2 01 Sec retá rio Adm inis trat ivo
+TOTAL DE CARGOS: 13 SECRETARIA DA PROCURADORIA GERAL DE JUSTIÇA CARGOS DE PROVIMENTO EM COMISSÃO.
 
-DAE-2 01 Sec retá rio Fin anc eiro
+GRUPO: DIREÇÃO SUPERIOR E ASSESSORAMENTO ESPECIAL CÓDIGO: PGJ-DSAE.
 
-01 Secret~rio de Plan ejam ento DAE -2 DAE,.;2 01 Sec retá rio de Aoo io Fun cion al -- DAE -2 01 Sec retá rio da Cor ree: edo ria Ger al
+| CÓDIGO | INº DE | CATEGORIA FUNCIONAL |
+|---|---|---|
+|  | CARGOS |  |
+| DSAE-1 | 01 | Coordenador de Recursos Humanos |
+| DSAE-1 | 01 | Coordenador de Material e Patrimônio |
+| DSAE-1 | 01 | Coordenador de Serviços Gerais |
+| DSAE -1 | 01 | Coordenador de Comunicação e Informação |
+| DSAE-1 | 01 | Coordenador_de Arquivo e Microfilmagem |
+| DSAE -1 | 01 | Coordenador de Execução Orçamentária |
+| DSAE-1 | 01 | Tesoureiro |
+| DSAE-1 | 01 | Coordenador de Organização e Métodos |
+| DSAE-1 | 01 | Coordenador de Informática |
+| DSAE-1 | 01 | Coordenador de Controle Orçamentário |
+| DSAE-1 | 01 | Coordenador de Controle de Processos |
+|  |  | Pareceres. |
+| DSAE-1 | 01 | Coordenador de Biblioteca |
+| DSAE-1 | 01 | Coordenador de Controle Disciplinar |
+| DSAE-1 | 01 | Coordenador de Expediente e Comunicação |
+| DSAE-1 | 01 | Secretário da Assessoria Técnica |
+| DSAE-1 | 01 | Assessor de Bem Estar Social |
+| DSAE-1 | 01 | Assessor de Imprensa |
+| DSAE-2 | 01 | Chefe de Divisão de Controle de Pessoal |
+| DSAE-2 | 01 | Chefe de Divisão de Pagamento de Pessoal |
+| DSAE-2 | 01 | Chefe de Divisão de Transportes e Veículos |
+| DSAE-2 | 01 | Chefe de Divisão de Vigilância e Serviços |
+| DSAE-2 | 01 | Auxiliar de Tesoureiro |
+| DSAE-2 | 01 | Assessor de Apoio Administrativo |
+| DSAE-2 | 01 | Assessor de Apoio Financeiro |
 
-DAE-2 05 Ass esso r Téc nico es DAE-3 01 Ass esso r do Col égio de Pro cura dor
+TOTAL DE CARGOS : 24 SECRETARIA DA PROCURADORIA GERAL DE JUSTIÇA CARGOS DE PROVIMENTO EM COMISSÃO GRUPO: ATIVIDADES AUXILIARES DE GABINETE CÓDIGO: PGJ-AGB
 
-01 Ass esso r do Con selh o Suo erio r DAE-3
+| CÓDIGO | N° DE | CATEGORIA FUNCIONAL |
+|---|---|---|
+|  | CARGOS |  |
+| AGB-1 | 01 | Chefe de Gabinete do Procurador Geral |
+| AGB-2 | 01 | Secretário do Procurador Geral |
+| AGB-2 | 01 | Secretário do Corregedor Geral |
+| AGB-3 | 17 | Assessor de Gabinete de Procurador Justiça |
+| AGB-3 | 01 | Assessor de Gabinete do Secretário da Pro |
+|  |  | curadoria Geral de Justiça. |
+| AGB-4 | 01 | Motorista de Representação do Gabinete do |
+|  |  | Procurador Geral. |
+| AGB-5 | 01 | Assistente de Gabinete |
 
-TOTAL DE CARGOS: 13
+TOTAL DE CARGOS : 23 TABELAS DO ANEXO I
 
-DE JUS TIÇ A CARGOS SECRETARIA DA PROCURADORIA GERAL DE PROVIMENTO EM COMISSÃO. AMENTO ESP ECI AL GRUPO: DIREÇÃO SUPERIOR E ASSESSOR CÓDIGO: PGJ -DS AE.
+SECRETARIA DA PROCURADORIA GERAL DE JUSTIÇA
 
-CÓDIGO N!! DE CATEGORIA FUNCIONAL CARGOS
+CARGOS DE PROVIMENTO EM COMISSÃO GRUPO: DIREÇÃO E ASSESSORAMENTO ESPECIAL CÓDIGO: PGJ-DAE
 
-DSA E-1 01 Coo rden ado r de Rec urs os Hum anos ôni o DSA E-1 01 Coo rden ado r de Ma teri al e Pat rim
+| CÓDIGO | VENCIMENTO | GRATIFICAÇÃO DE EXERCÍCIO |
+|---|---|---|
+| DAE-1 | 4.850,00 | 5.000,00 |
+| DAE-2 | 4-365,00 | 4.500,00 |
+| DAE-3 | 3.928,00 | 4.050,00 |
 
-DSA E-1 01 Coo rden ado r de Ser viç os Ger ais rma ção DSA E-1 01 Coo rden ado r de Com unic açã o e Info gem DSA E-1 01 Coo rden ado r de Arq uiv o e Mic rofi lma ria DSA E-1 01 Coo rden ado r de Exe cuç ão Orç ame ntá
+SECRETARIA DA PROCURADORIA GERAL DE JUSTIÇA
 
-DSA E-1 01 Tes our eiro odo s DSA E-1 01 Coo rden ado r de Org aniz açã o e Mét
+CARGOS DE PROVIMENTO EM COMISSÃO GRUPO: DIREÇÃO SUPERIOR E ASSESSORAMENTO ESPECIAL CÓDIGO: PGJ-DSAE
 
-DSA E-1 01 Coo rden ado r de Inf orm átic a io DSA E-1 01 Coo rde nad or de Con trol e Orç ame ntár sos e DSA E-1 01 Coo rden ado r de Con trol e de Pro ces Par ece res .
+| CÓDIGO | VENCIMENTO | GRATIFICAÇÃO DE EXERCÍCIO |
+|---|---|---|
+| DSAE-1 | 1.785,00 | 3.569,00 |
+| DSAE-2 | 1.269,00 | 2.538,00 |
 
-DSA E-1 01 Coo rden ado r de Bib liot eca r DSA E-1 01 Coo rden ado r de Con trol e Dis cip lina unic ação DSA E-1 01 Coo rden ado r de Exp edi ent e e Com
+SECRETARIA DA PROCURADORIA GERAL DE JUSTIÇA
 
-DSA E-1 01 Sec retá rio da Ass ess oria Téc nic a
+CARGOS DE PROVIMENTO EM COMISSÃO GRUPO: ATIVIDADES AUXILIARES DE GABINETE CÓDIGO: PGJ-AGB
 
-DSA E-1 01 Ass ess or de Bem Est ar Soc ial
-
-DSA E-1 01 Ass ess or de Imp ren sa Pes soa l DSA E-2 01 Che fe de Div isão de Con trol e de Pes soa l DSA E-2 01 Che fe de Div isão de Pag ame nto de e Veí cul os DSA E-2 01 Che fe de Div isão de Tra nsp orte s Ser viç os DSA E-2 01 Che fe de Div isão de Vig ilân cia e ------ DSA E-2 01 Au xili ar de Tes~:i!rei:ro,.\_- - - - - -
-
-DSA E-2 01 Ass ess or de Apo io Ad min istr ativ o
-
-DSA E-2 01 Ass ess or de Apo io Fin anc eiro
-
-TOTAL DE CARGOS 24
-
-AL DE JUS TIÇ A SECRETARIA DA PROCURADORIA GER ISSÃO CARGOS DE PROVIMENTO EM COM DE GABINETE GRUPO: ATIVIDADES AUXILIARES CÓDIGO: PGJ-AGB
-
-N!! DE CATEGORIA FUNCIONAL CÓDIGO CARGOS
-
-r Ge ral 01 Ch efe de Ga bin ete do Pro cur ado AGB-1 ral 01 Sec ret .i.r io do Pro cur ado r Ge AGB-2 ral 01 Sec ret .i.r io do Co rre ged or Ge AGB-2 ses sor de Ga bin ete de Pro cur ado r Jus tiç a 17 As AGB-3 ret .i.r io da Pro 01 As ses sor de Ga bin ete do Sec - AGB-3 cur ado ria Ge ral de Jus tic a. Ga bin ete do 01 Mo tor ista de Re pre sen taç ão do AGB-4 Pro cur ado r Ge ral .
-
-01 As sis ten te de Ga bin ete AGB-5
-
-TOTAL DE CARGOS 23
-
-X
-
-TABELAS DO ANEXO I
-
-AL DE JUS TIÇ A SECRETARIA DA PROCURADORIA GER
-
-O CARGOS DE PROVIMENTO EM COMISSÃ ESPECIAL GRUPO: DIREÇÃO E ASSESSORAMENTO CÓDIGO: PGJ-DAE
-
-VENCIMENTO GRATIFICAÇÃO DE EXERCÍCIO CÓDIGO
-
-5.0 00, 00 DAE-1 4.8 50, 00 4.3 65, 00 4.5 00, 00 DAE-2 3.9 28, 00 4.0 50, 00 DAE-3
-
-AL DE JUS TIÇ A SECRETARIA DA PROCURADORIA GER O CARGOS DE PROVIMENTO EM COMISSÃ ORAMENTO ESP ECI AL GRUPO: DIREÇÃO SUPERIOR E ASSESS CÓDIGO: PGJ -DS AE
-
-VENCIMENTO GRATIFICAÇÃO DE EXERCÍCIO CÓDIGO
-
-1.7 85, 00 3.5 69, 00 DSA E-1 1.2 69, 00 2.5 38, 00 DSA E-2
-
-AL DE JUS TIÇ A SECRETARIA DA PROCURADORIA GER
-
-O CARGOS DE PROVIMENTO EM COMISSÃ GABINETE GRUPO: ATIVIDADES AUXILIARES DE
-
-CÓDIGO: PGJ-AGB
-
-VENCIMENTO GRATIFICAÇÃO DE EXERCÍCIO CÓDIGO
-
-739 ,00 1.4 77, 00 AGB-1 591 ,00 1.1 82, 00 AGB-2 473 ,00 946 ,00 AGB-3 379 ,00 757 ,00 AGB-4 303 ,00 607 ,00 AGB-5
+| CÓDIGO | VENCIMENTO | GRATIFICAÇÃO DE EXERCÍCIO |
+|---|---|---|
+| AGB-1 | 739,00 | 1.477,00 |
+| AGB-2 | 591,00 | 1.182,00 |
+| AGB-3 | 473,00 | 946,00 |
+| AGB-4 | 379,00 | 757,00 |
+| AGB-5 | 303,00 | 607,00 |
 
 ## ANEXO II
 
-DE JUS TIÇ A SECRETARIA DA PROCURADORIA GERAL CARGOS DE PROVIMENTO EFETIVO OS GRUPO: SERVIÇOS TÉC NIC OS- CIE NTI FÍC CÓDIGO : PGJ -ST C-3 00
+SECRETARIA DA PROCURADORIA GERAL DE JUSTIÇA CARGOS DE PROVIMENTO EFETIVO GRUPO: SERVIÇOS TÉCNICOS CIENTIFÍCOS CÓDIGO : PGJ-STC-300
 
-N!! DE CARGOS CATEGORIA FUNCIONAL CÓDIGO
+| CÓDIGO | Nº DE CARGOS | CATEGORIA FUNCIONAL |
+|---|---|---|
+| STC-301 | 02 | Médico |
+| STC-302 | 01 | Odontólogo |
+| STC-303 | 04 | Contador |
+| STC-304 | 08 | Administrador |
+| STC-305 | 08 | Assistente Judiciário |
+| STC-306 | 02 | Bibliotecário |
+| STC-307 | 03 | Psicólogo |
+| STC-308 | 02 | Assistente Social |
+| STC-309 | 10 | Técnico Nível Superior |
 
-02 M.; dico STC -301
+TOTAL DE CARGOS: 40 SECRETARIA DA PROCURADORIA GERAL DE JUSTIÇA CARGOS DE PROVIMENTO EFETIVO GRUPO: SERVIÇOS TÉCNICOS AUXILIARES ESPECIALIZADOS CÓDIGO: PGJ-STAE-400
 
-01 Odo nt,; logo STC -302
+| CÓDIGO | N° DE CARGOS | CATEGORIA FUNCIONAL |
+|---|---|---|
+| STAE-401 | 02 | Técnico em Contabilidade |
+| STAE-402 | 03 | Operador de Sistema |
 
-04 Con tado r STC -303
+TOTAL DE CARGOS: 05 SECRETARIA DA PROCURADORIA GERAL DE JUSTIÇA CARGOS DE PROVIMENTO EFETIVO GRUPO: SERVIÇOS AUXILIARES CÓDIGO: PGJ-SEA-500
 
-08 Adm inis trad or STC -304
+| CÓDIGO | N° DE CARGOS | CATEGORIA FUNCIONAL |
+|---|---|---|
+| SEA-501 | 35 | Agente Administrativo |
+| SEA-502 | 15 | Agente Administrativo Auxiliar |
+| SEA-503 | 04 | Telefonista |
+| SEA-504 | 09 | Motorista |
+| SEA-505 | 31 | Agente de Serviços Gerais (Vigilante, |
 
-08 Ass iste nte Jud iciá rio STC -305
+Contínuo, Servente).
 
-02 Bib liot ecá rio STC -306
+TOTAL DE CARGOS : 94
 
-03 Psi c,;l ogo STC -307
+X TABELAS DO ANEXO II
 
-02 Ass iste nte Soc ial STC -308
+SECRETARIA DA PROCURADORIA GERAL DE JUSTIÇA CARGOS DE PROVIMENTO EFETIVO GRUPO: SERVIÇOS AUXILIARES CÓDIGO: PGJ-SEA-500
 
-10 T.'.o cnic o N:Í. vel Sup erio r STC -309
+| CÓDIGO | CLASSE | NÍVEL INICIAL DE VENCIMENTO (NCZ$) |
+|---|---|---|
+|  | A | 857,00 |
+| SEA-501 | B | 943,00 |
+|  |  | 1.038,00 |
+|  | A | 713,00 |
+| SEA-502 | B | 784,00 |
+|  | C | 862,00 |
+|  |  | 648,00 |
+| SEA-503 |  | 713,00 |
+|  |  | 784,00 |
+|  | A | 589,00 |
+| SEA-504 | B | 648,00 |
+|  |  | 713,00 |
+|  | A | 535,00 |
+| SEA-505 |  | 589,00 |
+|  |  | 648,00 |
 
-TOTAL DE CARGOS: 40
+SECRETARIA DA PROCURADORIA GERAL DE JUSTIÇA
 
-SECRETARIA DA PROCURADORIA GERAL DE JUST IÇA
+CARGOS DE PROVIMENTO EFETIVO GRUPO: SERVIÇOS AUXILIARES DE SAÚDE CÓDIGO: PGJ-SAS-600
 
-CARGOS DE PROVIMENTO EFETIVO IZADOS GRUPO: SERVIÇOS TÉCNICOS AUXILIARES ESPECIAL
-
-CÓDIGO: PGJ- STAE -400
-
-CÓDIGO Nl! DE CARGOS CATEGORIA FUNCIONAL
-
-STAE -401 02 T~cnico em Con tabi1 idad e
-
-STAE -402 03 Oper ador de Siste ma
-
-TOTAL DE CARGOS: 05
-
-SECRETARIA DA PROCURADORIA GERAL DE JUST IÇA CARGOS DE PROVIMENTO EFETIVO GRUPO: SERVIÇOS AUXILIARES CÓDIGO: PGJ- SEA -500
-
-CÓDIGO N!! DE CARGOS CATEGORIA FUNCIONAL
-
-SEA- 501 35 Agen te Adm inist rativ o
-
-SEA- 502 15 Agen te Adm inist rativ o Aux i1iar
-
-SEA- 503 04 Te1 efon ista
-
-SEA- 504 09 Mot oris ta
-
-SEA- 505 31 Agen te de Serv iços Gera is ( Vigi 1ant e ,, Cont :Í.nu o, Serv ente }
-
-TOTAL DE CARGOS 94
-
-TABELAS DO ANEXO II
-
-AL DE JUS TIÇ A SECRETARIA DA PROCURADORIA GER CARGOS DE PROVIMENTO EFETIVO GRUPO: SERVIÇOS AUXILIARES CÓDIGO: PG J-S EA -50 0
-
-(NC Z$) CLASSE NÍVEL INI CIA L DE VENCIMENTO CÓDIGO
-
-A 857 ,00 B 943 ,00 SEA -50 1 c 1.0 38, 00
-
-A 713 ,00 B 784 ,00 SEA -50 2 c 862 ,00
-
-A 648 ,oo B 713 ,00 SEA -50 3 c 784 ,00
-
-A 589 ,00 B 648 ,oo SEA -50 4 c 713 ,00
-
-A 535 ,00 B 589 ,00 SEA -50 5 c 648 00
-
-AL DE JUS TIÇ A SECRETARIA DA PROCURADORIA GER
-
-CARGOS DE PROVIMENTO EFETIVO SAÚDE GRUPO: SERVIÇOS AUXILIARES DE CÓDIGO: PG J-S AS -60 0
-
-(NC Z$) CLASSE NÍVEL INI CIA L DE VENCIMENTO CÓDIGO
-
-A 857 ,00 B 942 ,00 SA S-6 01 c 1.0 38, 00
+| CÓDIGO | CLASSE | NÍVEL INICIAL DE VENCIMENTO (NCZ$) |
+|---|---|---|
+|  | A | 857,00 |
+| SAS-601 |  | 942,00 |
+|  |  | 1.038,00 |
 
 TABELAS DO ANEXO II
 
-SECRETARIA DA PROCURADORIA GERAL DE JUSTIÇ A
+SECRETARIA DA PROCURADORIA GERAL DE JUSTIÇA
 
-CARGOS DE PROVIMENTO EFETIVO GRUPO: SERVIÇOS TÉCNI CO-CIE NTÍFIC OS CÓDIGO: PGJ-ST C-300
+CARGOS DE PROVIMENIO EFETIVO GRUPO: SERVIÇOS TÉCNICO-CIENTÍFICOS CÓDIGO: PGJ-STC-300
 
-CÓDIGO CLASSE NÍVEL INICIA L DE VENCIMENTO (NCZ$)
+| CÓDIGO | CLASSE | NÍVEL INICIAL DE VENCIMENTO (NCZ$) |
+|---|---|---|
+|  | A | 2.020,00 |
+| STC-301 a 309 |  | 2.242,00 |
+|  |  | 2.489,00 |
 
-A 2.020 ,00 STC-3 01 a 309 B 2.242, 00 c 2.489, 00
+SECRETARIA DA PROCURADORIA GERAL DE JUSTIÇA
 
-SECRETARIA DA PROCURADORIA GERAL DE JUSTIÇ A
+CARGOS DE PROVIMENTO EFETIVO GRUPO: SERVIÇOS TÉCNICOS AUXILIARES ESPECIALIZADOS CÓDIGO: PGJ-STAE-400
 
-CARGOS DE PROVIMENTO EFETIVO GRUPO: SERVIÇOS TÉCNICOS AUXILIARES ESPECIALIZADOS CÓDIGO: PGJ-ST AE-400
-
-CÓDIGO CLASSE NÍVEL INICIA L DE VENCIMENTO (NCZ$)
-
-A 1.227 ,00 STAE- 401 e 402 B 1.350 ,00 c 1.485 ,00
+| CÓDIGO | CLASSE | NÍVEL INICIAL DE VENCIMENTO (NCZ$) |
+|---|---|---|
+|  | A | 1.227,00 |
+| STAE-401 e 402 |  | 1.350,00 |
+|  |  | 1.485,00 |
 
 SECRETARIA DA PROCURADORIA GERAL DE JUSTIÇA CARGOS DE PROVIMENTO EFETIVO GRUPO: SERVIÇOS AUXILIARES DE SAÚDE CÓDIGO: PGJ-SAS-600
 
-CÓDIGO Nº DE CARGOS CATEGORIA FUNCIONAL
+| CÓDIGO | Nº DE CARGOS | CATEGORIA FUNCIONAL |
+|---|---|---|
+| SAS-601 | 02 | Auxiliar de Enfermagem |
 
-SAS-601 02 Auxiliar de Enfermagem
+TOTAL DE CARGOS: 02 SECRETARIA DA PROCURADORIA GERAL DE JUSTIÇA CARGOS DE PROVIMENTO EFETIVO GRUPO: SERVIÇOS AUXILIARES DE SAÚDE CÓDIGO: PGJ-SAS-600
 
-TOTAL DE CARGOS: 02
-
-SECRETARIA DA PROCURADORIA GERAL DE JUST IÇA
-
-CARGOS DE PROVIMENTO EFETIVO GRUPO: SERVIÇOS AUXILIARES DE SAÚDE CÓDIGO: PGJ-S AS-6 00
-
-CÓDIGO N!! DE CARGOS CATEGORIA FUNCIONAL
-
-SAS- 601 02 Auxi 1iar de Enfer mage m
+| CÓDIGO | N° DE CARGOS | CATEGORIA FUNCIONAL |
+|---|---|---|
+| SAS-601 | 02 | Auxiliar de Enfermagem |
 
 TOTAL DE CARGOS: 02

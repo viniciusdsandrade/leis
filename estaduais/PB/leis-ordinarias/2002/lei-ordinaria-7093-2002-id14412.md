@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 7.093, de 27 de junho de 2002
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 Certifico, para os deVlt06 fins, que esta L E 1 foi publicada no O O E,
 
 ~ -lesta Data '2 ~ I OG I 01..,....

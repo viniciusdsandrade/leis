@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 7.798, de 06 de setembro de 2005
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 v:)rH1co. para os oev1aos Ttris, q1:~ ema
 
 LEI foi publicada no Qf'JE, nesta Data \_o.t.1 o9 /(?5 1 -------------~r:J.a.-...'.R\_CY\.J \_\_f\\_... . . C:·:.~!::'.":;~ ExeC'..1tiva ele Reuistro de Atos o 'l· -·~:~ ·~:-da CasaCivi! doGovemaéor

@@ -13,20 +13,32 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.711, de 03 de dezembro de 2008
 
-------
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEIN" fl.711 , () I': 0:1 () E Df:ZEMl3nO DE 2008
+Certifico, para os devidos fins, que esta
 
-Instit u i o Dia Esta dual do Pallcil·o c lIú outl·as (J1·ovidência s.
+LEI foi publicada no DOE, Resto Date 04 1 K 102
 
-o GOVERNADOR DO ESTADO DA PARAíBA: Faço snbcr que o Poder Legi s lati vo decreta c eu sanciono a seguinte Lci:
+Gerênsia Executiva de Registro de Atos e Legislação da Casa Civil do Governado:
 
-AI·t. I" Fica in stituído o Día Estndual do Padciw , a scr co mcmo rado no dia 23 ele ju lho de cada ano.
+ESTADO DA PARAÍBA
 
-Parágnll"o único. O di a ora ínstituído passará H co nstar no ca lcndário oficial de datas c evc ntos do Estado da Paraíba.
+LEI N° 8.711 , DE 03 DE DEZEMBRO DE 2008
 
-A r!. 2" I~ s ta I.ci cntra cm VI Do r na data dc sua publicação . '"
+Institui o Dia Estadual do Padeiro e dá outras providências.
 
-PALÁ CIO 00 GOVERNO DO ESTADO DA r A RA I HA, em João Pessoa. 03 de 120 0 da Proc lamação da República.
+O GOVERNADOR DO ESTADO DA PARAÍBA:
 
-\ -~C""'Áhs~s"";(b CUNHA Lll\ Governador
+Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
+
+**Art. 1°** Fica instituído o Dia Estadual do Padeiro, a ser comemorado no dia 23 de julho de cada ano.
+
+**Parágrafo único.** O dia ora instituído passará a constar no calendário oficial de datas e eventos do Estado da Paraíba.
+
+**Art. 2°** Esta Lei entra em vigor na data de sua publicação.
+
+PALÁCIO DO GOVERNO DO ESTADO DA PARAIBA, em João Pessoa, 03 de dezembro de 2008; 120° da Proclamação da República.
+
+ICU
+
+CÁSSTO CUNHA LIMA Governador

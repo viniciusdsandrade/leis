@@ -13,22 +13,34 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.577, de 16 de junho de 2008
 
-Certifico . para os devid6s fiNs. ~ 6$,,, A 1~~,~lJfdcad.i;{~oE, nesta Data . ~..
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-- . ..J2kC7\ "ihlJ20 $'c{ .' .. .Gertllciê Execut! \! ô de Registro de Atos e l C9'S I~Ç~D da Casa Civil do GovernaQC'
+Certifico. para os devidos fins, qué est :. nesta Dato
 
-EST ADO DA PARAÍBA
+14p 120900 Vora dugia sá Gerência Executiva de Registro de Atos e Legislação da Casa Civil do Governador
 
-LEI N° 8.577 ,DE 16 DE JUNHO DE 2008
+ESTADO DA PARAÍBA
 
-Concede Título de Cidadão Paraibano ao Senhol' Miguel Srougi e dá outras providências.
+LEI N° 8.577 , DE 16 DE JUNHO DE 2008
 
-o GOVERNADOR DO ESTADO DA PARAÍBA : Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
+Concede Título de Cidadão Paraibano ao Senhor Miguel Srougi e dá outras providências.
 
-**Art. 10** Fica concedido o Título de Cidadão Paraibano ao Senhor M iguel Srougi.
+O GOVERNADOR DO ESTADO DA PARAÍBA:
 
-**Art. 2°** Esta Lei entra em vigor na data de sua publicação.
+Faço saber que o Poder Legislativo decreta e eu
 
-PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, In de .'unho de 2008; 120 0 da Proclamação da República.
+sanciono a seguinte Lei:
 
-Governador ~
+**Art. 1º** Fica concedido o Título de Cidadão Paraibano
+
+ao Senhor Miguel Srougi.
+
+**Art. 2°** Esta Lei entra em vigor na data de sua
+
+publicação.
+
+PALÁCIO DO GOVERNO DO ESTADO DA
+
+PARAÍBA, em João Pessoa, 16 de Junho de 2008; 120° da Proclamação da República.
+
+CÁSSIO CUNHA LIMA Governador k

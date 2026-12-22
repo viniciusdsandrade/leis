@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 163, de 21 de dezembro de 2020
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 Cer1ifico,paro os devidos tins, que .~sto
 
 LEI COMPLEM.,E~.!AR foi publicalf1Ddcino DOE,Nes~to~11)\_ I \* (/;?){ ()\:;;- °' . Gerência Executiva de Registrçi de 'Atos . &

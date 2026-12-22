@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 9.157, de 10 de junho de 2010
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 LEI N° 9.157 , DE 10 DE JUNHO DE 2010 AUTORIA: DEPUTADO JEOV Á CAMPOS
 
 Denomina de Pedro Vieira Moreira, o novo Aeroporto de Cajazeiras, neste Estado, situado às margens da BR 230, Km 05.

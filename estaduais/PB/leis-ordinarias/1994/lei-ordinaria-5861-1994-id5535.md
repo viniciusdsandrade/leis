@@ -13,28 +13,26 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.861, de 07 de janeiro de 1994
 
-GOVÊRN O DA PARAÍBA
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI N.0 5.861 , de 07 de janeiro de 19.:14
+LEI N.° 5.861 de 07 de janeiro de 1994
 
-Reconhe ce de Utilidad e Pública a Associação dos Morador es do Conjunto José Vieira Diniz, com sede e foro, neste Es tado e dá outras providê ncias.
+Reconhece de Utilidade Pública a Associação dos Moradores do Conjunto José Vieira Diniz, com sede e foro, neste Es tado e dá outras providências.
 
-O GOVERN ADOR DO ESTADO DA PARAÍBA : Faço saber que o Poder Legislat ivo decreta e eu sanc10no a seguinte Lei:
+O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-Art. lQ - Fica reconhe cida de utilidad e pública a Associação dos Morador es do Conjunto José Vieira Diniz, com sede e foro neste Estado.
+**Art. 1º** - Fica reconhecida de utilidade pública a Associação dos Moradores do Conjunto José Vieira Diniz, com sede e foro neste Estado.
 
-Art. 2Q - Esta Lei entrará em vigor na data de sua p~ blicação .
+**Art. 2º** - Esta Lei entrará em vigor na data de sua pu blicação.
 
-Art. 3Q - Revogam -se as disposiç ões em contrár io.
+**Art. 3º** - Revogam-se as disposições em contrário.
 
-PALÃCIO DO GOVERNO DO ESTADO DA PARA!BA, em João Pessoa, 07 de janeiro de 1994; 106Q da Proclama ção da Repúbli ca.
+PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 07 de janeiro de 1994; 106º da Proclamação da República.
 
-Q\_-~ ~:~ 02~$. C!CERO DE HO GOVERNADOR EM E C!CIO
+CICERO DE LUCENA FILHO GOVERNADOR EM EXERCÍCIO
 
-Carlos Marques Dunga Secretá rio da Justiça, Cidadan ia e Meio Ambient e
+Carlos Marques Dunga Secretário da Justiça, Cidadania e Meio Ambiente
 
-CAE/nvs
+CAE/nvs RETECADO NO D. OFICIAL
 
-~.!I!\_~il.:DO NO D. OFICIAL
-
-:· - Q~c·· ',; 0'17' - ·.· ~~ D~~- .. Oll
+.. 08 01 NO::

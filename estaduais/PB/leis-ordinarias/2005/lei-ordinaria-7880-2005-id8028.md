@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 7.880, de 02 de dezembro de 2005
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 PUBL AOO NO OIARIO OFICIAL NESTA DATA
 
 • EM:\_!2.1/\_\_\_ J.,2....i os' Casa Civil do Govs~

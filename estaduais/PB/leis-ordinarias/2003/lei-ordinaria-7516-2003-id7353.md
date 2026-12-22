@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 7.516, de 24 de dezembro de 2003
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 PIJl!LICADO DIÁRIO OFICIAL "!·ESTA 0,ATA
 
 ~1ti{t~

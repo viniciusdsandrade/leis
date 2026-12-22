@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 9.340, de 30 de março de 2011
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 LEI N° 9.340, DE 30 DE MARÇO DE 2011 AUTORIA: PODER EXECUTIVO
 
 Altera o art. 1° da Lei nO 8.735, de 10 de março de 2009, e dá outras providências.

@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.740, de 27 de março de 2009
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 LEI NU 8.740 ,DE 27 DE MARÇO DE 2009
 
 Dispõe sobre a dispensa ou a redução de juros, mnltas e demais acréscimos, mediante parcelamento de débitos fiscais relacionados com o IPVA, e dá outras providências.

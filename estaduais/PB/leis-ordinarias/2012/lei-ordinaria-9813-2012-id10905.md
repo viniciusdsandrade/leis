@@ -13,26 +13,32 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 9.813, de 06 de julho de 2012
 
-A
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-~ '"
+Certifico, para os dovidos fins, que esta
 
-- : : • ";4. . • .. . '. 7- . '. "=' "'" ESTADO DA PARAíBA
+LEI foi publicada no DOR, NasiA Dara, 08 / 07 2012 Versi dúcia sár Legislação da Casa Civil do Governador
 
-LEI N° 0./313 ,DE OG OE JUI.HO DE 2012 AUTORIA: DEPUTADO ASS1S QUINTANS
+ESTADO DA PARAÍBA
 
-Oenomina de Professor Lynuldo Cavalcanti de Albuquerque, o Museu do Al"tistn Popular, loca lizado às m urge ns do Açude Velho, no M uni c ípio de Campina Grande, nes(e Es tndo.
+LEI N° , DE OG DE JULHO DE 2012
 
-O GOVERNADOR DO I~STADO DA PARAÍllA:
+AUTORIA: DEPUTADO ASSIS QUINTANS
 
-Faço saber que o Poder Lc~isln(ivo dec reta e eu sanciono a seguinte Lei:
+Denomina de Professor Lynaldo Cavalcanti de Albuquerque, o Museu do Artista Popular, localizado às margens do Açude Velho, no Município de Campina Grande, neste Estado.
 
-AI"U" Fica denominado de Prol'essor Lynuldo Cava lcan ti de Albuquerque, o Museu do /\I"lista Popu lar, loça li zado às margens do Açude Velho, no Município dc Campi na Grande, Ilestc Estado.
+O GOVERNADOR DO ESTADO DA PARAÍBA:
 
-**Art. 2°** Esta Lei en tra em vigor na data dc publiçação.
+Faço saber que o Poder Legislativo decreta e cu sanciono a seguinte Lei:
 
-PALÁCIO DO GOVERNO DO ESTADO DA I' ARAÍBA, em João Pessoa, 06 de .lu lh o , de 2012; 124
+**Art. 1°** Fica denominado de Professor Lynaldo Cavalcanti de Albuquerque, o Museu do Artista Popular, localizado às margens do Açude Velho, no Município de Campina Grande, neste Estado.
 
-da Proclamação da R7Pt~l iea. ("; /1 \_ / '1
+**Art. 2°** Esta Lei entra em vigor na data de publicação.
 
-\ {uvj~~ ~1~~~' 1 RICAUDO VIEIRA COUTINHO Gove rnador
+PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 06 de julho , de 2012; 124° da Proclamação da República.
+
+ia
+
+RICARDO VIEIRA COUTINHO
+
+Governador

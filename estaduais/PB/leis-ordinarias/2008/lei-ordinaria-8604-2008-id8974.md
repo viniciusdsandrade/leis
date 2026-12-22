@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.604, de 30 de junho de 2008
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 , t~~rtifico , para os devidos fins, Qt~>J e.:>t<:.. L.~~~ foi,puu~~·ica~a no DOE. nesta Data -- ,. ..... . ,Q;.\_. \_ ..c.:a-~ \_o, ,- '
 
 LEI N° a . 60Ll \* ESTADO DA PARAÍBA

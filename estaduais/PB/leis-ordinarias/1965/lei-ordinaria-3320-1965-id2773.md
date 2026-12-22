@@ -13,22 +13,33 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 3.320, de 03 de junho de 1965
 
-GOV~RNO DA PARAIBA
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI N .' 3.320 ,de 3 de junho de 1965
+GOVÊRNO DA PARAIBA
 
-Cria o munic ípio de Brejo dos Santos e dá outras providências.
+| LEI N.° 3.320 , de 3 | de | junho | de 1965 |
+|---|---|---|---|
+|  |  |  | Cria o município de |
+|  |  |  | Brejo dos Santos e dé outras |
 
-o GOVERNADOR DO ESTADO DA PARAlelA' Faço seber qUeI o Podsr Legislativo dQcr .. ta e eu uanciono a seguinte Lei :
+providências.
 
-**Art. 19** - Fica criado o município de Brejo doa Santos com seda no distrito de igual nome, que será elevado. oate- goria de cidade.
+O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 2** g - As eleiçõ es para Prefeito, Vioe-Prefei to e Vereadores do município ora criado dar-se-ão em data designada pelo Tribunal Reg ional Eleitoral.
+**Art. 1º** - Fica criado o município de Brejo dos Santos com sede no distrito de igual nome, que será elevado à catogoria de cidade.
 
-**Art. 3** g - A instalação do município realizar-se-á com a posse dos eleitos, na forma de que precaitua a Lei n V 321, de 8 de janeiro de 1949.
+**Art. 2º** - As eleições para Prefeito, Vice-Prefeito e Vereadores do município ora criado dar-se-ão em data designada pelo Tribunal Regional Eleitoral.
 
-**Art. 4** g - Ficam criados um Comissariado de Polícia e urna Coletoria Estadual d" 4& classe. Art . 5 g - A área territorial do município de Brejo dos Santos será a do distrito de igual denominação I obedecidos C1I l imitee por lei fixados.
+**Art. 3º** - A instalação do município realizar-se-á com a posse dos eleitos, na forma de que preceitua a Ie1 n$ 321, de 8 de janeiro de 1949.
 
-Art. 6g - Revogadas as disposições em oontrário, 8s- ta Lei entrará em vigor na data de sua publicação. Psl ácio do Govêrno do 1!:8tado d~" I'.a.~ em JOBO Pessoa 3 de junho d(i 196 5 i 77 ds proc~~çii~ da Repú-ll'Íica. "'\ I ( . \_\_\_ ., :) " -- '/' ~ç 9...Lc) /(2(>'~ .' ~ / ,I I
+**Art. 4º** - Ficam criados um Comissariado de Polícia e uma Coletoria Estadual de 4i classe.
 
-b " : 6S\_ li - - l -\_ I
+**Art. 5º** - A área territorial do município de Brejo dos Santos será a do distrito de igual denominação, obedecidos os limites por lei fixados.
+
+**Art. 6º** - Revogadas as disposições em contrário, esta lei entrará em vigor na data de sua publicação.
+
+Palácio do Govêrno do Estado da Parada, em JOÃO Pessoa 3 de junho de 1965; 77 de Proclgmaçao da República.
+
+2010
+
+4. 6 1:65 al.

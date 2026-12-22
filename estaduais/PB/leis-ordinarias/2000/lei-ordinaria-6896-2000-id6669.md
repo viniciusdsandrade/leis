@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 6.896, de 20 de junho de 2000
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 ESTADO DA PABA.ÍBA
 
 LEI N. o 6. 896 , DE 20 DE JUNHO DE 2000

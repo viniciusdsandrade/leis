@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.889, de 23 de setembro de 2009
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 •.!:· Certifico. para os devidos fins, que esta
 
 LEI foi publicad;::, no DOE, nesta Data ...P-..!i.L.2.3.1.~- ESTADO DA PARAÍBA \_J.6i~~~Q.::i.~~ ~ . ASSEMBLÉIA LEGISLATIVA Gerénda Executiva de Registro de Atos e L0cps1::;c,'.çin da Casa Civi1do Govern;1ri0~ Casa de Epitácio Pessoa

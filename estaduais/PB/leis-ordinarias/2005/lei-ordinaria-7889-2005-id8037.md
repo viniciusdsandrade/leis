@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 7.889, de 02 de dezembro de 2005
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 PUBLICADO NO OIÃAIO OtflOl~l: NESTA OAf A EM' .3 -1 \_}\_~,; ,1lfi-- ç~Ü Çlvll do Governader
 
 LEI Nº 7. 889

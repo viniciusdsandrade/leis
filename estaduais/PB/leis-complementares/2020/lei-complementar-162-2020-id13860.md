@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 162, de 27 de outubro de 2020
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 LEICOMPLEMENTARNº 1úi DE ~:::f DE OUTUBRO DE 2020. AUTORIA: MINISTÉRIO PÚBLICO DO ESTADO DA PARAÍBA
 
 Modifica, acrescenta e revoga dispositivos da Lei Orgânica do Ministério Público da Paraíba.

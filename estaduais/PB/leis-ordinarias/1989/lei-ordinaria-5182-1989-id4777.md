@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.182, de 18 de setembro de 1989
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 ~~ ~- GOVÊRNO DA PARAÍBA
 
 LEI N. 0 s.102 , de 18 de setembro de 1909

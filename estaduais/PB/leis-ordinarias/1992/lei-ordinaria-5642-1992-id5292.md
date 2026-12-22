@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.642, de 28 de agosto de 1992
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 lt GOVERNO DA PARA1BA
 
 LEI N. 0 5.642 , de 28 de agosto de 1'll2

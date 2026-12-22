@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 7.033, de 29 de novembro de 2001
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 LEI N.º 7.033 , DE 29 DE NOVEMBRO DE 2001
 
 Cria a Agência de Aguas, Irrigação e Saneamento do Estado da Paraiba - AAGISA, e dá outras providências.

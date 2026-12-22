@@ -13,22 +13,26 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 6.829, de 06 de dezembro de 1999
 
-\* ESTADO DA PARAÚIA
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI N.º 6. 829 , DE 06 DE DEZEMBRO DE 1999
+LEI N.° 6.829 , DE 06 DE DEZEMBRO DE 1999
 
-Denomina de Gilberto Morais V'ieira o Açude capoeiras, localizado no Munidpio de São Bentinho.
+Denomina de Gilberto Morais Vieira o Açude Capoeiras, localizado no Município de São Bentinho.
 
 O Governador do Estado da Paraíba:
 
-Faço saber que o Poder Legislativo decreta e eu sanciOnO a seguinte Lei:
+Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 1°** - O Açude Capoeiras, localizado no munidpio ele São Bentinho, neste Estado, passa a denominar-se de Açude Gilberto Morais Vieira.
+**Art. 1º** - O Açude Capoeiras, localizado no município de aluado e outrai e 50 Bentinho, neste Estado, passa a denominar-se de Açude Gilberto Morais Vieira.
 
 **Art. 2º** - Esta Lei entra em vigor na data de sua publicação.
 
-Art. 3~ - Revogam-se as disposições em contrário.
+**Art. 3°** - Revogam-se as disposições em contrário.
 
-PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 06 de dezembro ele 1999; 110° da Proclam - epública.
+PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João pessoa, 06 de dezembro de 1999; 110º da Proclamação da República.
 
-.-- .. ; BM •.. \_'3.o. GASINETL U • l
+GOVERNADOR Publicado Diena Oficial
+
+5m,0 1297 GABINETE CIVIL DO GOVERNADOR
+
+cara

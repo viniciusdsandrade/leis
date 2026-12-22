@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 9.161, de 10 de junho de 2010
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 i.:li.t
 
 LEI N" 9.161 ,DE 10 DE JUNHO AUTORIA: DEPUTADO JOÃO HENRIQUE - DE 2010

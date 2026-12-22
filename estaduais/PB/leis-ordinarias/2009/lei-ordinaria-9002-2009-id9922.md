@@ -13,34 +13,38 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 9.002, de 30 de dezembro de 2009
 
--- . '~\,' . . .. l ," ,'-,I;";.:\l' ,;d :~';;,<",;--, , .' ".\., r',,,',
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-ESTADO DA PARAíBA
+estifico. para co dengos he ir
 
-DE, :m DE DEZEMIlHO AUTORIA: DEPUTADO IV ALDO MORAES
+31/12 009
 
-Estabelece punições contra a prática de trotes telefônicos dirigidos aos órgaos de segurança c de saúde do Estado da Paraíba, ü da outras providências.
+irei tirei
 
-O GOVERNADOR DO ESTADO DA PARAíBA:
+ESTADO DA PARAÍBA
 
-Faço saber que o Poder Legislativo decreta e eu sanciono ;J seguinte lei:
+LEI N. 9.002 DE, 30 DE DEZIMURO DE 2009
 
-**Art. 1** Ficam sujeitos a multa no valor de 50 (çinqLier~.t3, ~Wi-~!i- ;.',
+AUTORIA: DEPUTADO IVALDO MORAES
 
-tU>~i:jêlde ,"iscal de Referência), além das sanções previstas na iegis'al,:do ;::~~r',~~, 8~asil;;ira, os assinantes ou responsáveis pelas linhas telefunicas que r:'i'\_:W,\_.(,\_·.'·' çhillnadas fraudulentas (trotes) aos telefones da Polícia Militar \190: F",'ITld '~>il' \1fij"! CNp~ de Bombeiros (193), Defesa Civil (199) e do Sp.MU S~I'/I(,;'~; '-:,-; A:endlrTlet1~o Móvel de Urgência (192)
+Estabelece punições contra a prática de trotes telefônicos dirigidos aos órgãos de segurança e de saúde do Estado da Paraiba, e dà outras
 
-§ 1" • A muita no valor de 50 UFRfP8 sera apiiCd(j,l ('(lU C:c:c!-I o-::J:~ênCla i:nediatamente após a identificação do numero do telefc'1<;:; ,:,e os l'~IJ .l~'S competentes
+O GOVERNADOR DO ESTADO DA PARAÍBA:
 
-**§ 2** 0 • O valor resultante da arrecadação da rlll:lt~ prevista m:s:a Ix: será destinado ao <lprímoramento, ampliação e modernização tecno,,>jlciJ :::3S uTl;dades operacionais mencionadas no caput deste artlgo\_
+Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte lei:
 
-Art. 2" O Poder Executivo Estadual regulamentara esta Lei I'L' r,1','cc; ::!c~ 90 f~lO\ienta) dias da data de sua pUblicaçâo
+**Art. 1º** Ficam sujeitos a multa no valor de 50 (cinquienta: UFR/PN !Unidade riscal de Referência). além das sanções previstas da legistação parai brasileira, os assinantes ou responsáveis pelas linhas telefônicas que onaramen chamadas fraudulentas (trotes) aos telefones da Polícia Militar (190). Policia Civi (197). Corpo de Bombeiros (193), Defesa Civil (199) e do SAMU - Service 16 Atendimento Móvel de Urgência (192).
 
-Art. 3Q Esta Lei entra em vigor na data de sua pLlblicaç~lo
+**§ 1°** - A multa no valor de 50 UFR/PB será aplicada vara cada ocorrência, imediatamente após a identificação do número do telefone pelos organs
 
-Art. 4" Revogam-se as disposições em COIl!rál-rQ
+**§ 2°** - O valor resultante da arrecadação da multa prevista nesta i.r: será destinado ao aprimoramento, ampliação e modernização tecnológica das unidades operacionais mencionadas no caput deste artigo.
 
-PALÁCIO DO GOVERNO DO ESTADO DA PARAíBA 8ir.. i, " ~\O de dezembro de 200~)' 121 da Proclamaçao da Re;Jl:l;!in
+**Art. 2°** O Poder Executivo Estadual regulamentará esta Lei no prazo de 90 (novental dias da data de sua publicação.
 
-Pessoa
+**Art. 3°** Esta Lei entra em vigor na data de sua publicação
 
-I .i. l i / / { / ///;/[/ V / .J(BllflA~jg~lM",(f{;(~f~ Governador de Estado
+**Art. 4º** Revogam-se as disposições em contrário.
+
+PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA. em: iona Pessoa. 30 de dezembro de 200g 121° da Proclamação da República.
+
+Governador de Estado

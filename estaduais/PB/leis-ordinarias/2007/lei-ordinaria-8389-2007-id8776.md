@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.389, de 27 de novembro de 2007
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 ~:i pubHcada no DOE. nesta Data . tl(\_JfJi Gerência Executiva de Registro de Atos e Leg1slação da Casa Civil do Governador
 
 LEI No 8.389 , DE 27 DE NOVEMBRO DE 2007

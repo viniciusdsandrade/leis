@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 6.466, de 08 de maio de 1997
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 ti.~ - ESTADO DA PARAÍBA
 
 LEI N. 0 6.466 , DE 08 DE MAIO DE 1997

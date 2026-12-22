@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 145, de 28 de dezembro de 2017
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 li ESTADO DA PARAÍBA
 
 LEI COMPLEMENTAR N° 145 DE 28 DE DEZEMBRO DE 2017. AUTORIA: MINISTÉRIO PÚBLICO

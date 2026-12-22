@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 9.656, de 05 de janeiro de 2012
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 Certifico, para os devidos fins, Que esta
 
 LEI foi pUblicada no DC~" NBs~a Data • ...i..2f .i\_L!. 1\_\_ . '.J. u.l.2 ( ""-1 Ã d (?\ I·" ,;I&ll'l (?) - "",c;( \_\_ Ger~ncla Executiva de Registro de Aiu.; d , legislação da Casa Civil do Governador ESTADO DA PARAIBA ASSEMBLÉIA LEGISLATIVA Casa de Epitácio Pessoa

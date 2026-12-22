@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.265, de 05 de julho de 2007
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 , erfifico, para os devidOs f!rls, Qüe esta
 
 LEI foi publicada no DOE, nesta Data O" I O t I O:j- Ano> Gerência 'Fi'xecutiva de Registro de At~r. . I. ~ryslac!!o da Casa Civ;J do Governaç,o.

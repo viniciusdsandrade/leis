@@ -13,24 +13,30 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 7.411, de 07 de outubro de 2003
 
-PUllLICADO DIÁlllO OFICIAL NESTA DATA
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Em, M!ÂO 103 ESTADO DA PARAÍBA GABJNÊl'ECwlLDOGOVEllllAOOR
+PUBLICADO DIÁRIO OFICIAL
 
-LEI N" 7. 411 • DE 07 DE OUTUBRO DE 2003
+| розано: | NESTA DATA |
+|---|---|
+| ESTADO DA PARAÍBA | Em 08110 103 |
+|  | GABINETE CIVIL DO GOVERNADOR |
+| LEI N° 7.411 • DE 07 DE OUTUBRO DE 2003 |  |
 
-Denomina de Dr. Adallton Teódolo da Silva o Aeródromo da cidade de ltaporanga/PB.
+Denomina de Dr. Adallton Teódolo da Silva o Aeródromo da cidade de Itaporanga/PB.
 
 O GOVERNADOR DO ESTADO DA PARAÍBA:
 
-Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte lei:
+Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 1°** - Fica denominado de Dr. Adallton Te6dolo da Silva o Aeródromo da cidade de ltaporanga, neste Estado.
+**Art. 1°** - Fica denominado de Dr. Adailton Teódolo da Silva o Aeródromo da cidade de Itaporanga, neste Estado.
 
-**Art. 2°** - Esta lei entra em vigor na data de sua pubücaçõo.
+**Art. 2°** - Esta Lei entra em vigor na data de sua publicação.
 
-**Art. 3°** - Revogam-se as disposições em contrório.
+**Art. 3°** «Revogam-se as disposições em contrário.
 
-PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA. em Joôo Pessoa. 07 de outubro de 2003; l l 4° da Proclamaçõo do República.
+PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 07 de outubro de 2003: 114° da Proclamação da República.
 
-~IA b:tW!írr1t Afs1ste ~W!A Govemadora em Exercfclo
+MARIA LAURENINĂ ASSIS DE LOCENA
+
+Governadora em Exercício

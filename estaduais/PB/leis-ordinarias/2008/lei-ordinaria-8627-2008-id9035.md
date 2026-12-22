@@ -13,30 +13,26 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.627, de 31 de julho de 2008
 
-Cort"ifico. para os devidos fins. que esta
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI foi publicada no DOE. nesta Data
+Certifico, para os devidos fins, que esta
 
-fiii\* nA &Z í1ICA 5 c::
+LEI foi publicada no DOE, neste Data 01/ oa Lucia Sá Gerência Executiva de Registro de Atos e Legisiação da Casa Civil de Governador
 
-LEI N° 8.627 - ESTADO DA PARAÍBA
+ESTADO DA PARAÍBA
 
-,DE 31 DE JULHO ~7erêl1cia Execullva de Registro de Atos e Lt"~Çlt<;ja'~o dn Casa Ctvil do Governador
+LEI N° 8.627 , DE 31 DE JULHO DE 2008
 
-DE 2008
-
-Reconhece de Utilidade Pública Estadu al a Congregação Bolística da Paraíba - Escola Viva Olho do Tempo, localizada na cidade de João Pessoa, neste Estado.
+Reconhece de Utilidade Pública Estadual a Congregação Holística da Paraíba - Escola Viva Olho do Tempo, localizada na cidade de João Pessoa, neste Estado.
 
 O GOVERNADOR DO ESTADO DA PARAÍBA:
 
-Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei :
+Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 10** Fica reconhecida de Utilidade Pública Estad ual a Congregação Holística da Pa raiba - Escola Viva Olho do Tempo, localizada na cidade de João Pessoa, neste Estado .
+**Art. 1°** Fica reconhecida de Utilidade Pública Estadual a Congregação Holística da Paraíba - Escola Viva Olho do Tempo, localizada na cidade de João Pessoa, neste Estado.
 
-**Art. 2°** Esta Lei entra em vigor na data de sua publ icação.
+**Art. 2°** Esta Lei entra em vigor na data de sua publicação.
 
-PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 31 de JulhO de 2008; 120° da Proclamação da RepúBlica.
+PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 31 de julho de 2008; 120° da Proclamação da República.
 
-) !.~
-
-\. .L CASSIOCUN Governador
+-CÁSSIO CUNHA LIMA Governador

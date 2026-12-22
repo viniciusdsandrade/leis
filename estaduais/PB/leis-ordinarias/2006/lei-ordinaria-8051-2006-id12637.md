@@ -13,22 +13,24 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.051, de 05 de julho de 2006
 
-PUBLICADO NO DlA~IO OFICIAL NESTA DATA t... EM: .. ~........I ..1:. . I t2. d'- Casa Civil dD GDVern-a o'"
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-ESTADO DA PARAÍBA
+LEI N° 8.051 , DE 05 DE JULHO
 
-LEI N° 8 .051 ,DE D5 DE JULHO DE 2006
+Concede o Título de Cidada Paraibana Vereadora do Município de Alhandra/PB Senhora Elienás Lucindo Pereira Rocha e dá outras providências.
 
-Concede o Título de Cidadã Paraibana à Vereadora do Município de AlhandralPB Senhora Elienás Lucindo Pereira Rocba e dá outras providências.
+O GOVERNADOR DO ESTADO DA PARAÍBA:
 
-o GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
+Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-Art. JO Fica concedido o Titulo de Cidadã Paraibana à Vereadora do Municipio de AlhandraIPB Senhora Elienás Lucindo Pereira Rocha.
+**Art. 1º** Fica concedido o Título de Cidada Paraibana à Vereadora do Município de Alhandra/PB Senhora Elienás Lucindo Pereira Rocha.
 
 **Art. 2°** Esta Lei entra em vigor na data de sua publicação
 
 **Art. 3°** Revogam-se as disposições em contrário.
 
-, PALACIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 05 de julho de 2006;
+PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, julho de 2006; 118° da Proclamação da República.
 
-118 da Proclamação da República. I j ( /( I CÁSSÍ&e~~ G overnador
+CÁSSIO-CUNHA LIMA Governador
+
+PUBLICADO NO DIÁRIO OFICIAL NESTA DATA EM: 6, 7 06 Casa Civil do Governador DE 2006

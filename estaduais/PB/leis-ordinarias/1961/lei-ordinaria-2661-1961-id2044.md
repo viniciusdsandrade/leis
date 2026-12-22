@@ -13,36 +13,38 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.661, de 22 de dezembro de 1961
 
-GOV~RNO DA PARAIBA
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-IJ I N. 2.66il. d, 22 de dezembro de 1961
+LEI N. 2.66I de 22 de dezembro de 1961
 
-Cria o município de Fagundes e dá outras providências.
+Cria o município de
 
-o Governaclor do Estado da Pal-arba: Faço saber que O Poder Legislativo decreta e eu sanc iono a seguinte Lei:
+Fagundes e dá outras providência9.
 
-**Art. 10** - Fica criado o município de Fagundes, com sédé na vila do mesmo nome, elevada à categoria de cidade. Parág r afe único - O município ora criado, desmembrado do terri t6rio cam)Jinense terá os mesmos limites estabelecidos na I.e1 nO 1.198, de 2 de abril de 1955 .
+O Governador do Estado da Paraíba:
 
-**Art. 20** - Enquanto nao se verificarem as eleições pa ra - Prefeito, Vice-?refeito e Vereadores do município, o Poder Ex ec u tivo será exer~ido por um Prefeito nomeado pelo Governador do Es t ado , o n\_':"d.L, além das atribuições definidas em Lei, poderá elabora:!" o orçamento e expedir Decretos-Leis " ad-referendum" da fu- t ura Câmara Municipal . Art. )0 - RS eleições para Prefp.ito, Vics-Prefeito e Vereadores do MunicípiO, realizar-se-ão em data designada pelo Tri bunal Regional Eleitoral, de acôrdo com a legislação vigente.
+Faço saber que o Poder Legislativo decreta e eu sanciono seguinte Lei:
 
-Art . 4 0 - Fica extinto o Subcomissariado de Políoia doan tigo distrito e criado o Comis eariado de Polícia do municípiO de Fagundes, com os respectivos Suplentes, na fo~~a da le gi slação \_ em vigor.
+**Art. 1º** - Fica criado o município de Fagundes, com séde na vila do mesmo nome, elevada à categoria de cidade.
 
-**Art. 5** Q - Fica mantido o Cart6rio do Re gistro Civil das pessoas Naturais do extinto distrito de Fagundea, respeitados os direitos do atuai serventuário.
+**Parágrafo único** - O município ora criado, desmembrado do território campinense terá os mesmos limites estabelecidos na Led ne 1.198, de 2 de abril de 1955.
 
-**Art. 60** - O município de Fagundes f icará sob a jurisdi \_ ção da comarca de Queimadas .
+**Art. 2º** - Enquanto não se verificarem as eleições para - Prefeito, Vice-Prefeito e Vereadores do município, o Poder Execu tivo será exercido por um Prefeito nomeado pelo Governador do Es tado, o qual, além das atribuições definidas em Lei, poderá elaborar o orgamento e expedir Decretos-Leis "ad-referendum" da futura Câmara Municipal.
 
-Art . 70 Para ocorre r às despesas com a execu çao da Dre - - sente Lei, fica o Poder Executivo autorizado a a brir o crédi
+**Art. 3º** - #g eleições para Prefeito, Vice-Prefeito e Vereadores do Município, realizar-se-ão em data designada pelo Tri bunal Regional Eleitoral, de acôrdo com a legislação vigente.
 
-p r' ---,...~:,, . '•,. ··-.,:~~.J • I !~ O " r' '1 . \." . ", .... 1 •
+**Art. 4º** - Fica extinto o Subcomissariado de Políola do an tigo distrito e criado o Comissariado de Polícia do município de Fagundes, com os respectivos Suplentes, na forma da legislação - em vigor.
 
-L \ '. !~ : :\
+**Art. 5º** - Fica mantido o Cartório do Registro Civil das pessoas Naturais do extinto distrito de Fagundes, respeitados os direitos do atual serventuário.
 
-Ii:iI/JJI.IÍ=. i '~G;J. ··················· · - o t · ·· ·· ····· - -!
+**Art. 6º** - O município de Fagundes ficará sob a jurisdi - ção da comarca de Queimadas.
 
-to especial a té a importância de C<$ 100.000,00 (cem mil cruzei -- ro s ).
+**Art. 7º** - Para ocorrer às despesas com a execução da pre sente Lei, fica o Poder Executivo autorizado a abrir o crédi -
 
-**Art. 82** - Esta Lei entrerá em vigor no dia 31 de Dezembro de 19 61, quando terá lugar a instalação do novo município , revogadas as disposições em contrário .
+IN LÁ:A 123/ 12/261 to especial até a importância de C$ 100.000,00 (cem mil cruzeiros).
 
-Palácio do ~ovêrn o do Estado da Pa raíba, em João Pessoa 22 de Dezembro de 1 961 i 722 da proc!)JUII<rçi~~lo:Jtlttaa-"fift~ica .
+**Art. 84** - Esta Lei entrará em vigor no dia 31 de Dezenbro de 1961, quando terá lugar a instalação do novo município , revogadas as disposições em contrário.
 
-/'~' -), /Í !/
+Palácio do tovêrno do Estado da Paraíba, em João Pessoa 22 de Dezembro de 1961; 728 da Proclamação da República.
+
+Eu dia

@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 9.768, de 08 de junho de 2012
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 Certifico. para os àevidos fms. quo eS l2
 
 LEI foi publ ica d a ri" DOE . Nesta ~"I~~l. L .Q.6....i:'j~7j.:J. \_ \_V'>0'í c .1 r~ , ./---- ~...LCb. \_\_.~ \_qL.\_~.. \_ Gerêncl ~ Executi ...'a ele R0 ~i s t n) di; Ale s .~ Leg lslaçao da Cas a Civil do Go varn ador

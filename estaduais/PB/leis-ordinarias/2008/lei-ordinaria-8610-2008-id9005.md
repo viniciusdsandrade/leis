@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.610, de 30 de junho de 2008
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 .\_;IJt1itiCO, para OS 1..iPVIdOS nns ';' 8S\ó
 
 LEI fo publicadn ncrOE, nesta Data n j [j]j-\_L º-- r (/~...,Q)..-~..Ca 'e :- sn., \_ \_ . Gerêr ~ta Exe.;..uhva de Regtstro de Atos e LP.C)I'>Iat;.ão da Casa Civil do Governaoor

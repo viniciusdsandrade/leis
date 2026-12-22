@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 7.419, de 15 de outubro de 2003
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 LEI Nº 7 .419 , DE lS DE OUTUBRO DE 2003
 
 Dispõe sobre o Plano de Cargos, Carreira e Remuneração para o Grupo Ocupaclonal Magistério do Estado da Paraíba, e dó outras providências.

@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 64, de 04 de janeiro de 2005
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 C\_e r;\_i:-ir'.: :;~rn os devidos fins que esta L··l ' r,.,,. , r·ri ·'""/ T ' ~- · ln.,,!!- :..,:. ..:i: v AR foi publicada no DOE,
 
 Nos .o ?•<y--9.5J..Jf2l\_J~J2Q. S- .J.L\_,RJ]r- J .r \ < ~ ~ . -~~.C4..~~.QL\_\_ L er~ncr~ t:xecutiva de Regi:;tro de Ato-:>a egrslaçao da Casa Civil do Governador

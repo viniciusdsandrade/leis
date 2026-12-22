@@ -13,6 +13,8 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 141, de 04 de julho de 2001
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 ESTADO DA PARAÍBA ASSEMBLÉIA LEGISLATIVA Casa Epitácio de Pessoa" IT n U ^ A lA «I Ü ^ A f l A a Ü A A f ltA A ^
 
 DECRETO LEGISLATIVO N° 141/2001.

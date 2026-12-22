@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 176, de 14 de junho de 2022
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 Certifico, para os devidos fins que est2
 
 LEI COMPLEMENTAR foi publicada nc D~E. N~ DattJ ~ / 06 I ~Q\_\_~ Vm°' ~a~ Gerência Executiva de Registro de Aios ,, ESTADO DA PARAÍBA Leaislacão da Casa Civi1do Governad c1·

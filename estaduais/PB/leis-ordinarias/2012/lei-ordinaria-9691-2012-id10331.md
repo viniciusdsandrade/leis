@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 9.691, de 03 de maio de 2012
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 Certifico, pata os devidos fins, que esta
 
 LEI foi publicada no DOE, '-'--,L-"-''~.'.Í-l~'·' r~ !"'T/í , ',.~r. .--..... ,?, Gerência Execut!va de Rogistro de Atos e li.eglslaçlo da Casa Clvfl do Governador

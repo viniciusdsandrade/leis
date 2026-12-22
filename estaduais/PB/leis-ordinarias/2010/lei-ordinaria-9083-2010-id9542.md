@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 9.083, de 05 de maio de 2010
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 ESTADO DA PARAíBA ASSEMBLÉIA LEGISLATIVA Casa de Epitácio Pessoa
 
 LEI N' 9.083, DE 05 DE MAIO DE 2010. AUTORIA: PODER EXECUTIVO Dispõe sobre atualização do piso salarial do magistério público da educação básica do Estado da Paraíba e dá outras providências.

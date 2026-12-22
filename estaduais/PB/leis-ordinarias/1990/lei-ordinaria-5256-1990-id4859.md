@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.256, de 11 de abril de 1990
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 ~jj ~- GOVERNO DA PARAÍBA
 
 LEI N.° 5.256 , de 11 de abril de 1990

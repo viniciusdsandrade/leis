@@ -13,50 +13,52 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.730, de 23 de abril de 1993
 
-li GOV ERNO DA l'AI"(AÍBA
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
+li GOVERNO DA l'AI"(AÍBA
 
 LEI N. 0 s. 730 , de 23 de abri l de 1993
 
-Conc ede Títu lo de Cida dão Para ibano ao DR. EVANDRO CAVALCANTI LINS E SILVA, e dá outr as prov idên cias.
+Concede Título de Cidadão Paraibano ao DR. EVANDRO CAVALCANTI LINS E SILVA, e dá outras providências.
 
-O GOV ERNA DOR DO ESTA DO DA PARA ÍBA: Faço saber que o Pode r Legislativo decre ta e eu sanci ono a segui nte Lei:
+O GOV ERNA DOR DO ESTA DO DA PARA ÍBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-Art. lQ - Fica conc edido o Títu lo de Cida dão Para i- bano ao DR. EVANDRO CAVALCANTI LINS E SILV A.
+Art. lQ - Fica concedido o Título de Cidadão Paraibano ao DR. EVANDRO CAVALCANTI LINS E SILVA.
 
-Art. 2Q - Esta Lei entr ará em vigo r na data de sua publ icaçã o.
+Art. 2Q - Esta Lei entrará em vigor na data de sua publicação.
 
-Art. 3Q - Revo gam- se as disp osiçõ es em cont rário .
+Art. 3Q - Revogam-se as disposições em contrário .
 
-PALÃCIO DO GOVERNO DO ESTADO DA PARA!BA, em João Pess oa, 23 de abri l de 1993 ; 105Q da Procl amaç ão da Repú blica .
+PALÃCIO DO GOVERNO DO ESTADO DA PARA!BA, em João Pessoa, 23 de abril de 1993; 105Q da Proclamação da República.
 
-José Soar es Nuto Secr etári o
+José Soares Nuto Secretário
 
-tura , ento
+tura, ento
 
-CAE/ nvs
+CAE/nvs
 
-') G O V El lN A D CJ a .1 oft,• ~. .
+') GOVEllNAD CJa .1 oft,• ~. .
 
 -2-
 
-Marco s Benja min Soare s Secre tário da Segur ança Públi ca
+Marcos Benjamin Soares Secretário da Segurança Pública
 
-Seba stião Guim arães Vieir a Secre tário da Educa ção e Cultu ra
+Sebastião Guimarães Vieira Secretário da Educação e Cultura
 
-Zenób io Tosca no de Olive ira Secre tário da Infra Estru tura
+Zenóbio Toscano de Oliveira Secretário da Infra Estrutura
 
-Secre tário
+Secretário
 
-e.-·.e...- Cícer o Lucen a Secre tário Che Gabin ete Civil
+e.-·.e...- Cícero Lucena Secretário Che Gabinete Civil
 
-José Gomes Lima Irmão Secre tário Chefe do Gabin ete Milit ar
+José Gomes Lima Irmão Secretário Chefe do Gabinete Militar
 
-Arthu r Cunha Lima Secre tário da Admi nistra ção, em exerc ício
+Arthur Cunha Lima Secretário da Administração, em exercício
 
-Ferna ndo Rodri gues Catão Secre tário do Plane jamen to
+Fernando Rodrigues Catão Secretário do Planejamento
 
-Sônia Maria Germa no de Figue iredo Secre tária do Traba lho e Ação Socia l
+Sônia Maria Germano de Figueiredo Secretária do Trabalho e Ação Social
 
-Arlin do Perei ra de Alme ida Secre tário da Indú stria , Comé rcio, Turis mo, Ciênc ia e Tecno logia
+Arlindo Pereira de Almeida Secretário da Indústria, Comércio, Turismo, Ciência e Tecnologia
 
-Milto n Gomes Soare s Secre tário de Contr ole da Despe sa Públi ca
+Milton Gomes Soares Secretário de Controle da Despesa Pública

@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 7.824, de 13 de outubro de 2005
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 Certifico, para os devidos nns, que êSt3 L E I foi pllbllcada no O O E, Nesta Data, . . 1~ ~ = 00 - ' .!.<:.-Lk.:"';::;'~ I..:.-L ...-,
 
 • . ' OI Gerência Executiva-de Registro de Atou u LegislaçãO da Cas~ Civil do Gov~rnador

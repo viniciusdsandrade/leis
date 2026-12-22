@@ -13,26 +13,44 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.923, de 29 de abril de 1994
 
-U':l 1\.0 5 . 923 , de 29 de abril de 1994
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-CRIA o IoIUNIClPIO DE AREIA DE BA- RAÚNAS E DETERMINA OUTRAS PROVIDENCIAS.
+LEI N.º 5.923 , de 29 de abril de 1994
 
-o GOVEHNi\DOf{ DO ESTADO DA PAF{AIBA: Fal,:o saber que o Poder Legis lativo decreta e eu SlllCkll)l') n seguinle L(~i:
+CRIA O MUNICÍPIO DE AREIA DE BARAUNAS E DETERMINA OUTRAS PROVIDENCIAS.
 
-**Art. 19** - Fica criado o Município de Are ia de Bara únas, desmembrado do l-:unicípio de Passagem , tendo por sede o povoado de igual nome , elevado à categoria de cidade. parágrafo Únic o - Os limites d o Nunicípio de Areia de Baraúnas são os seguintes:
+O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-I - Ao Norte : com o ~lunicípio de são ~lamede : come - çando no Pico do Serrote Branco, da i segue pela cumeada da Serra do Bal a nço até a nasc e nte do Riacho Ta nquinho; 11 - Ao Leste: c o m o Mu nicípio d e Santa Lu z ia : come çando na nascente do Riacho Tanquinho , dai por uma linha reta ati o Pico da Serra do Pinga; ainda a Leste, com o Município de Salgadinho: começando no Pico da Serra do Pinga daí por uma linha reta até a nas cente do Riac ho Brejinho , daí a jusante por este até sua foz nO Rio da Farinha; dai por uma lin ha reta até O Pico da Serra Pedra D agu a : IIr - Ao Sul: com o ~lunicípio de Taperoã : começando do pico da Serra da Pedra Branca, se guindo pela linha da cumeada da Serra da Carnaubinha até a nascent e do Riacho do Mu f umbo.
+**Art. 1º** - Fica criado o Município de Areia de Baraúnas, desmembrado do Município de Passagem, tendo por sede o povoado de igual nome, elevado à categoria de cidade.
 
-IV - A Oeste, com o Município de P assagem , começando na nasc e nte do Riacho Mufumbo; dai , a jusante deste riacho até sua foz no Ri o Juá; daí a jusante d e ste até a foz, no Ri o da Farinha , d a í a jusante deste rio até a f o z do ri a cho Cinzas , s e gue por este Riacho até o cruzamento com a Rodovia PB 228, daí e m linha reta até a foz do Ri acho dos Paus D Arcos no Riacho da Aba, da i por uma linha reta até o Pico do Serrote Br a nco.
+Parágrafo Único - Os limites do Município de Areia de Baraúnas são os seguintes:
 
-. . . . .. r . . . \_·A·· \_. \_\_ . f'," ' ,
+I - Ao Norte: com o Município de São Mamede: começando no Pico do Serrote Branco, daí segue pela cumeada da Serra do Balanço até a nascente do Riacho Tanguinho;
 
-: 05 0 5 9'1 : .~ ..\_\_~ .~
+II - Ao Leste: com o Município de Santa Luzia: come cando na nascente do Riacho Tanquinho, daí por uma linha reta até Pico da Serra do Pinga; ainda a Leste, com o Município de Salgadinho: começando no Pico da Serra do Pinga daí por uma linha reta até a nas cente do Riacho Brejinho, dai a jusante por este até sua foz no Rio da Farinha; dal por uma linha reta até o Pico da Serra Pedra D água;
 
-**Art. 29** - O Mun i cípio de Areia de Baraúnas fica integrado à Comarca de Patos . Art . 39 - A instalação do Mon i.cipio dar - se - à em 19 de janeiro, com a posse do Prefeito , Vice-Prefeito e Vereadores, eleitos em ~leito direto e si- multãneo com os demais municípios do País. Art . 49 - Esta Le i entra em vigor na data de sua ~ublicação.
+III - Ao Sul: com o Município de Taperoá: começando do Pico da Serra da Pedra Branca, seguindo pela linha da cumeada da Serra da Carnaubinha até a nascente do Riacho do Mufumbo.
 
-Art . 59 - Revogam - se as dis~osições em contrá rio.
+IV - A Oeste, com o Município de Passagem, começando na nascente do Riacho Mufumbo; daí, à jusante deste riacho até sua foz no Rio Juá; daí a jusante deste até a foz, no Rio da Farinha, dai a jusante deste rio até a foz do riacho Cinzas, segue por este Riacho até o cruzamento com a Rodovia PB 228, dai em linha reta até a foz do Riacho dos Paus D Arcos no Riacho da Aba, dai por uma linha reta até o Pico do Serrote Branco.
 
-PALÁCI O DO GOVERNO DO ESTADO DA PARAIBA,em João Pessoa , 29 de abril de 1994; 1069 da [roclamação da Re pública .
+1 05 05
 
-(2..: L - CíCERO DE GOVERNADO
+Vetera
+
+**Art. 2º** - 0 Município de Areia de Baraúnas
+
+fica integrado à Comarca de Patos.
+
+**Art. 3º** - A instalação do Município
+
+dar-se-à em 19 de janeiro, com a posse do Prefeito, Vice-Prefeito e Vereadores, eleitos em pleito direto e multâneo com os demais municípios do País.
+
+**Art. 4º** - Esta Lei entra em vigor na data publicação.
+
+**Art. 5º** - Revogam-se as disposições em
+
+contrário. PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em
+
+João Pessoa, 29 de abril de 1994; 1069 da Froclamação da República.
+
+GOVERNADOB

@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 6.811, de 01 de dezembro de 1999
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 \* ESTADO DA. PA.BA.ÍBA.
 
 LEI N.º 6.811 , DE o1 DE DEZEMBRO DE 1999

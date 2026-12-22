@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.167, de 05 de janeiro de 2007
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 PUBLICADO NO OIARlO OflC\AL NESTA DATA
 
 EM . \0~ Q.~..JI~ d • ··-·-···"';"'-, -:. GovQrJla or Ciaaa ClVÍ uO v~-,, . • ESTADO DA P ARAIBA

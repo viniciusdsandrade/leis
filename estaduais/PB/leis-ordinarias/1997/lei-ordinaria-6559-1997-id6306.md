@@ -13,20 +13,28 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 6.559, de 03 de dezembro de 1997
 
-ESTADO DA PARAÍBA ASSEI\IDLÍ:J1\ LEGISL,\TIYA ('asa de l'.i>itácio /'essoa
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI N." 6.559, de 03 de dezembro de 1997.
+Publicada Diario Oftele TENTATA 2.23 01
 
-Reconhece de lltilidade Pública a Associação Fã Clube l~oberto Ca1·los em Detalhes de .João Pessoa, neste Estado.
+ESTADO DA PARAÍBA
 
-O PRESIDENTE DA ASSEl\1BLÉIA LEGISLATIVA DO ESTADO DA PARAÍBA: faz saber que a Assembléia Legislalh•a a11rovou e eu, fulc1·ado nos Parágrafos 3º e 7º, da Constituição Estadual, Promulgo a seguinte Lei:
+ASSEMBLÉIA LEGISLATIVA
 
-Art. Iº - Fica reconhecida de utilidade pública, a Associação Fã Clube Roberto Carlos em Detalhes de .João Pessoa , com sede no l\lunicípio de João Pessoa, nesta Estado.
+Casa de lipitácio l'essoa
 
-**Art. 2º** - Esta Lei entra em vigor na data de sua publicação.
+LEIN." 6.559, de 03 de dezembro de 1997.
 
-Art. Jº - Revogam-se as disposições em contrário.
+Reconhece de Utilidade Pública a Associação Fa Clube Roberto Carlos em Detalhes de João Pessoa, neste Estado.
 
-Paço da Assembléia Legislativa do Estado da Paraíha, em João Pessoa, 03 de dezembro de 1997.
+O PRESIDENTE DA ASSEMBLÉIA LEGISLATIVA DO ESTADO DA PARAÍBA: faz saber que a Assembléia Legislativa aprovou e eu, fulcrado nos Parágrafos 3° e 7º, da Constituição Estadual, Promulgo a seguinte Lei:
 
-lNALUO LElTi\O P1·esidente
+**Art. 1°** - Fica reconhecida de utilidade pública, a Associação Fa Clube Roberto Carlos em Detalhes de João Pessoa, com sede no Município de João Pessoa, nesta Estado.
+
+**Art. 2°** - Esta Lei entra em vigor na data de sua publicação.
+
+**Art. 3°** - Revogam-se as disposições em contrário.
+
+Paço da Assembléia Legislativa do Estado da Paraíba, em João Pessoa, 03 de dezembro de 1997.
+
+wili INALDO LEITÃO Presidente

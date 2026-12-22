@@ -13,42 +13,44 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.928, de 29 de abril de 1994
 
-Il GOVERNO DA PAHA1f3A
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI N." 5.928 • de 29 de abril de 1994
+LEI N.º 5.928 , de 29 de abril de 1994
 
-CRIA o MUNICíPIO DE ALGOD~O DE JANDAíRA E DETERMINA OUTRAS PROVIDtNCIAS.
+CRIA O MUNICÍPIO DE ALGODÃO DE JANDAÍRA E DETERMINA OUTRAS PROVIDÊNCIAS.
 
-o GOVEImADOR DO ESTADO DA PARAIBA: fa ~: o sa ber que o Porler Legislativo decreta c eu r;a ll ciono <l seguinte Lei:
+O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-Art. lQ - Fica criado o Município de Algodão de Jandaíra, desmembrado do Município de Remígio, tendo por sede o povoado de igual nome elevado à categoria de cidade.
+**Art. 1º** - Fica criado o Município de Algodão de Jandaíra, desmembrado do Município de Remígio, tendo por sede o povoado de igual nome elevado à categoria de cidade.
 
-**Parágrafo único** - A área do Município de Jandaira tem a seguinte descrição:
+**Parágrafo único** - A área do Município de Jandaíra tem a seguinte descrição:
 
-I - começa na trijunção dos limites intermunicipais Remígio/Arara/Areia, na localidade Malha de Dentro, daí segue pela Estrada Carroçavel Corredor-Malhada de Dentro até seu cruzamento com o Rio Cabaças; segue por este até a trijunção dos limites intermunicipais Rernígio/Esperança/Pocinhos, daí segue pelos limites intermuni cipais Remígio/Pocinhos/ até trijunção dos limites intermunicipais Remígio/Pocinhos/Barra de Santa Rosa, daí segue pelos limites intermunicipais Remígio/Barra de Santa Rosa até a trijunção dos limites intermunicipais Remigio/Barra de Santa Rosa/Solãnea, dai segue pelos limites intermunicipais Remigio/Solãnea até a trijunção dos limites intermunicipais Remígio/Solãnea/Arara, dai segue pelos limites inteE municipais Remígio/Arara até a trijuncão dos limites intermunicipais Remigio/Arara/Areia, na localidade denominada Malhada de Dentro, po~
+I - começa na trijunção dos limites intermunicipais RemÍgio/Arara/Areia, na localidade Malha de Dentro, daí segue pela Estrada Carroçavel Corredor-Malhada de Dentro até seu cruzamento com • Rio Cabaças; segue por este até a trijunção dos limites intermunicipais Remígio/Esperança/Pocinhos, daí segue pelos limites intermuni cipais Remígio/Pocinhos/ até trijunção dos limites intermunicipais Remígio/Pocinhos/Barra de Santa Rosa, dai segue pelos limites intermunicipais Remígio/Barra de Santa Rosa até a trijunção dos limites intermunicipais Remígio/Barra de Santa Rosa/Solânea, dai segue pelos limites intermunicipais Remígio/Solânea até a trijunção dos limites intermunicipais Remígio/Solânea/Arara, dai segue pelos limites inter municipais Remígio/Arara até a trijunção dos limites intermunicipais Remígio/Arara/Areia, na localidade denominada Malhada de Dentro, pon to de partida.
 
-to de partida.
+**Art. 2º** - O Municipio de Algodão de Jandaira pas
 
-Art. 2Q - O Município de Algodão de Jandaíra pas
+CAE/v1s •PO NO D. ORCIAL •05 05
 
-CAE/vls
+Vitera
 
-[ r ô ···· . "O "' - ,') I . . D.. . or~;rl • . . •", 1 \_ I I
-
-105 ~ .. . 9lt '0
-
-L- ~. ~.. - ~
-
-FI.02
+F1.02
 
 integrar a Comarca de Remígio.
 
-**Art. 39** - A instalação do Município dar-se- á em 12 de janeiro com a posse do Prefeito, \'ice-Prefeito e Veread~ res, eleitos em pleito direto e simultãneo com os demais municlpios do País.
+**Art. 3º** - A instalação do Município dar-se-
 
-**Art. 49** - Esta Lei entra em vigor na data de sua publicação.
+á em 18 de janeiro com a posse do prefeito, Vice-Prefeito e Vereado res, eleitos em pleito direto e simultâneo com os demais municípios do país.
 
-**Art. 50** - Revogam-se as disposições em contrário.
+**Art. 4º** - Esta Lei entra em vigor na data
 
-PALÂCIO DO GOVERNO DO ESTADO DA PARAtBA, em João Pessoa,29 de abril de 1994; 1060 da Proclamação da República.
+de sua publicação.
 
-~~ CICERO
+**Art. 5º** - Revogam-se as disposições em con-
+
+trário.
+
+PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em
+
+João Pessoa, 29 de abril de 1994; 106º da Proclamação da República.
+
+ese

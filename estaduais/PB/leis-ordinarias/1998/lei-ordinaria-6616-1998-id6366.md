@@ -14,76 +14,96 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 6.616, de 18 de junho de 1998
 
-\* ESTADO DA PARAIBA ASSEMBLÉIA l.EGISl.ATIVA (,'asa de J~piltíciv l'e&ttHJ
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI N.0 Ci.616, de 18 de junlro de 1997.
+Publicado Diário Oficial DISTA DATA M 02343 GABINETE CIVIL DO GOVEINARC
 
-•uitpõe sobre as atividades d°' l>etpachantes Documentalistas e Afins. no Estado da l'aralbat e dá outra• pro\•itlencitts.,.
+ESTADO DA PARAÍBA
 
-O PRESIDENTE DA ASSEMBLÉIA LEGISLATIVA DO ESTADO DA PARAIDA, faz saber que a A-mbléla Legislativa aprovou e eu, íulcrado nus t•anigrafos Jº e ,., do Art.. 65, da Constllulçlo Estadual, Pro1nulgo a seguinte Lei:
+ASSEMBLÉIA LEGISLATIVA
 
-**Art. 1°** - Compreendem-se por atividades dos Despachantes L>oeu-ntalistas, aqnelas que visam Iniciar e aeompanbar até o final, todos os processos que envolvam H dis11011iç6es do Código de Trlnslto Brasileiro, especialmente, ~o que diz respeito a aprendizagem, exames e expedição de CNll, regisln> e lk:enclamenlo de vek:ulos.
+Casa de lipitácio l'essoa
 
-Parágrafo Único - Os Despachantes Documentalistas poderio atuar em outras áreas de natureza d0<umental e regilltraL
+LEI N.° 0.616, de 18 de junho de 1997.
 
-**Art. 2°** - Os Despachantes L>oeumentalilltH se constituem em elementos de ligação com Interesses a tratar junto às Repartlçiles l'úbllcas da Administração Direta e Indireta Federal, Estadual e/ou M unlcipal, desempenhando suas funç6es eomo mandaté rio tácitos dos Interessados, podendo promover todos os ai.os necessários à tramitação 11rocessual.
+"Dispõe sobre as atividades dos Despachantes Documentalistas e Afins, no Estado Estado da Paralba, e dá outras providências."
 
-**Art. 3°** ~ Compete, privativamente. aos Despachantes L>oeumentalislas, tratar de 11111éis, 11romover o processamento de expedientes, ret1ueri01enlos e recursos en1 assuntos administrativos e f"ISCaill de interesse dos seus comltentes, e, na qualidade de m•ndalárlos destes, promover e praticar todos os atos necessários a esses procedimentos, nas fases 11reparatórias, lncldenlal e final, salvo quando se fizer presente o próprio Interessado, ou,, em casos especiais, profissional habilitado na forma da Lei. \_ ,J1"'
+O PRESIDENTE DA ASSEMBLÉIA LEGISLATIVA DO ESTADO DA PARAÍBA, faz saber que a Assembléia Legislativa aprovou e eu, fulcrado nos Parágrafos 3° e 7°, do Art. 65, da Constituição Estadual, Promulgo a seguinte Lei:
 
-**Parágrafo único** - No exe.-cicio do ma11dato <1ue lhes é reconhecido, os Des1•aclurntes Documentalistas IJoderifo 1•ratkar todos os atos de represe11taçio, observadas as dis1msições do Código Civil Brasileiro. Arl. 4º - A habilitação IHtra o exercido da atividade de Des1>aclaantes Documentnlistas do Estado da Parafba - CROD-l'D - e outros Órgios Otidais, <1ue em co11junto estabelecerão as normas de co11cessão, cassação e penalidades, nos casos que indicarão.
+**Art. 1°** - Compreendem-se por atividades dos Despachantes Documentalistas, aquelas que visam iniciar e acompanhar até o final, todos os processos que envolvam as disposições do Código de Trânsito Brasileiro, especialmente, no que diz respeito a aprendizagem, exames e expedição de CNIl, registro e licenciamento de veículos.
 
-**§ 1°** - São requisitos tJara habilitação a que se refere este Artigo: 1 - Ser brasileiro 11ato ou naturalizado;
+Parágrafo Único - Os Despachantes Documentalistas poderão atuar em outras áreas de natureza documental e registral.
 
-li - Ser maior de 21 anos; ·
+**Art. 2°** - Os Despachantes Documentalisias se constituem em elementos de ligação com interesses a tratar junto às Repartições l'úblicas da Administração Direta e Indireta Federal, Estadual e/ou Municipal, desempenhando suas funções como mandatário tácitos dos interessados, podendo promover todos os atos necessários à tramitação processual.
 
-Ili - Estar em situação regular com o Serviço Militar, se do sexo masculino;
+Arl. 3º - Compete, privativamente, aos Despachantes Documentalistas, tratar de papéis, promover o processamento de expedientes, requerimentos e recursos em assuntos administrativos e fiscais de interesse dos seus comitentes, e, na qualidade de mandatários destes, promover e praticar lodos os atos necessários a esses procedimentos, nas fases preparatórias, incidental e final, salvo quando se fizer presente o próprio interessado, ou,, em casos especiais, profissional habilitado na forma da Lei.
+
+**Parágrafo único** - No exercício do mandato que lhes é reconhecido, os Despachantes Documentalistas poderão praticar todos os atos de representação, observadas as disposições do Código Civil Brasileiro.
+
+Arl. 4º - A habilitação para o exercício da atividade de Despachantes Documentalistas do Estado da Paraíba - CRDD-PB - e outros Orgãos Oficiais, que em conjunto estabelecerão as normas de concessão, cassação e penalidades, nos casos que indicarão.
+
+**§ 1º** - São requisitos para habilitação a que se refere este Artigo:
+
+I - Ser brasileiro nato ou naturalizado;
+
+Il - Ser maior de 21 anos; '
+
+III - Estar em situação regular com o Serviço Militar, se do sexo masculino;
 
 IV - Estar em situação regular com as obrigações eleitorais e fiscais;
 
-V - Nilo ter sido conde11ado, em decislo transitada em julgado, a pena privativa de liberdade;
+V - Não ter sido condenado, em decisão transitada em julgado, a pena privativa de liberdade;
 
-VI - Ser llabilitado 1wr órgãos oficiais estaduais e/ou entidades crede11ciadas pelo CONTRAN 1>ara o excrdcio das atividades na forma em que vierem a ser regula1nentadas.
+VI - Ser habilitado por órgãos oficiais estaduais e/ou entidades credenciadas pelo CONTRAN para o exercício das atividades na forma em que vierem a ser regulamentadas.
 
-**§ 2°** - Os profissionais que estejam hA pelo menos, 2 (dois) anos, contados retroativamente da data da publlcaçio desta Lei, terão reconhecidos seus direitos à habilitaçic>, desde que atendidos os requisitos previstos nos itens 1 a V do Para\grafo Primeiro deste Artigo.
+**§ 2°** - Os profissionais que estejam há pelo menos, 2 (dois) anos, contados retroativamente da data da publicação desta Lei, terão reconhecidos seus direitos à habilitação, desde que atendidos os requisitos previstos nos itens 1 a V do Parágrafo Primeiro deste Artigo.
 
-**Art. 5º** - Os Despachantes Documentalistas e Exercentes afins serio credenciados mediante CERTIFICADO DE HABILITAÇÃO a ser expedido por estabelecimento oficial ou particular reconhecido legalme11te.
+Ar. 5º - Os Despachantes Documentalistas e Exercentes afins serão credenciados mediante CERTIFICADO DE HABILITAÇÃO a ser expedido por estabelecimento oficial ou particular reconhecido legalmente.
 
-Arl. 6° - A atividade do Des1•acltante Documentalistas é pessoal e intransferfvel, 1mrém, será exercida, necessariamente por pessoa jurfdica 11ró11ria, 1mdendo contratar auxiliares e prepostos para prestação, exclusiva, de serviços de expedie11te de seu Interesse.
+Arl. 6° - A atividade do Despachante Documentalistas é pessoal e intransferível, porém, será exercida, necessariamente por pessoa jurídica própria, podendo contratar auxiliares e prepostos para prestação, exclusiva, de serviços de expediente de seu interesse.
 
-**Parágrafo único** - Os auxiliares e prepostos neste artigo, serio contratados de acordo com a legislação trabalhista, a cujos preceitos estão sujeitos.
+**Parágrafo único** - Os auxiliares e prepostos neste artigo, serão contratados de acordo com a legislação trabalhista, a cujos preceitos estão sujeitos.
 
-**Art. 7°** Fica garantida aos Despachantes Documentalistas, a concessão de licença para o exercfcio das respectivas atividades J>elo 1>razo de 2 (dois) anos, prorrogáveis 11a forma que vier ser definida. ~
+**Art. 7°** - Fica garantida 8OS Despachantes Documentalistas, a concessão de licença para o exercício das respectivas atividades pelo prazo de 2 (dois) anos, prorrogáveis na forma que vier ser definida.
 
-Arl. 8° - Sfto deve1·cs do Ucs1n•chante Documc11talista:
+**Art. 8°** - São deveres de Despachante Documentalista:
 
-1 - Sujeitar-se s\ nscaliza,·iio dos ó1-gftos competentes;
+I - Sujeitar-se à fiscalização dos órgãos competentes;
 
-li - Desempenhar com zelo e (Jresteza, os 11egl>cios a ser cargo;
+II - Desempenhar com zelo e presteza, os negócios a ser cargo;
 
-Ili - Guardar sigilo 1,.-olissicmal;
+II1 - Guardar sigilo profissional;
 
-IV - Prestar contas e for11ecer as recibos com11ete11tes aos seus clientes;
+IV - Prestar contas e fornecer as recibos competentes aos seus clientes;
 
-V - Possuir livros de registros, em conrormidade com modelos oficiais ou outros que forem exigidos;
+V - Possuir livros de registros, em conformidade com modelos oficiais ou outros que forem exigidas;
 
-VI Encaminhar ao Conselho Regional Despachantes Documentalistas, relatório anual de suas atividades.
+VI - Encaminhar ao Conselho Regional Despachantes Documentalistas, relatório anual de suas atividades.
 
-9° - O Des1tachantes Documentalista, seus Art. prepostos ou auxiliares não poderio exercer cargo ou funçlo nas repartições 11úblicas li'ederais, Estaduais ou Municipais e suas Autarquias e Fundações.
+**Art. 9°** - O Despachantes Documentalista, seus prepostos ou auxiliares não poderão exercer cargo ou função nas repartições públicas federais, Estaduais ou Municipais e suas Autarquias e Fundações.
 
-**Parágrafo único** - Da mesma forma estio im1tedidos de exercer sua atividade, junto a órgãos IJúblicos onde tenham em exerclcio ct\njuges ou ,,arcnte seu, consa11güi11co ou afim, até 3° grau, ou adoção.
+**Parágrafo único** - Da mesma forma estão impedidos de exercer sua atividade, junto a órgãos públicos onde tenham em exercício cônjuges ou parente seu, consangüinco ou afim, até 3° grau, ou adoção.
 
-1O - Os Des11achantes Documentalistas são l\rt. responsáveis ,,elos prejuízos que causarem aos seus comitentes ou à Fazenda Pública.
+Ar. 10 - Os Despachantes Documentalistas são responsáveis pelos prejuízos que causarem nos seus comitentes ou à Fazenda Pública.
 
-**Art. 11** - São penas disciplinares •plicáveis Despachantes Documentalistas, na forma a ser regulamentada:
+An. I1 - São penas disciplinares aplicáveis Despachantes Documentalistas, na forma a ser regulamentada:
 
-1 - Advertência; 11 - Sus1)ensilo; Ili Cassação do Certificado Habilitaçio e Credenciamento.
+I - Advertência;
 
-!\rt. 12 - O Certificado de llabillt1çlo tem validade por tem1lo indeterminado, salvo 110 caso do item Ili do artigo 11, o Certificado de Credenciamento tem validade 11or 1 (um) ano.
+II - Suspensão;
 
-**Art. 13** - O regulamento das atividades dos Despacl1antes Documentalistas será fixado pelo órgio competente no prazo máximo de 120 (cento e vinte) dias, contados a partir da publicação desta Lei, ouvido, na sua elaboração, o Conselho Regional dos Despachantes Documentalistas do Estado da Pan1iba. ~
+I - Cassação do Certificado Habilitação Credenciamento.
 
-**Art. 14** - J.l:sh• J .ci e11tra1· em vigor, na dnta de sua amblicaçilo, revogadas as dis1msições cru co11(ní1·io.
+Ar. 12 - O Certificado de Habilitação tem validade por tempo indeterminado, salvo no caso do item Ill do artigo 11, o Certificado de Credenciamento teni validade por 1 (um) ano.
 
-Puço tia Assembléia Legislativa do Estudo da l'araiha em, João Pessoa, 18 de junho de 1998.
+Ar. 13 - O regulamento das atividades dos Despachantes Documentalistas será fixado pelo órgão competente no prazo máximo de 120 (cento e vinte) dias, contados a partir da publicação desta Lei, ouvido, na sua elaboração, o Conselho Regional dos Despachantes Documentalistas do Estado da Paraíba. piti
 
-INALDO LEITÃO Presidente
+**Art. 14** - Esta Lei entrar em vigor, na data de sua
+
+publicação, revogadas as disposições em contrário.
+
+Paço da Assembléia Legislativa do Estado da l'araíba em,
+
+João Pessoa, 18 de junho de 1998
+
+(поданно

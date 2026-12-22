@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 7.817, de 22 de setembro de 2005
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 CeMico, pata os dovldO·.nns, que Csl~ L E I foi publicada no O O E, ;} ~OO N9.13 O.la,
 
 ..

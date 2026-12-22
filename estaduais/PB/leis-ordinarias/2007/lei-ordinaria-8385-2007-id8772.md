@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.385, de 14 de novembro de 2007
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 Certifico, para os devidos. fins, q•.1e es LEJt?!J>:m}~J~:~ n:· ~~. nns~a Data .~•~L~2.,.,1rtF-<d,d-, \_, ~0.7,- \_ \_ \_.\_...\_ 'r.llt..--·;;:o.·.·.:·\_-...=-,':4'~~.-;::..~~ ... ~.......
 
 GerA.,c;;:. : . <' \Na .-:16 Registro da AI~~ L~>'i">'· 1:· .~. :~ ,, ~:r:~sê' C)Ji, do OovemJur;l

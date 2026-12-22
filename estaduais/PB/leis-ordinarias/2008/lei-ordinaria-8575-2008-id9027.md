@@ -13,24 +13,32 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.575, de 16 de junho de 2008
 
-Ce r!i firo, para os devidos fins, que esta A LE,I foi " ~lb! i(;ad8 no DOE , nesta Data
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-•- \_\_L ..1~ \_ \_ i ~~CXJ g)JO' \_ . ~c;;..."'-'-..::S::.:0~r\_ \_\_ Ge r~(I:.i·! r-:xacutiv~~ th~ ReClistro deAtos e l·1r,1~:'iC:-~.; "la Casa Civií d-o Govemado'
+Certifico, para os devidos fins, que esta LE! foi publicada no DOE, nesta Data Tl,00 1200 Lara dúcia So Gerência Executiva de Registro de Atos e Legislacão da Casa Civil do Governador
 
-ESTADO DA PARAÍBA
+ESTADO DA PARAIBA
 
-LEIN°s .s75 , DE 16 DE J1INHO DE 2008
+LEIN 8.575 , DE 16 DE JUNHO DE 2008
 
-Concede o Título de Cídadão Paraibano ao Senador Aldemir Santana, e dá outras providências.
+Concede o Título de Cidadão Paraibano ao Senador Aldemir Santana, e dá outras providências.
 
 O GOVERNADOR DO ESTADO DA PARAÍBA:
 
-Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei :
+Faço saber que o Poder Legislativo decreta e eu
 
-**Art. 1°** Fica concedido o Título de Cidadão Paraibano ao Senado r Aldemir Santana.
+sanciono a seguinte Lei:
 
-**Art. 2°** Esta Lei entra em vIgor na data de sua publicação.
+**Art. 1°** Fica concedido o Título de Cidadão
 
-PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 1 6 Proclamação da República.
+Paraibano ao Senador Aldemir Santana.
 
-UNH Governador $--
+**Art. 2°** Esta Lei entra em vigor na data de sua
+
+publicação.
+
+PALÁCIO DO GOVERNO DO ESTADO DA
+
+PARAÍBA, em João Pessoa, 16 de de 2008, 120° da Proclamação da República.
+
+CÁSSIO CUNHA LIMA Governador (9)

@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.305, de 22 de agosto de 2007
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 .. . .'ara os devidos fins, que e"lA :., . .-r....\ ~ -. r I sta Data '" 1 foi'publicada no DOE, ne I ·;2}. t fJ. toi .. ",. . ,~
 
 .• ~ . ----. . ....t·..· . ".,:., :"~:=.:... --::t1:-:va:-:d::e~R:eg::;:istr=odd':e;iAllitos;.;"e '~(:IreOCla ,;xecu . "J ," ~~: ~~,~ . .,..-. . • " ,. ~\,,~~C'. da casa C'1\111 do GovernadOr -\_.-" ........ ESTADO DA PARAÍBA

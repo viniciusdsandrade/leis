@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 7.266, de 27 de dezembro de 2002
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 PUBLICADO DIÁRIO OFICIAL NESTA DATA Em, fX1 I ,/..2 l (2 J- 7V-' ESTADO DA PARAÍBA
 
 LEI N° 7.266 , DE 27 DE DEZEMBRO DE 2002

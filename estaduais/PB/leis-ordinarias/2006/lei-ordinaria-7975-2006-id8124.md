@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 7.975, de 07 de abril de 2006
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 PUBLICADO NO OIÂRIO OFICIAL NESTA DATA 0.2...1 . .0.4. . ./ .oQ~·-
 
 LEI Nº 1 .975 \*

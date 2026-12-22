@@ -13,58 +13,60 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.603, de 01 de dezembro de 1961
 
-~ WA GOV~ANO DA PARAIBA.
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI N. 2.603 d< 12 de Dezembro d. 19 61
+LEI N. 2.603 de 1º de Dezembro de 19 61 Cria o município de Itatuba e dá outras providências.
 
-Cria o município de Ita tuba e dá out r as providªncias.
+O Governador do Estado da Paraíba: Faço saber que o Poder "egislativo decreta e eu sanciono a seguinte Lei:
 
-o Governador do Estado da Parafba: Faço saber que o Poder ~eeislativo decreta e eu sanciono a seguinte Lei: Art. lQ - Fica criado o município de Itatuba, desmembrado - do territ6rio do município de Ingá , tendo por séde a atual vila de I , tatuba que ~ica eleva da a categoria de cidade.
+**Art. 1º** - Fica criado o município de Itatuba, desmembrado - do território do município de Ingá, tendo por séde a atual vila de I tatuba que fica elevada à categoria de cidade.
 
-Art. 2Q - O município de Itatuba terá os mcsmos limite a do atual distrito de igual nome, ~ixados na última Lei de Divisão Administrativa e Judiciária do Es tado.
+**Art. 2º** - O município de Itatuba terá os mesmos limites do atual distrito de igual nome, fixados na última lei de Divisão Administrativa e Judiciária do Estado.
 
-**Art. 3** Q - Enquanto não ae v erificc rem as ele i ções para Prefeito, Vice-Pr e ~eito e Vereado r es , o Poder Executivo se rá exercido - por um Pre~ e ito, de livre nomeação do Governador do Estado, que, além das atribuiçõe~ definidas em Le i, poderá elaborar o orçamento e expedir Decretos-Le is " a d-referen dum" da ~utura Câmara Municipal. Art. ~Q - As eleições para Prefeito, Vice-Prefeito e Verea- dore s, realizar-se-ão em data designada pelo Tribunal Regional Eleitoral, de acôrdo com a Legif;lação em vigôr.
+**Art. 3º** - Enquanto não se verificarem as eleições para Prefeito, Vice-Prefeito e Vereadores, o Poder Executivo será exercido - por um Prefeito, de livre nomeação do Governador do Estado, que, além das atribuições definidas em Lei, poderá elaborar o orçamento e expedir Decretos-Leis "ad-referendum" da futura Câmara Municipal.
+
+**Art. 4º** - As eleições para Prefeito, Vice-Prefeito e Vereadores, realizar-se-ão em data designada pelo Tribunal Regional Eleitoral, de acôrdo com a Legislação em vigôr.
 
 **Parágrafo único** - Será de sete (7) o número de Vereadores - do município.
 
-**Art. 5** Q - O município de I tatuba continuará sob a jurisdi - - da Comarca de Ingá enquanto não for criada a Comarca de Itatuba. çao
+**Art. 5º** - O município de Itatuba continuará sob a jurisdi - ção da Comarca de Ingá enquanto não for criada a Comarca de Itatuba.
 
-**Art. 62** - Fica pertencendo ao município, o Oart6rio do lia - gililtro Civil das Pessoas Naturais do extin to distri to de Ita tuba, re,!! peitados Os direitos do atual serventuário .
+**Art. 6º** - Fica pertencendo ao município, o Cartório do Re - gistro Civil das Pessoas Naturais do extinto distrito de Itatuba, res peitados os direitos do atual serventuário.
 
-. \_-~
-
-PrtIU, AL u . ,,; V. O, I :"~T:'\ i .: ..\ ªf- rm .....9... I./d.. . , (,/ .................... ............... !j
-
-.~
+Im 6//2
 
 - 2 -
 
-**Art. 7** 2 - ••• ( VETADO) •
+**Art. 7º** - ... (VETADO).
 
-Art. 8g - Ficu criado um Comissariado de Polícia com os rG "pG ctivos suplentGs, na forma da lei em .,.igôr.
+**Art. 8º** - Tica criado um Comissariado de Polícia com os respectivos suplentes, na forma da le1 em vigôr.
 
-**Art. 9** 2 - Para ocorrer ~a despesas com a execuçao da prGsGnte LGi, fica o PodGr EX8cutivo autorizado a abrir um crédito espGcial na importância de C,S 200.000,00 (duzentos mil cruzei- ron) •
+**Art. 9º** - Para ocorrer às despesas com a execução da presente Lei, fica o Poder Executivo autorizado a abrir um crédito especial na importância de Cr$ 200.000,00 (duzentos mil cruzeiros).
 
-**Art. 102** - Esta Lei entrará em "'1gôr no dia 17 dG d~ zGmbro do corrcn tG ano, '1uanrlo sG rá instalado o município, revoga
+**Art. 108** - Esta lei entrará em vigor no dia 17 de de zembro do corrente ano, quando será instalado o município, revoga das as disposições em contrário.
 
-das as disposiçõGS em contrário.
+Palácio do Govêrno do Estado da Paraiba, em Joao Pessoa, 1e de Dezembro de 1961 ; 72e da Proclamação da República.
 
-Palácio do Govêrno d Gm João PGS- soa, 12 de De z embro de 1961 ; 2 da Proclamação da R .\_- ---\_o
+edes iras
 
-\_ ......../
+.... --....
 
-t, p, - SECRETARIA DO GOytRNO
+E. P. - SECRETARIA DO GOVERNO
 
-U ::>~ncl ~ " '. ' 3 prerro g :;ttivQS que me outorgam o J 1 2 , <1c> ·'rt . 33, à", í.>.)ns titu i ç :io do Bs t Qdo, VETO P~CI.u.- '" ;::T~ , o v .,c r .:· t" 1 " Ji '3b .t i vo n 2 332, de 23/11/61, que visa ',1. c rb.'.':;'.o ,~() ,,, mI c íl ' i o de Itatuba e dá outras providênci -
+VETO PARCIAI
 
-C Vet o ~ ti ng e o ~ rt, 7 Q , do mencionado De - c r '.' to , 'b ';'..l e ::: Dn '~'I;it u i r> raxc "dministrativa a criação de C o l ·~tür i n , n:~ I:l'pre ' !i l0 jus"';i f i r.: ue ~ expressão qu?nti t::ltiVQ
+Usando dia prerrogativas que me outorgam o
 
-(1 ~1 ·J l ' I"}c - ·d ·:tç~ ~.o IDe !:.l , o que não acontece, de certo, com G
+; 18, do art. 33, da Constituição do Estado, VETO PARCIAL- MATTe, o Decrito Ingislativo ne 332, de 23/11/61, que visa a criação do nanicípio de Itatuba e dá outras providênci - 23. O Voto atinge o art. 78, do mencionado De -
 
-,'i ntri tc 'lU"' or··•. " (Jn" lli "t.~ sua ind ependência polítioa.
+creto. E cue constitui praxe administrativa a criação de Colotoria, sempre que justifique a expressão quantitativa da arrecedação local, o que não acontece, de certo, com distrito que ora conquiata sua independência política. Por outro lado, a instalação da Coletoria -
 
-?o~ ou t r o l ~d o, ~ instalação da Coletoria v i )~ i :). on " )' C'. r :· j.n d: ' f.::Ü::; aS f inwç :;ts do Es tado, não s6 com
+viria onerar vindo mais as finanças do Estado, não só com os pontos meterinio, mos, principalmente com pessoal neceg atrio 2 o seu funcion mto. Devolva-se à Assembléia Legislativa, para -
 
-De 1/ 01 V:l- .')e !.: Asscr'lbl éi:.il Leeisl:.« ti va, para - 08 [' i ns c 0 n:~ titacio \_ :~ i G .
+os fins constitucioneia.
 
-P ·.l :·c i o do Gov 3rno do Es t .\do da P:-.raib a, em J o:;'o Põ"c;o:J. , 12 ,I,! De:.:" ubro c1 ~ 196 1; j J =...........~ProclamQ.ção da !{C:llúb l ic :). •
+P l/cio do Govêrno do Estado da Paraíba, em
+
+João Pessoa, 1l de Decambro de 1961; 72º Proclamação da República.
+
+GOVERNADOR

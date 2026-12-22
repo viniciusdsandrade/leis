@@ -13,36 +13,44 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.646, de 01 de setembro de 2008
 
-Certifico, para oz .:-~~vide:> fll15, cuc Gsta
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-\_\_[Jttgtj\_
+Certifico, para os devidos fins, que esta
 
-LEI foi publici1da no DOE r.,ert.,.· Da'a 08 •/.,.. ~º> 'Se- L
+LEI foi publicada no DOE, nesta Data 02/ 09/ 08 /
 
-.!.... Ger~ncia Execuli\-ã de Registro de Atos e- l •'r.·o:;'aí:.'\: •ri;) Cr~s~ Civ,l do Governador
+esadúcia Sc Gerência Executiva de Registro de Atos e Leaislacão da Casa Civil do Governador
 
-LEI N° 8 . 6 46 , DE 01 DE SETEMBRO DE 2008
+ESTADO DA PARAÍBA
 
-Altera dispositivos da Lei n° 5.466, de 26 de setembro de 1991 , e dá outras providências.
+LEI N° 8.646 , DE 01 DE SETEMBRO DE 2008
+
+Altera dispositivos da Lei n° 5.466, de 26 de setembro de 1991, e dá outras providências.
 
 O GOVERNADOR DO ESTADO DA PARAÍBA:
 
-Faço saber que o Poder Legis lativo decreta e eu sanciono a seguinte Le i:
+Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 1o** O § 3°, do art. 6° da Lei no 5.466, de 26 de setembro de 1991 , com as alterações da Lei 6.1 57, de 27 de novembro de 1995, passa a v igorar com a seguinte redação:
+**Art. 1°** O $ 3°, do art. 6° da Lei n° 5.466, de 26 de setembro de 1991, com as alterações da Lei 6.157, de 27 de novembro de 1995, passa a vigorar com a seguinte redação:
 
-"§ 3° Os Juízes Leigos c os Conciliadores atuarão pelo período renovável de 02 (dois) anos e serão remunerados por uma gratificação mensal não incorporávcl de até R$ 3.300,00 (três mil e trezentos reais), reajustáve l na forma da Lei, o bservadas as disponibilidades orçamentária e fin anceira de cada exercíc io e também ao seguinte:
+"§ 3" Os Juízes Leigos e os Conciliadores atuarão pelo período renovável de 02 (dois) anos e serão remunerados por uma gratificação mensal não incorporável de até R$ 3.300,00 (três mil e trezentos reais), reajustavel na forma da Lei, observadas as disponibilidades orçamentária e financeira de cada exercício e também ao seguinte:
 
-a) os Juízes Leigos perceberão um inteiro da gratificação, se comprovada a freqüênc ia integral ao expediente do mês;
+a) os Juizes Leigos perceberão um inteiro da gratificação, se comprovada a freqüência integral ao expediente do mês;
 
-b) os Conciliado res perceberão uma parte fixa de sete décimos do valor atribuído nesta Lei, mediante comprovação de freqüência integral ao expediente do mês, e uma parte variável de trinta por cento, q ue poderá ser o btida somando-se ao valor fixo um décimo por cada fração de quinze por cento de audiências rea lizadas com sucesso na conc iliação.".
+b) os C'onciliadores perceberão uma parte fixa de sete décimos do valor atribuído nesta Lei, mediante comprovação de frequência integral ao expediente do mês, e uma parte variável de trinta por cento, que poderá ser obtida somando-se ao valor fixo um décimo por cada fração de quinze por cento de audiências realizadas com sucesso na conciliação.".
 
-**Art. 2°** As despesas decorrentes da execução desta
+**Art. 2º** As despesas decorrentes da execução desta
 
-Lei serão custeada com recursos cons ignados no orçamento do Poder Judiciário do Estado da Paraíbaô) 'L/
+Lei serão custeada com recursos consignados no orçamento do Poder Judiciário do Estado da Paraiba
 
-**Art. 3°** Revogadas as disposições em contrário, esta
+ESTADO DA PARAÍBA
+
+**Art. 3º** Revogadas as disposições em contrário, esta
 
 Lei entra em vigor na data de sua publicação.
 
-PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 01 de setembro de 2008, 120° da Proclamação da República. ) ~ CASSI(JCUNH Governador
+PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 01 de setembro de 2008, 120° da Proclamação da República.
+
+CASSIO CUNHA LIMA
+
+Governador

@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 9.486, de 27 de outubro de 2011
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 Certifico, para O~ devldM fins, que esta
 
 LEI foi publicada no DOE, Ne.t.Oata,' , .to. L (, i jé!I l s,.- I" ~' /iQ C A w '" ~--0\ Gerência Executiva de Registro de Atos e Legislaçlo da Cala Civil do Go .... ernaQQr

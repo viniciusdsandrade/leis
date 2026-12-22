@@ -13,28 +13,30 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.630, de 31 de julho de 2008
 
-Cortiftco, para os devidos fins, que esta
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI foi publicada no DOE, nosta Data
+Certifico, para os devidos fins, que esta
 
-01'?fÃ ~r:t0~ ~:;;o,. 5&-- GP.rlortci2 Execvtiva dB Registro de Atos e !.p,,:; f.laç.~~ d::r C\1S0 erAI do Govemacor
+LEI foi publicada no DOE, nesta Data 01/ 08/08 Vera sucia Gerência Executiva de Registro de Atos e Legislação da Casa Civil do Governador
 
-EST ADO DA PARAÍBA
+ESTADO DA PARAÍBA
 
-LEI N° 8 .630 ,DE :11 DE JULHO DE 2008
+LEI N° 8.630 , DE 31 DE JULHO DE 2008
 
 Institui o Dia Estadual de Combate ao Diabete.
 
-o GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanc iono a seguinte Lei:
+O GOVERNADOR DO ESTADO DA PARAÍBA:
 
-**Art. 1°** F ica instituído o Dia Estadual do Combate a Diabete, a ser comemorado, anualmente, no dia 14 de novembro.
+Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Parágrafo único.** Nessa data, serão realizadas atividades em conjunto com o Poder Executivo Estadual e as entidades representativas, visando a conscientização e a prevenção da diabete,
+**Art. 1º** Fica instituído o Dia Estadual do Combate a Diabete, a ser comemorado, anualmente, no dia 14 de novembro.
 
-**Art. 2°** Esta Lei passa a integrar o Calendário de Eventos do Estado da Paraiba,
+**Parágrafo único.** Nessa data, serão realizadas atividades em conjunto com o Poder Executivo Estadual e as entidades representativas, visando a conscientização e a prevenção da diabete.
 
-**Art. 3°** Esta Lei entra em v igor na data de sua publ icação.
+**Art. 2°** Esta Lei passa a integrar o Calendário de Eventos do Estado da Paraíba.
 
-PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 31 de ,iulho de 2008; 1200 da Proclamação da República. ,
+**Art. 3º** Esta Lei entra em vigor na data de sua publicação.
 
-) / ( CÁS~N~rI:::;~ Governador
+PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 31 julho de 2008; 120º da Proclamação da República.
+
+CASSIO CUNHA LIMA Governador

@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 194, de 17 de junho de 2024
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 Certifico, para os devidos fins que estê
 
 LEI COMPLEMENTAR foi publicada r,c DOE. Nesta OataJ.LI~/ cW~~ , ~J;;gg~ ESTADO DA PARAIBA Gerência Executiva de Registro de Atos e a 11 leaislacão da Casa Civil do Governadn-

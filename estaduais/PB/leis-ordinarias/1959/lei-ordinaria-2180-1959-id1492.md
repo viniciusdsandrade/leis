@@ -13,46 +13,40 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.180, de 22 de outubro de 1959
 
-GOV~RNO DA PARA IBA
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI N , 2 .180 de 22 de Outubro de 19 59
+LEI N. 2.180 de 22 de Outubro de 19 59
 
-Cria o municil, io fle D" ,, - t8r:r'o e dotermina ou tr:!s pro vi - dênc i :-.:. s .
+Cria o município de Deoterro e dotermina outras providonos e dotarmina outras provs-
 
-o Governador d e Esta do da Pera fb .. : Pn.:;o saber que o Pod c~r Lec;i ~ ;l(ttivo ô eCl'ctn c eu ~;an-
+O Governador do Estado da Paraba : Pago saber que o Poder Leginlativo decreto e eu sanciono a seguinte Lei:
 
-ciono U sCCllinte Lei: Art . 12 - [; criado o ~,~Llnicipto de D/:~:·~tÉh'ro , tendo
+**Art. 1º** - E criado o Município de Destèrro, tendo nor séde a atual vila do mesmo nome.
 
-~or SéL;C a atual vila do Inesrno nO!!lc . Art . 2 Q - U J,:unicí~i i o 0 1'2. criado "t~:r3. o s limi t c ~ do
+**Art. 2º** - O Município ora criado terá os limites do antigo distrito.
 
-~". ntigo .:.l:Lstri to .
+**Art. 3º** - Enquanto não se verificarem as eleições pa ra Prefeito, Vice-Prefeito e Vereadores, o Poder ixecutivo será exercido por um Prefeito de livre nomeação do Governador do Estado, o qual, além das atribuições definidas em Ici, poderá elabo - rar o Orçamento e expedir decretos-leis "ad-roferendum" da futura Câmara Municipal.
 
-Art . 3 Q - Eni~u.J.nto n3.O se v'2rific :lrem as e l eiçõ es p .§...
+**Art. 4º** - As eleições para Prefeito, Vice-Prefeito e Vereadores, realizar-se-ão em data designada pelo Tribunal Regional Eleitoral, de acôrdo com a legislação em vigor.
 
-ra Frefei to , Vice - Prefeito e 'iere8.dorcc , o Podc~' Lxecuti"'/o " e rt~
+**Parágrafo único** - Será de sete (7) o número de Vere-- adores do itunicínio.
 
-exerci do ~}or um Prefeito de li 'rre :lO;:t:;ação do Governr!c1or do ;C"tado , o \lua l , além délS ,,~ ri 'ou içõ' , s defi niuas em Le i , pode rá elabo -
+**Art. 5º** - O Município de Destèrro continuará sob jurisdição da comerca de Teixeira enquanto não for criada a comar ca de Destêrro.
 
-rar o Orçamento e expedir decretos - leis "ad- r,:,fc r cndum " da futura Câmarz. hlunicipal .
+PUBLICADO NO D.O.
 
-Art . 4 0 - As eleiç~e s para Prefeito , Vice - Prefeito e Vereador2s , realizer- se - io em dRta designa da pelo Tri buna l Re g io- naI Eleitoral, de uc3rdo com · e le ~ is l aç~o em vi Gor .
-
-Pê1rá,Y<ife único - Será dp. scte (7) o número de Vcre -
-
-Art . 52 - O !'.!unicipio de De"t'81'rO continuará s ob a
-
-jurisài(~ão àa corn;~rca de rreixeirn. cn (1ue.nto não fo r criada a comar ca de Destêrre .
-
-Pl'l3L1CADO NO li. U. I ' 'i' i\ I'. .\ r. :J li /\_.j(2 f 't~:':1 ...
-
-Ih/M~L<\_e:-- I( , :2 'Jp.: FI
+TAIA I Em 241 10 1959 Rep Afiniançón 25/019
 
 - 2 -
 
-Art . 6 Q - }'ica criada um:;t. coletoria. de 4~ clas s e e c ri ados os ca.rGos de Colntor , '.i.1e!JotD.'eiro e Es crivão da meama Colcto - ria c om a r emuncraç;;;o previ"ta em Lei , aut ori z ando o Chefe do Go - vê r n o a abri r o crédito at é eiS 50 . 000 , 00 para o pagamento d08 v en cimentos corres ponden t e " ROS ditos cargos , no COITente exerc í cio . Art . 7 2 - ),'ica pertencendo aO mun i cípio , o car t 6ri o de Regi st ro Ci vil dno Pessoas Naturais do extinto distrito de De~te r
+**Art. 6º** - Fica criada uma coletoria de 49 classe e cri ados os cargos de Coletor, leooureiro e Becrivão da mesma Coletoria com a remuneração prevista em lei, autorizando o Chefe do Govêrno a abrir o crédito até dá 50.000,00 para o pagamento dos ven cimentos correspondenten aos ditos cargos, no corrente exercício.
 
-1'0 , r.a pe itadon 09 di reitos do atual se rventuário . Art . B2 - lica criado um Comissariado de Po licia c om os re sp e ctivo s Dup l ent c'J , nu forma da Lei em vi g or . Art . 92 - P·, ra ocor re r ~R deup e s :'l s com a ex ec uçao - da pr e s ente Lei fi C". o Poder Ex ecuti vo nutorizado a abrir um crédito e special até Cr.$ 300 . 000 , 00 . Ar t . 10 - ]; ,·,t", Lei ent r a r (, em vi g or na da t a de s ua pu -
+**Art. 7º** - Fica pertencendo ao município, o cartório de Registro Civil dre Pessoas Naturais do extinto distrito de Dester ro, respeitados os direitos do atual serventuário.
 
-b lic aç io, e, no dia 8 de d e~e ffi bro de 1959 , realizar- s e - á a i n s ta - l aç ão do Municí p io, Ila Coletoria Estadual , do Comissariado de Po - lí c i a e pos s e do Prefe it o nom e a~~ Palác io el o Govêrn o do ~r; :,)t;:lt1.o da Para i b , em João Pes
+**Art. 8º** - Fica criado um Comissariado de Polícia com os respectivos suplentes, na forma da Lei em vigor.
 
-so a, 2 2 de outub ro ele 1959 ; 71 2 tla Proc l amaç - da ·Tle pú bli ca ; "~o / . \
+**Art. 9º** - Para ocorrer às despesas com a execução da presente Lei fica o Poder Executivo autorizado a abrir um crédito especial até G$ 300.000,00.
+
+**Art. 10** - Esta Lei entraré em vigor na data de sua publicação, e, no dia 8 de dezembro de 1959, realizar-se-á a instalação do Município, da Coletoria Estadual, do Comissariado de Polícia e posse do Prefeito nomeado.
+
+Palácio do Govêrno do Betado da Paraíba, em João Pes - soa, 22 de outubro de 1959; 71º da Proclamação da República:

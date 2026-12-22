@@ -13,20 +13,28 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.666, de 25 de setembro de 2008
 
-" - r.~ \\_·:':fL~ico p Ira \..1:, j·.'vlf,L " •.. \_
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-&I ESTADO DA PARAÍBA -:.:'!'.'(';~' E · \.·;:'.It., 7: , ~ ",1 . ~ ..~ . C:l~:'.1 (~!·'f,··llnd'~~ ~ ,,: " t,:,v. I U:1' ...;:-..~, '~"'I, \.1
+Certifico, para os devidos fins. certa LE fo publicada ng COE, neste Dali
 
-LI': I NU 13 . 66fi ,D E ?s DE S!':'I'EM"BRO DE 2008
+LС0ДО0о: erência Executiva de Registro de Atos e
 
-C onccdc O Título de Cidadão I>araibano ao Scnhor Juiz de Direito D,". H OI"áeio FCITcira de Melo .Júnior"
+|  |  |  | ESTADO DA PARAÍBA | ca slação rio Casa Civil do Governade- |
+|---|---|---|---|---|
+| LEI N° 8.666 | , DE | 25 | DE SETEMBRO | DE 2008 |
 
-o GOVERNADOR UO ESTAUO DA PARAíBA : Faço saber qu e o Poder Legis lati vo decreta e eu sa ncio no a seg uint e Le i:
+Concede o Título de Cidadão Paraibano ao Senhor Juiz de Direito Dr. Horácio Ferreira de Melo Júnior.
 
-A,"1. I" P ic;) co nced id o o Títu lo de C idadão Paraiba no ao Senh o r Jui z de D ire ito Dr. Ilo ní e io Ferre ira de Me lo Júni o r.
+O GOVERNADOR DO ESTADO DA PARAÍBA:
 
-Ad" 2" Es ta Lei cntra cm vigor na clata de sua publi cação.
+Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-PALAClO DO GOVERNO DO ESTADO DA PARAíBA, em João Pessoa , ?!, ele de 2008, 1200 da Proc la mação da Re públi ca.
+**Art. 1°** Fica • concedido o Título de Cidadão Paraibano ao Senhor Juiz de Direito Dr. Horácio Ferreira de Melo Júnior.
+
+**Art. 2º** Esta Lei entra em vigor na data de sua publicação.
+
+PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 25 de setembro de 2008, 120° da Proclamação da República. /
+
+CÁSSIO CUNHA LIMA
 
 Governador

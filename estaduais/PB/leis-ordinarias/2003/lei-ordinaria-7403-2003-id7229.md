@@ -13,26 +13,26 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 7.403, de 29 de setembro de 2003
 
-PUBLICADO DIÁRIO OFICIAL NESTA DATA
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Em, B/JI 8 p/:3
-
-• GABINETECIVILDOr
+PUBLICADO DIÁRIO OFICIAL NESTA DATA Em. 301 9 03 GABINETE CIVIL DO GOVERNADOR
 
 ESTADO DA PARAÍBA
 
-LEI Nº 7.403 , DE 2 9 DE SETEMBRO DE 2003
+LEI N° 7.403 • DE 29 DE SETEMBRO DE 2003
 
-Concede o Título de Cidadão Paraibano ao Doutor JOÃO EVERARDO RIBEIRO, e dó outros providências.
+Concede Título de Cidadão Paraibano ao Doutor JOÃO EVERARDO RIBEIRO, e dá outras providências.
 
-O GOVERNADOR DO ESTADO DA PARAÍBA;
+O GOVERNADOR DO ESTADO DA PARAÍBA:
 
 Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei;
 
-**Art. 1°** • Fica concedido o Tftulo de Cidadão Paraibano ao Doutor João Everardo Ribeiro.
+**Art. 1º** - Fica concedido o Título de Cidadão Paraibano ao Doutor João Everardo Ribeiro.
 
-**Art. 2º** • Esta Lei entraró em vigor na data de sua publicação.
+**Art. 2º** - Esta Lei entrará em vigor na data de sua publicação.
 
-**Art. 3º** - Revogam-se as disposições em contrório.
+**Art. 3°** - Revogam-se as disposições em contrário.
 
-PALÁCIO DO GOVERNO DO ESTADFJRAÍBA, em João Pessoa, 29 de setembro de 2003; 114° da Pr lamaç o "cjç~públiLco ! I \....eÁss:b~~A u Governador
+PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 29i de setembro de 2003: 114° da Proclamação da Rępública
+
+-CÁSSIO CUNHA LIMA Governador

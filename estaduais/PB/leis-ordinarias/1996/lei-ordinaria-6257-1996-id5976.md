@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 6.257, de 26 de abril de 1996
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 LEINº 6.257 , DE 26 DE ABRIL DE 1996
 
 Autoriza o Poder Executivo a contratar operação de crédito externo na forma que indica e determina outras providências.

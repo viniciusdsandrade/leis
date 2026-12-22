@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.279, de 06 de julho de 2007
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 , ... ara os devidos [j(,>.. " " ~ .;:;ta LE.I foi publicada no DOE. nesta Data
 
 ~ .. OI I Q+t~=t- . 'li • ';.;;. I,~ ,~ ~ . M' , ,":' ' . .•~ .

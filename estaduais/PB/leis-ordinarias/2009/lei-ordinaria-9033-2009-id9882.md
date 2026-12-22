@@ -13,15 +13,15 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 9.033, de 30 de dezembro de 2009
 
-C(~rtmC;"1. pma os clevlcJ;:-J:;', ;.:",!\_'\_ 'F,':': L~Sli.,
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-U':I foi pulJIiG<.'l;l;:l no rY~.'L. n"'51a nda
+Certifico, para os devidos ins. que voto
 
-.~:'iiff;--;'07q)2. \_ - ~Q,. .... ~0-':....:.?R,\_\_ r
+LEI foi publicada no DOE, resia Data 3L12 12001
 
-Gerênçi.\_' ~~;,;,;::"I; ,\ ,) ::, \;, \_. ·.1,::'~ .' \1,:' ,to. :C'i, 0 leqo",laçàn(J~1 C;;:.;" '::I"I! :;;.' .:'.... ,:~:na(jl.:;
+Gerência Excom a Chibautro de Atrio Lessacaoda Can: Civis Eromatt:
 
-ESTADO DA PARAIBA
+ESTADO DA PARAÍBA
 
 LEIN. 9.033 DE, 30 DE DEZEMBRO DE 2009
 
@@ -33,10 +33,12 @@ O GOVERNADOR DO ESTADO DA PARAÍBA:
 
 Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte lei:
 
-**Art. 1°** Fica denominado de Francisco Alves Sobrinho o Ginásio de Esportes de Cajazeirinhas, neste Estado.
+**Art. 1º** Fica denominado de Francisco Alves Sobrinho o Ginásio de Esportes de Cajazeirinhas, neste Estado.
 
 **Art. 2°** Esta Lei entra em vigor na data de sua publicação.
 
-PALÁCIO DO GOVERNO DO ESTADO DA PARAiBA. em Joêo Pessoa, 30 de dezembrode 200~ 121 0 da Proclamação da República.
+PALÁCIO DO GOVERNO DO ESTADO DA PARAIBA, em João Pessoa, 30 de dezembrode 2009, 121º da Proclamação da República.
+
+OS TARGINARANHA
 
 Governador de Estado

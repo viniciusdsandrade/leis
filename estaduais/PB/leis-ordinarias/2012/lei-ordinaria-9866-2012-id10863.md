@@ -13,11 +13,13 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 9.866, de 13 de julho de 2012
 
-Cert ifico, rFlr~ os devidos fin s, qlJ e !!S';)
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-LEI f el ;.1ub li c ada n l" , !- \ i '
+Certifico, rFlr~ os devidos fins, qlJe!!S';)
 
-NO"', [7A~q ~ 1- .r .?O 1 Q.. --1(d?,.J.1\_Q.\ \_ Y g \_.".. ~-'l Gerên ci a Exe cutiva dd Haglstfó jl;l .' ~ I.:: .. v Le gislação da Casa Civll do Go vernad or
+LEI fel ;.1ublic ada n l" , !-\i'
+
+N O"', [7A~q ~1- .r .?O1Q.. --1(d?,.J.1\_Q.\ \_ Y g \_.".. ~-'l Gerência Executiva dd Haglstfó jl;l .'~I.::.. v Legislação da Casa Civll do Governador
 
 \* ESTADO DA PARAlsA ASSEMBLÉIA LEGISLATIVA Casa de Epitácio Pessoa
 

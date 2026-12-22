@@ -13,46 +13,70 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.821, de 12 de junho de 2009
 
-- -··. ' .- "' .n·,•-1
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI N" 8. 8? 1 , I> E 12 I> E JUNHO DE 2009 AUTORIA: I>EPIITAI>O DliNGA JÚNIOR
+....- .....
 
-lnstitui a política de reciclagem de entulhos de construção civil c dá outras providências.
+ibi
 
-O (;OVERNADOR 1>0 Ji:STAI>O DA PARAÍBA:
+LEIN" 8.821 DEPUTADO , DE 12 DE JUNHO DE 2009
 
-1:a~o saber 4uc o Poder Legislativo llccrcta c cu sanciono a
+AUTORIA: DEPUTADO DUNGA JÚNIOR
 
-**Art. 1°** O (inverno do Estado poderá instituir a politica de l'Htnlho~ de cnnstruçüu civiL c tcrâ como ohjctivo o uso, a comercialização e a industrialinu;ãn de matérias rcciclávcis, que resultem. principalmente em rcaprnvcitamcnto na construção de casas populares.
+Institui a política de reciclagem de entulhos de construção civil e dá outras providências.
 
-Art. r Para a consecução da política de que trata esta lei. podcrú o l,odcr Executivo:
+O GOVERNADOR DO ESTADO DA PARAÍBA:
 
-I -- apoiar a criação de centros de prestação de serviços c de comcn:ialização. distribuição c armazenagem dos matcna1s rccicláveis provenientes lle entulho da construção civil em cada Região Administrativa; li incentivar a criação. em cada Kcgião Administrativa, de indústrias voltadas para reciclagem de materiais provenientes de entulhos de construção civiL 111 promover campanhas de educação ambiental voltadas para a divulgação c valorização do uso destes materiais rcciclávcis c seus hcnctlrios; IV incentivar o desenvolvimento de projetos de utilização do<; matt..·riais rccidávcis provenientes de entulhos da construção civil; V promover. em articulação com cada Kcgião Adminislrativa. campanhas de incentivo <I realização de coletas selt.!tivas de lixo.
+faço saber que o Poder Legislativo decreta e eu sanciono a seguinte l ci
 
-Pará~rafo t'Jnico - Para n cumprimento do disposto nos inciso~I c 11 deste artigo. o Poder Executivo poderá reservar área em cada Região Administrativa para o dcscnvolvimcnto dessas atividades.
+**Art. 1º** O Governo do Estado poderá instituir a politica de entulhos de construção civil, e terá como objctivo o uso, a comercialização e al industrialização de matérias recicláveis, que resultem. principalmente em reaproveitamento na construção de casas populares.
 
-Art. J<> Para o cumprimento do disposto nesta lei. poderão <;L'r adotada." as seguintes medidas:
+**Art. 2°** Para a consecução da política de que trata esta lei. poderá o Poder Excentivo:
 
-conccssíio de hencfícios. incentivos c l~~eilidades fiscais. taio.; como:
+1 - apoiar a criação de centros de prestação de serviços e de comercialização. distribuição e armazenagem dos materiais recicláveis provenientes de entulho da construção civil em cada Região Administrativa;
 
-a) deferimento c suspensão na incidência do ICMS;
+incentivar a criação, em cada Região Administrativa, de indústrias voltadas para reciclagem de materiais provenientes de entulhos de construção civil;
 
-h) rq!im~.:: tk suhstitui\=âO tributária;
+lil promover campanhas de educação ambiental voltadas para a divulgação e valorização do uso destes materiais recicláveis e seus beneficios:
 
-c) transfCrência de créditos acumulados do ICMS;
+IV - incentivar o desenvolvimento de projetos de utilização dos materiais recicláveis provenientes de entulhos da construção civil:
 
-d) regimes especiais l~tcilitados para o cumprimento de llhril!,~II,:Cics tributárias accssúrias;
+- promover, em articulação com cada Região Administrativa, campanhas de incentivo à realização de coletas seletivas de lixo.
 
-c) prazos especiais para pagamento dos tributos:
+Parágrafo Unico - Para o cumprimento do disposto nos incisos 1 e Il deste artigo. o Poder lixccutivo poderá reservar área em cada Região Administrativa para o desenvolvimento dessas atividades.
 
-I) crédito presumido;
+**Art. 3º** Para o cumprimento do disposto nesta lei, poderão ser adotadas as seguintes medidas:
 
-11 inserção nos programas de financiamento com recursos de rundos ex istcntcs ou a serem criados; 111 celebração de convênio de colaboração com órgão ou entidade das administraçües federal, cstadtml ou municipal.
+1 concessão de benefícios, incentivos e facilidades fiscais. tais como:
 
-**Art. 4** .. Os centros de prestação de serviços c as indústrias a 411e rciCrem os incisos I c 11 do art. 2° terão entre outras atribuiçõt:s:
+a) deferimento e suspensão na incidência do ICMS;
 
-priorizar o aproveitamento da mão-de-obra locaL gerando trahalho c renda: 11 propiciar às Regiões Administrativas uma melhor qualidade de vida nos âmbitos ambiental c econômico; 111 estimular que cada Região Administrativa implemente programa de coleta seletiva de lixo: IV estimular a organização de cooperativas de trabalhadores voltadas para a coleta seletiva de lixo; V colaborar com iniciativas e campanhas sócio-educativas. relacionadas à temática ambiental.
+h) regime de substituição tributária: el transferência de créditos acumulados do ICMS:
 
-Art. 5" Esta Lei entra em vigor na data de sua publicação, reH1gadas as disposi,:tJL•s em contrário.
+d) regimes especiais facilitados para o cumprimento de obrigações tributárias acessórias:
 
-I'ALACIO 1>0 c;OVERNO ()() ESTA()() IJA PAHAIRA. em .loúo Pessoa. 1? d1..· .junho . <!t.:.20ü9:/l" da l'rodmnaçào da Rcpl1hlica i I 1 ' f " · i/ I f. •' / ' !;I u/ ' / ' ;))!d// /tJ;';f'-, .IOS~TARC.iN j MARANITho ,' ( ;o;vernador
+e) prazos especiais para pagamento dos tributos:
+
+1) crédito presumido:
+
+II - inserção nos programas de financiamento com recursos de fundos existentes ou a serem criados;
+
+Ii celebração de convênio de colaboração com órgão ou entidade das administrações federal, estadual ou municipal.
+
+**Art. 4º** Os centros de prestação de serviços e as indústrias a que referem os incisos 1 e Il do art. 2° terão entre outras atribuições:
+
+1 priorizar o aproveitamento da mão-de-obra local. gerando trabalho o renda:
+
+propiciar às Regiões Administrativas uma melhor qualidade de vida nos âmbitos ambiental e cconômico;
+
+III C estimular que cada Região Administrativa implemente programa de coleta seletiva de lixo;
+
+IV estimular a organização de coopcrativas de trabalhadores voltadas para a coleta seletiva de lixo;
+
+V colaborar com iniciativas e campanhas sóciocducativas, relacionadas à temática ambiental.
+
+**Art. 5º** Esta Lei entra em vigor na data de sua publicação, revopadas as disposições em contrário.
+
+PALÁCIO DO GOVERNO DO ESTADO DA PARAIBA, endoo Pessoa, 12 de junho - de 200%:T81" da l'roclamação da Repúhlica.
+
+Governador

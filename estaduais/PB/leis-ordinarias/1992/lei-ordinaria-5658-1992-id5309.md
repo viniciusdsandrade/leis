@@ -13,26 +13,26 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.658, de 27 de outubro de 1992
 
-- GOVERNO DA PARAÍBA
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI N. 0 5.658 , de 21 de outubro de 19 92
+LEI N.° 5.658 , de 27 de outubro de 19 92
 
-Reconhece de Utilidade Pública a UNIÃO DOS POETAS REPENTISTAS DO BRASIL, e dá outras providênc ias.
+Reconhece de Utilidade Pública a UNIÃO DOS POETAS REPENTISTAS DO BRASIL, e dá outras providências.
 
-O GOVERNA DOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sancwno a seguinte Lei:
+O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 10** - Fica reconhecid a de utilidade pública a UNIÃO DOS POETAS REPENTISTAS DO BRASIL - SECÇÃO DA PARAÍBA, com sede e foro na cidade de Bayeux, neste Estado.
+**Art. 1º** - Fica reconhecida de utilidade pública a UNIÃO DOS POETAS REPENTISTAS DO BRASIL - SECÇÃO DA PARAIBA, com sede e foro na cidade de Bayeux, neste Estado.
 
-**Art. 20** - Esta Lei entra em vigor na data da sua publicaçã o.
+**Art. 2º** - Esta Lei entra em vigor na data da sua publicação.
 
-**Art. 30** - Revogam-s e as disposiçõ es em contrário .
+**Art. 3º** - Revogam-se as disposições em contrário.
 
-PALACIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 27 de outubro de 1992; 1040 da Proclamaç ão da República.
+PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 27 de outubro de 1992; 104º da Proclamação da República.
 
-GOVERNADOR
+RONALDO CUN GOVERNADOF
 
 Inaldo Rocha Leitão Secretário da Justiça, Cidadania e Meio Ambiente
 
-CAE/nvs
+CAE/nvs MALICADO NO D. OFICIAL
 
-IVILICAOO NO D. OFICJAL r;•: i-.~-· i\. DATA f;: ~ /q \_\_\_ j 191L\_ ~NET~ '...>"' ;\_o·; G .• ERNADOR
+TINTA DATA I=: 28. 10 / 1992 GABINETE CAY". 236 OPERNADOR

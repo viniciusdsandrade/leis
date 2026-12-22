@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 9.955, de 11 de janeiro de 2013
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 LEI N° 9.9 5 5 , DE 11 DE JANEIRO DE 2013. AUTORIA: DEPUTADO RANIERY PAULINO
 
 Dispõe sobre obrigação de planos de saúde e seguro de assistência à saúde no Estado da Paraíba a fornecerem aos seus clientes justificativa, por escrito e imediata, em caso de negativa de realização de procedimentos, exames, internamentos ou conduta similar.

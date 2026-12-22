@@ -13,48 +13,58 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 6.895, de 05 de junho de 2000
 
-'•'··~ Publicado [J" ..... 1..\_ ,.,\_\_..·1· . IC,J~.lJ
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-DllSTA D.:•TA Repub/icddo /J1'· . OJ1Cidl Em, :2'!L\_1.\_<?;?\_~,1-~ E DtSTA • "' IO í)A'l'A . -- • . GA.81.NETE CIVIL DO GO'ICR~ m ... e.6 ,.-'AB!f'-JCT!: i ""/:. / e ·v·--;~ ···\_··'-'--e?.. -~OrT .i ''· /\_.Q l3CíVE:Rh.I~
+Publicada Diário Oficiai
 
-ASSEMBLÉIA LEGISLATIVA
+| DESTA DATA | Republicado Diário |
+|---|---|
+|  | Oficial |
+|  | DESTA DATA |
+| 5 05 200 | Em, 06! |
+|  | GABINETE CIVIL. 106/2000 |
+| 4..... | • DO COVERi CEra |
 
-LEI N. 0 6.895, de 05 DE JUNHO DE 2000
+ESTADO DA PARAÍBA
 
-Municipio de Campina Grande e dá outras
+ASSEMBLÉIA LEGISLATIVA Casa de Epitácio Pessoa
 
-nos Parágrafos 3° e 7°, do Art. · 65, da Constituição Estadual, Promulgo a
+LEIN.° 6.895, de 05 DE JUNHO DE 2000
 
-**Art. 1°** Fica denominada de EVALDO CAVALGANTE DA CRUZ, a
+Denomina de Evaldo Cavalcante da Cruz, uma das novas Escolas localizada no Município de Campina Grande e dá outras providências.
 
-Grande - PB
+O PRESIDENTE DA ASSEMBLÉIA LEGISLATIVA DO ESTADO DA PARAÍBA, faz saber que a Assembléia Legislativa aprovou e eu, fulcrado nos Parágrafos 3º e 7º, do Art. 65, da Constituição Estadual, Promulgo a
 
-**Art. 2°** Esta Lei entrará em vigor na data de sua publicação.
-
-**Art. 3°** Revogam-se as disposições em contrário.
-
-Paço da Assembléia Legislativa do Estado da Paraíba, "Casa de Epítácio Pessoa", João Pessoa, 22 de m lo de 2
-
-PUBLICADO NO D.O. de 25.05.2000 REPUBLICADO POR INCORREÇÃO
-
-1 i!I. • ~-~i \_\_\_Ql::\_\_ DO
-
-• :,,1\H.11·~fí;. iJ··,·i'.. [\Q GQ\.':r.. ,
-
-ASSEMBLÉIA LEGISLATlVA
-
-LEI N.º 6.894, de 19 de maio de 2000.
-
-Munlclplo de Campina Grande e dá outras
-
-nos Parágrafos 3° e 7°, ~o Art. 65,, da Constituição Estadual, Promulgo a
-
-**Art. 1°** Fica denominada de EVALDO CAVALGANTE DA CRUZ, a
-
-Grande· PB
+**Art. 1°** Fica denominada de EVALDO CAVALCANTE DA CRUZ, a Escola da Rede Estadual, localizada no Loteamento Bodocongó, 5ª etapa Campina Grande - PB
 
 **Art. 2º** Esta Lei entrará em vigor na data de sua publicação.
 
-**Art. 3°** Revogam-se as disposições em contrário.
+**Art. 3º** Revogam-se as disposições em contrário.
 
-Paço da Assembléia Legislativa do Estado da Paralba, "Casa de Epitácio Pessoa", João Pessoa, .22 de de 2
+Paço da Assembléia Legislativa do Estado da Paraíba, "Casa de Epitácio Pessoa", João Pessoa, 22 de maio de 2000.
+
+NOMINANDO DINE
+
+Presidente
+
+PUBLICADO NO D.O. de 25.05.2000 REPUBLICADO POR INCORREÇÃO
+
+Pabloodo Duro DASTA DATI tal..... 11 25/00d0v 00
+
+ESTADO DA PARAÍBA
+
+ASSEMBLÉIA LEGISLATIVA Casa de Epitácio Pessoa
+
+LEI N.° 6.894, de 19 de maio de 2000.
+
+Denomina de Evaldo Cavalcante da Cruz uma das novas Escolas localizada n Viunicípio de Campina Grande e dá outra
+
+O PRESIDENTE DA ASSEMBLÉIA LEGISLATIVA DO ESTADO A PARAÍBA, faz saber que a Assembléla Legislativa aprovou e eu, fulcrad os Parágrafos 3º e 7º, do Art. 65, da Constituição Estadual, Promulgo seguinte Lei:
+
+**Art. 1º** Fica denominada de EVALDO CAVALCANTE DA CRUZ, a Escola da Rede Estadual, localizada no Loteamento Bodocongó, 5ª etapa Campina Grande - PB.
+
+**Art. 2º** Esta Lei entrará em vigor na data de sua publicação.
+
+**Art. 3º** Revogam-se as disposições em contrário.
+
+Paço da Assembléia Legislativa do Estado da Paraíba, "Casa de Epitácio Pessoa", João Pessoa, 22 de malo de 2000.

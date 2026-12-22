@@ -13,20 +13,26 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 9.287, de 17 de dezembro de 2010
 
-LEIN° 9:28 7 ,DE 17 DEdezembt'o DE 2010 AUTORIA: DEPUTADO LlNDOLFO PIRES
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Denomina de Antônia Maria da Anunciação - Dona Doninha, a Escola Estadnal de 1° Grau localizada no Distrito de Campo Alegre, no Munidpio de Vieirópolis, neste Es tado.
+Certifico, para os devidos lins, que este
 
-o GOVERNADOR DO ESTADO DA PARAíBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
+LEI foi publicada no DOE, nesta Data 18/ 2 120/0
 
-Art. 1" Fica denominada de Antônia Maria da Anunciação - Dona Doninha, a Escola Estadual de 10 Grau localizada no Distrito de Campo Alegre, no MWlicípio de Vicirópolis, neste Es tado
+agpiro de Alos e
 
-Ar!. 2° Esta Lei entre em vigor na data de sua publicação.
+| • 2C | 1020 | Opendo |
+|---|---|---|
+| AUTORIA: DEPUTADO LINDOLFO PIRES DE dezembro | DE 2010 |  |
 
-PALÁCIO DO GOVERNO DO ESTADO DA PARAIDA . em João Pessoa'17 de de zembr-o, de 2010; 1220 da Proclamação da Repúblic
+Denomina de Antônia Maria da Anunciação - Dona Doninha, a Escola Estadual de 1° Grau localizada no Distrito de Campo Alegre, no Município de Vieirópolis, neste Estado.
 
-~~ ~1~H .1
+O GOVERNADOR DO ESTADO DA PARAÍBA:
 
-( JOSE A , t I! r 1& ??
+Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-./
+**Art. 1º** Fica denominada de Antônia Maria da Anunciação - Dona Doninha, a Escola Estadual de 1° Grau localizada no Distrito de Campo Alegre, no Município de Vieirópolis, neste Estado
+
+**Art. 2°** Esta Lei entre em vigor na data de sua publicação.
+
+PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa1 7 de dezembro, de 2010; 122° da Proclamação da República

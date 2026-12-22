@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 9.581, de 09 de dezembro de 2011
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 Certifico, para os devidos fins. fJIIP r-:01.'
 
 LEI foi publicad2 IV /'-",1" 0 .• )1 Nesta, Dat.a-. .::rrJ..J.\'!';-L>'~ ç,,,,: u ' I '/n JLM /~ V 10I Q\..\_~ \_\_ 0....r.6.~ ;,., 0\ Gerência Executiva Ou r"':eg~~;,I,-' ,L Legisl&çao da Casa Civil do G.J",/ernadúr

@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 9.688, de 24 de abril de 2012
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 Certifica, para os devidos fins, que esta'
 
 LEI foi publicada no DOE. ')-~ (- " J,;, <J 1M.\_...I.··- Nesta Data, ...:..-\_\_ ,,") <.\_. . - " l.r\_.~ <\_é' ESTADO DA PARAiBA ASSEMBLÉIA lEGISLATI Casa de Epitácio Pessoa ~ '~~-~:':;- rência Executiva d~ Hegtstrt: de AL,. c , I .... !Io da Casa Civil dQ Governador Legls a...."o

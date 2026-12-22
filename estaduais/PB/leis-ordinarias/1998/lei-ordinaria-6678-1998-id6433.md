@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 6.678, de 19 de novembro de 1998
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 •- ESTADO DA PJ\BAÍBA
 
 LEI N.º 6. 678 , DE 19 DE NOVEMBRO DE 1998

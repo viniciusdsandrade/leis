@@ -13,17 +13,17 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.648, de 01 de setembro de 2008
 
-Ccrt.ifi::o. pom c~ devic!c..:; fins, q...;~ os .1
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI foi pubiic::;da i10 DOE. r.osta Data
+Certifico, para os devidos fins, que esta
 
-o2~i ~ ;: {?!v;0 5(Ãj p eréncia ExtJCUt,-. a de Roglstro dt: Ato~~ l.r!fll~la~~o da c,~ e Civil do Governador
+LEI foi publicada no DOE, nesta Data 021.09/02 Vera fúcia Sa Gerência Executiva de Registro de Atos e Legislação da Casa Civil do Governador
 
 ESTADO DA PARAÍBA
 
-LEIN° 8.648 ,DE 01 DE SETEMBRO DE 2008
+LEI N° 8.648 , DE 01 DE SETEMBRO DE 2008
 
-Dispõe sobr·e a Inclusão da Festa de São Sebastião do Município de Araçagi, no Calendário de Eventos Tur·ísticos do Estado da Paraíba.
+Dispõe sobre a Inclusão da Festa de São Sebastião do Município de Araçagi, no Calendário de Eventos Turísticos do Estado da Paraíba.
 
 O GOVERNADOR DO ESTADO DA PARAÍBA:
 
@@ -31,12 +31,12 @@ Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
 **Art. 1°** Fica incluída no Calendário de Eventos Turísticos do Estado da Paraíba, a Festa de São Sebastião do município de Araçagi, neste Estado.
 
-Ar·t. 2° O Evento deverá ser realizado preferencialmente no mês de fevereiro.
+**Art. 2°** O Evento deverá ser realizado preferencialmente no mês de fevereiro.
 
-**Art. 3°** Esta Lei entra em vtgor na data de sua publicação.
+**Art. 3°** Esta Lei entra em vigor na data de sua publicação.
 
 **Art. 4°** Revogam-se as disposições em contrário.
 
-PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 01 de setembro de 2008, 120° da Proclamação da República. ) }
+PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 01 de setembro de 2008, 120° da Proclamação da República.
 
-"- eÁs~c'uN Governador
+CÁSSIO CUNHA LIMA Governador

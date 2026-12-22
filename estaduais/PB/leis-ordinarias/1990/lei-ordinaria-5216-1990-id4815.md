@@ -13,26 +13,30 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.216, de 17 de janeiro de 1990
 
-~jj ~- GOVÊRNO DA P AR AíB A
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-de jan eir o de 19 90
+~jj ~- GOVÊRNO DA PARAíBA
+
+de janeiro de 1990
 
 LEI N. 0 5.2 16 , de 17
 
-ca a As soc iaç ão Rec onh ece de Ut ilid ade Pú bli dim 13 de Ma io, e dos Am igo s e Re sid ent es no Jar dá ou tra s pro vid ênc ias .
+ca a Associação Reconhece de Utilidade Públi dim 13 de Maio, e dos Amigos e Residentes no Jar dá outras providências.
 
-PA RA ÍBA :
+PARAÍBA:
 
-O GOVERNADOR DO ESTADO DA dec reta e eu Faço sab er que o Pod er Legislativo sanciono a seguinte Lei: Ut ilid ade Pú bli ca a Ass o- Ar t. lQ - Fic a rec onh eci da de sed e na Rua ção dos Am igo s e Re sid ent es no Jar dim 13 de Ma io, com cia ta Ca pit al. one sa - Jar dim 13 de Ma io, nes São Fra nci sco , 553 - Vil a Jap
+O GOVERNADOR DO ESTADO DA decreta e eu Faço saber que o Poder Legislativo sanciono a seguinte Lei: Utilidade Pública a Asso- Art. lQ - Fica reconhecida de sede na Rua ção dos Amigos e Residentes no Jardim 13 de Maio, com cia ta Ca pit al. onesa - Jardim 13 de Maio, nes São Francisco, 553 - Vila Jap
 
-vig or na dat a de sua pu- Ar t. 2Q - Est a Lei ent rar á em içõ es em con trá rio . bli caç ão, rev oga das as dis pos
+vigor na data de sua pu-
 
-DA PARAÍBA, em Joã o Pes soa , PALÂCIO DO GOVERNO DO ESTADO Pro cla ma ção da Re púb lica . 17 de jan eir o de 199 0: 102 Q da
+Art. 2Q - Esta Lei entrará em ições em contrário. blicação, revogadas as dispos
 
--5----~-' ' f12--v~ TAR C!S IO DE MIRANDA BU RifY GOVERNADOR
+DA PARAÍBA, em João Pessoa, PALÂCIO DO GOVERNO DO ESTADO Proclamação da República. 17 de janeiro de 1990: 102Q da
 
-Jos é Mo rais de Sou to Se cre tár io da Jus tiç a
+-5----~-' ' f12--v~ TARC!SIO DE MIRANDA BURifY GOVERNADOR
 
-/nv s
+José Morais de Souto Secretário da Justiça
 
-ICIAL IV W CA O O NO D. OF DFSTA DATA !m\_}\_!\_J oI 1 t9 ?0 G. UI NE 'Í"E CI VI L DO GOVERNADOR
+/nvs
+
+ICIAL IVWCAOO NO D. OF DFSTA DATA !m\_}\_!\_J oI 1 t9?0 G.UINE'Í"E CIVIL DO GOVERNADOR

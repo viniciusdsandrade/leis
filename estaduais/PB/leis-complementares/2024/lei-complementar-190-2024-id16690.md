@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 190, de 22 de janeiro de 2024
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 uertinco, para os aeviaos rins que esta
 
 LEI COMPLEMENTAR foi publicada no DOE, Nesta Data % 3 l o f IS o z\*

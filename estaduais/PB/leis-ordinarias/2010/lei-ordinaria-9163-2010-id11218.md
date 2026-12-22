@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 9.163, de 11 de junho de 2010
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 . w.. •
 
 LEI N" 9.163 , DE 11 DE JUNHO DE 2010 AUTORIA: DEPUTADO JOÃO GONÇALVES

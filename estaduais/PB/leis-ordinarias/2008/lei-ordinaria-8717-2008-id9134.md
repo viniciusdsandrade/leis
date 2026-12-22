@@ -13,26 +13,28 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.717, de 05 de dezembro de 2008
 
-. ([>). "1:-" ~;< . '" Lltlf .' . . .. . ./~ . '
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-•~~~ ~ nV{. ESTADO DA PARAÍBA
+LEI N° 8.717 , DE 05 DE DEZEMBRO DE 2008
 
-LEI N" 8.'717 , DE os Im DEZEMBRO DE 2008
+Obriga as Escolas da Rede Pública Estadual a comunicar às Varas de Infância e Juventude, Conselhos Tutelares e aos Pais, a ocorrência do excesso de faltas dos alunos e dá outras providências.
 
-Obl'iga as I!:scolas da Rede Pública Es tadual a COlllUnICal" ;\S Val'as dc In fância e .J uv en tude, Conselhos T u tehll"cs e aos Pais, li oCOITência do excesso de faltas do s alunos c li:'! outras (l rllv id ên eia s.
+O GOVERNADOR DO ESTADO DA PARAÍBA:
 
-o GOVERNADOR DO EST ADO DA PARAÍBA :
+Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-I:a«o sabe r q ue o I'oder Legis lati vo decreta e eu s,lne ioll o a se!..! uinte Lei: ~
+**Art. 1°** Ficam, as Escolas da Rede Pública Estadual, obrigadas a comunicar, por escrito, em caráter preventivo, às Varas de Infância e Juventude, Conselhos Tutelares e aos Pais, a ocorrência do excesso de faltas dos alunos regularmente matriculados nas escolas do Ensino Fundamental, antes que ultrapassem o limite permitido de 25% (vinte e cinco por cento) de ausências.
 
-A r'" 1° ficam, as Esco las da Rcde Púb li ca Es tad ual, ob ri gadas a cO llluni cal', po r escrito, enl ca rát er preventi vo, às Varas el e Inf,l ne ia e Ju ventud e, Co nse lhos Tutelares e aos Pais, a oco rrência do excesso ele l"a lt::l s dos alunos regul arm entc matri cul ados nas esco las do Ens in o Funclamc ntal, ant es que ultr::lpasse lll o lilllit e perllliticl o el e 25%, (v inte e c inco po r ccnto) de ausê ncias.
+**Parágrafo único.** A comunicação deverá ser feita quando for atingido o limite de 20% (vinte por cento) de faltas.
 
-Parúgrafo único. 1\ cO ll1uni caçJo dcvc rá ser fcit <l q ualldo for ating ido o limi te ele 20%, (v int e por eCll to) el e falta s.
+**Art. 2°** As despesas decorrentes da execução da presente
 
-A I'L 2° As despesas deco lTent cs da exec ução da prese nt e I,ci co rrer<"io à conta de dotaçôes orça lll entéÍ ri as própri as, sl.Ipl ementaclas se necessúrio.
+Lei correrão à conta de dotações orçamentárias próprias, suplementadas se necessário.
 
-A rt. 3" ts ta lei en tra em vigo r na data ele sua publi caç,lo .
+**Art. 3°** Esta lei entra em vigor na data de sua publicação.
 
-PALÁ CIO 0 0 GOVERNO DO ESTADO DA PARA IB A, elll .J oào Pessoa, o~-, do da Repúb lica . d",.,m)de 2008 ; 120" d( Pmola",a,ã,
+PALÁCIO DO GOVERNO DO ESTADO DA PARAIBA, em João Pessoa, 05 de dezembro de 2008; 120º da Proclamação da República.
 
-~~~~rUN - ~~ Gov cmador
+IC
+
+-CÁSSIO CUNHA LIMA Governador

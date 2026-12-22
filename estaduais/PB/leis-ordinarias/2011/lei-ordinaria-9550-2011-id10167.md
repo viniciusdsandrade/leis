@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 9.550, de 06 de dezembro de 2011
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 Certifico, para os devidos fins, Que esta
 
 LEI foi publicada no DOE, Nesta Data, ,I "'":-1 ..D.1;i j.J I ;;.ç,11 .;; /'-- I ..íCJ(;!"L '~\c., 0\ -:;, '4-- Gerência Executiva de Registro de Atos e Legislação da Casa Civil do Governador

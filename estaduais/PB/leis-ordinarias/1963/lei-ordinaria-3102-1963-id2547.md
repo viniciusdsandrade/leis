@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 3.102, de 14 de novembro de 1963
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 GOV~RNO OA PARAIBA
 
 LEI N.' 3.102 • de 14 de novembro de 1963

@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Emenda Constitucional nº 29, de 19 de dezembro de 2012
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 ESTADO DA PARAÍBA ASSEMBLÉIA LEGISLATIVA "Casa de Epitácio Pessoa"
 
 EMENDA CONSTITUCIONAL Nº 29 , DE 19 DE DEZEMBRO DE 2012.

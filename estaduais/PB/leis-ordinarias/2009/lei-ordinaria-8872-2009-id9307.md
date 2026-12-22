@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.872, de 18 de agosto de 2009
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 .AHtifico, para os devidos tHb, 1.: ..• •·•
 
 LEI foi publicada no DOE, nesta Dat;;

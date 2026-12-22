@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 7.933, de 04 de janeiro de 2006
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 PUllLICAOO NO DIÃRIO lll'ICl.!11. AIESTA DATA EM: .. J:i?.Í..Lo..l.. .1 ...t:>. ({ Casa Civil do Govern3-d"õ;- ESTADO DA PARAÍBA
 
 LEI N" 7. 933 , DE 04 DE JANEIRO DE 20f)6

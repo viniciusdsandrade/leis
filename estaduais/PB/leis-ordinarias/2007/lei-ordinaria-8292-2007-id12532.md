@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.292, de 16 de agosto de 2007
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 CG n. . para os devidos fi!·,::,, l.i--·
 
 LEI (oi l)llblicada no DOE. nesta Da

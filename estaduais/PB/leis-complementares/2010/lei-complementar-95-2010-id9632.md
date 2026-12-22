@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 95, de 09 de julho de 2010
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 LEI COMPLEMENTAR N° 95 ,DE 09 DE JULHO DE 2010 AUTORIA: DEPUTADO AGUINALDO RIBEIRO
 
 Dá nova redação ao art. 10, da Lei Complementar n. ° 92, de 11 de dezembro de 2009 e dá outras providências.

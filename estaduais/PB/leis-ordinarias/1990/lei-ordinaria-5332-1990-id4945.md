@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.332, de 27 de novembro de 1990
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 é GOV:f:RNO DA P ARAíBA
 
 LEI N.º 5. 332 , de 27 de novembro de 1990

@@ -13,24 +13,40 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 9.791, de 14 de junho de 2012
 
-.j~ .
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-,«i~~ ';1&P)' "-Yv- ESTADO DA PARAIBA ASSEMBLÉIA LEGISlJ\TIVA
+Canifico, para os dovidos fins, quo esta
 
-Ll~ 1 N" 9.791, DE 14 DE .TlJl\'1l0 DI!: 2012 AUTOlUA: DEPUTADO FHEl ,\NASTACIO
+LEI foi pubifiada no DO: M0sinDi 101 02: 2012
 
-Alte,",! fi redll\'11f1 cio a l·1. ) 0 da Lei II U 8.996 , de 22 de dCLcmllro de 2009, C d~ Oll[r:l~ pro\"idênci:J~.
+Legislação da Casa Civil do Governado:
 
-o I'RESmE~TE, DA ASSEr... mLCIA LI~CJSL\ TIV.·\ no ESTADO DA J>.·\RAíUA faz sab~r que a i\sscn:bléia Lcgisl:lIi\':l (k cn: l:l, c ClI, em r:l,,;lo da sançào t{(cita. nos term os do ~ 3" ~!ç o ~ 70 do "rI. 65, da COlIs litlliçiío Estadual, Promulgo li seguinte Le i:
+103.
 
-..\1'1. )0 () art. 1° da Lei 11" ~.99ií, dc 22 de (!c:~c n lbrü dt~ 20ü<) , p;L~S~ a vi[!,oru com a scguinte rc(k!ç'lu :
+ESTADO DA PARAIBA
 
-"Art. 10 Os v:li ores públicos. genitor:!s de fi lh o (:1) po n ador la) de dcflciélH.;ja que o (a) torne illcap:lz, e que CSICj;l so b n~ a gll:lrcl:! d()~; primeiro. tcrilo <':i!rga ho r{ll'i<! de trabalho rcuu:i:ida em 50~;, (CinLjllc;lt a por cento)."
+ASSEMBLÉIA LEGISLATIVA
 
-**Art. 2°** E sta Lei entra em vigor na dnt:>. de sua publicilÇào.
+Casa de Epitácio Pessoa
 
-Arl. J" Revog:.llll-SC as di"p()~;i~ücs cm contráriu .
+LEI N° 9.791, DE 14 DE JUNHO DE 2012
 
-Pa\:o da ASSCI11bléi2 Lcgi,i:llivB cio Estado d ~ 1 IJ;!ra iba, "CUS" de El'iU,,-.io 1'csson", Jo~() rcsy'7'1 de junho de '20 ):..
+AUTORIA: DEPUTADO FREI ANASTÁCIO
 
-R~(jleY'd{kc'{,\íl (tIT~idClltc ,I
+Altera a redação do art. 1° da Lei n° S.996, de 22 de dezembro de 2009, e dá outras providências.
+
+O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA DO ESTADO DA PARAIBA
+
+Faz saber que a Assembléia Legislativa decreta, e cu, em razão da sanção tácita, nos termos do § i. 3" c/c o § 7° do art. 65, da Constituição Estadual, Promulgo a seguinte Lei:
+
+**Art. 1°** O art. 1° da Lei n" 8.996, de 22 de dezembro de 2009, passa a vigorar com a seguinte redação:
+
+"Art. 1º Os valores públicos, genitores de filho (a) portador (a) de deficiência que o (a) torno incapaz, e que esteja sobre a guarda dos primeiro, terão carga horária de trabalho reduzida em 50% (cinquenta por cento)."
+
+**Art. 2º** Esta Lei entra em vigor na data de sua publicação.
+
+**Art. 3°** Revogam-se as disposições em contrário.
+
+Paço da Assembléia Legislativa do Estado da Paraíba, "Casa de Epitácio Pessoa", João Pessos 4 de junho de 2012.
+
+¡Presidente

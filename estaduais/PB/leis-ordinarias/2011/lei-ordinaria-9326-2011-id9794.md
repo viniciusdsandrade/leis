@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 9.326, de 11 de janeiro de 2011
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 d 'dos fins que esta Certifico,.para oSI' aVI da n~ DOr:..
 
 LEI fOI pub I C B , , .1jlo ir Nesta D3ta'r'La"l~,;+-~ ~ ç{ ..Q) CA I lAO~' . de Registro de Atos ü Gerência 'Executiva Civil do GO'o'ernador LegislaçAo da Casa

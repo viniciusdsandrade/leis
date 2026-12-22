@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.019, de 01 de junho de 2006
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 PUBLICADO NO OIA.Rto OAClAL NESTA DATA
 
 EM:\_.(2~\_/ \_()\_.d.\_ \_\_../fJ.b.\_ C&sa Civll do Governador

@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.995, de 17 de dezembro de 2009
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 Certifico, pai.:'! os devidos fins que ~Sli:o
 
 LEI foi publicada no DOE, neste Data O

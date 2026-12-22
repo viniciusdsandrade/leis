@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 3.308, de 07 de maio de 1965
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 GOVaRNO DA PARAIBA
 
 LEI N.' 3.308, .de 7 de Maio de 1965

@@ -13,26 +13,36 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 7.302, de 07 de janeiro de 2003
 
--. ·~
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-tJ3 ./ r -~'-\_(Ã., •" ~
+Certifico: para er e 4.
 
-• ESTADODAPARAÚIA ASSEMBLÉIA LEGISLATIVA e... ú Epltdclo p...,,.
+L.P: 15 01 Vera Lúcia ca Caenae.
 
-LEI N' 7.302 DE 07 DE JANEIRO DE 2003
+ESTADO DA PARAÍBA
 
-Deúlnnlna a obrigatoriedada do ensino da disciplina Flloaofla nas Escolas PClbllcas do Estado.
+ASSEMBLÉIA LEGISLATIVA
 
-O PRESIDENTE DAASSEMBLi:IA LEGISLATIVA DO ESTADO DA PARAIBA, faz saber que a Assembl61a Leglslatlva aprovou e eu, fulcrado nos Parágrafos 3° e 7°, do Art. 85, da Cons6tulçlo Estadual, Promulgo a seguinte Lei:
+Casa de Epitácio Pessoa
 
-**Art. 1º** É obrigatório o ensino da disciplina Fllosofla nas Escolas Públicas de 2° grau do Estado da Paralba.
+LEI N° 7.302 DE 07 DE JANEIRO DE 2003
 
-Art. 2" A Secretaria de Educação e Cultura, por seu órgão próprio, providenciará a sistematização da dlsclpllna no currlculo escalar.
+Determina a obrigatoriedade do ensino da disciplina Filosofia nas Escolas Públicas do Estado.
+
+O PRESIDENTE DA ASSEMBLÉIA LEGISLATIVA DO ESTADO DA PARAÍBA, faz saber que a Assembléla Legislativa aprovou e ou, fulcrado nos Parágrafos 3° o 7°, do Art, 65, da Constituição Estadual, Promulgo a seguinte
+
+**Art. 1º** E obrigatório o ensino da disciplina Filosofia nas Escolas Públicas d 2° grau do Estado da Paraíba
+
+**Art. 2º** A Secretaria de Educação e Cultura, por seu órgão próprio, providenciará a sistematização da disciplina no currículo escolar.
 
 **Art. 3º** Esta Lei entrará em vigor após a sua publicação.
 
-Arl. 4º Revogam-se as disposições em contrário.
+**Art. 4°** Revogam-se as disposições em contrário.
 
-Paço da Assembléia Legislativa do Estado da Paralba, "Casa de Epltácio Pessoa", João Pessoa, 07 de janeiro de 2003.
+Paço da Assembléla Legislativa do Estado da Paraíba, "Casa de Epitácio Pessoa", João Pessoa, 07 de janeiro de 2003.
 
-~- PNel. . .
+Ali-
+
+GERVÁSIO MĂIA
+
+Prealdento

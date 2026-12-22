@@ -13,19 +13,21 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 77, de 24 de julho de 1996
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 Assembléia Legislativa lóa de ddpitácio iâioa
 
 DECRETO LEGISLATIVA N2 f /96.
 
-Aprova Intervenção Estadual no Município de S o l a n e a , neste Es t ado •
+Aprova Intervenção Estadual no Município de Solanea, neste Es t ado •
 
-O PRESIDENTE DA ASSEMBLÉIA LEGISLATIVA DO ESTADO DA PARAÍBA, no uso de suas atribuições legais, e com fulcro no § 32 do A r t . 181, do Regimento Interno, PROMULGA o seguinte:
+O PRESIDENTE DA ASSEMBLÉIA LEGISLATIVA DO ESTADO DA PARAÍBA, no uso de suas atribuições legais, e com fulcro no § 32 do Art. 181, do Regimento Interno, PROMULGA o seguinte:
 
 DECRETO LEGISLATIVO
 
 \*
 
-**Art. 12** - F ica aprovada a Intervenção Estadual do Municipio de S0- a
+**Art. 12** - Fica aprovada a Intervenção Estadual do Municipio de S0- a
 
 LANEA, neste Estado, nos termos do Decreto N2 18.366, de rilho de 1996, do Governador do Estado.
 
@@ -33,4 +35,4 @@ LANEA, neste Estado, nos termos do Decreto N2 18.366, de rilho de 1996, do Gover
 
 **Art. 32** Revogam-se as disposições em contrario.
 
-Paço da Assembléia L e g is la t iv a do Estado da Farai ba, em Joao Pessoa 24 de julho de 1996.
+Paço da Assembléia Legislativa do Estado da Faraiba, em Joao Pessoa 24 de julho de 1996.

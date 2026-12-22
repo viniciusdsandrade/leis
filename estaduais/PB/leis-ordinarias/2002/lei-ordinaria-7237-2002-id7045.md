@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 7.237, de 23 de dezembro de 2002
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 !1!1cic11tl~ ~lii\fjlo .OPICIAL besljl\ tl:ATA Em, ~·· LJti'J./..ta;;t;; ESTADO DA PARAÍBA
 
 LEI Nº 7. 237 , DE 23 DE DEZEMBRO DE 2002

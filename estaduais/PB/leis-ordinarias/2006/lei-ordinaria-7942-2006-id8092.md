@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 7.942, de 05 de janeiro de 2006
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 PUBLICADO NO OIARIO OFICIAL NESTA DATA
 
 ~...al:...Jd Caaa Clvll do G•varnattt

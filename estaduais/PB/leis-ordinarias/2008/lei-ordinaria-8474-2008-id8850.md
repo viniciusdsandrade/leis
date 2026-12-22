@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.474, de 08 de janeiro de 2008
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 Certifico, para os devidos fins, que esta L~I ~publicada no DOE, nesta Data
 
 ~~'!J.d ~o.r ·- " ncra \_Ex~cu!1va de Registro de f\t(~ .. . '1 Cus:: Civli do 8overn.a:J01

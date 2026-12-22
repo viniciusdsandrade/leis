@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 6.031, de 23 de março de 1995
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 fl GOVERNO DA PARAÍBA
 
 LEI N. 0 6. 031 , de 23 de março de 19 95

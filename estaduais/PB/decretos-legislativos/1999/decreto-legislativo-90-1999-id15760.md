@@ -13,6 +13,8 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 90, de 16 de dezembro de 1999
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 V
 
 ESTADO DA PARAÍBA ASSEMBLÉIA LEGISLATIVA Casa de Epitácio Pessoa

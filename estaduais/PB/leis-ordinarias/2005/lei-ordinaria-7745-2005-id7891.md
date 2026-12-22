@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 7.745, de 25 de maio de 2005
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 LEINº 7.745 \* ESTADO DA PARAÍBA
 
 • DE 27 DE MAIO DE2005

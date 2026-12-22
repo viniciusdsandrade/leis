@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 7.429, de 29 de outubro de 2003
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 PllllL!CADO DIÁRIO OFICIAL NESTA DATA
 
 em St:J! Ja '~ GABiNETE CIVIL 00 GOVERN ESTADO DA PARAÍBA

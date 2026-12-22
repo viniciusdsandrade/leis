@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 9.826, de 06 de julho de 2012
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 C (H1 i ~ ; f...~\_ ,"12:;} íJt. :je\I ;~h' .~, [, ," ', :: ;1 '.. L E I f :·., i pu ~:' Ii ·~ ,; .:: . '.' ' -, , '. , No s te D"!:I, .QE : O T..' 2P./.z., \_\_\_ C/.8l7çr)\_ ~0 ~ ,:. ... ..... Gl:lrr::I ''-'"o"'I :' .." '. ! I : .. , . .~ . \ . '. ' ;~' . \ ,::, . u .'f;i sl.";; :lv d ;~ :.: i' f,; ' 1·""" , , :.\_ C ; ·'. t"! I,I;~'-. , !
 
 ESTADO DA PARAíBA

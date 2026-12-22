@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 7.687, de 21 de dezembro de 2004
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 PUBLICADO NO DIARIO OftCW NESTA DATA . Em,.i:JR.1..JJL 1.!il
 
 \* GABINE!EJll\IJLCO GOVERNA?!J\_\_

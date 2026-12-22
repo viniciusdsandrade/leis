@@ -13,22 +13,26 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.325, de 12 de outubro de 1990
 
-GOVf'.RNO DA PARAIBA
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI N. 0 5. 325 , de 12 de outubro de 19 90
+LEI N.° 5.325 , de 12 de outubro de 1990
 
-Reconhece de Utilidade Pública a Associaçã o familiar da Cidade Padre zé, com sede e foro na cidade de João Pessoa e dá outras providênc ias.
+Reconhece de Utilidade Pública
 
-O GOVERNA DOR DO ESTADO DA PARAÍBA: Paço saber que o Poder Legislativo decreta e cu sanciono a seguinte Lei:
+a Associação familiar da Cidade Padre zé, com sede e foro na cidade de João Pessoa e dá outras providências.
 
-Art. lQ - Fica reconhecid a de utilidade pública a Associaçã o familiar da cidade Padre zé, com sede e foro na cidade de João Pessoa-Pb .
+O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-Art. 2Q - A presente lei entrará em vigor na data de sua publicação revogadas as disposiçõ es em contrário .
+**Art. 1º** - Fica reconhecida de utilidade pública a Associação familiar da cidade Padre zé, com sede e foro na cidade de João Pessoa-Pb.
 
-PALÃCIO DO GOVERNO DO ESTADO DA PARAfBA, em João Pessoa 12 de outubro de 1990; 102Q da Proclamaç ão da República .
+**Art. 2º** - A presente lei entrará em vigor na data de sua publicação revogadas as disposições em contrário.
 
-r . / 'L- 1............ ..- ~ TARCfSIO DE MIRANDA BURITY GOVERNADOR
+PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa 12 deoutubro de 1990; 102º da Proclamação da República.
 
-Artur Gonçalves Ribeiro Secretário da Justiça
+TARCISIO DE MIRANDA BURITY
 
-PUl!.UCAI>O 1·:0 D. OFICIAL ' '·r'/\ Di>TA !a\\_ /? /o J 19\_'°!?\_ . O GOV ERN ADO R
+GOVERNADOR
+
+Artur Gonçalves Ribeiro Secretário da Justiça PELICADO NO D. OFICIAL
+
+•TA DATA ca. 13 / 1090 GABINE: •O GOVERNADOR

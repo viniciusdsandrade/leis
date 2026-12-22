@@ -13,26 +13,26 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.625, de 06 de julho de 1992
 
-. ª .~, • '
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-GOV ÊRNO DA PARAIBA
+LEI N.° 5.625 , de 06 de julho de 1992
 
-LEI N. 0 5.625 , de 06 de julho de 19 92
+Reconhece de Utilidade Pública o Clube de Mães de Cupissura, com sede e « foro na cidade de Caaporã-pB., e dá outras providências.
 
-Reco nhece de Utili dade Públ ica o Club e de Mães de Cupi ssura , com sede e foro na cidad e de Caap orã-P B., e dá outr as prov idên cias.
+O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-O GOV ERNA DOR DO ESTA DO DA PARAÍBA: Paço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
+**Art. 1º** - Fica reconhecida de Utilidade Pública o Clu be de Mães de Cupissura, com sede e foro na cidade de Caaporã-PB, nes te Estado.
 
-**Art. 10** - Fica recon hecid a de Utili dade Públ ica o Clu be de Mães de Cupi ssura , com sede e foro na cidad e de Caaporã-PB,ne~ te Estad o.
+**Art. 2º** - Esta Lei entra em vigor na data de sua publicação.
 
-**Art. 20** - Esta Lei entra em vigo r na data de sua publica ção.
+**Art. 3º** - Revogam-se as disposições em contrário.
 
-**Art. 30** - Revo gam- se as disp osiçõ es em cont rário .
+PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 06 de julho de 1992; 104° da Proclamação da República.
 
-PALÃCIO DO GOVERNO DO ESTADO DA PARA!BA, em João Pessoa, 06 de julho de 1992 ; 1040 da Procl amaç ão da Repú blica .
+OVERNADO
 
-HA~ 1 Inald o Roch a Leitã o Secr etári o da Just iça, Cida dania e Meio Amb iente
+Inaldo Rocha Leitão Secretário da Justiça, Cidadania e Meio Ambiente
 
-CAE/ nvs
+CAE/ nvs UNLICA) DD. OFICIAL
 
-.-----~· -------- - U C .\ ·-- ) 1 D.OFICIAL
+07 BINETE CIVIL DO GOVERNADO

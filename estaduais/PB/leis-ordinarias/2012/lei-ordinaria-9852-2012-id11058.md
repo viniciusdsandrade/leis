@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 9.852, de 06 de julho de 2012
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 Certifico, para os deviOos fins, (; 1I~' ':f.t:',
 
 LEI foi pUblic,:;d n 1\:': [1: Naslo Dal •. \_ O~Lºl :lO f u t /,' ~ < L~ \_ \_~~~V>'0.,,';;'P\ Gerência Exscutiva de Regis tro uu '~'. '.':':; . .: Legislaç.âo da Casa Civil do GovernAdor

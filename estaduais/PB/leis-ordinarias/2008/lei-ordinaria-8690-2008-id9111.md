@@ -13,20 +13,28 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.690, de 13 de novembro de 2008
 
-Ll r:l f!li ~ I" ' 'i,:'>02 nq DOE. r;8 ~te Data .L1 \ 10', ~- -.I 0\j\~; ~'$ . \_\_ .~ GC f~ncir- E).cClltlva de Registro de Atos e L.'fl'c; l ac30 da Cas3 Civil do Governador ESTA DO DA PAR AÍB A
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LE I N" 0.690 ,D E 13 01<: NOVEMOR O DE 2008
+Certifico, para os devidos fins, que esta
 
-Rcco nh ece de Utilid a d e P úbli ca Es tadual a Associação Família L a r Doce Lar', localizada 110 mUlllcrplO d c C ampina G nlndc, neste Estado .
+1 0E. neste Deta
 
-O GOVE R NADOR 00 ESTADO DA PARAÍBA :
+10s (LД0A00S Gerencia Executiva de Registro de Atos e Legislação da Casa Civil do Governador
 
-Faço sa ber qu e o Poder Legislati vo dec reti] c eu sanciono a seguinte Le i:
+ESTADO DA PARAÍBA
 
-A rt. I" Reconh ece de Uti lid ade Públi ca Estad ual a Associação Famíli a Lar Docc Lar, loca li zada no mU ll icí pio de Campin a Grande, neste Estado ,
+LEI N° 8.690 , DE 13 DE NOVEMBRO DE 2008
 
-A rt . 2" Esta Lei entra em vigo r na data de sua publi cação.
+Reconhece de Utilidade Pública Estadual a Associação Família Lar Doce Lar, localizada no município de Campina Grande, neste Estado.
 
-PALÁc:rO 00 GOVE R NO DO ESTADO DA PARAIB A, em .I oflo Pessoa. J:l de n ove rnl) r o de 2008; 120 0 da Proc lamação da Repúbli ca.
+O GOVERNADOR DO ESTADO DA PARAÍBA:
 
-G o ve rn a dor
+Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
+
+**Art. 1°** Reconhece de Utilidade Pública Estadual a Associação Família Lar Doce Lar, localizada no município de Campina Grande, neste Estado.
+
+**Art. 2°** Esta Lei entra em vigor na data de sua publicação.
+
+PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 13 de novembro de 2008; 120° da Proclamação da República.
+
+CÁSSIO CUNHA LIMA Governador

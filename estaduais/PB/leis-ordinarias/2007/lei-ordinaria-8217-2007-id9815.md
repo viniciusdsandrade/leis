@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.217, de 14 de maio de 2007
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 Certlfico . ... -.."' .. -: ··,. ., ·i·1~ fJn~. q~ ~
 
 LEI foi put:·i!~~, ...,E.; nv U,OE, nes~ Data ,151,.~./~ .... - ' . iàa e:. J 6.l c4k <;;, "'--" Gcrénclft F.xacuttva do Rttglstro d&Atos e I e l f!UrGf!!c:\'J d!;l CE!'8i! CMJ dQ ~tmu1Qr' ESTADO DA PARAÍBA

@@ -13,28 +13,28 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.243, de 19 de março de 1990
 
-GOVI~RNO DA PARAIBA
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI N.º 5.243 , de 19 de março de 19 90
+LEI N.° 5.243 , de 19 de março de 1990
 
-Dá novos valores aos soldos dos Policiais-M ilitares , ativos e inativo s, e adota outras providê ncias.
+Dá novos valores aos soldos dos Policiais-Militares, ativos e inativos, e adota outras providências.
 
-O GOVERN ADOR DO ESTADO DA PARAÍBA: faço saber que o Poder Legislativo decreta e eu sanc1ono a seguinte l\_ei:
+O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-Art. lo - ~ fixado em NCz$ 4.530,00 (quatro mil, quinhentos e trinta cruzados novos) para o mês de fevereir o e em NCz$ 9.060,00 Inove mil e sessenta cruzados novos) para o mês de março o soldo relativo ao posto de Coronel , símbolo PM-14, da Polícia Militar, obedecid os para os demais postos e graduaçõ es os Índices da tabela de Escalona mento Vertica l da Lei no 4.975, de 17 de outubro de 1987, bem como o disposto no Parágraf o único do artigo 112, da Lei no 4.410, de 12 de agosto de 1982.
+**Art. 1º** - E fixado em NCz$ 4.530,00 (quatro mil, quinhentos e trinta cruzados novos) para o mês de fevereiro e em NCz$ 9.060,00 (nove mil e sessenta cruzados novos) para o mês de março o soldo relativo ao posto de Coronel, símbolo PM-14, da Polícia Militar, obedecidos para os demais postos e graduações os Índices da tabela de Escalonamento Vertical da Lei n° 4.975, de 17 de outubro de 1987, bem como o disposto no Parágrafo Único do artigo 112, da Lei nº 4.410, de 12 de agosto de 1982.
 
-**Art. 20** - Esta Lei entra em vigor na data de sua publicação , retroagi ndo seus efeitos financei ros ao dia lO de fevereiro de 1990.
+**Art. 2º** - Esta Lei entra em vigor na data de sua publicação, retroagindo seus efeitos financeiros ao dia 1º de tevereiro de 1990.
 
-**Art. 30** - Revogam -se as disposiç ões em contrár io.
+**Art. 3º** - Revogam-se as disposições em contrário.
 
-PALÃCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João PEssoa, 19 de março de 1990; 1020 da Proclama ção da Repúbli ca.
+PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João PEssoa, 19 de março de 1990; 102º da Proclamação da República.
 
-/nvs
+/nvs NO D. OFICIAL
 
-'P(JIUC ,\DO ><e) D. OFICIAL DATA ,\_\_~O P3 \_\_ / i9..1v.\_ G.W NET i. , ·. \_ LJO GOVERNADOR
+GOVERNADOR 1990 TARCÍSIO DE MIRANDA BURITY GOVERNADOR
 
-\_r; -~-JL, ,!\_. TARC!SIO DE MIRANDA BURITY GOVERNADOR
-
-Levy Leite Secretário das Finanças
+Levy Leite Secretário Idas Finanças
 
 Jovani Paulo Neto Secretário da Administração
+
+PUBLICADO DATA Em 20 03.

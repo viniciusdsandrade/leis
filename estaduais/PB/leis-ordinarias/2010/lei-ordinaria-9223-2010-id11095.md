@@ -13,18 +13,28 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 9.223, de 21 de setembro de 2010
 
-.,~.t't ..
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI NU 9 .223 , DE 21 DE • - SETE~1BRO DE 2010 AUTORIA:DEPlJTADO JOÃO GONÇALVES
+Certifico, para os devidos fins, que este
 
-Concede o Título de Cidadão Para ibano ao Cc!. Marcos de Oliveira Coronel d e Engenharia do Quadro de Estado Maior da Ativa· QEMA.
+LEI foi publicada no DOE, nesta Data 22109 12010 \_ Lana susis a Gerência Executiva de Registro de Atos e Legislação da Casa Civil de Goverado
 
-O GOVEIU'IADOR DO ESTADO DA PAR AÍBA:
+LEI N" 9.223 DE SETEMBRO DE 2010
 
-Faço saber que o Poder Legislativo decreta c cu sanciono a seguinte Lei:
+AUTORIA:DEPUTADO JOÃO GONÇALVES 21
 
-Ar!. 1" Fica concedido o Título de Cidadão Paraibano ao Cc!. Marcos de Oliveira· Coronel de Engenharia do Quadro de Estado !"laior da Ati va (QEMA ). pelos relevantes serviços prestados ao Es tado da Paraíba, na condição de Oficial e Chefe do Estado·Maior do 1° Grupame nto de Engenharia de Construção, sed iado nes ta Cap it al.
+Concede o Título de Cidadão Paraibano ao Cel. Marcos de Oliveira - Coronel de Engenharia do Quadro de Estado Maior da Ativa - QEMA.
 
-Ar!. 2" Esta Lei entra em vigor na data de sua publicação.
+O GOVERNADOR DO ESTADO DA PARAÍBA:
 
-PALr\Cro DO GOVERNO DO ESTADO DA PARAÍRA , e m Jo;i o Pessoa, 21 ele se tcmbro de 2010; 1220 da pr)~cl~;l(~~\_l~:)RePllbl ica. <. \_ / 1.. v" LUIZ SILVIO RAMALHO JÚNIOR Governador em exercíciu
+Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
+
+**Art. 1°** Fica concedido o Título de Cidadão Paraibano ao Cel. Marcos de Oliveira - Coronel de Engenharia do Quadro de Estado Maior da Ativa (QEMA). pelos relevantes serviços prestados ao Estado da Paraíba, na condição de Oficial e Chefe do Estado-Maior do 1° Grupamento de Engenharia de Construção, sediado nesta Capital.
+
+**Art. 2º** Esta Lei entra em vigor na data de sua publicação.
+
+PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 21 de setembro de 2010; 122° da Proclamação da República.
+
+LUIZ SILVIO RAMALHO JÚNIOR
+
+Governador em exercício

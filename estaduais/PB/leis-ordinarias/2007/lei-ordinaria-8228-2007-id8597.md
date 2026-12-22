@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.228, de 24 de maio de 2007
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 -e c .. 'k ... para os devidos fins, que esta
 
 LEI foi publicada no DOE, nesta Data sJs-J 1:J 1f Ih~$4~ ~erência Executiva de Registre;~ Legislação da Casa Civil do Governador ESTADO DA PARAÍBA

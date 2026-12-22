@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 9.800, de 14 de junho de 2012
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 Certifico, para 08 devidos fins, Que os In
 
 LEI foi publicada no DOE, Nooto Doto, ---{-!JÁ .J :J!pJJ. tJ.Á\ < , r :;,-:-~ ...~0.\_\_\_ -,,~.<3 .,,;.0 .....\_ .

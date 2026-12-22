@@ -13,50 +13,52 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 9.168, de 29 de junho de 2010
 
-'n'i" • :.'" ~r . . -, -" .1 ;. ::.;. I . "o
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-- ... : -\_ ,..'1": •.:. , ,.' " ~ .\_
+Certifico, para os devidos fins, que da5ic -E foi publicada no DOE, nesta Data 301 00/10 era luciaía.
 
-•
+LEI N° 9.168 , DE 29 DE JUNHO DE 2010
 
-LEI N° 9.168 ,DE 29 DE JUNHO DE 2010 AUTORIA: DEPUTADO DINALDO WANDERLEY
+AUTORIA: DEPUTADO DINALDO WANDERLEY
 
 Institui a Semana Estadual de Prevenção às Queimaduras e dá outras providências.
 
-o GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e cu sanciono a seguinte Lei:
+O GOVERNADOR DO ESTADO DA PARAÍBA:
 
-**Art. 10** Fica instituída a Semana Estadual ele Prevenção às Queimaduras, a ser realizada anualmente, na primeira semana do mês de junho.
+Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 2** 0 São objetivos da Semana Estadual de Preve nção às Queimaduras:
+**Art. 1°** Fica instituída a Semana Estadual de Prevenção às Queimaduras, a ser realizada anualmente, na primeira semana do mês de junho.
 
-I - di fundir info nnações e orientações à popu lação sobre os riscos de acidentes causadores de queimaduras com o uso ou manipulação de produtos, materiais, equipamentos, etc;
+**Art. 2º** São objetivos da Semana Estadual de Prevenção às Queimaduras:
 
-II - distribuir compilação contendo a relação de produtos, identificados por seus nomes e marcas, com a indicação da substlU1cia que possa provocar queimaduras ou , ainda, tenha características combustíveis. com ênfase para aqueles produtos de utilização no ambiente doméstico; 1Il - infonnar sohre cuidados gerais a serem tomados para prevenir acidentes dos quais possam resultar queimaduras, enfocando com maior ênfase o ambiente doméstico, e também o ambiente escolar e profissional;
+1 - difundir informações e orientações à população sobre os riscos de acidentes causadores de queimaduras com o uso ou manipulação de produtos, materiais, equipamentos, etc;
 
-IV - distribuir relação dos produtos de uso doméstico que contêm substâncias causadoras de queimaduras e os cuidados que devem ser tomados para prevenir acidentes ;
+II - distribuir compilação contendo a relação de produtos, identificados por seus nomes e marcas, com a indicação da substância que possa provocar queimaduras ou, ainda, tenha características combustíveis. com ênfase para aqueles produtos de utilização no ambiente doméstico;
 
-V - oriemar as pessoas qu e tenham sob seus cuid ados crianças que estão começando a anelar c aquelas que têm conv ívio com adultos na lerceira idade, relati vamente aos cuidados específicos para prevenir acidentes domésticos com essas populações.
+III - informar sobre cuidados gerais a serem tomados para prevenir acidentes dos quais possam resultar queimaduras, enfocando com maior ênfase o ambiente doméstico, e também o ambiente escolar e profissional;
 
-$J!
+IV - distribuir relação dos produtos de uso doméstico que contêm substâncias causadoras de queimaduras e os cuidados que devem ser tomados para prevenir acidentes;
 
-VI - oricntar qu anto aos cuidados e açõcs dc prime iros socorros a se rem prestados às vítimas de queimaduras, de acordo com o tipo de acidente e o ageme caus ador da lesão;
+V - orientar as pessoas que tenham sob seus cuidados crianças que estão começando a andar e aquelas que têm convívio com adultos na terceira idade, relativamente aos cuidados específicos para prevenir acidentes domésticos com essas populações.
 
-VII - difundir informações, em linguagem simplificada e cessível, sobre o índice de morte para as víti mas de queimad uras, bem como sobre as conseqü ências psicológ icas, estéticas e fUIlc io nais decorrentes de lesões por queimaduras;
+VI - orientar quanto aos cuidados e ações de primeiros socorros a serem prestados às vítimas de queimaduras, de acordo com o tipo de acidente e o agente causador da lesão;
 
-VIII - i.nformar em cada região do Estado quais são as unidades ele saúde aptas a presta r socorros e tratamentos espec ializados às vítimas de quei maduras.
+VII - difundir informações, em linguagem simplificada e cessível, sobre o índice de morte para as vítimas de queimaduras, bem como sobre as consequências psicológicas, estéticas e funcionais decorrentes de lesões por queimaduras;
 
-Parágrafo Único - Para a difusão das info rm ações e orientações transmitidas durante a Semana de Prevenção de Queimaduras dev erão ser utili z:ados , entre outros meios, folhetos. cartazes. cartilh as, li vrctos, peças publicitárias, bem como mostra ele vídeos, filmes e documentários c uj o co nteúdo co ntribua para as finalidades aquI estabelecidas.
+VIII - informar em cada região do Estado quais são as unidades de saúde aptas a prestar socorros e tratamentos especializados às vítimas de queimaduras.
 
-Ar!. 2° As at iv idades da Seman a Estadual cle Prevenção às Queimaduras serão desenvo lvidas em todas as reg iões cio Estado da Paraíba, progredindo para ações em todos os municípios. adota nd o-se todas as medid as necessári as a fim de fazcr com que as in fo rmações cheguem ao maior nú mero de pessoas em cada região, co m especial ênfase para o ambiente domés ti co .
+Parágrafo Único - Para a difusão das informações e orientações transmitidas durante a Semana de Prevenção de Queimaduras deverão ser utilizados, entre outros meios, folhetos, cartazes, cartilhas, livretos, peças publicitárias, bem como mostra de vídcos, filmes e documentários cujo conteúdo contribua para as finalidades aqui estabelecidas.
 
-**Art. 3°** A Secretaria de Estado da Saúde ve icul ará campa nhas publicitárias com i.nformações sobre as principais medidas dc prcvenção a acide ntes dos quais resultem queimadmas, assim como de orient.ação qu an to aos cuidados e ações de primeiros socorros a serem prestados às víti mas de queimaduras.
+**Art. 2°** As atividades da Semana Estadual de Prevenção às Queimaduras serão desenvolvidas em todas as regiões do Estado da Paraíba, progredindo para ações em todos os municípios, adotando-se todas as medidas necessárias a fim de fazer com que as informações cheguem ao maior número de pessoas em cada região, com especial ênfase para o ambiente doméstico.
 
-**Art. 4°** O Estado poderá celebrar co nve l1lOS com órgãos públicos ou privados dedicad os à prevenção e/ou à atenção às vítimas ele queimaduras, bem co mo com outras entidades que po ss am contri bui r para a boa execução do quanto prev isto nesta lei .
+**Art. 3°** A Secretaria de Estado da Saúde veiculará campanhas publicitárias com informações sobre as principais medidas de prevenção a acidentes dos quais resultem queimaduras, assim como de orientação quanto aos cuidados e ações de primeiros socorros a serem prestados às vítimas de queimaduras.
 
-**Art. 5°** O Poder Executivo podení regulamentar esta Lei a fim de aperfeiçoar e viabilizar sua execução.
+**Art. 4º** O Estado poderá celebrar convênios com órgãos públicos ou privados dedicados à prevenção e/ou à atenção às vítimas de queimaduras, bem como com outras entidades que possam contribuir para a boa execução do quanto previsto nesta lei.
 
-**Art. 6°** As despesas decOlTe ntes do implemento desta Lei correrão à conta de dotações consignadas no orçamento vigente, suplemcntadas se necessário.
+**Art. 5°** O Poder Executivo poderá regulamentar esta Lei a fim de aperfeiçoar e viabilizar sua execução.
 
-**Art. 7°** Esta Lei entra em vigor na data de sua publicação.
+**Art. 6°** As despesas decorrentes do implemento desta Lei correrão à conta de dotações consignadas no orçamento vigente, suplementadas se necessário.
 
-})ALÁCIO DO GOVERNO DO ESTADO DA PARAÍl3A , em João Pessoa , 29 de junho ,de 2010; 1220 da Proclamação da República.
+**Art. 7º** Esta Lei entra em vigor na data de sua publicação.
+
+PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 29 de junho , de 2010; 122° da Proclamação da República.

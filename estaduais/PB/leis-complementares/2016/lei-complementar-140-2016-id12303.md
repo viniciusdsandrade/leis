@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 140, de 25 de maio de 2016
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 di
 
 LEI COMPLEMENTAR N° f '-to DE &>5 DE MAIO DE 2016. AUTORIA: MlNISTÉRIO PÚBLICO DA PARAÍBA

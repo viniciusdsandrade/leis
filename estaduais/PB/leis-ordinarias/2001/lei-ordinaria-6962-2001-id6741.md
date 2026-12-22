@@ -13,20 +13,30 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 6.962, de 06 de fevereiro de 2001
 
-i"·\ r,'')• • • • ·I. r, :,H . 11:, ":<:'.~~;~;.2;:(~· ESTADO DA PARAÍBA ASSEMBLÉIA LEGISLATIVA Casa de Epitácio Pessoa
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI N" 6.962 DE 6 DE FEVEREIRO DE 2001
+13 2 008
 
-Redefine o limite entre o Município de Mãe D'água e o Município de Imaculada e determina outras providências.
+ESTADO DA PARAÍBA
 
-O PRESIDENTE DA ASSEMBLÉIA LEGISLATIVA DO ESTADO DA PARAÍBA, faz saber que a Assembléia Legislativa aprovou e eu, fulcrado nos Parágrafos 3° e 7", do Art. 65, da Constituição Estadual, Promulgo a seguinte Lei:
+ASSEMBLÉIA LEGISLATIVA Casa de Epitácio Pessoa
 
-**Art. 1°.** É o seguinte o l11nite entre o Município ele Mãe D'ágtm e o Munrcip10 de Imaculada. 1- começa na loc<Jlidade Mão da Lua, nas coordenadas aproximadas ~J 193/I KrnN e 676,2 KrnE, segim orn linha reta até o riact10 das Cararbeiras, no ponto de Coordenadas aprox1rnadas 9. Hl2,6 KrnN e 674,6 KmE, segue em linha ret;i até iJ nascente do riacho d<1 Cruz, na localidade Amolar, nas Coordenadas aproximadas 9 190,6 KrnN e 672,3 KrnE, segue o talvegue deste á Jusante até as Coordenadas aproximadas 9 191.0 KmN e 667,6 KmE, segue em linha reta até o marco de divisa nas Coordenadas aproximadas 9.191,2 KmN e 667,6 KmE, segue pela curneada da Serra da Imaculada até o marco de divisa nas Coordenadas aproximadas 9.191,0 KrnN e 657,9 KmE, entre as localidades Barros e São José, na quadrijunção dos Municípios de Mãe D'ãgua, Imaculada, Olho [)'agua e Catinqueira
+LEI N' 6.962 DE 6 DE FEVEREIRO DE 2001
+
+Redeline o limite entre o Municipio de Mãe D'água e o Município de determina outras
+
+O PRESIDENTE DA ASSEMBLÉIA LEGISLATIVA DO ESTADO DA PARAÍBA, faz saber que a Assembléia Legislativa aprovou e cu, fulcrado nos Parágrafos 3" e 7°, do Art. 65, da Constituição Estadual, Promulgo a seguinte Lei:
+
+**Art. 1º.** É o seguinte o limite entre o Municipio de Mãe D'água e o Municipio de Imaculada
+
+1 - começa na localidade Mãe da Lua, nas coordenadas aproximadas 9 193,4 KiN e 676,2 KmE, segue em linha reta até o riacho das Caraibeiras, no ponto de Coordenadas aproximadas 9.192,6 KmN e 674,6 KmE, segue em linha reta até à nascente do riacho da Cruz, na localidade Amolar, nas Coordenadas aproximadas 9.190,6 KmN e 672,3 KmE, segue o talvegue deste á jusante até as Coordenadas aproximadas 9.191,0 KmN e 667,6 KmE, segue em linha reta até o marco de divisa nas Coordenadas aproximadas 9.191,2 KmN e 667,6 KmE, segue pela cumeada da Serra da Imaculada até o marco de divisa nas Coordenadas aproximadas 9.191,0 KmN e 657,9 KmE, entre as localidades Barros e São José na quadrijunção dos Municípios de Mãe D'água, Imaculada, Olho D'água e Catingueira.
 
 **Art. 2°.** Esta lei entra em vigor na data de sua publicação.
 
-**Art. 3º.** Revogarn-se as disposições em contrário.
+**Art. 3°.** Revogam-se as disposições em contrário.
 
-Paço da Assemefo'éià',~g. islativa do Estado da Paraiba, "Casa de Epitácio Pessoa", João Pcs (~e fe~o de 2001.
+Paço da Assembleia Legislativa do Estado da Paraiba, "Casa de Epitácio Pessoa", João Pessoa. 6 de fevereiro de 2001. 169o Vero de 2001
 
-hER;ÁSIO MAi~. Presidente
+GERVÁSIO MAIA
+
+Presidente

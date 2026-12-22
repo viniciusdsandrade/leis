@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 7.882, de 02 de dezembro de 2005
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 - PUBLICADO NO DIÁRlO OFtCIAL NESTA DATA EM. ru 1e .oJ' I I
 
 \* GABINETE CIVll DO r-;(l\'FRN.400?

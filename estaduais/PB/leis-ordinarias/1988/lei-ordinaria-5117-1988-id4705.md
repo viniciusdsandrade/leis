@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.117, de 07 de dezembro de 1988
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 & GOV:B':RNO DA PARA ÍBA
 
 LEI N. 0 5.117 , de 07 de dezem bro de 19 88

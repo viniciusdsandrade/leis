@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 222, de 31 de março de 2026
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 rt/fico. para os devidos fins que esia Lti COMPLEMEN'íAR foi publicada no DOt, Nesta D a !a \_ £ J / O Íi f â o â é
 
 S i ™ o d í r í d i tíe Atos e -5 1 ,‘''""s?a'“u0 da Casa Civi do Go'iPXQ^rio--

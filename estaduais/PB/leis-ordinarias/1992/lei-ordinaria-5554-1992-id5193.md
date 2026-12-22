@@ -13,26 +13,28 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.554, de 14 de janeiro de 1992
 
-GOVÊR NO DA PARAIBA
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI N. 0 5. 554 , de 14 de janeiro de 19 92
+LEI N.° 5.554 , de 14 de janeiro de 19 92
 
-Dispõe sobre o Dia do Pessoa l da Reserva e Reform ado da Políci a Milita r e determ ina provid ências .
+Dispõe sobre o Dia do Pessoal da Reserva e Reformado da Polícia Militar e determina providências.
 
-O GOVER NADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
+O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-Art. lO - Fica institu ído o dia 10 de Outubr o como o DIA ESTADUAL DO PESSOAL DA RESERVA E REFORMADO DA POL!CIA MILITA R DO ESTADO DA PARA!BA.
+**Art. 1º** - Fica instituído o dia 10 de Outubro como o DIA ESTADUAL DO PESSOAL DA RESERVA E REFORMADO DA POLICIA MILITAR DO ESTADO DA PARAIBA.
 
-**Art. 20** - A data referid a no artigo anterio r será comemora da pela entidad e da catego ria - ASSOCIAÇÃO DOS INATIVOS DA PO- L!CIA MILITA R (ASSINPM) -, ou outra denomi nação que venha a ter, sediada em João Pessoa , Capita l do Estado da Paraíb a.
+**Art. 2º** - A data referida no artigo anterior será comemorada pela entidade da categoria - ASSOCIAÇÃO DOS INATIVOS DA POLÍCIA MILITAR (ASSINPM) -, ou outra denominação que venha a ter, sediada em João Pessoa, Capital do Estado da Paraíba.
 
-**Art. 30** - Esta Lei entra em vigor na data de sua publicaçã o.
+**Art. 3º** - Esta Lei entra em vigor na data de sua publicação.
 
-**Art. 40** - Revoga m-se as dispos ições em contrá rio.
+**Art. 4º** - Revogam-se as disposições em contrário.
 
-PALÃCIO DO GOVERNO DO ESTADO DA PARA!BA, em João Pessoa, 14 de janeiro de 19921 1040 da Pr amação da Repúbl ica.
+PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 14 de janeiro de 1992; 104º da Proclamação da República.
 
-GOVERNADOR ~ José Gomes Lima Irmão Secret ário Chefe do Gabine te Milita r
+RONALDO CUNHA LIMA (GOVERNADOR
 
-CAE/nv s
+José Gomes Lima Irmão Secretário Chefe do Gabinete Militar
 
-L ~ADO N O D. OFICIA DESTA DATA a - j ~\_;{JI · / 19]ag, VER.NADOI. ~l v'IL i){) GO
+CAE/nvs PUBLICADO NO D. OFICIAL
+
+DESTA DATA 1/5101 /1992 GAMNETE CIVIL DO GOVERNADOR

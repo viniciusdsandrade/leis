@@ -13,18 +13,28 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.418, de 04 de dezembro de 2007
 
-fittl
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI N' 8.418 ,DE - 04 DE DE ZEMBRO DE 2007
+Certifico, para os devidos fins, que esta
+
+LEI foi publicada no DOE, nesta Data R2Lд2 -12007 -era mina 50 Gerência Executiva de Registro de Atos e Legislação da Casa Civil do Governador
+
+ESTADO DA PARAÍBA
+
+LEI N° 8.418 , DE 04 DE DEZEMBRO DE 2007
 
 Denomina de Alanderson Caio de Medeiros Lúcio (Lancinho) o Prédio do Restaurante Popular da cidade de Patos, neste Estado.
 
-o GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei :
+O GOVERNADOR DO ESTADO DA PARAÍBA:
 
-Art. 1U Fica denominado de Alanderson Caio de Medeiros Lúcio (Lancinho) o Restaurante Popular da cidade de Patos, neste Estado.
+Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 2°** Esta Lei entra em vIgor na data de sua publicação.
+**Art. 1°** Fica denominado de Alanderson Caio de Medeiros Lúcio (Lancinho) o Restaurante Popular da cidade de Patos, neste Estado.
 
-**Art. 3°** Revogam-se as disposiçõ es em contrário.
+**Art. 2°** Esta Lei entra em vigor na data de sua publicação.
 
-PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 04 de tle.z~ Jbl"Q de 2007; 1190 da Proclamação da República. . ... . i '\ . €A~Sha.TN.L"-!:lv, G overnador
+**Art. 3°** Revogam-se as disposições em contrário.
+
+PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 04 de -dezembro de 2007; 119° da Proclamação da República.
+
+Governador

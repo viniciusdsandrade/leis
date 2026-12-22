@@ -13,26 +13,24 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.636, de 17 de agosto de 1992
 
-lt GOVERNO DA PARAÍBA
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI N. 0 5.636 , de 17 de agosto de 19 92
+LEI N.° 5.636 , de 17 de agosto de 1992
 
-Reconhece de Utilidade Pública a Associação Comunitár ia Rio do Peixe, localizada no Município de Uiraúna- Pb.
+Reconhece de Utilidade Pública a Associação Comunitária Rio do Peixe, localizada no Município de Viraúnapb.
 
-O GOVEHNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanc10110 a seguinte Lt>i:
+O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-Art. lO - Fica reconhecid a de utilidade pública a Associaçã o Comunitár ia Rio do Peixe, entidade beneficen te, sem fins lucrativo s, com sede e forum no município de Uiraúna-P b.
+**Art. 1º** - Fica reconhecida de utilidade pública a Associação Comunitária Rio do Peixe, entidade beneficente, sem fins lucrativos, com sede e forum no município de Viraúna-pb.
 
-**Art. 20** - Esta Lei entra em vigor na data de sua publicaçã o.
+**Art. 2º** - Esta Lei entra em vigor na data de sua publicação.
 
-**Art. 30** - Revogam-s e as disposiçõ es em contrário .
+**Art. 3º** - Revogam-se as disposições em contrário.
 
-PALÃCIO DO GOVERNO DO ESTADO DA PARA!BA, em João Pessoa, 17 de agosto de 1992; 1040 da Proclamaç ão da República.
-
-GOVERNADO
+PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 17 de agosto de 1992; 1048 da Proclamação da República.
 
 Inaldo Rocha Leitão Secretário da Justiça, Cidadania e Meio Ambiente
 
-CAE/nvs
+CAE/nvs ALICADO NO D. OFICIAL
 
-~ NO D. OFICIAL DESTA DAT A . .\_j\_.,f·' \_() g / 19~ e.\m NET E Cl VIL DO Pr/>YP,~DOl.\_.f.
+DESTA DATA ha 13. 11942 LANETE CIVIL DO GOYERNADOR

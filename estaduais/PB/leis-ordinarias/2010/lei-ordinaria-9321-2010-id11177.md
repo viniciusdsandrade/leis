@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 9.321, de 30 de dezembro de 2010
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 LEI N" 9.321 ,DE 30 DE DEZEMBRO DE 2010 AUTORIA: DEPUTADO PEDRO MEDEIROS
 
 Inclui no Calendário de Ewntos do Estado da Paraíba, a Festa de Nossa Senhora dos Milagres, Padroeira do Município de São João do CaL"irí.

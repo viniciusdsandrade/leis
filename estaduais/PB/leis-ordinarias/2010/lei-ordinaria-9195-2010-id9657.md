@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 9.195, de 09 de julho de 2010
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 LEIN° 9.195 ,DE 09 DE JULHO DE 2010 AUTORIA: PODER EXECOTIVO
 
 Concede remlssao de débitos fiscais, relacionados ao ICMS, e dá outras providências.

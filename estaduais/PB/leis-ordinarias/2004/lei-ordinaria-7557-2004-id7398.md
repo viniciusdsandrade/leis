@@ -13,24 +13,32 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 7.557, de 13 de maio de 2004
 
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
+
 ESTADO DA PARAÍBA
 
-LEINº 7.557 , DE 13 DE MAIO DE2004
+LEIN° 7.557 , DE 13 DE MAIO DE 2004
 
-Concede o Título de Cidadão Paraibano "ln Memoriam" ao Engenneiro Agrônomo Dr. José Augusto Trinoade e dá outras providências.
+Concede o Título de Cidadão Paraibano "In Memoriam" ao Engenneiro Agrônomo Dr. José Augusto Trinaade e dá outras providências.
 
 O GOVERNADOR DO ESTADO DA PARAÍBA:
 
-Faço saber que o Poder Legislativo aecreta e eu sanciono a seguinte Lei:
+Faço saber que o Poder Legislativo decreta e eu sanciono à seguinte Lei:
 
-**Art. 1º** - Fica concedido o Título de Cidadão Paraibano "IN MEMORIAM" ao Engenheiro Agrônomo Dr. José Augusto Trindade, pelos relevantes serviços prestados ao Estado da Paraíba e a toda a região nordestina.
+**Art. 1°** - Fica concedido o Título de Cidadão Paraibano "IN MEMORIAM" ao Engenheiro Agrônomo Dr. José Augusto Trindade, pelos relevantes serviços prestados ao Estado da Paraíba e a toda a região nordestina.
 
-**Art. 2º** - Esta Lei entra em vigor na data de sua publicação.
+**Art. 2°** - Esta Lei entra em vigor na data de sua publicação.
 
-**Art. 3º** - Revogam-se as disposições em contrário.
+**Art. 3°** - Revogam-se as disposições em contrário.
 
-PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 13 de maio de 2004; 116° da Proclamação da República
+PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 13 de de 2004; 116° da maio
 
-()(]cmrH.AtÍl\>llÃ '" c:Assro Governador PUBLICADO DlÁRlO OFICIAL NE$TA DATA
+Proclamação da República.
 
-Em, A.4t c10 UJ4 llABINETE C!VILOOGOVEANAOOP
+seu
+
+CASSTO CUNHA LIMA Governador
+
+PUBLICADO DIÁRIO OFICIAL
+
+NESTA DATA Em, 142 05 104 GABINETE CIVIL DO GOVERNADOP

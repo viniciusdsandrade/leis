@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Emenda Constitucional nº 13, de 13 de janeiro de 1999
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 EMENDA CONSTITUCIONAL Nº 13, DE 13 DE JANEIRO DE 1999
 
 Revoga o § 8º do art. 55 da Constituição Estadual.

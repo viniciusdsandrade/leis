@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 7.800, de 12 de setembro de 2005
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 LEIN9 1.eoo ,DE 12 DE SETEMBRO DE 2005
 
 Autoriza o Poder Executivo a abrir ao orçamento da Justiça Comum Crédito Suplementar no valor que especifica e dá outras providências.

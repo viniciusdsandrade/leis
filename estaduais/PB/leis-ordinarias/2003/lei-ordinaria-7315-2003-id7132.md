@@ -13,28 +13,26 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 7.315, de 16 de abril de 2003
 
-PlJBLreADO DIÁRIO OFiml.
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Em. b (flt1013 tESTA
-
-• GAllWETECIVILOOGOVERlllOOI!
+PUBLICADO DIÁRIO OFICIAL NESTA 1ET 0F03 Em, GABINETE CIVIL DO GOVERNADDR
 
 ESTADO DA PARAÍBA
 
-LEI N.0 7 .315 • DE 16 DE ABRIL DE 2003
+LEI N.° 7.315 • DE 16 DE ABRIL DE 2003
 
-Denomina de Plócldo Ferreira de Lima, a Quadra Poliesportiva localizada no Município de Caraúbas, neste Estado.
+Denomina de Plácido Ferreira de Lima, a Quadra Poliesportiva localizada no Município de Caraúbas, neste Estado.
 
 O GOVERNADOR DO ESTADO DA PARAÍBA:
 
 Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei;
 
-Ar!. 1º - Fico denominado de Plócldo Ferreira de Lima, o Quadro Poliesportivo, localizado no Município de Coroúbos, neste Estado.
+**Art. 1º** - Fica denominada de Plácido Ferreira de Lima, a Quadra Poliesportiva, localizada no Município de Caraúbas, neste Estado.
 
-Ar!. 2" - Esta Lei entro em vigor no doto de suo publicação.
+**Art. 2°** - Esta Lei entra em vigor na data de sua publicação.
 
-Ar!. 3" - Revogam-se os disposições em contrário.
+**Art. 3°** - Revogam-se as disposições em contrário.
 
-Rnn) PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA. em João Pessoa, 16 de abril de 2003; 114º do Proclamação do j
+PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 16 de abril de 2003; 114° da Proclamação da República
 
-~~A· Governador
+CÁSSIO CUNMA LIMA® Governador

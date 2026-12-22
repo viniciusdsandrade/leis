@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 9.599, de 16 de dezembro de 2011
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 LEI N" 9.599 ,DE 16 DE DEZEMBRO DE 2011 AUTORIA: DEPUTADO ASSIS QUINTANS
 
 Declara imune ao corte as árvores nativas situadas dentro do domínio do Bioma Caatinga inseridas no Estado da Paraíba.

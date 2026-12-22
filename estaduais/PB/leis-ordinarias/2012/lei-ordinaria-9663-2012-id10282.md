@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 9.663, de 23 de fevereiro de 2012
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 ESTADO DA PARAíBA
 
 LEI N° 9.663 ,DE 23 DE FEVEREIRO DE 2012 AUTORIA: DEPUTADO RANIElÔ' PAULINO

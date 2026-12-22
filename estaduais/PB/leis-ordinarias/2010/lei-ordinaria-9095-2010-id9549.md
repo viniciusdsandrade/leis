@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 9.095, de 07 de maio de 2010
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 LEIN° 9.095 ,DE 07 DE AUTORIA: DEPUTADO JOÃO HENRIQUE '\* Dispõe sobre a obrigatoriedade das instituições bancárias instalarem biombos ou estruturas similares nos locais de atendimento público no Estado da Paraíba.
 
 O GOVERNADOR DO ESTADO DA PARAÍBA:

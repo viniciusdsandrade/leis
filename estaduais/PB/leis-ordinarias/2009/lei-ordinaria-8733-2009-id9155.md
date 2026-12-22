@@ -13,42 +13,68 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.733, de 10 de março de 2009
 
-C2rtlf1c'J, ;·..:-.ra 00 r:e'/idD-:: f;n~ (' LE! lo' puiJilca:j~j 11') OU E:. n~"""b Uc-,u .LiJL I 0 j L '\é) (,-<\_·-,C'· }\_...\_,' '~--" --~ ESTADO DA PARAÍBA ASSEMBLÉIA LEGISLATIVA ---"--·- t ,--
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-( -~~rr><W•<:l ExilC'J!lVd l1t! Rf:'(]ISir(, d<> :.. .. ·, .-· C'n.,·n 1ft' Fpitác:m Pt'.\".wm i . -··l'"iilÇ<~(J dJ (' 85.<:! C1v1l ,to C~VV•·F:I~~i ,,-"
+Cartifico, para os devidos fins " :.: 151 for publicada no DOE. neste Deta 14 103105
 
-LEI N" if, }33 , DE lO DE MARÇO DE 2009
+ESTADO DA PARAÍBA ASSEMBLÉIA LEGISLATIVA Gerência Exacutiva de Registro de Aer Casa de lipiracio Pessoa i rosaçãoda Casa Civildo Governarian
 
-Altera os artigos 5" c 14 da Lei n" 8.320,d e 03 de setembro de 2007, que institui o "Sistema Estadual de Habitação de Interesse Social - SEIIIS e o Conselho Estadual de Habitação de Interesse Social, cria o Fundo Estadual de Habitação e Regularização Fundiária FEHREF e dá outras providências".
+LEI N° 8.733, DE 10 DE MARÇO DE 2009
 
-O PRESIDENTE DA ASSEMBLÉIA LEGISLATIVA DO ESTADO DA PARAÍBA; Faço saber que o Governador do Estado da Paraíba adotou a Medida Provisória no 119 de 29 de dezembro de 2008; que a Assembléia Legislativa aprovou, e eu, Arthur Cunha Lima, Pr<>sidente da Mesa da Assembléia Legislativa, para os efeitos do disposto no art. 63, 3° c art. 62, \* ~ 7° da Constituição Estadual, com a redação dada pela Emenda Constitucional no 06/1994, combinado com o § 2° do art. 6° da Resolução n° 982/2005. PROMliLGO. a seguinte Lei:
+Altera os artigos 5° e 14 da Lei n° 8.320,d e 03 de setembro de 2007, que institui o "Sistema Estadual de Habitação de Interesse Social - SEHIS e o Conselho Estadual de Habitação de Interesse Social, cria o Fundo Estadual de Habitação e Regularização Fundiária - FEHREF e dá outras providências".
 
-Art. I" Fica alterada a redação do art. so e do art. 14 da
+O PRESIDENTE DA ASSEMBLÉIA LEGISLATIVA DO ESTADO DA PARAÍBA;
 
-Lei n" X.23U, de 03 de setembro de 2007. que passa a ser a seguinte
+Faço saber que o Governador do Estado da Paraíba adotou a Medida Provisória n° 119 de 29 de dezembro de 2008; que a Assembléia Legislativa aprovou, e eu, Arthur Cunha Lima, Presidente da Mesa da Assembléia Legislativa, para os efeitos do disposto no art. 63. $ 3° c art. 62, $ 7º da Constituição Estadual, com a redação dada pela Emenda Constitucional n° 06/1994, combinado com o § 2º do art. 6° da Resolução n° 982/2005. PROMULGO, a seguinte Lei:
 
-"Art. 5" O Conselho Estadual de llabitaçilo de Interesse Social serà gerido por um Conselho Gestor. de caráh:r consuluvo c deliberativo e tcrú a seguinte composição:
+**Art. 1°** Fica alterada a redação do art. 5ª e do art. 14 da ler n" 8.230, de 03 de setembro de 2007. que passa a ser a seguinte:
 
-I - I (um) representante da Companhta 1-.studual de llablta~ão Popular da Paraíba- CFIIAI'; 11 -~ I (um) representante da Scactana de Estado da lnlru~ I:,truturu:
+"Art.5º O Conselho Estadual de Habitação de Interesse Social será gerido por um Conselho Gestor, de caráter consultivo o deliberativo e terá a seguinte composição:
 
-111 ( Ulll) representante da s.xrdaria d<: Lstado do I lcscnvolvnncnto Humano; IV ·-· I (um) n.:pn..·sl~ntantc da Secretaria de l~stado das ·1:1n\_an~as.
+1 - 1 (um) representante da Companhia Estadual de Habitação Popular da Paraiba - CHIAP;
 
-V - (um) n.::pn:sentantc da Cornpanhw lk .'\h\_•.ua .\_. h~otos dc1 Paraiha- CJ\(ii:'PJ\; Vl I (um) representante Jo lnsllluto de f),·scnvnlnmcnln Mrn11cipal c Lstadual da Paraíba- IDEM F.
+11 - 1 (um) representante da Secretaria de Estado da Infra-estrutura:
 
-Vil- I (um) representante do Sindicato da lndustna Ja Cnnstru1·c1o C1v1l · SINDUSCON; VIII I (um) rcprcscntante do Consdho Rq!lnna! de .n~~..·nhana. ArLJllltcturJ. c Agronomia Ja Paratha -- CRFA-PB.
+11 ! (um) representante da Secretaria de Estado do Desenvolvimento Humano;
 
-XI- I (um) representante da llniwrs1daJc I cJcral Ja
+IV - 1 (um) representante da Secretaria de Listado das Finanças:
 
-pda morad1a.
+V - 1 (um) representante da Companhia de Agua i Esgotos da Paraiba - CAGEPA: VI 1 (um) representante do Instiuto do
 
-F' ~2" !i 3" . ,\o"t. -t" J\ instalação do Conscllm Estadual ,k llab1tac·c1o ~c dar~t por ato do Poder Ex~cutivo, após 30 dtas Ua \ 1g0nua J~...·sta l.l'l
+Desenvolvimento Municipal e Estadual da Paraíba - IDEME:
 
-P~1rá~rafo único- .
+VII - 1 (um) representante do Sindicato da Industria da
 
-Art. zu l~sta l.ci entra em \·1gor na data de :-;u~l
+Construção Civil • SINDUSCON;
 
-**Art. 3** 1' Rl~vogam-sc as dispnsiçôt::s em contrario.
+VIII - 1 (um) representante do Conselho Regional de
 
-Paço da Asscmhléw Legislativa do I ·:stad(l d<! Par~uha. (·asa de Epitál'io l'cssoa~, João l'es'r'\ 10 de março de 21HI'i
+"ingenharia. Arquitetura o Agronomia da Paraiba - CREA-PB:
 
-[t{~L~ ARTIIHl{ Cll:'o<IIA LIMA \ l'n·sidente
+XI - 1 (um) representante da Universidade Federal da
+
+Parada MPB: \ 3 (três) representantes de Movimentos Populares
+
+pela moradia.
+
+$1° .... 82°
+
+Art. f" A instalação do Conselho Estadual de Habitação
+
+se dará poriato do Poder Executivo, após 30 dias da vigência desta 1.er.
+
+**Parágrafo único** -
+
+**Art. 2º** Esta Lei entra om vigor na data de sua
+
+publicação.
+
+**Art. 3º** Revogam-se as disposições cm contrario.
+
+Paço da Assembléia Legislativa do Estado de Paraiba.
+
+('asa de Epitácio Pessoa" " Loão Pessoa. 10 de março de 2009.
+
+ARTHUR CUNHA LIMA
+
+Presidente

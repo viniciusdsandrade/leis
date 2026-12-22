@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 9.704, de 14 de maio de 2012
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 Certifico, para os devidos fins, Que esta
 
 LEI foi publ!cada :".D .,), v::-. NI)SIEtJ)3!r; .l. 9..7: g}~(:l G é . :0/.>1\_thiSO:.e\ ....§c{ .. er nela lX&ClHiva ,Ja Ré1gist!',) \_JE.' Atos IJ Legislação dél Casa Civil do Governador

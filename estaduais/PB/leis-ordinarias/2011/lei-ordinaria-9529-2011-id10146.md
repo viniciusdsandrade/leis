@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 9.529, de 25 de novembro de 2011
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 Certifico, para os devidos fins, Que esta
 
 LEI foi publicad" no DOE, .. '::1(. l <', I Nesta~··.::::J2\_':r++\_\_ :-'···~" Ci~1 t- 9'1 Q, ~~~...f.'L Gerência Executiva de RegisHo de Atos ~ Legislação da Casa Civil do Governa0!".')

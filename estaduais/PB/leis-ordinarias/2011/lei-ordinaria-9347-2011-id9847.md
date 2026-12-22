@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 9.347, de 12 de abril de 2011
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 ESTADO DA PARAIOA ASSEMBl.tIA LEGISl.ATlVA 01$0 de Eplltldo Penol!
 
 Ll:I N° 9.347 ,Dl: 12 Dl: ABRIL DE 2011 AUTORIA: PODER l:XECUTIVO

@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 181, de 14 de dezembro de 2022
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 Certifico, para os devidos fins que est2
 
 LEI COMPLEMENTAR foi publicada no ,-:·/0 v, fa ·Vm 1!% /'

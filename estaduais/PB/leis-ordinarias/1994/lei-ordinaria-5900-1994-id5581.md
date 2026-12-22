@@ -13,44 +13,44 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.900, de 29 de abril de 1994
 
-GOVEl~NO • DA Pi\l? .s\ lHJ\
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI ~-º s . 900 . de 29 c..le abril de 1994
+LEI N.° 5.900 , de 29 de abril de 1994
 
-CHIA O MUNICÍPIO DE C A T U R I Tt E DETERMINA OUTRAS PROVIDÊNCIAS.
+CRIA O MUNICÍPIO DE CA TURI TÉ E DETERMINA OUTRAS PROVIDÊNCIAS.
 
-O GOVEl~NJ\DOR DO ESTADO DA PAI~A!BA: F <H,:o s<1bcr que o Poder Legis lativ o decreta e cu .sancioníl H segui nte Lt' i;
+O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-Art . .1º Fica e ri ado o Munic:ipio de CaLurité . clcsmembrad o do Munidpjo de Boqueirão , tendo po r sede o povoado de igual nomc ,ele vado a categoria de cidade.
+**Art. 1º** - Fica criado o Município de
 
-Par&grafo Únjeo - Os limites do Município de Catu ri t~ são os segujntes:
+Caturité, desmembrado do Município de Boqueirão, tendo por sede o povoado de igual nome, elevado à categoria de cidade.
 
-T - Ao Norte : com o Município de Campina Grande,ini cn- a ndo n a ponta Leste da Serra do Monte nas coordenada s 9185,4 KMN e 817,4 KME , dai vai por uma linha reta at~ o cruzamento da rodovia Boqueirão/ Volta com o Rio são Pedro , segue por este rio a jusante at~ sua foz no Rio Bodocong6 .
+Parágrafo Único - Os limites do Município de
 
-II - Ao Leste : com o Municipio de Queimadas, com in i - cio na foz do Rio sio Pedro no Rio Bodoeong6 , segue por este rio à jusante até seu cruzamento com a rodovia do Umbuzeiro Preto n o lugar Malhadinha .
+Caturité são os seguintes:
 
-III - Ao Sul : com o Distrjto de Darra de Santana ; jn i ci ando no c ruzamento do Rjo Bodocong6 , segue por este rio ~ jusante at~ seu cruzamento com a rodovia do Umbuzeiro P r eto no lu gar Ma .Lhadi nh a .
+- Ao Norte :com o Município de Campina Grande, inicnando na ponta Leste da Serra do Monte nas coordenadas 9185,4 KMN e 817,4 KME, daí vai por uma linha reta até o cruzamento da rodovia Boqueirão/Volta com o Rio São Pedro, segue por este rio à jusante até sua foz no Rio Bodocongó.
 
-~- .
+II - Ao Leste : com o Município de Queimadas, com iní - cio na foz do Rio São Pedro no Rio Bodocongó, segue por este rio à jusante até seu cruzamento com a rodovia do Umbuzeiro Preto no lugar Malhadinha.
 
-e· -. .. \_\_\_ .. .. ,\_ ....\_\_ ..... . ... - ·--- - • • • ~ 1 ...
+III - Ao Sul : com o Distrito de Barra de Santana; inici ando no cruzamento do Rio Bodocongó, segue por este rio à jusante até seu cruzamento com a rodovia do Umbuzeiro Preto no lugar Ma lhadinha.
 
-os 05 .:-r. v~ · - ---
+05 05 94
 
-o , inic iand o no
+Vilena.
 
-IV - A Oest e : com o Mun icipi o de Roq ueiri linh a reta até o cruz a Pico d a Ser r a do l.atu rité daí vai por uma as com o Riac ho da Harna ment a da rodo via PB-1 48 Boqu eirão /Que imad at~ sua nasc entn , ai vai da , segu e por este riac ho à mon tante Serr a do Mo nte nas coor - por uma linh a reta a té a pont a Lest e da dena das 9185 , 4 KMN e 817 , 4 KME .
+IV - A Oeste : com o Município de Boqueirão, iniciando no Pico da Serra do Caturité daí vai por uma linha reta até o cruza mento da rodovia PB-148 Boqueirão/Queimadas com o Riacho da Rama da, segue por este riacho à montante até sua nascente, aí vai por uma linha reta até a ponta Lesto da Serra do Monte nas coordenadas 9185,4 KMN e 817,4 KME.
 
-fica Art . 22 - O Mun icíp i o de Catu rilé i nteg r ado à Com arca de Boqu eirão .
+**Art. 2º** - O Município de Caturité , fica integrado à Comarca de Boqueirão.
 
-dar-se - á Ar t . 32 - A ins ta laç? o do Mun icí p i o ,V) ce - Pref eito e Ve rea- em 1!! de Jane i r o, com a poss e do Pref eito ~nco com os dem ais muni - dore s , elei tos e m ple i to dire to e s i mult r.i.pi os do Pa f s.
+**Art. 3º** - A instalação do Município dar-se-á em 1º de Janeiro, com a posse do Prefeito, Vice-Prefeito e Vereadores, eleitos em pleito direto e simultâneo com os demais municípios do País.
 
-Esta Lei entr a e m vigo r na data de Art . 42 -
+**Art. 4º** - Esta Lei entra em vigor na data de sua publicação.
 
-sua publ i caç?. o .
+**Art. 5º** Revogam-se as Disposições em contrário.
 
-contr~ - Art . 5P Revo gam- se as Dlsposiç~cs cm
+PALÁCIO DO GOVERNO DO ESTADO DA PARAIBA, em João Pessoa, em 29 de abril de 1994; 106º da Proclamação da República.
 
-r io.
+CLERO DE A pol
 
-, em João PALÁC:IO DO GOVERNO DO ESTADO DA PARAIB/l. Proclamaç~o da RcpÚ bli - Pess oa , cm 29 de abri l de 1994 ; 1 062 da ca .
+GOVERNADOR

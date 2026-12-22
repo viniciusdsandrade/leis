@@ -13,38 +13,40 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 9.839, de 06 de julho de 2012
 
-Cel1ifico, p3ia os d ev id o,~ fins . Q'J 2 0:, t" LE I foi p u b lica da !.,,, r:. () ~ .
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-\* ~\_!',. O ' N°7%\_~~~~;;C:~~ 1 '"1, ·, 1 "
+Certifico, para os devidos fins, que esta LEl foi publicada no DOE. Nosa Da12 08 1 07/2012 era nicia Sá Gerência Executiva de Registro de Atos o Legislação da Casa Civil do Governador 5
 
-&I ESTADO DA PA RAíBA Gerênciéj Exe Ct: tiva de R~ Ç I5 liO Cc. ,\t tl:: c Le oislaçflo dil Casa Ci vi l do Go·:orr. ::dnf
+ESTADO DA PARAÍBA
 
-LEI N° 9,839 , DE OG DE J ULHO DE 2012 AUTORIA : DEPUTADO CAIO ROBERTO
+LEI N° 06 DE JULHO DE 2012
 
-I nstitui campanha permanente de o.-icntar futura s mães sobre a imp ortância da ingestão da vitam in a úcido fólico antes da concepção, prc"cnindo a anenccfalia,
+AUTORIA: DEPUTADO CAIO ROBERTO
+
+Institui campanha permanente de orientar futuras mães sobre a importância da ingestão da vitamina ácido fólico antes da concepção, prevenindo a anencefalia.
 
 O GOVERNADOR DO ESTADO DA PARAÍBA:
 
-Faço sabel' que o Podcr Lcgislativo d ec rcta e Cll sanciono a seguinte Lei :
+Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-Art, ]" Fica insli tuída a campanha permanente de orient ar futuras mã es so bre a illlport nl1cia da in gestão da vita mina ác ido l'ó lico antes da co nce pção , prevenin do n 8nencefali a, vo ltada para futuras 1Il ~es.
+**Art. 1°** Fica instituída a campanha permanente de orientar futuras mães sobre a importância da ingestão da vitamina ácido fólico antes da concepção, prevenindo a anencefalia, voltada para futuras mães.
 
-Art 2" A ca mpa nh a terá por fina lid ade prestar in for mações no senti do de orienta r .IS futuras mãcs ela importânci a da inges tão ela vitami na ác ido fó lico 2,3 i11cses antcs eI:1 conccpção, podendo preve nir em 70% (setcnta po r cc nto) o ri sco ele abo rt o espontâneo causado gera lmen te po r anencefa lia.
+**Art. 2º** A campanha terá por finalidade prestar informações no sentido de orientar as futuras mães da importância da ingestão da vitamina ácido fólico 2,3 meses antes da concepção, podendo prevenir em 70% (setenta por cento) o risco de aborto espontâneo causado geralmente por anencefalia.
 
-A rt. 3° Fica o Podcr Executivo autor izado a J:irmar co nven lo com instituições, para que seja elaborada cam panh a p ublicitária el e d ivul gação c esc larec imentos à popu lação, bem como sua pre venção.
+**Art. 3°** Fica o Poder Executivo autorizado a firmar convênio com instituições, para que seja elaborada campanha publicitária de divulgação e esclarecimentos à população, bem como sua prevenção.
 
-A .'t, 4" As des pesas deco rrentes da presente Le i co rre rã o por co nta de verbas pI'óp riu s, co ns ignadas c m o rça mento , suplementadas quand o necessárias.
+**Art. 4°** As despesas decorrentes da presente Lei correrão por conta de verbas próprias, consignadas em orçamento, suplementadas quando necessárias.
 
-,
+ESTADO DA PARAÍBA
 
-.\_ ~~ o oh ~ ~ ESTADO DA PARAíBA
+**Art. 5°** Esta Lei entra em vigor na data de sua publicação.
 
-**Art. 5°** Es ta Lei en tra em v igor na data de sua pub licação .
+**Art. 6º** Revogam-se as disposições em contrário.
 
-A loL 6" Revogalll-se as dispos ições em contrário.
+PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 06 de , de 2012; 124° da Proclamação da República.
 
-PALÁCIO DO GOVERNO DO ESTADO DA
+com
 
-\~ ~I f PA RAjBA, em João Pessoa, 06 de j u l h o , de 20 12; 124 0 da
+RICARDO VITIRA COUTINHO tin
 
-p,",'om,," TZ~ lUCARno VIE IRA COUTINHO Govel"llad o. o
+Governador

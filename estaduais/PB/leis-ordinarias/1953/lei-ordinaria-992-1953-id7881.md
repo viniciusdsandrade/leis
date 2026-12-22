@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 992, de 17 de dezembro de 1953
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 GOVS:RNO OA PARAIBA
 
 LEI N. 992, de 17 de dezembro de 1953

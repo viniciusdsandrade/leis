@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 7.909, de 27 de dezembro de 2005
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 fSUBLICADO ~JO· DIARIO OFICIAL -.. NEST.fi. DllTA
 
 ~../ .J~ / ·º-~--

@@ -13,9 +13,11 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.858, de 30 de junho de 2009
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 C ~r\ !lara os d evIdos TIIl., ... j
 
-LEI pul)l,c,,1a no DOE, neste Da ta
+LEI pul)l,c,,1a no DOE, neste Data
 
 LEI N° 8.858 ,DE 30 DE JUNHO DE "é"c';·a Executiva de Registro de Atos e AUTORIA: DEPUTADO RANIERY PAULlNO ['-:1''>' ,(::in ri .. CA!'õ8 Civil de Gnvenlador
 
@@ -23,13 +25,13 @@ Dispõe sobre a vedação ao fornecimento de cupom fiscal apenas em papel termos
 
 O GOVERNADOR DO ESTADO DA PARAÍBA:
 
-Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei : ,
+Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei: ,
 
-**Art. 10** E vedado o fornecimento de cupom fiscal em única via de papel termossensivel para bens durávei s que contenham componentes eletrônicos. , Parágrafo Unico - Os estabelecimentos que possuem Impressora fiscal co m tecnológica ternlOssensível podem fornecê-lo, desde que acompanhado de cópia xerográfica, cujo ônus não se rá em nenhuma forma do consumidor.
+**Art. 10** E vedado o fornecimento de cupom fiscal em única via de papel termossensivel para bens duráveis que contenham componentes eletrônicos. , Parágrafo Unico - Os estabelecimentos que possuem Impressora fiscal com tecnológica ternlOssensível podem fornecê-lo, desde que acompanhado de cópia xerográfica, cujo ônus não será em nenhuma forma do consumidor.
 
-**Art. 2** 0 Em caso de de scumprimento do artigo anterior, será devida a aplicação de multa, em tàvor do consumidor, à razão de 10% (dez por cento) do valor do bem adquirido, a ser deduz ida no ato da compra.
+**Art. 20** Em caso de descumprimento do artigo anterior, será devida a aplicação de multa, em tàvor do consumidor, à razão de 10% (dez por cento) do valor do bem adquirido, a ser deduzida no ato da compra.
 
-**Art. 3** 0 As infrações das normas de defesas do consumidor previstas nesta le i ficam sujeitas às sa nções administrativas di spostas no artigo 56 do Cód igo de Defesa do Consumidor - Lei Federal nO8.078 de 1990.
+**Art. 30** As infrações das normas de defesas do consumidor previstas nesta lei ficam sujeitas às sanções administrativas dispostas no artigo 56 do Código de Defesa do Consumidor- Lei Federal nO8.078 de 1990.
 
 Ar!. 4° Esta Lei entra em vigor dentro de 60 (sessenta) dias a contar de sua publicação.
 

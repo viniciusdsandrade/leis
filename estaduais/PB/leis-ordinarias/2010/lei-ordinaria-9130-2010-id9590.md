@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 9.130, de 27 de maio de 2010
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 LEIN° 9.130 • ,DE 27 DE AUTORIA: DEPUTADO ASSIS QUINTANS MAIO DE 2010
 
 Cria o Programa de Conservação e Uso Racional da Água nas Edificações Públicas da Paraíba, conforme especifica e adota outras providências.

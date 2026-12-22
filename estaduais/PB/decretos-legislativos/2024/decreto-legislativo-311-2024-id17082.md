@@ -13,6 +13,8 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 311, de 05 de setembro de 2024
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 Certifico, par» w dw idos fiw , que este DOCUMENTO ío ifâ lic sd » »o DOE, NesU D»t» 0<o L Q°i lâGort
 
 Gerência Executiva de Registro de Atos c Lefisbcie da C»s» Civil do Governador ASSEMBLÉIA LEGISLATIVA Q je P ü b U C A q A o DOESTADODAPARAÍBA CASA DE EPITÁCIO PESSOA GABINETE DA PRESIDÊNCIA

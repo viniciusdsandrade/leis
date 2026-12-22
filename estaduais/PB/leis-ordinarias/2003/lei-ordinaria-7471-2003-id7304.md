@@ -13,24 +13,26 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 7.471, de 21 de novembro de 2003
 
-PUBLICADO DIÁRIO OFICIAL NESTA DATA
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Em.4fl./ )J l ô3 GABINETE CIVIL DO OOVERNAOOR
+PUBLICADO DIÁRIO OFICIAL NESTA DATA Em 29/11 103 GABINETE CIVIL DO GOVERNADOR
 
 ESTADO DA PARAÍBA
 
-LEIN." 7.471 , DE 21 DE NOVEMBRO DE 2003
+LEI N.º 7.471 . DE 21 DE NOVEMBRO DE 2003
 
-Reconhece de Utilidade Pública Igreja Balista em Bessa mar (Missão Internacional Vida).
+Reconhece de Utilidade Pública Igreja Batista em Bessamar (Missão Internacional Vida).
 
-O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei;
+O GOVERNADOR DO ESTADO DA PARAÍBA:
 
-Art. 1• - Fica reconhecida de Utílidade Pública a Igreja Batista em Bessomor (Missão Internacional Vida), com sede e foro neste Municipio, entidade de caráter privado e sem fins lucrativos.
+Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei;
 
-Art. 2" - Esta Lei entrará em vigor na data de sua publicação.
+**Art. 1º** - Fica reconhecida de Utilidade Pública a Igreja Batista em Bessamar (Missão Internacional Vida), com sede e foro neste Município, entidade de caráter privado e sem fins lucrativos.
 
-Art. 3" - Revogam-se as disposições em contrário.
+**Art. 2°** - Esta Lei entrará em vigor na data de sua publicação.
 
-J PALÁCIO DO GOVERNO DO ESTADO D~·-P~~AÍBA. em João Pessoa. 21 de novembro de 2003; 115" da Proclam<fção 7úbli~;
+**Art. 3°** - Revogam-se as disposições em contrário.
 
-~H~"ttMP Governador
+PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 21 de novembro de 2003; 115º da Proclamação da República
+
+CÁSSIO CUNHA TIMÀ Governador

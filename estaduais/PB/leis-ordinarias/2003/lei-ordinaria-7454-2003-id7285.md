@@ -13,24 +13,26 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 7.454, de 07 de novembro de 2003
 
-PUBLICADO DIÁRIO OFICIAL NESTA DATA
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Em, Ô 91.4{/flNAOOR 0;5 '.lA!!lNETE C!Vll 00 · ESTADO DA PARAÍBA
+PUBLICADO DIÁRIO OFICIAL NESTA DATA m, O9LA10 ¡ABINCTE CIVIL DO GOVEFINAUDI
 
-LEI N.0 7 .454 , DE 07 DE NOVEMBRO DE 2003
+ESTADO DA PARAÍBA
+
+LEI N. 7.454 • DE 07 DE NOVEMBRO DE 2003
 
 Denomina de SEVERINO CANUTO DE OLIVEIRA a sede do Escritório da EMATER, localizada na cidade de Patos, neste Estado.
 
 O GOVERNADOR DO ESTADO DA PARAÍBA:
 
-Faço saber que o Poder Legislativo decreto e eu sanciono o seguinte Lei;·
+Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei;
 
-**Art. 1º** - Rco denominada de SEVERINO CANUTO DE OLIVEIRA o sede do Escritório do EMATER. localizada no cidade de Patos, neste Estado.
+**Art. 1°** - Fica denominado de SEVERINO CANUTO DE OLIVEIRA a sede do Escritório da EMATER, localizada na cidade de Patos, neste Estado.
 
-Ar!. 2" - Esta Lei entra em vigor no doto de suo publicação.
+**Art. 2°** - Esta Lei entra em vigor na data de sua publicação.
 
-Art. 3" - Revogam-se os disposições em conlrório.
+**Art. 3°** - Revogam-se as disposições em contrário.
 
-PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em Joõo Pessoa. 01 de novembro de 2003; 114° do ProylamJãº(5' )p,blico.
+PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 07 de novembro de 2003; 114° da Proclamação da República.
 
-\.. CÁSSIÔ<alNHU~ Governador
+CÁSSIO CUNHA LIMA O Governador

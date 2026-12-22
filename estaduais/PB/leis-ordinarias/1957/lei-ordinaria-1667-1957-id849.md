@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 1.667, de 14 de março de 1957
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 GlOV~RNO DA PARAfsA
 
 LEI N.1.667 de 14 de Março de 19 57

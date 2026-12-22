@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 6.490, de 03 de junho de 1997
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 LEI N.0 6.~90 , DE 03 \* ESTADO DA PARAíBA
 
 DE JUNHO DE 1997

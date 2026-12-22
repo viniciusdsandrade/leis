@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 7.161, de 29 de agosto de 2002
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 LEI N.º 7. lõl , DE 29 DE AGOSTO DE 2002
 
 Autoriza o Poder Executivo a receber Dação do Governo Japonês, através do Banco Internacional para Reconstrução e Desenvolvimento - BIRD.

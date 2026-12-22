@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 77, de 01 de junho de 2007
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 Certifico, para os devidos flns. que
 
 LEI COMPLEMENTAR foi publicada no ~ DOE. nesta Data -12ª-. L.,,.Q~lJll- .~ .. Gerência Exec~;;~'d;7\Tci;'; Uigislação da Casa Civil d') G::::vernaoor -

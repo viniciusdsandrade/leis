@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.882, de 25 de agosto de 2009
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 r erlif!CO para os deV•·dot··• h!i!> · aue esta I El foi publicada no DOE. nesta Data - ~ ,.,q ~C!.ff...J ...~.;: ,. ~2L \. u Ç~ -".~\-.-...- . - -- · Gerência Executiva da Registro de At~~re Leqtstacao da Casa Civil do Governa
 
 ESTADO DA PARAIBA

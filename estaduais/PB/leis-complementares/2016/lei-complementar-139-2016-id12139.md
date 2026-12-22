@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 139, de 09 de maio de 2016
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 LEI COMPLEMENTAR N° 1)0 AUTORIA: PODER JUDICIÁRIO \* ESTADO DA PARAÍBA
 
 DE CC) DE 1l\OAE DE 2016.

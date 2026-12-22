@@ -13,24 +13,26 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.732, de 11 de maio de 1993
 
-lt GOVERNO DA PARAÍ BA
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
+lt GOVERNO DA PARAÍBA
 
 LEI N.º 5, 732 , de 11 de maio de 1993
 
-Altera dispos itivo da Lei nQ 5.699, de 29 de dezemb ro de 1992 e dá outras pro vidênc ias.
+Altera dispositivo da Lei nQ 5.699, de 29 de dezembro de 1992 e dá outras pro vidências.
 
-O GOVER NADOR DO ESTAD O DA PARAÍ BA: Faço saber que o Poder Legislativo decreta e eu sanc10no a seguinte Lei:
+O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanc10no a seguinte Lei:
 
-Art. lQ - O art. 9Q da Lei nQ 5.699, de 29 de dezembro de 1992, passa a vigora r com a seguin te redaçã o.
+Art. lQ - O art. 9Q da Lei nQ 5.699, de 29 de dezembro de 1992, passa a vigorar com a seguinte redação.
 
-"Art. 9Q - Em cumprim ento ao dispos to no art. 24, §§ 3Q e 4Q, da Lei de Diretr izes Orçam entária s - LDO - nQ 5.631, de 17 de julho de 1992, a Lei Orçam entária para o exercí cio de 1993, será atualiz ada median te a aplicaç ão da Unidad e de Referê ncia Or- çament ária - URO, incide nte sobre os recurso s ordiná rios (Fontes 00 e 01), devend o ser utiliza da para cobert ura de crédito s suplementar es no limite fixado no art. 7Q, inciso I, desta Lei".
+"Art. 9Q - Em cumprimento ao disposto no art. 24, §§ 3Q e 4Q, da Lei de Diretrizes Orçamentárias - LDO - nQ 5.631, de 17 de julho de 1992, a Lei Orçamentária para o exercício de 1993, será atualiz ada median te a aplicaç ão da Unidad e de Referê ncia Orçament ária - URO, incide nte sobre os recurso s ordiná rios (Fontes 00 e 01), devendo ser utilizada para cobertura de créditos suplementares no limite fixado no art. 7Q, inciso I, desta Lei".
 
-Art. 2Q - Esta Lei entra em vigor na data de sua publicaçã o.
+Art. 2Q - Esta Lei entra em vigor na data de sua publicação.
 
-Art. 3Q - Revoga m-se as dispos ições em contrá rio.
+Art. 3Q - Revogam-se as disposições em contrário.
 
-PALÃCIO DO GOVERNO DO ESTADO DA PARA!BA, em João Pes soa, 11 de maio de 1993; 105Q da Proclam ação da Repúbl ica.
+PALÃCIO DO GOVERNO DO ESTADO DA PARA!BA, em João Pes soa, 11 de maio de 1993; 105Q da Proclamação da República.
 
 RLLDO e NHA LI GOVE NADOR
 
-() D. OFICIA L t1UtiI\_ •r ''f ·! i N ~\TA e \_,;;i ( < 7,3 ~) , . / !9\_ ll , 10 GO VE R. NA OO
+() D. OFICIAL t1UtiI\_•r ''f·!i N ~\TA e \_,;;i ( < 7,3 ~) , . / !9\_ ll ,10 GOVER.NAOO

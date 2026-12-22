@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.027, de 13 de junho de 2006
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 f't:· lf'"!"t"i NO OIARIO OFICIAL ..... \ N\T~
 
 fM' j,5.1 ,ó'. .... / ..1J-6- c; 1;;~~~ c1vi1 ·do Goornador

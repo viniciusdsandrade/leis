@@ -13,9 +13,14 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 7.356, de 01 de julho de 2003
 
-ESTADO DA PARAÍBA
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI Nº 7 .356 , DE 01 DE JULHO DE 2003
+PUBLICADO DIÁRIO OFICIAL NESTA DATA
+
+| 7 | 10 3 |
+|---|---|
+| ESTADO DA PARAÍBA | GABINETE CIVIL DO GOVERNADOR |
+| LEI N° 7.356 , DE 01 DE JULHO DE 2003 |  |
 
 Concede Título de Cidadania Paraibana ao Capitão de Fragata Kléber Pessek, e dá outras providências.
 
@@ -23,12 +28,12 @@ O GOVERNADOR DO ESTADO DA PARAÍBA:
 
 Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei;
 
-**Art. 1º** - Fica concedido o Titulo de Cidadania Paraibano ao Capitão de Fragata KJéber Pessek.
+**Art. 1º** - Fica concedido o Título de Cidadania Paraibano ao Capitão de Fragata Kléber Pessek.
 
-**Art. 2°** ·Esta Lei entrará em vigor na data de sua publicação.
+**Art. 2°** - Esta Lei entrará em vigor na data de sua publicação.
 
 **Art. 3°** - Revogam-se as disposições em contrário.
 
-PALÁCIO DO GOVERNO DO ESTADÇI DA PARAÍBA. em João Pessoa, 01 de Julho de 2003; 114º da Proclamara dJp(blica )
+PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 01 3 Julho de 2003; 114º da Proclamação da República
 
-\\_C1ts~wwÃl:1NrAlç;i Governador
+CÁSSIO CUNHA LIMA Governador

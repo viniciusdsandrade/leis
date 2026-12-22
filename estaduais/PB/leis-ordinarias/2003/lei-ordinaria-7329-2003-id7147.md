@@ -13,20 +13,26 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 7.329, de 24 de abril de 2003
 
-PUBLICADO D!ÁB!O OFICIAL Pl~lA A'1" OB Em r!;L):J/ lt:'-o"/==:;:;:- GABitlETE ClVIL DO oovERNA!lQJ\ ESTADO DA PARAÍBA
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEINº 7.329 , DE 24 DE ABRIL DE 2003
+PUBLICADO DIÁRIO OFICIAL NESTA DATA 25/04/03 Em, GABINETE CIVIL DO GOVERNADOR
+
+ESTADO DA PARAÍBA
+
+LEI N° 7.329 , DE 24 DE ABRIL DE 2003
 
 Inclui no Calendário Turístico do Estado o Carnaval Fora de Época da cidade de Caturité (MICATU).
 
-O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei;
+O GOVERNADOR DO ESTADO DA PARAÍBA:
 
-**Art. 1º** - Fica incluldo no Calendário Turístico do Estado da Paralba o "Carnaval Fora de Época da cidade de Caturité (MICATU)". que se realiza, anualmente, no mês de maio.
+Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei;
+
+**Art. 1°** - Fica incluído no Calendário Turístico do Estado da Paraíba o "Carnaval Fora de Época da cidade de Caturité (MICATU)", que se realiza, anualmente, no mês de maio.
 
 **Art. 2°** - Esta Lei entra em vigor na data de sua publicação.
 
-**Art. 3º** - Revogam-se as disposições em contrário.
+**Art. 3°** - Revogam-se as disposições em contrário.
 
-(jª J PALÁCIO DO GOVERNO DO ESTADO DA PARAISA, em João Pessoa, 24 de abril de 2003; 114°da Proclamação da
+PALÁCIO DO GOVERNO DO ESTADO DA PARAIBA, em João Pessoa, 24 de abril de 2003; 114° da Proclamação da República
 
-\ CÁSS~ eu~Hli~ Governador
+CÁSSIO CUNHA TIMA Governador

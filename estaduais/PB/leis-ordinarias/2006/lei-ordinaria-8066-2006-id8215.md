@@ -13,24 +13,24 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.066, de 05 de julho de 2006
 
-PUBLICADO NO OIARIO OAC\Al NESTA DATA :t... . . . L....---I ....d Gov.l er EM··.....ll. Cas a Ctvl 1 o ..a6-d na or
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-ESTADO DA P ARA.ÍBA
+LEI N° 8.066 , DE 05 DE JULHO
 
-LEI N° s .o66 ,DE 05 DE JULHO DE 2006
+Declara de Utilidade Pública a ACOBECAB - Associação Comunitária Beneficente de Caldas Brandão e dá outras providências.
 
-Declara de Utilidade Pública a ACOBECAB Associaçio Comunitária Beneficente de Caldas Brandlo e dá outras providências.
-
-O GOVERNADOR DO ESTADO DA PKRAÍBAJ:
+O GOVERNADOR DO ESTADO DA PARAÍBA:
 
 Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 1°** Fica declarada de Utilidade Pública a ACOBECAB AssociaçAo Comunitária Beneficente de Caldas Brandlo, com sede e foro no Município de Caldas Brandão, neste Estado.
+**Art. 1°** Fica declarada de Utilidade Pública a ACOBECAB Associação Comunitária Beneficente de Caldas Brandão, com sede e foro no Município de Caldas Brandão, neste Estado.
 
-**Art. 2°** Esta Lei entra em vigor na data de sua publicação.
+**Art. 2º** Esta Lei entra em vigor na data de sua publicação.
 
-**Art. 3°** Revogam-se as disposições em contrário.
+**Art. 3º** Revogam-se as disposições em contrário.
 
-, PALÁCIO DO GOVERNO DO ESTADO DA PARAmA, em João Pessoa, 05 de j ulho de 2006; 118° da Proclamação da República.
+PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 05 julho de 2006; 118º da Proclamação da República.
 
-() Governador
+CÁSSIO CUNHA LIMA Governador
+
+PUBLICADO NO DIÁRIO OFICIAL NESTA DATA EM: 6. Casa Civil do Governador DE 2006

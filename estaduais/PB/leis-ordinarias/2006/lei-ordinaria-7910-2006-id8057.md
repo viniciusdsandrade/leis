@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 7.910, de 04 de janeiro de 2006
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 PUBLICADO NO DIARIO OFICIAL NESTA DATA
 
 5.,.. . J. . . . .../ EM: ..... ..1 .. .Q.é\_\_

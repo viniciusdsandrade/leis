@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 9.421, de 12 de julho de 2011
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 LEI N° 9.421 ,DE 12 DE julho DE 2011 AVTORIA: DEPUTADO Dr. ANÍBAL
 
 Dispõe sobre a obrigatoriedade dos hotéis, restaurantes, bares e similares, localizados uo âmbito do Estado da Paraíba, de disponibilizarem dispensador de álcool gel sanitizante aos seus usuários.

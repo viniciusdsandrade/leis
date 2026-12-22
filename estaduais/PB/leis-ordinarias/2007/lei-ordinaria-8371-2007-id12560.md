@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.371, de 09 de novembro de 2007
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 í. 'rtlfico. para os devidos fins. que esta L::: I foi publicada no DOE. nesta Data .Lo I .H Irit Gerên c'3 Executiva de Registro de Atos e Leg.slação da Ca:x: Civil do Govemador
 
 ESTADO DA PARAíBA

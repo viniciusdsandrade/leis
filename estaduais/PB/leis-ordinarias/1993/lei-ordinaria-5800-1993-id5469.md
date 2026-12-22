@@ -13,22 +13,28 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.800, de 24 de setembro de 1993
 
-- GOVERNO DA PARA ÍBA
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI N. 0 5.800 , de 24 de setemb ro de 19 93
+LEI N.° 5.800 , de 24 de setembro de 19 93
 
-Recon hece de Utilid ade Públic a a Cruzad a da Salvaç ão, com sede na cidade de Joaõ Pessoa -PB.
+Reconhece de Utilidade Pública a Cruzada da Salvação, ca cidada ela Pessoa pesede
 
-O GOVERNADOR DO ESTAD O DA PARA ÍBA: Faço saber que o Poder Legislativo decreta e eu sanc10no a seguin te Lei:
+O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-Art. lQ - Fica reconh ecida de utilid ade públic a a Cruzad a da Salvaç ão, entida de esta com sede à rua Duque de Caxia s, Edf. 5 de agosto , 4Q andar sala, 407 - centro João Pesso a.
+**Art. 1º** - Fica reconhecida de utilidade pública Cruzada da Salvação, entidade esta com sede à rua Duque de Caxias, Edf. 5 de agosto, 4º andar sala, 407 - centro João Pessoa.
 
-**Art. 20** - Esta Lei entra em vigor na data de sua pu blicaç ão.
+**Art. 2º** - Esta Lei entra em vigor na data de sua pu blicação.
 
-**Art. 30** - Revog am-se as dispo sições em contr ário.
+**Art. 3º** - Revogam-se as disposições em contrário.
 
-PALÃCIO DO GOVERNO DO ESTADO DA PARA!BA, em João Pesso a,24 de setemb ro de 1993; 1050 da Procla mação da Repúb lica.
+PALÁCIO DO GOVERNO DO ESTADO DA PARAIBA, em João Pessoa, 24 setembro de 1993; 1058 da Proclamação da República.
 
-Carlo s Marqu es Dunga Secre tário da Justiç a, Cidad ania e Meio Ambie nte
+GOVERNADOR
 
-CAE/v ls
+Carlos Marques Dunga Secretário da Justiça, Cidadania e Meio Ambiente
+
+CAE/vls CAO NO D. OFICIAL
+
+25: 09 ' 993
+
+NADOR

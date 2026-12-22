@@ -13,22 +13,32 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 9.217, de 08 de setembro de 2010
 
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
+
 Certifico, para os devidos fins, que esta
 
-LEI foi publicada no DO r: ,
+LEI foi publicada no DOE,
 
-Nes~Jç-±~\_~:t~ \_ Gerência Ex&cutlva de I,egistro de AIos e LogisJação da Caso Civil do Gov ernador
+Nosta Data, 041.09/2010
 
-LEI W 9.217 ,DE 08 DE SETEMBRO DE 2010 AUTORIA: DEPUTADO NlV ALDO MANOEL
+Gerencia Executiva de Registro de Atos e" Legislação da Casa Civil do Governador
 
-Reconhece de Utilidade Pública o Programa de Conscientização Arqueológica - PROCA, localizado no Munidpio de Campina Grande, n e~te Estado.
+LEI N° 9.217 , DE 08 DE SETEMBRO DE 2010
 
-o GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanciono fi seguinte Lei;
+AUTORIA: DEPUTADO NIVALDO MANOEL
 
-**Art. 10** Fica reconhecido de Utilidade Pública o Programa de Conscientização Arqueológica - PROCA, localizado no Município de Campina Grande, neste Estado.
+Reconhece de Utilidade Pública o Programa de Conscientização Arqueológica - PROCA localizado no Município de Campina Grande neste Estado.
 
-**Art. 20** Esta lei entra em vigor na data de sua publicação .
+O GOVERNADOR DO ESTADO DA PARAÍBA:
 
-PARAÍBA, em João
+Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-Go 'mudor I
+**Art. 1°** Fica reconhecido de Utilidade Publica o Programa de Conscientização Arqueológica - PROCA, localizado no Município de Campina Grande, neste Estado.
+
+**Art. 2°** Esta lei entra em vigor na data de sua publicação.
+
+PALÁCIO DO GOVERNO DO ESTADO DA PARAIBA, em João Pessoa, 08 de setembro, de 2010 122, da Proclamação da Republica.
+
+JOSE TARGINO MARANTÃO
+
+copendos

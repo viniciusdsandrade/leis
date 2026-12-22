@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 6.989, de 06 de julho de 2001
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 LEIN.º 6.989 \* ESTADO DA PARAÍBA
 
 DE 06 DE JULHO DE 2001 '

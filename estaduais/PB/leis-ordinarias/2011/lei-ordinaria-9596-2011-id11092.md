@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 9.596, de 16 de dezembro de 2011
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 ' \_\_\_ I #"' para os devidos fins , oue e:::tn Certifico, 1
 
 L\_ i.::: , rO ! p ubiic adrJ. n c: r)·"" .

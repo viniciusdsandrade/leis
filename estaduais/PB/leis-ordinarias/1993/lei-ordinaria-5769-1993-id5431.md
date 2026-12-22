@@ -13,24 +13,24 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.769, de 12 de julho de 1993
 
-- GOVERNO DA PARAÍBA
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEIN. 0 5.769 , de 12 de julho de 19 93
+LEI N.° 5.769 , de 12 de julho de 19 93
 
-Reconhece de Utilidade Pública a Asso ciação Assistenc ial e Comunitár ia de Esperança , com sede e foro na cidade de Esperança , neste Estado e dá outras providênc ias.
+Reconhece de Utilidade Pública a Asso Reconhece ciação Assistencial e Comunitária de Esperança, com sede e foro na cidade de Esperança, neste Estado e dá outras providências.
 
-O GOVERNA DOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanc10no a seguinte Lt>i:
+O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-Art. lQ - Fica reconhecid a de utilidade pública a Associaçã o Assistenc ial e Comunitár ia de Esperança , com sede e foro na cidade de Esperança , no Estado da Paraíba.
+**Art. 1º** - Fica reconhecida de utilidade pública a Associação Assistencial e Comunitária de Esperança, com sede e foo na cidade de Esperança, no Estado da Paraíba.
 
-Art. 2Q - Esta Lei entrará em vigor na data de sua publicaçã o.
+**Art. 2º** - Esta Lei entrará em vigor na data de sua publicação.
 
-Art. 3Q - Revogam-s e as disposiçõ es em contrário .
+**Art. 3º** - Revogam-se as disposições em contrário.
 
-PALÃCIO DO GOVERNO DO ESTADO DA PARA!BA, em João Pessoa, 12 de julho de 1993; 105Q da Proclamaç ão da República .
+PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 12 de julho de 1993; 105º da Proclamação da República.
 
 Carlos Marques Dunga Secretário da Justiça, Cidadania e Meio Ambiente
 
-CAE/nvs
+CAE / nvs
 
-o 1- NADOJl . '~ c\_;OVEi\
+07 1 1093 17 O GOVERNADOR

@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.667, de 22 de dezembro de 1961
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 ~ JiIJt GOvlitRNO OA PARAISA
 
 LEI N. 2.667de 22 de DEZEMBRO de 1961

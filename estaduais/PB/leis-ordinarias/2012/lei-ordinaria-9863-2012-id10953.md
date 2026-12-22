@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 9.863, de 13 de julho de 2012
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 Certifico, para os devidos fins, QlIer~5~a
 
 LEI foi publicada no O,.;':::.. NBsta~. 1:t-.\ I Qf-\_L/ '.?::.o (2..- /'

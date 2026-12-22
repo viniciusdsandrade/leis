@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 6.471, de 20 de maio de 1997
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 LEI N.º 6.471 \* GOVERNO DO ESTADO DA PARAÍBA
 
 , DE 20 DE MAIO DE 1997

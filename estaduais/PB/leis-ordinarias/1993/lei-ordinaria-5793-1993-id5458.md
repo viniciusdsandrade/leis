@@ -13,60 +13,91 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.793, de 08 de setembro de 1993
 
-AS SE MB LÉ IA LE GIS
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI NO 5. 793 de 08' de sete mbr o de 199 3. • Cri a o Ins titu to de Est udo s Pol i tico s e SOc i.àis • Uli sse s Gui mar ães • e dá out ras pro - vid ênc ias .
+NADADO NO D. OFICIAL. ST: DATA
 
-TIVA DO ESTADO DA
+| 10 | 09/1993 |
+|---|---|
+| ESTADO DA PARAIBA | GALAUTE CIVE DO GOVERNADOR |
+| ASSEMBLÉIA LEGISLATIVA |  |
+| CASA DE EPITÁCIO PESSOA | sue |
 
-O PRESIDENTE DA ASSEMB~IA LEGISLA léia Leg isla tiva dec reta e eu, com PARAlBA: Faç o sab er que a Ass emb da Co nst itui ção do Est ado da Pa- bas e no par .ágr afo 70 do art . 65, irai ba, pro mul go a seg uin te lei :
+LEI Nº 5.793 de 08 de setembro de 1993.
 
-de Est udo s Pol ític os Art . 111 - Fic a cria do o Ins titu to foro na Cap ital do Esta do, e Soc iais •u1 isse s Gui mar ães ", com sed e e e fina nce ira, inc um bid o da exe cu- :órg ão com auto nom ia adm inis trat iva qui sa, con sul tor ia e coo per açã o ;,.ção de ativ ida des de ens ino , pes Ass emb léia Leg isla tiv a. :iéc nic a,o bse rva da a sup erv isão da
+Cria o Instituto de Estudos Políticos e soclats " Ulisses Guimarães" e dá outras providências.
 
-Pol ític os e Soc iais Art . 211 - O Ins titu to de Est udo s com a As- ~Ulisses Gui mar ães •, obj etiv a a inte gra ção da pop ula ção e atra vés de açõ es que vise m: ;sem blé ia Leg isla tiva , pre cip uam ent
+| O PRESIDENTE DA ASSEMBLÉIA LEGISLATIVA DO ESTADO | DA |
+|---|---|
+| PARAÍBA: Faço saber que a Assembléia Legislativa decreta e eu, | com |
+| base no parágrafo 7º do art. 65, da Constituição do Estado da | Pa- |
 
-pol ític os e soc iais ;
+iraiba, promulgo a seguinte lei:
 
-I - est uda r pro blem as e fenó men os ente ou tem po- II pro mov er cur sos , de car áte r per man en- men to ou rec icla gem de par lam '';rá rio, par a a form açã o, ape rfei çoa tar es; sso Nac ion al, Ass em-
+**Art. 1º** - Fica criado o Instituto de Estudos Políticos e Sociais "Ulisses Guimarães", com sede e foro na Capital do Estado, órgão com autonomia administrativa e financeira, incumbido da execu- ¡ção de atividades de ensino, pesquisa, consultoria e cooperação técnica, observada a supervisão da Assembléia Legislativa.
 
-III - man ter rela çõe s com o Con gre s ias Leg isla tiva s e cãm aras Mu nic ipa is, par a a con sec uçã o de seu blé obj etiv os; deb ate s sob re
+**Art. 2º** - O Instituto de Estudos Políticos e Sociais "Ulisses Guimarães", objetiva a integração da população com a Assembléia Legislativa, precipuamente através de ações que visem:
 
-IV - org ani zar cic los de estu dos e de tem as de sua áre a de atu açã o; Ass emb léia Le-
+I - estudar problemas e fenômenos políticos e sociais;
 
-V - ass ess ora r, qua ndo sol icit ado , a ra ou qua lqu er out ra Com issã o; gis lat iva , atra vés da Mes a Dir eto do Est ado da
+II - promover cursos, de caráter permanente ou tempo- "rário, para a formação, aperfeiçoamento ou reciclagem de parlamentares;
 
-VI - coo per ar com as
+III - manter relações com o Congresso Nacional, Assembléias Legislativas e Câmaras Municipais, para a consecução de seus objetivos;
 
-ii~
+IV - organizar ciclos de estudos e de debates sobre temas de sua área de atuação;
 
-AS SE MB LÉ IA LE GI SL AT IV A
+V - assessorar, quando solicitado, a Assembléia Legislativa, através da Mesa Diretora ou qualquer outra Comissão;
 
-ent o sua s com pet ênc ias e no apr imo ram ·,,,l ,'ara iba, no des env olv ime nto de s. ~:;.seµs tra bal hos ins titu cio nai ibu i- Par ágr afo Oni co - Par a o des emp enh o de sua s atr udo s Po líti cos e So cia is • ULI SSE S ··çõ es pod erá o Ins titu to de Est ida des ou con tra tos com órg ãos ou ent ,'c;q~s· cel ebr ar con vên ios fis ica s ou jur idi cas . '.:p úbl ica s ou pri vad as, pes soa s ção do Ins titu to: Ar t. 30 - São Órg ãos da adm ini stra
+VI - cooperar com as Câmaras Municipais do Estado da
 
-I - o Con selh o Cur ado r;
+Pres
 
-II a Dir eto ria Exe cut iva ;
+Paraíba, no desenvolvimento de suas competências e no aprimoramento ide seus trabalhos institucionais.
 
-órg ão máx imo do Ins titu - S lO - o Con selh o Cur ado r ê o de ca de tra bal ho e de seu pla no to, a que m inc um be def ini r a po liti o- '~f' . - çao pro gra .. • ma tica , sen do com pos ta por dez (10 ) mem bro s, esc ,ex ecu dos em blê ia Le gis lat iva e ref ere nda i'~·,'
+Parágrafo Único - Para o desempenho de suas atribuições poderá o Instituto de Estudos Políticos e Sociais \* ULISSES ¡GUIMARÃES" celebrar convênios ou contratos com órgãos ou entidades ¿públicas ou privadas, pessoas físicas ou jurídicas.
 
-'lhi dos pel a Mes a Dir eto ra da Ass ma is s por "(?e lo ple nár io, com man dat o de doi s (02 ) ano s, ren ová vei riam ent e pel o men os uma vez por <02 ano s, dev end o reu nir -se ord ina . .me s; o órg ão exe cut or das S 20 - A Dir eto ria Exe cut iva ê uin - es e me did as do Con selh o Cu rad or,s end o com pos to pel os seg dec isõ ',te s mem bro s; o Cu ra- I - Pre sid ent e, que ser á o mes mo do Con selh dor ; II Vic e-P res ide nte ; do Con selh o Cur ado r; III Sec ret ári o, que ser á o mes mo
+**Art. 3º** - são órgãos da administração do Instituto:
 
-IV 20 Sec ret ári o;
+I - o Conselho Curador;
 
-V Tes our eir o;
+II - a Diretoria Executiva;
 
-VI 20 Tes our eir o
+$ 18 - 0 Conselho Curador é o órgão máximo do Instituto, a quem incumbe definir a política de trabalho e de seu plano de execução programática, sendo composta por dez (10) membros, escolhidos pela Mesa Diretora da Assembléia Legislativa e referendados pelo plenário, com mandato de dois 102) anos, renováveis por mais 102 anos, devendo reunir-se ordinariamente pelo menos uma vez por mês;
 
-s da Mes a Di- § Jo - ved ada a par tic ipa ção de mem bro ~ açã o em qua lqu er órg ão da Ad min istr ret ora da Ass em blé ia Le gis lat iva do Ins titu to.
+S 28 - A Diretoria Executiva é o órgão executor das decisões e medidas do Conselho Curador, sendo composto pelos seguin- "tes membros;
 
-i9
+I- Presidente, que será o mesmo do Conselho cura- :dox;
 
-ESfAOO DA PARAIBA ASS EM BLÉ IA LEG ISL ATI VA CASA DE EPITÃCIO PESSOA titu to a ser Art . 40 - O Reg ulam ento Inte rno do Ins ipli nar á às suas pró pria s com~ fÍ[e1 abor ado pelo Con selh o Cur ador , disc seus ógão s, além de def inir to- 'j)e tênc ias, da Dir etor ia Exe cuti va e ;r. " . aniz acio nal. ',,da a sua estr utu ra adm inis trat iva e org leg isla ti- S 10 - Anu alme nte, ante s do find o o perí odo con tas à apre ciaç ão da Mes a vo, o Con selh o Cura dor subm eter á suas ,<'.
+II - Vice-Presidente;
 
-,~~~retora da Ass emb léia Leg isla tiva . va sera o apre - S 20 - As con tas da Dir etor ia Exe cuti ame nte uma vez por bim estr e e ,cia das pelo Con selh o Cur ador , ordi nari r nec essá rio. ·ext raor dina riam ente sem pre que ente nde de trin ta (30) S 30 - O Con selh o Cura dor tem o praz o fl'!'j.~.Las para elab orar o Reg imen to Inte rno do Ins titu to.
+III - Secretário, que será o mesmo do Conselho Curador;
 
-asse ssor ia téc- Art . 50 - A Fun daçã o terá um quad ro de e, 02 asse ssor es técn icos e 02 nica con stan te de 01 chef e de gab inet e salá rios sem elha ntes a seus asse ssor es de gab inet e com refe rênc ias ,con gêne res na Ass emb léia Leg isla tiva .
+IV - 2º Secretário;
 
-da Ass emb léia Art . 60 - Con star á sem pre do orça men to obra men to em prog ram a,em fa- ,Leg isla tiva dota ção esp ecif ica com desd e Soc iais "Ul isse s Guil narã es•. vor do Ins titu to de Estu dos Pol itic os vo auto riza do a Pará graf o Onic o - Fica o Pod er Exe cuti 1.00 0.00 0,00 (hum milh ão de abr il créd ito esp ecia l no valo r de CR$ da Ass emb léia Leg isla tiva , em cruz eiro s reai s) den tro do orça men to exe rcic io. favo r do Ins titu to, den tro do corr ente data de sua pu- Art . 70 - Esta Lei entr a em vigo r na blic açã o. con trár io. Art . 80 - Revo gam -se as disp osiç ões em
+V - Tesoureiro;
 
-do da Par aíba , Paço da Ass emb léia Leg isla tiva do Esta em João Pess oa , 08 de s e ü r o ... e. 1993 l ~7 I ~ •/ ~/~i·P~,t, ,A/1-f.\_ G :VAN FRE IRE Pre side nte
+VI - 28 Tesoureiro
+
+$ 38 - É vedada a participação de membros da Mesa Diretora da Assembléia Legislativa em qualquer órgão da Administração do Instituto.
+
+**Art. 4º** - O Regulamento Interno do Instituto a ser #elaborado pelo Conselho Curador, disciplinará às suas próprias comapetências, da Diretoria Executiva e seus ógãos, além de definir toda a sua estrutura administrativa e organizacional.
+
+S 1° - Anualmente, antes do findo o período legislati- ¿Vo, o conselho Curador submeterá suas contas à apreciação da Mesa ¿Diretora da Assembléia Legislativa.
+
+S 29 - As contas da Diretoria Executiva serão apre- : ciadas pelo Conselho Curador, ordinariamente uma vez por bimestre e extraordinariamente sempre que entender necessário.
+
+$ 30 - O Conselho Curador tem o prazo de trinta (30) inulas para elaborar o Regimento Interno do Instituto.
+
+**Art. 5º** - A Fundação terá um quadro de assessoria técnica constante de 01 chefe de gabinete, 02 assessores técnicos e 02 assessores de gabinete com referências e salários semelhantes a seus congêneres na Assembléla Legislativa.
+
+**Art. 6º** - Constará sempre do orçamento da Assembléia Legislativa dotação específica com desdobramento em programa, em favor do Instituto de Estudos Políticos e Sociais "Ulisses Guimarães".
+
+Parágrafo Único - Fica o Poder Executivo autorizado a abril crédito especial no valor de CR$ 1.000.000,00 (hum milhão de cruzeiros reais) dentro do orçamento da Assembléia Legislativa, em favor do Instituto, dentro do corrente exercício.
+
+**Art. 7º** - Esta Lei entra em vigor na data de sua publicação.
+
+**Art. 8º** - Revogam-se as disposições em contrário.
+
+Paço da Assembléia Legislativa do Estado da Paraiba, em João Pessoa , 08 de setembro de 1993
+
+GELVAN FREIRE

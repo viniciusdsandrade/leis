@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 9.589, de 15 de dezembro de 2011
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 Certifico, para o. devl(/oS lil1", que esta
 
 LEI foi publicada no DOE, N• .,.~i6 tfêtLiJ~ ~q, fj '",,-\_...Ql.. Gerência Execuliva de RaglstfO de Aio.,; e Legislação da Casa Civil 00 Governador

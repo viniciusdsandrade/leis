@@ -13,22 +13,36 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.920, de 06 de outubro de 2009
 
-h~rtifico , para os devidos fir,:;, que esta
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI foi publicada no DOE, nesta Data .-ilJ~ ~') Ii oL] ,.-J;I :>:,[,;{O'yv 3J \-"YY1:C .r'~ .' " • Gerên cia Executiva de Regi stro d ~Atos e . . '- f'(1 !$lrJcão da Casa CiVil do Governade' ~ -
+Certifico, para os devidos fins, que esta
 
-LEI N°. 8.920 DE 06 DE OUTUBRO DE 2009 AUTORIA: DEPUTADO NIVALDO MANOEL
+LEI foi publicada no DOE, nesta Data 03/ 12 209. Palme Frime Gerência Executiva de Registro de Atos e Legislação da Casa Civil do Governador
 
-Instituí o Dia Estadual do Jovem Adveotista, no âmbito do Estado da Pamíba.
+LEIN°. 8.920 DE 06 DE OUTUBRO DE 2009
 
-O GOVERNADOR DO ESTADO DA PARAÍBA:
+AUTORIA: DEPUTADO NIVALDO MANOEL
 
-Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei :
+Institui o Dia Estadual do Jovem Adventista, no âmbito do Estado da Paraíba.
 
-**Art. 10** Fica instiluído no âmbito do Estado da Paraíba o Dia Estadual do .Jovem Adventista, anualmente, no 3° sábado do mês de setembro ,
+0 GOVERNADOR DO ESTADO DA
 
-**Art. 2°** Esta Lei entra em vigor na data de s ua publicação.
+PARAÍBA:
 
-PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 06 de outubro de 2009; 121 a da Proclamação da Rep ública" !( I
+Faço saber que o Poder Legislativo decreta e eu
 
-JJ~!!!J.~ Governador
+sanciono a seguinte Lei:
+
+**Art. 1º** Fica instituído no âmbito do Estado da
+
+Paraíba o Dia Estadual do Jovem Adventista, anualmente, no 3º sábado do mês de setembro.
+
+**Art. 2º** Esta Lei entra em vigor na data de sua
+
+publicação.
+
+PALÁCIO DO GOVERNO DO ESTADO DA
+
+PARAÍBA, em João Pessoa, 06 de outubro de 2009; 121ª da Proclamação da República.
+
+Governador

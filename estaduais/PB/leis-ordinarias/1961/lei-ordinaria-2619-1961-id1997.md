@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.619, de 13 de dezembro de 1961
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 GOVaRNO OA PARAIBA
 
 LEI N. 2 .619 d~ 13 de dezembro de 1961

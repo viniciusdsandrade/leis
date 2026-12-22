@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.797, de 22 de setembro de 1993
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 - GOVE RNO DA PARAÍI3A
 
 LEI N. 0 5. 797 , de 22 de setemb ro de 19 93

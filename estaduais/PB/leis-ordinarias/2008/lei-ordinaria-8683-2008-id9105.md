@@ -13,50 +13,56 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.683, de 07 de novembro de 2008
 
-ESTADO DA PARAíBA
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI N" 8. 6fl:'! , DE 07 DE 2008
+Certifico, para os devidos fins, que esta 1 foi cubicada aDOE, nesta bala
 
-Dispõc sob,·c a iscnção do pagamcnto do va lo,· da telTa Ilua, par·a os t,·abalhaclores n,,·ais que obtiverem o di,·cito ao título definitivo da pl"Opl"icdadc, nos tc,'mos da Lci Estadual n" 4,500/83, c sobre a doação de tClTas a pcqucnos ag,'iculto,·cs do p,·ojcto de I'Tigação das Vá,'zeas dc Sousa c dá o ut,'a s providências.
-
-O GOVERNADOR DO ESTADO IM PARAÍBA:
-
-faço saber que o Poder Legislati vo decrcta e eu sanciono a seguinte Lei:
-
-#### CAPíTULO I Da Isenção do Pagamcnto tia Tcrra Nua
-
-Art. l° Fica o Poder Executi vo do Estado ela Paraíba autorizado a dispensar o paga mento do va lor da terra nua, dos trabalhadores rurai s possuidores de Títul o de Co ncessão de Direito Rea l do Uso - CDRU , assentados em áreas de prop ri edade elo Governo Es tael ual , quando ela expcelição elo Títu lo Delinitivo ele Propricdadc conced ido pelo lnstituto d.: Terras e Planejall1ento Agrícola do Estado da Paraíba - lNTERP;\ ,PB .
-
-**Parágrafo único.** No caso da transferência de Título Ddinitivo de Propriedade - TDP para terceiro , este fiea obrigado a efetuar o pagamento do va lor da terra nua previsto neste artigo.
-
-**Art. 2°** Os benefic iários de que trata o artigo anterior serâo selecionados mediante os dispositivos estabelec idos na Lei Estad ual nO 4.500, de 10 de setembro de 1983, que disciplina a concessão do Título Defin itivo de Propriedade, e po r interméd io ele D~tO.
+Perância Executiva de Registro de Atos e P. sigo do Casa Civil do Governador
 
 ESTADO DA PARAÍBA
 
-#### CAPÍTULO II Da Doação dc Tcn'as li Pcqucnos Agr-ic ultol'cs do PIVAS
+LEI N° 8.683 , DE 07 DE NOVEMBRO DE 2008
 
-AI·t. 3" I~ conced ida a propriedade resolúve l de 178 (cen to e setenta e oito) lotes de terra qu e fo rm am as glebas J, LI, lJl do Projeto ele Irri gação elas V{lrzeas de Sousa (rIV AS) a que a lude a Lei Estadual nO 7.493 de 05 de De7.e mbro de 2003, aos peq uenos empreendedores que possuem a legitima posse destes im óveis.
+Dispõe sobre a isenção do pagamento do valor da terra nua, para OS trabalhadores rurais que obtiverem o direito 20 título definitivo da propriedade, nos termos da Lei Estadual n" 4.500/83, e sobre a doação de terras a pequenos agricultores do Projeto de Irrigação das Várzeas de Sousa e dá outras providências.
 
-Panígraro único. Para efeito deste arti go, a posse leg itima elos im óveis referidos acima é aquela que está resgua rd ada por instrulnento co ntratual pré vio "irmado entre o Estado da Paraíba e os n:spccti vos poss uid ores das cí reas menc ionadas.
+O GOVERNADOR DO ESTADO DA PARAÍBA:
 
-Art. 4(1 Não poderão os imóve is Ill encio nnclos pelo artigo anterior ter sua propri edade trans rerida por ato " in/er vivos ", no pra zo de dez anos cont ados de sua concessão, e se destinarão e les, exclusivamente, à exp loração da agricultura irri gada conforme estabel ecido na Lei Federal nO 6.662/ 1979 (" Lei da Irri gação") e seus decretos regu lam entadores.
+Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-§ I" O não atend imcn to ao di spo sto no cap ll/ implicarú na reversão da prop ri edade do imóvel ao I~ s t'ado que poderú, desde logo, rei vindi cá-lo para si.
+CAPÍTULO 1 Da Isenção do Pagamento da Terra Nua
 
-**§ 2°** A reve rsão previ sta no parágraro anteri or não se operará caso o im óve l es tej a hi potecado a instituições financeiras oficia is que hajam prestado ass istência creditícia ao respecti vo projcto público.
+**Art. 1°** Fica o Poder Executivo do Estado da Paraíba autorizado a dispensar o pagamento do valor da terra nua, dos trabalhadores rurais possuidores de Título de Concessão de Direito Real do Uso - CDRU, assentados em áreas de propriedade do Governo Estadual, quando da expedição do Título Definitivo de Propriedade concedido pelo Instituto de Terras e Planejamento Agrícola do Estado da Paraíba - INTERPA-PB.
 
-**§ 3°** Se a in stituiçào finance ira pretencler a imedi ata sa ti sfação do seu créd ito hipotecá ri o em raziío de inadimpl ência do irri gante devedo r, deve rá ela notificar a entidade al ienante, trinta dias antes de promover a execução forçada.
+**Parágrafo único.** No caso da transferência de Título Definitivo de Propriedade - TDP para terceiro, este fica obrigado a efetuar o pagamento do valor da terra nua previsto neste artigo.
 
-**§ 4°** A ent idade a Iienallte noti ficada, pretende ndo bendiciar-se da reversibilidade previ sta neste artigo, pod erá, no prazo ass inalado, oferece r à instituição financeira credora hipotecária, garantia suficiente para a substituição ela hi poteca. ~
+**Art. 2°** Os beneficiários de que trata o artigo anterior serão selecionados mediante os dispositivos estabelecidos na Lei Estadual n.° 4.500, de 1º de setembro de 1983, que disciplina a concessão do Título Definitivo de Propriedade, e por intermédio de Decreto.
 
-ESTADO DA PA RAfBA
+#### CAPÍTULO II Da Doação de Terras a Pequenos Agricultores do PIVAS
 
-A rt, 5" A doaç8o dos im óveis prev is ta nes ta Le i , pa ra fins de isc nção tributil ri a, deve rú obse rvar o di sposto nos inc isos li e IV da Lci Estad ua l n.O 5. 123, de 27 de Ja nc iro de 1989.
+**Art. 3°** É concedida a propriedade resolúvel de 178 (cento e setenta e oito) lotes de terra que formam as glebas I, II, Ill do Projeto de Irrigação das Várzeas de Sousa (PIVAS) a que alude a Lei Estadual n° 7.493 de 05 de Dezembro de 2003, aos pequenos empreendedores que possuem a legítima posse destes imóveis.
 
-A .'t, 6° Esta Le i e nt m e m v igo r na d a ta de s ua pllbl icação .
+**Parágrafo único.** Para efeito deste artigo, a posse legítima dos imóveis referidos acima é aquela que está resguardada por instrumento contratual prévio firmado entre o Estado da Paraíba e os respectivos possuidores das áreas mencionadas.
 
-A I't. 7" Revogam -se as d ispos ições e m eo ntril ri o.
+**Art. 4°** Não poderão os imóveis mencionados pelo artigo anterior ter sua propriedade transferida por ato "inter vivos" , no prazo de dez anos contados de sua concessão, e se destinarão eles, exclusivamente, à exploração da agricultura irrigada conforme estabelecido na Lei Federal n° 6.662/1979 ("Lei da Irrigação") e seus decretos regulamentadores.
 
-PALÁC I O DO GOVE R NO DO ESTADO DA PA RA ÍB A, e m .J oão Pessoa, 0"1 de nove mbro ele 2008; 120" da Proc la l11 aç8o da Rep ü bl ica.
+**§ 1°** O não atendimento ao disposto no caput implicará na reversão da propriedade do imóvel ao Estado que poderá, desde logo, reivindicá-lo para si.
 
-7l~ '----C-A&S.I.G~U N H A LI MA Govern adol'
+**§ 2°** A reversão prevista no parágrafo anterior não se operará caso o imóvel esteja hipotecado a instituições financeiras oficiais que hajam prestado assistência creditícia ao respectivo projeto público.
+
+**§ 3°** Se a instituição financeira pretender a imediata satisfação do seu crédito hipotecário em razão de inadimplência do irrigante devedor, deverá ela notificar a entidade alienante, trinta dias antes de promover a execução forçada.
+
+**§ 4°** A entidade alienante notificada, pretendendo beneficiar-se da reversibilidade prevista neste artigo, poderá, no prazo assinalado, oferecer à instituição financeira credora hipotecária, garantia suficiente para a substituição da hipoteca.
+
+**Art. 5°** A doação dos imóveis prevista nesta Lei , para fins de isenção tributária, deverá observar o disposto nos incisos II e IV da Lei Estadual n.° 5.123, de 27 de Janeiro de 1989.
+
+**Art. 6°** Esta Lei entra em vigor na data de sua publicação.
+
+**Art. 7º** Revogam-se as disposições em contrário.
+
+PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, o7 de de 2008; 120° da novembro
+
+Proclamação da República.
+
+OCU
+
+CÁSSIO CUNHA LIMA Governador

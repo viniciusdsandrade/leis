@@ -13,26 +13,30 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.850, de 25 de junho de 2009
 
-Certifico. para os devidos fins. que esta
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI fOI pu bl icada no DOE. nesta Data ?C I -= ( I r'! !6 J L\ )"' 0 (·' ; L~ Gl'rf. nna Execuliv8 de Registro de Atos e '"' L· · ' I ·~I ;.j çãrJ rla Casa Civil do G(Jvern<\dm
+Certifico, para os devidos fins, que esta
 
-L E I N" 8 . 850 ,D E 25 D E JUNHO DE 2009 A UTORI A: POD ER EXEC UTIVO
+LEI foi publicada no DOE, neste Data 261 06 107 Vira Live Fá Gerência Executiva de Registro de Atos e Lerslação da Casa Civil do Governador
 
-Acrescen.'a dispositivo à Lei nO5.127, de 27 de j a neiro de 1989, que institui as taxas de fiscalização de serviços públicos.
+LEI N° 8.850 , DE 25 DE JUNHO DE 2009
 
-O G OV ERNADOR 1)0 ESTADO DA I'ARAiIJA:
+AUTORIA: PODER EXECUTIVO
 
-I : a ~o saber qu e o Poder Legislati vo decre ta c c u sanc io no a seguin te I,c i:
+Acrescenta dispositivo à Lei n° 5.127, de 27 de janeiro de 1989, que institui as taxas de fiscalização de serviços públicos.
 
-Art. 1'" Fica acrescentado o inciso XII ao art. 4° da Le i n° 5. 127. de 27 de janciro de 1989, com a seguinte red<lção:
+O GOVERNADOR DO ESTADO DA PARAÍBA:
 
-"A rt. 4° ... ...... .. ..... ............... ................................... ............... .
+Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-X II - à emi ssão dc No ta Fisca l Avul sa, cód igo 7.0 1.03 , da Ta hela " IJ" desta Le i. quand o o va lor da mercad ori a for igual ou in fe rior a 50 (c inqü cnta ) Unidad es Fisca is dH Re fe rênc ia do Estado da Paraíba {UFR-P B)."
+**Art. 1°** Fica acrescentado o inciso XII ao art. 4° da Lei n° 5.127, de 27 de janeiro de 1989, com a seguinte redação:
 
-Art. r Esta Le i ent ra em vigor na data de sua publi cação.
+"Art. 4°
 
-I'A L ÁC I O 00 GOVERNO DO ESTA DO DA
+XII - à emissão de Nota Fiscal Avulsa, código 7.01.03, da Tabela "D" desta Lei, quando o valor da mercadoria for igual ou inferior a 50 (cinqüenta) Unidades Fiscais da Referência do Estado da Paraíba (UFR-PB)."
 
-PA RAi IJ A. em João Pessoa, 25 de junho . de 2009; 12 1 da Proc lamação da Repúb lica.
+**Art. 2°** Esta Lei entra em vigor na data de sua publicação.
+
+PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 25 de junho , de 2009; 121° da Proclamação da República.
+
+Governador

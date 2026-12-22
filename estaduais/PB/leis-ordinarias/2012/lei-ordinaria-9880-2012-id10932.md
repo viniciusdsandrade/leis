@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 9.880, de 19 de setembro de 2012
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 \,;ertifiC<J, para os devidos fins, que e., U
 
 LEI foi publicada no :.) (" Nesta Data," •• L.Q9 ,,...-- , ·2l)) ~ .. ' ..,-r- .Rr.·J.Y..:!.::"~2:. ... ",-:j, ::::--:-:-!.<::":.'::,, Gorên c.:;s EX8culiva tla r ~~~Ji~; !!:) 'j(t 1\ 1.,) " ,; Logislaçê o da Casa Civil do GOVE'H"f"'l;)jor

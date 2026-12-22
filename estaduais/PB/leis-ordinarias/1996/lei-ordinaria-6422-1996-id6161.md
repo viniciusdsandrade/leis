@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 6.422, de 27 de dezembro de 1996
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 LEIN.º 5,422 ,DE 27 DE DEZEMBRO DE 1996
 
 Dá nova redação ao Parágrafo Único do art. 1º da Lei n.º 5.902, de 29 de abril de 1994, que criou o Município de São Domingos de Pombal.

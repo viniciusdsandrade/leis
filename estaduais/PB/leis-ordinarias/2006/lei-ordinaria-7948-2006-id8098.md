@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 7.948, de 22 de março de 2006
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 PUBLICADO PlO OIÃRIO OFICIAL r~ESTA DATA
 
 ~M:\_\_~.J...C8.....10G au Clvll do Gourn•~ ESTADO DA PARAIBA \h1 ASSEMBLÉIA LEGISLATIVA "Casa de Epitácio Pessoa

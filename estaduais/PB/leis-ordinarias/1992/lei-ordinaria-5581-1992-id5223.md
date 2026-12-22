@@ -13,22 +13,24 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.581, de 19 de maio de 1992
 
-GOVÊRN O DA PARAIBA
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI N. 0 5. 581 , de 19 de maio de 19 92
+LEI N.° 5.581 , de 19 de maio de 1992
 
-Reconhe ce de Utilidad e Pública a ASSOCIAÇÃO MANTENEDORA DE T.V. de Itabaia- na (PB).
+Reconhece de Utilidade Pública a ASSOCIAÇÃO MANTENEDORA DE I.V. de Itabaiana (PB).
 
-O GOVERN ADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanc10no a seguinte Lei:
+O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-Art. lQ - Fica reconhe cida de utilidad e pública a Associação Mantene dora de T.V. de Itabaian a, com sede e foro na cidade de Itabaian a, neste Estado.
+**Art. 1º** - Fica reconhecida de utilidade pública a Associação Mantenedora de I.V. de Itabaiana, com sede e foro na cidade de Itabaiana, neste Estado.
 
-Art. 2Q - Esta Lei entra em vigor na data de sua publicação .
+**Art. 2º** - Esta Lei entra em vigor na data a de sua publicação.
 
-PALÃCIO DO GOVERNO DO ESTADO DA PARA!BA, em João Pessoa, 19 de maio de 1992; 104Q da Proclama ção da Repúbli ca.
+PALÁCIO DO GOVERNO DO ESTADO DA PARAIBA, em João Pessoa, 19 de maio de 1992; 1048 da Proclamação da República.
 
-ROW>LOO GOVERNADOR ~"-;.,~· Inaldo Rocha Leitão Secretá rio da Cidadan ia e Justiça
+RONALDO CUNHA LIMA
 
-CAE/nvs
+Inaldo Rocha Leitão Secretário da Cidadania e Justiça
 
-19 LIC AD O NO D. OFICJAL DESTA DATA ta- "!! \_)\_ tJ:J- 1, r;-
+CAE/ nvs VALICADO NO D. OFICIAL
+
+DESTA DATA 1a 20. 05 ABINETE CIVIL DO GOVERNADOR

@@ -13,27 +13,27 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.851, de 07 de janeiro de 1994
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 - GOVERNO DA PARA ÍBA
 
 LEI N.º 5.851 , de 07 de janeir o de 19 94
 
-Altera Redaç ão do Artigo 11, da
+Altera Redaç ão do Artigo 11, da Lei nQ 5.757 , de 12 de julho de 1993 e dá outras providências.
 
-Lei nQ 5.757 , de 12 de julho de 1993 e dá outras provid ências .
+O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sahciono a seguinte Lei:
 
-O GOVE RNAD OR DO ESTAD O DA PARA ÍBA: Faço saber que o Poder Legislativo decreta e eu sahciono a seguinte Lei:
+Art. lQ - O artigo 11, da Lei nQ 5.757 , de 12 de julho de 1993 passa a vigorar com a seguinte redação:
 
-Art. lQ - O artigo 11, da Lei nQ 5.757 , de 12 de julho de 1993 passa a vigor ar com a seguin te redaçã o:
-
-"Art. 11 - As despe sas com água, energ ia e telefo ne dos Orgão s da Admin istraçã o Direta Desce ntrali zada e Indire ta, deverã o ser objeto de dotaçã o orçam entári a em ativid ade espec ífi- ca na sua própr ia progra mação ".
+"Art. 11 - As despesas com água, energia e telefone dos Orgãos da Administração Direta Descentralizada e Indireta, deverão ser objeto de dotação orçamentária em atividade espec ífica na sua própria programação ".
 
 Art. 2Q - Esta Lei entra em vigor na data de sua public ação.
 
-Art. 3Q - Revog am-se as dispo sições em contr ário.
+Art. 3Q - Revogam-se as disposições em contrário.
 
-PALÃCIO DO GOVERNO DO ESTADO DA PARA1BA, em João Pesso a, 07 de janeir o de 1994; da Procla mação da Repúb lica.
+PALÃCIO DO GOVERNO DO ESTADO DA PARA1BA, em João Pessoa, 07 de janeiro de 1994; da Proclamação da República.
 
-Secre tário das Finan ças
+Secretário das Finanças
 
 CAE/v ls
 

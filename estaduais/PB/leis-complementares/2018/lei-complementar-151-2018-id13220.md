@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 151, de 27 de agosto de 2018
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 G~rencio E ' ~cul i vo d~ RegIstro de Ale ESTADO DA PARAÍBA e Legls' I aço" " ~ ·".... r'... . ... , ~, , ,, I " ( n ,: I .
 
 LEI COMPLEMENTAR N° 1.51 DE ~.~ DE AGOSTO DE 2018. AUTORIA: MINISTÉRIO PÚBLICO DO ESTADO

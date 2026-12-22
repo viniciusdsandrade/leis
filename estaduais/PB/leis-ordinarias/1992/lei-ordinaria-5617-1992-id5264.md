@@ -13,241 +13,293 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.617, de 06 de julho de 1992
 
-GO VÊR NO DA PARAIBA
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI N. 0 5.6 17 , de de 06 jul ho de 1992
+LEI N.° 5.617 , de 06 de julho de 1992
 
-Dis põe sob re a pro duç ão e o ben efi cia - men to art esa nai s do lei te de cab ra no Est ado da Par aíb a.
+Dispõe sobre a produção e o beneficiamento artesanais do leite de cabra no Estado da Paraíba.
 
-O GO VER NA DO R DO EST AD O DA PAR AÍB A: ff!ÇO saber que o Pod er Legislat ivo decr eta e eu sanc iono a seguinJ;é Lei:
+O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinté Lei:
 
-Art . lQ - A pro duç ão e o ben efic iam ent o do lei te de cab ra e seu s der iva dos , em con diç ões art esa nai s, par a fin s de mo, obe dec erã o às dis pos içõ es con su- da pre sen te Lei .
+**Art. 1º** - A produção e o beneficiamento do leite de cabra e seus derivados, em condições artesanais, para fins de consumo, obedecerão às disposições da presente Lei.
 
-Art . 2Q - A com pet ênc ia par a o est abe lec ime nto das nor mas ope rac ion ais e san itá ria s, na pro duç ão de lei te de cab ra no âm bito do ter rit óri o par aib ano é da Sec ret ari a de Est ado da Ag ric tur a, Irri gaç ão e Ab aste cim ent ul- o (SA IA) .
+**Art. 2º** - A competência para o estabelecimento das normas operacionais e sanitárias, na produção de leite de cabra no âmbito do território paraibano é da Secretaria de Estado da Agricultura, Irrigação e Abastecimento (SAIA).
 
-Art . 3Q - Par a obt enç ão dos ben efí cio s con ced ido s por est a Lei , os cri ado res de cab ra dev erã o cad ast rar seu s reb anh os Ass oci açã o Par aib ana dos Cri ado na res de Cap rino s e Ovi nos (APACC dev erá obe dec er as nor mas ope O), que rac ion ais e san itá ria s hom olo gad as pel a SAI A par a ins cri ção de cri ado res de cab ras lei tei ras .
+**Art. 3º** - Para obtenção dos benefícios concedidos por esta Lei, os criadores de cabra deverão cadastrar seus rebanhos Associação Paraibana dos Criadores de Caprinos e Ovinos (APACCO), que deverá obedecer as normas operacionais e sanitárias homologadas pela SAIA para inscrição de criadores de cabras leiteiras.
 
-Art . 4Q - A Sec ret ari a de Est ado da Saú de, fis cal iza - rá no pro ces so de ben efic iam ent o, con ser vaç ão e com erc iali zaç cum prim ent o das exi gên cia s hig ão, o iên ico -sa nit ári as est abe lec ida
+**Art. 4º** - A Secretaria de Estado da Saúde, fiscalizará no processo de beneficiamento, conservação e comercialização, cumprimento das exigências higiênico-sanitárias estabelecida nesta Lei.
 
-Lei . nes ta
+CAE/nvs RELICADO NO D. OFICIAL
 
-CA E/n vs
-
-19U CA DO NO D. OPICIAL DESTA DATA . .\_l! f.i \_1/-í'\_j !9 ~ -...iN I!TE C1 v !L DO GOVE1-~~~
+DESTA DATA
 
 -2-
 
-Art. SQ - Entend e-se por benefic iament o do leite de cabra, seu tratam ento desde a ordenh a, até o acondic ioname nto f! nal, compre endendo uma ou mais das seguin tes operaç ões: filtraç ão, pasteu rização , refrige ração, acondic ioname nto e outras prátic as tecnica mente aceitá veis.
+**Art. 5º** - Entende-se por beneficiamento do leite de cabra, seu tratamento desde a ordenha, até o acondicionamento final, compreendendo uma ou mais das seguintes operações: filtração, pasteurização, refrigeração, acondicionamento e outras práticas tecnicamente aceitáveis.
 
-CAP!TULO II DAS DEFINIÇÕES
+#### CAPÍTULO II DAS DEFINIÇÕES
 
-Art. 6Q - Denom ina-se leite de cabra o produt o
+**Art. 6º** - Denomina-se leite de cabra o produto normal fresco, integral, oriundo da ordenha completa e ininterrupta de cabras sadias.
 
-normal fresco, integr al, oriund o da ordenh a comple ta e ininter rupta de cabras sadias .
+**Art. 7º** - Considera-se : leite de cabra normal produto que apresente:
 
-Art. 7Q - Consid era-se leite de cabra normal o
+a) caracteres normais;
 
-produto que aprese nte:
+b) teor de gordura mínima de 38 (três por cento);
 
-a) caract eres normai s;
+c) acidez em graus Dornio entre 158 e 208 (quinze e vinte graus);
 
-b) teor de gordur a mínima de 3% (três por cento) ;
+a) extrato seco total, 11,78 (onze e sete décimos por cento);
 
-c) acidez em graus Dornic entre lSQ e 20Q (quinze e vinte graus) ;
+e) densidade a 15° C (quinze graus centígrados) entre 1.028 (mil e vinte e oito e 1.031 (mil e trinta e um).
 
-d) extrato seco total, 11,7% (onze e sete décimos por cento) ;
+**Art. 8º** - Entende-se por "leite de retenção", o produto da ordenha a partir do 158 (décimo quinto) dia antes da parição.
 
-e) densida de a lSQ C (quinze graus centígr ados) entre 1.028 (mil e vinte e oito e 1.031 (mil e trinta e um).
+**Art. 9º** - Entende-se por "colostro" o produto da ordenha obtido após o parto e enquanto estiverem presentes os elementos que o caracterizam.
 
-Art. 8Q - Entend e-se por "lei te de retençã o", o
+#### CAPÍTULO III DA PRODUÇÃO DE LEITE
 
-produto da ordenh a a partir do lSQ (décimo quinto) dia antes da pa- rição.
+**Art. 10** - Para efeito de enquadramento na categoria de pequena unidade produtora de leite de cabra, o estabelecimento poderá processar até 1.000 (mil) litros diários.
 
-Art. 9Q - Entend e-se por "colos tro" o produt o da ordenh a obtido após o parto e enquan to estiver em presen tes os elementos que o caracte rizam.
+**Art. 11** - A propriedade, cujos rebanhos estão ca-
 
-CAP!TULO III DA PRODUÇÃO DE LEITE
+dastrados na Associação Paraibana dos Criadores de Caprinos e Ovinos (APACCO) será visitada) periodicamente por Médico Veterinário
 
-**Art. 10** - Para efeito de enquad ramento na catego - ria de pequen a unidad e produt ora de leite de cabra, o estabe lecimento poderá proces sar até 1.000 (mil) litros diário s.
+= 3-
 
-**Art. 11** - A proprie dade, cujos rebanh os estão ca- dastrad os na Associ ação raibana dos Criado res de Caprin os e Ovi- nos (APACCO) será visit a periodi cament e por Médico Veteri nário
+pertencente ao quadro funcional da Secretaria de Estado da Agricultura, Irrigação e Abastecimento (SAIA) ou às entidades vinculadas, ou ainda, por ela credenciado, com a finalidade de proceder exames e somente será permitido o aproveitamento do leite de cabra, para alimentação humana, oriundo de fêmeas, quando:
 
--3- pertence nte ao quadro funciona l da Secreta ria de Estado da Agricul - tura, Irrigaçã o e Abasteci mento (SAIA) ou às entidade s vinculad as, ou ainda, por ela credenc iado, com a finalida de de procede r exames e somente será permitid o o aproveit amento do leite de cabra, para alimenta ção humana, oriundo de fêmeas, quando:
+a) clinicamente sadias e em bom estado de nutrição;
 
-a) clinicam ente sadias e em bom estado de nutrição;
+b) não estejam no período de gestação (15 dias an tes da parição) nem em fase colostral;
 
-b) não estejam no período de gestação (15 dias an tes da parição) nem em fase colostr al;
+c) não apresentem reação positiva às provas e/ ou testes para diagnóstico de tuberculose e brucelose.
 
-c) nao apresent em reação positiva às provas e/ou testes para diagnós tico de tubercu lose e brucelose.
+Parágrafo Único - Qualquer alteração no estado de
 
-Parágraf o Onico - Qualque r alteraçã o no estado de saúde dos animais, capaz de modific ar a qualidad e do leite, justifica a condenaç ão do produto para fins aliment ícios e as fêmeas em tais condiçõe s devem ser afastada s do rebanho , em caráter provisó - rio ou definiti vo a critério da autorida de sanitár ia.
+saúde dos animais, capaz de modificar a qualidade do leite, justifica a condenação do produto para fins alimentícios e as fêmeas em tais condições devem ser afastadas do rebanho, em caráter provisório ou definitivo a critério da autoridade sanitária.
 
-**Art. 12** - Será interdit ada a propried ade rural cujo plantel seja acometid o de enfermid ade infecto- contagi osa, de forma generali zada, e a produção láctea não será utilizad a para con sumo humano.
+**Art. 12** - Será interditada a propriedade rural
 
-**Art. 13** - A ordenha deve ser feita com regular idade e diariam ente, adotand o-se o espaço mínimo de 05 (cinco)h oras.
+cujo plantel seja acometido de enfermidade infecto-contagiosa, de forma generalizada, e a produção láctea não será utilizada para con sumo humano.
 
-Parágraf o Onico - Por ocasião da ordenha , deverão ser observad as as seguinte s condiçõ es:
+**Art. 13** - A ordenha deve ser feita com regularidade e diariamente, adotando-se o espaço mínimo de 05 (cinco) horas.
 
-- locais ripados, limpos e secos ou em rampas ele vadas, dentro das instalaç ões, ou ainda, em locais contíguo s ao cabril, com instalaç ões apropriadas; - cabras limpas, descans adas, com úbere e tetas desinfet ados e enxutos ; - rejeição dos primeiro s jatos de leite; - Ordenha dores com roupas limpas, gorro ou boné, braços e mãos lavados e unhas cortada s; - a colheita de leite deverá ser feita em vasilha mes apropria dos, ivos no uso e previam ente higieniz ados.
+Parágrafo Único - Por ocasião da ordenha, deverão ser observadas as seguintes condições:
+
+- locais ripados, limpos e secos ou em rampas ele vadas, dentro das instalações, ou ainda, em 1o- cais contíguos ao cabril, com instalações apropriadas; - cabras limpas, descansadas, com úbere e tetas desinfetados e enxutos; - rejeição dos primeiros jatos de leite; - Ordenhadores com roupas limpas, gorro ou boné, braços e mãos lavados e unhas cortadas; - a colheita de leite deverá ser feita em vasilha mes apropriados, exclusivos no uso e previamente higienizados.
 
 -4-
 
 #### CAPÍTULO IV DA ARMAZENAGEM, CONSERVAÇÃO E TRANSPORTE
 
-**Art. 14** - Todo vasilha me utiliza do no acondi cio- nament o do leite, deverá atende r os seguin tes requis itos:
+**Art. 14** - Todo vasilhame utilizado no acondicio-
 
-a) ser de aço inoxid ável, alumín io ou ferro esta- nhado, com formato que facilit e sua lavagem e esteril ização ;
+namento do leite, deverá atender os seguintes requisitos:
 
-b) estar conven ientem ente limpo no moment o da ordenha, armazen agem, transp orte e comerc ializa- ção;
+a) ser de aço inoxidável, alumínio ou ferro estanhado, com formato que facilite sua lavagem esterilização;
 
-c) ser destina do, com exclus ividad e, para cada uso do proces so produt ivo.
+b) estar convenientemente limpo no momento da ordenha, armazenagem, transporte e comercialização;
 
-**Art. 15** - Não se permit e medir ou transv asar o leite, em ambien te que o exponh a à contam inações .
+c) ser destinado, com exclusividade, para cada
 
-**Art. 16** - No transp orte do leite das proprie dades rurais para o local de benefic iament o, será observa do o seguin te:
+uso do processo produtivo.
 
-a) os veículo s deverão ter proteçã o contra o sol e a chuva;
+**Art. 15** - Não se permite medir ou transvasar
 
-b) o leite deverá estar acondi cionad o em recipi - entes, conform e precei tua o artigo 14 desta Lei;
+leite, em ambiente que o exponha à contaminações.
 
-c) não será permit ido o transp orte em conjun to com outros produt os que possam interf erir na qualida de do leite;
+**Art. 16** - No transporte do leite das propriedades
 
-d) deverá ser observa do o período máximo de 05 (cinco horas, entre o início da ordenh a e a chegad a do leite ao local de pasteu rização , para o leite sem refrige ração.
+rurais para o local de beneficiamento, será observado o seguinte:
 
-**Art. 17** - O leite de cabra soment e poderá ser enviado aos estabel ecimen tos comerc iais, após a sua pasteu rização .
+a) os veículos deverão ter proteção contra o sol e a chuva;
 
-**Art. 18** - São fixadas as seguin tes temper aturas para a conserv ação do leite:
+b) o leite deverá estar acondicionado em recipi-
 
-a) em refrige ração (apos pasteu rização ): + 5Q C (cinco graus centíg rados) , positiv os;
+| entes, conforme preceitua o artigo 14 | desta |
+|---|---|
+| Lei; |  |
+| c) não será permitido o transporte em | conjunto |
+| com outros produtos que possam interferir na |  |
+| qualidade do leite; |  |
+| d) deverá ser observado o período máximo de " 05 |  |
+| (cinco horas, entre o início da ordenha e | a |
+| chegada do leite ao local de pasteurização, |  |
 
-b) entreg a ao consum idor (leite envasa do): + lOQC (dez graus centígr ados) positiv os.
+para o leite sem refrigeração.
 
--s-
+**Art. 17** - O leite de cabra somente poderá ser en-
 
-**Art. 19** - Em se tratand o de mistur a de leite pro- venien te de divers as criaçõ es, é obriga tória a retirad a prévia de amostr as de cada produt or, para fins de análise individ uais.
+viado aos estabelecimentos comerciais, após a sua pasteurização.
 
-**Art. 20** - Em proprie dade de produç ão de leite reduzida , sera permit ido o envasam ento manual .
+**Art. 18** - São fixadas as seguintes temperaturas
 
-**Art. 21** - ~ proibid o o uso de substâ ncias químicas para a conserv açao do leite.
+para a conservação do leite:
+
+a) em refrigeração (apos pasteurização): + 50 (cinco graus centígrados), positivos;
+
+b) entrega ao consumidor (leite envasado): + 10°C (dez graus centígrados), positivos.
+
+-5-
+
+**Art. 19** - Em se tratando de mistura de leite pro-
+
+veniente de diversas criações, é obrigatória a retirada prévia de amostras de cada produtor, para fins de análise individuais.
+
+**Art. 20** - Em propriedade de produção de leite re-
+
+duzida, será permitido o envasamento manual.
+
+**Art. 21** - É proibido o uso de substâncias quími-
+
+cas para a conservação do leite.
 
 #### CAPÍTULO V DOS PROCESSOS DE BENEFICIAMENTO
 
-**Art. 22** - Os proces sos de benefic iament o do leite de cabra, consist em em: filtraç ão, pasteu rização , refrige ração, a- condici onamen to e outras prática s tecnica mente aceitá veis.
+**Art. 22** - Os processos de beneficiamento do leite de cabra, consistem em: filtração, pasteurização, refrigeração, acondicionamento e outras práticas tecnicamente aceitáveis.
 
-**Art. 23** - A filtraç ão consis te na retirad a das impure zas do leite de cabra, median te centrif ugação ou passage m por tela milimé trica.
+**Art. 23** - A filtração consiste na retirada das
 
-Parágr afo Onico - O filtro deve ser de fácil des- montage m, para comple ta higien ização .
+impurezas do leite de cabra, mediante centrifugação ou passagem por tela milimétrica.
 
-**Art. 24** - Entend e-se por pasteu rização o empreg o conven iente de calor, com o fim de destru ir totalm ente a flora mi- crobian a patogê nica, sem alteraç ão sensív el da consti tuição física e do equilíb rio químic o do leite de cabra e sem prejuíz o dos elementos bioquím icos, assim como de suas proprie dades organo léptica s normai s.
+Parágrafo Unico - O filtro deve ser de fácil desmontagem, para completa higienização.
 
-Parágr afo Onico - Permite m-se os seguin tes pro- cessas de pasteu rização :
+**Art. 24** - Entende-se por pasteurização o emprego
 
-a) pasteu rização lenta: consis te no aquecim ento do leite de cabra a 63 - 65QC (sessen ta e três e sessen ta e cinco graus centígr ados) por 30 (trinta ) minuto s;
+conveniente de calor, com : o fim de destruir totalmente a flora microbiana patogênica, sem alteração sensível da constituição física e do equilíbrio químico do leite de cabra e sem prejuízo dos elementos bioquímicos, assim como de suas propriedades organolépticas normais.
 
-b) pasteu rização de curta duraçã o: consis te no a- quecim ento do leite, em camada lamina r, a 72 - 75QC (setent a e dois e setenta e cinco graus centígr ados) por quinze a vinte segund os, em aparelh agem própri a.
+Parágrafo Único - Permitem-se os seguintes processos de pasteurização:
+
+a) pasteurização lenta: consiste no aquecimento do leite de cabra a 63 - 659C (sessenta e três e sessenta e cinco graus centígrados) por 30 (trinta) minutos;
+
+b) pasteurização de curta duração: consiste no aquecimento do leite, em camada laminar, a 72 - 759C (setenta e dois e setenta e cinco graus centígrados) por quinze vinte segundos, em aparelhagem própria.
 
 -6-
 
-**Art. 25** - Para o beneficiamen to e a pasteurizaçã o do leite de cabra, em caráter artesanal, é permitida a seguinte tecnologia de pasteurizaçã o lenta:
+**Art. 25** - Para o beneficiamento e a pasteurização
 
-a) filtração de leite de cabra apos a ordenha, se guida de envasamento manual ou mecânico, em re cipiente de vidro ou de polietileno;
+do leite de cabra, em caráter artesanal, é permitida seguinte tecnologia de pasteurização lenta:
 
-b) as embalagens podem ser de 250 rol (1/4 de litro), 500 rol (1/2 litro) ou de 1.000 rol (um li tro);
+a) filtração de leite de cabra após a ordenha, se guida de envasamento manual ou mecânico, em re cipiente de vidro ou de polietileno;
 
-c) após a completa vedação das embalagens que COE tenham o leite de cabra, estas serão colocadas em uma cesta aramada de alumínio, aço inoxidável, galvanizado ou sistema adequado;
+b) as embalagens podem ser de 250 ml (1/4 de litro), 500 ml (1/2 litro) ou de 1.000 ml (um li tro);
 
-d) estas serão mergulhadas dentro do tanque de pasteurizaçã o, com água em quantidade suficiente para total cobertura das embalagens que contêm o leite;
+c) após a completa vedação das embalagens que con tenham o leite de cabra, estas serão colocadas em uma cesta aramada de alumínio, aço inoxidável, galvanizado ou sistema adequado;
 
-e) este pasteurizado r deverá estar equipado com um aparelho para medir a temperatura da "água de banho", convenientem ente instalado e em pe!: feito estado de funcionament o;
+a) estas serão mergulhadas dentro do tanque de pasteurização, com água em quantidade suficiente para total cobertura das embalagens que contêm o leite;
 
-f) preaquecer a "água de banho" até atingir a tem peratura de 750 e (setenta e cinco graus centígrados);
+el este pasteurizador deverá estar equipado com um aparelho para medir a temperatura da "água de banho", convenientemente instalado e em per feito estado de funcionamento;
+
+f) preaquecer a "água de banho" até atingir a tem peratura de 759 C (setenta e cinco graus centígrados) ;
 
 g) atingir a temperatura, submergir o leite de ca bra, previamente embalado, na água, cuja temperatura deverá normalmente baixar;
 
-h) elevar a temperatura até 680 e (sessenta e oito graus centígrados) e cortar a fonte de calor, mantendo-se o pasteurizado r tampado, para se obter esta temperatura durante 30 (trinta) minutos, quando então se completa a pasteuri- zaçao;
+h) elevar a temperatura até 688 C (sessenta e oito graus centígrados) e cortar a fonte de calor, mantendo-se o pasteurizador tampado, para se obter esta temperatura durante 30 (trinta) minutos, quando então se completa a pasteurização;
 
-i) deve-se fazer o reaqueciment o da "água de banho", caso ela desça a menos de 630 C (sessenta e três graus centígrados) antes de se completar a pasteurizaçã o;
+i) deve-se fazer o reaquecimento da "água de banho", caso ela desça a menos de 638 C (sessenta e três graus centígrados) antes de se completar a pasteurização;
 
-j) após a pasteurizaçã o dentro dos vasos, o leite de cabra será resfriado rapidamente por imersão em água fria, sendo mantida, após este segundo processo, a temperatura descrita no artigo 18 desta Lei (máximo de 50 C (cinco graus centígrados positivos no pr dutor e máximo de
+i) após a pasteurização dentro dos vasos, o leite de cabra será resfriado rapidamente por imersão em água fria, sendo mantida, após este segundo processo, a temperatura descrita no artigo 18 desta Lei (máximo de 58 C (cinco graus centígrados positivos no produtor e máximo de
 
--7- 100 C (dez graus centígrado s positivos na entrega do consumido r) .
+-7-
 
-**Art. 26** - t proibida a repasteuri zação do leite de cabra para fins de consumo.
+108 C (dez graus centígrados positivos na entrega do consumidor).
+
+**Art. 26** - É proibida a repasteurização do leite
+
+de cabra para fins de consumo.
 
 #### CAPÍTULO VI DO ENVASAMENTO
 
-**Art. 27** - Entende-s e por envasamen to, a operação pela qual o leite de cabra é envasado higienicam ente, de modo a ev! tar a contamina ção, facilitar a sua distribuiç ão e excluir a possibilidade de fraudes.
+**Art. 27** - Entende-se por envasamento, a operação pela qual o leite de cabra é envasado higienicamente, de modo a evi tar a contaminação, facilitar a sua distribuição e excluir a possibilidade de fraudes.
 
-§lo - O leite de cabra poderá ser envasado manualmente em propriedad e de baixa produção leiteira diária.
+**§ 19** - O leite de cabra poderá ser envasado manualmente em propriedade de baixa produção leiteira diária.
 
-**§ 20** - O leite de cabra que for embalado em sacos plásticos , deverá a embalagem ser fechada por instrumen tos próprios.
+**§ 29** - 0 leite de cabra que for embalado em sacos plásticos, deverá a embalagem ser fechada por instrumentos próprios.
 
-**§30** - O leite de cabra que for embalado em garrafas plásticas ou de vidro, terão uma terminação para fechamento adaptada de maneira invioláve l.
+**§ 38** - 0 leite de cabra que for embalado em gar-
 
-**§ 40** - As embalagen s de plásticos não podem ser reaprovei tadas.
+rafas plásticas ou de vidro, terão uma terminação para fechamento adaptada de maneira inviolável.
 
-§ so - As embalagen s deverão conter a denominaç ão "leite de cabra" e outras especifica ções que caracteriz em seu beneficiamento , o beneficia dor e a validade.
+**§ 49** - As embalagens de plásticos não podem ser
 
-**Art. 28** - O transporte do leite de cabra deve ser feito em condições higiênica s e que mantenham o leite ao abrigo do sol, da poeira, da chuva e do calor.
+reaproveitadas.
 
-**Art. 29** - Não é permitido para fins comerciai s a mistura do leite de cabra com qualquer outro de qualquer espécie.
+$ 58 - As embalagens deverão conter a denominação
 
-#### CAPÍTULO VII DAS ANÃLISES
+"leite de cabra" e outras especificações que caracterizem seu beneficiamento, o beneficiador e a validade.
 
-**Art. 30** - A análise do leite de cabra, seja qual for o fim que se destine, abrangerá os caractere s organolép ticos e as provas de rotina, assim considera das:
+**Art. 28** - O transporte do leite de cabra deve ser feito em condições higiênicas e que mantenham o leite ao abrigo do sol, da poeira, da chuva e do calor.
+
+**Art. 29** - Não é permitido para fins comerciais a mistura do leite de cabra com qualquer outro de qualquer espécie.
+
+#### CAPÍTULO VII DAS ANÁLISES
+
+**Art. 30** - A análise do leite de cabra, seja qual for o fim que se destine, abrangerá os caracteres organolépticos e as provas de rotina, assim consideradas:
 
 -8-
 
-a) carac teres organ olépti cos (cor, cheiro , sabor e aspec to), tempe ratura e lacto -filtra ção;
+al caracteres organolépticos (cor, cheiro, sabor e aspecto), temperatura e lacto-filtração;
 
-b) densid ade pelo lacto- densím etro a + 15QC (quig ze graus centíg rados ) positi vos;
+b) densidade pelo lacto-densimetro a + 159C (quin ze graus centígrados) positivos;
 
-c) acidez pelo acidím etro Dorni c, consid erand o-se prova compl ement ar a cocção do álcoo l ou ali- zarol;
+C) acidez pelo acidímetro Dornic, considerando-se prova complementar a cocção do álcool ou alizarol;
 
-d) gordu ra pelo métod o de Gerbe r;
+a) gordura pelo método de Gerber; el extrato seco desengordurado, por discos, tabe-
 
-e) extrat o seco desen gordu rado, por disco s, tabelas ou aparel hos aprop riados .
+las ou aparelhos apropriados.
 
-**Art. 31** - Dada a impre cisão das prova s de rotina , para que o leite de cabra possa ser consid erado anorm al ou fora do padrão , deverá ser subme tido a, pelo menos , 03 (três) prova s de rotina ou a 01 (uma) prova de rotina e 01 (uma) outra de precis ão.
+**Art. 31** - Dada a imprecisão das provas de rotina,
 
-Parág rafo único - Consi deram -se prova s de preci - são:
+para que o leite de cabra possa ser considerado anormal ou fora do padrão, deverá ser submetido a, pelo menos, 03 (três) provas de Iotina ou a 01 (uma) prova de rotina e 01 (uma) outra de precisão.
 
-a) determ inação do índice de refraç ão no soro cu- prico;
+Parágrafo Único - Consideram-se provas de precisão:
 
-b) determ inação do Índice criosc ópico .
+a) determinação do índice de refração no soro cúprico;
 
-**Art. 32** - SÓ pode ser benef iciado o leite de cabra consid erado norma l, sendo proibi do o beneficiame nto do leite que:
+b) determinação do índice crioscópico.
 
-a) proven ha de propri edade interd itadas ;
+**Art. 32** - só pode ser beneficiado o leite de cabra considerado normal, sendo proibido o beneficiamento do leite que:
 
-b) revele presen ça de germe s patog ênicos ;
+a) provenha de propriedade interditadas;
 
-c) esteja adulte rado ou frauda do, revela ndo presença de colos tro ou leite de retenç ão;
+b) revele presença de germes patogênicos;
 
-d) aprese ntem modif icação em suas propri edade s or ganol éptica s, inclus ive impur ezas de qualq uer nature za e acidez inferi or a 15Q D ( quinze graus Dornic ) ou super ior a 20Q D (vinte graus Dorni c);
+c) esteja adulterado ou fraudado, revelando presença de colostro ou leite de retenção;
 
-e) revele na prova de reduta se, contam inação ex- cessiv a, com descor ament o, em tempo inferi or a 2h30m in (duas horas e trinta minut os);
+a) apresentem modificação em suas propriedades or ganolépticas, inclusive impurezas de qualquer natureza e acidez inferior a 150 D ( quinze graus Dornic) ou superior a 208 D (vinte graus Dornic);
 
-f) coagu le pela prova do álcoo l ou aliza rol.
+e) revele na prova de redutase, contaminação excessiva, com descoramento, em tempo inferior a 2h30min (duas horas e trinta minutos);
 
-**Art. 33** - Ji1.a.J:a determ inação do padrão bacte rioló- gico e das enzim as do leite, adotam -se as prova s de reduta se, fos- fatase , perox idase, contag em micro biana e teste de presen ça de coli forme s.
+f) coagule pela prova do álcool ou alizarol.
+
+**Art. 33** - Para determinação do padrão bacteriológico e das enzimas do leite, adotam-se as provas de redutase, fosfatase, peroxidase, contagem microbiana e teste de presença de coli formes.
 
 -9-
 
-**Parágrafo único** - Para o leite pasteurizado,a pr2 va de fosfatase deve ser negativa e a de peroxidase positiva.
+Parágrafo Único - Para o leite pasteurizado, a pro
 
-**Art. 34** - Só será permitida a exposição a venda de leite de cabra e seus derivados, nos estabelecimentos comerciais que disponham de sistema de frios exclusivos à sua conservaçao ou com uma seção para esse fim, condicionada às peculiariedades da tecnologia específica para cada produto.
+va de fosfatase deve ser negativa e a de peroxidase positiva.
 
-**Art. 35** - ~ proibida a abertura da embalagem do leite de cabra para venda facilitada do produto, salve quando destinada ao consumo imediato nas leiterias, cafés, bares e outros estabelecimentos que sirvam refeições.
+**Art. 34** - Só será permitida a exposição à venda
+
+de leite de cabra e seus derivados, nos estabelecimentos comerciais que disponham de sistema de frios exclusivos à sua conservação ou com uma seção para esse fim, condicionada às peculiariedades da tecnologia específica para cada produto.
+
+**Art. 35** - É proibida a abertura da embalagem do
+
+leite de cabra para venda facilitada do produto, salve quando destinada ao consumo imediato nas leiterias, cafés, bares e outros estabelecimentos que sirvam refeições.
 
 #### CAPÍTULO VIII DOS BENEFÍCIOS
 
-**Art. 36** - Para os produtores de leite de cabra, cadastrados ou registrados na Associação Paraibana dos Criadores de Caprinos e Ovinos, serão oferecidos os seguintes benefícios:
+**Art. 36** - Para os produtores de leite de cabra,
 
-I - assistência técnica através dos órgãos of i- ciais;
+cadastrados ou registrados na Associação Paraibana dos Criadores de Caprinos e Ovinos, serão oferecidos os seguintes benefícios:
+
+I - assistência técnica através dos órgãos oficiais;
 
 II - controle sistemático das doenças infecto-con tagiosas;
 
-III - apoio para credenciamento junto aos Órgãos financiadores oficiais e privados para operações de custeio e investimentos na exploração leiteira caprina (produção e beneficiamento) através de linha de crédito especial;
+III - apoio para credenciamento junto aos órgãos financiadores oficiais e privados para operações de custeio e investimentos na exploração leiteira caprina (produção e beneficiamento) através de linha de crédito especial;
 
 IV - comercialização do produto estimulada pelo Go verno do Estado;
 
@@ -261,16 +313,20 @@ VIII - infraestrutura especial para os criadores de cabras leiteiras nos recinto
 
 -10-
 
-IX - acesso aos serviço s de insemin ação artific ial e transfe rência de embriõ es, bem como oferta de reprod utores e matriz es selecio nados, visando a melhor ia genéti ca de caprin o-cultu ra leiteir a.
+IX - acesso aos serviços de inseminação artificial e transferência de embriões, bem como oferta de reprodutores e matrizes selecionados, visando a melhoria genética de caprino-cultura leiteira.
 
 #### CAPÍTULO X DAS DISPOSIÇÕES
 
-**Art. 37** - As penalid ades imputa das pelo não cum- primen to do estabe lecido nesta Lei, serão aquela s previs tas na le- gislaçã o pertine nte.
+**Art. 37** - As penalidades imputadas pelo não cumprimento do estabelecido nesta Lei, serão aquelas previstas na legislação pertinente.
 
-**Art. 38** - A aplicaç ão das dispos ições desta Lei se fará na conform idade e em obediê ncia ao previs to nas normas técnicas a serem baixad as pela Secret aria de Estado da Agricu ltura e normas do código de Saúde Públic a do Estado ou Federa l.
+**Art. 38** - A aplicação das disposições desta Lei
 
-**Art. 39** - Esta Lei entrar á em vigor na data da sua publica ção, revoga das as dispos ições em contrá rio.
+se fará na conformidade e em obediência ao previsto nas normas técnicas a serem baixadas pela secretaria de Estado da Agricultura normas do código de Saúde Pública do Estado ou Federal.
 
-PALÃCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa , 06 de julho de 1992; 104Q da Proclam ação da Repúbl ica.
+**Art. 39** - Esta Lei entrará em vigor na data da sua publicação, revogadas as disposições em contrário.
 
-Miguel Barrei ro Neto Secret ário da Agricu ltura, Irrigaç ão e Abaste ciment o
+PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 06 de julho de 1992; 1048 da Proclamação da República.
+
+GOVERNADOR,
+
+Miguel Barreiro Neto Secretário da Agricultura, Irrigação e Abastecimento

@@ -13,24 +13,26 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 7.412, de 07 de outubro de 2003
 
-PUBLICADO DIÁRIO OFICIAL NESTA DATA
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Em,~/ J(} /Q~ llABINEêiv1L DÔGoveRNÃiíôii ESTADO DA PARAÍBA
+PUBLICADO DIÁRIO OFICIAL NESTA DATA Em. 08/ 10/03 GABINETE CIVIL DO GOVERNADOR
 
-LEI Nº 7.412 , DE 07 DE OUTUBRO DE 2003
+ESTADO DA PARAÍBA
+
+LEI N° 7.412 • DE 07 DE OUTUBRO DE 2003
 
 Denomina de Professor Horácio Machado de Oliveira, o prédio do Colégio Estadual no Município de Serra Redonda, e dá outras providências.
 
 O GOVERNADOR DO ESTADO DA PARAÍBA:
 
-Faço scber que o Poder Legislativo decrelo e eu scnclono e seguinte Lei;
+Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-Ar!. 1° • Fico denominado de Professor Horócio Mcchcdo de Oliveirc, o prédio do Colégio Estadual locolizcdo no conjunto Severino Ccvclconti de Feries. no Municfpio de Serro Redondo. neste Estado.
+**Art. 1º** - Fica denominado de Professor Horácio Machado de Oliveira, o prédio do Colégio Estadual localizado no conjunto Severino Cavalcanti de Farias, no Município de Serra Redonda, neste Estado.
 
-Ar!. 2° • Este Lei entro vigor na dota de suo publiccçõo.
+**Art. 2°** - Esta Lei entra vigor na data de sua publicação.
 
-Ar!. 3° • Revogam-se as disposiçõo em conlrório
+**Art. 3°** - Revogam-se as disposição em contrário
 
-PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA. em Joõo Pessoa, 07 de outubro de2003; 114° da Proclomoçõo do República.
+PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 07 de outubro de 2003: 114° da Proclamação da República.
 
-<-~~ ~""-~ "'~ ~ iÀÃRIA LAUREMILIA ASSIS DE LUCENÀ' Governadora em Exercício
+MARIA LAUREMILIA ASSIS DE LUCENA Governadora em Exercício

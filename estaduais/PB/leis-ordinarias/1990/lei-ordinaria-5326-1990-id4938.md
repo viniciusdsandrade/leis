@@ -13,26 +13,28 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.326, de 12 de outubro de 1990
 
-GOVÊRN O DA PARAIBA
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI N. 0 5.326 , de 12 de outubro de 19 90
+LEI N.° 5.326 , de 12 de outubro de 1990
 
-Reconhe ce de Utilidad e Pública a Associaç ão Comunit ária do Sítio Pau-Dár co no Municíp io de Tavares- Pb.
+Reconhece de Utilidade Pública a Associação Comunitária do Sítio Pau-dár co no Município de Tavares-pb.
 
-O GOVERN ADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanc10no a seguinte Lei:
+O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 10** - Fica reconhe cida de utilidad e pública a Associação Comunit ária do Sítio Pau-Dár co, Municíp io de Tavares - PB.
+**Art. 1º** - Fica reconhecida de utilidade pública a Associação Comunitária do Sítio Pau-Dárco, Município de Tavares - PB.
 
-**Art. 20** - Revogam -se as disposiç ões em contrár io.
+**Art. 2º** - Revogam-se as disposições em contrário.
 
-**Art. 30** - Esta Lei entrará em vigor na data de sua p~ blicação .
+**Art. 3º** - Esta Lei entrará em vigor na data de sua pu blicação.
 
-PALÃCIO DO GOVERNO DO ESTADO DA PARA!BA, em João Pessoa, de de 1990; 1020 da Proclama ção da Repúbli ca.
+PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, de de 1990; 1028 da Proclamação da República.
 
-;J ' L- 1 ~~ TARC!SIO DE MIRANDA BURITY GOVERNADOR
+LiL
 
-Artur Gonçalv es Ribeiro Secretá rio da Justiça
+TARCÍSIO DE MIRANDA BURIT GOVERNADOR
 
-/nvs
+Artur Gonçalves Ribeiro Secretário da Justiça
 
-P'/ filJ Cr L -~ .Ci D. OF ICI AL DI.S1'A DA TA r. fi / \_l\_f:1 \_ / 19DO~R. qAJll'ffiTF '1'/ 'l. DO GOVERNA
+/nvs maLICES A O D. OFICIAL
+
+DESTA DATA Bon 13: 10 | 199 GABINETE TVII. DO GOVERNADOR

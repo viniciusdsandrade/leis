@@ -13,26 +13,30 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.690, de 21 de dezembro de 1992
 
-- GOVERNO DA P ARA1BA
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI N. 0 5.690 , de 21 de dezembro de 19 92
+LEI N.° 5.690 , de 21 de dezembro de 1992
 
-Denomina de Escola Estadual de 10 Grau "Joaquim Viriato de Sousa" a Escola Es tadual de 10 Grau do Sítio Cardoso dos Viriatos, no município de Itaporanga- PB.
+Denomina de Escola Estadual de 18 Grau "Joaquim Viriato de Sousa" a Escola Es tadual de 1º Grau do Sítio Cardoso dos Viriatos, no município de Itaporanga- PB.
 
-O GOVERNADO R DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanc10no a seguinte Lei:
+O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 10** - Fica denominada de Escola Estadual de 10 Grau "Joaquim Viriato de Sousa", à atual Escola Estadual de 10 Grau do sítio Cardoso dos Viriatos, no município de Itaporanga(PB )
+**Art. 1º** - Fica denominada de Escola Estadual de 1° Grau "Joaquim Viriato de Sousa", à atual Escola Estadual de 1º Grau do Sítio Cardoso dos Viriatos, no município de Itaporanga (PB)
 
-**Art. 20** - Esta Lei entra em vigor na data de sua publicação.
+**Art. 2º** - Esta Lei entra em vigor na data de sua publicação.
 
-**Art. 30** - Revogam-se as disposições em contrário.
+**Art. 3º** - Revogam-se as disposições em contrário.
 
-PALÃCIO DO GOVERNO DO ESTADO DA PARA!BA, em João Pes soa, 21 de dezembro de 1992; 1040 da Proclamação da República.
+PALÁCIO DO GOVERNO DO ESTADO DA PARAIBA, em João Pes soa, 21 de dezembro de 1992; 1048 da Proclamação da República.
 
-~J>...-- C!CERO LUCEN GOVERNADOR EM
+lien CÍCERO LUCENA GOVERNADOR EM EXERCÍCIO
 
 Sebastião Guimarães Vieira Secretário da Educação e Cultura
 
-CAE/nvs
+CAE/ nvs MALICADO NO D. OFICIAL
 
-~FADO NO D. OFICIAL i)F'\ TA DA TA ....~ /:J \_\_ j 199 ,2\_ ~ GOVER.NADOJ. :~J!J'S2f3> ·
+DESTA DATA
+
+| Bom 212 | 19 | / 1992 |
+|---|---|---|
+| Ei SINETE. |  | O GOVERNADOR |

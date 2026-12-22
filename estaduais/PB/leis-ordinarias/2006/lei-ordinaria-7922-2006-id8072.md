@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 7.922, de 04 de janeiro de 2006
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 -PUBLICADO NO DIARIO OFICIAL NESTA DATA.
 
 EM: 2.. \_) . . . J.. . . . -1 .D.6.....- Ca s·ã· Civil do Governador

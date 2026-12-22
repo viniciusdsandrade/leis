@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 7.743, de 18 de maio de 2005
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 l"llBLICAOO NO DIARiO OFICIAL NESTA 1 t;i\
 
 Em,.l!i1..}5\_ ;\_Qfj\_, '1ABINETE CML DO GO,\l'ERNA{)(m

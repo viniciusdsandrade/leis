@@ -13,6 +13,8 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 247, de 02 de maio de 2017
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 DECRETO LEGISLATIVO Nº 247, DE 02 DE MAIO DE 2017.
 
 Declara de utilidade pública, para fins de desapropriação, o imóvel que menciona e dá outras providências.

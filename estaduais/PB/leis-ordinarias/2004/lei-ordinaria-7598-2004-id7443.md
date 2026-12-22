@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 7.598, de 28 de junho de 2004
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 1'1Jl!LICAD0 DIÁIUO OVICIAL Ne!ITll DATA Em 'J. f}J {JÚ t 1ffp rJ.SiNETE C!VlL 00 OOVERNÃ
 
 LEIN" 7.598 'DE 28 DE JUNHO DE2004.

@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.972, de 13 de novembro de 2009
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 l.EI N" H. 972 • DE 1:J DE NOV;:MHRO DE 21"'9 AUTORIA: PODER EXECUTIVO
 
 Dispõe sobre a concessão de direito real de uso sobre terras públicas ao INCRA. referente ao Projeto de Irrigação das Várzeas de Sousa (PIVAS), e sobre a posterior doação com encargo dessas terras aos pequenos agricultores selecionados e dá outras providências.

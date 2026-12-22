@@ -13,28 +13,34 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 9.816, de 06 de julho de 2012
 
-Cerlifico,par8 O~ dovidot fim, QU0 O~ ! "
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI fOI public3da no ()OF O~.... ...,.. .... <201.~ ... '~ . ~
+Certifico, para os devidos fins, que esta
 
-- ' /':--\_ N(,",. Do,,, .. \_.\_--\_.\_ 08-1 -- i
+LEI foi publicada no DOE Nosta Data. - 08 : 07 / 2012
 
-'- . , , G---;;r;:-,CCéE<W-º"'---K~s:\_0...\_;;.\_s!\_.\_ .u I r3 X\)Cu tfV ~'::A R'"I (JI !'!- II \"J <lo f .l o:;.; LO[Jlsloçac da C O~Hl C ivil do Gov e,rn:-Ido t ~ " -: -=~ ESTADO DA PARAíBA
+Legislação da Casa Civil do Govorador
 
-LEI N" 9.816 ,DE OG DI~ JULIIO DE 2012 AUTORIA: DEPUTADO JOÃO GONÇALVES
+ESTADO DA PARAÍBA
 
-Reconhece de Utilidade Pública it Associação dos Moradores do s Expedicionários e Tamballzinho AM ET, localizada no Mil n icí pio de .Jono Pessoa, neste Estado
+LEI N° 9.816 , DE 06 DE JULIO DE 2012
 
-O GOVERNADOn DO ESTADO DA PARAÍBA :
+AUTORIA: DEPUTADO JOAO GONÇALVES
 
-Façu saber que o Poder Legislativo decreta c eu sallciono 11 seguinte Lei:
+Reconhece de Utilidade Pública à Associação dos Moradores dos Expedicionários e Tambauzinho - AMET, localizada no Município de João Pessoa, neste Estado
 
-AI"t.J" fica reconhecida de Utilidude Pública, a Associação dos Moradores dos Expedicionário e Tambauzinho - AMET, localizada no Município de João Pessoa, neste Estado.
+O GOVERNADOR DO ESTADO DA PARAÍBA:
 
-Art. 2" Esta L<::i entra el1l vigor na cinta de sua publicação.
+Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, cm João Pessoa , 06 de ,lu] 110 , de 2012; 124
+**Art. 1°** Fica reconhecida de Utilidade Pública, a Associação dos Moradores dos Expedicionário e Tambauzinho - AMET, localizada no Município de João Pessoa, neste Estado.
 
-da Proclamação da RCRública . /)
+**Art. 2°** Esta Lei entra em vigor na data de sua publicação.
 
-rL~ º~~JL--J RICARDO VIEIRA COUTINHO Governndor
+PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 06 de julho , de 2012; 124° da Proclamação da República.
+
+Ceu
+
+RICARDO VIEIRA COUTINHO
+
+Governador

@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 9.199, de 22 de julho de 2010
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 LEI N" 9.199 ,DE 22 DE JULHO DE 2010 AUTORIA: DEPUTADA FRANCISCA MOTTA
 
 Denomina de Antônio Costa Dantas o Distrito Industrial da cidade de Patos, neste Estado.

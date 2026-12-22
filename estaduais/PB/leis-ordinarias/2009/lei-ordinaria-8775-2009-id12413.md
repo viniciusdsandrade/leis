@@ -13,16 +13,32 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.775, de 15 de abril de 2009
 
-ESTADO nA PARAIBA ,.
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI Na!l . Tl5 DE 1 .) DE ABRIL. DE 2009.
+Certifico, para ins devidon fro S.2310 160400000
 
-In clui no Calendário de Eventos Tu rísticos da Panlíba o São João e São Pedro do Municípiu de PILAR, neste Estado.
+Gerência Executiva de Regimes Apre contapão da Casa Civil de Covemacer
 
-o GOVEHNADOR DO ESTADO DA PARAÍBA: Faço saber que o Pode r Legislativo uecrcta c eu sam:iono a seguinte Lei:
+ESTADO DA PARAIBA
 
-Art. 1" Fica incluído no Calendár'io de Eventos Turísticos da Paraíba o São João e São Pedr'o do Município de Pilar, neste Es tado.
+LEI N° 8.775 DE 15 DE ABRIL DE 2009.
 
-Ar/. 2" Esta Lei entra em Vlgor na data de sua publicação.
+Inclui no Calendário de Eventos Turísticos da Paraiba o São João e São Pedro do Municipio de PILAR, neste Estado.
 
-PALÁCIO 00 GOVERNO DO ESTADO DA PARAíBA, em João Pessoa, 15 de a bri I. de 2009.; 12 10 da Proclamação da República.
+O GOVERNADOR DO ESTADO DA PARAÍBA:
+
+Faço saber que o Poder Legislativo decreta e eu
+
+sanciono a seguinte Lei:
+
+**Art. 1°** Fica incluído no Calendário de Eventos
+
+Turísticos da Paraíba o São João e São Pedro do Município de Pilar, neste Estado.
+
+**Art. 2°** Esta Lei entra em vigor na data de sua
+
+publicação.
+
+PALÁCIO DO GOVERNO DO ESTADO DA
+
+PARAÍBA, em João Pessoa, 15 de abril de 2009.; 121° da Proclamação da República.

@@ -13,52 +13,60 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.973, de 23 de novembro de 2009
 
-CertIfico, pa~a os dGyidOt~ fil1:;, q'.JP \~S!,'
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI foi pubHcad<'1 nG U'X:.. n,:,:;~a Dzl3 .00000000000, J.?Il,c9. .- ~1'~\~-"':9>-.::t~""",\_,\_,. \_\_ , Gerén~l<l E;':ec\'·~-'~I -j-, 1:;(,,: ',i!",' .:i(,;,'.1 l · C L ·-'r;" !é'~:;\_';C cl~ C::,,'i:;:l' .1'1" ,1 : . ,'('in;~l!'"
+Certifico, para os devidos fins, que esta LEL foi publicada no DOE, neuta Data
+
+24/4 22009 5
+
+Gerência Erecurva de Reto de Ator e Lerastado de Cam Ovar mind\*
 
 ESTADO DA PARAÍBA
 
-LEI N° 8.973 • DE 23 DE novembro DE 2009.
+LEI N° 8.973 «DE 23 DE novembro DE 2009.
 
-Autoriza o Poder Executivo da Paraíba a contratar operação de crédito externo com () FIDA - Fundo Internacional de Desenvolvimento da Agricultura, no valor de até US$ 25.014.000,00 (vinte c cinco milhões c qllalof7.c mil dólares dos Estados Unidos da América), para fins de co~financiamento do PROCASE - Projeto de Desenvolvimento Sustentável do Cariri e Seridó. e dá outras providências.
+Autoriza o Poder Exccutivo da Paraíba a contratar operação de crédito externo com o FIDA - Fundo Internacional de Desenvolvimento no valor de até USS
 
-o Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta e eu sanciono a seguintc lci:
+25.014.000,00 (vinte e cinco milhões e quatorze mil dólares dos Estados Unidos da América), para fins de co-financiamento do PROCASE - Projeto de Desenvolvimento Sustentável do Cariri e Seridó, e dá outras providências.
 
-Art. r É o Poder Executivo autorizado a contratar, em nome do Estado da Parama, junto ao Fundo"lntemacional de Desenvolvimento da Agricultura - FlDA, operação de crédito extemo até o limite de US$ 25.014.000,00 (vinte c dnco milhões e quatorze mil dólares dos Estados Unidos da América).
+O Governador do Estado da Paraíba:
 
-**Parágrafo único.** Os recursos dessa operação dc crédiLo destinam-se ao financiamento parcial do Projeto de Desenvolvimento Sustentável do Cariri e Sefidó - PROCASE, e serão depositados em conta específica para tal finalidade.
+Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte lei:
 
-Art. ZO A operação de crédito referida no artigo anterior deverá ser realizada nas seguintes condições:
+**Art. 1º** É o Poder Executivo autorizado a contratar, em nome do Estado da Paraíba, junto ao Fundo Internacional de Desenvolvimento da Agricultura - FIDA. pração de crédito externo até o limite de US$ 25.014.000.00 (vinte e cinco milhões ‹ quatorze mil dólares dos Estados Unidos da América).
 
-T- devedor: Estado da Parailla;
+**Parágrafo único.** Os recursos dessa operação de crédito destinam-se 20 financiamento parcial do Projeto de Desenvolvimento Sustentável do Cariri e Seridó - PROCASE, e serão depositados em conta específica para tal finalidade.
 
-11 - creuor: Fundo Internacional para o Desenvolvimento da Agricultura (FIDA);
+**Art. 2º** A operação de crédito referida no artigo anterior deverá ser realizada nas seguintes condições:
 
-1II . valor: alé US$ 25.014.000,00 (vinte e cinco milhões e quutorl.e mil dólarc.~ do.s E.~tados Unidos da América);
+1 - devedor: Estado da Paraíba;
 
-IV - prazo de desembolso: sei~ anos, contados a pat1ir da vigêm:ia uo contrato;
+II - credor: Fundo Internacional para o Desenvolvimento da Agricultura (FIDA):
 
-v - carêncm: três anos, contado" a parlir lia uutu da apl"llVa\~-I\1 Jo empréstimo pelo board Jo FIDA;
+III -- valor: até US$ 25.014.000,00 (vinte e cinco milhões e quatorze mil dólares dos Estados Unidos da América);
 
-VI anlOrtil,<lçào: IS (quinze) <UIO:-'. em parcclas, pra:t.o:-. t: lIlocda ç~l<lh('kciJn:-. uos termos contratua1."':
+IV - prazo de desembolso: seis anos, contados a partir da vigência do contrato:
 
-VII -- Jmos: pagos na,\ mcsllla~ Jatas das amoni/,aç(lt's c t:alculado . . ~\)hfC 11 "'<Lldo Jl'\'l'dl1r do crnrré-~lilllO em lima taxa equivalente Jlãu ,>upcrior a 4.5'1, (qualrll \-ir",ula cil1co por ccnto) l!~!ahelccjda em ha'lc anual.
+V - carência: três anos, contados a partir da data da aprovação do empréstimo pelo board do FIDA;
 
-Parágrnfo único. As d<lln:-. de pag,lI11cntn do prim:ipal c d\)~ ('rh';u-gll~ I'inanceinh. prL'\ i... lu~ na minuta contratual. podcr:Jo Sl!f alteradas l'ilI fUlh,:ãll da dala de ~lIa :l~"ll1atllr<l.
+amortização: 15 (quinze) anos, em parcelas, prazos e mooda calahelecidos nos termos contratuais:
 
-Art. J" () Poder Executivo cOllsigllarú. no Plano Plurianual du Lsl~ld\l l' rIo . . On\"',llllCnt\l'" Anuais, dmantc o prazo estahelecido para o t'irJaIH:ialllcntll. 0'0 rCClIl'\lh Ilel'c ... ~<in() .. ,ll) atcndimcntn ti" contrapartida financeira do Estauo 110 rrnjcw e d\l\;J\./lC .. ... lIfiL'ic!lIl'." para a amortização do principal e do~ ll,:cssúrim, rc~ul\allll'''. elll cPlltnrrnidade CO!l1 a~ dispo .. u,:ôcs contidas 110 art. 10 Uíl presente Lei.
+VIL-juros: pagos nas mesmas datas das amortizações e calculados sohre isaklo devedor do empréstimo en umataxa equivalente não superior a 4.5% (quatro virgula cinco por centol estabelecida em base anual.
 
-Art. 4" Fica (l Poder Executivo e.sladual autonLado ;) cdebnll' L'onlral\l com a lhúào para cOIH.:c:>.são de garantia para a opemç50 de cridito de quc trata cs\;) Lu.
+**Parágrafo único.** As datas de pagamento do principal e dos encargos Enanceiros, previstos na minuta contratual, poderão ser alteradas ema função da data de sha assinatura
 
-~ I" Autoriza-'>c. paHl efeito das garallll<\s c contragarantia<; a St'll'lH llrcrccida~ para \\ l'lllnprimcnto 00 estabelecido ncst;J ki. durante (1 prazo de Yigên!.·l:l dI) contrato. a vincuhlçuO de parecias necessárias c sufiCIentes das cotas til' n:pani"üu constitucional das receitas de que o Estado é titulur, na forma 00:-' artigl''i 1:-7 l' ! )4, adt'111ai .. da . . f!.Tcilas auvindas dos imposto:-. referido" no artigo 155, CtlllSü;mle \1 pt'nll!~"'l\l\ do <Jrtigo 167, §4".ludos da Constituição Fcd!.'rul
+**Art. 3º** 0) Poder Executivo consignará. no Plano Plurianual do Estado e nos Orçamentos Anuais, cosente o prazo estabelecido para o financiamento, (» recorsos necessários do atendimento da contrapartida financeira do Estado no projeto e dotaçies suficientes para a amortização do principal e dos acessórios resultantes. en conformidade com as disposições contidas no art. 1° da presente Lei.
 
-**§2°** O prnccdilllcnt{) ilutOl'lzado no capul dC~\I: artigo snlnl'!llt' podem ~l'l ;l(]\llad\l na hip(lIcsc de inadimplemento, na data do vencimento, das llbní!açÚc\ pactuad:l'i pt'lo l\lucr Executivo com o J-<undo Intcm;:\(.:ional de DC ... cl1vlllviml'lllo Ja ,"\~riL'l!ltul'a (FI!) A 1
+**Art. 4º** Fica o Poder Executivo estadual autorizado a celebrar contrato coma linião para concessão de garantia para a operação de crédito de que trata esta Lei.
 
-**Art. 5°** Esta I.el enlra CIll vig(1r n<1 data da sua puhlicaçào. reVI)~ullJo ~e a~ Jlspml~'óe~ em . . 0111rário.
+$1" Autoriza-se, para efeito das garantas e contragarantias a seres «ferecidas para o cumprimento do estabelecido nesta lei, duranio o prazo de vigência do contrato. a vinculação do parcelas necessárias e suficientes das colas de repartição constitucional das receitas de que o Estado é titular, na forma dos artigos 157 c 1.59. arlemais das reccilas advindas dos impostos referidos no artigo 155. consoante o permissito de artigo 167, $4° todos da Constituição Federal.
 
-l'ALÁCIO 00 GOVERNO [lO ESTADO nA IJARAíUA. elll Jp:IO Pl'\~()~!,;; JU(' novcrnb rde 2009. 121 6 da Prodalllução da Repúhlica
+$2° O procedimento autorizado no caput desie artigo somente poderá ser acotado na hipótese de inadimplemento, na data do vencimento, das obrigaçies pactadas pelo Poder Executivo com o Fundo Intemnacional de Descuvolvimento da Agricultura (FIDA).
 
-/' "" /<1 , , , "/~/" ~/ / / é ("(,, / ~(//{ JOS~ItGIN(~ ARANHÃO ,
+**Art. 5°** Esta Lei entra em vigor na data da sua publicação, revogando-se is disposições em contrário.
 
-Govry'nador ,
+PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA. em Joao Pessoa, 23de novembrale 2009. 121° da Proclamação da Republica
+
+JOSE PARANOMARENUÃO
+
+Governador

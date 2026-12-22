@@ -13,56 +13,54 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.348, de 02 de janeiro de 1991
 
-GOV ÊRN O DA PARAIBA
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-5.3 48 , de 02 de jan eiro de 1991
+GOVÊRNO DA PARAIBA
 
-LEI N.
+| LEI N.° | 5.348 | , de | 02 | de | janeiro | de 1991 |
+|---|---|---|---|---|---|---|
+|  |  |  |  |  | Concede o título de Cidadã | Pa- |
 
-Con ced e o títu lo de Cid adã Pa-
+raibana a ANTONIA CAMARA SIMÕES.
 
-raib ana a ANTONIA CÃMARA SIM ÕES .
+O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-AÍBA: O GOV ERN ADO R DO ESTADO DA PAR eta e eu Faço saber que o Poder Legislativo decr sanc10110 a seguinte Lei:
+**Art. 1º** - Fica concedido o título de Cidadã Paraibana a ANTONIA CAMARA SIMÕES, conhecida como ANTONIETA MAROJA.
 
-de Cid adã Par aib a- Art . lQ - Fic a con ced ido o títu lo ida com o ANTONIETA MAROJA. na a ANTONIA CÃMARA SIM ÕES , con hec
+**Art. 2º** - Esta Lei entra em vigor na data de sua publicação.
 
-na dat a de sua pu- Art . 2Q - Est a Lei ent ra em vig or blic açã o.
+**Art. 3º** - Revogam-se as disposições em contrário.
 
-es em con trár io. Art . 3Q - Rev oga m-s e as dis pos içõ
+PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 02 de janeiro de 1991; 1029 da Proclamação da República.
 
-PARA1BA, em Joã o PALÃ.CIO DO GOVERNO DO ESTADO DA da Pro clam açã o da Rep úbl ica. Pes soa , 02 de jan eiro de 199 1; 102Q
+PARCESTO DE MIRAND BURITY? GOVERNADOR
 
-~~~C) - ITY \_,/ TARC1SIO DE MIRANDA BUR GOVERNADOR
+Artur Gonçalves Ribeiro Secretário da Justiça
 
-Art ur Gon çalv es Rib eiro Sec retá rio da Jus tiça
+Levy Leite Secretário das Finanças
 
-Lev y Lei te Sec retá rio das Fin anç as
+/nvs RELICADO NO D. OFICIAL
 
-/nv s
+DESTA DATA # 03, 01/199 BADINETE CIVIL DO GOVERNADOR Humberto Batista do Rêgo Secretário da Agricultura, Irrigação e Abastecimento
 
-• -.i<:ADO NO D. OFICIAL DESTA DATA i. ~-o~ 1 \_\_\_!?\_!\_\_} 1' 1'1 "4IADINETE Cl VlL DO GOVERNADOI. ---~· ·- ····------..J
+Geraldo Amorim Navarro Secretário da Segurança Pública
 
-Hum bert o Ba tist a do Rêg o Sec retá rio da Ag ricu ltur a, Irri gaç ão e Aba stec ime nto
+Carlos Pereira de Carvalho e Silva Secretário da Educação e Cultura
 
-Ger aldo Amo rim Nav arro Sec retá rio da Seg ura nça Púb lica
+José Carlos Dias de Freitas Secretário dos Transportes e Obras
 
-Car los Per eira de Car valh o e Sil va Sec retá rio da Edu caç ão e Cul tura
+Gilvan Amorim Navarro Secretário da Saúde
 
-Jos é Car los Dia s de Fre itas Sec retá rio dos Tra nsp orte s e Obr as
+Antonio Carlos Escorel de Almeida Secretário Chefe do Gabinete Civil
 
-Gil van Amo rim Nav arro Sec retá rio da Saú de
+Ramilton Sobral Cordeiro de Morais Secretário Chefe do Gabinete Militar
 
-Ant oni o Car los Esc ore ! de Alm eida Sec retá rio Che fe do Gab ine te Civ il
+Jovani Paulo Neto Secretário da Administração
 
-Ram ilto n Sob ral Cor dei ro de Mo rais Sec retá rio Che fe do Gab inet e Mi lita r
+Luiz Carlos Buriti Pereira Secretário Chefe do Gabinete do Planejamento e Ação Governamental
 
-Jov ani Pau lo Net o Sec retá rio da Adm inis traç ão
+José Ricardo Porto Secretário do Trabalho e Serviços Sociais
 
-Lui z Car los Bu riti Per eira Sec retá rio Che fe do Gab inet e do Pla neja men to e Açã o Gov erna men tal
+Otacílio Dantas Cartaxo Secretário da Indústria, Comércio e Turismo
 
-Jos é Ric ard o Por to Sec retá rio do Tra bal ho e Ser viç os Soc iais
-
-Ota cíli o Dan tas Car tax o Sec retá rio da Ind úst ria, Com érci o e Tur ism o
-
-Ade rnar Per eira Vie ira Sec retá rio do Des env olv ime nto Urb ano e Reg ion al
+Ademar Pereira Vieira Secretário do Desenvolvimento Urbano e Regional

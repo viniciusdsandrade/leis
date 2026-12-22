@@ -13,52 +13,52 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.561, de 14 de janeiro de 1992
 
-GOVÊ RNO DA PARAI BA
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI N. 0 5. 561 , de 14 de janeir o de 19 92
+LEI N.° 5.561 , de 14 de janeiro de 19 92
 
-Conce de o Titulo de Cidad ã Paraib ana à Srª MARIA ~LIA DUTRA GUIMARÃES e dá outras provid ências .
+Concede o Título de Cidadã Paraibana à sra MARIA AMÉLIA DUTRA GUIMARÃES e dá outras providências.
 
-O GOVE RNAD OR DO ESTADO DA PARAÍ BA: Faço saber que o Poder Legislativo decreta e eu sanc10no a seguinte Lei:
+O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-Art. lQ - Fica conce dido o Titulo de Cidad ã Paraib a- na a Srª MARIA AM~LIA DUTRA GUIMARÃES.
+**Art. 1º** - Fica concedido o Título de Cidadã Paraibana à Sra MARIA AMÉLIA DUTRA GUIMARÃES.
 
-Art. 2Q - Esta Lei entra em vigor na data de sua publicaç ão.
+**Art. 2º** - Esta Lei entra em vigor na data de sua publicação.
 
-Art. JQ - Revog am-se todas as dispo sições em centrá - rio.
+**Art. 3º** - Revogam-se todas as disposições em contrário.
 
-PALÃCIO DO GOVERNO DO ESTADO DA PARA!BA, em João Pes soa, 14 de janeir o de 1992; 104Q da clamaç ão da Repúb lica.
+PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pes soa, 14 de janeiro de 1992; 1049 da Proclamação da República.
 
-RO~LLD~O.-é..~/HA~ GOVERNADOR
+RONALDO CUNHA GOVERNADOR
 
-Inaldo Rocha Leitão Secre tário da Cidad ania e Justiç a
+Inaldo Rocha Leitão Secretário da Cidadania e Justiça
 
-José Soare s Nuto Secre tário das Finan ças
+José Soares Nuto Secretário das Finanças
 
-CAE/n vs
+CAE/ nvs MALCADO NO D. OFICIAL.
 
-KJIUCADO NO D. OFICIAL DEST/ \ D:\TA
+DESTA DATA Bas 151 01/1992 GARINETE CIVIL TO CEVIRNADOR
 
-\_\_\_\_/1;~~ L l~~-, \_\_\_\_l:I\_\_\_\_ ~'! ....\_ \_\_\_\_~~: .
+-2-
 
--2- Migu el Barr eiro Neto Secr etári o da Agri cultu ra, Irrig ação e Abas tecim ento
+Miguel Barreiro Neto Secretário da Agricultura, Irrigação e Abastecimento
 
-Marc os Benja min Soar es Secr etári o da Segu rança Públ ica
+Marcos Benjamin Soares Secretário da Segurança Pública
 
-Seba stião Guim arães Viei ra Secr etári o da Educ ação e Cult ura
+Sebastião Guimarães Vieira Secretário da Educação e Cultura
 
-Zenó bio Tosc ano de Oliv eira Secr etári o da Infra Estr utur a
+Zenóbio Toscano de Oliveira Secretário da Infra Estrutura
 
-José zuca More ir Secr etári o da Sa
+Jose Zuca Moreira Listosa Secretário da Saldo
 
-Gabi nete Civi l
+Secretário Chefe do Gabinete Civil
 
-José Gome s Lima Irmão Secr etári o Chef e do Gabi nete Mili tar
+José Gomes Lima Irmão Secretário Chefe do Gabinete Militar
 
-Solon Henr iques de Sá e Bene vides Secr etári o da Adm inist ração
+Solon Henriques de Sá e Benevides Secretário da Administração
 
-Ferna ndo Rodr igues Catã o Secr etári o do Plan ejam ento
+Fernando Rodrigues Catão Secretário do Planejamento
 
-Sôni a Mari a Germ ano de Figu eired o Secr etári a do Trab alho e Ação Soci al
+Sônia Maria Germano de Figueiredo Secretária do Trabalho e Ação Social
 
-João da Mata de Sous a Secr etári o da Indú stria , Com ércio , Turis mo, Ciên cia e Tecn olog ia
+João da Mata de Sousa Secretario da Indústria, Comércio, Turismo, Ciência e Tecnologia

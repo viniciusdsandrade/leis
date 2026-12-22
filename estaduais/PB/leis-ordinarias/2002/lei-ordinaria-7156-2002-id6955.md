@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 7.156, de 23 de agosto de 2002
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 ADO DIÁRIO í'I' ' Cf.Af'., !~E~11'A OATI •• (,6 .1\_./?. .@'> ~STADO DA PARAÍBA
 
 LEI N.º 7 .156 ,DE 23 DEAGOSTODE2002

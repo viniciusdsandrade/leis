@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 7.862, de 17 de novembro de 2005
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 - ·t!r /\_ /1 . ·..1;,... , ~~ - ' ,,,,., . IP. OMI O<JqFRNA~ ,. -- ..r."-1\_0\_\_\_\_
 
 PUHI 1, ~ 1 e r• l I • !t .t 1 011. l,\L

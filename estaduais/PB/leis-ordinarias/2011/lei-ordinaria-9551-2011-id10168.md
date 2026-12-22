@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 9.551, de 06 de dezembro de 2011
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 Certifico, para os devidos fins, que esta
 
 LEI foi publicada no DOE, ~11-' Nesta Data, -lj~\_n\_~u\_~ \_\_ '.lO11 ( (,/ r .. i\.] r: \_~,~.Q\..- Gerência Executiva de rwgistro de Atos e Legi~ação da Casa Civil do Governador

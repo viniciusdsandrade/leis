@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 158, de 17 de fevereiro de 2020
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 LEI C0t.1PlE~ENTAA 1Oi~'lieada f'I(\ OOE,Nesta Oa~a 1,st I Q~t I t6WJ ( 47 0 r1.uC!0 ~ . . ' d ~-rtr.lle AIII P ESTADO DA pA JGt~~ E" C'J~v, ~P MIM' , ~leõís1iêi O jje (iI5iI I..IV~ Go....... LEICOMPLEMENTAR N° 158 DE n DE FEVEREIRO DE 2020. AUTORIA: PODER JUDICIÁRI O
 
 Acrescenta dispositivo na Lei Complementar D° 96, de 03 de dezembro de 2010, que trata da atuação das equipes multidisciplinares.

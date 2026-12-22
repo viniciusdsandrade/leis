@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 6.894, de 02 de junho de 2000
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 eer Ltfi co. pata Os CICvluGS li\ • I" ' ) <>
 
 LEI foi publicada no DOE. nesta Data

@@ -13,86 +13,42 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.679, de 22 de dezembro de 1961
 
-GOV!tRNO DA PARAlElA
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI N .' 2.679 .de 22 de dezemhro d e 19 61
+LEI N.° 2.679 , de 22 de dezembro de 19 61
 
-. ~ . Crio o mUnlCl.pl(' de P09saüem
+Cria o município de Passagem e dá outras providências.
 
-c dú outras prov idencies.
+O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo, decreta e sanciono a seguinte Lei:
 
-o GOVERNADOR DO ESTADO DA "' ARAISA. Faço saber qU3 o Poder L egi slativo, decreta e eu sanciono a seguinte Lei: Art .. 12 - Fien cri ucl o CJ municfp i n de Passagem constituido
+**Art. 1º** - Fica criado o município de Passagem constituído com o território do distrito de Passogem, Arcía de Baraúna (... VETADO), conforme limites constantes da lei que fixa a Divisão Administrativa Judiciária do Estado.
 
-com o territ óri o do distrit o de Pü~I SOcenl, Ar c ü, de DllrE'l~nu ( ... VE'T ADO l.
+**Art. 2º** - As eleições para Prefcito, Vice-Prefeito e Vere adores, realizar-se-ão em data designada pelo Tribunal Regional Eleitoral, observado o disposto no art. 17, da Lei nº 321, de 8 de janeiro de 1949.
 
-c onforme limites constante s do l ei 'lue fixa o Divisão Aclministrut iv a e
+**Art. 3º** - Fica extinto o Sul Comissariado de Polícia do distrito de Passagem e criado no scu lugar o Comissariado de Polícia de i gun1 denominação com o respectivo suplente, na forma estabelecida pela lei estadual em vigor.
 
-Judici~riü do Estodo .
+**Art. 4º** - Para fazer face às despesos decorrentes da execução da presente Lei • Poder Executivo autorizado a abrir o crédito especial até a importância de d3 200.000,00 (duzentos mil cruzeiros).
 
-Art . 2Q: As elei ç ões paru Pre fei to , Vi ce- Pre f eito e Ver~
+**Art. 5º** - Enquanto não forem eleitos e empossados o Prefeito, Vice-Prefeito e Vercadores, o Governador nomeará um I'refeito inte- PUBLICADO NO D.O.
 
-odores, rcoli zl:lr- se-õ e. em dnta dc s i r:no do pele· Trihuno l !lcgi oruü Eleit oral,
+li. i. iATA rm241/2/19.64
 
-oh s ervado o di sposto 11 0 art . 17, do Lei n Q 321, de 3 de jan e ir o de 1949 .
+ef rino que assinará decretos "ad-referendum" da futura Câmara Municipal.
 
-Art. 3~ - F i co extint o o Suh-Comissoriado de Poli cio do
+**Art. 6º** - Esta Lei entrará en vigor na data de sua publica são, revogadas nE disposições em contrário.
 
-distrito de PossaBe!n c cria do n ·· s eu luga r o Ccroissoriodo de Policin de i
+Palácio do Govêrno do-Estado da Paraíba, em João Pessoa, 22 de Dezembro de 1961; 72º da Proclamação da Repubrica
 
-gUll l denominaçõo c om o rcspC!cti v o sup l ente , no f o rmo esto!Je lccido pe lo lO.
+Sameu
 
-cs toclu o l em vigor . , Art . 4~ - Porn fozcr ftLec OG dc epCSDS deC(lrrente s du cxc\_
+VETO PARCIAL
 
-cuçno dn presente Le i ficu o Pod er Exccuti vo Duto rizod o a abrir o cr~clito
+Por coerência com recente decisão governam en
 
-especial até a ir.lr ortnncin de (i:$ 200 . 000 , 00 (d uzent us mil cruzeiros ).
+tal, Veto parcialmente o art. 1°, do Decreto Legislativo n° 500, de 15 de de zembro corrente, que visa a criação do Município de Passagem, na parte que se refere ao Distrito de Salgadinho como uma das unidades administrativas integrantes da nova comuna, E que, pela Lei n° 2.676, de 22 de de zem bro de 1961, foi emancipado o distrito de Salgadinho, também, desmem brado, do Município de Patos e a sanção integral do Decreto em análise con flitaria com o ato anterior. Assim, utilizandp-me da prerrogativa que me
 
-Art . 52 - Enq uan to não fOl~r:!!l cl c it l.JS e cm!,">os s ad os o Prc-
+confere o art. 52, inciso Il, da Constituição do Estado, Veto-o, parcialmen - te, determinando a sua devolução à Assembléia Legislativa, para os devidos fins. Palácio do Govêrno do Estado da Paraba, em
 
-feito, Vicc- Pr efcit u c Ve read orc s , c Governodor !1(1!lCarÓ LU71 Prefeit o intc-
+João Pessoa, 22 de dezembro de 196l; 72º da Proclamação da Repúblia.
 
-PUDLJ:'I\DO NO D. O. 1; . 1, i. ATA
-
-r m .~.~. I\_/.L / 19\_M. .\_... . \_\_ . ey-~--- .. \_-
-
-rino que nS!;3:inoró decretos "od-referendlUl1 11 da futuro cDmnro ~~Iunici!)n l.
-
-Art. G!! \_ E!::ito Lc i ent rará em v igo r na dato de sua puh li c!!.
-
-çii'o, rcv ococ1as l' S di spe:siçõc s em c ont r ~rio .
-
-Pal~cio do Covêrno .9JL-tJstüáoda-P'"o ibn , em João Pe ssoa , /~
-
-2 2 de Dezemhr o de 1 96 1; 722 do P ocl rlllwçno do Rep(ll l Cp-<- ·-- ./
-
-------~----~~----~j
-
-VE TO PARCI/\L
-
-POf' coerência com pec e nle dec isão governa nl 0!2,
-
-tal , V OLO parcia l rnontc o 8rt. 19 , do Decreto Legislal ivo n 2 500 , de 15 de de
-
-zem bI"'o CO[,PCOlC . q ue vis a a cl'iaç5o do r-.. 1 unic rp i o de Passagem . na
-
-que se [' c repe ao Distr'iLO de Salgad i nho C0t11Q um a das uni dades ad ndnistra-
-
-tivas integI'antes da nova co m uml . E q ue. pe l a lo e i ,,2 2 . 676. de 22 de de
-
-z em l1[' 0 d e 1<)6 1, 10 1 en>"n ci pado o d i stl'ito de Sa Igadi nho, tam bêm, desm e~
-
-bI'ado , do M unicrp io de Pa t os e a s<J n ç50 IntelSI'a l do D ecI' eto em aná li se co!].
-
-tli u..lI"' i a corn o Dto anref' iop.
-
-Assirr! , utilizandp - rne d<:1 preI"'pogéltiva q uo me
-
-con l cf'c o aNo 52 , inciso li, dn ConsLÍl ui ç50 ci o Es tado , V eto-o , pa pcial m e n -
-
-te , de t C["111in;:,nd0 D su~ d evo lução 5 ASbcnibléi:J L eg i s lal i va . para os de vi dos
-
-ri ns .
-
-PLl Ié'lc io do Govê l'no do Est.3do da Par>arbn , em
-
-.J oão Pesso.:l , 22 de uezcll'!br'o de l CJ61 ; 72~ dn P r oclanlaç,rO da Hepúblim.
+GOVERNADOR (

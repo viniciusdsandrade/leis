@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 9.562, de 06 de dezembro de 2011
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 Certifico, para os devidos fins, que esta
 
 LEI foi publicad" no DOE, "L Nesta Data, .,.LLL 12 .. \_ \_ ~~ /;),J.Lj -, 11 .-,," " /'" f"" /;() A o:,...=<:~ Gerênc a Executiva de Registre de Atos e Legislação da Casa Civil do GO'lernador

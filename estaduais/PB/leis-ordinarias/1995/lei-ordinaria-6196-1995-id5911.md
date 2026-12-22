@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 6.196, de 26 de dezembro de 1995
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 LEINº 6.196 , DE 26 DE DEZEMBRO DE 1995
 
 Cria o 3° Juizado Especial Cível e o 2º Juizado Especial Criminal, da Comarca da Capital.

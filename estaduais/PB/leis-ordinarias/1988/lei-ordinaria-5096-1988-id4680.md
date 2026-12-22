@@ -13,26 +13,26 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.096, de 22 de novembro de 1988
 
-é GOVf:RNO DA PARAÍBA
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEIN . 0 5.096 , de 22 de novem bro de 19 88
+LEI N.° 5.096 , de 22 de novembro de 19 88
 
-Recon hece de Utilid ade Públic a a Associaç ão dos Advog ados do Vale do Piancó - ASSADVAP.
+Reconhece de Utilidade Pública a Associação dos Advogados do Vale do Piancó - ASSADVAP.
 
 O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 19** - Fica reconh ecida de Utilid ade Públic a, a Assoc ia çao dos Advog ados do Vale do Piancó - ASSADVAP, neste Estado .
+**Art. 1º** - Fica reconhecida de Utilidade Pública, a Associa ção dos Advogados do Vale do Piancó - ASSADVAP, neste Estado.
 
-**Art. 29** - Esta Lei entra em vigor na data de sua public a - ção.
+**Art. 2º** - Esta Lei entra em vigor na data de sua publica - ção.
 
-**Art. 39** - Revog am-se as dispo sições em contr ário.
+**Art. 3º** - Revogam-se as disposições em contrário.
 
-PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pesso a,22 de novem bro de 1988; 1009 da Procla mação da Repúb lica.
+PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 22 de novembro de 1988; 1008 da Proclamação da República.
 
-\_r~~m~lf' TARCI SIO DE MIRANDh·B~RITY J GOVERNADOR
+ARCISIO DE MIRANDA BURITY GOVERNADOR
 
-Waldy r Lira dos Secre tário da
+Waldyr Lira dos Santos Lima Secretário da dustiça
 
-..-c,~.on Henriq ue -=-ae Secre tá ri Gabi
+soton Henriques de sae Benevida Secretario Chefe do Gabinete PUBLICADO NO D. OFICIAL
 
-PUBUCADO NO D. OFICIAL DESTA DA TA Em~3 ! --~/ I 19 ~ OABINllTE : '. i. DO GOVERNADOR
+DESTA DATA B02.31.11\_/137 GABINETE IN i. DO GOVERNADOR

@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.516, de 23 de abril de 2008
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 •. . d Registro de Ator· e~rência ExecutIva-re.. ....' do Goverf\a·". t (., - '-..,..,..,,.......... C a~ -:,: ~·· "
 
 ESTADO DA PARAÍBA

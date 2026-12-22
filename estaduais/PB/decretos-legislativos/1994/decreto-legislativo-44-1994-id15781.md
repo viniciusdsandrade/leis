@@ -13,30 +13,36 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 44, de 14 de abril de 1994
 
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
+
 ESTADO DA PARAÍBA
 
-ASSEMBLÉIA LEGISLATIVA CASA DE EPITÁCID PESSOA
+ASSEMBLÉIA LEGISLATIVA
 
-DECRETO LEGISLATIVO NO 44 /94
+CASA DE EPITÁCIO PESSOA
 
-EstabeJle>ce a equivalência dos cafigos a que. se ne.£ene. o knt. 70 da Lei Complementem nQ 15 de 26 de £even.elno de 1993.
+DECRETO LEGISLATIVO NO 44 194
 
-A ASSEMBLÉIA LEGISLATIVA DECRETA
+Estabelece a equivalência dos cargos a que se refere o Art. 7º da Lei Complementar n° 15 de 26 de fevereiro de 1993.
 
-Ant. 10 - A fima.yiQAaQ.0Lo do GovoA.nad.ofL do Estado senJâ equivalente a do Pnesldente da A ssm blela Legislativa, sendo composta pon dois tenço [2/3] do. subsídios o. (í/3) de fiepues entação.
+A ASSEMBLEIA LEGISLATIVA DECRETA
 
-**§ 10.** - A fimuneAacão do lUce-GoveAnadon senã equivalente à do Deputado Estadual obedecendo a mesma composição definida no caput deste antigo.
+**Art. 1º** - A remuneração do Governador do Estado será equivalente à do Presidente da Assembleia Legislativa, sendo composta por dois terço (2/3) de subsídios e (1/3) de representação.
 
-**§ 20** - A fimunoAação do Secfietãfilo de Estado sonã equivalente ã do Deputado Estadual.
+**§ 19** - A remuneração do Vice-Governador será equivalente à do Deputado Estadual obedecendo a mesma composição definida no caput deste artigo.
 
-**§ 30** - A pllca-se o £atoa I A [um ponto o ito ) sobfie a fiemunefiação do SecfietÕAlo de Estado Incidente sobfie os valo fios au^enldos no mos de dezembfio de 1993.
+**§ 20** - A remuneração do Secretário de Estado será equivalente à do Deputado Estadual.
 
-Ant. 20 - As nmunenações pfievlstas neste afitlgo senão majofiadas nas mesmas condições e datas em que oconnenão neajustes pana os Deputados Estaduais.
+**§ 39** - Aplica-se o fator 1.8 lum ponto oito) sobre a remuneração do secretário de Estado incidente sobre os valores auferidos no mês de dezembro de
 
-Ant. 30 - Este Decneto Legislativo e.ntfva m vlgon. na data de sua publicação, fietfioagindo seus efeito s a 10 de 6eveaelno.
+**Art. 2º** - As remunerações previstas neste artigo serão majoradas nas mesmas condições e datas em que ocorrerão reajustes para os Deputados Estaduais.
 
-Ant. 40 - Revogam-se as disposições em contfiãnlo.
+**Art. 3º** - Este Decreto Legislativo entra em vigor na data de sua publicação, retroagindo seus efeitos a 1° de fevereiro.
 
-Paço da Assembleia Legislativa do Estado da Panalba, em João ves- soa 14- abnll de 1994.
+**Art. 4º** - Revogam-se as disposições em contrário.
 
-Pnesldente
+Paço da Assembléia Legislativa do Estado da Paraíba, em João "essoa 14 de abril de 1994.
+
+V FREIRE
+
+Presidente

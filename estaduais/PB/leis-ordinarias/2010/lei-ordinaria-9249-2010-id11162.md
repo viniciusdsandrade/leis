@@ -13,20 +13,24 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 9.249, de 11 de novembro de 2010
 
-LEI NU 9.249 ,DE 11 DE NOVEMBRO DE 2010 AUTORIA: DEPUTADO DUNGA JÚNiOR
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Reconhece de Utilidade Pública a Federaçã() de Apaes do Estado da Paraíba - FEAPAES· PB, localizada no l"lunicípio de João Pessoa, neste Estado.
+C.. nesta Pela 12010 12a. 2295c
 
-O GOVERNADOR DO ESTADO DA PARAÍBA :
+..
 
-Faço saber que o Poder Legislativo decreta c cu sanciono n seguinte Lei:
+LEI N° 9.249 , DE 11 DE NOVEMBRO DE 2010
 
-**Art. 1°** Fica reconhec ida de Utilidade Pública a Fed<.:ração d<.: Apacs do Estado da Paraíba - FEAPAES-PB,localizada no Município de João Pessoa. neste Estado.
+AUTORIA: DEPUTADO DUNGA JÚNIOR
 
-Art, 2 0 Esta Lei enU'a em vigor na data dc sua publicação.
+Reconhece de Utilidade Pública a Federação de Apaes do Estado da Paraíba - FEAPAESPB, localizada no Município de João Pessoa, neste Estado.
 
-PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, "1lI João Pessoa. 11 de nov embro , de 2010:\ 1220 da~ro lam,\lção da República.
+O GOVERNADOR DO ESTADO DA PARAÍBA:
 
-, . 1 I(j~ ~.'j'l/b 7/} . .aü~ JO~R\(; ~ARÃl\~.' \_
+Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-Goy 'rnador /..., AO ,. /
+**Art. 1°** Fica reconhecida de Utilidade Pública a Federação de Apaes do Estado da Paraíba - FEAPAES-PB, localizada no Município de João Pessoa, neste Estado.
+
+**Art. 2°** Esta Lei entra em vigor na data de sua publicação.
+
+PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 11 de novembro, de 2010; 122 da Proclamação da República.

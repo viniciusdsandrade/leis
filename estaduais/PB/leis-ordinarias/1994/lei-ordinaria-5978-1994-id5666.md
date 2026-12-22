@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.978, de 06 de dezembro de 1994
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 lt GOVERNO DA PARAÍBA
 
 LEI N.º 5. 978 ' e1e 06 de dezembro de 19 94

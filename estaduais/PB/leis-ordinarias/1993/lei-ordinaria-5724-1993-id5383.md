@@ -13,22 +13,26 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.724, de 22 de abril de 1993
 
-- GOVERNO DA PARAÍ BA
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI N.º s. 724 , de 22 de abril de 1993
+LEI N.º 5.724 , de 22 de abril de 1993
 
-Denomi na de "Dr. Vicent e Noguei ra Filho" o Posto de Saúde da Cidade de São João do Cariri e dá outras provid ências.
+Denomina de "Dr. Vicente Nogueira Fi- Iho" o Posto de Saúde da Cidade de são João do Cariri e dá outras providências.
 
-O GOVERNADOR DO ESTAD O DA PARAÍ BA; Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
+O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-Art. lQ - Fica oficial mente denomi nado de "Dr. Vicente Noguei ra Filho" , o Posto de Saúde do Estado , da cidade de São João do Cariri , deste Estado .
+**Art. 1º** - Fica oficialmente denominado de "Dr. Vicente Nogueira Filho", o Posto de Saúde do Estado, da cidade são João do Cariri, deste Estado.
 
-Art. 2Q - Revoga das as dispos ições em contrá rio, esta Lei entrar á em vigor na data da sua public ação.
+**Art. 2º** - Revogadas as disposições em contrário, esta Lei entrará em vigor na data da sua publicação.
 
-PALÃCIO DO GOVERNO DO ESTADO DA PARA!BA, em João Pessoa , 22 de abril de 1993; lOSQ da Proclam ação da Repúbl ica.
+PALÁCIO DO GOVERNO DO ESTADO DA PARAIBA, em João Pessoa, 22 de abril de 1993; 105º da Proclamação da República.
 
-Newton Vital Figuei redo Secret ário da Saúde
+ZOVERNADOI
 
-CAE/nv s
+Newton Vital Figueiredo Secretário da Saúde
 
-C L 'u . , ·'.O D. O F I ' L(l \TA te ~.r · r . . ií: ~ i j \_\_\_ j 19 . (} 'i.""I!-'.~ : V"U.. L>ü G O V E l l N AOOa .. \_M~·~. .~j),(
+CAE/nus PRETADO NO D. OFICIAL
+
+DATA
+
+1093 EM 23 SABUNS: i :"VIL DO GOVERNADOR

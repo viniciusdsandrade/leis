@@ -13,26 +13,24 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.936, de 06 de maio de 1994
 
-li GOVERNO DA PARAÍBA
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI N.º s.936 , de 06 de maio
+LEI N.° 5.936 , de 06 de maio de 1994
 
-RECONHECE DE UTILIDADE P0BLICA E DÃ OUTRAS PROVID~NCIAS.
+RECONHECE DE UTILIDADE PÚBLICA E DA OUTRAS PROVIDENCIAS.
 
-O GOVEH.NADOR DO ESTADO DA PARAÍBA: Fa~-o saber que o Poder Legislativo decreta e eu
+O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-sanc10no a srguinte Lei:
+**Art. 1º** - Fica reconhecida de Utilidade Pública a Associação dos Moradores do Distrito de Mata Redonda, com sede no Sitio Mata Redonda, S/N, Lugarejo, Alhandra/PB.
 
-Art. lo - Fica reconhecida de Utilidade Pública a Associação dos Moradores do Distrito de Mata Redonda, com sede no Sítio Mata Redonda, S/N, Lugarejo, Alhandra/PB.
+**Art. 2º** - Esta Lei entra em vigor na data de sua publicação.
 
-**Art. 20** - Esta Lei entra em vigor na data de sua publicação.
+**Art. 3º** - Revogam-se as disposições em contrário.
 
-**Art. 30** - Revogam-se as disposições em contrário.
+PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 06 de • maio de 1994; 1068 da Proclamação da República.
 
-PALÃCIO DO GOVERNO DO ESTADO DA PARA!BA, em João Pessoa, 06 de .maio de 1994; 1060 da Proclamação da República.
+o pe
 
-CAE/vls
+CÍCERO DE LUCENA GOVERNADOR
 
----·~. - . ·-,.. ,'"""'" . T, . ' .
-
-<'. 01 05 ;\_,,\_\_ .. '.
+CAE/v1s = 07 05 :COR

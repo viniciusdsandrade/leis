@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.242, de 01 de junho de 2007
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 ,tifico, para 0& devidos fins, .que esta ..., EI fQi." ,nUblicada no DOE, nesta Data ,,,, , ', . , C/D ' . . .i ' '';
 
 LEI N° 8 . 242

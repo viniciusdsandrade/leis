@@ -13,28 +13,38 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 9.899, de 05 de outubro de 2012
 
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
+
+Certifico, para os devidos fies. que esta
+
+LEI foi publicada no DOE, Nosta Data, 071 10 / 2012 Lena aúcia vá Gerência Exocuza da Registro de Atos e Legislação da Casa Civi do Governador
+
 ESTADO DA PARAÍBA
 
-LEI N" 9 , 899 , DE 05 DE OUTUBRO DE 2012 Al iTORIA: DEPUTADO RANIER\ PAULINO
+LEI N° 9.899 , DE 05 DE OUTUBRO DE 2012
 
-Di~põe sob,'c a classificação da Vi~ão MOllocular como deficiência vbual no Estado da Paraíba.
+AUTORIA: DEPUTADO RANIERY PAULINO
 
-o GOVERNADOR DO ESTADO DA PARAÍBA:
+Dispõe sobre a classificação da Visão Monocular como deficiência visual no Estado da Paraíba.
 
-Faço saber que o Podcr Lcgislativo decrcta c eu sanciono a scguinte Lei:
+O GOVERNADOR DO ESTADO DA PARAÍBA:
 
-**Art. 10** Fica c· ICl ~ si l'i cada como defici ênc ia v isual a Vi s:io Monocular.
+Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-Art. 2" ÁS dcsp('sas decorrentcs da aplicação dcsta
+**Art. 1°** Fica classificada como deficiência visual a Visão Monocular.
 
-Lei correrão à conta de dotações orçamentárias próprias, suplementadas se m:cessário.
+**Art. 2º** As despesas decorrentes da aplicação desta
 
-**Art. 3°** Esta L(·j entra em vIgor na data de s ua pllhli cnção
+Lei correrão à conta de dotações orçamentárias próprias, suplementadas se necessário.
 
-PALÁCIO DO GOVERNO DO ESTADO DA
+**Art. 3º** Esta Lei entra em vigor na data de sua publicação
 
-PARAíBA, em João Pessoa, 05 de o utubt'o , de 20 12; 124 da Proc'l amação da Rer'l ica. I
+PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 05 de outubro , de 2012; 124° da Proclamação da República.
 
-\ . ',1 /'.....
+collind
 
-'(Pv~ \, ~ , -'-><...~"--"'- J l~CARDO VIEIRA COnTINHO Governador
+Cou
+
+RICARDO VIEIRA COUTINHO
+
+Governador

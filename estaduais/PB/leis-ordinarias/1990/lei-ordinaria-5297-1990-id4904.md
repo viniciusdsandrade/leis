@@ -13,28 +13,28 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.297, de 17 de julho de 1990
 
-GOVÊR NO DA PARAIBA
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI N.º 5. 297 , de 17 de julho de 19 90
+LEI N.° 5.297 , de 17 de julho de 19 90
 
-Reconh ece de Utilida de Públic a Estadual a ACCD - Associ ação Comun itária de Cacimb a de Dentro .
+Reconhece de Utilidade Pública Estadual a ACCD - Associação Comunitária de Cacimba de Dentro.
 
-O GOVER NADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanctono a seguinte Lei:
+O GOVERNADOR DO ESTADO DA PARAÍBA: Paço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 10** - Fica reconh ecida de Utilida de Públic a Estadual a ACCD - Associ ação Comun itária de Cacimb a de Dentro .
+**Art. 1º** - Fica reconhecida de Utilidade Pública Estadual a ACCD - Associação Comunitária de Cacimba de Dentro.
 
-**Art. 20** - Esta Lei entra em vigor na data de sua publicaçã o, revoga das as dispos ições em contrá rio.
+**Art. 2º** - Esta Lei entra em vigor na data de sua риblicação, revogadas as disposições em contrário.
 
-PALÃCIO DO GOVERNO DO ESTADO DA PARA!BA, em João Pessoa, 17 de julho de 1990; 1020 da Proclam ação da Repúbl ica.
+PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 17 de julho de 1990; 102º da Proclamação da República.
 
-TARC!S IO DE MIRANDA BURITY GOVERNADOR
+'Lic
 
-Artur Gonçal ves Ribeiro Secret ário da Justiça
+TARCÍSIO DE MIRANDA BURITY GOVERNADOR
 
-/nvs
+Artur Gonçalves Ribeiro secretário da Justiça
 
-\_\_\_\_ \_\_\_\_\_\_ \_\_.. ,
+/nvs NURLICADO NO D. OFICIAL
 
-. Ct\DO NO D. OFICIAL ..
+DESTA DATA
 
-/ DESTA DATA / ,,\_ \_!f ; \_ O{ I 1" '10 i
+07/1990 GABINETE CIVIL DO GOTERNADOR

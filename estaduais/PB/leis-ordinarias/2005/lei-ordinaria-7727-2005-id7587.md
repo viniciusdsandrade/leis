@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 7.727, de 06 de maio de 2005
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 Certifico, para os devidos fins, que esta
 
 LEI foi publicada no DOE, Neata o.ta, o 6 t o S tJuo S r/ )\_, ~ ·- Cjr ...{ l,A Cj, 1..· jç' -<'.\_...'1 ll\ Gêfin-cie Executiva de Registro de Atos • legillac'ão da Casa Civil do Governador

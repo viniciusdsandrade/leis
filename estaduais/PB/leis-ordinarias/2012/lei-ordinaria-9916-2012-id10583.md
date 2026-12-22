@@ -13,34 +13,62 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 9.916, de 09 de novembro de 2012
 
-Certifico, para os devidos fin~, que esta
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI foi publicada no DOE., Nasta Data. , .... ,' I ,' /-,-JJJ J i { /~ / ..,~ C!\ c·, ,,-' Goréncla EX(icutl~a de Regis1ro de Atos e Lagi~18ç:Ao da Casa Ci .... 1I do Governador
+Certifico, para os devidos fins, que esta
 
-LEI N° 9.916 ,DE 09 DE NOVEMDRO DE 2012 AUTORIA: DEPUTADO RANlERY PAULlNO
+LEI foi publicada no DOE. Nesta Data, A 1 11 1 02012 Gerencia Execuliva de Registro de Atos e Legislação da Casa Civil do Governador
+
+ESTADO DA PARAÍBA
+
+LEI N° 9.916 , DE 09 DE NOVEMBRO DE 2012
+
+AUTORIA: DEPUTADO RANIERY PAULINO
 
 Altera a Lei n° 8.324, de 10 de setembro de 2007, e dá outras providências.
 
-O GOVERNADOR DO ESTADO DA PARAÍHA:
+O GOVERNADOR DO ESTADO DA PARAÍBA:
 
-Faço s\_aber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
+Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 10** Os dispositivos da Lei n° 8 .324. de 10 de setembro de 2007. passam a vigorar com a seguinte redação :
+**Art. 1°** Os dispositivos da Lei n° 8.324. de 10 de setembro de 2007, passam a vigorar com a seguinte redação:
 
-"Art. l° Os Poderes Executivo, Legislativo e Judiciário deverão promover campanha contiJ1uada de combate aos crimes de violência praticados contra a mulher. co m finalidade de coibir esta modalidade de delito.
+"Art. 1° Os Poderes Executivo, Legislativo e
 
-**Art. 2°** A campanha deverá ocorrer em todo o E stado da Paraíba, 'a través das seguintes ações:
+Judiciário deverão promover campanha continuada de combate aos crimes de violência praticados contra a mulher. com finalidade de coibir esta modalidade de delito.
 
-I - divulgação da Lei Maria ela Penha; rI - divulgação dos principais fatores que ensejam os crimes de violência contra íl mulher e das fonuas de minimizá-los 111 - conscientização da população a fim ele qu e denuncie os crimes de violência praticados contra a mulher;
+**Art. 2°** A campanha deverá ocorrer em todo o
 
-IV - divulgação dos crimes de violêilciacontra a mulher, desde qu e expressamente autorizado pela vítima.
+Estado da Paraíba, através das seguintes ações:
 
-**Art. 3** 0 As des pesas decorrentes da aplicação desta Lei ocorrerão à conta de dotações orçamentádas próprias destinadas à comunicação."
+I - divulgação da Lei Maria da Penha;
 
-**Art. 2°** Esta Lei entra em vigor na data de sua pu bl icação.
+II - divulgação dos principais fatores que
+
+ensejam os crimes de violência contra a mulher e das formas de minimizá-los
+
+III - conscientização da população a fim de que
+
+denuncie os crimes de violência praticados contra a mulher;
+
+IV - divulgação dos crimes de violência contra a
+
+mulher, desde que expressamente autorizado pela vítima.
+
+ESTADO DA PARAÍBA
+
+**Art. 3°** As despesas decorrentes da aplicação
+
+desta Lei ocorrerão à conta de dotações orçamentárias próprias destinadas à comunicação."
+
+**Art. 2º** Esta Lei entra em vigor na data de sua publicação.
 
 **Art. 3°** Revogam-se as disposições em contrário.
 
-PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 09 ele novembro , de 2012; 1240 da
+PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 09 de novembro , de 2012; 124° da Proclamação da República.
 
-~ ~~~ j Pmd,m'ç'o d, Tr~J,o '-.../)J:;;:.. RICARDO VIEIRA COUTINHO Governador
+Vicado Calial
+
+RICARDO VIEIRA COUTINHO
+
+Governador

@@ -13,6 +13,8 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 226, de 03 de novembro de 2009
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 ESTADO DA PARAiBA ASSEMBLÉIA LEGISLATIVA
 
 DECRETO LEGISLATIVO Nº 226, DE 03 DE NOVEMBRO DE 2009

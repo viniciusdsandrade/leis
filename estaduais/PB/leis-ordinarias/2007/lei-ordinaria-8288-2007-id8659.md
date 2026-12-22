@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.288, de 11 de julho de 2007
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 CertIfico, para os devidos fins, que estI. L ·1 foi publicada no DOE, nesta Data 0+ .. ';-. . . ~... I • •~(. ~. Gerênci xecutiva de Registro de At06 e .~ ~ . Legls1ac' ~ .<a Casa Civil do Govemador ,\_ ....~ .r;.ç ESTADO DA PARAÍBA
 
 LEI N° 8 . 2 88 ,DE 11 DE JULHO DE 2007

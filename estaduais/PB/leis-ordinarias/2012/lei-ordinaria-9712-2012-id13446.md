@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 9.712, de 25 de maio de 2012
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 Certifico, para 0$ devidos fins, que esta
 
 LEI foi pUblicada no DOE, N .... O,;t,"~L;\_9..~J"' .fJ5!(,;{, , ~\ ~,-- ~:;:,~~0.., \_\_ ",\_0.a"\_","CZl. ... \_, Gerê"cfa EXQC\ltíll~1 f.k~ Hogi~Hru iJi:J ,1"iC.~ B legislação da Can.a Civil do GO\'üiTI,1J(.lI'

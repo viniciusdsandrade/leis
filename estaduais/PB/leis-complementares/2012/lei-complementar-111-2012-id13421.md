@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 111, de 14 de dezembro de 2012
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 ~,para os devidos fins, que esta
 
 LEI COMPLEMENTAR 101 publicada no n OE, Nes!, Data, f} " 1f!.J. 30/,;{ r , ,..--r J(jlO: ..>0'1 "'e'"'r.":·n~cia'-;.E'::xe'"'c-"'ut""iva-dc !?gistro e Atos , Q legístação da Casa Civil do Governador ESTADO DA PARAIBA

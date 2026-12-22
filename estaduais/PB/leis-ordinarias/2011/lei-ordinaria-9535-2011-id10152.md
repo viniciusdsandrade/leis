@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 9.535, de 30 de novembro de 2011
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 Certifico, para os devidos fins, que esta
 
 LEI foi publicada no DOE:, Ne.,. Data, (1~,"\_y'\_,J.J2j1 / f r ,,/ ,.- =r.l",,"lJl0 \_\.!d CA - 0\ Ger6neia Executiva {le Registro d'ãÃÍÕsT l.egisfaçio da Casa Civil do Governador

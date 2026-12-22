@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.151, de 05 de janeiro de 2007
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 PUBLICADO NO OIARIO OACIAL NESTA DATA .t.:.. EM:•... \_ /\_Qj \_ \_t .oL\_ Casa Civil do Gove r~~
 
 ESTADO DA PARAÍBA

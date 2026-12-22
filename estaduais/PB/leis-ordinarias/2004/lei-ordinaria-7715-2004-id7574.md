@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 7.715, de 28 de dezembro de 2004
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 PUBLICADO NO D/AR/O OFICIAL : ":STA DATA fE l~\_ 1\_cl
 
 Em, Gêlllli!Uf.Cl\lil.JlO GUV~

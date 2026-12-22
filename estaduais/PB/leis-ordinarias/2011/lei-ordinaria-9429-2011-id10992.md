@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 9.429, de 12 de julho de 2011
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 LEI N° 9.429 ,DE 12 DE julho DE 2011 AUTORIA: PODER EXECUTIVO
 
 Autoriza o Poder Executivo a abrir ao orçamento vigente Crédito Especial no valor que especifica e dá outras providências.

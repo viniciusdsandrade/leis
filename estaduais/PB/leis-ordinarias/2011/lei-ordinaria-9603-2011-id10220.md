@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 9.603, de 21 de dezembro de 2011
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 Certifico. para os devidos fins. que esta
 
 LEI foi publicada no DOE. '" , .iq !.CJolí "0L1i.'De" 2ES.-'-~--"'·-4- .\..(" ~;:-- }0,'K.l\ ...~Y.ôJ2>.\_ , .. "' \_\_:l.C\_ \_ 'Gêrimcb E"':l)cl.;\h,,,, d<;' h'('\""iS'd':.J ül': Atos a Legislação da Caf>a Ci'/il do GDvemador

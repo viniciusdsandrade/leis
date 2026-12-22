@@ -13,20 +13,26 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 9.251, de 11 de novembro de 2010
 
-; ..:; , .; ~ , . f; :: :-. f l .~ : :: ·· ; ) :.: :) ~ .. . , .
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI N" 9.251 ,DE 11 DE NOVEMBUO DE 2010 AUTORIA: DEPUTADO GERVÁSIO MAlA
+Certifico, para os devidos fins cue os ¡El foi publicada no DOE, nesse Def \_121 11/ 20/0
 
-Reconhece de Utilidade Pública II Associaçiio Unjiio Espírita Irmãos da Caridade, localizada no Município de João Pessoa, neste Estado.
+Geróncio Execut i paigachada Cacete
+
+LEI N° 9.251 , DE 11 DE NOVEMBRO DE 2010
+
+AUTORIA: DEPUTADO GERVÁSIO MALA
+
+Reconhece de Utilidade Pública a Associação União Espírita Irmãos da Caridade, localizada no Município de João Pessoa, neste Estado.
 
 O GOVERNADOR DO ESTADO DA PARAÍBA:
 
-Faço saber que o Poder Lcgislatjvo decretll e cu sanciono a seguinte Lei:
+Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-Arl. 1° Fica reconhecida de Utilidade Pública a Associ ação União Espírita Irmãos da Caridade, localizada no Mwücípio de João Pessoa, neste Estado.
+**Art. 1°** Fica reconhecida de Utilidade Pública a Associação União Espírita Irmãos da Caridade, localizada no Município de João Pessoa, neste Estado.
 
-**Art. 2°** Es ta Lei entra em vigor na data de sua publicação.
+**Art. 2°** Esta Lei entra em vigor na data de sua publicação.
 
-»2::: PALÁCIO DO GOVERNO DO ESTADO . DA .. PARAÍBA. em João Pessoa. 11 de novembro. de 20(~t~1! ~'a Repú lica.
+PALÁCIO DO GOVERNO DO ESTADO DA PARAIBA, em João Pessoa, 11 de novembro, de 2010; 122° da Proclamação da República.
 
-JO~RGÇÇt~ARÁJ~ Gl'vernador / /
+Governador

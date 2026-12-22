@@ -13,36 +13,30 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.498, de 19 de março de 2008
 
-Co?rtifico, para os devidos fins.. fJ I,; :~-iiô
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-..~~. . "
+Certifico, para os devidos fins, que esta
 
--
+LEI foi publicada no DOE, nesta Data
 
-LEI foi publicada no DOE , ne~,tél D: j
+Gerência Executiva de Registro de Atos + Legislação da Casa Civil do Governado
 
-.' . . . ~~(:i;~\k:t :>0( Ge!ência Exel;utiva de r<t:-gí::..lja ",!e ,,!.;(. . . U'{l ' slac!i ,)~~ Casfi Civil lin G(Nelllé:Jdr\_'
+ESTADO DA PARAÍBA
 
-ESTADO DA PARAÍllA
+LEI N° 8,498 , DE 19 DE MARÇO DE 2008
 
-LEI N° 8.498 ,DE )9 DE MARÇO DE 2008
-
-Reconhece de Utilidade Pública Esladual a Associação da Região Oeste de Jaca raú, loclllizada no município de Jacaraú, neste Estado c dá outTas providências.
+Reconhece de Utilidade Pública Estadual a Associação da Região Oeste de Jacaraí, localizada no município de Jacaraú, neste Estado e dá outras providências.
 
 O GOVERNADOR DO ESTADO DA PARAÍBA:
 
 Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-Ali. 1° F ica reconhecida de Utilidade Pública Estadual a Associação da Região Oeste de .Ja caraÍl, localizada no município de Jacaraú, nesle Estado ..
+**Art. 1º** Fica reconhecida de Utilidade Pública Estadual a Associação da Região Oeste de Jacaraú, localizada no município de Jacaraú, neste Estado..
 
-Alt. 2" Esta Lc i entra em vigor na data de sua publicação.
+**Art. 2°** Esta Lei entra em vigor na data de sua publicação.
 
-Arl.3° Revogam-se as disposições em contrário.
+**Art. 3°** Revogam-se as disposições em contrário.
 
-PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 19 de março de 2008; 120 0 da Proclamação da Repúbli ca.
+PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 19 de março de 2008; 120° da Proclamação da República.
 
-) I / I
-
-CÁss~u~ib:MA \
-
-Governador
+CÁSSIO CUNHA LIMA Governador

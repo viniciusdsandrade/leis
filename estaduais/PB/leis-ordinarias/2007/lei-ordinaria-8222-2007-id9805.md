@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.222, de 14 de maio de 2007
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 !!f Certifico. para os devidos fins. que esta
 
 LEI fol'/ubllcada 111' DOE. nesta Data 12 !i 107- ;qq\_

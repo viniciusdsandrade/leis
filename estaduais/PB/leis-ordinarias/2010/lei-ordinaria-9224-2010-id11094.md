@@ -13,18 +13,28 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 9.224, de 21 de setembro de 2010
 
-LEI N" !). 224 ,DE 21 DE SETEMBl!O DE 2010 AUTORIA:DEPUTADO HODRIGO SOARES
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
+
+Certifico, para os devidos lins, que ds..
+
+LEI foi publicada no DOE, nesta Data 2i 102 120k Viza lucia Já -.. Gerência Executiva de Registro do Atos e Legislação da Casa Civil do Governade
+
+LEIN° 9.224 , DE 2. DE SETEMBRO DE 2010
+
+AUTORIA:DEPUTADO RODRIGO SOARES
 
 Concede o Título de Cidadão Paraibano ao Senhor Arthur Antunes Coimbra.
 
-o GOVERNADOR DO ESTADO DA PARAÍBA:
+O GOVERNADOR DO ESTADO DA PARAÍBA:
 
-Faço saber que o Poder Legislativo decreta e cu sanciono a seguinte Lei:
+Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-Ar!. lU Fica concedido o Título de Ciebclão Paraibano ao Senhor Arthur Antun es Coimbra.
+**Art. 1º** Fica concedido o Título de Cidadão Paraibano ao Senhor Arthur Antunes Coimbra.
 
-Art. 2" Esta Lei entra em vigor na data de sua publicação.
+**Art. 2º** Esta Lei entra em vigor na data de sua publicação.
 
-PALAcro DO GOVERNO no ESTADO DA PARAÍBA, em João Pesso a, 21 de se t e mb I'o, de 2010; 122" da proc"7n.lção da República.
+PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 21 de setembro, de 2010; 122" da Proclanação da República.
 
-LUIZSILVrO RA~~~~~J;>IOR Governaoo!" em exercício
+LUIZ SILVIO RAMALHO JÚNIOR
+
+Governador em exercício

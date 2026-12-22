@@ -13,18 +13,30 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 79, de 31 de julho de 1996
 
-VECRETO LEGISLATIVO HQ 79 /96.
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Apnová. InteAvenção E&tadual no Muníxuplo de VexbutLò de. fogo, deite Eitado.
+Estado da Parcito
 
-0 PRESIDENTE VA ASSEMBLÉIA LEGISLATIVA VO ESTADO VA PARAÍBA, no LU,o de ia a i atAXbvú.çõei le g a íi, e com I uJLcao no PaAãgAa^o 32, do Antigo 181, do Reg.í- mento lnteA.no da. Caia, P R O M U L G A o iegcunte:
+Assembléia Legislasive
 
-VECRETO LEGISLATIVO
+Casa de Epitácio Pessou
 
-AAt. 12 - FÁjcol apAovada a InteAvenção Eitadaal no ManccA.p.w de PEDRAS VE FOGO, deite. Estado, noi teAmoi do Ve.cA.eXo nQ 18.367, de 25 de. Jutko de 1996.
+DECRETO LEGISLATIVO 79 196.
 
-AaX . 2Q - E ite VecA.eto Legtilatívo entA.a em vtgoA na data de. m a publicação .
+Aprova Intervenção Estadual no Município de Pedras de Fogo, deste Estado.
 
-AaX . 32 - Revogam-ie ai dXipoitçõei em contAo/cio.
+O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA DO ESTADO DA PARAIBA, no uso de suas atribuições legais, e com fulcro no Parágrafo 39, do Artigo 181, do Regimento Interno da Casa, PROMULGA o seguinte:
 
-Paço da Aiiembléía Legiilativa do Eitado da PaAjaXba, em João Peaoa, 31 de Julho de 1996.
+DECRETO LEGISLATIVO
+
+**Art. 1º** - Fica aprovada a Intervenção Estadual no Município de PEDRAS DE FOGO, deste Estado, nos termos do Decreto n° 18.367, de 25 de Julho de 1996.
+
+**Art. 2º** - Este Decreto Legislativo entra em vigor na data de sua publicação.
+
+**Art. 3º** - Revogam-se as disposições em contrario.
+
+Paço da Assembléia Legislativa do Estado da Paraíba, em João Pessoa, . 31 de Julho de 1996.
+
+CARIAS HUC
+
+presidente

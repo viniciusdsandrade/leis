@@ -13,24 +13,52 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 9.700, de 04 de maio de 2012
 
-Certifico, pera os devidos fins, que esta
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI foi publicada no DOE. Nesta Oata, jO£±j2j£j\ £?/£ Gerência hxecutiva do Registro uõ Ato;., «T Legislação da Casa Civlt do Governador ESTADO DA PARAÍBA ASSEMBLÉIA LEGISLATIVA Casa de Epltácio Pessoa
+•
 
-LEI N° 9.700, DE 04 DE MAIO DE 2012 AUTORIA: DEPUTADO ASSIS QUINTANS
+Coritico, para os devidos fins, que esta
 
-Dispõe sobre a obrigatoriedade de instalação de sistema de aquecimento de água por energia solar e reaproveitamento de águas de chuva na construção ou reforma de prédios públicos.
+LEI fol publicada no DOE. Nasta Data, 231 05:2012
 
-estadodapaST™ DA assemblé" legislativa do rfQ \* I™ Saber que aAM^bléia Legislativa decreta, eeu em razão
+Gerência Executiva do Registro vu ATas 0™ Legislação da Casa Civil do Governador
 
-«tan». \*» ATt 2° °S Tteriais e^talações utilizados na implantação do sistema deverão respeitar a Norma Brasileira Reaistada H^rVh! Associação Brasileira de Normas Técnicas (ABOT)T£suaSni comprovada por órgão técnico credenciado pelo Ltí^Nactndde Metrologia, Normalização eQualidade Industrial - INMETRO reform\* ^'J ^ edital de licita«ao' P\*™ obras de construção ou KScão deP stllUblr ^ exP^ame„te, aobrigatoriedade 2 S5^t&ÍSSS^iTpor energia solar e
+ESTADO DA PARAÍBA
 
-**Parágrafo único.** Fica isento o prédio público em que tecnicamente, seja inviável ainstalação do sistema, desde que tal condição seja comprovada por meio de estudo elaborado por profissional habilitado que demonstre tal inviabilidade.
+ASSEMBLÉIA LEGISLATIVA
 
-**Art. 4o** As despesas decorrentes da execução da presente Lei correrão por conta de dotações próprias, suplementadas se necessário.
+Casa de Epitácio Pessoa
 
-**Art. 5o** Esta Lei entra em vigor na data de sua publicação.
+LEI N° 9.700, DE 04 DE MAIO DE 2012
 
-**Art. 6o** Revogam-se as disposições em contrário.
+AUTORIA: DEPUTADO ASSIS QUINTANS
 
-Paço da Assembléia Legislativa do Estado da Paraíba, "Casa de Epitácio Pessoa", João Pessosri)4 de maio de 2012.
+Dispõe sobre a obrigatoriedade de instalação do site deia cimente
+
+reaproveitamento de águas de chuva na construção ou reforma de prédios
+
+ESTADO DA PARAÍBA O PRESIDENTE DA ASSEMBLÉIA LEGISLATIVA DO
+
+Faz saber que a Assembléia Legislativa decreta, e eu, em razão
+
+da sanção tácita, nos termos do § 3° c/c o 8 Te do art. 65, da Constituição
+
+**Art. 1°** Torna obrigatória, quando da construção ou da reforma de prédios públicos no Estado da Paraíba, a instalação de sistema de aquecimento de água por energia solar e aproveitamento de águas de chuva
+
+**Art. 2°** Os materiais e instalações utilizados na implantação do sistema deverão respeitar a Norma Brasileira Registrada (NBR) da Associação Brasileira de Normas Técnicas (ABNT), e ter sua eficiência comprovada por órgão técnico credenciado pelo Instituto Nacional de Metrologia, Normatização e Qualidade Industrial - INMETRO.
+
+**Art. 3º** Todo edital de licitação, para obras de construção ou reforma de prédio público, trará, expressamente, a obrigatoriedade da instalação de sistema de aquecimento de água por energia solar e aproveitamento de águas de chuva na edificação.
+
+**Parágrafo único.** Fica isento o prédio público em que, tecnicamente, seja inviável a instalação do sistema, desde que tal condição seja comprovada por meio de estudo elaborado por profissional habilitado que demonstre tal inviabilidade.
+
+**Art. 4°** As despesas decorrentes da execução da presente Lei, correrão por conta de dotações próprias, suplementadas se necessário.
+
+**Art. 5º** Esta Lei entra em vigor na data de sua publicação.
+
+**Art. 6°** Revogam-se as disposições em contrário.
+
+Paço da Assembléia Legislativa do Estado da Paraíba, "Casa de Epitácio Pessoa", João Pessoa,04 de maio de 2012.
+
+ROMARCELO
+
+Presidente

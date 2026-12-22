@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.115, de 14 de dezembro de 2006
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 pUBliCADO NO 011~10 OflCIAL NESTÀ DATA EM: .A 5,\_)\_.2.\_.-'..fJ.iJ... Caarelvll do Govetnador
 
 ESTADO DA PARAÍBA

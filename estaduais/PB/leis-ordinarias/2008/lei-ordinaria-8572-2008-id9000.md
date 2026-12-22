@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.572, de 10 de junho de 2008
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 LEI N" 8.572 ,DE lO DE JUNHO DE 2008
 
 Autoriza a transferência de dois imóveis industriais do acervo patrimonial do Estado da Paraíba para a Companhia de Desenvolvimento da Paraíba - CINEP e adota outras providências.

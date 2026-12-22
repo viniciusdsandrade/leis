@@ -13,26 +13,40 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 6.963, de 06 de fevereiro de 2001
 
-'--'• ,.
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-ESTADO DA PARAÍBA ASSEMBLÉIA LEGISLATIVA Casa de Epitácio Pessoa
+Puberd
 
-LEI Nº 6.963 DE 6 DE FEVEREIRO DE 2001
+13 2 eas vena
 
-Redefine o limite do Município de Caraúbas e determina outras providênci;is\_
+2259
 
-O PRESIDENTE DA ASSEMBLÉIA LEGISLATIVA DO ESTADO DA PARAÍBA, faz saber que a Assembléia Legislativa aprovou e eu, fulcrndo nos Parágrafos 3º e 7°, do Art 65, da Constituição Estadual, Promulgo a seguinte Lei:
+ESTADO DA PARAÍBA
 
-Art 1°. É o segu111te o limite do Murncípio cie CaraLibas
+ASSEMBLÉIA LEGISLATIVA
 
-1 - com o Município de São João do Cariri. começa na bifurcação da estrada Ç8c1mbas/Coxixola/Boa V1st8 no ponto de coordenadas UTM aproxHnadas 766.1 KrnE e 9155.5 KrnN, daí segue pela estrada em direção a Cacimbas, até o marco de divisa no ponto de coordenadas UTM aproximadas 168 O KrnE e 9156.2 KmN, daí seoue pelo r~iacho Tanque Raso, Cacimbas e Cachoerrinha até sua foz no l~iacho Salqad1nho;
+Casa de Epitácio Pessoa LEINº 6.963 DE 6 DE FEVEREIRO DE 2001
 
-li -- corn o Município de São Domingos de Caran: começa na foz do H1acho Tanque Haso, Cacimbas e Cachoeirinl1a no l~1acho Salgéldinho, daí segue por este rnfencJo riacho até sua foz no r~10 Paraíba.
+Redefine o limite do Município de Caraúbas e determina outras providências.
 
-**Art. 2º** Esta lei entra em v1qor na data de sua publicação.
+O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA DO ESTADO DA PARAIBA, faz saber que a Assembléia Legislativa aprovou e cu, fulcrado nos Parágrafos 3° e 7º, do Art. 65, da Constituição Estadual, Promulgo a seguinte Lei:
 
-**Art. 3°** Hevogam-se as disposições ern contrário\_
+**Art. 1º.** É o seguinte o limite do Município de Caraúbas:
 
-Paço da Assembl~-- Lc,gislativa do Estado da Paraiba, "Casa de Epitácio Pessoa", João Pesso., 6 d:J~~o ~d~ 2001
+1 - com o Municipio de São João do Cariri: começa na bifurcação da estrada Cacimbas/Coxixola/Boa Vista. no ponto de coordenadas
 
-~ÁSIOMAIA Presidente
+aproximadas 766.1 KmE e 9155.5 KmN, dai segue pela estrada em direção a 1 arco de 9155 o pa da segue deada a road
+
+768.0 KmE e 9156.2 KmN, dai segue pelo Riacho Tanque Raso, Cacimbas e Cachoeirinha até sua foz no Riacho Salgadinho;
+
+Il - com o Municipio de São Domingos de Carari: começa na foz do Riacho Tanque Raso, Cacimbas e Cachoeirinha no Riacho Salgadinho, dai segue por este referido riacho até sua foz no Rio Paraiba
+
+**Art. 2º** Esta lei entra em vigor na data de sua publicação.
+
+**Art. 3°** Revogam-se as disposições em contrário.
+
+Paço da Assembléia Legislativa do Estado da Paraiba. "Casa de Epitacio Pessoa", João Pessoa, G de fevereiro de 2001
+
+GERVÁSIO MAIA
+
+Presidente

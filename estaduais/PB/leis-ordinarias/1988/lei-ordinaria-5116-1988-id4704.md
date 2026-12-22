@@ -13,28 +13,30 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.116, de 07 de dezembro de 1988
 
-~41 IW ' GOVERNO DA P ARA íBA
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
+~41 IW' GOVERNO DA PARAíBA
 
 LEI N.º 5.116 , de 01 de dezem bro de 19 88
 
-Disp õe sobre a aber tura de Créd ito Espe cial.
+Dispõe sobre a abertura de Crédito Especial.
 
-O GOVERNADOR DO ESTADO DA PARA ÍBA: Faço saber que o Pode r Legislativo decre ta e eu sanciono a seguinte Lei:
+O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 19** - Fica o Pode r Exec utivo auto rizad o a abri r Créd i- to Espe cial no valo r de CZ$ 5.00 0.00 0.00 0,00 (cinc o bilhõ esde cruz ados ), p~ ra cobe rtura dos enca rgos auto rizad os pela Lei n9 5.097 , de 24 de novem bro de 1988 .
+**Art. 19** - Fica o Poder Executivo autorizado a abrir Crédito Especial no valor de CZ$ 5.000.000.000,00 (cinco bilhõesde cruzados), p~ ra cobertura dos encargos autorizados pela Lei n9 5.097, de 24 de novembro de 1988.
 
-**Art. 29** - Os recu rsos para cobe rtura do Créd ito de que tr~ ta o artig o ante rior são os prev istos no Art. 43, da Lei Fede ral n9 4.32 0/ 64, comb inado com o artig o 108, da Lei Esta dual n9 3.65 4/71 .
+**Art. 29** - Os recursos para cobertura do Crédito de que tr~ ta o artigo anterior são os previstos no Art. 43, da Lei Federal n9 4.320/ 64, combinado com o artigo 108, da Lei Estadual n9 3.654/71.
 
-**Art. 39** - Esta Lei entra em vigo r na data de sua publ ica - çao.
+**Art. 39** - Esta Lei entra em vigor na data de sua publica - çao.
 
-**Art. 49** - Revo gam- se as disp osiçõ es em cont rário .
+**Art. 49** - Revogam-se as disposições em contrário .
 
-PALÃCIO DO GOVERNO DO ESTADO DA PARA ÍBA, em João Pess oa, o7 de dezem bro de 1988 ; 1009 da Procl amaç ão da Repú blica .
+PALÃCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, o7 de dezembro de 1988; 1009 da Proclamação da Repú blica.
 
-5 ~~ ( ~ ftL--<1 ~ TARC ISIO DE MIRANDA BURITY GOVERNADOR
+5~~ (~ ftL--<1~ TARCISIO DE MIRANDA BURITY GOVERNADOR
 
-Jose ride Silv eira de Luce na Secr etári o das Fina nças
+Joseride Silveira de Lucena Secretário das Finanças
 
-Luiz Carl os Buri ty Pere ira Secre tário Chefe do Gabin ete do Plane jamen to e Ação Gover namen tal
+Luiz Carlos Burity Pereira Secretário Chefe do Gabinete do Planejamento e Ação Governamental
 
 PUBUCALO >'D D. OFlLli\L D' .)T:\ DKfA 1.m Oy; /~ / 197§? OAJINETE' 11 . ·-' '-··" RNADOR

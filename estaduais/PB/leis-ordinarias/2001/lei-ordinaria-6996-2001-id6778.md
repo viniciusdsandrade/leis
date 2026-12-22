@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 6.996, de 18 de julho de 2001
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 LEIN. 0 6.996 , DE \* ESTADO DA PARAÍBA
 
 18 DE JULHO DE 2001

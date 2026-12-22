@@ -13,24 +13,32 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.985, de 11 de dezembro de 2009
 
-Certifico , pa,'a o'~ ct eVldo::> tJn~, . l;'~t; :O:"lb
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-1;':3:;: :
+Certifico, para os devidos fins, qur colo
 
-LEI fOI publicada no DOE . ,~,eS~" O ata
+LEI foi publicada no DOE, neste Data 13112/09
 
-LEI N". 8.985 DE 11 DE DEZEMBRO DE 2009 . . )5;". :. u,
+=
 
-AliTORIA: DEPUTADO GERVÁSIO MAIA
+| LEI N°.8.985 DE 11 DE DEZEMBRO | DE 2009 | Gerencia Executiva de Registro de Alos e |
+|---|---|---|
+| ALTORIA: DEPUTADO GERVÁSIO MAIA |  | Iraislação da Casa Civil do Governador |
 
 Denomina de Judite Ferreira da Silva, o Prédio do Centro de Referência de Assistência Social - CREAS, localizada no Município de Prata, neste Estado.
 
-O GOVERNADOR DO ESTADO DA PAR.\ÍBA:
+O GOVERNADOR DO ESTADO DA PARAÍBA:
 
-~;aço saber que o Poder Legj~'ntivo decreta (' cu "<HK1(l!l() ,1 "l.:guinlC'. Lei:
+Faço saber que o Poder Legislativo decreta e cu sanciono a
 
-**Art. 10** Fica denominado de Judite Ferreira da Silva. o Prédio do Centro de Referência de Âssistência Social - CREAS, localil.ado no Município Jl' Pr:\_lIa. n~sk Estado.
+seguinte Lei:
 
-Art. r Esta Lei entra em vigor na data da "lia puhlica~:ill,
+**Art. 1°** Fica denominado de Judite Ferreira da Silva. a Prédio do Centro de Referência de Assistência Social - CREAS, localizado no Município de Prata. neste Estado.
 
-PALÁCIO DO GOVERNO DO ESTA()() DA PARAÍIIA. em João Pes~oa, 11 de dezembro de 2009: 121"
+Arl. 2" Esta Lei entra em vigor na data da sua publicação
+
+PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA. cm
+
+João Pessoa. 11 de dezembro de 2009: 121° da Proclamação da Republica.
+
+Governador

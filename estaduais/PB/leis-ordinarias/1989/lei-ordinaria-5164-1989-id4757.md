@@ -13,48 +13,50 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.164, de 09 de agosto de 1989
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 •·PICIAL
 
-Em '19 v f' i 19 i! '/ ESTADO DA PARA1BA CAl!IN : , , · '~RNADOR. ASSE MBL ll:IA LEG ISLA TIVA CASA DE EPITA CIO PESSO A
+Em '19 v f' i 19 i! '/ ESTADO DA PARA1BA CAl!IN : , , · '~RNADOR. ASSEMBLll:IA LEGISLATIVA CASA DE EPITACIO PESSOA
 
 João Pes•oa · Pb.
 
-LEI N2 5.16 4, de 09 de agos to de 1989 .
+LEI N2 5.164, de 09 de agosto de 1989.
 
-Cria o Dist rito de Ribe ira e dá outr as prov idên cias.
+Cria o Distrito de Ribeira e dá outras providências.
 
-O Pres iden te da Asse mblé ia Legi slati va prom ulga, nos term os do Art. 66, § 32, da Con stitu ição Fede ral e 35, § 22 da Cons ti tuiçã o Esta dual , a Lei nt 5.16 4, de 09 de agos to de 1989 .
+O Presidente da Assembléia Legislativa promulga, nos termos do Art. 66, § 32, da Constituição Federal e 35, § 22 da Consti tuição Estadual, a Lei nt 5.164, de 09 de agosto de 1989.
 
-Art. l' - Fica eleva do a' cate gori a de Dist rito o atua l Povo ado de Ribe ira, no muni cÍpio de Caba ceira s, com sede no' Povo ado do mesmo nome .
+Art. l' - Fica eleva do a' cate gori a de Dist rito o atual Povoado de Ribeira, no municÍpio de Cabaceira s, com sede no' Povoado do mesmo nome.
 
-**Art. 22** - O Dist rito ora criad o, terá os segu intes
+**Art. 22** - O Distrito ora criado, terá os seguintes
 
-mite s: Ao Nort e com o Dist rito de Boa Vist a, perte ncen te ao mun icÍpi o de Camp ina Gran de.
+mites: Ao Norte com o Distrito de Boa Vista, perte ncente ao municÍpio de Campina Grande.
 
-Ao Sul com o Dist rito da Sede de Caba ceira s, na loca - lidad e Pass açun ga, segu indo a estra da que leva esta loca lidad e até a gue liga a cidad e de Cabe ceira a Boa Vist a, cont inua ndo pela mesm a estra da e cheg ando ao loca l deno mina do Triân gulo. , segu indo a estra da' de Vira ção e atrav essa ndo o Rio Tape roá na divi sa das prop rieda des Font ainh a com Vaca Brav a, pros segu indo e enco ntran do-s e com os fund os dos SÍtio s Moro es, Algo doais e !poe irinh a, indo até a divi sa de São João do Cari ri.
+Ao Sul com o Distrito da Sede de Cabaceiras, na localidade Passaçunga, seguindo a estrada que leva esta localidade até a gue liga a cidade de Cabeceira a Boa Vista, cont inuando pela mesma estrada e chegando ao local denominado Triângulo. , seguindo a estrada' de Viração e atravessando o Rio Taperoá na divi sa das propriedades Fontainha com Vaca Brava, prosseguindo e encontran do-se com os fundos dos SÍtios Moroes, Algodoais e !poeirinha, indo até a divisa de São João do Cariri.
 
-Ao Lest e com o Dist rito de Boa Vist a, perte ncen te ao Mun icÍpi o de Camp ina Gran de.
+Ao Leste com o Distrito de Boa Vista, pertencen te ao MunicÍpio de Campina Grande.
 
-A Oest e com o Mun icípi o de são João do Cari ri.
+A Oeste com o Município de são João do Cariri.
 
-**Art. 32** - Fica criad a uma Sub- dele gaci a de Polí cia na form a da Lei, e auto rizad o o Pode r Judi ciári o cria r um Cart ório de Regi stro de Nasc imen to e Obit os, de acord o com o que pres crev e a
+**Art. 32** - Fica criada uma Sub-delegacia de Polí cia na forma da Lei, e autorizado o Poder Judiciário cria r um Cartório de Registro de Nascimento e Obitos, de acordo com o que prescreve a Lei de Organização Judiciária.
 
-Lei de Orga nizaç ão Judi ciár ia.
+.•• o ( aj ~ ESTADO DA PARA1BA ASSEMBLltlA LEOISLATIV A CASA DE EPITACIO PESSOA
 
-.•• o ( aj ~ ESTADO DA PARA1BA AS SE MB Llt lA LE OI SL AT IV A CASA DE EPI TACIO PESSOA
+João Pe!soa · Pb.
 
-Joã o Pe!soa · Pb.
+vigor na data da sua
 
-vig or na da ta da sua Ar t. 42 - Es ta Le i en tra em po siç oe s em co ntr ári o. pu bli caç ão , rev og ada s as dis
+**Art. 42** - Esta Lei entra em posiçoes em contrário. publicação, revogadas as dis
 
-iva do Es tad o da Paç o da As sem blé ia Le gis lat 198 9. Pa raí ba , em 09 de ago sto de
+iva do Estado da Paço da Assembléia Legislat 1989. Paraíba, em 09 de agosto de
 
-/. r ttlr; 1~ ? JO t 'hidffJ1ts?~À PRESIDENTE SIL VA
+/. r ttlr; 1~ ? JO t 'hidffJ1ts?~À PRESIDENTE SILVA
 
-• ' ARAÚ o ~s ~l~vrv<t
+• ' ARAÚ o~s ~l~vrv<t
 
-( Su bs tit uto )
+( Substituto )
 
-AU 1.\_,t~IZO A PUBLICAÇÃO: .... DIÁ RIO \_\_ ..Q!~C.I.t-~·-··· .. NO --······- - ··· ··1 , ~\ . .l~L~-- ~11'14'
+AU 1.\_,t~IZO A PUBLICAÇÃO: .... DIÁRIO \_\_..Q!~C.I.t-~·-··· .. NO --······- - ··· ··1 , ~\ . .l~L~-- ~11'14'
 
 ~1=- .. :r- s. 1 ~I~;~T ~'· --~ ~-- -···-~..-":. '

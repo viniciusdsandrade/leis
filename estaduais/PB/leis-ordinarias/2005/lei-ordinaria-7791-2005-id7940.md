@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 7.791, de 06 de setembro de 2005
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 PUBLICADO NODIÁRIO OFICIAL , NESTª ATA EM, 4r I 1!)5 GABINETE CIVIL DO GOVERNADOR ESTADO DA PARAiBA
 
 LEI Nº 7 . 791 ' DE 06 DE SETEMBRO DE 2005

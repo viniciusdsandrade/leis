@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 9.189, de 09 de julho de 2010
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 Certifico, para os devidos fins, que ssta
 
 LEI foi publicada no DOF: , Nesla Dala.~.o (-º.1:.I:J.:i.t? L~0)IO\ -C ~ Gerênci8 EXOCUtiVll as RVOi~tru~tõ~-~- LSOlslaçoo da Caso Civil do Govornador

@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 6.717, de 12 de janeiro de 1999
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 •- ESTADO DA PARAÍBA
 
 LEI N.º 6. 717 , DE 12 DE JANEIRO DE 1999

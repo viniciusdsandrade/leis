@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.651, de 20 de dezembro de 1961
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 GOVQtRNO DA PARAiBA
 
 LEI N, 2. 65lde 20 de Dezembro de 19

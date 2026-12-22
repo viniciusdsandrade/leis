@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.445, de 28 de dezembro de 2007
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 LEIN° 8 . 445 ,DE 28 DE DEZEJ.1BRO DE 2007
 
 Cria o Fundo de Apoio ao Desenvolvim ento da Administração Triblltál'ia e dá outras providências.

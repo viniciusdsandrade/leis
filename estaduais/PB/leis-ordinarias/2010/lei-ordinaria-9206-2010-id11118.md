@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 9.206, de 02 de agosto de 2010
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 '":artifico , para os devidos liflS, ljub C" , ',EI fo i pub!icpda no DOE , rK!ste Data C '~~lt~l C: :z; ú; -jJGi"'J\ ;-: ,.{ -:~r!'! n d.) Executiva de Rogistro de .~ IOS e ~ '-" .; "~! (l(;~':'lC' (} r~ C<J~a Civil do Govern3:Jr)'
 
 LEI N° 9.206 ,DE 02 DE AGOSTO DE 2010 AUTORIA: DEPUTADO RUY CARNEIRO

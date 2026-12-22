@@ -13,30 +13,44 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.157, de 11 de julho de 1989
 
-GOV ÊRN O DA PAR AIBA
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI N.º 5 .157 , de 11 de julh o de 1989
+LEI N.º 5.157 , de 11 de julho de 1989
 
-Disp õe cobr e venc imen to de cate gori as func iona is que espe cific a, e dá outr as prov idên cias .
+Dispõe cobre vencimento de categorias funcionais que especifica, e dá outras providências.
 
-O GOV ERN ADO R DO ESTA DO DA PAR AÍBA : Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
+O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 19** - são fixa dos na form a do anex o I os valo res dos níve is inic iais de venc imen to dos ocup ante s das cate gori as func io nais inte gran tes dos Grup os Ocu paci onai s PL-G ST; PL-S TAE; PL-G SS e PL-S TC.
+**Art. 1º** - São fixados na forma do anexo I os valores dos níveis iniciais de vencimento dos ocupantes das categorias funcio nais integrantes dos Grupos Ocupacionais PL-GST; PL-STAE; PI-GSS PL-STC.
 
-**Art. 29** - Revo gam- se as disp osiç ões em con trár io.
+**Art. 2º** - Revogam-se as disposições em contrário.
 
-**Art. 39** - Esta Lei entr a em vigo r na data de sua public ação .
+**Art. 3º** - Esta Lei entra em vigor na data de sua publicação.
 
-PALÃCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pess oa, 11 de julh o de 1989 ; 1019 da Proc lama ção da Rep úblic a.
+PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 11 de julho de 1989; 1018 da Proclamação da República.
 
-PUBLICA DO i'.;O D. OFICIAL DESTA DATA P.111.~/ ~?' / 19
+Fareinis Ban TARCISIO DE MIRANDA BURITY GOVERNADOR Antoni tanto scor de sima da Secretário da Administração PUBLICADO NO D. OFICIAL
+
+DESTA DATA E13|07/129 GABINETE CIVIL D 2Q GOVERNADOR
+
+рубіну,
 
 ## ANEXO I
 
-GRUPOS OCUPACIONAIS: Serv iços Técn icos e Serv iços Técn icos Aux iliar es Espe ciali zado s, Serv iços de Saúde e Serv iços Técn icos Cien ti-fic os.
+GRUPOS OCUPACIONAIS: Serviços Técnicos e Serviços Técnicos Auxiliares Especializados, Serviços de Saúde
 
-Cate gori as Func iona is Clas se Níve l Inic ial de Vencimento ( NCZ$ )
+e Serviços Técnicos Cientificos.
 
-PL-GST - 100; PL-GSS - 400 e PL-STC - 800 A 748, 99 B 823, 89 c 906, 28
+| Categorias Funcionais | Classe | Nível Inicial de Vencimento (NCZ$ ) |
+|---|---|---|
+| PL-GST - 100; PL-GSS - 400 e PL-STC - 800 | A | 748,99 |
+|  | B |  |
+|  |  | 823,89 |
 
-A 469, 65 PL-STAE - 700 B 510, 83 c 562, 30
+C 906,28
+
+A 469,65
+
+PL-STAE - 700 510,83
+
+C 562,30

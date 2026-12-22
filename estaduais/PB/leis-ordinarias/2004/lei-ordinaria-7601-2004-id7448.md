@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 7.601, de 28 de junho de 2004
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 R \*~ PUBLICADO DIÁRIO OFICIAL NESTA DATA
 
 LEI Nº 7. 601 • ESTADO DA PARAÍBA

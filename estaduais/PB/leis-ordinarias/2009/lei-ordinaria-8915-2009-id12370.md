@@ -13,24 +13,28 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.915, de 06 de outubro de 2009
 
-Certifico , para os devidos ITns, quP. esta
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI foi publicada no DOE, nest~ Da\a 1 'I ,() . '-'r/', ---ioJ,-l.:f .; . C,l ~- . °1 -v 'V I ;ff\A;I j
+Certifico, para os devidos fins, que esta
 
-.,erência Executiva de Registro de /l.HJ~ E ! /"'I~( '~!:lt:? ' ~. ,.!~ Casí:I Civil do Govmr,adQ~
+LEI foi publicada no DOE, nesta Data - 109 el alienne Time Gerência Executiva de Registro de Atos e I pestação da Casa Civil do Governador
 
-LEI N° 8 , 915 DE 06 DE ou'r UBRO DE 2009, A UTORIA: DEPUTADO IV ALDO MORAES
+LEI N° 8.915 DE • 06 DE OUTUBRO DE 2009.
 
-Reconhece de Utilidade Pública a Associação dos agl'icultol'cs Familiat,cs do Sítio Pai Domingos c Adjacências, localizada 110 Município de Lagoa Seca, ueste Estado.
+AUTORIA: DEPUTADO IVALDO MORAES
 
-O GOVERNADOR DO ESTADO DA PARAÍBA :
+Reconhece de Utilidade Pública a Associação dos Familiares do Sítio Pai Domingos e Adjacências, localizada no Município de Lagoa Seca, neste Estado.
 
-Faço sa ber que o Poder Legislativo decreta c eu sanciono a seguinte Lei:
+O GOVERNADOR DO ESTADO DA PARAÍBA:
 
-Art. I ° Fica reconhecida de Utilidade Pública a Associação dos Agricultores Familiares do Sítio Pai Domingos e Adjacências, localizada no Município de Lagoa Seca, neste Estado .
+Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 2°** Esta Lei entra em vigor na data de sua publ icação,
+**Art. 1°** Fica reconhecida de Utilidade Pública a Associação dos Agricultores Familiares do Sítio Pai Domingos e Adjacências, localizada no Município de Lagoa Seca, neste Estado.
 
-PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 06 de ouLubro de 2009.; 121° da Proclamação da República.
+**Art. 2°** Esta Lei entra em vigor na data de sua publicação.
+
+PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 06 de outubro de 2009.; 121° da Proclamação da República.
+
+JOSEUARGNOM MANDAL
 
 Governador

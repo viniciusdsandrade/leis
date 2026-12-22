@@ -13,24 +13,26 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.236, de 17 de janeiro de 1990
 
-GOVÊ RNO DA PARAIBA
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
+GOVÊRNO DA PARAIBA
 
 LEI N.º 5.236 , de 17 de janei ro de 19 90
 
-Dá denom inação a Escol a Estad ual de 19 e 29 graus de Mont eiro-P b.
+Dá denominação a Escola Estadual de 19 e 29 graus de Monteiro-Pb.
 
-O GOVE RNAD OR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e cu sanc10no a seguinte Lei:
+O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e cu sanc10no a seguinte Lei:
 
-**Art. 19** - Fica denom inada de "JOSt LEITE DE SOUZA" , a Escol a Estad ual de 19 e 29 graus de Mont eiro.
+**Art. 19** - Fica denominada de "JOSt LEITE DE SOUZA" , a Escola Estadual de 19 e 29 graus de Monteiro.
 
-**Art. 29** - Esta Lei entra rá em vigor na data de sua publica ção, revog adas as dispo siçõe s em contr ário.
+**Art. 29** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário.
 
-PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 17 de janei ro de 1990; 1029 da Procl amaç ão da Repú blica.
+PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 17 de janeiro de 1990; 1029 da Proclamação da República.
 
-\_) ~ ~fl.J--J TARC ÍSIO DE MIRANDA BURITY GOVERNADOR
+\_)~ ~fl.J--J TARCÍSIO DE MIRANDA BURITY GOVERNADOR
 
-Carlo s Perei ra de Carva lho e Silva Secre tário da Educa ção e Cultu ra
+Carlos Pereira de Carvalho e Silva Secretário da Educação e Cultura
 
 /nvs
 
-JV IUC AD O NO D. OFICIAL DESTA DA TA !a .J:::'.'.( ! ~/ I 19\_~ AO OR
+JVIUCADO NO D. OFICIAL DESTA DATA !a .J:::'.'.( ! ~/ I 19\_~ AOOR

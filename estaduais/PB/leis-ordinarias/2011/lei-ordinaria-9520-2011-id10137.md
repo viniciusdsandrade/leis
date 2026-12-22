@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 9.520, de 24 de novembro de 2011
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 Certifico,.para os devidos fins, que esta
 
 LEI fOI publicada no DOE ~ - Nesla.Dala.~....LJJ. . .JdD1..1 . ( <: \ ~ ,('k;"1Q \_.~.~' º,-, \_\_ ::\_ r GerênCia Executl','a de R",','''- "-,- lJ ,0,~ L . I ':}'-'" '-' t; ''''' ",> !;J egls ação da Casa Civil do GO\'úrnador

@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 9.874, de 24 de agosto de 2012
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 Certifico, para os devidos fins. 'lI!" ., ' .' "
 
 LEI foi publicada I'1 n. ' . , NOGla D"I~, ;'! '7'j O 2? . /;7.G/c'l [;;;(0. JZ ~; 01 ~~ ~rênCl8 Executiva d. Registro dÔ·:<,;. " &\jIaJaÇjlo da Ca.a Civil do Governador

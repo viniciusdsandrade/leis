@@ -13,33 +13,41 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.700, de 07 de janeiro de 1993
 
-f -- -. :- :: :~ ;ic··-·: -i "'1 ••
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-t·1'it·":"-~;~\~' -- tD DIÀ ::O Ol'\C1 L \ ~~1ilf"dt .- 'AO . f. P SL ICA Ç ~ ..S:~ ···· Em .....J)......./ ... D.J. ..... 1. \ .....Y.L.~~~~~: Q()~;r11h!.l~ j "S ;· ft.0(! DA Pl\F11•1BA ~S:õ~}•ícU.:tA LEGlSLATIVA CM.1A DE EPITÁcio PESSOA ja ne iro de 19 93 . Le i NO 5.7 00 de 07 de
+f ---.:-:::~;ic··-·:-i "'1 ••
 
-DE PESSOAL DO ORGANIZA A ESTRUTURA AUXILIARES DO QUADRO DE SERVIDORES E DÃ OUTRAS PR O- MI NI ST tR IO PÚ BL IC O, VI DE NC IA S.
+t·1'it·":"-~;~\~' -- tD DIÀ ::O Ol'\C1 L \ ~~1ilf"dt .- 'AO . f. P SLICAÇ ~ ..S:~ ···· Em.....J)......./ ...D.J......1 . \ .....Y.L.~~~~~: Q()~;r11h!.l~j "S ;· ft.0(! DA Pl\F11•1BA ~S:õ~}•ícU.:tA LEGlSLATIVA CM.1A DE EPITÁcio PESSOA janeiro de 1993.
 
-fa ço DA AS SE MB LE IA LE GI SL AT IV A DA PARAÍBA,
+Lei NO 5.700 de 07 de
 
-O PRESIDENTE ar t.6 5, '.; § Le gi sla tiv o ap ro vo u, e eu , no s Te rm os no sa be r)q ue o Po de r gu in te Le i: çã o do Es tad o da Pa ra íb a, pr om ulg o a se 7o da Co ns tit ui
+DE PESSOAL DO ORGANIZA A ESTRUTURA AUXILIARES DO QUADRO DE SERVIDORES E DÃ OUTRAS PRO- MINISTtRIO PÚBLICO, VIDENCIAS.
 
-C A P IT U L O I
+faço DA ASSEMBLEIA LEGISLATIVA DA PARAÍBA,
 
-ar es Di sp os içõ es Pr el im in
+O PRESIDENTE ar t.6 5, '.; § Legislativo aprovou, e eu, nos Termos no sa be r)q ue o Po de r gu in te Le i: ção do Estado da Paraíba, promulgo a se 7o da Constitui
 
-ist ér io Qu ad ro d~ Se rv id or es Au xi lia re s do M in A rt. 10 - O st a Le i. ~\_do Es tad o da Pa ra íb a é o de fin id o ne Públic
+CAPITULO I
+
+ares Disposições Prelimin
+
+istério Quadro d~ Servidores Auxiliares do Min
+
+**Art. 10** - O sta Lei. ~\_do Estado da Pa raíba é o definido ne Públic
 
 C A P I T U L O II
 
-Do s Ca rg os e Fu nç õe s
+Dos Cargos e Funções
 
-ér io rv id or es Au xi lia re s do M in ist Ar t. 20 - O Qu ad ro de Se mi ss ão . mp ree nd e ca rg os ef et iv os e ca rg os em co Pú bl ic o co Oc up a- Os ca rg os ef et iv os in teg ra m um só Gr up o Ar t. 30 - r l da s re sp ec tiv as ca rr ei ra s da r- se -à po in ic ia ci on al e o pr ov im en to ou pr ov as e tít ul os . «., co nc ur so de pr ov as
+ério rvidores Auxiliares do Minist
 
-'\* '1 lC A D O N O D. O F D l' 5 T A D A !C lA L ...~ \_ffi\_\_\_; TA
+**Art. 20** - O Quadro de Se missão. mpreende cargos efetivos e cargos em co Público co Ocupa- Os cargos efetivos integram um só Grupo Ar t. 30 - r l das respectivas carreiras dar-se-à po inicia cional e o provimento ou provas e títulos. «.,concurso de provas
 
-.&INETF C h 'l !9~
+'\*'1lCADO NO D. OF D l' 5 T A D A !C lA L ...~ \_ffi\_\_\_; TA
 
-·:. i·.\:1c; DA F'AHtdÍ~1\ (iS:~~:,'.;íf~;,J~JJ\ LE.(1!SLt~ Tl"•i,\ '.~/·.'.::i1. 01' EPIT ÁC:o PESSOA § lQ - O Grupo Ocupacional desenvolverá, a nível funcional e a nível administrativo, um conjunto de tarefas, segundo as atribuições dos seus cargos, correspondentes às atividades, meio e fim da prestação de serviços aos órgãos de execução do Ministério PÚ blico.
+.&INETF Ch 'l !9~
+
+·:. i·.\:1c; DA F'AHtdÍ~1\ (iS:~~:,'.;íf~;,J~JJ\ LE.(1!SLt~Tl"•i,\ '.~/·.'.::i1. 01' EPITÁC:o PESSOA § lQ - O Grupo Ocupacional desenvolverá, a nível funcional e a nível administrativo, um conjunto de tarefas, segundo as atribuições dos seus cargos, correspondentes às atividades, meio e fim da prestação de serviços aos órgãos de execução do Ministério PÚ blico.
 
 § 2Q - As diversas carreiras de cargos do mencionado Grupo Ocupacional compreendem 07 (sete) níveis verticais, em ordem cres cente de A a G, cujos valores terão uma dixerença de 5% (cinco por cento), a partir do cargo inicial sobre o vencimento do nível imedia tamente anterior.
 
@@ -55,31 +63,31 @@ to e uma gratificação de exercício, de 1,0 (hum vírgula zero) inteiro do res
 
 § 4Q - Os cargos em comissão de Secretário Geral e de Assessor Técnico são privativos de membros do Ministério Público, da última entrância, incidindo a gratificação de exercício sobre o respectivo vencimento básico.
 
-'.;·1·,\:.,ic"/ [)/\ Pf,flAIÍ}A . ,:;,:c·.c ... " 'iP' ' ·:·G''-:t r'IA L.L -l...... 'r1··1A ,, ,.\_J'\ 1
+'.;·1·,\:.,ic"/ [)/\ Pf,flAIÍ}A .,:;,:c·.c ... " 'iP' ' ·:·G''-:t r'IA L.L -l...... 'r1··1A ,, ,.\_J'\ 1
 
 ·:;r.,S/l. ')E Li-'IT Ácro PESSOA
 
-§ 5Q - Os cargos de Assesso r do Colégio de Procura dores de Justiça e do Conselho Superio r do Ministé rio Público , previsto s na Lei n9 5.241, de 24 de janeiro de 1990, cujos limites constarã o do Regimen to Interno da Procura doria Geral de Justiça , serao privativos de servido res auxiliar es, Bacharé is em Direito .
+§ 5Q - Os cargos de Assesso r do Colégio de Procura dores de Justiça e do Conselho Superio r do Ministé rio Público , previsto s na Lei n9 5.241, de 24 de janeiro de 1990, cujos limites constarã o do Regimento Interno da Procuradoria Geral de Justiça, serao privativos de servidores auxiliares, Bacharéis em Direito.
 
-C A P 1 T U L O III Das Disposic ;Ões Gerais
+C A P 1 T U L O III Das Disposic;Ões Gerais
 
-**Art. 59** - Serão devidas aos Servido res Auxilia res do Ministério Público as seguinte s vantage ns:
+**Art. 59** - Serão devidas aos Servidores Auxiliares do Ministério Público as seguintes vantagens:
 
-I - Indeniza ções
+I - Indenizações
 
-II - Gratific ações
+II - Gratificações
 
-III - Adicion ais
+III - Adicionais
 
-**§ 19** - As gratific ações incidirã o sempre sobre o valor do vencime nto, na referênc ia e nível a que pertença o servido r, e serão inacumu láveis, exceto a natalina e a gratific ação pelo exercíc io de atividad es insalub res, perigosa s e penosas em relação às demais.
+**§ 19** - As gratificações incidirão sempre sobre o valor do vencimento, na referência e nível a que pertença o servidor, e serão inacumuláveis, exceto a natalina e a gratificação pelo exercício de atividades insalubres, perigosas e penosas em relação às demais.
 
-**§ 29** - Os adicion ais por tempo de serviço serao calcula - dos à base de 1% (um por cento), por anuênio , atê 35 (trinta e cinco), a partir do segundo ano de exercíc io.
+**§ 29** - Os adicionais por tempo de serviço serao calculados à base de 1% (um por cento), por anuênio, atê 35 (trinta e cinco), a partir do segundo ano de exercício.
 
-**§ 39** - A vantagem prevista no inciso II deste artigo pode ra ser conferid a, em casos excepci onais e de extrema necessid ade, a servidor es públicos à disposiç ão do Ministé rio Público e aos contratados na forma do inciso IX do artigo 37 da Constitu ição Federal e do art. 12 da Lei Estadua l N9 5.391, de 22 de fevereir o de 1991.
+**§ 39** - A vantagem prevista no inciso II deste artigo pode ra ser conferida, em casos excepcionais e de extrema necessidade, a servidor es públicos à disposiç ão do Ministé rio Público e aos contratados na forma do inciso IX do artigo 37 da Constituição Federal e do art. 12 da Lei Estadual N9 5.391, de 22 de fevereiro de 1991.
 
-**Art. 60** - O Regulam ento Adminis trativo do Quadro de Servidores Auxilia res do Ministé rio Público conside rar-se-à parte integrante, complem entar e subsidi ário desta Lei.
+**Art. 60** - O Regulamento Administrativo do Quadro de Servidores Auxiliares do Ministério Público considerar-se-à parte integrante, complementar e subsidiário desta Lei.
 
-**§ 19** - A Estrutu ra Organiz acional, o desenvo lvimento das carreir as, as competê ncias e atribuiç ões dos cargos, os direitos e deveres , o regime discipli nar, :e::ev::~:::~' ee<ão diepoeto e ~ gulamen to de que trata o caput
+**§ 19** - A Estrutura Organizacional, o desenvolvimento das carreiras, as competências e atribuições dos cargos, os direitos e deveres, o regime disciplinar, :e::ev::~:::~' ee<ão diepoeto e ~ gulamento de que trata o caput
 
 :, :-,·no DA P/,fif.lÍll\ :,;;;;c:;;;;;:\_flf\ UéGJSLATIVA c;.:;,i, DE EPlTÁCfu P~SSOA
 
@@ -95,7 +103,7 @@ Das Disposições Finais e Transitõrias
 
 **Art. 70** - Os cargos efetivos e em comissão do quadro de Servidores Auxiliares do Ministério Público, com os respectivos val2 rs de vencimentos iniciais, e os grupos a que pertencem, são definidos nos Anexos desta Lei, sem prejuízo dos atuais ocupantes dos cargos em Comissão de Assessor do Conselho Superior do Ministério Público, de Diretor de Planejamento, Tesoureiro, Coordenador de Serviços Gerais e Assessor de Expediente e Comunicação da Diretoria Administrativa.
 
-**Parágrafo único** - Os ocupantes dos cargos em comissão referidos na última parte do caput deste artigo, perceberão, a título de gratificação de exercício, a retribuição auferida, atualmente, a- té a vacância dos mesmos.
+**Parágrafo único** - Os ocupantes dos cargos em comissão referidos na última parte do caput deste artigo, perceberão, a título de gratificação de exercício, a retribuição auferida, atualmente, até a vacância dos mesmos.
 
 **Art. 80** - Fica mantido o disposto no art. Jo da lei 5.240, de 24 de janeiro de 1990, com as alterações introduzidas pela Lei NO 5.549, de 14 de janeiro de 1992, face a existência de Grupo Ocupacional único, observada a mesma denominação dos cargos.
 
@@ -121,23 +129,23 @@ lação em vigor.
 
 **Art. 16** - Esta Lei entrará em vigor na data de sua pubica çao, retroagindo os seus efeitos a 10 de setembro de 1992.
 
-**Art. 17** - Revogam -se as disposiç ões em cotrário .
+**Art. 17** - Revogam-se as disposições em cotrário.
 
-ASSEMBL~IA LEGISLATIVA DO ESTADO DA PARAÍBA, em João Pessoa, 07 de janeiro de 1993, 12ª Legisla tura.
+ASSEMBL~IA LEGISLATIVA DO ESTADO DA PARAÍBA, em João Pessoa, 07 de janeiro de 1993, 12ª Legislatura.
 
-' ·11: ' ~'"··~' l •:~,!~ \· .~··- : ,·,·., .... ~~·,.i-t\.i~- ESTADO DA l'Al\A(ll A l\llNlS TÉRlü PÚBLI CO PROCURADORIA GERA L DE JUSTI ÇA
+' ·11: ' ~'"··~' l •:~,!~ \· .~··- : ,·,·., .... ~~·,.i-t\.i~- ESTADO DA l'Al\A(llA l\llNlSTÉRlü PÚBLICO PROCURADORIA GERA L DE JUSTI ÇA
 
 li M :L X O l
 
-M~nist~rio ?tihl ico Quac lro ele Serv iços nuxilinres Cary os. d.e Itrovi rüe1, t:o LJ.'t\_•t; i.vo
+M~nist~rio ?tihlico Quaclro ele Serviços nuxilinres Caryos. d.e Itrovirüe1,t:o LJ.'t\_•t; i.vo
 
-OcltY <•.cio 1'\al: Sto.... rvico s l\tlxili .iii.l.... es .n'-l.r 11i1-l istra.t ivos. <irlllP o e :l~ttncio11ais
+OcltY <•.cio 1'\al: Sto.... rvico s l\tlxili .iii.l.... es .n'-l.r 11i1-l istra.t ivos. <irlllPo e :l~ttncio11ais
 
-S1mh olo: MP-S llAF- 1.au . ,--- QUAN TIDAD E VE~h-:. IHICI ALr .. CAl>G ü/S1t1 llULU <CJ1$ )
+S1mholo: MP-SllAF-1.au . ,--- QUAN TIDAD E VE~h-:. IHICI ALr .. CAl>G ü/S1t1 llULU <CJ1$ )
 
-Tecn ico de 1" roruo t ur ia. 66 C sess enta. 2.60 0.00 0,00 MP-S AAF- 1.01 e seis)
+Tecnico de 1" roruot ur ia. 66 C sessenta. 2.600.000,00 MP-S AAF- 1.01 e seis)
 
-Auxi 1 ia.r :rêcn ico J.e 1~ro 0:.> (cinco) 2.1.5 0.00 0,00 ruoto ri·a. MP-S AAF- .102 O.Cic ia.l cl e P'ror11 ot: or ia. l 1 6~ (sess enta .) 1..7:: >0.00 0;00 r1P-S AAF- 1.0:1 ~ . U!"ic ia.l a .... 1•ro111 ot-. ox· ia. 1 4U ( <t..u.a. rent: a.) 1. • ~ 1. l.::I • 0{::10. 00 MP-SA AF-1. B-': -l- ' Oí"ic i.a.l de ll i l i ges·ic i .a. I l 04 (qua: t.ro) 1. • .25.1.. lõi00, 00 1Ml'-S AAF- 1.05 IOí'i cia.l "'\"~ Di l i yC1ac ia. 1 lô9 (nove > .1. • .1.213.000~00 t1 P -SAA F-.1. l'JG ,. <trinta e Ayen te·· ae l)'rori1 ot; Ol.." ia. 3.1. 960. 000, 00 MP-S AAF- 1.0"l uro)
+Auxi 1 ia.r :rêcn ico J.e 1~ro 0:.> (cinco) 2.1.50.000,00 ruotori·a. MP-SAAF-.102 O.Cicia.l cl e P'ror11ot: or ia. l 1 6~ (sessenta.) 1..7::>0.000;00 r1P-SAAF-1.0:1 ~ . U!"ic ia.l a .... 1•ro111 ot-. ox· ia. 1 4U ( <t..u.a. rent: a.) 1. • ~ 1.l.::I • 0{::10. 00 MP-SAAF-1.B-': -l- ' Oí"ic i.a.l de ll i l i ges·ic i .a. I l 04 (qua: t.ro) 1. • .25.1.. lõi00, 00 1Ml'-SAAF-1.05 IOí'icia.l "'\"~ Di li yC1ac ia. 1 lô9 (nove> .1. • .1.213.000~00 t1 P -SAA F-.1. l'JG ,. <trinta e Ayen te·· ae l)'rori1 ot; Ol.." ia. 3.1. 960. 000, 00 MP-SAAF-1.0"l uro)
 
 H f.\_\_T\_o\_t\_a\_1\_·\_,\_~ª-e--c-<>\_-\_·•\_-\_"\_º\_s\_· =\_\_ \_\_ \_ \_e\_\_ ;..\_•\_.1.\_::.0\_'\_\_\_(\_,i\_u\_z\_e\_•\_•\_t\_'\_º\_s "'\_'\_'\_i\_'\_'\_"°\_"'\_)\_\_\_\_ \_\_\_\_ \_\_\_\_ \_ ~
 
@@ -153,9 +161,9 @@ C..:t\_.)."''!JC/S ,de i>i.. ,J1vi111L·1•t ..\_. t-,.11"1 (;(\_)i111i:-:.>~.~
 
 ------ "'"").>º . - - ---~- ------ G1<Y:k··a 1
 
-~ i- ,,, Lo 1 o !1 --------------, (.•llf•~·;·\_r l I>l-tLl.: ,· • 1 -.\ f·I r -S G M 1' - l . 01. (llliM)
+~ i- ,,, Lo 1 o !1 , (.•llf•~·;·\_r l I>l-tLl.: ,· • 1 -.\ f·I r -S G M 1' - l . 01. (llliM)
 
-'- Grupo: H~vel de ntuauào lnstru~oental i . ,' ... 1. S ,-ri1J.o lo MP -IJ 1-: ri I - 2 C<Hil - ----------- '·"·e { l j ; G (l/S :i M U O LO 1 .. (.!Ul<~~T 1 DíiDI: ! \_. .' '1 ···'
+'- Grupo: H~vel de ntuauào lnstru~oental i . ,' ... 1. S ,-ri1J.o lo MP -IJ 1-: ri I - 2 C<Hil - '·"·e { l j ; G (l/S :i M U O LO 1 .. (.!Ul<~~T 1 DíiDI: ! \_. .' '1 ···'
 
 r 1 .,··1"' I l ll í r e t or r: ,\,. i 11 i s t· r a.t i v o ' Gl. <HUM) ' 1 · MP-DH>'.11-201 ·: i :': ~ :~.
 
@@ -175,23 +183,23 @@ Gr,u.;po: (t~~:.c.:~-;:~;-<..lr ·1·t.>:c1lli co <l.O Proct\.ra.<"lor Gc·1·..
 
 .··~ Cf... 1 '
 
----·-···· ····----·- ···--· •. 1 ' . . ~ :'> .!:» ( ' í 1~ -- t
+---·-···· ····----·- ···--· •. 1 ' .. ~ :'> .!:» ( ' í 1~ -- t
 
-L -
+L-
 
 • 1'. 1 j. '
 
-/lj:ç.~:]:'; '·'l"·J ...... h' \( ~·:. ,v: ~~<;:!.:.11o ESTADO DA l'AltAfDA ll'1NISTÉHIO l'ÚBL!CO PROCURADORIA GERAL DE JUSTIÇA
+/lj:ç.~:]:'; '·'l"·J...... h' \( ~·:. ,v: ~~<;:!.:.11o ESTADO DA l'AltAfDA ll'1NISTÉHIO l'ÚBL!CO PROCURADORIA GERAL DE JUSTIÇA
 
-A N 1: X O l I Corat • .--- j -------Hi.vit.-.i (iJ"ll)>O: •le --·-----·--·------------- \_\_ \_\_\_\_\_ -------------, t"t!..1.!\_;(..~:!>:<.iOl... .<.>.1nt\_•1•t<.Jo .\o ,\_
+A N 1: X O l I Corat • .--- j -------Hi.vit.-.i (iJ"ll)>O: •le --·-----·--· \_\_ , t"t!..1.!\_;(..~:!>:<.iOl... .<.>.1nt\_•1•t<.Jo .\o ,\_
 
-Col<•:!..Ji(; c\t\_" p ).~ (\_) t\_; l l ). . ..:t .~ o l.... (-\_.. ~. Si 1:1J.. o l o
+Col<•:!..Ji(; c\t\_" p ).~ (\_) t\_; l l ). . ..:t .~ o l.... (-\_.. ~. Si 1:1J.. olo
 
 «'li---··--~- 11 ! : ·;~ l li A D :E .
 
 ·' Ui (.iHUú) ,
 
-' / ·: Grttl!O : i~l-v(~l <l.t• (,:<..>~::>t\_"!:.:<-;:<-Jrrtt·1<"·l~i.-o ao '4.:01·1sc·l11..:..> ~;t1.perior <l<) t·i l '' J. !·-·(e" •.. J o .l' l.lh l i co ~ l.- ~uJ> o lo: r-·ip -t.\.tiC S.-~, '-10 .--------- --------------------,,----- ----- --- 1 c rc J: G O/S ,-l~llULO Qtilii!T ::-D?ollE
+' / ·: Grttl!O : i~l-v(~l <l.t• (,:<..>~::>t\_"!:.:<-;:<-Jrrtt·1<"·l~i.-o ao '4.:01·1sc·l11..:..> ~;t1.perior <l<) t·i l '' J. !·-·(e" •.. J o .l' l.lh l i co ~ l.- ~uJ> o lo: r-·ip -t.\.tiC S.-~, '-10 . ,,----- ----- --- 1c rcJ:G O/S ,-l~llULO Qtilii!T ::-D?ollE
 
 "i· '1 ' 1 ---- -------·- - Jc fdlGO / S i'N iJ O LO -- ., l.' (1 ;-: '.i l D(->DE
 
@@ -201,15 +209,15 @@ lcoor.tena.<1.oy·
 
 ~<· MP-HEAil-6G~ l'<>!-l••l"P••t o <le l'ess:oa.l 1 C.1. ( lHlri1)
 
-J lc9oraenaaor 111 o r-• i o a~ t:n~•·rAª' 111• - t·. L r') lJ ·-- (, ''J .-. 1 C...J 1. ( llllllll)
+J lc9oraenaaor 111 o r-• i o a~ t:n~•·rAª' 111• - t·. L r') lJ ·-- (, ''J.-. 1 C...J 1. ( llllllll)
 
 i . lcoorden.a.<.\.or <.\.(".>. s~-~r\.'i (.~(.\_-,.5 G..::.,l... .i;;.ÍS -- 1 (1.1. (htlJ11)
 
 ! 1 MP-KEAE-6~q
 
-L\_ IC<>,-·rde-f\*i:-..c."tor.,,, "'t': lu(\_•r.t:acáo --~~Y~"'~ ~:~~t.; e "oct... \_M\_-\_,\_-\_t~\_\_\_1\_.\_'\_'\_~\_'\_\_...\_-\_.':.\_'--~\_'\_"\_\_· \_\_\_\_\_\_\_\_\_\_\_\_\_-\_\_\_\_\_ -\_\_\_\_-.\_--\_\_\_\_\_\_\_. lj-----.-. .- L-·'·-~·- - -<· l•U.li.> 1
+L\_ IC<>,-·rde-f\*i:-..c."tor.,,, "'t': lu(\_•r.t:acáo --~~Y~"'~~:~~t.; e "oct... \_M\_-\_,\_-\_t~\_\_\_1\_.\_'\_'\_~\_'\_\_...\_-\_.':.\_'--~\_'\_"\_\_· - -\_\_\_\_-.\_-- . lj-----.-. .- L-·'·-~·- - -<· l•U.li.> 1
 
-, ·~·: ' 111· 1 •J ,;,1, ) 1l.....J:..,r ,;,;·i·'~\·.j~~~ .;..\_!~~!!.\_. FSTAl>O DA l'Al!AJHA l\:JNISTÉR IO PÚBLICO PROCURADORIA GERAL DE JUSTIÇA
+, ·~·: ' 111· 1 •J ,;,1, )1l.....J:..,r ,;,;·i·'~\·.j~~~ .;..\_!~~!!.\_. FSTAl>O DA l'Al!AJHA l\:JNISTÉRIO PÚBLICO PROCURADORIA GERAL DE JUSTIÇA
 
 (1 N I: X O II Cont~ ..
 
@@ -223,15 +231,15 @@ e o ordena.o(~ ()l,'"' . .l (:" Ex"" e"! tl e ::O\o Oi.... ca.111ent .ã.r i a l
 
 Coordena ."lor "'1:"'"' 01.. 11:,i1'niza. cào e Nêtoc.tos G.l. (lo cu;,> t1 l' - H 1: li Jl - .:> l·Jll
 
-Coordena ."1 (>r <tlP 1 n f" t·>r•~•.a.t: i ca. Ul. (l11llfi1) M l'-N :i: o< D-6 B9
+Coordena ."1 (>r <tlP 1 n f" t·>r•~•.a.t: i ca. Ul. (l11llfi1) M l'-N :i: o<D-6 B9
 
-1 e oordena< l. (}'l." .... ('.'" e('.) 111-(. r o l t>' N 1,. - f~ E (1 r~ - (:Jo \_l C.J Orc~rr1entario ~j\_ ( ]lllllll >
+1e oordena<l. (}'l." .... ('.'" e('.) 111-(. rol t>' N 1,. - f~ E (1 r~ - (:Jo \_l C.J Orc~rr1entario ~j\_ ( ]lllllll >
 
 Coorc.lena ...c.lor c.l (~ Con~ }... <.l ! 4:" .le Process os 131. (Journ) e i~ a..rec ....~ r t\_\_.. s M r - H i: ú 1• - <> J. l. Coorden a.•l oo~ n i ;, 1 it)teca Mi"-HEAD -61.2 "-" l <Jtttril) "' t::>'
 
 Coord.ena .cl <-li i"' -:l 4'"J. e <-• r ); f·. l.... (\_f 1 it" Disc.i.~>l i1·11;ar G.1 ( l<tlfll) N .~· -H i: A Il - t:•.•. :-~
 
-e oorc.\ena.« l <.> i·~ .... 4-) (1 ~-; ~.- ~,, s s o r i a. ·recr1 i ca ' G.t ( J;. l l [il) tí j• -1·~ l: (1 l ) - (> 1 ..·::,
+e oorc.\ena.« l <.> i·~ .... 4-) (1 ~-; ~.- ~,, s s o r i a. ·recr1 i ca ' G.t ( J;. l l [il) tí j• -1·~ l: (1 l)- (> 1 ..·::,
 
 l l~ssessor . .1 i!~ !~ (:'" 11~ !.:: :<--;. -~- .a.r t1 \_i> - t; i: (& .i) -(> j\_ ~~ ~ocia.l , •.\ 11 .\_, -- (]•llfl1)
 
@@ -239,7 +247,7 @@ l l~ssessor . .1 i!~ !~ (:'" 11~ !.:: :<--;. -~- .a.r t1 \_i> - t; i: (& .i) -(>
 
 .1 ,.; 1. >< o J I
 
---- .----------·-- -·--· G -.r l~ p i..J; : Hive.I .:t t'" (! \_l) (Jo .i (.l fi ..\_{ Ili i 11 i !"... ·t l." 0. t :i.vo " s ~ lu J, e. l O : MI> - t-: 1) .-"".'&D - "/ L;;.t:\_.; ~- . -+- --------.---- - . ·-- --·· C r, I: G. O / S x M H O 1. O j(;l:lii-ITIDAD E
+--- . ·-- -·--· G -.r l~ p i..J; : Hive.I .:t t'" (! \_l) (Jo .i (.l fi ..\_{ Ili i 11 i !"... ·t l." 0. t :i.vo " s ~ lu J, e. l O : MI> - t-: 1) .-"".'&D - "/ L;;.t:\_.; ~- .-+- .---- - . ·-- --·· C r, I: G. O /S xM H O 1. O j(;l:lii-ITIDADE
 
 C~à\.?':f"e 1 .te 11 i '·' i \_--. ;·, ~-) <l. ' .. (:~,·trole .le l'es soa.l 1 UJ. ( lHllfl) ii e~ - ~.; .-, f~ r; - "'l ~-fi
 
@@ -247,11 +255,11 @@ e J\ e-r'e .ae 1-" 1-- '" l) i1' r (J MP - H ti li il -- 7 (-:;~ ,{.;: • y1o i
 
 ' ' j ICJ.pf"e ..le D .:i V i s . ~"\.O .c.l.\2' -:·r.a.r11s)!or1: es ., 1
 
-Cdl. ( l1llfir) V"'"iculos i ..'l .P' - H 11 i'"< D -- "'/ i(:) :~ i -, Cl11QEe ·d.e D i v i,s ili.(• ..\_t ,.~ tJ i g i l :f-\.r-1 e i .a. e Serv 2 cos-! l.'l .i. ( h ll 111) I''• l' -H (o f. J) - "i ~~·1
+Cdl. ( l1llfir) V"'"iculos i..'l .P' - H 11 i'"< D -- "'/ i(:) :~ i -, Cl11QEe ·d.e D i v i,s ili.(• ..\_t ,.~ tJ i g i l :f-\.r-1 e i .a. e Serv 2 cos-! l.'l .i. ( h ll 111) I''• l' -H (o f. J) - "i ~~·1
 
 AllX i l ia.r cl (·~ t f\_" ~-. ()(\X-' lf• J } .. (\_) 1 Gl. <l•llrll) til• -H,; tt. iJ-"'/ v.:::. . 1 -t-·
 
-A5sessor d.t" l·t i> - "l.:''j(, (G(~1nir-11i.s:tr.at ivo , (1 •• "i•- "'7 l".li-.·,.
+A5sessor d.t" l·t i> - "l.:''j(, (G(~1nir-11i.s:tr.at ivo , (1 •• "i•-"'7 l".li-.·,.
 
 : GJ. ( hlll1'i)
 
@@ -259,22 +267,22 @@ A5sessor d.t" l·t i> - "l.:''j(, (G(~1nir-11i.s:tr.at ivo , (1 •• "i•- "'
 
 Assessor "l ~ ~ fl fio(l.f11J-"/'6"i i (l :t" J. a.1·1 e e i r o i• €.i. < J1ur11) Mi'-
 
-- - i"l.s:!iessor .rt (' :r: >:·}) l""" .l J. 1(-~ r"t t e e Co111'"º :ã. ca.cào 1 ~2 (dois) Ml'-1--: f)l.t-"/liH 1 t)ss.essor rtO S li:"' e y· ("" t: ,;\ x· i o Ger.a.l 1 GJ.. ( }HlJu) i"'i i> - H (a (-11 D - "'i (.19 ------ L !"'o 1 o r i s t a . o1l4...... Jt e1> r e~; e,-, t: ....... e :i'"... o <lo P~"'ocu.J...... a.,\or ' (,'l\_J\_ < lllllll"I) G~ªr"a.l 1 M !> - t.; í 1 ít l} - -1 l.. \.:) 1 '----
+- - i"l.s:!iessor .rt (' :r: >:·}) l""" .l J. 1(-~ r"t t e e Co111'"º :ã. ca.cào 1 ~2 (dois) Ml'-1--: f)l.t-"/liH 1 t)ss.essor rtO S li:"' e y· ("" t: ,;\ x· i o Ger.a.l 1 GJ.. ( }HlJu) i"'i i> - H (a (-11 D - "'i (.19 ------ L !"'o 1 orista. o1l4...... Jt e1> r e~; e,-, t: .......e :i'" ...o <lo P~"'ocu.J.. .... a.,\or ' (,'l\_J\_ <lllllll"I) G~ªr"a.l 1 M !> - t.; í 1 ít l} - -1 l.. \.:) 1 '----
 
-·l~l· ~\~;1"l\_I jij• \ L\·t·~··tf1 f1f(\l '"''1' '~>.\.\ 't'.} ,.(" - · .... «{--" ESTADO l>A l'AllAlllA MINIST( .::uo PÚULICO PROCUR.!\DORIA GEBAL DE JUSTIÇA
+·l~l· ~\~;1"l\_I jij• \ L\·t·~··tf1 f1f(\l '"''1' '~>.\.\'t'.} ,.(" -·....«{--" ESTADO l>A l'AllAlllA MINIST(.::uo PÚULICO PROCUR.!\DORIA GEBAL DE JUSTIÇA
 
 Õl .. :r: " u 1 1
 
-r- i ! ~1··1~ J.>O ··- ----- ----- --.
+ri ! ~1··1~ J.>O ··- .
 
-[-- C A il ~;-(}~;: !--:-J.~-;::;-i; -, ti~·,-- ------j '-J~i~!~--t-i~:·'l-.--I j)-(a \_1-• l-·-1 ·u·r:i~:-·(;-·1·-,--i J·:·J-i ·1:-t~- :. ~-J~~·-í'-~· j dt.• -~ .. :··.J.-;. -,~~-~:~--{ ~.--·-o(l L" ----··--·1-- ~i\_---u~-;~·;;~-,-- 11• .t'' o e l l r a.e:\ o~-· <J. <-?- J.." .c::.-\_ l
+[-- C A il~;-(}~;: !--:-J.~-;::;-i;-, ti~·,-- ------j '-J~i~!~--t-i~:·'l-.--Ij)-(a \_1-•l-·-1·u·r:i~:-·(;-·1·-,--i J·:·J-i·1:-t~- :. ~-J~~·-í'-~· j dt.• -~ .. :··.J.-;. -,~~-~:~--{ ~.--·-o(l L" ----··--·1-- ~i\_---u~-;~·;;~-,-- 11•.t'' o e ll r a.e:\ o~-· <J. <-?- J.." .c::.-\_ l
 
-i-- , r"í i · -- .t.(r-iG B- r; ~-; i \_\_\_\_\_\_ \_ ! ·~1~-~~~~-~~
+i-- , r"í i · -- .t.(r-iG B- r; ~-; i \_ ! ·~1~-~~~~-~~
 
-',~=~l"~:=:~o <tO l»·ocnt"<•.- 1 G.t (J,uru) 1 1 .ii l --NrtG:C- <J '·i ~-~ ' ,\_\_\_ ----- --- f---- ----- -
+',~=~l"~:=:~o <tO l»·ocnt"<•.- 1 G.t (J,uru) 1 1 .ii l --NrtG:C- <J '·i ~-~ ' ,\_\_\_ f
 
 1s0cret~riu do Curreu e- 0.1. ( lk lll (fj ) 1:.lor Geral 1 i~P-HAGB-3~~ i
 
-, HS'-Oes sor ··le r-HAGR -8ti•1 Íi ..:;. .s: e s sol... c-l.~-4.i 1.. •n:i•:r-. e1usa. . :;\_J;:;-;;t-;-t\_-·~;-· ]---
+, HS'-Oessor ··le r-HAGR-8ti•1 Íi ..:;. .s: e s sol... c-l.~-4.i 1.. •n:i•:r-. e1usa. . :;\_J;:;-;;t-;-t\_-·~;-· ]---
 
-. Ol. < l• u ru ) ----------í--1\_.\_-,c~ l'j'-i'~- "''" T .1 "/ 1 de Procur~dur de dtl$t.i- , 1 1 (dezes s0te> J..:C.'1G .U0E,00 1 Cit MP-11f\(jJ:-~1C~~) j 1-----~----1 '1 lftssis terit:e .c.t\..C" G.ai.J,isàe~(;... 1 G.:.. ( Jau1u) 1do Procur ador Geral !N I• - t; ~ G :&- n (.'.)~·· L\_
+. Ol. <l• u ru ) í--1\_.\_-,c~ l'j'-i'~- "''" T .1 "/ 1 de Procur~dur de dtl$t.i- , 1 1 (dezes s0te> J..:C.'1G .U0E,00 1Cit MP-11f\(jJ:-~1C~~) j 1-----~----1 '1 lftssisterit:e .c.t\..C" G.ai.J,isàe~(;... 1 G.:.. ( Jau1u) 1do Procurador Geral !N I• - t; ~G :&- n(.'.)~·· L\_

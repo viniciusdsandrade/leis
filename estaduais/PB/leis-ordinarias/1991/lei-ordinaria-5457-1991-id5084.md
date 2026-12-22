@@ -13,32 +13,32 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.457, de 10 de setembro de 1991
 
-GOVÊRNO DA PARAIBA
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI N. 0 5 .457 , de 10 de setembro de 19 91
+LEI N.° 5.457 , de 10 de setembro de 1991
 
-Dispõe sobre aumento de venciment os dos Funcionár ios do Poder Judiciário e dá outras providênc ias.
+Dispõe sobre aumento de vencimentos dos Funcionários do Poder Judiciário e dá outras providências.
 
-O GOVERNA DOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanc10no a seguinte Lei:
+O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 19** - Os venciment os e gratificaç ões dos ocupantes de cargos efetivos, cargos em comissão e funções gratificad as do Poder Judiciário serão majorados , cumulativ amente, em dez por cento (10%) nos meses de outubro, novembro e dezembro do corrente ano.
+**Art. 1º** - Os vencimentos e gratificações dos ocupantes de cargos efetivos, cargos em comissão e funções gratificadas do POder Judiciário serão majorados, cumulativamente, em dez por cento (108) nos meses de outubro, novembro e dezembro do corrente ano.
 
-**Art. 29** - A quota de auxílio família sera reajustad a nos prazos e condições estabelec idos no artigo anterior.
+**Art. 2º** - A quota de auxílio família será reajustada nos prazos e condições estabelecidos no artigo anterior.
 
-**Art. 39** - Aplica-se aos proventos de inatividad e e aos valores das pensões o disposto no art. 19.
+**Art. 3º** - Aplica-se aos proventos de inatividade e aos valores das pensões o disposto no art. 18.
 
-**Art. 49** - Nenhum servidor do Poder Judiciári o, poderá perceber, mensalmen te, remuneraç ão superior ao valor da remuneraç ão, estabelec ida na forma da Lei Complemen tar a que se refere o art. 38 da Constituiç ão do Estado.
+**Art. 4º** - Nenhum servidor do Poder Judiciário, poderá perceber, mensalmente, remuneração superior ao valor da remuneração, estabelecida na forma da Lei Complementar a que se refere o art. 38 da Constituição do Estado.
 
-**Art. 59** - As despesas decorrent es da aplicação desta
+**Art. 5º** - As despesas decorrentes da aplicação desta.
 
-Lei correrão a conta das dotações próprias consignad as no Orçamento do Poder Judiciári o, ficando o Poder Executivo autorizad o a abrir no corrente exercício financeiro , os créditos suplement ares que se rem necessári os.
+Lei correrão à conta das dotações próprias consignadas no orçamento do Poder Judiciário, ficando o Poder Executivo autorizado a abrir no corrente exercício financeiro, os créditos suplementares que se fizerem necessários.
 
 CAE/nvs
 
 -2-
 
-**Art. 69** - Esta Lei entr ará em vigo r na data de sua publ icaçã o, revog adas as disp osiçõ es em cont rário .
+**Art. 6º** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário.
 
-PALÃCIO DO GOVERNO DO ESTADO DA PARAfBA, em João Pess oa, 1 O de setem bro de 1991 ; 1039 da Procl amaç ão da Repú blica.
+PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 10 de setembro de 1991; 1038 da Proclamação da República.
 
-NAZ CUNH A OVERNADOR ,!)4 '
+GOVERNADOR

@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.599, de 30 de junho de 2008
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 Certifico , para os devirio~ In.;; lfL!e esta
 
 LEI Wi publicada no DOE. nesta Dala \_Q.J..i...Q\_\_LL..f5.. r C<:".P.~.~-'3,~o.,\_\_~

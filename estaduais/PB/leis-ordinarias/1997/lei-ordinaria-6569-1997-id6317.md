@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 6.569, de 16 de dezembro de 1997
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 LEI N.0 6.569 \* ESTADO DA. PA.RA.tuA.
 
 , DE 16 DE DEZEMBRO DE 1997

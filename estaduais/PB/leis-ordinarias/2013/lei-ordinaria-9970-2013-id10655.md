@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 9.970, de 08 de março de 2013
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 LEI N° 9.970 ,DE OH DE MARÇO DE 2013 A UTORIA: MESA DIRETORA DA ASSEMBLEIA LEGlSLA TlV A
 
 Autoriza a Assembléia Legislativa do Estado da Paraíba a instituir a Fundação do Legislativo da Paraíba FUNDALEGIS-, e adota outras providências.

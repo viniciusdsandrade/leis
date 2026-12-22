@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 7.929, de 04 de janeiro de 2006
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 PUBLICADO NO 011'RI~ OFICIAL NESTA DATA . O..' e I 12.t.-.....1 .... EM .... ·~c··:·····:·1 ··do Governador a.tí.. Casa \VI
 
 LEI N° 7. 929 ,DE 04 DE JANEIRO DE2006

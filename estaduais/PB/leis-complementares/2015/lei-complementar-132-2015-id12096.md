@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 132, de 07 de agosto de 2015
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 ~~~m;G] :,;ra os devidos ~n5 qV? estE ..... (\~,j;; ~'":~ ; "IAR l"" \_ ......... v:~, ... \_' ~l.~f '1-':·"",.4~ '-''''' '\\_I':lv.J ..... ;,!\.-311~ ft.
 
 ESTADO DA PARAíBA ,-,~ré~'-:'Q C...: ::.;:,.!-: -:.; . ;:;:-, .... 1.,. ~:; ':.. '::3 f ~·'~lv;.') c.!;::. r-7'~iJ, 10"" ·-,···.t)c . . ·

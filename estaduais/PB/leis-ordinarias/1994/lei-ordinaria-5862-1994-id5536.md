@@ -13,26 +13,30 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.862, de 07 de janeiro de 1994
 
-- GOVERNO DA PARAÍB A
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI N. 0 5.862 , de 07 de janeiro de 19 94
+LEI N.º 5.862 , de 07 de janeiro de 19 94
 
-Reconhe ce de Utilidad e Pública a Associaç ão Comunit ária Benefic iente dos Morador es do Bairro Salgadin ho, e dá outras providê ncias.
+Reconhece de Utilidade Pública a Associação Comunitária Beneficiente dos Moradores do Bairro Salgadinho, e dá outras providências.
 
-O GOVERN ADOR DO ESTADO DA PARAÍB A: Faço saber que o Poder Legislativo decreta e eu sanc10110 a seguinte Lei:
+O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-Art. lQ - Fica reconhe cida de utilidad e pública a Associaç ão Comunit ária Benefic iente dos Morador es do Bairro Salgadinho , com sede à Rua Augustin ho Justo, s/n - Bairro do Salgadinho , municíp io de Patos, Estado da Paraíba .
+**Art. 1º** - Fica reconhecida de utilidade pública a Associação Comunitária Beneficiente dos Moradores do Bairro Salgadinho, com sede à Rua Augustinho Justo, s/n - Bairro do Salgadinho, município de Patos, Estado da Paraíba.
 
-Art. 2Q - Esta Lei entra em vigor na data de sua publicaç ão.
+**Art. 2º** - Esta Lei entra em vigor na data de sua publicação.
 
-Art. 3Q - Revogam -se as disposiç ões em contrár io.
+**Art. 3º** - Revogam-se as disposições em contrário.
 
-PALÃCIO DO GOVERNO DO ESTADO DA PARA!BA,em João Pessoa, 07 de janeiro de 1994 1106Q da Proclam ação da Repúbli ca.
+PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 07 de janeiro de 1994 ;1058 da Proclamação da Repúbli ca.
 
-12--.e.- ctcERO DE GOVERNADOR EM
+CICERO DE LUCENA FILHO GOVERNADOR EM EXERCÍCIO
 
-Carlos Marques Dunga Secretá rio da Justiça , Cidadan ia e Meio Ambient e
+Carlos Marques Dunga Secretário da Justiça, Cidadania e Meio Ambiente
 
-CAE/vls
+CAE/vis ME: O ND D. OFICIAL
 
-llU"J!í ; ,. · ' ) !.-(0 D. OFICIAL . .\ . ·, ,' -.. , '-\. ~·.oi 01·..119~ e.·~~-- ...
+r.. 08 VIV!
+
+C.... 750110
+
+FCONENIDOR

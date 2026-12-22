@@ -13,24 +13,28 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.864, de 29 de julho de 2009
 
-c;enliico. para os devidos fins, qut! ..;~léi
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI foi publicada no DOE, neste Data
+Certifico, para os devidos fins, que esla
 
-. ~u~:;\_.§:L\_\_\_\_ • ·~- . 'w&1\t:l8 E.xecutiv<:: de Rt o1s:m liC' A· .l!· r .-.:,. . - r:;., ·I -"'1~ , ...
+LEI foi publicada no DOE, neste Data 30/07/09 Licia Sa "erência Executiva de Registro de A13s e
 
-. I .EI No 8 . 864 , D~: 29 DE JULHO Dl1: 2009 AUTORIA: Ol<~ t·UTAI>O .JOÃO GON('ALVI!:S
+LEI N° 8.864 , DE 29 DE JULHO DE 2009
+
+AUTORIA: DEPUTADO JOÃO GONÇALVES
 
 Concede o Título de Cidadão Paraibano ao Capitão-de-Fragata Paolo Coirolo, da Marinha do Brasil.
 
-O GOVERNAilOR 1)0 ESTADO DA PARAÍBA:
+O GOVERNADOR DO ESTADO DA PARAÍBA:
 
-Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte l.ci:
+Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-Art. lo r ica concedido o Título de Cidadão Paraibano ao Cap itão-dc-Fra~ata Paolo Coirolo, da Marinha do Brasil, pelos inestimáveis serviços prestados ú sociedade paruibana.
+**Art. 1°** Fica concedido o Título de Cidadão Paraibano ao Capitão-de-Fragata Paolo Coirolo, da Marinha do Brasil, pelos inestimáveis serviços prestados à sociedade paraibana.
 
-**Art. 2°** Fsta l,e i entra em vigor na data de sua publicação.
+**Art. 2°** Esta Lei entra em vigor na data de sua publicação.
 
 **Art. 3°** Revogam-se as disposições em contrário.
 
-PALÁCIO DO GOVERNO DO ESTADO DA PARAiBA, em João Pessoa, 29 de julho , de 2009; 12 1° da Proclamação da República.
+PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 29 de julho , de 2009; 121° da Proclamação da República.
+
+Governador

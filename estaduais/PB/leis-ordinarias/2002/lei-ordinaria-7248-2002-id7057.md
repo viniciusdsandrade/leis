@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 7.248, de 27 de dezembro de 2002
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 f'l1i.I.1..1 ... ,. .·, ·-- ·J •. .- .. : f;r ;;\_i;\_·:IAL NGS 1/\ O/\T/\ f.m •. 29 .ÁZ. . uZ.:l. r ESTADO DA PARAÍBA
 
 LEI N"7 .248 , DE 27 DE DEZEMBRO DE 2002

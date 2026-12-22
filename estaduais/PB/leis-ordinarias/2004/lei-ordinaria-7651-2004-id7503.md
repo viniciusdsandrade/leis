@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 7.651, de 06 de setembro de 2004
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 PVSLJCADO NO DIÁRIO OFIC~ NESTA DATA Em, í2lt:\_ I ,.Cf 1i2Ít.
 
 LEI Nº 7. 651 • ESTADO DA PARAÍBA

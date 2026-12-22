@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 7.832, de 27 de outubro de 2005
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 PUBLICADO NO DIÁRIO OFICIAL C' ONESTA DATA to , êM . ..ril.....' n~
 
 LEI Nº 7. s32 \* ESTADO DA PARAÍBA ,DE 27 DE OUTUBRO '3/,EINETE GIVIL DO GOVE~

@@ -13,20 +13,32 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 121, de 06 de dezembro de 2013
 
-LEl COMPLEMENTAR N° 121 DE 06 DE DEZEMB RO DE 2013. AUTORIA: lVIJNISTÉRlO PÚBLICO DA PARAÍBA
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-iv rodifica a redação de dispositivos da Lci Orgâ nica Estadual do Ministério Público da P a raíba e dá outras providências.
+vertifico, para os devidos fins, que esta 1 соленк вір.002а 20 00 07 12/2013, era ouça Executiva de registro de Atos Legislação dia Caso Civil do Governador
 
-O GOVERNADOR DO ESTADO DA PARAíBA :
+ESTADO DA PARAÍBA
 
-Faço saber quc o Poder Legislativo d ec reta e cu sanciono a segu in te Lei:
+LEI COMPLEMENTAR N° 121 DE 06 DE DEZEMBRO DE 2013.
 
-Art. 1°O di sposit ivo adianle relacion ado da Lei Complementar n" 97, de 22 de dezembro de 20 I O, pub licada no Diári o Olicial do Estado , em edição sUplel1lelllar nO 14.526, elo elia 23 de dezembro de 20 10, passa a vigomr com a seguinle redação:
+AUTORIA: MINISTÉRIO PÚBLICO DA PARAÍBA
 
-"A rt. 207. A portaria de in stauração ele processo administrativo di sc iplin ar conteri! él qUélliti célção do élCUSéldo, él ex posição circunstélnci8dél dos féltos impu l8dos e a prev isão leg8 1 s8 ncion8do l'8, em tese, devendo ser public8da por extrato no órgão oficial. (N R)"
+Modifica a redação de dispositivos da Lei Orgânica Estadual do Ministério Público da Paraíba e dá outras providências.
 
-ArL 2" Est8 Lei Comp lemen tar entra em VlgOI ' n8 d.8t8 de SUél publicélção, revoga ndo-se as di sposições em contrário.
+O GOVERNADOR DO ESTADO DA PARAÍBA:
 
-PALi\ClO DO GOVERNO DO ESTADO DA PARAÍBA , em JQãD'fessoél, 06 Proc l8mação ela liepúbili ca. C, I . .), -'" ' - \, '~.{'A-/,-cY v\_/ de deze mb~rÜ\ ,\_.~- J~. de 2013 ; 125 0 da
+Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-. / J.--...-- - \_.<:::.-A \_ \_\_ . .''--. \_\_\_ " I I'.' RICARDO VIEIRA COUT IN I-IO Governador
+**Art. 1°** O dispositivo adiante relacionado da Lei Complementar n° 97, de 22 de dezembro de 2010, publicada no Diário Oficial do Estado, em edição suplementar n° 14.526, do dia 23 de dezembro de 2010, passa a vigorar com a seguinte redação:
+
+"Art. 207. A portaria de instauração de processo administrativo disciplinar conterá a qualificação do acusado, a exposição circunstanciada dos fatos imputados e a previsão legal sancionadora, em tese, devendo ser publicada por extrato no órgão oficial. (NR)"
+
+**Art. 2°** Esta Lei Complementar entra em vigor na data de sua publicação, revogando-se as disposições em contrário.
+
+PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 06 de dezembro de 2013; 125° da Proclamação da República.
+
+200
+
+RICARDO VIEIRA COUTINHO
+
+Governador

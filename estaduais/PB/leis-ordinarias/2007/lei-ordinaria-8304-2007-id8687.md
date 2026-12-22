@@ -13,24 +13,28 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.304, de 22 de agosto de 2007
 
-. , 'Jara os devIdos "II-'I' filOS, que 6°"" ~. CaIt ~~ , t ' Data LEi~i publicada no DOE. nesta (It~1 B ",,,, Jar- -, utiVa de Registro de Atos e , erêncla Exec C' \I do Governador
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-• l.cÇ1iSlaçãO da Casa IV
+Certific.., para os devidos fins, que est- LE 3 publicada no DOE, nesta Data 10z
+
+Ferência Executiva de Registro de Atos e Legislação da Casa Civil do Governador
 
 ESTADO DA PARAÍBA
 
-LEIN° 8.304 ,DE 22 DE AGOSTO DE 2007
+LEI N° 8.304 , DE 22 DE AGOSTO DE 2007
 
-Reconhece de Utilidade Pública Estadual a Associação Progressista dos Trabalhadores Rurais de Lagoa do Saco e Carnaúba, localizada na cidade de ltapororoca, neste Estado, e dá outras providências.
+Reconhece de Utilidade Pública Estadual a Associação Progressista dos Trabalhadores Rurais de Lagoa do Saco e Carnaúba, localizada na cidade de Itapororoca, neste Estado, e dá outras providências.
 
-o GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
+O GOVERNADOR DO ESTADO DA PARAÍBA:
 
-**Art. 10** Fica reconhecida de Utilidade Pública Estadual a Associação Progressista dos Trabalhadores Rurais de Lagoa do Saco e Carnaúba, localizada na cidade de ltapororoca, neste Estado.
+Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 2°** Esta Lei entra em vigor na data da sua publicação,
+**Art. 1°** Fica reconhecida de Utilidade Pública Estadual a Associação Progressista dos Trabalhadores Rurais de Lagoa do Saco e Carnaúba, localizada na cidade de Itapororoca, neste Estado.
 
-**Art. 3°** Revogam-se as disposições em contrário,
+**Art. 2°** Esta Lei entra em vigor na data da sua publicação.
 
-PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 22 de agosto de 2007; 119" da Proclamaç>o da República ) -)
+**Art. 3°** Revogam-se as disposições em contrário.
 
-"- ctssl~""~A Governador
+PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 22 de agosto de 2007; 119° da Proclamação da República.
+
+Governador

@@ -13,26 +13,26 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.657, de 25 de setembro de 1992
 
-li GOVERN O DA PARAÍB A
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEIN.º5 .657 , de 25 de setembro de 19 92
+LEI N.°5.657 , de 25 de setembro de 1992
 
-Reconhe ce de Utilidad e Pública o Clube de Diretore s Lojistas de Campina Grande - CDL.
+Reconhece de Utilidade Pública o Clube de Diretores Lojistas de Campina Grande - CDL.
 
-O GOVERN ADOR DO ESTADO DA PARAÍB A: Faço saber que o Poder Legislativo decreta e eu sanc10110 a seguinte Lei:
+O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-Art. lQ - Fica reconhe cida de Utilidad e Pública o Clube de Diretore s Lojistas de Campina Grande - CDL, com sede e foro no Municíp io de Campina Grande.
+**Art. 1º** - Fica reconhecida de Utilidade Pública o Clube de Diretores Lojistas de Campina Grande - CDL, com sede foro no Município de Campina Grande.
 
-Art. 2Q - Esta Lei entra em vigor na data de sua publicaç ão.
+**Art. 2º** - Esta Lei entra em vigor na data de sua publicação.
 
-Art. 3Q - Revogam -se as disposiç ões em contrár io.
+**Art. 3º** - Revogam-se as disposições em contrário.
 
-PALÃCIO DO GOVERNO DO ESTADO DA PARA!BA, em João Pessoa, 25 de setembro de 1992; 104Q da Proclam ação da Repúbli - ca.
+PALÁCIO DO GOVERNO DO ESTADO DA PARAIBA, em João Pessoa, 25 de setembro de 1992; 1048 da Proclamação da República.
 
-a..·e.-- C!CERO LUCENA GOVERNADOR, E
+Le o ps. CICERO LUCENÁ FATÃO GOVERNADOR, EM EXERCÍCIO
 
-Inaldo Rocha Leitão Secretá rio da Justiça , Cidadan ia e Meio Ambiente
+Inaldo Rocha Leitão Secretário da Justiça, Cidadania e Meio Ambiente
 
-CAE/nvs
+CAE/nvs CELICADO NO D. OFICIAL
 
-tWUCAOO NO D. OPICIAt · LrOTA DATA a.\_$\_· .. t?\_P M.llNETE (,1v:L DO G
+DESTA DATA Nos 26:

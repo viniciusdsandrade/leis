@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 9.159, de 10 de junho de 2010
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 C~~t':.; h :.; ..... pat~ OS d~vld os hf1!.i . q\Je esm ' .tol foi publicada no DOE , nestA D" I" j) .. I / 06 ' l/()/O .. . .,. ,' l'.:r " ,.....,..-...,... I c/'..L-, ...7I (W ;; ·~! ~ ''1 , ..... . ' ~t~ fi? q dn Executiva de Regh;tro d r~ A! ('·!-> , ! .~ I· ' ."· "·~ " ·~ " ti;::! C;Js;.\ C hl :; r1:) t~ r:·. · .:''' ' ;'''·! '.:-o ·
 
 LEI N° 9.159 , DE 10 • DE JUNHO DE 2010 AUTORIA: DEPUTADO JOAO HENRIQUE

@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 61, de 26 de maio de 2004
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 IQl.ICADO RO DIÃRIO OFICIAL NESTA DATA
 
 !~ .P.0 . . eft\_\_a!L Casa Cl vU d. o vover= ESTADO DA PARAíBA

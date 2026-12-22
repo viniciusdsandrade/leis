@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 9.357, de 27 de abril de 2011
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 Certifico, par. os devidos fins, que esta
 
 LEI foi publicada no DOE, Nesta, Doto, r'D'iJ cC; ./. f.~. /Í. '"I ~\.A ,\ Y 0\ v) '0\ .~- \_M.'\_~\_.\_ Gerência Executiva de Registro dtl i\tos t) Legislação da Casa Civil do GovernadOr

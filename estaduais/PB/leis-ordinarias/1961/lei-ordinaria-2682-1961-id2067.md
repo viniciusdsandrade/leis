@@ -13,54 +13,36 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.682, de 22 de dezembro de 1961
 
-GO"~RNO OA PARAISA
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI N.2.682 d, 22 de dezembro de 19 61
+LEI N. 2.682 de 22 de dezembro de 19 61
 
-Oria o Munioipio de são Jos' , A do Sabugi e da outras providenoias.
+Oria o Município de São José do Sabugí e dá outras providências.
 
-o Governador do Estado da Pararba:
+O Governador do Estado da Paraíba:
 
-~a90 saber que o Poder Legislativo deoreta e eu SaD- oiono a seguinte Leia
+Faço saber que o Poder Iegislativo decreta e eu sanciono & seguinte Lei:
 
-**Art. 11** - ~ca criado o Municipio de são Jos' do Sabugi, desmembrado do Municipio de Santa Lu.ia, oom .'de na
+**Art. 1º** - Pica criado o Município de São José do Sabugí, desmembrado do Município de Santa Luzia, com séde atual vila do mesmo nome, que fica elevada à categoria de o1- dade.
 
-atual vila do mesmo nome, que fioa elevada a oategoria de oi- dade.
+**Parágrafo único** - O Munioípio de São José do Sabugl, é constituido do território do distrito de igual denominação, com os limites estabelecidos pela Le1 n° 1.198, de 2 de abril de 1955, que Fixa a Divisao Administrativa o Judioiarla do Eg tado.
 
-**Parágrafo único** - O Munioipio de são José do Sabugi, " , .., e constituido do territorio do distrito de igual denominaçao, oom os limites estabeleqid08 pela Lei n R 1.198, de 2 de abril de 1955, que ~ixa a Divisa0 Administrativa' Judioi.ria do E~ tado. .-
+**Art. 2º** - As eleições para Prefeito, Vice-Prefeito e Vereadores realizar-se-ão em data designada pelo Tribunal Regional Eleitoral, de aoôrdo com a Legielação em vigor.
 
-Art. 2R - As eleiçoes para Prefeito, Vioe-Prefeito e Vereadores realizar-ae-ão em data d pelo Tribunal Re- - gional Eleitoral, de aoôrdo oom a Legislaçao em vigor.
+**Parágrafo único** - Será de sete (7) o número de Terea dores à Câmara Municipal do Município ora oriado.
 
-ParágrafO único - Será de sete (7) o número de Ter~ dores à Oâmara Municipal do Municipio ora oriado. -
+**Art. 3º** - Enquanto não se verificarem ae eleições pa ra Prefeito, Vioe-Prefeito e Vereadores, o Governador nomeará um Prefeito, que exercerá o cargo, com tôdas es atribuições legais, que lhe sao inerentes.
 
-**Art. 3** R - Enquanto nao se verificarem a • •1.ioo.s p~ - . , ra Prefeito, Vice-Pre~eito e Vereadores, o Gov.rnador nomeara " um Prefeito, que exeroerá o oargo, oom todas a. atribuiço.s - - legais, que lhe aao inerentes.
+**Art. 4º** - Fica extinto o Sub-Comissariado de Polícia PUBLICADO NO D.O.
 
-**Art. 4** Q - ~ioa extinto o Sub-OOmissariado de Policia
+rm24| 12 196/
 
-\_. \_\_.\_----\_.-''').- . . ,. ,- \' ...O " \ " f) -~-- '\_ . ~-
+GOVERNO DA PARAÍBA
 
-Pl10LT U i '. , h Llt , ,' , I
+do antigo distrito de São José do sabugí e oriado em seu 1u- gar o Comissariado de Polícia do Município ora criado, com 08 respectivos suplentes, na forma da lei vigente.
 
-.I ''. '. • ,,, . j " \ . \ ; ; '\. . .... .. .,.\ ~ ~ .l. •
+**Art. 5º** - Pera ocorrer às despesas com a execução da presente Lei, fica o Poder Executivo autorizado a abrir um crédito especial até a importância de G$300.000,00(trezentos m11 cruzeiros).
 
-. -.-- .......... .... . -. .-..
+**Art. 6º** - Esta Lei entrará em vigor em 10 de Janeiro de 1962, quando será instalado o Município.
 
-GOVERNO DA PARAfSA
-
-do antigo distrito de são José do SabugÍ e oriado em seu lu-
-
-gar o Comissariado de Políoia do Munioípio ora oriado, oom
-
-os respeotivos suplentes, na forma da lei vigente.
-
-**Art. 51** - Para ocorrer as despesas com a execuçao da- presente Lei, fica o Poder Exeoutivo autorizado a abrir um crédito especial até a importância de Q$300.000,00(trezentos mil oruzeiros).
-
-**Art. 61** - Esta Lei entrará em vigor . . 10 de janeiro de 1962, quando será instalado o Município. Paláoio do Govêrno do Estado da Paraíba, em João ~
-
-soa, 22 de dezembro de 1961; 721 da "PT'I da Republi- Da.
-
-•
-
---------~~------~~~---;1
-
-/
+Palácio do Govêrno do Estado da Paraíba, em João Pes soa, 22 de dezembro de 1961; 728 da Proclamação da República.

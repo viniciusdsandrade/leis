@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 6.301, de 02 de julho de 1996
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 LEINº 6.301 ,DE 02 DE julho DE 1996
 
 Autoriza o Poder Executivo a abrir Créditos Suplementares até o limite de R$ 19.112.432,00 e dá outras providências.

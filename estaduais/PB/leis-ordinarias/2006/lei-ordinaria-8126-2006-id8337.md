@@ -13,38 +13,44 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.126, de 21 de dezembro de 2006
 
-PUBlICADO NO OIARIO OfICIAL NESTA DATA
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Go".rnador
-
-LEI N" 8.126 ,DE 21 DE DEZEMBRO DE 2006
+LEI N° 8.126 , DE 21 DE DEZEMBRO
 
 Institui a Ouvidoria na estrutura administrativa do Tribunal de Contas do Estado.
 
-o GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
+O GOVERNADOR DO ESTADO DA PARAÍBA:
 
-**Art. 1°** Fica criado, na estrutura administrativa do Tribunal de Contas do Estado, o cargo de Ouvidor, a ser exercido por um Conselheiro, eleito pelo Tribunal Pleno, na mesma ocasi!io da eleiç!io do Presidente e demais dirigentes do Tribunal.
+Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
+
+**Art. 1°** Fica criado, na estrutura administrativa do Tribunal de Contas do Estado, o cargo de Ouvidor, a ser exercido por um Conselheiro, eleito pelo Tribunal Pleno, na mesma ocasião da eleição do Presidente e demais dirigentes do Tribunal.
 
 **Art. 2°** Cabe à Ouvidoria do Tribunal de Contas do Estado:
 
-a) receber e processar sugestões, criticas e reclamações atinentes à execuç!io de seus serviços administrativos e ao exercicio de suas atribuições constitucionais de controle externo;
+a) receber e processar sugestões, críticas reclamações atinentes à execução de seus serviços administrativos e ao exercício de suas atribuições constitucionais de controle externo;
 
-b) receber e analisar informações relevantes sobre atos de gest!io praticados por qualquer jurisdicionado, no âmbito da Administraç!io Direta ou Indireta, nas esferas estadual e municipal, as quais possam subsidiar a apuração dos mencionados atos;
+b) receber e analisar informações relevantes sobre atos de gestão praticados por qualquer jurisdicionado, no âmbito da Administração Direta ou Indireta, nas esferas estadual e municipal, as quais possam subsidiar a apuração dos mencionados atos;
 
-c) receber e averiguar reclamações relativas a atos irregulares praticados por qualquer gestor, sem o caráter formal de denúncia, mas suscetivel de apreciaç!io por parte do Tribunal.
+c) receber e averiguar reclamações relativas a atos irregulares praticados por qualquer gestor, sem o caráter formal de denúncia, mas suscetível de apreciação por parte do Tribunal.
 
-**Art. 3°** O funcionamento da Ouvidoria, em seus diferentes aspectos, será disciplinado em Resoluçllo do Tribunal de <:E
+**Art. 3º** O funcionamento da Ouvidoria, em seus diferentes aspectos, será disciplinado em Resolução do Tribunal de
 
-Contas, de maneira a assegurar a celeridade no atendimento das sugestOes e criticas, tratamento das informações e apuracão das reclamações
+ESTADO DA PARAÍBA
 
-**Art. 4°** Fica criado @ 0argo liIe provimento em comissão de Coordenador da Ouvidoria, 51mbolo TC-CIDM-Ol nomeado pelo Presidente, por indicação do Ouvidor.
+Contas, de maneira a assegurar a celeridade no atendimento das sugestões e críticas, tratamento das informações e apuracão das reclamações
 
-**§ 1°** O cargo de CO~lfI1enador da OUMidoria e privativo de servidor do Tribunal. § r O Tribunal disponibjliwrá, em favar da Ouvidoria, o pessoal administrativo e tecmc@ inlllispensável a@ seu funcionamento.
+**Art. 4º** Fica criado o cargo de provimento em comissão de Coordenador da Ouvidoria, Símbolo TC-COM-03. nomeado pelo Presidente, por indicação do Ouvidor.
+
+**§ 1°** O cargo de Coordenador da Ouvidoria é privativo de servidor do Tribunal.
+
+**§ 2°** O Tribunal disponibilizará, em favor da Ouvidoria, o pessoal administrativo e técnico indispensável ao seu funcionamento.
 
 **Art. 5°** Esta Lei entra em vigor na data de sua publicação.
 
-**Art. 6°** Revogam-se as disposiçOes em contrário.
+**Art. 6°** Revogam-se as disposições em contrário.
 
-PALÁGIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 21 dezembro de 2006; 1180 da '--' Proclamação da Republica.
+PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 21 de dezembro de 2006; 118° da Proclamação da República.
 
-Governador
+CÁSSIO CUNHA LIMA Governador
+
+PUBLICADO NO DIARIO OFICIAL NESTA DATA EM: 22,12. 06 Casa Civil do Governador DE 2006

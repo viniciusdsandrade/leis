@@ -13,18 +13,32 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.507, de 03 de abril de 2008
 
-Certifico. iJara os deVI·dos r,r-\_. • - <! esla .. ~. '," LE!loi p~ada no D;QE. nesta Data [ti. I k~t J6fIJb
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI N° 8 .507 ,DE 03 DE ABRIL DE 2008
+Certifico, para os devidos fine, que esta LEl foi puplicada no DOE, nesta Data 04104 12000
 
-Reconhece de Utilldade Pública Estadual a E nlidalte . . . .~ Núcleo de Integração Rural, localizada no município de A lagoa Nova, neste Estado, e dá outras providências.
+rde Registro de Atos e
 
-o GOVERNADOR DO ESTADO DA PARAíBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
+Gerencia Exes Civil do Governador
 
-**Art. 1°** Fica reconhecida de Utilidade Pública Estadual a Entidade NlR - Núcleo de Integração Rural, localizada no municípiô de Alagoa Nova, neste Estado.
+ESTADO DA PARAÍBA Legistian da c
 
-Ar t. 20" Esta Lei entra em vigor na data de sua publicação.
+LEI N° 8.507 , DE 03 DE ABRIL DE 2008
+
+Reconhece de Utilidade Pública Estadual a Entidade Mik-- Núcleo de Integração Rural, localizada no município de Alagoa Nova, neste Estado, e dá outras providências.
+
+O GOVERNADOR DO ESTADO DA PARAÍBA:
+
+Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
+
+**Art. 1º** Fica reconhecida de Utilidade Pública Estadual a Entidade NIR - Núcleo de Integração Rural, localizada no município de Alagoa Nova, neste Estado.
+
+**Art. 2º** Esta Lei entra em vigor na data de sua publicação.
 
 **Art. 3°** Revogam-se as disposições em contrário
 
-.P ALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 03 de I'l.bril de 2008; 120° da Proclamação da República.
+PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 03 de abril de 2008; 120° da Proclamação da República.
+
+JOSE LACERDA NETO
+
+Governador em Exercício

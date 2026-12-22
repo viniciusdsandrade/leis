@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 7.864, de 18 de novembro de 2005
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 rUBLICADO NO DIAKIU uFICIA . . ~NESTA DATA t,.... EM, ()(\.) I \ \ I Ü :>. GABINETE CIVIL DO GOVERNADO~~
 
 LEI Nº 1 .864 ' DE 18 DE NOVEMBRO DE2005

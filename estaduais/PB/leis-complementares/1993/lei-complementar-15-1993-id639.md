@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 15, de 26 de fevereiro de 1993
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 \* ESTADO DA PARAÍBA
 
 LEI COMPLEMENTAR NO 15 , de 26 de fevereiro de 1993.

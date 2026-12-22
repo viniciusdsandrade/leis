@@ -13,24 +13,26 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.423, de 16 de julho de 1991
 
-GOVERNO DA PARA1BA
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI N. 0 s. 423 , de 16 de julho de 19 91
+LEI N.° 5.423 , de 16 de julho de 19 91
 
-Declara de Utilidade Pública a Associação Artístico Cultural de Cabedelo, e dá outras providênc ias.
+Declara de Utilidade Pública a Associação Artístico Cultural de Cabede- 10, e dá outras providências.
 
-O GOVERNA DOR DO ESTADO DA PARA1BA: Faço saber que o Poder Legislativo decreta e cu sanciono a seguinte Lri:
+O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-Art. lo - Fica reconheci da de Utilidade Pública a Associaçã o Artístico Cultural de Cabedelo, com sede em Cabedelo- PB.
+**Art. 1º** - Fica reconhecida de Utilidade Pública a Associação Artístico Cultural de Cabedelo, com sede em Cabedelo-
 
-**Art. 20** - Esta Lei entra em vigor na data de sua publicaçã o.
+**Art. 2º** - Esta Lei entra em vigor na data de sua publicação.
 
-**Art. 30** - Revogam-s e as disposiçõ es em contrário .
+**Art. 3º** - Revogam-se as disposições em contrário.
 
-PALÃCIO DO GOVERNO DO ESTADO DA PARA!BA, em João Pessoa, 16 de julho de 1991i 1030 da Proclamaç ão da República .
+PALÁCIO DO GOVERNO DO ESTADO DA PARAIBA, em João Pessoa, 16 de julho de 1991; 1038 da Proclamação da República.
+
+GOVERNADOR
 
 Inaldo Rocha Leitão Secretário da Justiça
 
-CAE/nvs
+CAE/nvs MALICADO NO D. OFICIAL
 
-~CADO N O D. O FI CI AL DLS"fA DATA. i(fj\_ . .\_/l. 02 \_\_\_\_YU.J NA \_f \_ GO DO A GA llN ET E Civ'IL DO
+DESTA DATA \*a |71\_07 /191 GABINETE CIVIL DO GOVERNADOR

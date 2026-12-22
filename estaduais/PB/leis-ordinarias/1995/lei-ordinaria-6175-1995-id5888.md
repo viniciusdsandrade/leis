@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 6.175, de 13 de dezembro de 1995
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 LEINº 6.175 , DE 13 DE dezembro DE 1995
 
 Cria o Município de MATUREIA e determina outras providências.

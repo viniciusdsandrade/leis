@@ -13,20 +13,26 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 7.427, de 29 de outubro de 2003
 
-PUllL!CADO DIÁRIO OFICIAL NESTA DATA Em 30/ Áe:2!~ GA8\NffiC1\J1L 00 f\OVERN ESTADO DA PARAÍBA
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI N.0 7 .427 , DE 29 DE OUTUBRO DE 2003
+PUBLICADO DIÁRIO OFICIAL NESTA DATA 301/0103 GAGINETE CIVIL DO GOVERNADOR
 
-Denomino de Dr. ELPÍDIO DE ALMEIDA a Agência do IPEP, na cidade de Campina Grande, neste Estado.
+ESTADO DA PARAÍBA
+
+LEIN.° 7.427 • DE 29 DE OUTUBRO DE 2003
+
+Denomina de Dr. ELPÍDIO DE ALMEIDA a Agência do IPEP, na cidade de Campina Grande, neste Estado.
 
 O GOVERNADOR DO ESTADO DA PARAÍBA:
 
 Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei;
 
-**Art. 1º** - Fica denominada de Dr. ELPÍDIO DE ALMEIDA, a Agência do IPEP, na cidade de Campina Grande, neste Estado.
+**Art. 1°** - Fica denominada de Dr. ELPIDIO DE ALMEIDA, a Agencia do IPE?, na cidade de Campina Grande, neste Estado.
 
 **Art. 2°** - Esta Lei entra em vigor na data de sua publicação.
 
-**Art. 3°** - Revogam-se as disposições em contrórlo.
+**Art. 3°** - Revogam-se as disposições em contrário.
 
-PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA. em João Pessoa, 29 de dutubro de 2003; 114º da Proclomação da República. ( /} \ ) ) 1 '-c:AsSíl.5'"elfNNH~fl"' Governador
+PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 29 de outubro de 2003: 114° da Proclamação da República.
+
+CASOCOMMA UANO CÁSSIO CUNHA LIMA O Governador

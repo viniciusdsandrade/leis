@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Emenda Constitucional nº 41, de 10 de setembro de 2015
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 ESTADO DA PARAÍBA .. ASSEMBLEIA LEGISLATIVA "Casa de Epitácio Pessoa''
 
 EMENDA CONSTITUCIONAL Nº 41, DE 10 DE SETEMBRO DE 2015.

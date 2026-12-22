@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 9.993, de 29 de maio de 2013
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 éertiíico, p2ra os do.vidos fins , que esta . . . ':: I füt t,u blic.ada no D O El
 
 NO"t<1 D~ .J?E~\_L~:;/~ ~J..4,...\_...Kê.J ..\_.. .....\~b.L.....~. Geréncj() t:·xí;!clIl iva dü Renistl'O de Atos e Legislação dfl Casa Civil do Governador

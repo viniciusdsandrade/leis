@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 3.253, de 04 de janeiro de 1965
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 ill GOV~RNO DA PARAlElA
 
 LEI N.' 3.253 ,de 4 de janeiro de 1965

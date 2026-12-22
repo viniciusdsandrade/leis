@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.813, de 26 de maio de 2009
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 LEI No 8 . 813 , DE 26 DE MAIO DE 2009
 
 Inclui no Calendário de Eventos Tu rísticos do Estado a Festa da Galinha e da Cachaça, realizada no Município de Alagoa Nova, neste Estado.

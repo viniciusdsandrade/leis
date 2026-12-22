@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 9.426, de 12 de julho de 2011
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 LEI N° 9.426 ,DE 12 DE julho DE 2011 AUTORIA: DEPUTADA DANIELLA RIBEIRO
 
 Dispõe sobre o atendimento a clientes em estabelecimentos bancários no Estado da Paraiba e dá outras providências

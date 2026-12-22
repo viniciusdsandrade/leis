@@ -13,28 +13,30 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 9.229, de 21 de setembro de 2010
 
-CClti!icfJ, pa ra os devidos fin ::., ':;'..i".
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-LEI foi pt.ib!icada no DOE, nenlf:' fj,:. ,~fL.J.J/.~ . " - . . , ' ~ \: . . . "'" ~\_ , 12" . . ""-,-,,,-,.- Gt~tfflC j íJ Ext:r.vlivô3 de I={~gi :) l({) eb h :r; l f1IJ'slaç"J o da Cas a <,:i-' Il ·jo GOI/ür, ,;'/(1
+CClti!icfJ, para os devidos fin::., ':;'..i".
+
+LEI foi pt.ib!icada no DOE, nenlf:' fj,:. ,~fL.J.J/.~ . "- . . , ' ~ \: . . . "'" ~\_ , 12" . . ""-,-,,,-,.- Gt~tfflCjíJ Ext:r.vlivô3 de I={~gi:)l({) eb h :r; l f1IJ'slaç"Jo da Casa <,:i-' Il ·jo GOI/ür,,;'/(1
 
 LEI N" 9.229 DE SETF.M13RO ,DE 21 DE 2010 AUTORJA:DEPUTADO RODRIGO SOARES
 
-Dispõe sobre a criação do "Dia Estadual da Mul her Negra", e dá outras providências.
+Dispõe sobre a criação do "Dia Estadual da Mulher Negra", e dá outras providências.
 
 O GOVERNADOR DO ESTADO DA PARAÍBA:
 
 Faço saber que o Poder Legislativo decreta e cu sanciono a seguinte Lei:
 
-Ar\. I" Fica instituído o "Dia E!:itadual da Mutiler Negra" n ser comemorado anual mente no dia 25 de julho.
+Ar\. I" Fica instituído o "Dia E!:itadual da Mutiler Negra" n ser comemorado anualmente no dia 25 de julho.
 
-Panígraro Ílnico Resgatar, para fin!:i de cria.' um símbolo para a mulher negra , reforçando o orgulho de !:iua raça c de !:i ua hi stóri a. a memó ri a da heroína negra paraiban a Gertrude s Maria. um exemplo de gaITa e competência na luta co ntra li opressão.
+Panígraro Ílnico Resgatar, para fin!:i de cria.' um símbolo para a mulher negra, reforçando o orgulho de !:iua raça c de !:iua história. a memória da heroína negra paraibana Gertrudes Maria. um exemplo de gaITa e competência na luta contra li opressão.
 
-AI'!. 2" O Dia E !:itadual da M ulher Negra pas!:ia a integrar o C alendário Ofici al de Datas e Evento!:i do Estodo da Parafba.
+AI'!. 2" O Dia E!:itadual da Mulher Negra pas!:ia a integrar o Calendário Oficial de Datas e Evento!:i do Estodo da Parafba.
 
-Ar!. 3° O Poder Executivo Estadual pro mo verá ca mpan has de conscientização c promoção da eCjuidade de gê nero c ctniçorracial, através do COn!:iCUlO Estad ual de Promoção da Igualdade Racial em parceria co m a sociedade ci vil.
+Ar!. 3° O Poder Executivo Estadual promoverá campanhas de conscientização c promoção da eCjuidade de gê nero c ctniçorracial, através do COn!:iCUlO Estadual de Promoção da Igualdade Racial em parceria com a sociedade civil.
 
-Art. 4" As dotações necessári as para exec ução das açõe., previstas será co nsignada no orçamento ela Secreta ria de Estado do Desenvolv imento Humano.
+Art. 4" As dotações necessárias para execução das açõe., previstas será consignada no orçamento ela Secretaria de Estado do Desenvolvimento Humano.
 
-Ar!. 5° Esta Lei entra em vigor na ua sua publ icação.
+Ar!. 5° Esta Lei entra em vigor na ua sua publicação.
 
-PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA , em João Pessoa, 2 1 de setembro , de 20 10; 122° da Pruclall:j'ção da Repúb lica. O!l ./,vt. . ·,\_- ) LUIZ SILVIO RAMALHO .lIJN{OR Governado!" em exercício
+PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 21 de setembro, de 2010; 122° da Pruclall:j'ção da República. O!l ./,vt. . ·,\_- ) LUIZ SILVIO RAMALHO .lIJN{OR Governado!" em exercício

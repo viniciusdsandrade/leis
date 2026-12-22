@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 29, de 10 de novembro de 1997
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 \* ESTADO DA. PA.BA.ÚIA.
 
 LEI COMPLEMENTAR N.º 29 , DE 10 DE NOVEMBRO DE 1997

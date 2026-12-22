@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Emenda Constitucional nº 52, de 15 de junho de 2022
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 ~ t.flli"il 08 <bYidos; fins, que e&tf 1::()C(JM'"TO foi pubwcado no O O E
 
 ~-~ ~r.1~!'~ G terênete Execut1"11 ~ R(9stro de Atos egtSlaeàó óa Ca88 Ctvil do Góvefnedd• ASSEMBLEIA LEGISLATIVA DO ESTADO DA PARAIBA

@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 9.512, de 14 de novembro de 2011
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 Certifico, para os devidos fins, Que esta
 
 LEI foi publicada no DOE, No.ta Data, ..1!iLiJ..\_. .L2\_c:iJ ((&~CA.. ()U...\..L, \,.../ " (..~\_c..~\_\_ \_ Gerênc:ia Executiva de Registro de Ato:, e LegfsfaçAo da Casa Civil do Governador ESTADO DA PARAiBA

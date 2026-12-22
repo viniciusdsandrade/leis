@@ -13,28 +13,28 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.951, de 23 de junho de 1994
 
-lt GOVERNO DA PARAÍ BA
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI N.º 5.951 , de 23 de junho de 19 94
+LEI N.° 5.951 , de 23 de junho de 1994
 
-Reconh ece de Utilida de Públic a Esta dual o Grupo Artísti co-Cu ltural ACAUÃ PRODUÇÕES CULTURAIS e dá outras providência s.
+Reconhece de Utilidade Pública Esta dual o Grupo Artístico-Cultural ACAUA PRODUÇÕES CULTURAIS e dá outras providências.
 
-O GOVERNADOR DO ESTAD O DA PARAÍ BA: Faço saber que o Poder Legislativo decreta e eu sanc10no a seguinte Lei:
+O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 19** - Fica reconh ecido de utilida de públic a e~ e tadual o grupo artísti co-cu ltural ACAUÃ PRODUÇÕES CULTURAIS, com sede foro no Distri to de Aparec ida, Municí pio de Sousa.
+**Art. 1º** - Fica reconhecido de utilidade publica es tadual o grupo artístico-cultural ACAUÃ PRODUÇÕES CULTURAIS, com sede e foro no Distrito de Aparecida, Municipio de Sousa.
 
-**Art. 29** - Esta Lei entra em vigor na data de sua publica ção.
+**Art. 2º** - Esta Lei entra em vigor na data de sua publicação.
 
-**Art. 39** - Revoga m-se as dispos ições em contrá rio.
+**Art. 3º** - Revogam-se as disposições em contrário.
 
-PALÃCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa , 23 de junho de 1994; 1069 da Proclam ação da Repúbl ica.
+PALÁCIO DO GOVERNO DO ESTADO DA PARAIBA, em João Pessoa, 23 de junho de 1994; 1069 da Proclamação da República.
 
-~~ C!CERO DE
+CICERO DE LUCENA FALH GOVERNADOR
 
-AFRÃNIO ATAIDE BEZERRA CAVALCANTI Secret ário da Justiç a, Cidada nia e Meio Ambien te
+AFRÂNIO ATAIDE BEZERRA CAVALCANTI Secretário da Justiça, Cidadania e Meio Ambiente VLICADO NO D. OFICIAL
 
-D. O FI C IA L .- r\_ .t r, .\ 0 0 N O
+POTA TA - 24. 06:994
 
-..-~~:r-. o\_G~\_/ .. .. .INl!.TE C l v! 1.>-T-1
+INETE CIVIL DO GOVERNADOR
 
-L fJO "' '' \/"1'11. N
+ureresa.

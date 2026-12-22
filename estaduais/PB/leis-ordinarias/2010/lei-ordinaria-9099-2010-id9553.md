@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 9.099, de 07 de maio de 2010
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 Certifico. para os devIdos- i~m.", -;, .. ,,- LE::I foi publicada no DOE, n0st8 Da~8 ~ql c "r , ""'..s2\..--
 
 LEI N° 9.099 ,DE 07 D ,eré,. !;l,.cutiv. DIl!~l6de A.to" AUTORIA: DEPUTADO TRÓCOLLI JÚNIOR Lec"slaçãO Ga Casa Civil do "ov.".".do'

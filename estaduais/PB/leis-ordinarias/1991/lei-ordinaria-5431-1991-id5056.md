@@ -13,40 +13,42 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.431, de 14 de agosto de 1991
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 ESTADO llA PARAlBA
 
 LEI nQ 5.431 de 14 de agosto de 1991.
 
 DISPOE SOBRE A UTILIZAÇÃO DE CRU ZADOS NOVOS PARA PAGAMENTO DE D! BITOS RELATIVOS AO ICM E ICMS JUNTO A FAZENDA ESTADUAL E DÃ OU TRAS PROVID~NCIAS. -
 
-O Governador do Estado da Paraíba, Faço saber que o Poder Legisla tivo decreta e eu san - ciono a seguinte Lei:
+O Governador do Estado da Paraíba, Faço saber que o Poder Legislativo decreta e eu san - ciono a seguinte Lei:
 
-Art. lQ- Os débitos relativo s ao Imposto sobre Operações relativa s à Circulaç ão de Mercado rias - ICM e ao Imposto sobre Operaçõe s relativa s à Circulaç ão de Mercado rias e sobre Prestaçõ es ' de Serviços de Transpo rte Interest adual e Intermu nicipal - ICMS,co ns tituídos ou não, vencidos até 31 de dezembro de 1990, poderão ser li quidado s, total.ou parcialm ente, com cruzados novos deposita dos no Banco Central do Brasil, na forma do art. 9 da Lei n 8.024, de 12 de abril de 1990, atendida s às condiçõe s estabele cidas na Medida Provisória n 297, de 28 de junho de 1991.
+Art. lQ- Os débitos relativos ao Imposto sobre Operações relativas à Circulação de Mercadorias - ICM e ao Imposto sobre Operações relativas à Circulação de Mercadorias e sobre Prestações ' de Serviços de Transporte Interestadual e Intermunicipal - ICMS,cons tituídos ou não, vencidos até 31 de dezembro de 1990, poderão ser li quidados, total.ou parcialmente, com cruzados novos depositados no Banco Central do Brasil, na forma do art. 9 da Lei n 8.024, de 12 de abril de 1990, atendidas às condições estabelecidas na Medida Provisória n 297, de 28 de junho de 1991.
 
-Art. 2Q- Os cruzados novos recebido s na forma dispo~ ta nesta Lei poderão ser utilizad os para pagamen to de eventua is débi tos de respons abilidad e do Estado da Paraíba , cujos vencime ntos te nham ocorrido até 31 de dezembro de 1990, junto:
+Art. 2Q- Os cruzados novos recebidos na forma dispo~ ta nesta Lei poderão ser utilizados para pagamento de eventuais débi tos de responsabilidade do Estado da Paraíba, cujos vencimentos te nham ocorrido até 31 de dezembro de 1990, junto:
 
-I - à Fazenda Naciona l e ao Banco Central do Brasil;
+I - à Fazenda Nacional e ao Banco Central do Brasil;
 
-II - ao Institut o Naciona l do Seguro Social-I NSS;
+II - ao Instituto Nacional do Seguro Social-INSS;
 
-GOVERN O DO ESTADO DA PARAíBA
+GOVERNO DO ESTADO DA PARAíBA
 
 LEI no 5.431 /91.
 
-III - ao Fundo de Garant ia de Tempo de Servi ço-FGT S;
+III - ao Fundo de Garantia de Tempo de Servi ço-FGTS;
 
-IV - às institu ições financ eiras públic as ' federa is;
+IV - às instituições financeiras públicas ' federais;
 
-Parágr afo único - O dispos to neste artigo se aplica às demais formas de utiliza ção discipl inadas na Medida ' Provis ória n 297/91 .
+**Parágrafo único** - O disposto neste artigo se aplica às demais formas de utilização disciplinadasna Medida' Provisória n 297/91.
 
-Art. 30- Esta Lei entra em vigor na data de sua publica ção.
+Art. 30- Esta Lei entra em vigor na data de sua publicação.
 
-Art. 40- Revoga m-se as dispos ições em contrá - rio.
+Art. 40- Revogam-se as disposições em contrá - rio.
 
-PALÃCIO DO GOVERNO DO ESTADO DA PARA!BA, em João Pessoa , 14 de agosto de 1991; 1030 da Proclam ação da Re públic a.
+PALÃCIO DO GOVERNO DO ESTADO DA PARA!BA, em João Pessoa, 14 de agosto de 1991; 1030 da Proclamação da Re pública.
 
 .~- dor
 
-JOS~ SOARES NUTO Secret ário das Finanç as
+JOS~ SOARES NUTO Secretário das Finanças
 
-JSJ/CQ .
+JSJ/CQ.

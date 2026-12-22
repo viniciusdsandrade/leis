@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 9.250, de 11 de novembro de 2010
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 LEI NU 9.250 , DE 11 DE NOVEMBRO DE 2010 AUTORIA: DEPUTADO JOÃO GONÇALVES
 
 Reconhece de Utilidade Pública o Instituto Monte Sinlli de Pesquisas Médicas c Assistência à Saúde, localizado no Município de João Pessoa, neste Estado.

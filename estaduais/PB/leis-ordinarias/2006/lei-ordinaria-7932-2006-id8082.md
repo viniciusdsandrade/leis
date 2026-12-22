@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 7.932, de 04 de janeiro de 2006
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 PUBLICAbô Nô DIÀRIO OFICIAL NESTA DATA EM: ...P5..... 1 t:>.i. ...1 .... 4?.Ó..\_ Casa Civil rlc Governader
 
 LEI Nº 7. 932 ,DE 04 DE JANEIRO DE2006

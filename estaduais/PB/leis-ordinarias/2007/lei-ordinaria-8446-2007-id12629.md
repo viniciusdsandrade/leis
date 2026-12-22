@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.446, de 28 de dezembro de 2007
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 LEI N° 8 . 446 , DE 28 DE DEZEMBRO DE 2007
 
 Dá nova redação e acrescenta dispositivos à Lei nU 6.308, de 02 de julho de 1996. que institui a Política Estadual de Recursos Hídricos, e determina outras providências.

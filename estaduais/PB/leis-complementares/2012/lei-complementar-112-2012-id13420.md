@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 112, de 14 de dezembro de 2012
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 Ce!'tlflco, para os de\lido~ fins, Quê ~sta
 
 LEI COMPLEMENTAR foi r:.rbHcada no OO,E. . Ne!\til Di!'ta , \_ C}4~/f)o/l. ~ " .- r "",d~:::·;',~;;;;-;;,--'-' 9 OJ -' S2\ Gerência Executiva de Hegistro de Atos e Lqislação da Casa Civil dD Gove'roa\lor.

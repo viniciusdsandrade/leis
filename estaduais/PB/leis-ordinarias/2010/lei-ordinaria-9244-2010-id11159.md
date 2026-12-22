@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 9.244, de 27 de outubro de 2010
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 EST AOO O" PARA1B.A ASSEMB~ LEGlSLA TIVA Caso d.t Eplroclo Pr.JlOQ
 
 LEI N 9.244 ,DE 27 DE OUTUBRO DE 2010. Q

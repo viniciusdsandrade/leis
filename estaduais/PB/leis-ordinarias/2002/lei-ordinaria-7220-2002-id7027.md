@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 7.220, de 23 de dezembro de 2002
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 '!.J)Jl.f('.,\;i, 1)'1''\<J',j',)1 i\,,;í'\l 1,Jf.:: "··c1\ 1·1p,·fA './ L:n1, .•.•.•.c.-JC •... / J .••. .l'.'.: ..cc•.::..
 
 ESTADO DA PARAÍBA

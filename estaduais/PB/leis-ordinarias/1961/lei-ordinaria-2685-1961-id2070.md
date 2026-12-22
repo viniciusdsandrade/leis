@@ -13,78 +13,46 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.685, de 26 de dezembro de 1961
 
-GOV~RND DA PAR A IBA
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI N . 2.685 d, 26 d. dezembro d. 19 61
+LEI N. 2.685 de 26 de dezembro de 19 61
 
-Cria o município de CUitegí, e dá outras providências.
+o dá outra o município de custost,
 
-o Governador do Estado da Pararba:
+O Governador do Estado da Paraíba:
 
-7aço saber que O Poder Legislativo deoreta e eu eanciono a seguinte Lei: Art. IR - 7ioa criado o município de CUitegÍ, com
+Paço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-eéde na vila do mesmo nome, elevad a à oategcria de cidade.
+**Art. 1º** - Iica criado o município de Cuitegí, com séde na vila do mesmo nome, elevada à categoria de cidade.
 
-**Parágrafo único** - O mun icípio ora oriado, deemem-
+**Parágrafo único** - O município ora ariado, desmembrado do município de Guarabira, terá os meamos limites estabelecidos na Lel ne 1.198, de 2 de abril de 1955.
 
-b rado do município de Guarabira , terá oe meemos limites estabe-
+**Art. 2º** - Enquanto não se verificarem eu • Aições para Prefeito, Vice-Prefeito e Vereadores do município, o Poder Executivo será exercido por um Prefeito nomeado pelo Governa - dor do Estado, o qual, além das atribuições definidas em 1e1, poderá elaborar o Orçamento e expedir Decretos-Leis "ad-referen dum" da Câmara Municipal.
 
-lecidos na Lei n 2 1.198, de 2 de abri l de 1955.
+**Art. 3º** - As oleições para Prefeito, Vico-Prefeito e Vereadores do município, realizar-ge-ão em data designada pelo Tribunal Regional Eleitoral, de acórdo com a legielação em vigor.
 
-**Art. 2** Q - Enquanto não ee verificarem ~Q ~-~i ções
+**Art. 4º** - Fica extinto o Subcomissariado de Policia do antigo distrito e criado o Comissariado de Polícia do município de Cuitegí, com os respectivos suplentes, na forma da legialação em vigor.
 
-para Prefeito, Vice-Prefeito e Vereadores do município, o Pod8~
+**Art. 5º** - Fica mantido o Cartório do Registro C1- vil das Pessoas Naturais do extinto distrito de Cultegi, respei PUBLICADO NO L:.O.
 
-Executivo será exeroido por um Prefeito n omeado gelo Governa -
+TESTA IA. Em 27/2: 196/
 
-dor do Estado, o qual, além daa atribuições definidas ~ lei,
+r on
 
-poderá elaborar o Orçamento e expedir Decretos-Leis "a d-ref e reQ
-
-dum" da Câmara Munioipal.
-
-Art. }2 - ÁS 81e i çoea para Prefeito, Vice-Pfefei-
-
-to e Vereadoree do município, realizar-se-ão em data d ea ignad a
-
-pelo Tribunal Regional Eleitoral, de acôrdo com a legislação em
-
-vi go r.
-
-**Art. 4** Q - Fioa extinto o Subcomieeariado de Polí-
-
-cia do antigo distrito e criado o Comissariado de Polícia do
-
-munioípio de Cuitegí, oom os res pe ctivos suplentes, na forma da
-
-legislação em vigor.
-
-Art. SQ - Fica mantidc o Cart ó rio do Registro Civil das Pe s scae Naturais do ext into dietrito de CUitegÍ, resp el
-
-PUBLICADO f\~J L. O. 1.." 1:,"' . ,< \ L, IA I " "
-
-fm .. f?.7r/2. , 19# . . . . . . . . .. . . . . .f?{--
-
-GOVERNO DA PARMsA - 2 -
+GOVERNO DA PARAÍBA - 2 -
 
 tados os direitos do atual serventuário.
 
-Art. 6Q - O município de CuitegÍ ficará scb a j~
+**Art. 6º** - O município de Cuitegí ficará sob a ju
 
-ri8dição da Comarca de Guarabira.
+riadiçao da Comarca de Guarabira.
 
-**Art. 7** Q - Para ocorrer às despesas com a execu - çao da presente Lei, fica o Poder Executivo autorizado a abrir o crédito especial até a importância de Q1l00.000,OO (cem mil cru zeiros) •
+**Art. 7º** - Para ocorrer às despesas com a execu -
 
-Art. 8Q - Esta Lei e ntrará em vigor na data de sua publicação, e a instalação do munioípio dar-se-á com a pos
+ção da presente Lei, fica o Poder Executivo autorizado a abrir o crédito especial até a importância de G$100.000,00 (cem m11 cruzeiros).
 
-se do Prefeito nomeado pelo Governador, revogadas as disposi -
+**Art. 8º** - Esta Lei entrará em vigor na data de
 
-çoee em contrário. Palácio do Govêrno do Estado da Paraíba, em Joao Pessoa, 26 de dezembro de 1961; 72~ .. d-a...-pTõ-;;le:;;;açao a Repúbl1 /
+sua publicação, o a instalação do município dar-se-á com a pos Be do Prefeito nomeado pelo Governador, revogadas as dispos1 - ções em contrário. Palácio do Govêrno do Estado da Paraíba, em João
 
-ca.
-
-//-\_.-- / /C\_ \_\_\_ "?I-f7L~~::O"'--\_\_h'{...l;::.""" ,~ "Y
-
-,, !
-
-/
+Pessoa, 26 de dezembro de 1961; 729 da Proclamação da Repúbl1 ca.

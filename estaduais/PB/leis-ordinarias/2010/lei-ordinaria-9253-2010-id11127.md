@@ -13,22 +13,32 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 9.253, de 12 de novembro de 2010
 
-ESTADO DA PARArBA
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI N" 9.253 DE 12 DE NOlJEMAI10 DE 2010. AUTORIA: PODER EXECUTIVO
+Certifico para os devidos 2 Let foi pubricada no D06. nesto Data 13111 1 2210 Vine Júcio zel Gerência Executiva de Repovo de Alho g t costelado Cess Cade Connnate
 
-Aulori:t.a a transferência do imóvel descrito, pcrtclK"enlc ao 3('"erco patrimonial imobiliário do Estado da Paraíba, para a Complll1hin de Desenvolvimento da Paraíha CIl'.'EP, c adota outras provid ências.
+ESTADO DA PARAÍBA
 
-O Goveruador do Estado d a Paraíba:
+LEI N° 9.253 12 DE NOVEMBRO DE 2010.
 
-Faço saber que o Poder Legis lativo decretou e eu sanc iono a seguinte Le i:
+AUTORIA: PODER EXECUTIVO
 
-Ar\. 1" Ficu o Poder E\ecutivo autorizado u doar o imóvel do tipo comerc ial/industrial. localizado na BIZ . 230, KM 13. margem direi ta no senti do João PessoalCubedelo, composto de (OI) um galpiío multi rab ril. com área de 1.700.00 metros quadrados, (OI) escritório eom área de 130.00 metros quadrados , benfeitori as erguidas sobre terreno com 8.949.37 metros quadrados, o qual se limitu ao poente com faixa de domínio do DNER, BR 230, estrada que liga .loão PessoalCabedelo; ao nascente com leito seco do Rio J aguaribe; ao nordeste com terrenos pertencentes ao Sr. Alzir PUlle'ltel de Aguhu' c Escli tório da Construtora T. Sérgio LIda.; e ao sul com tcn-eno pertencente li Fuma Construtora Poliedro LIda. , pertencente ao ucervo patrimonial imob ili ário do ESTADO DA PARAÍBA, para a COMl'ANHL\ DE DESENVOLVIJVIENTO DA PAR-UHA - CIl\"EP.
+Autoriza a transferência do imóvel descrito, pertencente ao acerco patrimonial imobiliário do Estado da Paraíba, para a
 
-**Art. 2°** O imóvel de que trata o art igo anterior destina-se à instalação de empreend imento industrial.
+Paraíba - CINEP, e adota outras providências.
 
-Ar!. 3° O imóvel objeto desta Lei. relomará à posse do Estudo doador. uldependentemente de notilicação judicial, caso a Companhia donatária. no pra7.o de OI(lIum) ano, a contar da promulgação desta, não o destine, na fomm da Lei. a concrelO empreendimento industrial.
+O Governador do Estado da Paraíba:
 
-Ar!. 4° EslU Lei entra em vigor na data de sua publicação.
+Faço saber que o Poder Legislativo decretou e eu sanciono a seguinte Lei:
 
-Ar!. 5" Revogam-se as dispos ições em contrário.
+**Art. 1º** Fica o Poder Executivo autorizado a doar o imóvel do tipo comercial/industrial, localizado na BR - 230, KM 13, margem direita no sentido João Pessoa/Cabedelo, composto de (01) um galpão multifabril, com área de 1.700,00 metros quadrados, (01) escritório com área de 130.00 metros quadrados, benfeitorias erguidas sobre terreno com 8.949,37 metros quadrados, o qual se limita ao poente com faixa de domínio do DNER, BR 230, estrada que liga João Pessoa/Cabedelo; ao nascente com leito seco do Rio Jaguaribe; no nordeste com terrenos pertencentes ao Sr. Alzir Pimentel de Aguiar e Escritório da Construtora T. Sérgio Ltda.; e ao sul com terreno pertencente à Firma Construtora Poliedro Lida., pertencente ao acervo patrimonial imobiliário do ESTADO DA PARAÍBA, para a COMPANHIA DE DESENVOLVIMENTO DA PARAÍBA -
+
+**Art. 2°** O imóvel de que trata o artigo anterior destina-se à instalação de empreendimento industrial.
+
+**Art. 3°** O imóvel objeto desta Lei, retornará à posse do Estado doador, independentemente de notificação judicial, caso a Companhia donatária, no prazo de 01(hum) ano, a contar da promulgação desta, não o destine, na forma da Lei, a concreto empreendimento industrial.
+
+**Art. 4°** Esta Lei entra em vigor na data de sua publicação.
+
+**Art. 5°** Revogam-se as disposições em contrário.
+
+PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João

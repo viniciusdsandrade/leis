@@ -13,27 +13,29 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.362, de 18 de janeiro de 1991
 
-GOVÊR NO DA PARAIBA
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
+GOVÊRNO DA PARAIBA
 
 LEI N. 0 5.362 , de 18 de janeiro de 1991
 
-Revoga o Artigo 60 da Lei no 5.202, de 29 de novemb ro de 1989; restaura a vigênc ia de dispos itivos da Le- gislaçã o Estadu al, e adota outras pro- vidênc ias.
+Revoga o Artigo 60 da Lei no 5.202, de 29 de novembro de 1989; restaura a vigência de dispositivos da Legislação Estadual, e adota outras providências.
 
-O GOVER NADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanc10no a seguinte Lei:
+O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanc10no a seguinte Lei:
 
-Art. lo - ~ revogad o o Artigo 60, da Lei no 5.202, de 29 de novemb ro de 1989.
+Art. lo - ~ revogado o Artigo 60, da Lei no 5.202, de 29 de novembro de 1989.
 
-**Art. 20** - Fica restaur ada a vigênc ia e a eficác ia dos dispos itivos legais que se refiram a autoriz ações legisla tivas conced idas ao Govern o do Estado anterio rmente à data da publica ção da Lei no 5.202/8 9, para contra tação de operaç ões de crédito ou em- préstim os de qualqu er nature za - interno s ou extern os.
+**Art. 20** - Fica restaur ada a vigênc ia e a eficác ia dos dispos itivos legais que se refiram a autoriz ações legisla tivas conced idas ao Govern o do Estado anterio rmente à data da publica ção da Lei no 5.202/89, para contratação de operações de crédito ou empréstimos de qualquer natureza - internos ou externos.
 
-Parágr afo Onico - A restaur ação de vigênc ia de que trata o "caput" deste artigo soment e aprove ita às autoriz ações que, até a data da publica ção da Lei no 5.202/8 9, não tenham sido utilizadas pelas partes contra tantes.
+Parágrafo Onico - A restauração de vigência de que trata o "caput" deste artigo somente aproveita às autorizações que, até a data da publicação da Lei no 5.202/89, não tenham sido utilizadas pelas partes contratantes.
 
-**Art. 30** - Esta Lei entra em vigor na data de sua publicaçã o.
+**Art. 30** - Esta Lei entra em vigor na data de sua publicação.
 
-**Art. 4o** - Revoga m-se as dispos ições em contrá rio.
+**Art. 4o** - Revogam-se as disposições em contrário.
 
 /nvs
 
-RmUCADO NO D. OFICIAL D? ST !. DA TA 1aa\_\_J\_f / ~o!\_\_; 19 \_\_11 G.U JNE TE Cn' IL DO VERNADOR
+RmUCADO NO D. OFICIAL D?ST!. DATA 1aa\_\_J\_f / ~o!\_\_; 19\_\_11 G.UJNETE Cn'IL DO VERNADOR
 
 -2-
 

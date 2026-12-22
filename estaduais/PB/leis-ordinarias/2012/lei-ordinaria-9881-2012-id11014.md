@@ -13,28 +13,46 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 9.881, de 19 de setembro de 2012
 
-LEl N° !1. U/Jl • DE 1 ':l DE DE 2012 .\lTOH IA: PODEH EXECUTJVO
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-t\ltcnJ :1 Cci nU 6.000, d e 23 d e d ezcmbro dc·. 1994, que co nso lida :IS normas que dis p õc m sol)!'c o I' llndo de Apoio ao Des e n volvimentu [nclustrial ela J'araíbu - FAE'I , e dú uutras pru vid êndus.
+Certifico, para os devidos fins, que esta
 
-o GOVERN. \DOR DO eSTADO DA PAR ,\Íl3r\ :
+LEI foi publicada no DOR. 201.09:20/2 Necta Data, ma durie: Gerência Execuliva de Registro de 4105 0
 
-Faço sa ber que o Poder Legi s l~(ivo decr eta e cu sancio no a seguinte Lei:
+ESTADO DA PARAÍBA ogislação da Casa Civil do Governador
 
-Art. 1" O art. 8° da Lei n° 6.0UO, tiL' 23 de dezembro de 1994. passa a vigoral' acre.\ c ido dos §§ 1°, 2° e]":
+LEI N° 9.881 , DE 19 DE SETEMBRO DE 2012
 
-" Art. 8" ... .. ........... ....................................... ... .... .. ............ .. .. .
+AUTORIA: PODER EXECUTIVO
 
-~ 10 Para efei to do dispostu no Crlput . .; t:O ll sidcrati:t il1adilllplent e a e mpres a qll e n ~o cUlllpri r, no pra z.o de 10 (d.:7.) d ias . t'unt:ldo s da c iê ncia da No tificação pcla falta de reco lhime nto de IC ivIS 011 pelo dl!$Clllllprilllcnt o de obri g,tçüo rl cesséiria , clll itid,1 r.: la Secretaria de Est odo d:! Recei to .
+Altera a Lei n" 6.000, de 23 de dezembro de 1994, que consolida as normas que dispõem sobre o Fundo de Apoio ao Desenvolvimento Industrial da Paraíba - FAIN, e dá outras providências.
 
-**§ 2°** Ocorrendo recolh imento do IC1\'tS devido no pcrfNlo de \';r;':'llC ia ela Not ificação , o va lor scd reculilido ( onl os t: lh'ü rgos pre \,I Stos na kgislação tribut ária deste Estado.
+O GOVERNADOR DO ESTADO DA PARAÍBA:
 
-~ 3" Em caso de nOva NOlificação, no mesmo ano · cal cml:írio, <t e mpres3 não podcr:í usar O bencfic io ..:nquanto não sanar :.s irreg ularidades apontadas . se m prejuízo da aut uu<;iiD cO ITeSpo!lCle ll te nos terlllOS d:1 Icg i s l é!\: ~o tr ibutária des te Est 3do". ~Lt
+Faço saber que o Poder Legislativo decreta e eu
+
+sanciono a seguinte Lei:
+
+**Art. 1°** O art. 8° da Lei n° 6.000, de 23 de dezembro de
+
+1994. passa a vigorar acrescido dos $$ 1°, 2° e 3ª:
+
+"Art. 8°
+
+1° Para efeito do disposto no caput, é considerada inadimplente a empresa que não cumprir, no prazo de 10 (dez) dias, contados da ciência da Notificação pela falta de recolhimento de ICMS ou pelo descumprimento de obrigação acessória, emitida pela Secretaria de Estado da Receita.
+
+$ 2º Ocorrendo recolhimento do ICMS devido no período de vigência da Notificação, o valor será recolhido com os encargos previstos na legislação tributária deste Estado.
+
+$ 3" Em caso de nova Notificação, no mesmo ano-calendário, a empresa não poderá usar o beneficio enquanto não sanar as irregularidades apontadas, sem prejuízo de autuação correspondente nos termos da legislação tributária deste Estado".
 
 ESTADO DA PARAÍBA
 
-**Art. 2°** Esta l.~i entra em vigor na data (k sua puhlicação.
+Arl. 2° Esta Lei entra em vigor na data de sua publicação.
 
-PAL..\cro DO GOVERNO DO ESTADO DA
+PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 19 de setembro , de 2012; 124° da Proclamação da República.
 
-PAH AÍBA , Çlll João Pçssoa, 19 de "etembro , de 2012; 124 d:! Pro<.:lamação da Rf ul)i cn. \\ \ -) n\_\_\_\_ j \ C, -,,'-.A..~,o "-J~~I RICARDO VIEIRA COOTI:-;JlO Gov ernad or
+¡licando
+
+RICARDO VIEIRA COUTINHO
+
+Governador

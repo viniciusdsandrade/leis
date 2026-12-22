@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 9.124, de 27 de maio de 2010
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 LEI N° 9.124 ,DE 27 DE MAIO DE 2010. AUTORIA: DEPUTADO DUNGA JÚNIOR
 
 Concede o Título de Cidadão Paraibano ao Senhor Jorge Batista da Silva Filho.

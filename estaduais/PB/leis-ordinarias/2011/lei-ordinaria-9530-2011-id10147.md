@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 9.530, de 25 de novembro de 2011
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 Certifico, para os devidos fins, qü& ""i<I>
 
 LEI foi publicada no Doe, Nesta Data, ~\_i~\_.L (/ . :;ii:". -f!" .i .."...,- r- I /;,u'1CA .. \_ 4.0 -:>0,. Gerên·cia ExocuU'Ia de Reg:slru Cc", ,"-' 'Y LegislaçãO da Casa Civil do GovernadVf

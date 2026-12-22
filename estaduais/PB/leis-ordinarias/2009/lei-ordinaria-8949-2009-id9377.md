@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.949, de 03 de novembro de 2009
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 ~ .~ ESTADO DA PA RAíBA ASSEMBLÊIA LEG ISLATIVA ema de E,Jiluo. :io Pe.uua
 
 LEI N° 8.949, DE 03 DE NOVEMBRO DE 2009. AUTORIA: DEPUTADO NIVALDO MANOEL

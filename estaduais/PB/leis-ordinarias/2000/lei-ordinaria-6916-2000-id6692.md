@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 6.916, de 18 de julho de 2000
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 t&í - ESTADO DA PARAÍBA
 
 LEI N.º 6. 916 , DE 1 0 DE JULHO DE 2000

@@ -13,26 +13,40 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 1.862, de 19 de setembro de 1958
 
-GOVS:RNO DA iI PARAlElA
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LE I N 1. 862 de 19 de Setembro de 19 58
+LEI N 1.862 de 19 de Setembro de 19 58
 
-Cria o Município d e Mari c dá outras providências .
+Cria o Município de Mari e dá outras providências.
 
-o Governador do Estado da Pararba: Faço sober que o Poder Legislativo decreto e eu sanciono n se guinte Lei: Art. l~ - f criado o h~nicipio de ~~ri COm s~de no utual vila do mesmo nome que fico elevado à cate g oria do cidade . ( ' ( , Art. 2~ - O Municl.pio c c onstituldo pelo territorio do ntunl Distrito, com os B.c guintc s limites : Com o Municlpio de Cuarnbirn - c omeç a no ponto de trijunção dos Munici.pios de Guoruhi rn, Pilar e },tori , onde o caminho cnrroçl.~vcl n Gurinhem , entronco na e strado de roda ge m de Multmgu fi SapcJ segue pelo referido caminho !:. te o nmrco n~ 5 (de Guarubirn), situado ~ margem ocidentol dn ln~oa do Tuumat~, na bifurcação do co.mi nho cDrroçóvel de 'L\P~ fi Cachoeira; continiia por um al i nhamento reto, pa ssando pelo lag06 Pio rri, no marco n~ 1 (de ~mmanguope), o margem ociden t ol da logoa do F'clix, no bifurcaçõo do. estrndo cor roçóvc l flue vem do vi - la de Aroçogi com fi de Inhall~J Com o MunicÍpio de Pilar - começa no marco n. 5 (de Pilar) na fazend o Pntu continuando em direçuo norte ulcançn o Pntu ou dos Caldas e segue pelo veio dês te ~ jusunte, t\t~ cruzar o caminho de tropa de Alfavaca de Cimô e CurirnD.to~i continuo por êate caminho até atingir o rio Gurinhernj segue pelo têl veguc dêste rio à montante até ulcançar o marco n~ 4 (de Snr~), s ituodo à suo margem esquerdo J c onf: in~a por lUD alinhamento reto at~ o marco n~ 5 (de Sapé) s i tuudo entre ns propriedades Donito e Mntrona, nns proximidades e o sueste da In g06 do Jenipapo} prossegue daí tlt~ alcançar a cstrodn de rodagem Mulungu c Sapc; , e continua por estn ate onde entronco o cominho cor,-oçavcl fi Uurinheml Com o Município dc Sup~ \_ começo no cruzamento do r incho dos Caldas com o carninho de tropo. do Fundo do Vale ~ lauDa do Felix nos limite s mu-
+O Governador do Estado da Paraíba:
 
-.! :.J n'- o~' .\ dÁ ~5 ....'1.. . 58
+Faço saber que o Poder Legislativo decreta e eu sanciono a se guinte Lei:
 
-nicipuiSj segue por esse caminho pass ando em Jocarequnra, Vórzco Grande, Fa zcndn Nos s o Scnhoro de Lourdc s e Fundo do Vo le, até alcançar o rnDrco n 2 1 (de Mrunnnguup c) I ~ murgem ocidcntul dn la gou do Felix, no bifurce ç ão da e s - t r ada que vem do vila de Araçngi com n de Inhnu~.
+**Art. 1º** - É criado o Município de Mori com séde na atual vila do mesmo nome que fica elevada à categoria de cidade.
 
-Art. 3~ - En~uanto nno sc verificarem a s eleições pora Prefcito, Vice-Prefeito e Vereadores , o Poder Executivo do novo .,'I . ( . IJl\lC~plO
+**Art. 2º** - O Município é constituído pelo território do atual Distrito, com os seguintes limites:
 
-se ró exe rcido por um Prefeito nomeado pelo Governndor do Estudo, o quol além das atribuiçõe s previstas ~~ lei elabornr~ o Orçnmento e expedirG decre to s -leis "nd-referendum", do c.âmnrn llfunicipnl . Ar t . 4~ - As eleiçõe s para Prefeito, Vice-Prefeito e Vere adores realiza.r-sc-no em d nt a de SiGnada pelo Tribunal Beg ionnl Eleitoral ,de ncôrdo cOm fi legis laçõo em vig or. Parúgrafo ~nico Se rá de se te (7) o n(unc ro de Verendore s n Câma ra Mun ici pa l do Mun icipio o ru criodo. Art. se - O Município de Mari fico fllzcndo par t e dn atual Comarca de Snp~.
+Com o Município de Guarabira - começa no ponto de trijunção dos Municípios de Guarabira, Pilar e Mari, onde o caminho carroçável a Gurinhem entronca na estrada de rodagem de Mulungu a Sapé; segue pelo referido caminho a té o marco n° 5 (de Guarabira), situado à margem ocidental da lagoa do Taumatá, na bifurcação do caminho carroçável de Sapé a Cachoeira; continúa por um alinhamento reto, passando pela lagoa Piarri, ao marco n° 1 (de Mamanguape), à margem ocidental da lagoa do Felix, na bifurcação da estrada corroçável que vem da vila de Araçagi com a de Inhauás
 
-Art. 65! - Fico extinto o Sub-Comissarindo de Policie d o an t igo Distrito de Meri c criado o Comis s ariado de Policia do ?.. lunicipio de
+Com o Município de Pilar - começa no marco n° 5 (de Pilar) na fazenda Patu continuando em direção norte alcança o Patu ou dos Caldas e segue pelo veio dêste à jusante, até cruzar o caminho de tropa de Alfavaca de Cina e Curimataú; continua por êste caminho até atingir o rio Gurinhem; segue pelo tâl vegue dêste rio à montante até alcançar o marco nº 4 (de Sapé), situado à sua margem esquerdas continúa por um alinhamento reto até o marco n° 5 (de Sapé) si tuado entre as propriedades Bonito e Matrona, nas proximidades e a sueste da la goa do Jenipapo; prossegue doí até alcançar a estrada de rodagem Mulungu e Sapé, e continua por esta até onde entronca o caminho carroçavel a Rurinhem;
 
-l-.ia ri com os re spectivos s uplentes, nu forma de Lei vigente.
+Com o Município de Sapé - começa no cruzamento do riacho dos Caldas com o caminho de tropa do Fundo do Vale à lagoa do Felix nos limites mu-
 
-Art. 7~ - Pa ru ocorrer ~ s de sp e s as com a execu ç ão da presente Lei, fica o Pode r Executivo llutorizado II abrir o cr~dito e s pecial nt~ a importância de er$ 250.000 ,00 ( duzentos e cinquent/\ mi l cruzeiros). Art . 8~ - E:s tn Lei entrara em vi Go r o 15 de Dezembro d e 1958, r e vogados ns dis!)o s i ç3cs em contr~ rio.
+:1.J D. 0. ... ia 25 .9. 58 nicipais; segue por esse caminho passando em Jacarequara, Várzea Grande, Fa zenda Nossa Senhora de Lourdes e Fundo do Vale, até alcançar o marco nº 1 (de Mamanguape), à margem ocidental da lagoa do Felix, na bifurcação da estrada que vem da vila de Araçagi com a de Inhauá.
 
-Pnl~cio d o Govê rno do Estado da Paro.ibn, em Jouo Pessoll, 19 de Se tembro de 1958, 70 ~ dn Proc lu rnl\ção dn ner~b licn.
+**Art. 3º** - Enquanto não se verificarem as eleições para Prefeito, Vice-Prefeito e Vereadores, o Poder Executivo do novo Município será exercido por um Prefeito nomeado pelo Governador do Estado, o qual além das atribuições previstas em lei elaborará o Orçamento e expedirá decre tos-leis "ad-referendum", da Câmara Municipal.
+
+**Art. 4º** - As eleições para Prefeito, Vice-Prefeito e Verg adores realizar-ge-ão em data designada pelo Tribunal Regional Eleitoral, de acôrdo com a legislação em vigor.
+
+**Parágrafo único** - Será de sete (7) o número de Vereadores à Câmara Municipal do Município ora criado.
+
+**Art. 5º** - O Município de Mari fica fazendo parte da atual comarca de Sapé.
+
+**Art. 6°** - Fica extinto o Sub Comissariado de Polícia d o antigo Distrito de Mari e criado o Comissariado de Polícia do Município de Mari com os respectivos suplentes, na forma da Lei vigente.
+
+**Art. 7º** - Para ocorrer às despesas com a execução da presente Lei, fica o Poder Executivo autorizado a abrir o crédito especial até a importância de C$ 250.000,00 (duzentos e cinquenta mil cruzeiros).
+
+**Art. 8º** - Esta Lei entrará em vigor a 15 de Dezembro d e 1958, revogadas as disposições em contrário.
+
+Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 19 de Setembro de 1958, 70º da Proclamação da República.

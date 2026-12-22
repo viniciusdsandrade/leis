@@ -13,22 +13,26 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 9.001, de 30 de dezembro de 2009
 
-- .'. " "
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LI::.: ;..11\),.;[;1:,:;:',]':' 0"1":: ::::::..r::.. ,\_,,,:,", ~'\ .• ':
+Certifico para os desdos N C 300 LE foi pubicano no COE. poste Data 31/12009
 
-\_3-\-1.~L~t'~, ',.. \_-\_ \_\_V..sJ..-"--\_. \_.,-".-"'-\_." , ..\_\_ . '.~~";"I,-·.-;f·,,· ,,;', ..-1 I' ,'.' '-", .. ,-',~"
+LEIN" 9.001 , DE 30 DE DEZEMBRO DE 2009
 
-LEI~" ~L 001 • DE ~lO DE DEZEMHHO DE Z009 AllTORL\: PODER EXECUnVO
+AUTORIA: PODER EXECUTIVO
 
-J\loditica a .-\\';10 2(}50 - Att'lh;ÚO Ú SUÚdl' Preventiva l' Cumti\'a. da Sl'(,fdaria de Eslado da Saúdt" constantl' du l·lano Plurianual 200N- 2011. Lei n" XA84/200X (' da 1.1..'\ OrçamcntiÍria Anual ZUO\.). I.l'i 11' H.7I1X/2009.
+Modifica a Ação 2950 - Menção i Saúde Preventiva e Curativa, di Secretaria de Estado da Saúde. constante do Plano Plurianual 2008- 2011, Lei n' 8.+84/20N08 e da Lei Orçamentária Anual 200% Lei 11 8.708/2009.
 
-o GOVERNADOR DO ESTADO IM I'''\K\llL\:
+O GOVERNADOR DO ESTADO DA PARAÍBA:
 
-:-'Cglll!ltc Lei:
+Faço saber que o Poder Legislativo decreta « er vatteon: seguinte Lei:
 
-Arl.}O ficam incorpurado:- il AlJIU 2Q:;O - -\\\'111:,':\'\ ~l ,""Il';lÍ<..· F'rcventivíl c Curativa do Programa de Saúde para Todn:- da Sl.'crclaria LI<.: l~,~;dd\l d,1 Saúde, os objetivos. produtos e meta~ pr~vistns para P c'\crC!CI(1 d-.: 2\\li\'\ ,I,! PI,Ulll Elllerge.ncial Olhar Brasil, atividadt:l-i que c'llv~)l\\:nl \.'\>!llr-.\\;I<,.::\" ',\l" clínlC<lJ oftalmológicas, cunsulta:-> oftalrnológic<ls. aqulsi..,;üu L' di"\! :\.llll,;:'~\' ,k ("cull 's. ljUi1lH!I) nel..'esl-iúrio.
+**Art. 1°** Ficam incorporados à Ação 2050 - Atençin à Saide Preventiva e Curativa do Programa do Saúde para Todos da Secretaria de Erindo da Saúde, os objetivos. produtos e metas previstos para o exercicio de 2009 do Plano Emergencial Olhar Brasil atividades que envolvem contratação de clínicas oftalmológicas, consultas oftalmológicas, aquisição e distribuiçar de óculos. quando necessário.
 
-PALÁCIO DO GOVERNO DO ESL\DO DA PARAÍnA. cm João Pessoa,3o de dezcrnlJro ,de 20UlJ: 1::']·\ da Pwcl:tllla,,;;l\) da Rq1tíblk~1.
+**Art. 2º** Esta Lei entra em vigor na data de sua publicação.
 
-() ,j/j}jJ / JOSíi~~~NH GOVl'rnador
+PALÁCIO DO GOVERNO DO ESTADO
+
+PARAÍBA. em João Pessoa, 30 de dezembro , de 2009: 121" da Proclamação da República.
+
+Governador

@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.074, de 16 de outubro de 2006
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 NO DIÁRIO OfiCIAl c:r .. O TA EM. l:i. d1o oG C:.sa C1~i r no.~ dor
 
 LEI No 8.074 ,DE 16 DE OUTUBRO DE 2006

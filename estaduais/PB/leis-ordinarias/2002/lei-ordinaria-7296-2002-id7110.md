@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 7.296, de 27 de dezembro de 2002
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 LEI Nº 7.296 , DE 27 DE DEZEMBRO DE 2002
 
 Dispõe sobre a preservação, catalogação e identificação de espécies arbóreas existentes nas repartições públicas estaduais localizadas nos municípios paraibanos com população acima de 20.000 habitantes.

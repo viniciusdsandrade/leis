@@ -13,22 +13,28 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 9.310, de 29 de dezembro de 2010
 
-\_ \_ \_ .. " .. . .. , .. · .'-'! .... ... C ;)\I ~
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI N" 9.310 ,DE 29 DE DEZEKBRO DE 2010 AUTORJA:DEPUTADA SOCORRO MARQUES
+• 400 0046
 
-Reconhece de Utilidade Pública a Associação Comunitária de Rádio-Fusão Saúde c Cultura do Conjunto Antônio Marques de Medeiros, localizada no Município de Vista Serrana, neste E studo.
+1g de pidlicada no DOE, nesta Data
 
-O GOVERNADOR DO ESTADO DA PARAíBA:
+Gerência Executiva de Registro de Atoz 0 Legislação da Casa Civil do Governador
 
-Faço saber que o Poder Legislativo decreta e cu sanciono li seguinte Lei:
+LEI N° 9.310 , DE 29 DE DEZEMBRO DE 2010
 
-Art. r Fica reconhecida de Utilidade Pública a Associação Comunitária de Rádio-Fusão Saúde e Cultura do Conjunto Antônio Marques de Me.deiros. locali zad a no Mu ni cípio de Vista Serrana. neste Estado.
+AUTORIA: DEPUTADA SOCORRO MARQUES
 
-Art. 2" Esta Lei enU'u em vigor na data de sua publicação.
+Reconhece de Utilidade Pública a Associação Comunitária de Rádio-Fusão Saúde e Cultura do Conjunto Antônio Marques de Medeiros, localizada no Município de Vista Serrana, neste Estado.
 
-PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA. e m João ['cssoa;?9 de deze mbro. dc 2010; 122" da Proclamação da Repúbli
+O GOVERNADOR DO ESTADO DA PARAÍBA:
 
-JosÇkl':tr'Uif G vcrnodor
+Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-/
+**Art. 1°** Fica reconhecida de Utilidade Pública a Associação Comunitária de Rádio-Fusão Saúde e Cultura do Conjunto Antônio Marques de Medeiros, localizada no Município de Vista Serrana, neste Estado.
+
+**Art. 2°** Esta Lei entra em vigor na data de sua publicação.
+
+PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa29 de dezembro, de 2010; 122° da Proclamação da República
+
+¡overnado

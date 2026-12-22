@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 76, de 14 de maio de 2007
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 .Ctrtiflc >.para os -LEI COI ~PLEMEI pt..lblicada n W DOE, nesta Data ..LL!. ~3:.. ••... 4wà • 'Gerência ÊJcutiva de R~ Legislação da Casa~ di
 
 LEI COMPLEMENTAR Nº 76 , DE 14 DE MAIO DE 2007

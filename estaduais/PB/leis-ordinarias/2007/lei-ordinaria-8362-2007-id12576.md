@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.362, de 09 de novembro de 2007
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 (' .. .:" :."" , para os devidos fins, que estü L ·: l foi pub icada no DOE, nesta Data '<:'1 () Gerénci« Executiva do Registro de At06 e LC''1,sl?çi1C da Ca~ Ci'/il do Govemador
 
 ESTADO DA PARAÍBA

@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 6.931, de 24 de novembro de 2000
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 Publicado Diârio Of1 . 1 ~1·A OE··> .. , OA TA eia
 
 ~';~,-N-E~l:i\_\_i\_\_(~/ 'º ÜQ ..... .. . . FCIVU nr1 r''''·"~:.·,-,-- . . .. J.\ ' 'i' f;'

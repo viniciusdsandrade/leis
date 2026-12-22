@@ -13,24 +13,28 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 9.894, de 05 de outubro de 2012
 
-C. Grtifir.o . parél os dt:,:id :)s (ir! :.. fJ ~H~ t3 sla L r:.: I f o i pu b !: :: :'.HLl no !~lO f: ,
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
->I" r. l. O;;t . , \_º.:J~:L~\_/..º-L:!@Ll.
+Certifico, para os devidos fins, que esta LEl foi pubicada no DOE. Masta Data, 07:1: /01.20/2 (ora dúcio cár Sorôncia Executiva da Registro 00 ais e Lecislação da Cara Civil do Governaso
 
-\_ L/Çj1S.'L,~~.S.d!L \_::"'~\_ C.orO nci .. F.. ;.. •.•r .. li ... ,. ,1 01 F :'\I IS: . C' ": '. : ,I '.! '; '1 Lcoi$lnç!t f, ( J ,) Col ei :") C· ... :I dn GO 'l ll l'I :l:jI)~
+ESTADO DA PARAÍBA
 
-ESTADO DA PARAíBA
+LEI N° 9.894 , DE 05 DE OUTUBRO DE 2012
 
-LEI NU 9. 8!l~ ,DE os DE OU'l'U1IIW DE 2012 :\UTORIA: DEPUTADO ASSIS QtiJNTANS
+AUTORIA: DEPUTADO ASSIS QUINTANS
 
-Dellomin:1 de Covern:lflor I'ocln ROll aldo Cunha Li llla , u Ce lltr o de Co nven ções, loc;diz<l do ;'IS /l1:1rg Clls d a pn-008, no :VllInícípio de Joãu Pessoa , neste Estado.
+Denomina de Governador Poeta Ronaldo Cunha Lima, o Centro de Convenções, localizado às margens da PB-008, no Município de João Pessoa, neste Estado.
 
-o GOVERNAI)()l~ DO EST ADO DA PAR A íBA : Faço saher Clll e o Pod er I,eg isl:ltil'o decreta e ClI sanciono a seguinte Lci:
+O GOVERNADOR DO ESTADO DA PARAÍBA:
 
-Art. .1." Fica denomi nado de Go ve rnad or Poela Ronaldo Cunha Lim a. o Cen tro de ConvclH,õCS . lucal izad o :IS margc:m, da Pl3-008. no Mu nicíp io de Jo~o Pessoa, neSle Es tado ,
+Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-Ar-t. 2" esla Lei en l ra em \'lgo r na da i a ele sua publicação ,
+**Art. 1°** Fica denominado de Governador Poeta Ronaldo Cunha Lima, o Centro de Convenções, localizado às margens da PB-008. no Município de João Pessoa, neste Estado.
 
-l'ALA c IO DO COVEl{NO DO I';S TADO DA PARAíBA, em Joiio Pessna, 0 5 ele outubro
+**Art. 2º** Esta Lei entra em vigor na data de sua publicação.
 
-r,",I"m'I'" ,,, R'r)'~t" C1 R[CARDO VIEIHA COlJTI:\ IIO CO\'C rrtad or
+PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 05 de outubro , de 2012: 124° da Proclamação da República.
+
+RICARDO VIEIRA COUTINHO
+
+Governador

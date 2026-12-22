@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 7.953, de 29 de março de 2006
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 PU8LJCADO NO DfÃRIO Of.ICIAL. NESTA DATA
 
 IEM;,.~.: 1 ~~ 013 •11 0,'L' V

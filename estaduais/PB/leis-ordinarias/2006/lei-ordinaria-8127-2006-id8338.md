@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.127, de 26 de dezembro de 2006
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 PUBLICADO NO DIARIO OFIC1AL HESTA DATA EM:.\_t.....t..) . . l.g\_\_. / .J/..6.\_ Cõsa Civ il do Governador
 
 ~

@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.592, de 30 de junho de 2008
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 Certifico, pn~a os devidos fins qu.~ P-S\8 )oi publicadA no .DOE, nesh.:t Data \* LEI
 
 =~Z;~t~e ..-o, • • ele Gerênml Executiva Regislro de P.tos ~ L~"'Qtslacão da Casa C•vil do Gov'3rna::10' ESTADO DA PARAÍBA

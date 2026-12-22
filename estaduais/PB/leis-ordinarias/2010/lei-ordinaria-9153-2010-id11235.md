@@ -13,20 +13,26 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 9.153, de 10 de junho de 2010
 
-C n r'~iríco . para os devidos lin:,. que eSln '.• E foi publicada no DOE. nesta 0 213 1/ , ~) )
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-'lÍ.x
+Certifico, para os devidos fins, que esta .E, joi publicada no DOE. nesta Dal 41106/2011
 
-LEI N° 9.153 , DE 10 DE JUNHO li DE 2010 AUTORIA: DEPUTADO ZENÓBIO TOSCANO
+Gerência Executiva de Registre da Atos e i epslacho ria Casa Civi de Govemado
 
-Concede Título de Cidadã Paraibana fI Professora Ana Izabel de Souza Leão Andrade.
+LEI N° 9.153 DE 10 DE JUNHO DE 2010
 
-o GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta c eu sanciono fi seguinte Lei:
+AUTORIA: DEPUTADO ZENÓBIO TOSCANO
 
-**Art. 1** 0 Fica concedido o Título de Cidadã P,u'aiban a à Pro fessora, Arqui vista, Escritora e Bac harel em Bibli oteco nomia Ana Izabel de Souza Leão Andrade.
+Concede Título de Cidadã Paraibana à Professora Ana Izabel de Souza Leão Andrade.
 
-**Art. 2°** Esta Lei entra em vigor na data de sua publi cação.
+O GOVERNADOR DO ESTADO DA PARAÍBA:
 
-PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em Joãu Pessoa, 10 de junho de 2010; 1220 da Proclamaçào da Re pública .
+Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-Gq crn ado r
+**Art. 1º** Fica concedido o Título de Cidadă Paraibana à Professora, Arquivista, Escritora e Bacharel em Biblioteconomia Ana Izabel de Souza Leão Andrade.
+
+**Art. 2°** Esta Lei entra em vigor na data de sua publicação.
+
+PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, junho de 2010; 122° da Proclamação da República.
+
+Governador

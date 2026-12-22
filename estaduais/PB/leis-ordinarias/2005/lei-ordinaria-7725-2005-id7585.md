@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 7.725, de 28 de abril de 2005
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 Certifico, para os devidos fins, que frs'i.;: l. E 1 fo; publicada no D O F, Ncst. Da' ,~ . 9'± / ;,/,Qc,')- JV - ' ~( ~--
 
 \* G -- 1~renc1a Executiva de Registro dl! Ar,\_:·,· e- Legislação da Casa Civil do Govern.id~\_;'. ESTADO DA PARAÍBA

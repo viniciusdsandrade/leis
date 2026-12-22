@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 7.692, de 22 de dezembro de 2004
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 PUBLICADO NO DfARro OFICIAL NESTA DATA ~31~ iJ:d!J\_
 
 • Em, GABlNE.TE\_CIVJL.QO GOVERNA~

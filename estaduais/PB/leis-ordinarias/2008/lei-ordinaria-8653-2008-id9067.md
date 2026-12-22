@@ -13,22 +13,29 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.653, de 08 de setembro de 2008
 
->~~r-f' \_ .. ""'" - . .-..
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
+
+Certifico, para os devidos fins, que esta La foi publicada no DOE, neste Dota 02/000X
+
+Gerencia Executiva de Registro de /na i Legislação da Casa Civil do Goverador
 
 ESTADO DA PARAÍBA
 
-LEI NU 8 \_653 ,DE 08 DE SE'l.'EMBRO DE 2008
+| LEI N° | 8.653 | , DE | 08 DE | SETEMBRO | DE 2008 |
+|---|---|---|---|---|---|
+|  |  |  | Concede | 0 Título de | Cidadão |
+|  |  |  | Paraibano | ao Senhor | Adenias |
 
-Con cede () Títu lo de Cidadão Para ibano ao Senhor Adenias Gonçalves F il ho.
+Gonçalves Filho.
 
-O GOVERNADOR DO ESTADO DA PARAÍBA :
+O GOVERNADOR DO ESTADO DA PARAÍBA:
 
-h1ÇO saber q uc o Poder Legis lat ivo dec reta e eu sancio no a seguin te Le i:
+Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-A r t. I" Fica co nced ido o Tí tul o de C idadão Para ibano ao Sen hor Aden ias Gonça lves Fi lh o, Direto r Preside nte cio Trop ica l Hote ls & Reso rts Brasi I, pe los re levantes serv iços prestados ao estado cla Paraíba \_
+**Art. 1°** Fica concedido o Título de Cidadão Paraibano ao Senhor Adenias Gonçalves Filho, Diretor Presidente do Tropical Hotels & Resorts Brasil, pelos relevantes serviços prestados ao estado da Paraíba.
 
-AI-t. 2" Esta Le i entrará em vIgor na clata cle sua publ icação.
+**Art. 2°** Esta Lei entrará em vigor na data de sua publicação.
 
-PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 08 de sete rnhro de 2008; 120 0 da Proc lamação da Repúb lica.
+PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 08 de setembro de 2008; 120° da Proclamação da República.
 
-) I~ ~lMA Governador
+CASSIO CUNHA LIMA Governador

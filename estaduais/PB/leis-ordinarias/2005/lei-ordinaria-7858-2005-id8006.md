@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 7.858, de 10 de novembro de 2005
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 - PUBLICADO NO DIÁRIO OFICIAL \ \ NESTA DATA ,.. EM, ~ / \l 1~ GABINETE CIVIL DO GOVERN1~
 
 LEI Nº 1. 858

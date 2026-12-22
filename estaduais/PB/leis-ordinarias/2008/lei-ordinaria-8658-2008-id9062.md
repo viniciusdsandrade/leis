@@ -13,44 +13,52 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.658, de 11 de setembro de 2008
 
-' !tiY ,,: 1 C"
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-, , • .1 Gerr,.r\::;!iJ EX9culill dB R-?:1I$.lru <le AlOS e ~. ...1 I "1, ... lllr;:"10 ria Cn~ a Ovl! de; Cnvernad"): ',' , ;.. . ~
+Certifico, para os devidos lins, que esta 15 piada 09p.c, nesta cata 0910
 
-ESTADO DA PARAíBA
+Gerência Executiva de Registro de Atos e Legislação da Casa Civil do Governador
 
-LEI N° 8, (,S8 ,DE 11. DE DE 2008
+ESTADO DA PARAÍBA
 
-Dispõc sob l'c a instituição do se lo "E mpl'csa Inclu s iva", cm I'cconh eci lllcnto as iniciativas cIIII)J"esll l'iais quc favOl'cçam a in tcg l'ação das pessoas pOl'tadoras de nccessidadcs espec iais no âmbito do Es tado da P;,,'a íba, e dá outras providê ncias,
+LEI N° 8.658 , DE 11 DE SETEMBRO DE 2008
 
-o GOVE RNAD O R DO ESTADO DA PARAíBA: Faço sahel' que o Poder Legi s lativo decreta e eu sanciono a seguinte Lei:
+Dispõe sobre a instituição do selo "Empresa Inclusiva" em reconhecimento às iniciativas empresariais que favoreçam a integração das pessoas portadoras de necessidades especiais no âmbito do Estado da Paraíba, e dá outras providências.
 
-AI' !. I" Fi ca institu íd o o se lo "Empresa Inclusiva", de reconhec im ento ao merlt o ás ini ciat ivas empresar ias q ue 1 ~l vo reça l11 a integração e/ou a l1l elllol"ia da qualidade de vida das pessoas portadoras de necess idades espec iais,
+O GOVERNADOR DO ESTADO DA PARAÍBA:
 
-Ar\. 2" Serão conside rados iniciativas empresa riaIs fa vo rá ve is á inclusào das pessoas portadoras de necessidades espec iais, dent l'e outras, a reserva c1e postos ele trabalho específicos, a ca pacitação para o exercício ele J"un çàes de mao il" remuneração, a adoção de so luções arq uitetô ni cas que favo reça m a acess ib ilidade, tant o para empregados C0 l11 0 para o púb li co em ge ral, c a promoçào ou patroc ini o dc even tos culturais Oll desportivos diri gidos a esse segll1 ento,
+Faço saber que o Poder Legislativo decreta e eu
 
-A I' \. 3" As empl"csas interessadas em se crcdencia r ao selo "Empresa Inclus iva" dcve r,'io req uerê-l o a co mi ssão ava li ado ra espec ificamente criada para anali sar as ini cial ivns, c à q ual co mpetirá de ferir, Oll não, a parti cipnçiio da e mpresa ,
+sanciono a seguinte Lei:
 
-Pa nígra 1'0 II n ico, @composiçãO da Co m issão
+**Art. 1°** Fica instituído o selo "Empresa Inclusiva", de
 
-.~-.~l,
+reconhecimento ao mérito às iniciativas empresarias que favoreçam a integração e/ou a melhoria da qualidade de vida das pessoas portadoras de necessidades especiais.
 
-\_ .' ··• .-' ..'1 ·,,. . . . ,~
+**Art. 2º** Serão considerados iniciativas empresariais
 
-ESTA DO DA PA RA íB A
+favoráveis à inclusão das pessoas portadoras de necessidades especiais, dentre outras, a reserva de postos de trabalho específicos, a capacitação para o exercício de funções de maoir remuneração, a adoção de soluções arquitetônicas que favoreçam a acessibilidade, tanto para empregados como para o público em geral, e a promoção ou patrocínio de eventos culturais ou desportivos dirigidos a esse segmento.
 
-Ava li adol"a re ferid a no ('([! }fI ! se rú d ~ ex clu siva competênc ia do Poder Exec uti vo
+**Art. 3º** As empresas interessadas em se credenciar ao
 
-A r!. 4" O ckle rimcnto pe la Co mi ssão Ava liad ora proporcionara a empresa o direito ao uso publ ic itári o do títul o "Empresa Inclusiva", chancela o li cia l que poderá se r utlil izada nas ve icul ações publ ici tári as que promova, belll co mo em se us produtos, sob a fo rm a de se lo Impresso .
+selo "Empresa Inclusiva" deverão requerê-lo à comissão avaliadora especificamente criada para analisar as iniciativas, e à qual competirá deferir, ou não, a participação da empresa.
 
-A r!". 5" O prazo de pa rti c ipação e uso publi e itéiri o do se lo "El11presa Inclus iva", na fo rma do di sposto no arl. 4", serú de 02 (do is) anos, podendo ser renovado po r igual período, sempre condi c ionado a o utras in icia ti vas que ve nh am a sc r acl otadas pc la empresa, o u, a critéri o da Comi ssão Ava liado ra, il nl<lnutcnção das ini ci<1ti vas já em curso.
+**Parágrafo único.** composição da Comissão
 
-AI·t. 6" O Podei' I :x~c uti vo Ls tadu al regulalllentarú esta Le i no prazo de 90 (nove nta) di as, co ntados da data de s ua publi caçilo, es pec ialmcntc quanto Ú c O lllp o s i ~ilo ela Comi ssiio !\va li ad o r,1 e ao mode lo do selo a ser adotado.
+ESTADO DA PARAÍBA
 
-Art. 7" Esta Lei entrará em vigo r na data de sua publ icação .
+Avaliadora referida no caput será de exclusiva competência do Poder Executivo
 
-PAL ÁC IO DO GO V ERN O DO ESTADO DA PARAÍBA , em Joilo Pessoa, 11 el e s" l: e mhr'o de 2008, 120 0 el a
+**Art. 4º** O deferimento pela Comissão Avaliadora proporcionará à empresa o direito ao uso publicitário do título "Empresa Inclusiva", chancela oficial que poderá ser utilizada nas veiculações publicitárias que promova, bem como em seus produtos, sob a forma de selo impresso.
 
-~ Procl amaç,\o da Re públi ca.
+**Art. 5°** O prazo de participação e uso publicitário do selo "Empresa Inclusiva", na forma do disposto no art. 4", será de 02 (dois) anos, podendo ser renovado por igual período, sempre condicionado a outras iniciativas que venham a ser adotadas pela empresa, ou, a critério da Comissão Avaliadora, à manutenção das iniciativas já em curso.
 
-CÁS~€ÚNU'MA ) l Governador
+**Art. 6°** O Poder Executivo Estadual regulamentará esta
+
+Lei no prazo de 90 (noventa) dias, contados da data de sua publicação, especialmente quanto à composição da Comissão Avaliadora e ao modelo do selo a ser adotado.
+
+**Art. 7º** Esta Lei entrará em vigor na data de sua publicação.
+
+PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 11 de setembro de 2008, 120° da Proclamação da República. 7
+
+CÁSSIO CUNHA LIMA Governador

@@ -13,26 +13,36 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.652, de 08 de setembro de 2008
 
-~~;3. ;7ts? C;J:" ':;".:. ,:~
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-- ' ,-~'( • • ~r::t: .. .. ~.
+Certifico, para os devidos fins, cue esta ta foi publicada no De nosto Data 09:05108
 
-ESTADO DA PARAÍBA O, ,
+•arencia Executiva de Rege sitos e irrestação da Casa Civil dio uverador
 
-~' . ....\_ ~~1.<. \_\_ ...\_ \_.\_ - - .(:q -p<';! ,3 E,(lJ ~ut 'va d.:: r:~ . l r,;·' ~ !"l :;;;:;:1 d" CUS~I Ci'.';! :, I " ~\:I··~ r: . '.:- ' ' ,:1\.·:,1
+ESTADO DA PARAÍBA
 
-LEI N° B. 652 , DE OH DE SET EMBHO DE 2008
+LEI N° 8.652 , DE 08 DE SETEMBRO DE 2008
 
-Co ncede o T ít ulo de C idadã o Panlibano ao Enge nheil'o Civ il Ma l'cos T úlio de M elo, PI'esidente do CONFEA .
+Concede o Título de Cidadão Paraibano a0 Engenheiro Civil Marcos Túlio de Melo, Presidente do CONFEA.
 
-O COVERNADOR DO ESTADO DA PARAÍIJA:
+O GOVERNADOR DO ESTADO DA PARAÍBA:
 
-F<lço sa be r que o Pode r I,egis la tivo decreta c e u sanciono a seg uinte Le i:
+Faço saber que o Poder Legislativo decreta e eu
 
-A re I" Fica co nc ed ido o Títu lo de C idadão Paraiba no ao Enge nh e iro C iv il Ma rcos Tltli o ele Me lo, Pres id e nle do CONFEA . re los releva nt es se rviços pres tados .
+sanciono a seguinte Lei:
 
-;\ 1'1. 2" Esla Lei e ntra e m vloo r na dala de sua publ icação. '"
+**Art. 1°** Fica concedido o Título de Cidadão Paraibano
 
-PALÁCI O DO GOVE R NO DO ESTADO DA PA RAÍB A, C1l1 Joào Pessoa, 08 ele s et e mbro de 2008, 120 0 ela Proc l al1la~~ ão ela RepLlb li ca .
+ao Engenheiro Civil Marcos Túlio de Melo, Presidente do CONFEA, pelos relevantes serviços prestados.
 
-\ ~g~2N~j~ G overn ador
+**Art. 2°** Esta Lei entra em vigor na data de sua
+
+publicação.
+
+PALÁCIO DO GOVERNO DO ESTADO DA
+
+PARAÍBA, em João Pessoa, 08 de setembro de 2008, 120° da Proclamação da República.
+
+-CÁSSIO CUNHA LIMA
+
+Governador

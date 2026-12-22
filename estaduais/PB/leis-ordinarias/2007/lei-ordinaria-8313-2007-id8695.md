@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.313, de 03 de setembro de 2007
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 t; (r I' '' .- .::, p0.ra os d~vidos fins, que esta i~Oi pU§ · iicc.! dt:.l ri DOE, nesta Data .\ li (J -J,U'... .. "ri l ' ~~ u :. \_0;,.)"
 
 , ESTADO DA PARAmA LEIN° 8 . 313 , DE 03 DE SE TEMBRO DE 2007

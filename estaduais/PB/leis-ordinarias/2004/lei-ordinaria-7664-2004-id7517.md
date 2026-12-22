@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 7.664, de 16 de setembro de 2004
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 PuBllCAOO NO DIÁRIO OFICIAL NESTA DATA Em,\_.il1\_!L 112!!Í\_. GA81NETE CML DO GOVERNADOR
 
 LEI Nº 7 .664 • DE 16 DE SETEMBRO DE2004

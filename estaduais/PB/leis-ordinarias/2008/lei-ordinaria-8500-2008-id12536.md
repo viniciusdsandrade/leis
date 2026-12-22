@@ -13,30 +13,30 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.500, de 19 de março de 2008
 
-.;iJrtificu. pa ra os devldos IH ':.:., . .=.lç
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-, EI fOI publicada no DOE. nl,s,a C" la
+Certifico, para os devidos mo, . sla L.El foi publicada no DOE, neste Dela 20103 108
 
-\_,2~!~~0oC (·~réf1c , a Executiva da Reflí~t ({) lie Pi.,;·; r~ t "rll'il(-W~C' c!f\ Casa Civif do G:1vernêH1('\'
+Gerência Executiva de Registro de Atos e Legislação da Casa Civil do Governador
 
 ESTADO DA PARAÍBA
 
-LEI N° 8 . 500 ,DE 19 DE MARÇO DE 2008
+LEI N° 8.500 , DE 19 DE MARÇO DE 2008
 
-Reconhece de Utilidade Pública Estadual a Associação Evangélica Belleficente Pastor Antônio Ferreira Lima, localizada no município de Guarllbim, neste Estadoo
+Reconhece de Utilidade Pública Estadual a Associação Evangélica Beneficente Pastor Antônio Ferreira Lima, localizada no município de Guarabira, neste Estado.
 
 O GOVERNADOR DO ESTADO DA PARAÍBA:
 
-Faço saber que o Poder Legis lativo decreta e eu sanciono a seguinte Lei:
+Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-Art. I" Fica recon hecida de Uti lidade Públi ca a Associação Evangélica Beneficente Pastor Antônio Ferreira Lima, localizada no município de Guarabira, neste Es tado.
+**Art. 1º** Fica reconhecida de Utilidade Pública a Associação Evangélica Beneficente Pastor Antônio Ferreira Lima localizada no município de Guarabira, neste Estado
 
-**Art. 2°** Esta Lei entra em vigor na data de sua publ icação.
+**Art. 2°** Esta Lei entra em vigor na data de sua publicação.
 
-Aroto 3" Revogam-se as disposições em contrário.
+**Art. 3°** Revogam-se as disposições em contrário.
 
-PALÁCIO DO GOVEUNO DO ESTADO DA PARAÍBA, em João Pessoa, 19 elc março de 2008; 1200 da Proclamação da Repúbl ica .
+PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 19 de março de 2008; 120° da Proclamação da República.
 
-;( ) (
+)
 
-' .-/ "--... -CÃSS IO CUNJ:t.<'LlMA Goveronador
+'-CÁSSIO CUNHA LIMA Governador

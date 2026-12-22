@@ -13,22 +13,28 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.799, de 24 de setembro de 1993
 
-- GOVERN O DA PARAÍB A
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI N. 0 5. 799 • de 24 de setembro de 199 3
+LEI N.° 5.799 :de 24 de setembro de 1993
 
-Reconhec e de Utilidad e Pública a Associaç ão Comunit ária de São Miguel (ASCOSM), e dá outras providê ncias.
+Reconhece de Utilidade Pública a Associação Comunitária São Miguel (ASCOSM), e dá outras providências.
 
-O GOVERN ADOR DO ESTADO DA PARAÍB A: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
+O GOVERNADOR DO ESTADO DA PARAÍBA:
 
-Art. lQ - Fica reconhe cida de utilidad e pública a Associaç ão Comunit ária de São Miguel (ASCOSM) com sede e foro na cidade de Condado , neste Estado.
+Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-Art. 2Q - Esta Lei entra em vigor na data de sua publicaç ão.
+**Art. 1º** - Fica reconhecida de utilidade pública Associação Comunitária de São Miguel (ASCOSM) com sede e foro na cidade de Condado, neste Estado.
 
-Art. 3Q - Revogam -se as disposiç ões em contrár io.
+**Art. 2º** - Esta Lei entra em vigor na data de sua publicação.
 
-PALÃCIO DO GOVERNO DO ESTADO DA PARA!BA, em João Pessoa, 24 de setembro de 1993; 105Q da Proclam ação da Repúbli ca.
+**Art. 3º** - Revogam-se as disposições em contrário.
 
-Carlos Marques Dunga Secretá rio da Justiça , Cidadan ia e Meio Ambient e CAE/vls
+PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 24 de setembro de 1993; 1058 da Proclamação da República.
 
-~,»-o NO D. OHCIAL · T.':. DA TA
+GOVERNADOR
+
+Carlos Marques Dunga Secretário da Justiça, Cidadania e Meio Ambiente
+
+CAE/v1s POPATO NO D. OFICIAL
+
+TA DATA 25: 09 / 1993 E LINETE CIVIL DO GOVERNADOR

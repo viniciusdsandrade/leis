@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 7.860, de 11 de novembro de 2005
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 PUBUCA.00 NO OIÁR\0 Or\C\A.l NEST'DATA or EM.~1-\ V~ GABINETE CIVIL DO GO ,,
 
 LEI Nº 7. 860 ' DE 11 DE NOVEMBRO DE2005

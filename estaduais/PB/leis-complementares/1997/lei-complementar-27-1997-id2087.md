@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 27, de 24 de abril de 1997
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 LEI COMPLEMENTAR N.0 27 , DE 24 DE ABRIL DE 1997
 
 Institui a Aglomeração Urbana do Estuário do Rio Paraíba e Litoral Central e a Aglomeração Urbana da Borborema, e dá outras providências.

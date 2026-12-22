@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.855, de 30 de junho de 2009
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 Ilispõe sobre a substituição de sacolas plásticas nos estabelecimentos comerciais localizados no Estado tia Paraíba, como forma de proteção ao meio ambiente paraibano e dá outras providências.
 
 o GOVERNAI>OR DO ESTADO DA PARAíBA: Faço sahcr que o Poder Legislativo decreta e cu sanciono a seguinte Lei:

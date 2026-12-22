@@ -13,20 +13,30 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 9.108, de 07 de maio de 2010
 
-Certifico, para OS dev'ldOS jjns, q~Je eSI("
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI !fi publicm.18 no DOE, nesta Data ~.~ .• r ~N"\_k@1.Ql.,~~~~....~...~--" G,::oré ncia C:.xe.cutiv'J (lI:! RE1t:Ji:):j(J (b "·;ln;:, e l eqtsi~1Çii;o dF.! Ci:l~:'<.l Civil do Gov0IT,aÓÇ>'
+Certifico, para os devidos ins, que esta
 
-LEI N° 9.108 ,DE 07 DE MAIO DE 2010 AUTORIA: DEPUTADO ASSIS QUINTANS
+LEI foi publicada no DOE, nesse Cara 12012210
 
-Inclni no Calendário de Eventos Turísticos do Estado, o São João do Município de Santa Luzia.
+Gerência Executiva de Registio de Airo e Legisiacão da Casa Civil de Governado
 
-o GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
+\*
 
-**Art. 10** Fica iucluído uo Calendário de Eventos Turísticos do Estado, o São João do Município de Santa Luzia.
+LEI N° 9.108 ,DE 07 DE MAIO DE 2010
 
-**Art. 2** 0 Esta Lei entra em vigor na data da sua publicação.
+AUTORIA: DEPUTADO ASSIS QUINTANS
 
-PALÁCIO DO GOVERNO DO ESTADO lJA PARAÍBA, em João Pessoa, 07 de maio, de 2010; 1220 da Proc1a - da República.
+Inclui no Calendário de Eventos Turísticos do Estado, o São João do Município de Santa Luzia.
 
-JOSÉfkINO!KÁ Gover
+O GOVERNADOR DO ESTADO DA PARAÍBA:
+
+Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
+
+**Art. 1°** Fica incluído no Calendário de Eventos Turísticos do Estado, o São João do Município de Santa Luzia
+
+**Art. 2°** Esta Lei entra em vigor na data da sua publicação.
+
+PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 07 de maio , de 2010; 122° da Proclamação da República.
+
+Governador

@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 67, de 07 de julho de 2005
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 LEI COMPLEMENTAR Nº 67 , DE 07 DE JULHO DE 2005
 
 Define a Estrutura Organizacional Básica do Poder Executi'vo, as respectivas áreas, os meios e as formas de atuação e dá outras providências.

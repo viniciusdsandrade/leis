@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.133, de 26 de dezembro de 2006
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 pUBLICADO NO DIARIO OFJCIAL NESTA DATA EM: ... ~f.1. ..1 ../.?:. 06\_ \_\_\_ Casa Civil do Governador
 
 LEI No -8.133 , DE 26 DE DEZEMBRO DE2006

@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 205, de 06 de novembro de 2024
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 Certifico, para os devidos rins que esta
 
 LEI COMPLEMENTAR foi publicada no DOE. Nesta Data 03- f i i S R # ! /b u c a L

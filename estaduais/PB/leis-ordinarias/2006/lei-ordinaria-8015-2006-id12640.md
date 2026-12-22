@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.015, de 29 de maio de 2006
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 PUBLICADO NO OIARIO OFICiAl NESTA DATA EM:.lle.J \_'5 )1Jt5 Cua Civil dõGõv iifiiidôf , ESTADO DA PARAIBA
 
 LEIN' 8. 015 , DE 29 DE maio DE 2006

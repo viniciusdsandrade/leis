@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.049, de 05 de julho de 2006
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 PUBLlCAI"'O NO 1"'1t. nlO OFICIAL N::ST ... Ptl TII ,LI ESTADO DA PARAÍBA EM:.•. b.... . . -' . . =1 ... o..V-.- Casa Civil do Governador
 
 LEI N° 8.049 ,DE 05 DE JULHO DE 2006

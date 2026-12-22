@@ -13,26 +13,30 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 7.236, de 23 de dezembro de 2002
 
-Pt;BllG,c\~ól)~f\FtÔ OFICIAL .OE:'.,STA·: l)I:\ TA
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Em, .df ·I · tC] K?·d:.
+PUBLICADO DIÁRIO OFICIAL DESTA DATA
+
+Em. 24 1 12102
 
 ESTADO DA PARAÍBA
 
-:LEI N.º 7 .236 , OE.~3 DE:OEZEMBR02002
+LEI N.° 7.236 , DE23 DE DEZEMBRO 2002
 
-Denomina de ex-Prefeito Wamberto Torreão, Quadra Pollesportlva, e dá outras providências.
+Denomina de ex-Prefelto Wamberto Torreão, Quadra Poliesportiva, e dá outras providências.
 
 O GOVERNADOR DO ESTADO DA PARAÍBA:
 
-Faço saber que o Poder Legislotivo decreta .e. eu sanciono ·a seguinte Lei;
+Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei;
 
-**Art. 1°** - Fica denominada de ex-Prefeito Wamberto Torreao, a Quadra Poliesportiva , localizada nó município de Serra Branc a , neste Estado.
+**Art. 1º** - Fica denominada de ex-Prefeito Wamberto Torreão, a Quadra Poliesportiva, localizada no município de Serra Branca, neste Estado.
 
-**Art. 2°** - Esta Lei entra em vigor rta data de sua publlcaçõo.
+**Art. 2°** - Esta Lei entra em vigor na data de sua publicação.
 
 **Art. 3°** - Revogam-se as disposições em contrário.
 
-PALÁCIO DO GOVERNO DO ESTA DA PARA(IA, em Joõó Pessoa, 23 de dezembro de , 113º la açõo da República.
+PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 23 de dezembro de 2002f113° da Proclamação da República.
 
-<
+ROBERTO PAULK
+
+GOVERNADOR

@@ -13,24 +13,26 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.991, de 11 de dezembro de 2009
 
-.",)
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI ~" B.991 UE I I DE •' - "':;:"" . -,
+Cenitco pereos devidos it. cor estel foi publicada no DOE neste Date 3L1LEL
 
-DI':ZI':Mllno . ,~- t;l foi p·.~LoIlcafj~l no DO~ ~1i:~:.;~6 ,);-u:, ,J.-;'! I 7 U f , ç~:L. \_J."':':~":":"':~~~""""'-',\_m-:..L,, \_\_.\_. -.: ·~ndCí Fl<cC\ilIViJ .-jo F:eélis\r,\_\ d~,';t ,~, (. -,',I;,,-,'i~l <18 C:,~S--> \').11, 1" C~""'ól r:':ln, "
+\*rencia Executiva de Registro de Alue:
 
-DE 2009. AllTORIA, DEPUrADO ARNALDO MONTEIRO
+LEI N" 8.991 DE DEZEMBRO DE 2004.
 
-Reconhece de Utilidade Púhlil'a a Associação Ohnl Nova ('ol1lunidach.' Católica Obra Nova do Coração de Maria. localizada no \1unicípio dl' Campina (;rancle, nestí" Estado,
+AUTORIA: DEPUTADO ARNALDO MONTEIRO
 
-O (;OVERNADOR 00 I';STADO DA PAIt\íIlA:
+Reconhece de Utilidade Pública Associação Obra Nova - Comunidade Católica Obra Nova do Coração de Maria. localizada no Município de Campina Grande, neste Estado.
 
-:-.cguinte I,ei:
+O GOVERNADOR DO ESTADO DA PARAÍBA:
 
-Art. l° Fica reconhecida de Utilidade PúhliL'a ;1 .-\ssm:iaçào Ohra Nova - Comunidade Católica Ohra Nova do Coração clt' Maria, IllL',llil<IILl no Município de Campina (jrand~, neste Estado.
+Faço saber que o Poder Legislativo decreta e cu sinciono a seguinte Lei:
 
-Art, 2u b.fH LAi Ctltr::l em vigor ml data de ~U<l public.l\'úo,
+**Art. 1º** Fica reconhecida de Utilidade Pública a Associação Obra Nova - Comunidade Católica Obra Nova do Coração de Maria, localizada no Município de Campina Grande, neste Estado.
 
-PALÁCIO DO GOVERNO DO ESTADO 1);\ PARAíBA. eJll Joün Pessoa. 11 de dezembro de 2009; 121 0 da Proclalllw;üo da RL'püb! iC;I. /~)
+**Art. 2º** Esta Lei entra em vigor na data de sua publicação.
 
-.I0~ Gnvc G , :.\0
+PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA. em Joan Pessoa. 11 de dezembro de 2009; 121º da Proclamação da Republica.
+
+Governador

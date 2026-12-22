@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.613, de 24 de setembro de 1959
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 ESTADO DA P A RAIBA
 
 DIAR~ O OFICiAl. ~- --- ----- ANO 11 JoãCl Pl!ssoa Onl"ingo, 27 ilc Sctcmb t.o de 19 59 .- - - - - \_· · · \_ \_\_ \_\_ ... · ' - \_ \_ \_ \_ R \_ \_ • •

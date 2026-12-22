@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 9.147, de 08 de junho de 2010
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 LEI N" 9.147 DE 08 JUNHO DE 2010. AUTORrA: DEPUTADO ASSIS QUlNTANS
 
 Diminui, em 50% (cinqüenta por cento), o prcço das passagens intermunicipais para professores, no Estado da Paraíba, e dá outrlls pr·ovidcncias.

@@ -13,102 +13,68 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.655, de 21 de dezembro de 1961
 
-GOVG:RNO DA PARAIBA
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI N . 2.655 d, 21 d. dezembro de 19 61
+LEI N. 2.655 de 21 de dezembro de 1961
 
-Cria o Munioíoio de Diamante e dá outras providênciãs.
+outras providências. Cria o Município de Diamante e dé
 
-o Governador do Estado da Para(ba: Faço saber ~U8 o Poder Legislativo decreta e eu saneio no a seguinte Lei:
+O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta e eu sancio no a seguinte Lei:
 
-Art . 12 - ~ criado o município de Diamante, com sede na atual Vila de igual nome, ~ue fica elevada à categoria de Cidade.
+**Art. 1º** - E criado o município de Diamante, com sede na atual Vila de igual nome, que fica elevada à categoria de Cidade.
 
-**Art. 22** - O município de Di amante tem os limites deter minado s pela Lei que fixa a atual Divisão Administrativa e Judiciária do Estado .
+**Art. 2º** - O município de Diamante tem os limites deter minados pela lei que fixa a atual Divisão Administrativa e Judiciária do Estado.
 
-**Art. 3** 2 - As eleições para Prefeito, Vice-Prefeito e Ver eadores realizar-se-ão em data dc~i6na d a pel o Tribunal Regional Eleito r al, de acôrdo com a Leg iSlação em vigor.
+**Art. 3º** - 1s eleições para Prefeito, Vice-Prefeito e Vereadores realizar-se-ão em data designada pelo Tribunal Regional Eleitoral, de acôrdo com a Legislação em vigor.
 
-Parágrafo l1nico - Será. de sete (7.1 o número de VerSado res do município.
+Parágrafo Unico - Será de sete (7) o número de Vereado res do município.
 
-**Art. 4** 2 - ( .•. VETiDO).
+**Art. 4º** - (... VETADO).
 
-**Art. 5** Q - ( ... VE'.'ADO) .
+**Art. 5º** - (... VEVADO) •
 
-**Art. 62** - Fica pertencendo ao município, o Cart6rio do Registro Civil das Pessoas N~turais do extinto distrito de Dia - mante, respeitados 08 direitos do atual serventuário.
+**Art. 6º** - Fica pertencendo ao município, o Cartório do Registro Civil das Pessoas Naturais do extinto distrito de Dia - mante, respeitados os direitos do atual serventuário.
 
-**Art. 72** - ( ... VET~DO).
+**Art. 7º** - (... VETIDO).
 
-**Art. 82** - Fica ext~nto o Subcomissariado de Polícia do
+**Art. 8º** - Fica extinto o Subcomissariado de Polícia do
 
-- \_\_\_\_ , "
+1. 22 12 61: Rep. Em. 17-1-68
 
-I · .. , ' ! ", " " "" , : , ,; ' " fi (' ! ;
+- 2-
 
-j ; .. , ' fl 11 ' /'i 1, , .. /L" )-L.0. I
+antigo distrito e criado o Comissariado de Polícia do município de Diamante, com os respectivos suplentes, na forma da legislação vigente.
 
-i~,t;1:'-1"I1r.:/.1:.i~ ,I ': :,.\_.\_~ \_\_\_\_ ", ,\_\_\_\_." \_,,~"" \_...--1
+**Art. 9º** - Para ocorrer às despesas com a execu - ção de presente lei, fica o Poder Executivo autorizado a abrir o crédito especial até a importância de Cr$ 200.000,00, (duzentos mil cruzeiros).
 
-- 2 -
+**Art. 108** - Esta lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário.
 
-antigo d istri to e c ri ado o Comissariado de Po l íc i a do mun i c í p i o de D i ~ante, com os r espectivos suplentes , n a forma da leg i s l a - ção v i gente .
+Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 21 de dezembro de 1961; 728 da Proclamação da Repúbli ca.
 
-Art . 9 2 - Para ocorrer ~s despesas com a exe cu - çao àa presente Le i , fica o Poder Execu tivo autori zad o a abr ir o crédito espec i al até a importância de Cr$ 200 . 000 , 00 , (du zentos mil cruze i ros).
+VETO PARCIAL
 
-Art . l0 2 - Esta Lei entrará em v i go r na data de sua pub l icação , revogadas as disposiç ~es em contrário .
+Não posso dar sanção in iniegra ao Decreto Lezis
 
-Pal ácio do Govêrno do Estado da P gr a í ba , em João Pessoa , 21 de de zembro d a Repúb1l ca. / ' (" ~,
+lativo nº 343, de 24 de novembro p. passado, oriundo do Projeto de Lei n° 205/60, que cria o município de Diamante e dá outras providêncios. Embora mereçam guarida por parte do Poder Exe
 
-/ / // / - - - \_/ .\_---~ /
+cutivo os artigos 1°, 2º, 3º e seu parácrato, 6º, 8º, 9º e 10°, já o mesmo não cabe dizer em relação aos demais dispositivos que compõeni o texto do ato em análise. Em primeiro lugar, a instalação do município deve
 
-VE TO PARC I A L
+rá correr imedia amente, tendo em visia o interêsse público que sempre há de se sobrepor a interêsses ou conveniências de qualsuer outra natureza. E que. em razão de emenda constitucional, defere se, no momento, aos munic! pios maior parcela de par. icipação nas rendas federais, impondo-so, assim, por motivos obvios, que as unid. des administrativas, agora criadas, passemi a fruir, sem demora, os benefícios oriundos da nova distribuição de rendas. A demais, há evidente conflito de redação e de idéias entre os arts, 4º e 109 . quando êste último prescreve que a Lei entrará em vigor na data de sua pu blicação. Por outra parte, inexiste, no quadro judiciário do
 
-N50 I'OSSO c.l rJ r' Sél n ç il Q l!2 i n l e :,..:('tl n o O e c reto L e .{l l §.
+Estado, a Comarca com a denominação de Misericórdia, o que por si só in valida todo o art. 5º, Afinal, no • ue tange à criação de uma Coletoria de
 
-l ativ o n 2 3 '13 . d e 24 d e no vombr'o D. passHóo , o riu nuo do ['t r ojet o d e Lei n~
+4ª classe, sediada no novo município, o be repetir, aqui, o argumento, ja tan las vezes citado, em vetos anteriores, sôbre constituir isso uma medida que se opõe, em princípio a norma administra tiva adotada pelo Executivo de sò - mente criar unidades arrecadadoras, na oportunidade justa, a vista dos ela - mentos contábeis sóbre o volume de rendas, fanecidos pela Pasta dos Finan ças,
 
-20 5/60 ~ f1ue cr i .i;l O tll u ni c f pio tl e Di a rna nte " d~ OUlr.1S p r o v i dên c i ..•s .
+2.
 
-Em bo r a me r' eça m CU.1 ri da p or pn r te do P od er Ex ~
+Por essas razões veto, em todos os seus termos,
 
-nao ciJbe d i 2 er e m ro l(jç.:7o DOS de mais dlSpos l l; v ns (: u e CO I1 ' pOeil t o t ~ x t o ci o
+os artigos 49, 59, e 7º do Decreto Legisiativo 343/6l, e deiermi no a sua de
 
-a l O em <J nó l i s e.
+volução ao • Poder Legislativo para os fins previstos na Constituição do Esta
 
-E nl p rinlcir o 1U!!,i.:1f', éI i nsté.l laç i~O do n t unic r~) i o de vQ
+do.
 
-ro á co rr e r i rncdi'-t ..a n"lcnt.o , tendo CIT\ viS ta O interêssc pú b l i co Qu e s p.n "lp r e h::l
+Santare
 
-de se sobrc['o r 8 í n [c rêsS6S Ou cc.mvcniênci;:ls ele q ual ':'l ue r ou l Po n .:J lu rCZ<..l. E
-
-<lUC . em r."1z50 de e rnc :1da const i t u c i ona l , de re r e se , no tTlorr.cntO , DOS m u n icI:..
-
-por 11 1ot i vos 6bvios, f i li O as uniu, dcs ;Jd n ti nislr'í:lt i v<.!B , ( q~(lf'~ cf'in d as , passen l él
-
-( rui I' , se n1 u c rriO P;J, OS bene trcios o riu ndos da nova cl i slC'ibu i ç5o de r encl.ns . A
-
-uI i cuç ó o . POr' o u tr':l pi:lNe , i nexis l e , n o q u ;,cJ r o j udic i j, r io do
-
-vi-d ida [ orl o (J 8r[, 5~ .
-
-A ri na l , 110 u e l ~H!J~ C ,) cr i aç.:::-o de u n1i;l Co l clor i;JCle
-
-.. ~ !! C l él SSC , sc(H acl:l n o novo nJ un icfpi o . c ' hc PCJ""'Cl ; P, {ll.~ ui . o Df'gU Jl 1 e n to , j<J La r:!..
-
-Li:;IS v ez.C$ ci t<;uo , (~m vetos rlm:c l'i orcs . Sôb[~e con s : it u i i' i sso url"lU rncd i da n ua
-
-se opae, e m princ r pio ;J no ["'n1.'., atlnJi n :sl r : t i Vil : JU ()lwt;: : I~· clt) E:,r.cu tiv o d e sõ -
-
-n1 e n te cr i ': l p u n i délClcs .' Jf'r8codé-ldor'':IS , na opa f'tun iUéide j u sla , c1 v i sta dos el e -
-
-Inont os contê1be i s súbpc o vol u n1 c de re nel'ls . (O"'nccic!os pela i "lélS t 3 d0S r: i ni.m
-
-ças .
-
-Po r e ssas r azoe s veto. e nl lodos os se u s ter nlOS ,
-
-vo lu ç.:.7o ao Pode r LeBi s ln ti vo pa r a 05 rin s pra vi slDs na Const i rui ç;lo do EstQ.
-
-do ,
-
-/ ( ""'.: . ~.- . / / :; '~~6 \:~\_ . ). í~J 1"0 <K1'o1.C~lO· ( im • "
-
-G(1V ri!< .~I'OR
+COVERGERIOR L

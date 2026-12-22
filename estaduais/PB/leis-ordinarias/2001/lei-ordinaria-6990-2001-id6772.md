@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 6.990, de 06 de julho de 2001
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 ttfB - ESTADO DA PARAÍBA
 
 LEI N. 0 6.990 , DE 06 DE JULHO DE 2001

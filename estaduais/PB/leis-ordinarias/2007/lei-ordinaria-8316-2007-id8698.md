@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.316, de 03 de setembro de 2007
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 - •. -!"'~'L:-:. !J2ra os devidos fins, que esta ~;;:· foi pi.!· lic~OE, nesta Data
 
 \* .. GM~ncia E:xocutiva de Registro de Atos o Lco,slaçtlo da Ca::>i.l Civil do Govemadnr

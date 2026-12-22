@@ -13,22 +13,28 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.727, de 22 de abril de 1993
 
-li GOVE RNO DA PARA1 BA
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI N.º s. 727 , de 22 de abril de 19 93
+LEI N.° 5.727 , de 22 de abril de 19 93
 
-Recon hece de Utilid ade Públic a a " Associaç ão das Espos as dos Magis trados da Paraíb a" - AEMP - e dá outras providên cias.
+Reconhece de Utilidade Pública a "Associação das Esposas dos Magistrados da Paraíba" - AEMP - e dá outras providências.
 
-O GOVE RNAD OR DO ESTAD O DA PARA ÍBA: Faço saber que o Poder Legislativo decreta e eu sanc10110 a seguin te Lei:
+O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-Art. lQ - Fica reconh ecida de utilid ade públic a a ASSOCIAÇÃO DAS ESPOSAS DOS MAGISTRADOS DA PARA!BA - AEMP, com sede e foro em João Pesso a, Estado da Paraíb a.
+**Art. 1º** - Fica reconhecida de utilidade pública a ASSOCIAÇÃO DAS ESPOSAS DOS MAGISTRADOS DA PARAÍBA - AEMP, com sede e foro em João Pessoa, Estado da Paraíba.
 
-Art. 2Q - Esta Lei entra em vigor na data de sua publicaç ão.
+**Art. 2º** - Esta Lei entra em vigor na data de sua publicação.
 
-Art. 3Q - Revog am-se as dispo sições em contr ário.
+**Art. 3º** - Revogam-se as disposições em contrário.
 
-PALÃCIO DO GOVERNO DO ESTADO DA PARA!BA, em João Pesso a, 22 deabr il de 1993; lOSQ da Procla mação da Repúb lica.
+PALÁCIO DO GOVERNO DO ESTADO DA PARAIBA, em João Pessoa, 22 deabril de 1993; 1058 da Proclamação da República.
 
-Inaldo Rocha Leitão Secre tário da Justiç a, Cidad ania e Meio Ambie nte
+RONALDO CUNHA LIMI
 
-CAE/n vs
+Inaldo Rocha Leitão Secretário da Justiça, Cidadania e Meio Ambiente
+
+CAE/nvs PELICADO NO D. OFICIAL
+
+\*==23 04/1993
+
+DO GOVERNADOR

@@ -13,57 +13,57 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.562, de 14 de janeiro de 1992
 
-'\*'•"· .
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-ª . GOV ÊRNO DA PARAIBA
+'\*'•"·.
+
+ª . GOVÊRNO DA PARAIBA
 
 LEI N.º 5562 , de 14 de janei ro de 1992
 
-Rest aura a CINE P - Comp anhia de Indu s- trial izaç ão do Estad o da Para íba, alt~ ra disp osiçõ es das Leis nos. 3.45 8, de 31.1 2.66 , e 4.85 6, de 29.0 7.86 , e dá outr as prov idên cias.
+Restaura a CINEP - Companhia de Industrialização do Estado da Paraíba, alt~ ra disposições das Leis nos. 3.458, de 31.12.66, e 4.856, de 29.07.86, e dá outras providências.
 
-O GOV ERNA DOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
+O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-Art. lO - Fica reata urad a a Comp anhia de Indu stria lização do Estad o da Para íba (CIN EP), criad a pela
+Art. lO - Fica reataurada a Companhia de Indu strialização do Estado da Paraíba (CINEP), criada pela Lei no 3.458, de 31 de dezembro de 1966 e seu Decreto Regulamentado r no 4.457, de 13 de novembro de 1967, com as alterações constantes desta Lei.
 
-Lei no 3.45 8, de 31 de dezem bro de 1966 e seu Decr eto Regu lame ntado r no 4.45 7, de 13 de novem bro de 1967 , com as alter açõe s cons tante s dest a Lei.
+Parágrafo Onico - A Companhia de Industrializaç ão do Estado da Paraíba (CINEP), também designada pela sigla CINEP, ficará vinc ulad a à Secr etari a da Indú stria , Com ércio , Turis mo, Ciência e Tecnologia, que, também, representará o Estado nos atos modificativos e nas assembléias gerais da Sociedade.
 
-Pará grafo Onic o - A Comp anhia de Indu stria lizaç ão do Estad o da Para íba (CIN EP), també m desig nada pela sigla CINE P, ficar á vinc ulad a à Secr etari a da Indú stria , Com ércio , Turis mo, Ciên cia e Tecn olog ia, que, també m, repre senta rá o Estad o nos atos mod ifica tivos e nas assem bléia s gera is da Soci edad e.
+**Art. 20** - Fica extinta a Superintendência de Industrialização do Estado da Paraíba (SINEP), passa ndo o seu patrimônio, mobiliário e imobiliário, ao patrimônio da CINE P, que poderá realizá-lo, total ou parcialmente, para fins de aume nto de capital, em n~ me do Estado, podendo manter, também, total ou parcialmente, seu pr~ duto contabilizado em forma de reserva inexigíve l.
 
-**Art. 20** - Fica extin ta a Supe rinte ndên cia de Indu s- trial izaç ão do Estad o da Para íba (SINE P), passa ndo o seu patri môn io, mob iliár io e imob iliár io, ao patri môn io da CINE P, que pode rá real i- zá-lo , tota l ou parc ialm ente, para fins de aume nto de capi tal, em n~ me do Estad o, pode ndo mant er, també m, tota l ou parc ialm ente , seu pr~ duto cont abili zado em forma de reser va inex igíve l.
+**Art. 30** - Ficam extintos eventuais saldos de créd itos orçam entár ios exis tente s no Esta do, em favo r do FAGRIN - Fundo de De senvolvimento Agrícola e Industrial ou do FUND ESP - Fundo de strialização do Estado da Paraíba.
 
-**Art. 30** - Ficam extin tos even tuais saldo s de créd itos orçam entár ios exis tente s no Esta do, em favo r do FAGRIN - Fund o de De senv olvim ento Agrí cola e Indu stria l ou do FUND ESP - Fund o de s- trial izaç ão do Estad o da Para íba.
+CAE/nvs
 
-CAE/ nvs
+5 ICADO NO D. OFICIAL r~"'T!-. DA TA a.i. /~. . ~/\_\_; lf~.. ADOl
 
-5 ICADO NO D. OFICIAL r~"'T!-. DA TA a.i. /~. . ~/\_\_; lf~ .. ADOl
+-2- Parágrafo Onico - Serão destinados à manutenção da CI- NEP, mensalmente, até 10% (dez por cento) da rece ita líquida do Fundo de Apoio ao Desenvolvimento Industrial da Paraíba (FAIN),à
 
--2- Pará grafo Onic o - Serã o desti nado s à manu tençã o da CI- NEP, mens alme nte, até 10% (dez por cento ) da rece ita líqu ida do Fund o de Apoi o ao Dese nvolv imen to Indu stria l da Para íba (FAI N),à títul o de taxa de admi nistr ação .
+título de taxa de administração.
 
-**Art. 40** - Fica revog ado o pará grafo 70, do art. 40, da
+**Art. 40** - Fica revogado o parágrafo 70, do art. 40, da Lei no 3.458, de 31 de dezembro de 1966.
 
-Lei no 3.45 8, de 31 de dezem bro de 1966 .
+**Art. 50** - A emissão de títulos e a contratação de operações de crédito de iniciativa da Sociedade depe nderão, em cada caso, da autorização expressa do seu Conselho de Administração, referendada por Decreto do Poder Executivo.
 
-**Art. 50** - A emis são de títul os e a cont rataç ão de operaçõ es de créd ito de inic iativ a da Socie dade depe nder ão, em cada caso , da auto rizaç ão expr essa do seu Cons elho de Adm inist ração , refer enda da por Decr eto do Pode r Exec utivo .
+**Art. 60** - Constituirão recursos da Companhia de Industrialização do Estado da Paraíba - CINEP:
 
-**Art. 60** - Cons titui rão recu rsos da Comp anhia de Indu s- trial izaç ão do Estad o da Para íba - CINE P:
+I - Dotações consignadas no orçamento do Estado;
 
-I - Dota ções cons ignad as no orçam ento do Estad o;
+II - Saldos financeiros remanescentes da extin ta Superintendência;
 
-II - Saldo s finan ceiro s rema nesc entes da extin ta Supe - rinte ndên cia;
+III - Receitas provenientes de doações e subvençõ es;
 
-III - Rece itas prov enien tes de doaç ões e subv ençõ es;
+IV - Receitas eventuais oriundas de prestação de serviços e as resultantes de aplicações financeiras, juros, comissões e dividendos;
 
-IV - Rece itas even tuais oriun das de pres tação de serv i- ços e as resu ltant es de aplic açõe s finan ceira s, juro s, comi ssões e divid endo s;
+V - Recursos provenientes de Convênios, acordos, contratos e ajustes com entidades estatais, particula res, nacionais e estrangeiras;
 
-V - Recu rsos prov enien tes de Conv ênios , acor dos, contrato s e ajus tes com entid ades esta tais, part icula res, naci onai s e estra ngei ras;
+VI - Recursos provenientes de vendas de bens móve is e imóveis.
 
-VI - Recu rsos prov enien tes de vend as de bens móve is e imóv eis.
+**Art. 70** - A sociedade será administrada por quatr o(04) diretores, eleitos pela Assembléia Geral, com mand ato de três (03) anos, podendo ser reeleitos, com as atribuiçõ es definidas nos estatutos, e as designações de Diretor-Presid ente, Diretor de Operações, Diretor Administrativo e Financeir o e Diretor de Planejamento.
 
-**Art. 70** - A socie dade será admi nistr ada por quatr o(04 ) dire tore s, eleit os pela Asse mblé ia Gera l, com mand ato de três (03) anos , pode ndo ser reel eito s, com as atrib uiçõ es defin idas nos esta tuto s, e as desig naçõ es de Dire tor-P resid ente , Dire tor de Oper açõe s, Dire tor Adm inist rativ o e Fina nceir o e Dire tor de Plan ejam ento.
+**Art. 80** - Passa a ser administrado pela CINEP o Fundo de Apoio ao Desenvolvimento Industrial da Para íba (FAIN), na for ma que o Poder Executivo dispuser.
 
-**Art. 80** - Pass a a ser admi nistr ado pela CINE P o Fund o de Apoi o ao Dese nvolv imen to Indu stria l da Para íba (FAIN ), na for ma que o Pode r Exec utivo disp user .
-
-**Art. 90** - O art. 30, da Lei no 4.85 6, de 29 de julho de 1986 , pass a a vigo rar com as alter açõe s cons tante s posi tivo.
+**Art. 90** - O art. 30, da Lei no 4.856, de 29 de julho de 1986, passa a vigorar com as alterações cons tantes positivo.
 
 -3-
 

@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.958, de 30 de outubro de 2009
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 LEI N° 8.958 DE 30. DE 01l:J:UDRO . DE 2009. AUTORIA: DEPUTADO CARLOS BATlNGA
 
 Proíbe o consumo de cigarros, cigarrilhas, charutos, cachimbos ou de qualquer outro produto fumígeno, derivado ou não do Tabaco, na forma que especifica, e crias ambientes de uso coletivo livre de tabaco.

@@ -13,22 +13,26 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 7.318, de 16 de abril de 2003
 
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
+
+PUBLICADO DIÁRID OFICIAL NESTA DATA Em,. 17 04/ 03 GABINETE CIVIL DO GOVERNADOR
+
 ESTADO DA PARAÍBA
 
-U:I N.º 7 .318 , DE 16 DE ABRIL DE 2003
+LEI N.° 7.318 • DE 16 DE ABRIL DE 2003
 
-Reconhece de Utllldode Público o Associação Beneficente Cristã - ABC, e dó outras providências.
+Reconhece de Utilidade Pública Associação Beneficente Cristã - ABC, e dó outras providências.
 
-O GOVERNADOR DO ESTADO DA PARAÍBA;
+O GOVERNADOR DO ESTADO DA PARAÍBA:
 
-Faço saber que o Pader Legislativo decreta e eu sanciono a seguinte Lei;
+Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-Ar!. 1º • Fica declarada de Utilidade Pública a Associaçõo Beneficente Cristã - ABC. com sede e foro na cidade de Joõo Pessoa, neste Estado.
+**Art. 1º** - Fica declarada de Utilidade Pública a Associação Beneficente Cristã - ABC, com sede e fora na cidade de João Pessoa, neste Estado.
 
-Ar!. 2" - Esta Lei entra em vigor na data de sua publicaçõo.
+**Art. 2°** - Esta Leí entra em vigor na data de sua publicação.
 
-Ar!. 3" - Revogam-se as disposições em contrório.
+**Art. 3°** - Revogam-se as disposições em contrário.
 
-PALÁCIO DO GOVERNO DO ESTADO DA PARAiBA, em Joõo Pessoa, 16 de abril de 2003; 114° da Proclamaçõo da Repú ·
+PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 16 de abril de 2003; 114º da Proclamação da República
 
-Governador
+CASSICCHNATINA —CÁSSIO SUNHA LIM Governador

@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.681, de 22 de dezembro de 1961
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 GOVaRNO DA FlARAlBA ~o da COSI' Civil do Governador
 
 LEI N. 2.681 dz 22 de 4ezeabre de 1961 Cria o munio!piO de ~oqueirão dos Coohoe e dá ou - tras providências.

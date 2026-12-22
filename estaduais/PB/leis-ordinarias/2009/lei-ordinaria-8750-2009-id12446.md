@@ -13,18 +13,36 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.750, de 02 de abril de 2009
 
-LEI N° B. 750 ,DE o;:> DE ADRII. DE 2009
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
+
+Certifico, para os devidos fins, que esta
+
+Esta ducia 5- Gerência Executiva de Registro de Atos e Lepslação da Casa Civil do Governado:
+
+LEI N° 8.750 , DE 02 DE ABRIL. DE 2009
 
 Dispõe sobre o Dia do Taxista e inclui no Calendário Oficial de Eventos no Estado da Paraíba.
 
 O GOVERNADOR DO ESTADO DA PARAÍBA:
 
-Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
+Faço saber que o Poder Legislativo decreta e eu sanciono a
 
-**Art. 10** Fica instituído o dia 25 de julho como o "Dia do Taxísta no Estado da Paraíba".
+seguinte Lei:
 
-Art. ZO A data comemorat iva de que trata o artigo anterior deverá ser incluíua no ClI lenuário Olicial de Eventos Estadual.
+**Art. 1°** Fica instituído o dia 25 de julho como o "Dia do
 
-Art. 3" Esta Lei entra cm vigor na data de sua publicação.
+Taxista no Estado da Paraíba".
 
-PALÁCIO DO GOVERNO DO ESTADO DA PARA ÍlJA, em Juão Pessua, o;> de abri 1 ,de 2009; 1200 da Proclamação da República.
+**Art. 2°** A data comemorativa de que trata o artigo anterior
+
+deverá ser incluída no Calendário Oficial de Eventos Estadual.
+
+**Art. 3°** Esta Lei entra em vigor na data de sua publicação.
+
+PALÁCIO DO GOVERNO DO ESTADO DA
+
+PARAÍBA, em João Pessoa, 02 de abril , de 2009; 120° da Proclamação da República.
+
+JOSE TALINOMARANHÃO
+
+Governador

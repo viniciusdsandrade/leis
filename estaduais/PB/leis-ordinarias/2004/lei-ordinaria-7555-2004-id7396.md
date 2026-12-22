@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 7.555, de 04 de maio de 2004
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 Publicado Diário OfiOUlll !!ESTA DATA
 
 i;m, \_Cl'5 l ~ L Q{.I GABINETE CIVIL OÓ GOVER~ ESTADO DA PARAÍBA

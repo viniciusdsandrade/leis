@@ -13,22 +13,28 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.933, de 27 de outubro de 2009
 
-Ccrtiflc.:o. para os devidos fins. qlle esta .EI foi p..'blicada no DOE. nesta Data
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-\_~~-J;;;s;JCõ 59 Gerencia t:xpcutn/ii de Regj~;tro de Atos e i, :'<;:;!rJfn da Casa Civil do Gi.i.le~:-';.lC1o·
+Certifico, para os devidos fins, que esta -El foi publicada no DOE, nesta Data 28110107 Ma020
 
-LEI N" 8.933 , DE 27 DE OUTUBRO DE 2009 AUTORIA: DEPUTADO MANOEL LUDGÉRIO
+Gerência Executiva de Registro de Atos e Lenislação da Casa Civil do Governador
 
-Concede o título de Cidadão Paraibano ao Senhor Carlos Ednardo Vieira da Cnnha.
+LEI N° 8.933 ,DE 27 DE OUTUBRO DE 2009
+
+AUTORIA: DEPUTADO MANOEL LUDGÉRIO
+
+Concede o título de Cidadão Paraibano ao Senhor Carlos Eduardo Vieira da Cunha.
 
 O GOVERNADOR DO ESTADO DA PARAÍBA:
 
 Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-Art. l" Fica concedido o Título de Cidadão Paraibano ao Senhor Carlos Eduardo Vieira da Cunha.
+**Art. 1º** Fica concedido o Título de Cidadão Paraibano ao Senhor Carlos Eduardo Vieira da Cunha.
 
-Art. 2" Esta Lei entra em vigor na data de sua publicação.
+**Art. 2°** Esta Lei entra em vigor na data de sua publicação.
 
-PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 27 de outubro, de 2009' I" da Proclamação da República.
+PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 27 de outubro , de 2009; 121° da Proclamação da República.
 
-AN
+JOSE TARGINO MAK
+
+Governador

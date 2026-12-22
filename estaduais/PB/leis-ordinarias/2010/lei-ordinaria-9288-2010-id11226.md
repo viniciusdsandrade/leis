@@ -13,16 +13,20 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 9.288, de 17 de dezembro de 2010
 
-Reconhece de Utilidade Pública li ASESK - Associllção Evangélica Samh Kalley, localizada no Município de João Pessoa, neste Estado.
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-o GOVERNADOR DO ESTADO DA P ARAÍllA: Faço saber: que o Poder: Legislativo decreta e eu sanciono 11 seguinte Lei:
+Certifico, paro os devidos fins, que est: LE) foi publicado no QOS. nesis Das 12 20,
 
-Art. 1" Fica reconhecida de Utilidade Pública a ASESK - Associação J:.vangellca Sarah Kalley, localizada no Município de João Pessoa, neste Estado .
+AUTORIA: DEPUTADO TRÓCOLEJUNTOR
+
+Reconhece de Utilidade Pública a ASESK - Associação Evangélica Sarah Kalley, localizada no Município de João Pessoa, neste Estado.
+
+O GOVERNADOR DO ESTADO DA PARAÍBA:
+
+Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
+
+**Art. 1°** Fica reconhecida de Utilidade Pública a ASESK - Associação evangenca Sarah Kalley, localizada no Município de João Pessoa, neste Estado.
 
 **Art. 2°** Esta Lei entra em vigor na data de sua publicação.
 
-PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa,17 de . de 2010; 122 0 da Proclamação da Repúpc'r.--
-
-," ,,,'co' f7,'~ W~~~x JOS~ ~~RA O / ernador
-
-, /
+PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa,17 dedezembro, de 2010; 122° da Proclamação da República:

@@ -13,26 +13,32 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.859, de 07 de janeiro de 1994
 
-- GOVERNO DA PARA ÍBA
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI N. 0 5.859 , de 07 de janeir o de 1994
+LEI N.° 5.859 , de 07 de janeiro de 1994
 
-Recon hece de Utili dade Públi ca a Loja Maçô nica Regen eraçã o Camp inens e, com sede e foro na cidad e de Camp ina Grand e, neste Estad o.
+Reconhece de Utilidade pública a Loja Maçônica Regeneração Campinense, com sede e foro na cidade de Campina Grande, neste Estado.
 
-O GOVERNADOR DO ESTA DO DA PARA ÍBA: Faço saber que o Poder Legislativo decreta e eu sanc10no a seguinte Lei:
+O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-Art. lQ - Fica recon hecid a de utilid ade públi ca a Loja Maçô nica Regen eraçã o Camp inense , com sede e foro na cidad e de Camp ina Grand e, neste Estad o.
+**Art. 1º** - Fica reconhecida de utilidade pública a Loja Maçônica Regeneração Campinense, com sede e foro na cidade de Campina Grande, neste Estado.
 
-Art. 2Q - Esta Lei entra em vigor na data de sua publi cação .
+**Art. 2º** - Esta Lei entra em vigor na data de sua
 
-Art. 3Q - Revog am-se as dispo siçõe s em contr ário.
+publicação.
 
-PALÃCIO DO GOVERNO DO ESTADO DA PARA!BA, em João Pesso a, 07 de janeir o de 1994; 106º da Procl amaç ão da Repú blica.
+**Art. 3º** - Revogam-se as disposições em contrário.
 
-f? --""- C!CERO DE GOVERNADOR EM E~~.,,,.
+PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 07 de janeiro de 1994; 106º da Proclamação da República.
 
-Carlo s Marqu es Dunga Secre tário da Justi ça, Cidad ania e Meio Ambi ente
+Cien CICERO DE LUCENA FILHO GOVERNADOR EM EXERCÍCIO
 
-CAE/n vs
+Carlos Marques Dunga Secretário da Justiça, Cidadania e Meio Ambiente
 
---·--·---· ·-· ----·~.
+CAE/nvs
+
+O D. OFICIAL
+
+.. DATA r.08
+
+MADC

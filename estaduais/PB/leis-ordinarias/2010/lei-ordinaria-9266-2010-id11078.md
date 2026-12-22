@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 9.266, de 15 de dezembro de 2010
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 LEI NU 9.266, DE 15 DE DEZEMBRO DE 2010. AUTORIA: PODER EXECUTIVO
 
 Institui a Comissão para o Enfrentamento a Violência Letal Contra Crianças e Adolescentes no Estado da Paraíba, e dá outras providências.

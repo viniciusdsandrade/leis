@@ -13,18 +13,38 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.888, de 02 de setembro de 2009
 
-Casa de Epitado Pessoe ",;.,
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LICI N" 11.888. DE 02 DE SETEMBRO DE 2009. AUTORIA: DO DEPUTADO JIWV Á CAMPOS
+..:
 
-Altera o art. )0 da Lei nO 8.H62, de L.l oe JUlno de 2009, e dá outras providêncâ3s.
+ESTADO DA PARAIBA 04, 09109 ASSEMBLÉIA LECISLATIA AC
 
-O PRESIDENTE DA ASSEMBLÉIA LEGISLA T1VA DO ESTADO DA PARAÍBA Faz saber que a Assembléia Legislativa decreta, e eu, em razào da sanção tácita, nos tennos do § 3° ele O § 7", do art. 65, da Constituição Estadual. •• üi11UlgO a seg,Ulme Lei: Art. tO O art. 1° da Lei n° 8.862, de 21 de julho de 2009, passa a vigorar com a seguinte redação:
+Casa de Epitácio Pessoe
 
-"Art. )0 O Município de Cachoeira dos Índios - PB, limita-se ao leste com o Município de Cajazeiras, começando no cruzamento do riacho Cipó com a BR 230 no ponto de coordenadas UTM aproximadas 924.370 KmN; e 538.940 KmE; daí segue em linha reta até o marco de divisa no ponto de coomenadas UTM aproximadas 9235.445 KmN e 540.367 KmE; daí por outro ai inhamento reto até o marco de divisa no ponto de coordenadas UTM aproximadas 9229.558 KmN e 539.234 KmE; por outro alinhamento reto até o marco de divisa no ponto de coordenadas UTM aproximadas 9227 .950 KmN e 539.000 KmE; daí por outro alinhamento reto até o marco àe riivisa no ponLO ele coomonadas VTM aproximadas 9224.5 /O KmN e 536.8/0 KmE; localizado na foz do riacho Amaro no riacho Marimbas: seeue Dor este referido riacho a montante até o marco de divisa no ponto de coordenadas lJfM aproximados 9221.250 KmN e 535.820 KmE.
+LEI N' 8.888, DE 02 DE SETEMBRO DE 2009.
 
-**Art. 2** 0 Esta Lei entrd em vil!or na data de sua tJubliçacão.
+AUTORIA: DO DEPUTADO JEOVÁ CAMPOS
 
-**Art. 3** 0 Revogam as disposições em contrários. Paço da Assembléia Legislativa do ESllldo da Paraiba. "Lusa óe Epitácio Pessoa", João Pessoa, 02 de<8Ftembro d~ '2/J'r',- .'1 I I / I \ :.: .' . -~-, . I
+Altera o art. 1° da Lei n° 8.862, de 2t de jurno de 2009, e dá outras providências.
 
-ARTRUR CUNHA UMA: rreslUe~:
+O PRESIDENTE DA ASSEMBLÉIA LEGISLATIVA DO ESTADO DA PARAÍBA
+
+faz saber que a Assembléia Legisiativa decreta, e eu, em razão da sanção tácita, nos termos do $ 3° c/c o $ 7°, do art. 65, da Constituição Estadual. • cinuigo a seguinte Lei:
+
+**Art. 1°** O art. 1º da Lei n° 8.862, de 21 de julho de 2009, passa a vigorar com a seguinte redação:
+
+"Art. 1º O Município de Cachoeira dos Índios - PB, limita-se ao leste com o Município de Cajazeiras, começando no cruzamento do riacho Cipó com a BR 230 no ponto de coordenadas UTM aproximadas 924.370 KmN; e 538.940 KmE; daí segue em linha reta até o marco de divisa no ponto de coordenadas UTM aproximadas 9235.445 KmN e 540.367 KmE; daí por outro alinhamento reto até o marco de divisa no ponto de coordenadas UTM aproximadas 9229.558 KmN e 539.234 KmE; por outro alinhamento reto até o marco de divisa no ponto de coordenadas UTM aproximadas 9227.950 KmN e 539.000 KmE; daí por outro alinhamento reto até o marco de divisa no ponto de
+
+Coo do rida o Amaro no rida aindas: seus por este reterido riado na
+
+montante até o marco de divisa no ponto de coordenadas UTM aproximados 9221.250 KmN e 535.820 KmE.
+
+**Art. 2º** Esta Lei entra em vigor na data de sua publicação.
+
+**Art. 3º** Revogam as disposições em contrários.
+
+Paço da Assembléia Legislativa do Estado da Paraiba. "Casa de Epitácio Pessoa", João Pessoa, 02 de setembro de 20p..
+
+ARTHUR CUNHA LIMA:
+
+Presider:

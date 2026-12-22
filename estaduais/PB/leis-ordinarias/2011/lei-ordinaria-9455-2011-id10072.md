@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 9.455, de 06 de outubro de 2011
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 GGrtifico, para os devidos fins, !{UC esta
 
 lEI foi publicada no DOE, Nesta Dat8>f21,\_L~iQ\_,.Lf),glf

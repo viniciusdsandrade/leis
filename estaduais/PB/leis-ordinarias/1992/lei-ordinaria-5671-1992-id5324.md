@@ -13,52 +13,68 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.671, de 17 de novembro de 1992
 
-til GOVERNO DA PARAÍBA
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI N. 0 5.671 , de 17 de novembro de 19 92
+LEI N.° 5.671 , de 17 de novembro de 1992
 
-Eleva valor do Abono Provisóri o instituído pela Lei no 5.599, de 05 de junho de 1992, e dá outras providên- e ias.
+Eleva valor do Abono Provisório instituído pela Lei ne 5.599, de 05 de junho de 1992, e dá outras providências.
 
-O GOVERNA DOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
+O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 10** - Fica elevado de Cr$ 100.000,0 0 (cem mil cruzeiros) para Cr$ 300.000,00 (trezentos mil cruzeiros ), o valor do abono provisório previsto na Lei no 5.599, de 05 de junho de 1992, para os servidore s que percebam até Cr$ 1.300.000 ,00 (hum milhão e trezentos mil cruzeiros) de remuneraç ão.
+**Art. 1º** - Fica elevado de Cr$ 100.000,00 (cem mil cruzeiros) para Cr$ 300.000,00 (trezentos mil cruzeiros), o valor do abono provisório previsto na lei n° 5.599, de 05 de junho de 1992, para os servidores que percebam até Cr$ 1.300.000,00 (hum milhão e trezentos mil cruzeiros) de remuneração.
 
-**Art. 20** - A remuneraç ão superior a Cr$ 1.300.000,0 0 (hum milhão e trezentos mil cruzeiros) e inferior a Cr$ 1.500.000 ,00 (hum milhão e quinhento s mil cruzeiros ), fica elevada para esta última quantia.
+**Art. 2º** - A remuneração superior a Cr$ 1.300.000,00 (hum milhão e trezentos mil cruzeiros) e inferior a Cr$ 1.500.000,00 (hum milhão e quinhentos mil cruzeiros), fica elevada para esta última quantia.
 
-**Art. 30** - Aos venciment os dos integrant es do Grupo Ocupacion al Magistéri o fica incorporad a a gratificaç ão instituída pelo Decreto no 14.746-A, de 18 de setembro de 1992.
+**Art. 3º** - Aos vencimentos dos integrantes do Grupo Ocupacional Magistério fica incorporada a gratificação instituída pelo Decreto n° 14.746-A, de 18 de setembro de 1992.
 
-**Art. 40** - Esta Lei entra em vigor na data de sua publicaçã o, produzind o seus efeitos pecuniári os a partir do dia 10 de novembro de 1992.
+**Art. 4º** - Esta Lei entra em vigor na data de sua publicação, produzindo seus efeitos pecuniários a partir do dia 18 de novembro de 1992.
 
-**Art. 50** - Ficam revogadas a Lei no 4.973, de 07 de outubro de 1987; o Decreto no 14.746-A, de 18 de setembro de 1992, e demais disposiçõ es
+**Art. 5º** - Ficam revogadas a Lei nº 4.973, de 07 de outubro de 1987; o Decreto n° 14.746-A, de 18 de setembro de 1992, e demais disposições em contrário
 
-CAE/nvs
+CAE/nvs PUBLICADO NO D. OFICIAL
 
-fVILICADO NO D. OFICIAL Di·.->TA DATA lru\_ /'ó\_\_ J \_\_\_!)\_\_; 19\_
+DESTA DATA si/8111/197 GARNETE CVII. DO GOVERNADOY
 
--2- PALÃCIO DO GOVERNO DO ESTADO DA PARAIBA, em João Pessoa, 17 de novembro de 1992; 1040 da Proclamaç ão da República .
+-2-
 
-12--~ C!CERO LUCENA GOVERNADOR EM
+PALÁCIO DO GOVERNO DO ESTADO DA PARAIBA,
 
-Cidadania
+em João Pessoa, 17 de novembro de 1992; 104° da Proclamação
 
-Miguel Barreiro Neto Secretário da Agricultu ra, Irrigação e Abastecim ento
+da Repüblica.
 
-Marcos Benjamin Soares Secretár' da Segurança Pública
+lie CÍCERO LUCENA GOVERNADOR EM EXERCICIO
 
-Sebastião G imarães Vieira Secretário d Educação e Cultura
+Inaldo ¡Rocha Leitão ecretario da Justiça, Cidadania e Meio Ambient
+
+secretário das Financa:
+
+Miguel Barreiro Neto Secretário da Agricultura, Irrigação e Abastecimento
+
+Marcos Benjamin Soares Secretário da Segurança Pública
+
+Guimarães Vieira
+
+Secretário da Educação e Cultura
 
 Zenóbio Toscano de Oliveira Secretário da Infra Estrutura
 
-erda Gabinete Civil,
+Newton Vital Figueiredo Secretário da Saude
 
-abinete Militar
+Tarcizo Telino de Lacerda Secretário Chefe do Gabinete Civil, lem exercício
 
-a Lima da Admin'str ação, exercíc o
+Jose Gømes Lima Thea temão
 
-Fernando Rodrigues C Secretário do Planej ente
+Secretár do Gabinete Militar
 
-Sônia Maria Germano de Figueired o Secretári a do Trabalho e Ação Social
+hur Cunha Lima Secretário da Administração, em exercício
 
-r:r-P'l!!~~~qe/i.l~eida • . tria, Comercio, Tecnologi a
+Fernando Rodrigues Catao Secretário do Planejamento
+
+Sônia Maria Germano de Figueiredo Secretária do Trabalho e Ação Social
+
+Arlindo petty de almeida Secretário Comércio, no, Ciência e Tecnologia
+
+Turismo,
 
 Milton Gomes Soares Secretário de Controle da Despesa Pública

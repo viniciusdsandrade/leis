@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.267, de 05 de julho de 2007
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 CarfifícCl. parã às devidos fl(ls . • , . .,.~I:o
 
 LEI toi publícada no DOE. nesta Date. tJ61 01- I oj AA,16 Gerência JGUtiva de Registro de Atos r ! "f',slacâo da Casa CMI do Govemaclol

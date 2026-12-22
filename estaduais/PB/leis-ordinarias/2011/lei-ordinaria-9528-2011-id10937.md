@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 9.528, de 25 de novembro de 2011
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 Certifico, para os devidos fins, que esta
 
 LEI foi publicCI(ja no DOE, Nesta, Da~~->-.~ 1./1.\_..~- 9 a/r Cl6-:,~~u71-- --- I[6,/ ,~," CÃ \_. \_ I ,< ~ Lj ~\_ ..".\_.ç,'1\_.... \_ Gerência Executiva de Registro de Ato~ I,) Legislação da Casa Civil do Go.... ernador

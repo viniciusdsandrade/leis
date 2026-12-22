@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 7.647, de 18 de agosto de 2004
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 PuFH '~ .) NO OIÃRIO OFICIAL NESTA DATA Em,J.111 ~ .1..dt. GABINETE CML 00 GOVERNADOf.:
 
 ESTADO DA PARAÍBA

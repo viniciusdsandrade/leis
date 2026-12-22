@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 9.654, de 05 de janeiro de 2012
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 Certifico, para os devidos fins, q""'''''''
 
 LEI foi publicada no DeF, Nesta Data, ~ t!\...\_.J,,:.~.QL2 I // ~ ~ '.' . )J , :l..:~Q., Gerência Executiva de Registro de Atos. a ESTADO DA PARAÍBA Legislação da Casa Civil do Governador ASSEMBLÉIA LEGISLA TIV A Casa de Epitácio Pessoa

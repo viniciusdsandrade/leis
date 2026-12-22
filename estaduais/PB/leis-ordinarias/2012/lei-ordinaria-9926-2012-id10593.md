@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 9.926, de 30 de novembro de 2012
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 LEI N° 9.926 , DE 30 DE NOVEMBRO DE 2012 AUTORIA: PODER EXECUTIVO
 
 Institui o Sistema Único de Atenção à Sanidade Agropecuária no Estado da Paraíba e dá outras providências.

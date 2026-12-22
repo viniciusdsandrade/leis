@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 7.965, de 06 de abril de 2006
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 PUBLICADO NO OIARIO OACIAl
 
 ., ESTADO DA PARAíBA NESTA DATA '=t 4 o~ EM'.\_.\_.\_.--II ................./.\_ Casa CII/II do Sov ernad Q(' .\_k:':.-

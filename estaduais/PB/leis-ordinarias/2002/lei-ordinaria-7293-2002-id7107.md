@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 7.293, de 27 de dezembro de 2002
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 itUBUCADO DIÁRIO OFICIAL DESTA DATA Em, .J9 I .Í.J / O;t • ESTADO DA PARAÍBA
 
 LEI N.'7 .293 , DE 27 OE DEZEMBRO OE 2002

@@ -13,28 +13,31 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.235, de 17 de janeiro de 1990
 
-fl i~
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-. ' GOVERNO DA P ARAíBA
+GOVERNO DA PARAÍBA
 
-LEI N. 0 s. 235 , de 17 de janeiro de 1990
+| LEI N.° 5.235 | , de | 17 | de | janeiro | de 1990 |
+|---|---|---|---|---|---|
+|  |  |  |  | Reconhece de Utilidade Pública a | Associa- |
+|  |  |  |  | ção Comunitária Mariana, e dá outras | providên- |
 
-Reconhece de Utilidade Pública a Associa- ç;c:o Co~nuni tária I<1ariana, e dá outras providên-
+cias.
 
 O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 19** - Fica reconhecida de Utilidade Pública a Associação Comunitária Mariana, com sede na Cidade de Lastro, Estado da Paraiba.
+**Art. 1º** - Fica reconhecida de Utilidade Pública a Associação Comunitária Mariana, com sede na Cidade de Lastro, Estado da Paraíba.
 
-**Art. 29** - Esta Lei entrará em vigor na data de sua publicação.
+**Art. 2º** - Esta Lei entrará em vigor na data de sua publicação.
 
-**Art. 39** - Ficam revogadas as disposições em contrário.
+**Art. 3º** - Ficam revogadas as disposições em contrário.
 
 PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 17 de janeiro de 1990; 1029 da Proclamação da República.
 
-T~fSIO DE. MI'f.w{/1 BURIT,;~ GOVERNADOR
+PARCESTO DE VERANDA BURITY GOVERNADOR
 
-José r.Iorais de Souto Secretãrio da Justiça
+José Morais de Souto Secretário da Justiça
 
-/nvs
+/nvs PUBLICADO NO D. OFICIAL
 
-l'ViLICADO NO D. OFICIAL DESTA DATA r.- ,,?/;\_\_\_\_\_ <;,/ \_/ I9 \_\_7'ú G.UINETE CIVIL DO GO - ADOR
+DESTA DATA E\_ 21\_ //1970 GABINETE CIVIL DO GOYERNADOR

@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.533, de 07 de janeiro de 1992
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 t'lJBLICAO() J~O OIARIO OFIC~At.. NESTl\ DA.ff En1 o\_g\_,\_m\_ 13.i .
 
 LEI N9 5.533 , de 07 de janeiro de 1992 ~-CT'~~~ Denomina de Igaracy, o atual municipio . .. . de Boqueirão dos Cochos-Pb .

@@ -13,28 +13,28 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.857, de 07 de janeiro de 1994
 
-... fl . , ' GOVÊ RNO DA PARAÍ BA
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
+... fl . , ' GOVÊRNO DA PARAÍBA
 
 LEI N.0 5.857 . de 07 de janeiro de 19 94
 
-Recon hece de Utilid ade Públic a a Associação Comu nitária dos Traba lhador es Ru rais do Sítio Taipú - ACTRUST.
+Reconhece de Utilidade Pública a Associação Comunitária dos Trabalhadores Ru rais do Sítio Taipú - ACTRUST.
 
-O GOVE RNAD OR DO ESTAD O DA PARAÍ BA: Faço saber que o P o d e r L e g i s l a ti v o decreta e eu sanc10no a seguinte Lei:
+O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Po d er Legisla ti v o decreta e eu sanc10no a seguinte Lei:
 
-Art. lQ - Fica reconh ecida de utilid ade públic a, a A~ sociaç ão Comu nitária dos Traba lhador es Rurais do sítio Taipú-A CTRUS T, locali zada no munic ípio de são Migue l de TaipÚ -PB.
+Art. lQ - Fica reconhecida de utilidade pública, a A~ sociação Comunitária dos Trabalhadores Rurais do sítio Taipú-A CTRUST, localizada no município de são Miguel de TaipÚ-PB.
 
-Art. 2Q - Esta Lei entrar á em vigor na data de sua p~ blicaç ão.
+Art. 2Q - Esta Lei entrará em vigor na data de sua p~ blicação.
 
-Art. 3Q - Revog am-se as dispo sições em contr ário.
+Art. 3Q - Revogam-se as disposições em contrário.
 
-PALÃCIO DO GOVERNO DO ESTADO DA PARA!BA, em João Pessoa, 07 de janeiro de 1994; l06Q da Procla mação da Repúb lica.
+PALÃCIO DO GOVERNO DO ESTADO DA PARA!BA, em João Pessoa, 07 de janeiro de 1994; l06Q da Proclamação da República.
 
 Q...:..e...- C!CERO DE LUCEN GOVERNADOR EM E
 
-Carlo s Marqu es Dunga Secre tário da Justiç a, Cidad ania e Meio Ambie nte
+Carlos Marques Dunga Secretário da Justiça, Cidadania e Meio Ambiente
 
-CAE/n vs
+CAE/nvs l't:":."..L' .. ~ ...·: .• ') D. OFICIAL
 
-l't:":."..L' .. ~ ...·: .• ') D. OFICIAL
-
-ffi .'•ôf TA, 19~~ 1· · ~ ·.:·:\_1.ooa
+ffi.'•ôfTA, 19~~ 1· · ~ ·.:·:\_1.ooa

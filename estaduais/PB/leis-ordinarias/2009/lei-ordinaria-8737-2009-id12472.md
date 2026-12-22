@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.737, de 27 de março de 2009
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 LEIN° 8.737 ,DE 21 DE MARÇO DE 2009.
 
 Institui o Programa Aprender a Cuidar do que é Nosso, no âmbito do Estado da Paraíba.

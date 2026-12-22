@@ -13,13 +13,15 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.965, de 30 de outubro de 2009
 
-CeniW;o, para os (1evido~ fln;., ... '.'" ,,;,l,;
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-foi pu licadtl no DOE. nesin Data
+Certinico, para os devidos ilha 4. vali
 
-<oC- , Gerêndll E.xecutiva de Registro de At(ls e Legls1açêo da Casa Clv.1I do GovemaQo~ roer
+Gerencie Execuliva de Registro de Atos e Legisiação da Casa Civil do Governado: cart.
 
-LEI N" 8.965 , DE 30 DE OUTUBRO DE 2009 AUTORIA: DEPUTADO GERVÁSIO MAIA
+LEI N° 8.965 , DE 30 DE OUTUBRO DE 2009
+
+AUTORIA: DEPUTADO GERVÁSIO MAIA
 
 Denomina de Bernardo Tavares Quintans Sobrinho, a Casa da Cidadania, localizada no Shopping Tambiá, na cidade de João Pessoa, neste Estado.
 
@@ -27,8 +29,12 @@ O GOVERNADOR DO ESTADO DA PARAÍBA:
 
 Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-Art. 1" Fica denominada de Bernardo Tavares Quintans Sobrinho. a C:asa da Cidadania, localizada no Shopping Tambiá, na cidade de João Pessoa, neste Estado.
+**Art. 1°** Fica denominada de Bernardo Tavares Quintans Sobrinho, a Casa da Cidadania, localizada no Shopping Tambiá, na cidade de João Pessoa, neste Estado.
 
-Arl. 2" Esta Lei entra em vigor na data de sua publicação.
+**Art. 2°** Esta Lei entra em vigor na data de sua publicação.
 
-PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 30 de outubro ,de 2009; 121' da Proclamação da República.
+PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 30 de outubro , de 2009; 121ª da Proclamação da República.
+
+JOSÉ TARGINO MARANHÃO
+
+Governador

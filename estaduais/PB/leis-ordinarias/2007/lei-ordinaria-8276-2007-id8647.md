@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.276, de 06 de julho de 2007
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 !rtlfiev. para os devidos fins, q'..( : ~;r :
 
 LEI foi publicada no DOE. nesta Data ~O=t I 0-7 I ar % '" . . " rência ÊÍecutlva de Registro de Ato~ ~

@@ -13,22 +13,36 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.754, de 02 de abril de 2009
 
-(:Mtilir.u. i);)ra OS devidos fin~. que esta IÔ I lo: publlc3da no DOE . nestaData
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-\_.~g~~~~Y-0 C~ \_ r;grel1r.:fl E ·(/;·:u:I'...·a de Rugis!r:J de ;\1';J>.f ~ L"c;'s:af, '.1,) 1':1Casa CIvil do Go';erna{I( ..
+Certifico, para os devidos fins, que esta
 
-LEI N° A. 75~ ,D E o;> DE /lHfUL DE 2009
+53t bad no DoE, nesta Data.
 
-Reconhece de Utilidade Pública Estadual a Comuuidade Vida Nova - CNV, localizada no Municipio de Campiua Grande, neste Estado.
+Gerência Executiva de Registro de Atos e Legislação da Casa Civil do Governade:
 
-o GOVERNADOR DO ESTADO DA PARAÍ.BA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lci:
+LEI N° 8.754 , DE 02 DE ABRIL DE 2009
 
-Art. l° Fica reconhecida de Utilidade Pública Estadual a Comunidade Vida Nova - CN V, localizada no Município de Campina Grande, nestc Estado.
+Reconhece de Utilidade Pública Estadual a Comunidade Vida Nova - CNV, localizada no Município de Campina Grande, neste Estado.
 
-Art. 2" Esta Lei ent.ra cm vigor na data de sua publicação.
+O GOVERNADOR DO ESTADO DA PARAÍBA:
 
-PALÁCIO DO GOVERNO DO ESTADO DA PARt\Í.BA, em João Pessoa, 02 de a hril , de 2009; 1200 da Proclamação da República.
+Faço saber que o Poder Legislativo decreta e eu sanciono a
 
-) . ~ L '/;;~ /J;?/ C; / .1O,/1Villtt . ~ii~ I
+seguinte Lei:
 
-Go ernador
+**Art. 1º** Fica reconhecida de Utilidade Pública Estadual a
+
+Comunidade Vida Nova - CNV, localizada no Município de Campina Grande, neste Estado.
+
+**Art. 2°** Esta Lei entra em vigor na data de sua publicação.
+
+| PALÁCIO DO GOVERNO DO | ESTADO | DA |
+|---|---|---|
+| PARAÍBA, em João Pessoa, 02 de abril , de 2009; 120º da Proclamação |  |  |
+
+da República.
+
+/
+
+Governador

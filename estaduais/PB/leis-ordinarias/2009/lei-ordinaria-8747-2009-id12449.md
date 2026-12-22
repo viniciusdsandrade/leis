@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.747, de 02 de abril de 2009
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 DE o;> DE J\BR r J. DE 2009
 
 Institui no calendário estadual o Dia Estadual em Memória das Vítimas de Acidentes e Doenças do Trabalho, que se comemora no dia 28 de Abril.

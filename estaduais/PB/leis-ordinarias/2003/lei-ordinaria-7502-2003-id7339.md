@@ -13,32 +13,47 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 7.502, de 11 de dezembro de 2003
 
-•. . ' ' ... ., . 11ia ~rtiticc,pura os ilev1aüs tim, liu\,; t: l~I foi publicada no OOr Nxa [k '
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-• ESTADO DA PAR AÍBA ?e ..~ e\_ ~ Gerencia i:;J\ccuH"" - .. . - ... . J e Lcg1slc:'.l 1 • - · "' r..,., e:' ,.' lcO i: u U· ... - .. ,
+Cerifico, para os devidos fins, que esta
 
-LEI N.º 7. so2 , DE 11 DE DEZE MBRO DE 2003
+LEI foi publicada no DOE, Nesta Data
 
-Instit ui o Progr ama de Resg ate Histó rico e Valor izaçã o das Comu nidad es Rema nesce ntes de Quilo mbos na Paraí ba, tendo como base o art. 68 das Dispo siçõe s Trans itória s da Cons tituiçã o da Repú blica, e dá outra s provid ência s.
+|  | 12 | 12/2003 |
+|---|---|---|
+| ESTADO DA PARAÍBA | era | úcasa |
+|  |  | Gerência Executiva de Registro de Atos |
+|  |  | e Legislação da Casa Civil do Governador |
+| LEI N.° 7.502 , DE 11 DE DEZEMBRO DE 2003 |  |  |
 
-O GOVERNADOR DO ESTADO DA PAR AÍBA : a Faço saber que o Poder Legislativo decreta e eu sanciono seç..:in te Lei;
+Institui o Programa de Resgate Histórico e Valorização das Comunidades Remanescentes de Quilombos na Paraiba, tendo como base o art. 68 das Disposições Transitórias da Constituição da República, e dá outras providências.
 
-**Art. 1º** - Tendo como base ao art. 68 das Disposições Transitórias J.a Constituição da República Federativa do Brasil , fica instituldo o Programa ~ ~esgate Histórico e Valorização das Comu nidades Remanescentes de atividades: ::::mbo s na Paraíba, com o objetivo de desenvolver as seguintes
+O GOVERNADOR DO ESTADO DA PARAÍBA:
 
-a) Identificar e demarcar os territórios ancestrais e as terras remanescentes de quilombos no Estado da Paraíba;
+Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei;
 
-b) Promover o levantamento e legalização dessas áreas; s
+**Art. 1°** - Tendo como base ao art. 68 das Disposições Transitórias da Constituição da República Federativa do Brasil, fica instituído o Programa de Resgate Histórico e Valorização das Comunidades Remanescentes de Quilombos na Paraíba, com o objetivo de desenvolver as seguintes atividades:
 
-c) Promover o levantamento histórico e cultural dessa comunidades;
+a) Identificar e demarcar os territórios ancestrais e as terras
 
-d) Identificar projetos culturais para enquadramento nas leis de incentivo à cultura; de
+remanescentes de quilombos no Estado da Paraiba;
 
-**Art. 2º** - Os programas sociais de geração de renda e ~caçã o profissional desenvolvidos pelo Estad o deverão dar prioridade ao -~ ,.:x> alvo dessas comunidades.
+b) Promover o levantamento e legalização dessas áreas;
 
-**Art. 3º** - Esta Lei entra em vigor na data de sua publicação.
+c) Promover o levantamento histórico e cultural dessas
 
-**Art. 4º** - Revogam-se as disposições em contrário.
+comunidades;
 
-PALÁ CIO DO GOVERNO DO EST~~ PARAÍBA, em João de dezembro de 2003; 115º da Proclamaçã) dª( '!ca .
+d) Identificar projetos culturais para enquadramento nas leis de
 
-• N~ Gove rnado r
+incentivo à cultura;
+
+**Art. 2º** - Os programas sociais de geração de renda e de qualificação profissional desenvolvidos pelo Estado deverão dar prioridade ao público alvo dessas comunidades.
+
+**Art. 3°** - Esta Lei entra em vigor na data de sua publicação.
+
+**Art. 4°** - Revogam-se as disposições em contrário.
+
+PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 11 de dezembro de 2003; 115º da Proclamação da República.
+
+CÁSSIO CUNHA LIMA • Governador

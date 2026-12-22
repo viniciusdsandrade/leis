@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 9.545, de 06 de dezembro de 2011
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 Certifico, para os devidos fins, que esta
 
 LEI foi publicada no DOE, Nesta Data, ( .J...IJ:(b.L.11.:.. . LfEJ 11 - (, /r-- \ .h" c/\. (." ê/\ '......-Cl,. GerêNcia Executiva de Registro de AtOse Legislação da Casa Civil do Governador

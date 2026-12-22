@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.326, de 28 de setembro de 2007
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 Certi fico , para os devidos fins, que e:5ta ~ !.QI pubJjcada no DOE, nesta Data if I Cf Jf} it .
 
 Gerência Executiva de Registro de At06 e Legisla\* da Casa Civil do Governador , ESTADO DA PARAIBA

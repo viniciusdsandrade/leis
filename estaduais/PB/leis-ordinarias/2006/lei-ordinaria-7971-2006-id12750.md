@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 7.971, de 06 de abril de 2006
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 PUBLICADO NO DIAR10 ORelAI.. NESTA DATA ~u~ • •• w: ...t:. . . .j .4. . . . . ./)i2... Cbs a Civil do Governador \_1 . ' ~~f ' '-l ~. t~ ' ~-4t ~'. ' .. -' .... ..... . -:.
 
 LEI N° 7.971 ,DE 06 DE abri 1 DE 2006

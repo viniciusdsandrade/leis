@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.101, de 01 de novembro de 2006
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 -PUBLICADO NO DIARIO OFICIAL ~\* NESTA- DATA
 
 Q?.1.....! ... AA. ..í ....0.6\_\_\_\_ EM: ....

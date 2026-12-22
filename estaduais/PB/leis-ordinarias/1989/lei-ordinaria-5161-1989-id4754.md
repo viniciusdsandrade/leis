@@ -13,26 +13,34 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.161, de 27 de julho de 1989
 
-GOVf~RNO DA PARAIBA
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI N. 0 5.16 1 , de 27 de julh o de 19 89 Dá deno mina ção ao "Foru m" exis tent e na cida de de Brej o do Cruz .
+GOVERNO DA PARAIBA
 
-O GOV ERN ADO R DO ESTA DO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanc10110 a seguinte 1 ei:
+| LEI N.° | 5.161 | , de | 27 de | julho | de 1989 |
+|---|---|---|---|---|---|
+|  |  |  |  |  | Dá denominação ao "Forum" existente na |
 
-Art. lQ - Fica deno mina do de "Foru m Avan y Ben ício Maia , o préd io edif icad o na cida de de Brej o do Cruz , pert ence nte ao Esta do da Para íba.
+cidade de Brejo do Cruz.
 
-**Art. 20** - Esta Lei entr a em vigo r na data de sua public ação .
+O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 30** - Revo gam- se as disp osiç ões em con trár io.
+**Art. 1º** - Fica denominado de "Forum Avany Benício Maia, o prédio edificado na cidade de Brejo do Cruz, pertencente ao Estado da Paraiba.
 
-PALÃCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 27 de julh o de 1989 ; 1010 da Proc lama ção da Rep úbli ca.
+**Art. 2º** - Esta Lei entra em vigor na data de sua publicação.
 
-\_f ,L 'L. TARC!SIO DE MIRANDA BURITY GOVERNADOR
+**Art. 3º** - Revogam-se as disposições em contrário.
 
-Wald yr Lira dos Sant os Lima Secr etár io da Just iça
+PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João
 
-,,,,.\_/)4t ·'l.-~ J ,,\_; /e: ,,\_;. Mo:if \_,...\_p,.. e.. " • -~zure1K Mig uel-d e ais ~ Secr etár io Chef e do Gab inete Civ il, em exer cíci o
+de julho de 1989; 101º da Proclamação da República.
 
-nvs
+TARCÍSIO DE MIRANDA BURITY GOVERNADOR
 
-roB UCA DO NO D. OFICIAL DESTA DATA Rm \_d:\_ f / \_\_\_ e\_\_f\_\_\_ j 19\_~~ CAB !Nl'.T i' : i'; ! !;O GOV FRN ADO R
+waldyr Lira dos santos Lima Secretário da Justiça
+
+Mazurenk Miguel de Morais a ra Secretário Chefe do Gabinete Civil, em exercício
+
+nus PUBLICADO NO D. OFICIAL
+
+DESTA DATA Em 281. 07\_| 1989 GABINETE : IV L. DO GOVERNADOR

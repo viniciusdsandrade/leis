@@ -13,22 +13,26 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 6.106, de 12 de setembro de 1995
 
-\* ESTA DO DA PARAÍBA
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEIN "6.10 6 ,del2 de setem brode 1995
+LEI N° 6.106 , de 12 de setembro de 1995
 
-Reconhece de Utilida de Públic a a Associação dos Trabal hadore s Rurais de Jangad a, e dá outras provid ências.
+Reconhece de Utilidade Pública a Associação dos Trabalhadores Rurais de Jangada, e dá outras providências.
 
-O GOVE RNAD OR DO ESTAD O DA PARA ÍBA :
+O GOVERNADOR DO ESTADO DA PARAÍBA :
 
 Faço saber que o Poder Legislativo Decreta e eu sanciono a seguinte Lei:
 
-**Art. 1º** - Fica reconhecida de utilidade pública a Associação dos de Trabalhadores Rurais de Jangada, com sede em Jangada e foro na Comarca de Pedras Fogo, neste Estado.
+**Art. 1°** - Fica reconhecida de utilidade pública a Associação dos Trabalhadores Rurais de Jangada, com sede em Jangada e foro na Comarca de Pedras de Fogo, neste Estado.
 
-**Art. 2º** - Esta Lei entra em vigor na data de sua publicação.
+**Art. 2°** - Esta Lei entra em vigor na data de sua publicação.
 
-**Art. 3º** - Revogam-se as disposições em contrário.
+**Art. 3°** - Revogam-se as disposições em contrário.
 
-PALÁ CIO DO GOVE RNO DO ESTAD O DA PARAÍBA, em João Pessoa, 12 de setem bro de 1995; 107° da Proclamação da Repúbl ica.
+PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 12 de setembro de 1995; 107° da Proclamação da República.
 
-»ublica do Ui:'~T·;o Ofiiei11 I Ck.ST1'.\ D:-\TA "'11, J3 \_/ oq; q~ .-~(.Lbln-<>lt.:• c:i ... ~i do Governa dor
+soverpador em Exercíci Publicado Diario Oficia!
+
+DESTA DATA im 13/ 09/95 Sabinaii Civil do Govemador
+
+Jjaby

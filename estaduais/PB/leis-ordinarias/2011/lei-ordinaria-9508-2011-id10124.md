@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 9.508, de 14 de novembro de 2011
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 l,;ertiloco, pare os devidos fins, que e"a
 
 LEI foi publicada no DOc .. , Ne.t. Dat.. {51 l il. ..lRPJL ( ,,- I.' ~ '....-" X·r/CALa (O 'J-'L-..... \_ Gertncla Executiva de Registro de Atos e legiII8çAo da Casa Civil do Governador

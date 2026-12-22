@@ -13,28 +13,40 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 9.807, de 14 de junho de 2012
 
-Cert ifico , p~ r 3 os devióo s fins, ';'J" i;<; ;" l r: I f c i c , I J l'" ! i ..... ~::. " i ~:\ ,.. C' : . ~ ~o:,:,L~;:~' .' ./d.\_~:.·º,.~.:;.J;2O(~ \_Ge-.. . rOnci \_iL:::x5J.\_0-. a 1:-.:«(117 '..' \ 1\'-'1 . t1H.~Y~~?L.,;;~\_ c :: :, .... ., o f~ €'Igi :; t{ (J L c.g i s ln çtl.t:) d :.'1 C. ;I Sí~ C i v il 0 0 G o"om,ldo r
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-i' í .~
+Certifico, para os devidos fins, que esta LE! foi publicada no !" 16,06:202
 
-ESTADO DA PARAIBA ASSEMBLÉIA LEGISLATIVA Casa de Epilácio Pessoa
+Nesta Data, Nesta al ela dícia sa Gororicia Execuliva de Registro de Alus e Legislação da Casa Civil do Governador
 
-LEI N" 9.807, DE 14 DE .JUNHO DE 2012 AUTORIA : DEPUTADO CAIO ROB E RTO
+гераста
 
-Dispõe so bre n obrigatoriednde dos Cartórios scdiados no JI,stado dn I'a r aí ha inc\uh'cm na s escrituras pública s o nomc c a ill sc n çao no Co nselho Regional - CRECI da pessoa físiea on jUl'ídieil I'cspollsúvel pela interm edia ção de negócios imobili:lrios e d:í outras providcncias.
+ESTADO DA PARAÍBA
 
-O PR ES IDENTE DA ASSEIV1I3Lf.:IA LEGISLATIVA DO fo:STADO DA PARAíBA Faz saber que a Assemb léia Legislativa decreta , e cu, em razão da sa nção tác ita, nos termo s do § 3° c/c o § 7° do arl. 65, da Co nst ituição Estadua l, Promu lgo a seguint e Le i:
+ASSEMBLÉIA LEGISLATIVA
 
-**Art. 1°** F ica m os cartóri os sed iados no Es tado ela P araíba, obri gados a incluir nas escrituras púb licas a serem lav radas, o nome e o nú mero do CRECI da pessoa fí sica ou jurídica respo nsáve l pe la inte rm ed iação de ncgócios imobili ários .
+Casa de Epitácio Pessoa
 
-**Art. 2°** Caso não tenha ha vido intermediação de pessoa fisica ou jurídica, este fato deve co nsta r na lav ratura da escritura rúbl ica.
+LEI N° 9.807, DE 14 DE JUNHO DE 2012
 
-AI·t. 3° Em caso de desc umprim ento a prese nte Le i, ficam os ca rtórios obrigado s a paga r multa no va lor de 1.000 (um mil) UFR-PB (Uni dade Fi scal de ReI"e rênc ia da Paraiba).
+AUTORIA: DEPUTADO CATO ROBERTO
 
-**Art. 4°** Esta Lei entra em vigor na data de sua pub li cação.
+Dispõe sobre a obrigatoriedade dos Cartórios sediados no Estado da Paraíba incluírem nas escrituras públicas o nome e a inscrição no Conselho Regional - CRECI da pessoa física ou jurídica responsável pela intermediação de negócios imobiliários e dá outras providencias.
 
-AI"t. 5" Revogam-se as ',-posições em co ntrári o .
+O PRESIDENTE DA ASSEMBLÉIA LEGISLATIVA DO ESTADO DA PARAÍBA
 
-Paço da Asselllb l "a L g islat iva cio ES lado da Paraíba, " Casa de Epitúcio Pessoa", João Pes. ,14 c1e junho de 20 \ 2.
+Faz saber que a Assembléia Legislativa decreta, e eu, em razão da sanção tácita, nos termos do § 3° c/c o § 7° do art. 65, da Constituição Estadual, Promulgo a seguinte Lei:
 
-IMJ1~~~ 1 residell te /
+**Art. 1º** Ficam os cartórios sediados no Estado da Paraíba, obrigados a incluir nas escrituras públicas a serem lavradas, o nome e o número do CRECI da pessoa física ou jurídica responsável pela intermediação de negócios imobiliários.
+
+**Art. 2º** Caso não tenha havido intermediação de pessoa física ou jurídica, este fato deve constar na lavratura da escritura pública.
+
+**Art. 3º** Em caso de descumprimento a presente Lei, ficam os cartórios obrigados a pagar multa no valor de 1.000 (um mil) UFR-PB (Unidade Fiscal de Referência da Paraíba).
+
+**Art. 4º** Esta Lei entra em vigor na data de sua publicação.
+
+**Art. 5°** Revogam-se as disposições em contrário.
+
+Paço da Assembléia Legislativa do Estado da Paraíba, "Casa de Epitácio Pessoa", João Pessoa, 14/de junho de 2012.
+
+ARDANARCELO Presidente

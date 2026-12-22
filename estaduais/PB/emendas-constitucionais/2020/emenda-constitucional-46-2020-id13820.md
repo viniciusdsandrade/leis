@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Emenda Constitucional nº 46, de 20 de agosto de 2020
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 ., ~oo . .. ra oc devfdot fins. que""? ])OCUMENTO toi publicado no O O E
 
 ~ :to xecuttva ~Registro de Atos ,&f tftc• eq•~to Qj C~ ~ CtvH do Governaw ASSEMBLEIA LEGISLATIVA DO ESTADO DA PARAÍBA

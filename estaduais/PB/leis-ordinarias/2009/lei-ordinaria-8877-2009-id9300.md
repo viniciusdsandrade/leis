@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.877, de 25 de agosto de 2009
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 Certifico rara os devidos fins. que e~l~
 
 LEI foi publicad::\ no DOE. neste Dat~ 6 g ' oc; ~ J .Q. tj~ <; - r ~..sê-~~ ...... c \_... Gerênoa Execut.va de> Registro de Al ·~· -: 'L~n·slactío da Casa CtJll do Govern·j· r

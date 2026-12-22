@@ -13,9 +13,9 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 9.293, de 22 de dezembro de 2010
 
-Certifico, para os d<lVid05 finG, quo esta m' LEI foi publicad a no DOE, • Nesl" D~to, .2:} ! LR-J.J..'21Q .' Ih- 31 0\ d.-4 . .-- /\_\_\_ .. \_\_ ..\_. ~ Vill~.J.?'~ ~ Gerência Ex~cutivu du Ho g i sl r':l d e A! C3 o
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-LEI N" 9.293 ,DE 22 DE DE!i~i.ili~to da t>'1l:"fd'fb dO GGvorr.a~o': AUTORIA: DEPUTADO ROMERO RODRIGUES
+Certifico, para os d<lVid05 finG, quo esta m' LEI foi publicad a no DOE, • Nesl" D~to, .2:} ! LR-J.J..'21Q .' Ih- 31 0\ d.-4 . .-- /\_\_\_ .. \_\_ ..\_. ~ Vill~.J.?'~ ~ Gerência Ex~cutivu du Hogislr':l de A!C3 o LEI N" 9.293 ,DE 22 DE DE!i~i.ili~to da t>'1l:"fd'fb dO GGvorr.a~o': AUTORIA: DEPUTADO ROMERO RODRIGUES
 
 Institui o Programa de Beneficiamento de Associações e Cooperativas dos Catmlores de Materiais Rcciclávcis da Paraíba com li separação dos resíduos recicláveis descartados pelos órgãos e entidades da udntinistração pública cstlldual direta e indireta, na fonte geradora, c a sua destinação as associações c cooperativas dos catadores de materiais recic!áveis, e dá outras providências.
 
@@ -33,35 +33,35 @@ Art. 3" Para fUls do disposto nesta matéria, considera-se:
 
 11 - resíduos recieláveis descartados: materiais passíveis de retorno ao seu ciclo produtivo, rejeitados pelos órgãos e entidades da administração pública estadual direta , ;"li,"" ,
 
-**Art. 4°** Estarão hab ilitadas a co letar os resíduos recicl áveis descartados pelos órgãos c entidades da admirústração pública estadual direta c indireta às assoc iações e cooperativas de catadores de materiais reciclávcis que atenderem aos seguintes resquisitos:
+**Art. 4°** Estarão habilitadas a coletar os resíduos recicláveis descartados pelos órgãos c entidades da admirústração pública estadual direta c indireta às assoc iações e cooperativas de catadores de materiais reciclávcis que atenderem aos seguintes resquisitos:
 
-J - estejam formal e exclusivamente constituídas por catadores de materiais rec ic1áveis que tenham a catação como única fonte de renda; 11 - nã o possuam fins lucrativos; 1lJ - possuam infra-estruntra para reali zar a triagem e a class ificaç.ão dos rcssíduos recicláveis descartados; e
+J - estejam formal e exclusivamente constituídas por catadores de materiais rec ic1áveis que tenham a catação como única fonte de renda; 11 - nã o possuam fins lucrativos; 1lJ - possuam infra-estruntra para realizar a triagem e a classificaç.ão dos rcssíduos recicláveis descartados; e
 
 IV - apresentem o sistema de rateio entre os assoc iados e cooperasos.
 
 **Parágrafo único** A comprovação dos inscisos I e Il será Feita medi ante apresentação do estatuto ou contrato social e dos inci sos [JJ c IV, por meio de declaração das respec tivas associações e cooperativas.
 
-**Art. 5°** As associações e cooperativas habi litadas poderão firmar acordo . perante a Comissão para a Coleta Seletiva Solidária, a que se refere ao art . 6°, para partil ha dos res íduos recic1áveis descartados.
+**Art. 5°** As associações e cooperativas habilitadas poderão firmar acordo. perante a Comissão para a Coleta Seletiva Solidária, a que se refere ao art. 6°, para partilha dos res íduos recic1áveis descartados.
 
-**§ 1°** Caso não haja concenso, a Comissão para a Coleta Seletiva Solidária realizará soneio, em sessão pública, entre as respectivas assoc iações e cooperati vas devida mente habilitadas , que firmarão termo de compromisso com o órgão ou entid ade. co m o qual foi realizado o sorteio, pma efetuar a coleta dos resíduos rec ic láveis descartado s regu larmente.
+**§ 1°** Caso não haja concenso, a Comissão para a Coleta Seletiva Solidária realizará soneio, em sessão pública, entre as respectivas associações e cooperativas devidamente habilitadas , que firmarão termo de compromisso com o órgão ou entidade. com o qual foi realizado o sorteio, pma efetuar a coleta dos resíduos recicláveis descartados regu larmente.
 
 **§ 2°** Na hipótese do § 1°, deverão ser sorteadas até quatro associaçôes ou cooperativas, sendo que cada uma realiz,u'á a coleta, nos termos definidos de ste Projeto. por UI11 período consecuti vo de seis meses, quando outra associação ou cooperativa assumirá a responsabilidade, seguida a ordem do sorteio.
 
-**§ 3°** Concluído o prazo de seis meses do tenno de co mpromisso da últ ima asoeiação eooperativa sorteada, um novo processo de habilitação será aberto.
+**§ 3°** Concluído o prazo de seis meses do tenno de compromisso da última asoeiação eooperativa sorteada, um novo processo de habilitação será aberto.
 
-Ar!. 6~ Scrá constiruída uma Comissão para a Co leta Seleti va So li clári~ . no âmbito de cada órgão e entidade da adnúnis tração públ ica cstudual direta e indireta, no prazo de 90 (noventa) dias, a comar da publicação desta Lei.
+Ar!. 6~ Scrá constiruída uma Comissão para a Co leta Seleti va So li clári~ . no âmbito de cada órgão e entidade da adnúnistração pública cstudual direta e indireta, no prazo de 90 (noventa) dias, a comar da publicação desta Lei.
 
-**§ 1°** A Comissão para a Coleta Seleti va Sol idária será composta por. no mín imo. u'ês servidores designados pelos respecti vos titulares de órgão e entidades públicas.
+**§ 1°** A Comissão para a Coleta Seletiva Solidária será composta por. no mínimo. u'ês servidores designados pelos respectivos titulares de órgão e entidades públicas.
 
-§ 2" A Comissão para a Coleta Seletiva Solidária deverá implantar e superv isionar a separação dos resíduos ree icláveis descartados, na fonte geradora. bem como a sua destinação para as associações e cooperativas de caladores de l1lat~ r ia i s recic láveis, conforme dispõe esta matéria .
+§ 2" A Comissão para a Coleta Seletiva Solidária deverá implantar e supervisionar a separação dos resíduos reeicláveis descartados, na fonte geradora. bem como a sua destinação para as associações e cooperativas de caladores de l1lat~ria i s recicláveis, conforme dispõe esta matéria.
 
-Ar!. 7" Os órgãos e entidades da administração pública estadual direta e indireta deverão impl,mU1T, no prazo de 180 (cento e oitenta) dias, a co ntar da publ icaçflo desta matéria, a separação dos resíduos recicláveis descartados. na fonte geradora, desti nando-os para a coleta seletiva solidária, devendo adotar as medidas necessárias ao cum primento do di sposto nesta maméria. ~
+Ar!. 7" Os órgãos e entidades da administração pública estadual direta e indireta deverão impl,mU1T, no prazo de 180 (cento e oitenta) dias, a contar da publicaçflo desta matéria, a separação dos resíduos recicláveis descartados. na fonte geradora, desti nando-os para a coleta seletiva solidária, devendo adotar as medidas necessárias ao cumprimento do disposto nesta maméria. ~
 
 **Parágrafo único.** Deverão ser desenvolvidas ações de publicidade dc uti lidade pública. que assegurem a lisura e igualdade de participação das associações e cooperativas de catadores de materiai s recieláveis no processo de habilitação.
 
 AI'!. 8° Caberá ao Poder Executivo regulamentar c ficalizar a execução da presente Lei.
 
-Ar1. 9 0 Esta Lei entra em vigor na data de sua publicação .
+Ar1. 90 Esta Lei entra em vigor na data de sua publicação.
 
 Ar!. 10. Revogam-se as dispos ições em contrário.
 

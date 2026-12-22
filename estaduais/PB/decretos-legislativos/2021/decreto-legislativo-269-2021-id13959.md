@@ -13,6 +13,8 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 269, de 06 de abril de 2021
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 ASSEMBLEIA LEGISLATIVA ao t~i.i.rnJ 111, 1·/lJ., li!.~
 
 CASA DE EPITÁCIO PESSOA GABINETE DA PRESIDÊNCIA

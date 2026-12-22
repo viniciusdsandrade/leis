@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.043, de 30 de junho de 2006
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 r'UC! i~:' c;n :-;J P!Ã'\10 OFir.fl\(. l~l:,f\ CATA
 
 .. E~: ..... ~/...J o..f \_ ,J?..G...... C;1S<' Cptol rln Govzín~'

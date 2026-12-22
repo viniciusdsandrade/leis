@@ -13,46 +13,72 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 9.314, de 29 de dezembro de 2010
 
-Dispõe sobre 11 proleção das (Tinll~.a~ c adok' cel1lcs consumidores d(l~ s,'rviços oferecidos por elllpresas IfJl'adoras de cOl1lpulodores, poru o acesso c li S O :, IlItcrnet, belll como (ll'ognln1:lS \! jugos de compulador, interligados em rede local ou coneelados 1I rede mundial ele COmplll:ldol'~s Cdú ou tras (ll'Ovid êncins ,
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-o GOVERNAJ)OH DO ESTADO DA PARAíBA: 1';1ço suber '11lC o PodeI' Legisloli vo decreta c eu SUllciotlo :a scguinlc Lei:
+Catalico, para os davidon fins, que ost
 
-Ar(. 1° Esta lei dispõe sobre a proteção dns cri onças c arlolesccllll:~, cOl1 sumidores dos scrvi,:os prestados por elllprc~ilS !ot'ildol'ils de compulador.:!. , parti u acesso e us o da [l1lcnlt:l, assim CUJl10 de programa; e jogos de COllll'l!:.uO(,r, imerligados ell1 rede local ou conecl:!dos :" rede lI111ntli:!1 de cu mputadores,
+502220030 A -204 -La diria 2o Garancia Executiva do Regist : 0:210
 
-Art. T' As empreslls prcslauOIils de se rviços , referidas 110 <ll'l. I o ct~sla Lei. deverão criar e" RWll 1;1' alllalizaclo um CaUaSl1't) dos Il1CJ1ore~ de 18 (u\! zoi!o) :lU':;': que frequ ctum o local, com m s(;guil1lcs dHdos :
+LEI N° 9.314 DE 29 DE DEZEN COvis20100
 
-I - nO!lle do usuário; 11 - registro geral; [I! - cima de tl cscintcnto:
+AUTORIA: DEPUTADA OLENKA MARANHÃO
 
-IV - t'iliação;
+Dispõe sobre a proteção das crianças o adolescentes consumidores dos serviços oferecidos por empresas locadoras computadores, para o acesso e uso à Internet, bem como programas e jogos de computador, interligados em rede local ou conectados à rede mundial de computadores e dá outras providências.
 
-V - cIH!t:rcço :
+O GOVERNADOR DO ESTADO DA PARAÍBA:
 
-Vl - Ielefone;
+Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-Vil - o l!quip,lI11 enlo usadu, bem COlllO os horári os do illício e do término da 'llili zaç~o : V1LL - O ho rário que a cl'innça ou adolescenle frequcllla a escob.
+**Art. 1°** Esta lei dispõe sobre a proteção das crianças e adolescentes, consumidores dos serviços prestados por empresas locadoras de computadores, para o acesso e uso da Internet, assim como de programas e jogos de computador, interligados em rede local ou conectados à rede mundial de computadores.
 
-I'arú grut'o Ítllko. Para fin s de fiscaJiza~:ão, os dudos dos lIsual'.l ,):, Iral"Cos lle~ IC artigo dc\'~rao scr muntiuos no cadaslro pelo prazo m/n imo dto 2 (clois) ano; c poderão s<!r nmarzenudos por llIeio elel rônico. fiC'"ldo proihida S1\" dil' u:gllÇão. selv() por ordem judicial ou expressn ulIlori'l.ação dos pois Oll rcspúns,ívd lega l da criança ou adol esce nle llsudrio dos serv iYIJs.
+**Art. 2º** As empresas prestadoras de serviços, referidas no art. 1° desta Lei, deverão criar e manter atualizado um cadastro dos menores de 18 (dezoito) anos que frequetam o local, com os seguintes dados:
 
-Art. JO É vedadll ltS cmpresas de Illcaçiil1 de coml'ulndorc~ para o acesso C U ~ ll da Inlernet, assi m co mo prognllnlls c jo go~ de cCJrupuludorcs jntcrl iguc!os (;m rcele locu l ou cOlleclndos r. rede l1!undilll de cO lllpulatllln;s:
+I - nome do usuário;
 
-I - pl:rlllil ir Il cn lr",1:1 e permanência. em seu inlerior. de meno r de ! :! (doze) unos s~,m quc c511:ja acompnnhlldo de peio mc nos llm dos p:i is Ou .In rcsp ' I:~úvd 1cgul, nssirll identificados rcspc<.:tivamclllc. alruvés úo reg istro H""(a ) da cria!!;:" on adolescente c documcn lo oficial cOlllproba lório da respoll,,,b ili d"tlc kg,d ;
+II - registro geral;
 
-II - permitir a éllU'nu" ~ pClllluJ1;; llein. tlll seu inle rior, de menores de I ~ tdel,~il O) anus após as 22 (vi nte c dllas) homs.
+III - data de nascimento;
 
-AI"l. tiO Nus cJI\presn:; de locuçlio de compu tadores pura o acc:s.',{) c uso dn 1!Il!';f1 1Cl , ass im comu nos programas t! jogos <.I~ comput adores ln lc rli gaúos Clll rede I ca l e u c0nccluuoS II rede !lllllltii al de cOlllpuladores , sãu pruibiLbs as s"g t:i lll<:s p "fltl (' as :
+IV - filiação;
 
-l- a lililizaçiio por crianças c lIc1ok ,cenlcs de jogos que ·~ n \'o l vil n \ prê miOS cm dinllciro: 1[. u aec'sso de menoreS de 18 (dcwilO) unos a arquivos. j ogos :')11 págin:IS da lnlerncl COlO cO lll.:údo de carál er impróprio. legais 011 ikgai s. l:ll :ll( ' U po m n~.l'IIna. pCl'Ilogralin infnnlil. violência inadequudll para a idade do crian,';' 011 "do k,celll ~. ód io. racis mo c outros idcllis cxlrcmisl(!s, 011 que inci lem condula crilt:i:msn.
+V - endereço;
 
-A.rt. 5u Por;l :.lssegurnr 3 SUlírJ~ (~ ti stgur:m,'u das cdalWus lo: :Jdo.lcsn;ntf..'.!) rOIl!r;, os ri scos ,provOClluoS p~ 1l prálica do fn rncdlllcnlll de s·~u' sei vi\:os . 11, cmprc:\ :'Is de loca~".50 (t~ co mpul adores p~ ru Ü ;1C!!S!)O e u:)", da IlI tcll h:t . (1ssitll como ll $ preg.l :: mas e jogos de computador inlerligados em rede local ou cone.ctac!<!S :: rtele IIllln:!i:d de compuLUdorcs , dcv"rilll toll1a r as sl' gui nlc., medid"s:
+VI - telefone;
 
-I - man ler n i1u\11 ill uçiio do loca l "dcguada de rOm!!. iI não prej udica r 1 :lCl! l l~ :l di.;' vislIul dos l1 suftrios ~ 11 .- possu ir móveis \! O~ cqui prll l1 clll os C'rgôl!olll icos :1d~<jnn :i l) ) ~I ll Ú ;\ pOsll : r~! do;\ lI SUtírios ; 111 - regolar II \' () lu!l1~ dos equipalllenlos ulili,,"dos d" funnu a '.L' ade quar às carncl.:r(slicns peculiares da lludição do menor de J!; (del.O!lo) ::.h,5 ;
+VII - o equipamento usado, bem como os horários do início e do término da atilização;
 
-IV - expor u li sla dos s crvi~os c jogos wl:>eaúos iI disposiç;IO do consll lllidor ' 1\1 loca l \'i sivcl e conter 11\11 br eve rdu to sobre as caru cle rísr icas de c:Hla um \:1..~ l e s , heJll corno li respcc li va dassiíi(:i!\:iio C((triH, em C'onformi c.l:!d c (~Olil li Icg b!.I Ç:~O cspct:íllca \'igcll tf,; e. as normas t.!>.pcdidus pe jos õrgik}::i ~ (J: np ctc ll t,=,s ~
+VIII - o horário que a criança ou adolescente frequenta a escola.
 
-t-fJ/I
+**Parágrafo único.** Para fins de fiscalização, os dados dos usuários tratados neste artigo deverão ser mantidos no cadastro pelo prazo mínimo de 2 (dois) anos e poderão ser amarzenados por meio eletrônico, ficando proibida sua divuigação, salvo por ordem judicial ou expressa autorização dos pais ou responsável legal da criança ou adolescente usuário dos serviços.
 
-v - expor aviso em loca l visíVel infonnallo CJuo; n e",J" 3 (tres) horns de utili z.ação iniJilerruplll dos cquipamcnlo s, deverá correspollder llJl) ilncrvill o ue no mill imo 30 (trinta) minutos.
+**Art. 3°** É vedado às empresas de locação de computadores para o acesso e uso da Internet, assim como programas o jogos de computadores interligados em rede local ou conectados a rede mundial de computadores:
 
-Art. 6" O lIflo cumprimento dos dispos itivos desta Lei slljei l'lrh o ,,,irator às pcnalid .. des prcvi s t ~~ 110 art . 5ó da Lei Felkml n° 1\.07 8, d" II de se l ~ !\I b ro de 1')90. sem prejuiw daquelas prev istas ta mb~. 'll na Lci Federal li " íi.( )69. ele- 13 ele julho de 1990.
+I - permitir a entrada e permanência, em seu interior, de menor de 1? (doze) anos sei que esteja acompanhado de pelo menos um dos pais ou do responsável legal, assim identificados respectivamente, através do registro geral da criança on adolescente e documento oficial comprobatório da responsabilidade legal;
 
-Ar!. 7" Esta Lei "!ltra em vigor nu data de sun [",blic,,,;·:;o .
+Il - permitir a entrada e permanência, em seu interior, de menores de 18 (dezoito) anos após as 22 (vinte e duas) horas.
+
+**Art. 4°** Nas empresas de locação de computadores para o acesso e uso da Internet, assim como nos programas e jogos de computadores interligados em rede local cu conectados à rede mundial de computadores, são proibidas as seguintes príticas:
+
+1- a utilização por crianças e adolescentes de jogos que envolvun prêmios em dinheiro:
+
+Il- o acesso de menores de 18 (dezoito) anos a arquivos, jogos ou páginas da Internet com conteúdo de caráter impróprio, legais ou ilegais, como a pornografia, pomografia infantil, violência inadequada para a idade da criança ou adolescente, ódio, racismo e outros ideais extremistas, ou que incitem conduta criminosa.
+
+**Art. 5º** Para assegurar a saúde e a segurança das crianças e adolescentes contra os riscos provocados pela prática do fornecimento de seus serviços, as empresas de locação de computadores para o acesso e uso da Internet, assim como os programas e jogos de computador interligados em rede local ou conectados à rede mundial de computadores, deverão tomar as seguintes medidas:
+
+1 - manter a iluminação do local adequada de forma a não prejudicar a acuidade visual dos usuários;
+
+Il - possuir móveis e os equipamentos ergônomicos adequados à boa postura dos usuários;
+
+III - regular o volume dos equipamentos utilizados de forma a se adequar às características peculiares da audição do menor de 18 (dezoito) anos;
+
+IV - expor a lista dos serviços e jogos colocados à disposição do consumidor em local visível e conter um breve relato sobre as características de cada um deles, bem como a respectiva classificação etária, em conformidade com a legislação específica vigente e as normas expedidas pelos órgãos competentes;
+
+V - expor aviso em local visível informano que a cada 3 (três) horas de utilização ininterrupta dos equipamentos, deverá corresponder um itervalo de no minimo 30 (trinta) minutos.
+
+**Art. 6º** O não cumprimento dos dispositivos desta Lei sujeitará o intrator às penalidades previstas no nr. 56 da Lei Federal n° 8.078, de 11 de setembro de 1990, sem prejuizo daquelas previstas também nn Lei Federal n" 8.069. de 13 de julho de 1990.
+
+**Art. 7°** Esta Lei entra cn: vigor na data de sua publicação.
+
+PALÁCIO DO GOVERNO DA PARAÍBA, em João Pessoa, 29.... de dezembro. de 2010, 122ª ano da Proclamação da-República e 190" da Independencia.
+
+GOVERNADOR

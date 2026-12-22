@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 6.808, de 01 de dezembro de 1999
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 \* ESTA.DO DA. PA.RA.ÚIA.
 
 LEI N.º 6.808 , DE 01 DE DEZEMBRO DE 1999

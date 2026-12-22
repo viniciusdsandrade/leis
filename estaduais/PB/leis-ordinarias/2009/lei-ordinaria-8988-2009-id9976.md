@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.988, de 11 de dezembro de 2009
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 Certifico, para os devidos fins, qUE.: esta
 
 :.- . . Z12 " .~. I.\_EI foí Pub!jc~da no DOE. neste Data ~c~ PL=1Gi. l=~;':·S.f;

@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 9.641, de 29 de dezembro de 2011
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 Certifico, para os devidos fins, que êsta
 
 LEI foi p:..lblicada no DC)L, N.slaD,c:~L...1L-' dO H \_.LL.Q1K.J&","~\_~.0 GertH1Cla E"ecu~i·".1 de Ftegistro d" IVo:; e Legislação do Casa Civil do Governador

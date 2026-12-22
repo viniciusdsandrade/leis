@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 9.332, de 25 de janeiro de 2011
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 UTADOD .. P.uu.! .... MUMBU:lA. UGIII.\.TIVA C\_ tU EI"Iki\_ P \_
 
 LEI N° 9 • 3320 DE 25 DE JANEIRO DE 2011 AUTÓRIA: PODER EXECUTIVO

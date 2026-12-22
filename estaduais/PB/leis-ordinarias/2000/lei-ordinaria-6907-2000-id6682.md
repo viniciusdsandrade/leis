@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 6.907, de 27 de junho de 2000
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 • ESTADO DA PARAÍBA
 
 LEIN.º 6.907 IDE 27 DE JUNHO DE 2000

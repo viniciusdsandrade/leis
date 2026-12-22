@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 212, de 22 de julho de 2025
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 Certifico, para os devidos fins que esto
 
 LEI COMPLEMENTAR foi publicada nc DOE, Nesta Data <33101 l âOSS ( s ín à \ IM A C t ò ‘z> = > r ESTADO DA PARAÍBA Gerência Executiva de Registro de Atos e Leaislacão da Casa Civil do Governado-

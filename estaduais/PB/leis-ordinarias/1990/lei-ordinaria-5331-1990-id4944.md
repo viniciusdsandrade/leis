@@ -13,28 +13,28 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.331, de 19 de novembro de 1990
 
-'i~'
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-&.
+LEI N.° 5.331 , de 19 de novembro de 19 90
 
-GOV:8RNO DA PARAÍBA '
-
-LEI N. 0 5.331 , de 19 de novembro de 19 90
-
-Modifica dispositiv o da Lei nQ 4.816, de 03 de junho de 1986, e dá outras providênc ias.
+Modifica dispositivo da Lei ne 4.816, de 03 de junho de 1986, e dá outras providências.
 
 O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-Art. lQ - O art. lQ da Lei nº 4.816, de 03 de junho de 1986, com a redação dada pela Lei nQ 5.278, de 29 de junho de 1990 passa a vigorar com a seguinte redação: " Art. lQ - O Policial-M ilitar que conte mais de 30 (trinta) anos de serviço, exceto se ocupante do Último posto da hierarquia da corporaçã o, poderá ser promovido ao posto ou graduação superior, independe ntemente de vagas".
+**Art. 18** - O art. 1º da Lei n° 4.816, de 03 de junho de 1986, com a redação dada pela Lei n° 5.278, de 29 de junho de 1990, passa a vigorar com a seguinte redação:
 
-Art. 2Q - Esta lei entra em vigor na data de sua public~ ção
+"Art. 1º - O Policial-Militar que conte mais de (trinta) anos de serviço, exceto se ocupante do último posto da hierarquia da corporação, poderá ser promovido ao posto ou graduação superior, independentemente de vagas".
 
-Art. 3Q - Revogam-s e as disposiçõ es em contrário .
+**Art. 2º** - Esta lei entra em vigor na data de sua publica ção .
 
-PALÃCIO DO GOVERNO DO ESTADO DA PARA!BA, em João Pessoa, 19 de novembro de 1990; 102Q da Proclamaç ão da República .
+**Art. 3º** - Revogam-se as disposições em contrário.
 
-J- \_, •, (/? rl TARC!SIO DE MIRANDA BURITYU GOVERNADOR
+PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 19 de novembro de 1990; 1028 da Proclamação da República.
 
-Jovani Paulo Neto Secretário da Administr ação
+FARTATO DE MIRANDA BORTY T
 
-----·-·-- ·~ --·~------- PVIUCA UO NO D. OFICIAL DESTA DATA r..\_11\_q\_1\_\_\_\_\_!!\_f i9L CiNUINETE C1 v!L DO VER.NAI>Ca
+GOVERNADOR
+
+Jovani Paulo Neto Secretário da Administração PUBLICADO NO D. OFICIAL
+
+DESTA DATA Boa 20/.. /||1990 GARINETE CIVIL DO COVERNADOR

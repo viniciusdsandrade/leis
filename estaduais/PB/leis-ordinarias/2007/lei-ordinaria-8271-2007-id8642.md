@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.271, de 06 de julho de 2007
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 · ,\_\_ , para os devidos íir.s." ... ; .12 '::1 foi publicada no DOE , nesta Data O::r O::r S erência e ecutiva de Registro de Atos :: ~ NI.sla~o da Casa Civil de Governador
 
 ESTADO DA PARAíBA

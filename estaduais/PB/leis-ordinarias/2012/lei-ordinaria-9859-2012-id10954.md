@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 9.859, de 13 de julho de 2012
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 Ce~tj fjco •. para os devidos fin s, que r.~:" L EI fOI public;.< c!8 no De."" . No sln D~ :.-" ,..13 . /'...0 .1:..... ",)Q'l.? --.L00..9.. -~.~t2\\_.~d: Gerên C iil (! XO ClJU I/I) d ~ ~~e~l i st ro ri ('~ .'\ I;.;· L I: ~ Loglstacão da Cas;J Civil do Governador
 
 ESTADO DA PARAIBA ASSEMBLÉIA LEGISLATIVA Casa de Epitacio Pessoa

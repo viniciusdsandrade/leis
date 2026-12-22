@@ -13,24 +13,32 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 9.231, de 21 de setembro de 2010
 
-LEI N' 9.231 , DE 21 DE SETEMllRO DE 2010 AUTORIA: DEPUTADO ASSIS QUINTANS
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Proíbe :1 realização de eventos musicais e comcrdalização de bebidas alcoólicas no âmbito das Escolas Públicas Estaduais, c dá outras providências.
+LEI foi publicada no DOE. nesta Dea 22 112 Lucia Gerência Executiva de Registro de Aios s Legislação da Casa Civil do Governade:
 
-O GOVERNADOR DO ESTADO DA PARAÍBA :
+LEI N° 9.231 1 DE 21 DE SETEMBRO DE 2010
 
-Faço saber que o Poder Legislati"o deCI'cta e cu sanciono ti seguinte Lei:
+AUTORIA: DEPUTADO ASSIS QUINTANS
 
-ArL 1" Fica proibid a a reali z:.I\·ào de eventos nlUsicais de natureza privada \las Escolas Públicas Estaduais. bem eomo a comerc ialização de bebidas aleoól icas em sua s dependência s.
+Proíbe a realização de eventos musicais e comercialização de bebidas alcoólicas i âmbito das Escolas Públicas Estaduais, e c outras providências.
 
-Ar!. 2° A pro ibição eswbclccida \l O artigo anterior n;io compreenderá os eventos rea li zados pela comunidade escolar. visando a arrccadação de recursos des tinados às atividades escolares.
+O GOVERNADOR DO ESTADO DA PARAÍBA:
 
-**Art. 3°** A rea lização de eventos pe la comun idade escolar fica condicionada li aprovação prc!vi a do Conselho de Educação da respecti va unidade esco lar, a quem compete. ainda. examinar e deliberar sobre a prestação de co ntas dos recursos arrecadados.
+Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-ArL 4° E sta Lei entra em vigor lia data de sua publicação.
+**Art. 1°** Fica proibida a realização de eventos musicais de natureza privada nas Escolas Públicas Estaduais, bem como a comercialização de bebidas alcoólicas em suas dependências.
 
-Art. 5' Revogam-se as disposições em con trário .
+**Art. 2°** A proibição estabelecida no artigo anterior não compreenderá os eventos realizados pela comunidade escolar, visando a arrecadação de recursos destinados às atividades escolares.
 
-PALÁCIO DO GOVERNO DO ESTADO UA PARAÍBA. em João Pessoa. 21 de se tembro. de 2010; 122 0 da I'roclallJação da República.
+**Art. 3°** A realização de eventos pela comunidade escolar fica condicionada a aprovação prévia do Conselho de Educação da respectiva unidade escolar, a quem compete, ainda, examinar e deliberar sobre a prestação de contas dos recursos arrecadados.
 
-0.#/"---...\_; LUIZ SILVIO RAMALHO JÚNIOR Goveruudur em exercício
+**Art. 4°** Esta Lei entra em vigor na data de sua publicação.
+
+**Art. 5°** Revogam-se as disposições em contrário.
+
+PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 21 de setembro, de 2010; 122° da Proclamação da República.
+
+LUIZ SILVIO RAMALHO JÚNIOR
+
+Governador em exercício

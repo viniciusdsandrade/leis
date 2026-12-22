@@ -13,26 +13,28 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.720, de 06 de dezembro de 2008
 
-I . " .. ,. \_I" • ."' :.I I IIC .... . p8ra o:, devlcfüs il llf ~ IJ f:... ~.:.,'r'
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-C: n o e .. D-' ::1 fOI l'ub!lc",lil r,o Dí t: \_~C?J t.") - . \ ",,,. ,a 'H" . '." :-\( .~nCld .... tiv Cf:' Rp çHs trü f ! fi l'. . k,-' i I •. -;:. .••• :-; C~ .~ C'VIl (~ ('I GC'.·I.~"" f-4
+tentifico, para os devidos fins. que esta El foi publicada no DOE, nesta Data 07 1210
+
+Gerencia Exe Cutiva de Registro de Atos e a Casa Civil do Governador
 
 ESTADO DA PARAÍBA
 
-LEI N° O . 7?O ,DE ()6 Df<: DE ZEMBRO DE 2008
+LEI N° 8.720 , DE 06 DE DEZEMBRO DE 2008
 
-Dellolllina a Escola Estadual DI". Gustavo Fernandes ele Lima Sobrinho, localizada no município de Mamanguape, neste Estado .
+Denomina a Escola Estadual Dr. Gustavo Fernandes de Lima Sobrinho, localizada no município de Mamanguape, neste Estado.
 
-O GOVERNADOR DO ESTADO DA PARAjI3A:
+O GOVERNADOR DO ESTADO DA PARAÍBA:
 
-Faço sabe r que o Poder Legi s lat ivo decreta c cu sa nci ono a segui nte Lei:
+Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-AI"t. I" Fica dcnominada a Esco la DI'. Gustavo rcrnandcs de Lima Sobrinho, loca li zada no Illunicípio de Malll<1 nguapc, nestc 1··:sUlclo .
+**Art. 1°** Fica denominada a Escola Dr. Gustavo Fernandes de Lima Sobrinho, localizada no município de Mamanguape, neste Estado.
 
-ArL2" Lsta Lci entra e m vigo r na data de sua publica ção .
+**Art. 2°** Esta Lei entra em vigor na data de sua publicação.
 
-PALÁCIO DO GOVERNO DO ESTADO DA
+PALÁCIO DO GOVERNO DO ESTADO DA PARAIBA, em João Pessoa, 06- de dezembro de 2008; 120° da Proclamação da República.
 
-PARAIBA, e m João Pessoa, 06 · de dezembro cl c 2008; 120 cid Pro clamaçào ela República .
+J(11
 
-J / -j .~ L CÁSSI() CUN - A Governador
+ÁSSTO CUNHA LIMA Governador

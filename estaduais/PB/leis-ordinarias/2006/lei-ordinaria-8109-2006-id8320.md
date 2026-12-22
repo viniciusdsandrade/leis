@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.109, de 11 de dezembro de 2006
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 'PUBLICADO NO OIÀRIO OFICIAL NESTA DATA lk....\_/A.t.Gov EM:.. C&sa Ci vil do . . ../.'d.nL\· efn~ A
 
 ESTADO DA PARAÍBA

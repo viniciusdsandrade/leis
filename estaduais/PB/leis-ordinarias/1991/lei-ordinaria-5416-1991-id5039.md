@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.416, de 08 de julho de 1991
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 ll GOVERNO DA PARAÍBA
 
 LEI N. 0 5.416 , de 08 de julho de 1991

@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 7.833, de 27 de outubro de 2005
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 .. U6LICADO NO DIÁRIO OFICIAL \_C)~ESTADATA J1.fil.1 o 10 /~ :.:.e "::rr: Çt\llL DO GOVERNA~~
 
 LEI Nº 7. 833

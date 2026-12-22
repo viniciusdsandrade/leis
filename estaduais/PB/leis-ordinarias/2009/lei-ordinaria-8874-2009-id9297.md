@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.874, de 18 de agosto de 2009
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 Certifico , para os devidos fins, que e~ LE foi publicada no DOE, nesta Daté O 0:[ \_\_ r ~l~
 
 ESTADO DA PARAiBA Gerência Executiva de Registro de AIos ASSEMBLÉIA LEGISLATIVA LC'olslacêodi.l Casa Civil do Governador Casa de Epitácio Pessoa

@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 7.722, de 27 de abril de 2005
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 - PUBLICADO NO DIARIO OFlCl?•1 NEST;\ DATA .... Em,~1--Á.\_\_ i..tl.1\_- no GOVC"'~'"'':.. " GABINETE C!Vi!. ~~"~•V•'
 
 ESTADO DA PARAÍBA ASSEMBLÉIA LEGISLATIVA Casa de Epitácio Pessoa

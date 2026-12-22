@@ -13,30 +13,26 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.220, de 17 de janeiro de 1990
 
-,~,·
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-> '
+LEI N.° 5.220 , de 17 de janeiro de 1990
 
-GOVERNO DA PARAÍ BA
+Reconhece de Utilidade Pública a Fundação de Saúde e Ação Social "Hercília Loureiro" - FUSHEL, e dá outras providências.
 
-LEI N, 0 s. 220 , de 17 de janeiro de 1990
+O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-Reconh ece de Utilida de Públic a a Fundaç ão de Saúde e Ação Social "Hercí lia Lourei ro" - FUSHEL , e dá outras provid ências .
+**Art. 1º** - Fica reconhecida de Utilidade Pública a Fundação de Saúde e Ação Social "Hercília Loureiro" - FUSHEL, com sede no Município de Emas-Pb.
 
-O GOVERNADOR DO ESTAD O DA PARAÍ BA: Faço saber que o Poder Legislat ivo decreta e eu sanciono a seguinte Lei:
+**Art. 2º** - Esta Lei entrará em vigor na data da sua publicação, revogadas disposições em contrário.
 
-Art. lQ - Fica reconh ecida de Utilida de Públic a a Funda- Mu- ção de Saúde e Ação Social "Hercí lia Lourei ro" - FUSHEL , com sede no nicípio de Emas-P b.
+PALÁCIO DO •GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, de janeiro de 1990; 1029 da Proclamação da República.
 
-**Art. 20** - Esta Lei entrar á em vigor na data da sua publicação, revoga das as dispos ições em contrá rio.
+TARCÍSIO DE MIRANDA BURITY GOVERNADOR
 
-PALÃCIO DO GOVERNO DO ESTADO DA PARA!B A, em João Pessoa ,
+José Morais de Souto Secretário da Justiça
 
-17 de janeiro de 1990: 1020 da Proclam ação da Repúbl ica.
+/nvs PUBLICADO NO D. OFICIAL
 
-\_r... -{ ~ /ll---! r- TARcts ro DE MIRANDA BURITY GOVERNADOR
+DESTA DATA
 
-José Morais de Souto Secret ário da Justiç a
-
-/nvs
-
-l'VIUCAOO NO D. OFICIAL DESTA DATA &a\_j2 \_\_; qJ \_/ I9\_JO CAJllNETE CIVIL DO GOVcRNADOR
+10/ 1990 GABINETE CIVIL DO GOVARNADOR

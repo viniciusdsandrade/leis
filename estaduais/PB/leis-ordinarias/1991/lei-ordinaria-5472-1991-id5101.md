@@ -13,22 +13,26 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.472, de 07 de outubro de 1991
 
-GOVÊ RNO DA PARAIBÀ.
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI N. 0 5. 4 72 , de 07 de outub ro de 1991
+LEI N.° 5.472 , de 07 de outubro de 1991
 
-Recon hece de Utilid ade Públic a a Central Paraib ana de Assoc iações comun i- tária e Benef icente - CEPAB, no Município de João Pesso a-Pb.
+Reconhece de Utilidade Pública a Central Paraibana de Associações Comunitária e Beneficente - CEPAB, no Município de João Pessoa-Pb.
 
-O GOVE RNAD OR DO ESTAD O DA PARAÍ BA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
+O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o •Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 19** - Fica reconh ecida de Utilid ade Públic a a Cen tral Paraib ana de Assoc iações Comu nitária e Benef icente - CEPAB , com sede e foro na Cidade de João Pesso a-Pb.
+**Art. 1º** - Fica reconhecida de Utilidade Pública a Cen tral Paraibana de Associações Comunitária e Beneficente - CEPAB, com sede e foro na Cidade de João Pessoa-pb.
 
-**Art. 29** - Esta Lei entrar á em vigor na data de sua public ação, revoga das as dispo sições em contr ário.
+**Art. 2º** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário.
 
-PALÃCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa,07 de outub ro de 1991; 1039 da Procla mação da Repúb lica.
+PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 07 de outubro de 1991; 1038 da Proclamação da República.
 
-Inaldo Rocha Leitão Secre tário da Cidad ania e Justiç a
+RONALDO COTE
 
-CAE/n vs
+GOVERNADOR
 
-- • - j .:.\_~ 1 .i ... i ~'.) \_!lf\_ .
+Inaldo Rocha Leitão Secretário da Cidadania e Justiça
+
+CAE/nvs
+
+08 10 amarer roche

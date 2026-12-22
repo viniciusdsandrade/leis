@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.534, de 07 de maio de 2008
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 r. GerGncía Executtva de Registro dI?! )\Ios e , L('g;s!~r~~rI3 CasaCMldoGovemador ESTADO DA PARAIBA
 
 , DE 07 DE DE 2008 8.S34 MAIO

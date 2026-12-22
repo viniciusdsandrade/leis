@@ -13,26 +13,32 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.534, de 07 de janeiro de 1992
 
-GOVÊRN O DA PARAIBA
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI N. 0 5.534 , de 07 de janeiro de 19 92
+LEI N.° 5.534 , de 07 de janeiro de 1992
 
-Vincula a companh ia de processa mento de dados da Paraíba à Secreta ria do Planejamento , e dá outras providê ncias.
+Vincula a companhia de processamento de dados da Paraíba à Secretaria do Planojamento, e dá outras providências.
 
-O GOVERN ADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e cu sanciono a seguinte Lei:
+O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-Art. lo - A Companh ia de Processa mento de Dados da Pa raíba - CODATA, órgão da Secreta ria da Adminis tracão, fica vinculad a à Secreta ria do Planejam ento.
+**Art. 1º** - A Companhia de Processamento de Dados da Pa raíba - CODATA, órgão da Secretaria da Administração, fica vinculada à Secretaria do Planejamento.
 
-**Art. 20** - Ficam transfer idos para Supervis ão da Secre taria do Planejam ento o pessoal , patrimô nio e dotacôes orcamen tárias do órgão de que trata o artigo precede nte.
+**Art. 2º** - Ficam transferidos para Supervisão da Secre taria do Planejamento o pessoal, patrimônio e dotações orçamentárias do órgão de que trata o artigo precedente.
 
-**Art. 30** - Esta Lei entra em vigor na data de sua publicacão .
+**Art. 3º** - Esta Lei entra em vigor na data de sua publicação.
 
-**Art. 40** - Revogam -se as disposic ões em contrár io.
+**Art. 4º** - Revogam-se as disposições em contrário.
 
-PALÃCIO DO GOVERNO DO ESTADO DA PARA!BA, em João Pessoa, 07 de janeiro de 1992;104 0 da Proclam acão da Repúbli ca.
+PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 07 de janeiro de 1992;1049 da Proclamação da República.
 
-CAE/nvs
+RONALDO CUNH
 
-'····--~,.-- .~~.
+Aternando Rodrigues catão 'Secretário do Planęjamento
 
-í . ' · .. .. . ; .·'>L
+CAE/nvs Solon Henriques de Sá e Benevidas Setretário dal Administração
+
+..:Al
+
+08 O1 42
+
+.ÜR

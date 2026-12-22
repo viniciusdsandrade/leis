@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 9.533, de 30 de novembro de 2011
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 Certifico, párê os devirtos lins, Que esta
 
 LEI foi publicada no DOE., 0')\_/"' .1 ~1r~11 NestaC~~1~~~~;~'- ".t;(,~~~M'~ Gerência Executiva de ReQ!Siro do Atos ~ legislaçAo da Casa Civil do Governador

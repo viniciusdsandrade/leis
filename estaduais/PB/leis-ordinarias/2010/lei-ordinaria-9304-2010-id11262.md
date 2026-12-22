@@ -13,18 +13,28 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 9.304, de 29 de dezembro de 2010
 
-LEI N D 9.304 DE , DE 29 DEZEMBRO DE 2010 AUTORlA:DEPUTADO RANIERY PAULINO
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Dispõe sobre a instituição da Semana Estadual da Bíblia c dá outras providências.
+Certilino, par os devidos fins, que esta Li fo patricada no D0E, tema Ocla 12 12010
 
-o GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o. Poder Legislativo decreta e eu sanciono a seguinte Lri:
+LEI N° 9.304 , DE 29 DE DEZEMBRO DE 2010
 
-Art. 1D Fica Instituída a Semana Estadual da Bíblia a ser comem orada preferencialmente no mês de Dezembro.
+AUTORIA: DEPUTADO RANIERY PAULINO
 
-**Art. 2°** O Poder Público poderá apoiar eventos e cOIlLribuir com a difusão da leitura da Bíblia.
+Dispõe sobre a instituição da Semana Estadual da Bíblia e dá outras providências.
 
-Ar!. 3° Esta Lei entra em vigor na data de sua publicação.
+O GOVERNADOR DO ESTADO DA PARAÍBA:
 
-Ar!. 4° Revogam-se as disposições em contrário.
+Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA. em João Pessoa. 29 de deze mbro , de 2010; 122° da Proclamação da Repúbliç;··a .---..
+**Art. 1º** Fica Instituída a Semana Estadual da Bíblia a ser comemorada preferencialmente no mês de Dezembro.
+
+**Art. 2º** O Poder Público poderá apoiar eventos e contribuir com a difusão da leitura da Bíblia.
+
+**Art. 3°** Esta Lei entra em vigor na data de sua publicação.
+
+**Art. 4°** Revogam-se as disposições em contrário.
+
+PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 29 de dezembro, de 2010; 122° da Proclamação da República
+
+Governador

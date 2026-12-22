@@ -13,26 +13,24 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.858, de 07 de janeiro de 1994
 
-GOV ÊRN O DA PARAÍBA
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI N.0 5 .858 , de 07 de janei ro de 19 94
+LEI N.° 5.858 , de 07 de janeiro de 19:94
 
-Reco nhec e de Util idad e Púb lica a Asso - ciaç ão Com unitá ria dos Trab alha dore s Ru rais de Enge nho Novo - ACTREN.
+Reconhece de Utilidade Pública a Associação Comunitária dos Trabalhadores Ru rais de Engenho Novo - ACTREN.
 
-O GOV ERN ADO R DO ESTA DO DA PARAÍBA: Faço saber que o Pode r Leg islat ivo decreta e eu sanc10no a seguinte Lei :
+O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 10** - Fica reco nhec ida de utili dad e púb lica , a Asso ciaç ão Com unitá ria dos Trab alha dore s Rura is de Enge nho Novo , com sede e foro na cida de de são Migu el de Taip ú-PB .
+**Art. 1º** - Fica reconhecida de utilidade pública, a Associação Comunitária dos Trabalhadores Rurais de Engenho Novo, com sede e foro na cidade de São Miguel de Taipú-PB.
 
-**Art. 20** - Esta Lei entr ará em vigo r na data de sua p~ blic ação .
+**Art. 2º** - Esta Lei entrará em vigor na data de sua pu blicação.
 
-**Art. 30** - Revo gam- se as disp osiç ões em con trár io.
+**Art. 3º** - Revogam-se as disposições em contrário.
 
-PALÃCIO DO GOVERNO DO ESTADO DA PARAIBA, em João Pessoa, 07 de janei ro de 1994 ; 1060 da Proc lama ção da Rep úbli ca.
+PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 07 de janeiro de 1994; 106º da Proclamação da República.
 
-~;.;;;DE tJt.~-?---r~ GOVERNADOR EM
+CÍCERO DE TI GOVERNADOR EM EXERCICIO
 
-Carl os Marq ues Dung a Secr etár io da Just iça, Cida dani a e Meio Amb iente
+Carlos Marques Dunga Secretário da Justiça, Cidadania e Meio Ambiente
 
-CAE /nvs
-
-f.;:1\_0~ ol .· ";;~4 \_\_,..\_.an\_,r\_"'·-l;.:\_·'\_''l~~~.c,AOOll,
+CAE/nvs MEDICADO 3 : TAL E. 08 :594

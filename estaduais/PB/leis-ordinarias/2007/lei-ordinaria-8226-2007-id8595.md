@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.226, de 24 de maio de 2007
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 cerm;. . jJara os devidos \tns, q;\_:e e:sta
 
 LEI foi publicada no DQE, nesta Data .tJ. 51 o I;'[ JJwl:: ~ "Jerência Executiva de Re;stroeAtOSe ' , 11 ,st<'lcão da Casa Civil do Governador

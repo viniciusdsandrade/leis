@@ -13,20 +13,28 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 9.158, de 10 de junho de 2010
 
-Cerl.H".:o, para o s dc vid o$ fins , que üstn U' I foi pUbli91da no DOE . nesta Data .![>\_(j~ l fi}i(/ , .' ,. . L.x" d./. ..J,M~'" :;-\_. \_ 1;""-,,\ .
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-~p.rênci(=l Exer:utéva de Registro na f..t0S F- I N· ,~'~ .... 1.r~ r1~ Cas~ (':ivil rio G rwerr.;:ut •."\,
+Certifico, para os devidos fins, que esta Le foi publicada no DOE, nesta Data 11106 12010
 
-LEI N° 9.158 , DE 10 DE JUNHO DE 2010 A UTORIA: PODER EXECUTIVO
+cerência Executiva de Registro de Alos + ¡ aniciar te da Casa Civil do Governado
 
-Denomina de Tenente Coronel PM Aldair de Souza Albuquerque, a Unidade Operacional (UOp), 6· Batalhão de Polícia Militar, sediado na cidade de Cajazciras, neste Estado e dá outras providências.
+LEI N° 9.158 , DE 10 DE JUNHO DE 2010
+
+AUTORIA: PODER EXECUTIVO
+
+Denomina de Tenente Coronel PM
+
+Aldair de Souza Albuquerque, 6° Unidade Operacional (UOp), Batalhão de Polícia Militar, sediado na cidade de Cajazeiras, neste Estado e dá outras providências.
 
 O GOVERNADOR DO ESTADO DA PARAÍBA:
 
-Faço saber que o Podcr Legislati vo dccreta e eu sanciono li seguinte Lei:
+Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 10** Fica denominado de Tenente Coronel PM Alelair de Souza Albuquerque, a Un idade Operacional (UOp), 60 Batalhão de Po lícia Militar, sediado na cidade de Caj azeiras, nes te Estado.
+**Art. 1°** Fica denominado de Tenente Coronel PM Aldair de Souza Albuquerque, a Unidade Operacional (UOp), 6° Batalhão de Polícia Militar, sediado na cidade de Cajazeiras, neste Estado.
 
-Ar!. 2° Esta Lei entra em vigor na data de sua publicação .
+**Art. 2°** Esta Lei entra em vigor na data de sua publicação.
 
-PALÁCIO DO GOVER.!'lO DO ESTADO DA PARAÍBA , em João Pessoa, 10 de junho . de 20 LO: 1220 da Proclamação da RepLÍblica,
+PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 10 de junho • de 2010: 122° da Proclamação da República.
+
+Governador

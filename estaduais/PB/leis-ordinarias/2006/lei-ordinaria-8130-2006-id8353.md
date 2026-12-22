@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.130, de 26 de dezembro de 2006
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 PUBliCADO NO OIARIO OfiCIAL NEST~ DATAG EM:.:J.1\_, /Z . g .. Caaa Civil do Governador
 
 LEI N" e .1ao ,DE 26 DE DEZEMBRO DE2006

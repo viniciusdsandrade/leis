@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 6.435, de 20 de fevereiro de 1997
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 \* ESTADO DA PARÚBA ASSEMBLÉIA LEGISLATIVA Casa tk Epltáclo Pasoa
 
 LEI Nº 6.435197 DE 20 DE FEVEREIRO DE 1997.

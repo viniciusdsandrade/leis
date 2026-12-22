@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.330, de 05 de outubro de 2007
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 LEI N° 8.330 ,DE 05 DE OUTUBRO DE 2007
 
 Reconhece de Utilidade Pública Estadual a Associação de Assistência Social "Maria José da Silva Bispo", localizada na cidade de Matacara, neste Estado, e dá outras providências.

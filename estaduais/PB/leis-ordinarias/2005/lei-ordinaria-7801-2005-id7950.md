@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 7.801, de 13 de setembro de 2005
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 para os devidos fim>, q...;;; ...:-..' -· Cc: e0 • ,.. ta Data
 
 LEI foi publicada ~x: Õ \_j lt 1 rPI l ~mO\.. -~· . ·va de Registro de Atos e Gerência Execu~ Civil do Governador Legislação da

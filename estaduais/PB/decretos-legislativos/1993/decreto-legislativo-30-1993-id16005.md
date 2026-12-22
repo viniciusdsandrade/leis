@@ -13,6 +13,8 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 30, de 19 de maio de 1993
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 ESTADQ DA PARAÍBA ASSEMBLÉIA LEGISLATIVA 'ASA DE EP1TA'C10 PESSOA
 
 DECRETO LEGISLATIVO NO 30/93

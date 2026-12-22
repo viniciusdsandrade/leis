@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.111, de 11 de dezembro de 2006
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 :Ai "'0"' pUBLICADO NO OIARIO OFlCIAL
 
 .,·.\_: . , . . ·o ~:. -- ~ . NESTA DATA Ji. ). Jz.../\_.QQ\_ EM:...• ....... - .\_ - , - C&sa Ci vil do Governador

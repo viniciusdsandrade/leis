@@ -13,24 +13,40 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 9.631, de 27 de dezembro de 2011
 
-Certifiro, para os oevloos (InS, Qt;e esta
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI foi publicada no DOE. Nasla Dal~. ::lg I fJ,.. ! :}.al!' ( / I r /~ . ' -Ol(.\ ,MA! ',1 (7) '::., 0, Gerôn c is Executiva de Regi stro de A ios .: laglslaçAo da CllSR Civil do Govern ador
+Certifico, para os devidos fins, que esta
 
-ESTADO DA PARAfsA
+LEI foi publicada no DOE, Nasta Data, 281/2 12011
 
-LE r N" 9.631 , DE 27 DE DEZF.:M.BRO DE 2011 AUTORrA: DEPUTADO ANÍSIO MAIA
+Gerência Executiva de Registro de Alos e Legislação da Casa Civil do Governador
 
-Considera do Bloeo Muriçoc;lS d( Miramar, Patrimônio Cultural e Imaterin do Estado da Paraíba.
+ESTADO DA PARAÍBA
 
-o GOVERNADOR DO ESTADO DA PARAÍBA :
+LEI N° 9.631 ,DE 27 DE DEZEMBRO DE 2011
 
-Faço saber que o Poder Legislativo decreta e eu sanciono li seguinte Lei:
+AUTORIA: DEPUTADO ANÍSIO MAIA
 
-**Art. 1°** O Bloco Muriçocas do Miramar, passa a ser considerado Patrimônio Cull1Jral e Imaterial do Estado da Paraíba.
+Considera do Bloco Muriçocas de Miramar, Patrimônio Cultural e Imateria do Estado da Paraíba.
 
-Al't. 2° Esta Lei entra em vigor na data de sua publicação.
+O GOVERNADOR DO ESTADO DA PARAÍBA:
 
-PALÁcro DO GOVERNO DO ESTADO DA PARAíBA. em João Pessoa, 27 de d e7.embro , de 2011: 123° da Proclamação da República.
+Faço saber que o Poder Legislativo decreta e eu
 
-n \, / \ i ~ C \..fl-.. '",);-,,/ (, (j ,/ I /\_ ~ .I r.:i.....~."-..--.. \_ ./ · Ij RICARDO VrEIRA COUTINHO Governador
+sanciono a seguinte Lei:
+
+**Art. 1º** O Bloco Muriçocas do Miramar, passa a ser
+
+considerado Patrimônio Cultural e Imaterial do Estado da Paraíba.
+
+**Art. 2°** Esta Lei entra em vigor na data de sua
+
+publicação.
+
+PALÁCIO DO GOVERNO DO ESTADO DA
+
+PARAÍBA, em João Pessoa, 27 de dezembro , de 2011: 123° da Proclamação da República.
+
+RICARDO VIEIRA COUTINHO
+
+Governador

@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 9.804, de 14 de junho de 2012
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 Certifico, para os devidos fins, quo esta
 
 LEI foi publicada no DOE, ~,,-,-,~...L.@~ .-r r,...'\_r ~=I::«"--:F"~~-'- V1 !2-...\_\? 0\ Gor~n ta ExeCJ, : Uv.'l d~ nl:\.li~~((I ·., ·: ".1') 5 9 Lo{)isIO~i) dôl CasiJ Civil ÚO ü C"':.. . .10r,o r

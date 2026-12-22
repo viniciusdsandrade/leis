@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 7.672, de 13 de outubro de 2004
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 PUBLICADO NO DIÁRIO OFICIAL NESTA DATA Em.M1-1a ,.\_di\_. GABINETE CIVIL DO GOVERNADOR
 
 LEI Nº 1. 672 ' DE 13 DE OUTUBRO DE2004

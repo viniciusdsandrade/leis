@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.492, de 11 de março de 2008
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 &li . \* C-:.r...- 0':C~ I pE:ra Os L:
 
 '"b.'''''''!!OE, -~ ttt L"' ~' l . d"v'I...."os i ,I':n ~

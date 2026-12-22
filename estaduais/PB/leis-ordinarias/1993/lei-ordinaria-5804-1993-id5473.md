@@ -13,22 +13,24 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.804, de 18 de outubro de 1993
 
-il GOVERN O DA PAl"\AlBA
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
+il GOVERNO DA PAl"\AlBA
 
 LEIN. 0 5.804 , de 18 de outubro de 19 93
 
-Reconhe ce de Utilidad e Pública a Associação Comunit ária dos Morador es de As sunção - PIO Salvado r de Maria.
+Reconhece de Utilidade Pública a Associação Comunitária dos Moradores de As sunção - PIO Salvador de Maria.
 
-O GOVEl~NADOR DO ESTADO DA PARAÍB A: Fa<,~o saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
+O GOVEl~NADOR DO ESTADO DA PARAÍBA: Fa<,~o saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-Art. lO - Fica reconhe cida de utilidad e pública a Associaç ão dos Morador es de Assunção - PIO Salvado r de Maria - com sede e fôro no Distrito d"e Assunção no Municíp io de Juazeiri nho, neste Estado.
+Art. lO - Fica reconhecida de utilidade pública a Associação dos Moradores de Assunção - PIO Salvador de Maria - com sede e fôro no Distrito d"e Assunção no Município de Juazeirinho, neste Estado.
 
-**Art. 20** - Esta Lei entrará em vigor na data de sua publicaç ão.
+**Art. 20** - Esta Lei entrará em vigor na data de sua publicação.
 
-**Art. 30** - Revogam -se as disposiç ões em contrár io.
+**Art. 30** - Revogam-se as disposições em contrário.
 
-PALÃCIO DO GOVERNO DO ESTADO DA PARA!BA, em João Pessoa, 18 de outubro de 1993; 1050 da Proclam ação da Repúbli ca.
+PALÃCIO DO GOVERNO DO ESTADO DA PARA!BA, em João Pessoa, 18 de outubro de 1993; 1050 da Proclamação da República.
 
-Carlos Marques Dunga Secretá rio da Justiça , Cidadan ia e Meio Ambient e
+Carlos Marques Dunga Secretário da Justiça, Cidadania e Meio Ambiente
 
 CAE/nvs

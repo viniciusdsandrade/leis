@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 9.864, de 13 de julho de 2012
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 Cc, rti fh), p~rn os devidos fin ~ . qU8 rS\<I LE t j -0 i pu ~.:dl c ada n (~ D(:" ' . tJ~o,. De.t ·, . .J.: lLQ. 1 ... J .Q.1:l \_\_ CLXpQd)..~V,· CZL.?:çi. Gerência Exac uliva de r-( ~ ~Is t ro !J~ 1\1-.1 •• u Lo\)ielaçl!l o da Casa Civil do Govorno dQr
 
 ESTADO DA PARAfBA ASSEMBLÉIA LEGISLATIVA Casa de Epitécio Pessoa

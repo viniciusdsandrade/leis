@@ -13,24 +13,26 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.612, de 30 de junho de 1992
 
-GOVÊRN O DA PARAIBA
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI N. 0 5.612 , de 30 de junho de 19 92
+LEI N.° 5.612 , de 30 de junho de 19 92
 
-Reconhe ce de Utilidad e Pública a Sociedade Comunit ária de Habitaçã o Popular de Cajá, e dá outras providê ncias.
+Reconhece de Utilidade Pública a sociedade Comunitária de Habitação Popular de Cajá, e dá outras providências.
 
-O GOVERN ADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
+O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-Art. lQ - Fica reconhe cida de Utilidad e Pública a Sociedade Comunit ária de Habitaçã o Popular de Cajá, daquele Municíp io, neste Estado.
+**Art. 1º** - Fica reconhecida de Utilidade Pública a Sociedade Comunitária de Habitação Popular de Cajá, daquele Município, neste Estado.
 
-Art. 2Q - Esta Lei entrará em vigor na data de sua pu blicação , revogada s as disposiç ões em contrár io.
+**Art. 2º** - Esta Lei entrará em vigor na data de sua pu blicação, revogadas as disposições em contrário.
 
-PALÃCIO DO GOVERNO DO ESTADO DA PARA!BA, em João Pessoa, 30 de junho de 1992; 104Q da Proclama ção da Repúbli ca.
+PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 30 de junho de 1992; 104º da Proclamação da República.
 
-RONª~, GOVERNADOR
+RONALDO CUNHA LIMA GOVERNADOR
 
-Inaldo Rocha Leitão Secretá rio da Justiça , Cidadan ia e Meio Ambient e
+Inaldo Rocha Leitão Secretário da Justiça, Cidadania e Meio Ambiente
 
-CAE/nvs
+CAE/nvs ALICADO NO D. OFICIAL
 
-ll lK IC A D ó N O D . O'PTClAL DESTA DATA . . t ll 1 4 J f 1 t' % 7- -1
+DESTA DATA 5761 r
+
+MINETE CIVIL DO GOYERNADOR

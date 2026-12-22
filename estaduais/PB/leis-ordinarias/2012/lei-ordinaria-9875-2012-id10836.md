@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 9.875, de 24 de agosto de 2012
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 Certifico, para os devidos fins, que p.~t~
 
 LEI foi publicada nc. D C" , C)C g Ne.'a DCa,,~ J '-f---,.:J/;J- 5J- ;:::--;---,""-".,xJ 7q. ç.,'G\ ~ C-,,\ Ger,énci a Exo culivü dl!t Rog i st;'~"~'~ : :. . ,:-: ' l6gl,la~o da CA~D Cjvil do Cov e rn ,HJ ol

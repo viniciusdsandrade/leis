@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.826, de 12 de junho de 2009
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 Gr::; ~..-;,:.1:; Exocut1v· "'.· R")gishu <l<: Ato:. c l ··• 'i'::;v~'c. d::. Casn C1v!l do Governador
 
 LEI No 8. 8 2 6 , DE l? DE JUNHO DE 2009 AUTORIA: DEPUTADO RODRIGO SOARES

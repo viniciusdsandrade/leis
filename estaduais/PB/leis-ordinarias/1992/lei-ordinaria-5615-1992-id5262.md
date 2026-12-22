@@ -13,26 +13,26 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.615, de 30 de junho de 1992
 
-GOVÊRN O DA PARAIBA
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI N. 0 5. 615 , de 30 de junho de 19 92
+LEI N.° 5.615 , de 30 de junho de 19 92
 
-Denomin a de Pedro Alves Filho, a Escola Estadua l de lO e 20 Graus de Pra ta e dá outras providê ncias.
+Denomina de Pedro Alves Filho, a Escola Estadual de 19 e 29 Graus de Pra ta e dá outras providências.
 
-O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanc10no a seguinte Lei :
+O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 10** - Fica denomin ada de Pedro Alves Filho, a Escola Estadua l de 10 e 20 Graus de Prata, no municíp io do mesmo nome.
+**Art. 1º** - Fica denominada de Pedro Alves Filho, a Escola Estadual de 1º e 28 Graus de Prata, no município do mesmo nome.
 
-**Art. 20** - Esta Lei entra em vigor na data de sua publicação .
+**Art. 2º** - Esta Lei entra em vigor na data de sua publicação.
 
-**Art. 30** - Revogam -se as disposiç ões em contrár io.
+**Art. 3º** - Revogam-se as disposições em contrário.
 
-PALÃCIO DO GOVERNO DO ESTADO DA PARA!BA, em João Pessoa, 30 de junho de 1992; 1040 da Proclama ção da Repúbli ca.
+PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 30 de junho de 1992; 1048 da Proclamação da República.
 
-/.tl!Zd/., GOVERNADOR
+GOVERNADOR
 
-Maria do Socorro Dias de Toledo Farias Secretá ria da Educação e Cultura , em exercíc io
+Maria do Socorro Dias de Toledo Farias Secretária da Educação e Cultura, em exercício
 
-CAE/nvs
+CAE/nvs MALICADO NO D. OFICIAL
 
-Rm UC A0 0 NO D. OFICIAL DFSTA DATA .. (/~/ 0 1 / l t \_ GmllNADO&
+DESTA DATA 1 021. 07 11997 MAINETE CIVIL DO GOVIRNADOR

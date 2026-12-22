@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.896, de 23 de setembro de 2009
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 Certifico. para os devidos fins, qtJt· ,. ;-;::,
 
 \*.• ~~OE , nesta Daló ~ \_: ~~ sa ~{\_\_\_:.\_\_. • ESTADO DA pARAÍBA Gerên::::ia Executiva de Registro dr- Ato~~ e Lcn•s!a'::~O (f~ Casa Civi: do Governado:

@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 9.582, de 12 de dezembro de 2011
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 Cen.i·ko, parll. C~ devidos fins. que esta LE! 1'oi pu.b;lcada no DOE,
 
 N"'!. ""a. ""l..?~ . . .".\_ .!.l::-Lii. /...- r - - - L. .&:1 O\~ 0 ~0 Gerência ExacuUva de Registro de Atos e -- Legislação da Casa Civil do Governador

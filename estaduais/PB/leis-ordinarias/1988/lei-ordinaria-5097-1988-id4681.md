@@ -13,96 +13,98 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.097, de 24 de novembro de 1988
 
-é GOVf:RNO DA PARAÍB A
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
+é GOVf:RNO DA PARAÍBA
 
 LEI N.º 5.097 , de 24 de novemb ro de 19 88
 
-Conced e abono provis ório e determ ina outras provid ências .
+Concede abono provisório e determina outras providências.
 
-O GOVERNADOR DO ESTADO DA PARAÍ BA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
+O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 19** - t conced ido aos servido res estadu ais, civis e milita res, ativos e inativo s da Admin istraçã o Direta do Poder Execut ivo, do Poder Judici ário e do Tribun al de Contas , um abono provis ório equivalente a 100%(ce m por cento) ao respec tivo vencim ento, salário ou soldo, não podenn o ser inferio r a cz$ 15.552 (quinze mil, quinhe ntos e cinque n- ta e dois cruzad os).
+**Art. 19** - t concedido aos servidores estaduais, civis e militares, ativos e inativos da Administração Direta do Poder Executivo, do Poder Judiciário e do Tribunal de Contas, um abono provisório equivalente a 100%(cem por cento) ao respectivo vencimento, salário ou soldo, não podenno ser inferior a cz$ 15.552 (quinze mil, quinhentos e cinque nta e dois cruzados).
 
-**§ 19** - O dispos to neste artigo nao prejud icará a percep - ção do abono conced ido pelas Leis n9s. 5.072, 5.073 e 5.074, de 23.08.8 8, e 5.092, de 13.10.8 8.
+**§ 19** - O disposto neste artigo nao prejudicará a percepção do abono concedido pelas Leis n9s. 5.072, 5.073 e 5.074, de 23.08.8 8, e 5.092, de 13.10.88.
 
-**§ 29** - Aos funcio nários aposen tados nos cargos de símbolo CD-1 e CD-2, que não possuem corresp ondent e na ativida de, o abono será conced ido em valor equiva lente à retribu ição do cargo de provim ento em comiss ão, símbolo DAS-2.
+**§ 29** - Aos funcionários aposentados nos cargos de símbolo CD-1 e CD-2, que não possuem correspondente na atividade, o abono será concedido em valor equivalente à retribuição do cargo de provimento em comiss ão, símbolo DAS-2.
 
-**§ 39** - O abono dos servido res regido s pela Consol idação das Leis do Trabalh o (CLT) será igual ao valor do vencim ento atribuí do ao cargo do Quadro Perman ente, quando houver identid ade de funçõe s.
+**§ 39** - O abono dos servidores regidos pela Consolidação das Leis do Trabalho (CLT) será igual ao valor do vencimento atribuído ao cargo do Quadro Permanente, quando houver identidade de funções.
 
-b.~ ~~I -0;\Jí!A !DB&íJ:'!A bJt!.QJ;\_ / / . 11 ef~-- ,J il $0 '0 0v àN A lf Q !k OABINE.TE.. ot i, J4 -- · \_\_\_\_\_ ~·
-
-• GOVERNO DO ESTADO DA PARA1BA
-
-Art . 29 - Inde pen den tem ente do que já lhe s seja ass e- gura do no art . 19 des ta Lei , aos ocu pan tes de carg os de prov ime nto em com issã o é con ced ido um abo no de val or igu al ao da gra tifi caç ão do carg o em cujo exe rcic io se enc ontr em.
-
-Art . 39 - o ben efic io con stan te do art . 19 nao se apl~ ca aos mem bros da Ma gist ratu ra, do Min isté rio PÚb Liéo , da Pro cur ado ria Ger al do Esta do, aos Adv ogad os de Oficio , aos Con selh eiro s, Aud itor es e Pro cura dor es do Trib una l de Con tas, Pro cura dor es do Trib una l de Jus - tiça , bem com o aos inte gra nte s dos Gru pos Ocu pac iona is Out ros Ser viço s Téc nico s e Cie ntif ica s - STC -190 0, Aud itor ia e Con trol e Inte rno ACI - 180 0, Ati vid ade s de Con trol e Ext erno TC-ACE e Ins pet oria de Eng enh aria TC- IE.
-
-Par ágr afo únic o - O abo no con ced ido na form a das Lei s n9s . 5.07 2, 5.07 3 e 5.07 4, de 23.0 8.88 , e 5.09 2, de 03.1 0.88 , às cat e- gor ias fun cion ais men cion adas nes te arti go, fica inco rpo rado ao ven ci- men to do carg o, não pod end o exc ede r do val or atri bui do ao niv el resp e- ctiv o, des prez and o-se a dife ren ça, por ven tura oco rrid a.
-
-Art . 49 - O abo no pre vist o nes ta Lei não ser virá de bas e-d e-cá lcul o para a con cess ão de qua isqu er van tage ns.
-
-Art . 59 - o ben efic io des ta Lei pod erá, med iant e Dec re to do Che fe do Pod er Exe cuti vo, ser con ced ido aos serv ido res das aut ar gui as, dos órg ãos de regi me esp ecia l e fun daç ões .
-
-Art . 69 - O art . 89 da Lei n9 5.07 2, de 23 de ago sto de 198 8, pas sa a vig ora r com a seg uin te reda ção :
-
-"Ar t. 89 - Aos Mag istr ado s e Mem bros do Min isté rio Públic o que con tare m tem po de serv iço púb lico inf erio r a 25 (vin te e cinc o) ano s, é asse gur ada a perc epç ão , em car áte r exc epc ion al, de adi cio nal por tem po de ser viço em val or que corr esp ond a ao que faze m jus os integ ran tes des sas car reir as, qua ndo atin gem , em obe di- ênc ia à leg isla ção pró pria , o equ ival ente a 05( cinc o) quin que nios ".
-
-Par ágr afo únic o - ... (VETADO) .
+b.~ ~~I -0;\Jí!A !DB&íJ:'!A bJt!.QJ;\_ // .11 ef~-- ,Jil$0'00vàNAlfQ!k OABINE.TE.. ot i, J4 --· ~·
 
 • GOVERNO DO ESTADO DA PARA1BA
 
-Art . 79 - Rev ogam -se as disp osiç ões em con trár io. Art . 89 - Esta Lei ent ra em vig or na data de sua public açã o, retr oag ind o os seu s efe itos a 19 de nov emb ro de 198 8.
+**Art. 29** - Independentemente do que já lhes seja assegurado no art. 19 desta Lei, aos ocu pantes de cargos de provimento em comissão é concedido um abono de val or igual ao da gratificação do cargo em cujo exercicio se encontrem.
 
-PALÃCIO DO GOVERNO DO ESTADO DA PAR AÍBA , em Joã o Pes soa , 24 de nove mbr o de 198 8; 100 9 da Pro clam ação da Rep úbli ca.
+**Art. 39** - o beneficio constante do art. 19 nao se apl~ ca aos membros da Magistratura, do Ministério PÚbLiéo, da Procuradoria Ger al do Esta do, aos Adv ogad os de Oficio, aos Conselheiros, Auditores e Procuradores do Tribunal de Contas, Procuradores do Tribunal de Justiça , bem com o aos inte gra nte s dos Grupos Ocupacionais Outros Serviços Técnicos e Cientificas - STC-1900, Auditoria e Controle Interno ACI- 1800, Atividades de Controle Externo TC-ACE e Inspetoria de Engenharia TC-IE.
+
+**Parágrafo único** - O abono concedido na forma das Leis n9s. 5.072, 5.073 e 5.074, de 23.08.88 , e 5.092, de 03.10.88, às categorias funcionais mencionadas neste artigo, fica incorporado ao vencimento do cargo, não podendo exceder do valor atribuido ao nivel respectivo, desprezando-se a diferença, porventura ocorrida.
+
+**Art. 49** - O abono previsto nesta Lei não servirá de base-de-cálculo para a concessão de quaisquer vantagens.
+
+**Art. 59** - o beneficio desta Lei pod erá, mediante Decre to do Chefe do Poder Executivo, ser concedido aos servidores das autar guias, dos órgãos de regime especia l e fundações.
+
+**Art. 69** - O art. 89 da Lei n9 5.072, de 23 de agosto de 1988, passa a vigorar com a seguinte redação:
+
+"Art. 89 - Aos Magistrados e Membros do Ministério Público que contarem tempo de serviço público inferior a 25 (vinte e cinco) anos, é assegur ada a percepção , em caráter excepcional, de adicional por tempo de ser viço em valor que corresponda ao que fazem jus os integrantes dessas carreiras, quando atingem, em obediência à legislação própria, o equival ente a 05(cinco) quinquenios".
+
+**Parágrafo único** - ... (VETADO) .
+
+• GOVERNO DO ESTADO DA PARA1BA
+
+**Art. 79** - Revogam-se as disposições em contrário.
+
+**Art. 89** - Esta Lei entra em vigor na data de sua publicação, retroagindo os seus efeitos a 19 de novembro de 1988.
+
+PALÃCIO DO GOVERNO DO ESTADO DA PAR AÍBA, em João Pessoa, 24 de novembro de 1988; 1009 da Proclam ação da República.
 
 \i'c. ' ' TARCI~~o~--D-E-M~'~ )- BURITY GOVERNADOR
 
-Wal dyr Lir a dos San tos Lim a Sec retá rio da Jus tiça
+Waldyr Lira dos Santos Lima Sec retá rio da Jus tiça
 
-Jos erid e Silv eira de Luc ena Sec retá rio das Fin anç as
+Joseride Silveira de Lucena Secretário das Finanças
 
-Mar cos Lem os Bar acuh y Sec retá rio da Agr icu ltur a, Irri gaç ão e Aba stec ime nto
+Marcos Lemos Baracuhy Secretário da Agricultura, Irrigaç ão e Abastecimento
 
-Ger aldo Amo rim Nav arro Sec retá rio da Seg uran ça Púb lica
+Geraldo Amorim Navarro Secretário da Segurança Pública
 
-Ana Mar ia Gon çalv es da Silv a Cór dula Sec retá ria da Edu caçã o e Cul tura
+Ana Maria Gonçalves da Silva Córdula Secretária da Educação e Cultura
 
-Hél io Par ede s Cun ha Lim a Sec retá rio dos Tra nsp orte s e Obr as
+Hélio Paredes Cunha Lima Secretário dos Transportes e Obras
 
-Gilv an Amo rim Nav arro Sec retá rio da Saú de
+Gilvan Amorim Navarro Secretário da Saúde
 
-Ant onio Car los Esc ore! de Alm eida Sec retá rio da Adm inis traç ão
+Antonio Carlos Escore! de Almeida Secretário da Administração
 
-Lui z Car los Bur ity Per eira Sec retá rio Che fe do Gab inet e do Gab inet e do Plan ejam ento e Ação Gov erna men tal Mar ia Car més ia Tar gino Mar anhã o Lei Sec retá ria do Trab alho e Serv iços Soc iais te
+Luiz Carlos Burity Pereira Secretário Chefe do Gabinete do Gabinete do Planejamento e Ação Governa mental Maria Carmésia Targino Maranhão Lei Sec retá ria do Trab alho e Serv iços Soc iais te
 
-Jov ani Pau lo Net o Sec retá rio da Indú stria , Can ércio e Turi smo
+Jovani Paulo Neto Secretário da Indústria, Canércio e Turismo
 
-Orla ndo Aug usto Cés ar de Alm eida Sec retá rio do Dese nvol vime nto Urba no e Regi onal Solo n Hen riqu es de Sá e Ben evid es Sec retá rio Che fe do Gab inet e Civ il
+Orlando Augusto César de Almeida Secretário do Desenvolvimento Urbano e Regi onal Solon Henriques de Sá e Benevides Secretário Chefe do Gabinete Civil
 
-Ram ilton Sob ral Cor deir o de Mor ais Sec retá rio Che fe do Gab inet e Mil itar
+Ramilton Sobral Cordeiro de Morais Secretário Chefe do Gabinete Militar
 
 ESTADO DA PARAIBA GABINETE DO GOVERNADOR
 
-VET O P A R C I A L
+VETO P A R C I A L
 
-Usan do das atrib uiçõ es que me conf ere o art. 60, i~ ciso IV, da Con stitu ição do Esta do, veto o Pará grafo Onic o, do
+Usando das atribuições que me confere o art. 60, i~ ciso IV, da Con stitu ição do Esta do, veto o Pará grafo Onico, do art. 69, do Projeto de Lei n9 96/88, que concede abono provisó - rio aos servidores estaduais.
 
-art. 69, do Proj eto de Lei n9 96/8 8, que conc ede abon o prov isó - rio aos serv idor es esta duai s.
+Prete nde o disp ositi vo que cons titui emen da ao projeto governamental, estender aos membros da Proc uradoria Geral do Estado e da Assistência Judiciária benefício concedido aos Ma gistrados e Promotores de Justiça.
 
-Prete nde o disp ositi vo que cons titui emen da ao projeto gove rnam ental , esten der aos memb ros da Proc urad oria Gera l do Estad o e da Assi stên cia Judi ciár ia bene fício conc edido aos Ma gistr ados e Prom otore s de Just iça.
+Com efeito, ao atribuir, em caráter excepcional,a os Magistrados e Membros do Ministério Público que contarem tempo de serviço público· inferior a 25 (vinte e cinco ) anos um adicional por tempo de serviço em valor equivalente a 5 (cinco) qÜin - quênios, o Executivo objetivou compensar os integ rantes dessas carreiras das perdas que sofrem face as proibiçõ es legais do exercício de outras funções, bem corno da obrigato riedade de permanência constante em suas comarcas.
 
-Com efei to, ao atrib uir, em cará ter exce pcio nal,a os Mag istra dos e Memb ros do Min istér io Públ ico que conta rem temp o de serv iço públ ico· infe rior a 25 (vin te e cinco ) anos um adic ional por temp o de serv iço em valo r equi vale nte a 5 (cinc o) qÜin - quên ios, o Exec utivo obje tivou comp ensar os integ rant es dess as carr eira s das perd as que sofre m face as proi biçõ es lega is do exer cício de outr as funç ões, bem corno da obri gato rieda de de per- manê ncia cons tante em suas coma rcas.
-
-E: evide nte que os memb ros da Proc urad oria Gera l do Es tado e da Assi stên cia Judi ciár ia prest am relev ante s e ines timá - veis serv iços ao Estad o e às popu laçõe s care ntes . Entr etan to há de se conv ir que não lhes é defe so o exer cício de sua prof issão libe ral ou de outr as ativi dade s remu nerad as.
+E: evidente que os membros da Procuradoria Geral do Es tado e da Assistência Judiciária prestam relevante s e inestimáveis serviços ao Estado e às populações carentes . Entretanto há de se convir que não lhes é defeso o exercício de sua profissão liberal ou de outras atividades remuneradas.
 
 Por outr o lado , a Con stitu ição do Esta do, em seu
 
-art. 3 O, incis o II, coopete> exclu sivam ente ao Gove rnado r do Esta do a inic iativ a de leis que criem , auto rizem ou eleve m a desp esa públic a, e o Pará grafo Prim eiro, dest e mesm o artig o não admi te emen das que aume ntem a desp esa prev ista.
+art. 3O, inciso II, coopete> exclusivamente ao Gove rnado r do Esta do a iniciativa de leis que criem, autorizem ou eleve m a despesa pública, e o Parágrafo Primeiro, deste mesmo artig o não admite emen das que aumentem a despesa prevista.
 
 ESTADO DA PARAIDA GABINETE DO GOVERNADOR
 
-Im põ e-s e po rta nt o, o ve to ao Pa rá gr af o On ico , ar t. 69 do Pr oj eto de do Le i n9 96 /88 . De sse mo do , ao ne ga r sa nc ão ao di sp os iti vo me na do ,· de ter mi no o en ca mi nci~ nh am en to do pr es en te VE se mb léi a Le gi sla tiv a, na TO PARCIAL à As - for ma do ar t. 35 da Co du al. ns tit ui çã o Es ta-
+Impõe-se portanto, o ve to ao Parágrafo Onico, ar t. 69 do Pr oj eto de do Lei n9 96/88. Desse modo, ao negar sa ncão ao dispositivo me na do ,· de ter mi no o en ca mi nci~ nhamento do presente VE se mb léi a Le gi sla tiv a, na TO PARCIAL à As - forma do art. 35 da Co du al. ns tit ui çã o Es ta-
 
-PALÃCIO DO GOVERNO DO ESTADO DA PARA!BA, em Pe sso a, 24 de no ve mb ro Jo ão de 19 88 ; 10 09 da Pr oc lam ca . aç ão da Re pú bli -
+PALÃCIO DO GOVERNO DO ESTADO DA PARA!BA, em Pe sso a, 24 de no ve mb ro Jo ão de 1988; 1009 da Proclam ca . aç ão da Re pú bli -
 
-.\_) ...\_\_\_\_ / é---2- TA RC ISI O DE MIRANDA BU RITY •• GOVERNADOR
+.\_) ...\_\_\_\_ /é---2- TARCISIO DE MIRANDA BU RITY •• GOVERNADOR

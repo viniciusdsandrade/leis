@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.275, de 06 de julho de 2007
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 r. .•:~ricú, para os devidos fins, (jiJC esta ,\_EI foi publicada no DOE, nesta Data O:r O 'lrência E cutiva de Registro de Atos '" " 'I Casa Civil do GovernadcI
 
 ESTADO DA PARAíBA

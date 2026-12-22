@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 7.859, de 10 de novembro de 2005
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 PUBLICADO NO DIÁRIO OFICIAL I \ NESTAfATA \_ EM.~/ \1~ GABINETE CIVIL 00 GOVERNA~
 
 ESTADO DA PARAÍBA

@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 7.794, de 06 de setembro de 2005
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 Ctrfüic··, nt: ,.~ .. -: · idos fins. que e.;.'.t..
 
 LEI foi riut!i::. ~ · ~E. nesta Dat3 a:t i ..a9:-1-.°'~ ~Ô\ ---·

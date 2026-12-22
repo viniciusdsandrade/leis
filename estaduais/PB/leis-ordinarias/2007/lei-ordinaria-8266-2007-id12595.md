@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.266, de 05 de julho de 2007
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 Mico, para os devióos tins, ;:;'Je E?'C' .EI foi publicada no DOE, nesta Dat~l 06 I Or 10f ..~~-.. .. ~44J> \_ " .• f);,' Gerência G;{ecutlva de Registro de AtO!" '~ \~~" .. ', ' ... ",. I ""l' s'"r}ln da Casa Civil do Got-ernadD,
 
 ESTADO DA PARAÍBA

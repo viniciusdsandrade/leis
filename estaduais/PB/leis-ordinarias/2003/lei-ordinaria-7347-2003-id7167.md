@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 7.347, de 17 de junho de 2003
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 PUBLICAIJO DIÁRIO ÕFic,·
 
 Em. \_.J:fLm 10:: GABINEl~ CiVILDO GOVERNADC

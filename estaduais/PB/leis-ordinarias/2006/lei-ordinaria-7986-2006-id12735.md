@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 7.986, de 18 de abril de 2006
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 PUBLICADO NO DIA RIO OACIp,L NESTA DATA . ~~' .; ~ --wr .. '. • .ji-:' -~ fj ..o.4. 0.6..\_ EM:.. .. .J :~...~/r' ...;:. . :. . ., Cósf("Civll do Govornador
 
 ESTADO DA PARAÍBA

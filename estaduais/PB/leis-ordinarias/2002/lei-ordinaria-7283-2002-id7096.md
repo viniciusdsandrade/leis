@@ -13,20 +13,28 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 7.283, de 27 de dezembro de 2002
 
-íllUCADO DlÁJH:l OFICIAL Nf..~:\"fA o.,rA Err> êJJl~ 1fl\_-'2:1:-\_ ESTADO DA PARAÍBA
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI Nº 7.283 , DE 27 DE DEZEMBRO DE 2002
+TELICADO DIÁRIO OFICIAL NESTA DATA Em 22 11 0z
 
-Denomina de Antonia Jocicleide de Viana Barbosa, o Ginásio Poliesportivo da Escola Estadual Joselita Brasileiro, na cidade de lgaracy, neste Estado, e dá outras providências.
+ESTADO DA PARAÍBA
+
+LEI N° 1.283 , DE 27 DE DEZEMBRO DE 2002
+
+Denomina de Antonia Jocicleide de Viana Barbosa, Ginásio Poliesportivo da Escola Estadual Joselita Brasileiro, na cidade de Igaracy, neste Estado, e dá outras providências.
 
 O GOVERNADOR DO ESTADO DA PARAÍBA:
 
 Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-Art. 1" Fica denominado de Antonia Jocicieide de Viana Barbosa o Ginásio Poliesportivo da Escola Estadual Joselita Brasileiro, na cidade de lgaracy, neste Estado.
+**Art. 1º** Fica denominado de Antonia Jocicleide de Viana Barbosa o Ginásio Poliesportivo da Escola Estadual Joselita Brasileiro, na cidade de Igaracy, neste Estado.
 
-Art. 2" Esta Lei entra em vigor na data de sua publicação.
+**Art. 2°** Esta Lei entra em vigor na data de sua publicação.
 
-Art 3º Revogam-se as disposições em contrário.
+**Art. 3°** Revogam-se as disposições em contrário.
 
-João
+PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA em João Pessoa, 27 de dezembro de 2002, 113º da Proclamação da República.
+
+ROBERTO PAULIN
+
+GOVERNADOR

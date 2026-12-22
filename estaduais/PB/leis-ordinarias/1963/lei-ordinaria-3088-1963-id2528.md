@@ -13,32 +13,32 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 3.088, de 14 de outubro de 1963
 
-.: :!, ,.
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-\* . ~
+GOVÊRNO DA PARAIBA
 
-.' . '. GOV~RNO DA PARA IBA
+LEI N.° 3.088 , de 14 de outubro de 19 63
 
-LEI N ." 3,088 • de 11 de outubro de 19 63
+Cria o município de Montadas e dá outras providências.
 
-Crio o mun i cípio d~ Niontados e dó. outras provid~ncias.
+O GOVERNADOR DO ESTADO DA PARAIBA, Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-o GOVERNADOR DO ESTADO DA PARAIBA, Faço saber que o Poder Legi sleti v.:> decreta e eu sanciono a seguinte L ei:
+**Art. 1º** - Fica oriado o município de Montadas, des membrado do município de Esperança, tendo por sede, a vila do mes mo nome, que passará à categoria de cidade.
 
-**Art. 1** 2 \_ Fico oriado o município de Montodos, de.::'. memb ro do do mun i cípio dli! Esperonça, tendo por sede, a vila dom8S mo nome, que pnssaró. 11 categoria de cidadlil . Pnrn[lrafo único - O munic ípio de :,1antndas ~ constl, tuido pelos territórios do distri t o de i gual denominaçno , com os mesmos limites estnb~lecidos na lei que fixa a Divisão Adminis - trativa do Estodo .
+**Parágrafo único** - O município de Montadas é consti tuído pelos territórios do distrito de igual denominação, com os mesmos limites estabelecidos na lei que fixe a Divisão Adminis - trativa do Estado.
 
-**Art. 22** - As eleiç~es pnra Prefeito , Vice -Prefe ito e Vereadores realizar-se-no em dnt a designada pelo Tribuna l Re \_ g i onol Eleitoral , de acôrdo com o Legislação em Vigor.
+**Art. 2º** - As eleições para Prefeito, Vice-Prefeito e Vereadores realizar-se-ño em data designada pelo Tribunal Re - gional Eleitoral, de acôrdo com a Legislação em Vigor.
 
-**Art. 32** - Fica extinto o Sub- Comissariado de Pol í- cia $0 antigo distrito de Montadas e cr iado, em seu l ugar, o Co mi ssariado de Po lícia do município oro criado , com os res pect i \_ vos suplentes , na forma da le i vigente. Art . 42 - Paro ocorrer às despesas com o execução dn presente Lei, f'ica o Poder EX8cutivo autorizado o abrir o cré
+**Art. 3º** - Fica extinto o Sub-Comissariado de Polícia so antigo distrito de Montadas e criado, em seu lugar, o Co missariado de Polícia do município orn criado, com os respecti - vos suplentes, na forma da lei vigente.
 
-- I '.
+**Art. 4º** - Para ocorrer às despesas com a execução da presente Lei, fica o Poder Executivo autorizado a abrir o cré BESIA DATA
 
-dito ~sp~cial d~ C~ 50.000 , 00 (cinqu~nta mil cruzei r os ).
+- 2 -
 
-**Art. 52** - Esta Lei entrará ~rn vigor na data d~ sun publi cação , r~vogadas ns disposições ~m contrário . Palácio do Govêrno do Estado da Pnraíba,~m João ~ soa, 14 de Outubro de 1963; 75 2 da Proclamação da Repúblicn . ")- - ~.
+dito especial de Cà 50.000,00 (cinquenta mil cruzeiros).
 
-( , \_. ,L.--/ e Q .~ b (4 c::·SL- \_\_\_ '"'\ '-- > '
+**Art. 5º** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário.
 
-I
+Palácio do Govêrno do Estado da Paraíba, em João Pes aoa, 14 de Outubro de 1963; 75% da Proclamação da • República.
 
-, .'
+Scanna

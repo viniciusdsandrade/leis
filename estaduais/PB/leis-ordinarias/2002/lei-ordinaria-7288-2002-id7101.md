@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 7.288, de 27 de dezembro de 2002
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 pus; :r., ººDIÁRIO OJllCIAL NESTA DATA Em, d'd t j..j 10d- ESTADO DA PARAÍBA
 
 LEI N.º 7.288 , DE 27 DE DEZEMBRO DE 2002

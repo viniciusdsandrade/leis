@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 172, de 20 de abril de 2022
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 LEI COMPLEMENTAR Nº 172 DE 20 DE ABRIL DE 2022. AUTORIA: PODER JUDICIÁRIO
 
 Altera o art. 191, § 1º, da Lei Complementar Estadual nº 96, de 03 de dezembro de 2010, e dá outras providências.

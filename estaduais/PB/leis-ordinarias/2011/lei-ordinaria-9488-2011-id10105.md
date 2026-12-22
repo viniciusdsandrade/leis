@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 9.488, de 27 de outubro de 2011
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 Cerllllco, para os devidos fins, que esta
 
 LEI foi publicada no DOE, ,ZC:1+-f1" Ne.'a oa\~ ........ . 1r':"..L~.,=- " [/)6J0, ,kMO\ ~ç!, Gerência Executiva de Registro de Alos e Legislação da Casa Civil do Governador

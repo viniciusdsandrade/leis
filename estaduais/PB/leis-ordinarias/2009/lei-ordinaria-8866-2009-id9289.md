@@ -13,22 +13,26 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.866, de 29 de julho de 2009
 
-,·· .tif 1co, para os devidos fins. que esta :.. i::l foi publicada no DOE, neste Data 3r:- 3:tif'I =cc;: q\_~~C\.----· r
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-• ~ . "' . ~erênciê'l Executiva de Registro ele Atos e . .
+" rifico, para os devidos fins, que esta LEt foi publicada no DOE, nesta Data 30/07109 duícia 5a Gerência Executiva de Registro de Atos e t enislação da Casa Civil do Governador
 
-1 ""' .. '~r.::io rl" Casa Civil do CovOi na dor ~
+LEI N° 8.866 , DE 29 DE JULHO DE 2009
 
-LEI N° 8 . 866 , DE 2 9 DE Jur.no DE 2009 AllTORIA: I)~:Jlll TADO LINOOLFO PIRES
+AUTORIA: DEPUTADO LINDOLFO PIRES
 
 Concede o Título de Cidadão Paraibano ao Senhor José Carlos Valente Pontes.
 
-O GOVERNADOR DO ESTAOO DA PARAiBA:
+O GOVERNADOR DO ESTADO DA PARAÍBA:
 
-Faço saber que o Poder Legislativo decreta c eu sanciono a seguinte Lei :
+laço saber que o Poder Legislativo decreta e cu sanciono a seguinte Ler:
 
-Art. I" Fica concedido o Título de Cidadão Paraibano ao Senhor .José Carlos Valente Pontes.
+**Art. 1º** Fica concedido o Titulo de Cidadão l'araibano ao Senhor José Carlos Valente Pontes,
 
-Art. r Esta Lei entra em vtgor na data de sua publicação.
+**Art. 2º** Esta lei entra em vigor na data de sua publicação
 
-PALÁC IO 00 GOVERNO DO ESTADO OA PARAÍBA, em João Pessoa, 29 de julho , de 2009; 12 1° da Procl amação da República.
+PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 29 de julho , de 2009; 121° da Proclamação da República.
+
+JOSE TARCINONIARANHÃO
+
+Guyernador

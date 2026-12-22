@@ -13,26 +13,30 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.704, de 08 de janeiro de 1993
 
-- GOVERNO DA PARAÍBA
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI N. 0 s. 704 , de 08 de janeiro de 1993
+LEI N.° 5.704 , de 1\_08 de janeiro de 1993
 
-Reconhece de Utilidade Pública o Gru po de Mães do Conjunto Tambaí e dá outras providênc ias.
+Reconhece de Utilidade Pública o Gru po de Mães do Conjunto Tambaí e dá outras providências.
 
-O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanc10110 a seguinte Lei:
+O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 10** - Fica reconhecid a de utilidade pública o Grupo de Maês do Conjunto Tarnbaí, entidade civil estabelec ida à Rua Barão do Bom Retiro, s/n, Conjunto Tarnbaí - Bayeux - Pb.
+**Art. 1º** - Fica reconhecida de utilidade pública o Grupo de Maês do Conjunto Tambaí, entidade civil estabelecida Rua Barão do Bom Retiro, s/n, Conjunto Tambaí - Bayeux - Pb.
 
-**Art. 20** - Esta Lei entrará em vigor na data de sua publicaçã o.
+**Art. 2º** - Esta Lei entrará em vigor na data de sua publicação.
 
-**Art. 30** - Revogam-s e as disposiçõ es em contrário .
+**Art. 3º** - Revogam-se as disposições em contrário.
 
-PALÃCIO DO GOVERNO DO ESTADO DA PARA!BA, em João Pessoa, 08 de janeiro de 1993 ; 1050 da Proclamaç ão da República.
+PALÁCIO DO GOVERNO DO ESTADO DA PARAIBA, em João Pessoa, 08 de janeiro de 1993 105g da Proclamação da República.
 
-~0. HA LrW:(
+/ RONALDO CUNHA LIMA
+
+GOVERNADOR
 
 Inaldo Rocha Leitão Secretário da Justiça, Cidadania e Meio Ambiente
 
-CAE/nvs
+CAE/nus MALICADO NO D. OFICIAL
 
-~.mL:;~.\lJ) '') D. OFICIAL J.;~ ~ i'i~ D i\ T r\
+DIA DATA
+
+™ 20 1

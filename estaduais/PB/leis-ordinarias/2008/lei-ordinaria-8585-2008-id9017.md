@@ -13,26 +13,26 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.585, de 18 de junho de 2008
 
-Ct?rtiflcn, para os dPvidos ftP~. ~...,.... ~ta
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI foi pu.Jhci"r r·· 80E. nest<:~ [).;~ta
+Certifico, para os devidos fins, que esta
 
-•- \_1'l k.oi. t oS. / -r ..\_t +Ju')O .~~~Ç ~ wC\. r w--- GP.rêncla ExewUfl\ a •lt.. l'egis+rr.J dn /.\' t' li'(I!Sia .ão da c~sa, .a·.·ii (j J Go•,err:rlC1t••
+LEi foi publicada no DOE, nesta Data 19/06108 ano dicia Já Gerência Executiva de Registro de Atos e Legislação da Casa Civil do Governador
 
 ESTADO DA PARAÍBA
 
-LEI No s.sss ,DE 18 DE JTINHO DE 2008
+LEI N° 8.585 , DE 18 DE JUNHO DE 2008
 
-Denomina de Walnyza Borborema Cunha Lima, a Creche Estadual, localizada no Bairro da Glória, município de Campina Grande, neste Estado, e dá outras providências.
+Denomina de Walnyza Borborema Cunha Lima, a Creche Estadual, localizada uo Bairro da Glória, município de Campina Grande, neste Estado, dá outras providências.
 
 O GOVERNADOR DO ESTADO DA PARAÍBA:
 
-F aço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
+Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 1o** Fica denominada de Walnyza Borborema Cunha Lima, a Creche Estadual localizada no Bairro da Glória, município de Campina Grande, neste Estado.
+**Art. 1°** Fica denominada de Walnýza Borborema Cunha Lima, a Creche Estadual localizada no Bairro da Glória, munieípio de Campina Grande, neste Estado.
 
-**Art. 2°** Esta Lei entra em v1gor na data de sua publicação.
+**Art. 2°** Esta Lei entra em vigor na data de sua publicação.
 
-PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 18 de 2008, 120° da Proclamação da República.
+PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 18 de-- punho de 2008, 120° da Proclamação da República.
 
-Governador
+~ CÁSSIO CUNHA LÍMA Governador

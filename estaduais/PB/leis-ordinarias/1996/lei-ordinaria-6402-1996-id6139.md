@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 6.402, de 23 de dezembro de 1996
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 LEI N.º 6.4Cl2 , DE 21 DE DEZEMBRO DE 1996
 
 Explicita dispositivos da Lei Federal que regulamentou o art. 236 da Constituição da República, sobre os Serviços Notariais e de Registro no Estado da Paraiba.

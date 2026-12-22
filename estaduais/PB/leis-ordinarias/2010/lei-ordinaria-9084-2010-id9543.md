@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 9.084, de 05 de maio de 2010
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 Gel'tifit;o, para DS d0Viclos nns. ( LE! foi pub!icad8 no DOE, r:05li: ESTADO DA PARAíBA ,,":J.~' ..w..':'1\_ 1;,.. J~.'I" F,~~.lI \_ 'id)" ASSEMBLÉIA LEGISLATIVA "\_\_ ~..f?~MH;'~"" fNSl.i..e..,~ Casa de Epitácio Pessoa Gerôflc:!,'l E ~',;·,<;~J\i-ií.' r;,i.' f~:i''G!i'; 1"(' d,~ L('(lI~,18Çi~;.' jq (;a~,;i, ';-;;";1 (j:, \;:~i,"JI
 
 LEI N° 9.084, DE 05 DE MAIO DE 2010. AUTORIA: PODER EXECUTIVO

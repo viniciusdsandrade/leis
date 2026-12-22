@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 9.291, de 17 de dezembro de 2010
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 LEr N° 9.291 ,DE 1-7 DEdeZembI'o DE 2010 AUTORIA: DEPUTADO TRÓCOLLIJUNIOR
 
 Reconhece de Utilidade Pública o Centro Sportivo Mangabeira - CSM, localizado no Município de João Pessoa, neste Estado.

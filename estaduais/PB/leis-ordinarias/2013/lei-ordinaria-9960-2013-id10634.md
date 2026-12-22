@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 9.960, de 21 de janeiro de 2013
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 LEI N° 9.960, DE 21 DE JANEIRO E 2013. AUTORIA: DEPUTADO JANDUHY CARNEIRO
 
 Dispõe sobre a obrigatoriedade do Governo do Estado da Pllraiba realizar o parcelamento das dividas das Empresas Privadas com a Companhia de Águas e Esgotos da Paraiba - CAGEPA e dá ouras providências.

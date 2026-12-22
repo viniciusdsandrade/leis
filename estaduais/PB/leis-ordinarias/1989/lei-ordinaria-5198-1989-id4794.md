@@ -13,214 +13,326 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.198, de 23 de novembro de 1989
 
-GOVÊRNO DA PARAIBA
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI N. 0 5 .198 , de 23 de novembro de 1939
+LEI N.° 5.198 , de 23 de novembro de 1989
 
 Reajusta vencimentos, salários e gratificações dos órgãos de regime especial, e dá outras providências.
 
-O GOVERNADOR DO ESTADO DA PARAÍBA: faço saber que o Poder Legislativo decreta e eu sanc10110 a seguinte Lei:
+O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 19** - Os níveis de vencimentos, salários e gratificações dos servidores da Superintendência de Administração do Meio Ambiente, da Loteria do Estado da Paraíba, de "A União - Superintendência de Imprensa e Editora", da Escola de Serviço Público do Estado da Paraíba, do Instituto de Desenvolvimento Municipal e Estadual, da Superintendência de Industrialização do Estado da Paraíba, do Escritório de Promoção de Exportação do Estado da Paraíba e da Comissão Estadual de Planejamento Agrícola, sao reajustados para os valores constantes dos Anexos I a VIII, a esta Lei.
+**Art. 1º** - Os níveis de vencimentos, salários e gratificações dos servidores da Superintendência de Administração do Meio Ambiente, da Loteria do Estado da Paraíba, de "A União - Superintendência de Imprensa e Editora", da Escola de Serviço Público do Estado da Paraíba, do Instituto de Desenvolvimento Municipal e Estadual, da Superintendência de Industrialização do Estado da Paraíba, do Escritório de Promoção de Exportação do Estado da Paraiba e da Comissão Estadual de Planejamento Agrícola, são reajustados para os valores constantes dos Anexos I a VIII, a esta Lei.
 
-**Art. 29** - ~fixado em NCz$ 38,17 (trinta e oito cruzados novos e dezessete centavos) o valor de cada cota do Auxilio Familia.
+**Art. 2º** - É fixado em NCz$ 38,17 (trinta e oito cruzados novos e dezessete centavos) o valor de cada cota do Auxílio Família.
 
-**Art. 39** - Esta Lei entra em vigor na data de sua publicaçao, retroagindo seus efeitos financeiros ao dia 19 de outubro de 1989.
+**Art. 3º** - Esta Lei entra em vigor na data de sua publicação, retroagindo seus efeitos financeiros ao dia 18 de outubro de 1989.
 
-**Art. 49** - Revogam-se as disposições em contrário.
+**Art. 4º** - Revogam-se as disposições em contrário.
 
 PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 23 de novembro de 1989; 1019 da Proclamação da República.
 
 /nvs
 
-Ili GOVB<NO DO <STAOO OA PARAISA -2-
+: SECIAL
 
-\_\_Ç~tL>-b TARCÍSIO DE MIRANDA BURITY GOVERNADOR
+24 686.11 RNADOR GOVERNO DO ESTADO DA PARAÍBA - 2-
 
-Otacílio Silva da Silveira Secretá rio das Finanças
+TARCÍSIO DE MIRANDA BURITY GOVERNADOR
 
-Carlos Marques Dunga Secretá rio da Agricul tura, Irrigaçã o e Abasteci mento
+Otacílio Silva da Silveira Secretário das Finanças
 
-Gilvan Amorim Navarro Secretá rio da Saúde
+Carlos Marques Dunga secretário da Agricultura, Irrigação Abastecimento
 
-L S mLe' i e a Adminis tração T~tá ~ () iz Carlos Buriti Pereira Secretá rio Chefe do Gabinete do Planejam ento e Ação Governa mental
+Gilvan Amorim Navarro Secretário da Saúde
 
-Jovani Paulo Neto Secretá rio da Indústr ia, Comércio e Turismo
+Segretarjo Chefe do Gabinete Civil, em exercicil Chefe do Gabinete Civil,
 
-ANEX O: I TABE LA: 1 SUPE RINTE NDf;N CIA DE AD~!INISTRAÇil.O DO NEIO JIJ-!BIENTE - SUDEMA GRUP O: SERV IÇOS Jl.UXI LIA.'l. ES CÓDI GO: SEAU -100
+uiz Carlos Buriti Pereira Secretário Chefe do Gabinete do Planejamento e Ação Governamental
 
-CÓ DIG O CLA SSE
+Jovani Paulo Neto Secretário da Indústria, Comércio e Turismo
 
-A 3 82 '00 SEAU -101 B 4 9 6' 60 c 6 45 '5 8
+ANEXO: I TABELA: 1 SUPERINTENDENCIA DE ADMINISTRAÇÃO DO MEIO AMBIENTE - SUDEMA GRUPO: SERVIÇOS AUXILIARES CÓDIGO: SEAU-100
 
-SEAU -102 A 40 8 '7 4 SEAU -103 B 531,3 6 c 6 90 1 7 7
+| CÓDIGO | CLASSE | NÍVEL INICIAL DE VENCIMENTO |
+|---|---|---|
+|  | A | 382,00 |
+| SEAU-101 | B | 496,60 |
+|  |  | 645,58 |
+| SEAU-102 | A | 408,74 |
+| SEAU-103 |  | 531,36 |
+|  | C | 690,77 |
+| SEAU-104 | A | 448,85 |
+| SEAU-105 | B | 583,85 |
+|  |  | 758,56 |
 
-A 4 4 8' 85 SEAU -104 B 5 8 3 '85 SEAU -105 c 758,5 6
+ANEXO: I TABELA: 2 SUPERINTENDÊNCIA DE ADMINISTRAÇÃO DO MEIO AMBIENTE - SUDEMA GRUPO: SERVIÇOS DE APOIO CÓDIGO: SEAP-200
 
-ANEXO : I TABEL A: 2 SUPERIXTEXD.8~KIA DE F-.DMINISTRAÇAO DO MEIO AMBIENTE - SUDEMA GRUPO : SERVIÇ OS DE P..POIO CÓDIG O: S~AP-200
+| CÓDIGO | CLASSE | NÍVEL INICIAL DE VENCIMENTO |
+|---|---|---|
+| SEAP-201 | A | 569,18 |
 
-CÓD IGO C L A S S E NÍVEL INICIA L DE VENCD!ENTO
+SEAP-202 SEAP-203 739,93
 
-SEAP- 201 A 569,18 SEAP- 202 SEAP- 203 B 739,93 SEAP- 204 SEAP- 205 SEAP- 206 e 961,91
+SEAP-204 SEAP-205 SEAP-206 C 961,91
 
-A~EXO: I TABEL A: 3 SUPERINTE::-.1);'.'.:-;cIA DE AD~!INISTRAÇ.iS.o DO MEIO A:•IBIE ~ITE - SUDEMA GRUPO : SERVI ÇOS DE APOIO CÓDIG O: A.'U-3 00
+- Ap
 
-CÓD IGO C L A S S E NÍVEL INICI AL DE VENCI HENTO
+ANEXO: I TABELA: 3 SUPERINTENDÊNCIA DE ADMINISTRAÇÃO DO MEIO AMBIENTE - SUDEMA GRUPO: SERVIÇOS DE APOIO CÓDIGO: ANI-300
 
-k'U-3 01 A 657,0 4 1'.NI- 302 k'lI-3 03 B 85 4' 15 A.1\JI-30 4 A.'II.,.-305 c 1.110 ,40
+| CÓDIGO | CLASSE | NÍVEL INICIAL DE VENCIMENTO |
+|---|---|---|
+| ANI - 301 | A | 657,04 |
+| ANI - 302 |  |  |
+| ANI-303 | B | 854,15 |
+| ANI-304 |  |  |
+| ANI-305 | C |  |
+|  |  | 1.110,40 |
 
-' ,,:.
+ANEXO: I TABELA: 4 SUPERINTENDÊNCIA DE ADMINISTRAÇÃO DO MEIO AMBIENTE - SUDEMA GRUPO: TÉCNICO DE NÍVEL SUPERIOR CÓDIGO: TNS-400
 
-ANE XO: I TAB ELA : 4 SUP ERIN TEN D'f:N CIA DE ADM INIS TRA ÇÃO DO MEIO AMB IENT E - SUDEH.'. GRU PO: TÉC NICO DE N1V EL SUP ERIO R CÓD IGO : TNS -400
+CODIGO
 
-CÓ DI GO CL AS SE NÍVE L INICI~..L DE VENCIMEêITO
+CLASSE NÍVEL INICIAL DE VENCIMENTO
 
-TNS -401 A 916 ,47 TNS -402 TNS -403 TNS -404 B TNS -407 1.19 1,41 TNS -408 TNS -409 TNS -412 c 1.54 8,83
+TNS-401
 
-AN EX O: I TA BE LA : 5 s UP ER INT Eo; DtN CIA DE AD MIN IST RA ÇÃ O DO ME IO AM BIEcTrE - SLTIEMA GR UPO : OL ?RO S SER VIÇ OS TÉ CN ICO -CI EN TÍF ICO S CÓ DIG O: ST C-1 900
+A
 
-,....""' .... ,., .,... ........ -'-UL J-1. ~~l,· C L A S S !:: NÍV EL INI CIA L DE VEN CIM ENT O
+TNS-402 916,47 TNS-403 INS-404 TNS-407 1.191,41 TNS-408 TNS-409 TNS-412 1.548,83
 
-ST C-1 901 A 1.7 50 ,00 ST C-1 902
+ANEXO: I TABELA: 5
 
-ST C-1 903 B 2.2 75 ,00 ST C-1 904
+SUPERINTENDÊNCIA DE ADMINISTRAÇÃO DO MEIO AMBIENTE - SUDEMA GRUPO: OUTROS SERVIÇOS TÉCNICO-CIENTÍFICOS CÓDIGO: STC-1900
 
-ST C-1 905 c 2.9 57 ,50
+-CÓDIGO
 
-&'IEXO: I TABELA: 6 SU?ERINTErsLJ:t'.clCIA DE ]IJ)~HNISTRAÇÃO DO MEIO AMBIENTE - SUDEHA GRUPO: SERVIÇOS DE SAÚLJE CÓDIGO: SSA-1200
+CLASSE NÍVEL INICIAL DE VENCIMENTO
 
-CÓDIGO C L A S S E NÍVEL INICIAL DE VENCIMENTO
+STC-1901
 
-l\ 916,47 SS;>.-1021 B 1.191,41 SSA-1022 c 1.548,83
+A 1.750,00
 
-ANEXO: I TABELA: 7 SUPERINTEh'Df:NCIA DE ADMINISTRAÇÃO DO HEIO A.:·lBIE NTE - SUDEMA GRUPO: CARGOS DE PROVIME:0.'1'0 EM COMISSÃO CÕDIGO: CAS- 100
+STC-1902
 
-SÍ~1ROLO D E N O MI N A Ç Ã O R E T R I B U I Ç Ã O
+STC-1903
 
-VENCIMENTO GRATIFICAÇ.:':.O DE EXER CÍCIO 1 ABONO
+B 2.275,00
 
-CAS- 101 Dire tor Supe rinte nden te 2.02 5,00 2.025 ,00 3.92 8,0 o CAS- 102 Dire tor Adm inist rativ o 1.60 4,00 1.60 4,00 3.11 1,0 o
+STC-1904
 
-C-1".S-1O2 Dire tor Técn ico 1.60 4,00 1.60 4,00 3.11 1,0 o CAS- 103 Coor d. de Asse ssori a de Plan ej arnen to 1.26 3,00 1.26 3,00 2.45 0,00 C."'5- 1O3 Coor d. de Asse ssori a Jurí dica 1.26 3,00 1.26 3,00 2.45 0,00 CJ>.S-1O3 Coor d. de Serv iços Gera is 1.26 3,00 1.26 3,00 2.45 0,00 CAS- 103 Coor d. de Recu rsos Huma nos 1.26 3,00 1.26 3,00 2.45 0,00 C.?\S-1O3 Coor d. Cont ábil e Fina ncei ro 1.26 3,00 1.26 3,00 2.45 0,00 CJ>.S-1 O 3 Coor d. de Educ ação Amb ienta l 1.26 3,00 1.26 3,00 2.45 0,00 CAS- 103 Coor d. de Cont role J>\_rn bienta l 1.26 3,00 1.26 3,00 2.45 0,00 CAS- 103 Coor d. de Medi ção A.rnb ienta l 1.26 3,00 1.26 3,00 2.45 0,00 CAS- 103 Coor d. de Estud os Amb ienta is 1.26 3,00 1.26 3,00 2.450 ,CC CAS- 104 Asse ssor Técn ico 916,0 0 916,0 0 1.77 7,00
+STC-1905
 
-·-ff ,,
+C 2.957,50
 
-AN EX O: I TA BE LA : 8 SU PE RI NT EN Df '.N CI A DE AD MI NI ST R,\ ÇÃ O DO M3 IO AM BI EN GR UP O: TE - SU DE W\ CARGOS DE PR OV IM E:I TO EH CO:-!ISSÃO CÓ DI GO : CA I-2 00 SÍ MB OL O: CA I-2 01
+ANEXO: I TABELA: 6
 
-D E N O M IN A Ç ÃO GR AT IFI CA ÇÃ O ABONO Ch ef e da D iv is ão de At en di! <'. en to Ch ef e da D iv is ão de M at er ia l e Tr an sp or te Ch ef e da D iv is ão de Ar qu iv o e B ib lio te ca Ch ef e da D iv is ão de Or ça ".l en to e R eg is tro Co nt áb il Ch ef e da D iv is ão de Ex ec uç âo Fi na nc ei ra 40 1, 00 77 9, 00 Ch ef e da D iv is ão de A ná lis e e Pr oj et os
+SUPERINTENDÊNCIA DE ADMINISTRAÇÃO DO MEIO AMBIENTE - SUDEMA GRUPO: SERVIÇOS DE SAUDE CÓDIGO: SSA-1200
 
---1 Ch ef e da D iv is ão àe Fi s e al i za çã o e Co le ta Ch ef e da D iv is ão de A ná lis e La bo ra to ri al Ch ef e da D iv is ão de Co nt ro le de Po lu iç ão Ch ef e da D iv is ão de Es tu do s e Pe sq ui sa s
+| CÓDIGO | CLASSE | NÍVEL INICIAL DE VENCIMENIO |
+|---|---|---|
+|  | A | 916,47 |
+| SSA-1021 |  |  |
+|  | B | 1.191,41 |
 
-'
-
-ANEXO: II TABELA: l LOTERIA DO ESTADO DA PARAÍBA QUADRO PER.MANTE
-
-NQ DE CARGOS DISCRIMINAÇ.!\.O CÓDIGO NÍVEL INIC IAL DE VENCIMENTO NCz$
-
-07 FISC l\L LOTÉRICO L-05 611, 47 05 AUX ILIAR DE CONTABILIDADE 531, 55
-
-L-04 01 CONFERENTISTA DIST RIBU IDOR 462, 22
-
-L-03 05 AUX ILIAR DE ESCR ITA L-03 462, 22 02 MOTORISTA L-02 420, 20 17 AUX ILIAR DE SERVIÇO L-01 382, 00
-
-ANEXO: II TABELA: 2 LOTARIA DO ESTADO DA PA RAÍBA CARGOS DE PROVIY:::NTO EM COMISSÃO
-
-SIMBllLO DENOMINAÇ.ô;Q VENCIMENTO -GRJ..T. DE EXERCÍCIO ABONO
-
-LO TE i I PR ES IDE NT E 2.0 25 ,00 2.0 25 ,00 LO TE P II 3.9 28 ,00 DI R. DA DIVISÃO FINANCEIRP. 1.6 04 ,00 LO TE P 1. 60 4 '00 3.1 11 ,00 II DI R. DA DIV ISÃ O AD~lINIST RATIVA LO TE P III ASSESSOR JU RÍD ICO 1.6 04 ' ºº 1.6 04 ,00 3.1 11 ,00 1.2 63 ,00 1.2 63 ,00 LO TE P IV 2.4 50 ,00 DI R. DA DIVISÃO DE CONTABILI DADE 91 6,0 0 91 6,0 0 1.7 77 ,00 \
-
-ANEXO: II TABELA: 3 LOT ERIA DO ESTP.DO DA PARAÍBA FUNÇÕES GRATIFICADAS
-
-SÍMBOLO DE NO HI NA ÇÃ O GR..~TIFICAÇÃO DE EXERCÍCIO
-
-FG 1 Che fe de Seç ão de Ext raçã o e Prêm ios 150 ,00 FG - 1 Che fe de Seç ão de Ser viço s Ger ais 150 ,00 FG - 2 Sec retá ria da Pre sidê nci a 140 .00 FG 2 Mo tori sta da Pre sidê nci a 140 ,00 FG - 2 Cai xa 140 ,00
-
-\
-
-k.'IEXO: III TABELA: ÚNICA A UNIÃO - SUPERINT ENDENCI A DE IMPRE:;sA E EDITORA Ci'.RGOS DE PROVIMENTO EM COMISSÃO
-
-SÍMBOLO D E N O M I N A Ç Â O R E T R I B U I ç Ão VENCIMEN TO GRATIFIC AÇÃO DE ECERCÍCI O ABONO
-
-CAS-1 S U:;Jer intende nte 2.025,00 2.025,00 3.928,0 o CJ'..S-2 Diretor 1.604,00 1.604,00 3.111,0 o c.:..s-3 Coorden ador 1.263,00 1.263,00 2.450,0 o
-
-C."'.5- 4 Gerente 916,00 916,00 1.777,0 o CAS-5 l\"sesso r Técnico 478,00 478,00 927,0 o Cl'.I-1 Chefe de Serviço 398,00 398,00 772,0 o l '
-
-ANEXO: IV TABELA: ÚNICA ESCOLA DE SERVIÇO PÜBLICO DO ESTADO DA PARAÍBA - ESPEP CARGOS DE PROVH!ENTO EM COMISSÃO
-
-SÍMBOLO D E N o M I N A ç 1'. o R E T R I B u I ç Ão VENCIMENTO GRATIFICAÇÃO DE EXERCÍCIO ABONO
-
-CAS-1 Superin tendente 2.025,00 2.025,00 3.928,00 CAS-3 Coorden ador da Assesso ria Técnica 1.263,00 1.263,00 2.450,00 CAS-3 Ccorà. do Núcleo de S2leçã:i e Trei.na,<e.'1to 1.263,00 1.263,00 2.450,00 C?-..S- 3 Ccord. do Núcleo e.e ;;oio A±ninist rativo 1.263,00 1.263,00 2.450,00 CAS-4 Assesso r Técnico 916,00 916,00 1.777,00 CAS-4 Coord. da Unidade de p lô.'."'2 j aHEnto e Avaliação 916,00 916,00 1. 777 ,00 CJl..S- 4 Coorden2 .àor da UniàaCe àe Operaçõ es 916,00 916,00 1.777,00 ' 1
-
-CAI-1 Chefe de Serviço 478,00 478,00 927 ,00
-
-'
-
-ANEXO: V TAB ELA : ÚNICA INS TIT UTO DE DESE:WOLVn·lENTO MUN ICIPAL E ESTADUAL - IDE~lE CARC-OS DE PROVH!E:-lTO Eê·l COMISSÃ O
-
-S1MBOLO R E T R I B U I ç Ao VENCH!E1'~0 GRi\T I FI CAÇÃO DE EXERCÍCIO A B O NO
-
-SID - 1 2.0 25, 00 2.0 25, 00 3.9 28, 00 SID - 2 1.6 04, 00 1.6 04, 00 3.1 11, 00 ccs - 1 1.2 63, 00 1.2 63, 00 2.4 50, 00 ccs - 2 916 ,00 916 ,00 1.7 77, 00 ccs - 3 478 ,00 478 ,00 927 ,00
-
-CCI - 1 398 ,00 398 ,00 772 ,00 •1 '
-
-~ '
-
-ANEXO: VI TABELA: ÚNICA SUPERINTEND~NCIA DE INDUSTRIALIZAÇÃO DO ESTADO DA PARAÍBA - SINEP CARGOS DE PROVDIBNTO EH COMISS:í.O
-
-R E T R I B u I ·ç Ã O SÍM:SOLO VENCDIEcTI'O GRATIFICAÇÃO DE EXERCÍCIO A B O N O
-
-Cl>.S - 1 2.02s;oc 2.025,00 3.928,00
-
-CP.S - 2 1.604,00 1. 604. 00 3.111,00
-
-CAS - 3 1.263,00 1.263,00 2.450,00
-
-CAS - 4 916,00 916,00 1.777,00
-
-CAI - 1 478,00 478,00 927,00
-
-CAI - 2 398,00 398,00 772,00 ' 360,0C ' CAI - 3 360,00 7CO,OG
-
-~ !'-----
-
-ANEX O: VII TABE LA: ÚNICA ESCR ITÓR IO DE PROMOÇ;ô.O DE EXPORTAÇÃO DO ESTAD O DA PARA íBA - PROMOEXPORT CARG OS DE PROV D!ENT O EM COMI SSAO
-
-SÍMB OLO - VEN CI11E c-i"rO R E T R I B U I ç;:. o
-
-GRAT IFICJl .ÇÃO DE EXER CÍCIO A B O NO • ccs - 1 2.02 5,00 2.02 5,00 3.92 8,00 ccs - 2 1.60 4,00 1.60 4,00 3.111 ,00
+SSA-1022 C 1.548,83
+
+ANEXO: I TABELA: 7 SUPERINTENDÊNCIA DE ADMINISTRAÇÃO DO MEIO AMBIENTE - SUDEMA GRUPO: CARGOS DE PROVIMENTO EM COMISSÃO CÓDIGO: CAS-100
+
+| SÍMBOLO | DENOMINAÇÃO |  | REIRIBUIÇÃO |  |
+|---|---|---|---|---|
+|  |  | VENCIMENTO | GRATIFICAÇÃO DE EXERCÍCIO | ABONO |
+| CAS-101 | Diretor Superintendente |  |  |  |
+| CAS-102 | Diretor Administrativo | 2.025,00 | 2.025,00 | 3.928,00 |
+| CAS-102 | Diretor Técnico | 1.504,00 | 1.604,00 | 3.111,00 |
+| CAS-103 | Coord. de Assessoria de Planejamento | 1.604,00 | 1.604,00 | 3.111,00 |
+| CAS-103 | coord. de Assessoria Jurídica | 1.263,00 | 1.263,00 | 2.450,00 |
+| CAS-103 | coord. de Serviços Gerais | 1.263,00 | 1.263,00 | 2.450,00 |
+|  |  | 1.253,00 | 1.253,00 | 2.450,00 |
+| CAS-103 | Coord. de Recursos Humanos | 1.253,00 | 1.263,00 | 2.450,00 |
+| CAS-103 | Coord. Contábil e Financeiro | 1.263,00 | 1.253,00 | 2.450,00 |
+| CAS-103 | Coord. de Educação Ambiental | 1.263,00 | 1.263,00 | 2.450,00 |
+| CAS-103 | Coord. de Controle Ambiental | 1.263,00 | 1.263,00 | 2.450,00 |
+| CAS-103 | Coord. de Medição Ambiental | 1.263,00 | 1.263,00 | 2.450,00 |
+| CAS-103 | coord. de Estudos Ambientais | 1.253,00 | 1.263,00 | 2.450,00 |
+| CAS-104 | Assessor Técnico | 916,00 | 916,00 | 1.777,00 |
+
+ANEXO: I TABELA: 8 SUPERINTENDÊNCIA DE ADMINISTRAÇÃO DO MEIO AMBIENTE - SUDEMA GRUPO: CARGOS DE PROVIMENTO EM COMISSÃO CÓDIGO: CAI-200 SÍMBOLO: CAI-201 DENOMINAÇÃO GRATIFICAÇÃO ABONO
+
+Chefe da Divisão de Atendimento Chefe da Divisão de Material e
+
+Transporte Chefe da Divisão de Arquivo e Biblioteca Chefe da Divisão de Orçamento e Registro
+
+Contabil
+
+Chefe da Divisão de Execução Financeira 401,00 779,00
+
+Chefe da Divisão de Análise e Projetos Chefe da Divisão
+
+de Fiscalização e Coleta Chefe da Divisão de Análise Laboratorial Chefe da Divisão de Controle de Poluição Chefe da Divisão de Estudos e Pesquisas
+
+ANEXO: II TABELA: 1 LOTERIA DO ESTADO DA PARAÍBA QUADRO PERMANTE
+
+Nº DE
+
+| CARGOS | DISCRIMINAÇÃO | CÓDIGO | NÍVEL INICIAL DE VENCIMENTO NCZ$ |
+|---|---|---|---|
+| 07 | FISCAL LOTÉRICO |  |  |
+|  |  | I-05 | 611,47 |
+| 05 | AUXILIAR DE CONTABILIDADE | L-04 | 531,55 |
+| 01 | CONFERENTISTA DISTRIBUIDOR | I-03 | 462,22 |
+| 05 | AUXILIAR DE ESCRITA | L-03 | 462,22 |
+| 02 | MOTORISTA | L-02 | 420,20 |
+| 17 | AUXILIAR • DE SERVIÇO | L-01 | 382,00 |
+
+ANEXO: II TABELA: 2 LOTARIA DO ESTADO DA PARAÍBA CARGOS DE PROVIMENTO EM COMISSÃO
+
+SIMBOLO
+
+DENOMINAÇÃO VENCIMENTO
+
+|  |  |  | •GRAT. DE EXERCÍCIO | ABONO |
+|---|---|---|---|---|
+| LOTE# I | PRESIDENTE |  |  |  |
+| LOTEP II |  | 2.025,00 | 2.025,00 | 3.928,00 |
+|  | DIR. DA DIVISÃO FINANCEIRA |  |  |  |
+| LOTEP II |  | 1.504,00 | 1.604,00 | 3.111,00 |
+|  | DIR. DA DIVISÃO ADMINISTRATIVA |  |  |  |
+| LOTEP III | ASSESSOR JURÍDICO | 1.604,00 | 1.604,00 | 3.111,00 |
+| LOTEP IV |  | 1.263,00 | 1.263,00 | 2.450,00 |
+|  | DIR. DA DIVISÃO DE CONTABILIDADE |  |  |  |
+|  |  | 916,00 | 916,00 | 1.777,00 |
+
+ANEXO: II TABELA: 3 LOTERIA DO ESTADO DA PARAÍBA FUNÇÕES GRATIFICADAS
+
+| SÍMBOLO | DENOMINAÇÃO |  |
+|---|---|---|
+|  |  | GRATIFICAÇÃO DE EXERCÍCIO |
+| FG - 1 | Chefe de Seção de Extração e Prêmios | 150,00 |
+| FG - 1 | Chefe de Seção de Serviços Gerais | 150,00 |
+| FG - 2 | Secretária da Presidência | 140.00 |
+| FG - 2 | Motorista da Presidência | 140,00 |
+| FG - 2 | Caixa |  |
+|  |  | 140,00 |
+
+ANEXO: III TABELA: ÚNICA A UNIÃO - SUPERINTENDENCIA DE IMPRENSA E EDITORA CARGOS DE PROVIMENTO EM COMISSÃO
+
+| SÍMBOLO | DENOMINAÇÃO |  | RETRIBUIÇÃO |  |
+|---|---|---|---|---|
+|  |  | VENCIMENTO | GRATIFICAÇÃO DE ECERCÍCIO ABONO |  |
+| CAS-1 | Superintendente | 2.025,00 | 2.025,00 | 3.928,00 |
+| CAS-2 | Diretor | 1.604,00 | 1.604,00 | 3.111,00 |
+| CAS- 3 | Coordenador | 1.263,00 | 1.263,00 | 2.450,00 |
+| CAS-4 | Gerente | 916,00 | 916,00 | 1.777,00 |
+| CAS-5 | Assessor Técnico | 478,00 | 478,00 | 927,00 |
+| CAI-1 | Chefe de Serviço | 398,00 | 398,00 | 772,00 |
+
+ANEXO: IV TABELA: ÚNICA ESCOLA DE SERVIÇO PÚBLICO DO ESTADO DA PARAÍBA - ESPEP CARGOS DE PROVIMENTO EM COMISSÃO
+
+| SÍMBOLO | DENOMINAÇÃO |  | RETRIBUIÇÃO |  |
+|---|---|---|---|---|
+|  |  | VENCIMENTO | GRATIFICAÇÃO DE EXERCÍCIO | ABONO |
+| CAS-1 | Superintendente | 2.025,00 | 2.025,00 | 3.928,00 |
+| CAS-- 3 | Coordenador da Assessoria Técnica | 1.263,00 | 1.263,00 | 2.450,00 |
+| CAS-- 3 | Coord. do Núcleo de Seleção e Treinamento | 1.263,00 | 1.253,00 | 2.450,00 |
+| CAS-3 | Coora. do Núcleo de apoio Administrativo | 1.263,00 | 1.253,00 | 2.450,00 |
+| CAS - 4 | Assessor Técnico | 916,00 | 916,00 | 1.777,00 |
+| CAS- 4 | Coord. da Unidade de Planejamento e Avaliação | 916,00 | 916,00 | 1.777,00 |
+| CAS-4 | Coordenador da Unidade de Operações | 916,00 | 916,00 | 1.777,00 |
+| CAI - 1 | Chefe de Serviço | 478,00 | 478,00 | 927,00 |
+
+ANEXO: V TABELA: ÚNICA INSTITUTO DE DESENVOLVIMENTO MUNICIPAL E ESTADUAL - IDEME CARGOS DE PROVIMENTO EM COMISSÃO
+
+| SÍMBOLO |  | RETRIBUIÇÃO |  |
+|---|---|---|---|
+|  | VENCIMENTO | GRATIFICAÇÃO DE EXERCÍCIO |  |
+|  |  |  | A BONO |
+| SID - 1 | 2.025,00 | 2.025,00 |  |
+|  |  |  | 3.928,00 |
+| SID - 2 | 1.604,00 | 1.604,00 | 3.111,00 |
+| CCS - 1 | 1.263,00 | 1.263,00 | 2.450,00 |
+| CCS - 2 | 916,00 | 916,00 |  |
+|  |  |  | 1.777,00 |
+| CCS - 3 | 478,00 | 478,00 |  |
+|  |  |  | 927,00 |
+| CCI - 1 | 398,00 | 398,00 | 772,00 |
+
+ANEXO: VI TABELA: ÚNICA SUPERINTENDÊNCIA DE INDUSTRIALIZAÇÃO DO ESTADO DA PARAÍBA - SINEP CARGOS DE PROVIMENTO EM COMISSÃO
+
+REIRIBUISÃO
+
+SÍMBOLO
+
+|  | VENCIMENTO | GRATIFICAÇÃO DE EXERCÍCIO | A BONO |
+|---|---|---|---|
+| CAS - 1 | 2.025;00 | 2.025,00 | 3.928,00 |
+| CAS - 2 | 1.604,00 | 1.604,00 | 3.111,00 |
+| CAS - 3 | 1.263,00 | 1.263,00 | 2.450,00 |
+| CAS - 4 | 916,00 | 916,00 | 1.777,00 |
+| CAI - 1 | 478,00 | 478,00 | 927,00 |
+| CAI - 2 | 398,00 | 398,00 | 772,00 |
+| CAI - 3 | 360,00 | 360,00 | 700,00 |
+
+ANEXO: VII TABELA: ÚNICA ESCRITÓRIO DE PROMOÇÃO DE EXPORTAÇÃO DO ESTADO DA PARAIBA - PROMOEXPORE CARGOS DE PROVIMENTO EM COMISSÃO
+
+| SIMBOLO |  | REIRIBUISEO |  |
+|---|---|---|---|
+|  | VENCIMENTO | GRATIFICAÇÃO DE EXERCÍCIO | A BONO |
+| CCS - 1 | 2.025,00 | 2.025,00 |  |
+|  |  |  | 3.928,00 |
+| CCS - 2 | 1.604,00 | 1.604,00 | 3.111,00 |
 
 ANEXO VIII TABELA 1 COMISSÃO ESTADUAL DE PLANEJAMENTO AGRÍCOLA PESSOAL ADMINISTRATIVO
 
-C A R G O S NÍVEL INICIAL DE VENCIMENTO
+| CARGOS | NÍVEL INICIAL DE VENCIMENTO |
+|---|---|
+| Auxiliar de Serviço |  |
+|  | 382,00 |
+| Vigilante | 403,30 |
+| Agente Operacional de Serviços Diversos | 521,00 |
+| Motorista | 607,00 |
 
-Auxilia r de Serviço 382,00 Vigilan te 403,30 Agente Operaci onal de Serviços Diversos 521,00 Motoris ta 607,00 Agente Adminis trativo I 633,00 Agente Adminis trativo II 801,50
+Agente Administrativo I 633,00
 
-ANEXO VIII TABELA 2 COMISSÃO ESTADUAL DE PLANEJAMENTO AGRÍCOLA PESSOAL DE NÍVEL SGPERIOR
+Agente Administrativo II 801,50
 
-C A R G O NÍVEL INICIAL DE VENCIMENTO
+ANEXO VIII TABELA 2 COMISSÃO ESTADUAL DE PLANEJAMENTO AGRÍCOLA PESSOAL DE NÍVEL SUPERIOR
 
-Técnico em Planejame nto 1. 735,00
+CARGO NÍVEL INICIAL DE VENCIMENTO
 
-ANEXO VIII TABELA 3 COMISSÃO ESTADUAL DE PLANEJAMENTO AGRÍCOLA OUTROS SERVIÇOS TÉCNcCO-CIENTÍFICOS
+Técnico em Planejamento 1.735,00
 
-C A R G O NÍVEL INICIAL DE VENCIMENTO
+ANEXO VIII TABELA 3 COMISSÃO ESTADUAL DE PLANEJAMENTO AGRÍCOLA OUTROS SERVIÇOS TÉCNICO-CIENTÍFICOS
 
-Agrônomo 1.750,00
+| CARGO | NÍVEL INICIAL DE VENCIMENTO |
+|---|---|
+| Agrônomo | 1.750,00 |
+| Engenheiro | 1.750,00 |
 
-Engenheiro 1.750,00
+ANEXO VIII TABELA 4 COMISSÃO ESTADUAL DE PLANEJAMENTO AGRÍCOLA CARGOS DE PROVIMENTO EM COMISSÃO
 
-ANEXO VIII TABELA 4 COMISSÃO ESTADUAL DE PLANEJAMENTO AGRÍCOL A CARGOS DE PROVIMENTO EM COMISSÃO
+RETRIBUIÇÃO
 
-R E T R I B U I Ç ÃO DE NO MI N A Ç Ã O VENCIMENTO GRATIFICAÇÃO DE EXERCÍCIO A B O N O
+DENOMINAÇÃO
 
-Dire tor Exe cuti vo 2.02 5,00 2.02 5,00 3.92 8,00 Dire tor 'I·éc nico 1.60 4,00 1.60 4,00 3 .111 '00 Coo rden ador 1.26 3,00 1.26 3,00 2.45 0,00 Ass esso r 1.26 3,00 1.26 3,00 2.45 0,00
+|  | VENCIMENTO | GRATIFICAÇÃO DE EXERCÍCIO | A BONO |
+|---|---|---|---|
+| Diretor Executivo | 2.025,00 | 2.025,00 | 3.928,00 |
+| Diretor Técnico |  |  |  |
+|  | 1.604,00 | 1.604,00 | 3.111,00 |
+| Coordenador | 1.263,00 | 1.263,00 | 2.450,00 |
+| Assessor |  |  |  |
+|  | 1.263,00 | 1.263,00 | 2.450,00 |
 
-ANEXO VIII TABELA 5 COMISSÃO ESTADUAL DE PLANEJAMENTO AGRÍCOLA FUNÇÕES GRATIFICADA.S
+ANEXO VIII TABELA 5 COMISSÃO ESTADUAL DE PLANEJAMENTO AGRÍCOLA FUNÇÕES GRATIFICADAS
 
-R E T R I B U I Ç ÃO D E NO MI N A Ç Ã O GRATIFICAÇÃO DE EXERCÍCIO A B O NO
+RETRIBUIÇÃO
 
-Subcoo rdenado r 401,00 779,00
+DENOMINAÇÃ O
 
-Chefe de Setor ou Seção 380,00 720,00
-
-720,00
+|  | GRATIFICAÇÃO DE EXERCÍCIO | A BON |
+|---|---|---|
+| Subcoordenador |  |  |
+|  | 401,00 | 779,00 |
+| Chefe de Setor ou Seção | 380,00 | 720,00 |
+| Secretária |  |  |
+|  | 380,00 | 720,00 |

@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.204, de 12 de abril de 2007
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 t:: ::r~lfícc. para os devk!J1<i>~lflti$Ll i!WO I~~~I LEJ foi publicada no 0016Jlr!l~~ta iP~~~ I 3 C> o Gerência Executiva de ~lstt(j, ~e ~MO~ I.P.~1sla ç~o da Casa Ci i
 
 ESTADO DA PARAÍBA

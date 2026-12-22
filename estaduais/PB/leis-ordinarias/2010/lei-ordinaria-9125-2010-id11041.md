@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 9.125, de 27 de maio de 2010
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 LEI N° 9 .1 25 ,DE 2 7 DE MAIO DE 2010 AUTORIA: DEPUTADO JOÃO GONÇALVES
 
 Concede o Titulo de Cidadão Paraibana ao Dr. Roberto Suga.

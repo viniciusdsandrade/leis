@@ -13,6 +13,8 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 288, de 13 de abril de 2022
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 Certifico, para os C!evtoos nns que e~ I') e e R E T o foi republicado no 0 ,0
 
 N r;;;?;qt~ Gerência Executiva de Registro de Atos LEGISLATIVA '-l \\_eqislacão da Cas;i Civil do Govem~d,,, DO ESTADO DA PARAIBA

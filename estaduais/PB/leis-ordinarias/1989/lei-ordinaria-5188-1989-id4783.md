@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.188, de 10 de outubro de 1989
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 GOVf:RNO DA PARAIBA
 
 LEI N.º 5 .188 , de 10 de outubro de 1989

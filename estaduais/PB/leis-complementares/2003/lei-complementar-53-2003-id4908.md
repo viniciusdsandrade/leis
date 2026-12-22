@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 53, de 12 de junho de 2003
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 PUBllCADODl.ÁlUOOFICIAL NESTA OATA Em,. À3 1 ofi La:5 ESTADO DA PARAÍBA
 
 LEI COMPLEMENTAR Nº 53 , DE 12 DE JUNHO DE 2003

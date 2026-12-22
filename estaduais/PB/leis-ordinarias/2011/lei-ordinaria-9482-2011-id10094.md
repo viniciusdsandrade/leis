@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 9.482, de 27 de outubro de 2011
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 Certifico,.para os dovldos fins, Que asto
 
 LEI fOI publicada no DOE, Nesta ata, / J!J.. I ) r,---'-'-'- /0.,..., .- ..- A../ I 7\ v' 0\ v Gerência Executiva de Registro de Atos 6 LeglslaçAo da Casa Civil do Governador

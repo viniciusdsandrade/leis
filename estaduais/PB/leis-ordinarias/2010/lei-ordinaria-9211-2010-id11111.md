@@ -13,22 +13,26 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 9.211, de 23 de agosto de 2010
 
-LEJ N° 9.211 • DE 23 DE AGOSTO DE 2010 AUTORIA : DEPUTADO RA NIERY PAULlNO
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-lndui 110 Calendá l'io de Eventos TUl'isticos do Estado da Paraíba, o Ftestival da Cultura Popular do Cariri Paraihano.
+LEI N° 9.211 , DE 23 DE AGOSTO DE 2010
 
-O GOVERNADOR DO ESTADO DA PARAÍBA :
+AUTORIA: DEPUTADO RANIERY PAULINO
 
-faço saber que o I'oder Legislativo decreta e eu sa nciono a seguintc Lci:
+Inclui no Calendário de Eventos Turísticos do Estado da Paraíba, o Festival da Cultura Popular do Cariri Paraibano.
 
-AI'!. l ° fie.a incluído no Calendário de Eve ntos Tmísticos do Estado da P",.;·iha. o Festiva l da CultlU'a Popular do Cariri P~U'<lÍba llo. reali zado no Município de f'..ll'i!le iro.
+O GOVERNADOR DO ESTADO DA PARAÍBA:
 
-Ar!. 2° O Festival da Cultura Popular do Cariri Paraibano é reali zado ulllJ .dmente, no rnes de fevereiro. sendo uma reali zaçilo da Prefeitura Mun icipal de MOlllêiro. através da Secretaria de Cultura e Turismo.
+Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-Ar!. 3° ESI:1 Lei entra em vigor na data de sua publica,;ão.
+**Art. 1º** Fica incluído no Calendário de Eventos Turísticos do Estado da Paraiba, o Festival da Cultura Popular do Cariri Paraibano, realizado no Município de Monteiro.
 
-U
+**Art. 2°** O Festival da Cultura Popular do Cariri Paraibano é realizado anualmente, no mês de fevereiro, sendo uma realização da Prefeitura Municipal de Monteiro, através da Secretaria de Cultura e Turismo.
 
-**Art. 4** Revogam-se as di spos ições em cOlllr;írio.
+**Art. 3º** Esta Lei entra em vigor na data de sua publicação.
 
-PALAcIO DO GOVERNO DO ESTADO DA PARAÍBA . cm João Pes',ou. 23 de agosto , de. 2010; 1~2U da Proclamação da República.
+**Art. 4°** Revogam-se as disposições em contrário.
+
+PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA. em João Pessoa, 23 de agosto , de 2010; 122º da Proclamação da República.
+
+Governador

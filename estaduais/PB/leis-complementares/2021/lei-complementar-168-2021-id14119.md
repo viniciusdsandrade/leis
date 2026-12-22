@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 168, de 22 de junho de 2021
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 Certifico, para os devidos fins que esta LEf COMPLEMENTAR foi publicada no DO~, Ne ~Data ~3 I OfO 1omi~ \ ,.-- ' ,,,,.,,.,. ,.- 5?Jí O\ N.MC/\ C\ <LO\ Ger~nci~ Executiva de Registro de Atos e leorslacao da Casa Civil do Governador
 
 LEI COMPLEMENTA R Nº /j 63 DE :);1 DE JUNHO DE 2021. AUTORIA: PODER EXECUTIVO

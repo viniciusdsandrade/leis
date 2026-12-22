@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.244, de 01 de junho de 2007
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 ' I t
 
 :;er Exec:uttva de r:tegistro 4e Atos e · , Po•~lacAo da case ctv\t <Jo'Govémador.

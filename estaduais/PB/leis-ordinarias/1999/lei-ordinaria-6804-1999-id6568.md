@@ -13,20 +13,36 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 6.804, de 11 de novembro de 1999
 
-ESTADO DA PARAÍBA ASSEMBLÉIA LEGISLATIVA ca.~n tfp F.pitârin PPssnn
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI Nº 6.804 DE 11 DE NOVEMBRO OE 1999
+Publicado Dierio Oficial DESTA DATA Ext.. 26. 14 :95 GABINETE CIVL I: GOYEKNADOR pela.
 
-Prolbe o Sist1>ma de Auto Atendimento nos Postos de Comb11stiveis na Paraíba e dá outras providências.
+ESTADO DA PARAÍBA
 
-o PRESIDENTE DA ASSEMBLÉIA LEGISLATIVA no ESTADO DA PARAÍBA, faz snber que n Assembléia Legislnth'n npro\'ou e eu, fukrndo nos Parágrafos 3" e 7", do Ar1. 65, da Const.itnifilo F:stadnal, Promulgo a st>gnintr l,ri:
+ASSEMBLÉIA LEGISLATIVA
 
-**Art. 1°** Fica proibido o sistema de auto atendimento (self service) nos postos de combustlveis instalados e em operação no Estado da Paraíba.
+Casa de Fipiticio Pessoa
 
-Parágrafo ímíco - a proibição de que trnta o c11put deste artigo veta, em qualquer hipótese, o contato direto do usuário com as bombas de abastecimento de combustíveis que devem ser manuseadas por profissionais devidamente registrados pelas empresas para as quais prestam serviço.
+LEI N° 6.804 DE 11 DE NOVEMBRO DE 1999
 
-**Art. 2°** - Esta Lei entrar:1 em vigor na data de sua publicação.
+Proíbe o Sistema de Auto Atendimento nos Postos de Combustiveis na Paraiba e
 
-**Art. 3º** - Revogam-se as disposiçfies em contr:1rio.
+dá outras providências.
 
-Paço da Assembléia Legislativa do F do da P11raiba, "Casa de l<~pitácio Pessoa", João Pessoa, 18 de n vembr 1 de 1999.
+O PRESIDENTE DA ASSEMBLÉIA LEGISLATIVA DO ESTADO
+
+DA PARAÍBA, faz saber que a Assembléia Legislativa aprovou e eu, fulerado nos
+
+Parágrafos 3" e T', do Art. 65, da Constituição Estadual, Promulgo a seguinte lei:
+
+**Art. 1º** Fica proibido o sistema de auto atendimento (self service) nos postos de combustíveis instalados e em operação no Estado da Paraíba.
+
+**Parágrafo único** -- a proibição de que trata o caput deste artigo veta, em qualquer hipótese, o contato direto do usuário com as bombas de abastecimento de combustíveis que devem ser manuseadas por profissionais devidamente registrados pelas empresas para as quais prestam serviço.
+
+**Art. 2º** - Esta Lei entrará em vigor na data de sua publicação.
+
+**Art. 3º** - Revogam-se as disposições em contrário.
+
+Paço da Assembléia Legislativa do Estado da Paraiba, "Casa de Epitácio Pessoa", João Pessna, 18 de ngvembro de 1999.
+
+VOMINA DIN

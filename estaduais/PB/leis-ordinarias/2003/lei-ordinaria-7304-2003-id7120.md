@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 7.304, de 07 de janeiro de 2003
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 PUBLICAOf'I D!AHIO OFICIAL o r::~.:.TP.. DATA
 
 em, JS-/ 0( I O?J ~ ESTADO DA PARAÍBA ASSEMBLÉIA LEGISLATIVA CtlM ú Bpltúlo Pa!IOll

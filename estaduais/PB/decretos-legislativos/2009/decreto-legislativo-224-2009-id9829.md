@@ -13,6 +13,8 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 224, de 18 de junho de 2009
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 ESTADODAPARAíBA ASSEMBLÉIA LEGISLATIVA
 
 DECRETO LEGISLATIVO Nº 224, DE 18 DE JUNHO DE 2009.

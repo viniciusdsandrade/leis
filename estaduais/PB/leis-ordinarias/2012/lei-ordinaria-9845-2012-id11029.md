@@ -13,32 +13,62 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 9.845, de 06 de julho de 2012
 
-"" ~~. ~
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-m ~~-~1 , , , . , , .
+Certifico, para os devicos rins. que esta
 
-"
+LEI foi publicada no DOB. Nesta Data, 08: 07 2012 (Soa lúcia sá Gerancia Exseta da Berne do Logisiação da Casa Civii en Governador
 
-LEfN° 9.n4~ ,DE OG Of: JULrIO DE 2012 AUTORIA: DI<:PUTADA OLENIC\ ,\ IARANU !\O
+ESTADO DA PARAÍBA
 
-Determina que os clubes aquáticos, hotéi~ , pnrCjlJCS e similares n r"c alizaçlío e monitoramento lIlensal d:r qualidade da IÍgU:l utilizada c fi fixaçlío em loc a l visíve l do res u!tudo,
+LEI N° 9.845 , DE 06 DE JULHO DE 2012
 
-O GOVE RNADOR DO ESTADO DA PARAíUA:
+AUTORIA: DEPUTADA OLENKA MARANHÃO
 
-Fa ço saber qu e o Poder Lcgislativu d ec ret a e cu sa nciono li seguinte L ei:
+Determina que os clubes aquáticos, hotéis, parques e similares a realização e monitoramento mensal da qualidade da água utilizada e a fixação em local visível do resultado.
 
-Art. 1" Os clubes aq uáticos, parqu e~, ho téis c ou tros estabelecimentos que utilizem eq uip:ullentos s imil ares. in c lu s ive os de Illeno r proporção instal ados para uso co letivo em condomíni os, hoté is, pousadas, c lubes c outras institui ções, tieam obrigados a rea li za r cxame lllens:r1 da qualidade da água utili7~"lda nos res pectivos brinquedos, atrações c piscinas, bem como a alixar o resultado obtido pela anúlise de forma visíve l e e m local de livre acesso ao públi co, fazendo -se constar cm de staque a dota de exp irnçiío da valiebdc mensal da unúli se realizada.
+O GOVERNADOR DO ESTADO DA PARAÍBA:
 
-Pnníg!':lfo único . O monitoramento da qualidade da ólgua será feito com übst:: rvfmcia dos parâmelms es tabe lecidos $obn.: as condições mi crob io lógicas c parasilológicas pe lo Co n ~c lh () Nacional cio t\'leio Amb iente Oll cquivaknte.
+Faço saber que o Poder Legislativo decreta e eu
 
-Ar!. 2" QI18ndo a qualid ade da úl~ua nào atin gir os lim ites recomenehívei s, mediante contam inação que ponha e m ri sco ~l saúde do usuú ri o, licad vedado o uso tio equ ipamento de laze r al~ qlle haja subst ituição ou tratame nt o da ÚgllU com produtos de uso permitido e . clabo ra~ão de um a nova análise que ateste a sua qunlidade c a segurança !'J.( dos us uanos. I ~.
+sanciono a seguinte Lei:
 
-**Art. 3°** A infração às disposições ela presente Lei ucarrdará ao infrator Illult~ no va lor de R$ 500 (qu inhentos) reais por cada :\ll\uação, não obstante a imedinta interdiç50 do local pela Vi gilância Sa nitária Estadual.
+**Art. 1°** Os clubes aquáticos, parques, hotéis e outros
 
-Arl. 4° I\ S dcspesns decorrentes da prese nte Lei correrã o à conta de dotações orçall1entúrias pl'óprias , suplcll1cntadas se necessú rio ,
+estabelecimentos que utilizem equipamentos similares, inclusive os de menor proporção instalados para uso coletivo em condomínios, hotéis, pousadas, clubes e outras instituições, ficam obrigados a realizar exame mensal da qualidade da água utilizada nos respectivos brinquedos, atrações e piscinas, bem como a afixar o resultado obtido pela análise de forma visível e em local de livre acesso no público, fazendo-se constar em destaque a data de expiração da validade mensal da análise realizada.
 
-AI'r. 5" O Pode r Executivo ba ixaró os Atos que se lizercm necessários ;i regul ament aç ã(l da prese nte Lei , inclus ive quanto li 10 1'l11a de fisc a li za ção da l11esma, des ignando os P[lI'8111ctros pal'3 Hn,'tli se da <igua e credenci amento dos in sti tulos que podcrão rea lii'; 1r as anóli scs,
+**Parágrafo único.** O monitoramento da qualidade da
 
-A I' L 6· Esta Lei entr~ em vi go r na data de sua publ icação,
+água será feito com observância dos parâmetros estabelecidos sobre as condições microbiológicas e parasitológicas pelo Conselho Nacional do Meio Ambiente ou equivalente.
 
-PAL.ÁCIO DO GOVE RNO DO ESTADO DA PARAÍBA , em João Pessoa, Oli de julh o , de 2012; 124 0 da Proclama ção da Repúrca, , fI \ ( l u~j~, C~~-:r;j~J; RICARDO VIEIR,A. COUT I NHO G ovc/'nndot,
+**Art. 2°** Quando a qualidade da água não atingir os
+
+limites recomendáveis, mediante contaminação que ponha em risco a saúde do usuário, ficará vedado o uso do equipamento de lazer até que haja substituição ou tratamento da água com produtos de uso permitido e
+
+claboração de uma nova análise que ateste a sua qualidade e a segurança fil dos usuários.
+
+ESTADO DA PARAÍBA
+
+**Art. 3º** A infração às disposições da presente Lei
+
+acarretará ao infrator multa no valor de R$ 500 (quinhentos) reais por cada autuação, não obstante a imediata interdição do local pela Vigilância Sanitária Estadual.
+
+**Art. 4°** As despesas decorrentes da presente Lei
+
+correrão à conta de dotações orçamentárias próprias, suplementadas se necessário.
+
+**Art. 5°** O Poder Executivo baixará os Atos que se
+
+fizerem necessários à regulamentação da presente Lei, inclusive quanto à forma de fiscalização da mesma, designando os parâmetros para analise da água e credenciamento dos institutos que poderão realizar as análises.
+
+**Art. 6°** Esta Lei entra em vigor na data de sua
+
+publicação.
+
+PALÁCIO DO GOVERNO DO ESTADO DA
+
+PARAÍBA, em João Pessoa, ou de julho , de 2012; 124° da Proclamação da República.
+
+RICARDO VIEIRA COUTINHO
+
+Governador

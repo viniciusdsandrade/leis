@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.112, de 11 de dezembro de 2006
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 Pl&JcAOO NO DfARIO OFJCfAl NESTA DATA EM: .Jt.: I ,12\_ I , L Caaa Civil "ToGõv~·ôf ESTADO DA PARAÍBA
 
 LEI No a.112 ,DE 11 DE DEZEMBRO DE 2006

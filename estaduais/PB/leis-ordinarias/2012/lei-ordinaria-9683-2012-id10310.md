@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 9.683, de 20 de abril de 2012
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 Certifico, para os devidos fins, que esta
 
 LEI foi publicada no DOE, r~" ,1 'c,."~" Nesta Oal~-\_... I L''; .t,} r/~-- ,~" \_. . -~ (, <---- d6~:':9::;t··~-:;;;· Ger ncia Executiva de.""-~-- F;t:,glstro de I\W3 e Legislação da Casa Civil do Governador ESTADO DA PARAiBA

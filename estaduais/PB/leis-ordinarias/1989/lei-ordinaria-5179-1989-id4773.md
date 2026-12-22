@@ -13,22 +13,28 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.179, de 04 de setembro de 1989
 
-fl }~
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-' ' ' GOVERNO DA PARA ÍBA
+LEI N.° 5.179 , de 04 de setembro de 19 89
 
-LEI N.º 5.179 'de 04 de setem bro de 19 89
+Concede abono provisório e dá outras
 
-Conce de abono provi sório e dá outra s provid ências .
+providências.
 
-O GOVERNADOR DO ESTADO DA PARA ÍBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei;
+O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei;
 
-**Art. 10** - ~ conce dido aos servid ores do Poder Legis lativo ativos e inativ os um abono provi sório no valor de NCz$ 129,00 (cento e vinte e nove cruzad os novos ), para o mês de agosto .
+**Art. 1º** - E concedido aos servidores do Poder Legislativo ativos e inativos um abono provisório no valor de NCZ$ 129,00 (cento e vinte e nove cruzados novos), para o mês de agosto.
 
-**Art. 20** - Esta Lei entra em vigor na data de sua publi - cação , retroa gindo seus efeito s ao dia 10 de agosto de 1989.
+**Art. 2º** - Esta Lei entra em vigor na data de sua publicação, retroagindo seus efeitos ao dia 18 de agosto de 1989.
 
-**Art. 30** - Revog am-se as dispo sições em contr ário.
+**Art. 3º** - Revogam-se as disposições em contrário.
 
-PALÃCIO DO GOVERNO DO ESTADO DA PARA!BA, em João Pesso a, 04 de setemb ro de 1989; 1010 da Procla mação da Repúb lica.
+PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 04 de setembro de 1989; 1018 da Proclamação da República.
+
+GOVERNADOR, EM EXERCÍCIO
 
 /nvs
+
+09|189 05 La!.
+
+GOWERNADOR GABINETE CI

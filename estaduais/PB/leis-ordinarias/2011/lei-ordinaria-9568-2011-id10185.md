@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 9.568, de 06 de dezembro de 2011
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 Certifico, para os devidos fins, que esta
 
 LEI foi publicada no DOE, Ne.ta !;>ata, 1;l1 1.2 L2 () 11 I~), /' I. g/1~~\:.d0 -"('"3 Gerência Exocutiva de Hogistro de Atos 9 Legislação da Casa Civil do Governador

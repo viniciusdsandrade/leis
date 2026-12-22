@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 7.721, de 27 de abril de 2005
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 PUBLICADO NO DIARIO ,..~,C!AL NEST/\ DAT/'. Em, ~ t\_À\_ 1...QJ.:. GAB!NETE CIVJLOO GOVERNADO~ ESTADO DA PARAÍBA ASSEMBLÉIA LEGISLATIVA Casa de Epilácio Pessoa !f
 
 LEI Nº 7. 721, DE 27 DE abril DE 2005

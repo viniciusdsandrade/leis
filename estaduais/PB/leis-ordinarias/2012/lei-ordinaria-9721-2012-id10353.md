@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 9.721, de 29 de maio de 2012
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 Certifico. para os devídos iins. que esta
 
 LEI foi publicada no DOE, Ne.t. Data, ~\_º.fL.Lgc:!.:< =",...,.~~'1 ~.b.;~.. ~0.: GerlH'W!1i bWGutl"'fj dt! fi:Qgio3trO Jo At\J~~ v legislação da Car.2 Civil do Governador

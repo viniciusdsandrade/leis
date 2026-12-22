@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.129, de 26 de dezembro de 2006
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 pUBLICADO NO OIAqlO OACIAL NESTA DATA EM:...'f:J\_1· \_/...f.. ...0 6 Casa ClvU do Governador
 
 LEI Nº a.129 ,DE 26 DE DEZEMBRO DE 2006

@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 185, de 26 de maio de 2023
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 Certifico, para os devidos fins, que esta /\ ,.í.: r, '75\?' {><1 r.
 
 LEI COMPLEMENTAR foi publicada no r , .\_ DOE\_. Ne\_§laData4~1/. . 0...5.J~ ~~ -~ C/wO\ ~cili\_S-Q Geíência E:<e:::i..!liva de Registro de Atos c-

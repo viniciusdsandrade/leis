@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 7.887, de 02 de dezembro de 2005
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 O NO Ol~R\0 Of\C\AL j>uBUCA~ESl A OAl A 6 - cu: '1 I f J.. . .I .(J....o-- ;./...-··· ...d.. Governader
 
 \* 1-'"' casa ······ C\vil o

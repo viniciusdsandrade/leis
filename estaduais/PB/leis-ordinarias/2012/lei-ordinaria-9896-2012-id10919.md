@@ -13,34 +13,46 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 9.896, de 05 de outubro de 2012
 
-Certifico. pam os dc',-:éos fins . que esta I\_EI foi pu!)lj ,":'" " "" n ,'" [' O'" \_ ·· \_ ~ · ·' ~ ~ ~f
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-NO" la 03 lO , .Q]-J, frL.J..J!,gjJ. LkJU.1J2l. ~ ' ,- ' ..- ~ G ê ' E ,- - ~""'-,-
+Certifico, para os devidos fins, que esta
 
-• ur neta xacutivu (Ic I~ ~! g i slro i.! 1~ A W!i :1 L egi s laç~o da Ca!:3 Ci·.. !! do Goverr:3 d'J(
+LEI foi publicada no DOE, Nesta Data, Ø7l.10 120/2
+
+Gerência Executiva de Registro de Atos a Legislação da Casa Civil do Governador
 
 ESTADO DA PARAÍBA
 
-LEI N° 9.896 , DE 05 DE OUTUBRO DE 2012 AtITORIA: DEPUTADO BRANCO MENDES
+LEI N° 9.896 , DE 05 DE OUTUBRO DE 2012
 
-Dispõe sobre a instituição de ('arnpanha permanente para a manutenção dos mananciais, rios, lagos e açudes no âmbito do Estado da Paraíba c dá outras providências.
+AUTORIA: DEPUTADO BRANCO MENDES
 
-o GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
+Dispõe sobre a instituição de campanha permanente para a manutenção dos mananciais, rios, lagos e açudes no âmbito do Estado da Paraíba dá outras providências.
 
-Art. 1" O Poder Executivo instituirá uma campanha permanente para promover a participação da iniciativa privada, através de Parcerias Público-Privada, em açõt:s que visem à revitalização e rec upe ração dos mananciais, rios lagos e açudes no âmbito do Estado da Parníba.
+O GOVERNADOR DO ESTADO DA PARAÍBA:
 
-**Parágrafo único.** A patiicipação de quc trata o capul deste artigo se dará através da doaçã(1 de recursos linanceiros, doação de eq uipamentos, mão-de-obra e outras formas estabelecidas em regulame nto e de acordo com a legislação em vigor.
+Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-Art. 2" A pessoa jurídica participante pode divul gar, para tins promocionais e publicitários. as ações praticadas em benefícios da revitaliz.ação e recupcração dos rios, lagos e açudes no âmbito do Estado da Paraíba, nos termos estabekcidos em regulamentação do Poder Executivo.
+**Art. 1°** O Poder Executivo instituirá uma campanha permanente para promover a participação da iniciativa privada, através de Parcerias Público-Privada, em ações que visem à revitalização e recuperação dos mananciais, rios lagos e açudes no âmbito do Estado da Paraíba.
 
-EST AnO DA I' ARAÍBA
+**Parágrafo único.** A participação de que trata o caput deste artigo se dará através da doação de recursos financeiros, doação de equipamentos, mão-de-obra e outras formas estabelecidas em regulamento e de acordo com a legislação em vigor.
 
-Art. 3" A [orm:1 dc participação dos órgãos da Administração Pública Estadual direta e indireta e demais providências necessárias à realização da campan ha pr~ vista nesta Lei serão estabelecidas em regulamento.
+**Art. 2º** A pessoa jurídica participante pode divulgar, para fins promocionais e publicitários, as ações praticadas em beneficios da revitalização e recuperação dos rios, lagos e açudes no âmbito do Estado da Paraíba, nos termos estabelecidos em regulamentação do Poder Executivo.
 
-**Art. 4°** O Podcr Executivo regulamentará esta Lei no prazo de 90 (noventa) dias, contados da data de sua publicação.
+ESTADO DA PARAÍBA
 
-Ali. 5° Esta Lei entra em vigor na data de sua publicação.
+**Art. 3°** A forma de participação dos órgãos da Administração Pública Estadual direta e indireta e demais providências necessárias à realização da campanha prevista nesta Lei serão estabelecidas em regulamento.
 
-PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 05 de outubro , de 2012; 1240 da Proclamação da Rr\lica. . '
+**Art. 4°** O Poder Executivo regulamentará esta Lei no prazo de 90 (noventa) dias, contados da data de sua publicação.
 
-RI~~JkUTlNl;Governador I
+**Art. 5°** Esta Lei entra em vigor na data de sua publicação.
+
+PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 05 de outubro , de 2012; 124° da Proclamação da República.
+
+1). conto
+
+can
+
+RICARDO VIEIRA COUTINHO
+
+Governador

@@ -13,30 +13,38 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 9.042, de 30 de dezembro de 2009
 
-Certiti..-c'. p;Jf,l 0$ devidos flns\_ li:.'~: ,;~;l, LE: f:); i-'."! :' O," \_ , •• ' . : " [ :-:2:.;[1: i),: :\_;'1 ..J..L.;.:.L~ .. M..:Jg . ~.o;z.".,1..;.,;y,1.,ç..~\_~;'-~{ ..~~" ... ''' ..... H.
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-,;::. :,:, -" u..I,,·
+Certifico, para os devidos fins. sae est LE P0\*.\*•300C node Dela
 
-LEI N. 9.042 \* ESTADO DA PARAisA
+VeJa Mai
 
-DE,30 DE DEZEMBRO DE 2009
+ESTADO DA PARAÍBA
+
+LEI N. 9.042 DE, 30 DE DEZEMBRO DE 2009
 
 AUTORIA: DEPUTADO MANOEL LUDGÉRIO
 
-Dispõe sobre a Ouvidoria da Assembléia legislativa do Estado da Paraíba.
+Dispõe sobre a Ouvidoria da Assembléia Legislativa do Estado da Paraíba.
 
-O GOVERNADOR DO ESTADO DA PARAisA:
+O GOVERNADOR DO ESTADO DA PARAÍBA:
 
-Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte lei:
+seguinte Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte lei:
 
-**Art. 1°** Os cargo,s de Ouvidor Público e de Ouvidor Adjunto serao providos por mandato. na forma estabelecida no art. 4 u , da Resolução n~ 696/01, da Assembléia Legislativa, permitida a recondução para um mandato imediatamente subsequentc.
+**Art. 1°** Os cargos de Ouvidor Público e de Ouvidor Adjunto serão providos por mandato, na forma estabelecida no art. 4", da Resolução n° 696/01, da Assembléia Legislativa, permitida a recondução para um mandato imediatamente subsequente.
 
-**§ 10** A escolha dOI uuvidor Público e do Ouvidor Adjunto ser,~ re8ilzada sempre no mês de março. comiposse 15 (quinze) dias após a escolha
+**§ 1º** A escolha do uuvidor Público e do Ouvidor Adjunto será realizada sempre no mês de março, comiposse 15 (quinze) dias após a escolha
 
-**§ 2°** Os mandatos dos atuais Ouvidor e Ouvidor Adjunto terj dur3ç,j:) até o dia 15 de março de 2011.
+**§ 2°** Os mandatos dos atuais Ouvidor e Ouvidor Adjunto terá duração até o dia 15 de março de 2011.
 
-Art. 2" Esta Lei er,,,·a em vigor na data de sua publlcaçao
+**Art. 2°** Esta Lei emia em vigor na data de sua publicação
 
-Art. 3" Revogam-?e as disposições em contrario.
+**Art. 3°** Revogam-se as disposições em contrário.
 
-PALÁCIO DO GOVERNO DO ESTADO DA PARAisA. '''" Joáu Pessoa, JO de dezembro de ?üU9. 121" da Proclamação da Republlcd /, /-j I illl/ (,i / JOSÉ ~I1GlNW"4"'t.f,t~V Governador de Estado
+PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA. em João Pessoa. de dezembro de 2009. 121º da Proclamação da Republica
+
+0.11/1
+
+JOSE ARNO MARINHAN
+
+Governador de Estado

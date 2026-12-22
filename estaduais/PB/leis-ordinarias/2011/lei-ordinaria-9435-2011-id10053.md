@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 9.435, de 06 de setembro de 2011
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 LEI N° 9.435 , DE 06 DE SETEMBRO DE 2011 AUTORIA: DEPUTADO JOÃO GONÇALVES
 
 Reconhece de Utilidade Pública a Associação de Proteção do Meio Ambiente e da Natureza Natural ASMANN, localizada no Município de João Pessoa, neste Estado.

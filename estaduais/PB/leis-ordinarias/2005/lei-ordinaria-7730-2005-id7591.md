@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 7.730, de 10 de maio de 2005
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 roBllCAOO NO OIARIO OFl!.;IAi. NESTA DATA E \_,il\_1 5 /QÔ · ~NEiE CML OOQOvéRNADO~
 
 LEI Nº 7. 730 ' DE 10 DE MAIO DE2005

@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 7.944, de 10 de janeiro de 2006
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 PUBLICADO NO OIARIO OFICIAL NEST \ ['f,Ti\
 
 EM:... A. A. / ol . . IÍL .1 .•• Casa Civil do Governador Obs: Os Ane~os estão encadernado~ em 3 volumes em esp)ral.

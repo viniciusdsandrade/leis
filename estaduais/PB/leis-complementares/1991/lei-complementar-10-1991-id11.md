@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 10, de 01 de agosto de 1991
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 e.,w~ '\* a.. 5J.,,.,,,., f'J.ssemlléia 12.egislaiida Casa de kpíláclo Pessoa
 
 LEI COMPLEM:õNTAR N!l0/91 , de 01 de 1 agosto de 1991

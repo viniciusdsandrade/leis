@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.294, de 16 de agosto de 2007
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 Cortlfico, para os devidos fins, que esta L.EI foi publicada no DOE, nesta Data
 
 ="'0'., Xv>" pt !~

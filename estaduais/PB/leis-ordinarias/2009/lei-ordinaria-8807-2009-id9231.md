@@ -13,22 +13,36 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.807, de 21 de maio de 2009
 
-Sttl
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-(;f'rt11.;1'" Execullvc df-' F~e:g1c;tr 1J• ·A .. · I··. I:J A~d Caso C'"'' oG·,; ESTADO OA PARAÍBA ASSEMBLtiA LEGISLATIVA Casa de Epitácio Pessoa
+certifico, para os devidos fins, que esta DOE, nesta Dat
+
+23 05 21 dicia Já
+
+Gerência Executiva de Registro de Atos e t.entslacão da Casa Civi do Govemador
+
+ESTADO DA PARAÍBA
+
+ASSEMBLEIA LEGISLATIVA
+
+Casa de Epitácio Pessoa
 
 LEI N° 8.807, DE 21 DE MAIO DE 2009
 
-Dispõe sobre a ·inclusão do nome do parlamentar em publicação de leis c dá outras providências.
+Dispõe sobre a inclusão do nome do parlamentar em publicação de leis e dá outras providências.
 
-O PRESIDENTE DA ASSEMBL~:IA LEGISLATIVA DO F:STADO DA PARAÍBA Faz saber que a Assembléia I ,cgislativa decreta, c cu, em razão da sanção tácita, nos termos do § 3° c/c o 7°, do art. 65 , da Constituição Estadual, Promulgo a seguinte Lei :
+O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA DO ESTADO DA PARAÍBA
 
-**Art. 1°** As Leis Estaduais, sancionadac:; ou promulgadas, dcvcrno incluir o nome do autor do projeto, no caso de ser ele Deputado Estadual .
+Faz saber que a Assembléia Legislativa decreta, e cu, em razão da sanção tácita, nos termos do $ 3° c/e o 7º, do art. 65, da Constituição Estadual, Promulgo a seguinte Lei:
 
-**Art. 2°** Esta Lei entra em vigor na data de sua publicação.
+**Art. 1º** As Leis Estaduais, sancionadas ou promulgadas, deverão incluir o nome do autor do projeto, no caso de ser cle Deputado Estadual.
 
-**Art. 3°** Revogam-se as disposições em contrário.
+**Art. 2º** Esta Lei entra cin vigor na data de sua publicação.
 
-Paço da Assembléia Legislativa 9 Esta d Paraíba, "Casa de Epitácio l~essoa", João Pess~J21 de '(aí? c 20Ó9. I /1 /L. '-- I - , ... /< ~I
+**Art. 3º** Revogam-se as disposições em contrário.
 
-ART~UR CUNII LIMA j President
+Paço da Assembléia Legislativa do Estado dà Paraíba, "Casa de Epitácio Pessoa" João maio 2009.
+
+ARTHUR CUNHA LIMA
+
+Presidente

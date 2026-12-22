@@ -13,22 +13,32 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 9.885, de 27 de setembro de 2012
 
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
+
+Certifico, para os devidos line que esia
+
+LEI foi publicade r: COE. Nosta Data, 28 1 207 2 15
+
+Gerência Executiva de Registro de Atos u Legislação da Casa Civil do Governador
+
 ESTADO DA PARAÍBA
 
-LEI N° 9.885 ,DE 27 DE SETEMBRO DE 2012 AUTORIA: DEPUTADO TROCÓLLI JÚNIOR
+LEI N° 9.885 , DE 27 DE SETEMBRO DE 2012
 
-Denomina de Amir Gaudêncio de Queiroz () Centro Turístico de Tambaú, localizado no Município de João Pessoa, neste Estado.
+AUTORIA: DEPUTADO TROCÓLLI JÚNIOR
 
-O GOVERNADOR DO ESTADO DA PARAÍBA :
+Denomina de Amir Gaudêncio de Queiroz 0 Centro Turístico de Tambaú, localizado no Município de João Pessoa, neste Estado.
+
+O GOVERNADOR DO ESTADO DA PARAÍBA:
 
 Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-Art. lO Fica denominado de Am ir Gaudêncio de Queiroz o Centro Turístico de Tambaú, localizauo no Muuicípio de João Pessoa, neste Estado.
+**Art. 1°** Fica denominado de Amir Gaudêncio de Queiroz o Centro Turístico de Tambaú, localizado no Município de João Pessoa, neste Estado.
 
-Ar!. 2° Esta Lt'i entra em vigor lia data de sua publ icação.
+**Art. 2º** Esta Lei entra em vigor na data de sua publicação.
 
-PAL.ÁCIO DO GOVERNO DO ESTADO DA
+PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 27 de setembro , de 2012; 124° da Proclamação da República.
 
-PARAÍBA, em João Pessoa. 27 de sctp.rnbro , de 20 12: 124 ela Proclamação da ~ública. .! .\ . .
+RICARDO VIETRÀ COUTINHO
 
-\ Ity ~? C~~/l RI(:~ VIEIHA COUT I NHO Governador
+Governador

@@ -13,22 +13,24 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 9.281, de 17 de dezembro de 2010
 
-Gi"; t"0rH::;Z. i::';,(Z'C:<}:i: /~~ ~ 1 ,r.! HeQi·~;trG (;.;:l ,~\;"Oz.: '.' L cr; l s ! (l(;t~o !~:;i (;;:'lSú C ;I.";i (In ç';(i'lnr; : ~ I (~ 0 '
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI N° 9 : 28 1 ,DE 1 7 DE dezembro DE 2010 AlJTORIA: DEPUTADO ASSIS QUINTANS
+Certifico, para os devidos ins. cor tost LE fol pubicade no DOE. neste Dere 4832 200 270 mia -á Gerencia Executiva do Registro do Atos e Legislação da Caso Civil do Govemador
 
-Denomina de Jairo Aircs Caluêtc, a Escola Estadual de Ensino Fundamcntal e Médio, que foi constwída Ile!o Governo do Estado no Município de Parari, neste Estado.
+LEI N° 9:281 ABTORGA: DEPUTADO ASSIS QUINTANS DE dezembro DE 2010
+
+AUTORIA: DEPUTADO ASSIS QUINTANS
+
+Denomina de Jairo Aires Caluête, a Escola Estadual de Ensino Fundamental e Médio, que foi construída pelo Governo do Estado no Município de Parari, neste Estado.
 
 O GOVERNADOR DO ESTADO DA PARAÍBA:
 
-Faço saber que o Poder LcgislatiYo decrcta e cu sanciono a seguinte Lci:
+Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 10** Fica denominada de J urro Aires Caluête, u Escola Estadual de Ensino FW1damentul e Médio, que foi construída pelo Governo do Estado no Município de Parari, nestc Estado,
+**Art. 1°** Fica denominada de Jairo Aires Caluête, a Escola Estadual de Ensino Fundamental e Médio, que foi construída pelo Governo do Estado no Município de Parari, neste Estado.
 
-**Art. 20** Esta Lci entra em vigor na data de publicação,
+**Art. 2°** Esta Lei entra em vigor na data de publicação.
 
-PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA , cm Jono Pe~soa i 7 de , , ae zemoro I'] ,-, , , de 2010; 1220 d~ Proclamação da RepúbLi 1 T
+PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoay7 de dezembro, de 2010; 122° da Proclamação da República
 
-l~ i Y/////fi -:tA1-L" /4/12/4, JOsWtANG trMARAN iG 'crnadClI"
-
-i
+JOSE/PARCINO ARANHÃO

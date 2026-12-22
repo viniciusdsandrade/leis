@@ -13,24 +13,46 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 9.074, de 09 de abril de 2010
 
-LEI N'. 9.074 PE 09 DE ABRIL DE 2010 AUTORIA: PODER JUDICIÁRIO
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Dispõe sobre a criação de gratificação específica em favor do servidor que estiver exercendo efetivamente a função de motorista do Tribunál de Justiça do Estado.
+Certifico, para os devidos (15, tu tel foi publicada no D06. nestaData 10134128/6 -Credu Gerência Executiva de Registro de Atos q Legislação da Casa Civil do Governador
 
-o GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
+LEI N°. 9.074 DE 09 DE ABRIL DE 2010
 
-**Art. 10** Fie.a criada Gratificação Específica para Motorista - GEM - que será paga ao servidor que estiver eXfircendo efetivamente a função de motorista do Trib1jllal de Justiça do Estado:
+AUTORIA: PODER JUDICIÁRIO
 
-**Parágrafo único.** O valor da gratificação devida ao motorista, córresponderá ao disposto no Anexo desta Lei.
+Dispõe sobre a criação de gratificação específica em favor seryidor que estiver exercendo efetivamente a função de motorista do Tribunäl de Justiça do Estado.
 
-**Art. 2°** É vedado o pagamel).to da gratificação disposta no caput do art. lP -desta Lei ao motorista que houver sido nomeado para ocupar targo de provimento em comissão.
+O GOVERNADOR DO ESTADO DA PARAÍBA:
 
-Art. 3°,Esta ~i entra em vigor na· data de 'sua publicaçãp.
+Faço saber que o Poder Legislativo decreta e eu sanciono a
+
+seguinte Lei:
+
+**Art. 1°** Fica criada Gratificação Específica para Motorista -
+
+TEM - que será paga ao servidor que estiver exercendo efetivamente a função de motorist lo Tribunal de Justiça do Estado
+
+**Parágrafo único.** O valor da gratificação devida ao motorista,
+
+corresponderá ao disposto no Anexo desta Lei.
+
+**Art. 2º** É vedado o pagamento da gratificação disposta no
+
+caput do art, 1º desta Lei ao motorista que houver sido nomeado para ocupar cargo de provimento em comissão.
+
+**Art. 3º** Esta Lei entra em vigor na data de sua publicação.
 
 **Art. 4°** Revogam-se as disposições em contrário;
 
-PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA. em João Pe550~. 09 de abril de 2010; 122' da Próc!arnaçào da República.
+PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA,
 
-Gove nadar
+em João Pessoa, 09 de 2010; 122° da Proclamação da República.
 
-ANEXO ÚNICO , ICATEGORIA GEM - Gratificação específica para I \_ \_ \_ \_ \_ \_+mQtorista ----- IMot~~ista R$ 878,64
+Governador
+
+ANEXO ÚNICO
+
+CATEGORIA GEM - Gratificação específica para motorista
+
+Motorista R$ 878,64

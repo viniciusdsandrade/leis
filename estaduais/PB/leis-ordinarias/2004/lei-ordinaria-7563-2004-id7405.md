@@ -13,24 +13,26 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 7.563, de 13 de maio de 2004
 
-ESTADO DA PARAÍBA
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI N" 1. 563 ,DE 13 DE wuo DE 2004
+LEI N° 7.563 , DE 13 DE MAIO DE 2004
 
 Denomina de Josefa Silva Motta (Zefinha Motta) o Escritório do SINE, localizado na cidade Patos, neste Estado.
 
 O GOVERNADOR DO ESTADO DA PARAÍBA:
 
-Faço saber que o Poder Legíslativo oecreta e eu sanciono
+Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 1º** - Fica denominado de Josefà Silva Motta (Zefinha Motta) o Escritório do SINE - Sistema Nacional de Empregos -, órgão subordinado à Secretaria de Estado da Ação Social, sedíado na cidade de Patos, neste Estado.
+**Art. 1°** - Fica denominado de Josefa Silva Motta (Zefinha Motta) o Escritório do SINE — Sistema Nacional de Empregos -, órgão subordinado à Secretaria de Estado da Ação Social, sediado na cidade de Patos, neste Estado.
 
 **Art. 2°** - Esta Lei entra em vigor na data de sua publicação.
 
 **Art. 3°** - Revogam-se as disposições em contrário.
 
-PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA,emJoãoPessoa, 13 de maio de 2004; 116º da Proclamação da República.
+PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 13 maio de 2004; 116° da Proclamação da República.
 
-Governador
+SSIO CUNHA LIMA Governador
 
-PUBLICAl)O DIÁRIO OFICIAL 1STA DATA Em• .!~ta5 !04. 'lABINETE CIVIL DO GOVERNADQll
+PUBLICADO DIÁRIO OFICIAL
+
+NESTA DATA 14/05 02 GABINETE CIVIL DO GOVERNADOR

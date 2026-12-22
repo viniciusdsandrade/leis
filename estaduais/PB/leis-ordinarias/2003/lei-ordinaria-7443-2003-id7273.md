@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 7.443, de 07 de novembro de 2003
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 PUBLICADO DIÁeIO OFICIAL NESTA DATA
 
 Em, /) J 1 ~ lP.J. ESTADO DA PARAíBA GABINETE C!V!L DO GOVERNADOR

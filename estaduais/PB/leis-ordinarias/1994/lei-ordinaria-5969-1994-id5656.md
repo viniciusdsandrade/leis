@@ -13,110 +13,138 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.969, de 25 de novembro de 1994
 
-- GOVERNO DA PARAÍBA
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI N.º 5.969 ' de 25 de novembro de 19 94
+LEI N.º 5.969 , de 25 de novembro de 19 94
 
-Dispõe sobre a Estrutura Organizacional básica do Instituto de Terras e Planejamento Agrícola do Estado da Paraíba - INTERPA-PB, e dá outras providências.
+Dispõe sobre a Estrutura Organizacional básica do Instituto de Terras Planejamento Agrícola do Estado da Paraíba - INTERPA-PB, e dá outras providências.
 
-O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanc10no a seguinte Lei:
+O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 12** - A estrutura organizacional básica do Instituto de Terras e Planejamento Agrícola do Estado da Paraíba - INTERPA-PB, criado pela Lei 5.517, de 28 de novembro de 1991, autarquia estadual, vinculada à Secretaria de Agricultura, Irrigação e Abastecimento, é a definida com esta Lei e pelo Regimento Interno a ser aprovado por Decreto do Chefe do Poder Executivo.
+**Art. 1º** - A estrutura organizacional básica do Ins-
 
-**Art. 22** - A Administração do INTERPA-PB compõe-se de:
+tituto de Terras e Planejamento Agrícola do Estado da Paraíba - INTERPA-PB, criado pela Lei 5.517, de 28 de novembro de 1991, autarquia estadual, vinculada à Secretaria de Agricultura, Irrigação e Abastecimento, é a definida com esta Lei e pelo Regimento Interno a ser aprovado por Decreto do Chefe do Poder Executivo.
 
-I - õrgãos de Direção Superior
+**Art. 2º** - A Administração do INTERPA-PB compõe-se
+
+de:
+
+I - Orgãos de Direção Superior
 
 a) Conselho Deliberativo (CODEL)
 
 b) Presidência (PRESI)
 
-II - õrgãos de Assessoramento
+II - Órgãos de Assessoramento
 
-a) Chefia de Gabinete (GABIN)
+al Chefia de Gabinete (GABIN)
 
 b) Procuradoria Jurídica (PROJU)
 
 c) Assessoria Especial (ASSES)
 
-III - Õrgãos de Direção Programática e Instrumental
+III - Orgãos de Direção Programática e Instrumental
 
 a) Diretoria Técnica (DIRET)
 
 b) Diretoria Administrativa (DIRAD)
 
-CAE/nvs
+CAE/nvs EXATO NO D. OFICIAL
 
--- k 'A D O '
+a 26
 
-. . ~G.
+-/1. DO GOV:P: 1.098 mereta GOVERNO DO ESTADO DA PARAÍBA -2-
 
-. , , GOVERN O DO ESTADO DA PARAIBA -2-
+IV - Orgãos de Execução Central
 
-IV - Õrgãos de Execução Central
+a) Coordenadoria de Planejamento (CPLAN)
 
-a) Coorden adoria de Planejam ento (CPLAN)
+b) Coordenadoria de Ação Fundiária (COAFU)
 
-b) Coorden adoria de Ação Fundiár ia (COAFU)
+c) Coordenadoria de Administração e Finanças (COAFI)
 
-c) Coorden adoria de Adminis tração e Finança s (COAFI)
+V - Órgãos de Execução Instrumental
 
-V - Õrgãos de Execução Instrum ental
+a) Núcleo de Planejamento (NPLAN)
 
-a) Núcleo de Planejam ento (NPLAN)
+b) Núcleo de Acompanhamento e Avaliação (NUAVI)
 
-b) Núcleo de Acompan hamento e Avaliacã o(NUAV I)
+c) Núcleo de Estatística e Documentação (NEDOC)
 
-c) Núcleo de Estatis tica e Documen tacão(NED OC)
+d) Núcleo de Informática (NUINF)
 
-d) Núcleo de Informá tica (NUINF)
+e) Núcleo de Recursos Fundiários (NUREF)
 
-e) Núcleo de Recursos Fundiár ios (NUREF)
+f) Núcleo de Cartografia e Agrimensura (NCART)
 
-f) Núcleo de Cartogr afia e Agrimen sura (NCART)
+g) Núcleo Jurídico (NUJUR) g.1.) Setor de Discriminação e Regularização (SEDIR)
 
-g) Núcleo Juridico (NUJUR) g.1.) Setor de Discrim inação e Regular ização (SEDIR) g.2.) Setor de Titulacã o (SETIT)
+g.2.) Setor de Titulação (SETIT)
 
-h) Núcleo de Adminis tração (NUCAD) h.1.) Setor de Pessoal (SEPES) h. 2.) Setor de Recursos Humanos (SERHU) h. 3.) Setor de Serviços Gerais e Transpo rte (SEGET) h. 4.) Setor de Materia l e Patrimôn io(SEMA P) h.5.) Setor de Revisão e Reprogra fia(SETR E)
+h) Núcleo de Administração (NUCAD)
 
-i) Núcleo de Finanças (NUFIN) i.1.) Setor de Finança s (SEFIN) i.2.) Setor de Contabi lidade (SECON)
+h.1.) Setor de Pessoal (SEPES) h.2.) Setor de Recursos Humanos (SERHU) h.3.) Setor de Serviços Gerais e Transporte (SEGET) h.4.) Setor de Material e Patrimônio (SEMAP) h.5.) Setor de Revisão e Reprografia (SETRE)
 
-j) Núcleos Regiona is (NUREG)
+i) Núcleo de Finanças (NUFIN)
 
-**Art. 30** - O Conselho Deliber ativo, Õrgão colegiad o de supervis ão, orientaç ão e delibera ção superio r, tem a seguinte com posição:
+i.1.) Setor de Finanças (SEFIN) i.2.) Setor de Contabilidade (SECON)
 
-I - O Secretá rio da Agricul tura, Irrigaçã o e Abas- tecimen to, que exercerá a Presidên cia;
+j) Núcleos Regionais (NUREG)
 
-II - O Diretor Presiden te do INTERPA -PB que exercerá a Secreta ria Executiv a;
+**Art. 3º** - O Conselho Deliberativo, Orgão colegiado de supervisão, orientação e deliberação superior, tem a seguinte com posição:
 
-\* GOVERNO DO ESTADO DA PARAIBA -3-
+I - O Secretário da Agricultura, Irrigação e Abastecimento, que exercerá a Presidência;
 
-III - O Superi ntende nte Region al do Institu to Nacional de Coloni zação e Reform a Agrári a (INCRA) ;
+II - O Diretor Presidente do INTERPA-PB que exercerá a Secretaria Executiva;
 
-IV - O Presid ente da Federa ção dos Trabal hadore s na Agricu ltura do Estado da Paraíb a (FETAG );
+GOVERNO DO ESTADO DA PARAÍBA -3-
 
-V - O Presid ente da Federa ção da Agricu ltura do Estado da Paraíb a (FAEPA );
+III - O Superintendente Regional do Instituto Nacional de Colonização e Reforma Agrária (INCRA) ;
 
-VI - O Presid ente da Empres a Estadu al de Pesqui sa A gropec uária da Paraíb a (EMEPA -PB);
+IV - O Presidente da Federação dos Trabalhadores na Agricultura do Estado da Paraíba (FETAG);
 
-VII - O Presid ente da Empres a Paraiba na de Abaste cimento e Serviço s Agríco las (EMPASA);
+V - O Presidente da Federação da Agricultura do Estado da Paraíba (FAEPA);
 
-VIII - O Presid ente do Sindic ato dos Funcio nários do INTERP A-PB.
+VI - O Presidente da Empresa Estadual de Pesquisa A gropecuária da Paraíba (EMEPA-PB);
 
-Art. 4Q - As atribui ções e compet ências dos órgãos que integra m a estrutu ra, objeto desta lei serão definid as no Regime g to Interno INTERPA, a ser baixad o por decreto govern amenta l.
+VII - O Presidente da Empresa Paraibana de Abastecimento e Serviços Agrícolas (EMPASA) ;
 
-Art. SQ - O quadro de direção do INTERPA é o constante do anexo único a esta lei, cujos cargos perceb erão os venci- mentes e vantag ens atribuí das aos cargos de igual simbol ogia da Admi nistraç ão Direta do Estado .
+VIII - O Presidente do Sindicato dos Funcionários do INTERPA-PB.
 
-Art. 6Q - Ficam conval idados os atos técnico s e admin istrativ os executa dos desde a criação do Institu to, e necess á- rio ao seu funcion amento .
+**Art. 4º** - As atribuições e competências dos órgãos que integram a estrutura, objeto desta lei serão definidas no Regimen to Interno INTERPA, a ser baixado por decreto governamental.
 
-Art. 7Q - Esta lei entra em vigor na data de sua publica ção, revoga ndo-se as dispos ições em contrá rio.
+**Art. 5º** - O quadro de direção do INTERPA é o constante do anexo único a esta lei, cujos cargos perceberão os vencimentos e vantagens atribuídas aos cargos de igual simbologia da Admi nistração Direta do Estado.
 
-PALÃCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa , 25 de novembro de 1994; 1060 da Proclam ação da República.
+**Art. 6º** - Ficam convalidados os atos técnicos administrativos executados desde a criação do Instituto, e necessário ao seu funcionamento.
 
-â GO VER NO DO ESTADO DA PAOAIBA -4-
+**Art. 7º** - Esta lei entra em vigor na data de sua publicação, revogando-se as disposições em contrário.
 
-ANEXO ONICO QUADRO DE DIREÇÃO DO INS TITU TO DE TERRAS E PLANEJAMENTO AGRtCOLA DO ESTADO DA PARA!BA - INT ERP A/P B
+PALÁCIO DO GOVERNO DO ESTADO DA PARAIBA, em Pessoa, 25 de novembro de 1994; 1069 da Proclamação da República.
 
-CARGOS COMISSIONADOS E FUNÇÕES GRATIFICADAS QUANTIDADE StMBOLO
+CÍCERO DE DEERNADOR BALH
 
-Che fe de Gab ine te 1 DAS -1 Che fe de Pro cur ado ria 1 DAS -1 Ass ess oria Esp eci al 3 DAS -2 Coo rden ado r 3 DAS -2 Ger ente de Núc leo 14 DAS -3 Che fe de Set or 9 DAS -4 Sec retá ria do Pre sid ent e 2 DAS -5 Sec retá ria do Dir eto r Ad min istr ativ o 2 DAS -5 Sec retá ria do Dir eto r Téc nico 2 DAS -5 Sec retá ria do Che fe de Gab inet e 1 DAS -5 Sec retá ria da Pro cur ado ria Jur ídic a 1 DAS -5 Mo tori sta da Pre sid ênc ia 1 DAS -5 Mo tori sta da Dir eto ria 2 DAS -6
+GOVERNO DO ESTADO DA PARAÍBA -1-
+
+ANEXO ÚNICO QUADRO DE DIREÇÃO DO
+
+INSTITUTO DE TERRAS E PLANEJAMENTO AGRÍCOLA
+
+DO ESTADO DA PARAÍBA - INTERPA/PB
+
+CARGOS COMISSIONADOS E
+
+| FUNÇÕES GRATIFICADAS | QUANTIDADE | SIMBOLO |
+|---|---|---|
+| Chefe de Gabinete | 1 | DAS-1 |
+| Chefe de Procuradoria | 1 | DAS-1 |
+| Assessoria Especial | 3 | DAS-2 |
+| Coordenador | 3 | DAS-2 |
+| Gerente de Núcleo | 14 | DAS-3 |
+| Chefe de Setor | 9 | DAS-4 |
+| Secretária do Presidente | 2 | DAS-5 |
+| Secretária do Diretor Administrativo | 2 | DAS-5 |
+| Secretária do Diretor Técnico | 2 | DAS-5 |
+| Secretária do Chefe de Gabinete | 1 | DAS-5 |
+| Secretária da Procuradoria Jurídica | 1 | DAS-5 |
+| Motorista da Presidência | 1 | DAS-5 |
+| Motorista da Diretoria | 2 | DAS-6 |

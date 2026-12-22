@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 540, de 10 de setembro de 1951
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 aovÊRNO DA PARAi'BA
 
 LEI N. 540 de 10 de .et1tublV" · de 19 51.

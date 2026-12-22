@@ -13,60 +13,38 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.904, de 29 de abril de 1994
 
-GOVERNO DA PARAlBA
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI N.o 5.904 , de 29 de abril de 1994
+LEI N.° 5.904 , de 29 de abril de 1994
 
-CRIA o MUNICIPIO DE VIEIROPOLIS E DETERMINA OUTRAS PROVIDENCIAS. -
+CRIA O MUNICÍPIO DE VIEIRÓPOLIS E DETERMINA OUTRAS PROVIDÊNCIAS.
 
-o GOVEHNADOR DO ESTADO DA PARAíBA: Faço saber que o Poder Legi slativo decreta c eu sanciono a seguinte Lei:
+O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-Art. lº - Fica criado o Municipio de
+**Art. 1º** - Fica criado o Município de
 
-Vieiropolis desmembrado do Municipio de Sousa,tendo por sede o • povoado de igual nome,elevado a categoria de cidade.
+Vieirópolis desmembrado do Município de Sousa, tendo por sede povoado de igual nome, elevado à categoria de cidade.
 
-, , , Paragrafo Unico - Os limites do Municipio de
+Parágrafo Único - Os limites do Município de
 
-Vieiropolis - os seguintes: s~o
+Vieirópolis são os seguintes:
 
-I - Ao Norte: limita-se com o Estado do Rio Grande do J . . . . . . ..
+- Ao Norte: limita-se com o Estado do Rio Grande do Norte, partindo do sítio Carretão, até o Sítio Mantas.
 
-Norte, partindo do Sitio Carretao, ate o Sitio Mantas.
+II - Ao Leste: segue deste ponto, passando pela Fazenda Esperança até alcançar a estrada carroçável Sousa-Lastro; segue por esta até o Sítio Algodões e daí segue pelo Riacho São Francisco, ate encontrar a estrada carroçável Sousa-Vieirópolis.
 
-11 - Ao Leste: segue deste ponto, passando pela Fazen-
+III - Ao Sul , deste ponto segue uma linha reta que passa próximo aos sítios Riachos dos Alcides, Várzea da Carnaúba, Bon fim e dai até o Serrote do Pinhão, abrangendo o sítio do mesmo no me, nos limites com o Município de Uiraúna PARO NO DO TAL
 
-da Esperança ate alcançar a estrada carroçavel Sousa-Lastro; se- .... \_.. .... gue por esta ate o Sitio Algodoes e dai segue pelo Riacho Sao , " Francisco, ate encontrar a estrada carroçavel Sousa-Vieiropolis.
+IV - A Oeste : limita-se com o Município de Uiraúna até o sítio Mantas, ponto de partida.
 
-111 - Ao Sul , dest e ponto segue uma linha reta que pas- "'.. sa proximo aos Si tios Riachos dos Alcides, Varzea da Carnauba,Bon .. . . . - fim e dai ate o Serrote do Pinh~o, . - abrangendo o sitio do mesmo no , , - me, nos limites com o Municipio de Uirauna
+**Art. 2º** - O Município de Vieirópolis fica integrado à Comarca de Sousa.
 
-"~.\:t ., ', cy ' ,· D , . \. T -' I , .,-
+**Art. 3º** - A instalação do Município dar-se-á em 19 de Janeiro, com a posse do Prefeito, Vice-Prefeito e Vereadores, eleitos em pleito direto e simultâneo com os demais municípios do País.
 
-05 05 ... • .. •~ \_..., ( .i.",',, 'r.. ": .; \_ ..... ~ ; .. .. : / ·~·. c " 'o "" .• •.• I...
+**Art. 4º** - Esta Lei entra em vigor na data de sua publicação.
 
-IV - A Oeste: limita-se com o Municipio de Uirauna
+**Art. 5º** Revogam-se as Disposições em contrário.
 
-ate o Sitio Mantas, ponto de partida.
+PALÁCIO DO GOVERNO DO ESTADO DA PARAIBA, em João Pessoa, em 29 de abril de 1994; 1069 da Proclamação da República.
 
-**Art. 22** - O Municipio de Vieiropolis fica in-
-
-tegrado a Comarca de Sousa.
-
-Art. 3Q - - , A instalaçao do Municipio dar-se-a
-
-em 12 de Janeiro, com a posse do Prefeito,Vice-Prefeito e Verea- ~
-
-dores, eleitos em pleito direto e simultaneo com os demais muni-
-
-cipios do Pais.
-
-**Art. 4** Q - Esta Lei entra em vigor na data de sua publicaç~o.
-
-Art. 5Q Revogam-se as Disposiçges - em contra-
-
-rio.
-
-PALACIO DO GOVERNO DO ESTADO DA PARAIBA, em - JO?O Pessoa, em 29 de abril de 1994; 1062 da Proclamaç?o da - , Republica.
-
-~ J' -C ...
-
-CICERO DE GOVERNADOR
+CICERO DE LUCENA GOVERNADOR

@@ -13,34 +13,38 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.370, de 24 de janeiro de 1991
 
-... & GOVÊRNO DA PARAÍBA
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LFI N.0 5.370 , de 24 de janeiro de 1991
+LEI N.° 5.370 • de 24 de janeiro de 1991
 
-Autoriza o Governo do Estado a implantar abastecim ento d'água.
+Autoriza o Governo do Estado a implantar abastecimento d'água.
 
-O GOVERNA DOR DO ESTADO DA PARAÍBA: Faço saber que o Poder L e g i s 1ativo decreta e eu sanciono a seguinte Lei :
+O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-Art. lQ - Fica o Governo do Estado autorizad o a mandar proceder a estudos para implantaçã o de abastecim ento d'água no distrito de Cassareng ue do Município de Solânea.
+**Art. 1º** - Fica o Governo do Estado autorizado a mandar proceder a estudos para implantação de abastecimento d'água no distrito de Cassarengue do Município de Solânea.
 
-lo - Para maior rapidez na execução dos § serviços serão aproveitad os:
+**§ 1º** - Para maior rapidez na execução dos serviços serão aproveitados:
 
-a) o manancial do açude Canafistu la II;
+a) o manancial do açude Canafístula II;
 
 b) o manancial de Aldeia;
 
-c) a adutora Solânea-A rara ou uma outra iniciada pela Prefeitura -Sesp.
+c) a adutora Solânea-Arara ou uma outra iniciada pe-
 
-**Art. 20** - A Cagepa terá o prazo improrrog ável de 180 (cento e oitenta) dias para concluir os projetos necessário s e iniciar os trabalhos , podendo firmar convênios com a Prefeitur a Municipal e a Fundação Sesp para agilização dos mesmos.
+la Prefeitura-Sesp.
 
-Art. 3Q - Fica ainda o Governo autorizad o a abrir o crédito especial necessário a ocorrer as despesas decorrent es de~ ta Lei que entrará em vigor na data de sua promulgaç ão, revogadas as disposiçõ es em contrário .
+**Art. 2º** - A Cagepa terá o prazo improrrogável de 180 (cento e oitenta) dias para concluir os projetos necessários iniciar os trabalhos, podendo firmar convênios com a Prefeitura Municipal e a Fundação Sesp para agilização dos mesmos.
 
-/nvs
+**Art. 3º** - Fica ainda o Governo autorizado a abrir o crédito especial necessário a ocorrer as despesas decorrentes des ta Lei que entrará em vigor na data de sua promulgação, revogadas as disposições em contrário.
 
-. e>; ' i •• J 19 . --- - l
+/nvs PUBLI
+
+Ra 85 O 19 BONETE CIVIL DO GOVERNADOR
 
 -2-
 
-AÍBA, em PALÂCIO DO GOVERNO DO ESTADO DA PAR Joã o Pes soa , 24 de jan eiro de 199 1: 103 0 da Pro clam ação da Rep úbl ica.
+PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 24 de janeiro de 1991; 1038 Ida Proclama-
 
-'/ ---~ tL : L TAR CÍSI O DE MIRANDA BURITY GOVERNADOR
+ção da República.
+
+TARCÍSIO DE MIRANDA BURITY GOVERNADOR

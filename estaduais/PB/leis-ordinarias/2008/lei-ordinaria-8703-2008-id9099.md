@@ -13,78 +13,108 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.703, de 27 de novembro de 2008
 
-irl. . . . ."'í" 'l' n~ ;U .. ..... : / r. .. ,' ~ . ") ('4 -~; '" 'd.......! ~, /'. ' =-=rr"JF ~' ~~~ ·!(;f~,'~:·.~: rX·,cutt':,'!! \_\_\_.\_\_~\_\_.\_ ·i' ;";;,:·~.$tr . 'J~' ! \ t ...\~; t· t : JÇ.'é·r.., Cõ""';',l'd"Gu,,,."P.,rl',,' ESTADO DA PARAíBA
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LE I N" n . '103 ,DE ?7 DE NOVEM IJllO DE 2008
+Certifico para os devidos in Boe esta
 
-Dispüc sobr'c alteraçüo da Lei n" 7.YSt>, de 05 de a!lr'il de 2006, c d;í oll t r:lS pr·ovidênc ias.
+Gerência Executiva de Registro de Atos o
 
-o GOVERNADOR DO ESTADO DA PARAíf3A; 1-";1<;0 sa hcr (lU": () I'oder' I, c:g isla! i vo dee rcta c cu S8 11Ciol1o a seguinl e Lci;
+| Leanação da Casa Civi do Governador | ESTADO DA PARAÍBA |  |  |
+|---|---|---|---|
+| LEI N° 8.703 | , DE 27 DE | NOVEMBRO | DE 2008 |
 
-Ar'L I" O s 8rL ig,os 12, 13, 14 c J (> da L ei n° 7 .956 . de 05 ele ahril de 200ü , paSS:11l1 viger COI1 I a r'cda<,:ào abaix(); ,I "A r'L 12. 1\ I' rogressiio l ' ull c io nal Ve rti ca l oco rrerá mcd ial1te requerim ento do int en:ssado ao Scnctúrio de Estf1Clo da i\elmini stl'<lç:io, ao qual cl evc rno sc r ancxad os os clOCUt ll entús pro bató ri os ela s exi gênc ia s cmltid as rHl artigo I ~ lksta I .c i.
+Dispõe sobre alteração da Lei n° 7.956, de 05 de abril de 2006, e dá outras providências.
 
-S II bseção I Da A rca de .JornalislI1o, P uhli cidade c pl'()pag.1 I1da
+O GOVERNADOR DO ESTADO DA PARAÍBA:
 
-Ar!. I~ ...... .. ...... ....... ............... .. ... .. ........... .. ................ .
+Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-I - ............... .. .......... .. .... ........... ...... .. ....... ..................... .. .
+**Art. 1º** Os artigos 12, 13, 14 e 16 da Lei n° 7.956, de 05 de abril de 2006, passam a viger com a redação abaixo:
 
-a) ....................... , ......... ........................ .. , .. .... ...... ........... .
+"Art. 12. A Progressão Funcional Vertical ocorrerá mediante requerimento do interessado ao Secretário de Estado da Administração, ao qual deverão ser anexados os documentos probatórios das exigências contidas no artigo 13 desta Lei.
 
-I - Compro v<!IJtO de' . no minim o , de? anos el e rcg i stro no Min i sk r'io do Tr'aba lh o com o profi ss i(lnal da úl'ca refe rente ao se u cargo . 11 , I'a ra a U:lsse C os que com~)\"(\VCIll, além cle dois anos na c las se B;
+Subseção 1 Da Área de Jornalismo, Publicidade e Propaganda
 
-a) ... .......... .... ....................... ................. .............. .. .
+Art. 13.
 
-b) Co nlpro v aç,io el e, no mín i mo, qU ln 7.e anos ele registro 110 IV! i n isté r in do TI'aba 1111) COIllO pro fissio na I da órea re l e l,<;~l1le ao seu cargo . Parágra fo únit:o.
+1 - a)
 
-ESTADO D A PARAíBA
+1 - Comprovação de, no minimo, dez. anos de registro no Ministério do Trabalho como profissional da área referente ao seu cargo.
 
-S Uh ~LO~ ii() 11 Da Arca clt· Se l'vi \' ()s Té cnicos
+II - Para a Classe C, os que comprovem, além de dois anos na classe B:
 
-A rt. 14 . .... ............ ...... ................ ... ................... ...... .. .. ..
+a) ….....
 
-I - .. .. ... ....... ....... ............ .............. .................... ......... ... .. .. ~) ........................................ . . . .. . . ... . . ............... .. .. ... . . .. . . . . .
+b) Comprovação de, no mínimo, quinze anos de registro no Ministério do Trabalho como profissional da área referente ao seu cargo.
 
-b) Co m p r ov~ç:ln ele, no mín imo, qu in ze anos de 10 M inisté ri o do Tra ha ll]() Cl) llln pl'Oliss io nal da úrea refe renle ao se u ca rgo:
+Parágrafo único.
 
-11 - pZl r<l a Classe C. além de d() is a nos na C lasse B:
+###### Subseção I Da Área de Serviços Técnicos
 
-a) ..... . . ..... ............. ..... ... ... ... .. ................... ..... .... .... . h)Cll l11p i'lwaç,10 ele', no mí nimo, vin te 11 nos de reg istro no Ministé ri o do Traha lho como pn.li ssio nal da área rcl'crenle ao se u car~o:
+Art. 14.
 
-Parol g rafo Únil·O . ................ ... ......... .................. .... .... .. .
+|-........
 
-A rt. I h. 1\;\ ,",li i ,I<.~,i() de I)c sempcn lw sc rú proccssada, anuallllclllC. so h o ge renci<l nlcnto da SC'cn:ta ria (I<: Lstado da /\d lllini sl r:lçüo, em atendimc nto <lO dis posto no artl~() 1", inciso V. a linca "c" da Lei nO 8. 186 lI<: 16 de ma rço de 2007.".
+a) ....
 
-i\ r t. 2" () /\ Ill'.\\ 1 II da I,ci n" 7 f))(" dc 05 de abr i I de 2006 . p a ~s a n vlgOréll' l'll ll l :1 l·ed'I (,':I'I. I)S va lo res e :1S vigê nc ias aba i:-:o I11c nc ionac!os:
+b) Comprovação de, no mínimo, quinze anos de
 
-AN I ~XO 11 Tab ela dc Venc imcn to co m yigê llcia a pa r t ir d e fen r cir o d e 20 09
+10 Ministério do Trabalho como profissional da área referente ao seu cargo:
 
-A r ca s de ./ ol'l lalismo Puhli c idad e c I'I'op a g a nd a
+Il - para a Classe C, além de dois anos na Classe B:
 
-C LASS E À
+a) ....
 
-CLASS E C \_1--=-::'-,-- . 7hO() C LA SSE B . RtlS .OU 9-:- i 700.00 !
+b)Comprovação de, no mínimo, vinte anos de registro no Ministério do Trabalho como profissional da área referente ao seu cargo:
 
-5 j--=- ".-7-'- 2':": I1
+**Parágrafo único.** .
 
-845.25 --11 r I Iv 77 0.(111 RtlS.OU XXS.'O <)7--'~"':'.O::':4-I, JO I X.3 J 925.75 V g411.00 ---- <)6('.00 1-9 64 .6 [] 1.1 10.90 - VI n:'i.no 1.006 .25
+**Art. 16.** A Avaliação de Desempenho será processada, anualmente, sob o gerenciamento da Secretaria de Estado da Administração, em atendimento ao disposto no artigo 3°, inciso V. alinea "c" da Lei n° 8.186 de 16 de março de 2007.".
 
-V-U 9 10,00 1.0-16,50 1. 157.19 1.203.4X
+**Art. 2º** O Anexo Il da Lei n° 7.956, de 05 de abril de 2006, passa a vigorar com a redação, os valores e as vigências abaixo mencionados:
 
-ESTADO DA PARAíBA
+## ANEXO II
 
-IV \_- v \_- vl l=-VI!\_--= ~75.(lO óOO.OO ó25 .00 óSO .OO 66 1,25 Ól)O,OO 71 tU 5 747 .50 7ó O,44
+Tabela de Vencimento
 
-T abela de Vellcimcnto com vig~llcia li par·tir· de .iunho de 2009
+com vigência a partir de fevereiro de 2009
 
-Áreas de JOl'llalislIln Publicidade e Pr'opaganda
+Áreas de Jornalismo Publicidade e Propaganda
 
-A rt.'a de St.~rvi\'()~ Técllicos
+|  |  |  | IV | V | VI | VII |
+|---|---|---|---|---|---|---|
+| CLASSE A | 700.00/ 735.00 | 770.00 | 805.00 | 840.00 | 875,00 | 910,00 |
+| CLASSE B | 805.00 845.25 | 885.50 | 925.75 |  |  | 266.00 1.006,25 1.046,50 |
+| CLASSE C | 925.75 |  |  |  |  | 972.04 1.018.33 1.064.61/ 1.110.90 1.157.19 1.203.48 |
 
-- --=-. \_:- - 1\_ 1 11 \_ I 111- I \_C LASSE " -1\_ ~X 2 . 5 .j I (,·111. 7') C l.ASS E B I (){,').')2 (,I1.ú}\_ 701 .·12 n('. 9 I CLASS E C \_ 77U.,11 1 ~()X.'!3 X·I7 .·1:i
+Área de Serviços Técnicos
 
-Ar!. ]0 !-:s1,1 Lei cl llra CI 11 V I ~O I' na dala de sLla publ icaç,lo ,
+|  |  | = |  | IV | V | VI | VII |
+|---|---|---|---|---|---|---|---|
+| CLASSE A | 500,00 | 525.00 | 550,00 | $75.00 | 600.00 | 625.00 | 650,00 |
+| CLASSE B | 575,00 | 603.75 | 632.50 | 661,25 | 690,00 | 718.75 | 747.50 |
+| CLASSE C | 661.25 | 694.31 | 727.38 | 760.44 | 793.50/ | 826,56 | 859.63 |
 
-PALÁCIO DO (;OVERNO DO ESTADO DA PA RA lUA. cm .Ioiiu Pc ~sua . ?7 ele nov e mhro ele :!008 : I :!()Oda Pmcl,l l11 açii o ela I{l'pllbl icil.
+Tabela de Vencimento
 
-( ),c ~ CASSIO CUN A LIMA Governad or
+com vigência a partir de junho de 2009
+
+Áreas de Jornalismo Publicidade e Propaganda
+
+| CLASSE A | 990.32 1.039.84 |  |  |  | 1.089,35 1.138.87 1.188.38 1.237.90 1.287.42 |  |  |
+|---|---|---|---|---|---|---|---|
+| CLASSE B | 1.138.87 1.195.81 |  |  |  | 1.252.75 1.309.70 1.366.64 1.423.59 1.480.53 |  |  |
+| CLASSE C |  |  |  |  | 1.309.70 1.375.18 1.440.67 1.506.15 1.571.64 1.637.12 1.702,01 |  |  |
+|  |  |  | Área de Serviços Técnicos |  |  |  |  |
+|  |  | 11 | 111 | IV | V | VI | VII |
+| CLASSE A | 582.54 | 611.67 | 640.70 | 669.92 | 699.05 | 728.18 | 757.30 |
+| CLASSE B | 669.92 | 703.42 | 736.91 | 770.41 | 803.91 | 837.40 | 870.90 |
+| CLASSE C | 770.41 | 808.93 | 847.45 | 885.97 | 924.49 | 963.01 1.001.53 |  |
+
+**Art. 3º** Esta Lei entra em vigor na data de sua publicação.
+
+PALÁCIO DO GOVERNO DO ESTADO DA PARAIBA, em João Pessoa, 27 de novembro de 2008: 120° da Proclamação da República.
+
+CÁSSIO CUNHA LIMA
+
+Governador

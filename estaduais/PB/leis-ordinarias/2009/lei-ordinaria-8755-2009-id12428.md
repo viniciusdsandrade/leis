@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.755, de 02 de abril de 2009
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 LEI N° 8. 7~5 ,DE 02 DE /UlRIL DE 2009
 
 Reconhece de Utilidade Pública Estadual a Associação Comunitária dos Moradores de Laranjeiras, localizada no Município de Curral de Cima, neste Estado.

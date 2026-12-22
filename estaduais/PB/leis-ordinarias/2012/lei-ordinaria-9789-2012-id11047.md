@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 9.789, de 08 de junho de 2012
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 LEI. N° 9.789 ,DE OEl DE JUNHO DE 2012 AU'l'OIUA: DEPUTADO GENlVAL MATIAS
 
 I)ispõe sobre a obrigatoriedade ele realização de vistoria pelos parques de diversões e estabelecimentos congêneres e dá 'lU tras providências.

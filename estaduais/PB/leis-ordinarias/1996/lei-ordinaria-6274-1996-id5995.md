@@ -13,24 +13,26 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 6.274, de 30 de abril de 1996
 
-ESTADO DA PARAÍBA
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI Nº 6.274 , DE 30 DE ABRIL DE 1996
+LEI N° 6.274 , DE 30 DE ABRIL DE 1996
 
-Reconhece de Utilidade Pública a Associação de Garantia ao Adeta Profissional da Paraíba - AGAP/PB.
+Reconhece de Utilidade Pública a Associação de Garantia ao Atleta Profissional da Paraíba - AGAP/PB.
 
-O GOVERNADOR DO ESTADO DA PARAÍBA:
+O GOVERNADOR DO ESTADO DA PARAÍBA :
 
 Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei;
 
-**Art. 1º** - Fica reconhecida como de utilidade pública a Associação de Garantia ao Atleta Profissional da Parai'ba - AGAP/PB.
+**Art. 1º** - Fica reconhecida como de utilidade pública a Associação de Garantia ao Atleta Profissional da Paraíba - AGAP/PB.
 
-**Art. 2º** - Esta Lei entrará em vigor na data de sua publicação.
+**Art. 2°** - Esta Lei entrará em vigor na data de sua publicação.
 
 **Art. 3º** - Revogam-se as disposições em contrário.
 
-PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 30 de abril de 1996; 107" da Proclamação da República.
+PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 30 de abril de 1996; 107° da Proclamação da República.
 
-LEIB~.DOC
+SOVERNADOF
 
-PülioadG »"1'1v oruci. KSTA a.ATA 11-. CVZ I Of 1-2-é~- ~,, ... Ctnl do~-
+LEISS.DOC Paalioado Diêrlo Otllota
+
+DESTA DATA

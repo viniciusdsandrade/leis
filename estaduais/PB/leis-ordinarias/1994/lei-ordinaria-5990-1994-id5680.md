@@ -13,28 +13,30 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.990, de 06 de dezembro de 1994
 
-lt GOVERNO DA PARA1 BA
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
+lt GOVERNO DA PARA1BA
 
 LEI N. 0 5.990 , de 06 de dezemb ro de 19 94
 
-Autori za a conces são de uso de um imó vel do Estado da Paraíb a à Compan hia de Assist ência ao Idoso do municí pio de Aroeir as.
+Autoriza a concessão de uso de um imó vel do Estado da Paraíba à Companhia de Assistência ao Idoso do município de Aroeiras.
 
-O GOVEl~NADOR DO ESTAD O DA PARA1 BA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
+O GOVEl~NADOR DO ESTADO DA PARA1BA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 10** - Fica o Poder Execut ivo autoriz ado a conceder à Compan hia de Assist ência ao Idoso, CGC no 41.137 .597/00 01, entidad e de direito privado sem fim lucrati vo que tem por objeto o assiste ncialis mo amplo, com sede e foro no municí pio de Aroeir as, o prédio escola r localiz ado na rua do Cemité rio s/n, neste, totalmente abando nado, o qual consti tui-se de 4 (quatro ) salas, totali - zando 362,24 metros quadra dos da área constr uída, assenta do sobre um terreno de 2.400,0 0 metros quadra dos.
+**Art. 10** - Fica o Poder Executivo autorizado a conceder à Companhia de Assistência ao Idoso, CGC no 41.137.597/0001, entidade de direito privado sem fim lucrativo que tem por objeto o assistencialismo amplo, com sede e foro no município de Aroeiras, o prédio escolar localizado na rua do Cemitério s/n, neste, totalmente abandonado, o qual constitui-se de 4 (quatro) salas, totalizando 362,24 metros quadrados da área construída, assentado sobre um terreno de 2.400,00 metros quadrados.
 
-**Art. 20** - O imóvel de que trata o artigo anteri or, destin a-se a abriga r a sede da entidad e conces sionár ia.
+**Art. 20** - O imóvel de que trata o artigo anteri or, destina-se a abrigar a sede da entidade concessionária.
 
-**Art. 30** - O imóvel objeto desta Lei retorn ará à posse do Estado da Paraíb a conced ente, caso a entidad e conces sionári a não assuma a respon sabilid ade combin ada, dentro do prazo de 01 (um) ano, contado a partir da data da assina tura do contra to que regula rá as condiç ões em que se dará a conces são em consid eração .
+**Art. 30** - O imóvel objeto desta Lei retornará à posse do Estado da Paraíba concedente, caso a entidade concessionária não assuma a responsabilidade combinada, dentro do prazo de 01 (um) ano, contado a partir da data da assinatura do contrato que regulará as condições em que se dará a concessão em consideração.
 
-**Art. 4o** - A entidad e conces sionári a utiliza rá o bem conced ido com exclus ividad e, mas obedec erá às condiç ões conven cionadas com a Admin istraçã o atravé s de instrum ento contra tual.
+**Art. 4o** - A entidade concessionária utilizará o bem concedido com exclusividade, mas obedecerá às condições convencionadas com a Administração através de instrumento contratual.
 
-CAE/nv s
+CAE/nvs
 
-• GOV ERN O DO ESTADO DA PARAIBA -2-
+• GOVERNO DO ESTADO DA PARAIBA -2-
 
-Art . SQ - Est a Lei ent ra em vig or na dat a de sua pub lica ção , revo gad as as disp osiç ões em con trár io.
+Art. SQ - Esta Lei entra em vigor na data de sua publicação, revogadas as disposiç ões em contrário.
 
-PALÃCIO DO GOVERNO DO ESTADO DA PAR A!BA, em João Pes soa , 06 de deze mbr o de 199 4; 106Q da Pro clam ação da Repúb lica .
+PALÃCIO DO GOVERNO DO ESTADO DA PAR A!BA, em João Pessoa, 06 de dezembro de 1994; 106Q da Proclamação da República.
 
 12.--- C!CERO DE

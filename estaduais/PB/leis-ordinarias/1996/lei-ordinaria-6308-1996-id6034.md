@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 6.308, de 02 de julho de 1996
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 LEINº 6.308 ,DE 02 DE julho DE 1996
 
 Institui a Política Estadual de Recursos Hídricos, suas diretrizes e dá outras providências

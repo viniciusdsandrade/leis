@@ -13,11 +13,13 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.249, de 18 de junho de 2007
 
-( .. ;..,,., para 08 devidos lttiS, q".JI: l êl foi publicada no DOE. nesta Data , l<3 I o6 I :JBOi- Awh
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
+
+in, para os devidos lis, qi: LEl foi publicada no DOE, nesta Data 19 / 06 /2009 Ana :erência Executiva de Registro de Atos :: \*-na da Casa Civil do Governador
 
 ESTADO DA PARAÍBA
 
-LEI No 8. 249 ,DE 18 DE JUNHO DE 2007
+LEI N° 8.249 , DE 18 DE JUNHO DE 2007
 
 Denomina de Edivardo Toscano o prédio que abriga o Instituto de Previdência do Estado da Paraíba - IPEP e a PBPREV - Paraíba Previdência, na cidade de Guarabira, e dá outras providências.
 
@@ -25,12 +27,14 @@ O GOVERNADOR DO ESTADO DA PARAÍBA:
 
 Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 1o** Fica denominado de Edivardo Tosca no o prédio onde funciona o Instituto de Previdência do Estado da Paraíba - IPEP e Paraíba Previdência - PBPREV da cidade de Guarabira, neste Estado.
+**Art. 1°** Fica denominado de Edivardo Toscano o prédio onde funciona o Instituto de Previdência do Estado da Paraíba - IPEP e Paraíba Previdência - PBPREV da cidade de Guarabira, neste Estado.
 
 **Art. 2°** Esta Lei entra em vigor na data de sua publicação.
 
 **Art. 3°** Revogam-se as disposições em contrário.
 
-, PALÁCIO DO GOVERNO DO ESTADO DA PARAmA, em João Pessoa, 18 de .1 unho de 2007; 119° da Proclamação da República.
+PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 18 de .Junho de 2007; 119° da Proclamação da República.
 
-Governador
+)
+
+ASSO-CUNHA LIMA Governador

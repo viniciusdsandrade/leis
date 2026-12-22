@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 7.421, de 21 de outubro de 2003
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 PUBLICADO DIÁRIO OFICIAL NESTA DATA
 
 Em . .J..."J-l;!{o I (} 2, GABINETE CIVIL DO GOVERNADOR ESTADO DA PARAÍBA

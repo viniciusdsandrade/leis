@@ -13,18 +13,32 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 9.235, de 21 de setembro de 2010
 
-LEI N° 9.235 . DE 21 DE A UTORIA:DEPUTADA IRAÊ LlJCENA
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Drnomina de Coronel PM Francisco Monteiro Segundo, a Unidade Operacional (UOp), 12" Batalhão da Polícia Militar, scdhldo no IVlunicípio de Catolé do Rocha, neste Estado.
+Certifico. para os devidos fins, que usta
 
-O GOVERt'lADOR DO ESTADO DA PARAÍBA:
+LEI foi publicada no DOE, nesta Data 22109 420
 
-Faço saber que o Poder Legislativo decreta e cu sanciono a seguinte Lei:
+Gerência Executiva de Registro de Atos e Legistação da Casa Civil de Governado'
 
-**Art. 10** Fica denorninada de Coronel PM Francisco Monteiro Segundo. a Unidade Operacional (UOp). 12° Batalhão da Polícia Militar, sediado no Município de Catolé do Rocha. neste Estado.
+LEI N° 9.235 • DE 21 DE SETEMBRO DE 2010
 
-Arl. 2 0 Esta Lei entra em vigor na data de sua publicação.
+AUTORIA:DEPUTADA IRAÊ LUCENA
 
-PALAcIO DO GOVERNO DO ESTADO DA PARAÍBA. em João Pessoa . 21 de sctcrnb ['0 , de 2010; 1220 da proclayção da República.
+Denomina de Coronel PM Francisco Monteiro Segundo, a Unidade Operacional (00p), 12" Batalhão da Polícia Militar, sediado no Município de Catolé do Rocha, neste Estado.
 
-LUIZ SIL "lO R;~t~;I;;~;N~R Governador elll exercício
+O GOVERNADOR DO ESTADO DA PARAÍBA:
+
+Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
+
+**Art. 1º** Fica denominada de Coronel PM Francisco Monteiro Segundo. a Unidade Operacional (UOp), 12º Batalhão da Polícia Militar, sediado no Município de Catolé do Rocha, neste Estado.
+
+**Art. 2°** Esta Lei entra em vigor na data de sua publicação.
+
+PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 21 de setembro, de 2010; 122° da Proclamação da República.
+
+2//m
+
+LUIZ SILVIO RAMALHO JÚNIOR
+
+Governador em exercício

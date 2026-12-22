@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 7.819, de 29 de setembro de 2005
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 Certine6, pafá M devldo§ fln~, ~iJol óm L E I foi publicada no O O E, O floo
 
 LEIN 0 7.819 ,DE 29 DE SETEMBRO DE 2005

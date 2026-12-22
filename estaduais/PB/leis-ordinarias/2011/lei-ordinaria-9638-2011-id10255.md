@@ -13,26 +13,32 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 9.638, de 27 de dezembro de 2011
 
-Certifico, para os devidos fins, Que e s!~
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-tu.
+Certifico, para os devidos fins, que esta
 
-LEI foi publicada no 00[;, Nos'a Data, ';J ..'? , . . ~ - \_\_.{... /..'10 I 7'-'1-1-P ..,.- .... i . -<-7 c;. " ,." 0 \ ~..0....-\_ Gerência Exocutiv8 de r~iJgistro de Al05 d Legislação da Casa Ci,,1I do Govern ador
+LEI foi publicada no DOE, Nosta Data, 28 1 12 1201 Corand Executo de Aos 0 Legislação da Casa Civil do Governador
 
-ESTADO DA PARAlsA
+ESTADO DA PARAÍBA
 
-LE I N° 9.638 ,DE 27 DE DE )',EMDflO DI': 2011 AUTORIA: DEPUTADO GERV ÁSJO ~[A
+LEI N° 9.638 , DE 27 DE DEZEMBRO DE 2011
 
-Altera o art. 10 da Lei n° 8.903, de 22 de setembro de 2009, e dá outras providências.
+AUTORIA: DEPUTADO GERVÁSIO MAIA
 
-O GOVERNADOR DO ESTADO DA PARAíBA:
+Altera o art. 1° da Lei n° 8.903, de 22 de setembro de 2009, e dá outras providências.
 
-Faço saher que o Poder Legislativo decreta e cu sanciono a seguinte Lei:
+O GOVERNADOR DO ESTADO DA PARAÍBA:
 
-Art. 1" O art. 10 da Lei nO 8.903, de 22 de st:lcmbro e 2009, passa a vigorar com a seguinte redação:
+Faço saber que o Poder Legislativo decreta e en sanciono a seguinte Lei:
 
-"AI·t . .1° Fica reconhecida de Utilidade Pública a Fundação Esperança e Vida - FEVrVA, localizada no Município de João Pessoa, com CNP J nO 05.396.891/01-60".
+**Art. 1º** O art. 1° da Lei n° 8.903, de 22 de setembro e 2009, passa a vigorar com a seguinte redação:
 
-Art. 2" Esta Lei entra em vigor na data de sua publicação.
+"Art. 1º Fica reconhecida de Utilidade Pública a Fundação Esperança e Vida - FEVIVA, localizada no Município de João Pessoa, com CNPJ n° 05.396.891/01-60".
 
-PALÁCIO DO GOVERNO DO ESTADO DA P/\R/\ÍBA, em João Pessoa, 2 7 de de 2011' 123 0 da PJ'oclarnação da Rerjl\_ica. . . \_ deZe'"CbrO ' \, r , - k ;" \_ \_ '. ./ /1 V'-'' --' V V \_"'~\_/"-\_"""' \_\_\_\_\_\_- ~ RICARDO VIEIRA COUTINHO Governador
+**Art. 2°** Esta Lei entra em vigor na data de sua publicação.
+
+PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 27 de dezembro , de 2011; 123° da Proclamação da República.
+
+RICARDO VIEIRA COUTINHO
+
+Governador

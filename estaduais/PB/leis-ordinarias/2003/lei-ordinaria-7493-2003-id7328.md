@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 7.493, de 05 de dezembro de 2003
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 PIJIJLICADO DIÁRIO OFICIA! NESTA DATA
 
 Em,Jl..btJ:2, t.()3 llABINEfE Cl'Ílll DO GOVêaNAOOÀ ESTADO DA PARAÍBA

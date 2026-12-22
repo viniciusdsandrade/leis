@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 7.753, de 27 de maio de 2005
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 ESTADO DA PARAÍBA Nº 7. 753 'DE 27 DE MAIO DE 2005
 
 Denomina de Rodovia Dr. Edmir Xavier a alça Norte/Sul de 8 Km da PB-325 que desvia o perímetro urbano da cidade de Catolé do Rocha/PB.

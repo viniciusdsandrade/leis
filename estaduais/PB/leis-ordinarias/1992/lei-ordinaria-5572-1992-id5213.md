@@ -13,22 +13,24 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.572, de 13 de abril de 1992
 
-GOV ÊRN O DA PARAIBA
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI N. 0 5. 572 , de 13 de abri l de 1992
+LEI N.° 5.572 , de 13 de abril de 1992
 
-Deno mina de EMIL IA ALVES DE SOUSA a crec he a ser inst alad a no Conj unto Func ioná rios IV, em João Pess oa.
+Denomina de EMILIA ALVES DE SOUSA a creche a ser instalada no Conjunto Funcionários IV, em João Pessoa.
 
-O GOV ERN ADO R DO ESTA DO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
+O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-Art. lO - Fica deno mina da de Emí lia Alve s de Sous a a crec he a ser inst alad a no Conj Ünto Func ioná rios IV, no Mun icípi o de João Pess oa.
+**Art. 1º** - Fica denominada de Emília Alves de Sousa a creche a ser instalada no Conjunto Funcionários IV, no Município de João Pessoa.
 
-**Art. 20** - Esta Lei entr a em vigo r na data de sua public acão .
+**Art. 2º** - Esta Lei entra em vigor na data de sua publicação.
 
-**Art. 30** - Revo gam- se as disp osiç ões em con trár io.
+**Art. 3º** - Revogam-se as disposições em contrário.
 
-PALÃCIO DO GOVERNO DO ESTADO DA PARA1BA, em João Pessoa, 13 de abri l de 1992 ; 1040 da Proc lama ção da Rep úbli ca.
+PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 13 de abril de 1992; 104º da Proclamação da República.
 
-CUNHA IMA GOVERNADOR
+GOVERNADOR
 
-CAE /nvs
+CAE/nvs ALICADO NO D. OFICIAL
+
+DESTA DATA 1a 28: 04 \_/ 19 92 CABINETE CIVIL DO COYERNAPOR

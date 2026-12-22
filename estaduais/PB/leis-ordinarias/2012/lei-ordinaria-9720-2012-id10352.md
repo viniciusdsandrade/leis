@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 9.720, de 29 de maio de 2012
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 Certifico. para os devidos fins. que esta
 
 LEI foi publicada no DOE, Na.ta Data, ' ºL~IS.10l.J G . --"W0,......\_:::Y.if\...s:c;z;:- e~ncla E,,<i<:U~f'.;.: \H f:p[J"ltrn ;.1'': ,'\los (J Leglslacao da Cas .. Civ;! .j0 Gm'cmador

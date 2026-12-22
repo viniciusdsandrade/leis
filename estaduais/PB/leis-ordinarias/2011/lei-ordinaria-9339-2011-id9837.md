@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 9.339, de 30 de março de 2011
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 LEI N" 9.339, DE 30 DE MARÇO DE 2011 AUTORIA: PODER EXECUTIVO
 
 Dispõe sobre a dispensa ou a redução de juros, muItas e atualização monetária, bem como sobre a concessão de parcelamento de débito fiscal, relacionados com o ICMS.

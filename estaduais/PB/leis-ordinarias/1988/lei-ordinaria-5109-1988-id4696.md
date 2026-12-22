@@ -13,28 +13,30 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.109, de 02 de dezembro de 1988
 
-/~
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-, ' GOVÊRNO DA PARA ÍBA
+LEI N.º 5.109 , de 02 de dezembro de 19 88
 
-LEI N. 0 5.109 , de 02 de de 19 88 dezem bro
+Reconhece de Utilidade Pública O CENTRO COMUNITÁRIO DO DISTRITO DE CUITE DE MAMANGUAPE e dá outras providências.
 
-Reco nhece de Utili dade Públ ica o CENTRO COMUNITÃRIO DO DIST RITO DE CUIT t DE MAMANGUAPE e dá outr as prov i- dênc ias.
+O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-O GOVERNADOR DO ESTADO DA PARA ÍBA: Faço saber que o Pode r Legislativo decreta e eu sanciono a seguinte Lei: Art. lQ - t recon hecid o de Utili dade Públ ica o CENTRO COMUNITÃRIO DO DISTR ITO DE CUIT t DE MAMANGUAPE, com sede na Vila de igua l deno mina ção do Mun icípi o de Mama nguap e.
+**Art. 1º** - É reconhecido de Utilidade Pública o CENTRO COMUNITÁRIO DO DISTRITO DE CUITE DE MAMANGUAPE, com sede na Vila de igual denominação do Município de Mamanguape.
 
-Art. 2Q - Esta Lei entra em vigo r na data de sua publ i caçã o.
+**Art. 2º** - Esta Lei entra em vigor na data de sua publi cação.
 
-Art. 3Q - Revo gam- se as disp osiçõ es em cont rário .
+**Art. 3º** - Revogam-se as disposições em contrário.
 
-PALÃCIO DO GOVERNO DO ESTADO DA PARA!BA, em João Pesso~ 02 de dezem bro de 1988 ; lOOQ da Procl amaç ão da Repú blica .
+PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 02 de dezembro 1988; 100º da Proclamação da República.
 
-\_)~~(7?~---')r TARC!SIO DE MIRANDA BURITY GOVERNADOR
+MANCESTO DE MIRANDA BURETE TARCÍSIO DE MIRANDA BURITY GOVERNADOR
 
-Wald yr Lira dos Lima Sec ário da
+Waldyr Lira dos Santos Lima Secretário da Justiça
 
-on
+Secretário Chefe da Gabinete civil
 
-- -L- · - .- ·O·F·IC-IA . - - - ----·- ···· .. ·1 D PUJlL!Ct. r r ; .-.'. D .:1T i\ J\_:
+: D. OFICIAL
 
-23; \_\_\_ L " 2 ~ \_/ 1 9 2 d Em\_! ADOR O GOVERN CIVIL D GABINETE
+1 1928 GABINETE CIVIL DO GOVERNADOR
+
+PUBLICADO NAN DATA Em 03/12

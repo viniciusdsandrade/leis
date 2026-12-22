@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 3.049, de 17 de junho de 1963
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 E :'T Ano DA PARAIS A ~\SSY.~IIII, r.:I." LI~GISL .\.Tl\' A
 
 Jo~o Pesaoa, Pb.

@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 226, de 26 de junho de 2026
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 l-emnco, para os devidos fins que esL
 
 LEI COMPLEMENTJ\R foi pL,blicada nc DOE, Nesta Cat3 ~ ! (X; I ar.Q✓- ~ Jk-;~-~- ESTADO DA PARAÍBA Gerência Excc:Jtiva de Re0:str2 de Atos e Lerns!Jcão da Casa Civil do Governadw

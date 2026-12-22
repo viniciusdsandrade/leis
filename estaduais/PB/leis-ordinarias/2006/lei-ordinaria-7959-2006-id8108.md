@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 7.959, de 06 de abril de 2006
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 PUBLICADt'rNO OIÃRIO OFICIAL NESTA DATA ,,,,L ~~ !!Lf:L\_ c..1 ClvU do Governador
 
 LEI Nº 1 .959 \* ESTADO DA PARAÍBA , DE 06 DE abril DE2006

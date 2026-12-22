@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 7.259, de 27 de dezembro de 2002
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 PUHLi:·:t· Jl DIÁ!l!O OFICIAL NE.SIA DATA Em -~!.. 1 j\_J /{Jçi- /,7 ESTADO DA PARAÍBA
 
 LEI N" 7 .259 , DE 27 DE DEZEMBRO DE 2002

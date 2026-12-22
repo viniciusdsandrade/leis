@@ -13,28 +13,48 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 9.011, de 30 de dezembro de 2009
 
-LEI N" 9. (')11 DE 30 DE DEZEMBRO DE 2009. AUTORIA: DEPUTADO DUNGA JÚNIOR
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Proíbe a compra, vcnda. fornecimento e consumo de bebidas alcoólicas em qualquer dos estabelecimentos de ensino mantidos pela Administração Estadual.
+Certira aracado:
+
+3112 2iG -8 conse Gerer Er .. l
+
+i..:
+
+LEI N° 9.011 DE 30 DE DEZEMBRO DE 2009.
+
+AUTORIA: DEPUTADO DUNGA JÚNIOR
+
+Proibe venda, fornecimento e consumo de bebidas alcoólicas em qualquer dos estabelecimentos de ensino mantidos pela Administração Estadual.
 
 O GOVERNADOR DO ESTADO DA PARAÍBA:
 
-Faço saber que o Poder Legislativo decreta L cu sanciono a seguinte Lei:
+Faço saber que o Poder Legislativo decreta e eu
 
-Art. lU Ficam vedados H compra, venda. romccimento c consumo de bebidas alcoólicas em qualquer d,)s estabeleCimentos de ensino mantido pela Administração Estadual.
+sanciono a seguinte Lei:
 
-**Parágrafo único.** Consideram-se bebidas a!coóliGts, para os efeitos desta Lei, as bebidas potáveis com o teor alcoólico igual nu superior a 4.5 (quatro c meio) graus Gay-Lussac.
+**Art. 1°** Ficam vedados • compra. venda.
 
-**Art. 2°** O servidor que infringir o disposto nu artigo j U
+lomecimento e consumo de bebidas alcoólicas em qualquer dos estabélécimentos de ensino mantido pela Administração Estadual.
 
-desta Lei incidirá em falta grave, punível nos termos da leglsla~ão estadual vigente.
+**Parágrafo único.** Consideram-se bebidas alcoólicas,
 
-**Art. 3°** Ao aluno que infringir o disposto nesta Lei aplicar-se-á as penalidades previstas nos regulamentos escolares.
+para os efeitos desta Lei, as bebidas potáveis com o teor alcoólico igual ou superior a 4.5 (quatro e meio) graus Gay-Lussac.
 
-Art. 4" O disposto ne~ta Lei aplicar--;l'-:i, illl'll1:-'lh" ,lU" ~vcllt()S promovidos pela escola fora de suas dcpend0ncia:-. <: l'1I1 \bl~l"
+**Art. 2°** O servidor que infringir o disposto no artigo 1°
 
-l''-.\ranhas ao período lctivç\,
+desta Lei incidirá em falta grave, punível nos termos da legislação estadual vigente.
 
-**Art. 5°** A~ despesas decorrentes da CXl'C\I\"'i~l dv:->ta Ll'i l'urrcrüo ~l conta da~ dot,H,,'ões OI\tllllcnt{lrias próprias, SUpk111C'lltild.(:" ;" lll'l'C ~ ~ári(),
+**Art. 3º** Ao aluno que infringir o disposto nesta Lei
 
-I'ALÁCIO [)O GOVERNO DO ESTADO IlA PARAíBA, em Joãu Pessoa, 30 de dezcrnbr() de 200lJ: I ~ \" ,LI PmclaJlla~'ü\) da Kcpúhlica,
+aplicar-se-á as penalidades previstas nos regulamentos escolares.
+
+**Art. 4º** O disposto nesta Lei aplicar-sc-d. inclusive. ios eventos promovidos pela escola fora de suas dependências e em datar estranhas ao período letivo.
+
+**Art. 5º** As despesas decorrentes da exconțăo desta Lei correrão à conta das dotações orgamentárias próprias. suplementadas, se necessário.
+
+**Art. 6°** Esta Lei entra em vigor na data de dir publicação.
+
+PALÁCIO DO GOVERNO DO ESTADO DA PARAIBA, em João Pessoa, 30 de dezembro de 2009: 121" da Proclamação da República.
+
+Governador

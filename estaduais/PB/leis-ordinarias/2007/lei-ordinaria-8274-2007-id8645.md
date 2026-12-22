@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.274, de 06 de julho de 2007
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 r,.)r1õf;c;cJ, ;Jara os devidos fins ,
 
 LEI foi publicada no DOE, nesta Data 0+ 0+ ~rência xecutiva de Registro de Atos r N,,~lac~o da Casa Civil do Governadol

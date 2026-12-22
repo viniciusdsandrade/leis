@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.213, de 14 de maio de 2007
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 Certifico, para os devidos flns, que esta :!!% LEI foi publicada "9 DOE. nesta Data <15 I 5 I Q"i- . V&a e.. J..í.<A0. ';;, ov •. Gerência Executiva de Registro ds-Atos e"'" \_L ,~rlltilar;.à·':'' ':!'eCas~ C!v\1 de GrN~d.ot ESTADO DA PARAÍBA
 
 LEI N" 8.213 ,DE 14 DE MAIO DE2007

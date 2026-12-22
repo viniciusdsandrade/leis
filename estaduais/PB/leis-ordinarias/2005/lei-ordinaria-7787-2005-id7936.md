@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 7.787, de 06 de setembro de 2005
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 ,DE 06 DE SETEMBRO DE2005
 
 Autoriza o Governador do Estado a realizar remanejamento de dotações orçament.árias até o valor de RS 15.360.000,00.

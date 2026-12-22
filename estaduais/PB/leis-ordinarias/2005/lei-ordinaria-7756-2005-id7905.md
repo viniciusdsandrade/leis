@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 7.756, de 15 de junho de 2005
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 PUBLICADO NO OIARIO OACIA\. NESTA..DATA ~ \_.01...\_1 \_tJ~\_
 
 LEI Nº 7. 756 \* ESTADO DA PARAÍBA ' DE 15 DE JUNHO Cau Clv il do Governador

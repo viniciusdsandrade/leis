@@ -13,18 +13,28 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 7.390, de 09 de setembro de 2003
 
-PUBLICADO DIÁRIO OFICIAL NESTA DATA ESTADO DA PARAÍBA em IO L OJI t<E.. LEINº 7.390 , DE 09 DE sehmbz:o DE 2003 GA!litirE CML OOGOVE~/ Reconhece de Ulllldade Pública a União de Associações Comunitárias de Patos e Região (UAC·PR).
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
+
+PUBLICADO DIÁRIO OFICIAL NESTA DATA
+
+ESTADO DA PARAÍBA 10,09 103 Em. GABINETE CIVIL DO GOVERNA
+
+LEI N° 7.390 , DE 09 DE setembro DE 2003
+
+Reconhece de Utilidade Pública a União de Associações Comunitárias de Patos e Região (UAC-PR).
 
 O GOVERNADOR DO ESTADO DA PARAÍBA:
 
-Faço saber que a Poder Legislptivo decreta e eu sanciono a seguinte Lei;
+Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei;
 
-Arl. 1° • Rca reconhecida de Utilidade Pública. a Uniõo de Associações Comunitárias de Paios e Regiõo (UAC·PR). na cidade de Patos, neste Estado.
+**Art. 1°** - Fica reconhecida de Utilidade Pública, a União de Associações Comunitárias de Patos e Região (UAC-PR), na cidade de Patos, neste Estado.
 
-Arl. 2° • Esta Lei entra em vigor na data de sua publicação.
+**Art. 2°** - Esta Lei entra em vigor na data de sua publicação.
 
-Arl. 3° • Revogam-se as disposições em contrário.
+**Art. 3°** - Revogam-se as disposições em contrário.
 
-PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA. em Joõo Pessoa, 09 se.:embro de 2003; 114º da ProclamaçãoJlô.R'il\úbl~~~ ' { 1 •• / ! Í \_) i ! 1 \ ' / , \. ! "
+PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João
 
-i\ , '--CASSH'.)'6:UNHP"LIMA-· Governador
+Pessoa, 09 sezembro de 2003: 114° da Proclamação pta fagilic
+
+~ CÁSSIO SUNHA LIMA-- Governador

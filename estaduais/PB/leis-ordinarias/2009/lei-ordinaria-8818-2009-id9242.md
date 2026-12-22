@@ -13,24 +13,28 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.818, de 12 de junho de 2009
 
-Certi~i co, p3ra os c!evid0s ~i 1~;. ~li'J t:1Sto
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI ro· ptt lir,da no DO' ne!;lci Data . -~ l2fl o ~ Lp..CJ\_ ~ ~ -- 2' ..:.. '...AA Y' 0 -:;\_0..
+Certifico, para os devidos fins, que esta
 
-• ' . Gerêncsa E:.ct.ullv:~ de R .. · ..: rode ~~~os c . lA'::• iacOoda Cas.c:C1>~ .. :b Go·,cmaocr n.
+LEI foi publicada no DOE, nesta Data 14/06,109 Laradúcia 5á Gerência Executiva de Registro de Atos e Legislação da Casa Civil do Governador
 
-ESTADO DA P ARAIBA
+ESTADO DA PARAIBA
 
-LEI No A. Rl8 DE 12 DE JUNHO DE 2009. AUTORIA: MESA DIRETORA DA ASSEMBLEIA LEGISLATIVA
+LEI N° B.818 DE 12 DE JUNHO DE 2009.
 
-Reconhece de Utilidade Pública a Associação de Artistas Plásticos da Paraíba ASSOCIART!PB, localizada no município de João Pessoa, neste Estado.
+AUTORIA: MESA DIRETORA DA ASSEMBLEIA LEGISLATIVA
+
+Reconhece de Utilidade Pública a Associação de Artistas Plásticos da Paraiba - ASSOCIART/PB, localizada no município de João Pessoa, neste Estado.
 
 O GOVERNADOR DO ESTADO DA PARAÍBA:
 
 Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 1o** Fica reconhecida de Utilidade Pública a Associação de Artistas Plásticos da Paraíba - ASSOCIART/PB, localizada no Município de João Pessoa, neste Estado.
+**Art. 1°** Fica reconhecida de Utilidade Pública a Associação de Artistas Plásticos da Paraíba - ASSOCIART/PB, localizada no Município de João Pessoa, neste Estado.
 
 **Art. 2°** Esta Lei entra em vigor na data de sua publicação.
 
-PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 1? de Jnnho de 2009.; 121° da Proclamação da República.
+PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 12 de junho de 2009.; 121° da Proclamação da República.
+
+Governador

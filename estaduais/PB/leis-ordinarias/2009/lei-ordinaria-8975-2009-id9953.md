@@ -13,16 +13,30 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.975, de 24 de novembro de 2009
 
-j:~~ ••
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI "i". 8.97" llE 24 DE NOVJo:Mll~O DE 2009 AUTORIA: DEPlITAnO ROnRIGO SOARES
+Certifico, para os devidos fir El to publicada no 00Er 2511140
 
-COllct'(]C Títulu de Cidadão ParaibaulI au l)rol'essor Roberto .J,arry I{ichardsoll.
+LEIN". 8.975 DE 24 DE NOVEMBRO DE 2009 Serencia Executivo de Fisgrti
 
-o GOVERNADOR DO ESTADO DA PARAÍBA:
+AUTORIA: DEPUTADO RODRIGO SOARES
 
-Fa~o saher que (l Poder Legislativo uccre!iI t' eu 'o,trlL'Hlll(l ,1
+Concede Título de Cidadão Paraibano id Professor Roberto Jarry Richardson.
 
-Art. I" Fil"i! L'onceditlo () Título tle CidaJúo Par,l1h;lTlo ;ln I'rofc\sor Pús-Dolltor do Centro de Edw..:a\ão da Universidade I:eeleral da P,([,(llha Rnh~'rtu Jar'"J' Rich~lrdson.
+O GOVERNADOR DO ESTADO DA PARAÍBA:
 
-Art. 2" Esta Lei entra em vigor na data LIa sua plIhli--'a,,-;\p
+Faço saber que o Poder Legislativo decreta e eu sanches «
+
+seguinte lei:
+
+**Art. 1º** Fica concedido e Título de Cidadão Paraibano ao
+
+Professor Pós-Doutor do Centro de Educação da Universidade Federal da Paraiba Roberto Jarry Richardson.
+
+**Art. 2°** Esta Lei entra em vigor na data da sua publicação
+
+PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA. em
+
+João Pessoa, 24 de novembro de 2009; 121° da Proclamação da Republica.
+
+Governador

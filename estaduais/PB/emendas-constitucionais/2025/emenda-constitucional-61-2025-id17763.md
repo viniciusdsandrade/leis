@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Emenda Constitucional nº 61, de 18 de junho de 2025
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 Cmilito, pari os devidos fins, que este DOClJMENTO foi publicado no OOE, N(%ã( 9&fi~~ Gerência Executi\'a de Regi~tro d~ Atos e ASSEMBLEIA l~id11 do clll Cttsa Ci,·il tio Governadnr' LEGISLATIVA DO ESTADO OA PARAíBA
 
 CASA DE EPIT ÁCIO PESSOA GABINETE DA PRESIDÊNCIA

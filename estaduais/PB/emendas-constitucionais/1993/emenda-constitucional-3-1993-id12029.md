@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Emenda Constitucional nº 3, de 16 de dezembro de 1993
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 EMENDA CONSTITUCIONAL N ° 3, DE 16 DE DEZEMBRO DE 1993
 
 Acrescenta § 4° ao art. 170 da Constituição Estadual.

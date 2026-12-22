@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 7.795, de 06 de setembro de 2005
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 vci t: 11 co, para os aev1CO!:: til·,:; 1 qoo &ata LS~ pubf~da noWJE, nestQ Data OJ 09 J o ~ J:, ~ E cuti ~ ª xe ~C'\f2l.• va de Registro dê t..(os ~ ~slaç~o da Casa Cívil do Gp;1am~~i
 
 ESTADO DA PARAÍBA

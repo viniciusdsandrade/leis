@@ -13,76 +13,104 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.662, de 16 de setembro de 2008
 
-r . I ... ; í.. -~, A1
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-&li ESTA DO DA PARAÍBA
+Cartifico, para ca devidos fins, que esta LEL foi f nscle Data 17 09 08
 
-LEI N° 8 , 662 , DE 16 DE SET EM8 RO DE 2008
+ESTADO DA PARAÍBA
 
-Disciplina a absor'ção da gr'atifi cação pOI' serviço peculiar' a ve ncimento básico, cl'Ía a gt'atificação de atividade es pecial ministedal c cargos /lO Quadl'o de Ser'vidol'cs A uxiliarcs do Ministério Público c dá outr'as pr'ov idências,
+LEI N° 8.662 , DE 16 DE SETEMBRO DE 2008
+
+Disciplina a absorção da gratificação por •serviço peculiar a vencimento básico, cria a gratificação de atividade especial ministerial e cargos no Quadro de Servidores Auxiliares do Ministério Público e dá outras providências.
 
 O GOVERNADOR DO ESTADO DA PARAÍBA:
 
-Faço saber que o Poder Legis lativo decreta e eu sa nciono a seguinte Lci:
+Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-Ar!'. 1° Fica absorvida pelo vencimen to básico dos cargos efetivos que integraJ1l o Quadro de Servidores Auxili ares do Ministério Público a gratificação prev ista no arti go 4° da Lei n07,873, de 28 ele noveJ1l bro ele 2005,
+**Art. 1°** Fica absorvida pelo vencimento básico dos
 
-§ 1" Fica extin ta, em conseqüênc ia ela abso rção, a grati li cação ele que trata o capul des te art igo,
+cargos efetivos que integram o Quadro de Servidores Auxiliares do Ministério Público a gratificação prevista no artigo 4° da Lei n°7.873, de 28 de novembro de 2005.
 
-§ 2" O vencim ento ini cial dos ca rgos efeti vos do Quadro de Servidores A uxiIiares do \'VI inistério Públ ico, em race da abso rção ele que Vata esta Ici , fica fi x8do co nforme o anexo I.
+**§ 1°** Fica extinta, em consequência da absorção, a gratificação de que trata o caput deste artigo.
 
-Art, 2" Ficam criados, no Quadro de Serv ido res Aux ili ares elo Mini stério Públi co elo Estado ela Paraíba, os seguintcs cargos:
+§ 2" O vencimento inicial dos cargos efetivos do Quadro de Servidores Auxiliares do Ministério Público, em face da absorção de que trata esta lei, fica fixado conforme o anexo I.
 
-J - Ca rgos ele prov im ento efeti vo:
+**Art. 2°** Ficam criados, no Quadro de Servidores
 
-a) 08 (o ito) célI'gos de Técnico de Promotori a, Símbolo \'VIP-SAAF-IOI ',
+Auxiliares do Ministério Público do Estado da Paraíba, os seguintes cargos:
 
-b) 06 (seis) ca rgos de Oficial de Promotoria I, Sí mbolo \'VI P- SAAF- I 04~
+1 - Cargos de provimento efetivo:
 
-ESTADO DA PARAíBA
+a) 08 (oito) cargos de Técnico de Promotoria, Símbolo MP-SAAF-101;
 
-c) 06(se is) ca rgos de Aux ili ar Técnico de Promotoria, para ass untos de taquigrafia, S íll1 bolo rvIP- SAJ\F- 102;
+b) 06 (seis) cargos de Oficial de Promotoria I, Símbolo
 
-Il - Ca rgos dc Prov im en to em co mi ssão :
+MP-SAAF-104:0
 
-a) 1 (um ) ca rgo de Dire tor de Tecnologia da In formaçào, Símbo lo MP-DNA I-I 06;
+c) 06(seis) cargos de Auxiliar Técnico de Promotoria, para assuntos de taquigrafia, Símbolo MP-SAAF-102;
 
-b) I (um ) cargo de Che fe de Departa me nto de Dese nvolv ime nto de sistema, S ím bo lo MP-NEAD-41 9;
+Il - Cargos de Provimento em comissão:
 
-c) OI (um ) ca rgo de C hefe de Depa rtamcnto de Su po rte Técni co c de Rede, S ím bo lo M I'- NEAD-4 13 .
+a) 1 (um) cargo de Diretor de Tecnologia da Informação, Símbolo MP-DNAI-106;
 
-§ I U Para o provimento do ca rgo de Diretor de Tecno log ia da Informação, serão ex ig idos os requi s itos es tabe lec idos pe lo inciso I do parágrafo úni co do arti go 1° da Lei nO8.470 de 08 de janei ro de 200R.
+b) 1(um) cargo de Chefe de Departamento de Desenvolvimento de sistema, Símbolo MP-NEAD-419;
 
-§ 2" Para prov imento dos ca rgos de c hefe de departa men to, cri ados po r es ta le i, serào ex ig idos os requi s itos es tabe lecidos no inciso II do pa rágrafo úni co do artigo 10 da Le i nO8.4 70 de 08 de jane iro de 2008.
+c) 01 (um) cargo de Chefe de Departamento de Suporte Técnico e de Rede, Simbolo MP-NEAD-413.
 
-**§ 3°** Co m as alterações procedidas nesta le i, o Quad ro de Se rvido res Aux ilia res do M ini stério Públi co passa a ser o q ue co nsta do s
+**§ 1°** Para o provimento do cargo de Diretor de Tecnologia da Informação, serão exigidos os requisitos estabelecidos pelo inciso 1 do parágrafo único do artigo 1° da Lei n° 8.470 de 08 de janeiro de 2008.
 
-anexos I e 11.
+**§ 2°** Para provimento dos cargos de chefe de departamento, criados por esta lei, serão exigidos os requisitos estabelecidos no inciso Il do parágrafo único do artigo 1° da Lei n° 8.470 de 08 de janeiro de 2008.
 
-A rt. 3" Fica ex tint o o ca rgo de C hefe de Depa rt a mcnto de In formática.
+**§ 3°** Com as alterações procedidas nesta lei, o Quadro de Servidores Auxiliares do Ministério Público passa a ser o que consta dos anexos I e Il.
 
-Art. 4" Fica criada a gra tificação de ati v idade especial mini sterial, q ue pode rá se r conced ida pelo Proc urador-Ge ra l de Justiça, e m va lor nomin a l, o uvida a Co mi ssão Permane nte ele P essoa l (CO P EPE), nos seguintes limites:
+**Art. 3°** Fica extinto o cargo de Chefe de Departamento de Informática.
 
-I - para os se rvidores do M ini stério Público, até do is inteiros do venc imento bás ico inic ia l do cargo a qu e pertencer, quando dese mpen hare m s uas atribu ições em regime de tempo integra l c dedicação exclus iva; 11 - para os se rvido res proceden tes de o utros ó rgãos, até elois inteiros do venc iment o básico i ~a l do ca rgo elo Q uadro ele
+**Art. 4°** Fica criada a gratificação de atividade especial ministerial, que poderá ser concedida pelo Procurador-Geral de Justiça, em valor nominal, ouvida a Comissão Permanente de Pessoal (COPEPE), nos seguintes limites:
 
-ESTADO DA PARA1BA
+I - para os servidores do Ministério Público, até dois inteiros do vencimento básico inicial do cargo a que pertencer, quando desempenharem suas atribuições em regime de tempo integral e dedicação exclusiva;
 
-Servid ores A ux ili ares do M inisté ri o Público co mpatí ve l co m o do ca rgo oc upado na repa rti ção de o ri gem, quand o dese mpe nh are m suas ativ id ades em regime de temp o integra l e ded icação exc lus iva; ITl - pa ra os Se rvido res procedentes de o utros órgãos, até um inte iro do ve nc imento bás ico ini c ia l do cargo do Q uad ro de Serv idores Aux ili ares do M ini stéri o Públi co co mpatí ve l co m o ca rgo ocupado na re parti ção de origem , quand o dese mpenare m s uas at iv id ades e m jorn ada únic a de traba lho.
+Il - para os servidores procedentes de outros órgãos,
 
-AI·t. 5" As despesas decorrentes da apl icação da prese nte Le i co rrerão à co nta das di spos ições o rça m e nt~lri as consignadas no o rça mento do Estado ao M in isté ri o Públ ico.
+até dois inteiros do vencimento básico inicial do cargo do Quadro de
 
-A rt. 6° Esta Le i e ntrará e m vigo r na data de s ua pub licação .
+Servidores Auxiliares do Ministério Público compatível com o do cargo ocupado na repartição de origem, quando desempenharem suas atividades em regime de tempo integral e dedicação exclusiva;
 
-**Art. 7°** Revogam-se as di sposições em co ntrári o .
+III - para os Servidores procedentes de outros órgãos, até um inteiro do vencimento básico inicial do cargo do Quadro de Servidores Auxiliares do Ministério Público compatível com o cargo ocupado na repartição de origem, quando desempenarem suas atividades em jornada única de trabalho.
 
-PALÁCIO DO GOV ERNO DO ESTADO DA PARAÍBA , em João Pessoa, 16 de sete mbro ele 2008; 1200 ela Proc lamação da Re pública.
+**Art. 5º** As despesas decorrentes da aplicação da presente Lei correrão à conta das disposições orçamentárias consignadas no orçamento do Estado ao Ministério Público.
 
-\ Jc ( CÁSS IÔ CUN Governador
+**Art. 6°** Esta Lei entrará em vigor na data de sua publicação.
 
-ESTADO DA PARAíBA
+**Art. 7°** Revogam-se as disposições em contrário.
 
-ANEXO I CA RG OS EFET IVOS
+PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 16 de setembro de 2008; 120° da Proclamação da República.
 
-MINISTÉRIO PÚBLICO Quadl'O de SCI'viços Auxiliares Ca rgos dc PI'ovimcnto E fctivo G 1"11 po Ocupacional: SC I'viços Ali xilia rcs Administnltivos c Funcionais Símbolo: MP-SAAF-IOO
+CÁSSIO CUNHA LIMA Governador
 
-VEN CI MENTO CA RGO SÍMllOLO QUANTIDADE INICI A L (R$) Técnico de Promotoria MP-SAA 10- 10 I 108 2.400,00 Auxi li ar Técnico de Promotoria MP·SAAF-102 I 1,.-\_\_ /\_\_\_:1-'.-9"'2",0:-':,0':-'0:----1 O/i ci,,/ de /' r<J llll ,I,"'ia " M /'-::;/\/\ /,'· /I U 7~ 1.840,00 Ofic ial de Promotoria I MP-SAA 1'-104 46 1.720,00 Ofic ial de Di ligên cia 11 ~ MP-SAAF- 105 04 1.560.00 Oficial de Diligência I M IJ-S/\A F-I Dó 09 1.520.00 /\ge nte de I'rol11 otoria MP-SA/\ F· I 07 31 1.440 .00 TOTAL DE CA RGOS: 287
+## ANEXO 1
+
+CARGOS EFETIVOS
+
+MINISTÉRIO PÚBLICO
+
+Quadro de Serviços Auxiliares Cargos de Provimento Efetivo
+
+Grupo Ocupacional: Serviços Auxiliares
+
+Administrativos e Funcionais
+
+Símbolo: MP-SAAF-100
+
+VENCIMENTO
+
+| CARGO | SÍMBOLO | QUANTIDADE |  |
+|---|---|---|---|
+|  |  |  | INICIAL (RS) |
+| Técnico de Promotoria | MP-SAAF-101 | 108 | 2.400,00 |
+| Auxiliar Técnico de Promotoria MP-SAAF-102 |  |  | 1.920,00 |
+| Oficial de Promotoria I | MP-SAAI-103 | 78 | 1.840,00 |
+| Oficial de Promotoria 1 | MP-SAAF-104 | 46 | 1.720,00 |
+| Oficial de Diligência II | MP-SAAF-105 | 04 | 1.560,00 |
+| Oficial de Diligência I | MP-SAAF-106 | 09 | 1.520.00 |
+| Agente de Promotoria | MP-SAAF-107 | 31 | 1.440,00 |
+| TOTAL DE CARGOS: |  | 287 |  |

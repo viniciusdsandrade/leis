@@ -13,18 +13,22 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.869, de 29 de julho de 2009
 
-·;!\ . . . •
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-I .E I N" B. 8b9 , HE 2'> HE .>ULIIO I) E 2009 AliTORIA: HEI'l'TAilO ROMERO ROilRIGIIES
+enifico para os devidos fins garga Ei for publicada no DOS neste \*12 30197 109 Lera dicia sá
 
-Reconhece de lltilidade Pública a Visão Nacional para a Consciência~ Cristã - VJNACC, localizada no Municipio de Campina Grande, neste Estado,
+1.EI N° 8.869 • DE 29 DE JULHO DE 2009
 
-O (;OVERNAHOR DO ESTAHO DA I'ARAÍRA:
+AUTORIA: DEPUTADO ROMERO RODRIGUES
 
-I· aço sahcr que o Poder Legislativo decreta c cu s;mciono a scgumtc l.ct.
+Reconhece de Utilidade Pública a Visão Nacional para a C'onsciência crista - VINACC, localizada no Município de Campina Grande, neste Estado.
 
-.\ri. 1" Fica reconhecida de Uli1idadc Pública a Visão Nactonal para a t ·nnsciência ( 'nstã - VINAC(', localizada no município de l ·ampma t iramlc neste Fstado .
+O GOVERNADOR DO ESTADO DA PARAÍBA:
 
-.\rL 2" Esta l.c1 entra em vigor na data de sua publicação.
+Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte ler:
 
-PALACIO DO GOVERNO DO ESTADO DA PARAÍRA. em João Pessoa, 29 de julho . de 2009; 121" da Proclamação da Repúhl u.:u.
+**Art. 1°** Fica reconhecida de Utilidade Pública a Visão Nacional para a Consciência Cristã - VINACC, localizada no municipio de Campina Cirande neste listado.
+
+**Art. 2º** lista Lei entra em vigor na data de sua publicação.
+
+PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 29 de julho , de 2009; 121° da Proclamação da República

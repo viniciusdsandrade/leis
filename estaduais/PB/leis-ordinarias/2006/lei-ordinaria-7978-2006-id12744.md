@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 7.978, de 07 de abril de 2006
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 PUBLlC/l.OO NO OIt.R'O OflCl/l.L NEST/I. OATtI OÓ 0 19 I 0l4 · · ··- EM: .......:9;...:., ··d~···á~vefnador Casa CIVI
 
 ESTADO DA PARAÍBA ,DE 07 DE abril DE 2006

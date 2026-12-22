@@ -13,22 +13,28 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.474, de 07 de outubro de 1991
 
-GOVÊRN O DA PARAIBA
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI N.º 5.474 , de 07 de outubro de 1991
+LEI N.° 5.474 , de 07 de outubro de 1991
 
-Reconhe ce de Utilidad e Pública a sociedade de Proteção e Assistên cia a Infãncia e a Maternid ade "Doralic e Ru fino de Lucena" . Santa Terezinh a-Pb.
+Reconhece de Utilidade Pública a Sociedade de Proteção e Assistência Infância e a Maternidade "Doralice Ry fino de Lucena". Santa Terezinha-pb.
 
-O GOVERN ADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanc10no a seguinte Lei:
+O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 19** - Fica reconhe cida de Utilidad e Pública a sociedade de Proteção e Assistên cia a Infância e a Maternid ade "Doralice Rufino de Lucena" , com sede e forum na Cidade de Santa Terezinha-Pb.
+**Art. 1º** - Fica reconhecida de Utilidade Pública a Sociedade de Proteção e Assistência a Infância e a Maternidade "Doralice Rufino de Lucena" , com sede e forum na Cidade de Santa Terezinha-pb.
 
-**Art. 29** - Esta Lei entrará em vigor na data de sua publicaç ão, revogada s as disposiç ões em contrár io.
+**Art. 2º** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário.
 
-PALÃCIO DO GOVERNO DO ESTADO DA PARAIBA, em João Pessoa, 07 de outubro de 1991; 1039 da lamação da Repúbli ca.
+PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 07 de outubro de 1991; 1039 da Proclamação da República.
 
-Inaldo Rocha Leitão Secretá rio da Cidadan ia e Justiça
+GOVERNADOR
 
-:::AE/nvs
+Inaldo Rocha Leitão Secretário da Cidadania e Justiça
 
-•-...• (}f ~ /tJ\_\_
+CAE/nvs
+
+TAL
+
+08 10
+
+NO COFRAADOR

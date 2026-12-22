@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.600, de 05 de junho de 1992
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 GOVÊRNO DA PARAIBA
 
 LEI N.º 5. 600 , de 05 de junho de 19 92
@@ -29,12 +31,14 @@ Parágrafo Onico - Caso não seja dado ao terreno objeto da doação a finalidad
 
 CAE/nvs
 
--.i <: :A DO NO D. OFICIAL DESTA DATA la~} aJ / l'
+-.i<::ADO NO D. OFICIAL DESTA DATA la~} aJ / l'
 
--2- Art . 3Q - Fic a a Pro cur ado ria Ger al do Est ado ,atr aves da Pro cur ado ria do Dom ínio , aut oriz ada a ado tar as pro vid ência s jud icia is e ext ra- jud icia is nec ess ária s a efe tiva ção da doa ção . -
+-2-
 
-Art . 4Q - Est a Lei ent rar á em vig or na dat a de sua pub lica ção , rev oga das as dis pos içõ es em con trár io.
+Art. 3Q - Fica a Procuradoria Ger al do Estado,atraves da Procuradoria do Domínio, autorizada a adotar as providências judiciais e extra-judiciais necessárias a efetivação da doa ção . -
 
-PALÃCIO DO GOVERNO DO ESTADO DA PARAÍBA, em Joã o Pes soa , 05 de jun ho de 199 2; 104Q da Pro clam açã o da Rep úbl ica.
+Art. 4Q - Esta Lei entrará em vig or na dat a de sua publicação, revogadas as disposiçõ es em contrário.
 
-Ina ldo Roc ha Lei tão Sec retá rio da Jus tiça , Cid ada nia e Mei o Am bien te
+PALÃCIO DO GOVERNO DO ESTADO DA PARAÍBA, em Joã o Pes soa , 05 de jun ho de 199 2; 104Q da Pro clam açã o da República.
+
+Inaldo Rocha Leitão Secretário da Justiça, Cidadania e Meio Ambiente

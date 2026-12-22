@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 9.557, de 06 de dezembro de 2011
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 Certifico, para os devidos fins, que esta
 
 LEI foi publicada no DOE, Nesta ~ata) ~ 11 ,0" A'AI "1 7""~.u.\_..A'...ri::S,..i\_J ! /0 f \C '0\ :j f'" ;;Ge:::r'::ên<:~ia-'E':'xecu='I~ivc:'a"i.d';:-:'·Re~IS!rÕdãÃ~ Legislação da Casa Civil do Governador

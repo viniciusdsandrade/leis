@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 7.750, de 27 de maio de 2005
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 PUBLICADO Nô íl!ARIO'D~ICIAL NESTA DATA
 
 \* ESTADO DA PARA.ÍBA ;tg EM.· .•. COARl\lr:Tr: f'll/11 {),oté 1 r/'I 'i'.Jí nn GOVERNADOR

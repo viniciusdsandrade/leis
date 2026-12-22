@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 7.744, de 24 de maio de 2005
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 l'l.IBllCADO NO OiARIO OFIGIAL NESTll DAfA Em, .f; 5:\_ 1. si:\_ 1Q,J"\_. r..ABINETE CfV!l 00 GOVERNAnt'tfl
 
 ESTADO DA PARAIBA ASSEMBLÉIA LEGISLATIVA "Casa de Epitácio Pessoa"

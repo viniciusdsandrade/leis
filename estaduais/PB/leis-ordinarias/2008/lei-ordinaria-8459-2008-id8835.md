@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.459, de 08 de janeiro de 2008
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 \* Certlfi co. pare os devidos fins. que esta ~~~~DOE.nestaData r i. . \_ "fi 'SO\,r Gerência Executiva de Registro de Atos e Legislaçao da Casa CIvil do Governador
 
 ESTADO DA P ARAÍBA

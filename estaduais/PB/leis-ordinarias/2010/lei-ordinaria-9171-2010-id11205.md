@@ -13,20 +13,26 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 9.171, de 09 de julho de 2010
 
-. . . . . ..., .... ~J~ ' . , .... . . . . . .
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI N° 9.171 ,DE 09 DE JULHO DE 2010 AUTORIA: DEPUTADO RANIERY PAULINO
+para vo........ • foi publicada no DOE, neste Lol! 10/ 07 1,2010
+
+Gerência Executiva de Registre de Atos pslação da Casa Civil do Governa
+
+LEI N° 9.171 , DE 09 DE JULHO DE 2010
+
+AUTORIA: DEPUTADO RANIERY PAULINO
 
 Concede o Título de Cidadão Paraibano ao Dr. Marcelo Weick Pogliese.
 
-O GOVERl'lADOR DO ESTADO DA PARAÍBA:
+O GOVERNADOR DO ESTADO DA PARAÍBA:
 
 Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 1°** Fica concedido o Título de Cidndão Paraibano ao Dr. Marcelo Weick Poglicse.
+**Art. 1º** Fica concedido o Título de Cidadão Paraibano ao Dr. Marcelo Weick Pogliesc.
 
-**Art. 2°** Esta Lei eotra em vigor na data de sua publicação.
+**Art. 2°** Esta Lei entra em vigor na data de sua publicação.
 
 PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 09 de julho , de 2010; 122° da Proclamação da República.
 
-(), r J~Alt(HNC vcrnudor
+governador /

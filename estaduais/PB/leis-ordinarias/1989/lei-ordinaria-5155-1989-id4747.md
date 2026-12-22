@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.155, de 03 de julho de 1989
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 GOV ÊRN O DA PARAIBA
 
 LEI N.º 5 .155 , de 03 de julh o de 19 89

@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 7.439, de 07 de novembro de 2003
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 l'UllLICADO DlÁRIO OFICIAL
 
 t# JcJ.!J NESTA DATA

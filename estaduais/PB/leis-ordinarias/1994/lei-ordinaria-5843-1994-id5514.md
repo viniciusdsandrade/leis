@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.843, de 05 de janeiro de 1994
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 li GOVERNO DA PARAÍBA
 
 LEI N. 0 5.843 , de 05 de janeiro de 19 94
@@ -23,7 +25,7 @@ O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta 
 
 Art. lo - Esta Lei regula a obrigatoriedade de pr~ via inspeção e fiscalização dos produtos de origem animal, produzidos no Estado da Para.Íba e destinados ao consumo, nos limites de sua área geográfica, nos termos do artigo 23, inqiso II, combinado com o artigo 24, incisos V e XII, da Constituição Federai, e em consonância com o disposto nas Leis Federais no 1.283,de 18 de dezembro de 1950 e no 7.889, de 23 de novembro de 1989.
 
-**Art. 20** - Cabe à Secretaria de Agricultura, Irrigação e Abastecimento - SAIA/Pb, dar cumprimento às normas esta- belec.idas na presente Lei e impor as penalidades nela previstas.
+**Art. 20** - Cabe à Secretaria de Agricultura, Irrigação e Abastecimento - SAIA/Pb, dar cumprimento às normas estabelec.idas na presente Lei e impor as penalidades nela previstas.
 
 Parágrafo Onico - Nas casas atacadistas e varejistas a Fiscalização e Inspeção de produtos de origem animal, ficará sob a responsabilidade da Secretaria de Saúde Pública.
 
@@ -31,106 +33,108 @@ Parágrafo Onico - Nas casas atacadistas e varejistas a Fiscalização e Inspeç
 
 CAE/nvs
 
-IAL N O D. OFIC 1 ·L~AJX) W"IA D A T A \_lj\_ Qb..J .•\_D.LViUNl,AgDOI. o l4 DO GO ~-ftC
+IAL NO D. OFIC 1 ·L~AJX) W"IA DATA \_lj\_ Qb..J .•\_D.LViUNl,AgDOI. o l4 DO GO ~-ftC
 
 -2-
 
-**Art. 40** - Fica ressalvad a a competênc ia da União, através do Ministério da Agricultu ra, do Abastecim ento e da Reforma Agrária, na inspeção e fiscalizaç ão de que trata esta Lei, quando a produção for destinada ao comércio interestadual ou internacio nal, sem prejuízo da colaboraç ão da SAIA/PB.
+**Art. 40** - Fica ressalvada a competência da União, através do Ministério da Agricultura, do Abastecimento e da Reforma Agrária, na inspeção e fiscalização de que trata esta Lei, quando a produção for destinada ao comércio interestadual ou internacional, sem prejuízo da colaboração da SAIA/PB.
 
-**Art. 50** - A Inspeção e Fiscalizaç ão de que trata a presente Lei abrangem os aspectos Industria l, Artesanal e Sanitário dos produtos de origem animal, comestíve is e não c~ mestíveis , sejam ou não adicionado s de produtos vegetais, preparados, transform ados, depositad os, ou em trânsito.
+**Art. 50** - A Inspeção e Fiscalização de que trata a presente Lei abrangem os aspectos Industrial, Artesanal e Sanitário dos produtos de origem animal, comestíveis e não c~ mestíveis, sejam ou não adicionados de produtos vegetais, preparados, transformados, depositados, ou em trânsito.
 
-**Art. 60** - Os estabeleci mentos industria is e entreposto s de produtos de origem animal somente poderão funcionar, na forma da Legislação Federal e Estadual vigentes e me diante prévio registro da SAIA, observand o o disposto no art. 40.
+**Art. 60** - Os estabelecimentos industriais e entrepostos de produtos de origem animal somente poderão funcionar, na forma da Legislação Federal e Estadual vigentes e me diante prévio registro da SAIA, observand o o disposto no art. 40.
 
-Parágrafo Onico - Constitui incumbênc ia primordia l da SAIA coibir o abate clandestin o de animais e a respectiva industria lização, e fomentar a instalação de abatedouros público.
+Parágrafo Onico - Constitui incumbência primordial da SAIA coibir o abate clandestino de animais e a respectiva industrialização, e fomentar a instalação de abatedouros público.
 
-**Art. 70** - A Inspeção e a Fiscalizaç ão de que trata esta Lei serão procedida s, entre outros:
+**Art. 70** - A Inspeção e a Fiscalização de que trata esta Lei serão procedidas, entre outros:
 
-I - nos estabeleci mentos industria is especializado s, que se situem em áreas urbanas ou rurais e nas proprieda des rurais com instalaçõe s adequadas para o abate de animais e seu preparo ou in- dustrializ ação, sob qualquer forma, p~ ra o consumo;
+I - nos estabelecimentos industriais especializados, que se situem em áreas urbanas ou rurais e nas propriedades rurais com instalações adequadas para o abate de animais e seu preparo ou industrialização, sob qualquer forma, p~ ra o consumo;
 
-II - nos entreposto s de recebimen to de distribuição do pescado e nas fábricas que industrial izarem;
+II - nos entrepostos de recebimento de distribuição do pescado e nas fábricas que industrializarem;
 
-III - nas usinas de beneficiam ento de leite, nas fábricas de laticínio s, nos postos de recebimen tos, refrigeraç ão e ·manipulação dos seus derivados e nas pro-
+III - nas usinas de beneficiamento de leite, nas fábricas de laticínios, nos postos de recebimentos, refrigeração e ·manipulação dos seus derivados e nas pro-
 
--3- pried ades rura is com insta laçõ es ade- quad as para mani pulaç ão, indu stria lização ou prep aro do leite e seus deri - vado s, sob qualq uer form a, para o consumo ;
+-3- priedades rurais com instalações adequadas para manipulação, industrialização ou preparo do leite e seus derivados, sob qualquer forma, para o consumo;
 
-IV - nos entre post os de ovos e nas fábr icas de prod utos deriv ados ;
+IV - nos entrepostos de ovos e nas fábricas de produtos derivados;
 
-V - nos entre post os que, de modo gera l, r~ cebem , mani pulem , arma zenem , conse rvem ou acon dicio nem prod utos de orige m ani mal;
+V - nos entrepostos que, de modo geral, r~ cebem, manipulem, armazenem, conservem ou acondicionem produtos de origem ani mal;
 
-VI - nos apiá rios.
+VI - nos apiários.
 
-Art. SQ - Serão obje to de Inspe ção e Fis- zação prev istas nesta Lei, entre outr as:
+Art. SQ - Serão objeto de Inspeção e Fiszação previstas nesta Lei, entre outras:
 
-I - os anim ais desti nado s ao abat e, seus prod utos, sub-p rodu tos e maté rias- pri- mas;
+I - os animais destinados ao abate, seus produtos, sub-produtos e matérias-primas;
 
-II - o pesca do e seus deriv ados ;
+II - o pescado e seus derivados;
 
-III - o leite e seus deriv ados ;
+III - o leite e seus derivados;
 
-IV - os ovos e seus deriv ados ;
+IV - os ovos e seus derivados;
 
-V - o mel de abel has, a cera e seus deri - vado s.
+V - o mel de abelhas, a cera e seus derivados.
 
-Art. 9Q - Os labo ratór ios da rede ofic ial, quand o solic itado s, darão apoio técn ico para a feitu ra de análises refer ente s aos prod utos de orige m anim al.
+Art. 9Q - Os laboratórios da rede oficial, quando solicitados, darão apoio técnico para a feitura de análises referentes aos produtos de origem animal.
 
-**Art. 10** - Os prod utos refer idos nos inci - sos IV e V do art. 7Q, desti nado s ao comé rcio no Estad o da Paraíba , que não puder em ser fisca lizad os nos cent ros de prod ução e nos pont os de emba rque, serão poste riorm ente inspe cion ados nos entre post os e em outro s estab eleci ment os loca lizad os nos cent ros cons umid ores, na rma que for estab elec idas no regu la- ment o da pres ente Lei.
+**Art. 10** - Os produtos referidos nos incisos IV e V do art. 7Q, destinados ao comércio no Estado da Paraíba, que não puderem ser fiscalizados nos cent ros de produção e nos pontos de embarque, serão posteriormente inspecionados nos entrepostos e em outros estabelecimentos loca lizados nos cent ros cons umid ores, na rma que for estab elec idas no regu lamento da presente Lei.
 
 -4-
 
-**Art. 11** - As autor idade s de Saúde Públi ca, em funçã o do polic iamen to da alime ntaçã o, comu nicarã o à SAIA os resul tados das análi ses sanit árias que realiz arem nos produ tos de orige m anima l apree ndido s ou inuti lizad os nas dilig ência s a seu cargo .
+**Art. 11** - As autoridades de Saúde Pública, em função do policiamento da alimentação, comunicarão à SAIA os resultados das análises sanitárias que realizarem nos produtos de origem animal apreendidos ou inutilizados nas dilig ências a seu cargo.
 
-**Art. 12** - A fisca lizaç ão e a Inspe ção de que trata a prese nte Lei serão exerc idas em carát er perió dico ou perma nente , segun do as neces sidad es do servi ço.
+**Art. 12** - A fiscalização e a Inspeção de que trata a prese nte Lei serão exerc idas em carát er perió dico ou permanente, segundo as necessidades do serviço.
 
-**Art. 13** - Nenhu m produ to de orige m anima l poder á ser come rciali zado sem que haja nos Matad ouros Públi cos ou Priva dos um Vete rinár io respo nsáve l pela sua inspe ção.
+**Art. 13** - Nenhum produto de origem animal poderá ser comercializado sem que haja nos Matadouros Públicos ou Privados um Veterinário responsável pela sua inspe ção.
 
-**Art. 14** - Será cobra da taxa de exped iente pela lavra tura de laudo de visto ria, quand o da inspe ção dos estabel ecim entos refer idos no Art. 10, nos termo s da Legis lação Tribu tária Estad ual e do regul amen to desta Lei.
+**Art. 14** - Será cobrada taxa de expediente pela lavratura de laudo de vistoria, quando da inspeção dos estabelecimentos referidos no Art. 10, nos termos da Legislação Tributária Estadual e do regulamento desta Lei.
 
-**Art. 15** - os estab eleci ment os regis trado s que adqui rirem produ tos de orige m para bene ficia r, mani pular ,ig dustr ializ ar ou armaz enar, dever ão mante r livro espec ial do registr o de entra da e saída , const ando obrig atoria ment e a natur e- za e a proce dênci a das merc adori as.
+**Art. 15** - os estabelecimentos registrados que adquirirem produtos de origem para beneficiar, mani pular,ig dustrializar ou armazenar, deverão manter livro espec ial do registr o de entra da e saída , const ando obrig atoria ment e a natureza e a procedência das mercadorias.
 
-**Art. 16** - As infra ções, às norma s previ s- tas nesta Lei serão punid as, isola das ou cumu lativa mente , com as segui ntes sançõ es, sem preju ízo das puniç ões de natur eza civil e penal cabív eis;
+**Art. 16** - As infrações, às normas previstas nesta Lei serão punidas, isoladas ou cumulativamente , com as seguintes sanções, sem prejuízo das punições de natur eza civil e penal cabíveis;
 
-I - Adve rtênc ia, quand o o infra tor for pri mário ou não tiver agido com dolo ou má-fé ;
+I - Adve rtênc ia, quand o o infra tor for pri mário ou não tiver agido com dolo ou má-fé;
 
-II - Multa de até 25 UFR-P B, nos casos de reinc idênc ia, dolo ou má-fé ;
+II - Multa de até 25 UFR-PB, nos casos de reincidência, dolo ou má-fé;
 
-III - Apree nsão ou inuti lizaç ão das matérias- prim as, produ tos, sub-p rodut os e deriv ados de orige m anima l,quan do não apres entar em condi ções higiê nico- sani- tária s adequ adas ao fim a que se destinam ou forem adult erado s;
+III - Apreensão ou inutilização das matérias-primas, produtos, sub-produtos e derivados de origem animal,quando não apresentarem condições higiênico-sanitárias adequadas ao fim a que se destinam ou forem adulterados;
 
--5 -
+-5-
 
-IV - Su sp en sã o da s at iv id ad es do s es ta be le - ci m en to s, se ca us ar em ri sc o ou am ea de na tu re za hi gi ên ça ic o- sa ni tá ri a ou ca so de em ba ra ço da no aç ão fi sc al iz ad o- ra ~
+IV - Suspensão das atividades dos esta belecimentos, se causar em risco ou amea de na tu re za hi gi ên ça ico-sanitária ou ca so de em ba ra ço da no ação fiscalizadora~
 
-V - In te rd iç ão to ta l ou pa rc ia l do es ta be - le ci m en to , qu an do a in fr aç ão co ns is na fa ls if ic aç ão ou ti r ad ul te ra çã o de pr o- du to s, ou se ve ri fica r a in ex is tê nc ia de co nd iç õe s hi gi ên ic o- sa ni tá ri as ad e- qu ad as .
+V - Interdição tota l ou parcial do es tabelecimento, quando a infração consis na fa ls if ic aç ão ou ti r adulteração de produtos, ou se verificar a inexistência de condições higiên ico-sanitárias adequadas.
 
-§ lO - As m ul ta má xi mo de ci nq ue nt s po de rã o se r el ev a ve ze s, qu an do o ad as at é to r fa ça pr ev er qu vo lu m e do ne gó ci o do in fr a- e a pu ni çã o se rá in ef ic az .
+§ lO - As multa má xi mo de ci nq ue nt s po de rã o se r el ev a ve ze s, qu an do o ad as at é to r fa ça pr ev er qu vo lu m e do ne gó ci o do in fr ae a punição será in eficaz.
 
-**§ 20** - Co ns tit ue ti fí ci os , ar di l, si m ag ra va nt es o us m ul aç õe s, de sa ca to o de ar - à aç ão fi sc al . , em ba ra ço ou re si st ên ci a
+**§ 20** - Constitue ti fí ci os , ar di l, si m ag ra va nt es o us m ul aç õe s, de sa ca to o de ar - à aç ão fi sc al . , em ba ra ço ou re si st ên ci a
 
-§ 3Q - A in te rd o at en di m en to da s iç ão po de rá se r le ex ig ên ci as qu e m ot va da ap os iv ar em a sa nç ao .
+§ 3Q - A interd o at en di m en to da s iç ão po de rá se r le ex ig ên ci as qu e m ot va da ap os ivarem a sançao.
 
-**§ 40** - Se a in te te rm os do pa rá gr af rd iç ão nã o fo r le va o an te ri or , de co rr da no s la da o re sp ec tiv o id os 12 m es es , se rá ca nc e- re gi st ro .
+**§ 40** - Se a inte te rm os do pa rá gr af rd iç ão nã o fo r le va o an te ri or , de co rr da no s la da o re sp ec tiv o id os 12 m es es , se rá ca nc eregistro.
 
-A rt . 17 - As pe na do ar ti go pr ec ed en lid ad es im po st as na te se rã o ap lic ad as fo rm a du çã o da SA IA , co m pe la Co or de na do ria de Pr o- re cu rs o vo lu nt ár io pa ra :
+**Art. 17** - As pena do ar ti go pr ec ed en lid ad es im po st as na te se rã o ap lic ad as fo rm a du çã o da SA IA , co m pe la Co or de na do ria de Pr orecurso voluntário para:
 
-I - Qu an to ao s ít en s IV e V, o Se cr et ár io de A gr ic ul tu ra , Ir ri ga çã o e A ba st ec
+I - Quanto aos íten s IV e V, o Secr etário de Agricultura, Ir rigação e Abastec
 
-i- m en to .
+imento.
 
-Pa rá gr af o ún ic o - ao Es ta do da Pa ra íb Na s de ci sõ es co nt a, a au to ri da de ju rá ri as of íc io no ór gã o su lg ad or a de ve rá re co rr er de pe ri or .
+**Parágrafo único** - ao Es ta do da Pa ra íb Na s de ci sõ es co nt a, a au to ri da de ju rá ri as of íc io no ór gã o su lg ad or a de ve rá re co rr er de perior.
 
-A rt . lB - As au to ri da rã o da de s ci vi s e m il o ao Ag en te de In sp it ar es eç ão qu an do fo re m do s. so li ci ta -
+Art. lB - As autori da rã o da de s ci vi s e m il o ao Ag en te de In sp it ar es eção quando forem do s. so li ci ta -
 
--6 - Ar t. 19 - O pro du to da arr de ex pe diç ão , bem com o da ec ad aç ão da tax a s mu lta s ev en tua lm en te im rá vin cu lad o à SA IA e se po sta s, fic a- rá ap lic ad o con for me dis me nta ção da pr es en te Le pu se r a reg ula - i.
+-6-
 
-Ar t. 20 - Os rec ur so s fin an ce iro s ne ce ssá - rio s à im pla nta çã o da pr es en te Le i ser ão for ne cid ba s alo ca da s à SA IA, co ns os pe las ve r- tan tes do Or çam ent o do Es tad o.
+**Art. 19** - O produto da arr de ex pe diç ão , bem com o da ec ad aç ão da tax a s multas eventualmente im rá vin cu lad o à SA IA e se po sta s, fic ará aplicado conforme dis me nta ção da pr es en te Le pu se r a reg ula - i.
 
-Ar t. 21 - A pr es en te Le i se rá reg ula me nta - da atr av és do De cre to do Go ver no do Es tad o da Pa so s pa rti cu lar es , se rá de raí ba e, no s c~ tal ha da me dia nte po rta ria rio de Ag ric ult ur a, Irr iga do Se cre tá- çã o e Ab ast eci me nto .
+**Art. 20** - Os recursos fin anceiros necessários à implantação da pr esente Lei serão fornecid ba s alo ca da s à SA IA, co ns os pe las ve rtantes do Orçamento do Es tado.
 
-Ar t. 22 - Es ta Le i en tra de su a pu bli ca çã o. em vig or na da ta
+**Art. 21** - A presente Le i será regulamentada através do Decreto do Governo do Estado da Pa so s pa rti cu lar es , se rá de raí ba e, no s c~ talhada mediante portaria rio de Ag ric ult ur a, Irr iga do Se cre táção e Abastecimento.
 
-Ar t. 23 - Re vo gam -se as dis po siç õe s em co ntr ári o.
+**Art. 22** - Esta Lei entra de su a pu bli ca çã o. em vig or na da ta
+
+**Art. 23** - Revogam-se as disposições em contrário.
 
 PALÃCIO DO GOVERNO DO EST Joã o Pe sso a, ADO DA PA RA !BA ,em 05 de jan eir o de 19 94 ; 10 60 da Pro cla ma Re pú bli ca . ção da
 
 0.-.:-e..-.. C!CERO DE GOVERNADOR EM EX
 
-Ed iva n Pe rei ra Le ite Se cre tár io da Ag ric ult ur a, Irr iga çã o e Ab ast eci me nto
+Edivan Pereira Leite Secretário da Agricultur a, Irrigação e Abastecimento

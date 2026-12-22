@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 6.097, de 05 de julho de 1995
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 LEIN ' 6.097 , de 05 de julho de 1995
 
 Dispõe sobre as Diretrizes Orçamentárias para o Exercício Financeiro de 1996, e dá outras providências

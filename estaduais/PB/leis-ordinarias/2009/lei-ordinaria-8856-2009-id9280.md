@@ -13,44 +13,52 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.856, de 30 de junho de 2009
 
-i:,,~ '~III1I~-G fI,1r::l or. devidos fins, ljlot' es(C'.
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-W. EI In: publlca,l.} no DOE. neste Dala
+•entitico. para os devidos fins, que esta -El foi publicada no DOE, neste Data
 
-LEI NU 8 . 856 , I)E 30 I)E JUNHO In: 200.9'(l o f Ld AUTOHIA: I)E P UTAI)O ROI)RIGO SOAHE8 (<<0(7, x..íyQ, :::~ ~"'r"r 1~la r:x~cutiv;J de Registro de Aios E' '; "','U 01 1 Ca~;,I CIVI; dn GOII(>(f\:)\ic"
+| LEI N° 8.856 | , DE 30 DE | JUNHO | DE 2009/ 101 101 |
+|---|---|---|---|
+| AUTORIA: DEPUTADO RODRIGO SOARES |  |  | era diva Sá |
 
-Obriga os estabelecimentos comerciais no Estado da Paraíba a utilizar para o acondicionamento de produtos embalagens plásticas oxi- biodeg radáveis (OBP's).
+Gerência Executiva de Registro de Atos e tacao da Casa Civil do Goverader
 
-o GOV E HNAI)OR 1>0 E8TAI)0 I)A PARAíBA : Façu saber qu e o Poder Legis lati vo decreta c c u sanc iono a segui nte Le i:
+Obriga os estabelecimentos comerciais no Estado da Paraíba a utilizar para o acondicionamento de produtos embalagens plásticas oxibiodegradáveis (OBP's).
 
-Arf. 1° Fi canl obri gados os estabe lec im e ntos comerCiaiS do btado da Para iba a utili za r para O aco ndic ioname nto de produtos e mercadori as em gera l emba lage ns pl ásti cas ox i-bi odegradávei s (OBP 's) qua nd o estas embalagens possuírem carac terísti cas de trans ito ri edade.
+O GOVERNADOR DO ESTADO DA PARAÍBA:
 
-I>arágrafo Único. En te nde-se por e m ba lage m plásti ca ox i- biodegradáve l aque la que aprese nte degradação ini cia l por oxidação acelerada por luz e calo r, e posteri or capac idade de ser biodegradada po r microorga nismos c que os resíduos finais não sejam eco-tóx icos.
+Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-A rL 2° As e lll ha lagc ns devem atender aos seguin tes re quisitos :
+**Art. 1º** Ficam obrigados os estabelecimentos comerciais do Estado da Paraiba a utilizar para o acondicionamento de produtos e mercadorias em geral embalagens plásticas oxi-biodegradáveis (OBP's) quando estas embalagens possuírem características de transitoriedade.
 
-I - degrada r ou des integrar por oxidação em /"ragme ntos em um período de te m po es peci ficado; 11 - bi odegradar - tendo como resultado C02, água e b i omassa~ 111 - os prod utos resultantes da biodegradação não devem ser eco-tóxicos ou danosos ao meio amb iente;
+Parágrafo Único. Entende-se por embalagem plástica oxibiodegradável aquela que apresente degradação inicial por oxidação acelerada por luz e calor, e posterior capacidade de ser biodegradada por microorganismos e que os resíduos finais não sejam eco-tóxicos.
 
-IV - plásti co, qu ando compostado não deve impactar negat ivamente a qua lidade do composto, bem com o do meio am biente.
+**Art. 2º** As embalagens devem atender aos seguintes requisitos:
 
-**Art. 3°** Os estabelec im entos comercia is te rão prazo de um a no a contar da data de publicação ~pa ra s ubstituir as sacolas comuns
+I - degradar ou desintegrar por oxidação em fragmentos em um período de tempo especificado;
 
-pelas biodcgradá vcis.
+II - biodegradar - tendo como resultado CO2, água e biomassa:
 
-**Art. 4°** As empresas que produzem as emba lagens plásticas oxi -hiodcgradávei s de verão estampar as informação necessárias sobre qual aditivo está utili zando n3 embalagem, com a logomarca do referido aditivo c informando que a mes ma é ox i- biodcg radávci s, para a co rre ta vi s uali/.ação do con sumidor.
+III - os produtos resultantes da biodegradação não devem ser eco-tóxicos ou danosos ao meio ambiente;
 
-Art. SO Esta Lei restringe-se às emba lagens fornecidas pelos estabelecimentos comerc iais, excetuando-se portanto, as emba lagens originais das Illcrcad()rias.
+IV - plástico, quando compostado não deve impactar negativamente a qualidade do composto, bem como do meio ambiente.
 
-Art. 6'1 O desc umprimento das disposições contidas nesta Lei, acarretará ao infrator o pagamento de multa no va lo r de 3000 (três mil ) UFRPB (Unidade Fiscal Referencial do Estado da Paraíba).
+**Art. 3º** Os estabelecimentos comerciais terão prazo de um ano a contar da data de publicação desta lei para substituir as sacolas comuns pelas biodegradáveis.
 
-Pantgrafu lJnico. Na re incidência, a multa será aplicada em dobro.
+**Art. 4°** As empresas que produzem as embalagens plásticas oxi-biodegradáveis deverão estampar as informação necessárias sobre qual aditivo está utilizando na embalagem, com a logomarca do referido aditivo e informando que a mesma é oxi-biodegradáveis, para a correta visualização do consumidor.
 
-Ar'- 7" O poder Executivo regulamentará esta Lei, especialmente quanto à atribuição de competência para fiscalizar seu cum primento e impor a penal idade prevista no art. 4°.
+**Art. 5°** Esta Lei restringe-se às embalagens fornecidas pelos estabelecimentos comerciais, excetuando-se portanto, as embalagens originais das mercadorias.
 
-Ar!. 8 As despesas decorrentes da execução desta Lei correrão por conta de dotação orçamentária própria, supl cmcntada se necessário.
+**Art. 6°** O descumprimento das disposições contidas nesta Lei, acarretará ao infrator o pagamento de multa no valor de 3000 (três mil) UFRPB (Unidade Fiscal Referencial do Estado da Paraíba).
+
+Parágrafo Único. Na reincidência, a multa será aplicada em dobro.
+
+**Art. 7°** O poder Executivo regulamentará esta Lei, especialmente quanto à atribuição de competência para fiscalizar seu cumprimento e impor a penalidade prevista no art. 4°.
+
+**Art. 8°** As despesas decorrentes da execução desta Lei correrão por conta de dotação orçamentária própria, suplementada se necessário.
 
 **Art. 9°** Esta Lei entra em vigor na data de sua publicação.
 
-I'ALÁCIO no GOVERNO no ESTA no nA PARAíBA , em João Pessoa,30 de junho , de 2009; 12 10 da Proclamação da Repúbl iea.
+PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa,30 de junho , de 2009; 121° da Proclamação da República.
 
-"a~~",n.AO Governador
+Governador

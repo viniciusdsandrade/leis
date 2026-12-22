@@ -13,44 +13,54 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.844, de 05 de janeiro de 1994
 
-m GOVERNO DA PA RA ÍBA
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-de jan eir o de 19 94
+LEI N.° 5.844 , de 05 de janeiro de 1994
 
-LEI N.º 5.8 44 , de 05
+Transforma Vara Distrital em Juizado Especial, e dá outras providências.
 
-l em Ju iza do Tr an sfo rm a Va ra Di str ita ov idê nc ias . Es pe cia l, e dá ou tra s pr
+O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu
 
-DA PA RA ÍBA :
+sanciono a seguinte Lei:
 
-O GOVERNADOR DO ES TA DO lativo dec ret a e eu Fa ço sab er que o Po der Legis san cio no a seg uin te Lei: pa ssa a cia l da Ca pit al Ar t. lQ - O Ju iza do Es pe Es pe cia l. de no mi na r-s e lQ Ju iza do
+**Art. 1º** - O Juizado Especial da Capital passa a
 
-l, sed iad a no Co nju nto EE Ar t. 2Q - A Va ra Di str ita 85 , de 13 de fe sto Ge ise l, de qu e tra ta o ar t. 4Q da Le i nQ 4.6 ne na for ma 19 85 , é tra ns for ma da em 2Q Ju iza do Es pe cia l, ve rei ro de set em bro de 19 91 . da Le i nQ 5.4 66 , de 26 de
+denominar-se 1º Juizado Especial.
 
-ta o ca pu t de sse ar ti- lQ - Ao Ju iza do de qu e tra l e cri mi na l, um be a pr es taç ão ju ris di cio na l, na s áre as cí vi go inc Le i nQ 5.4 66 /91 . ob ed eci do o qu e dis põ e a
+**Art. 2º** - A Vara Distrital, sediada no Conjunto Er
 
-l ter á ju ris di çã o na 2Q - O 2Q Ju iza do Es pe cia Si lva com o Rio a int ers eç ão da Ru a Ti to áre a co mp ree nd ida de sde com o , pe la ma rge m di re ita até a co nf luê nc ia da qu ele Ja gu ari be do nd o po r es se até o lim ite do Pr oje to Co sta Rio Tim bó, de sce Al ha nd ra, até o cru zam en to com o lim ite da Co ma rca de So l; de sse m di re i- a co nf luê nc ia de sse com a BR -23 0, pe la ma rge seg uin do até ssa com o Rio Ja gu ari be . ta , até a co nfl uê nc ia de
+nesto Geisel, de que trata o art. 4º da Lei ne 4.685, de 13 de fe vereiro de 1985, é transformada em 2º Juizado Especial, na forma da Lei ne 5.466, de 26 de setembro de 1991.
 
-iza do de qu e tra ta o 3Q - A tit ul ar id ad e do Ju r- o se rá ex erc ida pe lo Ju iz da Va ra or a tra ns fo ca pu t de ste ar tig ma da.
+18 - Ao Juizado de que trata o caput desse arti-
 
-CA E/n vs
+go incumbe a prestação jurisdicional, nas áreas civil e criminal, obedecido o que dispõe a Lei nº 5.466/91.
 
-iiiiiiiõ!N«o;Joõ..Õo;fiPICIA1-êi . JIFSI'A DATA (J h l ' -- ll F .i t' J •vl l. 00 aLi 1~9~ GOVC.RNAOOlf-
+28 - 0 28 Juizado Especial terá jurisdição
+
+área compreendida desde a interseção da Rua Tito Silva com o Rio Jaguaribe, pela margem direita até a confluência daquele com Rio Timbó, descendo por esse até o limite do projeto costa do sol; desse até o cruzamento com o limite da Comarca de Alhandra, seguindo até a confluência desse com a BR-230, pela margem direita, até a confluência dessa com o Rio Jaguaribe.
+
+38 - A titularidade do Juizado de que trata
+
+caput deste artigo será exercida pelo Juiz da Vara ora transformada.
+
+CAE/nVS ICADO NO D. OFICIAL
+
+DESTA DATA 1061 0111094 ZECIVIL DO GOVERNADON
 
 -2-
 
-Art. 3Q - Para compo r o 20 Juizad o Espec ial são dois criado s dois (02) encarg os de repres entaçã o, símbo lo APJ-3 ,e (02) encarg os de repres entaçã o, símbo lo CPJ-3 .
+**Art. 3º** - Para compor o 2º Juizado Especial são criados dois (02) encargos de representação, símbolo APJ-3, e dois 102) encargos de representação, símbolo CPJ-3.
 
-**Art. 40** - Os proce ssos em tramit ação na Vara trans no formad a, que não possam ser adequa dos ao dispo sto na Lei bei- 5.466 /91, serão redist ribuíd os para a Vara Distr ital de Manga ra.
+**Art. 4º** - Os processos em tramitação na Vara trans formada, que não possam ser adequados ao disposto na Lei 5.466/91, serão redistribuídos para a Vara Distrital de Mangabei- Ia.
 
-**Art. 50** - Os recurs os interp ostos às decisõ es ,aos sais lO e 20 Juizad os Espec iais serão julgad os pelas Câmar as Recur dos Juizad os Espec iais da Capit al.
+**Art. 5º** - Os recursos interpostos às decisões , dos 1e e 28 Juizados Especiais serão julgados pelas Câmaras Recursais dos Juizados Especiais da Capital.
 
-Art. 6Q - Ficam revoga dos os arts. 5Q a 7Q,da Lei nQ 4.685 /85.
+**Art. 6º** - Ficam revogados os arts. 58 a 7º, da Lei nº 4.685/85.
 
-Art. 7Q - Esta Lei entra em vigor na data de sua public ação.
+**Art. 7º** - Esta Lei entra em vigor na data de sua publicação.
 
-Art. 8Q - Revog am-se as dispo sições em contr ário.
+**Art. 8º** - Revogam-se as disposições em contrário.
 
-PALÃCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pesso a, 05 de janeir o de 1994; 106Q da Procla mação da Repúb li- ca.
+PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 05 de janeiro de 1994; 106º da Proclamação da República.
 
-(2.:.-e...-- C!CERO DE GOVERNADOR EM E
+lie CÍCERO DE LUCENA FILHO GOVERNADOR EM EXERCÍCIO

@@ -13,22 +13,40 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.674, de 29 de outubro de 2008
 
-'~· n · l::n t;' i..l EX(,CUli '~',":j Cl:" H !! Qir.II'.i f.;': ~. t,~s (, L I ,q! ~ .'açüc oj,J Casa Civjl ,1(. G ,-I I'!r. ; ,,:·· r ,.
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI '\" 8.G·/4 , DE 29 DE OUTUBRO DE 2008
+Certifica. para os devidos fins, cue e2: -El foi publicada na POE. necta Data
 
-Fixa quantitativo de cargos efetivos Ilara o Grupo Ocupacional Magistério de que trata a Lei "n 7.419, de 15 de outubl'o de 2003,
+| ESTADO DA PARAÍBA | Serencia Executiva do Registo 02 At0s e: |
+|---|---|
+| ASSEMBLÉIA LEGISLATIVA | Ligação da Casa Civil do Gestidere |
+| "Casa de Epitácio Pessoa" |  |
+| LEI Y" 8.674 , DE 29 DE OUTUBRO DE 2008 |  |
 
-O PRESIDENTE DA ASSEMBLÉIA U:GISLATIVA DO I~ STADO OA I'ARAÍIJA; Faço sab,'r qlle O Governador do Estadu da Paraíba ",lutou a Medida I)ro\'isó ria n'" 112 dO;) 2'1 de setembro de 2008; que li i\ssemblt:ia Leg.i slativa aprovou, e ClI, i\rthur ClInha Lima, Pl'esitlcnte tia Mesa tia Assembléia Ll'gislati"ll, para os efeitos do disposto no ml. 63, ~ 3" e ar!. 62 , 7" ela COll stituiç;\o Estadual. com li redação dada pela EllIenda Constitllcional n" \* O<>/ J{)94, combinado COIll () ~ ] " cio <111 . ÔO da J~esoluçii() nO 98212005, PROM ti LGO, a segllinte Lei:
+Fixa quantitativo de cargos efetivos para • Grupo Ocupacional Magistério de que trata a Lei n° 7.419, de 15 de outubro de 2003.
 
-Arl, I" O qllantitativo de carg.os do Grupo Ocupacional ° Mag,i st6rio de que trata ;u1 . 8° da Lei n° 7,419, de 15 de outubro de 2003, pa ssa a ser o estabelecido abaixo:
+O PRESIDENTE DA ASSEMBLÉIA LEGISLATIVA DO ESTADO DA PARAÍBA;
 
-I - Professor de Educação Básica 1: 5.730 cargos 11 - Professur de I':ducação Básica 2: 980 cargos 111 - Prufessur (Ic Educação 13úsica 3 : 14 .300 cargus IV .. Supcl-visor 1~ lIl1cacionaJ : 150 cargos
+Faço saber que o Governador do Estado da Paraíba adotou a Medida Provisória n" 112 de 24 de setembro de 2008; que a Assembléia Legislativa aprovou, e cu, Arthur Cunha Lima, Presidente da Mesa da Assembléia Legislativa, para os efeitos do disposto no art. 63, $ 3° c art. 62, $ 7' da Constituição Estadual, com a redação dada pela Emenda Constitucional n" 06/1994, combinado com o § 2º do art. 6° da Resolução n° 982/2005, PROMULGO, a seguinte Lei:
 
-V - Orientador Educacional: 250 carg()~ VI Inspetor Educacional: 50 cargo~
+**Art. 1º** O quantitativo de cargos do Grupo Ocupacional Magistério de que trata o art. 8° da Lei ° 7.419, de 15 de outubro de 2003, passa a ser o estabelecido abaixo:
 
-Ar!. 1" Fica rcvoe.at,Ja ,I Lei n° 6.245 , dc 1I de abril de I ')'J(, . Esta Lei clIlra em vigor lia data de $I/a publi ca,,;ill.
+1 - Professor de Educação Básica 1: 5.730 cargos
 
-ua Asscmbléia Lcgi~lativa tio Estado da Paraiba, Paço "Casa d~ EVitúcio I>cssoa", João P'(.for ~ t outubro de 2008.
+II - Professor de Educação Básica 2: 980 cargos
 
-IlC-\J., ejUi'HI LIMA I ARTlilm Presidente
+III - Professor de Educação Básica 3: 14.300 cargos
+
+IV - Supervisor Educacional: 250 cargos
+
+V - Orientador Educacional: 250 cargos VI Inspetor Educacional: 50 cargos
+
+**Art. 2º** Fica revogada a Lei n° G.245, de 11 de abril de 1996.
+
+**Art. 3º** Esta Lei entra em vigor na data de sua publicação.
+
+Paço da Assembléia Legislativa do Estado da Paraíba, "Casa de lipitácio Pessoa", João Pessog, 29 golubro de 2008.
+
+ARTHUR CUNHA LIMA
+
+/Presidente

@@ -13,50 +13,62 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.675, de 29 de outubro de 2008
 
-Corllficc . para os devIdos fins. qL!e cslo
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEi 10 1 publicada q DOE , nesta Date .-2::S.. ~
+Certifico, para os devidos fins, que esta
 
-LE I N° 8 . 6 7:' , DE 29 DI!: O UTlJ BRO DE 2008
+LEi foi publicada no DOE, nesta Data 306Kp 17 110000 Gerência Executiva de Registro de Atos e
 
-Altera dispos itivos da Lei n" 8.447, de 02 de jalleil'o de 2001:>.
+ESTADO DA PARAÍBA Legistação da Casa Civil do Gove-macor
 
-o PRESIDENTE DA ASSEMBLI~IA LEGISLAT IVA DO ESTADO DA PARAíBA; Faço saber que: o Governador do Es tado da Paraíba adotou a Medida Provi só ri,j nO I 13 li\.: 10 de ou wbro ele 2008: que a Assembl éia I.eg is l(lliv;) aprovOI!, e cu, !\rt huJ' CUllh;) I.i ma, Pn~sjóeJlt{~ da Mesa da Assembléia Legis lati va, para os e le ilOS elo dispOSlO no ml. 63. ~ ]0 e ar!. 62. ~ 7° da COllslilu iç50 b ladual , com a redação dada pela
+ASSEMBLÉIA LEGISLATIVA
 
-Emenda Constiwc ional nO 06/ 1994, combinado com o ~ 2° elo ar!. 6° ela Resolução nO982/2005, PROMULGO , a seguinte Lei:
+"Casa de Epitácio Pessoa"
 
-Art. I" O inci so IV cio arti go 4°, ela Le i n" 8.447 , dc 02 ele j,lIleiro ele 200S, passa ti vigorar com a seguinle redação:
+LEI N° 8.675 , DE 29 DE OUTUBRO DE 2008
 
-" I V - ........ .. .... .... ................ .. ................. .. .......... .. .... .
+Altera dispositivos da Lei n° 8.447, de 02 de janeiro de 2008.
 
-a) ... .. ..... .............. ..... .. ........ ....
+O PRESIDENTE DA ASSEMBLÉIA LEGISLATIVA DO ESTADO DA PARAIBA;
 
-I) Técni co Socia l: -?) ............. .. .. .. ..... ...... .... ...... ........ . ... ...... .. ..... .... ........ . ~ . ..1) .... .. ... ............ .... .. ...... , .......... .. ....... ... .. .. .. ..... .... ....... .. "
+Faço saber que o Governador do Estado da Paraiba adotou a Medida Provisória n° 113 de 10 de outubro de 2008; que a Assembléia Legislativa aprovou, e eu, Arthur Cunha Lima, Presidente da Mesa da Assembléia Legislativa, para os efeitos do disposto no art. 63, $ 3° e art. 62, $ 7º da Constituição Estadual, com a redação dada pela Emenda Constitucional n° 06/1994, combinado com o § 2° do art. 6° da Resolução n° 982/2005, PROMULGO, a seguinte Lei:
 
-Arl. 2" O IlemlV elo An exo I ela Le i nO8.447 , de 02 ck janeiro de: 2008, passa a vigorar com (j redação qu e s~=:>'
+**Art. 1°** O inciso IV do artigo 4° ", da Lei n° 8.447, de 02 de janeiro de 2008, passa a vigorar com a seguinte redação:
 
-"IV - G rupo Fu ncional de Apoio Técnico
+"IV -
 
-l. Técn ico Soc ial
+a)
 
-a) Án':<l de Traba lh o: Desempenh o na {u-ea ele at ividade meio da em presa I'elacionada aos serv iços de as -islênc ia soc ial.
+1) Técnico Social: 2)
 
-b) Atr ibuições: Pres tar ser v iços de assessori a; coorde nar e lidcrar grup os de trabalho; emiti r parece res e rea li zar aud itorias; executar trnbalho dc ca rá tcr técni co na área soc ial, incluindo eswdos d<:: via bilidade eco nôm ica , co merciill c soc ial ; Pélltic ipa r de traba lho de grupos; redi gir normas, documentos e relatórios da área de traba lho; desempe nh ar outras tarefas correlatas ou ele mai or com plexidade,
+**Art. 2º** O Item IV do Anexo 1 da Lei n° 8.447, de 02 de janeiro de 2008, passa a vigorar com a redação que segue
 
-c) Req ui sitos para l)rovilll enLO : D ipl oma de curso superior cm Serv iço Soc ial. Psico logia ou Pedagogia ; registro profi ss ional; ,Ip mvação em co ncurso públi co ," ,
+"IV - Grupo Funcional de Apoio Técnico
 
-Iht. 3" O Itcm IV do /\IlI.;XO li , elel Lei n" S,447, ele O::! dc.ianeiro de 2000, passa a vigorar CO I11 <l seguimc redaçJo :
+1. Técnico Social
 
-"IV - G rupo FUllcionnl de Apo io Técn ico
+a) Área de Trabalho: Desempenho na área de atividade meio da empresa relacionada aos serviços de assistência social.
 
-I\_ \_ D c nomi!.~\_:"!.S !io dos Ca.!:.~):s I~ \lantidade \_I Esen lal-iúade \_\_ ITét:nic<l Soc ial : 27 !
+b) Atribuições: Prestar serviços de assessoria; coordenar e liderar grupos de trabalho; emitir pareceres e realizar auditorias; executar trabalho de caráter técnico na área social, incluindo estudos de viabilidade econômica, comercial e social; participar de trabalho de grupos; redigir normas, documentos e relatórios da área de trabalho; desempenhar outras tarefas correlatas ou de maior complexidade.
 
-I Analis la ele Siste ma s 0,1 Nível Superi or IBibli otecil ri o 02 Desenhi sta 03 Nive l Médio I I'rojetisla 03 Técni co
+c) Requisitos para Provimento: Diploma de curso superior em Serviço Social, Psicologia ou Pedagogia; registro profissional; aprovação em concurso público.".
 
-L --------------------- '
+**Art. 3º** O ltem IV do Anexo II. da Lei n° 8.447, de 02 de janeiro de 2008, passa a vigorar com a seguinte redação:
 
-A r!. -l" I :stit L.ei entra em vigor n a da ta de S Ll ~ publ icaç-Jo
+"IV - Grupo Funcional de Apoio Técnico
 
-""ito do2008. Paço ela l\ ss":lllblCia Leg islati va ci o I-: stado c1,) Paraíba, -'Casa
+| Denominação dos Cargos | Quantidade | Escolaridade |
+|---|---|---|
+| Técnico Social | 27 |  |
+| Analista de Sistemas | 04 | Nivel Superior |
+| Bibliotecário | 02 |  |
+| Desenhista |  | Nível Médio / |
+| Projetista | 03 | Técnico |
 
-do "1"'""" ",,'O....J"",, ""'O;;~Jd' AR ~'U~\ CU NI'A UMA Prtsidente
+**Art. 4°** Esta Lei entra em vigor na data de sua publicação.
+
+Paço da Assembleia Legislativa do Estado da Paraiba, "Casa de Epitácio Pessoa", João Pessoa, 29 de outubro de 2008.
+
+ARTHUR CUNHA LIMA
+
+Presidente

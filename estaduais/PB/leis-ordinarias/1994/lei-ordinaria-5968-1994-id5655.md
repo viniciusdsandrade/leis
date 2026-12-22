@@ -13,16 +13,34 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.968, de 25 de outubro de 1994
 
-ESTADO DA PARAISA
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-ASSE1\1BLÉIA LEGISLA'flVA CASA OE EPITÁCIO PESSOA
+ESTADO DA PARAÍBA
 
-Lú nQ 5. 968 de. 25 de ou-t.ubJto de 1994.
+ASSEMBLÉIA LEGISLATIVA
 
-Ve.nomina. de Mllton Gomu SoaJLU o Po.6.to F-ú.cal de. CJr.uz cla.6 Alr.- ma.6, loc.aUzado na BR-101, li- m.i:te. cla.6 c.i dadu de. J oã.o Pu- "ºª e Reei.6e - PE.
+CASA DE EPITÁCIO PESSOA
 
-O PRES1VEWTE VA ASSEMBLEIA LEGISLATIVA VO ESTAVO VA PA- RAfBA, 6az .6abe.Jt que a A.66 emblúa Leg.i.6.ta.Uva apJtovou e eu, 61.llcJ1.ado nM Po.Jtâg~ 606 3Q e 7Q da Con6.ü.tMcã:o E6tad=l, pJtomulgo a .6egcúnte Lú.
+Lei n° 5.968 de 25 de outubro de 1994.
 
-/\.la:. lQ - F~ca deno~nado de MILTON GOMES SOARES o Po.6- to F.i.6cal de CJtUz cla.6 Mn1M, locaüzado na BR-1O1, ~e do E.õtado da Pa.!t<Uba e Pe.Jtnambuco. /\.la:. 2Q - E6ta Lú entlta em v~goJt na data de 61.la pubü- cada.
+Denomina de Milton Gomes Soares o Posto Fiscal de Cruz das Armas, localizado na BR-101, limite das cidades de João • Pessoa e Recife - PE.
 
-Paço da. A6.6embliút Le.gülaüva do útado da. PcvuUba, em Joã:o PU.6oa, 25 de. ou-t.ubJto · de 1994.
+O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA DO ESTADO DA PA-
+
+RAIBA, faz saber que a Assembléia Legislativa aprovou e eu, fulcrado nos Parágra fos 39 e 79 da constituição Estadual, promulgo a seguinte Lei.
+
+**Art. 1º** - Fica denominado de MILTON GOMES SOARES o Pos-
+
+to Fiscal de Cruz das Armas, localizado na BR-101, limite do Estado da Paraiba e Pernambuco.
+
+**Art. 2º** - Esta Lei entra em vigor na data de sua publi-
+
+cado.
+
+**Art. 3º** - Revogam-se as disposições em contrário.
+
+Paço da Assembléia Legislativa do Estado da Paraíba, em
+
+João Pessoa, 25 de outubro. de 1994.
+
+TICADO ITO D. OFICIAL

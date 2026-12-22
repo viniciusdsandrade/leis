@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 210, de 17 de junho de 2025
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 Certifico, para os devidos fins que esu
 
 LEI COMPLEMENTAR foi publicada nc DOE, Nesta Data / t f l & 6 13P&& ESTADO DA PARAÍBA Gerência Executiva de Reaistro de Atos e

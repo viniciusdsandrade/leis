@@ -13,54 +13,78 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.149, de 15 de junho de 1989
 
-GOVÊRNO DA PARAIBA
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI N. 0 5.149 , de 15 de junho de 19 89
+LEI N.° 5.149 , de 15 de junho de 19 89
 
-Concedendo o Titulo de Cidadão Paraibano ao Dr. Nelson Luiz Fernandes Proença.
+Concedendo o Título de Cidadão Paraibano ao Dr. Nelson Luiz Fernandes Proença.
 
-O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanc10110 a segtnntc lei:
+O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 10** - Fica concedido o Titulo de Cidadão Paraibano ao Dr. Nelson Luiz Fernandes Proença.
+**Art. 1º** - Fica concedido o Título de Cidadão Paraibano ao Dr. Nelson Luiz Fernandes Proença.
 
-**Art. 20** - Esta Lei entra em vigor na data de sua publicação.
+**Art. 2º** - Esta Lei entra em vigor na data de sua publicação.
 
-**Art. 30** - Ficam revogadas as disposições em contrário.
+**Art. 3º** - Ficam revogadas as disposições em contrário.
 
-PALÃCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 15 de junho de 1989; 1010 da Proclamação da República.
+PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 15 de junho de 1989; 101º da Proclamação da República.
 
-\_[~ ~ fl3----'k- TARCÍSIO DE MIRANDA BURI.f.i GOVERNADOR
+PARETO DE MIRANDA BUREA
 
-1'. ~ WA~~ANTOS Secretário da\ Justiça
+GOVERNADOR
 
-~·/. 1,1/\_~À~ - ~!Lfo srfVÂ.DA stLVEIRA Secretário das Finanças
+WANDNA VARA DOE SANTOS DIMA Secretário da Justiça
 
-nvs
+DA SILVEIRA
 
-PUBLICA r·o NO D. OF ICIAL D~, r,\ DA TA
+Secretário das Finanças
 
-Em/~ 1 \_Qb \_J 1922. CA BI Ni é.i ' • . L DO GOVERNAOOR
+nvs PUBLICALO NO D. OFICIAL
 
-- GOV ERN O 00 EOT AOO OA PAR AIOA -2-
+DITA DATA Em 16 06 / 1089 GABINETE Im:L DO GOVERNADOR GOVERNO DO ESTADO DA PARAÍBA -2-
 
-Dep utad o CARLOS MARQUES DUN Sec retá rio da Agr icu ltur a, IrriGA gaç ão e Aba stec ime nto
+Deputado\_CARLOS MARQUES DUNGA
 
-GERALDO AMOR/l NAVARRO Sec retá rio da(j.~~r~nça Púb lica
+Secretário da Agricultura, Irrigação e Abastecimento
 
-CAR LOS s:!I RA "DE ~VALHO E SI Sec re á,~i: ~ 1Ed ~\l Cultu~. Jost; ; CARLOS DIA Sec retá rio dos Tra nsp orte s e Obr as
+GERALDO AMORIM NAVARRO
 
-GILVAN AMORIM NAVARRO Sec retá rio da Saú de
+Secretário da secretário da Sapuxanga Pública
 
-·Mf"ÍúiIBÍK hfGuÉt' oE:i?ó~~~ ~ < Sec retá rio Che fe do Gab inet e Civ il, em exe rcíc io
+CARLOS PEREIRA DE CARVALHO E SILVA
 
-RAMILTON SOBRAL CORDEIRO DE MORAIS Sec retá rio Che fe do Gab inet e Mil itar
+secretário da Baydasãoe
 
-ANTONIO CARLOS ESCOREL OE ALMEIDA Sec retá rio da Adm inis traç ão
+JOSE CARLOS DIAS DE FREITÃS
 
-L1C4~ LUIZ CA~LOS BURITY PEREIRA Sec retá rio Che fe do Gab inet e do Plan ejam ento e Açã o Gov erna men tal
+Secretário dos Transportes e Obras
 
-MARIA NELY CAVALCANTI DE CARVALHO Sec retá ria do Tra balh o e Ser viço s Soc iais
+GILVAN AMORIM NAVARRO Secretário da Saúde
 
-JOVANI PAULO NETO Sec retá rio da Ind úst ria, Com érci o e Tur ism o
+MAZUREIK MÍGUEY DE MORAIS
 
-ADEMAR PEREIRA VIE IRA Sec retá rio do Des env olvi men to Urb ano e Reg iona l
+Secretário Chefe do Gabinete Civil,
+
+em exercício
+
+RAMILTON SOBRAL CORDEIRO DE MORAIS Secretário Chefe do Gabinete Militar
+
+ANTONIO CARLOS ESCOREL DE ALMEIDA
+
+Secretário da Administração
+
+~m.?
+
+LUIZ CARLOS BURITY PEREIR
+
+Secretário Chefe do Gabinete do Planejamento e Ação Governamental
+
+MARIA NELY CAVALCANTI DE CARVALHO Secretária do Trabalho e Serviços Sociais
+
+JOVANI PAULO NETO
+
+Secretário da Indústria, Comércio e Turismo
+
+ADEMAR PEREIRA VIEIRA
+
+Secretário do Desenvolvimento Urbano e Regional

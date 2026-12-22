@@ -13,20 +13,26 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.968, de 30 de outubro de 2009
 
-'- ,.,! ,:~. .; I '-"," "'I' . "".' ." ,:
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI N" 8. %8 , DE 30 DE OO','U"HO DE 211119 .. ~ C'tt;;:b~5S; :, ,~. ,;.", •. ', j < ,-', , , .\_ \_. Al'TORIA: DEI'\ 'TADA FRANCISCA MOTTA ",1" I\_" :'-1, " , ~ ;-, ,'-1":': " , :,.
+:=TE
 
-I>cnomina de Damião de Hozana F..-"rrt'ira Campos. a Adutora que liga a d(huh.:' <1(' Patos a São José do Bonfim. neste Estado,
+LEIN° 8.968 • DE 30 DE OUTUBRO DE 2009
 
-o GOVERNADOR DO ESTADO DA PARAíBA l:a'r(l :.aber que {) POllcr Lcgi~l<ltiv(1 úecreta L' 1,.'1l ,annu[\p a <;q~Llintc Lei.
+AUTORIA: DEPUTADA FRANCISCA MOTTA
 
-Art. 1" Fica denominada de Oamião de Suzana Fcrrt.'inl Campos, a Adutora (Iue liga a cidade de Patos a São José do Bontim. ncstl' Estado.
+Denomina de Damião de Bozana Ferreira Campos, a Adutora que liga a cidade de Patos a São José do Bonfim, neste Estado.
 
-Art. 2" Esta Lei entra C·lll vigor na data da sua pllhliL'a~'Ô()
+O GOVERNADOR DO ESTADO DA PARAÍBA:
 
-PALÁCIO DO GOVERNO no ESTAno DA I'ARAíIlA. "111 Jn~(l 1't'..,:-;(\,1. :JOOc outubro. uc 2009: 121 da Prochll1l~ç~fo da República. (l
+Faço saber que o Poder Legislativo decreta e cu sanciono a seguinte Lei:
 
-" : " '., " , . i\_f.' \_
+**Art. 1º** Fica denominada de Damião de Bozana Ferreira Campos, a Adutora que liga a cidade de Patos a São José do Bonfim, neste Estado.
 
-JOSE TARGINO MARANHAO (;overnador
+**Art. 2º** Esta Lei entra em vigor na data da sua publicação
+
+PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA. em João Pessoa. 30de outubro de 2009: 121° da Proclamação da República.
+
+JOSE TARCINO MARANHÃO
+
+Governador

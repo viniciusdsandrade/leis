@@ -13,32 +13,64 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 9.516, de 22 de novembro de 2011
 
-Certifico,para os devidos fins, Que etll!
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI fOI publicada no DOE Nesta Dat31.- o . 'J.d.\_L1!L ' r\ /~n~ . ""'-<' n . ..... - G'....: (-'\ Ger~ncla Executiva de Registro de Atos a Legislação da Casa Civil do Governador
+Certifico, para os devidos fins, que esta
 
-ESTADO DA PARAIBA ASSEMBLÉIA LEGISLATIVA casa de Epltácio P..soa
+LEI foi publicada no DOE, Nesta Data, 151 14J11\_
 
-LEI N° 9.516, DE 22 DE NOVEMBRO DE 2011 AUTORIA: TRIBUNAL DE CONTAS DO ESTADO
+Gerência Executiva de Registro de Atos e Legislação da Casa Civil do Governador
+
+ESTADO DA PARAÍBA
+
+ASSEMBLÉIA LEGISLATIVA
+
+Casa de Epitácio Pessoa
+
+LEIN° 9.516, DE 22 DE NOVEMBRO DE 2011
+
+AUTORIA: TRIBUNAL DE CONTAS DO ESTADO
 
 Fixa os valores da Gratificação de Produtividade de Controle Externo - GPCEX, para os servidores do Tribunal de Contas do Estado e dá outras providências.
 
-O PRESIDENTE DA ASSEMBLÉIA LEGISLATIVA DO ESTADO DA PARAÍBA Faz saber que a Assembléia Legislativa decreta, e eu, em razão da sanção tácita, nos termos do § 3° c/c o § 7" do art. 65, da Constituição Estadual, Promulgo a seguinte Lei:
+) PRESIDENTE DA ASSEMBLEIA LEGISLATIVA DE ESTADO DA PARAÍBA
 
-Art. 1°A Gratificação de Produtividade de Controle Externo - GPCEX a que se refere o Art. 9°, IlI, da Lei nO 8.290/07, será paga, nos valores, forma e data previstos na tabela constante do Anexo Único a esta Lei.
+Faz saber que a Assembléia Legislativa decreta, e eu, em razão da sanção tácita, nos termos do § 3° c/c o 8 7° do art. 65, da Constituição Estadual, Promulgo a seguinte Lei:
 
-Art. 2°As despesas decorrentes da aplicação desta Lei correrão à conta dos recursos orçamentários consignados ao Tribunal de Contas na
+**Art. 1°** A Gratificação de Produtividade de Controle Externo - GPCEX a que se refere o Art. 9°, III, da Lei n° 8.290/07, será paga, nos valores, forma e data previstos na tabela constante do Anexo Único a esta
 
-Lei Orçamentária Anual do Estado.
+**Art. 2º** As despesas decorrentes da aplicação desta Lei correrão à conta dos recursos orçamentários consignados ao Tribunal de Contas na Lei Orçamentária Anual do Estado.
 
-**Art. 3°** Esta Lei entra em vigor na data de sua publicação, produzindo efeitos a partir de outubro de 2011, observadas às disposições na Lei Complementar Nacional nO 10112
+**Art. 3º** Esta Lei entra em vigor na data de sua publicação, produzindo efeitos a partir de outubro de 2011, observadas às disposições na Lei Complementar Nacional n° 101/2000
 
-**Art. 4°** Revogam-se as disposições em contrário.
+**Art. 4º** Revogam-se as disposições em contrário.
 
-Paço da Assembléia islativa do Estado da Paraíba, "Casa de Epitácio Pessoa", João Pe,'l""~\ ,> , :ft de novembro de 2011. r, "
+Paço da Assembléia Legislativa do Estado da Paraíba, "Casa de Epitácio Pessoa", João Pessoa, 27 de novembro de 2011.
 
-Rl[~!'~'f«tK)1\iiO;!}<~~-'1 idente
+RICARDO MARCELU
 
 ANEXO ÚNICO
 
-VaJores da GPCEX a partir de GRUPOS OCUPCIONAIS/CÓDIGOS 01110/2011 01/04/2012 TC-EXT-02 3.750,00 5.000,00 TC-EXT-Ol 3.000,00 4.000,00 TC-SUP-O lrrC-SUP-02ITC-ATC- 406rrC-SUP-03rrC-SUP-04rrC-ATC- 2.010,00 2.680,00 403rrC-ATC-404/TC-ATC-405 TC-INT-Ol/TC-INT-02ITC-STAE- 501rrC-STAE-504/TC-STAE-505/ 1.680,00 2.240,00 TC-SEA-301 TC-BAS-OlrrC-SEA-303/TC-BAS- 02/TC-SEA-302ITC-SEA-304/TC-SEA- 1.230,00 1.640,00 305/TC-COM-07-A TC-COM-03-ArrC-COM-03-B/TC- COM-03-crrC-COM-03-DrrC-COM- 1.800,00 2.400,00 03-E TC-COM-04-ArrC-COM-04-B/TC- COM-04-C/TC-COM-04-DrrC-COM- 1.500,00 2.000,00 04-ErrC-COM-04-F TC-COM-05-ArrC-COM-06-ArrC- 975,00 1.300,00 COM-06-B TC-COM-07-B 780,00 1.040,00
+Valores da GPCEX a partir de
+
+| GRUPOS OCUPCIONAIS/CÓDIGOS | 01/10/2011 | 01/04/2012 |
+|---|---|---|
+| TC-EXT-02 | 3.750,00 | 5.000,00 |
+| IC-EXT-01 | 3.000,00 | 4.000,00 |
+| TC-SUP-01/TC-SUP-02/TC-ATC- |  |  |
+| 406/TC-SUP-03/TC-SUP-04/TC-ATC- | 2.010,00 | 2.680,00 |
+| 403/TC-ATC-404/TC-ATC-405 |  |  |
+| TC-INT-01/TC-INT-02/TC-STAE- |  |  |
+| 501/TC-STAE-504/TC-STAE-505/ | 1.680,00 | 2.240,00 |
+| TC-SEA-301 |  |  |
+| TC-BAS-01/TC-SEA-303/TC-BAS- |  |  |
+| 02/TC-SEA-302/TC-SBA-304/1C-SEA- | 1.230,00 | 1.640,00 |
+| 305/TC-COM-07-A |  |  |
+| TC-COM-03-A/TC-COM-03-B/TC- |  |  |
+| COM-03-C/TC-COM-03-D/TC-COM- | 1.800,00 | 2.400,00 |
+| TC-COM-04-A/TC-COM-04-B/TC- |  |  |
+| COM-04-C/TC-COM-04-D/TC-COM- | 1.500,00 | 2.000,00 |
+| 04-E/TC-COM-04-F |  |  |
+| TC-COM-05-A/TC-COM-06-A/TC- | 975,00 | 1.300,00 |
+| COM-06-B |  |  |
+| TC-COM-07-B | 780,00 | 1.040,00] |

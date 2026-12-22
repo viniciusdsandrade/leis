@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 7.723, de 27 de abril de 2005
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 l'\JBLICADO NO DIARIO OFll;IAI. NES7ATA Em .(,f 1 /(). 5 · -ETE CML ooG<>lftO\NADOP
 
 LEI Nº 7. 723 , DE 27 DE ABRIL DE 2005

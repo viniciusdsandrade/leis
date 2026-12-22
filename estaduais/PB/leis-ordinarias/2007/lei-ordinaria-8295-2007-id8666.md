@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.295, de 16 de agosto de 2007
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 • ESTADO DA PARAlBA ASSEMBLÉIA LEGJSLATlVA "Casa de Epitácio Pessoa" Ge\_rflnaa Executiva de Registro de Atos c l.t?~ is!:.lt;:~o ela Casa Civil do Governador
 
 LEI N° a. 295 , DE 16 DE AGOSTO DE 2007

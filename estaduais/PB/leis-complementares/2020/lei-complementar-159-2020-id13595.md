@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 159, de 19 de março de 2020
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 , ESTADO DA P ARAIBA
 
 LEI COMPLEMENTAR Nº 159 DE 19 DE MARÇO DE 2020. AUTORIA: PODER JUDICIÁRIO

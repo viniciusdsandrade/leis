@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 7.719, de 20 de abril de 2005
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 PUBLICADO NO OIARIO OFICIAL NESTA DATA Em, fil. f t o ':l 1 o?" . ESTADO DA PARAISA GABINETE CML DO GOVERNADOR ASSEMBLÉIA LEGISLATIVA Casa de Epitácio Pessoa
 
 LEI Nº ·1. 719 , DE 20 DE abri DE 2005

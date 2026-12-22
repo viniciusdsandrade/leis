@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.047, de 05 de julho de 2006
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 PUBLlCAOO NO OIMIO OfICIAL NESTA DATA 06 \_! . 1:.\_\_\_ E'M:.. \_I ... I. d r Cúsa Civil do Governa o ESTADO DA PARAÍBA
 
 LEI N° 8.047 ,DE 05 DE JULHO DE 2006

@@ -13,46 +13,62 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 1.622, de 06 de dezembro de 1956
 
-QOV~RNO DA PARAIBA
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI N. 1.622 d. 6 d. de zelnbro de 1<..56.
+LEI N. 1.622 de 6 de dezembro de 1956.
 
-Cr ia o ,1\funic 10io de Rlo Tinto e da outra s pro l' iden cias.
+Cria o Mimicinio de RIo Tinto e da outras providên cias.
 
-o Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei: 4rt. 1 c - É criado o Mun iC1:oio de Rio Tinto, ; , com sede na atual vila de iguH1 nome, que fica e1evan~ a categorj a de cidade.
+O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta e
 
-Art. 2Q - O Hunic1piO de Rio Tinto tem os se-
+eu sanciono a seguinte Lei:
 
-guin':es limites: Com o Municipio de MamanBuape: começando no 1u- gar denominado "V ~ rjota", ponto onde a estrada João Pessoa-Natal, em construção, atinge os li mites entre Mamanguape e Sapé, seguindo
+**Art. 1º** - É criado o Município de Rio Tinto,
 
-em linha reta a na scente do Rio Cara puce ma , continuando pelo ta1v~ A ; A gue deste rio ate a sua desembocadura no rio twmanguape; deste pOD , , - to segue tambem em linha reta ate o pontilha0 existente na estrada Mamanguape-Rio Tinto, em Sa1ema, e do aludido pontilhão, ainda em , ~ linha reta, prossegue ate a bifurcaçao da estrada Joao Pessoa-Na'bl1 - com a variante pnra Rio Tinto; desta bifurcação segue pela mesma eo!! trada João Pessoa-Natal até o pontilhão sôbre o rio C~maratuba, no
+com séde na atual vila de igual nome, que fica elevada à categori a de cidade.
 
-cruzamento do dito rio com a referida estrada; dai segue acompa~ ~ , do o curso do CBmaratuba, em dire G80 ao mar, nte atingir a linha dj , , , visaria entre as terras da pr ') prledade denominada "Cumaru" e as do patrimônio do s fndios; desce acompanhando êstes limites da proprle-
+**Art. 2º** - O Município de Rio Tinto tem os se-
 
-PUBLIC.lDê BO IlIARIO OFICIAL DE ll-DEZEMBRO-1956. G.&BIJiETE CIVIL, ll-DEZEMBRO-1956.
+guintes limites: Com o Município de Mamanguape: começando no 1u- gar denominado "Verjota", ponto onde a estrada João Pessoa-Natal, em construção, atinge os limites entre Mamanguape e Sapé, seguindo em linha reta à nascente do Rio Carapucema, continuando pelo talve gue dêste rio até a sua desembocadura no rio Mamanguape; dêste pon to segue também em linha reta até o pontilhão existente na estrada Mamanguape-Rio Tinto, em Salema, e do aludido pontilhão, ainda em linha reta, prossegue até a bifurcação da estrada João Pessoa-Natal com a variante para Rio Tinto; desta bifurcação segue pela mesma eg trada João Pessoa-Natal até o pontilhão sôbre o rio Camaratuba, no cruzamento do dito rio com a referida estrada; daí segue acompanhen do o curso do Camaratuba, em direção ao mar, até atingir a linha 21 Visória entre as terras da propriedade denominada "Cumarú" e as do patrimônio dos Índios; desce acompanhando êstes limites da proprie- PUBLICADA NO IDIARIO OFICIAL DE 11-DEZEMBRO-1956. GABINETE CIVIL, 11-DEZEMBRO-1956.
 
-<1.8011 de Br1t. Pereira)
+TJoac11 de Brito Pereira)
 
-dada "Cu1'lar~"com as terras do patri1'l ôni o d<:>s índios até o seu final, de onue pros"egue el!' linha reta até O povoado 'Tracue1 ra" que ficará pertencendo ao HuniclPio de Uamanguape, de on
+- 2-
 
-de prossegue em linha reta ate alcançar o povoado "Silva" que fica, do ~smo modo, pertencente a Mamanguapej da! partindo em linha reta em direção ao mar até a Ponta do Uélo, e, desta , A ultima, limita-se com o Oceano 4tlantico acompanhando a prai. até o meio da foZ do rio Mirir!; com os Municípios de Santa lU
+dade "Cumarü"com as terras do patrimônto dos Índios até o seu final, de onde prossegue em linha reta até o povoado "Tracue1 ra" que ficará pertencendo ao Município de Mamanguape, de on de prossegue em linha reta até alcançar o povoado "Silva" que fica, do mesmo modo, pertencente a Mamanguape; daí partindo em linha reta em direção ao mar até a Ponta do Mélo, e, desta última, limita-se com o Oceano Atlântico acompanhando a prata até o melo da foz do rio Mirirí; com os Municípios de Santa R1 ta e Sapé permanecem os mesmos limites discriminados na Le1 ne 1.198, de 2 de abril de 1955.
 
-ta e Sape per1'lanecem os mesmos limites discriminados na Leinv 1.198, de 2 de abril de 1955. - lrt. 3Q - Enquanto nao se verificarem as ~ leições para Prefeito', Vice-Prefeito e Vereadores no 14un!c!pj
+**Art. 3º** - Enquanto não se verificarem as g
 
-o·, o Poder Executivo sera exarcido por um Prefeito, nomeado pelo Governador do Estado, o qual, além das atribuições defi-
+leições para Prefeito, Vice-Prefeito e Vereadores no Munícípi o, o Poder Executivo será exercido por um Prefeito, nomeado pelo Governador do Estado, o qual, além das atribuições definidas em Lei, poderá elaborar o orçamento e expedir decretos leis ad-referendum da Câmara Municipal.
 
-nidas em Lei, podcra elaborar o orçamento e expedir decretos leis ad-~erendum da Câmara Municipal. 4rt. UO - 4s eleições para Prefeito, Vice- Prefeito e Vereadore. se processarão c<:>m observância do dis - posto no art. 17, da Lei nO 321, de 8 ne janeiro de 1949. Par~grafo Único - Ser~ de sete (7) o nÚmero de Vereadores do Município de Rio Tinto.
+**Art. 4º** - 4s eleições para Prefeito, Vice-
 
-4rt. 50 - O atual Comissario da Vila de Rio , , Tinto tera a jurisdição policial do Municipio de Rio Tinto, d~ vendo ser nomeados os respectivos suplentes, na forma da leg~ lação em vigor. 4rt. 60 - Para ocorrer •as despesas com a execuçao da presente Lei, fiCa o Poder Executivo autor1zado a
+Prefeito e Vereadores se processarão com observância do dis - posto no art. 17, da Lei n° 321, de 8 de janeiro de 1949.
 
-abtir o credito especial ate, um milhao - de cruzeiros (I» lU ••••
+**Parágrafo único** - Será de sete (7) o núme-
 
-1.000.000,00 ).
+ro de Vereadores do Município de Rio Tinto.
 
-4rt. 70 - Es t a Lei en t r·ara em v i~or na ,lata de sua 1'l1bl ica ção e a inst a la c;ã o do 1.~lmic {pio ora cr iado far-se-á no segtmdo domingo se guinte , r .e vo gadas as disposições
+**Art. 5º** - O atual Comissário da Vila de Rio
 
-em contrario .
+Tinto terá a jurisdição policial do Município de Rio Tinto, de vendo ser nomeados os respectivos suplentes, na forma da legia lação em vigor.
 
-,~ , Palaeio do Gove rno do ~ sta do da Paraiba, em João Pess oa, 6 de dezembro de 1956, h8 0 da Proclamação da
+**Art. 6º** - Para ocorrer às despesas com
 
-Repub11ea.
+execução da presente Le1, fica o Poder Executivo autorizado a abtir o crédito especial até um milhão de cruzeiros ("$ ...
+
+1.000.000,00 )•
+
+- 3-
+
+**Art. 7º** - Esta Lei entrará em vigor na data de
+
+sua publicação e a instalação do Município ora críado far-se-á no segundo domingo seguinte, revogadas as disposições em contrario.
+
+Palácio do Govêrno do Estado da Paraíba, em
+
+João Pessoa, 6 de dezembro de 1956, 68e da Proclamação da República.
+
+Faria Filiano,
+
+Foreanalas

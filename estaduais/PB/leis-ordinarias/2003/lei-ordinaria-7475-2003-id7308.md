@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 7.475, de 25 de novembro de 2003
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 LICADO DIÁRIO OFICIAL NESTA DATA
 
 Jh1U 103 NETE CIVIL DO GOVEEU'JADOR

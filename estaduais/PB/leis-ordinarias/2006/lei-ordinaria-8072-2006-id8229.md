@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.072, de 16 de agosto de 2006
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 PUBLICADO NO OIARIO OFICIAL ~
 
 • . NESTA OATA ... EM:•.df l\_oJ>·1\_.oc Caa11 Clvll do Govern~

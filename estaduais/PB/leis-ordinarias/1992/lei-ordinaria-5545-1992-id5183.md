@@ -13,19 +13,21 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.545, de 10 de janeiro de 1992
 
-dl GOVÊRN O DA PARAIBA
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
+dl GOVÊRNO DA PARAIBA
 
 LEI N. 0 5.545 , de 10 de janeiro de 1992
 
-Cria a Escola Estadua l de CAMUCIM, no municíp io de Pitimbú e dá outras providência s.
+Cria a Escola Estadual de CAMUCIM, no município de Pitimbú e dá outras providências.
 
-O GOVERN ADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanc10no a seguinte Lei:
+O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanc10no a seguinte Lei:
 
-Art. lo - Fica criada a Escola Estadua l de 10 Grau de CAMUCIM, no municíp io de Pitirnbú -Pb.
+Art. lo - Fica criada a Escola Estadual de 10 Grau de CAMUCIM, no município de Pitirnbú-Pb.
 
-**Art. 20** - Fica a Secreta ria de Estado da Educação e Cultura , autoriza da a baixar normas para o funciona mento da referida escola no ano de 1992.
+**Art. 20** - Fica a Secretaria de Estado da Educação e Cultura, autorizada a baixar normas para o funcionamento da referida escola no ano de 1992.
 
-**Art. 30** - Esta Lei entrará em vigor na data de sua pu blicação , revogada s as disposiç ões em contrár io.
+**Art. 30** - Esta Lei entrará em vigor na data de sua pu blicação, revogadas as disposições em contrário.
 
 PALÃCIO DO GOVERNO DO ESTADO DA PARA!BA, em João Pessoa,10 de janeiro de 1992; 1040 da Proclama ção da Repúbli ca.
 
@@ -35,4 +37,4 @@ CAE/nvs
 
 · '1. OFICIAL
 
-y'.;t;.,\_ /) . 0fl \_\_ j\_ 1- ..u..=. GOVERNADOR. QA JJ. NE fE Uv rL l", 6
+y'.;t;.,\_ /) . 0fl \_\_ j\_ 1- ..u..=. GOVERNADOR. QAJJ.NEfE UvrL l",6

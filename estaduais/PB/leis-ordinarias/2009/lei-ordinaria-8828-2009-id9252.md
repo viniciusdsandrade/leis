@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.828, de 12 de junho de 2009
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 Certifico, p:mJ os devido~ fi n3. que es~:::·
 
 LEI fc•i publlcodr' rv> D ··,r. rzc:~ta Data

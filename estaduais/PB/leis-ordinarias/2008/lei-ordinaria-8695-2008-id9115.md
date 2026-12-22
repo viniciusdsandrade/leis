@@ -13,20 +13,26 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.695, de 17 de novembro de 2008
 
-Gr.:én::ta E>.ecutiv8 C!C Regõs.ro df> Atos e Ll" .l'$lar;,:.10 clt! C.JS2. CivIl do Govcrrlt'ldor ESTA DO DA PARAÍBA
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI 1° 8 . 69 5 , DE I·' DE NC)\l EMflIl O DE 2008
+Certifico, para os devidos fins. que esta
 
-A utoriza o ,·cmancjamcnto dc dotaçõcs orçamcnt:í"ias, cnt,·c p'·og,·al1111s da SccrctaJ"ia dc Estado da Saí,dc.
+110/008 Geréncia Executiva de Registro de Atos e Legislação da Casa Civil do Governador
+
+ESTADO DA PARAÍBA
+
+LEI N° 8.695 , DE 17 DE NOVEMBRO DE 2008
+
+Autoriza remanejamento de dotações orçamentárias, entre Programas da Secretaria de Estado da Saúde.
 
 O GOVERNADOR DO ESTADO DA PARAÍBA:
 
-Faço sa ber que o Poder Legi s lati vo deereta e eu sanc iono a seguinte Lei:
+Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-A rt. 1° Fi ca o Gove rnado r do Estado au tori zado a rcmanejar, entre Program as da Secretar ia de Estado da Saúde, a il11portá ncia de 10.750.000,00 (dc"- milhões se tecentos e cinqücnt a mil rca is), para re forço de dotações dc Pessoa l c Enca rgos da Secretari a dc Estado da Saúde.
+**Art. 1°** Fica o Governador do Estado autorizado a remanejar, entre Programas da Secretaria de Estado da Saúde, a importância de 10.750.000,00 (dez milhões setecentos e cinqüenta mil reais), para reforço de dotações de Pessoal e Encargos da Secretaria de Estado da Saúde.
 
-Art. 2" Esta Lc i entra em v igo r na data dc sua pub li cação.
+**Art. 2º** Esta Lei entra em vigor na data de sua publicação.
 
-PA LÁC IO DO GOVI~ R NO DO ESTADO DA PARAÍBA , em João I)essoa, 17 de nove mh ro de 2008 ; 120 0 da Proc lamação da Repúbl ica.
+PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 17 novembro de 2008; 120° da Proclamação da República.
 
-) Governlldor
+ASSTO CUNHA LIMA Governador

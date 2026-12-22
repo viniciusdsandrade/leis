@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 7.395, de 17 de setembro de 2003
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 LEI Nº 7. 395 , DE 17 DE SETEMBRO DE 2003
 
 Denomina de Engenheiro Civil Abdias da Silva de Sã a sede da Companhia de Industrialização do Estado da Paraiba (CINEP).

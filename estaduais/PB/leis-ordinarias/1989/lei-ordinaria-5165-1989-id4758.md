@@ -13,44 +13,44 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.165, de 09 de agosto de 1989
 
-rr1:ir.: " 'º NO D. OF1c:1AL - · 'l'i\ DATA cm 1 tt: / 19 íi'!... v fl
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-C.\lllNE"IV UV!L DO GOVERNADOR ASSEMB LJ!:IA LEGISL ATIVA CASA DE EPlTACIO PESSOA
+rr1:ir.: " 'º NO D. OF1c:1AL - · 'l'i\ DATA cm 1 tt: / 19 íi'!... v fl ESTADO DA PARAtBA C.\lllNE"IV UV!L DO GOVERNADOR ASSEMBLJ!:IA LEGISLATIVA CASA DE EPlTACIO PESSOA
 
 João Pessoa · Pb.
 
 LEI N' 5.165, de 09 de agosto de 1989.
 
-Cria o Distrito de São Bento e dá outras providê ncias.
+Cria o Distrito de São Bento e dá outras providências.
 
-O Preside nte da Assemb léia Legisla tiva promulg a, nos termos do Art. 66, § ~-1, da Constit uição Federal e 35, § :!' da Constit uição Estadua l, a Lei n' 5.165, de 09 de agosto de 1989.
+O Presidente da Assembléia Legislativa promulga, nos termos do Art. 66, § ~-1, da Constituição Federal e 35, § :!' da Constituição Estadual, a Lei n' 5.165, de 09 de agosto de 1989.
 
-Art. lt - Fica criado no Municíp io de Pombal, o Distrito Admini strativo e Judiciá rio denomin ado são Bento, cujos limites são os seguint es:
+Art. lt - Fica criado no Município de Pombal, o Distrito Administrativo e Judiciário denominado são Bento, cujos limites são os seguintes:
 
-a - Ao Norte, começan do pelo MunicÍp io de Pombal e pelas propried ades "Capuch u", "Serrar ia", "Povoad o de Arruda Câmara•: "Alagad iço", "SÍtio Algodoe s" e Municíp io de Condado .
+a - Ao Norte, começando pelo MunicÍpio de Pombal e pelas propriedades "Capuchu", "Serraria", "Povoado de Arruda Câmara•: "Alagadiço", "SÍtio Algodoes" e Município de Condado.
 
-b - Ao Sul, pelas propried ades "Caetan o", Distrito ' de Cajazei ras, SÍtio Vizinho , Riacho da Santana e Forquil ha.
+b - Ao Sul, pelas propriedades "Caetano", Distrito ' de Cajazeiras, SÍtio Vizinho, Riacho da Santana e Forquilha.
 
-c - A Leste, com o MunicÍp io de Condado , pelas pro - priedad es "São Vicente ", 11 Jatobá 11 , "Cachoe ira" e "Pintad o".
+c - A Leste, com o MunicÍpio de Condado, pelas pro - priedades "São Vicente", 11 Jatobá11 , "Cachoeira" e "Pintado".
 
-d - A Oeste, pelas propried ades "Favela ", "Riacho da Roça", SÍtio Caamano " e "Mapiru nga".
+d - A Oeste, pelas propriedades "Favela", "Riacho da Roça", SÍtio Caamano" e "Mapirunga".
 
-**Art. 21** - Fica o Poder Executiv o autoriza do a criar • • um Cartorio de pessoas naturai s de registro de nastime nto e obitos: e bem assim, uma Sub-Del egacia de Policia , com os respect ivos su plentes , com jurisdiç ão no Distrito ora institui do, na forma da Lei.
+**Art. 21** - Fica o Poder Executivo autorizado a criar • • um Cartorio de pessoas naturais de registro de nastimento e obitos: e bem assim, uma Sub-Delegacia de Policia, com os respectivos su plentes, com jurisdição no Distrito ora instituido, na forma da Lei.
 
-ASS EMB Lll:I A LEG ISLA TIV A CASA DE EPITACIO PESSOA
+ESTADO DA PARAtBA ASSEMBLll:IA LEGISLATIVA CASA DE EPITACIO PESSOA
 
 Joãn P•~•oa · Pb.
 
-**Art. 31** - A inst alaç ão do novo Dis trito , dar-se-á a . trin ta dias após a publ icaç ão dest a Lei, pera nte o Juiz de Dire ito' da Com arca, do qual faça part e.
+**Art. 31** - A inst alaç ão do novo Dis trito , dar-se-á a . trinta dias após a publicação desta Lei, pera nte o Juiz de Direito' da Comarca, do qual faça parte.
 
-Art. 4e - Esta lei entr ará em vigo r na data de sua publ icaç ão, revo gada s as disp osiç oes em con trár io.
+Art. 4e - Esta lei entrará em vigor na data de sua publicação, revogadas as disposiçoes em contrário.
 
-Paço da Asse mblé ia Leg isla tiva do Esta do da Para íba, em 09 de agos to de 1989 .
+Paço da Asse mblé ia Leg isla tiva do Esta do da Paraíba, em 09 de agosto de 1989.
 
 t JOA . .~« Mn,.,...,r il~ PRESIDENTE f/1'"'.\_-- if~ILVA
 
 EFRA M li ~=--=-::.=77?"\_:..::...-.~~~-----
 
-JOSÉ SIMOES ~ 2e SECRETÁRIO (Sub stitu to )
+JOSÉ SIMOES ~ 2e SECRETÁRIO (Substituto )
 
-AU 1 , 11Zü A PUBLICAÇÃO NO DIÁR IO OFIC IAL --/ --------·. fc '-· -- · -- - -. ·- ·:- uoa, . ~;i~f~~v~--·-(s('L~ii-~ · D~N(.\_, ·. ::- -· - -
+AU 1 , 11Zü A PUBLICAÇÃO NO DIÁRIO OFICIAL --/ ·. fc '-· -- · -- - -. ·- ·:- uoa, . ~;i~f~~v~--·-(s('L~ii-~ · D~N(.\_, ·. ::- -· - -

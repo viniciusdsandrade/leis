@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 9.708, de 25 de maio de 2012
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 Certifico, para os devldt)[j fins, Que es·ta
 
 LEI fo,' ')U"I·,i.· . :u -.'.. ":~,..J~ J \.\_ f'(' ,~,' .. I·~lr\r· \_.\_ "'.!- ,

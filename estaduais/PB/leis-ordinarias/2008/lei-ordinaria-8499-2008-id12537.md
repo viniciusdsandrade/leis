@@ -13,22 +13,32 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.499, de 19 de março de 2008
 
-Certifico. para os devidos flll !:" 4' . . · I ~[i:J LE I foi publicada no DOE , nesta Da:,; . '~:J,' " ·· .. ..,.-:; .." ..... ~ . 00 ~ o?1"Z;10\ 7:ª", ;Se( \_ · .,. G8rêncla Execu tivr.. (jt~; Regislr!:· t.-' 8 ;';0 - " \'.;>Qlstasàc da C35.2 Civil do G o "u~r l i.ltj l '", ESTADO DA PARAÍBA
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI N° 8 . 499 , DE 19 DE MAnço DE 2008
+Certifico. para os devidos lins, que esta
 
-Reconh ece de Utilidade Pública Estadual a Fundação Cultural I1ê Axê D'Oyá - FICIAD, localizada na cidade de Guarabira, 110 lIlunicípio e dá outras p,·ovidêllcias.
+LEI foi publicada no DOE, neste Data 20103/08
 
-o GOVERNADOR DO ESTADO DA PARAÍBA : Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei :
+Gerência Executiva de Registro de Atos e Lepslação da Casa Civil do Govemado
 
-**Art. 10** Fica reconhecida de Uti lidade Públ ica Estadual a F undação Cultural lIê Ax ê D'Oyá - FICIAD, local izada no município de Guarabira, neste Estado.
+ESTADO DA PARAÍBA
 
-Ar t. 2° Esta Lei entra em vigo r na data de sua publicação .
+LEI N° 8.499 , DE 19 DE MARÇO DE 2008
 
-Art. 3" Revogam-se as disposições em contrári o.
+Reconhece de Utilidade Pública Estadual a Fundação Cultural Ilê Axê D'Oyá - FICIAD, localizada na cidade de Guarabira, no município e dá outras providências.
 
-PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 19 de março de 2008; 1200 da Proclamação da Repúbli ca.
+O GOVERNADOR DO ESTADO DA PARAÍBA:
 
-j I J I f
+Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-'. \" / ,...J ',,--, CÁSSIO CUNHA LIMA Governador
+**Art. 1°** Fica reconhecida de Utilidade Pública Estadual a Fundação Cultural Ilê Axê D'Oyá - FICIAD, localizada no município de Guarabira, neste Estado.
+
+**Art. 2°** Esta Lei entra em vigor na data de sua publicação.
+
+**Art. 3°** Revogam-se as disposições em contrário.
+
+PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 19 de março de 2008; 120° da Proclamação da República.
+
+CÁSSIO CUNHA LIMA
+
+Governador

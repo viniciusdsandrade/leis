@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 9.329, de 11 de janeiro de 2011
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 Certifico, para os devidos fins, que esta
 
 LEI foi publicada no DOE, Nesta Data. ?"""L:-'-'-I-.L:;~U , ,")' ',<" --- ;;:;=~:::~~~" V./' Li C\ Ger~nCl8 Executjva de RFJgistfO de Atos 6' LeglstaçAo da Cau Civil do Governador

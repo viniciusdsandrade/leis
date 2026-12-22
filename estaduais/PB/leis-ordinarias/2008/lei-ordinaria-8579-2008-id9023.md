@@ -13,18 +13,28 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.579, de 16 de junho de 2008
 
-II . ~ .· · . . ESTADO DA PARAÍBA
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEIN° 8.579 ,DE 16 DE JIlNHf) DE 2008
+Certifico, para os devidos fins, que esta foi publicado no DOE, neste Data 17106/2008 -Vera ducia sá Geréncia Executiva de Registro de Atos e Legislação da Casa Civil ao Governador
 
-Con cede o Título de Cidadão !>araibano ao Doutor Fernando Cotait Maluf.
+ESTADO DA PARAÍBA
+
+LEI N° 8.579 ,DE 16 DE JUNHO DE 2008
+
+Concede 0 Título de Cidadão Paraibano ao Doutor Fernando Cotait Maluf.
 
 O GOVERNADOR DO ESTADO DA PARAÍBA:
 
-Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Le i:
+Faço saber que o Poder Legislativo decreta e eu
 
-**Art. 10** Fica concedido o Título de Cidadão Paraibano ao Doutor Femando Cotait Maluf, pelos relevantes serviços prestados ao Estado da Paraíba.
+sanciono a seguinte Lei:
 
-Art. 2" Esta Lei entra em vigor na data de sua publicação.
+**Art. 1º** Fica concedido o Título de Cidadão Paraibano
 
-PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 16 de ,;unho de 2008; 1200 da Proclamação da República.
+ao Doutor Fernando Cotait Maluf, pelos relevantes serviços prestados ao Estado da Paraíba.
+
+**Art. 2°** Esta Lei entra em vigor na data de sua publicação.
+
+PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 16 de .junho de 2008; 120° da Proclamação da República.
+
+CÁSSIO CUNHA LIMA Governador 2-

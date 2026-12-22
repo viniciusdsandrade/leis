@@ -13,20 +13,26 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.770, de 15 de abril de 2009
 
-t4.:\*
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI N° 8.1'10 - EST A DO DA P ARAIBA
+Certifico, para os devidos fins, que esta
 
-DE 15 DE IIDRIL DE 2009.
+16042090E, neste Date P/ Trene Geendie Erowetiva de Regis 03 /ne 5 Legislarão da Caso Ori do Govemador
 
-Reconhece de Utilidade Pública a Associação do Assentamento da Fazenda Riachão ASF AR, localizada no Município de São José dos Ramos, neste Estado.
+ESTADO DA PARAIBA
 
-o GOVERNADOR DO ESTADO DA PARAlBA: Faço saber qu e (I Poder Legislativo decreta c eu sanciono a segui nte Lci:
+LEI N° 8.770 DE 15 DE ABRIL DE 2009.
 
-Ar!. l° r ica reconhecida de Uti lidade Pública a Assocíação do Assentamento da Fazenda Riachão - ASFAR, no Município de São José dos Ramos, neste Estado.
+Reconhece de Utilidade Pública a Associação do Assentamento da Fazenda Riachão ASFAR, localizada no Município de São José dos Ramos, neste Estado.
 
-Ali. 2" Esta Lei entra em vi gor na data de sua publicação.
+O GOVERNADOR DO ESTADO DA PARAIBA:
 
-PALÁCIO DO GOVERNO DO ESTADO DAPARAIBA, em João Pessoa, 15 de ab r il de 2009.; 12 10 da Proclamação da Repúbl ica.
+Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-"fJ+ARG Gov rnador ,.
+**Art. 1°** Fica reconhecida de Utilidade Pública a Associação do Assentamento da Fazenda Riachão - ASFAR, no Município de São José dos Ramos, neste Estado.
+
+**Art. 2°** Esta Lei entra em vigor na data de sua publicação.
+
+PALÁCIO DO GOVERNO DO ESTADO DAPARAIBA, em João Pessoa, 15 de abril de 2009.; 121° da Proclamação da República.
+
+Governador

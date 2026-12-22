@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 155, de 12 de julho de 2019
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 Certlnco, para os devidos fins que c.
 
 LEI COMPLEMENTAH foi pu;)!ic:::d:: :r • Data\~..{h1:JJ.J.l~~ DOE, Nesta ESTADO DA PARAÍBA (MQ, ~0,'o.. % Ger~cia Execuiiva Recis!r(l d'~ ~ de f1.tc

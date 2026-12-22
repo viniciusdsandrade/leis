@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 6.631, de 19 de junho de 1998
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 Publicado Olórlo ôfld< DESTA DATA 1,;,n, af / a?f I o/: GABINETE CIVIL DO ,GO)f!NA, ESTADO DA PAl{AÍBA ASSEMBLÉIA LEGISLATIVA Casa de hi1itácio Pessoa
 
 LEI N.º 6.631, de 19 de junho de 1998.

@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.868, de 29 de julho de 2009
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 ;~;tifi~o, p~ra os devidos fms, \.J"'·· . :;; LE.I fo1 publicada no DOE. neste Data
 
 .:1!6·!ir-7- ~ ~~- ·~erêncJa Executiva elo Reqist.-o de At;\_::; e j~· .,l<".~ :tr:tlr·, ri;:t C.as;;:; Civtl r:.:..o Sü\."t.! •·n:1tlr~r

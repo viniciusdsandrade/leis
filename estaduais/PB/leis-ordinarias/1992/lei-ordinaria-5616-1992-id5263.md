@@ -13,26 +13,28 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.616, de 30 de junho de 1992
 
-GOVÊ RNO DA PARAIBA
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI N.º 5.616' de 30 de junho de 19 9l!
+LEI N.° 5.616 , de 30 de junho de 19 98
 
-Denom ina de "Escr itor José Lins do Rego" a ponte sobre o rio Paraíb a, na a\_! tura da cidade de Pilar e dá outras provid ências .
+Denomina de "Escritor José Lins do Rego" a ponte sobre o rio Paraíba, na al tura da cidade de Pilar e dá outras providências.
 
-O GOVE RNAD OR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanc10no a seguinte Lei:
+O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-Art. lQ - Fica denom inada ponte "Escr itor JOSt LINS DO REGO", a estrut ura de concr eto que liga as duas marge ns do rio Paraíb a, na altura da cidade de Pilar - Pb.
+**Art. 1º** - Fica denominada ponte "Escritor JOSE LINS DO REGO", a estrutura de concreto que liga as duas margens do rio Paraiba, na altura da cidade de Pilar - Pb.
 
-Art. 2Q - Esta Lei entra em vigor na data de sua publicaç ão.
+**Art. 2º** - Esta Lei entra em vigor na data de sua publicação.
 
-Art. 3Q - Revog am-se as dispo sições em contr ário.
+**Art. 3º** - Revogam-se as disposições em contrário.
 
-PALÃCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 30 de junho de 1992; 104Q da Procla mação da Repúb lica.
+PALACIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 30 de junho de 1992; 1049 da Proclamação da República.
 
-.··~2' Cl (/RONA LDO C NH"";: -?.k GOVERNADOR
+CUNHA IZHA
 
-Zenób io Toscan o de Olive ira Secre tário da Infra Estru tura
+GOVERNADOR
 
-CAE/n vs
+Zenóbio Toscano de Oliveira Secretário da Infra Estrutura
 
--Aõl!~ NO D. OFICTAl DESTA DATA ..pj\_ él-l' 9MINE l"I. Cl vlL DO GQl'lu.l;IA.I5õ).
+CAE/ nvs FORCADO NO D. OFICIAL
+
+DESTA DATA 1a O2/... 01/1997

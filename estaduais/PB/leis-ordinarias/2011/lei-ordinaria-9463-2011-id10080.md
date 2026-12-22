@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 9.463, de 11 de outubro de 2011
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 Certifico, par. os devidos fins, ~u,e\_~~a LEt foi publicada ,,,, ','- :-' , " , j fJ..' (O :)o( ( .,<jjir~1 .... -,j.'i,;~'- Nest8/i;3t. -,\_.",." ".~" ...... ~' ( dU70. <l'\~ ~ ~-::\ ,- . - .- \ J; ~~~;~ Gerência Executiva de RegIstro dt) Alu .. tJ LegislaçAo da Casa Civil do Governador -, ''"' ...• ESTADO DA PARAíBA
 
 LEI N° 9.463 ,DE 11 DE OUTUBRO DE 2011 AUTORIA: DEPUTADO ANTÔNIO MINERAL

@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 7.916, de 04 de janeiro de 2006
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 l'IJBLICAOO NO OIARIO OFICIAL NESTA DATA. ('li'~ .1. :1 ()fi\_
 
 LEIN" 7.916 • ESTADO DA PARAíBA

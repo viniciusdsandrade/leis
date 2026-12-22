@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 7.712, de 28 de dezembro de 2004
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 PUBLICADO NO DIARIO OFICIAL !\lESTA DATA Em,~ I .!Jc). 1:::7C!/LCJ GAs:; -FIE.CIVJJ...00 GOV~
 
 ESTADO DA PARAÍBA

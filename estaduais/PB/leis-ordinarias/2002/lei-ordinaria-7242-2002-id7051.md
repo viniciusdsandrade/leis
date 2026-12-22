@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 7.242, de 27 de dezembro de 2002
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 l'll!R'il./i.i)l) fll!Í.mo OFICIAL NE~.TA DATI\ 11m.\_.:3g 1A t tP . .;::t-" ESTADO DA PARAÍBA
 
 LEI N° 7.242 , DE 27 DE DEZEMBRO 2002

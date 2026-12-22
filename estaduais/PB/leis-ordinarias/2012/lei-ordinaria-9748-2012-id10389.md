@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 9.748, de 08 de junho de 2012
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 Certifico, para os devidos fiM, Q"" 081a
 
 LEI fo,' pl)b!;"'~~4'-~~'~1 , H ... \_ no r . ,."~r-',", .

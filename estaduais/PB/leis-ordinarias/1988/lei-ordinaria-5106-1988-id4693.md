@@ -13,24 +13,28 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.106, de 02 de dezembro de 1988
 
-~~ ~· GOVÊRNO DA PAR AÍBA
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI N.° s.10 6 , de 02 de deze mbro de 19 88
+LEI N.° 5.106 , de 02 de dezembro de 1988
 
-"Dá deno mina ção ao Colé gio Esta dual de lO e 20 Grau s, no M~ nicí pio de São José de Caia na".
+"Dá denominação ao Colégio Estadual de 1º e 28 Graus, no Mu nicípio de são José de Caiana".
 
-O GOVERNADOR DO ESTADO DA PAR AÍBA : Faço sabe r que o Pode r Legislativo decre ta e eu sanc10no a seguinte Lei;
+O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-Art. lo - Fica Deno mina do de Colé gio Esta dual de 10 e 20 Grau s, OTAVIANO LOPES DA SILV A, no Mun icípi o de São José de Caiana,ne~ te Esta do.
+**Art. 1º** - Fica Denominado de Colégio Estadual de 18 e 2º Graus, OTAVIANO LOPES DA SILVA, no Município de são José de Caiana, nes te Estado.
 
-**Art. 20** - Esta Lei entr a em vigo r na data de sua public~ cão.
+**Art. 2º** - Esta Lei entra em vigor na data de sua publica são.
 
-**Art. 30** - Revo gam- se as disp osiç ão em con trár io.
+**Art. 3º** - Revogam-se as disposição em contrário.
 
-PALÃCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pess oa, 02 de deze mbro de 1988 ; 1000 da Proc lama ção da Rep úbli ca.
+PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 02 de dezembro de 1988; 100º da Proclamação da República.
 
-\_s~~~r TARC !SIO DE MIRANDA BURITY GOVERNADOR
+TARCÍSIO DE MIRANDA BURITY GOVERNADOR
 
-Ana Mari a Gon çalv e Córd ula Sec etár ia da
+Ana Maria Gonçalves da Silva Córdula Secretaria da Educação ceo tura cultura
 
-OFICIA L ') . :;\_) D. l' U l3 U C \ \T A L· .-. ; ·\ D .' /~ / 19? f E m :! ? \_ - ) / \_\_ VERNADOR . l\ ': L D O GO G .\ B IN lc l E
+Solon Henriques de sa e Benevides Secretario Chefe do Gabinete CAV PUBLICA O IO D. OFICIAL
+
+LISTA DATA 031 Em.
+
+GABINETE IVIL DO GOVERNADOR

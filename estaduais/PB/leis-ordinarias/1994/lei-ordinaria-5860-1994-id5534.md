@@ -13,26 +13,28 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.860, de 07 de janeiro de 1994
 
-li l GOVERNO DA PARA ÍBA
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
+lil GOVERNO DA PARAÍBA
 
 LEI N. 0 5.860 , de 07 de janeir o de 19 94
 
-Recon hece de Utili dade Públi ca a Associa ção Comu nitári a dos Amigo s e Mo rador es do Grotã o, e dá outra s providên cias.
+Reconhece de Utilidade Pública a Associação Comunitária dos Amigos e Mo radores do Grotão, e dá outras providências.
 
-O GOVEH.NADOR DO ESTA DO DA PARA ÍBA: Faço saber que o Poder Legislativo decret a e eu sancio no a seguin te Lei:
+O GOVEH.NADOR DO ESTA DO DA PARA ÍBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-Art. lO - Fica recon hecid a de utilid ade públi ca a Assoc iação Comu nitári a dos Amigo s e Mora dores do Grotã o, com sede e foro na Quadr a 25, Lote 18 no 133, Conju nto Glauc e Burit y, João Pesso a-Pb.
+Art. lO - Fica reconhecida de utilidade pública a Associação Comunitária dos Amigos e Moradores do Grotã o, com sede e foro na Quadra 25, Lote 18 no 133, Conjunto Glauce Burity, João Pessoa-Pb.
 
-**Art. 20** - Esta Lei entra em vigor na data de sua publi cação .
+**Art. 20** - Esta Lei entra em vigor na data de sua publicação.
 
-**Art. 30** - Revog am-se as dispo siçõe s em contr ário.
+**Art. 30** - Revogam-se as disposições em contrário.
 
-PALÃCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pesso a, 07 de janeir o de 1994; 1060 da Procl amaç ão da Repú blica.
+PALÃCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 07 de janeiro de 1994; 1060 da Proclamação da República.
 
 í2..---<e- C!CERO DE GOVERNADOR EM f"J>~~
 
-Carlo s Marqu es Dunga Secre tário da Justi ça, Cidad ania e Meio Ambi ente
+Carlos Marques Dunga Secretário da Justiça, Cidadania e Meio Ambiente
 
-CAE/n vs
+CAE/nvs
 
 --·

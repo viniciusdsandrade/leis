@@ -13,24 +13,28 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 7.378, de 11 de agosto de 2003
 
-Pubncado Diário oesr.~ n>.-r,
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-~iNEf~:' 1 •·· .oc? 0 3- ESTADO DA PARAÍBA
+Publicado Diário DESTA DATI
 
-LEI Nº 7 .378 , DE 11 DE AGOSTO DE 2003
+GABINEI.. 08 03..
 
-Concede Título de Cidadão Paraibano ao General Vitor Carulla Filho, e dá outras providências.
+ESTADO DA PARAÍBA
+
+LEI N° 7.378 • DE 11 DE AGOSTO DE 2003
+
+Concede Título de Cidadão Paraibano do General Vitor Carulla Filho, e dá outras providências.
 
 O GOVERNADOR DO ESTADO DA PARAÍBA:
 
 Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei;
 
-**Art. 1°** - Fica concedido o Título de Cidadão Paraibano, ao General de Brigada Vitor Carulla Filho.
+**Art. 1º** - Fica concedido o Título de Cidadão Paraibano, ao General de Brigada Vitor Carulla Filho.
 
 **Art. 2°** - Esta Lei entra em vigor na data de sua publicação.
 
 **Art. 3º** - Revogam-se as disposições em contrário.
 
-PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 11 de agasta de 2003; 114º da PraclamaçJa Rep?)blica.
+PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 11 de agosto de 2003; 114º da Proclamação da República.
 
-'---cÁSS!Õ'"êÚNHll Cf Governador
+CÁSSIO CUNHA LIMA 5 Governador

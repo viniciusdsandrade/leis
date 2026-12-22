@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 7.381, de 08 de setembro de 2003
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 Publicactc ui~ . ,.. \_ º !::~··ª"º "'v•A DATA o~, ··~• Em, -f!.!l - 0 0 GABINErr:; c:1.. . / -\_ <?3 ~
 
 ESTADO DA PARAÍBA

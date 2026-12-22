@@ -13,24 +13,28 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.331, de 05 de outubro de 2007
 
-CQM:jf: c(" ;);;li<1 ç,S {1eVh:!,'i\:: r;"i:: , :7: ~ ;:;::: ::: l~·.
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-~l~tl~:".~fi'. ~" ~;;" Dé!!a .. -"."... ~~. ".~~~~,,~.r.~ ..........,... .,,\_. G ert·: l,: : i .:~ r~.it~;CIJV'.'~\ ~i~: r·i-F".J!~~VI·1 \.li:~ ..~.tD:; l:' L ,;.~ ~ j! ~:I.:l~::?C' :ji~ C;~ .r;.~ Glv;i dc.!(joVE-rna (:ÍO'
+Certifico, para os devidos fins, que col E pisadaje DOE, no Data 110:2007
 
-ESTADO DA PARAÍBA LEIN° 8.331 ,DE 05 DE OUTUBRO DE 2007
+Gerência Executiva de Registo de Atos e Legislação de Casa Civil do Goverado
 
-Reconhece de Utilidade Pública Estadual a Cooperativa Agropecuária dos Produtores Rurais de Camucim - CAPRAC, localizada DO Municipio de Pitimbu, neste Estado, e dá outras providências.
+ESTADO DA PARAÍBA
 
-o GOVERNADOR DO ESTADO DA PARAÍBA: FaÇQ saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
+LEI N° 8.331 , DE 05 DE OUTUBRO DE 2007
 
-**Art. 1°** Fica reconhecida de Utilidade Pública Estadual a Cooperativa Agropecuária dos Produtores Rurais de Camucim - CAPRAC, localizada no Municfpio de Pitimbu, neste Estado.
+Reconhece de Utilidade Pública Estadual a Cooperativa Agropecuária dos Produtores Rurais de Camucim - CAPRAC, localizada no Município de Pitimbu, neste Estado, e dá outras providências.
 
-Art. r Esta Lei entra em vigor na data de sua publicação.
+O GOVERNADOR DO ESTADO DA PARAÍBA:
+
+Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
+
+**Art. 1º** Fica reconhecida de Utilidade Pública Estadual a Cooperativa Agropecuária dos Produtores Rurais de Camucim - CAPRAC, localizada no Município de Pitimbu, neste Estado.
+
+**Art. 2°** Esta Lei entra em vigor na data de sua publicação.
 
 **Art. 3°** Revogam-se as disposições em contrário.
 
 PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 08 de outubro de 2007, 119° da Proclamação da República.
 
-I. ) ( / ( (
-
-\....eÁssl~~ Governador
+CÁSSIO CUNHA LIMA Governador

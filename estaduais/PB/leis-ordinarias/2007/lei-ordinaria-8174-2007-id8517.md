@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.174, de 01 de fevereiro de 2007
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 -PUBLÍCAOO NO GIÃRIO OFICIAL NESTA DATA t::M: /)g-' r:::;..\_\_\_\_\_/~ ~ ~c~.. =t ···th Go'lern.ador casa ~"~ ~--
 
 ESTADO DA PARAÍBA

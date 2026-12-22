@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.423, de 04 de dezembro de 2007
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 CQ ;1ifi' ~. . I,.:() , P <.r~ os devIdo::. 1lf1 ~s C i ,,".. (;"~ ( ' t I" f ' ,. . . .. . .' I •...:: , o; PU/)I'Géldi! no DO -= • \_ , .' <:)57. \_.J' . .' JL. r ,,,,~ I,, Da ia ,,- J.~ !l oç.t
 
 1/&, o; , ,,-, ' ~ .- -,,~..sL\_ 'J erénCIa E~eCutjV3 de F{e iStr -~-. ESTADO DA PARAÍBA Leg'sração da Casa Civil d 0 G~\'~~n:~~"

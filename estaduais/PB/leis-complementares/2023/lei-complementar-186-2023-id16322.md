@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 186, de 21 de setembro de 2023
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 Certifico, para os devidos fins que esta
 
 LEI COMPLEMENTAR foi publicada no DOE, Nesta Data 3 Â I OQ I & 0 & 3 L/j&lax Ò^UC{ò\ Gerência Executiva ée Registro de Atos e ESTADO DA PARAÍBA Leaislacão da Casa Civil do Governado-

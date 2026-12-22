@@ -13,28 +13,34 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.852, de 07 de janeiro de 1994
 
-- GOVE RNO DA PARA ÍBA
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI N. 0 5.852 , de 07 de janeir o de 19 94
+GOVERNO DA PARAÍBA
 
-Denom ina de "GABRIEL FARIA S" a Estaç ão Expe rimen tal da Fazen da Velud o, no Mu- nicíp io de Itapo ranga -Pb.
+IEI N.°5.852 , de 07 de janeiro de 1994
 
-O GOVE RNAD OR DO ESTA DO DA PARA ÍBA: Faço saber que o Poder Legislativo decret a e eu sanc10no a seguinte Lei:
+Denomina de "GABRIEL FARIAS" a Estação Experimental da Fazenda Veludo, no Município de Itaporanga-Pb.
 
-**Art. 10** - Fica denom inada de "GABRIEL FARIA S", a Estaç ão Expe rimen tal da Fazen da Velud o, no Muni cípio de Itapo ran- ga-Pb .
+O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 20** - Esta Lei entra em vigor na data de sua publi cação .
+**Art. 1º** - Fica denominada de "GABRIEL FARIAS", a Estação Experimental da Fazenda Veludo, no Município de Itaporanga-pb.
 
-**Art. 30** - Revog am-se as dispo siçõe s em contr ário.
+**Art. 2º** - Esta Lei entra em vigor na data de sua publicação.
 
-PALÃCIO DO GOVERNO DO ESTADO DA PARA!BA, em João Pesso a, 07 de janeir o de 199 4 ; 106J» da Procl amaç ão da República .
+**Art. 3º** - Revogam-se as disposições em contrário.
 
-.e..:-e.- C!CERO DE GOVERNADOR EM E
+PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 07 de janeiro de 1994; 1068 da Proclamação da República.
 
-Ediva n Perei ra Leite Secre tário da Agri cultu ra, Irrig ação e Abas tecim ento
+lie CICERO DE LUCENA FILAO GOVERNADOR EM EXERCICIO
 
-CAE/ vls
+Edivan Pereira Leite Secretário da Agricultura, Irrigação e Abastecimento
 
-"1."'. : ·. ' . . · ': " "'l. OFICIAL ... -..
+CAE/vls
 
-o~ . DOlll I
+3 D OFICIAL
+
+A.
+
+.08 01
+
+DOR thoreso

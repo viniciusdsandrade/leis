@@ -13,20 +13,26 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 9.180, de 09 de julho de 2010
 
-Gerência E xecutiva Oa HeQlslrn de J\~OS e I. (!f1I ~l açào det Casa CiVH do GOV~ I I'l~::,! ('!f
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI N° 9.180 , DE 09 DE JULHO DE 2010 AUTORIA: DEPUTADA SOCORRO MARQUES
+Certifico. para os devidos fins, que este
+
+LEI foi publicada no QOE, neste Data 1C1 21/1020 Lúcia Ea Gerencia Executiva de Registro de Atos e 1, egislacão da Casa Civil do Governador
+
+LEI N° 9.180 , DE 09 JULHO DE 2010
+
+AUTORIA: DEPUTADA SOCORRO MARQUES
 
 Reconhece de Utilidade Pública a Fundação Antônia Ricardo da Silva "Mãe Toinha" - FMT, localizada no Município de Patos, neste Estado.
 
 O GOVERNADOR DO ESTADO DA PARAÍBA:
 
-Faço saber que o Poder Legislativo decrela e eu sanciono n seguinte Lei:
+Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-Art. I" Fica reconhecida de Utilidade Pública a Fundação Antônia Ricardo da Silva "Mãe Toinha" . FMT, localizada no Município de Palas , neste Estado.
+**Art. 1º** Fica reconhecida de Utilidade Pública a Fundação Antônia Ricardo da Silva "Mãe Toinha" - FMT, localizada no Município de Patos, neste Estado.
 
 **Art. 2°** Esta Lei entra em vigor na data de sua publicação.
 
-PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 09 de julho , de 20 IO; 1220 da Proclame - a República.
+PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 09 de julho , de 2010; 122° da Proclamação da República.
 
-JOSÉ(l~
+Governador

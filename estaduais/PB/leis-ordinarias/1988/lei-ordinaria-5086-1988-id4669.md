@@ -13,28 +13,26 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.086, de 06 de setembro de 1988
 
-~A ~' GOVÊRNO DA PARAÍBA
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI N.0 5. 086 , de 06 de setembro de 19 88
+LEI N.° 5.086 , de 06 de setembro de 1988
 
-Reconhece de Utilidade Pública o Centro de Cultura Popular Olga Be- nário Prestes.
+Reconhece de Utilidade Pública o Centro de Cultura Popular O1ga Benário prestes.
 
-O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanc10no a seguinte Lei:
+O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 19** - Fica reconhecido de Utilidade Pública o Centro de Cultura Popular Olga Benário Preste, sediado na Rua Duque de Caxias 120, 29 andar, sala 201, nesta capital.
+**Art. 1º** - Fica reconhecido de Utilidade Pública o Centro de Cultura Popular Olga Benário Preste, sediado na Rua Duque de Caxias 120, 28 andar, sala 201, nesta capital.
 
-**Art. 29** - Esta lei entra em vigor na data de sua public~
+**Art. 2º** - Esta lei entra em vigor na data de sua publica ção.
 
-ção.
+**Art. 3º** - Revogam-se as disposições em contrário.
 
-**Art. 39** - Revogam-se as disposições em contrário.
+PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 06 de setembro de 1988; 1008 da Proclamação da República.
 
-PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 06 de setembro de 1988; 1009 da Proclamação da República.
+Fariany TARCÍSIO DE MIRANDA BURITY GOVERNADOR
 
-s~ ~;n\_.,.1, TARCÍSIO DE MIRANDA BURITY GOVERNADOR
+Waldyr Lira dos Santos Lima Secretário da Justiça
 
-Waldyr Lira Secretá ri
+Solon Henriques de Sá Secretário Chefe do PUBLICADO NO D. OFICIAL
 
-olon Henri e Secretári Che
-
-PODUCAOO NO D. OFICIAL DESTA DATA Em \_\_0,7 ' ê)8\_\_\_ / 19.~~--- GADIN E, \_ : , .. UO GOVER NADOR
+DESTA DATA Em 07. 09/1988 GABINE:: ii i. DO GOVERNADOR

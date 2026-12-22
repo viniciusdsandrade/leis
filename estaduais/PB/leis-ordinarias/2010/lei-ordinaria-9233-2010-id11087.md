@@ -13,20 +13,32 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 9.233, de 21 de setembro de 2010
 
-LEI N" 9.233 ,DE 21 DE SE1'EMDHO DE 2010 AlJTORIA:DEPUTADO TRÓCOLLI JÚNIOR
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Estadualiza e denomina a Rodovia que liga o Município de Cuilé dc Mamanguape até a cidade de llapoJ"Oroca, estendcndo-se até a Rodovia PB 043. que liga C a[lim a Cllité d e l\1amanguape, c dá outl'US providências.
+Certifico, para os devidos fins. ...: s.
 
-o GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decretn e eu sanciono a seguinte Lei:
+LEI fo: publicada no DOE. nesta Dei: 22 10. Leira Juviassa Gerência Executiva de Registro de Ato: Legislação da Casa Civa do Govemador
 
-Ar!. 1° Fica esu\d uali zacla a Rodovi a que liga o MlUlicipio de C ui té de Mamanguape à cidade de Ilapororoca estendendo-se até a Rodov ia PB 043 . que li ga Cap illl a Cui té de Mamanguape.
+LEI N° 9.233 , DE 21 DE SETEMBRO DE 2010
 
-**Art. 2°** Denomina de \Val ter Senano Machado a Rodov ia c itada no art i[!o an teri or.
+AUTORIA: DEPUTADO TRÓCOLLI JÚNIOR
 
-Ar!. 3° Esta Lei entra em vigor na data de sua public ação.
+Estadualiza e denomina a Rodovia que liga o Município de Cuité de Mamanguape até a cidade de Itapororoca, estendendo-se até a Rodovia PB 043, que liga Capim a Cuité de Mamanguape, e dá outras providências.
 
-Art:. 4° Revogam· se as disposições em contrári o.
+O GOVERNADOR DO ESTADO DA PARAÍBA:
 
-PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA . em l o;, o Pessoa. 21 de setembro, de 201 0: 122° da proc lain' ção da Repübli ca. , ~.
+Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-u,f, ". '( LUIZ SlL ViO RAMALHO JÚNIOR Governador em exercício
+**Art. 1º** Fica estadualizada a Rodovia que liga o Município de Cuité de Mamanguape à cidade de Itapororoca estendendo-se até a Rodovia PB 043, que liga Capim a Cuité de Mamanguape.
+
+**Art. 2º** Denomina de Walter Serrano Machado a Rodovia citada no artigo anterior.
+
+**Art. 3°** Esta Lei entra em vigor na data de sua publicação.
+
+**Art. 4°** Revogam-se as disposições em contrário.
+
+PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA. em João Pessoa. 21 de setembro, de 2010; 122° da Proclamáção da República.
+
+LUIZ SILVIO RAMALHO JÚNIOR
+
+Governador em exercício

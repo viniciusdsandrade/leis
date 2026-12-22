@@ -13,36 +13,54 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.330, de 19 de novembro de 1990
 
-Gi.Jo Jc. P.,..'- /:JrWHWlla ·e.,,,1~1100 ean . Ja ~Ideia. p.,.
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI Ne 5.330 DE 19 DE NOVEMBRO DE 1990.
+Assemblria Registatioa
 
-Desmembra e incorpora . are as de município s e dá outras providênc ias.
+Casa do Epilácio Pessoa
 
-Faço saber que o Poder Legislativ o decreta e eu promulgo, nos termos do Art. 65 parágrafo 7º da Constitui ção Estadual, a seguinte Lei:
+LEI Nº 5.330 DE 19 DE NOVEMBRO DE 1990.
 
-Art. lº - Ficam desmembra das do Município de Solânea e incorporad as ao município de Arara as partes das proprieda des Santa Fé e Monte Alegre que pertencem ao prime\_! ro.
+Desmembra e incorpora áreas de municípios e dá outras providências.
 
-**Art. 2º** - Os limites entre os dois municÍ pios passam a ser os existente s das duas proprieda des vizinhas do município de Solânea.
+Faço saber que o Poder Legislativo decreta
 
-Art. 3e - Após a publicaçã o desta Lei o
+e eu promulgo, nos termos do Art. 65 parágrafo 7º da Constitui ção Estadual, a seguinte Lei:
 
-President e da Assembléi a Legislati va comunicar á ao Egrégio'
+**Art. 1º** - Ficam desmembradas do Município
 
-Tribunal Regional Eleitoral que, dentro de 120 dias, procederá eleição plebiscit ária, à população diretamen te interessad a.
+de Solânea e incorporadas ao município de Arara as partes das propriedades Santa Fé e Monte Alegre que pertencem ao primei ro.
 
-**Art. 4º** - Proclamad os os resultado s satis - fatÓrios, pela Justiça Eleitoral , dentro de trinta dias, a
+**Art. 2º** - Os limites entre os dois municí
 
-área desmembra da será incorporad a ao município de Arara, inde - pendente de qualquer formalida de.
+pios passam a ser os existentes das duas propriedades vizinhas do município de solânea.
 
-Art. SP - Esta Lei entra em vigor na data
+**Art. 3º** - Após a publicação desta Lei
 
-de sua publicaçã o, revogadas as disposiçõ es em contrário . 1t '
+Presidente da Assembléia Legislativa comunicará ao Egrégio' Tribunal Regional Eleitoral que, dentro de 120 dias, procederá eleição plebiscitária, à população diretamente interessada.
 
-1'CJIUCADO N O D. OFIO AL DFSTA D A T A S . J ( '; \_\_\_ 1 1 1 9 \_ it 1 ADOR
+**Art. 4º** - Proclamados os resultados satis -
 
-\* &l.Jo "" p.,.i&o ,4rse,,.tJ11a ·e.,1.l~lioo e- .Jo ~plldcio · tJes.oo
+fatórios, pela Justiça Eleitoral, dentro de trinta dias, a área desmembrada será incorporada ao município de Arara, inde - pendente de qualquer formalidade.
 
-- 02 - Paço da Assembléia Legislativa do Estado da Paraíba, em João Pessoa, 19 de Novembro de 1990.
+**Art. 5°** - Esta Lei entra em vigor na data
+
+de sua publicação, revogadas as disposições em contrário.
+
+MELICADO NO D. OFICIAL
+
+DESTA DATA
+
+ka 101. 1L p/ 1942 GALINETE CIVIL DO GOVERNADOR
+
+Assemblria Rogistation
+
+Casa do Epitácio Dessoa
+
+- 02 -
+
+Paço da Assembléia Legislativa do Estado da
+
+Paraíba, em João Pessoa, 19 de Novembro de 1990.
 
 PRESIDENTE

@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 118, de 21 de janeiro de 2013
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 CEI COMPLEMENTAR N° 118, OE 21 DE JANEIRO DE 2013. \UTORIA: DEPUTADO JOÃO GONÇALVES
 
 Institui a Região Metropolitana de Itabaiana e dá outras providências.

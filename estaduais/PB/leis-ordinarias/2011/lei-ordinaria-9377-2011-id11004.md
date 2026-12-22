@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 9.377, de 03 de junho de 2011
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 I êertlfico, para os devidos fins, que esta
 
 LEI foi publicada no DOE, No.t. OalJi,- O '!:, '" f!. l!l~ ("",,0. Ih', -- V' . > W f \ Y \ 0 ·.... ~3 G.dtncia Executiva de Registro de Alo:> e LegillaçAo da Casa Civtt do Govlirnador

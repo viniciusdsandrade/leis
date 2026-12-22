@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 9.173, de 09 de julho de 2010
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 LEI N° 9.173 ,DE 09 DE JULHO DE 2010 AUTORIA: DEPUTADO RANTERY PAULINO
 
 Concede o Título de Cidadão Paraibano ao Engenheiro Ulysmar Curvêlo Cavalcanti.

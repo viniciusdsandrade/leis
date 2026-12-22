@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.254, de 25 de junho de 2007
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 . rc~ . paré:l u::. uttv•uv;:, "''.J· .......-.. , LSI foi publicada no DOE, nesta Data .:Jt I o6 I o t ®e> . ~erência iXecutiva de Regtstro de Atof \. ,~·:::,:si;:\C""-" -i":t Casa Civil do Govemadc.
 
 ESTADO DA PARAÍBA

@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.519, de 23 de abril de 2008
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 • Gerência x , E ecutiva de f-.:: :v ::'; " 1 ' ."~ "" v ~ ' ~ de Aloo t (" ... ,,.1-.,...;; .... A:;\ Casa CIV,. '.l'... vGVÇi • ~n13n~, . .....
 
 LEI N° 8.519 ,DE 23 DE ABRIl. DE 2008

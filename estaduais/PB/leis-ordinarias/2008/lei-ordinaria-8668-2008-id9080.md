@@ -13,24 +13,25 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.668, de 25 de setembro de 2008
 
-" ,~. . 1~\ . "
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Ill ,. . . ,, ' . ~, . ~', ~"'. - ~ ~
+( anitico, para os devidos fins, Que este 238 e. nesia Dala Ncroco
 
-. :" .' .
+|  | ESTADO DA PARAÍBA |  | Gerencia Executiva de Registro de Atas e |
+|---|---|---|---|
+|  |  |  | Lemstação da Casa Civil do Govarnado, |
+| LEI N° 8.668 | , DE 25 | DE SETEMBRO | DE 2008 |
 
-L1~1 N° 8 . 668 , DE 25 DE Sr-:TH1J3110 DE 2008
+Concede o Título de Cidadão Paraibano ao Senhor José Augusto Maia.
 
-Co nceúe () T ítu lo dc C idadão ParailJano ao Scn lJ(JI' José Aug usto Maia .
+O GOVERNADOR DO ESTADO DA PARAÍBA:
 
-o GOVERNADO R DO ESTADO DA PARAíBA : Faço sa lJe r que o Pode r Leg is la ti vo decreta e c u sa nc iono a segu i nte Le i:
+Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-Art. I" Fica co nced id o o Títu lo de C idadão Para ibano ao Se nh o r José Augusto Maia .
+**Art. 1°** Fica concedido o Título de Cidadão Paraibano ao Senhor José Augusto Maia.
 
-Art. 2" Esta Le i ent ra e m v igo r na data de s ua pub licação .
+**Art. 2º** Esta Lei entra em vigor na data de sua publicação.
 
-PALÁCIO DO GOVERNO DO ESTADO DA PARAíBA, e m João Pessoa, ?s el e :>e tcmbro de 2008, 1200 ela Proc lamação da Repúb l ica.
+PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 25 de setembro de 2008, 120° da Proclamação da República.
 
-) 1 (í \ .~ \
-
-c ÁSstê==é'u N ~I MA Governador
+~ CÁSSIO CUNHA LIMA Governador

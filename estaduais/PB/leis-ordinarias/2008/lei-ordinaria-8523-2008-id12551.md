@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.523, de 07 de maio de 2008
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 ': ..,ê.~ Ce;'Uficc , pa ra os deviaoz ~in:; , que Gsta o. R: li N'<l". ,. " LEI f ' pubJ'ICiWa no DOE. hasta D:3ta C±~ :L·~1 s-c( , Gerên~ia Executiya de Registro deA;~~",~' ESTADO DA PARAÍBA Leg'Slação da Casa Civil do Govemadú,
 
 ,DE 07 DE MAI O DE 2008

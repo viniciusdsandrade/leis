@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.201, de 03 de abril de 2007
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 PUBLfCAOO NO DfARIO O NESTA DATA FICIAL
 
 ~";;-11fd.f.--~-'ffL ~ ESTADO DA PARAÍBA

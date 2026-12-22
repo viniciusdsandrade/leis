@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 9.026, de 30 de dezembro de 2009
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 Certifico. pam os Cl.'::VK!oS fins (~.,~ -"'~;.:
 
 LEI oi p>Jt-.1;,·.:"\_"i:;,. n:, [lOE. Il';!'~\'" D~",!::; ..>ll.;~"-i"~;fj \_ r \_.1-"=52)" \_" ~Q>.. .." •.IJ..\_.\_•... GerênoC', E;,'2'-"2~\'·!" d" j:'.(:qt.::" .:. '\_;(': f-\;':j:;':: leW5\aç.:x; iL' ça:<;~~ C.h'" (l.. C'd~nlaoO(

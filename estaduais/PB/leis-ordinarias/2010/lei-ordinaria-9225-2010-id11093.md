@@ -13,20 +13,24 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 9.225, de 21 de setembro de 2010
 
-• ~" '" . ..
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI W 9.225 ,DE 2 1 DE - SETEMDHO DE 2010 AUTORIA:DEPUTADO JO;\O GONÇALVES
+LEI N° 9.225 , DE 21 DE SETEMBRO DE 2010
 
-Concede o Título de Cidadão Paraibano ao Senhor Silvin Pires da Silva, Superintendcnte Estadual da Agência llrasilcira de Inteligência na l'araíbn · ABIN.
+AUTORIA: DEPUTADO JOÃO GONÇALVES
+
+Concede o Título de Cidadão Paraibano ao Senhor Silvio Silva, Superintendente Estadual da Agência Brasileira de Inteligência na Paraíba-ABIN.
 
 O GOVERNADOR DO ESTADO DA PARAÍBA:
 
-Faço saber que o Poder Legislativo deCl'cta e cu sanciono a seguinte Lei:
+Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-Art. lU Fica concedido o T ítu lo de C idadão Para ih ano ao Senhor Sil vio Pi res U d Silva. Oficial de Inteligência, Superintend entc Estadua l da Agência Bra sil eira dc Inteligê.ncia na Paraíba-ABIN, pelos relevan tes serviços prestados ao Estado.
+**Art. 1º** Fica concedido o Título de Cidadão Paraibano ao Senhor Silvio Pires ua Silva, Oficial de Inteligência, Superintendente Estadual da Agência Brasileira de Inteligência na Paraíba-ABIN, pelos relevantes serviços prestados ao Estado.
 
-Axt. 2° Esta Lei cntTa em vigor na data de sua publicaçfio.
+**Art. 2°** Esta Lei entra em vigor na data de sua publicação.
 
-PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA. em João Pl'SSO<! , 21 de se ternuro, de 2010; 122° da Procla~nação da Rep ública.
+PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA. em João Pessoa, 21 de setembro. de 2010; 122° da Proclamação da República.
 
-().f,lv~"'\ LUIZ SILVIO RAMALHO JÚNIOR Governador em cxcrcído
+LUIZ SILVIO RAMALHO JÚNIOR
+
+Governador em exercício

@@ -13,16 +13,26 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.990, de 11 de dezembro de 2009
 
-LEI "I" 8.990 DE 11 DE I ":ZEMBHO DE 2009. AUT' IRIA: DEPUTADO RANIERY PAl'UNO
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Reconhece de litilidade Pública a Assm'iação Recreativa e Cultural Jardim Trezl' de l\Ilaio, localizada no Município de João I-·cssoa. neste Estado.
+Corriges gara oe devdler ins. du car del foree"icado no DO neste Data 13/ 12109 era duca 5a. : ares. escutiva do Re arodeAo:i #Arda Casa Civis rover
 
-o GOVERNADOR no ESTADO DA PARAÍBA: Faço saber que o PI)"er Legislativo decreta e eU sanciono a segltl11te Lei:
+LEI N" 8.990 DE 11 DE V'EZEMBRO DE 2009.
 
-Art. 1" Fica reconhc',:ida de Utilidade Pública a Associação Ren'I'ativa e Cultural Jardim Treze de \faio, localizada no Município de João Pcs d -.1, neste Estado,
+AUTORIA: DEPUTADO RANIERY PAULINO
 
-**Art. 2°** Esta Lei entr;r l~lll vigor na data de sua puhlicação.
+Reconhece de Utilidade Pública a Associação Recreativa e Cultural Jardim Treze de Maio, localizada no Município de João Pessoa, neste Estado.
 
-PALÁCIO DO GO'ERNO DO ESTADO DA PARAÍBA. em lo <lO Pes:-,oa, 11 de dezembro de 21)( 1'1: 121 0 da PrQçlama~ão da República.
+O GOVERNADOR DO ESTADO DA PARAÍBA:
 
-)
+Faço saber que o Poder Legislativo decreta e eu sanciono a segunte Lei:
+
+**Art. 1º** Fica reconhevida de Utilidade Pública a Associação Recreativa e Cultural Jardim Treze de Maio, localizada no Município de João Pes...i. neste Estado.
+
+**Art. 2°** Esta Lei entra em vigor na data de sua publicação.
+
+PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA. em Ião Pessoa, 1l de dezembro de 20'): 121º da Proclamação da República.
+
+JOSE TARCINO VÍRANHÃO
+
+Governador

@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Emenda Constitucional nº 40, de 30 de julho de 2015
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 ESTADO DA PARAÍBA ASSEMBLEIA LEGISLATIVA "Casa de Epitácio Pessoa"
 
 EMENDA CONSTITUCIONAL Nº 40, DE 30 DE JULHO DE 2015.

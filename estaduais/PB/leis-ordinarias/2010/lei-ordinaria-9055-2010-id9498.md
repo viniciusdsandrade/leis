@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 9.055, de 19 de março de 2010
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 Certifico. para os devidos fins, Que clste.
 
 LEI foi publicada no DOE. nesta Data ",j7il;~ C ~';1'9:. 50\ , Gerência Executiva de Registro dt;~ Ak'!' ~ l eQ'SI;lç.iio da Casa Civil dI':> GO't/emadco'

@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.435, de 17 de dezembro de 2007
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 Certlfico, para os devidos fi r.c , qtJe esta
 
 LEI foi publicada no DOE, nesta Data 4 '?fi;t 'iM;, \_\_ \* Gerência Executiva dr- •: "'C' o" o o· o· s e legtslaç• .... c!::t Caso Clv•• ~ .:.:..;o~urk.:.1or

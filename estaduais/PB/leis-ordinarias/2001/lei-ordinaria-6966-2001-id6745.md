@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 6.966, de 14 de março de 2001
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 r'h. :~t~:,.;~v;;; ~\~~ ESTADO DA PARAÍBA ASSEMBLÉIA LEGISLATIVA Casa de Epitiicio Pessoa
 
 LEI Nº 6.966 DE 14 DE MARÇO DE 2001

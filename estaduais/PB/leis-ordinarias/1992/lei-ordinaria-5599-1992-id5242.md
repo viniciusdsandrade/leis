@@ -13,63 +13,73 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.599, de 05 de junho de 1992
 
-" GOVÊRNO DA PARAIBA
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI N. 0 5.599 ' de 05 de junho de 19 92
+LEI N.° 5.599 , de 05 de junho de 1992
 
 Concede abono provisório aos servidores do Poder Executivo, e dá outras providências.
 
-O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanc10no a seguinte Lei:
+O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 12** - Fica concedido aos servidores do Poder Executivo, civis e militares, ativos e inativos, que percebam, a qualquer título, remuneração igual ou inferior a Cr$ 1.400.000,00 ( hum milhão e quatrocentos mil cruzeiros), um abono provisório de Cr$ 100.000,00 (cem mil cruzeiros).
+**Art. 1º** - Fica concedido aos servidores do Poder Executivo, civis e militares, ativos e inativos, que percebam, a qualquer título, remuneração igual ou inferior a Cr$ 1.400.000,00 (hum milhão e quatrocentos mil cruzeiros), um abono provisório de Cr$ 100.000,00 (cem mil cruzeiros).
 
-**Art. 22** - Aos servidores que percebam até Cr$ 96.000,00 (noventa e seis mil cruzeiros), fica concedido abono complementar de modo que nenhuma remuneração fique inferior ao valor do salário mínimo nacional vigente no mês de maio de 1992.
+**Art. 2º** - Aos servidores que percebam até Cr$ 96.000,00 (noventa e seis mil cruzeiros), fica concedido abono complementar de modo que nenhuma remuneração fique inferior ao valor do salário mínimo nacional vigente no mês de maio de 1992.
 
-**Art. 32** - O abono e sua complementação incidirão sobre a remuneração do mês de maio para os que percebam até Cr$ 250.000,00 (duzentos e cinquenta mil cruzeiros) e sobre a remuneração do mês de junho para os que percebam acima de Cr$ 350.000,00 (trezentos e cinquenta mil cruzeiros), observado o limite do art. 12, desta Lei.
+**Art. 3º** - O abono e sua complementação incidirão sobre a remuneração do mês de maio para os que percebam até Cr$ 250.000,00 (duzentos e cinquenta mil cruzeiros) e sobre a remuneração do mês de junho para os que percebam acima de Cr$ 350.000,00 (trezentos e cinquenta mil cruzeiros), observado o limite do art. 19, desta Lei.
 
-**§ 12** - Os servidores que percebam remuneração inferior a Cr$ 350.000,00 (trezentos e cinquenta mil cruzeiros) e superior a Cr$ 250.000.00 (duzentos e cinquenta mil cruzeiros) passarão a perceber Cr$ 350.000,00 (trerentoe e cin~crureiroe)~ maio
+**§ 18** - Os servidores que percebam remuneração inferior a Cr$ 350.000,00 (trezentos e cinquenta mil cruzeiros) e superior a Cr$ 250.000.00 (duzentos e cinquenta mil cruzeiros) passarão perceber Cr$ 350.000,00 (trezentos e cinquenta mil cruzeiros) em maio
 
 CAE/nvs
 
---.icA00 NO D. OFICIAL . DESTA DATA ...\_,aç; --- a- / 19\_<Y"A-lr-- ~Tr:·:
+\_LICADO NO D. OFICIAL
 
--2- e o rest ante do abon o a par tir de junh o.
+DESTA DATA 06/1092
 
-**§ 20** - A rem uner ação sup erio r a Cr$ 1.40 0.00 0,00 (hum milh ão e qua troc ento s mil cruz eiro
+GABINETE : • CO GOVERAADOR
 
-s) e infe rior a Cr$ 1.50 0.00 0,00 (hum milh ão e quin hen tos mil cruz eiro s), fica elev ada para esta últim a qua ntia , a par tir de junh o.
+-2-
 
-**Art. 40** - Apl icam -se as vant agen s des ta Lei aos ven cim ento s dos serv idor es do Grup o Mag isté rio vige ntes no mês de maio , tom ando -se por base a refe rênc ia T-40 .
+e o restante do abono a partir de junho.
 
-**Art. 50** - Os ben efíc ios des ta Lei são exte nsiv os aos serv idor es das auta rqu ias, órgã os de regi me esp ecia l, fund açõe s man tida s pelo Esta do, aos pres tado res de serv iço em regi me "pro - temp ere" e eme rgen ciad os e aos pen sion ista s.
+5 29 - A remuneração superior a CI$ 1.400.000,00 (hum milhão e quatrocentos mil cruzeiros) e inferior a CI$ 1.500.000,00 (hum milhão e quinhentos mil cruzeiros), fica elevada para esta última quantia, a partir de junho.
 
-**Art. 60** - Fica m revo gado s o Pará graf o 50, do art. lO, da Lei no 5.56 5, de 08 de abr il de 1992 , e dem ais disp osiç ões em con trár io.
+**Art. 4º** - Aplicam-se as vantagens desta Lei aos ven cimentos dos servidores do Grupo Magistério vigentes no mês de maio, tomando-se por base a referência I-40.
 
-**Art. 70** - Esta Lei entr a em vigo r na data de sua pub lica ção, retr oag indo seus efei tos pec uniá rios ao dia lo de maio de 1992 .
+**Art. 5º** - Os benefícios desta Lei são extensivos aos servidores das autarquias, órgãos de regime especial, fundações mantidas pelo Estado, aos prestadores de serviço em regime "protempore" e emergenciados e aos pensionistas.
 
-PALÃCIO DO GOVERNO DO ESTADO DA PARA!BA , em João Pess oa, 05 de junh o de 1992 ; 1040 da Proc lama ção da Rep úbli ca.
+**Art. 6º** - Ficam revogados o Parágrafo 58, do art. 18, da Lei ne 5.565, de 08 de abril de 1992, e demais disposições em contrário.
 
-Inal do Roch a Leit ão Cida dani a
+**Art. 7º** - Esta Lei entra em vigor na data de sua publicação, retroagindo seus efeitos pecuniários ao dia 1° de maio de 1992.
 
-sé Soa res Sec retá rio das Fina nças
+PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 05 de junho de 1992; 1048 da Proclamação da República.
 
-Mig uel Bar reir o Neto Sec retá rio da Agr icul tura , Irri gaç ão e Aba stec ime nto
+RÓNALDO CUNHA LIMA GOVERNADOR
 
-Mar cos Ben jami n Soa res Sec retá rio da Segu ranç a Púb lica
+Inaldo Rocha Leitão Secretário da Justiça, Cidadania
 
--3-
+Secretário das Finanças
 
-Maria do Socorro Dias de Toledo Farias Secretária da Educação e Cultura, em exercicio
+Miguel Barreiro Neto Secretário da Agricultura, Irrigação e Abastecimento
+
+Marcos Benjamin Soares Secretário da Segurança Pública
+
+- 3-
+
+Maria do Socorro Dias de Toledo Farias Secretária da Educação e Cultura, em exercício
 
 Zenóbio Toscano de Oliveira Secretário da Infra Estrutura
 
 José Moreira Lustosa Secretário da Saúde
 
-- :t-aci:rda do Gabinete
+тренто т reteno de facerda
 
-rmã~ Militar do~/ te
+Secretário Chefe do Gabinete Civil, em exercício
 
-a Administração, em exercicio
+José Gomes Lima Irmão
+
+secpatário chegé do Gabinete Militar
+
+secretário da Administração, em exercicio
 
 Fernando Rodrigues Catão Secretário do Planejamento
 

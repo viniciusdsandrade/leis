@@ -13,22 +13,22 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 6.071, de 14 de junho de 1995
 
-\* GOVE RNO DO ESTA DO DA PARAÍBA
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI N" 6. 071 , de 14 de junho de 1995
+LEI N° 6.071 , de 14 de junho de 1995
 
-Da denominação de LEVI OLÍMPIO FERREIRA ao CAIC da cidade de Pombal.
+OLÍMPIO FERREIRA 80 CAIC Da denominação de LEVI da cidade de Pombal.
 
-O GOVE RNAD OR DO ESTA DO DA PARA ÍBA:
+O GOVERNADOR DO ESTADO DA PARAÍBA : Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei :
 
-Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei :
+**Art. 1º** Fica denominado de LEVI OLÍMPIO FERREIRA o Centro de Apoio de Integração a Criança, CAIC, localizado na cidade de Pombal.
 
-**Art. 1°** - Fica denominado de LEVI OLÍMPIO FERREIRA o Centro de Apoio de Integração a Criança, CAIC, localiz.ado na cidade de Pomba l.
+**Art. 2°** - Esta Lei entra em vigor na data da sua publicação.
 
-**Art. 2º** - Esta Lei entra em vigor na data da sua publicação.
+**Art. 3°** - Revogam-se as disposições em contrário. PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 14 de junho de 1995; 107° da Proclamação da República.
 
-**Art. 3º** - Revogam-se as disposições em contrãrio.
+Governador em Exercicio Publleado Diário Oficial
 
-PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 14 de junho de 1995; 107° da Proclamação da República.
+ESTA DATA 506/95 densa
 
-Publlcado D'.úrlo Ofiicial p~~;rr. ~iATA \() Em,\_\_Ll12\_, ÜXJ / qs-\)\'\~- Gablllete Civil elo Govemadoi
+Gabinete Civil co Governador

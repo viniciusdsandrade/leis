@@ -13,26 +13,28 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.427, de 16 de julho de 1991
 
-- GOVERNO DA PARA1BA
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI N.º 5.427 , de 16 de julho de 19 91
+LEI N.° 5.427 , de 16 de julho de 1991
 
-Reconhe ce de Utilidad e Pública o Clube de Mães "MARIA CECfLIA DE SOUZA" e dá outras providê ncias.
+Reconhece de Utilidade Pública o Clube de Mães "MARIA CECÍLIA DE SOUZA" e dá outras providências.
 
-O GOVERNADOR DO ESTADO DA PARAÍB A: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
+O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 10** - Fica reconhe cida de Utilidad e Pública o Clube de Mães "MARIA CECfLIA DE SOUZA" com sede e foro na cidade de Jericó, neste Estado.
+**Art. 1º** - Fica reconhecida de Utilidade Pública Clube de Mães "MARIA CECÍLIA DE SOUZA" com sede e foro na cidade de Jericó, neste Estado.
 
-**Art. 20** - Esta Lei entra em vigor na data de sua publicação .
+**Art. 2º** - Esta Lei entra em vigor na data de sua publicação.
 
-**Art. 30** - Revogam -se as disposiç ões em contrár io.
+**Art. 3º** - Revogam-se as disposições em contrário.
 
-PALÃCIO DO GOVERNO DO E?TADO DA PARAfBA, em João Pe~ soa, 16 de julho de 1991; 1030 da Proclama ção da Repúbli ca.
+•PALÁCIO DO GOVERNO DO ESTADO DA PARAIBA, em João Pes soa, 16 de julho de 1991; 103º da Proclamação da República.
 
-~d2-), ·GOVERNADOR
+2S/8
 
-Inaldo Rocha Leitão Secretá rio da Justiça
+RONALDO CUNHA • LIMA GOVERNADOR
 
-CAE/nvs
+Inaldo Rocha Leitão Secretário da Justiça
 
-PUIUCA.00 NO D. OFICIAL DFSTA DATA .. 11 ./ o 1- \_/ 1,JJ.\_ ~CivIL DO GOVUNADO.ll
+CAE/nvs MALICADO NO D. OFICIAL
+
+DESTA DATA = 17.07 \_/ 1991 GABINETE CIVIL DO GOVERNADOR

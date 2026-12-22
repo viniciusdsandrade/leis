@@ -13,26 +13,36 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 40, de 08 de maio de 2002
 
-Publicado Diàrio Oficial DESTA DATA llEPUBL!CADO Dl/ÍfilO OFiClf1t Em,\_ (/f J o>J oJ! NESTA DATA GABINETE CIVll 00 GOVEI\~ Em,\_ (e;-, Q S-:1 o 2
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI COMPLEMENTAR N• 40 • ESTADO DA PARAÍBA DE 08 DE MAIO DE 2002
+Publicado Diário Oficial
 
-Modifica a redação dos incisos I, II e X, do
+DESTA DATA REPUBLICADO DIÁRIO OFICIAL 14 / 05/02 NESTA DATA Em 15105102
 
-**Art. 2°** da Lei Complementar n. 0 24/96 e dã outras providências.
+ESTADO DA PARAÍBA
+
+LEI COMPLEMENTAR N° 40 DE 08 DE MAIO DE 2002
+
+Modifica a relação dos incisos I, II e X, do Art. 2º da Lei Complementar n. ° 24/96 e dá outras providências.
 
 O GOVERNADOR DO ESTADO DA PARAÍBA:
 
-Faço saber que o Poder Legislatlvo decreta e eu sanciono a seguinte Lei;
+Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei;
 
-**Art. 1º** • Os incisos I, II e X, do art. 2º, da Lei Complementar n.o 24/96, passam a vlger com a seguinte redação:
+**Art. 1º** - Os incisos I, II e X, do art. 2º, da Lei Complementar n.° 24/96, passam a viger com a seguinte redação:
 
 I - População estimada superior a quatro mil habitantes;
 
-n - Eleitorado não superior a dois terços da população;
+III - Eleitorado não superior a dois terços da população;
 
-X - Escola de 1" Grau.
+X - Escola de 1° Grau.
 
-**Art. 2º** • Esta Lei entra em vigor na data de sua publicação.
+**Art. 2°** - Esta Lei entra em vigor na data de sua publicação.
 
-**Art. 30.** Revogam-se as disposições em c.onaário.
+**Art. 3º** - Revogam-se as disposições em contrário.
+
+PALÁCIO DO GOVERNO DO ESTADO PARAÍBA, em João Pessoa, 08 de maio de 2002; 113º da Proclamação da Repúblical.
+
+TUDO COMO LEI ORDINÁRIA REPUBLICADA POR INCORREÇAR COLETO PAULINO
+
+GOVERNADOR

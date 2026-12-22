@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 7.921, de 04 de janeiro de 2006
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 - , NO ÓI~~\O Qf\C\~L puauc~oo oAiA NESlA k l ...10.6....... ~-····-=-/ ... ..d ···G···o·vernador Eu· "'· ..··· Civ1\ o casa
 
 ESTADO DA PARAÍBA

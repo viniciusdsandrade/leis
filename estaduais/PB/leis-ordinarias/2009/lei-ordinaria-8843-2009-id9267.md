@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.843, de 25 de junho de 2009
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 Certifico, para os devidos fins, que est& .r'
 
 LEI C.v;. ·,;"~ . t. ·. c:·:·.·; . foi publicada na DOE, nesta Qata ?2 C2 L o G L C[ ° (ÁÓH> '~" y v, :; v; Gerência Executiva de Registro de Atos e Legista<;ao da Casa Civil do Governador

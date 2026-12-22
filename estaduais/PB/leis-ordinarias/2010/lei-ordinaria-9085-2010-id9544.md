@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 9.085, de 05 de maio de 2010
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 Certifico, para os devidos fins, q:.lt: ,~",b
 
 LEI foi pubJicad~j no DOE, 116~itO f),;!t:.'l nJ.LJ:' fi ~7~~ .,.- c ESTADODAPARA1BA .. ~;; ~S::l~~""":2'1 ASSEMBLÉIA LEGISLATIVA Gerência t~xecutiva de Registro de Atm:, H Ca~(1deEpítácioPessoa l (~qIS 1aç.3(' - (1a l,a.S:.', ~ C"?!VII (j o I" 1 .,I)I/('Ir n8(O'

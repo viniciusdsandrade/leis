@@ -13,35 +13,45 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 6.021, de 29 de dezembro de 1994
 
-GOVÊRNO DA PARAIBA
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI N.º 6. 021 , de 29 de dezembro de 1994
+LEI N.° 6.021 , de 29 de dezembro de 1994
 
-Modifica o artigo 30 e seu parágrafo único da Lei no 4.936 de 14 de julho de 1987 e dá outras providênc ias.
+Modifica o artigo 38 e seu parágrafo único da Lei ne 4.936 de 14 de julho de 1987 e dá outras providências.
 
-O GOVERNA DOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanc10110 a seguinte Lei:
+O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-Art. lo - O artigo 30 e seu parágrafo único da Lei no 4.936, de julho de 1987, passam a vigorar com as seguintes redações:
+**Art. 1º** - O artigo 38 e seu parágrafo único da Lei ne 4.936, de julho de 1987, passam a vigorar com as seguintes redações:
 
-" Art. 30- Os cargos que integram a Categoria Funcional de Auditor de Contas Públicas - ACI-1801 privativo s de diplomados em cursos de nível superior nas áreas da Administr ação , Arquitetu ra, Contabilid ade, Direito, Economia, Engenhari a e Estatística, distribuir -se-ão em três (03) classes, composta de sete (7) níveis de venciment os, cada um, com as seguintes atribuiçõ es:
+"Art, 38- Os cargos que integram a Categoria Funcional de Auditor de Contas Públicas - ACI-1801 privativos de diplomados em cursos de nível superior nas áreas da Administração , Arquitetura, Contabilidade, Direito, Economia, Engenharia e Estatística, distribuir-se-ão em três (03) classes, composta de sete (7) níveis de vencimentos, cada um, com as seguintes atribuições:
 
-I - Exercer as atividade s de auditoria em todos os níveis e praticar os atos inerentes à fiscalizaç ão contábil, finan ceira, orçamentá ria, operacion al e patrimoni al nos órgãos e entidade da administra ção direta, indireta e fundacion al do Poder Executivo, quanto à legalidad e, legitimida de, economici dade, aplicação de subvençõe s e renúncias de receitas;
+I - Exercer as atividades de auditoria em todos os níveis e praticar os atos inerentes à fiscalização contábil, finan ceira, orçamentária, operacional e patrimonial nos órgãos e entidade da administração direta, indireta e fundacional do Poder Executivo, quanto à legalidade, legitimidade, economicidade, aplicação de subvenções e renúncias de receitas;
 
-II - Analisar o cumprimen to das metas previstas no plano plurianua l, a execução dos programas de governo e dos orçamentos do Estado;
+II - Analisar o cumprimento das metas previstas no plano plurianual, a execução dos programas de governo e dos orçamentos do Estado;
 
-III - Analisar e relatar, dentro dos princípio s
+III - Analisar e relatar, dentro dos princípios
 
-CAF./vl"
+CAE/V19 RELICADO NO D. OFICIAL
 
-. OFICIAL ) .. u c A O O N O D A j O ES TA DAT 1a\_2o\_, \_\_ J-2:= / 1tf1..l VDNADOa. Í J ) TE C lv lL 0 0 GO ' ?~°1,{D~
+DESTA DATA ha 70. 12/1994. CARINETE CIVIL DO GOVERNADOR;
 
-\* GOVERNO DO ESTADO DA PARAIBA Fl.02
+F1.02
 
-legalidade, impessoalidade, moralidade e publicidade a eficiência e eficácia da gestão dos órgãos e entidades da administração estadual, bem como a aplicação de Recursos Públicos por entidades de direito privado"i
+fito GOVERNO DO ESTADO DA PARAIBA
 
-Parágrafo Onico - O Grupo Ocupacional Auditoria e Controle Interno é composto por 75 (setenta e cinco) cargos de auditores de Contas Públicas.
+legalidade, impessoalidade, moralidade e publicidade a eficiência e eficácia da gestão dos órgãos e entidades da administração estadual, bem como a aplicação de Recursos Públicos por entidades de direito privado";
 
-Art. 2Q - Esta Lei entra em vigor na data de sua publicação, retroagindo seus efeitos a lQ de março de 1994. PALÃCIO DO GOVERNO DO ESTADO DA PARA!BA, em João Pessoa, 29 de dezembro de 19941 106Q da Proclamação da República.
+Parágrafo Único - O Grupo Ocupacional
+
+Auditoria e Controle Interno é composto por 75 (setenta e cinco) cargos de auditores de Contas Públicas.
+
+**Art. 2º** - Esta Lei entra em vigor
+
+data de sua publicação, retroagindo seus efeitos a 1º de março de 1994. PALÁCIO DO GOVERNO DO ESTADO DA PARAIBA,
+
+em João Pessoa, 29 de dezembro de 1994; 106º da Proclamação da República.
+
+CÍCERO DE LUCENA/FILHO GOVERNADOR
 
 José Soares Nuto Secretário das Finanças
 

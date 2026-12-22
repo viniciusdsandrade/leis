@@ -13,24 +13,24 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.768, de 12 de julho de 1993
 
-li GOVERNO DA PARAÍ BA
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI N. 0 s. 768 , de 12 de julho de 19 93
+LEI N.° 5.768 , de 12 de julho de 1993
 
-Altera denomi nação da Matern idade Nossa Senhor a de Fátima , em Cajaze iras-PB .
+Altera denominação da Maternidade Nossa Senhora de Fátima, em Cajazeiras-PB.
 
-O GOVER NADOR DO ESTAD O DA PARAÍ BA: Faço saber que o Poder Legislativo decreta e eu sanc10no a seguinte Lf'i:
+O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 10** - Fica denomi nada de "DEODATO CARTAXO DE SÃ", a atual Matern idade Nossa Senhor a de Fátima , localiz ada no Município de Cajaze iras - PB.
+**Art. 1º** - Fica denominada de "DEODATO CARTAXO
 
-**Art. 20** - Esta Lei entra em vigor na data de sua publicaçã o.
+a atual Maternidade Nossa Senhora de Fátima, localizada no Município de Cajazeiras - PB.
 
-**Art. 30** - Revoga m-se as dispos ições em contrá rio.
+**Art. 2º** - Esta Lei entra em vigor na data de sua publicação.
 
-PALÃCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa , 12 de julho de 1993; 1050 da Proclam ação da Repúbl ica.
+**Art. 3º** - Revogam-se as disposições em contrário.
 
-Newton Vital Figuei redo Secret ário da Saúde
+PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 12 de julho de 1993; 105º da Proclamação da República.
 
-CAE/nv s
+Newton Vital Figueiredo Secretário da Saúde
 
-;',. JJ?-. {;)\_:\_\_\_; 19 C/j& ~A-i'ilódo Uv'I L DO GOV1!llNADO
+CAE/nvs ::

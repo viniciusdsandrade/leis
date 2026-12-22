@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 9.598, de 16 de dezembro de 2011
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 ~~t:fi~o,para os devidos fins, que .sla OI publk~é)áa no P (') '0" o .,J ,,,., •
 
 ~ ' . . (,#,. JaI( . Gerê nela m\_<2\\_~ li "" ~-' Ex~~cub~a de R ..:' ;,:,.' ".. ~" ...... \ ... legislação da C. t! C .. ·9·-.>,I:J d~ fltú.s 17 éI.;oa IVII du Governador

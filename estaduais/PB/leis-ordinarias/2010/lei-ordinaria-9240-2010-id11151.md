@@ -13,30 +13,34 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 9.240, de 21 de setembro de 2010
 
-,: ,,'",\- "
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI N° 9.240 , DE 21 AI. 'TORIA: PODER EXECUTIVO • . :.. . ."
+Certifico, para os devidos fins, po. veti
 
-DE SETEMBRO Gi:i€!r.ci,. Ex'.=::;u tivt.l di! :· ~ ;~ g: sl r':J é·;:/:\t('3;' lP.O IS !3Ç~"O .j3 Casa Ci\'il ~~c C;;)ve:rnal';:Y
+2 e DE neste Dita 120%0
 
-DE 2010
+Cola vicia Sá Gerência Executiva de Registro de Alos e Legislacão da Casa Civil de Governado'
 
-Altcra dispositivo ela Lci n° 8.441 e revoga o § 3" do ar!.. 9° da Lei nO R.442. datadas de 28 dc dezcmbro de 2007.
+LEI N" 9,240 DE SETEMBRO DE 2010
+
+AETORIA: PODER EXECUTO
+
+Altera dispositivo da Lei n° 8.441 e revoga o § 3° do art. 9° da Lei n° 8.442, datadas de 28 de dezembro de 2007.
 
 O GOVERNADOR DO ESTADO DA PARAÍBA:
 
-Faço sabCl' que o Pudcr Legislativo dccreta e cu sanciono a scguinte
+Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei
 
-Ar!.. 10 O § l Odo artigo 40 da Lei n" 8.44 1 de 28 de dezembro de 2007 p;t;-, .;.t a vigorar conl li seguinte redação:
+**Art. 1°** O § 1º do artigo 40 da Lei n° 8.441 de 28 de dezembro de 2007 passa a vigorar com a seguinte redação:
 
-"§ 1° Os at\lais integrantes do quadro d ocente efetive) da UEPB d r ' cr1io fazcr o tcrlnO de transiçiio para li nova carreira do Maghtério da UEPll. p'''' lI\eio de requerimento junto 11 Pró-Reitoria de Recursos Humanos , sendo este, () ["'-mo inicial para a contagem do interstício para promoção".
+"§ 1º Os atuais integrantes do quadro docente efetivo da UEPB des erão fazer o termo de transição para a nova carreira do Magistério da UEPB. por meio de requerimento junto à Pró-Reitoria de Recursos Humanos, sendo este, o termo inicial para a contagem do interstício para promoção".
 
-**Art. 2°** Fica revogaelo o §3° do arti go 9° da Lei nO 8.442 de 28 dc clt .. " nb ro de 2007.
+**Art. 2°** Fica revogado o §3° do artigo 9º da Lei n° 8.442 de 28 de dezembro de 2007.
 
-Ar!. 3° Es ta Le i entra em vigor na data de sua p\lbli cação. revogadas [)5 d"-I "Jsições em contrári o.
+**Art. 3°** Esta Lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
 
-l'ALAclO DO GOVERNO DO ESTADO DA r'ARAÍBA. em João Pc . ·oa, 2\ de setembro . de 201.0; 122° da Proclamação da Replí bli ca.
+PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João 21 de setembro • de 2010; 122º da Proclamação da República.
 
-J .,\_\_ -<.-..,
+LUIZ SÍLVIO RAMALHO JÚNIOR
 
-(j,j/./ '( LUIZ SÍLVIO RAMALHO JÚNIOR Governador em Exercicio
+Governador em Exercício

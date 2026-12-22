@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 133, de 23 de setembro de 2015
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 LEI COMPLEMENTAR N° 133 DE ~ DE SETEMBRO DE 2015. AUTORIA: DEPUTADO JOÃO GONÇALVES
 
 Altera a redação do art. 10 da Lei Complementar nO 118, acrescentando o Município de Itabaiana em Região Metropolitana e dá outras providências.

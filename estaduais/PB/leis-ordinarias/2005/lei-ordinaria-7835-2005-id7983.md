@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 7.835, de 27 de outubro de 2005
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 PUBLICADO NO DIARlü Of Q(lNESTAOATA EM, ()/ô / \ {) /~ o- GABINETE CIVIL DO GOV!'RNA~
 
 LEINº 7.835 \* ESTADO DA PARAíBA

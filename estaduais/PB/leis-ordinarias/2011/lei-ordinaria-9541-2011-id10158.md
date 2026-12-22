@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 9.541, de 30 de novembro de 2011
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 Certifico, para os devidos fins, que esta
 
 LEI foi publicada no DOE, Ne.ta Oat., f~/ .Q-'J;I, \_f.Jd.m . L2Fi( -r \/.lU:l,e, '-'I CPQ\_";',..C~.. \_\_ Gerência Executiva da r,'f"\1i:';(-'o de /~tos e Legislação da Casa Civil do Go'{(:mildor

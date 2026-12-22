@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 9.610, de 27 de dezembro de 2011
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 Certifico, para os devidos fins, que esta
 
 LEI foi pUblicada no DOE, Ne... Data?dS 'JiLIt)Pli (, ~,n L!\' lA C\ .:; c\ Gerência Executiva de Ra~istl'o de A"t.: l1 legislaÇlO da Casa Civil do Governadot

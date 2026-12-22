@@ -13,28 +13,24 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.538, de 09 de janeiro de 1992
 
-GOVÊ RNO DA PARAIBA
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI N. 0 5.538 , de 09 de janei ro de 19 92
+LEI N.° 5.538 , de 09 de janeiro de 1992
 
-Recon hece de Utili dade Públi ca o NÚ- cleo Integ ral Rural do Sítio Brota s, Pianc ó-Pb.
+Reconhece de Utilidade Pública o Núcleo Integral Rural do Sitio Brotas, Piancó-pb.
 
-O GOVE RNAD OR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanc10no a seguinte Lei:
+O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 10** - Fica recon hecid a de utilid ade públi ca o Núcleo Integ ral Rural do sítio Brota s de Pianc ó-Pb.
+**Art. 1º** - Fica reconhecida de utilidade pública o Núcleo Integral Rural do Sítio Brotas de Piancó-Pb.
 
-**Art. 20** - Esta Lei entra em vigor na data de sua publica ção.
+**Art. 2º** - Esta Lei entra em vigor na data de sua publicação.
 
-**Art. 30** - Revog am-se as dispo siçõe s em contr ário.
+**Art. 3º** - Revogam-se as disposições em contrário.
 
-PALÃCIO DO GOVERNO DO ESTADO DA PARA!BA, em João Pessoa, 09 de janei ro de 1992; 1040 da Procl amaç ão da Repú blica .
+PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 09 de janeiro de 1992; 1048 da Proclamação da República.
 
-Inald o Rocha Leitã o Secre tário da Cidad ania e Justi ça
+RONALDO CUNIA GOVERNADOR
 
-CAE/n vs
+Inaldo Rocha Leitão Secretário da Cidadania e Justiça
 
-r .,., .. --~ .. ·:\L"] l i
-
-O! .. f')-1
-
-~I
+CAE/nvs

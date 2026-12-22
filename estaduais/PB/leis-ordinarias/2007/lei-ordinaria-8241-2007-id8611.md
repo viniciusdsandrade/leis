@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.241, de 01 de junho de 2007
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 - :.. ert"ifico, para os devidos fins, que esla
 
 LEI tpi publicada no DOE. nesta Data 3 6: o Ser cia Executiva de Registro de Atos e L~O da Casa Civil do Governador ,

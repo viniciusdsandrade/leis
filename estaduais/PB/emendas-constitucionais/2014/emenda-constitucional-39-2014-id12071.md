@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Emenda Constitucional nº 39, de 17 de dezembro de 2014
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 • ESTADO DA PARAÍBA ASSEMBLEIA LEGISLATIVA •'Casa de Epitácio Pessoa"
 
 EMENDA CONSTITUCIONAL Nº 39, DE 17 DE DEZEMBRO DE 2014.

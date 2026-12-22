@@ -13,20 +13,36 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 6.099, de 27 de julho de 1995
 
-'ll11bllcado Diâr lo Ofltct11 l CESTA DATA "''· ... ~ / 05? / -9~ Gdado da Paraíba 'ii il,tnt e Cbil do G0Ha adu1
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Ass em blé ia Legislaitiva ~ (;~Ja de Gpilâcio /?,,j.1oa
+Publicado Diarlo Oficial DESTA DATA 1...- 22 08/95
 
-Lei nQ 6.099 de 27 de Julho de 1995.
+Estado da Paraíba Gabinato Civil do Goressados Assembléia Legislativa spoby
 
-E4.ta.bel.ece gJUU:u.ú:lade iü pUliOa.6 po!Lt ado- 1Ul4 de de6.i.ciê.ncúu. no.6 .tJr.an&poJLtu ~
+Casa de Epitácio Pessna
 
-rrwi.é.eipa.u. e dá. ou.tlu u pMv. i.dên cúu..
+Lei n° 6.099 de 27 de Julho de 1995.
 
-fBA, O PRESIVEWíE VA ASSEMBLfIA LEGISLATIVA VO ESTAVO VA PARA e eu, 6ul.vr.ado no.6 PaluÍgJUt6o.6 3º 6az .6abeJL que a. Auem btê.ú z Leg-i..6.ltz,ü.va. a.pMvou e. 1º, da. Conliü.tu.ú;ão El.;tadua.l, pl'l.01111.Ll,go a. .6egu.i.nte Lei: pou u c.o- W. 1º - Fic.a. uta. bele úda a gfl.atu,{.dade no<1 :tJtaM po![;lado1Ul6 de de6.{.c..ie11c..ia.6, em .f.eü.vo.6 púbUc.0<1 intvu nu.n iúpa i<I, paJUt a.6 pu<10M IQ, inc.i 6o VIII , da Con6~- c.on6otun.i.dade c.om o di<lpo<1.to no Alr.t. 252, paJÚÍg1I.a.60 ciio E<1 tadu.al. Ve6 iúên - W. 2º - A Fu.ndaciio Cen.Vto Integl!.a.do de Apoio de 6aJÜi u.m c.adMtlto de .toda.6 a.6 úa - FUNAV, ou. uma ou.tl!.a. qu.e venha liu.b.6.:U.tu.l-la, t o di!tú to 6ix.ado poJt u,ta. pUli oM po1tta.do1Ul6 de de6i úênú a qu.e qu.eiltam ob.teJ Lei. ao be1te6i~ Patiág1ta.60 Un.i.co - A FUNAV expecii.tt.ã uma c.M. twa ,{.dade naJ.> tltaMpo11,tu c.ole.Uvo.6 do paJta que ele po~.6a u.6u.6Jtu.ilt do di!tú to ii gfl.atu púbUc.0<1 ú1 tv1.mwúc.ipaió. .<.ntvunu.niú - W. 3º - A6 empJtUa.6 de tltaM pou u c.ole ,üvM pa,U., JtUeJtvMiio õu.M poltttona.6, em e.ada Ôn.ib u.õ, ao longo de todo o 1.>eu. peJtC./JJWo, v.iliando atendeJt o bene6ic.iado ge.Jtado po!t elita. Lu. arubu..i.c;õu , W. 4Q - O Pode,1t Exec.u.ü.vo, no âmbito de '->u.a.6 nu.n ic.ip aió que. não c.u.mp~em µ!Ji'.lUzaJÚÍ a.6 empJtUM de tltan <1po uu púbUc.a<1 intvu com o que. de,tVWU.na u ta Lú. Lu dvt.t:M de W. SQ - O PodeJt Exec.u.ü.vo Jtegu.lamentMii uta o. 90 (1wve11ta.) MM , a c.onta.Jt da data da pu.bUc.acii 1.>u.a Tl.tbf..i.c.a.cão. W. 6Q - E.t.ta. Lei entlt.a.lt.ii em vigolt na da.ta. de
+Estabelece gratuidade às pessoas portadoras de deficiências nos transportes inter municipais e dá outras providências.
 
-V' 1'
+O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA DO ESTADO DA PARAIBA, faz saber que a Assembléia Legislativa aprovou e eu, fulcrado nos Parágrafos 3º e 79, da Constituição Estadual, promulgo a seguinte Lei:
 
-C1ta. do da Paraíba A ssernbléia Legisaativa ,. ;> { f' j.? C .aJa de Lpilácio · i>JJoa
+**Art. 1º** - Fica estabelecida a gratuidade nos transportes coletivos públicos intermunicipais, para as pessoas portadoras de deficiências, em conformidade com o disposto no Art. 252, parágrafo 19, inciso VIII, da constituição Estadual.
 
-Paço da. Ã66emblê.ú.t Lt!J.ú.la.t.i.va. do E.\-trufo da. PtJJULLba., em João Peuoa., 27 de. Jul.ho de 1995.
+**Art. 2º** - A Fundação Centro Integrado de Apoio de Deficiência - FUNAD, ou uma outra que venha substituí-la, fará um cadastro de todas as pessoas portadoras de deficiência que queiram obter o direito fixado por esta Lei.
+
+Parágrafo Único - A FUNAD expedirá uma carteira ao beneficia do para que ele possa usufruir do direito à gratuidade nos transportes coletivos públicos intermunicipais.
+
+**Art. 3º** - As empresas de transportes coletivos intermunici - pais, reservarão suas poltronas, em cada ônibus, ao longo de todo o seu percurso, visando atender o beneficiado gerado por esta Lei.
+
+**Art. 4º** - O Poder Executivo, no âmbito de suas atribuições, penalizară as empresas de transportes públicos intermunicipais que não cumprirem com o que determina esta Lei.
+
+**Art. 5º** - 0 Poder Executivo regulamentará esta Lei dentro de 90 (noventa) dias, a contar da data da publicação.
+
+**Art. 6º** - Esta Lei entrară em vigor na data de sua Publicação.
+
+Estado da Paraiba Assembléia Legisiativa Casa de Epitácio Pessoa
+
+**Art. 7º** - Revogam-se as disposições em contrário.
+
+Paço da Assembléia Legislativa do Estado da Paraíba, em João Pessoa, 27 de Julho de 1995.

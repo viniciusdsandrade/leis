@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 9.073, de 09 de abril de 2010
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 Certifico, para os devido1, fins, que esH.~ .DlIl)lic~d" no DOE, neste Dala
 
 . ' E.xecutiva de Registro de Atos e l N1slaçh)(l di'! C~sa eM! de Governado'

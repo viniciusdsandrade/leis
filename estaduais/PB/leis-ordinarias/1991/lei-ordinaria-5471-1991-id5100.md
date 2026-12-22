@@ -13,38 +13,40 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.471, de 04 de outubro de 1991
 
-GOVÊ RNO DA PARAIBA
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI N. 0 5.471 , de 04 de outub ro de 1991
+LEI N.° 5.471 , de 04 de outubro de 1991
 
-Dispõe sobre os vencim entos dos Membr os do Minis tério Públic o Estad ual e dá outras provid ências .
+Dispõe sobre os vencimentos dos Membros do Ministério Público Estadual e dá outras providências.
 
-O GOVE RNAD OR DO ESTAD O DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
+O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 19** - O vencim ento básico mensa l dos Procu radore s de Justiç a é fixado em Cr$ 675.00 0,00 (seisc entos e seten ta e cinco mil cruze iros), mantid a para as entrân cias inferi ores a difere nça de dez por cento (10%) de uma para outra .
+**Art. 1º** - O vencimento básico mensal dos Procuradores de Justiça é fixado em CI$ 675.000,00 (seiscentos e setenta e cinco mil cruzeiros), mantida para as entrâncias inferiores a diferença de dez por cento (108) de uma para outra.
 
-**Art. 29** - A verba de repres entaçã o e os adicio nais por tempo de serviç o dos membr os do Minis tério Públic o corres ponde m ao estabe lecido nos arts. 29 e 39, da Lei n9 5.195 , de 10 de novem bro de 1989.
+**Art. 2º** - A verba de representação e os adicionais por tempo de serviço dos membros do Ministério Público correspondem ao estabelecido nos arts. 29 e 39, da Lei no 5.195, de 10 de novembro de 1989.
 
-**Art. 39** - Aplic a-se aos prove ntos da inativ idade e aos valore s das penso es o dispo sto no art. 19, desta Lei.
+**Art. 3º** - Aplica-se aos proventos da inatividade e aos valores das pensões o disposto no art. 19, desta Lei.
 
-**Art. 49** - A quota de auxíli o-fam ília fica reajus tada em cem por cento (100% ).
+**Art. 4º** - A quota de auxílio-família fica reajustada em cem por cento (1008).
 
-**Art. 59** - Os reaju stes estabe lecido s nesta Lei serão efetiv ados parcel adame nte, pagan do-se cinqu enta por cento (50%)e m outubro , vinte e cinco por cento (25%) em novem bro, e vinte cento (25%) em dezem bro do corren te exerc ício.
+**Art. 5º** - Os reajustes estabelecidos nesta Lei serão efetivados parceladamente, pagando-se cinquenta por cento (508) em outubro, vinte e cinco por cento (258) em novembro, e vinte e cinco por cento (258) em dezembro do corrente exercício.
 
-CAE/n vs
+CAE/nvs
 
-~ rnr-,
+CIAL
 
-f"i\_:-· r
-
--r.\_"' Cl~ /r:l l :.\:.;e::, ~.l~ADOR
+2= 05 1/097 :A2INS. PINADOR
 
 -2-
 
-**Art. 69** - As despesas decorrent es da aplicação desta
+**Art. 6º** - As despesas decorrentes da aplicação desta
 
-Lei correrao à conta das dotações próprias consignad as no orçamento do Ministério Público, ficando o Poder Executivo autorizado a abrir, no corrente exercício financeiro , os créditos suplement ares que se fizerem necessári os.
+Lei correrão à conta das dotações próprias consignadas no orçamento do Ministério Público, ficando o Poder Executivo autorizado a abrir, no corrente exercício financeiro, os créditos suplementares que se fizerem necessários.
 
-**Art. 79** - Esta Lei entrará em vigor na data de sua p~ blicação, revogadas as disposiçõ es em contrário .
+**Art. 7º** - Esta Lei entrará em vigor na data de sua pu blicação, revogadas as disposições em contrário.
 
-PALÁCIO DO GOVERNO DO ESTADO DA PARA!BA, em João Pessoa, 04 de outubro de 1991; 1039 da Proclamaç ão da República .
+PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 04 de outubro de 1991; 1038 da Proclamação da República.
+
+RONALDO CUNHA LIMA
+
+GOVERNADOR

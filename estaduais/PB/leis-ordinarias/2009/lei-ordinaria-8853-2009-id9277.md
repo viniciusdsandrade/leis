@@ -13,22 +13,28 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.853, de 25 de junho de 2009
 
-Certifico, lJara os devidos fins, Que esta
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI foi publicada no DOE, neste Data h, I c f /c '( (6 j'h ,\ ;IM :"'1. '" ':;"" ~ Gf!rl!nCI;) Executiva de Registro de Atos e l ,'n,!;lação da Casa Civil do Governador
+Certifico, para os devidos fins, que esta
 
-LEI N° 8.853 • DE 25 DE JUNHO DE 2009 AUTORIA: DEI'UTADA FLORA I>INIZ
+LEI foi publicada no DOE, neste Data
 
-Denomina de Professora Iracema Marques de Lima, a F,scola Estadual de Ensino Infantil e Fundamental, localizada no Município de Princesa Isabel, no bairro do Cruzeiro, neste Estado.
+Gerência Executiva de Registro de Atos e Legislação da Casa Civil do Governador
 
-O GOVERNADOR DO ESTADO DA PARAíBA:
+LEI N° 8.853 , DE 25 DE JUNHO DE 2009
 
-1'"1'0 sa ber que o Poder Legislativo decreta e eu sanciono a seguinle I.ei :
+AUTORIA: DEPUTADA FLORA DINIZ
 
-Ar!. I" Fica denominada de Professora Iracema Marques de Lima a Escola Estadual de Ensi no Infantil c Fundamental, no Município de Princesa Isanel , 110 nairro do Cru zeiro, neste Estado.
+Denomina de Professora Iracema Marques de Lima, a Escola Estadual de Ensino Infantil e Fundamental, localizada no Município de Princesa Isabel, no bairro do Cruzeiro, neste Estado.
 
-Arl. 2" ESla I.ei entra em vigor na data de sua publicação.
+O GOVERNADOR DO ESTADO DA PARAÍBA:
 
-('ALÁCIO DO ' GOVERNO DO ESTADO DA PARAíBA . em João Pessoa, 25 de junho , de 2009; 121 0 da Proclamação da Rcpúhlica.
+Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-JOSa~/II/I/I/ O Gov rnador
+**Art. 1°** Fica denominada de Professora Iracema Marques de Lima a Escola Estadual de Ensino Infantil e Fundamental, no Município de Princesa Isabel, no bairro do Cruzeiro, neste Estado.
+
+**Art. 2°** Esta Lei entra em vigor na data de sua publicação.
+
+PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 25 de junho , de 2009; 121º da Proclamação da República.
+
+Governador

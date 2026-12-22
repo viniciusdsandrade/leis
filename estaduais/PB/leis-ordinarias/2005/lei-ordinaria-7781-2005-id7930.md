@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 7.781, de 07 de julho de 2005
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 1i PUBLICADO NO DIÁRro OFICIAL NESTA DATA ·EM,rfX 1 o:} I 0 ) • , GABiNfflrNII no GOVERNADÕR ESTADO DA PARAmA ~
 
 LEI N- 1. 781 , DE 07 DE JULHO DE 2005

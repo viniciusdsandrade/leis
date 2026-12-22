@@ -13,36 +13,31 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.151, de 22 de junho de 1989
 
-~·-
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-ª '
+GOVÊRNO DA PARAIBA
 
-. GOV ÊRN O DA PARAIBA
+| LEI N.º 5.151 | , de 22 | de | junho | de 1989 |
+|---|---|---|---|---|
+|  |  |  |  | Reconhece de Utilidade Pública |
+|  |  |  |  | Clube dos Engenheiros de Campina Grande, |
 
-LEI N. 0 5.15 1 , de 22 de junh o de 1989
+e dá outras providências.
 
-Reco nhec e de Util idad e Púb lica o
+O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-Club e dos Eng enhe iros de Cam pina Gran de, e dá outr as prov idên cias .
+**Art. 1º** - Fica reconhecido de Utilidade Pública o Clube dos Engenheiros de Campina Grande, com sede em Campina Grande, Estado da Paraíba.
 
-: O GOV ERN ADO R DO ESTA DO DA PAR AÍBA eu Faço saber que o Pode r Legislativo decreta e sanci ono a seguinte Lei: Púb lica o Club e
+**Art. 2º** - Esta Lei entra em vigor na data de sua publicação.
 
-**Art. 19** - Fica reco nhec ido de Util idad e sede em Cam pina Gran de, Esta do dos Eng enhe iros de Cam pina Gran de, com da Para íba. de sua pub li-
+**Art. 3º** - Revogam-se as disposições em contrário. PALACIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 22 de junho de 1989; 1018 da Proclamação da República.
 
-**Art. 29** - Esta Lei entr a em vigo r na data caça o. con trár io.
+TARCÍSIO DE MIRANDA BURIT GOVERNADOR
 
-**Art. 39** - Revo gam -se as disp osiç ões em , em João Pes- PALÃCIO DO GOVERNO DO ESTADO DA PARAÍBA da Rep úbli ca. soa, 22 de junh o de 1989 ; 1019 da Proc lama ção
+WALDYR LIRA DOS SANTOS LIMA Secretário da Justiça
 
-s ~fr<...--J~ TARCÍSIO DE MIRANDA BURITY GOVERNADOR
+HERETK MIGUEL DE MORAIS"' - Secretário Chefe do Gabinete Civil,
 
-WALDYR LIRA DOS SANTOS LIMA Sec retá rio da Jus tiça
+nvs PUBLICALO NO D. Vii i
 
-.4\_ i "'~'MIGU~. XLJ~ .. , EÉ DE MÓRAIS J
-
-~)V\ZUREIK Sec retá rio Che fe do Gab inet e Civ il, em exe rcíc io
-
-nvs
-
---IV--IU--Cl-- -- -- -· -- -- \L Ô NO ;:. u ... ... : -·
-
-DE.)TJ\ D.'\TA • o2 3/ ot 5 ; 19 VERNADOR -- -- ·- -· -- -- -- -. .. C'.,\"1\N1'.Tl!. CIVIL DO GO
+DESTA DATA 123106/ 198,9 8:.IJINTTE CIVIL DO GOVERNADOR

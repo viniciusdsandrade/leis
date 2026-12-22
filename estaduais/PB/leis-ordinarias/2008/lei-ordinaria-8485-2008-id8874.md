@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.485, de 09 de janeiro de 2008
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 LEIN" 8.485 ,DE 09 DE JANEIRO DE2008
 
 Estima a Receita e fixa a Despesa do Estado para o Exercício Financeiro de 2008 e dá ontras providências.

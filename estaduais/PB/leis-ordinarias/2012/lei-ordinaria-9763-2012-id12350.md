@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 9.763, de 08 de junho de 2012
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 Certifico, para os devidos fins, que e~ta
 
 LEI foi publicno<t nç: 1)0::: , N~st't,> .Q..9.·J\_pk . :~j!?I.'J.. G ê j -\<'].0.. \_\_~s;..:1.'?S\_ , ;;.f2( \_\_ .\_ ar nela E xeCi; ;ilfii d!":! HI?ilis.~;i.lIJ d 1\10 $ li! Leglslaç:!:o da Casa Civil do GoV l:l rnaO Of

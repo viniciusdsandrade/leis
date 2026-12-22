@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.902, de 29 de abril de 1994
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 li GOVERNO DA PARAÍBA
 
 LEI N. 0 5. 902 , de 29 de abril de 19 94
@@ -27,22 +29,26 @@ Parágrafo Único - Os limites do Município de São Domingos de Pombal são os 
 
 I- Ao Norte: começando pela Fazenda Cajazeira s, des - cendo pela BR-230 e indo até o sítio Riachão.
 
-II - Ao Sul: com o Distrito de várzea Comprida, e as propriedad es Cajazeira s, Maitá e Figueiras .
+II - Ao Sul: com o Distrito de várzea Comprida, e as propriedades Cajazeiras, Maitá e Figueiras.
 
-III - A Leste: começando pelo sítio Riacho, prolongan do- se até os sítios Estreito e Jurema.
+III - A Leste: começando pelo sítio Riacho, prolongan dose até os sítios Estreito e Jurema.
 
-IV - A Oeste: limita-se com o Município de sousa, partindo da propriedad e Cajazeira s e prolongan do-se até os limites do Distrito de Várzea Comprida.
+IV - A Oeste: limita-se com o Município de sousa, partindo da propriedade Cajazeiras e prolongando-se até os limites do Distrito de Várzea Comprida.
 
-'·, 0 5 ' o5
+'·, 05' o5
 
-são Do min gos de Ar t. 22 - O Mu nic Ípi o de ma rca de Pom bal . Pom bal fic a int egr ado à Co
+são Domingos de Art. 22 - O MunicÍpio de marca de Pombal. Pombal fica integrado à Co
 
-Mu nic ípi o da r-s e-á Ar t. 32 - A ins tal açã o do to e Ve rea - se do Pr efe ito , Vi ce- Pre fei em 12 de Jan eir o, com a pos mu ni- ele ito s em ple ito dir eto e sim ult âne o com os dem ais do res , cíp ios do Pa is.
+Município dar-se-á
 
-vig or na da ta de Ar t. 42 - Es ta Le i en tra em sua pu bli caç ão.
+**Art. 32** - A instalação do to e Verea-se do Prefeito, Vice-Prefei em 12 de Jan eir o, com a pos mu nieleitos em pleito direto e simultâneo com os demais dores, cípios do Pais.
 
-siç ões em co ntr á- Ar t. 52 Rev oga m-s e as Di spo rio .
+vigor na data de Art. 42 - Esta Lei entra em sua publicação.
 
-DA PARAIBA, em Joã o PALÁCIO DO GOVERNO DO ESTADO da Re pÚ bli - 199 4; 105 2 da Pro cla ma ção Pes soa , em 29 de ab ril de ca.
+sições em contrá-
+
+**Art. 52** Revogam-se as Dispo rio .
+
+DA PARAIBA, em Joã o PALÁCIO DO GOVERNO DO ESTADO da RepÚbli- 1994; 1052 da Proclamação Pessoa, em 29 de abril de ca.
 
 Q..:"'-- CÍCERO GOVERNADOR

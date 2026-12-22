@@ -13,24 +13,26 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 7.735, de 18 de maio de 2005
 
-t'\JSUCAOO NO D!AAIO OFIL'!At NESTA DATA Em,\_lS\_t Q5;\_ I rj') . "'..ABlNETE Ctvll 00 GOVERNADO~
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
+
+MUBLICADO NO DIARIO OFICIAL NESTA DATA Em,. 19 / 05/05 SABINETE CIVIL DO GOVERNADOF
 
 ESTADO DA PARAÍBA
 
-LEINº 7.735 ' DE 18 DE MAIO DE2005
+LEIN® 7.735 ,DE 18 DE MAIO DE 2005
 
-Concede Tltnlo de Cidadania Paraibana ao Professor - Dontor Panlo Barros Carvalho e dá outras providências.
+Concede Título de Cidadania Paraibana ao Professor - Doutor Paulo Barros Carvalho e dá outras providências.
 
 O GOVERNADOR DO ESTADO DA PARAÍBA:
 
 Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 1°** Fica concedido o Titulo de Cidadania Paraibana ao Professor - Doutor Paulo Barros Carvalho.
+**Art. 1°** Fica concedido o Título de Cidadania Paraibana ao Professor - Doutor Paulo Barros Carvalho.
 
 **Art. 2°** Esta Lei entrará em vigor na data de sua publicação.
 
 **Art. 3°** Revogam-se as disposições em contrário.
 
-PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA,emJoãoPessoa, 18 de maio de 2005; 117° da Proclamação da República.
+PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 18 de de 2005; 117° da Proclamação da República.
 
-.·~ J / ! ) 1 ( J ' · . . . .~CASS~~é'u~i\ 1::DIA Governador
+CÁSSIO CUNHA LIMA Governador

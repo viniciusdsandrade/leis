@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 6.571, de 18 de dezembro de 1997
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 F.STAOO DA PARAÍBA ASSEMBl.ÉIA l.EGISLATIVA ( 'a\_,,\_1 c.le l·~jJifcÍCh) l'..:..-..,,hl
 
 l.F.T N. º 6.571, c1e 18 ele clezemhro ele 1997.

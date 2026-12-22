@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.887, de 02 de setembro de 2009
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 g:;;/~\<·ri.\_' U':l f,)i :lli;)J::·;.,fa no L'(,~ ~·,.,'J.' Jz r. • ·
 
 ~ Q L .i~ ..... 'i. '123. ESTADODAPARAIBA .... k;:>.··,,;,\_\_.J:....:.." ASSEMBLÉIA LEGISLATIVA ~-,,,,,:,, \_\_ ,,,,\_ •h-r:lr\ ':-.<•.'c r: .-,,\_ ''·-~'-~---" Casa de Epitácio Pessoa I ' ; -,1;, ,-·; " ' i •r Ó-•,;, ,;,

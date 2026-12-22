@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.742, de 01 de abril de 2009
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 GC'r~11C!t: [:,;.. .::'.rÚ·Y·~ ( I .~· Rt~glf. trc. d:~ .t..I ..'~; -;. 'd~. 1. ·l..ilS.!;)(.;~C· d:-: C:..~;;) :..:tvH .:!u G0Vl;P ..:1]" I.
 
 '~i'.;..c::~- ,- .. . '4"- ;I

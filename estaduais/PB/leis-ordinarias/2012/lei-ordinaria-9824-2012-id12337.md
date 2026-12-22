@@ -13,32 +13,34 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 9.824, de 06 de julho de 2012
 
-:1Ii:,
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI NU !)'fl2~ • .~ 0
+Cerfifico, para es devidos fins, que eca
 
-ESTADO DA PARAíBA
+LEi foi publicada en re 08 : 07 2012 Nosta ? Veja dúcia 5cá Seroner ci Logista, Da
 
-,DE
+ESTADO DA PARAIBA
 
-\Ir, DE \..q;l~ : .. :·,
+LEI N° 9.824 , DE, 06 DE JULHO DE 2012
 
-JlIl.110 .' :;" ' . . . :, ... ', '
+AUTORIA: DEPUTADO TRÓCOLLI JÚNIOR
 
-DE 2012 \
+Estadualiza e denomina a Rodovia que liga o Distrito de Renascença no Município de Sapé à PB-041, neste Estado.
 
-AUTORIA: DEPUTADO TRÓCOLLI JtJNIOR
+O GOVERNADOR DO ESTADO DA PARAÍBA:
 
-Estadualiza c uCJlomina a Rouovia quc liga o Distrito dc Rcnascença no Mun icípio elc Sapé à PB-041, neste Estado o
+Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-o GOVERNADOR DO ESTADO DA PAI~Aí13A: Faço saber quc o Poucr Legislativo decloeta e cu sanciono a seguinte Lei:
+**Art. 1°** Fica estadualizada a Rodovia que liga o Distrito de Renascença no Município de Sapé à PB-041.
 
-Art. I" Fica cstadualizuda D Rodovin que li ga () Dislrito de Renascença no Município de Sapé ,\ PB-041.
+**Art. 2º** Denomina de José Guabiraba de Carvalho a Rodovia que liga o Distrito de Renascença à PB-041, no Município de Sapé.
 
-Ar-!o 2" Denomina de José Guabiraba de Carvalho a Rodovia que li ga o Distrilo de Ren;l scençn à P8-()41, 11 0 Mun icípio de Sapé.
+**Art. 3°** Esta Lei entra em vigor na data de sua publicação.
 
-Ar1. 3" Esta Lei emra em vigor na uata de sua publ icação.
+PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 06 de julho , de 2012; 124° da Proclamação da República.
 
-PALAclO DO GOVEHNO DO ESTADO DA PARAíBA, em João Pessoa, 06 de .inl ho , de 2012; 124" da
+12
 
-Proclamação da Re J1 lID)a. ~ .; I) j ( L (P~. (c~~/l RICARDO VIEIRA COUTINHO Governado r
+RICARDO VIEIRA COUTINHO
+
+Governador

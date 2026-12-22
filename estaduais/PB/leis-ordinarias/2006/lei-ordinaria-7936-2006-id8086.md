@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 7.936, de 04 de janeiro de 2006
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 PUBLICADO NO OIÃRIO Ofl~IAL
 
 \* NESTA OAlA ..... D..' t:" I a}\_...../ ..12.6- Em .... -·~···:·1 ··do Governador ESTADO DA PARAÍBA Casa C1v1

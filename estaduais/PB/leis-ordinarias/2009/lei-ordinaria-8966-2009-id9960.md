@@ -13,18 +13,28 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.966, de 30 de outubro de 2009
 
-LEI !n' n~!t)!i'~~j:',\ !-K~ iJO~:: rlf',:-, r"~ 11.' Ij' i C'J.'. . \_.......-, ..1... .....!.. . "··,·t·~,,,~·· - \_, ..--...L.:.;.:~~~.;,..;,.':",\_',.,.l-(~::~- .~'" .:....'\_... \_- c."r(~·1l::,. ~~."i'Jc.'.'t ,!.~C~:; "f:i:'·s':'·- ~r~,\ '.' 'r."~:,lr.j,-, (" ':' ':;,; ',"',,'1 < I,' '.~-" '."fI',
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI N" 8 • 9óó DE 30 DE OU'['UURO IlE 2()()9. AUTORIA: DEPUTA no ARNALDO MONTEIRO
+delineo para os 106r." LEl foi publicada no DOt nean
 
-Reconhece de Umidade Pública a Associação de »ais e Amigos dos t<:xccpcionais de Aroeiras - APAE. localizada no l\tlunicípio de Aroeiras, neste Estado.
+Cerdade Exacuta da repsir de A 1050con Cos Colegend
 
-o GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta ~~ 1..'1I
+LEI N° 8,966 DE 30 DE OUTUBRO DE 2009.
 
-~all(ioll{) a s\:guinll' Lei:
+AUTORIA: DEPUTADO ARNALDO MONTEIRO
 
-Art. ]" Fica reconhecida de lltilidadc Pública a Associação de Pais c Amigos dos Excepcionais de Aroeiras - APAI<:. localizada no Munidpi0 de Aroeiras. neste Estado.
+Reconhece de Utilidade Pública a Associação de Pais e Amigos dos Excepcionais de Arociras - APAE. localizada no Município de Aroeiras, neste Estado.
 
-**Art. 2°** Esta Lei entra em vlgnr na (1<I1a de sua
+O GOVERNADOR DO ESTADO DA PARAÍBA:
 
-PALÁCIO DO GOVERNO DO ESTADO IlA IJARAÍBA, t:1ll João Pessoa,.10 de outubro de 20(ll),' 121" da PnK'lama<.,'àl) da República.
+Faço saber que o Poder Legislativo decreta sanciono a seguinte Lei:
+
+**Art. 1º** Fica reconhecida de Utilidade Pública a Associação de Pais e Amigos dos Excepcionais de Arociras - APAE. localizada no Município de Arveiras, neste Estado.
+
+**Art. 2º** Esta Lei entra em vigor na data de sua publicação.
+
+PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA. em João Pessoa. 30 de outubro de 2009: 121" da Proclamação da República.
+
+JOSÉ TARGINO MARANHÃO
+
+Governador

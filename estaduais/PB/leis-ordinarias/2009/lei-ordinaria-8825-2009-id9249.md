@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.825, de 12 de junho de 2009
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 Certifico pzm3 os de'Jidc:- nn~:. ·:uc >?.SlS LEl to; puhli~~;d;\ no oo::. no:: itl Ca~é: \_f !i / <~-~-q-<1... , ~ S3,.,\_ \_ \_\_ -~~..a~ Q\...~ r
 
 t;::r;• ncl~: f? ,.\_,::-:::•Jiiva r.~t: • '•"'•\_ .~ l (l clr. Alüs e 1,-o•s·nÇ::i::.• ó'J Ca::>ZJ Ct·.:.i ci"• ,\_~o·:omedor

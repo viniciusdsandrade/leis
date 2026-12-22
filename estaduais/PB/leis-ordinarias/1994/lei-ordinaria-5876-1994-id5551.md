@@ -13,22 +13,22 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.876, de 22 de abril de 1994
 
-li GOVERNO DA PARAÍBA
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI N. 0 5.876 , de 22 de abril de 19 94 Reconh ece de Utilida de Públic a a Associ ação Educat iva de Desenv olvi- mento Rural - ASEDER -, com sede e foro no Munici pio de Pombal , neste Estado , e dá outras provid ências .
+LEI N.° 5.876 , de 22 de abril de 19 94 Reconhece de Utilidade Pública a Associação Educativa de Desenvolvimento Rural - ASEDER -, com sede e foro no Município de Pombal, neste Estado, e dá outras providências.
 
-O GOVEHNADOR DO ESTADO DA PARA1BA: Faço saber que o Poder Legislativo decreta e eu sancion o a seguinte Lei:
+O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 19** - Fica reconh ecida de Utilida de Públic a a Associ ação Educat iva de Desenv olvimen to Rural - ASEDER - com sede e fôro na cidade de Pombal , neste Estado .
+**Art. 1º** - Fica reconhecida de Utilidade Pública Associação Educativa de Desenvolvimento Rural - ASEDER - com sede e fôro na cidade de Pombal, neste Estado.
 
-**Art. 29** - Esta Lei entra em vigor na data de sua p~ blicaçã o.
+**Art. 2º** - Esta Lei entra em vigor na data de sua pu blicação.
 
-**Art. 39** - Revoga m-se as dispos ições em contrá rio. PALÃCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa , 22 de abril de 1994; 1069 da Proclam ação da Repúbl ica.
+**Art. 3º** - Revogam-se as disposições em contrário. PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 22 de abril de 1994; 1068 da Proclamação da República.
 
-'2..•:..cc;.- ctcERO DE Govern ador
+CICERO DE LUCENA FILHO Governador
 
-AFRANIO ATAIDE BEZERRA CAVALCANTI Secret ário da Justiç a, Cidada nia e Meio Ambien te
+AFRANIO ATAIDE BEZERRA CAVALCANTI Secretário da Justiça, Cidadania e Meio Ambiente RALCALO NO D. OFICIAL
 
-llUM\_:c ~;- ".) PO D. OFICIAL
+23 : 1994
 
-' ' $\_ ,.
+BADO

@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 9.334, de 25 de janeiro de 2011
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 ESTADO DA PARAIBA ASSEMBLÉIA LEGISLATIVA Cosa de Epltddo Pessoa
 
 LEI N° 9.334, DE 25 DE JANEffiO DE 2011 AUTÓRIA: PODER EXECUTIVO

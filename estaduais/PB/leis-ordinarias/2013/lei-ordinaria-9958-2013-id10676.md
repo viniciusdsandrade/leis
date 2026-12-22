@@ -13,28 +13,54 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 9.958, de 21 de janeiro de 2013
 
-ESTADO DA PARAIBA ASSEMBLéiA LEGISlATIVA Ca.a ·ja EpHIIdo P8050.
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI N° 9.958, DE 21 DE JANF.IRO DE 2013. AUTORIA: DEPUTADO HERVAZlO BEZERRA
+Certifico, para es deslios fins, que esta - El fol publicada no D DE. 1n92Da Ba19112013
 
-Institai DO âmbito dos hospitais da rede públicu de saúde do Estado, o Programa de Cirurgia Plástica Reconstrutiva da Mama.
+corincia Exocativa de Regisiro de Atos u Legislação de Guse Civil do tavernador.
 
-o PRESIDENTE DA ASSEMBLEIA LEGISLATIVA DO ESTADO DA PARAÍBA Faz saber que a Assembleia Legislativa decreta, e eu, em razão da sanção tácita, nos termos do § 3° c/c o § 7" do BIt. 65, da Constituição Estadual, Promulgo a seguinte I ci:
+ESTADO DA PARAÍBA
 
-Art. l° Fica instituído. no ftmbito dos hospitais da rede pública de saúde do Estado, o Programa de Cirurgia Plástica Reconstrutiva da Mama, destinado às mulheres que sofreram mutilação parcial ou total da mama, decorrente da utilizaçãO' de técnicas aplicadas no tratamento do câncer de mama.
+Casa-la Epitáclo Pessoa
 
-**Art. 1°** Caberá ao Poder Executivo. mediante a regulamentação desta Lei, implantar o Programa de Cirurgia Plástica Reconstrutiva da Mama, em todas as suas etapas c especificações cientificas e ainda:
+LEI N° 9.958, DE 21 DE JANFIRO DE 2013.
 
-I - definir o envolvimento de cada uma das unidades de saúde envolvidas no tratamento do câncer de mama; n - estabelecer que hospitais da rede pública estadual de saúde estão optos a acolher o programa; DI - estabelecer O~ critérios e procedimentos relativos à inscrição da mulher interessada .' ao prazo para o seu atendimento;
+AUTORIA: DEPUTADO HERVAZIO BEZERRA
 
-IV - consignar a possibilidade de escolha, pela mulher mastectomizada, da melhor técnica aplicada no seu caso, segundo orientação médica;
+Institui no âmbito dos hospitais da rede pública de saúde do Estado, o Programa de Cirurgia Reconstrutiva da Mama.
 
-v - deU:rmiDar que 1Ddos os bospitais que tàçam a "!!IIS!ectomia ofereçam o serviço de cilwgia pl6stjcp recoostruIiva da mama
+O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA DO ESTADO DA PARAÍBA
 
-Art. 3" Poderá O Pocb Executivo, mtdianlC c:onvemo com entidades públicas OU privadas de eosiDo superior, no ambilo da Medicina, Enfennagem, c;em:jas Biomédicas e Psicologia, bem como 0UInIs entidades e hospiIais públicos ou privdJs, criar o CeoIro de Estudos para o Aperfi:içoameDIo de Témiras Ciáligicas AplirwIas • Rfnustiauiçllo Mamaria. viSllnclp ao apafeiçcwp. !ih. das f6caicas ciringicas ellÍslniles. bem como à dMdp~ dos n:suIIados cient«icos e )ritK:os aJra·.......os pelo programa.
+Faz saber que a Assembleia Legislativa decreta, e eu, em razão da sanção tácita, nos termos do § 3º c/c o § 7° do art. 65, da Constituição Estadual, Promulgo a seguinte I ei:
 
-Art. ~ O Poder Executivo regulano".' esta Lei DO pI8ZO de 60 (sessenta) dias "'''''...,1& da dais de sua pabIicaçIo.
+**Art. 1°** Fica instituido, no âmbito dos hospitais da rede pública de saúde do Estado, o Programa de Cirurgia Plástica Reconstrutiva da Mama, destinado às mulheres que sofreram mutilação parcial ou total da mama, decorrente da utilização de técnicas aplicadas no tratamento do câncer de mama.
 
-Art. ~ As destA I: dewlieadtS da execuçlo desta Lei conealo à conta de doII1(lIIes Ulçao'W'JIb\rjas pr6pJias, supleno".fas se '"'" alio.
+desta Lei, implantar o Programa de Cirurgia Plástica Reconstrutiva da Art. 2° Caberá ao Poder Executivo, mediante a erro da de Cintigia Pediante a regulamenta do Mama, em todas as suas etapas e especificações cientificas e ainda:
 
-Art. 6" ESta Lei enInl em vigor na data de sua public:açlo.
+1 - definir o envolvimento de cada uma das unidades de saúde envolvidas no tratamento do câncer de mama;
+
+II - estabelecer que hospitais da rede pública estadual de saúde estão aptos a acolher o programa:
+
+III - estabelecer os critérios e procedimentos inscrição da mulher interessada e ao prazo para o seu atendimento;
+
+IV - consignar a possibilidade de escolha, pela mulher
+
+orientação médica;
+
+V - determinar que todos os hospitais que façam a mastectomia ofereçam o serviço de cirurgia plástica reconstrutiva da mama.
+
+urt. 3º Poderá o Poder Executivo, mediante convênio cor entidades públicas ou privadas de ensino superior, no âmbito da Medicina Enfermagem, Ciências Biomédicas e Psicologia, bem como outras entidades e hospitais públicos ou privados, criar o Centro de Estudos para o Aperfeiçoamento de Técnicas Cirúrgicas Aplicadas à Reconstituição
+
+Mamaria, visando ao aperfeiçoamento das técnicas cirigicas existentes pelo programa.
+
+**Art. 4°** O Poder Executivo regulamentará esta Lei no prazo de 60 (sessenta) dias contatos da data de sua publicação.
+
+**Art. 5°** As despesas decorrentes da execução desta Lei correr i conta de dotações orçamentarias próprias, suplementadas se necessarc
+
+**Art. 6°** Esta Lei entra em vigor na data de sua publicação.
+
+Paço da Assepaipléia Legislativa do Estado da Parafba, "Cas e Epitácio Pessoa', João Pessoa, 21 de janeiro de 201:
+
+SENDO MARCELO
+
+Presidente

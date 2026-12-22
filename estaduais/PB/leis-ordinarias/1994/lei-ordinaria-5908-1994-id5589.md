@@ -13,40 +13,44 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.908, de 29 de abril de 1994
 
-GOVERNO DA I'i\ RA1BA
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI N,o 5.908 , de 29 de abril de 1')g4
+LEI N.° 5.908 , de 29 de abril de 1994
 
-CRIA o MUNICíPIO DE SANTA IN~S E DETERMINA OUTRAS PROVIDÊNCIAS.
+CRIA O MUNICÍPIO DE SANTA INÊS E DETERMINA OUTRAS PROVIDÊNCIAS.
 
-O GOVEl{NADOR DO ESTADO DA PAEiAIBA: Fn~'osa ber que o Poder Legislativo clec reta e eu sa nciono H s<'guinte Lei:
+O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-Art. l' - Fica c ri ado o Municipio de Santa Inês desmembrado do Municipio de Conceiç~o , tendo por sede o povoado de igual nome,elevado à catego ria de c id a de.
+**Art. 1º** - Fica criado o Município de Santa Inês desmembrado do Município de Conceição, tendo por sede o povoado de igual nome, elevado à categoria de cidade.
 
-Par~grafo Único - Os limi tcs do Municlpio de Santa Inês sao os seguintes :
+Parágrafo Único - Os limites do Município de
 
-I - Ao Norte :pelos limites in t ermunici p a is de Conce~ - partindo do Riacho do Poço Redondo, nos limi tes com o Esta- Çao, do do Cear~ , segue pelo referido Riacho até o ponto que fica en tre as propriedades Serra da Lagoa, e Poço Redondo, Oiticica e Saco Novo - Tamandu~ e Guariba - Umbuzeiro e Santa Inês de Bai - XO, cruz a o riacho de Santa Inês e prossegue até o ponto que fica entre as propriedades Salsinho e Can e s Cibaúb a e Pol drinho até o Riacho Cabeças, nos .limites com Santana de Mangueira.
+Santa Inês são os seguintes:
 
-11 - Ao Leste com o Municipio de Santana de Mangueira, pelo Riac ho Cabeças a montanha, até s u as nascentes, na Serra Pintada, n os li mi tes com o Estado de Pernambuco.
+- Ao Norte : pelos limites intermunicipais de Concei ção, partindo do Riacho do Poço Redondo, nos limites com o Estado do ceará, segue pelo referido Riacho até o ponto que fica en tre as propriedades Serra da Lagoa, e Poço Redondo, Oiticica Saco Novo - Tamanduá e Guariba - Umbuzeiro e Santa Inês de Bai - xo, cruza o riacho de Santa Inês e prossegue até o ponto que fica entre as propriedades Salsinho e Canes Cibaúba e Poldrinho até o Riacho Cabeças, nos limites com Santana de Mangueira.
 
-111 - Ao Sul : com os limites do Estado de Pernambuco, pela c umeada da Serra Pintada até o marco lO, situado no div iso r
+- Ao Leste : com o Município de Santana de Mangueira, pelo Riacho Cabeças à montanha, até suas nascentes, na Serra Pintada, nos limites com o Estado de Pernambuco.
 
-de aguas dos Rios Jaguaribe (ou Salgado l, no Ceará e Piancó, na Paraiba, ponto de trijunção dos Estados de Pernambuco, Ceará c pa ralba.
+III - Ao Sul : com os limites do Estado de Pernambuco, pela cumeada da Serra Pintada até o marco 10, situado no divisor
 
-IV - A Oeste com o Estado do ceará, partindo do marco 10, situado no divisor das aguas dos Rios Jaguaribe e Piancó, div! sa que passa dai e m diante a ter o nome de Serra da Arara, até en contro do Riacho Poço Redondo, nos limites intermunicipais de Con ceição.
+affl de águas dos Rios Jaguaribe (ou Salgado ), no Ceará e Piancó, na Paraiba, ponto de trijunção dos Estados de Pernambuco, Ceará e Pa raíba.
 
-Art. 2' - O Município de Santa Inês fica integrado a Comarca de Conceição.
+IV - A Oeste : com o Estado do Ceara, partindo do marco 10, situado no divisor das águas dos Rios Jaguaribe e Piancó, div1 sa que passa daí em diante a ter o nome de Serra da Arara, até en contro do Riacho Poço Redondo, nos limites intermunicipais de Con ceição.
 
-Art. 3' - A instalação do Munlclpio dar-se-á em l' de Janeiro, com a posse do Prefeito,Vice-Prefeito e Vereadores, eleitos em pleito direto e simultâneo com os demais muni- c.Ípi os do Pais.
+**Art. 2º** - O Município de Santa Inês fica integrado à Comarca de Conceição.
 
-Art. 4' - Esta Lei entra em vigor na data de sua publicação.
+**Art. 3º** - A instalação do Município dar-se-á em 19 de Janeiro, com a posse do Prefeito, Vice-Prefeito e Ve readores, eleitos em pleito direto e simultâneo com os demais municípios do País.
 
-Art. 5' Revogam-se as Disposições em contrário.
+**Art. 4º** - Esta Lei entra em vigor na data de sua publicação.
 
-PAI.ÁCIO DO GOVERNO DO ESTADO DA PARAIBA, em João Pessoa, em 29 de abril de 1994; 106 ' da Proclamação da República.
+**Art. 5º** Revogam-se as Disposições em contrário.
 
-e.:~ CíCERO DE LUCE GOVERNADOR
+PALÁCIO DO GOVERNO DO ESTADO DA PARAIBA, em João Pessoa, em 29 de abril de 1994; 106º da Proclamação da Repúbli-
 
-" , ', ~"
+l-e CÍCERO DE LUCENA FILHO GOVERNADOR FRIANO NO D. OFICIAL
 
-05 05 q4 & .... , -- : . \_'- , ' ! ......:.; . • ... ! . ·: :1 I -- ~ . .
+05 05 94
+
+:=r02
+
+Vitema

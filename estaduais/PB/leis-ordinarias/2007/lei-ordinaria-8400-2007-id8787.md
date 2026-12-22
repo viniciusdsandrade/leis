@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.400, de 27 de novembro de 2007
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 Certifico, para os devidos fins, que esta
 
 LEI foi publicada no DOE, Ndl~' ~~~:~L)..1 ..L.Ql "'·'' . ' --- ' --- \ r. G - •~ ··-"~'~'~"~.~-··-- ·~ . GerfJm:ta f.x<.lCI.rdva (\O Regfstro de Atos 8 Legislação da Casa Civil do Governador

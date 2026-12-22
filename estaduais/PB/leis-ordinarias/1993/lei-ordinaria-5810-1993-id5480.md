@@ -13,30 +13,28 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.810, de 18 de outubro de 1993
 
-GOVÊRNO DA PARAIBA
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI N.º 5. 810 , de 18 de outubro de 19 93
+LEI N.° 5.810 , de 18 de outubro de 1993
 
-Denomina de FRANCISCO C!CERO SOBRINHO a Escola Estadual de 10 grau do Núcleo Habitacio nal III (Perímetro Irrigado de são Gonçalo), no município de Sousa, e dá outras providênc ias.
+Denomina de FRANCISCO CÍCERO SOBRINHO a Escola Estadual de 18 grau do Núcleo Habitacional III (Perímetro Irrigado de são Gonçalo), no município de sousa, e dá outras providências.
 
-O GOVERNA DOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanc1ono a seguinte Lei:
+O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-Art. lo - Fica denominad a de "Escola Estadual de lo grau Francisco Cícero Sobrinho" a Escola Estadual de lo grau do Núcleo Habitacio nal III (Perímetro Irrigado de São Gonçalo), no município de Sousa-PB.
+**Art. 1º** - Fica denominada de "Escola Estadual de 1° grau Francisco Cícero Sobrinho" a Escola Estadual de 1º grau do Núcleo Habitacional III (Perímetro Irrigado de São Gonçalo), no município de Sousa-PB.
 
-**Art. 20** - Esta Lei entrará em vigor na data de sua publicaçã o.
+**Art. 2º** - Esta Lei entrará em vigor na data de sua publicação.
 
-**Art. 30** - Revogam-s e as disposiçõ es em contrário .
+**Art. 3º** - Revogam-se as disposições em contrário.
 
-PALÃCIO DO GOVERNO DO ESTADO DA PARA!BA, em João Pessoa, 18 de outubro de 1993; 1050 da Proclamaç ão da República .
+PALACIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 18 de outubro de 1993; 1058 da Proclamação da República.
 
-'
+GOVERNADOR
 
 Sebastião Guimarães Vieira Secretário da Educação e Cultura
 
-CAE/nvs
+CAE/ nvs PALCO 1O D. OFICIAL
 
-~; 1
+DESEN D\*
 
-J,; :
-
-b - / ! lJiv\_\_lL\_ D!Oº, ' . · !9t-3 \_ ~c:.Jt.DOP. ~N1'TE C
+: 1923 Ea /21 1° CARNETE CIVIL DO :

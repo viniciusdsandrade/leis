@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Emenda Constitucional nº 44, de 12 de novembro de 2019
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 =:;,............~ publcado no D O E
 
 :-vfu;A~~~ ,erêneia ExeootlYa de Registro de Atos egtsla'80 da GaMI 0vJl do GcNernador SU PüsMtiNT'O

@@ -13,38 +13,34 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.135, de 24 de abril de 1989
 
-.., ~JS GOV:ll:RNO DA P ARAíBA
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI N.º 5 .135 , de 24 de abril de 19 89
+LEI N.° 5.135 , de 24 de abril de 1989
 
-Dispõe sobre a gratificaç ão de produtividade prevista no artigo 197,V da
-
-Lei Complemen tar n9 39, de 26 de deze~ bro de 1985, e dá outras providênc ias.
+Dispõe sobre a gratificação de produtividade prevista no artigo 197,V da Lei Complementar n° 39, de 26 de dezem bro de 1985, e dá outras providências.
 
 O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 19** - A gratificaç ão de Produtivid ade prevista no artigo 197,V, da Lei Complemen tar n9 39, de 26 de dezembro de 1985, destina-s e a incentiva r os integrante s do Grupo Ocupacion al Tributaçã o, Arrecadaç ão e Fiscalizaç ão - TAF-500, a promover maior rendimento no exerclcio das atribuições específica s de seus cargos.
+**Art. 1º** - A gratificação de Produtividade prevista no artigo 197,V, da Lei Complementar no 39, de 26 de dezembro de 1985, destina-se incentivar os integrantes do Grupo Ocupacional Tributação, Arrecadação e Fiscalização - TAF-500, a promover maior rendimento no exercício das atribuições específicas de seus cargos.
 
-**Parágrafo único** - A gratificaç ão de que trata este artigo , sera atribulda mediante o sistema de pontos, observado s os critérios previstos no artigo 59, da Lei n9 5.129, de 28 de março de 1989.
+Parágrafo Único - A gratificação de que trata este artigo , será atribuída mediante o sistema de pontos, observados os critérios previstos no artigo 58, da Lei n° 5.129, de 28 de março de 1989.
 
-**Art. 29** - A gratificaç ão variável prevista nesta Lei, incorpora-se ao provento de aposentad oria, tomando-s e por base o maior número de pontos obtidos nos últimos doze (12) meses anteriore s ao da aposentad 2 ria, aplicando -se a estes o valor devido no último mês de atividade do funcionár io.
+**Art. 2º** - A gratificação variável prevista nesta Lei, incorpora-se ao provento de aposentadoria, tomando-se por base o maior número de pontos obtidos nos últimos doze (12) meses anteriores ao da aposentado ria, aplicando-se a estes o valor devido no último mês de atividade do funcionário.
 
-**Parágrafo único** - o disposto neste artigo produz efeitos a partir da vigência do Estatuto dos Funcionár ios Públicos Civis do Estado
+Parágrafo Único - O disposto neste artigo produz efeitos a partir da vigência do Estatuto dos Funcionários Públicos Civis do Estado PUBLICADO NO D. OFICIAL
 
-Jx
+DESTA DATA Em 23104/1989 GABINETE: IV:L DO GOVERNADOR GOVERNO DO ESTADO DA PARAÍBA
 
-IUILICAOO NO D. OFICIAL DESTA DATA. ...\_~z.:r1\_cd\_\_1 19\_~2. GAll NET E . !\ .L DO GOV ERN ADO R
+da Paraíba - Lei Complementar n° 39/85.
 
-li GOVE RNO 00 ESTA DO OA PARA ISA
+**Art. 3º** - Decreto do Poder Executivo disporá sobre a forma de percepção da gratificação de que trata a presente Lei.
 
-da Para lba - Lei Com plem entar n9 39/8 5.
+**Art. 4º** - Esta Lei entra em vigor na data de sua publicação.
 
-**Art. 39** - Decr eto do Pode r Exec utivo disp orá sobr e a form a de perc epçã o da grat ifica ção de que trat a a pres ente Lei.
+**Art. 5º** - Revogam-se as disposições em contrário.
 
-**Art. 49** - Esta Lei entr a em vigo r na data de sua publ icaç ão.
+PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 24 de abril de 1989; 1018 da Proclamação da República.
 
-**Art. 59** - Revo gam- se as disp osiç ões em con trár io.
+SarmaM2 TARCÍSIO DE MIRANDA BURITY GOVERNADOR
 
-PALÃCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pess oa, 24 de abri l de 1989 ; 1019 da Proc lama ção da Repú blica .
-
-TARC!SIO DE MIRANDA BURITY GOVERNADOR
+Secretário das Finanças -

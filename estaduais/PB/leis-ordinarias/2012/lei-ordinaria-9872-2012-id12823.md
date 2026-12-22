@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 9.872, de 14 de agosto de 2012
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 LEI N° 9.872 ,DE 14 DE AGOS'rO DE 2012 AUTORIA: PODER JUDICIÁRIO
 
 Cria unidades e transforma cargos na estrutura administrativa do Tribunal de Justiça do Estado da Paraíba, e dá outras providências.

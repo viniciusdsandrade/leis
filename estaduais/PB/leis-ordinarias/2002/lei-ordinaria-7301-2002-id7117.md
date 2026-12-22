@@ -13,26 +13,40 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 7.301, de 27 de dezembro de 2002
 
-lBN.• 7.301 , DE 27 DE DEZEMBRO DE 2002
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
+
+PUBLICADO DARIO OFICIAL DESTA DATA,
+
+Em 301 1100
+
+ESTADO DA PARAÍBA
+
+LEI N.° 7.301 • DE 27 DE DEZEMBRO DE 2002
 
 Redefine os limites do Município de Damião e determina outras providências.
 
-O GOVERNADOR DO ESTADO DA PARAISA:
+O GOVERNADOR DO ESTADO DA PARAÍBA:
 
-Faço saber que o Poder legislativo decreta e eu sanciono a seguinte lei;
+Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 1°** ~ Os limites do Município de Damido sao os seguintes:
+**Art. 1°** - Os limites do Município de Damião são os seguintes:
 
-1- Com o Município de Culté; começa no marco de divisa no ponto de coordenadas UTM aproximadas 171.9KmE E 9271.2KmN localizado à margem da estrada Canoa/Retiro, dai segue em linha reta olé o marco de divisa na ponto ae coordenados UTM aproximadas 181.4KmE e 9274.2KmN. localizado na margem da estrada Malhada do Boi/logradouro, em Malhada do Boi.
+1 - Com o Município de Cuité: começa no marco de divisa no ponto de coordenadas UTM aproximadas 171.9KmE E 9271.2KmN localizado à margem da estrada Canoa/Retiro, dal segue em linha reta até o março de divisa no ponto de coordenadas UTM aproximadas 181.4KmE e 9274,2KmN, localizado na margem da estrada Malhada do Bol/Logradouro, em Malhada do Boi.
 
-li - Com o Mvnidplo de Caclrnba de Dentro: começa no marco de divisa no ponto de coordenadas UTM aproximadas 181 AKmE e 9274.2KmN, localizado na margem da estrada Malhada do Boi/logradouro. em Malhada do Boi, dai por um alinhamento reto até o marco de divisa no ponto de coordenadas UTM aproximadas 182.0KmE e 9270.4KmN, localizado na margem da rodovia Pll-130 na Fazenda Verônica, dai por um alinhamento reto até o marco de divisa no ponto coordenadas UTM aproximadas 182.SKmE e 9266.1 KmN, localizado na margem da estada Mata do Riacho/Matos de Domlõo, em Matas de Baixo, dai por outro alinhamento reto até o marco de divisa no ponto de coordenadas UTM aproximados 183.4KmE e 9261.0KmN, localizado entre a margem da estrada Garrote/Figueiras e o Rio Cufimotoú, na fazendo Garrote.
+Il - Com o municipio de Cacimba de Dentro: começa no marco de divisa no ponto de coordenadas UTM aproximadas 181.4KmE e 9274.2KmN, localizado na margem da estrada Malhada do Bol/Logradouro, em Malhada do Bol, daí por um alinhamento reto até o marco de divisa no ponto de coordenadas UTM aproximadas 182.0KmE e 9270.4KmN, localizado na margem da rodovia PB-130 na Fazenda Verônica, dai por um alinhamento reto até o marco de divisa no ponto coordenadas UTM aproximadas 182.8KmE e 9266.1KmN, localizado na margem da estado Mata do Riacho/Matas de Damião, em Matas de Baixo, dal por outro alinhamento reto até o marco de divisa no ponto de coordenadas UTM aproximadas 183.4KmE e 9261.0KmN, localizado entre a margem da estrada Garrote/Figueiras e o Rio Curimataú, na fazenda Garrote.
 
-Ili - Com o Munlciplo de Casserengue: começa no marco de divisa no ponto de coordenadas UTM aproximadas 183.4KmE e 9261.0KmN locaíizado entre a margem da estrada Garrote/Rgueiras e o Rio Curimataú. na fazenda Garrote. dai segue pelo referido rio a montante até a foz do Riacho da Caraibelra. na localidade Sõo Lourenço.
+ESTADO DA PARAÍBA
 
-IV - Cam o Munlciplo de Barra de Santa Rosa: começa na foz do Riacho da Caralbelra no Rio Curimataú, na localidade Sõo Lourenço. dai segue pelo Riacho da Caralbelra e Riacho Bombocadlnho a montante até o marco -.le divisa no ponto de coordenadas UTM aproximadas 170.6KmE e 9268.4KmN, localizado na margem da estrada Bombocadlnho/Retfro, dai segue pela referida estrada até o marco de divisa no ponto de coordenadas UTM aproximadas 171.9KmE e 9271.2 KmN, localizado margem da estrada Canoa/Retiro.
+III - Com o Município de Casserengue: começa no marco de divisa no ponto de coordenadas UTM aproximadas 183.4KmE e 9261.0KmN localizado entre a margem da estrada Garrote/Figueiras e o Rio Curimataú, na fazenda Garrote, dal segue pelo referido rio a montante até a foz do Riacho da Caraibeira, na localidade são Lourenço.
 
-Art. 2" - Esta Lei entra vigor na data de sua publicaçõo.
+IV - Com o Município de Barra de Santa Rosa: começa na foz do Riacho da Caraibeira no Rio Curimataú, na localidade são Lourenço, daí segue pelo Riacho da Caraibeira e Riacho Bombocadinho a montante até o marco de divisa no ponto de coordenadas UTM aproximadas 170.6KmE e 9268.4KmN, localizado na margem da estrada Bombocadinho/Retiro, dal segue pela referida estrada até o marco de divisa no ponto de coordenadas UTM aproximadas 171.9KmE e 9271.2 KmN, localizado margem da estrada Canoa/Retiro.
 
-**Art. 3°** - Revogam-se as disposições em contrário.
+**Art. 2°** - Esta Lei entra vigor na data de sua publicação.
 
-PALÁCIO DO GOVERNO DO ESTADO DA PARA[BA. em Jaõo Pessoa. 21 de dezembro de 2002; 113º da Proclamaçõo da República.
+**Art. 3º** - Revogam-se as disposições em contrário.
+
+PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 27 de dezembro de 2002; 113º da Proclamação da República.
+
+ROBERTO PAULINO
+
+GOVERNADOR

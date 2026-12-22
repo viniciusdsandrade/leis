@@ -13,28 +13,32 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.921, de 06 de outubro de 2009
 
-Certifico. para os d~vidos fins . que es!"
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-lEI foi publicada n DOE. nesta Data 0'1 U ') oe .") , iJ I1 ...I..! ,- ',I · . .., ., .
+Certifico, para os devidos fins, que esta
 
-~~~
+LEI foi publicada no DOE, nesta Data 07110 109
 
-LEI N° 8.921 , DE 06 DE OUl'UBHO - AUTORIA : DEPUTADO RICARDO MARCELO DE 2009
+Gerência Executiva de Registro de Atos e 1 epstacão da Casa Civil do Governador
 
-Denominll de "Professora Josefa Pimentel da Cu nha Mad ruga" a Escola Estadual de Ensino Fundamcntal, sit.uada no Município de Cuitegí, nestc Estado.
+LEI N° 8.921 , DE 06 DE OUTUBRO DE 2009
+
+AUTORIA: DEPUTADO RICARDO MARCELO
+
+Denomina de "Professora Josefa Pimentel da Cunha Madruga" a Escola Estadual de Ensino Fundamental, situada no Município de Cuitegí, neste Estado.
 
 O GOVERNADOR DO ESTADO DA PARAÍBA:
 
-Faço saber que o Poder Legis lativo decreta e e u sanciono li seguinte Lei:
+Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 10** Fica denominada de "Professo ra lusefa Pimentel da Cunha Madruga" a Esco la Estadual de Ensino Fundamental., situada no município de Cuitcgí, neste ESlado.
+**Art. 1°** Fica denominada de "Professora Josefa Pimentel da Cunha Madruga" a Escola Estadual de Ensino Fundamental, situada no município de Cuitegí, neste Estado.
 
-Art. 2" Esla Lei enlra em v igo r na data de sua publicação,
+**Art. 2°** Esta Lei entra em vigor na data de sua publicação.
 
-Art . 3° Revogam-se as dispos ições em contrário.
+**Art. 3°** Revogam-se as disposições em contrário.
 
-PALÁCIO DO GOVERNO DO ESTADO DA
+PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 06 de outubro , de 2009; 121° da Proclamação da República.
 
-PARAÍBA, em João Pessoa, 06 de out ubro , de 2009; 121 da Proclamação da Repúb li ca.
+JOSÉ ARGENO MARANHÃO
 
 Governador

@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 9.697, de 04 de maio de 2012
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 Certifico, para os de~'dos fins Que esta
 
 LEI foi publicada n'; DOE, N.... Dat~: QfJ:~,J.~q b. /..619 1f::..0.:L",[-!c\_ Ger~ncla Executl"ya de Registro de i~\.;I.J e Leglslaçêo da Casa Civil do Govornador

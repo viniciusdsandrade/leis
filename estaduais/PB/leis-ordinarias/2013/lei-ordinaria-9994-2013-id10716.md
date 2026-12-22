@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 9.994, de 29 de maio de 2013
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 Certifico, para o:; devidos fins , que esla L E I foi publicada . o O O E,
 
 ~ "stp D t ..3-Q..J.f!2. L,zQ./3 \_ .'K.\_J7....0\ ~ \_\_ ...... .. \ ...<-!ZL \_ Ç,Il.Q\ r .. Gerencia f~w~:CUtivíi de Hi~C!istfO ele Atos. e l egisiaçao da Casa Civil do Governador ESTADO DA PARAÍBA ASSEMBLEIA LEGISLA TIV A Casa de Epitácio Pessoa

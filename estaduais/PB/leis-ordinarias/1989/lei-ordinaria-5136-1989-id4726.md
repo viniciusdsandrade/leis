@@ -13,48 +13,48 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.136, de 24 de abril de 1989
 
-é GOVERNO DA P ARA!BA
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI N.º 5.136 , de 24 de abril de 19 89
+LEI N.° 5.136 , de 24 de abril de 19 89
 
-Dispõe sobre os venciment os dos Conselhei ros do Tribunal de Contas e dá outras providênc ias.
+Dispõe sobre os vencimentos dos Conselheiros do Tribunal de Contas dá outras providências.
 
 O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei;
 
-**Art. 19** - O valor dos venciment os dos Conselhei ros do Tribunal de Contas passa a ser o constante do anexo a esta Lei.
+**Art. 1º** - O valor dos vencimentos dos Conselheiros do Tribunal de Contas passa ser o constante do anexo a esta Lei.
 
-**Art. 29** - A representa ção mensal a que fazem jús os Conselheiros do Tribunal de Contas equivaler á a 2.ú (dois inteiros) do valor do respectivo venciment o.
+**Art. 2º** - A representação mensal a que fazem jús os Conselheiros do Tribunal de Contas equivalerá a 2.U (dois inteiros) do valor do respectivo vencimento.
 
-**Art. 39** - O adicional por tempo de serviço devido aos membros Conselhei ros do Tribunal de Contas do Estado será calculado à razão de 1% (hum por cento), por ano de serviço, até o máximo de 35% (trinta e cinco por cento) , tomando-s e por base o valor do venciment o e da representação, não se aplicando os critérios estabelec idos no art. 19 do Decreto Lei n9 2.019, de 26 de março de 1983.
+**Art. 3º** - O adicional por tempo de serviço devido aos membros Conselheiros do Tribunal de Contas do Estado será calculado à razão de 18 (hum por cento), por ano de serviço, até o máximo de 35% (trinta e cinco por cento), tomando-se por base o valor do vencimento e da representação, não se aplicando os critérios estabelecidos no art. 19 do Decreto Lei n° 2.019, de 26 de março de 1983.
 
-**Art. 49** - Não se aplica aos membros Conselhei ros do Tribunal de Contas do Estado o disposto no art. 89, da Lei n9 5.072, de 23 de agosto de 1988.
+**Art. 4º** - Não se aplica aos membros Conselheiros do Tribunal de Contas do Estado o disposto no art. 88, da Lei n° 5.072, de 23 de agosto de 1988.
 
-D1? 1c/i'9 NO D. OFICIAL MS:f A .. ..d&" /\_Q \_\_\_\_\_ j C<'IMNETE c:O'iL DO GOV LRNA fuR
+TICADO NO D. OFICIAL
 
-li GOVERNO DO <STAOO OA PARAIBA
+DESTA DATA E 16104/189 GABINETE CIVIL DO GOVERNADOR GOVERNO DO ESTADO DA PARAÍBA
 
-**Art. 59** - As despesas decorrentes da aplicação desta Lei correrão à conta de dotações orçamentárias próprias, consignadas no orçamento do Estado, ao Tribunal de Contas.
+**Art. 5º** - As despesas decorrentes da aplicação
 
-**Art. 69** - Esta Lei entra em vigor na data de sua publicação,produzin do seus efeitos financeiros a partir do dia 19 de março de 1989.
+desta Lei correrão à conta de dotações orçamentárias próprias, consignadas no orçamento do Estado, ao Tribunal de Contas.
 
-**Art. 79** - Revogam-se as disposições em centrá- rio.
+**Art. 6º** - Esta Lei entra em vigor na data de
 
-PALÃCIO DO GOVERNO DO ESTADO DA PARA!BA, em João Pessoa, 24 de abril de 1989;1019 da Proclamação da República.
+sua publicação, produzindo seus efeitos financeiros a partir do dia 18 de março de 1989.
 
-.S~/r TARCÍSIO DE MIRANDA BURITY GOVERNADOR
+**Art. 7º** - Revogam-se as disposições em contrá-
 
-ANEXO A QUE SE REFERE O ART . 19 DA LEI N9 5.13 .6 de 24. de ab ril de 198 9
+rio.
 
-CARGO h S!MBOLO
+PALÁCIO DO GOVERNO DO ESTADO DA PARAIBA, em
 
-r VENCIMENTO
+João Pessoa, 24 de abril de 1989;1018 da Proclamação da República.
 
-Con selh eiro TC- 17 NCz $ 1.5 00, 00
+TARCÍSIO DE MIRANDA BURITY GOVERNADOR
 
-............ ~ i4 ~ ..:1 ... o Ili!
+Antônio Cartos Escorel de Almeida Secretário da Administração
 
-< "' .;a et ~
+ANEXO A QUE SE REFERE O ART. 18 DA LEI Nº 5.136 de 24. de abril de 1989
 
-i~ < Ili Q :a ª: â~
-
--
+| CARGO | SIMBOLO | VENCIMENTO |
+|---|---|---|
+| Conselheiro | IC-17 | NCz$ 1.500, 00 |

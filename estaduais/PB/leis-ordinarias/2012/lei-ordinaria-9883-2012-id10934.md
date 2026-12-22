@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 9.883, de 19 de setembro de 2012
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 Certifico, para oa dévhios fins, que esta ~- n \="- L E I f o i pu b il cada n o LJ ····' ..: ,
 
 C xn ~ . . ;....1. J \ • ·-·~-.. 01' o\ 00\ · -···~'''·····~···-.,·-- Gerêrn;ia Ex~utiva de Reg1s\ro ue Ato.; e Lst"staçao da Casa CivU do Governador

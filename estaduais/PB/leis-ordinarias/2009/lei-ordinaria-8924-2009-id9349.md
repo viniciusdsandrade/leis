@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.924, de 14 de outubro de 2009
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 Certifico, para os d~Wld'os fins, QU3 eSl
 
 LEi 10 i publicada 110 DOE , nesla Data D (~i2!Uffi p, íãLnl~~ "l"'~ o

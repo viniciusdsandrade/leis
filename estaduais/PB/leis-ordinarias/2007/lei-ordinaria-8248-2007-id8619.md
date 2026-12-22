@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.248, de 16 de junho de 2007
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 ..-~ ··· rt'ificc , para os d~vidos fi f1S, '1'··· '-EI foi publicada no DOE, nesta Data I} I 0 6 I Ol &A~
 
 \* G erênclafx:cutiva de Registro de Atos c · ~ f>"i·~R~iià Cãsa Civil do GOvernador ·

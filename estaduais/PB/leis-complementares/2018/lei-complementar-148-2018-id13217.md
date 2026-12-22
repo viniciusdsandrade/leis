@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 148, de 23 de março de 2018
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 LEI COMPLEMENTAR iOI publicada no DOE.
 
 ~;lc Exe:~hv~ de I • da Casa Civil Governador ESTADO DA PARAIBA

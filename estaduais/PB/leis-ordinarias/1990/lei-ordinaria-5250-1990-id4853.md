@@ -13,46 +13,85 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.250, de 03 de abril de 1990
 
-GOVÊR NO DA PARAIBA
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI N. 0 5.250 , de 03 de abril de 1990
+52T-
 
-Dispos ição sobre a compos ição e os valore s dos níveis inicia is de vencimento do Grupo Ocupac ional Divulg ação e Promoç ão, e dá outras provid ências .
+GOVERNO DA PARAIBA
 
-O GOVER NADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
+LEI N.° 5.250 , de 03 de abril de 1990
 
-Art. lO - O Grupo Ocupac ional Divulg ação e Promoç ão , código DPS-16 00, será compos to das seguin tes catego rias funcio nais
+Disposição sobre a composição e os valores dos níveis iniciais de vencimento do Grupo Ocupacional Divulgação e Promoção, e dá outras providências.
 
-CÕDIGO CATEGORIA FUNCIONAL DPS-16 01 Redato r DPS-16 02 Redato r-Publ icitário DPS-16 03 Public itário DPS-16 04 Repórt er DPS-16 05 Repórt er-Cine matogr áfico DPS-16 06 Repórt er-Foto gráfico DPS-16 07 Locuto r-Entre vistado r DPS-16 08 Locuto r-Apre sentado r DPS-16 09 Diagram ador DPS-16 10 Operad or de Audio DPS-16 11 Labora torista DPS-16 12 Arquiv ista-Pe squisa dor DPS-16 13 Ilustra dor DPS-16 14 Reviso r
+O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-Jl(JJLICAOO NO D. OFICIAL i ~· ,,.,-r ·'-- t-.. \_.:· \
+**Art. 1º** - 0 Grupo Ocupacional Divulgação e Promoção, código DPS-1600, será composto das seguintes categorias funcionais :
 
-f.m\_oq ,. o~\_; 19.f~\_ C.WNETL , i v ;\_ DO GOVERNADOR.
+| CÓDIGO | CATEGORIA FUNCIONAL |
+|---|---|
+| DPS-1601 | Redator |
+| DPS-1602 | Redator-Publicitário |
+| DPS-1603 | Publicitário |
+| DPS-1604 | Repórter |
+| DPS-1605 | Repórter-Cinematográfico |
+| DPS-1606 | Repórter-Fotográfico |
+| DPS-1607 | Locutor-Entrevistador |
+| DPS-1608 | Locutor-Apresentador |
+| DPS-1609 | Diagramador |
+| DPS-1610 | Operador de Audio |
+| DPS-1611 | Laboratorista |
+| DPS-1612 | Arquivista-Pesquisador |
+| DPS-1613 | Ilustrador |
+| DPS-1614 | Revisor |
 
-li GOV< RNO DO •STAD O OA PARA ISA
+PUBLICADO NO D. OFICIAL
 
-**Art. 20** - Os valo res dos níve is inic iais de venc imen to das cate qori as func iona is menc ionad as no artig o prec eden te, são os cons - tante s do Anex o único a esta lei.
+Em 04" 04 / 1990 GIBINETE • IV L DO GOVERNADOR
 
-**Art. 30** - Fica auto rizad o ao Secr etári o da Adm inist ração do Estad o a prom over o devid o enqu adram ento func iona l de prof issio nais <le Comu nicac ão, <levi dame nte regis trado s, que optar em pelo Grup o Ocup~ cion al nivu lqacã o e Prom ocão- Códi go DPS- 1600 .
+GOVERNO DO ESTADO DA PARAÍBA
 
-**Art. 40** - Esta lei entra em vigo r na data de sua publ icaçã o, retro aqin do seus efeit os finan ceiro s ao dia lo de març o de 1990 .
+**Art. 2º** - Os valores dos níveis iniciais de vencimento das categorias funcionais mencionadas no artigo precedente, são os constantes do Anexo único a esta lei.
 
-Art. so - Revo gam- se as disp osiçõ es em cont rário .
+**Art. 3º** - Fica autorizado ao Secretário da Administração do Estado a promover o devido enquadramento funcional de profissionais de Comunicação, devidamente registrados, que optarem pelo Grupo Ocupa cional Divulgação e Promoção-Código DPS-1600.
 
-PALÃf'.T() nn r..OVERN() no ESTADO DA PARAIBA, em João Pesso a,03 de abri l de 1990 ; 1020 da Procl amaç ão da Repú blica .
+**Art. 4º** - Esta lei entra em vigor na data de sua publicação, retroagindo seus efeitos financeiros ao dia 19 de março de 1990.
 
-TARC !SIO DE MI GOVERNAD,vn--.\_
+**Art. 5º** - Revogam-se as disposições em contrário.
 
-ANTO~·tt;.LOS ESCOREL LMEIDA Secr etári o Chef e do
+PALACTO DA GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 03 de abril de 1990; 102º da Proclamação da República.
 
-JOVAN! PAULO NETO Secr etári o da Adm inist ração
+-Jam TARCÍSIO DE MIRANDA BURITY GOVERNADOR
 
-ANEXO ÚNICO A QUE SE REF ERE O ARTIGO 29 , DA LE I N9 DE DE DE 199 0 GRUPO OCUPACIONAL: DIVULGAÇÃO E PROMOÇÃO CÓDIGO: DP S-1 600
+NTONIO CÁRLOS ESCOREL DE ALMEID Secretário Chefe do Gabinete Civil
 
-C Ô D I G O CLASSE NÍVEL INI CIA L DE VENCIMENTO (CR$)
+JOVANI PAULO NETO Secretário da Administração
 
-DP S-1 601 DP S-1 602 A DP S-1 603 13 .05 4,8 8 DP S-1 604 DP S-1 605 B DP S-1 606 14 .36 4,2 8 DP S-1 607 DP S-1 608 c 15 .80 3,7 9 DP S-1 609
+ANEXO ÚNICO A QUE SE REFERE O ARTIGO 29, DA LEI NO DE DE DE 1990
 
-DP S-1 610 A 9.4 01 ,20 B DP S-1 611 10 .34 1,3 2 c 11 .37 5,4 5
+GRUPO OCUPACIONAL: DIVULGAÇÃO E PROMOÇÃO CÓDIGO: DPS-1600
 
-DP S-1 612 A DP S-1 613 6.5 29 ,91 B DP S-1 614 7.1 82 ,92 c 7.9 01 ,22
+| CÓDIGO | CLASSE |
+|---|---|
+|  | NÍVEL INICIAL DE VENCIMENTO (CR$) |
+| DPS-1601 |  |
+| DPS-1602 |  |
+|  | A |
+| DPS-1603 | 13.054,88 |
+| DPS-1604 |  |
+| DPS-1605 |  |
+|  | B |
+| DPS-1606 | 14.364,28 |
+| DPS-1607 |  |
+| DPS-1608 |  |
+| DPS-1609 | 15.803,79 |
+| DPS-1610 |  |
+|  | 9.401,20 |
+| DPS-1611 | 10.341,32 |
+|  | 11.375,45 |
+| DPS-1612 |  |
+|  | A |
+| DPS-1613 | 6.529,91 |
+|  | B |
+| DPS-1614 | 7.182,92 |
+
+7.901,22

@@ -13,26 +13,40 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 9.935, de 14 de dezembro de 2012
 
-ESTADO DA PARAíBA
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI N° 9.!J:.lS ,DE 1~ DE DEZEHI\110 DE 2012 AUTORIA: PODER EXECUTIVO
+Centulico, para us tevidos fins 400 esta LEl fol publicada no D DE. RiGiDa 15 / 12/2012
 
-Alteru dis positivo tia Lei n° 7 .51(;, de 24 d e dezembro de 2003, e 9.332, de 25 d e janeiro de 2011 e d:í oulrns providêncins.
+Gerencia Executiva da Registro do Alos e Legislação de Casa Civil do Governado
 
-o GOVERNADOR DO ESTADO DA PARAíBA: Faço sub~r qu e o Poder Legislativ o d ec r e ta c eu sa nciono li seguinte Lei :
+ESTADO DA PARAÍBA
 
-Ar!. 10 O art. I ° da Le i n° 7 .5 16 , de 24 de dezembro de 2003 . passa a vigorar com a segui nte rcdação:
+LEI N° 9.935 , DE 14 DE DEZEMBRO DE 2012
 
-" Arl. lU Fica criado o Fundo de Incentivo ü Cul tura Augu sto dos Anj os, a ser operacionalizado pela Sec retaria de Est ad o da C ultu ra, através da Comissão Técnica de An:ilisc de Projetos · CTAP".
+AUTORIA: PODER EXECUTIVO
 
-AI'!. 2" O Parágrafo único do a n. 1° ela Lei nU 9.332, de 25 de j aneiro de 2011, passa a vigorar acrescido do segui nt e incisu V:
+Altera dispositivo da Lei n° 7.516, de 24 de dezembro de 2003, e 9.332, de 25 de janeiro de 2011 e dá outras providências.
 
-"Art. I o ..................... . ....... . .... . . . .. .... . ............. . .. .... ..... ... .. . .
+O GOVERNADOR DO ESTADO DA PARAÍBA:
 
-**Parágrafo único** . ............ ......... " ........... ... .... .. ...... .......... .
+Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-V - Fundo de Inccl1I ivo 11 Cultura Augus to do s A nj os - FI C".
+**Art. 1°** O art. 1° da Lei n° 7.516, de 24 de dezembro de 2003, passa a vigorar com a seguinte redação:
 
-**Art. 3°** Esta Lei en tra em vigo r na data dc sua publicaç50.
+"Art. 1º Fica criado o Fundo de Incentivo à Cultura Augusto dos Anjos, a ser operacionalizado pela Secretaria de Estado da Cultura, através da Comissão Técnica de Análise de Projetos - TAP".
 
-PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João p/soa, 14 de dcz~mbro "de 20 12: \ 24° da Proclamnç50 da República . \' , ( !! II .' <u..J...---..r.':Iy:; \ . --1-1 \J ).~À.,...,-\_/ I /1 RICARDO VlliIRA COUTINHO (;n ver narl nr
+**Art. 2°** O Parágrafo único do ar. 1° da Lei n° 9.332, de 25 de janeiro de 2011, passa a vigorar acrescido do seguinte inciso V:
+
+"Art. 1°...
+
+Parágrafo único.
+
+V - Fundo de Incentivo à Cultura Augusto dos Anjos - FIC".
+
+**Art. 3°** Esta Lei entra em vigor na data de sua publicação.
+
+PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 14 de dezembro , de 2012; 124° da Proclamação da República. Caler
+
+lacu RICARDO ERA COUTINHO
+
+Governador

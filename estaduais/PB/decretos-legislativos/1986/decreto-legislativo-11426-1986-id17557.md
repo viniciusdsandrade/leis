@@ -13,6 +13,8 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 11.426, de 02 de julho de 1986
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 Decr et o n9 11.426 de 02 de julho de 1986. Certifico, per? os devidos, fins, que es 0 E C R E T 0 foi publicado no D’Ò Nteeta Data, M t o? /M SS <p/ ffj m JL.l Íq ^ íQ^ õrência IExecutiva de Registro Ôomõ? Gerência « Leqtetacâo fta Ca&a Civil tíoQovemVco
 
 Cria o "CENTRO PROFISSIONALIZANTE VALENTINA FIGUEIREDO" e dá outras providências.

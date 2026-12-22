@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.270, de 06 de julho de 2007
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 ·-:'crtlflco. para 09 devidos fins, que é$::. •EI foi publicada no DOE, nesta Data O-ll~~ Ce r ênclaxE!CUtiV3 de Registro de Afr." -
 
 LEIN" 8.270 \* ESTADO DA PARAíBA ,DE 06 DE leglsl;;, . - 19 Casa Civil do Govemador

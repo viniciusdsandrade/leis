@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 7.576, de 26 de maio de 2004
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 ·~ttCADO DIÁRIO OFICIAL J'\111 NESTA OAiA
 
 ~ó L ~df!!oíp Em. -c:c1\/1LOOGOVERNAD t;ASINET'°

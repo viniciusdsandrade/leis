@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 9.501, de 11 de novembro de 2011
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 Certifico, para 08 duvldos fins, que "5ta
 
 LEI foi publicada no DOe:, . 1';1 Nesta Data>',-~~~ '\_1.11 ..:\_,~ ...1<)4/ ,l?,::::,'l1; \_ C':&:1J:1..:..-. .\_.~0\_\_~--~.. ESTADO DA rARAIBA Gerência ExQ(;-u~l\'n J~ Rtlgigtn,:; de .,\to:~ e ASSEMBLtIA LEGISLATIVA Legisla~o da Case civil do Governador Caril' dI! EpIIlfclu PUlO,.

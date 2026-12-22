@@ -13,42 +13,52 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 980, de 02 de dezembro de 1953
 
-GOV~RNO DA P ARA lsA
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI N. 980, de 2 de de zembro de 1953.
+.20 GOVERNO DA PARAÍBA
 
-Cria o munic 1 pi o,e a comarca de 1roeiras, e da o~ tras providencias .
+LEI N. 980, de 2 de dezembro de 1953.
 
-o Governador do Estado da Parafba; Faço saber que o Poder Legislativo decreta e eu sanc :i.ono a segu4l te Lei:
+comarca de Cria o município,o a Aroeiras, e da ou ras providencias
 
-**Art. 10** - É criado o munic1pio de Aroeiras, com s~ - de na atual vila do mesmo nome, elevada ~ categoria de cidade . Art . 20 - O municlpio de Aroeiras , constituido pelo terrlt~rl0 do distrito do mesmo nome , tom os seguintes lim ites :
+O Governador do Estado da Paraíba;
 
-a) - Com o munic1pio de Ing~, Campin a Grande e Caba ceiras, os mesmos limiteR a que se refere a Le i nO 318 , de 7 de janeir o de 1949, qU8 fixa a Divisão Admini str ativa e Judici~r~a do Estado ;
+Faço saber que o Poder Legislativo decreta e eu sanciono a seguin te Lei:
 
-b) - Com o munic1pio de Umbuzeiro a começar da foz do r i D Paraibinha, onde se l i mitam os munic1p ios de Umbuzeiro 9 In g~ , dai seguem pelo curso do riD Paralba at~ atingir a foz do riacho Salinas onde se limitam os munic1pios de Umbuzeiro e Cab.!! ceiras .
+**Art. 1º** - É criado o municíplo de Aroeiras, com séde na atual vila do mesmo nome, elevada à categoria de cidade.
 
-**Art. 30** - Enquanto não S8 verificarem as eleições
+**Art. 2º** - O município de Aroeiras, constituido pelo território do distrito do mesmo nome, tem os seguintes limites:
 
-para Prefeito, Vice-Prefe 1 to 8 Vereadores do munici pi o de Aroei - ras , o Poder Executivo dêste ser~ exerc ido por um Prefeito nome.!! , ~,
+a) - Com o município de Ingá, Campina Grande e Caba ceiras, os mesmos limites a que se refere a Lei n° 318, de 7 de janeiro de 1949, que fixa a Divisão Administrativa e Judiciária do Estado;
 
-do pelo Governador do Estad a, que , alem das atribuiçoes propr!as J do cargo, podera elaborar o orçamento e expedir decretos-leis "ad-referendum" da Câmara Mun icipa l de Aroeiras.
+b) - Com o município de Umbuzeiro a começar da foz do rio Paraibinha, onde se limitam os municípios de Umbuzeiro e Ingá, daí seguem pelo curso do rio Paraíba até atingir a foz do riacho Salinas onde se limitam os municípios de Umbuzeiro e Caba ceiras.
 
-**Art. 4** 0 - As eleições para constituição dos poderes , ~
+**Art. 3º** - Enquanto não se verificarem as eleições para Prefeito, Vice-Prefeito e Vereadores do município de Aroeiras, o Poder Executivo dêste será exercido por um Prefeito do pelo Governador do Estado, que, além das atribuições próprias do cargo, poderá elaborar o orçamento e expedir decretos-leis "ad-referendum" da Câmara Municipal de Aroeiras.
 
-inerentes ao n ovo mun ic ipio realizar - se -ao em data designada pelo Tr i bunal Regional 81eitoral , na forma da Legislaç;o em vi gor . PaI'~grafo único - SeI'~ de sete (7) o nÚmero de ver§. adores d o novo município .
+**Art. 4º** - As eleições para constituição dos poderes Inerentes ao novo município realizar-se-ão em data designada pelo Tribunal Regional Eleitoral, na forma da Legislação em vigor.
 
-Publicada no DIÁRIO OFICIAL de sta data. SECRETARIA DO GO~NO, lO-Dezembro-1953
+**Parágrafo único** - Será de sete (7) o número de vere adores do novo município.
 
-cf- ? L'ÚC~-·
+Publicada no DIÁRIO OFICIAL desta data. SECRETARIA DO GOVÊRNO, 10-Dezembro-1953
 
-**Art. 50** - O muniGipio de Aroei~as, con3 t it ui r~, tam b~m , wna comarca de 10 entrância, com todos os cargo s indispen s~ve i's ao funciona ~ento da Ju st iç a , previstos em Lei, cuja jurisdiç~ o ~eB - , , peitara os mes~os li mite s do referido municipio .
+Escherantor
 
-Art . 60 - E criado na cotlarc a de Aroeiras, um Cartório - , de Tabeliao do Publico e Notas , Oficial do Registro Ge ral de I móvei s, Registro Facultativo de Títulos e Docume ntos , d e Pro testo~ de Letr as e Sscrivão do C1v el , Órf3 0s e seL1S anexos , do Crime e 3xec uções Cri mInais.
+-
 
-Art . 70 - Fica pertencendo a comarca o Ca rtori o do Re - gi s tr o Civ il de Casamento,. Nascimento e Óbit os, do extinto di str ito de Aroeiras , re spe i tados os direitos do atual serve n tuário .
+**Art. 5º** - O município de Aroeiras, constituirá, tam - bém, uma comarca do 18 entrância, com todos os cargos indispensáveis ao funcionamento da Justiça, previstos em Lei, cuja Jurisdição respeltará os mesmos limites do referido município.
 
-**Art. 8** 0 - Fi c a 8xti n to o Sub-Comissariado de Policia da vila de Arooiras e cri ado o Comissari a do de Polícia com os res - pectivos supl e nte s , na f orma da Legislaç~o vigente.
+**Art. 6º** - É criado na comarca de Aroeiras, um Cartório de Tabelião do Público e Notas, Oficial do Registro Geral de Imóveis: Registro Facultativo de Títulos e Documentos, de Protestos de Letras e Escrivão do Cível, órfãos e seus anexos, do Crime e Execuções Cr1 minais.
 
-**Art. 9** 0 - ~s ta Lei entrará em vigor a partir do d ia 28 de Dezembro de 1953, quando terá lugar a instalaç~o do novo municí - pio de Aroeiras, da Coma rca, Co!ü s s ariado e Cartórios. Art . 10 - Para ocorrer ;s despesas com a execuçã o da pres e nte Lei, fic~ o Poder Executivo autoriz ad o a abrir ~m crédito especial at~ a imp ortân c i a de (i~ 120 . 000 , 0 0 (cento e vin te mil cr u ze :!,. ros) • Art . 11 - ~evogam- se a s d lspos i ç ~e s em contr~r i o . Pa láci o do Gov êrn n d o .3 s taco da paraíba , em Jo~o Pes - - soa , 2 de dezembro de 1953 ; 65 Q da Proclamaçao da 'lepubl1ca .
+**Art. 7º** - Fica pertencendo à comarca o Cartório do Registro Civil de Casamento, Nascimento o Óbltos, do extinto distrito de Aroeiras, respeitados os direitos do atual serventuário.
 
-a -" a
+**Art. 8º** - Fica extinto o Sub-Comissariado de Polícia da vila de Aroetras e criado o Conissariado de Polícia com os res - pectivos suplentes, na forma da Legislação vigente.
+
+**Art. 9º** - Esta Lei entrará em vigor a partir do dia 28 de Dezembro de 1953, quando terá lugar a instalação do novo município de Aroeiras, da Comarca, Comissariado e Cartórios.
+
+**Art. 10** - Para ocorrer às despesas com a execução da presente Lei, fica o Poder Executivo autorizado a abrir um crédito especial até a importância de E 120.000,00 (cento e vinte m1l cruzei ros).
+
+Art. I1 - Revogam-se as disposições em contrario. Palácio do Govêrno do Estado da Paraíba, em João Pes - soa, 2 de dezembro de 1953; 65º da Proclamação da República.
+
+João Deimends de hins,
+
+Osiez Moerefons

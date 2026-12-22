@@ -13,46 +13,40 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 653, de 05 de dezembro de 1951
 
-il t! 't .Df ' .I .
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-GOVÊRNO DA PARAIBA
+GOVÊRNO DA PARAÍBA
 
-LEI Na 653, de 5 de dezembro de 1951.
+LEI Nº 653, de 5 de dezembro de 1951.
 
 Cria o distrito de Santa Terezinha, no municipio de Patos.
 
-o Sovernador do Estado da Páralba, Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
+O Governador do Estado da Paraíba,
 
-Art. lQ - Fica criado o distrito de Santa Terezinha, no municipio de Patos, com os seguintes limites: A
+Faço saber que o Poder Legislativo decre-
 
-OESTE, com o municipio de Pianco, pela linha divisoria desse ~ nicipio com o de Patos; ao SUL, partindo do ponto de trijun - - , çao dos municipios Pianco-Patos-Teixeira e prosseguindo para o nascente no mesmo sentido dos limites municipais de Patos e
+ta eu sanciono a seguinte Lei:
 
-Teixeira ate atingir o extremo sul dessa mesma linha; a LESTE começando do local onde tem início a c;rca que divida as terras das propriedades "Boi do Brito" com "Santo Estevão", segue em direção nordeste at~ encontrar o Serrote das Melancias,-dal A inclinando-se para o nascente, pela cerca que divide as propr1 , - edades "Urtigas" e "Boi do Brito", ate encontrar terras da prQ priedade de "Machado" a, desse ponto, retomando a direção nordeste, pelas cercas que dividem as propriedades "Urtigas" e "Machado" e, ainda, pela divisão da mesma propriedade "Urtigas"
+**Art. 1º** - Fica criado o distrito de Santa
 
-com a "Fazenda Cruz" ate a propriedade "Campo Comprido". Des- , - se ponto, a lihha divisoria toma a direçao nordeste pela divi- - sao das propriedades "Urtigas de Baixo" e "Campo Comprido" ate, atingir a propriedade "Cauaç~" e daí segue pelos limites entre
+Terezinha, no municipio de Patos, com os seguintes limites: A OESTE, com o municipio de Plancó, pela 11nha divisória desse mu nicipio com o de Patos; ao SUL, partindo do ponto de trijun - ção dos municipios Piancó-Patos-Teixetra e prosseguindo para o nascente no mesmo sentido dos limites municipais de Patos Teixeira até atingir o extremo sul dessa mesma linha; a LESTE começando do local onde tem início a cerca que divida as terras das propriedades "Bol do Brito" com "Santo Estevão", segue em direção nordeste até encontrar o Serrote das Melancias,-daí Inclinando-se para o nascente, pela cêrca que divide as propri edades "Urtigas" e "Bol do Brito", até encontrar terras da pro priedade de "Machado" e, desse ponto, retomando a direção nordeste, pelas cercas que dividem as propriedades "Urtigag" e "Machado" e, ainda, pela divisão da mesma propriedade "Urtigas" com a "Fazenda Cruz" até a propriedade "Campo Comprido". Desse ponto, a 11hha divisória toma a direção nordeste pela d1v1- são das propriedades "Urtigas de Baixo" e "Campo Comprido" até atingir a propriedade "Cauaçú" e daí segue pelos 11mltes entre as propriedades "Cauaçú" e "Várzea de Jurema", indo atingir o cruzamento das antigas estradas Plancó-Patos e Pombal-Teixeira, no lugar denominado lagêdo dos Nunes. Em continuação, retoma a direção noroeste, acompanhando o antigo traçado da estrada Pombal-Teixeira até encontrar a serra da Varzinha; ao NORTE , pela linha de cumedda da Serra de Varzinha ate encontrar os limites com o municipio de Pianco.
 
-as propriedades "Cauaçu" e "Varzea de Jurema", indo atingir o cruzamento das antiras estradas Piancó-Patos e Pombal-Teixeira, no lugar denominado Lagâdo dos Nunes. Em continuação, retoma a direção noroeste, acompanhando o antigo traçado da estrada
+**Art. 2º** - Em cumprimento da presente Lel, ficam
 
-Pombal-Teixeira ate encontrar a serra da Varzinba; ao NORTE,
+criados, ainda, no mesmo distrito de Santa Terezinha, cuja séde passará a denominação de vila, um cartório de registro c1 - vil de nascimentos e Óbitos e uma sub-delegacia de polícia, com os respectivos suplentes.
 
-pela linha de cumedda da Serra de, Varzinba ate encontrar os li ~ites com o municipio de Pianco.
+**Art. 3º** - A instalação do novo distrito reall -
 
-**Art. 20** - Em cumprimento da presente Lei, ricam
+zar-se-á a 19 de janeiro do próximo ano, ficando o Poder Execu tivo autorizado a ocorrer às despesas necessárias ao cum - primento da presente Lei.
 
-criados, ainda, no mesmo distrito de Santa Terezinha, cuja se- , , - de passara a denominaçao de vila, um
+**Art. 4º** - Revogam-se as disposições em contra -
 
-cartorio de registro ci -
+rio.
 
-vil de nascimentos e obitos e uma sub-delegacia de pOl1cia,com os respectivos suplentes.
+Palácio do Governo do Estado da Paraíba, em Jo-
 
-, Art. 3 0 - A instalação , do novo distrito reali - zar-se-a a 10 de janeiro do proximo ano, ricando o Poder Exec~
+ão Pessoa, 5 de dezembro de 1951; 63º da Proclamação da Repúu blica.
 
-tivo autorizado a ocorrer as despesas necessarias ao cum - primento 1a presente Lei.
+Noco Armanle de
 
-**Art. 40** - Revogam-se as disposições em contrá - rio.
-
-Palacio do G ' overno do Estado da Para1ba, em Joao Pessoa, 5 de dezembro de 1951; 63 0 da Proclamação da Re~1l bl1ca.
-
-Pnblic 2.Cia no DIÁRIQ OFICIAL de r tio corremtc.
-
-'B"."""" "', GC\~;;:':lO~b':-19~ '1. SBC iRIO ' /
+Asio Publicada no DIÁRIO OFICIAL de 8 de corrente. SPORTARIA DO GOVATO, 10-Desembro-1951 foi it \_ ,

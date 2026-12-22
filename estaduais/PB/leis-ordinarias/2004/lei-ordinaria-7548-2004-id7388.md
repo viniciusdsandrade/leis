@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 7.548, de 29 de abril de 2004
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 PUBLrCAOO DIÁRIO Oi'!ClAL NESTA OAT1\
 
 Em, 30Lo/J\_d}jj\_ GABINETE ClVllOOGOVERNNJOO.

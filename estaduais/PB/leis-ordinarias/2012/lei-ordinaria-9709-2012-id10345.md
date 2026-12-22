@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 9.709, de 25 de maio de 2012
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 Certifico, para os dovido. fins. que esta
 
 LEI foi publicada no DOE, U,.L . Q:f...)§U?foeJ. Nosta Data • ..

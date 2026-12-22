@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 9.871, de 14 de agosto de 2012
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 Certifico, para os devidos fins, quo esta • LEI foi PU,~licada no f?E, . .' ~iti : i ... b~ ,. R N"Sl"r;t~;~JiC1~ ~~ -~ Gerência EX.'-., (. llUV3 de Registro da Atos e
 
 • \~J' \_.. . '. . . ' • 0' 0 Legislaçào d a Ca sa Civil do Governador

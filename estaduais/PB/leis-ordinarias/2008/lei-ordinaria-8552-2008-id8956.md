@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.552, de 04 de junho de 2008
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 • ESTADO DA PARAÍBA ASSEMBLÉIA LEGISLATIVA "Casa de Epitâcio Pessoa"
 
 LEI Nos. 552 , DE 04 DE JUNHO 2008

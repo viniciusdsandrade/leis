@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.909, de 02 de outubro de 2009
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 LEI N" 8.909, DE 02 DE OUTUBRO DE 2009. AUTORIA: DO DEPUTADO IV ALDO MORAES
 
 Obriga as instituições que operam com financiamento, crédito ou empréstimo a afixarem, em lugar de fácil visualização, cartazes informando sobre os direitos dos consumidores relacionados as operações ali efetivadas.

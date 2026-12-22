@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 7.881, de 02 de dezembro de 2005
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 - PUBLICADO NO DIÀRIOOFICIAl NEStADATA EM o.:J , 1.(; 1 os=\_ GAàlNETE CIVIL Õ~AOOí•
 
 ESTADO DA PARAÍBA

@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 7.240, de 27 de dezembro de 2002
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 i,IBilCJ\IJO DIÁRIO OFICIAL NESTA DATA Em, ,')/j I /().1 Q;)---
 
 LEI Nº 7.240 , DE 27 DE DEZEMBRO DE 2002

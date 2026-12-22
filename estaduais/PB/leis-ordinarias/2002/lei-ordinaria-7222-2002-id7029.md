@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 7.222, de 23 de dezembro de 2002
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 P!J!lUCADO D!t\Jl!O OFICIAL OESTA OA'IÀ am. 2# l .61 LO~ ESTADO DA PARAÍBA
 
 LEI Nº 7. 222 , DE 23 DE DEZEMBRO DE 2002

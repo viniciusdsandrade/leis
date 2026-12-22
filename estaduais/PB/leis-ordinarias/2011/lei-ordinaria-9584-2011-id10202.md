@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 9.584, de 13 de dezembro de 2011
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 LEI N° 9.584 ,DE 13 DE DEZEMBRO DE 2011 AllTORIA: DEPUTADO CAIO ROBERTO
 
 Dispõe sobre a obrigatoriedade da realização de exame para detectar doenças cardíacas congênitas em recém· nascidos, denominado Teste de Oximetria no âmbito do Estado da Paraíba.

@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.404, de 06 de maio de 1991
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 GOVÊRNO DA PARAIBA
 
 LEI N. 0 5. 404 , de 06 de maio de 1991
@@ -51,7 +53,7 @@ c) Secretaria das Finanças.
 
 ,. .i
 
-,\_-) 'i .. . "-'-- ' - ,.\_.;:,,,..i,;,..
+,\_-)'i .. ."-'--'- ,.\_.;:,,,..i,;,..
 
 -2-
 
@@ -93,31 +95,35 @@ os atuais cargos de:
 
 -3-
 
-Pla nej ame nto - Sec retá rio- Che fe do Gab ine te do e Acã o Gov ern ame ntal ; as; - Sec retá rio dos Tra nsp orte s e Obr es Soc iais ; - Sec retá rio do Tra bal ho e Ser vic o e Tur ism o; - Sec retá rio da Ind úst ria, Com érci
+Planejamento - Secretário-Chefe do Gabinete do e Acão Governamental; as; - Secretário dos Transportes e Obr es Sociais; - Secretário do Trabalho e Servic o e Turismo; - Secretário da Indústria, Comérci
 
-bol o SE- 1, o Art . SQ - Fic a cla ssi fica do no sím de Rep rese nta cão do Gov erno atu al car go de Che fe do Esc ritó rio vin cul ar- se dire tam ent e à do Est ado em Bra síli a, pas san do a Gov ern ado ria.
+bolo SE-1, o Art. SQ - Fica classificado no sím de Representacão do Governo atual cargo de Chefe do Escritório vincular-se diretamente à do Estado em Brasília, passando a Governadoria.
 
-rio de Rep re- Par ágr afo úni co - Jun to ao Esc ritó Bra síli a fun cio nar ão 03 sen taçã o do Gov erno do Est ado em de Coo rden ado r Téc nic o, (trê s) Ass ess ore s Téc nico s e 01 (um) a rem une racã o pre vis ta no cla ssif ica dos no sím bol o SE- 3 e com Ane xo úni co a est a Lei .
+rio de Repre-
 
-bol o SE- 2, o Art . 6Q - Fic a cla ssi fica do no sím de Com unic ação do Gab ine te car go de Coo rden ado r da Ass ess oria Civ il.
+**Parágrafo único** - Junto ao Escritó Brasília funcionarão 03 sentação do Governo do Estado em de Coordenador Técnico, (três) Assessores Técnicos e 01 (um) a remuneracão prevista no classificados no símbolo SE-3 e com Anexo único a esta Lei.
 
-ritó rio de Art . 7Q - Fic a res tab ele cid o o Esc em Cam pina Gra nde . Rep rese nta ção do Gov erno do Est ado
+bolo SE-2, o Art. 6Q - Fica classificado no sím de Comunicação do Gabinete cargo de Coordenador da Assessoria Civil.
 
-o de seu s ob Par ágr afo úni co - Par a o atin gim ent de Rep rese nta ção do Gov er- jeti vos ins titu cio nai s o Esc ritó rio tará com o seg uin te cor po no do Est ado em Cam pina Gra nde con téc nic o:
+ritório de Art. 7Q - Fica restabelecido o Esc em Campina Grande. Representação do Governo do Estado
 
-ritó rio de Re-
+o de seus ob
 
-I - 01 (um) car go de Che fe do Esc 2; pre sen taç ão do Gov erno , sím bol o SE-
+**Parágrafo único** - Para o atingiment de Representação do Goverjetivos institucionais o Escritório tará com o seg uin te cor po no do Estado em Campina Grande con técnico:
 
-• - sim Téc nic o,
+ritório de Re-
 
-II - 01 (um) car go de Coo rden ado r bol o SE- 3;
+I - 01 (um) cargo de Chefe do Esc 2; presentação do Governo, símbolo SE-
 
-Téc nico jun to
+• - sim Técnico,
 
-III - 03 (trê s) car gos de Ass ess or Gov erno , ao Esc ritó rio de Rep rese nta ção do sím bol o SE- 4.
+II - 01 (um) cargo de Coordenador bolo SE-3;
 
-reg ime esp e- Art . SQ - As aut arq uia s, órg ãos de s de eco nom ia mis tas e fun - cia l, emp resa s púb lica s, soc ied ade ani zac ion al bás ica do Pod er daç ões que com põem a est rut ura org form a: Exe cut ivo vin cul am-se da seg uin te
+Técnico junto
+
+III - 03 (três) cargos de Assessor Governo, ao Escritório de Representação do símbolo SE-4.
+
+regime espe- Art. SQ - As autarquias, órgãos de s de economia mistas e funcial, empresas públicas, sociedade anizacional básica do Poder daç ões que com põem a est rut ura org forma: Executivo vinculam-se da seguinte
 
 -4-
 
@@ -163,21 +169,21 @@ Portador de Deficiência.
 
 VI - a Secretaria da Segurança Pública: - Departamento Estadual de Trânsito.
 
-VII - a Secretaria da Infra-Estrutu ra:
+VII - a Secretaria da Infra-Estrutura:
 
 a) Departamento de Estrada de Rodagem:
 
-b) Superintendê ncia de Obras do Plano de Desenvolvime nto do Estado:
+b) Superintendência de Obras do Plano de Desenvolvimento do Estado:
 
 c) Sociedade Anônima de Eletrificação da Paraíba:
 
 d) Companhia de Ãgua e Esgoto da Paraíba:
 
-e) Superintendê ncia de Administraçã o do Meio-Ambient e:
+e) Superintendência de Administração do Meio-Ambiente:
 
 f) Serviço Estadual de Transportes Urbanos S/A.
 
-VIII - à Secretaria da Agricultura, Irrigação e Abasteciment o:
+VIII - à Secretaria da Agricultura, Irrigação e Abastecimento:
 
 a) Empresa de Assistência Técnica e Extensão Rural:
 
@@ -197,7 +203,7 @@ X - à Secretaria da Indústria, Comércio, Turismo, Ciência e Tecnologia:
 
 a) Empresa Paraibana de Turismo S/A:
 
-b) Superintendê ncia de Industrializa ção do Estado da Paraíba;
+b) Superintendência de Industrialização do Estado da Paraíba;
 
 e) Instituto de Pesos e Medidas;
 
@@ -237,31 +243,31 @@ d) os incisos V e VI, ao Instituto de Terras e Planejamento Agrícola do Estado 
 
 -7-
 
-**Art. 12** - Junto à Procu rador ia Geral da Defen - símbo lo soria Públi ca, funci onará um Procu rador -Gera l Adjun to, SE-2.
+**Art. 12** - Junto à Procuradoria Geral da Defensímbolo soria Pública, funcionará um Procurador-Geral Adjunto, SE-2.
 
-**Art. 13** - As funçõ es de asses soria espec ial de o Gabi- que trata o art. 11, da lei nQ 4.914 /87 previ stas para de Gabinete do Gove rnado r serão subst ituíd os por Asses sores comis são, nete, class ifica dos no símbo lo SE-4 e nome ados, em pelo Chefe do Poder Exec utivo .
+**Art. 13** - As funções de assessoria especial de o Gabique trata o art. 11, da lei nQ 4.914/87 previstas para de Gabinete do Governador serão substituídos por Assessores comissão, nete, classificados no símbolo SE-4 e nomeados, em pelo Chefe do Poder Executivo.
 
 **Art. 14** - Para os fins de imple menta ção desta
 
-lei fica o Chefe do Poder Execu tivo autor izado a:
+lei fica o Chefe do Poder Executivo autorizado a:
 
-I - redis tribu ir os crédi tos consi gnado s no orçamen to de 1991, com vista s a atend er o re- orden amen to de comp etênc ia insti tucio nal em órgão s da admi nistra ção estad ual;
+I - redistribuir os créditos consignados no orçamento de 1991, com vistas a atender o reordenamento de competência institucional em órgãos da administração estadual;
 
-II - redis tribu ir entre os órgão s da admi nistra - ção estad ual o pesso al e o patrim ônio das entid ades ora extin tas;
+II - redistribuir entre os órgãos da administração estadual o pessoal e o patrimônio das entidades ora extintas;
 
-III - exped ir Decre tos e dema is atos norm ativo s que se fizere m neces sário s à sua execu ção.
+III - expedir Decretos e demais atos normativos que se fizerem necessários à sua execução.
 
-**Art. 15** - Para ocorr er com as despe sas decor - auto- rente s da impla ntaçã o desta lei, fica o Poder Execu tivo crédi to rizad o a abrir no orçam ento do corre nte exerc ício um iros) . espec ial de até Cr$ 10.00 0.000 ,00 (dez milhõ es de cruze
+**Art. 15** - Para ocorrer com as despesas decorautorentes da implantação desta lei, fica o Poder Executivo crédito rizado a abrir no orçamento do corrente exercício um iros). especial de até Cr$ 10.000.000,00 (dez milhões de cruze
 
-**Art. 16** - Ficam revog ados os artig os lQ, 2Q e dispo si- 9Q, da Lei nQ 5.020 , de 07 de abril de 1986, e dema is ções em contr ário.
+**Art. 16** - Ficam revogados os artigos lQ, 2Q e disposi- 9Q, da Lei nQ 5.020, de 07 de abril de 1986, e demais ções em contrário.
 
 **Art. 17** - Esta Lei entra em vigor na data de
 
-sua publi cação .
+sua publicação.
 
-PALÃCIO DO GOVERNO DO ESTADO DA PARA!BA, em da Repú- João Pesso a, 06 de rraio de 1991; 103Q da Procl amaç ão blica .
+PALÃCIO DO GOVERNO DO ESTADO DA PARA!BA, em da Repú- João Pessoa, 06 de rraio de 1991; 103Q da Proclamação blica.
 
-Benev id inist ra ão
+Benevid inistra ão
 
 ANEXO ÚNICO
 

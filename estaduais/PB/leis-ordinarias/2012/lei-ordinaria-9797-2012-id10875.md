@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 9.797, de 14 de junho de 2012
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 Certifico, para os devidos fins, q~B ~sl~
 
 LEI foi publicada no [lC'·~, Noel. Date.. f2.1.,.º;:f-.i.fd..c?(J.. ~ tMAo.'0\ 5"c;(

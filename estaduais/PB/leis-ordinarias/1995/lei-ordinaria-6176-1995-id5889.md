@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 6.176, de 13 de dezembro de 1995
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 LEI Nº 6 .176 , DE 13 DE dezembro DEl995
 
 Cria o Município de SANTA CECÍLIA DE UMBUZEIRO e determina outras providinclas.

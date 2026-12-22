@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 7.179, de 29 de novembro de 2002
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 Publicodc Diário Oficial DESTA DATA Em, \_\_.,2;:!]\_/. // / /2.J\_, GABINETE C i V l f~
 
 • ESTADO DA PARAÍBA

@@ -13,68 +13,60 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.186, de 10 de outubro de 1989
 
-GOVÊRNO DA PARAIBA
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI N.º 5 .186 , de 10 de outubro de 19 89
+LEI N.° 5.186 , de 10 de outubro de 1989
 
-Concede abono provisório aos servidores civis e militares da Administração direta do Poder Executivo e dá outras providências.
+Concede abono provisório aos servi-
 
-O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanc1ono a segmnte Lei:
+dores civis e militares da Administração direta do Poder Executivo e dá outras providên cias.
 
-**Art. 10** - Os artigos 16, 17 e 18 do Projeto de Lei nQ 92/89 do Poder Executivo ficam destacados e aprovados com a seguinte re dação:
+O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanciono seguinte Lei:
 
-"Art. 16 - t concedido, em caráter especial, aos servidores públicos - civis e militares - da Administração Direta do Poder Executivo, um abono de NCz$ 129,00 (cento e vinte e nove cruzados novos), à cada nível ou referência de vencimento, salário, soldo ou provento, para o mês de setembro de 1989, não podendo resultar em remuneração de valor inferior a NCz$ 250,00 (duzentos e cinquenta cruzados no vos).
+**Art. 1º** - Os artigos 16, 17 e 18 do Projeto de Lei n° 92/89 do Poder Executivo ficam destacados e aprovados com a seguinte re dação:
 
-**Art. 17** - O beneficio do artigo anterior será concedido aos servidores das autarquias, dos Órgãos de regime especial e das fundações instituídas ou mantidas pelo Estado, mediante Decreto do Chefe do Poder Executivo.
+"Art. 16 - E concedido, em caráter especial, aos servidores públicos - civis e militares - da Administração Direta do Poder Executivo, um abono de NCZ$ 129,00 (cento e vinte e nove cruzados novos), à cada nível ou referência de vencimento, salário, soldo ou provento, para o mês de setembro de 1989, não podendo resultar em remuneração de valor inferior a NCz$ 250,00 (duzentos e cinquenta cruzados no vos).
 
-**Art. 18** - Fica o Poder Executivo autorizado a estender o benefício de que trata o artigo 16 àqueles que estiverem submetidos ao regime de trabalho "pró-tempere", aos emergenciados e aos pensionistas".
+**Art. 17** - 0 benefício do artigo anterior será concedido aos servidores das autarquias, dos órgãos de regime especial e das fundações instituídas ou mantidas pelo Estado, mediante Decreto do Chefe do Poder Executivo.
 
-/nvs
+**Art. 18** - Fica o Poder Executivo autorizado a estender o benefício de que trata o artigo 16 àqueles que estiverem submetidos ao regime de trabalho "pró-tempore", aos emergenciados e aos pensionistas".
 
-PUBUC ) 1'. OFICIAL 1.J~ .... ~\_, J. ';, '\_ \ Em\_\_// .l . /<J \_j 19\_ GA IIN ET E ~ , , L DO GOVERNADOR
+/nvs PUBLIC: : D. OFICIAL
 
-- GOV ERNO 00 ESTA CO OA PARA ISA -2-
+DEI: 0:1 Ea 11! 10 /1987 GABINETE : IVIL DO GOVERNADOR GOVERNO DO ESTADO DA PARAÍBA -2-
 
-de
+**Art. 2º** - Esta Lei entra em vigor na data de sua publicação, retroagindo seus efeitos ao dia 1e de setembro de 1989.
 
-**Art. 20** - Esta Lei entr a em vigo r na data ao dia lQ de sete m- sua pub lica ção , retr oag indo seus efei tos bro de 1989 .
+**Art. 3º** - Revogam-se as disposições em contrário.
 
-con-
+PALACIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 10 de outubro de 1989; 101º da Proclamação da República.
 
-**Art. 30** - Revo gam -se as disp osiç ões em trár io.
+TARCÍSIO DE MIRANDA BURITY GOVERNADOR
 
-, em PALÃCIO DO GOVERNO DO ESTADO DA PARAÍBA da Proc lama ção da João Pess oa, 10 de outu bro de 1989 ; lOlQ Rep úbli ca.
+Waldyr Lira dos Santos Lima Secretário da Justiça
 
-J~-~~)\ TAR C!SI O DE MIRANDA BURITY GOVERNADOR
+Otacílio Silva da Silveira Secretário das Finanças
 
-Wal dyr Lira dos San tos Lima Sec retá rio da Jus tiça
+Carlos Marques Dunga Secretário da Agricultura, Irrigação e Abastecimento
 
-Ota cíli o Silv a da Silv eira Sec retá rio das Fina nças
+Geraldo Amorim Navarro Secretário da Segurança Pública
 
-Car los Mar ques Dung a Sec retá rio da Agr icul tura , Irri gaç ão e Aba stec ime nto
+Carlos Pereira de Carvalho e Silva Secretário da Educação e Cultura
 
-Ger aldo Amo rim Nav arro Sec retá rio da Segu ranç a Púb lica
+José Carlos Dias de Freitas Secretário dos Transportes e Obras
 
-Car los Per eira de Carv alho e Silv a Sec retá rio da Edu caçã o e Cul tura
+Gilvan Amorim Navarro Secretário da Saúde
 
-José Car los Dias de Fre itas Sec retá rio dos Tran spor tes e Obra s
+secretário Chefe do Gabinete Civil, em exercício
 
-Gilv an Amo rim Nav arro Sec retá rio da Saúd e
+Ramilton Sobral Cordeiro de Morais Secretário Chefe do Gabinete Militar GOVERNO DO ESTADO DA PARAÍBA -3-
 
-~ ~ 't, .,\_ v-J. /5 /\-/. ~,-. • I !\_, reik Mig uel dé Mor áís S etár io Che fe do Gab inet e Civ il, em exe rcíc io
-
-Ram ilton Sob ral Cor deir o de Mor ais Sec retá rio Che fe do Gab inet e Mil itar
-
-li GOVERNO 00 ESTAOO OA PARAISA ( -3-
-
-1 .
-
-t1J;,\_,,lfVv- Administração
+'da Administração
 
 Luiz Carlos Buriti Pereira Secretário Chefe do Gabinete do Planejamento e Ação Governamental
 
-Maria Nely Cavalcanti de Carvalho Secretária do Trabalho e Serviços Sociais
+Maria Nely Cavalcanti de Carvalho secretária do Trabalho e Serviços Sociais
 
-Jovani Paulo Neto Secretário da Indústria, Comércio e Turismo
+Jovani Paulo Neto Secretário da Indústria, Comércio Turismo
 
-Jael Carvalho Santos Secretário do Desenvolvimento Urbano e Regional, em exercicio
+Jael Carvalho Santos Secretário do Desenvolvimento Urbano e Regional, em exercício

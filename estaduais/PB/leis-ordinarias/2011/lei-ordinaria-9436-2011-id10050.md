@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 9.436, de 06 de setembro de 2011
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 LEI N° 9.436 ,DE 00 DE SETEMBRO DE 2011 AUTORIA: DEPUTADO JANDUHY CARNEIRO
 
 Reconhece de Utilidade Pública a ONG ETEV - Educar Para o Trânsito - Educar para Vida, localizada no Municipio de Santa Rita, neste Estado.

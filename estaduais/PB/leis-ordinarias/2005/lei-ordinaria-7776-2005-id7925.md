@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 7.776, de 23 de junho de 2005
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 Cert'ifico, para os devidos fins, qL;:; ~ •...i L~I foi publicada no DOE, nesta Qata ~b t ob Ja!t- ~ Gerência Executiva de Registro de Atos e ! "'"'.".l •··• ~. • 1 3 Casa Civil ao Governador
 
 LEI Nº 7. 776 , DE 23 DE JUNHO DE 2005

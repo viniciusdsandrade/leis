@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.656, de 08 de setembro de 2008
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 Gerüncr;"' [;{c;~L :i•';] ce F~•~:J1$tro de Atos e Legrslaçti o ela Casa Civil do Govern.adq:
 
 ESTADO DA PARAÍBA

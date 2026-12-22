@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 9.526, de 24 de novembro de 2011
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 Certifico, para os devidos fins, que esta
 
 LEI foi publicada no DOE, Nes a D~Ja, .J.2 .Li.J..-11..Q11 ,h ~~~~,,~~. g . 0~.~'~~~ ~ r Gerência Executilia de Registro de Atos a Legislação da Casa Civil do Governador

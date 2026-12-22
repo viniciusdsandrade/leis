@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 7.695, de 22 de dezembro de 2004
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 PUBLICADO NO OIAAIO Of!ICIAi NESTA DATA Em.. ~~. / .4~ O~ ..
 
 GASJN\_, t. t...., 1;1\_ r, , . ., . ., . .ul-

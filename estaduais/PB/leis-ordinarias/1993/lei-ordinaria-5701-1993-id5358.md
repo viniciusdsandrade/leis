@@ -13,39 +13,41 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.701, de 08 de janeiro de 1993
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 GOVERNO DA PARAÍBA
 
 LEI N. 0 s. 101 , de os de janeiro de 19 93
 
-Dispõe sobre a remuneraç ão dos integrantes da Polícia Militar do Estado da Paraíba, e dá outras providênc ias.
+Dispõe sobre a remuneração dos integrantes da Polícia Militar do Estado da Paraíba, e dá outras providências.
 
-O GOVERNA DOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
+O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-### TÍTULO I Das Disposiçõ es Prelimina res
+### TÍTULO I Das Disposições Preliminares
 
-**Art. 10** - Esta Lei regula a remuneraç ão dos integrantes da Polícia Militar do Estado da Paraíba, da Ativa e na I- natividad e Remunerad a, observada s as disposiçõ es dos parágrafo s 10 e 11 do artigo 42 da Constituiç ão Federal, os parágrafo s 12 e 13 do artigo 41 da Constituiç ão Estadual, e as disposiçõ es da Lei Complemen tar no 11, de 11 de setembro de 1991.
+**Art. 10** - Esta Lei regula a remuneração dos integrantes da Polícia Militar do Estado da Paraíba, da Ativa e na I- natividade Remunerada, observadas as disposições dos parágrafos 10 e 11 do artigo 42 da Constituição Federal, os parágrafos 12 e 13 do artigo 41 da Constituição Estadual, e as disposições da Lei Complementar no 11, de 11 de setembro de 1991.
 
-**Art. 20** - A estrutura remunerat ória dos servidore s militares estaduais tem a seguinte constituiç ão:
+**Art. 20** - A estrutura remuneratória dos servidores militares estaduais tem a seguinte constituição:
 
 I - Soldo;
 
-II - Adicionai s;
+II - Adicionais;
 
 a) por tempo de serviço;
 
-b) de representa ção;
+b) de representação;
 
 c) de férias;
 
-d) de inatividad e.
+d) de inatividade.
 
-III - Indenizaç ões;
+III - Indenizações;
 
 a) diárias;
 
 b) ajuda de custo;
 
-c) transport e.
+c) transporte.
 
 CAE/nvs
 
@@ -105,15 +107,15 @@ pensar despesas realizadas em decorrência do exercício de suas fun çÕes ou d
 
 Art. 7Q - Auxílios são importâncias em pecúnia concedidos ao servidor militar estadual e sua familia para atender situações especiais ou fatos que tenham repercussão financeira no orçamento familiar.
 
-Art. 8Q - Gratificaçõe s são parcelas remuneratórias devidas ao servidor militar estadual pelo exercício, ou por condições reunidas ou adquiridas em virtude do exercício de atividades policiais militares.
+Art. 8Q - Gratificações são parcelas remuneratórias devidas ao servidor militar estadual pelo exercício, ou por condições reunidas ou adquiridas em virtude do exercício de atividades policiais militares.
 
-**Parágrafo único** - As Gratificaçõe s de Compensação Orgânica e de Habilitação Policial Militar são incorporáveis à remuneração do servidor militar estadual, quando da passagem para a Inatividade.
+**Parágrafo único** - As Gratificações de Compensação Orgânica e de Habilitação Policial Militar são incorporáveis à remuneração do servidor militar estadual, quando da passagem para a Inatividade.
 
 Art. 9Q - O direito de servidor militar estadual à remuneração tem início na data da sua inclusão, nomeação, matricula ou contratação tomando-se como base as datas declaradas nos respectivos atos.
 
 **Art. 10** - o direito do servidor militar estadual à remuneração cessa em virtude de anulação de inclusão, licenciamento, demissão, exclusão a bem da disciplina, perda do posto e patente, e falecimento.
 
-**Parágrafo único** - A remuneração a que faria jus, em vida, o servidor militar estadual falecido será paga aos seus beneficiário s habilitados até a conclusão do processo referente à Pensão Complementar .
+**Parágrafo único** - A remuneração a que faria jus, em vida, o servidor militar estadual falecido será paga aos seus beneficiários habilitados até a conclusão do processo referente à Pensão Complementar.
 
 ### TÍTULO II Da Remuneração do Servidor Militar Estadual
 
@@ -121,29 +123,29 @@ C A P ! T U L O I Do Soldo
 
 -4-
 
-**Art. 11** - A Tabe la de Sold os, com o res- e do Anex o Onic o dest a pect ivo esca lona men to vert ical , é a cons tant Lei.
+**Art. 11** - A Tabela de Soldos, com o rese do Anexo Onico desta pectivo escalonamento vertical, é a constant Lei.
 
-Pará graf o Onic o - A Tabe la de que trat a es- res arred onda dos para múl te artig o deve rá ser con stitu ída por valo tipl os de trin ta.
+Parágrafo Onico - A Tabela de que trata esres arredondados para múl te artigo deverá ser constituída por valo tiplos de trinta.
 
-C A P t T U L O II Dos Adic iona is
+C A P t T U L O II Dos Adicionais
 
-S E Ç Ã O I Do Adic iona l Por Temp o de Serv iço
+S E Ç Ã O I Do Adicional Por Tempo de Serviço
 
-**Art. 12** - o adic iona l por temp o de serv iço serv iço púb lico , incl u é devi do à razã o de um por cent o por ano de o sobr e o sold o do sive o pres tado como serv idor civi l, inci dind o serv idor mili tar es- post o ou grad uaçã o, a part ir da data em que serv iço. tadu al com pleta r 02 (doi s) anos de efet ivo
+**Art. 12** - o adicional por tempo de serviço serviço público, inclu é devido à razão de um por cento por ano de o sobre o soldo do sive o prestado como servidor civil, incidind o serv idor mili tar esposto ou graduação, a partir da data em que serviço. tadual completar 02 (dois) anos de efetivo
 
-- Pará graf o Onic o - O serv idor mili tar esta fará jus ao adic iona l de dual , quer na ativ a, quer na inat ivid ade, que com pleta r cada anuê - que trat a este artig o a part ir do mês em nio, comp utad os até a data de sua pass agem à inat ivid ade.
+- Pará graf o Onic o - O serv idor mili tar esta fará jus ao adicional de dual, quer na ativa, quer na inatividade, que completar cada anuêque trata este artigo a partir do mês em nio, computados até a data de sua passagem à inatividade.
 
-S E Ç Ã O II Do Adic iona l de Repr esen taçã o
+S E Ç Ã O II Do Adicional de Representação
 
 d~
 
-**Art. 13** - O Adic iona l de Rep rese ntaç ão é arci men to de desp esas vide ao serv idor mili tar esta dual para ress liare s aos inte gran - por comp romi ssos prof issio nais e soci ais pecu inat ivid ade. tes da corp oraç ão, quer na ativ a, quer na
+**Art. 13** - O Adicional de Representação é arcimento de despesas vide ao serv idor mili tar esta dual para ress liares aos integranpor compromissos profissionais e sociais pecu inatividade. tes da corporação, quer na ativa, quer na
 
-- Pará graf o Onic o - O adic iona l de repr esen , inci dind o sobr e o sol- taçã o é devi do a razã o de 1,0 (um inte iro) do do post o ou grad uaçã o.
+- Parágrafo Onico - O adicional de represen , incidindo sobre o soltação é devido a razão de 1,0 (um inteiro) do do posto ou graduação.
 
-S E Ç Ã O III Do Adic iona l de Inat ivid ade
+S E Ç Ã O III Do Adicional de Inatividade
 
-**Art. 14** - o adic iona l de inat ivid ade é de- utado para a inat ivid ade, vide em funç ão do temp o de serv iço, comp aeguin~ndi- inci dind o sobr e o sold o do poat o ou grad uaçã o, noa
+**Art. 14** - o adicional de inatividade é deutado para a inatividade, vide em funç ão do temp o de serv iço, comp aeguin~ndiinci dind o sobr e o sold o do poat o ou grad uaçã o, noa
 
 -5- ces:
 
@@ -153,13 +155,13 @@ II - 0,3 (três décimos), quando o tempo computado for igual ou superior a 30 (
 
 S E Ç Ã O IV Do Adicional de Férias
 
-**Art. 15** - Independentem ente de solicitação, será pago ao servidor militar estadual, por ocasião de suas férias regulamentar es, um adicional corresponden te a 1/3 (um terço) da r~ muneração do mês de início das férias, exceto se sustadas para gozo oportuno, ou se houver solicitação para convertê-las em tempo de serviço.
+**Art. 15** - Independentemente de solicitação, será pago ao servidor militar estadual, por ocasião de suas férias regulamentares, um adicional correspondente a 1/3 (um terço) da r~ muneração do mês de início das férias, exceto se sustadas para gozo oportuno, ou se houver solicitação para convertê-las em tempo de serviço.
 
 C A P ! T U L O III S E Ç Ã O 0 N I C A Da Diária, da Ajuda de Custo e do Transporte
 
 **Art. 16** - As indenizações de diárias, ajuda de custo e transporte são devidas de acordo com a legislação vige~ te para os servidores públicos civis do Estado.
 
-Parágrafo Onico - Portaria conjunta do Comandante-Ger al e Secretário da Administraçã o definirá os valores das diárias devidas aos servidores militares estaduais, reajustáveis na mesma data e no mesmo percentual dos servidores públicos civis.
+Parágrafo Onico - Portaria conjunta do Comandante-Geral e Secretário da Administração definirá os valores das diárias devidas aos servidores militares estaduais, reajustáveis na mesma data e no mesmo percentual dos servidores públicos civis.
 
 C A P ! T U L O IV
 
@@ -171,57 +173,57 @@ S E Ç Ã O II Do Au<Ílio-lnvolide~
 
 -6-
 
-**Art. 18** - O auxílio- invalide z é devido ao servido r militar estadua l, reformad o por incapaci dade definiti va e consider ado inválido , com base em laudo circunst anciado da Junta Especia l de Saúde da Corpora ção, no valor correspo ndente a 0,2 (dois décimos) inciden te sobre o soldo do seu posto ou graduaç ão.
+**Art. 18** - O auxílio-invalidez é devido ao servidor militar estadual, reformado por incapacidade definitiva e considerado inválido, com base em laudo circunstanciado da Junta Especia l de Saúde da Corpora ção, no valor correspo ndente a 0,2 (dois décimos) incidente sobre o soldo do seu posto ou graduação.
 
-C A P t T U L O V Das Gratific ações
+C A P t T U L O V Das Gratificações
 
-S E Ç Ã O I Da Gratific ação de Compens ação Orgânic a
+S E Ç Ã O I Da Gratificação de Compensação Orgânica
 
-**Art. 19** - A Gratific ação de Compens ação Orgânica é destinad a a compens ar os servido res militare s estadua is, ativos e inativos , pelos desgaste s físicos e psíquico s peculia res à carreira policia l militar .
+**Art. 19** - A Gratificação de Compensação Orgânica é destinada a compensar os servidores militares estaduais, ativos e inativos, pelos desgastes físicos e psíquicos peculiares à carreira policial militar.
 
-Parágraf o Onico - A Gratific ação de Compensação Orgânic a é devida à razão de 1,0 (um inteiro ), incidind o sobre o soldo do posto ou graduaçã o.
+Parágrafo Onico - A Gratificação de Compensação Orgânica é devida à razão de 1,0 (um inteiro), incidindo sobre o soldo do posto ou graduação.
 
-S E Ç Ã O II Da Gratific ação de Habilita ção Policia l Militar
+S E Ç Ã O II Da Gratificação de Habilitação Policial Militar
 
-**Art. 20** - A Gratific ação de Habilita ção Policial Militar é devida ao servido r militar estadua l pelos cursos realizad os, com aproveit amento, em qualque r posto ou graduaç ão, i~ corporá vel à remunera ção na Inativid ade, com os Índices calculad os sobre os respecti vos soldos, a seguir fixados:
+**Art. 20** - A Gratificação de Habilitação Policial Militar é devida ao servidor militar estadual pelos cursos realizados, com aproveitamento, em qualquer posto ou graduação, i~ corporá vel à remunera ção na Inativid ade, com os Índices calculad os sobre os respectivos soldos, a seguir fixados:
 
-I - Curso Superio r de Polícia (CSP): l,O(um inteiro) ;
+I - Curso Superior de Polícia (CSP): l,O(um inteiro);
 
-II - Curso de Aperfeiç oamento de Oficiais (CAO): 0,9 (nove décimos );
+II - Curso de Aperfeiç oamento de Oficiais (CAO): 0,9 (nove décimos);
 
-III - Curso de Formação de Oficiais (CF0):0, 8 (oito décimos );
+III - Curso de Formação de Oficiais (CF0):0,8 (oito décimos);
 
-IV - Curso de Habilita ção de Oficiais (CHO): 0,7 (sete décimos );
+IV - Curso de Habilitação de Oficiais (CHO): 0,7 (sete décimos);
 
-V - Curso de Aperfeiç oamento de Sargento s (CAS): 0,65 (sessent a e cinco centési - mos);
+V - Curso de Aperfeiçoamento de Sargentos (CAS): 0,65 (sessenta e cinco centésimos);
 
 -7-
 
-VI - Curs o de Form ação de Sarg ento s (CFS) 0,6 (seis décim os);
+VI - Curso de Formação de Sargentos (CFS) 0,6 (seis décimos);
 
-VII - Curso de Form ação de Cabo s (CFC) 0,5 (cinc o décim os);
+VII - Curso de Formação de Cabos (CFC) 0,5 (cinco décimos);
 
-VIII - Curs o de Form ação de Sold ados (CFS d)0,4 (qua tro décim os).
+VIII - Curso de Formação de Soldados (CFSd)0,4 (quatro décimos).
 
-Pará grafo Onic o - O serv idor mili tar esta - erá a Grat ifica ção dual que poss uir mais de um curs o, some nte receb de maio r valo r.
+Pará grafo Onic o - O serv idor mili tar esta - erá a Gratificação dual que possuir mais de um curso, somente receb de maior valor.
 
-S E Ç Ã O III Da Grat ifica ção de Mag istér io
+S E Ç Ã O III Da Gratificação de Magistério
 
-**Art. 21** - Os serv idore s mili tares esta - ão lega l exig ida duai s, ativo s e inati vos, dete ntore s de habi litaç desig nado s pelo para o exer cício do mag istér io poli cial mili tar, mist eres , nos curso s Com anda nte-G eral da Polí cia Mili tar para tais istér io, atrib uída da Corp oraçã o, farão jus a Grat ifica ção de Mag medi ante a apli - por hora -aula efeti vame nte mini strad a, calcu lado nel PM, símb olo cação de índic es incid ente s sobre o soldo de Coro PM-1 4, na forma segu inte:
+**Art. 21** - Os serv idore s mili tares esta - ão legal exigida duais, ativos e inativos, detentores de habilitaç designados pelo para o exer cício do mag istér io poli cial mili tar, misteres, nos cursos Com anda nte-G eral da Polí cia Mili tar para tais istério, atribuída da Corporação, farão jus a Gratificação de Mag mediante a aplipor hora-aula efetivamente ministrada, calculado nel PM, símbolo cação de índices incidentes sobre o soldo de Coro PM-14, na forma seguinte:
 
-I - Curs o Supe rior de Polí cia: 0,05 (cinc o centé simo s);
+I - Curs o Supe rior de Polí cia: 0,05 (cinc o centésimos);
 
-II - Curs o de Aper feiço amen to de Ofic iais 0,04 (qua tro centé simo s);
+II - Curs o de Aper feiço amen to de Ofic iais 0,04 (quatro centésimos);
 
-III - Está gios , Curs os de Form ação, Espe cia- lizaç ão e Habi litaç ão e Habi litaç ão de Ofic iais: 0,03 (três centé simo s);
+III - Estágios, Cursos de Formação, Especialização e Habilitação e Habilitação de Oficiais: 0,03 (três centésimos);
 
-IV - Está gios , Curs os de Aper feiço amen to e de Form ação de Sarg ento s: 0,02 (dois centé simo s), e,
+IV - Estágios, Cursos de Aperfeiçoamento e de Formação de Sargentos: 0,02 (dois centésimos), e,
 
-V - Dema is Curs os ou Está gios da Corp ora- ção: 0,01 (um centé simo ).
+V - Demais Cursos ou Estágios da Corporação: 0,01 (um centésimo).
 
-§lQ - Os serv idore s mili tares estad uais o limi te máxim o de não pode rão, em nenhu ma hipó tese, ultra pass ar 10 (dez) hora s-au la sema nais.
+§lQ - Os serv idore s mili tares estad uais o limite máximo de não poderão, em nenhuma hipótese, ultrapassar 10 (dez) horas-aula semanais.
 
-§2Q - Apli ca-se aos prof esso res civi s, nos Para íba, o mesm o dive rsos Curs os da Polí cia Mili tar do Estad o da s mili tares esta - valo r da hora -aula calcu lada para os serv idore
+§2Q - Apli ca-se aos prof esso res civi s, nos Para íba, o mesm o dive rsos Curs os da Polí cia Mili tar do Estad o da s mili tares esta - valor da hora-aula calculada para os servidore
 
 -8-
 
@@ -249,39 +251,39 @@ S E Ç Ã O I Da Alimentação
 
 -9-
 
-Estad o, ser- ativa tem direi to a receb er alime ntaçã o, por conta do nça, ou da- vida em ranch o da Unida de ou da Sub-U nidad e a que perte do seu horá- quela que for mais próxi ma, sempr e que por impo sição ado a fa- rio de traba lho e distâ ncia de sua resid ência , for obrig zer refei ções fora dela.
+Estad o, serativa tem direito a receber alimentação, por conta do nça, ou davida em rancho da Unidade ou da Sub-Unidade a que perte do seu horáquela que for mais próxima, sempre que por imposição ado a fario de trabalho e distância de sua residência, for obrig zer refeições fora dela.
 
-§ lQ - Enten de-se tal bene fício aos aluno s res e de dos diver sos curso s da Corpo ração , aos preso s disci plina os na Corpo ra- justi ça, e ainda aos servi dores públi cos civis lotad lhos extra - ção, estes últim os somen te quand o convo cados para traba ordin ários .
+§ lQ - Entende-se tal benefício aos alunos res e de dos diver sos curso s da Corpo ração , aos preso s disci plina os na Corpo rajusti ça, e ainda aos servi dores públi cos civis lotad lhos extração, estes últimos somente quando convocados para traba ordinários.
 
-§ 2Q - A etapa de alime ntaçã o é a impo rtân- das três re- cia em dinhe iro nece ssári a, por mês, ao forne cimen to ar estad ual, feiçõ es básic as diári as, condi gnas, ao servi dor milit cruze iros) , fixad a por esta Lei em Cr$ 700.0 00,00 (sete cento s mil índic e da in reaju stáve l trime stralm ente, atrav és de Decre to, pelo flaçã o.
+§ 2Q - A etapa de alimentação é a importândas três recia em dinheiro necessária, por mês, ao fornecimento ar estadual, feições básicas diárias, condignas, ao servidor milit cruzeiros), fixada por esta Lei em Cr$ 700.000,00 (setecentos mil índice da in reajustável trimestralmente, através de Decreto, pelo flação.
 
-3Q - O servi dor milit ar estad ual, quand o § não tenha ran servi r em Desta came nto PM ou Sub-D estaca mento PM que OPM nas pro- cho organ izado , e não possa ser arran chado por outra à etapa de ximid ades, terá direi to à inden izaçõ es do valor igual alime ntaçã o fixad a no parág rafo anter ior.
+3Q - O servidor militar estadual, quando § não tenha ran servir em Destacamento PM ou Sub-Destacamento PM que OPM nas procho organizado, e não possa ser arranchado por outra à etapa de ximidades, terá direito à indenizações do valor igual alimentação fixada no parágrafo anterior.
 
-§ vedad o o desar ranch amen to para pa- 4Q - ~ dor milit ar es gamen to de etapa de alime ntaçã o em dinhe iro ao servi tiva e pe- tadua l, sob pena de respo nsabi lidad e civil , admi nistra a impla ntaçã o nal, do bene ficiá rio e da autor idade que deter mina r o e seus pará- do bene fício em desac ordo com o dispo sto neste artig grafo s.
+§ vedad o o desar ranch amen to para pa- 4Q - ~ dor militar es gamento de etapa de alimentação em dinheiro ao servi tiva e petadual, sob pena de responsabilidade civil, administra a implantação nal, do beneficiário e da autoridade que determinar o e seus parádo benefício em desacordo com o disposto neste artig grafos.
 
-SQ - A vanta gem prev ista neste artig o não § a mesma não se incor pora à remun eraçã o para nenhu m efeit o, e sobre excet o o Impo~ incid irá qualq uer vanta gem pecu niári a nem desco nto, to de Renda .
+SQ - A vantagem prevista neste artigo não § a mesma não se incorpora à remuneração para nenhum efeito, e sobre exceto o Impo~ incidirá qualquer vantagem pecuniária nem desconto, to de Renda.
 
-S E Ç Ã O II Do Farda mento
+S E Ç Ã O II Do Fardamento
 
-**Art. 25** - Os servi dores milit ares estad uais neces sário s da ativa têm direi to, por conta do Estad o, a unifo rmes de cama e de ao desem penho das suas atrib uiçõe s, inclu sive roupa
+**Art. 25** - Os servi dores milit ares estad uais necessários da ativa têm direi to, por conta do Estad o, a unifo rmes de cama e de ao desem penho das suas atrib uiçõe s, inclu sive roupa
 
 -10-
 
-oraçã o, de acord o banh o para os aluno s dos dive rsos curso s da Corp Com anda nte-G eral com as tabe las de distr ibui ção estab elec idas pelo da Corp oraçã o.
+oração, de acordo banho para os alunos dos diversos cursos da Corp Comandante-Geral com as tabelas de distribuição estabelecidas pelo da Corporação.
 
-§ lQ - O serv idor mili tar estad ual que per- havid o em Orga ni- der peça (s) do(s) seu(s ) unifo rme( s) em sinis tro cial mili tar, em zação Poli cial Mili tar, a bordo de viatu ra poli milit ar,de vida men te deslo came nto a serv iço ou em oper ação poli cial e da Unid ade,p or apura do em sind icân cia, deter mina da pelo Coma ndant extra ordi nário , a solic itaçã o do inter essa do, rece berá , em cará ter a(s), desd e que (s) peça (s) de unifo rme( s) perd ida(s ) ou dest ruíd impr udên cia ou im- fique comp rovad o não ter ocor rido negl igên cia, perí cia de sua part e.
+§ lQ - O serv idor mili tar estad ual que perhavido em Organider peça(s) do(s) seu(s) uniforme(s) em sinistro cial mili tar, em zação Poli cial Mili tar, a bordo de viatu ra poli militar,devidamente deslo came nto a serv iço ou em oper ação poli cial e da Unidade,por apurado em sindicância, determinada pelo Comandant extraordinário, a solicitação do interessado, receberá, em caráter a(s), desde que (s) peça(s) de uniforme(s) perdida(s) ou destruíd imprudência ou imfique comprovado não ter ocorrido negligência, perícia de sua parte.
 
-§2Q - Na hipó tese de ficar apura do have r o impr udên cia ou im- serv idor públ ico mili tar agido com negl igên cia, ou crim e mili tar, perí cia, ou em caso de trans gres são disc iplin ar ízo, medi ante des ficar á obrig ado a ress arci r integ ralm ente o preju ade crim inal e conto em folha , indep ende ntem ente da resp onsa bilid adm inist rativ a.
+§ 2Q - Na hipótese de ficar apurado haver o imprudência ou imserv idor públ ico mili tar agido com negl igên cia, ou crim e mili tar, perícia, ou em caso de transgressão disciplinar ízo, mediante des ficará obrigado a ressarcir integralmente o preju ade criminal e conto em folha, independentemente da responsabilid administrativa.
 
-3Q - A part ir da vigê ncia dest a Lei, § im- quer peça de uni- port ará em falta grav e, a come rcial izaçã o de qual forme perte ncen te a Faze nda Esta dual .
+3Q - A partir da vigência desta Lei, § imquer peça de uniportará em falta grave, a comercialização de qual forme perte ncen te a Faze nda Esta dual .
 
-S E Ç Ã O III Da Inco rpora ção de Grat ifica ção
+S E Ç Ã O III Da Incorporação de Gratificação
 
-**Art. 26** - O serv idor mili tar estad ual terá ições e nas mesm as inco rpora da à sua remu neraç ão, atend ida as cond 26.1 2.85 , e suas base s do art. 154 da Lei Comp leme ntar nQ 39, de reaju stáv el e in- ulte riore s mod ifica ções , como vanta gem pess oal, r da grat ifica ção corp oráv el à remu neraç ão na inati vida de, o valo requ erim ento ende - pelo exer cício do cargo comi ssion ado, medi ante reçad o ao Com anda nte-G eral da Corp oraçã o.
+**Art. 26** - O serv idor mili tar estad ual terá ições e nas mesmas incorporada à sua remuneração, atendida as cond 26.12.85, e suas bases do art. 154 da Lei Complementar nQ 39, de reajustável e inulteriores modificações, como vantagem pessoal, r da gratificação corp oráv el à remu neraç ão na inati vida de, o valo requerimento endepelo exercício do cargo comissionado, mediante reçado ao Comandante-Geral da Corporação.
 
-S E Ç Ã O IV Da Assi stênc ia à Saúd e
+S E Ç Ã O IV Da Assistência à Saúde
 
-**Art. 27** - o Estad o da Para íba prop orcio nará e aos seus depe n- ao serv idor mili tar estad ual, ativo e inati vo, ica, amb ulato rial, dent es, assis tênc ia méd ico-h ospi talar , odon tológ nizaç ões de saú- farm acêu tica e labo rato rial, atrav és de suas orga
+**Art. 27** - o Estad o da Para íba prop orcio nará e aos seus depenao serv idor mili tar estad ual, ativo e inati vo, ica, ambulatorial, dentes, assistência médico-hospitalar, odontológ nizações de saúfarmacêutica e laboratorial, através de suas orga
 
 -11-
 
@@ -289,155 +291,157 @@ de, de acordo com o disposto nesta Lei e outros dispositivos legais pertinentes.
 
 § lQ - Os recursos para a assistência de que trata este artigo, provirão de verbas consignadas no Orçamento do Estado.
 
-§ 2Q - Fica mantida a contribuição de 3% (três por cento) do soldo do servidor militar estadual da Ativa para o FUNDO DE SAODE,que será regulamentad o por Ato do Chefe do Poder Executivo, por proposta do Comandante-G eral, no prazo de 60 (sessenta) dias, a contar da publicação desta Lei.
+§ 2Q - Fica mantida a contribuição de 3% (três por cento) do soldo do servidor militar estadual da Ativa para o FUNDO DE SAODE,que será regulamentado por Ato do Chefe do Poder Executivo, por proposta do Comandante-Geral, no prazo de 60 (sessenta) dias, a contar da publicação desta Lei.
 
-§ 3Q - Será facultado aos servidores militares estaduais inativos e às pensionistas dos servidores militares estaduais já falecidos, ou que vierem a falecer, contribuir pa ra o FUNDO DE SAÚDE, no mesmo percentual do parágrafo anterior,de~ de que o requeira ao Comandante-G eral.
+§ 3Q - Será facultado aos servidores militares estaduais inativos e às pensionistas dos servidores militares estaduais já falecidos, ou que vierem a falecer, contribuir pa ra o FUNDO DE SAÚDE, no mesmo percentual do parágrafo anterior,de~ de que o requeira ao Comandante-Geral.
 
-**Art. 28** - Para os efeitos do artigo anterior, a internação do servidor militar estadual ou de seus dependentes em clínica ou hospital, especializad o ou não, somente será autorizada pelo Diretor-Gera l do Hospital da Polícia Militar, ou pelos Oficiais do QOSPM Chefes dos Ambulatórios da Corporação, sem pre que possível, após ouvido aquele Diretor Executivo.
+**Art. 28** - Para os efeitos do artigo anterior, a internação do servidor militar estadual ou de seus dependentes em clínica ou hospital, especializado ou não, somente será autorizada pelo Diretor-Geral do Hospital da Polícia Militar, ou pelos Oficiais do QOSPM Chefes dos Ambulatórios da Corporação, sem pre que possível, após ouvido aquele Diretor Executivo.
 
 Parágrafo Onico - Em qualquer hipótese, o pagamento obedecerá aos critérios adotados pelo Sistema Unificado de Saúde (SUS).
 
-**Art. 29** - A fim de assegurar uma melhor assistência a saúde dos integrantes da Corporação, e dos seus dependentes, o Comandante-G eral poderá firmar convênios com hospitais de outras Corporações e das Forças Armadas, inclusive com hos pitais e clínicas particulares .
+**Art. 29** - A fim de assegurar uma melhor assistência a saúde dos integrantes da Corporação, e dos seus dependentes, o Comandante-Geral poderá firmar convênios com hospitais de outras Corporações e das Forças Armadas, inclusive com hos pitais e clínicas particulares.
 
-**Art. 30** - As normas, condições de atendimento e formas de indenização, serão reguladas por Ato do Chefe do Poder Executivo, mediante proposta do Comandante-G eral da Corporação, no prazo de 60 (sessenta) dias, a contar da publicação Lei.
+**Art. 30** - As normas, condições de atendimento e formas de indenização, serão reguladas por Ato do Chefe do Poder Executivo, mediante proposta do Comandante-Geral da Corporação, no prazo de 60 (sessenta) dias, a contar da publicação Lei.
 
 -12-
 
-S E Ç Ã O V Da Conv ersão em Pecú nia
+S E Ç Ã O V Da Conversão em Pecúnia
 
-**Art. 31** - O serv idor mili tar estad ual da (um terço ) da li- ativa terá dire ito a conv ersão em pecú nia de 1/3 como base a sua cenç a prêm io, medi ante requ erim ento, toma ndo-s e remu neraç ão no mês da conc essão .
+**Art. 31** - O serv idor mili tar estad ual da (um terço) da liativa terá direito a conversão em pecúnia de 1/3 como base a sua cença prêmio, mediante requerimento, tomando-se remuneração no mês da concessão.
 
-Pará grafo Onic o - A conv ersão de que trata de remu neraç ão, este artig o será calcu lada à base de 01 (um) mês para cada mês conv ertid o.
+Parágrafo Onico - A conversão de que trata de remuneração, este artigo será calculada à base de 01 (um) mês para cada mês convertido.
 
-T 1 T U L O III Das Disp osiçõ es Dive rsas
+T 1 T U L O III Das Disposições Diversas
 
-C A P 1 T U L O I Das Disp osiçõ es Espe ciais
+C A P 1 T U L O I Das Disposições Especiais
 
-**Art. 32** - Os serv idore s mili tares estad uais o poli cial mili tar julga dos defin itiva men te incap azes para a funçã posto ou grad ua- serão refor mado s com remu neraç ão integ ral de seu ção, indep ende ntem ente de seu temp o de serv iço.
+**Art. 32** - Os serv idore s mili tares estad uais o poli cial mili tar julgados definitivamente incapazes para a funçã posto ou graduaserão reformados com remuneração integral de seu ção, independentemente de seu tempo de serviço.
 
-§ lo - Se a incap acida de resu ltar de lesão cício de funçã o po ou enfer mida de adqu irida em cons equê ncia de exer erá o soldo do licia l mili tar, o serv idor mili tar estad ual receb perc eber á, a part ir posto ou da gradu ação imed iatam ente supe rior e ou grad uaçã o. da refor ma, remu neraç ão integ ral do seu novo posto
+§ lo - Se a incapacidade resultar de lesão cício de função po ou enfermidade adquirida em consequência de exer erá o soldo do licia l mili tar, o serv idor mili tar estad ual receb perceberá, a partir posto ou da graduação imediatamente superior e ou graduação. da reforma, remuneração integral do seu novo posto
 
-**§ 20** - A refor ma será prec edid a de comp eten Inqu érito Sani tário te apur ação , atrav és de Ates tado de Orige m ou à data da inva li- de Orige m, retro agin do seus efei tos, entr etan to, dez.
+**§ 20** - A reforma será precedida de competen Inquérito Sanitário te apuração, através de Atestado de Origem ou à data da invalide Origem, retroagindo seus efeitos, entretanto, dez.
 
-**§ 30** - As disp osiçõ es deste artig o aplic am- s, exclu ído o di se aos serv idore s mili tares estad uais já refor mado atras adas . reito à perce pção de difer ença s de remu neraç ões
+**§ 30** - As disposições deste artigo aplicams, excluído o di se aos serv idore s mili tares estad uais já refor mado atrasadas. reito à percepção de diferenças de remunerações
 
-**Art. 33** - O serv idor mili tar estad ual tran~ tese de medi da ferid o para a reser va ou refor mado , exce to na hipó de Just ifica ção ou disc iplin ar, deco rrent es de decis ão do Cons elho , ou este ja per- do Cons elho de Disc iplin a, e que venh a a perc eber se em ativi dade es- cebe ndo, remu neraç ão infe rior a que rece beria dent e ao valo r da tives se, fará jus a uma comp leme ntaçã o corre spon difer ença enco ntrad a.
+**Art. 33** - O serv idor mili tar estad ual tran~ tese de medida ferido para a reserva ou reformado, exceto na hipó de Justificação ou disciplinar, decorrentes de decisão do Conselho , ou este ja perdo Conselho de Disciplina, e que venha a perceber se em atividade escebendo, remuneração inferior a que receberia dente ao valor da tivesse, fará jus a uma complementação correspon diferença encontrada.
 
 -13-
 
-§ lQ - A vant agem pre vist a nest e arti go se- uner ação , a fim de que s~ rá paga a títu lo de com plem enta ção de rem da ativ a, e sobr e ela não ja man tida a equ ival ênc ia com o pess oal inci dirá nenh uma vant agem pec uniá ria.
+§ lQ - A vantagem prevista neste artigo seuneração, a fim de que s~ rá paga a título de complementação de rem da ativa, e sobre ela não ja mantida a equivalência com o pessoal incidirá nenhuma vantagem pecuniária.
 
-ar § 2Q - A com plem enta ção inst ituí da nest e dua l enqu adra do em uma tigo só é dev ida ao serv idor mil itar esta das situ açõ es segu inte s:
+ar
 
-ada, a
+§ 2Q - A complementação instituída neste dual enquadrado em uma tigo só é devida ao servidor militar esta das situações seguintes:
 
-I - tran sfer ido para a rese rva rem uner ped ido, por con tar 30 (tri nta) ou mais anos de serv iço;
+ada,a
 
-II - tran sfer ido para a rese rva rem uner ada por ter atin gido o lim ite lega l de idade do post o ou grad uaçã o.
+I - transferido para a reserva remuner ped ido, por con tar 30 (tri nta) ou mais anos de serviço;
+
+II - transferido para a reserva remunerada por ter atingido o limite legal de idade do posto ou graduação.
 
 -
 
-§3Q - O serv idor mil itar esta dua l refo rma ame nto pelo Con selh o de Jus do "ex -off icio ", em dec orrê ncia de julg terá sua rem uner ação cal tific açã o ou pelo Con selh o de Dis cipl ina, o a que fize r jus, cor- cula da prop orci ona lme nte às quo tas de sold avo s), tend o dire ito a tan- resp onde ndo cada uma a 1/30 (um trin ta de serv iço com putá veis tas quo tas de sold o quan tos fore m os anos para a inat ivid ade , na form a da Lei.
+§ 3Q - O servidor militar estadual reforma amento pelo Conselho de Jus do "ex-officio", em decorrência de julg terá sua remuneração cal tificação ou pelo Conselho de Disciplina, o a que fizer jus, corculada proporcionalmente às quotas de sold avos), tendo direito a tanrespondendo cada uma a 1/30 (um trinta de serviço computáveis tas quotas de soldo quantos forem os anos para a inatividade, na forma da Lei.
 
 que
 
-**Art. 34** - O serv idor mil itar esta dua l iço, ao ser tran sfer ido pa- con tar 30 (tri nta) ou mais anos de serv rem uner ação refe rent e ao ra a inat ivid ade , terá o cálc ulo de sua sup erio r a que pos suia sold o do post o ou grad uaçã o ime diat ame nte no serv iço ativ o.
+**Art. 34** - O servidor militar estadual iço, ao ser transferido pacon tar 30 (tri nta) ou mais anos de serv remuneração referente ao ra a inatividade, terá o cálculo de sua superior a que possuia soldo do posto ou graduação imediatamente no serviço ativo.
 
-di- Pará graf o Onic o - O Cor onel PM, nas con rem uner ação refe rido ao ções dest e arti go, terá o cálc ulo da sua 0,2 (doi s déci mos ). sold o de seu próp rio pos to, acre scid o de
+di- Parágrafo Onico - O Coronel PM, nas con remuneração referido ao ções deste artigo, terá o cálculo da sua 0,2 (dois décimos). sold o de seu próp rio pos to, acre scid o de
 
-rcid o
+rcido
 
-**Art. 35** - O Cor onel PM que hou ver exe por perí odo igua l ou s~ o Carg o de Com anda nte- Gera l da Cor pora ção, ser exon erad o, pod erá ser per ior a 02 (doi s) anos con secu tivo s, ao a ped ido, com rem uner ação tran sfer ido para a rese rva rem uner ada, inte gra l do Pos to.
+**Art. 35** - O Coronel PM que houver exe por período igual ou s~ o Cargo de Comandante-Geral da Corporação, ser exonerado, poderá ser perior a 02 (dois) anos consecutivos, ao a pedido, com remuneração transferido para a reserva remunerada, inte gra l do Pos to.
 
-i- Pará graf o Onic o - Idên tico ben efíc io apl içõe s dest e arti go,d esd e que ca-s e ao Coro nel PM da ativ a, nas cond praz o máxi mo de trin ta requ eira sua pass agem à inat ivid ade , no
+i- Parágrafo Onico - Idêntico benefício apl ições deste artigo,desde que ca-se ao Coronel PM da ativa, nas cond prazo máximo de trinta requeira sua passagem à inatividade, no
 
 -14-
 
 dias , a cont ar da publ icaç ão dest a Lei.
 
-**Art. 36** - O serv idor mili tar esta dual que no Esta tuto dos Poli - reto rnar ao serv iço ativ o, na form a prev ista jus à remu nera ção na for ciai s-M ilita res, ou for rein tegr ado, fará equi vale ntes , na con- ma estip ulad a nest a Lei, para as situ açõe s reto rno ou da rein te- form idad e do que for esta bele cido no ato do graç ão.
+**Art. 36** - O serv idor mili tar esta dual que no Estatuto dos Poliretornar ao serviço ativo, na forma prevista jus à remuneração na for ciais-Militares, ou for reintegrado, fará equivalentes, na conma estipulada nesta Lei, para as situações retorno ou da reinteformidade do que for estabelecido no ato do gração.
 
-Pará graf o Onic o - Se o serv idor mili tar es- odos ante rior es à data tadu al fize r jus a paga ment o rela tivo a perí renç a entr e a impo rtân - do reto rno ou rein tegr ação , rece berá a dife rece bida dos cofr es pú- cia apur ada no ato do ajus te de cont as e a paga s à sua fam ília, blic os a qual quer títu lo, incl usiv e àque las no mesm o perí odo, corr igid a mon etari ame nte.
+Pará graf o Onic o - Se o serv idor mili tar esodos ante rior es à data tadual fizer jus a pagamento relativo a perí rença entre a importândo retorno ou reintegração, receberá a dife recebida dos cofres púcia apur ada no ato do ajus te de cont as e a paga s à sua fam ília, blic os a qual quer títu lo, incl usiv e àque las no mesmo período, corrigida monetariamente.
 
-**Art. 37** - O serv idor mili tar esta dual da empr ego ou funç ão púb li- ativ a, agre gado por have r acei tado carg o, inist raçã o indi reta , ca temp orár ia, não elet iva, aind a que na adm jus ao adic iona l de enqu anto perm anec er ness a situ ação , não fará repr esen taçã o, prev isto nest a Lei.
+**Art. 37** - O serv idor mili tar esta dual da emprego ou função públiativa, agregado por haver aceitado cargo, inistração indireta, ca temporária, não eletiva, ainda que na adm jus ao adicional de enquanto permanecer nessa situação, não fará representação, previsto nesta Lei.
 
-**Art. 38** - Susp ende -se temp orar iame nte o di- ção, quan do: reit o do serv idor mili tar esta dual a remu nera
+**Art. 38** - Suspende-se temporariamente o dição, quando: reit o do serv idor mili tar esta dual a remu nera
 
-I - em lice nça para trat ar de inte ress e PªE ticu lar;
+I - em licença para tratar de interesse PªE ticular;
 
-II - opta r pela remu nera ção do carg o, emp rego ou funç ão públ ica temp orár ia, não e- letiv a;
+II - optar pela remuneração do cargo, emprego ou função pública temporária, não eletiva;
 
-III - na situ ação de dese rtor .
+III - na situação de desertor.
 
-**Art. 39** - O serv idor mili tar esta dual da em quai sque r circ uns ativ a cons ider ado desa pare cido ou extr avia do, teria m dire ito à pens ão tânc ias, terá sua remu nera ção paga aos que (sei s) mese s, após o resp ecti va, dura nte o perí odo máxi mo de 06 s na form a da Lei à qual far-se-á a hab ilita ção dos ben efic iário pens ão, cess ando o paga ment o da remu nera ção.
+**Art. 39** - O serv idor mili tar esta dual da em quaisquer circuns ativa considerado desaparecido ou extraviado, teriam direito à pensão tâncias, terá sua remuneração paga aos que (seis) meses, após o respectiva, durante o período máximo de 06 s na forma da Lei à qual far-se-á a habilitação dos beneficiário pensão, cessando o pagamento da remuneração.
 
-**Art. 40** - Os depe nden tes dos serv idor es mi- ão Com plem entar , obse r lita res esta duai s fale cido s farã o jus a Pens
+**Art. 40** - Os dependentes dos servidores mião Complementar, obser litares estaduais falecidos farão jus a Pens
 
--15- vadas as disposiç ões da Lei Complem entar nQ 39, de 26.12.85 ,da Lei no 4.835, de 01.07.86 e suas ulterior es modific ações.
+-15- vadas as disposiç ões da Lei Complem entar nQ 39, de 26.12.85 ,da Lei no 4.835, de 01.07.86 e suas ulteriores modificações.
 
-C A P ! T U L O II Dos Depende ntes
+C A P ! T U L O II Dos Dependentes
 
-**Art. 41** - São consider ados depende ntes do servido r militar estadua l, para os efeitos desta Lei:
+**Art. 41** - São considerados dependentes do servidor militar estadual, para os efeitos desta Lei:
 
-I - cônjuge ou companh eira(o);
+I - cônjuge ou companheira(o);
 
-II - filha solteira que não exerça função re munerad a;
+II - filha solteira que não exerça função re munerada;
 
-III - filho inválido ou interdit o;
+III - filho inválido ou interdito;
 
-IV - filho estudan te solteiro , menor de 25 (vinte e cinco) anos, que não exerça atividade remuner ada;
+IV - filho estudante solteiro, menor de 25 (vinte e cinco) anos, que não exerça atividade remunerada;
 
 V - filho solteiro menor de 21 (vinte e um) anos:
 
-VI - ascende nte sem rendime nto próprio , que viva exclusiv amente às expensa s do servidor militar estadua l.
+VI - ascendente sem rendimento próprio, que viva exclusivamente às expensas do servidor militar estadual.
 
-Parágraf o Onico - t consider ado filho para os fins desta Lei, aquele de qualque r condição , inclusiv e o entea- do, o adotado , o tutelado e o menor que, por decisão judicia l, viva sob a guarda e sustento do servido r militar estadua l.
+Parágrafo Onico - t considerado filho para os fins desta Lei, aquele de qualquer condição, inclusive o enteado, o adotado, o tutelado e o menor que, por decisão judicial, viva sob a guarda e sustento do servidor militar estadual.
 
-T ! T U L O IV Dos Descont os, Consign antes e Consign atários
+T ! T U L O IV Dos Descontos, Consignantes e Consignatários
 
-C A P ! T U L O I Dos Desconto s
+C A P ! T U L O I Dos Descontos
 
-**Art. 42** - Desconto é o abatime nto que pode sofrer a remunera ção do servidor militar estadua l, ativo e inativo, para cumprim ento de obrigaçõ es assumid as ou impostas em virtude de disposiç ão de Lei ou de Regulam ento.
+**Art. 42** - Desconto é o abatimento que pode sofrer a remunera ção do servidor militar estadua l, ativo e inativo, para cumprimento de obrigações assumidas ou impostas em virtude de disposição de Lei ou de Regulamento.
 
-§ lO - Os desconto s são classificados em obrigató rios e autoriza dos.
+§ lO - Os descontos são classificados em obrigatórios e autorizados.
 
-**§ 20** - Os desconto s obrigató rios têm prioridade sobre os autoriza dos.
+**§ 20** - Os descontos obrigatórios têm prioridade sobre os autorizados.
 
 -16-
 
-**Art. 43** - São descon tos obriga tórios:
+**Art. 43** - São descontos obrigatórios:
 
-I - contrib uição para o Institu to de Previdência do Estado da Paraíb a - IPEP -,p~ ra o pessoa l da Ativa;
+I - contribuição para o Instituto de Previdência do Estado da Paraíba - IPEP -,p~ ra o pessoal da Ativa;
 
-II - contrib uição para o FUNDO DE SAÚDE;
+II - contribuição para o FUNDO DE SAÚDE;
 
 III - impost os incide ntes sobre a remune ração, de acordo com a Lei;
 
-IV - indeniz ação à Fazend a Estadu al, em de- corrên cia de dívida ou de respon sabili- dade civil ou crimin al;
+IV - indenização à Fazenda Estadual, em decorrência de dívida ou de responsabilidade civil ou criminal;
 
-V - indeniz ação pela prestaç ão de assistê n- eia médico -hospi talar, por interm édio da Corpor ação;
+V - indenização pela prestação de assistêneia médico -hospi talar, por interm édio da Corporação;
 
-VI - pensão alimen tícia volunt ária ou judicial;
+VI - pensão alimentícia voluntária ou judicial;
 
-VII - prêmio destina do a seguro de vida em grupo e aciden tes pessoa is.
+VII - prêmio destinado a seguro de vida em grupo e acidentes pessoais.
 
-**Art. 44** - São descon tos autoriz ados os efetuados em favor de:
+**Art. 44** - São descontos autorizados os efetuados em favor de:
 
-I - entidad es consid eradas consig natária s;
+I - entidades consideradas consignatárias;
 
-II - Serviç o de Assist ência Social da Corporação;
+II - Serviço de Assistência Social da Corporação;
 
-III - Serviç o de Assist ência Judici ária da Corpor ação;
+III - Serviço de Assistência Judiciária da Corporação;
 
-IV - Creche s da Políci a Milita r;
+IV - Creches da Polícia Militar;
 
-V - agente s do Sistem a Financ eiro de Habitação;
+V - agentes do Sistema Financeiro de Habitação;
 
-VI - locado r de casa ou apartam ento para re- sidênc ia do consig natário ;
+VI - locador de casa ou apartamento para residência do consignatário;
 
-VII - Fundo Especi al da Políci a Milita r do Es tado da Paraíb a - FEPM;
+VII - Fundo Especial da Polícia Militar do Es tado da Paraíba - FEPM;
 
-VIII - outros fins de interes se da Corpor ação, median te determ inação do Comand ante-Ge - ral.
+VIII - outros fins de interesse da Corporação, mediante determinação do Comandante-Geral.
 
 -17- C A P ! T U L O II Dos Consignantes e Consignatários
 
@@ -463,67 +467,67 @@ II - Aquisição de Fardamentos para a Policia Militar.
 
 -18-
 
-**Art. 51** - Fica m revo gad as, exp ress a ou im- plic itam ente , toda s as disp osiç ões gera is ou esp ecia is rela tiva s à mat éria por ela disc ipli nad a, e em esp ecia l:
+**Art. 51** - Ficam revogadas, expressa ou implicitamente, todas as disposições gera is ou especiais relativas à matéria por ela disciplinada, e em esp ecial:
 
-I - a Lei n2 4.41 0, de 12 de ago sto de 1982 ;
+I - a Lei n2 4.410, de 12 de agosto de 1982;
 
-II - a Lei n2 4.58 9, de 19 de junh o de 1984 ;
+II - a Lei n2 4.589, de 19 de junho de 1984;
 
-III - a Lei n2 4.67 4, de 09 de junh o de 1985 ;
+III - a Lei n2 4.674, de 09 de junho de 1985;
 
-IV - os arti gos 32, 72 e 82 da Lei n2 4.81 6, de 03 de junh o de 1986 ;
+IV - os artigos 32, 72 e 82 da Lei n2 4.81 6, de 03 de junho de 1986;
 
-V - os arti gos 20 e 23 da Lei no 4.83 0, de 14 de junh o de 1986 ;
+V - os artigos 20 e 23 da Lei no 4.830, de 14 de junho de 1986;
 
-VI - a Lei n2 4.93 0, de 30 de junh o de 1987 ;
+VI - a Lei n2 4.930, de 30 de junho de 1987;
 
-VII - o arti go 30 da Lei n2 4.95 6, de 21 de ago sto de 1987 ;
+VII - o artigo 30 da Lei n2 4.956, de 21 de agosto de 1987;
 
-VIII - a Lei n2 4.97 5, de 07 de outu bro de 1987 ;
+VIII - a Lei n2 4.975, de 07 de outubro de 1987;
 
-IX - o art. 20 da Lei no 5.30 7, de 14 de se- temb ro de 1990 .
+IX - o art. 20 da Lei no 5.307, de 14 de setembro de 1990.
 
-**Art. 52** - Esta Lei entr a em vigo r na data de sua pub lica ção , mas seus efei tos fina nce iros terã o vigê ncia a par tir de 03 de jane iro de 1993 .
+**Art. 52** - Esta Lei entra em vigor na data de sua publicação, mas seus efeitos fina nceiros terão vigência a partir de 03 de janeiro de 1993.
 
-PALÃCIO DO GOVERNO DO ESTADO DA PARA!BA , em João Pess oa, 08 de jane iro de 1993 ; 1052 da Proc lama ção da Repúb lica .
+PALÃCIO DO GOVERNO DO ESTADO DA PARA!BA , em João Pess oa, 08 de jane iro de 1993 ; 1052 da Proc lama ção da República.
 
 ~ALDO CU GOVERNADOR
 
 -19-
 
-A N E X O 0 N I C O POLÍC IA MILITA R DO ESTADO DA PARAÍBA
+A N E X O 0 N I C O POLÍCIA MILITAR DO ESTADO DA PARAÍBA
 
-TABELA DE ESCALONAMENTO VERTIC AL COM O RESPEC TIVO SOLDO
+TABELA DE ESCALONAMENTO VERTICAL COM O RESPECTIVO SOLDO
 
 POSTO OU GRADUAÇÃO SÍMBOLO ESCALONAMENTO SOLDO
 
-CORONEL PM-14 100 4.000 .000,0 0
+CORONEL PM-14 100 4.000.000,00
 
-TENENTE-CORONEL PM-13 93 3.720 .000,0 0
+TENENTE-CORONEL PM-13 93 3.720.000,00
 
-PM-12 86 3.440 .010,0 0 MAJOR
+PM-12 86 3.440.010,00 MAJOR
 
-CAPITÃO PM-11 79 3.159 .990,0 0
+CAPITÃO PM-11 79 3.159.990,00
 
-10 TENENTE PM-10 72 2.BB0 .000,0 0
+10 TENENTE PM-10 72 2.BB0.000,00
 
-20 TENENTE PM-09 65 2.600 .010,0 0
+20 TENENTE PM-09 65 2.600.010,00
 
-PM-OB 57 2.200 .000,0 0 ASP. A OFICIA L
+PM-OB 57 2.200.000,00 ASP. A OFICIAL
 
-AL. OF. 30 ANO - 50 2.000 .010,0 0
+AL. OF. 30 ANO - 50 2.000.010,00
 
-AL. OF. 20 ANO - 43 1. 719 .990,0 0
+AL. OF. 20 ANO - 43 1. 719 .990,00
 
-- 36 1.440 .000,0 0 AL. OF. 10 ANO PM-07 57 2.200 .000,0 0 SUBTENENTE
+- 36 1.440.000,00 AL. OF. 10 ANO PM-07 57 2.200.000,00 SUBTENENTE
 
-10 SARGENTO PM-06 50 2.000 .010,0 0
+10 SARGENTO PM-06 50 2.000.010,00
 
-20 SARGENTO PM-05 43 1.719 .990,0 0
+20 SARGENTO PM-05 43 1.719.990,00
 
-30 SARGENTO PM-04 36 1.440 .000,0 0
+30 SARGENTO PM-04 36 1.440.000,00
 
-PM-03 29 1.160 .010,0 0 CABO PM-02 22 879.99 0,00 SOLDADO PM-01 14 560.01 0,00 SOLDADO RECRUTA
+PM-03 29 1.160.010,00 CABO PM-02 22 879.990,00 SOLDADO PM-01 14 560.010,00 SOLDADO RECRUTA
 
 -20- SECRETARIA DA ADMINISTRAÇÃO/POLÍCIA MILITAR TABELA DE DIÃRIAS
 
@@ -537,12 +541,12 @@ CARGO EM COMISSÃO OU FUNÇÃO DE CONFIANÇA, DAS-4 DE DIREÇÃO E ASSESSORAMENT
 
 CONT. SECRETARIA DA ADMINISTRAÇÃO/POLÍCIA MILITAR -21- TABELA DE DIÃRIAS CLASSIFICAÇÃO DO CARGO, EMPREGO OU FUNÇÃO NÍVEL, SÍMBOLO OU VALOR INTEGRAL VALOR PARCIAL VALOR INTEGRAL EQUIVALJ;:NCIA VALOR PARCIAL DA DIÃRIA CR$ DA DIÃRIA CR$ DA DIÃRIA CR$ DA DIÃRIA CR$ PARAÍBA OUTROS ESTADOS CARGO EM COMISSÃO OU FUNÇÃO DE CONFIANÇA, DAS-5 DE DIREÇÃO E ASSESSORAMENTO SUPERIOR OU DAS-6 EQUIVALENTE; GRUPO DIREÇÃO E ASSISTJ;:NCIA DAI-1 A DAI-6 INTERMEDIÃRIA OU EQUIVALENTE; GRUPO MAGIS 96.00 0,00 48.00 0,00 240.0 00,00 MAG-401.l 120.0 00,00 T~RIO (MAG-401.1 E MAG-401.2); GRUPO TRI: MAG-401.2 BUTAÇÃO, ARRECADAÇÃO E FISCALIZAÇÃO; GRU- TAF-500 PO OUTRAS ATIVIDADES AUXILIARES; GRUPO ATI-1300 T~CNICO AUXILIAR DE CONTROLE INTERNO, DA PM-7 SISTEMÁTICA DE CLASSIFICAÇÃO DE CARGOS DA PM-6
 
-LEI 3.625 /70, SUBTENENTE, lQ SARGENTO, 2Q PM-5 SARGENTO, 3Q SARGENTO. PM-4 DEMAIS CARGOS, EMPREGOS OU FUNÇÕES, CABO, -0- SOLDADO. PM-3 e PM-2 86.00 0,00 43.00 0,00 215.0 00,00 107.5 00,00 SECRETÃRIO DE ESTADO, SECRETÃRIO DE ESTA-SE-1 DO ADJUNTO. SE-2 328.0 00,00 164.0 00,00 984.0 00,00 492.0 00,00 PILOTO DE AERONAVE, MECÃNICO DE AERONAVE, -O- SE-3 E SE-4. 272.0 00,00 136.0 00,00 816.0 00,00 408.0 00,00 CONSULTOR JURÍDICO DO GOVERNADOR, CHEFE DAS-1 DE GABINETE DO GOVERNADOR, CHEFE DE GABI- DAS-2 NETE, DIRIGENTES MÁXIMOS DE AUTARQUIAS T! 248.0 00,00 124.0 00,00 744.0 00,00 TULARES DO GRUPO E ASSESSORAMENTO SUPERIOR, CLASSIFICADOS NOS SÍMBOLOS DAS-1 PM-14 ~''·ººº·ºº E DAS-2, AUXILIAR DE MECÃNICO DE AERONAVE E EM FUNÇÃO EQUIVALENTE, CORONEL.
+LEI 3.625 /70, SUBTENENTE, lQ SARGENTO, 2Q PM-5 SARGENTO, 3Q SARGENTO. PM-4 DEMAIS CARGOS, EMPREGOS OU FUNÇÕES, CABO, -0- SOLDADO. PM-3 e PM-2 86.00 0,00 43.00 0,00 215.0 00,00 107.5 00,00 SECRETÃRIO DE ESTADO, SECRETÃRIO DE ESTA- SE-1 DO ADJUNTO. SE-2 328.0 00,00 164.0 00,00 984.0 00,00 492.0 00,00 PILOTO DE AERONAVE, MECÃNICO DE AERONAVE, -O- SE-3 E SE-4. 272.0 00,00 136.0 00,00 816.0 00,00 408.0 00,00 CONSULTOR JURÍDICO DO GOVERNADOR, CHEFE DAS-1 DE GABINETE DO GOVERNADOR, CHEFE DE GABI- DAS-2 NETE, DIRIGENTES MÁXIMOS DE AUTARQUIAS T! 248.0 00,00 124.0 00,00 744.0 00,00 TULARES DO GRUPO E ASSESSORAMENTO SUPERIOR, CLASSIFICADOS NOS SÍMBOLOS DAS-1 PM-14 ~''·ººº·ºº E DAS-2, AUXILIAR DE MECÃNICO DE AERONAVE E EM FUNÇÃO EQUIVALENTE, CORONEL.
 
 **Art. 16** da Lei nQ de de ~~~~~~ ~~~ de 199
 
 -22-
 
-ADI C I ONAI S GRATIFICAÇÕES POST/GRAD TOTAL ESC SOLDO IND TEMP/SERV IND REPRESENTAÇÃO IND COMP/ORG IND HABILITAÇÃO CEL 100 4.000. 000,00 0,25 1.000. 000,00 1,00 4.000. 000,00 TC 93 3.720. 000,00 1,00 4.000. 000,00 1, ºº 4.000. 000,00 17.000 .000,0 0 0,20 744.00 0,00 1,00 3.720. 000,00 1,00 3.720. 000,00 0,90 3.348. 000,00 15.252 .000,0 0 MAJ 86 3.440. 010,00 0,15 516.00 1,50 1,00 3.440. 010,00 1,00 3.440. 010,00 0,80 2.758. 008,00 13.588 .039,5 0 CAP 79 3.159. 990,00 O, 10 315.99 9,00 1,00 3.159. 990,00 1,00 3.159. 990,00 0,80 2.527. 992,00 12.323 .961,0 0 1 TEN 72 2.880. 000,00 0,05 144.00 0,00 1,00 2.880. 000,00 1,00 2.880. 000,00 0,80 2 TEN 65 2.600. 010,00 0,00 2.304. 000,00 11. 088. ººº' ºº 0,00 1,00 2.600. 010,00 1,00 2.600. 010,00 0,80 2.080. 008,00 9.880. 038,00 ASP 57 2.280. 000,00 0,00 0,00 1,00 2.280. 000,00 1,00 2.280. 000,00 0,80 1.824. 000,00 8.664. 000,00 ST 57 2.280. 000,00 0,25 570.00 0,00 1,00 2.280. 000,00 1,00 2.280. 000,00 0,65 1.482. 000,00 8.892. 000,00 1 SGT 50 2.000. 010,00 O, 15 300.00 1,50 1,00 2.000. 010,00 1,00 2.000. 010,00 0,60 1.200. 006,00 7.500. 037,50 2 SGT 43 1.719. 990,00 O, 10 171. 999' ºº 1,00 1. 719.99 0,00 1,00 1. 719.99 0,00 0,60 1.031. 994,00 6.363. 963,00 3 SGT 72 .000' ºº 36 1.440. 000,00 0,05 1,00 1. 440.00 0 ,00 1,00 1.440. 000,00 0,60 864.00 0,00 5.256. 000,00 CB 29 1.160. 010,00 O, 10 116.00 1,00 1,00 1.160. 010,00 1,00 1.160. 010,00 0,50 580.00 5,00 4.176. 036,00 SD 22 879.99 0,00 0,00 0,00 1,00 879.99 0,00 1,00 879.99 0,00 0,40 351.99 6,00 2.991. 966,00 SD/REC 14 560.01 0,00 0,00 0,00 1,00 560.01 0,00 1,00 560.01 0,00 0,00 0,00 1. 680. 030' 00
+ADI C I ONAI S GRATIFICAÇÕES POST/GRAD TOTAL ESC SOLDO IND TEMP/SERV IND REPRESENTAÇÃO IND COMP/ORG IND HABILITAÇÃO CEL 100 4.000.000,00 0,25 1.000.000,00 1,00 4.000.000,00 TC 93 3.720.000,00 1,00 4.000.000,00 1,ºº 4.000.000,00 17.000.000,00 0,20 744.000,00 1,00 3.720.000,00 1,00 3.720.000,00 0,90 3.348.000,00 15.252.000,00 MAJ 86 3.440.010,00 0,15 516.001,50 1,00 3.440.010,00 1,00 3.440.010,00 0,80 2.758.008,00 13.588.039,50 CAP 79 3.159.990,00 O, 10 315.999,00 1,00 3.159.990,00 1,00 3.159.990,00 0,80 2.527.992,00 12.323.961,00 1 TEN 72 2.880.000,00 0,05 144.000,00 1,00 2.880.000,00 1,00 2.880.000,00 0,80 2 TEN 65 2.600.010,00 0,00 2.304.000,00 11.088.ººº'ºº 0,00 1,00 2.600.010,00 1,00 2.600.010,00 0,80 2.080.008,00 9.880.038,00 ASP 57 2.280.000,00 0,00 0,00 1,00 2.280.000,00 1,00 2.280.000,00 0,80 1.824.000,00 8.664.000,00 ST 57 2.280.000,00 0,25 570.000,00 1,00 2.280.000,00 1,00 2.280.000,00 0,65 1.482.000,00 8.892.000,00 1 SGT 50 2.000.010,00 O, 15 300.001,50 1,00 2.000.010,00 1,00 2.000.010,00 0,60 1.200.006,00 7.500.037,50 2 SGT 43 1.719.990,00 O, 10 171. 999'ºº 1,00 1.719.990,00 1,00 1. 719.990,00 0,60 1.031.994,00 6.363.963,00 3 SGT 72.000'ºº 36 1.440. 000,00 0,05 1,00 1. 440.00 0 ,00 1,00 1.440. 000,00 0,60 864.00 0,00 5.256. 000,00 CB 29 1.160.010,00 O, 10 116.001,00 1,00 1.160.010,00 1,00 1.160.010,00 0,50 580.005,00 4.176.036,00 SD 22 879.990,00 0,00 0,00 1,00 879.990,00 1,00 879.990,00 0,40 351.996,00 2.991.966,00 SD/REC 14 560.010,00 0,00 0,00 1,00 560.010,00 1,00 560.010,00 0,00 0,00 1.680.030'00
 
 ~

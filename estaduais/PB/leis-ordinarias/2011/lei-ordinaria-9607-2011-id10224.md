@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 9.607, de 21 de dezembro de 2011
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 Certifico, para os devidos fins. que esta
 
 LEI foi publicada no DOE, Na"" >C,.2i!:,\_Lj.:J... ...L:2.(>(( \_l:. . &:'l. !2l....cli:í.c,0.....~z(\_\_ Gerência t:.xeGulhnl de P.Uqi!'h"o de }\tos e ESTADO DA PARAíBA legisla';3o da Cata Civil do Govornador ASSEMBLÉIA LEGISLATIVA Casa de Epitácio Pessoa

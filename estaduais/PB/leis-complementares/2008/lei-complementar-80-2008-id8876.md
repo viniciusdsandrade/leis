@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 80, de 09 de janeiro de 2008
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 Cêtflfico, pãrã ós devidos fins, qtJe ez3' L&I foi publicada no DOE, nesta D~ta ..lo\_...1\_,\_l~\_tQ.....R,..., ~, · ~;,. ;. . ,,,.):nu10~. - '""~~J GerênOO. Executiva de Registro.de (\tos e
 
 LEI COMPLEMENTAR Nº .ao 'DE 09 DE Lc~f:;; zi:· ~ :·ela Casa CMt do Governador

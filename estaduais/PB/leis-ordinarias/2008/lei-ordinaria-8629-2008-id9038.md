@@ -13,24 +13,28 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.629, de 31 de julho de 2008
 
-Certifico, para os devidos fins, que esta , LEI foi publicada no DOE, nesta Data
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-\*~ O{t"C1J:?tq 5~ Ge ~n<;ia Executiva d" Registro d" Atos e I '!'i,~tlf(ãot!l Casa CiYil do Govamador
+Certifico, para os devidos fins, que esta
 
-ESTA DO DA PARAÍBA
+LEI foi publicada no DOE, neste Data 21/08 Vera súcia Ge Incia Executiva de Registro de Atos e Legislação di Casa Civil do Governador
 
-LEI N° 8.fi29 , DE ;\1 DE .1ln..HO DE 2008
+ESTADO DA PARAÍBA
 
-Inclui 110 Calendário Estadual o dia 05 de lIovembro como o Dia do Protético e dá outras providências.
+LEI N° 8.629 , DE 31 DE JULHO DE 2008
+
+Inclui no Calendário Estadual o dia 05 de novembro como o Dia do Protético e dá outras providências.
 
 O GOVERNADOR DO ESTADO DA PARAÍBA:
 
 Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-Art. }O Fica incluído no Calendário Estadual, o dia 05 de novembro como o Dia do Protético.
+**Art. 1º** Fica incluído no Calendário Estadual, o dia 05 de novembro como o Dia do Protético.
 
-Art. ZO Esta Lei entra em vigor na data de sua publ icação,
+**Art. 2°** Esta Lei entra em vigor na data de sua publicação.
 
-PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, :n de ,iulho de 2008; 1200 da Pwo\,m'ção d, R'públk, . ) . / (
+PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 31 de iulho de 2008; 120° da Proclamação da República.
 
-'-.. CÁSS~N~~ Governador
+-CÁSSIO CÚNHA LIMA
+
+Governador

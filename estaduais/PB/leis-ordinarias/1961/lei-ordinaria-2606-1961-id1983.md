@@ -13,64 +13,58 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.606, de 05 de dezembro de 1961
 
-GOV~RNO DA PARAIBA
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI N. 2 .606,d , 5 de Dezembro de 19 6 1
+LEI N. 2.606, de 5 de Dezembro de 1961
 
-Crio o munic.1pio de Areiol e d~ outraliJ providênciuQ.
+Cria o municipio de Areial
 
-o GovernacJor do Estado da Paralba: Faço ~obcr que o Pode r Lcgig lutivo decreta e cu sonciono n scguln- te Lei: Art. l~ - Fica criado o município de Areiol, tendo por s~dc a atual vila do mesmo nane, elcvodn ~ cntcgorin de cidade.
+e da outras providências.
 
-Pur~8rDfo Mic o - o municlpio de Arciul cOOlpreende o territ óri o dn vila do mesmo nane, excluído o povoodo de Montado, cem OQ ficguintcSI limi te,,:
+• Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-a) - Começam de Lngôa Sa l gada , Qegucm pelo eQtroda que pusso na c~ sa de Ucnnlnio do nocha}
+**Art. 1º** - Fica criado o município de Areial, tendo por séde a atual vila do mesmo nome, elevada à categoria de cidade.
 
-b) - ProBlWcgucm, dalí, at~ a lcançarem Q confrontação do p r ~ dio re- ~idenciQl pertencente 8 Pedro GenerosoJ
+**Parágrafo único** - o município de Areial compreende o território da vila do mesmo nome, excluído o povoado de Montada, com o seguintes limites:
 
-c) \_ Avançam em linha reto 6t~ encontrarem Q estrada que vem d· e Lngôa da Marcela, c ontin\lnndc- se por csso rodovia, ot~ atingirem o gung rlldo~ ro do açude de Luges,
+a) - Começam de Lagôa Salgada, seguem pela estrada que passa na ca sa de Ilermínio da Rocha;
 
-d) Dnli, degccrn pelo v~rzea que va i po.ra Gravatezinho, encontre.:! do 8 eetrudo q ue conduz ao gl tio Arara e segu ind o por LUllB nntiga rodovi a Dt~ chegorem ~Eil loculidade s Covão e Pedr inho dlÁgun,
+b) - Proseguem, dalí, até alcançarem a confrontação do prédio re videncial pertencente a Pedro Generosas
 
-e) \_ De Pedrinha d' Águo correm dito. limite. pelu e.trnda que lig8 aquele localidade nO luga r charnndo Cordeiro, encontrando o murco de pedra que gervc de diviso com Areia e Pocinhog , dai voltondo, pe l o~ l:iI!lite~ de Pc- cinhou, Dt~ Dlcllnçarem o ponto de partida, <..'11 tudo o mais rCli'peitoctuliJ Ui;! di- vis •• adotadas na Lei n~ 321, de B de Juneiro de 1 949 e nu Lei o~ 1.1 98 , de 2 de Abril de 1955.
+c) - Avançam em linha reta até encontrarem a estrada que vem d e Lagôa da Marcela, continuando-se por essa rodovia, até atingirem o sangradou ro do açude de Lages)
 
-Art .. 2~ - Ai! elciçõe~ para Prefeito, Vice\_Prefeito e Vereo d o rciôl r~ alizar-se-iío em doto de .. ignada pelo Tribunal [1egion8l Eleitoral, o b.ervodo o diliilpOlilto nO art. 17, le t ra Ild ll , do C ~)(Hgo Eleitoral vigente.
+d) - Dalí, descem pela várzea que vai para Gravatazinho, encontran do a estrada que conduz ao sítio Arara e seguindo por uma antiga rodovia até chegarem às localidades Covão e Pedrinha d'Águas
 
-Art. 3! \_ Fica extinto o Sub-Comi •• oriodo de POlicia do antigo di~ , , trito de Areial e criado em -cu lugar o Comis.oriado de Policia do municipio de igual denominaçno, com os fâlCUB re spectivos Quplcntcs, na f ormo estabe leci dn pelo Lei Estadual em vi8or.
+c) - De Pedrinha d'Água correm ditos limites pela catrada que 11ga aquela localidade ao lugar chamado Cardeiro, encontrando o marco de pedra que serve de divisa com Areia e Pocinhos, daí voltando, pelos limites de Pacinhos, até alcançarem o ponto de partida, em tudo o mais respeitadao ao diviana adotados na Lei n° 321, de 8 de Janeiro de 1949 e na Lei n° 1.198, de 2 de Abril de 1955.
 
-ITULj;' AL U f'.J IJ. U. ; ~. :' I .i ; .', i A ~
+**Art. 2º** - As eleições para Prefeito, Vice-Prefeito e Vereadores re alizar-se-ão em data designada pelo Tribunal Regional Eleitoral, obeervado o disposto no art. 17, letra "a", do Codigo Eleitoral vigente.
 
-I 'm, ,f. ,./..,/!. ,' 19 .:6./ ,(..'f' . ~ ' iU ' 1.i:. ~.6 ti,
+**Art. 3º** - Fica extinto o Sub-Comissariado de Polícia do antigo dis trito de Areial e criado em seu lugar o Comissariado de Polícia do município de igual denominação, com os seus respectivos suplentes, na forma estabeleci da pela Lei Estadual em vigor.
 
-Art . 4 2 - Para fozer face 8S despcsaa decorrente& da presente Lei, fica desde logo o Poder Executivo autorizado a abrir um cr~dito eQpecilll at~ a importância de Cr$ 250.000,00 (duzentoo e cincoenta mil cruzeiro .. ).
+PUBLEADO RJ D.U.
 
-**Art. 52** (VETADO)
+sup em 22 - 12 - 6 A
 
-Art. 6~ - Esta Lei entrará em vigor na dota de lilua publicação, revogados os disposiçÕes em contr~rio.
+**Art. 4º** - Para fazer face às despesas decorrentes da presente Lei, fica desde logo o Poder Executivo autorizado a abrir um crédito capecial até a importância de 0§ 250.000,00 (duzentos e cincoenta mil cruzeiros).
 
-, . ( Palucio do Governo do Es do da Pnralbn, c João Pe~8oa, 5 de De -\_.. , - zembro de 1961 1 722 do Pr oc1omnç - do Rep~b1ica /' /'
+**Art. 5º** - ... (VETADO)
+
+**Art. 6º** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário,
+
+Palácio do Govêrno do Estarto da Paraíba, em João Pessoa, 5 de De zembro de 1961, 72ª da Proclamação da República
+
+Sedis
 
 VETO PARCIAL
 
-Usando da faculdade que me concede o a rt. 52 , inciso Ir, da Consti tuição do Estado , VETO PARCIALMEN TE, o Dec r eto Le
+Usando da faculdade que me concede o art. 52, inciso II, da Constituição do Estado, VETO PARCIAIMENTE, o Decreto Le gislativo nº 337, de 23 de novembro p. passado, originário do Projeto de Lei nº 201/61 que cria o município de Areial e dá outras providências.
 
-g islativo n Q 337 , de 23 de novemb r o p . passado , originá r io do Pr ojeto de Lei n Q 201/61 que cria o município de Areial e dá
+No momento em que, por fôrça de emenda constitucio - nal, é deferida maior participação dos municípios na receitafe deral, sendo transferidos para êstes, tributos até então per - tencentes ao Estado, toma-se evidente que o interêsse público reclama a imediata instalação das novas comunas. Decorre, ademais, dessa providência que, logo no próximo exercício, pode rão essas unidades administrativas fruir os benefícios provindos da nova distribuição de rendas.
 
-outras providênc i as . No momento em que , por fBrça de emenda constitucio -
+Dessa forma, nego sanção ao art. 58 do Decreto em te la.
 
-nal , é deferida maior pa r t icipação dos municípios na r ece i ta:f'~ deral , se ndo t r ansfe ri dos p:!ra êstes , tributos fl té então per -
+Devolva-ge à Assembléia Legislativa, para os fins pre vistos no art. 33, § 39, da Constituição Estadual.
 
-tencentes ao Estado , torna-se evidente que o interêsse públ ico
+Palácio do Govêrno do Estado ...da-Paraiba em João Peg soa, 5 de Dezembro de 1961; 72º da Proclamação da República.
 
-reclama a imediata instclEl<;ão das novas comunas . Decorre , a -
-
-de mai s, dessa pi'ovidência que , logo no próx imo exe rcício, pod~
-
-rao essas unidades adm in is tra ti v a s fruir os benefício s p rovin-
-
-dos da nova distribuição de rendas . - ;:lesna forma , nego sançao ao art . 5 Q do Decreto em te la . Devol va-se à Assembléia l., egisla ti v a , para os fins:pr~
-
-vi s tos n o a rt. 33 , § 3 9 , da ConRtitui~ão Estadual .
-
-Palácio do Govêrno do
-
-soa , 5 de Dezembro de 1961 ; 129
+4 Fearo Morg Gondi GOVERNADO

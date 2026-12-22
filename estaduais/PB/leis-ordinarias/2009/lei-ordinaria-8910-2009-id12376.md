@@ -13,22 +13,28 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.910, de 02 de outubro de 2009
 
-é1ertifico , para os dev;dos fins, t! I ... lo L.EI foi publicada no DOE, nesta Data lo .1-123.. . 0 :3 { Uio. 16'-1 ;5 o( Cj
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-G erên cia Executiva de Registro de At(, . . f: I p(!I<; I;'.H";~q r!::l Casa Civillio Govpr!l;:! dl]
+Certifico, para os devidos tins, u t suta
+
+LEI foi publicada no DOE, nesta Data 03/ 10/09 Lista Luna sá Gerência Executiva de Registro de Atos e Lepretação da Casa Civil do Governador
 
 ESTADO DA PARAÍBA
 
-LEI NU 8.910 ,DE 02 DE OUTUBRO DE 2009.
+LEIN" 8.910 , DE 02 DE OUTUBRO DE 2009.
 
-Reconhece de Utilidade Pública o Núcleo Espírita Joana de Angelis - NEJ A, localizado no Município de Juripiranga, neste Estado.
+Reconhece de Utilidade Pública o Núcleo Espírita Joana de Angelis - NEJA, localizado no Município de Juripiranga, neste Estado.
 
-o Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta e eu sanciono a segu inte lei:
+O Governador do Estado da Paraíba:
 
-Art. 1· Fica reconhecida de Utilidade Pública o Núcleo Espíritn Joana de Angclls - NEJA, local izado no MlInicfpio de JlIripiranga, neste Estado.
+Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte lei:
 
-**Art. 2°** Esta Lei entra em vigor na dnta de sua publicação.
+**Art. 1º** Fica reconhecida de Utilidade Pública o Núcleo Espírita Joana de Angelis - NEJA, localizado no Município de Juripiranga, neste Estado.
 
-PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 02 de outubro de 2009: 12] 0 da Proclrunação da Repúbl ica.
+**Art. 2º** Esta Lei entra em vigor na data de sua publicação.
 
-,o~~
+PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 02 de outubro de 2009; 121º da Proclamação da República.
+
+JOSÉ TARGINO MARANHA
+
+Governador do Estado

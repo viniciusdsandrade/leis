@@ -13,76 +13,88 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.715, de 25 de fevereiro de 1993
 
-m GOVERNO DA PARAÍBA
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI N.º 5. 715 , de 25 de fevereiro de 19 93
+LEI N.° 5.715 , de 25 de fevereiro de 1993
 
-Reajusta venciment os, salários, gra- tificaçõe s e pensões dos servidore s civis do Poder Executivo , e dá outras providênc ias.
+Reajusta vencimentos, salários, gratificações e pensões dos servidores civis do Poder Executivo, e dá 04- tras providências.
 
-O GOVERNADOR DO ESTADO DA PARA1BA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
+O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 10** - Fica concedido reajuste de 206% (duzentos e seis por cento) sobre os venciment os dos servidore s públicos civis, do Poder Executivo vigentes no mês de janeiro.
+**Art. 1º** - Fica concedido reajuste de 2068 (duzentos e seis por cento) sobre os vencimentos dos servidores públicos civis, do Poder Executivo vigentes no mês de janeiro.
 
-lO - O reajuste será aplicado em duas parcelas, § não cumulativ as, sendo uma de 120% no mês de fevereiro e outra de 86% no mês de março.
+**§ 18** - O reajuste será aplicado em duas parcelas, não cumulativas, sendo uma de 120% no mês de fevereiro e outra de 868 no mês de marco.
 
-20 - Estende-s e as remuneraç ões dos cargos cernis § sionados o disposto neste artigo.
+$ 29 - Estende-se as remunerações dos cargos comis sionados o disposto neste artigo.
 
-**Art. 20** - O abono provisório concedido pela Lei no 5.671/92, permanece rá até a implantaçã o da segunda parcela do rea juste.
+**Art. 2º** - O abono provisório concedido pela Lei no 5.671/92, permanecerá até a implantação da segunda parcela do rea juste.
 
-**Art. 30** - Após a publicação da Lei Complemen tar o que se referem os artigos 30, XV, 32, Parágrafo Onico, e 38 da Constituiç ão do Estado, o Governado r do Estado implement ará com- plementaç ão salarial objetivand o a implantaçã o gradativa da isonomia de cargos.
+**Art. 3º** - Após a publicação da Lei Complementar o que se referem os artigos 30, XV, 32, Parágrafo Onico, e 38 da Constituição do Estado, o Governador do Estado implementará complementação salarial objetivando a implantação gradativa da isonomia de cargos.
 
 CAE/nvs
 
-. :.:J.;\L
+,OB 26 02 N...
 
-OL
+NADOR 3886575
 
 -2-
 
-**Art. 40** - O valor de cada quota do salário família, as pensões e provento s serão reajusta dos nas mesmas condiçõe s do artigo primeiro .
+**Art. 4º** - O valor de cada quota do salá-
 
-**Art. 50** - O reajuste de que trata esta
+rio família, as pensões e proventos serão reajustados nas mesmas condições do artigo primeiro.
 
-Lei não se aplica aos servidor es do Grupo Ocupaci onal Polícia Civil, símbolo GPC-600 .
+**Art. 5º** - O reajuste de que trata esta
 
-**Art. 60** - Fica transfor mada em complementação salaria l, nos mesmos valores e condiçõ es, a antecipa ção concedid a pelo Decreto no 15.109, de 29 de janeiro de 1993.
+Lei não se aplica aos servidores do Grupo Ocupacional Polícia Civil, símbolo GPC-600.
 
-**Art. 70** - O reajuste de que trata esta
+**Art. 6º** - Fica transformada em comple-
 
-Lei aplica-s e aos servidor es dos Órgãos da adminis tração indireta e fundacio nal.
+mentação salarial, nos mesmos valores e condições, a antecipação concedida pelo Decreto ne 15.109, de 29 de janeiro de 1993.
 
-**Art. 80** - Esta Lei entra em vigor na data de sua publicaç ão, retroagi ndo seus efeitos ao dia 10 de fevereiro.
+**Art. 7º** - O reajuste de que trata esta
 
-**Art. 90** - Revogam -se as disposiç ões em contrár io.
+Lei aplica-se aos servidores dos órgãos da administração indireta e fundacional.
 
-PALÃCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 25 de fevereir o de 1993; 1050 da Proclam ação da Repúblic a.
+**Art. 8º** - Esta Lei entra em vigor na da-
 
-Inaldo Rocha Leitão Secretá rio da Justiça , Cidadan ia e Meio Ambiente
+ta de sua publicação, retroagindo seus efeitos ao dia 18 de fevereiro.
 
-José Soares Nuto Secretá rio das Finanças
+**Art. 9º** - Revogam-se as disposições em
 
-Miguel Barreiro Neto Secretá rio da Agricul tura, Irrigaçã o e Abasteci mento
+contrário.
 
-Marcos Benjamin Soares Secretá rio da Seguranç a Pública
+PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA,
 
--3-
+em João Pessoa, 25 de fevereiro de 1993; 105º da Proclamação da República.
 
-Sebastiã o Guimarã es Vieira Secretá rio da Educação e Cultura
+GÓVERNADOR
 
-Zenóbio Toscano de Oliveira Secretá rio da Infra Estrutu ra
+Inaldo Rocha Leitão Secretário da Justiça, Cidadania e Meio Ambiente
 
-Newton Vital Figueire do Secretá rio da Saúde
+José Soares Nuto Secretário das Finanças
 
-Cícero Lucena Filho Secretá rio Chefe do Gabinete Civil
+Miguel Barreiro Neto Secretário da Agricultura, Irrigação e Abastecimento
 
-José Gomes Lima Irmão Secretá rio Chefe do Gabinete Militar
+Marcos Benjamin Soares Secretário da Segurança Pública
 
-Arthur Cunha Lima Secretá rio da Adminis tração, em exercíc io
+- 3-
 
-Fernando Rodrigu es Catão Secretá rio do Planejam ento
+Sebastião Guimarães Vieira Secretário da Educação e Cultura
 
-Sônia Maria Germano de Figueire do Secretá ria do Trabalho e Ação Social
+zenóbio Toscano de Oliveira Secretário da Infra Estrutura
 
-Arlindo Pereira de Almeida Secretá rio da Indústr ia, Comérci o, Turismo , Ciência e Tecnolo gia
+Newton Vital Figueiredo Secretário da Saúde
 
-Milton Gomes Soares Secretá rio de Controle da Despesa Pública
+Cícero Lucena Filho Secretário Chefe do Gabinete Civil
+
+José Gomes Lima Irmão Secretario Chefe do Gabinete Militar
+
+Arthur Cunha Lima Secretário da Administração, em exercício
+
+Fernando Rodrigues Catão Secretário do Planejamento
+
+Sônia Maria Germano de Figueiredo Secretária do Trabalho e Ação Social
+
+Arlindo Pereira de Almeida Secretário da Indústria, Comércio, Turismo, Ciência e Tecnologia
+
+Milton Gomes Soares Secretário de Controle da Despesa Pública

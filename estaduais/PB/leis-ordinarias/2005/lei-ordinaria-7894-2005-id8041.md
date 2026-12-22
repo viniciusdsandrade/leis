@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 7.894, de 19 de dezembro de 2005
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 PUBLICADO NO 1 lA''IU Urlull'l'- NESTA DATA ~~ EM:.... Jt... . \_{)\_\_5\_ ..../ ... .1 Casa Civil d.o Governader
 
 LEI N° 7 .894 'DE 19 DE DEZEMBRO DE 2005

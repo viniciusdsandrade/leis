@@ -13,22 +13,30 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.651, de 08 de setembro de 2008
 
-Ger.~n ct;"{ 1:x: :.urivn d;:; F: t"P.·~ , ~: ••• 1.· • ·,.,e l ,-.~., i·•ç' ..': ria Car.a Clv.l c1:.: C;:r.,•er.<JI.!•>r
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
+
+Certifico, para os devidos fins, que esi
+
+Lei loi publicada no DOE, nesia Date 09/09/04
+
+Gerência Executiva de Regisiro 42 At05 € Eno stacilo da Casa Civil do Governador
 
 ESTADO DA PARAÍBA
 
-LEJ No 8 .651 , DE 08 DE SETEMBRO DE 2008
+LEI N° 8.651 , DE 08 DE SETEMBRO DE 2008
 
-Concede o Título de C idadã Paraibana a Ministra Chefe da Casa Civil da Presidência da República, Dilma Vana Rousseff.
+Concede Título de Cidadã Paraibana a Ministra Chefe da Casa Civil da Presidência da República, Dilma Vana Rousseff.
 
-O GOVER NADOR DO ESTADO DA PARAÍBA :
+O GOVERNADOR DO ESTADO DA PARAÍBA:
 
 Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 1o** F ica concedido o T ítulo de Cidadã Paraibana a Ministra Chefe da Casa Civil da Presidência da Repúbli ca, Dilma Vana Ro usscff, pelos relevantes serviços prestados.
+**Art. 1°** Fica concedido o Título de Cidadã Paraibana a Ministra Chefe da Casa Civil da Presidência da República, Dilma Vana Rousseff, pelos relevantes serviços prestados.
 
-**Art. 2°** Esta Lei entra em v1gor na data de sua publicação.
+**Art. 2°** Esta Lei entra em vigor na data de sua publicação.
 
-PALÁC IO DO GOV ERNO DO ESTADO DA PARAÍBA, em João Pessoa, oa de s e t e mbro de 2008, 120° da Proclamação da República. ) ( '
+PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, o8 de setembro de 2008, 120° da Proelamação da Republica.
 
-Governador
+!'
+
+CÁSSIO CUNHA LIMA Governador

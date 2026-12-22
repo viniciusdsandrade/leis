@@ -13,26 +13,28 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.609, de 30 de junho de 1992
 
-GOVÊRN O DA PARAIBA
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI N. 0 5.609 , de 30 de junho de 19 92
+LEI N.° 5.609 , de 30 de junho de 1992
 
-Reconhe ce de Utilidad e Pública o Instituto Evangél ico Batista de Ação social, e dá outras providê ncias.
+Reconhece de Utilidade Pública o Instituto Evangélico Batista de Ação social, e dá outras providências.
 
-O GOVERN ADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanctono a seguinte Lei:
+O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 10** - Fica reconhec ido de Utilidad e Pública o Ins tituto Evangél ico Batista de Ação Social, com sede e foro no Município de João Pessoa, neste Estado.
+**Art. 1º** - Fica reconhecido de Utilidade Pública o Ins tituto Evangélico Batista de Ação Social, com sede e foro no Município de João Pessoa, neste Estado.
 
-**Art. 20** - Esta Lei entra em vigor na data de sua publicação .
+**Art. 2º** - Esta Lei entra em vigor na data de sua publicação.
 
-**Art. 30** - Revogam -se as disposiç ões em contrár io.
+**Art. 3º** - Revogam-se as disposições em contrário.
 
-PALÃCIO DO GOVERNO DO ESTADO DA PARAIBA, em João Pessoa, 30 de junho de 1992; 1040 da Proclama ção da Repúbli ca.
+PALÁCIO DO GOVERNO DO ESTADO DA PARAIBA, em João Pessoa, 30 de junho de 1992; 1048 da Proclamação da República.
 
-\_\_,{ .· / ) ·.~ . /'l~/~~ ~~ALDO CU~HA LIMA GOVERNADOR
+/ RONALDO CUNHA LIMA GOVERNADOR
 
-Inaldo Rocha Leitão Secretá rio da Justiça , Cidadan ia e Meio Ambiente
+Inaldo Rocha Leitão Secretário da Justiça, Cidadania e Meio Ambiente
 
-CAE/nvs
+CAE/nvs MALICADO NO D. OFICIAL
 
-fiWUCADO NO D. OFICIAL DFSTA DATA la\_ Qj \_\_ j Ol 1 It f..2-
+DESTA DATA
+
+07/1992 GLANETE CIVIL DO GOVERNADOR

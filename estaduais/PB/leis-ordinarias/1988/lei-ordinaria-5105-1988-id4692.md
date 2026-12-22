@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.105, de 02 de dezembro de 1988
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 ~A ~- OOV:f:RNO DA PARAÍBA
 
 LEI N. 0 s .1os , ele 02 de dezembro de 1988
@@ -23,32 +25,32 @@ O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo d,ecreta
 
 **Art. 19** - O § 19, do art. 10, da Lei n9 4.043, de 12 de j~ neiro de 1979, passa a vigorar com a seguinte redação:
 
-"Art . 1 O - ••••••••• ••••••••• ••••••••• ••••••••• ••••••••• •• . . . . . . . . . . . . .. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .. . .
+"Art . 1 O - ••••••••• ••••••••• ••••••••• ••••••••• ••••••••• •• ...........................................................................
 
-**§ 19** - Para inscrever -se em concurso público para o Grupo de que trata esta Lei, o candidato deverá possuir curso superior em Adminis tração, Contabilid ade, Direito, Economia ou Computaçã o".
+**§ 19** - Para inscrever -se em concurso público para o Grupo de que trata esta Lei, o candidato deverá possuir curso superior em Adminis tração, Contabilidade, Direito, Economia ou Computação".
 
 **Art. 29** - Esta Lei entra em vigor da data de sua publica - çao.
 
-**Art. 39** - Revogam-s e as disposiçõ es em contrário .
+**Art. 39** - Revogam-se as disposições em contrário.
 
-PALÃCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, de novembro de 1988; 1009 da Proclamaç ão da República .
+PALÃCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, de novembro de 1988; 1009 da Proclamação da República.
 
-\_\_s~~~(/ TARCISIO DE MIRANDA BURIT.f'
+\_\_s~~~(/ TARCISIO DE MIRANDA BURIT.f' GOVERNADOR
 
 Joseride Silveira de Lucena Secretário das Finanç~s
 
 Antonio Carlos Escorel de Almeida Secretário da Administr ação
 
-D. OFicr.AL PUBLICADO N O ,\ T A r>: 'T \ D Em \_\_ J?..J 1 . /"AZ \_\_\_ / 19'.Y?.
+D. OFicr.AL PUBLICADO N O ,\ T A r>: 'T \ D Em\_\_J?..J 1 . /"AZ \_\_\_/ 19'.Y?.
 
 E.P. GABINETE DO GOVERNADOR
 
-Ar t. 59 - Rev oga m-s e as dis po siç õe s em co ntr ári o.
+**Art. 59** - Revogam-se as dis posições em contrário.
 
-PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em Joã o Pe sso a, 02 de dez em bro de 198 8; 100 9 da Pro cla ma ção da Re púb lic a.
+PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em Joã o Pessoa, 02 de dezembro de 1988; 100 9 da Proclamação da Repúblic a.
 
-...s~~~} TARCISIO DE MIRANDA BURITY
+...s~~~} TARCISIO DE MIRANDA BURITY GOVERNADOR
 
-An ton io Ca rlo s Esc o 1 de Alm eid a S ret ári o da A
+Antonio Carlos Esco 1 de Almeida S retário da A
 
-on He nri que Se cre tár io Ch
+on Henrique Secretário Ch

@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 7.938, de 04 de janeiro de 2006
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 PUBLICADO NO 01ARIO OFICIAL NESTA DATA EM' 05......t J2...i. .../ . t2..6.. . C;~-~ Civil do Governador ESTADO DA PARAÍBA
 
 LEI Nº 7. 938 ,DE 04 DE JANEIRO DE2006

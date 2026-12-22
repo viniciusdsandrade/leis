@@ -13,20 +13,22 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 9.178, de 09 de julho de 2010
 
-Ltil foi publicada no DOE, nesta Dare
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-,~ !li//; 1!l:fOr: ,<
+Lal foi publicada no DOE, nesta Data 10/07/2010 Vera búcia 5á Gerência Executiva de Registro de Atos e 1 enslação da Casa Civil do Governado
 
---;erên ci a Exocutiva de Registro de Alos e I J:> nl<;lncan da Casa Civil do GovemaQo'
+LEIN° 9.178 , DE 09 DE JULHO DE 2010
 
-LEI N° 9.178 , DE 09 DE JULHO DE 2010 AUTORIA: DEPUTADO JOSÉ ALDEMIR
+AUTORIA: DEPUTADO JOSÉ ALDEMIR
 
 Concede o Título de Cidadão Paraibano ao Dr. Roberto Kalil Filho.
 
-o GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta c eu sanciono fi seguinte Lei:
+O GOVERNADOR DO ESTADO DA PARAÍBA:
 
-**Art. 10** Fica concedido o Título de Cidadão Paraibano ao Dr. Roberto Kalil Filho, pelo destaque na medicina cardiolágica no Brasil.
+Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 2** 0 Esta Lei entra em vigor na data de sua publicação.
+**Art. 1º** Fica concedido o Título de Cidadão Paraibano ao Dr. Roberto Kalil Filho, pelo destaque na medicina cardiolágica no Brasil.
 
-PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 09 de julho , de 2010; 1220 da Proclamação da Repliblica.
+**Art. 2°** Esta Lei entra em vigor na data de sua publicação.
+
+PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 09 julho , de 2010; 122° da Proclamação da República.

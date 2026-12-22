@@ -13,22 +13,24 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.546, de 10 de janeiro de 1992
 
-GOVÊR NO DA PARAIBA
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI N. 0 5. 546 , de 10 de janeiro de 19 92
+LEI N.° 5.546 , de 10 de janeiro de 1992
 
-Denomi na de DURVAL GUEDES, a Escola E~ tadual de lQ Grau de ACAO e dá outras provid ências .
+Denomina de DURVAL GUEDES, a Escola Es tadual de 18 Grau de ACAO e dá outras providências.
 
-O GOVER NADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanc10110 a seguinte Lei:
+O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-Art. lQ - Fica denomi nada de DURVAL GUEDES, a Escola Estadu al de lQ Grau de ACAO, no municí pio de Pitimbú -PB.
+**Art. 1º** - Fica denominada de DURVAL GUEDES, a Escola Estadual de 1º Grau de ACAO, no município de Pitimbú-PB.
 
-Art. 2Q - Esta Lei entrar á em vigor na data de sua pu blicaçã o, revoga das as dispos ições em contrá rio.
+**Art. 2º** - Esta Lei entrará em vigor na data de sua pu blicação, revogadas as disposições em contrário.
 
-PALÃCIO DO GOVERNO DO ESTADO DA PARA!BA, em João Pessoa, 10 de janeiro de 1992; 104Q da Proclam ação da Repúbl ica.
+PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 10 de janeiro de 1992; 1048 da Proclamação da República.
 
-CAE/nv s
+GOVERNADO
 
-PUJUC.~ 1 /) J'i') D. OFICIAL .•.. • ·' ('i; t'..\' f ~
+Sebastião Guimarães Vieira secretário da educação e/Cultura
 
-ç.!\_\_:/fc ..\_ \_\_ \_\_,,~/ \_\_/,:1 \_\_\_\_ ;e, \_\_~·:~\_\_:1!. \_,
+CAE/nvs MRTICADO NO D. OFICIAL
+
+ESTA DITA : 01 / 1992 GABINETE CIVIL DE NOV: ENADOR

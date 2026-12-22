@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 7.984, de 18 de abril de 2006
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 • PUBLICADO NO mARIo OFICIAL "'P" NESTA DATA . ~:;;r~ " .,,.- ~ •-.:. p:.;' .. ~ ......JII'~. " f. EM:;.Jl....I.o.4. . QQ.- ..t Cosa Civil d~ Goyernador .. ..,- . ::. '
 
 LEI N° 7 . 984 ,DE 18 DE ABRIL DE 2006

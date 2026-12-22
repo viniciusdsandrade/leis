@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.200, de 24 de novembro de 1989
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 GOVI~RNO DA PARAIBA
 
 LEI N.º 5.200 , de 24 de novembro de 1989

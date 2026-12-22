@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.488, de 03 de março de 2008
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 ~E}. foiApublicada no DOE, nesta Data ~~...,.,J;fl~,r. r ,4~~~~~~ ~~~ Ci53 •• ·• :~: ·.<:1(::: ;:.\. >:'!..;t;,,..,~ d(; Eogistm de Atos o Lc;; ·: · .: ; ·. · :.' '} C3~::.: Civ;i do Governador ESTADO DA PARAÍBA
 
 LEI No 8.488 , DE 03 DE MARÇO DE 2008

@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 9.876, de 29 de agosto de 2012
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 Certifico, para os devidos fins, que esta
 
 LEI foi r>ublicada no DCE, Nesta Dal QJ \_\_ O!f.I :to.! 1, ~.0 J4~~Ç'\ -s:=c{":"" .. Ger.ência Executiva de Registro de 1\ \.:'J Legislação da Casa Civil do Governador

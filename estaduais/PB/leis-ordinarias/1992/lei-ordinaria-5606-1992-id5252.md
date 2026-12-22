@@ -13,84 +13,72 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.606, de 25 de junho de 1992
 
-GOVÊRNO DA PARAIBA
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI N. 0 5.606 , de 25 de junho de 19 9 2
+LEI N.° 5.606 , de 25 de junho de 19 92
 
-Concede dispensa de frequência a ser vidores convocados para compor mesas eleitorais e dá outras providências .
+concede dispensa de frequência a ser vidores convocados para compor mesas eleitorais e dá outras providências.
 
-O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanciono a 'eguinte 1 ei:
+O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte lei:
 
-**Art. 19** - Os servidores .oúblicos da administraçã o di - reta e indireta, das empresas públicas e sociedades de economia mis ta do Estado da Paraíba que forem convocados, pela Justiça Eleitoral, para compor as mesas receptoras de votos, bem como os designados para prestar serviços junto as mesas apuradoras, serão dispensados da fre,1uência, nos órgãos oncle estiverem lotados, nos cinco dias subse~uentes ao da eleição ou da apuração.
+**Art. 1º** - Os servidores públicos da administração di reta e indireta, das empresas públicas e sociedades de economia mis ta do Estado da Paraíba que forem convocados, pela Justiça Eleitoral, para compor as mesas receptoras de votos, bem como os designaãos para prestar serviços junto as mesas apuradoras, serão dispensados da frequência, nos órgãos onde estiverem lotados, nos dias subsequentes ao da eleição ou da apuração.
 
-**§ 19** - A dispensa de que trata este artigo será contada a partir do primeiro dia útil após a eleição ou apuraçao, conforme o servidor tenha participado de mesa receptora ou apuradora de votos.
+**§ 18** - A dispensa de que trata este artigo será contada a partir do primeiro dia útil após a eleição ou apuração, conforme o servidor tenha participado de mesa receptora ou apuradora de votos.
 
-**§ 29** - (VETJIDO) .
+5 29 - (VETADO) •
 
-**Art. 29** - Os dias de dispensa de que trata esta Lei serão contados como de efetivo exercício, para todos os fins de direito.
+**Art. 2º** - Os dias de dispensa de que trata esta Lei serão contados como de efetivo exercício, para todos os fins de direito.
 
-**Art. 39** - Esta Lei entra eB vigor na data de sua publicação.
+**Art. 3º** - Esta Lei entra em vigor na data de sua publicação.
 
-CAE/nvs
+CAE/nys ALICADO NO D. OFICIAL
 
-..u cA D0 NO D. OFICIAL DFSTA DA TA t-.\_J/; ./ .. .iJÍl-1 .,\_~ eul NE TE Civ lL DO GOV: RN A
+DESTA DATA
+
+06/1945 BINETE CIVIL DO GOVERNADOR
 
 -2-
 
-PALÁCIO DO GOVEPNO DO ESTADO DA PARAÍBA, em João Pessoa , 25 de junho de 1992; 1049 da Proclam ação da Re- oúblic a.
+PALÁCIO DO GOVERNO DO ESTADO DA PARAIBA,
+
+João Pessoa, 25 de junho de 1992; 1049 da Proclamação da oública.
+
+RONALDO CUNHA LIMA GOVERNADOR
 
 ESTADO DA PARAIBA GABINETE DO GOVERNADOR
 
-V E 'l' O
+VETO
 
-Valendo-me d:1 faculdade que me concede o artigo 86, inciso V, d;i ConsLi Luição do Estado, V<' Lo, parcialm<,nte , o Projeto d<:
+Valendo-me da faculdade que me concede o artigo 86,
 
-Lei n• 47/4?, de iniciativa do Poder Executivo, que disp~e sobre a
+inciso V, da Constituição do Estado, veto, parcialmente, o Projeto de 1,ei n° 47/92, de iniciativa do Poder Executivo, que dispõe sobre concessão de dispensa de frequência a servidores convocados par compor as musas eleitorais e dá outras providências .
 
-concessZln \lt' dispC'1u;:1 de frc~qu~'ncít1 n ::;r~rVÍ<\_iorcs cunvocaduf·;
+A negativa de sanção recai sobre o disposto no para
 
-compor a~:.; n11'[\_-.;as c]('iLorais e da outrns providência s.
+grafo 2°, do artigo 1° , do Projeto, resultante de emenda introduzida na proposta original, do seguinte teor:
 
-- recai sobre o disposto no A negativa de sançao par~
+"Us servidores públicos indicados pelos Partidos como fiscais e delegados, terão os mesmos direitos desla lei".
 
-grafo 2•, do artigo 1•, do Projeto, resultante de emenda introdu-
+A medida proposta pelo Poder Executivo visa ofere
 
-zida na proposta original, do seguinte teor:
+cer uma compensação nos servidores públicos estaduais convocados para trabalhar nas eleições. Como é sabido, trata-se de um serviço público gratuito, para o qual o servidor é requisitado, compulsoriamente, não podendo, como é óbvio, furtar-se ao chamamento da Justiça Eleitoral, sob pena de incorrer nas sanções legais. Já os Fiscais e Delegados prestam serviço de natureza voluntária aos Partidos Políticos, que são pessoas jurídicas de Direito Privado, a teor do art. 17, parágrafo 2°, da Constituição Federal. Ao prestarem essa colaboração, os Fiscais e Delegados agem no interesse de sua legenda partidária, que têm meios próprios para compensá-1os. Assim, não há como se estender os benefícios da lei
 
-"t)s servidr)r'<'S publicc)s lndicadospP! osParLidos como
+a estes últimos, não só pelo ônus que causaria aos órgãos públicos es
 
-riscais e d<'i0r,ndos, LC'rão os mesmos dir(•itos des- Ln lei".
+GOVERNO DO ESTADO DA PARAÍBA
 
-A medida proposta pelo Poder Executivo visa o fere
+taduais, que seriam desfalcados desses servidores, como ainda, porque a medida objeto da emenda, ora vetada, não se ajusta aos fins visados pelo Projeto.
 
-cer um[l C'l)111p1'nsnç;-1() ;J()S serv.i <l<)r'cs pÚb.I i cos esLaduai s convocados para
+as razões que me levam a vetar o já men Estas
 
-trabalhar nas eleições. Como ~ sabido, trata-se de um serviço p~blico
+cionado parágrafo 2º, do artigo 1°, do Projeto, e o faço com fundamen to no artigo 65, parágrafo 19, da Constituição Estadual, por considerá-lo contrário ao interesse público.
 
-gratuito, pc1ra o qual a servidor ~ requisitado, compulsoriam ente, não podendo, corno e obvio, furtar-se ao chamamento da Justiça Eleitoral, sob penct e\(' incorrer nas sanções legais. Já os Fiscais e Delegados
+Remeta-se à Assembléia legislativa, para os rins
 
-preatam s1'rviço de natureza voluntária aos Partidos Politlcos,qu e são pessoas jllt'idlcas dce Direito Privado, a teor do art. 17, parágrafo
+contitucionais previstos.
 
-2•, da Co11stltuição Federal. Ao prestarem essa colaboração, os Fis-
+PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João
 
-cais e fkl<·;;élclos agem no interesse de sua legenda partidária, que têm meios p1·np1·ius para con1pensa-los .
+Pessoa, 25 de junho de 1992; 104° da Proclamação da República.
 
-J\ssirn, não ha corno se estender os benef'Ícios ela lei
-
-a estes ultirnos, não sb pelo ~nus que causaria aos brgãos publicas es /
-
-GOVER NO DO ESTADO DA PARAfB A
-
-porqu e tadua is, que seriam desf'a lcados desses servid ores,c omo ainda, visado s a medid a objeto da emend a, ora vetad a,não se ajusta aos fins pelo Projet .o.
-
-Estas , as - razoes que me levam a vetar o ja men f'undam en ci onado parág rafo 2º, do artigo l º, do Proje to, e o faço com por consi - to no nrti~o 65, par~grnfo 1º, da Const ituiçã o Estad ual, derá- lo contr ário ao intere sse pÚblic o.
-
-Hr>llH' i.a-se a J\snem blr>in Legis lativa , para os rins
-
-contit ucion nis previ stos.
-
-PALÁCIO DO GOVEHNO DO ESTADO DA PARAÍB A, em João
-
-Pesso a, 25 de junho de 1992; 104º da Procla mação da RepÚb lica.
-
-, ?\_ /z:.CUNt~ IWNALlJU lMf ~ Gover nador
+./a2 L1..> RONALDO CUNHA Governador

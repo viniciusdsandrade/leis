@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 7.466, de 19 de novembro de 2003
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 PUBLICADO DIÁlllO OFICIAL NESTA DATA
 
 Em,..//!. {./A { 0~ (;ABINETE CIVIi. DO GOVl!AllAOOll ESTADO DA PARAÍBA

@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.160, de 05 de janeiro de 2007
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 PUBLICADO NO DIARIO OFICIAL NESTA DATA
 
 .f!. A...\_I··-º-±- EM:....º-±\_t.. ~~~~ Ç!~!! ~o Governador - --- -~~ " ESTADO DA PARAIBA

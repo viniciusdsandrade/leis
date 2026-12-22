@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.232, de 31 de maio de 2007
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 LEIN• 8.232 ,DE 31 DE MAIO DE2007
 
 Altera dispositivos da Lei n• 8.186, de 16 de março de 2007, dá outras providências.

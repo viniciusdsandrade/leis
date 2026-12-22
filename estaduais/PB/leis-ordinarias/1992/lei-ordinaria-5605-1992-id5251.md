@@ -13,72 +13,89 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.605, de 25 de junho de 1992
 
-\'iir:r '
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-. r
+LEI N.° 5.605 , de 25 de junho de 19 92
 
-GOVÊRNO DA PARAIBA
+DISCIPLINA EMPRÉSTIMOS IMOBILIÁRIOS FINANCIADOS COM RECURSOS PRÓPRIOS DO IPEP E DA OUTRAS PROVIDENCIAS.
 
-LEI N. 0 5.605 , de 25 de junho de 19 92
+O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-DISCIPLINA EMP~STIMOS IMOBILIÃRIOS FINANCIADOS COM RECURSOS PRÕPRIOS DO IPEP E DÃ OUTRAS PROVID~NCIAS.
+**Art. 1º** - O IPEP poderá conceder empréstimos imobiliários para construção, aquisição e reforma de unidades residenciais isoladas, com recursos originários de sua própria receita até o limite de 5.000 (cinco mil) VRF (Valor de Referência de Financiamento), ou outra unidade monetária de referência substitutiva.
 
-O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanc10no a seguinte Lei:
+Parágrafo Único - Os recursos anuais de que trata este artigo, serão distribuídos, proporcionalmente, com os Distritos Geo-Administrativos, em bases proporcionais às populações respectivas de servidores públicos.
 
-Art. lQ - O IPEP poderá conceder empréstimos imobiliários para construção, aquisição e reforma de unidades residenciais isoladas, com recursos originários de sua própria receita até o limite de 5.000 (cinco mil) VRF (Valor de Referência de Financiamento), ou outra unidade monetária de referência substitutiva .
+**Art. 2º** - As taxas anuais de juros, nos empréstimos
 
-**Parágrafo único** - Os recursos anuais de que trata este artigo, serão distribuídos , proporcionalm ente, com os Distritos Geo-Adminis trativos, em bases proporcionai s às populações respectivas de servidores públicos.
+| de que trata o artigo anterior, serão aplicados nos seguintes |  | per- |
+|---|---|---|
+| centuais progressivos: |  |  |
+| Até 1.000 | U.P.F. | •18 |
+| Até 2.000 | U.P.F. | ..38 |
+| Até 3.000 | U.P.F. | •.58 |
+| Até 4.000 | U.P.F. | ..78 |
+| Até 5.000 | U.P.F. | ..98 |
 
-Art. 2Q - As taxas anuais de juros, nos empréstimos de que trata o artigo anterior, serão aplicados nos seguintes percentuais progressivos :
+CAE / nvs •LICADO NO D. OFICIAL
 
-Até 1. 000 U.P.F. ••••••••••••• •••••••• 1% Até 2.000 U.P.F. ••••••••••••• •••••••• 3% Até 3.000 U.P.F. •••••••••.••• •••••.•• 5% Até 4.000 U.P.F. ••••••••••••• •••••••• 7 % Até 5.000 U.P.F. ••••.•••••••• •••.•••• 9%
+DESTA DATA
 
-CAE/nvs
+26 06/1592 ARNETE CIVIL DO GOVERNADOR
 
 -2-
 
-§ lQ - O empré stimo poderá inclu ir à compr a do ter
+**§ 18** - O empréstimo poderá incluir à compra do ter reno para construção de casa própria, desde que não ultrapasse a 20º (vinte por cento) do valor do financiamento.
 
-reno para constr ução de casa própr ia, desde que não ultrap asse 20% (vinte por cento) do valor do financ iamen to.
+S 28 - Em cada exercício financeiro, no mínimo 708 (setenta por cento) dos recursos aplicados na concessão de empréstimos imobiliários serão destinados a segurados cujos vencimentos mensais não ultrapassem 8 (oito) vezes o valor do nível (um) do Qua dro Permanente do Pessoal Civil da Administração Direta do Poder Executivo.
 
-§ 2Q - Em cada exerc ício financ eiro, no mínim o 70% s- (seten ta por cento) dos recurs os aplica dos na conce ssão de empre timos imobi liário s serão destin ados a segura dos cujos vencim entos Qu~ mensa is não ultrap assem 8 (oito) vezes o valor do nível (um) do dro Perma nente do Pesso al Civil da Admin istraçã o Direta do Poder Execu tivo.
+S 38 - Do valor global dos empréstimos, pelo menos 308 (trinta por cento) deverá ser realizada à taxa de 18 (um por cento) ao ano, ou até 1.000 U.P.F.
 
-§ 3Q - Do valor globa l dos empré stimos , pelo menos por 30% (trint a por cento) deverá ser realiz ada à taxa de 1% (um cento) ao ano, ou até 1.000 U.P.F .
+**Art. 3º** - O prazo máximo de financiamento será de 300 (trezentos) meses, independente do montante contratado.
 
-Art. 3Q - O prazo máxim o de financ iamen to será de
+Parágrafo Unico - o prazo de que trata este artigo poderá ser reduzido, a critério do IPEP, levando-se em consideração a idade do mutuário, ou por acordo com este.
 
-300 (treze ntos) meses , indepe ndente do monta nte contra tado.
+**Art. 4º** - são beneficiários do programa de que tra
 
-Parág rafo Onico - O prazo de que trata este artigo eração poderá ser reduz ido, a critér io do IPEP, levand o-se em consid a idade do mutuá rio, ou por acordo com este.
+ta esta Lei, os contribuintes do Instituto de Previdência do Estado da Paraíba.
 
-Art. 4Q - São benef iciári os do progra ma de que tr~ Estado ta esta Lei, os contr ibuin tes do Instit uto de Previd ência do da Paraíb a.
+**Art. 5º** - Não poderão ser contratados financiamen-
 
-Art. 5Q - Não poderã o ser contra tados financ iamen - dos tos para aquisi ção e constr ução de imóve l reside ncial com segura ha- que já possua m casa própr ia ou financ iada, bem como com os que jam aliena do imóve l adqui rido com financ iamen to do IPEP.
+tos para aquisição e construção de imóvel residencial com segurados que já possuam casa própria ou financiada, bem como com os que hajam alienado imóvel adquirido com financiamento do IPEP.
 
-Art. 6Q - Nos financ iamen tos contra tados na forma o li- desta Lei, o valor da presta ção mensa l não poderá ultrap assar mite de 30% (trint a por cento) da renda famil iar do segura do.
+**Art. 6º** - Nos financiamentos contratados na forma
 
-lQ - A amort ização das presta ções será feita me- § Depar - diante desco nto em folha ou atravé s de carne t, exped ido pelo ên- tamen to de Aplica ção de Capit al - DECAP, do Instit uto de Previd cia do Estado da Paraíb a.
+desta Lei, o valor da prestação mensal não poderá ultrapassar o limite de 308 (trinta por cento) da renda familiar do segurado.
 
-2Q - O valor da presta ção será atuali zada, § sem- a que pre que houve r reajus te de vencim ento da categ oria funcio nal ial, vi perten ça o mutuá rio, obede cido o plano de equiv alênci a salar no mês gente à data do contra to, sendo, porém , l'\aga mento efetua do auh,eq uen<e ao da conce ,aão do a~en<o. ~i
+S 1º - A amortização das prestações será feita me-
+
+diante desconto em folha ou através de carnet, expedido pelo Departamento de Aplicação de Capital - DECAP, do Instituto de Previdência do Estado da Paraíba.
+
+**§ 28** - 0 valor da prestação será atualizada, sen-
+
+pre que houver reajuste de vencimento da categoria funcional a que pertença o mutuário, obedecido o plano de equivalência salarial, vi gente à data do contrato, sendo, porém, pagamento efetuado no mês subsequente ao da concessão do aumento.
 
 -3-
 
-§ 3Q - Quando se tratar de mutuário segurado facul tativo do IPEP, as prestações serão reajustadas, semestralmen te, de acordo com o índice oficial de atualização monetária.
+**§ 38** - Quando se tratar de mutuário segurado facul tativo do IPEP, as prestações serão reajustadas, semestralmente, de acordo com o índice oficial de atualização monetária.
 
-§ 4Q - As prestações incluem, além da parcela de amortização e juros, o valor corresponden te ao prêmio de seguro imo biliário, calculado nas mesmas condições dos financiamento s do Sistema Financeiro de Habitação.
+**§ 48** - As prestações incluem, além da parcela de amortização e juros, o valor correspondente ao prêmio de seguro imo biliário, calculado nas mesmas condições dos financiamentos do Sistema Financeiro de Habitação.
 
-Art. 7Q - O saldo devedor do financiamento corresponderá ao produto de número de prestações vincendas, pelo valor da prestação, devidamente atualizada à data do cálculo.
+**Art. 7º** - O saldo devedor do financiamento corresponderá ao produto de número de prestações vincendas, pelo valor da prestação, devidamente atualizada à data do cálculo.
 
-Art. BQ - Nas transferênci as dos imóveis financiados, de acordo com esta Lei, dar-se-á sub-rogação hipotecária, ficando assim mantidas as condições do contrato original.
+**Art. 8º** - Nas transferências dos imóveis financiados, de acordo com esta Lei, dar-se-á sub-rogação hipotecária, ficando assim mantidas as condições do contrato original.
 
-Art. 9Q - Será publicada no Diário Oficial do Estado, quinzenalmen te, a relação dos beneficiário s do empréstimo imo biliário, destacando-s e o valor total e o prazo do financiament o, bem como o valor da prestação inicial.
+**Art. 9º** - Será publicada no Diário Oficial do Estado, quinzenalmente, a relação dos beneficiários do empréstimo imo biliário, destacando-se o valor total e o prazo do financiamento, bem como o valor da prestação inicial.
 
-**Art. 10** - Os recursos próprios oriundos do retorno das aplicações imobiliárias serão contabilizad os em conta própria para reaplicação em novos financiament os.
+**Art. 10** - Os recursos próprios oriundos do retorno das aplicações imobiliárias serão contabilizados em conta própria para reaplicação em novos financiamentos.
 
 **Art. 11** - Esta Lei entra em vigor na data de sua publicação.
 
 **Art. 12** - Revogam-se as disposições em contrário.
 
-PALÃCIO DO GOVERNO DO ESTADO DA PARA1BA, em João Pessoa, 25 de junho de 1992; 104Q da Proclamação da República.
+|  |  | PALACIO DO GOVERNO DO ESTADO DA PARAÍBA, em João |
+|---|---|---|
+| Pessoa, 25 de | junho | : 1992; 104° da Proclamação da República. |
 
-Arthur Cunha Lima Secretário da Administraçã o, .' em exercicio
+RONALDO CUNHA LIMO GOVERNADOR
+
+Arthur Cunha Lima Secretário da Administração, em exercício

@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.098, de 01 de novembro de 2006
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 PUBLICADO NO OIARIO OFICIAL NESTA OATA EM:\_.úQL.J ...~A ..t .. . fJ .§...
 
 LEI N° 8.098 \* ESTADO DA PARAÍBA

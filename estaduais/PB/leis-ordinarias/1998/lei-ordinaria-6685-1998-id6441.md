@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 6.685, de 02 de dezembro de 1998
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 Republicado Diário Oficial
 
 '~ DESTA DATA Em , \_\_\_\_ (l\_\_,S\_j \_\_\_\_Í..Jt...../ \_\_\_<Ç(~ -

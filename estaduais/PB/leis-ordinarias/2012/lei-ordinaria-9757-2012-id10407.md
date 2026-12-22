@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 9.757, de 08 de junho de 2012
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 Certifico. para os devidos fins, que esta
 
 LEI foi publicada no 00', Nes'. 9ata9/]L~ . ,1 o /({ =",.(L.:~J0,Ç10 -::ci: Gem"cid ~:~,;:;, "-,\':':

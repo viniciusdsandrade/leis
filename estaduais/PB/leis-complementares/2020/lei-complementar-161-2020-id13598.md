@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 161, de 23 de março de 2020
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 LEI COMPLEMENTAR Nº 161 DE ~ DE MARÇO DE 2020. AUTORIA: PODER EXECUTIVO
 
 Dispõe sobre a organização da previdência social do Estado da Paraíba, dos planos de custeio e de benefícios do regime próprio de previdência social do Estado da Paraíba, altera e acrescenta dispositivos à Lei Complementar nº 058/2003 e Lei nº 7.SJ 7/2003 e dá outras providências.

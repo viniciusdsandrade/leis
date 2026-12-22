@@ -13,24 +13,34 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 9.234, de 21 de setembro de 2010
 
-Certifico. para os devidos fins. que esw
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI foi publicada na DO E'. . . Oélléi.~". .\_ ~\_ Nesla Oe? . I-\_ .....: [)ç/O H ' .. . . . . . -.
+Certifico, para os devidos fins, que esta
 
-, ~\, <," ".-- ~~.Q . .. .- Gerência Exoculivn do R~Gi s tro dt: f,tos (, Leginlação da Ca~ll Civlllio Go·... ernadof
+LEI foi publicada no DOE,
 
-LE I N' 9 . 23 ~ • DE 21 DE SETEMDno DE 2010 AIlTORIA:DEPUTADO ANTÔNIO MINERAL
+Nesta Dala, 22 1 09:2010
 
-Denomina de Rivaldo Vilar de Ca rvalho, a PB 226 com en troncamento cnm a PH 2.18, no trecho Sete Estrclns no Município de Livramento, neste Estado,
+Gerência Executiva de Registro de Atos e Legislação da Casa Civil do Governador
 
-o GOVERNADOR DO ESTADO DA PARAÍnA :
+LEI N° 9.234 , DE 21 DE SETEMBRO DE 2010
 
-Faço suber que o Poder Legislativo decreta e eu ~anciono a ~egllintc Lei :
+AUTORIA:DEPUTADO ANTÔNIO MINERAL
 
-ArL I V Fica denominada de Ri valdo Vilar de Carva lho. a PB 221> COIll entroncamento com a PB 238, no trecho Sere Estrelas no Mu nicípio de Li vram ento, !leste E~ t ad o.
+Denomina de Rivaldo Vilar de Carvalho, a PB 226 com entroncamento com a PB 238, no trecho Sete Estrelas no Município de Livramento, neste Estado.
 
-;\rt. lI) Esta Lei entrn em vigor na data de sua publicação.
+O GOVERNADOR DO ESTADO DA PARAÍBA:
 
-PALÁCIO ])0 GOVERNO DO ESTAllO DA PARAÍBA. em J080 Pessoa. 21 de se t embro. de 2010: 122° da Proclamação da Repúbli ca. .:/ / , . ..' '
+Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-.I LUIZ SILVIO RAivlALHO JU NIO R Governador em exercício
+**Art. 1º** Fica denominada de Rivaldo Vilar de Carvalho. a PB 226 com entroncamento com a PB 238, no trecho Sete Estrelas no Município de Livramento, neste Estado.
+
+**Art. 2º** Esta Lei entra em vigor na data de sua publicação.
+
+PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 21 de setembro, de 2010: 122º da Proclamação da República.
+
+1.....
+
+LUIZ SILVIO RAMALHO JÚNIOR
+
+Governador em exercício

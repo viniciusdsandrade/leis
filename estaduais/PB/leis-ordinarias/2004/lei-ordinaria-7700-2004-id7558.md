@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 7.700, de 22 de dezembro de 2004
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 LEI N" 7. 100 , DE 22 DE DEZEMBRO DE2004
 
 Displie sobre a Politica Estadual de Incentivo ao Turismo para o Idoso e dá outras providências.

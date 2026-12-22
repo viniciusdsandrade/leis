@@ -13,34 +13,48 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 9.954, de 11 de janeiro de 2013
 
-'.. . .~. . f;e!tj~'ko. para 05 dovidos fins , " tH: t; st.:, L f: I f,:~ i pL-'blir.il,'.ta no O O E,
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-11,,' 1;; 1l~,(!; ••.• L2....LQi.L1.~?jJ.
+Certifico, para os devidos fins, que esta
 
-iIl (/ J' . .
+LEI foi publicada no DO E, Nesta Das / / 0//20/3 durissi
 
-. . .. .<••\_\.L&1.5Z\ ........~.i.I~.s7.1 •. ;:;Q>.. .. .. r' ' t,r,;:}cn;i.j \::xl, r.:'H f:'i\ ~! ~ r~n·q i ;.! w .1·:; /l. t'.K' e U': lJi s lj),~lii.l di) C;2~~ a Ci',H t1t1/3 ~·.;·1::r1 !:I ~ iUl
+e Legislação do Casa Civil do Cavernatior.
 
-LE I NU 9.954 , J) E DE 11. JIII'fEII10 DE 2013. AUTORIA: DEPUTADA GILMA GERMANO
+ESTADO DA PARAÍBA
 
-Dispõe sobre a manutenção de sel'viços de seglll'ança privada em locais em que houver a instalação úe caixas eletrônicos, terminais bancários e ontros equipamentos assemelhados, bem como em casas lotéricas, agências dos Con'eios e esta belcci me" tos simila J'cs.
+LEI N° 9.954 , DE 11 DE JANEIRO DE 2013.
 
-o GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que f) Poder Legislativo decreta e cu sanciono a seguinte Lei:
+AUTORIA: DEPUTADA GILMA GERMANO
 
-**Art. 10** É obrigatória a manutenção de serviços de segurança privada, nos horários de atendimento ao público, em locais elll que houver a instalação de caixas eletrônicos e terminais bancários.
+Dispõe sobre a manutenção de serviços de segurança privada em locais em que houver a instalação de caixas eletrônicos, terminais bancários e outros equipamentos assemelhados, bem como em casas lotéricas, agências dos Correios e estabelecimentos similares.
+
+O GOVERNADOR DO ESTADO DA PARAÍBA:
+
+Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
+
+**Art. 1°** É obrigatória a manutenção de serviços de segurança privada, nos horários de atendimento ao público, em locais em que houver a instalação de caixas eletrônicos e terminais bancários.
 
 **Art. 2°** Os serviços de segurança privada previstos no artigo anterior conterão:
 
-I - no mínimo OI (um), vigilante armado no interior do es tabelecimento; 11 - câmara interligada com ó rgãos de segura nça pública ou empresa prestadora do'; serviços de vigi l5ncia, sendo acompanhada em tempo real; flJ - câmeras de cnptação ele imngcns externas e intertlns .
+I - no mínimo 01 (um), vigilante armado no interior do estabelecimento;
 
-**Art. 3°** O descllmprimento no dispo sto nesta Lei acarretará multa de 500 (quinhentos ) a 5.000 (ci nco mil) rcn is e a suspensão do funcioname nto do estniJelecimento até que snt isfc itos os
+Il - câmara interligada com órgãos de segurança pública ou empresa prestadora dos serviços de vigilância, sendo acompanhada em tempo real;
 
-requIsItos estabelecidos nos artigos anteriores, pode ndo , em caso de rei ncid ência, ter a sua li cença de fu ncionamento cassada.
+III - câmeras de captação de imagens externas e internas.
 
-**Art. 4°** Os estabelecimentos referidos no art. I" terão prazo de 180 (cento c oitenta) dias para efetuarem as adaptações necessanas.
+**Art. 3°** O descumprimento ao disposto nesta Lei acarretará multa de 500 (quinhentos) a 5.000 (cinco mil) reais e a suspensão do funcionamento do estabelecimento até que satisfeitos os
 
-**Art. 5°** Esta Lei en tra em vIgo r na data de sua publ icação.
+ESTADO DA PARAÍBA
 
-PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, e m João Pessoa, 11 de janeiro , ele 2013: 125" da P,"",m,ção d, Rn;~
+requisitos estabelecidos nos artigos anteriores, podendo, em caso de reincidência, ter a sua licença de funcionamento cassada.
 
-IUCARDO VIKlRA COUTINH~A Governador
+**Art. 4°** Os estabelecimentos referidos no art. 1° terão prazo de 180 (cento e oitenta) dias para efetuarem as adaptações necessárias.
+
+**Art. 5°** Esta Lei entra em vigor na data de sua publicação.
+
+PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 11 de janeiro , de 2013; 125° da Proclamação da República.
+
+RICARDO VIEIRA COUTINHO
+
+Governador

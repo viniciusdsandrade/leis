@@ -13,18 +13,26 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.911, de 02 de outubro de 2009
 
-Certifico, para os de'lid.os nn~. I.t ~,- \_.;.0 ,\_EI foi publicada no DOE, nesta Data o :?d /O..J..Q..S.. ~~~~""c".;..,\_ \_\_ \_ ESTADO DA PARAÍBA ~ erén(:ia Executiva de Registro de Atos t:"" ! f'(11:;:l~ICf.:o na Gnsél Civil do Governada:
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI N" 8.911 , DE 02 DE ou'rUBRO DE 2009.
+Certifico, para os devidos fins, 4-. ..1o -El foi publicada no DOE, nesta Data 03/10 109 Lona dura sá
 
-Inclui n "Festu de João Pedro", no Calendário de Eventos Turísticos da Paraíba, realil.ada no Município de Pedra Branca, lIeste Estado.
+ESTADO DA PARAÍBA Gerência Executiva de Registro de Atos e i egslacão da Casa Civil do Governado:
 
-o Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta e eu sanciono a seguime lei:
+LEIN° 8.911 , DE 02 DE OUTUBRO DE 2009.
 
-Arl. 1" Fica incluída a "Festa de João Pedro", 110 Calendúrio de Evclllos Turísticos da Paraíba, em comemoração aos festejos juninos. realizada no Município de Pedro Branca, neste Estudo.
+Inclui a "Festa de João Pedro", no Calendário de Eventos Turísticos da Paraíba, realizada no Município de Pedra Branca, neste Estado.
 
-Ar!. 2' Esul Lei entra em vigor na data de sua publicaçõo.
+O Governador do Estado da Paraíba:
 
-PALÁCIO DO GOVERNO DO .E STADO DA PARAÍBA, em João Pessoa, 02de outubro de 2009; 121' da Proclamação da República.
+Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte lei:
 
-!Jci~Governador do IO:slado
+**Art. 1°** Fica incluída a "Festa de João Pedro", no Calendário de Eventos Turísticos da Paraíba, em comemoração aos festeios iuninos. realizada no Município de Pedra Branca, neste Estado.
+
+**Art. 2°** Esta Lei entra em vigor na data de sua publicação.
+
+PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 02de outubro de 2009; 121° da Proclamação da República.
+
+JOSEUARGINO MARANHA
+
+Governador do Estado

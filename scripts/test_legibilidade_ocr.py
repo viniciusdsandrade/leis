@@ -6,6 +6,7 @@ import sys
 import tempfile
 import unittest
 from pathlib import Path
+from types import SimpleNamespace
 from unittest.mock import patch
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
@@ -163,6 +164,29 @@ class MotorDeOCR(unittest.TestCase):
                                env={"PATH": vazio}, timeout=120)
         self.assertEqual(r.returncode, 2, r.stderr)
         self.assertIn("sem motor de OCR", r.stderr)
+
+
+
+class CamadaDeOcr(unittest.TestCase):
+    """camada_de_ocr, com as saídas do pdfinfo, do pdffonts e do pdfimages da primeira página."""
+
+    def camada(self, programa, fontes, imagem):
+        saidas = {"pdfinfo": f"Creator:        \nProducer:       {programa}\n",
+                  "pdffonts": "name type\n---- ----\n" + "".join(f"{f}  Type 1  WinAnsi\n" for f in fontes),
+                  "pdfimages": "page num type width height\n----\n" + (f"1 0 image {imagem[0]} {imagem[1]} gray 1\n" if imagem else "")}
+        with patch("comum.subprocess.run", side_effect=lambda c, **_k: SimpleNamespace(stdout=saidas[c[0]])):
+            return b.camada_de_ocr(b"%PDF-1.5")
+
+    def test_escaner_e_programa_de_ocr(self):
+        for programa, fontes, imagem in (("", ["Helvetica"], (2480, 3508)), ("ABBYY FineReader 12 Sprint", ["RKBIQO+Cordia", "LDUOOY+Sylfaen"], (2480, 3508)),
+                                         ("Adobe Acrobat Pro 11 Paper Capture Plug-in", ["HiddenHorzOCR", "Helvetica"], (1069, 1228)),
+                                         ("", ["HPDFAA+PTSans-Regular"], (1652, 2336)), ("Created By SAMSUNG MFP", ["Helvetica"], (824, 1168))):
+            self.assertTrue(self.camada(programa, fontes, imagem), programa or fontes)
+
+    def test_documento_digital_com_brasao_ou_fundo(self):
+        for programa, fontes, imagem in (("Microsoft Word 2016", ["ABCDEF+Arial"], (2480, 3508)), ("Microsoft Word 2016", ["Times-Roman"], (300, 320)),
+                                         ("Adobe Acrobat Pro DC Paper Capture Plug-in", ["Times-Roman"], (158, 215)), ("", ["ABCDEF+PTSans-Regular", "ABCDEF+Arial"], (1652, 2336))):
+            self.assertFalse(self.camada(programa, fontes, imagem), programa or fontes)
 
 
 if __name__ == "__main__":

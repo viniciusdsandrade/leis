@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 9.350, de 12 de abril de 2011
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 Certifico, para os devidos nos, que esta
 
 LEI foi PLJl:>liCadÍtn~) DOE, Ne.ta 00"" ( J.~~9,.,."",,-,Jt ,<' r ----1-:,:,-e!.Ll,,º"-"•• \_ 0,"'",-""Q..,.\_ Gerêiicm L;\~;:utiva de Rogistro de Al0S e Lugisl80h:. da Casa Civil do Go...·emador

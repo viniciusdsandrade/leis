@@ -13,6 +13,8 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 126, de 21 de junho de 2001
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 ESTADO DA PA R A ÍB A A SSE M B L É IA L E G ISL A T IV A Casa de Epitácio Pessoa
 
 DECRETO LEGISLATIVO N° 126/2001

@@ -13,24 +13,24 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.585, de 20 de maio de 1992
 
-GOVÊR NO DA PARAIBA
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI N. 0 5.585 , de 20 de maio de 19 92
+LEI N.° 5.585 , de 20 de maio de 19 92
 
-Reconh ece de Utilida de Públic a o CENTRO DE APOIO AO MENOR CARENTE DE PIAN- CÕ - CEAMCAP e dá outras provid ências .
+Reconhece de Utilidade Pública o CENTRO DE APOIO AO MENOR CARENTE DE PIANCÓ - CEAMCAP e dá outras providências.
 
-O GOVER NADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
+O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 10** - Fica reconh ecido de utilida de públic a o CEN TRO DE APOIO AO MENOR CARENTE DE PIANCÕ - CEAMCAP, sem fins lucrat i- vos, com sede e foro na cidade de Piancó , neste Estado .
+**Art. 1º** - Fica reconhecido de utilidade pública o CEN TRO DE APOIO AO MENOR CARENTE DE PIANCÓ - CEAMCAP, sem fins lucrativos, com sede e foro na cidade de Piancó, neste Estado.
 
-**Art. 20** - Esta Lei entra em vigor na data de sua publicaçã o.
+**Art. 2º** - Esta Lei entra em vigor na data de sua publicação.
 
-PALÃCIO DO GOVERNO DO ESTADO DA PARA!BA, em João Pessoa, 20 de maio de 1992; 1040 da Proclam ação da Repúbl ica.
+PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 20 de maio de 1992; 1048 da Proclamação da República.
 
-1/) ~LDO ?uNH~ ~· GOVERNADOR
+RONALDO CUNHA LIMA GOVERNADOR
 
-Inaldo Rocha Leitão Secret ário da Cidada nia e Justiç a
+Inaldo Rocha Leitão Secretário da Cidadania e Justiça
 
-CAE/nv s
+CAE/nvs RALICADO NO D. OFICIAL
 
-Rml.JCADO NO D. OFICIAL DE5TA. DATA a.\_d\_!\_ ,;' . tJi ./ l'J~J.-' ~TE Cl v'IL DO DOA
+DESTA DATA : 05 / 1997 GARINETE CIVIL DO GOVERATIDOR

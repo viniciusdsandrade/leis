@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 7.878, de 30 de novembro de 2005
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 PUílUr.AOO NO OIARIO OFICIAL NESTA 01\TA Of.... . ./ . . b.2.....112.1..-::.... EM: .. Casa Civil do Governador
 
 9f- ESTADO DA PARAÍBA ASSEMBLÉIA LEGISLATIVA Casa de Epitácio Pessoa

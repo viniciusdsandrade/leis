@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 9.437, de 06 de setembro de 2011
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 Certifico, f,tlU9 05 devIdos fins, QlW eSfá
 
 LEI foi {.',;'Jbíicada no ÍJor Nas •• D.", (fl.L oq : %2.o jJp ! , \_\_ =,..."".1..\_. '-'1 C2L.cid':"';!),.. !o1.í2l....Qq GeréflCIEl EMài.~ut!va di! Ragistro da /\tos fi r L'6glslação;1Çl Casa Civlf do GO~'ornador ESTADO DA PARAIBA

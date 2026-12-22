@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 7.547, de 29 de abril de 2004
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 PVBUCAOO DIÁRIO OFICIAL NESTA DATA
 
 Em. ?iDI oi./ Lfil GA!llNETE CIVll 00 GOYERNADOO

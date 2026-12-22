@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 9.648, de 29 de dezembro de 2011
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 Certifico, para os devidos fins, que esta
 
 LEI foi publicada no Doe """ A1'~0H Nesta rt/:;-LJ,...!m~~.\_.. ,;~~U:,. ~=:::,.J(~)1~Q,ft::' ' ',0",,",<21.-,,, Gerência E)(ecuti~'a ~1"J 1'l,"~.lii.i'(;O QlO AIUS e Legislação da Ce.58 Civil do Governador

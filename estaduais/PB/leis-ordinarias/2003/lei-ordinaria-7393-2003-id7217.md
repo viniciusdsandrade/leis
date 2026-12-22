@@ -13,26 +13,28 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 7.393, de 17 de setembro de 2003
 
-1'11Btlt'AOO DfÁIHO OFTCtU. NE.STA OATA
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Em, ~ l~~ 'l. .oov ~
+PUBLICADO DIÁRIO OFICIAL
 
-r ESTADODAPARAÍBA
+NESTA DATA Em. 1R29 103 GABINETE CIVIL DO GOVERNADOR
 
-LEI Nº 7. 393 , DE 17 DE SETEMBRO DE 2003
+ESTADO DA PARAÍBA
 
-Concede o Título de Cidadã Paraibana, à Julza Helena Delgado Ramos Fialho Moreira e dã outras providências.
+LEI N° 7.393 , DE 17 DE SETEMBRO DE 2003
+
+Concede o Titulo de Cidada Paraibana, à Juiza Helena Delgado Ramos Fialho Moreira e dá outras providências.
 
 O GOVERNADOR DO ESTADO DA PARAÍBA:
 
 Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei;
 
-**Art. 1º** - Fica concedido o T~ulo de Cidadê Paraibana à Juíza Helena Delgado Ramos Fialho Moreira.
+**Art. 1°** - Fica concedido o Titulo de Cidadã Paraibana à Juíza Helena Delgado Ramos Fialho Moreira.
 
 **Art. 2°** - Esta Lei entra vigor na data de sua publicação.
 
 **Art. 3°** - Revogam-se as disposições em contrário
 
-PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 17 de Setembro de 2003; 114º da Proclamação da República.
+PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 17 de Setembro de 2003; 114° da Proclamação da República.
 
-~"' ~"'-'-'-"'"'~~ ~ ~~<.A.e MARIA LAUREMÍLIA AsSIS DE LUCENA Govemadora em Exerclclo
+MARIA LAUREMÍLIA ASSIS DE LUCENA Governadora em Exercício

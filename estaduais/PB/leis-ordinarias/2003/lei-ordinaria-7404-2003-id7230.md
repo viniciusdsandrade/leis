@@ -13,26 +13,26 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 7.404, de 29 de setembro de 2003
 
-PUBUCADO DIÂR!O OFICIAL NESTA OATA
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Em, &Jt ;:} Jtl6 .dJ.- GABINETECIVllOO!iOVERNADOR /Q
+PUBLICADO DIÁRIO OFICIAL, NESTA DATA Em 30L 9 08 GABINETE CIVIL DO GOVERNADOR
 
 ESTADO DA PARAÍBA
 
-LEI Nº 7. 404 DE 29 DE SETEMBRO DE 2003
+LEI N° 7.404 DE 29 DE SETEMBRO DE 2003
 
-Denomino de OTACÍUO SILVA DA SILVEIRA, o Centro de Operações - COP, localizado no Distrito Industrial de João Pessoa, Unidade Administrativo do Secretario dos Finanças do Estado do Porolbo,
+Denomina Denomina de OTACILIO SILVA DA SILVEIRA, o Centro de Operações SILVA - COP, localizado no Distrito Industrial de João Pessoa, Unidade Administrativa da Secretaria das Finanças do Estado da Paraíba.
 
-O GOVERNADOR DO ESTADO DA PARAiBA: F'oço saber que o Poder Legislativo decreto e eu sanciono o seguinte Lei;
+O GOVERNADOR DO ESTADO DA PARAÍBA:
 
-Ar!, 1° • Fico denominado de OTACÍUO SILVA DA SILVEIRA, o Centro de Operações - COP, localizado no Distrito Industrial de João Pessoa, Unidade Administrativo do Secretario dos Finanças do Estado do Poroibo.
+Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei;
 
-Ar!. 2º • Esta Lei entroró em vigor no doto de publicação.
+**Art. 1º** - Fica denominado de OTACÍLIO SILVA DA SILVEIRA. o Centro de Operações - COP, localizado no Distrito Industrial de João Pessoa, Unidade Administrativa da Secretaria das Finanças do Estado da Paraíba.
 
-Ar!. 3° - Revogam-se os disposições em contrório.
+**Art. 2°** - Esta Lei entrará em vigor na data de publicação.
 
-PALÁCIO DO GOVERNO DO ESTADO [)A.PARAÍBA, em João
+**Art. 3°** - Revogam-se as disposições em contrário.
 
-• Jr/J1 L Pessoa, 29 de setembro de 2003; 114º do ProçfarnoÇPo do RE;público
+PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 29 de setembro de 2003; 114° da Proctamação da República
 
-~~N~lMA Governador Q
+CÁSSTO CUNHA LIM, Governador

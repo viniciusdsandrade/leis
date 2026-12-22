@@ -13,57 +13,59 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.623, de 14 de dezembro de 1961
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 GQv2.RNO DA PA~A ie J\
 
-LEI N. 2.6 23 de 14 de Dezembro Je 19 61
+LEI N.2.623 de 14 de Dezembro Je 19 61
 
-\_Cria o muni c~pio de Be rra de Sa o Mipuel e da outras p r o- vid ê n c ias ': -
+\_Cria o munic~pio de Berra de Sao Mipuel e da outras pr ovidências': -
 
-o Gov e rn a do r d o E stado da P a r afba : ~'eço sab er q u e o Pod er Legislai:ivo decreta e eu S3n - cion o a segui n te Lei :
+o Gove rn a dor d o E stado da P a r afba: ~'eço sab er que o Poder Legislai:ivo decreta e eu S3n - ciono a seguinte Lei :
 
-Art . 19 - Fica criado o munic ípio de Bar ra de s ã o tti- guel , t endo p or s é de a atua.l vi l a do mesmo nome , e leva da à c ate- go ria de Cid a d e . Parágrafo únci o - O muni cíp i o ds Barr a de são Miguel compreende o Terr i tório do distrito do mesmo nom e , acrescido do Povoado e território de Riacho Fundo . Ar t . 22 - As eleiçoes pare Prei'ei t o , Vj.cs-Pre fe it o e Vere ad ores realizar- s e- ão em dat a designa da pe lo Tri bunal Regi o- nal Eleit oral , obs ervado o disposto n o ar t . lT, da Lei n g 321, de 8 de janeiro de 19 49 . Art . 3 2 - F ic a fazendo pe rt e da Comarca de Ca b a ceira s e a ela per ten c en do o Cartório d o Regis t ro Civi l d as Pesso as Naturais d o anti go distrito de Barra de S ~o Miguel.
+Art . 19 - Fica criado o município de Bar ra de s ão ttiguel , t endo por s éde a atua.l vil a do mesmo nome , eleva da à categoria de Cida de . Parágrafo úncio - O municípi o ds Barr a de são Miguel compreende o Terri tório do distrito do mesmo nome , acrescido do Povoado e território de Riacho Fundo . Ar t . 22 - As eleiçoes pare Prei'ei t o , Vj.cs-Pre fe it o e Vereadores realizar- s e-ão em data designada pelo Tribunal Regional Eleitoral , observado o disposto no art . lT, da Lei ng 321, de 8 de janeiro de 1949 . Art . 32 - Fica fazendo perte da Comarca de Caba ceira s e a ela per tenc endo o Cartório do Regist ro Civil das Pessoas Naturais do antigo distrito de Barra de S~o Miguel.
 
-**Art. 4** g - Fica extinto o Subc omi ssaria d o de P olí c i a do antigo distrito de Barra de são Mi gu el e criado , em se u lu gar, o Comis sar ia do de Polícia do muni cípio d e i gual d enomina çao, com os seue re spectivoB suplentes , na f orma estabelecida pe la Lei E stad ual em vigor. Art . 5 g - Para fazer face às despesa s dec o rrent es da execuçao da present e Lei , f ica o Po de r Executi vo autorizado a a brir um crédito espe cial de ~200.000 , OO (duz e nt os mil c r uz eir os~ Art . 6 2 - • •• (VETADO). \_ .\_ \_ \_~ Palácio do Govêrno do ~ da P araíb . , em J oão Pesso a , liA de De zembr o de 1961 ; 722 (a proclama~ao ~ . \ . ' I '. .. . ( )' " / . ~--'-=--<cJ ..\_\_ . . . \ ec: / Q ,1fT? C(/~\_ ": )
+Art. 4g - Fica extinto o Subc omi ssariado de Polí ci a do antigo distrito de Barra de são M i guel e criado, em seu lu gar, o Comissariado de Polícia do município de i gual denominaçao, com os seue respectivoB suplentes , na f orma estabelecida pela Lei Estadual em vigor. Art . 5g - Para fazer face às despesas decorrentes da execuçao da present e Lei , f ica o Poder Executivo autorizado a abrir um crédito especial de ~200.000 , OO (duz entos mil c ruz eiros~ Art . 62 - ••• (VETADO). \_ .\_\_\_~ Palácio do Govêrno do ~ da Paraíb . , em J oão Pesso a , liA de De zembr o de 1961 ; 722 (a proclama~ao ~ . \ . ' I '. .. . ( )' " / . ~--'-=--<cJ ..\_\_ . . . \ ec: / Q ,1fT? C(/~\_ ": )
 
 f / ' 1~ / ,/
 
-prm,ICADO NO D, O. I b TA LAlA m).f 1--1-2=- / I 0J;1f ~~t .m ) "1- ;: b~ . .
+prm,ICADO NO D, O. I b TA LAlA m).f1--1-2=-/I0J;1f ~~t.m ) "1- ;: b~. .
 
 VETO P,\RCIAL
 
-No uso da. ra cu lcJ':lde que l1 )e conccue o C\rtj go 52, i !lel
+No uso da. raculcJ':lde que l1)e conccue o C\rtj go 52, i !lel
 
-50 li , d" Constituição do Estauo, VETO I'AI{CIAI.,~'" E~;TE o Decreto Legi slat i -
+50 li , d" Constituição do Estauo, VETO I'AI{CIAI.,~'" E~;TE o Decreto Legislati-
 
-vo n Q 433, de 12 do C1 u cn tc , originór i o do f l l"'ojeto de L e i n 2 307/61, q u e cT'ia o
+vo n Q 433, de 12 do C1 ucntc, originóri o do f ll"'ojeto de L ei n 2 307/61, que cT'ia o
 
-m u rllc rpio de Barra de são f'v1igue l e dfJ outros ;}povidências.
+murllcrpio de Barra de são f'v1iguel e dfJ outros ;}povidências.
 
-o ap[ , 62 d o .:1tO CIl) an~'11i sc c 0 ntl"~!!" ia O inL0f'êsse pº- vlic o , j u sl8rrl en te n o n ;o n ic l1 l 0 en1 que , po r r êJI'ç,J uc cnienda constituc i onal . CO!!
+o ap[ , 62 d o .:1tO CIl) an~'11i sc c 0 ntl"~!!" ia O inL0f'êsse pº- vlico , j usl8rrl ente no n;onicl1l 0 en1 que, por rêJI'ç,J uc cnienda constituc ional . CO!!
 
-(cpe se aos n1 unicrrnos nlôior r3 r ticip~t(;ão na receita r edc l~Bl . dccorrcnuo , dar,
+(cpe se aos n1unicrrnos nlôior r3 rticip~t(;ão na receita redc l~Bl . dccorrcnuo, dar,
 
-a impC'cscindibilidélde de i n10di ata inSl.::!lação ue nOVnS COntUnCDS, E êsse 8 rgu -
+a impC'cscindibilidélde de i n10diata inSl.::!lação ue nOVnS COntUnCDS, E êsse 8 rgu -
 
-111 ento é t anto rnais v~ l id o e Of/or t uno , se c o nsid e r (H'1110S D circunstância - DOI'
+111 ento é tanto rnais v~ l id o e Of/ort uno, se c onsid er (H'1110S D circunstância - DOI'
 
-todos os [ rt ulos IJonde r óvel - de ~i u e Ba rra de 5;jo tvl i gu o l , antepiOPl11ente , rô
+todos os [ rtulos IJonder óvel - de ~i ue Barra de 5;jo tvl iguol , antepiOPl11ente, rô
 
-pa elevado à c;Jlegoria de 11 Hlni c.: r (.:n 0 , pc pdcndu \_a delJois .
+pa elevado à c;Jlegoria de 11Hlni c.:r(.:n 0 , pcpdcndu\_a delJois .
 
-Agor~ , rec o n qu i stanclo a SUi.J independência pa I rti ca,
+Agor~ , reconquistanclo a SUi.J independência paI rti ca,
 
-nao seria <1 c onsc lh;j vcl en") razão do inl crês s c c olet i vo , l) rOC r nslina!"- a r espcc·
+nao seria <1consclh;j vcl en") razão do inlcrêss c coletivo, l)rOCr nslina!"- a r espcc·
 
-tiva inStal ação e r uneionan1cntú e f etivu , conl ':1 eonscquence p riv l1çã ü dos benc \_
+tiva inStalação e runeionan1cntú ef etivu, conl ':1 eonscquence privl1çã ü dos benc \_
 
-r reios provoncJos da nov a d i slPibuição de r erlJ~:ls.
+rreios provoncJos da nova d i slPibuição de rerlJ~:ls.
 
 POI" t ais nlotiv os , 030 r-osso Uüf' 5':"1nç.:-' 0 BO diSj,osto
 
-no art , 6~ úo lJccr' c r o L.egislativo de ·.ue se t rélliJ,
+no art, 6~ úo lJccr'cro L.egislativo de ·.ue se trélliJ,
 
-Devulv ,J ~se n .A.sserTlbléia I .Cj.~lS J ~l tivil 1"'':;11''':''1 os r !nS rw~ vistos n a CuPtQ L~s ,. o.d uQl.
+Devulv ,J ~se n .A.sserTlbléia I .Cj.~lS J ~l tivil 1"'':;11''':''1 os r !nS rw~ vistos na CuPtQ L~s,.o.d uQl.
 
 ,João
 

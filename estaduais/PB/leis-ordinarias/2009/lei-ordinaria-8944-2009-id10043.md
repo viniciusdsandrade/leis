@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.944, de 29 de outubro de 2009
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 '.,I?niiicü. 1"31"8 O~, deVHios ri",;' ,;., ".)~;;<".
 
 U-:I fOI publicada no DOE. rp~·,!,; ~}2,(r:, ~j.J,:.lL.J-:iL'h ~, ~J..\I: \_\_\_"I...J.u,,,,"\_\_ \_ Gp.rênCl8 E.II0CUTIVa (I~ f--l:eÇ1istn' :i",;":'\_'" " t ,>o~~ la(.-"<r.1 rl~ CaS~1 C'\,il cio Gn·!(O:':");·l(l, "

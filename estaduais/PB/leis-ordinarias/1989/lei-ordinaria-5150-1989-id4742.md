@@ -13,30 +13,35 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.150, de 22 de junho de 1989
 
-GOVÊ RNO DA PARAIBA
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI N.º 5.150 , de 22 de junho de 1989
+GOVÊRNO DA PARAIBA
 
-Recon hece de Utili dade Públi ca a Assoc iação dos Peque nos Produ tores de Sumé, e dá outra s provi dênc ias.
+| LEI N.° | 5.150 | , de 22 | de | junho | de 1989 |
+|---|---|---|---|---|---|
+|  |  |  |  |  | Reconhece de Utilidade Pública a |
+|  |  |  |  |  | Associação dos Pequenos Produtores de |
 
-O GOVE RNAD OR DO ESTA DO DA PARA ÍBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei: As-
+Sumé, e dá outras providências.
 
-**Art. 19** - Fica recon hecid a de Utili dade Públi ca a s provi dênc ias. socia ção dos Peque nos Produ tores de Sumé, e dá outra -
+O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 29** - Esta Lei entra em vigor na data de sua publi cação .
+**Art. 1º** - Fica reconhecida de Utilidade Pública a ASsociação dos Pequenos Produtores de Sumé, e dá outras providências.
 
-**Art. 39** - Revog am-se as dispo siçõe s em contr ário.
+**Art. 2º** - Esta Lei entra em vigor na data de sua publicação.
 
-PALÂCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pes- blica. soa, 22 de junho de 1989; 1019 da Procl amaç ão da Repú
+**Art. 3º** - Revogam-se as disposições em contrário.
 
-J' ~-A... 0- - '}r TARC ÍSIO DE MIRANDA BURITY GOVERNADOR
+PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 22 de junho de 1989; 1018 da Proclamação da República.
 
-WALDYR LIRA DOS SANTOS LIMA Secre tário da Justi ça
+Jan TARCÍSIO DE MIRANDA BURITI GOVERNADOR
 
-~ ., ..- -z...; /e \_.....\_/)\_ \_.\_oê!' ... r· -M!)c"ZUREIK MIGUEIÍ DE MÓRAIS , Secre tário Chefe do Gabin ete Civil , em exerc icio
+WALDYR LIRA DOS SANTOS LIMA Secretário da Justiça
 
-nvs
+DE MORES'-
 
-POSLlCA L:O NO D. OFJCIA
+MAZUREIK MIGUEL DE Secretário Chefe do Gabinete Civil, em exercício
 
-. L Db T. I\ Di \ TA !- . J?J /\_ O b\_\_ / 19\_1 f. tammu~ç\_IV;!-\_ ~-G~ VERNADOR
+nvs PUBLICADO NO D. OFICIAL
+
+DESTA DATA 1a 23/ 06/1989 MINETE CIVIL DO GOVERNADOR

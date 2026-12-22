@@ -13,20 +13,20 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.299, de 16 de agosto de 2007
 
-ESTADO DA PARAíBA ASSEMBLÉIA LEGISLATIVA "Casa de Epitá cio Pessoa"
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI N° 8 - 299 , DE 16 DE AGOSTO DE 2007
+LEI N° 8.299 , DE 16 DE AGOSTO DE 2007
 
-Dispõe sobre o soldo de integrante d a Polícia M ilitar do Estado da Paraíba c dá outr as providências.
+Dispõe sobre o soldo de integrante da Polícia Militar do Estado da Paraíba e dá outras providências.
 
-O PRESIDENTE DA ASSEMBLÉIA LEGISLATlVA DO ESTADO DA P ARAÍBA;
+ESTADO DA PARAÍBA; O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA DO
 
-Faço sa ber que o Governador do Estado da Para íba adotou a Medida Provisória nO 71 de 27 de j ulho de 2007 ; que a AssembJé; Legislativa aprovou, e eu, Arlhur Cunha Lima, Presidente da .M esa da Assembléia Leg islativa, para os efe itos do dis posto no art. 63 , § 3° e art. 62,
+Faço saber que o Governador do Estado da Paraíba adotou a Medida Provisória n° 71 de 27 de julho de 2007; que a Assembléi Legislativa aprovou, e eu, Arthur Cunha Lima, Presidente da Mesa da Assembléia Legislativa, para os efeitos do disposto no art. 63, § 3° e art. 62, $ 7º da Constituição Estadual, com a redação dada pela Emenda Constitucional n° 06/1994, combinado com o $ 2º do art. 6° da Resolução n1° 982/2005, PROMULGO, a seguinte Lei:
 
-**§ 7°** da Constituição Estadual, com a redação dada pela Emenda Constitucional n° 061l994, combinado com o § 2° do art. 6° da Resolução n° 982/2005, PROrvfiJLGO, a seguinte Lei:
+**Art. 1°** O soldo do membro da Polícia Militar do Estado da Paraíba ocupante do Posto de Cabo fica fixado em R$ 395,00 (Trezentos e noventa e cinco reais).
 
-Art 10 O so ldo cio membro da Polícia Milifar do Estado da Paraí ba ocupante do Posto de Cabo fica fixado em R$ 395,00 (Trezentos e noventa e cinco reais).
+**Art. 2°** Esta Lei entra em vigor na data de sua publicação.
 
-Ar t. 2" Esta Lei entra em vigor na data de sua pnblicação .
+Paço da Assembléia Legislativa do Estado da Paraíba, "Casa de Epitácio Pessoa", João Pessoa, 16 delagosto de 2007.
 
-Estado da P~ra!ba, "Casa de e 2007.
+RAIR CONTA RAMA

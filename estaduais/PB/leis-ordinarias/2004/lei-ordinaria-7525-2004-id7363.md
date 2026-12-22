@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 7.525, de 26 de março de 2004
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 PUBLICADO DIÁRIO OFICIAL NESTA DATA
 
 Em, 2.J I 0$ IO'f C.ABINETE CIVIL DO GOVERNADOR ESTADO DA PARAÍBA

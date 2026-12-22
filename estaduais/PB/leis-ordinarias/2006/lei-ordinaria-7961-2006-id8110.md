@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 7.961, de 06 de abril de 2006
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 PUBLICADO NO DIÃRlO OFtCtAl. NESTA DATA 1L EM: 3 /4 t\_ (Ji\_.\_'V\_
 
 \* Caaa Clvfl do 9onrnador

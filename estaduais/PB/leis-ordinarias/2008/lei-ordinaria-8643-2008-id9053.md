@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.643, de 28 de agosto de 2008
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 Cmtlflco . para os devido~ ftns, C:' 1c '-'~ta
 
 :ww )/fb.o.

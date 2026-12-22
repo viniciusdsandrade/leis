@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 7.995, de 27 de abril de 2006
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 PUBLICADO NO mARIO OACIAL NESTA DATA
 
 .3.1r. ./ ....~ . . 0.6\_ EM:• 'C& s a Civil do Gover nador

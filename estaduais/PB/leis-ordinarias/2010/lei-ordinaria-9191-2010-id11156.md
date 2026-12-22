@@ -13,16 +13,20 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 9.191, de 09 de julho de 2010
 
-' ''' • • ' ' •••• 1, para os tle\ri.Clos iln~ , ", ~ r: !;.. I ~I f51 i puhlicada o OE. nesta Dat8 '-'j {/ tJ" ' ) . " ...,fI.- r ~ ~;'.. r SV 0.. ' Cr o--. - 0- .
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI N° 9.191 ,DE 09 DE JULHO DE 2010 AUTOlUA: DEPUTADO JOÃO HENRIQUE
+LEI N° 9.191 , DE 09 DE JULHO DE 2010
+
+AUTORIA: DEPUTADO JOÃO HENRIQUE
 
 Denomina de Otávio Barreto Silva - "O Barretão", o Ginásio de Esportes localizado no Município de São Miguel de Taipú, neste Estado.
 
-o GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
+O GOVERNADOR DO ESTADO DA PARAÍBA:
 
-**Art. 1°** Fica denominado de Otáv io Barreto Silva, - "O Banetão", o Ginás io de Esportes localizado no MWlicípio de São Miguel de Taipú, neste E stado.
+Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-Art. 2~' Esta Lei entra em vigor na data de sua publicação.
+**Art. 1º** Fica denominado de Otávio Barreto Silva, - "O Barretão", o Ginásio de Esportes localizado no Município de São Miguel de Taipú, neste Estado.
 
-I>ALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA , em João Pessoa, 09 de julho , de 2010; 122° da Proclamação da República.
+**Art. 2°** Esta Lei entra em vigor na data de sua publicação.
+
+PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 09 julho , de 2010; 122° da Proclamação da República.

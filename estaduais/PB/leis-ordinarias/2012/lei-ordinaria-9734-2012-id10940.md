@@ -13,24 +13,44 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 9.734, de 04 de junho de 2012
 
-ESTADO DA PARAfBA ASSEMBLÉIA LEGISLATIVA Casa de Epitacio Pessoa
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI N" 9 . 734>DE 04 DE JUNHO DE 2012 AUTORIA: DEPUTADA OLENKA \1ARANHÃO
+Certifico, para os devidos fins, que esta
 
-Garante a escolaridade de crianças internadas para tratamento de saúde pOI" tempo indeter.minado.
+LEI foi publicada no 005, Nesta Data, C,0/ 06/20/3
 
-o PRESIDENTE DA ASSEMBLÉIA LEGISLATIVA DO ESTADO DA PARAÍBA Faz saber que a Assembléia Legislativa decreta, e eu, em razão da sanção tácita, nos termos do § 3° c/c o § 7° do art. 65, da Constituição Estadual, Promulgo a seguinte Lei:
+Legislação da Casa Civil do Governador
 
-**Art. 10** Fica garantida à çriança e ao adolescenl.e intemados para tratamento de saúdc por tempo indetcrminado, o acompanhament.o ed ucacional durante o período de internação.
+ESTADO DA PARAÍBA
 
-**Art. 20** O acompanhamento educacional referido no art. 10 deverá ser planejado entre o estabelecimento de ensino fl.lOdamental ou médio onde o paciente esteja regularm ente matriculado c as determinações clínicas da eq uipe médi ca que o atende, a partir dos programas bás icos das mat érias ministra.das, a fim de propiciar, no quc for possível, o acompanbamento da escolaridade de sua faixa etária.
+ASSEMBLÉIA LEGISLATIVA
 
-**Parágrafo único.** Sempre ljUC possível tal atendimento será feilo em gruros de crianças ou adolescentes, se intemadas no mes mo estabelecim ento de saúde.
+Casa de Epitácio Pessoa
 
-**Art. 3°** O acompanhamen\"o educacional será realizado de acordo com as diretrizes estabelecidas pelo Conselho Estadual de Ed ucação, em convênio com as uni versidades, podendo ser prestado, conforme caso, por estagiários d\~[.~e ensino superior.
+LEI N° 9.734DE 04 DE JUNHO DE 2012
 
-**Art. 4°** A periodicidade e a duração do acompanhamento educacional scrão realizadas de acordo com os critérios a serem fixados pelo estabelecimento de saúde, consideradas as necessidades, possibi lidades e condições do paciente, na forma a ser estabelecida pelos profissionais responsáveis pelo tratamento.
+AUTORIA: DEPUTADA OLENKA MARANHÃO
+
+Garante a escolaridade de crianças internadas para tratamento de saúde por tempo indeterminado.
+
+O PRESIDENTE DA ASSEMBLÉIA LEGISLATIVA DO ESTADO DA PARAÍBA
+
+Faz saber que a Assembléia Legislativa decreta, e eu, em razão da sanção tácita, nos termos do § 3° c/c o § 7° do art. 65, da Constituição Estadual, Promulgo a seguinte Lei:
+
+**Art. 1º** Fica garantida à criança e ao adolescente internados para tratamento de saúde por tempo indeterminado, o acompanhamento educacional durante o período de internação.
+
+**Art. 2º** O acompanhamento educacional referido no art. 1° deverá ser planejado entre o estabelecimento de ensino fundamental ou médio onde o paciente esteja regularmente matriculado e as determinações clínicas da equipe médica que o atende, a partir dos programas básicos das matérias ministradas, a fim de propiciar, no que for possível, o acompanhamento da escolaridade de sua faixa etária.
+
+**Parágrafo único.** Sempre que possível tal atendimento será feito em grupos de crianças ou adolescentes, se internadas no mesmo estabelecimento de saúde.
+
+**Art. 3º** O acompanhamento educacional será realizado de acordo com as diretrizes estabelecidas pelo Conselho Estadual de Educação, em convênio com as universidades, podendo ser prestado, conforme caso, por estagiários do magistério ou de ensino superior.
+
+**Art. 4º** A periodicidade e a duração do acompanhamento educacional serão realizadas de acordo com os critérios a serem fixados
+
+estabelecimento de saúde, consideradas as necessidades, possibilidades e condições do paciente, na forma a ser estabelecida pelos profissionais responsáveis pelo tratamento.
 
 **Art. 5°** Esta Lei entra em vigor na data de sua publicação.
 
-Paço da Assembléia Legislativa do Estado da Paraíba, "Casa de Epitácio Pessoa", João Pessoa 4 de j unho de 2012.
+Paço da Assembléia Legislativa do Estado da Paraíba, "Casa de Epitácio Pessoa", João Pessoa, 04 de junho de 2012.
+
+NO BEOARC RCEI

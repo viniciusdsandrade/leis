@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.801, de 11 de maio de 2009
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 C .~rtiiicO. p,~ra os devidns ftn~, que ~Mõ tr-: foi nuUic:adn no DOE. neste Data .4.,2/ oS, 09. , ..14...'112 .N (.A ' " ~ ""
 
 ., ' ' -11 :~: ~'«(·::H::V .'" ~19 r-:C9!:!tl ,; de 1'.1,')~~ n .:'.~" i;. c:.)~:.~ .:.';:;;.!:'; GJ' 0\_ rn~!~'!'

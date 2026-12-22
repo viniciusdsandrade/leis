@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 9.554, de 06 de dezembro de 2011
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 Certifico, para os devidos fins, que esta
 
 LEI foi publicada no DOE, ",-,,-'-'.,--'.1 "L~l..2Djj ", /-- =:;:±i::i'~±:":t:'.i;\:,;Cj=r.~-~~G- Gerência Executiva de Registro de Atos e LeglslaçAo da Casa Civil do Governador

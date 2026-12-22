@@ -13,20 +13,28 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 9.220, de 21 de setembro de 2010
 
-t~~,
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-• . . . . :.. 1
+Certifico, para os devidos fins, que este LEl foi publicada no DOE. nesta Data 22169 Dado
 
-LEI N° 9.220 , DE 21 DE AUTORIA:DEPUTADO RODRIGO SOARES
+LEI N° A:DEPUTADO 9.220 RODRIGO DE
 
-Concede o Título de Cidadão Pat'aibano ao Senhor Newton Ca rneiro All'onso da Costa.
+, DE SOARES 21
 
-o GOVERNADOR DO ESTADO DA PARAÍBA : Faço saber que o Poder Legislativo dccrcta c cu sanciono u seguinte Lei:
+AUTORIA:DEPUTADO RODRIGO SOARES
 
-Art. I" Fiç~ concedido o Tírulo de Cidadão Paraibano ao Senhor Newron (amciro Affonso da Costa .
+Concede o Título de Cidadão Paraibano ao Senhor Newton Carneiro Affonso da Costa.
 
-Art. 2" E sta Lei enU'a em vigor na data de sua publicação.
+O GOVERNADOR DO ESTADO DA PARAÍBA:
 
-PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA , em João Pcssoa,21 de setembro. de 2010: 122" da Proclm:asmo da Repúbli ca.
+Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-º ..):L-~"'-'.) LurZ SILVIO RAI"'lALHO JÚNIOR Governador em exercício
+**Art. 1º** Fica concedido o Título de Cidadão Paraibano ao Senhor Newton Carneiro Affonso da Costa.
+
+**Art. 2°** Esta Lei entra em vigor na data de sua publicação.
+
+PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 21 de setembro, de 2010; 122° da Proclamação da República.
+
+LUIZ SILVIO RAMALHO JÚNIOR
+
+Governador em exercício

@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 9.275, de 17 de dezembro de 2010
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 LEIN"9. 275 .,DE 17 DE dezembro DE 2010 AUTORIA: DEPUTADO ASSIS QUINTA..N'S
 
 Considera o "Artesanato Paraibano" PatrimonÍflI Cultural e Imaterial do Estado da Puraiba.

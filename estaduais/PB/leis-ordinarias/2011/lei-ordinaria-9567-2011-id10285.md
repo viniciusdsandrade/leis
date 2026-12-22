@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 9.567, de 06 de dezembro de 2011
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 Certifico, para os devidos fins, Que esta
 
 LEI foi publicada no DOE. Ne.te O.'a. . j)3- I ( ~..L§?:,Q) , / ' /' J c' ","" --" ~~~-~-\_. Gerência Executiva da r·h."l)btr'l da Atos e Legislação da Casa Civil do Govornador

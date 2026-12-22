@@ -13,32 +13,36 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.683, de 22 de dezembro de 1961
 
-~ .IfrJI GOII~NO DA PARAIBA
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI N" 2.68"3 de 22 de dellembro de 1961
+LEI N. 2.683 de 22 de desembro de 1961
 
-Oria O munioípio de Várzea, e dá outras providênoias.
+Cria o município de Várzea, o dá outras providências.
 
-o Governador do Estado da Pararba: ~a90 saber que o Poder Legislativo deoreta e eu sa~ oiono a seguinte Leia
+O Governador do Estado da Paraíba:
 
-**Art. 1** 11 - Fioa oriado o munioípio d"e Várzea, desme~
+Paço saber que o Poder Legislativo decreta e eu san olono a seguinte leis
 
-brado do munioípio de Santa Luzia, oom sede na atual vila do mesmo nome, que ~ioa elevada à oategoria de Oidade. Parágr~o únioo - O munioípio de Várzea é oonstitui do dO Território do Distrito de igual denominação, oom os li mites estabeleoidos pela Lei n ll 1.198, de 2 de abril de 195~ que ~ixa a Divisão Administrativa e Judioiária do Estado.
+**Art. 1º** - Fica criado o munioípio de Várzea, desmem brado do município de santa Luzia, com sóde na atual vila do mesmo nome, que fios elevada à categoria de Cidade.
 
-**Art. 211** - Às eleições para Pre~eito, Vioe-Pre~eitoe Vereadores realizar-se-ão em data designada pelo Tribunal R! gional Eleitoral, de aoôrdo oom a legislação em vigor. ParágrafO únioo - Será de sete (7) o número de Ver~ adores à Oâmara Munioipal do munioípio ora oriado.
+**Parágrafo único** - O município do Várzea é constitu1 do do Território do Distrito de igual denominação, com os 11 mitos estabelecidos pela Iel ne 1.198, de 2 de abril de 1955, que Fixa a Divisão Administrativa o Judiciária do Estado.
 
-**Art. 3** R - Enquanto não se verifioarem as eleições para Prefeito, Vioe-Prefeito e Vereadores, o Governador do Estado nomeará um Prefeito, que exeroerá o oargo, oom tôdall as atribuições legais que lhe são inerentes.
+**Art. 2º** - As eleições para Prefeito, Vice-Prefeito a Vereadores realizar-se-ão em data designada pelo Tribunal Bg gional Eleitoral, de acôrdo com a legielação em vigor.
 
-**Art. 4** R - Fioa extinto o Suboomissariado de Políoia do antigo distrito de Várzea e oriado em seu lugar o aomiss~ riado dê Polioia do munioípio ora oriado, oom os respeotivos
+**Parágrafo único** - Será de sete (7) o número do Tore adores à Câmara Municipal do município ora criado.
 
-' - - - ' - ' - - '- - - '
+**Art. 3º** - Enquanto não se verificarem as eleições para Prefeito, Vice-Prefeito e Vereadores, o Governador do Estado nomeará um Prefeito, que exercerá o cargo, com tôda» as atribuições legaia que Ine são inerentes.
 
-GOVERNO DA PARArSA - 2 -
+**Art. 4º** - Fica extinto o Subcomissariado de Polícia do antigo distrito de Várzea e criado em sou lugar o Comiasa riado de Polícia do município ora criado, com os respectivos PUBLICADO NO D.O.
 
-suplentes, na forma da lei vigente.
+TESTA LATA Em 24/ 12/1901
 
-**Art. 51** - Para ooorrer às despesas oom a execuçao da presente Lei, fioa o Poder Executivo autorizado a abrir um crédito especial até a importância de Qt300.000,OO(trezentos miloruzeiros).
+GOVERNO DA PARAÍBA -2 -
 
-**Art. 61** - Esta Lei entrará em vigor em 11 de janeiro de 1962, quando será instalado o municipio. Palácio do Govêrno do Estado da Paraiba, em João PeA 80a,22 de dezembro de 1961; 721 da Proclamação da RePúblioa.
+suplentes, na forma da 101 vigente.
 
-t
+**Art. 5º** - Para ocorrer às despesas con a execução da presente Iol, fica o Poder Executivo autorizado a abrir um crédito especial até a importância de 0$300.000,00 (trezentos =1l cruzeiros).
+
+**Art. 6º** - Esta Iel entrará em vigor em 11 de janeiro do 1962, quando será instalado o município.
+
+Palácio do Govêrno do Estado da Paraiba, em João Peg 30a, 22 do dezembro de 1961; 728 da Proclamação da Repúblioa.

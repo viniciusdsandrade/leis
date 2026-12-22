@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.780, de 05 de maio de 2009
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 C:?rtifi " '- ;."~ .. '::::::i ~~ ..:yidf:S iH:') •• l. Ei fOI j'!\_: •. ,-:;.:. ,"~, L'-OE ,. . ,~·:;!.i r \. . ~ J -DGL.cQe5j'm . . \_ -..t::.l. ~,~,\_\_"\_,, "f~(;\_·;. ~\_ ; ..... . ,;.:, i! Jc P.·..;.JI :!.: ,;/,,, ...... ' ,'õ:" ,:ii' ,~!::l '~~l Ci'!3~ C/v:; ,hi (~~~\' r f ,t
 
 LEI N° 8.780 ,DE 05 DE MAIO DE 2009

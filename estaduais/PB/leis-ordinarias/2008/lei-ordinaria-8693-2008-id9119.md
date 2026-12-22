@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.693, de 17 de novembro de 2008
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 r · rt'~ .' "' I Ic e, I)nra Os dm'jdos fins, que asl.:! Reste DolEl
 
 LEIN° 8.693 , DE 17 DE NOVEMBRO DE 2008

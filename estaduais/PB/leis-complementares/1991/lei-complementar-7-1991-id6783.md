@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 7, de 11 de janeiro de 1991
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 ti ESTADO DA PARAÍBA
 
 LEI COMPLEMENTAR NO 07 de 11 de janeiro de 1991

@@ -13,24 +13,30 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 9.447, de 07 de outubro de 2011
 
-Certifico, para Os devidos ilns, Que esta
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI foi publicada no DO!::, Ne.,. Dal., ;f?1LL~(Q\_.' JLo/{ ,', 'i1 ' • \_.- ( =="'~',",'XJ",~ \_.:"'\_-f-U6 ~<?! Gerénda Executiva de Relflstro de Atos Os lagi.faoao da Casa Civil do Governador
+Certifico, para os devidos fins, que esta
+
+LEI foi publicada no DOs, Nesta Data,. 08110 '8o!! xica Gerencla Executiva de Registro de Atos e Legislação da Casa Civil do Governador
 
 ESTADO DA PARAÍBA
 
-L-:I N° 9.447 , DE 07 DE OUTUBRO DE 2011 AUTORIA: DEPUTADO GENIVAL MATIAS
+LEIN° 9.447 ,DE 07 DE OUTUBRO DE 2011
 
-Denomina de E.E.E.F.M. Orlei Correia de Queiroz a Escola Estadual de Ensiuo Fuudameutal e Médio do Município de Pararl, neste Estado.
+AUTORIA: DEPUTADO GENIVAL MATIAS
 
-O GOVERNADOR DO ESTADO DA PARAíBA:
+Denomina de E.E.E.F.M. Oriel Correia de Queiroz a Escola Estadual de Ensino Fundamental e Médio do Município de Parari, neste Estado.
 
-Faço saber que o Poder Legislativo decreta e eu s~uciono a seguinte Lei:
+O GOVERNADOR DO ESTADO DA PARAÍBA:
 
-**Art. 10** Fica denominada de E.E.E.F .M. Oriel Correia d" Queiroz a Escola Estadual de Ensino Fundamental e Médio do Município de Parari, neste Estado.
+Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-Art. 2" Esta Lei entra em vIgor na data de sua publicação.
+**Art. 1º** Fica denominada de E.E.E.F.M. Oriel Correia de Queiroz a Escola Estadual de Ensino Fundamental e Médio do Município de Parari, neste Estado.
 
-PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 07 de outubro , de 2011; 1230 da Proclamação da Rep a.
+**Art. 2°** Esta Lei entra em vigor na data de sua publicação.
 
-.JLJQ~.~ RICARDO VIEIRA COUTINHO Governador
+PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 07 de outubro , de 2011; 123° da Proclamação da República.
+
+RICARDO VIEIRA COUTINHO
+
+Governador

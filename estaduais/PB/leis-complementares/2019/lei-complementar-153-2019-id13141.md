@@ -13,30 +13,50 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 153, de 21 de março de 2019
 
--\ . r),
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-~ <'~J\_' J. r- { ';'
+20. da Garidos 1a. 4-
 
-.).À.~ Ir" ~ ..." , ~l '.' • i. 'gr.loç. ESTADO DA PARAÍO.\
+LEI COr -ENTAR foi publicado d DOE, 22 0312019
 
-LEI .~t1, \. ; .1,4 •. t .:c,) DE DE MARÇO, DE' 2019 \llTORIA: MINlSTERIO PUBLICO DO ESTADO DA PARAIBA
+Gerência Executivo de Registro de 1!
 
-'VIodificlI dispositivos da 1 ei (omplerncntar Estadual nO 126, de 12 de janeiro de 2015.
+ESTADO DA PARAÍBA
 
-O GOVERNADOR DO ESTADO DA PAR \18'\
+LEI COMPLEMENTAR Nº 163 DE 21 DE MARÇO DE 2019.
 
-Faço saber que o Poder Legislativo deueta e ui sanciono a seguinte Lei:
+AUTORIA: MINISTÉRIO PÚBLICO DO ESTADO DA PARAÍBA
 
-Art. I" rica acrcscclliado 0 parágr.fll lill'C" ; rt , d" Ld Dmplem~ntar Estadual n" 126. de J2 uc janeiro d, 201:. ,r ; "as,.l . VH(llrar ,J~ a segujnte rcuaçãl1
+Modifica dispositivos da Lei Complementar Estadual n° 126, de 12 de janeiro de 2015.
 
-.. t ... )
+O GOVERNADOR DO ESTADO DA PARAÍBA:
 
-**Parágrafo único.** Scriio destinauos dirclalllclIlc .I' r mú;) f~pccial do Ministério Púhlico (FE.M .P.). prevjsto 1" le' .," 'i ~OS. I, .k 111''' mhw u~ 19l)j te na Lei n" 4.947, ue 27 tlt: dezembro c: 21)" .'w (Ir I' p' r l'elll) uos valores tlcpllsitados no FEDe MP, qm terao a fi r, I· lati, ( . t c\lmp: rrt"ito iI motlcrnizaçáo administrat iva da 'l1stjtulçflo (' n 'HL " Jic~:..tI.l' di'·cwl1.:!lte oi dc1'esa dos din:itos do consum idor".
+Faço saber que o Poder Legislativo decreta e eu
 
-Art. 2" Esta Lei entr" em VIE. lr 11'1 J.1t ,Je
+sanciono a seguinte Lei:
 
-I\.rt. 3" Revogam-se as disposi~õcs UTI conlrar )
+**Art. 1°** Fica acrescentado o parágrafo único no art. 35
 
-P,\LÁClO DO GOVERNO no EST\DO D\ PARAÍBA. em Joúo Pessoa. ) t de O1an;o de 2019; n "Ja Pr '(maço Ia Rl'púhl'L I
+da Lei Complementar Estadual n° 126, de 12 de janeiro de 2015, que passa a vigorar com a seguinte redação;
 
-JO.~O AZEVEDO LINS FilHO Governador
+"(.)
+
+"Art. 35 (...)
+
+**Parágrafo único.** Serão destinados diretamente ao
+
+Fundo Especial do Ministério Público (F.E.M.P.), previsto na Lei n° 5.508, de 21 de novembro de 1991 e na Lei n° 9.947, de 27 de dezembro de 2012, 30% (trinta por cento) dos valores depositados no FEDC - MP, que terão a finalidade de dar cumprimento à modernização administrativa da instituição em áreas não ligadas diretamente à defesa dos direitos do consumidor".
+
+**Art. 2°** Esta Lei entra em vigor na data de sua
+
+publicação.
+
+**Art. 3°** Revogam-se as disposições em contrario.
+
+PALÁCIO DO GOVERNO DO ESTADO DA
+
+PARAIBA, em João Pessoa, 24 de março de 2019; 131º da Proclamação da República.
+
+JOÃO AZEVEDO LINS FILHO
+
+Governador

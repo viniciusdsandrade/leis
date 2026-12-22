@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 150, de 12 de julho de 2018
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 -- "
 
 LEI COMPLEMENTAR foi publicado n·.! DO~D~IJ ~ª I 01 f ~'o, 50. GerénClc E>: ccutlVC de Reglslro de AIO' e legisloçõ":, - C""I 00 G o J o r" o~ •

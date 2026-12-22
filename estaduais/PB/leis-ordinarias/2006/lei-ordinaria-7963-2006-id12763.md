@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 7.963, de 06 de abril de 2006
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 PUBLlCAOO NO mARIo OFICIAL NESTA OATA t ,06\_ • EM ·:J I c"';'~:]c'i~'il " d'o"'G'o~;; ~·~daj. ESTADO DA PARAÍBA
 
 LEI N° 7.963 ,DE 06 DF. abril DE 2006

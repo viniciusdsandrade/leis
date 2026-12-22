@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 9.504, de 14 de novembro de 2011
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 Certifico,yara os devidos fins, que estó
 
 LEI fOI publicada no DOE, N•• 'a Da,•• -~.!LL..:LLjJK!.lJ ~ '1<." ....d,.. . q A Ç,l C2i.. .... Q.,r- Ge~ia ExecutIva da HI/Jgistro de Aios e Leg,..8ÇAo da Casa Civil do Governador

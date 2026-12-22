@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.343, de 11 de outubro de 2007
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 r: ;Jrtlflco. para os devidos tine , - , o': --
 
 LEI foi publicada no ODE, nesta DóI.

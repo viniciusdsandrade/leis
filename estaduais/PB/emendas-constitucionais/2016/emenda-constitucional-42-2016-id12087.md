@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Emenda Constitucional nº 42, de 16 de março de 2016
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 • ESTADO DA PARAÍBA ASSEMBLEIA LEGISLATIVA "Casa de Epitácio Pessoa"
 
 EMENDA CONSTITUCIONAL Nº 42, DE 16 DE MARÇO DE 2016.

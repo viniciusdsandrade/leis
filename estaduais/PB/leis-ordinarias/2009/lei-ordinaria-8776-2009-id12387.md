@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.776, de 15 de abril de 2009
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 GE.!í':=:"q.'":.i,.; Sx~c!.!~iv;;; 1..i~.: F-: 1! ':J c!t,:.., ,\_':.:.... ,; L f'IJI .. It.:,:;.j:·; c1d CaSJ Civil do GOlJürnador ESTADO DA PARAIBA
 
 LEI N" 8.776 DE 15 DE ABRIL DE 2009.

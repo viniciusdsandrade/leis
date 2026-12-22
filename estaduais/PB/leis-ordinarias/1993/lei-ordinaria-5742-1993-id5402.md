@@ -13,38 +13,54 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.742, de 28 de maio de 1993
 
-- GOVERNO DA PARAÍBA
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEIN. 0 5.742 , de 28 de maio de 19 93
+LEI N.° 5.742 , de 28 de maio de 19 93
 
-Dispõe sobre a Criação de Cargos na Comarca de RIO TINTO, elevada à categoria de 2ª Entrância pela Lei nQ 4.807/85, e dá outras providênc ias.
+Dispõe sobre a Criação de Cargos na Comarca de RIO TINTO, elevada à categoria de 2ª Entrância pela Lei ne 4.807/85, e dá outras providências.
 
-O GOVERNA DOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
+O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-Art. lQ - Ficemcria dos na Comarca de RIO TINTO, de 2ª Entrância , os seguintes cargos e funções:
+**Art. 1º** - Ficamcriados na Comarca de RIO TINTO, de 2ª Entrância, os seguintes cargos e funções:
 
-1) um cargo de Juiz de Direito - Símbolo PJ-2; 2) um cargo de Escrivão - Símbolo PJ-SFJ-10 1, de 2ª Entrância i 3) quatro cargos de Escrevent es - Símbolo PJ-SFJ- 103, de 2ª Entrância i 4) quatro cargos de Oficiais de Justiça - Símbolo PJ-SFJ-10 2, de 2ª Entrância i 5) um cargo de Oficial de Serventia - Símbolo PJ- SFJ-104, de 2ª Entrância ; 6) uma função gratificad a de Depositár io Público- SÍmbolo PJ-FC-1.
+1) um cargo de Juiz de Direito - Símbolo PJ-2;
 
-Art. 2Q - Ficam extintos, na medida em que forem vagando, na Comarca de RIO TINTO os seguintes cargos:
+2) um cargo de Escrivão - Símbolo PJ-SFJ-101, 2ª Entrância;
 
-1) o cargo de Juiz de Direito - Símbolo PJ-1; 2) o cargo de Escrivão - Símbolo PJ-SFJ-10 1, de 1ª Entrância ; 3) os cargos de Escrevent es - símbolo PJ-SFJ-10 3, de 1ª Entrância ;
+3) quatro cargos de Escreventes - Símbolo PJ-SFJ- 103, de 2ª Entrância;
 
-CAE/nvs
+4) quatro cargos de Oficiais de Justiça - Simbolo PJ-SFJ-102, de 2ª Entrância;
 
-L N O D. OFICIA " J ! L 'r A D O J . \T -\
+5) um cargo de Oficial de Serventia - Símbolo PJSFJ-104, de 2º Entrância;
+
+6) uma função gratificada de Depositário Público- Símbolo PJ-FC-1.
+
+**Art. 2º** - Ficam extintos, na medida em que forem vagando, na Comarca de RIO TINTO os seguintes cargos:
+
+1) o cargo de Juiz de Direito - Símbolo PJ-1;
+
+2) o cargo de Escrivão - Simbolo PJ-SFJ-101, de 1ª Entrância;
+
+3) os cargos de Escreventes - Símbolo PJ-SFJ-103, de 1a Entrância;
+
+CAE/nvs MRUCADO NO D. OFICIAL
+
+JATA 05 19?3
+
+= DÜ GON.EIADOR 6420.
 
 -02-
 
-4) os cargo s de Ofici al de Justiç a - Símbo lo PJ-SF J-102, de 1ª Entrâ ncia; 5) o cargo de Ofici al de Serve ntia - Símbo lo PJ-SF J-104, de 1ª Entrâ ncia.
+4) os cargos de Oficial de Justiça - Símbolo PJ-SFJ-102, de 1a Entrância;
 
-Art. JQ - As despe sas neces sárias ao cumpr i- re- mento desta Lei, no presen te exerc ício, ocorre m por conta dos cursos orçam entári os própr ios do Poder Judic iário do Estad o.
+5) o cargo de Oficial de Serventia - Símbolo PJ-SFJ-104, de 1a Entrância.
 
-Art. 4Q - Esta Lei entra rá em vigor na data
+**Art. 3º** - As despesas necessárias ao cumprimento desta Lei, no presente exercício, ocorrem por conta dos recursos orçamentários próprios do Poder Judiciário do Estado.
 
-de sua public ação.
+**Art. 4º** - Esta Lei entrará em vigor na data de sua publicação.
 
-Art. 5Q - Revog am-se as dispo sições em con-
+**Art. 5º** - Revogam-se as disposições em contrário.
 
-trário .
+PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 28 de maio de 1993; 1058 da Proclamação da República.
 
-PALÃCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pesso a, 28 de maio de 1993; 105Q da Procla mação da República .
+GOVERNADOR

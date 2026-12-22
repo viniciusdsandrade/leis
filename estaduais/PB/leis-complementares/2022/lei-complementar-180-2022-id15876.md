@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 180, de 14 de dezembro de 2022
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 Certifico, para os devidos fins que esta
 
 LEI COMPLtMENTAR foi publicada no DOE, Nesta Data ~5 / l2 l\_fl:Q\_~ \_(/4~- ~CACi\_.~ .- Gerêncía Executiva de Registro de Atos E ESTADO DA PARAÍBA l~eois!acão da Casa Civil do Governado· LEICOMPLEMENTARNº ~80 DE A4 DE DEZEMBRO DE 2022. AUTORIA: MINISTÉRIO PÚBLICO DA PARAÍBA

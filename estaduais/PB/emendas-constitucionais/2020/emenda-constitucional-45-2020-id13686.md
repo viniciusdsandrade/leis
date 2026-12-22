@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Emenda Constitucional nº 45, de 25 de junho de 2020
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 ~..198GadltlLh..-•• ~O foi pubHcado no o o e
 
 ~;~º!'~ >&f'~xecutlva de Registro de Atos f'<Jt61at~ ct. Casl Ctvil do Governador ASSEMBLEIA LEGISLATIVA DO fSTAOO DA PARAÍBA

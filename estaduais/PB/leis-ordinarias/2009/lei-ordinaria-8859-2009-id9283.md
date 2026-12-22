@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.859, de 30 de junho de 2009
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 C~rtifico, pma os devidos fIns. que e~,!,;";
 
 LEI fOI ;1ubllcndn no DOE. neste Data

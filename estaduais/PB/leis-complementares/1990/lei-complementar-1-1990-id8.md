@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 1, de 24 de janeiro de 1990
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 GOV:ÊRNO DA PARAIBA
 
 LIDI aoMPLEMENTAR N0,01/90 24 de janeiro de 19 90

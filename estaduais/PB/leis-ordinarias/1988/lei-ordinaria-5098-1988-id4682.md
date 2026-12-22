@@ -13,42 +13,52 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.098, de 24 de novembro de 1988
 
-" ÇOV:8RNO DA PARAÍB A
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI N.0 s. 098 , de 24 de novembro de 19 88
+LEI N.° 5.098 , de 24 de novembro de 19 88
 
-Concede abono provisó rio e adota outras providê ncias.
+Concede abono provisório e adota outras providências.
 
-O GOVERNADOR DO ESTADO DA PARAÍB A: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei;
+O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei;
 
-**Art. 19** - ~ concedid o aos funcion ários do Quadro Permane n- te da Secreta ria da Assembl éia Legisla tiva, ativos e inativos , um abono provisó rio equivale nte a 100% (cem por cento) do respecti vo vencime nto e gratific ação, esta, para o pessoal que exerce funções de assessor amento de gabinete (FAG).
+**Art. 1º** - E concedido aos funcionários do Quadro Permanente da Secretaria da Assembléia Legislativa, ativos e inativos, um abono provisório equivalente a 1008 (cem por cento) do respectivo vencimento e gratificação, esta, para o pessoal que exerce funções de assessoramento de gabinete (FAG).
 
-**§ 19** - O disposto neste artigo nao prejudic ará a percepçã o do abono concedid o pela Lei n9 5.073, de 23 de agosto de 1988, ao qual será somado.
+**§ 18** - O disposto neste artigo não prejudicará a percepção do abono concedido pela Lei n° 5.073, de 23 de agosto de 1988, ao qual será somado.
 
-**Art. 29** - Independ entemen te do que já lhes foi assegura do no art. 19 desta Lei, aos ocupante s de cargos de provime nto em comissão é concedid o um abono de valor igual ao da gratific ação do cargo em cujo exercic io se encontre m.
+**Art. 2º** - Independentemente do que já lhes foi assegurado no art. 18 desta Lei, aos ocupantes de cargos de provimento em comissão é concedido um abono de valor igual ao da gratificação do cargo em cujo exercício se encontrem.
 
-**Art. 39** - o benefic io constan te do art. 19 não sera concedido aos membros da Procura doria Geral da Assembl éia,cs quais incorpo rarão ao vencime nto do cargo o abono concedid o pela Lei n9 5.073, de 23/08/1~88.
+**Art. 3º** - O benefício constante do art. 18 não será concedido aos membros da Procuradoria Geral da Assembléia, os quais incorporarão ao vencimento do cargo o abono concedido pela Lei n° 5.073, de 23/08/1988.
 
-**Art. 49** - O abono concedid o nesta Lei não servirá para base
+**Art. 4º** - O abono concedido nesta Lei não servirá para base FORICADO NO D. OFICIAL
 
-Rl&lCAJ:~) r::.10 D. OFICIAL 1 I:"\_\_ , ,·,\ DATA r-\_\_Ki:f1\_ - // / 19\_\_\_'/l GlmNE T!i UVJL DO.GOVERNADOR
+DOCA DATA To 151. 11/1988 GUINETE CIVIL DO GOVERNADOR GOVERNO DO ESTADO DA PARAÍBA
 
-• GOVERNO DO ESTADO DA PARA1BA
+de cálculo na concessão de qualquer outra vantagem.
 
-de cál cul o na con ces são de qua lqu er out ra van tage m.
+**Art. 5º** - O cargo de Chefe de Gabinete da Presidên-
 
-Art . 59 - O car go de Che fe de Gab ine te da Pre sid ência terá o sím bol o PL- SPL -2, nos term os da Lei n9 5. 073 , de 23 ·de ago~ to de 198 8.
+cia terá o símbolo PL-SPI-2, nos termos da Lei n° 5.073, de 23 de agos to de 1988.
 
-Art . 69 - Fic a ass egu rad a a par ida de sal ari al ent re os Gru pos Ocu pac ion ais SERVIÇOS TtC NIC OS, c-o dig o PL- GST -100 e SERVIÇ DE SAÚDE, cód igo PL- GSS -400 . OS
+**Art. 6º** - Fica assegurada a paridade salarial entre
 
-Art . 79 - Est a Lei ent ra em vig or na dat a de sua public açã o, retr oag ind o os seu s efe ito s fin anc eiro s a 19 de nov emb ro 198 8. de
+os Grupos Ocupacionais SERVIÇOS TÉCNICOS, c'odigo PI-GST-100 e SERVIÇOS DE SAÚDE, código PL-GSS-400.
 
-Art . 89- Rev oga m-s e as dis pos içõ es em con trár io.
+**Art. 7º** - Esta Lei entra em vigor na data de sua pu-
 
-PALÁCIO DO GOVERNO DO ESTADO DA PAR AÍBA,em Joã o pes soa , 24 de nov emb ro de 198 8;1 009 da Pro clam açã o da Rep úbl ica.
+blicação, retroagindo os seus efeitos financeiros a 19 de novembro de 1988.
 
-~\ ~'L- L TARCÍSIO DE MIRANDA BURITY GOVERNADOR /~
+**Art. 8º** - Revogam-se as disposições em contrário.
 
-~- Jos erid e Sil vei ra de Sec retá rig\_ das
+PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João
 
-Ant ôni o Car los Esc ore l de Alm eida Sec ret ári o da Adm inis traç ão
+pessoa, 24 de novembro de 1988;1009 da Proclamação da República.
+
+L
+
+TARCÍSIO DE MIRANDA BURITY GOVERNADOR
+
+Joseride Silveira de Lucena
+
+secretárte, a Piraycas
+
+Antônio Carlos Escorel de Almeida Secretário da Administração

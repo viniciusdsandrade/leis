@@ -13,38 +13,50 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.168, de 11 de agosto de 1989
 
-------·--~- f'UiLJc,1 u,;,o;-;N;::O:-::D:---0-·----
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-"- L.<11 DESTA DATA I·fl:fA L ! ASSE MBL l!:IA LEG ISLA TIVA <'.IRrN - llf,/- --º-3 ' / 19 -P'! ! CASA DE EPITA CIO PESSO A ---- ~VER!--:, l ir~:
+PUBLICADO NO D. OFICIAL DESTA DATA
+
+ESTADO DA PARAIBA ASSEMBLÉIA LEGISLATIVA Em 18 | 08 \_/ 1989 CABINE
+
+CASA DE EPITÁCIO PESSOA GOVERNADOK
 
 João Pessoa • Pb.
 
-LEI N9 5.16 8, de 11 de agos to de 1989 .
+LEI N° 5.168, de 11 de agosto de 1989.
 
-Cria o Dist rito de Cacim bas e dá outr as prov iden cias.
+Cria o Distrito de Cacimbas e dá outras providências.
 
-D Pres iden te da Asse mblé ia Legi slati va prom ulga, nos term os do Art. 66, ., § 7 9 , da Cons titui ção Fede ral e 35, § 59 da Cons titui ção Esta dual , a Lei n9 5.16 8, de 11 de agos to de 1989 .
+O Presidente da Assembléla Legislativa promulga, nos termos do Art. 66,'S 78, da Constituição Federal e 35, $ 59 Constituição Estadual, a Lei n° 5.16B, de 11 de agosto de 1989.
 
-**Art. 19** • E criad o o Dist rito Adm inist rativ o e Judi - ciári o de Cacim bas no Mun icípi o de Dest erro com sede no povo ado ' de igua l nome , o qual é eleva do à cate gori a do Dist rito.
+Arto 1° - E criado o Distrito Administrativo e Judiciário de Cacimbas no Município de Desterro com sede no povoado • de igual nome, o qual é elevado à categoria do Distrito.
 
-**Art. 29** - D Dist rito ora criad o, terá os segu intes ' limi tes:
+Arto 2º - O Distrito ora criado, terá os seguintes " limites:
 
-Ao Nort e, com o Mun icípi o de Cacim ba de Arei a.
+Ao Norte, com o Município de Cacimba de Areia.
 
-Ao Sul, com o Mun icípio de Dest erro inici ando -se no deno mina do "Mata Burro de Cíce ro Auré lio"1 e aí segu indo em fren - te marg eando a rodo via asfa ltada que dá acess o as cidad es Dest erro-T apero á até o. sítio denom inado "Gan cho" daí em dian te pross egue numa linha incli nada até atin gir b Riach o deno mina do "Ria chão • até sua embo cadur a no rio Dest erro, até os limi tes com o Mun icípi o de Tape roá,
+Ao Sul, com o Município de Desterro iniciando-se no denominado "Mata Burro de Cícero Aurélio", e ai seguindo em frente margeando a rodovia asfaltada que dá acesso as cidades Desterro-Taperoá até o Sítio denominado "Gancho" dal em diante prossegue numa linha inclinada até atingir à Riacho denominado "Riachão" até sua embocadura no rio Desterro, até os limites com o Município Taperoa.
 
-A leste , com o Mun icípi o de Tape roá.
+A leste, com o Município de Taperoá.
 
-A Oest e, parti ndo do Marc o deno mina do "Mat a Burro de Cíce ro Auré lio" segu indo em fren te uma linha reta imag inári a até o luga r deno mina do Boqu eirão , nos limi tes do Mun icípi o Cacim ba de Arei a.
+A Deste, partindo do Marco denominado "Mata Burro de Cicero Aurélio" seguindo em frente uma linha reta imaginária até o lugar denominado Boqueirão, nos limites do Município Cacimba de Areia.
 
-Al: !SE MB Ll! :IA LE GI SL AT IV A CASA DE EPITACIO PESSOA
+ESTADO DA PARAIBA ASSEMBLÉIA LEGISLATIVA
 
-Ar t, 39 -Fic a cri ad o uma su b-d ele ga cia de Po l!c ia, na for ma da Le i e um Ca rtó rio de Re gis tro de Na sci me nto s e Ob ito s, de aco rdo com o que pre scr ev e a Le i da Or gan iza ção Ju r!d ica ,
+CASA DE EPITÁCIO PESSOA
 
-Ar t, 49 -Es ta Le i en tra em vig or na da ta de sua pu bli ca çã o, rev og ada s as dis po siç oe s em co ntr ári o,
+João Pessoa • Ph.
 
-Paç o da As sem ble ia Le gis lat iva do Es tad o da Pa em 11 de ag ost o de 19 89 ra! ba , ,
+**Art. 38** - Fica criado uma sub-delegacia de Polícia, na forma da Lei e um Cartório de Registro de Nascimentos e Óbitos, de acordo com o que prescreve a Lei da Organização Jurídica.
 
-EFR
+**Art. 4°** Esta Lei entra em vigor na data de sua publicação, revogadas as disposiçoès em contrário.
 
-' 29 SEC RE TllR ID
+Paço da Assembléia Legislativa do Estado da Paraíba, em 11 de agosto de 1989.
+
+SẠLVA
+
+PRESIDENTE
+
+eram espo NORA 1° SECRETARIO
+
+AERETO PEREIRA DE LIMA 2° SECRETARIO

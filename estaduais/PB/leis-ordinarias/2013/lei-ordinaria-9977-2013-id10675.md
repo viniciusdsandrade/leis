@@ -13,52 +13,70 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 9.977, de 13 de maio de 2013
 
-if~1 '~I:ifjl ~~ ESTADO DA PARALBA ASSEMBLEJA LEGISLATIVA Casa de Epilácio Pessoa
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI N" 9.977, DE 13 DE MAIO DE 2013.
+Certifico, para os devidos fins, que esta
 
-Dispõe sobre li proibição de utilização de aparelhos sonoros em transportes públicos na Paraíba.
+LEi foi publicada no DO E, Neon 0a3 10 205/2013 ducia sos
 
-o 2" VICE-PRESIDENTE DA ASSEMllLEIA LEGISLATIVA DO ESTADO DA PARAÍBA Faz saber que a Assembléia Legislativa decreta, e eu, em razão da sanção tácita, nos termos do § 10 elo Art. 196 ela Resolução nO 1.578/2012 (Regimento Interno) c/c o § 7° do art. 65, da Constituição Estadual, P romulgo a seguinte Lei:
+Coroncia Erecasca na Registro d6 Atos 6 Legislação da Casa Civil do Govemador
 
-AI·t. 1° Fica proibido aos usuários dos transportes coletIvos municipais e intenml1licipais (rodo.viário, hidroviário, aquaviário e ferroviát:io) no âmbito do Estado da Paraíba, a utili zação de aparelhos sonoros ou musicais no modo "auto-fa lante" para ouvir música e similares, exceto com a utilização de fones de ouvido ou aparelhos auditivos de uso pessoal.
+ESTADO DA PARAÍBA
 
-**§ 10** A expressão transportes coletivos mUl1lclpais e intermunicipais, compreende: ônibus, micro-ôn ibus, vans, auto-lotações, feny boats, catamarãs, lanchas, barcas, balsas e simi lares, trem, metrôs, VL Ts e quaisquer outros qu e transporte pessoas mediante concessão ou autorização pública de serviço.
+ASSEMBLEIA LEGISLATIVA
 
-**§ 2°** A expressão "aparelhos sonoros ou musicais", compreende: telefones celulares, ipod, labJet, 110tbook, netbook rádio, MP3, MP4, mini caixas de som portáti l, tocadores pessoais de músi.ca em fo rm ato digital, pen drive acop lado a mini caixas de som e similares.
+Casa de Epitácio Pessoa
 
-AI·t. 2° É obrigatória li fixélção de avisos proibitivos nos locais abrangidos pela presente Lei, COlll iqdicação elo número e data ela j11eSma, em letras legíveis e çle fácil visualização, contendo a segpi ntc expressão:
+LEI N° 9.977, DE 13 DE MAIO DE 2013.
 
-"É proibido o uso de apare lhos sonoros ou musicais no in te rior deste transpo rte, sem a utili zação de fones de o uvido, sob pena de retirada do infrator e multa, conforme Lei Estadua l na 9 .977/20 13" .
+Dispõe sobre a proibição de utilização de aparelhos sonoros em transportes públicos na Paraíba.
 
-**Art. 3°** A inobservâ ncia de preceituado no ArL 10 sujeitará os infrato res a:
+O 2" VICE-PRESIDENTE DA ASSEMBLEIA LEGISLATIVA DO ESTADO DA PARAÍBA
 
-- serã o convidados a se retirar dos transportes coletivos especi ficados nesta Lei, pelos se us co ndutores e responsáveis, no ato da infração;
+Faz saber que a Assembléia Legislativa decreta, e eu, em razão da sanção tácita, nos termos do § 1º do Art. 196 da Resolução n° 1.578/2012 (Regimento Interno) c/c o § 7º do art. 65, da Constituição Estadual, Promulgo a seguinte Lei:
 
-II - caso os inf ratores se negue m a o bserva r tal recomendação, será pedida a intervenção policial in}ediatamente para que tome as providências cabíveis em obed iência a Lei.
+**Art. 1º** Fica proibido aos usuários dos transportes coletivos municipais e intermunicipais (rodoviário, hidroviário, aquaviário e ferroviário) no âmbito do Estado da Paraíba, a utilização de aparelhos sonoros ou musicais no modo "auto-falante" para ouvir música e similares, exceto com a utilização de fones de ouvido ou aparelhos auditivos de uso pessoal.
 
-**Art. 4°** Os respo nsáveis pelo evento que descumprirem esta Lei fica rão suj eitos às segu intes penalidades:
+**§ 1°** A expressão transportes coletivos municipais e intermunicipais, compreende: ônibus, micro-ônibus, vans, auto-lotações, ferry boats, catamarãs, lanchas, barcas, balsas e similares, trem, metrôs, VLTs e quaisquer outros que transporte pessoas mediante concessão ou autorização pública de serviço.
 
-I - advertência, quando da prim eira intj'ação; TI - multa, qu a nd o da scgund a autuação da infração.
+**§ 2°** A expressão "aparelhos sonoros ou musicais", compreende: telefones celulares, ipod, tablet, notbook, netbook rádio, MP3, MP4, mini caixas de som portátil, tocadores pessoais de música em formato digital, pen drive acoplado a mini caixas de som e similares.
 
-**§ 1°** A multa prevista no inciso IJ deste artigo será fixada em R$ 1.000,00 (um mil reais) ao usuári o do apare lho sono ro o u musical e à pessoa jurídica o u física que explore o serv iço de transporte coletivo municipal ou intermunicipal, dobrados no caso de cada re incidênc ia.
+**Art. 2°** É obrigatória a fixação de avisos proibitivos nos locais abrangidos pela presente Lei, com indicação do número e data da mesma, em letras legíveis e de fácil visualização, contendo a seguinte expressão:
 
-**§ 2°** O valo r da multa de que trata o § 10 deste artigo será atua li zado a nua lmente pela variação cio Índice de Preços ao Cons umi do r Amplo IPC A, apurado pelo Instituto Brasileiro de Geografia e Estatística - IBGE, acumulada no exe rcíci o anterior, sendo que, no caso de extinção desse índice, será adotado outro índice criado por leg isl ação federal e que reflita a perd a do poder aq uisi tivo da moeda.
+"E proibido o uso de aparelhos sonoros ou musicais no interior deste transporte, sem a utilização de fones de ouvido, sob pena de retirada do infrator e multa, conforme Lei Estadual n° 9.977/2013"
 
-**§ 3°** Os va lo res arrecadados com as multas prev istas neste artigo serão depositados na conta do F und o Estadual de Defesa dos Direitos do Consumidor - FEDDe.
+**Art. 3°** A inobservância de preceituado no Art. 1º sujeitará os infratores a:
 
-**§ 4°** O Procon Estadua l, responsável pelo c umprimento desta Lei, lav rará auto de infração impondo o pagamcnto da multa d iária que trata o capta des te artigo.
+I - serão convidados a se retirar dos transportes coletivos especificados nesta Lei, pelos seus condutores e responsáveis, no ato da infração;
 
-AI·t. 5° A fiscalização do cumprime nto. e aplicação das penalidades previstas nesta Lei, compete ao T>ROCON Estad ual e aos PROCONs Municipais, por delegação daquele, que poderá, para tanto,
+II - caso os infratores se neguem a observar tal recomendação, será pedida a intervenção policial imediatamente para que tome as providências cabíveis em obediência a Lei.
 
-vale r-se dc sua própria estrutura admi ni strativa ou firmar convênio com entes públicos federais, estaduais e Illuni cipais, tais como os órgãos de proteção do consumidor e Secretarias de Meio Ambiente e s imilares, visando a total ap licabi li dade desta Le i.
+**Art. 4º** Os responsáveis pelo evento que descumprirem esta Lei ficarão sujeitos às seguintes penalidades:
 
-AI't. 6" O Poder Executi vo dentro de 60 (sessenta) dias regu lamentará a presente Lei, se necessário, para a sua efetiva aplicação.
+I - advertência, quando da primeira infração;
 
-AI·t. 7" As despesas decorrentes da aprovação desta Lci oCOl"rerão por verba orçamentária própria.
+II - multa, quando da segunda autuação da infração.
 
-AI't, 8° Esta Lei e ntra em vigo r na data de sua publicação.
+**§ 1º** A multa prevista no inciso II deste artigo será fixada em R$ 1.000,00 (um mil reais) ao usuário do aparelho sonoro ou musical e à pessoa jurídica ou fisica que explore o serviço de transporte coletivo municipal ou intermunicipal, dobrados no caso de cada reincidência.
 
-AI't , 9° Revogam-se as disposições em contrário.
+**§ 2°** O valor da multa de que trata o § 1º deste artigo será atualizado anualmente pela variação do Índice de Preços ao Consumidor Amplo IPCA, apurado pelo Instituto Brasileiro de Geografia e Estatística - IBGE, acumulada no exercício anterior, sendo que, no caso de extinção desse índice, será adotado outro índice criado por legislação federal e que reflita a perda do poder aquisitivo da moeda.
 
-Paço da Assembleia Legislativa do Estado da Paraíba, " Casa de Epitácio Pessoa", João Pessoa, 13 dunai0 de 2013 . . /'"" (LJJ(l \ """"~C L~ \~~\_~ .1 . • TROCOLU JUNIOR.I 2" Vice-Presidente ,- '--
+**§ 3°** Os valores arrecadados com as multas previstas neste artigo serão depositados na conta do Fundo Estadual de Defesa dos Direitos do Consumidor - FEDDC.
+
+**§ 4º** O Procon Estadual, responsável pelo cumprimento desta Lei, lavrará auto de infração impondo o pagamento da multa diária que trata o caput deste artigo.
+
+**Art. 5º** A fiscalização do cumprimento- e aplicação das penalidades previstas nesta Lei, compete ao PROCON Estadual e aos PROCONs Municipais, por delegação daquele, que poderá, para tanto, valer-se de sua própria estrutura administrativa ou firmar convênio com entes públicos federais, estaduais e municipais, tais como os órgãos de proteção do consumidor e Secretarias de Meio Ambiente e similares, visando a total aplicabilidade desta Lei.
+
+**Art. 6º** O Poder Executivo dentro de 60 (sessenta) dias regulamentará a presente Lei, se necessário, para a sua efetiva aplicação.
+
+**Art. 7º** As despesas decorrentes da aprovação desta Lei ocorrerão por verba orçamentária própria.
+
+**Art. 8°** Esta Lei entra em vigor na data de sua publicação.
+
+**Art. 9°** Revogam-se as disposições em contrário.
+
+Paço da Assembleia Legislativa do Estado da Paraíba, "Casa de Epitácio Pessoa", João Pessoa, 13 de maio de 2013.
+
+Qualido licit TRÓCOLLI JÚNIOR
+
+2° Vice-Presidente

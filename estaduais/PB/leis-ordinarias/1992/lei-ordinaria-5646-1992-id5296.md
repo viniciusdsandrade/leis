@@ -13,50 +13,58 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.646, de 28 de agosto de 1992
 
-Ili GOVERNO DA PARA1BA
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI N.º 5.646 , de 28 de agosto de 19 92
+LEI N.° 5.646 , de 28 de agosto de 1992
 
-Reconhece como Cidadão Paraibano o DR. TARC!SIO DE MIRANDA MONTE.
+Reconhece como Cidadão Paraibano DR. TARCÍSIO DE MIRANDA MONTE.
 
-O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanc10no a seguinte Lei:
+O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-Art. lQ - Fica reconhecido como Cidadão Paraibano o DR. TARC!SIO DE MIRANDA MONTE.
+**Art. 1º** - Fica reconhecido como Cidadão Paraibano O DR. TARCÍSIO DE MIRANDA MONTE.
 
-Art. 2Q - Esta Lei entrará em vigor na data de sua publicação.
+**Art. 2º** - Esta Lei entrará em vigor na data de sua publicação.
 
-Art. JQ - Revogadas as disposições em contrário.
+**Art. 3º** - Revogadas as disposições em contrário.
 
-PALÃCIO DO GOVERNO DO ESTADO DA PARA!BA, em João Pessoa, 28 de agosto de 1992; 104Q da Proclamação da República.
+PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 28 de agosto de 1992; 1049 da Proclamação da República.
 
-Inald ~ Rocha Leitão Cidadania
+Rus RØNALDO CUNHA GOVERNADOR
 
-ose Soares Nuto Secretári das
+José Soares Nuto Secretárip das Finanças
 
-~!~!~~\ ~"" Irrigação e te cimento
+Miguel )A4) Secretário da Agricultura, Irrigação el Abastecimento
 
-CAE/nvs
+CAE /nvs мас'с: : NO D. OFICIAL
 
-- - - - - -c·<ü- - -OF-ICI-AL- fta l ..'C · ~ lJ, I: .. ·.Ti \ DA TA ..\_\_! 5\_\_\_ tJ9 . . . .NêT E Civ'lL DO GOv~•r-i11~t t-t.
+LISTA DATA 05. 09/197 ANITE CIVIL DO GOVERNADOR.
+
+Кир
 
 -2-
 
-Marcos Benjam in Soares Secret ário da Segura nça Públic a
+Marcos Benjamin Soares Secretário da Segurança pública
 
-Sebast ião Guimar ães Vieira Secret ário da Educaç ão e Cultur a
+Sebastião Guimarães Vieira secretário da Educação e Cultura
 
-<b= c ~<c ?? Zenóbio Toscan o de Olivei ra :::>:= Secret ário da Infra Estrut ura
+Zenóbio Toscano de Oliveira Secretário da Infra Estrutura
 
-'
+Newton Vital Figueiredo
 
-abinete Milita r
+Saúde
 
-Admin "straçã o, em exerci io
+ence
 
-Fernand o Rodrig ues Catão Secret ário do Planeja mento
+secretário Chefe do Gabinete Civil, on exercício
 
-Sônia Maria German o de Figuei redo Secret ária do Trabalh o e Ação Social
+José Gomes Lima Armão Chefe Gabinete Militar
 
-Arlind o Pereira de Almeid a Secret ário da Indúst ria, Comérc io, Turism o, Ciênci a e Tecnol ogia
+secretário da Administração,
 
-Milton Gomes Soares Secret ário de Contro le da Despes a Públic a
+Fernando Rodrigues Catão Secretário do Planejamento
+
+Sônia Maria Germano de Figueiredo Secretária do Trabalho e Ação Social
+
+Arlindo Pereira de Almeida Secretário da Indústria, Comércio, Turismo, Ciência e Tecnologia
+
+Milton Gomes Soares Secretário de Controle da Despesa Pública

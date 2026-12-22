@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 9.690, de 25 de abril de 2012
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 Certifico, pará os devidos fins, que esta
 
 LEI foi publicada no Dor, Na.t. Dat •• r"","-T"'O tJ.../Jlo(,fL r\ ..-(....- =..,.".!~~!:':&.c:-!;~~Q\.. . \_",.0. Gerência Executiva de ReglstfO d~ AI(;:; iJ Legislaçlo da Casa Civil do Governador

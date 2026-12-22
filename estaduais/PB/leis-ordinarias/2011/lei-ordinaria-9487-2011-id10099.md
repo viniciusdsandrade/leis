@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 9.487, de 27 de outubro de 2011
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 t~ifico,.para os davidos fins, que es I fOI publicada no DOE ...Ir- Nesta Dpta, :::::t,...':1.' ..Q I" {, J ( /i5 ~ Gerêocia E~' , ' -- ... \_,L.,..!..'1.- A c: ",:;; n .-
 
 LEI N° 9.487 ,DE 27 DE OUTUBRO DE 2011 AUTORIA: DEPUTADO JOÃO GONÇALVES

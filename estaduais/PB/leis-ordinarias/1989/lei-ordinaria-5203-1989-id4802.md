@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.203, de 06 de dezembro de 1989
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 GOVÊRNO DA PARAIBA
 
 LEI N. 0 5.203 , de 06 de dezembro de 1989
@@ -33,18 +35,18 @@ Lei n9 5.189, de 07 de novembro de 1989, e as categorias similares da Administra
 
 /nvs
 
-DE.STA D,\T A
+DE.STA D,\TA
 
-C,\3JN E tF .. , 1L DO GOVE RNAD OR
+C,\3JNE tF .. , 1L DO GOVERNADOR
 
-- GO VE RN O 00 ES TA CO OA PA RA ISA -2 -
+- GOVERNO 00 ESTACO OA PARAISA -2-
 
-Ar t. 39 - O Se cr etá rio da Ad mi nis tra çã o di - vu lg ar á, na s da tas op or tun as , e me dia nte po rta ria , o va lo r do ín di ce me ns al de co rre çã o a se r ap lic ad o ve nc im en to e de sa lá rio ao s ní ve is de s da s ca teg or ias fu nc ion do s pe lo ar t. 19 , de sta ais ab ra ng i- Le i.
+**Art. 39** - O Secretário da Ad mi nis tra çã o di - vulgará, nas datas op ortunas, e mediante po rta ria , o va lo r do índice mensal de co rreção a ser aplicado ve nc im en to e de sa lá rio ao s ní ve is de s das categorias funcion do s pe lo ar t. 19 , de sta ais ab ra ng i- Lei.
 
-Ar t. 49 - Es ta Le i en tra em vig or na da ta su a pu bli ca çã o. de
+**Art. 49** - Esta Lei en tra em vigor na data su a pu bli ca çã o. de
 
-Ar t. 59 - Re vo ga m- se as dis po siç õe s em co n- trá rio .
+**Art. 59** - Revogam-se as disposições em contrário.
 
-PALÁCIO DO GOVERNO DO ESTADO DA PA RA ÍBA , em Jo ão Pe sso a, 06 de de zem bro de 19 89 ; 10 19 da Pr Re pú bli ca . oc lam aç ão da
+PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 06 de dezem bro de 1989; 1019 da Pr Re pú bli ca . oc lam aç ão da
 
-s 4~ ~~f/L//- TA RC ÍSI O DE MIRANDA BU RITY GOVERNADOR Í/'\ Ot ac íli b Si lv a da Si lv ei ra ~~~etáf~~s Fi na nç as ~tevf-f~\, /se cr et ár io da Ad mi nis tra çã o
+s4~ ~~f/L//- TARCÍSIO DE MIRANDA BU RITY GOVERNADOR Í/'\ Otacílib Silva da Silv eira ~~~etáf~~s Finanças ~tevf-f~\, /secretário da Adminis tração

@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.497, de 19 de março de 2008
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 Certifico . para os devidos fins. que esta
 
 LEI foi publicada nO ~OE. neste Data ~ Q~ ~i:;;? O Gerên cia Exocutiva ele RroiFtTO de Atos e I r ... ·r '..,,..· ", ':' .iVl\ '-I • '\" emado!'

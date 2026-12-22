@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.188, de 16 de março de 2007
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 PUBLICADO NO DIARIO OFICIAL NESTA DATA EM· {\_"1 • i1I ·-Cl\_\_.-:t. ··-- -CT.:- Casa . ,\_\_\_; -~T- r , "'1..\_ -. IV do Gove~
 
 ESTADO DA PARAÍBA

@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 9.136, de 27 de maio de 2010
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 LEIN° 9.136 ,DE 27 DE MAIO DE20l0 AUTORIA: DEPUTADO IVALDO MORAES
 
 Dispõe sobre a obrigatoriedade no âmbito do Estado da Paraíba adaptação de prova dores aos Portadores de Necessidades Especiais nos estabelecimentos comerciais de roupas e similares e dá outras providências.

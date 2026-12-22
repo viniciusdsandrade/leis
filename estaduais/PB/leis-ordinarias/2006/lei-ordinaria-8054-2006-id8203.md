@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.054, de 05 de julho de 2006
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 PUBLICADO NO OIAR'O Of\C\AL NES1~ DATA ~ 6. , 7.. . . . / .a EM ..... ·····:···:·, ···d·· Casa CtVI o Governador
 
 ESTADO DA PARAÍBA

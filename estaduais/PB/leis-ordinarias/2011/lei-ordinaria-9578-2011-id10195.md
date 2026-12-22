@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 9.578, de 07 de dezembro de 2011
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 Certifico, para os devidos fi:ts, que esta
 
 LEI foi pubUend8 no DOE, Ne'," [)O,,,,..o",~J.)!2.,.12Qi.1 (" , / r \_ ,,1,.::.&.10\_ ' "\_"-1.0,..,,,.52\,- G. "lCHl Executiva ,:H~ Regb1n, de Atos e L;gi~lação da Casa Civil do Governador

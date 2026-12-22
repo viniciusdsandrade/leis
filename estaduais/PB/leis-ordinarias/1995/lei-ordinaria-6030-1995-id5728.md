@@ -13,40 +13,44 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 6.030, de 23 de março de 1995
 
-- GOVERNO DA PARAÍBA
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI N. 0 6.030 , de 23 de março de 19 95
+LEI N.º 6.030 , de 23 de março de 1995
 
 REAJUSTA VENCIMENTOS DOS CARGOS DO QUADRO DE SERVIÇOS AUXILIARES DO MI NISTÉRIO PÚBLICO.
 
-O GOVERNA DOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
+O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-Art. lQ - O venciment o dos cargos efetivos e em comissão do Quadro de Serviços Auxiliare s do Ministéri o Público é reajustado em 9,12% (nove virgula doze por cento), a partir de lQ de janeiro de 1995.
+**Art. 18** - O vencimento dos cargos efetivos e em comissão do Quadro de Serviços Auxiliares do Ministério Público é reajustado em 9,128 (nove virgula doze por cento), a partir de 1º de janeiro de 1995.
 
-lQ - O valor correspon dente ao reajuste refe- §
+**§ 18** - O valor correspondente ao reajuste refe-
 
-rente ao mês de janeiro de 1995 será pago em duas (02) parcelas iguais, nos meses de fevereiro e março, respectiva mente.
+rente ao mês de janeiro de 1995 será pago em duas (02) parcelas iguais, nos meses de fevereiro e março, respectivamente.
 
-2Q - A aplicação do reajuste estabelec ido nes §
+**§ 28** - A aplicação do reajuste estabelecido nes
 
-ta Lei extingue a parcela a que se refere o parágrafo único do art. lQ, da Lei nQ 6.019, de 29 de dezembro de 1994.
+ta Lei extingue a parcela a que se refere o parágrafo único
 
-Art. 2Q - O disposto nesta lei se aplica aos inativos e pensionis tas.
+**Art. 1º** da Lei ne 6.019, de 29 de dezembro de 1994.
 
-Art. 3Q - As despesas resultante s desta Lei correrão a conta de recursos próprios consignad os no orçamento do Estado em favor do Ministéri o Público.
+**Art. 2º** - 0 disposto nesta lei se aplica aos inativos e pensionistas.
 
-Public ado Diário Ofiicia l gsTA DATA !"" c:$!~\_1 o 3 /~' C,.,.~ ~ .... et.t C.o\·il e,;.o G;;;>v-•madtc t ~Q'~
+**Art. 3º** - As despesas resultantes desta Lei correrão à conta de recursos próprios consignados no orçamento do Estado em favor do Ministério público.
 
-â GOV ERN O DO ESTADO DA PARAISA
+Publicado Diário Oficial I. DESTA DA
 
-data
+1:03,950 Cuineia Civil cio Goramadas Menesa GOVERNO DO ESTADO DA PARAÍBA
 
-Art. 4Q - Esta Lei entr ará em vigo r na tos a lQ de jane iro de de sua pub lica ção , retr oag indo seus efei 1995 .
+**Art. 4º** - Esta Lei entrará em vigor na data
 
-con-
+de sua publicação, retroagindo seus efeitos a 10 de janeiro
 
-**Art. 50** - Revo gam -se as disp osiç ões em trár io.
+**Art. 5º** - Revogam-se as disposições em con-
 
-em PALÃCIO DO GOVERNO DO ESTADO DA PARA!BA, da Proc lama ção da Rep úbli ca. João Pess oa,2 3 de març o de 1995 ; 107Q
+trário.
 
-1t~~· ANTONIO MARQUES DA SI:/V A MARIZ GOVERNADOR 1
+PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em
+
+João Pessoa, 23 de março de 1995; 1078 da Proclamação da República.
+
+Abrinari, ANTONIO MARQUES DA SIIVA MARIZ GOVERNADOR |

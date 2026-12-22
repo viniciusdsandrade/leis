@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.069, de 05 de julho de 2006
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 LEIN° 8.069 ,DE os DE JULHO DE2006
 
 Diminui, em 50%, o preço das passagens intermunicipais para os estudantes, no Estado da Paraíba, e dá outras providências.

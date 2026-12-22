@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.451, de 04 de janeiro de 2008
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 devidoS fins, qu" v \_ '" CertifiCO, para os DO'" nesta a~ bl o da no ",-, ~~~pu '?~ :: : ;11r - ; -(énclS Elte cul1va de"<' aglslro de\_\_ a (;\,,<\\do GOV o
 
 At oS à A"'" 6""""" • i;oQI!laç:lodecas

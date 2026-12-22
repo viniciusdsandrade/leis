@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.931, de 27 de outubro de 2009
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 Certifico, pa ra os devidos fins, que f;,j·
 
 { :...EI fOI publicada no ODE, nesta Date; -: ~.Ja oCl \_ \_ 2. ,1:{:'- ;~\_;:,;( GNi!:~::ra ExeC1Jtiv8 de Regislro de A.!os ,. Lf''l,SI;J(:;'i.'l.-lfl CaBôJ CIvil do Governarl("

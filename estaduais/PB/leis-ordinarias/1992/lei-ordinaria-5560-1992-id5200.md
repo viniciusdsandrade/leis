@@ -13,33 +13,35 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.560, de 14 de janeiro de 1992
 
-GOVÊR NO DA PARAIBA
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI N. 0 5.560 , de 14 de janeiro de 19 92
+LEI N.° 5.560 , de 14 de janeiro de 19 92
 
-Conced e o Título de Cidadã o Paraiba no ao Dr. José Masci de Abreu e dá outras provid ências .
+Concede o Título de Cidadão Paraibano 20 Dr. José Masci de Abreu e dá outras providências.
 
-O GOVER NADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e cu sanc10no a seguinte l.ei:
+O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-Art. lQ - Fica conced ido o Título de Cidadã o Paraibano ao Dr. José Masci de Abreu.
+**Art. 1º** - Fica concedido o Título de Cidadão Paraibano ao Dr. José Masci de Abreu.
 
-Art. 2Q - Esta Lei entrar á em vigor na data de sua publica ção.
+**Art. 2º** - Esta Lei entrará em vigor na data de sua publicação.
 
-Art. 3Q - Revoga m-se as dispos ições em contrá rio.
+**Art. 3º** - Revogam-se as disposições em contrário.
 
-PALÃCIO DO GOVERNO DO ESTADO DA PARA!BA, em João Pes soa, 14 de janeiro de 1992; 104Q oclama ção da Repúbl ica.
+PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pes soa, 14 de janeiro de 1992; 104º da Proclamação da República.
 
-GOVERNADOR
+RONALDO CUNHA EITAD GOVERNADOR
 
-Inaldo Rocha Leitão Secret ário da Cidada nia e Justiça
+Inaldo Rocha Leitão Secretário da Cidadania e Justiça
 
-José Soares Nuto Secret ário das Finanç as
+José Soares Nuto Secretário das Finanças
 
-CAE/nv s
+CAE/ nvs PUBLICADO NO D. OFICIAL
 
-A D O N O D. OFICIAL PUIUC TA DESTA DA l f i 1 tJj / l .. GOVER.NA DOll. c l v!L D O G A ll N E h
+DESTA DATA 80/5. 0/ /192 GABINETE CIVIL DO GOVERNADOR
 
--2- Miguel Barreiro Neto Secretário da Agricultu ra, Irrigação e Abastecim ento
+-2-
+
+Miguel Barreiro Neto secretário da Agricultura, Irrigação e Abastecimento
 
 Marcos Benjamin Soares Secretário da Segurança Pública
 
@@ -47,16 +49,14 @@ Sebastião Guimarães Vieira Secretário da Educação e Cultura
 
 Zenóbio Toscano de Oliveira Secretário da Infra Estrutura
 
-José Zuca Moreira Secretário da Sa-
-
-Gabinete Civil
+Secretário Chefe do Gabinete Civil
 
 José Gomes Lima Irmão Secretário Chefe do Gabinete Militar
 
-Solon Henriques de Sá e Benevides Secretário da Administr ação
+Solon Henriques de Sá e Benevides Secretário da Administração
 
-Fernando Rodrigues Catão Secretário do Planejame nto
+Fernando Rodrigues Catão Secretário do Planejamento
 
-Sônia Maria Germano de Figueiredo Secretári a do Trabalho e Ação Social
+Sônia Maria Germano de Figueiredo Secretária do Trabalho e Ação Social
 
-João da Mata de Sousa Secretário da Indústria , Comércio, Turismo, Ciência e Tecnologi a
+João da Mata de Sousa Secretário da Indústria, Comércio, Turismo, Ciência e Tecnologia

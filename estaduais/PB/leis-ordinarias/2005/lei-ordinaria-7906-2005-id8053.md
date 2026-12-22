@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 7.906, de 27 de dezembro de 2005
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 PUBLICADO NO OIÃRIO OFICIAL NESTA DATA ~~.l :lcl:.1 \_()s\_ EM:..... .. Casa Civil do G!>vernadõr
 
 LEI Nº 7. 906 \* ESTADO DA PARAÍBA 'D:l 27 DE DEZEMBRO DE2005

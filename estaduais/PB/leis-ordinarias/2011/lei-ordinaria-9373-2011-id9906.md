@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 9.373, de 03 de junho de 2011
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 Certifico, para os devidos fins, que esta
 
 LEI foi publicada no DOE, N.st.Dt'",~O;;1 oré I WfJ 1<,'&-)0 ,:61 0 '0 Sc" Gerência Executiva de Registro de Atos e legislaçAo da Casa Civil do Governador

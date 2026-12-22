@@ -13,28 +13,34 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 154, de 07 de maio de 2019
 
-í.~
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI COMPLEMENTAR N° i 5 ~ DE - ESTADO DA PARAÍBA
+Certifico, para os devidos uns, yer uns»
 
-Or DE MAIO DE 2019. AUTORIA: DEPUTADA CIDA RAMOS
+LEI foi publicada no DOE, Nesta Data 05 2019 diaa 210A Gerência Executiva de Registro de Atos e Legislação da Casa Civil do Governador
 
-Altera o § 2" do art. 11 , da Lei Complementar n° 58, de 30 de dezembro de 2003 , que trata do Regime Jurídico dos Servidores Públicos Civis do Estado da PaJ"aíba.
+ESTADO DA PARAÍBA
 
-O GOVERNADOR DO ESTADO DA PARAíB A:
+LEI COMPLEMENTAR N° 154 DE 07 DE MAIO DE 2019.
 
-Faço sa ber que o Poder Legislati vo decreta e e u sanc io no a seg uinte Lei:
+AUTORIA: DEPUTADA CIDA RAMOS
 
-**Art. 1°** A red ação do § 20 , do art. I I, da Le i Compl e mentar na 58, de 30 de dezembro de 2003, qu e trata do Regime Jur íd ico dos Servidores Públicos C ivis do Estado da Pa raíba passa a vigo rar com a scguinte redação:
+Altera o § 2° do art. 11, da Lei Complementar n° 58, de 30 de dezembro de 2003, que trata do Regime Jurídico dos Servidores Públicos Civis do Estado da Paraíba.
 
-"Art. 11.1 ... 1
+O GOVERNADOR DO ESTADO DA PARAÍBA:
 
-§ 2" Às pessoas com deficiência serão rese rva das até 10 % (dez por cento ) das vagas o ferecidas no conc urso públi co."
+Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 2°** Esta Lei entra em vigo r na data de sua publ icação .
+**Art. 1°** A redação do § 2°, do art. 11, da Lei Complementar n° 58, de 30 de dezembro de 2003, que trata do Regime Jurídico dos Servidores Públicos Civis do Estado da Paraíba passa a vigorar com a seguinte redação:
 
-PALÁCIO 00 GOVERN O ESTADO DA PARAÍBA. em João Pessoa. 01- de maio de 20 19; 1310
+"Art. 11. [...]
 
-. ÊDO LINS FILHO vernador
+**§ 2°** Às pessoas com deficiência serão reservadas até 10 % (dez por cento) das vagas oferecidas no concurso público."
 
-v
+**Art. 2°** Esta Lei entra em vigor na data de sua publicação.
+
+PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 07 de maio de 20,19; 131° da Proclamação da República.
+
+JOÃO AZEVEDO LINS FILHO
+
+/ipvernador

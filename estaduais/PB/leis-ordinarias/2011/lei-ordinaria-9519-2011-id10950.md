@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 9.519, de 24 de novembro de 2011
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 Certifico,.para os devidos fins, que esta
 
 LEI fOI publicada no DOE N.s~ Dal~, • S ;-1.L\_.1.1011' , ~ '1 Oi 'G'OI ;S(;; Eer~nc,~ Ex.ecutlva da Registro deA~'::-os-'.- eglslaçao da Casa Civil do Governador

@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 22, de 29 de dezembro de 1994
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 li ESTADO DA PARAÍBA
 
 LEI COMPLEMENTAR NO 22 de 29 de dezembro de 1994

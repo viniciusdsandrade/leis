@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 9.681, de 20 de abril de 2012
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 Certifico, para os devidos fins. que es(a
 
 LEI foi publicada no DOE, "J l .•' t..,. . ,\_~ ..\_, -.- I"~ .J.,,:,\_::..jm~,\_, N0~la 02110" j fI') ,,..' ( I j-

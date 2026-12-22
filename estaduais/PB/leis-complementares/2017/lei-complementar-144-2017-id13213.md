@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 144, de 29 de junho de 2017
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 LEI' COMPLEMENTAR foi publicado no DOE/ko~~
 
 LEI COMPLEMENTAR N° 14'-i • ESTADO DA PARAÍBA

@@ -13,16 +13,24 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 9.296, de 29 de dezembro de 2010
 
-LEI N° 9.296 ,DE 29 DE DEZEMBRO DE 2010 AUTORIA: DEPUTADO LEONARDO GADELHA
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Concede o Titulo de Cidadão Paraibano ao Senhor Michel Saliba Oliveil·a.
+Cortes: pera os devidos fins, que esta ida ford ficada no DOE, nesta Data 1=2010
 
-o GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
+1 a 1220 55 eroncia exectava de Roge 0052000 Legislação da Casa Civil ou Goi sinaig
 
-**Art. 10** Fica concedido o Título de Cidadão Parai bano ao Senhor Mi chel Saliba Ol iveira.
+LEI N° 9.296 , DE 29 DE DEZEMBRO DE 2010
+
+AUTORIA: DEPUTADO LEONARDO GADELHA
+
+Concede o Titulo de Cidadão Paraibano ao Senhor Michel Saliba Oliveira.
+
+O GOVERNADOR DO ESTADO DA PARAÍBA:
+
+Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
+
+**Art. 1º** Fica concedido o Título de Cidadão Paraibano ao Senhor Michel Saliba Oliveira.
 
 **Art. 2°** Esta Lei entra em vigor na data de sua publicação.
 
-PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA. em João Pessoa29 de de:<cmbrq de 2010; 122" da Proclamação da República.
-
-Go rnndor
+PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa29 de dezembro de 2010; 122° da Proclamação da República.

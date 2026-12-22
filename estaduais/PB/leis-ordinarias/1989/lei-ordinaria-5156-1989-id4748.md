@@ -13,38 +13,36 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.156, de 03 de julho de 1989
 
-GOVÊRN O DA PARAIBA
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI N.º 5 .156 , de 03 de julho de 1989
+LEI N.° 5.156 , de 03 de julho de 1989
 
-Autoriza o Estado da Paraiba a receber em doação as açoes que mencion a.
+Autoriza o Estado da Paraíba a receber em doação as ações que menciona.
 
-O GOVERN ADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e cu sanciono a seguinte Lei:
+O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanciono i seguinte Lei:
 
-**Art. 19** - Fica o Estado da Paraiba autoriza do a receber em doação a totalida de das ações represe ntativas do Capital das Centrais de Abasteci mento da Paraiba S/A (CEASA/PB) , ora de proprie - dade da União.
+**Art. 1º** - Fica o Estado da Paraíba autorizado a receber em doação a totalidade das ações representativas do Capital das Centrais de Abastecimento da Paraíba S/A (CEASA/PB), ora de propriedade da União.
 
-Parágraf o Único - A doação de que trata este artigo está subordin ada a assunção , pelo Estado, dos seguinte s encargo s,sem prejuizo de outros que vierem a ser ajustado s com a União:
+Parágrafo Único - A doação de que trata este artigo está subordinada a assunção, pelo Estado, dos seguintes encargos, sem prejuizo de outros que vierem a ser ajustados com a União:
 
-I- Obrigaçã o de manter inaltera do o objeto social da CEASA;
+I- obrigação de manter inalterado o objeto social da CEASA;
 
-II- inclusão de represen tantes dos usuários e dos empregado s da CEASA nos orgaos de adminis tração das sociedad es;
+II- inclusão de representantes dos usuários e dos empregados da CEASA nos órgãos de administração das sociedades;
 
-III- observaç ão da orientaç ão normativ a dos órgãos e entidades da Adminis tração Federal ; e
+III- observação da orientação normativa dos órgãos e entidades da Administração Federal; e PUBLICADO NO D. OFICIAL
 
-IOILICADO NO D. ORCIAL D4'> TA DA TA Em \_Q .. 1 -- \_p-1\_\_; 19\_1.? AD OR
+DESTA DATA 04! 07| 1939 Em GABINETE CIVIL DO COYEENADOR GOVERNO DO ESTADO DA PARAÍBA
 
-'
+IV - doação de uma área de 20.000 m? em favor da Companhia Brasileira de Alimentos-COBAL, pa ra efeito de futuras construções. Fica o PO der Executivo autorizado a promover os meios legalmente necessários a fim de que a CEASA/PB faça a doação à COBAL/PB da referida área.
 
-- GOVE RNO 00 '8TA OO OA PARA IBA
+**Art. 2º** - Esta Lei entra em vigor na data de sua pu blicação.
 
-IV - doaç ão de uma área de 20.0 00 m2 em favo r da Com panh ia Bra sile ira de Alim ento s-CO BAL , p~ ra efei to de futu ras con stru çõe s. Fica o Po der Exe cuti vo auto riza do a prom over os meio s lega lme nte nec essá rios a fim de que a CEA - SA/P B faça a doaç ão à COBAL/PB da refe rida area .
+**Art. 3º** - Revogam-se as disposições em contrário.
 
-**Art. 29** - Esta Lei entr a em vigo r na data de sua p~ blic ação .
+PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 03 de julho de 1989; 1018 da Proclamação da República.
 
-**Art. 39** - Revo gam -se as disp osiç ões em con trár io.
+TARCISIO DE MIRANDA BURITY
 
-PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pess oa,0 3 de julh o de 1989 ; 1019 da Proc lama ção da Rep úbli ca.
+GOVERNADOR
 
-5~~m- ·..,/ TAR CISI O DE MIRANDA BURITY 1 R
-
-Secr etári o da Agri cult e~~· , Irrig ação e Abas tecim ento
+Secretário da Agricultura, Irrigação e Abastecimento

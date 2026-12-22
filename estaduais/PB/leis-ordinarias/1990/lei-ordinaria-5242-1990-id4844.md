@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.242, de 24 de janeiro de 1990
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 GOVERNO DA PARAÍBA
 
 LEI N.º s .242 , de 24 de janeiro de 19 90
@@ -43,83 +45,79 @@ II - nos embargos à execução;
 
 /nvs
 
-IUR ICA 00 NO D. OFICIAL iJ,, 1 ri D11T A Em\_\_,;}\_// \_O/\_\_\_\_ / 19/ç\_\_\_
+IURICA00 NO D. OFICIAL iJ,,1 ri D11TA Em\_\_,;}\_// \_O/\_\_\_\_ / 19/ç\_\_\_
 
 \_ \_ - GOV ERN O DO mA DO DA PAR AISA 2
 
-per ante os
-
-III - nas recl ama çõe s trab alh ista s Juíz os esta dua is.
+per ante os III - nas reclamações trabalhistas Juízos estaduais.
 
 #### CAPÍTULO IV
 
-Das Isen çõe s
+Das Isenções
 
-ria: Art . 4Q - São isen tos da Tax a Jud iciá
+ria:
 
-I - as açõ es de alim ento ;
+Art. 4Q - São isentos da Taxa Judiciá
 
-II - as açõ es pop ular es;
+I - as ações de alimento;
 
-III - os con flit os de juri sdiç ão;
+II - as ações populares;
 
-IV - as des apr opr iaçõ es; lica e os
+III - os conflitos de jurisdição;
 
-V - os feit os crim ina is de ação púb inci den tes a ele s rela tivo s;
+IV - as desapropriações; lica e os V - os feitos criminais de ação púb incidentes a eles relativos;
 
-VI - as hab ilita çõe s par a casa men to; ou de "ha bea s
+VI - as habilitações para casamento; ou de "habeas
 
-VII - os ped idos de "hab eas Cor pus" data ": ntam ento de VII I - os ped idos de alv ará s par a leva sen tado ria ou de val ore s salá rios , pen sões e pro ven tos de apo não exc ede ntes a 10 (dez ) BTN s; ntá rias , de
+VII - os pedidos de "habeas Corpus" data ": ntam ento de VIII - os pedidos de alvarás para leva sen tado ria ou de val ore s salários, pensões e proventos de apo não excedentes a 10 (dez) BTNs; ntárias, de IX - as pre staç ões de con tas test ame tutela ou curatela; s os ben e-
 
-IX - as pre staç ões de con tas test ame tute la ou cur ate la; s os ben e-
+X - os pro cess os em que fore m ven cido Uni ão, Esta dos , Mu nicí pios ficiários da Justiça gratuita ou a Público Interno; e demais pessoas jurídicas de Direito nci as.
 
-X - os pro cess os em que fore m ven cido Uni ão, Esta dos , Mu nicí pios fici ário s da Jus tiça gra tuit a ou a Púb lico Inte rno ; e dem ais pes soa s jurí dic as de Dir eito nci as.
-
-XI - os ped idos de con cord ata e falê
+XI - os pedidos de concordata e falê
 
 #### CAPÍTULO V
 
-Da alíq uot a e da Bas e de Cál culo
+Da alíquota e da Base de Cálculo
 
-ria será Art . SQ - A alíq uot a da Tax a Jud iciá a da seg uin te form a: de 2% (do is por cen to) e será calc ulad o val or da
+ria será Art. SQ - A alíquota da Taxa Judiciá a da seguinte forma: de 2% (dois por cento) e será calculad o val or da I - nas ações condenatórias, sobre condenação; atribuído
 
-I - nas açõ es con den atór ias, sob re con den ação ; atri buí do
+II - nos demais casos, sobre o valor a cau sa.
 
-II - nos dem ais cas os, sob re o val or a cau sa.
+se o val or
 
-se o val or Par ágr afo únic o - Em nenh uma hip óte um BTN fisc al ou out ro cob rado pod e ser infe rior a 50% de sub stit uiç ão. dice que ven ha a ser esta bel ecid o em
+**Parágrafo único** - Em nenhuma hipóte um BTN fiscal ou outro cobrado pode ser inferior a 50% de substituição. dice que venha a ser estabelecido em
 
 - GOVER NO 00 m AOO OA PARAIB A -3-
 
-Art. 6Q - Nos manda dos de segura nça e nos de iniunc ão, o valor da Taxa Judic iária será recebi do pelo órgão do a que se refere o art. RQ desta Lei, ficand o à dispo sição ,Tuiz ou Relato r, somen te sendo conve rtida em renda ordin ária se o manda do for, a final, deneg ado.
+Art. 6Q - Nos manda dos de segura nça e nos de iniuncão, o valor da Taxa Judiciária será recebido pelo órgão do a que se refere o art. RQ desta Lei, ficando à disposição ,Tuiz ou Relato r, somen te sendo conve rtida em renda ordin ária se o mandado for, a final, denegado.
 
 #### CAPÍTULO VI
 
-Dos Contr ibuint es
+Dos Contribuintes
 
-Art. 7Q - Contr ibuint e da Taxa Judic iária é a ou pessoa física ou iurídi ca que propu ser, em qualq uer Juízo Tribu nal, a acão ou proce sso judic ial, conten ci<:nio ou nao con- tencio so, ordin ário, espec ial ou acess ório.
+Art. 7Q - Contribuinte da Taxa Judiciária é a ou pessoa física ou iurídica que propuser, em qualquer Juízo Tribunal, a acão ou processo judicial, contenci<:nio ou nao contencioso, ordinário, especial ou acessório.
 
 #### CAPÍTULO VII
 
 Da Forma de Pagam ento
 
-Art. RQ - A Taxa Judic iária será recolh ida atra em vés de docum ento própr io, sendo nas Comar cas do interi or, do estabe lecim ento bancá rio creden ciado ou repar tição fiscal de Rstado , e na Comar ca da Capit al, na Tesou raria do Tribu nal ,Justiç a.
+Art. RQ - A Taxa Judiciária será recolhida atra em vés de documento próprio, sendo nas Comarcas do interior, do estabelecimento bancário credenciado ou repartição fiscal de Rstado, e na Comarca da Capital, na Tesouraria do Tribunal ,Justiç a.
 
 #### CAPÍTULO VIII
 
-Dos Prazo s de Pagam ento
+Dos Prazos de Pagamento
 
-Art. 9Q - A Taxa Judic iária será recolh ida:
+Art. 9Q - A Taxa Judiciária será recolhida:
 
-I - de ordin ário, antes da distri buiçã o do
+I - de ordinário, antes da distribuição do
 
-feito ou despac ho do pedido inicia l ou da reconv enção ;
+feito ou despacho do pedido inicial ou da reconvenção;
 
-II - nos inven tários , arrola mento , separa çoes iudic iais e divórc ios por mútuo conse ntime nto, a final, juntamente com a conta de custa s;
+II - nos inventários, arrolamento, separaçoes iudiciais e divórcios por mútuo consentimento, a final, juntamente com a conta de custa s;
 
-III - nas ações propo stas por benef iciári o da ju~ tiça qratu ita ou pela União , Estad os, Munic ípios e demai s entidade s de Direi to Públic o Intern o, a final, pelo réu, se vencido, mesmo em parte.
+III - nas ações propostas por beneficiário da ju~ tiça qratuita ou pela União, Estados, Municípios e demais entidades de Direito Público Interno, a final, pelo réu, se vencido, mesmo em parte.
 
-Parág rafo único - Nas ações conde natóri as ou , quando for iulqad a proced ente a impug nação ao valor da causa havend o resídu o, a compl ementa ção será efetua da no final.
+**Parágrafo único** - Nas ações condenatórias ou , quando for iulqada procedente a impugnação ao valor da causa havendo resíduo, a complementação será efetuada no final.
 
 - GOV<RNO 00 ESTAOO OA PARAISA -4-
 

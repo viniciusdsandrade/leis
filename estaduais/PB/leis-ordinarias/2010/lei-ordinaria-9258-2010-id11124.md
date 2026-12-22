@@ -13,18 +13,26 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 9.258, de 23 de novembro de 2010
 
-LEI N" 9.258 , DE 23 DE NOVEMAl10 DE 2010 AUTORIA:DEPUTADO JOÃO GONÇALVES
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Concede o Título de Cidadão Paraibano ao DI'. Os\'aldo Nciva Filho.
+Certifico para os devi !. se D
+
+LEI 2411112010 Vera dunia Terência Executiva de Registro de Atos: Lepsiache da Casa Clvil no Governam
+
+LEIN° 9.258 , DE 2 DE NOVEMBRO DE 2010
+
+AUTORIA:DEPUTADO JOÃO GONÇALVES
+
+Concede o Título de Cidadão Paraibano ao Dr. Osvaldo Neiva Filho.
 
 O GOVERNADOR DO ESTADO DA PARAÍBA:
 
-Faço sabe); que o Poder Legislativo decreta e cu sanciono a seguinte Lei:
+Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-Art. 1" Fica concedido o Títu lo de Cidadão Paraibano ao Dr. Osvaldo Ne iva Filho. pelos rel evantes serviços prestados ao Estado da Paraíba.
+**Art. 1°** Fica concedido o Título de Cidadão Paraibano ao Dr. Osvaldo Neiva Filho, pelos relevantes serviços prestados ao Estado da Paraíba.
 
-Ar!. 2° Esta Lci entra em vi gor na uata de sua publicação.
+**Art. 2°** Esta Lei entra em vigor na data de sua publicação.
 
-PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA , em João Pessoa, 23dc novembro, de 20 I O; 122/Iryr~clama~J Rcpúb .ef! .
+PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 23de novembro, de 2010; 122° da Proclamação da Repúbliea.
 
-(,J~ ,f{ overllador
+Governador

@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 7.807, de 16 de setembro de 2005
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 Gerénltla Executiva de Registro d~Atos e t • ~'""' ~;J Casa Cívil do Governador ESTADO DA PARAÍBA
 
 LEI Nº 7. 807 ' DE 16 DE SETEMBRO DE 2005

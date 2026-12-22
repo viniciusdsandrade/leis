@@ -13,38 +13,50 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 9.900, de 05 de outubro de 2012
 
-Celt ifico. para os dr.':Íl.f 'jS fins. que ost3
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI foi public r,d a n c DOE , N o ..\_ta Dat;), \_ 7- ' "'o O\_ L\_..L!\_\_ ....1..:Z:.. ' -1(>(.:1. \_.
+Certifico, para os devidos lins, que os El foi publicada no DOE Nosta Data, 071.10\_12012 era aunará. Gerência Exoculiva de Registro do Alas Legislação da Cone Carl do Governador
 
-\_.\_ (/~f\_ç::\.\_i.~~9.-l-:;s:C \_ \_\_. Cicr(.nda €"::u.H:\I :i·; :'J ,1 :'! n!.· U I:': ;( u Je: '\!') ::' I: L e o j!-I.:lC~f' tl i:'t C .1';'.,,: ~:;.",! iJ (;(J' ..... IIHJ I~I."
+ESTADO DA PARAÍBA
 
-LEI N° 9.900 ,DE 0 5 DE OU'('UHI10 DE 2012 AUTORJA: DEPUTADA GILMA (;El~MANO
+LEI N° 9,900 , DE 05 DE OUTUBRO DE 2012
 
-Institui o Disque-Denúncia de lVIaus- TI-atos :105 Allimais no :IJllbit·o do Estado da PllJ'aíb:l.
+AUTORIA: DEPUTADA GILMA GERMANO
 
-o GOVERNADOR DO ESTADO DA PAI{AÍBA : Faço s nber que () Poder Legis lativo decreta e cu sanciono a seguinte Lei:
+Institui o Disque-Denúncia de Maus-Tratos aos Animais no âmbito do Estado da Paraíba.
 
-Art. .L o Institui 110 Estado da Paraiba, o Disque- Denúncia de Mflus-Tratos ans Animai s. ram receber reclamações rclúentcs à violêm;ia ali crueldade prat icada contra unill13i s .
+O GOVERNADOR DO ESTADO DA PARAÍBA:
 
-Panígrafo único. Para o cumprimcnt o da pn::scnte
+Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-Lei será disponibilizada à população núm ero teleCônico exclu sivo para tal fi Ill.
+**Art. 1°** Institui no Estado da Paraiba, o Disque-Denúncia de Maus-Tratos aos Animais, para receber reclamações relerentes à violência ou crueldade praticada contra animais.
 
-Ad. 2" O Di sque-Denúnci a de M a us-Trato~ aos Anilllai s deverá ser gratuito e manll' r;:í, a critério uo s denunciant es, () direito ao sigilo absoluto sobre seus n O ll1 c~ e endereços.
+**Parágrafo único.** Para o cumprimento da presente
 
-Art. 3" As denllnciHs reeebid~ serão cadas tradas. seleci onadas e averiguadas a fim de que sejam tomadas as providência s cabi ve is.
+Lei será disponibilizada à população número telefônico exclusivo para tal Gm.
 
-Ar!". 4" As dcspesas decorrentes da execuçiio des ta
+**Art. 2°** O Disque-Denúncia de Maus-Tratos aos Animais deverá ser gratuito e manterá, a critério dos denunciantes, o direito ao sigilo absoluto sobre seus nomes e endereços.
 
-Lei correrão por conta de dolações orça lllentlírias próprias, suplement adas s(' necessário .
+**Art. 3°** As denúncias recebidas serão cadastradas,
 
-AI'r. 5° O Pode r I·:xeculi vo rcgul amenl 8rú fi prese nte !l
+selecionadas e averiguadas a fim de que sejam tomadas as providências cabiveis.
 
-Lei no prazo de 30 (trinta) di as, a COlll<i r da data de sua publi c<lc,:ão . ~\. l
+**Art. 4°** As despesas decorrentes da execução desta
 
-Ar!. ó· Esta L.l" ; cntra em vigor na data ele sua pu blicação,
+Lei correrão por conta de dotações orçamentárias próprias, suplementadas se necessário.
 
-PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, cm João Pessoa, elc , d e :2012; 12 4" da Proclamação da Rcl,ca, ) 1/ 05 outubro
+**Art. 5°** O Poder Executivo regulamentará a presente
 
-!(~~~~~~ RICARDO VlEfRA COUTINHO GovernadOl'
+Lei no prazo de 30 (trinta) dias, a contar da data de sua publicação.
+
+ESTADO DA PARAÍBA
+
+**Art. 6°** Esta Lei entra em vigor na data de sua publicação.
+
+PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 05 de outubro , de 2012; 124" da Proclamação da República.
+
+Prank Cata
+
+RICARDO VIEIRA COUTINHO
+
+Governador

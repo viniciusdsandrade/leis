@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 9.546, de 06 de dezembro de 2011
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 Certifico. para os devidos fins, que esta
 
 LEI foi publicnda no DO!', .. -0-, 1-' I o·"~1 Nesta Data, \_LLL ..\_\_ ..\_~. "\_... \_.~k' (\_~/ I' /", =~~""f!:S't~~Y-I...CZL..:;;;1-'a\_".- Gerência Exac;utiva de H8~Jistro de Atos e LegislaçAo da Casa Civil do Governador

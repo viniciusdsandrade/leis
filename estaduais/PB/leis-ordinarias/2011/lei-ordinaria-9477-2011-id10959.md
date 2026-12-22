@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 9.477, de 27 de outubro de 2011
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 Certifico, para os devidos fins, que ••Ia
 
 LEI foi publicada no DOE, , J Nesta Data, A. ~L.J.,,- , ~ , hc • C Gerência Executiva de Registro de Atos e LegislaçAo da Casa Civil do Governador

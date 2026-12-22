@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 7.528, de 02 de abril de 2004
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 l'UBLICADO DIÁ!l!O OFICIAL . NESTA DATA ~ em. Oif.1 GABINETE CML ~~VERNI ESTADO DA PARAÍBA
 
 LEINº 7.528 , DE 02 DE ABRIL DE2004

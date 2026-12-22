@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.282, de 06 de julho de 2007
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 Ce rtlfi~o, para os devidos fins, que esta
 
 LEI foi publicada no DOE, nesta Data 0+ I 04- I 0+ .!M."" Gerência ExetZtlva de Registro de Atoe e l eglslaçã!' da Casa Civil do Govemador

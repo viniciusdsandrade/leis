@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Emenda Constitucional nº 6, de 21 de dezembro de 1994
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 EMENDA CONSTITUCIONAL Nº 6, DE 21 DEZEMBRO DE 1994
 
 Dá nova redação ao art. 61 e acrescenta §§ 3º e 4º ao art. 63 da Constituição Estadual.

@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 9.506, de 14 de novembro de 2011
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 Certifico, para os devidos fins. que .".1
 
 LEI foi publicada n() De,\_\_\_ , Nesta Oat •• .J.:2...LIL.i%'f{ G ~ jC;kt1 ~ d.~\CiQ,..".:Ç ~-{ . ~ e nc:. 8 xecutiva de Registro de A\;;" ü Leglslaçlo da Casa Civil do Governador

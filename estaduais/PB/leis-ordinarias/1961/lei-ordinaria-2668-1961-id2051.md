@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.668, de 22 de dezembro de 1961
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 GOVaRNO DA PARAIBA
 
 LEI N.' 2.668 ,de 22 de DEZEMBRO de 1~1

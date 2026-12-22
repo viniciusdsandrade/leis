@@ -13,24 +13,36 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 9.889, de 27 de setembro de 2012
 
-ESTADO DA PARAíBA
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI N° 9.889 , DE 27 DE SETEMBRO DE 2012 AUTORIA: DEPUTADO GERVÁSIOMAIA
+Certifico, para os devicos fins, que esta
 
-Denomina de Antônio Soares Brasileiro, a PB- 368 q lle dá acesso à cidade de Igaracy, neste Estado.
+LEI foi publicada no Nosta paia, 281,09. / 20/1
 
-O GOVERNADOR DO ESTADO nA PARAlBA:
+Gerência Executiva da Registro de Au. P Lepislação da Casa Civil do Governador
+
+ESTADO DA PARAÍBA
+
+LEI N° 9.889 , DE 27 DE SETEMBRO DE 2012
+
+AUTORIA: DEPUTADO GERVÁSIO MAIA
+
+Denomina de Antônio Soares Brasileiro, a PB- 368 que dá acesso à cidade de Igaracy, neste Estado.
+
+O GOVERNADOR DO ESTADO DA PARAÍBA:
 
 Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 10** Fica denominada de A I1lônio Soares Brasileiro, a PB-368 , localizada entre a PB- 364/PR-382. Clue d;í acesso ft cidade de Igaracy, neste Estado.
+**Art. 1°** Fica denominada de Antônio Soares Brasileiro, a PB-368, localizada entre a PB- 364/PB-382, que dá acesso à cidade de Igaracy, neste Estado.
 
-**Art. 20** Esta Lei entra em vIgor na data de sua publicação.
+**Art. 2°** Esta Lei entra em vigor na data de sua publicação.
 
-ATt. 3" Revogalll-se as disposi ções em contrário. especialmente a Lei de nO 9.551 de 06 de dezembro de 201 1.
+**Art. 3°** Revogam-se as disposições em contrário. especialmente a Lei de n° 9.55l de 06 de dezembro de 2011.
 
-PALÁCIO DO GOVERNO DO ESTADO DA
+PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 27 de setembro , de 2012: 124° da Proclamação da República.
 
-PARAlBA. em João Pessoa, 27 de setembro , de 20 12: 124 da Proclamação da R,I~bliea. ' .
+Leando lati
 
-\[ ~t~IEIR~ l~ / I RICARDO COUTINÍ-W Governador
+RICARDO VIEIRA COUTINHO
+
+Governador

@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.374, de 09 de novembro de 2007
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 Cert)f;co. paro os devidos fins. <;ue esla
 
 LEI foi publicada no DOE. nesla Dala \_ lol I d m;t Gerência Execullva de R8gistrode Atos e L"!l'sla~ da Casa eMI do Govem9dor

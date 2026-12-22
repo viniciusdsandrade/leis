@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 9.398, de 12 de julho de 2011
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 Certifico, para os devidos fins, qU& esta
 
 LEI foi publicada no DOE, J.ª- I a~~\_\_ Nesta Data. \_\_ i. Ui- . ",.: .... - ~ ........ /"' ~.~-~ -~ -G":.•.. "...,1;<#3J..,':fk;;a -':..rt1.. ,,~ ••• ,........ • F(;fij~·U'::i dO' ;".~Ü$ .;õ(:: II . r" ,····.. - ....·or D ., ". \_\_ lo,'··"",,'Ci'll' üO'.:fI/\''''''·;:;.J lt:rgjS;s<Ç4~", ...'U ." .,~.

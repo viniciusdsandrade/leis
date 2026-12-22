@@ -13,38 +13,62 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.887, de 29 de abril de 1994
 
-• GOVEH'.'Jü DA PJ\RA1BA
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI >l. 0 5.887 , de 29 de abril Je 19 9 4
+LEI N.º 5.887 , de 29 de abril de 19 94
 
-CRIA O MUNIC!PIO DE PARA.RI E DETERMINA OUTRAS PROVID~NCIAS
+CRIA O MUNICÍPIO DE PARARI E DETERMINA OUTRAS PROVIDENCIAS
 
-O GOVEl~NADOR DO ESTADO DA PAI<.AtBA: Fa<,:o s8 bcr (]UC o Pouer Legislativo decreta <. cu sa nciono a seguinte Lr.i:
+O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-Art . lO - Fica criado o Município de Paràri, desme~ brado do Município de São José dos Cordeiros, tendo por sede o povoado de igual nome, elevado a categoria de cidade .
+**Art. 1º** - Fica criado o Município de Parari, desmem brado do Município de São José dos Cordeiros, tendo por sede povoado de igual nome, elevado à categoria de cidade.
 
-Parágraf o únic o - Os l imi tes do Municíp io de Paràri são os seguintes :
+**Parágrafo único** - Os limites do Município de Parári são • oS seguintes:
 
-I - Ao Norte e Leste , com o Distrito de Santo An dré , começando na Foz d o Riacho do Garrote e no Rio Taperoá , se- g u e por este rio à jusante até a Foz do Riac ho Mucuitu , daí por uma linha reta vai até a foz do Riacho D Agua no Rio Taperoá , se - gue por este rio a jusante até a fo z do Rio dos Cordeiros;
+I - Ao Norte e Leste, com o Distrito de Santo An
 
-II - A Leste, com o Município de são João do Cari ri, começando na foz do Riacho dos Cordeiros no Rio Taperoá , daí por uma linha reta vai à foz do Riacho Mondubim no Riacho Quixaba , segue por es t e riacho à montante até sua nascente ;
+dré, começando na Foz do Riacho do Garrote e no Rio Taperoá, segue por este rio à jusante até a Foz do Riacho Mucuitu, daí por uma linha reta vai até a foz do Riacho D Agua no Rio Taperoá, segue por este rio a jusante até a foz do Rio dos Cordeiros;
 
-III - Ao Sul , com o Município de Serra Branca , começando na nascente do Riacho Quixaba , daí segue pela rodovia PB- 216 , são José dos Cordeiros/ são João do Cariri , segue por esta até se u cruzamento com o Riacho do Farias daí por uma l inha reta até a foz do Riacho do Franco no Rio dos Cordeiros;~
+II - A Leste, com o Município de São João do Carl
 
-·1 ·~~ .O61 .. \_\_ç; .5 . s.,,.~ ;; t:1 :-: C!•/! l. . '.·. ~11\_ lJ . . . . · - ':..DOJ. ~ ·- ~ ·
+ri, começando na foz do Riacho dos Cordeiros no Rio Taperoa, daí por uma linha reta vai à foz do Riacho Mondubim no Riacho Quixaba, segue por este riacho à montante até sua nascente;
 
-Fl . 02
+III - Ao Sul, com o Município de Serra Branca, co-
 
-IV - A Oeste , com o Município de São José dos Cordei r os, começando na foz do Riacho do Franco no Rio dos Cor deiros segue por uma linha reta até o Pico da Serra do Ca l umbé , por o u tra linha reta vai ao centro da Lagoa do Meio, daí por outra linha reta vai à foz do Riacho da Marcação no Riacho do Livramento ; com o Município de Taperoá , começa na foz do Riacho Ma r cação no Riacho Livramento , segue este Riacho à jusante até a foz do Riacho da Tocaia, segue por este riacho à montanha até a foz do Riacho Marco , segue por este riacho à mon tanha até sua nascente, daí por uma linha reta até a foz do Riacho do Garrote no Rio Taperoá.
+meçando na nascente do Riacho Quixaba, dal segue pela rodovia PB- 216, são José dos Cordeiros/ São João do Cariri, segue por esta até seu cruzamento com o Riacho do Farias dai por uma linha reta até a foz do Riacho do Franco no Rio dos Cordeiros;
 
-**Art. 20** - O Município de Pariri fica integrado a Comarca de Serra Branca.
+PERICANO NO D. OFICIAL
 
-**Art. 3o** - A instalação do Município dar - se - á em lO de janeiro, com a posse do Prefeito , Vice - Prefeito e Verea dores , eleitos e m p l eito direto e simultâneo com os demais municípios do Pais .
+C•ITA DATA 1m 05. 05 :94
 
-Art . 40 - Esta Lei entra em vigor na data de sua publicação .
+Kle
 
-Ar t . so - Revogam-se as di s po s ições em con - t rário .
+F1.02
 
-PALÃCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa , 29 de abr i l de 1994;1060 da Proclamaçã o da República .
+IV - A Oeste, com o Município de São José
 
-~~ CÍCE RO
+dos Cordeiros, começando na foz do Riacho do Franco no Rio dos Cor deiros segue por uma linha reta até o Pico da Serra do Calumbé, por outra linha reta vai ao centro da Lagoa do Meio, daí por outra 1i- nha reta vai à foz do Riacho da Marcação no Riacho do Livramento ; com o Município de Taperoá, começa na foz do Riacho Marcação Riacho Livramento, segue este Riacho à jusante até a foz do Riacho da Tocaia, segue por este riacho à montanha até a foz do Riacho Marco, segue por este riacho à montanha até sua nascente, daí por uma linha reta até a foz do Riacho do Garrote no Rio Taperoa.
+
+**Art. 2º** - O Município de Pariri fica inte-
+
+grado à Comarca de Serra Branca.
+
+**Art. 3º** - A instalação do Município dar-se-
+
+à em le de janeiro, com a posse do Prefeito, Vice-Prefeito e Verea dores, eleitos em pleito direto e simultâneo com os demais municípios do País.
+
+**Art. 4º** - Esta Lei entra em vigor na data
+
+de sua publicação.
+
+**Art. 5º** - Revogam-se as disposições em con-
+
+trário.
+
+PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em
+
+João Pessoa, 29 de abril de 1994;1068 da Proclamação da República.
+
+CEERO DE LUCENA
+
+GOVERNADOR

@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 7.035, de 29 de novembro de 2001
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 - ~ ESTADO DA PARAÍBA
 
 LEIN.º 7.035 ,DE 29 DENOVEMBRODE2001

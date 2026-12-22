@@ -13,46 +13,56 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.309, de 14 de setembro de 1990
 
-GOVl~RNO DA PARAIBA
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI N. 0 5. 309 , de 14 de setembro de 19 90
+LEI N.° 5.309 , de 14 de setembro de 1990
 
-Dispõe sobre a denomin ação de grupos oc~ paciona is da FUSEP e da FEBEMAA; fixa valor do nível inicial de vencime nto, e dá outras providência s.
+Dispõe sobre a denominação de grupos ocu pacionais da FUSEP e da FEBEMAA; fixa valor do nível inicial de vencimento, e dá outras providências.
 
-O GOVERN ADOR DO ESTADO DA PARAÍBA: Paço saber que o Poder Legislativo decreta e eu sanc10no a seguinte Lei:
+O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-Art. lQ - Os grupos ocupaci onais Atividad es de Nível Su perior e Técnico de Nível Superio r, que integram os quadros permane n- tes da Fundação de Saúde do Estado da Paraíba e da Fundação Estadua l do Bem Estar do Menor Alice de Almeida , respecti vamente , passam a denominar -se Atividad es Técnicas de Nível Superio r, código ATNS-18 00.
+**Art. 1º** - Os grupos ocupacionais Atividades de Nível Su perior e Técnico de Nível Superior, que integram os quadros permanentes da Fundação de Saúde do Estado da Paraiba e da Fundação Estadual do Bem Estar do Menor Alice de Almeida, respectivamente, passam a denominar-se Atividades Técnicas de Nível Superior, código ATNS-1800.
 
-Art. 2Q - As categor ias funcion ais que integram o grupo ocupacio nal Atividad es Técnicas de Nível Superio r das fundaçõe s referidas no artigo precede nte, bem como o valor dos respecti vos níveis iniciais de vencime nto são os constan tes dos Anexos I e II, a esta lei.
+**Art. 2º** - As categorias funcionais que integram o grupo ocupacional Atividades Técnicas de Nível Superior das fundações referidas no artigo precedente, bem como o valor dos respectivos níveis iniciais de vencimento são os constantes dos Anexos I e II, a esta lei.
 
-Art. 3Q - Esta lei entra em vigor na data de sua publicação, retroagi ndo seus efeitos ao dia lQ de agosto de 1990.
+**Art. 3º** - Esta lei entra em vigor na data de sua publicação, retroagindo seus efeitos ao dia 1º de agosto de 1990.
 
-/nvs
+/nvs MALICADO NO D. OFICIAL
 
-OFICIAL - .i < :A 0 0 N ODADT. A DESTA . . /( [/ {) '9 / 19 9 0 OR D O GOVERNAD 4! Y IN E T E CIVIL
+DESTA DATA ta 121 09/1990 GABINETE CIVIL DO GOVERNADOR
 
-**Art. 40** - Revogam -se as disposiç ões em centrá rio.
+**Art. 4º** - Revogam-se as disposições em contrá
 
-PALÃCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 14 de setembro de 1990; 1020 da Proclam ação da Repúblic a.
+riO.
 
-r-; ------------tÍ-> L TARC!SIO DE MIRANDA BURITY GOVERNADOR
+PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em
 
-Levy Leite Secretá rio das Finanças
+João Pessoa, 14 de setembro de 1990; 1029 da Proclamação da República.
 
-Jovani Paulo Neto Secretá rio da Adminis tração
+TARCÍSIO DE MIRANDA BURITY GOVERNADOR
 
-ANEXO I FUNDAÇÃO DE SAÚDE DO ESTADO DA PARAÍBA QUADRO PERMANENTE GRUPO OCUPACIONAL: ATIVIDADES TtCNIC AS DE NÍVEL SUPER IOR CÕDIGO: FUSEP -ATNS -1800
+Levy Leite Secretário das Finanças
 
-C Ô D I G O CATEGORIA FUNCIONAL NÍVEL INICIA L DE VENCIMENTO
+Jovani Paulo Neto Secretário da Administração
 
-ATNS -1801 Admi nistra dor ATNS -1802 Assis tente Juríd ico ATNS -1803 Conta dor 30.14 2,99 ATNS -1804 Econo mista ATNS -1805 Técni co de Nível Supe rior
+ANEXO I FUNDAÇÃO DE SAÚDE DO ESTADO DA PARAÍBA QUADRO PERMANENTE GRUPO OCUPACIONAL: ATIVIDADES TÉCNICAS DE NÍVEL SUPERIOR CÓDIGO: FUSEP-ATNS-1800
 
-k
+| CÓDIGO | CATEGORIA FUNCIONAL | NÍVEL INICIAL DE VENCIMENTO |
+|---|---|---|
+| ATNS-1801 | Administrador |  |
+| ATNS-1802 | Assistente Jurídico |  |
+| ATNS-1803 | Contador |  |
+|  |  | 30.142,99 |
+| ATNS-1804 | Economista |  |
+| ATNS-1805 | Técnico de Nível Superior |  |
 
-ANEXO II FUNDAÇÃO ESTADUAL DO BEM ESTAR DO MEN OR "AL ICE DE ALMEIDA" QUADRO PERMANENTE GRUPO OCUPACIONAL: ATIVIDADES TtCN ICAS DE NÍVEL SUPERIOR CÕDIGO: FEBEMAA-ATNS-1800
+ANEXO II FUNDAÇÃO ESTADUAL DO BEM ESTAR DO MENOR "ALICE DE ALMEIDA" QUADRO PERMANENTE GRUPO OCUPACIONAL: ATIVIDADES TÉCNICAS DE NÍVEL SUPERIOR CÓDIGO: FEBEMAA-ATNS-1800
 
-C Ô D I G O CATEGORIA FUNCIONAL CLASSE NÍVEL INIC IAL DE VENCIMENTO
-
-ATN S-18 01 Adm inis trad or ATN S-18 02 Adv ogad o ATN S-18 03 Con tado r A 30.1 42,9 9 ATN S-18 04 Eco nom ista B 39.1 89,8 9 ATN S-18 05 Soc iólo go c 50.9 41,6 6 ATN S-18 06 Téc nico em Edu caçã o
-
-~ r---
+| CÓDIGO | CATEGORIA FUNCIONAL | CLASSE | NIVEL INICIAL DE VENCIMENTO |
+|---|---|---|---|
+| ATNS-1801 | Administrador |  |  |
+| ATNS-1802 | Advogado |  |  |
+| ATNS-1803 | Contador | A | 30.142,99 |
+| ATNS-1804 | Economista |  | 39.189,89 |
+| ATNS-1805 | Sociólogo | C | 50.941,66 |
+| ATNS-1806 | Técnico em Educação |  |  |

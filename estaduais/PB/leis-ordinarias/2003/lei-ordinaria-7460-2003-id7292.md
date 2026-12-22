@@ -13,22 +13,26 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 7.460, de 18 de novembro de 2003
 
-PUBLICADO DIÁRIO OFICIAL NESTA DATA
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-em.Lei 14 103. SABINETE C!Vll 00 GOVERNADOR ESTADO DA PARAÍBA
+PUBLICADO DIÁRIO OFICIAL NESTA DATA m19111 103 SABINETE CIVIL DO GOVERNADOR
 
-LEIN! 7.460 , DE 18 DE NOVEMBRO DE 2003
+ESTADO DA PARAÍBA
 
-Denomina de "COLETOR IVON LEITE DE AZEVEDO" a Coletoria Estadual de Plancó, neste Estado.
+LEI N.° 7.460 • DE 18 DE NOVEMBRO DE 2003
+
+Denomina de "COLETOR IVON LEITE DE AZEVEDO" a Coletoria Estadual de Piancó, neste Estado.
 
 O GOVERNADOR DO ESTADO DA PARAÍBA:
 
 Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei;
 
-**Art. 1°** - Aca denominado de "Coletor lvon leite de Azevedo" a Coletoria Estadual de Piancó, órgõo administrativo da Secretaria de Rnanças do Estado da Paraíba.
+**Art. 1°** - Fica denominada de "Coletor Ivon Leite de Azevedo" a Coletoria Estadual de Piancó, órgão administrativo da Secretaria de Finanças do Estado da Paraíba.
 
-**Art. 2°** • Esta Lei entra em vigor na data de sua publicaçaa.
+**Art. 2°** - Esta Lei entra em vigor na data de sua publicação.
 
-**Art. 3°** - Revogam-se as disposições em contróno.
+**Art. 3º** - Revogam-se as disposições em contrário.
 
-PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em Joao Pessoa, 18 de novembro de 2003; 115º da Proclarnaç~o doReljl?'lico ( \_) . . . ·. ~ ( ! • ''ê-Ass1õêtlNHA: rwi~Y Governador
+PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 18 de novembro de 2003: 115º da Proclamação da República
+
+CASSIO CUNHA LIMA D Governador

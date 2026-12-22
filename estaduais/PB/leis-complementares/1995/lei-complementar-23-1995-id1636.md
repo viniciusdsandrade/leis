@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 23, de 13 de outubro de 1995
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 LEI COMPLEMENTAR Nº 23 , DE 13 DE OUTUBRO DE 1995
 
 Dá redação ao Artigo 70 da Lei Complementar nº 18193 e dá outras providências.

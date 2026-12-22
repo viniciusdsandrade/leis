@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 9.851, de 06 de julho de 2012
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 LEI N" 9.851 ,DE 05 DE JULHO DE 2012 AUTORIA: DEPUTADA FRANCISCA MOTTA
 
 Institui no Estado da Paraíba a Semana de Prevençiío c Combate à Depressão Pós- Parto.

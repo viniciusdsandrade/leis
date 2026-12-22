@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 65, de 31 de maio de 2005
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 PUBLICADO NO DIÂ ÀL ANESTA DA.~ EM:\_\_L...J\_E\_\_~/ 0 s\_ C11 1 Clvll do 8overnadtt
 
 LEICOMPLEMENTARN°

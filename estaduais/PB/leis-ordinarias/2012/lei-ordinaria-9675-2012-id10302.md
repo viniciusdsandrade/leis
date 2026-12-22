@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 9.675, de 18 de abril de 2012
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 Certifico, para os devidos fins, que esta
 
 LEI foi publicada no DOE, Jfi..LQ!L.L@L::2 Nasta Data, , /./1c~ ~ ~- (~ s.~~.!::'\ ...- Gerência Executiva de Registro de Atos e ESTADO DA rARAJBA LeglslaçAo da Casa Civil do Governador ASSEMBLÉlA LEGISLATIVA C\_ de EplttJdo Pessoa

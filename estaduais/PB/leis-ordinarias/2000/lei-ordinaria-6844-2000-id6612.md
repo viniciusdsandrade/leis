@@ -13,24 +13,24 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 6.844, de 28 de janeiro de 2000
 
-. ·~
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-• ESTADO DA PABAiBA
+LEI N.º 6.844 • DE 28 DE JANEIRO DE 2000
 
-LEI N.º 6.844 , DE 28 DE JANEIRO DE 2000
-
-Concede o T'itulo de Cidadão Paraibano ao advogado JOACL DE BRITO PEREIRA e dá outras providências.
+Concede o Título de Cidadão Paraibano ao advogado JOACIL DE BRITO PEREIRA e dá outras providências.
 
 O Governador do Estado da Paraíba:
 
 Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 1°** - Fica concedido o Título de Cidadão Paraibano ao advogado JOAOL DE BRITO PEREIRA.
+**Art. 1°** - Fica concedido o Título de Cidadão Paraibano ao advogado JOACIL DE BRITO PEREIRA.
 
 **Art. 2º** - Esta Lei entra em vigor na data de sua publicação.
 
-**Art. 3º** - Revogam-se as disposições em contrário.
+**Art. 3°** - Revogam-se as disposições em contrário.
 
 PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 28 de janeiro de 2000; 110º da Proclamação da República.
 
-Publlcodo Jt•..r•, Ch.1 •1 OBSTA l1ATA "'"'· :J. crrlv1l1 ..Qt\_J )J',~INETF . 2~Q {)(' ...\_;r:\_:vFrtZ
+GOVERNADOR Publicado jrum, Ctrin
+
+DESTA LATA im, 21/01 2000

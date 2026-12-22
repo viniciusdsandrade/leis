@@ -13,64 +13,81 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.305, de 14 de setembro de 1990
 
-GOVÊRNO DA PARAIBA
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI N. 0 5.305 , de 14 de setembro de 19 90
+LEI N.° 5.305 , de 14 de setembro de 1990
 
 Fixa o valor do nível inicial de vencimento do Grupo Ocupacional Outras Atividades de Nível Superior, e dá outras providências.
 
 O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-Art. lQ - ~ fixado em Cr$ 30.142,99 (trinta mil cento e quarenta e dois cruzeiros e noventa e nove centavos), o valor do ní vel inicial de vencimento das categorias funcionais que integram o Grupo Ocupacional Outras Atividades de Nível Superior, código ANS-900 do Serviço da Administração Direta do Poder Executivo.
+**Art. 1º** - É fixado em CI$ 30.142,99 (trinta mil cento e quarenta e dois cruzeiros e noventa e nove centavos), o valor do ní vel inicial de vencimento das categorias funcionais que integram Grupo Ocupacional Outras Atividades de Nível Superior, código ANS-900 do Serviço da Administração Direta do Poder Executivo.
 
-**Parágrafo único** - o disposto neste artigo aplica-se aos servidores contratados pela Consolidação das Leis do Trabalho (CLT) e os vinculados ao regime da Lei Complementar n9 25/81, que oc~ pem empregos ou funções que guardem identidade de denominação e/ou nomenclatura com as categorias funcionais do Grupo Ocupacional ANS- 900.
+**Parágrafo único** - o disposto neste artigo aplica-se aos servidores contratados pela Consolidação das Leis do Trabalho (CIT) e os vinculados ao regime da Lei Complementar n° 25/81, que ocu pem empregos ou funções que guardem identidade de denominação e/ou nomenclatura com as categorias funcionais do Grupo Ocupacional ANS- 900.
 
-**Art. 29** - Esta lei entra em vigor na data de sua publicação, retroagindo seus efeitos financeiros ao dia 19 de agosto de 1990.
+**Art. 2º** - Esta lei entra em vigor na data de sua publicação, retroagindo seus efeitos financeiros ao dia 1° de agosto de 1990.
 
 /nvs
 
-DO NO D. OFICIAL DFSTA DATA .\_ /5 ) oq / 19 ~ ~CIVIL DO GOVER NADOR
+LICADO NO D. OFICIAL
 
-Art. JQ - Revogam -se as disposiç ões em contrário.
+DESTA DATA 151 09/ 19\_90 GABINETE CIVIL DO GOVERNADOR
 
-PALÃCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 14 de setembro de 1990; 102Q da Proclama ção da Repúblic a.
+**Art. 38** - Revogam-se as disposições em contrá-
 
-l TARC!SIO DE MIRANDA BURITY GOVERNADOR
+rio.
 
-Levy Leite Secretá rio das Finança s
+|  |  | PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em |
+|---|---|---|
+| João Pessoa, 14 de | setembro | de 1990; 1028 da Proclamação |
 
-Jovani Paulo Neto Secretá rio da Adminis tração
+da República.
+
+mBiz TARCÍSIO DE MIRANDA BURITY GOVERNADOR
+
+Levy Leite Secretário das Finanças
+
+Jovani Paulo Neto Secretário da Administração
 
 GOVÊRNO DA PARAIBA
 
-LEI N. 0 5. 306 , de 14 de setembro de 19-JO
+| LEI N.° 5.306 | , de 14 | de setembro | de 1990 |
+|---|---|---|---|
+|  |  | Modifica denominação do Grupo Ocupa- |  |
+|  |  | cional Técnico de Nível Superior da | SUDEMA, |
 
-Modifica denominação do Grupo Ocupacional Técnico de Nível Superior da SUDEMA, e dá outras providências.
+e dá outras providências.
 
-O GOVERNADOR DO ESTADO DA PARAÍBA: faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
+O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-Art. lQ - O Grupo Ocupacional Técnico de Nível superior, código TNS-400, integrantes do Quadro de Pessoal da Superintendência de Administração do Meio Ambiente - SUDEMA, passa a denominar-se Atividades Técnicas de Nível Superior, designado pelo código ATNS- 1800.
+**Art. 18** - O Grupo Ocupacional Técnico de Nível Superior, código INS-400, integrantes do Quadro de Pessoal da Superintendência de Administração do Meio Ambiente - SUDEMA, passa a denominar-se Atividades Técnicas de Nível Superior, designado pelo código ATNS- 1800.
 
-**Parágrafo único** - As categorias funcionais e valor do respectivo nível inicial de vencimento do Grupo Ocupacional de que trata o "caput" deste artigo, são os constantes do Anexo único a esta lei.
+**Parágrafo único** - As categorias funcionais e valor do respectivo nível inicial de vencimento do Grupo Ocupacional de que trata o "caput" deste artigo, são os constantes do Anexo Único a esta lei.
 
-Art. 2Q - Aos ocupantes do cargo de Técnico de Planejamento Agrícola, do Quadro de Pessoal da Comissão Estadual de Planejamento Agrícola - CEPA, portadores de diploma de curso superior de graduação, fica atribuído o piso salarial de que trata o artigo anterior.
+**Art. 28** - Aos ocupantes do cargo de Técnico de Planejamento Agrícola, do Quadro de Pessoal da Comissão Estadual de Planejamento Agrícola - CEPA, portadores de diploma de curso superior de graduação, fica atribuído o piso salarial de que trata o artigo anterior.
 
-/nvs
+/nvs MALICADO NO D. OFICIAL
 
-OFICIAL IU IU C A D O N O D. DESTA DATA . . /~\_/\_. º lf / 19 9CJ GOVERNADOR. <M IIN ET E Cl Vl L DO
+DESTA DATA 1a 15 | 07 / 1990 GABINETE CIVIL DO GOVERNADOR
 
-Art . 30 - Est a lei ent ra em vig or na dat a de sua pub lica ção , ret roa gin do seu s efe ito s ao dia lQ de ago sto de 199 0.
+**Art. 3º** - Esta lei entra em vigor na data de sua publicação, retroagindo seus efeitos ao dia 18 de agosto de 1990.
 
-Art . 40 - Rev oga m-s e as dis pos içõ es em con trá - rio .
+**Art. 4º** - Revogam-se as disposições em contrário.
 
-PALÃCIO DO GOVERNO DO ESTADO DA PARAÍBA, em Joã o Pes soa , 14 de sete mb ro de 199 0; 102 0 da Pro cla ma ção da Rep úbl ica .
+PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 14 de setembro de 1990; 1028 da Proclamação da República.
 
-r; ~L-'--1- TARCfSIO DE MIRANDA BURITY GOVERNADOR
+TARCÍSIO DE MIRANDA BURITY GOVERNADOR
 
-Jov ani Pau lo Net o Sec ret ari o da Ad min istr açã o
+Jovani Paulo Neto Secretario da Administração
 
-ANEXO ÜNICO (ART. lQ, PARÃGRAFO ÜNICO) SUPERINTENDtNCIA DE ADMINISTRAÇÃO DO MEIO AMBIENTE - SUDEMA GRUPO OCUPACIONAL: ATIVIDADES TtCNICAS DE N!VEL SUPERIOR CÕDIGO: SUDEMA-ATNS-1800
+ANEXO ÚNICO (ART. 18, PARÁGRAFO ÚNICO) SUPERINTENDÊNCIA DE ADMINISTRAÇÃO DO MEIO AMBIENTE - SUDEMA GRUPO OCUPACIONAL: ATIVIDADES TÉCNICAS DE NÍVEL SUPERIOR CÓDIGO: SUDEMA-ATNS-1800
 
-CÕDIGO DENOMINAÇÃO N!VEL INICIAL DE VENCIMENTO
-
-ATNS-1801 Advogado ATNS-1802 Assistente Social ATNS-1803 Bibliotec ário ATNS-1804 Contador 30.142,99 ATNS-1805 Economista ATNS-1806 Geográfo ATNS-1807 Superviso r Educacion al
+| CÓDIGO | DENOMINAÇÃO | NÍVEL INICIAL DE VENCIMENTO |
+|---|---|---|
+| ATNS-1801 | Advogado |  |
+| ATNS-1802 | Assistente Social |  |
+| ATNS-1803 | Bibliotecário |  |
+| ATNS-1804 | Contador | 30.142,99 |
+| ATNS-1805 | Economista |  |
+| ATNS-1806 | Geográfo |  |
+| ATNS-1807 | Supervisor Educacional |  |

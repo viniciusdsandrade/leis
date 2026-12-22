@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.791, de 05 de maio de 2009
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 ~\_~ ~IE.\_~~~~ Dat'l '':J{ rérl~:I~ :. :':'f'GV(".';) ~':i '-~(~·.;I~;tJf., ~!~. ":'.:\I.-J L"q;'~l;!çjo :"."" C."... .i ,.: I\.ot: -d~.. (':\*" ~~, .,~:,~;).
 
 LEIN G 8.7 91 ,DE os DE MATO DE 2009

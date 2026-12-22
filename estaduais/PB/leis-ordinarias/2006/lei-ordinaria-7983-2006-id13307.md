@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 7.983, de 10 de abril de 2006
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 ,DE 10 DE ABRIL' DE 2006
 
 Dispõe sobre o processo para provimento dos ~rgos de Diretor e Vice-Diretor das Escolas da Rede Estadual de Ensino e dá outras providências.

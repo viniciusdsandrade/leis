@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 9.877, de 29 de agosto de 2012
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 Certifico, para Oi devidos !Ios, Que~::1
 
 LEI foi publicada no De \_ Nesta D~ O ::) IM O:? \_L.~ W) \_\_ .p-"'- .'CZc10 ~~ Ger6l{;;la Executiva d. Roglstro de AIo' o LogIaIaç.to da Cu. Civil do GovernAdor

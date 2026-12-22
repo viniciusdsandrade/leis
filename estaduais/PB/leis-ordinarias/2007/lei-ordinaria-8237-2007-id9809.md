@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.237, de 31 de maio de 2007
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 Cortlfle0, parr..i os devidos fi·ns, que esta
 
 ESTADO DA PARAÍBA ASSEMBLÉIA LEGISLATIVA "Casa de Epitâcio Pessoa"

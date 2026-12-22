@@ -13,6 +13,8 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 146, de 11 de julho de 2001
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 ESTADO D A PA R A ÍBA A SSEM BLÉIA LEG ISLA TIV A “Casa Epitácio de Pessoa”
 
 DECRETO LEGISLATIVO N° 146/2001.

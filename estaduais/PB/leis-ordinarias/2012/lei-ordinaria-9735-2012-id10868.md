@@ -13,26 +13,32 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 9.735, de 04 de junho de 2012
 
-Cortifico, ~ara os devidos fins, que esta
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI foi pubiicêlda no DOE.
+Certifico, para os devidos fins, que esta
 
-Nesta tt;ff/;J--Ic;.{L:1.1~
+LEI foi publicada no DOE. Nosta Dara Q6l.. 001.2012 Lara Junior sen Geróncia Executivo de Registro de Atos e Legislação da Casa Civil do Governador
 
-• ~~,",:{==~ \_L çz~0E~ \_\_':' ~\_:L GerÓIlc;io l: X OÇlll j-..;~ i.1 1:': N. il 9!~\ r":'l d i!- Ah.' S ~ Leg islElção d::l CDsa Civil do Gov amsdof'
+ESTADO DA PARAÍBA
 
-~ ESTADO DA PARAíBA ASSEMBLÉIA LEGISLATIVA Casa de Epit<icio Pessoa
+ASSEMBLÉIA LEGISLATIVA
 
-LEI N" 9.735, DE 04 DE JUNHO DE 2012 AUTORIA: DEPUTADA OLENKA MARANHÃO
+Casa de Epitácio Pessoa
 
-Institui o Dia Estadual de Conscientização sobre a Alienação Parenta\.
+LEI N° 9.735 , DE 04 DE JUNHO DE 2012
 
-o PRESIDENTE DA ASSEMBLÉIA LEGISLATIVA DO ESTAl>O DA PARAÍBA Faz saber que a Assembléia Legislativa decreta, e eu, em razão da sanção tácita, nos temlOS do § 3° c/c o § 7° do art. 65, da Constituição Estadual, Promulgo a seguinte Lei:
+AUTORIA: DEPUTADA OLENKA MARANHÃO
 
-**Art. 10** Fica instituído o Dia Estadual de Conscientização sobre a Alienação Parental, a ser comemorado anualmente no dia 25 de abril.
+Institui o Dia Estadual de Conscientização sobre a Alienação Parental.
+
+O PRESIDENTE DA ASSEMBLÉIA LEGISLATIVA DO ESTADO DA PARAÍBA
+
+Faz saber que a Assembléia Legislativa decreta, e eu, em razão da sanção tácita, nos termos do § 3° c/c o § 7º do art. 65, da Constituição Estadual, Promulgo a seguinte Lei:
+
+**Art. 1º** Fica instituído o Dia Estadual de Conscientização sobre a Alienação Parental, a ser comemorado anualmente no dia 25 de abril.
 
 **Art. 2°** Esta Lei entra em vigor na data de sua publicação.
 
-Paço da Assembléia Legislativa do Estado da Paraíba, "Casa de Epitácio Pessoa", J ão Pessoa, 04 de junho de 2012.
+Paço da Assembléia Legislativa do Estado da Paraíba, "Casa de Epitácio Pessoa", João Pessoa, 04 de junho de 2012.
 
-o residente
+Presidente

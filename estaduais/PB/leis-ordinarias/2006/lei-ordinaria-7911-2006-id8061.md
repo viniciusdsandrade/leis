@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 7.911, de 04 de janeiro de 2006
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 -pusur,AOO NO DIÁ~IO OFI i .L NESTA DATA Q....../ . .Í-........1.0.º---·· EM: ......
 
 • Casa Civil do Governador

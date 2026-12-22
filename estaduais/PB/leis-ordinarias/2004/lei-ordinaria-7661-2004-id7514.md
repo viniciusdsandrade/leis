@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 7.661, de 16 de setembro de 2004
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 P\JBLICADO NO DIÁRIO OFICIAL NESTA DATA. / Em,ÀJ.13-1P-f . GAÍllNETE CIVIL DO GOVERNADOR
 
 ESTADO DA PARAÍBA

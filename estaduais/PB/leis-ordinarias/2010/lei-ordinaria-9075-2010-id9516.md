@@ -13,20 +13,24 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 9.075, de 13 de abril de 2010
 
-Certifico, para Qt, devido::: fins, Que e~"lí..> i publicada ,no DOE, nesta Data O ',k ",cp c,, ~ SOl '" ' C1, \_, Gerência Executiva de Registro de ,coMs 0 Lt:(1!slaç.:lo da Casa Civil da Gov~rna,.1.:.',
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI N". 9.075 DE 13 DE ABRIL DE 2010 AUTORIA: DEPUTADO JOÃO HENRIQUE
+Certifico, para os devidos fins, que esta El foi publicada no DOE, neste Dat 41041202 Vira sucia Sai Gerência Executiva de Registro de Atos 3 Legislação da Casa Civil do Governada
 
-Reconbece de Utilidade Pública a Associ!,ção Atlética dos Portadores de Deficiência Física do Estado da Paraíba, localizada no Município de João Pessofl. neste Estado.
+LEIN°. 9.075 DE 13 • DE ABRIL DE 2010
+
+AUTORIA: DEPUTADO JOÃO HENRIQUE
+
+Reconhece de Utilidade Pública a Associação Atlética dos Portadores de Deficiência Física do Estado da Paraíba, localizada no Município de João Pessoa. neste Estado.
 
 O GOVERNADOR DO ESTADO DA PARAÍBA:
 
-Faço saber que o Poder Legislativo decreta c eu s<\I1CJono a seguinte Lei:
+Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-Art. 1" Fica reconhecida de. Utilidade Público a Associação Atlética dos Poriadores de Deficiência Física do Estado, da Paraíba, localizada no Município de João Pessoa, neste Estado,
+**Art. 1º** Fica reconhecida de Utilidade Pública a Associação Atlética dos Portadores de Deficiência Física do Estado da Paraíba, localizada no Município de João Pessoa, neste Estado.
 
-Art. 2" Esta Lei entra em vigor na data de sua publiçação,
+**Art. 2°** Esta Lei entra em vigor na data de sua publicação.
 
-PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 13 de abril de 2010; 1220 da Procliunação da República.
+PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 13 de abril de 2010; 122° Proclamação da República.
 
-JOSE / I!I1ülm0 MiU ARANHAu Gover ador
+Governador

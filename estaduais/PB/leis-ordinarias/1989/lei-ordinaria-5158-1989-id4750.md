@@ -13,30 +13,28 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.158, de 27 de julho de 1989
 
-GOVÊR NO DA PARAIBA
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI N.º 5.158 , de 27 de julho de 19 89
+LEI N.° 5.158 , de 27 de julho de 1989
 
-Autori za o Poder Execut ivo a criar uma Escola de 20 Grau, e dá outras provid ências
+Autoriza o Poder Executivo a criar uma Escola de 28 Grau, e dá outras providências
 
-O GOVER NADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanc10no a seguinte lei:
+O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-Art. lO - Fica o Poder Execut ivo autoriz ado a criar uma Escola de 20 Grau no Conjun to Tibiri II, no Municí pio de Santa Rita, na forma da lei em vigor.
+**Art. 1º** - Fica o Poder Executivo autorizado a criar uma Escola de 2º Grau no Conjunto Tibiri II, no Município de Santa RIta, na forma da lei em vigor.
 
-**Art. 20** - Esta Lei entra em vigor na data de sua publicação.
+**Art. 2º** - Esta Lei entra em vigor na data de sua publicação.
 
-**Art. 30** - Revoga m-se as dispos ições em contrá rio.
+**Art. 3º** - Revogam-se as disposições em contrário.
 
-PALÃCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 27 de julho de 1989; 1010 da Proclam ação da Repúbl ica.
+PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 27 de julho de 1989; 1018 da Proclamação da República.
 
-r 1L·1~ --< ··--- TARC!S IO DE MIRANDA BURITY GOVERNADOR
+TARCÍSIO DE MIRANDA BURITY GOVERNADOR
 
-Carlos Pereir a de Carvalh o e Silva Secret ário da Educaç ão e Cultur a
+Carlos Pereira de Carvalho e Silva secretário da Educação e Cultura
 
-..,,.\_/ 4 l:. ~ z ,,,,\_ ' lc ~. ...;r.P rr .., / '- • ~azureiK M~guelfde ~cfrais Secret ário Chefe do Gabine te Civil, em exercí cio
+Secretário Chefe do Gabinete Civil, em exercício
 
-nvs
+nvs ¡OBLICADO NO D. OFICIAL
 
-llUll.ICADO NO D. OFICIAL '); , 1- ·I DATA
-
-E.n .>/?: . C/:Y' / 19'}7! IJ.\.llt ' ; · ciO GOVI: RHAD OR
+DISTA DATA Em 22p: 041 9P9 Calder DO GOVERNADOR

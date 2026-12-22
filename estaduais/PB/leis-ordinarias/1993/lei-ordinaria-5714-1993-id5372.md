@@ -13,58 +13,76 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.714, de 22 de janeiro de 1993
 
-t.w. '· f/J-sS. fJ,,,m,/,io .P.1pi.sl111lwo ·--·-
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI NO 5.714 de 22 de janeiro de 1993.
+ONICIAL
 
-MODIFICA ARTIGOS DA LEI NO 5.238,de 24 de janeiro de 1990, acrescenta artigos e dá outras providências .
+Estado da Parcibo i 20: 02 23 GABINETE CI UR
 
-O 10 VICB-PRESIDENTE DA ASSEMBL!IA LEGISLATIVA DA PARAÍBA:
+Assembleia Legislatio
 
-Faço saber que o Poder Legislativo aprovou,e eu, nos termos do art. 66, S§ 30 e 70, da Constituição Federal e art. 65,
+Casa do Epitácio Prisca
 
-**§ 70** da Constituição Estadual, PROMULGO a seguinte:
+LEI Nº 5.714 de 22 de janeiro de 1993.
 
--~t. 10 - Os arts. lO, 11, 12 e 18 da Lei no 5.238, de 24 de janeiro de 1990, passam a ter a seguinte redação:
+MODIFICA ARTIGOS DA LEI Nº 5.238, de 24 de janeiro de 1990, acrescenta artigos e dá outras providências.
 
-~t. 10 - Fica instituído na forma dos arts.34, § 80 e 270 da Constituição do Estado, combinado com o S 20, do art. 40 da Constituição Federal, o regime previdenciár io dos titulares de mandato eletivo do Estado, nos termos da presente Lei.
+O 10 VICE-PRESIDENTE DA ASSEMBLEIA LEGISLATIVA DA PARAÍBA:
 
-~t. 11 - O valor da aposentadori a é proporcional aos anos de contribuição , calculado à razão de 1/24 (hum vinte e quatro avos) por ano de efetivo exercício de mandato eletivo estadual, ressalvados os direi tos éc1.quir.i.r.o~ e reajustados sempre que alterado o salário-de-c ontribuição, respeitada a proporcionalidade prevista neste artigo a partir de' 08 (oito) anos de mandato.
+Faço saber que o Poder Legislativo aprovou, e eu, nos termos do art. 66, S$ 38 e 78, da Constituição Federal e art. 65,
 
-~t. 12 - Além da hipótese do art. 10, § 30, o direito à aposentadori a extingue-se com a morte ou renúncia do segurado, e suspende-s.e quando de sua investidura em novo mandato legislativo estadual.
+**§ 78** da Constituição Estadual, PROMULGO a seguinte:
 
-\*- t.w. '· fj).,.ú. "'1-,,,,,,,l/,io .f21pisl11&U>o ,-:. ~n,;a Jc f:.p;/,;.:;., /ji-M""
+**Art. 10** - Os arts. 19, 11, 12 e 18 da Lei nº 5.238, de 24 de janeiro de 1990, passam a ter a seguinte redação:
 
-**Art. 18** - Entende-se por salário-de-contribuição,para os fins do caput do artigo "caput" do artigo anterior, a soma das importâncias pagas aos Deputados Estaduais à título de remuneração em espécie, ou seu equivalente.
+**Art. 10** - Fica instituído na forma dos arts. 34, $ 88 e 270 da Constituição do Estado, combinado com o $ 22, do art. 40 da Constituição Federal, o regime previdenciário dos titulares de mandato eletivo do Estado, nos termos da presente Lei.
 
-Pará.grafo Onico - Em qualquer caso, os proventos da aposentadoria não poderão ser superiores a remuneração do Deputado, de que trata este artigo.
+**Art. 11** - O valor da aposentadoria é proporcional aos anos de contribuição, calculado à razão de 1/24 (hum vinte e quatro avos) por ano de efetivo exercício de mandato eletivo estadual, ressalvados os direitos adquiridos e reajustados sempre que alterado o salário-de-contribuição, respeitada a proporcionalidade prevista neste artigo a partir dé 08 (oito) anos de mandato.
+
+**Art. 12** - Além da hipótese do art. 10, $ 38, o direito à aposentadoria extingue-se com a morte ou renúncia do segurado, e suspende-se quando de sua investidura em novo mandato legislativo estadual.
+
+porillo
+
+Estado de Paraiba Assembléia Legislatico
+
+Cosa do Epilácio Drisca
+
+**Art. 1º** - Entende-se por salário-de-contribuição, para os fins do caput do artigo "caput" do artigo anterior, a soma das importâncias pagas aos Deputados Estaduais à título de remuneração em espécie, ou seù equivalente.
+
+Parágrafo Único - Em qualquer caso, os proventos da aposentadoria não poderão ser superiores a remuneração do Deputado, de que trata este artigo.
 
 **Art. 20** - Acrescentam-se os artigos e parágrafos que tomam os números seguintes.
 
-**Art. 26** - Ao ex-Deputado Estadual com 08 (oito) ou 111ais-ano:s::tte-pxercício \_de mandato, que tenha a qualquer tempo e de qualquer forma contribuído para a Previdência do Poder Legis- !ativo ou para a Previdência do Estado, não beneficiado por esta Lei, será assegurada aposentadoria cujo valor não será superior a 50% (cincoenta por cento) da aposentadoria concedida aos contribuintes regulares.
+**Art. 26** - Ao ex-Deputado Estadual com 08 (oito) ou mais anos de exercício de mandato, que tenha a qualquer tempo e de qualquer forma contribuido para a Previdência do Poder Legislativo ou para a Previdência do Estado, não beneficiado por esta Lei, será assegurada aposentadoria cujo valor não será superior a 508 (cincoenta por cento) da aposentadoria concedida aos contribuintes regulares.
 
-**Art. 27** - Somente para alcançar o tempo mínimo de 08 (oito) anos exigido para a aposentadoria, ê permitido a contagem do tempo de serviço decorrente de outro mandato eletivo, observados porém, para efeito de seu valor, os anos de contribuição.
+**Art. 27** - Somente para alcançar o tempo mínimo de 08 (oito) anos exigido para a aposentadoria, é permitido a contagem do tempo de serviço decorrente de outro mandato eletivo, observados porém, para efeito de seu valor, os anos de contribuição.
 
-Pa•i!••i• G1iae Q 6empo-de serviço de que trata o IJ"ª-..a~R,..6;,;eHF'"ól""'&E>~aticamen te extinto quando iiliil.t;iE"'l•..ôi.. completados 08 (oito) anos de mandato legislativo estadual.
+parágrafo único o tempo de serviço de que trata o antigo anterior terá automaticamente extinto quando completados 08 (oito) anos de mandato legislativo estadual.
 
-**Art. 28** - Fica o Che~e do Poder Executivo autorizado a conceder pensao a ex-Deputado Estadual,que nao se enquadrar nos benefícios desta Lei, desde que dela precise para a sua sobrevivência, respeitadas a proporcionalidade prevista no art. 11 e as condições do Art. 26.
+**Art. 28** - Fica o Chefe do Poder Executivo autorizado a conceder pensão a ex-Deputado Estadual, que não se enquadrar nos benefícios desta Lei, desde que dela precise para a sua sobrevivência, respeitadas a proporcionalidade prevista no art. 1l e as condições do Art. 26.
 
 **Art. 29** - Cessada a investidura na Chefia do Poder
 
-t,w. 8. §)-ú . 7'1u1mlÚüs Jl,,ü~o Ca,;a Jr: c;piliki.;, {:JrMcia Execu tivo do Estad o, q\Jem a tiver exerci do em carát er perma nente, ou, em subst ituiçã o, por prazo igual ou super ior a 06 (seis) ..... " meses, perce berá, a título de repres entaçã o, um subsíd io mensa l e vi talíci o sempre igual à remun eração atuali zada atribu ída ao cargo de Gover nador do Estad o.
+Estado de Pascida Assembleia Legislatico Cria do Epitácio Dessou
 
-- Art. Jo ·- As despe sas decor rentes da prese nte Lei correr ão por conta das dotaçõ es orçam entári as da Assem bléia Legis - lativa , no que não corres ponde r às contri buiçõ es recolh idas à Previd ência do Estad o.
+Executivo do Estado, quem a tiver exercido em caráter permanente, ou, em substituição, por prazo igual ou superior a 06 (seis) meses, perceberá, a título de representação, um subsídio mensal e vi talício sempre igual à remuneração atualizada atribuída ao cargo de Governador do Estado.
 
-Ar.t-T--IO ~ No prazo de 180 (cento e oi tenta) dias, a Mesa aa Assem bléia Leg1. sranva trans ferirá ao domín io do Poder Exe cutivo Estad ual os bens imóve is da extin ta Capep , em cumpr imento ao Art. 25 da Lei no 5.238 /90.
+- Ait. 30 - As despesas decorrentes da presente Lei correrão por conta das dotações orcamentárias da Assembléia Legislativa, no que não corresponder às contribuições recolhidas à Previdência do Estado.
 
-Art. so - O Art. 26 da Lei 5.238 /90, passa a ser re- numer ado como Art. 30.
+**Art. 10** - No prazo de 180 (cento e oitenta) dias, a Mesa da Assembléta Legislativa transferirá ao domínio do Poder Exe cutivo Estadual os bens imóveis da extinta Capep, em cumprimento ao Art. 25 da Lei n° 5.238/90.
 
-**Art. 60** - Esta Lei entra em vigor na data de sua publicaç ão, revoga das as disposi~ões em contr ário.
+**Art. 59** - 0 Art. 26 da Lei 5.238/90, passa a ser renumerado como Art. 30.
 
-Paço da Assem bléia Legis lativa do Estado da Paraíb a , oro .19ãg\_ pgs999 a7 de ~ap 2 jr9 ªe.JQ9 3 - 12~- Legis latura .
+**Art. 69** - Esta Lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
 
-AJ\./'-./' ETE QUE ·~'µ) 1L . JiLBO O VICE-P SIDENT~
+Paço da Assembléia Legislativa do Estado da Paraíba, em João Pessoa, 27 de janeiro de 1993 - 12ª Legislatura.
 
-o Sr. Secre tário Legis lativo , solic ita que esta matér ia seja public écda no Diário Ofici al
+DEUSETE CURO LO
 
-"' ;;iecre t ario , Legis lctivo
+1e VICE-PRESIDENTE
+
+• SI. Secretário legislativo, solicita que esta matéria seja publicada no Diário Oficial de amanhã (20.0e.93)
+
+Felix site and doninha
+
+Secretário legislativo

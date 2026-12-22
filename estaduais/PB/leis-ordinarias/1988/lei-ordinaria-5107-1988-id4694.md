@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.107, de 02 de dezembro de 1988
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 .. ~Ji, GOVÊRNO DA PARAÍBA
 
 LEI N.º 5 .101 , de o2 de dezembro de 19 88

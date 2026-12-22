@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 9.933, de 14 de dezembro de 2012
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 ESTADO DA PARAíBA
 
 LEI NU 9.933 , DE 14 DE DEZEMn[lO DE 2012 AUTORIA: PODER EXECUTIVO
@@ -25,10 +27,10 @@ o GOVERNADOR DO ESTADO DA PARAÍBA : Faço saber que o Poder Legislativo decreta
 
 "VI - 25% (vinte por cento), no fornecimento de energia elétrica para consumo mensal acima da faixa de 50 (cinquenta) quilowatls/hora".
 
-Art. r A alínea "h" do inciso I do art. 2° da Lei n° 7.611 , de 30 de junho de 2004, passa a vigorar co m a seguinte redação:
+Art. r A alínea "h" do inciso I do art. 2° da Lei n° 7.611 , de 30 de junho de 2004, passa a vigorar com a seguinte redação:
 
-"h) energia elétrica para consumo residencial acima da faixa de 100 (cem) quilowatts/hora men sa is;".
+"h) energia elétrica para consumo residencial acima da faixa de 100 (cem) quilowatts/hora mensais;".
 
-**Art. 3°** Esta Lei entra em vigor na data de sua publicação, produzindo efeitos 90 (noventa) dias co ntado s de sua publicação .
+**Art. 3°** Esta Lei entra em vigor na data de sua publicação, produzindo efeitos 90 (noventa) dias contados de sua publicação.
 
 PALÁCIO DO GOVERNO DO ESTADO DA PARAÍB~, em JOãO,~~"oa, 14 de deze mbro.. ' de 2012; Proelamaçao da Rep~bl/a. , ( ', J ' I VC' l '~'-A:' . ! RICA~6'VfEiRA ~~~;:I~~O -" i Governador

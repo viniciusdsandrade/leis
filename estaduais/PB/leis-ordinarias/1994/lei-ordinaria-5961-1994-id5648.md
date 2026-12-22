@@ -13,26 +13,26 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.961, de 24 de agosto de 1994
 
-li GOVERNO DA PARAÍBA
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI N.º s.961 , de 24 de agosto de 1994
+LEI N.° 5.961 , de 24 de agosto de 1994
 
-RECONHECE DE UTILIDADE P0BLICA ESTADUAL O CENTRO DE EDUCAÇÃO POPULAR E FORMAÇÃO SINDICAL E DÃ OUTRAS PROVID~NCIAS.
+RECONHECE DE UTILIDADE PÚBLICA ESTADUAL O CENTRO DE EDUCAÇÃO POPULAR E FORMAÇÃO SINDICAL E DA OUTRAS PROVIDENCIAS.
 
-O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanc10110 a seguinte Lei:
+O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-Art. lO - Fica reconhecid o de utilidade pública estadual o Centro de Educação Popular e Formação Sindical (CEPFS), com sede e foro no Município de Texeira.
+**Art. 1º** - Fica reconhecido de utilidade pública estadual o Centro de Educação Popular e Formação Sindical (CEPFS), com sede e foro no Município de Texeira.
 
-**Art. 20** - Esta Lei entra em vigor na data de sua publicaçã o.
+**Art. 2º** - Esta Lei entra em vigor na data de sua publicação.
 
-**Art. 30** - Revogam-s e as disposiçõ es em contrário .
+**Art. 3º** - Revogam-se as disposições em contrário.
 
-PALÃCIO DO GOVERNO DO ESTADO DA PARA!BA, em João Pessoa, 24 de agosto de 1994; 1060 da Proclamaç ão da República .
+PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 24 de agosto de 1994; 106º da Proclamação da República.
 
-.e.-e-. C!CERO
+le
 
-CAE/vls
+GOVERNADOR
 
-CIAL ' .\_Lr.a:ADO N O D. OPI OFSTA D AT A
+CAE/v1s ALIADO NO D. OFICIAL
 
-. .\_i.l';> ., ... .. 0'3 I l'-~~- G0 "1 llN AI >O a '6 1. m in i Cl\IIL DO
+DESTA DATA 1a25....08/ 1994 AINETE CIVIL DO GOVERNADOR

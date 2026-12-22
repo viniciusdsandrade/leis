@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 7.269, de 27 de dezembro de 2002
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 REPUBLICADO DIÁÍI O ESTADO DA PARAÍBA NESTA~ATA ICIAL tlJ q Em,\_..... J 1 E'.Ll/ t.~:1 r.illl!:'.:: , DE 27 DE DEZEMBRO DE 2002
 
 <"'IJÍl..., Define a estrutura administrativa da /J ~ Ouvidoria Pública da Assembléia Legislativa e dã outras providências.

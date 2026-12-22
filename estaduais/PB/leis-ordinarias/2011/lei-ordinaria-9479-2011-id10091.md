@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 9.479, de 27 de outubro de 2011
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 Certifico, para os devidos fins, que esta
 
 LEI foi publicada no DOE, Ne.ta Data • .J1J.LJ (J I, (.1 Vx?Iv '7 CS I -J.M' --- v, 0. :: C--3 Gerência Executiva du Registro da Atos e LeglslaçAo da Casa Civil do Governador

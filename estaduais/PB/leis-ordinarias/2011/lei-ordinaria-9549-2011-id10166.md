@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 9.549, de 06 de dezembro de 2011
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 Certifico, para os devidos fins, que e;,ta
 
 LEI foi publicada no DOL Nesla Dala, ..Q1\_L\_.l.J\_\_L~11 ",' k ' <z.,1cÃ., ~W0 ::;~.\_ Gerêkla Executiva de Registro de Atos e Legistaçlo da Casa Civil do Governador

@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.547, de 20 de maio de 2008
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 C(;:\.itH:'G. " ;',', .",\~ (Jev;(lo!~ i;:-·:·. '. ,~. ~'l~.
 
 \_ . :~ ... tEI rOl ç'll ': 'I llü DOt., I ''5U~' L\~i,! "IA .. QS i oQ ~ - lu. -J;;:;:;t·.- º'\_... - .-..r ~'-=''!o::''\...., ........ \_ , , \_ ";C:'r~·~"Gji.: Execut:v.:1 f~r f ü:-f!lslr:.) (jL' j.\TU~ e L '>(J:~liJ-7tlO <h3 C-:s.ü (':1,1: do Gc.w8rn;-ld(~· ESTADO DA PARAÍBA

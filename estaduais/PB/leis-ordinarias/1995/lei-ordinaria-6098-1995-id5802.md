@@ -13,20 +13,34 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 6.098, de 27 de julho de 1995
 
-:s, J 1'·\_·•·'·' llt I· . •'
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-•.
+Publicado Diério Offfetal DESTA DATA n. 02./- 08 95
 
-L1lndo da Paraíba Assembléia Legisiatht2l (~iJa de Gpilácio /-'J.1~\_1,1,1 Le,i NQ 6.098 de 27 de julho de 1995.
+Estado da Paraíba Gabiando í. i do Gorara!!
 
-In1itita.i. Semana de PJtevem;ão ã Cátúe e dá or.Wuu. pMv. i.dên cúu.
+Assembléia Legislativa
 
-O PRESIVEMTE VA ASSEMBLrIA LEGISLAIVA VO ESTAVO VA PA- 6= .t>abeJL que 11 A.6.t>embé:út leg.i6.lltüv11 11p1Wvou e eu, 6uh!Juulo no.6 PaJÜÍ- RAfBA, útte Lú: gJr.1160.6 3Q e 7<!., da. Coru..utu.ú;ão E.6.tad11al, p!Wmulgo 11 .t>egu
+Casa de Epitácio Posso
 
-- M:t. 1Q - F.<.c.a ú'll>ti:ttúda ntU uc.o.io.-1> púbUc.M do E-0.ta. NÇÃO Ã CÃRIE E SALIVE BU- da da P<llI.lUba a JteaUzacãa anua l da "SEMANA VE PREVE CAL".
+Lei No 6.098 de 27 de julho de 1995.
 
-§ IQ - A <lema.na. de que .via.ta a M.tiga deve -Oelt Jte.a.Uzada a.1LU.11-Cmen te dLLJt111ite o mú de ulitublta.
+Institui Semana de Prevenção à Cárie e dà outras providências.
 
-§ 2Q - Compete a. Sec.Jteta.Jt.Úl. de Saúde do E-Otado a. du.lg - qLllldltO./i pa.Jta. a. Jte.a.Uza.- na.cãa de -téc.n.i.c.0-0, pJto6u-00JteJ.i e odantõlago-0 de -0eLL-O nto • cãa de pa.lu tlt.11.1i, c.a.mpa.nhtU e -0 em.<.nruo-0 -0 o bJte o M./iu Altt.. 2Q - F.<.c.a a Sec.Jteta./Úa. de Educ.a.c;ão do E-li.ta.d o obJt.<. BUCAL nOJ.i pltogJta.mtU de ga.da a .<.nc.ltúJt a SEMANA VE PREVENÇÃO Ã CÃRIE E SALIVE da plteJ.ie1tte Lú. ever.to-0 dlU uc.o.io.-1> púbUc.a.-0 a. pa.ILÜ!t da pubUc.ac;ão Altt.. 3Q - E-0-ta. Lú -0e a.pUc.a tU uc.o.io.-1> da Jte.de. púbUc.a. de. e.n-0.úw do E-6 tado ou polt ele. ma.n,t.lda.-0. pu- M:t. 4Q - E-0.ta. Lú entlUtllá e.m v.lgolt na. da.ta. de. J.iua bUc.a.c;ão. M:t. SQ - Re.voga.m--0e 11./i fupo-1i.<.c;õu em eo1itJtâJt.<.o. Paço da. A.6.t>emb.ti.úi leg.i6 .lltüv 11 do E.6.tado da. PatuUba. em
+O PRESIDENTE DA ASSEMBLEIA LEGISLAIVA DO ESTADO DA PARATBA, faz saber que a Assembéia Legislativa aprovou e eu, fulcrado nos Parágrafos 3º e 1º, da Constituição Estadual, promulgo a seguinte Lei:
 
-João Pu.t>oa. 28 de julho de 1995 .
+**Art. 1º** - Fica instituida nas escolas públicas do Estado da Paraiba a realização anual da "SEMANA DE PREVENÇÃO À CARIE E SAUDE BUCAL".
+
+**§ 1°** - A semana de que trata o artigo deve ser realizada anualmente durante o mês de outubro.
+
+**§ 20** - Compete a Secretaria de Saude do Estado a designação de técnicos, professores e odontólogos de seus quadros para a realização de palestras, campanhas e seminários sobre o assunto.
+
+**Art. 2º** - Fica a Secretaria de Educação do Estado obri gada a incluir a SEMANA DE PREVENÇÃO À CARIE E SAUDE BUCAL nos programas de eventos das escolas públicas a partir da publicação da presente Lei.
+
+**Art. 3º** - Esta Lei se aplica as escolas da rede pública de ensino do Estado ou por ele mantidas.
+
+**Art. 4º** - Esta Lei entrará em vigor na data de sua publicação.
+
+**Art. 5º** - Revogam-se as disposições em contrário. Paço da Assembléia Legislativa do Estado da Paraíba em João Pessoa 28 de julho de 1995.
+
+sesidente

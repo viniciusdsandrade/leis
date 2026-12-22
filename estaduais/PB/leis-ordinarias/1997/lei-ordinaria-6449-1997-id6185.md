@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 6.449, de 22 de abril de 1997
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 LEI N.º 6.449 , DE \* ESTADO DA PARAÍBA 22 DE ABRIL DE 1997
 
 Reconhece de Utilidade Pública o Clube das Mães do Bairro do Rio do Meio, e dã outras providências.

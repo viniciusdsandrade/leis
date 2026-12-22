@@ -13,20 +13,22 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.691, de 13 de novembro de 2008
 
-ESTADO DA PARAíBA
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI NU 0 . 691 ,DE 1:1 DE NOVEMnRO )E 2008
+LEI N" 8.691 , DE 13 DE NOVEMBRO DE 2008
 
-Rcconhccc de Utilidade Púb lic a Estadual a Fundação Luiz A ntô nio Bezerra FLAB, localizada no lIlunicípio de C ajazciras, ncste Estado.
+Reconhece de Utilidade Pública Estadual • Fundação Luiz Antônio Bezerra - FLAB, localizada no município de Cajazeiras, neste Estado.
 
-O GOVERNADOR DO ESTADO DA PARAíBA:
+O GOVERNADOR DO ESTADO DA PARAÍBA:
 
-Faço saber que o Poder Legislativo decreta e cu sa nciono a segui nte Lei:
+Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-Art. I" Fica reco nhec ida ele Uti Iidade Púb lica Estadua l a Fundação Luiz Antô nio Bezerra - FLAB, loca li zada no l11uni cípi o de Caj aze iras, neste Estaelo.
+**Art. 1°** Fica reconhecida de Utilidade Pública Estadual a Fundação Luiz Antônio Bezerra - FLAB, localizada no município de Cajazeiras, neste Estado.
 
-AI·L 2° I:::sla Lei entra em vigo r na data de sua pub licaçào.
+**Art. 2°** Esta Lei entra em vigor na data de sua publicação.
 
-PALr\C10 DO GOVERNO DO ESTADO DA PARAíBA, em João Pessoa,1:"I ele novr.ml1rn ele 2008: 120" da Proc lamaçào da República.
+PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 13 de novembro de 2008; 120° da Proclamação da República.
 
-Governado r
+Ocu
+
+-CÁSSIO CUNHA LIMA Governador

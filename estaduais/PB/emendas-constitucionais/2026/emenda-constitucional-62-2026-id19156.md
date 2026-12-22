@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Emenda Constitucional nº 62, de 15 de setembro de 2026
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 DO ESTADO DA PARAÍBA
 
 CASA DE EPITÁCIO PESSOA GABINETE DA PRESIDÊNCIA

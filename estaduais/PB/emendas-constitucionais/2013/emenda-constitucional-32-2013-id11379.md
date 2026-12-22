@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Emenda Constitucional nº 32, de 25 de setembro de 2013
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 -- - '1 • '-' r
 
 -.. , ·\_ ESTADO DA PARAÍBA , -;~i: lüBLEIA LEGISLATIVA "Casa de Epitácio Pessoa--

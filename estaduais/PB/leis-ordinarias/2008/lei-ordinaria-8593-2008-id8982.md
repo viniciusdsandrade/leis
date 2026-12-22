@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.593, de 30 de junho de 2008
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 Certif icc, para os t18v tuo~ fL ~~. ~P •.: :..;,\;;.
 
 \* LEI fot public::~da no DCt:., nesta Data \_Q ~ ~ ~C6~ c f±::u:;:t5~ra

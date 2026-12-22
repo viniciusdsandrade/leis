@@ -13,18 +13,36 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 9.918, de 21 de novembro de 2012
 
-c LE:; j5j :i Ç~O I!:J :; ;.: .::'." .: .; '.;, . ' :t '! .;'. !
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-ESTADO DA PARAíBA
+Cantica, para os devidos fins. poe esta 1 2: i:boblicade mo 000 22 1 : 11- 12 era lúcia ser c Legislação 000 20 1:0%
 
-LEI N° 9 .9Hl , DE 21 DE NOVr.:MDRO DE 2012 AUTOlHA: DEPUTADO FlUo:1 ANi\STACIO
+ESTADO DA PARAÍBA
 
-J<cconilece de Utilidade Pública :1 Assu daç50 Mulher Centro oa Vida - MeV. locali7.ada nn 1'vlunil'Ípio de S anta , Rita. ncs te Estado.
+LEI N° , DE 21 DE NOVEMBRO DE 2012
 
-o GOVERNADOI{ DO ESTADO DA I'ARAíRA: "aço snber que o Poder Leg isl:lti\'o d ecreta c ell sanciono a seguinte Lei:
+AUTORIA: DEPUTADO FREI ANASTÁCIO
 
-A r!. I" Fica I"t~C()l1 h cc i cla de Utilid ack Pública a Assoc iação /vlulher Ccntro ela Viela - tvlC\I, l oca li z~lda n(1 /vluni cír io ele Santa Rit a, ncs te Estaelo.
+Reconhece de Utilidade Pública a Associação Mulher Centro da Vida - MCV. localizada no Município de Santa, Rita. neste Estado.
 
-Are 2° Esta Lei entra em vigor n:l data de sua publicação.
+O GOVERNADOR DO ESTADO DA PARAÍBA:
 
-PALÁCIO no GOVlmNO DO ESTADO DA PARAíllA, em JAO"OPessoa, 21 de fl o vembro , oe 20\2; 124" da Proclamação ela r ep t blica . ' 1\ (\ ...- . U~~ ~ /,'~-../ RICARDO VIEIRA COUTI i'\' 11 O Governaoo!'
+Faço saber que o Poder Legislativo decreta e eu
+
+sanciono a seguinte Lei:
+
+**Art. 1º** Fica reconhecida de Utilidade Pública a
+
+Associação Mulher Centro da Vida - MCV, localizada no Município de Santa Rita, neste Estado.
+
+**Art. 2°** Esta Lei entra em vigor na data de sua
+
+publicação.
+
+PALÁCIO DO GOVERNO DO ESTADO DA
+
+PARAÍBA, em João Pessoa, 21 de novembro • de 2012; 124° da Proclamação da Republica.
+
+teau RICARDO VITIRA COUTINTIO
+
+Governador

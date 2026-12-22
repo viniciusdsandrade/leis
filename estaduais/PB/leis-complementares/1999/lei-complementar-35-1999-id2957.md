@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 35, de 19 de outubro de 1999
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 Rep~blicado D·ác;o O!i< 1al Di:.STA iJA TA Em, ~J./~ ;.flfJ. GABI~<, í e CIVIL UO C,ü!JAUO·
 
 LEI COMPLEMENTAR NQ 35 DE \*

@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.941, de 29 de outubro de 2009
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 LEI N° B. 941 ,DE 29 DE OUTUBRO DE 2009 AUTORIA: DEPUTADO JOÃO GONÇALVES
 
 Concede Título de Cidadão Paraibano ao Dr. Lídio Toledo de Araújo.

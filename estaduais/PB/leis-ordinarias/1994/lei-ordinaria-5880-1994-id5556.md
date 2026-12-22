@@ -13,22 +13,26 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.880, de 22 de abril de 1994
 
-- GOVERN O DA PARAÍB A
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI N. 0 s.880 , de 22 de abril de 19 94
+LEI N.° 5.880 , de 22 de abril de 1994
 
 DENOMINA DE RAIMUNDO ASFORA O CENTRO DE CONVENÇÕES DE CAMPINA GRANDE.
 
-O GOVEI{NADOR DO ESTADO DA PARAÍB A: Faço saber que o Poder Legislativo decreta e eu sanc10no a seguinte Lri:
+O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-Art. lO - Fica denomina do de RAIMUNDO ASFORA o Centro de Convenç ões an~xo ao Hotel Turístic o de Campina Grande, que está sendo construí do pelo Estado, na referida cidade.
+**Art. 1º** - Fica denominado de RAIMUNDO ASFORA O Centro de Convenções anexo ao Hotel Turístico de Campina Grande, que está sendo construído pelo Estado, na referida cidade.
 
-**Art. 20** - Esta Lei entra em vigor na data de sua publicaç ão, revogada s as disposiç ões em contrár io.
+**Art. 2º** - Esta Lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
 
-PALÃCIO DO GOVERNO DO ESTADO DA PARA!BA , em João Pessoa, 22 de abril de 1994; 1060 da Proclama ção da Repúbli ca.
+PALÁCIO DO GOVERNO DO ESTADO DA PARAIBA, em João Pessoa, 22 de abril de 1994; 106º da Proclamação da República.
 
-'2.:c- C!CERO DE
+Gie
 
-CAE/vls
+GOVERNADI
 
-rn K' .1 \D O NO D. OF ICTAL · · -~ n ·.·1· r o' f !~ cr~t .. , ,.. . '·. ~DO'l
+CAE/v1s ERICADO NO D. OFICIAL.
+
+1: ? 23 04 : 1894
+
+1EADOR Vera dúcia

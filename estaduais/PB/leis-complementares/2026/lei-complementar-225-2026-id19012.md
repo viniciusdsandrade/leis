@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 225, de 26 de junho de 2026
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 Gertiíito, para os dçvídos fins, que este
 
 LEI COMPLEMENTAR torçfcf 00E ^Nesta natg^ / Q'f f (S&]a. 0UjCçac\ Gerência Executiva de Registro de Atos Legislação da Casa Civil cio Govgjjnadoi ESTADO DA PARAÍBA fePUBÜCÀÇAC

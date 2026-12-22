@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 9.155, de 10 de junho de 2010
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 l ;:--m:-o. Il . !. . ,
 
 LEI N° 9.155 , DE 10 DE JUNHO DE 2010 AUTORIA: DEPUTADO ./0.'\0 GONÇALVES

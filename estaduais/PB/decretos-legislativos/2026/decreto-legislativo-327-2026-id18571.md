@@ -13,6 +13,8 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 327, de 10 de março de 2026
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 Certifico, para os devidos fins, que este DOCUMENTO foi publicado no DOE,
 
 Gerência Executiva de Registro (k Atos s ESTADO DA PARAÍBA ASSEMBLÉIA LEGISLATIVA "Gabinete da Presidência"

@@ -13,26 +13,34 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.623, de 30 de julho de 2008
 
-PUbl!\_E, 'd Certifico, para os devI os
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI foi fins Que eslu , neste Data
+Certifico, para os devidos fins, que esta
 
-M4~~áti-~.,~--:":,- . E.ecutiva de Registro de Atos" Gp.rêncl8 C' 'I do Governador ESTADO DA PARAIBA LODlSlaç:lo da Casa \\li Ali!lEMBLt\A LEG\!\I.ATIV1\ "e... d. " II"iclo p••• oa"
+LEI foi publicada no DOE, nesta Data 31/ 0712008 Vera Lucia Sá Gerência Executiva de Registro de Atos e
 
-LE1N°8 .623 .DE 30t>EJULHO DE 1008
+ESTADO DA PARAIBA Legislação da Casa Civil do Governader
 
-Altera dispoMÍtlvlI dll Lei n 8.236, de J 1 de D
+ASSEMBLÉIA LEGISLATIVA
 
-maio de 2007, que dl.plle . obre a dispenla ou redução de juró~ li multai mediant\: parcelamento de débito. n.eal. relllclonado. ('om o lCM e o ICMS, e dó outrlll providêndaa.
+"Casa de Epitácio Pessoa"
 
-o PRESIDENTE DA ASSEMBLÉIA LEGISLATIVA DO ESTADO DA PARAiBA; Faço saber que o Governador do Estado da Paralba adotou a Medida Provis6ria n° 107 de 21 de julho de 2008; que a Assembléia Legislativa aprovou, e eu, Arthur Cunha Lima, Prelldente dll Meia da Alsembléla L.&:lslatlvl, para os eflliwa do disposto no art. 63, § )0 e IIrt. 62, § 7° dll Congtituiçllo Estadual, com a redação dada pela Emenda Constitucional nO 0611994, combinado com o § 2° do art. 6° dI' Retioluç1lo na 98212005. PROMULGO, li seguinte Lei:
+LEI N°8.623 , DE 30 DE JULHO DE 2008
 
-Art. 1u O & 1° do IIrl. )0 da Lei nO 8,236, de 31 de maio de 2007, passa a vigorar com a seguinte red aç!i():
+Altera disponitivo da Lei n° 8.236, de 31 de maio de 2007, que diapõe sobre a dispensa ou redução de juros e multas mediante parcelamento de débitos fiscais relacionados com ICM e o ICMS, e dá outras providências.
 
-"\* 1U O ingresso no programa dnr-stl-â por opção do contribuinte, a ser formalizada até o dia 30 de setembro de 2008, e homologada pelo Pisco no momento do pagamento da parcl.:la única ou 'da primeira parcela,",
+DO ESTADO DA PRAIBANTE DA ASSEMBLÉIA LEGISLATIVA
 
-Art, 1" Esta Lei entra em vigor na data de sua publicação, produzindo efeitos li partir de 10 de abril de 2008,
+Faço saber que o Governador do Estado da Paraíba adotou a Medida Provisória n° 107 de 21 de julho de 2008; que a Assembléia Legislativa aprovou, e eu, Arthur Cunha Lima, Presidente da Mesa da Assembléia Legislativa, para os efeitos do disposto no art. 63, $ 3º e art. 62, § 7° da Constituição Estadual, com a redação dada pela Emenda Constitucional n° 06/1994, combinado com o § 2º do art. 6° da Resolução n° 982/2005, PROMULGO, a seguinte Lei:
 
-Paço da Assembleia Legislativa do Estado da Paraibp, "Casa de Epitácio Pessoa", João peS8~]0 dJ'lIlhO de 2008.
+**Art. 1º** O $ 1° do art. 3º da Lei n° 8.236, de 31 de maio de 2007, passa a vigorar com a seguinte redação:
 
-t~. f AR HUR ; UNHA IMA -- Prciddentl!
+"§ 1" O ingresso no programa dar-se-á por opção do contribuinte, a mer forte da parcela única ou da preta tembro primeira parcela.".
+
+**Art. 2°** Esta Lei entra em vigor na data de sua publicação, produzindo efeitos a partir de 1° de abril de 2008.
+
+Paço da Assembléia Legislativa do Estado da Paraíba, "Casa de Epitácio Pessoa", João PessoR, 30 de julho de 2008.
+
+ARTHUR CUNHA LIMA
+
+Presidente

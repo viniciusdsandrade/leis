@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 202, de 20 de setembro de 2024
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 oentíico, para OS ueviuus nus que caie
 
 LEI COMPLEMENTAR foi publicada nc E, Nesta O a ta J M JJ&jMÉ/t

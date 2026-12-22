@@ -13,54 +13,60 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.744, de 09 de junho de 1993
 
-- GOVERNO DA PARAÍBA
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI N. 0 s. 744 , de 09 de junho <le 19 93
+LEI N.° 5.744 , de 09 de junho de 19 93
 
-Dispõe sobre a remuneraç ão dos integrantes do Grupo Ocupacion al Apoio Judiciário - GAJ-1700, e dá outras providênc ias.
+Dispõe sobre a remuneração dos integrantes do Grupo Ocupacional Apoio Judiciário - GAJ-1700, e dá outras providências.
 
-O GOVERNA DOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
+O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 10** - O valor do venciment o das categoria s fug cionais que integram o Grupo Ocupacion al Apoio Judiciário , código GAJ-1700, é o constante do Anexo Onico, tabelas 1 e 2, a esta Lei.
+**Art. 1º** - O valor do vencimento das categorias fun cionais que integram o Grupo Ocupacional Apoio Judiciário, código GAJ-1700, é o constante do Anexo Único, tabelas 1 e 2, a esta Lei.
 
-**Art. 20** - Além do venciment o serão conferida s aos integrante s do Grupo Ocupacion al Apoio Judiciário as seguintes gratificaç ões:
+**Art. 2º** - Além do vencimento serão conferidas aos integrantes do Grupo Ocupacional Apoio Judiciário as seguintes gratificações:
 
-I - Gratificaç ão de Risco de Vida - 100%
+I - Gratificação de Risco de Vida - 1008
 
-II - Gratificaç ão de Dedicação Exclusiva - 100%
+II - Gratificação de Dedicação Exclusiva - 100%
 
-Parágrafo Onico - Não farão jus às gratificaç ões de que trata este artigo os funcionár ios cedidos a outros órgãos, ainda que com Õnus para a repartição de origem, ou afastados de suas funções, salvo se estiverem em missão de estudo, assim compreendida como de efetivo exercício .
+Parágrafo Único - Não farão jus às gratificações de que trata este artigo os funcionários cedidos a outros órgãos, ainda que com ônus para a repartição de origem, ou afastados de suas funções, salvo se estiverem em missão de estudo, assim compreendida como de efetivo exercício.
 
-**Art. 30** - O adicional por tempo de serviço devido aos integrante s do Grupo Ocupacion al Apoio Judiciário será pago à razão de 1% (hum por cento) para cada ano de serviço público, incidente sobre o venciment o do cargo ocupado p funcionár io.
+**Art. 3º** - O adicional por tempo de serviço devido aos integrantes do Grupo Ocupacional Apoio Judiciário será pago à razão de 18 (hum por cento) para cada ano de serviço público, incidente sobre o vencimento do cargo ocupado peto funcionário.
 
-CAE/nvs
+CAE/nvs PANETAL
 
-,,.,.,, . q·-·~ \_ ...>«\_• - ..... ~ . - ' '
-
-,~.. . -- .
-
-E::.1/\_A \_\_ j \_\_ ç?\_f[\_j 191-:? . .~rayz Civ'lL DO GOVERNADO&
+110 / 06/1922 ABINETE CIVIL DO GOVERNADOR
 
 -02-
 
-Art. 4Q - Esta Lei entra em vigor na data de sua publica ção.
+**Art. 4º** - Esta Lei entra em vigor na data de sua publicação.
 
-Art. SQ - Revoga m-se as dispos ições em contrá rio.
+|  | Art. 58 - Revogam-se as disposições | ent |
+|---|---|---|
+| contrário. |  |  |
+|  | PALÁCIO DO GOVERNO DO ESTADO DA PARAIBA, |  |
+| em João Pessoa, 09 de junho | de 1993; 1058 da | Proclamação |
 
-PALÃCIO DO GOVERNO DO ESTADO DA PARAÍB A, em João Pessoa , 09 de junho de 1993; lOSQ da Proclam ação da Repúbl ica.
+da República.
 
-f2..\_-..e.- C!CERO LUCENA GOVERNADOR EM
+CICERO LUCENA FALHO GOVERNADOR EM EXÉRCÍCIC
 
 -03-
 
-ANEXO ÚNICO TABELA 1 GRUPO OCUPACIONAL: APOIO JUDICIÃRIO CÕDIGO: GAJ-1700
+ANEXO ÚNICO TABELA 1 GRUPO OCUPACIONAL: APOIO JUDICIÁRIO CÓDIGO: GAJ-1700
 
-CATEGORIA FUNCIONAL CLASSE VENCIMENTO
+| CATEGORIA FUNCIONAL | CLASSE | VENCIMENTO |
+|---|---|---|
+|  | A | 1.500.000 |
+| AGENTE SEGURANÇA PENITENCIÁRIO | B | 1.650.000 |
 
-A 1. 500. 000 AGENTE SEGURANÇA PENITENCIÃRIO B 1. 650. 000 c 1. 815. 000
+C 1.815.000
 
-ANEXO ÚNICO TABELA 2 GRUPO OCUPACIONAL: APOIO JUDICIÃRIO CÕDIGO: GAJ-1700
+ANEXO ÚNICO TABELA 2 GRUPO OCUPACIONAL: APOIO JUDICIARIO CÓDIGO: GAJ-1700
 
-CATEGORIA FUNCIONAL CLASSE VENCIMENTO
+| CATEGORIA FUNCIONAL | CLASSE | VENCIMENTO |
+|---|---|---|
+|  | A | 3.000.000 |
+| TÉCNICO PENITENCIÁRIO | B | 3.300.000 |
 
-A 3.000.000 TtCNICO PENITENCIÃRIO B 3.300.000 c 3.630.000
+C 3.630.000

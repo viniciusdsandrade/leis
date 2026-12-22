@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 9.825, de 06 de julho de 2012
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 Certifico, pa;a os de vidos fins. q!l í' ",'3 LEJ fo i Plib Hc 8d a r~ (i t) C.: E No"", l) "(.l , j2X. L .. 9 'f .! J-oI ~ G·-1L8.n Q\ ..~:0...:;";:; L':~'~;:~~~i~: ~I';:I:;~ ::~ ~ ~'. ~.::r,.;.:i >.:,'::~;' .~',.'~~;:!~;~;:' -'
 
 LEI N" 9.825 . DE 06 DE JULHO DE 2012 AUTORIA: DEPUTADO VITURIANO DE ABREU

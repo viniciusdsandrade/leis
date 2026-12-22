@@ -13,24 +13,26 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.795, de 22 de setembro de 1993
 
-ll GOVERNO DA PARAÍ BA
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI N.º 5.795 ' de 22 de setemb ro de 1993
+LEI N.° 5.795 , de 22 de setembro de 1993
 
-Reconh ece de Utilida de Públic a a Fundaç ão "Marth a Ribeiro Coutin ho" e dá outras provid ências .
+Reconhece de Utilidade Pública Fundação "Martha Ribeiro Coutinho" e dá outras providências.
 
-O GOVEI~NADOR DO ESTAD O DA PARAÍ BA: Faço saber que o Poder Legislativo decreta e eu sancion o a seguinte Lei:
+O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-Art. lQ - Fica reconh ecida de utilida de públic a a Fundaç ão "Marth a Ribeiro Coutin ho", com sede e foro no municí pio de Gurinhé m, neste Estado .
+**Art. 1º** - Fica reconhecida de utilidade pública a Fundação "Martha Ribeiro Coutinho", com sede e foro no município de Gurinhém, neste Estado.
 
-Art. 2Q - Esta Lei entra em vigor na data de sua publica ção.
+**Art. 2º** - Esta Lei entra em vigor na data de sua publicação.
 
-Art. 3Q - Revoga m-se as dispos ições em contrá rio.
+**Art. 3º** - Revogam-se as disposições em contrário.
 
-PALÂCIO DO GOVERNO DO ESTADO DA PARA!BA, em João Pessoa , 22 de setemb ro de 1993; 105Q da Proclam ação da Repúbl ica.
+PALÁCIO DO GOVERNO DO ESTADO DA PARAIBA, em João Pessoa, 22 de setembro de 1993; 1058 da Proclamação da República.
 
-Carlos Marque s Dunga Secret ário da Justiç a, Cidada nia e Meio Ambien te
+GOVERNADOR
 
-CAE/vl s
+Carlos Marques Dunga Secretário da Justiça, Cidadania e Meio Ambiente
 
-D. OFK:JAJ llÇ"r ·'~ • •· ."> :-.;o ,. DAT A
+CAE/v1s MATRITO NO D. OFICIAI
+
+•.\*. DATA Era 25. 09 \_/ 1993 LINETE CIVIL DO GOVEREI ADINETE CIVIL DO GOVERNOOR

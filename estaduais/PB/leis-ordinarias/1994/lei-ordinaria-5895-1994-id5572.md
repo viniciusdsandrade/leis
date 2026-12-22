@@ -13,36 +13,48 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.895, de 29 de abril de 1994
 
-li GOVF.rmO DA P/\Ri\18A
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI 1\.0 5.895 ,de 29 de abril d e 199 4
+LEI N.º 5.895 , de 29 de abril de 1994
 
-CRIA O MUNICíPIO DE ASSUNÇÃO E DÁ OUTRAS PROV IDÊNCIAS.
+CRIA O MUNICÍPIO DE ASSUNÇÃO E DÁ OUTRAS PROVIDÊNCIAS.
 
-o GOVm:-<ADOR DO ESTADO DA PAr<A1BA: Joaço sabr.r qu e o Poder Legi slCltivn decre ta e cu sanciono a spguin te Lei:
+O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e cu
 
-Art . l' o r~uni c1p i o Fl.ca c ri ado de Assunção desmembrado do Muni~ípio de Taperoá e Juazeirinho tendo por sede o povoado de igual nome,elevado a categoria de ci dade.
+sanciono a seguinte Lei:
 
-Parágrafo Único - Os limites do Munic1pio de Assunç~o sao os seguintes :
+**Art. 1º** - Fica criado o Município de
 
-I - Ao Nor te : começa no mar~o de triangul ação do IBGE , da Chapa es tampa d a VT SAMAMBAIA - 1984 , na Serra do Frade, segue pela cumeada desta serra at~ o seu pico nordeste , dai por uma linha r eta , vai á foz do Riacho do Junco no Riacho Catol~ e sobe por este até o seu cruzamento com a Ro d o via BR-230
+Assunção desmembrado do Município de Taperoá e Juazeirinho tendo por sede o povoado de igual nome, elevado à categoria de cidade.
 
-TI - Ao Leste : começa no c ru zame n to do Riacho Cato l é com a Rodovia BR - 230, segue por esta Rodovia at~ o seu cruz amento com o Riacho Ser l dozinho , desc e por este riacho at~ sua foz no Riacho Catolé, desce pelo Riacho Cato l é até a ponta da Barra na Rodovia BR - 238 ; dai desce pelo mesmo curso d'água , a partir dai com o n ome de Riacho Mucui t u. a t ~ seu cruzamento com a estrada Poço do Cav alo - ent ronc amento PB - 238 (via Riacho do Juá ) ,
+Parágrafo Único - Os limites do Município de
 
-111 - Ao Sul: começa no c ruz amen to do Riacho Mucuitu com a estrada Poço do Caval o - Entroncamento PB - 238 (via Riacho do Juá) ,
+Assunção são os seguintes:
 
-f
+- Ao Norte : começa no marco de triangulação do IBGE, da Chapa estampada VT SAMAMBAIA - 1984, na Serra do Frade, segue pela cumeada desta serra até o seu pico nordeste, daí por uma linha reta, vai à foz do Riacho do Junco no Riacho Catolé e sobe por este até o seu cruzamento com a Rodovia BR-230 .
 
-segue por esta estrada at6 sua jncid~ncia na Rodovia PU - 238 . segue por uma .I inha reta ~ nascente do Riacho dos Perros e desce por este riacho até a foz do Riacho do Ol ho d ' água .
+II - Ao Leste :começa no cruzamento do Riacho Catolé com a Rodovia BR-230, segue por esta Rodovia até o seu cruzamento com o Riacho Seridozinho, desce por este riacho até sua foz no Riacho Catolé, desce pelo Riacho Catolé até a ponta da Barra na Rodovia BR- 238; daí desce pelo mesmo curso d'água, a partir daí com o nome de Riacho Mucuitu, até seu cruzamento com a estrada Poço do Cavalo - entroncamento PB-238 (via Riacho do Juá).
 
-IV - A Oes te : começa na foz do Riacho OJho d ' ~gua no Ri acho cios Ferros, por uma linha reta vai ao ~ent r o da Lagoa da Ca r ai beira ; por outra linha ret a vai ao ma rco de refer~ncia d0 nível do IBGE n' 397 - N as margens da Rodovia PB - 228 , deste marco segue ainda em linha reta á nascente do Riacho da Canoa , por out ra li n ha re ta vai á foz do Riacho Muquim no Riac ho da Cachoeira, sobe pelo Riacho da Cachoeira até a sua nas ce n te na serra do Frade e por outra Ilnh, reta vai ao marco de triangulação do IBGE , de chapa estampada VT SAMAMBAIA - 1984 .
+III - Ao Sul : começa no cruzamento do Riacho Mucuitu com a estrada Poço do Cavalo - Entroncamento PB-238 (via Riacho do Juá), 05 05 :q4 Vileia segue por esta estrada até sua incidência na Rodovia PB-238 • segue por uma linha reta à nascente do Riacho dos Ferros e desce por este riacho até a foz do Riacho do Olho d'água.
 
-Art . 2' - O Munic[pio de Assunção fic a in tegrado a Comarca de Tapero~.
+IV - A Oeste : começa na foz do Riacho Olho d'água no R1 acho dos Ferros, por uma linha reta vai ao centro da Lagoa da Carai beira; por outra linha reta vai ao marco de referência de nível do IBGE n° 397-N às margens da Rodovia PB-228, deste marco segue ainda em linha reta à nascente do Riacho da Canoa, por outra linha reta vai à foz do Riacho Muquém no Riacho da Cachoeira, sobe pelo Riacho da Cachoeira até a sua nascente na serra do Frade e por outra linh: reta vai ao marco de triangulação do IBGE, de chapa estampada VT SAMAMBAIA - 1984.
 
-Art . 3' - A in stalação do Munic{pio dar - se - á em 1º de Janeiro , com a posse do Prefeito,Vice -P refelto e Vereadores . eleitos em pleito direto e simu lt âneo com os demais munir.lpios do Pais .
+**Art. 2º** - O Município de Assunção fica integrado
 
-Art . 4' - Esta Lei entra em vigor na data de sua publ i caçiio.
+à Comarca de Taperoá.
 
-Art . 5 2 - Revogam-se as dispo siç~es em contr~rjo PALÁCIO DO GOVERNO DO ESTADO DA PARAIBA, em J oão Pessoa , em 29 de abril de 1 994 ; 106 , da proclamaçiio da Repúb l i ca .
+**Art. 3º** - A instalação do Município dar-se-á
 
-L~ CíCERO DE
+| 19 de Janeiro, com | a posse | do Prefeito, Vice-Prefeito e |
+|---|---|---|
+| Vereadores, eleitos em pleito direto e simultâneo com |  | demais |
+
+municípios do País.
+
+**Art. 4º** - Esta Lei entra em vigor na data de
+
+sua publicação.
+
+Art. 5s - Revogam-se disposições em contrário PALÁCIO DO GOVERNO DO ESTADO DA PARAIBA, em Pessoa, em 29 de de 1994; 1069 da Proclamação da República.
+
+CICERO DE LUCENA GOVERNADOR

@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.183, de 08 de março de 2007
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 C8rtlftco, para OS deVi(IOS fins,'-,...... -
 
 LEI foi publlcada no OOE, nesta Data

@@ -13,24 +13,24 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.635, de 14 de agosto de 1992
 
-- GOVERN O DA PARAÍB A
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI N. 0 5.635 . de 14 de agosto de 19 9.2
+LEI N.° 5.635 . de 14 de agosto de 19 92
 
-Reconhe ce de Utilidad e Pública e dá outras providê ncias.
+Reconhece de Utilidade Pública e dá outras providências.
 
-O GOVEHN ADOR DO ESTADO DA PAHA1B A: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
+O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-Art. lQ - Fica reconhe cida de utilidad e pública a Associaç ão dos Inativos e Pension istas da Univers idade Federal da Paraíba , com sede e foro na cidade de João Pessoa, neste Estado.
+**Art. 1º** - Fica reconhecida de utilidade pública a Associação dos Inativos e Pensionistas da Universidade Federal da Paraíba, com sede e foro na cidade de João Pessoa, neste Estado.
 
-Art. 2Q - Esta Lei entra em vigor na data de sua publicaç ão.
+**Art. 2º** - Esta Lei entra em vigor na data de sua publicação.
 
-Art. JQ - Revogam -se as disposiç ões em contrár io.
+**Art. 3º** - Revogam-se as disposições em contrário.
 
-PALÃCIO DO GOVERNO DO ESTADO DA PARA!BA, em João Pessoa, 14 de agosto de 1992; 104Q da Proclama ção da Repúbli - ca.
+PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 14 de agosto de 1992; 1048 da Proclamação da República.
 
-Inaldo Rocha Leitão Secretá rio da Justiça, Cidadan ia e Meio Ambient e
+Inaldo Rocha Leitão Secretário da Justiça, Cidadania e Meio Ambiente
 
-CAE/nvs
+CAE/nvs BELICADO NO D. OFICIAL
 
--.icAD0 NO D. OFICIAL DESTA DATA .. •t5J t}f / 19
+DESTA DATA ea L51\_ 08/19-92 SINETE CIVIL DO GOVERNADOR

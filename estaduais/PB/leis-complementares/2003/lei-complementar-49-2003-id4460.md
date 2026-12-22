@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 49, de 29 de abril de 2003
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 PUBLICADO DIÁRIO OFICIA!. NESTA D?A
 
 • ESTADO DA PARAÍBA tm, 30 / 4 1()3 GABINETE CNIL DO GOVERNADOR

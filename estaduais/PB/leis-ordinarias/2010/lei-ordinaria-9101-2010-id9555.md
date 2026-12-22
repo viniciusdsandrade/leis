@@ -13,22 +13,24 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 9.101, de 07 de maio de 2010
 
-\*
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI Nº 9 .101 , DE 07 • DE AUTORIA: DEPUTADO RODRIGO SOARES MAIO DE2010
+LEI N° 9.101 , DE 07 DE MAIO DE 2010
 
-Reconhece de Utilidade Pública a Associação Guajiru: Ciência - Educação - Meio Ambiente, localizado no Bairro de lntermares, no Município de Cabedelo, neste Estado.
+AUTORIA: DEPUTADO RODRIGO SOARES
 
-,
+Reconhece de Utilidade Pública a Associação Guajiru: Ciência - Educação - Meio Ambiente, localizado no Bairro de Intermares, no Município de Cabedelo, neste Estado.
 
-O GOVERNADOR DO ESTADO DA PARAIBA:
+O GOVERNADOR DO ESTADO DA PARAÍBA:
 
 Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
 **Art. 1º** Fica reconhecida de Utilidade Pública a Associação Guajiru: Ciência - Educação - Meio Ambiente, localizado no Bairro de Intermares, no Município de Cabedelo, neste Estado.
 
-**Art. 2º** Esta Lei entra em vigor na data de sua publicação. , , PALACIO DO GOVERNO DO ESTADO DA PARAIBA, em João Pessoa, 07 de maio , de 2010; 122º da Procl -o da República.
+**Art. 2°** Esta Lei entra em vigor na data de sua publicação.
 
-JOS{k\_G Gov rnador
+PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 07 de maio , de 2010; 122° da Proclamação da República.
 
-Certifico, pa ra os devidos fim: , i.: ·-"~' .~s t<-. LEl foi publicada no DOE, nr::·sta Dc.=trn \_J)\_,.i/rf2..5,\_,(.~ r -1L.~~..M..Ql...~.sa....'"..."'~~- Gcrênc:o Execut:va ds Registr0 do:: Aln~: E l co1slaç80 rJ;;i Cê.Isa Civil d<; ç,,)11r:'1T1<3i1:.Y
+Governador Certifico, para os devidos fins, que 2s1s Let foi publicada no DOE, nesta Date 0912512010
+
+Ha duco 5 Gerência Executiva de Registro de Atrs e Legislação de Casa Civil do Governador

@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.170, de 28 de agosto de 1989
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 ... ~J; GOVÊRNO DA PARAÍBA
 
 LEI N.º 5.170 , de 28 de agosto de 19 89

@@ -13,22 +13,26 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.988, de 06 de dezembro de 1994
 
-II GOVERNO DA PARA1BA
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI N.º s. 988 , de 06 de dezembro de 19 94
+LEI N.° 5.988 , de 06 de dezembro de 19 94
 
-Denomina de Dr. !SAIAS SILVA, o Hemo centro da Paraíba, localizado em João Pessoa - PB e dá outras providências.
+Denomina de Dr. ISAIAS SILVA, o Hemo centro da Paraíba, localizado em João Pessoa - PB e dá outras providências.
 
-O GOVERNA DOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanc10no a seguinte Lei:
+O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 10** - Fica denominad o de Dr. !SAIAS SILVA, o Hemocentr o da Paraíba, localizado na cidade de João Pessoa - PB.
+**Art. 1º** - Fica denominado de Dr. ISAIAS SILVA, Hemocentro da Paraíba, localizado na cidade de João pessoa - PB.
 
-**Art. 20** - Esta Lei entra em vigor na data de sua publicaçã o.
+**Art. 2º** - Esta Lei entra em vigor na data de sua
 
-Art. Jo - Revogam-s e as disposiçõ es em contrário .
+publicação.
 
-PALÃCIO DO GOVERNO DO ESTADO DA PARA!BA, em João Pessoa,06 de dezembro de 1994; 1060 da Proclamaç ão da República.
+**Art. 3º** - Revogam-se as disposições em contrário.
 
-.J2--- c!CERO DE GOVERNADO
+PALACIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 06 de dezembro de 1994; 1068 da Proclamação da República.
 
-CAE/nvs
+CICERO DE LUCENA/
+
+CAE/nvs ARLICADO NO D. OFICIAL
+
+DESTA DATA 101112/19 JANETE CIVIL DO GOVERNAD "hereas.

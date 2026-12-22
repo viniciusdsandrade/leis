@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 9.774, de 08 de junho de 2012
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 LEI N° 9.774 ,DE 08 DE JUNHO DE 2012 AUTORIA: DEPUTADO DOUTOR ANÍBAL
 
 Dispõe sobre a disponibilização de informação através da internet, aos proprietários de veícnlos apreendidos e removidos para os pátios de todo o Estado da Paraíba e dá ontras providências.

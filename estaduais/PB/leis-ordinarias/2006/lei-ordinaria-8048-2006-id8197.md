@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.048, de 05 de julho de 2006
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 PUBLlCADO NO OIARIO OFICIAL NESTA DATA '11- ESTADO DA PARAÍBA EM: .5... .\_..1 ...:1. .. ../2 Ca;'a Civil do Governa dor
 
 LEI N° 8.048 ,DE 05 DE JULHO DE 2006

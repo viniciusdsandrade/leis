@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.847, de 25 de junho de 2009
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 Certifico. para os devidos fins. que esta '-El :· ,.'. . · : ·~ foi publicada no ,ll>\ • DOE. nesta Data ') 6 I c: (; I C' q '·~~~ ·. . :jl~ :\_. i\~·kt .:1 ·:·~~ C"ádJ l) 4-~ ·~ , q -u l \
 
 ':';erêncía Executiva de Reg1stro de Atos e I E=~n i~ l~r.ão da Casa Civil no Govemador

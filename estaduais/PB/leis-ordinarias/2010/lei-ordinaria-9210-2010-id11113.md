@@ -13,26 +13,36 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 9.210, de 23 de agosto de 2010
 
-Certifi~o, pma os devidos fin s, que esta
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI foi p ubli cada no DOI::,
+Certifico, para os devidos fins, que esta
 
-N.S O ..' ' ~ '1"\"6 , 10 . ' " ''''y ,; ",O. ..... . ~ '. <,'- \_" ....&.19 ,\_... \_.\_~'2I. \_ ·· Gl!:r l! O.'.:I!l E :.,: ~cu ;i "':l d~ Il.egj ~ ;tw d ~ I ..... W ~ \l l. egt:- I:'l.Ç 50 da CiltoJ Civil do Governad or
+LEI foi publicada no DOE,
 
-LEI N" 9.210 , DE 23 DE AGOSTO DE 2010 AUTORIA: DEPUTADO BRANCO MENDES
+Nesta D 24/ 08:10
 
-Dispi'>c sobre 11 obrigatoriedade de instulução de map as túteis c informações em Braille, nos locais eIU que especifica.
+Gerencia Executiva de Registro de Alos 0" Legiclação da Casa Civil do Governador
 
-O GOVERNADOR DO ESTADO DA PARAíllA:
+LEI N° 9.210 ,DE 23 DE AGOSTO DE 2010
 
-Faço saber que o Poder Legislativo decreta e eu sanciono u seguinte Lei :
+AUTORIA: DEPUTADO BRANCO MENDES
 
-**Art. 1°** Fica estabelecida a obrigatoriedade de instalação de mapas táteis e informações em Braille sobre a localização de lojas c escritó rios em locuis de grande circulação de pessoas, como shopping ccnters, centros comerciais, prédios públicos e a localização de atendimento em hospitais e estabelecimentos de saúde do Estado da Parafba.
+Dispõe sobre a obrigatoriedade de instalação de mapas tateis e informações em Braille, nos locais em que especifica
 
-Art. 2" O descumprimento do disposto nes ta lei suj eitará ao infrator as sançõcs que serão cstabelecidas pelo Poder Executivo no ato de sua regulamentação.
+O GOVERNADOR DO ESTADO DA PARAÍBA:
 
-Ar!. 3" Esta Lei entra em vigor na data de ~ua publicação.
+Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-de 23 de • de 2010; 122" da agosto
+**Art. 1º** Fica estabelecida a obrigatoriedade de instalação de mapas táteis e informações em Braille sobre a localização de lojas e escritórios em locais de grande circulação de pessoas, como shopping centers, centros comerciais, prédios públicos e a localização de atendimento em hospitais e estabelecimentos de saúde do Estado da Paraíba.
 
-Gov rnador
+**Art. 2°** O descumprimento do disposto nesta lei sujeitará ao infrator as sanções que serão estabelecidas pelo Poder Executivo no ato de sua regulamentação.
+
+**Art. 3º** Esta Lei entra em vigor na data de sua publicação.
+
+PALACIO DO GOVERNO DO ESTADO DA PARAIBA, em João Pessoa, agost: de 2010; 122° da Proclamação dRopliblica
+
+JOSÉ TARGINO MARANHÃ
+
+Governador
+
+/

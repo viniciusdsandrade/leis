@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.776, de 12 de julho de 1993
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 LEI N.º s. 776 , de 12 de julho de !993
 
 Dispõe sobre a proibição de Educação diferenciada nas Escolas da Rede Pública Estadual de Ensino e dá outras providências.

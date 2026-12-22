@@ -13,16 +13,37 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.511, de 25 de novembro de 1991
 
-LEI Nc:>. 5 - 5.:1. .:1. d-·25 d~ ~c:>~~mb~c:> d~ .:1. 9 9 .:1. -
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Denomina Laboratório Regional de Saúde do Estado de Paraíba "Ora. Maria Dilva Carlos Diniz", o Laboratório de Saúd"' do Estado da Paraíba, instalado no M~nic.ipio de Patos,PB.
+ESTADO DA FARATEA
 
-O PRESIDENTE DA ASSEMBLÉIA LEGISLATIVA DO ESTADO DA PARAIBA Faço saber que a Assembléia Legislativa Decreta, e eu com fundamento no paràgrafo 7o., do art. 65, da Constituiç~o do Estado da Paraiba, promulgo a seguinte:
+ASSEMPESTA LEGISLATIVA
 
-L E I Art. lo. - Fica der1on1i.na~c1 de Lat1oratório RegJ.or·1al de :Saúde do Estado da Para.iba. "f)ra~ lvJ,;i1--lia r)ilva Car·lc:>s Dir1iz 11 o !atLte:t.l Labol".'atório Regional de St':\t:u:Je.~ dc.1 E!!:,"ti::\drJ da Par·a.ibc:.\~ inst:.:~lê:1qlo rto ML\nii;:Lpio de.! Pa.tos, PB.
+LEI NO. 3-511
 
-**Art. 2o.** Esta Lei ehtrarê em vigor na data dtj sua pL1bl.i,caçlllo.
+de' 25 de novembro de 1991-
 
-Gabinete da Presidlhcia ~a Assembléia Legislativa, em Jo•o Pessoa, 25 de novembro de 1991.
+Denomina Laboratório Regional de Saúde do Estado de Paraiba "Dra. Maria Dilva Carlos Diniz", o Laboratório de Saúde do Estado da Diniz" Paraíba, instalado
 
-~º"'---,
+no Município de Patos, PB.
+
+O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA DO ESTADO DA PARAIBA Faço saber que a Assembléia Legislativa Decreta, fundamento no parágrafo 70., do art. 65, da Constituição do Estado da Paraiba, promulgo a seguinte:
+
+LE I
+
+**Art. 1o.** - Fica denominado de Laboratório Regional de Saúde
+
+| Laboratório Regional de Saude | Estado | Paraiba, instalado |  |
+|---|---|---|---|
+| Município del Patos, PB. |  |  |  |
+| Art. 20. - Esta | Lei entrará em | vigor | na data de sua |
+
+publicação.
+
+**Art. 3o.** - Revogam-se as disposições em contrário.
+
+Gabinete da Presidência da Assembléia Legislativa, em João Pessoa, 25 de novembro de 1991.
+
+.... 70. ONCIAL DAT:
+
+2a 27 1!.

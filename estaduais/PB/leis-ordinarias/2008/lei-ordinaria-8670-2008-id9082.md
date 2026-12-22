@@ -13,22 +13,29 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.670, de 25 de setembro de 2008
 
-\.' nirlco. P?fé! os devido Ifilh, ", .
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-:.~ 7UnB? n~OE, na-ta Dalo
+,ertifico, para os devidos fins, 4 \* --13 =, nesta Dat:
 
-.\_-\_.~~ " "~ r(:'"':r:l" ()'qculiva d~ f<eaistro de A! oc ~ ESTADO DA PARAÍ BA \. I "): 'i;' 1 ~:·3{ . ~\:J Cas:J ~::."'!! \,::j ':':,;\/f"lrr.;1r' , .
+129/040 0000E, nesta Data -/OX
 
-LEI N° 8 . fi70 ,DE 2S SETEMBRO DE 2008
+|  |  |  |  | ESTADO DA PARAÍBA | Prência Executiva de Registro de Atos n |
+|---|---|---|---|---|---|
+|  |  |  |  |  | Leslacão de Caso Civit do Governaco |
+| LEI N° | 8.670 | , DE | 25 | DE SETEMBRO | DE 2008 |
 
-Reconhece úe Util id ade Pt"1 blica Estadua l o La r Doce Acon chego, localizado no muni cí pio de Ca mpi na G nll1de, neste Estado.
+Reconhece de Utilidade Pública Estadual o Lar Doce Aconchego, localizado no município de Campina Grande, neste Estado.
 
-O GOVERNADOR DO ESTI DO D A PARAÍBA :
+O GOVERNADOR DO ESTADO DA PARAÍBA:
 
-Faço saber que o Poder Legislati vo decreta e cu sanc iono a seguinte Lei:
+Faço saber que o Poder Legislativo decreta \_ e eu sanciono a seguinte Lei:
 
-lhe 1" I:ica rcconh ecido de Uti lidade Púb li ca Estadua l o Lar Doce Aconchego, loca li 7.ado no Illuni cíp io de Ca mpina G rande, nesl'e Estado .
+**Art. 1°** Fica reconhecido de Utilidade Pública Estadual o Lar Doce Aconchego, localizado no município de Campina Grande, neste Estado.
 
-Art. 2" Esta Lei entra em vlgm na data ele sua publ icação .
+**Art. 2º** Esta Lei entra em vigor na data de sua publicação.
 
-PALÁCIO DO GOVERNO DO ESTADO DA PARAlBA , em João Pessoa, 25 ele "'e ternhro ele 2008, 120 0 da Proclamaçiío da Repúb lica. j '//1 \ CÁS~Nk-t:~ Govern ador
+PALÁCIO DO GOVERNO DO ESTADO DA PARAIBA, em João Pessoa, 25 de de 2008, 120° da Proclamação da República.
+
+J
+
+CASSIOCUNHALIMA Governador

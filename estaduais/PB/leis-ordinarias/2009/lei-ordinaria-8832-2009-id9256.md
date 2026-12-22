@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.832, de 12 de junho de 2009
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 C ert;~;c~·. i::;:: r.~ n5 de'.·idc.:; f::;~: ~ IJP. ect~> .-. L E fnl ~l)Jl: ::::·.d·'l no OC' E r;:~.:-1.:: D<nn (t· .. ' J··~~~ . .fLI ~~~f; lO C1' ~J,,. t . ,,. ; •'· ,, -~· . : , -. r \ • . ~10 ; .. ~ • -1: .. --77~- ~r:~L c- ~' • ~ çzS ~~~ . ~~--- G ;r~:~:;· ,1 Exi:!~Ui1va óe Rt1t,!~::t'o ue Ahn e L~ '"iJç.io <.l'3 Cas<:1 Civil c..!o Govem::ll1•} r
 
 LEI N° H . 8~? , DE l ? DE JUNHO DE 2009 AUTORIA: DEPUTAOO.JOÃO HENRIQUE

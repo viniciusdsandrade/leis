@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.388, de 14 de novembro de 2007
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 Gerência Executiva de Reglatro de Atos e L('r:··~ 1 1q"''0 ':ia Casa CivildeGevemador
 
 LEI No 8.388 ,DE 14 DE NOVEMBRO DE 2007

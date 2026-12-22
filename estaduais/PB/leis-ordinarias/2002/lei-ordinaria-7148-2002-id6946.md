@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 7.148, de 16 de julho de 2002
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 PUBLICADO NO OIÃRIO OFICIAL ,. NESTA DATA ·~ . A~ ,\_±\_\_1 \_d\_ EU· ik~ ê·~ do Goverr11~ ~~
 
 LEI N.º 7 .148 , DE 16DE JULHO DE 2002

@@ -13,20 +13,26 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.987, de 11 de dezembro de 2009
 
-CrrütiC"':, para os devido:; fln:-. '~Iú,' ':-'';;(0 '\_.EI te,1 lJ~tJ!lcada no DOE. nesta Oala (.J!:: U I {," CC .\_. \_.. C. 4;1((.. ,k~''"""'O ,-, ·-,·.'rónd8 ExecutIVa de Re\J15!r0 de Aios"
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI IV' 8.987 DE 11 DE DEZEMBRO DE 2009 '.' "1''-.IiJ(,:80 da Cas.3 Civil d.:! Guve!qad(!,
+Certition. para os devidos tra. que esto ¿El for publicada no DOE. nesta Data 13412169
 
-AUTORIA: DEPUTADO ARIANO F~:RNANDES
+parência Executiva de Registro de Alos e
 
-Denomina de I)r, (~ushn'o Fernandes de Lima Sobrinho. o Estádio de Futl'bol. no mllnicípin clt' Curral de Cima~ neste Estado.
+LEI N° 8.987 DE II DE DEZEMBRO DE 2009 Crestação da Casa Civil do Governado
 
-O GOVERNADOR DO ESTADO DA PARAíBA:
+AUTORIA: DEPUTADO ARIANO FERNANDES
 
-Faço saher que o Poder Legislativo ut:f..:n::ta c \,'lI S;UK'lnno :\ ~t'gllíntl' Lí..'i:
+Denomina de Dr. Gustavo Fernandes de Lima Sobrinho, o Estádio de Futebol, no município de Curral de Cima, neste Estado.
 
-Art. 1" Hca denominado de Dr. Gustavo Fcrnand('s d(.' Lima Sobrinhu. () Estádio de Futebol. no Município de Curral de Cima. neste L",tad(l,
+O GOVERNADOR DO ESTADO DA PARAÍBA:
 
-Art. 2" E>õta Lei entra em vigor na data da sua publicaç.l{)\_
+laço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-I'ALÁCIO DO GOVERNO DO ESTADO I)A PARAín". em .Iono Pl'SSOí'l, 1 I de de7.embro de 2009: 121 0 da Proclama -:io riJ Rcpúhlka.
+**Art. 1º** Fica denominado de Dr. Gustavo Fernandes de Lima Sobrinho. o Estádio de Futebol. no Município de Curral de Cima. neste Estado.
+
+**Art. 2º** Esta Lei entra em vigor na data da sua publicação.
+
+PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA. em João Pessoa. 11 de dezembro de 2009: 121° da Proclamação da República.
+
+Copernador

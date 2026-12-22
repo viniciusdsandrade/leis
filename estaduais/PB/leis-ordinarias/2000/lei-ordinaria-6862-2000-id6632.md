@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 6.862, de 28 de janeiro de 2000
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 LEI N.º 6.862 \* ESTADO DA PAKA.ÍBA
 
 , DE 28 DE JANEIRO DE 2000

@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.785, de 02 de setembro de 1993
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 li GOVERNO DA PARAÍBA
 
 LEI N.º 5. 785 , de 02 de setembro de 19 93
@@ -27,9 +29,7 @@ lO - As remunerações dos cargos referidos na Lei § no 5.750, de 11 de julho d
 
 20 - As remunerações dos cargos de Símbolo § DAS e DAI ficam reajustadas para os valores constantes do Anexo Onico desta Lei.
 
-**Art. 20** - O Governador do Estado fixará, na forma da
-
-Lei Complementar no 15, de 26 de fevereiro de 1993, as parcelas re lativas ao vencimento, a gratificação de exercício e a representação dos cargos referidos nesta Lei.
+**Art. 20** - O Governador do Estado fixará, na forma da Lei Complementar no 15, de 26 de fevereiro de 1993, as parcelas re lativas ao vencimento, a gratificação de exercício e a representação dos cargos referidos nesta Lei.
 
 **Art. 30** - O reajuste de que trata esta Lei será estendido, por Decreto, aos cargos em comissão e funções gratificadas das autarquias, fundações e órgãos de regime especial.
 
@@ -37,37 +37,39 @@ Parágrafo Onico - A fixação a que se refere este artigo atenderá ao disposto
 
 CAE/nvs ~
 
--0 2- Ar t. 4Q - Es ta Le i en tra de sua pu bli ca çã o, ret ro ag ind o seu s ef eit os ao em vig or na da ta de 19 93 . dia lQ de ag os to
+-02-
 
-Ar t. SQ - Re vo gam -se as dis po siç õe s em co n- trá rio .
+Art. 4Q - Esta Lei entra de sua publicação, retro ag ind o seu s ef eit os ao em vig or na da ta de 19 93 . dia lQ de ag os to
 
-PALÃCIO DO GOVERNO DO EST ADO DA PARA!BA, em Joã o Pe sso a, 02 de "se tem bro de 19 93 ; lOSQ da Pro pú bli ca . cla ma ção da Re -
+Art. SQ - Revogam-se as disposições em contrário.
+
+PALÃCIO DO GOVERNO DO EST ADO DA PARA!BA, em João Pessoa, 02 de"setem bro de 1993; lOSQ da Pro pú bli ca . cla ma ção da Re -
 
 ~~ NADOR
 
-UES DUNGA da Ju sti ça , Me io Am bie nte
+UES DUNGA da Justiça, Meio Ambiente
 
-ARES NUTO ""-l~~§j:cárioda s Fin an ça s
+ARES NUTO ""-l~~§j:cário das Finanças
 
-EDIVAN PEREIRA LE ITE Se cre tár io da Ag ric ult ur Irr iga çã o e Ab ast eci me ntoa,
+EDIVAN PEREIRA LEITE Secretário da Agricultur Irr iga çã o e Ab ast eci me ntoa,
 
-MARCOS BENJAMIM SOARES Se cre tár io da Se gu ran ça Pú bli ca
+MARCOS BENJAMIM SOARES Secretário da Segurança Pública
 
-SEBASTIÃO GUIMARÃES VIE IRA Se cre tár io da Ed uca ção e Cu ltu ra
+SEBASTIÃO GUIMARÃES VIEIRA Secretário da Educação e Cultura
 
-ZENÕBIO TOSCANO DE OLIVE IRA Se cre tár io da In fra -E str utu ra
+ZENÕBIO TOSCANO DE OLIVE IRA Secretário da Infra-Estr utura
 
-NEWTON VITAL Se cre tár io d
+NEWTON VITAL Secretário d
 
-~.e-- ctC ER O LUCENA FIL Se cre tár io Ch efe Ci vil
+~.e--- ctCERO LUCENA FIL Secretário Chefe Civil
 
-JO S! GOMES LIMA IRMÃO ~ecretário Ch efe do Ga bin ete M ili tar
+JOS! GOMES LIMA IRMÃO ~ecretário Chefe do Gabinete Militar
 
-FERNANDO RODRIGUES CATÃ Se cr etá rio do Pla ne jam O en to
+FERNANDO RODRIGUES CATÃ Se cr etá rio do Pla ne jam O ento
 
-SÔNIA MARIA GERMANO DE Se cr etá ria do Tr ab alh o FIGUEIREDO e Aç ão So cia l
+SÔNIA MARIA GERMANO DE Se cr etá ria do Tr ab alh o FIGUEIREDO e Ação Social
 
-MILTON GOMES SOARES Se cr etá rio de Co ntr ole De sp esa Pú bli ca da
+MILTON GOMES SOARES Secretário de Controle De sp esa Pú bli ca da
 
 -03-
 

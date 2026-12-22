@@ -13,25 +13,27 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.316, de 02 de outubro de 1990
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 GOVÍ'.RN O DA PARAIBA
 
 , de 02 de OUTUBRO de 19 90
 
-Dispõe sobre a absorção , pela A3 ministra ção Direta do Poder Executiv o, dos servidor es do PARAIBAN, e dá outras prov~ dências .
+Dispõe sobre a absorção , pela A3 ministração Direta do Poder Executivo, dos servidor es do PARAIBAN, e dá outras prov~ dências .
 
-O GOVERN ADOR DO ESTADO DA PARAÍBA : Faço saber que o Poder Legislativo decreta e eu sanc10no a segltiqte Lei:
+O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanc10no a segltiqte Lei:
 
-**Art. 19** - Fica o Poder Executiv o autoriza do a promove r a absorção no Quadro Especia l da Adminis tração Direta ou nas Sociedad es de Economi a Mista do Estado,h avendo demissã o, dos atuais servido res do Sistema Finance iro PARAIBAN, respeita dos os valores dos níveis de remuner ação vigente s.
+**Art. 19** - Fica o Poder Executiv o autoriza do a promove r a absorção no Quadro Especial da Administração Direta ou nas Sociedades de Economia Mista do Estado,havendo demissão, dos atuais servidores do Sistema Financeiro PARAIBAN, respeitados os valores dos níveis de remuneração vigente s.
 
-**Art. 29** - Fica o Poder Executiv o igualme nte autoriza do a concede r ajuda finance ira mensal aos servidor es do Sistema Finance iro PA RAIBAN, em função de necessid ades imperio sas decorre ntes do seu processo de liquidaç ão.
+**Art. 29** - Fica o Poder Executiv o igualme nte autoriza do a conceder ajuda financeira mensal aos servidores do Sistema Financeiro PA RAIBAN, em função de necessidades imperiosas decorrentes do seu processo de liquidaç ão.
 
-Parágraf o único - O valor da ajuda finance ira mensal prevista neste artigo não poderá ultrapas sar o montante da remuner ação peE cebida pelo servido r.
+**Parágrafo único** - O valor da ajuda financeira mensal prevista neste artigo não poderá ultrapassar o montante da remuneração peE cebida pelo servido r.
 
-**Art. 39** - Para atender despesas decorre ntes desta Lei e outras emergen ciaisque venham a ser realizad as em função do processo de liquidaç ão do Sistema Finance iro PARAIBAN, fica o Poder Executiv o autoriza do a abrir, no corrente exercíc io, crédito Especia l até o limite de Cr$ .. soo.000. 000,00 (quinhen tos milhões de cruzeiro s), utilizan do, para tanto,
+**Art. 39** - Para atender despesas decorre ntes desta Lei e outras emergenciaisque venham a ser realizadas em função do processo de liquidação do Sistema Financeiro PARAIBAN, fica o Poder Executivo autoriza do a abrir, no corrente exercício, crédito Especial até o limite de Cr$ .. soo.000.000,00 (quinhentos milhões de cruzeiros), utilizando, para tanto,
 
-. OFICIAL JU IL IC A D O N O D DFSTA D A TA .,\_\_ Q.~/ - .!o j 19 j(?\_ GOVERNADOR. G. \JI NE TE CIVIL DO
+. OFICIAL JUILICADO NO D DFSTA DATA .,\_\_Q.~/-.!o j 19j(?\_ GOVERNADOR. G.\JINETE CIVIL DO
 
-remanejament o de dotações orçamentária s existentes.
+remanejamento de dotações orçamentárias existentes.
 
 **Art. 49** - O chefe do Poder Executivo expedirá os atos necessários à objetivação das medidas previstas nesta Lei.
 
@@ -39,9 +41,9 @@ remanejament o de dotações orçamentária s existentes.
 
 PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 02 de outubro de 1990; 1029 da Proclamação da Re pública.
 
-' ~ (!!>\_..,-- r ( ,----
+' ~(!!>\_..,--r ( ,----
 
-TARCI SI O DE MIRANDA BURITy' GOVERNADOR
+TARCISIO DE MIRANDA BURITy' GOVERNADOR
 
 Levy Leite SECRETÁRIO DAS FINANÇAS
 

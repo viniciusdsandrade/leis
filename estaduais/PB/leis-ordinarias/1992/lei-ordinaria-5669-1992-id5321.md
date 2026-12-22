@@ -13,33 +13,33 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.669, de 16 de novembro de 1992
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 li GOVERNO DA PARA1BA
 
 LEI N.º 5.669 , de 16 de n<!ivembro de 1992
 
-Autoriza a abertura de crédito especial destinad o às despesa s com a reabertura do PARAIBAN - Banco do Estado da Paraíba S/A e dá outras providê n- cias.
+Autoriza a abertura de crédito especial destinado às despesas com a reabertura do PARAIBAN - Banco do Estado da Paraíba S/A e dá outras providências.
 
-O GOVERNADOR DO ESTADO DA PARA1B A: Faço saber que o Poder Legislativo decreta e eu sanc10no a seguinte Lei:
+O GOVERNADOR DO ESTADO DA PARA1BA: Faço saber que o Poder Legislativo decreta e eu sanc10no a seguinte Lei:
 
-Art. lQ - Fica o Poder Executiv o autoriza do a abrir crédito especia l, no orçamen to da Secreta ria das Finança s, no valor de Cr$ 10.000.0 00.000,0 0 (Dez bilhões de cruzeiro s), de~ tinado às despesas com a reabertu ra do PARAIBAN - Banco do Estado da Paraíba S/A - Em Liquidaç ão Extra-j udicial, de acordo com os itens a seguir:
+Art. lQ - Fica o Poder Executiv o autoriza do a abrir crédito especial, no orçamento da Secretaria das Finanças, no valor de Cr$ 10.000.000.000,00 (Dez bilhões de cruzeiros), de~ tinado às despesas com a reabertura do PARAIBAN - Banco do Estado da Paraíba S/A - Em Liquidação Extra-judicial, de acordo com os itens a seguir:
 
-I - informa tização do PARAIBAN;
+I - informatização do PARAIBAN;
 
 II - adequaçã o das instalaç ões físicas das agências;
 
-III - aperfeiç oamento do seu quadro de pessoal ;
+III - aperfeiçoamento do seu quadro de pessoal;
 
-IV - implanta ção de rotinas e modelos bancário s modernos e raciona lizados.
+IV - implantação de rotinas e modelos bancários modernos e racionalizados.
 
-Art. 2Q - Compete à Secreta ria das Finanças as a- quisiçõe s de bens e contrata ção de serviços necessá rios ao atendimento dos itens mencion ados no artigo anterio r.
+Art. 2Q - Compete à Secretaria das Finanças as aquisições de bens e contratação de serviços necessários ao atendimento dos itens mencionados no artigo anterior.
 
-Art. JQ - Os equipam entos adquirid os através dos recursos do crédito especia l de que trata esta Lei serão cedidos em regime de comodato ao PARAIBAN, enquanto perdura r o atual processo de liquidaç ão extra-ju dicial, incorpor ando-se definitiv amen te ao patrimô nio do Banco, após a sua reabertu ra definiti va.
+Art. JQ - Os equipamentos adquiridos através dos recursos do crédito especial de que trata esta Lei serão cedidos em regime de comodato ao PARAIBAN, enquanto perdurar o atual processo de liquidação extra-judicial, incorporando-se definitivamen te ao patrimônio do Banco, após a sua reabertura definitiva.
 
-CAE/nvs
+CAE/nvs ftnL'ICADO NO D. OFICIAL T'"j'l';\ D"\TA
 
-ftn L'IC AD O NO D. OFICIAL T'" j'l'; \ D"\ TA
-
-~- .. !1-í .. .!/... ) 19 ~
+~- ..!1-í ...!/...) 19 ~
 
 -2-
 

@@ -13,30 +13,44 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.870, de 10 de agosto de 2009
 
-'t:p.rtifJco ' para os d eVJ'd os fiIns. que e~ tê
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-~Ublicada no DOE. nesleDala OS' 10'[
+Certifico, para os devidos fins, que est
 
-Gerência Executiva de Registro de Atos e ' I " ("J 'sJ;.Jcão d~ Casa Civil dn Goverlladü'-
+LEI foi publicada no DOE, nesta Data 11/08109 era duícia sa Gerência Executiva de Registro de Atos e Legislação da Casa Civil do Governador
 
-LEI N°.8 . 870.. DE ,1.0 DE AGOSTO DE 2009 AUTORIA: MINISTÉRIO PÚBLICO DO ESTADO
+LEIN° 8.870 DE 10 DE AGOSTO DE 2009
+
+AUTORIA: MINISTÉRIO PÚBLICO DO ESTADO
 
 Modifica dispositivo da Lei n° 8.662/2008.
 
-O GOVERNADORDO ESTADO DA PARAÍBA:
+O GOVERNADOR DO ESTADO DA PARAÍBA:
 
 Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-Ar!. 1° O artigo 2°, inc. I, alínea "a", da Lei Ordinária 0° 8.662/08, passa a vigorar com a seguínte redação :
+**Art. 1°** O artigo 2°, inc. I, alínea "a", da Lei Ordinária n°
 
-HArt. 2° Ficam acrescidos, no Quadro de Servidores Auxiliares do Ministério Público do estado da Paraíba:
+8.662/08, passa a vigorar com a seguinte redação:
 
-I - Cargos de provimento efetivo:
+"Art. 2º Ficam acrescidos, no Quadro de Servidores
 
-a) 02 (dois) cargos de Técnico de Promotoria, símbolo MP SAAF-IOI".
+Auxiliares do Ministério Público do estado da Paraíba:
 
-Ar!. 2" As despesas decorrentes da aplicação desta Lei correrão à conta da dotação orçamentária própria, consignada ao Ministério Públ ico na Lei Orçamentária Estadual.
+1 - Cargos de provimento efetivo:
+
+a) 02 (dois) cargos de Técnico de Promotoria, símbolo
+
+MP SAAF-101".
+
+**Art. 2º** As despesas decorrentes da aplicação desta Lei
+
+correrão à conta da dotação orçamentária própria, consignada ao Ministério Público na Lei Orçamentária Estadual.
 
 **Art. 3°** Esta Lei entra em vigor na data de sua publicação.
 
-PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 1:0. de agosto de 20'lJlI-'-t-i-I:° da Proclamação da República.
+PALÁCIO DO GOVERNO DO ESTADO DA
+
+PARAÍBA, em João Pessoa, 10 de agosto de 2009; 121° da Proclamação da República.
+
+Goyernador

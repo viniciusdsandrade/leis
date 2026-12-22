@@ -13,26 +13,40 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.916, de 06 de outubro de 2009
 
-Certifico, para os devidos fin s, que esta LEI" DI' !~;;, 1.0/~.a,.: no ..Jt I 00DOE . nO'"!;l Da! a 7fu
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
--m- • 4)/ .. . ..... .t< \" .t ' 1'Y11"':'-- :.: :~t. -4+ f""eé . E '." r nela xecu!!va de Registro de Alf)~ . ~ " I·' '. ! I"f'!"'::-t ...;.-~ rj~ r.a"''' .... . " : .. . ( • .' . ... ••" lAV!. no Go vn in ~l dr"
+Certifico, para os devidos fins, que esta
 
-LEI W. 8.916 DE 06 DE OU'I'UBHO DE 2009 AUTORIA: DEPUTADO BRANCO MENDES •
+LEI foi publicada no DOE, nesta Data 072 10109 Il alenne Prime Gerência Executiva de Registro de Atos e 1 prestacão ria Casa Civil do Governado:
 
-Dispõe sobl'e a instituição do Dia da Just iça do Trabalho na Paraíba c dú outras providências.
+LEI N°. 8.916 DE 06 DE OUTUBRO DE 2009
+
+AUTORIA: DEPUTADO BRANCO MENDES
+
+Dispõe sobre a instituição do Dia da Justiça do Trabalho na Paraíba e dá outras providências.
 
 O GOVERNADOR DO ESTADO DA PARAÍBA:
 
-Faço saber que o Poder Legis lativo decrela e cu sanciono a seguinte Lei:
+Faço saber que o Poder Legislativo decreta e eu sanciono
 
-**Art. 1°** Fica instituído o Dia da Jnstiça do Trabalho do ESlado da Paraíba, a ser celebrado, anualmente, no dia 28 de julho.
+a seguinte Lei:
 
-**Art. 2°** Todo o dia 28 de julho, a part ir da presente Lei. será consagrado fi defesa da Justiça do Trabalho na Paraíba.
+**Art. 1º** Fica instituído o Dia da Justiça do Trabalho do
 
-**Art. 3°** As comemorações alusivas ao Dia da Justiç.a do Trabalho do Estado da Paraíba, de que trata esta Lei, passa m a integrar o ca lendário olicial do Estado.
+Estado da Paraíba, a ser celebrado, anualmente, no dia 28 de julho.
 
-**Art. 4°** Esta Lei entra em vIgor na data de sua pub licação.
+**Art. 2°** Todo o dia 28 de julho, a partir da presente Lei,
 
-PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 06 de Proclamação da República . out ubro de 2009: 12 10 I/J/J/J j ( I) da
+será consagrado à defesa da Justiça do Trabalho na Paraíba.
 
-"OO~~~ GovcrnadOl'
+**Art. 3°** As comemorações alusivas ao Dia da Justiça do
+
+Trabalho do Estado da Paraíba, de que trata esta Lei, passam a integrar o calendário oficial do Estado.
+
+**Art. 4°** Esta Lei entra em vigor na data de sua
+
+publicação.
+
+DA DÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 06 de outubro Proclamação da República.
+
+JOSEM ARGENO MARANHÃ

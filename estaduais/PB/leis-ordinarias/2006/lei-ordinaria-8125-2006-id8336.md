@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.125, de 21 de dezembro de 2006
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 ~ICAOO NO Dll~IO OflCIAL NESTA OAT4 EM:"~..J \_.J.t . 06 Casa Ci vil do Gover nlfoor
 
 ESTADO DA PARAÍBA

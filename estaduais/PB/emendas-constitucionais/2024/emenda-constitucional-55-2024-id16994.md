@@ -14,6 +14,8 @@ baixado_em: 2026-10-13
 ---
 # Emenda Constitucional nº 55, de 27 de junho de 2024
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 Certifico, para os devidos fins, que este DOCUMENTO foi public~do no DOE, /, N~ ( X) Ol fJ:/01, f;.G'3l;fD:7.,~ Gerincia Execufüa dl' Registro de At()s e ASSEMBLEIA L~isi-.-ção da Casa Civil do Governador LEGISLATIVA DO ESTADO DA PARl•IBA
 
 CASA DE EPITÁCIO PESSOA GABINETE DA PRESIDÊNCIA

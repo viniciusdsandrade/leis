@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.458, de 08 de janeiro de 2008
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 Certlflco, para os devidos fins, que esta 'i&' foi pub'.?Z no DOE, nesta Data íl::· ~&-o(
 
 LEI Nº 8 . 458 \* ESTADO DA PARAÍBA

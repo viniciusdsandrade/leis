@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 7.008, de 21 de setembro de 2001
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 LEI N.º 7.oos , DE 21 DE SETEMBRO DE 2001
 
 Autoriza a concessão de uso de uma área de terra do domínio do Estado à Companhia Paraibana de GÁS-PB GÁS.

@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 7.298, de 27 de dezembro de 2002
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 PUBUCA!l'ii 1"i1lruo OFICIAL ~11::;, •:, DATA
 
 Em, )<}\_e /J 1(),L

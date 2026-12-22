@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.961, de 30 de outubro de 2009
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 \_I·h esl ' 'doC., j '\11':', ('\''''' a ra OS deVI .'-' CertificO, pa nesta Data I' ' (
 
 . de Reg\stro de Atos e erência ExecutIVa c"- i\ do GovernadC ! G, ' I ....;;,.0 d8 Casa .AV lf~Qls <Iv.'

@@ -2218,19 +2218,29 @@ def escaneado_para_md(paginas, topo, pe, vocabulario, saltos=()):
     return corpo, None
 
 
+PROGRAMA_DE_OCR = re.compile(r"FineReader|Paper Capture|\bMFP\b|WorkCentre")
+# a fonte que só serve para o texto invisível: a do Acrobat, e a PT Sans sozinha na página, de um aplicativo de escâner
+FONTE_DO_TEXTO_INVISIVEL = re.compile(r"HiddenHorzOCR|[A-Z]{6}\+PTSans-Regular")
+
+
 def camada_de_ocr(bruto):
     """O texto do PDF é o OCR que o aplicativo do escâner pôs por baixo da imagem ("Ven·ador (;uJ:Uinha Moo,·"): a primeira página
-    tem uma imagem do tamanho dela e nenhuma fonte embutida (o nome da embutida começa por "ABCDEF+")."""
+    tem uma imagem do tamanho dela e nenhuma fonte embutida (o nome da embutida começa por "ABCDEF+"). Ou o próprio PDF diz que veio de
+    um escâner ou de um programa de OCR, e aí basta uma imagem grande: o OCR pode embutir fontes e cortar a página em pedaços."""
     if bruto[:4] != b"%PDF":
         return False
     with tempfile.NamedTemporaryFile(suffix=".pdf") as f:
         f.write(bruto)
         f.flush()
-        fontes, imagens = ([linha.split() for linha in subprocess.run([*comando, "-l", "1", f.name], capture_output=True, text=True, errors="replace",
-                                                                      timeout=120).stdout.splitlines()[2:]] for comando in (["pdffonts"], ["pdfimages", "-list"]))
-    return (bool(fontes) and not any("+" in campos[0] for campos in fontes if campos)
-            and any(len(c) > 4 and c[3].isdigit() and c[4].isdigit() and min(int(c[3]), int(c[4])) >= 1000 and max(int(c[3]), int(c[4])) >= 1400
-                    for c in imagens))
+        info, fontes, imagens = (subprocess.run([*comando, f.name], capture_output=True, text=True, errors="replace", timeout=120).stdout.splitlines()
+                                 for comando in (["pdfinfo"], ["pdffonts", "-l", "1"], ["pdfimages", "-list", "-l", "1"]))
+    fontes = [linha.split()[0] for linha in fontes[2:] if linha.strip()]
+    imagens = [sorted((int(c[3]), int(c[4]))) for c in map(str.split, imagens[2:]) if len(c) > 4 and c[3].isdigit() and c[4].isdigit()]
+    declarado = (any(PROGRAMA_DE_OCR.search(linha) for linha in info if linha.startswith(("Producer:", "Creator:")))
+                 or "HiddenHorzOCR" in fontes or len(fontes) == 1 and bool(FONTE_DO_TEXTO_INVISIVEL.fullmatch(fontes[0])))
+    if declarado:
+        return any(menor >= 600 and maior >= 800 for menor, maior in imagens)
+    return bool(fontes) and not any("+" in fonte for fonte in fontes) and any(menor >= 1000 and maior >= 1400 for menor, maior in imagens)
 
 
 # o trecho que o Vision pula numa resolução ele costuma ler em outra: das 122 leis de João Pessoa retidas por isso, 1 em cada 2 se resolve a 200 dpi

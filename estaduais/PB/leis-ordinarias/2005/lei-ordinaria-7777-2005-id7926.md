@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 7.777, de 23 de junho de 2005
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 Ccrt'ifico, para os devidos fins, q1.1~ ,\_ ...:J
 
 LEI foi pubhyada no D\_9E, nesta Data ~b / OtJ J O!j

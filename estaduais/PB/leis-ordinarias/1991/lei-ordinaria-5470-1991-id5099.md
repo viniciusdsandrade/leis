@@ -13,32 +13,34 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.470, de 04 de outubro de 1991
 
-li GOVERNO DA PARAÍB A
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
+li GOVERNO DA PARAÍBA
 
 LEI N. 0 5.470 , de 04 de outubro de 1991
 
-Dispõe sobre conces são de remissã o de Crédito Tribut ário e de Anisti a de Multa, e dá outras provid ências .
+Dispõe sobre concessão de remissão de Crédito Tributário e de Anistia de Multa, e dá outras providências.
 
-O GOVER NADOR DO ESTAD O DA PARAÍ BA: Faço saber que o Poder Legislativo decreta e eu sanc10110 a seguinte Lei:
+O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanc10110 a seguinte Lei:
 
-**Art. 19** - Fica conced ida às empres as conces sionári as de energi a elétric a, estabe lecidas no Estado da Paraíb a,remi ssão to tal do crédito tributá rio, consti tuído até esta data, decorr ente do Imposto sobre Operaç ões Relativ as à Circula ção de Mercad orias e sobre Prestaç ões de Serviço s de Transp orte Interes tadual e Interm unicipal e de Comuni cação - ICMS.
+**Art. 19** - Fica concedida às empresas concessionárias de energia elétrica, estabelecidas no Estado da Paraíba,remissão to tal do crédito tributário, constituído até esta data, decorrente do Imposto sobre Operações Relativas à Circulação de Mercadorias e sobre Prestações de Serviços de Transporte Interestadual e Intermunicipal e de Comunicação - ICMS.
 
-**Art. 29** - Aos débito s resulta ntes do ICMS, das empr~ sas de que trata o artigo anteri or, que não foram objeto de lançamento oficia l até esta data, fica conced ida anistia de multa e demais acrésci mos legais .
+**Art. 29** - Aos débitos resultantes do ICMS, das empr~ sas de que trata o artigo anterior, que não foram objeto de lançamento oficial até esta data, fica concedida anistia de multa e demais acréscimos legais.
 
-**Art. 39** - Para os efeito s do art. 19, consid era-se crédito tributá rio o somató rio dos valore s atualiz ados do imposto e da multa, bem como dos demais acrésci mos legais .
+**Art. 39** - Para os efeitos do art. 19, considera-se crédito tributário o somatório dos valores atualizados do imposto e da multa, bem como dos demais acréscimos legais.
 
-**Art. 49** - Os benefí cios conced idos por esta Lei nao confere m às empres as beneficiadas qualqu er direito à restitu ição ou compen saçao de import âncias recolh idas até a data de sua vigênc ia e indepen de de requeri mento do interes sado.
+**Art. 49** - Os benefícios concedidos por esta Lei nao conferem às empresas beneficiadas qualquer direito à restituição ou compensaçao de importâncias recolhidas até a data de sua vigência e independe de requerimento do interessado.
 
-**Art. 59** - Fica o Chefe do Poder Execut ivo autoriz ado a baixar os atos regulam entares que se fizerem necess ários xecu- ção desta Lei.
+**Art. 59** - Fica o Chefe do Poder Executivo autorizado a baixar os atos regulamentares que se fizerem necessários xecução desta Lei.
 
-CAE/nv s
+CAE/nvs
 
 -2-
 
-**Art. 69** - Esta Lei entra em vigo r na data de sua publica ção.
+**Art. 69** - Esta Lei entra em vigor na data de sua publicação.
 
-**Art. 79** - Revo gam- se as disp osiçõ es em cont rário .
+**Art. 79** - Revogam-se as disposições em contrário .
 
-PALÃCIO DO GOVERNO DO ESTADO DA PARA !BA, em João Pes soa,0 4 de outu bro de 1991 ; 1039 da Procl amaç ão da Repú blica .
+PALÃCIO DO GOVERNO DO ESTADO DA PARA!BA, em João Pes soa,04 de outubro de 1991; 1039 da Proclamação da República.
 
-Soar es Nuto S~-R1':'fõÃ1tfo DAS FINANÇAS
+Soares Nuto S~-R1':'fõÃ1tfo DAS FINANÇAS

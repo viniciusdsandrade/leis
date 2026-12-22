@@ -13,9 +13,11 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.768, de 15 de abril de 2009
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 ~· .
 
-LEI Nº 8. 768 • ESTADO DA PARAIBA
+LEI Nº 8.768 • ESTADO DA PARAIBA
 
 DE 15 DE ABRIL DE 2009.
 
@@ -23,89 +25,91 @@ Dispõe sobre as condições de funcionamento dos gabinetes de tatuagem e de pie
 
 O GOVERNADOR DO ESTADO DA PARAÍBA:
 
-Faço saher que o Poder Legislati vo decreta e eu sa nciono a seguinte Lei :
+Faço saher que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 1°** Fica m estabelecidos os procedim entos e no rmas r ara a rea li zação de tatuagem e aplicação de pie rc ing no te rrit óri o para ibano .
+**Art. 1°** Ficam estabelecidos os procedimentos e normas rara a realização de tatuagem e aplicação de piercing no território paraibano.
 
-**§ 1°** A prática de tatuagem cons iste na rea lização técni ca de caráte r estéti co, com o objetivo de pig menta r a pele com a int rodução intradérmi ca de suhstâncias corantes, por meio de agulhas ou simila res.
+**§ 1°** A prática de tatuagem consiste na realização técnica de caráter estético, com o objetivo de pigmentar a pele com a introdução intradérmica de suhstâncias corantes, por meio de agulhas ou similares.
 
-**§ 2°** A práti ca de apli cação de pie rcing consiste no e mprego de técnicas próprias com o obje ti vo de fixar ado rnos, ta is como hrincos, argolas, ai tinetcs e asse melhados, no corpo human o.
+**§ 2°** A prática de aplicação de piercing consiste no emprego de técnicas próprias com o objetivo de fixar adornos, tais como hrincos, argolas, aitinetcs e assemelhados, no corpo humano.
 
-**§ 3°** Gabinete de tatuagem é o local onde se desenvo lve a prática de tatuagem ou de apli cação de piercing.
+**§ 3°** Gabinete de tatuagem é o local onde se desenvolve a prática de tatuagem ou de aplicação de piercing.
 
-**Art. 2º** Os gabinetes de tatuagem profissionais li berais, ou qualquer pessoa que aplique tatuagem permanente e m outrem, ou a colocação de pie rcing e adornos, tais como brincos, argolas, alfinetes e outros, que perfurem o co rpo humano, ainda que a título não oneroso, fica m obrigados a observar as condições de funcionamento fixadas nesta Lei.
+**Art. 2º** Os gabinetes de tatuagem profissionais liberais, ou qualquer pessoa que aplique tatuagem permanente em outrem, ou a colocação de piercing e adornos, tais como brincos, argolas, alfinetes e outros, que perfurem o corpo humano, ainda que a título não oneroso, ficam obrigados a observar as condições de funcionamento fixadas nesta Lei.
 
-Art 3º Os gabinetes de tatuagem e de ap li cação de pierc ing sedi ados no Estado da Paraíba, somente pode rão funcionar quando devidamente autorizados pelo órgão sanitário competente da Secretaria Estadual de Saúde que, depoi s <l c atendidas todas as exigências prev istas nesta l ,ci, ex pedirá o Alvará de Autorização Sanitári a.
+Art 3º Os gabinetes de tatuagem e de aplicação de piercing sediados no Estado da Paraíba, somente poderão funcionar quando devidamente autorizados pelo órgão sanitário competente da Secretaria Estadual de Saúde que, depois <lc atendidas todas as exigências previstas nesta l,ci, expedirá o Alvará de Autorização Sanitária.
 
-**Art. 4°** Os estabelecimen tos de que trata esta Lei deverão ter:
+**Art. 4°** Os estabelecimentos de que trata esta Lei deverão ter:
 
-1 - i<lcn ti ficação clara e precisa do estabel ecime nto, de forma que a sua fina lidade seja facil mente compreend ida pelo público;
+1- i<lcntificação clara e precisa do estabelecimento, de forma que a sua finalidade seja facilmente compreendida pelo público;
 
-li - o seu horário de funcionamen to afixado e m local apropriado e visível ao públi co, bem como o nome do responsável pela execução dos procedime ntos; li 1 - te r livro próprio, auten ti cado na Vigilância Sanitária, contend o:
+li - o seu horário de funcionamento afixado em local apropriado e visível ao público, bem como o nome do responsável pela execução dos procedimentos; li1 - ter livro próprio, autenticado na Vigilância Sanitária, contendo:
 
-a) identi li cação do cliente: nome compl eto, idade, sexo;
+a) identilicação do cliente: nome completo, idade, sexo;
 
 b) endereço completo;
 
-e) data do ate ndimento das pessoas subme tidas à tatuagem e aplicação de pie rci ng .
+e) data do atendimento das pessoas submetidas à tatuagem e aplicação de piercing.
 
-IV - arqui vo próprio das autorizações, dos pais ou responsável, para os ma iores de 16 anos e me nores de 18 anos de idade, organi zado de tal forma que possa ser objeto de rápida verificação por parte das autoridades san itárias competentes;
+IV - arquivo próprio das autorizações, dos pais ou responsável, para os maiores de 16 anos e menores de 18 anos de idade, organizado de tal forma que possa ser objeto de rápida verificação por parte das autoridades sanitárias competentes;
 
-V - li vro de reg istro de ac identes, autenticado na Vigilância Sanitária, contendo:
+V - livro de registro de acidentes, autenticado na Vigilância Sanitária, contendo:
 
-a) anotação de acidente, de qua lquer natureza que envolva o cliente ou o executor de procedimentos;
+a) anotação de acidente, de qualquer natureza que envolva o cliente ou o executor de procedimentos;
 
-b) no caso da prática de tatuagem, inclui-se a anotação de reação a lérgica aguda após o emprego de substância corante, bem como reação a lé rg ica tardia comun icada pelo c liente ao responsável pelo estabelecimento; e ) no caso da prática de piercing, inc lui-se a anotação de compli cações que o cliente venha a comunicar ao responsável pelo estabelecime nto, tai s como: infecção localizada, dentre outras;
+b) no caso da prática de tatuagem, inclui-se a anotação de reação alérgica aguda após o emprego de substância corante, bem como reação alérgica tardia comunicada pelo cliente ao responsável pelo estabelecimento;
+
+e) no caso da prática de piercing, inclui-se a anotação de complicações que o cliente venha a comunicar ao responsável pelo estabelecimento, tais como: infecção localizada, dentre outras;
 
 d) data da ocorrência do acidente.
 
-**Art. 5°** Os responsáveis pelos estabeleci men tos de que trata esta Lei devem fixar cartazes informando a todos os clientes sobre os riscos decorrentes da execução dos procedimentos, bem como sobre o Livro de Registro de Acidentes em caso de ocorrência de eventuais complicações.
+**Art. 5°** Os responsáveis pelos estabelecimentos de que trata esta Lei devem fixar cartazes informando a todos os clientes sobre os riscos decorrentes da execução dos procedimentos, bem como sobre o Livro de Registro de Acidentes em caso de ocorrência de eventuais complicações.
 
-**Parágrafo único** - todos os clientes deverão ser informados, antes da execução dos procedime ntos, sobre as dificu ldades técnico científicas que podem envolver a poste rior remoção de tatuagem.
+**Parágrafo único** - todos os clientes deverão ser informados, antes da execução dos procedimentos, sobre as dificuldades técnico científicas que podem envolver a posterior remoção de tatuagem.
 
-Art 6º No que se refere à estrutura física, os gab inetes de tatuagem e de piercing deverão ser dotados de:
+Art 6º No que se refere à estrutura física, os gabinetes de tatuagem e de piercing deverão ser dotados de:
 
-interligação com os sistemas públicos de abasteci men to de água potável e de esgoto sanitário;
+interligação com os sistemas públicos de abastecimento de água potável e de esgoto sanitário;
 
-li - ambiente para reali zação de procedimentos inerentes à prática de tatuagem e de piercing, com dime nsão mínima de 6 metros quadrados e largura mínima de 2,5 metros lineares;
+li - ambiente para realização de procedimentos inerentes à prática de tatuagem e de piercing, com dimensão mínima de 6 metros quadrados e largura mínima de 2,5 metros lineares;
 
-Ili - piso e paredes revestidos de material liso, impermeável e l aváve l ~
+Ili - piso e paredes revestidos de material liso, impermeável e lavável ~
 
 IV - pia com bancada e água corrente.
 
-**Art. 7°** É proibido o fu ncionamento de gab inetes de tatuagem e de piercing em sótãos e porões de edificações, assim como em cdi licações insalubres.
+**Art. 7°** É proibido o funcionamento de gabinetes de tatuagem e de piercing em sótãos e porões de edificações, assim como em cdilicações insalubres.
 
-Art 8º Na execução de procedimentos ine rentes às práticas de tatuagem e de piercing, antes de atender cada cl iente, o tatuador prático e o prático cm piercing deverão:
+Art 8º Na execução de procedimentos inerentes às práticas de tatuagem e de piercing, antes de atender cada cliente, o tatuador prático e o prático cm piercing deverão:
 
-1 - realizar a lavagem das mãos com água e sabão/ detergente, escovando a região entre os dedos e sob as unhas, seguida de anti- sepcia com álcoo l etílico iodado a 2% ou álcool etílico a 70%~
+1 - realizar a lavagem das mãos com água e sabão/ detergente, escovando a região entre os dedos e sob as unhas, seguida de antisepcia com álcool etílico iodado a 2% ou álcool etílico a 70%~
 
-n - calçar um par de luvas, obrigatoriamente descartável e de uso ún ico;
+n - calçar um par de luvas, obrigatoriamente descartável e de uso único;
 
-Ili - realizar a limpeza da pele do cliente com água potável e sabão/dete rgente apropriado e eficaz para essa finalidade;
+Ili - realizar a limpeza da pele do cliente com água potável e sabão/detergente apropriado e eficaz para essa finalidade;
 
-IV - Após a limpeza da pele descrita no inciso anterior, proceder à anti-scpsia da pele do cliente emprega ndo álcool etílico iodado a 2 % ou úlcool etí lico a 70%, com tempo de exposição mínima de 3 minutos.
+IV - Após a limpeza da pele descrita no inciso anterior, proceder à anti-scpsia da pele do cliente empregando álcool etílico iodado a 2 % ou úlcool etílico a 70%, com tempo de exposição mínima de 3 minutos.
 
 **Art. 9º** Todo o instrumental empregado na execução de procedimentos increntes às práticas de tatuagem e de piercing deverá, obrigatoriamente, ser submetido a processo de descontaminação, limpeza e csteri 1ização.
 
-**§ 1º** As agu lhas, lâminas ou disposi ti vos destinados a remover pelos, empregados na prática de tatuagem , deverão ser descartáveis e de uso único.
+**§ 1º** As agulhas, lâminas ou dispositivos destinados a remover pelos, empregados na prática de tatuagem , deverão ser descartáveis e de uso único.
 
-§ 2" Antes de serem introduzidos e fixados no corpo humano, os adornos deverão ser submetidos a processos de esterili zação.
+§ 2" Antes de serem introduzidos e fixados no corpo humano, os adornos deverão ser submetidos a processos de esterilização.
 
-**Art. 10** Somente poderão ser empregadas, para a execução de procedimentos increntes à prática de tatuagem, tintas atóxicas fabricadas espcci licamcntc para tal finalidade.
+**Art. 10** Somente poderão ser empregadas, para a execução de procedimentos increntes à prática de tatuagem, tintas atóxicas fabricadas espccilicamcntc para tal finalidade.
 
-**Art. 11** º Nos gab inetes de tatuagem e de piercing, produtos, artigos e materiais descartáveis destinados à execução de procedimentos deverão ser acondicionados em armários exclusivos para tal finalidade, limpos, sem umidade e que sejam mantidos fechados.
+**Art.11º** Nos gabinetes de tatuagem e de piercing, produtos, artigos e materiais descartáveis destinados à execução de procedimentos deverão ser acondicionados em armários exclusivos para tal finalidade, limpos, sem umidade e que sejam mantidos fechados.
 
-**§ 1º** Os produtos empregados na higienização ambiental deverão ser acondi cionados e m locais próprios.
+**§ 1º** Os produtos empregados na higienização ambiental deverão ser acondicionados em locais próprios.
 
-**§ 2º** Os restos dos materiais usados na aplicação de tatuagem e piercing, como luvas, esparadrapos, curativos, gazes. agulhas, seringas e outros são considerados li xo hospitalar, devendo ser embalados de acordo com a Norma EB 588/1977 e entregues à coleta seletiva.
+**§ 2º** Os restos dos materiais usados na aplicação de tatuagem e piercing, como luvas, esparadrapos, curativos, gazes. agulhas, seringas e outros são considerados lixo hospitalar, devendo ser embalados de acordo com a Norma EB 588/1977 e entregues à coleta seletiva.
 
-**Art. 12º** É expressamente proibida a realização de tatuagem ou ap licação de piercing em menor de 16 anos de idade, e somente será permitida aos jovens que detenham a idade entre 16 a 18 anos, mediante autorização dos pais ou res ponsável legal.
+**Art. 12º** É expressamente proibida a realização de tatuagem ou aplicação de piercing em menor de 16 anos de idade, e somente será permitida aos jovens que detenham a idade entre 16 a 18 anos, mediante autorização dos pais ou responsável legal.
 
-**Parágrafo único** - A autorização de que trata o caput deste artigo deverá ficar e m arquivo próprio durante três anos, pelo profissional que realizou o serviço no gabinete onde exerce sua atividade.
+**Parágrafo único** - A autorização de que trata o caput deste artigo deverá ficar em arquivo próprio durante três anos, pelo profissional que realizou o serviço no gabinete onde exerce sua atividade.
 
 **Art. 13°** O descumprimento no disposto nesta lei sujeita o infrator às seguintes penalidades:
 
-1 - Advertência;
+1- Advertência;
 
 li - Multa;
 
@@ -113,7 +117,7 @@ li - Multa;
 
 **§ 1º** Os valores das multas e demais condições exigíveis para a aplicaçüo das penalidades serão definidos em decreto rcgulamentador, a ser editado pelo Poder Executivo no prazo de 90 (noventa) dias, a contar da publicação desta lei.
 
-**§ 2°** Fica concedido o prazo de 60 (sessenta) dias aos responsáveis pelos gab inetes em funcionamento para adequação às normas exigidas por esta Lei.
+**§ 2°** Fica concedido o prazo de 60 (sessenta) dias aos responsáveis pelos gabinetes em funcionamento para adequação às normas exigidas por esta Lei.
 
 **Art. 14º** Esta lei entra cm vigor na data da sua publicação.
 

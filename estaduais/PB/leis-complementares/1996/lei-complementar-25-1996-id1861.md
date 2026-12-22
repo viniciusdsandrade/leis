@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 25, de 27 de junho de 1996
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 ~líl.Mlí,I!\
 
 Lei Complementar n!! 6.300, de 27 de junho de 1996, publicada no Diário Oficial, edição de 28 de junho de 1996.

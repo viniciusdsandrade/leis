@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 9.984, de 14 de maio de 2013
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 f..:/.;; lir'j!.:o. \:' ~lj·;] (::~ d :~\d{i !;r) i:~r.~i , ()Ul: l~8n\ '- E : ~~;";I ;;l lbJi{:;~d:~ no G ~:; fi:, õ;",,\., !:,,:.,.. \_A5\_ . .LD.!? /2!)}3 .Gr:i!~ ," ... ..iL& J.0....P.~-0:.Ql,.;r.ç( !l Gi-:i :: l{ô;!G UG",;,:l '.102 1~ !~U:~;t:.:: ur;: ,!'Uü:~.: ~! l.f;·H :::;I.:iÇ.;10 (j;!i C'-;;; ,:I Civii di) (l:J'"If,rt",.:u!C í ESTADO DA PARAÍBA
 
 LEI N" 9 \_984 , DE 14 DE MAIO DE 2013. AUTORIA: DEPUTADO GERVÁSIO MAIA

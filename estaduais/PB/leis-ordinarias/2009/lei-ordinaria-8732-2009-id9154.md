@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.732, de 09 de janeiro de 2009
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 Cert.Wco, p:;m os devido~; r:ns . qu.:; e!>l~ LEt f•.Ji pLr,licnd!:l no oo··:. nr~~~a D3t·:~ .jt/J..l ... (J4.1~'.CY
 
 LEI No a . 732 , DE 09 DE J ANEIRO DE 2009

@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 7.213, de 23 de dezembro de 2002
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 PUBUCADO DIÁRIO OFICIAL NESTA DATA Em, 96' I ,/,;? t/JJ
 
 ESTADO DA PARAÍBA

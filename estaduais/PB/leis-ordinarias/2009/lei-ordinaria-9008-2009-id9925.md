@@ -13,16 +13,40 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 9.008, de 30 de dezembro de 2009
 
-LE I N" !:l. ()O~ , DE :10 DE DEí'.EMUHO DE 2009 ALTOIUA: PODER EXEClITlVO
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Autoriz<l a ahertura de ("rl'dito ESJ>l'l'ial ao Fundo de Fisl·ali/.a~'üo On;aml'ntária l' Finalll't.'ira 'Municipal, l' dá outn,~ pnn,idt'·lIcia-;.
+Certifico pare os dandos tos dota
 
-o GOVER~ADOR DO ESTADO DA I'ARAiBA Paço saber que o Poder Legislativo del'n.'ta (" cu :-;,lIkll'll(\ :l ~cguinlc Lei:
+3112. -1225
 
-Art. 10Fica o Poder Executivo autoril,ad,1:1 :tllrir. 11(' corrente exercício, ao Fundo de Fi!"calização OI\amC'IJlúri,1 c FinalhXlr;t .\lunicipal. I) Crédito ESj1c(;ial no Valor de R$ XOO.OOO,()() í oit\ )L'l'll!\l:-> I \l tl rl',(j:-, J. "'.\!l:-.tallte:- do Anexo L desta Lei,
+LEIN" 9.008 , DE 30 DE DEZEMBRO DE 2009
 
-Art. 2" Os recursos necessários fi L'XCCU(JIU dI) di:-.p\l.'-l,\ nu artig.o anterior decorrerão da anulação parcial nu total de lh1t.u..:{'Jc-,; . .'()w.;tantc" (111 (l1\'ulllcnlo do Fundo de Fiscalização Orçamentária c FinanceIra l\·luniL'ipal. ~l(l valor c ruhrica indicado no Anexo II desta Lei,
+AUTORIA: PODER EXECUTIVO
 
-PALÁCIO DO GOVERNO DO ESTADO 1)\ PARAÍBA. em Júão Pessoa, 39 de de;r,cmbro. de 2009: 121" da l{cpúblicll.
+Autoriza a abertura de Crédito Especial ao Fundo de Fiscalização Orçamentária t"' Financeira Municipal, e dá outras providências.
 
-/) /I;/jl (/)"--- .I0SÉ~W~~) Gn\'t.~rnado ..
+O GOVERNADOR DO ESTADO DA PARAÍBA:
+
+Faço saber que o Poder Legislativo decreta e eu sancieno a
+
+seguinte Lei:
+
+**Art. 1º** Fica o Poder Exceutivo autorizado a abrir. no
+
+corrente excrcício, ao Fundo de Fiscalização Orçamentária e Financeira Municipal, o Crédito Especial no Valor de R$ 800.000,00 (oitocentos mil reais. constantes do Anexo I. desta Lei.
+
+**Art. 2º** Os recursos necessários à execução do disposto no
+
+artigo anterior decorrerão da anulação parcial ou total de dotações constantes io orçamento do Fundo de Fiscalização Orçamentária e Financeira Municipal. no valor e rubrica indicado no Anexo Il desta Lei.
+
+**Art. 3°** Esta Lei entra em vigor na data de sua publicação.
+
+PALÁCIO DO GOVERNO ESTADO DA
+
+PARAÍBA, em João Pessoa, 30 de dezembro. de 2009: de Proclamação 121" da República.
+
+(1.000
+
+JOSÉ TARCING ANANAN
+
+Governador

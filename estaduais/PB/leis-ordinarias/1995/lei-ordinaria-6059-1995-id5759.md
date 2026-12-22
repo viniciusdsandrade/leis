@@ -13,14 +13,30 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 6.059, de 08 de junho de 1995
 
-C.1tado cÍà Paraíba Assembléia Legislativa (;~,ia Je Gpilâcio J-?.~:JJoa Lú nQ 6.059 de. 08 de. junho de. 1995.
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Ve.nornúut de. Cônego Joaqr.Wlt de. A64-i.6 FeJIJLe.iJut, o Cont>e.lho Rl!.(J-i.o- nat de. Ed11cai;ão-CREV- da. 6ª ~- g.iiio. loca.lizado na ci.rJa.de. de. Ptúo4. nu.te. ú.tado •
+Estado da Paraíba
 
-O PRESIVEf.ITE VA ASSEMBLEIA LEGISLATIVA VO ESTAVO VA PARAf- BA, llaz 4abeJt que. IL A64embliút Ll!.(J.U.la.tivlL llpllOVOIL e e.u. ilulcJur.do nD4 P~- 604 3Q e. 1º, da. Cont>.tltuição ú.tadual, p!Wmul.gO IL 4egu.i.n.:te. Le..i:
+Assembléia Legislativa
 
-Alt.t. IQ - F.lc.a. denomlnado de Cônego Joa.qUÁ.m de A66.U. FeMú Jta., o Co1u.e.Clw Reg,fona.l de Educ.acão - CREV - da. 6ª Reg,liio, loea.llzada na clda.de de Pato6, 11ute E6tado. Alt.t. 2Q - E6.ta. Lú en.tJta. em v~go4 na. da:ta d~ 6ua pubLU!IL- cao. Alt.t. 3Q - Revogam-6e IL6 d.u.po6~cõu em eol'LtJtãJu:a.
+Casa de Epitácio Pessoa
 
-Pa.co da. A64emblé:ú.t Leg.U.la.tiv11 do ú.tado ela. PaJUÚba., João PU4oa., ó8 de junho de 1995.
+Lei n° 6.059 de 08 de junho de 1995.
 
-Publlcado Diário Otilclal ~STA OATAn c:: \ 1 ''m, )14 / oç:; /~i~~- ( ;,1bln•le CIYil do Govema dor
+Denomina de Cônego Joaquim de Assis Ferreira, o Conselho Regional de Educação-CRED- da 69 Região, localizado na cidade de Patos, neste Estado.
+
+O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA DO ESTADO DA PARAIBA, faz saber que a Assembléia Legislativa aprovou e eu, fulcrado nos Parágra- 6os 3º e 19, da constituição Estadual, promulgo a seguinte Lei:
+
+**Art. 1º** - Fica denominado de Cônego Joaquim de Assis Ferrei ra, o Conselho Regional de Educação - CRED - da 69 Região, localizado na cidade de Patos, neste Estado.
+
+**Art. 2º** - Esta Lei entra em vigor na data de sua publicação.
+
+**Art. 3º** - Revogam-se as disposições em contrário.
+
+Paço da Assembléia Legislativa do Estado da Paraiba, em João Pessoa, 08 de junho de 1995.
+
+Thecks seis aRes De Lima
+
+Presidente em Exercicio Publicado Diário Oficial
+
+- RETOR 95 horasa. rublaate Civil do Governador

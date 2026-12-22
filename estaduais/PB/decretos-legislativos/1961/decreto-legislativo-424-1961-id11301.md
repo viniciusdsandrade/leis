@@ -13,18 +13,56 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 424, de 01 de dezembro de 1961
 
-ESTADO DA P A .RAIBA
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-DIARiO OFICiAL OIARIO OFICIAL Sexta-feira 29 de Dezembro de i '',16 ':
+ESTADO DA PARAIBA
 
-DEC RETO LF.GI~"'ATIVO N , 424, DE 1<:l, V~·tc"\ tol".hnent<:. o Decreto L egislativo n. 42'1. de 10. de DEZEMBRO DE 1961 -d cZt:H: bl'C d e 1961 oriundo do i-'rojcto de Lei 11. 434161, qUo} Cr ia o mun: c! pi n de S. Bl'nto d e p o :· ~").'{ cr io LI munidp.o de S. Bento dI: Pombal c dl\ outras provi. dênciu.!'. prevalec.cntlú-me da atdibuição que me confere o art. C P O D'EFt lEo rSL1\Ti VO DO t::-·STADO DEC RET.-\. : :.- :.!. ll\(lFO II , da Constituição do Estado . () Chefe do P oder l"ZxecuUvo, cônscio das suas mais graves :~rt. : 0. - F ico' c r ia do o mw' ic:pio d e 2 . Ben to , tCI. -i· POr t t'\*Wl ~'hbi1i d a des perfeitamente irmanoclo com Q8 9.11seios à2 C,('(~ (\ n !";\' (l'ld fl d n m esmo n orr:.c Que pa~ z'l ~il Ú C;.\~ e&ol: -'., co;- fo-rnant:ip:.içe." política de vârias localidades paraibanns, vem ,jcbo;l,. d:tndo :Õ CCllhimento a ta is pretensões, sempre que elas se r e· ~ ;W ;i;!r ü rn [l'n :"<) - O lll;'lIliciPlo rl c 'b i ,'7"3 ( ; nll';', \_ 'l~·tt' m do:! cU:l h o inequ h'oca dê fidedignidade, frente às ciro P i\l';"\;,): l':;'CO U ' !l iCO - O nlll !c1p iO d e :3. BC' n~ o . n:... , ,:-:~~,~, .. ::-c ur.s;:;inci:1s d a 1101';:1 c:. ue :.llra VCS5amos. E não serin licito fugir ~~:rú os ~ cg'u i ntes 1imites: .: C'~~ " N :entação jl\. q ue c l:l lrauz um legitimo sentimento da
+DIARIO OFICIAL
 
-IlO :: l:1. com o nwnicipio rl f' vórz~a Com p:'ida: ~ !nl i. (;'ikti,';), de signif icação civicrt e histórica a um sÓ tempo. l~ ( 1 pçcn t c n J1l'.micjpio rl t , C urem:'! :,;; " O munidu; J :J,c E un redar p or ém , pelo caminho da genera lização, sem a \. · f. ~7 (' 1! Cpmpr;r!a !'C'io Rio Pinn::ó: a ll ÚIJ Sc cautel~sa e co r reta de cada caso E:m concreto, seria f, '~ " "c e. ll!c o munic!pio de i\'Ia lta ; ntol'lI1l"1 do.:s mais \:ondenáve is, que poderia conduzir - o Exec.uti- r'\ ,; N () rl~ I'rm <'! ~n \l n ic J u !" âe '?o mh p. l . :.l p :l. r ti~· .; \ p :- Q~ " crllit<:S ncerb",s. ...,ri ~ôt d(' ~it i o nté Al ~o dfi o, N::, c«so em estud o nã,:, vejo outro recurso senúo o de "\1'1 . Zn, - 'Er:q t1 a n t 6 11 :1:,\ St' \''' l'if icarl'm as e lc j ç\,·, ~ lJ :.:.nl j ~('r ll r s:mç fio . em tod os os seUg têrmos, ao Ato do Legisla- ? !"c i d l 0 , Vi ce-Prefei to c Verea dores. u P od e r E xeo:t:.l l" ") .:J.o U': (· po r dlJis m otivos fUi'ldamentais: , o n :. r" tlniclpio s('rl\. cx crci rl n plJl' um Prefeito J1 Qm !!:\Of) pel e l v. 1 ri lo c:1 l!tlnde q ue se pr etend e elevar à categoria. de ( ~ o n:. rtm do r do Esb,(lo . n otn!. ale m das atr ibu ições p "~ Y J .:itM) c:d ~, c.e , nem ~ cquer é distrito adm inistrativo; e m lei, .... l nbo rll~ ti. o Or(' :trnC!1to (' expcdir~ DI:erlllos I..c;o; ,,;.. 1 .· mesmo que fo sse em razão de circunsUmCiag 10gai.5 rd ~ r c tl(hiln", d~ C:imara Municip<!L e j urídica S, .. {,o ~ cuniria os requisitos minimos exi- !~ rl. 30. - A... l"içÕf'S p:tr::a Prdeito, Vicc.pre[('ito .:: Vc . h:d os para. fn.:i l· da prerrogativa de independênci:l n a da re!: rcali n.l'\_ !:c . ii o <' m c1êl t.n d :os i:mada pc!o Tribul~a ;. ?.e , p oli tiCa. face aOS nspectos qualificativ os e quantlta . ;:::i.JII i, 1 Ele itora l, d e ul!õl'do l!'-Itn :t L('gis1acüo l'm vigor. u vas d <! ~ SU:13 condições dcmográfíaz, t:conômicas e Par:i!!rllrO U'llleO - S era (ie sc!c lI ) C· num ero de \; : r~ :t. soc ía is ô('res fI Cã m ar:\ Mun icipal do municipio - ra criado. : 1;0.1 o VETO que u ~a a pon ho a o DeCreto de qu e se trata. !"1e=\',;J va.",e à Assem blé ia Legislativa, para os devidos fins .
+DIARIO OFICIAL -- Sexta-feira 29 de Dezembro de 196:
 
-t . ... 40. - Fk.2. eXt lfi to o Suh-ComissR!'iado d e P Olícia do (:d m: o d is. trito de S. Bento e C':'iado em seu lugar, o Com!!! ~:; : i:· d.:> ci.~ P oli cia do mu ni clpio ora cri?do. -\ :-t . ~o . - F ica ma ntido o Cartório de Registro Civil d :l~ ?('~.~I),.1 .s Ne tllr~is .I!' anü go di s trito de S. bl::nto, l'csp e itado~ l';: {;in>ito!: do a t ual ~erv en\ uàrio. ;.., r\ Co. - P ara oco rr cr às despe!!!:,g rom o. cXeCUçu6 d n l~rt:. \':li (,: Le i. fiC a o Pode r ';::xecutlvo nutorizado a abrir :, l.r l·d jt" <.:~pcci a J d~ CrS 300.000,00 (tre7.entos mi l cruzeiros). l. rt. 'ia . -- A instal ação do municipio de S50 Banto dar ?t:-;'I : l'in ,,, l:;O) dios !'!pôs :l publiCa ção desta L (! i, re\'ogadas a.'J di .p O~lÇL'Õ S em contrnrlo.
+| DECRETO LEGISLATIVO N. 424, DE 10. De | Voto, totalmente. o Decreto Legislativo n. 424. de 1o. de |
+|---|---|
+| DEZEMBRO DE 1961 | dezembro de 1961 oriundo do Projeto de Lei n. 434/61, que |
+| Cria o municipio de S. Bento de Pombal | cria o municipio de S. Bento de Pombal e da outras provi. |
+|  | dências, prevalecendo-me da atdibuição que me confere o art. |
+| C. PODER LEGISLATIVO DO ESTADO DECRETA: | 52, inciso II, da Constituição do Estado. |
+|  | • Chefe do Poder Executivo, cônscio das suas mais graves |
+| Art. :O. - Fica criado o municipio de 3. Bento, tendo por | responsabilidades perfeitamente irmanado com os anseios de |
+|  | emancipação política de várias localidades paraibanas, vem |
+|  | dando acolhimento a tais pretensões, sempre que elas se re- |
+|  | restem de cunho inequívoco de fidedignidade, frente às cir. |
+| rigrato Unico - O municio de sento, ape | ircunstincias da hora que atravessamos. E não seria licito fugir |
+| tera os seguintes limites: |  |
+| Ao Sul, com o município de Vórzea Comprida: | alma coletiva, de significação cívica e histórica a um só tempo. |
+| Ao poente o município de Curemas e o municipio de | Enveredar, porém, pelo caminho da generalização, sem |
+| Várzea Comprida peio Rio Piancó: | nálise cautelosa e correta de cada caso em concreto serla |
+| A Nascente o municipio de Malta; | norma das mais condenáveis, que poderia Conduzir o Executi- |
+| Ar Norte com s municole de Pombal, a partir da pro- | a críticas acerbas. |
+| *riedade sitio até Algodão. | No caso em estudo não vejo outro recurso senão o de |
+| Art. 20, — Enquanto não se verificarem as eleições para | regar sanção, em todos os seus têrmos, ao Ato do Legisla. |
+| Prefeito, Vice-Prefeito e Vereadores. o Poder Executiva da | tive, por dois motivos fundamentais: |
+| novo municipio será exercido por um Prefeito nomeado peio | 1u.i a localidade que se pretende elevar à Categoria de |
+| Governador do Estado, o qual além das atribuições previstas | cidade, nem sequer e distrito administrativo; |
+| ena lei, elaborará o Orçamento e expedira Decretos Leis "ad. |  |
+| referendum", da Câmara Municipal. |  |
+| Art. 30. — As leições para Prefeito, Vice Prefeito o Ve. |  |
+| rendores realizer-se.ão em data designada pelo Tribunal Re. | política, face |
+| gional Eleitoral, de acôrdo com a Legislação em vigor. | condições demográffas, econômicas e |
+| Parágrafo Unico -- Será de sete (7) o número de Verta- |  |
+| deres a Câmara Municipal do município -ra criado. | Do o VETO que ora aponho ao Decreto de que se trata. |
+|  | Devolva-se à Assembléia Legislativa, para os devidos fins. |
 
-P3<;O d<i Assembléb Legislativa d o Estado da Paralba , em II dt: ~ :!'z t;:mbr o de 1961.
+in. 4o. — Fica extinto o Sub-Comissariado de Polícia do extinto distrito de S. Bento e criado em seu lugar, o Comis saindo de Polícia do municipio ora criado.
 
-~~. :.~ , lNA' (:TO JOSE' F'El".LU~A \_ Presidente - Antônio Montenegro - lo. Secretário :\ :05 . Ass. .- Orland o CuY3tcanH - 20 , S\::cretário
+Art. Go. — Fica mantido o Cartório de Registro Civil das Pessoas Naturais do antigo distrito de S. bento, respeitados es rireitos do atual serventuário.
+
+**Art. 6o.** — Para ocorrer às despesas rom a execução da presente Lei, fica o Poder Executivo autorizado a abrir o crédito especial de Cr$ 300.000,00 (trezentos mil cruzeiros).
+
+Art. To. -- A instalação do municipio de São Bento dar será erinta (30) dias após a publicação desta Lei, revogadas as disposiçeõs em contrárto,
+
+ic de dezembro de de bendita Legislativa do Estado da Paraiba, em)
+
+AsS. - INACIO JOSE FELIUSA — Presidente Ass. Antônio Montenegro — 10, Secretário Ass. - Orlando Cavalcanti - 20. Secretário
 
 VETO

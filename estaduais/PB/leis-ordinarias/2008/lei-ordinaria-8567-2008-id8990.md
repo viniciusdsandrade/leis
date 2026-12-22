@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.567, de 10 de junho de 2008
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 LEIN" s.567 ,DE 10 DE JUNHO DE2008
 
 Dlspile sobre o Programa Gol de Placa, no Estado da Paralba, e dá outras providências.

@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 7.181, de 04 de dezembro de 2002
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 LEI N. 0 7 .181 , DE 04 DE DEZEMBRO 2002
 
 Autoriza o Governador do Estado da Paraiba, através da Companhia Estadual de Habitação Popular - CEHAP - e do Instituto de Previdência do Estado da Paraiba - IPEP, a instrumentalizarem a transformação dos atuais Contratos de Promessa de Compra e Venda dos mutuários dos Conjuntos Mangabeira VII, em João Pessoa, Raimundo Asfora e Chico Mendes, em Campina Grande, além de outros a critério da CEHAP, em Contratos de Arrendamento Imobiliário Especial com Opção de Compra, e dá outras providências.

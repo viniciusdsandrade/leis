@@ -13,26 +13,26 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.922, de 06 de outubro de 2009
 
-C;ef titi c.: O , para os devIdos fllls. que ~~ St t..
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI foi publicada nQ. DOE, nesta Data
+Certifico, para os devidos fins, que este
 
-\_ 113ri (.~d~-;!;-'~ - :. '0 ; \fl}jO)lr:\_, GerêncIa Executiva de Registro de At05 e I ;"n l<.l('lci'O c1:;. Casa Civil 00 G0ve!"n:'1(JD'
+LEI foi publicada no DOE, nesta Data 10 (00 Paliomi Gerência Executiva de Registro de Atos e + castacão da Casa Civil do Governador
 
-LEI N". 8 . 922 DE 06 DE OUTUBRO DE 2009 AUTOlUA: DEPUTADO RICARDO BARBOSA
+LEI N°. 8.922 DE 06 DE OUTUBRO DE 2009
 
-Fica denominada de Cc!. \Volgrand LOI'dão P into a Organ ização Policial Militar OPM, localizada no município de Guarabira, neste Estado.
+AUTORIA: DEPUTADO RICARDO BARBOSA
 
-o GOVERNADOR DO ESTADO DA PARAÍBA:
+Fica denominada de Cel. Wolgrand Lordão Pinto Organização Policial Militar OPM, localizada no município de Guarabira, neste Estado.
 
-Faço sa ber que o Poder Legislativo decreta e cu sanciono a seguinte Lei:
+O GOVERNADOR DO ESTADO DA PARAÍBA:
 
-**Art. 10** fica denomi nada ele Cc!. Wolgl'alld Lordão Pinto a Organização Militar - OPM, local izada no município ele G uarabira, neste estado,
+Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-Art. 2" Esta Lei entra em vigor na data de sua publicação.
+**Art. 1°** Fica denominada de Cel. Wolgrand Lordão Pinto a Organização Militar - OPM, localizada no município de Guarabira, neste estado.
 
-PALÁCIO DO GOVERNO DO ESTADO DA
+**Art. 2°** Esta Lei entra em vigor na data de sua publicação.
 
-,11115.;) PARAÍBA, em João Pessoa, 06 de out ubC'Q Pmdam,," d, R'P,"li": de 2009; 121' da
+PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 06 de outubro de 2009; 121ª da Proclamação da República.
 
-mÇk"mo~.~ Governador
+Governador

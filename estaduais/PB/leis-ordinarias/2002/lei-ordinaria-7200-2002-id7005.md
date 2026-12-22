@@ -13,24 +13,28 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 7.200, de 17 de dezembro de 2002
 
-Publicado Di6rio Oficial DESTA DATA Em, .J} / Ji1 ô~ GAltNETE CML DO GOVERNAõôR
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
+
+Publicado Diário Oficial
+
+DESTA DATA 17/ 12/02 EM,. GABINETE CIVIL DO GOVERNADOR
 
 ESTADO DA PARAÍBA
 
-LEI N.0 7. 200 DE 17 DE DEZEMBRO 2002
+LEI N.° 7.200 DE17 DE DEZEMBRO 2002
 
-Concede o Título de Cidadania Paraibana ao Senhor Sérgio Giorgettl e dá outras providências.
+Concede o Título de Cidadania Paraibana ao Senhor Sérgio Giorgetti e dá outras providências.
 
 O GOVERNADOR DO ESTADO DA PARAÍBA:
 
 Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei;
 
-**Art. 1º** - Fica concedido o Título de Cidadania Paraibana ao Empresório Sérgio Giorgetti, Diretor-Presidente do Grupo Makro.
+**Art. 1°** - Fica concedido o Título de Cidadania Paraibana do Empresário Sérgio Giorgetti, Diretor-Presidente do Grupo Makro.
 
-Art. r - Esta Lei entraró em vigor na data de sua publicaçõo.
+**Art. 2°** - Esta Lei entrará em vigor na data de sua publicação.
 
-**Art. 3º** - Revogam-se as disposições em contrório.
+**Art. 3º** - Revogam-se as disposições em contrário.
 
-PALÁCIO DO GOVERNO DO ESTADO DA PARAiBA. em Joõo Pessoa, 17 de dezembro de 2002; 113º da Proclamaçõo da República .
+PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 17 de dezembro de 2002: 113° da Proclamação da República.
 
-•
+OBERTO PAULH GOVERNADOR

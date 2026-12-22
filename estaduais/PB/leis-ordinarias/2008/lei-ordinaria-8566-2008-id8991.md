@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.566, de 10 de junho de 2008
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 LEI No 8.566 ,DE 10 DE JUNHO DE 2008
 
 Autoriza o Governador do Estado a realizar remanejamento de dotações orçamentárias até o valor de R$ 50.000.000,00, em favor da Secretaria de Estado da Saúde, e dá outras providências.

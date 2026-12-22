@@ -13,44 +13,58 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.680, de 17 de dezembro de 1992
 
-li GOVERNO DA PARAÍBA
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI N. 0 s.680 , de 17 de dezembro de 1992
+LEI N.° 5.680 , de 17 de dezembro de 1992
 
-Autoriza o Poder Executivo a instituir a Companhia Paraibana de GÃS- PBGÃS, e dá outras providências.
+Autoriza o Poder Executivo a instituir a Companhia Paraibana de GASPBGAS, e dá outras providências.
 
-O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanc10110 a seguinte Lei:
+O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 12** - Fica o Poder Executivo autorizado a instituir, sob a forma de sociedade de economia mista, de capital au torizado, a COMPANHIA PARAIBANA DE GÃS-PBGÃS, vinculada à Secretaria da Infra-Estrutura, que se regerá por esta Lei e legislação federal pertinente.
+**Art. 1º** - Fica o Poder Executivo autorizado a instituir, sob a forma de sociedade de economia mista, de capital au torizado, a COMPANHIA PARAIBANA DE GAS-PBGAS, vinculada à Secretaria da Infra-Estrutura, que se regerá por esta Lei e legislação federal pertinente.
 
-Parágrafo Onico - A sociedade aludida no caput des te artigo terá sede e foro na cidade de João Pessoa, Capital do Estado da Paraíba.
+Parágrafo Unico - A sociedade aludida no caput des te artigo terá sede e foro na cidade de João Pessoa, Capital do Estado da Paraíba.
 
-**Art. 22** - A Companhia Paraibana de Gás-PBGÃS, terá por objeto: promover a exploração, produção, aquisição, armazenamento, transporte e distribuição do gás combustível e/ou canalizado para todos os usos, observada a Legislação federal aplicável e de acordo com a evolução tecnológica, o desenvolvimento econômico e as necessidades sociais, integrando-se com as demais fontes de energia.
+**Art. 2º** - A Companhia Paraibana de Gás-PBGAS, terá por objeto: promover a exploração, produção, aquisição, armazenamento, transporte e distribuição do gás combustível e/ou canalizado para todos os usos, observada a Legislação federal aplicável e de acordo com a evolução tecnológica, o desenvolvimento econômico e as necessidades sociais, integrando-se com as demais fontes de energia.
 
-**Art. 32** - O Capital Social da Companhia será formado com a participação do Estado da Paraíba, associado, ou não, a ente da Administração Federal, por pessoas jurídicas de direito privado, cujos interesses empresariais e relativos à distribuição de gás canalizado não se conflitem com aqueles da entidade a se
+**Art. 3º** - 0 Capital Social da Companhia será formado com a participação do Estado da Paraíba, associado, ou não, a ente da Administração Federal, por pessoas jurídicas de direito privado, cujos interesses empresariais e relativos à distribuição de gás canalizado não se conflitem com aqueles da entidade a se
 
-CAE/nvs
+CAE / nvs M NICADO NO D. OFICIAL
 
-f '° :;u:1CADO NO D. OFICIAL
+1851B2 \_/ 1999
 
--~T\[TA / !9QS, ~.JINETE ~''""'
+ANNETE CIVA DO GOVERNADO
 
 -2-
 
-lar es que ven ham a par tici par con stit uir , bem com o por par ticu med iant e con trib uiç ões em di- das ativ ida des dir ige nte s, sem pre nhe iro ou ben s imó vei s.
+constituir, bem como por particulares que venham a participar das atividades dirigentes, sempre mediante contribuições em dinheiro ou bens imóveis.
 
-pan hia se- Art . 40 - O Cap ital Soc ial da Com açõ es ord iná rias e 2/3 (do is rá form ado por 1/3 (um terç o) de res erv and o-s e ao Est ado da Par ai terç os) de açõ es pre fer enc iais , pan hia e ao ens ejo de tod o e ba, qua ndo da Con stit uiç ão da Com Soc ial, o con tro le de pel o qua lqu er aum ento futu ro do Cap ital to) do cap ital vot ant e, sem pre men os 51% (cin que nta e um por cen açã o, a qua lqu er tem po, de aco r- juíz o da pos sib ilid ade de cel ebr par tici paç ão do cap ital priv ado do de aci oni sta s, obj etiv and o a os os int ere sse s púb lico s e vi- na ges tão da Com pan hia, resg uar dad óci os e ao asse gur ame nto da ren san do à efi cie nte con duç ão dos neg liza dos . tab ilid ade dos inv esti me nto s rea
+**Art. 4º** - O Capital Social da Companhia se-
 
-pan hia in- Art . 50 - A adm inis traç ão da Com traç ão e uma Dir eto ria, com pos tos cum birá a um Con selh o de Adm inis Est atu to da Com pan hia e na le- na con form idad e com o dis pos to no gis laç ão fed era l per tine nte .
+rã formado por 1/3 (um terço) de ações ordinárias e 2/3 (dois terços) de ações preferenciais, reservando-se ao Estado da Parai ba, quando da Constituição da Companhia e ao ensejo de todo e qualquer aumento futuro do Capital Social, o controle de pelo menos 518 (cinquenta e um por cento) do capital votante, sem pre juízo da possibilidade de celebração, a qualquer tempo, de acordo de acionistas, objetivando a participação do capital privado na gestão da Companhia, resguardados os interesses públicos e visando à eficiente condução dos negócios e ao asseguramento da ren tabilidade dos investimentos realizados.
 
-ser -lh e- Art . 60 - Con stit uíd a a Com pan hia, aíb a, med ian te inst rum ent o con - ão con ced ido s pel o Est ado da Par que tra ta o art igo 20 des ta Lei , tra tua l pró pri o, os ser viç os de s. pel o pra zo de 50 (cin que nta ) ano
+**Art. 5º** - A administração da Companhia in-
 
-de Gás po- Art . 70 - A Com pan hia Par aib ana ras soc ied ade s, visa ndo o êxi to der á par tici par no Cap ital de out . na rea liza ção de sua s ativ ida des
+cumbirá a um Conselho de Administração e uma Diretoria, compostos na conformidade com o disposto no Estatuto da Companhia e na legislação federal pertinente.
 
-or na dat a Art . 80 - Est a Lei ent rar á em vig dis pos içõ es em con trá rio . de sua pub lica ção , rev oga ção as
+**Art. 6º** - Constituída a Companhia, ser-lhe-
 
-PARA!BA, em PALÃCIO DO GOVERNO DO ESTADO DA da Joã o Pes soa , 17 de deze mbro de 199 2; 104 0 da Pro clam açã o Rep úbl ica.
+ão concedidos pelo Estado da Paraíba, mediante instrumento contratual próprio, os serviços de que trata o artigo 2º desta Lei, pelo prazo de 50 (cinquenta) anos.
 
-...Q \_-- <-- ctcE RO LUCENA GOVERNADOR EM
+**Art. 7º** - A Companhia Paraibana de Gás po-
 
-Zen óbio Tos can o de Oli vei ra Sec retá rio da Inf ra Est rut ura
+derá participar no Capital de outras sociedades, visando o êxito na realização de suas atividades.
+
+**Art. 8º** - Esta Lei entrará em vigor na data
+
+de sua publicação, revogação as disposições em contrário.
+
+PALÁCIO DO GOVERNO DO ESTADO DA PARAIBA, em
+
+João Pessoa, 17 de dezembro de 1992; 1048 da Proclamação da República.
+
+depo
+
+CÍCERO LUCENA FILHO GOVERNADOR EM EXERCI
+
+Zenóbio Toscano de Oliveira Secretário da Infra Estrutura

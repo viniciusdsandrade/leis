@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 9.642, de 29 de dezembro de 2011
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 Certifico, para os devidos fins, que esta
 
 LEI foi publicada no DO"" N.", De"",;iQt l ' l" ,', 11 \_~U:;;ç6;-:- RI:IQTbtr;::;'·~1,~;-::J.:', Gerência E"eculi... a de ... Legislação da Casa Ciyjl do Governador

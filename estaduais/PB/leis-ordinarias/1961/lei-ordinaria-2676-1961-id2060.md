@@ -13,58 +13,40 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.676, de 22 de dezembro de 1961
 
-GOV~RNO DA PARA'BA
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI N de 22 de dezembro de 1961 2.676
+LEI N 2.676 de 22 de dezembro de 19 61
 
-Cria o ~lunicipio de So.lg~ dinho e dá outras providencias.
+Cria o Município de Salg
 
-o GOVERNADOR 00 ESTADO DA PARA'BA ' Faço saber qU3 o Pod9r Legi slativo, decret3. e eu sanciono a seguinte Lei ;
+dinho e dá outras providências
 
-Art. l! \_ Fica criado o munidpio de Saluodinho desmembra-
+O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo, decreta e eu sanciono a seguinte Lei:
 
-do do município de Patos, tendo por aéde a atual vila do mesmo nome, que , , passara a cateG oria de cidade. c . • Pn rDc , rufo unico \_ O munlc~p1o de Snlgodinho c' consti tufdo
+**Art. 1º** - Fica criado o município de Salgadinho desmembra-
 
-pelos territ ~ rio B do d i s t rito de igual denominação, C om os me s mos limites
+do do município de Patos, tendo por séde a atual vila do mesmo nome, que passará à categoria de cidade.
 
-'Iue n ê s te s foram estahelecidos pela Lei n! 1.198, de 2 de abril de 1955,
+**Parágrafo único** - O município de Salgadinho é constituído pelos territórios do distrito de igual denominação, com os mesmos limites que a êstes foram estabelecidos pela Lei n° 1,198, de 2 de abril de 1955, que "Fixa a Divisão Administrativa do Estado".
 
-que "Fixa o Divisã o Adminis t rvtivo do EatDdo".
+**Art. 2º** - As eleições para Prefeito, Vice-Prefeito e Verea
 
-**Art. 22** \_ As eleiçõe s 'Para Pr e f e ito, Vice-Prefcito e Vere!!
+deres realizar-se-ão en data designada pelo Tribunal Regional Eleitoral, de acôrdo com a legislação em vigor.
 
-d eres realizar-se-Do em da ta designada pelo Tribunal Regional Eleitoro.l,de
+**Parágrafo único** - Será de sete (7) o número de Vereadores
 
-ncôrdo com a legislnçõo em vigor.
+à Câmara Municipal do município ora criado.
 
-Par~grafo ~ico - Ser~ de sete (7) o nWncro de Vereodoree
+**Art. 3º** - Fica extinto o Sub-Comissariado de Polícia do an
 
-o cD.mnro 1o.Iunicipnl <lo município oro criad o. c
+tigo distrito de Salgadinho e criado em seu lugar o Comissariado de Polí - cia do município ora criado, com os respectivos suplentes na forma da Lei vigente.
 
-Art. 3!! - Fico e xtint o o Sub-ComisB8riado de Poll.cia do 6!!
+**Art. 4°** - Para ocorrer às despesas com a execução da presen te Lei, fica o Poder Executivo autorizado a abrir um crédito especial até a importância de O$ 300.000,00 (trezentos mil cruzeiros).
 
-tiGo dis trito de Sa lGo dinho c crio.do em s eu lugar o Comissariado de Poli - , cia do municipio oru criud o , c om os re spectiv os s uplentes na f o rntEl da Lei
+**Art. 5º** - Esta Lei entrará em vigor na data de sua publicação, devendo a instalação ocorrer com a posse do Prefeito nomeado pelo Go - vernador do Estado.
 
-vig ente.
+Palácio do Govêrno do Estado-dá Paraíba, em João Pessoa, 22 de Dezembro de 1961; 72º da Proclamação da República.
 
-• ,
+Logo.
 
-Art. 4~ - PaTO ocorrer as dcspes68 com a execuçno do prese~
-
-te Lei, ficu o P<"l'Clcr Executivo llut 0rizado fi flbrir um crédito especial oté n
-
-importiincia de a:S 300.000,00 (trezentos mil cruzeiros).
-
-Art. S~ - Esta Lei entrará em vigor na data de sua [>uhlica-
-
-çoo, devendo a instalDção ocorrer Com a posse do Prefeito naneado pelo Co \_
-
-vernador do Estado.
-
-PDl~cio do Covêrryo do
-
-de Dezemhro de 1961; 722 do Proclama
-
-.,/
-
-.• . . :. i A
+....id /'m.24//2/1961

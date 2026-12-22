@@ -13,24 +13,46 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 9.920, de 21 de novembro de 2012
 
-ESTADO DA PARAíBA
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI N" 9. 920 , DE 21 DE NOVE MBRO DE 2012 AUTORIA: DEP UTADO ASSIS Q UINT ANS
+Cerifico, para os devidos fias, que esta
 
-Dispõe sobre o direito à licença para funcionários públicos que tivcnun companheiras Oll esposas mortas ali incapacitadas permanentemenle após o parto.
+Gerência taroova
 
-o GOV ERN ADOR DO EST ADO DA PARArn A:
+|  |  |  | ESTADO DA PARAÍBA | e Logistaçãu zicsa Ci / Sovernater |
+|---|---|---|---|---|
+| LEI N° | 9.920 | , DE | 21 DE NOVEMBRO | DE 2012 |
 
-Faço saber qu e o Poder Legislali vo decreta c eu sanciono a seguinte Lei:
+AUTORIA: DEPUTADO ASSIS QUINTANS
 
-Ario 10 Os funcionári os pú blicos do Es tado da Paraíba que duranle o u após o nasc imenta de seus fi I110s, perd eram suas esposas ou co mp anh eiras . po r mort.e ou incapacidade f ísica ali me nt a l permancnte. poderão requi silar o d ire ito à licença igual à licença mate rnidade ex isten te em Lei.
+Dispõe sobre o direito à licença para funcionários públicos que tiveram companheiras ou esposas mortas ou incapacitadas permanentemente após o parto.
 
-Ar!. 2" Esse d ireito poderá ser exe rcido se o óbito ou situação de inca pac idade permanente ocorrer no te mpo prev isto de licença matern idade da espusa ou co mpanhe ira, deve ndo ser cu nced idu ao pai () tem po restante. Se aco ntecer no parto, a co ncessão se rá de te mp o in tegral.
+O GOVERNADOR DO ESTADO DA PARAÍBA:
 
-**Art. 3°** Esta Lei será reg ulament ada po r Decreto elo Poder Exec utivo.
+Faço saber que o Poder Legislativo decreta e eu
 
-Ar!. 4 0 A presente Lei entra em vigor na dat a de sua pu blicação.
+sanciono a seguinte Lei:
 
-PALÁCIO DO GOVERJ"l"O DO ESTADO DA PARAÍBA, em JOã~SSOa, 21 de . ele 2012; 124 0 ela Proc lamação d a Rer bJ~
+**Art. 1°** Os funcionários públicos do Estado da Paraíba
 
-RICARDO VIEIRA COUTINHO G owrnudor
+que durante ou após o nascimento de seus filhos, perderam suas esposas ou companheiras, por morte ou incapacidade física ou mental permanente, poderão requisitar o direito à licença igual à licença maternidade existente em Lei.
+
+**Art. 2°** Esse direito poderá ser exercido se o óbito ou
+
+situação de incapacidade permanente ocorrer no tempo previsto de licença maternidade da esposa ou companheira, devendo ser concedido ao pai o tempo restante. Se acontecer no parto, a concessão será de tempo integral.
+
+**Art. 3°** Esta Lei será regulamentada por Decreto do
+
+Poder Executivo.
+
+**Art. 4°** A presente Lei entra em vigor na data de sua
+
+publicação.
+
+PALÁCIO DO GOVERNO DO ESTADO DA
+
+PARAÍBA, em João-Pessoa, 21 novembro . de 2012; 124° da Proclamação da República. ralo Cala
+
+RICARDO VIEIRA COUTINHO
+
+Governador

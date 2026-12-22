@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 9.292, de 20 de dezembro de 2010
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 .i:\_::::.;;';Ii ~ 8'i ;;::: / '.. ;: " ' : :: ~ ',: ~ i.' :'I ·.~ i ê! E) ('!i~~1 !Y/t. . ,~" l'; .. . " d r ': !l"" ::',:;:, ,:' f ': " ." " :., ,,,'; -,'
 
 LEI N° 9.292 , DE 20 DE DEZEMBRU DE 20111 AUTORIA:DEPUTADO LINDOI.FO PIRES

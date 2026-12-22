@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 7.891, de 07 de dezembro de 2005
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 f')jlDI IC/\íl:J NO PJ;\r\10 OFICJAL NLS'!f\ DATA
 
 fM , C' , OJ1L ' f J( I OS ESTADO DA PARAÍBA e,,, c1vd ctu Gov;;"ij~d,-0;: ASSEMBLEIA LEGISLATIVA "Casa de Eoitácio t'e>suu

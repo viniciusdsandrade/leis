@@ -13,56 +13,32 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.662, de 22 de dezembro de 1961
 
-GOV~RND DA PARAIBA
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI N.2.662 dl 22 de dezembro de 19 61
+LEI N. 2.662 de 22 de dezembro de 19 61 Cria o município de São José dos Cordeiros e dá outras providên - cias.
 
-Oria O munioípio de são José dos Oordeiros e dá outras providên - eias.
+O Governador do Estado da Paraíba:
 
-o Governador do Estado da Para(ba:
+Paço saber que o Poder Legislativo decreta e eu san ciono a seguinte Lei:
 
-Paço saber qus o Poder Legislativo decreta e eu sao- oiono a seguinte Leil
+**Art. 1º** - Fioa criado o município de São José doa Cor deiros, desmembrado do município de São João do Cariri, com séde na atual vila do mesmo nome, que fica elevada à categoria de o1- dade.
 
-~ioa Art. la - oriado o município de são José dos Oor
+**Parágrafo único** - O município de São José dos Cordelroa é constituido pelos territórios do distrito de igual denominação e do distrito de Pirari, com os mesmos limites que a êstes foram estabelecidos pela Iel nº 1.198, de 2 de abril de 1955, que "Fixa a Divisão Administrativa e Judiciária do Estado".
 
-deiros, desmembrado do munioípio de são João do Oariri, oom séde
+**Art. 2º** - As eleições para Prefeito, Vice-Prefeito Vereadores realizar-ge-ão em data designada pelo Tribunal Regional Eleitoral, de acôrdo com a Legielação em vigor.
 
-na atual vila do mesmo nome, que fioa elevada a oategoria de ci- dads.
+**Parágrafo único** - Será de sete (7) o número de Vereadores à Câmara Municipal do município ora criado.
 
-**Parágrafo único** - O município de são José 40s Oordei- roa é constituido pelo. territórios do distrito de igual 4enomi- - e do distrito de Pirari, com os mesmos limites que a estes naçao
+**Art. 3º** - Fica extinto o Sub-Comissariado de Polícia do antigo distrito de São José dos Cordeiros e criado em seu lugar o Comissariado de Polícia do município ora criado, com o8 respetivos suplentes, na forma da Iei vigente.
 
-foram estabeleoidos pela Lei na 1.198, de 2 de abril de 1955,que
+**Art. 4º** - Para ocorrer às despesas com a execução da ADLICATO RJ D.O.
 
-·Pixa a Divisa0 Administrativa e Judioiaria do Estado· o
+IOTA IAA TE 23|12 / 1961 Rep Em.
 
-Art.2a - As eleiçoe8 para Prefeito, Vice-Prefeito e - em data designada pelo Tribunal Regio- Vereadores realizar-se-ao nal Eleitoral, de aoôrdo com a Legislação em vigor.
+GOVERNO DA PARAÍBA
 
-**Parágrafo único** - Será de sete (7) o número de Vereadores à OÂmsra Municipal do município ora criado. Art. )a - Pioa extinto o Sub-Oomissariado de Policia
+presenteLei, fica o Poder Executivo autorizado a abrir um orédito especial até a importância de @$300.000,00 (trezentos m11 cruzeiros).
 
-do antigo distrito de Sao Jose, dos Oordeiros e criado em seu lugar o Oomiesariado de Policia do municípiO ora criado, com os respeotivo. suplentes, na forma da Lei vigente.
+**Art. 5º** - Esta Lei entrará em vigor na data de sua publicação, (... VETADO).
 
-**Art. 4** 8 - Para ocorrer ,as despesas com a execuçao - da
-
--,.. - . \_ - . ' ,\_,.,." 'r-'I ;':."! ILO . .L V.l)!.. I ~ , . ~ ' 1-1
-
-. ..- . ~-. , \ ' ' ". " . . • - '.
-
-.. . . ,. "" "\ "'t •
-
-\
-
-r Gl J.,~ /.). h ... j 19\_G.. . .~. . f;.m . . L ....... \_ •. \_ . \_
-
-L -.\_ \_ \_ \_ \_ \_ \_ \_ \_ \_ \_ \_ \_\_ \_
-
-GOVERNO DA PARAfsA
-
-preaenteLei, tioa O Poder ExeoutiTO autorizado a abrir wa ore- dito espeoial até a iaportânoia de at300.000,OO (trezentos mil oruzeiros).
-
-**Art. 51** - Bsta Lei entrará e. vigor na data d. eua
-
-publioaçao, ( ••• ) .
-
-**Art. 61** -
-
-s. as disposiçoea em oontrario. Paláoio do Govêrno do Estado da Paraíba, •• Joao Pe~ - aoa, 22 de dezembro de 1961; 721 da Proolamação da Repúblioa.
+**Art. 6º** - Revogan-se as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Peg 80a, 22 de dezembro de 1961; 728 da Proclamação da República.

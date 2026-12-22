@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 9.858, de 13 de julho de 2012
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 Certifico, para os devidos fins , quo esta
 
 LEI fo i publi c ada n o D O"' . Nesta Data, -ÍlLX?.:+\_.L.2:~ 12- ~ C/Cn0\ ç}~~...6 ')0\ ... . ~. Gerênci a Executiva de Registro de Ato" e Leglala<;l!o da C asa Civil do Gove mador

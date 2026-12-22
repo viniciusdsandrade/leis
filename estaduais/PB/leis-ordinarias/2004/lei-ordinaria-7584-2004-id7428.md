@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 7.584, de 31 de maio de 2004
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 REPUBLICADO DIÁRIO OFICIAL PUBLICADO DIÁRIO OFIClAL DESTA DATA NESTA DATA
 
 Em fJ.1. I ()é J()~ em, éJ:f? I Qp I 0~ r~NETE CIVIL oo GVERNADP ESTADO DA PARAÍBA

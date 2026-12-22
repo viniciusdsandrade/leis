@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 7.545, de 29 de abril de 2004
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 llUBLICADO DlAl\ID IWi<:!AL NESTA DATA
 
 Em. '.30J..í2~ LÚY GABINETE CIVIL OOGOVEflt<AOOA

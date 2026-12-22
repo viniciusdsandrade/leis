@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 9.796, de 14 de junho de 2012
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 Certifico, para ôsdevidos fins, que esta
 
 LEI foi publicada no DOE, Nesta W\*rjf.&t» O&À &£& . » \* Gerência Executiva de Reo'Stro d«k\c >o Legislação da Casa Civil do Governador

@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.205, de 12 de abril de 2007
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 C:ertlfico, para os dévidos fins, que esta LEf~i publicada no DOE, nesta-Data
 
 . a::L~f ; ;c:- Gerência Executiva de Registro de Atos e . ESTADO DA PARAÍBA -.-e~-,,..,.":':,"~ Casa Civil do Gove~dor

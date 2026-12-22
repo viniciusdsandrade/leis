@@ -13,18 +13,28 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 9.290, de 17 de dezembro de 2010
 
-LEI N° 9 .2 90 ,DE 17 DEdeze mbr o DE 2010 AlJTORIA:DEPUTADO RUY CARNEIRO
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Reconhece de Utilidade Pública a APCB - Associação para Progresso das Comunidades e Bainos, localizada no Municipio de João Pessoa, neste Estado.
+Certifico, para os devidos fins, que esu
+
+LEI foi publicada no DOS, nesta Date 220/0
+
+a re: Cana Civlido Governador
+
+LEI N° 9 , DE 17 DEdezembro DE 2010
+
+AUTORIA:DEPUTADO RUY CARNEIRO
+
+Reconhece de Utilidade Pública a APCB - Associação para Progresso das Comunidades e Bairros, localizada n Município de João Pessoa, neste Estado.
 
 O GOVERNADOR DO ESTADO DA PARAÍBA:
 
-Faço saber que o Poder Legislativo decreta e eu sanciono a Seb'llinte Lei:
+Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-Art. l° Fica reconhecida de Utilidade Pública a APCB - Associação para Progresso das Comunidades e Bairros, localizada no Município de João Pessoa, neste Estado.
+**Art. 1º** Fica reconhecida de Utilidade Pública a APCB - Associação para Progresso , das Comunidades e Bairros, localizada no Município de João Pessoa, neste Estado.
 
 **Art. 2°** Esta Lei entra em vigor na data de sua publicação.
 
-PALÁCIO DO GOVERNO DO ESTADO DA.Jl.k.I("A , ÍBA, em João Pessoa'17 deóezembro ,de 2010; 1220 dll Proclamação da Repúbl".ca.
+PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 7 dedezembro , de 2010; 122° da Proclamação da República.
 
-n ,.jji// JOSÉ~~6 fffltmA Gov nador
+Jos Arit

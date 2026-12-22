@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 116, de 21 de janeiro de 2013
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 Casa de Epitacio Pessoa
 
 LEI COMPLEMENTAR N' 116, m~ 21 DE JANEffiO DE 2013. AUTORIA: DEPUTADA LÉA TOSCANO

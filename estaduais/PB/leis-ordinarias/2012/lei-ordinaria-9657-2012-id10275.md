@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 9.657, de 06 de janeiro de 2012
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 C,rtifico, para os devidos fins, que esta
 
 LEI foi publicada no DOE, Nesta Ddte,'/50 ,a..-I., O· \_.IJolO f..r( ow,\_." ... ( 'r\_\_' \_---1.....::.' ' 0 \ í./l' ( ' -' O, Gerência EAocutlva do Registro da Atos e i.eSi8laçao ~~....Civlt do \_~

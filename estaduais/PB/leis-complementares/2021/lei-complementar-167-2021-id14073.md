@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 167, de 20 de maio de 2021
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 Certifico,para os devidos fins que esta
 
 LEI COMPLEMENTAR foi publicada no . OE NestaData ~~ I o51:203=:1 D -' ~ Z?- C/010\ =~ VQ\. Gerênci~ Executiva d~ ~egistro de Atos : Leaislacao da Casa C1v1I do Governado

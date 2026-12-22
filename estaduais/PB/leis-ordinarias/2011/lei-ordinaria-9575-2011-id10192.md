@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 9.575, de 07 de dezembro de 2011
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 Certifico, para os devidos fins, que esta
 
 LEI foi publicada nO DOE, NestDa",...D.~i l 11QJ~ .L\_. ............. • " I" /r \_ .~'Jç~/,\_,.\_ . .CA\.~~\_.~~~~ Gerência [XOClJti\'.;1 cu H€;~j!'.>tlo d" A.o" e Legislação da Casa Civil <.lo GOlJernador

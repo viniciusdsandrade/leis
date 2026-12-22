@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 9.671, de 15 de março de 2012
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 Certifico, para os devidos fins, que esta
 
 LEI foi publicada no DOE, Na,," D,". jt:1,.Qª---L.1~ \_.J./Z,'JQI\_M C) q \_\_ .f.~ Geré(,c i : i:,,'-, o• • • r,!, ',: ••d .. e ".~ ,~lo' gi~,l:o Ato~ Legislaç.ào dJ (;;J~a Civil do GOl/'ernador

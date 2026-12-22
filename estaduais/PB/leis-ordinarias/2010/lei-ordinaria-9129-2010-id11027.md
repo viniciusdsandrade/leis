@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 9.129, de 27 de maio de 2010
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 -;er,~r"~ia t ..\CC"t: \1:;1 ;:JoB HeCi3l ,) .)1:' ;\Ios E: '. f:r;''':~lç!:lO O;, Ca~w C!"H ,Xr;· C,)Vi..m1>,Ory
 
 LEI N° 9.129 , DE 27 '\* DE AUTORIA: DEPUTADO ASSIS QUINTANS MAIO DE 2010.

@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 9.306, de 29 de dezembro de 2010
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 LEI N° !).306 ,DE 29 DE DEZEMBRO DE 2010 AUTORIA: DEPUTADO ASSIS QUINTANS
 
 Dispõe sobre a obrigatoriedade de disponibilização nas agências bancárias de caixas eletrônicos adaptados para dcficicntes físicos e eadeirantes.

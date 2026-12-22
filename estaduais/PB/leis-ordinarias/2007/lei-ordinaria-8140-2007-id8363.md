@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.140, de 05 de janeiro de 2007
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 PUBLICADO NO DIARIO OFICIAL NESTA DATA .. Z EM:····· ...........I....Q ..J.,A I L:} Casa Civil d G······ .1J ····-- ESTADO DA P ARAIBA o overnador Ve;t\_"-
 
 LEIN° 8.140 ,DE os DE JANEIRO DE2007

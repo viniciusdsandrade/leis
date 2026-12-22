@@ -13,26 +13,28 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 9.019, de 30 de dezembro de 2009
 
-LEI IU:J ,,/., "." ,,:.!"
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-.:3:L.J..L.2.. ,-<//g ., "!!] . M~"i.J1Y,.\_:.;h'0.>-ê'.,;:,. "':"'p~ ...,....\_.
+Certifico camos devedal. 01: 151i
 
-W ESTADD DA PARAlsA
+3112 219
 
-LEIN. 9.0J9 DE,:1O DE m;ZEMHHO DE >'00'1
+ESTADO DA PARAÍBA
 
-AUTORIA: DEPUTADO RANIERY PAULlNO
+LEIN. 9.019 DE, 30 DE DEZEMBRO DE 2009
 
-Concede o Titulo de Cidadão Paraibano ao Senhor Alain Moszkowicz.
+AUTORIA: DEPUTADO RANIERY PAULINO
 
-O GOVERNADOR DO ESTADO DA PARAisA:
+Concede o Título de Cidadão Paraibano ao Senhor Alain Moszkowicz.
 
-Faço saber que o Poder Legislativo decreta c eu sanciono a seguinte lei:
+O GOVERNADOR DO ESTADO DA PARAÍBA:
 
-**Art. 1°** Fica concedido o Titulo de Cidadão Paraibano ao Senhor /\Iai~' Moszkowicz. pelos serviços prestados ao Estado da Paraíba.
+Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte lei:
 
-Art. 2" Esta Lei entra em Yigor na data de sua publicação.
+**Art. 1º** Fica concedido o Titulo de Cidadão Paraibano ao Senhor Alar Moszkowicz. pelos serviços prestados ao Estado da Paraiba.
 
-PALÁCIO DO GOVERNO DO ESTADO DA PARAisA. em J030 Pessoa, 30 de de 7009, 121 0 da Proclamação da República (ier.embro
+**Art. 2°** Esta Lei entra em vigor na data de sua publicação.
 
-.J()SÉ~&~) Governador de Estado
+PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 30 degezembro de 2009, 121° da Proclamação da República.
+
+Governador de Estado

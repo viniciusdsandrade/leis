@@ -13,26 +13,28 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 9.269, de 17 de dezembro de 2010
 
-·\* . Ge rl:":í; ::! ~ . i7~ ;::: .:i [;·;;':: dt, n-: : ní .;;!',·;) .... :\~: .,·,t-:;--:.: a
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI N° 9 .2 69
+Cartieo, para os devidos tis. 0ue estr 1.E: loi publicada no DOE, Rosta Data 18 -- 120/0
 
-, DE 17 DE dez e mb ro l P '· i l .'::~i:0i) ,j.jj CC5 :";; CI\.'I! .-k· i';' :Nt::;i8Q(:'
+Gerencie E-acutiva de Registro de Atos o temstocão da Casa Civil do Cavomado'
 
-DE 2010 AUTORIA: DO DEPUTADO AGUINALDO RIBEIRO
+LEI N° 9.269 DE dezembro DE 2010
 
-Concede o Título de Cidadão Paraibano ao Dr. Cyrillo Cavalheiro Filho, médico hcmatologistJl.
+AUTORIA: DO DEPUTADO AGUINALDO RIBEIRO , DE 17
 
-O GOVERNADOR DO ESTADO DA PARAíBA:
+Concede o Título de Cidadão Paraibano ao Dr. Cyrillo Cavalheiro Filho, médico hematologista.
 
-Faço saber que o Poder Legislativo decreta e cu sanciono a seguinte Lei
+O GOVERNADOR DO ESTADO DA PARAÍBA:
 
-Art. 1" Fica concedido o Título de Cidadão Paraibano ao DL CyrilJo Cavalheiro Filho, médico hcmatologista. por relevantes serviços prestados au povo paraibano c brasileiro.
+Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei
 
-**Art. 20** Esta Lei entra em vigor na data de sua publicação.
+**Art. 1º** Fica concedido o Título de Cidadão Paraibano ao Dr. Cyrillo Cavalheiro Filho, médico hematologista, por relevantes serviços prestados ao povo paraibano e brasileiro.
 
-]JALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA. em João Pessoa.17 de dez.e mbro, de 2010; 1220 da Proclamação da Rept'tbli~
+**Art. 2°** Esta Lei entra em vigor na data de sua publicação.
 
-~ . ///)/I JOSEARGlrJ , íLtL ~itA Gov~~lor t.í tê.
+PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 17 de dezembro, de 2010; 122° da Proclamação da República.
 
-( (
+JOSE TARGINO MANA
+
+Governador

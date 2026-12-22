@@ -13,30 +13,26 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.834, de 28 de dezembro de 1993
 
-GOVÊRNO DA PARAIBA
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI N. 0 5.834 , de 28 de dezenbro de 19 93
+LEI N.° 5.834 , de 28 de dezembro de 19 93
 
-Dá nova redação ao inciso IV do art. 50, da Lei no 5.698, de 29 de dezembro de 1992, e determina outras providênc ias.
+Dá nova redação ao inciso IV do art. 5º, da Lei ne 5.698, de 29 de dezembro de 1992, e determina outras providências.
 
-O GOVERNA DOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu s:mc1ono a seguinte Lei:
+O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 10** - O inciso IV, do art. 50, da Lei no 5.698, de 29 de dezembro de 1992, passa a vigorar com a seguinte redação:
+**Art. 1º** - O inciso IV, do art. 58, da Lei nº 5.698, de 29 de dezembro de 1992, passa a vigorar com a seguinte redação:
 
-Art . 5 Q - ...................................... • • • • • • •
+| Art. 58 | ....... | ••••. |
+|---|---|---|
+| riores". | . .. . | .... |
 
-. . . .. . . .. . . . . . . . . . . .. . .. . . .. . . . . . . . . . . . . . . .. . . . . . . . . . . . . . .. . . . . . . . . . . . "IV - 2% (dois por cento) para automóvei s, camionete s e embarcaçõ es recreativa s ou esportiva s, inclusive "jet ski", bem como para qualquer outro veículo automotor não incluído nos incisos anteriores".
+"IV - 28 (dois por cento) para automóveis, camionetes e embarcações recreativas ou esportivas, inclusive "jet ski", bem como para qualquer outro veículo automotor não incluído nos incisos ante-
 
-**Art. 20** - Esta Lei entra em vigor na data de sua pu- /
+**Art. 2º** - Esta Lei entra em vigor na data de sua blicação, produzindo seus efeitos a partir de 1e de janeiro de 1994.
 
-blicação, produzind o seus efeitos a partir de lO de janeiro de 1994.
+PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 28 de dezembro de 1993; 1058 da Proclamação da República.
 
-PALÃCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 28 de dezembro de 1993; 1050 da Proclamaç ão da República .
+CÍCERO DE LUCENA GOVERNADOR EM EXERCÍCIO
 
-(2..--E- C!CERO DE GOVERNADOR EM E
-
-CAE/nvs
-
----- -·---···- ·., ·--· ff.... ' -·-- ·-- O~'T\;TAL •),
-
-::)~
+CAE/nvs " D. OFICIAL.

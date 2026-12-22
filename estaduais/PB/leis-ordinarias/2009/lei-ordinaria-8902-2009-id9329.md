@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.902, de 23 de setembro de 2009
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 Certifico . para os devidos tln:::. q ·~ -:sló
 
 â ESTADO DA PARAÍBA ASSEMBLÉIA LEGISLATIVA L~ foi publicada no DOE, nesta D<:~ta

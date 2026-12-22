@@ -13,18 +13,24 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 62, de 16 de setembro de 1995
 
-4\* «
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
+
+Estado da Paraiba
 
 Assembléia Legislativa
 
-DECRETO LEGISLATIVO NQ bl /95
+Casa de Epitácio Pessoa
 
-DecxeXa a. vacâncJai do cwigo de. Govexna- doA do E&tado.
+DECRETO LEGISLATIVO NO 62/95
 
-A ASSEMBLÉIA LEGISLATIVA DECRETA:
+Decreta a vacância do cargo de Governa-
 
-AAt. 12 - Ftca d2.cAQXa.da a vacancJa do Caxgo de. Govexnadoa do Eòtado da PaxaZba, em hazao do ia t 2.cJm2.YXx) do Da . ANTÔNIO MARQUES DA SILVA MARTI, ocoAAJ.do no dJ.a 16 de. 6eXe.mbAo de. 1995.
+dor do Estado.
 
-AnX. 12 - Eòte. Ve.cA.2X 0 Le.gTx>laJJvo crXxa em vtgoA na data de. &aa pabU-ca cão.
+A ASSEMBLEIA LEGISLATIVA DECRETA:
 
-Vaco da A&òm bleJa L eg ^ ixX Jva do Eòtado da Vaficuba, em João Vex&oa, de òeXembuo de. 1995.
+**Art. 1º** - Fica decretada a vacância do Cargo de Governador do Estado da Paraiba, em razão do falecimento do Dr. ANTONIO MARQUES DA SILVA MARIZ, ocorrido no dia 16 de setembro de 1995.
+
+**Art. 2º** - Este Decreto Legislativo entra em vigor na data de sua publica ção.
+
+Paço da Assembléia Legislativa do Estado da Paraíba, em João Pessoa, de setembro de 1995.

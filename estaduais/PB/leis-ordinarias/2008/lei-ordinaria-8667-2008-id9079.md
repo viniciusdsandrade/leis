@@ -13,18 +13,20 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.667, de 25 de setembro de 2008
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 = \_.~".(:~:( . . .. . ESTADO DA PARAíBA
 
 LEI N° 8 . fi"7 , DE ?S DE SETEMBRO DE 2008
 
-Conccdc Títu lo dc C id adão Pa ra iban o ao Jor nalista Luiz To rrcs.
+Conccdc Título dc Cidadão Paraibano ao Jornalista Luiz Torrcs.
 
-O GOVERNADOR DO ESTADO DA PARAíBA :
+O GOVERNADOR DO ESTADO DA PARAíBA:
 
-Faço saber q ue o Pode r Legis la ti vo dccrcta c C" sa ncio no a seguinte Le i:
+Faço saber que o Poder Legislativo dccrcta c C" sanciono a seguinte Lei:
 
-A r t. 10 Fica co ncedid o o Tí tulo de C idadão Paraibano ao Jorn a li sta Lui z To rres.
+A rt. 10 Fica concedido o Título de Cidadão Paraibano ao Jornalista Luiz Torres.
 
-A lt . 2" Es ta Lei ent ra em vigo r na data dc sua pu bli cação.
+Alt . 2" Esta Lei entra em vigor na data dc sua publicação.
 
-PALÁC IO DO GOVERNO DO ESTADO DA PA RA ÍBA, em João Pessoa,?!:J ele ele 2008, 120 0 ela Proc lamação ela Re públ ica. J'' ' '?-) \ \.- CÁS~&JNI- Governado r
+PALÁCIO DO GOVERNO DO ESTADO DA PA RA ÍBA, em João Pessoa,?!:J ele ele 2008, 120 0 ela Proc lamação ela Re públ ica. J'' ' '?-) \ \.- CÁS~&JNI- Governador

@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.141, de 24 de maio de 1989
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 ~JS ~- GOVERNO DA PARAÍBA
 
 LEI N.º s .141 24 maio ' de de de 19 89

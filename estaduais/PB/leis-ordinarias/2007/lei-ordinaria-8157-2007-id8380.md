@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.157, de 05 de janeiro de 2007
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 PUBLICADO NO DIARIO OFICIA.L NESTA DATA
 
 EM:..\_.\_2\_\_\_\_\_ /... o1...\_./ Q\_f\_\_ C&sa Civ i l do Gov e rn ~~ ~

@@ -13,32 +13,50 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 119, de 21 de janeiro de 2013
 
-ESTADO IlA PARAiuA ASSEJlUlLÉI/\ LEGISLATIVA Casa de EDitécio Pessoa
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI COMPLEMENTAR N° 119, DI!: 21 DE JANEIRO DE 2013. AUTORiA: DEPUTADA OLENKA MARANHÃO
+Certifico, para do devidas fins, que esta
 
-Institui a Região Metropolitana de Aruruoa e dá outras providencias.
+LEI COMPLEMENTAR di pubficada no 006. Nesta De 22 1Q/ / 2013
 
-o PRESIDENTE DA ASSEMBU~IA LEGISLATIVA DO ESTADO DA PARAÍBA Faz saber que a Assembleia Legislativa decreta, e eu, em razão da sanção tácita, n09 termos do § 3" .:/c o § 7° do art. 65, da Constituição Estadual. Promulgo a seguintc Lei:
+Gerada Executiva co Registro de Stos o Legistnero da Caos Civil de Gover cm
 
-Art. l a Fica instituída a Região Metropolitana de Araruna, em eonfoJlllidade com o que dispõe n I\.rt.. 24 da Constituição Estadual, com sede 110 Município de i\raruna, iplegradu pelos Municípios de Taeil11u, Cacim ba de Den tro, Riaehão, IJ')mião e Dona Ines, para integrar a organização, o planejamento e a cX"cução de funções públicas de interesse com um.
+ESTADO DA PARAÍBA
 
-**Art. 2°** A organização. o planejamento e a gestão da Região Metropolitana de Araruna têm COtll') finalidades prec ípu as a promoção do desenvolvimento socioeconômico ll11egrado, equilibrado e sustentável no âmhito metropolitano e a redução das desigualdades ent re os Municípios qu e a compõem.
+ASSEMBLÉIA LEGISLATIVA
 
-**Art. 3°** Declarado o interesse eomum no âmbito metropolitano, a ex ecução das funções pública, dele decorrentes dar-se- á de fOml<l compartilhada pelos Municípios e r " lo Estado .
+Casa de Enitácio Pessoa
 
-**Art. 4°** O Estado e os Municlpíos deverão compatibilizar, no que couber, seus planos, programas c projetos com as diretrizes estabelecidas por esta Lei.
+LEI COMPLEMENTAR N° 119, DE 21 DE JANEIRO DE 2013.
 
-**Art. 5°** Para a reaJiVlção de ações, obras e serviços de interesse comum, os mUJliclpios poderão criar consórcios públ icos.
+AUTORIA: DEPUTADA OLENKA MARANHÃO
 
-**Art. 6°** O Poder Executivo regulamentará esta Lei no prazo de 180 (cento e oitcrlta) dias, a cootar da data de sua publicação.
+Institui a Região Metropolitana de Araruna e dá outras providencias.
 
-Panigrafo ÚDico.. A regularn~ desta Lei será realizada em consonância com a declardÇão emitida pelos Municipioo que inlegmm a Região Metropolitana de Araruna e pelo Estado, no sentido de que o planejamento, a organimção e a execução das ações realizadas no âmbito metropolitano sejam desenvolvidas de forma compartilhada.
+O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA DO ESTADO DA PARAÍBA
 
-**Art. 7°** Esta Lei Complementar entra em vigor na data de sua publicação.
+Faz saber que a Assembleia Legislativa decreta, e eu, em razão da sanção tácita, nos termos do § 3° / o § 7º do art. 65, da Constituição Estadual, Promulgo a seguinte Lei:
 
-Art. 8" Revogam-se as disposições em contrário.
+**Art. 1º** Fica instituída a Região Metropolitana de Araruna, em conformidade com o que dispõe o Art. 24 da Constituição Estadual, com sede no Município de Araruna, integrada pelos Municípios de Tacima, Cacimba de Dentro, Riachão, Damião e Dona Inês, para integrar a organização, o planejamento e a execução de funções públicas de interesse comum.
 
-Paço da Assembléia ~'~~ativa do Estado da Paraiba, "Casa de Epitácio Pessoa", João Pes~o i 2\ de janeiro de 2013 . .--.. , I
+**Art. 2º** A organização. o planejamento e a gestão da Região Metropolitana de Araruna têm como finalidades precípuas a promoção do desenvolvimento socioeconômico integrado, equilibrado e sustentável no âmbito metropolitano e a redução ‹las desigualdades entre os Municípios que a compõem.
 
-~6Íf~~:ÕI Presidente / I ,
+**Art. 3º** Declarado o interesse comum no âmbito metropolitano, a execução das funções públicas dele decorrentes dar-se-á de forma compartilhada pelos Municipios e pelo Estado.
+
+**Art. 4º** O Estado e os Municípios deverão compatibilizar, no que couber, seus planos, programas e projetos com as diretrizes estabelecidas por esta Lei.
+
+**Art. 5º** Para a realização de ações, obras e serviços de interesse comum, os municípios poderão criar consórcios públicos.
+
+**Art. 6°** O Poder Executivo regulamentará esta Lei no prazo de 180 (cento e oitenta) dias, a contar da data de sua publicação.
+
+**Parágrafo único.** A regulamentação desta Lei será realizada em consonância com a declaração emitida pelos Municípios que integram a Região Metropolitana de Araruna e pelo Estado, no sentido de que o planejamento, a organização e a execução das ações realizadas no âmbito metropolitano sejam desenvolvidas de forma compartilhada.
+
+**Art. 7º** Esta Lei Complementar entra em vigor na data de sua publicação.
+
+**Art. 8°** Revogam-se as disposições em contrário.
+
+Paço da Assembléia Legislativa do Estado da Paraíba, "Casa de Epitácio Pessoa", João Pessoa, | 21 de janeiro de 2013.
+
+RICARDO MARCELO
+
+Presidente

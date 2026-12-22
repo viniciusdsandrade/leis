@@ -13,24 +13,32 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 9.028, de 30 de dezembro de 2009
 
-·. ,· · W , -c~ ..,!.: .
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-' , " '
+Corte: : ::.: ..: :: ii
 
-ESTADO DA PARAíBA
+manda. Vale dei. ...a.r..inae
 
-LEI N.o lJ .lH'M DE,:\O DE DEI.1':MHllO DE
+55: torres:. Listandre :..:
 
-AUTORIA: DEPUTADO LlNDOLFO PIRES
+ESTADO DA PARAÍBA
 
-Inclui no Calendário de Eventos Turísticos ria Paraíba, a Feira do Coco. realizada no Municlpiu de Sousa. neste Estado.
+LEI N.° 9.08฿ DE, 30 DE DEZEMBRO DE :000
 
-O GOVERNADOR DO ESTADO DA PARAíBA:
+AUTORIA: DEPUTADO LINDOLFO PIRES
 
-Faço saber que o Poder Legislativo decreta c eu sancio!lü ~1 seguinte lei:
+Inclui no Calendário de Eventos Turisticos da Paraíba, a Feira do Coco, realizada no Municipio de Sousa, neste Estado.
 
-Art. 1" Fica incluído no Calendário de Eventos Turistico~; j,) f!'.HJI~:J. .i !~f:'ir'd do Coco reaJiLada no Perímetro Irrigado de São Gonçalo. MUllicip':] lk ~~l;'"SLi\_ f1::'S:C [":staco
+O GOVERNADOR DO ESTADO DA PARAÍBA:
 
-**Art. 2** 0 - cstíJ LeI entra em vigor na data de sua publicaçiw
+Faço saber que o Poder Legislativo decreta e eu sanciono al seguinte lei:
 
-PALÁCIO DO GOVERNO DO ESTADO DA PARAíBA, ,J' .kJ" F)cssoa, ;j(j de de:..-.embrüde ~~009, 121 0 da Proclarnaçào ?§\_~~8[;LI\)I!'.>J , / ') /} ;&//ÓII ~J 'í '~~I/; ~" /' ~?i(.:t {(. :' I I ,11...:/(t-1 JOSE [IARGIN MARc\NHA)/ Governador de Estado
+**Art. 1º** Fica incluído no Calendário de Eventos Turisticos da Paraiba. Feira do Coco realizada no Perimetro Irrigado de São Gonçalo. Municipio de Sousa. neste Estado
+
+**Art. 2°** - Esta Lei entra em vigor na data de sua publicação.
+
+PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA. cir cau Pessoa, 30 de dezembrode 2009, 121º da Proclamação da Repitica
+
+JOSE MARGINO TREINANO
+
+Governador de Estado

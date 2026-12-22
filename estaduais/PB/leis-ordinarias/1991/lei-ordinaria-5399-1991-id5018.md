@@ -13,24 +13,26 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.399, de 26 de abril de 1991
 
-GOVÊR NO DA PARAIBA
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI N.º 5. 399 , de 26 de abril de 1991
+LEI N.° 5.399 , de 26 de abril de 1991
 
-Reconh ece de Utilida de Públic a a As- sociaçã o Caiçar ense de Artesa nato- ACA - e dá outras provid ências .
+Reconhece de Utilidade Pública a Associação Caiçarense de Artesanato- ACA - e dá outras providências.
 
-O GOVER NADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e cu sanc10no a seguinte Lei:
+O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-Art. lO - Fica reconh ecida de Utilida de Públic a a ASSOCIAÇÃO CAIÇARENSE DE ARTESANATO - ACA - com sede na cidade de Caiçar a, neste Estado .
+**Art. 1º** - Fica reconhecida de Utilidade Pública ASSOCIAÇÃO CAIÇARENSE DE ARTESANATO - ACA - com sede na cidade de Caiçara, neste Estado.
 
-**Art. 20** - Esta Lei entrar á em vigor na data de sua publica ção.
+**Art. 2º** - Esta Lei entrará em vigor na data de • sua publicação.
 
-**Art. 30** - Revoga m-se as dispos ições em contrá rio.
+**Art. 3º** - Revogam-se as disposições em contrário.
 
-PALÃCIO DO GOVERNO DO ESTADO DA PARA!BA, em João Pessoa , 26 de abril de 1991; 1030 da Proclam ação da Repúbl ica.
+PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 26 de abril de 1991; 103º da Proclamação da República.
 
-~ Q,,,c.L~\,..S Inaldo Rocha Leitão Secret ário da Justiça
+GOVERNADOR
 
-/nvs
+gualdo Rochaletos Inaldo Rocha Leitão Secretário da Justiça
 
-IQIL ICAO O NO D. OFICIAL DiSf/ I. 07 !.. l. ::;',~\_\_,4 1 ..•• \_(}\_ \_\_\_\_ / 19\_ .
+/nvs PUBLICADO NO D. OFICIAL
+
+DESTA DATA 0a 27: 04 / 1991 GILE CIVIL DO GOVERNA

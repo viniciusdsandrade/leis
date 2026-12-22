@@ -14,6 +14,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.320, de 11 de outubro de 1990
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 GOVÊRNO DA PARAIBA
 
 LEI N. 0 5.320 , de 11 de outubro de 1990

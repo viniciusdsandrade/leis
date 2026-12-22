@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 9.974, de 25 de abril de 2013
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 Cortlfico. para os devidos iiM, Quo e,I:, L E I foi publica da no O O E, ot/ ,. ;)oU
 
 \* ESTADO DA PARAÍBA ASSEMBLEIA LEGISLATIVA Gerência Elcculiva de Registro de Ato.os e Legislação da Casa Civil do Gov8rnaoor

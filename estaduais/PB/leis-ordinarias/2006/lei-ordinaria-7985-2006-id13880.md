@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 7.985, de 18 de abril de 2006
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 Csrtüico, para os devidos fins, que esta LG~ foi ~ublicíjda ;1º DOE, Nesta Data ..,LL,R).(,!2\ 1~~-·.O~~..!~-· .. ~ Q'\º ~r \_\_\_\_,ç:;a\_ \_ \_ \_\_ -G·~-1~;~1····: , .. ; . .. t . \ . . ·... , RPoictro de Atos e ··''· ·t··L·' · ,,,,.. '1"·' ~'. ' •Vt) V
 
 ~gj,i?l~~,:;:j n~. .· ~~:-Ja Civil do Governador

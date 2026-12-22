@@ -13,26 +13,32 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.723, de 12 de dezembro de 2008
 
-\_ t ';\_1 ~. I · .. ~ l!JI',...l ..... ~ , r ., f"','- .1- h.. . .. .,
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-./-3..1-47.- i~ .... - / }.... \_------\_.. , ,~I.',! - I ' I I I .. . .... . - . ..... •
+Certifico, para os devidos la
 
-ESTA DO D;\ 1'.'\ !l A í BA • I I ' \_.
+LEI foi publicada no DOF neste Data 13/12/05
 
-U : I v' 11 . 7?:1 , DE I? DE \)E Z I -: r~I\ I! O D E 200X
+ESTADO DA PARAÍBA
 
-:\ ul o"iza O Poder Ex cCllli,·o fi ill st ilu ir progra n"l de in c e n t ivo li d n:l<;iio ,·o lutll liria do s ce nl avos d l' r ea l d:1 rl'l11un c "~ ç1i tl d us sc n · id o l· r~ públi co s d .. F Slado da 1':lraiha.
+LEI N° 8.723 , DE 12 DE DEZEMBRO DE 2008
 
-o C()V I ·: I~ ~!\DOR DO EST A DO DA I'AI{Aí l3 :\: hlço s:1 her qu e n Pudc l· L cgisl~ lti vo c!c:c rcté1 c C I I S~ IJl C il\ll ll ,I
+Autoriza o Poder Executivo a instituir programa de incentivo à doação voluntária dos centavos de real da remuneração dos servidores públicos do Estado da Paraíba.
 
-A ,·i. I " Fica o I' nder I-:xec\lt ivo 8utor-i/.aclo ;) instituir pwg ra llla de in ce nti vo il doaç:l\, vol ulllú r ia dos c e:nt ~ I V () S de: rL'a l ci~ n.:l11l1illTa,·üo do s servidores púhl icos do Estado da I><l raiba.
+O GOVERNADOR DO ESTADO DA PARAIBA:
 
-Panig r:l fo único. O~ \'a ln res d ccll rrelllL'S d3s d(l~I(; lle S .'cr:10 ( k ~ l i n a cins Ú Fund :·l ç~o I"apo le:l " I ,,11Irc,:IlO de Cnlll h:ll e <1 (1 ( '3 I\ cc:r da l';lr:t! ha ,' d l' p ()sil<lcln~ cm Cll III Cll:Sp(;cili l':1 (1<1 il lSl il Uição li l:t ll lró pic:1.
+Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte l.er:
 
-A r t. 2" O Guvl'rIln do I·:s lado d a Parrtíha, 1I lil iza ndu- sc dn -;CII ,·'rg;\l.' co mpe ten le. se cncarregm3 .1:1 il\lp l e l1l c nl a\'~tr) clC~l : 1 é dc 'u lras nçi\c;,; 11\ ' senli do de eO ll sc iellli/.:tr :tos sC I·vi d,)n.:.'; públi cos cstaclu,li , ( 1;1 rckv:Ille i" da s d" : I ,;Ô L'~.
+**Art. 1°** Fica o Poder Executivo autorizado a instituir programa de incentivo à doação voluntária dos centavos de real da remuneração dos servidores públicos do Estado da Paraiba.
 
-A rl. .I" O Poder I:Xl'CUlil'o rcgul :t Ill C: I\ I:\I·ú a p resen le ! .ci.
+**Parágrafo único.** Os valores decorrentes das doações serão destinados à Fundação Napoleão Laureano de Combate ao Câncer da Paraíba e depositados em conta especifica da instituição filantrópica.
 
-A rl.·f' 1':3 1<1 Lei entra em vigo r !la cima lk ~ Ll a pub li cação.
+**Art. 2º** O Governo do Estado da Paraíba, utilizando-se do seu órgão competente. se encarregará da implementação desta e de outras ações no sentido de conscientizar aos servidores públicos estaduais da relevância das doações.
 
-PI\I, ,.\UO DO COVFRNO no ESTA DO 1):\ I',\ IC\IB :\ , em .I \1:1n Pessn a. I ? dc ( I "~. " ,,hro (\(' ~om:: 12t)" da I' mcl:! lll:lI;:ill
+**Art. 3º** O Poder Executivo regulamentará a presente Lei.
+
+**Art. 4º** Esta Lei entra em vigor na data de sua publicação.
+
+PALÁCIO DO GOVERNO DO ESTADO DA PARAIBA, em João Pessoa, 12 de dezembro de 2008; 120° da Proclamação da República.
+
+CASSTO CUNHA LIMA Governador

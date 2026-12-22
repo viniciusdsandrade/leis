@@ -13,24 +13,30 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 9.200, de 22 de julho de 2010
 
-Certifico, para os devidos fins, Que p' , !:l
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI f o i p \;b licnd a n o D e Nesta [) :- .\_\_4-~ ' \_.P l .2q/C· I/{;, t , V 1 0\ v...v.. c., Q, .----'- ......5::i.... .\_ G e rên ci a E xec ull v<.J de R egistro d i;: " ~..,, . ,: Legislação da Casa Civil do Govorna do.
+Certifico, para os devidos fins, que esta
 
-LEI N° g. 200 ) DE 22 DE ,TULHa DE 2010 AUTORIA: DEPUTADO RANIERY PAULINO
+LEI foi publicada no DO 23: 07 2010 Nesta D:
+
+Gerência Executiva de Registro de riu. 1 Legislação da Casa Civil do Governador
+
+LEI N° 9.200 , DE 22 DE JULHO DE 2010
+
+AUTORIA: DEPUTADO RANIERY PAULINO
 
 Dispõe sobre a inclusão da Maratona do Trabalhador do Município de Guarabira no Calendário de Eventos Turísticos do Estado da Paraíba.
 
-O GOVERJ.'1ADOR DO ESTADO DA PARAÍBA :
+O GOVERNADOR DO ESTADO DA PARAÍBA:
 
-Faço saber Que o Poder Legislativo decreta c eu sunciono a seguinte Lei:
+Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-Art. 1" Fica incluída no Calendário de E ventos Turísticos do Estado da Paraíba a Maratona do Trabalhador do Município de Guarabira, que ocorre no dia 10 de maio.
+**Art. 1º** Fica incluída no Calendário de Eventos Turísticos do Estado da Paraíba a Maratona do Trabalhador do Município de Guarabira, que ocorre no dia 1° de maio.
 
 **Art. 2°** Esta Lei entra em Vigor na data da sua publicação.
 
-PAL.ÁCIO DO GOVlmNO DO ESTADO DA PARAÍBA , el11 João Pessoa. 2 2 de jUIÇ h,oh, de 2~ 1 O ;. ~ 1 ~2° da pr~!!l7ª- çãO da Repú blica.
+PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 22 de julho , de 2010; 122° da Proclamação da República.
 
-I!~ ' / 1 .>.' ~ ARG~ - (f~i1t(~Ã:6 / I
+JOSE TARGINO MARANHÃO
 
-.Jru GoVernador - -'
+Governador

@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 7.808, de 16 de setembro de 2005
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 Cettlfico. para os devidos fins, L: .,:.; :~ · -~ L ~i' foi publicada no DOE, nesta Data ~ o CS'
 
 LEINº 7.808 • ESTADO DA PARAÍBA

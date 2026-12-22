@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 209, de 17 de junho de 2025
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 üertitico, para os aeviaos rins que esi:
 
 LEI COMPLEMENTAR foi publicada no DOE, Nesta ESTADO DA PARAÍBA . Cy&kK '5 c K' Gerência Executiva de Registro de Atos e Leoislacão da Casa Civil do Goverrksdo-

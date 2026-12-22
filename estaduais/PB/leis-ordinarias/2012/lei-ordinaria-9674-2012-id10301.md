@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 9.674, de 18 de abril de 2012
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 'd fins que esta Ce rtifico ' para osI'devI ~..os,.. no'O O E -.
 
 LEI foi pub ,cau~ j~ J 0.-L@/:J Nesta Data, -" /' ,.- . \_-: 7] C:J\ 'Y-.A L/' (7' -' 0\_ . -;/J. Registro de Atos e Gerência ExecutIVa ~~1I do Governador ESTADO DA PARAiBA LegiSlação da Casa ASSEMBLEIA LEGISLAnv.4. CIIM de EpiI4cW P \_

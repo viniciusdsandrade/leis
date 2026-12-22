@@ -13,18 +13,28 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.952, de 23 de junho de 1994
 
-lt GOVERNO DA PARAÍBA
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI N.º s. 952 , de 23 de junho de 19 94 REXXNHOCE DE lJrILIDADE POBL!- CA O CABEDEIJJ CliJBE, E DÃ OUI'RAS PROVI- DOCIAS.
+LEI N.° 5.952 , de 23 de junho de 1994
+
+RECONHECE DE UTILIDADE PÚBLI-
+
+CA O CABEDETO CLUBE, E DÁ OUTRAS PROVIDENCIAS.
 
 O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 19** - Fica reconhecida de utilidade pública o CABEDEIJJ CIQ BE, cem sede e foro à Rua Duque de Crudas, S/N - Centro - cabedelo Estado da Pa- :taíba.
+**Art. 1º** - Fica reconhecida de utilidade pública o CABEDELO CIU BE, com sede e foro à Rua Duque de Caxias, S/N - Centro - Cabedelo Estado da Paraiba.
 
-**Art. 29** - Esta Lei entra em vigor na data de sua publicação.
+**Art. 2º** - Esta Lei entra em vigor na data de sua publicação.
 
-**Art. 39** - Revogam-se as disposições em contrário.
+**Art. 3º** - Revogam-se as disposições em contrário.
 
-PAikIO DO QJVERNO DO ESTADO DA PARA!BA, em João Pessoa, 23 de junho de 1994; 1069 da Proclamac;;ão da República.
+PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 23 de junho de 1994; 1069 da Proclamação da República.
 
-AFRÃNIO ATAIDE BEZERRA CAVALCANTI Secretário da Justiça, Cidadania e Meio Ambiente
+Lie CICERO GOVERNADOR
+
+AFRANIO ATAIDE BEZERRA CAVALCANTI Secretário da Justiça, Cidadania e Meio Ambiente CALCADO N:) D. OFICIAL
+
+MAS ATA
+
+24.. 06 1199 MNETE CIVIL DO GOVERNADOR

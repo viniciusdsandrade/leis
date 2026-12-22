@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 9.316, de 29 de dezembro de 2010
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 Car~dficc., p~rd os devido'.; finE. C]'.Je esm
 
 U:i k!: p:.,b\icad~; '10 DOE:, ne!",te Data ....:Q.l,.cn):i~tW ~;.1f:.\ - . .\_ ~;.~c-'~;~ ... ,\_\_\_\_ Gcr"ênCI<. [)(8Clltiv~~ dH Rf:qistro de Atos e l f'Q1slaç8o da Casa Civil dü GovermHjO'

@@ -13,158 +13,221 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.247, de 31 de maio de 2007
 
-Certifico, para os·oevaaos 1111::;, 4u~. o~na
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI foi publicada no DOE, nesta Data 0 6 .º~ 0 /J:f <; .:- Gerência Executiva de Registro de Atos e ESTADO DA PARAÍBA 1. f'•1·~t;:lf~ao da Casa Civil do Governa~or ASSEMBLÉIA LEGISLATIVA "Casa de Epitácio Pessoa"
+Certifico, para os devidos ins, que, cora
 
-LEI Nº a . 247 ,DE 31 DE MAIO DE 2007
+LEI foi publicada no DOE, neste Data 06/06/07
 
-Attcra dispositivos da Lei nº 6.379, de 02 t.le dezembro de 1996, que trata do Imposto sobre Operações Relativas à Circulação de l\tlercadorias e sobre Prestações de Serviços de Transportes Interestadual e Intermunicipal e de Comunicação - I CMS, e dá outras providências.
+ESTADO DA PARAÍBA Gerência Executiva de Registro de Atos e ASSEMBLÉIA LEGISLATIVA tenislação da Casa Civil do Governador "Casa de Epitácio Pessoa"
 
-O PRESIDENTE DA ASSEMBLÉIA LEGISLATIVA DO l!,ST ADO DA PARA ÍBA; Faço saber que o Governador do Estado da Paraíba adotou a Medida Provisória nº 59 de 02 de maio de 2007; que a Assembléia Legislativa aprovou, e eu, Arthur Cunha Lima, P residente da Mesa da Assembléia Legislativa, para os efeitos do disposto no art. 63, § 3° e art. 62, § 7º da Constituição Estadual, com a redação dada pela Emenda Constitucional nº 06/1994, cotnbinado com o § 2º do art. 6° da Resolução nº 982/2005 , PROMULGO, a seguinte Lei:
+LEI N° 8.247 ,DE 31 DE MAIO DE 2007
 
-Art. l º Os dispositivos da Lei nº 6.379, de 02 de dezembro de 1996. a seguir enunciados, passam a vigorar com a seguinte redação:
+Altera dispositivos da Lei n° 6.379, de 02 de dezembro de 1996, que trata do Imposto sobre Operações Relativas à Circulação de Mercadorias e sobre Prestações de Serviços de Transportes Interestadual e Intermunicipal e de Comunicação - ICMS, e dá outras providências.
 
-"Art. 3º
+O PRESIDENTE DA ASSEMBLÉIA LEGISLATIVA DO ESTADO DA PARAÍBA;
 
-8º O .fato de a escrituração indicar insuficiência de caixa, suprimentos a caixa não con1provados ou a manutenção no passivo, de obrigações já pagas ou inexistentes, bcn1 cotno a ocorrência de entrada de mercadorias não contabilizadas ou de declarações · de vendas pelo contribuinte esn valores inferiores às infonnações fornecidas por instituições finance iras e administradoras de cartões de crédito, autoriza a presunção de omissão de saídas de 1nercadorias tributáveis sem pagamento do imposto, ressalvadas ao contribuinte a prova da ilnprocedência da presunção.
+Faço saber que o Governador do Estado da Paraíba adotou a Medida Provisória n° 59 de 02 de maio de 2007; que a Assembléia Legislativa aprovou, e eu, Arthur Cunha Lima, Presidente da Mesa da Assembléia Legislativa, para os efeitos do disposto no art. 63, § 3° e art.
 
-**Art. 25.** A critério da autoridade fiscal, o itnposto devido por determ inados contribuintes, cujo volmne ou in.odalidade de negócios aconselhe tratainento tributário 1nais simples e econômico, conforme o disposto no a1t. 43, poderá ser apurado através de regilne de recolhimento na fon te.
+62, $ 7º da Constituição Estadual, com a redação dada pela Emenda Constitucional n° 06/1994, combinado com o § 2º do art. 6° da Resolução n° 982/2005, PROMULGO, a seguinte Lei:
 
-**Art. 43.** E1n substituição ao regitne de apuração inencionado nos arts. 4 e 42, poderão ser utilizados os seguintes critérios:
+**Art. 1°** Os dispositivos da Lei n° 6.379, de 02 de dezembro de 1996, a seguir enunciados, passam a vigorar com a seguinte redação:
 
-1 - que o cotejo entre créditos e débitos se faça por mercadoria ou serviço dentro de detenninado perlodo~
+"Art. 3°
 
-li - que o cotejo entre créditos e débitos se faça por mercadoria ou serviço ctn cada operação ~ 111 - que, em fanção do porte ou atividade do estabelecünento, o imposto seja exigido através do regime de reco\hhnento na fonte .
+8° O fato de a escrituração indicar insuficiência de caixa, suprimentos a caixa não comprovados ou a manutenção no passivo, de obrigações já pagas ou inexistentes, bem como a ocorrência de entrada de mercadorias não contabilizadas ou de declarações de vendas pelo contribuinte em valores inferiores às informações fornecidas por instituições financeiras e administradoras de cartões de crédito, autoriza a presunção de omissão de saídas de mercadorias tributáveis sem pagamento do imposto, ressalvadas ao contribuinte a prova da improcedência da presunção.
 
-**§ 1º** A inclusão de estabelcci n1entos no regitne de que trata o inciso III não di spensa o sujeito passivo do cun1prin1ento de obrigações acessórias.
+**Art. 25.** A critério da autoridade fiscal, o imposto devido por determinados contribuintes, cujo volume ou modalidade de negócios aconselhe tratamento tributário mais simples e econômico, conforme o disposto no art. 43, poderá ser apurado através de regime de recolhimento na fonte.
 
-**§ 2º** Na hipótese do inciso lU, observar-se-á o seguinte:
+**Art. 43.** Em substituição ao regime de apuração mencionado nos arts. 4 e 42, poderão ser utilizados os seguintes critérios:
 
-l - nas operações internas realizadas por contribuintes sujeitos ao regitne de apuração nonnal, o ilnposto será retido e recolhido no prazo estabelecido no Regu\a111ento~
+1 - que o cotejo entre créditos e débitos se faça por mercadoria ou serviço dentro de determinado período;
 
-li - nas operações internas entre não contribuintes e nas operações interestaduais, o ilnposto será ex1gido antecipadatnente, nos termos do Regulatncnto.
+Il - que o cotejo entre créditos e débitos se faça por mercadoria ou serviço em cada operação;
 
-**Art. 85..** ... ..... .. .... ..... .
+III - que, em função do porte ou atividade do estabelecimento, o imposto seja exigido através do regime de recolhimento na fonte.
 
-\l-
+**§ 1º** A inclusão de estabelecimentos no regime de que trata o inciso Ill não dispensa o sujeito passivo do cumprimento de obrigações acessórias.
 
-b) aos que, sujeitos a escrita fiscal, não lançarem as notas fiscais correspondentes às mercadorias recebidas ou às prestações efetuadas nos \lvros fiscais próprios, por docutnento;
+**§ 2°** Na hipótese do inciso III, observar-se-á o seguinte:
 
-lV-
+1 - nas operações internas realizadas por contribuintes sujeitos ao regime de apuração normal, o imposto será retido e recolhido no prazo estabelecido no Regulamento;
 
-a) aos que deixare1n de c01nunicar à repartição fazendária as aHerações contratuais e estatutárias, be1n con10 as 1nudanças de domicilio ílscal, venda, fusão, cisão, transfonnação, incorporação, sucessão motivada p.e\a 111orte do titular, transferência de estabelecimento, no prazo de 48 (quarenta e oito) horas após a ocorrência do fato~
+Il - nas operações internas entre não contribuintes e nas operações interestaduais, o imposto será exigido antecipadamente, nos termos do Regulamento.
 
-V - l O, 20, 30, 100, 200 (dez, vinte, trinta, cem ou duzentas) 0FR-Pl3, aos que, por qualquer fonna, e111baraçarem ou iludirem a ação fiscal ou ainda se recusaretn a apresentar livros ou documentos exigidos pela fiscalização, na fonn a estabelecida no § 1º deste artigo;
+Art. 85.
+
+11 -
+
+b) aos que, sujeitos a escrita fiscal, não lançarem as notas fiscais correspondentes às mercadorias recebidas ou às prestações efetuadas nos livros fiscais próprios, por documento;
+
+IV -
+
+a) aos que deixarem de comunicar à repartição fazendária as alterações contratuais e estatutárias, bem como as mudanças de domicílio fiscal, venda, fusão, cisão, transformação, incorporação, sucessão motivada pela morte do titular, transferência de estabelecimento, no prazo de 48 (quarenta e oito) horas após a ocorrência do fato;
+
+V - 10, 20, 30, 100, 200 (dez, vinte, trinta, cem ou duzentas) UFR-PB, aos que, por qualquer forma, embaraçarem ou iludirem a ação fiscal ou ainda se : recusarem a apresentar livros ou documentos exigidos pela fiscalização, na forma estabelecida no § 1º deste artigo;
 
 IX -
 
-b) e1nitir documentos fiscai s setn autorização ou autenticação fazendária - 5 (cinco) UFR-PB, por docu1nento~
+b) emitir documentos fiscais sem autorização ou autenticação fazendária - 5 (cinco) UFR-PB, por documento;
 
-**§ 1º** As rnultas previstas no inciso V, do "caput" deste artigo ~erão aplicadas:
+**§ 1º** As multas previstas no inciso V, do "caput" deste artigo serão aplicadas:
 
-1- de 1O (dez) UFR-PB aos estabelecimentos co1n fatura1nento rriensal de até l 00 (ce1n) UFR-PB;
+I - de 10 (dez) UFR-PB aos estabelecimentos com faturamento mensal de até 100 (cem) UFR-PB;
 
-li - de 20 (vinte) UFR-PB aos estabelecimentos com futuratnento inensal superior a 100 (ce1n) e até 250 (duzentos e cinqüenta) U FR-PB~ UI - de 30 (trinta) UFR-PB aos estabelecimentos com fàturan1ento 1nensal superior a 250 (duzentos e cinqüenta) e até 350 (trezentas e cinqüenta) U FR-PB;
+II - de 20 (vinte) UFR-PB aos estabelecimentos com faturamento mensal superior a 100 (cem) e até 250 (duzentos e cinqüenta) UFR-PB;
 
-IV - de 100 (cem) UFR-PB aos estabelecimentos com fàturatnento mensal superior a 350 (trezentas e cinqüenta) e até 500 H1ui nhentas) UFR-PB~
+III - de 30 (trinta) UFR-PB aos estabelecimentos com faturamento mensal superior a 250 (duzentos e cinqüenta) e até 350 (trezentas e cinquenta) UFR-PB;
 
-V - de 200 (duzentas) UFR-PB aos estabelecimentos com faturatnento superior a 500 (quinhentas) UFR-PB.
+IV - de 100 (cem) UFR-PB aos estabelecimentos com faturamento mensal superior a 350 (trezentas e cinqüenta) e até 500 (quinhentas) UFR-PB;
 
-**Art. 89** ...
+V - de 200 (duzentas) UFR-PB aos estabelecimentos com faturamento superior a 500 (quinhentas) UFR-PB.
 
-I - 80°/o (oitenta por cento), no caso de recolhimento integral ua irnportância exigida, dentro de lO (dez) dias contados da data do recebi tnento da notificação constante do auto de infração ou da representação fiscal, observado o § 2º deste artigo e o disposto no artigo s·eguinte ~
+**Art. 89.** ..
 
-**§ 3º** As reduções de que trata1n os incisos IV e V aplican1-se, tmn bén1, às parcelas recolhidas fora dos prazos estabelecidos ein ootnposição de parcelatnento, desde que o recolhimento da parcela em atraso seja efetuado no prazo n1áxhno de 30 dias, contados da data do seu '{encitnento.
+1 - 80% (oitenta por cento), no caso de recolhimento integral da importância exigida, dentro de 10 (dez) dias contados da data do recebimento da notificação constante do auto de infração ou da representação fiscal, observado o § 2º deste artigo e o disposto no artigo seguinte;
 
-**Art. 101.** Constatada, no Processo Administrativo Tributário, a ocorrência de crime contra a ordem tributária, nos termos definidos na Lei Federal nº 8.137, de 27 de deze1nbro de 1990, e depois \_de proferida a decisão final na esfera administrativa,\_ sobre a exigência fiscal do crédito tributário correspondente, os elementos comprobatórios da infração penal tributária serão ren1etidos ao Ministério Público para os procedimentos cabíveis.,,.
+**§ 3°** As reduções de que tratam os incisos IV e V aplicam-se, também, às parcelas recolhidas fora dos prazos estabelecidos em composição de parcelamento, desde que o recolhimento da parcela em atraso seja efetuado no prazo máximo de 30 dias, contados da data do seu vencimento.
 
-**Art. 2º** O art. 68 da Lei 6.379, de 02 de dezembro de 1996, passa a vigorar acrescido do § 2°, con1 a redação abaixo enunciada, ficando renumerado o seu atual parágrafo único para§ lº:
+**Art. 101.** Constatada, no Processo Administrativo Tributário, a ocorrência de crime contra a ordem tributária, nos termos definidos na Lei Federal n° 8.137, de 27 de dezembro de 1990, e depois de proferida a decisão final na esfera administrativa, sobre a exigência fiscal do crédito tributário correspondente, os elementos comprobatórios da infração penal tributária serão remetidos ao Ministério Público para os procedimentos cabíveis."
 
-"§ 2º Constarão do Regulatnento a forma e as condições para 1nscrição no Cadastro de ContTibuintes do ICMS, inclusive local, prazo, ~novação e cance1atnento."
+**Art. 2°** O art. 68 da Lei 6.379, de 02 de dezembro de 1996, passa a vigorar acrescido do § 2°, com a redação abaixo enunciada, ficando renumerado o seu atual parágrafo único para § 1°:
 
-Art. 3~ Ficam acrescentados à Lei nº 6.379, de 02 de dezembro qe 1996, os seguintes disposit1vos:
+"§ 2º Constarão do Regulamento a forma e as condições para inscrição no Cadastro de Contribuintes do ICMS, inclusive local, prazo, venovação e cancelamento."
 
-((Art. 85• .......
+**Art. 3°** Ficam acrescentados à Lei n° 6.379, de 02 de dezembro de 1996, os seguintes dispositivos:
 
-XI - 20 (vinte) UFR-PB) por cada um dos contribuintes, em relação aos quais a admin~stradora de cartão de crédito e de débito deixar de it1fonnar o valor total das operações ou prestações ocorridas, por meio de s:eus sistemas de crédito, débito ou sin1ilares, nos períodos fixados no 1egu1amento para apresentação das infonnações;
+"Art. 85.…....
+
+XI - 20 (vinte) UFR-PB, por cada um dos contribuintes, em relação aos quais a administradora de cartão de crédito e de débito deixar de informar o valor total das operações ou prestações ocorridas, por meio de seus sistemas de crédito, débito ou similares, nos períodos fixados no Regulamento para apresentação das informações;
 
 Art. 88.
 
-111 - {)0 (sessenta) UFR-PB aos que deixarem de comunicar hned iata1nente à repartição fiscal de seu dom icilio:
+III - 60 (sessenta) UFR-PB aos que deixarem de comunicar imediatamente à repartição fiscal de seu domicilio:
 
-a) qualquer intervenção em bomba de combustivel utilizada no estàbcleci1nento o u quando esta apresentar problemas, descrevendo a ocorrência pormenorizada1nente na co1nunicação;
+a) qualquer intervenção em bomba de combustível utilizada no estabelecimento ou quando esta apresentar problemas, descrevendo a ocorrência pormenorizadamente na comunicação;
 
-b) a aquisição de novos tanques de combustiveis para uso do estcjlbeleci1nento, ainda que sob a modalidade do comodato ou arrendatnento, a reutilização de tanque para acondicionamento de outro tipo ~ combustfvel, bem co1no a cessação de uso do tanque de combustível."
+b) a aquisição de novos tanques de combustíveis para uso do estabelecimento, ainda que sob a modalidade do comodato ou arrendamento, a reutilização de tanque para acondicionamento de outro tipo de combustível, bem como a cessação de uso do tanque de combustível."
 
-**Art. 4º** O Capitulo lX do Livro Primeiro da Lei nº 6.379, de ~ de dezembro de 1996, fica acrescido da Seção m, da qual constará o art. 70, que passará a vigorar com a seguinte redação:
+**Art. 4°** O Capítulo IX do Livro Primeiro da Lei n° 6.379, de 02 de dezembro de 1996, fica acrescido da Seção III, da qual constará o art. 70, que passará a vigorar com a seguinte redação:
 
-"Seção lll Das Obrigações de Terceiros
+"Seção III Das Obrigações de Terceiros
 
-**Art. 70.** As administradoras de cartões de crédito ou de débito de\ferão informar ao fisco estadual o valor referente a cada operação ou JJirestação efetuada por contribuintes do imposto, através de seus sistemas de crédito, débito ou similares.
+**Art. 70.** As administradoras de cartões de crédito ou de débito deverão informar ao fisco estadual o valor referente a cada operação ou prestação efetuada por contribuintes do imposto, através de seus sistemas de crédito, débito ou similares.
 
-Parága·afo único. O Regulamento disporá sobre o prazo e a forma de apresentação das informações de que trata o caput deste artigo.".
+**Parágrafo único.** O Regulamento disporá sobre o prazo e a forma de apresentação das informações de que trata o caput deste artigo.".
 
-Art. 5., Ficam revogados a altnea "a'' do inciso Il do art. 82 e o ~ 3° do art. 90 da Lei nº 6.379) de 02 de dezembro de 1996.
+**Art. 5°** Ficam revogados a alínea "a" do inciso II do art. 82 e o §| 3° do art. 90 da Lei n° 6.379, de 02 de dezembro de 1996.
 
-**Art. 6º** O Anexo Único da Lei nº 6.379, de 02 de dezembro de 1996, passa a vigorar com a redação cujo teor segue publicado junto a esta Let1.
+**Art. 6°** O Anexo Único da Lei n° 6.379, de 02 de dezembro de 1996, passa a vigorar com a redação cujo teor segue publicado junto a esta Lei.
 
-**Art. 7°** Esta Lei entra en1 vigor na data de sua publicação.
+**Art. 7º** Esta Lei entra em vigor na data de sua publicação.
 
-Paço da Assembléia Legislativa do Estado da Paraíba, "Casa de Epitácio Pessoa" >João Pessoa, 31 de tnaio de 2007.
+Paço da Assembléia Legislativa do Estado da Paraíba, "Casa de Epitácio Pessoa", João Pessoa, 31 de maio de 2007.
 
-A LIMA
+ARNAORCUNITA LIMA
 
-ANEXO ÚNICO
-
-RELAÇÃO DE MERCADORlAS PARA EFEITO DE SUBSTITUTlÇÃO TRIBUTÁRIA
-
-ART. 33, DA LET Nº 6.379, DE 02.12.96
-
-ITEM ME RC A .DOR I A 1 uardente de cana
-
-4 leo diesel, G LP, uerosene de avia emais combustiveis derivados de petróleo, contemplados co 5 a "não incidência" prevista no art. 155, § 2°, x, "b", d Constitui ão Federal 6 ás natural 7 lcool anjdro carburante e álcool hidratado carburante g Aditivos, anticorrosivos, desengraxantes, fluidos, graxas e óleos de têmpera, protetivos e para transformadores, ainda que .nã derivados de pelTóleo, todos pai-a uso em aparelhos, uipamentos, máquinas, motores e veículos e aguarrás mineral
-
-10 te - - ------.,..---------
-
-- - - - -- - - - - - -- Cerveja, chope, refrigerantes, xarope ou extrato concentrad destinado ao preparo de refrigerantes em máquinas pré-mix post-mix, bebidas hidroeletroltticas (isotônicas) e energéticas
-
-14 Lâm ada elétrica e eletrônica, reator e starter IS Pllh~ e baterias elétricas Lâmi a de barbear, aparelho de barbear e isqueiro de bolso
-
-Filme tbtográfico e cinematográfico e s ide
-
-Disco fonográfico, fita virgen1 ou gravada e outros suportes par
-
-re rodu o ou ava o de som ou im em
-
-Vlassas alimenttcias não cozidas nem recheadas, biscoitos,
-
-bolachas bolos, wafers pã.es, anetones e similares derivados
+Presidente
 
 ANEXO ÚNICO
 
-RELAÇÃO DE MERCADORIAS PARA EFEITO DE SUBSTITUTLÇÃO TRIBUTÁRIA
+RELAÇÃO DE MERCADORIAS PARA EFEITO DE
 
-ART. 33, DA LET Nº 6 .379, DE 02.12.96
+SUBSTITUTIÇÃO TRIBUTÁRIA
 
-ITEM - MERCADORI A 1 Aguardente de cana .. -- - Gasolina automotiva --- Gasolina de aviação - - - Oleo diesel, GLP, guerosene de avía2ão .-
+Art. 33, DA LEI N° 6.379, DE 02.12.96
 
-5 r Demais combustíveis derivados de petróle-0, contemplados com "não incidência" prevista no art. 155, § 2º, X, "b" da Constituição Feder~l - ' - - ,, ' ......... - ... ..... ~
+| ITEM | MERCADORIA |
+|---|---|
+| 1 | Aguardente de cana |
+| 2 | Gasolina automotiva |
+|  | Gasolina de aviação |
+| 4 | Óleo diesel, GLP, querosene de aviação |
+|  | Demais combustíveis derivados de petróleo, contemplados com |
+| 5 | a "não incidência" prevista no art. 155, § 2°, x, "b" , da |
+|  | Constituição Federal |
+| 6 Gás natural |  |
+| 7 | Álcool anidro carburante e álcool hidratado carburante |
+| 8 | Aditivos, anticorrosivos, desengraxantes, fluidos, graxas e óleos |
+|  | de têmpera, protetivos e para transformadores, ainda que não |
+|  | derivados de petróleo, todos para uso em aparelhos, |
+|  | equipamentos, máquinas, motores e veículos e aguarrás mineral |
+| 9 Lubrificantes |  |
+| 10 | Cimento de qualquer espécie |
+| 11 | Cerveja, chope, refrigerantes, xarope ou extrato concentrado |
+|  | destinado ao preparo de refrigerantes em máquinas pré-mix e |
+|  | post-mix, bebidas hidroeletrolíticas (isotônicas) e energéticas |
+| 12 Água mineral |  |
+| 13 Gelo |  |
+| 14 | Lâmpada elétrica e eletrônica, reator e starter |
+| 15 | Pilhas e baterias elétricas |
 
-6 G ás natural .. . ~
+Lâmina de barbear, aparelho de barbear e isqueiro de bolso a 16
 
-7 Álcool anidro carburante e álcool -- .. - .. -.. - -~ ,., hidratado carburante·· · - -. - --- .. . . - ··-" ,\_ ................\_. ... --""'->- .... ~- , ..;:; ~ - 8 Aditivos, anticorrosivos. desengraxantes, fluidos, graxas e óleos de têmpera, protetivos e para transformadores, ainda que não derivados de petróleo, todos para uso em aparelhos, equipamentos, máquinas, lnotores e veículos e aguarrás mineral ---- 9 Lubrificantes .......... . . ~ .- - - - ,\_ - --
+Bás Filme fotográfico e cinematográfico e slide 17
 
-Cimento de qualquer espécie J Cerveja, chope, refrigerantes, xarope ou extrato concentrado destinado ao preparo de refrigerantes em máquinas pré-mix e post-mix, bebidas hidroeletrol iticas (isotônicas) e energéticas - 12 Agua 1nineral -- 13 Gelo 14 Lâmpada elétrica e eletrônica, reator e starter \ 5 Pilhas e baterias elétricas Lâmina de barbear, aparelho de barbear e isqueiro de bolso a \6 gás Filme fotográfico e cine1natográfico e slide
+Disco fonográfico, fita virgem ou gravada e outros suportes para 18
 
-- - Disco fonográfico, fita v\rge1n ou gravada e outros suportes par a
+reprodução ou gravação de som ou imagem 19 Trigo em grão, farinha de trigo e mistura de farinha
 
-- - reprodução ~u \_gra~ação de so1n ou imagem ·--- - - -- 19 trigo em grãoJ~rinha de trigo e tn1stura de farinha -- Massas alimenttcias não cozidas nem recheadas, biscoitos,
+Massas alimentícias não cozidas nem recheadas, biscoitos, 20
 
-bolachas, bolo\_s, wafers, pães, panet91},e s e ~!111il~~es derjvad os --
+bolachas, bolos, wafers, pães, panetores e similares derivados
 
-dn lluinha de Lrig9 \_\_\_ \_ 2 1 Produtos farm acêuticos ---- - - - ----·- - - - - - - -- - - - - ! 22 !~1es tipo ~pc~ pan\_l a11imais\_·\_d\_\_o\_n\_·1é\_s\_ti\_c\_o\_s\_ \_ \_ \_ \_\_\_\_- 1 23 Hidratantes - - - - - - - -- ~- Le ite em pó ------ ---- - - -- ----! . \_\_ \_ ...,.t,.)\_ Sorvete de qualquer espécie e. p1 eparados para fabricação de \_ \_ sorvetes cm 111úqui1~a\_ \_ \_\_\_\_\_\_\_\_ \_\_\_\_\_\_\_, 26 Pneus~ câmaras uc ar e prolclores de borracha - --·- -- -- - - - - -- - - - - - -- - - - - ! \_ 27 Ene~létn~~ -·--- ------- - - - - - -- ----1 28 - Ti - ntas e vcrn i1.cs - --- - - -- - - - - - - - - - - - ' ! 2~ Fio ~e alg\_oclfín \_\_ \_ \_\_ - - - - · - - - - - - - - • \_ }O\_\_\_ f!\_garros e produlo~ dcnva\_do\_s\_d\_c>\_\_r\_ t\_1m \_o \_\_\_\_\_\_\_\_\_\_ 1
+ANEXO ÚNICO
 
-3\ Veículos automotores novos --- - - - - - -- - - - - - -- - ----! Veículos novos de duas rodas motorizados (motocicletas e
+RELAÇÃO DE MERCADORIAS PARA EFEITO DE
 
-ciclomotorcR --· - -- - - - - - -- - - - - - - - - - - ! 33 Peças> comrionL:nlcs e acessóri os para autopropulsados
+SUBSTITUTIÇÃO TRIBUTÁRIA
+
+Art. 33, DA LEI N° 6.379, DE 02.12.96
+
+ITEM MERCADORIA
+
+Aguardente de cana Gasolina automotiva Gasolina de aviação óleo diesel, GLP, querosene de aviação Demais combustíveis derivados de petróleo, contemplados com a "não incidência" prevista no art. 155, § 2°, x, "b" Constituição Federal
+
+| 6 | Gás natural |
+|---|---|
+| 7 | Álcool anidro carburante e álcool hidratado carburante |
+| 8 | Aditivos, anticorrosivos, desengraxantes, fluidos, graxas e óleos |
+|  | de têmpera, protetivos e para transformadores, ainda que não |
+|  | derivados de petróleo, todos para uso em aparelhos, |
+|  | equipamentos, máquinas, motores e veículos e aguarrás mineral |
+| 9 | Lubrificantes |
+
+Cimento de qualquer espécie Cerveja, chope, refrigerantes, xarope ou extrato concentrado destinado ao preparo de refrigerantes em máquinas pré-mix e post-mix, bebidas hidroeletrolíticas (isotônicas) e energéticas
+
+| 12 | Agua mineral |
+|---|---|
+| 13 | Gelo |
+| 14 | Lâmpada elétrica e eletrônica, reator e starter |
+| 15 | Pilhas e baterias elétricas |
+
+Lâmina de barbear, aparelho de barbear e isqueiro de bolso al 16
+
+gás Filme fotográfico e cinematográfico e slide 17
+
+Disco fonográfico, fita virgem ou gravada e outros suportes para 18
+
+reprodução ou gravação de som ou imagem 19 Trigo em grão, farinha de trigo e mistura de farinha 20 Massas alimentícias não cozidas nem recheadas, biscoitos,
+
+bolachas, bolos, wafers, pães, panetones e similares derivados da farinha de trigo
+
+| 21 | Produtos farmacêuticos |
+|---|---|
+| 22 | Rações tipo "pet" para animais domésticos |
+| 23 | Hidratantes |
+| 24 | Leite em pó |
+|  | Sorvete de qualquer espécie e preparados para fabricação de |
+| 25 |  |
+|  | sorvetes em máquina |
+| 26 | Pneus, câmaras de ar e protetores de borracha |
+| 27 | Energia elétrica |
+| 28 | Tintas e vernizes |
+| 29 | Fio de algodão |
+| 30 | Cigarros e produtos derivados do fumo |
+| 31 | Veículos automotores novos |
+|  | Veiculos novos de duas rodas motorizados (motocicletas e |
+| 32 |  |
+|  | ciclomotores |
+| 33 | Peças, componentes e acessórios para autopropulsados |

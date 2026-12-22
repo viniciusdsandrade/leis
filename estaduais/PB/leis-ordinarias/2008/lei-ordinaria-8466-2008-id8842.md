@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.466, de 08 de janeiro de 2008
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 Certifico, para os devidos bns que en. LE! foi publicaga no DOE Ne'sta Data --ºr?t~: kt-&-dS2CC GcrenCl(~ b~ rutlVll de Registro de Atas, ~laçao da CJ~a Civil do Governad01 ESTADO DA PARAÍBA
 
 LEI N° 8.46 6 ,DE 08 DE JANEI RO DE 2008

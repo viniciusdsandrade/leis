@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.943, de 29 de outubro de 2009
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 LEI N". 8.943 DE 29 DE OUTUBRO DE AUTORIA: DEPUTADO JACÓ MACIEL '" Dispõe sobre a arlXação, nas dependências dos estabelecimentos de sa6de, de informações sobre as vacinas infantis obrigatórias e dá outras providências.
 
 O GOVERNADOR DO ESTADO DA PARAÍBA:

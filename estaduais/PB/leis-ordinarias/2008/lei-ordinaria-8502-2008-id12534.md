@@ -13,26 +13,26 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.502, de 19 de março de 2008
 
-, .' '1:tt. ;1t1' rrit!Go, para os devlliG~ iH)!-" c.nr: nBota r~ 1~~1 ."t:.
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-ft -~· L::I foi pUOIi(:3CP! q:.: ' \_. v O:' -~. .. " . .•~~' \_.. U0 ,\_~ ~ r ""0\ \_ \_\_ 'oú: ;(:t3 Exúr:utiva ce P.~?iStl·] \1(:: r.' ~.;.. f' L. ' ':.; "·i · ç~' ···~!.,1 Cas<.1 r.lI/i: fi,'r \~~I I\'i-!I! ,-Jli(""
+Certitico, para os devidos ins, co-esta LEt foi publicada no DOE. neste Data 20103/00 210 120.20 Gerência Executiva de Registro de Atos e Legiação da Casa Civil do Goverato:
 
-ESTADO DA PA RAÍBA
+ESTADO DA PARAÍBA
 
-LEI N" 8 . 50 2 ,DE 1. 9 DE MARÇO HE 2008
+LEI N° 8.502 , DE 19 DE MARÇO DE 2008
 
-Reconhece de Utílid~lde Pública Esfadual a Associação dos Moradores dos Sítios Sa boeit·o e Olho D'Água , loca lizada no município de SelTaria, neste Estado e dá outras providências.
+Reconhece de Utilidade Pública Estadual a Associação dos Moradores dos Sítios Saboeiro e Olho D'Água, localizada no município de Serraria, neste Estado e dá outras providências.
 
-O GOVERNADO R DO ESTADO DA PARAÍBA:
+O GOVERNADOR DO ESTADO DA PARAÍBA:
 
-Faço saber que o Poder Legislativo decreta e eu sanciono a segu inte Lei:
+Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-Ali. 1° Fica reco nhec ida de Utilidade Pública Estad ual a Associação dos Momdorcs dos Sítios Sab oeiro e Olho D 'Água, localizada no município de Serraria, neste Estado,
+**Art. 1º** Fica reconhecida de Utilidade Pública Estadual a Associação dos Moradores dos Sítios Saboeiro e Olho D'Água, localizada no município de Serraria, neste Estado.
 
-Art. 2" Esta Lei entra em v igor na data de sua publicação,
+**Art. 2°** ( Esta Lei entra em vigor na data de sua publicação.
 
-**Art. 3°** Revogam-se as d ispos ições em co ntrário .
+**Art. 3°** Revogam-se as disposições em contrário.
 
-PALÁCIO DO GOVER NO DO ESTADO DA PARAÍBA, em João Pessoa, 19 de março de 2008; 120 0 da Proclamação da Repú blica, I
+PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 19 de março de 2008; 120° da Proclamação da República.
 
-.J '-~ÚN~ Governador
+-CÁSSIO CUNHA LIMA Governador

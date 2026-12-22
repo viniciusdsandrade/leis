@@ -13,26 +13,30 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 9.888, de 27 de setembro de 2012
 
-Certifico, para 05 dc 'M os fln$, que ost~ -,r!:, L E I foi pu b Iic i:Hl a no O C,i ' : , ,1.<;( J C" ( , '..' , ', ,' ,: Nesta Data .•~~\_~+. -r · " \_ 0" • • •
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-\_-.L:::..(:>,;:~ : A,Ç;:~:.\_-:: " Gerência EXGcul.i ... êt de. A .... gi5i 'ro o. . " .1. .: Legl,IRçAo da CAsa Civil do Govafn;;luor
+Certifico, para os devidos fins, que esta
 
-ESTADO DA PARAíBA
+LEI foi publicada no DOr Nesta Data, 284 s! 1/872 2 14a Gerencia Exocutiva do Registro du • Legislação da Casa Civil do Governador
 
-LEI N° 9.888 , DE 27 DE SE'l'EMBIlO DE 2012 AUTORIA: DEPUTADO TIÃO GOMES
+ESTADO DA PARAÍBA
 
-Denomina de Rodovia Estadual Fram:isco de Assis Gondim. a estrada PB - 097, que interliga os Municípios de Alagoa Nova à Areia, neste Estado.
+LEI N° 9.888 27 DE SETEMBRO DE 2012
+
+AUTORIA: DEPUTADO TIÃO GOMES
+
+Denomina de Rodovia Estadual Francisco de Assis Gondim, a estrada PB - 097, que interliga os Municípios de Alagoa Nova à Areia, neste Estado.
 
 O GOVERNADOR DO ESTADO DA PARAÍBA:
 
 Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-Art.l" Fica denominada de Rodovia ESladual Agricultor Francisco de Assis Gondim a estrada PB-097, trecho que interliga os Municípios de Alagoa Noya à Areia, neste Estado,
+**Art. 1º** Fica denominada de Rodovia Estadual Agricultor Francisco de Assis Gondim a estrada PB-097, trecho que interliga os Municípios de Alagoa Nova à Areia, neste Estado.
 
-ArL 2" Esta Lei entra em Vigor na data de sua publicação,
+**Art. 2°** Esta Lei entra em vigor na data de sua publicação.
 
-PALAcIO DO GOVERNO DO ESTADO DA PARAíBA, em João Pessoa. 27 ele setembro , de 2012: 124u da Proclamação ,~ República,
+PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 27 de setembro , de 2012; 124° da Proclamação da República.
 
-1L-~/-~ l~-L ~,1 I ) "
+thi!
 
-RICARDO VIEIUA COUTINHO Governador
+RICARDO VIEIRA COUTINHO Governador

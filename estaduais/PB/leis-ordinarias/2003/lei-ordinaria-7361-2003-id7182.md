@@ -13,24 +13,28 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 7.361, de 01 de julho de 2003
 
-l'llllLICAOO DIÁl!IO OFICIAL NESTA DATA
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-ESTADO DA PARAíBA Em,.Â~ GABINETE CJVil. DO GOVERNADOR
+PUBLICADO DIÁRIO OFICIAL NESTA DATA
 
-LEI Nº 7.361 , DE 12 DE JULHO DE 2003
+ESTADO DA PARAÍBA Em 1 1 7 103 GABINETE CIVIL DO GOVERNADOR
 
-Inclui no calendário Turístico do Estado a festa '"Forromassa" do Municipio de Massaranduba.
+LEI Nº 7.361 , DE 19 DE JULHO DE 2003
+
+Inclui no calendário Turístico do Estado a festa "Forromassa" do Município de Massaranduba.
 
 O GOVERNADOR DO ESTADO DA PARAÍBA:
 
 Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei;
 
-**Art. 1°** - Fica incluido no Calendário Turistico do Estado da Paralba a festa Forromassa que se realiza, anualmente, no mês de maio, no muníbipio de Massaranduba.
+**Art. 1º** - Fica incluído no Calendário Turístico do Estado da Paraíba a festa Forromassa que se realiza, anualmente, no mês de maio, no município de Massaranduba.
 
 **Art. 2°** - Esta Lei entra em vigor na data de sua publicação.
 
 **Art. 3°** - Revogam-se as disposições em contrário.
 
-PALÁCIO DO GOVERNO DO ESTADO DA PARAISA, em João Pessoa, 12 de Julho de 2003; 114º da Proclamaçã9 da República . . ~ ' ( ) 1/ 11 i .• 1• 1 • •
+PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 19 de Julho de 2003; 114° da Proclamação da República.
 
-\-~N~A~M\r ll Governador
+CÁSSIO CUNHA LIND
+
+Governador

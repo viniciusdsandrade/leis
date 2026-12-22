@@ -13,31 +13,33 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.668, de 13 de novembro de 1992
 
-GOVÊRN O DA PARAIBA
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI N. 0 5.668 , de 13 de novembro de 1992
+LEI N.° 5.668 , de 13 de novembro de 1992
 
-Concede Título de Cidadão Paraiban o ao DR. PIERRE LANDOLT.
+Concede Título de Cidadão Paraibano ao DR. PIERRE LANDOLI.
 
-O GOVERN ADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanc10no a seguinte Lei:
+O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte lei:
 
-Art. lQ - Fica concedid o o Título de Cidadão Paraiba - no ao DR. PIERRE LANDOLT.
+**Art. 1º** - Fica concedido o Título de Cidadão Paraibano ao DR. PIERRE LANDOLT.
 
-Art. 2Q - Esta Lei entrará em vigor na data de sua publicaç ão.
+**Art. 2º** - Esta Lei entrará em vigor na data de sua publicação.
 
-PALÃCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 13 de novembro de 1992; 1042 d
+PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 13 de novembro de 1992; 1049 da pfoclamação da República.
 
-GOVERNADOR E
+e-e CÍCERO LUCENA, GOVERNADOR EM EXERCÍCIO
 
-Leitão Cidadan ia
+Inalde Rocha Leitão serotario da Justiça, cidadania
 
-,.--~-....:I.e~éSoares Nuto retár"o das Fin
+-José Soares Nuto Secretário das Finanças,
 
-Mig~e1\1W rl.;)l'\~~~o ~"'~~ Secr tári ,~- gricult a, Irri ação e A~ stecime o
+Miguez barreiro Neto secretário da Agricultura Irrigação le Abastecimento
 
-\ CAE/nvs
+CAE/nvs
 
-'\ OFICIAI.
+•. OFICIAL Ba 14. //: 1942
+
+• 1. PFAINADOR
 
 -2-
 
@@ -47,13 +49,15 @@ Sebastião Guimarães Vieira Secretário da Educação e Cultura
 
 Zenóbio Toscano de Oliveira Secretário da Infra Estrutura
 
-Newton Vital\_E-J.gue~:-t!l:to-~-.. - Secr ari~ da Saude -
+Newton Vital Figueiredo Secretário da Saúde
 
-Civil,
+Farcizo Telina de Lacerda
 
-Militar
+Secretário Chefe do Gabinete Civil,
 
-stração, em exer ício
+José Gomes Lima Irmão Secretao Chefe do Gabinete Militar
+
+secretário da Administração, em exercício
 
 Fernando Rodrigues Catão Secretário do Planejamento
 
@@ -61,4 +65,4 @@ Sônia Maria Germano de Figueiredo Secretária do Trabalho e Ação Social
 
 Arlindo Pereira de Almeida Secretário da Indústria, Comércio, Turismo, Ciência e Tecnologia
 
-Milton Gomes Soares Secretário de Controle da Despesa Pública
+Milton Gomes Soares Secretário de Controle da Despesa . Pública

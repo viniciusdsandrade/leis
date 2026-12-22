@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 7.307, de 10 de janeiro de 2003
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 l.ICAOO DIÁRIO Of'lCIAi DESTA DATA '
 
 Jk, O/ taB ~ • ESTADO DA PARAÍBA

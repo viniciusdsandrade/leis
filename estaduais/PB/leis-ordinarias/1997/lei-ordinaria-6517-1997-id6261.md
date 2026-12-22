@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 6.517, de 05 de setembro de 1997
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 LEIN.º6.517 , DE 05 DE SETEMBRO DE 1997
 
 AUTORIZA O PODER EXECUTIVO ESTADUAL FAZER PERMUTA DE BENS IMÓVEIS DESTINADOS AO SERVIÇO PÚBLICO, E DÁ OUTRAS PROVIDÊNCIAS.

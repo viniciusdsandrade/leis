@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 58, de 30 de dezembro de 2003
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 Certifico par21 os lleVl!.ios f1n~, Qui:, ept,. LE1 COMPLEMENTAR foi publicad~'nc :..).dlJ...JJ.3.
 
 DOE. oêsta ata ---"'"'"'~-i.11: ..iü~~'.a 11 °'=--- Gerência Executiva d~ Registro de Atos e Legislação da Casa Civil do Governador

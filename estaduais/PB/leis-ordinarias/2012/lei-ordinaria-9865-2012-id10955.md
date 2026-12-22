@@ -13,38 +13,48 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 9.865, de 13 de julho de 2012
 
-Certifico, par~ os devidos fins. qu e C" "
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI f oi pl.lt)licada n o
+Certifico, para os devidos fins, que esta
 
-/'>Ul O; J3-.L.o.l 1'1" "", D:,: ," .. \ l ' ...i ;).01 J. , ".- 8 ,~vl' (7, .\_•.\_. \_\_.\_.\_L.\_ 05':'1.J
+LEI foi publicada no /2012
 
-.. ESTADO DA PARAIsA ASSEMBLÉIA LEGISLATIVA Ga,.~ ncid ~~t;1r,;ulivll ,Is Rergls lffJ :: Leyi&laçllo da C~sa Civil do Govur I . ... .. . ; ;
+mн0н 1740712012 era dúcia Sai Gerencia Exuculiva de Registo : Legislação da Casa Civil do Governado:
 
-Casa de EpltilclO Pessoa
+ESTADO DA PARAÍBA
 
-LEI N" 9.865 DEl3DE JULHO DE 2012 AUTOlUA: DEPUTADO CAIO ROBERTO
+ASSEMBLÉIA LEGISLATIVA
 
-Dispõe sobre a cobrança de taxas e multas decorrentes do restabelecimento do fornecimento dos serviços de energia elétrica c água, na forma que específica.
+Casa de Epitácio Pessoa
 
-O PRESlDENTE DA ASSEl'vffiL.ÉIA LEGISLA TIV A DO ESTADO DA PARAÍBA Faz saber que a Assembléia Legislativa decreta, e eu, em razão da sanção tácita, nos tcrn10S do § 30 c/e o § 70 do art. 65, da Constituição Estadual, Promulgo a seguinte Lei:
+LEI N° 9.865 DE13DE JULHO DE 2012
 
-**Art. 1°** O restabelecimento do fornecimento dos serviços de energia elétrica e água., interrompidos por falta de pagamento, obedecerá o di sposto na presente Lei.
+AUTORIA: DEPUTADO CAIO ROBERTO
 
-**Art. 2°** As concessionanas de serviços públicos/privado essenciais ficam obrigadas a restabelecer o fornecimento de água e energia elétrica, no prazo não superior a 24 (vi nte e quatro) horas, após sanada a pendência pelo usuário ou responsável pelo débito .
+Dispõe sobre a cobrança de taxas e multas ecorrentes do restabelecimento do ornecimento dos serviços de energi elétrica e água, na forma que específica.
+
+O PRESIDENTE DA ASSEMBLÉIA LEGISLATIVA DO ESTADO DA PARAÍBA
+
+Faz saber que a Assembléia Legislativa decreta, e eu, em razão da sanção tácita, nos termos do § 3º c/c o § 7º do art. 65, da Constituição Estadual, Promulgo a seguinte Lei:
+
+**Art. 1º** O restabelecimento do fornecimento dos serviços de energia elétrica e água, interrompidos por falta de pagamento, obedecerá o disposto na presente Lei.
+
+**Art. 2º** As concessionárias de serviços públicos/privado essenciais ficam obrigadas a restabelecer o fornecimento de água e energia elétrica, no prazo não superior a 24 (vinte e quatro) horas, após sanada a pendência pelo usuário ou responsável pelo débito.
 
 **Art. 3°** O restabelecimento de que trata esta Lei será realizado:
 
-I - sem qualquer cobrança adicional para as pessoas desempregadas ou detentoras de renda mensal de até dois salários nurumos; TI - com a incidência de multa ou taxa de religação que não poderá exceder, cumulativamente, a 2.0% (vinte por cento) do valor da fatura objeto da interrupção do fornecimento do referido serviço essencial, P"" 0' dom';' ",o~
+1 - sem qualquer cobrança adicional para as pessoas desempregadas ou detentoras de renda mensal de até dois salários minimos;
 
-**§ 1°** A comprovação das condições cstabelecidas no inciso I deste artigo será verificada mediante a apresentação da Carteira de Trabalho e Previdência Social-CJ\rpS.
+Il - com a incidência de multa ou taxa de religação que não poderá exceder, cumulativamente, a 20% (vinte por cento) do valor da fatura objeto da interrupção do fornecimento do referido serviço essencial, para os demais casos.
 
-**§ 2°** O disposto no inciso 11 deste artigo aplica-se, também, às ligações comerciais.
+**§ 1º** A comprovação das condições estabelecidas no inciso I deste artigo será verificada mediante a apresentação da Carteira de Trabalho e Previdência Social-CNPS
 
-**Art. 4°** Esta Lei entra em vigor na data de sua publicação.
+**§ 2°** O disposto no inciso II deste artigo aplica-se, também, às ligações comerciais.
 
-**Art. 5°** Revogam-se as disposições em contrário.
+**Art. 4º** Esta Lei entra em vigor na data de sua publicação.
 
-Paço da Assembléia L gislativa do Estado da Paraíba, "Casa de Epítácio Pessoa", João Pessoa, 4 lJe julho de 2012.
+**Art. 5º** Revogam-se as disposições em contrário.
 
-IUCs:.\'lRVO m~·CELO
+Paço da Assembléia Legislativa do Estado da Paraíba, "Casa de Epitácio Pessoa" ', João Pessoa, 13 de julho de 2012.
+
+SARDO MARCELC Presidente

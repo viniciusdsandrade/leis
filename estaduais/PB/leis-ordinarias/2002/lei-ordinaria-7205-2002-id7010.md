@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 7.205, de 20 de dezembro de 2002
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 PUBLICADO DIÁíllO OFICIAL DESTA DATA em, tg2 I /\2 /Q,;L
 
 LEI N.0 1.205 • DE 20 DE DEZEMBRO DE 2002

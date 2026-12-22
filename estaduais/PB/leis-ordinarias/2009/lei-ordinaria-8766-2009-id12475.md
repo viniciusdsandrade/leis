@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.766, de 15 de abril de 2009
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 Ceriiíico, para os Qavióo~ iins, que es\~
 
 LEI foi publ i cBd":l n o DOE, Ih , 0../ : tl...nQ N'-! ;; t L1 t':;.. ty.-· +.!!:. ~!.. .\_ \_.'::t. ,,".~ t ~.~ ( . / \ " /,'- \_l.~1.Q: ...Jlk\.L~~ ...~.Qj .. .\_,,,"~· Gerêr. ::ia EXt'lr.:',I!i':a do Reg istro drj "t ~.).; ~ Legislação da Cól S ~ Civil dl:l GovArn;.td or
